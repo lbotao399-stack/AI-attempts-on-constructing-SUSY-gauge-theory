@@ -16,6 +16,10 @@ All three denominators used by the estimator are eventually positive.
 The estimators take no selected reference slot, unknown coefficient
 or lower bound for a signal as an input.
 
+The [independent stability estimate](STABILITY.md) controls every
+fitting rule on three selected entries. It uses orders two, three
+and four and gives an error bound under thirty scalar discrepancies.
+
 ## What is sampled?
 
 A [patch](ChargeLimit/PatchSampling.lean) carries a dense sequence

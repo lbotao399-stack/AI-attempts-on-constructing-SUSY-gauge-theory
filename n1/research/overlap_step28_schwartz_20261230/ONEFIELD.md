@@ -27,6 +27,11 @@ coefficients as an input. The local moment assumptions still involve
 arbitrary word lengths. Neither theorem proves that the required
 lattice estimates hold.
 
+A [four-entry version with conditioning estimates](STABILITY.md)
+uses a nondegeneracy test on three fixed entries and one varying
+further reading. The finite search pools in the last section here
+are unnecessary in that version.
+
 ## The measurements
 
 Fix a test family $B$ with a countable dense set of compactly

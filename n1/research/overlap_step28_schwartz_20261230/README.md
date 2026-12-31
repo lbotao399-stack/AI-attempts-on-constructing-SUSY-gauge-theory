@@ -20,6 +20,7 @@ See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [coefficient recovery from the signed finite lattice](ESTIMATOR.md),
 [the Ward equations at orders two, three, four and six](SCREEN.md),
 [deriving the spectrum and the charges from six-entry tests](ONEFIELD.md),
+[four-entry fitting and the quantitative stability bound](STABILITY.md),
 [the exact Haar reduction of the finite integral](REDUCTION.md),
 [absolute bounds for every signed numerator](MINORS.md),
 [an exponential obstruction to pure Wilson comparison](PRESSURE.md),
@@ -80,6 +81,7 @@ The deductive starting point depends on the work available upstream.
 
 | Starting point | Lean entry in `ChargeLimit` | Conclusion |
 |---|---|---|
+| A fixed divergence, upper transformation and diagonal energy, each tested together with one further reading | [Stability.criterion](ChargeLimit/AnchorTarget.lean), [measured_criterion](ChargeLimit/AnchorMeasured.lean) and [quantitative guide](STABILITY.md) | Sectorwise article equivalence, a common-triple criterion using unbounded moving trials, and a [scalar error certificate](ChargeLimit/AnchorCondition.lean) |
 | Signed all-order limits on a law of local word lists, ergodicity, running, and arbitrarily accurate fits on batches of at most six numbers | [OneField.batch_criterion](ChargeLimit/OneFieldBatch.lean) and [proof guide](ONEFIELD.md) | Exact target equivalence. No spectral input or coefficient bounds. The extra readings use orders 2, 3, 4 and 6 |
 | Sampled signed correlations with local moments, vacuum bounds, separated short distances and finite searches on four patches | [OneField.decision and Screened.construct](ChargeLimit/OneFieldDecision.lean) | Test for a common triple and construct the target. The full spectrum follows from the measurements |
 | The original action, any parity-preserving mixing and any tame current | [LatticeWard.ward](ChargeLimit/WardProfile.lean) and [joint](ChargeLimit/WardJoint.lean) | Finite identity including coincidences and the exact signed difference formula for any ordered insertion |

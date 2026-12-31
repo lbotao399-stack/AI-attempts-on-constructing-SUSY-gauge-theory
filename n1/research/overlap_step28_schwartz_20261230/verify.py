@@ -495,6 +495,20 @@ INPUTS = (
     "ChargeLimit.OneField.BatchConstruction",
     "ChargeLimit.OneField.Search",
     "ChargeLimit.OneField.Screened",
+    "ChargeLimit.Stability.Port.probe",
+    "ChargeLimit.Stability.Port.Signal",
+    "ChargeLimit.Stability.Port.Solves",
+    "ChargeLimit.Stability.Port.Bound",
+    "ChargeLimit.Stability.Port.Trials",
+    "ChargeLimit.Stability.Four",
+    "ChargeLimit.Stability.Sector",
+    "ChargeLimit.Stability.Construction",
+    "ChargeLimit.Stability.Pass",
+    "ChargeLimit.Stability.Port.Accuracy",
+    "ChargeLimit.Stability.Port.condition",
+    "ChargeLimit.Stability.Port.budget",
+    "ChargeLimit.Stability.Port.Guard",
+    "ChargeLimit.Stability.Measured",
 )
 
 

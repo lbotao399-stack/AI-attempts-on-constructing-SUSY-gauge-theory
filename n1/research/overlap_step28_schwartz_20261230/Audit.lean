@@ -1464,6 +1464,35 @@ open ChargeLimit.Physical
 #check ChargeLimit.OneField.search_iff
 #check ChargeLimit.OneField.decision
 #check ChargeLimit.OneField.Screened.construct
+#check ChargeLimit.Stability.Frame.Calibrated.estimate
+#check ChargeLimit.Stability.Port.stability
+#check ChargeLimit.Stability.Port.phase
+#check ChargeLimit.Stability.Port.no_escape
+#check ChargeLimit.Stability.Port.dilation
+#check ChargeLimit.Stability.Port.compact
+#check ChargeLimit.Stability.Port.solution
+#check ChargeLimit.Stability.visible_sector
+#check ChargeLimit.Stability.exists_signal
+#check ChargeLimit.Stability.law_signal
+#check ChargeLimit.Stability.four_iff
+#check ChargeLimit.Stability.criterion
+#check ChargeLimit.Stability.decision
+#check ChargeLimit.Stability.Pass.construct
+#check ChargeLimit.Stability.Port.probes
+#check ChargeLimit.Stability.Port.short_signal
+#check ChargeLimit.Stability.grid_estimate
+#check ChargeLimit.Stability.Port.mixed
+#check ChargeLimit.Stability.Port.perturb
+#check ChargeLimit.Stability.Port.recovery
+#check ChargeLimit.Stability.signed
+#check ChargeLimit.Stability.stable_measurements
+#check ChargeLimit.Stability.Port.numerical
+#check ChargeLimit.Stability.Port.numbers_short
+#check ChargeLimit.Stability.Port.certified
+#check ChargeLimit.Stability.Port.guard_iff
+#check ChargeLimit.Stability.Port.compare
+#check ChargeLimit.Stability.measured_criterion
+#check ChargeLimit.Stability.Measured.construct
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -2911,6 +2940,35 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.OneField.search_iff
 #print axioms ChargeLimit.OneField.decision
 #print axioms ChargeLimit.OneField.Screened.construct
+#print axioms ChargeLimit.Stability.Frame.Calibrated.estimate
+#print axioms ChargeLimit.Stability.Port.stability
+#print axioms ChargeLimit.Stability.Port.phase
+#print axioms ChargeLimit.Stability.Port.no_escape
+#print axioms ChargeLimit.Stability.Port.dilation
+#print axioms ChargeLimit.Stability.Port.compact
+#print axioms ChargeLimit.Stability.Port.solution
+#print axioms ChargeLimit.Stability.visible_sector
+#print axioms ChargeLimit.Stability.exists_signal
+#print axioms ChargeLimit.Stability.law_signal
+#print axioms ChargeLimit.Stability.four_iff
+#print axioms ChargeLimit.Stability.criterion
+#print axioms ChargeLimit.Stability.decision
+#print axioms ChargeLimit.Stability.Pass.construct
+#print axioms ChargeLimit.Stability.Port.probes
+#print axioms ChargeLimit.Stability.Port.short_signal
+#print axioms ChargeLimit.Stability.grid_estimate
+#print axioms ChargeLimit.Stability.Port.mixed
+#print axioms ChargeLimit.Stability.Port.perturb
+#print axioms ChargeLimit.Stability.Port.recovery
+#print axioms ChargeLimit.Stability.signed
+#print axioms ChargeLimit.Stability.stable_measurements
+#print axioms ChargeLimit.Stability.Port.numerical
+#print axioms ChargeLimit.Stability.Port.numbers_short
+#print axioms ChargeLimit.Stability.Port.certified
+#print axioms ChargeLimit.Stability.Port.guard_iff
+#print axioms ChargeLimit.Stability.Port.compare
+#print axioms ChargeLimit.Stability.measured_criterion
+#print axioms ChargeLimit.Stability.Measured.construct
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -3426,5 +3484,19 @@ run_cmd do
   checkInput env `ChargeLimit.OneField.BatchConstruction true
   checkInput env `ChargeLimit.OneField.Search true
   checkInput env `ChargeLimit.OneField.Screened true
+  checkInput env `ChargeLimit.Stability.Port.probe true
+  checkInput env `ChargeLimit.Stability.Port.Signal true
+  checkInput env `ChargeLimit.Stability.Port.Solves true
+  checkInput env `ChargeLimit.Stability.Port.Bound true
+  checkInput env `ChargeLimit.Stability.Port.Trials true
+  checkInput env `ChargeLimit.Stability.Four true
+  checkInput env `ChargeLimit.Stability.Sector true
+  checkInput env `ChargeLimit.Stability.Construction true
+  checkInput env `ChargeLimit.Stability.Pass true
+  checkInput env `ChargeLimit.Stability.Port.Accuracy true
+  checkInput env `ChargeLimit.Stability.Port.condition true
+  checkInput env `ChargeLimit.Stability.Port.budget true
+  checkInput env `ChargeLimit.Stability.Port.Guard true
+  checkInput env `ChargeLimit.Stability.Measured true
 
 end ChargeLimitAudit

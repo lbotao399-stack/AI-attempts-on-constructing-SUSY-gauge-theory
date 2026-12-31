@@ -21,6 +21,11 @@ spectrum from local moments and small batches of vacuum readings
 at four orders. It also gives a sectorwise target equivalence with
 no common triple or bound on the trial coefficients.
 
+The [four-entry test](STABILITY.md) supplies an explicit stability
+bound for the calibrated coefficients, including perturbations of
+the signed measurements. Its numerical nondegeneracy test is a
+necessary consequence of a successful construction.
+
 ## Equivalent input using the actual breaking
 
 [`MicroTrials.construct`](ChargeLimit/WardTarget.lean) replaces the
