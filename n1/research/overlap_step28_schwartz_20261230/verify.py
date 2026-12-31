@@ -460,6 +460,15 @@ INPUTS = (
     "ChargeLimit.Transport.Budget.Covers",
     "ChargeLimit.Transport.Expanded",
     "ChargeLimit.Transport.Children",
+    "ChargeLimit.Mixing.Passes",
+    "ChargeLimit.Mixing.Minors",
+    "ChargeLimit.Mixing.PairTest",
+    "ChargeLimit.Mixing.RelativeSmall",
+    "ChargeLimit.Mixing.Checks",
+    "ChargeLimit.Mixing.Together",
+    "ChargeLimit.Mixing.Valid",
+    "ChargeLimit.Mixing.Pairs",
+    "ChargeLimit.Mixing.Determinants",
 )
 
 

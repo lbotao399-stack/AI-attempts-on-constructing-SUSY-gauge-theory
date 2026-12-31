@@ -50,6 +50,12 @@ equation pair. With an inverse bound on the two transported currents
 it gives the normalized single-insertion estimate. These inputs
 remain to be obtained on the actual altered return.
 
+[Testing pairs of probes](MIXING.md) detects a common nonzero
+coefficient pair directly on the original signed two-point lattice
+breakings. For a fitted clover sequence it also gives a necessary
+growth test on the relative normalization if the second coefficient
+survives. Both statements require continuum limit inputs.
+
 For the opposite-charge reading of Step 25, the
 [reflected clover pair](REFLECTED.md) gives a quantitative free
 Gram lower bound and two precise comparison criteria. The resulting

@@ -1401,6 +1401,24 @@ open ChargeLimit.Physical
 #check ChargeLimit.Transport.Budget.paper
 #check ChargeLimit.Transport.Expanded.cost
 #check ChargeLimit.Transport.Children.step
+#check ChargeLimit.Mixing.determined
+#check ChargeLimit.Mixing.escape_iff
+#check ChargeLimit.Mixing.stable
+#check ChargeLimit.Mixing.Columns.active
+#check ChargeLimit.Mixing.Columns.inactive
+#check ChargeLimit.Mixing.minor_criterion
+#check ChargeLimit.Mixing.Columns.projective
+#check ChargeLimit.Mixing.linear
+#check ChargeLimit.Mixing.criterion
+#check ChargeLimit.Mixing.selection
+#check ChargeLimit.Mixing.dichotomy
+#check ChargeLimit.Mixing.fitted_iff
+#check ChargeLimit.Mixing.orders
+#check ChargeLimit.Mixing.Columns.local_iff
+#check ChargeLimit.Mixing.pair_criterion
+#check ChargeLimit.Mixing.determinants_iff
+#check ChargeLimit.Mixing.agrees
+#check ChargeLimit.Mixing.second_cost
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -2785,6 +2803,24 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Transport.Budget.paper
 #print axioms ChargeLimit.Transport.Expanded.cost
 #print axioms ChargeLimit.Transport.Children.step
+#print axioms ChargeLimit.Mixing.determined
+#print axioms ChargeLimit.Mixing.escape_iff
+#print axioms ChargeLimit.Mixing.stable
+#print axioms ChargeLimit.Mixing.Columns.active
+#print axioms ChargeLimit.Mixing.Columns.inactive
+#print axioms ChargeLimit.Mixing.minor_criterion
+#print axioms ChargeLimit.Mixing.Columns.projective
+#print axioms ChargeLimit.Mixing.linear
+#print axioms ChargeLimit.Mixing.criterion
+#print axioms ChargeLimit.Mixing.selection
+#print axioms ChargeLimit.Mixing.dichotomy
+#print axioms ChargeLimit.Mixing.fitted_iff
+#print axioms ChargeLimit.Mixing.orders
+#print axioms ChargeLimit.Mixing.Columns.local_iff
+#print axioms ChargeLimit.Mixing.pair_criterion
+#print axioms ChargeLimit.Mixing.determinants_iff
+#print axioms ChargeLimit.Mixing.agrees
+#print axioms ChargeLimit.Mixing.second_cost
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -3265,5 +3301,14 @@ run_cmd do
   checkInput env `ChargeLimit.Transport.Budget.Covers true
   checkInput env `ChargeLimit.Transport.Expanded true
   checkInput env `ChargeLimit.Transport.Children true
+  checkInput env `ChargeLimit.Mixing.Passes true
+  checkInput env `ChargeLimit.Mixing.Minors true
+  checkInput env `ChargeLimit.Mixing.PairTest true
+  checkInput env `ChargeLimit.Mixing.RelativeSmall true
+  checkInput env `ChargeLimit.Mixing.Checks true
+  checkInput env `ChargeLimit.Mixing.Together true
+  checkInput env `ChargeLimit.Mixing.Valid true
+  checkInput env `ChargeLimit.Mixing.Pairs true
+  checkInput env `ChargeLimit.Mixing.Determinants true
 
 end ChargeLimitAudit

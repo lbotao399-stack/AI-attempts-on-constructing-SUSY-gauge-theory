@@ -1,6 +1,6 @@
 # Correcting the five low readings
 
-[Source map](CHANNELPLAN.md) · [Five tensors and tree pivot](CHANNEL.md) · [Construction](CONSTRUCTION.md) · [Verification](VERIFY.md)
+[Source map](CHANNELPLAN.md) · [Five tensors and tree pivot](CHANNEL.md) · [Construction](CONSTRUCTION.md) · [Verification](VERIFY.md) · [Current direction](MIXING.md)
 
 This is a conditional proof of the inverse recurrence, coefficient
 fit and single-insertion bound on the charge-minus side of Step 25.

@@ -1,6 +1,6 @@
 # The two current coordinates in Step 25
 
-[Four-loop current](CLOVER.md) · [Breaking criterion](BREAKING.md) · [Construction](CONSTRUCTION.md) · [Five readings](CHANNEL.md) · [Reflected pair](REFLECTED.md) · [Verification](VERIFY.md)
+[Four-loop current](CLOVER.md) · [Breaking criterion](BREAKING.md) · [Construction](CONSTRUCTION.md) · [Five readings](CHANNEL.md) · [Reflected pair](REFLECTED.md) · [Verification](VERIFY.md) · [Current direction](MIXING.md)
 
 For each output chirality the six quarter-turn equations on the
 actual $8\times24$ array have complex rank **190** and nullity **2**.
