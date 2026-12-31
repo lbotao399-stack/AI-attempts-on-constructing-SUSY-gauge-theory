@@ -1,0 +1,45 @@
+# Actual ordinary ALL bond noise angular renewal, predictable raw candidate and localized repair dependency receiver
+
+December 31. New actual source improvement over protected-star-only angular concentration. Primary B1-U13-actual-ordinary-forward-SU2-noise-exact-spherical-subgaussian-dec31.md, original OccupiedStationary §1 and Components §2 literal normalized ordinary conditional bond kernels, original raw monotone path columns (actual Fixed orders/Spin history). Physical positive bare/mid action held; ordinary subsequent auxiliary kernel normalized with filled bra preserved. Does NOT include first physical hard2 mid-noise (Pf-reweighted) or arbitrary conditioned reverse chart. Coherent predictor defect and actual eligibility remain explicit.
+
+## 1. Exact raw path conditional mean and variance, no selected stars
+
+At ordinary transition draw actual coarse raw links U_{l,e}=E_e Q_e(U_{l+1}) after actual selected preceding tags/predictor. Conditional preceding history (physical bare/mid gauge and all prior ordinary choices) holds true Q_e. Actual E_e independent central SU2 density ∝exp(t_e q0), t_e≥cβ_l where q0, quaternion vector k give E=q0 I+Σ k_a e_a. B1 exact spherical subGaussian gives E|k|²≤3/t_e; conjugation symmetry and inversion of k imply
+
+ E[Ad(E_e)]=c_e I, c_e=1−(4/3)E|k|² ∈[1−C/t_e,1],
+
+from literal adjoint quaternion formula (q0²−|k|²)I+2kk^T+2q0[k]_×, scalar E kk^T=I E|k|²/3. Same inverse/reversed noise mean. Also E||Ad(E_e)−I||²≤C/t_e, since adjoint rotation difference bounded C|k| even near center −I.
+
+Let R_{l−1}(U_l) denote proof candidate literal original NORMALIZED one-step raw probability/path column from raw level l to next coarser l−1, without repair modification, in fixed root frames (output site gauge unitary alignments removed; norms unaffected). It is actual original formula with raw fine path arguments, not a new physical source. Each original monotone coordinate path at this one fixed ratio L,m crosses any positive raw link at most once, fixed length ≤C_{L,m}; AP signs deterministic. Therefore independent bond factors in its adjoint transport average give exact mean of that path equal to predictor path transport times scalar Π_e c_e. Thus conditional
+ || E R^{raw}(U_l) − R^{raw}(Q)|| ≤ C_{L,m}/β_l
+by scalar probability row/column Schur, since each path scalar difference ≤Σ_e |1−c_e|≤C_{L,m}/β_l. All actual links, not just active star rotations, enter.
+
+For variance, telescope actual path product vs predictor path, unitary factors, Cauchy over fixed path length:
+ E||U_γ−Q_γ||² ≤ C_{L,m}/β_l.
+In normalized row R(y,x) weights L² p, probability row sum1 and fine-endpoint col sum L^-4. Jensen row then sum endpoints gives for any fixed conditional input v
+
+ E ||(R^{raw}(U_l)−R^{raw}(Q))v||² ≤ C_{L,m}/β_l ||v||².
+
+Hence actual conditional expectation Gram differs from coherent predictor R(Q) Gram by O(β_l^-1) in op form: expand around mean, PSD centered variance≤above, mean difference≤C/β. This error quadratic in typical noise size, independent of ancestor volume. No conditioning on good noise event, no discarded failed values, no independent Pf ratio.
+
+## 2. Actual conditional entire-bank angular concentration on predictable subspace
+
+Fix any preceding-history measurable subspace L of transported input at level l BEFORE fresh E_l, with evaluation leverage ℓ=max_x||ev_x|L||². Row block X_y=(R_y|L)†R_y|L PSD, norm≤C_{L,m}ℓ by local finite input support, full sum≤I by actual scalar Schur. Each X_y depends on finitely many raw bonds in fixed local neighborhood; deterministic output dependency graph degree O_{L,m}(1), finite coloring yields independent rows within each color under this true fresh conditional law. Variance proxy within color Σ E(X_y−EX_y)²≤Cℓ Σ EX_y≤Cℓ I. Standard matrix Bernstein + union colors, dimension r=dim L gives
+ Pr(||(R†R−E R†R)|L||≥τ | past) ≤ C r exp(−c τ²/ℓ), 0<τ≤1.
+Put τ=β_l^-1. With actual wide observer stop j*=N^η, 0<η<θ/2, transported leverage ℓ≤exp(−cN^η) under extended-input sup and previous min bootstrap, conditional failure superrapid beats any fixed inverseρ even after all stages and rank prefactor. Actual p_m already in prior bare measure, ordinary noise fresh; fixed old F_I pointwise cap P_Nρ^-K can multiply bad events directly, no need weighted conditional hypercontractivity. Actual coherent predictor norm loss on this L is now the remaining term; all fresh ordinary raw bond noise costs O(β_l^-1) per step, summed O(log N) fixed plateau.
+
+## 3. Predictability issue and actual repair correction
+
+The transported prefix at level l may NOT be predictable before drawing U_l because previous actual C_l (fine l+1 to coarse l) uses compatible repaired fine links/frame tags depending on U_l. Do not apply §1–2 directly to that actual prefix. Instead before E_l, actual previous transported L_{l+1} is fixed and define predictable **raw candidate** \tildeφ_l=R_l(U_{l+1}) φ_{l+1} with literal raw fine paths and root output gauge frame. On genuinely eligible preceding predictor margin neighborhoods, original actual Repair/identity-clip tests guarantee actual C_l agrees with this raw candidate whenever all queried fresh local E_l bonds satisfy stated regular threshold (compare in same frame). Otherwise support of their difference contained in actual local failed neighborhood. Ineligible predictor/strong coarse discrepancy separate; do not assert fresh noise controls them.
+
+Here is a conditional correction bound if actual local query hull and failure tests at this step have counts ≤P_l=x_l^{o(1)} and original regular threshold at least S_l^c/√β_l for some c>0 (actual strong/cap margin required; use exact local inequality in each application). B1 true normalized scalar chord tail gives each local fresh failure probability p_l≤P_l exp(−c S_l^{2c}), beating all fixed inverse powers of β_l (fundamental center −I large-angle tail included through chord). Any affected output row difference norm squared is deterministically bounded by
+ C P_l 1_{bad_y} Σ_{x in actual finite queried input neighborhood}||v(x)||²,
+because true actual repaired and raw candidate have bounded unitary path/scalar stencil weights and agree elsewhere. Even if repair values depend nonlocally on other data, use this LOCAL event/support upper envelope, not false independent repaired row values. Need actual owner/failed support ensuring predetermined query neighborhood and no unlisted affected rows.
+
+On fixed preceding L_{l+1}, form PSD Y_y=1_bad_y Σ_{x near y} ev_x†ev_x times C P_l. Then Σ Y_y≤P_l^C I pointwise, EΣY_y≤P_l^C p_l I, each ||Y_y||≤P_l^C ℓ, dependency graph degree≤P_l^C if neighborhoods true local in fresh independent noise. Matrix Bernstein via deterministic dependency coloring on centered Y_y gives same tail with polynomial P_l^C losses in variance/op/tolerance. For wide j* leverage ℓ≤exp(−cN^η), choose τ_l=β_l^-K for any fixed K; failures superrapid even union N; E term <<τ_l. Thus actual repair difference on whole preceding subspace has norm ≤Cβ_l^-K/2 with superrapid failure, not simply a bad-fraction error amplified by accumulated norm γ. Relative to actual preceding vector norm this is uniform; provided previous raw step has min bounded below (from its coherent defect+noise), predictable candidate and actual transported vector differ by summable relative correction. Output root frame differences are only norm-invariant site unitaries; if they depend on U_l, align both maps first in common physical root frame.
+
+Chronology: before E_l actual φ_{l+1} fixed; form predictable raw R_l(U_{l+1})φ_{l+1}. After E_l, (a) actual C_l φ_{l+1} differs by localized repair correction controlled on preceding L_{l+1}, (b) next raw R_{l−1}(U_l) on PREdictable raw candidate L_l is controlled by §1–2. Its contraction extends to actual nearby φ_l via triangle; do not re-condition on actual φ_l before averaging E_l. At following fresh draw E_{l−1}, next repair correction is controlled on now-fixed actual L_l analogously. If true coherent predictor map is near-isometric on each predictable raw L_l (deficits ε_l with sum N^o), this induction gives quadratic total stochastic bond noise O(log N) plus summable relative repair error, with wide stop and leverage renewal as previous B7-U13 whole-bank note. Need actual true eligible margin coverage and predictor coherent kinetic/row-space defect; no such general guarantee supplied. This removes a possible circular dependence in stochastic angular renewal without replacing actual physical B_j or introducing independent chains.
+
+## Scope
+
+All-ordinary-bond stochastic orientation/background fluctuation of spin path product now has exact quadratic budget from normalized law (stronger than protected star subset); repair correction conditional on actual local eligible predictor and owner support, not arbitrary failed coarse charts. Coherent predictor angular/Schur stability and native whole-U extended class/complement remain hard. Original B1 gauge predictor nonabelian real per-history drift mixed curvature still unpaid. No all-depth theorem or score.
