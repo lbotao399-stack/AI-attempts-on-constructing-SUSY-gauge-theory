@@ -1,0 +1,209 @@
+import TotalJets.Profiles
+import TotalJets.Derivatives
+import DerivativeFields.Gluing
+import LatticeGap.Checks.Dim
+
+/-! # Leading relations in each filtration degree -/
+
+noncomputable section
+namespace TotalJets
+open scoped BigOperators
+set_option maxHeartbeats 850000
+set_option maxRecDepth 4500
+set_option synthInstance.maxHeartbeats 160000
+
+open Filter Topology Function LatticeGap
+open XuGap.ActualFiniteSU2OverlapU01
+open LatticeDag.Symmetry
+open scoped ContDiff
+variable {n : ℕ} {P Q : Raw} {μ ν : Fin 4}
+open GoT hiding eps
+open LatticeDag LatticeDag.OneMap DerivativeFields
+variable {tr : Trajectory} {R : Renormalization tr} {F : Fam} {γ : List (Fin 4)}
+variable {V W : Label} {i N : ℕ}
+
+/-! Increasing a filtration bound only shifts the arbitrary loss in the coefficient estimate. -/
+
+variable {m k : ℕ} {T A : Label →ₗ[ℂ] Fam}
+
+
+theorem good_raise (h : OneMap.Good tr m F) (le : m ≤ n) : OneMap.Good tr n F := by
+  refine ⟨fun i N γ => OneMap.polyDim_mono (Nat.sub_le_sub_right le _) (h.1 i N γ), ?_⟩
+  intro γ l ε hε
+  have e : (m : ℝ) ≤ n := by exact_mod_cast le
+  obtain ⟨C, hC⟩ := h.2 γ l (ε + ((n : ℝ) - m) / 2) (by linarith)
+  refine ⟨C, fun i N => ?_⟩
+  rw [show -ε - ((n : ℝ) - 2 * γ.length - wordWeight l) / 2 =
+    -(ε + ((n : ℝ) - m) / 2) - ((m : ℝ) - 2 * γ.length - wordWeight l) / 2 by ring]
+  exact hC i N
+
+/-- A stage retains the original power counting in *every* weight. Only the
+derivative rule is truncated, at output half-weight `n`. -/
+structure Stage (tr : Trajectory) (n : ℕ) (T : Label →ₗ[ℂ] Fam) : Prop where
+  good : IsRen tr T
+  rule : ∀ m, m + 2 ≤ n → ∀ V ∈ Label.dim m, ∀ μ, T (D μ V) = S μ (T V)
+
+theorem initial (R : Renormalization tr) : Stage tr 1 (fam R) :=
+  ⟨isRen_fam R, fun m h => by omega⟩
+
+/-! Divergences and the corresponding sum of signed insertions. -/
+
+variable {m k : ℕ} {T A : Label →ₗ[ℂ] Fam}
+
+
+abbrev Current := Fin 4 → Label
+
+def vec (n : ℕ) : Submodule ℂ Current :=
+  Submodule.pi Set.univ (fun _ => Label.dim n)
+
+theorem mem_vec {U : Current} : U ∈ vec n ↔ ∀ μ, U μ ∈ Label.dim n :=
+  ⟨fun h μ => h μ (Set.mem_univ _), fun h μ _ => h μ⟩
+
+def divD : Current →ₗ[ℂ] Label where
+  toFun U := ∑ μ, D μ (U μ)
+  map_add' U W := by simp only [Pi.add_apply, map_add, Finset.sum_add_distrib]
+  map_smul' c U := by simp only [Pi.smul_apply, map_smul, RingHom.id_apply, Finset.smul_sum]
+
+def divS (T : Label →ₗ[ℂ] Fam) : Current →ₗ[ℂ] Fam where
+  toFun U := ∑ μ, S μ (T (U μ))
+  map_add' U W := by simp only [Pi.add_apply, map_add, Finset.sum_add_distrib]
+  map_smul' c U := by simp only [Pi.smul_apply, map_smul, RingHom.id_apply, Finset.smul_sum]
+
+theorem divD_apply (U : Current) : divD U = ∑ μ, D μ (U μ) := rfl
+
+theorem divS_apply (T : Label →ₗ[ℂ] Fam) (U : Current) :
+    divS T U = ∑ μ, S μ (T (U μ)) := rfl
+
+theorem divD_single (μ : Fin 4) (V : Label) : divD (Pi.single μ V) = D μ V := by
+  rw [divD_apply, Finset.sum_eq_single μ]
+  · rw [Pi.single_eq_same]
+  · intro a _ ha
+    rw [Pi.single_eq_of_ne ha, map_zero]
+  · simp
+
+theorem divS_single (T : Label →ₗ[ℂ] Fam) (μ : Fin 4) (V : Label) :
+    divS T (Pi.single μ V) = S μ (T V) := by
+  rw [divS_apply, Finset.sum_eq_single μ]
+  · rw [Pi.single_eq_same]
+  · intro a _ ha
+    rw [Pi.single_eq_of_ne ha, map_zero, map_zero]
+  · simp
+
+theorem single_mem (μ : Fin 4) (h : V ∈ Label.dim n) : Pi.single μ V ∈ vec n := by
+  refine mem_vec.mpr fun a => ?_
+  by_cases ha : a = μ <;> simp [Pi.single_apply, ha, h]
+
+theorem divD_level {U : Current} (h : U ∈ vec n) : divD U ∈ Label.dim (n + 2) := by
+  rw [divD_apply]
+  exact Submodule.sum_mem _ (fun μ _ => D_level μ n _ (mem_vec.mp h μ))
+
+/-! Which leading relations on the actual quotient are already forced? -/
+
+variable {m k : ℕ} {T A : Label →ₗ[ℂ] Fam}
+variable {U : Current}
+
+
+def curl (μ ν : Fin 4) (V : Label) : Current :=
+  Pi.single μ (D ν V) - Pi.single ν (D μ V)
+
+theorem curl_mem (μ ν : Fin 4) (h : V ∈ Label.dim m) :
+    curl μ ν V ∈ vec (m + 2) :=
+  sub_mem (single_mem μ (D_level ν m V h)) (single_mem ν (D_level μ m V h))
+
+theorem divD_curl (μ ν : Fin 4) (V : Label) : divD (curl μ ν V) = 0 := by
+  rw [curl, map_sub, divD_single, divD_single]
+  exact sub_eq_zero.mpr (deriv_comm _ _ _)
+
+def generated (n : ℕ) : Submodule ℂ Current :=
+  Submodule.span ℂ {U | (∃ m < n, U ∈ vec m) ∨
+    ∃ m, m + 2 ≤ n ∧ ∃ V ∈ Label.dim m, ∃ μ ν, U = curl μ ν V}
+
+def relations (n : ℕ) : Submodule ℂ Current :=
+  vec n ⊓ (Label.dim (n + 1)).comap divD
+
+theorem vec_mono (h : m ≤ n) : vec m ≤ vec n :=
+  fun _ hU => mem_vec.mpr fun μ => OneMap.dim_mono h (mem_vec.mp hU μ)
+
+theorem generated_le (n : ℕ) : generated n ≤ relations n := by
+  apply Submodule.span_le.mpr
+  rintro U (⟨m,hm,hU⟩ | ⟨m,hm,V,hV,μ,ν,rfl⟩)
+  · exact ⟨vec_mono hm.le hU, OneMap.dim_mono (by omega : m + 2 ≤ n + 1) (divD_level hU)⟩
+  refine ⟨vec_mono hm (curl_mem μ ν hV), ?_⟩
+  change divD (curl μ ν V) ∈ Label.dim (n + 1)
+  rw [divD_curl]
+  exact zero_mem _
+
+/-- At leading degree all first syzygies are generated by mixed partials.
+This condition mentions just the four classical derivatives and the filtration. -/
+def Syzygies : Prop := ∀ n, relations n ≤ generated n
+
+/-! An entirely finite obstruction at each half-weight, computable on any spanning columns. -/
+
+variable {m k : ℕ} {T A : Label →ₗ[ℂ] Fam}
+variable {U : Current}
+
+
+def coords (n : ℕ) : vec n →ₗ[ℂ] Fin 4 → Label.dim n where
+  toFun U μ := ⟨U.val μ,mem_vec.mp U.property μ⟩
+  map_add' U W := by rfl
+  map_smul' c U := by rfl
+
+theorem coords_inj (n : ℕ) : Injective (coords n) := by
+  intro U W h
+  exact Subtype.ext (funext fun μ => congrArg Subtype.val (congrFun h μ))
+
+theorem finite_vec (n : ℕ) : FiniteDimensional ℂ (vec n) :=
+  Module.Finite.of_injective _ (coords_inj n)
+
+theorem finite_relations (n : ℕ) : FiniteDimensional ℂ (relations n) := by
+  letI := finite_vec n
+  exact Module.Finite.of_injective (Submodule.inclusion (show relations n ≤ vec n from inf_le_left))
+    (Submodule.inclusion_injective _)
+
+def defect (n : ℕ) : ℕ :=
+  Module.finrank ℂ (relations n) - Module.finrank ℂ (generated n)
+
+theorem defect_zero (n : ℕ) : defect n = 0 ↔ relations n ≤ generated n := by
+  letI := finite_relations n
+  rw [defect, Nat.sub_eq_zero_iff_le]
+  constructor
+  · intro h
+    exact (Submodule.eq_of_le_of_finrank_le (generated_le n) h).ge
+  intro h
+  rw [le_antisymm h (generated_le n)]
+
+theorem syzygies_iff : Syzygies ↔ ∀ n, defect n = 0 :=
+  forall_congr' fun n => (defect_zero n).symm
+
+#print axioms TotalJets.good_raise
+#print axioms TotalJets.Stage
+#print axioms TotalJets.initial
+#print axioms TotalJets.Current
+#print axioms TotalJets.vec
+#print axioms TotalJets.mem_vec
+#print axioms TotalJets.divD
+#print axioms TotalJets.divS
+#print axioms TotalJets.divD_apply
+#print axioms TotalJets.divS_apply
+#print axioms TotalJets.divD_single
+#print axioms TotalJets.divS_single
+#print axioms TotalJets.single_mem
+#print axioms TotalJets.divD_level
+#print axioms TotalJets.curl
+#print axioms TotalJets.curl_mem
+#print axioms TotalJets.divD_curl
+#print axioms TotalJets.generated
+#print axioms TotalJets.relations
+#print axioms TotalJets.vec_mono
+#print axioms TotalJets.generated_le
+#print axioms TotalJets.Syzygies
+#print axioms TotalJets.coords
+#print axioms TotalJets.coords_inj
+#print axioms TotalJets.finite_vec
+#print axioms TotalJets.finite_relations
+#print axioms TotalJets.defect
+#print axioms TotalJets.defect_zero
+#print axioms TotalJets.syzygies_iff
+
+end TotalJets
+end
