@@ -63,3 +63,55 @@ The [two-page proof](radial-free-kernel.tex) gives the free Maxwell and Majorana
 ## Accumulated flat curvature metric
 
 The [one-page argument](flat-history-metric.tex) derives the geometric noise sum and the sharp all-depth ideal curvature covariance estimate. Compile with [the wrapper](flat-history-metric-check.tex). The ideal flat metric is the source estimate in [#2258](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2258); the nonlinear physical pressure estimate is a distinct step.
+
+
+## Finite first-block alias filter
+
+The [short derivation](first-alias-filter.tex) explains how one fixed soft first block can test any prescribed finite jet order, by covariant per-factor filters and the actual EOM donor contacts. Compile with [the wrapper](first-alias-filter-check.tex). The complete actual first rank source, including nonlocal overlap chains, is in [#2260](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2260).
+
+## Conserved supercurrent and normalized local scalar flux
+
+The [two-page proof](flux-source.tex) follows the physical Haar lift, five-current transport, fixed-volume null quotient and exact nested-scalar Ward normalization. The conserved line is unique in the signed two-channel current space; the double scalar flux has positive coefficient and is normalized to one. Compile with [the wrapper](flux-source-check.tex). Independent scientific source review: [#2262](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2262).
+
+
+## Actual vacuum energy and the selection of the bare trajectory
+
+The [two-page proof](vacuum-selection.tex) presents the fixed-family local stress and weighted trace identity, actual first mixed trace contact, A/P quotient derivative, uniform deficit estimate and selected period sequence yielding zero physical vacuum energy. Compile with [the wrapper](vacuum-selection-check.tex). The complete joined source proof and review are archived in [#2263](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2263). Insert the selection before any increasing-schedule comparison.
+
+
+## Actual Gaussian free reference
+
+The [two-page proof](free-Gaussian-reference.tex) constructs the literal separated Gaussian functional from the full-symbol kernel, physical Fourier-Laplace modes, finite OS Fock Gram, weighted heat and unique vacuum, and the detecting zero-integral test. Compile with [the wrapper](free-Gaussian-reference-check.tex). The concrete source and isolated native certificates appear in [#2266](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2266). The complete native registration remains in progress.
+
+
+## Actual low generators and the selected charge graph
+
+The [two-page proof](low-generation.tex) gives the one-root tuning and norm approximations for all weight-three and weight-four fields, then the exact target charge normalization and domain receiver. The low generation and form-level receiver have independent source acceptance. The cyclicity assertion uses the named cubic and higher generation inputs, and the closed-charge construction uses the common reducing sector and field dictionary. Compile with [the wrapper](low-generation-check.tex); see [#2267](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2267). The final combined high source is still being checked.
+
+
+## Same-bare older-to-increasing operator dictionary
+
+The [one-page comparison](older-map.tex) identifies the finite old low multiplets through weight 9/2 with actual local increasing-schedule classes using the original raw insertion, finite first effective map, null quotient and reflected Gram. Compile with [the wrapper](older-map-check.tex). The actual comparison source was independently reviewed in [#2269](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2269).
+
+
+## Global cone, rotations and high Ward identity
+
+The [three-page proof](global-source.tex) gives the fixed-family actual thin Ward and cone induction, finite angular positivity and rotations, and the high-field separated Ward transfer. Compile with [the wrapper](global-source-check.tex); reviewed actual sources are in [#2269](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2269) and [#2271](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2271).
+
+## Generation at all weights
+
+The [three-page proof](generation-source.tex) presents the actual arbitrary finite null-rank source, first interacting cubic coefficient, one-root thin field tuning and norm approximation at higher weights. Compile with [the wrapper](generation-source-check.tex); the independent source proof is [#2270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2270).
+
+## Joined physical proof map
+
+The [actual source chain](actual-source-chain.md) records the actual selected lattice law, physical clauses of the target, and exact scope of the source arguments. It is a reader map for integrating the existing reviewed proofs, not a native build receipt.
+
+
+## Assembly of the literal physical target
+
+The [two-page construction map](target-assembly.tex) combines the actual physical bare coefficient, one selected limit and finite 26→66 matrix, positive cone/rotations, normalized local flux and sector interaction into the literal target. Compile with [the wrapper](target-assembly-check.tex). This is a concise proof-assembly explanation under the preceding reviewed integrated estimates, distinct from the incomplete native Lean proof.
+
+
+## Interaction from one reflected pair in the physical sectors
+
+The [one-page argument](interaction-sector.tex) follows the actual same-law seven mean values, reflected four/eight-word upper bounds and sector transfer, then the single reflected logarithmic pair and exact pure-power contradiction using a compact slide and approximate identity. Compile with [the wrapper](interaction-sector-check.tex). The literal source operand crosswalk for the conditional Lean receiver is [#2274](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2274); this avoids an unneeded logarithmic law for every separated pair.

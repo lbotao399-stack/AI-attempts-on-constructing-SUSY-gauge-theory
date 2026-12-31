@@ -1,0 +1,33 @@
+\paragraph{The common local fields.}
+The fixed family used to select the vacuum and the increasing-order family have identical physical bare couplings and spacings at the common cutoffs. Their auxiliary rows and scalar subtractions need not coincide. We compare their centered fields through weights $4$ and $9/2$.
+
+A field of the fixed family is a finite raw insertion
+$A_N(V;f)$ with coefficient bound $CM^{\bar w-4+1/100}|V|$, where $M=a_0/a_N$, $\bar w=4$ or $9/2$. It uses the centered curvature, spin and derivative stencils with the fixed-family wave factors. At the special first block use these very stencils on the actual fine and mid fields. The first finite row estimate applies to their actual jointly integrated arrays. If the fixed field is specified instead at the first retained ordinary level, the finite primary alias filters give an invertible reading map from raw stencils to that level: the open factors give the invertible diagonal, contractions reduce constituent count, and translation of the profile is triangular. Matching the effective reading rather than only the last reading corrects this map by the ordinary zero-reading sum $C\sum_{n\ge1}(CL^{-1+\epsilon})^n$, small after the fixed ratio is chosen. This gives the same raw representation modulo a defect vanishing in separated correlations.
+
+Use the actual first output at $T=N-1$, then the increasing ordinary column expansion with profile units $a_s$. The two families' normalization factors differ by at most $C_\epsilon M^\epsilon$. At the common reference level an effective vector $V_N$ is obtained with
+\[
+ A_N(V;f)=O_{2,N}(V_N;f)+G_V(f)+\text{number},
+ \qquad
+ |G_{V,s}|\le C_\epsilon M_{0,s}^{\bar w-4+1/100+3\epsilon}
+         M_{s,T}^{-1+1/100+3\epsilon}|V|.
+\]
+The ordinary inverse lift on the quotient by the lowest-weight block gives components of $V_N$ outside that block bounded by $C_\epsilon M^{1/100+2\epsilon}|V|$; its lowest component may be one extra power of $M$ larger.
+
+Let $\mathcal N_{d,N}$ be the actual common null space from the equation donors. Its limit $\mathcal N_2$ has precisely the free null dimension. Choose a complement $\mathcal C$ containing the entire minimum-weight block. Project $V_N=n_N+c_N$ along this complement. Then
+$|n_N|\le C_\epsilon M^{1/100+2\epsilon}|V|$
+because this projection kills the potentially large lowest-weight block. Replacing the null part by its literal equation row and its zero-reading defect yields, for centered fields,
+\[
+ \overline O_{1,N}(V;f)
+   =\overline O_{2,N}(c_N;f)+R^{n_N}(f)+\overline E_V(f),
+ \qquad
+ |E_{V,s}|\le C M_{0,s}M_{s,T}^{-1/20}|V|.
+\]
+The exact equation row against fixed separated supports incurs a long chain and is exponentially small; for a gauge row its force is removed by the actual fine Haar integration by parts against the smooth plaquette factors. The centered error has the same common scalar normalization. The separated cover estimate then gives
+\[
+ \left|\omega_{d,N}\Big(\prod_i\overline O_{1,N}(V_i;f_i)\Big)
+ -\omega_{d,N}\Big(\prod_i\overline O_{2,N}(c_N(V_i);f_i)\Big)\right|
+ \le C_d M_{0,T}^{-1/20}\prod_i (|V_i|+|c_N(V_i)|).
+\]
+To bound $c_N$, choose finitely many reflected tests detecting the unit sphere of $\mathcal C$. Their positive Gram bound, applied to this identity with the old field and its reflection, gives
+$2\kappa|c_N|^2\le C+C_dM_{0,T}^{-1/20}(1+|c_N|)^2$
+for unit $V$. Thus $c_N$ is bounded in the iterated cutoff/period limit, and a further subsequence gives one finite linear map $r$ with equality of all separated centered products. The reflected norm identifies its kernel with the old null space. The free reflected short-distance limit in the fixed family bounds the dimension of that kernel by the free null dimension (also at weight $9/2$, where a connected pair has at most four open factors). Hence $r$ maps onto $\mathcal C$. It agrees with the lowest-weight comparison and respects derivatives, reflections and signed rotations modulo nulls. In particular the older stress tensor and its current multiplet are actual local fields in the increasing-order functional, with the selected zero vacuum number, not just additional vectors in its Hilbert space. No equality of the two schemes' coincident counterterms is needed.
