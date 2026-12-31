@@ -50,6 +50,15 @@ determinant from the exterior evolution are written calculations.
 [Exact tests](check_auxiliary.py) check the ordered integral and selected
 momenta on periods two, four and six.
 
+For [every ordered gluino polynomial](occupied.md), the raw Fock
+operator and the target Berezin integral agree at the initial Wilson
+projection. The proof transports the seams and the color pairing,
+fixes the sign at the reference projection and includes singular
+massless backgrounds. The [phase cancellation](../formal/overlay/Paper/ChangeInitial.lean)
+uses the slow paths and the size bound in the flow. The [sharp
+cutoff](../formal/overlay/Paper/HardRoof.lean) and the [smooth cutoff](../formal/overlay/Paper/ConeWord.lean)
+give separate integrated identities. Each keeps its own gauge weight.
+
 [Replay.lean](Replay.lean) reads the type and body of each selected
 declaration, follows their constants recursively, includes the other
 members of a mutual inductive definition and rejects unsafe or partial
@@ -65,28 +74,27 @@ the export digest before and after checking. A single inductive export
 record can generate several kernel declarations. The two totals below
 therefore count different objects.
 
-| Check on 30 December 2026 | Result |
+| Check on 31 December 2026 | Result |
 |---|---:|
-| Named steps, target tests, supplementary theorems, target definition | 8 + 15 + 349 + 1 = 373 |
-| Declarations replayed from an empty Lean environment | 79,906 |
-| Modules supplying those declarations, including Lean and Mathlib | 2,533 |
-| Project modules among them | 207 |
-| Export bytes | 758,286,327 |
-| Records accepted by con-ron in verified mode | 78,241 |
+| Named steps, target tests, supplementary theorems, target definition | 8 + 15 + 481 + 1 = 505 |
+| Declarations replayed from an empty Lean environment | 82,506 |
+| Modules supplying those declarations, including Lean and Mathlib | 2,729 |
+| Project modules among them | 387 |
+| Export bytes | 792,950,145 |
+| Records accepted by con-ron in verified mode | 80,794 |
 
 Export SHA-256
-**7599a75bcfd5aede8eda92bebd0facfde93194b796b2e3197e89aa37df1da2ab**.
+**b2da962c9eaa8a0994f67e1dbbfe33aac41d313a60d6426bb5bc515e25d9bef8**.
 The [receipt](../formal/receipt.json) records a separate hash of the
 formal sources. Rebuilding the selected modules used the pinned
 Mathlib cache and existing build products. Kernel replay starts empty.
 The verification points for the complete construction remain zero.
 
-Of the 207 project modules, 27 equal their November inputs byte for
-byte. Three modify the corresponding file in place, namely
-**YM.CF.Cubes.Refine**, **YM.CF.Lattice.Slow** and **YM.CF.Matter.Rep**.
-Ten adapt modules of **YM.CF.Cubes** to the index proof. The remaining
-167 have new project paths. The replay prints the classification for
-each file and the original path of each adaptation.
+Of the 387 project modules, 181 equal their November inputs byte for
+byte, 13 modify the file at the original path and 10 adapt modules of
+**YM.CF.Cubes** to the index proof. The remaining 183 have new
+project paths. The replay prints the classification of each file
+and the original path of each adaptation.
 
 ## The first unverified inputs
 
@@ -94,17 +102,17 @@ The [positivity file](../formal/overlay/YM/SU5/FiniteGaugeData/LocalLimit/Positi
 postulates **exactTop_missing**. It installs an instance equating the
 bare density with a finite auxiliary construction. Neither this file
 nor this axiom occurs in the selected proofs. The header check parsed
-16,734 project modules. The selected modules reach 223, including
+16,750 project modules. The selected modules reach 1,333, including
 imports from which no declaration is used.
 
 The files for Steps 08–10, 12 and 13 also avoid that particular import.
 Their individual import graphs contain 6,323 to 6,326 project modules.
 That observation proves no flow estimate. Their
 [bare density](../formal/overlay/Paper/Flow.lean) has a running hard
-cutoff and an occupied vector. The target integrates a fixed smooth
-cutoff and a Berezin polynomial. A comparison must include insertions
-and both vacuum constants. In particular,
-[division at each fixed field fails](flat-modes.md).
+cutoff. After [matching the fermion integrals](occupied.md), the
+gauge actions and the supports of their cutoffs still differ. A
+comparison must track both vacuum constants after integration.
+[Division at each fixed field fails](flat-modes.md).
 
 The [Ward supplement](ward/README.md#reading-the-evidence) records a
 separate Lean4Lean run at its own source revision. Its original report

@@ -5,7 +5,7 @@ The goal is to remove the lattice cutoff, take the infinite-volume limit and
 construct the interacting theory with four real supercharges.
 
 **The construction is open.** [Eight of thirty steps have Lean proofs](paper/STATUS.md).
-[Read the article](paper/main.pdf) · [Inspect the target](formal/overlay/Paper/Target.lean) · [Reproduce the checks in two kernels](paper/verification.md)
+[Article](paper/main.pdf) · [Correction to the Wilson sign](paper/occupied.md) · [Inspect the target](formal/overlay/Paper/Target.lean) · [Reproduce the checks in two kernels](paper/verification.md)
 
 ## Check the argument
 

@@ -16,7 +16,7 @@ A finite identity or an analytic estimate on one law can be transferred to anoth
 
 | Step | What to check on the target law |
 |---|---|
-| 02–04 | [Fine plaquettes and signed hops](regulator.md), [the ordered source polynomial](sources.md) and [the occupied-state formula](fock.md) |
+| 02–04 | [Fine plaquettes and signed hops](regulator.md), [the ordered source polynomial](sources.md) and [the occupied-state formula](fock.md) with [the sign correction and the proof in Lean](occupied.md) |
 | 05 | [Auxiliary evolution](reflection.md), [vacuum sign for all real masses](auxiliary.md), [a negative finite test](reflection-test.md) and [the all-period argument](reflection-modes.md) |
 | 06–07 | [Exact constraints versus penalties](quadratic.md), [discarded gluino](fluctuation.md) and [gauge Hessian](gauge-fluctuation.md) |
 | 08–10 | [Retained links](retained.md), [why a pointwise denominator fails](flat-modes.md), [the global](large-fields.md) and [local bounds](conditional.md) |

@@ -33,7 +33,8 @@ abbrev GaugeConfig (n : ℕ+) := Pane n
 
 open Classical in
 /-- The density of the bare lattice theory with `4/g² = β`. It is zero unless every plaquette is within `t` of one. There it is the exponential of the plaquette
-action times the vector of the gluino. In that vector the modes of negative energy of the Wilson operator are filled. -/
+action times the vector of the gluino. The occupied subspace at `babyM` is the positive spectral subspace
+of the Hermitian Wilson operator. See `Paper.Occupied.positive_modes` and `Paper.Occupied.bare_projection`. -/
 def bareDensity (P : Setting) {n : ℕ+} (β t : ℝ) (V : GaugeConfig (Scree.mid n P.block)) : Phys (Scree.mid n P.block) :=
   if ∀ p, SU.group.chord (Lattice.faceValue V p) ≤ t then
     Complex.exp (-((β*basicP P.K.top.clip V : ℝ) : ℂ)) • Spire.changeM P.U V babyM else 0

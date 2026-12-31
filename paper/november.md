@@ -13,7 +13,7 @@ subsequent estimate that uses the claim.
 | 116.2, plaquette action | The sixth-order vanishing holds in the source variables. The target uses the direct Wilson factor. |
 | 116.3, Wilson gap | The same argument works with explicit constants and either one or two links per hop. |
 | 116.4, local expansions | Row, column and site sums converge at a common positive rate, including fixed orders of link differentiation. |
-| 116.5 and (116.10)–(116.11), pairing | The SU(5) congruence works. Its phase prescription is unnecessary for the real adjoint. The Pfaffian sign requires a separate proof. |
+| 116.5 and (116.10)–(116.11), pairing | The SU(5) congruence works. Its phase prescription is unnecessary for the real adjoint. The [signed identity](occupied.md) also fixes the phase through a zero. |
 | 117.1–117.4, [occupied phase](frames.md) | The conditional frame law, the unsquared Pfaffian transition and its local derivative work at the stated small curvature. The adjoint has a fixed pairing. |
 
 ## Color and masses
@@ -293,7 +293,9 @@ The adjoint calculation uses
 
 [The ordered identity](fock.md) starts with the positive spectral
 projection. It gives the full source polynomial, including its value at
-zero modes. [The reflection calculation](reflection.md) checks both
+zero modes. The [adjoint proof in Lean](occupied.md) tracks the kernel,
+the two seams and the color congruence through the ordered integral.
+[The reflection calculation](reflection.md) checks both
 crossings and the sign of the finite-time expression. It also gives
 a two-background example in which dividing the Gram kernel by a
 field-dependent scalar would require a separate proof.

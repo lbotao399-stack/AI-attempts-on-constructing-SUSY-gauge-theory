@@ -2,6 +2,10 @@
 
 [November §§116–118, pp. 932–942](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=932) · [Gluino integral](sources.md) · [Exact examples](check_fock.py)
 
+[The proof in Lean](occupied.md) starts from the raw field and uses right
+Grassmann derivatives. The calculation below starts from the doubled
+field and integrates out the auxiliary pairs.
+
 The occupied **vector** has norm one for real adjoint matter. Its matrix
 element against the reference state can be zero. The distinction matters
 when an insertion fills a zero mode.

@@ -15,9 +15,14 @@ and [which November inputs occur in Step 2](../paper/november.md#how-to-replay-t
 12 and 13 treat a different weight. Compare the hard threshold and
 filled vector in `bareDensity` with the smooth plaquette cutoff and
 Berezin integral in [Target.lean](overlay/Paper/Target.lean).
-The [attempted build](../paper/reviews/40d-unchanged-closure-revalidation.md)
-did not verify the five ports. Even a successful build would still
-require comparing the two field integrals with sources.
+The [initial projection](overlay/Paper/ColorBasis.lean) fills positive
+modes. See the [correction to the article](../paper/occupied.md).
+[The ordered source identity](overlay/Paper/ConeWord.lean) keeps
+the target gauge weight. The [sharp version](overlay/Paper/HardRoof.lean)
+keeps the closed plaquette set of the flow, including its boundary.
+The [earlier build](../paper/reviews/40d-unchanged-closure-revalidation.md)
+did not verify the five ports. Comparing the hard and smooth weights
+along a common trajectory requires a separate estimate.
 
 [Step 4](overlay/Paper/Step04.lean) uses a period divisible by $2B$,
 a sufficiently large $B$ and a small plaquette cap depending on $B$.

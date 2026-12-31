@@ -117,6 +117,50 @@ SUPPLEMENT = {
     "GramZero": "Occupied.zero_of_trace Occupied.onto Occupied.nonsingular",
     "GramDet": "Occupied.corner Occupied.inverse_corner Occupied.det_eq",
     "GramOverlap": "Occupied.plus_sq Occupied.plus_star Occupied.split Occupied.rank_balance Occupied.gram Occupied.free",
+    "ColorBasis": ("Occupied.basis_det Occupied.basis_bilinear Occupied.color_pair "
+                   "Occupied.color_action Occupied.coordinates Occupied.spin_pair "
+                   "Occupied.wilson_kernel Occupied.occupied Occupied.same_distance Occupied.same_band "
+                   "Occupied.fine_occupied Occupied.positive_modes"),
+    "PfSign": ("Occupied.restrict_pf Occupied.compressed_pos Occupied.quant_pos "
+               "Occupied.root_intertwines Occupied.compressed_pair Occupied.reference_component "
+               "Occupied.unbalanced Occupied.signed_vacuum Occupied.pair_norm"),
+    "OccupiedVacuum": ("Occupied.positive_pair Occupied.upper_color Occupied.transport_pair "
+                       "Occupied.transport_det Occupied.transport_split Occupied.occupied_vacuum "
+                       "Occupied.fine_vacuum"),
+    "Seam": ("Occupied.seam_sign Occupied.seam_spin Occupied.seam_hop Occupied.seam_overlap "
+             "Occupied.seam_det Occupied.seam_word Occupied.seam_mass"),
+    "ConeVacuum": ("Occupied.bare_projection Occupied.cone_vacuum Occupied.smooth_cone "
+                   "Occupied.gauge_vacuum Occupied.gauge_positive Occupied.gauge_expectation"),
+    "SourceRecursion": ("Occupied.integral_unique Occupied.slope_skew Occupied.gaussian_top "
+                        "Occupied.source_recursion Occupied.derivative_change Occupied.source_change"),
+    "RawField": ("Occupied.anti_add Occupied.mixed_row Occupied.row_put Occupied.raw_put "
+                 "Occupied.raw_anti Occupied.raw_sq Occupied.raw_gen Occupied.raw_deriv "
+                 "Occupied.raw_swap Occupied.line_fixed Occupied.row_vec Occupied.ket_rows "
+                 "Occupied.right_rows Occupied.left_rows Occupied.creation_part Occupied.fock_recursion "
+                 "Occupied.adjoint_row Occupied.top_bra Occupied.pair_inner Occupied.independent_top "
+                 "Occupied.top_right Occupied.ordered_pair"),
+    "OccupiedWord": ("Occupied.pair_real Occupied.pair_square Occupied.inverse_pair "
+                     "Occupied.source_matrix Occupied.spin_source Occupied.reference_source "
+                     "Occupied.overlap_source Occupied.reference_filled Occupied.occupied_word"),
+    "ConeWord": ("Occupied.raw_relabel Occupied.word_relabel Occupied.cone_word Occupied.fine_word "
+                 "Occupied.weighted_word Occupied.word_integrable Occupied.lattice_word "
+                 "Occupied.word_expectation"),
+    "FramePhase": ("Occupied.frame_independent Occupied.exp_one Occupied.log_on_path Occupied.log_zero "
+                   "Occupied.song_zero Occupied.chant_eq"),
+    "HardWeight": ("Occupied.masked_integrable Occupied.masked_vacuum Occupied.masked_vacuum_integrable "
+                   "Occupied.masked_positive Occupied.hard_data Occupied.hard_integral"),
+    "HardSet": ("Occupied.chord_size Occupied.chord_face Occupied.hard_condition Occupied.hard_closed "
+                "Occupied.hard_neighborhood Occupied.hard_guard"),
+    "ChangeInitial": ("Occupied.hum_zero Occupied.candle_zero Occupied.change_sized "
+                      "Occupied.change_initial Occupied.change_word Occupied.change_vacuum"),
+    "GaugePrior": ("Occupied.continuous_toE Occupied.continuous_ofE Occupied.push_haar "
+                   "Occupied.push_prior Occupied.integral_prior Occupied.integrable_prior"),
+    "BareWord": ("Occupied.initial_eq Occupied.initial_word Occupied.initial_vacuum "
+                 "Occupied.hard_regular Occupied.hard_continuous Occupied.initial_integrable "
+                 "Occupied.initial_positive Occupied.initial_integral Occupied.initial_denominator "
+                 "Occupied.initial_quotient"),
+    "HardRoof": ("Occupied.hard_flags Occupied.unchanged Occupied.roof_guard Occupied.labels_integral "
+                 "Occupied.roof_positive Occupied.roof_word"),
     "ReflectionBounds": "ReflectionTest.rows ReflectionTest.numerical ReflectionTest.alternating",
     "ReflectionMatrix": "ReflectionTest.signed_row ReflectionTest.negative ReflectionTest.stable ReflectionTest.rescale",
     "TwoGridWave": "Wave.zero Wave.transverse Wave.normalized Wave.limit",

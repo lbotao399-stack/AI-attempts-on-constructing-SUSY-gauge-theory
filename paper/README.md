@@ -1,6 +1,6 @@
 # Referee-readiness score
 
-[Current score](STATUS.md) · [Article](main.pdf) · [Longer derivations](details.pdf) · [Source map](SOURCE-MAP.md) · [Lean dictionary](dictionary.md)
+[Current score](STATUS.md) · [Article](main.pdf) · [Wilson sign correction](occupied.md) · [Longer derivations](details.pdf) · [Source map](SOURCE-MAP.md) · [Lean dictionary](dictionary.md)
 
 **What could a referee check today?** The proof receipt covers Steps
 01–04, 06, 07, 11 and 24. [Two kernels](verification.md) checked
@@ -26,6 +26,8 @@ same two-link hops and positive Berezin exponent as the article.
    generator. Its [vacuum is strictly positive](auxiliary.md) at
    every positive evolution time for every real comparison mass.
    [Passing to the filled state](fock.md) changes the gauge weight.
+   [Which Wilson modes are filled?](occupied.md) Check the positive
+   projection, the two color bases and the seam on every insertion.
    A [negative reflected norm](reflection-test.md)
    rules out exact positivity on all gauge-invariant link polynomials
    at each fixed even period $N\ge4$ and sufficiently large $\beta$.
