@@ -1,0 +1,19 @@
+# Original H500 owner of the literal changed MID regions
+
+Exact donor `ActualComparisonHybridRegionComponents432` defines actualMidChangedRegionGraph432 on C, where C is the original assigned changed-link set, even if individual numeric X and Vs values happen to agree. Adjacent links share a genuine endpoint or occur in one genuine original physical plaquette. The order of actual components remains the original priority equivalence. Neither this proof nor the conductance bound replaces C by {X≠Vs}.
+
+## 1. Exact original stencil union and owners
+
+The original Integrand Regions(1) construction assigns every declared potential-change stencil link to a true typed seed (fine flagged plaquette, noise/bond discrepancy, output bad flag); its complete default/repair/predictor dependencies must be retained. Let S be exactly these selected seeds, and C_s the literal stencil roster of each s, so C is their original union. If a link is declared by s and t, its projected MID root lies in both original H500 halos (strict margin below). Thus either s=t or the original mixedPackingGraph944 has edge s—t, by non-disjointness of the halos; the original connected-component owner is independent of the choice of seed. This is the actual seed graph, not the changed MID region graph or the physical joined component graph.
+
+## 2. Centered quotient Lipschitz and exact adjacency anchors
+
+For a cyclic MID coordinate x represented in 0,…,N−1, exact nativeCenteredParentVal gives π(x)=floor((x+(L−1)/2)/L) mod M, N=LM. The translated source cut has no effect on a lifted displacement d. Choose x and y congruent to x+d mod N. The output quotient difference modulo M is the integer
+floor((x+(L−1)/2+d)/L)−floor((x+(L−1)/2)/L).
+This follows because adding an integral multiple of N shifts the floor quotient by an integral multiple of M, even for negative d. If |d|≤D, this difference is bounded in magnitude by ceil(D/L), by monotonicity and comparing d with ±L ceil(D/L). Therefore native coarse sup distance ≤ceil(D/L). In particular a MID offset with sup length ≤1 projects to coarse sup distance ≤1. The same reasoning works on first hard-fine parent with the exact offset N*2−1 and divisor2, then native centered parent; the actual compound parent is not floor(x/(2L)) without shift.
+
+For a stored positive MID link e=(x,i), form A(e) from both literal endpoints and the base of every actual plaquette containing e (only for the owner adjacency witness; not a new numeric read). If e belongs to the plaquette based at z in directions i,j, its stored root is z or z+unitStep i or z+unitStep j, as follows from actualMidPlaquetteStoredLinks432; this is also true of j=i degenerate case. Therefore every A(e) point has MID sup distance ≤1 from x. The exact original changed-region adjacency e~f has an actual common A(e)∩A(f) point: shared endpoint or shared plaquette base.
+
+If for each actual declared stencil link e of true s the root is within fixed R_j of one projected typed incident site of s, then every point of π(A(e)) is within R_j+1 of that incident site. Delayed scale ensures R_j+1≤500b, with R_j depending only on the actual fixed complete finite repair/predictor/instruction stencil geometry, not on torus size. Hence the actual common anchor π(A(e)∩A(f)) lies in both original H500 halos for adjacent stencil links. One original owner is constant along the actual region graph path. Even if the chosen region order changes, this owner equality is unchanged.
+
+No change to original adjacency, underlying typed seed roster or numerical hybrid law. The complete actual finite stencil parser (with all failed tests, negative priority, both hard halves, original coarse crossing and predictor route reads) and its literal root R_j bound remain the input. It is not supplied by an arbitrary filled halo, nor inferred only from a detected numerical mismatch. Source files preserve these hypotheses. No native replay, full hIso or score.
