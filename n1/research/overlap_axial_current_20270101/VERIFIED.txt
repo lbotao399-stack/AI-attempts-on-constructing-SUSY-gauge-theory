@@ -1,0 +1,83 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 41 TrialShift source and object pairs
+PASS 32 VacuumShare source and object pairs
+PASS 36 PressureRatio source and object pairs
+PASS 45 SparseRunning source and object pairs
+PASS 42 ChargedWave source and object pairs
+PASS 25 MassScalar source and object pairs
+PASS 23 TraceSpin source and object pairs
+PASS 17 LatticeSymm source and object pairs
+PASS 133 original fit and local reset modules
+checked AxialCurrent.Data 2
+checked AxialCurrent.Weight 2
+checked AxialCurrent.Euler 3
+checked AxialCurrent.Radial 2
+checked AxialCurrent.Before 2
+checked AxialCurrent.Inputs 1
+checked AxialCurrent.Mirror 1
+checked AxialCurrent.Tensor 5
+checked AxialCurrent.Detector 3
+checked AxialCurrent.Moving 2
+new AxialCurrent.Early
+checked AxialCurrent.Early 2
+checked AxialCurrent.Columns 3
+checked AxialCurrent.Ordinary 3
+checked AxialCurrent.Difference 4
+checked AxialCurrent.Transport 3
+checked AxialCurrent.WeightZero 1
+checked AxialCurrent.Contract 5
+checked AxialCurrent.Mixed 5
+checked AxialCurrent.Project 3
+checked AxialCurrent.Spin 3
+checked AxialCurrent.Pencil 6
+checked AxialCurrent.Polarize 1
+checked AxialCurrent.Top 3
+checked AxialCurrent.Alternating 3
+checked AxialCurrent.Coefficient 3
+checked AxialCurrent.Active 3
+checked AxialCurrent.Recovery 1
+new AxialCurrent.Restore
+checked AxialCurrent.Restore 2
+new AxialCurrent.Previous
+new AxialCurrent.Programme
+checked AxialCurrent.Previous 3
+checked AxialCurrent.Programme 2
+new AxialCurrent.Existence
+checked AxialCurrent.Existence 4
+new AxialCurrent.Final
+checked AxialCurrent.Final 4
+new Joint
+PASS 90 individual and joint reports
+new Scope
+PASS retained projections and programmes. Same theories, selections and names.
+leaves massless: 24 -> 24, one inner multiplet change
+leaves programme: 25 -> 25, one inner multiplet change
+PASS ThreeT 3 -> 2, level checked on the built theory
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+algebra dependency check passed, 54960 constants
+early dependency check passed, 63336 constants
+previous dependency check passed, 63347 constants
+transport dependency check passed, 26880 constants
+highest dependency check passed, 37703 constants
+measured dependency check passed, 50649 constants
+columns dependency check passed, 69135 constants
+axial dependency check passed, 74938 constants
+AxialCurrent.final_of_open_dotted dependency check passed, 95378 constants
+AxialCurrent.final_of_massless_dotted dependency check passed, 95400 constants
+AxialCurrent.final_of_open_averaged_dotted dependency check passed, 95421 constants
+AxialCurrent.final_of_massless_averaged_dotted dependency check passed, 95443 constants
+kernel input 90 roots, 95589 constants
+kernel accepted 90 roots, axioms #[propext, Classical.choice, Quot.sound]
+PASS 32 modules with identical sources, objects and reports
