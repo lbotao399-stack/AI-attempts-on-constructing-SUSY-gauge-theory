@@ -109,3 +109,56 @@ These results do not establish reflection positivity for the signed
 overlap lattice action. The finite cutoff, the four antiperiodic seams
 and the continuum limit are distinct issues. The theorem concerns the
 ordered limit and does not impose reflection positivity at every cutoff.
+
+## Converse and signed finite tests
+
+[reflection_iff](ChargeLimit/ReflectionIff.lean) upgrades the first implication
+to an equivalence for every table satisfying the envelope. Start with the
+positive boundary form. At a common frequency cutoff replace each compact
+Euclidean letter by its [wave test](ChargeLimit/CutoffMoment.lean).
+The same sequence of letter maps works for all words. At each cutoff
+reflection becomes ordinary complex conjugation by
+[waveTest_reflect](ChargeLimit/ReflectedWave.lean). The
+[wave limit](ChargeLimit/SpectralWaves.lean) removes the cutoff by
+continuity on a compact set. The [adjoint recursion](ChargeLimit/ReflectedWaves.lean)
+preserves strict ordering at each step and gives convergence entry by entry.
+Every finite quadratic form is consequently a limit of nonnegative ones.
+
+For a convergent lattice sequence with the envelope,
+[lattice_positive_iff](ChargeLimit/LimitReflection.lean) is an equivalent
+criterion involving only the finite signed integrals. For each fixed test
+family and coefficient vector and each $\delta>0$, eventually the real
+part of its reflected form is at least $-\delta$ and the imaginary part
+has absolute value at most $\delta$. No uniformity in the test is required.
+
+## What remains on the vacuum row
+
+For the [canonical scheme](ASSEMBLY.md) the plaquette signs imply
+[antisymmetry](ChargeLimit/LimitAntisymmetry.lean) on the decoded words.
+The time factors are retained when passing to the boundary.
+A nonzero short-distance pair gives [eventual nonzero denominators](ChargeLimit/LimitUnit.lean)
+and hence unit empty moment. Separate tempered linearity follows from
+the envelope. Total frequency gives
+[translation invariance](ChargeLimit/CommonTranslation.lean).
+The article's [spinor](ChargeLimit/MajoranaMotion.lean) and
+[full covariance matrices](ChargeLimit/AdjointMotion.lean) respect the
+Majorana involution. [VacuumMotion](ChargeLimit/VacuumMotion.lean)
+lifts covariance of a single row to the entire Gram form.
+[CompactExchange](ChargeLimit/CompactExchange.lean) requires graded
+exchange only on compact products and preserves spacelike separation
+while removing cutoffs.
+
+[scheme_checks_iff](ChargeLimit/SchemeChecks.lean) assumes a canonical
+regulator array. With the sampled convergence and envelope tests, the
+following conditions are equivalent to local moments on the decoded list.
+
+* The signed denominators eventually do not vanish.
+* The reflected finite tests above pass.
+* The vacuum row is Lorentz invariant and has compact graded exchange.
+
+The [assembly theorems](ChargeLimit/ReflectedConstruction.lean) add
+projected bounds and either the countable fixed-triple Ward test or
+the common finite fits. In particular `Sampled.from_comparison` takes
+the short-distance comparison on the regulators and the common fits.
+It yields `Paper.SuperYangMills`, deriving normalization from the comparison.
+The equivalences for essentially bounded laws are specific to that class.

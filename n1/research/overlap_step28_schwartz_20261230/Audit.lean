@@ -253,6 +253,18 @@ open ChargeLimit.Physical
 #check ChargeLimit.GNS.MomentumCuts.spectrum
 #check ChargeLimit.GNS.LocalMoments.spectral_iff
 #check ChargeLimit.Reconstruction.Envelope.spectral
+#check ChargeLimit.Reflection.reflection_iff
+#check ChargeLimit.Reflection.lattice_positive_iff
+#check ChargeLimit.Physical.Frames.conjugation_covariance
+#check ChargeLimit.GNS.Positive.invariant_iff
+#check ChargeLimit.Reconstruction.Envelope.translations
+#check ChargeLimit.Reconstruction.Envelope.invariant_iff
+#check ChargeLimit.Coordinates.canonical_antisymmetric
+#check ChargeLimit.Ordered.EuclideanEstimates.normalized
+#check ChargeLimit.Reconstruction.scheme_checks_iff
+#check ChargeLimit.Reconstruction.scheme_bounded_iff
+#check ChargeLimit.Reconstruction.scheme_charged_iff
+#check ChargeLimit.Reconstruction.Sampled.from_comparison
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -489,6 +501,18 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.GNS.MomentumCuts.spectrum
 #print axioms ChargeLimit.GNS.LocalMoments.spectral_iff
 #print axioms ChargeLimit.Reconstruction.Envelope.spectral
+#print axioms ChargeLimit.Reflection.reflection_iff
+#print axioms ChargeLimit.Reflection.lattice_positive_iff
+#print axioms ChargeLimit.Physical.Frames.conjugation_covariance
+#print axioms ChargeLimit.GNS.Positive.invariant_iff
+#print axioms ChargeLimit.Reconstruction.Envelope.translations
+#print axioms ChargeLimit.Reconstruction.Envelope.invariant_iff
+#print axioms ChargeLimit.Coordinates.canonical_antisymmetric
+#print axioms ChargeLimit.Ordered.EuclideanEstimates.normalized
+#print axioms ChargeLimit.Reconstruction.scheme_checks_iff
+#print axioms ChargeLimit.Reconstruction.scheme_bounded_iff
+#print axioms ChargeLimit.Reconstruction.scheme_charged_iff
+#print axioms ChargeLimit.Reconstruction.Sampled.from_comparison
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -625,5 +649,8 @@ run_cmd do
   checkInput env `ChargeLimit.Coordinates.Grid.Absolute true
   checkInput env `ChargeLimit.Reflection.ReflectionPositive true
   checkInput env `ChargeLimit.GNS.MomentumCuts true
+  checkInput env `ChargeLimit.Reflection.AsymptoticReflection true
+  checkInput env `ChargeLimit.Reconstruction.RowChecks true
+  checkInput env `ChargeLimit.Reconstruction.SchemeChecks true
 
 end ChargeLimitAudit

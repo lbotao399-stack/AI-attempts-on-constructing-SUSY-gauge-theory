@@ -109,6 +109,9 @@ INPUTS = (
     "ChargeLimit.Coordinates.Grid.Absolute",
     "ChargeLimit.Reflection.ReflectionPositive",
     "ChargeLimit.GNS.MomentumCuts",
+    "ChargeLimit.Reflection.AsymptoticReflection",
+    "ChargeLimit.Reconstruction.RowChecks",
+    "ChargeLimit.Reconstruction.SchemeChecks",
 )
 
 
