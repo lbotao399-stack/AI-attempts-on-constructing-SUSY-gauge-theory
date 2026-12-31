@@ -36,6 +36,8 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `PointsFromWords`, `LabelsFromPeriods`, `RootFromWords` (`Statements/PointsFromWords.lean`, `Statements/LabelsFromPeriods.lean`) | `Paper.SuperYangMills` follows from the smeared correlations at fixed periods, their translation law and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/PointsFromWords.lean`, `TargetReconstruction/LabelsFromStress.lean`, `TargetReconstruction/PeriodicLimit.lean`, `TargetReconstruction/WordInputs.lean` |
 | `MomentumFromLower` (`Statements/MomentumFromLower.lean`) | the smeared translation law for all labels follows from the law for a subspace of labels and an approximation property of that subspace | 17 | `TargetReconstruction/MomentumFromLower.lean` |
 | `AlgebraFromLower` (`Statements/AlgebraFromLower.lean`) | the algebra of the two variations for all labels follows from the algebra for a subspace of labels, the approximation property of that subspace and the flux for all labels | 23(a), 27(a), 30(b) | `TargetReconstruction/AlgebraFromLower.lean` |
+| `NullFromLower` (`Statements/NullFromLower.lean`) | a field that is zero beside words of a subspace of labels is zero beside all words, by the approximation property of that subspace | – | `TargetReconstruction/NullFromLower.lean` |
+| `RootFromLower` (`Statements/LowerInputs.lean`), conditional | the target from `LowerInputs`: the exact laws beside finitely many labels and one density estimate | – | `TargetReconstruction/LowerInputs.lean` |
 | `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | `TargetReconstruction/Root.lean` |
 | `SectorWard`, `InputsFromWard` (`Statements/WardInputs.lean`) | the clauses on the charges in `Inputs` follow from one Ward identity for the Euclidean correlations of the average and the limits of the currents | 21(b), 27–29 | `TargetReconstruction/WardInputs.lean` |
 | `WardFromFlux` (`Statements/FluxInputs.lean`) | the Ward identity and the limits of the currents in `WardInputs` follow from the flux around one field and one vacuum value | 27(a), 28, 30(a) | `TargetReconstruction/FluxInputs.lean` |
@@ -375,3 +377,15 @@ The clauses `LabelLaws.algebra` and `LabelLaws.algebra_zero` are asked for all l
 * The derivative of the word is moved to the other fields by translation invariance. Then no operation acts on the word inside the surfaces, and `Approximated` replaces one field by words with labels in `M`.
 
 The hypotheses are open for the fields of the notes. The flux clause is used for all labels and stays an estimate of its own. For `M = ⊤` nothing is gained. So the theorem is conditional, and no step is finished by it.
+
+## `LowerInputs`: the exact laws beside finitely many labels
+
+```lean
+theorem TargetReconstruction.nullFromLower : NullFromLower
+theorem TargetReconstruction.superYangMills_of_lowerInputs : Nonempty LowerInputs → Paper.SuperYangMills
+```
+
+`LowerInputs` is `WordInputs` with a finite-dimensional space `M` of labels. Seven clauses that `WordInputs` asks beside all labels (the translation law, the algebra in two clauses, the conservation of the supercurrent, the two variations of the bilinears, the curl in the variation of the supercurrent) are asked beside words of `M` only, together with one estimate, `Approximated W M`.
+
+* It is an exchange, and no step is finished by it: neither the laws on `M` nor `Approximated` is proved for the fields of the notes.
+* The flux of the supercurrent and of the angular current (`flux.flux`, `variation.spin`) stay clauses for all labels.
