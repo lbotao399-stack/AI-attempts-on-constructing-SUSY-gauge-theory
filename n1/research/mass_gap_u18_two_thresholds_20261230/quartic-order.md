@@ -133,7 +133,10 @@ to words containing some $(V,f)$ with a supported index $\gamma$
 such that $V\notin\mathrm{Label.dim}(12+2|\gamma|)$ and
 $R_{iN}(V)_\gamma\notin\mathrm{polyDim}(12)$. This is a condition
 on the coefficient at that cutoff. It retains all original bounds,
-separations and quantifiers. Higher coefficients remain open.
+separations and quantifiers. Higher coefficients remain open
+for this prescription. [Grouped derivatives](grouped-derivatives.md)
+give a different correction and a sufficient support condition on
+the ordinary coefficients at all weights.
 
 [check_contacts.py](check_contacts.py) tests two-step returns,
 odd winding, the color projection and the singlet-square obstruction.

@@ -1,8 +1,8 @@
 # Reproduction and trust boundary
 
 **Draft status, 31 December 2026 UTC.** The source checks and
-finite calculations cover 412 selected-sector modules and
-1,730 requested local reports. The 1,569 modules needed for the
+finite calculations cover 428 selected-sector modules and
+1,793 requested local reports. The 1,585 modules needed for the
 compact application compiled with Lean 4.19.0 at `--trust=0`
 in an incremental build with source and transitive dependency
 checks. The complete verification below is pending.
@@ -20,11 +20,23 @@ original whole-Mathlib imports is the reference check.
 
 For diagnosis, with that standalone check set aside, the reader
 rebuilt the contract apart with identical object bytes and produced
-1,921 individual and 9,845 aggregate reports with only the three
+1,984 individual and 9,845 aggregate reports with only the three
 permitted axioms. The charge traversal covered 65,486 constants,
 including the Lorentz shears and the single closed kernel, without
-using a gap theorem. These observations do not count as a passing
-verifier run. An earlier compiled reader exhausted the stack during
+using a gap theorem. The earlier revision `ec01833f5` passed
+empty-kernel replay under this reduced diagnostic, including the
+conditional claim, 104,865 constants and 1,909 individual reports.
+These observations do not count as a passing verifier run.
+
+In the first diagnostic of the grouped prescription, the reader
+defined its dependency check without invoking it. The corrected
+traversal passed separately on the same objects, with 44,453 input
+constants and 101,796 proof constants. The source check now compares
+declared and invoked checks. At runtime the driver requires every
+named traversal to report exactly once. The replay with all these
+checks together is pending.
+
+An earlier compiled reader exhausted the stack during
 the reverse dependency traversal. The current search records a
 vertex when it is enqueued and runs separately from the loader.
 An earlier direct proof also used a bundled result that mentioned a
@@ -79,7 +91,7 @@ and `SlopeSelection.endpoints` directly.
 
 The source check runs the finite calculations, including the current,
 charge domain, projected comparison, zero-list, ordinary-contact,
-quartic and rational-window tests. It does not compile Lean.
+quartic, grouped-derivative and rational-window tests. It does not compile Lean.
 
 ```sh
 python3 -I -B -W error check_review.py
@@ -228,7 +240,11 @@ that supply them.
 The other traversals check the current, moment, zero-list,
 calibrated and projected alternatives, the charge product domains,
 and the use of the actual coefficient correction in the ordered
-programme. The rational-pair application must include the direct
+programme. For the grouped option the traversal requires axial
+cancellation, the graded deletion recursion, the site and polynomial
+identities, the coefficient estimate and the centered comparison.
+Its input must avoid the residual contact or full contact assumption.
+The rational-pair application must include the direct
 ratio derivative, sign transfer, slope selection and actual registry.
 Its family input may not mention the energy or its limiting estimates.
 The proof must avoid both the old growth supplier and the finite

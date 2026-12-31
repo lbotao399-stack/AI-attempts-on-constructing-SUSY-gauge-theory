@@ -7,8 +7,8 @@ These checks do not test any asymptotic correlation estimate.
 
 from collections import Counter
 from functools import lru_cache
-from itertools import product
-from math import prod
+from itertools import permutations, product
+from math import comb, prod
 
 
 def require(test, label):
@@ -40,14 +40,16 @@ def link(x, mu):
 
 
 @lru_cache(maxsize=None)
-def row(n, x, a, mu):
+def row(n, x, a, mu, flat=False):
     y, z = (shifted(n, x, mu, j) for j in (1, -1))
     # The seam belongs to the start of the directed link. At n = 2
     # forward and backward entries must be added at the same site.
     out = Counter()
     for b in colors:
-        out[y, b] += (-1 if x[mu] == n-1 else 1) * link(x, mu)[a][b]
-        out[z, b] -= (-1 if z[mu] == n-1 else 1) * link(z, mu)[b][a]
+        front = (den//2)*(a == b) if flat else link(x, mu)[a][b]
+        back = (den//2)*(a == b) if flat else link(z, mu)[b][a]
+        out[y, b] += (-1 if x[mu] == n-1 else 1) * front
+        out[z, b] -= (-1 if z[mu] == n-1 else 1) * back
     return out
 
 
@@ -207,6 +209,130 @@ def quartic():
     return checked, active, rotated
 
 
+def chain(n, x, a, steps, flat=False):
+    # Integers with common denominator den ** len(steps).
+    values = {(x, a): 1}
+    for mu in steps:
+        following = Counter()
+        for (site, color), coeff in values.items():
+            if coeff:
+                collect(following, coeff, row(n, site, color, mu, flat))
+        values = following
+    return values
+
+
+def block_price(left, right):
+    # In the returning paths the number of forward steps equals
+    # the number of backward ones. Transposition supplies the extra sign.
+    price = 1
+    for a, b in zip(left, right):
+        m = a+b
+        if m % 2:
+            return 0
+        price *= (-1)**(m//2+b) * comb(m, m//2) * (den//2)**m
+    return price
+
+
+def contract(left, right):
+    return sum(c * right.get(j, 0) for j, c in left.items())
+
+
+def long_transport():
+    x = (0, 0, 0, 0)
+    count = active = 0
+    for order in permutations(directions):
+        for left, right in (
+                ((1, 0, 2, 1), (1, 2, 0, 1)),
+                ((3, 1, 0, 0), (1, 3, 0, 0)),
+                ((0, 1, 1, 1), (2, 1, 1, 1)),
+                ((1, 0, 1, 2), (1, 2, 3, 0)),
+                ((2, 2, 0, 2), (0, 0, 2, 0)),
+                ((3, 2, 1, 0), (1, 1, 1, 1)),
+                ((1, 1, 1, 2), (1, 1, 1, 2))):
+            # Each coordinate has fewer than five total steps.
+            # Many combined lengths exceed the side of the torus.
+            price = block_price(left, right)
+
+            def matrix(lengths):
+                ds = tuple(mu for mu in order for _ in range(lengths[mu]))
+                return [chain(5, x, a, ds) for a in colors]
+
+            f, g = matrix(left), matrix(right)
+            for a, b in product(colors, repeat=2):
+                v = contract(f[a], g[b])
+                require(v == price*(a == b), "blocks and seams")
+                count += 1
+                active += int(v != 0)
+    for k in range(11):
+        for l in range(11-k):
+            f = chain(11, x, 0, (3,)*k)
+            g = chain(11, x, 0, (3,)*l)
+            require(contract(f, g) == block_price([k], [l]), "long axial return")
+            count += 1
+    # Reversing one of two different directions brings back a loop.
+    # Summing colors keeps that dependence in the gauge singlet.
+    f = [chain(5, x, a, (0, 1)) for a in colors]
+    g = [chain(5, x, a, (1, 0)) for a in colors]
+    contrast = sum(contract(f[a], f[a])-contract(f[a], g[a]) for a in colors)
+    require(contrast == 3842688, "plaquette in the reversed pair")
+    for a in colors:
+        require(chain(5, x, a, (0, 1), flat=True) == chain(5, x, a, (1, 0), flat=True),
+                "commuting flat transport")
+    # A three-step return around one cycle is outside the strict bound.
+    require(any(chain(3, x, a, (0,)*3).get((x, b), 0) for a, b in product(colors, repeat=2)),
+            "axial winding at equality")
+    return count, active, contrast
+
+
+def graded_insert(w, scale):
+    # The free-algebra recursion, with None for a scalar curvature
+    # factor. No division, sorting or exterior cancellation is used.
+    terms = Counter({(): 1})
+    for a in reversed(w):
+        new = Counter()
+        for u, c in terms.items():
+            collect(new, c, {(a,)+u: 1})
+            if a is not None:
+                sign = 1
+                for j, b in enumerate(u):
+                    if b is not None:
+                        pair = sign * spin(a, b)
+                        if pair:
+                            collect(new, c*scale*pair, {u[:j]+u[j+1:]: 1})
+                        sign *= -1
+        terms = new
+    return terms
+
+
+@lru_cache(maxsize=None)
+def recursive_order(w, scale):
+    if not w:
+        return Counter({(): 1})
+    a, tail = w[0], w[1:]
+    out = Counter({(a,)+q: c for q, c in recursive_order(tail, scale).items()})
+    if a is not None:
+        for j, b in enumerate(tail):
+            if b is not None and spin(a, b):
+                m = sum(x is not None for x in tail[:j])
+                collect(out, -scale*(-1)**m*spin(a, b),
+                        recursive_order(tail[:j]+tail[j+1:], scale))
+    return out
+
+
+def higher_words():
+    words = list(product((0, 3, 6, 9), repeat=5))
+    words.extend([(0, None, 3, 6, 9, 0, None, 3), (0, 3)*6,
+                  (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11),
+                  (None, 0, None, 3, 9, None, 6, 10, 7, 9, 6, None)])
+    for w in words:
+        for scale in (1, 27):
+            result = Counter()
+            for u, coeff in graded_insert(w, scale).items():
+                collect(result, coeff, recursive_order(u, scale))
+            require(result == Counter({w: 1}), "higher free-algebra comparison")
+    return 2*len(words)
+
+
 if __name__ == "__main__":
     total = transport()
     count = algebra()
@@ -215,3 +341,6 @@ if __name__ == "__main__":
     four, changed, turns = quartic()
     print(f"PASS {four} ordered quartic words and inverse transforms, "
           f"{changed} nonzero free corrections, {turns} adjoint rotations")
+    paths, live, contrast = long_transport()
+    print(f"PASS {paths} block products, {live} nonzero entries across the 24 axis orders, "
+          f"singlet contrast {contrast}/{den**4}, {higher_words()} higher words")

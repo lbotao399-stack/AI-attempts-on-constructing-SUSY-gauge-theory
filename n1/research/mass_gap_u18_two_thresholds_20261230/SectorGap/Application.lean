@@ -10,6 +10,7 @@ import SectorGap.ChargedFamily
 import SectorGap.CutoffFamily
 import SectorGap.ProjectedReadings
 import SectorGap.CorrectedWords
+import SectorGap.BlockProgramme
 import SectorGap.PlainFamily
 import SectorGap.WindowFamily
 
@@ -537,7 +538,33 @@ def RatioClaim : Prop :=
         ∃ P : Programme, Fitted s.family a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, SiteMean.Corrected X) →
     Outcome (Energy.cut s.family s.cost_pos s.fits) G s.j 1
 
-theorem conditional_of_ratios : RatioClaim := by
+/-- With the same raw pairs and selections, impose a condition on
+the derivative strings of each ordinary polynomial. There is no
+separate contact estimate at high weights. -/
+def GroupedClaim : Prop :=
+  ∀ (s : BareRunning.Schedule), RatioTest.Inputs s →
+    ∀ {G : ℕ → ℝ → Prop},
+    (∀ n, ∀ᵐ a ∂volume.restrict (Energy.cut s.family s.cost_pos s.fits).I, G n a) →
+    (∀ a ∈ (Energy.cut s.family s.cost_pos s.fits).I, (∀ n, G n a) →
+      ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c),
+      Energy.Choice ((s.family.tr a).sub p c hp hc) →
+      Subtraction.EveryLower s.family s.drive.R a p c hp hc →
+        ∃ P : Programme, Fitted s.family a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, SiteMean.Grouped X) →
+    Outcome (Energy.cut s.family s.cost_pos s.fits) G s.j 1
+
+private theorem ratio_transfer
+    (W : ∀ {P : Programme}, LatticeGap.Xi.Auxiliary P → Prop)
+    (supply : ∀ {P : Programme} (X : LatticeGap.Xi.Auxiliary P) {j l : ℕ},
+      ExplicitLattice P.tr j l → W X → MomentBlueprint X) :
+  ∀ (s : BareRunning.Schedule), RatioTest.Inputs s →
+    ∀ {G : ℕ → ℝ → Prop},
+    (∀ n, ∀ᵐ a ∂volume.restrict (Energy.cut s.family s.cost_pos s.fits).I, G n a) →
+    (∀ a ∈ (Energy.cut s.family s.cost_pos s.fits).I, (∀ n, G n a) →
+      ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c),
+      Energy.Choice ((s.family.tr a).sub p c hp hc) →
+      Subtraction.EveryLower s.family s.drive.R a p c hp hc →
+        ∃ P : Programme, Fitted s.family a p c hp hc P ∧ ∃ X : LatticeGap.Xi.Auxiliary P, W X) →
+    Outcome (Energy.cut s.family s.cost_pos s.fits) G s.j 1 := by
   intro s h G cond rest
   obtain ⟨c,hc,t⟩ := RatioTest.choose h
   let f := Energy.cut s.family s.cost_pos s.fits
@@ -549,12 +576,18 @@ theorem conditional_of_ratios : RatioClaim := by
     have lat := ExplicitLattice.of_massless eq (((s.lattices.explicit a).sub hp hc).sub hq he)
     obtain ⟨P',⟨u,v,hu,hv,r⟩,Y,data⟩ :=
       data_on_selection FreeSamples.samples s.lattices ch (P := P) ⟨q,e,hq,he,eq⟩
-        ((same_blueprint X).mp (SiteMean.corrected X lat w))
+        ((same_blueprint X).mp (supply X lat w))
     have chosen := choice_of_massless r (ch.sub hu hv)
     have sizes := ExplicitLattice.of_massless r (((s.lattices.explicit a).sub hp hc).sub hu hv)
     exact ⟨ha,g,p,hp,P',⟨u,v,hu,hv,r⟩,sizes,chosen,Y,data,registered_of_data chosen data⟩
   have mass := all.mono fun _ ha => ha.2.2.zero
   exact ⟨inhabited_interval all,⟨c,hc,all⟩,mass,on_interval (fam := f) mass⟩
+
+theorem conditional_of_ratios : RatioClaim :=
+  ratio_transfer (fun X => SiteMean.Corrected X) (fun X _ _ => SiteMean.corrected X)
+
+theorem conditional_of_grouped : GroupedClaim :=
+  ratio_transfer (fun X => SiteMean.Grouped X) (fun X _ _ => SiteMean.of_grouped X)
 
 /-- Optional relative panels are interchangeable with raw pairs. -/
 def PanelClaim : Prop :=
@@ -576,6 +609,7 @@ end SectorGap
 
 #print axioms SectorGap.data_on_selection
 #print axioms SectorGap.conditional_of_ratios
+#print axioms SectorGap.conditional_of_grouped
 #print axioms SectorGap.conditional_of_panels
 
 #print axioms SectorGap.conditional_of_corrected

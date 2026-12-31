@@ -424,6 +424,40 @@ def checkCorrection (s : Loaded) (extra : List Name) : IO Unit := do
     unless extra.contains n do refuse s!"missing correction replay root {n}"
   IO.println s!"quartic correction: {tests.size} selected input constants"
 
+def checkGrouped (s : Loaded) (extra : List Name) : IO Unit := do
+  let target := `SectorGap.conditional_of_grouped
+  let some word := s.info[target]? | refuse s!"no {target}"
+  unless (word matches .thmInfo _) && word.type == mkConst `SectorGap.GroupedClaim &&
+      word.levelParams.isEmpty && s.origin[target]? == some app && extra.contains target do
+    refuse "wrong all-weight application or missing kernel replay root"
+  let tests ← closure s.info [`SectorGap.SiteMean.Grouped]
+  for n in [`SectorGap.LocalOrder.Wick.Support, `SectorGap.LocalOrder.Wick.Grouped,
+      `SectorGap.LocalOrder.Blocks.Common, `SectorGap.LocalOrder.Wick.transform,
+      `SectorGap.SiteMean.Setup, `SectorGap.SiteMean.grouped, `SectorGap.SiteMean.GroupedTests,
+      `SectorGap.MomentTest.Single, `SectorGap.Fit.Paired, `SectorGap.PeriodBaire.Moments,
+      `SectorGap.Remaining] do
+    unless tests.contains n do refuse s!"missing all-weight input {n}"
+  for n in [`SectorGap.SiteMean.Corrected, `SectorGap.LocalOrder.Quartic.Residual,
+      `SectorGap.LocalOrder.WithHigh, `LatticeDag.Ordered.ContactIsLower,
+      `SectorGap.MomentBlueprint, `SectorGap.Outcome] do
+    if tests.contains n then refuse s!"all-weight input assumes {n}"
+  let proof ← closure s.info [target]
+  for n in [`SectorGap.LocalOrder.Blocks.advance_pow, `SectorGap.LocalOrder.Blocks.transport,
+      `SectorGap.LocalOrder.Blocks.axis_block, `SectorGap.LocalOrder.Blocks.strip,
+      `SectorGap.LocalOrder.Blocks.contact_chain, `SectorGap.LocalOrder.Blocks.contact_kernel,
+      `SectorGap.LocalOrder.Wick.positions, `SectorGap.LocalOrder.Wick.order_row,
+      `SectorGap.LocalOrder.Wick.action_cons, `SectorGap.LocalOrder.Wick.erase_site_pieces,
+      `SectorGap.LocalOrder.Wick.correct_site, `SectorGap.LocalOrder.Wick.convert_dim,
+      `SectorGap.LocalOrder.Wick.correct_turn, `SectorGap.LocalOrder.Wick.converted_bound,
+      `SectorGap.LocalOrder.Wick.correlations, `SectorGap.LocalOrder.Wick.exact_words,
+      `SectorGap.LocalOrder.Wick.bridge, `SectorGap.SiteMean.of_grouped,
+      `SectorGap.RatioTest.choose, `SectorGap.data_on_selection, `SectorGap.registered_of_data] do
+    unless proof.contains n do refuse s!"missing all-weight step {n}"
+  for n in [`SectorGap.conditional_of_ratios, `SectorGap.SiteMean.corrected,
+      `SectorGap.LocalOrder.Quartic.residual_iff, `LatticeDag.Energy.EnergyGrowth] do
+    if proof.contains n then refuse s!"unwanted dependency in all-weight proof {n}"
+  IO.println s!"grouped derivatives: {tests.size} selected input constants, {proof.size} in proof"
+
 def checkWindows (s : Loaded) (extra : List Name) : IO Unit := do
   let target := `SectorGap.conditional_of_ratios
   let panel := `SectorGap.conditional_of_panels
@@ -710,6 +744,7 @@ def main (args : List String) : IO UInt32 := do
   checkCutoffs s extra
   checkOrdinary s extra
   checkCorrection s extra
+  checkGrouped s extra
   checkWindows s extra
   checkProjected s extra
   let all ← closure s.info (target :: (literals ++ extra))

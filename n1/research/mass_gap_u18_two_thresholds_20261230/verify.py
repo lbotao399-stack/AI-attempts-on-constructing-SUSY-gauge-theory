@@ -499,6 +499,27 @@ RatioTest.interchangeable RatioTest.choose RatioTest.uniform
 Charges.spinor_eq Charges.direction_cut Charges.vacuum_direction Charges.single_kernel
 Charges.square_comm Charges.invariant_kernel Charges.kernel_turn Charges.axis_zero Charges.tilt_lim
 Charges.shear_action Charges.adjacent Charges.full_kernel
+conditional_of_grouped LocalOrder.Blocks.contact_chain LocalOrder.Blocks.contact_box
+LocalOrder.Blocks.contact_kernel LocalOrder.Blocks.common_chains LocalOrder.Blocks.advance_pow
+LocalOrder.Blocks.transport LocalOrder.Blocks.shifted LocalOrder.Blocks.axis_block
+LocalOrder.Blocks.fixed_diffs LocalOrder.Blocks.insert_axis LocalOrder.Blocks.last_power
+LocalOrder.Blocks.strip LocalOrder.Wick.group_allowed LocalOrder.Wick.allowed_fine
+LocalOrder.Wick.allowed_at LocalOrder.Wick.exact_words LocalOrder.Wick.bridge
+LocalOrder.Wick.clean_pieces LocalOrder.Wick.clean_correct LocalOrder.Wick.convert_turn
+LocalOrder.Wick.convert_dim LocalOrder.Wick.rotate_two LocalOrder.Wick.erase_turn
+LocalOrder.Wick.rotated_correct LocalOrder.Wick.correct_turn LocalOrder.Wick.pieces_erase
+LocalOrder.Wick.pieces_build LocalOrder.Wick.cost LocalOrder.Wick.correct_cons
+LocalOrder.Wick.ordered_action LocalOrder.Wick.action_cons LocalOrder.Wick.entry_cost
+LocalOrder.Wick.price LocalOrder.Wick.converted_bound LocalOrder.Wick.coefficients
+SiteMean.grouped_prescription SiteMean.grouped_contact SiteMean.grouped_words SiteMean.of_grouped
+LocalOrder.Wick.scaleBy_word LocalOrder.Wick.scaleBy_coeff LocalOrder.Wick.scaleBy_inv
+LocalOrder.Wick.poly_units LocalOrder.Wick.scaleBy_turn LocalOrder.Wick.erase_site
+LocalOrder.Wick.erase_site_pieces LocalOrder.Wick.build_site LocalOrder.Wick.correct_site
+LocalOrder.Wick.local_field LocalOrder.Wick.smear_expand LocalOrder.Wick.smeared
+LocalOrder.Wick.centered LocalOrder.Wick.correlations LocalOrder.Wick.positions
+LocalOrder.Wick.order_slot LocalOrder.Wick.order_row LocalOrder.Wick.hit_row
+LocalOrder.Wick.finite_lists LocalOrder.Wick.expand_raw LocalOrder.Wick.on_letters
+LocalOrder.Wick.spanning LocalOrder.Wick.remove_cons
 AxisTest.ward_der
 FluxTest.Mean.integrable FluxTest.Mean.price FluxTest.Mean.average
 FluxTest.step_range FluxTest.lag_range FluxTest.Flow.balance
@@ -698,6 +719,16 @@ def independent_source():
            ratios.replace("RatioTest.Inputs s", "RatioTest.WithPanels s") == panels,
            "rational probes change the selected family, interval, programme or conclusion")
     print("PASS rational tests retain both selections on the original cut.", flush=True)
+    grouped = app.split("def GroupedClaim : Prop :=\n", 1)[1].split("\n\n")[0]
+    programme = (HERE / "SectorGap/BlockProgramme.lean").read_text()
+    tests = programme.split("structure GroupedTests ", 1)[1].split("\n\n")[0]
+    selected = programme.split("def Grouped : Prop :=\n", 1)[1].split("\n\n")[0]
+    ensure(ratios.replace("SiteMean.Corrected X", "SiteMean.Grouped X") == grouped and
+           adjusted.replace("high : LocalOrder.Quartic.Residual", "support : LocalOrder.Wick.Support")
+           .replace("repaired X", "grouped X") == tests and
+           changed.replace("CorrectedTests", "GroupedTests").replace("repaired X", "grouped X")
+           == selected, "grouped derivative alternative changes another estimate or the outcome")
+    print("PASS all-weight prescription retains both selections and all non-contact inputs.", flush=True)
     reg = (HERE / "SectorGap/Registered.lean").read_text()
     proj = (HERE / "SectorGap/ProjectedReadings.lean").read_text()
     old = reg.split("structure Readings ", 1)[1].split("\n\n")[0]
@@ -714,6 +745,7 @@ def independent_source():
 
 def new_files(got):
     """Apply the pinned GoT scanner, extending only its list of module roots."""
+    check_reader_calls((HERE / "ReplayTail.lean.in").read_text(encoding="utf-8"))
     files = {"SectorGap." + p.stem: p for p in (HERE / "SectorGap").glob("*.lean")}
     names = ["SectorGap." + t for t in THEOREMS]
     expected = sorted(names)
@@ -1205,6 +1237,32 @@ def check_individual(out, names):
     print(f"PASS {len(rows)} individual reports. Axioms {', '.join(sorted(used))}.", flush=True)
 
 
+DEPENDENCY_REPORTS = (
+    "lattice comparison", "direct proof", "current application", "registered call",
+    "physical charge representation", "moment application", "simultaneous lower bound",
+    "zero-list application", "calibrated application", "strip application",
+    "finite cutoff application", "ordinary application", "quartic correction",
+    "grouped derivatives", "rational windows", "projected comparison",
+)
+
+
+def check_reader_calls(source):
+    """Catch a defined but uncalled traversal even in the source-only run."""
+    declared = re.findall(r"^def (check[A-Z]\w*) \(s : Loaded\)", source, re.M)
+    invoked = re.findall(r"^  (check[A-Z]\w*) s\b", source, re.M)
+    ensure("checkGrouped" in declared and sorted(declared) == sorted(invoked),
+           "missing or repeated dependency traversal")
+    for name in DEPENDENCY_REPORTS:
+        ensure(source.count('IO.println s!"' + name + ': ') == 1, f"reader report {name}")
+
+
+def check_dependency_reports(out):
+    """Check that the raw reader actually reached each dependency test."""
+    for name in DEPENDENCY_REPORTS:
+        rows = re.findall(r"^" + re.escape(name) + r": [1-9][0-9]* ", out, re.M)
+        ensure(len(rows) == 1, f"missing or repeated dependency report {name}")
+
+
 def reader_process(cmd, temp, runtime, compiled):
     """The compiled raw loader can exceed the usual 8 MiB stack on Linux."""
     def start():
@@ -1274,6 +1332,7 @@ def replay(got, lean, libs, stage, texts, own_names, keep, deferred, individual=
     if keep:
         (stage / "replay.txt").write_text(out + "\n")
     check_individual(out, individual)
+    check_dependency_reports(out)
     ensure(not deferred or f"aggregate reports: {len(deferred)} named constants," in out, "aggregate axiom reports")
     ensure(code == 0 and "\nreplay: the kernel accepts SectorGap.conditional : SectorGap.Claim," in out,
            "application kernel replay")

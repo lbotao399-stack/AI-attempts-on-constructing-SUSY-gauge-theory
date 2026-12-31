@@ -639,7 +639,7 @@ Bounds for the lattice theory that would imply the gap.
 | [`mass_gap_u15_localized_same_P_BPS_reference_20261229`](mass_gap_u15_localized_same_P_BPS_reference_20261229) | 8 | A localized four-mode smooth-reference candidate for U15/U17 (944) |  |
 | [`mass_gap_u18_actual_selected_E4_application_dec29`](mass_gap_u18_actual_selected_E4_application_dec29) | 10 | U18 actual selected E4 application |  |
 | [`mass_gap_u18_normalized_sector_20261230`](mass_gap_u18_normalized_sector_20261230) | 94 | Normalized stress and the free label count on the adjoint overlap route |  |
-| [`mass_gap_u18_two_thresholds_20261230`](mass_gap_u18_two_thresholds_20261230) | 474 | From a selected lattice sector to the original U18 terminal |  |
+| [`mass_gap_u18_two_thresholds_20261230`](mass_gap_u18_two_thresholds_20261230) | 491 | From a selected lattice sector to the original U18 terminal |  |
 | [`mass_gap_u19_cross_family_decision_20261230`](mass_gap_u19_cross_family_decision_20261230) | 3 | U19 cross-family review of the lattice limit and sector interface |  |
 | [`mass_gap_u19_physical_sector_20261230`](mass_gap_u19_physical_sector_20261230) | 76 | One pure sector from the massless adjoint overlap lattice, conditional on physical estimates |  |
 | [`mass_gap_u19_sector_four_point_20261230`](mass_gap_u19_sector_four_point_20261230) | 119 | Two tests for the vacuum sectors of the lattice limit |  |

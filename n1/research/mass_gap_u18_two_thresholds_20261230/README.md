@@ -25,14 +25,15 @@ The shortest family test in this revision is
 It retains the cut $[C,2C]$ and obtains a common cutoff without an
 energy growth estimate. It uses analytic control on a larger disk
 and still requires the actual [selected programme](SectorGap/CorrectedWords.lean).
-The [input inventory](closure.md) distinguishes this route from
-the original family argument.
+[`conditional_of_grouped`](SectorGap/Application.lean) uses the same
+family with a different ordered prescription after selection.
+The [input inventory](closure.md) lists the estimates still needed.
 
 | Step | Result |
 |---|---|
 | Before selection | [Zero lists and simultaneous subtractions](zero-lists.md) replace a prescribed analytic normalization. [Two real ratios](ratio-windows.md) in each rational window characterize the bounded-deficit sign on the strip. |
 | Other family tests | [Finite centered moments](disk-moments.md), [signed current averages](current-sign.md) and [calibrated finite readings](finite-currents.md) give alternatives with different analytic inputs. |
-| Ordinary and ordered words | [Exact means and the quartic correction](quartic-order.md) give the full contact comparison through weight twelve. A gauge-invariant example requires a bilinear correction already at that weight. |
+| Ordinary and ordered words | [Exact means and the quartic correction](quartic-order.md) give the full contact comparison through weight twelve. For [grouped derivative strings](grouped-derivatives.md), a single contact correction works at every weight. |
 | Magnetic pair | [One signed moment list](short-moments.md) replaces the earlier separate absolute-error test with the same positive margin. |
 | Selected Hilbert space | [Closed charge products](closed-products.md) identify the joint second domain. Every nonzero real spinor charge has just the vacuum line as its kernel, before applying a gap theorem. |
 | Additional continuum call | [Inverse moments](inverse-moments.md) and [projected readings](projected-readings.md) give scalar and spectator tests on that same registry. |
