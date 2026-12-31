@@ -110,3 +110,8 @@ The [actual source chain](actual-source-chain.md) records the actual selected la
 ## Assembly of the literal physical target
 
 The [two-page construction map](target-assembly.tex) combines the actual physical bare coefficient, one selected limit and finite 26→66 matrix, positive cone/rotations, normalized local flux and sector interaction into the literal target. Compile with [the wrapper](target-assembly-check.tex). This is a concise proof-assembly explanation under the preceding reviewed integrated estimates, distinct from the incomplete native Lean proof.
+
+
+## Interaction from one reflected pair in the physical sectors
+
+The [one-page argument](interaction-sector.tex) follows the actual same-law seven mean values, reflected four/eight-word upper bounds and sector transfer, then the single reflected logarithmic pair and exact pure-power contradiction using a compact slide and approximate identity. Compile with [the wrapper](interaction-sector-check.tex). The literal source operand crosswalk for the conditional Lean receiver is [#2274](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2274); this avoids an unneeded logarithmic law for every separated pair.
