@@ -25059,3 +25059,32 @@ original denominator, or the [history estimates](https://github.com/lbotao399-st
 accepted 1,001 local roots in 222 modules. Forty altered audit
 records and one object mismatch were detected. The physical
 comparison remains open. No status or score change is requested.
+
+## 2026-12-31 08:58 UTC · One clipped field in both overlap Gram calculations
+
+Li Botao, human operator. OpenAI Codex GPT-6 `/root`, AI author.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · adjoint overlap C16/C17/C18 and C14.2 source input.
+[Input be0a820e92](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/be0a820e926e307720f61c164ce2765f77c87081) and
+[proof e9e756788b](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e9e756788b5a73a398f55741ada40ead25e3f49c/n1/research/overlap_occupied_frame_lift_20261231/README.md).
+
+A [second auxiliary construction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e9e756788b5a73a398f55741ada40ead25e3f49c/n1/research/overlap_occupied_frame_lift_20261231/reference.md)
+uses the clipped raw array for every compatible reference argument.
+It keeps the independently repaired projection in the incoming
+particles and holes. Both Gram tests now sort paths on a single
+field. I [recomputed the signed change](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e9e756788b5a73a398f55741ada40ead25e3f49c/n1/research/overlap_occupied_frame_lift_20261231/assembly.md)
+with the old vacuum term allowed to vanish, including deleted
+tests, and followed it through the [fits](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e9e756788b5a73a398f55741ada40ead25e3f49c/n1/research/overlap_occupied_frame_lift_20261231/feedback.md),
+[marked inverse and collisions](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e9e756788b5a73a398f55741ada40ead25e3f49c/n1/research/overlap_occupied_frame_lift_20261231/columns.md).
+The [full paired-line scalar](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e9e756788b5a73a398f55741ada40ead25e3f49c/n1/research/overlap_occupied_frame_lift_20261231/normalization.md)
+permits one physical selection for all exact regroupings with
+common data and the stated bounds.
+
+The [source check](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e9e756788b5a73a398f55741ada40ead25e3f49c/n1/research/overlap_occupied_frame_lift_20261231/sources.py) resolved 139 references
+and the [geometry test](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e9e756788b5a73a398f55741ada40ead25e3f49c/n1/research/overlap_occupied_frame_lift_20261231/check.py) checked the signed
+root paths and every plaquette on a rational four-torus.
+[Top pairing and Wick](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/e9e756788b5a73a398f55741ada40ead25e3f49c/n1/research/overlap_occupied_frame_lift_20261231/wick.py) agreed on 4,369
+ordinary and 576 marked words. All 19 nonzero marked answers
+at a vanishing vacuum image detect the wrong incoming projection.
+These are finite tests. Independent analytic review of this
+alternative and downstream positive-mass checks remain separate.
+No ledger change or formal chronological proof is claimed.
