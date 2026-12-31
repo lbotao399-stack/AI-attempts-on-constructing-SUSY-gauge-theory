@@ -325,14 +325,14 @@ theorem TargetReconstruction.superYangMills_of_periodicInputs (X : PeriodicInput
 
 One clause has no written source in this order yet: `PointLimit.smooth` for all labels. The note Operators, Lemma 2 (b) uses the forward cone and all rotations, which come later here.
 
-## `WordInputs`: the smeared correlations as datum (statements only)
+## `WordInputs`: the smeared correlations as datum
 
 ```lean
 theorem TargetReconstruction.rootFromWords_of : PointsFromWords → LabelsFromPeriods → RootFromPeriods → RootFromWords
 theorem TargetReconstruction.labelsFromPeriods_of : QuarterFromPeriods → StressFromQuarter → LabelsFromStress → GeneratorOfRot → LabelsFromPeriods
 ```
 
-`Statements/PointsFromWords.lean` and `Statements/LabelsFromPeriods.lean` contain texts and these two compositions. `PointsFromWords`, `QuarterFromPeriods`, `StressFromQuarter` and `LabelsFromStress` are not proved yet.
+`Statements/PointsFromWords.lean` and `Statements/LabelsFromPeriods.lean` contain texts and these two compositions. `QuarterFromPeriods` is proved (`quarterFromPeriods` in `PeriodicLimit.lean`; `rightAnglesFromPeriods` is taken from it). `PointsFromWords`, `StressFromQuarter` and `LabelsFromStress` are not proved yet.
 
 `WordInputs` is `PeriodicInputs` with the smeared correlations `W` as datum. In place of `PointLimit` it asks for `limit` (the correlations at the periods converge, for all words with disjoint supports) and `momentum` (the smeared translation law).
 The functions at points, their smoothness, and the two clauses on all rotations of the labels (`null_rot`, `star_rot`) are to follow. It is an exchange of inputs, and no step is finished by it.

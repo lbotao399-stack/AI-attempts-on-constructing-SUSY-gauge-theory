@@ -1,7 +1,7 @@
 import TargetReconstruction.Periodic.Nodes
 
 /-!
-# The composition: the nodes give `RightAnglesFromPeriods`
+# The composition: the nodes give `QuarterFromPeriods`
 -/
 
 namespace TargetReconstruction.Periodic
@@ -14,7 +14,7 @@ variable {V : Type} [AddCommGroup V] [Module ℂ V] {o : Ops V} {G : Points V} {
 omit [AddCommGroup V] [Module ℂ V] in
 theorem timed {w : Word V} (h : Decreasing w) : Timed w := ⟨h.1, h.2.imp fun h => .inl h⟩
 
-theorem CellBound.limit {ℓ : ℝ} (h : CellBound ℓ S) (L : PointLimit o G S) : CellBoundLimit ℓ G := by
+theorem CellBound.limit {ℓ : ℝ} (h : CellBound ℓ S) (L : SmoothLimit G S) : CellBoundLimit ℓ G := by
   obtain ⟨C, h⟩ := h
   exact ⟨C, fun κ c w hw hc => le_of_tendsto (L.limit w (timed hw)).norm (h κ c w hc)⟩
 
@@ -29,7 +29,7 @@ theorem eq_back {t : ℝ} {w w' : Word V} (h : Earlier t w w') : w' = back t w :
 
 /-- **The nodes give the theorem.** -/
 theorem compose (h₁ : CellNode) (h₂ : WordNode) (h₃ : ValueNode) (h₄ : SplitNode) (h₅ : ChainNode) (h₆ : BoundedNode) (h₇ : EnergyNode) (h₈ : PointNode) :
-    RightAnglesFromPeriods := by
+    QuarterFromPeriods := by
   intro V _ _ o G d S P L
   obtain ⟨ℓ, hℓ, hc⟩ := P.cells
   have W := h₃ V o G d S P L
@@ -49,9 +49,8 @@ theorem compose (h₁ : CellNode) (h₂ : WordNode) (h₃ : ValueNode) (h₄ : S
         obtain ⟨C, hC⟩ := T w w a a w' b
         exact ⟨C, fun t ht => by rw [eq_back (h t ht)]; exact hC t ht⟩
       null_star := Q.null_star
-      null_rot := L.null_rot
       star_star := Q.star_star
-      star_rot := L.star_rot
+      star_rot := Q.star_rot
       bound := h₇ h₄ V o G ℓ hℓ W (h₅ h₄ V o G ℓ hℓ W B) T }
 
 end
