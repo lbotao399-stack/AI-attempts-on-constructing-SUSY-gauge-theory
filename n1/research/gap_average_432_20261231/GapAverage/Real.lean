@@ -14,7 +14,7 @@ open scoped Topology ComplexConjugate
 
 namespace GapAverage
 
-/-- **The mass gap from `RealInputs` and the clauses of the gap**, both for the limits that the list allows. Conditional: `AuxiliaryPositive`, the clauses of `RealInputs`, `Products` and `Gap` are not proved. -/
+/-- **The mass gap from `RealInputs` and the clauses of the gap**, both for the limits that the list allows. Conditional: the clauses of `RealInputs`, `Products` and `Gap` are not proved. `AuxiliaryPositive` is proved in `Auxiliary/Positive.lean`. -/
 def GapFromReal : Prop :=
   AuxiliaryPositive → Nonempty (RealInputs fun a => a.Products ∧ Gap a) → GapFromTarget.SuperYangMillsWithGap
 
@@ -41,5 +41,9 @@ theorem gapFromReal_of (S : Energy.QuotientSmooth) (T : Energy.SelectionReal) : 
 
 /-- **The mass gap from the list with real slopes and the clauses of the gap.** Conditional, as `GapFromReal` says. -/
 theorem gapFromReal : GapFromReal := gapFromReal_of Energy.quotientSmooth Energy.selectionReal
+
+/-- **The mass gap from the list and the clauses of the gap alone.** The exact part of Step 5 is proved (`Step05.auxiliaryPositive`). Conditional: no clause of `RealInputs`, `Products` or `Gap` is proved. -/
+theorem superYangMillsWithGap_of_real (h : Nonempty (RealInputs fun a => a.Products ∧ Gap a)) : GapFromTarget.SuperYangMillsWithGap :=
+  gapFromReal Step05.auxiliaryPositive h
 
 end GapAverage

@@ -36,10 +36,11 @@ example : GapAverage.GapFromOpen := GapAverage.gapFromOpen
 example : GapAverage.GapFromProducts := GapAverage.gapFromProducts
 example : GapAverage.GapFromFloor := GapAverage.gapFromFloor
 example : GapAverage.GapFromReal := GapAverage.gapFromReal
+example : Nonempty (TargetReconstruction.RealInputs fun a => a.Products ∧ GapAverage.Gap a) → GapFromTarget.SuperYangMillsWithGap := GapAverage.superYangMillsWithGap_of_real
 """
 THEOREMS = ["GapAverage.sectorExpansion", "GapAverage.gapFromAverage", "GapAverage.superYangMillsWithGap_of_averageInputs", "GapAverage.fourInSectors",
             "GapAverage.gapFromAllAverage", "GapAverage.gapFromPeriods", "GapAverage.gapFromWords", "GapAverage.gapFromOpen", "GapAverage.gapFromProducts",
-            "GapAverage.gapFromFloor", "GapAverage.gapFromReal"]
+            "GapAverage.gapFromFloor", "GapAverage.gapFromReal", "GapAverage.superYangMillsWithGap_of_real"]
 
 
 def fail(text):

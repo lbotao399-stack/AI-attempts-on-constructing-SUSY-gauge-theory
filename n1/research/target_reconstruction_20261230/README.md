@@ -39,7 +39,8 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `FromOneSite`, `Difference` (`Statements/OneSite.lean`) | a field at one site gives fields at all sites, in exactly one way; a lattice difference of a field is a difference of the test function | 14 | `TargetReconstruction/OneSite/` |
 | `LimitsFromBounds`, `RootFromBounds` (`Statements/LimitsFromBounds.lean`) | the convergence of all words at the cutoffs and at the periods follows from bounds, along subsequences; `Paper.SuperYangMills` from `BoundInputs`, which asks for no limit; the bounds and the laws of the limits are inputs | 14, 15 | `TargetReconstruction/LimitsFromBounds.lean` |
 | `TurnExpectation`, `RotationFromDefect`, `DefectAtSites`, `TargetDefect` (`Statements/TurnDefect.lean`) | on the lattice of `Paper.Target` the right angles hold in the limit if words with one defect tend to zero; the defect of the target fields is explicit; the estimate stays open | 17 | `TargetReconstruction/TurnDefect.lean` |
-| `PositiveFromTwo`, `PositiveFromApproximate` (`Statements/Auxiliary.lean`) | the clause `positive` at a fixed period from the exact positivity of a second integral (`AuxiliaryPositive`) and the comparison with it (`Compared`); both stay hypotheses | 5, 18 | `TargetReconstruction/Auxiliary/Two.lean`, `Limit.lean` |
+| `PositiveFromTwo`, `PositiveFromApproximate` (`Statements/Auxiliary.lean`) | the clause `positive` at a fixed period from the exact positivity of a second integral (`AuxiliaryPositive`) and the comparison with it (`Compared`), which stays a hypothesis | 5, 18 | `TargetReconstruction/Auxiliary/Two.lean`, `Limit.lean` |
+| `AuxiliaryPositive` (`Statements/Auxiliary.lean`) | the second integral is reflection positive, at every coupling, on every lattice with an even number of sites in each direction | 5, the exact part only | `TargetReconstruction/Auxiliary/Positive.lean` |
 | `rotation_of_reference`, `rotation_of_whole`, `rotation_iff` (no separate statement file) | the right angles hold in the limit if whole words have the same limits as words of local fields that turn exactly; the comparison stays open | 17 | `TargetReconstruction/WholeWords.lean` |
 | `ConservedFromBreaking`, `ConservedFromPeriods`, `CurrentReadFromRows` (`Statements/ConservedFromBreaking.lean`) | the supercurrent of the limit is conserved if the breaking term of the lattice identity, summed against test functions, vanishes beside other fields; that estimate stays open | 24–26(a) | `TargetReconstruction/ConservedFromBreaking.lean` |
 | `AverageFromRight`, `RootFromRight` (`Statements/RightInputs.lean`) | `Paper.SuperYangMills` follows from inputs with the right angles only and a stress tensor | 17, 19(b), 30(a) | `TargetReconstruction/RightInputs.lean` |
@@ -656,7 +657,9 @@ To compile: `compile.py` with the module name `TargetReconstruction.BareLabels` 
 
 The clause `positive` of `PeriodicLaws` needs a second integral that is reflection positive at each cutoff. `Statements/Auxiliary.lean` defines it in closed form (`auxIntegral`: `sign H` becomes `tanh (uH/2)`, a mass is added, and the weight gets `det (cosh (uH/2))^(1/2)`) and separates two statements. `AuxiliaryPositive` is exact, for finitely many integrals. `Compared` is the estimate: at a fixed period the correlations of the target and those of the second integral, for given fields `Y`, differ by at most `r t` for all large cutoffs, and `r t → 0`.
 
-Neither is proved here. Upstream has the parts of the first in Lean (`overlap_actual_source_20261231`, Renko6626). The second is in the paper and in upstream's packets 175, 181 and 213, conditionally; it can be expected only at periods whose partition function has a positive limit. The header of the file says why the number of sites of the notes is even.
+The first is proved: `auxiliaryPositive` in `Auxiliary/Positive.lean`. The proof stays in the Grassmann algebra of the target; `Statements/AuxiliarySplit.lean` has its closed parts and the route. The integral over the links uses the reflected splitting of the Haar measure of Renko6626 (`overlap_actual_source_20261231/auxiliary-boundary`; `donors/AuxBoundary` holds copies of six files). Upstream's other route goes through Fock space.
+
+The second is not proved, so Step 5 is not finished. It is in the paper and in upstream's packets 175, 181 and 213, conditionally; it can be expected only at periods whose partition function has a positive limit. The header of the file says why the number of sites of the notes is even.
 
 Proved: `positiveFromTwo` (the two together give the clause `positive`, for an even number of sites at all large cutoffs), `positiveFromApproximate`, and `exists_mirror`, `IsMirror.unique` (there is exactly one adjoint of the Grassmann algebra with the given action on the gluino).
 
@@ -670,7 +673,7 @@ theorem TargetReconstruction.rootFromRemaining : AuxiliaryPositive → Nonempty 
 `RemainingInputs` joins `OpenInputs`, `BareInputs`, `EnergyBoundInputs` and the reduction of reflection positivity in `Statements/Auxiliary.lean`. The header of `Statements/Remaining.lean` has a table of all clauses: in words, the kind, the step, the place in the notes, and what a proof of the clause must not use.
 
 * The root is **conditional**. It changes the form of the inputs; no estimate is proved, and no step is finished by it.
-* `AuxiliaryPositive` (exact positivity of the auxiliary integral at each cutoff) is a hypothesis of the root. Upstream has its parts in Lean.
+* `AuxiliaryPositive` (exact positivity of the auxiliary integral at each cutoff) is a hypothesis of `rootFromRemaining`. It is proved, and `superYangMills_of_remaining` (`Auxiliary/Root.lean`) is the root without it.
 * `reflectionFromComparison` is closed. It is the argument of `positiveFromTwo` for the lattice fields made of raw labels.
 * The clause `comparison` asks that some auxiliary fields exist. As a statement of existence it may be no weaker than reflection positivity; its content is the comparison for the fields of the notes.
 * The clauses after the selection are asked along further subsequences only, as in `EnergyBoundInputs`; the bound in `comparison` is asked for all large depths `t`, with a threshold that may depend on the words (`Compared` asks it for every `t`).
@@ -715,6 +718,7 @@ To compile: `compile.py` with the module name `TargetReconstruction.EnergyFloor`
 ## `EnergyReal`: real slopes of the bare coupling only
 
 ```lean
+theorem TargetReconstruction.superYangMills_of_real : Nonempty (RealInputs fun a => a.Products) → Paper.SuperYangMills
 theorem TargetReconstruction.rootFromReal : AuxiliaryPositive → Nonempty (RealInputs fun a => a.Products) → Paper.SuperYangMills
 theorem TargetReconstruction.Energy.selectionReal : Energy.SelectionReal
 theorem TargetReconstruction.Energy.quotientSmooth : Energy.QuotientSmooth
@@ -725,6 +729,7 @@ theorem TargetReconstruction.realAsksNoMore : RealAsksNoMore
 All other clauses are word for word the same.
 
 * The root is **conditional**, and no step is finished by it. This is an **exchange**: the common bound of the derivative on the complex disk goes, no physical input goes. `rate`, `size` and `floor` stay open estimates, and the only proof of `size` that we know still continues the bare coupling to complex values.
+* `superYangMills_of_real` is `rootFromReal` with the proof of `AuxiliaryPositive` (`Auxiliary/Positive.lean`) put in.
 * `realAsksNoMore` shows that the new list asks no more than `FloorInputs`. `quotientSmooth` (closed) says that `Z_P / Z_A` on a finite lattice is differentiable in the real bare coupling.
 * The idea and the first proof are Guo Shaoyang's (#2558, Lean 4.19, `n1/research/overlap_real_slopes_20261231`). The files of `Energy/Real/` in the namespace `RealSlopes` are a port of that proof; `Rows.lean`, `Fixed.lean`, `SelectionReal.lean`, `Quotient.lean`, `NoMore.lean`, `Compose.lean` connect it to the partition functions of this package.
 
