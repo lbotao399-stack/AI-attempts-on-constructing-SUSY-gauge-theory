@@ -1155,6 +1155,29 @@ open ChargeLimit.Physical
 #check ChargeLimit.LatticeWard.probe_zero
 #check ChargeLimit.LatticeWard.breaking_at
 #check ChargeLimit.LatticeWard.divergence_at
+#check ChargeLimit.Clover.four_loops
+#check ChargeLimit.Clover.alternating
+#check ChargeLimit.Clover.curvature_gauge
+#check ChargeLimit.Clover.Axes.odd
+#check ChargeLimit.Clover.Axes.pull_chain
+#check ChargeLimit.Clover.Axes.strength_pull
+#check ChargeLimit.Clover.Axes.fermion_pull
+#check ChargeLimit.Clover.invariant
+#check ChargeLimit.Clover.smooth
+#check ChargeLimit.Clover.replacement
+#check ChargeLimit.Clover.contacts
+#check ChargeLimit.LatticeWard.Reads.stepped_limit
+#check ChargeLimit.LatticeWard.measured_eq
+#check ChargeLimit.LatticeWard.Calibrated.divergence
+#check ChargeLimit.Ordered.sampleZero_iff
+#check ChargeLimit.LatticeWard.compared_iff
+#check ChargeLimit.LatticeWard.ComparePairs.test
+#check ChargeLimit.LatticeWard.ComparePairs.all_orders
+#check ChargeLimit.Clover.orders
+#check ChargeLimit.Clover.check_iff
+#check ChargeLimit.Clover.Columns.transfer
+#check ChargeLimit.Heat.Assembly.CloverTrials.realized_ae
+#check ChargeLimit.Heat.Assembly.CloverTrials.construct
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -2293,6 +2316,29 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.LatticeWard.probe_zero
 #print axioms ChargeLimit.LatticeWard.breaking_at
 #print axioms ChargeLimit.LatticeWard.divergence_at
+#print axioms ChargeLimit.Clover.four_loops
+#print axioms ChargeLimit.Clover.alternating
+#print axioms ChargeLimit.Clover.curvature_gauge
+#print axioms ChargeLimit.Clover.Axes.odd
+#print axioms ChargeLimit.Clover.Axes.pull_chain
+#print axioms ChargeLimit.Clover.Axes.strength_pull
+#print axioms ChargeLimit.Clover.Axes.fermion_pull
+#print axioms ChargeLimit.Clover.invariant
+#print axioms ChargeLimit.Clover.smooth
+#print axioms ChargeLimit.Clover.replacement
+#print axioms ChargeLimit.Clover.contacts
+#print axioms ChargeLimit.LatticeWard.Reads.stepped_limit
+#print axioms ChargeLimit.LatticeWard.measured_eq
+#print axioms ChargeLimit.LatticeWard.Calibrated.divergence
+#print axioms ChargeLimit.Ordered.sampleZero_iff
+#print axioms ChargeLimit.LatticeWard.compared_iff
+#print axioms ChargeLimit.LatticeWard.ComparePairs.test
+#print axioms ChargeLimit.LatticeWard.ComparePairs.all_orders
+#print axioms ChargeLimit.Clover.orders
+#print axioms ChargeLimit.Clover.check_iff
+#print axioms ChargeLimit.Clover.Columns.transfer
+#print axioms ChargeLimit.Heat.Assembly.CloverTrials.realized_ae
+#print axioms ChargeLimit.Heat.Assembly.CloverTrials.construct
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -2686,5 +2732,14 @@ run_cmd do
   checkInput env `ChargeLimit.LatticeWard.failureAt true
   checkInput env `ChargeLimit.LatticeWard.sequenceAt true
   checkInput env `ChargeLimit.LatticeWard.divergenceAt true
+  checkInput env `ChargeLimit.LatticeWard.Compared true
+  checkInput env `ChargeLimit.LatticeWard.AuxSmall true
+  checkInput env `ChargeLimit.LatticeWard.ComparePairs true
+  checkInput env `ChargeLimit.Clover.Aligned true
+  checkInput env `ChargeLimit.Clover.Check true
+  checkInput env `ChargeLimit.Clover.Columns true
+  checkInput env `ChargeLimit.Heat.Assembly.CloverCurve true
+  checkInput env `ChargeLimit.Heat.Assembly.CloverFit true
+  checkInput env `ChargeLimit.Heat.Assembly.CloverTrials true
 
 end ChargeLimitAudit

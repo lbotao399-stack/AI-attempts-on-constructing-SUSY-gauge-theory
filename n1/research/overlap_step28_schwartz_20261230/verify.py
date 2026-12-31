@@ -373,6 +373,15 @@ INPUTS = (
     "ChargeLimit.LatticeWard.failureAt",
     "ChargeLimit.LatticeWard.sequenceAt",
     "ChargeLimit.LatticeWard.divergenceAt",
+    "ChargeLimit.LatticeWard.Compared",
+    "ChargeLimit.LatticeWard.AuxSmall",
+    "ChargeLimit.LatticeWard.ComparePairs",
+    "ChargeLimit.Clover.Aligned",
+    "ChargeLimit.Clover.Check",
+    "ChargeLimit.Clover.Columns",
+    "ChargeLimit.Heat.Assembly.CloverCurve",
+    "ChargeLimit.Heat.Assembly.CloverFit",
+    "ChargeLimit.Heat.Assembly.CloverTrials",
 )
 
 

@@ -26,13 +26,15 @@ lemma ConvergesAt.bounded {D : Data} (h : ConvergesAt L D k) : BoundedAt L k := 
   obtain ⟨C,hC⟩ := (h l g hg).cauchySeq.isBounded_range.exists_norm_le
   exact ⟨C,fun n => hC _ (Set.mem_range_self n)⟩
 
-theorem small_shift (hl : BoundedAt L k) (hf : TimeOrdered f) (l : Fin k → Paper.Field)
-    (v : Points k) {ε : ℝ} (he : 0 < ε) :
-    ∀ᶠ t : ℝ in 𝓝 0, ∀ m, ‖L.correlation l (shift f v t) m - L.correlation l f m‖ < ε := by
+theorem small_map (Q : ℕ → 𝓢(Points k,ℂ) →L[ℂ] ℂ)
+    (hl : ∀ g, TimeOrdered g → ∃ C : ℝ, ∀ m, ‖Q m g‖ ≤ C)
+    (hf : TimeOrdered f) (v : Points k) {ε : ℝ} (he : 0 < ε) :
+    ∀ᶠ t : ℝ in 𝓝 0, ∀ m, ‖Q m (shift f v t) - Q m f‖ < ε := by
   obtain ⟨n,hn⟩ := common_panel hf v
   have h0 := hn.self_of_nhds
   rw [shift_zero] at h0
-  have hb : SampleBound (L.restrict l n) := sampleBound_iff.mpr fun g => hl l _ (local_order g)
+  have hb : SampleBound (fun m => (Q m).domRestrict (localTests k n)) :=
+    sampleBound_iff.mpr fun g => hl _ (local_order g)
   obtain ⟨J,M,hJ⟩ := hb.extend
   have hs : Tendsto (fun t => shift f v t - f) (𝓝 0) (𝓝 0) := by
     simpa [shift_zero] using (((shift_continuous hf.1 v).tendsto 0).sub_const f)
@@ -40,8 +42,12 @@ theorem small_shift (hl : BoundedAt L k) (hf : TimeOrdered f) (l : Fin k → Pap
     simpa [jetSum] using (((jetSum_continuous J).continuousAt.tendsto.comp hs).const_mul (M:ℝ))
   filter_upwards [hn,ht.eventually (gt_mem_nhds he)] with t h ht'
   intro m
-  change ‖L.functional l m (shift f v t) - L.functional l m f‖ < ε
   rw [← map_sub]
   exact (hJ ⟨_,(localTests k n).sub_mem h h0⟩ m).trans_lt ht'
+
+theorem small_shift (hl : BoundedAt L k) (hf : TimeOrdered f) (l : Fin k → Paper.Field)
+    (v : Points k) {ε : ℝ} (he : 0 < ε) :
+    ∀ᶠ t : ℝ in 𝓝 0, ∀ m, ‖L.correlation l (shift f v t) m - L.correlation l f m‖ < ε :=
+  small_map (L.functional l) (hl l) hf v he
 
 end ChargeLimit.LatticeWard

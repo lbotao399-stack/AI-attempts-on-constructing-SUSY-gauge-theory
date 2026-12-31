@@ -1,6 +1,6 @@
 # When a two-point test controls all separated breakings
 
-[Finite identity](LATTICEWARD.md) · [Combined construction](CONSTRUCTION.md) · [Single-current comparison](BRIDGE.md) · [Checker](VERIFY.md)
+[Finite identity](LATTICEWARD.md) · [Clover](CLOVER.md) · [Combined construction](CONSTRUCTION.md) · [Single-current comparison](BRIDGE.md) · [Checker](VERIFY.md)
 
 One countable set of **real, one-sided tests at order two** suffices
 to detect conservation of the supercurrent, with one fixed pair

@@ -23,6 +23,15 @@ on all other word vectors and the divergence equations follow.
 [`micro_iff`](ChargeLimit/WardTarget.lean) proves equivalence
 with the existing input and retains the full conclusion below.
 
+## Using the four-plaquette current
+
+[`CloverTrials.construct`](ChargeLimit/CloverTarget.lean) permits
+the [oriented four-loop current](CLOVER.md) in this same test.
+It requires an additional two-point comparison for the one
+auxiliary insertion, at fixed profiles. The bare current coefficients
+may depend on the cutoff. All other hypotheses and conclusions,
+including the almost-everywhere assertion, are retained.
+
 ## Quantifiers of the stronger result
 
 Consider one archive with a fixed cutoff $c$ and entries

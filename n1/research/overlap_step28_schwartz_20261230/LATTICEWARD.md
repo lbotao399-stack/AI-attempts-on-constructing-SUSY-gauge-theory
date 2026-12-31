@@ -1,6 +1,6 @@
 # The signed lattice Ward identity with arbitrary insertions
 
-[Guide](README.md) · [Two-point criterion](BREAKING.md) · [Coincident products](CONTACTS.md) · [Verification](VERIFY.md)
+[Guide](README.md) · [Clover](CLOVER.md) · [Two-point criterion](BREAKING.md) · [Coincident products](CONTACTS.md) · [Verification](VERIFY.md)
 
 The results below use the original fine-link measure, the opposite
 cut and the coarse sites of
