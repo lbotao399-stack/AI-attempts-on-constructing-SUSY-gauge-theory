@@ -1,0 +1,7 @@
+# Actual #2574 first-open-ledger-row source registration proposal
+
+Immutable author head `7d81afbff42bf8e77c69ba8e62dc60882bc6fc5a`. This exact patch adds `proofs/gauge/classical-source-registration.md` and two source links. It does not change the open status, author branch, proof score, or native proof. Proposed actual ordinary-only physical history with the stationary unmasked canonical H-tilde bank and distinct actual rough H row/strict masks, literal cubic/quartic recurrence, actual C′/per-occurrence return, G2/S/G and loop/guard/bare path handoff.
+
+Exact patch SHA256 `6d20db8e7484f7a0096009c09d267fccfa3016325079b3ea1303656d92926960`. Root independently fetched the two original existing files at that exact head: SOURCES blob `f56a3d1d4f362208491b201099060d7def8a31dc`, loop `bad3f6364dc3c2e19383d02eba4c27ed5abd5b30`; isolated `patch --dry-run -p1` EXIT0 checks all three files and the source bytes/hash. No original author file was edited. Author T12 peer NARROW ACCEPT §§1–7; distinguish off-real analytic starred factors evaluated at negative momentum, not complex conjugation, and squared centered integer offsets. Prior sources in #2661, #2667, #2671, #2675, #2678, #2681, #2682, #2685.
+
+This is a proposal for the author to adopt one actual physical source choice and complete all named source conditions. It is not an assertion of proof closure or a Lean formalization of the author lattice.
