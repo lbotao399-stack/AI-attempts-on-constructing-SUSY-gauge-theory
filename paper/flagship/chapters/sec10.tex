@@ -93,24 +93,24 @@ and there are two vectors with one spinor index that can be formed from one fiel
 $\mathsf S_\mu$ is the supercurrent of the classical theory. Its partner $\mathsf T_\mu$ will be needed below.
 
 \begin{proposition}[Supersymmetry on the lattice]\label{prop:susyward}\step{24}
-Define the breaking $b=\mathcal E_1-\mathcal E_2-\sum_\mu\partial^c_\mu\mathsf S_\mu$. For every polynomial $O$ in $\lambda$ with smooth coefficients in the links
+Define the lattice supersymmetry QME defect (breaking) $\mathfrak B=\mathcal E_1-\mathcal E_2-\sum_\mu\partial^c_\mu\mathsf S_\mu$. For every polynomial $O$ in $\lambda$ with smooth coefficients in the links
 \begin{equation}\label{eq:ward-susy}
-   -\sum_{o,\mu}(\partial^c_\mu\xi_o)^TC\,\om_{\per,N}\big(\mathsf S_\mu(o)\,O\big)=g\,\om_{\per,N}(\delta_\xi O)-\sum_o\xi_o^TC\,\om_{\per,N}\big(b(o)\,O\big).
+   -\sum_{o,\mu}(\partial^c_\mu\xi_o)^TC\,\om_{\per,N}\big(\mathsf S_\mu(o)\,O\big)=g\,\om_{\per,N}(\delta_\xi O)-\sum_o\xi_o^TC\,\om_{\per,N}\big(\mathfrak B(o)\,O\big).
 \end{equation}
 \end{proposition}
 \begin{proof}
 The measure is invariant to first order: $\delta_\xi\lambda$ does not contain $\lambda$, and the divergence of $\delta_\xi U$ is again proportional to $\varepsilon^{AAB}=0$. So $\om(\delta_\xi O)=-\om((\delta_\xi\Psi)O)$. We compute $\delta_\xi\Psi$.
 
-The matrix $C\gamma_\mu$ is symmetric, hence $\lambda^TC\gamma_\nu\xi=\xi^TC\gamma_\nu\lambda$. Collecting the terms with $\xi_o$, the change of the gauge weight is $\frac1g\sum_o\xi^T_oC\gamma_\nu E^A_\nu\lambda^A$. From $\gamma_\mu^T=-C\gamma_\mu C^{-1}$ we get $\gamma(F)^TC=-C\gamma(F)$. So the change of $\lambda$ in the quadratic form gives $(\delta_\xi\lambda)^TCD\lambda=-\frac2g\sum_o\xi_o^TC\gamma(F)\cdot D\lambda$. The change of $D$ gives $-\frac12\lambda^TC(\delta_\xi D)\lambda$ with a sign from passing one $\lambda$. Moving the odd variation of the link to the left gives a second sign, and the result is $\frac g4\sum_{o,\nu}\xi_o^TC\gamma_\nu\lambda^A[\lambda^TC(\mathcal X^A_\nu D)\lambda]$. The sum is $\delta_\xi\Psi=-\frac1g\sum_o\xi_o^TC(\mathcal E_1-\mathcal E_2)$. Insert the definition of $b$ and sum by parts. The signs of $\xi$ and $\lambda$ at the boundary cancel.
+The matrix $C\gamma_\mu$ is symmetric, hence $\lambda^TC\gamma_\nu\xi=\xi^TC\gamma_\nu\lambda$. Collecting the terms with $\xi_o$, the change of the gauge weight is $\frac1g\sum_o\xi^T_oC\gamma_\nu E^A_\nu\lambda^A$. From $\gamma_\mu^T=-C\gamma_\mu C^{-1}$ we get $\gamma(F)^TC=-C\gamma(F)$. So the change of $\lambda$ in the quadratic form gives $(\delta_\xi\lambda)^TCD\lambda=-\frac2g\sum_o\xi_o^TC\gamma(F)\cdot D\lambda$. The change of $D$ gives $-\frac12\lambda^TC(\delta_\xi D)\lambda$ with a sign from passing one $\lambda$. Moving the odd variation of the link to the left gives a second sign, and the result is $\frac g4\sum_{o,\nu}\xi_o^TC\gamma_\nu\lambda^A[\lambda^TC(\mathcal X^A_\nu D)\lambda]$. The sum is $\delta_\xi\Psi=-\frac1g\sum_o\xi_o^TC(\mathcal E_1-\mathcal E_2)$. Insert the definition of $\mathfrak B$ and sum by parts. The signs of $\xi$ and $\lambda$ at the boundary cancel.
 \end{proof}
 
-By Proposition~\ref{prop:eom} the two rows vanish separately beside distant fields, up to $\ee^{-c\delta_0/a_N}$. So at a distance the divergence of $\mathsf S_\mu$ equals $-b$.
+Because the Haar--Berezin Jacobian vanishes, $\delta_\xi(-\Psi)=\frac1g\sum_o\xi_o^TC(\mathcal E_1-\mathcal E_2)$ is the supersymmetry component of the Batalin--Vilkovisky master-equation bracket $\frac12\{S,S\}$, and $\mathfrak B$ is its local non-divergence QME defect. By Proposition~\ref{prop:eom} the two rows vanish separately beside distant fields, up to $\ee^{-c\delta_0/a_N}$. So at a distance the divergence of $\mathsf S_\mu$ equals $-\mathfrak B$.
 
-The breaking is an explicit expression. The product rule for the central difference is
+The QME defect $\mathfrak B$ is an explicit expression. The product rule for the central difference is
 \[
  \tfrac12(A_+B_+-A_-B_-)=\tfrac12(A_+-A_-)B+\tfrac12A(B_+-B_-)+\tfrac12\big[(A_+-A)(B_+-B)-(A_--A)(B_--B)\big].
 \]
-Use it in $\sum_\mu\partial^c_\mu\mathsf S_\mu$, together with $\gamma_\rho\gamma_\sigma\gamma_\mu=\gamma_{\rho\sigma\mu}+\delta_{\sigma\mu}\gamma_\rho-\delta_{\rho\mu}\gamma_\sigma$ for $\rho\ne\sigma$, where $\gamma_{\rho\sigma\mu}$ is antisymmetrized. The main terms are $\gamma(F)\cdot K\lambda-\sum(\nabla^c_\mu F_{\mu\nu})\cdot\gamma_\nu\lambda$. Split the force into the part $E^{\rm W}$ of the Wilson weight $\ee^{\frac\beta2\Tr U}$ and the part $E^c$ of the cutoff. Then $b$ is the sum of the six terms in Table~\ref{ward:tab-parts}.
+Use it in $\sum_\mu\partial^c_\mu\mathsf S_\mu$, together with $\gamma_\rho\gamma_\sigma\gamma_\mu=\gamma_{\rho\sigma\mu}+\delta_{\sigma\mu}\gamma_\rho-\delta_{\rho\mu}\gamma_\sigma$ for $\rho\ne\sigma$, where $\gamma_{\rho\sigma\mu}$ is antisymmetrized. The main terms are $\gamma(F)\cdot K\lambda-\sum(\nabla^c_\mu F_{\mu\nu})\cdot\gamma_\nu\lambda$. Split the force into the part $E^{\rm W}$ of the Wilson weight $\ee^{\frac\beta2\Tr U}$ and the part $E^c$ of the cutoff. Then $\mathfrak B$ is the sum of the six terms in Table~\ref{ward:tab-parts}.
 
 \begin{table}[ht]
 \centering\small
@@ -126,7 +126,7 @@ kinetic term & $\gamma(F)\cdot(2D-K)\lambda$ & $\pm1$ & $2D(p)-\ii\sum\gamma_\mu
 nonlocal vertex & $-\frac{g^2}4\sum_\nu\gamma_\nu\lambda^A\,\lambda^TC(\mathcal X^A_\nu D)\lambda$ & $\pm1$ & explicit factor $g^2$\\
 \bottomrule
 \end{tabular}
-\caption{The six parts of the breaking $b$. Here $\delta^\pm_\mu$ is the difference between the transported value at $o\pm\hat\mu$ and the value at $o$. The cutoff satisfies $\log c(U)=\log c(1)-\kappa(2-\Tr U)+\dots$ with a number $\kappa>0$. The charge is explained in the text.}
+\caption{The six parts of the QME defect $\mathfrak B$. Here $\delta^\pm_\mu$ is the difference between the transported value at $o\pm\hat\mu$ and the value at $o$. The cutoff satisfies $\log c(U)=\log c(1)-\kappa(2-\Tr U)+\dots$ with a number $\kappa>0$. The charge is explained in the text.}
 \label{ward:tab-parts}
 \end{table}
 
@@ -135,7 +135,7 @@ Each part vanishes for smooth classical fields as $a_N\to0$. But a field of dime
 \subsection{Which local fields can appear}\label{ward:sec-class}
 
 We assign the charge $+1$ to the upper components $\lambda_+$ of the gluino, with $\gamma_5=1$, and $-1$ to the lower components $\lambda_-$. By the exact chiral symmetry (Proposition~\ref{prop:chiral}) and Theorem~\ref{thm:index} the charge is conserved modulo four at every cutoff. This is the group $\Z_4$ that instantons leave of the classical chiral symmetry. A mass term $\lambda^TC\lambda$ has charge $\pm2$ and is forbidden.
-From now on we take the components of all spinor rows with $\gamma_5=1$. The other half is the mirror image. Then $\mathsf S_\mu$ and $\mathsf T_\mu$ contain only $\lambda_-$ and have charge $-1$. The rows $\mathcal E_i$ and $b$ have parts of charge $-1$ and $+1$, because $D$ anticommutes with $\gamma_5$ only up to a term of higher order. We write $b=b^{(-)}+b^{(+)}$.
+From now on we take the components of all spinor rows with $\gamma_5=1$. The other half is the mirror image. Then $\mathsf S_\mu$ and $\mathsf T_\mu$ contain only $\lambda_-$ and have charge $-1$. The rows $\mathcal E_i$ and $\mathfrak B$ have parts of charge $-1$ and $+1$, because $D$ anticommutes with $\gamma_5$ only up to a term of higher order. We write $\mathfrak B=\mathfrak B^{(-)}+\mathfrak B^{(+)}$.
 
 The lattice has the signed permutations of the axes. Those of determinant one form a group of $192$ elements. On spinors its double cover acts, with $384$ elements. We compare it with $\Spin(4)=\SU(2)\times\SU(2)$, whose representations are written $(j,j')$. The upper spinors are $(\frac12,0)$, the lower ones $(0,\frac12)$.
 
@@ -199,8 +199,8 @@ This is the reason why supersymmetry can be recovered. In the channel of the cur
  \draw[->] (0,-0.2)--(0,3.6) node[above] {size relative to the current (log)};
  \foreach \x/\t in {0.4/{$N$ (bare)},5.2/{$s$},10/{$0$ (fixed scale)}} \node[below] at (\x,-0.05) {\t};
  \draw[thick] (0,2.9)--(10,2.9) node[pos=0.6,above] {coefficients of $\partial_\mu\mathsf S_\mu,\ \partial_\mu\mathsf T_\mu,\ \mathcal E_2$ (absorbed)};
- \draw[thick,blue!60!black] (0,2.9)--(10,1.45); \node[blue!60!black] at (2.2,1.9) {rest of $b^{(-)}$: $M_{s,N}^{-1}$};
- \draw[thick,red!65!black] (0,0.02)--(10,1.42); \node[red!65!black] at (7.9,0.5) {$b^{(+)}$: $M_{0,N}^{-2}M_{s,N}$};
+ \draw[thick,blue!60!black] (0,2.9)--(10,1.45); \node[blue!60!black] at (2.2,1.9) {rest of $\mathfrak B^{(-)}$: $M_{s,N}^{-1}$};
+ \draw[thick,red!65!black] (0,0.02)--(10,1.42); \node[red!65!black] at (7.9,0.5) {$\mathfrak B^{(+)}$: $M_{0,N}^{-2}M_{s,N}$};
 \end{tikzpicture}
 \caption{The breaking on its way from the bare lattice to a fixed scale, on a logarithmic plot. The marginal coefficients do not decrease. They are removed by changing the current and the variation. What remains in the channel of the current decreases by $L^{-1}$ in each step. The part of the other chirality grows, but it starts so small that at the fixed scale both are of the order $M_{0,N}^{-1}$, up to small powers.}
 \label{ward:fig-flow}
@@ -235,16 +235,16 @@ There are numbers $q_N$ and $u_N\in\C^2$, depending on $\per$, with
 \begin{equation}\label{eq:ward-q}
   \abs{q_N-1}+\abs{u_N-(1,0)}\le\epsilon_N\to0\qquad\text{uniformly in }\per,
 \end{equation}
-and local fields $b^{\rm r}_N$ such that, exactly at each cutoff and for all $O$ as in Proposition~\ref{prop:susyward},
+and local fields $\mathfrak B^{\rm r}_N$ such that, exactly at each cutoff and for all $O$ as in Proposition~\ref{prop:susyward},
 \begin{equation}\label{eq:ward-mod}
-   -\sum_{o,\mu}(\partial^c_\mu f)\,\om_{\per,N}\big((u^1_N\mathsf S_\mu+u^2_N\mathsf T_\mu)(o)\,O\big)=g\,\om_{\per,N}(\delta^{q_N}_fO)-\om_{\per,N}\big(b^{\rm r}_N(f)\,O\big).
+   -\sum_{o,\mu}(\partial^c_\mu f)\,\om_{\per,N}\big((u^1_N\mathsf S_\mu+u^2_N\mathsf T_\mu)(o)\,O\big)=g\,\om_{\per,N}(\delta^{q_N}_fO)-\om_{\per,N}\big(\mathfrak B^{\rm r}_N(f)\,O\big).
 \end{equation}
 (a) Let $W$ be a product of renormalized gauge-invariant fields of any dimension at positive distance from $\supp f$. On the sequences of cutoffs and large periods of Theorems~\ref{thm:cutofflimit} and~\ref{thm:volume}, for $N\ge N_0(\per)$,
 \begin{equation}\label{eq:ward-gone}
-   Z_N\,\abs{\om_{\per,N}(b^{\rm r}_N(f)\,W)}\le C_{\per,f,W}\;a_N^{1/20}.
+   Z_N\,\abs{\om_{\per,N}(\mathfrak B^{\rm r}_N(f)\,W)}\le C_{\per,f,W}\;a_N^{1/20}.
 \end{equation}
 (b) Let $O_1,\dots,O_m$ be renormalized fields of dimensions $\Delta_i$ whose supports may meet $\supp f$ and each other, and $[O_1\cdots O_m]_N$ their renormalized product. For every nonempty $I\subset\{1,\dots,m\}$ there is a local field $c_N(O_I)$, not depending on $f$, $W$ and the other factors, such that
-$Z_Nb^{\rm r}_N(f)[O_1\cdots O_m]_NW$ plus $\sum_I\pm\,c_N(O_I)[O_{I^c}]_NW$ has an expectation bounded as in \eqref{eq:ward-gone}. The term $c_N(O_I)$ is supported where all points of $I$ and the point of $b^{\rm r}_N$ coincide. It consists of fields of dimension $w'$ with $n$ derivatives on the test functions, $w'+n\le w_I=\frac92+\sum_{i\in I}(\Delta_i-4)$, with coefficients at most $C_{\per,\varepsilon}\,a_N^{-(w_I-w'-n)-\varepsilon}$.
+$Z_N\mathfrak B^{\rm r}_N(f)[O_1\cdots O_m]_NW$ plus $\sum_I\pm\,c_N(O_I)[O_{I^c}]_NW$ has an expectation bounded as in \eqref{eq:ward-gone}. The term $c_N(O_I)$ is supported where all points of $I$ and the point of $\mathfrak B^{\rm r}_N$ coincide. It consists of fields of dimension $w'$ with $n$ derivatives on the test functions, $w'+n\le w_I=\frac92+\sum_{i\in I}(\Delta_i-4)$, with coefficients at most $C_{\per,\varepsilon}\,a_N^{-(w_I-w'-n)-\varepsilon}$.
 \end{theorem}
 
 \begin{proof}
@@ -266,13 +266,13 @@ Start with one of the rows $\mathcal E_i^{(-)}$ at the level $N$ and call its co
 \end{equation}
 converges like a geometric series, and the row is $D_N[w]$ plus an insertion whose size at the level $s$ is at most that of the $z_i$ with $i\le s$. We call it the harmless part.
 
-\emph{Choice of $q_N$ and $u_N$.} By Proposition~\ref{prop:class}(b), $w(\mathcal E_1)$ and $w(\mathcal E_2)$ tend to $(0;1,0,1)$ and $(0;0,0,1)$. So there is a unique $q_N$, close to one, for which $w=w(\mathcal E_1)-q_Nw(\mathcal E_2)$ has no component on $\mathcal O_3$. What remains is $\mathcal O_1$ and $\mathcal O_2$ on $f$, and the currents on $\partial_\mu f$. Both are the divergence of a combination $u^1_N\mathsf S_\mu+u^2_N\mathsf T_\mu$, with $u_N=(x_1,x_2)-v\to(1,0)$. Let $b^{\rm r}_N$ be $\mathcal E_1-q_N\mathcal E_2$ minus this divergence. Proposition~\ref{prop:susyward}, with the factor $q_N$ in $\delta U$, gives \eqref{eq:ward-mod}. The harmless part of charge $-1$, multiplied by $Z_N$, has at the level $s$ the size
+\emph{Choice of $q_N$ and $u_N$.} By Proposition~\ref{prop:class}(b), $w(\mathcal E_1)$ and $w(\mathcal E_2)$ tend to $(0;1,0,1)$ and $(0;0,0,1)$. So there is a unique $q_N$, close to one, for which $w=w(\mathcal E_1)-q_Nw(\mathcal E_2)$ has no component on $\mathcal O_3$. What remains is $\mathcal O_1$ and $\mathcal O_2$ on $f$, and the currents on $\partial_\mu f$. Both are the divergence of a combination $u^1_N\mathsf S_\mu+u^2_N\mathsf T_\mu$, with $u_N=(x_1,x_2)-v\to(1,0)$. Let $\mathfrak B^{\rm r}_N$ be $\mathcal E_1-q_N\mathcal E_2$ minus this divergence. Proposition~\ref{prop:susyward}, with the factor $q_N$ in $\delta U$, gives \eqref{eq:ward-mod}. The harmless part of charge $-1$, multiplied by $Z_N$, has at the level $s$ the size
 \begin{equation}\label{eq:ward-size}
    C_\varepsilon M_{0,N}^{1/2+\varepsilon}\,M_{s,N}^{-3/2+\varepsilon}\ \le\ C_\varepsilon\,M_{0,s}^{1/2+\varepsilon}\,M_{s,N}^{-1/20}.
 \end{equation}
 The factor $M_{0,s}^{1/2}$ is that of any renormalized field of dimension $\frac92$. The factor $M_{s,N}^{-1/20}$ tends to zero at each fixed level. The bounds on separated products are linear in the size of each factor, so \eqref{eq:ward-gone} follows for this part.
 
-\emph{Charge $+1$.} Here there is a single component, the coefficient $y$ of $\gamma(F)\cdot\lambda_+$, and it grows by $L^{1/2}$ in each step instead of decreasing by $L^{-1/2}$. No symmetry makes $y$ zero at finite cutoff. We determine its size by testing. The part of charge $+1$ of $b^{\rm r}_N$ is $\mathcal E_1^{(+)}-q_N\mathcal E_2^{(+)}$. By Proposition~\ref{prop:eom} its correlation with any distant field is exponentially small. Take for this field the reflection of $\gamma(F)\cdot\lambda_+$ in a plane. The correlation of $\gamma(F)\cdot\lambda_+$ with its own reflection is the square of a norm. At a small fixed scale it is close to its value for free fields, which is positive. So a coefficient $y$ that is not small would be visible at a distance. In numbers, by reflection positivity and Proposition~\ref{ward:prop-free} the correlation of the breaking is $y$ times a number of order $M_{0,N}^{1-\varepsilon}$ with a positive lower bound, up to a remainder that is smaller by the factor $M_{0,N}^{-2+\varepsilon}$. Hence
+\emph{Charge $+1$.} Here there is a single component, the coefficient $y$ of $\gamma(F)\cdot\lambda_+$, and it grows by $L^{1/2}$ in each step instead of decreasing by $L^{-1/2}$. No symmetry makes $y$ zero at finite cutoff. We determine its size by testing. The part of charge $+1$ of $\mathfrak B^{\rm r}_N$ is $\mathcal E_1^{(+)}-q_N\mathcal E_2^{(+)}$. By Proposition~\ref{prop:eom} its correlation with any distant field is exponentially small. Take for this field the reflection of $\gamma(F)\cdot\lambda_+$ in a plane. The correlation of $\gamma(F)\cdot\lambda_+$ with its own reflection is the square of a norm. At a small fixed scale it is close to its value for free fields, which is positive. So a coefficient $y$ that is not small would be visible at a distance. In numbers, by reflection positivity and Proposition~\ref{ward:prop-free} the correlation of the breaking is $y$ times a number of order $M_{0,N}^{1-\varepsilon}$ with a positive lower bound, up to a remainder that is smaller by the factor $M_{0,N}^{-2+\varepsilon}$. Hence
 \begin{equation}\label{eq:ward-y}
    \abs y\le C_{\per,\varepsilon}\,M_{0,N}^{-2+\varepsilon}.
 \end{equation}
@@ -281,7 +281,7 @@ After multiplication by $Z_N$ and the growth down to the level $s$ this is again
 \emph{Coinciding points.} If several insertions meet in one block, their joint contribution has the dimension $w_I$ by power counting. As in Theorem~\ref{thm:products} its components up to this dimension are subtracted level by level, and the subtractions form $c_N(O_I)$. Every term contains the breaking exactly once, so it carries the small factor of \eqref{eq:ward-size}, and the recursion for the products closes with this factor. The complete estimates are in the \repo{n1/research/overlap_adjoint_20261205/overlap_schedule_breaking_dec26.md}{proof of the vanishing of the breaking}, Theorems~1 to~3.
 \end{proof}
 
-Chirality restricts the fields in $c_N(O_I)$. The number of lower gluinos plus the number of derivatives is conserved modulo two by the rotation $x\mapsto-x$, and the charge is conserved modulo four. Together this gives $w'+n\equiv w_I$ modulo two for $b^{(-)}$ and $w'+n\equiv w_I-1$ for $b^{(+)}$. A nonconstant field has $w'\ge3$. Let the $O_i$ have dimension at most four. A gluino bilinear that meets $b^{(-)}$ gives a field of dimension $\frac72$. A current $F\cdot\lambda$ gives fields of dimension four, and bilinears with one derivative on the test function. A field of dimension four gives fields of dimension $\frac92$, or $\frac72$ with one derivative. Two currents give dimension $\frac72$, and a bilinear with a current gives dimension three. All these contacts are marginal, so in the channel of the current no inverse power of the spacing occurs apart from pure numbers. 
+Chirality restricts the fields in $c_N(O_I)$. The number of lower gluinos plus the number of derivatives is conserved modulo two by the rotation $x\mapsto-x$, and the charge is conserved modulo four. Together this gives $w'+n\equiv w_I$ modulo two for $\mathfrak B^{(-)}$ and $w'+n\equiv w_I-1$ for $\mathfrak B^{(+)}$. A nonconstant field has $w'\ge3$. Let the $O_i$ have dimension at most four. A gluino bilinear that meets $\mathfrak B^{(-)}$ gives a field of dimension $\frac72$. A current $F\cdot\lambda$ gives fields of dimension four, and bilinears with one derivative on the test function. A field of dimension four gives fields of dimension $\frac92$, or $\frac72$ with one derivative. Two currents give dimension $\frac72$, and a bilinear with a current gives dimension three. All these contacts are marginal, so in the channel of the current no inverse power of the spacing occurs apart from pure numbers. 
 \subsection{The equations of motion of the continuum theory}\label{ward:sec-quantum}
 
 The same method answers a natural question about the limit: which relations hold between the renormalized local fields? In the classical theory a polynomial vanishes on all solutions if it contains an equation of motion. In the quantum theory products are renormalized and mix with other fields, so it is not clear that such relations survive.

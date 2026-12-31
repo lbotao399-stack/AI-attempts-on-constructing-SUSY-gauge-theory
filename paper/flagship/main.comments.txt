@@ -14,3 +14,81 @@ Verbatim User Comment:
 Status / Action Summary:
 Addressed: added self-contained gray-framed block in Section 1 after Eq. (1.2) deriving Q_{L,A} = i Q_{E,A} and the Minkowski-Euclidean supercharge algebra from the standard Noether theorem (including the 2D string worldsheet contour-charge Q_L remark), harmonized Eq. (1.8), Appendix A, and NOTATION.md, rebuilt main.pdf cleanly, and synchronized the unified convention to lbotao399-stack/my-knowledge.
 ================================================================================
+
+================================================================================
+[2026-12-31 07:02 PST]
+File: paper/flagship/main.pdf
+Location: Section 1 (Introduction), Pages 3-6 (9 inline comments)
+
+Comment 2.1 — Location: "Supersymmetry and the renormalization group"
+Selected Excerpt:
+The variation of the lattice action under supersymmetry is a local operator b with an explicit factor a.
+Verbatim User Comment:
+有点泄露主要是命名智慧问题，这里b可以写类似[{S,S}]或许会更漂亮说一声是QME defect。
+Status / Action Summary:
+Addressed: renamed the generic breaking symbol b to the Majorana spinor QME defect \mathfrak B_\alpha across Sections 1, 10, Appendix A, and NOTATION.md, explicitly identifying it as the local non-divergence quantum-master-equation defect (the spinor coefficient of \frac{1}{2}\{S,S\} along the supersymmetry variation, with zero Haar-Berezin Jacobian).
+
+Comment 2.2 — Location: Theorem 1.1(c) & Eq. (1.4)
+Selected Excerpt:
+of J\mu and their adjoints are defined on the common domain, act on the local fields by graded commutators, satisfy (1.2), and annihilate \Omega. The energy density of the vacuum is zero.
+Verbatim User Comment:
+another problem , it should fix the notation (you can add a comment on the github to let it see the knowledge repo of my github to make sure the notation is the same). the Q_a you used here is sometimes a weyl and sometimes seems a majorana
+Status / Action Summary:
+Addressed: made the Weinberg-Srednicki 4-spinor Majorana column vs. 2-spinor Weyl block decomposition (\lambda_\alpha^A = -i(\lambda_a^A, \bar\lambda^{\dot a A})_\alpha, J_{\mu\alpha} = i(J_{\mu a}, \bar J_\mu{}^{\dot a})_\alpha, \hat Q_\alpha = i(\hat Q_a, \hat{\bar Q}^{\dot a})_\alpha) explicit across Sections 1, 11, Appendix A, and NOTATION.md, and posted a GitHub comment on PR #2574 pointing directly to lbotao399-stack/my-knowledge.
+
+Comment 2.3 — Location: Theorem 1.1(d)
+Selected Excerpt:
+H is a direct integral of sectors in which the vacuum is unique and in which (b) and (c) hold.
+Verbatim User Comment:
+how many? have we proved the number of the vacuum?
+Status / Action Summary:
+Addressed: clarified right after Theorem 1.1 that (d) establishes the ergodic decomposition into extremal pure phases without yet proving the sector count; proving spontaneous Z_4 -> Z_2 chiral symmetry breaking with \omega_v(\varphi) \neq 0 (giving the expected 2 vacua) requires infrared strong-coupling control beyond a_0 and remains open (Section 15).
+
+Comment 2.4 — Location: "One step, and all steps"
+Selected Excerpt:
+Its Gaussian part
+Verbatim User Comment:
+what is its gaussian part?
+Status / Action Summary:
+Addressed: explained explicitly that holding the coarse block-averaged fields fixed, expanding the fine gauge links to quadratic order around the classical block minimizer inside each L_{s+1}^4 cell together with the free overlap gluino coupled to the block-averaging noise gives a gapped quadratic fluctuation operator (mass gap ~ 1/a_{s+1}) with exponentially decaying propagators.
+
+Comment 2.5 — Location: "One step, and all steps", Eq. (1.5)
+Selected Excerpt:
+the density
+Verbatim User Comment:
+what do you mean by the density
+Status / Action Summary:
+Addressed: defined "the effective Boltzmann weight (the marginal measure density \rho_s of the coarse fields with respect to Haar measure at scale a_s)" explicitly before Eq. (1.5).
+
+Comment 2.6 — Location: "One step, and all steps", Eq. (1.6)
+Selected Excerpt:
+small
+Verbatim User Comment:
+exactly what is small
+Status / Action Summary:
+Addressed: replaced vague "+ small" in Eq. (1.6) with "+ r_s" and stated the quantitative bounds on r_s (telescoping one-loop lattice difference summing to O(1 + (\log \beta_N)^{1/100}) plus O(g_s^2) = O(\beta_s^{-1}) higher-loop/non-perturbative terms summing to O(\beta_N(1+\log\beta_N)^{-30}) = o(\log(a_0/a_N))).
+
+Comment 2.7 — Location: "One step, and all steps", paragraph 2
+Selected Excerpt:
+let the smoothness of the block averages increase slowly along the scales.
+Verbatim User Comment:
+a little bit weird , hard to understand
+Status / Action Summary:
+Addressed: explained concretely how convolving J_s uniform cube averages yields C^{J_s-2}-smooth block kernels (needed to renormalize composite operators up to dimension w \lesssim J_s) and how letting J_s grow slowly toward the UV cutoff constructs renormalized local fields of all scaling dimensions simultaneously.
+
+Comment 2.8 — Location: "The energy of the vacuum"
+Selected Excerpt:
+It appears in the flux of the current around the current itself, and (1.2) holds if e = 0
+Verbatim User Comment:
+a little bit more clear. what do you mean by the flus
+Status / Action Summary:
+Addressed: explained geometrically how Euclidean charges act by 3-sphere surface integrals ("fluxes") of the supercurrent and how exchanging two nested 3-spheres of J_{\mu a} and \bar J_{\nu\dot b} shrinks by Stokes's theorem to a small 3-sphere of \bar J_{\nu\dot b} around J_{\mu a}, yielding -2i(\sigma_E^\nu)_{a\dot b}(\Theta_{\mu\nu} - e\delta_{\mu\nu}).
+
+Comment 2.9 — Location: "Outline" (closing paragraph on [nov])
+Selected Excerpt:
+he proofs in this paper do not rely on them.
+Verbatim User Comment:
+准确地说是不是我们的精神和路径（尤其是overlap fermion路径本身）受他们启发很大，但整体来说是独立的
+Status / Action Summary:
+Addressed: revised the closing paragraph of Section 1 to acknowledge frankly that our multi-scale RG architecture and massless overlap-fermion filled-state route were strongly inspired by [nov] (and part of our Lean formalization adapts their published Lean library), while stating clearly that all proofs here are self-contained and highlighting the mechanisms developed from scratch for supersymmetry.
+================================================================================

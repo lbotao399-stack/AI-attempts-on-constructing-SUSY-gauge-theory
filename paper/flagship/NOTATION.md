@@ -10,7 +10,7 @@ Every section uses these symbols and no others for the same things. Macros are i
 | a,b ∈ {+,-}; ȧ,ḃ | Weyl indices, ε^{+-} = 1 = -ε_{+-}, raise with v^a = ε^{ab} v_b |
 | σ^μ_{aḃ} = (1, σ⃗) (Lorentz), (-i, σ⃗) (Euclid) | Weyl matrices |
 | γ^μ (Euclid) | hermitian, {γ^μ,γ^ν} = 2δ^{μν}, γ_5 = diag(1,1,-1,-1) |
-| α,β ∈ {1..4} | four-component index, lower on columns λ_α |
+| α,β ∈ {1..4} | four-component Majorana column index α = (a, ȧ) (lower undotted a, upper dotted ȧ): λ_α^A = -i(λ_a^A, λ̄^{ȧA})_α, J_{μα} = i(J_{μa}, J̄_μ^{ȧ})_α, Q̂_α = i(Q̂_a, Q̂̄^{ȧ})_α |
 | C^{αβ} | charge conjugation, antisymmetric; Cγ^μ symmetric, Cγ_5 antisymmetric; λ̄^α = λ_β C^{βα} |
 | A,B,C ∈ {1,2,3} | adjoint colour, structure constants ε^{ABC}, t_A = σ_A/2 |
 | ∇_μ = ∂_μ - i A_μ^A ρ(t_A) | covariant derivative; the action carries 1/g² |
@@ -50,7 +50,8 @@ Every section uses these symbols and no others for the same things. Macros are i
 |---|---|
 | O(V;f) | renormalized field of the polynomial V smeared with f |
 | Θ_{μν} | stress tensor; e vacuum energy density |
-| 𝖲_{μα} (S), 𝖳_{μα} (T) | the two lattice currents σ·F γ_μ λ and its partner; J_{μα} the conserved supercurrent |
+| 𝔟_α (𝔅_α) | lattice supersymmetry quantum-master-equation (QME) defect (breaking) |
+| 𝖲_{μα} (S), 𝖳_{μα} (T) | the two four-spinor lattice currents ½ F_{ρσ}γ^ργ^σγ_μλ and F_{μν}γ^νλ; J_{μα} = i(J_{μa}, J̄_μ^{ȧ})_α the conserved supercurrent |
 | 𝗊_a = i Q̂_{E,a}, 𝗊̄_ȧ | Lorentzian-normalized flux of the supercurrent through a closed surface (Q̂_a[E] = [𝗊_a E]) |
 | ensemble A, ensemble P | antiperiodic gluino; periodic with colour seams |
 | ℋ, Ω, 𝒟_∞ | Hilbert space, vacuum, common domain |

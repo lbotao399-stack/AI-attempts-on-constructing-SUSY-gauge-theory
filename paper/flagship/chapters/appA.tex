@@ -8,7 +8,7 @@ Directions are $\mu\in\{0,1,2,3\}$, and $0$ is time. In Minkowski space $\eta=\m
  \gamma^\mu=-\ii\begin{pmatrix}0&\sigma_E^\mu\\\bar\sigma_E^\mu&0\end{pmatrix},\qquad
  \{\gamma^\mu,\gamma^\nu\}=2\delta^{\mu\nu},\qquad \gamma_5=\gamma^0\gamma^1\gamma^2\gamma^3=\mathrm{diag}(1,1,-1,-1).
 \end{equation}
-The charge conjugation matrix $C=(C^{\alpha\beta})=\mathrm{diag}(\varepsilon^{ab},\varepsilon_{\dot a\dot b})$ is antisymmetric (with inverse $C^{-1}=(C_{\alpha\beta})=\mathrm{diag}(\varepsilon_{ab},\varepsilon^{\dot a\dot b})$), $C\gamma^\mu$ is symmetric, and $C\gamma_5$ is antisymmetric. A Majorana field has $\bar\lambda^\alpha=\lambda_\beta C^{\beta\alpha}$ ($\bar\lambda=\lambda^{T}C$) in Euclidean space; there is no independent conjugate field. $\lambda_\pm=\frac12(1\pm\gamma_5)\lambda$. The \emph{chirality} of a monomial is the number of $\lambda_+$ minus the number of $\lambda_-$.
+The charge conjugation matrix $C=(C^{\alpha\beta})=\mathrm{diag}(\varepsilon^{ab},\varepsilon_{\dot a\dot b})$ is antisymmetric (with inverse $C^{-1}=(C_{\alpha\beta})=\mathrm{diag}(\varepsilon_{ab},\varepsilon^{\dot a\dot b})$), $C\gamma^\mu$ is symmetric, and $C\gamma_5$ is antisymmetric. In the Weinberg--Srednicki four-spinor column basis $\alpha=(a,\dot a)$ (lower undotted $a$, upper dotted $\dot a$), four-component Majorana columns decompose into two-component Weyl blocks as $\lambda_\alpha^A=-\ii(\lambda_a^A,\bar\lambda^{\dot a A})_\alpha$, $J_{\mu\alpha}=\ii(J_{\mu a},\bar J_\mu{}^{\dot a})_\alpha$ (with $\bar J_{\mu\dot a}=\varepsilon_{\dot a\dot b}\bar J_\mu{}^{\dot b}$), and $\hQ_\alpha=\ii(\hQ_a,\widehat{\bar Q}^{\dot a})_\alpha$ (with $\widehat{\bar Q}_{\dot a}=\hQ^\dagger_{\dot a}$ on $\cH$). A Majorana field has $\bar\lambda^\alpha=\lambda_\beta C^{\beta\alpha}$ ($\bar\lambda=\lambda^{T}C$) in Euclidean space; there is no independent conjugate field. $\lambda_\pm=\frac12(1\pm\gamma_5)\lambda$. The \emph{chirality} of a monomial is the number of $\lambda_+$ minus the number of $\lambda_-$.
 
 \subsubsection*{Gauge field}
 The generators of $\su(2)$ are $t_A=\frac12\sigma_A$, $A=1,2,3$, with $[t_A,t_B]=\ii\epsilon^{ABC}t_C$. The covariant derivative is $\nabla_\mu=\partial_\mu-\ii A_\mu^A\rho(t_A)$ in the representation $\rho$, and $F_{\mu\nu}=\ii[\nabla_\mu,\nabla_\nu]$. The coupling stands in front of the action \eqref{eq:intro-action}, and $\beta=4/g^2$. The one-loop coefficient is $b_0=\frac{11}3\cdot2-\frac23\cdot2=6$. Per factor $L$ in the lattice spacing $\beta$ changes by $\frac{4b_0}{8\pi^2}\log L=\frac3{\pi^2}\log L$; the gauge field alone gives $\frac{11}{3\pi^2}\log L$.
@@ -38,7 +38,8 @@ $z_s$ & wave function factor of the gluino\\
 $O(V;f)$ & renormalized field of the polynomial $V$, smeared with $f$\\
 $\om_{\per,N}$, $\om_\per$, $\om$ & expectation at finite cutoff, limit $N\to\infty$, limit $\per\to\infty$\\
 $\Theta_{\mu\nu}$, $\evac$ & stress tensor, energy density of the vacuum\\
-$\mathsf S_\mu$, $\mathsf T_\mu$, $J_\mu$ & the two currents \eqref{eq:intro-currents}, the conserved supercurrent\\
+$\mathfrak B_\alpha$ & lattice supersymmetry QME defect (breaking)\\
+$\mathsf S_{\mu\alpha}$, $\mathsf T_{\mu\alpha}$, $J_{\mu\alpha}$ & the two four-spinor currents \eqref{eq:intro-currents}, the conserved supercurrent $\ii(J_{\mu a},\bar J_\mu{}^{\dot a})_\alpha$\\
 $\q_a$, $\qb_{\dot a}$ & flux of the supercurrent through a closed surface\\
 $\cZ_A$, $\cZ_P$ & partition functions with antiperiodic gluino, and with periodic gluino and colour seams\\
 \midrule
