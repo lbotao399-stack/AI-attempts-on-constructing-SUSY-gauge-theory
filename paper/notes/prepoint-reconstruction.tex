@@ -1,0 +1,79 @@
+\section*{Reconstruction from smeared fields}
+
+Write $W$ for the translation-corrected, centered Euclidean functional of the selected family, and $r$ for its reflected adjoint. The inputs are the compact product bounds, reflection positivity, the lower-family comparison and generation estimates, the angular-current identity for separated profiles, and the two-sided heat bound on the selected word carrier. We use the paper's Minkowski convention: $H=P_0$ is energy and $\mathbf P$ is spatial momentum.
+
+\paragraph{The word carrier and its translations.}
+For a finite word $F$ of strictly positive-time smeared fields, write $[F]$ for its class in the reflected-word Hilbert space, so that
+\[
+   \langle [F],[G]\rangle=W(rF\,G).
+\]
+The same definition by sesquilinearity applies to finite combinations of words. If $F_a$ denotes the word obtained by shifting its profiles by $a$, then
+\[
+ \|[F_a]-[F]\|^2
+ =W(rF_a F_a)-2\operatorname{Re}W(rF_a F)+W(rF F).
+\]
+The compact product bound implies convergence of each term as $a\to0$: for every fixed profile $f$ and derivative order $j$,
+\[
+ \|f(\cdot-a)-f\|_{C^j}\leq C_f |a|,
+\]
+on a single enlarged compact support. The resulting shifts are strongly continuous on the finite word carrier. Spatial shifts are isometries by translation invariance and reflection; the positive-time shifts are symmetric contractions by the reflected moment bound. Their extension to the completion is strongly continuous by density and uniform contractivity. The positive-time semigroup is self-adjoint and positive since $T(t)=T(t/2)^2$, hence $T(t)=e^{-tH}$ with $H\geq0$.
+
+The old lower-family carrier and the lower-word subspace of this carrier have the same reflected Gram form. Thus the linear map which sends each lower word to its new representative preserves the inner product, including its null space. Generation makes its range dense. It extends to a unitary $J$ intertwining the time and space shifts and carrying the old vacuum to the new one. The old joint spectral cone therefore transfers:
+\[
+             H\geq |\mathbf P|.
+\]
+Here the inequality is in the joint spectral calculus.
+
+\paragraph{The smeared rotation action.}
+Let $R_s$ be a one-parameter Euclidean rotation and $D(R_s)$ its action on the field labels, with the Spin(4) lift understood. On a separated product of smooth compact profiles consider
+\[
+ \mathcal W(s)= W\bigl((D(R_s)v_1,f_1\circ R_s^{-1}),\ldots,
+                        (D(R_s)v_k,f_k\circ R_s^{-1})\bigr).
+\]
+All supports remain in a common compact set on compact $s$ intervals, and the profiles are differentiable in every fixed $C^j$ seminorm. Multilinearity and the compact product bound allow differentiation under $W$. The spin and orbital terms in $\mathcal W'(s)$ are precisely the separated angular-current identity, so $\mathcal W'(s)=0$. Coordinate plane rotations generate the connected rotational group. This yields smeared Spin(4) covariance.
+
+\paragraph{The bounded heat point row.}
+For $g$ in a fixed compact spatial support, the spatial sharp-time forms obtained from the two-sided heat estimate are denoted by
+\[
+ R_\varepsilon(v;g)=e^{-\varepsilon H}\phi_v(g)e^{-\varepsilon H},
+ \qquad
+ \|R_\varepsilon(v;g)\|
+ \le C\varepsilon^{-N}|v|\|g\|_{C^j}.
+\]
+Choose $m\geq j+3$ and a smooth compact cutoff $\chi$ identically one near zero. In one variable set $p(t)=\chi(t)t_+^{m-1}/(m-1)!$. Then
+\[
+ \delta_0=\partial^m p-q,\qquad q\in C_c^\infty,\quad p\in C_c^{j+1},
+\]
+where $q$ is the sum of terms in which the derivatives hit $\chi$. Tensoring gives eight terms
+$\delta_{\mathbf 0}=\sum_\alpha\partial^\alpha g_\alpha$,
+with $\alpha_i\in\{0,m\}$ and compact $C^{j+1}$ coefficients.
+
+In the convention $U(\mathbf y)=e^{-i\mathbf y\cdot\mathbf P}$, spatial covariance implies $\phi_v(\partial_i g)=i[P_i,\phi_v(g)]$ on the heat-smoothed forms. Expanding the repeated commutator gives the bounded heat point row
+\[
+\begin{split}
+ A_\varepsilon(v)=\sum_\alpha\sum_{\beta\leq\alpha}
+ i^{|\alpha|}{\alpha\choose\beta}(-1)^{|\alpha|-|\beta|}
+ &\bigl[\mathbf P^\beta e^{-\varepsilon H/2}\bigr]\,
+ R_{\varepsilon/2}(v;g_\alpha)\\[-2pt]
+ &\bigl[\mathbf P^{\alpha-\beta}e^{-\varepsilon H/2}\bigr].
+\end{split}
+\]
+The transferred cone controls every factor, since
+\[
+ \|\mathbf P^\gamma e^{-\varepsilon H/2}\|
+ \leq \sup_{E\geq0} E^{|\gamma|}e^{-\varepsilon E/2}.
+\]
+Consequently $\|A_\varepsilon(v)\|\leq C'\varepsilon^{-N-3m}|v|$ for $0<\varepsilon\leq1$. Compact smooth approximation of the $g_\alpha$ in $C^j$ proves the same point-row formula as a limit of the smeared one. The different positive heat splittings are compatible by the semigroup and spatial covariance.
+
+\paragraph{The off-diagonal point kernel.}
+For strictly ordered Euclidean times $t_1<\cdots<t_k$ choose $\varepsilon>0$ with each consecutive gap greater than $2\varepsilon$. The point kernel is obtained by the ordered product of $A_\varepsilon(v_i)$ with the residual heat and spatial shifts, in the original Euclidean time convention (the earlier operator is on the left),
+\[
+ \langle\Omega, A_\varepsilon(v_1) B_{1,2}A_\varepsilon(v_2)
+      \cdots B_{k-1,k}A_\varepsilon(v_k)\Omega\rangle,
+ \qquad
+ B_{i,i+1}=e^{-(t_{i+1}-t_i-2\varepsilon)H}
+                U(\mathbf x_{i+1}-\mathbf x_i).
+\]
+With $A_\varepsilon(v;\mathbf x)=U(\mathbf x)A_\varepsilon(v)U(-\mathbf x)$, the displacement follows from $U(-\mathbf x_i)U(\mathbf x_{i+1})$; reordering the labels contributes the graded permutation sign. The endpoint heat terms disappear on the invariant vacuum. The expression has the original smeared read by the compact temporal and spatial form constructions. The joint cone gives analyticity of each residual factor in the complex tube $\operatorname{Re}g>|\operatorname{Im}\mathbf y|$.
+
+For any distinct Euclidean points $x_1,\ldots,x_k$, choose a direction $n$ outside the finite union of great spheres $n\cdot(x_i-x_j)=0$. A rotation taking $n$ to the time direction strictly orders the rotated times locally. Define the local kernel by the strict-time formula with the rotated labels. Smeared rotation covariance identifies its integrals against all local tensor profiles with $W$. Two such kernels agree on overlaps, by applying normalized product bumps converging to any given point of the overlap. They therefore form one analytic off-diagonal kernel with the same smeared correlations.
