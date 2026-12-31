@@ -27,7 +27,7 @@ def Gap {c : Paper.SU2 → ℝ} {p : ℕ → ℝ} {N : ℕ → ℕ → ℕ+} {β
     ∃ (ℓ : ℝ) (t : ℕ → ℕ), StrictMono t ∧ Tendsto (fun i => e (ψ (t i))) atTop (𝓝 ℓ) ∧
       (ℓ ≤ 0 → ∃ Y : LimitData X W, Nonempty (GapClauses Y.o (pointsOf Y.W') Y.j Y.d Y.δ Y.z Y.y))
 
-/-- **The mass gap from the present list for the target and the clauses of the gap**, both for the limits that the list allows. Conditional: `AuxiliaryPositive`, the clauses of `CoreInputs`, `Products` and `Gap` are not proved. -/
+/-- **The mass gap from the present list for the target and the clauses of the gap**, both for the limits that the list allows. Conditional: the clauses of `CoreInputs`, `Products` and `Gap` are not proved. `AuxiliaryPositive` is proved in `Auxiliary/Positive.lean`. -/
 def GapFromProducts : Prop :=
   AuxiliaryPositive → Nonempty (CoreInputs fun a => a.Products ∧ Gap a) → GapFromTarget.SuperYangMillsWithGap
 

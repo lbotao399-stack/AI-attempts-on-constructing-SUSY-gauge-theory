@@ -15,7 +15,7 @@ open scoped Topology ComplexConjugate
 
 namespace GapAverage
 
-/-- **The mass gap from `FloorInputs` and the clauses of the gap**, both for the limits that the list allows. Conditional: `AuxiliaryPositive`, the clauses of `FloorInputs`, `Products` and `Gap` are not proved. -/
+/-- **The mass gap from `FloorInputs` and the clauses of the gap**, both for the limits that the list allows. Conditional: the clauses of `FloorInputs`, `Products` and `Gap` are not proved. `AuxiliaryPositive` is proved in `Auxiliary/Positive.lean`. -/
 def GapFromFloor : Prop :=
   AuxiliaryPositive → Nonempty (FloorInputs fun a => a.Products ∧ Gap a) → GapFromTarget.SuperYangMillsWithGap
 

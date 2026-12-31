@@ -67,6 +67,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `Energy.SelectionFloor`; `RootFromFloor`, conditional (`Statements/EnergyFloor.lean`) | the list `CoreInputs` with one clause `floor` in place of `small` and `scalar`: for each retained period and all late cutoffs, one coupling with a lower bound for the magnetic partition function. An exchange: `floor` is an open estimate. Idea and 4.19 proof: Guo Shaoyang (#2545) | 30(a), only the choice of the couplings, periods and cutoffs | `TargetReconstruction/EnergyFloor/` |
 | `Energy.SelectionReal`, `Energy.QuotientSmooth`, `RealAsksNoMore`; `RootFromReal`, conditional (`Statements/EnergyReal.lean`) | the list `FloorInputs` without the clause `coupling`: the bare coupling needs real slopes only, bounded below and above in `rate`. An exchange: `rate`, `size`, `floor` are open estimates. Idea and 4.19 proof: Guo Shaoyang (#2558) | 30(a), only the choice of the couplings, periods and cutoffs | `TargetReconstruction/Energy/Real/` |
 | `Energy.SelectionFamily`, `FamilyAsksNoMore`; `RootFromFamily`, conditional (`Statements/EnergyFamily.lean`) | the list `RealInputs` with a sequence of schedules `l = 0, 1, …` in place of one: the box `i + k` of the schedule `l` and the box `i` of the schedule `l + 1` are one lattice; the constants are common to all `l`, the theory is built on the schedule `0`. An exchange: every estimate stays open | 30(a), only the choice of the couplings, periods and cutoffs | `TargetReconstruction/EnergyFamily.lean`, `Energy/Family/` |
+| `OneAsksNoMore`; `RootFromOne`, conditional (`Statements/OneInputs.lean`) | **the present list.** `FamilyInputs` with `WordComparison` in place of `Comparison`: one auxiliary observable for each whole word. An exchange: every estimate stays open | all steps with an open clause; the header of the file has the table | `TargetReconstruction/OneInputs.lean` |
 | `partitionP_nonneg` (`TargetReconstruction/Twisted/Nonneg.lean`) | the partition function with one unit of flux and a periodic gluino is not negative, on every lattice, at every bare coupling and for every cutoff of `Paper.Target` | 3, for the vacuum energy | `TargetReconstruction/Twisted/Nonneg.lean` |
 
 ## Compiling
@@ -752,6 +753,22 @@ theorem TargetReconstruction.familyAsksNoMore : FamilyAsksNoMore
 * The proof is the one of `selectionReal` (after Guo Shaoyang, #2558). Only the transfer from the box `i + k` to the box `i` changes: `Energy/Family/Tail.lean` and `Transfer.lean` go from `l` to `l + 1`, for all late cutoffs. A proof of `sign`, `floor`, `rate` or `arrays` must not use this selection.
 
 To compile: `compile.py` with the module name `TargetReconstruction.EnergyFamily` after `OUT`; the paths as for `TurnDefect`.
+
+## `OneInputs`: the present list
+
+```lean
+theorem TargetReconstruction.superYangMills_of_one : Nonempty (OneInputs fun a => a.Products) → Paper.SuperYangMills
+theorem TargetReconstruction.oneAsksNoMore : OneAsksNoMore
+```
+
+`OneInputs` joins two changes that were made apart: the sequence of schedules (`FamilyInputs`, #2627) and the comparison for whole words (`WordComparison`, #2589). The header of [`Statements/OneInputs.lean`](TargetReconstruction/Statements/OneInputs.lean) has one table with every clause, its kind and its source on paper.
+
+* The root is **conditional**: no clause of the list is proved for the lattice of the target, and no step is finished by it. It has no other premise, since `AuxiliaryPositive` is proved.
+* `oneAsksNoMore` shows that the list asks no more than `FamilyInputs`. The only clause that asks for less is `comparison`.
+* The derivative at finite cutoff (Guo Shaoyang, #2534) supplies the clause `laws.derivative` and is no clause itself; the header says why.
+* `Energy.Schedules.Estimates.select` is the selection of the coupling and of the subsequences for any property of the lattices; the root with the mass gap (`gap_average_432_20261231/GapAverage/OneInputs.lean`) uses the same lemma. A proof of a clause of the list must not use this selection.
+
+[`READING.md`](READING.md) says which definitions the statement depends on. To compile: `compile.py` with the module name `TargetReconstruction.OneInputs` after `OUT`; the paths as for `TurnDefect`.
 
 ## `AuxiliaryTwist`: the finite inequality for the flux
 

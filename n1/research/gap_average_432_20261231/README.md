@@ -12,10 +12,12 @@ theorem GapAverage.gapFromWords :
 theorem GapAverage.gapFromOpen :  -- the clauses beside `OpenInputs`, asked for every limit
     (∃ I : TargetReconstruction.OpenInputs, ∀ φ ψ S W, StrictMono φ → StrictMono ψ → I.X.CutoffLimit I.c I.β φ S → PeriodLimit ψ S W →
       ∃ Y : LimitData I.X W, Nonempty (GapClauses Y.o (pointsOf Y.W') Y.j Y.d Y.δ Y.z Y.y)) → GapFromTarget.SuperYangMillsWithGap
-theorem GapAverage.gapFromProducts :  -- the clauses beside the present list, in its clause `energy`
+theorem GapAverage.gapFromProducts :  -- the clauses beside the list `CoreInputs`, in its clause `energy`
     TargetReconstruction.AuxiliaryPositive → Nonempty (TargetReconstruction.CoreInputs fun a => a.Products ∧ GapAverage.Gap a) → GapFromTarget.SuperYangMillsWithGap
 theorem GapAverage.gapFromFloor :  -- the same clauses beside the list with one magnetic reading for each retained period
     TargetReconstruction.AuxiliaryPositive → Nonempty (TargetReconstruction.FloorInputs fun a => a.Products ∧ GapAverage.Gap a) → GapFromTarget.SuperYangMillsWithGap
+theorem GapAverage.superYangMillsWithGap_of_one :  -- the same clauses beside the present list `OneInputs`
+    Nonempty (TargetReconstruction.OneInputs fun a => a.Products ∧ a.Gap) → GapFromTarget.SuperYangMillsWithGap
 theorem GapAverage.superYangMillsWithGap_of_family :  -- the same clauses beside the list with a sequence of schedules; they concern the schedule 0 only
     Nonempty (TargetReconstruction.FamilyInputs fun a => a.Products ∧ GapAverage.Gap a) → GapFromTarget.SuperYangMillsWithGap
 theorem GapAverage.superYangMillsWithGap_of_real :  -- the next theorem with the exact part of Step 5 put in
