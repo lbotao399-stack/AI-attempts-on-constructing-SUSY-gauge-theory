@@ -1,0 +1,96 @@
+ActualOrdinaryDualPrincipalMatrixFactors432.lean:24:6: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [actualHistGmerDiag432, ̲actualHistGhatDiag432, ̲ActualDiagonalPoleSplit.Gmer,
+        Matrix.d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵smul_apply, ̲div_eq_mul_inv, ̲mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryDualPrincipalMatrixFactors432.lean:25:54: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵G̵m̵e̵r̵D̵i̵a̵g̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵G̵h̵a̵t̵D̵i̵a̵g̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵h̵]̵[̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲G̲m̲e̲r̲D̲i̲a̲g̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲G̲h̲a̲t̲D̲i̲a̲g̲4̲3̲2̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryDualPrincipalMatrixFactors432.lean:55:6: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵s̵t̵F̵1̵D̵i̵a̵g̵,̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵G̵m̵e̵r̵D̵i̵a̵g̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵m̵u̵l̵_̵d̵i̵a̵g̵o̵n̵a̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵h̵]̵[̲h̲i̲s̲t̲F̲1̲D̲i̲a̲g̲,̲ ̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲G̲m̲e̲r̲D̲i̲a̲g̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲d̲i̲a̲g̲o̲n̲a̲l̲_̲m̲u̲l̲_̲d̲i̲a̲g̲o̲n̲a̲l̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryDualPrincipalMatrixFactors432.lean:53:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualOrdinaryDualPrincipalMatrixFactors432.lean:88:6: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵H̵D̵e̵l̵t̵a̵,̵a̵c̵t̵u̵a̵l̵R̵e̵g̵u̵l̵a̵r̵H̵s̵y̵m̵b̵o̵l̵,̵h̵i̵s̵t̵F̵2̵D̵i̵a̵g̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵m̵u̵l̵_̵d̵i̵a̵g̵o̵n̵a̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵h̵]̵[̲a̲c̲t̲u̲a̲l̲H̲D̲e̲l̲t̲a̲,̲ ̲a̲c̲t̲u̲a̲l̲R̲e̲g̲u̲l̲a̲r̲H̲s̲y̲m̲b̲o̲l̲,̲ ̲h̲i̲s̲t̲F̲2̲D̲i̲a̲g̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲d̲i̲a̲g̲o̲n̲a̲l̲_̲m̲u̲l̲_̲d̲i̲a̲g̲o̲n̲a̲l̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryDualPrincipalMatrixFactors432.lean:96:35: warning: This simp argument is unused:
+  Matrix.diagonal_mul_diagonal
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵s̵t̵F̵2̵I̵n̵v̵D̵i̵a̵g̵,̵h̵i̵s̵t̵F̵2̵D̵i̵a̵g̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵m̵u̵l̵_̵d̵i̵a̵g̵o̵n̵a̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵F̵[̲h̲i̲s̲t̲F̲2̲I̲n̲v̲D̲i̲a̲g̲,̲ ̲h̲i̲s̲t̲F̲2̲D̲i̲a̲g̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲d̲i̲a̲g̲o̲n̲a̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲F̲ I]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryDualPrincipalMatrixFactors432.lean:97:6: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵s̵t̵F̵2̵I̵n̵v̵D̵i̵a̵g̵,̵h̵i̵s̵t̵F̵2̵D̵i̵a̵g̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵m̵u̵l̵_̵d̵i̵a̵g̵o̵n̵a̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵F̵[̲h̲i̲s̲t̲F̲2̲I̲n̲v̲D̲i̲a̲g̲,̲ ̲h̲i̲s̲t̲F̲2̲D̲i̲a̲g̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲d̲i̲a̲g̲o̲n̲a̲l̲_̲m̲u̲l̲_̲d̲i̲a̲g̲o̲n̲a̲l̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲F̲ I]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryDualPrincipalMatrixFactors432.lean:97:28: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵s̵t̵F̵2̵I̵n̵v̵D̵i̵a̵g̵,̵h̵i̵s̵t̵F̵2̵D̵i̵a̵g̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵m̵u̵l̵_̵d̵i̵a̵g̵o̵n̵a̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵F̵[̲h̲i̲s̲t̲F̲2̲I̲n̲v̲D̲i̲a̲g̲,̲ ̲h̲i̲s̲t̲F̲2̲D̲i̲a̲g̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲d̲i̲a̲g̲o̲n̲a̲l̲_̲m̲u̲l̲_̲d̲i̲a̲g̲o̲n̲a̲l̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲d̲i̲a̲g̲o̲n̲a̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲F̲ I]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryDualPrincipalMatrixFactors432.lean:98:35: warning: This simp argument is unused:
+  Matrix.diagonal_mul_diagonal
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵s̵t̵F̵2̵I̵n̵v̵D̵i̵a̵g̵,̵h̵i̵s̵t̵F̵2̵D̵i̵a̵g̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵m̵u̵l̵_̵d̵i̵a̵g̵o̵n̵a̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵]̵[̲h̲i̲s̲t̲F̲2̲I̲n̲v̲D̲i̲a̲g̲,̲ ̲h̲i̲s̲t̲F̲2̲D̲i̲a̲g̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲d̲i̲a̲g̲o̲n̲a̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryDualPrincipalMatrixFactors432.lean:99:6: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵s̵t̵F̵2̵I̵n̵v̵D̵i̵a̵g̵,̵h̵i̵s̵t̵F̵2̵D̵i̵a̵g̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵m̵u̵l̵_̵d̵i̵a̵g̵o̵n̵a̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵]̵[̲h̲i̲s̲t̲F̲2̲I̲n̲v̲D̲i̲a̲g̲,̲ ̲h̲i̲s̲t̲F̲2̲D̲i̲a̲g̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲d̲i̲a̲g̲o̲n̲a̲l̲_̲m̲u̲l̲_̲d̲i̲a̲g̲o̲n̲a̲l̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryDualPrincipalMatrixFactors432.lean:99:28: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵s̵t̵F̵2̵I̵n̵v̵D̵i̵a̵g̵,̵h̵i̵s̵t̵F̵2̵D̵i̵a̵g̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵m̵u̵l̵_̵d̵i̵a̵g̵o̵n̵a̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵]̵[̲h̲i̲s̲t̲F̲2̲I̲n̲v̲D̲i̲a̲g̲,̲ ̲h̲i̲s̲t̲F̲2̲D̲i̲a̲g̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲d̲i̲a̲g̲o̲n̲a̲l̲_̲m̲u̲l̲_̲d̲i̲a̲g̲o̲n̲a̲l̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲d̲i̲a̲g̲o̲n̲a̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryDualPrincipalMatrixFactors432.lean:115:6: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵s̵t̵F̵2̵I̵n̵v̵D̵i̵a̵g̵,̵h̵i̵s̵t̵F̵2̵D̵i̵a̵g̵,̵a̵c̵t̵u̵a̵l̵R̵e̵g̵u̵l̵a̵r̵H̵s̵y̵m̵b̵o̵l̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵m̵u̵l̵_̵d̵i̵a̵g̵o̵n̵a̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵h̵]̵[̲h̲i̲s̲t̲F̲2̲I̲n̲v̲D̲i̲a̲g̲,̲ ̲h̲i̲s̲t̲F̲2̲D̲i̲a̲g̲,̲ ̲a̲c̲t̲u̲a̲l̲R̲e̲g̲u̲l̲a̲r̲H̲s̲y̲m̲b̲o̲l̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲d̲i̲a̲g̲o̲n̲a̲l̲_̲m̲u̲l̲_̲d̲i̲a̲g̲o̲n̲a̲l̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualOrdinaryPrincipalFilterCovariance432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOrdinaryPrincipalMetricDifferenceMatrix432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
