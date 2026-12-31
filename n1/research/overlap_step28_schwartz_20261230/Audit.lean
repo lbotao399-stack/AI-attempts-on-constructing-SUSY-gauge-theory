@@ -1435,6 +1435,35 @@ open ChargeLimit.Physical
 #check ChargeLimit.Screen.pair_iff
 #check ChargeLimit.Screen.point_congr
 #check ChargeLimit.Screen.exact_criterion
+#check ChargeLimit.OneField.Single.words
+#check ChargeLimit.OneField.Single.separating
+#check ChargeLimit.OneField.prior_iff
+#check ChargeLimit.OneField.rigid
+#check ChargeLimit.OneField.criterion
+#check ChargeLimit.OneField.NonnegativeOn.support
+#check ChargeLimit.OneField.Inequalities.single
+#check ChargeLimit.OneField.balance_of_tests
+#check ChargeLimit.OneField.balance_congr
+#check ChargeLimit.OneField.algebra_iff
+#check ChargeLimit.OneField.finite_iff
+#check ChargeLimit.OneField.scalar_criterion
+#check ChargeLimit.OneField.common
+#check ChargeLimit.OneField.budget
+#check ChargeLimit.OneField.feasible
+#check ChargeLimit.OneField.moving
+#check ChargeLimit.OneField.Approx.energy
+#check ChargeLimit.OneField.Single.silent
+#check ChargeLimit.OneField.invisible
+#check ChargeLimit.OneField.unbounded_iff
+#check ChargeLimit.OneField.Approx.spectral
+#check ChargeLimit.OneField.nonzero
+#check ChargeLimit.OneField.approximate_iff
+#check ChargeLimit.OneField.batch_criterion
+#check ChargeLimit.OneField.law_nonzero
+#check ChargeLimit.OneField.common_approx
+#check ChargeLimit.OneField.search_iff
+#check ChargeLimit.OneField.decision
+#check ChargeLimit.OneField.Screened.construct
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -2853,6 +2882,35 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Screen.pair_iff
 #print axioms ChargeLimit.Screen.point_congr
 #print axioms ChargeLimit.Screen.exact_criterion
+#print axioms ChargeLimit.OneField.Single.words
+#print axioms ChargeLimit.OneField.Single.separating
+#print axioms ChargeLimit.OneField.prior_iff
+#print axioms ChargeLimit.OneField.rigid
+#print axioms ChargeLimit.OneField.criterion
+#print axioms ChargeLimit.OneField.NonnegativeOn.support
+#print axioms ChargeLimit.OneField.Inequalities.single
+#print axioms ChargeLimit.OneField.balance_of_tests
+#print axioms ChargeLimit.OneField.balance_congr
+#print axioms ChargeLimit.OneField.algebra_iff
+#print axioms ChargeLimit.OneField.finite_iff
+#print axioms ChargeLimit.OneField.scalar_criterion
+#print axioms ChargeLimit.OneField.common
+#print axioms ChargeLimit.OneField.budget
+#print axioms ChargeLimit.OneField.feasible
+#print axioms ChargeLimit.OneField.moving
+#print axioms ChargeLimit.OneField.Approx.energy
+#print axioms ChargeLimit.OneField.Single.silent
+#print axioms ChargeLimit.OneField.invisible
+#print axioms ChargeLimit.OneField.unbounded_iff
+#print axioms ChargeLimit.OneField.Approx.spectral
+#print axioms ChargeLimit.OneField.nonzero
+#print axioms ChargeLimit.OneField.approximate_iff
+#print axioms ChargeLimit.OneField.batch_criterion
+#print axioms ChargeLimit.OneField.law_nonzero
+#print axioms ChargeLimit.OneField.common_approx
+#print axioms ChargeLimit.OneField.search_iff
+#print axioms ChargeLimit.OneField.decision
+#print axioms ChargeLimit.OneField.Screened.construct
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -3351,5 +3409,22 @@ run_cmd do
   checkInput env `ChargeLimit.Screen.cost true
   checkInput env `ChargeLimit.Screen.Point true
   checkInput env `ChargeLimit.Screen.Construction
+  checkInput env `ChargeLimit.OneField.Samples true
+  checkInput env `ChargeLimit.OneField.Prior true
+  checkInput env `ChargeLimit.OneField.Checks true
+  checkInput env `ChargeLimit.OneField.Construction true
+  checkInput env `ChargeLimit.OneField.Inequalities true
+  checkInput env `ChargeLimit.OneField.Balance true
+  checkInput env `ChargeLimit.OneField.Algebra true
+  checkInput env `ChargeLimit.OneField.Flat true
+  checkInput env `ChargeLimit.OneField.ScalarConstruction true
+  checkInput env `ChargeLimit.OneField.read true
+  checkInput env `ChargeLimit.OneField.Satisfiable true
+  checkInput env `ChargeLimit.OneField.Approx true
+  checkInput env `ChargeLimit.OneField.Batch true
+  checkInput env `ChargeLimit.OneField.Batches true
+  checkInput env `ChargeLimit.OneField.BatchConstruction true
+  checkInput env `ChargeLimit.OneField.Search true
+  checkInput env `ChargeLimit.OneField.Screened true
 
 end ChargeLimitAudit

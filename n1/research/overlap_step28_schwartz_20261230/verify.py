@@ -478,6 +478,23 @@ INPUTS = (
     "ChargeLimit.Screen.cost",
     "ChargeLimit.Screen.Point",
     "ChargeLimit.Screen.Construction",
+    "ChargeLimit.OneField.Samples",
+    "ChargeLimit.OneField.Prior",
+    "ChargeLimit.OneField.Checks",
+    "ChargeLimit.OneField.Construction",
+    "ChargeLimit.OneField.Inequalities",
+    "ChargeLimit.OneField.Balance",
+    "ChargeLimit.OneField.Algebra",
+    "ChargeLimit.OneField.Flat",
+    "ChargeLimit.OneField.ScalarConstruction",
+    "ChargeLimit.OneField.read",
+    "ChargeLimit.OneField.Satisfiable",
+    "ChargeLimit.OneField.Approx",
+    "ChargeLimit.OneField.Batch",
+    "ChargeLimit.OneField.Batches",
+    "ChargeLimit.OneField.BatchConstruction",
+    "ChargeLimit.OneField.Search",
+    "ChargeLimit.OneField.Screened",
 )
 
 

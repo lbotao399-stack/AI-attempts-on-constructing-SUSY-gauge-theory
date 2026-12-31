@@ -15,6 +15,12 @@ route with scalar reconstruction and no heat carrier. Its extra
 Ward statistic is built from finite signed measurements. It also
 gives an exact sectorwise version for the article target.
 
+For an alternative direct test of the signed word data, see the
+[six-entry criterion](ONEFIELD.md). It derives the full forward
+spectrum from local moments and small batches of vacuum readings
+at four orders. It also gives a sectorwise target equivalence with
+no common triple or bound on the trial coefficients.
+
 ## Equivalent input using the actual breaking
 
 [`MicroTrials.construct`](ChargeLimit/WardTarget.lean) replaces the

@@ -22,6 +22,10 @@ The extra Ward measurements can be restricted to **orders 2, 3, 4 and
   on four open patches. See `Pass.construct` for the implication to
   the article target. This route imposes extra hypotheses on the law.
 
+The [one-field argument](ONEFIELD.md) gives another version which
+derives the spectrum, using the same four orders and arbitrary
+Gaussian rational trials in small batches.
+
 ## The vacuum tests and their degree
 
 At a triple $p=(z,y,w)\in\mathbb C^2\times\mathbb R$ with $w>0$,

@@ -7,6 +7,10 @@ They use fixed coefficients $z,y,w$ across the entire law. The
 describes the intended order of the Euclidean arguments.
 All cutoffs in the following tests are on continuum field words.
 
+The [six-entry criterion](ONEFIELD.md) replaces arbitrary spectator
+words with vacuum measurements and one-field Gram comparisons.
+It includes both a fixed-coefficient and a sectorwise theorem.
+
 ## A scalar criterion
 
 Let $m$ be a number for every word in the target multiplet, smeared

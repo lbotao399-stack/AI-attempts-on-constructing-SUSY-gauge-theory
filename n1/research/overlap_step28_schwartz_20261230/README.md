@@ -19,6 +19,7 @@ See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [six readings and the scalar construction with normalized charges](CALIBRATION.md),
 [coefficient recovery from the signed finite lattice](ESTIMATOR.md),
 [the Ward equations at orders two, three, four and six](SCREEN.md),
+[deriving the spectrum and the charges from six-entry tests](ONEFIELD.md),
 [the exact Haar reduction of the finite integral](REDUCTION.md),
 [absolute bounds for every signed numerator](MINORS.md),
 [an exponential obstruction to pure Wilson comparison](PRESSURE.md),
@@ -79,6 +80,8 @@ The deductive starting point depends on the work available upstream.
 
 | Starting point | Lean entry in `ChargeLimit` | Conclusion |
 |---|---|---|
+| Signed all-order limits on a law of local word lists, ergodicity, running, and arbitrarily accurate fits on batches of at most six numbers | [OneField.batch_criterion](ChargeLimit/OneFieldBatch.lean) and [proof guide](ONEFIELD.md) | Exact target equivalence. No spectral input or coefficient bounds. The extra readings use orders 2, 3, 4 and 6 |
+| Sampled signed correlations with local moments, vacuum bounds, separated short distances and finite searches on four patches | [OneField.decision and Screened.construct](ChargeLimit/OneFieldDecision.lean) | Test for a common triple and construct the target. The full spectrum follows from the measurements |
 | The original action, any parity-preserving mixing and any tame current | [LatticeWard.ward](ChargeLimit/WardProfile.lean) and [joint](ChargeLimit/WardJoint.lean) | Finite identity including coincidences and the exact signed difference formula for any ordered insertion |
 | Ordered two-point convergence to a Wightman average and convergent current rows | [LatticeWard.test_iff](ChargeLimit/WardOneSided.lean), [original_mean](ChargeLimit/WardAll.lean), [all_orders](ChargeLimit/WardRecover.lean) | A one-sided test on the lattice breaking is equivalent to operator conservation almost everywhere. With ordinary limits at all orders it detects all separated breakings |
 | Matched scalar and heat trials with the lattice breaking test on one selected curve and the two bilinear variations on the vacuum | [Heat.Assembly.MicroTrials.construct](ChargeLimit/WardTarget.lean) and [input guide](BREAKING.md) | Recover the full elementary Ward table and the combined construction theorem below |
