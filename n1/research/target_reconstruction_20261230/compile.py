@@ -2,13 +2,15 @@
 
 LEAN=<lean 4.32.0> LEAN_PATH=<Mathlib and its packages, and a directory with Paper/*.olean> python3 compile.py OUT [MODULE...]
 
-Sources are `TargetReconstruction/` here and the ported library in `donors/`. Objects go to OUT, one log per module to OUT/log.
+Sources are `TargetReconstruction/` here, the ported library in `donors/`, and the lattice translations of Renko6626 in the directory
+`overlap_actual_source_20261231/translation` beside this one (read there, not copied). Objects go to OUT, one log per module to OUT/log.
 Without MODULE it compiles `TargetReconstruction.Reconstruction`. J is the number of processes (default 4).
 A module whose object is newer than its source and its imports is not compiled again.
 """
 import concurrent.futures as cf, os, pathlib, re, subprocess, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
+ROOTS = HERE, HERE / "donors", HERE.parent / "overlap_actual_source_20261231" / "translation"
 OUT = pathlib.Path(sys.argv[1]).resolve()
 LEAN = os.environ["LEAN"]
 ENV = {**os.environ, "LEAN_PATH": f"{OUT}:{os.environ['LEAN_PATH']}"}
@@ -16,7 +18,7 @@ ENV = {**os.environ, "LEAN_PATH": f"{OUT}:{os.environ['LEAN_PATH']}"}
 
 def source(m):
     f = m.replace(".", "/") + ".lean"
-    return next((r / f for r in (HERE, HERE / "donors") if (r / f).exists()), None)
+    return next((r / f for r in ROOTS if (r / f).exists()), None)
 
 
 deps = {}
@@ -37,7 +39,8 @@ def build(m):
     if obj.exists() and all(n.stat().st_mtime <= obj.stat().st_mtime for n in needs):
         return "same"
     obj.parent.mkdir(parents=True, exist_ok=True)
-    r = subprocess.run([LEAN, "--trust=0", "-o", str(obj), str(source(m))], env=ENV, capture_output=True, text=True)
+    root = next(r for r in ROOTS if (r / (m.replace(".", "/") + ".lean")).exists())
+    r = subprocess.run([LEAN, "--trust=0", "-R", str(root), "-o", str(obj), str(source(m))], env=ENV, capture_output=True, text=True)
     (OUT / "log").mkdir(exist_ok=True)
     (OUT / "log" / m).write_text(r.stdout + r.stderr)
     if r.returncode:

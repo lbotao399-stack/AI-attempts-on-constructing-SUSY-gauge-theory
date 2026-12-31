@@ -241,3 +241,5 @@ XuGap/ActualProjectionCut.lean	n1/research/mass_gap_h1_native_test_propagation_2
 XuGap/ActualSchwartzLimit.lean	n1/research/mass_gap_h1_native_test_ucp_20261228/ActualSchwartzLimit.lean
 XuGap/OriginalU05OSCompletion851.lean	n1/research/mass_gap_u05_actual_common_OS_nonfree_20261229/OriginalU05OSCompletion851.lean
 XuGap/TransferKernel.lean	n1/research/mass_gap_formal_20261227/XuGap/TransferKernel.lean
+D4Bridge/TestSeries.lean	n1/research/mass_gap_h1_native_point_transfer_20261228/TestSeries.lean
+D4Bridge/TestComplete.lean	n1/research/mass_gap_h1_native_point_transfer_20261228/TestComplete.lean
