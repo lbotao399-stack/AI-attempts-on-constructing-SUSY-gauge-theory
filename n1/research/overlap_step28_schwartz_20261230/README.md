@@ -6,6 +6,7 @@ on the overlap-adjoint route. Li Botao (lbotao399-stack), operator, with OpenAI 
 See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [the combined construction theorem](CONSTRUCTION.md),
 [coincident fields and the exact axial contact](CONTACTS.md),
+[the strong limit in one contact channel](DIAGONAL.md),
 [vacuum law and averaging proof](LAWS.md),
 [reconstruction from local measurements](RECONSTRUCTION.md),
 [a cutoff threshold for all orders](THRESHOLD.md),
@@ -202,6 +203,11 @@ positive diagonal measure on the index window. Its coefficient lies
 in $(0,10^{-6}]$ before the position and spacing factors. The
 equivariant simultaneous contraction gives zero in this channel.
 The two hierarchies agree on all strictly ordered tests.
+For scalar field mixing, [one compact probe](DIAGONAL.md) decides
+strong convergence of this channel on all joint Schwartz tests. The
+possible limits are scalar multiples of the diagonal measure. The
+same bare trajectory also allows bounded oscillations of that
+coefficient undetected by strict ordering in this channel.
 
 [Finite.odd_vanishes](ChargeLimit/CutoffOdd.lean) holds even at coincident
 sites for any parity-preserving renormalization. At distinct sites

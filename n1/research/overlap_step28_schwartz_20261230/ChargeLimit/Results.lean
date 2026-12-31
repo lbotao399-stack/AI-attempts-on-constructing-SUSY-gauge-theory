@@ -79,6 +79,8 @@ import ChargeLimit.TrackCriterion
 import ChargeLimit.TrackExample
 import ChargeLimit.AssemblyTarget
 import ChargeLimit.ContactDiagonal
+import ChargeLimit.ContactChannel
+import ChargeLimit.ContactStrong
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

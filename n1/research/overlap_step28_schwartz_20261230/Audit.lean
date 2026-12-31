@@ -753,6 +753,35 @@ open ChargeLimit.Physical
 #check ChargeLimit.Contact.diagonal_formula
 #check ChargeLimit.Contact.literal_positive
 #check ChargeLimit.Contact.distinct_extensions
+#check ChargeLimit.Cubes.estimate
+#check ChargeLimit.Cubes.Scaling.uniform
+#check ChargeLimit.Cubes.Scaling.converges
+#check ChargeLimit.Cubes.repeat_isometry
+#check ChargeLimit.Cubes.restrict
+#check ChargeLimit.Cubes.probe_compact
+#check ChargeLimit.Cubes.probe_detects
+#check ChargeLimit.Contact.measured_constant
+#check ChargeLimit.Contact.homogeneous
+#check ChargeLimit.Contact.scaled
+#check ChargeLimit.Contact.Protected.distribution
+#check ChargeLimit.Contact.Protected.detect
+#check ChargeLimit.Contact.Protected.iff
+#check ChargeLimit.Contact.Protected.probe_iff
+#check ChargeLimit.Contact.prescribe
+#check ChargeLimit.Contact.Protected.small
+#check ChargeLimit.Contact.Protected.unscaled
+#check ChargeLimit.Contact.Protected.realize
+#check ChargeLimit.Contact.retune
+#check ChargeLimit.Contact.trajectories
+#check ChargeLimit.Contact.Channel.limit
+#check ChargeLimit.Contact.Channel.criterion
+#check ChargeLimit.Contact.obstruction
+#check ChargeLimit.Cubes.Scaling.strong
+#check ChargeLimit.Cubes.Scaling.along
+#check ChargeLimit.Contact.delta_ne
+#check ChargeLimit.Contact.Protected.strong
+#check ChargeLimit.Contact.Protected.classify
+#check ChargeLimit.Contact.Channel.strong
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1489,6 +1518,35 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Contact.diagonal_formula
 #print axioms ChargeLimit.Contact.literal_positive
 #print axioms ChargeLimit.Contact.distinct_extensions
+#print axioms ChargeLimit.Cubes.estimate
+#print axioms ChargeLimit.Cubes.Scaling.uniform
+#print axioms ChargeLimit.Cubes.Scaling.converges
+#print axioms ChargeLimit.Cubes.repeat_isometry
+#print axioms ChargeLimit.Cubes.restrict
+#print axioms ChargeLimit.Cubes.probe_compact
+#print axioms ChargeLimit.Cubes.probe_detects
+#print axioms ChargeLimit.Contact.measured_constant
+#print axioms ChargeLimit.Contact.homogeneous
+#print axioms ChargeLimit.Contact.scaled
+#print axioms ChargeLimit.Contact.Protected.distribution
+#print axioms ChargeLimit.Contact.Protected.detect
+#print axioms ChargeLimit.Contact.Protected.iff
+#print axioms ChargeLimit.Contact.Protected.probe_iff
+#print axioms ChargeLimit.Contact.prescribe
+#print axioms ChargeLimit.Contact.Protected.small
+#print axioms ChargeLimit.Contact.Protected.unscaled
+#print axioms ChargeLimit.Contact.Protected.realize
+#print axioms ChargeLimit.Contact.retune
+#print axioms ChargeLimit.Contact.trajectories
+#print axioms ChargeLimit.Contact.Channel.limit
+#print axioms ChargeLimit.Contact.Channel.criterion
+#print axioms ChargeLimit.Contact.obstruction
+#print axioms ChargeLimit.Cubes.Scaling.strong
+#print axioms ChargeLimit.Cubes.Scaling.along
+#print axioms ChargeLimit.Contact.delta_ne
+#print axioms ChargeLimit.Contact.Protected.strong
+#print axioms ChargeLimit.Contact.Protected.classify
+#print axioms ChargeLimit.Contact.Channel.strong
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1502,7 +1560,8 @@ namespace ChargeLimitAudit
 def owner (e : Environment) (n : Name) : Name :=
   ((e.getModuleIdxFor? n).map fun i => e.header.modules[i.toNat]!.module).getD .anonymous
 
-def localOwner (m : Name) : Bool := m.getRoot == `ChargeLimit || m.getRoot == `D4Bridge || m.getRoot == `SchwartzKernel
+def localOwner (m : Name) : Bool := m.getRoot == `ChargeLimit || m.getRoot == `D4Bridge || m.getRoot == `SchwartzKernel ||
+  m.getRoot == `FiniteTranslations
 
 def statementUses (i : ConstantInfo) : Array Name :=
   match i with
@@ -1815,5 +1874,8 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Assembly.Inputs true
   checkInput env `ChargeLimit.Heat.Assembly.TrialChecks true
   checkInput env `ChargeLimit.Contact.Rule true
+  checkInput env `ChargeLimit.Contact.Protected true
+  checkInput env `ChargeLimit.Cubes.Scaling true
+  checkInput env `ChargeLimit.Contact.Channel true
 
 end ChargeLimitAudit

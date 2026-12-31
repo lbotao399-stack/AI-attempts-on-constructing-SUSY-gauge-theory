@@ -39,6 +39,15 @@ KERNEL = {"Basic": "a0f0de7e3fc4e00eab113b57737efb3e4c886a6b",
           "Multi": "426d6ef7e41fa985d824f3f107e53df3fd9fea14",
           "Kernel": "4bf1fd7f29a63c3d7ef93a761f1b1df3170438ab"}
 KERNEL_INPUT = HERE.parent / "schwartz_kernel_20261230" / "SchwartzKernel"
+# fd26954ee2b6e3424c842354ce74dcf548b4fb8f, Renko6626 and Native Astra.
+TRANSLATIONS_INPUT = HERE.parent / "overlap_actual_source_20261231" / "translation"
+TRANSLATIONS = {
+    "FiniteSignedBerezin": "0bcf4cbabdaec37ed29fc10c04ebc7b2d621f3bb",
+    "FiniteTargetCorrelation": "d0a33eaa0a2366d920f7976eadb61513149a7a2e",
+    "FiniteTargetExpectation": "6f936b4a9f72fd72cecf2c8f37f36a67b60f211e",
+    "FiniteTargetMajorana": "a07f1f8dfd79265331e7da953a33aaa80c228a4c",
+    "FiniteTargetTranslation": "b51781012826513e97972261b468b7c49bddf4ec",
+}
 ENTRY = "ChargeLimit.Results"
 INPUTS = (
     "ChargeLimit.Physical.WardData",
@@ -298,6 +307,9 @@ INPUTS = (
     "ChargeLimit.Heat.Assembly.Inputs",
     "ChargeLimit.Heat.Assembly.TrialChecks",
     "ChargeLimit.Contact.Rule",
+    "ChargeLimit.Contact.Protected",
+    "ChargeLimit.Cubes.Scaling",
+    "ChargeLimit.Contact.Channel",
 )
 
 
@@ -464,6 +476,17 @@ def inputs(project):
         data = (KERNEL_INPUT / f"{key}.lean").read_bytes()
         require(blob(data) == expected, f"SchwartzKernel input changed: {key}")
         sources[f"SchwartzKernel.{key}"] = compat(f"SchwartzKernel.{key}", data)
+    for key, expected in TRANSLATIONS.items():
+        data = (TRANSLATIONS_INPUT / f"{key}.lean").read_bytes()
+        require(blob(data) == expected, f"translation input changed: {key}")
+        # Only the module names in the header change. All declarations
+        # and proofs are checked in their original namespaces.
+        first, sep, rest = data.partition(b"\n")
+        for dep in TRANSLATIONS:
+            if first == f"import {dep}".encode():
+                first = f"import FiniteTranslations.{dep}".encode()
+                break
+        sources[f"FiniteTranslations.{key}"] = first + sep + rest
     for src in sorted((HERE / "ChargeLimit").glob("*.lean")):
         data = src.read_bytes()
         # Convenience check only. The axiom audit and kernel replay below
@@ -574,7 +597,7 @@ def check(project, jobs, workers):
             olean.parent.mkdir(exist_ok=True, parents=True)
             source.write_bytes(data)
             parsed_imports(source, data, project, env, lib, stdlib)
-            options = ["-DwarningAsError=true"] if m.startswith(("ChargeLimit.", "D4Bridge.", "SchwartzKernel.")) else []
+            options = ["-DwarningAsError=true"] if m.startswith(("ChargeLimit.", "D4Bridge.", "SchwartzKernel.", "FiniteTranslations.")) else []
             say(f"LEAN {j}/{len(order)} {m} {sha(data)}")
             output = run([*base, *options, "-o", olean, source], project, env)
             if output.strip():
@@ -614,7 +637,7 @@ def check(project, jobs, workers):
         require(tuple(inputs_seen) == INPUTS, f"audit input mismatch: {inputs_seen}")
         require(len(result["audit"]) == len(INPUTS) + 1, "missing audit output")
         say("REPLAY rechecking every non-mathlib module against its imports")
-        replay = run(["leanchecker", "-v", "ChargeLimit", "D4Bridge", "SchwartzKernel", "Paper", "YM"],
+        replay = run(["leanchecker", "-v", "ChargeLimit", "D4Bridge", "SchwartzKernel", "FiniteTranslations", "Paper", "YM"],
                      project, dict(env, LEAN_NUM_THREADS="1"))
         say(replay.strip())
         names = re.findall(r"^replaying (\S+)$", replay, re.M)

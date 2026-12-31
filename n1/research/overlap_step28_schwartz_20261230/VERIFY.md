@@ -1,6 +1,6 @@
 # Reproduction, sources and trust boundary
 
-Use this packet from the full repository. It resolves two groups of
+Use this packet from the full repository. It resolves three groups of
 sibling Lean sources by exact Git blob IDs. Neither the article checkout
 nor the November donor has to be merged into the branch.
 
@@ -63,7 +63,7 @@ in the research directory.
   Wightman, interaction and Ward records. The exact checked roots and
   exclusions are in the audit. This syntactic check does not certify that
   hypotheses are true, minimal or easy to prove.
-* `leanchecker -v ChargeLimit D4Bridge SchwartzKernel Paper YM` replays the
+* `leanchecker -v ChargeLimit D4Bridge SchwartzKernel FiniteTranslations Paper YM` replays the
   declarations of each listed module against its imports. The receipt requires
   equality of the entire replay list with the expected list, including
   multiplicities. This is a second use of the Lean kernel. Lean, its standard
@@ -101,6 +101,14 @@ the supplied project is required.
   and [Step 11](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e958aa62187c293baa94044c5a5abf1d67488c0/formal/overlay/Paper/Step11.lean).
   The multiple-site proof uses `Paper.gaussian_parts` and `Paper.six`
   directly. It does not import the single-site conclusion as a multi-site axiom.
+* Renko6626 with Native Astra,
+  [Step 17 finite translations](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/fd26954ee2b6e3424c842354ce74dcf548b4fb8f/n1/research/overlap_actual_source_20261231/translation).
+  Five original source blobs, from `FiniteTargetTranslation` through
+  `FiniteTargetCorrelation`, are pinned in the verifier. It places them
+  under `FiniteTranslations` and changes only the four local import
+  headers. All proof bodies and the `Step17Prep.Finite` namespace
+  are unchanged. Their finite expectation theorem supplies the
+  antiperiodic unit-translation signs in our diagonal calculation.
 * Shaoyang Guo with GPT-6.3 Astra,
   [TestSeries](../mass_gap_h1_native_point_transfer_20261228/TestSeries.lean)
   and [TestComplete](../mass_gap_h1_native_point_transfer_20261228/TestComplete.lean),

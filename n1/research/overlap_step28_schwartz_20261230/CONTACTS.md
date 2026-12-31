@@ -37,6 +37,10 @@ sampled diagonal point detects the difference. The witness $f=1$ in
 strictly ordered test. For the latter all diagonal evaluations are
 zero and the two prescriptions agree in **every** channel.
 
+[The distributional calculation](DIAGONAL.md) proves that the
+coefficient is constant on the torus and identifies the strong
+limit, whenever it exists, for scalar mixing.
+
 ### What the coefficient measures
 
 Let $g$ be the forward fine plaquette based at `fineSite` $x$ in
