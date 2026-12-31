@@ -217,6 +217,23 @@ INPUTS = (
     "ChargeLimit.VacuumSign.Sources",
     "ChargeLimit.VacuumSign.Upper",
     "ChargeLimit.VacuumSign.Resolved",
+    "ChargeLimit.Flat.CurrentBound",
+    "ChargeLimit.Flat.WordBound",
+    "ChargeLimit.Flat.WordKernel",
+    "ChargeLimit.Flat.MatrixTest",
+    "ChargeLimit.Flat.SideBound",
+    "ChargeLimit.Flat.Polarized",
+    "ChargeLimit.Flat.Annular",
+    "ChargeLimit.Flat.Remote",
+    "ChargeLimit.Flat.Band",
+    "ChargeLimit.Flat.Average",
+    "ChargeLimit.Flat.TwoSided",
+    "ChargeLimit.Flat.Oriented",
+    "ChargeLimit.Flat.WeakSlab",
+    "ChargeLimit.Flat.CurrentSides",
+    "ChargeLimit.Flat.Thin",
+    "ChargeLimit.Flat.TestedWord",
+    "ChargeLimit.Flat.Components",
 )
 
 

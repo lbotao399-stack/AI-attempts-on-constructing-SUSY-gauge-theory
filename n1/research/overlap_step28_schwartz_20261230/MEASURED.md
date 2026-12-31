@@ -1,6 +1,6 @@
 # A common vacuum sequence from measured current rows
 
-[Guide](README.md) · [Flux sign](SIGN.md) · [Exponential moment](DISK.md) · [Selection](SELECTION.md)
+[Guide](README.md) · [Ward identity in a time slice](FLAT.md) · [Flux sign](SIGN.md) · [Exponential moment](DISK.md) · [Selection](SELECTION.md)
 
 [`VacuumSign.Sources.resolved` and `zero`](ChargeLimit/SelectedFlux.lean)
 replace the scalar sign hypothesis in `Selection.Trial.zero`.

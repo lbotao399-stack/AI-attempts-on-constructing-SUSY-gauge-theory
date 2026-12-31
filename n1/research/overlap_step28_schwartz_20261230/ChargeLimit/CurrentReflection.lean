@@ -32,6 +32,16 @@ theorem pair_eq (hR : 0 < R) (ht : 0 < t) :
   rw [reflectedPair,pair_panel p hR (d.cont_neg ht),← mul_neg,panel,panel,
     d.reflected he hc hk ht]
 
+lemma panel_odd (hR : 0 < R) (ht : 0 < t) :
+    panel (corr φ) g₄ R t = panel (corr φ) (oddTime g₄) R t := by
+  have he := d.pair_eq p hR ht
+  rw [reflectedPair,pair_panel p hR (d.cont_neg ht)] at he
+  have hw (z : Space) : scale (corr φ) R (-z) = scale (corr φ) R z := by
+    rw [scale,scale,smul_neg,corr_even]
+  unfold panel at he
+  rw [d.mirror hw ht,mul_neg,neg_neg] at he
+  exact mul_left_cancel₀ (pow_ne_zero 3 hR.ne') he
+
 lemma pair_cont (hR : 0 < R) : ContinuousOn (reflectedPair φ g₄ R) (Ioi 0) := by
   obtain ⟨B,hB⟩ := p.window
   obtain ⟨hc,hk⟩ := hB.scaled hR

@@ -564,6 +564,36 @@ open ChargeLimit.Physical
 #check ChargeLimit.VacuumSign.Joint.resolve
 #check ChargeLimit.VacuumSign.Sources.resolved
 #check ChargeLimit.VacuumSign.Sources.zero
+#check ChargeLimit.Flat.current_bound
+#check ChargeLimit.Flat.WordKernel.extrapolate
+#check ChargeLimit.Flat.WordKernel.bound
+#check ChargeLimit.Flat.MatrixTest.point
+#check ChargeLimit.Flat.mixed_bound
+#check ChargeLimit.Flat.side_elimination
+#check ChargeLimit.Flat.mixed_ward
+#check ChargeLimit.Flat.ward
+#check ChargeLimit.Flat.current_estimate
+#check ChargeLimit.Flat.primitive_bound
+#check ChargeLimit.Flat.Band.primitive
+#check ChargeLimit.Flat.Annular.band
+#check ChargeLimit.Flat.weight_mass
+#check ChargeLimit.Flat.boundary_bound
+#check ChargeLimit.Flat.scaled_gradient
+#check ChargeLimit.Flat.fixed_gradient
+#check ChargeLimit.Flat.Average.spread_unit
+#check ChargeLimit.Flat.Average.inside
+#check ChargeLimit.Flat.spread_gradient
+#check ChargeLimit.Flat.TwoSided.kernel
+#check ChargeLimit.Flat.TwoSided.sum_pair
+#check ChargeLimit.Flat.Oriented.polarized
+#check ChargeLimit.Flat.Thin.zero
+#check ChargeLimit.Flat.measured
+#check ChargeLimit.Flat.selected
+#check ChargeLimit.Flat.complex_measured
+#check ChargeLimit.Flat.WeakSlab.strong
+#check ChargeLimit.Flat.TestedWord.thin
+#check ChargeLimit.Flat.TestedWord.vanish
+#check ChargeLimit.Flat.Components.vanish
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1111,6 +1141,36 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.VacuumSign.Joint.resolve
 #print axioms ChargeLimit.VacuumSign.Sources.resolved
 #print axioms ChargeLimit.VacuumSign.Sources.zero
+#print axioms ChargeLimit.Flat.current_bound
+#print axioms ChargeLimit.Flat.WordKernel.extrapolate
+#print axioms ChargeLimit.Flat.WordKernel.bound
+#print axioms ChargeLimit.Flat.MatrixTest.point
+#print axioms ChargeLimit.Flat.mixed_bound
+#print axioms ChargeLimit.Flat.side_elimination
+#print axioms ChargeLimit.Flat.mixed_ward
+#print axioms ChargeLimit.Flat.ward
+#print axioms ChargeLimit.Flat.current_estimate
+#print axioms ChargeLimit.Flat.primitive_bound
+#print axioms ChargeLimit.Flat.Band.primitive
+#print axioms ChargeLimit.Flat.Annular.band
+#print axioms ChargeLimit.Flat.weight_mass
+#print axioms ChargeLimit.Flat.boundary_bound
+#print axioms ChargeLimit.Flat.scaled_gradient
+#print axioms ChargeLimit.Flat.fixed_gradient
+#print axioms ChargeLimit.Flat.Average.spread_unit
+#print axioms ChargeLimit.Flat.Average.inside
+#print axioms ChargeLimit.Flat.spread_gradient
+#print axioms ChargeLimit.Flat.TwoSided.kernel
+#print axioms ChargeLimit.Flat.TwoSided.sum_pair
+#print axioms ChargeLimit.Flat.Oriented.polarized
+#print axioms ChargeLimit.Flat.Thin.zero
+#print axioms ChargeLimit.Flat.measured
+#print axioms ChargeLimit.Flat.selected
+#print axioms ChargeLimit.Flat.complex_measured
+#print axioms ChargeLimit.Flat.WeakSlab.strong
+#print axioms ChargeLimit.Flat.TestedWord.thin
+#print axioms ChargeLimit.Flat.TestedWord.vanish
+#print axioms ChargeLimit.Flat.Components.vanish
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1356,5 +1416,22 @@ run_cmd do
   checkInput env `ChargeLimit.VacuumSign.Sources true
   checkInput env `ChargeLimit.VacuumSign.Upper true
   checkInput env `ChargeLimit.VacuumSign.Resolved true
+  checkInput env `ChargeLimit.Flat.CurrentBound true
+  checkInput env `ChargeLimit.Flat.WordBound true
+  checkInput env `ChargeLimit.Flat.WordKernel true
+  checkInput env `ChargeLimit.Flat.MatrixTest true
+  checkInput env `ChargeLimit.Flat.SideBound true
+  checkInput env `ChargeLimit.Flat.Polarized true
+  checkInput env `ChargeLimit.Flat.Annular true
+  checkInput env `ChargeLimit.Flat.Remote true
+  checkInput env `ChargeLimit.Flat.Band true
+  checkInput env `ChargeLimit.Flat.Average true
+  checkInput env `ChargeLimit.Flat.TwoSided true
+  checkInput env `ChargeLimit.Flat.Oriented true
+  checkInput env `ChargeLimit.Flat.WeakSlab true
+  checkInput env `ChargeLimit.Flat.CurrentSides true
+  checkInput env `ChargeLimit.Flat.Thin true
+  checkInput env `ChargeLimit.Flat.TestedWord true
+  checkInput env `ChargeLimit.Flat.Components true
 
 end ChargeLimitAudit

@@ -66,14 +66,7 @@ theorem rate (p : Shape φ) (hj : Jet (n-1) P (Icc 0 n) J) :
   refine ⟨J + (mass (corr φ) * D + (2^n-1)*(B*C * cost)),fun R hR t hu => ?_⟩
   have hr := zero_lt_one.trans_le hR
   have hp := zero_lt_one.trans_le hu
-  have he := h.inversion.pair_eq p hr hp
-  rw [reflectedPair,pair_panel p hr (h.inversion.cont_neg hp)] at he
-  have hw (z : Space) : scale (corr φ) R (-z) = scale (corr φ) R z := by
-    rw [scale,scale,smul_neg,corr_even]
-  unfold panel at he
-  rw [h.inversion.mirror hw hp,mul_neg,neg_neg] at he
-  rw [show panel (corr φ) g₄ R t = panel (corr φ) (oddTime g₄) R t from
-    mul_left_cancel₀ (pow_ne_zero 3 hr.ne') he]
+  rw [h.inversion.panel_odd p hr hp]
   exact ht.rate hj hR hu
 
 end Separated
