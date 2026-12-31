@@ -12,7 +12,7 @@ This file ties the two together.
 * `Energy.Partitions`: the family of lattices, bare couplings and scalar factors, and `Partitions.model`, the `Energy.Model` made of its partition functions.
 * `Partitions.Estimates`: the estimates that remain; `Estimates.good` derives `GoodNoGrowth` from them.
 * `BoundArray`, `EnergyBoundInputs`, `RootFromEnergyBounds`: the clauses of `OpenInputs`, with the vacuum energy taken from the partition functions and only for periods with bounded deficits.
-* `rootFromEnergyBounds_of`: the root from `SelectionNoGrowth` and `RootFromOpen`. The second follows from closed theorems that are proved (`rootFromOpen_of`). The first is not proved in Lean 4.32.
+* `rootFromEnergyBounds_of`: the root from `SelectionNoGrowth` and `RootFromOpen`. The second follows from closed theorems that are proved (`rootFromOpen_of`). The first is proved in `TargetReconstruction/Energy/Slope/Selection.lean`, and the root in `TargetReconstruction/EnergyOnLattice.lean`.
 
 **`Z_P` as it is written here.** In the vacuum energy note (§1) the links of P obey `U(b + n e_μ) = Ω_μ U(b) Ω_μ⁻¹` for the first two axes, with `Ω₁Ω₂ = -Ω₂Ω₁`, and the gluino obeys `X(o + n e_μ) = Ad(Ω_μ) X(o)`. All other conditions are periodic, those of the spin too. Put `Ω_μ` into the links
 that cross the seam `μ` ("Charge", same section): `Ũ(b) = U(b) Ω_μ` there, `Ũ = U` elsewhere. Haar measure does not change. The hops of the gluino become those of a periodic field in the links `Ũ`. A plaquette of `U` becomes the plaquette of `Ũ`, conjugated, and times `-1` where both seams meet, because there

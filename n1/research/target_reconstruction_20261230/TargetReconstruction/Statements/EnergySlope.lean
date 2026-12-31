@@ -32,7 +32,7 @@ these are `Recon.OnePt.onePoint` and `SlopeSelection.magnetic_point`. For `point
 
 **The tie** is `Energy.Model.Tie` with the shorter window, so it asks for less. The rules of `EnergyInputs.lean` on the order of the choices and on circles hold here too: a proof of `sign` or of `InnerTie` must not use that the energy is zero.
 
-This file has definitions only, except for the composition. `SelectionNoGrowth` is not proved in Lean 4.32.
+This file has definitions only, except for the composition. `SelectionNoGrowth` is proved in `TargetReconstruction/Energy/Slope/Selection.lean`.
 -/
 
 namespace TargetReconstruction

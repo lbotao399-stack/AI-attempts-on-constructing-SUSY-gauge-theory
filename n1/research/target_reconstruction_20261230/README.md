@@ -51,7 +51,9 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `UpperVacuum` (`Statements/AverageInputs.lean`) | the vacuum value in `FluxInputs` is zero if the vacuum energy density is not positive | 30(a) | `TargetReconstruction/AverageInputs/Vacuum.lean` |
 | `InteractionFromAverage`, `InteractionFromPair`, `RootFromAverage` (`Statements/AverageInputs.lean`) | two estimates on the average give the interaction in almost every sector | 22 | `TargetReconstruction/AverageInputs.lean` |
 | `Energy.Selection`, `RootFromEnergy` (`Statements/EnergyInputs.lean`) | the vacuum energy density vanishes for almost every coupling along chosen periods, from estimates of two partition functions; so these estimates and a tie to the other data replace the clause `flux.vacuum` of `WordInputs` | 30(a) | `TargetReconstruction/Energy.lean` |
-| `RootFromEnergyBounds` (`Statements/EnergyOnLattice.lean`), text only | the target from `EnergyBoundInputs`: `OpenInputs` with the vacuum energy taken from the two partition functions of the lattice of `Paper.Target`; follows from `SelectionNoGrowth`, which is not proved here, and `RootFromOpen` | 14, 15, 30(a) | â€“ |
+| `RootFromEnergyBounds` (`Statements/EnergyOnLattice.lean`), conditional | the target from `EnergyBoundInputs`: `OpenInputs` with the vacuum energy taken from the two partition functions of the lattice of `Paper.Target`; no estimate on the growth of the energy is asked | 30(a), only the choice of the couplings, periods and cutoffs | `TargetReconstruction/EnergyOnLattice.lean` |
+| `Energy.SelectionNoGrowth` (`Statements/EnergySlope.lean`) | closed: cutoffs and periods chosen before the coupling, such that for almost every coupling the energies tend to zero and the deficits stay bounded along a subsequence. Port of #2368 (Guo Shaoyang) | 30(a), the same part | `TargetReconstruction/Energy/Slope/` |
+| `RootFromEnergyNoGrowth` (`Statements/EnergySlope.lean`), conditional | the target from `EnergyInputsNoGrowth`: as `RootFromEnergy`, with one comparison of two adjacent boxes in place of the growth estimate | as above | `TargetReconstruction/EnergyOnLattice.lean` |
 | `partitionP_nonneg` (`TargetReconstruction/Twisted/Nonneg.lean`) | the partition function with one unit of flux and a periodic gluino is not negative, on every lattice, at every bare coupling and for every cutoff of `Paper.Target` | 3, for the vacuum energy | `TargetReconstruction/Twisted/Nonneg.lean` |
 
 ## Compiling
@@ -501,3 +503,18 @@ theorem TargetReconstruction.nonempty_energyInputs_iff : Nonempty EnergyInputs â
 `Energy.selection` is closed: no lattice and no field. It chooses the cutoffs and the periods before the coupling. The proof is that of Lean 4.19 (`AnalyticMoment`, `FamilyAnalysis`, `mean_energy`, `one_coupling`), ported in `donors/`. The one change is in `one_coupling`: the periods come first, then the coupling outside a null set.
 
 `EnergyInputs` has no proof here, so the root theorem is conditional. It is an exchange of inputs, and no step is finished by it. As statements of existence the two lists of inputs are equivalent (`nonempty_energyInputs_iff`), because a model with constant partition functions satisfies the text. The use of the text is the model of the notes: it says what has to be proved for the partition functions of the lattice. A proof of `tie` must not use that the vacuum energy is zero, nor what `WordInputs` forbids for its own clauses.
+
+## `EnergyBoundInputs`: the vacuum energy on the lattice of the target, without a growth estimate
+
+```lean
+theorem TargetReconstruction.Energy.selectionNoGrowth : Energy.SelectionNoGrowth
+theorem TargetReconstruction.rootFromEnergyNoGrowth : RootFromEnergyNoGrowth
+theorem TargetReconstruction.rootFromEnergyBounds : RootFromEnergyBounds
+theorem TargetReconstruction.superYangMills_of_energyBoundInputs (I : EnergyBoundInputs) : Paper.SuperYangMills
+```
+
+* `Energy.selectionNoGrowth` is closed. It is the theorem of `n1/research/overlap_energy_selection_20261231` (Lean 4.19, #2368, Guo Shaoyang, assisted by GPT-6.3 Astra), ported to Lean 4.32 in `TargetReconstruction/Energy/Slope/`. The mathematics is explained in the `PROOF.md` of that directory. `facts_of_goodNoGrowth` (`Points.lean`, `OfGood.lean`) derives its lower bounds at one coupling from the comparison of two adjacent boxes, `scalar`; the induction is that of `Magnetic.lean` there and of `Recon/Proof/OnePoint.lean`.
+* In `EnergyBoundInputs` the two partition functions are those of the lattice of `Paper.Target` (`Twisted/Defs.lean`). That the one with a unit of flux is not negative is proved (`partitionP_nonneg`) and is no input.
+* **What stays open:** the estimates of the partition functions (`size`, `scalar`, `twist`, `small`, `coupling`, `rate`, `shift`, `sign`) and all clauses of `BoundArray`. None is proved for the lattice, so both root theorems are conditional and no step is finished by them. A proof of `sign` or of `energy` must not use that the vacuum energy is zero.
+
+To compile: `compile.py` with the module name `TargetReconstruction.EnergyOnLattice` after `OUT`; `LEAN_PATH` as for `TargetCutoffs`.
