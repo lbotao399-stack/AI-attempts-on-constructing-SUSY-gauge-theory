@@ -1,0 +1,16 @@
+ActualOldWeylEvenFlipReadCommutant432.lean:62:10: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵e̵0̵1̵,̵h̵e̵1̵0̵,̵←̵h̵e̵d̵i̵a̵g̵]̵[̲h̲e̲0̲1̲,̲ ̲h̲e̲1̲0̲,̲ ̲←̲ ̲h̲e̲d̲i̲a̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldWeylEvenFlipReadCommutant432.lean:108:10: warning: This simp argument is unused:
+  Finset.sum_eq_single s
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵e̵q̵_̵s̵i̵n̵g̵l̵e̵ ̵s̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'XuGap.actualOldWeylEvenFlipCommutant432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOldOddChargeReadTwoHistoriesCommute432' depends on axioms: [propext, Classical.choice, Quot.sound]
