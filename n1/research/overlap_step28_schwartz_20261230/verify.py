@@ -1,0 +1,405 @@
+#!/usr/bin/env python3
+"""Replay the charge reduction against pinned assembled article sources.
+
+Run with python3 -I -B verify.py /path/to/project. All 28 upstream source
+files in the target's import closure are re-elaborated in a temporary tree.
+Two proof scripts in a copy of Paper.TargetTests use explicit matrix
+entries to avoid Lean simplifier panics. Paper.Target is unchanged. Only
+the pinned Lean distribution and mathlib and its packages are reused.
+"""
+import argparse
+from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
+from graphlib import TopologicalSorter
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import tempfile
+
+HERE = Path(__file__).resolve().parent
+INPUT = HERE.parent / "mass_gap_h1_native_point_transfer_20261228"
+ARTICLE = "7e958aa62187c293baa94044c5a5abf1d67488c0"
+DONOR = "986dd35e0c0c930b90b0cd5886fb066ff7126be0"
+MATHLIB = "81a5d257c8e410db227a6665ed08f64fea08e997"
+LEAN = "8c9756b28d64dab099da31a4c09229a9e6a2ef35"
+TOOLS = ("lean-toolchain", "lakefile.toml", "lake-manifest.json")
+BRIDGE = {"TestSeries": "567c426d9dca0ef1f2c4960c36f9d46b34b0e66b",
+          "TestComplete": "fb47e1d6e18669854b96fb4fb5f446ba7204dd76"}
+KERNEL = {"Basic": "a0f0de7e3fc4e00eab113b57737efb3e4c886a6b",
+          "Jets": "5159f5e7400e622973653a19222f7474215de6cc",
+          "Integral": "2b3d2233eaeeb2ef4a13afc3184a037f1a03bc59",
+          "Wave": "f56076be31b057549877ac016189e659c6ebe660",
+          "Atom": "031a8adfacdee3fcec3cb1de329e776e0ff036dc",
+          "Compact": "42a6fab69f5f9281b5f67a21297bebb50e6a9af7",
+          "Amb": "951c90fe1beda1090b2565d67bdad7042ccbe769",
+          "Points": "965cde8951ee7710cd04aae6e8e712ce81776fc1",
+          "Reproduce": "ac23fb7f46616d61b44e44d7b1f3ffa0201c7e1b",
+          "Multi": "426d6ef7e41fa985d824f3f107e53df3fd9fea14",
+          "Kernel": "4bf1fd7f29a63c3d7ef93a761f1b1df3170438ab"}
+KERNEL_INPUT = HERE.parent / "schwartz_kernel_20261230" / "SchwartzKernel"
+ENTRY = "ChargeLimit.Results"
+INPUTS = (
+    "ChargeLimit.Physical.WardData",
+    "ChargeLimit.Physical.CompactConstruction",
+    "ChargeLimit.Physical.TestFamily.CountedConstruction",
+    "ChargeLimit.Physical.TestFamily.BatchConstruction",
+    "ChargeLimit.Physical.TestFamily.MeanConstruction",
+    "ChargeLimit.Physical.PriorConstruction",
+    "ChargeLimit.Ordered.ScalarConstruction",
+    "ChargeLimit.Ordered.RunningConstruction",
+    "ChargeLimit.Ordered.PairEstimates",
+    "ChargeLimit.GNS.RankAtMost",
+    "ChargeLimit.Ordered.BasicData",
+    "ChargeLimit.GNS.SpectralMoments",
+    "ChargeLimit.GNS.MomentAxioms",
+    "ChargeLimit.Ordered.MomentConstruction",
+    "ChargeLimit.Ordered.AggregateLimit",
+    "ChargeLimit.Ordered.EuclideanEstimates",
+    "ChargeLimit.Ordered.SeparatedSD",
+    "ChargeLimit.Ordered.SeparatedConstruction",
+)
+
+
+def require(condition, explanation):
+    if not condition:
+        raise SystemExit(explanation)
+
+
+def say(s):
+    print(s, flush=True)
+
+
+def sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def blob(data):
+    return hashlib.sha1(f"blob {len(data)}\0".encode() + data).hexdigest()
+
+
+def run(args, cwd, env=None, *, capture=True):
+    p = subprocess.run(args, cwd=cwd, env=env, text=True,
+                       stdout=subprocess.PIPE if capture else None,
+                       stderr=subprocess.STDOUT)
+    if p.returncode or (p.stdout and "PANIC" in p.stdout):
+        if p.stdout:
+            say(p.stdout)
+        raise SystemExit(f"failed ({p.returncode}): {' '.join(map(str,args))}")
+    return p.stdout or ""
+
+
+def lean_file(module):
+    return Path(*module.split(".")).with_suffix(".lean")
+
+
+def compat(module, data):
+    """Port pinned in-repo analysis lemmas to the article's Lean 4.32.
+
+    No edits to the assembled article. Keep these substitutions exact
+    and fail on drift. Every resulting file is also hashed in the receipt.
+    """
+    text = data.decode()
+
+    def replace(old, new, count=1):
+        nonlocal text
+        require(text.count(old) == count, f"unexpected input for {module}: {old!r}")
+        text = text.replace(old, new)
+
+    if module == "Paper.TargetTests":
+        # With Lean 4.32, the original simp invocations on sigma entries can
+        # log Expr.appArg! / appFn! panics even when Lean exits successfully.
+        # Expand exactly the affected proof lines. No change of statement.
+        replace("  fin_cases μ <;> ext i j <;> fin_cases i <;> fin_cases j <;> simp [sigma,pauli]",
+                """  fin_cases μ
+  · ext i j
+    fin_cases i <;> fin_cases j <;> first | exact star_zero ℂ | exact star_one ℂ
+  · ext i j
+    fin_cases i <;> fin_cases j
+    · exact star_zero ℂ
+    · change star I = -I
+      simp
+    · change star (-I) = I
+      simp
+    · exact star_zero ℂ
+  · ext i j
+    fin_cases i <;> fin_cases j
+    · exact star_one ℂ
+    · exact star_zero ℂ
+    · exact star_zero ℂ
+    · change star (-1 : ℂ) = -1
+      simp
+  · change (1 : Matrix (Fin 2) (Fin 2) ℂ)ᴴ = 1
+    simp""")
+        replace("  simp [sigma,pauli,← ofReal_pow] at h",
+                """  have d (i : Fin 2) : sigma 3 i i = 1 := Matrix.one_apply_eq i
+  simp only [show sigma 0 0 0 = 0 from rfl, show sigma 0 1 1 = 0 from rfl,
+    show sigma 1 0 0 = 0 from rfl, show sigma 1 1 1 = 0 from rfl,
+    show sigma 2 0 0 = 1 from rfl, show sigma 2 1 1 = -1 from rfl, d] at h
+  simp [← ofReal_pow] at h""")
+        require(sha(text.encode()) ==
+                "6e0a2e1fc245f3fdd74663443ff3a27085e2d45897ebc3ac970c03e835054f62",
+                "unexpected adapted TargetTests")
+    if module == "D4Bridge.TestSeries":
+        replace("import Mathlib.Analysis.Distribution.SchwartzSpace\n",
+                "import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv\n")
+        replace("Summable.of_norm_bounded _ (h 0 0)", "Summable.of_norm_bounded (h 0 0)")
+    if module == "SchwartzKernel.Basic":
+        replace("import Mathlib\n", """import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
+import Mathlib.Analysis.Calculus.ParametricIntegral
+import Mathlib.Topology.ContinuousMap.Bounded.Normed
+import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+import Mathlib.Analysis.LocallyConvex.Barrelled
+""")
+        # The new Mathlib supplies the finite-supremum lemma directly.
+        start = text.index("  refine Seminorm.continuous_of_le")
+        end = text.index("theorem sup_le_sn", start)
+        replace(text[start:end], "  exact Seminorm.continuous_finsetSup fun i _ => "
+                "(schwartz_withSeminorms ℂ V ℂ).continuous_seminorm i\n\n")
+        replace("compContinuousLinearMapL (𝕜 := ℝ) (G := ℂ)",
+                "compContinuousLinearMapL (𝕜 := ℝ) (F := ℂ)")
+    if module == "SchwartzKernel.Integral":
+        replace("(G a)) one_pos", "(G a)) univ_mem")
+        replace("(LinearMap.range J₂)", "(LinearMap.range J₂.toLinearMap)")
+    if module == "SchwartzKernel.Wave":
+        replace("import SchwartzKernel.Basic\n", """import SchwartzKernel.Basic
+import Mathlib.Analysis.Real.Pi.Bounds
+import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
+import Mathlib.MeasureTheory.Integral.Pi
+""")
+        replace("ContinuousLinearMap.smul_apply", "smul_apply")
+        replace("innerSL_apply,", "innerSL_apply_apply,")
+    if module in ("SchwartzKernel.Atom", "SchwartzKernel.Amb"):
+        replace("field_simp; ring", "field_simp")
+    if module == "SchwartzKernel.Amb":
+        replace("Real.fourierIntegral_eq'", "SchwartzMap.fourier_coe, Real.fourier_eq'")
+    if module in ("SchwartzKernel.Points", "SchwartzKernel.Kernel"):
+        replace("integral_fintype_prod_eq_prod (Fin k)",
+                "integral_fintype_prod_volume_eq_prod (ι := Fin k)")
+    if module == "SchwartzKernel.Points":
+        # Lean 4.32 already provides the Borel structure on finite
+        # dimensional inner product spaces. A second instance for
+        # PiLp also matches the article's Euclidean spacetime itself.
+        replace("instance : MeasurableSpace (Pts E k) := borel _\n"
+                "instance : BorelSpace (Pts E k) := ⟨rfl⟩\n", "")
+        replace("image_eq_zero_of_nmem_tsupport", "image_eq_zero_of_notMem_tsupport", 2)
+    if module == "SchwartzKernel.Reproduce":
+        replace("theorem norm_atom_le", "omit [FiniteDimensional ℝ V] [MeasurableSpace V] "
+                "[BorelSpace V] in\ntheorem norm_atom_le")
+        replace("""      congrFun ((cut g y f).continuous.fourier_inversion (cut g y f).integrable
+        (SchwartzMap.fourierTransformCLM ℂ (cut g y f)).integrable) x""",
+                "      by rw [FourierTransform.fourierInv_fourier_eq]")
+        replace("Real.fourierIntegralInv_eq'", "SchwartzMap.fourierInv_coe, Real.fourierInv_eq'")
+    if module == "SchwartzKernel.Multi":
+        replace("import Mathlib\n", """import Mathlib.MeasureTheory.Integral.Pi
+import Mathlib.LinearAlgebra.Multilinear.Curry
+import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+import Mathlib.Analysis.Normed.Module.Multilinear.Basic
+import Mathlib.Analysis.Seminorm
+""")
+        replace("continuous_finset_prod", "continuous_finsetProd")
+        replace(", Fin.insertNth_zero]", "]")
+        replace("MultilinearMap.add_apply", "add_apply")
+        replace("MultilinearMap.smul_apply", "smul_apply")
+    if module == "SchwartzKernel.Kernel":
+        replace("SchwartzMap.smul_apply", "smul_apply", 2)
+    return text.encode()
+
+
+def inputs(project):
+    pins = json.loads((HERE / "upstream-sha256.json").read_text())
+    sources = {}
+    for key, digest in pins.items():
+        path = project / (key if key in TOOLS else lean_file(key))
+        data = path.read_bytes()
+        require(sha(data) == digest, f"pinned input changed: {path}")
+        if key not in TOOLS:
+            sources[key] = compat(key, data) if key == "Paper.TargetTests" else data
+    require(len(pins) == 31 and set(TOOLS) <= pins.keys(), "incomplete upstream pins")
+    for key, expected in BRIDGE.items():
+        data = (INPUT / f"{key}.lean").read_bytes()
+        require(blob(data) == expected, f"D4Bridge input changed: {key}")
+        sources[f"D4Bridge.{key}"] = compat(f"D4Bridge.{key}", data)
+    for key, expected in KERNEL.items():
+        data = (KERNEL_INPUT / f"{key}.lean").read_bytes()
+        require(blob(data) == expected, f"SchwartzKernel input changed: {key}")
+        sources[f"SchwartzKernel.{key}"] = compat(f"SchwartzKernel.{key}", data)
+    for src in sorted((HERE / "ChargeLimit").glob("*.lean")):
+        data = src.read_bytes()
+        # Convenience check only. The axiom audit and kernel replay below
+        # run on the elaborated declarations, independently of this check.
+        clean = re.sub(r"/-.*?-/|--[^\n]*", "", data.decode(), flags=re.S)
+        forbidden = re.search(r"\b(sorry|admit|axiom|unsafe|native_decide|implemented_by|"
+                              r"run_cmd|elab|macro|extern|partial|opaque)\b|"
+                              r"set_option\s+(?:debug\.|pp\.|autoImplicit|warningAsError)", clean)
+        require(not forbidden, f"unexpected command in {src}: {forbidden}")
+        sources[f"ChargeLimit.{src.stem}"] = data
+    return sources
+
+
+def imports(data):
+    # Build order only. Lean independently parses each import header below.
+    text = re.sub(r"/-.*?-/", "", data.decode(), flags=re.S)
+    return re.findall(r"^[ \t]*(?:(?:public|private|meta) +)*import +([\w.]+)", text, re.M)
+
+
+def parsed_imports(source, data, project, env, lib, stdlib):
+    mathlib = project / ".lake/packages/mathlib/.lake/build/lib/lean"
+    expected = {(stdlib / "Init.olean").resolve()}
+    for module in imports(data):
+        root = mathlib if module.split(".")[0] == "Mathlib" else lib
+        expected.add((root / lean_file(module).with_suffix(".olean")).resolve())
+    actual = run(["lean", "--deps", source], project, env)
+    got = {Path(path).resolve() for path in actual.splitlines() if path}
+    require(got == expected, f"Lean import mismatch in {source}: {got ^ expected}")
+
+
+def order_of(sources):
+    built = []
+    pending = set()
+    math = set()
+
+    def visit(module):
+        if module in built:
+            return
+        require(module not in pending, f"cyclic import: {module}")
+        require(module in sources, f"unsealed local import: {module}")
+        pending.add(module)
+        for m in imports(sources[module]):
+            if m == "Mathlib" or m.startswith("Mathlib."):
+                math.add(m)
+            else:
+                visit(m)
+        pending.remove(module)
+        built.append(module)
+
+    visit(ENTRY)
+    require(set(built) == set(sources), f"unreachable modules: {sorted(set(sources)-set(built))}")
+    require("Mathlib" in math, "article does not have its original Mathlib imports")
+    return built, sorted(math)
+
+
+def packages(project):
+    versions = {}
+    for info in json.loads((project / "lake-manifest.json").read_text())["packages"]:
+        name = info["name"]
+        dep = project / ".lake" / "packages" / name
+        expected = info["rev"]
+        got = run(["git", "rev-parse", "HEAD"], dep).strip()
+        require(expected == got, f"{name} revision {got} != {expected}")
+        require(not run(["git", "status", "--porcelain", "-uno"], dep).strip(),
+                f"{name} has local changes to tracked files")
+        versions[name] = got
+    require(versions["mathlib"] == MATHLIB, "mathlib mismatch")
+    return versions
+
+
+def check(project, jobs, workers):
+    audit_data = (HERE / "Audit.lean").read_bytes()
+    sources = inputs(project)
+    order, math = order_of(sources)
+    version = run(["lean", "--version"], project).strip()
+    require(LEAN in version and "version 4.32.0," in version, version)
+    say(version)
+    stdlib = Path(run(["lean", "--print-libdir"], project).strip())
+    say(f"PINS article={ARTICLE} donor={DONOR} mathlib={MATHLIB}")
+    clean = dict(os.environ, LEAN_NUM_THREADS=str(jobs))
+    for key in ("LEAN_PATH", "LEAN_SRC_PATH", "LEAN_RUN", "LEAN_SYSROOT"):
+        clean.pop(key, None)
+    say("BUILD mathlib dependencies")
+    run(["lake", "build", *(f"+{m}:olean" for m in math)], project, clean, capture=False)
+    versions = packages(project)
+    search = run(["lake", "env", "printenv", "LEAN_PATH"], project, clean).strip()
+    # Prevent a previously compiled module of this project from being used.
+    allow = []
+    for item in search.split(os.pathsep):
+        p = (project / item).resolve()
+        if p != (project / ".lake/build/lib/lean").resolve():
+            allow.append(str(p))
+    result = {"lean": version, "article": ARTICLE, "donor": DONOR, "packages": versions,
+              "verify_sha256": sha(Path(__file__).read_bytes()),
+              "modules": {}, "audit_sha256": sha(audit_data),
+              "pin_file_sha256": sha((HERE / "upstream-sha256.json").read_bytes())}
+    with tempfile.TemporaryDirectory(prefix="charge-check-") as scratch:
+        tmp = Path(scratch)
+        lib = tmp / "lib"
+        env = dict(clean, LEAN_PATH=os.pathsep.join([str(lib), *allow]))
+        base = ["lean", "-DautoImplicit=false", f"--root={tmp}"]
+        def compile_module(m):
+            j = order.index(m) + 1
+            data = sources[m]
+            source = tmp / lean_file(m)
+            olean = (lib / lean_file(m)).with_suffix(".olean")
+            source.parent.mkdir(exist_ok=True, parents=True)
+            olean.parent.mkdir(exist_ok=True, parents=True)
+            source.write_bytes(data)
+            parsed_imports(source, data, project, env, lib, stdlib)
+            options = ["-DwarningAsError=true"] if m.startswith(("ChargeLimit.", "D4Bridge.", "SchwartzKernel.")) else []
+            say(f"LEAN {j}/{len(order)} {m} {sha(data)}")
+            output = run([*base, *options, "-o", olean, source], project, env)
+            if output.strip():
+                say(output.strip())
+            require("PANIC" not in output and "sorryAx" not in output, f"invalid diagnostics in {m}")
+            require(olean.is_file(), f"missing object file: {m}")
+            require("declaration uses 'sorry'" not in output, f"placeholder in {m}")
+            return sha(data)
+
+        graph = TopologicalSorter({m: [n for n in imports(sources[m]) if n in sources]
+                                   for m in order})
+        graph.prepare()
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            active = {}
+            while graph.is_active():
+                for m in graph.get_ready():
+                    active[pool.submit(compile_module, m)] = m
+                done, _ = wait(active, return_when=FIRST_COMPLETED)
+                for future in done:
+                    m = active.pop(future)
+                    result["modules"][m] = future.result()
+                    graph.done(m)
+        audit = tmp / "Audit.lean"
+        audit.write_bytes(audit_data)
+        say("AUDIT inspecting imported declarations and the input dependencies")
+        output = run([*base, "-DwarningAsError=true", audit], project, env)
+        say(output.strip())
+        counts = dict((m, int(n)) for m, n in re.findall(r"^MODULE (\S+) (\d+)$", output, re.M))
+        expected = set(order)
+        require(set(counts) == expected and min(counts.values()) > 0,
+                f"audit module mismatch {sorted(expected ^ set(counts))}")
+        result["audit"] = [s for s in output.splitlines() if s.startswith(("AUDIT ", "INPUT "))]
+        result["declarations"] = counts
+        inputs_seen = re.findall(r"^INPUT (\S+) [1-9]\d* declarations$", output, re.M)
+        require(tuple(inputs_seen) == INPUTS, f"audit input mismatch: {inputs_seen}")
+        require(len(result["audit"]) == len(INPUTS) + 1, "missing audit output")
+        say("REPLAY rechecking every non-mathlib module against its imports")
+        replay = run(["leanchecker", "-v", "ChargeLimit", "D4Bridge", "SchwartzKernel", "Paper", "YM"],
+                     project, dict(env, LEAN_NUM_THREADS="1"))
+        say(replay.strip())
+        names = re.findall(r"^replaying (\S+)$", replay, re.M)
+        require(sorted(names) == sorted(order),
+                f"incomplete kernel replay, missing {sorted(set(order) - set(names))}, "
+                f"unexpected {sorted(set(names) - set(order))}")
+        result["replayed"] = len(names)
+    return result
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("project", type=Path, help="project produced by the article's port.py assemble")
+    ap.add_argument("--jobs", type=int, default=4, help="Lean thread limit (kernel replay uses one)")
+    ap.add_argument("--workers", type=int, default=1, help="independent Lean processes")
+    ap.add_argument("--receipt", type=Path, help="write a new JSON receipt after all checks pass")
+    args = ap.parse_args()
+    require(args.jobs > 0, "jobs must be positive")
+    require(args.workers > 0, "workers must be positive")
+    receipt = check(args.project.resolve(), args.jobs, args.workers)
+    if args.receipt:
+        with args.receipt.open("x") as out:
+            json.dump(receipt, out, sort_keys=True, indent=2)
+            out.write("\n")
+    say(f"PASS {receipt['replayed']} modules replayed")
+
+
+if __name__ == "__main__":
+    main()

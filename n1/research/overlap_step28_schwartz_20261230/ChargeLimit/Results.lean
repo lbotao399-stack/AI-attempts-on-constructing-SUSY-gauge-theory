@@ -1,0 +1,68 @@
+import ChargeLimit.ClosedSpin
+import ChargeLimit.LocalActions
+import ChargeLimit.VacuumTensor
+import ChargeLimit.Batches
+import ChargeLimit.MeanTests
+import ChargeLimit.EmptyWord
+import ChargeLimit.RankConstruction
+import ChargeLimit.MomentConstruction
+import ChargeLimit.EuclideanConstruction
+import ChargeLimit.NormalizedConstruction
+import ChargeLimit.SpectrumTests
+import ChargeLimit.UnitaryCharges
+
+/-! Entry point for the physical Schwartz domain, scalar reconstruction,
+finite vacuum decomposition, Ward tests and short-distance criteria. -/
+namespace ChargeLimit.Physical
+
+theorem countable_reduction :
+    ∃ B : TestFamily, Countable B.Probe ∧
+      (Paper.SuperYangMills ↔ B.CountedConstruction) := by
+  obtain ⟨B⟩ := test_family_exists
+  exact ⟨B,inferInstance,B.counted_construction_iff⟩
+
+/-- No uniform bounds on the three complex fitting coefficients,
+no exact equalities in the fits, and no measurable coefficient
+selection are needed. The same Wightman data are used throughout. -/
+theorem scalar_batches :
+    ∃ B : TestFamily, Countable B.Small ∧ Countable RationalFit ∧
+      (Paper.SuperYangMills ↔ B.MeanConstruction) := by
+  obtain ⟨B⟩ := test_family_exists
+  exact ⟨B,inferInstance,inferInstance,B.mean_construction_iff⟩
+
+end ChargeLimit.Physical
+
+
+noncomputable section
+namespace ChargeLimit.Ordered
+open Physical
+
+/-- An all-scalar criterion. The only interaction condition on the
+witnesses is the one on the connected bilinear two-point function. -/
+theorem running_reduction :
+    ∃ B : TestFamily, Countable B.MomentBatch ∧
+      (Paper.SuperYangMills ↔ RunningConstruction B) := by
+  obtain ⟨B⟩ := test_family_exists
+  exact ⟨B,inferInstance,running_criterion B⟩
+
+/-- Analytic continuation is derived from the joint frequency support. -/
+theorem moment_reduction :
+    ∃ B : TestFamily, Countable B.MomentBatch ∧
+      (Paper.SuperYangMills ↔ MomentConstruction B) := by
+  obtain ⟨B⟩ := test_family_exists
+  exact ⟨B,inferInstance,moment_criterion B⟩
+
+open MeasureTheory in
+def SeparatedConstruction (B : TestFamily) : Prop :=
+  ∃ (L : Regulators) (k : ℕ) (g : Test), AggregateLimit L k ∧
+    Tubes.Before g ∧ (∫ x, g x) ≠ 0 ∧ SeparatedSD L.table g ∧
+    Passes B (measurements B L.table)
+
+/-- A sufficient criterion on one signed limit table. The finite rank
+assumption is not asserted to be necessary for the paper's target. -/
+theorem separated_suffices (B : TestFamily) :
+    SeparatedConstruction B → Paper.SuperYangMills := by
+  rintro ⟨_,_,_,h,hg,hi,he,hz⟩
+  exact separated_construction B h hg hi he hz
+
+end ChargeLimit.Ordered

@@ -1,0 +1,222 @@
+# Proof guide for the construction reductions
+
+Occurrences of `T`, `IsWightman`, `Supersymmetry`, `SpectrumCondition`,
+`Interacting`, `IsChargeSequence` and `SuperYangMills` refer to the
+[article](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e958aa62187c293baa94044c5a5abf1d67488c0/formal/overlay/Paper/Target.lean).
+Space has indices 0, 1, 2 and time has index 3. The inner product is linear
+on the right. All continuum statements in this guide are conditional on
+the stated sector or moment hypotheses.
+
+## 1. A finite-support test for the charge limit
+
+Fix coefficients `z,y` for the actual current in the target. Pair each upper
+spinor component with its adjoint. Write $L=R+1$ and $h_R(t,x)=a(t)b(x/L)$
+with $a$ real of integral one and $b$ real, compact and one near zero.
+Use a spatial partition of unity by integer translates of one smooth cell,
+and multiply the cell by the normalized standard clock to form $u$.
+For the standard profile `standard` define
+
+$$
+d_α=\operatorname{Re}\langle Ω,
+ \{J_α^*(u),J_α(\mathrm{standard}\ 11)\}Ω\rangle,
+\qquad d=d_0+d_1.
+$$
+
+The precise tests are in [Reference](ChargeLimit/Reference.lean).
+Here and below the real adjoint pairing uses the target Majorana matrix.
+The two diagonal terms are nonnegative by the finite-volume bulk estimate
+in [Positive](ChargeLimit/Positive.lean). The proof takes arbitrarily large
+cubes of translated cells. Interior row sums equal the displayed reading,
+and boundary rows cost only surface order because distant cells are
+orthogonal in the paired real Hilbert space. A negative row sum would
+contradict positivity of the norm squared. No sign condition on each
+off-diagonal entry of the Gram matrix is used.
+
+Conservation transfers the interior row sum between clocks. The derivative
+of a compact time primitive changes the clock, and the remaining spatial
+derivatives are supported in a spacelike shell. Transpose the finite patch of
+mixed-clock Gram entries to transfer the cell's own clock as well. The bound
+11 only occurs with the standard tests. Thresholds for other profiles may
+depend on the profile. See [Plateau](ChargeLimit/Plateau.lean),
+[ClockTransfer](ChargeLimit/ClockTransfer.lean) and [Trace](ChargeLimit/Trace.lean).
+
+Here is the infrared step of the implication $d=0$ ⇒ charges. Let
+$X_R=(J_α(h_R)Ω,J_α^*(h_R)Ω)$. On translating by $p$, $|p|\le1$, split
+the cutoff difference into a cellwise constant part and a remainder.
+The remainder is a mixed difference, of size $C|p|/L^2$ in the required
+test seminorms. The differences between neighboring constants satisfy the
+same estimate. The paired Gram matrix $G$ has bounded range. Zero row
+sums on active rows permit the replacement
+
+$$
+\sum_{ij}c_ic_jG_{ij}=-\tfrac12\sum_{ij}(c_i-c_j)^2G_{ij}.
+$$
+
+There are $O(L^3)$ cells and boundedly many neighbors per cell. Thus
+$\|(U(p)-1)X_R\|\le C|p|/\sqrt L$. Each channel inherits the bound.
+All constants here can depend on the sector, coefficients, clock and
+spatial profile. See [Gram](ChargeLimit/Gram.lean),
+[Frozen](ChargeLimit/Frozen.lean) and [Infrared](ChargeLimit/Infrared.lean).
+
+For the weak limit, localize both the word and its adjoint at radius
+$L^{1/4}$. The dyadic spatial estimate in [Spatial](ChargeLimit/Spatial.lean)
+and the last modulus give $O(L^{-1/4})$ for the pairing of the localized
+bra with the current on the vacuum. The Schwartz tails beat every
+polynomial loss. [Uniform](ChargeLimit/Uniform.lean) and
+[Diagonal](ChargeLimit/Diagonal.lean) justify these losses in the presence
+of unbounded field products. A norm bound on $J_α(h_R)Ω$ independent of
+$R$ is unnecessary. The graded bracket stabilizes on compact words, and
+its norm limit on every Schwartz word gives the vector for the charge.
+[Vacuum](ChargeLimit/Vacuum.lean) turns this into the literal weak limit
+on the polynomial domain. The reverse implication evaluates the weak
+limit on the two fixed cell bras and uses vacuum annihilation.
+
+The result [LimitPair](ChargeLimit/Step28.lean) includes both weak limits,
+the norm limits of brackets on words, the adjoint identity and vacuum
+annihilation. It does not assert strong convergence of the cutoff charges.
+The algebraic word-domain condition is used to define the maps on the entire
+chosen domain. [CoreDomain](ChargeLimit/Restrict.lean) restricts the original
+sector when necessary. Density alone would not identify unbounded maps
+on a larger domain.
+
+## 2. The local flux and the target record
+
+[CompactTests](ChargeLimit/CompactTests.lean) specifies the single and nested
+brackets with arbitrary compact word spectators. In the nested test the
+quantifiers are eventually in the first radius, then eventually in the
+second. No uniform radius in the spectators is required. Graded Leibniz,
+adjoints, cutoff control and density extend these conditions to the target
+domain. Covariance of the charge follows by comparing a tilted time wall
+to the original one with a compact primitive, using the actual spin
+coefficients [TimeWall](ChargeLimit/TimeWall.lean),
+[CurrentCovariance](ChargeLimit/CurrentCovariance.lean) and
+[Covariance](ChargeLimit/Covariance.lean).
+
+With Wightman data and conservation, there is a unique current energy
+$e=d/4\ge0$. For every compact test $f$ and allowed profile the vacuum
+anticommutator of the cutoff charge with the adjoint current component is
+eventually $2e\,σ^μ_{αβ}\overline{\int f}$.
+[Flux](ChargeLimit/Flux.lean) proves proportionality to the integral by
+translation and convolution. [VacuumTensor](ChargeLimit/VacuumTensor.lean)
+fixes the tensor by spin covariance. One fixed temporal entry suffices.
+Identifying this $e$ with a derivative of a finite-volume partition ratio
+requires a physical argument in matching conventions.
+
+[PhysicalClosure](ChargeLimit/PhysicalClosure.lean) proves mutual adjointness
+of the closures and essential self-adjointness of the real combination for
+every complex two-spinor, hence in particular for the four real coordinate
+directions. The argument uses time-translation smoothing and the energy
+identity. See also [ClosedSpin](ChargeLimit/ClosedSpin.lean) and
+[LocalActions](ChargeLimit/LocalActions.lean) for the graph and local actions.
+
+## 3. Replacing a field theory by numbers
+
+For a scalar function $m$ on words, `entry m u v` expands the adjoint of
+the left word by the target dagger and evaluates the resulting words against
+$m$. Positivity means positivity on every finite linear combination, with
+Hermitian symmetry. [FieldNumbers](ChargeLimit/FieldNumbers.lean) imposes
+normalization, linearity, separate continuity, graded locality and the
+strength relation. Add the target Poincaré transformation on the Gram
+entries and [EnergyNumbers](ChargeLimit/EnergyNumbers.lean), the
+nonnegativity of every Pauli contraction of the translation velocities.
+These are `SpectralMoments`. The extra `Ergodic` condition says centered
+word vectors can be approximated in Gram norm by sums of translation
+differences. Together they form `MomentAxioms`.
+
+The Hilbert realization quotients the null vectors and completes the
+result. Adjoint identities give descent of the fields. Continuity and
+differentiation of word orbits give the common domain of the generators.
+The numerical energy inequalities are equivalent to the Fourier support
+condition by [ConeIff](ChargeLimit/ConeIff.lean). For the analytic part,
+the kernel theorem gives a joint tempered distribution. Translation of a
+suffix gives support in the forward cone for each suffix sum of frequencies.
+Total frequency is zero. Compact localization followed by radial approximation
+gives joint support. A smooth cutoff of the exponential, equal to it on a
+neighborhood of this cone, gives a Schwartz test for every point of the
+tube. The decay estimates are locally uniform there. Differentiation and
+passage to the boundary prove [spectral_continuation](ChargeLimit/SpectralContinuation.lean).
+No tube function or boundary identity is supplied to
+[wightman_moments_iff](ChargeLimit/MomentAxioms.lean).
+
+In the opposite direction the ordered data determine the tube and boundary
+numbers under `Regular`. Small supported probes give the values in the
+Euclidean chamber. Uniqueness continues them through two charts. The
+boundary converse uses a one-variable gluing argument and products of
+tests. See [FullRead](ChargeLimit/FullRead.lean),
+[BoundaryUnique](ChargeLimit/BoundaryUnique.lean) and
+[UnitaryCharges](ChargeLimit/UnitaryCharges.lean). The intertwining result
+identifies the action on word vectors with matched currents. It does not
+identify arbitrary choices of extensions of operator domains.
+
+## 4. From one table to a finite sector law
+
+[RankAtMost](ChargeLimit/VacuumRank.lean) bounds the number of generators
+for compact word vectors modulo translation differences, using Gram norm
+approximation. In the Hilbert realization this bounds the dimension of
+the translation-fixed space. The crucial domain issue is that projecting
+onto this space need not preserve the original field domain.
+
+Approximate a projected compact vector by convex averages of arbitrarily
+distant translates. Locality applied to the even product $A^*A$ bounds
+the images under a local polynomial $A$ using vacuum norms of $A^*A$
+and $B^*B$. This allows weak actions on projected vectors and then on
+their finite-dimensional span. The compressed matrices supercommute
+by paired distant averages. An odd compression anticommutes with its
+adjoint, so it is zero. The even family has a joint orthonormal eigenbasis.
+See [DistantBound](ChargeLimit/DistantBound.lean),
+[FixedAction](ChargeLimit/FixedAction.lean) and
+[EvenMatrices](ChargeLimit/EvenMatrices.lean).
+
+Lorentz transformations fix this space pointwise. Conjugation contracts
+a shear to the identity, and the finite-dimensional sphere is compact.
+The shears generate the spin group. The closed cyclic blocks of the joint
+basis vectors are mutually orthogonal and covariant. Compact approximation
+extends the block Gram identities to Schwartz words. Divide the projection
+onto each block by its nonzero vacuum coefficient. The resulting normalized
+moments have positive energy and one invariant vacuum. The squared moduli
+of the coefficients are their probabilities. [FiniteSplit](ChargeLimit/FiniteSplit.lean)
+and [SplitTable](ChargeLimit/SplitTable.lean) prove both directions.
+[AggregateLimit.atomic](ChargeLimit/AggregateLimit.lean) gives distinct
+ordered tables with positive mass and exactly the least rank bound.
+[FiniteLaw](ChargeLimit/FiniteLaw.lean) compares laws at the level of
+observable tables. It does not label indistinguishable copies of a sector.
+
+## 5. Two uses of positivity on the mean
+
+The short Ward equations use the Gram rows of five fixed samples of
+each operator polynomial. Its degree in inserted fields is at most three,
+so the Gram rows need words of length at most six. The vacuum cost uses
+length two. The bound of six on the number of simultaneous equations is
+a separate polynomial rank argument [AverageEquation](ChargeLimit/AverageEquation.lean).
+The determining subset can depend on the table. Vanishing mean squares
+pass to almost every sector. Countable tests supply a common full measure set.
+A minimizing sequence of coefficients may diverge. The leading homogeneous
+equations and the vacuum cost then imply that the escape direction leaves
+the measurements unchanged. Removing invisible directions proves attainment
+[MeanAttain](ChargeLimit/MeanAttain.lean). The connected bilinear and mixed
+bracket force the nonzero normalization [Rigidity](ChargeLimit/Rigidity.lean).
+No compact coefficient range or measurable choice of sector-dependent fits is needed.
+
+For the short-distance test put $g$ strictly before time zero, reflect and
+conjugate to obtain $f$, and use $g_r(x)=g(x/r)$. The pair is multiplied by
+$r^{-2}\log^2 r$, and its reflected double by the square of that factor.
+[CutoffMoment](ChargeLimit/CutoffMoment.lean) establishes the ordered
+Euclidean reading with frequency cutoffs. Translating the full word in
+imaginary time uses a multiplier identity for total frequency, stronger
+than support alone. The reflected square dominates the squared modulus
+of the pair in each reconstructed sector. The pair itself is the ordinary
+diagonal boundary moment of one dilated Schwartz test with the same integral
+[EuclideanScaling](ChargeLimit/EuclideanScaling.lean). Consequently the mean
+pair limit $c$ and the iterated upper bound $|c|^2$ imply concentration in
+mean square. A single subsequence gives the same nonzero logarithmic sample
+almost everywhere [EuclideanEstimates](ChargeLimit/EuclideanEstimates.lean).
+No uniformity of the short-distance expansion in the separation is used.
+
+The disconnected subtraction is order $r^8$. A pure-power limit nonzero
+on any pair must be visible in the fixed nonzero-integral profile, by
+positivity, translation, dilation and density [PowerProbe](ChargeLimit/PowerProbe.lean).
+This rules out all real pure powers. Finally, under SUSY the nonzero
+connected two-point function forces a non-Wick odd four-point witness
+[WickTarget](ChargeLimit/WickTarget.lean). The witness follows from a
+positive activated current and the energy identity, so a second
+independent odd-field short-distance comparison is unnecessary here.

@@ -1,0 +1,213 @@
+import ChargeLimit.Results
+import Lean
+
+/-! Acceptance checks for this package. Audit the definitions on the
+input side separately from the proof that relates them to the target. -/
+open Lean Elab Command
+open ChargeLimit.Physical
+
+#check Cells.charge_criterion
+#check CoreDomain.criterion
+#check spin_law
+#check CoreDomain.core_iff
+#check construction_iff
+#check closed_adjoint
+#check real_supercharges
+#check TestFamily.all_tests
+#check TestFamily.counted_construction_iff
+#check countable_reduction
+#check TestFamily.determining
+#check TestFamily.batch_construction_iff
+#check Cells.energy_criterion
+#check Cells.vacuum_response
+#check Cells.one_entry
+#check forced_normalization
+#check normalization_unique
+#check CompactVectors.supercharge_core
+#check CompactVectors.momentum_graph
+#check CompactVectors.mixed
+#check CompactVectors.Localized.act
+#check closed_covariance
+#check TestFamily.determining_scalar
+#check TestFamily.approximate_iff
+#check TestFamily.mean_construction_iff
+#check scalar_batches
+#check ChargeLimit.Physical.prior_iff
+#check ChargeLimit.Ordered.reconstruct_iff
+#check ChargeLimit.Ordered.Equivalent.charge
+#check ChargeLimit.Ordered.Equivalent.charge_star
+#check ChargeLimit.Ordered.RunningData
+#check ChargeLimit.Ordered.interacting_iff_two
+#check ChargeLimit.Ordered.fixed_witness
+#check ChargeLimit.Ordered.LogSample.running
+#check ChargeLimit.Ordered.running_reduction
+#check ChargeLimit.Ordered.SignedLimits.finite_construction
+#check ChargeLimit.Ordered.finite_law
+#check ChargeLimit.Ordered.class_mass
+#check ChargeLimit.GNS.Dominates.spectrum
+#check ChargeLimit.GNS.WordMean.energy_iff
+#check ChargeLimit.GNS.CompactMean.fixed
+#check ChargeLimit.Ordered.dominated_law
+#check ChargeLimit.Ordered.SignedLimits.rank_construction
+#check ChargeLimit.Tubes.moment_kernel
+#check ChargeLimit.Tubes.integrate_waves
+#check ChargeLimit.GNS.CompactMean.rank_iff
+#check ChargeLimit.Tubes.spectral_continuation
+#check ChargeLimit.GNS.wightman_moments_iff
+#check ChargeLimit.Ordered.moment_criterion
+#check ChargeLimit.Ordered.moment_reduction
+#check ChargeLimit.GNS.sector_split
+#check ChargeLimit.GNS.SpectralMoments.split
+#check ChargeLimit.GNS.split_iff
+#check ChargeLimit.Ordered.AggregateLimit.atomic
+#check ChargeLimit.Ordered.aggregate_iff
+#check ChargeLimit.Ordered.aggregate_construction
+#check ChargeLimit.Ordered.aggregate_reproduction
+#check ChargeLimit.Tubes.ordered_limit
+#check ChargeLimit.Ordered.WightmanData.reflection_bound
+#check ChargeLimit.Ordered.WightmanData.euclidean_diagonal
+#check ChargeLimit.Ordered.SignedLimits.estimate_sample
+#check ChargeLimit.Ordered.SignedLimits.construct_euclidean
+#check ChargeLimit.Ordered.separated_construction
+#check ChargeLimit.Ordered.separated_suffices
+#print axioms Cells.charge_criterion
+#print axioms spin_law
+#print axioms CoreDomain.core_iff
+#print axioms construction_iff
+#print axioms closed_adjoint
+#print axioms real_supercharges
+#print axioms countable_reduction
+#print axioms TestFamily.batch_construction_iff
+#print axioms Cells.vacuum_response
+#print axioms Cells.one_entry
+#print axioms forced_normalization
+#print axioms normalization_unique
+#print axioms CompactVectors.mixed
+#print axioms CompactVectors.supercharge_core
+#print axioms closed_covariance
+#print axioms scalar_batches
+#print axioms ChargeLimit.Physical.prior_iff
+#print axioms ChargeLimit.Ordered.reconstruct_iff
+#print axioms ChargeLimit.Ordered.Equivalent.charge
+#print axioms ChargeLimit.Ordered.Equivalent.charge_star
+#print axioms ChargeLimit.Ordered.interacting_iff_two
+#print axioms ChargeLimit.Ordered.fixed_witness
+#print axioms ChargeLimit.Ordered.LogSample.running
+#print axioms ChargeLimit.Ordered.running_reduction
+#print axioms ChargeLimit.Ordered.SignedLimits.finite_construction
+#print axioms ChargeLimit.Ordered.finite_law
+#print axioms ChargeLimit.Ordered.class_mass
+#print axioms ChargeLimit.GNS.Dominates.spectrum
+#print axioms ChargeLimit.GNS.WordMean.energy_iff
+#print axioms ChargeLimit.GNS.CompactMean.fixed
+#print axioms ChargeLimit.Ordered.dominated_law
+#print axioms ChargeLimit.Ordered.SignedLimits.rank_construction
+#print axioms ChargeLimit.Tubes.moment_kernel
+#print axioms ChargeLimit.Tubes.integrate_waves
+#print axioms ChargeLimit.GNS.CompactMean.rank_iff
+#print axioms ChargeLimit.Tubes.spectral_continuation
+#print axioms ChargeLimit.GNS.wightman_moments_iff
+#print axioms ChargeLimit.Ordered.moment_criterion
+#print axioms ChargeLimit.Ordered.moment_reduction
+#print axioms ChargeLimit.GNS.sector_split
+#print axioms ChargeLimit.GNS.SpectralMoments.split
+#print axioms ChargeLimit.GNS.split_iff
+#print axioms ChargeLimit.Ordered.AggregateLimit.atomic
+#print axioms ChargeLimit.Ordered.aggregate_iff
+#print axioms ChargeLimit.Ordered.aggregate_construction
+#print axioms ChargeLimit.Ordered.aggregate_reproduction
+#print axioms ChargeLimit.Tubes.ordered_limit
+#print axioms ChargeLimit.Ordered.WightmanData.reflection_bound
+#print axioms ChargeLimit.Ordered.WightmanData.euclidean_diagonal
+#print axioms ChargeLimit.Ordered.SignedLimits.estimate_sample
+#print axioms ChargeLimit.Ordered.SignedLimits.construct_euclidean
+#print axioms ChargeLimit.Ordered.separated_construction
+#print axioms ChargeLimit.Ordered.separated_suffices
+
+example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
+example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
+  B.counted_construction_iff
+
+example (B : TestFamily) : Paper.SuperYangMills ↔ B.MeanConstruction :=
+  B.mean_construction_iff
+
+namespace ChargeLimitAudit
+
+def owner (e : Environment) (n : Name) : Name :=
+  ((e.getModuleIdxFor? n).map fun i => e.header.modules[i.toNat]!.module).getD .anonymous
+
+def localOwner (m : Name) : Bool := m.getRoot == `ChargeLimit || m.getRoot == `D4Bridge || m.getRoot == `SchwartzKernel
+
+def statementUses (i : ConstantInfo) : Array Name :=
+  match i with
+  | .inductInfo d => d.type.getUsedConstants ++ d.ctors.toArray
+  | .thmInfo d => d.type.getUsedConstants
+  | _ => i.type.getUsedConstants ++ (i.value?.map Expr.getUsedConstants).getD #[]
+
+/-- Follow the local and article definitions and the constructor types
+of records. Check the mathematical input, without traversing the proof
+of the equivalence. -/
+def checkInput (e : Environment) (root : Name) (scalar : Bool := false) : CommandElabM Unit := do
+  let mut todo := #[root]
+  let mut seen : NameSet := {}
+  let forbidden := [`Paper.Supersymmetry, `Paper.SuperYangMills,
+    `ChargeLimit.Physical.Charge, `ChargeLimit.Physical.LimitPair,
+    `ChargeLimit.Physical.Channel, `ChargeLimit.Physical.Strong,
+    `ChargeLimit.Reads, `ChargeLimit.Represents] ++
+    (if scalar then [`Paper.IsWightman, `Paper.Interacting, `ChargeLimit.Ordered.WightmanData,
+      `ChargeLimit.Physical.SectorBase, `ChargeLimit.Physical.WardData] else [])
+  while !todo.isEmpty do
+    let name := todo.back!
+    todo := todo.pop
+    if seen.contains name then continue
+    let m := (owner e name).getRoot
+    unless localOwner m || m == `Paper || m == `YM || m == `GaugeFieldConstruction do
+      continue
+    if forbidden.any (·.isPrefixOf name) then
+      throwError "forbidden input dependency {name} in {root}"
+    seen := seen.insert name
+    let some i := e.find? name | throwError "unknown dependency {name}"
+    todo := todo ++ statementUses i
+  unless seen.contains root do throwError "no dependency walk for {root}"
+  IO.println s!"INPUT {root} {seen.toList.length} declarations"
+
+run_cmd do
+  let env ← getEnv
+  let allowed := [`propext, `Classical.choice, `Quot.sound]
+  let mut counts : NameMap Nat := {}
+  let mut total := 0
+  let mut thms := 0
+  for m in env.header.moduleNames, data in env.header.moduleData do
+    unless localOwner m || m.getRoot == `Paper || m.getRoot == `YM do continue
+    for name in data.constNames, i in data.constants do
+      if i.isUnsafe then throwError "unsafe declaration {name}"
+      if i matches .axiomInfo _ then throwError "new axiom {name}"
+      let ax ← liftCoreM (collectAxioms name)
+      for a in ax do
+        unless allowed.contains a do throwError "{name} uses {a}"
+      counts := counts.insert m ((counts.find? m).getD 0 + 1)
+      total := total + 1
+      if i matches .thmInfo _ then thms := thms + 1
+  unless total > 0 do throwError "empty package"
+  for (m,c) in counts.toList do IO.println s!"MODULE {m} {c}"
+  IO.println s!"AUDIT {counts.toList.length} modules {total} declarations {thms} theorem declarations"
+  checkInput env `ChargeLimit.Physical.WardData
+  checkInput env `ChargeLimit.Physical.CompactConstruction
+  checkInput env `ChargeLimit.Physical.TestFamily.CountedConstruction
+  checkInput env `ChargeLimit.Physical.TestFamily.BatchConstruction
+  checkInput env `ChargeLimit.Physical.TestFamily.MeanConstruction
+  checkInput env `ChargeLimit.Physical.PriorConstruction
+  checkInput env `ChargeLimit.Ordered.ScalarConstruction
+  checkInput env `ChargeLimit.Ordered.RunningConstruction
+  checkInput env `ChargeLimit.Ordered.PairEstimates
+  checkInput env `ChargeLimit.GNS.RankAtMost
+  checkInput env `ChargeLimit.Ordered.BasicData
+  checkInput env `ChargeLimit.GNS.SpectralMoments true
+  checkInput env `ChargeLimit.GNS.MomentAxioms true
+  checkInput env `ChargeLimit.Ordered.MomentConstruction true
+  checkInput env `ChargeLimit.Ordered.AggregateLimit true
+  checkInput env `ChargeLimit.Ordered.EuclideanEstimates true
+  checkInput env `ChargeLimit.Ordered.SeparatedSD true
+  checkInput env `ChargeLimit.Ordered.SeparatedConstruction true
+
+end ChargeLimitAudit

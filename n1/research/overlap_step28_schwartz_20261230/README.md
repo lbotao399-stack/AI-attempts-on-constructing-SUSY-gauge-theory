@@ -1,0 +1,81 @@
+# From signed correlations to the physical supercharges
+
+Research contribution to [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305)
+on the overlap-adjoint route. Li Botao (lbotao399-stack), operator, with OpenAI Codex
+(GPT-6), proof development and checks. Independent scope review pending.
+See [the initial question](PLAN.md), [mathematical guide](PROOF.md) and
+[reproduction and attribution](VERIFY.md).
+
+**Status.** These are reductions of the construction problem. The existence of a
+sequence of the specified signed lattice measures satisfying the inputs remains
+open. No unconditional inhabitant of `Paper.SuperYangMills` is claimed. There is
+no request for a change of score, criterion, ownership or review status.
+
+## Which theorem to use
+
+The target throughout is the [article definition](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e958aa62187c293baa94044c5a5abf1d67488c0/formal/overlay/Paper/Target.lean)
+on the massless SU(2) adjoint route. The formal implications end in that exact
+constant. All orders, labels, the Pfaffian sign, the same renormalization array,
+the four antiperiodic seams and the quantifiers of the ordered-test limit are retained.
+The deductive starting point depends on the work available upstream.
+
+| Starting point | Lean entry in `ChargeLimit` | Conclusion |
+|---|---|---|
+| A Wightman sector and a conserved candidate current | [Physical.Cells.charge_criterion](ChargeLimit/Trace.lean), [one_entry](ChargeLimit/VacuumTensor.lean) | On the word domain, existence and uniqueness of the physical limit pair iff a fixed compact vacuum reading vanishes |
+| Sector law and limits, with interaction | [Physical.construction_iff](ChargeLimit/Construction.lean) | Replace the SUSY record by compact Ward tests and a vacuum inequality |
+| Individual scalar word functions, with signed ordered limits in the mean | [Ordered.moment_criterion](ChargeLimit/MomentConstruction.lean) | Equivalent to the entire target, with no input field operators or tube functions |
+| One signed limit, with a finite rank bound | [Ordered.aggregate_iff](ChargeLimit/AggregateLimit.lean) | Exact characterization of a finite law of Wightman tables, before imposing interaction or Ward tests |
+| Same table, with a common Ward fit and two short-distance tests | [Ordered.separated_suffices](ChargeLimit/Results.lean) | Sufficient for the entire target |
+| Arbitrary Wightman law, including non-atomic laws | [Ordered.SignedLimits.construct_euclidean](ChargeLimit/EuclideanConstruction.lean) | The averaged Euclidean bounds and zero mean defect suffice |
+
+[Results.lean](ChargeLimit/Results.lean) imports the whole development.
+[Audit.lean](Audit.lean) gives exact signatures and axiom checks. Namespace
+prefixes in the table are relative to `ChargeLimit`. The fixed family `B` of
+countable compact tests exists independently of the law or the fitted coefficients.
+
+## What a lattice proof would still have to supply
+
+For the single-table route, `Ordered.SeparatedConstruction B` consists of the
+following requirements.
+
+1. Produce one regulator sequence obeying the cutoff, parity, spacing, period
+   and bare coupling conditions of the article. Prove Cauchy convergence of
+   `Paper.latticeCorrelation` on **every** ordered test. The order-zero test
+   also matters. Denote the resulting table by `D`.
+2. Show [Regular D](ChargeLimit/FullRead.lean) for the continuation read from the
+   table, including integrability and actual boundary limits. Show
+   [SpectralMoments](ChargeLimit/MomentKernelChoice.lean) for its word numbers.
+   These tests include Gram positivity for arbitrary finite linear combinations,
+   covariance, locality, antisymmetry and the numerical forward-energy inequalities.
+   The nonconstructive limit selectors in the definitions alone give none of these facts.
+3. Prove [RankAtMost](ChargeLimit/VacuumRank.lean) for some finite integer.
+   This is the dimension bound modulo the closed span of translation differences.
+   A guess at the number of supersymmetric vacua is insufficient.
+4. For one compact profile strictly before time zero with nonzero integral,
+   prove [SeparatedSD](ChargeLimit/SeparatedSD.lean) for the **even** conjugate
+   bilinear pair and its reflected double on this table. Take the scale limit
+   first at fixed sufficiently large separation, then increase the separation.
+   A one-sided [weaker condition](ChargeLimit/EuclideanEstimates.lean) suffices too.
+5. Prove [Passes](ChargeLimit/Measurements.lean) for the same table. Every batch
+   of at most six scalar Ward equations admits arbitrarily accurate common
+   Gaussian-rational fits including the vacuum cost. The data are extracted from
+   orders at most six. All batches are quantified. This does not reduce the
+   signed limit in item 1 to six-point convergence.
+
+Items 2 and 3 are a route to a law, and the common fit in item 5 is an extra
+restriction on that law. The equivalence in `moment_criterion` avoids both finite
+rank and a common coefficient triple. It instead requires a law of scalar
+moments with the exact signed mean, individual moment axioms, running two-point
+test and zero mean defect. There is no assumption that taking a boundary value,
+forming a product, choosing coefficients or taking a scaling limit commutes with
+averaging over sectors. Each exchange used in these results has its own proof.
+
+## Limits of the result
+
+The proof does not establish an RG estimate, a comparison of boundary conditions,
+the tuning of the physical vacuum energy, or reflection positivity for the
+original finite-spacing law. It supplies tests of the limiting correlations and
+derives the operator consequences. The vanishing vacuum number concerns the
+current algebra. Adding a constant to a Hamiltonian cannot certify the test.
+No extension to all smooth vectors or invariant domains larger than stipulated
+is implicit. The equivalences concern the stated existential target.
