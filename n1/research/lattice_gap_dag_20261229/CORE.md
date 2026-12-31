@@ -41,7 +41,7 @@ Row 12 serves two leaves in two forms. `FluxFormula` needs the theorem of the wi
 | 5 | `WordRotationO`, `RotationsOnLabels` |
 | 6 | `WardBesideHalf`, `OuterDecayHalf`, `StressWard`, `CurrentSpinHalf`, `RSquareHalf` (not needed for `Final` since #2414 (`ChargeSquare.final_of_massless_seven`); the definition and the older roots stay), `HalfMultiplet`, `ChargesAct`, `FluxFormulaHalf` |
 | 11 | `ShortDistanceFrame` |
-| 12 | `RunningWitness`; since #2673 the list for `Final` asks for `SparseRunning.NativePair`: one ordered pair of tests on a grid of scales. It is still an estimate and follows from this leaf |
+| 12 | `RunningWitness`; since #2673 the list for `Final` asks for `SparseRunning.NativePair`: one ordered pair of tests on a grid of scales. Since #2691 it asks for `ChargedWave.Pair`: the same for two combinations of `φ` and `φ̄` that may be chosen. It is still an estimate and follows from this leaf |
 | 13 | `ExpansionBound`, `SmallCluster` |
 | new: the charge modulo four is a symmetry on the lattice at mass 0 | `LatticeCharge` |
 
