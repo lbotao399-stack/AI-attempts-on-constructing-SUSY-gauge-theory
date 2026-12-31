@@ -1,6 +1,6 @@
 # A single conditional source for both link variations
 
-[Exact Haar reduction](REDUCTION.md) · [Two equations](EQUATIONS.md) · [Transport](TRANSPORT.md) · [Mixing](MIXING.md) · [Verification](VERIFY.md)
+[Exact Haar reduction](REDUCTION.md) · [Two equations](EQUATIONS.md) · [Wilson force](FORCE.md) · [Transport](TRANSPORT.md) · [Mixing](MIXING.md) · [Verification](VERIFY.md)
 
 Fix a finite volume. Write $U$ for the fine gauge field, $V$ for
 `Paper.fermionLinks` and $A$ for a Grassmann-valued external
@@ -80,6 +80,11 @@ It also does so at coincidence for the incoming variation.
 derivative at arbitrary contacts.
 
 ## What must be estimated
+
+[The local force bound](FORCE.md) controls the density derivative
+inside this action for every tame mark and every linear coefficient.
+It includes explicit exponential costs for simultaneous bad coarse
+plaquettes with two reduced-coupling conditional masses on the right.
 
 [`gauge_row`](ChargeLimit/PushLink.lean) gives the weighted link response
 as the signed half-sum of $-P_{e,A}Y_{i,a}$, with the spin factors

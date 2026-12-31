@@ -48,6 +48,8 @@ symmetric two-link variation and clover gluino shift, with both
 equation coefficients running, in this same separated reading.
 [The coarse action formula](PUSHDOWN.md) gives the same readings
 by differentiating the common conditional polynomial.
+[The fine-link estimate](FORCE.md) bounds its undivided density
+derivative, retaining action suppression for distinct failed squares.
 The current replacement requires an additional two-point comparison for the one
 auxiliary insertion, at fixed profiles. The bare current coefficients
 may depend on the cutoff. All other hypotheses and conclusions,

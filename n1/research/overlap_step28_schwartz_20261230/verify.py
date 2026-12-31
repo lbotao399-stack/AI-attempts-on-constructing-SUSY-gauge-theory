@@ -518,6 +518,17 @@ INPUTS = (
     "ChargeLimit.Push.P",
     "ChargeLimit.Push.breaking",
     "ChargeLimit.Push.Estimate",
+    "ChargeLimit.Force.Collar",
+    "ChargeLimit.Force.Window",
+    "ChargeLimit.Force.envelope",
+    "ChargeLimit.Force.force",
+    "ChargeLimit.Force.mild",
+    "ChargeLimit.Force.hard",
+    "ChargeLimit.Force.threshold",
+    "ChargeLimit.Force.upper",
+    "ChargeLimit.Force.budget",
+    "ChargeLimit.Force.shift",
+    "ChargeLimit.Force.second",
 )
 
 

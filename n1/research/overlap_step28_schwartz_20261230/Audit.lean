@@ -1538,6 +1538,29 @@ open ChargeLimit.Physical
 #check ChargeLimit.Push.estimate_iff
 #check ChargeLimit.Push.orders
 #check ChargeLimit.Push.minors
+#check ChargeLimit.Force.six_faces
+#check ChargeLimit.Force.sine
+#check ChargeLimit.Force.glaeser
+#check ChargeLimit.Force.collar
+#check ChargeLimit.Force.derivative
+#check ChargeLimit.Force.weighted_score
+#check ChargeLimit.Force.support
+#check ChargeLimit.Force.square_cost
+#check ChargeLimit.Force.full
+#check ChargeLimit.Force.majorant
+#check ChargeLimit.Force.joint
+#check ChargeLimit.Force.conditional
+#check ChargeLimit.Force.window
+#check ChargeLimit.Force.weak_scale
+#check ChargeLimit.Force.tile_injective
+#check ChargeLimit.Force.action_lower
+#check ChargeLimit.Force.fine_flags
+#check ChargeLimit.Force.coarse_flags
+#check ChargeLimit.Force.rare
+#check ChargeLimit.Force.conditional_hard
+#check ChargeLimit.Force.threshold_zero
+#check ChargeLimit.Force.paid
+#check ChargeLimit.Force.fixed_loss
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3059,6 +3082,29 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Push.estimate_iff
 #print axioms ChargeLimit.Push.orders
 #print axioms ChargeLimit.Push.minors
+#print axioms ChargeLimit.Force.six_faces
+#print axioms ChargeLimit.Force.sine
+#print axioms ChargeLimit.Force.glaeser
+#print axioms ChargeLimit.Force.collar
+#print axioms ChargeLimit.Force.derivative
+#print axioms ChargeLimit.Force.weighted_score
+#print axioms ChargeLimit.Force.support
+#print axioms ChargeLimit.Force.square_cost
+#print axioms ChargeLimit.Force.full
+#print axioms ChargeLimit.Force.majorant
+#print axioms ChargeLimit.Force.joint
+#print axioms ChargeLimit.Force.conditional
+#print axioms ChargeLimit.Force.window
+#print axioms ChargeLimit.Force.weak_scale
+#print axioms ChargeLimit.Force.tile_injective
+#print axioms ChargeLimit.Force.action_lower
+#print axioms ChargeLimit.Force.fine_flags
+#print axioms ChargeLimit.Force.coarse_flags
+#print axioms ChargeLimit.Force.rare
+#print axioms ChargeLimit.Force.conditional_hard
+#print axioms ChargeLimit.Force.threshold_zero
+#print axioms ChargeLimit.Force.paid
+#print axioms ChargeLimit.Force.fixed_loss
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -3597,5 +3643,16 @@ run_cmd do
   checkInput env `ChargeLimit.Push.P true
   checkInput env `ChargeLimit.Push.breaking true
   checkInput env `ChargeLimit.Push.Estimate true
+  checkInput env `ChargeLimit.Force.Collar true
+  checkInput env `ChargeLimit.Force.Window true
+  checkInput env `ChargeLimit.Force.envelope true
+  checkInput env `ChargeLimit.Force.force true
+  checkInput env `ChargeLimit.Force.mild true
+  checkInput env `ChargeLimit.Force.hard true
+  checkInput env `ChargeLimit.Force.threshold true
+  checkInput env `ChargeLimit.Force.upper true
+  checkInput env `ChargeLimit.Force.budget true
+  checkInput env `ChargeLimit.Force.shift true
+  checkInput env `ChargeLimit.Force.second true
 
 end ChargeLimitAudit
