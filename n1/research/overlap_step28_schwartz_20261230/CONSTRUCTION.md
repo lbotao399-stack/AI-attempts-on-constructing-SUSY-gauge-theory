@@ -36,6 +36,13 @@ calibration on the 24 independent curvature–gluino components,
 the two currents. Its [bridge](ChargeLimit/CubeBridge.lean) allows
 the resulting scalars to depend on the output chirality.
 
+The [five-reading theorem](CHANNEL.md) identifies the low
+opposite-input tensor slots, the centered stencils testing them and
+the two tree readings in original units. This includes the sign
+obtained by periodic summation and an explicit smooth-profile error.
+Application to the altered model requires estimates on its own
+localized rows.
+
 For the opposite-charge reading of Step 25, the
 [reflected clover pair](REFLECTED.md) gives a quantitative free
 Gram lower bound and two precise comparison criteria. The resulting

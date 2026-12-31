@@ -1332,6 +1332,40 @@ open ChargeLimit.Physical
 #check ChargeLimit.FreeGram.step25
 #check ChargeLimit.FreeGram.calibrated
 #check ChargeLimit.FreeGram.threshold
+#check ChargeLimit.Channel.low_dim
+#check ChargeLimit.Channel.Lowest.wrong
+#check ChargeLimit.Channel.opposite
+#check ChargeLimit.Channel.ordered_products
+#check ChargeLimit.Channel.annihilator
+#check ChargeLimit.Channel.weak_iff
+#check ChargeLimit.Channel.Weak.unique
+#check ChargeLimit.Channel.cubic_zero
+#check ChargeLimit.Channel.Color.single_zero
+#check ChargeLimit.Channel.Color.invariant₂_iff
+#check ChargeLimit.Channel.Color.Invariant₃.swap₁
+#check ChargeLimit.Channel.Color.Invariant₃.swap₂
+#check ChargeLimit.Channel.Color.colored_zero
+#check ChargeLimit.Channel.closed_dim
+#check ChargeLimit.Channel.jet_dim
+#check ChargeLimit.Channel.readings
+#check ChargeLimit.Channel.five
+#check ChargeLimit.Channel.curl_primitive
+#check ChargeLimit.Channel.hessian_iff
+#check ChargeLimit.Channel.realize
+#check ChargeLimit.Channel.detect
+#check ChargeLimit.Channel.unique_stencil
+#check ChargeLimit.Channel.product_jet
+#check ChargeLimit.Channel.hasReadings_iff
+#check ChargeLimit.Channel.unique_bare
+#check ChargeLimit.Channel.fermion_matrix
+#check ChargeLimit.Channel.gauge_matrix
+#check ChargeLimit.Channel.dirac
+#check ChargeLimit.Channel.maxwell
+#check ChargeLimit.Channel.bare_injective
+#check ChargeLimit.Channel.physical
+#check ChargeLimit.Channel.centered_exact
+#check ChargeLimit.Channel.profile_cost
+#check ChargeLimit.Channel.error_bound
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -2647,6 +2681,40 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.FreeGram.step25
 #print axioms ChargeLimit.FreeGram.calibrated
 #print axioms ChargeLimit.FreeGram.threshold
+#print axioms ChargeLimit.Channel.low_dim
+#print axioms ChargeLimit.Channel.Lowest.wrong
+#print axioms ChargeLimit.Channel.opposite
+#print axioms ChargeLimit.Channel.ordered_products
+#print axioms ChargeLimit.Channel.annihilator
+#print axioms ChargeLimit.Channel.weak_iff
+#print axioms ChargeLimit.Channel.Weak.unique
+#print axioms ChargeLimit.Channel.cubic_zero
+#print axioms ChargeLimit.Channel.Color.single_zero
+#print axioms ChargeLimit.Channel.Color.invariant₂_iff
+#print axioms ChargeLimit.Channel.Color.Invariant₃.swap₁
+#print axioms ChargeLimit.Channel.Color.Invariant₃.swap₂
+#print axioms ChargeLimit.Channel.Color.colored_zero
+#print axioms ChargeLimit.Channel.closed_dim
+#print axioms ChargeLimit.Channel.jet_dim
+#print axioms ChargeLimit.Channel.readings
+#print axioms ChargeLimit.Channel.five
+#print axioms ChargeLimit.Channel.curl_primitive
+#print axioms ChargeLimit.Channel.hessian_iff
+#print axioms ChargeLimit.Channel.realize
+#print axioms ChargeLimit.Channel.detect
+#print axioms ChargeLimit.Channel.unique_stencil
+#print axioms ChargeLimit.Channel.product_jet
+#print axioms ChargeLimit.Channel.hasReadings_iff
+#print axioms ChargeLimit.Channel.unique_bare
+#print axioms ChargeLimit.Channel.fermion_matrix
+#print axioms ChargeLimit.Channel.gauge_matrix
+#print axioms ChargeLimit.Channel.dirac
+#print axioms ChargeLimit.Channel.maxwell
+#print axioms ChargeLimit.Channel.bare_injective
+#print axioms ChargeLimit.Channel.physical
+#print axioms ChargeLimit.Channel.centered_exact
+#print axioms ChargeLimit.Channel.profile_cost
+#print axioms ChargeLimit.Channel.error_bound
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -3104,5 +3172,16 @@ run_cmd do
   checkInput env `ChargeLimit.FreeGram.Matched true
   checkInput env `ChargeLimit.FreeGram.Growth true
   checkInput env `ChargeLimit.FreeGram.Decay true
+  checkInput env `ChargeLimit.Channel.Lowest true
+  checkInput env `ChargeLimit.Channel.Weak true
+  checkInput env `ChargeLimit.Channel.Equivalent true
+  checkInput env `ChargeLimit.Channel.Cubic true
+  checkInput env `ChargeLimit.Channel.Color.Admissible true
+  checkInput env `ChargeLimit.Channel.Color.Invariant₁ true
+  checkInput env `ChargeLimit.Channel.Color.Invariant₂ true
+  checkInput env `ChargeLimit.Channel.Color.Invariant₃ true
+  checkInput env `ChargeLimit.Channel.Agrees true
+  checkInput env `ChargeLimit.Channel.HasReadings true
+  checkInput env `ChargeLimit.Channel.Compatible true
 
 end ChargeLimitAudit

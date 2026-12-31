@@ -437,6 +437,17 @@ INPUTS = (
     "ChargeLimit.FreeGram.Matched",
     "ChargeLimit.FreeGram.Growth",
     "ChargeLimit.FreeGram.Decay",
+    "ChargeLimit.Channel.Lowest",
+    "ChargeLimit.Channel.Weak",
+    "ChargeLimit.Channel.Equivalent",
+    "ChargeLimit.Channel.Cubic",
+    "ChargeLimit.Channel.Color.Admissible",
+    "ChargeLimit.Channel.Color.Invariant₁",
+    "ChargeLimit.Channel.Color.Invariant₂",
+    "ChargeLimit.Channel.Color.Invariant₃",
+    "ChargeLimit.Channel.Agrees",
+    "ChargeLimit.Channel.HasReadings",
+    "ChargeLimit.Channel.Compatible",
 )
 
 
