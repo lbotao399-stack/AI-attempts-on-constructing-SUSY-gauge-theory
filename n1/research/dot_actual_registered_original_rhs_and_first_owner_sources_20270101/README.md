@@ -9,3 +9,7 @@ Source-only mathematical intake, not a Lean replay or score claim. Exact hashes 
 - **Step05 first hard-two / ordinary MID physical law:** actual first registered raw retained ell, true signed selector/owner fine closure and live H300 Pr from local same full owner, exact original R=floor(r/10^5) and physical r/50 locality; direct raw identity rebind. Corrected variable first W joint Borel and raw, repaired, coarse, finite resolver paths retain their actual different roles (W/P0/KT, X raw S/residual, Vstar independent P1, Us coarse). Raw−flat0 is a fixed primitive, not equality to trial-flat wave. Cold2/U13 narrow source mathematics accepted; no native replay/full numerical cost or full Γ coefficient proof.
 
 No change to any ledger, rubric, official score, or all-stage U1 theorem.
+
+## Centered stationary-coordinate correction
+
+The earlier `Author/ActualOldOrdinaryUncutFlatLinearRows432.lean` is retained as historical source; it is not valid for general cut origins when read against the centered stationary predictor. Use the corrected companion [`Author/ActualOldOrdinaryUncutCenteredFlatLinearRows432.lean`](Author/ActualOldOrdinaryUncutCenteredFlatLinearRows432.lean) and the [exact coordinate erratum](Author/T12-actual-old-centered-linear-row-coordinate-erratum.md), independently checked by B1 and B7. The two-strike algebra remains valid under its hypotheses; the actual linear-row `hTransfer` and `hLocal` receiver must use the corrected coordinates. The physical matrix Gram is unchanged. Source-only, not a native replay or score change.
