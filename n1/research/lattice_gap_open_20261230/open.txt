@@ -11,7 +11,7 @@ programme latticeRotations LatticeRotations
 programme fluxFormula FluxFormulaHalf
 programme sectorFreeLimit SectorFreeLimit
 programme shortDistanceFrame ShortDistanceFrame
-programme onePair NativePair
+programme charged Pair
 programme expansionBound ExpansionBound
 programme wardBeside WardBesideHalf
 programme stressWard StressWard

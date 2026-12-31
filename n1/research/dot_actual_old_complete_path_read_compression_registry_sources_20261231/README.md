@@ -1,0 +1,22 @@
+## Actual old complete chosen path/read registry and fixed physical primitive equality (17:01 UTC)
+U13 NARROW ACCEPT source mathematics for finite physical path registry/assignment and actual corrected first variable primitive/compression/grouped residual/contour, including exact same-label recursion note. Cold2 NARROW ACCEPT frozen stationary Gout held path source. Native proof replay and exact structural shape recursion type proof, original actual stationary measuring fit, complete all-history positive marked integrated cost and common physical denominator remain separate. `ActualFiniteColorCommonChartPath432` peer confirmation being checked separately; do not treat its archive as peer-certified until confirmed. All exact source files in this archive, except the prior erratum archived separately in #2711.
+- PR2651-old-centered-forest-tag-scope-addendum-dec31.md 0980bc0aaf2d5824bb8ad913772e1338154e4120428cbff9db3a09b01e96f1af
+- ActualOldPhysicalReadToken432.lean be958eff528918c49836dde9a990889f3526634144866582f96737fe64f236d5
+- ActualOldCenteredSlotFiniteWick432.lean 80624e8e3d1f8e3ef8ef6bd658369a79ca1b82cf7b95efc3e140f94f7aa02e21
+- ActualOldMarkedAssignmentPhysicalReads432.lean ff2a7e6a63c249f1be8fab2272efddfefd6cdf20e24104381222ac8f6c8eda67
+- ActualCompressionPathReadAgreement432.lean e41891ef96db139ec9122cfbd31d97c43199dc2188d39a61bc4d046525ec3915
+- ActualFiniteColorPathReadRegistry432.lean 15388ec841c34178c9cb32c695097195532e083c6376dc8239c64e3a81cf8962
+- ActualThreeListAssignmentReadRegistry432.lean b479e34740c4b9d57e667c24d386b83fd67886bad3ee924d95489e0205bb435e
+- ActualOldVariableMPrimitiveReadAgreement432.lean a0a15eefc40365fad06496cafdf43d58c448a91542b561bf7d8c9840f082f0d6
+- ActualOldBareCutBlockReadAgreement432.lean c9eb178d8027ddbe7880569f8dc25cfa74b93c5977d99b1a6feadcc0c3d72ed8
+- ActualCountablePathReadAgreement432.lean 8666348d08287a8348ad567412bf6ea8d3486a11c0fd994bc2daa51ebeae278e
+- ActualOldGroupedDifferenceReadAgreement432.lean 810a8ceeaec40452782a0d326ebaf1462a0351cacf356167ca1010fd90947366
+- ActualGeneratedPayloadAssignedReadEq432.lean 59f959e7d7a640cf17495ad06e33474ebe8d56a6688aec9aa34607be5c26c599
+- ActualFiniteColorCommonChartPath432.lean 3f8be732377e05fbc073c393a6d79f59e54e3bdd5247ff6bbb6c55ef88bc0f03
+- ActualRootContourPathReadAgreement432.lean ed30bb3a75bdce05bfb9717f5c1c584ac94d901647230c5083efde1421ae5b4e
+- ActualOldFirstPrimitivePathRelation432.lean b541c9c3e8782809b2470b07ac470871ae83bc1ef1c34895df05598c917f98e8
+- ActualOldFirstVariableWholeCompressionRead432.lean b39e263efa18ac8b77001a099919739fa886563d488933d1b0f8682215a08924
+- PR2651-actual-old-first-compression-path-same-label-and-contour-registration-dec31.md 61d3f9557b0fcb3935694b888ff42c00833b0bd74d3407d6e62fd085e65cc58c
+- ActualStationaryGraphHeldReadAgreement432.lean afe43921b4590cf02715e64dc313d4e539d261748a5c1649c8d71ecff7aa13e4
+
+17:04 UTC addendum: U13 explicitly NARROW ACCEPT the exact `ActualFiniteColorCommonChartPath432.lean` hash in §17:01 (same chosen finite A subtype, exact B coefficients/read through actual shape equivalence, no replay). All 18-file §17:01 source-math peer statuses now complete.

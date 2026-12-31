@@ -3,6 +3,7 @@ import RealSlopes.Final
 import VacuumShare.Final
 import SparseRunning.Final
 import SparseRunning.Previous
+import ChargedWave.Final
 
 /-!
 # The open leaves left by the shorter root theorems
@@ -22,9 +23,11 @@ in place of the two leaves `ScalarShift` and `SmallBoxes`.
 `LateFloor` in place of `PointFloor`, `WeightedSign` in place of `EnergyNonneg`, `Narrow` and `PartitionSize`.
 #2651 (GPT-6.3 Astra, operator Guo Shaoyang) asks for `PressureRatio.PressureFive` in place of `ShareFive`: there are weights `0 < u i ≤ 1`, with `log (1 / u i)` small compared with the volume, such that
 `PressureRatio.Comparison` stands in place of `Visible` and `PressureRatio.AtScaleSign` in place of `WeightedSign`. Both use the SAME weights. The weights `u i = 1` give the older estimates.
-#2673 (GPT-6.3 Astra, operator Guo Shaoyang) gives the present roots `SparseRunning.final_of_…_sparse`. They use `PressureFive`, and `SparseRunning.NativePair` (one time-ordered pair of tests on a grid
-of scales) in place of `RunningWitness`. A proof of `NativePair` must not use a nonzero anomaly coefficient or the exclusion of a zero trace, which are derived from it, and `ShortDistanceFrame` must not be
-proved from the result.
+#2673 (GPT-6.3 Astra, operator Guo Shaoyang) gives the roots `SparseRunning.final_of_…_sparse`. They use `PressureFive`, and `SparseRunning.NativePair` (one time-ordered pair of tests on a grid
+of scales) in place of `RunningWitness`.
+#2691 (GPT-6.3 Astra, operator Guo Shaoyang) gives the present roots `ChargedWave.final_of_…_wave`, with `ChargedWave.Pair` in place of `NativePair`: the two labels may be any two combinations of `φ` and `φ̄`,
+for example `φ + φ̄` in both slots (`ChargedWave.from_pair` puts `φ`, `φ̄`). A proof of `Pair` must not use a nonzero anomaly coefficient or the exclusion of a zero trace, which are derived from it, and
+`ShortDistanceFrame` must not be proved from the result. `MarkedProduct.Original` (#2696) is a stronger, sufficient input for `Pair` and no leaf here.
 Here we also use two weaker forms of `Weaker.lean`. They belong to the roots of #2558 and are sufficient conditions for the present estimates (`SelectedEstimates.pressure`). The older root theorems stay as they are.
 -/
 
@@ -117,8 +120,8 @@ theorem final_of_massless_selected {fam : CouplingFamily} {j l K : ℕ} (lat : E
 end LatticeOpen
 
 /-! Compare the statements of `RealSlopes` and those above with the older roots, which also ask for `W` and `form : Energy.Formulas S W`. Then compare the four roots of `VacuumShare`
-with the roots of `RealSlopes`: only the five estimates differ. Then compare the four present roots, those of `SparseRunning`, with the roots of `VacuumShare`: only the estimates about the family and
-the running of the coupling differ. Print the leaves of the present roots. -/
+with the roots of `RealSlopes`: only the five estimates differ. Then compare the four roots of `SparseRunning` with the roots of `VacuumShare`: only the estimates about the family and
+the running of the coupling differ. Then compare the four present roots, those of `ChargedWave`, with the roots of `SparseRunning`: only the running of the coupling differs. Print the leaves of the present roots. -/
 
 open Lean Elab Command Meta in
 elab "#open_leaves_left" : command => do
@@ -192,7 +195,7 @@ elab "#open_leaves_left" : command => do
   for (f, leaf) in [(`size, ``LatticeDag.Energy.PartitionSize), (`visible, ``VacuumShare.Visible), (`floor, ``VacuumShare.LateFloor), (`shift, ``TrialShift.Narrow), (`sign, ``VacuumShare.WeightedSign)] do
     unless (getStructureFields env ``VacuumShare.ShareFive).contains f && share.contains leaf do throwError "{leaf} is no leaf of ShareFive"
   unless (getStructureFields env ``VacuumShare.ShareFive).size == 5 do throwError "ShareFive has another number of fields"
-  -- the present roots are those of `VacuumShare` with `PressureFive`, and `ProbeOpen` or `ProbeZero`, and nothing else differs
+  -- the roots of `SparseRunning` are those of `VacuumShare` with `PressureFive`, and `ProbeOpen` or `ProbeZero`, and nothing else differs
   for (new, old, rest, before) in [
       (``SparseRunning.final_of_open_sparse, ``VacuumShare.final_of_open_share, ``SparseRunning.ProbeOpen, ``MagneticVacuum.OpenRest),
       (``SparseRunning.final_of_massless_sparse, ``VacuumShare.final_of_massless_share, ``SparseRunning.ProbeZero, ``MagneticVacuum.ZeroRest),
@@ -229,15 +232,38 @@ elab "#open_leaves_left" : command => do
           let (s, t) := (← fieldType new f, ← fieldType old (was f))
           let r := s.replace fun e => if e.isAppOfArity ``SparseRunning.NativePair 2 then some (mkApp (mkConst ``LatticeDag.Decay.RunningWitness) e.appFn!.appArg!) else none
           unless if f == `onePair then s != t && r == t else s == t do throwError "unexpected propositions for {new}.{f} and {old}.{was f}"
+  -- the present roots are those of `SparseRunning` with `WaveOpen` or `WaveZero`, and nothing else differs
+  for (new, old, rest, before) in [
+      (``ChargedWave.final_of_open_wave, ``SparseRunning.final_of_open_sparse, ``ChargedWave.WaveOpen, ``SparseRunning.ProbeOpen),
+      (``ChargedWave.final_of_massless_wave, ``SparseRunning.final_of_massless_sparse, ``ChargedWave.WaveZero, ``SparseRunning.ProbeZero),
+      (``ChargedWave.final_of_open_averaged_wave, ``SparseRunning.final_of_open_averaged_sparse, ``ChargedWave.WaveOpen, ``SparseRunning.ProbeOpen),
+      (``ChargedWave.final_of_massless_averaged_wave, ``SparseRunning.final_of_massless_averaged_sparse, ``ChargedWave.WaveZero, ``SparseRunning.ProbeZero)] do
+    let t := (← getConstInfo new).type
+    unless t.getUsedConstants.contains ``PressureRatio.PressureFive && t.getUsedConstants.contains rest do throwError "expected PressureFive and {rest} in {new}"
+    unless t.replace (fun e => if e.isConstOf rest then some (mkConst before) else none) == (← getConstInfo old).type do throwError "{new} differs from {old} outside {rest}"
+  for (new, old) in [(``ChargedWave.WaveData, ``SparseRunning.ProbeData), (``ChargedWave.WaveOpen, ``SparseRunning.ProbeOpen), (``ChargedWave.WaveZero, ``SparseRunning.ProbeZero)] do
+    let was := fun f => if f == `charged then `onePair else f
+    unless (fields new).map was == fields old do throwError "the fields of {new} are not those of {old} with charged for onePair"
+    liftTermElabM do
+      forallTelescope (← getConstInfo new).type fun args _ => do
+        let fieldType (s f : Name) : MetaM Expr := do
+          let some owner := findField? env s f | throwError "missing field {s}.{f}"
+          let t ← inferType (mkAppN (mkConst (owner ++ f)) args)
+          unless t.isForall && !t.bindingBody!.hasLooseBVars do throwError "unexpected projection type for {owner}.{f}"
+          return t.bindingBody!
+        for f in fields new do
+          let (s, t) := (← fieldType new f, ← fieldType old (was f))
+          let r := s.replace fun e => if e.isConstOf ``ChargedWave.Pair then some (mkConst ``SparseRunning.NativePair) else none
+          unless if f == `charged then s != t && r == t else s == t do throwError "unexpected propositions for {new}.{f} and {old}.{was f}"
   -- the leaves that were exchanged are used nowhere else in the present lists
-  for s in [``PressureRatio.FiveAt, ``SparseRunning.ProbeData, ``SparseRunning.ProbeOpen, ``SparseRunning.ProbeZero] do
-    for leaf in [``VacuumShare.Visible, ``VacuumShare.WeightedSign, ``LatticeDag.Decay.RunningWitness, ``LatticeDag.NameList.RSquareHalf, ``LatticeDag.Ordered.FilledCellsO,
+  for s in [``PressureRatio.FiveAt, ``ChargedWave.WaveData, ``ChargedWave.WaveOpen, ``ChargedWave.WaveZero] do
+    for leaf in [``SparseRunning.NativePair, ``VacuumShare.Visible, ``VacuumShare.WeightedSign, ``LatticeDag.Decay.RunningWitness, ``LatticeDag.NameList.RSquareHalf, ``LatticeDag.Ordered.FilledCellsO,
         ``LatticeDag.Xi.TwistedPair, ``LatticeDag.Split.PeriodicEstimate] do
       if (← getConstInfo (s ++ `mk)).type.getUsedConstants.contains leaf then throwError "{leaf} is still a leaf of {s}"
     for leaf in [``LatticeDag.Energy.CouplingShift, ``LatticeDag.Energy.TwistBound, ``FirstPeriod.PointFloor, ``LatticeDag.Energy.EnergyNonneg, ``LatticeDag.Energy.EnergyGrowth, ``Recon.ScalarShift,
         ``LatticeDag.Energy.SmallBoxes, ``LatticeDag.Energy.CouplingRate, ``LatticeDag.Energy.PartitionBound, ``LatticeDag.Energy.Formulas] do
       if (← getConstInfo (s ++ `mk)).type.getUsedConstants.contains leaf then throwError "{leaf} is still a leaf of {s}"
-  for (group, s) in [("family", ``PressureRatio.FiveAt), ("programme", ``SparseRunning.ProbeOpen), ("massless", ``SparseRunning.ProbeZero)] do
+  for (group, s) in [("family", ``PressureRatio.FiveAt), ("programme", ``ChargedWave.WaveOpen), ("massless", ``ChargedWave.WaveZero)] do
     for f in fields s do logInfo m!"left {group} {f}"
 
 #open_leaves_left
