@@ -10,6 +10,7 @@ import Mathlib.Tactic.Positivity
 needed in the actual fixed-history analytic extension. All coefficients
 are scaled by a fixed interior radius ρ (the Cauchy bound is then one
 fixed bound). No assumption of convergence of the unbounded bare b. -/
+noncomputable section
 namespace ActualAnalyticCoefficientLite
 open Filter Topology Set
 
