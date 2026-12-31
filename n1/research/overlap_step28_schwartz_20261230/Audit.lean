@@ -459,6 +459,22 @@ open ChargeLimit.Physical
 #check ChargeLimit.Heat.Generation.kernel
 #check ChargeLimit.Heat.WordMap.data
 #check ChargeLimit.Heat.WordMap.checks
+#check ChargeLimit.Heat.Comparisons.quadratic_iff
+#check ChargeLimit.Heat.ShiftLaw.diagonal_iff
+#check ChargeLimit.Heat.energy_secant
+#check ChargeLimit.Heat.ShiftLaw.energy
+#check ChargeLimit.Heat.Tangent.mixed_bound
+#check ChargeLimit.Heat.Tangent.gradient
+#check ChargeLimit.Heat.Tangent.spatial
+#check ChargeLimit.Heat.Tangent.step
+#check ChargeLimit.Heat.Evolution.first_order
+#check ChargeLimit.Heat.ShiftLaw.tangent_iff
+#check ChargeLimit.Heat.ShiftLaw.residual
+#check ChargeLimit.Heat.Axes.direction
+#check ChargeLimit.Heat.Axes.unique
+#check ChargeLimit.Heat.PauliTest.step
+#check ChargeLimit.Heat.ShiftLaw.pauli_iff
+#check ChargeLimit.Heat.ShiftLaw.evolution_iff
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -901,6 +917,22 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Heat.Generation.kernel
 #print axioms ChargeLimit.Heat.WordMap.data
 #print axioms ChargeLimit.Heat.WordMap.checks
+#print axioms ChargeLimit.Heat.Comparisons.quadratic_iff
+#print axioms ChargeLimit.Heat.ShiftLaw.diagonal_iff
+#print axioms ChargeLimit.Heat.energy_secant
+#print axioms ChargeLimit.Heat.ShiftLaw.energy
+#print axioms ChargeLimit.Heat.Tangent.mixed_bound
+#print axioms ChargeLimit.Heat.Tangent.gradient
+#print axioms ChargeLimit.Heat.Tangent.spatial
+#print axioms ChargeLimit.Heat.Tangent.step
+#print axioms ChargeLimit.Heat.Evolution.first_order
+#print axioms ChargeLimit.Heat.ShiftLaw.tangent_iff
+#print axioms ChargeLimit.Heat.ShiftLaw.residual
+#print axioms ChargeLimit.Heat.Axes.direction
+#print axioms ChargeLimit.Heat.Axes.unique
+#print axioms ChargeLimit.Heat.PauliTest.step
+#print axioms ChargeLimit.Heat.ShiftLaw.pauli_iff
+#print axioms ChargeLimit.Heat.ShiftLaw.evolution_iff
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1101,5 +1133,10 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Compatible true
   checkInput env `ChargeLimit.Heat.Generation.Agrees true
   checkInput env `ChargeLimit.Heat.WordMap true
+  checkInput env `ChargeLimit.Heat.DiagonalTest true
+  checkInput env `ChargeLimit.Heat.Tangent true
+  checkInput env `ChargeLimit.Heat.FirstOrder true
+  checkInput env `ChargeLimit.Heat.Axes true
+  checkInput env `ChargeLimit.Heat.PauliTest true
 
 end ChargeLimitAudit

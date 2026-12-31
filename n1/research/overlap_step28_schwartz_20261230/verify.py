@@ -172,6 +172,11 @@ INPUTS = (
     "ChargeLimit.Heat.Compatible",
     "ChargeLimit.Heat.Generation.Agrees",
     "ChargeLimit.Heat.WordMap",
+    "ChargeLimit.Heat.DiagonalTest",
+    "ChargeLimit.Heat.Tangent",
+    "ChargeLimit.Heat.FirstOrder",
+    "ChargeLimit.Heat.Axes",
+    "ChargeLimit.Heat.PauliTest",
 )
 
 

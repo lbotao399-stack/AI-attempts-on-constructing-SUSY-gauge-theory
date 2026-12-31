@@ -1,6 +1,6 @@
 # Construction on finite Euclidean word sums
 
-[Guide](README.md) · [Spectral criterion](STEPS.md) ·
+[Guide](README.md) · [Spectral criterion](STEPS.md) · [Pauli criterion](TANGENT.md) ·
 [Scalar sharp-time forms](SHARP.md) · [Word vectors](VECTORS.md)
 
 ## What is proved
