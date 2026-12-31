@@ -1,0 +1,28 @@
+ActualMeasuredForestPair432.lean:48:58: warning: This simp argument is unused:
+  show (1 : Fin 3) ≠ 2 from by decide
+
+Hint: Omit it from the simp argument list.
+  simp [show (0 : Fin 3) ≠ 2 from by decide,̵ ̵s̵h̵o̵w̵ ̵(̵1̵ ̵:̵ ̵F̵i̵n̵ ̵3̵)̵ ̵≠̵ ̵2̵ ̵f̵r̵o̵m̵ ̵b̵y̵ ̵d̵e̵c̵i̵d̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualMeasuredForestPair432.lean:48:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualMeasuredForestPair432.lean:58:21: warning: This simp argument is unused:
+  show (0 : Fin 3) ≠ 2 from by decide
+
+Hint: Omit it from the simp argument list.
+  simp [show (0̵ ̵:̵ ̵F̵i̵n̵ ̵3̵)̵ ̵≠̵ ̵2̵ ̵f̵r̵o̵m̵ ̵b̵y̵ ̵d̵e̵c̵i̵d̵e̵,̵ ̵s̵h̵o̵w̵ ̵(̵1 : Fin 3) ≠ 2 from by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualMeasuredForestPair432.lean:58:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualMeasuredForestPair432.lean:121:10: warning: This simp argument is unused:
+  XuGap.ActualSU2HaarU01.haar_univ
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵X̵u̵G̵a̵p̵.̵A̵c̵t̵u̵a̵l̵S̵U̵2̵H̵a̵a̵r̵U̵0̵1̵.̵h̵a̵a̵r̵_̵u̵n̵i̵v̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ActualMeasuredForestPair432.actualRootPair' depends on axioms: [propext, Classical.choice, Quot.sound]
