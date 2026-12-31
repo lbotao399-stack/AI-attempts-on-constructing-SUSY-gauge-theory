@@ -1,0 +1,802 @@
+{
+  "FrameRotations.Cleared.add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.Cleared.const": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.Cleared.direct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.Cleared.inverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.Cleared.mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.Cleared.vanish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.Columns.all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.Component.columns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.Component.move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.Component.range": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.Exact.tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.Near.bounded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.Near.shell": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.Near.sizes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.Near.symm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.Near.to_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.Near.to_map": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.Near.variations": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.RotPol.linear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.RotPol.mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.RotPol.scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.RotPol.sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.StagedZero.on_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.Window.free": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.act_pol": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.adjacent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.adjusted_exact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.adjusted_near": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.advance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.alg_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.all_points": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.approximate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.assemble": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.augment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.backwards": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.before_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.blend_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.calibration": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.cancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.canonical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.change_commutes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.coherent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.colour_pol": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.columns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.commute": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.compact_span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.compatible": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.constant_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.continue_iso": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.converges": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.defining_pol": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.determinant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.dg_cleared": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.diagonal_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.distinct_image": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.entries_cleared": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.equivalent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.euclidean_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.exact_frame": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.exact_tested": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.exchange_alg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.exchange_free": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.exchange_label": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.exchange_mu": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.existence_of_massless_averaged_staged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.existence_of_massless_staged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.existence_of_open_averaged_staged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.existence_of_open_staged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.extend_commutes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.extend_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.factor_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.final_of_massless_averaged_staged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.final_of_massless_staged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.final_of_open_averaged_staged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.final_of_open_staged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.fits_chain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.free_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.free_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.free_pol": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.from_moving": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.from_stage": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.graph_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.graph_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.improves": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.inc_equivariant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.inc_faithful": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.inc_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.independent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.intertwine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.joint_span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.late": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.leg_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.leg_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.leg_pow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.level": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.lift_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.lift_cancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.limit_of_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.measured_sizes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.moving": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.noncommuting": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.nonzero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.norm_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.normalized": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.of_equivalence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.of_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.of_native": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.on_programme": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.one_fails": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.opposite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.orbit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.pair_pol": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.permanent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.phase_injective": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.phase_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.pointwise": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.pol_hom": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.polynomial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.previous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.prior": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.programme_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.push": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.quadrature": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.read_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.read_back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.read_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.ready": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.relative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.replace_frame": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.restore_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.restore_frame": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.restriction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.retract": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.rule": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.same": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.same_of_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.sampled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.sandwich": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.spin_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.spin_pol": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.staged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.tested_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.tests_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.together": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.torus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.torus_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.turn_det": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.turn_eighth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.turn_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.turn_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.two_columns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.unchanged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.undo_free": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.undo_label": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.varying": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FrameRotations.zero_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
