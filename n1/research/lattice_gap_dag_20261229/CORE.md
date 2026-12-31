@@ -39,8 +39,8 @@ Row 12 serves two leaves in two forms. `FluxFormula` needs the theorem of the wi
 | 1 | `PeriodicEstimate` (not needed for `Final` since #2510 (`PeriodicTests.final_of_massless_seven`); the definition and the older roots stay); in its place the weaker `PeriodicTests.Pointwise`. `OrderedKernel` |
 | 4 | `PeriodicDerivative` |
 | 5 | `WordRotationO`, `RotationsOnLabels` |
-| 6 | `WardBesideHalf`, `OuterDecayHalf`, `StressWard`, `CurrentSpinHalf`, `RSquareHalf` (not needed for `Final` since #2414 (`ChargeSquare.final_of_massless_seven`); the definition and the older roots stay), `HalfMultiplet` (since #2746 the list for `Final` asks for `AxialCurrent.TwoMultiplet`: the level of `J` and two local equations, which follow from this leaf and the dimensions of the names; still open), `ChargesAct`, `FluxFormulaHalf` |
-| 11 | `ShortDistanceFrame` |
+| 6 | `WardBesideHalf`, `OuterDecayHalf`, `StressWard`, `CurrentSpinHalf`, `RSquareHalf` (not needed for `Final` since #2414 (`ChargeSquare.final_of_massless_seven`); the definition and the older roots stay), `HalfMultiplet` (since #2746 the list for `Final` asks for `AxialCurrent.TwoMultiplet`: the level of `J` and two local equations, which follow from this leaf and the dimensions of the names; since #2758 for `ChiralAlignment.Input`, with a test of the flux in place of one of the two equations; still open), `ChargesAct`, `FluxFormulaHalf` |
+| 11 | `ShortDistanceFrame` (since #2771 the list for `Final` asks for `FrameRotations.Staged`: first the comparison of rotations without a charge, then the rest with `Q₀² = 0` as a premise; still open) |
 | 12 | `RunningWitness`; since #2673 the list for `Final` asks for `SparseRunning.NativePair`: one ordered pair of tests on a grid of scales. Since #2691 it asks for `ChargedWave.Pair`: the same for two combinations of `φ` and `φ̄` that may be chosen. It is still an estimate and follows from this leaf |
 | 13 | `ExpansionBound`, `SmallCluster` |
 | new: the charge modulo four is a symmetry on the lattice at mass 0 | `LatticeCharge` |
@@ -69,7 +69,7 @@ The 25 leaves one by one, grouped by subject. `FreeLimitLevel`, the same stateme
 | `FieldEquations` | in each dimension at least as many fields vanish as in the free theory | OA Schedule field equations, Theorem 1 (15) | the remainder of the lattice field equation goes to 0. No separate leaf in the [open package](../lattice_gap_open_20261230): it follows there from `ShortDistanceFrame` and a count of free polynomials (#2121), and this estimate is needed for `ShortDistanceFrame` |
 | `Rotations` | the limit is invariant under all rotations, and the fields rotate as in the free theory. Needs vacuum energy zero | OA Schedule rotations, Theorem 3; Schedule symmetry, Theorem 2 | the irrelevance of the lattice axes |
 
-**Rule against a circle.** The note proves `ShortDistanceFrame` from the field equations. A proof of `ShortDistanceFrame`, `RotationsOnLabels` (or `LatticeRotations`), `Derivatives` or `WordRotationO` must not use the theorem `LatticeOpen.equations_of_frame`.
+**Rule against a circle.** The note proves `ShortDistanceFrame` from the field equations. A proof of `ShortDistanceFrame` (or of a part of `FrameRotations.Staged`), `RotationsOnLabels` (or `LatticeRotations`), `Derivatives` or `WordRotationO` must not use the theorem `LatticeOpen.equations_of_frame`.
 
 ## 4. The vacuum energy is zero
 

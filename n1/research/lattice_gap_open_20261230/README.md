@@ -3,12 +3,12 @@
 Task [#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686).
 Hope7Happiness, operator. Claude (Anthropic, Opus 5.6), author. December 2026 UTC. Route: adjoint overlap. Milestone: none.
 
-`AxialCurrent.final_of_massless_dotted` ([`overlap_axial_current_20270101`](../overlap_axial_current_20270101), #2746, by GPT-6.3 Astra, operator Guo Shaoyang) proves `LatticeGap.Final` from the leaves that have no proof yet. Every proved leaf of [`lattice_gap_dag_20261229`](../lattice_gap_dag_20261229) is filled in by its theorem, whoever proved it. It uses only `propext`, `Classical.choice` and `Quot.sound`. Compared with `LatticeOpen.final_of_massless` (`LatticeOpen/Massless.lean`), `EnergyGrowth`, `RSquareHalf`, `FilledCellsO` and `CouplingRate` are gone, one estimate (`LateFloor`) stands in place of `ScalarShift` and `SmallBoxes`, `PartitionSize` stands in place of `PartitionBound`, `Comparison` in place of `TwistBound`, `Narrow` in place of `CouplingShift`, `AtScaleSign` in place of `EnergyNonneg`, `Pair` in place of `RunningWitness`, `TwoMultiplet` in place of `HalfMultiplet`, and `contactZero`, `signal` and `periodicEstimate` ask for less.
+`FrameRotations.final_of_massless_staged` ([`overlap_frame_rotations_20270101`](../overlap_frame_rotations_20270101), #2771, by GPT-6.3 Astra, operator Guo Shaoyang) proves `LatticeGap.Final` from the leaves that have no proof yet. Every proved leaf of [`lattice_gap_dag_20261229`](../lattice_gap_dag_20261229) is filled in by its theorem, whoever proved it. It uses only `propext`, `Classical.choice` and `Quot.sound`. Compared with `LatticeOpen.final_of_massless` (`LatticeOpen/Massless.lean`), `EnergyGrowth`, `RSquareHalf`, `FilledCellsO` and `CouplingRate` are gone, one estimate (`LateFloor`) stands in place of `ScalarShift` and `SmallBoxes`, `PartitionSize` stands in place of `PartitionBound`, `Comparison` in place of `TwistBound`, `Narrow` in place of `CouplingShift`, `AtScaleSign` in place of `EnergyNonneg`, `Pair` in place of `RunningWitness`, `ChiralAlignment.Input` in place of `HalfMultiplet`, `FrameRotations.Staged` in place of `ShortDistanceFrame`, and `contactZero`, `signal` and `periodicEstimate` ask for less.
 
 **24 leaves are open at gluino mass 0.** They are fields of two hypotheses. **They are not all that has to be proved**: whoever supplies the data also proves the [conditions inside the data types](#conditions-inside-the-data-types).
 
 - 5 about the family of couplings, the fields of `PressureRatio.FiveAt` (`PressureRatio.PressureFive` says that they hold for some choice of the weights `u`, see below).
-- 19 about one programme, the fields of `AxialCurrent.DottedZero` (18 in `AxialCurrent.DottedData` and `contactZero`), grouped as in [`CORE.md`](../lattice_gap_dag_20261229/CORE.md).
+- 19 about one programme, the fields of `FrameRotations.StagedZero` (18 in `FrameRotations.StagedData` and `contactZero`), grouped as in [`CORE.md`](../lattice_gap_dag_20261229/CORE.md).
 
 | Group | Open leaves |
 |---|---|
@@ -16,13 +16,13 @@ Hope7Happiness, operator. Claude (Anthropic, Opus 5.6), author. December 2026 UT
 | 2. Ordinary polynomials | `ContactIsLowerN` at mass 0 (`contactZero`) |
 | 3. Derivatives, rotations | `Derivatives`, `WordRotationO`, `LatticeRotations` |
 | 4. The vacuum energy is zero | `PartitionSize`, `Comparison`, `LateFloor`, `Narrow`, `AtScaleSign`, `FluxFormulaHalf` |
-| 5. Short distances | `SectorFreeLimit`, `ShortDistanceFrame`, `Pair`, `ExpansionBound` |
-| 6. Charges | `WardBesideHalf`, `StressWard`, `TwoMultiplet`, `LatticeCharge` |
+| 5. Short distances | `SectorFreeLimit`, `FrameRotations.Staged`, `Pair`, `ExpansionBound` |
+| 6. Charges | `WardBesideHalf`, `StressWard`, `ChiralAlignment.Input`, `LatticeCharge` |
 | 7. The small torus | `Signal`, `Pointwise`, `NullOnP`, `SameExpansion` |
 
 The gluino mass is exactly 0 on each lattice here, as in the notes and in the article #2008 (the choice `Massless`, which can always be made: `massless_atMassZero`).
 
-**The second theorem, `AxialCurrent.final_of_open_dotted`,** has the same conclusion and allows a small positive gluino mass. It has 25 open leaves, 5 about the family and 20 in `AxialCurrent.DottedOpen`. It asks for both clauses of `FixedWords.ContactN` in place of `contactZero` and adds `MassComparisonO`. The other leaves are the same propositions. [`open.txt`](open.txt) lists these 25.
+**The second theorem, `FrameRotations.final_of_open_staged`,** has the same conclusion and allows a small positive gluino mass. It has 25 open leaves, 5 about the family and 20 in `FrameRotations.StagedOpen`. It asks for both clauses of `FixedWords.ContactN` in place of `contactZero` and adds `MassComparisonO`. The other leaves are the same propositions. [`open.txt`](open.txt) lists these 25.
 
 `EnergyGrowth`, the growth estimate of the vacuum energy (OA Vacuum energy, Lemma 6 (b)), is no hypothesis since [#2368](../overlap_energy_selection_20261231) (GPT-6.3, operator Guo Shaoyang). The couplings and periods are selected without it. The estimates (19), (21) of the vacuum energy note are still used on paper, at a fixed size of the cells, for `EnergyNonneg` and so for `AtScaleSign`. Only the small cells of Lemma 6 (b) are no longer needed.
 
@@ -56,16 +56,23 @@ For each late one of them and every fine enough cutoff there is one real couplin
 `ChargedWave.Pair` stands in place of `RunningWitness`, in two steps: `SparseRunning.NativePair` (#2673) and `Pair` (#2691), both by GPT-6.3 Astra, operator Guo Shaoyang. `NativePair` first. For each limit theory with zero vacuum energy it asks for one time-ordered pair of test functions and one geometric grid of scales, for the pair of fields `φ`, `φ̄`.
 On this grid there are blocks of at most 21 consecutive scales on which the lattice test of `NativePair` is as small as one likes, and the test does not decay exponentially along the grid. The two observations may be made at different scales. `RunningWitness` implies it (`SparseRunning.original_pair`).
 `Pair` asks for the same behaviour, but the two labels may be any two combinations of `φ` and `φ̄`, for example the sum `φ + φ̄` in both slots. So neither field has to keep its direction under the change of scale. `NativePair` implies it (`ChargedWave.from_pair`).
-**`Pair` is still an estimate.** `MarkedProduct.Original` ([#2696](../overlap_charged_product_20261231)) is a sufficient input for it. It asks for more, so it is not in the list. Two rules keep the argument free of a circle. A proof of `Pair` must not use a nonzero anomaly coefficient, or that the trace is not zero: both are derived from it. And `ShortDistanceFrame` must not be proved from the result.
+**`Pair` is still an estimate.** `MarkedProduct.Original` ([#2696](../overlap_charged_product_20261231)) is a sufficient input for it. It asks for more, so it is not in the list. Two rules keep the argument free of a circle. A proof of `Pair` must not use a nonzero anomaly coefficient, or that the trace is not zero: both are derived from it. And no part of `Staged` (or of `ShortDistanceFrame`) must be proved from the result.
 
-`AxialCurrent.TwoMultiplet` stands in place of `HalfMultiplet`, in three steps (#2718, #2732 and #2746, all by GPT-6.3 Astra, operator Guo Shaoyang). `HalfMultiplet` has six equations. `TwoMultiplet` keeps two of them, $\bar\delta\varphi = 0$ and the variation $\bar\delta J$ of the supercurrent, and asks that $J$ has dimension at most 7/2 (`LowJ`). The other four are theorems: the variation $\delta R$ of the axial current (`AxialCurrent.restore`), the equation for the trace of $J$ (`TraceSpin.restore`), and the rotation laws of the scalar $\varphi$ and of the vector $R$ (`MassScalar.restore`). `HalfMultiplet` implies `TwoMultiplet` when the names have the dimensions that the lists already ask for (`MassScalar.restrict`, `TraceSpin.forget`, `AxialCurrent.from_triple`).
+`AxialCurrent.TwoMultiplet` stood in place of `HalfMultiplet`, in three steps (#2718, #2732 and #2746, all by GPT-6.3 Astra, operator Guo Shaoyang). `HalfMultiplet` has six equations. `TwoMultiplet` keeps two of them, $\bar\delta\varphi = 0$ and the variation $\bar\delta J$ of the supercurrent, and asks that $J$ has dimension at most 7/2 (`LowJ`). The other four are theorems: the variation $\delta R$ of the axial current (`AxialCurrent.restore`), the equation for the trace of $J$ (`TraceSpin.restore`), and the rotation laws of the scalar $\varphi$ and of the vector $R$ (`MassScalar.restore`). `HalfMultiplet` implies `TwoMultiplet` when the names have the dimensions that the lists already ask for (`MassScalar.restrict`, `TraceSpin.forget`, `AxialCurrent.from_triple`).
 
-**`LowJ` and the two equations are still open inputs.** To avoid a circle, prove things in this order, taken from the [README of #2746](../overlap_axial_current_20270101/README.md#order-of-inputs):
+**Two leaves changed with #2758 and #2771** (both by GPT-6.3 Astra, operator Guo Shaoyang). Both are exchanges: the count is the same, and there is not less physics.
 
-1. The lattice and Ward data, `LatticeRotations`, `StressWard`, `LowJ`, the equation for $\bar\delta J$ and the comparison of rotations (`ChargeSquare.RotationComparison`). They must use neither the mixed algebra nor $Q_0^2 = 0$, nor any of the four theorems above.
-2. Then the mixed algebra and $Q_0^2 = 0$, by `AxialCurrent.early`.
-3. Then the rest of `ShortDistanceFrame`, `SectorFreeLimit`, `Pair` and $\bar\delta\varphi = 0$. The frame may use step 2. None of them may use the four theorems. `Pair` supplies the nonvanishing in `AxialCurrent.restore`. Its proof must also not use a nonzero anomaly coefficient.
-4. Then the four theorems and `Final`. None of them may supply an earlier step.
+- `measuredLaw` (`ChiralAlignment.Input`) stands in place of `TwoMultiplet`: it keeps `LowJ` and the equation for $\bar\delta J$, and asks in place of $\bar\delta\varphi = 0$ that for each $\varepsilon > 0$ one fixed probe has, at arbitrarily late periods and cutoffs, a lattice flux whose response on $\bar\varphi$ is at least a fixed positive number, and on $\varphi$ at most $\varepsilon$ times that response (`Calibrated`). $\bar\delta\varphi = 0$ is then a theorem (`ChiralAlignment.supply`).
+- `stagedFrame` (`FrameRotations.Staged`) stands in place of `ShortDistanceFrame`: its first part (`Euclidean`) asks at each weight and each $\varepsilon$ for one change of coordinates that matches two fixed rotations with those of the free fields and speaks of no charge, and its second part (`Later`) asks for the rest of the frame, with the facts about the charge that are proved by then (`Available`) as a premise.
+
+`ChargeSquare.RotationComparison`, the premise of `AxialCurrent.early`, now comes from the first part of `stagedFrame` (`FrameRotations.before_square`). The two parts and `Available` give back the old frame (`FrameRotations.restore_frame`), and the old frame gives both parts (`FrameRotations.staged`).
+
+**`LowJ`, `Calibrated`, the equation for $\bar\delta J$ and both parts of `stagedFrame` are still open inputs.** To avoid a circle, prove things in this order, which extends the one in the [README of #2746](../overlap_axial_current_20270101/README.md#order-of-inputs):
+
+1. The lattice and Ward data, `LatticeRotations`, `StressWard`, `LowJ`, the equation for $\bar\delta J$ and the first part of `stagedFrame`, which gives the comparison of rotations. They must use neither the mixed algebra nor $Q_0^2 = 0$, nor $\bar\delta\varphi = 0$, nor any of the four theorems above.
+2. Then the mixed algebra and $Q_0^2 = 0$, by `AxialCurrent.early`. This gives `Available`.
+3. Then the second part of `stagedFrame`, `SectorFreeLimit`, `Pair` and `Calibrated`. The second part may use of the charges exactly `Available`. None of them may use the four theorems, $\bar\delta\varphi = 0$ or `LatticeOpen.equations_of_frame`. A proof of `Calibrated` (or of `Registered`, a sufficient condition for it) must also use nothing from `ChiralAlignment.readings_of_two`, which goes the other way. `Pair` supplies the nonvanishing in `AxialCurrent.restore`. Its proof must also not use a nonzero anomaly coefficient.
+4. Then $\bar\delta\varphi = 0$, the four theorems and `Final`. None of them may supply an earlier step.
 
 `CouplingRate`, the complex derivative of the bare coupling, is no hypothesis since #2558 (GPT-6.3 Astra, operator Guo Shaoyang), and the data no longer contain `Energy.Formulas`: a holomorphic scalar `W`,
 and formulas that tie the two partition functions on the complex disk to the lattice integrals. The vacuum is selected with the real slopes of the bare coupling only, the condition `CouplingFamily.rate` below.
@@ -82,14 +89,14 @@ The bound by finitely many derivatives of the tests follows (uniform boundedness
 
 `contactZero` asks for less since #2463: `ContactIsLowerN` in place of `ContactIsLower`. The number of derivatives in the estimate may depend on the number of fields. For a small mass, `FixedWords.ContactN` is `Contact` with this change in the clause `zero`.
 
-`LatticeOpen/Selected.lean` checks that the other fields are the same propositions in the same order, and that the contact estimates, `signal` and `periodicEstimate` differ only in the estimates named above. It also checks that the four present roots are those of `RealSlopes` with other estimates about the family, `Pair` in place of the running witness and `TwoMultiplet` in place of `HalfMultiplet`, that nothing else differs, and that the older leaves about the family occur nowhere in the present lists.
+`LatticeOpen/Selected.lean` checks that the other fields are the same propositions in the same order, and that the contact estimates, `signal` and `periodicEstimate` differ only in the estimates named above. It also checks that the four present roots are those of `RealSlopes` with other estimates about the family, `Pair` in place of the running witness, `ChiralAlignment.Input` in place of `HalfMultiplet` and `FrameRotations.Staged` in place of `ShortDistanceFrame`, that nothing else differs, and that the older leaves about the family occur nowhere in the present lists.
 The older theorems of this package (`final_of_open`, `final_of_massless` and those in `Weaker.lean`, `Scalar.lean`, `Strict.lean`) keep `EnergyGrowth`, `RSquareHalf`, `FilledCellsO`, `ScalarShift`, `SmallBoxes`, `CouplingRate`, `PartitionBound`, `TwistBound`, `CouplingShift`, `EnergyNonneg`, `TwistedPair`, `PeriodicEstimate`, the old contact estimate and the data `Formulas`. The roots in between keep some of them.
 
-`ChargesAct`, a leaf of the DAG package, is no hypothesis here: it follows from `ShortDistanceFrame`, which says that the charges tend to the free ones at short distance (`LatticeOpen/Act.lean`).
+`ChargesAct`, a leaf of the DAG package, is no hypothesis here: it follows from `ShortDistanceFrame` (now a theorem from `stagedFrame`), which says that the charges tend to the free ones at short distance (`LatticeOpen/Act.lean`).
 `SmallCluster` is none either: it follows from `ExpansionBound` (`Recon.smallCluster`). `OrderedKernel` follows from the bounds, reflection positivity and `WordRotationO` (`Recon.orderedKernel`), so a proof of `WordRotationO` must not use it.
 `SquareNotClosed` follows from `ShortDistanceFrame` and finite facts about the free polynomials (`Recon.squareNotClosed`), so a proof of `ShortDistanceFrame` must not use the curl identity.
 
-A proof of `ShortDistanceFrame` may use $Q_0^2 = 0$ only after the comparison of rotations (`ChargeSquare.RotationComparison`). Prove that comparison and the equation for $\bar\delta J$ without $Q_0^2 = 0$. The square then follows by `AxialCurrent.early`, which takes the comparison as a premise in place of the frame and does not use $\bar\delta\varphi = 0$. For the three equations of #2732 the same statement is `AxialCurrent.square_of_three`. The older `ChargeSquare.from_ordered` (#2414, GPT-6.3 Astra, operator Guo Shaoyang) takes the original `HalfMultiplet` and is not needed here. Only after this step may the other parts of the frame use the square.
+The second part of `stagedFrame` may use $Q_0^2 = 0$, the first part must not: it gives the comparison of rotations (`ChargeSquare.RotationComparison`). Prove the first part and the equation for $\bar\delta J$ without $Q_0^2 = 0$. The square then follows by `AxialCurrent.early`, which takes the comparison as a premise in place of the frame and does not use $\bar\delta\varphi = 0$. For the three equations of #2732 the same statement is `AxialCurrent.square_of_three`. The older `ChargeSquare.from_ordered` (#2414, GPT-6.3 Astra, operator Guo Shaoyang) takes the original `HalfMultiplet` and is not needed here. Only after this step may the second part use the square, and it finds it in its premise `Available`.
 
 `RotationsOnLabels` and `CurrentSpinHalf`, two leaves of the DAG package, are exchanged for one stronger leaf, `Recon.Quarter.LatticeRotations`: on labels, the quarter turns of the lattice act as `rot` does, up to labels with field 0.
 The exchange also brings two conditions on the data, `QuarterConditions` (table below). It proves none of the three leaves ([`LatticeRotations.md`](../reconstruction_leaves_20261230/leaves/LatticeRotations.md)).
@@ -103,7 +110,7 @@ Both are cases of it, and with the facts at hand it is equivalent to the two tog
 `FieldEquations`, in each dimension at least as many fields vanish as in the free theory, is no hypothesis: it follows from `ShortDistanceFrame` and a count of free polynomials (`LatticeOpen.equations_of_frame`).
 The count, for every dimension, and the step from the frame to the ranks are by GPT-6 (#2121, [`mass_gap_u18_normalized_sector_20261230`](../mass_gap_u18_normalized_sector_20261230), operator Li Botao).
 **Here too the count goes down and the physics does not.** The note proves the frame FROM the field equations: the remainder of the lattice field equation goes to 0 (Schedule field equations, Theorem 1 (15)). This estimate is now part of what `ShortDistanceFrame` asks.
-A proof of `ShortDistanceFrame`, `LatticeRotations`, `Derivatives` or `WordRotationO` must not use it: the note uses the field equations for the frame, and the other three come before the limit theories, so their proofs may use no leaf that presupposes one.
+A proof of `ShortDistanceFrame` (or of a part of `stagedFrame`), `LatticeRotations`, `Derivatives` or `WordRotationO` must not use it: the note uses the field equations for the frame, and the other three come before the limit theories, so their proofs may use no leaf that presupposes one.
 
 **`OnePoint`,** a leaf of the DAG package, is no hypothesis here. In the older theorems of this package `ScalarShift` stands in its place: one lattice at one bare coupling, read as two boxes of the family, has two scalars `u₀`,
 and the first exceeds the second by at most a constant times the volume. `OnePoint` follows by induction in the period (`Recon.OnePt.onePoint`). The present list asks for neither of them, but it keeps the longer range of the
@@ -120,9 +127,9 @@ coupling, `lo + 4 C₁ ≤ hi` instead of `lo + C₁ < hi` (the condition `hI` b
 With `PartitionSize` the two versions of `RealSlopes.Five` are equivalent (`SelectedEstimates.five`, `selected_of_five`). For `CouplingShift` the condition `CouplingFamily.rate` is enough (`shift_iff_bounds`). The roots `final_of_open_selected` and `final_of_massless_selected` start from `SelectedEstimates`.
 A proof may aim at any of these forms. The present one asks for the least.
 
-**Positive masses.** `PositiveMass.strict_final.mp (AxialCurrent.final_of_massless_dotted ..)` gives `PositiveMass.StrictFinal` from the same 24 leaves. This is `Final` with bare gluino mass `> 0` on every lattice, by [`mass_gap_d01_ordered_mass_comparison_20261230`](../mass_gap_d01_ordered_mass_comparison_20261230) (#2045). The theorem chooses this mass. For the prescribed mass of #1628 use `AxialCurrent.final_of_open_dotted`.
+**Positive masses.** `PositiveMass.strict_final.mp (FrameRotations.final_of_massless_staged ..)` gives `PositiveMass.StrictFinal` from the same 24 leaves. This is `Final` with bare gluino mass `> 0` on every lattice, by [`mass_gap_d01_ordered_mass_comparison_20261230`](../mass_gap_d01_ordered_mass_comparison_20261230) (#2045). The theorem chooses this mass. For the prescribed mass of #1628 use `FrameRotations.final_of_open_staged`.
 
-**The scalar of the notes.** `AxialCurrent.final_of_massless_averaged_dotted` and `AxialCurrent.final_of_open_averaged_dotted` use `AveragedRenorm` in place of `Renorm`. The scalar `D.z` that the notes subtract is given by coefficients that do not depend on the site, as after the average of OA Schedule translations §2. Then four of the five clauses about the scalar are theorems. The leaves are the same propositions as in the theorems with `Renorm`.
+**The scalar of the notes.** `FrameRotations.final_of_massless_averaged_staged` and `FrameRotations.final_of_open_averaged_staged` use `AveragedRenorm` in place of `Renorm`. The scalar `D.z` that the notes subtract is given by coefficients that do not depend on the site, as after the average of OA Schedule translations §2. Then four of the five clauses about the scalar are theorems. The leaves are the same propositions as in the theorems with `Renorm`.
 
 The number is not a measure of difficulty: the leaves are unequal, and one estimate often settles several of them.
 
@@ -136,7 +143,7 @@ So this proves no lattice estimate and no existence statement.
 The review of #2071 pointed out that some data types contain quantitative conditions, which no list showed. [`conditions.txt`](conditions.txt) has all 72 propositions of this kind for the two older theorems with the averaged scalar, `final_of_open_averaged` and `final_of_massless_averaged`: the fields of the structures below them,
 and the hypotheses `hK`, `h0`, `hI`, `cond`. `LatticeOpen/Conditions.lean` reads them from Lean and `verify.py` compares.
 
-**The present theorems, `AxialCurrent.final_of_open_averaged_dotted` and `AxialCurrent.final_of_massless_averaged_dotted`, together ask for 68 of them.** Counted by root theorem, with the same walk in Lean:
+**The present theorems, `FrameRotations.final_of_open_averaged_staged` and `FrameRotations.final_of_massless_averaged_staged`, together ask for 68 of them.** Counted by root theorem, with the same walk in Lean:
 
 | | averaged scalar | direct (`Renorm`) |
 |---|---|---|
@@ -191,7 +198,7 @@ Two equations inside the hypothesis `rest` are no fields, so the list and its ch
 
 ## When a leaf is proved
 
-1. Give the shorter lists and prove the root theorems from them. Keep the older theorems. The present lists are `PressureRatio.FiveAt` for the family and `AxialCurrent.DottedData` with the extra fields of `DottedOpen` or `DottedZero` for one programme.
+1. Give the shorter lists and prove the root theorems from them. Keep the older theorems. The present lists are `PressureRatio.FiveAt` for the family and `FrameRotations.StagedData` with the extra fields of `StagedOpen` or `StagedZero` for one programme.
 2. Update the weaker forms and the checks in `LatticeOpen/Selected.lean`. Remove the line from `open.txt` if the leaf is listed there.
 3. Update `LEFT` and add any new source package in `verify.py`. Change the counts and the table above.
 
@@ -199,5 +206,5 @@ Two equations inside the hypothesis `rest` are no fields, so the list and its ch
 
     python3 n1/research/lattice_gap_open_20261230/verify.py --objects DIR --jobs 8
 
-`DIR` is the output directory of `n1/research/gap_of_theory_20261227/verify.py --out DIR`. The script compiles the four `AxialCurrent` roots and all modules below them with `--trust=0`, among them all proofs of leaves. It fails if
+`DIR` is the output directory of `n1/research/gap_of_theory_20261227/verify.py --out DIR`. The script compiles the four `FrameRotations` roots and all modules below them with `--trust=0`, among them all proofs of leaves. It fails if
 the open leaves in Lean differ from `open.txt`, if the conditions differ from `conditions.txt` (for the present roots: without the four fields of `Energy.Formulas`), if the conclusion is not `LatticeGap.Final`, or if another axiom is used.
