@@ -10,6 +10,10 @@ import ChargeLimit.EuclideanConstruction
 import ChargeLimit.NormalizedConstruction
 import ChargeLimit.SpectrumTests
 import ChargeLimit.UnitaryCharges
+import ChargeLimit.FreePfaffian
+import ChargeLimit.FreeKernel
+import ChargeLimit.FreeBump
+import ChargeLimit.LatticeShort
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 finite vacuum decomposition, Ward tests and short-distance criteria. -/

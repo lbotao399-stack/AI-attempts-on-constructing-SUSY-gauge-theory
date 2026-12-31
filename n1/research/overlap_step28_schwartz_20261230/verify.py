@@ -59,6 +59,9 @@ INPUTS = (
     "ChargeLimit.Ordered.EuclideanEstimates",
     "ChargeLimit.Ordered.SeparatedSD",
     "ChargeLimit.Ordered.SeparatedConstruction",
+    "ChargeLimit.Free.Comparison",
+    "ChargeLimit.Free.LatticeComparison",
+    "ChargeLimit.Free.LatticeShort",
 )
 
 

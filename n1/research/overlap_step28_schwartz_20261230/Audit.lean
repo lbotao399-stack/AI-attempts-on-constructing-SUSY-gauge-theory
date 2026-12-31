@@ -70,6 +70,24 @@ open ChargeLimit.Physical
 #check ChargeLimit.Ordered.SignedLimits.construct_euclidean
 #check ChargeLimit.Ordered.separated_construction
 #check ChargeLimit.Ordered.separated_suffices
+#check ChargeLimit.Free.block_kernel
+#check ChargeLimit.Free.same_vanish
+#check ChargeLimit.Free.propagator_det
+#check ChargeLimit.Free.wickPf_eq
+#check ChargeLimit.Free.pair_pfaffian
+#check ChargeLimit.Free.four_pfaffian
+#check ChargeLimit.Free.pair_eq
+#check ChargeLimit.Free.Probe.density_integral_pos
+#check ChargeLimit.Free.Probe.mean_ne
+#check ChargeLimit.Free.doubleMean_eq
+#check ChargeLimit.Free.mean_dilate
+#check ChargeLimit.Free.doubleMean_dilate
+#check ChargeLimit.Free.Probe.cluster
+#check ChargeLimit.Free.sample_probe
+#check ChargeLimit.Free.Comparison.of_matched
+#check ChargeLimit.Free.LatticeComparison.estimates
+#check ChargeLimit.Free.construct
+#check ChargeLimit.Free.construct_mean
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -123,6 +141,24 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Ordered.SignedLimits.construct_euclidean
 #print axioms ChargeLimit.Ordered.separated_construction
 #print axioms ChargeLimit.Ordered.separated_suffices
+#print axioms ChargeLimit.Free.block_kernel
+#print axioms ChargeLimit.Free.same_vanish
+#print axioms ChargeLimit.Free.propagator_det
+#print axioms ChargeLimit.Free.wickPf_eq
+#print axioms ChargeLimit.Free.pair_pfaffian
+#print axioms ChargeLimit.Free.four_pfaffian
+#print axioms ChargeLimit.Free.pair_eq
+#print axioms ChargeLimit.Free.Probe.density_integral_pos
+#print axioms ChargeLimit.Free.Probe.mean_ne
+#print axioms ChargeLimit.Free.doubleMean_eq
+#print axioms ChargeLimit.Free.mean_dilate
+#print axioms ChargeLimit.Free.doubleMean_dilate
+#print axioms ChargeLimit.Free.Probe.cluster
+#print axioms ChargeLimit.Free.sample_probe
+#print axioms ChargeLimit.Free.Comparison.of_matched
+#print axioms ChargeLimit.Free.LatticeComparison.estimates
+#print axioms ChargeLimit.Free.construct
+#print axioms ChargeLimit.Free.construct_mean
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -209,5 +245,8 @@ run_cmd do
   checkInput env `ChargeLimit.Ordered.EuclideanEstimates true
   checkInput env `ChargeLimit.Ordered.SeparatedSD true
   checkInput env `ChargeLimit.Ordered.SeparatedConstruction true
+  checkInput env `ChargeLimit.Free.Comparison true
+  checkInput env `ChargeLimit.Free.LatticeComparison true
+  checkInput env `ChargeLimit.Free.LatticeShort true
 
 end ChargeLimitAudit

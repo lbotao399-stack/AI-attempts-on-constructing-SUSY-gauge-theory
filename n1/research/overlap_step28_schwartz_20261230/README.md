@@ -26,6 +26,7 @@ The deductive starting point depends on the work available upstream.
 | Individual scalar word functions, with signed ordered limits in the mean | [Ordered.moment_criterion](ChargeLimit/MomentConstruction.lean) | Equivalent to the entire target, with no input field operators or tube functions |
 | One signed limit, with a finite rank bound | [Ordered.aggregate_iff](ChargeLimit/AggregateLimit.lean) | Exact characterization of a finite law of Wightman tables, before imposing interaction or Ward tests |
 | Same table, with a common Ward fit and two short-distance tests | [Ordered.separated_suffices](ChargeLimit/Results.lean) | Sufficient for the entire target |
+| One signed limit, finite rank and common fit, with finite-regulator Wick comparisons | [Free.construct](ChargeLimit/LatticeShort.lean) | The same target with a one-sided bound at integer separations |
 | Arbitrary Wightman law, including non-atomic laws | [Ordered.SignedLimits.construct_euclidean](ChargeLimit/EuclideanConstruction.lean) | The averaged Euclidean bounds and zero mean defect suffice |
 
 [Results.lean](ChargeLimit/Results.lean) imports the whole development.

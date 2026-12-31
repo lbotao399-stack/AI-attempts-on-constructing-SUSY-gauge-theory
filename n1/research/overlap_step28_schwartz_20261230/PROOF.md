@@ -220,3 +220,54 @@ connected two-point function forces a non-Wick odd four-point witness
 [WickTarget](ChargeLimit/WickTarget.lean). The witness follows from a
 positive activated current and the energy identity, so a second
 independent odd-field short-distance comparison is unnecessary here.
+
+## 6. Explicit free reference and finite lattice comparison
+
+The [free reference](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/be3088e770458fa40ab17d97342285eb4f14c978/paper/notes/free-Gaussian-reference.tex)
+uses $C_o=\operatorname{diag}(-ε,ε)$, the negative of the article's
+`chargeConj`. [FreeKernel](ChargeLimit/FreeKernel.lean) computes the lower-to-upper
+block of $-γ\cdot x C_o^{-1}/(π^2|x|^4)$ using the actual matrices and
+proves the diagonal blocks vanish. The internal ordering of the conjugate
+bilinears is opposite. For a single pair use the alternating order of
+the two negative/positive pairs. Passing to two negatives followed by
+the reversed two positives is an even permutation. For four fields keep
+the same convention separately on the two pairs.
+
+[FreePfaffian](ChargeLimit/FreePfaffian.lean) evaluates the article's
+permutation sum divided by its value on the standard pairing. Congruence
+by $I\oplus M$ gives $\det M$ for the cross matrix $M$, including singular
+matrices. Summing the diagonal color contraction gives
+$3/(π^4|x-y|^6)$. These are separated kernels. Values assigned by total
+division on a diagonal play no role on the test supports.
+[FreeSmear](ChargeLimit/FreeSmear.lean) proves strict positivity of the
+pair integral for every real nonnegative nonzero compact negative-time
+probe. An [explicit such probe](ChargeLimit/FreeBump.lean) has integral
+one and support within distance $1/16$ of $-e_3/4$.
+
+For the translated reflected double, [FreePlacement](ChargeLimit/FreePlacement.lean)
+identifies the original ordered profiles after a change of variables.
+In inverse separation $s=1/T$ each cross block contains a factor $s^3$.
+The remaining denominators are separated from zero on a neighborhood of
+zero times the full compact support. At $s=0$ the determinant factors.
+[FreeCluster](ChargeLimit/FreeCluster.lean) proves convergence of the
+integrals by continuity. [FreeHomogeneity](ChargeLimit/FreeHomogeneity.lean)
+checks the joint powers $r^2$ and $r^4$, including the volume elements.
+
+For [LatticeComparison](ChargeLimit/LatticeComparison.lean) the measurement
+at cutoff index $n$ is the literal signed `latticeCorrelation`. First fix
+a sufficiently large integer $j$, then the observation scale $q$ sufficiently
+large, then the cutoff index $n$ sufficiently large for those choices.
+Normalize a single physical bilinear with multiplier $z_q$. The estimates
+are a two-sided pair approximation to the free mean and a one-sided bound
+on the real reflected double at displacement $j r_q$. In this paragraph
+$z_q$ is a mass normalization, unrelated to the current coefficient $z$.
+
+[Matched](ChargeLimit/FreeRunning.lean) requires a reference coupling
+$β_q/\log(1/r_q)\to 3/π^2$ and $r_q z_q/β_q\to K>0$. It gives the
+coefficient $A=((3/π^2)K)^{-1}$ for the one-letter logarithmic test.
+This formulation makes no assertion that a specific microscopic product
+of response factors equals this $K$. That identification, mixing with the
+reference labels and the lattice comparisons must be proved on the same
+trajectory. [Free.construct](ChargeLimit/LatticeShort.lean) combines them
+with the finite-rank limit and common Ward fit. [Free.construct_mean](ChargeLimit/LatticeShort.lean)
+uses an arbitrary Wightman law and zero mean defect instead.
