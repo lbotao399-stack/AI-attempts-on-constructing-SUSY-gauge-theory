@@ -32,6 +32,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `RightAnglesFromPeriods` (`Statements/PeriodicLimit.lean`) | correlations at fixed periods with one estimate for many separated fields, and their limit, give `RightAngles` with the energy bounds | 15, 18(b), 20 | `TargetReconstruction/PeriodicLimit.lean` |
 | `FirstFromCutoff`, `TurnsFromCutoff` (`Statements/Cutoff.lean`) | ten of the fourteen clauses on the correlations at a fixed period follow from finite identities at each cutoff and the convergence | 14, 15, 17 | `TargetReconstruction/Cutoff.lean` |
 | `TargetCutoffs`, `TargetSiteFields`, `BoxWords` (`Statements/TargetCutoffs.lean`) | the lattice of `Paper.Target` itself satisfies the finite identities, so seven clauses follow after the limit; `rotation`, `limit`, `positive`, `many` stay open | 14, 15, 17 | `TargetReconstruction/TargetCutoffs.lean` |
+| `PositiveFromApproximate` (`Statements/Auxiliary.lean`) | reflection positivity at a fixed period passes to the limit from forms that are positive up to an error; `PositiveFromTwo` (Step 5 and the limit give the clause `positive`) is stated there and not proved yet | 5, 18 | `TargetReconstruction/Auxiliary/Limit.lean` |
 | `AverageFromRight`, `RootFromRight` (`Statements/RightInputs.lean`) | `Paper.SuperYangMills` follows from inputs with the right angles only and a stress tensor | 17, 19(b), 30(a) | `TargetReconstruction/RightInputs.lean` |
 | `StressFromCurrent`, `RootFromCurrent` (`Statements/CurrentInputs.lean`) | the stress tensor is the variation of the supercurrent; `Paper.SuperYangMills` follows from inputs without a separate stress tensor | 17, 26(a), 27(a) | `TargetReconstruction/CurrentInputs.lean` |
 | `GeneratorOfRot`, `RootFromPeriods` (`Statements/Generator.lean`, `Statements/PeriodicInputs.lean`) | `Paper.SuperYangMills` follows from the correlations at fixed periods and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/Generator.lean`, `TargetReconstruction/PeriodicInputs.lean` |
@@ -367,3 +368,11 @@ theorem TargetReconstruction.superYangMills_of_wordInputs (X : WordInputs) : Pap
 * `LabelTurns.turnLaws` proves these five laws from `CurrentLaws` with right angles only. So `null_rot` and `star_rot` come first, and `stressFromQuarter` uses `stressFromCurrent` as it is.
 
 `WordInputs` has no proof here, so the last theorem is conditional. It is an exchange of inputs, and no step is finished by it. A proof of `WordInputs` must not use the smoothness of the functions, the cone or the rotations by other angles.
+
+## `Auxiliary`: Step 5 as an exact part and an estimate
+
+The clause `positive` of `PeriodicLaws` needs a second integral that is reflection positive at each cutoff. `Statements/Auxiliary.lean` defines it in closed form (`auxIntegral`: `sign H` becomes `tanh (uH/2)`, a mass is added, and the weight gets `det (cosh (uH/2))^(1/2)`) and separates two statements. `AuxiliaryPositive` is exact, for finitely many integrals. `Compared` is the estimate: at a fixed period the correlations of the target and those of the second integral, for given fields `Y`, differ by at most `r t` for all large cutoffs, and `r t → 0`.
+
+Neither is proved here. Upstream has the parts of the first in Lean (`overlap_actual_source_20261231`, Renko6626). The second is in the paper and in upstream's packets 175, 181 and 213, conditionally; it can be expected only at periods whose partition function has a positive limit. The header of the file says why the number of sites of the notes is even.
+
+Proved: `positiveFromApproximate`, and `exists_mirror`, `IsMirror.unique` (there is exactly one adjoint of the Grassmann algebra with the given action on the gluino).
