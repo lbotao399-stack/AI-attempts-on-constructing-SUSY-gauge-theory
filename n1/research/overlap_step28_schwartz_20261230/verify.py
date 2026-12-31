@@ -420,6 +420,23 @@ INPUTS = (
     "ChargeLimit.Intrinsic.estimator",
     "ChargeLimit.Intrinsic.Numerical",
     "ChargeLimit.Intrinsic.SamePatch",
+    "ChargeLimit.FreeGram.Near",
+    "ChargeLimit.FreeGram.smear",
+    "ChargeLimit.FreeGram.bare",
+    "ChargeLimit.FreeGram.observed",
+    "ChargeLimit.FreeGram.table",
+    "ChargeLimit.FreeGram.unnormalized",
+    "ChargeLimit.FreeGram.Flow.measured",
+    "ChargeLimit.FreeGram.Flow",
+    "ChargeLimit.FreeGram.Control",
+    "ChargeLimit.FreeGram.Columns",
+    "ChargeLimit.FreeGram.Split",
+    "ChargeLimit.FreeGram.Sources",
+    "ChargeLimit.FreeGram.Separated",
+    "ChargeLimit.FreeGram.Entries",
+    "ChargeLimit.FreeGram.Matched",
+    "ChargeLimit.FreeGram.Growth",
+    "ChargeLimit.FreeGram.Decay",
 )
 
 

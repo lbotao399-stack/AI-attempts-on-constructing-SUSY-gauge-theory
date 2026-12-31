@@ -1,6 +1,6 @@
 # Changing the current to the four-plaquette clover
 
-[Construction](CONSTRUCTION.md) · [Current coordinates](CURRENTS.md) · [Finite Ward identity](LATTICEWARD.md) · [Two-point test](BREAKING.md) · [Verification](VERIFY.md)
+[Construction](CONSTRUCTION.md) · [Current coordinates](CURRENTS.md) · [Finite Ward identity](LATTICEWARD.md) · [Two-point test](BREAKING.md) · [Reflected pair](REFLECTED.md) · [Verification](VERIFY.md)
 
 The clover in this result is built from **fine links**, at the odd
 site of the gluino. The external labels, $Z_n$, the variation and

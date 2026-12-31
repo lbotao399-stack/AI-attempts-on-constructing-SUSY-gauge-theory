@@ -1,6 +1,6 @@
 # A fixed reference for the two currents
 
-[Current space](CURRENTS.md) · [Signed breaking](BREAKING.md) · [Normalization](NORMALIZATION.md) · [Verification](VERIFY.md)
+[Current space](CURRENTS.md) · [Signed breaking](BREAKING.md) · [Normalization](NORMALIZATION.md) · [Reflected pair](REFLECTED.md) · [Verification](VERIFY.md)
 
 A test for the second divergence has two uses. It determines the
 only candidate for the current ratio, and it can be used at the

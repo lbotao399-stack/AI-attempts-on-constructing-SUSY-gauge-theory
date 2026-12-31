@@ -36,6 +36,13 @@ calibration on the 24 independent curvature–gluino components,
 the two currents. Its [bridge](ChargeLimit/CubeBridge.lean) allows
 the resulting scalars to depend on the output chirality.
 
+For the opposite-charge reading of Step 25, the
+[reflected clover pair](REFLECTED.md) gives a quantitative free
+Gram lower bound and two precise comparison criteria. The resulting
+power estimate for the actual signed pair requires a marked comparison
+and column controls. A source split and a separated upper bound are
+further needed to eliminate the opposite reading.
+
 ## Determining the current coefficients
 
 The [pure second column cannot be conserved](ANOMALY.md) in an

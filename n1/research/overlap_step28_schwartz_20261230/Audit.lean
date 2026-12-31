@@ -1304,6 +1304,34 @@ open ChargeLimit.Physical
 #check ChargeLimit.Intrinsic.numerical_iff
 #check ChargeLimit.Intrinsic.Numerical.construct
 #check ChargeLimit.Intrinsic.identify_patches
+#check ChargeLimit.FreeGram.axis
+#check ChargeLimit.FreeGram.order
+#check ChargeLimit.FreeGram.hermitian
+#check ChargeLimit.FreeGram.reference
+#check ChargeLimit.FreeGram.nonsingular
+#check ChargeLimit.FreeGram.mirror_unit
+#check ChargeLimit.FreeGram.gamma_trace
+#check ChargeLimit.FreeGram.normalize
+#check ChargeLimit.FreeGram.mirror_normalize
+#check ChargeLimit.FreeGram.compare_eq
+#check ChargeLimit.FreeGram.unnormalized_eq
+#check ChargeLimit.FreeGram.swap
+#check ChargeLimit.FreeGram.os_entry
+#check ChargeLimit.FreeGram.os_test
+#check ChargeLimit.FreeGram.bare_test
+#check ChargeLimit.FreeGram.bare_unit
+#check ChargeLimit.FreeGram.Within.component
+#check ChargeLimit.FreeGram.reads_iff
+#check ChargeLimit.FreeGram.Entries.matched
+#check ChargeLimit.FreeGram.Matched.fixed
+#check ChargeLimit.FreeGram.Control.columns
+#check ChargeLimit.FreeGram.lower_power
+#check ChargeLimit.FreeGram.upper_power
+#check ChargeLimit.FreeGram.Growth.eliminate
+#check ChargeLimit.FreeGram.Split.scalar
+#check ChargeLimit.FreeGram.step25
+#check ChargeLimit.FreeGram.calibrated
+#check ChargeLimit.FreeGram.threshold
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -2591,6 +2619,34 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Intrinsic.numerical_iff
 #print axioms ChargeLimit.Intrinsic.Numerical.construct
 #print axioms ChargeLimit.Intrinsic.identify_patches
+#print axioms ChargeLimit.FreeGram.axis
+#print axioms ChargeLimit.FreeGram.order
+#print axioms ChargeLimit.FreeGram.hermitian
+#print axioms ChargeLimit.FreeGram.reference
+#print axioms ChargeLimit.FreeGram.nonsingular
+#print axioms ChargeLimit.FreeGram.mirror_unit
+#print axioms ChargeLimit.FreeGram.gamma_trace
+#print axioms ChargeLimit.FreeGram.normalize
+#print axioms ChargeLimit.FreeGram.mirror_normalize
+#print axioms ChargeLimit.FreeGram.compare_eq
+#print axioms ChargeLimit.FreeGram.unnormalized_eq
+#print axioms ChargeLimit.FreeGram.swap
+#print axioms ChargeLimit.FreeGram.os_entry
+#print axioms ChargeLimit.FreeGram.os_test
+#print axioms ChargeLimit.FreeGram.bare_test
+#print axioms ChargeLimit.FreeGram.bare_unit
+#print axioms ChargeLimit.FreeGram.Within.component
+#print axioms ChargeLimit.FreeGram.reads_iff
+#print axioms ChargeLimit.FreeGram.Entries.matched
+#print axioms ChargeLimit.FreeGram.Matched.fixed
+#print axioms ChargeLimit.FreeGram.Control.columns
+#print axioms ChargeLimit.FreeGram.lower_power
+#print axioms ChargeLimit.FreeGram.upper_power
+#print axioms ChargeLimit.FreeGram.Growth.eliminate
+#print axioms ChargeLimit.FreeGram.Split.scalar
+#print axioms ChargeLimit.FreeGram.step25
+#print axioms ChargeLimit.FreeGram.calibrated
+#print axioms ChargeLimit.FreeGram.threshold
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -3031,5 +3087,22 @@ run_cmd do
   checkInput env `ChargeLimit.Intrinsic.estimator true
   checkInput env `ChargeLimit.Intrinsic.Numerical true
   checkInput env `ChargeLimit.Intrinsic.SamePatch true
+  checkInput env `ChargeLimit.FreeGram.Near true
+  checkInput env `ChargeLimit.FreeGram.smear true
+  checkInput env `ChargeLimit.FreeGram.bare true
+  checkInput env `ChargeLimit.FreeGram.observed true
+  checkInput env `ChargeLimit.FreeGram.table true
+  checkInput env `ChargeLimit.FreeGram.unnormalized true
+  checkInput env `ChargeLimit.FreeGram.Flow.measured true
+  checkInput env `ChargeLimit.FreeGram.Flow true
+  checkInput env `ChargeLimit.FreeGram.Control true
+  checkInput env `ChargeLimit.FreeGram.Columns true
+  checkInput env `ChargeLimit.FreeGram.Split true
+  checkInput env `ChargeLimit.FreeGram.Sources true
+  checkInput env `ChargeLimit.FreeGram.Separated true
+  checkInput env `ChargeLimit.FreeGram.Entries true
+  checkInput env `ChargeLimit.FreeGram.Matched true
+  checkInput env `ChargeLimit.FreeGram.Growth true
+  checkInput env `ChargeLimit.FreeGram.Decay true
 
 end ChargeLimitAudit
