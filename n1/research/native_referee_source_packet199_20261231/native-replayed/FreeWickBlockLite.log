@@ -1,0 +1,27 @@
+FreeWickBlockLite.lean:51:4: warning: Variable name `n` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FreeWickBlockLite.lean:84:13: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+FreeWickBlockLite.lean:93:21: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [e,̵i̵f̵_̵f̵a̵l̵s̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FreeWickBlockLite.lean:163:54: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h̵,̵mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'FreeWickBlockLite.wickFuel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeWickBlockLite.wick_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeWickBlockLite.wick_congr_on_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeWickBlockLite.wick_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeWickBlockLite.wick_uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
