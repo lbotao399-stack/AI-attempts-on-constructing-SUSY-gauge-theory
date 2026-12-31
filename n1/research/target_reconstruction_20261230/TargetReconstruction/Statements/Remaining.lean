@@ -80,7 +80,7 @@ The reduction stays available in its file.
 | `flux.flux` | all words | Ward | 27 (a) | Schedule symmetry, Theorem 1 (2) | (A) |
 | `variation.spin` | all words | Ward | 17, 27 (a) | Algebra, Theorem 5; Schedule symmetry, Theorem 1 (2) | (A) |
 | `flux.vacuum` | – | follows on paper from `ℓ ≤ 0` and the tie (13); no separate estimate | 30 (a) | Vacuum energy (13), Theorem 1 | `algebra` with `e = 0` |
-| `interaction` | – | estimate, **no complete proof on paper is known to us** | 22 | none known to us | (A) |
+| `interaction` | – | estimate; the target fields are fixed by `Z` before the limits, so the matrix that mixes the two bilinears is part of `Z` | 22 | packets 155–157 and 172 (paper, not checked by us line by line), conditional on the short-distance limit of the low fields (Short(5) there) and on the convergence of the mixing of the two bilinears | (A) |
 | `laws.derivative` | all words | exact, then the limit | 14–16 | Schedule symmetry, Theorem 2, after (5) | (A) |
 | `laws.w_ne` | – | Ward; on paper it follows from the others only through `interaction` | 29 | Algebra, Lemma 2 | (A) |
 | `onto`, `star`, `label`, `finite`, `variation.mean` | – | choice | – | `V` = raw labels modulo those that vanish in `W` | – |
