@@ -177,6 +177,13 @@ INPUTS = (
     "ChargeLimit.Heat.FirstOrder",
     "ChargeLimit.Heat.Axes",
     "ChargeLimit.Heat.PauliTest",
+    "ChargeLimit.Heat.Flux.Squares",
+    "ChargeLimit.Heat.Flux.Reading",
+    "ChargeLimit.Heat.Flux.Test",
+    "ChargeLimit.Heat.Flux.Action.Single",
+    "ChargeLimit.Heat.Flux.Action.Built",
+    "ChargeLimit.Heat.Flux.Coordinates",
+    "ChargeLimit.Heat.Flux.Patches",
 )
 
 

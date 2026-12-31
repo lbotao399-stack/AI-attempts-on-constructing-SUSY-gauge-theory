@@ -475,6 +475,18 @@ open ChargeLimit.Physical
 #check ChargeLimit.Heat.PauliTest.step
 #check ChargeLimit.Heat.ShiftLaw.pauli_iff
 #check ChargeLimit.Heat.ShiftLaw.evolution_iff
+#check ChargeLimit.Heat.Flux.target_test
+#check ChargeLimit.Heat.Flux.positive
+#check ChargeLimit.Heat.Flux.Squares.half
+#check ChargeLimit.Heat.Flux.Reading.squares
+#check ChargeLimit.Heat.Flux.Test.words
+#check ChargeLimit.Heat.Flux.Action.Built.close
+#check ChargeLimit.Heat.Flux.Coordinates.real
+#check ChargeLimit.Heat.Flux.Action.exact_reading
+#check ChargeLimit.Heat.Flux.Patches.words
+#check ChargeLimit.Heat.Generation.pauli_iff
+#check ChargeLimit.Heat.Generation.flux
+#check ChargeLimit.Heat.Generation.patches
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -933,6 +945,18 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Heat.PauliTest.step
 #print axioms ChargeLimit.Heat.ShiftLaw.pauli_iff
 #print axioms ChargeLimit.Heat.ShiftLaw.evolution_iff
+#print axioms ChargeLimit.Heat.Flux.target_test
+#print axioms ChargeLimit.Heat.Flux.positive
+#print axioms ChargeLimit.Heat.Flux.Squares.half
+#print axioms ChargeLimit.Heat.Flux.Reading.squares
+#print axioms ChargeLimit.Heat.Flux.Test.words
+#print axioms ChargeLimit.Heat.Flux.Action.Built.close
+#print axioms ChargeLimit.Heat.Flux.Coordinates.real
+#print axioms ChargeLimit.Heat.Flux.Action.exact_reading
+#print axioms ChargeLimit.Heat.Flux.Patches.words
+#print axioms ChargeLimit.Heat.Generation.pauli_iff
+#print axioms ChargeLimit.Heat.Generation.flux
+#print axioms ChargeLimit.Heat.Generation.patches
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1138,5 +1162,12 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.FirstOrder true
   checkInput env `ChargeLimit.Heat.Axes true
   checkInput env `ChargeLimit.Heat.PauliTest true
+  checkInput env `ChargeLimit.Heat.Flux.Squares true
+  checkInput env `ChargeLimit.Heat.Flux.Reading true
+  checkInput env `ChargeLimit.Heat.Flux.Test true
+  checkInput env `ChargeLimit.Heat.Flux.Action.Single true
+  checkInput env `ChargeLimit.Heat.Flux.Action.Built true
+  checkInput env `ChargeLimit.Heat.Flux.Coordinates true
+  checkInput env `ChargeLimit.Heat.Flux.Patches true
 
 end ChargeLimitAudit

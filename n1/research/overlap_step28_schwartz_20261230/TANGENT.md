@@ -1,7 +1,7 @@
 # Four Euclidean derivatives test the forward spectrum
 
 [Guide](README.md) · [Word construction](GRAM.md) ·
-[Finite differences](STEPS.md) · [Tube and spectrum](FLOW.md)
+[Local fluxes](FLUX.md) · [Finite differences](STEPS.md) · [Tube and spectrum](FLOW.md)
 
 ## The criterion
 
