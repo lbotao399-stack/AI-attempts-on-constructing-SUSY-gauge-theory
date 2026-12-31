@@ -1,0 +1,3 @@
+# Exact isolated centered alias geometry replay
+
+Lean 4.32 trust 0, exit 0. Exact physical centered odd alias real offsets and lower bound, including only nonzero integer offset; hard two separate. Source `9ca183c48313bd423c6720e151d8e12545e7a4298198250ee134ee0560636ba1`, object `145b7bbd778129b22c2d1b2d506be9980334464f35e0ca37f5ede82d7e4d5791`, native log `8680c1ce762c4532936ea89dafffc9559bd7e169e5856cee0a189c36e0571c5b`. Named root: `Step17Source.Occupied.HardTwo.actualHistAliasRealLower432`, axioms propext, Classical.choice, Quot.sound. No assertion about physical all-history price, no grade.
