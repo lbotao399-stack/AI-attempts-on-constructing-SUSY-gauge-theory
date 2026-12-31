@@ -7,6 +7,7 @@ See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [the combined construction theorem](CONSTRUCTION.md),
 [coincident fields and the exact axial contact](CONTACTS.md),
 [the strong limit in one contact channel](DIAGONAL.md),
+[necessary and sufficient conditions for a scalar subtraction](SUBTRACTION.md),
 [vacuum law and averaging proof](LAWS.md),
 [reconstruction from local measurements](RECONSTRUCTION.md),
 [a cutoff threshold for all orders](THRESHOLD.md),
@@ -208,6 +209,13 @@ strong convergence of this channel on all joint Schwartz tests. The
 possible limits are scalar multiples of the diagonal measure. The
 same bare trajectory also allows bounded oscillations of that
 coefficient undetected by strict ordering in this channel.
+[The subtraction criterion](SUBTRACTION.md) permits divergent
+coefficients. For a continuum scalar diagonal subtraction to
+converge on all Schwartz tests, its coefficient must be polynomially
+bounded both in inverse spacing and in physical length, and the
+remaining amplitude must converge. The converse holds with strong
+convergence. A concrete regulated example distinguishes compact
+support from full Schwartz tests.
 
 [Finite.odd_vanishes](ChargeLimit/CutoffOdd.lean) holds even at coincident
 sites for any parity-preserving renormalization. At distinct sites

@@ -1,6 +1,6 @@
 # A contact limit detected by one compact test
 
-[Guide](README.md) · [Finite contraction formula](CONTACTS.md) · [Proof audit](VERIFY.md)
+[Guide](README.md) · [Finite contraction formula](CONTACTS.md) · [Scalar subtractions](SUBTRACTION.md) · [Proof audit](VERIFY.md)
 
 For one channel of the massless adjoint-overlap theory, the existence
 and the value of the limit in the **strong dual of joint Schwartz
@@ -114,3 +114,8 @@ give strong convergence, also after continuous linear pullback.
 [Repeating a surjective pattern of slots](ChargeLimit/CubePullback.lean)
 gives such a pullback for partial diagonals and in particular for
 $\Delta$.
+
+
+[The higher-order estimate and subtraction criterion](SUBTRACTION.md)
+allow arbitrary mesh orders and characterize the growth restriction
+on the diagonal coefficient when it is allowed to diverge.

@@ -310,6 +310,10 @@ INPUTS = (
     "ChargeLimit.Contact.Protected",
     "ChargeLimit.Cubes.Scaling",
     "ChargeLimit.Contact.Channel",
+    "ChargeLimit.Cubes.Controls",
+    "ChargeLimit.Cubes.Tail",
+    "ChargeLimit.Contact.Exact",
+    "ChargeLimit.Contact.Moderate",
 )
 
 

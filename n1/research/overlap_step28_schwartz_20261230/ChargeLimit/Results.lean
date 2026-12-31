@@ -81,6 +81,9 @@ import ChargeLimit.AssemblyTarget
 import ChargeLimit.ContactDiagonal
 import ChargeLimit.ContactChannel
 import ChargeLimit.ContactStrong
+import ChargeLimit.ContactLocal
+import ChargeLimit.ContactSharp
+import ChargeLimit.ContactCompatible
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

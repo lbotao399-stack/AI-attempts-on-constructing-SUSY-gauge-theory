@@ -782,6 +782,37 @@ open ChargeLimit.Physical
 #check ChargeLimit.Contact.Protected.strong
 #check ChargeLimit.Contact.Protected.classify
 #check ChargeLimit.Contact.Channel.strong
+#check ChargeLimit.Cubes.slope_integral
+#check ChargeLimit.Cubes.scan_integral
+#check ChargeLimit.Cubes.no_tail
+#check ChargeLimit.Cubes.high_order
+#check ChargeLimit.Cubes.error_le
+#check ChargeLimit.Cubes.Scaling.fast
+#check ChargeLimit.Cubes.Scaling.compact
+#check ChargeLimit.Contact.finite_part
+#check ChargeLimit.Contact.classify_subtraction
+#check ChargeLimit.Contact.Exact.subtracts
+#check ChargeLimit.Contact.Exact.local_uniform
+#check ChargeLimit.Contact.Exact.compact
+#check ChargeLimit.Contact.Protected.exact
+#check ChargeLimit.Contact.Channel.exact
+#check ChargeLimit.Contact.Blind.seed_gap
+#check ChargeLimit.Contact.Blind.shrink_gap
+#check ChargeLimit.Contact.Blind.beyond
+#check ChargeLimit.Contact.common_order
+#check ChargeLimit.Contact.Exact.necessary
+#check ChargeLimit.Contact.Exact.extract
+#check ChargeLimit.Contact.Exact.finite
+#check ChargeLimit.Contact.Exact.pointwise
+#check ChargeLimit.Contact.Exact.strong_iff
+#check ChargeLimit.Contact.Exact.cauchy_iff
+#check ChargeLimit.Contact.Exact.admits
+#check ChargeLimit.Contact.Exact.unbounded
+#check ChargeLimit.Contact.Slow.sharp
+#check ChargeLimit.Contact.moderate_of_length
+#check ChargeLimit.Contact.Protected.mesh
+#check ChargeLimit.Contact.Protected.engineering
+#check ChargeLimit.Contact.compatible
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1547,6 +1578,37 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Contact.Protected.strong
 #print axioms ChargeLimit.Contact.Protected.classify
 #print axioms ChargeLimit.Contact.Channel.strong
+#print axioms ChargeLimit.Cubes.slope_integral
+#print axioms ChargeLimit.Cubes.scan_integral
+#print axioms ChargeLimit.Cubes.no_tail
+#print axioms ChargeLimit.Cubes.high_order
+#print axioms ChargeLimit.Cubes.error_le
+#print axioms ChargeLimit.Cubes.Scaling.fast
+#print axioms ChargeLimit.Cubes.Scaling.compact
+#print axioms ChargeLimit.Contact.finite_part
+#print axioms ChargeLimit.Contact.classify_subtraction
+#print axioms ChargeLimit.Contact.Exact.subtracts
+#print axioms ChargeLimit.Contact.Exact.local_uniform
+#print axioms ChargeLimit.Contact.Exact.compact
+#print axioms ChargeLimit.Contact.Protected.exact
+#print axioms ChargeLimit.Contact.Channel.exact
+#print axioms ChargeLimit.Contact.Blind.seed_gap
+#print axioms ChargeLimit.Contact.Blind.shrink_gap
+#print axioms ChargeLimit.Contact.Blind.beyond
+#print axioms ChargeLimit.Contact.common_order
+#print axioms ChargeLimit.Contact.Exact.necessary
+#print axioms ChargeLimit.Contact.Exact.extract
+#print axioms ChargeLimit.Contact.Exact.finite
+#print axioms ChargeLimit.Contact.Exact.pointwise
+#print axioms ChargeLimit.Contact.Exact.strong_iff
+#print axioms ChargeLimit.Contact.Exact.cauchy_iff
+#print axioms ChargeLimit.Contact.Exact.admits
+#print axioms ChargeLimit.Contact.Exact.unbounded
+#print axioms ChargeLimit.Contact.Slow.sharp
+#print axioms ChargeLimit.Contact.moderate_of_length
+#print axioms ChargeLimit.Contact.Protected.mesh
+#print axioms ChargeLimit.Contact.Protected.engineering
+#print axioms ChargeLimit.Contact.compatible
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1877,5 +1939,9 @@ run_cmd do
   checkInput env `ChargeLimit.Contact.Protected true
   checkInput env `ChargeLimit.Cubes.Scaling true
   checkInput env `ChargeLimit.Contact.Channel true
+  checkInput env `ChargeLimit.Cubes.Controls true
+  checkInput env `ChargeLimit.Cubes.Tail true
+  checkInput env `ChargeLimit.Contact.Exact true
+  checkInput env `ChargeLimit.Contact.Moderate true
 
 end ChargeLimitAudit
