@@ -438,6 +438,17 @@ open ChargeLimit.Physical
 #check ChargeLimit.Heat.extension_iff
 #check ChargeLimit.Heat.calculus_iff
 #check ChargeLimit.Heat.euclidean_iff
+#check ChargeLimit.Heat.Doubling.contract
+#check ChargeLimit.Heat.Gram.complete
+#check ChargeLimit.Heat.ShiftLaw.contract
+#check ChargeLimit.Heat.ShiftLaw.recovery
+#check ChargeLimit.Heat.ShiftLaw.criterion
+#check ChargeLimit.Heat.Evolution.unique
+#check ChargeLimit.Heat.words_iff
+#check ChargeLimit.Heat.Evolution.vacuum_iff
+#check ChargeLimit.Heat.WordInput.reflected
+#check ChargeLimit.Heat.GramChecks.charged
+#check ChargeLimit.Heat.GramChecks.construct
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -859,6 +870,17 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Heat.extension_iff
 #print axioms ChargeLimit.Heat.calculus_iff
 #print axioms ChargeLimit.Heat.euclidean_iff
+#print axioms ChargeLimit.Heat.Doubling.contract
+#print axioms ChargeLimit.Heat.Gram.complete
+#print axioms ChargeLimit.Heat.ShiftLaw.contract
+#print axioms ChargeLimit.Heat.ShiftLaw.recovery
+#print axioms ChargeLimit.Heat.ShiftLaw.criterion
+#print axioms ChargeLimit.Heat.Evolution.unique
+#print axioms ChargeLimit.Heat.words_iff
+#print axioms ChargeLimit.Heat.Evolution.vacuum_iff
+#print axioms ChargeLimit.Heat.WordInput.reflected
+#print axioms ChargeLimit.Heat.GramChecks.charged
+#print axioms ChargeLimit.Heat.GramChecks.construct
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -1047,5 +1069,13 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Matches true
   checkInput env `ChargeLimit.Heat.Represents true
   checkInput env `ChargeLimit.Heat.Recovers true
+  checkInput env `ChargeLimit.Heat.Gram true
+  checkInput env `ChargeLimit.Heat.SlowGrowth true
+  checkInput env `ChargeLimit.Heat.StepTest true
+  checkInput env `ChargeLimit.Heat.ShiftLaw true
+  checkInput env `ChargeLimit.Heat.EuclideanWords true
+  checkInput env `ChargeLimit.Heat.VacuumPair true
+  checkInput env `ChargeLimit.Heat.WordInput true
+  checkInput env `ChargeLimit.Heat.GramChecks true
 
 end ChargeLimitAudit

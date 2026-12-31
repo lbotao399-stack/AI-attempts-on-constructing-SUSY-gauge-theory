@@ -160,6 +160,14 @@ INPUTS = (
     "ChargeLimit.Heat.Matches",
     "ChargeLimit.Heat.Represents",
     "ChargeLimit.Heat.Recovers",
+    "ChargeLimit.Heat.Gram",
+    "ChargeLimit.Heat.SlowGrowth",
+    "ChargeLimit.Heat.StepTest",
+    "ChargeLimit.Heat.ShiftLaw",
+    "ChargeLimit.Heat.EuclideanWords",
+    "ChargeLimit.Heat.VacuumPair",
+    "ChargeLimit.Heat.WordInput",
+    "ChargeLimit.Heat.GramChecks",
 )
 
 

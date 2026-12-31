@@ -6,6 +6,7 @@ on the overlap-adjoint route. Li Botao (lbotao399-stack), operator, with OpenAI 
 See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [vacuum law and averaging proof](LAWS.md),
 [reconstruction from local measurements](RECONSTRUCTION.md),
+[construction on finite Euclidean word sums](GRAM.md),
 [the Euclidean difference test for the spectrum](STEPS.md),
 [the spectrum and the heat flow](FLOW.md),
 [sharp-time forms on finite words](SHARP.md),
@@ -49,6 +50,7 @@ The deductive starting point depends on the work available upstream.
 | Pointwise bounds on the signed lattice tests and scaling of the regulators | [Ordered.Regulators.Bounded.extract](ChargeLimit/LatticeCompact.lean) | One subsequence converges at every order on all ordered tests |
 | Separated compact product tests alone | [Heat.products_bounded and products_converge](ChargeLimit/ProductSequence.lean), [piece_convergence](ChargeLimit/PacketSamples.lean) | Equivalent to full boundedness or convergence. The countable version tests a uniform jet estimate on the selected products |
 | A canonical sequence, countably sampled heat comparisons, interior charts, regulated Ward limits and short-distance estimates | [Heat.CarrierChecks.charged and construct](ChargeLimit/CarrierTests.lean) | A bounded interacting law of charged sectors and the article target |
+| A scalar Gram form on formal words and representative shifts | [Heat.words_iff](ChargeLimit/WordEvolution.lean), [vacuum_iff](ChargeLimit/WordEndpoint.lean) and [GramChecks.construct](ChargeLimit/WordTests.lean) | Exact conditions for a dense realization with nondegenerate tube flow and a fixed unit vector. Scalar insertion matrices and the five remaining checks give the article target |
 | Positive-time spatial steps with reflection, contraction, the semigroup law and strong return to the identity | [Heat.euclidean_iff and calculus_iff](ChargeLimit/StepCriterion.lean) and [Matches.unique](ChargeLimit/StepUnique.lean) | A single norm comparison of two differences is equivalent to realization by forward-spectrum translations. It constructs the unique tube action and a continuous functional calculus |
 | Strongly continuous unitary translations | [Heat.forward_iff and core_iff](ChargeLimit/FlowConverse.lean), [Realizes.unique](ChargeLimit/FlowUnique.lean) | Forward spectrum iff there is a holomorphic contraction semigroup on the tube with the specified strong boundary. The extension is unique there |
 | Two-sided scalar bounds on finite word sums, with compatible shifts and reflection | [Heat.Model.smeared](ChargeLimit/SharpLift.lean), [bound_iff](ChargeLimit/SharpRestriction.lean) and [reflected_iff](ChargeLimit/SharpAdjoint.lean) | Exact correspondence with operator rows on the compact profiles, preserving each local estimate |
