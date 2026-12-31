@@ -167,3 +167,6 @@ bound on $H$ gives no lower bound on a signed correlator. Existence
 of the bounded mass ratio on a proposed trajectory, control of
 cancellations, the required short-distance asymptotics and the
 continuum construction remain distinct problems.
+
+The same comparison at mass $t^2$ gives [normalized estimates for
+the actual centered equations](CROSS.md), including charged projections.

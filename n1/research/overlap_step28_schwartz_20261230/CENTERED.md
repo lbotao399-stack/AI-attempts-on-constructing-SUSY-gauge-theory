@@ -163,3 +163,6 @@ does not control that normalization.
 
 The [two-endpoint estimates](LOCALITY.md) give volume-independent
 absolute sums for both matrix kernels on the Wilson support.
+
+The [normalized estimates](CROSS.md) combine these sums with the
+actual mixed external word and a positive-mass comparison.

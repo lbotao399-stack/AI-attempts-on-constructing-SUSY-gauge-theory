@@ -98,3 +98,6 @@ The estimates concern overlap coefficients before integrating over
 fields. The [centered identity](CENTERED.md) also contains fermion
 insertions and a signed vacuum normalization. These require separate
 control even at arbitrarily large separation.
+
+The [cross-term estimates](CROSS.md) implement this additional
+step for the original normalization at finite volume.

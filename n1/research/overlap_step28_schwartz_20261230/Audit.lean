@@ -1598,6 +1598,13 @@ open ChargeLimit.Physical
 #check ChargeLimit.Tail.ordinary_sum
 #check ChargeLimit.Tail.derivative_sum
 #check ChargeLimit.Tail.derivative_rows
+#check ChargeLimit.Cross.words
+#check ChargeLimit.Cross.undo_extra
+#check ChargeLimit.Cross.small
+#check ChargeLimit.Cross.normalized_link
+#check ChargeLimit.Cross.normalized_spin
+#check ChargeLimit.Cross.rows
+#check ChargeLimit.Cross.charged
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3179,6 +3186,13 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Tail.ordinary_sum
 #print axioms ChargeLimit.Tail.derivative_sum
 #print axioms ChargeLimit.Tail.derivative_rows
+#print axioms ChargeLimit.Cross.words
+#print axioms ChargeLimit.Cross.undo_extra
+#print axioms ChargeLimit.Cross.small
+#print axioms ChargeLimit.Cross.normalized_link
+#print axioms ChargeLimit.Cross.normalized_spin
+#print axioms ChargeLimit.Cross.rows
+#print axioms ChargeLimit.Cross.charged
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -3767,5 +3781,12 @@ run_cmd do
   checkInput env `ChargeLimit.Tail.ordinaryCost true
   checkInput env `ChargeLimit.Tail.derivativeCost true
   checkInput env `ChargeLimit.Tail.depth true
+  checkInput env `ChargeLimit.Cross.Jet true
+  checkInput env `ChargeLimit.Cross.reduction true
+  checkInput env `ChargeLimit.Cross.Far true
+  checkInput env `ChargeLimit.Cross.Small true
+  checkInput env `ChargeLimit.Cross.linkCost true
+  checkInput env `ChargeLimit.Cross.spinCost true
+  checkInput env `ChargeLimit.Cross.loss true
 
 end ChargeLimitAudit

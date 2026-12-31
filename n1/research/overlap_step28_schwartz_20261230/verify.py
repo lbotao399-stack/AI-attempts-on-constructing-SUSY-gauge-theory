@@ -551,6 +551,13 @@ INPUTS = (
     "ChargeLimit.Tail.ordinaryCost",
     "ChargeLimit.Tail.derivativeCost",
     "ChargeLimit.Tail.depth",
+    "ChargeLimit.Cross.Jet",
+    "ChargeLimit.Cross.reduction",
+    "ChargeLimit.Cross.Far",
+    "ChargeLimit.Cross.Small",
+    "ChargeLimit.Cross.linkCost",
+    "ChargeLimit.Cross.spinCost",
+    "ChargeLimit.Cross.loss",
 )
 
 

@@ -29,6 +29,8 @@ necessary consequence of a successful construction.
 The [locality bounds](LOCALITY.md) apply to the actual overlap
 and its rooted derivative in the [centered equations](CENTERED.md).
 They include the unrestricted sum over the second endpoint.
+[Normalized bounds](CROSS.md) retain the massless vacuum and
+allow arbitrary repeated sites in the external word.
 
 ## Equivalent input using the actual breaking
 
