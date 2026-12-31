@@ -1,0 +1,5 @@
+# Corrected C18 normalized source and physical volume
+
+The full analytic C18 receiver is now revalidated under the named corrected quantitative predecessors. The physical and heat histories use their own correctly extracted scalar at every stop, the same true physical test functions, and the actual born-at-N versus born-at-t rooted renormalization (not the same numerical inverse array). The existing stopped reflection removes the period factor by the genuine tile average, with exact cross-scalar fifth-order exponent -46/25; summing the weighted all-degree source estimates yields the same fixed physical radius construction and regrouped continuation. The original full-measure symbolic selector is intersected before choosing a common actual displacement. B1 and D01 independently reviewed the sections in scope.
+
+The result does not establish the corrected full C17 / C14.2 marked and shared-noise source predecessors independently, or native all-history replay. It must be read with those dependency checks. No old numeric u, δ, or rooted fit is assumed invariant; no score edits.
