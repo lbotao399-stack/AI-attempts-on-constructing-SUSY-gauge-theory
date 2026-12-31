@@ -9,3 +9,7 @@ The [two-page proposition and proof](gauge-block.tex) summarizes the real normal
 ## Complex coupling in the actual gauge block
 
 The [two-page connected expansion](complex-gauge.tex) proves the zero-free weak gauge block for complex inverse coupling at fixed real coarse links. It records the exact bad-set activity assembly, harmonic extension, Gaussian forest derivative bound, and hard-core connected logarithm in article-ready form. Compile with [the check wrapper](complex-gauge-check.tex). Full independently reviewed proofs: [#2227](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2227), [#2228](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2228) (including fixed coarse derivatives).
+
+## Abstract alternative
+
+The [proposed abstract](abstract-candidate.tex) is an editorial suggestion reflecting the actual finite and conditional results, weak-target gauge block, and original-law charge/interaction sources. It states the remaining full same-regulator comparison once, rather than repeatedly qualifying the work. It is not an edit to the article, target, or cold-reader receipt.
