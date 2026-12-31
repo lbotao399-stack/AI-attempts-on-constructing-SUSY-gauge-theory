@@ -877,6 +877,41 @@ open ChargeLimit.Physical
 #check ChargeLimit.Plaquette.Achieves.completed
 #check ChargeLimit.Plaquette.exact_range
 #check ChargeLimit.Plaquette.pointwise_range
+#check ChargeLimit.Minor.compare
+#check ChargeLimit.Minor.orientation
+#check ChargeLimit.Minor.determinant
+#check ChargeLimit.Minor.norm_sq
+#check ChargeLimit.Minor.det_bound
+#check ChargeLimit.Minor.vacuum_bound
+#check ChargeLimit.Minor.physical
+#check ChargeLimit.Minor.massless_bound
+#check ChargeLimit.Minor.insert
+#check ChargeLimit.Minor.replace_bound
+#check ChargeLimit.Minor.fill_exact
+#check ChargeLimit.Minor.fill_alt
+#check ChargeLimit.Minor.fill_bound
+#check ChargeLimit.Minor.word_ratio
+#check ChargeLimit.Minor.word_sq
+#check ChargeLimit.Minor.word_bound
+#check ChargeLimit.Minor.gluinos
+#check ChargeLimit.Minor.massless_words
+#check ChargeLimit.Minor.unitary_words
+#check ChargeLimit.Minor.hadamard
+#check ChargeLimit.Minor.products
+#check ChargeLimit.Minor.Cover.bound
+#check ChargeLimit.Minor.bilinear_cover
+#check ChargeLimit.Minor.strength_cover
+#check ChargeLimit.Minor.words_cover
+#check ChargeLimit.Minor.words_bound
+#check ChargeLimit.Minor.pf_bound
+#check ChargeLimit.Minor.comparison
+#check ChargeLimit.Minor.one_le_loss
+#check ChargeLimit.Minor.numerator
+#check ChargeLimit.Minor.expectation_bound
+#check ChargeLimit.Minor.labels_bound
+#check ChargeLimit.Minor.correlation
+#check ChargeLimit.Minor.uniform
+#check ChargeLimit.Minor.vanishes
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1737,6 +1772,41 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Plaquette.Achieves.completed
 #print axioms ChargeLimit.Plaquette.exact_range
 #print axioms ChargeLimit.Plaquette.pointwise_range
+#print axioms ChargeLimit.Minor.compare
+#print axioms ChargeLimit.Minor.orientation
+#print axioms ChargeLimit.Minor.determinant
+#print axioms ChargeLimit.Minor.norm_sq
+#print axioms ChargeLimit.Minor.det_bound
+#print axioms ChargeLimit.Minor.vacuum_bound
+#print axioms ChargeLimit.Minor.physical
+#print axioms ChargeLimit.Minor.massless_bound
+#print axioms ChargeLimit.Minor.insert
+#print axioms ChargeLimit.Minor.replace_bound
+#print axioms ChargeLimit.Minor.fill_exact
+#print axioms ChargeLimit.Minor.fill_alt
+#print axioms ChargeLimit.Minor.fill_bound
+#print axioms ChargeLimit.Minor.word_ratio
+#print axioms ChargeLimit.Minor.word_sq
+#print axioms ChargeLimit.Minor.word_bound
+#print axioms ChargeLimit.Minor.gluinos
+#print axioms ChargeLimit.Minor.massless_words
+#print axioms ChargeLimit.Minor.unitary_words
+#print axioms ChargeLimit.Minor.hadamard
+#print axioms ChargeLimit.Minor.products
+#print axioms ChargeLimit.Minor.Cover.bound
+#print axioms ChargeLimit.Minor.bilinear_cover
+#print axioms ChargeLimit.Minor.strength_cover
+#print axioms ChargeLimit.Minor.words_cover
+#print axioms ChargeLimit.Minor.words_bound
+#print axioms ChargeLimit.Minor.pf_bound
+#print axioms ChargeLimit.Minor.comparison
+#print axioms ChargeLimit.Minor.one_le_loss
+#print axioms ChargeLimit.Minor.numerator
+#print axioms ChargeLimit.Minor.expectation_bound
+#print axioms ChargeLimit.Minor.labels_bound
+#print axioms ChargeLimit.Minor.correlation
+#print axioms ChargeLimit.Minor.uniform
+#print axioms ChargeLimit.Minor.vanishes
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -2078,5 +2148,7 @@ run_cmd do
   checkInput env `ChargeLimit.Plaquette.Sector true
   checkInput env `ChargeLimit.Plaquette.polynomial true
   checkInput env `ChargeLimit.Plaquette.Achieves true
+  checkInput env `ChargeLimit.Minor.Tested true
+  checkInput env `ChargeLimit.Minor.Cover true
 
 end ChargeLimitAudit

@@ -321,6 +321,8 @@ INPUTS = (
     "ChargeLimit.Plaquette.Sector",
     "ChargeLimit.Plaquette.polynomial",
     "ChargeLimit.Plaquette.Achieves",
+    "ChargeLimit.Minor.Tested",
+    "ChargeLimit.Minor.Cover",
 )
 
 

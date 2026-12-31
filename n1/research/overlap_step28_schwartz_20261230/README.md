@@ -6,6 +6,7 @@ on the overlap-adjoint route. Li Botao (lbotao399-stack), operator, with OpenAI 
 See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [the combined construction theorem](CONSTRUCTION.md),
 [the exact Haar reduction of the finite integral](REDUCTION.md),
+[absolute bounds for every signed numerator](MINORS.md),
 [rank and range of the two chiral pair tables](PLAQUETTES.md),
 [coincident fields and the exact axial contact](CONTACTS.md),
 [the strong limit in one contact channel](DIAGONAL.md),
@@ -205,6 +206,12 @@ oriented plaquettes at every coarse site. These are independent
 under product Haar. The Wilson marginal couples them after weighting.
 [Haar.table_eq](ChargeLimit/HaarLattice.lean) recovers the original
 finite correlation in every arity, even on the diagonals.
+
+[The absolute numerator bound](MINORS.md) at a regular background
+is a product of Euclidean norms of arbitrary linear gluino
+insertions. The proof includes zero modes. For the actual fields
+the absolute estimates extend to all mixed words and joint
+Schwartz tests, with one explicit partition ratio after normalization.
 
 [The full same-chirality pair matrices](PLAQUETTES.md) have rank
 $12 N^4$ on the index window, with a positive definite six-face
