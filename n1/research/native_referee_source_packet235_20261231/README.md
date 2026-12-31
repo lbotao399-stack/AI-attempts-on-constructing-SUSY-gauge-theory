@@ -8,7 +8,7 @@ Two independent trust-zero native leaves replayed against Lean 4.32 and pinned M
 - `ActualFourWickLite432.lean`, SHA256 3ece700aac93321748cfaecdd562854b157822764b820519ee5fe16a4283bbcf; exit 0, 4 declarations audited; object cf73c8c439c32e76a297be6eee5043fe02e58db6b6d0b670f5a2968b38747ca4.
 - `ActualRadialIntegralLite432.lean`, SHA256 325ea2db3553ad3c03609ec4247f4389a4f551a78a144875ff8be2df9c72d281; exit 0, 3 declarations audited; object e0b04117b9404739d02a7e82574b6384052a4d5faaebbd078f344ee4976a81fe.
 
-Their native logs are included. Both used `-DtrustLevel=0 -DwarningAsError=true`, and the seven printed declarations use only standard axioms. The exact symbolic checker is separately included with its PASS5 log. Neither substitutes for the original same-history operator calibration.
+Their native logs are included. For reproduction, use the Lean 4.32 command-line option `--trust=0` (equivalently `-t0`), not `-DtrustLevel=0`; the seven printed declarations use only standard axioms. The exact symbolic checker is separately included with its PASS5 log. Neither substitutes for the original same-history operator calibration.
 
 d7bad98b568bd3240b4277369dcca5395c7434b2787e5b78c7f7fceb48a57b65 ActualFiniteRadialLimit432.lean
 3ece700aac93321748cfaecdd562854b157822764b820519ee5fe16a4283bbcf ActualFourWickLite432.lean
