@@ -1,0 +1,84 @@
+\section*{Fixed-cell calibration and the bounded-deficit sign}
+Let $D_i$ be the compensated antiperiodic partition function and put
+\[
+  H_i=M-\frac{\log D_i}{(n_0 3^i)^4},\qquad
+  e_i=-\frac{m_i}{a_i}.
+\]
+The real numbers $m_i$ and $a_i$ belong to the same normalized current multiplet. The first is the coefficient of the local
+flux of $\bar J$ on $J$; the second is the coefficient in
+$\{\mathrm q,\bar{\mathrm q}\}=a_i\partial$. The trace comparison with
+the periodic ensemble identifies their quotient with the derivative of
+the actual partition-function ratio. The original fixed-cell marked bounds, free-calibration comparison and limiting reflection positivity suffice for the following sign estimate, with the cutoff removed at each period:
+\[
+  \lim_{i\to\infty}\sup_{H_i\le K}(-e_i)_+=0
+  \quad( K<\infty ).
+\]
+Here the supremum includes the permitted coupling and cutoff-history
+choices. In this estimate, unlike a pointwise bound at unbounded $H_i$,
+the size of the observation cell can be kept fixed.
+
+Choose $\ell=1/2$. Since $a_0=1/(32\cdot3^{j_0})$, the cell side is an
+integer multiple of the reference spacing, and $3^i/\ell$ is even.
+The level-zero reflected-cell estimate therefore gives, for the fixed
+mass-contact word,
+\[
+  |m_i|\le C_{\ell}\exp\{(H_i+M+1)(n_0\ell)^4\}.
+\]
+On $H_i\le K$, the right side is a constant $M_K$. For the seven
+short-distance calibration rows at level $q$, the corresponding
+normalized free-comparison error is bounded by
+\[
+  \epsilon(q)+C_{\ell}L^{-2q}\exp\{(H_i+M+1)(n_0\ell)^4\},
+  \qquad \epsilon(q)\longrightarrow0.
+\]
+Choose one $q=q_K$ large enough that this is within the free-calibration
+threshold throughout the bounded-deficit family. In particular the
+level-$q_K$ current component $\sigma_{q_K}$ has a positive lower bound.
+If $\Lambda_j$ is the length of the two-current coefficient vector at
+level $j$, set $s_j=\Lambda_j^2/a_j^{\rm mesh}$, where $a_j^{\rm mesh}$
+denotes the lattice spacing (not the supersymmetry-action coefficient).
+The literal inverse-column relation gives
+\[
+  s_j\le \|L^{7/2}M_j^{(7/2)}\|^2 s_{j+1}.
+\]
+Only the finitely many steps $j<q_K$ occur. Their common finite norm
+bounds, the positive reference normalization and the finite-level
+curvature and spinor normalizers give
+\[
+  a_i\ge a_K>0 \qquad(H_i\le K).
+\]
+This lower bound uses a single calibration scale for all such histories;
+it does not require a comparison of translated weights at every scale.
+
+Suppose now that a sequence of increasing periods and corresponding
+bounded-deficit histories has $e_i<-\varepsilon$. Since the same
+measured quantities enter both the local calibration and the trace identity,
+\[
+  \varepsilon a_K\le m_i\le M_K,
+  \qquad a_K\le a_i\le M_K/\varepsilon.
+\]
+The fixed-cell estimates and finite-level compactness then permit a
+common further sequence on which $a_i\to a_*>0$, $m_i\to m_*>0$ and
+the local words converge to the four-space functional. The local
+translation and current-flux identities pass with these limiting
+coefficients. In particular the contracted current two-point function
+has outward flux $\Phi=-2m_*$. Reflection positivity for two copies
+of the same spatially smeared current at heights $r/2$ and $s/2$ gives
+\[
+  A(r)+A(s)\ge 2A((r+s)/2),\qquad A(t)\ge0.
+\]
+The uniform separated kernel bound at large $t$ makes $A$ bounded
+above there. The midpoint inequality along every arithmetic progression
+therefore implies that $A$ is nonincreasing. Conservation and the
+flux balance now give
+\[
+  0\le 2A_R(t)\le \Phi+O(R^{-2/5+\eta})\quad(t>1).
+\]
+Sending $R\to\infty$ yields $m_*\le0$, contradicting $m_*>0$ and proving the stated estimate from those inputs.
+
+When the current estimates are initially supplied only on the good
+couplings, the sign estimate extends to the original interval by the
+same-history analytic continuation of the positive partition and ratio
+limits. Use the good-coupling sign at deficit $K+1$; continuity of the
+limits near any positive limit point makes the extra unit sufficient.
+The same current normalization is used throughout.
