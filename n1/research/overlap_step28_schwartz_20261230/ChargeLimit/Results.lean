@@ -35,6 +35,8 @@ import ChargeLimit.SpinDecomposition
 import ChargeLimit.WeakDamping
 import ChargeLimit.RotationTests
 import ChargeLimit.NativeConstruction
+import ChargeLimit.SmallConstruction
+import ChargeLimit.RawConstruction
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

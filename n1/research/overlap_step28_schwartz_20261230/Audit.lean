@@ -295,6 +295,28 @@ open ChargeLimit.Physical
 #check ChargeLimit.Reconstruction.euclidean_bounded_iff
 #check ChargeLimit.Reconstruction.euclidean_charged_iff
 #check ChargeLimit.Reconstruction.Sampled.from_charts
+#check ChargeLimit.Observation.selected_iff
+#check ChargeLimit.Reflection.selected_grams
+#check ChargeLimit.Reflection.counted_reflection_iff
+#check ChargeLimit.GNS.average_project
+#check ChargeLimit.GNS.LocalMoments.sweep_limits
+#check ChargeLimit.GNS.LocalMoments.sweep_iff
+#check ChargeLimit.GNS.LocalMoments.calibrate
+#check ChargeLimit.Physical.TestFamily.transfer
+#check ChargeLimit.GNS.row_countable
+#check ChargeLimit.GNS.counted_vacuum_iff
+#check ChargeLimit.Reconstruction.small_local_iff
+#check ChargeLimit.Reconstruction.small_bounded_iff
+#check ChargeLimit.Reconstruction.small_charged_iff
+#check ChargeLimit.Reconstruction.SmallChecks.charged
+#check ChargeLimit.Reconstruction.approx_outer
+#check ChargeLimit.Reconstruction.finite_rows_iff
+#check ChargeLimit.Reconstruction.raw_ward_iff
+#check ChargeLimit.Reconstruction.raw_charts_iff
+#check ChargeLimit.Reconstruction.RawTests.along
+#check ChargeLimit.Reconstruction.raw_iff
+#check ChargeLimit.Reconstruction.RawTests.extract
+#check ChargeLimit.Reconstruction.RawTests.construct
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -573,6 +595,28 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Reconstruction.euclidean_bounded_iff
 #print axioms ChargeLimit.Reconstruction.euclidean_charged_iff
 #print axioms ChargeLimit.Reconstruction.Sampled.from_charts
+#print axioms ChargeLimit.Observation.selected_iff
+#print axioms ChargeLimit.Reflection.selected_grams
+#print axioms ChargeLimit.Reflection.counted_reflection_iff
+#print axioms ChargeLimit.GNS.average_project
+#print axioms ChargeLimit.GNS.LocalMoments.sweep_limits
+#print axioms ChargeLimit.GNS.LocalMoments.sweep_iff
+#print axioms ChargeLimit.GNS.LocalMoments.calibrate
+#print axioms ChargeLimit.Physical.TestFamily.transfer
+#print axioms ChargeLimit.GNS.row_countable
+#print axioms ChargeLimit.GNS.counted_vacuum_iff
+#print axioms ChargeLimit.Reconstruction.small_local_iff
+#print axioms ChargeLimit.Reconstruction.small_bounded_iff
+#print axioms ChargeLimit.Reconstruction.small_charged_iff
+#print axioms ChargeLimit.Reconstruction.SmallChecks.charged
+#print axioms ChargeLimit.Reconstruction.approx_outer
+#print axioms ChargeLimit.Reconstruction.finite_rows_iff
+#print axioms ChargeLimit.Reconstruction.raw_ward_iff
+#print axioms ChargeLimit.Reconstruction.raw_charts_iff
+#print axioms ChargeLimit.Reconstruction.RawTests.along
+#print axioms ChargeLimit.Reconstruction.raw_iff
+#print axioms ChargeLimit.Reconstruction.RawTests.extract
+#print axioms ChargeLimit.Reconstruction.RawTests.construct
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -717,5 +761,12 @@ run_cmd do
   checkInput env `ChargeLimit.Rotation.ChartTests true
   checkInput env `ChargeLimit.Rotation.SymmetricCharts true
   checkInput env `ChargeLimit.Reconstruction.EuclideanChecks true
+  checkInput env `ChargeLimit.Reflection.CountedReflection true
+  checkInput env `ChargeLimit.GNS.CountedVacuum true
+  checkInput env `ChargeLimit.Reconstruction.SmallChecks true
+  checkInput env `ChargeLimit.Reconstruction.FiniteRows true
+  checkInput env `ChargeLimit.Reconstruction.RawWard true
+  checkInput env `ChargeLimit.Reconstruction.RawCharts true
+  checkInput env `ChargeLimit.Reconstruction.RawTests true
 
 end ChargeLimitAudit

@@ -8,6 +8,7 @@ See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [reconstruction from local measurements](RECONSTRUCTION.md),
 [reflection positivity and the spectrum](REFLECTION.md),
 [ordered rotations and graded locality](ROTATIONS.md),
+[finite readings before convergence](RAW.md),
 [independent labels and the common physical sequence](ASSEMBLY.md),
 [boost invariance without vacuum uniqueness](BOOST.md),
 [Ward test and sector transfer](WARD.md) and
@@ -41,6 +42,8 @@ The deductive starting point depends on the work available upstream.
 | The envelope bound and the Euclidean reflection test | [Reflection.ReflectionPositive.boundary](ChargeLimit/BoundaryPositivity.lean), [Reconstruction.Envelope.spectral](ChargeLimit/ConeConverse.lean) | Positive Gram matrix on all Schwartz words. Under the remaining local field and covariance axioms, also the exact positive-energy condition |
 | Canonical scheme, signed reflection and the two vacuum-row identities | [Reconstruction.scheme_checks_iff](ChargeLimit/SchemeChecks.lean), [Sampled.from_comparison](ChargeLimit/ReflectedConstruction.lean) | Exact local criterion with normalization. Adding projected bounds, short-distance comparison and common Ward fits gives the article target |
 | Countable comparisons on ordered Euclidean readings | [Rotation.rotation_iff](ChargeLimit/RotationCriterion.lean), [Reconstruction.euclidean_charged_iff and Sampled.from_charts](ChargeLimit/NativeConstruction.lean) | Under the sampled estimates these comparisons are equivalent to both real vacuum-row identities. They replace the two identities in the canonical construction |
+| Countable Gram and projected row tests | [Reflection.counted_reflection_iff](ChargeLimit/SmallReflection.lean), [GNS.counted_vacuum_iff](ChargeLimit/SmallVacuum.lean), [Reconstruction.small_charged_iff](ChargeLimit/SmallConstruction.lean) | Exact reductions on a converging canonical scheme with envelope, including infinite vacuum multiplicity |
+| Signed estimates at finite regulators, common triple and the two short-distance comparisons | [Reconstruction.RawTests.extract, construct and raw_iff](ChargeLimit/RawConstruction.lean) | One subsequence with an interacting charged law, hence the target. With normalization and sparse convergence there is an exact charged-law criterion on the original sequence before interaction |
 | These sampled data, with local identities, projected bounds and countable Ward tests on decoded moments | [Reconstruction.charged_law_iff](ChargeLimit/DecodedLaw.lean), [Charges.construct](ChargeLimit/DecodedLaw.lean) | Exact criterion for a bounded charged law with a common triple. The separated tests give the article target |
 | Covariant local cyclic fields with the spectrum condition, as in `SectorBase` | [Wedge.scalars](ChargeLimit/VacuumScalars.lean) | Every translation-fixed vector is Poincaré invariant, even outside the field domain |
 | A theory with all Wightman clauses except vacuum uniqueness, with invariant vectors in the domain | [Physical.Unseparated.resolve](ChargeLimit/Resolution.lean) | Wightman sectors on word domains, with all polynomial identities, uniform compact tube bounds and exact averages |
@@ -63,6 +66,11 @@ prefixes in the table are relative to `ChargeLimit`. The fixed family `B` of
 countable compact tests exists independently of the law or the fitted coefficients.
 
 ## What a lattice proof would still have to supply
+
+The [finite-reading route](RAW.md) puts the conditions on the regulators
+before selecting a convergent subsequence. It needs scaling, the two
+families of bounds, reflection and rotation comparisons, projected rows,
+one common Ward triple and the short-distance comparisons.
 
 The single-table routes `Ordered.SeparatedConstruction B` and
 `Ordered.BoundedConstruction B` differ in item 3 below.

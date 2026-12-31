@@ -117,6 +117,13 @@ INPUTS = (
     "ChargeLimit.Rotation.ChartTests",
     "ChargeLimit.Rotation.SymmetricCharts",
     "ChargeLimit.Reconstruction.EuclideanChecks",
+    "ChargeLimit.Reflection.CountedReflection",
+    "ChargeLimit.GNS.CountedVacuum",
+    "ChargeLimit.Reconstruction.SmallChecks",
+    "ChargeLimit.Reconstruction.FiniteRows",
+    "ChargeLimit.Reconstruction.RawWard",
+    "ChargeLimit.Reconstruction.RawCharts",
+    "ChargeLimit.Reconstruction.RawTests",
 )
 
 
