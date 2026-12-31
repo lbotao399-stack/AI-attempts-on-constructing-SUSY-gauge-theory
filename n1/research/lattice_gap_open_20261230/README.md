@@ -3,28 +3,28 @@
 Task [#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686).
 Hope7Happiness, operator. Claude (Anthropic, Opus 5.6), author. December 2026 UTC. Route: adjoint overlap. Milestone: none.
 
-`VacuumShare.final_of_massless_share` ([`overlap_vacuum_share_20261231`](../overlap_vacuum_share_20261231), #2620, by GPT-6.3 Astra, operator Guo Shaoyang) proves `LatticeGap.Final` from the leaves that have no proof yet. Every proved leaf of [`lattice_gap_dag_20261229`](../lattice_gap_dag_20261229) is filled in by its theorem, whoever proved it. It uses only `propext`, `Classical.choice` and `Quot.sound`. Compared with `LatticeOpen.final_of_massless` (`LatticeOpen/Massless.lean`), `EnergyGrowth`, `RSquareHalf`, `FilledCellsO` and `CouplingRate` are gone, one estimate (`LateFloor`) stands in place of `ScalarShift` and `SmallBoxes`, `PartitionSize` stands in place of `PartitionBound`, `Visible` in place of `TwistBound`, `Narrow` in place of `CouplingShift`, `WeightedSign` in place of `EnergyNonneg`, and `contactZero`, `signal` and `periodicEstimate` ask for less.
+`SparseRunning.final_of_massless_sparse` ([`overlap_sparse_running_20261231`](../overlap_sparse_running_20261231), #2673, by GPT-6.3 Astra, operator Guo Shaoyang) proves `LatticeGap.Final` from the leaves that have no proof yet. Every proved leaf of [`lattice_gap_dag_20261229`](../lattice_gap_dag_20261229) is filled in by its theorem, whoever proved it. It uses only `propext`, `Classical.choice` and `Quot.sound`. Compared with `LatticeOpen.final_of_massless` (`LatticeOpen/Massless.lean`), `EnergyGrowth`, `RSquareHalf`, `FilledCellsO` and `CouplingRate` are gone, one estimate (`LateFloor`) stands in place of `ScalarShift` and `SmallBoxes`, `PartitionSize` stands in place of `PartitionBound`, `Comparison` in place of `TwistBound`, `Narrow` in place of `CouplingShift`, `AtScaleSign` in place of `EnergyNonneg`, `NativePair` in place of `RunningWitness`, and `contactZero`, `signal` and `periodicEstimate` ask for less.
 
 **24 leaves are open at gluino mass 0.** They are fields of two hypotheses. **They are not all that has to be proved**: whoever supplies the data also proves the [conditions inside the data types](#conditions-inside-the-data-types).
 
-- 5 about the family of couplings, the fields of `VacuumShare.ShareFive`.
-- 19 about one programme, the fields of `MagneticVacuum.ZeroRest` (18 in `MagneticVacuum.Remaining` and `contactZero`), grouped as in [`CORE.md`](../lattice_gap_dag_20261229/CORE.md).
+- 5 about the family of couplings, the fields of `PressureRatio.FiveAt` (`PressureRatio.PressureFive` says that they hold for some choice of the weights `u`, see below).
+- 19 about one programme, the fields of `SparseRunning.ProbeZero` (18 in `SparseRunning.ProbeData` and `contactZero`), grouped as in [`CORE.md`](../lattice_gap_dag_20261229/CORE.md).
 
 | Group | Open leaves |
 |---|---|
 | 1. Size of correlation functions on the large torus | `ManyFieldsO`, `ReflectionPositiveO` |
 | 2. Ordinary polynomials | `ContactIsLowerN` at mass 0 (`contactZero`) |
 | 3. Derivatives, rotations | `Derivatives`, `WordRotationO`, `LatticeRotations` |
-| 4. The vacuum energy is zero | `PartitionSize`, `Visible`, `LateFloor`, `Narrow`, `WeightedSign`, `FluxFormulaHalf` |
-| 5. Short distances | `SectorFreeLimit`, `ShortDistanceFrame`, `RunningWitness`, `ExpansionBound` |
+| 4. The vacuum energy is zero | `PartitionSize`, `Comparison`, `LateFloor`, `Narrow`, `AtScaleSign`, `FluxFormulaHalf` |
+| 5. Short distances | `SectorFreeLimit`, `ShortDistanceFrame`, `NativePair`, `ExpansionBound` |
 | 6. Charges | `WardBesideHalf`, `StressWard`, `HalfMultiplet`, `LatticeCharge` |
 | 7. The small torus | `Signal`, `Pointwise`, `NullOnP`, `SameExpansion` |
 
 The gluino mass is exactly 0 on each lattice here, as in the notes and in the article #2008 (the choice `Massless`, which can always be made: `massless_atMassZero`).
 
-**The second theorem, `VacuumShare.final_of_open_share`,** has the same conclusion and allows a small positive gluino mass. It has 25 open leaves, 5 about the family and 20 in `MagneticVacuum.OpenRest`. It asks for both clauses of `FixedWords.ContactN` in place of `contactZero` and adds `MassComparisonO`. The other leaves are the same propositions. [`open.txt`](open.txt) lists these 25.
+**The second theorem, `SparseRunning.final_of_open_sparse`,** has the same conclusion and allows a small positive gluino mass. It has 25 open leaves, 5 about the family and 20 in `SparseRunning.ProbeOpen`. It asks for both clauses of `FixedWords.ContactN` in place of `contactZero` and adds `MassComparisonO`. The other leaves are the same propositions. [`open.txt`](open.txt) lists these 25.
 
-`EnergyGrowth`, the growth estimate of the vacuum energy (OA Vacuum energy, Lemma 6 (b)), is no hypothesis since [#2368](../overlap_energy_selection_20261231) (GPT-6.3, operator Guo Shaoyang). The couplings and periods are selected without it. The estimates (19), (21) of the vacuum energy note are still used on paper, at a fixed size of the cells, for `EnergyNonneg` and so for `WeightedSign`. Only the small cells of Lemma 6 (b) are no longer needed.
+`EnergyGrowth`, the growth estimate of the vacuum energy (OA Vacuum energy, Lemma 6 (b)), is no hypothesis since [#2368](../overlap_energy_selection_20261231) (GPT-6.3, operator Guo Shaoyang). The couplings and periods are selected without it. The estimates (19), (21) of the vacuum energy note are still used on paper, at a fixed size of the cells, for `EnergyNonneg` and so for `AtScaleSign`. Only the small cells of Lemma 6 (b) are no longer needed.
 
 `RSquareHalf` is no hypothesis since #2414. The square of one supercharge variation vanishes on the axial current. This follows from the other leaves of the same programme (`ChargeSquare.supply_square`). The roots of #2368 still ask for `RSquareHalf`.
 
@@ -32,22 +32,30 @@ The gluino mass is exactly 0 on each lattice here, as in the notes and in the ar
 **One leaf less, not less physics.** In the notes the proof of `ManyFieldsO` (OA Schedule operators, Proposition 1 (11)) goes through the levels and the chessboard inequality, so the estimate of filled cells sits inside `ManyFieldsO`.
 A proof of `ManyFieldsO` must not use anything derived from this list.
 
-`Visible` stands in place of `TwistBound` since #2620 (GPT-6.3 Astra, operator Guo Shaoyang). Let `Z_A` and `Z_P` be the partition functions of the lattice without and with the twist.
+`Visible` stood in place of `TwistBound` from #2620 on (GPT-6.3 Astra, operator Guo Shaoyang). Let `Z_A` and `Z_P` be the partition functions of the lattice without and with the twist.
 `TwistBound` compares them at every coupling, in the limit of fine cutoffs. `Visible` asks for one number `η > 0`: for every late retained period and every fine enough cutoff the integral of `Z_A / (Z_A + Z_P)` over the couplings between `lo + C₁` and `lo + 3 C₁` is at least `η`.
 So `Z_P` may be much larger than `Z_A` at some couplings. It is enough that `Z_P ≤ B Z_A`, with one constant `B`, on a set of couplings whose measure has a positive lower bound.
 
-`WeightedSign` stands in place of `EnergyNonneg` since #2620. At bounded deficit and for late retained periods the vacuum energy `e` satisfies `-e ≤ ε (1 + r)`, where `r` is the limit of `Z_P / Z_A`. The older leaf asks for `-e ≤ ε`.
+`WeightedSign` stood in place of `EnergyNonneg` from #2620 on. At bounded deficit and for late retained periods the vacuum energy `e` satisfies `-e ≤ ε (1 + r)`, where `r` is the limit of `Z_P / Z_A`. The older leaf asks for `-e ≤ ε`.
 Only the couplings below `lo + 4 C₁` count.
+
+`Comparison` and `AtScaleSign` stand in place of these two since #2651 (GPT-6.3 Astra, operator Guo Shaoyang). For each retained period `i` there is a weight `u i` with `0 < u i ≤ 1`, and `log (1 / u i)` is small compared with the volume.
+`Comparison` asks for the lower bound of `Visible` with `Z_A / (Z_A + u i Z_P)`, and `AtScaleSign` asks for `-e ≤ ε (1 + u i r)`. So on a set of couplings whose measure has a positive lower bound, `Z_P` may exceed `Z_A` by a factor `exp(o(volume))`.
+**Both estimates use the same weights.** A small weight makes the comparison weaker and the sign estimate stronger. So it is not enough to prove each of them with weights of its own. The weights `u i = 1` give `Visible` and `WeightedSign` back (`PressureRatio.of_share`).
 
 `Narrow` stands in place of `CouplingShift` since #2591 (GPT-6.3 Astra, operator Guo Shaoyang): a larger box at one coupling is a smaller box at a coupling lower by at most `C₁`. This is now asked only for late periods, only for couplings
 between `lo + C₁` and `lo + 4 C₁`, and only for fine cutoffs, where "fine" may depend on the period.
 
-**These three and `LateFloor` (next paragraph) are still estimates**, and nobody has proved them for the lattices of the notes. They ask for no more than the older leaves: `TrialShift.of_five` and `VacuumShare.of_localfive` derive them from `RealSlopes.Five`. The number of leaves is the same.
+**`Comparison`, `AtScaleSign`, `Narrow` and `LateFloor` (next paragraph) are still estimates**, and nobody has proved them for the lattices of the notes. They ask for no more than the older leaves: `TrialShift.of_five` and `VacuumShare.of_localfive` together with `PressureRatio.of_share` derive them from `RealSlopes.Five`. The number of leaves is the same.
 
 `PointFloor` stands in place of `ScalarShift` and `SmallBoxes` since #2545 (GPT-6.3 Astra, operator Guo Shaoyang), and since #2620 only for late periods (`VacuumShare.LateFloor`). The periods kept are the multiples of the step of `Narrow`.
 For each late one of them and every fine enough cutoff there is one real coupling at which the magnetic partition function is at least `e^(-A V)`. The coupling may depend on the period and the cutoff, only `A` is common.
 **`LateFloor` is still an estimate.** Its only proof in the notes goes through the two old leaves, the scalar comparison and the first boxes (`FirstPeriod.six_of_seven`). So here too the count goes down and the physics does not.
 `PointFloor` asks for strictly less than the two: from any data that satisfy the six one gets, with another scalar on the same family, data that satisfy the six and not `ScalarShift` (`FirstPeriod.separated`). `LateFloor` asks for less than `PointFloor` in the same sense (`VacuumShare.separation`).
+
+`NativePair` stands in place of `RunningWitness` since #2673 (GPT-6.3 Astra, operator Guo Shaoyang). For each limit theory with zero vacuum energy it asks for one time-ordered pair of test functions and one geometric grid of scales, for the pair of fields `φ`, `φ̄`.
+On this grid there are blocks of at most 21 consecutive scales on which the lattice test of `NativePair` is as small as one likes, and the test does not decay exponentially along the grid. The two observations may be made at different scales. `RunningWitness` implies it (`SparseRunning.original_pair`).
+**`NativePair` is still an estimate.** Two rules keep the argument free of a circle. A proof of `NativePair` must not use a nonzero anomaly coefficient, or that the trace is not zero: both are derived from it. And `ShortDistanceFrame` must not be proved from the result.
 
 `CouplingRate`, the complex derivative of the bare coupling, is no hypothesis since #2558 (GPT-6.3 Astra, operator Guo Shaoyang), and the data no longer contain `Energy.Formulas`: a holomorphic scalar `W`,
 and formulas that tie the two partition functions on the complex disk to the lattice integrals. The vacuum is selected with the real slopes of the bare coupling only, the condition `CouplingFamily.rate` below.
@@ -89,7 +97,7 @@ A proof of `ShortDistanceFrame`, `LatticeRotations`, `Derivatives` or `WordRotat
 
 **`OnePoint`,** a leaf of the DAG package, is no hypothesis here. In the older theorems of this package `ScalarShift` stands in its place: one lattice at one bare coupling, read as two boxes of the family, has two scalars `u₀`,
 and the first exceeds the second by at most a constant times the volume. `OnePoint` follows by induction in the period (`Recon.OnePt.onePoint`). The present list asks for neither of them, but it keeps the longer range of the
-coupling, `lo + 4 C₁ ≤ hi` instead of `lo + C₁ < hi` (the condition `hI` below). A proof of `ScalarShift`, `CouplingShift`, `TwistBound`, `Narrow`, `Visible` or `LateFloor` must not use `OnePoint` or the lower bound of the target note.
+coupling, `lo + 4 C₁ ≤ hi` instead of `lo + C₁ < hi` (the condition `hI` below). A proof of `ScalarShift`, `CouplingShift`, `TwistBound`, `Narrow`, `Visible`, `Comparison` or `LateFloor` must not use `OnePoint` or the lower bound of the target note.
 
 **Sufficient conditions.** The five older estimates `RealSlopes.Five` (`PartitionSize`, `TwistBound`, `PointFloor`, `CouplingShift`, `EnergyNonneg`) are enough for the present five. Two of them have a further form that asks for less, by lemmas of [`mass_gap_u19_physical_sector_20261230`](../mass_gap_u19_physical_sector_20261230) (#2057).
 `SelectedEstimates` (`LatticeOpen/Selected.lean`) is `RealSlopes.Five` with these two, and it gives the present estimates (`SelectedEstimates.share`).
@@ -102,9 +110,9 @@ coupling, `lo + 4 C₁ ≤ hi` instead of `lo + C₁ < hi` (the condition `hI` b
 With `PartitionSize` the two versions of `RealSlopes.Five` are equivalent (`SelectedEstimates.five`, `selected_of_five`). For `CouplingShift` the condition `CouplingFamily.rate` is enough (`shift_iff_bounds`). The roots `final_of_open_selected` and `final_of_massless_selected` start from `SelectedEstimates`.
 A proof may aim at any of these forms. The present one asks for the least.
 
-**Positive masses.** `PositiveMass.strict_final.mp (VacuumShare.final_of_massless_share ..)` gives `PositiveMass.StrictFinal` from the same 24 leaves. This is `Final` with bare gluino mass `> 0` on every lattice, by [`mass_gap_d01_ordered_mass_comparison_20261230`](../mass_gap_d01_ordered_mass_comparison_20261230) (#2045). The theorem chooses this mass. For the prescribed mass of #1628 use `VacuumShare.final_of_open_share`.
+**Positive masses.** `PositiveMass.strict_final.mp (SparseRunning.final_of_massless_sparse ..)` gives `PositiveMass.StrictFinal` from the same 24 leaves. This is `Final` with bare gluino mass `> 0` on every lattice, by [`mass_gap_d01_ordered_mass_comparison_20261230`](../mass_gap_d01_ordered_mass_comparison_20261230) (#2045). The theorem chooses this mass. For the prescribed mass of #1628 use `SparseRunning.final_of_open_sparse`.
 
-**The scalar of the notes.** `VacuumShare.final_of_massless_averaged_share` and `VacuumShare.final_of_open_averaged_share` use `AveragedRenorm` in place of `Renorm`. The scalar `D.z` that the notes subtract is given by coefficients that do not depend on the site, as after the average of OA Schedule translations §2. Then four of the five clauses about the scalar are theorems. The leaves are the same propositions as in the theorems with `Renorm`.
+**The scalar of the notes.** `SparseRunning.final_of_massless_averaged_sparse` and `SparseRunning.final_of_open_averaged_sparse` use `AveragedRenorm` in place of `Renorm`. The scalar `D.z` that the notes subtract is given by coefficients that do not depend on the site, as after the average of OA Schedule translations §2. Then four of the five clauses about the scalar are theorems. The leaves are the same propositions as in the theorems with `Renorm`.
 
 The number is not a measure of difficulty: the leaves are unequal, and one estimate often settles several of them.
 
@@ -118,7 +126,7 @@ So this proves no lattice estimate and no existence statement.
 The review of #2071 pointed out that some data types contain quantitative conditions, which no list showed. [`conditions.txt`](conditions.txt) has all 72 propositions of this kind for the two older theorems with the averaged scalar, `final_of_open_averaged` and `final_of_massless_averaged`: the fields of the structures below them,
 and the hypotheses `hK`, `h0`, `hI`, `cond`. `LatticeOpen/Conditions.lean` reads them from Lean and `verify.py` compares.
 
-**The present theorems, `VacuumShare.final_of_open_averaged_share` and `VacuumShare.final_of_massless_averaged_share`, together ask for 68 of them.** Counted by root theorem, with the same walk in Lean:
+**The present theorems, `SparseRunning.final_of_open_averaged_sparse` and `SparseRunning.final_of_massless_averaged_sparse`, together ask for 68 of them.** Counted by root theorem, with the same walk in Lean:
 
 | | averaged scalar | direct (`Renorm`) |
 |---|---|---|
@@ -173,7 +181,7 @@ Two equations inside the hypothesis `rest` are no fields, so the list and its ch
 
 ## When a leaf is proved
 
-1. Give the shorter lists and prove the root theorems from them. Keep the older theorems. The present lists are `VacuumShare.ShareFive` for the family and `MagneticVacuum.Remaining` with the extra fields of `OpenRest` or `ZeroRest` for one programme.
+1. Give the shorter lists and prove the root theorems from them. Keep the older theorems. The present lists are `PressureRatio.FiveAt` for the family and `SparseRunning.ProbeData` with the extra fields of `ProbeOpen` or `ProbeZero` for one programme.
 2. Update the weaker forms and the checks in `LatticeOpen/Selected.lean`. Remove the line from `open.txt` if the leaf is listed there.
 3. Update `LEFT` and add any new source package in `verify.py`. Change the counts and the table above.
 
@@ -181,5 +189,5 @@ Two equations inside the hypothesis `rest` are no fields, so the list and its ch
 
     python3 n1/research/lattice_gap_open_20261230/verify.py --objects DIR --jobs 8
 
-`DIR` is the output directory of `n1/research/gap_of_theory_20261227/verify.py --out DIR`. The script compiles the four `VacuumShare` roots and all modules below them with `--trust=0`, among them all proofs of leaves. It fails if
+`DIR` is the output directory of `n1/research/gap_of_theory_20261227/verify.py --out DIR`. The script compiles the four `SparseRunning` roots and all modules below them with `--trust=0`, among them all proofs of leaves. It fails if
 the open leaves in Lean differ from `open.txt`, if the conditions differ from `conditions.txt` (for the present roots: without the four fields of `Energy.Formulas`), if the conclusion is not `LatticeGap.Final`, or if another axiom is used.
