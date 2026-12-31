@@ -324,6 +324,16 @@ open ChargeLimit.Physical
 #check ChargeLimit.Feasibility.feasible_iff
 #check ChargeLimit.Feasibility.criterion
 #check ChargeLimit.Feasibility.Feasible.construct
+#check ChargeLimit.Heat.Bound.transport
+#check ChargeLimit.Heat.Bound.exists_boundary
+#check ChargeLimit.Heat.Boundary.unique
+#check ChargeLimit.Heat.Boundary.total
+#check ChargeLimit.Heat.Boundary.restricted
+#check ChargeLimit.Heat.Boundary.identifies
+#check ChargeLimit.Heat.Bound.reconstruction
+#check ChargeLimit.Heat.Boundary.realizes
+#check ChargeLimit.Heat.Table.envelope
+#check ChargeLimit.Heat.Table.canonical
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -631,6 +641,16 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Feasibility.feasible_iff
 #print axioms ChargeLimit.Feasibility.criterion
 #print axioms ChargeLimit.Feasibility.Feasible.construct
+#print axioms ChargeLimit.Heat.Bound.transport
+#print axioms ChargeLimit.Heat.Bound.exists_boundary
+#print axioms ChargeLimit.Heat.Boundary.unique
+#print axioms ChargeLimit.Heat.Boundary.total
+#print axioms ChargeLimit.Heat.Boundary.restricted
+#print axioms ChargeLimit.Heat.Boundary.identifies
+#print axioms ChargeLimit.Heat.Bound.reconstruction
+#print axioms ChargeLimit.Heat.Boundary.realizes
+#print axioms ChargeLimit.Heat.Table.envelope
+#print axioms ChargeLimit.Heat.Table.canonical
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -787,5 +807,7 @@ run_cmd do
   checkInput env `ChargeLimit.Feasibility.holds true
   checkInput env `ChargeLimit.Feasibility.Complete true
   checkInput env `ChargeLimit.Feasibility.Feasible true
+  checkInput env `ChargeLimit.Heat.Bound true
+  checkInput env `ChargeLimit.Heat.Table true
 
 end ChargeLimitAudit

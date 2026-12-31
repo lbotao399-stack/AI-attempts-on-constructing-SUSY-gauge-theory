@@ -128,6 +128,8 @@ INPUTS = (
     "ChargeLimit.Feasibility.holds",
     "ChargeLimit.Feasibility.Complete",
     "ChargeLimit.Feasibility.Feasible",
+    "ChargeLimit.Heat.Bound",
+    "ChargeLimit.Heat.Table",
 )
 
 

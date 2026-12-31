@@ -6,6 +6,7 @@ on the overlap-adjoint route. Li Botao (lbotao399-stack), operator, with OpenAI 
 See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [vacuum law and averaging proof](LAWS.md),
 [reconstruction from local measurements](RECONSTRUCTION.md),
+[heat estimates and tempered boundaries](HEAT.md),
 [reflection positivity and the spectrum](REFLECTION.md),
 [ordered rotations and graded locality](ROTATIONS.md),
 [finite readings before convergence](RAW.md),
@@ -39,6 +40,7 @@ The deductive starting point depends on the work available upstream.
 | The scalar criterion with only the independent microscopic directions | [Coordinates.independent_criterion](ChargeLimit/IndependentConstruction.lean) | Equivalent to the article target using 26 by 26 matrices and only countably sampled independent label lists for the lattice and mean tests |
 | Fixed-period limits followed by period removal and eventual panel bounds | [Coordinates.Grid.FixedPeriods.signed](ChargeLimit/FixedPeriod.lean), [construct and charged](ChargeLimit/StageConstruction.lean) | One increasing pair of indices supplies all ordered limits. With the aggregate and short-distance conditions it supplies the article target |
 | Pointwise bounds on the signed lattice tests and scaling of the regulators | [Ordered.Regulators.Bounded.extract](ChargeLimit/LatticeCompact.lean) | One subsequence converges at every order on all ordered tests |
+| A holomorphic kernel per label list with a uniform inverse power bound on the heat margin | [Heat.Bound.reconstruction](ChargeLimit/HeatContinuation.lean), [Heat.Table.envelope](ChargeLimit/HeatEnvelope.lean) | Unique tempered transform with every cut restriction, and the graph bound for its ordered Euclidean reads |
 | Scaling with two countable sets of numerical bounds | [Reconstruction.counted_bounds_iff](ChargeLimit/CountedEnvelope.lean), [CountedBounds.extract](ChargeLimit/CountedEnvelope.lean) | Exact limsup estimate on all finite combinations and a subsequence with a tempered spectral continuation |
 | The same estimates and Cauchy tests on mollifiers in any open patch per order | [Reconstruction.sampled_iff](ChargeLimit/CountedEnvelope.lean), [Sampled.decoded_eq](ChargeLimit/LocalDecode.lean) | Full convergence with the frequency bound, regularity and recovery of all boundary moments by iterated scalar limits |
 | The envelope bound and the Euclidean reflection test | [Reflection.ReflectionPositive.boundary](ChargeLimit/BoundaryPositivity.lean), [Reconstruction.Envelope.spectral](ChargeLimit/ConeConverse.lean) | Positive Gram matrix on all Schwartz words. Under the remaining local field and covariance axioms, also the exact positive-energy condition |
