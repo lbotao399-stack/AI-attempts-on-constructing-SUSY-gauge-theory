@@ -1,6 +1,6 @@
 # The leaves
 
-This file lists 78 leaves. **27 of them are proved in Lean on `main`** (merged with [#1978](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1978) and [#1980](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1980)); the other 51 are open.
+This file lists 78 leaves. **27 of them are proved in Lean on `main`** (merged with [#1978](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1978) and [#1980](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1980)); the other 51 were open at those merges. The [current list for `Final`](../lattice_gap_open_20261230/README.md) has 27 open leaves at gluino mass 0 and 28 with a small mass.
 
 | proved leaves | package |
 |---|---|
@@ -323,6 +323,8 @@ Every row whose source is the older functional (Algebra, Action, Witness) also n
 | `PowerDecay` | without an anomaly `⟨φφ̄⟩` at distance r is `O(r^{2+c})` smeared, `c > 0` | Algebra Lemma 3 (24), Prop 1 (27), proof of Thm 3 (30), (31) | `MultipletChart.anomaly_nonzero` | it reads the conclusion off a structure field | nobody |
 | `LogLower` | `⟨φφ̄⟩` smeared at distance r is `b r²/(log r)²`, `b ≠ 0` | `overlap_running_witness_dec25.md` (fc25eb5e0e) Thm 2 (19), first line | none | all | nobody |
 | `WardAtRealTime` (closed: no lattice) | if in the Euclidean functional the flux of an odd conserved current around a field is the varied field, then at real time the commutator of its localized charge with the field is the varied field | OA `overlap_locality_dec26.md` Theorem 2 (5) with (6) of its proof; Operators Thm 4 (b) (9) | `actualRNGraphLaw_local` | locality only; the limit of Euclidean slices to real time, for words of any length | proved in Lean by upstream, PR to follow |
+
+Of the smaller leaves in [SPLITS.md](SPLITS.md), `RSquareHalf` is not needed for `Final` since #2414 (`ChargeSquare.final_of_massless_seven`); the definition and the older roots stay.
 
 Not leaves any more: `ChargeWitness`, by `ChargeWitness.chargeWitness_of_ward` from `EuclideanWardO`, `OddCurrents` and `WardAtRealTime`; `CurrentConserved` and both traces, by `TraceBalance.derive` and `TraceBalance.conserved` of #1743 (merged), application `conserved_of_leaves`; `MixtureInjective`, by `FieldNodes.mixtureInjective_of_leaves`.
 
