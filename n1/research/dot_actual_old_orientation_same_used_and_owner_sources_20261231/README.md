@@ -1,5 +1,7 @@
 # Actual old source orientation, same-used signed Delta and owner suppliers
 
+**Component owner scope:** [exact erratum](../dot_actual_old_orientation_same_used_and_owner_sources_20261231/U13-actual-old-global-stage-vs-local-ordinary-component-selected-owner-scope-erratum-dec31.md). Every actual Γ uses only its selected whole global owners and corresponding frozen/query union. Keep the global selected chart, mask, windows and Used unchanged; do not charge the whole-stage owner product per component.
+
 **Scope erratum:** [actual all-H physical oriented anchor convention](U13-actual-old-all-H-physical-oriented-anchor-scope-erratum-dec31.md). Direct geometry formulas require pre-reindexed physical oriented initial sites; signed chart rows require the original native inverse signed transport and distinct stored lower positive base. Do not treat the all-H native geometry as populated by this packet.
 
 Source-only mathematical peer acceptance for the listed candidates. Native trust-zero replay applies only to the explicitly listed isolated roots and their proof-only source variants. None establishes an all-depth original physical law or updates an assessment.
