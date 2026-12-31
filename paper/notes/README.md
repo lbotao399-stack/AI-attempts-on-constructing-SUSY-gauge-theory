@@ -72,3 +72,8 @@ The [short derivation](first-alias-filter.tex) explains how one fixed soft first
 ## Conserved supercurrent and normalized local scalar flux
 
 The [two-page proof](flux-source.tex) follows the physical Haar lift, five-current transport, fixed-volume null quotient and exact nested-scalar Ward normalization. The conserved line is unique in the signed two-channel current space; the double scalar flux has positive coefficient and is normalized to one. Compile with [the wrapper](flux-source-check.tex). Independent scientific source review: [#2262](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2262).
+
+
+## Actual vacuum energy and the selection of the bare trajectory
+
+The [two-page proof](vacuum-selection.tex) presents the fixed-family local stress and weighted trace identity, actual first mixed trace contact, A/P quotient derivative, uniform deficit estimate and selected period sequence yielding zero physical vacuum energy. Compile with [the wrapper](vacuum-selection-check.tex). The complete joined source proof and review are archived in [#2263](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2263). Insert the selection before any increasing-schedule comparison.
