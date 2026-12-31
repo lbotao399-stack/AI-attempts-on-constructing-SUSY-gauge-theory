@@ -1,0 +1,10 @@
+ActualDiagonalHistoryRealPositiveSplit432.lean:120:68: warning: This simp argument is unused:
+  Pi.neg_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵m̵a̵p̵_̵m̵u̵l̵,̵m̵a̵p̵_̵s̵u̵b̵,̵C̵o̵m̵p̵l̵e̵x̵.̵c̵o̵n̵j̵_̵I̵,̵C̵o̵m̵p̵l̵e̵x̵.̵c̵o̵n̵j̵_̵n̵a̵t̵C̵a̵s̵t̵,̵h̵c̵,̵P̵i̵.̵n̵e̵g̵_̵a̵p̵p̵l̵y̵]̵[̲m̲a̲p̲_̲m̲u̲l̲,̲ ̲m̲a̲p̲_̲s̲u̲b̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲c̲o̲n̲j̲_̲I̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲c̲o̲n̲j̲_̲n̲a̲t̲C̲a̲s̲t̲,̲ ̲h̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualDiagonalHistoryPositiveSplit432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
