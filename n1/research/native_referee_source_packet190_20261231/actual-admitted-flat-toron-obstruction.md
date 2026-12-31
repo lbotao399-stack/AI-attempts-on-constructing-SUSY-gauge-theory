@@ -1,0 +1,26 @@
+# Actual admitted flat toron obstruction to deterministic transported low-row inference
+
+This is a deterministic original Wilson-overlap admissible configuration and ordinary auxiliary history sequence, NOT a counterexample under the original normalized physical probability π_m. It identifies why unweighted microscopic site inverse uniform integrability/weak plaquettes, even with true locality and phase-covariant smooth rows, cannot alone settle U08 independent-height physical low contribution.
+
+## 1. Generic local HS estimate loses physical volume
+
+Actual fixed held auxiliary row f has scalar path row sum <=E_N M^{3/2}, per-site cap E_N M^-5/2, with M=a_s/a, E_N=exp(N^{o(1)}). For inverse K_m and native low E, elementary path or row Cauchy gives
+ E_m||f K_m E||² <= (sum scalar row weights) Σ_x scalar weight_x E_m ||P_x K_m E||_HS²
+ <= C E_N² M³ sup_x E_m||P_x K_m E||².
+Even uniform O(1) local HS or o(1) for small native cutoff leaves a^-3 physical loss, worse than existing sharp a^-1. Actual gauge invariance kills untransported expected offdiagonal K K† entries (independent local site gauge rotations), but f contains covariant transports, so cross coordinate contraction becomes gauge-INVARIANT and not forced to vanish. Random gauge reorientation of f and K together preserves row inverse norm exactly. Need actual phase/momentum/observed source.
+
+## 2. Literal flat toron with AP near-mass charged mode
+
+Fix original physical period d and time mesh side n=d/a (actual cubic periodic gauge, AP spin in time). Let all spatial links identity, constant fundamental time link U_4=diag(e^{iθ},e^{-iθ}). All plaquettes identity, collar/admissibility satisfied, native Wilson H_W² gap at least1 in this flat Fourier setting. In complex adjoint color charged ± root components, time adjoint shifts +/−2θ. Choose
+ 2θ=−π/n+δ, δ=2m=2a rho,
+and time AP Fourier momentum p_4=π/n, spatial p=0, color +. Opposite color/negative AP momentum gives q_4=−δ. Effective covariant q_4=p_4+2θ=δ. With only this axis nonzero, free Wilson w=−cosδ, omega=1, actual half-overlap D=(I+X/omega)/2, so native c²=(1−cosδ)/2=sin²(δ/2)~m². True K_m singular-square (1−c²)/(c²+m²(1−c²))~1/(2m²). Native block complete spin/color partners actual; no unphysical diagonal operator. Remaining Fourier momenta are the usual shifted lattice grid with distance >=c/n from effective zero except these fixed charged modes. Consequently their inverse-square trace per site tends free 4χ_nat (Riemann sum with 4D integrable |q|^-2); exceptional fixed number nearzero modes contribute O(1/(m²V_b))=O(a²/rho²)→0. Deterministic local site HS density uniformly bounded and native low tail uniformly integrable exactly as previous source, though there is a physical near-mass mode. All local curvature tests trivially good.
+
+## 3. Actual smooth auxiliary row phase aligns
+
+Choose deterministic ordinary fresh gauge noises E=I and true minimizing predictor on this flat field (in support of actual ordinary law; singleton measure zero). Local rooted frames exact flat parallel transports, bond samples coincide with straight root transport, coarse links constant with holonomy accumulated by L; repairs/clips inactive. Actual auxiliary B_s scalar box convolution and adjoint path transport therefore act on normalized charged plane wave ψ(x)=V_b^-1/2 exp(i p x) e_+⊗spin as
+ (B_s ψ)(y)= exp(½Σ z_j) M^{3/2} V_b^-1/2 exp(i p M y) h_M(q)^4 e_+⊗spin,
+up to retained fixed root phase/AP sign (unit modulus). Gauge-covariant transport from fine endpoint to parent root multiplies effective shift in the same convention as native covariant shift. Centered box factor h_M and fourth power literal original stationary comparison; M q=Mδ=2 a_s rho→0, so h_M(q)→1. Thus some fixed charge-resolved output row f of actual auxiliary B_s has |fψ| comparable exp(½Σz) sqrt(a) at fixed a_s,d (constants a_s^{3/2}/d²). Its native low inverse norm is bounded below
+ ||f K_m E_{c near m}||² >= c exp(Σ z_j) a/m² = c exp(Σz)/(a rho²).
+Original real fitted wave product and inverse are exp(N^o(1)), far too small to cancel rho^-2. Hence even literal smooth row in coherent admitted flat history with all path/packet tests weak can exhibit large near-mass inverse overlap while local site inverse susceptibility stays asymptotically free. For a suitable charged/spin opposite-Weyl partner row, native centered odd K_m block magnitude ~1/(2m) at δ=2m (K0=−i gamma4 cot(δ/2), K_m=K0(I+mK0)^-1), so a low independent c=d external cell has scale exp(Σz) a/m (and fractional weight (c/a)^p yields rho^{p−1} for p<1). This last cell observation uses physical C row partner and only the charged mode at that c; norm obstruction already sufficient without it.
+
+This is NOT a physical probability counterexample: exact flat toron/noise history has zero probability and its neighborhoods may be strongly suppressed by original Pf/gauge law. Each finite cutoff has positive m density on admitted field; deterministic weak local and row-coherence estimates alone do not bound that probability. Need actual holonomy/spectral near-mass distribution or fixed old same-law positive projected source. In particular actual local inverse uniform integrability and B1 good-path/row norm renewal cannot imply physical native low Gram or U08 weighted sharp tail by themselves. No score.

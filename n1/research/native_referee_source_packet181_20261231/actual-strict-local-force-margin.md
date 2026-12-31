@@ -1,0 +1,22 @@
+# Actual subthreshold local predictor and stochastic force strict gradient margin (Dec31)
+
+Combines the mutual-accepted actual prescribed cutoff weighted predictor balance and near-harmonic raw cutoff gap, and mutual-accepted true coarse Wilson force filtered fine derivative receiver plus exact directional chord-noise tilt. This is uniform one-step local deterministic coercivity below the raw action threshold, not a claim about probability of such a packet.
+
+Fix A_*<9π²/8 (actual Wilson normalization), fixed L,J,τ>σ², true compact cutoff χ in actual lifted region, transition radius R, local η weak cap on a sufficiently large true finite halo chosen for each fixed filter accuracy. Use f=χF, D=||∇_A f||, B=B_R covering actual cutoff boundary, Δχ=Σ coarse χ² r(Q)²−Σ fine χ² r(U)² (chord difference), J=d_Q*[χ² sinc(F_Q)F_Q]. Assume actual raw halo Wilson action ≤A_* (including all paths needed by local interpolation). All constants independent R/period. For some fixed sufficiently small a>0, there exist γ>0,C,η0>0,R0 such that on these weak cutoff packets with η≤η0,R≥R0,
+   Δχ + a||J||² ≤ −γ D² + C B².
+In local-only weak formulation the required finite halo can be fixed once these constants and A_* are selected. Global weak exact filter variant avoids that detail.
+
+Proof of uniform existence: For every fixed precision ε>0 earlier actual filtered deterministic balance and exact J bound give
+ Δχ+a||J||² ≤ −c||∆ f||²−c'||d G||²−c'||d*G||² +(Cε+C_ε√η)D²+C B(D+B)
+with fixed c,c'>0 independent ε and η, by choosing a small enough to absorb at most half of ∆² and d*G² coefficients. The cutoff commutator/force constants are uniform for fixed τ and finite filter approximations with uniform weighted moments. Constants C in B term may be enlarged for fixed ε, without affecting argument.
+
+If there is no uniform strict inequality, then for each integer n choose admissible η_n→0,R_n→∞, cutoff/actual raw field with Wilson halo≤A_* and
+ Δχ_n+a||J_n||² > −D_n²/n + n B_n².
+Handles varying finite halo by requiring nth field weak on all radii of the first n filter approximations (if this fails for some finite halo, that very finite halo already gives the claimed uniform theorem; see logical quantifiers below). D_n>0 for large n: if D_n=0, displayed prior bound ≤C B_n², contradiction once n>C; if D_n=B_n=0, strict >0 likewise impossible. With one fixed ε, divide by D_n². The inequality n(B_n/D_n)²≤C_ε+ C(B_n/D_n)+C(B_n/D_n)² shows B_n/D_n→0. Then first fixed ε, η_n→0, followed by ε→0 implies ∆ f_n=o(D_n), dG_n,d*G_n=o(D_n); hence raw cutoff d f_n,d*f_n=o(D_n) by ||f_n−G_n||≤Cτ||∆f_n||. Scalar product rule gives χ raw dF,χ raw d*F=o(D_n). Actual cutoff near-harmonic gap from literal raw curvature gives liminf halo Wilson≥9π²/8, contradiction A_*.
+
+Quantifiers: local theorem asserts there EXISTS a finite halo radius h0 (dependent on A_* and fixed L,J,τ), then constants γ,C,η0,R0, uniform over packets weak and action-bounded on enlarged halo. Its negation lets choose nth counterexample weak/action-bounded on arbitrary radius h_n including all finite approximations among first n; thus the diagonal proof above is valid. Does not impose a physically growing halo in final theorem. If necessary choose η0 below actual chart weak cap. No compactness assertion on random physical configurations.
+
+Stochastic consequence: on actual ordinary good-noise event, exact directional MGF gives unchanged base coefficient λt Sχ(Q), force cost ≤(p λ² t cδ²/[2(1−b)])||J||², with b=pλcδ²||K||², plus true rank determinant/radial entropy. Recall S=½ chord Δ. Choose λ sufficiently small that p λ cδ²/(1−b)≤a (uniform small η,δ; actual fixed α can be chosen if canonical schedule allows). Then combined exponent obeys
+ λt Sχ(Q)+force penalty
+ ≤ λt Sχ(U_finer)−(λt γ/2)D² + (λt C/2) B².
+No per-depth mass inflation and strictly negative actual weighted derivative cost on subthreshold weak packets. Original positive-overlap bare auxiliary law permits normalized draws after measured fine word; target hard2 initial Pf pair separately scoped. Remaining true rank determinant entropy, backward support expansion, physical rare hard packet/repair probability, and link to low spinor renewal remain independent. No score.

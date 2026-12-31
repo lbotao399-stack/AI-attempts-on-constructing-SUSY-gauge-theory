@@ -7,6 +7,10 @@ The charges are given as in `Paper.Supersymmetry`, by matrix elements on the dom
 the charges are operators on the domain. Then `ChargeAlgebra` computes the anticommutators: in one factor the charge is replaced by the
 integral of the current over a large ball, and the other charge acts on the current. This file has definitions only.
 
+**`ChargeAlgebra` does not supply Step 30 (b).** `ChargeData.charge` and `ChargeData.flux_zero` ask for limits between all smooth vectors. The theory of the
+notes does not satisfy this: the norm of `S⁰(h R) Ω` grows with `R`. Step 28 has the limits only between words applied to the vacuum. The root theorem (#2202)
+takes another way, from the algebra of the variations of labels.
+
 Both statements are for the full domain of smooth vectors (`Regular`), hence before `Restriction`. The conclusions are about matrix elements, so
 they hold on each smaller domain too.
 -/
@@ -39,7 +43,8 @@ def IsBallAverage (h : ℕ → Test) : Prop :=
 /-- What the earlier steps have to supply for the algebra. `J α` is the label of the time component `S⁰_α` of the supercurrent. In `Paper.Supersymmetry` its
 field is `T.supercurrent z y 3 α`. -/
 structure ChargeData (o : Ops V) (T : Theory V) (Q Qstar : Fin 2 → T.domain →ₗ[ℂ] T.H) (J : Fin 2 → V) (X : V) (Y : Fin 2 → Fin 2 → V) (e : ℂ) : Prop where
-  /-- Step 28: the charges with their adjoints, as integrals of the current. This needs that the vacuum energy is zero, Step 30 (a). -/
+  /-- Step 28: the charges with their adjoints, as integrals of the current. This needs that the vacuum energy is zero, Step 30 (a).
+  For all smooth vectors this is more than Step 28 says, and it is not true for the theory of the notes. -/
   adjoint : ∀ α (ψ χ : T.domain), ⟪Qstar α ψ, (χ:T.H)⟫_ℂ = ⟪(ψ:T.H), Q α χ⟫_ℂ
   charge : ∀ α h, IsChargeSequence h → ∀ ψ χ : T.domain, Tendsto (fun R => ⟪(ψ:T.H), T.field (J α) (h R) χ⟫_ℂ) atTop (𝓝 ⟪(ψ:T.H), Q α χ⟫_ℂ)
   /-- Steps 28 and 29: translations, and a Weyl spinor. -/
@@ -52,15 +57,18 @@ structure ChargeData (o : Ops V) (T : Theory V) (Q Qstar : Fin 2 → T.domain �
   /-- Step 23 (b): the integral of `T₀₀` is the energy, and the derivatives in `X` have no flux. One sequence of averages over balls is
   enough, and the other components of the momentum are not needed. -/
   energy : ∃ h, IsBallAverage h ∧ ∀ ψ χ : T.domain, Tendsto (fun R => ⟪(ψ:T.H), T.field X (h R) χ⟫_ℂ) atTop (𝓝 (4 * ⟪(ψ:T.H), T.momentum 3 χ⟫_ℂ))
-  /-- Steps 27 (a) and 29: the charges act on the current itself. The result `Y α β` is a derivative without flux. -/
+  /-- Steps 27 (a) and 29: the charges act on the current itself. The result `Y α β` is a derivative without flux
+  (`flux_zero`; again for all smooth vectors, which is more than the notes have). -/
   action_zero : ∀ α β (f g : Test) (ψ χ : T.domain), (∀ x, g x = conj (f x)) →
     ⟪Qstar α ψ, (T.field (J β) f χ : T.H)⟫_ℂ + ⟪(T.field (o.star (J β)) g ψ : T.H), Q α χ⟫_ℂ = ⟪(ψ:T.H), T.field (Y α β) f χ⟫_ℂ
   flux_zero : ∀ α β, ∃ h, IsBallAverage h ∧ ∀ ψ χ : T.domain, Tendsto (fun R => ⟪(ψ:T.H), T.field (Y α β) (h R) χ⟫_ℂ) atTop (𝓝 0)
 
 /-- **R7. The algebra** (Step 30 (b)), in the form of `Paper.Supersymmetry`: the clauses `algebra`, `algebra_zero` and `vacuum`.
 
+A theorem about `ChargeData`. The theory of the notes does not satisfy `ChargeData.charge`, so this does not supply Step 30 (b).
+
 There is no hypothesis `e = 0`. By `charge`, `action` and `energy` the numbers `e * ∫ h R` converge. Here `∫ h R` is `∫ b` times an average of `(r+1)³`, so
-these numbers are all zero. Step 30 (a) is used for `charge` (Step 28), not again here. All components of the momentum follow from the energy, because the charges are spinors. -/
+these numbers are all zero, if `∫ b ≠ 0`. Step 30 (a) is used for `charge` (Step 28), not again here. All components of the momentum follow from the energy, because the charges are spinors. -/
 def ChargeAlgebra : Prop :=
   ∀ (V : Type) [AddCommGroup V] [Module ℂ V] (o : Ops V) (T : Theory V), Wightman o T → Regular T →
     ∀ (Q Qstar : Fin 2 → T.domain →ₗ[ℂ] T.H) (J : Fin 2 → V) (X : V) (Y : Fin 2 → Fin 2 → V) (e : ℂ), ChargeData o T Q Qstar J X Y e →
