@@ -43,7 +43,10 @@ with the existing input and retains the full conclusion below.
 
 [`CloverTrials.construct`](ChargeLimit/CloverTarget.lean) permits
 the [oriented four-loop current](CLOVER.md) in this same test.
-It requires an additional two-point comparison for the one
+[The auxiliary equation theorem](EQUATIONS.md) also permits the
+symmetric two-link variation and clover gluino shift, with both
+equation coefficients running, in this same separated reading.
+The current replacement requires an additional two-point comparison for the one
 auxiliary insertion, at fixed profiles. The bare current coefficients
 may depend on the cutoff. All other hypotheses and conclusions,
 including the almost-everywhere assertion, are retained. For

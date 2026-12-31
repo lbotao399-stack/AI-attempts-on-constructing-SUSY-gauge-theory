@@ -509,6 +509,10 @@ INPUTS = (
     "ChargeLimit.Stability.Port.budget",
     "ChargeLimit.Stability.Port.Guard",
     "ChargeLimit.Stability.Measured",
+    "ChargeLimit.Equation.linkRow",
+    "ChargeLimit.Equation.spinRow",
+    "ChargeLimit.Equation.Test",
+    "ChargeLimit.Equation.Small",
 )
 
 

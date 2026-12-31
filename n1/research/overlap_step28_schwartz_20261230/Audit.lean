@@ -1493,6 +1493,30 @@ open ChargeLimit.Physical
 #check ChargeLimit.Stability.Port.compare
 #check ChargeLimit.Stability.measured_criterion
 #check ChargeLimit.Stability.Measured.construct
+#check ChargeLimit.Equation.haar_slope
+#check ChargeLimit.Equation.transport
+#check ChargeLimit.Equation.oriented
+#check ChargeLimit.Equation.right_slope
+#check ChargeLimit.Equation.dirac_left
+#check ChargeLimit.Equation.kernel_skew
+#check ChargeLimit.Equation.undivided
+#check ChargeLimit.Equation.force_left
+#check ChargeLimit.Equation.raw_slope
+#check ChargeLimit.Equation.coefficient
+#check ChargeLimit.Equation.links
+#check ChargeLimit.Equation.shift_rule
+#check ChargeLimit.Equation.link_rule
+#check ChargeLimit.Equation.square_fixed
+#check ChargeLimit.Equation.incoming_null
+#check ChargeLimit.Equation.link_half
+#check ChargeLimit.Equation.separate
+#check ChargeLimit.Equation.profile
+#check ChargeLimit.Equation.change
+#check ChargeLimit.Equation.reading_eq
+#check ChargeLimit.Equation.limit
+#check ChargeLimit.Equation.signal_eq
+#check ChargeLimit.Equation.transfer
+#check ChargeLimit.Equation.fitted_orders
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -2969,6 +2993,30 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Stability.Port.compare
 #print axioms ChargeLimit.Stability.measured_criterion
 #print axioms ChargeLimit.Stability.Measured.construct
+#print axioms ChargeLimit.Equation.haar_slope
+#print axioms ChargeLimit.Equation.transport
+#print axioms ChargeLimit.Equation.oriented
+#print axioms ChargeLimit.Equation.right_slope
+#print axioms ChargeLimit.Equation.dirac_left
+#print axioms ChargeLimit.Equation.kernel_skew
+#print axioms ChargeLimit.Equation.undivided
+#print axioms ChargeLimit.Equation.force_left
+#print axioms ChargeLimit.Equation.raw_slope
+#print axioms ChargeLimit.Equation.coefficient
+#print axioms ChargeLimit.Equation.links
+#print axioms ChargeLimit.Equation.shift_rule
+#print axioms ChargeLimit.Equation.link_rule
+#print axioms ChargeLimit.Equation.square_fixed
+#print axioms ChargeLimit.Equation.incoming_null
+#print axioms ChargeLimit.Equation.link_half
+#print axioms ChargeLimit.Equation.separate
+#print axioms ChargeLimit.Equation.profile
+#print axioms ChargeLimit.Equation.change
+#print axioms ChargeLimit.Equation.reading_eq
+#print axioms ChargeLimit.Equation.limit
+#print axioms ChargeLimit.Equation.signal_eq
+#print axioms ChargeLimit.Equation.transfer
+#print axioms ChargeLimit.Equation.fitted_orders
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -3498,5 +3546,9 @@ run_cmd do
   checkInput env `ChargeLimit.Stability.Port.budget true
   checkInput env `ChargeLimit.Stability.Port.Guard true
   checkInput env `ChargeLimit.Stability.Measured true
+  checkInput env `ChargeLimit.Equation.linkRow true
+  checkInput env `ChargeLimit.Equation.spinRow true
+  checkInput env `ChargeLimit.Equation.Test true
+  checkInput env `ChargeLimit.Equation.Small true
 
 end ChargeLimitAudit

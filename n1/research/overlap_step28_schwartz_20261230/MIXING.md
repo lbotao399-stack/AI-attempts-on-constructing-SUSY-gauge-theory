@@ -87,6 +87,10 @@ pair comparison and auxiliary smallness. Since $B/A\to0$, a nonzero
 limiting slope [forces](ChargeLimit/MixingGrowth.lean)
 $|c_S/c_T|\to\infty$ in both tested components.
 
+[The two-link version](EQUATIONS.md) tests the same fitted
+current using the symmetric gauge and clover gluino equations
+with arbitrary chiral coefficients.
+
 The reductions isolate the comparison, signed limit and smallness
 estimates that remain to be proved for an actual sequence.
 Conservation alone does not establish the vacuum test, the single

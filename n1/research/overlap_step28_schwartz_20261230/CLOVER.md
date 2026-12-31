@@ -64,7 +64,10 @@ The theorem `contacts` retains every spectator contact. In particular,
 the density is the same in both readings and the equality uses no
 estimate on an inverse Pfaffian. This is the current substitution of
 Step 25. Changing the gluino shift or averaging the two link variations
-in a separate equation row is a different operation.
+in a separate equation row is a different operation. The
+[auxiliary equation theorem](EQUATIONS.md) covers that change,
+including its finite contact correction and exact equality of the
+ordered breaking measurements at fixed current.
 
 ## Comparing fixed profiles
 
