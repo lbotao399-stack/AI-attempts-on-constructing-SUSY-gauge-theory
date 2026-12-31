@@ -27,3 +27,12 @@ The [two-page proof fragment](free-sector-source.tex) gives the original running
 ## Compound first gauge block
 
 The [two-page proposition](compound-gauge.tex) gives the exact hard-two/ordinary soft norm completion, the actual rough seed energy estimate, selected Gaussian precision and tag-independent Haar/determinant scalar. The proof uses the fine Wilson action with the actual two-link intermediate gauge field. Compile with [the wrapper](compound-gauge-check.tex). The occupied fermion transfer belongs to the subsequent proof. Supporting source: [#2236](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2236).
+
+
+## First occupied output and continuation
+
+The [two-page proposition](first-output-fit.tex) gives the actual fitted wave, periodic gauge response, short moments and single physical scalar reset on the compound first output, followed by the ordinary modified metric and stationary estimates. Compile with [the wrapper](first-output-fit-check.tex). Source proofs: [#2244](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2244), [#2245](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2245).
+
+## Regular occupied-band symbol
+
+The [short derivation](occupied-band.tex) explicitly cancels the principal complex bilinear pole and recovers the full projection, including its zero-momentum limit and derivative. The scalar Clifford identity holds at the full complex zero set of the denominator D. Seven exact native identities are archived in [#2245](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2245). Compile with [the wrapper](occupied-band-check.tex).
