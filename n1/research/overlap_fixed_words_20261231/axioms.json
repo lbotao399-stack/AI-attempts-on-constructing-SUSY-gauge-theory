@@ -1,0 +1,447 @@
+{
+  "FixedWords.Basis.each": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.Geometry.facts_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.Price.add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.Price.smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.Price.zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.Windows.sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.ZeroRest.on_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.board_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.bounded_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.bounded_limits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.box_limits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.capacity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.cell_limit_at_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.chain_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.cmp_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.compare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.contact_N": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.converges_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.cut_core": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.cut_time": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.each_filling": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.existence_of_massless_averaged_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.existence_of_massless_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.existence_of_open_averaged_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.existence_of_open_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.far_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.far_generators": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.far_limits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.final_of_massless_averaged_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.final_of_massless_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.final_of_open_averaged_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.final_of_open_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.finish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.flux_formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.generate_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.generating": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.geometry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.gram_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.gram_generators": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.grid_count": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.involution_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.involution_from_null": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.kernel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.label_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.limit_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.limit_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.magnetic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.many_N": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.mass_N": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.mesh_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.mixed_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.near_box": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.near_fields": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.near_generators": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.null_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.null_from_parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.on_programme": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.pair_cells": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.period_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.periodic_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.plain_ball": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.planes_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.positive_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.positive_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.positivity_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.price_A": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.price_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.price_gen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.readings": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.real_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.realize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.reflection_N": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.reverse_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.rotations_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.selection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.slabs_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.smooth_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.spin_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.theories": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.time_kernel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.translations_A": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.val_move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.window_limits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.window_limits_open": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.window_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.windows_A": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.windows_of_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FixedWords.word_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
