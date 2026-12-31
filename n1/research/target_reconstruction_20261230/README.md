@@ -32,16 +32,33 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `RightAnglesFromPeriods` (`Statements/PeriodicLimit.lean`) | correlations at fixed periods with one estimate for many separated fields, and their limit, give `RightAngles` with the energy bounds | 15, 18(b), 20 | `TargetReconstruction/PeriodicLimit.lean` |
 | `FirstFromCutoff`, `TurnsFromCutoff` (`Statements/Cutoff.lean`) | ten of the fourteen clauses on the correlations at a fixed period follow from finite identities at each cutoff and the convergence | 14, 15, 17 | `TargetReconstruction/Cutoff.lean` |
 | `TargetCutoffs`, `TargetSiteFields`, `BoxWords` (`Statements/TargetCutoffs.lean`) | the lattice of `Paper.Target` itself satisfies the finite identities, so seven clauses follow after the limit; `rotation`, `limit`, `positive`, `many` stay open | 14, 15, 17 | `TargetReconstruction/TargetCutoffs.lean` |
+| `ConvergesFromCutoffs`, `RootFromOneLattice` (`Statements/OneLattice.lean`) | the convergence in `LatticeLimit` follows from the limits of smeared words on the lattice of `Paper.Target`; `Paper.SuperYangMills` follows from inputs with one lattice | 14–16 | `TargetReconstruction/OneLattice.lean` |
+| `SectionFixing`, `FieldsFromRaw` (`Statements/LabelSection.lean`) | one choice of raw labels keeps the target fields exact at each cutoff and respects the right angles and the reflection at each period; the raw fields (`RawFields`) are an input | 14, 17, 18 | `TargetReconstruction/LabelSection/Compose.lean` |
+| `FromOneSite`, `Difference` (`Statements/OneSite.lean`) | a field at one site gives fields at all sites, in exactly one way; a lattice difference of a field is a difference of the test function | 14 | `TargetReconstruction/OneSite/` |
+| `LimitsFromBounds`, `RootFromBounds` (`Statements/LimitsFromBounds.lean`) | the convergence of all words at the cutoffs and at the periods follows from bounds, along subsequences; `Paper.SuperYangMills` from `BoundInputs`, which asks for no limit; the bounds and the laws of the limits are inputs | 14, 15 | `TargetReconstruction/LimitsFromBounds.lean` |
+| `TurnExpectation`, `RotationFromDefect`, `DefectAtSites`, `TargetDefect` (`Statements/TurnDefect.lean`) | on the lattice of `Paper.Target` the right angles hold in the limit if words with one defect tend to zero; the defect of the target fields is explicit; the estimate stays open | 17 | `TargetReconstruction/TurnDefect.lean` |
 | `PositiveFromTwo`, `PositiveFromApproximate` (`Statements/Auxiliary.lean`) | the clause `positive` at a fixed period from the exact positivity of a second integral (`AuxiliaryPositive`) and the comparison with it (`Compared`); both stay hypotheses | 5, 18 | `TargetReconstruction/Auxiliary/Two.lean`, `Limit.lean` |
 | `AverageFromRight`, `RootFromRight` (`Statements/RightInputs.lean`) | `Paper.SuperYangMills` follows from inputs with the right angles only and a stress tensor | 17, 19(b), 30(a) | `TargetReconstruction/RightInputs.lean` |
 | `StressFromCurrent`, `RootFromCurrent` (`Statements/CurrentInputs.lean`) | the stress tensor is the variation of the supercurrent; `Paper.SuperYangMills` follows from inputs without a separate stress tensor | 17, 26(a), 27(a) | `TargetReconstruction/CurrentInputs.lean` |
 | `GeneratorOfRot`, `RootFromPeriods` (`Statements/Generator.lean`, `Statements/PeriodicInputs.lean`) | `Paper.SuperYangMills` follows from the correlations at fixed periods and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/Generator.lean`, `TargetReconstruction/PeriodicInputs.lean` |
 | `PointsFromWords`, `LabelsFromPeriods`, `RootFromWords` (`Statements/PointsFromWords.lean`, `Statements/LabelsFromPeriods.lean`) | `Paper.SuperYangMills` follows from the smeared correlations at fixed periods, their translation law and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/PointsFromWords.lean`, `TargetReconstruction/LabelsFromStress.lean`, `TargetReconstruction/PeriodicLimit.lean`, `TargetReconstruction/WordInputs.lean` |
+| `MomentumFromLower` (`Statements/MomentumFromLower.lean`) | the smeared translation law for all labels follows from the law for a subspace of labels and an approximation property of that subspace | 17 | `TargetReconstruction/MomentumFromLower.lean` |
+| `AlgebraFromLower` (`Statements/AlgebraFromLower.lean`) | the algebra of the two variations for all labels follows from the algebra for a subspace of labels, the approximation property of that subspace and the flux for all labels | 23(a), 27(a), 30(b) | `TargetReconstruction/AlgebraFromLower.lean` |
+| `NullFromLower` (`Statements/NullFromLower.lean`) | a field that is zero beside words of a subspace of labels is zero beside all words, by the approximation property of that subspace | – | `TargetReconstruction/NullFromLower.lean` |
+| `RootFromLower` (`Statements/LowerInputs.lean`), conditional | the target from `LowerInputs`: the exact laws beside finitely many labels and one density estimate | – | `TargetReconstruction/LowerInputs.lean` |
+| `RootFromOpen` (`Statements/OpenInputs.lean`), conditional | the target from `OpenInputs`, one list of what is left: bounds on the finite lattices, the laws of every limit, the exact laws beside finitely many labels | – | `TargetReconstruction/OpenInputs.lean` |
+| `BareArray`, `BareTurns`, `RotationFromReference`, `ReferenceFromNull`; `RootFromBare`, conditional (`Statements/BareLabels.lean`) | polynomials in the links and the gluino give the lattice fields of `OpenInputs`; they turn exactly by right angles on each lattice, so the clause on right angles follows from one comparison, which stays open | 14, 17 | `TargetReconstruction/BareLabels.lean` |
 | `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | `TargetReconstruction/Root.lean` |
 | `SectorWard`, `InputsFromWard` (`Statements/WardInputs.lean`) | the clauses on the charges in `Inputs` follow from one Ward identity for the Euclidean correlations of the average and the limits of the currents | 21(b), 27–29 | `TargetReconstruction/WardInputs.lean` |
 | `WardFromFlux` (`Statements/FluxInputs.lean`) | the Ward identity and the limits of the currents in `WardInputs` follow from the flux around one field and one vacuum value | 27(a), 28, 30(a) | `TargetReconstruction/FluxInputs.lean` |
 | `UpperVacuum` (`Statements/AverageInputs.lean`) | the vacuum value in `FluxInputs` is zero if the vacuum energy density is not positive | 30(a) | `TargetReconstruction/AverageInputs/Vacuum.lean` |
 | `InteractionFromAverage`, `InteractionFromPair`, `RootFromAverage` (`Statements/AverageInputs.lean`) | two estimates on the average give the interaction in almost every sector | 22 | `TargetReconstruction/AverageInputs.lean` |
+| `Energy.Selection`, `RootFromEnergy` (`Statements/EnergyInputs.lean`) | the vacuum energy density vanishes for almost every coupling along chosen periods, from estimates of two partition functions; so these estimates and a tie to the other data replace the clause `flux.vacuum` of `WordInputs` | 30(a) | `TargetReconstruction/Energy.lean` |
+| `RootFromEnergyBounds` (`Statements/EnergyOnLattice.lean`), conditional | the target from `EnergyBoundInputs`: `OpenInputs` with the vacuum energy taken from the two partition functions of the lattice of `Paper.Target`; no estimate on the growth of the energy is asked | 30(a), only the choice of the couplings, periods and cutoffs | `TargetReconstruction/EnergyOnLattice.lean` |
+| `ReflectionFromComparison`; `RootFromRemaining`, conditional (`Statements/Remaining.lean`) | one list of what is left: the numbers `mix`, `ref`, the two partition functions, and the comparison with the auxiliary integral in place of the clauses `rotation`, `flux.vacuum`, `reflection` | none finished; the closed part of 5, 18 | `TargetReconstruction/Remaining.lean`, `Remaining/Positive.lean` |
+| `Energy.SelectionNoGrowth` (`Statements/EnergySlope.lean`) | closed: cutoffs and periods chosen before the coupling, such that for almost every coupling the energies tend to zero and the deficits stay bounded along a subsequence. Port of #2368 (Guo Shaoyang) | 30(a), the same part | `TargetReconstruction/Energy/Slope/` |
+| `RootFromEnergyNoGrowth` (`Statements/EnergySlope.lean`), conditional | the target from `EnergyInputsNoGrowth`: as `RootFromEnergy`, with one comparison of two adjacent boxes in place of the growth estimate | as above | `TargetReconstruction/EnergyOnLattice.lean` |
+| `partitionP_nonneg` (`TargetReconstruction/Twisted/Nonneg.lean`) | the partition function with one unit of flux and a periodic gluino is not negative, on every lattice, at every bare coupling and for every cutoff of `Paper.Target` | 3, for the vacuum energy | `TargetReconstruction/Twisted/Nonneg.lean` |
 
 ## Compiling
 
@@ -335,6 +352,48 @@ The invariance of the expectation value under one lattice step is the theorem `e
 That the expectation value is defined and normalized is `Paper.step03` of #1639 (`formal/overlay/Paper/Step03.lean` at `e427e0ca5`). It is not on main, so `LEAN_PATH` needs the objects of `Paper.Step03` and its imports from that branch.
 To compile it: `compile.py` with the module name `TargetReconstruction.TargetCutoffs` after `OUT` (46 modules).
 
+## `RootFromOneLattice`: the target from correlations on one lattice
+
+```lean
+theorem TargetReconstruction.convergesFromCutoffs : ConvergesFromCutoffs
+theorem TargetReconstruction.rootFromOneLattice : RootFromOneLattice
+theorem TargetReconstruction.superYangMills_of_oneLatticeInputs (X : OneLatticeInputs) : Paper.SuperYangMills
+```
+
+`OneLatticeInputs` is `WordInputs` with one lattice: the correlations at the periods are limits of the lattice fields of `Paper.Target` itself. Seven clauses of `PeriodicLaws` and the clause `converges` of `LatticeLimit` are theorems then. In exchange the estimates and the convergence at a fixed period are asked for this lattice and not for the lattice of the notes.
+
+`ConvergesFromCutoffs` says that the lattice correlations converge for each test function of all points with decreasing times, first in the cutoff and then in the period. The proof has four parts, in `TargetReconstruction/OneLattice/`:
+
+1. *Bounds* (`Bound`). A sequence of continuous multilinear forms on test functions that is bounded at each argument has one bound by a product of seminorms (Baire).
+2. *Limits* (`Limit`). Continuous linear forms that converge for each product of test functions converge for each test function, and the limit is continuous. This uses 1 and the kernel theorem with values in the convergent sequences.
+3. *Partition* (`Partition`). Near a compact set of points with decreasing times, one is a finite sum of products of cutoff functions with decreasing times.
+4. *Assembly* (`Assembly*`). For the forms `P ↦ latticeCorrelation (χ P)` with a product `χ` of 3, `boxWords` gives the values on products. Part 2 is used for the cutoff at each long period and then for the period.
+
+The clause `bounded` of `LatticeLimit` does not follow and stays an input. `OneLatticeInputs` has no proof here, so the last theorem is conditional. It is an exchange of inputs, and no step is finished by it.
+
+To compile it: `compile.py` with the module name `TargetReconstruction.OneLattice` after `OUT`; `LEAN_PATH` as for `TargetCutoffs`.
+
+## `RotationFromDefect`: right angles on the lattice of the target
+
+```lean
+theorem TargetReconstruction.turnExpectation : TurnExpectation
+theorem TargetReconstruction.rotationFromDefect : RotationFromDefect
+theorem TargetReconstruction.defectAtSites : DefectAtSites
+theorem TargetReconstruction.targetDefect : TargetDefect
+```
+
+All four are closed. They separate the exact part of the clause `TurnLaws.rotation` from the part that has to be estimated.
+
+1. `TurnExpectation`: a turn of the links and the gluino by a right angle in a coordinate plane keeps the expectation value of `Paper.Target`, for each function and for each number of sites.
+2. `RotationFromDefect`: the *defect* of a field is the field with the turned label minus the turned field. If each word with one defect tends to zero with the cutoff (`DefectsVanish`), the limits are invariant under all right angles.
+3. `DefectAtSites`: the defect of a smeared field is the sum of the defects at the sites.
+4. `TargetDefect`: for the target labels the defect is the commutator of `Z` with the turn, and `Z` times the difference of two plaquettes at one corner. It is not assumed that `Z` commutes with the turns.
+
+`DefectsVanish` is an estimate. It is not proved here, so Step 17 is not finished by this. Only words with separate supports occur in it, and no rate is asked.
+
+A turn is a reflection after an exchange of two axes. The invariance under both is proved in the packets 109 and 112, and the action on the fine links in 110. `compile.py` reads these files in `n1/research/native_referee_source_packet{108,109,110,112}_20261230`; nothing is copied.
+To compile it: `compile.py` with the module name `TargetReconstruction.TurnDefect` after `OUT`; `LEAN_PATH` as for `TargetCutoffs`, and with `Paper.Symmetry`, `Paper.Bilinear`, `Paper.Average`, `Paper.Positivity` of the same branch.
+
 ## `PeriodicInputs`: the target from the correlations at fixed periods and the supercurrent
 
 ```lean
@@ -369,6 +428,143 @@ theorem TargetReconstruction.superYangMills_of_wordInputs (X : WordInputs) : Pap
 
 `WordInputs` has no proof here, so the last theorem is conditional. It is an exchange of inputs, and no step is finished by it. A proof of `WordInputs` must not use the smoothness of the functions, the cone or the rotations by other angles.
 
+## `MomentumFromLower`: the translation law from the lowest labels
+
+```lean
+theorem TargetReconstruction.momentumFromLower : MomentumFromLower
+```
+
+The clause `WordLaws.momentum` is asked for all labels. Let `M` be a subspace of labels. If the law holds for words with labels in `M` (`MomentumOn`), and every field can be approximated by words with labels in `M` near its support, beside any finite list of other words (`Approximated`), the law holds for all labels.
+
+* The sum of the derivatives of all fields of a word is zero, because the correlations at the periods are translation invariant.
+* For labels in `M` the flux around a word is the sum of the derivatives of its fields.
+* This identity passes to one field with any label, and then to the other fields one by one.
+
+Both hypotheses are open for the fields of the notes. `Approximated` is the hard estimate, and for `M = ⊤` it is trivial and nothing is gained. So the theorem is conditional, and no step is finished by it.
+
+## `AlgebraFromLower`: the algebra from the lowest labels
+
+```lean
+theorem TargetReconstruction.algebraFromLower : AlgebraFromLower
+```
+
+The clauses `LabelLaws.algebra` and `LabelLaws.algebra_zero` are asked for all labels. Let `M` be a subspace of labels. If both relations hold for a field with a label in `M` beside other fields with labels in `M` (`AlgebraOn`), and every field can be approximated by words with labels in `M` near its support (`Approximated`), both relations hold for all labels.
+
+* The flux of a current through a small box gives its flux through a smooth surface around a word: the variation of the word.
+* Two nested surfaces, in both orders, give the sum of the two variations of one field at a time. The terms with variations at two different fields cancel.
+* The derivative of the word is moved to the other fields by translation invariance. Then no operation acts on the word inside the surfaces, and `Approximated` replaces one field by words with labels in `M`.
+
+The hypotheses are open for the fields of the notes. The flux clause is used for all labels and stays an estimate of its own. For `M = ⊤` nothing is gained. So the theorem is conditional, and no step is finished by it.
+
+## `LowerInputs`: the exact laws beside finitely many labels
+
+```lean
+theorem TargetReconstruction.nullFromLower : NullFromLower
+theorem TargetReconstruction.superYangMills_of_lowerInputs : Nonempty LowerInputs → Paper.SuperYangMills
+```
+
+`LowerInputs` is `WordInputs` with a finite-dimensional space `M` of labels. Seven clauses that `WordInputs` asks beside all labels (the translation law, the algebra in two clauses, the conservation of the supercurrent, the two variations of the bilinears, the curl in the variation of the supercurrent) are asked beside words of `M` only, together with one estimate, `Approximated W M`.
+
+* It is an exchange, and no step is finished by it: neither the laws on `M` nor `Approximated` is proved for the fields of the notes.
+* The flux of the supercurrent and of the angular current (`flux.flux`, `variation.spin`) stay clauses for all labels.
+
+## `LabelSection` and `OneSite`: labels and fields of the target lattice
+
+`OneLatticeInputs` asks two things of the same lattice fields: the target labels give the fields of `Paper.Target` exactly at each cutoff, and the right angles and the reflection hold at each period with the operations of `V`. #2339 noted that an arbitrary equivariant choice of raw labels does not give both. `SectionFixing` gives a choice that does: the average over the finite group of a section that already fixes the target labels. It assumes that the span of the target labels is stable and that none of them vanishes in infinite volume. `FieldsFromRaw` applies this to the fields and correlations. The structure `RawFields` is a hypothesis; nobody has proved in Lean that the lattice satisfies it.
+
+`FromOneSite` carries a tame field with the right parity from the site `0` to the whole torus. `Difference` is the exact lattice form of the clause `laws.derivative`; the limit is not treated.
+
+To compile: `compile.py` with the module names `TargetReconstruction.LabelSection.Compose`, `TargetReconstruction.OneSite.Extend`, `TargetReconstruction.OneSite.Difference` after `OUT`.
+
+## `LimitsFromBounds`: no input asks for a limit
+
+`OneLatticeInputs` and `RawFields` contain two convergences: of the words at a fixed period when the cutoff is removed, and of the limits when the period grows. `LimitsFromBounds` says that both hold along subsequences if the words at each fixed period are bounded in the cutoff and the limits satisfy the clauses `rotation`, `reflection` and `many`. One sequence of cutoffs serves all periods. The statement is closed and proved.
+
+`BoundInputs` therefore asks for bounds only, and asks for the laws of whatever limits the subsequences give. Its clauses are unproved inputs, so `RootFromBounds` is conditional. It follows from `LimitsFromBounds`, `FieldsFromRaw` and `RootFromOneLattice`. #2321 and #2358 treat the same steps for the correlations of the target fields alone.
+
+The proof is in `Bounds/`; `Nodes.lean` has the six statements and `Compose.lean` puts them together.
+
+1. *One subsequence* (`Diagonal*`). Values that are linear and continuous in each test function and bounded for each word have one bound by seminorms (Baire). So convergence on a countable dense set of words is enough, and a diagonal sequence gives it.
+2. *Supports* (`Support`). Countably many systems of supports are enough, and supports that are disjoint in space are separate on every large torus.
+3. *Finite cutoff* (`Array`). The values of a word are linear in each entry and continuous in each test function.
+4. *Labels* (`Enlarge*`). The raw labels carry only the right angles. They are the image of labels on which the whole spin group acts, and the correlations are pulled back to these.
+5. *Laws* (`Laws`). The pulled back limits satisfy `PeriodicLaws`. The clauses `rotation`, `reflection` and `many` are hypotheses; the others hold at each cutoff.
+6. *Bound at the periods* (`Wall`). The chessboard estimate bounds words whose fields lie inside cells. Any fields with disjoint supports are cut into small pieces, and the grid is moved so that no piece meets a wall.
+
+No step uses the cone, rotations in infinite volume or a value of the vacuum energy.
+
+To compile: `compile.py` with the module name `TargetReconstruction.LimitsFromBounds` after `OUT`.
+
+## `OpenInputs`: one list of what is left
+
+```lean
+theorem TargetReconstruction.superYangMills_of_openInputs : Nonempty OpenInputs → Paper.SuperYangMills
+```
+
+`OpenInputs` joins `BoundInputs` and `LowerInputs`. The header of `Statements/OpenInputs.lean` has a table of all clauses: in words, beside which words they are asked, whether they are an estimate, a Ward identity or a choice, and the step of the paper.
+
+* No convergence is assumed, and no clause is about one limit only: the laws are asked for every limit of the cutoffs and of the periods.
+* The exact laws are asked beside words of a finite-dimensional space `M` of labels, with one estimate, `Approximated`. The data `M`, `δ`, `z`, `y`, `w`, `R`, `n` may depend on the limit.
+* It is conditional, and no step is finished by it: no clause is proved for the lattice fields.
+
+To compile: `compile.py` with the module name `TargetReconstruction.OpenInputs` after `OUT`; `LEAN_PATH` as for `TargetCutoffs`.
+
+## `EnergyInputs`: the vacuum energy from two partition functions
+
+```lean
+theorem TargetReconstruction.Energy.selection : Energy.Selection
+theorem TargetReconstruction.rootFromEnergy : RootFromEnergy
+theorem TargetReconstruction.superYangMills_of_energyInputs (X : EnergyInputs) : Paper.SuperYangMills
+theorem TargetReconstruction.nonempty_energyInputs_iff : Nonempty EnergyInputs ↔ Nonempty WordInputs
+```
+
+`WordInputs` asks that the vacuum energy density is at most zero (`flux.vacuum`). `EnergyInputs` replaces this clause by the estimates of the note `overlap_vacuum_energy_zero_dec26.md`. There the energy vanishes for almost every coupling in an interval, along chosen periods, by a comparison of two partition functions: in `Z_A` the gluino is antiperiodic on all axes; in `Z_P` it is periodic on all axes and the gauge field has one unit of magnetic flux.
+
+| Field of `EnergyInputs` | Step | In the paper |
+|---|---|---|
+| `good` (`Energy.Model.Good`): estimates of the two partition functions, uniform in period and cutoff, and the sign of the energy at large periods | 30(a) | yes, in the notes |
+| `tie` (`Energy.Model.Tie`): for almost every coupling the other data of `WordInputs` exist along the chosen periods, and their vacuum energy is a positive multiple of the limit of the energies of the model | 14–18, 20, 22, 23(a), 26–29 as in `WordInputs`; the multiple is the trace identity | yes, except 22 |
+
+`Energy.selection` is closed: no lattice and no field. It chooses the cutoffs and the periods before the coupling. The proof is that of Lean 4.19 (`AnalyticMoment`, `FamilyAnalysis`, `mean_energy`, `one_coupling`), ported in `donors/`. The one change is in `one_coupling`: the periods come first, then the coupling outside a null set.
+
+`EnergyInputs` has no proof here, so the root theorem is conditional. It is an exchange of inputs, and no step is finished by it. As statements of existence the two lists of inputs are equivalent (`nonempty_energyInputs_iff`), because a model with constant partition functions satisfies the text. The use of the text is the model of the notes: it says what has to be proved for the partition functions of the lattice. A proof of `tie` must not use that the vacuum energy is zero, nor what `WordInputs` forbids for its own clauses.
+
+## `EnergyBoundInputs`: the vacuum energy on the lattice of the target, without a growth estimate
+
+```lean
+theorem TargetReconstruction.Energy.selectionNoGrowth : Energy.SelectionNoGrowth
+theorem TargetReconstruction.rootFromEnergyNoGrowth : RootFromEnergyNoGrowth
+theorem TargetReconstruction.rootFromEnergyBounds : RootFromEnergyBounds
+theorem TargetReconstruction.superYangMills_of_energyBoundInputs (I : EnergyBoundInputs) : Paper.SuperYangMills
+```
+
+* `Energy.selectionNoGrowth` is closed. It is the theorem of `n1/research/overlap_energy_selection_20261231` (Lean 4.19, #2368, Guo Shaoyang, assisted by GPT-6.3 Astra), ported to Lean 4.32 in `TargetReconstruction/Energy/Slope/`. The mathematics is explained in the `PROOF.md` of that directory. `facts_of_goodNoGrowth` (`Points.lean`, `OfGood.lean`) derives its lower bounds at one coupling from the comparison of two adjacent boxes, `scalar`; the induction is that of `Magnetic.lean` there and of `Recon/Proof/OnePoint.lean`.
+* In `EnergyBoundInputs` the two partition functions are those of the lattice of `Paper.Target` (`Twisted/Defs.lean`). That the one with a unit of flux is not negative is proved (`partitionP_nonneg`) and is no input.
+* **What stays open:** the estimates of the partition functions (`size`, `scalar`, `twist`, `small`, `coupling`, `rate`, `shift`, `sign`) and all clauses of `BoundArray`. None is proved for the lattice, so both root theorems are conditional and no step is finished by them. A proof of `sign` or of `energy` must not use that the vacuum energy is zero.
+* The array (`BoundArray`) is asked along further subsequences only, `t` of the cutoffs (one for all periods) and `v` of the periods. In #2412 it was asked for the whole sequences, which is more than the notes prove.
+
+To compile: `compile.py` with the module name `TargetReconstruction.EnergyOnLattice` after `OUT`; `LEAN_PATH` as for `TargetCutoffs`.
+## `BareLabels`: the lattice fields as bare polynomials
+
+```lean
+theorem TargetReconstruction.bareArray : BareArray
+theorem TargetReconstruction.bareTurns : BareTurns
+theorem TargetReconstruction.rotationFromReference : RotationFromReference
+theorem TargetReconstruction.referenceFromNull : ReferenceFromNull
+theorem TargetReconstruction.labelsAgree : LabelsAgree
+theorem TargetReconstruction.rootFromBare : RootFromBare
+```
+
+The first five are closed. A *bare polynomial* is a polynomial in the entries of the link matrices and the gluino components on the infinite lattice; it is read at each site of each periodic lattice.
+
+1. `BareArray`: for all numbers `mix` that commute with the parity, the bare polynomials together with the labels of the target give a `RawArray`, the lattice fields that `OpenInputs` asks for.
+2. `BareTurns`: if the numbers commute with the right angles, the values of all words of bare polynomials are invariant under the right angles, on each lattice, without a defect. The step is `BareQuarter` in `Bare/Nodes.lean`: a turn in a coordinate plane, site by site, with the sign at the seam.
+3. `RotationFromReference`, `ReferenceFromNull`: the clause `rotation` of `RawArray.Laws` follows if, for each field of the target, its difference from a bare polynomial that turns exactly vanishes in the limit beside all words (`NullReference`).
+4. `LabelsAgree`: the right angles and the adjoint on the labels are those of `Paper.Target`.
+
+`RootFromBare` is **conditional** and a change of form: in `BareInputs` the numbers `mix`, `ref` replace the lattice fields of `OpenInputs`, and `null` replaces `rotation`. `NullReference` is an estimate and is not proved, so Step 17 is not finished by this. The numbers `mix` and `ref` of the notes are not constructed here.
+
+To compile: `compile.py` with the module name `TargetReconstruction.BareLabels` after `OUT`; the paths as for `TurnDefect`.
 ## `Auxiliary`: Step 5 as an exact part and an estimate
 
 The clause `positive` of `PeriodicLaws` needs a second integral that is reflection positive at each cutoff. `Statements/Auxiliary.lean` defines it in closed form (`auxIntegral`: `sign H` becomes `tanh (uH/2)`, a mass is added, and the weight gets `det (cosh (uH/2))^(1/2)`) and separates two statements. `AuxiliaryPositive` is exact, for finitely many integrals. `Compared` is the estimate: at a fixed period the correlations of the target and those of the second integral, for given fields `Y`, differ by at most `r t` for all large cutoffs, and `r t → 0`.
@@ -376,3 +572,21 @@ The clause `positive` of `PeriodicLaws` needs a second integral that is reflecti
 Neither is proved here. Upstream has the parts of the first in Lean (`overlap_actual_source_20261231`, Renko6626). The second is in the paper and in upstream's packets 175, 181 and 213, conditionally; it can be expected only at periods whose partition function has a positive limit. The header of the file says why the number of sites of the notes is even.
 
 Proved: `positiveFromTwo` (the two together give the clause `positive`, for an even number of sites at all large cutoffs), `positiveFromApproximate`, and `exists_mirror`, `IsMirror.unique` (there is exactly one adjoint of the Grassmann algebra with the given action on the gluino).
+
+## `RemainingInputs`: one list of what is left
+
+```lean
+theorem TargetReconstruction.reflectionFromComparison : ReflectionFromComparison
+theorem TargetReconstruction.rootFromRemaining : AuxiliaryPositive → Nonempty RemainingInputs → Paper.SuperYangMills
+```
+
+`RemainingInputs` joins `OpenInputs`, `BareInputs`, `EnergyBoundInputs` and the reduction of reflection positivity in `Statements/Auxiliary.lean`. The header of `Statements/Remaining.lean` has a table of all clauses: in words, the kind, the step, the place in the notes, and what a proof of the clause must not use.
+
+* The root is **conditional**. It changes the form of the inputs; no estimate is proved, and no step is finished by it.
+* `AuxiliaryPositive` (exact positivity of the auxiliary integral at each cutoff) is a hypothesis of the root. Upstream has its parts in Lean.
+* `reflectionFromComparison` is closed. It is the argument of `positiveFromTwo` for the lattice fields made of raw labels.
+* The clause `comparison` asks that some auxiliary fields exist. As a statement of existence it may be no weaker than reflection positivity; its content is the comparison for the fields of the notes.
+* The clauses after the selection are asked along further subsequences only, as in `EnergyBoundInputs`; the bound in `comparison` is asked for all large depths `t`, with a threshold that may depend on the words (`Compared` asks it for every `t`).
+* The conservation of the supercurrent is not replaced by the estimate of Step 25 (`ConservedFromBreaking`); the header gives the reasons.
+
+To compile: `compile.py` with the module name `TargetReconstruction.Remaining` after `OUT`; the paths as for `TurnDefect`.
