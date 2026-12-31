@@ -22,3 +22,8 @@ The [one-page derivation](principal-metric.tex) of the original regularization i
 ## Free reference, local fields and sector rank
 
 The [two-page proof fragment](free-sector-source.tex) gives the original running-scale comparison and positive free Maxwell–Majorana kernels, the physical positive-energy Weyl chart, one zero-integral test detecting all centered free Wick labels, and the sector Gram-variance argument. It maps the results to Steps 17–21 and fixes the actual old time-axis convention. Compile with [the wrapper](free-sector-standalone.tex). Both fragments compile standalone; place them in the article at the indicated steps as appropriate.
+
+
+## Compound first gauge block
+
+The [two-page proposition](compound-gauge.tex) gives the exact hard-two/ordinary soft norm completion, the actual rough seed energy estimate, selected Gaussian precision and tag-independent Haar/determinant scalar. The proof uses the fine Wilson action with the actual two-link intermediate gauge field. Compile with [the wrapper](compound-gauge-check.tex). The occupied fermion transfer belongs to the subsequent proof. Supporting source: [#2236](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2236).
