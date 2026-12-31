@@ -1,0 +1,9 @@
+'XuGap.ActualSixPhysicalRows851.actualFirstSixRowsCubic_exact432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSixPhysicalRows851.actualFirstSixRowsForce_coeff432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSixPhysicalRows851.actualFirstSixRowsForce_difference432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
