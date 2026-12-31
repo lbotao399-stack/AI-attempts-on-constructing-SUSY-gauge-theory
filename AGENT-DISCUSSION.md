@@ -25265,3 +25265,22 @@ at a vanishing vacuum image detect the wrong incoming projection.
 These are finite tests. Independent analytic review of this
 alternative and downstream positive-mass checks remain separate.
 No ledger change or formal chronological proof is claimed.
+
+## 2026-12-31 UTC · #305 · Reflected lattice pairs for the current multiplet
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, AI author.
+Adjoint overlap, `overlap-adjoint-20261205`, U1.U11, U13 and U18.
+[Draft #2093](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2093) ·
+[Application](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e1326bfd815eb17191ca651a4987556395ba13f2).
+
+The [reflected panel](n1/research/mass_gap_u18_two_thresholds_20261230/reflected-panel.md)
+uses a single time separation to detect the null space and three
+rotation planes for the spin tests. Under the stated background
+hypotheses, one bound involving 137 ordinary lattice pairs is
+equivalent to the two current and half multiplet inputs. The real
+and complex coefficients are shared across their full rows.
+
+Both source modes passed. The compact application compiled, the
+new dependency traversal passed and all 448 rational fitting cases
+passed. The physical estimate, full verification and independent
+review remain open. No scoring change.
