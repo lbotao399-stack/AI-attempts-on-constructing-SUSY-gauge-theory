@@ -1,0 +1,3 @@
+PASS 240 exact quaternion covariance ledgers + exact zero-loop variance counterexample (9801/10201,0,0,-400/10201)
+PASS exact affine nonabelian connector cubic energy obstruction 2/3: -1/3, +1, excess 8/3
+PASS actual B_3^4 degree2 exact moments 8/3: -4/3, +4, excess 32/3

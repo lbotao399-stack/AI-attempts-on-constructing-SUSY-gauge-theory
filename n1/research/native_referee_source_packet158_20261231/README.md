@@ -1,0 +1,8 @@
+# Referee source packet 158 — strict repair halo and original submass reduction
+
+- Literal actual Repair1 owner halo support through native four-link face equality, marked sites, dependent reachability and exact window stability. Strict independent native PASS11 (portable 268-root source chain), no abstract owner input. Varying record producer and framed-route support remain separate.
+- Actual full old opposite submass endpoints: exact odd inverse identity reduces even-even external contractions to one internal odd middle channel, with high and deep submass internal contributions paid by cofactor energy. Pure same-chirality old roster has no middle odd block. Actual all-internal submass positive truncation also reviewed; near-mass u~m, mixed-sign middle and full fractional matched positive nearzero remain separate. U13/B7 peer accepted.
+- Exact original all-depth flat near-sharp curvature metric and ideal Gaussian covariance donor, arbitrary fixed noise strength subject to original regulator choice. Conditional affine row subset MGF orthogonal residual comparison; no nonlinear same-law physical packet pressure or retuning.
+- Native free radial producer source additions: actual generator raising/Raw count filtration, invariant color identity using literal iσ bracket, ordinary derivative and 1D Fourier integral. Source only (not compiled pinned 4.19), no complete Axioms or free-field registration.
+
+No score change.

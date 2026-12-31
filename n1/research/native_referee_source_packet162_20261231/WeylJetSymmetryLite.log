@@ -1,0 +1,4 @@
+'WeylJetSymmetryLite.swap_of_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeylJetSymmetryLite.star_swaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeylJetSymmetryLite.sym_of_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeylJetSymmetryLite.right_sym_of_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
