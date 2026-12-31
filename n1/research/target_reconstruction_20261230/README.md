@@ -1,4 +1,4 @@
-# Closed statements for Steps 19–22, 28 and 30 of `Paper.SuperYangMills` (Lean 4.32)
+# Closed statements for Steps 17, 19–22, 28 and 30 of `Paper.SuperYangMills` (Lean 4.32)
 
 This package states, in the types of `formal/overlay/Paper/Target.lean` (PR #1639), what is needed between convergent
 correlations and `Paper.QuantumTheory`, and proves these statements one by one. Each statement is a closed proposition: it has
@@ -26,6 +26,8 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `ChargeDomain` | charges given by matrix elements are operators on the smooth vectors | 28, 30(b) | `TargetReconstruction/ChargeDomain.lean` |
 | `ChargeAlgebra` | the action of the charges on the current and the energy as integral of `T₀₀` give `algebra`, `algebra_zero`, `vacuum` of `Paper.Supersymmetry` | 30(b) | no |
 | `ChargeExtension` (`Statements/ChargeExtension.lean`) | charges that are given on words extend to all smooth vectors and satisfy `ChargeLaws`; one vacuum | 28–30, for the gap theorem | `TargetReconstruction/ChargeExtension.lean` |
+| `RotationFromStress` (`Statements/RotationFromStress.lean`) | right angles, the forward cone and a stress tensor with its Ward identity give all rotations | 17 | `TargetReconstruction/RotationFromStress.lean` |
+| `ConeFromFlux` (same file) | the flux of the supercurrent and the right angles give the forward cone | 19(b), 23(a) | no |
 | `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | `TargetReconstruction/Root.lean` |
 | `SectorWard`, `InputsFromWard` (`Statements/WardInputs.lean`) | the clauses on the charges in `Inputs` follow from one Ward identity for the Euclidean correlations of the average and the limits of the currents | 21(b), 27–29 | `TargetReconstruction/WardInputs.lean` |
 | `WardFromFlux` (`Statements/FluxInputs.lean`) | the Ward identity and the limits of the currents in `WardInputs` follow from the flux around one field and one vacuum value | 27(a), 28, 30(a) | `TargetReconstruction/FluxInputs.lean` |
@@ -195,3 +197,26 @@ All clauses are about the correlations of the average.
 4. One pair with a logarithm excludes every power law `s^d`. For `d > 2` the rescaled two-point function of this pair diverges. For `d ≤ 2` it tends to zero; since the functions of the pair are reflections of each other and have a nonzero integral, positivity and scaling make the limit zero for all pairs, which the power law excludes.
 
 The vacuum value of the flux is a norm divided by a volume, so it is never negative; hence `≤ 0` is enough.
+
+## `RotationFromStress`: all rotations from the right angles and the stress tensor
+
+```lean
+theorem TargetReconstruction.rotationFromStress : RotationFromStress
+```
+
+`RotationFromStress` is a closed statement and has no other hypothesis: for every type of labels and all correlations `G`, `RightAngles o G`, `EuclideanCone o G` and `StressLaws o G T S n` give `Euclidean o G`. The lattice has only the translations and the right angles; here the continuum gets the full rotations. The theorem does not finish Step 17: its hypotheses have to be proved for the limit of the lattice.
+
+| Hypothesis | Step | In the paper |
+|---|---|---|
+| `RightAngles`: the conditions of `Euclidean`, with the right angles in place of all rotations | 14–18, 20 | yes |
+| `EuclideanCone`: the forward cone for the Euclidean correlations; it is the first conclusion of `ConeFromFlux`, which is not proved here | 19(b) | yes |
+| `StressLaws`: a stress tensor among the labels, whose flux around a field is the infinitesimal motion of this field | 26(a), 27(a), 17 | yes |
+
+1. The two-point function of the stress tensor is a positive measure in the momenta inside the cone. By the right angles and the conservation law each of its functions on spheres is a polynomial of bounded degree, and the values at different radii are compared by the equations of the conservation law. The result is the bound `C r⁻⁶`: the stress tensor at the distance `r` has the norm `C r⁻³`.
+2. A word is split by the even changes of signs of the axes. A part that is not invariant has the rate `r⁻² (log r)^(1/2)` against a distant field, by positivity for the four axes and the cone.
+3. The flux of the angular current through a large box does not depend on its size and is at most `R³ R⁻³ R⁻² (log R)^(1/2)`. So it is zero for these parts. For the invariant part it is zero by a rotation by `π`.
+4. So the infinitesimal rotation of each word is zero, first for generic points, then for all different points by continuity. Integration along one-parameter groups gives all rotations.
+
+The paper first proves the covariance of the two-point functions of the current multiplet, with an estimate at short distance. Neither is used here.
+
+The proof uses no theorem of this directory that assumes `Euclidean`, `Wightman` or a Ward identity of the charges, so there is no circle with `Reconstruction`, `ChargeExtension`, `SectorWard` and `WardFromFlux`.
