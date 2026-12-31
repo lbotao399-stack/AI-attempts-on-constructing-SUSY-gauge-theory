@@ -16,10 +16,13 @@ HERE = Path(__file__).resolve().parent
 JOIN, GAP, TARGET = HERE.parent / "gap_from_target_432_20261230", HERE.parent / "gap_theorem_432_20261230", HERE.parent / "target_reconstruction_20261230"
 OTHER = {"Step16Prep.DiagonalSequence": HERE.parent / "overlap_step16_lean_20261230/interface/DiagonalSequence.lean"}
 TRANSLATION = HERE.parent / "overlap_actual_source_20261231/translation"
-LIBRARIES = {"Mathlib", "Paper"}
+UPSTREAM = [HERE.parent / f"native_referee_source_packet{n}_20261230" for n in (108, 109, 110, 112)]
+PRODUCTS = [HERE.parent / f"target_{x}_20261231" for x in ("uniform_order", "product_readings", "product_periods")]
+LIBRARIES = {"Mathlib", "Batteries", "Paper"}
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 FORBIDDEN = re.compile(r"\b(sorry|admit|axiom|native_decide|unsafe|implemented_by|extern|debug\.skipKernelTC)\b")
 CHECK = """import GapAverage.Open
+import GapAverage.Products
 example : GapAverage.Port.SectorExpansion := GapAverage.sectorExpansion
 example : GapAverage.GapFromAverage := GapAverage.gapFromAverage
 example : GapAverage.GapAverageInputs → GapFromTarget.SuperYangMillsWithGap := GapAverage.superYangMillsWithGap_of_averageInputs
@@ -28,9 +31,10 @@ example : GapAverage.GapFromAllAverage := GapAverage.gapFromAllAverage
 example : GapAverage.GapFromPeriods := GapAverage.gapFromPeriods
 example : GapAverage.GapFromWords := GapAverage.gapFromWords
 example : GapAverage.GapFromOpen := GapAverage.gapFromOpen
+example : GapAverage.GapFromProducts := GapAverage.gapFromProducts
 """
 THEOREMS = ["GapAverage.sectorExpansion", "GapAverage.gapFromAverage", "GapAverage.superYangMillsWithGap_of_averageInputs", "GapAverage.fourInSectors",
-            "GapAverage.gapFromAllAverage", "GapAverage.gapFromPeriods", "GapAverage.gapFromWords", "GapAverage.gapFromOpen"]
+            "GapAverage.gapFromAllAverage", "GapAverage.gapFromPeriods", "GapAverage.gapFromWords", "GapAverage.gapFromOpen", "GapAverage.gapFromProducts"]
 
 
 def fail(text):
@@ -73,6 +77,9 @@ def sources():
             if m in files and m not in merged and files[m].read_bytes() != p.read_bytes():
                 fail(f"two sources for {m}: {files[m]} and {p}")
             files[m] = p
+    for root in (*UPSTREAM, *PRODUCTS):
+        for m, p in modules(root).items():
+            files.setdefault(m, p)
     return {**files, **merged}
 
 

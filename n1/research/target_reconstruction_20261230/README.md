@@ -8,6 +8,8 @@ still prove.
 The field labels form a general type `V` with an action of two copies of `SL(2,ℂ)`. The labels of the target, `Paper.Field`, are one instance
 (`TargetOps`, `TargetWightman`), so that the same theorems also serve theories with more local fields.
 
+**What a reader has to read:** [READING.md](READING.md), one page: the final theorems and the files their statements depend on.
+
 Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetReconstruction/Statements/{Sectors,Identities,Charges}.lean`; the inputs of the target `TargetReconstruction/Statements/Root.lean`.
 
 | Statement | Says | Used in step | Proof here |
