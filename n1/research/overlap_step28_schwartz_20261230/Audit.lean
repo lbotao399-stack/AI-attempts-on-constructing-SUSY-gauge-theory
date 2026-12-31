@@ -1178,6 +1178,28 @@ open ChargeLimit.Physical
 #check ChargeLimit.Clover.Columns.transfer
 #check ChargeLimit.Heat.Assembly.CloverTrials.realized_ae
 #check ChargeLimit.Heat.Assembly.CloverTrials.construct
+#check ChargeLimit.Cube.Current.classify
+#check ChargeLimit.Cube.unique
+#check ChargeLimit.Cube.dimension
+#check ChargeLimit.Cube.independent
+#check ChargeLimit.Cube.project_S
+#check ChargeLimit.Cube.project_T
+#check ChargeLimit.Cube.project_project
+#check ChargeLimit.Cube.exterior_minor
+#check ChargeLimit.Cube.Rows.compress
+#check ChargeLimit.Cube.unknowns
+#check ChargeLimit.Cube.equations
+#check ChargeLimit.Cube.nullity
+#check ChargeLimit.Cube.rank
+#check ChargeLimit.Cube.Equivariant.diagonal
+#check ChargeLimit.Cube.actual
+#check ChargeLimit.Cube.Equivariant.actual
+#check ChargeLimit.Cube.Equivariant.current_eq
+#check ChargeLimit.Cube.Calibration.both
+#check ChargeLimit.Cube.Calibration.nonzero
+#check ChargeLimit.Cube.Calibration.quiet
+#check ChargeLimit.Cube.Calibration.first_iff
+#check ChargeLimit.Cube.Calibration.all_orders
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -2339,6 +2361,28 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Clover.Columns.transfer
 #print axioms ChargeLimit.Heat.Assembly.CloverTrials.realized_ae
 #print axioms ChargeLimit.Heat.Assembly.CloverTrials.construct
+#print axioms ChargeLimit.Cube.Current.classify
+#print axioms ChargeLimit.Cube.unique
+#print axioms ChargeLimit.Cube.dimension
+#print axioms ChargeLimit.Cube.independent
+#print axioms ChargeLimit.Cube.project_S
+#print axioms ChargeLimit.Cube.project_T
+#print axioms ChargeLimit.Cube.project_project
+#print axioms ChargeLimit.Cube.exterior_minor
+#print axioms ChargeLimit.Cube.Rows.compress
+#print axioms ChargeLimit.Cube.unknowns
+#print axioms ChargeLimit.Cube.equations
+#print axioms ChargeLimit.Cube.nullity
+#print axioms ChargeLimit.Cube.rank
+#print axioms ChargeLimit.Cube.Equivariant.diagonal
+#print axioms ChargeLimit.Cube.actual
+#print axioms ChargeLimit.Cube.Equivariant.actual
+#print axioms ChargeLimit.Cube.Equivariant.current_eq
+#print axioms ChargeLimit.Cube.Calibration.both
+#print axioms ChargeLimit.Cube.Calibration.nonzero
+#print axioms ChargeLimit.Cube.Calibration.quiet
+#print axioms ChargeLimit.Cube.Calibration.first_iff
+#print axioms ChargeLimit.Cube.Calibration.all_orders
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -2741,5 +2785,6 @@ run_cmd do
   checkInput env `ChargeLimit.Heat.Assembly.CloverCurve true
   checkInput env `ChargeLimit.Heat.Assembly.CloverFit true
   checkInput env `ChargeLimit.Heat.Assembly.CloverTrials true
+  checkInput env `ChargeLimit.Cube.Calibration true
 
 end ChargeLimitAudit

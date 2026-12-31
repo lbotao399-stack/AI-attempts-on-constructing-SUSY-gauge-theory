@@ -30,7 +30,11 @@ the [oriented four-loop current](CLOVER.md) in this same test.
 It requires an additional two-point comparison for the one
 auxiliary insertion, at fixed profiles. The bare current coefficients
 may depend on the cutoff. All other hypotheses and conclusions,
-including the almost-everywhere assertion, are retained.
+including the almost-everywhere assertion, are retained. For
+calibration on the 24 independent curvature–gluino components,
+[the current-space theorem](CURRENTS.md) proves diagonal action on
+the two currents. Its [bridge](ChargeLimit/CubeBridge.lean) allows
+the resulting scalars to depend on the output chirality.
 
 ## Quantifiers of the stronger result
 

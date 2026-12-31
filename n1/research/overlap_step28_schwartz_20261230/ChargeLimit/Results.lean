@@ -115,6 +115,9 @@ import ChargeLimit.CloverColumns
 import ChargeLimit.CloverTarget
 import ChargeLimit.CloverAction
 import ChargeLimit.CloverDouble
+import ChargeLimit.CubeMinor
+import ChargeLimit.CubeAligned
+import ChargeLimit.CubeBridge
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

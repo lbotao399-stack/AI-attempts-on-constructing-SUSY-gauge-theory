@@ -382,6 +382,7 @@ INPUTS = (
     "ChargeLimit.Heat.Assembly.CloverCurve",
     "ChargeLimit.Heat.Assembly.CloverFit",
     "ChargeLimit.Heat.Assembly.CloverTrials",
+    "ChargeLimit.Cube.Calibration",
 )
 
 
