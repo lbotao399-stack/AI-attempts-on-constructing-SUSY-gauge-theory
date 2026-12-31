@@ -1,0 +1,26 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+checked LatticeSymm.Spin 2
+checked LatticeSymm.Intertwine 5
+checked LatticeSymm.Generators 5
+checked LatticeSymm.Bispinor 2
+checked LatticeSymm.Pair 5
+checked LatticeSymm.Components 3
+checked LatticeSymm.Test 3
+checked LatticeSymm.Clifford 4
+checked LatticeSymm.Odd 4
+checked LatticeSymm.Action 8
+checked LatticeSymm.Currents 10
+checked LatticeSymm.Names 4
+checked LatticeSymm.Data 4
+checked LatticeSymm.Observe 5
+checked LatticeSymm.Roots 2
+checked LatticeSymm.Detect 5
+checked LatticeSymm.Independent 4
+PASS 75 individual and joint reports
+leaves both sides: 8 family, 21 zero, 22 residual
+data zero: 72 -> 70
+data open: 68 -> 68
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+kernel input 75 roots, 95135 constants
+kernel accepted 75 roots, axioms #[propext, Classical.choice, Quot.sound]
