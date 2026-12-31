@@ -1,0 +1,8 @@
+patching file n1/milestones/manage.py
+patching file coordination/manage.py
+....
+----------------------------------------------------------------------
+Ran 4 tests in 10.554s
+
+OK
+Exact patched programs and legacy/current-view regression passed; live checkout unchanged.
