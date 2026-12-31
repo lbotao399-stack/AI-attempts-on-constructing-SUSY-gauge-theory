@@ -1,0 +1,154 @@
+import ChargeSquare.Selected
+import LatticeOpen.Count
+import LatticeOpen.Conditions
+
+/-! Compare all retained programme projections after omitting one square. Check
+the entire dependent consumer signatures, then rerun both rosters. -/
+
+#open_leaves
+#conditions
+
+open Lean Elab Command Meta
+
+run_cmd do
+  let env ← getEnv
+  let common := ``LatticeOpen.CommonLeaves
+  let kept := ``ChargeSquare.Remaining
+  let pairs := [(kept, common), (``ChargeSquare.ZeroRest, ``LatticeOpen.MasslessLeaves),
+       (``ChargeSquare.OpenRest, ``LatticeOpen.OpenLeaves)]
+  let patch (t : Expr) := t.replace fun e =>
+    pairs.findSome? fun (a,b) => if e.isConstOf a then some (mkConst b) else none
+  for (new, old) in pairs do
+    let fields := getStructureFieldsFlattened env old (includeSubobjectFields := false)
+    let keptFields := getStructureFieldsFlattened env new (includeSubobjectFields := false)
+    unless fields.contains `rSquareHalf && fields.filter (· != `rSquareHalf) == keptFields do
+      throwError "unexpected programme fields for {new}"
+    let direct := (getStructureFields env new).filter (· != `toRemaining)
+    for f in direct do
+      let x := (← getConstInfo (new ++ f)).type
+      let y := (← getConstInfo (old ++ f)).type
+      unless patch x == y do throwError "projection mismatch on {f}"
+      logInfo m!"retained {new} {f}"
+  let gr := (← getConstInfo (common ++ `rSquareHalf)).type
+  unless gr.getUsedConstants.contains ``LatticeDag.NameList.RSquareHalf do
+    throwError "wrong omitted leaf"
+  for (new, old) in
+      [(``ChargeSquare.final_of_massless, ``LatticeOpen.final_of_massless),
+       (``ChargeSquare.final_of_open, ``LatticeOpen.final_of_open),
+       (``ChargeSquare.final_of_massless_averaged, ``LatticeOpen.final_of_massless_averaged),
+       (``ChargeSquare.final_of_open_averaged, ``LatticeOpen.final_of_open_averaged)] do
+    let a := (← getConstInfo new).type
+    let b := (← getConstInfo old).type
+    unless a != patch a && patch a == b do throwError "outer type mismatch at {new}"
+    logInfo m!"matched {new} {old}"
+
+  let family := ``Recon.ScalarEstimates
+  let seven := ``SlopeSelection.Seven
+  let fields := getStructureFieldsFlattened env family (includeSubobjectFields := false)
+  let sevenFields := getStructureFieldsFlattened env seven (includeSubobjectFields := false)
+  unless fields.size == 8 && sevenFields.size == 7 && fields.filter (· != `growth) == sevenFields do
+    throwError "wrong seven estimates"
+  let familyPatch (t : Expr) := t.replace fun e =>
+    if e.isConstOf seven then some (mkConst family) else none
+  for f in sevenFields do
+    let x := (← getConstInfo (seven ++ f)).type
+    let y := (← getConstInfo (family ++ f)).type
+    unless familyPatch x == y do throwError "family type mismatch on {f}"
+  for (both, charge, selection) in
+      [(``ChargeSquare.final_of_massless_seven, ``ChargeSquare.final_of_massless,
+         ``SlopeSelection.final_of_massless),
+       (``ChargeSquare.final_of_open_seven, ``ChargeSquare.final_of_open,
+         ``SlopeSelection.final_of_open),
+       (``ChargeSquare.final_of_massless_averaged_seven, ``ChargeSquare.final_of_massless_averaged,
+         ``SlopeSelection.final_of_massless_averaged),
+       (``ChargeSquare.final_of_open_averaged_seven, ``ChargeSquare.final_of_open_averaged,
+         ``SlopeSelection.final_of_open_averaged)] do
+    let combined := (← getConstInfo both).type
+    let c := (← getConstInfo charge).type
+    let s := (← getConstInfo selection).type
+    unless familyPatch combined == c && patch combined == s && c != combined && s != combined do
+      throwError "mismatch between the two paths at {both}"
+    logInfo m!"combined {both} {charge} {selection}"
+
+elab "#selection_leaves" : command => do
+  let env ← getEnv
+  for (thm, groups) in [(``ChargeSquare.final_of_open, [("family", ``Recon.ScalarEstimates), ("programme", ``ChargeSquare.OpenRest)]),
+      (``ChargeSquare.final_of_massless, [("", ``Recon.ScalarEstimates), ("massless", ``ChargeSquare.ZeroRest)])] do
+    let type := (← getConstInfo thm).type
+    let last ← liftTermElabM (forallTelescope type fun _ t => return t.isConstOf ``LatticeGap.Final)
+    unless last do throwError "the conclusion of {thm} is not LatticeGap.Final"
+    for (group, s) in groups do
+      unless type.getUsedConstants.contains s do throwError "{s} is not a hypothesis of {thm}"
+      unless group.isEmpty do
+        for f in getStructureFieldsFlattened env s (includeSubobjectFields := false) do logInfo m!"after {group} {f}"
+  if (← getConstInfo ``ChargeSquare.final_of_massless).type.getUsedConstants.any fun c => c == ``ChargeSquare.OpenRest || c == ``LatticeOpen.OpenLeaves || c == ``LatticeDag.Ordered.MassComparisonO || c == ``LatticeDag.Ordered.Contact then
+    throwError "final_of_massless mentions a leaf about positive mass"
+
+#selection_leaves
+
+elab "#paired_leaves" : command => do
+  let env ← getEnv
+  for (thm, groups) in [(``ChargeSquare.final_of_open_seven, [("family", ``SlopeSelection.Seven), ("programme", ``ChargeSquare.OpenRest)]),
+      (``ChargeSquare.final_of_massless_seven, [("", ``SlopeSelection.Seven), ("massless", ``ChargeSquare.ZeroRest)])] do
+    let type := (← getConstInfo thm).type
+    let last ← liftTermElabM (forallTelescope type fun _ t => return t.isConstOf ``LatticeGap.Final)
+    unless last do throwError "the conclusion of {thm} is not LatticeGap.Final"
+    for (group, s) in groups do
+      unless type.getUsedConstants.contains s do throwError "{s} is not a hypothesis of {thm}"
+      unless group.isEmpty do
+        for f in getStructureFieldsFlattened env s (includeSubobjectFields := false) do logInfo m!"paired {group} {f}"
+  if (← getConstInfo ``ChargeSquare.final_of_massless_seven).type.getUsedConstants.any fun c => c == ``ChargeSquare.OpenRest || c == ``LatticeOpen.OpenLeaves || c == ``LatticeDag.Ordered.MassComparisonO || c == ``LatticeDag.Ordered.Contact then
+    throwError "final_of_massless_seven mentions a leaf about positive mass"
+
+#paired_leaves
+
+elab "#selection_conditions" : command => do
+  let env ← getEnv
+  let skip : List Name := [``LatticeGap.Final, ``Recon.ScalarEstimates, ``ChargeSquare.Remaining, ``ChargeSquare.OpenRest, ``ChargeSquare.ZeroRest, ``LatticeOpen.OpenLeaves, ``LatticeOpen.MasslessLeaves, ``LatticeOpen.CommonLeaves,
+    ``LatticeDag.Energy.Choice, ``LatticeGap.Selection, ``LatticeGap.Mixture]
+  let own (c : Name) : Bool := [`ChargeSquare, `LatticeGap, `LatticeDag, `LatticeOpen, `XuGap, `GoT, `Recon].contains c.getRoot && !skip.contains c
+  for (category, thm) in [("old_zero", ``LatticeOpen.final_of_massless_averaged),
+      ("old_open", ``LatticeOpen.final_of_open_averaged), ("new_zero", ``ChargeSquare.final_of_massless_averaged),
+      ("new_open", ``ChargeSquare.final_of_open_averaged),
+      ("plain_zero", ``LatticeOpen.final_of_massless), ("reduced_zero", ``ChargeSquare.final_of_massless),
+      ("plain_open", ``LatticeOpen.final_of_open), ("reduced_open", ``ChargeSquare.final_of_open)] do
+    let mut todo : Array Name := #[]
+    let mut names : Array Name := #[]
+    let type := (← getConstInfo thm).type
+    todo := todo ++ type.getUsedConstants
+    -- hypotheses of the theorem that are propositions and no structure, without `rest`, which contains the leaves
+    names := names ++ (← liftTermElabM (forallTelescope type fun xs _ => xs.filterMapM fun x => do
+        let t ← inferType x
+        let plain := match t.getAppFn.constName? with
+          | some s => !isStructure env s
+          | none => true
+        let leaves := t.getUsedConstants.any fun c => c == ``ChargeSquare.ZeroRest || c == ``ChargeSquare.OpenRest || c == ``LatticeOpen.OpenLeaves || c == ``LatticeOpen.MasslessLeaves
+        if plain && !leaves && (← isProp t) then return some (`hypothesis ++ (← x.fvarId!.getUserName)) else return none))
+    let mut seen : NameSet := {}
+    while h : 0 < todo.size do
+      let c := todo[todo.size - 1]
+      todo := todo.pop
+      if seen.contains c || !own c then continue
+      seen := seen.insert c
+      let some info := env.find? c | continue
+      if isStructure env c then
+        let ctor := getStructureCtor env c
+        let (found, used) ← liftTermElabM (forallTelescope ctor.type fun xs _ => do
+          let mut found : Array Name := #[]
+          let mut used : Array Name := #[]
+          for x in xs[ctor.numParams:] do
+            let t ← inferType x
+            used := used ++ t.getUsedConstants
+            let nested := match t.getAppFn.constName? with
+              | some s => own s && isStructure env s
+              | none => false
+            if (← isProp t) && !nested then found := found.push (c ++ (← x.fvarId!.getUserName))
+          return (found, used))
+        names := names ++ found
+        todo := todo ++ used
+      else if let .defnInfo d := info then
+        -- types and propositions are unfolded, other functions are not
+        if ← liftTermElabM (forallTelescope info.type fun _ t => return t.isSort) then todo := todo ++ d.value.getUsedConstants
+    for x in (names.map toString).qsort (· < ·) |>.toList.eraseDups do logInfo m!"{category} {x}"
+
+#selection_conditions
