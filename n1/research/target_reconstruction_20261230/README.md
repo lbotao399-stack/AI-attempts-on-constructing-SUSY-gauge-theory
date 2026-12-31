@@ -35,6 +35,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `GeneratorOfRot`, `RootFromPeriods` (`Statements/Generator.lean`, `Statements/PeriodicInputs.lean`) | `Paper.SuperYangMills` follows from the correlations at fixed periods and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/Generator.lean`, `TargetReconstruction/PeriodicInputs.lean` |
 | `PointsFromWords`, `LabelsFromPeriods`, `RootFromWords` (`Statements/PointsFromWords.lean`, `Statements/LabelsFromPeriods.lean`) | `Paper.SuperYangMills` follows from the smeared correlations at fixed periods, their translation law and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/PointsFromWords.lean`, `TargetReconstruction/LabelsFromStress.lean`, `TargetReconstruction/PeriodicLimit.lean`, `TargetReconstruction/WordInputs.lean` |
 | `MomentumFromLower` (`Statements/MomentumFromLower.lean`) | the smeared translation law for all labels follows from the law for a subspace of labels and an approximation property of that subspace | 17 | `TargetReconstruction/MomentumFromLower.lean` |
+| `AlgebraFromLower` (`Statements/AlgebraFromLower.lean`) | the algebra of the two variations for all labels follows from the algebra for a subspace of labels, the approximation property of that subspace and the flux for all labels | 23(a), 27(a), 30(b) | `TargetReconstruction/AlgebraFromLower.lean` |
 | `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | `TargetReconstruction/Root.lean` |
 | `SectorWard`, `InputsFromWard` (`Statements/WardInputs.lean`) | the clauses on the charges in `Inputs` follow from one Ward identity for the Euclidean correlations of the average and the limits of the currents | 21(b), 27–29 | `TargetReconstruction/WardInputs.lean` |
 | `WardFromFlux` (`Statements/FluxInputs.lean`) | the Ward identity and the limits of the currents in `WardInputs` follow from the flux around one field and one vacuum value | 27(a), 28, 30(a) | `TargetReconstruction/FluxInputs.lean` |
@@ -360,3 +361,17 @@ The clause `WordLaws.momentum` is asked for all labels. Let `M` be a subspace of
 * This identity passes to one field with any label, and then to the other fields one by one.
 
 Both hypotheses are open for the fields of the notes. `Approximated` is the hard estimate, and for `M = ⊤` it is trivial and nothing is gained. So the theorem is conditional, and no step is finished by it.
+
+## `AlgebraFromLower`: the algebra from the lowest labels
+
+```lean
+theorem TargetReconstruction.algebraFromLower : AlgebraFromLower
+```
+
+The clauses `LabelLaws.algebra` and `LabelLaws.algebra_zero` are asked for all labels. Let `M` be a subspace of labels. If both relations hold for a field with a label in `M` beside other fields with labels in `M` (`AlgebraOn`), and every field can be approximated by words with labels in `M` near its support (`Approximated`), both relations hold for all labels.
+
+* The flux of a current through a small box gives its flux through a smooth surface around a word: the variation of the word.
+* Two nested surfaces, in both orders, give the sum of the two variations of one field at a time. The terms with variations at two different fields cancel.
+* The derivative of the word is moved to the other fields by translation invariance. Then no operation acts on the word inside the surfaces, and `Approximated` replaces one field by words with labels in `M`.
+
+The hypotheses are open for the fields of the notes. The flux clause is used for all labels and stays an estimate of its own. For `M = ⊤` nothing is gained. So the theorem is conditional, and no step is finished by it.
