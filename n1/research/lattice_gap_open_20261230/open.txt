@@ -1,7 +1,6 @@
 family bound PartitionBound
-family scalar ScalarShift
 family twist TwistBound
-family small SmallBoxes
+family point PointFloor
 family coupling CouplingRate
 family shift CouplingShift
 family sign EnergyNonneg
@@ -19,8 +18,8 @@ programme wardBeside WardBesideHalf
 programme stressWard StressWard
 programme halfMultiplet HalfMultiplet
 programme latticeCharge LatticeCharge
-programme twistedPair TwistedPair
-programme periodicEstimate PeriodicEstimate
+programme signal Signal
+programme periodicEstimate Pointwise
 programme nullOnP NullOnP
 programme sameExpansion SameExpansion
 programme massComparison MassComparisonO

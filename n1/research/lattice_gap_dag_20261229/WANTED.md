@@ -1,6 +1,6 @@
 # The leaves
 
-This file lists 78 leaves. **27 of them are proved in Lean on `main`** (merged with [#1978](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1978) and [#1980](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1980)); the other 51 were open at those merges. The [current list for `Final`](../lattice_gap_open_20261230/README.md) has 26 open leaves at gluino mass 0 and 27 with a small mass.
+This file lists 78 leaves. **27 of them are proved in Lean on `main`** (merged with [#1978](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1978) and [#1980](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1980)); the other 51 were open at those merges. The [current list for `Final`](../lattice_gap_open_20261230/README.md) has 25 open leaves at gluino mass 0 and 26 with a small mass.
 
 | proved leaves | package |
 |---|---|
@@ -166,7 +166,7 @@ equivalent to what it is used for, so it is no smaller step. `no`: the data are 
 | `PartitionSize` | `Energy/Family` | yes | survived; in `final_of_lattices` it follows from the two rows above | compact link variables and a finite Grassmann integral; the constant counts volume in physical units | not checked |
 | `OnePoint` | `Energy/Family` | yes | survived | one coupling for each lattice; nothing uniform in the coupling is claimed | not checked |
 | `TwistBound` | `Energy/Family` | yes | survived | a limit statement at a fixed period; `Z_P = Z_A` satisfies it | not checked |
-| `SmallBoxes` | `Energy/Family` | yes | survived | finitely many boxes, constant may depend on `k` | not checked |
+| `SmallBoxes` | `Energy/Family` | yes | survived | finitely many boxes, constant may depend on `k`; not needed for `Final` since #2545 (`FirstPeriod.final_of_massless_six`, with `PointFloor` instead); the definition and the older roots stay | not checked |
 | `CouplingRate` | `Energy/Family` | yes | survived | in the notes the bare coupling solves a fitting condition in each box; the solution is a uniform limit of a contraction, so it is holomorphic (trajectory note, §2) | not checked |
 | `TwoBoxes` | `Energy/Family` | yes | survived | for the lattices of the notes `side` and `size` are proved, and `coupling` is the leaf `CouplingShift`; the two lattices are the same lattice; `K`, `C₁` come from the choice of the family | not checked |
 | `EnergyGrowth` | `Energy/Family` | yes | survived | `e = 0`; numerical model in `Checks/FamilyModel.lean` | not checked |
@@ -326,6 +326,8 @@ Every row whose source is the older functional (Algebra, Action, Witness) also n
 
 Of the smaller leaves in [SPLITS.md](SPLITS.md), `RSquareHalf` is not needed for `Final` since #2414 (`ChargeSquare.final_of_massless_seven`); the definition and the older roots stay.
 Of the leaves above, `FilledCellsO` is not needed since #2463 (`FixedWords.final_of_massless_seven`), and of `Contact` the weaker `ContactIsLowerN` is enough at mass 0. The definitions and the older roots stay.
+Weaker estimates stand in place of these: `PeriodicTests.Pointwise` for `PeriodicEstimate` (#2510), `MagneticVacuum.Signal` for `TwistedPair` (#2528),
+and `FirstPeriod.PointFloor` for `SmallBoxes` and `ScalarShift` (#2545, `FirstPeriod.final_of_massless_six`), the exchange for `OnePoint`. `PointFloor` is still an estimate. Its only proof in the notes goes through the scalar comparison and the first boxes. The definitions and the older roots stay.
 
 Not leaves any more: `ChargeWitness`, by `ChargeWitness.chargeWitness_of_ward` from `EuclideanWardO`, `OddCurrents` and `WardAtRealTime`; `CurrentConserved` and both traces, by `TraceBalance.derive` and `TraceBalance.conserved` of #1743 (merged), application `conserved_of_leaves`; `MixtureInjective`, by `FieldNodes.mixtureInjective_of_leaves`.
 
@@ -400,7 +402,7 @@ This is the clause `plus` of the choice `OneMap.Renorm`, and `Xi.pair_of_exact` 
 
 Satisfiable because:
 
-- `TwistedPair`: the note proves more, with an upper bound, for the intended `Z`. `c` comes before the period and the cutoff. The four plus zero modes give a pair of positive sign, and the vacuum is positive. The tests `X.f`, `X.g` are fixed.
+- `TwistedPair` (not needed for `Final` since #2528, `MagneticVacuum.Signal` instead; the definition and the older roots stay): the note proves more, with an upper bound, for the intended `Z`. `c` comes before the period and the cutoff. The four plus zero modes give a pair of positive sign, and the vacuum is positive. The tests `X.f`, `X.g` are fixed.
 - `PeriodicBound`: the words are divided by the vacuum, so its lower bound relative to the numerators is a part of this leaf. The constants depend on the labels and on the compact sets, not on the period or the tests. The premise makes the supports disjoint on the torus, also across a period. No test in contact.
 - `PeriodicLimits`: compactness, for a countable dense set of tests and a countable spanning set of labels, with a diagonal choice. It is a statement "there are `q`, `e`". The pair of plus bilinears is one of these words.
 - `PeriodicLocal`: `v` in `period` is a multiple of `d`, a symmetry of P for gauge-invariant fields (the spin structure of P is periodic). `translate` moves all tests together. All tests stay disjoint in the cube.
@@ -455,7 +457,7 @@ about one `S : Disk fam`: the scalar taken out of `Z_A`, `Z_P` and the continuat
 | `PartitionSize` | `Z_A`, `Z_P` are holomorphic in the coupling and at most `e^{M V}`, uniformly | First boxes (1); Vacuum energy Lemma 1 (b) | the division notes of U05 | Lean; for P the note did not go through the packets again (§8) | U05 |
 | `OnePoint` | for each lattice one real coupling with `Z_A >= e^{-A V}` | Division periods (3) | as before | Lean | U05 |
 | `TwistBound` | at a fixed period `Z_P <= Z_A` in the limit | Vacuum energy Lemma 2 | none | Lean | nobody |
-| `SmallBoxes` | in the first `k` boxes `Z_P >= e^{-A}` | Vacuum energy Lemma 3 | none | Lean | nobody |
+| `SmallBoxes` | in the first `k` boxes `Z_P >= e^{-A}` | Vacuum energy Lemma 3 | none | Lean | nobody; not needed for `Final` since #2545, `PointFloor` instead; the definition and the older roots stay |
 | `CouplingRate` | the bare coupling is holomorphic with bounded derivative | Occupied trajectory (4), (6) | `mass_gap_u03_actual_overlap_fitted_trajectory_20261229`: the fit as a complex contraction. By its README the correction of the finer scales is an input | we did not compare its theorems with this leaf | U03 |
 | `TwoBoxes` | the lattice `(i + k, N)` at `δ` is the lattice `(i, N + K)` at a coupling `δ'` that is smaller by at most `C₁` | Vacuum energy (15), (16); Division periods §§1, 2 | `originalU05ActualRatioRecursion851` | the identity (16) is a hypothesis there | nobody |
 | `EnergyGrowth` | `\|e\| <= C_η e^{η H}`, uniformly | Vacuum energy Lemma 6 (b) | `OriginalU05AdaptiveNormalization851` | the small cells (19)-(21) | nobody; not needed for `Final` since #2368 (`SlopeSelection.final_of_massless`); the definition and the older roots stay |

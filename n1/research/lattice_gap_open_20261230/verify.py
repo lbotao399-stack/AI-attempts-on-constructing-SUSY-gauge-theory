@@ -6,11 +6,12 @@ DIR holds the compiled modules of `n1/research/gap_of_theory_20261227/verify.py 
 given. All other modules (LatticeGap, LatticeDag, the packages with the proofs of the leaves, upstream's) are compiled again with
 `--trust=0`. Then the script checks that the conclusion of both theorems is `LatticeGap.Final`, that the open leaves are those of `open.txt`,
 that the conditions inside the data types are those of `conditions.txt` (the kind of each is a judgement, Lean does not check it), and the axioms.
-`open.txt` lists the leaves of `FixedWords.final_of_open_seven`. At gluino mass 0, `FixedWords.final_of_massless_seven` drops
+`open.txt` lists the leaves of `FirstPeriod.final_of_open_six`. At gluino mass 0, `FirstPeriod.final_of_massless_six` drops
 `MassComparisonO` and takes only the clause `zero` of `ContactN`.
 `LatticeOpen/Selected.lean` compares these two statements and their weaker forms with `LatticeOpen.final_of_open` and
 `LatticeOpen.final_of_massless`. The estimates omit `growth` (#2368). The programme omits `rSquareHalf` (#2414)
-and `filledCells`, and the contact estimate is `ContactIsLowerN` (#2463).
+and `filledCells`, and the contact estimate is `ContactIsLowerN` (#2463). `Pointwise` replaces `PeriodicEstimate` (#2510),
+`Signal` replaces `TwistedPair` (#2528), and `PointFloor` replaces `ScalarShift` and `SmallBoxes` (#2545).
 `Weaker.lean` and `Scalar.lean` compare their statements with the same older roots. They change only the estimates
 (`WeakEstimates`) or the scalar (`AveragedRenorm`), respectively. The conditions are listed for the averaged scalar.
 """
@@ -34,8 +35,11 @@ ORDERED = HERE.parent / "mass_gap_d01_ordered_mass_comparison_20261230"  # upstr
 SELECTION = HERE.parent / "overlap_energy_selection_20261231"  # upstream's: the choice of the couplings and periods without EnergyGrowth
 SQUARE = HERE.parent / "overlap_charge_square_20261231"  # upstream's: the charge square from the other leaves
 WORDS = HERE.parent / "overlap_fixed_words_20261231"  # upstream's: the bounds for one fixed word at a time, without FilledCellsO
-THEOREMS = "final_of_open final_of_massless final_of_open_averaged final_of_massless_averaged AveragedRenorm.renorm final_of_open_weak final_of_massless_weak weak_iff final_of_open_selected final_of_massless_selected selected_of_seven equations_of_frame strictFinal_of_massless renorm_exact renorm_atMassZero act_of_frame facts_of_words chargesAct Massless.massComparison Massless.contact massless_atMassZero closed family small".split()
-LEFT = "FixedWords.final_of_open_seven FixedWords.final_of_massless_seven".split()
+TESTS = HERE.parent / "overlap_periodic_tests_20261231"  # upstream's: the bound on the small torus for one fixed word of tests
+MAGNETIC = HERE.parent / "overlap_magnetic_vacuum_20261231"  # upstream's: a signal in place of the pair bound
+PERIOD = HERE.parent / "overlap_first_period_20261231"  # upstream's: one lower bound for each retained period
+THEOREMS = "final_of_open final_of_massless final_of_open_averaged final_of_massless_averaged AveragedRenorm.renorm final_of_open_weak final_of_massless_weak weak_iff final_of_open_selected final_of_massless_selected selected_of_six equations_of_frame strictFinal_of_massless renorm_exact renorm_atMassZero act_of_frame facts_of_words chargesAct Massless.massComparison Massless.contact massless_atMassZero closed family small".split()
+LEFT = "FirstPeriod.final_of_open_six FirstPeriod.final_of_massless_six".split()
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 PLAIN = {f"overlap_{x}_20261230" for x in ("stress_translation", "current_conservation", "spinor_trace_recovery", "translation_core",
                                            "odd_locality", "vacuum_recovery", "spectrum_condition")}  # their modules have no prefix
@@ -63,6 +67,9 @@ def sources(gap):
     files.update(("SlopeSelection." + p.stem, p) for p in (SELECTION / "SlopeSelection").glob("*.lean"))
     files.update(("ChargeSquare." + p.stem, p) for p in (SQUARE / "ChargeSquare").glob("*.lean"))
     files.update(("FixedWords." + p.stem, p) for p in (WORDS / "FixedWords").glob("*.lean"))
+    files.update(("PeriodicTests." + p.stem, p) for p in (TESTS / "PeriodicTests").glob("*.lean"))
+    files.update(("MagneticVacuum." + p.stem, p) for p in (MAGNETIC / "MagneticVacuum").glob("*.lean"))
+    files.update(("FirstPeriod." + p.stem, p) for p in (PERIOD / "FirstPeriod").glob("*.lean"))
     for root in (GAP, DAG, *PROOFS, HERE):
         for p in root.rglob("*.lean"):
             files.setdefault(".".join(p.relative_to(root).with_suffix("").parts), p)
@@ -84,7 +91,7 @@ def main():
     leaves = [x.split()[:2] for x in (HERE / "open.txt").read_text().splitlines() if x.strip()]
     conditions = [x.split("#")[0].split() for x in (HERE / "conditions.txt").read_text().splitlines() if x.strip()]
     got.ensure({x[0] for x in conditions} == {"prove", "scalar", "definition", "choice"}, "unknown kind in conditions.txt")
-    tops = {"LatticeGap", "LatticeDag", "LatticeOpen", "PhysicalSector", "MassLift", "OrderedMass", "PositiveMass", "SlopeSelection", "ChargeSquare", "FixedWords"} | {q.name for p in PROOFS for q in p.iterdir() if q.is_dir()}
+    tops = {"LatticeGap", "LatticeDag", "LatticeOpen", "PhysicalSector", "MassLift", "OrderedMass", "PositiveMass", "SlopeSelection", "ChargeSquare", "FixedWords", "PeriodicTests", "MagneticVacuum", "FirstPeriod"} | {q.name for p in PROOFS for q in p.iterdir() if q.is_dir()}
     deps, todo = {}, list(ours)
     while todo:
         m = todo.pop()
