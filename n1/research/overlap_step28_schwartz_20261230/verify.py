@@ -116,6 +116,7 @@ INPUTS = (
     "ChargeLimit.Rotation.Isotropic",
     "ChargeLimit.Rotation.ChartTests",
     "ChargeLimit.Rotation.SymmetricCharts",
+    "ChargeLimit.Reconstruction.EuclideanChecks",
 )
 
 

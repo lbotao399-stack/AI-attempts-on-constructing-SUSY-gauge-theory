@@ -156,6 +156,9 @@ following conditions are equivalent to local moments on the decoded list.
 * The reflected finite tests above pass.
 * The vacuum row is Lorentz invariant and has compact graded exchange.
 
+The last condition is equivalent to [countably many Euclidean chart
+comparisons](ROTATIONS.md), including the sign for adjacent strengths.
+
 The [assembly theorems](ChargeLimit/ReflectedConstruction.lean) add
 projected bounds and either the countable fixed-triple Ward test or
 the common finite fits. In particular `Sampled.from_comparison` takes

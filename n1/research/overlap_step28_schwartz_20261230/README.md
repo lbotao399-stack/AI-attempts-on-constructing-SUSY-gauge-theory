@@ -7,6 +7,7 @@ See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [vacuum law and averaging proof](LAWS.md),
 [reconstruction from local measurements](RECONSTRUCTION.md),
 [reflection positivity and the spectrum](REFLECTION.md),
+[ordered rotations and graded locality](ROTATIONS.md),
 [independent labels and the common physical sequence](ASSEMBLY.md),
 [boost invariance without vacuum uniqueness](BOOST.md),
 [Ward test and sector transfer](WARD.md) and
@@ -39,6 +40,7 @@ The deductive starting point depends on the work available upstream.
 | The same estimates and Cauchy tests on mollifiers in any open patch per order | [Reconstruction.sampled_iff](ChargeLimit/CountedEnvelope.lean), [Sampled.decoded_eq](ChargeLimit/LocalDecode.lean) | Full convergence with the frequency bound, regularity and recovery of all boundary moments by iterated scalar limits |
 | The envelope bound and the Euclidean reflection test | [Reflection.ReflectionPositive.boundary](ChargeLimit/BoundaryPositivity.lean), [Reconstruction.Envelope.spectral](ChargeLimit/ConeConverse.lean) | Positive Gram matrix on all Schwartz words. Under the remaining local field and covariance axioms, also the exact positive-energy condition |
 | Canonical scheme, signed reflection and the two vacuum-row identities | [Reconstruction.scheme_checks_iff](ChargeLimit/SchemeChecks.lean), [Sampled.from_comparison](ChargeLimit/ReflectedConstruction.lean) | Exact local criterion with normalization. Adding projected bounds, short-distance comparison and common Ward fits gives the article target |
+| Countable comparisons on ordered Euclidean readings | [Rotation.rotation_iff](ChargeLimit/RotationCriterion.lean), [Reconstruction.euclidean_charged_iff and Sampled.from_charts](ChargeLimit/NativeConstruction.lean) | Under the sampled estimates these comparisons are equivalent to both real vacuum-row identities. They replace the two identities in the canonical construction |
 | These sampled data, with local identities, projected bounds and countable Ward tests on decoded moments | [Reconstruction.charged_law_iff](ChargeLimit/DecodedLaw.lean), [Charges.construct](ChargeLimit/DecodedLaw.lean) | Exact criterion for a bounded charged law with a common triple. The separated tests give the article target |
 | Covariant local cyclic fields with the spectrum condition, as in `SectorBase` | [Wedge.scalars](ChargeLimit/VacuumScalars.lean) | Every translation-fixed vector is Poincaré invariant, even outside the field domain |
 | A theory with all Wightman clauses except vacuum uniqueness, with invariant vectors in the domain | [Physical.Unseparated.resolve](ChargeLimit/Resolution.lean) | Wightman sectors on word domains, with all polynomial identities, uniform compact tube bounds and exact averages |
@@ -83,7 +85,10 @@ The single-table routes `Ordered.SeparatedConstruction B` and
    in items 1 and 2 by countable upper bounds and local Cauchy tests. The
    momentum bound is stronger than a bound on each compact panel. With
    the [fixed-coefficient Ward tests](WARD.md) the spectral inequalities
-   follow from the local identities and these Ward tests.
+   follow from the local identities and these Ward tests. On a canonical
+   array the [reflection](REFLECTION.md) and [chart tests](ROTATIONS.md)
+   with eventual normalization give the local identities, with the
+   spectrum already implied by the envelope.
 3. Supply one of two vacuum arguments.
    * For the finite version prove [RankAtMost](ChargeLimit/VacuumRank.lean)
      for some finite integer. This bounds the dimension modulo the closed

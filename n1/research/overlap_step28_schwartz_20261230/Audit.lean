@@ -283,6 +283,18 @@ open ChargeLimit.Physical
 #check ChargeLimit.Rotation.probes_countable
 #check ChargeLimit.Rotation.chart_tests_iff
 #check ChargeLimit.Rotation.ChartTests.rows
+#check ChargeLimit.Rotation.recover_fixed
+#check ChargeLimit.Rotation.recover_isotropic
+#check ChargeLimit.Rotation.slide_integral
+#check ChargeLimit.Rotation.face_exchange
+#check ChargeLimit.Rotation.recover_crossed
+#check ChargeLimit.Rotation.charts_iff
+#check ChargeLimit.Rotation.rotation_iff
+#check ChargeLimit.Reconstruction.euclidean_local_iff
+#check ChargeLimit.Reconstruction.EuclideanChecks.spectral
+#check ChargeLimit.Reconstruction.euclidean_bounded_iff
+#check ChargeLimit.Reconstruction.euclidean_charged_iff
+#check ChargeLimit.Reconstruction.Sampled.from_charts
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -549,6 +561,18 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Rotation.probes_countable
 #print axioms ChargeLimit.Rotation.chart_tests_iff
 #print axioms ChargeLimit.Rotation.ChartTests.rows
+#print axioms ChargeLimit.Rotation.recover_fixed
+#print axioms ChargeLimit.Rotation.recover_isotropic
+#print axioms ChargeLimit.Rotation.slide_integral
+#print axioms ChargeLimit.Rotation.face_exchange
+#print axioms ChargeLimit.Rotation.recover_crossed
+#print axioms ChargeLimit.Rotation.charts_iff
+#print axioms ChargeLimit.Rotation.rotation_iff
+#print axioms ChargeLimit.Reconstruction.euclidean_local_iff
+#print axioms ChargeLimit.Reconstruction.EuclideanChecks.spectral
+#print axioms ChargeLimit.Reconstruction.euclidean_bounded_iff
+#print axioms ChargeLimit.Reconstruction.euclidean_charged_iff
+#print axioms ChargeLimit.Reconstruction.Sampled.from_charts
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -692,5 +716,6 @@ run_cmd do
   checkInput env `ChargeLimit.Rotation.Isotropic true
   checkInput env `ChargeLimit.Rotation.ChartTests true
   checkInput env `ChargeLimit.Rotation.SymmetricCharts true
+  checkInput env `ChargeLimit.Reconstruction.EuclideanChecks true
 
 end ChargeLimitAudit
