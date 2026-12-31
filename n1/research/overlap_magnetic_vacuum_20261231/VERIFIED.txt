@@ -1,0 +1,52 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+checked MagneticVacuum.Commute 2
+checked MagneticVacuum.Endpoint 2
+checked MagneticVacuum.Gauge 2
+checked MagneticVacuum.Seam 3
+checked MagneticVacuum.Gram 8
+checked MagneticVacuum.Power 3
+checked MagneticVacuum.Normal 4
+checked MagneticVacuum.Common 2
+checked MagneticVacuum.Kinetic 2
+checked MagneticVacuum.Inverse 1
+checked MagneticVacuum.Strict 4
+checked MagneticVacuum.Division 6
+checked MagneticVacuum.Rules 1
+checked MagneticVacuum.Signal 4
+checked MagneticVacuum.Functional 1
+checked MagneticVacuum.Inputs 1
+checked MagneticVacuum.Rectangles 3
+checked MagneticVacuum.Selection 1
+checked MagneticVacuum.Chosen 1
+checked MagneticVacuum.Ordinary 3
+checked MagneticVacuum.Blocks 1
+checked MagneticVacuum.Sector 1
+checked MagneticVacuum.Menu 3
+checked MagneticVacuum.Obstruction 2
+checked MagneticVacuum.Realize 1
+checked MagneticVacuum.Average 1
+checked MagneticVacuum.Witness 2
+checked MagneticVacuum.Finish 1
+checked MagneticVacuum.Programme 2
+checked MagneticVacuum.Existence 4
+checked MagneticVacuum.Final 4
+PASS 76 individual and joint reports
+leaves massless: 26 -> 26, twistedPair replaced with signal
+leaves programme: 27 -> 27, twistedPair replaced with signal
+PASS Signal replaces TwistedPair. All other projection types agree.
+averaged data zero: 72 -> 72
+direct data zero: 73 -> 73
+averaged data open: 68 -> 68
+direct data open: 69 -> 69
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+vacuum dependency check passed, 40962 constants
+testing dependency check passed, 45474 constants
+construction dependency check passed, 81182 constants
+final dependency check passed, 94881 constants
+kernel input 76 roots, 94965 constants
+kernel accepted 76 roots, axioms #[propext, Classical.choice, Quot.sound]
