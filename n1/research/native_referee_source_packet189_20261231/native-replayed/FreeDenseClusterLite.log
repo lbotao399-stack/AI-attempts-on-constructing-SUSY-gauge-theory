@@ -1,0 +1,3 @@
+'FreeDenseClusterLite.constant_inner_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeDenseClusterLite.span_weak_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeDenseClusterLite.dense_inner_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
