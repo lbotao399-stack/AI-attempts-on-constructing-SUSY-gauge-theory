@@ -180,3 +180,49 @@ Verbatim User Comment:
 Status / Action Summary:
 Addressed: rewrote Lemma 2.2 and its proof with proper upper/lower index variance \bar z^{\bar\jmath} z^i (W_\beta)_{\bar\jmath i} \ge 0 (\bar z^{\bar\jmath} = \overline{z^j}, (W_\beta)_{\bar\jmath i} := W_\beta(U_j^{-1} U_i), M^a{}_b = z^i (U_i)^a{}_b), harmonized upper/lower indices across Section 2 ((\Ad U)^A{}_B, \lambda_\alpha^A, \eta^I \lambda_I, v_e^A \partial_{e,A}, w_I \partial/\partial\lambda_I), and recorded universal upper/lower index variance mindfulness permanently in lbotao399-stack/research-writing-skills.
 ================================================================================
+
+================================================================================
+[2026-12-31 07:52 PST]
+File: paper/flagship/main.pdf
+Location: Section 2.1 ("Links, plaquettes and the weight of the gauge field"), Pages 9-11 (5 inline comments + standing default GitHub sync confirmation)
+
+Comment 5.1 — Location: Proof of Lemma 2.2 (Gram-matrix trace indices)
+Selected Excerpt:
+Tr(U_i^{-1} U_j) = \sum_{k,l} \overline{(U_i)_{kl}} (U_j)_{kl}
+Verbatim User Comment:
+这里也是注意上下标
+Status / Action Summary:
+Addressed: wrote out the explicit entry-level Gram contraction in Lemma 2.2 with genuine upper/lower operator variance on C^2: G_{\bar\jmath i} = (U_j^\dagger)^b{}_a (U_i)^a{}_b = \delta_{\bar a a}\delta^{b\bar b}\,\overline{(U_j)}^{\,\bar a}{}_{\bar b}(U_i)^a{}_b and \bar z^{\bar\jmath} z^i G_{\bar\jmath i} = (M^\dagger)^b{}_a M^a{}_b = \delta_{\bar a a}\delta^{b\bar b}\,\overline M^{\,\bar a}{}_{\bar b} M^a{}_b = \Tr(M^\dagger M) \ge 0.
+
+Comment 5.2 — Location: Pure-gauge transfer matrix paragraph, integral operator K
+Selected Excerpt:
+let K be the integral operat
+Verbatim User Comment:
+what do you mena by integral operator
+Status / Action Summary:
+Addressed: defined the single-slice Hilbert space \mathcal H_{\mathrm{slice}} := L^2(SU(2)^{E_{\mathrm{sp}}}, dU) and wrote out the integral operator K explicitly as (K\Psi)(U') := \int_{SU(2)^{E_{\mathrm{sp}}}} (\prod_{e\in E_{\mathrm{sp}}} W_\beta(U'_e U_e^{-1}))\Psi(U)\,dU (Eq. (2.9)), explaining its physical meaning as the Euclidean electric kinetic transition amplitude between adjacent time slices in temporal gauge.
+
+Comment 5.3 — Location: Opening sentence after Lemma 2.2
+Selected Excerpt:
+the last property
+Verbatim User Comment:
+the last property ( seme positive definite)
+Status / Action Summary:
+Addressed: replaced vague "the last property" with "the positive-semidefiniteness property in Lemma 2.2" and opened the paragraph by stating the physical goal of slicing the 4D Euclidean torus along x_0 to obtain \Tr(T^n).
+
+Comment 5.4 — Location: Gauge-invariant projection P
+Selected Excerpt:
+d let P be the projection to gauge-invariant functions
+Verbatim User Comment:
+be exact,现在太粗糙
+Status / Action Summary:
+Addressed: wrote out the spatial gauge action (U^h)_{\mathbf x,k} := h(\mathbf x) U_{\mathbf x,k} h(\mathbf x + \hat k)^{-1} and defined the Haar-averaging orthogonal projection explicitly in Eq. (2.10): (P\Psi)(U) := \int_{SU(2)^{\Lambda_{\mathrm{sp}}}} \Psi(U^h)\,dh with P^\dagger = P = P^2 and \mathcal H_{\mathrm{phys}} := P\mathcal H_{\mathrm{slice}}.
+
+Comment 5.5 — Location: Derivation of \Tr(T^n), physical meaning of K and T, and lattice Hamiltonian \hat H
+Selected Excerpt:
+For the second formula write each P as an integral over gauge transformations h of the slice. The kernel W_\beta(h(x) U'_e h(y)^{-1} U_e^{-1}) is the weight of a temporal plaquette with the temporal links h(x), h(y) (Figure 2.2). Outside its kernel one can write T = e^{-a\hat H} with a Hamiltonian that is bounded below
+Verbatim User Comment:
+这段还是太突兀，T^n公式怎么得到的不知道，K 物理意义是什么不知道，整段在干什么不知道，最后为什么突然得到哈密顿量（为什么T本质是转移矩阵）不知道
+Status / Action Summary:
+Addressed: rewrote the transfer-matrix subsection into a complete, self-contained derivation: (1) physical split of 4D plaquettes into spatial magnetic potential M^2 and temporal electric kinetic kernel K; (2) explicit proof T = PMKMP = (K^{1/2}MP)^\dagger(K^{1/2}MP) \ge 0; (3) explicit formula for the one-step integral kernel T(U^{(t+1)}, U^{(t)}) showing how integrating over slice gauge transformations h^{(t)}(\mathbf x) =: U_{(t,\mathbf x),0} supplies the temporal links and temporal plaquettes h^{(t)}(\mathbf x) U^{(t+1)}_e h^{(t)}(\mathbf y)^{-1} (U^{(t)}_e)^{-1} (matching updated Figure 2.2) so cyclic multiplication yields \Tr(T^n) = \int \prod_p W_\beta(U_p)\prod_{x,\mu} dU_{x,\mu}; and (4) identification with \Tr_{\mathcal H_{\mathrm{phys}}}((e^{-a\hat H})^n) at \ell = na and spectral logarithm \hat H := -a^{-1}\log T \ge -a^{-1}\log\|T\| on (\ker T)^\perp, plus the bridge to Section 9 when the nonlocal overlap gluino is included.
+================================================================================

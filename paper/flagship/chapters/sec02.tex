@@ -105,14 +105,19 @@ By \eqref{eq:lattice-chord}, $f(U)$ is a smooth class function supported in $\no
 c(1)&=\int_{\SU(2)}f(V)^2\,\dd V>0,\\
 f(V)f(U^{-1}V)\ne0&\implies\norm{1-U}=\norm{V-U^{-1}V}\le\norm{V-1}+\norm{1-U^{-1}V}<\varepsilon_0 .
 \end{align*}
-Set $c_{\bar\jmath i}:=c(U_j^{-1}U_i)$, $G_{\bar\jmath i}:=\Tr(U_j^{-1}U_i)$, $f_i(V):=f(U_i^{-1}V)$ and $M:=z^iU_i\in\operatorname{Mat}_2(\C)$, with matrix entries $M^a{}_b=z^i(U_i)^a{}_b$. Substituting $V\mapsto U_j^{-1}V$ and using $U_j^{-1}=U_j^\dagger$ yield
+Set $c_{\bar\jmath i}:=c(U_j^{-1}U_i)$, $G_{\bar\jmath i}:=\Tr(U_j^{-1}U_i)$ and $f_i(V):=f(U_i^{-1}V)$. Writing the matrix entries of $U_i$ on $\C^2$ as $(U_i)^a{}_b$ ($a,b\in\{1,2\}$) and those of $U_j^{-1}=U_j^\dagger$ via the $\C^2$ Hermitian metric $\delta_{\bar a a}$ as $(U_j^\dagger)^b{}_a=\delta_{\bar a a}\delta^{b\bar b}\,\overline{(U_j)}^{\,\bar a}{}_{\bar b}$, set $M^a{}_b:=z^i(U_i)^a{}_b$ so $(M^\dagger)^b{}_a=\bar z^{\bar\jmath}(U_j^\dagger)^b{}_a$. Then
+\[
+G_{\bar\jmath i}=(U_j^\dagger)^b{}_a\,(U_i)^a{}_b=\delta_{\bar a a}\delta^{b\bar b}\,\overline{(U_j)}^{\,\bar a}{}_{\bar b}\,(U_i)^a{}_b,
+\]
+and substituting $V\mapsto U_j^{-1}V$ in \eqref{eq:lattice-weight} gives
 \begin{align*}
 \bar z^{\bar\jmath}\,z^i\,c_{\bar\jmath i}
 &=\int_{\SU(2)}\bar z^{\bar\jmath}\,z^i\,f(U_j^{-1}V)f(U_i^{-1}V)\,\dd V
  =\int_{\SU(2)}\abs{z^if_i(V)}^2\,\dd V\ge0,\\
 \bar z^{\bar\jmath}\,z^i\,G_{\bar\jmath i}
-&=\bar z^{\bar\jmath}\,z^i\,\Tr(U_j^\dagger U_i)
- =\Tr(M^\dagger M)=(M^\dagger)^b{}_a\,M^a{}_b\ge0 .
+&=(M^\dagger)^b{}_a\,M^a{}_b
+ =\delta_{\bar a a}\delta^{b\bar b}\,\overline{M}^{\,\bar a}{}_{\bar b}\,M^a{}_b
+ =\Tr(M^\dagger M)\ge0 .
 \end{align*}
 Since entrywise products $(A\circ B)_{\bar\jmath i}:=A_{\bar\jmath i}B_{\bar\jmath i}$ of positive-semidefinite Hermitian kernels remain positive semidefinite, every entrywise power $(G_{\bar\jmath i})^m$ ($m\ge0$) and hence
 \[
@@ -121,11 +126,27 @@ Since entrywise products $(A\circ B)_{\bar\jmath i}:=A_{\bar\jmath i}B_{\bar\jma
 is positive semidefinite.
 \end{proof}
 
-The meaning of the last property is seen in the integral over the gauge field alone. Consider functions $\Psi$ of the spatial links of one time slice. Let $M$ be multiplication by the square root of $\prod W_\beta(U_p)$ over the spatial plaquettes, let $K$ be the integral operator with kernel $\prod_eW_\beta(U'_eU_e^{-1})$ over the spatial links, and let $P$ be the projection to gauge-invariant functions. $K$ is positive by Lemma~\ref{lattice:weight}, applied to each link, and $M$ and $K$ commute with $P$. So
-\begin{equation}\label{eq:lattice-transfer}
-T=PMKMP\ge0,\qquad \Tr T^n=\int\prod_pW_\beta(U_p)\,\dd U .
+\paragraph{Transfer matrix and lattice Hamiltonian of the pure gauge field.}
+The physical role of the positive-semidefiniteness property in Lemma~\ref{lattice:weight} appears clearly in the pure gauge integral (before adding the gluino): slicing the four-dimensional torus $\Lambda=(\Z/n)\times\Lambda_{\mathrm{sp}}$ along Euclidean time $t=x_0\in\Z/n$, where $\Lambda_{\mathrm{sp}}=(\Z/n)^3$, rewrites the four-dimensional Euclidean path integral as $\Tr(T^n)$ for a self-adjoint operator $T\ge0$ advancing quantum states by one Euclidean time step $\Delta\tau=a$~\cite{wilson,os-lattice}. Let $E_{\mathrm{sp}}=\{(\mathbf x,k):\mathbf x\in\Lambda_{\mathrm{sp}},\,k\in\{1,2,3\}\}$ be the $3n^3$ oriented spatial links of one time slice, and form the single-slice Hilbert space $\cH_{\mathrm{slice}}:=L^2\bigl(\SU(2)^{E_{\mathrm{sp}}},\dd U\bigr)$, where $\dd U=\prod_{e\in E_{\mathrm{sp}}}\dd U_e$. On $\cH_{\mathrm{slice}}$ define three bounded self-adjoint operators:
+\begin{enumerate}[label=(\arabic*)]
+\item \emph{Spatial potential half-weight $M$.} Plaquettes lying entirely inside one time slice have the weight $\prod_{p\subset\Lambda_{\mathrm{sp}}}W_\beta(U_p)\ge0$, representing $\ee^{-aV(U)}$ for the magnetic potential energy; we split it symmetrically into the multiplication operator
+\[
+(M\Psi)(U):=\Bigl(\prod_{p\subset\Lambda_{\mathrm{sp}}}W_\beta(U_p)\Bigr)^{1/2}\Psi(U),\qquad M^\dagger=M\ge0 .
+\]
+\item \emph{Temporal kinetic integral operator $K$.} In temporal gauge ($U_{(t,\mathbf x),0}=1$), a timelike plaquette above $e=(\mathbf x,k)$ between slices $t$ and $t+1$ has holonomy $U'_eU_e^{-1}\approx\exp(\ii a^2F_{0k})$, carrying the Euclidean electric kinetic action. Its transition amplitude defines the integral operator $K$ on $\cH_{\mathrm{slice}}$ mapping $\Psi$ to the function $K\Psi$ given by
+\begin{equation}\label{eq:lattice-K}
+(K\Psi)(U'):=\int_{\SU(2)^{E_{\mathrm{sp}}}}\Bigl(\prod_{e\in E_{\mathrm{sp}}}W_\beta(U'_eU_e^{-1})\Bigr)\,\Psi(U)\,\dd U .
 \end{equation}
-For the second formula write each $P$ as an integral over gauge transformations $h$ of the slice. The kernel $W_\beta(h(x)U'_eh(y)^{-1}U_e^{-1})$ is the weight of a temporal plaquette with the temporal links $h(x)$, $h(y)$ (Figure~\ref{fig:lattice-transfer}). Outside its kernel one can write $T=\ee^{-a\hH}$ with a Hamiltonian that is bounded below.
+Because $W_\beta(U'_eU_e^{-1})$ is Hermitian and positive semidefinite on each link $e$ by Lemma~\ref{lattice:weight}, their tensor product is positive semidefinite on $\cH_{\mathrm{slice}}$, so $K^\dagger=K\ge0$.
+\item \emph{Gauge-invariance projection $P$.} A spatial gauge transformation $h:\Lambda_{\mathrm{sp}}\to\SU(2)$ acts on spatial links by $(U^h)_{\mathbf x,k}:=h(\mathbf x)\,U_{\mathbf x,k}\,h(\mathbf x+\hat k)^{-1}$. Averaging over normalized Haar measure $\dd h:=\prod_{\mathbf x\in\Lambda_{\mathrm{sp}}}\dd h(\mathbf x)$ defines the orthogonal projection onto the physical subspace $\cH_{\mathrm{phys}}:=P\cH_{\mathrm{slice}}$ of gauge-invariant wave functions:
+\begin{equation}\label{eq:lattice-P}
+(P\Psi)(U):=\int_{\SU(2)^{\Lambda_{\mathrm{sp}}}}\Psi(U^h)\,\dd h,\qquad P^\dagger=P=P^2 .
+\end{equation}
+\end{enumerate}
+Gauge invariance of $\Tr U_p$ and conjugation invariance of $W_\beta$ on $(U'^h)_e(U^h)_e^{-1}=h(\mathbf x)U'_eU_e^{-1}h(\mathbf x)^{-1}$ imply $PM=MP$ and $PK=KP$. Defining the one-step \emph{transfer matrix} $T:=PMKMP$ (Figure~\ref{fig:lattice-transfer}, right), positivity $K\ge0$ gives
+\begin{equation}\label{eq:lattice-transfer}
+T=PMKMP=(K^{1/2}MP)^\dagger(K^{1/2}MP)\ge0,\qquad \Tr_{\cH_{\mathrm{slice}}}(T^n)=\int\prod_pW_\beta(U_p)\prod_{x,\mu}\dd U_{x,\mu} .
+\end{equation}
 
 \begin{figure}[ht]
 \centering
@@ -137,7 +158,7 @@ For the second formula write each $P$ as an integral over gauge transformations 
 \draw[red!65!black,line width=1pt,->,densely dashed] (3.2,0)--(3.2,1.67) node[midway,right=2pt] {$h(y)$};
 \foreach \x in {0,3.2} \foreach \y in {0,1.75} \fill (\x,\y) circle (1.7pt);
 \node[below left=1pt] at (0,0) {$x$}; \node[below right=1pt] at (3.2,0) {$y$};
-\node[font=\scriptsize] at (1.6,0.88) {$W_\beta(h_x^{-1}U_e h_y U'^{-1}_e)$};
+\node[font=\scriptsize] at (1.6,0.88) {$W_\beta(h_xU'_eh_y^{-1}U_e^{-1})$};
 \end{scope}
 \begin{scope}[xshift=4.85cm,yshift=0.85cm,
  op/.style={draw=black!50,rounded corners=2pt,minimum height=7.0mm,inner xsep=3.8pt,fill=black!4}]
@@ -152,9 +173,19 @@ For the second formula write each $P$ as an integral over gauge transformations 
   {action order (right to left): gauge projection $P\to$ half spatial weight $M\to$ temporal kernel $K\to M\to P$};
 \end{scope}
 \end{tikzpicture}
-\caption{The positive transfer matrix $T=PMKMP$ in \eqref{eq:lattice-transfer}. Left: integrating the gauge projection $P$ over slice gauge transformations $h(x)$ supplies the temporal links of each space-time plaquette. Right: right-to-left operator order acting on a wave function $\Psi(U)$ of one time slice.}
+\caption{The positive transfer matrix $T=PMKMP$ in \eqref{eq:lattice-transfer}. Left: integrating the gauge projection $P$ over slice gauge transformations $h(x)$ supplies the temporal links of each space-time plaquette $h_xU'_eh_y^{-1}U_e^{-1}$. Right: right-to-left operator order acting on a wave function $\Psi(U)\in\cH_{\mathrm{slice}}$ of one time slice.}
 \label{fig:lattice-transfer}
 \end{figure}
+
+To verify the trace identity in \eqref{eq:lattice-transfer}, note that $PMKMP=MKMP$, so $T^n=(MKMP)^n$. For the step from slice $t$ (links $U^{(t)}$) to slice $t+1$ (links $U^{(t+1)}$), changing variable $U\mapsto U^{(t)}:=U^{h^{(t)}}$ in $(KPM\Psi)(U^{(t+1)})$ turns $U'_eU_e^{-1}$ on $e=(\mathbf x,k)$ ($\mathbf y=\mathbf x+\hat k$) into $U^{(t+1)}_eh^{(t)}(\mathbf y)^{-1}(U^{(t)}_e)^{-1}h^{(t)}(\mathbf x)$, which is conjugate to the temporal plaquette $U_{(t,\mathbf x;\,0,k)}=h^{(t)}(\mathbf x)U^{(t+1)}_eh^{(t)}(\mathbf y)^{-1}(U^{(t)}_e)^{-1}$ when $h^{(t)}(\mathbf x)=:U_{(t,\mathbf x),0}$ is identified with the temporal link variable (Figure~\ref{fig:lattice-transfer}, left). Hence $T$ has the explicit integral kernel
+\begin{align*}
+T\bigl(U^{(t+1)},U^{(t)}\bigr)
+&=\int_{\SU(2)^{\Lambda_{\mathrm{sp}}}}\dd h^{(t)}\,M\bigl(U^{(t+1)}\bigr)\,M\bigl(U^{(t)}\bigr)\\
+&\qquad\times\prod_{e=(\mathbf x,k)\in E_{\mathrm{sp}}}W_\beta\bigl(h^{(t)}(\mathbf x)U^{(t+1)}_eh^{(t)}(\mathbf y)^{-1}(U^{(t)}_e)^{-1}\bigr).
+\end{align*}
+Multiplying $n$ kernels cyclically around $t\in\Z/n$ ($U^{(n)}\equiv U^{(0)}$) pairs the two factors $M(U^{(t)})^2=\prod_{p\subset\{t\}\times\Lambda_{\mathrm{sp}}}W_\beta(U_p)$ on every spatial slice while $\prod_{t=0}^{n-1}\dd h^{(t)}\,\dd U^{(t)}=\prod_{x,\mu}\dd U_{x,\mu}$ integrates over all temporal and spatial links, assembling $\int\prod_pW_\beta(U_p)\prod_{x,\mu}\dd U_{x,\mu}$.
+
+In continuum quantum mechanics on a Euclidean time circle of circumference $\per=na$, the partition function is $\Tr_{\cH_{\mathrm{phys}}}(\ee^{-\per\hH})=\Tr_{\cH_{\mathrm{phys}}}\bigl((\ee^{-a\hH})^n\bigr)$, where $\ee^{-a\hH}$ evolves states by one Euclidean step $a$. Because $T$ in \eqref{eq:lattice-transfer} is self-adjoint, bounded ($0\le T\le\norm T<\infty$) and positive semidefinite---rather than having negative or complex eigenvalues---the spectral theorem defines a self-adjoint lattice Hamiltonian $\hH:=-a^{-1}\log T\ge-a^{-1}\log\norm T$ bounded below on $(\ker T)^\perp\subset\cH_{\mathrm{phys}}$, with $T=\ee^{-a\hH}$ there (states in $\ker T$ decouple after one step). Once the overlap gluino is included in Section~\ref{sec:lattice-overlap}, its nonlocal coupling across time slices replaces this single-step transfer matrix by the reflection-positivity construction of Section~\ref{sec:limits}, where Lemma~\ref{lattice:weight} supplies the same link positivity across the reflection plane.
 
 \subsection{The gluino on the lattice}\label{sec:lattice-overlap}
 
