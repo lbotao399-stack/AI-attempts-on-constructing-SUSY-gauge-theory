@@ -247,6 +247,12 @@ open ChargeLimit.Physical
 #check ChargeLimit.Coordinates.Grid.Selected.aggregate
 #check ChargeLimit.Coordinates.Grid.FixedPeriods.construct
 #check ChargeLimit.Coordinates.Grid.FixedPeriods.charged
+#check ChargeLimit.Reflection.AnalyticKernel.positive
+#check ChargeLimit.Reflection.ReflectionPositive.compact
+#check ChargeLimit.Reflection.ReflectionPositive.boundary
+#check ChargeLimit.GNS.MomentumCuts.spectrum
+#check ChargeLimit.GNS.LocalMoments.spectral_iff
+#check ChargeLimit.Reconstruction.Envelope.spectral
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -477,6 +483,12 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Coordinates.Grid.Selected.aggregate
 #print axioms ChargeLimit.Coordinates.Grid.FixedPeriods.construct
 #print axioms ChargeLimit.Coordinates.Grid.FixedPeriods.charged
+#print axioms ChargeLimit.Reflection.AnalyticKernel.positive
+#print axioms ChargeLimit.Reflection.ReflectionPositive.compact
+#print axioms ChargeLimit.Reflection.ReflectionPositive.boundary
+#print axioms ChargeLimit.GNS.MomentumCuts.spectrum
+#print axioms ChargeLimit.GNS.LocalMoments.spectral_iff
+#print axioms ChargeLimit.Reconstruction.Envelope.spectral
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -611,5 +623,7 @@ run_cmd do
   checkInput env `ChargeLimit.Coordinates.Grid.Bounded true
   checkInput env `ChargeLimit.Coordinates.Grid.Comparisons true
   checkInput env `ChargeLimit.Coordinates.Grid.Absolute true
+  checkInput env `ChargeLimit.Reflection.ReflectionPositive true
+  checkInput env `ChargeLimit.GNS.MomentumCuts true
 
 end ChargeLimitAudit

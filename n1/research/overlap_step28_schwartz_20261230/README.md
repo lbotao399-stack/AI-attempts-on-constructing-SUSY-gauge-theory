@@ -6,6 +6,7 @@ on the overlap-adjoint route. Li Botao (lbotao399-stack), operator, with OpenAI 
 See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [vacuum law and averaging proof](LAWS.md),
 [reconstruction from local measurements](RECONSTRUCTION.md),
+[reflection positivity and the spectrum](REFLECTION.md),
 [independent labels and the common physical sequence](ASSEMBLY.md),
 [boost invariance without vacuum uniqueness](BOOST.md),
 [Ward test and sector transfer](WARD.md) and
@@ -36,6 +37,7 @@ The deductive starting point depends on the work available upstream.
 | Pointwise bounds on the signed lattice tests and scaling of the regulators | [Ordered.Regulators.Bounded.extract](ChargeLimit/LatticeCompact.lean) | One subsequence converges at every order on all ordered tests |
 | Scaling with two countable sets of numerical bounds | [Reconstruction.counted_bounds_iff](ChargeLimit/CountedEnvelope.lean), [CountedBounds.extract](ChargeLimit/CountedEnvelope.lean) | Exact limsup estimate on all finite combinations and a subsequence with a tempered spectral continuation |
 | The same estimates and Cauchy tests on mollifiers in any open patch per order | [Reconstruction.sampled_iff](ChargeLimit/CountedEnvelope.lean), [Sampled.decoded_eq](ChargeLimit/LocalDecode.lean) | Full convergence with the frequency bound, regularity and recovery of all boundary moments by iterated scalar limits |
+| The envelope bound and the Euclidean reflection test | [Reflection.ReflectionPositive.boundary](ChargeLimit/BoundaryPositivity.lean), [Reconstruction.Envelope.spectral](ChargeLimit/ConeConverse.lean) | Positive Gram matrix on all Schwartz words. Under the remaining local field and covariance axioms, also the exact positive-energy condition |
 | These sampled data, with local identities, projected bounds and countable Ward tests on decoded moments | [Reconstruction.charged_law_iff](ChargeLimit/DecodedLaw.lean), [Charges.construct](ChargeLimit/DecodedLaw.lean) | Exact criterion for a bounded charged law with a common triple. The separated tests give the article target |
 | Covariant local cyclic fields with the spectrum condition, as in `SectorBase` | [Wedge.scalars](ChargeLimit/VacuumScalars.lean) | Every translation-fixed vector is Poincaré invariant, even outside the field domain |
 | A theory with all Wightman clauses except vacuum uniqueness, with invariant vectors in the domain | [Physical.Unseparated.resolve](ChargeLimit/Resolution.lean) | Wightman sectors on word domains, with all polynomial identities, uniform compact tube bounds and exact averages |

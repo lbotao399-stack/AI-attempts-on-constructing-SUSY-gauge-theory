@@ -107,6 +107,8 @@ INPUTS = (
     "ChargeLimit.Coordinates.Grid.Bounded",
     "ChargeLimit.Coordinates.Grid.Comparisons",
     "ChargeLimit.Coordinates.Grid.Absolute",
+    "ChargeLimit.Reflection.ReflectionPositive",
+    "ChargeLimit.GNS.MomentumCuts",
 )
 
 
