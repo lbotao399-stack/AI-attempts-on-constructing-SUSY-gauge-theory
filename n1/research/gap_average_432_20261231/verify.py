@@ -2,8 +2,8 @@
 
     python3 n1/research/gap_average_432_20261231/verify.py --paper DIR [--paper DIR ...] --library DIR [--library DIR ...] [--objects DIR ...] [--lean LEAN] [--jobs 24] [--out NEWDIR]
 
-Sources: this directory, `../gap_from_target_432_20261230` (with its `merged/`), `../gap_theorem_432_20261230`, `../target_reconstruction_20261230` and its `donors/`, and one file of
-`../overlap_step16_lean_20261230`. The directories of `--paper` hold the objects of #1639 (`Paper/*.olean` and its library `YM`); the library directories hold the compiled Mathlib and its dependencies.
+Sources: this directory, `../gap_from_target_432_20261230` (with its `merged/`), `../gap_theorem_432_20261230`, `../target_reconstruction_20261230` and its `donors/`, `../overlap_actual_source_20261231/translation`,
+and one file of `../overlap_step16_lean_20261230`. The directories of `--paper` hold the objects of #1639 (`Paper/*.olean` and its library `YM`); the library directories hold the compiled Mathlib and its dependencies.
 Without `--objects` everything else is compiled here with `--trust=0`. Lean 4.32 reports for an imported theorem the axioms that were stored when it was compiled, so only this run is a complete check.
 With `--objects` the modules of the other packages are taken from these directories, if all their objects are there, and only this directory is compiled; the last line says so.
 """
@@ -15,10 +15,11 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 JOIN, GAP, TARGET = HERE.parent / "gap_from_target_432_20261230", HERE.parent / "gap_theorem_432_20261230", HERE.parent / "target_reconstruction_20261230"
 OTHER = {"Step16Prep.DiagonalSequence": HERE.parent / "overlap_step16_lean_20261230/interface/DiagonalSequence.lean"}
+TRANSLATION = HERE.parent / "overlap_actual_source_20261231/translation"
 LIBRARIES = {"Mathlib", "Paper"}
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 FORBIDDEN = re.compile(r"\b(sorry|admit|axiom|native_decide|unsafe|implemented_by|extern|debug\.skipKernelTC)\b")
-CHECK = """import GapAverage.Words
+CHECK = """import GapAverage.Open
 example : GapAverage.Port.SectorExpansion := GapAverage.sectorExpansion
 example : GapAverage.GapFromAverage := GapAverage.gapFromAverage
 example : GapAverage.GapAverageInputs → GapFromTarget.SuperYangMillsWithGap := GapAverage.superYangMillsWithGap_of_averageInputs
@@ -26,9 +27,10 @@ example : GapAverage.FourInSectors := GapAverage.fourInSectors
 example : GapAverage.GapFromAllAverage := GapAverage.gapFromAllAverage
 example : GapAverage.GapFromPeriods := GapAverage.gapFromPeriods
 example : GapAverage.GapFromWords := GapAverage.gapFromWords
+example : GapAverage.GapFromOpen := GapAverage.gapFromOpen
 """
 THEOREMS = ["GapAverage.sectorExpansion", "GapAverage.gapFromAverage", "GapAverage.superYangMillsWithGap_of_averageInputs", "GapAverage.fourInSectors",
-            "GapAverage.gapFromAllAverage", "GapAverage.gapFromPeriods", "GapAverage.gapFromWords"]
+            "GapAverage.gapFromAllAverage", "GapAverage.gapFromPeriods", "GapAverage.gapFromWords", "GapAverage.gapFromOpen"]
 
 
 def fail(text):
@@ -66,9 +68,9 @@ def sources():
     for _, path, digest in ((r[0], *x) for r in rows for x in (r[1:3], r[3:5])):
         if path != "-" and hashlib.sha256((HERE.parent / path).read_bytes()).hexdigest() != digest:
             fail(f"{path} has changed since it was merged")
-    for root in (HERE, JOIN, GAP, TARGET, TARGET / "donors"):
+    for root in (HERE, JOIN, GAP, TARGET, TARGET / "donors", TRANSLATION):
         for m, p in modules(root).items():
-            if m in files and m not in merged:
+            if m in files and m not in merged and files[m].read_bytes() != p.read_bytes():
                 fail(f"two sources for {m}: {files[m]} and {p}")
             files[m] = p
     return {**files, **merged}

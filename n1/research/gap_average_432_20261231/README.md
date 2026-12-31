@@ -9,6 +9,9 @@ theorem GapAverage.gapFromPeriods :
     (∃ X : TargetReconstruction.PeriodicInputs, Nonempty (GapClauses X.o X.G X.j X.d X.δ X.z X.y)) → GapFromTarget.SuperYangMillsWithGap
 theorem GapAverage.gapFromWords :
     (∃ X : TargetReconstruction.WordInputs, Nonempty (GapClauses X.o (pointsOf X.W) X.j X.d X.δ X.z X.y)) → GapFromTarget.SuperYangMillsWithGap
+theorem GapAverage.gapFromOpen :  -- the clauses beside `OpenInputs`, asked for every limit
+    (∃ I : TargetReconstruction.OpenInputs, ∀ φ ψ S W, StrictMono φ → StrictMono ψ → I.X.CutoffLimit I.c I.β φ S → PeriodLimit ψ S W →
+      ∃ Y : LimitData I.X W, Nonempty (GapClauses Y.o (pointsOf Y.W') Y.j Y.d Y.δ Y.z Y.y)) → GapFromTarget.SuperYangMillsWithGap
 ```
 
 **The theorems are conditional. No clause of the inputs is proved, and no inhabitant is constructed.** They say what is enough. In `AllAverageInputs` (`AllAverage.lean`) no clause speaks about a
@@ -56,6 +59,8 @@ All four are open. This is not less physics: only the closed mathematics between
 `Clauses.lean`: `GapClauses o G j d δ z y` has the clauses of `AllAverageInputs` that serve only the gap, with the same texts, as a structure of its own. `superYangMillsWithGap_of_clauses` takes any `AverageInputs`
 and the clauses for its data. `Periods.lean`: `PeriodicInputs` (correlations at fixed periods, labels, supercurrent) gives `AverageInputs` with the same data, so these inputs and the clauses give the target with the gap.
 `Words.lean`: the same for `WordInputs`, the smeared correlations, with the functions `pointsOf W`. The clauses are unchanged.
+`Open.lean`: the same for `OpenInputs`, the one list of what is left for the target. That list does not assume that anything converges, and its last clause is asked for every limit `W`; the labels and the variations are
+chosen after `W`. So the clauses of the gap are asked in the same place: for every limit there are data with the clauses of `LimitData` and those of `GapClauses`. The proof is bookkeeping.
 Neither structure is proved.
 
 ## Sources
