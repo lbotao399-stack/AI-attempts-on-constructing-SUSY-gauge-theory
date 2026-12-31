@@ -565,6 +565,22 @@ INPUTS = (
     "ChargeLimit.ScalarMass.Priced",
     "ChargeLimit.ScalarMass.mean",
     "ChargeLimit.ScalarMass.cost",
+    "ChargeLimit.Separated.Permitted",
+    "ChargeLimit.Separated.response",
+    "ChargeLimit.Separated.SpaceGap",
+    "ChargeLimit.Separated.Slow",
+    "ChargeLimit.Separated.Moments",
+    "ChargeLimit.Separated.Letters",
+    "ChargeLimit.Separated.Allowed",
+    "ChargeLimit.Separated.price",
+    "ChargeLimit.Separated.series",
+    "ChargeLimit.Separated.Local",
+    "ChargeLimit.Separated.breaking",
+    "ChargeLimit.Separated.centered",
+    "ChargeLimit.Separated.Scales",
+    "ChargeLimit.Separated.Probes",
+    "ChargeLimit.Separated.Permit",
+    "ChargeLimit.Separated.Test",
 )
 
 

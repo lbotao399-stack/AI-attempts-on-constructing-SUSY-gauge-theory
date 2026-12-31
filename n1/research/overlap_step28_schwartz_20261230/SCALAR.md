@@ -153,3 +153,5 @@ denominator or optimization over a volume-dependent positive mass.
 
 The proof supplies no uniform-in-period upper bound on the $M_j$.
 Growth along a scaling sequence is a separate question.
+For the [centered breaking comparison](SEPARATED.md) at two
+points the sufficient growth test uses only $M_0$ through $M_3$.

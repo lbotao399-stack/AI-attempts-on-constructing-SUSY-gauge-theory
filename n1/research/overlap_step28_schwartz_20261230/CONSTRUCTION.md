@@ -33,6 +33,10 @@ They include the unrestricted sum over the second endpoint.
 allow arbitrary repeated sites in the external word.
 The [finite scalar moment theorem](SCALAR.md) controls normalized
 minors of fixed order using only the unperturbed massless theory.
+The [centered comparison](SEPARATED.md) then gives uniform
+suppression of the cross contractions on separated compact tests
+under finite-order growth bounds. It includes both projected
+charges with unrestricted external mixing on the index window.
 
 ## Equivalent input using the actual breaking
 

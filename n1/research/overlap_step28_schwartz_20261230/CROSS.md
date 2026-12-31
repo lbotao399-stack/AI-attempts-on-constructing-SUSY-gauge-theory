@@ -5,7 +5,8 @@
 [`Cross.rows` and `Cross.charged`](ChargeLimit/CrossRows.lean)
 bound the actual signed expectation at zero mass. The same constants
 apply to the projected odd rows when the external word has definite
-charge. No bound on an inverse Dirac operator, a logarithmic Wilson
+charge. For arbitrary mixtures a [two-term rotation](SEPARATED.md)
+gives the projected estimate with finite scalar costs. No bound on an inverse Dirac operator, a logarithmic Wilson
 derivative or a conditional density enters.
 
 ## Finite statement
@@ -94,3 +95,5 @@ after projection as well. The forbidden phase gives exact zero.
 These are unconditional finite estimates. A continuum application
 must compare the decay to the growth of the price and of the
 partition ratio along **the same** regulator sequence.
+Alternatively use [the scalar moment version](SEPARATED.md),
+which removes this ratio and includes the Ward normalization.

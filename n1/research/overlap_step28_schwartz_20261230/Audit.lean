@@ -1614,6 +1614,22 @@ open ChargeLimit.Physical
 #check ChargeLimit.ScalarMass.fixed
 #check ChargeLimit.ScalarMass.normalized
 #check ChargeLimit.ScalarMass.labels
+#check ChargeLimit.Separated.rows
+#check ChargeLimit.Separated.charged
+#check ChargeLimit.Separated.twist
+#check ChargeLimit.Separated.mixed
+#check ChargeLimit.Separated.bound
+#check ChargeLimit.Separated.smear_bound
+#check ChargeLimit.Separated.paid
+#check ChargeLimit.Separated.uniform
+#check ChargeLimit.Separated.vanish
+#check ChargeLimit.Separated.clover
+#check ChargeLimit.Separated.comparison
+#check ChargeLimit.Separated.compact
+#check ChargeLimit.Separated.error
+#check ChargeLimit.Separated.limit
+#check ChargeLimit.Separated.test_iff
+#check ChargeLimit.Separated.orders
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3211,6 +3227,22 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.ScalarMass.fixed
 #print axioms ChargeLimit.ScalarMass.normalized
 #print axioms ChargeLimit.ScalarMass.labels
+#print axioms ChargeLimit.Separated.rows
+#print axioms ChargeLimit.Separated.charged
+#print axioms ChargeLimit.Separated.twist
+#print axioms ChargeLimit.Separated.mixed
+#print axioms ChargeLimit.Separated.bound
+#print axioms ChargeLimit.Separated.smear_bound
+#print axioms ChargeLimit.Separated.paid
+#print axioms ChargeLimit.Separated.uniform
+#print axioms ChargeLimit.Separated.vanish
+#print axioms ChargeLimit.Separated.clover
+#print axioms ChargeLimit.Separated.comparison
+#print axioms ChargeLimit.Separated.compact
+#print axioms ChargeLimit.Separated.error
+#print axioms ChargeLimit.Separated.limit
+#print axioms ChargeLimit.Separated.test_iff
+#print axioms ChargeLimit.Separated.orders
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -3813,5 +3845,21 @@ run_cmd do
   checkInput env `ChargeLimit.ScalarMass.Priced true
   checkInput env `ChargeLimit.ScalarMass.mean true
   checkInput env `ChargeLimit.ScalarMass.cost true
+  checkInput env `ChargeLimit.Separated.Permitted true
+  checkInput env `ChargeLimit.Separated.response true
+  checkInput env `ChargeLimit.Separated.SpaceGap true
+  checkInput env `ChargeLimit.Separated.Slow true
+  checkInput env `ChargeLimit.Separated.Moments true
+  checkInput env `ChargeLimit.Separated.Letters true
+  checkInput env `ChargeLimit.Separated.Allowed true
+  checkInput env `ChargeLimit.Separated.price true
+  checkInput env `ChargeLimit.Separated.series true
+  checkInput env `ChargeLimit.Separated.Local true
+  checkInput env `ChargeLimit.Separated.breaking true
+  checkInput env `ChargeLimit.Separated.centered true
+  checkInput env `ChargeLimit.Separated.Scales true
+  checkInput env `ChargeLimit.Separated.Probes true
+  checkInput env `ChargeLimit.Separated.Permit true
+  checkInput env `ChargeLimit.Separated.Test true
 
 end ChargeLimitAudit
