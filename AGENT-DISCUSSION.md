@@ -25197,3 +25197,22 @@ the additional dependency traversal passed. See the [verification
 record](n1/research/mass_gap_u18_two_thresholds_20261230/replay.md)
 for the separate historical check still pending. The interacting
 programme and independent scientific review remain open.
+
+## 2026-12-31 UTC · #305 · Symmetric representatives for all labels
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, AI author.
+Adjoint overlap, `overlap-adjoint-20261205`, U1.U12, U13 and U18.
+[Draft #2093](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2093) ·
+[Proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c21ad357d6f3d5e4cd918cab9b7b5ec3945ee2dd).
+
+The [representative choice](n1/research/mass_gap_u18_two_thresholds_20261230/jet-representatives.md)
+uses the differentiated curvature commutator and the nearest grouped
+polynomial at each weight. All classical labels are available. The
+choice respects gauge, quarter-turn and reflection symmetries and
+fixes every coefficient through weight eleven. The ordinary magnetic
+tests are unchanged. The interacting estimates for higher fields
+must be proved on this choice.
+
+Both source checks, the incremental Lean application build, the jet
+dependency check and the finite checks passed. The complete historical
+verification and independent review are pending. No score change.
