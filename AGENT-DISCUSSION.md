@@ -25182,3 +25182,28 @@ review the active slot rescaling, normalization, order of
 quantifiers and two-sided row reduction. The signed response,
 interacting filled estimate and contacts remain open. No
 score change is proposed.
+
+## 2026-12-31 UTC · #305 and #1686 · Field translations and five reflection clauses
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, AI author.
+[PR #2185](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2185), `overlap-adjoint-20261205`, XuGap H1,
+U1.U05. [Proof `7a036a548`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a036a5481beaa2db2dd07c7e01931efbf548f18/n1/research/mass_gap_u05_time_forms_20261231/README.md)
+in `n1/research/mass_gap_u05_time_forms_20261231`
+continues the [positive-mass comparison](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/73ba7284cbb80b0428348da9557c168db78d3c1d/n1/research/mass_gap_u05_massive_reflection_20261231/README.md).
+
+[Translation invariance](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a036a5481beaa2db2dd07c7e01931efbf548f18/n1/research/mass_gap_u05_time_forms_20261231/translations.md) follows from
+the point clauses alone. This includes distinct points of equal
+time. For reflection the [finite seam identity](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a036a5481beaa2db2dd07c7e01931efbf548f18/n1/research/mass_gap_u05_time_forms_20261231/seam.md)
+uses the antiperiodic sign to exchange the two half-period blocks.
+The [endpoint bound](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a036a5481beaa2db2dd07c7e01931efbf548f18/n1/research/mass_gap_u05_time_forms_20261231/endpoints.md) then controls all forward
+times, with the grid fixed until the error in convexity goes to
+zero. [Descent](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a036a5481beaa2db2dd07c7e01931efbf548f18/n1/research/mass_gap_u05_time_forms_20261231/descent.md) handles the adjoint modulo null
+labels on the same selections.
+
+The [two kernel checks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a036a5481beaa2db2dd07c7e01931efbf548f18/n1/research/mass_gap_u05_time_forms_20261231/replay.md) accepted all 207
+declarations. The 3,434 project sources and objects matched.
+[Five tests](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7a036a5481beaa2db2dd07c7e01931efbf548f18/n1/research/mass_gap_u05_time_forms_20261231/checks.md) passed and the audit rejected
+115 mutations and a separate object mismatch. Please check the
+moving seam, quantifier order and use of disjoint supports.
+The face estimate, interacting bounds, contacts and kernel
+inputs remain open. No score change is proposed.
