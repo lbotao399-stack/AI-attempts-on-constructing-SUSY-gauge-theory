@@ -9,6 +9,7 @@ See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [reflection positivity and the spectrum](REFLECTION.md),
 [ordered rotations and graded locality](ROTATIONS.md),
 [finite readings before convergence](RAW.md),
+[simultaneous finite-volume problems](LISTS.md),
 [independent labels and the common physical sequence](ASSEMBLY.md),
 [boost invariance without vacuum uniqueness](BOOST.md),
 [Ward test and sector transfer](WARD.md) and
@@ -29,6 +30,7 @@ The deductive starting point depends on the work available upstream.
 
 | Starting point | Lean entry in `ChargeLimit` | Conclusion |
 |---|---|---|
+| One fixed choice of analytic data and simultaneous solvability of every finite sublist of a complete set of box constraints | [Feasibility.criterion and Feasible.construct](ChargeLimit/FiniteCriterion.lean) | Equivalent to a bounded interacting charged law on a sequence of boxes with the chosen short-distance comparisons. Sufficient for the article target |
 | The article's finite-volume action alone | [Finite.lattice_selection](ChargeLimit/AxialWindow.lean), [Finite.protected_sequence](ChargeLimit/AxialPeriod.lean) | One smooth cutoff gives nonzero denominators and exact all-order axial selection for every volume in a cofinal family |
 | A Wightman sector and a conserved candidate current | [Physical.Cells.charge_criterion](ChargeLimit/Trace.lean), [one_entry](ChargeLimit/VacuumTensor.lean) | On the word domain, existence and uniqueness of the physical limit pair iff a fixed compact vacuum reading vanishes |
 | Sector law and limits, with interaction | [Physical.construction_iff](ChargeLimit/Construction.lean) | Replace the SUSY record by compact Ward tests and a vacuum inequality |

@@ -124,6 +124,10 @@ INPUTS = (
     "ChargeLimit.Reconstruction.RawWard",
     "ChargeLimit.Reconstruction.RawCharts",
     "ChargeLimit.Reconstruction.RawTests",
+    "ChargeLimit.Ordered.Panel.FiniteBounds",
+    "ChargeLimit.Feasibility.holds",
+    "ChargeLimit.Feasibility.Complete",
+    "ChargeLimit.Feasibility.Feasible",
 )
 
 
@@ -390,7 +394,7 @@ def check(project, jobs, workers):
         tmp = Path(scratch)
         lib = tmp / "lib"
         env = dict(clean, LEAN_PATH=os.pathsep.join([str(lib), *allow]))
-        base = ["lean", "-DautoImplicit=false", f"--root={tmp}"]
+        base = ["lean", "--trust=0", "-DautoImplicit=false", f"--root={tmp}"]
         def compile_module(m):
             j = order.index(m) + 1
             data = sources[m]
@@ -428,6 +432,8 @@ def check(project, jobs, workers):
         say("AUDIT inspecting imported declarations and the input dependencies")
         output = run([*base, "-DwarningAsError=true", audit], project, env)
         say(output.strip())
+        require(re.findall(r"^TRUST ([0-9]+)$", output, re.M) == ["0"], "unexpected Lean trust level")
+        result["trust_level"] = 0
         counts = dict((m, int(n)) for m, n in re.findall(r"^MODULE (\S+) (\d+)$", output, re.M))
         expected = set(order)
         require(set(counts) == expected and min(counts.values()) > 0,

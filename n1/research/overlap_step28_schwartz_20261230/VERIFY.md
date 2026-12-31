@@ -45,7 +45,10 @@ in the research directory.
 * [verify.py](verify.py) snapshots the source bytes and builds the complete
   local import graph under a new temporary root. The project's previous
   olean directory is removed from the search path. Lean's `--deps` must
-  agree with the declared direct imports. New and adapted analysis modules
+  agree with the declared direct imports. Every module and the final audit
+  compile with Lean 4.32's `--trust=0` command-line option. The audit
+  prints the environment header's actual trust level and the verifier
+  requires exactly one `TRUST 0` line. New and adapted analysis modules
   use `-DautoImplicit=false -DwarningAsError=true`. Existing upstream linter
   warnings are printed. A Lean panic is fatal even with exit code zero.
 * [Audit.lean](Audit.lean) inspects **every** declaration in the local,

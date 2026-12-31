@@ -317,6 +317,13 @@ open ChargeLimit.Physical
 #check ChargeLimit.Reconstruction.raw_iff
 #check ChargeLimit.Reconstruction.RawTests.extract
 #check ChargeLimit.Reconstruction.RawTests.construct
+#check ChargeLimit.Ordered.norming
+#check ChargeLimit.Ordered.Panel.controls
+#check ChargeLimit.Ordered.Panel.finite_bounds_iff
+#check ChargeLimit.Feasibility.lists_iff
+#check ChargeLimit.Feasibility.feasible_iff
+#check ChargeLimit.Feasibility.criterion
+#check ChargeLimit.Feasibility.Feasible.construct
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -617,6 +624,13 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Reconstruction.raw_iff
 #print axioms ChargeLimit.Reconstruction.RawTests.extract
 #print axioms ChargeLimit.Reconstruction.RawTests.construct
+#print axioms ChargeLimit.Ordered.norming
+#print axioms ChargeLimit.Ordered.Panel.controls
+#print axioms ChargeLimit.Ordered.Panel.finite_bounds_iff
+#print axioms ChargeLimit.Feasibility.lists_iff
+#print axioms ChargeLimit.Feasibility.feasible_iff
+#print axioms ChargeLimit.Feasibility.criterion
+#print axioms ChargeLimit.Feasibility.Feasible.construct
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -667,6 +681,7 @@ def checkInput (e : Environment) (root : Name) (scalar : Bool := false) : Comman
 
 run_cmd do
   let env ← getEnv
+  IO.println s!"TRUST {env.header.trustLevel}"
   let allowed := [`propext, `Classical.choice, `Quot.sound]
   let mut counts : NameMap Nat := {}
   let mut total := 0
@@ -768,5 +783,9 @@ run_cmd do
   checkInput env `ChargeLimit.Reconstruction.RawWard true
   checkInput env `ChargeLimit.Reconstruction.RawCharts true
   checkInput env `ChargeLimit.Reconstruction.RawTests true
+  checkInput env `ChargeLimit.Ordered.Panel.FiniteBounds true
+  checkInput env `ChargeLimit.Feasibility.holds true
+  checkInput env `ChargeLimit.Feasibility.Complete true
+  checkInput env `ChargeLimit.Feasibility.Feasible true
 
 end ChargeLimitAudit
