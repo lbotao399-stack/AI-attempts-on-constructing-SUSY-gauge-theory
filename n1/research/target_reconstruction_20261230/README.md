@@ -29,6 +29,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `RotationFromStress` (`Statements/RotationFromStress.lean`) | right angles, the forward cone and a stress tensor with its Ward identity give all rotations | 17 | `TargetReconstruction/RotationFromStress.lean` |
 | `ConeFromFlux` (same file) | the flux of the supercurrent and the right angles give the forward cone and the Ward identity of the charges | 19(b), 23(a) | `TargetReconstruction/ConeFromFlux.lean` |
 | `RightUpperVacuum` (`Cone/Nodes.lean`) | `UpperVacuum` with the right angles only | 30(a) | `TargetReconstruction/Cone/UpperVacuum.lean` |
+| `AverageFromRight`, `RootFromRight` (`Statements/RightInputs.lean`) | `Paper.SuperYangMills` follows from inputs with the right angles only and a stress tensor | 17, 19(b), 30(a) | `TargetReconstruction/RightInputs.lean` |
 | `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | `TargetReconstruction/Root.lean` |
 | `SectorWard`, `InputsFromWard` (`Statements/WardInputs.lean`) | the clauses on the charges in `Inputs` follow from one Ward identity for the Euclidean correlations of the average and the limits of the currents | 21(b), 27–29 | `TargetReconstruction/WardInputs.lean` |
 | `WardFromFlux` (`Statements/FluxInputs.lean`) | the Ward identity and the limits of the currents in `WardInputs` follow from the flux around one field and one vacuum value | 27(a), 28, 30(a) | `TargetReconstruction/FluxInputs.lean` |
@@ -243,3 +244,22 @@ The argument is that of `overlap_forward_cone_dec26.md`. It is split into 20 clo
 Two points differ from the note. `RightAngles.bound` bounds only smeared fields, so all estimates are for fields that are smeared in the time. And any power of the time in this bound is enough.
 
 The proof uses no theorem of this directory that assumes `Euclidean`, `Wightman` or a Ward identity of the charges: not `Reconstruction`, `ChargeExtension`, `SectorWard` or `WardFromFlux`, and not `RotationFromStress`.
+
+## `RightInputs`: the target from the right angles and a stress tensor
+
+```lean
+theorem TargetReconstruction.averageFromRight : AverageFromRight
+theorem TargetReconstruction.rootFromRight : RootFromRight
+theorem TargetReconstruction.superYangMills_of_rightInputs (X : RightInputs) : Paper.SuperYangMills
+```
+
+`RightInputs` is `AverageInputs` with two conditions in place of `euclidean`. It has no proof here, so `superYangMills_of_rightInputs` is conditional like `superYangMills_of_inputs`.
+
+| Field of `RightInputs` | Step | In the paper |
+|---|---|---|
+| `right`: the conditions of `Euclidean` with the right angles only, which are symmetries of the lattice | 14–18, 20 | yes |
+| `stress`: a stress tensor among the labels, whose flux around a field is the infinitesimal motion of this field, and the generators of `o.rot` | 17, 26(a), 27(a) | yes |
+
+It is an exchange: all rotations are no input any more, and the stress tensor is a new one. No step is finished by it.
+
+The order of the proof excludes a circle: `rightUpperVacuum` (the vacuum energy density is zero), `coneFromFlux` (the forward cone), `rotationFromStress` (all rotations), and only then `superYangMills_of_averageInputs`, whose theorems assume all rotations.
