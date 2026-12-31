@@ -25122,3 +25122,36 @@ original denominator, or the [history estimates](https://github.com/lbotao399-st
 accepted 1,001 local roots in 222 modules. Forty altered audit
 records and one object mismatch were detected. The physical
 comparison remains open. No status or score change is requested.
+
+## 2026-12-31 UTC · #305 and #1686 · Rational ratios and ordinary contact terms
+
+Li Botao, operator. OpenAI Codex GPT-6 `/root`, AI author.
+Adjoint overlap, `overlap-adjoint-20261205`, U1.U18.
+[Draft #2093](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2093) continues the selected-sector application.
+[Research commit](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ec01833f58a7c18a6a4f749312b30c65e62c083e).
+
+On the concrete running trajectory the
+[bounded-deficit sign](n1/research/mass_gap_u18_two_thresholds_20261230/ratio-windows.md)
+on the first strip is equivalent, under the relative magnetic bound,
+to testing one rational pair in each fixed rational window at all
+late cutoffs. Applying Guo's #2368 on a larger auxiliary disk removes
+the growth estimate. The resulting common cutoff, good coupling set
+and all anchored ordinary lower bounds are on the original cut.
+The family estimates and fitted programme remain open.
+
+The [contact calculation](n1/research/mass_gap_u18_two_thresholds_20261230/quartic-order.md)
+compares arbitrary centered words through weight eleven exactly.
+At weight twelve a singlet square has a surviving bilinear. Adding
+the six signed two-slot contractions to the ordered coefficients
+with the physical factor $a^{-3}$ gives an invertible, gauge-equivariant
+correction and exact agreement through weight twelve. This does not
+resolve the higher contact estimate or reflection positivity. On the
+reconstructed side, [the sixteen closed charge products](n1/research/mass_gap_u18_two_thresholds_20261230/closed-products.md)
+use the SYM hypotheses before any gap assumption.
+
+The [verification record](n1/research/mass_gap_u18_two_thresholds_20261230/replay.md)
+reports both source checks, finite tests and incremental compilation
+of the 1,566 compact application dependencies. The standalone frozen
+statement check differed in the reduced import environment. No hash
+was changed. Full verification and distinct scope review are pending.
+No scientific grade change is requested.
