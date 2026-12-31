@@ -163,6 +163,18 @@ open ChargeLimit.Physical
 #check ChargeLimit.Ordered.BoundedConstruction.construct
 #check ChargeLimit.Free.construct_bounded
 #check ChargeLimit.Free.bounded_subsequence
+#check ChargeLimit.Vacua.defined_iff
+#check ChargeLimit.Vacua.bounds_of_domain
+#check ChargeLimit.Vacua.regular_iff
+#check ChargeLimit.Physical.Unseparated.spectral
+#check ChargeLimit.Physical.Unseparated.table
+#check ChargeLimit.Physical.Unseparated.tests
+#check ChargeLimit.GNS.WordMean.part_vector
+#check ChargeLimit.Vacua.Family.preserves
+#check ChargeLimit.GNS.WordMean.analytic
+#check ChargeLimit.Vacua.Family.uniform_tube
+#check ChargeLimit.Physical.Unseparated.resolve
+#check ChargeLimit.Physical.Unseparated.resolve_smooth
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -309,6 +321,18 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Ordered.BoundedConstruction.construct
 #print axioms ChargeLimit.Free.construct_bounded
 #print axioms ChargeLimit.Free.bounded_subsequence
+#print axioms ChargeLimit.Vacua.defined_iff
+#print axioms ChargeLimit.Vacua.bounds_of_domain
+#print axioms ChargeLimit.Vacua.regular_iff
+#print axioms ChargeLimit.Physical.Unseparated.spectral
+#print axioms ChargeLimit.Physical.Unseparated.table
+#print axioms ChargeLimit.Physical.Unseparated.tests
+#print axioms ChargeLimit.GNS.WordMean.part_vector
+#print axioms ChargeLimit.Vacua.Family.preserves
+#print axioms ChargeLimit.GNS.WordMean.analytic
+#print axioms ChargeLimit.Vacua.Family.uniform_tube
+#print axioms ChargeLimit.Physical.Unseparated.resolve
+#print axioms ChargeLimit.Physical.Unseparated.resolve_smooth
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -423,5 +447,8 @@ run_cmd do
   checkInput env `ChargeLimit.Ordered.BoundedLimit true
   checkInput env `ChargeLimit.Ordered.BoundedConstruction true
   checkInput env `ChargeLimit.Free.BoundedTests true
+  checkInput env `ChargeLimit.Physical.Unseparated
+  checkInput env `ChargeLimit.Physical.SmoothDomain
+  checkInput env `ChargeLimit.Vacua.RegularShear
 
 end ChargeLimitAudit

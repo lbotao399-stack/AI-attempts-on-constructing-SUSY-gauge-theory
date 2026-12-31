@@ -87,6 +87,9 @@ INPUTS = (
     "ChargeLimit.Ordered.BoundedLimit",
     "ChargeLimit.Ordered.BoundedConstruction",
     "ChargeLimit.Free.BoundedTests",
+    "ChargeLimit.Physical.Unseparated",
+    "ChargeLimit.Physical.SmoothDomain",
+    "ChargeLimit.Vacua.RegularShear",
 )
 
 

@@ -175,3 +175,56 @@ tests required on convergent subsequences.
 These implications do not derive the row estimate, the shear test, or
 the other continuum estimates for the proposed lattice action. They
 specify what has to be checked and where each check enters the proof.
+
+## Starting with an operator realization
+
+There is a second entrance to this argument, useful when reconstruction
+has already produced one theory $T$ with all the axioms except uniqueness
+of the vacuum. [Unseparated](ChargeLimit/Unseparated.lean) spells out this
+hypothesis for the actual multiplet in `Paper.Target`. Its vacuum vectors
+are normalized as in the article. It need not be an irreducible theory.
+Two checks on the translation-fixed subspace $K$ suffice.
+
+1. Require $K$ to lie in the common field domain. This holds, for instance,
+   if the domain contains every translation-smooth vector. The formal
+   adjoint of each reversed word is then defined on $K$. Its restriction
+   is closed as a map into the original Hilbert space, so it is bounded
+   by the [closed graph theorem](ChargeLimit/VacuumDomain.lean). This is
+   enough for the projected adjoint bound.
+2. For each $x\in K$, require differentiability at zero of its orbit
+   under the real one-parameter shear. In
+   [regular_iff](ChargeLimit/ShearRegular.lean), uniform boundedness
+   controls the difference quotients along the sequence of shear
+   parameters obtained by conjugating the unit shear by boosts.
+   The unit shear consequently acts as the identity, which forces the
+   whole spin group to act trivially on $K$. The converse is immediate.
+   Translation smoothness by itself was not used to infer spin smoothness.
+
+[Unseparated.resolve](ChargeLimit/Resolution.lean) gives a probability
+measure on a compact Hausdorff space with an
+[OperatorLaw](ChargeLimit/OperatorLaw.lean). The field labels and
+transformation rules remain those of the article. The measures of
+individual points need not be positive. Every output theory satisfies
+`Paper.IsWightman` on its word domain, including vacuum uniqueness.
+One good representative replaces all exceptional fibers.
+
+* [Part integrals](ChargeLimit/PartVector.lean) of word readings are
+  realized in the original Hilbert space by translation-invariant vectors
+  in the original domain. The vector for the whole space is the vacuum.
+  The proof bounds the functional by Gram Cauchy–Schwarz before applying
+  Riesz representation.
+* Every [polynomial equation](ChargeLimit/SectorEquations.lean) on the
+  original domain persists on every output word domain. Pair a difference
+  between two arbitrary words, move the left word across with the formal
+  adjoint and evaluate the resulting identity at a character. This
+  works simultaneously for all coefficients and Schwartz tests.
+* Continued functions average in the whole tube and obey uniform bounds
+  on compact subsets, for each fixed field list. Use
+  [continuous tube tests](ChargeLimit/TubeSection.lean) and the kernel
+  taking values in the [commutative algebra](ChargeLimit/CharacterKernel.lean).
+  The smeared ordered readings average too.
+
+Compare the [Step 21 statements in TargetReconstruction](../target_reconstruction_20261230/TargetReconstruction/Statements/Sectors.lean).
+Here the label set is the concrete one, and the sector domains are
+algebraic word domains. We do not assert the general result for arbitrary
+label modules or preservation of a larger smooth domain in each sector.

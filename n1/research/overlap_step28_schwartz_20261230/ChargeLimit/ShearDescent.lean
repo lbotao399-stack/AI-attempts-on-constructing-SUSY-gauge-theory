@@ -66,16 +66,19 @@ lemma any_shear (h : ShearTest (vacuumNumber (kinBase W))) (z : ℂ) (x : Fixed 
   have hh := spin_mul W A (Pauli.shear 1) u
   rwa [he,spin_mul W,shear_vacuum W h,hu] at hh
 
+lemma test_of_fixed (h : ∀ x : Fixed W, T.poincare 0 (Pauli.shear 1) x = x) :
+    ShearTest (vacuumNumber (kinBase W)) := by
+  intro w _
+  have he := all_costs W (motion 0 (Pauli.shear 1) (ket w) - ket w)
+  have hz (x : T.H) : project W (T.poincare 0 (Pauli.shear 1) x) = project W x :=
+    Subtype.ext ((spin_projection W _ _).trans (h _))
+  rw [map_sub,map_sub,Realization.move,hz,sub_self,norm_zero,zero_pow (by decide : 2 ≠ 0)] at he
+  intro ε hε
+  obtain ⟨_,⟨d,hd,rfl⟩,ht⟩ := he.exists_between hε
+  exact ⟨_,hd,ht.2⟩
+
 theorem scalars_iff : Scalars W ↔ ShearTest (vacuumNumber (kinBase W)) := by
-  constructor
-  · intro h w _
-    have he := all_costs W (motion 0 (Pauli.shear 1) (ket w) - ket w)
-    have hz (x : T.H) : project W (T.poincare 0 (Pauli.shear 1) x) = project W x :=
-      Subtype.ext ((spin_projection W _ _).trans (h _ _ _))
-    rw [map_sub,map_sub,Realization.move,hz,sub_self,norm_zero,zero_pow (by decide : 2 ≠ 0)] at he
-    intro ε hε
-    obtain ⟨_,⟨d,hd,rfl⟩,ht⟩ := he.exists_between hε
-    exact ⟨_,hd,ht.2⟩
+  refine ⟨fun h => test_of_fixed W (h _ _),?_⟩
   intro h a A x
   have hl (z : ℂ) (y : Fixed W) : T.poincare 0 (lower z) y = y := by
     apply (T.poincare 0 Pauli.swap).injective
