@@ -1,0 +1,153 @@
+import ChargedWave.Final
+import ChargedWave.Sample
+import ChargedWave.Blocks
+import ChargedWave.Separation
+import ChargedWave.Previous
+import SparseRunning.Final
+import LatticeOpen.Conditions
+
+/-! Compare the exact family inputs, estimate records, data fields and consumer types. -/
+
+#conditions
+
+open Lean Elab Command Meta
+open LatticeGap LatticeDag.Energy
+
+example {F : CouplingFamily} (S : Disk F) (l K : ℕ) (C : ℝ) :
+    PressureRatio.PressureFive S l K C ↔ ∃ u, PressureRatio.FiveAt S l K C u := Iff.rfl
+
+run_cmd do
+  let env ← getEnv
+  let patch (t : Expr) := t.replace fun e =>
+    if e.isConstOf ``ChargedWave.WaveOpen then some (mkConst ``SparseRunning.ProbeOpen)
+    else if e.isConstOf ``ChargedWave.WaveZero then some (mkConst ``SparseRunning.ProbeZero)
+    else if e.isConstOf ``ChargedWave.WaveData then some (mkConst ``SparseRunning.ProbeData)
+    else none
+  for (old, new) in [(``SparseRunning.ProbeData, ``ChargedWave.WaveData),
+                     (``SparseRunning.ProbeOpen, ``ChargedWave.WaveOpen),
+                     (``SparseRunning.ProbeZero, ``ChargedWave.WaveZero)] do
+    let fields := getStructureFields env new
+    let rename (f : Name) :=
+      if f == `charged then `onePair else if f == `toWaveData then `toProbeData else f
+    unless fields.map rename == getStructureFields env old do throwError "different fields in {new}"
+    for f in fields do
+      let a := (← getConstInfo (new ++ f)).type
+      let b := (← getConstInfo (old ++ rename f)).type
+      if f == `charged then
+        liftTermElabM do
+          forallTelescope a fun xs t => do
+            unless xs.size == 10 && t.isAppOfArity ``ChargedWave.Pair 2 && t.getAppArgs[1]! == xs[4]! do
+              throwError "wrong name roster in {f}"
+        let h := a.replace fun e =>
+          if e.isAppOfArity ``ChargedWave.Pair 2 then
+            some (mkApp2 (mkConst ``SparseRunning.NativePair) e.getAppArgs[0]! e.getAppArgs[1]!) else none
+        unless patch h == b && h != a do throwError "wrong pair parameters in {f}"
+        logInfo m!"replaced {new} {f}"
+      else
+        unless patch a == b do throwError "projection mismatch at {new} {f}"
+        logInfo m!"retained {new} {f}"
+  for (new, build, old) in [
+      (``ChargedWave.final_of_massless_wave, ``ChargedWave.existence_of_massless_wave,
+       ``SparseRunning.final_of_massless_sparse),
+      (``ChargedWave.final_of_open_wave, ``ChargedWave.existence_of_open_wave,
+       ``SparseRunning.final_of_open_sparse),
+      (``ChargedWave.final_of_massless_averaged_wave, ``ChargedWave.existence_of_massless_averaged_wave,
+       ``SparseRunning.final_of_massless_averaged_sparse),
+      (``ChargedWave.final_of_open_averaged_wave, ``ChargedWave.existence_of_open_averaged_wave,
+       ``SparseRunning.final_of_open_averaged_sparse)] do
+    let a := (← getConstInfo new).type
+    let b := (← getConstInfo old).type
+    let c := (← getConstInfo build).type
+    let h := c.replace fun e => if e.isConstOf ``LatticeGap.Existence then some (mkConst ``LatticeGap.Final) else none
+    unless a != b && patch a == b && h == a && c != a do throwError "outer type mismatch at {new}"
+    logInfo m!"matched {build} {new} {old}"
+
+elab "#previous_leaves" : command => do
+  let env ← getEnv
+  for (thm, groups) in [(``SparseRunning.final_of_open_sparse, [("family", ``PressureRatio.PressureFive), ("programme", ``SparseRunning.ProbeOpen)]),
+      (``SparseRunning.final_of_massless_sparse, [("", ``PressureRatio.PressureFive), ("massless", ``SparseRunning.ProbeZero)])] do
+    let type := (← getConstInfo thm).type
+    let last ← liftTermElabM (forallTelescope type fun _ t => return t.isConstOf ``LatticeGap.Final)
+    unless last do throwError "the conclusion of {thm} is not LatticeGap.Final"
+    for (group, s) in groups do
+      unless type.getUsedConstants.contains s do throwError "{s} is not a hypothesis of {thm}"
+      unless group.isEmpty do
+        let record := if s == ``PressureRatio.PressureFive then ``PressureRatio.FiveAt else s
+        for f in getStructureFieldsFlattened env record (includeSubobjectFields := false) do logInfo m!"previous {group} {f}"
+  if (← getConstInfo ``SparseRunning.final_of_massless_sparse).type.getUsedConstants.any fun c => c == ``SparseRunning.ProbeOpen || c == ``LatticeOpen.OpenLeaves || c == ``LatticeDag.Ordered.MassComparisonO || c == ``LatticeDag.Ordered.Contact then
+    throwError "final_of_massless_pressure mentions a leaf about positive mass"
+
+#previous_leaves
+
+elab "#current_leaves" : command => do
+  let env ← getEnv
+  for (thm, groups) in [(``ChargedWave.final_of_open_wave, [("family", ``PressureRatio.PressureFive), ("programme", ``ChargedWave.WaveOpen)]),
+      (``ChargedWave.final_of_massless_wave, [("", ``PressureRatio.PressureFive), ("massless", ``ChargedWave.WaveZero)])] do
+    let type := (← getConstInfo thm).type
+    let last ← liftTermElabM (forallTelescope type fun _ t => return t.isConstOf ``LatticeGap.Final)
+    unless last do throwError "the conclusion of {thm} is not LatticeGap.Final"
+    for (group, s) in groups do
+      unless type.getUsedConstants.contains s do throwError "{s} is not a hypothesis of {thm}"
+      unless group.isEmpty do
+        let record := if s == ``PressureRatio.PressureFive then ``PressureRatio.FiveAt else s
+        for f in getStructureFieldsFlattened env record (includeSubobjectFields := false) do logInfo m!"current {group} {f}"
+  if (← getConstInfo ``ChargedWave.final_of_massless_wave).type.getUsedConstants.any fun c => c == ``ChargedWave.WaveOpen || c == ``LatticeOpen.OpenLeaves || c == ``LatticeDag.Ordered.MassComparisonO || c == ``LatticeDag.Ordered.Contact then
+    throwError "final_of_massless_sparse mentions a leaf about positive mass"
+
+#current_leaves
+
+elab "#selection_conditions" : command => do
+  let env ← getEnv
+  let skip : List Name := [``LatticeGap.Final, ``ChargedWave.WaveZero, ``ChargedWave.WaveOpen, ``ChargedWave.WaveData, ``PressureRatio.PressureFive, ``SparseRunning.ProbeData, ``SparseRunning.ProbeOpen, ``SparseRunning.ProbeZero, ``LatticeOpen.OpenLeaves, ``LatticeOpen.MasslessLeaves, ``LatticeOpen.CommonLeaves,
+    ``LatticeDag.Energy.Choice, ``LatticeGap.Selection, ``LatticeGap.Mixture]
+  let own (c : Name) : Bool := [`ChargedWave, `SparseRunning, `PressureRatio, `VacuumShare, `TrialShift, `RealSlopes, `FirstPeriod, `MagneticVacuum, `SlopeSelection, `PeriodicTests, `FixedWords, `LatticeGap, `LatticeDag, `LatticeOpen, `XuGap, `GoT, `Recon].contains c.getRoot && !skip.contains c
+  for (category, thm) in [
+      ("plain_zero", ``SparseRunning.final_of_massless_sparse),
+      ("reduced_zero", ``ChargedWave.final_of_massless_wave),
+      ("plain_open", ``SparseRunning.final_of_open_sparse),
+      ("reduced_open", ``ChargedWave.final_of_open_wave),
+      ("old_zero", ``SparseRunning.final_of_massless_averaged_sparse),
+      ("new_zero", ``ChargedWave.final_of_massless_averaged_wave),
+      ("old_open", ``SparseRunning.final_of_open_averaged_sparse),
+      ("new_open", ``ChargedWave.final_of_open_averaged_wave)] do
+    let mut todo : Array Name := #[]
+    let mut names : Array Name := #[]
+    let type := (← getConstInfo thm).type
+    todo := todo ++ type.getUsedConstants
+    -- hypotheses of the theorem that are propositions and no structure, without `rest`, which contains the leaves
+    names := names ++ (← liftTermElabM (forallTelescope type fun xs _ => xs.filterMapM fun x => do
+        let t ← inferType x
+        let plain := match t.getAppFn.constName? with
+          | some s => !isStructure env s
+          | none => true
+        let leaves := t.getUsedConstants.any fun c => c == ``ChargedWave.WaveZero || c == ``ChargedWave.WaveOpen || c == ``SparseRunning.ProbeOpen || c == ``SparseRunning.ProbeZero
+        -- The existential family input is checked and counted with the estimate records above.
+        if plain && !leaves && !t.isAppOf ``PressureRatio.PressureFive && (← isProp t) then return some (`hypothesis ++ (← x.fvarId!.getUserName)) else return none))
+    let mut seen : NameSet := {}
+    while h : 0 < todo.size do
+      let c := todo[todo.size - 1]
+      todo := todo.pop
+      if seen.contains c || !own c then continue
+      seen := seen.insert c
+      let some info := env.find? c | continue
+      if isStructure env c then
+        let ctor := getStructureCtor env c
+        let (found, used) ← liftTermElabM (forallTelescope ctor.type fun xs _ => do
+          let mut found : Array Name := #[]
+          let mut used : Array Name := #[]
+          for x in xs[ctor.numParams:] do
+            let t ← inferType x
+            used := used ++ t.getUsedConstants
+            let nested := match t.getAppFn.constName? with
+              | some s => own s && isStructure env s
+              | none => false
+            if (← isProp t) && !nested then found := found.push (c ++ (← x.fvarId!.getUserName))
+          return (found, used))
+        names := names ++ found
+        todo := todo ++ used
+      else if let .defnInfo d := info then
+        -- types and propositions are unfolded, other functions are not
+        if ← liftTermElabM (forallTelescope info.type fun _ t => return t.isSort) then todo := todo ++ d.value.getUsedConstants
+    for x in (names.map toString).qsort (· < ·) |>.toList.eraseDups do logInfo m!"{category} {x}"
+
+#selection_conditions
