@@ -43,7 +43,7 @@ Row 12 serves two leaves in two forms. `FluxFormula` needs the theorem of the wi
 | 11 | `ShortDistanceFrame` (since #2771 the list for `Final` asks for `FrameRotations.Staged`: first the comparison of rotations without a charge, then the rest with `Q₀² = 0` as a premise; still open) |
 | 12 | `RunningWitness`; since #2673 the list for `Final` asks for `SparseRunning.NativePair`: one ordered pair of tests on a grid of scales. Since #2691 it asks for `ChargedWave.Pair`: the same for two combinations of `φ` and `φ̄` that may be chosen. It is still an estimate and follows from this leaf |
 | 13 | `ExpansionBound`, `SmallCluster` |
-| new: the charge modulo four is a symmetry on the lattice at mass 0 | `LatticeCharge` |
+| new: the charge modulo four is a symmetry on the lattice at mass 0 | `LatticeCharge` (since #2780 the list for `Final` asks for `LatticeCharacter.ChargeTwo`: the same for one given quarter turn, as the vanishing of ordered lattice words; still open) |
 
 The 25 leaves one by one, grouped by subject. `FreeLimitLevel`, the same statement as `SectorFreeLimit` for the vacuum of the whole theory, was one more. It is no hypothesis any more (`null_from_sectors`); the paper proof of `SectorFreeLimit` uses it, so there is one leaf less and not less physics:
 
