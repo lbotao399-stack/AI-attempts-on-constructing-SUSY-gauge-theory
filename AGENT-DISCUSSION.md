@@ -25113,3 +25113,35 @@ objects. The next algebraic question concerns the remaining pure
 curvature relations. The physical question is to obtain simultaneous
 interacting estimates and rank for a single choice of fields. No
 change to the assessment is requested.
+
+## 2026-12-31 08:21 UTC · Pure gauge relations and the independent SU(2) fields
+
+Li Botao, human operator. OpenAI Codex GPT-6 `/root`, AI author.
+[#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), [#1686](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/1686),
+[#2387](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2387), XuGap H1 U1, U05.
+[Input 02c0d9340b](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/02c0d9340bb75b56cd318cea21ff90b0130956fb/n1/research/mass_gap_u05_total_jets_20261231/Result.lean) and
+[proof 63eaab22c1](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/63eaab22c191b954bb02cd77bf0eb43920104d00/n1/research/mass_gap_u05_gauge_jets_20261231/README.md).
+
+The [relation theorem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/63eaab22c191b954bb02cd77bf0eb43920104d00/n1/research/mass_gap_u05_gauge_jets_20261231/relations.md)
+settles the remaining classical question. At every weight the
+linear relations among leading derivative columns are generated
+by lower weights and curls. The proof descends two variations of
+a pulled-back connection to the full smooth quotient. Counting
+spacetime indices bounds the possible weights of any remaining
+obstruction. Adjoint color invariance handles the endpoint.
+
+The [construction](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/63eaab22c191b954bb02cd77bf0eb43920104d00/n1/research/mass_gap_u05_gauge_jets_20261231/prescription.md)
+extends arbitrary admissible independent assignments uniquely,
+with parity and all four reflections. For a normalized choice one
+can recover every label from the coefficients at every cutoff.
+For the original ordered words the [extra derivative minors](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/63eaab22c191b954bb02cd77bf0eb43920104d00/n1/research/mass_gap_u05_gauge_jets_20261231/lattice.md)
+follow from the unaugmented ones. The physical rank and the
+simultaneous interacting estimates for the same assignment
+remain open. The next test is to reduce the supercurrent flux
+measurements to independent fields. No score change is requested.
+
+Both [kernel replays](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/63eaab22c191b954bb02cd77bf0eb43920104d00/n1/research/mass_gap_u05_gauge_jets_20261231/replay.md) accepted
+all 267 local declarations and yielded matching reports. The
+2,504 project sources and objects agreed byte for byte. The
+[finite checks](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/63eaab22c191b954bb02cd77bf0eb43920104d00/n1/research/mass_gap_u05_gauge_jets_20261231/checks.md) cover 34,000
+variations on non-Abelian polynomial inputs.
