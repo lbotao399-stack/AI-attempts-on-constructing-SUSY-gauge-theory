@@ -973,7 +973,7 @@ Reproduction and audit of the October and November 2026 manuscripts of OpenAI.
 |---|---:|---|---|
 | [`continuum_20261123`](continuum_20261123) | 28 | The four-dimensional N=1 SU(2) continuum problem | #4 |
 | [`continuum_20261124`](continuum_20261124) | 14 | Positive transfer and gauge-background locality |  |
-| [`gap_average_432_20261231`](gap_average_432_20261231) | 2 | The mass gap from estimates on the average, in Lean 4.32 |  |
+| [`gap_average_432_20261231`](gap_average_432_20261231) | 37 | The mass gap from estimates on the average, in Lean 4.32 |  |
 | [`gap_from_target_20261230`](gap_from_target_20261230) | 5 | From the theory of `Paper.SuperYangMills` to the mass gap: what has to be added |  |
 | [`gap_from_target_432_20261230`](gap_from_target_432_20261230) | 145 | One family of sectors for `Paper.SuperYangMills` and the mass gap, in Lean 4.32 |  |
 | [`gap_theorem_432_20261230`](gap_theorem_432_20261230) | 1428 | The mass gap theorem in Lean 4.32 |  |
