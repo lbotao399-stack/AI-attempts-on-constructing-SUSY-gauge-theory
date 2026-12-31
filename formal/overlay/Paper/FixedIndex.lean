@@ -30,7 +30,7 @@ private lemma weight_phase {n : Type} [Fintype n] [DecidableEq n]
   rw [d,one_mul,map_mul,e,← weightOf_spec] at k
   rw [smul_mul_assoc,map_smul,smul_eq_mul,k,← h,e]
 
-private lemma site_diagonal (α : ℝ) : siteRotation (N:=N) α =
+lemma site_diagonal (α : ℝ) : siteRotation (N:=N) α =
     diagonal fun p => Complex.exp (I*α*(chirality p : ℂ)) := by
   rw [siteRotation,five_diagonal,← diagonal_smul,Matrix.exp_diagonal]
   congr 1
@@ -46,7 +46,7 @@ private lemma phase_prod (α : ℝ) (l : List (Component N)) :
   | cons p l ih =>
     rw [List.map_cons,List.prod_cons,ih,List.map_cons,List.sum_cons,Int.cast_add,mul_add,Complex.exp_add]
 
-private lemma phase_eq {z : ℂ} (hz : z.im = 0) (e : ∀ α : ℝ, Complex.exp (I*α*z) = 1) : z = 0 := by
+lemma phase_eq {z : ℂ} (hz : z.im = 0) (e : ∀ α : ℝ, Complex.exp (I*α*z) = 1) : z = 0 := by
   by_contra h
   have r : (z.re : ℂ) = z := Complex.ext rfl hz.symm
   have q := e (Real.pi/z.re)
@@ -54,7 +54,7 @@ private lemma phase_eq {z : ℂ} (hz : z.im = 0) (e : ∀ α : ℝ, Complex.exp 
     Complex.exp_pi_mul_I] at q
   norm_num at q
 
-private lemma index_real (cut : Lattice N) (U : GaugeField N) (h : Regular U) :
+lemma index_real (cut : Lattice N) (U : GaugeField N) (h : Regular U) :
     (latticeIndex cut U).im = 0 := by
   rw [index_rank cut U h,five_trace,trace_one]
   rw [mul_zero,zero_add,sub_im,mul_im,natCast_im,natCast_im,div_im]

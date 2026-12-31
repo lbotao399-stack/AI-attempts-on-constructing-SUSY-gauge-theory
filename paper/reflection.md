@@ -279,6 +279,12 @@ about the sign of the complete physical correlation. In particular,
 a fixed-background [state estimate](fock.md#the-exact-finite-time-integral)
 cannot replace the interacting comparison.
 
+One can divide by the geometric mean of the **two diagonal**
+scalars. This leaves a [factor localized near the planes](plane-weight.md).
+For that modified law a quantitative reflected lower bound survives
+division. [The remaining covariance](plane-weight.md#what-would-remove-the-extra-weight)
+is with respect to the original massless integral.
+
 ## A check with the complete Pfaffian
 
 For the same closed halves the neutral color cancels. In each
@@ -303,7 +309,10 @@ must [integrate the intervening links](reflection-test.md#integrating-the-two-ga
 
 * Control the gauge-dependent scalar in the fit and bound the relevant
   mass perturbation of the auxiliary flow. Positivity holds for
-  every real comparison mass and does not select it.
+  every real comparison mass. A [finite condition](auxiliary-mass.md)
+  sets both bilinear means to zero with $|m|<128e^{-2u\sqrt{19/25}}$
+  at sufficiently large $u$. This does not control the local mass
+  coefficient after each block.
 * Compare the two **normalized** integrals with insertions, using the
   [two separate vacuum constants](reviews/afae13933-steps05-30.md).
 * Reflect the actual plaquette used by

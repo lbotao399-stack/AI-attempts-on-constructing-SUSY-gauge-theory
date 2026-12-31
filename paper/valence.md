@@ -14,9 +14,15 @@ $$
 [Lean](../formal/overlay/Paper/Valence.lean) proves the finite
 inverse estimate. The limits below are written proofs.
 
+The [unequal-time massless bound](time-separation.md) follows by taking
+a commutator of this inverse. For [more than one excluded time
+slice](time-tail.md), changing the input subspace first avoids division
+by a small singular value.
+
 The real mass $m$ occurs **only in the measured inverse**. Both
 probabilities still use the massless gluino vacuum. This is the
-meaning of a valence mass here.
+meaning of a valence mass here. A [rate for ordered paths](moving-times.md#a-rate-for-the-measured-propagator)
+uses a single resolvent identity for the Wilson sign.
 
 Count all $12N^4$ singular values of $D$ with multiplicity. Let
 $F(s)$ be the expected fraction at most $s$. Write the

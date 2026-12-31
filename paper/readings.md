@@ -96,6 +96,12 @@ $$
 The denominator is the ratio of the two integrated vacua. No
 division by a Pfaffian occurs, including at a [flat zero mode](flat-modes.md).
 
+The [same formula after the site sum](ordered.md#where-the-remaining-estimate-enters)
+centers the insertion before taking either integral. For each
+strictly time-ordered product, [at most one more rotation than the
+number of fields](ordered.md#read-an-individual-index-without-an-inverse)
+separates its possible indices.
+
 ## A test that survives the integration
 
 The [event](../formal/overlay/Paper/Liftable.lean) is the inverse

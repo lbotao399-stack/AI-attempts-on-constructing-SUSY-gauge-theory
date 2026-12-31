@@ -80,7 +80,10 @@ is strictly positive under the stated continuity, pairing and identity-field
 hypotheses. The Wilson spin decomposition and the extraction of that
 determinant from the exterior evolution are written calculations.
 [Exact tests](check_auxiliary.py) check the ordered integral and selected
-momenta on periods two, four and six.
+momenta on periods two, four and six. The [one-point condition](auxiliary-mass.md)
+uses the written positivity proof for the integrated vacuum and the
+[trace deficit](../formal/overlay/Paper/HoppingTrace.lean) on the
+massless support. The massless physical theory is unchanged.
 
 For [every ordered gluino polynomial](occupied.md), the raw Fock
 operator and the target Berezin integral agree at the initial Wilson
@@ -117,7 +120,9 @@ is at least $12/97$ for both cutoffs for $N\ge3$. The kernel also
 checks the singular contribution and the lower bound using the inverse
 at positive mass. The [longer walks](walk-bound.md), [summed mean-square
 limit](valence.md#all-displacements-at-once) and limiting susceptibility
-estimate use additional written arguments.
+estimate use additional written arguments. The [moving-time proof](moving-times.md)
+compares the inverses in mean square and uses groups of output slices.
+Its logarithmic bound is a lower bound on the massless response.
 
 The [real tuning proof](tuning.md) gives contraction by $1/3$ on the
 closed box, given the one-step inequalities. [The comparison](../formal/overlay/Paper/Quarter.lean)
@@ -147,23 +152,23 @@ therefore count different objects.
 
 | Check on 31 December 2026 | Result |
 |---|---:|
-| Named steps, target tests, supplementary theorems, target definition | 8 + 15 + 868 + 1 = 892 |
-| Declarations replayed from an empty Lean environment | 86,900 |
-| Modules supplying those declarations, including Lean and Mathlib | 2,890 |
-| Project modules among them | 452 |
-| Export bytes | 856,360,034 |
-| Records accepted by con-ron in verified mode | 85,169 |
+| Named steps, target tests, supplementary theorems, target definition | 8 + 15 + 902 + 1 = 926 |
+| Declarations replayed from an empty Lean environment | 86,980 |
+| Modules supplying those declarations, including Lean and Mathlib | 2,903 |
+| Project modules among them | 465 |
+| Export bytes | 859,070,005 |
+| Records accepted by con-ron in verified mode | 85,249 |
 
 Export SHA-256
-**918ecf65676de945717f4a113eac111d2584b0df13c6c1fbc1812d38e0bbdc66**.
+**8a2b74f09df580f51beb6f6e721a0fd2896aaad5a44f96505ec7ddebadc57e00**.
 The [receipt](../formal/receipt.json) records a separate hash of the
 formal sources. Rebuilding the selected modules used the pinned
 Mathlib cache and existing build products. Kernel replay starts empty.
 The verification points for the complete construction remain zero.
 
-Of the 452 project modules, 208 equal their November inputs byte for
+Of the 465 project modules, 208 equal their November inputs byte for
 byte, 13 modify the file at the original path and 10 adapt modules of
-**YM.CF.Cubes** to the index proof. The remaining 221 have new
+**YM.CF.Cubes** to the index proof. The remaining 234 have new
 project paths. The replay prints the classification of each file
 and the original path of each adaptation.
 
@@ -212,13 +217,32 @@ trees, four unchanged files loading changes, three edited files,
 ten adaptations and 32 new files. The replay checks the actual
 declarations in both cases.
 
+## What can be compared at Step 14?
+
+[Strict time ordering](../formal/overlay/Paper/Ordered.lean) makes
+all sites distinct. The [site integral](../formal/overlay/Paper/Disjoint.lean)
+allows any prefix and suffix of disjoint insertions, with no inverse of
+the massless gluino matrix. Hence a nonzero term has total chirality
+equal to the index at each gauge field. The [table of examples](ordered.md)
+includes the exact zero of every odd product of bilinears on both
+regulators. The [finite projection](../formal/overlay/Paper/IndexIntegral.lean)
+works also on gauge fields with unpaired zero modes. The comparison
+of normalized correlations in the allowed indices remains open.
+
+For two opposite chiralities [the unequal-time estimate](time-separation.md)
+is a written argument on the physical massless integral. The
+[long-distance tail in lattice units](time-tail.md) uses the written
+valence limit. The [finite test](check_time_separation.py) checks spin
+traces, signed displacements, rational constants and 216 projections.
+It does not certify the limits.
+
 ## The first unverified inputs
 
 The [positivity file](../formal/overlay/YM/SU5/FiniteGaugeData/LocalLimit/Positivity.lean)
 postulates **exactTop_missing**. It installs an instance equating the
 bare density with a finite auxiliary construction. Neither this file
 nor this axiom occurs in the selected proofs. The header check parsed
-16,788 project modules. The selected modules reach 1,384, including
+16,801 project modules. The selected modules reach 1,397, including
 imports from which no declaration is used.
 
 For the flow build, six import patches replace the blanket Mathlib
@@ -261,6 +285,7 @@ python3 -I -B paper/check_november.py "$work"
 python3 -I -B paper/check_closure.py "$work"
 python3 -I -B paper/check_inputs.py "$work" --names
 python3 -I -B paper/test_compile.py
+python3 -I -B paper/check_time_separation.py
 ```
 
 Use the [Lean 4.35.0 release](https://github.com/leanprover/lean4/releases/tag/v4.35.0)

@@ -298,9 +298,10 @@ lower bound is therefore strictly positive for every real $m\ne0$.
 The integral multiplying $|m|^{3N^4}$ depends on $u,N,\beta$ and
 the cutoff. This proof gives no uniform lower bound on a
 **compensated** vacuum along the flow. It allows division at any
-finite positive time after choosing a real mass. It does not
-construct the [mass fit](reflection.md#inputs-still-needed-in-step-5)
-or compare the normalized auxiliary and massless physical readings.
+finite positive time after choosing a real mass. One can therefore
+[cancel both one-point functions](auxiliary-mass.md) with a single
+exponentially small negative mass. The [running mass](reflection.md#inputs-still-needed-in-step-5)
+and the comparison of other physical readings remain open.
 
 [The gauge integral theorem](../formal/overlay/Paper/EntryGauge.lean)
 uses the article's Wilson weight. Its two row maps read the boundary

@@ -13,7 +13,8 @@ $B_+(x),B_-(y)$ with the factor two and the subtraction of six. Their
 susceptibility is the sum over the second site averaged over the
 first. It includes coincidence. If the [index condition](index-four.md)
 holds, the one-point functions vanish and the susceptibility is
-connected. In both laws,
+connected. For the sum [excluding all equal times](time-separation.md)
+there is a separate bound. For the full sum, in both laws,
 
 $$
 \boxed{
@@ -37,6 +38,12 @@ The bound concerns the **physical massless** insertions. No mass
 has been introduced into the vacuum. The matching upper bound
 would suffice to control all displacement weights of modulus at
 most one at once.
+
+The full lower bound by itself allows concentration on equal times.
+After removing all pairs up to a fixed temporal distance $r$,
+[the remaining sum](time-tail.md) still has the free tail as a lower
+bound. Its coefficient at large $r$ is $3/\pi^2$. This requires no
+upper bound on the susceptibility.
 
 ## The finite identity and the singular contribution
 

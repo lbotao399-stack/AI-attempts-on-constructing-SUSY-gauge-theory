@@ -150,8 +150,9 @@ by $R$ gives this weight before the ordered Berezin coefficient is
 taken. The vacuum is positive after integration. No inverse Pfaffian
 is used.
 
-For Step 14 the last quotient must tend to zero for the required
-physical insertions, with the field and coupling calibrations
+For [the forbidden orders](ordered.md) this quotient is exactly zero
+once the radius is small enough. For the remaining physical
+insertions Step 14 requires convergence to zero, with the field and coupling calibrations
 tracked on the same trajectory. [Taking the supremum over all
 bounded gauge tests would fail](support.md). The [same comparison
 with the unobserved links integrated out](readings.md) uses only ten

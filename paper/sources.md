@@ -338,6 +338,9 @@ inside a normalized propagator has no such justification.
 
 ### Products at distinct sites
 
+[From one site to the full smeared correlation](ordered.md) gives the
+proof in Lean and a table of the allowed indices.
+
 At fixed $\lambda,U$, the auxiliary Gaussian is a product over sites,
 each with a nonzero top coefficient and an even number of variables.
 For an ordered list with one factor per site, integrate the auxiliary

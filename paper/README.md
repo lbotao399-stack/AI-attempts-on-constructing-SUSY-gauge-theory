@@ -12,8 +12,12 @@ algebra. No such sequence has yet been constructed in Lean.
 | What do the eight checked steps prove? | [01–04](SOURCE-MAP.md#the-finite-theory-and-the-flow) define the finite theory and prove its identities. [06–07](quadratic.md) concern blocking and fluctuations. [11](sources.md#which-bilinear-is-odd) excludes a mass direction. [24](ward/README.md) gives a lattice identity. |
 | Why does the first gap occur at Step 5? | The [Wilson proof](qcd-reflection.md) uses nearest-neighbor hops. For the overlap there is a [negative finite test](reflection-test.md). Its insertion varies with the cutoff. [Step 5](reflection.md#inputs-still-needed-in-step-5) fixes the physical fields. |
 | Can the proof on the sharp cutoff supply the smooth target? | [The ordered fermion integrals agree](occupied.md). [The gauge weights differ](gauge-weights.md). The comparison in [Step 14](SOURCE-MAP.md#the-two-limits-and-the-fields) must survive division by both vacuum integrals. |
+| Which correlations agree already? | [Odd products and the index test](ordered.md) give exact zeros for both laws. [An index projection](ordered.md#read-an-individual-index-without-an-inverse) separates the surviving terms. |
 | Which November claims are independently checked? | [Original lemmas and changes of hypotheses](#which-november-estimates-have-been-checked) · [Commands and two kernel results](verification.md). |
 | What counts toward the score? | [Criteria](#the-parts) · [Current receipt](../formal/receipt.json) · [Live-count command](#use). The written route ledger is separate. |
+
+[Check the local evidence in one command](#use). For the formal proofs,
+follow the [separate kernel instructions](verification.md#reproduce-the-checks).
 
 Read the [article source](main.tex) with the [supplement source](details.tex).
 For a blind reading give the reviewer just the article PDF and
@@ -30,7 +34,11 @@ same two-link hops and positive Berezin exponent as the article.
    separated times. [An auxiliary integral](reflection.md) has a local
    generator. Its [vacuum is strictly positive](auxiliary.md) at
    every positive evolution time for every real comparison mass.
+   [A negative mass](auxiliary-mass.md) cancels both bilinear means at
+   sufficiently large time. The bound is independent of the volume.
    [Passing to the filled state](fock.md) changes the gauge weight.
+   Removing the two diagonal factors gives an [explicit lower bound](plane-weight.md)
+   with a residual weight near the planes.
    [Which Wilson modes are filled?](occupied.md) Check the positive
    projection, the two color bases and the seam on every insertion.
    A [negative reflected norm](reflection-test.md)
@@ -49,6 +57,11 @@ same two-link hops and positive Berezin exponent as the article.
    positive expectation for any two sites, even at coincidence.
    [Sum over the second site](susceptibility.md) to see why a singular
    field can contribute to the numerator after its vacuum has vanished.
+   [Delete the entire equal-time slice](time-separation.md). The remaining
+   sum exceeds $1/12$ for $N\ge3$. [Removing more slices](time-tail.md)
+   gives a nonzero lower bound for every fixed time separation threshold.
+   [The growing threshold](moving-times.md) gives the lower coefficient
+   $3/\pi^2$ for both laws in a specified range of separations.
 4. [Check the index](index-four.md) and the [one-plane twist](twist.md).
    The same [plaquette cap](reviews/common-cap.md) $2^{-30}$ works
    for both and for the two centered estimates below. The overlap
@@ -221,27 +234,35 @@ and the QCD checks of [reflection](qcd-reflection.md#what-the-two-kernels-checke
 
 ## Use
 
-The [verification guide](verification.md#reproduce-the-checks) gives
-the commands and release pins for the two kernels. The following tests
-run from the repository root without a Lean build.
+Run the [guide check](check_guide.py) from the repository root. With no
+argument it checks local links, the thirty article statements, the
+dictionary, the recorded reading and the score. To include all finite
+examples, install [the dependencies](../requirements.txt) and use
+**all**. Neither command builds Lean, writes the score or contacts GitHub.
 
 ```sh
-python3 -I -B paper/check_finite.py  # exact examples, using SymPy from requirements.txt
-python3 -I -B paper/check_frames.py  # phase, moving planes and local frame tests
-python3 -I -B paper/check_chiral.py  # subset signs, masses and zero modes
-python3 -I -B paper/check_conditional.py  # cell gauge, derivatives and constants
-python3 -I -B paper/check_low_modes.py  # curvature, walks, zero modes and a chiral trace
-python3 -I -B paper/check_susceptibility.py  # two squares and closed walks through length ten
-python3 -I -B paper/check_large.py   # tree variables, free phases and interpolation
-python3 -I -B paper/check_fock.py    # projection and finite-time coefficients
-python3 -I -B paper/check_reflection.py  # crossing channels and scalar obstruction
-python3 -I -B paper/check_auxiliary.py  # pair coefficients, mixed determinant and entry rank
-python3 -I -B paper/check_holonomy.py  # exact negative direction at period four
-python3 -I -B paper/check_screening.py  # spin trace and longitudinal cancellation
-python3 -I -B paper/check_transfer.py  # finite November identities
-python3 -I -B paper/check_map.py     # article lines, proof links and all 60 definitions
-python3 -I -B paper/check_read.py    # article, table, prompts and grading record
-python3 -I paper/score.py          # recompute STATUS.md and the article table
-python3 -I paper/score.py --check  # fail if they are stale
-python3 -I paper/score.py --live   # also refresh the open pull request count
+python3 -I -B paper/check_guide.py
+python3 -I -B paper/check_guide.py all
+```
+
+Replace **all** with a single group to repeat one calculation.
+
+| Group | Examples |
+|---|---|
+| **fields** | [Pair signs](check_finite.py), [moving frames](check_frames.py), [zero modes](check_chiral.py), [ordered products](check_ordered.py), [exterior states](check_fock.py) |
+| **measure** | [Cells](check_conditional.py), [interpolation](check_large.py), [low modes](check_low_modes.py), [susceptibility](check_susceptibility.py), [time separation](check_time_separation.py), [growing intervals](check_moving_times.py) |
+| **reflection** | [Crossings](check_reflection.py), [auxiliary vacuum](check_auxiliary.py), [comparison mass](check_auxiliary_mass.py), [negative direction](check_holonomy.py), [plane energy](check_plane_weight.py) |
+| **flow** | [Screening](check_screening.py), [November identities](check_transfer.py) |
+| **ward** | [Spinors and contact terms](ward/check_spinors.py), [audit controls](ward/test_audit.py) |
+
+**All** also runs [compiler failure tests](test_compile.py) using small
+stand-ins for the compiler. The [verification guide](verification.md#reproduce-the-checks)
+gives the separate commands and source revisions for both proof kernels.
+
+Only the following two commands replace the score and the article
+table. The second also queries GitHub for the open pull request count.
+
+```sh
+python3 -I -B paper/score.py
+python3 -I -B paper/score.py --live
 ```
