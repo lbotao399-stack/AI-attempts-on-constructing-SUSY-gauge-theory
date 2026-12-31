@@ -1,5 +1,7 @@
 # Exact input for the coupled integration and the extension of its tests
 
+**31 December 2026 proof-audit erratum (Section 1).** The separate Repair(2) caps for the raw-tree column and repaired-tree reference do not establish the common fine frame required by Curvature §§1–3. Keep the smooth raw column, align the auxiliary compatible reference by the root-fixed relative tree gauge, then re-register the actual changed regions and connected coefficient sums. The [audit and local correction](../actual_raw_repaired_common_frame_audit_20261231/README.md) gives the precise obstruction, scope, and inverse bound. The original formulas and proof history are retained below; the all-history/fitted-source validation is not yet complete.
+
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
 Adjoint overlap C16–C18. Li Botao, operator.
 OpenAI Codex GPT-6 /root, 24 December 2026 UTC.
