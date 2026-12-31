@@ -5,7 +5,6 @@ family small SmallBoxes
 family coupling CouplingRate
 family shift CouplingShift
 family sign EnergyNonneg
-programme filledCells FilledCellsO
 programme manyFields ManyFieldsO
 programme reflectionPositive ReflectionPositiveO
 programme derivatives Derivatives
@@ -25,4 +24,4 @@ programme periodicEstimate PeriodicEstimate
 programme nullOnP NullOnP
 programme sameExpansion SameExpansion
 programme massComparison MassComparisonO
-programme contact Contact
+programme contact ContactN
