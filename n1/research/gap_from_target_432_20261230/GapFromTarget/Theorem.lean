@@ -128,7 +128,7 @@ theorem core_of (h : Kin T) (x : Extra T) (v : CurrentVariationsT T) : Core T :=
     exact (smul_eq_zero.mp this).resolve_left two_ne_zero
   have n1 : T.rb • T.F ≠ 0 := fun e => key ⟨e, both.1 e⟩
   have n2 : T.r • T.Fb ≠ 0 := fun e => key ⟨both.2 e, e⟩
-  refine core_of_clauses ⟨h.toLabelSpaces, h.toLabelRotations, ⟨h.a_pos, h.δ_dim⟩, ?_, ⟨fun e => n2 (by rw [e, zero_smul]), fun e => n1 (by rw [e, zero_smul])⟩,
+  refine core_of_clauses ⟨h.toLabelSpacesWithDim, h.toLabelRotations, ⟨h.a_pos, h.δ_dim⟩, ?_, ⟨fun e => n2 (by rw [e, zero_smul]), fun e => n1 (by rw [e, zero_smul])⟩,
     x.curl.exact, x.rotation_trivial⟩ ⟨hf, h.toLocality, relativity h, charges h, LocalStress.stress_from_one s h.one⟩ h.vacuum_unique h.field_injective x.expansion x.ring x.condensate
   exact { cl, re, v with
     J_dim := j
@@ -145,7 +145,7 @@ theorem Target.numbers (h : Target T) (rb) : Target (withNumbers T T.a T.r rb) :
 
 theorem Steps.numbers (h : Steps T) (rb) : Steps (withNumbers T T.a T.r rb) :=
   { h with
-    toLabelSpaces := { h.toLabelSpaces with }
+    toLabelSpacesWithDim := { h.toLabelSpacesWithDim with }
     toLabelRotations := { h.toLabelRotations with }
     toLocality := { h.toLocality with }
     mirror := { h.mirror with } }

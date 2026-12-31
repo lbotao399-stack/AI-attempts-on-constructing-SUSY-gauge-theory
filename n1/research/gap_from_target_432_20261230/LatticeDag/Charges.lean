@@ -138,7 +138,7 @@ section
 /-! ## Operators that vanish -/
 
 /-- A smooth vector orthogonal to the local vectors is zero. -/
-theorem ortho (hf : Fields T) (u : T.U.smooth)
+theorem ortho (hf : FieldsWithDer T) (u : T.U.smooth)
     (h : ∀ w ∈ T.localVectors, ⟪(w : T.H), (u : T.H)⟫_ℂ = 0) : u = 0 := by
   by_contra hn
   have p : 0 < ‖(u : T.H)‖ := norm_pos_iff.mpr (by simpa using hn)
@@ -155,7 +155,7 @@ theorem ortho (hf : Fields T) (u : T.U.smooth)
 
 section
 
-variable (hf : Fields T) (sp : ChargeSpinT T)
+variable (hf : FieldsWithDer T) (sp : ChargeSpinT T)
 
 include sp in
 theorem par_δ (α V) : T.par (T.δ α V) = -T.δ α (T.par V) := by

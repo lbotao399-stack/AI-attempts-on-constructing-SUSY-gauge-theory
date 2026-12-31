@@ -20,7 +20,7 @@ namespace GapFromTarget
 
 structure Kin (T : Theory) : Prop extends Target T, Steps T
 
-theorem Kin.fields {T : Theory} (h : Kin T) : Fields T := NormFields.fields { h with }
+theorem Kin.fields {T : Theory} (h : Kin T) : FieldsWithDer T := NormFieldsWithDer.fields { h with }
 
 variable {T : Theory}
 

@@ -1,3 +1,12 @@
+import GoT.Lib.Deriv
+import GoT.Lib.Energy
+import GoT.Proof.TransferSupport
+import GoT.Lib.Lorentz
+import GoT.Lib.Point
+import GoT.Proof.EnergyDense
+import GoT.Proof.ExpansionMotion
+import GoT.Proof.SymbolBound
+import LatticeGap.Limit
 import GoT.Proof.StaticField
 import LatticeGap.Final
 
@@ -18,9 +27,40 @@ open MeasureTheory Filter Complex Matrix GoT GoT.Theory
 
 namespace LatticeGap
 
+/-- What depends on the vacuum. -/
+structure Sector (T : Theory) where
+  H : Type
+  [normed : NormedAddCommGroup H]
+  [inner : InnerProductSpace ℂ H]
+  [complete : CompleteSpace H]
+  U : PoincareRep H
+  Ω : U.smooth
+  field : T.L →ₗ[ℂ] Test →ₗ[ℂ] Module.End ℂ U.smooth
+  Q : Fin 2 → Module.End ℂ U.smooth
+  Qb : Fin 2 → Module.End ℂ U.smooth
+
+attribute [instance] Sector.normed Sector.inner Sector.complete
+
+/-- The theory of one sector, with the labels of the mixture. -/
+@[reducible] def Sector.theory {T : Theory} (F : Sector T) : Theory :=
+  { T with
+    H := F.H
+    normed := F.normed
+    inner := F.inner
+    complete := F.complete
+    U := F.U
+    Ω := F.Ω
+    field := F.field
+    Q := F.Q
+    Qb := F.Qb }
 
 /-- Spaces of labels and their dimensions. -/
 structure LabelSpaces (T : Theory) : Prop where
+  dim_finite : ∀ n, FiniteDimensional ℂ (T.dim n)
+  dim_top : ∀ V, ∃ n, V ∈ T.dim n
+
+/-- `LabelSpaces` with the clauses that the gap theorem needs too. Spaces of labels and their dimensions. -/
+structure LabelSpacesWithDim (T : Theory) : Prop where
   dim_mono : Monotone T.dim
   dim_finite : ∀ n, FiniteDimensional ℂ (T.dim n)
   dim_top : ∀ V, ∃ n, V ∈ T.dim n
@@ -91,6 +131,20 @@ structure Fields (T : Theory) : Prop where
       C * s.sup (schwartzSeminormFamily ℂ E4 ℂ) h * ‖(T.U.energy (k + N) v : T.H)‖
   field_star : ∀ V (h h' : Test), (∀ x, h' x = conj (h x)) → ∀ v w : T.U.smooth,
     ⟪(w : T.H), (T.field V h v : T.H)⟫_ℂ = ⟪(T.field (T.star V) h' w : T.H), (v : T.H)⟫_ℂ
+  field_trans : ∀ V y (h h' : Test), (∀ x, h' (x + y) = h x) → ∀ v : T.U.smooth,
+    T.U.trans y (T.field V h v) =
+      (T.field V h' ⟨T.U.trans y v, PoincareRep.trans_mem v.2 y⟩ : T.H)
+  cyclic : ∀ v k, ∀ s > 0, ∃ w ∈ T.localVectors, ‖(T.U.energy k (v - w) : T.H)‖ < s
+
+/-- `Fields` with the clauses that the gap theorem needs too. Fields as operators, without locality and without the Lorentz group. -/
+structure FieldsWithDer (T : Theory) : Prop where
+  vacuum_norm : ‖(T.Ω : T.H)‖ = 1
+  vacuum_trans : ∀ x, T.U.trans x T.Ω = T.Ω
+  field_bound : ∀ V, ∃ N : ℕ, ∀ k, ∃ (C : ℝ) (s : Finset (ℕ × ℕ)), ∀ (h : Test) v,
+    ‖(T.U.energy k (T.field V h v) : T.H)‖ ≤
+      C * s.sup (schwartzSeminormFamily ℂ E4 ℂ) h * ‖(T.U.energy (k + N) v : T.H)‖
+  field_star : ∀ V (h h' : Test), (∀ x, h' x = conj (h x)) → ∀ v w : T.U.smooth,
+    ⟪(w : T.H), (T.field V h v : T.H)⟫_ℂ = ⟪(T.field (T.star V) h' w : T.H), (v : T.H)⟫_ℂ
   field_der : ∀ V μ (h h' : Test),
     (∀ x, h' x = fderiv ℝ h x (EuclideanSpace.single μ 1)) →
     T.field (T.der μ V) h = (if μ = 0 then -I else -1) • T.field V h'
@@ -128,7 +182,7 @@ structure LabelCharges (T : Theory) : Prop where
 
 /-- All operator clauses that hold in the mixture and in each sector. -/
 structure Operators (T : Theory) : Prop where
-  fields : Fields T
+  fields : FieldsWithDer T
   locality : Locality T
   relativity : Relativity T
   charges : Charges T
@@ -136,7 +190,7 @@ structure Operators (T : Theory) : Prop where
 
 /-- All clauses about labels. -/
 structure LabelClauses (T : Theory) : Prop where
-  spaces : LabelSpaces T
+  spaces : LabelSpacesWithDim T
   rotations : LabelRotations T
   charges : LabelCharges T
   multiplet : Multiplet T

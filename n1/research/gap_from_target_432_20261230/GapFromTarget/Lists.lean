@@ -41,7 +41,7 @@ structure Target (T : Theory) : Prop where
 
 /-- **(b) In the text of the steps, not in the target**: all local fields of the notes with dimension, adjoint, rotations, locality,
 and the action of the charges on them (Steps 14, 19, 20, 23, 27). -/
-structure Steps (T : Theory) : Prop extends LabelSpaces T, LabelRotations T, Locality T where
+structure Steps (T : Theory) : Prop extends LabelSpacesWithDim T, LabelRotations T, Locality T where
   /-- Labels are taken modulo fields that act as zero. -/
   field_injective : FieldInjective T
   field_bound : ∀ V, ∃ N : ℕ, ∀ k, ∃ (C : ℝ) (s : Finset (ℕ × ℕ)), ∀ (h : Test) v,

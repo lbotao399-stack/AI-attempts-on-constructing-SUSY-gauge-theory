@@ -23,7 +23,7 @@ namespace LatticeDag.Charges
 variable {T : Theory}
 
 /-- A bosonic label without derivatives whose field kills the vacuum is zero. -/
-theorem static_zero (hf : Fields T) (gl : Locality T)
+theorem static_zero (hf : FieldsWithDer T) (gl : Locality T)
     (inj : ∀ V, (∀ h : Test, HasCompactSupport h → T.field V h = 0) → V = 0) {X : T.L}
     (s : ∀ μ, T.der μ X = 0) (e : T.par X = X) (z : ∀ h, T.field X h T.Ω = 0) : X = 0 := by
   have dz (μ) (f : Test) : T.field X (dt μ f) = 0 := by
@@ -58,7 +58,7 @@ theorem static_zero (hf : Fields T) (gl : Locality T)
 
 /-- A real bosonic label `X = d₀ Y` that is killed by both `d` is zero. Here `A` and `B` are the two kinds of
 charges in either order, and `d` and `e` are their actions on labels. -/
-theorem closed_exact_zero (hf : Fields T) (gl : Locality T)
+theorem closed_exact_zero (hf : FieldsWithDer T) (gl : Locality T)
     (inj : ∀ V, (∀ h : Test, HasCompactSupport h → T.field V h = 0) → V = 0)
     {A B : Fin 2 → Module.End ℂ T.U.smooth} {d e : Fin 2 → Module.End ℂ T.L}
     (st : ∀ α (v w : T.U.smooth), ⟪(w : T.H), (A α v : T.H)⟫_ℂ = -⟪(B α w : T.H), (v : T.H)⟫_ℂ)
@@ -87,7 +87,7 @@ theorem closed_exact_zero (hf : Fields T) (gl : Locality T)
   exact Subtype.ext (inner_self_eq_zero.mp n)
 
 /-- The two anomaly terms of one theory vanish together. `t` and `t'` are the two traces. -/
-theorem terms_vanish_together (hf : Fields T) (gl : Locality T)
+theorem terms_vanish_together (hf : FieldsWithDer T) (gl : Locality T)
     (inj : ∀ V, (∀ h : Test, HasCompactSupport h → T.field V h = 0) → V = 0) (a0 : (T.a : ℂ) ≠ 0)
     (hc : LatticeGap.Charges T) (la : LabelAlgebraT T) (sp : ChargeSpinT T) (cl : ChiralLabelsT T) (re : ReflectionT T)
     (t : ∑ μ, T.Θ μ μ + (3 / 2 : ℂ) • T.divR = -(T.rb / T.a) • T.F)

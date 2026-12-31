@@ -47,7 +47,7 @@ structure MirrorT (T : Theory) : Prop where
 
 /-! ## The adjoint and the other operations -/
 
-theorem star_der (hf : Fields T) (inj : FieldInjective T) (μ : Fin 4) (V : T.L) : T.star (T.der μ V) = -(sg μ • T.der μ (T.star V)) := by
+theorem star_der (hf : FieldsWithDer T) (inj : FieldInjective T) (μ : Fin 4) (V : T.L) : T.star (T.der μ V) = -(sg μ • T.der μ (T.star V)) := by
   refine sub_eq_zero.1 (inj _ fun h _ => ?_)
   rw [map_sub, LinearMap.sub_apply, sub_eq_zero]
   refine LinearMap.ext fun w => Subtype.ext ?_
@@ -95,7 +95,7 @@ theorem lc_sg (μ ν ρ σ : Fin 4) : sg ρ * sg σ * lc μ ν ρ σ = -(sg μ *
 
 section
 
-variable (hf : Fields T) (inj : FieldInjective T) (m : MirrorT T)
+variable (hf : FieldsWithDer T) (inj : FieldInjective T) (m : MirrorT T)
 
 include hf inj m
 
