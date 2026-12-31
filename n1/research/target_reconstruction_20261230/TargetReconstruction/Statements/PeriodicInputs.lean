@@ -11,7 +11,7 @@ import TargetReconstruction.Statements.PeriodicLimit
    `RightAnglesFromPeriods` this gives `RightAngles`; in particular positivity and the energy bounds (Steps 18 and 20) are no inputs any more. They are replaced by exact laws at each period and one estimate for many separated fields.
 2. **The generators.** `S` is no datum any more. It is `turnGenerator o`, the derivative of `o.rot`, and the clause `generator` is proved from this definition (`GeneratorOfRot`).
 
-`RootFromPeriods` says that `PeriodicInputs` gives `Paper.SuperYangMills`. It is closed, and it follows from `RightAnglesFromPeriods`, `GeneratorOfRot` and `RootFromCurrent` (`rootFromPeriods_of`). *`PeriodicInputs` itself is not proved, and no step is finished by it.*
+`RootFromPeriods` says that `PeriodicInputs` gives `Paper.SuperYangMills`. It is closed, and it follows from `RightAnglesFromPeriods`, `GeneratorOfRot` and `RootFromCurrent` (`rootFromPeriods_of`); the proof is in `PeriodicInputs.lean`. *`PeriodicInputs` itself is not proved, and no step is finished by it.*
 
 | field | step of the paper |
 |---|---|

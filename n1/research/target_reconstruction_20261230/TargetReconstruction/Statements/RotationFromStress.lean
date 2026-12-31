@@ -52,7 +52,7 @@ def RightAngle (A B : SL2) : Prop :=
 /-- **`Euclidean` with the right angles only.** All clauses are those of `Euclidean`, except for `rotation`. -/
 structure RightAngles (o : Ops V) (G : Points V) : Prop where
   empty : ∀ y v, G 0 y v = 1
-  /-- Smooth functions at different points (Steps 16 and 17). -/
+  /-- Smooth functions at different points (Step 17; for its source see `Statements/PeriodicLimit.lean`). -/
   smooth : ∀ k v, ContDiffOn ℝ ∞ (fun y => G k y v) {y | Function.Injective y}
   /-- Statistics: neighbours can be exchanged. -/
   even : ∀ k (i j : Fin k), i.val + 1 = j.val → ∀ v y, Function.Injective y → o.par (v i) = v i →

@@ -23,8 +23,8 @@ Positivity is stated for the direction 3 only. The other three directions follow
 
 | clause of `PointLimit` | step of the paper |
 |---|---|
-| `limit` | 15 (the limit exists), 16 and 17 (it is given by a function) |
-| `smooth` | 16, 17 |
+| `limit` | 15 (the limit exists), 17 (it is given by a function; as for `smooth`) |
+| `smooth` | 17. For all labels we know of no written proof in this order: Operators, Lemma 2 (b) uses the cone and all rotations. A possible source without them is the smeared translation law, Schedule symmetry, Lemma 1 (b) |
 | `null_rot`, `star_rot` for all rotations of the labels | 17 |
 
 **No circle.** No clause uses Steps 19 to 30, a Hilbert space, the vacuum energy or the cone. A proof of `PointLimit.smooth` must not use `RightAngles`, or anything that is derived from it.
