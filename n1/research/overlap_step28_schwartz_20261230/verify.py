@@ -149,6 +149,11 @@ INPUTS = (
     "ChargeLimit.Heat.CarrierChecks",
     "ChargeLimit.Heat.Forward",
     "ChargeLimit.Heat.Realizes",
+    "ChargeLimit.Heat.Words",
+    "ChargeLimit.Heat.ScalarBound",
+    "ChargeLimit.Heat.Sharp",
+    "ChargeLimit.Heat.Reversal",
+    "ChargeLimit.Heat.Model",
 )
 
 
