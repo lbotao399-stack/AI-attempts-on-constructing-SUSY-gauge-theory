@@ -1,0 +1,42 @@
+# Actual infinite-raw overlap dislocation: pure-gauge exterior upgrade and global small-potential exclusion
+
+This is a narrow deterministic lemma for the actual overlap kernel obtained in B7-U13-actual-compact-low-packet-subthreshold-kinetic-concentration-near-strong-face-dec31.md §3. It does not convert finite Wilson action into a global gauge-potential bound.
+
+## 1. Free Sobolev coercivity
+
+For actual free overlap D0=(I+X0(X0†X0)^-1/2)/2 with Wilson parameter used in the original construction, the previously reviewed Fourier symbol has its only zero at p=0. Its smallest singular value is uniformly comparable to (Σμ sin²(pμ/2))^1/2 on the whole Brillouin torus, including p≈0 and all doubler points. Therefore ||∇0 f||2≤C||D0 f||2, first for compact f and then for f∈ell4∩dot H1 by standard scalar cutoff approximation: ||f dχ_R||2≤||f||_{4,annulus}||dχ_R||4=o(1), with uniformly bounded cutoff L4 gradient. Discrete Sobolev also gives ||f||4≤C||∇0 f||2. The free actual inverse has kernel O((1+|x|)^-3), via the smooth Fourier symbol away from p0 and dyadic stationary/derivative estimate near p0. In particular each translated kernel is ell2, and the inverse maps ell1→ell2.
+
+## 2. Exact local difference estimate
+
+For an actual globally admitted U and reference identity in a fixed gauge, set a_i(x)=||Ad U_i(x)−I||. Write H=X†X and H0 analog. The actual finite-range X−X0 and H−H0 are sums of uniformly bounded shifted coefficient multipliers dominated by finitely shifted a_i. The exact square-root resolvent difference
+H^-1/2−H0^-1/2=(1/pi) ∫_0^∞ t^-1/2 (H+t)^-1 (H0−H) (H0+t)^-1 dt
+and D−D0=(1/2)[(X−X0)H^-1/2+X0(H^-1/2−H0^-1/2)]
+give ||(D−D0)f||2≤C||a||ell4 ||f||ell4 by Hölder and uniform row/column exponential resolvent bounds on ell4 and ell2, integrating t^-1/2/(gap+t)^2. Exact same result for all ell4 f by convergence. No wave or fermionic measure.
+
+If a∈ell4 and φ is actual zero in ell4∩dot H_A1 then ordinary ∇0φ∈ell2 because ∇0−∇A is a bounded shift times a and aφ∈ell2. By §1,
+||φ||4≤C||D0φ||2=C||(D−D0)φ||2≤C'||a||4||φ||4.
+Hence nonzero φ requires ||a||4≥1/C'. This is in any true global gauge, so excludes a genuinely small global ell4 connection. It gives no numerical 32pi²/45 action threshold: need actual global discrete Uhlenbeck gauge and explicit sharp constants, not available.
+
+## 3. Exact pure-gauge exterior subtype
+
+Suppose the actual finite-action dislocation U is literally gauge equivalent to the identity outside a finite set of links S (much stronger than finite action). After true global gauge transformation, X−X0 and H−H0 have finite coordinate support; the same endpoint resolvent formula and uniform exponential kernel bounds give
+|(D(U)−D0)(x,y)|≤C_S exp(−c dist(x,S)) exp(−c dist(y,S)),
+where finite-dimensional factors and fixed stencil enlargement are harmless. For actual φ∈ell4, g=(D0−D(U))φ therefore decays exponentially, belongs to ell1. Then f=D0^-1g∈ell2 by free ell1→ell2 inverse, hence f∈ell4. Difference h=φ−f∈ell4 solves D0h=0 distributionally; Fourier symbol invertible off p=0 implies Fourier distribution supported at p0, hence h polynomial on ℤ⁴, and ell4 forces h=0. Thus φ∈ell2 and has an actual upper decay O((1+|x|)^-3) with constants depending on U and φ, by convolution with exponentially decaying g.
+
+This proves genuine square summability of the blow-up zero solution on a literal pure-gauge exterior, but not a finite-action exterior gauge theorem, nonzero index, or sharp fixed-admission Wilson energy bound. Even an ell2 chiral zero mode need not force nonzero net index; balanced zero pairs are separate.
+
+## 4. Upgrade to ANY genuine global ell4 potential, with no small total norm
+
+The same exact difference formula gives an ell2→ell^{4/3} bound as well: multiply coefficient a in ell4 against the actual gapped resolvent applied f in ell2, then apply resolvent on ell^{4/3}, all uniformly bounded by its absolute row/column sums. The free D0 inverse convolution is bounded ell^{4/3}→ell2 and ell2→ell4, by the four-dimensional discrete fractional integration estimate for kernel C(1+|x|)^-3 (discrete HLS; can prove by the usual near-far dyadic maximal split). These are genuine strong-type interior exponents, no endpoint.
+
+Assume actual a∈ell4 in a true global gauge, not necessarily small. In the exact formula for Δ=D(U)−D0, split every actual finite-range coefficient multiplier of X−X0 and H−H0 into its part with a coordinate within radius R and its remainder. Denote resulting linear operators Δ_c and Δ_t; the resolvents in each part are the SAME actual U and free resolvents, not a new gauge field or truncated operator. All tail multipliers have ell4 norm tending to zero; hence T=−D0^-1 Δ_t has op norm <1/2 simultaneously on ell2 and ell4 for sufficiently large fixed R. Compactly supported multipliers in Δ_c, applied to φ∈ell4, give ell1 outputs since before multiplication the uniform resolvents are ell4 bounded, evaluation on fixed finite support finite, and after multiplication the actual resolvents and X0 are ell1 bounded. Thus f=−D0^-1 Δ_c φ∈ell2⊂ell4. Actual D(U)φ=0 means D0(φ−Tφ−f)=0; since difference is ell4 it vanishes by the Fourier support argument in §3. Neumann uniqueness in ell4 identifies φ=ΣT^n f, and the same series converges in ell2, proving actual φ∈ell2.
+
+This requires only a true exterior ell4 gauge (extend coordinates arbitrarily over the finite interior); no small total potential or literal flat exterior. It still does not derive that gauge from finite Wilson action, nor any topology/action threshold. It is the exact operator half of the proposed discrete Uhlenbeck exterior route.
+
+## 5. Exact homogeneous-Sobolev Fredholm formulation of actual infinite-raw chiral index
+
+Once a genuine exterior/global ell4 gauge exists, use the Hilbert domain Hdot1 obtained by completing compact spinors for ordinary free forward-gradient norm. It embeds continuously in ell4. Actual D0:Hdot1→ell2 is an isomorphism by the free Fourier coercivity in §1 (surjectivity via inverse on compact sources then completion). The exact Δ coefficient split from §4 proves Δ:Hdot1→ell2 compact: tail norm→0 by ell4 multiplication, and compactly supported coefficient multipliers have finite-dimensional image; pre/post resolvent maps bounded, so each compact piece finite rank. Consequently D(U):Hdot1→ell2 is Fredholm of total index0. Its entire kernel consists of actual ell2 zero solutions by §4, finite dimension; every ell2 zero automatically Hdot1 since ordinary shifts bounded. The cokernel is same zero kernel by normality and compact-vector testing. This proves finite native zero multiplicities in the actual raw dislocation, not nonzero index.
+
+For the actual chiral Fredholm problem let Γ be original chirality, hatΓ=Γ(I−2D) with GW relation Re D=D†D and Γ-hermiticity. Then hatΓ²=I, D hatΓ=−ΓD. On Hdot1 the bounded involution hatΓ differs compactly from free hatΓ0, because D−D0:Hdot1→ell2 compact and ell2↪Hdot1 continuously (bounded nearest differences). Γ and free D0 are bounded on Hdot1 by Fourier. Let P_±=(I±hatΓ)/2, P_±^0 corresponding free bounded projections on Hdot1; target R_∓=(I∓Γ)/2 on ell2. Free D0 isomorphically intertwines P_±^0 to R_∓. Actual D restricted to ran P_± is Fredholm into ran R_∓: P_±^0 restricted to ran P_± is Fredholm into ran P_±^0 (compact difference pair of projections, parametrix the restriction of P_±), and D|_{P_±} differs compactly from D0 P_±^0|_{P_±}. Its kernel is the actual D zero of Γ sign ± (on zero, hatΓ=Γ). Target cokernel consists of actual D† zero of Γ sign ∓: an ell2 y∈R_∓ orthogonal to D ran P_± annihilates D on all Hdot1 since D ran P_∓ lies in opposite target. Test all compact vectors then D†y=0, normality D gives D y=0. Conversely immediate. Thus the chiral Fredholm index is exactly n_±−n_∓, equivalently the relative index of actual/free hatΓ projections on Hdot1.
+
+All statements survive true admissible ell4-continuous gauge variations (Fredholm index locally constant in operator norm; exact actual Δ bounds on difference, same domain). No geometric index identification is made. In particular one nonzero chiral zero solution does not prove n_±−n_∓≠0: balanced accidental zeros may occur. Nor does finite-energy existence guarantee any continuum topological or action lower bound at fixed original admission. This makes the exact remaining topology question well-posed after the exterior gauge theorem.
