@@ -1,6 +1,6 @@
 # What does the November mass fit determine?
 
-[Six-flavor QCD, §108, pp. 875–876](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=875) · [Proof of the bounds](QcdFit.lean) · [Two-kernel check](check_qcd.py) · [Gluino mass](sources.md#axial-rotation)
+[Six-flavor QCD, §108, pp. 875–876](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=875) · [Proof of the bounds](QcdFit.lean) · [Two-kernel check](check_qcd.py) · [Reflection and the pressure bound](qcd-reflection.md) · [Gluino mass](sources.md#axial-rotation)
 
 In QCD the divergence of an axial current with two different flavor
 labels measures a **sum** of masses. Six flavors give fifteen such

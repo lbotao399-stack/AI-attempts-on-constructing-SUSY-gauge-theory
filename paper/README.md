@@ -2,29 +2,18 @@
 
 [Current score](STATUS.md) · [Article](main.pdf) · [Wilson sign correction](occupied.md) · [Longer derivations](details.pdf) · [Check each step](SOURCE-MAP.md) · [Lean dictionary](dictionary.md)
 
-**What could a referee check today?** The proof receipt covers Steps
-01–04, 06, 07, 11 and 24. [Two kernels](verification.md) checked
-these theorems, the fifteen tests of the target and supplementary
-calculations. The five flow files for Steps 08–10, 12 and 13 use a
-different regulator. The existence of the interacting supersymmetric
-limit is open. This score measures the evidence available for review
-and is separate from the route ledger.
+[The target](dictionary.md) asks for **one sequence** of lattices
+whose correlations converge to an average over sectors. In almost
+every sector the fields must interact and obey the supersymmetry
+algebra. No such sequence has yet been constructed in Lean.
 
-**Can the two regulators be identified?** At fixed spacing the
-[fermion polynomials agree](occupied.md). [One shift of the inverse
-coupling](gauge-weights.md) matches the quadratic gauge terms. The
-[probability of satisfying the sharp cutoff](support.md) tends to
-zero in the smooth theory under the stated scaling. Even after
-[keeping just the matrices used by the fields](readings.md), the
-normalized second moment of the change of weight diverges. The
-[fraction of small singular values](low-modes.md) goes to zero in
-both limits as the threshold vanishes. The [measured inverses](valence.md#all-displacements-at-once)
-have a common limit in mean square summed over displacements.
-For the [physical massless pair](susceptibility.md), Lean gives a
-susceptibility of at least $12/97$ for $N\ge3$. A [count of walks](walk-bound.md)
-gives a strict lower bound of $5061/5000$ for $N\ge11$ at fine
-plaquette cap $1/1000$. The upper bound needed to match the free
-integral and the comparison at fixed physical distances remain open.
+| Question | Where to start |
+|---|---|
+| What do the eight checked steps prove? | [01–04](SOURCE-MAP.md#the-finite-theory-and-the-flow) define the finite theory and prove its identities. [06–07](quadratic.md) concern blocking and fluctuations. [11](sources.md#which-bilinear-is-odd) excludes a mass direction. [24](ward/README.md) gives a lattice identity. |
+| Why does the first gap occur at Step 5? | The [Wilson proof](qcd-reflection.md) uses nearest-neighbor hops. For the overlap there is a [negative finite test](reflection-test.md). Its insertion varies with the cutoff. [Step 5](reflection.md#inputs-still-needed-in-step-5) fixes the physical fields. |
+| Can the proof on the sharp cutoff supply the smooth target? | [The ordered fermion integrals agree](occupied.md). [The gauge weights differ](gauge-weights.md). The comparison in [Step 14](SOURCE-MAP.md#the-two-limits-and-the-fields) must survive division by both vacuum integrals. |
+| Which November claims are independently checked? | [Original lemmas and changes of hypotheses](#which-november-estimates-have-been-checked) · [Commands and two kernel results](verification.md). |
+| What counts toward the score? | [Criteria](#the-parts) · [Current receipt](../formal/receipt.json) · [Live-count command](#use). The written route ledger is separate. |
 
 Read the [article source](main.tex) with the [supplement source](details.tex).
 For a blind reading give the reviewer just the article PDF and
@@ -104,6 +93,24 @@ output color the squared norms are $81/9^2=1$ and $81/81^2=1/81$.
 Moving the base point by a unitary matrix preserves row norms.
 It cannot identify these two averages.
 
+### How close are the two regulators?
+
+After the quadratic gauge terms are matched, the [probability of
+satisfying the sharp cutoff](support.md) tends to zero under the stated
+scaling. Even [keeping just the matrices used by the fields](readings.md)
+leaves a divergent second moment of the normalized change of weight.
+
+The [fraction of small singular values](low-modes.md) goes to zero
+as the threshold vanishes after removing the cutoff. The [measured
+inverses](valence.md#all-displacements-at-once) have a common limit in
+mean square summed over displacements. The [massless susceptibility](susceptibility.md)
+is at least $12/97$ for $N\ge3$ by the Lean proof. A [count of walks](walk-bound.md)
+gives a written strict lower bound of $5061/5000$ for $N\ge11$ at fine
+plaquette cap $1/1000$. The matching upper bound and the comparison
+at fixed physical distances are open.
+
+### What must still pass to a sector?
+
 For the continuum statement, [check the two conditions in Step 22](interaction.md).
 The theorem scales two Minkowski test functions. The argument in the
 article starts from the two-point function at Euclidean time separation.
@@ -123,6 +130,7 @@ arithmetic. Each derivation states where its constants depend on the volume.
 
 | Source | Calculation | What remains separate |
 |---|---|---|
+| [§§97 and 103, QCD](qcd-reflection.md) | Raw link reflection, the Berezin minor and the unequal-mass lower bound. Both kernels checked 1,506 original declarations. | The exponent counts fine sites. The [overlap matrix couples white sites](qcd-reflection.md#what-survives-on-the-white-sites-for-the-gluino). |
 | [§108, QCD](qcd.md) | The six-flavor fit, optimal errors and positive changes of units | Existence of the input masses and bounds. With one flavor the loss vanishes identically. |
 | [Original SU(5) Lean sources](chiral-source.md) | 2,659 distinct theorems in 167 original modules, compiled separately and replayed in both kernels | The subtraction, time selection and test space in §125 require a separate comparison with the manuscript. |
 | [Original analytic proofs](verification.md#the-november-analytic-lemmas) | All 74 theorems in 14 unmodified modules, including the fit, interval comparison and volume selection | These implications require separate estimates of the interacting integral. |
@@ -196,7 +204,7 @@ The November column reports the projects' own claims. Compare the
 [archive check](november.md#checking-the-november-release) with the
 [SU(5) results actually replayed](chiral-source.md#what-the-kernels-checked),
 the [analytic checks](verification.md#the-november-analytic-lemmas)
-and the [QCD replay](qcd.md#what-was-replayed).
+and both QCD checks of [reflection](qcd-reflection.md#what-the-two-kernels-checked) and [the mass fit](qcd.md#what-was-replayed).
 
 | | YM, QCD, SU(5) proofs (November 2026) | Required here |
 |---|---|---|
@@ -227,7 +235,7 @@ python3 -I -B paper/check_auxiliary.py  # pair coefficients, mixed determinant a
 python3 -I -B paper/check_holonomy.py  # exact negative direction at period four
 python3 -I -B paper/check_screening.py  # spin trace and longitudinal cancellation
 python3 -I -B paper/check_transfer.py  # finite November identities
-python3 -I -B paper/check_map.py     # article lines, theorem links and receipt for all 30 steps
+python3 -I -B paper/check_map.py     # article lines, proof links and all 60 definitions
 python3 -I -B paper/check_read.py    # article, table, prompts and grading record
 python3 -I paper/score.py          # recompute STATUS.md and the article table
 python3 -I paper/score.py --check  # fail if they are stale

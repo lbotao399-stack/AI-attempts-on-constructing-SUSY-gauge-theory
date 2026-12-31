@@ -103,7 +103,38 @@ def check_scalar():
     print("flat two-site time holonomies, 16 exact Wilson spectra, indefinite reciprocal scalar")
 
 
+
+def check_white_sites():
+    # At identity links the seam signs can be placed at the boundary.
+    # Add pi in all four directions to retain the even displacements.
+    for period, r, sine_square in [(4, 2*sp.sqrt(2), 2), (6, 2*sp.sqrt(3), 1)]:
+        theta = sp.pi/period
+        for momenta, x in [([theta]*4, r), ([theta, theta, sp.pi-theta, sp.pi-theta], 0)]:
+            traces = []
+            for shift in [0, sp.pi]:
+                p = [t+shift for t in momenta]
+                b = 3-sum(sp.cos(t) for t in p)
+                W = b*one + I*sum((sp.sin(t)*g for g, t in zip(gamma, p)), sp.zeros(4))
+                H = G*W
+                assert H == H.H and (H*H).expand() == ((b*b+sine_square)*one).expand()
+                D = (one+G*H/sp.sqrt(b*b+sine_square))/2
+                traces.append(D.trace().expand())
+            avg = sum(traces)/2
+            pieces = [(3+s*x)/sp.sqrt((3+s*x)**2+sine_square) for s in (-1, 1)]
+            assert sp.expand(avg-2-sum(pieces)) == 0
+        # Bound the + term strictly by one. For N=4 the - numerator
+        # is below 1/5, for N=6 it is negative. Compare by squaring.
+        if period == 4:
+            assert r*r > sp.Rational(14, 5)**2 and sine_square >= 1
+        else:
+            assert r*r > 3**2
+        assert 6**2 > sp.Rational(6, 5)**2*(9+sine_square)
+    assert C.det() != 0
+    print("periods 4 and 6, distinct white-site traces of the free overlap matrix")
+
+
 if __name__ == "__main__":
     check_halves()
     check_channels()
     check_scalar()
+    check_white_sites()

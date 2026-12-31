@@ -1,6 +1,6 @@
 # What is positive before taking a limit?
 
-[Step 5](main.tex) · [Occupied vector](fock.md) · [Exact checks](check_reflection.py) · [Vacuum division](reviews/afae13933-steps05-30.md)
+[Step 5](main.tex) · [Occupied vector](fock.md) · [The Wilson proof in QCD](qcd-reflection.md) · [Exact checks](check_reflection.py) · [Vacuum division](reviews/afae13933-steps05-30.md)
 
 The [series for the overlap operator](regulator.md) contains paths of
 unbounded time extent. Exponential decay of the coefficients does not

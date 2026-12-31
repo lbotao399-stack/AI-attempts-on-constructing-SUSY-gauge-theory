@@ -1,25 +1,26 @@
 #!/usr/bin/env python3
-"""Verify the November QCD inputs. Optionally replay the mass fit in two kernels.
+"""Verify the November QCD inputs. Replay selected proofs in two kernels.
 
   python3 -I -B paper/check_qcd.py QCD
-  python3 -I -B paper/check_qcd.py QCD DIRECTORY EXPORTER_SOURCE CHECKER
+  python3 -I -B paper/check_qcd.py QCD DIRECTORY EXPORTER_SOURCE CHECKER [--finite]
 
 Use the repository, commit and tools in qcd.md. The first command only
-reads the manifests and the Lean import headers. Never build Challenge.
+reads the manifests and the Lean import headers. Without --finite the second
+command checks the mass fit. With --finite it checks reflection positivity
+and the two checkerboard arguments. Never build Challenge.
 """
 import argparse
 import json
 import os
 from pathlib import Path
-import subprocess
 import sys
 import tempfile
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from check_export import EXPORTER, checker, verify_export
 from check_november import pinned, require
 from check_release import closure, import_graph, sha
+from source_replay import build, environment, export, isolated, names, ordered, replay
 
 COMMIT = "53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7"
 REFERENCE = "6a98f62012d4b760e7ef10a72ed05de8539dbcc5859a5a7567654186de635b5f"
@@ -31,6 +32,16 @@ ROOTS = {
     SOURCES[1]: ("YM.Massive.PCAC.Readout",
                  "pairRead_symm fit_unique estimate_error positive_injective relative_ratio "
                  "accumulate fit_limit_of_relative_defects fit_limit_of_accumulated_defects"),
+}
+
+FINITE = ("YM.Massive.Finite.Strict", "YM.TorusPCAC.Finite.CheckerPressure")
+REQUIRED = {
+    "YM.QCD.Lat.Cut.real_nn", "YM.QCD.RP.raw_positive",
+    "YM.Massive.Regulator.raw_reflection", "YM.Massive.Regulator.schwarz",
+    "YM.Massive.Chess.Array.tiles", "YM.Massive.Saturate.minor_value",
+    "YM.Massive.Checker.lower", "YM.Massive.Checker.nonzero",
+    "YM.TorusPCAC.Finite.Link.normalize_positive", "YM.TorusPCAC.Finite.bare_comparison",
+    "YM.TorusPCAC.Finite.real_normalization",
 }
 
 
@@ -77,78 +88,47 @@ def archive(base, env):
     require("Challenge.lean" not in result and "YM/Affina/Fit.lean" in result, "wrong proof graph")
     print(f"PASS {len(target)} target and {len(result)} solution modules. "
           f"The mass fit uses {len(small)} project modules.", flush=True)
-    return sub
+    return sub, edges
 
 
-def replay(base, root, source, binary, env, manifest):
+def run(base, root, source, binary, finite):
     proof = base / "proof"
-    lock = json.loads((proof / "lake-manifest.json").read_text())
-    packages = root / "project/.lake/packages"
-    deps = []
-    for p in reversed(lock["packages"]):
-        package = packages / p["name"]
-        pinned(package, p["rev"])
-        folder = package / ".lake/build/lib/lean"
-        require(not (folder / "YM").exists(), f"unexpected YM module path in {folder}")
-        if folder.is_dir():
-            deps.append(folder)
-    pinned(source, EXPORTER)
-    require((source / "lean-toolchain").read_bytes().strip() == (proof / "lean-toolchain").read_bytes().strip(),
-            "exporter and QCD toolchains differ")
-    subprocess.run(["lake", "build", "lean4export"], cwd=source, env=env, check=True)
-    pinned(source, EXPORTER)
-    exporter = source / ".lake/build/bin/lean4export"
+    env = environment(root, proof)
+    manifest, edges = archive(base, env)
+    entries = FINITE if finite else SOURCES
+    files = ordered(manifest, edges, [m.replace(".", "/") + ".lean" for m in entries])
+    require(len(files) == (78 if finite else 2), "source closure changed")
     with tempfile.TemporaryDirectory(dir=root) as directory:
         work = Path(directory)
-        check = checker(binary, work)
-        # Keep all YM modules except the selected QCD pair off the search path.
-        clean = dict(env, LEAN_PATH=os.pathsep.join(map(str, [work, *deps])))
-        for m in (*SOURCES, "QcdFit"):
-            rel = m.replace(".", "/") + ".lean"
-            dst = work / rel
-            dst.parent.mkdir(parents=True, exist_ok=True)
-            if m == "QcdFit":
-                dst.write_bytes((HERE / rel).read_bytes())
-            else:
-                dst.write_bytes((proof / rel).read_bytes())
-                require(sha(dst.read_bytes()) == manifest[rel], f"changed source: {m}")
-            result = subprocess.run(["lean", "--trust=0", "-DautoImplicit=false", "-o",
-                                     dst.with_suffix(".olean"), dst], cwd=work, env=clean,
-                                    check=True, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-            require(not any(x in result.stdout for x in ("PANIC", "sorry", "uncaught exception")),
-                    result.stdout[-2000:])
-            print("Built", m, flush=True)
-        goals = [(m, f"{ns}.{n}") for m, (ns, names) in ROOTS.items() for n in names.split()]
-        print("Source results:", len(goals), flush=True)
-        goals.extend(("QcdFit", "QcdFit." + n) for n in
-                     ("stability", "ratios", "loss", "calibration", "one_flavor"))
-        keys = [f"{m}:{n}" for m, n in goals]
-        result = subprocess.run(["lean", "--run", HERE / "Replay.lean", *keys],
-                                cwd=work, env=clean, text=True, check=True,
-                                stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-        lines = result.stdout.splitlines()
-        require([x[6:] for x in lines if x.startswith("CHECK ")] == keys and
-                {x[7:] for x in lines if x.startswith("MODULE YM.")} == set(SOURCES) and
-                "MODULE QcdFit" in lines and
-                lines[-1] == f"PASS {len(keys)} roots replayed from an empty Lean environment" and
-                "PANIC" not in result.stdout, "incomplete replay")
-        print("\n".join(x for x in lines if not x.startswith("MODULE ")), flush=True)
-        verify_export(work, check, goals, [exporter], work, clean)
-        print("PASS selected mass-fit proofs only. No claim about interacting_six.")
+        clean = isolated(work, root, proof, env)
+        build(work, proof, clean, files)
+        if finite:
+            expected = (1506, 6, "d1cd01b2752c8b8b975cac99863da867a04b0bc34a5fbc85a6f87baefa624a21")
+            goals = names(work, clean, files, REQUIRED, expected)
+            counts = (54843, 1806)
+        else:
+            build(work, HERE, clean, {"QcdFit.lean": sha((HERE / "QcdFit.lean").read_bytes())})
+            goals = [(m, f"{ns}.{n}") for m, (ns, group) in ROOTS.items() for n in group.split()]
+            goals.extend(("QcdFit", "QcdFit." + n) for n in
+                         ("stability", "ratios", "loss", "calibration", "one_flavor"))
+            counts = (15322, 588)
+        replay(work, clean, goals, files, *counts)
+        export(work, clean, goals, source, binary, proof)
+        print("PASS selected QCD proofs only. No claim about interacting_six.")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("qcd", type=Path)
     parser.add_argument("tools", type=Path, nargs="*", metavar="PATH")
+    parser.add_argument("--finite", action="store_true",
+                        help="instead replay the Wilson regulator and checkerboard proofs")
     a = parser.parse_args()
-    if len(a.tools) not in (0, 3):
-        parser.error("give all three paths DIRECTORY EXPORTER_SOURCE CHECKER, or none")
+    if len(a.tools) not in (0, 3) or a.finite and not a.tools:
+        parser.error("the replay requires DIRECTORY EXPORTER_SOURCE CHECKER")
     base = a.qcd.resolve()
-    env = dict(os.environ, LEAN_NUM_THREADS=os.environ.get("THREADS", "1"), LEAN_ABORT_ON_PANIC="1")
     if a.tools:
-        root, source, binary = (p.resolve() for p in a.tools)
-        env.update(ELAN_HOME=str(root / "elan"), PATH=f"{root / 'elan/bin'}:{env['PATH']}")
-    manifest = archive(base, env)
-    if a.tools:
-        replay(base, root, source, binary, env, manifest)
+        run(base, *(p.resolve() for p in a.tools), a.finite)
+    else:
+        archive(base, dict(os.environ, LEAN_NUM_THREADS=os.environ.get("THREADS", "1"),
+                           LEAN_ABORT_ON_PANIC="1"))

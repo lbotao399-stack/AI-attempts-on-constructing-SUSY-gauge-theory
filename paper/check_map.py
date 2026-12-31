@@ -41,7 +41,35 @@ def check(text, claims, done):
     return len(rows), linked, len(done)
 
 
+def dictionary():
+    """Check every glossary link against the declaration on the referenced line.
+
+    The statement audit in formal/receipt.py separately derives the complete
+    set of required names from the compiled definition in the kernel.
+    """
+    rows = [s for s in (HERE / "dictionary.md").read_text().splitlines() if s.startswith("| `")]
+    seen = set()
+    for row in rows:
+        m = re.fullmatch(r"\| `([\w.]+)` \| [^|]+ \| \[(\w+) (\d+)\]"
+                         r"\(\.\./formal/overlay/Paper/\2\.lean#L\3\) \|", row)
+        if m is None:
+            raise ValueError(f"malformed dictionary entry: {row}")
+        name, module, line = m.groups()
+        path = HERE.parent / "formal/overlay/Paper" / f"{module}.lean"
+        lines = path.read_text().splitlines()
+        decl = rf"^(?:noncomputable )?(?:structure|def|abbrev|inductive) {re.escape(name)}\b"
+        if name in seen or not 1 <= int(line) <= len(lines) or not re.match(decl, lines[int(line)-1]):
+            raise ValueError(f"check dictionary entry for {name} at {path}:{line}")
+        seen.add(name)
+    from score import load
+    count = load(HERE.parent / "formal/receipt.json", {}).get("statement", {}).get("definitions")
+    if not seen or count is not None and len(seen) != count:
+        raise ValueError("dictionary size differs from the audited statement")
+    print(f"Matched {len(seen)} definitions to the named lines in Lean.")
+
+
 if __name__ == "__main__":
+    dictionary()
     claims, _, done, _ = compute()
     total, linked, checked = check((HERE / "SOURCE-MAP.md").read_text(), claims, done)
     print(f"{total} article statements, {linked} named Lean links, {checked} in the current receipt")
