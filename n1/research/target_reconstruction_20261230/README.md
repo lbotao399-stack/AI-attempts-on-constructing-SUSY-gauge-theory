@@ -52,6 +52,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `InteractionFromAverage`, `InteractionFromPair`, `RootFromAverage` (`Statements/AverageInputs.lean`) | two estimates on the average give the interaction in almost every sector | 22 | `TargetReconstruction/AverageInputs.lean` |
 | `Energy.Selection`, `RootFromEnergy` (`Statements/EnergyInputs.lean`) | the vacuum energy density vanishes for almost every coupling along chosen periods, from estimates of two partition functions; so these estimates and a tie to the other data replace the clause `flux.vacuum` of `WordInputs` | 30(a) | `TargetReconstruction/Energy.lean` |
 | `RootFromEnergyBounds` (`Statements/EnergyOnLattice.lean`), text only | the target from `EnergyBoundInputs`: `OpenInputs` with the vacuum energy taken from the two partition functions of the lattice of `Paper.Target`; follows from `SelectionNoGrowth`, which is not proved here, and `RootFromOpen` | 14, 15, 30(a) | – |
+| `partitionP_nonneg` (`TargetReconstruction/Twisted/Nonneg.lean`) | the partition function with one unit of flux and a periodic gluino is not negative, on every lattice, at every bare coupling and for every cutoff of `Paper.Target` | 3, for the vacuum energy | `TargetReconstruction/Twisted/Nonneg.lean` |
 
 ## Compiling
 

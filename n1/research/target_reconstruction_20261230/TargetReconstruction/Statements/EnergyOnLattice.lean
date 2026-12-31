@@ -1,4 +1,4 @@
-import Paper.Step03
+import TargetReconstruction.Twisted.Nonneg
 import TargetReconstruction.Statements.OpenInputs
 import TargetReconstruction.Statements.EnergySlope
 
@@ -8,7 +8,7 @@ import TargetReconstruction.Statements.EnergySlope
 `EnergyInputs` does not say that the functions of its `Energy.Model` are partition functions, so as a statement of existence it asks for no more than `WordInputs` (take a constant model). `OpenInputs` has the vacuum energy as the bare clause `flux.vacuum` of every limit.
 This file ties the two together.
 
-* `twistedIntegral`: the partition function `Z_P` on the lattice of `Paper.Target`, with one unit of 't Hooft flux and a periodic gluino. `Paper` has only `Z_A = latticeIntegral .. 1`.
+* `twistedIntegral` (`TargetReconstruction/Twisted/Defs.lean`): the partition function `Z_P` on the lattice of `Paper.Target`, with one unit of 't Hooft flux and a periodic gluino. `Paper` has only `Z_A = latticeIntegral .. 1`.
 * `Energy.Partitions`: the family of lattices, bare couplings and scalar factors, and `Partitions.model`, the `Energy.Model` made of its partition functions.
 * `Partitions.Estimates`: the estimates that remain; `Estimates.good` derives `GoodNoGrowth` from them.
 * `BoundArray`, `EnergyBoundInputs`, `RootFromEnergyBounds`: the clauses of `OpenInputs`, with the vacuum energy taken from the partition functions and only for periods with bounded deficits.
@@ -26,7 +26,7 @@ the links in the adjoint representation only. The note has one lattice for both 
 | clause | here |
 |---|---|
 | `ratio`, `same` | theorems: both sides are ratios of partition functions of one lattice at one bare coupling |
-| `real` | follows from `0 < Z_A` (upstream's Step 3, `Paper.step03`), `0 ≤ Z_P` (`nonneg`, see below) and the choice of real numbers |
+| `real` | follows from `0 < Z_A` (upstream's Step 3, `Paper.step03`), `0 ≤ Z_P` (`partitionP_nonneg`, a theorem, see below) and the choice of real numbers |
 | `scalar` | only the scalar factors `u` are compared, `Z_A` drops out (Division periods (2)) |
 | `one`, `volume` | the volume is `(p i / p 0)^4`; elementary conditions on the periods |
 | `size`, `twist`, `small`, `coupling`, `rate`, `shift`, `sign` | **estimates**, the same propositions as before, now about these partition functions. None is proved in Lean for this lattice |
@@ -35,7 +35,7 @@ Against `OpenInputs`: the coupling and the periods are not given in advance any 
 of the model converge along a subsequence of the periods, and if their limit is not positive, the data exist. On paper the limit is a positive multiple of the energy density of the limit theory (Vacuum energy (13)), so its sign is that of `flux.vacuum`.
 A proof of `energy` may use `ℓ ≤ 0`, also together with positivity, which then gives that the energy density is zero. It must not use the selection, nor that the energy density is zero for all couplings: the premise `ℓ ≤ 0` comes from the selection, and a proof through either of them would go in a circle.
 
-**`nonneg` is finite and closed.** It is asked here as a clause, but it is no estimate. On paper it holds for all `N`, `β` and every cutoff `c`, by the argument of Step 3: where the weight is not zero, the massive operator is invertible for `0 < m ≤ 1`, its Pfaffian divided by that of `C` is real and continuous in `m`, and it is one at `m = 1`.
+**`0 ≤ Z_P` is a theorem** (`partitionP_nonneg`), for all `N`, `β` and every cutoff `c`, by the argument of Step 3: where the weight is not zero, the massive operator is invertible for `0 < m ≤ 1`, its Pfaffian divided by that of `C` is real and continuous in `m`, and it is one at `m = 1`.
 The argument needs the bound `Regular` for the links of the gluino. That bound is about the plaquettes in the adjoint representation. The cutoff puts `fluxSign * plaquette` near one, so at the corner the plaquette itself is near `-1`, and its adjoint matrix is near one like all others. The other difference to Step 3 is the periodic
 condition in place of the antiperiodic one; the massless operator may then have zero modes, so the statement is `0 ≤ Z_P` and not `0 < Z_P`.
 
@@ -47,50 +47,6 @@ namespace TargetReconstruction
 open Matrix Complex MeasureTheory Filter Paper Set
 open scoped Topology SchwartzMap ComplexOrder
 noncomputable section
-
-/-! ## The ensemble P -/
-
-section Twisted
-variable {N : ℕ+}
-
-/-- The element `-1` of the center. -/
-def minusOne : SU2 := ⟨-1, by simp [mem_specialUnitaryGroup_iff, mem_unitaryGroup_iff, Matrix.det_neg]⟩
-
-/-- One unit of flux in the plane of the first two axes: the sign `-1` at one corner of each such plane. -/
-def fluxSign (x : Lattice N) (i j : Fin 4) : SU2 := if i = 0 ∧ j = 1 ∧ x 0 = 0 ∧ x 1 = 0 then minusOne else 1
-
-/-- As `wilsonWeight`, with the flux. -/
-def twistedWeight (β : ℝ) (c : SU2 → ℝ) (U : GaugeField N) : ℝ :=
-  ∏ p : Lattice N × Fin 4 × Fin 4, if p.2.1 < p.2.2 then
-    Real.exp (β/2 * (trace (fluxSign p.1 p.2.1 p.2.2 * plaquette U p.1 p.2.1 p.2.2).val).re) * c (fluxSign p.1 p.2.1 p.2.2 * plaquette U p.1 p.2.1 p.2.2) else 1
-
-/-- As `hopping`, without the sign at the seam: the gluino is periodic on all axes. -/
-def periodicHopping (U : GaugeField N) (i : Fin 4) : FieldOp N :=
-  of fun p q => if p.1 + unitStep i = q.1 then (1 : Matrix (Fin 4) (Fin 4) ℂ) p.2.1 q.2.1 * adjoint (U (p.1,i)) p.2.2 q.2.2 else 0
-
-/-- As `wilson`. -/
-def periodicWilson (U : GaugeField N) : FieldOp N :=
-  -1 + ∑ i, ((1 - (1/2:ℝ) • (periodicHopping U i + star (periodicHopping U i))) + onSpin (gamma i) * ((1/2:ℝ) • (periodicHopping U i - star (periodicHopping U i))))
-
-open scoped Matrix.Norms.L2Operator in
-/-- As `overlap`. -/
-def periodicOverlap (U : GaugeField N) : FieldOp N :=
-  (1/2:ℝ) • (1 + onSpin gammaFive * cfc Real.sign (onSpin gammaFive * periodicWilson U))
-
-/-- `Z_P`, not normalized. The formula is that of `latticeIntegral` for the observable `1`. -/
-def twistedIntegral (N : ℕ+) (β : ℝ) (c : SU2 → ℝ) : ℂ :=
-  ∫ U : GaugeField (N*2), twistedWeight β c U * berezin (gaussian (onSpin chargeConj * periodicOverlap (fermionLinks U))) ∂gaugeMeasure (N*2)
-
-end Twisted
-
-/-- `Z_A`. The constant `massIntegral N` fixes the orientation of the gluino variables; it depends on the number of sites only. -/
-def partitionA (N : ℕ+) (c : SU2 → ℝ) (β : ℝ) : ℝ := (latticeIntegral (N := N) β c (fun _ => 1) / massIntegral N).re
-
-/-- `Z_P`, with the same constant. -/
-def partitionP (N : ℕ+) (c : SU2 → ℝ) (β : ℝ) : ℝ := (twistedIntegral N β c / massIntegral N).re
-
-theorem partitionA_pos (N : ℕ+) {c : SU2 → ℝ} (h : IsCutoff c) (β : ℝ) : 0 < partitionA N c β :=
-  (Complex.lt_def.1 ((step03 (N := N)).2.2.1 β c h).2.1).1
 
 /-! ## The family of lattices -/
 
@@ -144,8 +100,6 @@ structure Partitions.Estimates (P : Partitions) : Prop where
   hi : P.hi ≤ P.R / 8
   C₁ : 0 < P.C₁
   space : P.lo + 4 * P.C₁ ≤ P.hi
-  /-- The Pfaffian of P has one sign (Vacuum energy §1). Finite; not proved here. -/
-  nonneg : ∀ i N, ∀ δ ∈ Icc P.lo P.hi, 0 ≤ partitionP (P.n i N) P.c (P.b i N δ).re
   size : ∃ M : ℝ, ∀ i N, DifferentiableOn ℂ (P.F i N) (Metric.ball 0 P.R) ∧ DifferentiableOn ℂ (P.FP i N) (Metric.ball 0 P.R) ∧
     ∀ z ∈ Metric.ball (0 : ℂ) P.R, ‖P.F i N z‖ ≤ Real.exp (M * P.model.V i) ∧ ‖P.FP i N z‖ ≤ Real.exp (M * P.model.V i)
   twist : ∀ i, ∀ δ ∈ Icc P.lo P.hi, ∀ ε > 0, ∀ᶠ N in atTop, (P.FP i N δ).re ≤ (P.F i N δ).re + ε
@@ -178,7 +132,7 @@ theorem Partitions.Estimates.good {P : Partitions} (E : P.Estimates) : P.model.G
   size := E.size
   real i N δ h := by
     have hA := partitionA_pos (P.n i N) P.cutoff (P.b i N δ).re
-    have hP := E.nonneg i N δ h
+    have hP := partitionP_nonneg (P.n i N) P.cutoff (P.b i N δ).re
     refine ⟨?_, ?_, ?_, ?_, P.bare i N δ h⟩
     · change (P.F i N δ).im = 0
       rw [P.F_eq i N δ h, ofReal_im]
