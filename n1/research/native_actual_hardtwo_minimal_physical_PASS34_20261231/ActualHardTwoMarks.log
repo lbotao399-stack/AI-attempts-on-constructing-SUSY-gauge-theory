@@ -1,0 +1,13 @@
+'Step17Source.Occupied.HardTwo.fieldStrength_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.fineScalar_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.latticeField_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.tame_ordered_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.literalRenormWord_tame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_hardTwo_correlation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.markGaugeFactor_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.jointGaugeWord_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.rawPhysicalWord_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.literal_strength_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_joint_raw_marked_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

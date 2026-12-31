@@ -1,0 +1,382 @@
+{
+  "VacuumShare.actual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.auxiliary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.balanced_ratio": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.balanced_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.cheap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.choose_auxiliary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.choose_visible": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.close_share": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.complement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.complement_raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.continuous_ratio": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.cross": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.crossing": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.damp_energy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.damp_log": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.damp_slope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.destroys": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.example_frame": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.example_point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.example_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.existence_of_massless_averaged_share": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.existence_of_massless_share": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.existence_of_open_averaged_share": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.existence_of_open_share": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.fee_size": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.final_of_massless_averaged_share": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.final_of_massless_share": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.final_of_open_averaged_share": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.final_of_open_share": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.finite_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.frac_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.frac_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.frac_int": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.grace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.inside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.integral_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.invert": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.invisible": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.late_expense": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.late_prices": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.log_ticket": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.near_half": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.of_localfive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.paid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.paid_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.paired_high": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.paired_size": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.persists": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.raw_frame": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.raw_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.raw_point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.raw_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.raw_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.real_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.recover_ratio": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.recover_root": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.returns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.row_energy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.row_high": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.row_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.row_log": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.scalar_ratio": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.separation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.shown": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.sign_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.slack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.stable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.sum_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.surplus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.ticket": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.uniform_twist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.visible_of_twist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.weighted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.window_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VacuumShare.window_volume": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

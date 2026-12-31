@@ -1,15 +1,24 @@
 import LatticeOpen.Weaker
-import SlopeSelection.Final
-import FixedWords.Final
+import RealSlopes.Final
+import VacuumShare.Final
 
 /-!
-# The open leaves without `EnergyGrowth`, `RSquareHalf` and `FilledCellsO`
+# The open leaves left by the shorter root theorems
 
 #2368 (GPT-6.3, operator Guo Shaoyang) selects the couplings and periods without `EnergyGrowth`.
 #2414 (GPT-6.3 Astra, operator Guo Shaoyang) proves `RSquareHalf` from the other leaves of the same programme.
 #2463 (GPT-6.3 Astra, operator Guo Shaoyang) uses `ManyFieldsO` for one fixed word at a time. Then `FilledCellsO` is not needed, and
 the contact estimate at mass 0 is `ContactIsLowerN`: the number of derivatives may depend on the number of fields.
-Here we also use the three weaker forms of `Weaker.lean`. The older root theorems stay as they are.
+#2510 (GPT-6.3 Astra, operator Guo Shaoyang) asks for `PeriodicTests.Pointwise` in place of `PeriodicEstimate`.
+#2528 (GPT-6.3 Astra, operator Guo Shaoyang) asks for `MagneticVacuum.Signal` in place of `TwistedPair`.
+#2545 (GPT-6.3 Astra, operator Guo Shaoyang) asks for one lower bound for each retained period, `FirstPeriod.PointFloor`,
+in place of the two leaves `ScalarShift` and `SmallBoxes`.
+#2558 (GPT-6.3 Astra, operator Guo Shaoyang) needs only the real slopes of the bare coupling (`CouplingFamily.rate`). The leaf `CouplingRate` and the data
+`Energy.Formulas` are not asked for any more, and `PartitionSize` stands in place of `PartitionBound`: it also says that both partition functions are holomorphic.
+#2591 (GPT-6.3 Astra, operator Guo Shaoyang) asks for `TrialShift.Narrow` in place of `CouplingShift`: only for late periods and fine cutoffs, and only on the upper strip of the window.
+#2620 (GPT-6.3 Astra, operator Guo Shaoyang) gives the present roots `VacuumShare.final_of_…_share`, with the five estimates `VacuumShare.ShareFive`: `Visible` in place of `TwistBound`,
+`LateFloor` in place of `PointFloor`, `WeightedSign` in place of `EnergyNonneg`, `Narrow` and `PartitionSize`.
+Here we also use two weaker forms of `Weaker.lean`. They belong to the roots of #2558 and are sufficient conditions for the present estimates (`SelectedEstimates.share`). The older root theorems stay as they are.
 -/
 
 noncomputable section
@@ -18,63 +27,104 @@ open Filter Set GoT GoT.Theory LatticeGap LatticeDag LatticeDag.BoundsSplit Latt
 
 namespace LatticeOpen
 
-variable {fam : CouplingFamily} {S : Energy.Disk fam} {W : ℕ → ℕ → ℂ → ℂ} {l K : ℕ} {C₁ : ℝ}
+variable {fam : CouplingFamily} {S : Energy.Disk fam} {l K : ℕ} {C₁ : ℝ}
 
-/-- `LatticeOpen.WeakEstimates` without `growth`. The seven fields are the same propositions. -/
+/-- The bare coupling is continuous on the real window, by the real secant bounds of `CouplingFamily.rate`: the lower one gives monotonicity, the upper one the Lipschitz constant. -/
+theorem bare_continuousOn (fam : CouplingFamily) (i N : ℕ) : ContinuousOn (fun x => (fam.tr x).β i N) fam.I := by
+  obtain ⟨c, hc, D, h⟩ := fam.rate
+  have le : ∀ x ∈ fam.I, ∀ y ∈ fam.I, x ≤ y → |(fam.tr x).β i N - (fam.tr y).β i N| ≤ |D| * |x - y| := by
+    intro x hx y hy hxy
+    have bounds := h i N x hx y hy hxy
+    have low : 0 ≤ (fam.tr y).β i N - (fam.tr x).β i N := (mul_nonneg hc.le (sub_nonneg.mpr hxy)).trans bounds.1
+    rw [abs_sub_comm, abs_of_nonneg low, abs_sub_comm x, abs_of_nonneg (sub_nonneg.mpr hxy)]
+    exact bounds.2.trans (mul_le_mul_of_nonneg_right (le_abs_self D) (sub_nonneg.mpr hxy))
+  refine (LipschitzOnWith.of_dist_le_mul (K := ⟨|D|, abs_nonneg D⟩) fun x hx y hy => ?_).continuousOn
+  rw [Real.dist_eq, Real.dist_eq]
+  rcases le_total x y with hxy | hyx
+  · exact le x hx y hy hxy
+  · rw [abs_sub_comm, abs_sub_comm x]
+    exact le y hy x hx hyx
+
+/-- `PhysicalSector.shift_iff` (#2057) without `CouplingRate` and without an extension of the bare coupling to the disk. -/
+theorem shift_iff_bounds (h0 : 0 < C₁) : Energy.CouplingShift fam l K C₁ ↔ ShiftBounds fam l K C₁ := by
+  have sub (x : ℝ) (hx : x ∈ Icc (fam.lo + C₁) fam.hi) : Icc (x - C₁) x ⊆ fam.I := Icc_subset_Icc (by linarith [hx.1]) hx.2
+  constructor
+  · intro shift i N x hx
+    obtain ⟨y, hy, e⟩ := shift i N x hx
+    have mono := (PhysicalSector.bare_strict fam i (N + K)).monotoneOn
+    have left : x - C₁ ∈ Icc (x - C₁) x := left_mem_Icc.mpr (sub_le_self x h0.le)
+    have right : x ∈ Icc (x - C₁) x := right_mem_Icc.mpr (sub_le_self x h0.le)
+    rw [e]
+    exact ⟨mono (sub x hx left) (sub x hx hy) hy.1, mono (sub x hx hy) (sub x hx right) hy.2⟩
+  · intro h i N x hx
+    obtain ⟨y, hy, e⟩ := intermediate_value_Icc (sub_le_self x h0.le) ((bare_continuousOn fam i (N + K)).mono (sub x hx)) (h i N x hx)
+    exact ⟨y, hy, e.symm⟩
+
+/-- `RealSlopes.Five` with two estimates in the weaker form of `Weaker.lean`. -/
 structure SelectedEstimates (S : Energy.Disk fam) (l K : ℕ) (C₁ : ℝ) : Prop where
-  bound : Energy.PartitionBound S
-  scalar : Recon.ScalarShift S l K C₁
+  size : Energy.PartitionSize S
   twist : TwistDense S
-  small : SmallEach S (l * K)
-  coupling : Energy.CouplingRate S
+  point : FirstPeriod.PointFloor S (l * K)
   shift : ShiftBounds fam l K C₁
   sign : Energy.EnergyNonneg S
 
-/-- The weaker forms are enough, as in `WeakEstimates.strong`. -/
-theorem SelectedEstimates.seven (h : SelectedEstimates S l K C₁) (form : Energy.Formulas S W) (h0 : 0 < C₁) : SlopeSelection.Seven S l K C₁ := by
-  have size := Energy.partitionSize form Recon.partitionHolomorphic h.coupling h.bound
+/-- The weaker forms are enough. -/
+theorem SelectedEstimates.five (h : SelectedEstimates S l K C₁) (h0 : 0 < C₁) : RealSlopes.Five S l K C₁ := by
   obtain ⟨D, sub, dense, twist⟩ := h.twist
-  exact ⟨h.bound, h.scalar, PhysicalSector.twist_dense size sub dense twist, (PhysicalSector.small_iff size).mpr h.small, h.coupling,
-    (PhysicalSector.shift_iff (bareOf S form) h.coupling h0).mpr h.shift, h.sign⟩
+  exact ⟨h.size, PhysicalSector.twist_dense h.size sub dense twist, h.point, (shift_iff_bounds h0).mpr h.shift, h.sign⟩
 
-/-- They do not ask for more than the seven estimates in the old form. -/
-theorem selected_of_seven (h : SlopeSelection.Seven S l K C₁) (form : Energy.Formulas S W) (h0 : 0 < C₁) : SelectedEstimates S l K C₁ := by
-  have size := Energy.partitionSize form Recon.partitionHolomorphic h.coupling h.bound
-  exact ⟨h.bound, h.scalar, ⟨fam.I, Subset.rfl, subset_closure, h.twist⟩, (PhysicalSector.small_iff size).mp h.small, h.coupling,
-    (PhysicalSector.shift_iff (bareOf S form) h.coupling h0).mp h.shift, h.sign⟩
+/-- They do not ask for more than the five estimates. -/
+theorem selected_of_five (h : RealSlopes.Five S l K C₁) (h0 : 0 < C₁) : SelectedEstimates S l K C₁ :=
+  ⟨h.size, ⟨fam.I, Subset.rfl, subset_closure, h.twist⟩, h.point, (shift_iff_bounds h0).mp h.shift, h.sign⟩
 
-/-- `FixedWords.final_of_open_seven` with three estimates in the weaker form. -/
+/-- The five older estimates, two of them in the weaker form, are sufficient for the present ones. -/
+theorem SelectedEstimates.share {j : ℕ} (h : SelectedEstimates S l K C₁) (lat : Energy.Lattices fam j l) (hK : 0 < K) (h0 : 0 < C₁) (hI : fam.lo + 4 * C₁ ≤ fam.hi) :
+    VacuumShare.ShareFive S l K C₁ :=
+  VacuumShare.of_localfive lat hK h0 hI (TrialShift.of_five hI (h.five h0))
+
+/-- `RealSlopes.final_of_open_five` with two estimates in the weaker form. -/
 theorem final_of_open_selected {fam : CouplingFamily} {j l K : ℕ} (lat : Energy.Lattices fam j l) (hK : 0 < K) (S : Energy.Disk fam) {C₁ : ℝ} (h0 : 0 < C₁)
-    (hI : fam.lo + 4 * C₁ ≤ fam.hi) {W : ℕ → ℕ → ℂ → ℂ} (form : Energy.Formulas S W) (est : SelectedEstimates S l K C₁) {Q : ℕ → ℝ → Prop}
+    (hI : fam.lo + 4 * C₁ ≤ fam.hi) (est : SelectedEstimates S l K C₁) {Q : ℕ → ℝ → Prop}
     (cond : ∀ n, ∀ᵐ δ ∂MeasureTheory.volume.restrict (Energy.cut fam h0 (Recon.room h0 hI)).I, Q n δ)
     (rest : ∀ δ ∈ (Energy.cut fam h0 (Recon.room h0 hI)).I, (∀ n, Q n δ) → ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c), Energy.Choice ((fam.tr δ).sub p c hp hc) →
       BoundsSplit.VacuumLower (tr := (fam.tr δ).sub p c hp hc) (fun i N => S.w δ (p i) (c N)) →
       ∃ (P : Programme) (p' c' : ℕ → ℕ) (hp' : StrictMono p') (hc' : StrictMono c'), massless P.tr = massless (((fam.tr δ).sub p c hp hc).sub p' c' hp' hc') ∧
-        ∃ op D X n o, (∃ r : ℕ, D.a₀ = 1 / (32 * 3 ^ r)) ∧ OneMap.Renorm X D ∧ ListConditions n ∧ Recon.Quarter.QuarterConditions P.R n ∧ FixedWords.OpenRest P op D X n o) : Final :=
-  FixedWords.final_of_open_seven lat hK S h0 hI form (est.seven form h0) cond rest
+        ∃ op D X n o, (∃ r : ℕ, D.a₀ = 1 / (32 * 3 ^ r)) ∧ OneMap.Renorm X D ∧ ListConditions n ∧ Recon.Quarter.QuarterConditions P.R n ∧ MagneticVacuum.OpenRest P op D X n o) : Final :=
+  RealSlopes.final_of_open_five lat hK S h0 hI (est.five h0) cond rest
 
-/-- `FixedWords.final_of_massless_seven` with three estimates in the weaker form. -/
+/-- `RealSlopes.final_of_massless_five` with two estimates in the weaker form. -/
 theorem final_of_massless_selected {fam : CouplingFamily} {j l K : ℕ} (lat : Energy.Lattices fam j l) (hK : 0 < K) (S : Energy.Disk fam) {C₁ : ℝ} (h0 : 0 < C₁)
-    (hI : fam.lo + 4 * C₁ ≤ fam.hi) {W : ℕ → ℕ → ℂ → ℂ} (form : Energy.Formulas S W) (est : SelectedEstimates S l K C₁) {Q : ℕ → ℝ → Prop}
+    (hI : fam.lo + 4 * C₁ ≤ fam.hi) (est : SelectedEstimates S l K C₁) {Q : ℕ → ℝ → Prop}
     (cond : ∀ n, ∀ᵐ δ ∂MeasureTheory.volume.restrict (Energy.cut fam h0 (Recon.room h0 hI)).I, Q n δ)
     (rest : ∀ δ ∈ (Energy.cut fam h0 (Recon.room h0 hI)).I, (∀ n, Q n δ) → ∀ (p c : ℕ → ℕ) (hp : StrictMono p) (hc : StrictMono c), Energy.Choice ((fam.tr δ).sub p c hp hc) →
       BoundsSplit.VacuumLower (tr := (fam.tr δ).sub p c hp hc) (fun i N => S.w δ (p i) (c N)) →
       ∃ (P : Programme) (p' c' : ℕ → ℕ) (hp' : StrictMono p') (hc' : StrictMono c'), massless P.tr = massless (((fam.tr δ).sub p c hp hc).sub p' c' hp' hc') ∧
-        ∃ op D X n o, (∃ r : ℕ, D.a₀ = 1 / (32 * 3 ^ r)) ∧ OneMap.Renorm X D ∧ ListConditions n ∧ Recon.Quarter.QuarterConditions P.R n ∧ Massless P D o ∧ FixedWords.ZeroRest P op D X n o) : Final :=
-  FixedWords.final_of_massless_seven lat hK S h0 hI form (est.seven form h0) cond rest
+        ∃ op D X n o, (∃ r : ℕ, D.a₀ = 1 / (32 * 3 ^ r)) ∧ OneMap.Renorm X D ∧ ListConditions n ∧ Recon.Quarter.QuarterConditions P.R n ∧ Massless P D o ∧ MagneticVacuum.ZeroRest P op D X n o) : Final :=
+  RealSlopes.final_of_massless_five lat hK S h0 hI (est.five h0) cond rest
 
 end LatticeOpen
 
-/-! Compare the four statements with the older roots and print the leaves of the two theorems of `FixedWords`. -/
+/-! Compare the statements of `RealSlopes` and those above with the older roots, which also ask for `W` and `form : Energy.Formulas S W`. Then compare the four present roots, those of `VacuumShare`,
+with the roots of `RealSlopes`: only the five estimates differ. Print the leaves of the present roots. -/
 
 open Lean Elab Command Meta in
 elab "#open_leaves_left" : command => do
   let env ← getEnv
   let fields := fun s => getStructureFieldsFlattened env s (includeSubobjectFields := false)
+  -- the statement of an older root without the two hypotheses `W` and `form`
+  let without (old : Name) := liftTermElabM do
+    forallTelescope (← getConstInfo old).type fun args t => do
+      let names ← args.mapM (·.fvarId!.getUserName)
+      let some i := names.idxOf? `form | throwError "no hypothesis form in {old}"
+      let kept := (args.toList.zipIdx.filter fun (_, k) => k + 1 != i && k != i).toArray.map (·.1)
+      unless names[i - 1]! == `W && (← inferType args[i]!).getAppFn.isConstOf ``LatticeDag.Energy.Formulas do throwError "unexpected hypotheses in {old}"
+      let s ← mkForallFVars kept t
+      if s.hasFVar then throwError "W or form is used elsewhere in {old}"
+      return s
   for (rest, leaves, old, root, weak) in [
-      (``FixedWords.OpenRest, ``LatticeOpen.OpenLeaves, ``LatticeOpen.final_of_open, ``FixedWords.final_of_open_seven, ``LatticeOpen.final_of_open_selected),
-      (``FixedWords.ZeroRest, ``LatticeOpen.MasslessLeaves, ``LatticeOpen.final_of_massless, ``FixedWords.final_of_massless_seven, ``LatticeOpen.final_of_massless_selected)] do
-    for (new, est) in [(root, ``SlopeSelection.Seven), (weak, ``LatticeOpen.SelectedEstimates)] do
+      (``MagneticVacuum.OpenRest, ``LatticeOpen.OpenLeaves, ``LatticeOpen.final_of_open, ``RealSlopes.final_of_open_five, ``LatticeOpen.final_of_open_selected),
+      (``MagneticVacuum.ZeroRest, ``LatticeOpen.MasslessLeaves, ``LatticeOpen.final_of_massless, ``RealSlopes.final_of_massless_five, ``LatticeOpen.final_of_massless_selected)] do
+    for (new, est) in [(root, ``RealSlopes.Five), (weak, ``LatticeOpen.SelectedEstimates)] do
       let t := (← getConstInfo new).type
       unless t.getUsedConstants.contains est && t.getUsedConstants.contains rest do
         throwError "expected {est} and {rest} in {new}"
@@ -82,12 +132,15 @@ elab "#open_leaves_left" : command => do
         if e.isConstOf est then some (mkConst ``Recon.ScalarEstimates)
         else if e.isConstOf rest then some (mkConst leaves)
         else none
-      unless s == (← getConstInfo old).type do throwError "{new} differs from {old} outside {est} and {rest}"
+      unless s == (← without old) do throwError "{new} differs from {old} outside {est}, {rest} and the formulas"
     let gone := [`rSquareHalf, `filledCells]
-    unless gone.all (fields leaves).contains && fields rest == (fields leaves).filter (!gone.contains ·) do
-      throwError "the fields of {rest} are not those of {leaves} without rSquareHalf and filledCells"
-  -- Use the same data for both projections. Only the structure argument differs, and in three fields the contact estimate.
-  for (new, old) in [(``FixedWords.OpenRest, ``LatticeOpen.OpenLeaves), (``FixedWords.ZeroRest, ``LatticeOpen.MasslessLeaves),
+    let kept := ((fields leaves).filter (!gone.contains ·)).map fun f => if f == `twistedPair then `signal else f
+    unless gone.all (fields leaves).contains && fields rest == kept do
+      throwError "the fields of {rest} are not those of {leaves} without rSquareHalf and filledCells, with signal for twistedPair"
+  -- Use the same data for both projections. Only the structure argument differs, and the propositions in `changed`.
+  let changed : List (Name × Name) := [(``LatticeDag.Ordered.ContactIsLowerN, ``LatticeDag.Ordered.ContactIsLower), (``FixedWords.ContactN, ``LatticeDag.Ordered.Contact),
+    (``MagneticVacuum.Signal, ``LatticeDag.Xi.TwistedPair), (``PeriodicTests.Pointwise, ``LatticeDag.Split.PeriodicEstimate)]
+  for (new, old) in [(``RealSlopes.Five, ``Recon.ScalarEstimates), (``MagneticVacuum.OpenRest, ``LatticeOpen.OpenLeaves), (``MagneticVacuum.ZeroRest, ``LatticeOpen.MasslessLeaves),
       (``FixedWords.ContactN, ``LatticeDag.Ordered.Contact)] do
     unless new != ``FixedWords.ContactN || fields new == fields old do throwError "the fields of {new} and {old} differ"
     liftTermElabM do
@@ -98,21 +151,40 @@ elab "#open_leaves_left" : command => do
           unless t.isForall && !t.bindingBody!.hasLooseBVars do throwError "unexpected projection type for {owner}.{f}"
           return t.bindingBody!
         for f in fields new do
-          let (s, t) := (← fieldType new f, ← fieldType old f)
-          if [`contactZero, `contact, `zero].contains f then
-            let r := s.replace fun e =>
-              if e.isConstOf ``LatticeDag.Ordered.ContactIsLowerN then some (mkConst ``LatticeDag.Ordered.ContactIsLower)
-              else if e.isConstOf ``FixedWords.ContactN then some (mkConst ``LatticeDag.Ordered.Contact)
-              else none
-            unless s != t && r == t do throwError "unexpected contact estimate {new}.{f}"
-          else unless s == t do throwError "different propositions for {new}.{f} and {old}.{f}"
-  for s in [``FixedWords.Remaining, ``FixedWords.OpenRest, ``FixedWords.ZeroRest] do
-    for leaf in [``LatticeDag.NameList.RSquareHalf, ``LatticeDag.Ordered.FilledCellsO] do
+          unless f == `point || f == `size do  -- `PointFloor` replaces two leaves, `PartitionSize` two leaves and `Formulas`: there is nothing to compare
+            let (s, t) := (← fieldType new f, ← fieldType old (if f == `signal then `twistedPair else f))
+            let r := s.replace fun e => (changed.find? (e.isConstOf ·.1)).map (mkConst ·.2)
+            let weaker := [`contactZero, `contact, `zero, `signal, `periodicEstimate].contains f
+            unless if weaker then s != t && r == t else s == t do
+              throwError "unexpected propositions for {new}.{f} and {old}.{f}"
+  for s in [``MagneticVacuum.Remaining, ``MagneticVacuum.OpenRest, ``MagneticVacuum.ZeroRest] do
+    for leaf in [``LatticeDag.NameList.RSquareHalf, ``LatticeDag.Ordered.FilledCellsO, ``LatticeDag.Xi.TwistedPair, ``LatticeDag.Split.PeriodicEstimate] do
       if (← getConstInfo (s ++ `mk)).type.getUsedConstants.contains leaf then throwError "{leaf} is still a leaf of {s}"
-  for est in [``SlopeSelection.Seven, ``LatticeOpen.SelectedEstimates] do
-    unless getStructureFields env est == (getStructureFields env ``Recon.ScalarEstimates).filter (· != `growth) do throwError "the fields of {est} are not those of ScalarEstimates without growth"
-    if (← getConstInfo (est ++ `mk)).type.getUsedConstants.contains ``LatticeDag.Energy.EnergyGrowth then throwError "EnergyGrowth is still a leaf"
-  for (group, s) in [("family", ``SlopeSelection.Seven), ("programme", ``FixedWords.OpenRest), ("massless", ``FixedWords.ZeroRest)] do
+  for est in [``RealSlopes.Five, ``LatticeOpen.SelectedEstimates] do
+    let kept := ((getStructureFields env ``Recon.ScalarEstimates).filter (fun f => !([`growth, `scalar, `coupling].contains f))).map fun f => if f == `small then `point else if f == `bound then `size else f
+    unless getStructureFields env est == kept do
+      throwError "the fields of {est} are not those of ScalarEstimates without growth, scalar and coupling, with point for small and size for bound"
+    let used := (← getConstInfo (est ++ `mk)).type.getUsedConstants
+    unless used.contains ``LatticeDag.Energy.PartitionSize do throwError "PartitionSize is no leaf of {est}"
+    for leaf in [``LatticeDag.Energy.EnergyGrowth, ``Recon.ScalarShift, ``LatticeDag.Energy.SmallBoxes, ``LatticeDag.Energy.CouplingRate, ``LatticeDag.Energy.PartitionBound, ``LatticeDag.Energy.Formulas] do
+      if used.contains leaf then throwError "{leaf} is still a leaf of {est}"
+  -- the present roots are those of `RealSlopes` with other estimates about the family, and nothing else differs
+  for (new, old) in [(``VacuumShare.final_of_open_share, ``RealSlopes.final_of_open_five), (``VacuumShare.final_of_massless_share, ``RealSlopes.final_of_massless_five),
+      (``VacuumShare.final_of_open_averaged_share, ``RealSlopes.final_of_open_averaged_five), (``VacuumShare.final_of_massless_averaged_share, ``RealSlopes.final_of_massless_averaged_five)] do
+    let t := (← getConstInfo new).type
+    unless t.getUsedConstants.contains ``VacuumShare.ShareFive do throwError "expected ShareFive in {new}"
+    let s := t.replace fun e => if e.isConstOf ``VacuumShare.ShareFive then some (mkConst ``RealSlopes.Five) else none
+    unless s == (← getConstInfo old).type do throwError "{new} differs from {old} outside the five estimates"
+  let present := (← getConstInfo ``VacuumShare.ShareFive.mk).type.getUsedConstants
+  for (f, leaf) in [(`size, ``LatticeDag.Energy.PartitionSize), (`visible, ``VacuumShare.Visible), (`floor, ``VacuumShare.LateFloor), (`shift, ``TrialShift.Narrow), (`sign, ``VacuumShare.WeightedSign)] do
+    unless (getStructureFields env ``VacuumShare.ShareFive).contains f && present.contains leaf do throwError "{leaf} is no leaf of ShareFive"
+  unless (getStructureFields env ``VacuumShare.ShareFive).size == 5 do throwError "ShareFive has another number of fields"
+  -- the leaves about the family that were exchanged are used nowhere else in the present lists
+  for s in [``VacuumShare.ShareFive, ``MagneticVacuum.Remaining, ``MagneticVacuum.OpenRest, ``MagneticVacuum.ZeroRest] do
+    for leaf in [``LatticeDag.Energy.CouplingShift, ``LatticeDag.Energy.TwistBound, ``FirstPeriod.PointFloor, ``LatticeDag.Energy.EnergyNonneg, ``LatticeDag.Energy.EnergyGrowth, ``Recon.ScalarShift,
+        ``LatticeDag.Energy.SmallBoxes, ``LatticeDag.Energy.CouplingRate, ``LatticeDag.Energy.PartitionBound, ``LatticeDag.Energy.Formulas] do
+      if (← getConstInfo (s ++ `mk)).type.getUsedConstants.contains leaf then throwError "{leaf} is still a leaf of {s}"
+  for (group, s) in [("family", ``VacuumShare.ShareFive), ("programme", ``MagneticVacuum.OpenRest), ("massless", ``MagneticVacuum.ZeroRest)] do
     for f in fields s do logInfo m!"left {group} {f}"
 
 #open_leaves_left

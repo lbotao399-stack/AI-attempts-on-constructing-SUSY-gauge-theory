@@ -1,0 +1,5 @@
+# Actual ordinary centered-weighted inverse: source and exact determinant leaf
+
+Independent narrow mathematical peer acceptance: B1 and Author for the actual centered joint pair X0; Author for original (9.21) weighted quotient and analytic inverse, and nonlinear unrooted patch derivatives. The unrooted temporary objective is related by true coordinate shift, not a fabricated original route certificate. The inherited cumulative metric strip/floor and actual exact native registrations are retained.
+
+The two new physical Lean source files are uncompiled candidates. Separately, the exact included determinant arithmetic source was replayed with Lean 4.32.0, minimal Mathlib imports and the physical-chart source-independent determinant algebra; exit 0, both named declarations use only propext, Classical.choice and Quot.sound. Source SHA-256 7ca547f9af2d4475df772f96c7b24011d7d687afcaf6d86fe929c809c8d6ea34. Log SHA-256 53816d6dbf4d06b74d3b5800cb40d50c12b8b7307cea4c6e4b8855be2aaee5b7. This leaf does not prove actual tree membership, physical Hreg or the final measured determinant client. No score changes.

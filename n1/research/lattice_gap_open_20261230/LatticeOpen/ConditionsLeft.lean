@@ -1,0 +1,53 @@
+import LatticeOpen.Selected
+
+/-! Prints the conditions inside the data types of the present theorems with the averaged scalar, `VacuumShare.final_of_open_averaged_share` and `VacuumShare.final_of_massless_averaged_share`
+(#2620, GPT-6.3 Astra, operator Guo Shaoyang). The walk is that of `Conditions.lean`, which does the same for the older theorems. That file and `conditions.txt` stay as they are, since other packages
+compare their sources with them. `verify.py` checks that the present list is the older one without the four fields of `Energy.Formulas`. -/
+
+open Lean Elab Command Meta in
+elab "#conditions_left" : command => do
+  let env ← getEnv
+  let skip : List Name := [``LatticeGap.Final, ``VacuumShare.ShareFive, ``MagneticVacuum.Remaining, ``MagneticVacuum.OpenRest, ``MagneticVacuum.ZeroRest,
+    ``LatticeDag.Energy.Choice, ``LatticeGap.Selection, ``LatticeGap.Mixture]
+  let own (c : Name) : Bool := [`LatticeGap, `LatticeDag, `LatticeOpen, `XuGap, `GoT, `Recon, `RealSlopes, `VacuumShare, `TrialShift, `FirstPeriod, `MagneticVacuum, `SlopeSelection, `ChargeSquare, `PeriodicTests, `FixedWords].contains c.getRoot && !skip.contains c
+  let mut todo : Array Name := #[]
+  let mut names : Array Name := #[]
+  for thm in [``VacuumShare.final_of_open_averaged_share, ``VacuumShare.final_of_massless_averaged_share] do
+    let type := (← getConstInfo thm).type
+    todo := todo ++ type.getUsedConstants
+    -- hypotheses of the theorem that are propositions and no structure, without `rest`, which contains the leaves
+    names := names ++ (← liftTermElabM (forallTelescope type fun xs _ => xs.filterMapM fun x => do
+      let t ← inferType x
+      let plain := match t.getAppFn.constName? with
+        | some s => !isStructure env s
+        | none => true
+      let leaves := t.getUsedConstants.any fun c => c == ``MagneticVacuum.OpenRest || c == ``MagneticVacuum.ZeroRest
+      if plain && !leaves && (← isProp t) then return some (`hypothesis ++ (← x.fvarId!.getUserName)) else return none))
+  let mut seen : NameSet := {}
+  while h : 0 < todo.size do
+    let c := todo[todo.size - 1]
+    todo := todo.pop
+    if seen.contains c || !own c then continue
+    seen := seen.insert c
+    let some info := env.find? c | continue
+    if isStructure env c then
+      let ctor := getStructureCtor env c
+      let (found, used) ← liftTermElabM (forallTelescope ctor.type fun xs _ => do
+        let mut found : Array Name := #[]
+        let mut used : Array Name := #[]
+        for x in xs[ctor.numParams:] do
+          let t ← inferType x
+          used := used ++ t.getUsedConstants
+          let nested := match t.getAppFn.constName? with
+            | some s => own s && isStructure env s
+            | none => false
+          if (← isProp t) && !nested then found := found.push (c ++ (← x.fvarId!.getUserName))
+        return (found, used))
+      names := names ++ found
+      todo := todo ++ used
+    else if let .defnInfo d := info then
+      -- types and propositions are unfolded, other functions are not
+      if ← liftTermElabM (forallTelescope info.type fun _ t => return t.isSort) then todo := todo ++ d.value.getUsedConstants
+  for x in (names.map toString).qsort (· < ·) |>.toList.eraseDups do logInfo m!"left condition {x}"
+
+#conditions_left

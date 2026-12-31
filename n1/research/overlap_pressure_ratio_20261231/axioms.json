@@ -1,0 +1,437 @@
+{
+  "PressureRatio.absorb": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.at_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.choose_pressure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.common": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.common_rates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.controls": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.cost_move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.damp_comparison": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.damp_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.detection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.diagonal_average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.display": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.existence_of_massless_averaged_pressure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.existence_of_massless_pressure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.existence_of_open_averaged_pressure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.existence_of_open_pressure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.expense": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.extensive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.extract": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.final_of_massless_averaged_pressure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.final_of_massless_pressure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.final_of_open_averaged_pressure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.final_of_open_pressure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.fixed_frame": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.fixed_high": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.fixed_scaled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.half_area": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.in_measure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.joint_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.larger_energy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.larger_frame": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.larger_point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.larger_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.light_exp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.light_larger": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.log_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.mass_on": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.mean": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.moment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.move_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.necessary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.negative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.of_area": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.of_share": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.of_sublevel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.off_band": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.original_sequence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.panel_points": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.panel_rates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.part_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.part_int": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.part_raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.part_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.passage": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.prepare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.price_formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.price_move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.price_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.recurrent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.row_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.row_sizes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.seen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.select": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.separation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.sign_of_original": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.slow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.small_limits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.sublevel_closed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.sublevel_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.sublevel_of_comparison": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.supplies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.tail_histories": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.tilt_energy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.tilt_log": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.tilt_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.tilt_ratio": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.tilt_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.tilt_size": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.transfer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.transmit_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.transmit_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.undo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.uniform_off": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.untilt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.unweighted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureRatio.vol_top": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

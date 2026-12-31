@@ -1,0 +1,3 @@
+# Native replay of two isolated actual lexical path cores
+
+Exact original actual signed path donor `OriginalActualNativeCanonicalLiftPath851` and Lean 4.32.0 trust-zero source replay. OrderedLiftRoute source changed only API qualification `Equiv.sum_comp σ` and print axioms, SHA 779f0efed0333e06982a3c305481dcea2a4f97041fd99aff190720696bd11c73, EXIT0, one theorem standard axioms. SignedStepLift source exact SHA 07dfe498f6cebf4fcf68f47d90962a52433721d0cd443d1f748e94b81313a9fe, EXIT0 linter only; independent compiled-module audit EXIT0 standard axioms. Not a replay of all seven split cores, full physical geometry, actual siteEquiv or measured determinant. No score.

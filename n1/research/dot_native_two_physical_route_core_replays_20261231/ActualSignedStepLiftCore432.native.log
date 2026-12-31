@@ -1,0 +1,7 @@
+ActualSignedStepLiftCore432.lean:16:59: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵S̵i̵g̵n̵e̵d̵S̵t̵e̵p̵L̵i̵f̵t̵4̵3̵2̵,̵c̵a̵n̵o̵n̵i̵c̵a̵l̵R̵o̵u̵t̵e̵,̵a̵x̵i̵s̵R̵o̵u̵t̵e̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]̵[̲a̲c̲t̲u̲a̲l̲S̲i̲g̲n̲e̲d̲S̲t̲e̲p̲L̲i̲f̲t̲4̲3̲2̲,̲ ̲c̲a̲n̲o̲n̲i̲c̲a̲l̲R̲o̲u̲t̲e̲,̲ ̲a̲x̲i̲s̲R̲o̲u̲t̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

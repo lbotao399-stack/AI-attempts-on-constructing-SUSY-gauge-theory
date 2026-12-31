@@ -1,0 +1,60 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 41 TrialShift source and object pairs
+PASS 133 original fit and local reset modules
+checked VacuumShare.Balance 6
+checked VacuumShare.Excess 3
+checked VacuumShare.Finite 6
+checked VacuumShare.Frame 4
+checked VacuumShare.Root 1
+checked VacuumShare.Returns 2
+checked VacuumShare.Ticket 2
+checked VacuumShare.Uniform 1
+checked VacuumShare.Size 2
+checked VacuumShare.Invert 2
+checked VacuumShare.Expense 1
+checked VacuumShare.Lower 2
+checked VacuumShare.Rows 2
+checked VacuumShare.Auxiliary 1
+checked VacuumShare.Cost 2
+checked VacuumShare.Half 3
+checked VacuumShare.Grace 1
+checked VacuumShare.Average 3
+checked VacuumShare.Sign 2
+checked VacuumShare.Crossing 1
+checked VacuumShare.Detect 2
+checked VacuumShare.Original 2
+checked VacuumShare.Choice 1
+checked VacuumShare.Example 3
+checked VacuumShare.Inputs 1
+checked VacuumShare.Control 1
+checked VacuumShare.Persistent 4
+checked VacuumShare.Existence 4
+checked VacuumShare.Omission 2
+checked VacuumShare.Boundary 3
+checked VacuumShare.Final 4
+checked VacuumShare.Separation 2
+PASS 76 individual and joint reports
+leaves massless: 24 -> 24, three family estimates changed
+leaves programme: 25 -> 25, three family estimates changed
+PASS Visible, LateFloor and WeightedSign. Size and shift retained.
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+choice dependency check passed, 49002 constants
+separation dependency check passed, 30993 constants
+previous dependency check passed, 47581 constants
+controls dependency check passed, 43482 constants
+construction dependency check passed, 81158 constants
+final dependency check passed, 94860 constants
+kernel input 76 roots, 94921 constants
+kernel accepted 76 roots, axioms #[propext, Classical.choice, Quot.sound]

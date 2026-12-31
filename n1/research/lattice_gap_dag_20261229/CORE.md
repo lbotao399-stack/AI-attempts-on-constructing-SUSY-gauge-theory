@@ -21,14 +21,14 @@ Row 1 comes first, the cited proofs of most other rows use it.
 | 4 | The lattice equations and derivatives of the fields hold up to a remainder that goes to 0, with the same coefficients on both tori | `Derivatives`, `FieldEquations`, `NullInP` | OA Schedule field equations, Theorem 1 (15); Schedule derivatives (2), (8); #1905 |
 | 5 | The lattice axes are irrelevant in the limit | `Rotations` | OA Schedule rotations, Theorem 3 |
 | 6 | The Ward identities of the supercurrent hold in the limit, also beside other fields and around the torus | `ConservedBeside`, `ChargeScale`, `FluxFormula` (smaller: `WardBesideHalf`, `OuterDecayHalf`, `FluxFormulaHalf`) | OA Schedule symmetry, Lemma 1, Theorems 1, 2 (a); Vacuum energy, Lemma 4 |
-| 7 | Both partition functions have size `e^{±(constant) V}`, the upper bound on a complex disk of couplings | `PartitionSize`, `OnePoint`, `SmallBoxes` | OA Division small (1); Division periods (3); Vacuum energy, Lemmas 1, 3 |
-| 8 | Reflection positivity orders the two boundary conditions | `TwistBound` | OA Vacuum energy, Lemma 2 |
-| 9 | The bare coupling as a function of the renormalized one, with the same constants for all boxes | `CouplingRate`, `TwoBoxes` | OA Occupied trajectory (4), (6); Vacuum energy (15), (16) |
-| 10 | The trace of the stress tensor on small cells, with a constant that knows only the deficit of the box | `EnergyNonneg` (`EnergyGrowth` is not needed since #2368) | OA Vacuum energy (13), (19)-(21), Lemmas 6, 7 |
+| 7 | Both partition functions have size `e^{±(constant) V}`, the upper bound on a complex disk of couplings | `PartitionSize`, `OnePoint`, `SmallBoxes`; the list for `Final` has `PartitionSize` itself (#2558) and in place of the last two one lower bound, `FirstPeriod.PointFloor` (#2545), since #2620 only for late periods (`VacuumShare.LateFloor`) | OA Division small (1); Division periods (3); Vacuum energy, Lemmas 1, 3 |
+| 8 | Reflection positivity orders the two boundary conditions | `TwistBound`; since #2620 the list for `Final` asks only for a mean share, `VacuumShare.Visible` | OA Vacuum energy, Lemma 2 |
+| 9 | The bare coupling as a function of the renormalized one, with the same constants for all boxes | `CouplingRate`, `TwoBoxes`; since #2558 the list for `Final` asks only for the real slopes, `CouplingFamily.rate`, and since #2591 for `TrialShift.Narrow` in place of `TwoBoxes` | OA Occupied trajectory (4), (6); Vacuum energy (15), (16) |
+| 10 | The trace of the stress tensor on small cells, with a constant that knows only the deficit of the box | `EnergyNonneg` (`EnergyGrowth` is not needed since #2368); since #2620 the list for `Final` asks for `VacuumShare.WeightedSign` | OA Vacuum energy (13), (19)-(21), Lemmas 6, 7 |
 | 11 | Asymptotic freedom: at short distance the correlations of two and of four fields are free up to an error that goes to 0 | `SectorFreeLimit` | OA Schedule short distance, Theorem 1 (9); Schedule sectors §6 |
 | 12 | The running of the coupling at short distance, in the continuum limit and in a finite box | `LogLower`; in the finite box `FluxFormula` | OA Running witness, Theorem 2 (19); in the box Trace action (16) |
 | 13 | The short distance expansion with a bound on its remainder | `SquareNotClosed`, `SameExpansion` | OA Curl identity §§2-5; Schedule expansion, Theorem 1 (2); MG Periodic functional §5 (9) |
-| 14 | On the small torus with flux the zero modes give a lower bound, uniform in the cutoff | `TwistedPair` | MG Twisted pair (4), (10) |
+| 14 | On the small torus with flux the zero modes give a lower bound, uniform in the cutoff | `TwistedPair` (not needed for `Final` since #2528 (`MagneticVacuum.final_of_massless_seven`); the definition and the older roots stay); in its place the weaker `MagneticVacuum.Signal` | MG Twisted pair (4), (10) |
 
 Row 12 serves two leaves in two forms. `FluxFormula` needs the theorem of the witness note in the finite box, (16) of the trace note. The leaf `LogLower` must not be used there: it has the premise that the vacuum energy is zero, and `FluxFormula` is used to prove that, so the argument would be circular.
 
@@ -36,7 +36,7 @@ Row 12 serves two leaves in two forms. `FluxFormula` needs the theorem of the wi
 
 | estimate | smaller leaves |
 |---|---|
-| 1 | `PeriodicEstimate`, `OrderedKernel` |
+| 1 | `PeriodicEstimate` (not needed for `Final` since #2510 (`PeriodicTests.final_of_massless_seven`); the definition and the older roots stay); in its place the weaker `PeriodicTests.Pointwise`. `OrderedKernel` |
 | 4 | `PeriodicDerivative` |
 | 5 | `WordRotationO`, `RotationsOnLabels` |
 | 6 | `WardBesideHalf`, `OuterDecayHalf`, `StressWard`, `CurrentSpinHalf`, `RSquareHalf` (not needed for `Final` since #2414 (`ChargeSquare.final_of_massless_seven`); the definition and the older roots stay), `HalfMultiplet`, `ChargesAct`, `FluxFormulaHalf` |
@@ -77,14 +77,14 @@ One family of partition functions with its continuation to complex couplings (`E
 
 | leaf | in words | place | what is missing |
 |---|---|---|---|
-| `PartitionSize` | both partition functions are at most `e^{M V}` on a disk of complex couplings (in `final_of_lattices` only this bound: `PartitionBound`) | OA Division small (1); Vacuum energy, Lemma 1 (b) | for the twisted boundary condition the note refers to the untwisted packets and does not go through them again: the weakest point of this group. This part (Lemma 1 (a), (b) and the bound for the twisted condition) is claimed by upstream on #1686, paper |
+| `PartitionSize` | both partition functions are at most `e^{M V}` on a disk of complex couplings and holomorphic there (in `final_of_lattices` only the bound, `PartitionBound`; the list for `Final` asks for both since #2558, and the paper proof of the holomorphy uses that of the bare coupling) | OA Division small (1); Vacuum energy, Lemma 1 (b) | for the twisted boundary condition the note refers to the untwisted packets and does not go through them again: the weakest point of this group. This part (Lemma 1 (a), (b) and the bound for the twisted condition) is claimed by upstream on #1686, paper |
 | `OnePoint` | on each lattice, at one real coupling, `Z_A ≥ e^{-A V}` | OA Division small (2)-(5); Division periods (3) | flat gauge fields: for some that are not gauge equivalent to the trivial one the lattice Dirac operator has zero modes, and the Pfaffian vanishes. A direct lower bound on a large box has to deal with them; for this there are only partial results (U01). The notes avoid it: in the first boxes they keep only links near the identity, where the antiperiodic signs keep the eigenvalues away from 0, and a large box is a smaller one with one more step. The article (#2008, chapter 14, Problem 3) says that a reader should examine whether this is complete |
-| `TwistBound` | in the limit `Z_P ≤ Z_A` | OA Vacuum energy, Lemma 2 | |
-| `SmallBoxes` | in the first boxes `Z_P` is not small | Lemma 3 | |
-| `CouplingRate` | the bare coupling moves with the renormalized one at a bounded rate | OA Occupied trajectory (6) | |
-| `TwoBoxes` | a larger box at one coupling is a smaller box at a slightly smaller coupling | Vacuum energy (15), (16) | the shift `C₁` is the same for all boxes. For the lattices of the notes only this clause is left: the leaf `CouplingShift` ([SPLITS.md](SPLITS.md)) |
+| `TwistBound` | in the limit `Z_P ≤ Z_A` | OA Vacuum energy, Lemma 2 | not needed for `Final` since #2620 (`VacuumShare.final_of_massless_share`); the definition and the older roots stay. In its place stands `VacuumShare.Visible`: the integral of `Z_A / (Z_A + Z_P)` over a fixed interval of couplings has a positive lower bound, uniform for late periods and fine cutoffs. It is still an estimate and follows from this leaf |
+| `SmallBoxes` | in the first boxes `Z_P` is not small | Lemma 3 | not needed for `Final` since #2545 (`RealSlopes.final_of_massless_five`); the definition and the older roots stay. In place of this leaf and of `ScalarShift` (for `OnePoint`) stands `FirstPeriod.PointFloor`: for each retained period and every fine cutoff one coupling with `Z_P ≥ e^{-A V}` (since #2620 only for late periods, `VacuumShare.LateFloor`). It is still an estimate, and its only proof in the notes goes through the scalar comparison and the first boxes |
+| `CouplingRate` | the bare coupling moves with the renormalized one at a bounded rate | OA Occupied trajectory (6) | not needed for `Final` since #2558 (`RealSlopes.final_of_massless_five`); the definition and the older roots stay. The real secant bounds `CouplingFamily.rate` are a condition on the data, and the paper proof of `PartitionSize` still uses this leaf |
+| `TwoBoxes` | a larger box at one coupling is a smaller box at a slightly smaller coupling | Vacuum energy (15), (16) | the shift `C₁` is the same for all boxes. For the lattices of the notes only this clause is left: the leaf `CouplingShift` ([SPLITS.md](SPLITS.md)). The list for `Final` asks for `TrialShift.Narrow` since #2591, the same comparison only for late periods, fine cutoffs and a part of the couplings; the definition and the older roots stay |
 | `EnergyGrowth` | the energy density grows less than any exponential of the deficit | Lemma 6 (b) | the bounds on small cells (19)-(21); not needed for `Final` since #2368 (`SlopeSelection.final_of_massless`); the definition and the older roots stay |
-| `EnergyNonneg` | at bounded deficit it is not negative for large boxes | Lemma 7 (22) | compactness with a coupling that varies with the box |
+| `EnergyNonneg` | at bounded deficit it is not negative for large boxes | Lemma 7 (22) | compactness with a coupling that varies with the box. Not needed for `Final` since #2620: `VacuumShare.WeightedSign` allows an error `ε (1 + r)`, `r` the limit of `Z_P / Z_A`. It is still an estimate and follows from this leaf; the definition and the older roots stay |
 
 The last two, and the bounded `κ` in the next group, use the same estimate (19)-(21) and the trace identity (13).
 
@@ -111,7 +111,7 @@ The last two, and the bounded `κ` in the next group, use the same estimate (19)
 
 | leaf | in words | place | what is missing |
 |---|---|---|---|
-| `TwistedPair` | the two-point function of the plus bilinear stays above a fixed fraction of the vacuum integral | MG Twisted pair (4), (10) | a lower bound that is uniform in the cutoff; the four zero modes give the sign |
+| `TwistedPair` | the two-point function of the plus bilinear stays above a fixed fraction of the vacuum integral | MG Twisted pair (4), (10) | not needed for `Final` since #2528; the weaker `MagneticVacuum.Signal` is enough: along one choice of periods and cutoffs the pairs do not all tend to 0 in any refinement. The definition and the older roots stay. For the old leaf: a lower bound that is uniform in the cutoff; the four zero modes give the sign |
 | `PeriodicBound` | separated words are bounded by the vacuum integral, uniformly in the period | OA Schedule limits §4 (8); MG Periodic functional §3 | the same estimates as group 1, at fixed volume |
 | `NullInP` | a field that is 0 on the large torus is 0 on the small one | §1 assertion 2, §4 (7) | the field equations of group 3 with the same coefficients on both tori |
 | `SameExpansion` | the short distance expansion of a pair is the same on both tori | §5 (9) | the coefficients come from scales far below both periods |
