@@ -1,0 +1,4 @@
+PASS Curl dual coordinates and metric, proper real signed permutation, dotted derivative normalization.
+Old coordinate rows: Matrix([[0, 0, -I/2, -1/2], [-I/2, -1/2, 0, 0], [I/2, -1/2, 0, 0], [0, 0, -I/2, 1/2]])
+Formal derivative rows p0,p1,d0,d1 in old axes: Matrix([[0, 0, I/2, -1/2], [I/2, -1/2, 0, 0], [I/2, 1/2, 0, 0], [0, 0, -I/2, -1/2]])
+diag(-2,2)=2i diag(i,-i), unitary determinant-one basis rotation plus common scalar.

@@ -1,0 +1,2 @@
+PASS exact low radial free-null chart: XX=6, FX=24, FF=21, X DX=64; Dirac solution jet rank12, EOM kernel16; free V4=69.
+A(0)=0 radial, so D X(0)=∂X(0), F(0)=dA(0); no commutator correction at these weights.
