@@ -83,8 +83,8 @@ structure PeriodicLaws (o : Ops V) (d : ℕ → ℝ) (S : ℕ → Word V → ℂ
   star_rot : ∀ i (A B A' B' : SL2), RightAngle A B → IsConj B A' → IsConj A B' → ∀ v, NullAt (d i) (S i) (o.star (o.rot (A,B) v) - o.rot (A',B') (o.star v))
   /-- **The estimate for many separated fields.** One factor for the volume, and one factor for each field. The constants depend on the finite set `A` of labels only: not on the number of fields, the distance `ε` or the
   period. The norms of the test functions are maxima of derivatives, without weights. This is the only estimate; it comes from the renormalization group.
-  The note states it for fields before the scalar is averaged over translations; for the averaged scalar, which `translation` needs, each field changes by a number, and that this number is bounded
-  uniformly in the period (Limits §3 (8) for one field) is not written in the notes. -/
+  Operators (11) is stated for the scalar before the average over translations; it then holds for the averaged scalar too, with `K+4` in place of `K`, by Limits (8) and Translations section 2 (paper proof, posted on #1639 on
+  2026-12-31; nothing of it is proved in Lean). -/
   many : ∀ A : Finset V, ∃ (C : ℝ) (K j : ℕ), ∀ᶠ i in atTop, ∀ (ε : ℝ) (w : Word V), 0 < ε → ε ≤ 1 → (∀ e ∈ w, e.1 ∈ A) → Apart (d i) ε w →
     (∀ e ∈ w, ∀ x ∈ tsupport e.2, ∀ μ, |x μ| ≤ d i / 2) →
       ‖S i w‖ ≤ Real.exp (C * d i ^ 4) * (w.map fun e => C / ε ^ K * (Finset.range (j+1)).sup (SchwartzMap.seminorm ℂ 0) e.2).prod

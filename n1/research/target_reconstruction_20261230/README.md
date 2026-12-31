@@ -33,6 +33,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `AverageFromRight`, `RootFromRight` (`Statements/RightInputs.lean`) | `Paper.SuperYangMills` follows from inputs with the right angles only and a stress tensor | 17, 19(b), 30(a) | `TargetReconstruction/RightInputs.lean` |
 | `StressFromCurrent`, `RootFromCurrent` (`Statements/CurrentInputs.lean`) | the stress tensor is the variation of the supercurrent; `Paper.SuperYangMills` follows from inputs without a separate stress tensor | 17, 26(a), 27(a) | `TargetReconstruction/CurrentInputs.lean` |
 | `GeneratorOfRot`, `RootFromPeriods` (`Statements/Generator.lean`, `Statements/PeriodicInputs.lean`) | `Paper.SuperYangMills` follows from the correlations at fixed periods and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/Generator.lean`, `TargetReconstruction/PeriodicInputs.lean` |
+| `PointsFromWords`, `LabelsFromPeriods`, `RootFromWords` (`Statements/PointsFromWords.lean`, `Statements/LabelsFromPeriods.lean`) | `Paper.SuperYangMills` follows from the smeared correlations at fixed periods, their translation law and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/PointsFromWords.lean`, `TargetReconstruction/LabelsFromStress.lean`, `TargetReconstruction/PeriodicLimit.lean`, `TargetReconstruction/WordInputs.lean` |
 | `Root` (`Statements/Root.lean`) | `Paper.SuperYangMills` follows from `Inputs`: what Steps 14–18, 20, 22, 23(a) and 26–29 still have to supply, field by field | all | `TargetReconstruction/Root.lean` |
 | `SectorWard`, `InputsFromWard` (`Statements/WardInputs.lean`) | the clauses on the charges in `Inputs` follow from one Ward identity for the Euclidean correlations of the average and the limits of the currents | 21(b), 27–29 | `TargetReconstruction/WardInputs.lean` |
 | `WardFromFlux` (`Statements/FluxInputs.lean`) | the Ward identity and the limits of the currents in `WardInputs` follow from the flux around one field and one vacuum value | 27(a), 28, 30(a) | `TargetReconstruction/FluxInputs.lean` |
@@ -323,4 +324,61 @@ theorem TargetReconstruction.superYangMills_of_periodicInputs (X : PeriodicInput
 
 `PeriodicInputs` has no proof here, so the last theorem is conditional, and no step is finished by it.
 
-One clause has no written source in this order yet: `PointLimit.smooth` for all labels. The note Operators, Lemma 2 (b) uses the forward cone and all rotations, which come later here.
+One clause has no written source in this order yet: `PointLimit.smooth` for all labels. The note Operators, Lemma 2 (b) uses the forward cone and all rotations, which come later here. `WordInputs` below does not have this clause.
+
+## `WordInputs`: the smeared correlations as datum
+
+```lean
+theorem TargetReconstruction.pointsFromWords : PointsFromWords
+theorem TargetReconstruction.quarterFromPeriods : QuarterFromPeriods
+theorem TargetReconstruction.labelsFromStress : LabelsFromStress
+theorem TargetReconstruction.stressFromQuarter : StressFromQuarter
+theorem TargetReconstruction.labelsFromPeriods : LabelsFromPeriods
+theorem TargetReconstruction.rootFromWords : RootFromWords
+theorem TargetReconstruction.superYangMills_of_wordInputs (X : WordInputs) : Paper.SuperYangMills
+```
+
+`WordInputs` is `PeriodicInputs` with the smeared correlations `W` as datum. In place of `PointLimit` it asks for `limit` (the correlations at the periods converge, for all words with disjoint supports) and `momentum` (the smeared translation law).
+
+* `pointsFromWords`: the functions at points are defined from `W` (`pointsOf`). They are smooth at different points, and `W` is the integral against them. The argument uses `momentum` again and again on shells around the points, so that the Fourier coefficients decay faster than any power. It uses no cone and no rotation.
+* `labelsFromStress`: the two clauses on all rotations of the labels (`null_rot`, `star_rot`) follow from the clauses with right angles and five laws of the stress tensor (`LabelTurns.TurnLaws`): parity, adjoint, and the three clauses on its flux. The rotations of one plane solve a linear differential equation on a finite-dimensional space of labels.
+* `LabelTurns.turnLaws` proves these five laws from `CurrentLaws` with right angles only. So `null_rot` and `star_rot` come first, and `stressFromQuarter` uses `stressFromCurrent` as it is.
+
+`WordInputs` has no proof here, so the last theorem is conditional. It is an exchange of inputs, and no step is finished by it. A proof of `WordInputs` must not use the smoothness of the functions, the cone or the rotations by other angles.
+
+### What is left
+
+Every clause of `WordInputs`, open ones first. Nothing in the column "place" has a Lean proof as a statement about the limit of the lattice.
+
+Kinds. **open**: we know of no proof on paper. **estimate**: needs bounds that are uniform in the cutoff or the period. **Ward**: a law for the flux of a current, in the limit. **exact**: exact at each cutoff, and it passes to the limit when the limit exists. **choice**: data, or a normalization of labels. "Schedule X" is `n1/research/overlap_adjoint_20261205/overlap_schedule_X_dec26.md`, "Algebra" is `overlap_supercharge_algebra_dec25.md` there.
+
+| kind | clause | in words | step | place in the notes | sufficient condition in Lean |
+|---|---|---|---|---|---|
+| open | `interaction` (`bilinear`, `wick`) | at short distance the bilinear has a logarithm, and four fermionic fields do not follow the pairing rule; each with the bound for the squares | 22 | for `bilinear` the two-point part only | comparison estimates for the average or for the lattice correlations (Guo, #2272) |
+| open: comparison not written | `limit.converges` | the correlations of the target lattice converge, first cutoff, then period, to the same functions as the row `words.limit` | 14, 15 | Schedule limits §1, §2, §4, for the lattice of the notes | – |
+| estimate | `limit.bounded` | one bound for all large periods, at decreasing times | 14–16 | Schedule limits §3, §4 | one common order of the test function norm; the constant may depend on the period (Guo, #2321) |
+| estimate | `words.limit` | the correlations at the periods converge, for all labels and all disjoint supports | 15 | Schedule limits §1 (Theorem), §4 (9) | – |
+| estimate | `periodic.many` | bound for many separated fields: one factor for the volume, one for each field | 15, 20 | Schedule operators (11); for the averaged scalar our paper argument in #1639 (2026-12-31, 04:15 UTC) | – |
+| estimate | `periodic.positive` | reflection positivity on the torus, after the cutoff limit | 18 | Schedule reflection §1 (1); all planes: Schedule translations §4 | – |
+| estimate | `flux.vacuum` | the vacuum energy density is not positive | 30 (a) | `overlap_vacuum_energy_zero_dec26.md`, Theorem 1, for almost every coupling | – |
+| Ward | `words.momentum` | the flux of `Θ` around one field gives its derivative, for all labels | 17 | Schedule symmetry, Theorem 1 (2) and Lemma 1 (b) | – |
+| Ward | `flux.flux` | the flux of the supercurrent around a field is a field `δ v` | 27 (a) | Schedule symmetry, Theorem 1 (2) | – |
+| Ward | `laws.conserved` | the supercurrent is conserved beside all fields | 26 (a) | Schedule breaking, Corollary 2 | – |
+| Ward | `variation.antisymmetric` | the antisymmetric part of the variation of the current is a curl | 26 (a) | Algebra, Theorem 2 | – |
+| Ward | `variation.spin` | the flux of the angular current turns a field like `o.rot` | 17, 27 (a) | Algebra, Theorem 5; all labels: Schedule symmetry, Theorem 1 (2) | – |
+| Ward | `laws.algebra`, `algebra_zero` | `{δ, δ*}` is a derivative, `{δ, δ} = 0`, for all labels | 23 (a), 27 (a), 30 (b) | Algebra, Theorems 1 and 4; all labels: Schedule symmetry, Theorem 2 (c) | – |
+| Ward | `laws.upper`, `lower`, `w_ne` | variation of the two bilinears; one number is not zero | 29 | Algebra, Lemma 2, up to the normalization of the target | – |
+| exact | `periodic.translation`, `rotation` | all translations; right angles, with labels turned by `o.rot` | 17 | Schedule translations §2, §3 | – |
+| exact | `periodic.star_star`, `star_rot` | the reflection of labels is an involution and fits the right angles | 18 | Schedule reflection §1, §5 | – |
+| exact | `periodic.linear_label`, `linear_test`, `even`, `odd`, `seam`, `empty` | linearity, statistics, antiperiodic seams, normalization | 14 | exact at each cutoff | – |
+| exact | `laws.derivative` | the derivative of a local field is a local field | 14–16 | exact at a fixed regulator, then the limit | – |
+| choice | `labels.star`, `rot`, `antisymmetric` | the target fields among all labels, with their adjoints and rotations | 14, 17, 20 | depends on the matrix `Z` | – |
+| choice | `variation.mean` | labels are centred: turning a label does not change its vacuum value | 17 | centred labels | – |
+| choice | `limit.cutoff`, `positive`, `spacing`, `coupling`, `period`, `blocks`; `periodic.periods`, `cells`; `countable` | cutoff function, spacings, couplings, periods; countably many labels | 13–15 | Schedule limits, hypotheses; that they fit together is Step 13 (b) | – |
+| proved | `labels.target` | the operations of the target exist | – | – | `TargetOps` (#2162) |
+
+**On #2321.** `lattice_iff` is an equivalence for the same arrays: `LatticeLimit` holds if and only if its other clauses hold and, for each compact set of decreasing times, one finite order serves all large periods, with a constant for each period. So `limit.bounded` can be replaced by this weaker condition without loss. We have read the statements; we do not count the clause as proved.
+
+**Which lattice.** Only `limit` speaks about the lattice correlations of `Paper.Target`, and only for the target fields at decreasing times. `periodic` and `words` speak about correlations `C i` at the periods, for all labels. The notes supply them from their own lattice, but the text does not name a lattice. All other clauses are about the limit `W`.
+
+**The equality of the two limits is written nowhere.** `WordInputs` needs it in this form: the lattice correlations of the target converge to the functions of the same `W`. If somebody constructs everything on the lattice of the target, no comparison is needed; but then the exact rows for rotations and reflection become estimates, since `Paper.fieldStrength` uses one forward plaquette, which a right angle or a reflection maps to another one.

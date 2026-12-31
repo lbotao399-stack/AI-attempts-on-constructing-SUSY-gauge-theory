@@ -80,7 +80,7 @@ theorem pair (h : Past w) (hr : Reflected o w w') (hu : Past u) : Decreasing (w'
   simp [mirror_apply] at hp
   exact lt_trans (hu.2 _ hf _ hy) hp
 
-theorem translation (p : PeriodicLaws o d S) (q : PointLimit o G S) (a : Space)
+theorem translation (p : PeriodicLaws o d S) (q : SmoothLimit G S) (a : Space)
     (hw : Timed w) : value G (move a w) = value G w := by
   refine tendsto_nhds_unique_of_eventuallyEq (q.limit _ (timed_move a hw)) (q.limit _ hw) ?_
   filter_upwards [separate p.periods hw] with i hi
@@ -110,7 +110,7 @@ theorem real_period (p : PeriodicLaws o d S) (hr : Reflected o w w')
   simpa [Fin.sum_univ_two] using congrArg Complex.im he
 
 /-- Reflection holds in any order of disjoint time intervals. -/
-theorem real_timed (p : PeriodicLaws o d S) (q : PointLimit o G S)
+theorem real_timed (p : PeriodicLaws o d S) (q : SmoothLimit G S)
     (hw : Timed w) (hw' : Timed w') (hr : Reflected o w w') :
     value G w' = conj (value G w) := by
   obtain ⟨a,ha⟩ := past_move hw
@@ -125,7 +125,7 @@ theorem real_timed (p : PeriodicLaws o d S) (q : PointLimit o G S)
   filter_upwards [half p.periods (timed_move a hw)] with i hi
   exact real_period p hr' i ⟨hi.1,fun e he x hx => ⟨hi.2 e he x hx,ha e he x hx⟩⟩
 
-theorem positive (p : PeriodicLaws o d S) (q : PointLimit o G S)
+theorem positive (p : PeriodicLaws o d S) (q : SmoothLimit G S)
     (n : ℕ) (c : Fin n → ℂ) (w w' : Fin n → Word V)
     (hw : ∀ i, Past (w i)) (hr : ∀ i, Reflected o (w i) (w' i)) :
     ∃ r : ℝ, 0 ≤ r ∧ form G c c w' w = r := by

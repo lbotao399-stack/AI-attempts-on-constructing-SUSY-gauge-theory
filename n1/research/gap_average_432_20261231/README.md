@@ -7,6 +7,8 @@ theorem GapAverage.gapFromAverage : Nonempty GapAverageInputs → GapFromTarget.
 theorem GapAverage.gapFromAllAverage : Nonempty AllAverageInputs → GapFromTarget.SuperYangMillsWithGap
 theorem GapAverage.gapFromPeriods :
     (∃ X : TargetReconstruction.PeriodicInputs, Nonempty (GapClauses X.o X.G X.j X.d X.δ X.z X.y)) → GapFromTarget.SuperYangMillsWithGap
+theorem GapAverage.gapFromWords :
+    (∃ X : TargetReconstruction.WordInputs, Nonempty (GapClauses X.o (pointsOf X.W) X.j X.d X.δ X.z X.y)) → GapFromTarget.SuperYangMillsWithGap
 ```
 
 **The theorems are conditional. No clause of the inputs is proved, and no inhabitant is constructed.** They say what is enough. In `AllAverageInputs` (`AllAverage.lean`) no clause speaks about a
@@ -53,6 +55,7 @@ All four are open. This is not less physics: only the closed mathematics between
 
 `Clauses.lean`: `GapClauses o G j d δ z y` has the clauses of `AllAverageInputs` that serve only the gap, with the same texts, as a structure of its own. `superYangMillsWithGap_of_clauses` takes any `AverageInputs`
 and the clauses for its data. `Periods.lean`: `PeriodicInputs` (correlations at fixed periods, labels, supercurrent) gives `AverageInputs` with the same data, so these inputs and the clauses give the target with the gap.
+`Words.lean`: the same for `WordInputs`, the smeared correlations, with the functions `pointsOf W`. The clauses are unchanged.
 Neither structure is proved.
 
 ## Sources

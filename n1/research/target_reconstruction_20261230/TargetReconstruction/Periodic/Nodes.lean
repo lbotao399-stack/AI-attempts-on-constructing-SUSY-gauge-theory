@@ -1,4 +1,4 @@
-import TargetReconstruction.Statements.PeriodicLimit
+import TargetReconstruction.Statements.LabelsFromPeriods
 
 /-!
 # The right angles from the periods: the nodes of the proof
@@ -150,7 +150,7 @@ def WordNode : Prop :=
 
 /-- The limit of the laws at the periods. -/
 def ValueNode : Prop :=
-  ∀ (V : Type) [AddCommGroup V] [Module ℂ V] (o : Ops V) (G : Points V) (d : ℕ → ℝ) (S : ℕ → Word V → ℂ), PeriodicLaws o d S → PointLimit o G S → ValueLaws o G
+  ∀ (V : Type) [AddCommGroup V] [Module ℂ V] (o : Ops V) (G : Points V) (d : ℕ → ℝ) (S : ℕ → Word V → ℂ), PeriodicLaws o d S → SmoothLimit G S → ValueLaws o G
 
 /-! ## Infinite volume -/
 
@@ -220,11 +220,12 @@ structure PointClauses {V : Type} [AddCommGroup V] [Module ℂ V] (o : Ops V) (G
     ∀ v, G k y' (fun j => o.rot (A,B) (v j)) = G k y v
   null_star : ∀ v, IsNull G v → IsNull G (o.star v)
   star_star : ∀ v, IsNull G (o.star (o.star v) - v)
+  star_rot : ∀ A B A' B' : SL2, RightAngle A B → IsConj B A' → IsConj A B' → ∀ v, IsNull G (o.star (o.rot (A,B) v) - o.rot (A',B') (o.star v))
 
 /-- Points at different times are limits of small supports, and the points with different times are dense. -/
 def PointNode : Prop :=
   ∀ (V : Type) [AddCommGroup V] [Module ℂ V] (o : Ops V) (G : Points V) (d : ℕ → ℝ) (S : ℕ → Word V → ℂ),
-    PeriodicLaws o d S → PointLimit o G S → ValueLaws o G → PointClauses o G
+    PeriodicLaws o d S → SmoothLimit G S → ValueLaws o G → PointClauses o G
 
 end
 end TargetReconstruction.Periodic
