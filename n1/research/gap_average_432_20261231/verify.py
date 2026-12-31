@@ -23,6 +23,7 @@ AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 FORBIDDEN = re.compile(r"\b(sorry|admit|axiom|native_decide|unsafe|implemented_by|extern|debug\.skipKernelTC)\b")
 CHECK = """import GapAverage.Open
 import GapAverage.Products
+import GapAverage.Floor
 example : GapAverage.Port.SectorExpansion := GapAverage.sectorExpansion
 example : GapAverage.GapFromAverage := GapAverage.gapFromAverage
 example : GapAverage.GapAverageInputs → GapFromTarget.SuperYangMillsWithGap := GapAverage.superYangMillsWithGap_of_averageInputs
@@ -32,9 +33,11 @@ example : GapAverage.GapFromPeriods := GapAverage.gapFromPeriods
 example : GapAverage.GapFromWords := GapAverage.gapFromWords
 example : GapAverage.GapFromOpen := GapAverage.gapFromOpen
 example : GapAverage.GapFromProducts := GapAverage.gapFromProducts
+example : GapAverage.GapFromFloor := GapAverage.gapFromFloor
 """
 THEOREMS = ["GapAverage.sectorExpansion", "GapAverage.gapFromAverage", "GapAverage.superYangMillsWithGap_of_averageInputs", "GapAverage.fourInSectors",
-            "GapAverage.gapFromAllAverage", "GapAverage.gapFromPeriods", "GapAverage.gapFromWords", "GapAverage.gapFromOpen", "GapAverage.gapFromProducts"]
+            "GapAverage.gapFromAllAverage", "GapAverage.gapFromPeriods", "GapAverage.gapFromWords", "GapAverage.gapFromOpen", "GapAverage.gapFromProducts",
+            "GapAverage.gapFromFloor"]
 
 
 def fail(text):

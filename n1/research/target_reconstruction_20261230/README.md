@@ -62,6 +62,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `ReflectionFromComparison`; `RootFromRemaining`, conditional (`Statements/Remaining.lean`) | one list of what is left: the numbers `mix`, `ref`, the two partition functions, and the comparison with the auxiliary integral in place of the clauses `rotation`, `flux.vacuum`, `reflection` | none finished; the closed part of 5, 18 | `TargetReconstruction/Remaining.lean`, `Remaining/Positive.lean` |
 | `Energy.SelectionNoGrowth` (`Statements/EnergySlope.lean`) | closed: cutoffs and periods chosen before the coupling, such that for almost every coupling the energies tend to zero and the deficits stay bounded along a subsequence. Port of #2368 (Guo Shaoyang) | 30(a), the same part | `TargetReconstruction/Energy/Slope/` |
 | `RootFromEnergyNoGrowth` (`Statements/EnergySlope.lean`), conditional | the target from `EnergyInputsNoGrowth`: as `RootFromEnergy`, with one comparison of two adjacent boxes in place of the growth estimate | as above | `TargetReconstruction/EnergyOnLattice.lean` |
+| `Energy.SelectionFloor`; `RootFromFloor`, conditional (`Statements/EnergyFloor.lean`) | the list `CoreInputs` with one clause `floor` in place of `small` and `scalar`: for each retained period and all late cutoffs, one coupling with a lower bound for the magnetic partition function. An exchange: `floor` is an open estimate. Idea and 4.19 proof: Guo Shaoyang (#2545) | 30(a), only the choice of the couplings, periods and cutoffs | `TargetReconstruction/EnergyFloor/` |
 | `partitionP_nonneg` (`TargetReconstruction/Twisted/Nonneg.lean`) | the partition function with one unit of flux and a periodic gluino is not negative, on every lattice, at every bare coupling and for every cutoff of `Paper.Target` | 3, for the vacuum energy | `TargetReconstruction/Twisted/Nonneg.lean` |
 
 ## Compiling
@@ -692,6 +693,23 @@ the period; the orders of the seminorms may not. All other clauses are those of 
 * That theorem uses `Euclidean` for the limit functions, so `Euclidean` is proved here first, in `Products/Euclidean.lean`, from the laws at the periods, the stress tensor and the flux. No bound that is uniform in the period enters there.
 
 To compile: `compile.py` with the module name `TargetReconstruction.ProductInputs` after `OUT`; the paths as for `TurnDefect`.
+
+## `EnergyFloor`: one magnetic reading for each retained period
+
+```lean
+theorem TargetReconstruction.rootFromFloor : AuxiliaryPositive → Nonempty (FloorInputs fun a => a.Products) → Paper.SuperYangMills
+theorem TargetReconstruction.Energy.Floor.selectionFloor : Energy.SelectionFloor
+theorem TargetReconstruction.CoreInputs.floor : CoreInputs Q → FloorInputs Q
+```
+
+`FloorInputs` is `CoreInputs` with one clause `floor` in place of the two clauses `small` and `scalar` of the vacuum energy. The old clauses speak about all couplings of the interval and all cutoffs. `floor` asks for a lower bound of `e^{-u} Z_P` at one coupling, for each
+retained period and all late cutoffs. All other clauses are word for word the same.
+
+* The root is **conditional**, and no step is finished by it. This is an **exchange**: `floor` is an estimate that nobody has proved in Lean, and the only proof on paper that we know goes through the two old clauses. `CoreInputs.floor` shows that the new list asks no more than the old one.
+* The idea and the first proof are Guo Shaoyang's (#2545, Lean 4.19, `n1/research/overlap_first_period_20261231`). `Anchor.lean`, `Common.lean`, `Selection.lean` are a port to the partition functions of this package, with a shift of the cutoffs where the original uses `0 < Z_P`.
+* The limits of the energies exist at the selected periods only. The lists use no others.
+
+To compile: `compile.py` with the module name `TargetReconstruction.EnergyFloor` after `OUT`; the paths as for `TurnDefect`.
 
 ### Sector identities connector, independent replay (31 December 2026)
 
