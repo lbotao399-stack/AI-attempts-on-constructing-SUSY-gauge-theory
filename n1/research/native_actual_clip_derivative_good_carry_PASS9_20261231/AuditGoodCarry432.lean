@@ -1,0 +1,5 @@
+import ActualSelectedGoodCarryCurve432
+#print axioms Step17Source.Occupied.HardTwo.actualCarry_good_eq
+#print axioms Step17Source.Occupied.HardTwo.actualPull_good_eq
+#print axioms Step17Source.Occupied.HardTwo.actualGoodPull_curve_differentiableAt
+#print axioms Step17Source.Occupied.HardTwo.actualPull_good_curve_differentiableAt
