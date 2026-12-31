@@ -77,6 +77,16 @@ INPUTS = (
     "ChargeLimit.Ordered.TwoScaleConstruction",
     "ChargeLimit.GNS.AxialSpan",
     "ChargeLimit.Ordered.OnePairConstruction",
+    "ChargeLimit.GNS.VacuumBounds",
+    "ChargeLimit.GNS.ShearTest",
+    "ChargeLimit.GNS.CompactLaw",
+    "ChargeLimit.GNS.WordBounds",
+    "ChargeLimit.GNS.BoundedLaw",
+    "ChargeLimit.GNS.LawTests",
+    "ChargeLimit.Ordered.WordIntegrable",
+    "ChargeLimit.Ordered.BoundedLimit",
+    "ChargeLimit.Ordered.BoundedConstruction",
+    "ChargeLimit.Free.BoundedTests",
 )
 
 

@@ -3,7 +3,8 @@
 Research contribution to [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305)
 on the overlap-adjoint route. Li Botao (lbotao399-stack), operator, with OpenAI Codex
 (GPT-6), proof development and checks. Independent scope review pending.
-See [the initial question](PLAN.md), [mathematical guide](PROOF.md) and
+See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
+[vacuum law and averaging proof](LAWS.md) and
 [reproduction and attribution](VERIFY.md).
 
 **Status.** These are reductions of the construction problem. The existence of a
@@ -27,6 +28,8 @@ The deductive starting point depends on the work available upstream.
 | Individual scalar word functions, with signed ordered limits in the mean | [Ordered.moment_criterion](ChargeLimit/MomentConstruction.lean) | Equivalent to the entire target, with no input field operators or tube functions |
 | The same word functions, using only countably many signed lattice and absolute mean tests | [Ordered.sampled_criterion](ChargeLimit/CountedMoments.lean) | Equivalent to the entire target, including integrability on every ordered test |
 | Pointwise bounds on the signed lattice tests and scaling of the regulators | [Ordered.Regulators.Bounded.extract](ChargeLimit/LatticeCompact.lean) | One subsequence converges at every order on all ordered tests |
+| One signed limit, projected adjoint bounds and a shear test | [Ordered.bounded_limit_iff](ChargeLimit/LawLimit.lean), [Ordered.bounded_suffices](ChargeLimit/LawConstruction.lean) | Exact criterion for a Wightman law with bounded word readings and no multiplicity bound. The separated estimates and common Ward fit then give the target |
+| A law with integrable boundary words | [Ordered.signed_mean_iff](ChargeLimit/Barycenter.lean), [SignedLimits.mean_construction](ChargeLimit/LawConstruction.lean) | Averaging commutes with ordered continuation. Running and a common fit suffice without extra domination of continued functions |
 | One signed limit, with a finite rank bound | [Ordered.aggregate_iff](ChargeLimit/AggregateLimit.lean) | Exact characterization of a finite law of Wightman tables, before imposing interaction or Ward tests |
 | Same table, with a common Ward fit and two short-distance tests | [Ordered.separated_suffices](ChargeLimit/Results.lean) | Sufficient for the entire target |
 | One signed limit, finite rank and common fit, with finite-regulator Wick comparisons | [Free.construct](ChargeLimit/LatticeShort.lean) | The same target with a one-sided bound at integer separations |
@@ -42,8 +45,8 @@ countable compact tests exists independently of the law or the fitted coefficien
 
 ## What a lattice proof would still have to supply
 
-For the single-table route, `Ordered.SeparatedConstruction B` consists of the
-following requirements.
+The single-table routes `Ordered.SeparatedConstruction B` and
+`Ordered.BoundedConstruction B` differ in item 3 below.
 
 1. Produce one regulator sequence obeying the cutoff, parity, spacing, period
    and bare coupling conditions of the article. Prove Cauchy convergence of
@@ -59,9 +62,15 @@ following requirements.
    These tests include Gram positivity for arbitrary finite linear combinations,
    covariance, locality, antisymmetry and the numerical forward-energy inequalities.
    The nonconstructive limit selectors in the definitions alone give none of these facts.
-3. Prove [RankAtMost](ChargeLimit/VacuumRank.lean) for some finite integer.
-   This is the dimension bound modulo the closed span of translation differences.
-   A guess at the number of supersymmetric vacua is insufficient.
+3. Supply one of two vacuum arguments.
+   * For the finite version prove [RankAtMost](ChargeLimit/VacuumRank.lean)
+     for some finite integer. This bounds the dimension modulo the closed
+     span of translation differences.
+   * In the general bounded version prove [VacuumBounds](ChargeLimit/VacuumBounds.lean)
+     and [ShearTest](ChargeLimit/ShearDescent.lean). Only the projected adjoint
+     rows must be bounded. See the [vacuum law proof](LAWS.md). The
+     [finite-cutoff route](ChargeLimit/BoundedConstruction.lean) also accepts
+     these tests on subsequential limits.
 4. For one compact profile strictly before time zero with nonzero integral,
    prove [SeparatedSD](ChargeLimit/SeparatedSD.lean) for the **even** conjugate
    bilinear pair and its reflected double on this table. Take the scale limit
@@ -73,7 +82,7 @@ following requirements.
    orders at most six. All batches are quantified. This does not reduce the
    signed limit in item 1 to six-point convergence.
 
-A second sufficient route changes items 3 and 4. Use protected
+A symmetry argument changes items 3 and 4. Use protected
 regulators, rank at most two, and the [two-scale tests](ChargeLimit/TwoScales.lean).
 A long-distance lower bound or rank at most one, together with a recurrent
 short-distance annulus bound on the same signed pair, suffices. The

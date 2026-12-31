@@ -129,6 +129,40 @@ open ChargeLimit.Physical
 #check ChargeLimit.GNS.AxialSpan.rank_two
 #check ChargeLimit.GNS.axial_span_iff
 #check ChargeLimit.Ordered.one_pair_suffices
+#check ChargeLimit.Vacua.rows_iff
+#check ChargeLimit.Vacua.family_iff
+#check ChargeLimit.Vacua.scalars_iff
+#check ChargeLimit.Vacua.Family.commute
+#check ChargeLimit.Spectral.Joint.integral
+#check ChargeLimit.Vacua.Family.mean
+#check ChargeLimit.Vacua.Family.second
+#check ChargeLimit.GNS.WordMean.sharp
+#check ChargeLimit.GNS.WordMean.pure
+#check ChargeLimit.GNS.SpectralMoments.disintegrate
+#check ChargeLimit.Ordered.vector_form
+#check ChargeLimit.GNS.WordMean.local_mean
+#check ChargeLimit.GNS.WordMean.spectral
+#check ChargeLimit.GNS.WordMean.fixed
+#check ChargeLimit.GNS.WordMean.vanishes
+#check ChargeLimit.GNS.WordMean.bounds
+#check ChargeLimit.GNS.WordMean.shear
+#check ChargeLimit.GNS.compact_law_iff
+#check ChargeLimit.GNS.bounded_law_iff
+#check ChargeLimit.Tubes.wick_test
+#check ChargeLimit.GNS.WordMean.joint
+#check ChargeLimit.GNS.WordMean.euclidean
+#check ChargeLimit.Ordered.MeasuredData.word
+#check ChargeLimit.Ordered.signed_mean_iff
+#check ChargeLimit.Ordered.bounded_limit_iff
+#check ChargeLimit.Ordered.bounded_reproduction
+#check ChargeLimit.Ordered.Matches.common
+#check ChargeLimit.Ordered.SignedLimits.mean_construction
+#check ChargeLimit.Ordered.AggregateLimit.bounded
+#check ChargeLimit.Ordered.BoundedLimit.euclidean
+#check ChargeLimit.Ordered.BoundedLimit.pair
+#check ChargeLimit.Ordered.BoundedConstruction.construct
+#check ChargeLimit.Free.construct_bounded
+#check ChargeLimit.Free.bounded_subsequence
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -241,6 +275,40 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.GNS.AxialSpan.rank_two
 #print axioms ChargeLimit.GNS.axial_span_iff
 #print axioms ChargeLimit.Ordered.one_pair_suffices
+#print axioms ChargeLimit.Vacua.rows_iff
+#print axioms ChargeLimit.Vacua.family_iff
+#print axioms ChargeLimit.Vacua.scalars_iff
+#print axioms ChargeLimit.Vacua.Family.commute
+#print axioms ChargeLimit.Spectral.Joint.integral
+#print axioms ChargeLimit.Vacua.Family.mean
+#print axioms ChargeLimit.Vacua.Family.second
+#print axioms ChargeLimit.GNS.WordMean.sharp
+#print axioms ChargeLimit.GNS.WordMean.pure
+#print axioms ChargeLimit.GNS.SpectralMoments.disintegrate
+#print axioms ChargeLimit.Ordered.vector_form
+#print axioms ChargeLimit.GNS.WordMean.local_mean
+#print axioms ChargeLimit.GNS.WordMean.spectral
+#print axioms ChargeLimit.GNS.WordMean.fixed
+#print axioms ChargeLimit.GNS.WordMean.vanishes
+#print axioms ChargeLimit.GNS.WordMean.bounds
+#print axioms ChargeLimit.GNS.WordMean.shear
+#print axioms ChargeLimit.GNS.compact_law_iff
+#print axioms ChargeLimit.GNS.bounded_law_iff
+#print axioms ChargeLimit.Tubes.wick_test
+#print axioms ChargeLimit.GNS.WordMean.joint
+#print axioms ChargeLimit.GNS.WordMean.euclidean
+#print axioms ChargeLimit.Ordered.MeasuredData.word
+#print axioms ChargeLimit.Ordered.signed_mean_iff
+#print axioms ChargeLimit.Ordered.bounded_limit_iff
+#print axioms ChargeLimit.Ordered.bounded_reproduction
+#print axioms ChargeLimit.Ordered.Matches.common
+#print axioms ChargeLimit.Ordered.SignedLimits.mean_construction
+#print axioms ChargeLimit.Ordered.AggregateLimit.bounded
+#print axioms ChargeLimit.Ordered.BoundedLimit.euclidean
+#print axioms ChargeLimit.Ordered.BoundedLimit.pair
+#print axioms ChargeLimit.Ordered.BoundedConstruction.construct
+#print axioms ChargeLimit.Free.construct_bounded
+#print axioms ChargeLimit.Free.bounded_subsequence
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -345,5 +413,15 @@ run_cmd do
   checkInput env `ChargeLimit.Ordered.TwoScaleConstruction true
   checkInput env `ChargeLimit.GNS.AxialSpan true
   checkInput env `ChargeLimit.Ordered.OnePairConstruction true
+  checkInput env `ChargeLimit.GNS.VacuumBounds true
+  checkInput env `ChargeLimit.GNS.ShearTest true
+  checkInput env `ChargeLimit.GNS.CompactLaw true
+  checkInput env `ChargeLimit.GNS.WordBounds true
+  checkInput env `ChargeLimit.GNS.BoundedLaw true
+  checkInput env `ChargeLimit.GNS.LawTests true
+  checkInput env `ChargeLimit.Ordered.WordIntegrable true
+  checkInput env `ChargeLimit.Ordered.BoundedLimit true
+  checkInput env `ChargeLimit.Ordered.BoundedConstruction true
+  checkInput env `ChargeLimit.Free.BoundedTests true
 
 end ChargeLimitAudit

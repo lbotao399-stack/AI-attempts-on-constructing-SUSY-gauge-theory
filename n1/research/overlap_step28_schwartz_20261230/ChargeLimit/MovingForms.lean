@@ -8,8 +8,12 @@ open Paper MeasureTheory Filter
 open scoped Topology
 namespace ChargeLimit.Ordered
 
-theorem IsForm.seq {A : ℕ → Test → ℂ} {F : Test → ℂ}
-    (ha : ∀ n, IsForm (A n)) (hf : ∀ f, Tendsto (fun n => A n f) atTop (𝓝 (F f)))
+def VectorForm {H : Type*} [NormedAddCommGroup H] [NormedSpace ℂ H]
+    (F : Test → H) : Prop := ∃ L : Test →L[ℂ] H, ⇑L = F
+
+theorem VectorForm.seq {H : Type*} [NormedAddCommGroup H] [NormedSpace ℂ H]
+    {A : ℕ → Test → H} {F : Test → H}
+    (ha : ∀ n, VectorForm (A n)) (hf : ∀ f, Tendsto (fun n => A n f) atTop (𝓝 (F f)))
     {u : ℕ → Test} {v : Test} (hu : Tendsto u atTop (𝓝 v)) :
     Tendsto (fun n => A n (u n)) atTop (𝓝 (F v)) := by
   letI : BaireSpace Test := test_baire
@@ -45,7 +49,7 @@ theorem IsForm.moving {α : Type*} {l : Filter α} [l.IsCountablyGenerated] {A :
     · exact ⟨0,rfl⟩
   have hF (f) : Tendsto (fun n => B n f) atTop (𝓝 (F f)) :=
     ((hf f).comp h).congr' (he.mono fun _ hn => congrFun hn.symm f)
-  exact (IsForm.seq hb hF (hu.comp h)).congr' (he.mono fun n hn => congrFun hn (u (a n)))
+  exact (VectorForm.seq (A:=B) hb hF (hu.comp h)).congr' (he.mono fun n hn => congrFun hn (u (a n)))
 
 variable {D : Data} {k : ℕ} {α : Type*} {l : Filter α} [l.IsCountablyGenerated]
     {ε : α → ℝ} (r : Regular D) (a : Fin k → Paper.Field)

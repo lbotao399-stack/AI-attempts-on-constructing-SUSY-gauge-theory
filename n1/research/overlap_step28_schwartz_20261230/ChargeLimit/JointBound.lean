@@ -9,16 +9,17 @@ open Paper Filter SchwartzKernel
 open scoped Topology
 namespace ChargeLimit.Ordered
 
-variable {k : ℕ} {F : (Fin k → Test) → ℂ}
+variable {H : Type*} [NormedAddCommGroup H] [NormedSpace ℂ H]
+    {k : ℕ} {F : (Fin k → Test) → H}
 
-def Separate (F : (Fin k → Test) → ℂ) : Prop :=
-  ∀ v i, IsForm fun f => F (Function.update v i f)
+def Separate (F : (Fin k → Test) → H) : Prop :=
+  ∀ v i, VectorForm fun f => F (Function.update v i f)
 
 namespace Separate
 variable (h : Separate F)
 include h
 
-def multi (h : Separate F) : MultilinearMap ℂ (fun _ : Fin k => Test) ℂ where
+def multi (h : Separate F) : MultilinearMap ℂ (fun _ : Fin k => Test) H where
   toFun := F
   map_update_add' := by
     let I : DecidableEq (Fin k) := inferInstance
@@ -51,7 +52,7 @@ lemma limit (u : ℕ → Fin k → Test) (v : Fin k → Test)
     intro he
     let A := fun n f => F (Function.update (u n) j f)
     let G := fun f => F (Function.update v j f)
-    have ha (n) : IsForm (A n) := h (u n) j
+    have ha (n) : VectorForm (A n) := h (u n) j
     have hf (f) : Tendsto (fun n => A n f) atTop (𝓝 (G f)) := by
       apply ih (fun n => Function.update (u n) j f) (Function.update v j f)
       · intro i
@@ -62,7 +63,7 @@ lemma limit (u : ℕ → Fin k → Test) (v : Fin k → Test)
         by_cases e : i = j
         · subst i; simp
         · simpa only [Function.update_of_ne e] using he n i (by simp [hi,e])
-    simpa only [A,G,Function.update_eq_self] using IsForm.seq ha hf (hu j)
+    simpa only [A,G,Function.update_eq_self] using VectorForm.seq ha hf (hu j)
 
 lemma ball : ∃ m : ℕ, ∀ u : Fin k → Test, (∀ j, sn m (u j) ≤ node m) →
     ‖F u‖ ≤ ‖F 0‖ + 1 := by

@@ -53,18 +53,20 @@ open Ordered
 variable {S : Type*} [MeasurableSpace S] {P : Measure S}
     {D : S → Data} {b : Physical.Word → ℂ} {v : Formal}
 
-theorem CompactMean.sweep_limit (h : CompactMean P (fun s => (D s).moment) b)
-    (hs : ∀ᵐ s ∂P, BasicData (D s)) (hv : v ∈ compactSums) :
+theorem sweep_of_moments (hs : ∀ᵐ s ∂P, BasicData (D s))
+    (hv : Integrable (fun s => square (D s).moment v) P)
+    (hm : ∀ n j, MeanValue P
+      (fun s => gram (entry (D s).moment) (sweep v n j) (sweep v n j))
+      (gram (entry b) (sweep v n j) (sweep v n j))) :
     (∀ n, Tendsto (fun j => square b (sweep v n j)) atTop
       (𝓝 (∫ s, radiusSquare (D s).moment v n ∂P))) ∧
     Tendsto (fun n => ∫ s, radiusSquare (D s).moment v n ∂P) atTop
       (𝓝 (∫ s, ‖readSum (D s).moment v‖^2 ∂P)) := by
-  have hm (n j : ℕ) := h.form (sweep_compact hv n j) (sweep_compact hv n j)
   have he (n j : ℕ) : (∫ s, square (D s).moment (sweep v n j) ∂P) =
       square b (sweep v n j) :=
     (integral_re (hm n j).integrable).trans (congrArg Complex.re (hm n j).mean)
   let U (s : S) := sweepCost * square (D s).moment v
-  have hu : Integrable U P := ((h.form hv hv).integrable.re.const_mul _)
+  have hu : Integrable U P := hv.const_mul _
   have hi (n j : ℕ) : AEStronglyMeasurable
       (fun s => square (D s).moment (sweep v n j)) P := (hm n j).integrable.re.1
   have ht (n : ℕ) : ∀ᵐ s ∂P, Tendsto (fun j => square (D s).moment (sweep v n j)) atTop
@@ -81,5 +83,14 @@ theorem CompactMean.sweep_limit (h : CompactMean P (fun s => (D s).moment) b)
     filter_upwards [hs] with s g
     exact le_of_tendsto (g.sweep_inner v n).norm
       (Eventually.of_forall fun j => g.sweep_upper v n j)
+
+theorem CompactMean.sweep_limit (h : CompactMean P (fun s => (D s).moment) b)
+    (hs : ∀ᵐ s ∂P, BasicData (D s)) (hv : v ∈ compactSums) :
+    (∀ n, Tendsto (fun j => square b (sweep v n j)) atTop
+      (𝓝 (∫ s, radiusSquare (D s).moment v n ∂P))) ∧
+    Tendsto (fun n => ∫ s, radiusSquare (D s).moment v n ∂P) atTop
+      (𝓝 (∫ s, ‖readSum (D s).moment v‖^2 ∂P)) :=
+  sweep_of_moments hs (h.form hv hv).integrable.re
+    (fun n j => h.form (sweep_compact hv n j) (sweep_compact hv n j))
 
 end ChargeLimit.GNS

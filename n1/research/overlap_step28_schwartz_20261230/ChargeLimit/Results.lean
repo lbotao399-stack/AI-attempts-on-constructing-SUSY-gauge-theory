@@ -20,9 +20,12 @@ import ChargeLimit.AxialWindow
 import ChargeLimit.AxialPeriod
 import ChargeLimit.TwoScales
 import ChargeLimit.OnePair
+import ChargeLimit.Disintegration
+import ChargeLimit.MeanProjection
+import ChargeLimit.BoundedConstruction
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
-finite vacuum decomposition, Ward tests and short-distance criteria. -/
+vacuum decomposition, Ward tests and short-distance criteria. -/
 namespace ChargeLimit.Physical
 
 theorem countable_reduction :

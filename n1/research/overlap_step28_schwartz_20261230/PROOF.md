@@ -150,6 +150,10 @@ identify arbitrary choices of extensions of operator domains.
 
 ## 4. From one table to a finite sector law
 
+The [bounded-law theorem](LAWS.md) gives a second proof of existence
+without the rank hypothesis. The finite argument below additionally counts
+the atoms and gives the sharp rank.
+
 [RankAtMost](ChargeLimit/VacuumRank.lean) bounds the number of generators
 for compact word vectors modulo translation differences, using Gram norm
 approximation. In the Hilbert realization this bounds the dimension of
