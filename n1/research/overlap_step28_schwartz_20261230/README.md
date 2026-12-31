@@ -8,6 +8,7 @@ See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [the exact Haar reduction of the finite integral](REDUCTION.md),
 [absolute bounds for every signed numerator](MINORS.md),
 [an exponential obstruction to pure Wilson comparison](PRESSURE.md),
+[positive-mass bounds for the massless expectation](MASS.md),
 [rank and range of the two chiral pair tables](PLAQUETTES.md),
 [coincident fields and the exact axial contact](CONTACTS.md),
 [the strong limit in one contact channel](DIAGONAL.md),
@@ -216,6 +217,14 @@ Schwartz tests, with one explicit partition ratio after normalization.
 That ratio [grows at least as $\exp(3N^4/98)$](PRESSURE.md) at
 periods $N\ge3$, uniformly in the bare coupling. This quantifies
 a limitation of the pure Wilson comparison.
+
+[Optimizing the comparison mass](MASS.md) keeps the massless
+numerator, denominator and field mixing unchanged. For any nonempty
+word with eventually positive row product, control of this optimized
+bound by the row product at price $N$ is equivalent to boundedness of
+the vacuum ratio at some fixed positive multiple of $N^{-2}$.
+This is an equivalence for the upper bound. Cancellations in the
+signed correlators can be stronger.
 
 [The full same-chirality pair matrices](PLAQUETTES.md) have rank
 $12 N^4$ on the index window, with a positive definite six-face

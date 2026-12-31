@@ -323,6 +323,11 @@ INPUTS = (
     "ChargeLimit.Plaquette.Achieves",
     "ChargeLimit.Minor.Tested",
     "ChargeLimit.Minor.Cover",
+    "ChargeLimit.MassBound.weight",
+    "ChargeLimit.MassBound.offer",
+    "ChargeLimit.MassBound.estimate",
+    "ChargeLimit.MassBound.HasWindow",
+    "ChargeLimit.MassBound.Controlled",
 )
 
 

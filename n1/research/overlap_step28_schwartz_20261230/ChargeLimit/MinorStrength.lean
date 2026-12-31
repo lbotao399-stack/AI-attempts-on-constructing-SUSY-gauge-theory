@@ -32,17 +32,23 @@ lemma strength_sq (x : Lattice N) (U : GaugeField (N*2)) (i j α : Fin 4) :
   simp only [fieldStrength,Plaquette.component_formula,Complex.norm_real,Real.norm_eq_abs,
     sq_abs]
 
-theorem strength_cover (hc : IsCutoff c) (hu : wilsonWeight β c U ≠ 0)
+theorem strength_priced {ρ : ℝ} (hρ : 0 ≤ ρ) (hc : IsCutoff c) (hu : wilsonWeight β c U ≠ 0)
     (x : Lattice N) (i j α : Fin 4) :
-    Cover (latticeField x U (.strength i j α)) (1/1000) := by
+    Cover (latticeField x U (.strength i j α)) (ρ * (1/1000)) ρ := by
   by_cases h : i = j
   · rw [h,Finite.lattice_diagonal]
-    exact Cover.zero.mono (by norm_num)
+    exact Cover.zero.mono (by positivity)
   rw [← strength_exact]
-  apply (Cover.linear _).mono
+  apply (Cover.priced _).mono
+  apply mul_le_mul_of_nonneg_left _ hρ
   apply le_of_sq_le_sq _ (by norm_num)
   rw [strength_sq]
   exact (energy_upper _).trans
     (pow_le_pow_left₀ (norm_nonneg _) (wilson_small hc hu _ _ _ h) 2)
+
+theorem strength_cover (hc : IsCutoff c) (hu : wilsonWeight β c U ≠ 0)
+    (x : Lattice N) (i j α : Fin 4) :
+    Cover (latticeField x U (.strength i j α)) (1/1000) := by
+  simpa only [one_mul] using strength_priced zero_le_one hc hu x i j α
 
 end ChargeLimit.Minor

@@ -925,6 +925,50 @@ open ChargeLimit.Physical
 #check ChargeLimit.Pressure.residual_ge
 #check ChargeLimit.Pressure.pure_loss
 #check ChargeLimit.Pressure.superpolynomial
+#check ChargeLimit.MassBound.det_mono
+#check ChargeLimit.MassBound.determinant_le
+#check ChargeLimit.MassBound.mass_mono
+#check ChargeLimit.MassBound.scale_weight
+#check ChargeLimit.MassBound.fill_weight
+#check ChargeLimit.MassBound.word_weight
+#check ChargeLimit.MassBound.hadamard
+#check ChargeLimit.MassBound.products
+#check ChargeLimit.MassBound.physical_gram
+#check ChargeLimit.MassBound.physical_weight
+#check ChargeLimit.MassBound.vacuum_mono
+#check ChargeLimit.MassBound.compare_reading
+#check ChargeLimit.Minor.bilinear_priced
+#check ChargeLimit.Minor.strength_priced
+#check ChargeLimit.MassBound.words
+#check ChargeLimit.MassBound.oriented
+#check ChargeLimit.MassBound.partition_continuous
+#check ChargeLimit.MassBound.range_ratio
+#check ChargeLimit.MassBound.interpolate
+#check ChargeLimit.MassBound.numerator
+#check ChargeLimit.MassBound.normalized
+#check ChargeLimit.MassBound.improves
+#check ChargeLimit.MassBound.labels
+#check ChargeLimit.MassBound.correlation
+#check ChargeLimit.MassBound.uniform
+#check ChargeLimit.MassBound.vanishes
+#check ChargeLimit.MassBound.spectrum
+#check ChargeLimit.MassBound.weight_gap
+#check ChargeLimit.MassBound.vacuum_gap
+#check ChargeLimit.MassBound.partition_gap
+#check ChargeLimit.MassBound.ratio_gap
+#check ChargeLimit.MassBound.ratio_lower
+#check ChargeLimit.MassBound.ratio_strict
+#check ChargeLimit.MassBound.log_gap
+#check ChargeLimit.MassBound.required_scale
+#check ChargeLimit.MassBound.unique_mass
+#check ChargeLimit.MassBound.slope
+#check ChargeLimit.MassBound.obstruction
+#check ChargeLimit.MassBound.unmixed
+#check ChargeLimit.MassBound.bill_expand
+#check ChargeLimit.MassBound.window_upper
+#check ChargeLimit.MassBound.window_necessary
+#check ChargeLimit.MassBound.sufficient
+#check ChargeLimit.MassBound.window_iff
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -1833,6 +1877,50 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Pressure.residual_ge
 #print axioms ChargeLimit.Pressure.pure_loss
 #print axioms ChargeLimit.Pressure.superpolynomial
+#print axioms ChargeLimit.MassBound.det_mono
+#print axioms ChargeLimit.MassBound.determinant_le
+#print axioms ChargeLimit.MassBound.mass_mono
+#print axioms ChargeLimit.MassBound.scale_weight
+#print axioms ChargeLimit.MassBound.fill_weight
+#print axioms ChargeLimit.MassBound.word_weight
+#print axioms ChargeLimit.MassBound.hadamard
+#print axioms ChargeLimit.MassBound.products
+#print axioms ChargeLimit.MassBound.physical_gram
+#print axioms ChargeLimit.MassBound.physical_weight
+#print axioms ChargeLimit.MassBound.vacuum_mono
+#print axioms ChargeLimit.MassBound.compare_reading
+#print axioms ChargeLimit.Minor.bilinear_priced
+#print axioms ChargeLimit.Minor.strength_priced
+#print axioms ChargeLimit.MassBound.words
+#print axioms ChargeLimit.MassBound.oriented
+#print axioms ChargeLimit.MassBound.partition_continuous
+#print axioms ChargeLimit.MassBound.range_ratio
+#print axioms ChargeLimit.MassBound.interpolate
+#print axioms ChargeLimit.MassBound.numerator
+#print axioms ChargeLimit.MassBound.normalized
+#print axioms ChargeLimit.MassBound.improves
+#print axioms ChargeLimit.MassBound.labels
+#print axioms ChargeLimit.MassBound.correlation
+#print axioms ChargeLimit.MassBound.uniform
+#print axioms ChargeLimit.MassBound.vanishes
+#print axioms ChargeLimit.MassBound.spectrum
+#print axioms ChargeLimit.MassBound.weight_gap
+#print axioms ChargeLimit.MassBound.vacuum_gap
+#print axioms ChargeLimit.MassBound.partition_gap
+#print axioms ChargeLimit.MassBound.ratio_gap
+#print axioms ChargeLimit.MassBound.ratio_lower
+#print axioms ChargeLimit.MassBound.ratio_strict
+#print axioms ChargeLimit.MassBound.log_gap
+#print axioms ChargeLimit.MassBound.required_scale
+#print axioms ChargeLimit.MassBound.unique_mass
+#print axioms ChargeLimit.MassBound.slope
+#print axioms ChargeLimit.MassBound.obstruction
+#print axioms ChargeLimit.MassBound.unmixed
+#print axioms ChargeLimit.MassBound.bill_expand
+#print axioms ChargeLimit.MassBound.window_upper
+#print axioms ChargeLimit.MassBound.window_necessary
+#print axioms ChargeLimit.MassBound.sufficient
+#print axioms ChargeLimit.MassBound.window_iff
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -2176,5 +2264,10 @@ run_cmd do
   checkInput env `ChargeLimit.Plaquette.Achieves true
   checkInput env `ChargeLimit.Minor.Tested true
   checkInput env `ChargeLimit.Minor.Cover true
+  checkInput env `ChargeLimit.MassBound.weight true
+  checkInput env `ChargeLimit.MassBound.offer true
+  checkInput env `ChargeLimit.MassBound.estimate true
+  checkInput env `ChargeLimit.MassBound.HasWindow true
+  checkInput env `ChargeLimit.MassBound.Controlled true
 
 end ChargeLimitAudit

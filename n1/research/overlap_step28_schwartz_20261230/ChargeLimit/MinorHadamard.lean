@@ -20,16 +20,16 @@ lemma initial_succ (v : ℕ → Vector N) (k : ℕ) :
   rfl
 
 theorem normal_form (v : ℕ → Vector N) (k : ℕ) :
-    ∃ l z, covers N k l ∧ ‖z‖ ≤ ∏ i : Fin k, ‖v i.val‖ ∧
+    ∃ l z, covers N k l ∧ l.length ≤ k ∧ ‖z‖ ≤ ∏ i : Fin k, ‖v i.val‖ ∧
       initial v k = (z:ℂ) • blade (basis v) l := by
   induction k with
   | zero =>
-    refine ⟨[],1,fun _ hi => (Nat.not_lt_zero _ hi).elim,by simp,?_⟩
+    refine ⟨[],1,fun _ hi => (Nat.not_lt_zero _ hi).elim,le_rfl,by simp,?_⟩
     simp [initial,blade,word]
   | succ k ih =>
-    obtain ⟨l,c,hl,hc,he⟩ := ih
-    obtain ⟨m,d,hm,hd,hf⟩ := advance v k l hl
-    refine ⟨m,c*d,hm,?_,?_⟩
+    obtain ⟨l,c,hl,hl',hc,he⟩ := ih
+    obtain ⟨m,d,hm,hm',hd,hf⟩ := advance v k l hl
+    refine ⟨m,c*d,hm,hm'.trans (Nat.succ_le_succ hl'),?_,?_⟩
     · rw [norm_mul,Fin.prod_univ_castSucc]
       exact mul_le_mul hc hd (norm_nonneg _) (Finset.prod_nonneg fun _ _ => norm_nonneg _)
     rw [initial_succ,he,smul_mul_assoc,hf,smul_smul]
@@ -43,7 +43,7 @@ theorem hadamard {A : FieldOp N} (ha : Aᵀ = -A) (h : ‖A‖ ≤ 1)
     ‖value A (List.ofFn fun i => field N (v i)).prod‖ ≤ ∏ i, ‖v i‖ := by
   let f (n : ℕ) := if hn : n < k then v ⟨n,hn⟩ else 0
   have hf (i : Fin k) : f i.val = v i := dif_pos i.isLt
-  obtain ⟨l,z,_,hz,he⟩ := normal_form f k
+  obtain ⟨l,z,_,_,hz,he⟩ := normal_form f k
   simp only [initial,hf] at he hz
   rw [he,value_smul,norm_mul]
   exact (mul_le_of_le_one_right (norm_nonneg z)
