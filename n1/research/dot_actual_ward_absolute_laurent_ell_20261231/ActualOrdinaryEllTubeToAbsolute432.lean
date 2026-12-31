@@ -11,7 +11,7 @@ open scoped BigOperators Interval Topology
 /-- Actual fixed positive-width ordinary momentum tube, not
 a finite mesh or alternate covariance chart. -/
 def actualEllPhysicalTube432 (w:ℝ):Set HistMomentum:=
-  {p|∀i:Fin 4,|Complex.im (p i)|<w}
+  {p|∀i:Fin 4,|Complex.re (p i)|<Real.pi+w ∧ |Complex.im (p i)|<w}
 
 /-- True physical analytic receipt for the original actual
 positive contour ell symbol, with actual inherited history and
@@ -32,17 +32,21 @@ theorem actualEllHeightAbs432 (η:ℝ)(hη:0≤η)(z:LiftVector)(i:Fin 4):
   split <;> try split <;> simp [abs_of_nonneg hη,abs_of_nonpos (neg_nonpos.mpr hη),hη]
 
 theorem actualEllPartialPointTube432 (η w:ℝ)(hη:0≤η)(hw:η<w)
-    (z:LiftVector)(S:Finset (Fin 4))(p:Momentum):
+    (z:LiftVector)(S:Finset (Fin 4))(p:Momentum)(hp:p∈physicalMomentumBox):
     actualEllPartialPoint432 η z S p∈actualEllPhysicalTube432 w:=by
   intro i
-  unfold actualEllPartialPoint432
-  by_cases hi:i∈S
-  · simpa [hi,Complex.mul_im] using
-      (actualEllHeightAbs432 η hη z i).trans_lt hw
-  · simpa [hi] using hη.trans_lt hw
+  constructor
+  · have hx:|p i|≤Real.pi:=abs_le.mpr (hp i)
+    unfold actualEllPartialPoint432
+    by_cases hi:i∈S <;> simpa [hi,Complex.mul_re] using hx.trans_lt (by linarith : Real.pi<Real.pi+w)
+  · unfold actualEllPartialPoint432
+    by_cases hi:i∈S
+    · simpa [hi,Complex.mul_im] using
+        (actualEllHeightAbs432 η hη z i).trans_lt hw
+    · simpa [hi] using hη.trans_lt hw
 
 theorem actualEllSlicePointTube432 (η w:ℝ)(hη:0≤η)(hw:η<w)
-    (z:LiftVector)(S:Finset (Fin 4))(i:Fin 4)(y:Fin 3→ℝ)
+    (z:LiftVector)(S:Finset (Fin 4))(i:Fin 4)(y:Fin 3→ℝ)(hy:y∈actualFourierRestBox432)
     (t:ℂ)(ht:t∈uIcc (-Real.pi) Real.pi ×ℂ
       uIcc 0 (actualEllFourierHeight432 η z i)):
     Function.update (actualEllPartialPoint432 η z S (i.insertNth 0 y)) i t∈
@@ -51,17 +55,28 @@ theorem actualEllSlicePointTube432 (η w:ℝ)(hη:0≤η)(hw:η<w)
   by_cases hj:j=i
   · subst j
     simp only [Function.update_same]
-    have hv:|actualEllFourierHeight432 η z i|≤η:=actualEllHeightAbs432 η hη z i
-    have hm:=ht.2
-    have hl:-η≤t.im:=by
-      apply le_trans _ hm.1
-      exact le_min (by linarith) ((abs_le.mp hv).1)
-    have hu:t.im≤η:=by
-      apply le_trans hm.2
-      exact max_le hη ((abs_le.mp hv).2)
-    exact (abs_le.mpr ⟨hl,hu⟩).trans_lt hw
+    constructor
+    · have hRe:=ht.1
+      rw [uIcc_of_le (by linarith [Real.pi_pos])] at hRe
+      exact (abs_le.mpr hRe).trans_lt (by linarith)
+    · have hv:|actualEllFourierHeight432 η z i|≤η:=actualEllHeightAbs432 η hη z i
+      have hm:=ht.2
+      have hl:-η≤t.im:=by
+        apply le_trans _ hm.1
+        exact le_min (by linarith) ((abs_le.mp hv).1)
+      have hu:t.im≤η:=by
+        apply le_trans hm.2
+        exact max_le hη ((abs_le.mp hv).2)
+      exact (abs_le.mpr ⟨hl,hu⟩).trans_lt hw
   · rw [Function.update_noteq hj]
-    exact actualEllPartialPointTube432 η w hη hw z S (i.insertNth 0 y) j
+    have hp:i.insertNth 0 y∈physicalMomentumBox:=by
+      intro k
+      by_cases hk:k=i
+      · subst k
+        simpa [Fin.insertNth_apply_same] using (show -Real.pi≤(0:ℝ) ∧ 0≤Real.pi by linarith [Real.pi_pos])
+      · obtain ⟨r,rfl⟩:=Fin.exists_succAbove_eq hk
+        simpa [Fin.insertNth_apply_succAbove] using (show -Real.pi≤y r ∧ y r≤Real.pi from ⟨hy.1 r,hy.2 r⟩)
+    exact actualEllPartialPointTube432 η w hη hw z S (i.insertNth 0 y) hp j
 
 /-- Actual entire Fourier phase times the literal positive ell
 symbol on its true analytic tube. -/
@@ -98,7 +113,7 @@ theorem actualEllPhysicalSlicesFromTube432
         (differentiable_const (c:=base j) : Differentiable ℂ (fun _ : ℂ=>base j))
   exact (actualEllComplexFourierDifferentiableOn432 gaugeHs row w C hA z a b).comp
     hd.differentiableOn
-    (fun t ht=>actualEllSlicePointTube432 η w hη hw z S i y t ht)
+    (fun t ht=>actualEllSlicePointTube432 η w hη hw z S i y hy t ht)
 
 /-- Actual partial shift to complex momentum is a real
 continuous map; true analytic integrand on compact physical box
@@ -118,7 +133,7 @@ theorem actualEllPartialIntegrableFromTube432
   have hF:ContinuousOn (actualEllPartialIntegrand432 gaugeHs row η z a b S)
       physicalMomentumBox:=
     (actualEllComplexFourierDifferentiableOn432 gaugeHs row w C hA z a b).continuousOn.comp
-      hc.continuousOn (fun p _=>actualEllPartialPointTube432 η w hη hw z S p)
+      hc.continuousOn (fun p hp=>actualEllPartialPointTube432 η w hη hw z S p hp)
   have hk:IsCompact physicalMomentumBox:=by rw [actualOrdinaryEllBoxEq432]; exact isCompact_Icc
   exact hF.integrableOn_compact hk
 
@@ -128,7 +143,7 @@ and absolute Fourier summability chain. -/
 theorem actualOrdinaryEllAbsFromTube432
     (gaugeHs:List ActualOrdinaryHistoryStep)(row:ActualOrdinaryRowConstants)
     (η w C:ℝ)(hη:0<η)(hw:η<w)(hC:0≤C)
-    (hper:ActualEllPhysicalPeriod432 gaugeHs row)
+    (hper:ActualEllPhysicalPeriod432 gaugeHs row η)
     (hA:ActualEllPhysicalTubeAnalytic432 gaugeHs row w C):
     ActualOrdinaryEllCoverAbsSummable432 gaugeHs row:=by
   apply actualOrdinaryEllAbsFromActualAnalytic432 gaugeHs row η C hη hC hper
@@ -136,7 +151,7 @@ theorem actualOrdinaryEllAbsFromTube432
     (actualEllPartialIntegrableFromTube432 gaugeHs row η w C hη.le hw hA)
   intro z a b p hp
   rw [←actualEllPartialFullPoint432 η z p]
-  exact hA.2 _ (actualEllPartialPointTube432 η w hη.le hw z Finset.univ p) a b
+  exact hA.2 _ (actualEllPartialPointTube432 η w hη.le hw z Finset.univ p hp) a b
 
 end Step17Source.Occupied.Marked
 #print axioms Step17Source.Occupied.Marked.actualOrdinaryEllAbsFromTube432
