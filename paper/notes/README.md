@@ -77,3 +77,8 @@ The [two-page proof](flux-source.tex) follows the physical Haar lift, five-curre
 ## Actual vacuum energy and the selection of the bare trajectory
 
 The [two-page proof](vacuum-selection.tex) presents the fixed-family local stress and weighted trace identity, actual first mixed trace contact, A/P quotient derivative, uniform deficit estimate and selected period sequence yielding zero physical vacuum energy. Compile with [the wrapper](vacuum-selection-check.tex). The complete joined source proof and review are archived in [#2263](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2263). Insert the selection before any increasing-schedule comparison.
+
+
+## Actual Gaussian free reference
+
+The [two-page proof](free-Gaussian-reference.tex) constructs the literal separated Gaussian functional from the full-symbol kernel, physical Fourier-Laplace modes, finite OS Fock Gram, weighted heat and unique vacuum, and the detecting zero-integral test. Compile with [the wrapper](free-Gaussian-reference-check.tex). The concrete source and isolated native certificates appear in [#2266](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2266). The complete native registration remains in progress.
