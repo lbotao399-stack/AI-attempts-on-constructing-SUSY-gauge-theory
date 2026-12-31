@@ -1236,7 +1236,7 @@ Reproduction and audit of the October and November 2026 manuscripts of OpenAI.
 | [`author_step05_isolated_primitive_variable_m_20261231`](author_step05_isolated_primitive_variable_m_20261231) | 3 | Deterministic actual first protected principal weighted norm: pre-next-ratio receiver |  |
 | [`continuum_20261123`](continuum_20261123) | 28 | The four-dimensional N=1 SU(2) continuum problem | #4 |
 | [`continuum_20261124`](continuum_20261124) | 14 | Positive transfer and gauge-background locality |  |
-| [`gap_average_432_20261231`](gap_average_432_20261231) | 51 | The mass gap from estimates on the average, in Lean 4.32 |  |
+| [`gap_average_432_20261231`](gap_average_432_20261231) | 54 | The mass gap from estimates on the average, in Lean 4.32 |  |
 | [`gap_from_target_20261230`](gap_from_target_20261230) | 5 | From the theory of `Paper.SuperYangMills` to the mass gap: what has to be added |  |
 | [`gap_from_target_432_20261230`](gap_from_target_432_20261230) | 146 | One family of sectors for `Paper.SuperYangMills` and the mass gap, in Lean 4.32 |  |
 | [`gap_theorem_432_20261230`](gap_theorem_432_20261230) | 1428 | The mass gap theorem in Lean 4.32 |  |
@@ -1262,7 +1262,7 @@ Reproduction and audit of the October and November 2026 manuscripts of OpenAI.
 | [`target_product_bridge_20261231`](target_product_bridge_20261231) | 10 | Step 16 in Lean: Product-inputs bridge for #2474 (arbitrary schedules, MarkedOrders, bare centred derivative) |  |
 | [`target_product_periods_20261231`](target_product_periods_20261231) | 57 | Step 16. Shared cutoff depths and compensated marked limits across periods |  |
 | [`target_product_readings_20261231`](target_product_readings_20261231) | 68 | Step 16. From ordered products to joint tests |  |
-| [`target_reconstruction_20261230`](target_reconstruction_20261230) | 919 | Closed statements for Steps 17, 19–22, 28 and 30 of `Paper.SuperYangMills` (Lean 4.32) |  |
+| [`target_reconstruction_20261230`](target_reconstruction_20261230) | 1000 | Closed statements for Steps 17, 19–22, 28 and 30 of `Paper.SuperYangMills` (Lean 4.32) |  |
 | [`target_uniform_order_20261231`](target_uniform_order_20261231) | 73 | Step 16. From finite lattice readings to the joint-test limit |  |
 | [`target_ward_calibration_20261231`](target_ward_calibration_20261231) | 160 | Packet 227 Ward, calibration, and analytic modules in Lean 4.32 (36 modules; 39/39 complete) |  |
 | [`target_ward_calibration_independent_source_audit_20261231`](target_ward_calibration_independent_source_audit_20261231) | 1 | Independent exact source audit PR #2617, head 6cd7f23809f917e1946c21838092a5fa36e81809 |  |

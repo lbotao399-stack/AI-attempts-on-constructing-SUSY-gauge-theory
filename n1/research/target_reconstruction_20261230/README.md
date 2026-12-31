@@ -39,9 +39,11 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `FromOneSite`, `Difference` (`Statements/OneSite.lean`) | a field at one site gives fields at all sites, in exactly one way; a lattice difference of a field is a difference of the test function | 14 | `TargetReconstruction/OneSite/` |
 | `LimitsFromBounds`, `RootFromBounds` (`Statements/LimitsFromBounds.lean`) | the convergence of all words at the cutoffs and at the periods follows from bounds, along subsequences; `Paper.SuperYangMills` from `BoundInputs`, which asks for no limit; the bounds and the laws of the limits are inputs | 14, 15 | `TargetReconstruction/LimitsFromBounds.lean` |
 | `TurnExpectation`, `RotationFromDefect`, `DefectAtSites`, `TargetDefect` (`Statements/TurnDefect.lean`) | on the lattice of `Paper.Target` the right angles hold in the limit if words with one defect tend to zero; the defect of the target fields is explicit; the estimate stays open | 17 | `TargetReconstruction/TurnDefect.lean` |
-| `PositiveFromTwo`, `PositiveFromApproximate` (`Statements/Auxiliary.lean`) | the clause `positive` at a fixed period from the exact positivity of a second integral (`AuxiliaryPositive`) and the comparison with it (`Compared`); both stay hypotheses | 5, 18 | `TargetReconstruction/Auxiliary/Two.lean`, `Limit.lean` |
+| `PositiveFromTwo`, `PositiveFromApproximate` (`Statements/Auxiliary.lean`) | the clause `positive` at a fixed period from the exact positivity of a second integral (`AuxiliaryPositive`) and the comparison with it (`Compared`), which stays a hypothesis | 5, 18 | `TargetReconstruction/Auxiliary/Two.lean`, `Limit.lean` |
+| `AuxiliaryPositive` (`Statements/Auxiliary.lean`) | the second integral is reflection positive, at every coupling, on every lattice with an even number of sites in each direction | 5, the exact part only | `TargetReconstruction/Auxiliary/Positive.lean` |
 | `rotation_of_reference`, `rotation_of_whole`, `rotation_iff` (no separate statement file) | the right angles hold in the limit if whole words have the same limits as words of local fields that turn exactly; the comparison stays open | 17 | `TargetReconstruction/WholeWords.lean` |
 | `ConservedFromBreaking`, `ConservedFromPeriods`, `CurrentReadFromRows` (`Statements/ConservedFromBreaking.lean`) | the supercurrent of the limit is conserved if the breaking term of the lattice identity, summed against test functions, vanishes beside other fields; that estimate stays open | 24–26(a) | `TargetReconstruction/ConservedFromBreaking.lean` |
+| `WordsFromFields`, `ReflectionFromWords` (`Statements/ComparedWords.lean`) | a weaker form of the comparison is enough: one auxiliary observable for each whole word in the half, and one depth for each family of words and each error. The comparison stays a hypothesis | 5, no estimate | `TargetReconstruction/Auxiliary/Words.lean` |
 | `AverageFromRight`, `RootFromRight` (`Statements/RightInputs.lean`) | `Paper.SuperYangMills` follows from inputs with the right angles only and a stress tensor | 17, 19(b), 30(a) | `TargetReconstruction/RightInputs.lean` |
 | `StressFromCurrent`, `RootFromCurrent` (`Statements/CurrentInputs.lean`) | the stress tensor is the variation of the supercurrent; `Paper.SuperYangMills` follows from inputs without a separate stress tensor | 17, 26(a), 27(a) | `TargetReconstruction/CurrentInputs.lean` |
 | `GeneratorOfRot`, `RootFromPeriods` (`Statements/Generator.lean`, `Statements/PeriodicInputs.lean`) | `Paper.SuperYangMills` follows from the correlations at fixed periods and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/Generator.lean`, `TargetReconstruction/PeriodicInputs.lean` |
@@ -62,6 +64,9 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `ReflectionFromComparison`; `RootFromRemaining`, conditional (`Statements/Remaining.lean`) | one list of what is left: the numbers `mix`, `ref`, the two partition functions, and the comparison with the auxiliary integral in place of the clauses `rotation`, `flux.vacuum`, `reflection` | none finished; the closed part of 5, 18 | `TargetReconstruction/Remaining.lean`, `Remaining/Positive.lean` |
 | `Energy.SelectionNoGrowth` (`Statements/EnergySlope.lean`) | closed: cutoffs and periods chosen before the coupling, such that for almost every coupling the energies tend to zero and the deficits stay bounded along a subsequence. Port of #2368 (Guo Shaoyang) | 30(a), the same part | `TargetReconstruction/Energy/Slope/` |
 | `RootFromEnergyNoGrowth` (`Statements/EnergySlope.lean`), conditional | the target from `EnergyInputsNoGrowth`: as `RootFromEnergy`, with one comparison of two adjacent boxes in place of the growth estimate | as above | `TargetReconstruction/EnergyOnLattice.lean` |
+| `Energy.SelectionFloor`; `RootFromFloor`, conditional (`Statements/EnergyFloor.lean`) | the list `CoreInputs` with one clause `floor` in place of `small` and `scalar`: for each retained period and all late cutoffs, one coupling with a lower bound for the magnetic partition function. An exchange: `floor` is an open estimate. Idea and 4.19 proof: Guo Shaoyang (#2545) | 30(a), only the choice of the couplings, periods and cutoffs | `TargetReconstruction/EnergyFloor/` |
+| `Energy.SelectionReal`, `Energy.QuotientSmooth`, `RealAsksNoMore`; `RootFromReal`, conditional (`Statements/EnergyReal.lean`) | the list `FloorInputs` without the clause `coupling`: the bare coupling needs real slopes only, bounded below and above in `rate`. An exchange: `rate`, `size`, `floor` are open estimates. Idea and 4.19 proof: Guo Shaoyang (#2558) | 30(a), only the choice of the couplings, periods and cutoffs | `TargetReconstruction/Energy/Real/` |
+| `Energy.SelectionFamily`, `FamilyAsksNoMore`; `RootFromFamily`, conditional (`Statements/EnergyFamily.lean`) | the list `RealInputs` with a sequence of schedules `l = 0, 1, …` in place of one: the box `i + k` of the schedule `l` and the box `i` of the schedule `l + 1` are one lattice; the constants are common to all `l`, the theory is built on the schedule `0`. An exchange: every estimate stays open | 30(a), only the choice of the couplings, periods and cutoffs | `TargetReconstruction/EnergyFamily.lean`, `Energy/Family/` |
 | `partitionP_nonneg` (`TargetReconstruction/Twisted/Nonneg.lean`) | the partition function with one unit of flux and a periodic gluino is not negative, on every lattice, at every bare coupling and for every cutoff of `Paper.Target` | 3, for the vacuum energy | `TargetReconstruction/Twisted/Nonneg.lean` |
 
 ## Compiling
@@ -654,7 +659,9 @@ To compile: `compile.py` with the module name `TargetReconstruction.BareLabels` 
 
 The clause `positive` of `PeriodicLaws` needs a second integral that is reflection positive at each cutoff. `Statements/Auxiliary.lean` defines it in closed form (`auxIntegral`: `sign H` becomes `tanh (uH/2)`, a mass is added, and the weight gets `det (cosh (uH/2))^(1/2)`) and separates two statements. `AuxiliaryPositive` is exact, for finitely many integrals. `Compared` is the estimate: at a fixed period the correlations of the target and those of the second integral, for given fields `Y`, differ by at most `r t` for all large cutoffs, and `r t → 0`.
 
-Neither is proved here. Upstream has the parts of the first in Lean (`overlap_actual_source_20261231`, Renko6626). The second is in the paper and in upstream's packets 175, 181 and 213, conditionally; it can be expected only at periods whose partition function has a positive limit. The header of the file says why the number of sites of the notes is even.
+The first is proved: `auxiliaryPositive` in `Auxiliary/Positive.lean`. The proof stays in the Grassmann algebra of the target; `Statements/AuxiliarySplit.lean` has its closed parts and the route. The integral over the links uses the reflected splitting of the Haar measure of Renko6626 (`overlap_actual_source_20261231/auxiliary-boundary`; `donors/AuxBoundary` holds copies of six files). Upstream's other route goes through Fock space.
+
+The second is not proved, so Step 5 is not finished. It is in the paper and in upstream's packets 175, 181 and 213, conditionally; it can be expected only at periods whose partition function has a positive limit. The header of the file says why the number of sites of the notes is even.
 
 Proved: `positiveFromTwo` (the two together give the clause `positive`, for an even number of sites at all large cutoffs), `positiveFromApproximate`, and `exists_mirror`, `IsMirror.unique` (there is exactly one adjoint of the Grassmann algebra with the given action on the gluino).
 
@@ -668,7 +675,7 @@ theorem TargetReconstruction.rootFromRemaining : AuxiliaryPositive → Nonempty 
 `RemainingInputs` joins `OpenInputs`, `BareInputs`, `EnergyBoundInputs` and the reduction of reflection positivity in `Statements/Auxiliary.lean`. The header of `Statements/Remaining.lean` has a table of all clauses: in words, the kind, the step, the place in the notes, and what a proof of the clause must not use.
 
 * The root is **conditional**. It changes the form of the inputs; no estimate is proved, and no step is finished by it.
-* `AuxiliaryPositive` (exact positivity of the auxiliary integral at each cutoff) is a hypothesis of the root. Upstream has its parts in Lean.
+* `AuxiliaryPositive` (exact positivity of the auxiliary integral at each cutoff) is a hypothesis of `rootFromRemaining`. It is proved, and `superYangMills_of_remaining` (`Auxiliary/Root.lean`) is the root without it.
 * `reflectionFromComparison` is closed. It is the argument of `positiveFromTwo` for the lattice fields made of raw labels.
 * The clause `comparison` asks that some auxiliary fields exist. As a statement of existence it may be no weaker than reflection positivity; its content is the comparison for the fields of the notes.
 * The clauses after the selection are asked along further subsequences only, as in `EnergyBoundInputs`; the bound in `comparison` is asked for all large depths `t`, with a threshold that may depend on the words (`Compared` asks it for every `t`).
@@ -692,6 +699,72 @@ the period; the orders of the seminorms may not. All other clauses are those of 
 * That theorem uses `Euclidean` for the limit functions, so `Euclidean` is proved here first, in `Products/Euclidean.lean`, from the laws at the periods, the stress tensor and the flux. No bound that is uniform in the period enters there.
 
 To compile: `compile.py` with the module name `TargetReconstruction.ProductInputs` after `OUT`; the paths as for `TurnDefect`.
+
+## `EnergyFloor`: one magnetic reading for each retained period
+
+```lean
+theorem TargetReconstruction.rootFromFloor : AuxiliaryPositive → Nonempty (FloorInputs fun a => a.Products) → Paper.SuperYangMills
+theorem TargetReconstruction.Energy.Floor.selectionFloor : Energy.SelectionFloor
+theorem TargetReconstruction.CoreInputs.floor : CoreInputs Q → FloorInputs Q
+```
+
+`FloorInputs` is `CoreInputs` with one clause `floor` in place of the two clauses `small` and `scalar` of the vacuum energy. The old clauses speak about all couplings of the interval and all cutoffs. `floor` asks for a lower bound of `e^{-u} Z_P` at one coupling, for each
+retained period and all late cutoffs. All other clauses are word for word the same.
+
+* The root is **conditional**, and no step is finished by it. This is an **exchange**: `floor` is an estimate that nobody has proved in Lean, and the only proof on paper that we know goes through the two old clauses. `CoreInputs.floor` shows that the new list asks no more than the old one.
+* The idea and the first proof are Guo Shaoyang's (#2545, Lean 4.19, `n1/research/overlap_first_period_20261231`). `Anchor.lean`, `Common.lean`, `Selection.lean` are a port to the partition functions of this package, with a shift of the cutoffs where the original uses `0 < Z_P`.
+* The limits of the energies exist at the selected periods only. The lists use no others.
+
+To compile: `compile.py` with the module name `TargetReconstruction.EnergyFloor` after `OUT`; the paths as for `TurnDefect`.
+
+## `EnergyReal`: real slopes of the bare coupling only
+
+```lean
+theorem TargetReconstruction.superYangMills_of_real : Nonempty (RealInputs fun a => a.Products) → Paper.SuperYangMills
+theorem TargetReconstruction.rootFromReal : AuxiliaryPositive → Nonempty (RealInputs fun a => a.Products) → Paper.SuperYangMills
+theorem TargetReconstruction.Energy.selectionReal : Energy.SelectionReal
+theorem TargetReconstruction.Energy.quotientSmooth : Energy.QuotientSmooth
+theorem TargetReconstruction.realAsksNoMore : RealAsksNoMore
+```
+
+`RealInputs` is `FloorInputs` without the clause `coupling` (the bare coupling is holomorphic on the complex disk, with one bound of its derivative there). In its place `rate` also bounds the real slope from above. The clause `arrays` is asked along thinner cutoffs, on which the energies converge.
+All other clauses are word for word the same.
+
+* The root is **conditional**, and no step is finished by it. This is an **exchange**: the common bound of the derivative on the complex disk goes, no physical input goes. `rate`, `size` and `floor` stay open estimates, and the only proof of `size` that we know still continues the bare coupling to complex values.
+* `superYangMills_of_real` is `rootFromReal` with the proof of `AuxiliaryPositive` (`Auxiliary/Positive.lean`) put in.
+* `realAsksNoMore` shows that the new list asks no more than `FloorInputs`. `quotientSmooth` (closed) says that `Z_P / Z_A` on a finite lattice is differentiable in the real bare coupling.
+* The idea and the first proof are Guo Shaoyang's (#2558, Lean 4.19, `n1/research/overlap_real_slopes_20261231`). The files of `Energy/Real/` in the namespace `RealSlopes` are a port of that proof; `Fixed.lean`, `Quotient.lean`, `NoMore.lean` connect it to the partition functions of this package. Since `EnergyFamily` exists, `selectionReal` and `rootFromReal` are the case in which all schedules agree.
+
+To compile: `compile.py` with the module name `TargetReconstruction.EnergyReal` after `OUT`; the paths as for `TurnDefect`.
+
+## `EnergyFamily`: a sequence of schedules
+
+```lean
+theorem TargetReconstruction.rootFromFamily : Nonempty (FamilyInputs fun a => a.Products) → Paper.SuperYangMills
+theorem TargetReconstruction.Energy.selectionFamily : Energy.SelectionFamily
+theorem TargetReconstruction.familyAsksNoMore : FamilyAsksNoMore
+```
+
+`RealInputs` reads one lattice twice within one schedule of couplings: as the box `i + k` at the depth `N` and as the box `i` at the depth `N + K`. This fits a constant ratio of the steps. In the article of #2574 (`proofs/matter/energy.md`) the ratio grows, and the second reading belongs to a shifted schedule. `FamilyInputs` therefore has a sequence of schedules `l = 0, 1, …` and reads the lattice once in the schedule `l` and once in the schedule `l + 1`.
+
+* The root is **conditional**, and no step is finished by it. This is an **exchange**: no estimate goes. `size`, `floor`, `rate`, `twist`, `shift`, `sign` are asked for all schedules (`size`, `floor`, `rate` with constants common to all `l`; `twist`, `sign` for each `l` separately); `weak`, `even` and `arrays` concern the schedule `0` only.
+* `familyAsksNoMore` shows that the new list asks no more than `RealInputs`: one schedule is a family that does not depend on `l`.
+* The proof is the one of `selectionReal` (after Guo Shaoyang, #2558). Only the transfer from the box `i + k` to the box `i` changes: `Energy/Family/Tail.lean` and `Transfer.lean` go from `l` to `l + 1`, for all late cutoffs. A proof of `sign`, `floor`, `rate` or `arrays` must not use this selection.
+
+To compile: `compile.py` with the module name `TargetReconstruction.EnergyFamily` after `OUT`; the paths as for `TurnDefect`.
+
+## `AuxiliaryTwist`: the finite inequality for the flux
+
+```lean
+theorem TargetReconstruction.auxiliaryTwist : AuxiliaryTwist   -- |auxiliaryP N c β u m| ≤ auxiliaryA N c β u m
+theorem TargetReconstruction.Energy.twistFromTwo : Energy.TwistFromTwo
+```
+
+* `auxiliaryTwist` (`Twisted/Positive.lean`) is **closed**: for every even `N`, every cutoff `c`, all real `β`, `m` and `u ≥ 0`, the auxiliary partition function with one sign `-1` at a plaquette of each `(0,1)` plane and with the periodic gluino is bounded by the one without flux and with the gluino antiperiodic in the time direction. It is the twisted form of `auxiliaryPositive`.
+* The proof (nodes in `Statements/AuxiliaryTwistSplit.lean`, composition in `Twisted/Compose.lean`) is Cauchy-Schwarz for the reflection of the time axis, once for each axis. One exchange of axes brings the flux into a plane that contains the time axis; the first step removes it, and the later exchanges have only one sign for each axis.
+* It is **not** the clause `twist` of the list. That clause compares the partition functions of `Paper.Target` itself and follows by `TwistFromTwo` from this inequality and `Energy.TwistCompared`, which is an **estimate and stays open**. No step is finished.
+
+To compile: `compile.py` with the module name `TargetReconstruction.Twisted.Positive` after `OUT`; the paths as for `TurnDefect`.
 
 ### Sector identities connector, independent replay (31 December 2026)
 

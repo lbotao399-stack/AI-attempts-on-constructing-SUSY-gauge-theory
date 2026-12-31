@@ -12,9 +12,13 @@ all times. Step 5 compares it with a second integral that has it exactly. This f
 The gauge coupling `β' t n` of the second integral is another one, since `u` changes it; it may depend on the comparison `t`, like `u` and `m`.
 
 **The exact part** (`AuxiliaryPositive`). The number of sites in each direction is even. The reflection is `t ↦ -t` on the lattice of the links, so `x₃ ↦ -1 - x₃` on the sites of the gluino. No gluino site lies on its two planes, and no plaquette crosses them; so the
-cutoff function `c` need not be of positive type. The adjoint of the gluino has the spin matrix `-(C γ₃)`, as in `Paper.conjugation`. **This is a statement about finitely many integrals, and it is not proved here.** Upstream has its parts:
+cutoff function `c` need not be of positive type. The adjoint of the gluino has the spin matrix `-(C γ₃)`, as in `Paper.conjugation`. **This is a statement about finitely many integrals. It is proved in `Auxiliary/Positive.lean`** (`auxiliaryPositive`), without Fock space. Upstream has the parts of another route:
 `integral_reflected_split` (the links) and `midpoint_complex_psd` (the gluino) are proved in Lean, in `overlap_actual_source_20261231/{auxiliary-boundary,auxiliary-midpoint}`; the assembly `actualAuxMarkedFiniteGram`, with the evolution in the
 exterior algebra in place of the closed form, is a draft in `native_referee_source_packet187_20261231`.
+
+**The mass.** `m` is an additive mass: `m + (1 + γ₅ tanh (uH/2))/2`. It is not the centered mass of the fit in upstream's notes. By `actual-centered-heat-affine-additive-Pf-contact-reflection.md` a centered mass `m_c` belongs to the additive mass
+`m_c/(1 - m_c)`, and the heat time is `u = 2s`; what remains is a constant without fields, which cancels in the quotient, and a contact map on the fields. `AuxiliaryPositive` holds for every real additive mass. In `Compared` the mass, `u` and the fields `Y` are free,
+so the contact map (the scaling of the gluino and the constant in the local bilinear) belongs into `Y`.
 
 **The part that has to be estimated** (`Compared`). The correlations of the target, at a fixed period, for each finite family of words in the half `-d/2 < x₃ < 0`, differ from those of the auxiliary integral by at most `r t` for all large cutoffs, where `r t → 0`. The first word stands
 reflected on the left. The fields in the auxiliary integral (`Y t n`) may be other lattice fields: with another renormalization, or read on a coarser lattice that belongs to `t`. **The order of the two limits is the one of upstream's argument**: at a fixed `t` the cutoff
@@ -96,7 +100,7 @@ structure InPast {N : ℕ+} (X : GaugeField (N*2) → Grassmann N) : Prop where
 
 /-! ## The statements -/
 
-/-- **The exact part of Step 5**: the auxiliary integral is reflection positive, for each even number of sites, each cutoff function, each coupling, each `u ≥ 0` and each real mass, for observables of both parities. Not proved here. -/
+/-- **The exact part of Step 5**: the auxiliary integral is reflection positive, for each even number of sites, each cutoff function, each coupling, each `u ≥ 0` and each real mass, for observables of both parities. Proved in `Auxiliary/Positive.lean`. -/
 def AuxiliaryPositive : Prop :=
   ∀ (N : ℕ+) (β : ℝ) (c : SU2 → ℝ) (u m : ℝ), Even N.val → IsCutoff c → 0 ≤ u → ∀ θ : Grassmann N → Grassmann N, IsMirror θ →
     ∀ (k : ℕ) (X : Fin k → GaugeField (N*2) → Grassmann N), (∀ i, InPast (X i)) →
