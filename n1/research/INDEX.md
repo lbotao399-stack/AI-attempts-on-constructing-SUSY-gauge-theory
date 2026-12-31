@@ -87,8 +87,8 @@ Limits and actual Hardy sources (D), current and contacts (E), source assays (NP
 | [`dot_actual_old_later_inherited_assignment_locality_sources_20261231`](dot_actual_old_later_inherited_assignment_locality_sources_20261231) | 7 | Subsequent actual inherited assignment locality and one reverse used read |  |
 | [`dot_actual_old_many_group_failed_seed_price_20261231`](dot_actual_old_many_group_failed_seed_price_20261231) | 3 | Actual old many-group raw failure price, true support traversal, and same-W all-depth scalar ledger |  |
 | [`dot_actual_old_map_crosswalk_xi_geometry_20261231`](dot_actual_old_map_crosswalk_xi_geometry_20261231) | 5 | Step05 final source receipt (source-only; no new score) |  |
-| [`dot_actual_old_normalized_source_and_author_bare_phase_20270101`](dot_actual_old_normalized_source_and_author_bare_phase_20270101) | 59 | Actual old local normalized source and author bare phase comparison |  |
-| [`dot_actual_old_orientation_same_used_and_owner_sources_20261231`](dot_actual_old_orientation_same_used_and_owner_sources_20261231) | 87 | Actual old source orientation, same-used signed Delta and owner suppliers |  |
+| [`dot_actual_old_normalized_source_and_author_bare_phase_20270101`](dot_actual_old_normalized_source_and_author_bare_phase_20270101) | 72 | Actual old local normalized source and author bare phase comparison |  |
+| [`dot_actual_old_orientation_same_used_and_owner_sources_20261231`](dot_actual_old_orientation_same_used_and_owner_sources_20261231) | 103 | Actual old source orientation, same-used signed Delta and owner suppliers |  |
 | [`dot_actual_old_same_history_reference_derivatives_cumulant_sources_20261231`](dot_actual_old_same_history_reference_derivatives_cumulant_sources_20261231) | 9 | Actual old filled-cell reference independence and stable volume open-run law (Limits §§3–4) |  |
 | [`dot_actual_ordinary_A0_stationarity_analytic_sources_20261231`](dot_actual_ordinary_A0_stationarity_analytic_sources_20261231) | 23 | Actual fixed-history A0 physical source delta (source-only) |  |
 | [`dot_actual_ordinary_before_L_physical_complex_inverse_sources_20261231`](dot_actual_ordinary_before_L_physical_complex_inverse_sources_20261231) | 27 | Actual analytic completed Q form and before-L relative inverse (physical alias normalization) |  |
@@ -97,9 +97,9 @@ Limits and actual Hardy sources (D), current and contacts (E), source assays (NP
 | [`dot_actual_ordinary_contact_hidden_pressure_and_bloch_sources_20261231`](dot_actual_ordinary_contact_hidden_pressure_and_bloch_sources_20261231) | 4 | Actual U19 ordinary native raw stencil contact-triangular start and coefficient bound |  |
 | [`dot_actual_ordinary_gauge_completion_20261231`](dot_actual_ordinary_gauge_completion_20261231) | 11 | Actual ordinary qR=0 and L0R=Gsite source manifest |  |
 | [`dot_actual_ordinary_residue_real_weighted_completion_sources_20261231`](dot_actual_ordinary_residue_real_weighted_completion_sources_20261231) | 32 | Before-L completion: physical X0 residue occurrence transfer and exact real quotient lower |  |
-| [`dot_actual_original_frame_hclose_sources_20261231`](dot_actual_original_frame_hclose_sources_20261231) | 36 | January 1 local source intake |  |
-| [`dot_actual_original_sharp_scalar_and_reverse_likelihood_20261231`](dot_actual_original_sharp_scalar_and_reverse_likelihood_20261231) | 74 | Original U01 sharp cutoff, actual old startup, and reverse source packet |  |
-| [`dot_actual_original_typed_test_seed_incidence_20261231`](dot_actual_original_typed_test_seed_incidence_20261231) | 152 | Actual first marked and regular scalar delta sources |  |
+| [`dot_actual_original_frame_hclose_sources_20261231`](dot_actual_original_frame_hclose_sources_20261231) | 67 | January 1 local source intake |  |
+| [`dot_actual_original_sharp_scalar_and_reverse_likelihood_20261231`](dot_actual_original_sharp_scalar_and_reverse_likelihood_20261231) | 98 | Original U01 sharp cutoff, actual old startup, and reverse source packet |  |
+| [`dot_actual_original_typed_test_seed_incidence_20261231`](dot_actual_original_typed_test_seed_incidence_20261231) | 192 | January 1 source-only intake 11 |  |
 | [`dot_actual_periodic_gauge_plane_native_receipt_20261231`](dot_actual_periodic_gauge_plane_native_receipt_20261231) | 6 | Native exact periodic gauge plane Taylor |  |
 | [`dot_actual_permitted_generated_forest_20261231`](dot_actual_permitted_generated_forest_20261231) | 9 | Actual genuine permitted compound forest generation source manifest (14:21 UTC) |  |
 | [`dot_actual_positive_assignment_graph_delta_sources_20261231`](dot_actual_positive_assignment_graph_delta_sources_20261231) | 14 | Same actual chronological source: complete raw/old/comparison, O/C, Graph/Log numerical differences in one res |  |
@@ -108,7 +108,7 @@ Limits and actual Hardy sources (D), current and contacts (E), source assays (NP
 | [`dot_actual_retained_forest_fine_strength_mark_sources_20261231`](dot_actual_retained_forest_fine_strength_mark_sources_20261231) | 6 | Original selected centered forest and raw crossing source manifest |  |
 | [`dot_actual_selected_reset_special_fee_sources_20261231`](dot_actual_selected_reset_special_fee_sources_20261231) | 3 | Fixed first actual hard-two/soft stationary scalar fee is finite uniformly on admitted periods |  |
 | [`dot_actual_selected_window_determinant_grade_sources_20261231`](dot_actual_selected_window_determinant_grade_sources_20261231) | 2 | Actual old six-row quadratic cancellation on one unchanged selected history |  |
-| [`dot_actual_signed_owner_registered_anchor_and_local_pressure_sources_20261231`](dot_actual_signed_owner_registered_anchor_and_local_pressure_sources_20261231) | 88 | Actual signed physical anchor registration and normalized local pressure sources |  |
+| [`dot_actual_signed_owner_registered_anchor_and_local_pressure_sources_20261231`](dot_actual_signed_owner_registered_anchor_and_local_pressure_sources_20261231) | 105 | Actual signed physical anchor registration and normalized local pressure sources |  |
 | [`dot_actual_sprime_selector_high_profile_audits_20261231`](dot_actual_sprime_selector_high_profile_audits_20261231) | 5 | Exact scoped actual proof-source audits |  |
 | [`dot_actual_step05_display_errata_20261231`](dot_actual_step05_display_errata_20261231) | 3 | Display errata to exact Step05 positive assignment packet #2731 |  |
 | [`dot_actual_strong_box_localized_old_endpoint_20261231`](dot_actual_strong_box_localized_old_endpoint_20261231) | 29 | Actual local multiscale axial source to compact old sharp endpoint bounds |  |
@@ -1340,7 +1340,7 @@ Reproduction and audit of the October and November 2026 manuscripts of OpenAI.
 | [`native_actual_held_chart_six_row_stationary_PASS8_20261231`](native_actual_held_chart_six_row_stationary_PASS8_20261231) | 9 | Native actual held-coordinate chart and stationary coefficient leaves (Lean 4.32, trust=0) |  |
 | [`native_actual_leaf_Haar_cycle_pass8_20261231`](native_actual_leaf_Haar_cycle_pass8_20261231) | 5 | Actual physical SU(2) leaf Haar and cyclic color rotation |  |
 | [`native_actual_one_soft_marked_denominator_20261231`](native_actual_one_soft_marked_denominator_20261231) | 3 | Actual literal one-soft augmented target |  |
-| [`native_actual_ordinary_a0_author_roster_pass_20270101`](native_actual_ordinary_a0_author_roster_pass_20270101) | 11 | Strict native leaf replay: actual ordinary meromorphic expansion, curvature and author pair roster |  |
+| [`native_actual_ordinary_a0_author_roster_pass_20270101`](native_actual_ordinary_a0_author_roster_pass_20270101) | 16 | Strict native leaf replay: actual ordinary meromorphic expansion, curvature and author pair roster |  |
 | [`native_actual_physical_clip_rebind_box_cubic_PASS16_20261231`](native_actual_physical_clip_rebind_box_cubic_PASS16_20261231) | 12 | Native actual physical scalar/clip rebind and variable count |  |
 | [`native_actual_protected_curve_and_physical_presum_PASS9_20261231`](native_actual_protected_curve_and_physical_presum_PASS9_20261231) | 7 | Native actual protected chart derivatives and physical path assignment pre-sum: PASS9 |  |
 | [`native_actual_root_SU2_pair_moment_20261231`](native_actual_root_SU2_pair_moment_20261231) | 3 | Exact SU(2) measured same-root pair moment |  |
