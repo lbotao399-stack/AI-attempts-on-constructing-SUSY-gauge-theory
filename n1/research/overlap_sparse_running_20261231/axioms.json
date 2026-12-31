@@ -1,0 +1,546 @@
+{
+  "SparseRunning.ProbeZero.on_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.anomaly": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.antisymm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.any_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.assemble": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.assemble_charges": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.basic_odd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.belongs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.block_equiv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.blocks_of_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.both": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.boundary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.by_span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.by_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.cancel_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.charpoly_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.classify": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.common_poly": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.compare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.component": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.contained": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.diag_act": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.diagonal_trap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.eq_motion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.exchange": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.excludes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.exclusion_of_act": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.existence_at_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.existence_of_massless_averaged_sparse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.existence_of_massless_sparse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.existence_of_open_averaged_sparse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.existence_of_open_sparse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.final_of_massless_averaged_sparse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.final_of_massless_sparse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.final_of_open_averaged_sparse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.final_of_open_sparse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.finish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.finish_prefix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.first_twenty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.fixed_grid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.from_native": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.from_previous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.high_equiv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.high_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.inside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.interpolate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.invariant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.killed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.lift_open": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.low_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.low_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.lower_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.lpow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.magnetic_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.many_roots": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.multiplet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.names_agree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.native_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.native_of_before": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.obstruction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.of_log": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.of_running": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.of_uniform": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.on_programme": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.one_root": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.open_of_previous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.ordered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.original_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.pass_down": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.phase_injective": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.phase_period": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.priced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.product_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.pulse_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.quadratic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.radius_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.radius_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.rank_dual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.rank_six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.rank_space": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.raw_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.read_id": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.realize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.reconstruct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.recover_blocks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.residues": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.restrict_blocks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.rpow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.sample_waves": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.sampled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.scale_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.separate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.solve_vdm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.spans_low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.successive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.sym_step": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.tabulate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.time_change": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.triangle_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.uniform": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.unit_in": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.upper_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.vanishing": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.vector_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.waves_ode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SparseRunning.zero_of_previous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
