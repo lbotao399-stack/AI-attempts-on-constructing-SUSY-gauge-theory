@@ -1,0 +1,78 @@
+\section*{The current normalization and the stress tensor}
+The target coordinates are $y_\mu=e_\mu x_\mu$, where
+$e=(1,1,1,-1)$; the Euclidean weights in the target flux are
+$w=(-i,-i,-i,1)$. Write
+$\varepsilon=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$.
+The old mixed algebra has coefficient $a>0$ and matrices
+$t^\lambda=(\gamma^\lambda C_o^{-1})_{+,-}$, with
+$C_o=-C_t$. Let $r$ be the selected common-field map and
+$c=\sqrt{2/a}$. The old and target currents are related by
+\[
+ w_\mu J^t_{\mu\alpha}
+   =c e_\mu r(\bar J^o_{\mu\alpha}),\qquad
+ w_\mu (J^t_{\mu\beta})^*
+   =-c e_\mu\varepsilon_{\beta\gamma}r(J^o_{\mu\gamma}).
+\]
+The second identity uses the old reflected vector current and the
+anti-linearity of reflection, in particular $w_\mu/\overline{w_\mu}=-e_\mu$.
+Both identities hold on the common low field space.
+
+The compact shell variation is normalized with the same coefficient:
+\[
+ \delta^t_\alpha=-c\,\bar q^o_\alpha,\qquad
+ (\delta^t_\beta)^{\rm adj}
+   =c\,\varepsilon_{\beta\gamma}q^o_\gamma .
+\]
+Here the adjoint variation is the reflected signed compact shell
+$-\star\delta\star\,\mathrm{par}$, so no reconstruction of an
+adjoint operator is needed for the local identity. The old mixed
+variation and the matrices give
+\[
+ \varepsilon t^\lambda=-e_\lambda w_\lambda(\sigma^\lambda)^T,
+ \qquad
+ \operatorname{tr}((\sigma^\nu)^T\varepsilon t^\lambda)
+ =-2e_\lambda w_\lambda\delta^{\nu\lambda}.
+\]
+In particular, the target mixed variation has coefficient $2$,
+since $c^2a=2$, with target derivative
+$\partial_{y_\lambda}=e_\lambda\partial_{x_\lambda}$.
+
+The target tensor is
+\[
+ \mathcal V_{\mu\nu}=
+ \frac{w_\mu}{8w_\nu}
+ \sum_{\alpha,\beta}\sigma^\nu_{\beta\alpha}
+ \left((\delta^t_\beta)^{\rm adj}J^t_{\mu\alpha}
+        +\delta^t_\alpha(J^t_{\mu\beta})^*\right).
+\]
+Inserting the two current identities and the shell variations gives
+\[
+ \mathcal V_{\mu\nu}
+ =-\frac{e_\mu e_\nu}{2a}\,
+    r(T^o_{\mu\nu}+\widetilde T^o_{\mu\nu})
+ =-e_\mu e_\nu\,
+    r\left(\Theta^o_{\mu\nu}+\frac{\varsigma}{4}C^o_{3,\mu\nu}\right).
+\]
+The last identity is the original mixed-current equation (Algebra
+(19)), with the centered zero-energy field choice. The two $C_1$
+terms cancel in the sum. The remaining $C_3$ term is antisymmetric,
+so the symmetric part of $\mathcal V$ is precisely the old stress
+tensor in target coordinates:
+\[
+ \Theta^t_{\mu\nu}
+ =-e_\mu e_\nu\,r(\Theta^o_{\mu\nu}).
+\]
+Writing $C^o_{3,\mu\nu}=\epsilon_{\mu\nu\rho\sigma}
+\partial_{x_\rho}R^o_\sigma$, the time reflection reverses orientation,
+$e_\mu e_\nu e_\rho e_\sigma=-1$ for distinct indices. Consequently
+\[
+ \mathcal V_{\mu\nu}-\mathcal V_{\nu\mu}
+ =\epsilon_{\mu\nu\rho\sigma}\partial_{y_\rho}R^t_\sigma,
+ \qquad R^t_\sigma=\frac{\varsigma}{2}e_\sigma r(R^o_\sigma).
+\]
+The source of the point angular relation is therefore the same old
+stress used in the momentum identity. These equations apply to the
+selected common low fields in separated joint words and their
+centered quotient. The passage to all labels uses the lower-label
+approximation and momentum identities, rather than an independent
+stress normalization.
