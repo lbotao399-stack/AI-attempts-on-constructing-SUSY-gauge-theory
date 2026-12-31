@@ -1057,6 +1057,104 @@ open ChargeLimit.Physical
 #check ChargeLimit.Sector.strength_pair
 #check ChargeLimit.Sector.Respects.ordered
 #check ChargeLimit.Sector.pure_limit
+#check ChargeLimit.LatticeWard.variation_sum
+#check ChargeLimit.LatticeWard.strength
+#check ChargeLimit.LatticeWard.one_site
+#check ChargeLimit.LatticeWard.product
+#check ChargeLimit.LatticeWard.away
+#check ChargeLimit.LatticeWard.marked_tame
+#check ChargeLimit.LatticeWard.contact_sum
+#check ChargeLimit.LatticeWard.profile_contacts
+#check ChargeLimit.LatticeWard.change
+#check ChargeLimit.LatticeWard.response_identity
+#check ChargeLimit.LatticeWard.balance
+#check ChargeLimit.LatticeWard.summation
+#check ChargeLimit.LatticeWard.ward
+#check ChargeLimit.LatticeWard.constant
+#check ChargeLimit.LatticeWard.disjoint
+#check ChargeLimit.LatticeWard.probe_zero
+#check ChargeLimit.LatticeWard.pair_coupled
+#check ChargeLimit.LatticeWard.flux_jump
+#check ChargeLimit.LatticeWard.joint
+#check ChargeLimit.LatticeWard.common_panel
+#check ChargeLimit.LatticeWard.small_shift
+#check ChargeLimit.LatticeWard.secant_limit
+#check ChargeLimit.LatticeWard.moving_error
+#check ChargeLimit.LatticeWard.moving
+#check ChargeLimit.LatticeWard.sample_shift
+#check ChargeLimit.LatticeWard.edge_limit
+#check ChargeLimit.LatticeWard.breaking_limit
+#check ChargeLimit.LatticeWard.breaking_iff
+#check ChargeLimit.LatticeWard.at_order
+#check ChargeLimit.LatticeWard.diff_box
+#check ChargeLimit.LatticeWard.derivative_probe
+#check ChargeLimit.LatticeWard.sample_diff
+#check ChargeLimit.LatticeWard.response_node
+#check ChargeLimit.LatticeWard.at_height
+#check ChargeLimit.LatticeWard.gradient
+#check ChargeLimit.LatticeWard.boundary
+#check ChargeLimit.LatticeWard.wick_current
+#check ChargeLimit.LatticeWard.recover_height
+#check ChargeLimit.LatticeWard.height_limit
+#check ChargeLimit.LatticeWard.amplitude_eq
+#check ChargeLimit.LatticeWard.pairing_eq
+#check ChargeLimit.LatticeWard.square_eq
+#check ChargeLimit.LatticeWard.square_norm
+#check ChargeLimit.LatticeWard.detect
+#check ChargeLimit.LatticeWard.character
+#check ChargeLimit.LatticeWard.square_agrees
+#check ChargeLimit.LatticeWard.original_iff
+#check ChargeLimit.LatticeWard.from_original
+#check ChargeLimit.LatticeWard.phase_translate
+#check ChargeLimit.LatticeWard.differentiated_wave
+#check ChargeLimit.LatticeWard.wave_derivative
+#check ChargeLimit.LatticeWard.shifted_derivative
+#check ChargeLimit.LatticeWard.centered
+#check ChargeLimit.LatticeWard.wave_across
+#check ChargeLimit.LatticeWard.mixed_limit
+#check ChargeLimit.LatticeWard.mixed_zero
+#check ChargeLimit.LatticeWard.score_limit
+#check ChargeLimit.LatticeWard.score_nonneg
+#check ChargeLimit.LatticeWard.reflection_inequality
+#check ChargeLimit.LatticeWard.splitProbe
+#check ChargeLimit.LatticeWard.score_mean
+#check ChargeLimit.LatticeWard.no_cancellation
+#check ChargeLimit.LatticeWard.mean_nonneg
+#check ChargeLimit.LatticeWard.reflected
+#check ChargeLimit.LatticeWard.reflected_mean
+#check ChargeLimit.LatticeWard.signal_limit
+#check ChargeLimit.LatticeWard.test_one
+#check ChargeLimit.LatticeWard.test_iff
+#check ChargeLimit.LatticeWard.aggregate_law
+#check ChargeLimit.LatticeWard.promote
+#check ChargeLimit.LatticeWard.word_test
+#check ChargeLimit.LatticeWard.lift_residual
+#check ChargeLimit.LatticeWard.heat_iff
+#check ChargeLimit.LatticeWard.empty_mean
+#check ChargeLimit.LatticeWard.singles
+#check ChargeLimit.LatticeWard.unit_all
+#check ChargeLimit.LatticeWard.quiet_iff
+#check ChargeLimit.LatticeWard.first_iff
+#check ChargeLimit.Heat.Assembly.microscopic_iff
+#check ChargeLimit.Heat.Assembly.Microscopic.any_curve
+#check ChargeLimit.Heat.Assembly.micro_iff
+#check ChargeLimit.Heat.Assembly.MicroTrials.realized_ae
+#check ChargeLimit.Heat.Assembly.MicroTrials.construct
+#check ChargeLimit.LatticeWard.joint_zero
+#check ChargeLimit.LatticeWard.cut_sum
+#check ChargeLimit.LatticeWard.hierarchy
+#check ChargeLimit.LatticeWard.two_point_iff
+#check ChargeLimit.LatticeWard.averaged_hierarchy
+#check ChargeLimit.LatticeWard.averaged_iff
+#check ChargeLimit.LatticeWard.original_mean
+#check ChargeLimit.LatticeWard.higher
+#check ChargeLimit.LatticeWard.law_iff
+#check ChargeLimit.LatticeWard.all_orders
+#check ChargeLimit.LatticeWard.recover
+#check ChargeLimit.LatticeWard.pass
+#check ChargeLimit.LatticeWard.probe_zero
+#check ChargeLimit.LatticeWard.breaking_at
+#check ChargeLimit.LatticeWard.divergence_at
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -2097,6 +2195,104 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Sector.strength_pair
 #print axioms ChargeLimit.Sector.Respects.ordered
 #print axioms ChargeLimit.Sector.pure_limit
+#print axioms ChargeLimit.LatticeWard.variation_sum
+#print axioms ChargeLimit.LatticeWard.strength
+#print axioms ChargeLimit.LatticeWard.one_site
+#print axioms ChargeLimit.LatticeWard.product
+#print axioms ChargeLimit.LatticeWard.away
+#print axioms ChargeLimit.LatticeWard.marked_tame
+#print axioms ChargeLimit.LatticeWard.contact_sum
+#print axioms ChargeLimit.LatticeWard.profile_contacts
+#print axioms ChargeLimit.LatticeWard.change
+#print axioms ChargeLimit.LatticeWard.response_identity
+#print axioms ChargeLimit.LatticeWard.balance
+#print axioms ChargeLimit.LatticeWard.summation
+#print axioms ChargeLimit.LatticeWard.ward
+#print axioms ChargeLimit.LatticeWard.constant
+#print axioms ChargeLimit.LatticeWard.disjoint
+#print axioms ChargeLimit.LatticeWard.probe_zero
+#print axioms ChargeLimit.LatticeWard.pair_coupled
+#print axioms ChargeLimit.LatticeWard.flux_jump
+#print axioms ChargeLimit.LatticeWard.joint
+#print axioms ChargeLimit.LatticeWard.common_panel
+#print axioms ChargeLimit.LatticeWard.small_shift
+#print axioms ChargeLimit.LatticeWard.secant_limit
+#print axioms ChargeLimit.LatticeWard.moving_error
+#print axioms ChargeLimit.LatticeWard.moving
+#print axioms ChargeLimit.LatticeWard.sample_shift
+#print axioms ChargeLimit.LatticeWard.edge_limit
+#print axioms ChargeLimit.LatticeWard.breaking_limit
+#print axioms ChargeLimit.LatticeWard.breaking_iff
+#print axioms ChargeLimit.LatticeWard.at_order
+#print axioms ChargeLimit.LatticeWard.diff_box
+#print axioms ChargeLimit.LatticeWard.derivative_probe
+#print axioms ChargeLimit.LatticeWard.sample_diff
+#print axioms ChargeLimit.LatticeWard.response_node
+#print axioms ChargeLimit.LatticeWard.at_height
+#print axioms ChargeLimit.LatticeWard.gradient
+#print axioms ChargeLimit.LatticeWard.boundary
+#print axioms ChargeLimit.LatticeWard.wick_current
+#print axioms ChargeLimit.LatticeWard.recover_height
+#print axioms ChargeLimit.LatticeWard.height_limit
+#print axioms ChargeLimit.LatticeWard.amplitude_eq
+#print axioms ChargeLimit.LatticeWard.pairing_eq
+#print axioms ChargeLimit.LatticeWard.square_eq
+#print axioms ChargeLimit.LatticeWard.square_norm
+#print axioms ChargeLimit.LatticeWard.detect
+#print axioms ChargeLimit.LatticeWard.character
+#print axioms ChargeLimit.LatticeWard.square_agrees
+#print axioms ChargeLimit.LatticeWard.original_iff
+#print axioms ChargeLimit.LatticeWard.from_original
+#print axioms ChargeLimit.LatticeWard.phase_translate
+#print axioms ChargeLimit.LatticeWard.differentiated_wave
+#print axioms ChargeLimit.LatticeWard.wave_derivative
+#print axioms ChargeLimit.LatticeWard.shifted_derivative
+#print axioms ChargeLimit.LatticeWard.centered
+#print axioms ChargeLimit.LatticeWard.wave_across
+#print axioms ChargeLimit.LatticeWard.mixed_limit
+#print axioms ChargeLimit.LatticeWard.mixed_zero
+#print axioms ChargeLimit.LatticeWard.score_limit
+#print axioms ChargeLimit.LatticeWard.score_nonneg
+#print axioms ChargeLimit.LatticeWard.reflection_inequality
+#print axioms ChargeLimit.LatticeWard.splitProbe
+#print axioms ChargeLimit.LatticeWard.score_mean
+#print axioms ChargeLimit.LatticeWard.no_cancellation
+#print axioms ChargeLimit.LatticeWard.mean_nonneg
+#print axioms ChargeLimit.LatticeWard.reflected
+#print axioms ChargeLimit.LatticeWard.reflected_mean
+#print axioms ChargeLimit.LatticeWard.signal_limit
+#print axioms ChargeLimit.LatticeWard.test_one
+#print axioms ChargeLimit.LatticeWard.test_iff
+#print axioms ChargeLimit.LatticeWard.aggregate_law
+#print axioms ChargeLimit.LatticeWard.promote
+#print axioms ChargeLimit.LatticeWard.word_test
+#print axioms ChargeLimit.LatticeWard.lift_residual
+#print axioms ChargeLimit.LatticeWard.heat_iff
+#print axioms ChargeLimit.LatticeWard.empty_mean
+#print axioms ChargeLimit.LatticeWard.singles
+#print axioms ChargeLimit.LatticeWard.unit_all
+#print axioms ChargeLimit.LatticeWard.quiet_iff
+#print axioms ChargeLimit.LatticeWard.first_iff
+#print axioms ChargeLimit.Heat.Assembly.microscopic_iff
+#print axioms ChargeLimit.Heat.Assembly.Microscopic.any_curve
+#print axioms ChargeLimit.Heat.Assembly.micro_iff
+#print axioms ChargeLimit.Heat.Assembly.MicroTrials.realized_ae
+#print axioms ChargeLimit.Heat.Assembly.MicroTrials.construct
+#print axioms ChargeLimit.LatticeWard.joint_zero
+#print axioms ChargeLimit.LatticeWard.cut_sum
+#print axioms ChargeLimit.LatticeWard.hierarchy
+#print axioms ChargeLimit.LatticeWard.two_point_iff
+#print axioms ChargeLimit.LatticeWard.averaged_hierarchy
+#print axioms ChargeLimit.LatticeWard.averaged_iff
+#print axioms ChargeLimit.LatticeWard.original_mean
+#print axioms ChargeLimit.LatticeWard.higher
+#print axioms ChargeLimit.LatticeWard.law_iff
+#print axioms ChargeLimit.LatticeWard.all_orders
+#print axioms ChargeLimit.LatticeWard.recover
+#print axioms ChargeLimit.LatticeWard.pass
+#print axioms ChargeLimit.LatticeWard.probe_zero
+#print axioms ChargeLimit.LatticeWard.breaking_at
+#print axioms ChargeLimit.LatticeWard.divergence_at
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -2456,5 +2652,39 @@ run_cmd do
   checkInput env `ChargeLimit.Sector.Implements true
   checkInput env `ChargeLimit.Sector.Stable true
   checkInput env `ChargeLimit.Sector.Respects true
+  checkInput env `ChargeLimit.LatticeWard.Admissible true
+  checkInput env `ChargeLimit.LatticeWard.remainder true
+  checkInput env `ChargeLimit.LatticeWard.contact true
+  checkInput env `ChargeLimit.LatticeWard.failure true
+  checkInput env `ChargeLimit.LatticeWard.Approaches true
+  checkInput env `ChargeLimit.LatticeWard.divergenceTest true
+  checkInput env `ChargeLimit.LatticeWard.ConvergesAt true
+  checkInput env `ChargeLimit.LatticeWard.BoundedAt true
+  checkInput env `ChargeLimit.LatticeWard.Conserves true
+  checkInput env `ChargeLimit.LatticeWard.square true
+  checkInput env `ChargeLimit.LatticeWard.wickRows true
+  checkInput env `ChargeLimit.LatticeWard.Vanishes true
+  checkInput env `ChargeLimit.LatticeWard.TwoPoint true
+  checkInput env `ChargeLimit.LatticeWard.mixed true
+  checkInput env `ChargeLimit.LatticeWard.score true
+  checkInput env `ChargeLimit.LatticeWard.readAt true
+  checkInput env `ChargeLimit.LatticeWard.Silent true
+  checkInput env `ChargeLimit.LatticeWard.Small true
+  checkInput env `ChargeLimit.LatticeWard.signal true
+  checkInput env `ChargeLimit.LatticeWard.Recurrent true
+  checkInput env `ChargeLimit.LatticeWard.OnVacuum true
+  checkInput env `ChargeLimit.LatticeWard.OnWords true
+  checkInput env `ChargeLimit.LatticeWard.EmptyTests true
+  checkInput env `ChargeLimit.LatticeWard.BilinearTest true
+  checkInput env `ChargeLimit.LatticeWard.Quiet true
+  checkInput env `ChargeLimit.Heat.Assembly.Microscopic true
+  checkInput env `ChargeLimit.Heat.Assembly.MicroFit true
+  checkInput env `ChargeLimit.Heat.Assembly.MicroTrials true
+  checkInput env `ChargeLimit.LatticeWard.atSlot true
+  checkInput env `ChargeLimit.LatticeWard.Restored true
+  checkInput env `ChargeLimit.LatticeWard.signedRow true
+  checkInput env `ChargeLimit.LatticeWard.failureAt true
+  checkInput env `ChargeLimit.LatticeWard.sequenceAt true
+  checkInput env `ChargeLimit.LatticeWard.divergenceAt true
 
 end ChargeLimitAudit

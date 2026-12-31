@@ -5,6 +5,8 @@ on the overlap-adjoint route. Li Botao (lbotao399-stack), operator, with OpenAI 
 (GPT-6), proof development and checks. Independent scope review pending.
 See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [the combined construction theorem](CONSTRUCTION.md),
+[the exact finite Ward identity and contact terms](LATTICEWARD.md),
+[a two-point criterion for all separated breakings](BREAKING.md),
 [the exact Haar reduction of the finite integral](REDUCTION.md),
 [absolute bounds for every signed numerator](MINORS.md),
 [an exponential obstruction to pure Wilson comparison](PRESSURE.md),
@@ -65,6 +67,9 @@ The deductive starting point depends on the work available upstream.
 
 | Starting point | Lean entry in `ChargeLimit` | Conclusion |
 |---|---|---|
+| The original action, any parity-preserving mixing and any tame current | [LatticeWard.ward](ChargeLimit/WardProfile.lean) and [joint](ChargeLimit/WardJoint.lean) | Finite identity including coincidences and the exact signed difference formula for any ordered insertion |
+| Ordered two-point convergence to a Wightman average and convergent current rows | [LatticeWard.test_iff](ChargeLimit/WardOneSided.lean), [original_mean](ChargeLimit/WardAll.lean), [all_orders](ChargeLimit/WardRecover.lean) | A one-sided test on the lattice breaking is equivalent to operator conservation almost everywhere. With ordinary limits at all orders it detects all separated breakings |
+| Matched scalar and heat trials with the lattice breaking test on one selected curve and the two bilinear variations on the vacuum | [Heat.Assembly.MicroTrials.construct](ChargeLimit/WardTarget.lean) and [input guide](BREAKING.md) | Recover the full elementary Ward table and the combined construction theorem below |
 | Scalar trials, joint current and Gram measurements, the signed grid, local insertions and the single-current checks | [Heat.Assembly.TrialChecks.realize and construct](ChargeLimit/AssemblyTarget.lean) and [input guide](CONSTRUCTION.md) | A common period sequence and cutoff threshold with a fixed interacting charged law for each schedule, hence the article target |
 | Two-index signed grid and a locally linear candidate table | [Mesh.robust_iff](ChargeLimit/TrackCriterion.lean), [joint_iff](ChargeLimit/TrackOrdered.lean) and [counterexample](ChargeLimit/TrackExample.lean) | Uniform estimates and nested convergence on chosen products are equivalent to one common cutoff threshold above which every cofinal choice works for every ordered test |
 | Analytic trials, matched volumes, measured current sources and finite Ward and Gram tests at bounded deficit | [Period.simultaneous_ae and simultaneous_exists](ChargeLimit/PeriodCommon.lean) and [the full sequence](ChargeLimit/PeriodFull.lean) | One displacement and common periods with zero energy and flux, all the Euclidean Ward identities and the cone. Compact-uniform vanishing survives multiple Gram clusters |

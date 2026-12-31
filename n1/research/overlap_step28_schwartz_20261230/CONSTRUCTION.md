@@ -10,6 +10,19 @@ those inputs for the actual signed gauge theory remains open. In
 particular the theorem is not an existence proof for the required
 lattice estimates.
 
+## Equivalent input using the actual breaking
+
+[`MicroTrials.construct`](ChargeLimit/WardTarget.lean) replaces the
+elementary equations in the last row of the table below. Keep
+the nonzero coefficient $w$, the comparison of currents and the
+other hypotheses. On a single selected curve, it suffices to
+test the [one-sided two-point readings](BREAKING.md) of the
+[original signed breaking](LATTICEWARD.md). For the two bilinear
+actions, use spin index zero and the empty input word. The tests
+on all other word vectors and the divergence equations follow.
+[`micro_iff`](ChargeLimit/WardTarget.lean) proves equivalence
+with the existing input and retains the full conclusion below.
+
 ## Quantifiers of the stronger result
 
 Consider one archive with a fixed cutoff $c$ and entries
