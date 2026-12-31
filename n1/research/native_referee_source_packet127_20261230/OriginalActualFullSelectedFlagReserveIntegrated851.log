@@ -1,0 +1,3 @@
+'XuGap.ActualGeneratedComponentIntegrated851.actualFullSelectedFlagReserveIntegrated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

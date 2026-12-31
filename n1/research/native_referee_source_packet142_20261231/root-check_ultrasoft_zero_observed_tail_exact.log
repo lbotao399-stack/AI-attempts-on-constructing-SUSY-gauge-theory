@@ -1,0 +1,6 @@
+PASS 2 expected odd 7/10 weighted opposite cell 1/40
+PASS 3 expected odd 7/15 weighted opposite cell 3/80
+PASS 5 expected odd 7/25 weighted opposite cell 1/16
+PASS 10 expected odd 7/50 weighted opposite cell 1/8
+PASS 20 expected odd 7/100 weighted opposite cell 1/4
+PASS 100 expected odd 7/500 weighted opposite cell 5/4

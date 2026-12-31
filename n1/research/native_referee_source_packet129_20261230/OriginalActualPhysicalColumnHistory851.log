@@ -1,0 +1,6 @@
+'XuGap.ActualColumnCountertermReentry851.actualPhysicalHistoryOneStep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualColumnCountertermReentry851.actualPhysicalHistoryReentry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,2 @@
+'ActualU08RosterHeightCap432.actualResidualLowLeadingOppZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualU08RosterHeightCap432.actualResidualLowOppReplacement' depends on axioms: [propext, Classical.choice, Quot.sound]

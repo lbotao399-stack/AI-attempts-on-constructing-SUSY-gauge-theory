@@ -1,0 +1,2 @@
+PASS same-chirality curvature covariance all16 entries at e4 in actual gamma/C convention; Wick W+ and J+ scalar colour factors cannot change zero.
+PASS nonzero contraction of actual low-spin projector with unique diagonal-SU2 spin3/2 pairing; e.g. ((0, 0, 1, 1), 4/3)

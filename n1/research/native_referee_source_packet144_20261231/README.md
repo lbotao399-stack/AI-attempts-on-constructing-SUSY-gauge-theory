@@ -1,0 +1,8 @@
+# Referee source packet 144 — actual top/high adjugate energy and free real-form receiver
+
+- For any fixed even old paired subset, the actual accretive overlap covariance and Pfaffian adjugate identify the energy of the **whole** inverse-column vector with its complete-pair-deleted positive cofactor. Odd pair deletion has a signed index mismatch on every admitted history. The resulting same-law energy estimate controls the entire independently resolved top/high and tail/high cell in all chirality channels with no adaptive spectral projector donor or small old Gram assumption. Independent mathematical review B7 accepts the actual U13 source; B7's raw Pf predecessor independently accepted by U13. The near-mass low/low weight with fractional exponent remains separate.
+- Exact original positive mass occupation variance and microscopic complex modulus identity; a separate balanced binary half-GW toy proves why vacuum-compensated analytic amplitude alone cannot bound microscopic near-mass occupations. This toy is not an actual Wilson counterexample.
+- Exact original principal alias scalar denominator cancellation (8.22), including the full complex zero locus. Source algebra; subsequent native verification separate.
+- Free real-form polynomial detection for arbitrarily many labeled massless spinor legs, exact chart substitution and invertible complex chart, verified strict Lean 4.32 (five axiom reports, only propext/Classical.choice/Quot.sound). Analytic Fock construction and full target registration remain separate.
+
+No score change.

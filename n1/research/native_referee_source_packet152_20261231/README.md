@@ -1,0 +1,7 @@
+# Referee source packet 152 — actual strictly positive matched low sector and hard-owner prices
+
+- Actual fractional independent spectral weight reduces to **both native heights strictly positive and low** on nonempty even complete old subsets with exactly matched index. Coherent fixed-row positive appended pair plus already-paid high term eliminates exact-zero endpoints. Native high omission preserves the fixed old signed tilt moments by explicit exterior expansion and high same-Weyl charge cost. For minimal even k=2, any internal high contraction in the six-slot Pf matching is paid. Exact same-sign pure matched zero-occupancy defect is a positive Moore minor identity, not a general mixed-sign bound. U13/B7 independent narrow acceptance of these sources.
+- Actual single-origin typed hard-owner birth distinguishable relative L^-2 decay, finite local energy source and exact hard-projection/null price. D01/U13 narrow accept for named physical typed owner with the registered mixed bound; no arbitrary moving owner or deterministic global Gram.
+- Actual deterministic large-action hard atlas first two localized spurions, genuine same-law positive factorial score bound (U13 accepted §§1–3). The appended mass-path high pressure L² consequence is candidate pending additional peer review; source threshold A>32π²/45 concerns only the deterministic local cumulative strong-face action class. No total fine volume or small-action/high positive-normal claim.
+
+No score change.

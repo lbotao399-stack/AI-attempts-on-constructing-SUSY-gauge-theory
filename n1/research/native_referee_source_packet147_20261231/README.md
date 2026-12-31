@@ -1,0 +1,9 @@
+# Referee source packet 147 — actual mixed-grid source and native energy/metric seams
+
+- Actual pure scalar factor roster under the original first compound selected law, and actual mixed-grid occupied integrand and stationary low-jet matching. Cold2 and D01 independently narrow accepted: the fermions live on the literal two-link variables, the gauge Gaussian lives on fine Wilson coordinates, physical paths lift by length two, and the generated stationary source is evaluated on that same composed stationary law. Full quantitative integrated exceptional/marked source, output reset and normalization remain separate.
+- Actual local rank-two quenched normalized derivative obstruction and unscaled positive polynomial spectral append bound, accepted by U13 and D01. Strict Lean rectangular matrix plus diagonal energy identity PASS2, without a claim of native Pf physical source closure.
+- Original scalar (8.18) stationary A0 pole cancellation: portable exact native PASS5 with normal axioms only, following the already archived metric h and T0 identities.
+- Actual physical free Fock detection in the literal Weyl spin basis, exact symbolic kernel check, and formal zero-integral heat-slab lift/sector null-dimension link to Steps20–21. Source proof peer accepted, 4.19 physical wave receiver is a source-only patch under the explicit polynomial-detection premise, not a compiled native registration. The original same-law target is unchanged.
+
+No score change.
+The combined fixed-roster extension uses parity-reversed odd/even deletion and an adaptive positive appended pair estimate, with squared spectral weight for p>1/2 in the even old case. It does not convert to the fractional independent absolute variation.
