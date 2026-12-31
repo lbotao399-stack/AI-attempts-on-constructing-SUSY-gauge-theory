@@ -16,6 +16,8 @@ theorem GapAverage.gapFromProducts :  -- the clauses beside the present list, in
     TargetReconstruction.AuxiliaryPositive → Nonempty (TargetReconstruction.CoreInputs fun a => a.Products ∧ GapAverage.Gap a) → GapFromTarget.SuperYangMillsWithGap
 theorem GapAverage.gapFromFloor :  -- the same clauses beside the list with one magnetic reading for each retained period
     TargetReconstruction.AuxiliaryPositive → Nonempty (TargetReconstruction.FloorInputs fun a => a.Products ∧ GapAverage.Gap a) → GapFromTarget.SuperYangMillsWithGap
+theorem GapAverage.superYangMillsWithGap_of_family :  -- the same clauses beside the list with a sequence of schedules; they concern the schedule 0 only
+    Nonempty (TargetReconstruction.FamilyInputs fun a => a.Products ∧ GapAverage.Gap a) → GapFromTarget.SuperYangMillsWithGap
 theorem GapAverage.superYangMillsWithGap_of_real :  -- the next theorem with the exact part of Step 5 put in
     Nonempty (TargetReconstruction.RealInputs fun a => a.Products ∧ GapAverage.Gap a) → GapFromTarget.SuperYangMillsWithGap
 theorem GapAverage.gapFromReal :  -- the same clauses beside the list with real slopes of the bare coupling

@@ -15,7 +15,7 @@ namespace RealSlopes
 -- The untyped subsequence `s` below has domain ℕ, as do `c` and `q`.
 local notation "StrictMono" => @StrictMono ℕ ℕ _ _
 
-theorem real_fixed {X : Energy.Model} (g : RealSlopes.RealData X) :
+theorem real_fixed {X : Energy.Model} (g : RealSlopes.RealData X) (pos : Vanishes (positiveLoss X)) :
     ∃ c q : ℕ → ℕ, StrictMono c ∧ StrictMono q ∧ ∃ H r : ℕ → ℝ → ℝ,
       ∀ᵐ x ∂volume.restrict (coreWindow X), x ∈ Ioo X.lo X.hi ∧
         (∀ i, 0 < r i x ∧ r i x ≤ 1 ∧ Tendsto (fun j => (X.F i (c j) x).re) atTop (𝓝 (Real.exp (-(X.V i * H i x)))) ∧ Tendsto (fun j => X.rat i (c j) x) atTop (𝓝 (r i x))) ∧
@@ -27,7 +27,7 @@ theorem real_fixed {X : Energy.Model} (g : RealSlopes.RealData X) :
       (sampleLoss X D P 1) atTop (fun _ => (0 : ℝ)) := by
     refine tendstoInMeasure_of_tendsto_eLpNorm one_ne_zero
       (fun i => (real_integrable_sample g s hc i).aestronglyMeasurable) aestronglyMeasurable_const ?_
-    simpa [eLpNorm_one_eq_lintegral_enorm] using real_mean_enorm g s hc
+    simpa [eLpNorm_one_eq_lintegral_enorm] using real_mean_enorm g pos s hc
   obtain ⟨q, hq, he⟩ := hm.exists_seq_tendsto_ae
   obtain ⟨θ, hθ, C, hC, k⟩ := real_moment g
   have u := bounded_further (real_deficit_meas g s) hθ hC (k s) q

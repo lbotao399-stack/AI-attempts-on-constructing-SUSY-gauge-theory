@@ -65,6 +65,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `RootFromEnergyNoGrowth` (`Statements/EnergySlope.lean`), conditional | the target from `EnergyInputsNoGrowth`: as `RootFromEnergy`, with one comparison of two adjacent boxes in place of the growth estimate | as above | `TargetReconstruction/EnergyOnLattice.lean` |
 | `Energy.SelectionFloor`; `RootFromFloor`, conditional (`Statements/EnergyFloor.lean`) | the list `CoreInputs` with one clause `floor` in place of `small` and `scalar`: for each retained period and all late cutoffs, one coupling with a lower bound for the magnetic partition function. An exchange: `floor` is an open estimate. Idea and 4.19 proof: Guo Shaoyang (#2545) | 30(a), only the choice of the couplings, periods and cutoffs | `TargetReconstruction/EnergyFloor/` |
 | `Energy.SelectionReal`, `Energy.QuotientSmooth`, `RealAsksNoMore`; `RootFromReal`, conditional (`Statements/EnergyReal.lean`) | the list `FloorInputs` without the clause `coupling`: the bare coupling needs real slopes only, bounded below and above in `rate`. An exchange: `rate`, `size`, `floor` are open estimates. Idea and 4.19 proof: Guo Shaoyang (#2558) | 30(a), only the choice of the couplings, periods and cutoffs | `TargetReconstruction/Energy/Real/` |
+| `Energy.SelectionFamily`, `FamilyAsksNoMore`; `RootFromFamily`, conditional (`Statements/EnergyFamily.lean`) | the list `RealInputs` with a sequence of schedules `l = 0, 1, …` in place of one: the box `i + k` of the schedule `l` and the box `i` of the schedule `l + 1` are one lattice; the constants are common to all `l`, the theory is built on the schedule `0`. An exchange: every estimate stays open | 30(a), only the choice of the couplings, periods and cutoffs | `TargetReconstruction/EnergyFamily.lean`, `Energy/Family/` |
 | `partitionP_nonneg` (`TargetReconstruction/Twisted/Nonneg.lean`) | the partition function with one unit of flux and a periodic gluino is not negative, on every lattice, at every bare coupling and for every cutoff of `Paper.Target` | 3, for the vacuum energy | `TargetReconstruction/Twisted/Nonneg.lean` |
 
 ## Compiling
@@ -731,9 +732,25 @@ All other clauses are word for word the same.
 * The root is **conditional**, and no step is finished by it. This is an **exchange**: the common bound of the derivative on the complex disk goes, no physical input goes. `rate`, `size` and `floor` stay open estimates, and the only proof of `size` that we know still continues the bare coupling to complex values.
 * `superYangMills_of_real` is `rootFromReal` with the proof of `AuxiliaryPositive` (`Auxiliary/Positive.lean`) put in.
 * `realAsksNoMore` shows that the new list asks no more than `FloorInputs`. `quotientSmooth` (closed) says that `Z_P / Z_A` on a finite lattice is differentiable in the real bare coupling.
-* The idea and the first proof are Guo Shaoyang's (#2558, Lean 4.19, `n1/research/overlap_real_slopes_20261231`). The files of `Energy/Real/` in the namespace `RealSlopes` are a port of that proof; `Rows.lean`, `Fixed.lean`, `SelectionReal.lean`, `Quotient.lean`, `NoMore.lean`, `Compose.lean` connect it to the partition functions of this package.
+* The idea and the first proof are Guo Shaoyang's (#2558, Lean 4.19, `n1/research/overlap_real_slopes_20261231`). The files of `Energy/Real/` in the namespace `RealSlopes` are a port of that proof; `Fixed.lean`, `Quotient.lean`, `NoMore.lean` connect it to the partition functions of this package. Since `EnergyFamily` exists, `selectionReal` and `rootFromReal` are the case in which all schedules agree.
 
 To compile: `compile.py` with the module name `TargetReconstruction.EnergyReal` after `OUT`; the paths as for `TurnDefect`.
+
+## `EnergyFamily`: a sequence of schedules
+
+```lean
+theorem TargetReconstruction.rootFromFamily : Nonempty (FamilyInputs fun a => a.Products) → Paper.SuperYangMills
+theorem TargetReconstruction.Energy.selectionFamily : Energy.SelectionFamily
+theorem TargetReconstruction.familyAsksNoMore : FamilyAsksNoMore
+```
+
+`RealInputs` reads one lattice twice within one schedule of couplings: as the box `i + k` at the depth `N` and as the box `i` at the depth `N + K`. This fits a constant ratio of the steps. In the article of #2574 (`proofs/matter/energy.md`) the ratio grows, and the second reading belongs to a shifted schedule. `FamilyInputs` therefore has a sequence of schedules `l = 0, 1, …` and reads the lattice once in the schedule `l` and once in the schedule `l + 1`.
+
+* The root is **conditional**, and no step is finished by it. This is an **exchange**: no estimate goes. `size`, `floor`, `rate`, `twist`, `shift`, `sign` are asked for all schedules (`size`, `floor`, `rate` with constants common to all `l`; `twist`, `sign` for each `l` separately); `weak`, `even` and `arrays` concern the schedule `0` only.
+* `familyAsksNoMore` shows that the new list asks no more than `RealInputs`: one schedule is a family that does not depend on `l`.
+* The proof is the one of `selectionReal` (after Guo Shaoyang, #2558). Only the transfer from the box `i + k` to the box `i` changes: `Energy/Family/Tail.lean` and `Transfer.lean` go from `l` to `l + 1`, for all late cutoffs. A proof of `sign`, `floor`, `rate` or `arrays` must not use this selection.
+
+To compile: `compile.py` with the module name `TargetReconstruction.EnergyFamily` after `OUT`; the paths as for `TurnDefect`.
 
 ### Sector identities connector, independent replay (31 December 2026)
 

@@ -2,7 +2,9 @@ import TargetReconstruction.Energy.Slope.Hypotheses
 
 /-! Port to Lean 4.32 of `n1/research/overlap_real_slopes_20261231/RealSlopes/Data.lean` (#2558, Guo Shaoyang).
 
- Family data for real secants. Only the raw partition ratio requires differentiation in the bare coupling. The two normalized partitions are holomorphic. -/
+ Family data for real secants. Only the raw partition ratio requires differentiation in the bare coupling. The two normalized partitions are holomorphic.
+
+ The two clauses of the source that compare one lattice in two readings (`same`, `shift`) are not here: they join two schedules, see `Energy/Family/Data.lean`. -/
 
 noncomputable section
 
@@ -33,8 +35,6 @@ structure RealData (X : Model) : Prop where
   rate : ∃ c > 0, ∃ D : ℝ, ∀ i N, ∀ x ∈ Icc X.lo X.hi, ∀ y ∈ Icc X.lo X.hi,
     x ≤ y → c * (y-x) ≤ (X.b i N y).re - (X.b i N x).re ∧
       (X.b i N y).re - (X.b i N x).re ≤ D*(y-x)
-  same : ∀ i N, X.q (i + X.k) N = X.q i (N + X.K)
-  shift : ∀ i N, ∀ δ ∈ Icc (X.lo + X.C₁) X.hi, ∃ δ' ∈ Icc (δ - X.C₁) δ, (X.b (i + X.k) N δ).re = (X.b i (N + X.K) δ').re
   sign : ∀ K : ℝ, ∀ ε > 0, ∀ᶠ i in atTop, ∀ δ ∈ Ioo X.lo X.hi, ∀ c, StrictMono c → ∀ H r e, X.At δ i c H r e → H ≤ K → -e ≤ ε
 
 variable {X : Model}

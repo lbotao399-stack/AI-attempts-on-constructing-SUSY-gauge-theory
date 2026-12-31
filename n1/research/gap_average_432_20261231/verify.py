@@ -25,6 +25,7 @@ CHECK = """import GapAverage.Open
 import GapAverage.Products
 import GapAverage.Floor
 import GapAverage.Real
+import GapAverage.Family
 example : GapAverage.Port.SectorExpansion := GapAverage.sectorExpansion
 example : GapAverage.GapFromAverage := GapAverage.gapFromAverage
 example : GapAverage.GapAverageInputs → GapFromTarget.SuperYangMillsWithGap := GapAverage.superYangMillsWithGap_of_averageInputs
@@ -37,10 +38,12 @@ example : GapAverage.GapFromProducts := GapAverage.gapFromProducts
 example : GapAverage.GapFromFloor := GapAverage.gapFromFloor
 example : GapAverage.GapFromReal := GapAverage.gapFromReal
 example : Nonempty (TargetReconstruction.RealInputs fun a => a.Products ∧ GapAverage.Gap a) → GapFromTarget.SuperYangMillsWithGap := GapAverage.superYangMillsWithGap_of_real
+example : Nonempty (TargetReconstruction.FamilyInputs fun a => a.Products ∧ GapAverage.Gap a) → GapFromTarget.SuperYangMillsWithGap := GapAverage.superYangMillsWithGap_of_family
 """
 THEOREMS = ["GapAverage.sectorExpansion", "GapAverage.gapFromAverage", "GapAverage.superYangMillsWithGap_of_averageInputs", "GapAverage.fourInSectors",
             "GapAverage.gapFromAllAverage", "GapAverage.gapFromPeriods", "GapAverage.gapFromWords", "GapAverage.gapFromOpen", "GapAverage.gapFromProducts",
-            "GapAverage.gapFromFloor", "GapAverage.gapFromReal", "GapAverage.superYangMillsWithGap_of_real"]
+            "GapAverage.gapFromFloor", "GapAverage.gapFromReal", "GapAverage.superYangMillsWithGap_of_real",
+            "GapAverage.superYangMillsWithGap_of_family"]
 
 
 def fail(text):

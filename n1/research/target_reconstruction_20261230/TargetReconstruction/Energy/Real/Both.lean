@@ -25,9 +25,6 @@ theorem real_negative_vanishes (g : RealData X) : Vanishes (negativeLoss X) := b
   obtain ⟨j,hj⟩ := (m.eventually (gt_mem_nhds (k (ht.comp hz) s))).exists
   exact et (z j) (le_of_lt hj)
 
-theorem real_positive_vanishes (g : RealData X) : Vanishes (positiveLoss X) :=
-  real_transfer g (real_negative_vanishes g)
-
 theorem real_core_width (g : RealData X) : X.lo + X.C₁ < X.hi - X.C₁ := by
   linarith [g.space,g.C₁]
 

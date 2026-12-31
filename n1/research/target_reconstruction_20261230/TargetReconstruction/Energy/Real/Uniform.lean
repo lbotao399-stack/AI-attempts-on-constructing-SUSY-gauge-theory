@@ -15,14 +15,19 @@ namespace RealSlopes
 
 variable {X : Model}
 
-theorem real_supplies (h : RealData X) :
-    ∃ M B : ℝ, 0 ≤ M ∧ 0 ≤ B ∧ ∀ i N, ∀ a : ℝ, 0 < a → a ≤ 2 →
-      Nonempty (Envelope X.lo X.hi (rise X.R) (X.R/2) (X.V i) (M+B)
-        (normalize M (X.V i) (blend X i N a))) := by
-  obtain ⟨m,bd⟩ := h.size
-  obtain ⟨b,one⟩ := h.magnetic
+/-- The two bounds of one schedule, with their constants as parameters: a family of schedules needs the same constants for all of them. -/
+structure Bounds (X : Model) (m b : ℝ) : Prop where
+  size : ∀ i N, DifferentiableOn ℂ (X.F i N) (Metric.ball 0 X.R) ∧ DifferentiableOn ℂ (X.FP i N) (Metric.ball 0 X.R) ∧
+    ∀ z ∈ Metric.ball (0 : ℂ) X.R, ‖X.F i N z‖ ≤ Real.exp (m * X.V i) ∧ ‖X.FP i N z‖ ≤ Real.exp (m * X.V i)
+  magnetic : ∀ i N, ∃ y ∈ Icc X.lo X.hi, Real.exp (-(b * X.V i)) ≤ ‖X.FP i N y‖
+
+theorem real_supplies (h : RealData X) {m b : ℝ} (B : Bounds X m b) (i N : ℕ) (a : ℝ) (ha : 0 < a) (da : a ≤ 2) :
+    Nonempty (Envelope X.lo X.hi (rise X.R) (X.R/2) (X.V i) (|m| + 2 + |b|)
+        (normalize (|m| + 2) (X.V i) (blend X i N a))) := by
+  have bd := B.size
+  have one := B.magnetic
   let M := |m| + 2
-  refine ⟨M, |b|, by unfold M; positivity, abs_nonneg _, fun i N a ha da => ?_⟩
+  change Nonempty (Envelope X.lo X.hi (rise X.R) (X.R/2) (X.V i) (M+|b|) (normalize M (X.V i) (blend X i N a)))
   obtain ⟨u,v,w⟩ := bd i N
   obtain ⟨y,hy,o⟩ := one i N
   have vol := real_vpos h i
