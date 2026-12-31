@@ -27,7 +27,7 @@ The goal is to prove that its continuum limit is a theory on Minkowski space wit
 and four supercharges that obey the supersymmetry algebra and annihilate the vacuum.
 The planned proof has thirty steps. This article states each of them, explains the main ideas, and says how each step has been checked.
 The proof is not complete. For each step there is a written argument or a Lean proof. Only AI systems have reviewed the written arguments, and several have known gaps. The largest one concerns the interaction property (c): Step~22 reduces it to two estimates at short distance, which are open.
-The written arguments from Step~05 on treat a different lattice theory, and no comparison with the theory of this article has been written. The Lean development has reached the control of the coupling at all scales (Step~13), for a different gauge weight. Table~\ref{tab:status} lists for each step what exists.
+The written arguments from Step~05 on treat a different lattice theory, and a complete quantitative comparison with the lattice of this article remains to be established. The Lean development has reached the control of the coupling at all scales (Step~13), for a different gauge weight. Table~\ref{tab:status} lists for each step what exists.
 \end{abstract}
 
 \section{The result}
@@ -145,10 +145,15 @@ Hence $D$ exists, satisfies $\gamma_5D+D\gamma_5=2D\gamma_5D$, and has a kernel 
 \emph{Idea:} plaquettes near $1$ make the covariant shifts nearly commute, which bounds $H^2$ from below. A polynomial approximation of the
 sign function then gives the decay.
 
-\step{03} \emph{Finite functional.} The matrix $CD_m$ is antisymmetric. With the orientation fixed at $m=1$, $\Pf(CD_m)>0$ for $0<m\le1$ and
-$\Pf(CD_0)\ge0$ for every gauge field in the support of the weight, and the partition function at $m=0$ is positive. All source coefficients are finite, also
-at gauge fields where $D$ has zero modes. \emph{Idea:} the adjoint is real, and complex conjugation of the spinors can be undone by a constant matrix. With the chosen orientation the Pfaffian is therefore real. The eigenvalues of $D_m$ have real part at least $m$, so the Pfaffian has no zero for $0<m\le1$.
-It is continuous in $m$ and keeps the sign that it has at $m=1$. Step~15 uses that the partition function is positive.
+\step{03} \emph{Finite functional.} The matrix $CD_m$ is antisymmetric. Let $c_N\ne0$ be the Berezin integral for $D_m=1$, fixed by the orientation of the coordinates. On the support of the weight the Pfaffian divided by its value at $D_m=1$ is real, positive for $0<m\le1$, and nonnegative at $m=0$. Reality follows from the real adjoint representation and spinor conjugation. The eigenvalues of $D_m$ have real part at least $m$, so its sign cannot change while $m>0$. The massless operator at the trivial field has no zero mode (all four directions are antiperiodic). Continuity on a neighborhood of this field then makes the literal partition function $c_N$ times a strictly positive number. All source coefficients are finite, including at zero modes; $c_N$ cancels in normalized expectations.
+
+\paragraph{The first change of variables.}
+At each odd fine-lattice root $x=2x_{\rm mid}+1$, write $v_\mu(x)=U_\mu(x)U_\mu(x+\hat\mu)$ before applying $\Ad$. Let $R$ contain the fine links other than the designated second links of these paths. At fixed $R$ each second link is recovered as $U_\mu(x)^{-1}v_\mu(x)$, so Haar invariance gives $dU=dR\,dv$. With fine gauge weight $w_\beta$ and undivided gluino integral $\mathcal B_v$, the literal functional is
+\[
+ \mathcal I(A)=\int dv\int dR\,w_\beta(U(R,v))\,
+                   \mathcal B_v(A(U(R,v))).
+\]
+The hard two-link change has no noise. Inserting one normalized ordinary forward kernel, with its sampled predictor tags, leaves this expression unchanged. One divides by the total $\mathcal I(1)$, not by a vacuum in each fiber $v$. The effective-interaction estimates are a further step.
 
 \step{04} \emph{Exact identities.} The finite functional is gauge invariant. The substitution \cite{luescher}
 \[
@@ -294,14 +299,41 @@ An extreme point is called a vacuum sector. Its correlations factorize at large 
 the substitution of Step~11 makes the average of $\Tr\lambda_L\lambda_L$ zero, but it may exchange sectors in which the value is not zero. Supersymmetry does pass. Let $\omega_s$ be the correlations of the sector $s$, $A$ a product of fields, and $\delta A$ its variation, that is, the flux around it. The variation of $A$ times the reflection of $\delta A$ at a large distance has average zero over the sectors.
 Average over the distance. By factorization, and because an odd product has no expectation, one term remains, and it is the average of $|\omega_s(\delta A)|^2$. So this average is zero. For rotations the estimate of the flux in Step~17 is repeated with such a distant factor.
 
-\step{22} \emph{Interaction (open).} Property (c) holds in almost every sector.
-\emph{What is written:} two estimates along one sequence $r_j\to0$ suffice. Rescale the test functions of products of the charged bilinears and fields $\Tr F_{\rho\sigma}\lambda_\alpha$ by $r_j$, and normalize the fields by powers of $r_j$ and $\log\frac1{r_j}$ and by matrices that converge to an invertible one.
-(i)~The average over the sectors of its correlation tends to the value for a free gluino and free gauge field. (ii)~So does the average of the correlation of the product with its own reflection, at a distance $T r_j$ for each fixed $T$.
-As $T\to\infty$ the free correlations factorize. So by~(ii) the variance over the sectors tends to zero, and a subsequence converges in almost every sector.
+\step{22} \emph{Interaction (open; reduction).} The following finite short-distance criterion suffices for property (c) in almost every sector.
 
-The free two-point function is not zero. If $r^{-d}\,W(f_r,h_r)$ converged to a nonzero limit, so would the Euclidean two-point function, by analytic continuation. But at $r=r_j$ the latter is of order $r^{2}(\log\frac1r)^{-2}$, which gives the limit zero for $d\le2$ and no limit for $d>2$.
-This proves (c1) and~(c2). For~(c3): at four equally spaced times the free four-point function of suitable components differs from the sum over pairings of its two-point functions. If the fields were generalized free, this difference would vanish at every $r_j$ and hence in the limit.
-\emph{What is missing:} (i) and~(ii). The notes prove~(i) for two-point functions.
+Use the same physical normalized functional as in Step~03, with the marked flow of the subsequent steps. In its limit let $B_\pm$ be the conjugate charged bilinears and $X$ denote the strength--gluino fields. At scales $r_j\downarrow0$ take $f_r(x)=f(x/r)$, without normalizing the volume of the test. Choose one reflected charged pair, with $g$ supported strictly at negative Euclidean time, $\int g=1$, and $f$ its reflected conjugate. The required normalization is $r^{-1}\log(1/r)$ per charged field; the inverse coupling at this scale grows as $(3/\pi^2)\log(1/r)$. The ordered product of charged one-mark matrices must realize this normalization in the fixed physical basis, with an invertible limiting matrix preserving the adjoint. For the odd fields the engineering factor on the smeared field is $r^{-1/2}$; keep the actual running matrices in the same physical basis.
+
+\emph{Finite short-distance criterion.} On one sequence, require the normalized mean of this charged pair to tend to the positive free value $b$, and the means of one odd four-word and its six ordered two-word subproducts to tend to their free values. For each of these eight words also require the mean of its reflected double word, with an additional positive time separation $2Tr_j$, to approach the corresponding free reading at each fixed $T$. All words use the same lattice law and field normalization, first taking the cutoff limit at fixed period and then the period limit.
+
+Here is why the criterion suffices. Translate each compact word into the earlier half-space. Write $Y_j$ for its Euclidean word vector, $H=P_0$ for the reconstructed Hamiltonian, and $E$ for the projection onto translation-invariant vectors. The positive energy of Step~19 and the sector decomposition of Step~21 give
+\[
+ \int|c_j(s)|^2\,d\mu(s)=\|EY_j\|^2
+ \le \|e^{-Tr_jH}Y_j\|^2,
+\]
+where $c_j(s)$ is the sector vacuum reading. The right side is the reflected double word. For the free reading $c_0$, expand $\int|c_j-c_0|^2\,d\mu$. The mean and the reflected upper bound make this tend to zero: first take $j\to\infty$ at fixed $T$, then $T\to\infty$ in the free theory. The latter has a unique vacuum. A common subsequence with summable errors works for the eight words in almost every sector. The charged one-point functions, by translation invariance, contribute only $O(r^8)$ to the unnormalized pair, so their subtraction does not change the logarithmic limit.
+
+Fix such a sector and write $W$ for its connected real-time charged pair. Let $G_s$ be its connected ordered Euclidean pair. The limit just obtained is $r_j^{-2}\log^2(1/r_j)G_s(f_{r_j},g_{r_j})\to b>0$. To pass to real time, use the positive spectral representation, not an interchange of scaling and analytic continuation. The Fourier--Laplace transform of $g$ on positive energies is
+\[
+ \int g(y)e^{p^0y^0-i\mathbf p\cdot\mathbf y}\,dy .
+\]
+Because $g$ is supported strictly at earlier times, this is the Fourier transform on the forward cone of a Schwartz test $h$: multiply the expression by a smooth cutoff in $p^0$ which equals one for $p^0\ge0$ and vanishes for $p^0\le-1$. Then $\int h=1$ and the spectral representation gives $G_s(f_r,g_r)=W(\bar h_r,h_r)$ for every $r>0$.
+
+Suppose a full power limit $r^{-d}W(u_r,v_r)\to L(u,v)$ existed on all Schwartz tests. For $d>2$ the displayed norm test is unbounded along $r_j$. For $d\le2$ it has limit zero. To see that the latter forces \emph{all} limits to vanish, let $n_r(k)=r^{-d/2}\|(B_+(k_r)-\langle B_+(k_r)\rangle)\Omega\|$. Covariance and convolution with the integral-one test $h$ at the scale $\epsilon r$ give
+\[
+ n_r(k)\le \|k\|_{L^1}\epsilon^{d/2-4}n_{\epsilon r}(h)
+       +C_h\epsilon\sum_\mu n_r(\partial_\mu k).
+\]
+Indeed the first term bounds the convolved vector by the triangle inequality; the difference is bounded by integrating the first derivative along the translation segment. The norms of the derivative tests have finite limits by the assumed power convergence. Take $r\to0$, then $\epsilon\to0$; every $n_r(k)$ tends to zero. Cauchy--Schwarz proves $L=0$. The nonzero logarithmic reading also excludes $W=0$. This proves (c1) and (c2) from the finite criterion.
+
+For (c3) use one magnetic plane at four equally spaced Euclidean times and the spin components $(1,4,1,4)$ in a reference spin frame in which the time-axis Majorana contraction has nonzero equal entries $14$ and $41$ and vanishing diagonal entries. Stripping common nonzero propagator factors, the three Maxwell pair products are $1,1/256,1/81$, and the signed fermion pair products are $1,0,1/27$. Equal matchings have color factor $9$ and cancel in the composite Wick prediction; different matchings have color factor $3$. The defect is
+\[
+ 3\left[\frac1{256}+\frac1{81}+
+          \frac1{27}\left(1+\frac1{256}\right)\right]
+   =\frac{277}{1728}\ne0 .
+\]
+Using the same sum of the two spin entries in all four positions gives a different nonzero value, $65/576$, as in the details. Small separated compact profiles preserve nonvanishing. An exact real-time Wick identity for all literal odd fields continues to the ordered Euclidean domain and, by multilinearity, to every normalized reference row. It would then hold in the free limit, contradicting the defect.
+
+The remaining estimates for this lattice are the same-law charged running and the specified mean and reflected double words, from the marked flow and Steps~14--21. They act on the finite functional of Step~03, with the time-index factor of a field attached to its entire renormalized row, not the measure. In the chosen magnetic reference plane that factor is one.
 
 \step{23} \emph{Stress tensor.} (a)~There is a symmetric conserved local field $T_{\mu\nu}$. Its flux around fields translates them. (b)~Its integrals over space are the generators $P_\mu$ of Step~19.
 \emph{Idea:} by Step~27a the flux of $S^{\mu*}$ around $S^\nu$ is a local field of dimension four. The lattice symmetries, conservation and the variations of the current multiplet determine its form: a symmetric conserved tensor, derivatives of other fields without flux, and a number times the unit operator (Step~30). The flux of this field is the anticommutator of two fluxes of supercurrents.
