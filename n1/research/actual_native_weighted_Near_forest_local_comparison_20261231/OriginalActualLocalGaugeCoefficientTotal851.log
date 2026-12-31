@@ -1,0 +1,7 @@
+'XuGap.ActualLocalGaugeComparison851.all_localTerms_mem_coeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualLocalGaugeComparison851.all_localTerms_mem_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualLocalGaugeComparison851.localTerms_absCoefficientTotal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
