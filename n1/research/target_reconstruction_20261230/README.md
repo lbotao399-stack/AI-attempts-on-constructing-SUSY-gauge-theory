@@ -33,6 +33,7 @@ Texts: `TargetReconstruction/Statements.lean`; for Steps 21 and 30 (b) `TargetRe
 | `FirstFromCutoff`, `TurnsFromCutoff` (`Statements/Cutoff.lean`) | ten of the fourteen clauses on the correlations at a fixed period follow from finite identities at each cutoff and the convergence | 14, 15, 17 | `TargetReconstruction/Cutoff.lean` |
 | `TargetCutoffs`, `TargetSiteFields`, `BoxWords` (`Statements/TargetCutoffs.lean`) | the lattice of `Paper.Target` itself satisfies the finite identities, so seven clauses follow after the limit; `rotation`, `limit`, `positive`, `many` stay open | 14, 15, 17 | `TargetReconstruction/TargetCutoffs.lean` |
 | `ConvergesFromCutoffs`, `RootFromOneLattice` (`Statements/OneLattice.lean`) | the convergence in `LatticeLimit` follows from the limits of smeared words on the lattice of `Paper.Target`; `Paper.SuperYangMills` follows from inputs with one lattice | 14–16 | `TargetReconstruction/OneLattice.lean` |
+| `TurnExpectation`, `RotationFromDefect`, `DefectAtSites`, `TargetDefect` (`Statements/TurnDefect.lean`) | on the lattice of `Paper.Target` the right angles hold in the limit if words with one defect tend to zero; the defect of the target fields is explicit; the estimate stays open | 17 | `TargetReconstruction/TurnDefect.lean` |
 | `AverageFromRight`, `RootFromRight` (`Statements/RightInputs.lean`) | `Paper.SuperYangMills` follows from inputs with the right angles only and a stress tensor | 17, 19(b), 30(a) | `TargetReconstruction/RightInputs.lean` |
 | `StressFromCurrent`, `RootFromCurrent` (`Statements/CurrentInputs.lean`) | the stress tensor is the variation of the supercurrent; `Paper.SuperYangMills` follows from inputs without a separate stress tensor | 17, 26(a), 27(a) | `TargetReconstruction/CurrentInputs.lean` |
 | `GeneratorOfRot`, `RootFromPeriods` (`Statements/Generator.lean`, `Statements/PeriodicInputs.lean`) | `Paper.SuperYangMills` follows from the correlations at fixed periods and the laws of the supercurrent | 15, 17, 18, 20 | `TargetReconstruction/Generator.lean`, `TargetReconstruction/PeriodicInputs.lean` |
@@ -355,6 +356,27 @@ theorem TargetReconstruction.superYangMills_of_oneLatticeInputs (X : OneLatticeI
 The clause `bounded` of `LatticeLimit` does not follow and stays an input. `OneLatticeInputs` has no proof here, so the last theorem is conditional. It is an exchange of inputs, and no step is finished by it.
 
 To compile it: `compile.py` with the module name `TargetReconstruction.OneLattice` after `OUT`; `LEAN_PATH` as for `TargetCutoffs`.
+
+## `RotationFromDefect`: right angles on the lattice of the target
+
+```lean
+theorem TargetReconstruction.turnExpectation : TurnExpectation
+theorem TargetReconstruction.rotationFromDefect : RotationFromDefect
+theorem TargetReconstruction.defectAtSites : DefectAtSites
+theorem TargetReconstruction.targetDefect : TargetDefect
+```
+
+All four are closed. They separate the exact part of the clause `TurnLaws.rotation` from the part that has to be estimated.
+
+1. `TurnExpectation`: a turn of the links and the gluino by a right angle in a coordinate plane keeps the expectation value of `Paper.Target`, for each function and for each number of sites.
+2. `RotationFromDefect`: the *defect* of a field is the field with the turned label minus the turned field. If each word with one defect tends to zero with the cutoff (`DefectsVanish`), the limits are invariant under all right angles.
+3. `DefectAtSites`: the defect of a smeared field is the sum of the defects at the sites.
+4. `TargetDefect`: for the target labels the defect is the commutator of `Z` with the turn, and `Z` times the difference of two plaquettes at one corner. It is not assumed that `Z` commutes with the turns.
+
+`DefectsVanish` is an estimate. It is not proved here, so Step 17 is not finished by this. Only words with separate supports occur in it, and no rate is asked.
+
+A turn is a reflection after an exchange of two axes. The invariance under both is proved in the packets 109 and 112, and the action on the fine links in 110. `compile.py` reads these files in `n1/research/native_referee_source_packet{108,109,110,112}_20261230`; nothing is copied.
+To compile it: `compile.py` with the module name `TargetReconstruction.TurnDefect` after `OUT`; `LEAN_PATH` as for `TargetCutoffs`, and with `Paper.Symmetry`, `Paper.Bilinear`, `Paper.Average`, `Paper.Positivity` of the same branch.
 
 ## `PeriodicInputs`: the target from the correlations at fixed periods and the supercurrent
 
