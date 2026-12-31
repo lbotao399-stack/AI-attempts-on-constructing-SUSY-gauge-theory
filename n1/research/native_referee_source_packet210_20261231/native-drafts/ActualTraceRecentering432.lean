@@ -8,6 +8,7 @@ the physical AP/P contrast of the remainder must tend to zero.
 The stress polynomial, multiplier and two physical laws are fixed.
 The already available CouplingRate upper bound converts a relative
 coefficient limit to the additive matching required by LatticeTrace. -/
+noncomputable section
 namespace ChargeCalibration
 open Filter Topology Set LatticeGap LatticeDag.Energy
 
