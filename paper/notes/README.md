@@ -92,3 +92,16 @@ The [two-page proof](low-generation.tex) gives the one-root tuning and norm appr
 ## Same-bare older-to-increasing operator dictionary
 
 The [one-page comparison](older-map.tex) identifies the finite old low multiplets through weight 9/2 with actual local increasing-schedule classes using the original raw insertion, finite first effective map, null quotient and reflected Gram. Compile with [the wrapper](older-map-check.tex). The actual comparison source was independently reviewed in [#2269](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2269).
+
+
+## Global cone, rotations and high Ward identity
+
+The [three-page proof](global-source.tex) gives the fixed-family actual thin Ward and cone induction, finite angular positivity and rotations, and the high-field separated Ward transfer. Compile with [the wrapper](global-source-check.tex); reviewed actual sources are in [#2269](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2269) and [#2271](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2271).
+
+## Generation at all weights
+
+The [three-page proof](generation-source.tex) presents the actual arbitrary finite null-rank source, first interacting cubic coefficient, one-root thin field tuning and norm approximation at higher weights. Compile with [the wrapper](generation-source-check.tex); the independent source proof is [#2270](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2270).
+
+## Joined physical proof map
+
+The [actual source chain](actual-source-chain.md) records the actual selected lattice law, physical clauses of the target, and exact scope of the source arguments. It is a reader map for integrating the existing reviewed proofs, not a native build receipt.
