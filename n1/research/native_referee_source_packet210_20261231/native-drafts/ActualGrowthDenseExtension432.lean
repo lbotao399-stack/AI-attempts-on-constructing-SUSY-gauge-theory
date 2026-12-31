@@ -1,4 +1,6 @@
 import ChargeCalibration.Growth
+import Mathlib.Topology.Algebra.Module.Cardinality
+import Mathlib.Topology.Sequences
 
 /-! Dense-good-coupling extension of the exact DAG growth leaf.
 Original finite-volume Ward sources exclude a countable set of
@@ -120,3 +122,21 @@ end ChargeCalibration
 
 #print axioms ChargeCalibration.growthOn_of_upper
 #print axioms ChargeCalibration.energyGrowth_from_good_couplings
+
+namespace ChargeCalibration
+open Filter Topology Set LatticeGap LatticeDag.Energy
+
+/-- Original trajectory excludes a countable union of isolated
+microscopic zero sets; its complement supplies the exact good
+approach sequences used by the final closed inequality. -/
+theorem goodApproaches_countable_exception {fam : CouplingFamily}
+    {bad : Set ℝ} (hb : bad.Countable) : GoodApproaches (fam := fam) badᶜ := by
+  intro δ hδ
+  have hc : δ ∈ closure (Ioo fam.lo fam.hi ∩ badᶜ) :=
+    ((hb.dense_compl ℝ).open_subset_closure_inter isOpen_Ioo) hδ
+  obtain ⟨x,hx,hl⟩ := mem_closure_iff_seq_limit.mp hc
+  exact ⟨x,hl,hx⟩
+
+end ChargeCalibration
+
+#print axioms ChargeCalibration.goodApproaches_countable_exception
