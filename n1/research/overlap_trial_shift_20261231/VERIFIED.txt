@@ -1,0 +1,67 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 133 original fit and local reset modules
+checked TrialShift.Predict 3
+checked TrialShift.Floor 1
+checked TrialShift.Budget 3
+checked TrialShift.Source 2
+checked TrialShift.Strip 3
+checked TrialShift.Interval 3
+checked TrialShift.Pair 3
+checked TrialShift.Record 2
+checked TrialShift.Constant 5
+checked TrialShift.Family 2
+checked TrialShift.Picard 4
+checked TrialShift.Suffix 4
+checked TrialShift.Tail 2
+checked TrialShift.Examples 4
+checked TrialShift.Endpoint 2
+checked TrialShift.Charge 4
+checked TrialShift.Domain 3
+checked TrialShift.Link 5
+checked TrialShift.Lane 3
+checked TrialShift.Drift 3
+checked TrialShift.Telescope 3
+checked TrialShift.Bridge 2
+checked TrialShift.Centers 3
+checked TrialShift.Live 3
+checked TrialShift.Reset 3
+checked TrialShift.Ready 2
+checked TrialShift.Select 1
+checked TrialShift.Narrow 3
+checked TrialShift.Inputs 2
+checked TrialShift.Pilot 1
+checked TrialShift.Existence 4
+checked TrialShift.Sparse 3
+checked TrialShift.Limit 1
+checked TrialShift.Stationary 1
+checked TrialShift.Final 4
+checked TrialShift.Disk 6
+checked TrialShift.Finite 1
+checked TrialShift.Converge 1
+checked TrialShift.Keep 5
+checked TrialShift.Diagonal 3
+checked TrialShift.Separate 3
+PASS 116 individual and joint reports
+leaves massless: 24 -> 24, one matching estimate weakened
+leaves programme: 25 -> 25, one matching estimate weakened
+PASS Narrow replaces CouplingShift. Other projections agree.
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+choice dependency check passed, 48930 constants
+separation dependency check passed, 40881 constants
+supplier dependency check passed, 42317 constants
+construction dependency check passed, 81094 constants
+final dependency check passed, 94796 constants
+kernel input 116 roots, 95242 constants
+kernel accepted 116 roots, axioms #[propext, Classical.choice, Quot.sound]
