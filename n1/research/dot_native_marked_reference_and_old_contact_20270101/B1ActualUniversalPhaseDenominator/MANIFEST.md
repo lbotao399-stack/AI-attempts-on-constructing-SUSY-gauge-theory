@@ -1,0 +1,3 @@
+# B1 packet60: actual fixed before-stage phase denominator
+
+Native Lean4.32 trust0 EXIT0, three named roots standard3. Independent Step05 ACCEPT exact f4ba5f8a/log2d5846d2. Literal phase integral at c=0 equals1; c≠0 zero would force exp(c)=1 and nonzero integer k with ‖c‖≥2π>6, contradict closed disk. Continuous original integral, compact disk inverse norm bounded gives one D≥0 before all stages. ε=±1 and c=ε I p_a, actual HistMomentum=Fin4→ℂ; norm and reordered exact integral yield original C3/p74 hDen for all p with norm≤6. No altered denominator, no stage dependence, no interacting physical assumption. No score change.

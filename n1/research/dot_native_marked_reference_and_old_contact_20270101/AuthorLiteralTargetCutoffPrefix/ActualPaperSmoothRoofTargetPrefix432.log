@@ -1,0 +1,7 @@
+ActualPaperSmoothRoofTargetPrefix432.lean:28:42: warning: Variable name `hT` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Paper.actualPaperSmoothRadiusCutoffPrefix432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperSmoothRoofTargetPrefix432' depends on axioms: [propext, Classical.choice, Quot.sound]

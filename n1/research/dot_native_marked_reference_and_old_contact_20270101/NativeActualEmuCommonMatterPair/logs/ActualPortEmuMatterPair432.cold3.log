@@ -1,0 +1,6 @@
+'Paper.actualPortEmuFullPairInvariant432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuFullPairReal432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuFullPairConjugateInvariant432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuColorCoeff432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuMatterColorCoeff432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuMatterConjugateColorCoeff432' depends on axioms: [propext, Classical.choice, Quot.sound]
