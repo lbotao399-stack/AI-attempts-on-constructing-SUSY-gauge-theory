@@ -1,0 +1,745 @@
+fields ExactContacts.Estimates #[manyFields, reflectionPositive, derivatives, wordRotation, latticeRotations, fluxFormula, sectorFreeLimit, stagedFrame, charged, expansionBound, wardBeside, stressWard, measuredLaw, signal, periodicEstimate, nullOnP, sameExpansion]
+fields ExactContacts.Prices #[manyFields, reflectionPositive, wordRotation, latticeRotations, fluxFormula, sectorFreeLimit, stagedFrame, charged, expansionBound, wardBeside, stressWard, measuredLaw, signal, periodicEstimate, nullOnP, sameExpansion]
+fields ExactContacts.Requirements #[wardBeside, manyFields, reflectionPositive, wordRotation, latticeRotations, fluxFormula, sectorFreeLimit, stagedFrame, charged, expansionBound, stressWard, measuredLaw, signal, periodicEstimate, nullOnP, sameExpansion]
+def ExactContacts.Seed.asks : {tr : LatticeGap.Trajectory} →
+  (s : ExactContacts.Seed tr) →
+    (l : LatticeGap.Selection (ExactContacts.ordinary s.derived.ordered) → LatticeGap.Mixture) →
+      (LatticeGap.Selection (s.derived.programme l).R → LatticeDag.Construct.Moves) →
+        ExactContacts.Profiles s.small → ℕ → ExactContacts.Currents → Prop :=
+fun {tr} s l o p r j =>
+  ExactContacts.Requirements (s.derived.programme l) (ExactContacts.Jet.physical (s.derived.programme l) o)
+    (s.derived.notes r) (s.derived.auxiliary l p) j (s.derived.fields l r) ⋯
+def ExactContacts.FromTests : LatticeGap.Trajectory → Prop :=
+fun tr => ∃ s l o p r j, s.asks l o p r j
+def ExactContacts.FromTestsWithMass : LatticeGap.Trajectory → Prop :=
+fun tr =>
+  ∃ t,
+    LatticeDag.BoundsSplit.massless t = LatticeDag.BoundsSplit.massless tr ∧
+      ∃ s l o p r j, ∃ (h : s.asks l o p r j), (s.setting l o p r j h).comparison
+structure ExactContacts.Requirements (P : LatticeGap.Programme)
+  (op : LatticeGap.Selection P.R → LatticeDag.Construct.Moves) (D : LatticeDag.BoundsSplit.Notes P.tr)
+  (X : LatticeGap.Xi.Auxiliary P) (j : ExactContacts.Currents) (o : LatticeDag.Ordered.Fields P)
+  (a : ExactContacts.Jet.Regular o.R) : Prop
+number of parameters: 7
+fields:
+  ExactContacts.Requirements.wardBeside : FieldBasis.testsHalf ExactContacts.Jet.old o.R j.base
+  ExactContacts.Requirements.manyFields : LatticeDag.Ordered.ManyFieldsO (o.notes D)
+  ExactContacts.Requirements.reflectionPositive : ∀ (d : ℕ),
+      ∀ᶠ (i : ℕ) in Filter.atTop, NativeWindow.PositiveAt (o.notes D) d i
+  ExactContacts.Requirements.wordRotation : LatticeDag.Energy.Choice P.tr →
+      LatticeDag.Energy.BoxFlux P j.base → LatticeDag.Split.WordRotationO P o.R (LatticeDag.opsOf op)
+  ExactContacts.Requirements.latticeRotations : ∀ (G : LatticeGap.Selection P.R → LatticeDag.FieldNodes.Points),
+      LatticeOpen.Words P op o G →
+        LatticeDag.Energy.Choice P.tr →
+          LatticeDag.Energy.BoxFlux P j.base →
+            Recon.Quarter.QuarterCovariant P.R → Recon.Quarter.LatticeRotations { o := LatticeDag.opsOf op, G := G }
+  ExactContacts.Requirements.fluxFormula : LatticeDag.Energy.FluxFormulaHalf D j.base
+  ExactContacts.Requirements.sectorFreeLimit : ∀ (G : LatticeGap.Selection P.R → LatticeDag.FieldNodes.Points)
+      (t : LatticeGap.Selection P.R → LatticeGap.Mixture),
+      LatticeOpen.Theories P op (j.namedFields a ⋯) o G t →
+        LatticeDag.FieldNodes.SectorFreeLimit (LatticeDag.NameList.withLimit P t)
+  ExactContacts.Requirements.stagedFrame : ∀ (G : LatticeGap.Selection P.R → LatticeDag.FieldNodes.Points)
+      (t : LatticeGap.Selection P.R → LatticeGap.Mixture),
+      LatticeOpen.Theories P op (j.namedFields a ⋯) o G t → FrameRotations.Staged (LatticeDag.NameList.withLimit P t)
+  ExactContacts.Requirements.charged : ∀ (G : LatticeGap.Selection P.R → LatticeDag.FieldNodes.Points)
+      (t : LatticeGap.Selection P.R → LatticeGap.Mixture),
+      LatticeOpen.Theories P op (j.namedFields a ⋯) o G t → ChargedWave.Pair (LatticeDag.NameList.withLimit P t) j.base
+  ExactContacts.Requirements.expansionBound : ∀ (G : LatticeGap.Selection P.R → LatticeDag.FieldNodes.Points)
+      (t : LatticeGap.Selection P.R → LatticeGap.Mixture),
+      LatticeOpen.Theories P op (j.namedFields a ⋯) o G t →
+        LatticeDag.RingSplit.ExpansionBound (LatticeDag.NameList.withLimit P t)
+  ExactContacts.Requirements.stressWard : ∀ (G : LatticeGap.Selection P.R → LatticeDag.FieldNodes.Points)
+      (t : LatticeGap.Selection P.R → LatticeGap.Mixture),
+      LatticeOpen.Theories P op (j.namedFields a ⋯) o G t →
+        LatticeDag.WardLabels.StressWard (LatticeDag.NameList.withLimit P t)
+  ExactContacts.Requirements.measuredLaw : ∀ (G : LatticeGap.Selection P.R → LatticeDag.FieldNodes.Points)
+      (t : LatticeGap.Selection P.R → LatticeGap.Mixture),
+      LatticeOpen.Theories P op (j.namedFields a ⋯) o G t →
+        LatticeDag.FieldNodes.LatticeFacts (LatticeDag.NameList.withLimit P t) { o := LatticeDag.opsOf op, G := G } →
+          ∀ (b : LatticeGap.Selection P.R), LatticeGap.EnergyZero (t b).T → ChiralAlignment.MeasuredAt j.base b
+  ExactContacts.Requirements.signal : ExactContacts.Marked.SpreadMargin X
+  ExactContacts.Requirements.periodicEstimate : ExactContacts.Jet.admits X ExactContacts.Jet.bounded
+  ExactContacts.Requirements.nullOnP : ∀ (G : LatticeGap.Selection P.R → LatticeDag.FieldNodes.Points)
+      (t : LatticeGap.Selection P.R → LatticeGap.Mixture),
+      LatticeOpen.Theories P op (j.namedFields a ⋯) o G t → ExactContacts.Jet.Comparison (LatticeDag.auxOf X t)
+  ExactContacts.Requirements.sameExpansion : ∀ (G : LatticeGap.Selection P.R → LatticeDag.FieldNodes.Points)
+      (t : LatticeGap.Selection P.R → LatticeGap.Mixture),
+      LatticeOpen.Theories P op (j.namedFields a ⋯) o G t → LatticeDag.Xi.SameExpansion (LatticeDag.auxOf X t)
+constructor:
+  ExactContacts.Requirements.mk {P : LatticeGap.Programme} {op : LatticeGap.Selection P.R → LatticeDag.Construct.Moves}
+    {D : LatticeDag.BoundsSplit.Notes P.tr} {X : LatticeGap.Xi.Auxiliary P} {j : ExactContacts.Currents}
+    {o : LatticeDag.Ordered.Fields P} {a : ExactContacts.Jet.Regular o.R}
+    (wardBeside : FieldBasis.testsHalf ExactContacts.Jet.old o.R j.base)
+    (manyFields : LatticeDag.Ordered.ManyFieldsO (o.notes D))
+    (reflectionPositive : ∀ (d : ℕ), ∀ᶠ (i : ℕ) in Filter.atTop, NativeWindow.PositiveAt (o.notes D) d i)
+    (wordRotation :
+      LatticeDag.Energy.Choice P.tr →
+        LatticeDag.Energy.BoxFlux P j.base → LatticeDag.Split.WordRotationO P o.R (LatticeDag.opsOf op))
+    (latticeRotations :
+      ∀ (G : LatticeGap.Selection P.R → LatticeDag.FieldNodes.Points),
+        LatticeOpen.Words P op o G →
+          LatticeDag.Energy.Choice P.tr →
+            LatticeDag.Energy.BoxFlux P j.base →
+              Recon.Quarter.QuarterCovariant P.R → Recon.Quarter.LatticeRotations { o := LatticeDag.opsOf op, G := G })
+    (fluxFormula : LatticeDag.Energy.FluxFormulaHalf D j.base)
+    (sectorFreeLimit :
+      ∀ (G : LatticeGap.Selection P.R → LatticeDag.FieldNodes.Points)
+        (t : LatticeGap.Selection P.R → LatticeGap.Mixture),
+        LatticeOpen.Theories P op (j.namedFields a wardBeside) o G t →
+          LatticeDag.FieldNodes.SectorFreeLimit (LatticeDag.NameList.withLimit P t))
+    (stagedFrame :
+      ∀ (G : LatticeGap.Selection P.R → LatticeDag.FieldNodes.Points)
+        (t : LatticeGap.Selection P.R → LatticeGap.Mixture),
+        LatticeOpen.Theories P op (j.namedFields a wardBeside) o G t →
+          FrameRotations.Staged (LatticeDag.NameList.withLimit P t))
+    (charged :
+      ∀ (G : LatticeGap.Selection P.R → LatticeDag.FieldNodes.Points)
+        (t : LatticeGap.Selection P.R → LatticeGap.Mixture),
+        LatticeOpen.Theories P op (j.namedFields a wardBeside) o G t →
+          ChargedWave.Pair (LatticeDag.NameList.withLimit P t) j.base)
+    (expansionBound :
+      ∀ (G : LatticeGap.Selection P.R → LatticeDag.FieldNodes.Points)
+        (t : LatticeGap.Selection P.R → LatticeGap.Mixture),
+        LatticeOpen.Theories P op (j.namedFields a wardBeside) o G t →
+          LatticeDag.RingSplit.ExpansionBound (LatticeDag.NameList.withLimit P t))
+    (stressWard :
+      ∀ (G : LatticeGap.Selection P.R → LatticeDag.FieldNodes.Points)
+        (t : LatticeGap.Selection P.R → LatticeGap.Mixture),
+        LatticeOpen.Theories P op (j.namedFields a wardBeside) o G t →
+          LatticeDag.WardLabels.StressWard (LatticeDag.NameList.withLimit P t))
+    (measuredLaw :
+      ∀ (G : LatticeGap.Selection P.R → LatticeDag.FieldNodes.Points)
+        (t : LatticeGap.Selection P.R → LatticeGap.Mixture),
+        LatticeOpen.Theories P op (j.namedFields a wardBeside) o G t →
+          LatticeDag.FieldNodes.LatticeFacts (LatticeDag.NameList.withLimit P t) { o := LatticeDag.opsOf op, G := G } →
+            ∀ (b : LatticeGap.Selection P.R), LatticeGap.EnergyZero (t b).T → ChiralAlignment.MeasuredAt j.base b)
+    (signal : ExactContacts.Marked.SpreadMargin X)
+    (periodicEstimate : ExactContacts.Jet.admits X ExactContacts.Jet.bounded)
+    (nullOnP :
+      ∀ (G : LatticeGap.Selection P.R → LatticeDag.FieldNodes.Points)
+        (t : LatticeGap.Selection P.R → LatticeGap.Mixture),
+        LatticeOpen.Theories P op (j.namedFields a wardBeside) o G t →
+          ExactContacts.Jet.Comparison (LatticeDag.auxOf X t))
+    (sameExpansion :
+      ∀ (G : LatticeGap.Selection P.R → LatticeDag.FieldNodes.Points)
+        (t : LatticeGap.Selection P.R → LatticeGap.Mixture),
+        LatticeOpen.Theories P op (j.namedFields a wardBeside) o G t →
+          LatticeDag.Xi.SameExpansion (LatticeDag.auxOf X t)) :
+    ExactContacts.Requirements P op D X j o a
+def ExactContacts.Marked.SpreadMargin : {P : LatticeGap.Programme} → LatticeGap.Xi.Auxiliary P → Prop :=
+fun {P} X =>
+  ∃ r,
+    0 < r ∧
+      ∃ b,
+        0 < b ∧
+          MagneticVacuum.Rectangles fun i N =>
+            b * (LatticeGap.Magnetic.vacuum (X.size N) (P.tr.β i N) 0).re ≤
+              (X.Z i N * P.tr.a N) ^ 2 * ExactContacts.Marked.spread (X.size N) (P.tr.β i N) r
+def LatticeGap.Xi.FourModes : Prop :=
+∃ c n₀,
+  0 < c ∧
+    ∀ (n : ℕ) [inst : NeZero n],
+      n₀ ≤ n →
+        4 ∣ n →
+          ∃ U₀,
+            ∀ (U : XuGap.ActualFiniteSU2OverlapU01.Config n),
+              (∀ (l : XuGap.ActualFiniteSU2OverlapU01.Link n) (i j : Fin 2),
+                  ‖XuGap.ActualFiniteSU2OverlapU01.fundamental (U l) i j -
+                        XuGap.ActualFiniteSU2OverlapU01.fundamental (U₀ l) i j‖ ≤
+                    (↑n ^ 4)⁻¹) →
+                LatticeGap.Magnetic.gaugeDensity 0 U ≠ 0 ∧
+                  Module.finrank ℂ ↥(LinearMap.ker (Matrix.mulVecLin (LatticeGap.Magnetic.overlap U))) = 4 ∧
+                    (∀ (v : XuGap.ActualFiniteSU2OverlapU01.Slot n → ℂ),
+                        Matrix.mulVec (LatticeGap.Magnetic.overlap U) v = 0 →
+                          Matrix.mulVec XuGap.ActualFiniteSU2OverlapU01.chir v = v) ∧
+                      ∀ (w : XuGap.ActualFiniteSU2OverlapU01.Slot n → ℂ),
+                        (∀ (v : XuGap.ActualFiniteSU2OverlapU01.Slot n → ℂ),
+                            Matrix.mulVec (LatticeGap.Magnetic.overlap U) v = 0 → star v ⬝ᵥ w = 0) →
+                          (c / ↑n) ^ 2 * ∑ i, ‖w i‖ ^ 2 ≤ ∑ i, ‖Matrix.mulVec (LatticeGap.Magnetic.overlap U) w i‖ ^ 2
+def LatticeGap.Existence : Prop :=
+∃ tr R v, LatticeGap.IsLatticeLimit R v ∧ ∀ᵐ (l : v.Λ) ∂v.μ, GoT.SYM (v.T l) ∧ LatticeGap.NoNumber (v.T l)
+def LatticeGap.FinalMassless : Prop :=
+∃ tr R v, tr.Massless ∧ LatticeGap.IsLatticeLimit R v ∧ ∀ᵐ (l : v.Λ) ∂v.μ, LatticeGap.Good (v.T l)
+def LatticeGap.Final : Prop :=
+∃ tr R v, LatticeGap.IsLatticeLimit R v ∧ ∀ᵐ (l : v.Λ) ∂v.μ, LatticeGap.Good (v.T l)
+def ExactContacts.Marked.MassiveMargin : {P : LatticeGap.Programme} → LatticeGap.Xi.Auxiliary P → Prop :=
+fun {P} X =>
+  ∃ f g,
+    ExactContacts.Marked.Profiles X.d f g ∧
+      ∃ b,
+        0 < b ∧
+          MagneticVacuum.Rectangles fun i N =>
+            b ≤ (ExactContacts.Marked.massivePair X i N f g (ExactContacts.Marked.smallMass (X.size N))).re
+def ExactContacts.Marked.MassiveBound : {P : LatticeGap.Programme} → LatticeGap.Xi.Auxiliary P → Prop :=
+fun {P} X =>
+  ∀ (f g : GoT.Test),
+    ExactContacts.Marked.Profiles X.d f g →
+      ∃ C,
+        ∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop,
+          (ExactContacts.Marked.massivePair X i N f g (ExactContacts.Marked.smallMass (X.size N))).re ≤ C
+def ExactContacts.Marked.smallMass : ℕ → ℝ :=
+fun n => ExactContacts.Marked.strength n ^ 2 / ↑(Fintype.card (XuGap.ActualFiniteSU2OverlapU01.Slot n))
+def ExactContacts.Marked.strength : ℕ → ℝ :=
+fun n => ((↑n)⁻¹ ^ 10) ^ n ^ 4
+def ExactContacts.Marked.probeLaw : (n : ℕ) →
+  [inst : NeZero n] → ℝ → ℝ → MeasureTheory.Measure (XuGap.ActualFiniteSU2OverlapU01.Config n) :=
+fun n [NeZero n] β m =>
+  (XuGap.ActualFiniteSU2OverlapU01.linkMeasure n).withDensity fun U =>
+    ENNReal.ofReal (ExactContacts.Marked.probe β m U / (LatticeGap.Magnetic.vacuum n β m).re)
+def ExactContacts.Marked.SingleMargin : {P : LatticeGap.Programme} → LatticeGap.Xi.Auxiliary P → Prop :=
+fun {P} X => ∃ r, 0 < r ∧ ∃ b, 0 < b ∧ MagneticVacuum.Rectangles fun i N => b ≤ ExactContacts.Marked.singleTail X r i N
+GoT.gapOfTheory : GoT.Stmt.Root
+'GoT.gapOfTheory' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.contact_thirteen {tr : LatticeGap.Trajectory} (R : LatticeGap.Renormalization tr)
+  (z : ℕ → ℕ → ↥LatticeGap.Label → GoT.Test → ℂ) :
+  LatticeDag.Ordered.ContactIsLower (↑(LatticeGap.Label.dim 13)) (ExactContacts.ordinary R)
+    (ExactContacts.plainScalar R z) R z
+'ExactContacts.contact_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.forward_thirteen {tr : LatticeGap.Trajectory} (R : LatticeGap.Renormalization tr)
+  (z : ℕ → ℕ → ↥LatticeGap.Label → GoT.Test → ℂ) :
+  LatticeDag.Ordered.ContactIsLower (↑(LatticeGap.Label.dim 13)) R z (SectorGap.LocalOrder.Wick.transform R)
+    (ExactContacts.orderedScalar R z)
+'ExactContacts.forward_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.short_words {tr : LatticeGap.Trajectory} (R : LatticeGap.Renormalization tr)
+  (z : ℕ → ℕ → ↥LatticeGap.Label → GoT.Test → ℂ) {i N : ℕ} (h : 4 ≤ tr.size i N) (w : LatticeDag.BoundsSplit.Word)
+  (hw : ∀ p ∈ w, p.1 ∈ LatticeGap.Label.dim 13) :
+  LatticeDag.BoundsSplit.wordVal (ExactContacts.ordinary R) (ExactContacts.plainScalar R z) i N w =
+    LatticeDag.Ordered.wordO R z i N w
+'ExactContacts.short_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.forward_words {tr : LatticeGap.Trajectory} (R : LatticeGap.Renormalization tr)
+  (z : ℕ → ℕ → ↥LatticeGap.Label → GoT.Test → ℂ) {i N : ℕ} (h : 4 ≤ tr.size i N) (w : LatticeDag.BoundsSplit.Word)
+  (hw : ∀ p ∈ w, p.1 ∈ LatticeGap.Label.dim 13) :
+  LatticeDag.BoundsSplit.wordVal R z i N w =
+    LatticeDag.Ordered.wordO (SectorGap.LocalOrder.Wick.transform R) (ExactContacts.orderedScalar R z) i N w
+'ExactContacts.forward_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.stripe_separation {n : ℕ} [NeZero n] (hn : 4 ≤ n) (he : Even n) {a : ℝ} (ha : 0 < a) (β : ℝ)
+  (x : XuGap.ActualFiniteSU2OverlapU01.Site n) :
+  ∃ U V,
+    0 < XuGap.ActualFiniteSU2OverlapU01.gaugeDensity β U ∧
+      0 < XuGap.ActualFiniteSU2OverlapU01.gaugeDensity β V ∧
+        (∀ (P : LatticeGap.Raw),
+            ExactContacts.scalarPart ((LatticeGap.polyAt a U x) P) =
+              ExactContacts.scalarPart ((LatticeGap.polyAt a V x) P)) ∧
+          ExactContacts.scalarPart (ExactContacts.orderedTest a U x) -
+              ExactContacts.scalarPart (ExactContacts.orderedTest a V x) =
+            ↑(a ^ (-7)) * (4000000 / 1000002000001)
+'ExactContacts.stripe_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.obstruction {n : ℕ} [NeZero n] (hn : 4 ≤ n) (he : Even n) {a : ℝ} (ha : 0 < a) (β : ℝ)
+  (x : XuGap.ActualFiniteSU2OverlapU01.Site n) (P : LatticeGap.Raw) :
+  ∃ U,
+    0 < XuGap.ActualFiniteSU2OverlapU01.gaugeDensity β U ∧
+      a ^ (-7) * (2000000 / 1000002000001) ≤
+        ‖ExactContacts.scalarPart (ExactContacts.orderedTest a U x - (LatticeGap.polyAt a U x) P)‖
+'ExactContacts.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.no_exact_raw {n : ℕ} [NeZero n] (hn : 4 ≤ n) (he : Even n) {a : ℝ} (ha : 0 < a) (β : ℝ)
+  (x : XuGap.ActualFiniteSU2OverlapU01.Site n) :
+  ¬∃ P,
+      ∀ (U : XuGap.ActualFiniteSU2OverlapU01.Config n),
+        0 < XuGap.ActualFiniteSU2OverlapU01.gaugeDensity β U →
+          ExactContacts.orderedTest a U x = (LatticeGap.polyAt a U x) P
+'ExactContacts.no_exact_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.retained_words {tr : LatticeGap.Trajectory} {R : LatticeGap.Renormalization tr}
+  (z : ℕ → ℕ → ↥LatticeGap.Label → GoT.Test → ℂ) (h : ExactContacts.chosen R = R) {i N k : ℕ}
+  (u : k < 6 + 2 * tr.size i N) (w : LatticeDag.BoundsSplit.Word) (hw : ∀ p ∈ w, p.1 ∈ LatticeGap.Label.dim k) :
+  LatticeDag.BoundsSplit.wordVal (ExactContacts.ordinary R) (ExactContacts.plainScalar R z) i N w =
+    LatticeDag.Ordered.wordO R z i N w
+'ExactContacts.retained_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.contact_all {tr : LatticeGap.Trajectory} {R : LatticeGap.Renormalization tr}
+  (z : ℕ → ℕ → ↥LatticeGap.Label → GoT.Test → ℂ) (h : ExactContacts.chosen R = R) (G : Set ↥LatticeGap.Label) :
+  LatticeDag.Ordered.ContactIsLower G (ExactContacts.ordinary R) (ExactContacts.plainScalar R z) R z
+'ExactContacts.contact_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.contact_all_forward {tr : LatticeGap.Trajectory} {R : LatticeGap.Renormalization tr}
+  (z : ℕ → ℕ → ↥LatticeGap.Label → GoT.Test → ℂ) (h : ExactContacts.chosen R = R) (G : Set ↥LatticeGap.Label) :
+  LatticeDag.Ordered.ContactIsLower G R z (SectorGap.LocalOrder.Wick.transform R) (ExactContacts.orderedScalar R z)
+'ExactContacts.contact_all_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.exact_pair {tr : LatticeGap.Trajectory} (z : ℕ → ℕ → ↥LatticeGap.Label → GoT.Test → ℂ)
+  (R : LatticeGap.Renormalization tr) (G : Set ↥LatticeGap.Label) :
+  LatticeDag.Ordered.ContactIsLowerN G (ExactContacts.ordinary (ExactContacts.chosen R))
+      (ExactContacts.plainScalar (ExactContacts.chosen R) z) (ExactContacts.chosen R) z ∧
+    LatticeDag.Ordered.ContactIsLowerN G (ExactContacts.chosen R) z
+      (SectorGap.LocalOrder.Wick.transform (ExactContacts.chosen R))
+      (ExactContacts.orderedScalar (ExactContacts.chosen R) z)
+'ExactContacts.exact_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Box.rows_ordinary {tr : LatticeGap.Trajectory} (b : ExactContacts.Box tr)
+  (R : LatticeGap.Renormalization tr) (i N : ℕ) (V : ↥LatticeGap.Label) : ExactContacts.LocalAgreement (b.rows R) i N V
+'ExactContacts.Box.rows_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Box.rows_periodic {tr : LatticeGap.Trajectory} (b : ExactContacts.Box tr)
+  (R : LatticeGap.Renormalization tr) (i N : ℕ) (V : ↥LatticeGap.Label) (γ : List (Fin 4)) :
+  (ExactContacts.screen (b.lattice N).n) ((((b.rows R).ren i N) V) γ) = (((b.rows R).ren i N) V) γ
+'ExactContacts.Box.rows_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Box.rows_same {tr : LatticeGap.Trajectory} (b : ExactContacts.Box tr) (R : LatticeGap.Renormalization tr)
+  (k i : ℕ) :
+  ∀ᶠ (N : ℕ) in Filter.atTop,
+    ∀ V ∈ LatticeGap.Label.dim k,
+      ((b.rows R).ren i N) V = ((ExactContacts.chosen R).ren i N) V ∧
+        ((ExactContacts.ordinary (b.rows R)).ren i N) V = ((ExactContacts.ordinary (ExactContacts.chosen R)).ren i N) V
+'ExactContacts.Box.rows_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.plus_unit {a : ℝ} (ha : 0 < a) : (ExactContacts.unitAt a) LatticeGap.Xi.plusRaw = -3 * ↑(a ^ (-3))
+'ExactContacts.plus_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Seed.coefficients {tr : LatticeGap.Trajectory} (s : ExactContacts.Seed tr) :
+  NativeDelay.Alphabet (ExactContacts.ordinary s.ordered) s.unrestricted
+'ExactContacts.Seed.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Seed.same_vacua {tr : LatticeGap.Trajectory} (s : ExactContacts.Seed tr)
+  (t : LatticeGap.Selection (ExactContacts.ordinary s.ordered)) (v : LatticeGap.Vacua) (ξ : ℂ) :
+  SelectedVacua.Constructed ((ExactContacts.ordinary s.ordered).sub t.p t.c ⋯ ⋯) v ξ ↔
+    SelectedVacua.Constructed (s.unrestricted.sub t.p t.c ⋯ ⋯) v ξ
+'ExactContacts.Seed.same_vacua' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Seed.corr_periodic {tr : LatticeGap.Trajectory} (s : ExactContacts.Seed tr)
+  (l : LatticeGap.Selection (ExactContacts.ordinary s.ordered) → LatticeGap.Mixture)
+  (p : ExactContacts.Profiles s.small) (r i N : ℕ) {w : LatticeGap.Xi.Word ↥LatticeGap.Label}
+  (h : 2 * s.small.d ≤ tr.side i) (u : ∀ f ∈ LatticeGap.Xi.tests w, tsupport ⇑f ⊆ LatticeGap.Xi.cube s.small.d) :
+  (s.auxiliary l p).corr i N w = s.wordP l r i N w
+'ExactContacts.Seed.corr_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Seed.common_iff {tr : LatticeGap.Trajectory} (s : ExactContacts.Seed tr)
+  (l : LatticeGap.Selection (ExactContacts.ordinary s.ordered) → LatticeGap.Mixture)
+  (p : ExactContacts.Profiles s.small) (r : ℕ) : LatticeDag.Xi.SameExpansion (s.auxiliary l p) ↔ s.common l r
+'ExactContacts.Seed.common_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Seed.null_iff {tr : LatticeGap.Trajectory} (s : ExactContacts.Seed tr)
+  (l : LatticeGap.Selection (ExactContacts.ordinary s.ordered) → LatticeGap.Mixture)
+  (p : ExactContacts.Profiles s.small) (r : ℕ) : Recon.NullOnP (s.auxiliary l p) ↔ s.null l p r
+'ExactContacts.Seed.null_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Seed.example_access {tr : LatticeGap.Trajectory} (p : ExactContacts.Box tr) :
+  ∃ b,
+    TotalJets.Represents b ∧
+      ∀ (k : ℕ),
+        ∀ᶠ (N : ℕ) in Filter.atTop,
+          ∀ (i : ℕ),
+            ∀ V ∈ LatticeGap.Label.dim k,
+              (ExactContacts.Jet.readRows b) (((ExactContacts.Seed.exampleSeed p).ordered.ren i N) V) = V ∧
+                (ExactContacts.Jet.readRows b)
+                    ((ExactContacts.Jet.undoRows (tr.a N))
+                      (((ExactContacts.ordinary (ExactContacts.Seed.exampleSeed p).ordered).ren i N) V)) =
+                  V
+'ExactContacts.Seed.example_access' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Seed.derivatives {tr : LatticeGap.Trajectory} (s : ExactContacts.Seed tr)
+  (l : LatticeGap.Selection (ExactContacts.ordinary s.derived.ordered) → LatticeGap.Mixture)
+  (o : LatticeGap.Selection (s.derived.programme l).R → LatticeDag.Construct.Moves) (r : ℕ)
+  (G : LatticeGap.Selection (s.derived.programme l).R → LatticeDag.FieldNodes.Points) :
+  LatticeOpen.Words (s.derived.programme l) (ExactContacts.Jet.physical (s.derived.programme l) o)
+      (s.derived.fields l r) G →
+    LatticeDag.FieldNodes.Derivatives (s.derived.programme l)
+      { o := LatticeDag.opsOf (ExactContacts.Jet.physical (s.derived.programme l) o), G := G }
+'ExactContacts.Seed.derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Seed.exact_prices {tr : LatticeGap.Trajectory} (s : ExactContacts.Seed tr)
+  (l : LatticeGap.Selection (ExactContacts.ordinary s.derived.ordered) → LatticeGap.Mixture)
+  (o : LatticeGap.Selection (s.derived.programme l).R → LatticeDag.Construct.Moves) (p : ExactContacts.Profiles s.small)
+  (r : ℕ) {names : LatticeDag.FieldNodes.Names} (z : tr.Massless) :
+  ExactContacts.Prices (s.derived.programme l) (ExactContacts.Jet.physical (s.derived.programme l) o)
+      (s.derived.notes r) (s.derived.auxiliary l p) names (s.derived.fields l r) ↔
+    ExactContacts.Estimates (s.derived.programme l) (ExactContacts.Jet.physical (s.derived.programme l) o)
+      (s.derived.notes r) (s.derived.auxiliary l p) names (s.derived.fields l r)
+'ExactContacts.Seed.exact_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Requirements.exact_tests {P : LatticeGap.Programme}
+  {op : LatticeGap.Selection P.R → LatticeDag.Construct.Moves} {D : LatticeDag.BoundsSplit.Notes P.tr}
+  {X : LatticeGap.Xi.Auxiliary P} {j : ExactContacts.Currents} {o : LatticeDag.Ordered.Fields P}
+  {a : ExactContacts.Jet.Regular o.R} :
+  ExactContacts.Requirements P op D X j o a ↔
+    ∃ (u : FieldBasis.testsHalf ExactContacts.Jet.old o.R j.base), ExactContacts.Prices P op D X (j.namedFields a u) o
+'ExactContacts.Requirements.exact_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Seed.genuine {tr : LatticeGap.Trajectory} (s : ExactContacts.Seed tr)
+  (l : LatticeGap.Selection (ExactContacts.ordinary s.derived.ordered) → LatticeGap.Mixture)
+  (o : LatticeGap.Selection (s.derived.programme l).R → LatticeDag.Construct.Moves) (p : ExactContacts.Profiles s.small)
+  (r : ℕ) (j : ExactContacts.Currents) (h : s.asks l o p r j) :
+  (s.setting l o p r j h).names.J = LatticeSymm.current j.s j.t ∧
+    (s.setting l o p r j h).names.φ = j.c • LatticeDag.NameList.plusLabel ∧
+      (∀ (α : Fin 2),
+          TotalJets.Intertwines ((s.setting l o p r j h).names.δ α) ∧
+            TotalJets.Intertwines ((s.setting l o p r j h).names.δb α)) ∧
+        ∀ (b : LatticeGap.Selection (s.derived.programme (s.setting l o p r j h).limit).R),
+          (LatticeDag.opsOf (s.setting l o p r j h).op b).der = TotalJets.D
+'ExactContacts.Seed.genuine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Seed.joint {tr : LatticeGap.Trajectory} (s : ExactContacts.Seed tr)
+  (l : LatticeGap.Selection (ExactContacts.ordinary s.derived.ordered) → LatticeGap.Mixture)
+  (o : LatticeGap.Selection (s.derived.programme l).R → LatticeDag.Construct.Moves) (p : ExactContacts.Profiles s.small)
+  (r : ℕ) (j : ExactContacts.Currents) (h : s.asks l o p r j) {u k : ℕ} (lat : LatticeDag.ExplicitLattice tr u k)
+  (c : LatticeDag.Energy.Choice tr) (m : tr.Massless ∨ (s.setting l o p r j h).comparison) :
+  ∃ t v ξ,
+    MagneticVacuum.Detect (s.derived.auxiliary l p) t.p t.c ∧
+      SelectedVacua.Readout t.S v ∧
+        SelectedVacua.Constructed ((ExactContacts.ordinary s.derived.ordered).sub t.p t.c ⋯ ⋯) v ξ ∧
+          SelectedVacua.Constructed (s.derived.unrestricted.sub t.p t.c ⋯ ⋯) v ξ ∧
+            ∀ᵐ (i : v.Λ) ∂v.μ, LatticeGap.Good (v.T i) ∧ SelectedVacua.MeasuredSquare (v.T i) ξ
+'ExactContacts.Seed.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.derived_massless {fam : LatticeGap.CouplingFamily} {j l K : ℕ} (lat : LatticeDag.Energy.Lattices fam j l)
+  (hK : 0 < K) (S : LatticeDag.Energy.Disk fam) {C₁ : ℝ} (h0 : 0 < C₁) (hI : fam.lo + 4 * C₁ ≤ fam.hi)
+  (est : PressureRatio.PressureFive S l K C₁) {Q : ℕ → ℝ → Prop}
+  (cond : ∀ (n : ℕ), ∀ᵐ (δ : ℝ) ∂MeasureTheory.volume.restrict (LatticeDag.Energy.cut fam h0 ⋯).I, Q n δ)
+  (rest : ExactContacts.AfterSelection S (LatticeDag.Energy.cut fam h0 ⋯).I Q ExactContacts.FromTests) :
+  LatticeGap.Existence ∧ LatticeGap.FinalMassless
+'ExactContacts.derived_massless' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.derived_open {fam : LatticeGap.CouplingFamily} {j l K : ℕ} (lat : LatticeDag.Energy.Lattices fam j l)
+  (hK : 0 < K) (S : LatticeDag.Energy.Disk fam) {C₁ : ℝ} (h0 : 0 < C₁) (hI : fam.lo + 4 * C₁ ≤ fam.hi)
+  (est : PressureRatio.PressureFive S l K C₁) {Q : ℕ → ℝ → Prop}
+  (cond : ∀ (n : ℕ), ∀ᵐ (δ : ℝ) ∂MeasureTheory.volume.restrict (LatticeDag.Energy.cut fam h0 ⋯).I, Q n δ)
+  (rest : ExactContacts.AfterSelection S (LatticeDag.Energy.cut fam h0 ⋯).I Q ExactContacts.FromTestsWithMass) :
+  LatticeGap.Existence ∧ LatticeGap.Final
+'ExactContacts.derived_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.active_iff {n : ℕ} {D G : XuGap.ActualFiniteSU2OverlapU01.Op n}
+  {l : List (XuGap.ActualFiniteSU2OverlapU01.Slot n)} (h : ExactContacts.Marked.GW D G) [NeZero n]
+  (p : ExactContacts.Marked.Pure G l) :
+  (XuGap.OriginalMeasure.Occupied.gaussian (XuGap.ActualFiniteSU2OverlapU01.charge * D))
+        (ExactContacts.Marked.stack l) ≠
+      0 ↔
+    Module.finrank ℂ ↥(LinearMap.ker (Matrix.mulVecLin D)) = l.length ∧ ExactContacts.Marked.Sees D l
+'ExactContacts.Marked.active_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.four_iff {n : ℕ} {D : XuGap.ActualFiniteSU2OverlapU01.Op n} {p q : ExactContacts.Marked.Point n}
+  [NeZero n] (h : ExactContacts.Marked.GW D XuGap.ActualFiniteSU2OverlapU01.chir) (d : p ≠ q) :
+  (XuGap.OriginalMeasure.Occupied.gaussian (XuGap.ActualFiniteSU2OverlapU01.charge * D))
+        (ExactContacts.Marked.mark p * ExactContacts.Marked.mark q) ≠
+      0 ↔
+    ExactContacts.Marked.Active D p q
+'ExactContacts.Marked.four_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.magnetic_pos_iff {β : ℝ} (b : XuGap.ActualFiniteSU2OverlapU01.Geometry)
+  {U : XuGap.ActualFiniteSU2OverlapU01.Config b.n} (h : LatticeGap.Magnetic.gaugeDensity β U ≠ 0)
+  {x y : ExactContacts.Marked.Point b.n} (d : x ≠ y) :
+  0 <
+      (XuGap.OriginalMeasure.Occupied.gaussian (XuGap.ActualFiniteSU2OverlapU01.charge * LatticeGap.Magnetic.overlap U))
+        (ExactContacts.Marked.mark x * ExactContacts.Marked.mark y) ↔
+    ExactContacts.Marked.Active (LatticeGap.Magnetic.overlap U) x y
+'ExactContacts.Marked.magnetic_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.spectral_pair (b : XuGap.ActualFiniteSU2OverlapU01.Geometry) {β : ℝ}
+  {U : XuGap.ActualFiniteSU2OverlapU01.Config b.n} (h : LatticeGap.Magnetic.gaugeDensity β U ≠ 0)
+  {p q : ExactContacts.Marked.Point b.n} (d : p ≠ q) :
+  (XuGap.OriginalMeasure.Occupied.gaussian (XuGap.ActualFiniteSU2OverlapU01.charge * LatticeGap.Magnetic.overlap U))
+      (ExactContacts.Marked.mark p * ExactContacts.Marked.mark q) =
+    ↑(ExactContacts.Marked.twoWeight (LatticeGap.Magnetic.overlap U) p q)
+'ExactContacts.Marked.spectral_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.marginal_mass {n : ℕ} {D : XuGap.ActualFiniteSU2OverlapU01.Op n}
+  (r : ExactContacts.Marked.Reachable D) (p : ExactContacts.Marked.Point n) :
+  ∑ q, ExactContacts.Marked.twoWeight D p q =
+    ExactContacts.Marked.unitMass D *
+      (ExactContacts.Marked.zeroProjection D (ExactContacts.Marked.first p) (ExactContacts.Marked.first p)).re
+'ExactContacts.Marked.marginal_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.aligned_pair {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) {i : ℕ}
+  (h : 2 * X.d ≤ P.tr.side i) : ExactContacts.Marked.Matched X i
+'ExactContacts.Marked.aligned_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.signal_iff_probe {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) :
+  MagneticVacuum.Signal X ↔ ExactContacts.Marked.ProbeMargin X
+'ExactContacts.Marked.signal_iff_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.signal_iff_witness {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) :
+  MagneticVacuum.Signal X ↔ MagneticVacuum.Witness X
+'ExactContacts.Marked.signal_iff_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.original_iff {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) :
+  LatticeDag.Xi.TwistedPair X ↔
+    ∃ b,
+      0 < b ∧
+        ∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop,
+          b * (LatticeGap.Magnetic.vacuum (X.size N) (P.tr.β i N) 0).re ≤
+            (X.Z i N * P.tr.a N) ^ 2 * ExactContacts.Marked.total X i N X.f X.g
+'ExactContacts.Marked.original_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.signal_iff_spread {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) :
+  MagneticVacuum.Signal X ↔ ExactContacts.Marked.SpreadMargin X
+'ExactContacts.Marked.signal_iff_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.pairs_iff_spread {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) :
+  (∀ (f g : GoT.Test), LatticeGap.Xi.SepP X.d [f, g] → ∃ C, ∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop, ‖X.pair i N f g‖ ≤ C) ↔
+    ExactContacts.Marked.SpreadBound X
+'ExactContacts.Marked.pairs_iff_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.common_modes (s : XuGap.MagneticGrid.Selection) :
+  LinearMap.range (XuGap.MagneticKernel.cellMode s.ε) = XuGap.MagneticGrid.Regularity.weakSpace s.ε ∧
+    Module.finrank ℂ ↥(XuGap.MagneticKernel.smoothKernel s.ε) = 4 ∧
+      ∀ (x : ↥XuGap.MagneticGrid.CellSpace),
+        (XuGap.MagneticGrid.limitingProjection s) x = x ↔
+          ∃! f,
+            XuGap.MagneticGrid.Regularity.Test f ∧
+              XuGap.MagneticGrid.harmonic s.ε f ∧ f =ᵐ[XuGap.NativeGridCells947.unitMeasure] ↑↑x
+'ExactContacts.Marked.common_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.all_even (s : XuGap.MagneticGrid.Selection) :
+  ∃ η,
+    0 < η ∧
+      ∀ᶠ (n : ℕ) in Filter.atTop,
+        ∀ [inst : NeZero n],
+          Even n →
+            ∀ (U : XuGap.ActualFiniteSU2OverlapU01.Config n),
+              (∀ (l : XuGap.ActualFiniteSU2OverlapU01.Link n) (i j : Fin 2),
+                  ‖XuGap.ActualFiniteSU2OverlapU01.fundamental (U l) i j -
+                        XuGap.ActualFiniteSU2OverlapU01.fundamental (XuGap.MagneticGrid.reference s.ε n l) i j‖ ≤
+                    η / ↑n) →
+                (∀ (β : ℝ), 0 ≤ β → 0 < LatticeGap.Magnetic.gaugeDensity β U) ∧
+                  ExactContacts.Marked.FourPositive (LatticeGap.Magnetic.overlap U) ∧
+                    ∀ (w : XuGap.ActualFiniteSU2OverlapU01.Slot n → ℂ),
+                      (∀ (v : XuGap.ActualFiniteSU2OverlapU01.Slot n → ℂ),
+                          Matrix.mulVec (LatticeGap.Magnetic.overlap U) v = 0 → star v ⬝ᵥ w = 0) →
+                        (s.ε / 192 / ↑n) ^ 2 * ∑ i, ‖w i‖ ^ 2 ≤
+                          ∑ i, ‖Matrix.mulVec (LatticeGap.Magnetic.overlap U) w i‖ ^ 2
+'ExactContacts.Marked.all_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.four_modes : LatticeGap.Xi.FourModes
+'ExactContacts.Marked.four_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.quadratic_radius (s : XuGap.MagneticGrid.Selection) (B : ℝ) (b : 0 < B) :
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ∀ [inst : NeZero n],
+      Even n →
+        ∀ (U : XuGap.ActualFiniteSU2OverlapU01.Config n),
+          (∀ (l : XuGap.ActualFiniteSU2OverlapU01.Link n) (i j : Fin 2),
+              ‖XuGap.ActualFiniteSU2OverlapU01.fundamental (U l) i j -
+                    XuGap.ActualFiniteSU2OverlapU01.fundamental (XuGap.MagneticGrid.reference s.ε n l) i j‖ ≤
+                B / ↑n ^ 2) →
+            ‖XuGap.MagneticGrid.planeProj (ExactContacts.Marked.actualModes U) -
+                  XuGap.MagneticGrid.planeProj (XuGap.MagneticGrid.continuumSpace s)‖ ≤
+              (ExactContacts.Marked.doubledRate s
+                    (XuGap.MagneticGrid.fineCost * XuGap.MagneticGrid.uniform_color.choose *
+                      XuGap.MagneticGrid.chartPrice s) +
+                  4 * (1536 / s.ε * XuGap.MagneticGrid.meshSlope * (B * (‖ExactContacts.Marked.linkMatrix‖ + 1)))) /
+                ↑n
+'ExactContacts.Marked.quadratic_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.original_positive {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) :
+  ∀ᶠ (N : ℕ) in Filter.atTop,
+    ∀ (i : ℕ), 2 * X.d ≤ P.tr.side i → 0 < (X.pair i N X.f X.g).re ∧ (X.pair i N X.f X.g).im = 0
+'ExactContacts.Marked.original_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.strict_pair {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) {f g : GoT.Test}
+  (t : ExactContacts.Marked.Profiles X.d f g) (a : f ≠ 0) (b : g ≠ 0) :
+  ∀ᶠ (N : ℕ) in Filter.atTop,
+    ∀ (i : ℕ),
+      (ExactContacts.Marked.event X i N f g).Nonempty ∧
+        ¬(ExactContacts.Marked.markedLaw X i N f g).AbsolutelyContinuous
+              (ExactContacts.Marked.vacuumLaw (X.size N) (P.tr.β i N)) ∧
+          (2 * X.d ≤ P.tr.side i → 0 < (X.pair i N f g).re ∧ (X.pair i N f g).im = 0)
+'ExactContacts.Marked.strict_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.original_limit {P : LatticeGap.Programme} {X : LatticeGap.Xi.Auxiliary P} {f g : GoT.Test}
+  (s : ExactContacts.Marked.Profiles X.d f g) (p : XuGap.MagneticGrid.PatchChoice) {x y : ↥XuGap.MagneticGrid.CellSpace}
+  (v : XuGap.MagneticGrid.FixedLines p.s x y) (i : ℕ → ℕ) (b : ∀ᶠ (N : ℕ) in Filter.atTop, 2 * X.d ≤ P.tr.side (i N)) :
+  (∀ᶠ (N : ℕ) in Filter.atTop,
+      0 <
+        (X.Z (i N) N * P.tr.a N) ^ 2 *
+          ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config (X.size N)) in ExactContacts.Marked.shrinkingPatch p (X.size N),
+            ExactContacts.Marked.sectorDensity (P.tr.β (i N) N)
+              U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure (X.size N)) ∧
+    Filter.Tendsto
+      (fun N =>
+        (∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config (X.size N)) in ExactContacts.Marked.shrinkingPatch p (X.size N),
+            ExactContacts.Marked.originalDensity X (i N) N f g
+              U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure (X.size N)) /
+          ↑((X.Z (i N) N * P.tr.a N) ^ 2 *
+              ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config (X.size N)) in
+                ExactContacts.Marked.shrinkingPatch p (X.size N),
+                ExactContacts.Marked.sectorDensity (P.tr.β (i N) N)
+                  U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure (X.size N)))
+      Filter.atTop
+      (nhds
+        (XuGap.MagneticGrid.continuumPair (ExactContacts.Marked.folded X.d f) (ExactContacts.Marked.folded X.d g) x y))
+'ExactContacts.Marked.original_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.tree_integral {n : ℕ} [NeZero n] (U : XuGap.ActualFiniteSU2OverlapU01.Config n) (r : ℝ)
+  (f : XuGap.ActualFiniteSU2OverlapU01.Config n → ℝ)
+  (a : MeasureTheory.Integrable f (XuGap.ActualFiniteSU2OverlapU01.linkMeasure n))
+  (e :
+    ∀ (g : XuGap.ActualFiniteSU2OverlapU01.Site n → ↥XuGap.ActualFiniteSU2OverlapU01.SU2)
+      (A : XuGap.ActualFiniteSU2OverlapU01.Config n), f (ExactContacts.Marked.gaugeMove g A) = f A) :
+  ∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config n) in ExactContacts.Marked.treePatch U r,
+      f A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n =
+    XuGap.ActualFiniteSU2OverlapU01.gaugeHaar.real (XuGap.MagneticGrid.linkBall 1 r) ^ (n ^ 4 - 1) *
+      ∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config n), f A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n
+'ExactContacts.Marked.tree_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.tree_numerator {P : LatticeGap.Programme} {X : LatticeGap.Xi.Auxiliary P} {f k : GoT.Test} {R : ℝ}
+  {M : ℕ} (p : XuGap.MagneticGrid.PatchChoice) (i N : ℕ) (t : ExactContacts.Marked.Profiles X.d f k)
+  (w :
+    XuGap.MagneticGrid.Regularity.commonLower (ExactContacts.Marked.folded X.d f) (ExactContacts.Marked.folded X.d k) R)
+  (m : 0 < M)
+  (z :
+    ExactContacts.Marked.Accurate p.s (ExactContacts.Marked.folded X.d f) (ExactContacts.Marked.folded X.d k) (R / 2)
+      (↑M)⁻¹ (X.size N))
+  (d : 2 * X.d ≤ P.tr.side i) :
+  ExactContacts.Marked.treeMass X p M R i N ≤ (X.Z i N * P.tr.a N) ^ 2 * ExactContacts.Marked.total X i N f k
+'ExactContacts.Marked.tree_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.tree_empty (b : XuGap.ActualFiniteSU2OverlapU01.Geometry) {β ρ : ℝ} (q : 0 ≤ β) (h : 0 < ρ)
+  (g : (0 + 4 * ρ * ↑b.n) * (↑b.n)⁻¹ ^ 2 ≤ 1 / 960)
+  (v : XuGap.MagneticGrid.flatLate (XuGap.MagneticGrid.meshCost 0 ρ b.n) XuGap.MagneticGrid.vacuumPath b.n) :
+  ExactContacts.Marked.linkFraction (ρ / ↑b.n) ^ (3 * b.n ^ 4 + 1) *
+      (XuGap.MagneticGrid.gaugeFloor b.n β (0 + 4 * ρ * ↑b.n) * XuGap.MagneticGrid.emptyFloor b.n) ≤
+    (LatticeGap.Magnetic.vacuum b.n β 0).re
+'ExactContacts.Marked.tree_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.outside_tubes {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) {K : ℝ} (k : 0 < K) :
+  ∃ ρ,
+    0 < ρ ∧
+      ∀ (m : ℕ → ℕ → ℕ) (U : (i N : ℕ) → Fin (m i N) → XuGap.ActualFiniteSU2OverlapU01.Config (X.size N)),
+        (∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop, ↑(m i N) ≤ K ^ X.size N ^ 4) →
+          ExactContacts.Marked.Preserved X fun i N => ⋃ j, ExactContacts.Marked.tube (U i N j) (ρ / ↑(X.size N))
+'ExactContacts.Marked.outside_tubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.outside_shrinking {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P)
+  (U : ℕ → (N : ℕ) → XuGap.ActualFiniteSU2OverlapU01.Config (X.size N)) (w : ℕ → ℕ → ℝ)
+  (h : ∀ (i : ℕ), Filter.Tendsto (fun N => ↑(X.size N) * w i N) Filter.atTop (nhds 0)) :
+  ExactContacts.Marked.Preserved X fun i N => ExactContacts.Marked.tube (U i N) (w i N)
+'ExactContacts.Marked.outside_shrinking' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.chiral_det {n : ℕ} {D H : XuGap.ActualFiniteSU2OverlapU01.Op n}
+  (g : ExactContacts.Marked.GW D XuGap.ActualFiniteSU2OverlapU01.chir) (w : ExactContacts.Marked.Balanced D)
+  (a : XuGap.ActualFiniteSU2OverlapU01.chir * H = H) (b : H * XuGap.ActualFiniteSU2OverlapU01.chir = H) :
+  Matrix.det (ExactContacts.Marked.oneSided D H) =
+    (ExactContacts.Marked.dual D * H * ExactContacts.Marked.frame D).det *
+      Matrix.det (D + ExactContacts.Marked.zeroProjection D)
+'ExactContacts.Marked.chiral_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.chiral_monomial {n : ℕ} {D : XuGap.ActualFiniteSU2OverlapU01.Op n}
+  (g : ExactContacts.Marked.GW D XuGap.ActualFiniteSU2OverlapU01.chir) (r : ExactContacts.Marked.Reachable D)
+  (p q : ExactContacts.Marked.Point n) :
+  (∀ (z : ℝ), 0 ≤ z → ExactContacts.Marked.chiralDifference D z p q = z ^ 4 * ExactContacts.Marked.twoWeight D p q) ∨
+    ExactContacts.Marked.twoWeight D p q = 0 ∧
+      ∃ d, 5 ≤ d ∧ ∃ c, 0 ≤ c ∧ ∀ (z : ℝ), 0 ≤ z → ExactContacts.Marked.chiralDifference D z p q = z ^ d * c
+'ExactContacts.Marked.chiral_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.tail_bracket (b : XuGap.ActualFiniteSU2OverlapU01.Geometry) (β : ℝ) {r : ℝ} (t : 0 < r) :
+  ExactContacts.Marked.Bracket (ExactContacts.Marked.chiralTail b.n β r) (ExactContacts.Marked.undividedTail β r)
+'ExactContacts.Marked.tail_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.pair_extraction {P : LatticeGap.Programme} {X : LatticeGap.Xi.Auxiliary P} {f g : GoT.Test}
+  (t : ExactContacts.Marked.Profiles X.d f g) {i : ℕ} (b : 2 * X.d ≤ P.tr.side i) (N : ℕ) :
+  Filter.Tendsto
+    (fun z =>
+      (X.Z i N * P.tr.a N) ^ 2 * (ExactContacts.Marked.chiralPair X i N f g z / z ^ 4) /
+        (LatticeGap.Magnetic.vacuum (X.size N) (P.tr.β i N) 0).re)
+    (nhdsWithin 0 (Set.Ioi 0)) (nhds (X.pair i N f g).re)
+'ExactContacts.Marked.pair_extraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.signal_iff_source {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) :
+  MagneticVacuum.Signal X ↔ ExactContacts.Marked.SourceMargin X
+'ExactContacts.Marked.signal_iff_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.pairs_iff_source {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) :
+  (∀ (f g : GoT.Test), LatticeGap.Xi.SepP X.d [f, g] → ∃ C, ∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop, ‖X.pair i N f g‖ ≤ C) ↔
+    ExactContacts.Marked.SourceBound X
+'ExactContacts.Marked.pairs_iff_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.source_accuracy {P : LatticeGap.Programme} {X : LatticeGap.Xi.Auxiliary P} {f g : GoT.Test}
+  (t : ExactContacts.Marked.Profiles X.d f g) (a : f ≠ 0) (b : g ≠ 0) {q : ℝ} (e : 0 < q) :
+  ∀ᶠ (N : ℕ) in Filter.atTop,
+    ∀ (i : ℕ),
+      2 * X.d ≤ P.tr.side i →
+        P.tr.β i N ≤ ↑(X.size N) ^ 2 →
+          (X.pair i N f g).re ≤ ExactContacts.Marked.sourceRead X i N f g ∧
+            ExactContacts.Marked.sourceRead X i N f g ≤ (1 + q ^ X.size N ^ 4) * (X.pair i N f g).re
+'ExactContacts.Marked.source_accuracy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.strength_tail {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) :
+  ∃ R,
+    0 < R ∧
+      ∀ (q : ℝ),
+        0 < q →
+          ∀ᶠ (N : ℕ) in Filter.atTop,
+            ∀ (i : ℕ),
+              2 * X.d ≤ P.tr.side i →
+                P.tr.β i N ≤ ↑(X.size N) ^ 2 →
+                  ∀ (r : ℝ),
+                    0 < r →
+                      ExactContacts.Marked.awayMass X i N r ≤ ExactContacts.Marked.singleTail X r i N ∧
+                        ExactContacts.Marked.singleTail X r i N ≤
+                          ExactContacts.Marked.awayMass X i N r +
+                            q ^ X.size N ^ 4 * ExactContacts.Marked.awayMass X i N R
+'ExactContacts.Marked.strength_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.signal_iff_single {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) :
+  MagneticVacuum.Signal X ↔ ExactContacts.Marked.SingleMargin X
+'ExactContacts.Marked.signal_iff_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.pairs_iff_single {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) :
+  (∀ (f g : GoT.Test), LatticeGap.Xi.SepP X.d [f, g] → ∃ C, ∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop, ‖X.pair i N f g‖ ≤ C) ↔
+    ExactContacts.Marked.SingleBound X
+'ExactContacts.Marked.pairs_iff_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.vacuum_spread (b : XuGap.ActualFiniteSU2OverlapU01.Geometry) (β : ℝ) {m : ℝ} (p : 0 ≤ m)
+  (q : m ≤ 1) (r : ℝ) :
+  m ^ 2 * ExactContacts.Marked.spread b.n β r ≤
+    2 * ((LatticeGap.Magnetic.vacuum b.n β m).re - (LatticeGap.Magnetic.vacuum b.n β 0).re)
+'ExactContacts.Marked.vacuum_spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.switched_price {I : Type} [Fintype I] [DecidableEq I] {D : Matrix I I ℂ} {m : ℝ}
+  (w : ExactContacts.Marked.Balanced D) (s : Finset I) (p : 0 ≤ m) (q : m ≤ 1) :
+  |√‖(ExactContacts.Marked.switched (ExactContacts.Marked.deformed D m) s).det‖ -
+        √‖(ExactContacts.Marked.switched D s).det‖| ≤
+    √(↑(Fintype.card I) * m)
+'ExactContacts.Marked.switched_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.switched_reading (b : XuGap.ActualFiniteSU2OverlapU01.Geometry) {β : ℝ}
+  {U : XuGap.ActualFiniteSU2OverlapU01.Config b.n} (h : LatticeGap.Magnetic.gaugeDensity β U ≠ 0)
+  {p q : ExactContacts.Marked.Point b.n} (d : p ≠ q) {m : ℝ} (u : 0 ≤ m) (v : m ≤ 1) :
+  (XuGap.OriginalMeasure.Occupied.gaussian
+        (XuGap.ActualFiniteSU2OverlapU01.charge * ExactContacts.Marked.deformed (LatticeGap.Magnetic.overlap U) m))
+      (ExactContacts.Marked.mark p * ExactContacts.Marked.mark q) =
+    ↑(ExactContacts.Marked.magnitude
+        (ExactContacts.Marked.switched (ExactContacts.Marked.deformed (LatticeGap.Magnetic.overlap U) m)
+          (ExactContacts.Marked.rowSet (ExactContacts.Marked.doubleRows p q))))
+'ExactContacts.Marked.switched_reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.singular_reading (b : XuGap.ActualFiniteSU2OverlapU01.Geometry) {β : ℝ}
+  {U : XuGap.ActualFiniteSU2OverlapU01.Config b.n} (h : LatticeGap.Magnetic.gaugeDensity β U ≠ 0)
+  {p q : ExactContacts.Marked.Point b.n} (d : p ≠ q) :
+  ExactContacts.Marked.magnitude
+      (ExactContacts.Marked.switched (LatticeGap.Magnetic.overlap U)
+        (ExactContacts.Marked.rowSet (ExactContacts.Marked.doubleRows p q))) =
+    ExactContacts.Marked.twoWeight (LatticeGap.Magnetic.overlap U) p q
+'ExactContacts.Marked.singular_reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.massive_ratio {P : LatticeGap.Programme} {X : LatticeGap.Xi.Auxiliary P} {f g : GoT.Test} {i : ℕ}
+  (t : ExactContacts.Marked.Profiles X.d f g) (b : 2 * X.d ≤ P.tr.side i) (N : ℕ) {m : ℝ} (u : 0 ≤ m) (v : m ≤ 1) :
+  ExactContacts.Marked.massivePair X i N f g m =
+    ↑((X.Z i N * P.tr.a N) ^ 2 *
+          ExactContacts.Marked.massiveIntegral (P.tr.β i N) m (ExactContacts.Marked.profileMask X N f g) /
+        (LatticeGap.Magnetic.vacuum (X.size N) (P.tr.β i N) m).re)
+'ExactContacts.Marked.massive_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.relative_pair {P : LatticeGap.Programme} {X : LatticeGap.Xi.Auxiliary P} {f g : GoT.Test}
+  (t : ExactContacts.Marked.Profiles X.d f g) (u : f ≠ 0) (v : g ≠ 0) {q : ℝ} (h : 0 < q) :
+  ∀ᶠ (N : ℕ) in Filter.atTop,
+    ∀ (i : ℕ),
+      2 * X.d ≤ P.tr.side i →
+        P.tr.β i N ≤ ↑(X.size N) ^ 2 →
+          ∀ (m : ℝ),
+            0 ≤ m →
+              m ≤ ExactContacts.Marked.smallMass (X.size N) →
+                ‖ExactContacts.Marked.massivePair X i N f g m - X.pair i N f g‖ ≤
+                  2 * q ^ X.size N ^ 4 * (X.pair i N f g).re
+'ExactContacts.Marked.relative_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.mass_compare {P : LatticeGap.Programme} {X : LatticeGap.Xi.Auxiliary P} {f g : GoT.Test}
+  (t : ExactContacts.Marked.Profiles X.d f g) :
+  ∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop,
+    ∀ (m : ℝ),
+      0 ≤ m →
+        m ≤ ExactContacts.Marked.smallMass (X.size N) →
+          ‖X.pair i N f g‖ ≤ 2 * (ExactContacts.Marked.massivePair X i N f g m).re ∧
+            (ExactContacts.Marked.massivePair X i N f g m).re ≤ 2 * ‖X.pair i N f g‖
+'ExactContacts.Marked.mass_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.signal_iff_massive {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) :
+  MagneticVacuum.Signal X ↔ ExactContacts.Marked.MassiveMargin X
+'ExactContacts.Marked.signal_iff_massive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.original_iff_massive {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) :
+  LatticeDag.Xi.TwistedPair X ↔
+    ∃ b,
+      0 < b ∧
+        ∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop,
+          b ≤ (ExactContacts.Marked.massivePair X i N X.f X.g (ExactContacts.Marked.smallMass (X.size N))).re
+'ExactContacts.Marked.original_iff_massive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.pairs_iff_massive {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) :
+  (∀ (f g : GoT.Test), LatticeGap.Xi.SepP X.d [f, g] → ∃ C, ∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop, ‖X.pair i N f g‖ ≤ C) ↔
+    ExactContacts.Marked.MassiveBound X
+'ExactContacts.Marked.pairs_iff_massive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.auxiliary_probability {m : ℝ} (u : 0 ≤ m) (v : m ≤ 1) {P : LatticeGap.Programme}
+  (X : LatticeGap.Xi.Auxiliary P) (i N : ℕ) :
+  MeasureTheory.IsProbabilityMeasure (ExactContacts.Marked.probeLaw (X.size N) (P.tr.β i N) m)
+'ExactContacts.Marked.auxiliary_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Marked.gram_expectation {m : ℝ} (u : 0 < m) (v : m ≤ 1) {P : LatticeGap.Programme}
+  {X : LatticeGap.Xi.Auxiliary P} {i : ℕ} {f g : GoT.Test} (t : ExactContacts.Marked.Profiles X.d f g)
+  (a : 2 * X.d ≤ P.tr.side i) (N : ℕ) :
+  MeasureTheory.Integrable (ExactContacts.Marked.minorColumn m (ExactContacts.Marked.profileMask X N f g))
+      (ExactContacts.Marked.probeLaw (X.size N) (P.tr.β i N) m) ∧
+    ExactContacts.Marked.massivePair X i N f g m =
+      ↑((X.Z i N * P.tr.a N) ^ 2 *
+          ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config (X.size N)),
+            ExactContacts.Marked.minorColumn m (ExactContacts.Marked.profileMask X N f g)
+              U ∂ExactContacts.Marked.probeLaw (X.size N) (P.tr.β i N) m)
+'ExactContacts.Marked.gram_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Majorana.all_ranks {N k : ℕ} [NeZero N] (e : Even N) {A : XuGap.OriginalMeasure.Kernel N}
+  (s : XuGap.OriginalMeasure.Skew A) (f : XuGap.OriginalMeasure.Rows N k) :
+  XuGap.ActualFiniteSU2OverlapU01.orderedWord N k A f ^ 2 = (XuGap.WardGram.border A f).det
+'ExactContacts.Majorana.all_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Majorana.word_growth {N k : ℕ} [NeZero N] (e : Even N) {A : XuGap.OriginalMeasure.Kernel N}
+  (s : XuGap.OriginalMeasure.Skew A) (f : XuGap.OriginalMeasure.Rows N k) {r : ℝ} (p : 0 < r) (v : ‖A‖ ≤ r) :
+  ‖XuGap.ActualFiniteSU2OverlapU01.orderedWord N k A f‖ ≤ r ^ ((N - k) / 2) * ∏ i, XuGap.WardGram.len (f i)
+'ExactContacts.Majorana.word_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Majorana.word_slope {N k : ℕ} [NeZero N] {A B : XuGap.OriginalMeasure.Kernel N}
+  (s : XuGap.OriginalMeasure.Skew A) (u : XuGap.OriginalMeasure.Skew B) (f : XuGap.OriginalMeasure.Rows N k)
+  (e : Even N) {z : ℂ} (h : ‖A + z • B‖ ≤ 1) :
+  ‖deriv (fun t => XuGap.ActualFiniteSU2OverlapU01.orderedWord N k (A + t • B) f) z‖ ≤
+    (Real.exp 1 * ∏ i, XuGap.WardGram.len (f i)) * (↑((N - k) / 2) * ‖B‖)
+'ExactContacts.Majorana.word_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Majorana.word_change {N k : ℕ} [NeZero N] {A B : XuGap.OriginalMeasure.Kernel N} (e : Even N)
+  (s : XuGap.OriginalMeasure.Skew A) (u : XuGap.OriginalMeasure.Skew B) (f : XuGap.OriginalMeasure.Rows N k)
+  (a : ‖A‖ ≤ 1) (b : ‖B‖ ≤ 1) :
+  ‖XuGap.ActualFiniteSU2OverlapU01.orderedWord N k B f - XuGap.ActualFiniteSU2OverlapU01.orderedWord N k A f‖ ≤
+    (Real.exp 1 * ∏ i, XuGap.WardGram.len (f i)) * (↑((N - k) / 2) * ‖B - A‖)
+'ExactContacts.Majorana.word_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Majorana.ordinary_words {k n : ℕ} [NeZero n] {x y : ℝ} (p : -1 ≤ x) (q : x ≤ y) (r : y ≤ 1)
+  (f : Fin k → XuGap.ActualFiniteSU2OverlapU01.Slot n → ℂ) {β : ℝ} {U : XuGap.ActualFiniteSU2OverlapU01.Config n}
+  (a : XuGap.ActualFiniteSU2OverlapU01.gaugeDensity β U ≠ 0) :
+  ‖XuGap.ActualFiniteSU2OverlapU01.fieldWord U y k f - XuGap.ActualFiniteSU2OverlapU01.fieldWord U x k f‖ ≤
+    ExactContacts.Majorana.price f * (y - x)
+'ExactContacts.Majorana.ordinary_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Majorana.magnetic_words {k n : ℕ} [NeZero n] {x y : ℝ} (p : -1 ≤ x) (q : x ≤ y) (r : y ≤ 1)
+  (f : Fin k → XuGap.ActualFiniteSU2OverlapU01.Slot n → ℂ) {β : ℝ} {U : XuGap.ActualFiniteSU2OverlapU01.Config n}
+  (a : LatticeGap.Magnetic.gaugeDensity β U ≠ 0) :
+  ‖(XuGap.OriginalMeasure.Occupied.gaussian (LatticeGap.Magnetic.majorana U y))
+          (XuGap.OriginalMeasure.Occupied.blade f) -
+        (XuGap.OriginalMeasure.Occupied.gaussian (LatticeGap.Magnetic.majorana U x))
+          (XuGap.OriginalMeasure.Occupied.blade f)‖ ≤
+    ExactContacts.Majorana.price f * (y - x)
+'ExactContacts.Majorana.magnetic_words' depends on axioms: [propext, Classical.choice, Quot.sound]

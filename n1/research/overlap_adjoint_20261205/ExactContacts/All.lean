@@ -1,0 +1,13 @@
+import ExactContacts.AllEven
+import ExactContacts.AllWords
+import ExactContacts.DerivedRoot
+import ExactContacts.JetExplicit
+import ExactContacts.LimitsP
+import ExactContacts.GramLaw
+import ExactContacts.SingleTest
+import ExactContacts.Obstruction
+import ExactContacts.Outside
+import ExactContacts.UniformProjection
+import GapOfTheory
+
+/-! # Combined import for the contact, field and original magnetic calculations -/

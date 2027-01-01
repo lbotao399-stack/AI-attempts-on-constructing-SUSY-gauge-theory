@@ -1,0 +1,23 @@
+# Replay and review boundary
+
+The target is Lean 4.19.0, commit 6caaee842e94, with the package revisions in [the project manifest](../../mass_gap_formal_20261227/lake-manifest.json). Use Python 3.10 or later. Prepare a Lake environment with that manifest and built Mathlib, including its dependency objects. From the repository root, give a new output directory outside the checkout.
+
+```sh
+pkg=n1/research/overlap_adjoint_20261205/ExactContacts
+python3 -I -B -W error -u "$pkg/verify.py" --env "$ENV419" --out "$OUT" --jobs 2
+```
+
+With no `--env`, the environment is `n1/research/mass_gap_formal_20261227`. The environment supplies Lean and Mathlib. Project modules are compiled into `$OUT`. Use `--sources-only` to check the source closure without a Lean build. One may first run `--upstream-only`, then rerun without that flag with `--resume` on the same private output. Resume validates content hashes, commands and recursive import fingerprints and assumes the builder controls those records. For a separate review start with a fresh output directory.
+
+## Sources
+
+[sources.tsv](sources.tsv) gives each import name, repository path, original SHA-256 and, where different, the SHA-256 after applying [compat.json](compat.json). The latter gives zero-based half-open ranges and the complete replacement lines. These edits are local to the replay. They disambiguate identifiers under the combined imports and redirect two flat module names (`SpinRead`, `Plateau`) used by the magnetic reference. The pinned `D4Bridge.NativeProjection` drops the later `import XuGap` line to reproduce the statement donor's file. The one `XuGap` module comes from the pinned GoT closure. No donor file in the checkout is edited.
+
+* Original finite law, native statements and selected stages come from the graph of [LatticeOpen](../../lattice_gap_open_20261230/README.md), extended by the source paths in the table. See [the U14 review](../../mass_gap_u14_kernel_cross_review_20261229/) and [the magnetic reference](../MagneticLimit/) for the analytic input, [the U04 Gram estimate](../../mass_gap_u04_actual_ward_gram_20261230/) for bordered determinants and [the conditional gap proof](../../gap_of_theory_20261227/README.md) for the root.
+* The driver checks the two distinct GoT statement files in an isolated directory with no other project objects on its path. It checks object equality and the statement closure. It prints the three elaborated field lists, checks every theorem in [roots.txt](roots.txt) and inspects proof dependencies. The list is a selection for type and axiom reports. Replay includes **all** safe local constants and their transitive dependencies.
+* The [kernel entry](kernel.lean.in) uses the hash-pinned loader and replay functions of [GoT](../../gap_of_theory_20261227/Replay.lean). It runs in a process importing Lean alone. The object files are read as data. The kernel starts empty, admits only the checked core literal base first, rejects unsafe, partial and native evaluation dependencies, and compares the replayed constants with the originals. Compiler-only helpers outside the proof graph are counted separately. This reuses Lean's kernel. It does not constitute independent scientific review.
+* The root of [GoT](../../gap_of_theory_20261227/GoT/Stmt/Root.lean) is the universal implication from `GoT.SYM`. Neither its replay nor the two conditional applications establishes the missing physical realization. See [the exact fields](Requirements.lean).
+
+## Author checks, 1 January 2027 UTC
+
+Input integrated at `367ceda190f8d4a4dc4bf37b02c3bbe16e1bbedd`. The underlying 2,107-module GoT verifier ran with `--jobs 2` from its pinned source set and accepted 71,184 constants. The development compilation then ran Lean with `-j1 --trust=0` on the remaining 4,112 modules, retaining original imports. The dependency graph was checked against the complete lock, then [shape.lean.in](shape.lean.in) plus the named reports were checked at `--trust=0` under one import. [statements.txt](statements.txt) records that output. The Lean-only `--run` kernel pass used the previously built GoT statement objects in isolation and produced [kernel.txt](kernel.txt). One trailing space in KernelSymmetry.lean was removed after this check. The separate full source rebuild is in progress. No author check substitutes for an independent reviewer.

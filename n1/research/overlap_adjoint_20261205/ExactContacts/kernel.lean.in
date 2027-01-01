@@ -1,0 +1,98 @@
+def main (args : List String) : IO UInt32 := do
+  let stage :: apart :: list :: claims :: core :: libraries := args | refuse "wrong arguments"
+  let verified := (← IO.FS.lines list).foldl (fun s l => s.insert l.toName) ({} : NameSet)
+  let path (m : Name) : IO FilePath := do
+    let file (d : String) := modToFilePath d m "olean"
+    if statementModules.contains m then return file apart
+    if verified.contains m then return file stage
+    if coreTops.contains m.getRoot then return file core
+    unless libraryTops.contains m.getRoot do refuse s!"module {m} is not in the verified list"
+    for d in libraries do if ← (file d).pathExists then return file d
+    refuse s!"no object of {m}"
+  let ((), s) ← (load path `ExactContacts.All).run {}
+  let isCore (n : Name) := (s.origin[n]?.map fun m => coreTops.contains m.getRoot).getD false
+  -- the statement: only the two pinned modules and what they import from Mathlib
+  for (n, _) in (← closure s.info [statement]).toList do
+    let some m := s.origin[n]? | refuse s!"no origin of {n}"
+    unless !verified.contains m || statementModules.contains m do refuse s!"the statement uses {n} of {m}"
+  let some root := s.info[statement]? | refuse "no statement"
+  unless root.levelParams.isEmpty && root.value? == some (mkConst goal) do refuse s!"{statement} is not {goal}"
+  -- the theorem
+  let some thm := s.info[theoremName]? | refuse s!"no {theoremName}"
+  unless (thm matches .thmInfo _) && thm.levelParams.isEmpty && thm.type == mkConst statement do
+    refuse s!"{theoremName} is not a theorem of type {statement}; its type is {thm.type}"
+  unless s.modules.contains entry do refuse "missing GapOfTheory"
+  for m in verified.toList do
+    unless s.modules.contains m do refuse s!"{m} was compiled but is not imported"
+  let listed := (← IO.FS.lines claims).toList.map String.toName
+  for n in listed do
+    let some c := s.info[n]? | refuse s!"no {n}"
+    let some m := s.origin[n]? | refuse s!"no owner of {n}"
+    unless (c matches .thmInfo _) && (n == theoremName || m.getRoot == `ExactContacts) do
+      refuse s!"not a local theorem: {n} in {m}"
+  let mut roots := []
+  let mut proofs := 0
+  let mut compiled := 0
+  for (n, m) in s.origin.toList do
+    if m.getRoot == `ExactContacts then
+      let some c := s.info[n]? | refuse s!"missing local declaration {n}"
+      if c.isPartial then
+        unless (c matches .defnInfo _) && n.getString! == "_unsafe_rec" &&
+            (s.info[n.getPrefix]?).any (fun f => !f.isUnsafe && !f.isPartial) do
+          refuse s!"local partial declaration {n}"
+        compiled := compiled + 1
+        continue
+      -- Code-generation artefacts are separate declarations in Lean 4.19.
+      -- Even these are forbidden anywhere below a replay root.
+      if c.isUnsafe then
+        let .str _ x := n | refuse s!"unexpected unsafe name {n}"
+        unless ((c matches .defnInfo _) && (x == "_cstage1" || x == "_cstage2")) ||
+            ((c matches .axiomInfo _) && (x.startsWith "_spec_" || x.startsWith "_elambda_")) do
+          refuse s!"unknown unsafe declaration {n}"
+        compiled := compiled + 1
+        continue
+      roots := n :: roots
+      if c matches .thmInfo _ then proofs := proofs + 1
+  unless proofs > 0 do refuse "no proofs"
+  IO.println s!"local declarations {roots.length}, theorem constants {proofs}, audited names {listed.length}, compiler helpers {compiled}"
+  let some four := s.info[`ExactContacts.Marked.four_modes]? | refuse "four-mode proof missing"
+  unless four.levelParams.isEmpty && four.type == mkConst `LatticeGap.Xi.FourModes do
+    refuse "incorrect target for the four-mode theorem"
+  -- Check dependency paths in the proof terms, including the conditional roots.
+  for (n, ds) in [
+      (`ExactContacts.derived_massless, [`ExactContacts.cover_zero, `ExactContacts.FromTests.zero]),
+      (`ExactContacts.derived_open, [`ExactContacts.cover_open, `ExactContacts.FromTestsWithMass.opened]),
+      (`ExactContacts.Seed.setting, [`ExactContacts.Seed.derivatives, `ExactContacts.Requirements.prices]),
+      (`ExactContacts.Marked.four_modes, [`ExactContacts.Marked.all_even]),
+      (`ExactContacts.Marked.signal_iff_single, [`ExactContacts.Marked.strength_tail,
+        `ExactContacts.Marked.signal_iff_tail]),
+      (`ExactContacts.Marked.signal_iff_massive, [`ExactContacts.Marked.relative_pair,
+        `ExactContacts.Marked.signal_iff_probe]),
+      (`ExactContacts.Marked.gram_expectation, [`ExactContacts.Marked.massive_ratio,
+        `ExactContacts.Marked.switched_positive_mass]),
+      (`ExactContacts.Majorana.word_change, [`ExactContacts.Majorana.all_ranks,
+        `ExactContacts.Majorana.word_slope]),
+      (`ExactContacts.Majorana.ordinary_words, [`ExactContacts.Majorana.word_interval]),
+      (`ExactContacts.Majorana.magnetic_words, [`ExactContacts.Majorana.word_interval]),
+      (`ExactContacts.Marked.outside_tubes, [`ExactContacts.Marked.tree_numerator,
+        `ExactContacts.Marked.tree_empty, `ExactContacts.Marked.tube_volume])] do
+    let used ← closure s.info [n]
+    for d in ds do unless used.contains d do refuse s!"{n} does not depend on {d}"
+  let base ← closure s.info literals
+  for (n, _) in base.toList do unless isCore n do refuse s!"{n} does not come from core"
+  let all ← closure s.info (theoremName :: (roots ++ literals))
+  let mut axioms := #[]
+  for (n, c) in all.toList do
+    if c.isUnsafe || c.isPartial then refuse s!"unsafe or partial constant {n}"
+    if native.contains n then refuse s!"{n} makes the kernel run compiled code"
+    if c matches .axiomInfo _ then
+      unless allowed.contains n && isCore n do refuse s!"axiom {n}"
+      axioms := axioms.push n
+  IO.println s!"replay: {(s.modules.toList.filter verified.contains).length} project modules, {s.modules.size} in all; {all.size} constants"
+  (← IO.getStdout).flush
+  let env ← KReplay.replay base (← mkEmptyEnvironment 0).toKernelEnv
+  let env ← KReplay.replay (all.filter fun n _ => !base.contains n) env
+  for (n, c) in all.toList do
+    unless (env.find? n).any (agree c) do refuse s!"the kernel did not accept {n} as it stands"
+  IO.println s!"kernel accepts all local safe declarations and {theoremName} : {statement}, axioms {axioms.qsort Name.lt}"
+  return 0
