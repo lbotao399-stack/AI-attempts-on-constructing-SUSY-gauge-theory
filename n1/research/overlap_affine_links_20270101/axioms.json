@@ -1,0 +1,267 @@
+{
+  "AffineLinks.boundary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.carry_gap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.carry_matrix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.cross": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.edges": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.element_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.exists_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.from_high": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.from_low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.gap_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.gap_symm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.gap_triangle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.gap_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.gram": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.high": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.identify": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.join": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.keep_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.keep_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.linear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.linear_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.loss_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.loss_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.normalizable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.normalize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.normalize_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.ordered_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.parallel_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.path_gap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.point_gap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.point_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.point_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.product_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.quadratic_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.radial_formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.radius_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.radius_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.rescale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.reserve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.safe": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.same_chord": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.scale_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.segment_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.segment_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.special": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.star_blend": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.step_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.third": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.transverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.variance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AffineLinks.vertical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
