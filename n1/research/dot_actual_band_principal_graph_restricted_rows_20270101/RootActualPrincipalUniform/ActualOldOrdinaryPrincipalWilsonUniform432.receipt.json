@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "ActualOldOrdinaryVariableBandGraphBlocks432": "317713b59f5ed01f384d2ecf624f5db45c136d0afd5c484b6334d5432ce19aaa",
+    "ActualOldOrdinaryWilsonComplexConeVariation432": "ac8036df1df5650528d5f9796eaf5caeb2ae56ebb0281e0bf8c5dfc5734cf9f6",
+    "ActualOldOrdinaryWilsonComplexTrigBounds432": "cc6a3053a970665797d45c2cffb34fd1b99a1ec5810ed873dc1374b7da3b7b68",
+    "Mathlib.Analysis.RCLike.Sqrt": "f0d7d0b1e2e92b37e65d03f627e2d276772a17a2f6461e68fa87fb850b0bccef"
+  },
+  "exit": 0,
+  "logSHA256": "db79dd1fb4cd7d19673c3c4a8ae19c2c52be5a6b013b53587aaf6335f982adb2",
+  "module": "ActualOldOrdinaryPrincipalWilsonUniform432",
+  "objectSHA256": "4790687d06ad84e4c4fcc7e2b3e6b2ebb81fd82f5cb4cbf1d79125080e7856ed",
+  "planSHA256": "98794d525019cee00abbd5442d7a82cf847ce64e7eadb7e551086f9dd214781a",
+  "sourceSHA256": "b385772664b2c6234997336789aa826af5e3d3bd9fead738c32f86e71fd58e5e",
+  "wallSeconds": 107.87976950099983
+}

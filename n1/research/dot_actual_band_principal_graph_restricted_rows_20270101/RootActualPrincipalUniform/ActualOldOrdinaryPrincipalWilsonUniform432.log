@@ -1,0 +1,24 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-u13-next-v4/ActualOldOrdinaryPrincipalWilsonUniform432.lean:42:67: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-u13-next-v4/ActualOldOrdinaryPrincipalWilsonUniform432.lean:114:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-u13-next-v4/ActualOldOrdinaryPrincipalWilsonUniform432.lean:167:53: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-u13-next-v4/ActualOldOrdinaryPrincipalWilsonUniform432.lean:114:4: warning: 'all_goals field_simp [show (M : ℝ) ≠ 0 from hMr.ne'] <;> ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-u13-next-v4/ActualOldOrdinaryPrincipalWilsonUniform432.lean:167:53: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryPrincipalCosDiff432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryPrincipalSinUniform432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryPrincipalWilsonUniform432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
