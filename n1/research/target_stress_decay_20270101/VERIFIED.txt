@@ -1,0 +1,67 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T00:49:48+08:00
+Source base 6918a44058210b1390e2ecf4390368110dde54b7
+Rapid stress paper SHA256 9fc2b199a2fb1bdfe694388f37025178a810706aaf86d223c07e7fc1a95316d6
+51 upstream source pins, 51 verified object files
+42 new modules, 1 import and query file, two separate output directories
+134 public theorems, 36 public definitions and five structures
+175 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 e4cd86cb68afb74bbcac42bbcb34c704a28d72ff52056c6e982e5c7d8c221ff6
+60a3a41038b0b2c4836f388f9bf8dac5823f871ae95fa998eb5325ced569a7a6 MODULES.sha256
+1341668adf1c380a742c0f7c1c51a91cf25d4ea0e180b398bca4c9a84b8b3f67 declarations.tsv
+39ffca7581dc8a406e231e7f57be7c13719e150c61a0fb07f8cbe781b4e68df4 upstream.tsv
+7d55191c126d6d4c6f2f26559295761e93cd84cf257695d458a3818ca0755917 outputs.sha256
+9401b7fb31d5cf5bd78686cc7781323e30a72cc13c2cbfaebefdfd56c594ed5e upstream-objects.sha256
+c3df758fda2aff20108d63e5ad3db5ec7866b656ea4fc31b7b7c65672c3cebad axioms.json
+35cc0e4efae79080222569036d3da8d659e518b72e5d034fdcf2999acd0daa53 verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetStressDecay/Scales 2027-01-02T00:49:51+08:00
+ok TargetStressDecay/Gain 2027-01-02T00:49:55+08:00
+ok TargetStressDecay/Dyadic 2027-01-02T00:49:58+08:00
+ok TargetStressDecay/Interpolation 2027-01-02T00:50:01+08:00
+ok TargetStressDecay/Rapid 2027-01-02T00:50:04+08:00
+ok TargetStressDecay/Split 2027-01-02T00:50:08+08:00
+ok TargetStressDecay/Annuli 2027-01-02T00:50:11+08:00
+ok TargetStressDecay/High 2027-01-02T00:50:14+08:00
+ok TargetStressDecay/Critical 2027-01-02T00:50:17+08:00
+ok TargetStressDecay/Windows 2027-01-02T00:50:21+08:00
+ok TargetStressDecay/Weak 2027-01-02T00:50:24+08:00
+ok TargetStressDecay/LowTransfer 2027-01-02T00:50:27+08:00
+ok TargetStressDecay/Intermediates 2027-01-02T00:50:30+08:00
+ok TargetStressDecay/Growth 2027-01-02T00:50:33+08:00
+ok TargetStressDecay/Outer 2027-01-02T00:50:37+08:00
+ok TargetStressDecay/Point 2027-01-02T00:50:40+08:00
+ok TargetStressDecay/Bands 2027-01-02T00:50:44+08:00
+ok TargetStressDecay/Above 2027-01-02T00:50:47+08:00
+ok TargetStressDecay/Start 2027-01-02T00:50:50+08:00
+ok TargetStressDecay/Single 2027-01-02T00:50:53+08:00
+ok TargetStressDecay/Exponential 2027-01-02T00:50:57+08:00
+ok TargetStressDecay/Heat 2027-01-02T00:51:00+08:00
+ok TargetStressDecay/Limit 2027-01-02T00:51:03+08:00
+ok TargetStressDecay/Cofinal 2027-01-02T00:51:06+08:00
+ok TargetStressDecay/Insertion 2027-01-02T00:51:09+08:00
+ok TargetStressDecay/PhysicalCuts 2027-01-02T00:51:12+08:00
+ok TargetStressDecay/Invariant 2027-01-02T00:51:16+08:00
+ok TargetStressDecay/Tail 2027-01-02T00:51:19+08:00
+ok TargetStressDecay/PhysicalHeat 2027-01-02T00:51:22+08:00
+ok TargetStressDecay/InverseTest 2027-01-02T00:51:25+08:00
+ok TargetStressDecay/Undo 2027-01-02T00:51:28+08:00
+ok TargetStressDecay/Slice 2027-01-02T00:51:32+08:00
+ok TargetStressDecay/Polynomial 2027-01-02T00:51:35+08:00
+ok TargetStressDecay/Identity 2027-01-02T00:51:39+08:00
+ok TargetStressDecay/Sharp 2027-01-02T00:51:42+08:00
+ok TargetStressDecay/Readings 2027-01-02T00:51:45+08:00
+ok TargetStressDecay/Rates 2027-01-02T00:51:48+08:00
+ok TargetStressDecay/Little 2027-01-02T00:51:52+08:00
+ok TargetStressDecay/Finite 2027-01-02T00:51:55+08:00
+ok TargetStressDecay/Calibrate 2027-01-02T00:51:58+08:00
+ok TargetStressDecay/Soft 2027-01-02T00:52:01+08:00
+ok TargetStressDecay/Final 2027-01-02T00:52:04+08:00
+ok CheckStressDecay 2027-01-02T00:52:07+08:00
+byte-exact
+Cold verification finished 2027-01-02T00:52:07+08:00
+Independent process, leanchecker -v --fresh CheckStressDecay
+replaying CheckStressDecay with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 20:08.06
+Maximum resident set size (kbytes): 8333980
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T01:10:59+08:00
