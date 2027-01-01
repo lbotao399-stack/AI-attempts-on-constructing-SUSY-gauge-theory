@@ -1,0 +1,11 @@
+ActualPortTargetMirrorSpinTable432.lean:35:47: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [actualPortAdjointLightMajoranaIntertwiner432, ̲actualPortAdjointLightIntertwiner432,
+        YM.CF.SU.Pair.pairing, ̲Fin.sum_univ_three,M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵ ̲hr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortTargetMirrorSpinTable432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeMirrorSpinTable432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortReflectColorPair432' depends on axioms: [propext, Classical.choice, Quot.sound]
