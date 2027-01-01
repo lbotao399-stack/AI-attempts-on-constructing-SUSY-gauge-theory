@@ -1,0 +1,10 @@
+ActualPortTargetMirrorPairing432.lean:22:58: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [Fin.sum_univ_four,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortTargetMirrorSpinReal432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetMirrorSpinSquare432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetMirrorSpinCharge432' depends on axioms: [propext, Classical.choice, Quot.sound]
