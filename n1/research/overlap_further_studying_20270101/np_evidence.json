@@ -1,4 +1,20 @@
 {
   "baseline": "747e247c45d690b88a3ad44f001cd91c44c95351",
-  "claims": []
+  "claims": [
+    {
+      "gate": "A1",
+      "result": "Odd density operation, all iteration contacts and interior variation, including singular sectors.",
+      "proofs": {
+        "ward-density.md": "cf067ca9eea2c04dbd160d15aefaba692311fdf945055b4e73c44e8f38444db3",
+        "index-contact.md": "83c6ebd1723d450b4e86c042a0d1c169aa26e8138ef7602ae53eb2243e80eba3"
+      }
+    },
+    {
+      "gate": "A2",
+      "result": "Signed single-sector cofactor with ordinary subtraction and separate contact and mixing tags.",
+      "proofs": {
+        "signed-charge.md": "315f031ee6c37b128fe68e72531f35a17620f47f93627f095855e63897630192"
+      }
+    }
+  ]
 }
