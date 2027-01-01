@@ -1,0 +1,522 @@
+{
+  "TargetVacuumContinuation.Continuations": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.Size": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.UniformCap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.Z": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.action": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.action_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.action_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.active": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.active_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.amplitude": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.amplitude_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.amplitude_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.analytic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.anti": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.anti_strip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.arrays": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.at_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.atom": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.atom_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.axis_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.centered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.centered_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.centered_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.continued": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.cosine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.count": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.count_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.coupled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.density": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.entire": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.estimated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.estimates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.exp_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.face": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.face_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.fixed_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.fixed_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.fixed_values": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.flux": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.full_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.grading_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.half": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.half_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.half_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.herm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.herm_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.hol": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.hop_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.independent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.install": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.interval_unique": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.jet_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.kernel_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.magnetic_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.magnetic_strip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.marked": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.middle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.moments": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.necessary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.on_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.orientation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.original": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.overlap_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.periodic_normal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.positive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.powers": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.ratio": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.ratioP": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.ratioP_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.ratioP_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.ratio_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.ratio_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.raw_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.reading": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.real_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.real_readings": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.real_reduced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.real_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.reduced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.reduced_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.regular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.same_arrays": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.seen_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.sign_away": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.sign_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.sign_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.size_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.split": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.strip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.tilt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.tilt_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.trace_deficit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.two_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.vacuum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.vanish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.vertical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.vertical_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.width": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.width_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.window_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetVacuumContinuation.zero_away": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

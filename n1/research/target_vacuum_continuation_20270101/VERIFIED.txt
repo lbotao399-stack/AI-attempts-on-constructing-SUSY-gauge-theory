@@ -1,0 +1,51 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-01T19:45:59+08:00
+Source base e57439d65897c0c73278e994f0797dd04f39ef48
+One-list statement tree 4fec4146cc4a385c7ce7b3372f98642fab95ab4f
+260 upstream source pins, 260 verified object files
+26 new modules, 1 import and query file, two separate output directories
+81 public theorems, 22 public definitions, 1 structure
+104 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 828fd9271d8d643803e178121a3bcb024e9cfb43f86ac1968f6bce65ea960ca6
+92cb4f71445295ccf476ad29a9ed00a23087ef43385015b3e7957ee22d3a10d0 MODULES.sha256
+264324055a43bd9411df550cc0cf8a28e3e1112152817c33f16f4945375e4c71 declarations.tsv
+b20674a0c176b623ee6c5e5e9000cdae8f6443cac861ec89870069149870421f upstream.tsv
+058831a76e5ae3c38a114d43febecb28d8910c6757b951e4ba5da4830b761178 outputs.sha256
+aca56371974c7c5a947851f027b49e21e78c931059ca6dbe3f8de120edb249ac upstream-objects.sha256
+9d2618b190c4519a25efaaf53b6c1cce134d16e486cf81f4a5c389d09a4705c9 axioms.json
+a8e8be62bf2e2b12f99b2f5cff03d1bcb20ed65de65d3eb0bf5672d8b0739b3c verify.py
+Source rebuild from empty local output, upstream reused
+ok TargetVacuumContinuation/Gap 2027-01-01T19:46:02+08:00
+ok TargetVacuumContinuation/Polar 2027-01-01T19:46:05+08:00
+ok TargetVacuumContinuation/Regular 2027-01-01T19:46:08+08:00
+ok TargetVacuumContinuation/Orientation 2027-01-01T19:46:12+08:00
+ok TargetVacuumContinuation/Spin 2027-01-01T19:46:15+08:00
+ok TargetVacuumContinuation/Wilson 2027-01-01T19:46:18+08:00
+ok TargetVacuumContinuation/Cutoff 2027-01-01T19:46:21+08:00
+ok TargetVacuumContinuation/Trace 2027-01-01T19:46:24+08:00
+ok TargetVacuumContinuation/Volume 2027-01-01T19:46:27+08:00
+ok TargetVacuumContinuation/Width 2027-01-01T19:46:30+08:00
+ok TargetVacuumContinuation/Densities 2027-01-01T19:46:34+08:00
+ok TargetVacuumContinuation/Exponential 2027-01-01T19:46:37+08:00
+ok TargetVacuumContinuation/Differentiate 2027-01-01T19:46:40+08:00
+ok TargetVacuumContinuation/Moments 2027-01-01T19:46:43+08:00
+ok TargetVacuumContinuation/Majorant 2027-01-01T19:46:46+08:00
+ok TargetVacuumContinuation/Continuation 2027-01-01T19:46:49+08:00
+ok TargetVacuumContinuation/Recentering 2027-01-01T19:46:52+08:00
+ok TargetVacuumContinuation/Cosine 2027-01-01T19:46:55+08:00
+ok TargetVacuumContinuation/Strip 2027-01-01T19:46:58+08:00
+ok TargetVacuumContinuation/Identity 2027-01-01T19:47:01+08:00
+ok TargetVacuumContinuation/Compose 2027-01-01T19:47:04+08:00
+ok TargetVacuumContinuation/Size 2027-01-01T19:47:07+08:00
+ok TargetVacuumContinuation/Agreement 2027-01-01T19:47:10+08:00
+ok TargetVacuumContinuation/Selections 2027-01-01T19:47:13+08:00
+ok TargetVacuumContinuation/Estimates 2027-01-01T19:47:16+08:00
+ok TargetVacuumContinuation/One 2027-01-01T19:47:19+08:00
+ok CheckContinuation 2027-01-01T19:47:21+08:00
+byte-exact
+Cold verification finished 2027-01-01T19:47:22+08:00
+Independent process, leanchecker -v --fresh CheckContinuation
+replaying CheckContinuation with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 20:11.60
+Maximum resident set size (kbytes): 8383240
+Exit status: 0
+Replay and integrity verification finished 2027-01-01T20:06:13+08:00
