@@ -1854,6 +1854,26 @@ open ChargeLimit.Physical
 #check ChargeLimit.TreeHaar.commute
 #check ChargeLimit.TreeHaar.act_law
 #check ChargeLimit.TreeHaar.invariant
+#check ChargeLimit.Laplace.tube
+#check ChargeLimit.Laplace.compare
+#check ChargeLimit.Laplace.mass
+#check ChargeLimit.Laplace.doubling
+#check ChargeLimit.Laplace.small_ball
+#check ChargeLimit.Laplace.lower
+#check ChargeLimit.Laplace.upper
+#check ChargeLimit.Laplace.dyadic
+#check ChargeLimit.Laplace.exact_density
+#check ChargeLimit.Laplace.positive
+#check ChargeLimit.Laplace.reserve
+#check ChargeLimit.Laplace.comparison
+#check ChargeLimit.Laplace.isolated
+#check ChargeLimit.Laplace.global_bound
+#check ChargeLimit.Laplace.moment
+#check ChargeLimit.Laplace.vanish
+#check ChargeLimit.Laplace.concentrate
+#check ChargeLimit.Laplace.average_eq
+#check ChargeLimit.Laplace.gibbs
+#check ChargeLimit.Laplace.gibbs_remainder
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3691,6 +3711,26 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.TreeHaar.commute
 #print axioms ChargeLimit.TreeHaar.act_law
 #print axioms ChargeLimit.TreeHaar.invariant
+#print axioms ChargeLimit.Laplace.tube
+#print axioms ChargeLimit.Laplace.compare
+#print axioms ChargeLimit.Laplace.mass
+#print axioms ChargeLimit.Laplace.doubling
+#print axioms ChargeLimit.Laplace.small_ball
+#print axioms ChargeLimit.Laplace.lower
+#print axioms ChargeLimit.Laplace.upper
+#print axioms ChargeLimit.Laplace.dyadic
+#print axioms ChargeLimit.Laplace.exact_density
+#print axioms ChargeLimit.Laplace.positive
+#print axioms ChargeLimit.Laplace.reserve
+#print axioms ChargeLimit.Laplace.comparison
+#print axioms ChargeLimit.Laplace.isolated
+#print axioms ChargeLimit.Laplace.global_bound
+#print axioms ChargeLimit.Laplace.moment
+#print axioms ChargeLimit.Laplace.vanish
+#print axioms ChargeLimit.Laplace.concentrate
+#print axioms ChargeLimit.Laplace.average_eq
+#print axioms ChargeLimit.Laplace.gibbs
+#print axioms ChargeLimit.Laplace.gibbs_remainder
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4437,5 +4477,19 @@ run_cmd do
   checkInput env `ChargeLimit.TreeHaar.functional true
   checkInput env `ChargeLimit.TreeHaar.cell true
   checkInput env `ChargeLimit.TreeHaar.act true
+  checkInput env `ChargeLimit.Laplace.point true
+  checkInput env `ChargeLimit.Laplace.cap true
+  checkInput env `ChargeLimit.Laplace.dim true
+  checkInput env `ChargeLimit.Laplace.volumeAt true
+  checkInput env `ChargeLimit.Laplace.action true
+  checkInput env `ChargeLimit.Laplace.heat true
+  checkInput env `ChargeLimit.Laplace.bulk true
+  checkInput env `ChargeLimit.Laplace.prefactor true
+  checkInput env `ChargeLimit.Laplace.integrand true
+  checkInput env `ChargeLimit.Laplace.partition true
+  checkInput env `ChargeLimit.Laplace.mean true
+  checkInput env `ChargeLimit.Laplace.power true
+  checkInput env `ChargeLimit.Laplace.Vanishes true
+  checkInput env `ChargeLimit.Laplace.average true
 
 end ChargeLimitAudit

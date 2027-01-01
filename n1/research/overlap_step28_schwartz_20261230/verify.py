@@ -706,6 +706,20 @@ INPUTS = (
     "ChargeLimit.TreeHaar.functional",
     "ChargeLimit.TreeHaar.cell",
     "ChargeLimit.TreeHaar.act",
+    "ChargeLimit.Laplace.point",
+    "ChargeLimit.Laplace.cap",
+    "ChargeLimit.Laplace.dim",
+    "ChargeLimit.Laplace.volumeAt",
+    "ChargeLimit.Laplace.action",
+    "ChargeLimit.Laplace.heat",
+    "ChargeLimit.Laplace.bulk",
+    "ChargeLimit.Laplace.prefactor",
+    "ChargeLimit.Laplace.integrand",
+    "ChargeLimit.Laplace.partition",
+    "ChargeLimit.Laplace.mean",
+    "ChargeLimit.Laplace.power",
+    "ChargeLimit.Laplace.Vanishes",
+    "ChargeLimit.Laplace.average",
 )
 
 

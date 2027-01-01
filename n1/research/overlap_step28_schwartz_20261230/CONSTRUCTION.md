@@ -81,6 +81,9 @@ velocity in that gauge.
 [Its exact measure](TREEHAAR.md) splits the full fine integral into
 4 coarse links, 45 free links and 15 anchored vertex matrices per cell.
 The conditional identities hold at every prescribed coarse field.
+[Concentration at the identity](LAPLACE.md) controls all powers of
+the rescaled action in the conditional gauge integral, even if the
+numerator omits the cutoff. Its constants depend on the period.
 [The pointwise optimization theorem](OPTIMUM.md) takes the actual
 extremum first on the full nonlinear fiber. It proves the same
 quadratic limit and the rooted derivative of every global optimizer.
