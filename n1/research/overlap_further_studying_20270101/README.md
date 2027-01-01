@@ -4,15 +4,16 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 ## Nonperturbative work
 
-[Physical target and fixed score](np_score.md) · [evidence](np_evidence.json) · [replay](np_score.py). The author assessment is **40/100**, A1–B2, C2 and D1,
+[Physical target and fixed score](np_score.md) · [evidence](np_evidence.json) · [replay](np_score.py). The author assessment is **49/100**, A1–B2, C2, D1 and D2,
 pending independent review. The [domain theorem](common-domain.md)
 and [local brackets](physical-brackets.md) concern the selected
 physical trajectory. The [common product](common-product.md) and
 [local Ward identities](individual-contacts.md) use the same
 physical subtraction. [Magnetic transfer (9)](magnetic-transfer.md) identifies
 the positive separated square with the physical signed-sector integral. C1 remains open beyond the diagonal
-comparison through $N=16$. The three lowering ranks affecting
-$n\le4$ have yet to be determined. Existing perturbative
+comparison through $N=16$. The [first lowering](first-physical-lift.md)
+has rank one. The two remaining ranks at $n=4$ and the
+dimension-fourteen product projection are open. Existing perturbative
 results below serve as inputs.
 
 * [Microscopic action](ward-density.md) gives an odd variation of the weighted lattice source polynomial, the contact terms for any number of shells, and an interior first-order representative on each signed sector.
@@ -301,6 +302,13 @@ results below serve as inputs.
   and Ward operations to the probe. The same local subtraction and
   neutral exactness through six give the physical signed reading
   $\xi>0$ in [Pure chiral mass (7)](pure-chiral.md).
+
+* [Angle transport](angle-transport.md) resolves the lowerings on each cut
+  with the centered contact transform and all field changes included.
+  [First physical lift](first-physical-lift.md) gives the common scalar
+  difference $+\xi$, the cubic calibration and the rank-one first
+  differential $d_1[Y_{\rm sec}]=-\xi[X]$. Equation (9) also specifies
+  the source by top translation and product measurements.
 
 ## The quantum supercharge
 
