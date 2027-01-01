@@ -1,0 +1,1575 @@
+{
+  "TargetBareDifferences.Pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.lifts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.choose_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.action": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.action_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.take_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.one_insertion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.from_lift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.before_derivatives": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.lifted_derivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.cons_words": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.ordered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.disjoint_supports": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.pass_identity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.raw_slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.projected_slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.diffTest": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.slotLinear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.moves": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.ordered_linear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.move_lift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.same_place": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.evaluate_move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.currentTest": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.skewTest": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.mixedTest": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.conservation_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.antisymmetric_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.algebra_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.unique_point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.null_difference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.unique_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.any_action": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.remove_d": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.Readings": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.same_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.Axis": [],
+  "TargetBareDifferences.Path": [],
+  "TargetBareDifferences.disp": [
+    "propext"
+  ],
+  "TargetBareDifferences.address": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.head_digit": [
+    "propext"
+  ],
+  "TargetBareDifferences.not_base": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.decode_head": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.address_injective": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.Mat": [],
+  "TargetBareDifferences.Edge": [],
+  "TargetBareDifferences.Frame": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.from_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.reflected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.fixed_col": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.basis_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.rotateAxis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.move_digit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.rotatePath": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.move_address": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.tip": [
+    "propext"
+  ],
+  "TargetBareDifferences.moved": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.origin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.forth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.about_inj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.edge_inj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.edge_onto": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.step_forward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.step_backward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.incident": [
+    "propext"
+  ],
+  "TargetBareDifferences.moved_incident": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.read_pull": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.hub": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.scaled": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.middle": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.hub_inj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.middle_inj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.star_residue": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.no_collision": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.flag": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.flag_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.flag_out": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.move_hub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.move_scaled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.scaled_tip": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.move_middle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.minus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.minus_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.minus_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.light": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.fill": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.readMiddle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.fill_in": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.fill_out": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.read_fill": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.light_flag": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.flag_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.Wires": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.wires_middle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.wires_fill": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.rotated_range": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.rotated_light": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.fill_pull": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.middle_pull": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.atDepth": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.depthSet": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.oddIndex": [],
+  "TargetBareDifferences.odd_ne": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.three": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.depth_triple": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.far": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.deep_injective": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.deep_moved": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.deep_rotated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.deep_axis": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.escape": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.ComponentID": [],
+  "TargetBareDifferences.End": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.relabel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.relabel_generator": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.replaceBy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.replace_stable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.substitute": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.rename_id": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.plug": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.plug_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.fetch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.deposit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.clear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.wires_fetch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.writes_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.writes_out": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.wires_deposit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.wires_clear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.fetch_deposit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.fetch_clear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.fetch_pull": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.clear_pull": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.deposit_pull": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.moveLinks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.wires_slide": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.movedID": [],
+  "TargetBareDifferences.moveOdd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.slide_generator": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.slide": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.slide_eval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.moveOdd_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.slide_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.slide_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.slide_cancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.unit": [
+    "propext"
+  ],
+  "TargetBareDifferences.unit_offset": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.unit_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.unit_odd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.unit_links": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.unit_field": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.sample": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.sample_eval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.part_eval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.near_edge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.Local": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.edge_local": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.finite_probe": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.part_finite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.about_minus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.move_flag": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.dye": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.dye_inv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.dye_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.dye_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.dye_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.dye_pull": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.paint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.writePath": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.ink": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.written": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.sampled_write": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.untagged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.unwind": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.images_finite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.assemble": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.assemble_eval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.component": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.postcompose": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.through": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.projection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.recover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.projected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.idempotent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.centred": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.jets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.field": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.push": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.derivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.keep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.field_push": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.negative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.field_derivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.differentiated_seed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.arbitrary_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.observe": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.forward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.backward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.on_sites": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.mix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.central": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.embed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.readBack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.shallow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.prepare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.prepared": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.embedded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.frozen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.retract": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.eventually_clear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.preset": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.SpinRead": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.related": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.respects": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.Compatible": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.plus_rel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.minus_rel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.scale_rel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.evalAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.paired_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.assembled_rel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.moved_sample": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.moved_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.ink_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.ink_moved": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.moved_write": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.moved_projection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.moved_embed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.moved_readBack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.moved_shallow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.moved_prepare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.coordinate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.fixed_seed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.preset_span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.preset_linear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.fixed_map": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.fixed_derivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.fixed_sites": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.adapted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.adaptedCentral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.about_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.shift_pull": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.moved_slide": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.moved_centred": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.moved_jets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.moved_field": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.moved_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.moved_push": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.moved_derivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.moved_coordinate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.coordinate_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.rot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.rotate_ok": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.adjoint_ok": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.turn_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.reflection_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.commutesStar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.respects_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.respects_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.turns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.adjoints": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.turn_coordinate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.reflect_coordinate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.ready": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.depths": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.original_columns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.on_fit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.restored_criterion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.star_criterion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.chooseMix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.row_laws": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.Fits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.depth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.usable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.D": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.realize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.realizes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.same_D": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.valid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.realRows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.actual_turns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.actual_columns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.actual_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.criterion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.real_criterion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.native": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.native_valid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.native_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.already_fitted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.instantiate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.lattice_rule": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.read_column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.derivative_column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.from_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.first_data": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.Seeds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.code": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.family": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.familyDiff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.family_law": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.family_turns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.family_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.family_raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.family_reference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.family_fit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.family_path": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.preserves_spectators": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.identity_spectators": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.same_formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.read_energy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.same_energy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.marked_probes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.measured": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.usable_laws": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.same_array": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.presented": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.is_presented": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.presentation_independent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.supplied": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.array_criterion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.obtain_array": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.original_list": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareDifferences.construction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
