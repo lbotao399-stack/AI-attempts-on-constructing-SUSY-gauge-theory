@@ -195,6 +195,12 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
   and at most one cubic probe. It gives a criterion for an
   exact residual vector action to vanish on every cut.
 
+* [Full divergence](full-divergence.md) gives a cutoff bound for
+  the original supercurrent beside fields of all fixed weights,
+  including renormalized coincidences internal to a spectator
+  list. The separated tests use the same current as the vacuum
+  response.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
