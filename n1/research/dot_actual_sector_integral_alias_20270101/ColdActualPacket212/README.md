@@ -1,0 +1,1 @@
+Exact native dyadic two-column pair projector action = two inner contractions, acts identically on its own orthonormal pair and zero on vectors orthogonal to both. Strict EXIT0 three standard-three roots. No arbitrary projector or physical thermal population inferred; further pair facts and CFC list follow.

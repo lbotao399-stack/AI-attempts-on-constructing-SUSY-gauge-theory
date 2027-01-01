@@ -1,0 +1,20 @@
+ActualPortHeatPairProjectionFacts432.lean:10:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortHeatPairProjectionHermitian432`:
+  [Fintype n]
+  [LinearOrder n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [LinearOrder n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortHeatPairProjectionFacts432.lean:43:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortHeatPairProjectionTrace432`:
+  [LinearOrder n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortHeatPairProjectionFacts432.lean:113:30: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Paper.actualPortHeatPairProjectionIdempotent432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortHeatPairProjectionTrace432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortHeatPairProjectionRightForm432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortHeatPairProjectionIntertwine432' depends on axioms: [propext, Classical.choice, Quot.sound]

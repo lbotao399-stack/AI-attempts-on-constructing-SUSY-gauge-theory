@@ -1,0 +1,12 @@
+Step05ActualNativeFrozenGaugeTwoStage432.lean:57:21: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Step05ActualNativeFrozenGaugeTwoStage432.lean:57:21: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.rawTopNativeFrozenGaugeInputNorm432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeFrozenGaugeTwoStage432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

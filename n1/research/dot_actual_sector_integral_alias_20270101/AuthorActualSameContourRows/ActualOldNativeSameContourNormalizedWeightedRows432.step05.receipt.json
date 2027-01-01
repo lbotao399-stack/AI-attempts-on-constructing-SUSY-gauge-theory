@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeSameContourJetWeightedRows432": "8b217d56c2c3dc48f119b60baac438cc555186eae70086d8f27074d15549c75b"
+  },
+  "exit": 0,
+  "logSHA256": "c1ab7176e8d3be5e91833a3eee64cf7ede0d2eec654559be3ad039c4c3f818bd",
+  "module": "ActualOldNativeSameContourNormalizedWeightedRows432",
+  "objectSHA256": "e60df57e54596812248970e6b3d8bfd709b0138e0ecde6013ae0fc443338b0de",
+  "sourceSHA256": "280a7605cded56dae9f33fd2a9ddae06e58b734f2445e315e088b5f9f6f84d7a",
+  "wallSeconds": 63.36957761501253
+}

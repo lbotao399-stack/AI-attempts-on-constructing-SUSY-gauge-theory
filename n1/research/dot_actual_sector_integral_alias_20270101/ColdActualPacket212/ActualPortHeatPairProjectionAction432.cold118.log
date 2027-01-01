@@ -1,0 +1,9 @@
+ActualPortHeatPairProjectionAction432.lean:10:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortHeatPairProjectionAction432`:
+  [LinearOrder n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortHeatPairProjectionAction432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortHeatPairProjectionUnit432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortHeatPairProjectionZero432' depends on axioms: [propext, Classical.choice, Quot.sound]
