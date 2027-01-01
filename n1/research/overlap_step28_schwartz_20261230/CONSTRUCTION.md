@@ -103,6 +103,8 @@ tails in the number of free links under the same type of hypothesis.
 per free link relative to the maximum.
 [Translated product Haar](LOCALHAAR.md) has a continuous local
 coordinate density positive at zero and common to every center.
+[The compact Laplace theorem](GAUSSIAN.md) retains the Gaussian
+prefactor for every continuous amplitude at fixed period.
 [Uniform classical comparison](COLD.md) bounds the total error
 between integrated log cost and global minimum by `O(N⁴/β)`.
 [A varying-period Schur limit](JOINT.md) allows changing velocities

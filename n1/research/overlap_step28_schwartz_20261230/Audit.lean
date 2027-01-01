@@ -2121,6 +2121,17 @@ open ChargeLimit.Physical
 #check ChargeLimit.LocalHaar.Regular.Core.density_cont
 #check ChargeLimit.LocalHaar.Regular.Core.density_pos
 #check ChargeLimit.LocalHaar.coordinate_law
+#check ChargeLimit.Asymptotic.dimension
+#check ChargeLimit.Asymptotic.gaussian
+#check ChargeLimit.Asymptotic.Phase.quadratic
+#check ChargeLimit.Asymptotic.Window.quadratic_le
+#check ChargeLimit.Asymptotic.Phase.gaussian_int
+#check ChargeLimit.Asymptotic.Phase.integral_pos
+#check ChargeLimit.Asymptotic.Window.interior
+#check ChargeLimit.Asymptotic.Window.exterior
+#check ChargeLimit.Asymptotic.Window.full
+#check ChargeLimit.Asymptotic.Window.laplace
+#check ChargeLimit.Asymptotic.prefactor
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4225,6 +4236,17 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.LocalHaar.Regular.Core.density_cont
 #print axioms ChargeLimit.LocalHaar.Regular.Core.density_pos
 #print axioms ChargeLimit.LocalHaar.coordinate_law
+#print axioms ChargeLimit.Asymptotic.dimension
+#print axioms ChargeLimit.Asymptotic.gaussian
+#print axioms ChargeLimit.Asymptotic.Phase.quadratic
+#print axioms ChargeLimit.Asymptotic.Window.quadratic_le
+#print axioms ChargeLimit.Asymptotic.Phase.gaussian_int
+#print axioms ChargeLimit.Asymptotic.Phase.integral_pos
+#print axioms ChargeLimit.Asymptotic.Window.interior
+#print axioms ChargeLimit.Asymptotic.Window.exterior
+#print axioms ChargeLimit.Asymptotic.Window.full
+#print axioms ChargeLimit.Asymptotic.Window.laplace
+#print axioms ChargeLimit.Asymptotic.prefactor
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5120,5 +5142,14 @@ run_cmd do
   checkInput env `ChargeLimit.LocalHaar.Regular.Core true
   checkInput env `ChargeLimit.LocalHaar.Regular.Core.density true
   checkInput env `ChargeLimit.LocalHaar.coordinate_law true
+  checkInput env `ChargeLimit.Asymptotic.size true
+  checkInput env `ChargeLimit.Asymptotic.cost true
+  checkInput env `ChargeLimit.Asymptotic.form true
+  checkInput env `ChargeLimit.Asymptotic.Phase true
+  checkInput env `ChargeLimit.Asymptotic.Window true
+  checkInput env `ChargeLimit.Asymptotic.normal true
+  checkInput env `ChargeLimit.Asymptotic.gaussianMass true
+  checkInput env `ChargeLimit.Asymptotic.damped true
+  checkInput env `ChargeLimit.Asymptotic.prefactor true
 
 end ChargeLimitAudit

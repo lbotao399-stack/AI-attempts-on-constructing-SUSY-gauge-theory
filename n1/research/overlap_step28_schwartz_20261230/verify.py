@@ -849,6 +849,15 @@ INPUTS = (
     "ChargeLimit.LocalHaar.Regular.Core",
     "ChargeLimit.LocalHaar.Regular.Core.density",
     "ChargeLimit.LocalHaar.coordinate_law",
+    "ChargeLimit.Asymptotic.size",
+    "ChargeLimit.Asymptotic.cost",
+    "ChargeLimit.Asymptotic.form",
+    "ChargeLimit.Asymptotic.Phase",
+    "ChargeLimit.Asymptotic.Window",
+    "ChargeLimit.Asymptotic.normal",
+    "ChargeLimit.Asymptotic.gaussianMass",
+    "ChargeLimit.Asymptotic.damped",
+    "ChargeLimit.Asymptotic.prefactor",
 )
 
 

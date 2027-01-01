@@ -1,6 +1,6 @@
 # Actual Haar law in translated ordered coordinates
 
-[Construction](CONSTRUCTION.md) · [Disintegration](TREEHAAR.md) · [Haar exponent](VOLUME.md) · [Verification](VERIFY.md)
+[Construction](CONSTRUCTION.md) · [Laplace prefactor](GAUSSIAN.md) · [Disintegration](TREEHAAR.md) · [Haar exponent](VOLUME.md) · [Verification](VERIFY.md)
 
 [`LocalHaar.coordinate_law`](ChargeLimit/HaarLaw.lean) treats any finite
 product $G=\mathrm{SU}(2)^E$ with the paper's product probability law
