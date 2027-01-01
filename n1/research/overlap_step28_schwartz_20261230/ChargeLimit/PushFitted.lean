@@ -1,7 +1,7 @@
 import ChargeLimit.PushReadings
 
 /-! An explicit target for a marked estimate on the coarse action. Take the
-Step 25 combination x - q y, with x = -4 E_H and y = -E_L/2 in paper units. -/
+Step 25 combination x - q y, with x = -4 E_H and y = E_L/2 for the literal response. -/
 
 noncomputable section
 open Paper MeasureTheory Filter Set Module
@@ -16,7 +16,7 @@ open Mixing (Runs ratio fitted fitted_ok Together Valid Factors RelativeSmall)
 variable {L : Regulators} {B : TestFamily} {b : Runs} {Z : ℕ → Cube.Normalizer}
 
 def linkFactor (Z : ℕ → Cube.Normalizer) (b : Runs) : Factors :=
-  fun α n => Mixing.scale Z b α n * (b (Cube.side α) n).q / 2
+  fun α n => Mixing.scale Z b α n * (b (Cube.side α) n).q / (-2)
 
 def spinFactor (Z : ℕ → Cube.Normalizer) (b : Runs) : Factors :=
   fun α n => -4 * Mixing.scale Z b α n

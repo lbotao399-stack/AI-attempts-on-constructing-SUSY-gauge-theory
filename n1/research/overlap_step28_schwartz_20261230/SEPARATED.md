@@ -139,8 +139,9 @@ the two readings [have vanishing difference](ChargeLimit/ShellTransfer.lean).
 With fixed-test calibration the centered reading converges to
 `LatticeWard.divergenceAt`.
 
-For the fitted current, choose $u=\mathrm{scale}\,q/2$ and
+For the fitted current, choose $u=-\mathrm{scale}\,q/2$ and
 $v=-4\,\mathrm{scale}$ in the [units of the coarse equation](PUSHDOWN.md).
+The [response sign](ADAPTER.md) is included before taking norms.
 In a valid transport schedule the first ordered coefficient tends to
 $1/2$ and $q\to1$. Thus [only the first column scale](ChargeLimit/ShellScale.lean)
 needs a slow bound. At order two the moment condition stops at

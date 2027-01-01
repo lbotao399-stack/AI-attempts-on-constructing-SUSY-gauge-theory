@@ -222,7 +222,8 @@ symmetries. Applying the theorem to the interacting arrays requires
 a derivation of that slot list at the relevant grading, covariance
 after localization and an estimate on the remaining array. The two
 tree identities apply **after** the generator, field and source
-conventions have been synchronized. The [constrained real quadratic action](WHITNEY.md)
+conventions have been synchronized. The [finite sign calculation](ADAPTER.md)
+uses the literal response and the original positive Ward derivatives. The [constrained real quadratic action](WHITNEY.md)
 has the required principal force with a uniform fourth-difference
 error. Passing to the interacting two-link pushdown and bounding
 nonlinear corrections to the measured tree values need further work. The finite-dimensional

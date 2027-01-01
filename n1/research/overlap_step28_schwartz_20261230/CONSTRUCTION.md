@@ -66,6 +66,8 @@ the [oriented four-loop current](CLOVER.md) in this same test.
 [The auxiliary equation theorem](EQUATIONS.md) also permits the
 symmetric two-link variation and clover gluino shift, with both
 equation coefficients running, in this same separated reading.
+[The sign of the second equation](ADAPTER.md) is fixed by the two actual
+link turns, with a positive-density test that distinguishes both choices.
 [The coarse action formula](PUSHDOWN.md) gives the same readings
 by differentiating the common conditional polynomial.
 [The flat constrained problem](WHITNEY.md) has a unique minimizing

@@ -1704,6 +1704,19 @@ open ChargeLimit.Physical
 #check ChargeLimit.Whitney.strong
 #check ChargeLimit.Whitney.principal
 #check ChargeLimit.Whitney.eigen
+#check ChargeLimit.Adapter.tangent
+#check ChargeLimit.Adapter.outgoing
+#check ChargeLimit.Adapter.incoming
+#check ChargeLimit.Adapter.slope
+#check ChargeLimit.Adapter.signed
+#check ChargeLimit.Adapter.normalized
+#check ChargeLimit.Adapter.paper
+#check ChargeLimit.Adapter.coefficient
+#check ChargeLimit.Adapter.witness
+#check ChargeLimit.Adapter.sign
+#check ChargeLimit.Adapter.spin_normalized
+#check ChargeLimit.Adapter.fitted
+#check ChargeLimit.Push.invariant
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3391,6 +3404,19 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Whitney.strong
 #print axioms ChargeLimit.Whitney.principal
 #print axioms ChargeLimit.Whitney.eigen
+#print axioms ChargeLimit.Adapter.tangent
+#print axioms ChargeLimit.Adapter.outgoing
+#print axioms ChargeLimit.Adapter.incoming
+#print axioms ChargeLimit.Adapter.slope
+#print axioms ChargeLimit.Adapter.signed
+#print axioms ChargeLimit.Adapter.normalized
+#print axioms ChargeLimit.Adapter.paper
+#print axioms ChargeLimit.Adapter.coefficient
+#print axioms ChargeLimit.Adapter.witness
+#print axioms ChargeLimit.Adapter.sign
+#print axioms ChargeLimit.Adapter.spin_normalized
+#print axioms ChargeLimit.Adapter.fitted
+#print axioms ChargeLimit.Push.invariant
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4054,5 +4080,10 @@ run_cmd do
   checkInput env `ChargeLimit.Whitney.kernel true
   checkInput env `ChargeLimit.Whitney.induced true
   checkInput env `ChargeLimit.Whitney.remainder true
+  checkInput env `ChargeLimit.Adapter.physical true
+  checkInput env `ChargeLimit.Adapter.schedule true
+  checkInput env `ChargeLimit.Adapter.correction true
+  checkInput env `ChargeLimit.Adapter.ward true
+  checkInput env `ChargeLimit.Adapter.literal true
 
 end ChargeLimitAudit

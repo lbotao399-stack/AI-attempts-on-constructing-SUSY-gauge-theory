@@ -623,6 +623,11 @@ INPUTS = (
     "ChargeLimit.Whitney.kernel",
     "ChargeLimit.Whitney.induced",
     "ChargeLimit.Whitney.remainder",
+    "ChargeLimit.Adapter.physical",
+    "ChargeLimit.Adapter.schedule",
+    "ChargeLimit.Adapter.correction",
+    "ChargeLimit.Adapter.ward",
+    "ChargeLimit.Adapter.literal",
 )
 
 

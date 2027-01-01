@@ -45,4 +45,14 @@ theorem series_eq (hc : IsCutoff L.c) (hj : ∀ n, Admissible (M n))
     series L hc M u v α j l g = Equation.series L hc M u v α j l g :=
   funext fun n => reading_eq (hj n) _ _ _ _ _ _ _ _ _ _
 
+/-- At an ordered test the equation coefficients, including their
+relative sign, can be changed before taking the limit. This is an
+identity after the signed integration for each member of the sequence. -/
+theorem invariant (hc : IsCutoff L.c) (hj : ∀ n, Admissible (M n))
+    (u v w z : ℕ → ℂ) (α : Fin 4) (j : Fin (k+1)) (l : Fin k → Paper.Field)
+    {g : 𝓢(Points (k+1),ℂ)} (hg : TimeOrdered g) :
+    series L hc M u v α j l g = series L hc M w z α j l g := by
+  rw [series_eq hc hj,series_eq hc hj,Equation.series_eq hc hj u v _ _ _ hg,
+    Equation.series_eq hc hj w z _ _ _ hg]
+
 end ChargeLimit.Push

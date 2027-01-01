@@ -35,7 +35,7 @@ lemma factors (h : P.Scaling) (ha : Valid b)
   have hs := scale h he hi
   constructor
   · have ht := scale h (scale h hs (ha (Cube.side α)).q)
-      (tendsto_const_nhds (x:= (2:ℂ)⁻¹))
+      (tendsto_const_nhds (x:= (-2:ℂ)⁻¹))
     unfold Push.linkFactor Mixing.scale
     simpa only [div_eq_mul_inv] using ht
   have ht := scale h hs (tendsto_const_nhds (x:= (-4:ℂ)))

@@ -149,6 +149,7 @@ import ChargeLimit.CurvatureNormalized
 import ChargeLimit.WhitneySchur
 import ChargeLimit.WhitneyNorm
 import ChargeLimit.WhitneyForce
+import ChargeLimit.AdapterFitted
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

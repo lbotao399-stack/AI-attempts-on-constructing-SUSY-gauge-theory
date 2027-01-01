@@ -104,10 +104,13 @@ readings holds for arbitrary profiles [`reading_eq`](ChargeLimit/PushReadings.le
 [`Push.value`](ChargeLimit/PushFitted.lean) uses the fitted current
 of [the two-column calculation](MIXING.md). With $q$ the transported
 pivot ratio and $\lambda$ the same common rescaling as in that current,
-it chooses the two equation coefficients $(\lambda q/2,-4\lambda)$.
-These implement the Step 25 convention
-$x-qy$ for $x=-4 E_H$, $y=-E_L/2$. Their choice here does not certify
-the assumed tree readings of a nonlinear renormalization step.
+it chooses the two equation coefficients $(-\lambda q/2,-4\lambda)$.
+These implement $x-qy$ for $x=-4 E_H$, $y=E_L/2$.
+The [response sign calculation](ADAPTER.md) includes both the generator
+conversion and the minus on the force, with an exact identity retaining
+the differentiated fermion form. The nonlinear estimates are separate.
+[Ordered readings are independent of the two coefficients](ChargeLimit/PushReadings.lean)
+after signed integration at each cutoff.
 [`estimate_iff` and `orders`](ChargeLimit/PushFitted.lean) transfer the
 relative smallness test of these coarse readings to the previous
 fitted-current criterion, with the same hypotheses.

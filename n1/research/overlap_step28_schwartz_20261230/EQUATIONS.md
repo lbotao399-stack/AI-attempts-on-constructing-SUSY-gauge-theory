@@ -1,6 +1,6 @@
 # The two auxiliary equations on the actual fine lattice
 
-[Signed Ward identity](LATTICEWARD.md) · [Clover](CLOVER.md) · [Wilson force](FORCE.md) · [Quadratic action](WHITNEY.md) · [Centered equations](CENTERED.md) · [Transport](TRANSPORT.md) · [Mixing](MIXING.md) · [Verification](VERIFY.md)
+[Signed Ward identity](LATTICEWARD.md) · [Clover](CLOVER.md) · [Equation signs](ADAPTER.md) · [Wilson force](FORCE.md) · [Quadratic action](WHITNEY.md) · [Centered equations](CENTERED.md) · [Transport](TRANSPORT.md) · [Mixing](MIXING.md) · [Verification](VERIFY.md)
 
 These are finite-volume results in `ChargeLimit.Equation` for the
 [article's gauge field, ordered letters and integral](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e958aa62187c293baa94044c5a5abf1d67488c0/formal/overlay/Paper/Target.lean).
