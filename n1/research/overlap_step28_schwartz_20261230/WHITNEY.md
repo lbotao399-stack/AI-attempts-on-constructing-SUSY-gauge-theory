@@ -1,6 +1,6 @@
 # The constrained quadratic action on the doubled gauge lattice
 
-[Guide](README.md) · [Exact Haar reduction](REDUCTION.md) · [Group paths](TREE.md) · [Two equations](EQUATIONS.md) · [Channel](CHANNEL.md) · [Verification](VERIFY.md)
+[Guide](README.md) · [Exact Haar reduction](REDUCTION.md) · [Group paths](TREE.md) · [Two equations](EQUATIONS.md) · [Channel](CHANNEL.md) · [Verification](VERIFY.md) · [Relative gauge](FOREST.md)
 
 The real quadratic problem here is the one in the
 [stationary chart note](../native_referee_source_packet130_20261230/PR1639-target-hard-two-actual-stationary-chart-and-flat-Schur-kinetic-metric-dec30.md)

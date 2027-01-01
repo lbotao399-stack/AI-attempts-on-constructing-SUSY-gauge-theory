@@ -1776,6 +1776,29 @@ open ChargeLimit.Physical
 #check ChargeLimit.Dispersion.alternating
 #check ChargeLimit.Dispersion.Anti.project
 #check ChargeLimit.Dispersion.equations
+#check ChargeLimit.Forest.section_exists
+#check ChargeLimit.Forest.invariant
+#check ChargeLimit.Forest.orbit
+#check ChargeLimit.Forest.rectangle
+#check ChargeLimit.Forest.Length.residual_le
+#check ChargeLimit.Forest.Length.global_bound
+#check ChargeLimit.Forest.Length.reduced
+#check ChargeLimit.Forest.actual
+#check ChargeLimit.Forest.su_section
+#check ChargeLimit.Forest.fixed_wilson
+#check ChargeLimit.Forest.control
+#check ChargeLimit.Forest.exact_fiber
+#check ChargeLimit.Forest.bounded
+#check ChargeLimit.Forest.isolated
+#check ChargeLimit.Forest.flat_orbit
+#check ChargeLimit.Forest.relative
+#check ChargeLimit.Forest.gap
+#check ChargeLimit.Forest.stability
+#check ChargeLimit.Forest.unique_minimum
+#check ChargeLimit.Forest.excess
+#check ChargeLimit.Forest.tight
+#check ChargeLimit.Forest.uniform_gap
+#check ChargeLimit.Forest.estimate
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3535,6 +3558,29 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Dispersion.alternating
 #print axioms ChargeLimit.Dispersion.Anti.project
 #print axioms ChargeLimit.Dispersion.equations
+#print axioms ChargeLimit.Forest.section_exists
+#print axioms ChargeLimit.Forest.invariant
+#print axioms ChargeLimit.Forest.orbit
+#print axioms ChargeLimit.Forest.rectangle
+#print axioms ChargeLimit.Forest.Length.residual_le
+#print axioms ChargeLimit.Forest.Length.global_bound
+#print axioms ChargeLimit.Forest.Length.reduced
+#print axioms ChargeLimit.Forest.actual
+#print axioms ChargeLimit.Forest.su_section
+#print axioms ChargeLimit.Forest.fixed_wilson
+#print axioms ChargeLimit.Forest.control
+#print axioms ChargeLimit.Forest.exact_fiber
+#print axioms ChargeLimit.Forest.bounded
+#print axioms ChargeLimit.Forest.isolated
+#print axioms ChargeLimit.Forest.flat_orbit
+#print axioms ChargeLimit.Forest.relative
+#print axioms ChargeLimit.Forest.gap
+#print axioms ChargeLimit.Forest.stability
+#print axioms ChargeLimit.Forest.unique_minimum
+#print axioms ChargeLimit.Forest.excess
+#print axioms ChargeLimit.Forest.tight
+#print axioms ChargeLimit.Forest.uniform_gap
+#print axioms ChargeLimit.Forest.estimate
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4238,5 +4284,19 @@ run_cmd do
   checkInput env `ChargeLimit.Dispersion.reading true
   checkInput env `ChargeLimit.Dispersion.output true
   checkInput env `ChargeLimit.Dispersion.projected true
+  checkInput env `ChargeLimit.Forest.Branch true
+  checkInput env `ChargeLimit.Forest.Anchored true
+  checkInput env `ChargeLimit.Forest.Fixed true
+  checkInput env `ChargeLimit.Forest.lift true
+  checkInput env `ChargeLimit.Forest.reduce true
+  checkInput env `ChargeLimit.Forest.reference true
+  checkInput env `ChargeLimit.Forest.distanceSq true
+  checkInput env `ChargeLimit.Forest.curvatureSq true
+  checkInput env `ChargeLimit.Forest.linkSq true
+  checkInput env `ChargeLimit.Forest.TreeFixed true
+  checkInput env `ChargeLimit.Forest.Based true
+  checkInput env `ChargeLimit.Forest.sectionMap true
+  checkInput env `ChargeLimit.Forest.Slice true
+  checkInput env `ChargeLimit.Forest.optimum true
 
 end ChargeLimitAudit

@@ -663,6 +663,20 @@ INPUTS = (
     "ChargeLimit.Dispersion.reading",
     "ChargeLimit.Dispersion.output",
     "ChargeLimit.Dispersion.projected",
+    "ChargeLimit.Forest.Branch",
+    "ChargeLimit.Forest.Anchored",
+    "ChargeLimit.Forest.Fixed",
+    "ChargeLimit.Forest.lift",
+    "ChargeLimit.Forest.reduce",
+    "ChargeLimit.Forest.reference",
+    "ChargeLimit.Forest.distanceSq",
+    "ChargeLimit.Forest.curvatureSq",
+    "ChargeLimit.Forest.linkSq",
+    "ChargeLimit.Forest.TreeFixed",
+    "ChargeLimit.Forest.Based",
+    "ChargeLimit.Forest.sectionMap",
+    "ChargeLimit.Forest.Slice",
+    "ChargeLimit.Forest.optimum",
 )
 
 

@@ -75,6 +75,9 @@ coefficient for the full cutoff weight in all three colors.
 [The flat constrained problem](WHITNEY.md) has a unique minimizing
 curvature. Its leading Maxwell coefficient is one and the force
 error is bounded by the square of the lattice Laplacian.
+[Relative gauge fixing](FOREST.md) gives a nonlinear bound on all
+fine links, the uniform flat Hessian gap and the unique minimizing
+velocity in that gauge.
 [The linearized clover](CLOVERTREE.md) on every minimizing lift gives
 the affine quarter with a volume-independent second-difference error.
 [The actual Wilson force](SCORE.md) on those same lifts gives
