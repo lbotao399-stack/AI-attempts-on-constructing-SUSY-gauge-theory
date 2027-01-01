@@ -101,6 +101,8 @@ displacement per free link by `O(1/β)` and gives exponentially small
 tails in the number of free links under the same type of hypothesis.
 [The Haar exponent](VOLUME.md) gives a log cost of `(3/2) log β + O(1)`
 per free link relative to the maximum.
+[Translated product Haar](LOCALHAAR.md) has a continuous local
+coordinate density positive at zero and common to every center.
 [Uniform classical comparison](COLD.md) bounds the total error
 between integrated log cost and global minimum by `O(N⁴/β)`.
 [A varying-period Schur limit](JOINT.md) allows changing velocities

@@ -1,6 +1,6 @@
 # The logarithmic cost of integrating one compact fiber
 
-[Construction](CONSTRUCTION.md) · [Volume-uniform concentration](GIBBS.md) · [Integrated comparison](COLD.md) · [Verification](VERIFY.md)
+[Construction](CONSTRUCTION.md) · [Exact translated density](LOCALHAAR.md) · [Volume-uniform concentration](GIBBS.md) · [Integrated comparison](COLD.md) · [Verification](VERIFY.md)
 
 Let $P$ be the maximum cutoff Wilson weight on the fine fiber,
 $D$ its conditional Haar integral and $m=45N^4$ the number of free

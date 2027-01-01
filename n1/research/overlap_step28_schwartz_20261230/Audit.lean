@@ -2112,6 +2112,15 @@ open ChargeLimit.Physical
 #check ChargeLimit.Gibbs.Volume.thermal_scale
 #check ChargeLimit.Gibbs.entropy
 #check ChargeLimit.Gibbs.entropy_limit
+#check ChargeLimit.LocalHaar.good
+#check ChargeLimit.LocalHaar.jac_one
+#check ChargeLimit.LocalHaar.regular
+#check ChargeLimit.LocalHaar.Regular.core
+#check ChargeLimit.LocalHaar.Regular.Core.change
+#check ChargeLimit.LocalHaar.Regular.Core.formula
+#check ChargeLimit.LocalHaar.Regular.Core.density_cont
+#check ChargeLimit.LocalHaar.Regular.Core.density_pos
+#check ChargeLimit.LocalHaar.coordinate_law
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4207,6 +4216,15 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Gibbs.Volume.thermal_scale
 #print axioms ChargeLimit.Gibbs.entropy
 #print axioms ChargeLimit.Gibbs.entropy_limit
+#print axioms ChargeLimit.LocalHaar.good
+#print axioms ChargeLimit.LocalHaar.jac_one
+#print axioms ChargeLimit.LocalHaar.regular
+#print axioms ChargeLimit.LocalHaar.Regular.core
+#print axioms ChargeLimit.LocalHaar.Regular.Core.change
+#print axioms ChargeLimit.LocalHaar.Regular.Core.formula
+#print axioms ChargeLimit.LocalHaar.Regular.Core.density_cont
+#print axioms ChargeLimit.LocalHaar.Regular.Core.density_pos
+#print axioms ChargeLimit.LocalHaar.coordinate_law
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5094,5 +5112,13 @@ run_cmd do
   checkInput env `ChargeLimit.Gibbs.Volume.cubic_mass true
   checkInput env `ChargeLimit.Gibbs.entropy true
   checkInput env `ChargeLimit.Gibbs.entropy_limit true
+  checkInput env `ChargeLimit.LocalHaar.put true
+  checkInput env `ChargeLimit.LocalHaar.get true
+  checkInput env `ChargeLimit.LocalHaar.shift true
+  checkInput env `ChargeLimit.LocalHaar.jac true
+  checkInput env `ChargeLimit.LocalHaar.Regular true
+  checkInput env `ChargeLimit.LocalHaar.Regular.Core true
+  checkInput env `ChargeLimit.LocalHaar.Regular.Core.density true
+  checkInput env `ChargeLimit.LocalHaar.coordinate_law true
 
 end ChargeLimitAudit

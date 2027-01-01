@@ -183,6 +183,7 @@ import ChargeLimit.ColdLimit
 import ChargeLimit.CubicTheorem
 import ChargeLimit.JointVariation
 import ChargeLimit.VolumeLimit
+import ChargeLimit.HaarLaw
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

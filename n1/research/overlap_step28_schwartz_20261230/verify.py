@@ -841,6 +841,14 @@ INPUTS = (
     "ChargeLimit.Gibbs.Volume.cubic_mass",
     "ChargeLimit.Gibbs.entropy",
     "ChargeLimit.Gibbs.entropy_limit",
+    "ChargeLimit.LocalHaar.put",
+    "ChargeLimit.LocalHaar.get",
+    "ChargeLimit.LocalHaar.shift",
+    "ChargeLimit.LocalHaar.jac",
+    "ChargeLimit.LocalHaar.Regular",
+    "ChargeLimit.LocalHaar.Regular.Core",
+    "ChargeLimit.LocalHaar.Regular.Core.density",
+    "ChargeLimit.LocalHaar.coordinate_law",
 )
 
 
