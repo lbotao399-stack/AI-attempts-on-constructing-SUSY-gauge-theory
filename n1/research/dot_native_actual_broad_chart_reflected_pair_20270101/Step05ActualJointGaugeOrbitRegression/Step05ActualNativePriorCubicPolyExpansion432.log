@@ -1,0 +1,10 @@
+Step05ActualNativePriorCubicPolyExpansion432.lean:61:35: warning: This simp argument is unused:
+  Function.update
+
+Hint: Omit it from the simp argument list.
+  simp [̵A̵0̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵u̵p̵d̵a̵t̵e̵,̵s̵h̵o̵w̵ ̵(̵1̵:̵F̵i̵n̵ ̵3̵)̵≠̵0̵[̲A̲0̲,̲ ̲s̲h̲o̲w̲ ̲(̲1̲ ̲:̲ ̲F̲i̲n̲ ̲3̲)̲ ̲≠̲ ̲0̲ by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativePriorCubicCrossPolynomial432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,2 @@
+# Step05 native resume packet93
+Exact native Lean4.32 trust=0 EXIT0, named standard3 axioms. B1 narrow ACCEPT 26443438/47ddf11e. Literal original Wilson chord² as 2−2 scalar part of true ordered physical face, actual old ell C³ squared, complete signed physical CLM pullback and finite original roster/card. True stored path predecessor/positive incidence parent reach and actual terminal face +4. No joint cubic Ward, full bank or Compared.
