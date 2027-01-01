@@ -1,0 +1,33 @@
+# Further studying the physical filtered product and instanton liftings in SU(2)
+
+Exploratory research on the selected adjoint overlap route. Operator Li Botao (lbotao399-stack), OpenAI Codex, 1 January 2027. Task `305-further-studying-su2-20270101` extends the physical field and charge analysis of [issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), F02 and E12.2 applications. Branch base `f8b7fd7d8711a7ff6f5ccfa1f55a86137fb74ac7`. Scientific inputs are pinned in the notes. All results await independent review. The physical claims retain the construction hypotheses, including the outstanding common-frame and threshold comparisons where used. No ledger changes.
+
+The first missing estimate is the projection of a separated physical product onto the scalar channel at dimension fourteen. The finite companion calculations here specify the numerical comparison for that physical measurement. They do not supply it.
+
+## Results and limits
+
+1. [Filtered multiplication](filtered.md) derives the physical spherical chain product up to filtered homotopy. The binary proof uses the separated expansion and supersymmetry identities. The associator proof additionally uses unequal-distance and reflected bounds. These are conditional arguments, awaiting independent review.
+2. [Weight four](weight-four.md) derives the physical secondary image in a specified normalization and constructs a matric source. The single missing product condition, assuming nonzero chiral square and the cited physical inputs, is to exclude $[X]^2=0$ with $[S][C_4]\ne0$ on the physical associated graded cohomology. A finite model demonstrates why the rank table and filtered algebra alone leave this possibility.
+3. [A 14-coordinate test](detector.md) evaluates both raw perturbative products and kills all incoming scalar boundaries. Its physical comparison needs a separate estimate. [The rank bound](tower.md) gives a test for other weights.
+4. [Collective contact](contact.md) computes the size law and spatial face and compares two distributions on moduli space. [Normal jets](normal.md) constructs the elementary variation and second response tensors and checks a gauge transfer. The subtracted microscopic coefficient is open.
+5. [Vacuum sectors](sectors.md) gives an exact one-cube collision test and a signed dilation criterion. The two estimates for the selected measure and a mass-gap implication remain open.
+
+## Replay
+
+Use Python 3.10 or newer with assertions enabled. Set BPS to the nonperturbative-lift directory at [86eeab26](https://github.com/lbotao399-stack/Quantum-BPS-Ring/tree/86eeab26c07b5b144f67d4e5b7ebda3ff67b3b55/nonperturbative-lift). The required files for the detector are listed in its note. The lattice inputs are linked and pinned in the first note.
+
+```sh
+python3 -B checks.py
+python3 -B detector.py "$BPS" --output /tmp/recomputed.json
+cmp detector.json /tmp/recomputed.json
+python3 -B normal.py "$BPS" --export /tmp/normal
+```
+
+The checks cover the finite algebra countermodel, a rational commuting compression example of the collision identity, the scalar perturbative detector, and source-level normal variation tensors. None checks a continuum estimate. See [the run record](replay.txt).
+
+## Next calculations
+
+* Bound the projected difference in the physical comparison section of the detector note using the actual normalized shell data. A bound on the complete higher-loop charge up to a linear change of basis leaves this product comparison open.
+* Evaluate the elementary response on the full normal Green family and retain the action, BV, measure, surface and coincident contributions with the same subtraction.
+* Test relative collisions and macroscopic signed drift in the reduced sectors. A claim at positive mass needs uniformity beyond fixed Taylor orders.
+* Extend the symbol-rank test to higher generators. Center sectors, confining strings and microscopic Seiberg–Witten geometry remain longer-term objectives.
