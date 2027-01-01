@@ -1,0 +1,20 @@
+ActualPaperNativeRootedPhysicalPressForce432.lean:64:49: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵f̵,̵h̵p̵,̵i̵f̵_̵t̵r̵u̵e̵,̵i̵f̵_̵f̵a̵l̵s̵e̵]̵[̲f̲,̲ ̲h̲p̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPaperNativeRootedPhysicalPressForce432.lean:88:22: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵f̵,̵h̵p̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵R̵e̵a̵l̵.̵n̵o̵r̵m̵_̵e̵q̵_̵a̵b̵s̵]̵[̲f̲,̲ ̲h̲p̲,̲ ̲R̲e̲a̲l̲.̲n̲o̲r̲m̲_̲e̲q̲_̲a̲b̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPaperNativeHubEq432' depends on axioms: [propext, Quot.sound]
+'Paper.actualPaperNativeForceEq432' depends on axioms: [propext, Quot.sound]
+'Paper.actualPaperNativeStrictGoodEq432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOpenGEq432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeRootedPhysicalPress432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeRootedPhysicalForce432' depends on axioms: [propext, Classical.choice, Quot.sound]
