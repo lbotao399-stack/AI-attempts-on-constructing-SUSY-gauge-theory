@@ -1192,6 +1192,18 @@ INPUTS = (
     "ChargeLimit.VectorLoop.gradient_entries",
     "ChargeLimit.VectorLoop.vector_rules",
     "ChargeLimit.VectorLoop.works_vector",
+    "ChargeLimit.VectorLoop.scalar_hop",
+    "ChargeLimit.VectorLoop.vector_hop",
+    "ChargeLimit.VectorLoop.vector_both",
+    "ChargeLimit.VectorLoop.ghost_both",
+    "ChargeLimit.VectorLoop.vector_transverse",
+    "ChargeLimit.VectorLoop.plane_square",
+    "ChargeLimit.VectorLoop.total_limit",
+    "ChargeLimit.VectorLoop.model_smooth",
+    "ChargeLimit.VectorLoop.coefficient_s",
+    "ChargeLimit.VectorLoop.coefficient_limit",
+    "ChargeLimit.VectorLoop.angular",
+    "ChargeLimit.VectorLoop.chart_safe",
 )
 
 

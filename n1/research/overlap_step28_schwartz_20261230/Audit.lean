@@ -2631,6 +2631,18 @@ open ChargeLimit.Physical
 #check ChargeLimit.VectorLoop.gradient_entries
 #check ChargeLimit.VectorLoop.vector_rules
 #check ChargeLimit.VectorLoop.works_vector
+#check ChargeLimit.VectorLoop.scalar_hop
+#check ChargeLimit.VectorLoop.vector_hop
+#check ChargeLimit.VectorLoop.vector_both
+#check ChargeLimit.VectorLoop.ghost_both
+#check ChargeLimit.VectorLoop.vector_transverse
+#check ChargeLimit.VectorLoop.plane_square
+#check ChargeLimit.VectorLoop.total_limit
+#check ChargeLimit.VectorLoop.model_smooth
+#check ChargeLimit.VectorLoop.coefficient_s
+#check ChargeLimit.VectorLoop.coefficient_limit
+#check ChargeLimit.VectorLoop.angular
+#check ChargeLimit.VectorLoop.chart_safe
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5245,6 +5257,18 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.VectorLoop.gradient_entries
 #print axioms ChargeLimit.VectorLoop.vector_rules
 #print axioms ChargeLimit.VectorLoop.works_vector
+#print axioms ChargeLimit.VectorLoop.scalar_hop
+#print axioms ChargeLimit.VectorLoop.vector_hop
+#print axioms ChargeLimit.VectorLoop.vector_both
+#print axioms ChargeLimit.VectorLoop.ghost_both
+#print axioms ChargeLimit.VectorLoop.vector_transverse
+#print axioms ChargeLimit.VectorLoop.plane_square
+#print axioms ChargeLimit.VectorLoop.total_limit
+#print axioms ChargeLimit.VectorLoop.model_smooth
+#print axioms ChargeLimit.VectorLoop.coefficient_s
+#print axioms ChargeLimit.VectorLoop.coefficient_limit
+#print axioms ChargeLimit.VectorLoop.angular
+#print axioms ChargeLimit.VectorLoop.chart_safe
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6511,5 +6535,17 @@ run_cmd do
   checkInput env `ChargeLimit.VectorLoop.gradient_entries true
   checkInput env `ChargeLimit.VectorLoop.vector_rules true
   checkInput env `ChargeLimit.VectorLoop.works_vector true
+  checkInput env `ChargeLimit.VectorLoop.scalar_hop true
+  checkInput env `ChargeLimit.VectorLoop.vector_hop true
+  checkInput env `ChargeLimit.VectorLoop.vector_both true
+  checkInput env `ChargeLimit.VectorLoop.ghost_both true
+  checkInput env `ChargeLimit.VectorLoop.vector_transverse true
+  checkInput env `ChargeLimit.VectorLoop.plane_square true
+  checkInput env `ChargeLimit.VectorLoop.total_limit true
+  checkInput env `ChargeLimit.VectorLoop.model_smooth true
+  checkInput env `ChargeLimit.VectorLoop.coefficient_s true
+  checkInput env `ChargeLimit.VectorLoop.coefficient_limit true
+  checkInput env `ChargeLimit.VectorLoop.angular true
+  checkInput env `ChargeLimit.VectorLoop.chart_safe true
 
 end ChargeLimitAudit
