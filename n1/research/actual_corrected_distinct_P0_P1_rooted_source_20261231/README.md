@@ -1,0 +1,5 @@
+# Distinct physical input and compatible compression projector
+
+The original mathematical Regions formula distinguishes P1=P(Vstar), the true inherited incoming argument projection, from P0=P(V_f^c), the aligned compatible reference used in compression. A local typed source draft reused P for both. This is a source-level defect in the named native draft caller chain, with a simple algebraic counterexample when P0 differs from P1; no evidence was found that the scoped canonical mathematical ledger relies on that same-P native draft. Exact raw new birth remains unprojected before its physical argument/action choices, and coarse P_out is separate. The split patch and caller graph are recorded, not claimed compiled.
+
+The other notes specify the original allowed parameter order, genuine changed-region owner charge, corrected rooted short field fitting (rather than equality of old numeric M), and the 24+6 low current/bilinear collision/source-radius revalidation. Core source derivations have independent peer checks; any pending finer implementation or heat/marked replay remains part of the explicit revalidation. No score edits.

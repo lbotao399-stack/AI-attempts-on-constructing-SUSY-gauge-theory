@@ -1,0 +1,15 @@
+'Step17Source.Occupied.Marked.actualOldRegisteredMFGaugeColor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldRegisteredMNGaugeColor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldRegisteredNGaugeColor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldRegisteredEllGaugeColor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldRegisteredEllCoarseGaugeColor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

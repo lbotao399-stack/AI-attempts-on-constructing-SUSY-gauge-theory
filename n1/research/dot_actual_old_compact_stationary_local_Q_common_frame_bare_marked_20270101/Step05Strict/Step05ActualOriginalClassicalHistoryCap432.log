@@ -1,0 +1,29 @@
+restore-native/step05-lane/imports/Step05ActualOriginalClassicalHistoryCap432.lean:12:5: warning: Variable name `hCin` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+restore-native/step05-lane/imports/Step05ActualOriginalClassicalHistoryCap432.lean:13:41: warning: Variable name `hμ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+restore-native/step05-lane/imports/Step05ActualOriginalClassicalHistoryCap432.lean:14:16: warning: Variable name `hR40` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+restore-native/step05-lane/imports/Step05ActualOriginalClassicalHistoryCap432.lean:91:5: warning: Variable name `hTrans` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOriginalClassicalStepCaps432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOriginalClassicalOddScaleExists432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOriginalClassicalHistoryCaps432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

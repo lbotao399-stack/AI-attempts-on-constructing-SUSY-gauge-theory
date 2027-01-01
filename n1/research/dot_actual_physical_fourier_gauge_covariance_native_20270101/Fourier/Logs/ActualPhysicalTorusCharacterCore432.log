@@ -1,0 +1,16 @@
+ActualPhysicalTorusCharacterCore432.lean:18:31: warning: This simp argument is unused:
+  UnitAddCircle
+
+Hint: Omit it from the simp argument list.
+  simp only [̵f̵o̵u̵r̵i̵e̵r̵_̵c̵o̵e̵_̵a̵p̵p̵l̵y̵,̵U̵n̵i̵t̵A̵d̵d̵C̵i̵r̵c̵l̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵o̵n̵e̵,̵d̵i̵v̵_̵o̵n̵e̵]̵[̲f̲o̲u̲r̲i̲e̲r̲_̲c̲o̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲o̲n̲e̲,̲ ̲d̲i̲v̲_̲o̲n̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPhysicalTorusCharacterCore432.lean:26:35: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualPhysicalTorusCharacterCore432.lean:26:35: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualPhysicalTorusCharacter432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

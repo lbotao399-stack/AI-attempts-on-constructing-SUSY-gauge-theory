@@ -1,0 +1,7 @@
+'XuGap.ActualNativeGroupedPathPrice851.actualTransportReads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeGroupedPathPrice851.actualColorComposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeGroupedPathPrice851.actualSameLiftEntryPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

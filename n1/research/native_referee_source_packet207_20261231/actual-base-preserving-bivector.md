@@ -1,0 +1,28 @@
+# Actual BASE-preserving physical bare flows via cross-link bivectors, and current-frame target
+
+December 31. New exact way to avoid an unproved neutral BASE likelihood for collective low-coordinate averaging, provided an actual new physical transversality frame can be found. This does not assert such frame or full low spectral pressure.
+
+## 1. Actual original measure and fixed-noise coordinates
+
+Use exact original bare positive residual sea p_m, actual gauge/collar G, and genuine positive high factor H_m (e.g. accepted smooth native high H_m^ε=det(D†D+ε²I+m²(1−D†D))^{1/4}, fixed ε>0, or actual stable finite high/low Pf chart where its high factor positive). Bare BASE density h=G H_m in admitted inner chart, not full p_m or old numerator. Original low numerator L_m=p_m/H_m and fixed old undivided L_m^I=P_{I,m}/H_m remain separate. Exact original auxiliary raw ordinary coordinates (U,E) have all normalized kernels k(E) independent in chronological noise coordinates, with tags accounted as previously. If H_m depends on actual auxiliary histories, treat h(U,E) and recompute at held E; use smooth actual chart where necessary. Fixed-noise bare map automatically preserves ordinary normalized noise factors. No fictitious separately normalized gauge law in the final ratio.
+
+## 2. Exact weighted divergence-free flow using actual Haar vector fields
+
+In full original link product SU2 manifold, let X_i be left-translation vector fields for an orthonormal Lie algebra basis at each actual positive oriented link (real color); Haar divergence zero, and [X_i,X_j]=0 for distinct links, without requiring disjoint plaquette stencils. Choose smooth real coefficients b_{ij}(U,E)=-b_{ji}(U,E), zero for same-link index pair; support strictly in actual admissible inner chart where h>0 and smooth. Allow gauge-adaptive and own-link dependence, provided actual derivatives and support controlled. Define bare vector field
+ V=Σ_i v_i X_i,  v_i=h^−1 Σ_j X_j(h b_{ij})
+ = Σ_j [X_j b_{ij}+b_{ij} X_j log h].
+Extend by zero outside compact inner support. Exact weighted divergence is
+ div_Haar(hV)=Σ_{i,j} X_i X_j(h b_{ij})=0,
+as cross-link derivatives commute and b antisymmetric. Thus genuine finite flow Φ_t^E preserves h(U,E)dHaar(U) pointwise as a measure, and full actual raw-history BASE measure at held E by previous exact auxiliary transport. This is true even if b adaptive; unlike taking a bare gauge-dependent vector field and incorrectly asserting unit Haar Jacobian, derivative term explicitly included. For b supported only on held independent inputs, derivative term may vanish: if X_j b_{ij}=0 for each active pair then v=B grad log h. With S=−log h, antisymmetry gives V S=−(grad S)^T B grad S=0 and Haar divergence zero via distinct-link commuting Hessian entries. Smooth cutoffs depending only held complement or S preserve this special flow. General cutoff of b in the full weighted-divergence formula also exact; no differentiation of a Borel flag.
+
+The actual high factor H_m^ε is positive smooth on true admitted regular chart, so log derivative exact finite trace resolvent; original collar smooth positive in inner support. At fixed ε its local derivative bounds follow actual overlap kernel exponential locality and uniform gap, not division by small p_m. A mass-dependent shrinking ε or measured high needs its actual verified derivative bounds. Nothing here estimates full vector norm or its physical derivative.
+
+## 3. Actual low chart receiver with R=1
+
+Let true isolated near-mass low Cayley coordinate Z(U,E) in a physical fixed-rank quaternion matrix chart be as in accepted B7-U13 nonlinear low inverse chart. For a finite collection of b^{(ℓ)} vector fields of the preceding form the corresponding real tangent matrix is exactly
+ D Z[V^{(ℓ)}]=D Z [div_{cross} b^{(ℓ)}+b^{(ℓ)} grad log h].
+If this matrix has uniform physical frame and actual controlled derivative/chart radius on the required same-law low class, their finite composed flows preserve h exactly and give the true low inverse coordinate chart/averaging construction with R=1 in earlier relative-flow theorem: no enlarged neutral BASE log disk or scalar mean comparison needed. Actual low Pf/old polynomial vacuum normalization, structural index factor and exact original signed index tail still apply as before. The high/low split and actual full current row orientation must be valid throughout the flow. The new donor needed is therefore physical nondegeneracy of these weighted-divergence-free directions, not arbitrary coordinate profiles. A flow of the full sea p_m could hide the desired repulsion and is not used.
+
+No implication from gauge Ward or local current trace alone: score vectors may be orthogonal/parallel to actual relevant current, a fixed cross-link frame may be high stochastic rather than coherent, and an arbitrary adaptive bivector derivative can be large. Even a local frame at one U doesn't give a uniform inverse chart. Exact support at all fine links and actual cutoffs require care; an extensive product eligibility cutoff is not assumed typical. 
+
+One illustrative algebraic obstruction to choosing merely b=v∧w from a coherent desired physical v and a single local reservoir w: with div terms zero and disjoint commuting supports, V=(w log h)v−(v log h)w. If v log h extensive, the reservoir component can be huge; no time interval or preserved low block inferred even if w score nonzero and w spectral derivative small. A distributed reservoir of true local directions or a genuine controlled full frame is needed. This is an exact physical BASE-preserving flow mechanism on the actual lattice, separate from speculative likelihood-free transversality. No full U08/U09 or score.

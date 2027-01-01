@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.actualA0LiteralPhysicalFourierHasSum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFlagshipBareA0LiteralPhysicalFourierHasSum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualHardTwoA0LiteralPhysicalFourierHasSum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

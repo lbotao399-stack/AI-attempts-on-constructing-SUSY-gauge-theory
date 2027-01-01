@@ -1,0 +1,6 @@
+3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]
+SymPy 1.14.0
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -I -B sources/check_local_wilson_signature.py
+1024 index sectors and 39192 fundamental/adjoint flux plaquettes
+4 exact spin reflections, Hermitian doubling, 297 binomial filter bounds
+Exit 0. Finite fixture replay only.

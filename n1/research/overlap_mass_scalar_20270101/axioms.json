@@ -1,0 +1,307 @@
+{
+  "MassScalar.ReducedZero.on_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.adjoint_defect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.assemble": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.barred": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.cancel_spin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.congruence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.curl_boundary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.current_dimension": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.early_algebra": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.existence_of_massless_averaged_reduced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.existence_of_massless_reduced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.existence_of_open_averaged_reduced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.existence_of_open_reduced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.final_of_massless_averaged_reduced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.final_of_massless_reduced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.final_of_open_averaged_reduced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.final_of_open_reduced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.form_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.form_table": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.from_wave": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.in_frame": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.killed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.killed_bar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.label_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.last_first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.left_side": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.level_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.local_density": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.magnetic_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.no_static": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.odd_local": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.odd_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.on_programme": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.open_of_wave": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.phi_scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.plus_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.plus_name": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.polarize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.profiles": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.quarter_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.quarter_slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.read_action": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.realize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.reconstruct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.resolved": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.restore": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.restrict": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.right_side": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.skew_plane": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.spin_form": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.spin_of_reduced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.stationary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.stationary_field": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.sum_currents": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.supplied_variations": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.tensor_action": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.three_lifts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.translates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.transport": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.variations": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MassScalar.zero_of_wave": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

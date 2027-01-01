@@ -1,0 +1,21 @@
+# Exact reviewed source intake — 20:08 UTC
+
+Actual physical first frame/connector/color sign and exact selected localPair degree2, own-window quadratic inverse term of true A; no removing constant of general tails, no actual full row source native replay.
+
+Native receipts only named roots, other exact mathematical candidates native replay pending; no score.
+
+- `n1/research/dot_actual_original_typed_test_seed_incidence_20261231/Step05-ActualFirstPiColorFrameObjective432-source-draft-dec31.lean`: `74117dc88bf18aab318fa9e1c60b82d41f4199220e2a282c83a48b284c5080f8`
+- `n1/research/dot_actual_original_typed_test_seed_incidence_20261231/Step05-ActualFirstWindowLocalPairColorSign432-source-draft-dec31.lean`: `99be28d8296fd18882e33b8785937e482e0d0f59f557e36875293c52079b311e`
+- `n1/research/dot_actual_original_typed_test_seed_incidence_20261231/Step05-ActualFirstLocalPairDirectionalZero432-source-draft-dec31.lean`: `93fb1b54d2a4654d5ed364653480a030292b2731376f5f4a06b13caaf39ff7e5`
+- `n1/research/dot_actual_original_typed_test_seed_incidence_20261231/Step05-ActualFirstPiColorProtectedConnector432-source-draft-dec31.lean`: `5fca0acb6548672fbee60edc1f54e76888906767acf167bc95d7e59fe13ac55a`
+- `n1/research/dot_actual_original_typed_test_seed_incidence_20261231/Step05-ActualFirstPiColorFrameExp432-source-draft-dec31.lean`: `f45475f345ada7b2ded188cb8138aa83f14d73d65890ae3020f70d1d164786ed`
+- `n1/research/dot_actual_original_typed_test_seed_incidence_20261231/Step05-ActualFirstPiColorFrameStationarity432-source-draft-dec31.lean`: `d5e5a6696e39db6c4f255defd18d95b60a02def4cbf043a51d5bb2ab84db4ef9`
+- `n1/research/dot_actual_original_typed_test_seed_incidence_20261231/Step05-ActualFirstPiColorAdjoint432-source-draft-dec31.lean`: `000c447efcb524083d85f9d2d92891c8d057ffc5a41889ed82de447f81092e42`
+- `n1/research/dot_actual_original_typed_test_seed_incidence_20261231/Step05-ActualFirstSelectedGramColorSign432-source-draft-dec31.lean`: `e8f3501684280308992ea1b12aa3a0ded759cc5b767db41edc42abdaf3e86f6a`
+- `n1/research/dot_actual_original_typed_test_seed_incidence_20261231/Step05-ActualFirstPiColorReferenceVelocity432-source-draft-dec31.lean`: `258acbf2430f4e2bd1142d8ca7f232215a09aef3a1ff780e14b2677bc35ca446`
+- `n1/research/dot_actual_original_typed_test_seed_incidence_20261231/Step05-actual-first-localPair-native-frame-root-and-DQ-sign-crosswalk-dec31.md`: `3afbd3ed0d22361bb900c4c2b300b66b180191ec71c446af34a4ac631a516135`
+- `n1/research/dot_actual_original_typed_test_seed_incidence_20261231/Step05-actual-first-all-determinant-ordered-label-color-evenness-dec31.md`: `da8f9d6b26f2c7806a8f4ac7eb6406faa75341f0bc5c77ec003fa0df4e49a870`
+- `n1/research/dot_actual_original_typed_test_seed_incidence_20261231/Step05-ActualFirstDeterminantClosedWordColorSign432-source-draft-dec31.lean`: `295030364423422d1260ec31a32d6fef37c4e64bd79c7a6375a8b91114d28a7d`
+- `n1/research/dot_actual_original_typed_test_seed_incidence_20261231/Step05-ActualFirstDeterminantPhysicalAllLabelsColorSign432-source-draft-dec31.lean`: `c24668bae94d594aa8f3449102fc2f0ee5cccbc98608cc2b2bd6da364e85a3cd`
+- `n1/research/dot_actual_original_typed_test_seed_incidence_20261231/Step05-actual-first-localPair-own-window-quadratic-coefficient-dec31.md`: `649c3d8bf3ed5188fc2fb340f32b5e7bff42129f1551d2b7f91b233c1322f04b`
+- `n1/research/dot_actual_original_typed_test_seed_incidence_20261231/Step05-ActualFirstOwnWindowInverseQuadratic432-source-draft-dec31.lean`: `c74cf673a4cb04f9c666cc79ef399f4860c6ea81ebf54bee841cfe6fc131cbd8`

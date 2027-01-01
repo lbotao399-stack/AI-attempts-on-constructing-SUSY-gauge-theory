@@ -1,0 +1,4 @@
+'WeightTurn.actualOldRadialJetDerivative432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldRadialJetCrossZero432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldRadialJetCurvature432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldRadialJetAnyBracketZero432' depends on axioms: [propext, Classical.choice, Quot.sound]

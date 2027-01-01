@@ -1,0 +1,26 @@
+# Actual native smooth spectral high removal and positive residual susceptibility
+
+Proof candidate extending independently checked B7 actual first measured high connected neutral pressure machinery to a genuine native spectral regularization. This is a proof factorization of original physical Pf, not changed sea, no auxiliary measured row, no low gap.
+
+Let A=D†D on actual original admitted bare overlap field, spectrum c²∈[0,1], D normal half-GW. Original physical positive Pf p_t for real t>0 satisfies p_t=det[A+t²(I−A)]^{1/4} with actual paired orientation. At t=0 same nonnegative by continuity. For fixed epsilon>0 define proof high
+ H_t^eps=det[A+eps² I+t²(I−A)]^{1/4}
+with positive real branch at t=0, analytic even for |t|² small vs eps² by exact log series. No division by native p0. Let L_t^eps=p_t/H_t^eps undivided analytic. For real t≥0,
+ L_t^eps=prod_c [(c²+t²(1−c²))/(c²+eps²+t²(1−c²))]^{1/4} ∈[0,1],
+pointwise increasing in t≥0, zero mode factors exactly retained. L_m>0 for canonical m>0. For u=t²>0,
+ ∂_u log L_t^eps=(1/4)Σ_c eps²(1−c²)/[(c²+u(1−c²))(c²+eps²+u(1−c²))]≥0.
+For c²<=eps², u<=eps², this is >=1/12 times the corresponding original native mass susceptibility summand (1−c²)/(c²+u(1−c²)). Thus residual scalar derivative measures a positive true low spectral source, not an arbitrary measured coarse geometric determinant.
+
+## 1. Exact connected scalar mark and same-law concentration
+
+Set B_eps=(I−A)(A+eps²)^-1 positive, bounded. High mass ratio log H_t/H_0=(1/4)Tr log(I+t² B_eps), so actual rooted local c2^eps(x)=(1/4)tr B_eps(x,x). Higher even coefficients (-1)^{q−1}/(4q)tr[B_eps^q]_{xx}. For each FIXED eps, actual D and A have exact connected-support expansion by B7 gapped Wilson finite-range parametrix. A+eps² accretive gap eps², truncate actual connected expansion with spare cover/endpoint rate then apply same local-domain inverse columns/boundary Neumann and restore residual; fixed eps constants independent volume and N, actual gauge covariance termwise. Thus B_eps connected local value and six regular derivatives uniform (constants eps-dependent), trace activities gauge singlet; support root, identity scalar split and actual failed-flag value registration as B7 neutral Gauge/Local extension. Higher q norm C_eps^q with fixed derivative polynomial absorbed, exact global remainder per-root O_eps(M⁴), M=aκ/β.
+
+All previous B7 neutral pressure proofs apply with c2 replaced by c2^eps: global c2 tilt λ=M², original actual signed/ordinary Ball mass background, parent count p_s, two-root first join L^-2 gives Var<=C_eps a^-4 N^{1+o}, complex log curvature O_eps(R^4 N^{1+o}), mixed mean from exact linear mass h<=C|v|a_s/β_s and birth-tag propagation; M²(μ_t^eps−μ_0^eps)=o(1) uniformly original signed disk. Higher remainder neutral scalar mark total p_N M⁴ a^-4=p_N R⁴→0. These use fixed eps then N→∞, no claim constants uniform eps. Thus exact original low ratio/undivided retained coefficient normalization and real whole-history TV analogous B7 hold for H^eps and residual U_N^eps=U_N−t² μ_0^eps (signed subtract product t_+t_- μ). For signed z use even high series at P=a²z+z−, no branch; exact sign mismatch preserved. Original physical p_t, normalization and ordinary K unchanged.
+
+## 2. Actual native susceptibility residual and slow proof diagonal
+
+Actual massless weak local face source65 and fixed connected local trace convergence (previous B7 strict nonmatch) give μ_0^eps/V_b→χ_eps=(1/4)∫tr[(1−A_free)/(A_free+eps²)] per original fine site. Monotone eps↓0 gives χ_eps↑χ_nat finite (free native singular |p|^-2 integrable 4D). For p0>0, actual [t²]L_t^eps/L_0^eps=(1/4)Tr[eps²(1−A)/(A(A+eps²))] ≥0. At p0=0, [t²]L_t^eps>=0 by original nonnegative even paired polynomial leading coefficient and H0>0, no division; mass-saturated native null contributions retained. Hence exact positive residual susceptibility
+ ell2^eps=Z0^-1 ∫G H0^eps [t²]L_t^eps >=0,
+ and [t²]log Z(t)=μ_0^eps+ell2^eps.
+Original exact pure mass scalar U_N and compensated terminal coefficient then give b_N^-2[u²]U_N−μ_0^eps=ell2^eps−b_N^-2[u²]log Dcomp, terminal contribution per site o(1) since b_N~a/β. Unlike measured first-high residual, this isolates literal native low spectrum (plus smooth suppressed high weights).
+
+A deterministic slow diagonal eps_N→0 is available: take eps_k fixed decreasing; for each k choose N_k sufficiently large to satisfy all fixed-eps local convergence, neutral concentration, mixed mean and complex remainder error <=1/k on original selected trajectory, fixed period. Use piecewise constant eps_N for N>=N_k; no physical fit change, solely proof cutoff. Original selected cofinal diagonal explicitly permits N_j exceed any prescribed finite function of retained period if that additional scope needed. Then μ_0^{eps_N}/V_b→χ_nat and all high removal normalization errors vanish. Residual scalar quadratic per site now measures true excess native low susceptibility above flat χ_nat, not finite first measured-block artifact. It need not vanish or be bounded by this result; no limsup full susceptibility. Need actual low pressure/height moment or precise UV scalar asymptotics to pay ell2. No low ratio higher moments or gap. Scope fixed eps proof and chosen slow cutoff; cannot prescribe eps_N~a or physical mass scale without uniform constants.

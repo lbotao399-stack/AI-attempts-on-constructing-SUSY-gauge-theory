@@ -1,0 +1,37 @@
+elaboration took 170ms
+elaboration took 203ms
+attribute application took 439ms
+attribute application took 103ms
+elaboration took 378ms
+elaboration took 105ms
+elaboration took 117ms
+typeclass inference of Bind took 172ms
+elaboration took 254ms
+linting took 114ms
+typeclass inference of InvolutiveInv took 126ms
+typeclass inference of InvolutiveInv took 334ms
+'Step17Source.Occupied.HardTwo.actualOldWeakSharedBankStationary432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 968ms
+	compilation (IR) 13.1ms
+	compilation (LCNF base) 165ms
+	compilation (LCNF impure) 57.9ms
+	compilation (LCNF mono) 50.8ms
+	congr simp thm 1.32ms
+	elaboration 1.46s
+	fix level params 0.477ms
+	instantiate metavars 0.57ms
+	interpretation 21ms
+	let-to-have transformation 0.515ms
+	linting 381ms
+	overlappingInstancesLinter 33.2ms
+	parsing 17.8ms
+	process pre-definitions 57.9ms
+	share common exprs 4.95ms
+	simp 69ms
+	tactic execution 216ms
+	tacticAnalysis 127ms
+	type checking 48ms
+	typeclass inference 1.47s

@@ -1,0 +1,23 @@
+# Old ordinary exact dual transfer (8.20–8.34), mathematical source
+
+Use the literal old history S=actualOldDiagonalHistory432 steps, O=actualOrdinaryPoleStep S step. All current rows and current coarse metric are chosen at this same step, not a hard-two history. Write D_l=d1(k_l), D=d1(p), F_a,l=histFaDiag, with sharp meaning transpose at frequency reversal, including its actual centered alias reindex. Every alias sum below uses physical counting adjoint L^4. Work first on the real punctured cube (p≠0); principal and other aliases then have nonzero actual s, rho, and actual Ghat/h, by old bare-positive history. Extend only the complete regular columns to zero.
+
+## 1. Literal native regular T is the meromorphic expression
+
+Use the literal native convention consistent with the paragraph following (8.21) and (8.22):
+T_l=L^-4 [H_l D_l G_l F1_l^sharp D^sharp + Y_l F2_l^sharp (I-Pi)], Y_l=L^-4 b_l b_l^sharp rho'/rho_l, Pi=H' D G' D^sharp, rho=s²h, G=diag Gmer. At nonprincipal this is exactly native actualTNonprincipalSymbol, both L^-4 factors, since G'=Ghat'/s' and rho'=s'²h'.
+
+Principal: s'=L²s_l, so Y0=b0 b0^sharp h'/h_l (literal actualY0Regular). D_l=F2_l^-1 D F1_l and L^-4 F1_l G_l F1_l^sharp =G'−R_step. Hence direct substitution into meromorphic T gives
+T0=L^-4 Y0 F2* + (Hdelta F2^-1 D Ghat'−H_l F2^-1 D R_step) D^sharp,
+Hdelta=(H_l−L^-4 Y0 F2 F2* H')/s'.
+All metrics and filters are diagonal on actual sorted faces i<j. Using a_i=b b* e_i e_i* Ghat_l,i/L² and the exact H entries 1/(h Ghat_i Ghat_j),
+L^-4 Y0 F2 F2* H' = H_l a_i a_j/(Ghat'_i Ghat'_j).
+Consequently Hdelta_ij=H_l,ij (R_i Ghat'_j+a_i R_j)/(Ghat'_i Ghat'_j) by Ghat'_i=a_i+s'R_i. **The prefactor is incoming principal H_l, not outgoing H'.** ActualOrdinaryRegularDualColumnSymbol432 line118 uses `actualRegularHentry O p I`; replace by `actualRegularHentry S (histScale step.L p) I`. The regular T formula otherwise has exactly the terms of the derivation, no other normalization change.
+
+## 2. Concrete failure of stale prefactor
+Take S bare Wilson, incoming H_l=I for all real k, L odd ≥5, J≥4, p=(π/2,0,0,0), l principal. All principal filters are nonzero, s'=L² Δ(p/L)>0, q'_1≠0, all other q' vanish. For a face I={1,j}, outgoing h'=Δ(p)/(s' Ghat'_1), H'_I=s'/(Δ(p) Ghat'_j). Since Ghat'_j ≥ s'/κ, choose positive κ<Δ(p)/2, giving H'_I<1/2. Actual R_i≥1/κ and all a_i>0 on this principal patch, so δH_I=(H'_I−1)(R_1 Ghat'_j+a_1 R_j)/(Ghat'_1 Ghat'_j) is nonzero. The stale T differs by δH F2^-1 D Ghat' D^sharp, whose I,I entry is δH_I F2_I^-1 Ghat'_j |q'_1|²≠0; D_l^sharp times this difference has nonzero j,I entry since q_l,1≠0. The genuine first identity in (8.21) therefore fails for stale T. This is a source error, not just an alternative regular completion. The corrected prefactor restores the actual meromorphic expression; harmonic value remains unchanged (the affected summand has D and D^sharp). No claim native replay or a whole T gate.
+
+## 3. Exact transfer once corrected
+On real punctured p actual rank-one curvature formula K_l G_l=I−(gradient rank-one projection), K_l=D_l^sharp H_l D_l. The actual filter identity D_l^sharp F2_l^sharp=F1_l^sharp D^sharp and the actual longitudinal identity q_l^sharp F1_l^sharp D^sharp=0 kill the removed projection and complement. Thus D_l^sharp T_l=L^-4 F1_l^sharp D^sharp. Also Pi H' D=H'D by the same rank-one identity for O; hence T_l H' D=L^-4 H_l D_l G_l F1_l^sharp K'=H_l D_l A0_l, using the actual A0 meromorphic split (its second term is a fine gradient). At p=0 both sides of these curvature identities agree directly in the corrected regular formulas (D=0, nonprincipal filter zero); analyticity gives all complex admissible local overlap. Physical counting sharp sums L^4 over true aliases: T^sharp D_f = Σ_l L^4 T_l^sharp D_l = D Q1, with Q1=Σ_l F1_l (actual full centered ordered J-fold average). No extra cell factor.
+
+Rooted Q_r differs by a genuine coarse gradient from centered Q1: Q_r=Q1+d'_0 c1, so D Q_r=D Q1. Thus the actual flat M^sharp(J_f d_f A,√κ(B−Q_r A))−J' D B=0 with original actual J^sharp J=Htilde; Htilde^-1 H_l D_l=D_l. For any A,B, fine M_f^sharp J_f D_f A=J' D Q1 A, noise M_n^sharp √κ(B−Q_r A)=J' D (B−Q_r A), exactly cancelling. N J'D=0 and the noise adjoint lemma already literal in ActualOldOrdinaryComplementCurvatureZero432. Full M^sharp M+N^sharp N requires actual corrected Z_*, actual doubly closed F_* and true C3 positive complement lift (not merely curvature cancellation); all analytic and numerical consumers must use corrected T, not old bytes. Native exact meromorphic T equality and physical rebind are pending replay.

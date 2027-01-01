@@ -1,0 +1,360 @@
+{
+  "TraceSpin.TripleZero.on_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.active": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.annihilates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.assemble": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.at_frame": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.at_witness": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.bdd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.btop": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.bzero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.central": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.collapse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.commute": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.contract_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.curl_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.degree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.divergence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.early": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.entries": [
+    "propext"
+  ],
+  "TraceSpin.exact_dot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.existence_of_massless_averaged_triple": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.existence_of_massless_triple": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.existence_of_open_averaged_triple": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.existence_of_open_triple": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.expand": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.final_of_massless_averaged_triple": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.final_of_massless_triple": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.final_of_open_averaged_triple": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.final_of_open_triple": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.fix_minus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.fix_plus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.fixed_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.forget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.free_active": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.from_scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.highest": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.highest_point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.implement_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.last_point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.left_mass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.letter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.magnetic_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.minus_low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.on_programme": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.open_of_scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.orbit_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.pairing": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.primitive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.projected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.raise": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.realize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.reconstruct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.reflected_scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.residual_spin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.restore": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.returning": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.silent_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.silent_ordered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.silent_rot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.silent_top": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.spin_half": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.spin_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.top_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.topb": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.topdd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.trace_of_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.transfer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.unique": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.volume": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.wave": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.weyl": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TraceSpin.zero_of_scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

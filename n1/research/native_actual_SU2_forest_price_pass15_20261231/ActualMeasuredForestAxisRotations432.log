@@ -1,0 +1,22 @@
+ActualMeasuredForestAxisRotations432.lean:29:126: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualMeasuredForestAxisRotations432.lean:29:126: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualMeasuredForestAxisRotations432.lean:39:56: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵o̵l̵o̵r̵C̵o̵e̵f̵f̵_̵b̵a̵s̵i̵s̵,̵h̵i̵a̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲c̲o̲l̲o̲r̲C̲o̲e̲f̲f̲_̲b̲a̲s̲i̲s̲,̲ ̲h̲i̲a̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'XuGap.ActualMeasuredForestAxisRotations432.actualAxisPi_fundamental' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualMeasuredForestAxisRotations432.actualAxisPi_conj_color' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualMeasuredForestAxisRotations432.actualAxisPi_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

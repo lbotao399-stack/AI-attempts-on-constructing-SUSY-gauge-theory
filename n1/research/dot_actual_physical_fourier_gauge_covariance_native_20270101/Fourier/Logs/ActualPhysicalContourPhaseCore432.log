@@ -1,0 +1,31 @@
+ActualPhysicalContourPhaseCore432.lean:56:51: warning: Variable name `hi` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPhysicalContourPhaseCore432.lean:94:58: warning: This simp argument is unused:
+  Complex.ofReal_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵n̵,̵h̵z̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵m̵u̵l̵]̵[̲h̲n̲,̲ ̲h̲z̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPhysicalContourPhaseCore432.lean:115:42: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualPhysicalContourPhaseCore432.lean:116:44: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualPhysicalContourPhaseCore432.lean:116:44: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPhysicalContourPhaseCore432.lean:115:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualPhysicalContourPhaseCore432.lean:115:52: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualPhysicalContourPhaseCore432.lean:116:16: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualEllAllAxesPhase432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,18 @@
+'Step17Source.Occupied.Marked.actualOldRawRegisteredPhysicalRootHitCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldRawRegisteredPhysicalParentResidueInj432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldRawRegisteredPhysicalFineSourceCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldRawRegisteredPhysicalCoarseFiberCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldRawRegisteredPhysicalFineFiberCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldRawRegisteredPhysicalHitFiberCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

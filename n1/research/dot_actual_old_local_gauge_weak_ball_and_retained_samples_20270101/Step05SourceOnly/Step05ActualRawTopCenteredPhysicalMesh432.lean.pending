@@ -1,0 +1,64 @@
+import Step05ActualRawTopPhysicalMeshInversion432
+import ActualOrdinaryPhysicalMeshPlaneWave432
+
+/-! Exact representative for each actual physical Fourier mode
+inside original closed physical momentum box. Reindexing
+centered integer mode does not change the finite wave. -/
+noncomputable section
+namespace Step17Source.Occupied.Marked
+open Step17Source.Occupied.HardTwo
+open XuGap.ActualNativeCanonicalLiftPath851 XuGap.ActualPhysicalFlatSymbolEntry851
+open scoped BigOperators
+variable (N:ℕ+)
+
+def rawTopPhysicalCenteredMode432(m:ZMod N.val):ℤ:=
+  if 2*m.val≤N.val then m.val else (m.val:ℤ)-N.val
+
+theorem rawTopPhysicalCenteredModeCast432(m:ZMod N.val):
+    (rawTopPhysicalCenteredMode432 N m:ZMod N.val)=m:=by
+  unfold rawTopPhysicalCenteredMode432
+  split <;> simp [ZMod.natCast_zmod_val]
+
+theorem rawTopPhysicalCenteredModeBound432(m:ZMod N.val):
+    -(N.val:ℤ)≤2*rawTopPhysicalCenteredMode432 N m ∧
+      2*rawTopPhysicalCenteredMode432 N m≤N.val:=by
+  have hm:=ZMod.val_lt m
+  unfold rawTopPhysicalCenteredMode432
+  split <;> omega
+
+def rawTopPhysicalCenteredLift432(m:RawTopPhysicalMeshSite432 N.val):LiftVector:=
+  fun i=>rawTopPhysicalCenteredMode432 N (m i)
+
+theorem rawTopPhysicalCenteredMomentumBox432(m:RawTopPhysicalMeshSite432 N.val):
+    actualPhysicalMeshMomentum432 N (rawTopPhysicalCenteredLift432 N m)∈physicalMomentumBox:=by
+  intro i
+  have hb:=rawTopPhysicalCenteredModeBound432 N (m i)
+  have h1:-(N.val:ℝ)≤2*(rawTopPhysicalCenteredMode432 N (m i):ℝ):=by exact_mod_cast hb.1
+  have h2:2*(rawTopPhysicalCenteredMode432 N (m i):ℝ)≤N.val:=by exact_mod_cast hb.2
+  have hN:(0:ℝ)<N.val:=by positivity
+  unfold actualPhysicalMeshMomentum432 rawTopPhysicalCenteredLift432
+  constructor
+  · apply (le_div_iff₀ hN).2
+    nlinarith only [mul_le_mul_of_nonneg_right h1 Real.pi_pos.le]
+  · apply (div_le_iff₀ hN).2
+    nlinarith only [mul_le_mul_of_nonneg_right h2 Real.pi_pos.le]
+
+theorem rawTopPhysicalCenteredMeshWaveEq432(m:RawTopPhysicalMeshSite432 N.val)
+    (x:Paper.Lattice N):
+    rawTopPhysicalMeshWave432 m x=
+      actualPhysicalCenteredMeshWave432 N (rawTopPhysicalCenteredLift432 N m) 0 x:=by
+  unfold rawTopPhysicalMeshWave432 actualPhysicalCenteredMeshWave432
+  apply Finset.prod_congr rfl
+  intro i hi
+  have he:(m i*x i:ZMod N.val)=
+      ((rawTopPhysicalCenteredMode432 N (m i)*(x i).val:ℤ):ZMod N.val):=by
+    push_cast
+    rw [rawTopPhysicalCenteredModeCast432,ZMod.natCast_zmod_val]
+  rw [he,ZMod.stdAddChar_coe]
+  congr 1
+  unfold actualPhysicalMeshMomentum432 rawTopPhysicalCenteredLift432
+  push_cast
+  ring
+
+end Step17Source.Occupied.Marked
+#print axioms Step17Source.Occupied.Marked.rawTopPhysicalCenteredMeshWaveEq432

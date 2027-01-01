@@ -1,0 +1,6 @@
+ActualU01SubordinateCollarTransfer432.lean:17:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'XuGap.actualSubordinateDelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualSubordinateCoefficientsIntegrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualU01SubordinateCollarTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]

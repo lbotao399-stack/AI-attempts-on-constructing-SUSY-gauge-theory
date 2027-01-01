@@ -1,0 +1,10 @@
+REUSED from clean exact GramE1 source build 466 unchanged source modules; 56 new modules
+RECEIPT resume 515 modules
+PASS 516 ActualOldFrameFlatVelocity432
+PASS 517 ActualOldFlatProtectedConnectorTangent432
+PASS 518 ActualOldFlatProtectedMeanTangent432
+PASS 519 ActualOldNativeMeasuredDQMatrixAction432
+PASS 520 ActualOldNativeScheduledMeasuredFlatE1Transfer432
+PASS 521 ActualOldNativeScheduledActualMeasuredE1Transfer432
+PASS 522 ActualOldNativeScheduledMeasuredGramE1Bundle432
+PASS exact clean extended measured GramE1 522

@@ -1,0 +1,19 @@
+ActualOldUniformTAliasReality432.lean:87:90: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [actualRegularTAlias, ̲hl, ̲actualOrdinaryNegativeAliasPrincipal432 step hOdd,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldUniformTAliasReality432.lean:91:49: warning: This simp argument is unused:
+  not_false_eq_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵a̵c̵t̵u̵a̵l̵R̵e̵g̵u̵l̵a̵r̵T̵A̵l̵i̵a̵s̵,̵h̵l̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵n̵o̵t̵_̵f̵a̵l̵s̵e̵_̵e̵q̵_̵t̵r̵u̵e̵,̵s̵h̵o̵w̵[̲a̲c̲t̲u̲a̲l̲R̲e̲g̲u̲l̲a̲r̲T̲A̲l̲i̲a̲s̲,̲ ̲h̲l̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲h̲o̲w̲ actualOrdinaryNegativeAlias step l̵≠̵h̵i̵s̵t̵P̵r̵i̵n̵c̵i̵p̵a̵l̵A̵l̵i̵a̵s̵l̲ ̲≠̲ ̲h̲i̲s̲t̲P̲r̲i̲n̲c̲i̲p̲a̲l̲A̲l̲i̲a̲s̲ step.L step.hL from fun h̵=̵>̵h̵l̵h̲ ̲=̲>̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲h̲l̲ (hNE.mp h)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualOldUniformTAliasReality432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

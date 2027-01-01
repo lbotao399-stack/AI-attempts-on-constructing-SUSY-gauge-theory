@@ -1,0 +1,18 @@
+# Actual #2574 exterior/axial source delta and all-history author registration
+
+Exact head 7d81afbff42bf8e77c69ba8e62dc60882bc6fc5a. Prior selected-row/derivative source manifest PR2574-selected-row-and-exterior-derivative-source-manifest-dec31.md SHAbebeb9a3e5f843300a4b777926525eb64d4ffddb2a389a9bbbf29fd53379011e pinned earlier exterior §§1–4 and exact selected row §§1–6. This delta extends genuine gap conjugation §5 and explicit physical local curvature conversion, and adds exact all-history author parameter/source registration. No author branch changes, native replay or score.
+
+1. PR2574-actual-window-exterior-derivative-path-cut-to-uncut-stationary-coeff-source-dec31.md
+   SHA256 b409536691a652bc017597750f6e63fbf1e3291b035e86901206486753e8ff14, 11734 UTF-8 bytes.
+2. PR2574-actual-local-axial-link-to-based-curvature-analytic-short-remainder-source-dec31.md
+   SHA256 a75c1169c35dbf4ea00958abc9e555070bcb8344d2ca7978f4ccad573c1c9123, 9226 UTF-8 bytes.
+3. PR2574-actual-all-history-author-classical-bank-schedule-and-stationary-registration-dec31.md
+   SHA256 0c6f360c13fa28092db88e878af62ef6f548de60cc5a2f000971d35d93433571, 11449 UTF-8 bytes.
+
+## Exact independent mathematical receipts
+Author NARROW ACCEPT item1 §§1–4 earlier (SHA f1b946e2…): outside O_e exact E=FW−I path, all differentiated ordered chain pieces retain exterior path, both row/col bound, exact sym C/ε, true F/j/mean cutoff comparison, exact corrected d cut factor, canonical physical row before shortening to avoid fake varying-tag free reads; §5 explicitly accepted actual positive-gap conjugation on same real tree A/D and canonical flat comparison only, not arbitrary toron/global field replacement. Actual window F gap used, diagonal exp(ηd) comparison, local finite held source read remains. No native.
+Author NARROW ACCEPT item2 §§1–4: exact signed axis path swaps and inverse cancellation on true lift (windings remain true tails); actual SU2 bilinear analytic sqrt positive branch, formal based curvature slots independent only for coefficient radius, actual physical related substitution, derivative normalized t, finite path inverse-polynomial analytic hull. Canonical per-row source before short cutoff, original full analytic mask retained, local signed null/Bianchi cancellation not per-term equality.
+Author NARROW ACCEPT item3 §§1–4 latest SHA above: author actual J0≥6 adjacent indices and powers3, fixed before-L caps/width margins both directions, sequential finite delays including actual n_s period threshold, common allowed odd patch n=(2J+6)L−1 only as chosen weak kernel with true n~JL and connector margin, not preexisting rough kernel identity. Ordinary bare Wilson first (no hard2 intrusion or extra E_N), only lower jets, first local fifth remainder. Correct physical β/g normalization and actual soft stationary noise rather than hard exact average. Proposed exact sec04/05 text correction included in source. No native or author source-integrated claim.
+
+## Remaining actual author adoption
+The mathematical chosen source chain now contains uniform finite retained bank, true same weak predictor, selected row/held/window source, local all-slice Taylor, explicit cut/axial/Bianchi conversion, actual small cluster mask price and exact allowed history schedule. Still adopt one actual author S_X decomposition with full complete signed path labels and strict masks on true physical source; connect all actual generated/forced label supports to existing author Prop4/E11 and convergence norms, including true cutoff tails and actual physical seed/column law, and independently verify completed author proof/Lean standards if required. The proposal is not confirmation that #2574 as published already contains these results. No score.

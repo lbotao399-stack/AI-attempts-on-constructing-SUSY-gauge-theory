@@ -1,0 +1,34 @@
+# Actual old native selected Gram floor and same mixed physical upper eighth supplement
+
+Strict Lean4.32 trust-zero, exact source/object/log hashes, printed roots standard3. Actual full-color local flat inequality in original physical v via literal adjColor of chosen true local common gauge and same selected row actions. Matrix bridge instantiates action by same actual flat matrix multiplication. Actual full selected Gram lower floor derived from measured direct/rooted DQ row receipt and literal curved difference/support, with generated row/col/overlap/cardinality fully supplied by earlier strict lane. No independent hFlat/hLocal or global lower assumption. Same actual selected Gram Hermitian and weighted raw row/col -> selected weighted B²+1 then spectral upper M0=Bs+2. The actual mixed numerical row/col cap and actual measured flat and curved difference/physical record B/delay remain genuine analytic source receipts. Actual same-record measured flat DQ mathematical proof dual accepted Author/B7; heavy numerical analytic Lean imports separate. No score or unconditional selected hierarchy. Earlier strict covariance receiver exact same Gram; direct combined heavy candidate excluded unless separately completed.
+
+```
+f7c674df02e8c3280aea3719e486b43b870e26c7a040c63dfea88ab3747e0a18  imports/ActualOldNativeUniformAllColorFlatAction432.lean
+b83ddaf53c360131c60f9ac2e55ea29e84952d1beafd5aa0f01493f5f292aaf3  imports/ActualOldNativeUniformAllColorFlatAction432.olean
+685e14fabe905ff65224f5177c53b1519b4d5bb70eedadbb72f740f8975865f2  logs/ActualOldNativeUniformAllColorFlatAction432.log
+```
+```
+87c3619e2d3d59303b4ec7134e6caf596029325ea1c26ee61b7120abd648d8d9  imports/ActualOldNativeUniformAllColorFlatMatrix432.lean
+7c028ddfa7d47f7407a661313949f9e896bac96e46164bfac255af44439e7fbe  imports/ActualOldNativeUniformAllColorFlatMatrix432.olean
+e7f72f7fc4b275c932557029370e2cfc918010cf5b5d232847328b1d2af1e05a  logs/ActualOldNativeUniformAllColorFlatMatrix432.log
+```
+```
+c38f8c2b813368d680b2136d87477ce8b21c219d2c06f3893bbae26c2d062a04  imports/ActualOldNativeSelectedFloorFromMeasuredRows432.lean
+7f352b64b901520ea0ba1c6be4f0382fc940b67689501a6d541f79cc7888451c  imports/ActualOldNativeSelectedFloorFromMeasuredRows432.olean
+9fddc6b40fc7f47dd4f9d45699900d10109cd9b97d45aa5fa047525f1f0d1a22  logs/ActualOldNativeSelectedFloorFromMeasuredRows432.log
+```
+```
+7ae6d8d1e85786615d74658346ef395c918d5b5ab1f5f405c60a4372058b7ff8  imports/ActualOldNativeGramUpperFromWeighted432.lean
+9990f924c103f8ebe98e133f8d6a7eb19f1c4860bcab74164becb9d1f9e9222e  imports/ActualOldNativeGramUpperFromWeighted432.olean
+8dc21ec1959bcd70b125d6c314f9a81529f92ddb0177f8a064b80674dbcbd2b6  logs/ActualOldNativeGramUpperFromWeighted432.log
+```
+```
+fa8928b82eee7f8db1a14b88e12f701e17ec819105db313b11b751a81ad67c45  imports/Step05ActualSelectedWeightedGramFromMixedRows432.lean
+ee8f04570b4f9bed5e25414d0ef2cce225047a6d833877c7d62e0ab87e524bd7  imports/Step05ActualSelectedWeightedGramFromMixedRows432.olean
+c663c63c61ad85079b9bdcdc9d32d9348c1f3b6c0fc4074ec79896f1403d3f86  logs/Step05ActualSelectedWeightedGramFromMixedRows432.log
+```
+```
+c44c941ef169ae26a5c0038ae0e67f5ad25fc0050158573f32dfa6e2247654cc  imports/ActualOldNativeSelectedGramFromMixedPhysicalRows432.lean
+516077e9cc68cbcb4cede4630ff956d394bff25d144c8f7c633720242f80c17c  imports/ActualOldNativeSelectedGramFromMixedPhysicalRows432.olean
+7ad98d292ac1b55c192a9e2d6945e43d38f956e0edb519911629a247ce841449  logs/ActualOldNativeSelectedGramFromMixedPhysicalRows432.log
+```

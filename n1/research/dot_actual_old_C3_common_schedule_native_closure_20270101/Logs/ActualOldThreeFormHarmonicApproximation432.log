@@ -1,0 +1,10 @@
+ActualOldThreeFormHarmonicApproximation432.lean:19:54: warning: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵m̵u̵l̵_̵c̵o̵m̵m̵,̵m̵u̵l̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲h̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualOldThreeFormHarmonicApproximation432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

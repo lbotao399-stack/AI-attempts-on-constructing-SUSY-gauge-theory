@@ -1,0 +1,5 @@
+# Four-phase raw-row gain and native reducing residual without a rank restriction
+
+This strictly strengthens the earlier finite-rank residual estimate. Apply the actual fixed-coordinate phase commutator to the literal smooth raw external row before native masks. Its physical pointwise cap is known without spectral rank/density hypotheses. The native residual spaces outside fixed old height-top spans reduce the constrained inverse and have exactly diagonal native height action. Thus summing the literal independent heights needs only orthogonal Cauchy–Schwarz, with no count of ranks or adaptive thresholds. Empty old roster pays all near-mass native residual rows; fixed nonempty even old rosters pay the exact reducing complement. The old top-top terms are not inferred from this argument.
+
+U13 and D01 independently accepted the source proof and the shell constants/partition clarification. The actual full phase-map and fixed old-mean source assumptions remain as in #2346. No global score or native closure claimed.

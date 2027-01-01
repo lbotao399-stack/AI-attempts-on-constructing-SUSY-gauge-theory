@@ -1,0 +1,2 @@
+'ActualHeatHalfWord432.physical_native_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualHeatHalfWord432.physical_phase_survives' depends on axioms: [propext, Classical.choice, Quot.sound]

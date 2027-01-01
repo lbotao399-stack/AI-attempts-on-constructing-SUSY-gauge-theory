@@ -1,0 +1,24 @@
+ActualHardTwoDiagonalHistorySymbol432.lean:139:27: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualHardTwoDiagonalHistorySymbol432.lean:139:27: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualHardTwoDiagonalHistorySymbol432.lean:138:49: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualHardTwoDiagonalHistorySymbol432.lean:162:50: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵R̵e̵g̵u̵l̵a̵r̵H̵s̵y̵m̵b̵o̵l̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵i̵j̵,̵h̵e̵]̵[̲a̲c̲t̲u̲a̲l̲R̲e̲g̲u̲l̲a̲r̲H̲s̲y̲m̲b̲o̲l̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲i̲j̲,̲ ̲h̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.histAliasPrincipalMomentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualHardPoleNormalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOrdinaryPoleNormalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualDiagonalHistoryNormalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualRegularHAtZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOrdinaryGmerRecursion' depends on axioms: [propext, Classical.choice, Quot.sound]

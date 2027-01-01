@@ -1,0 +1,4 @@
+'ActualFourWickLite432.four_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualFourWickLite432.four_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualFourWickLite432.B_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualFourWickLite432.FX_color' depends on axioms: [propext, Classical.choice, Quot.sound]

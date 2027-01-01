@@ -1,0 +1,17 @@
+# Exact ordinary noise conjugation under predictable root-frame change, and fixed-noise metric boundary
+
+Original true normalized ordinary gauge kernels in coordinates E_l=V_l Q_l(U,tag)^−1 are central SU2 densities, as pinned B1 spherical source, not a fictitious Gaussian. Earlier B7 exact fixed-E transport gave arbitrary actual bare-map Jacobian and cancellation of all these normalized ordinary terms. This note isolates a real distinction when seeking a physical gauge-quotient horizontal lift.
+
+## 1. Exact fixed-E loss of local gauge covariance
+
+For the actual rooted predictor Q, exact gauge covariance at held g is Q(U^g)_l=g(o)Q(U)_l g(t)^−1, where o,t actual coarse roots. If V=E Q(U), fixed E gives V'=E g(o)Q(U)g(t)^−1, generally different from desired gauge transform g(o)E Q(U)g(t)^−1. The infinitesimal original output left tangent of a pure gauge variation χ on fine roots, at fixed E, is
+ Ad_E χ_o − Ad_V χ_t,
+whereas pure coarse gauge tangent is χ_o−Ad_V χ_t. Difference exactly (Ad_E−I)χ_o. This is not a physical spectral derivative (pure gauge leaves D spectrum unchanged); it shows counting-coordinate fixed-E derivative Ad_E DQ, though orthogonal in the Ad_E factor, does not by itself preserve the gauge quotient or curvature-weighted tangent metric. Noise angle times χ can dominate physical slowly varying gradient. In particular a quotient metric cannot simply be propagated using fixed-E counting right inverse and old flat cochain identity.
+
+## 2. True normalized noise conjugation exactly cancels likelihood
+
+If we simultaneously change E→g(o)E g(o)^−1 then actual output is exactly V^g. Haar conjugation and central k(E) density preserve the conditional normalized noise law. More generally in true raw chronological coordinates, after an invertible bare map Φ_E(U) at fixed noises, a SECOND triangular map can rotate each ordinary noise E_l by conjugation with g_l predictable from held transformed bare U′ and strictly earlier noise/history coordinates (also known preserved tags). Each conditional conjugation preserves k(E_l)dE_l, unit Haar Jacobian. Inverse recovers sequentially. Thus complete ordinary normalized raw measure unchanged in this second step, while first step retains only bare-map Jacobian; no ordinary BASE ratio. This works for arbitrary measurable predictable g, no Gaussian/weak or smooth own-noise assumption. For joint same-time independent links, g must depend only earlier stages or holding a deterministic order and preceding links, not values of the same active group. 
+
+Exact gauge covariance for pure gauge bare map follows directly when g is prescribed or determined by bare before noise and recoverable from invertible bare map. For an arbitrary noise-dependent bare map χ/g may depend on its OWN or future noises through Φ_E; then cannot infer predictable rotation just because Φ_E at fixed E is invertible. One can first apply Φ_E, then choose a genuinely predictable rotation based on the new coordinates as above, but it need not realize the desired old-to-new frames. Need actual causal profile/lift construction if using gauge quotient. Deterministic repair/clip histories recomputed; dependent tag law separate.
+
+This is an exact actual gauge-history transport primitive and a precise correction to naive curvature norm comparison. It does not provide the actual nonlinear horizontal curvature-energy right inverse (or true variation of physical high factor, bare gauge/Jac, or low current frame), nor a full all-depth source. No score.

@@ -1,0 +1,38 @@
+ActualAlignmentLocalEmptyCAR432.lean:18:44: warning: This simp argument is unused:
+  no_change
+
+Hint: Omit it from the simp argument list.
+  simp [hr, ̲act, ̲toggle_same, ̲toggle_twice,n̵o̵_̵c̵h̵a̵n̵g̵e̵,̵ ̲Matrix.diagonal_apply_ne, ̲hrs, ̲Ne.symm hrs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualAlignmentLocalEmptyCAR432.lean:34:10: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵_̵n̵e̵,̵h̵r̵s̵]̵[̲M̲a̲t̲r̲i̲x̲.̲d̲i̲a̲g̲o̲n̲a̲l̲_̲a̲p̲p̲l̲y̲_̲n̲e̲,̲ ̲h̲r̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualAlignmentLocalEmptyCAR432.lean:50:33: warning: This simp argument is unused:
+  actualLocalEmptyDiag
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵L̵o̵c̵a̵l̵E̵m̵p̵t̵y̵W̵o̵r̵d̵,̵a̵c̵t̵u̵a̵l̵L̵o̵c̵a̵l̵E̵m̵p̵t̵y̵D̵i̵a̵g̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵_̵n̵e̵,̵h̵]̵[̲a̲c̲t̲u̲a̲l̲L̲o̲c̲a̲l̲E̲m̲p̲t̲y̲W̲o̲r̲d̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲d̲i̲a̲g̲o̲n̲a̲l̲_̲a̲p̲p̲l̲y̲_̲n̲e̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualAlignmentLocalEmptyCAR432.lean:57:0: warning: automatically included section variable(s) unused in theorem `TwistedVacuum.actualLocalEmptyDiag_one`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualAlignmentLocalEmptyCAR432.lean:67:0: warning: automatically included section variable(s) unused in theorem `TwistedVacuum.actualLocalEmptyDiag_zero`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'TwistedVacuum.actualNumberBit_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistedVacuum.actualLocalEmptyWord_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistedVacuum.actualLocalEmptyDiag_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

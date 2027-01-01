@@ -1,0 +1,8 @@
+FreeExteriorProbeLite.lean:95:7: warning: Variable name `π` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'FreeExteriorProbeLite.wedge_coordinate_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeExteriorProbeLite.odd_probe_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeExteriorProbeLite.even_probe_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,64 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+reused verified output FirstPeriod.First
+checked FirstPeriod.First 5
+reused verified output FirstPeriod.Prefix
+checked FirstPeriod.Prefix 4
+reused verified output FirstPeriod.Floors
+reused verified output FirstPeriod.Commonreused verified output
+ FirstPeriod.Restore
+checked reused verified output FirstPeriod.Interior
+FirstPeriod.Common 1
+checked FirstPeriod.Floors 2
+checked FirstPeriod.Interior 1
+checked FirstPeriod.Restore 1
+reused verified output FirstPeriod.Rows
+reused verified output FirstPeriod.Transport
+checked FirstPeriod.Transport 1
+checked FirstPeriod.Rows 3
+reused verified output FirstPeriod.Progression
+checked FirstPeriod.Progression 2
+reused verified output FirstPeriod.Prices
+checked FirstPeriod.Prices 3
+reused verified output FirstPeriod.Bounds
+checked FirstPeriod.Bounds 3
+reused verified output FirstPeriod.Six
+checked FirstPeriod.Six 4
+reused verified outputreused verified output FirstPeriod.Renormalize
+ FirstPeriod.Model
+checked FirstPeriod.Model 2
+checked FirstPeriod.Renormalize 3
+reused verified output FirstPeriod.Invisible
+reused verified output FirstPeriod.Choice
+checked FirstPeriod.Choice 1
+checked FirstPeriod.Invisible 3
+reused verified outputreused verified output FirstPeriod.Surcharge
+ FirstPeriod.Existence
+checked FirstPeriod.Existence 4
+checked FirstPeriod.Surcharge 4
+reused verified output FirstPeriod.Final
+checked FirstPeriod.Final 4
+reused verified output FirstPeriod.Separation
+checked FirstPeriod.Separation 2
+reused verified output Joint
+PASS 53 individual and joint reports
+leaves massless: 26 -> 25, removed scalar, small replaced with point
+leaves programme: 27 -> 26, removed scalar, small replaced with point
+PASS ScalarShift removed, PointFloor replaces SmallBoxes. Other projections agree.
+averaged data zero: 72 -> 72
+direct data zero: 73 -> 73
+averaged data open: 68 -> 68
+direct data open: 69 -> 69
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+choice dependency check passed, 48979 constants
+separation dependency check passed, 36505 constants
+supplier dependency check passed, 46784 constants
+construction dependency check passed, 81083 constants
+final dependency check passed, 94785 constants
+kernel input 53 roots, 94954 constants
+kernel accepted 53 roots, axioms #[propext, Classical.choice, Quot.sound]

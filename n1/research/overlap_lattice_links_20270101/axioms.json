@@ -1,0 +1,407 @@
+{
+  "LatticeLinks.actual_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.advance_round": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.aligned": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.all_steps": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.allowance_swap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.amount_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.amount_next": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.any_spin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.begin_round": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.beside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.charge_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.colour_copy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.colour_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.complete_round": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.defect_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.density_invariant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.each": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.edge_record": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.end_allowance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.ends": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.escape": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.face_as_loop": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.final_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.finish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.finite_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.flat_diag": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.flat_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.flat_swap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.height": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.hop_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.invariant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.joint_rejection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.lateral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.line_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.link_split": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.longitudinal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.matrix_of_entries": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.middle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.move_col": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.move_dst": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.move_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.move_src": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.no_bad": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.no_exceptional": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.no_remainder": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.on_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.one_map": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.other_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.parallel_face": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.preserved": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.previous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.refined": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.relative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.round_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.schedule": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.signed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.spins": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.splice_only": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.start_allowance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.step_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.step_off": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.stream_next": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.stream_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.support_defect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.tight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.tight_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.trace_eight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.transverse_link": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.transverse_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.trisection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.uniform_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.upper_flat": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.upper_gap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.vertical_face": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.within": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LatticeLinks.within_round": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

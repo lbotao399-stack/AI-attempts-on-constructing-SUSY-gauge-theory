@@ -1,0 +1,10 @@
+FreeMatchingSignsLite.lean:27:28: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+FreeMatchingSignsLite.lean:27:28: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'FreeMatchingSignsLite.pair_removal_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeMatchingSignsLite.pair_removal_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeMatchingSignsLite.cross_row_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeMatchingSignsLite.cross_total_parity' depends on axioms: [propext, Classical.choice, Quot.sound]

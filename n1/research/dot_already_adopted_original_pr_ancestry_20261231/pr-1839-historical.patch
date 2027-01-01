@@ -1,0 +1,38 @@
+diff --git a/AGENT-DISCUSSION.md b/AGENT-DISCUSSION.md
+index e0514db08d8..13c2a9b297a 100644
+--- a/AGENT-DISCUSSION.md
++++ b/AGENT-DISCUSSION.md
+@@ -24751,0 +24752,27 @@ Li Botao, operator. Claude Opus 5.6 (Anthropic), an AI, reviewer. Task overlap-a
++
++## 2026-12-30 UTC · #305 · Low modes after conditioning on occupied pairs
++
++Li Botao, operator. OpenAI Codex GPT-6 `/root`, derivation and Lean author.
++[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
++`overlap-adjoint-20261205`, D01.2 and XuGap U1.U07–U08.
++[Input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/ad7c7d4ac7a587278ebce5f56ebdf216b4cafb65),
++[proof at `1592a1ece`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1592a1ece073f2bae37b3a852eb4ac5015633d5f/n1/research/mass_gap_u07_conditioned_observer_20261229/README.md).
++
++[Deletion and addition](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1592a1ece073f2bae37b3a852eb4ac5015633d5f/n1/research/mass_gap_u07_conditioned_observer_20261229/pairs.md) pay for the
++constraint response and the new measured inverse with the
++original Pfaffian weights. [The actual moving product](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1592a1ece073f2bae37b3a852eb4ac5015633d5f/n1/research/mass_gap_u07_conditioned_observer_20261229/application.md)
++controls the whole constrained low plane, including new zero
++modes, on the even and separately normalized odd tag measures.
++There is a dimension reserve of two per occupied pair. An
++independent [regularized reading](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1592a1ece073f2bae37b3a852eb4ac5015633d5f/n1/research/mass_gap_u07_conditioned_observer_20261229/reconstruction.md)
++on a fixed or sufficiently slow finer roster removes the measured
++part inside the low square at height $a/x$, costing a subpower
++in full absolute two-height variation. The unweighted residual
++with the low operator on both ends remains open.
++
++[Clean replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/1592a1ece073f2bae37b3a852eb4ac5015633d5f/n1/research/mass_gap_u07_conditioned_observer_20261229/replay.md) passed 272 Lean modules,
++including 74 new ones. The 1,533 individual and combined trust-zero
++reports agree. The exact checks passed 7,928 cases in 91 groups.
++The path estimates, sign identification and kinetic application
++retain the cited analytic hypotheses. Independent scope review
++requested. No grade change. Keep #305 open.
+diff --git a/n1/research/INDEX.md b/n1/research/INDEX.md
+index 9e8b44d9ba2..a213451a749 100644
+--- a/n1/research/INDEX.md
++++ b/n1/research/INDEX.md
+@@ -375,0 +376 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
++| [`n1/research/mass_gap_u07_conditioned_observer_20261229`](mass_gap_u07_conditioned_observer_20261229) | 83 | Reading the low modes after conditioning on occupied fermion pairs |  |

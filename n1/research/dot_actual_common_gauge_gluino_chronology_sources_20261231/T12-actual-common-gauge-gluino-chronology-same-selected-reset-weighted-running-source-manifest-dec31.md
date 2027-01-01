@@ -1,0 +1,7 @@
+# Common actual gauge and gluino chronological running: exact source manifest
+One source candidate, independently mathematically reviewed:
+a9c4f5df06407efaaa7cd25b370a620ec48a8223509b9c56d33c6c0dfe64d5b8  T12-actual-common-gauge-gluino-chronology-same-selected-reset-weighted-running-dec31.md
+
+Author independent narrow ACCEPT §§2, 4, 5: folded cut keeps entire common translation alias fibres, off-block derivative vanishes at first order; exact physical gauge slice shear and ghost determinant, rectangular second Schur, simultaneous gradient Ward, principal volume and amplitude cancellation. Endpoint sign H_{s+1}(d)-H_s(Ld)=u_g+b_g log L. Positive-log scalar reset signs correct, no duplicated inherited I. Delayed fit center 9/11>3/4 and exact Cauchy direction, strict trial disks, derivative tails (not scalar correction summability), weighted d(v) eventual decay and sublinear integral. Special hard-two once and β=4/g_phys². Exact original corrected stationary and selected-law premises named. No native proof, no score or independent full T12 closure.
+
+Related already accepted gauge and Majorana annulus packets retain their own physical scopes. The present note binds the chronologically chosen increment and fit; full actual ordinary modified-history stationary registration, actual special first corrected reentry, and complete selected guarded reset / all-assignment source still require the literal governing receipts, not a free determinant or new normalization.

@@ -1,0 +1,46 @@
+ActualOldCompactBorelSelectorComplete432.lean:24:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldClosedBallListClosed432`:
+  [CompactSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldCompactBorelSelectorComplete432.lean:53:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldContinuousCompactArgminClosed432`:
+  [CompactSpace K]
+  [T2Space K]
+  [CompactSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace K] [T2Space K] [CompactSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldCompactBorelSelectorComplete432.lean:65:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldContinuousCompactArgminNonempty432`:
+  [CompactSpace K]
+  [T2Space K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace K] [T2Space K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualOldCompactGraphHitClosed432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldContinuousCompactArgminClosed432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ActualOldCompactBorelSelectorComplete432.lean:108:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldCompactBorelStageNextExists432`:
+  [TopologicalSpace K]
+  [CompactSpace K]
+  [T2Space K]
+  [BorelSpace K]
+  [CompactSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace K] [CompactSpace K] [T2Space K] [BorelSpace K] [CompactSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualOldCompactBorelStageEvent432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldCompactBorelStageNested432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldContinuousCompactBorelArgmin432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

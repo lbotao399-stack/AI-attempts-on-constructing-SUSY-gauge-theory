@@ -1,0 +1,38 @@
+ActualWilsonHeatRows.lean:46:59: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualWilsonHeatRows.lean:46:59: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualWilsonHeatRows.lean:64:95: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualWilsonHeatRows.lean:64:95: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualWilsonHeatRows.lean:203:43: warning: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵m̵i̵n̵u̵s̵P̵r̵o̵j̵,̵p̵l̵u̵s̵P̵r̵o̵j̵,̵a̵d̵d̵_̵m̵u̵l̵,̵m̵u̵l̵_̵a̵d̵d̵,̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵m̵u̵l̵_̵n̵e̵g̵,̵m̵u̵l̵_̵o̵n̵e̵,̵R̵g̵_̵t̵i̵m̵e̵,̵s̵u̵b̵_̵e̵q̵_̵a̵d̵d̵_̵n̵e̵g̵]̵[̲m̲i̲n̲u̲s̲P̲r̲o̲j̲,̲ ̲p̲l̲u̲s̲P̲r̲o̲j̲,̲ ̲a̲d̲d̲_̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲a̲d̲d̲,̲ ̲m̲u̲l̲_̲n̲e̲g̲,̲ ̲m̲u̲l̲_̲o̲n̲e̲,̲ ̲R̲g̲_̲t̲i̲m̲e̲,̲ ̲s̲u̲b̲_̲e̲q̲_̲a̲d̲d̲_̲n̲e̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualWilsonHeatRows.lean:266:32: warning: Variable name `hP` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualWilsonHeatRows.lean:276:33: warning: Variable name `hP` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Paper.ActualWilsonHeatRows.H_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ActualWilsonHeatRows.R_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ActualWilsonHeatRows.R_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ActualWilsonHeatRows.H_forward_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ActualWilsonHeatRows.H_backward_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ActualWilsonHeatRows.packed_wrap_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ActualWilsonHeatRows.packed_midpoint_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ActualWilsonHeatRows.mid_entry_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.ActualWilsonHeatRows.mid_exit_index' depends on axioms: [propext, Classical.choice, Quot.sound]

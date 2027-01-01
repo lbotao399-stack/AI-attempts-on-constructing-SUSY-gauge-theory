@@ -1,0 +1,3 @@
+# Native actual physical clip, scalar derivative and good carry
+
+Lean 4.32.0 trust-zero replay, nine audited theorem statements with only standard axioms (4 actual smooth compact clipping conditional scalar inputs; 1 actual interval FTC derivative; 4 original good-carry and pull curve results). Exact scalar FTC donor #2532 and compiled original physical row/repair pair. The literal frame core moves definitions without changing them; exact actual `hcos/hsinc/hasin` scalar trigonometric rebind and full held physical chart are later steps. Good branch equality threshold only within an eventual true good branch or smooth extension, not differentiation through a raw clamp kink. No native full T12 or score.

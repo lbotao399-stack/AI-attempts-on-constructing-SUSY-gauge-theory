@@ -1,0 +1,33 @@
+ActualOldRealFundamentalReindex432.lean:27:46: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [q, ̲q', ̲actualHistoryPartialRealCenter432, ̲actualHistRealCentered432, ̲h, ̲hi,
+              actualHistoryMomentumTranslate432,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldRealFundamentalReindex432.lean:28:92: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵q̵,̵q̵'̵,̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵o̵r̵y̵P̵a̵r̵t̵i̵a̵l̵R̵e̵a̵l̵C̵e̵n̵t̵e̵r̵4̵3̵2̵,̵h̵j̵,̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵o̵r̵y̵M̵o̵m̵e̵n̵t̵u̵m̵T̵r̵a̵n̵s̵l̵a̵t̵e̵4̵3̵2̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]̵[̲q̲,̲ ̲q̲'̲,̲ ̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲o̲r̲y̲P̲a̲r̲t̲i̲a̲l̲R̲e̲a̲l̲C̲e̲n̲t̲e̲r̲4̲3̲2̲,̲ ̲h̲j̲,̲ ̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲o̲r̲y̲M̲o̲m̲e̲n̲t̲u̲m̲T̲r̲a̲n̲s̲l̲a̲t̲e̲4̲3̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldRealFundamentalReindex432.lean:38:48: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [q, ̲q', ̲actualHistoryPartialRealCenter432, ̲actualHistRealCentered432, ̲h, ̲h', ̲hi,
+                actualHistoryMomentumTranslate432,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldRealFundamentalReindex432.lean:39:94: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵q̵,̵q̵'̵,̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵o̵r̵y̵P̵a̵r̵t̵i̵a̵l̵R̵e̵a̵l̵C̵e̵n̵t̵e̵r̵4̵3̵2̵,̵h̵j̵,̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵o̵r̵y̵M̵o̵m̵e̵n̵t̵u̵m̵T̵r̵a̵n̵s̵l̵a̵t̵e̵4̵3̵2̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]̵[̲q̲,̲ ̲q̲'̲,̲ ̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲o̲r̲y̲P̲a̲r̲t̲i̲a̲l̲R̲e̲a̲l̲C̲e̲n̲t̲e̲r̲4̲3̲2̲,̲ ̲h̲j̲,̲ ̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲o̲r̲y̲M̲o̲m̲e̲n̲t̲u̲m̲T̲r̲a̲n̲s̲l̲a̲t̲e̲4̲3̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualOldHistoryRealCenterModifiedH432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

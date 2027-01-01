@@ -1,0 +1,6 @@
+# Fourth-order matrix jet and hybrid height comparison
+
+Two independently reviewed analytical improvements to the accidental-zero lifting and quantitative single-core band. In a literal finite defect, at least one genuine mixed kernel matrix jet has order at most four. This is not a bound on the determinant order, the coefficient size uniformly across actual profiles, or a finite-action limiting chart. Separately a compact versus diffuse comparison at fixed held gauge fiber reduces near-height equality to finitely many fixed diffuse reference heights and hard-coordinate spectral Schur determinants. This eliminates the need to analytically continue the diffuse eigenbranches. Physical probability and multi-core/rank control remain independent. No score change.
+
+- [literal-finite-defect-fourth-order-matrix-jet.md](literal-finite-defect-fourth-order-matrix-jet.md): B7 final independent narrow acceptance literal finite-defect formal matrix jet up to order4. Does not imply determinant order, uniform coefficient margin, arbitrary finite-action limit or physical rate.
+- [compact-hybrid-height-fixed-reference-Schur.md](compact-hybrid-height-fixed-reference-Schur.md): B7 independent narrow acceptance §§1–5 of actual held-reference height transfer, compact Rayleigh bound and hard kinetic Schur. Relative same-box rank preservation and entropy remain.

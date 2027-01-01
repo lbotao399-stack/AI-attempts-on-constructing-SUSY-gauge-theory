@@ -1,0 +1,4 @@
+import ActualClipAsinScalarFTC432
+#print axioms Step17Source.Occupied.HardTwo.ScalarFTC.actualClipAsinFactorScalar_sin_mul
+#print axioms Step17Source.Occupied.HardTwo.ScalarFTC.actualClipAsinFactorScalar_sin_sq
+#print axioms Step17Source.Occupied.HardTwo.ScalarFTC.actualClipAsinFactorScalar_zero

@@ -1,0 +1,327 @@
+{
+  "ChargeSquare.OpenRest.kernel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.OpenRest.lattice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.OpenRest.points": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.OpenRest.restore": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.ZeroRest.restore": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.addition": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.adjoint_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.all_labels": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.all_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.commute_parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.commute_variations": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.current_spin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.dim_pow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.eigen_exclude": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.final_of_massless": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.final_of_massless_averaged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.final_of_massless_averaged_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.final_of_massless_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.final_of_open": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.final_of_open_averaged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.final_of_open_averaged_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.final_of_open_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.frame_matches": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.free_band": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.free_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.from_ordered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.implement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.injective_scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.insert": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.ker_aux": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.ker_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.label_band": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.label_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.local_killed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.long_power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.more": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.no_overlap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.normal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.operator_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.original": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.programme_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.pull": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.push": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.roots_span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.rotation_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.scalar_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.scalar_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.separate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.shifted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.single_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.spin_from_rotations": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.spin_pow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.spin_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.square_action": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.sum_killed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.supply_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.torus_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.translations": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.weight_of_rotation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.word_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.word_killed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ChargeSquare.zero_on_domain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

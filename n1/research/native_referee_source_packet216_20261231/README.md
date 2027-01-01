@@ -1,0 +1,5 @@
+# Four-phase estimate under physical L^{4/3} low-projector density
+
+The actual fixed-four-coordinate-phase commutator and even-old local constrained inverse estimate from #2346 allow a weaker spatial condition: the bare near-mass projector density n has counting-measure ℓ^{4/3} norm at most a B_N. This implies slow native near-mass rank on the fixed physical period and tolerates small spikes; no enlarged-band rank or pointwise diffuse condition is required. The critical discrete inverse-distance kernel is estimated by Young's inequality, and diagonal terms by weighted Hölder. The literal independent height masks remain in order and all even old top-top cells are paid for each positive fractional exponent on this class.
+
+Original complete phase-pressure and fixed old source hypotheses are retained. This is a mathematical class estimate, not coverage of arbitrary configurations, native replay or score change. Independent U13 and D01 reviews accepted the complete algebra: discrete Young exponents and critical logarithm, weighted Hölder for the diagonal, automatic near-mass rank, and literal native-height dyadic order. Root checked the same scale factors.

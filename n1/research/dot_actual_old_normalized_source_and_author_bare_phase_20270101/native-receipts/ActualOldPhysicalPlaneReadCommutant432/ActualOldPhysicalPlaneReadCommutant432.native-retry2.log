@@ -1,0 +1,23 @@
+ActualOldPhysicalPlaneReadCommutant432.lean:123:24: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵R̵e̵a̵d̵P̵l̵a̵n̵e̵I̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵R̵e̵a̵d̵P̵l̵a̵n̵e̵J̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵R̵e̵a̵d̵P̵l̵a̵n̵e̵B̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵2̵'̵,̵h̵m̵,̵m̵2̵,̵m̵1̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲R̲e̲a̲d̲P̲l̲a̲n̲e̲I̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲R̲e̲a̲d̲P̲l̲a̲n̲e̲J̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲R̲e̲a̲d̲P̲l̲a̲n̲e̲B̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲h̲2̲'̲,̲ ̲h̲m̲,̲ ̲m̲2̲,̲ ̲m̲1̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldPhysicalPlaneReadCommutant432.lean:123:59: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldPhysicalPlaneReadCommutant432.lean:131:47: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldPhysicalPlaneReadCommutant432.lean:123:59: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldPhysicalPlaneReadCommutant432.lean:131:47: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'XuGap.actualOldReadPlaneOrbit432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOldReadPlaneOrbitCommute432' depends on axioms: [propext, Classical.choice, Quot.sound]

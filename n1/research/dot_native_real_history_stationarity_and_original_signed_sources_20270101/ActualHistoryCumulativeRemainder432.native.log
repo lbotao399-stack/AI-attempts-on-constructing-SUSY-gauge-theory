@@ -1,0 +1,28 @@
+ActualHistoryCumulativeRemainder432.lean:28:22: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualHistoryCumulativeRemainder432.lean:28:22: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualHistoryCumulativeRemainder432.lean:49:35: warning: This simp argument is unused:
+  add_div
+
+Hint: Omit it from the simp argument list.
+  simp [histAliasPrincipalMomentum,̵a̵d̵d̵_̵d̵i̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryCumulativeRemainder432.lean:49:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualHistoryCumulativeRemainder432.lean:75:26: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualHistoryCumulativeRemainder432.lean:75:26: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualHistoryCumulativeRemainder432.lean:71:31: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.actualDiagonalHistoryCumulativeRemainder432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

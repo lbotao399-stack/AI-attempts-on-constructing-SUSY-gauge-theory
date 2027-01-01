@@ -1,0 +1,9 @@
+# Native actual OLD centered symbolic linear transfer and physical noise mode supplement 15
+
+Lean4.32 strict trust zero standard3 all printed roots. Actual corrected T dual plus original J Gram, K Hermitian/invertible and J/T reverse-reality receipts yield literal fine M_f^* J_f d1(k) = L^-4 J_o d1(p) F1(k) and noise M_n^* sqrtκ = J_o d1(p). The native physical coarse noise-mode pairing and actual coarse positive J mode share exact old same-level M^4 once and actual color selection, no independent hTransfer; remains true for each arbitrary complex component amplitude. Actual original Mf/Mn symbolic Gram subfactors from actual J/K and T reversal (no Nbottom). These are two source variants: first two import standalone original old positive-row core, latter root original positive-row source through actual old analytic/J root history; same mathematical declarations but do not import both duplicate sources. Actual old full paired fine+noise transfer and original rooted predictor/centered curl Fourier remain separate. No selected/global proof score.
+
+| Module | source SHA256 | olean SHA256 | log SHA256 |
+|---|---|---|---|
+| ActualOldUncutPhysicalLinearSymbolTransferRetry432 | 5feb4930306535fa32fd03a1a54bbc2ce98fc4a0aeb6bc4809265aefd367f1db | c89b8400d91d4a0c8c9e7947ad4860d270b606c5116891a5ccd5e8ad5bc52591 | c3aef42812bb691d9c498faea5465a0e2b10df3bb5df87f1b25507e427f085d6 |
+| ActualOldUncutPhysicalNoiseLinearPairCore432 | 07f98d6e0366eccdeb7bfb3c5d95b2ae34963a229aa21d96599fad43a02354a5 | d8c9bf99d579fd5195d289d6c87ce05befab8fd232858f639432c7d52095098c | 585489a83ca36d5a1ec6b69a7da26ec967fb7d4bc49f0e336f8727950bb83567 |
+| ActualOldLiteralMfMnGram432 | faa7e85fbf492665bf2c01fd1515f125c31531bb7e74821bf49d4a04fa14f722 | 3b256cc4e498bd35ed78c54cbc1b95d222d2496f49695c5b54cbc99732cea92c | 97a3edb72e191210d9436906e9fa6e436063ae97dcd54cef2d6a59fa7301de56 |

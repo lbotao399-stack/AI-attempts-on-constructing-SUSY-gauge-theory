@@ -67,8 +67,8 @@ structure ChargeLaws (o : Ops V) (T : Theory V) (δ δstar : Fin 2 → V →ₗ[
 
 /-- **R2, charges** (Step 21 (b)). If the average has supercharges, so has almost every sector, with the same variations of labels.
 
-Hypotheses: `Decomposes` from `Sectors`; `ChargeLaws` for the average from Steps 28 to 30 (`ChargeDomain`, `ChargeAlgebra`), where the vacuum
-energy is zero. If Steps 28 to 30 are done in each sector, this statement is not needed. -/
+Hypotheses: `Decomposes` from `Sectors`; `ChargeLaws` for the average from Steps 28 to 30, where the vacuum energy is zero (`ChargeDomain` makes the
+charges operators on the domain). Steps 28 to 30 are done in each sector, so this statement is not needed, and no proof is planned. -/
 def SectorCharges : Prop :=
   ∀ (V : Type) [AddCommGroup V] [Module ℂ V] (o : Ops V) (T : Theory V) (hT : Wightman o T), Regular T →
     (∃ b : ℕ → V, Submodule.span ℂ (Set.range b) = ⊤) →

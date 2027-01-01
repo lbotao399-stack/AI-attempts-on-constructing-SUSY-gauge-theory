@@ -1,0 +1,102 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 41 TrialShift source and object pairs
+PASS 32 VacuumShare source and object pairs
+PASS 36 PressureRatio source and object pairs
+PASS 45 SparseRunning source and object pairs
+PASS 42 ChargedWave source and object pairs
+PASS 25 MassScalar source and object pairs
+PASS 23 TraceSpin source and object pairs
+PASS 32 AxialCurrent source and object pairs
+PASS 42 ChiralAlignment source and object pairs
+PASS 55 FrameRotations source and object pairs
+PASS 17 LatticeSymm source and object pairs
+PASS 133 original fit and local reset modules
+PASS 55 LatticeCharacter source and object pairs
+PASS 465 finite sources and objects
+checked OrderedIndex.Coefficients 4
+checked OrderedIndex.Exterior 5
+checked OrderedIndex.Conjugate 2
+checked OrderedIndex.Contact 3
+checked OrderedIndex.Selection 3
+checked OrderedIndex.Polynomial 3
+checked OrderedIndex.Twist 4
+checked OrderedIndex.First 4
+checked OrderedIndex.Quarter 3
+checked OrderedIndex.StencilSpin 4
+checked OrderedIndex.Site 2
+checked OrderedIndex.Average 5
+checked OrderedIndex.Exceptional 4
+checked OrderedIndex.Linear 6
+checked OrderedIndex.Center 6
+checked OrderedIndex.Correction 4
+checked OrderedIndex.Telescope 4
+checked OrderedIndex.Eigenword 3
+checked OrderedIndex.Room 5
+checked OrderedIndex.Smear 3
+checked OrderedIndex.Ceiling 3
+checked OrderedIndex.Cost 4
+checked OrderedIndex.Reynolds 6
+checked OrderedIndex.WordCost 4
+checked OrderedIndex.Family 5
+checked OrderedIndex.Filter 4
+checked OrderedIndex.Array 4
+checked OrderedIndex.Double 4
+checked OrderedIndex.Projectors 3
+checked OrderedIndex.Before 4
+checked OrderedIndex.Splice 4
+checked OrderedIndex.Window 4
+checked OrderedIndex.Lifts 4
+checked OrderedIndex.Separate 3
+checked OrderedIndex.Rejected 4
+checked OrderedIndex.Band 6
+checked OrderedIndex.Glue 1
+checked OrderedIndex.Finite 2
+checked OrderedIndex.Integrand 6
+checked OrderedIndex.Saturate 3
+checked OrderedIndex.Requested 3
+checked OrderedIndex.Late 3
+checked OrderedIndex.Exactly 1
+checked OrderedIndex.Criterion 3
+checked OrderedIndex.Escape 3
+checked OrderedIndex.Remainders 3
+checked OrderedIndex.Relative 5
+checked OrderedIndex.Inputs 1
+checked OrderedIndex.Supply 1
+checked OrderedIndex.Compare 6
+checked OrderedIndex.Existence 4
+checked OrderedIndex.Final 4
+PASS 192 individual and joint reports
+PASS retained projections and programmes. Same theories, selections and names.
+leaves massless: 24 -> 24, one signed-test substitution
+leaves programme: 25 -> 25, one signed-test substitution
+PASS same selectors and ordered zero-mass fields in the charge-two test
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+order dependency check passed, 36666 constants
+first dependency check passed, 36883 constants
+centering dependency check passed, 41762 constants
+arbitrary dependency check passed, 44182 constants
+counts dependency check passed, 42927 constants
+matching dependency check passed, 43178 constants
+coefficients dependency check passed, 25890 constants
+filtration dependency check passed, 29822 constants
+sufficient dependency check passed, 44754 constants
+converse dependency check passed, 76029 constants
+OrderedIndex.final_of_open_index dependency check passed, 97479 constants
+OrderedIndex.final_of_massless_index dependency check passed, 97500 constants
+OrderedIndex.final_of_open_averaged_index dependency check passed, 97522 constants
+OrderedIndex.final_of_massless_averaged_index dependency check passed, 97543 constants
+kernel input 192 roots, 97966 constants
+kernel accepted 192 roots, axioms #[propext, Classical.choice, Quot.sound]
+PASS 52 modules with identical sources, objects and reports

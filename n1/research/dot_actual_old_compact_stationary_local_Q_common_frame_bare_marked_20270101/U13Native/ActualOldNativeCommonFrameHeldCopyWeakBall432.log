@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.actualOldNativeCommonFrameHeldCopyWeakBall432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeCommonFrameHeldCopyWeakBallWithReserve432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeCommonFrameThreeWeakBallsFromRelative432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

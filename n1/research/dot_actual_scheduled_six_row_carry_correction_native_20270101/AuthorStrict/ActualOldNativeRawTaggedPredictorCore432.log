@@ -1,0 +1,117 @@
+ActualOldNativeRawTaggedPredictorCore432.lean:71:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualOldReverseRawTaggedPredictor432.rawRootedMinRoot432`:
+  [NeZero m]
+  [Nonempty Order]
+  [Fintype TagA]
+  [Nonempty TagA]
+  [Fintype TagB]
+  [Nonempty TagB]
+  [Fintype Box]
+  [Nonempty Box]
+  [Fintype Edge]
+  [Fintype Face]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero
+  m] [Nonempty
+  Order] [Fintype
+  TagA] [Nonempty
+  TagA] [Fintype TagB] [Nonempty TagB] [Fintype Box] [Nonempty Box] [Fintype Edge] [Fintype Face] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeRawTaggedPredictorCore432.lean:76:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualOldReverseRawTaggedPredictor432.rawRootedMinCost432`:
+  [NeZero m]
+  [Nonempty Order]
+  [Fintype TagA]
+  [Nonempty TagA]
+  [Fintype TagB]
+  [Nonempty TagB]
+  [Fintype Box]
+  [Nonempty Box]
+  [Fintype Edge]
+  [Fintype Face]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero
+  m] [Nonempty
+  Order] [Fintype
+  TagA] [Nonempty
+  TagA] [Fintype TagB] [Nonempty TagB] [Fintype Box] [Nonempty Box] [Fintype Edge] [Fintype Face] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeRawTaggedPredictorCore432.lean:86:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualOldReverseRawTaggedPredictor432.rawAxialRoot432`:
+  [NeZero m]
+  [Fintype Patch]
+  [Fintype Order]
+  [Nonempty Order]
+  [Fintype TagA]
+  [Nonempty TagA]
+  [Fintype TagB]
+  [Nonempty TagB]
+  [Fintype Box]
+  [Nonempty Box]
+  [Fintype Edge]
+  [Fintype Face]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero
+  m] [Fintype
+  Patch] [Fintype
+  Order] [Nonempty
+  Order] [Fintype
+  TagA] [Nonempty
+  TagA] [Fintype TagB] [Nonempty TagB] [Fintype Box] [Nonempty Box] [Fintype Edge] [Fintype Face] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeRawTaggedPredictorCore432.lean:118:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualOldReverseRawTaggedPredictor432.rawBondWeightUnit432`:
+  [NeZero n]
+  [NeZero m]
+  [Fintype Patch]
+  [Fintype Order]
+  [Nonempty Order]
+  [Fintype TagA]
+  [Nonempty TagA]
+  [Nonempty TagB]
+  [Fintype Edge]
+  [Fintype Face]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero
+  n] [NeZero
+  m] [Fintype
+  Patch] [Fintype
+  Order] [Nonempty Order] [Fintype TagA] [Nonempty TagA] [Nonempty TagB] [Fintype Edge] [Fintype Face] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeRawTaggedPredictorCore432.lean:121:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualOldReverseRawTaggedPredictor432.rawBondWeightNonneg432`:
+  [NeZero n]
+  [NeZero m]
+  [Fintype Patch]
+  [Fintype Order]
+  [Nonempty Order]
+  [Fintype TagA]
+  [Nonempty TagA]
+  [Nonempty TagB]
+  [Nonempty Box]
+  [Fintype Edge]
+  [Fintype Face]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero
+  n] [NeZero
+  m] [Fintype
+  Patch] [Fintype
+  Order] [Nonempty
+  Order] [Fintype TagA] [Nonempty TagA] [Nonempty TagB] [Nonempty Box] [Fintype Edge] [Fintype Face] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeRawTaggedPredictorCore432.lean:132:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualOldReverseRawTaggedPredictor432.rawBondOKNonzero432`:
+  [Nonempty Order]
+  [Fintype TagA]
+  [Nonempty TagA]
+  [Nonempty TagB]
+  [Nonempty Box]
+  [Fintype Edge]
+  [Fintype Face]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty
+  Order] [Fintype TagA] [Nonempty TagA] [Nonempty TagB] [Nonempty Box] [Fintype Edge] [Fintype Face] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualOldReverseRawTaggedPredictor432.rawBondOKActualCost432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

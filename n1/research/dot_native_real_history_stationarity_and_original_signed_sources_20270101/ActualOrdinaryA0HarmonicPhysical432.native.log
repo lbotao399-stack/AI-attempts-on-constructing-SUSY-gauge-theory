@@ -1,0 +1,10 @@
+ActualOrdinaryA0HarmonicPhysical432.lean:70:31: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵i̵j̵,̵h̵L̵]̵[̲h̲i̲j̲,̲ ̲h̲L̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualRegularA0HarmonicPhysical432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

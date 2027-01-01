@@ -1,0 +1,160 @@
+import Step05ActualChronologicalCommonSelectedDelta432
+import Step05ActualFirstMarkedPolynomialHolder432
+
+/-! Exact integrated difference of two common-label actual selected
+physical vectors on ONE original unmarked complex used marginal.
+Positive scaled pre-sum, seed, rare and score price retained. -/
+noncomputable section
+namespace Step17Source.Occupied.Marked
+open Step17Source.Occupied.HardTwo Paper.ActualAuthorGeneratedExteriorRead432
+open OriginalActualCompletePathMatrix948 OriginalActualThreeListArgumentMatrices948
+open XuGap.ActualGeneratedSeedGeometry851 XuGap.ActualGeneratedComponentIntegrated851
+  XuGap.ActualGeneratedOwnerData851 XuGap.ActualGeneratedOwnerModulus851
+  XuGap.ActualSeedOwnerCardinality851 XuGap.ActualInnerUnionReserve851
+  XuGap.ActualExteriorCoefficientRead851 NativeSchwartz
+open MeasureTheory Matrix
+open scoped BigOperators Matrix ENNReal
+variable {ι γ κ χ:Type}[Fintype ι][DecidableEq ι][Fintype γ][Fintype κ][Fintype χ]
+local notation "Z" => (ι→ℝ)
+variable {N M:ℕ+}
+variable (D SLog:PathMatrix (Slot M) (Slot M))
+local instance : Fintype (ActualPostGraphKey D):=by
+  letI:∀p q:Slot M,Fintype (D.Path p q):=D.finite
+  infer_instance
+local instance : Fintype (ActualClosedScalarKey SLog):=by
+  letI:∀p:Slot M,Fintype (SLog.Path p p):=fun p=>SLog.finite p p
+  infer_instance
+local instance : DecidableEq (ActualPostGraphKey D):=Classical.decEq _
+local instance : DecidableEq (ActualClosedScalarKey SLog):=Classical.decEq _
+variable {Old OwnerKey K0 Optional:Type*}[Fintype Old][DecidableEq Old]
+  [DecidableEq OwnerKey][DecidableEq K0][DecidableEq Optional]
+variable (mult:ActualStageExponentKey D SLog Old→ℕ)
+variable (L:ℕ)(cutN:Paper.Lattice N)
+variable (Bset:Finset OwnerKey)(Kset:Finset K0)(O:Finset Optional)
+local notation "Bank" => actualOccupiedSelectedBank mult Bset Kset O
+local notation "Key" => ActualSelectedGasKey Bank
+variable (read:Key→ActualOutputDecoratedRead N M)
+variable (c:ActualPhysicalComponent N M L cutN Bank read)
+variable (rawP rawM:Z→Paper.Grassmann N)(oldP oldM:Z→InheritedPhysicalExt N)
+variable (compP compM:Z→List (List (PhysicalComparisonTerm (Slot N))))
+variable (Op:PathMatrix (ActualSlots (Slot N)) (SignedSlot (Slot M)))
+variable (Cp:PathMatrix (ActualSlots (Slot N)) (ActualSlots (Slot N)))
+variable (oP oM:Z→∀i j,Op.Path i j→ℂ)(cP cM:Z→∀i j,Cp.Path i j→ℂ)
+variable (dP dM:Z→∀i j,D.Path i j→ℂ)(sP sM:Z→∀i j,SLog.Path i j→ℂ)
+
+variable {Y Seed F B C K A H Fr De Tag Pr:Type}
+ [PseudoMetricSpace Y][Fintype Y][Fintype Seed][Fintype F][Fintype B][Fintype C][Fintype K]
+ [Fintype A][Fintype H][Fintype De][Fintype Tag][Fintype Pr][DecidableEq C]
+variable (G:ActualOwnerGeometry (Y:=Y) (Seed:=Seed) (F:=F) (B:=B) (C:=C) (K:=K)
+  (A:=A) (H:=H) (Fr:=Fr) (De:=De) (Tag:=Tag) (Pr:=Pr))
+variable (V:ActualOwnerValues (Z:=Z) (F:=F) (B:=B) (C:=C) (K:=K)
+  (A:=A) (H:=H) (De:=De) (Tag:=Tag) (Pr:=Pr))
+
+
+theorem actualChronologicalCommonSelectedDeltaIntegrated432
+    (h u:ℝ)(β:ℂ)(hβ:0<β.re)(Q C0:Matrix ι ι ℝ)(hQ:Q.PosDef)
+    (ratio:γ→Z→ℂ)(score:Z→ℂ)(e:κ×χ↪ι)(R:ℝ)
+    (hu:0≤u)(lam SeedCap B0:ℝ)(packet P0 PW:Z→ℝ)(F0:γ→Z→ℝ)
+    (hmPacket:Measurable packet)(hSeed:0≤SeedCap)(hB0:0≤B0)
+    (hF0:∀g z,0≤F0 g z)
+    (hown:∀z,actualChronologicalCommonSelectedDeltaLive432 D SLog mult L cutN Bset Kset O read c
+      rawP rawM oldP oldM compP compM Op Cp oP oM cP cM dP dM sP sM G V
+      h β ratio score e R z→Real.exp (lam*packet z)*
+      ‖(∏l∈originalFullMandatoryAll851 G.sites G.r G.kind G.anchors,actualMandatoryValue G V β l z)*
+         (∏l∈G.frozen,actualFrozenValue V l z)‖≤SeedCap)
+    (hratio:∀z,actualChronologicalCommonSelectedDeltaLive432 D SLog mult L cutN Bset Kset O read c
+      rawP rawM oldP oldM compP compM Op Cp oP oM cP cM dP dM sP sM G V
+      h β ratio score e R z→∀g,‖ratio g z‖≤F0 g z)
+    (hscore:∀z,actualChronologicalCommonSelectedDeltaLive432 D SLog mult L cutN Bset Kset O read c
+      rawP rawM oldP oldM compP compM Op Cp oP oM cP cM dP dM sP sM G V
+      h β ratio score e R z→‖score z‖≤P0 z)
+    (hDelta:∀z,actualChronologicalCommonSelectedDeltaLive432 D SLog mult L cutN Bset Kset O read c
+      rawP rawM oldP oldM compP compM Op Cp oP oM cP cM dP dM sP sM G V
+      h β ratio score e R z→u*actualExteriorL1
+      (actualChronologicalCommonAllRoleVector432 D SLog mult L cutN Bset Kset O read c
+        (rawP z) (oldP z) (compP z) Op Cp (oP z) (cP z) (dP z) (sP z) h-
+       actualChronologicalCommonAllRoleVector432 D SLog mult L cutN Bset Kset O read c
+        (rawM z) (oldM z) (compM z) Op Cp (oM z) (cM z) (dM z) (sM z) h)≤B0*PW z)
+    {Kc Dc ac Sc Sw:ℝ}(hK:0<Kc)(hC:(β.re • Q)*C0=1)
+    (hcap:(Kc • (1:Matrix ι ι ℝ)-C0).PosSemidef)(ha:0≤ac)(has:2*ac≤1/(2*Kc))
+    (d:γ→ι→ℝ)(x:γ→ℝ)(hd:∀g i,0≤d g i)(hx:∀g,0≤x g)
+    (hD:∀g,∑i,d g i≤Dc)(hsmall:∀i,16*(∑g,d g i*x g)≤1/(2*Kc))
+    (hmF:∀g,Measurable (F0 g))(hFbound:∀g z,F0 g z≤x g*Real.exp (2*x g*(1+∑i,d g i*(z i)^2)))
+    (k m:ℕ)(hSc:0≤Sc)(hSw:0≤Sw)(hmP:Measurable P0)(hmW:Measurable PW)
+    (hP:∀z,0≤P0 z ∧ P0 z≤Sc*(1+∑i,(z i)^2)^k)
+    (hPW:∀z,0≤PW z ∧ PW z≤Sw*(1+∑i,(z i)^2)^m)
+    (hf:∀out:Finset (EndLabel (Slot M)),Measurable (fun z=>actualOutputCoefficient out
+      (actualChronologicalCommonSelectedDelta432 D SLog mult L cutN Bset Kset O read c
+       rawP rawM oldP oldM compP compM Op Cp oP oM cP cM dP dM sP sM G V
+       h β ratio score e R z))):
+    let DV:=actualChronologicalCommonSelectedDelta432 D SLog mult L cutN Bset Kset O read c
+       rawP rawM oldP oldM compP compM Op Cp oP oM cP cM dP dM sP sM G V h β ratio score e R
+    let f:=fun z=>((Real.exp (lam*packet z)*(u*actualExteriorL1 (DV z)):ℝ):ℂ)
+    let B:=SeedCap*B0
+    let price:=ENNReal.ofReal B*
+      (ENNReal.ofReal ((∏g,x g)^4*Real.exp ((8+16*Kc*Dc)*(∑g,x g))))^(1/4:ℝ)*
+      (ENNReal.ofReal (Real.exp ((2*ac*Kc*(Fintype.card χ:ℝ)-ac*R^2)*(Fintype.card κ:ℝ))))^(1/4:ℝ)*
+      (ENNReal.ofReal ((Sc*Sw)^2*((2*(k+m)).factorial:ℝ)*
+        (4*(1+Kc)*((Fintype.card ι:ℝ)+1))^(2*(k+m))*Real.exp (3/4)))^(1/2:ℝ)
+    (∫⁻ z,∑out:Finset (EndLabel (Slot M)),ENNReal.ofReal
+      ‖MagneticGrid.originalJoinedDensity944 Q β z*
+        (((Real.exp (lam*packet z)*u:ℝ):ℂ)*actualOutputCoefficient out (DV z))‖)≤
+      ENNReal.ofReal ((‖β‖/β.re)^((Fintype.card ι:ℝ)/2))*price ∧
+      Integrable (fun z=>MagneticGrid.originalJoinedDensity944 Q β z*f z):=by
+  classical
+  intro DV f B price
+  have hmTilt:Measurable (fun z:Z=>Real.exp (lam*packet z)):=by fun_prop
+  have hmSum:Measurable (fun z:Z=>actualExteriorL1 (DV z)):=by
+    unfold actualExteriorL1
+    exact Finset.measurable_sum _ (fun out _=>(hf out).norm)
+  have hfm:Measurable f:=Complex.continuous_ofReal.measurable.comp (hmTilt.mul (measurable_const.mul hmSum))
+  have hnorm:∀z,‖f z‖=Real.exp (lam*packet z)*(u*actualExteriorL1 (DV z)):=by
+    intro z
+    dsimp [f]
+    rw [Complex.norm_real,Real.norm_eq_abs,abs_of_nonneg]
+    exact mul_nonneg (Real.exp_nonneg _) (mul_nonneg hu (actualExteriorL1_nonneg _))
+  have hB:0≤B:=mul_nonneg hSeed hB0
+  have he:∀z,ENNReal.ofReal ‖f z‖≤ENNReal.ofReal (B*(∏g,F0 g z)*(P0 z*PW z))*
+      ({z:Z|∀j:κ,R^2≤∑k:χ,(z (e (j,k)))^2}.indicator (fun _=>1) z):=by
+    intro z
+    by_cases hz:∀j:κ,R^2≤∑k:χ,(z (e (j,k)))^2
+    · rw [Set.indicator_of_mem (show z∈{z:Z|∀j:κ,R^2≤∑k:χ,(z (e (j,k)))^2} from hz),mul_one]
+      apply ENNReal.ofReal_le_ofReal
+      have hv:=actualChronologicalCommonSelectedDelta_cap432 D SLog mult L cutN Bset Kset O read c
+        rawP rawM oldP oldM compP compM Op Cp oP oM cP cM dP dM sP sM G V
+        h u β ratio score e R z hu lam (packet z) SeedCap B0 (PW z) (P0 z)
+        (fun g=>F0 g z) hSeed (fun g=>hF0 g z) hB0 (hPW z).1 (hP z).1
+        (hown z) (hratio z) (hscore z) (hDelta z)
+      rw [hnorm]
+      exact hv.trans_eq (by dsimp [B];ring)
+    · have hzero:DV z=0:=by simp [DV,actualChronologicalCommonSelectedDelta432,hz]
+      simp [f,hzero,Step17Source.Occupied.HardTwo.actualExteriorL1_zero',hz]
+  have hReal:(∫⁻ z,ENNReal.ofReal ‖f z‖ ∂originalGaussianMeasure944 (β.re • Q))≤price:=by
+    apply (lintegral_mono he).trans
+    exact actualFirstMarkedPolynomialComponent432 C0 (β.re • Q) hK
+      (originalPositiveCovarianceScale944 hQ hβ) hC hcap ha has e d x F0 hd hx hD hsmall hF0 hmF
+      hFbound k m P0 PW hSc hSw hmP hmW hP hPW hB
+  have hfinite:price≠⊤:=by
+    unfold price
+    apply ENNReal.mul_ne_top (ENNReal.mul_ne_top (ENNReal.mul_ne_top ENNReal.ofReal_ne_top ?_) ?_) ?_
+    all_goals exact ENNReal.rpow_ne_top_of_nonneg (by positivity) ENNReal.ofReal_ne_top
+  have hsumNorm:∀z,(∑out:Finset (EndLabel (Slot M)),ENNReal.ofReal
+      ‖MagneticGrid.originalJoinedDensity944 Q β z*
+        (((Real.exp (lam*packet z)*u:ℝ):ℂ)*actualOutputCoefficient out (DV z))‖)=
+      ENNReal.ofReal ‖MagneticGrid.originalJoinedDensity944 Q β z*f z‖:=by
+    intro z
+    rw [←ENNReal.ofReal_sum_of_nonneg (fun out _=>norm_nonneg _)]
+    congr 1
+    simp only [norm_mul,hnorm z,Complex.norm_real,Real.norm_eq_abs,
+      abs_of_nonneg (mul_nonneg (Real.exp_nonneg _) hu)]
+    unfold actualExteriorL1
+    rw [←Finset.mul_sum]
+    ring_nf
+  constructor
+  · simp_rw [hsumNorm]
+    rw [originalSelectedSignedL1_851 Q hQ β hβ f hfm]
+    exact mul_le_mul_right hReal _
+  · exact originalSelectedSignedIntegrable851 Q hQ β hβ f hfm price hfinite hReal
+
+end Step17Source.Occupied.Marked
+#print axioms Step17Source.Occupied.Marked.actualChronologicalCommonSelectedDeltaIntegrated432

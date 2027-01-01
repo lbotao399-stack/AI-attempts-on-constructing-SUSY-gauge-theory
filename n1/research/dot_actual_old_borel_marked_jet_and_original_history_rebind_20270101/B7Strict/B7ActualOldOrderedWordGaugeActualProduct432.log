@@ -1,0 +1,1 @@
+'B7ActualOldOrderedWordGauge.actualPositionWeight_expand' depends on axioms: [propext, Classical.choice, Quot.sound]

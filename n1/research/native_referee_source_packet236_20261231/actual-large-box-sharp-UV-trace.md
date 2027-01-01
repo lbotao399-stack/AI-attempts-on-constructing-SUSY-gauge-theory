@@ -1,0 +1,23 @@
+# Actual sharp large-box local UV inverse trace by SMALL directional mass t≪m
+
+Complements previous subcritical 1<b<2 local UV pressure (which used t≫m and SVD nuclear tail). Here M≈a^-d with 2<d<4, deterministic comparable cubic/atlas boxes, actual original positive law. Uses previously accepted actual mixed local complex profile log bound and sharp global native susceptibility. No new profile refit or adaptive mass insertion.
+
+Let m=aρ, C_m=V^-1 E_m Tr|K_m|²→C_nat actual sharp UV mean (empty old, same original positive residual). Choose fixed exponent r with max(1,d(1+c0)/4)<r<d−1, c0=log_L C0<1 original per-anchor vs total-root local profile constant. Feasible for EVERY d>2 since d(1+c0)/4<d/2<d−1. Set t=a^r and t_R=a^{r−ε} with small fixed ε preserving r−ε>1 and local peak t_R M^{(1+c0)/4} physical small. Then t,t_R≪m (ρ subphysical), t/t_R physical small, mtM=a^{1+r−d}ρ→∞ physical power, dominates log catalogue. Safe homogeneous complex radius u*=a/P_N contains actual m. Original exact local mixed profile theorem (B1/D01 accepted earlier) gives compensated analytic branch
+L(m,z)=log[Z(mI+z P_R)/Z(mI)], |L(m,z)|≤P_N M |z|(m+|z|), |z|≤t_R,
+using actual unique local-root first join, homogeneous sharp Probe and local peak, same terminal lower. No complex microscopic modulus. Deterministic translation of original physical Pf (AP signs gauge-covariant) and exact positive directional determinant derivative yield
+∂_z L(m,0)=(1/2) E_m Tr(P_R K_m)=(m/2) E_m Tr(P_R|K_m|²)=(m M/2) C_m.
+Trace imaginary odd vanishes on site scalar P_R, or real part from positive derivative. Cauchy remainder from above bound on |z|=t_R, with t_R≪m:
+|L(m,t)−t ∂L(m,0)|≤P_N M m t²/t_R=o(m t M).
+Thus exact sharp pressure upper L(m,t)≤(C_nat+o) mt M/2. Unlike earlier t≫m quadratic proof, no local massless coefficient comparison necessary; same actual small-mass derivative and translation do it.
+
+Pointwise physical Gram lower: K_R=P_R K_m P_R, Re K_R=m P_R|K_m|²P_R (FULL inverse-square compression, not merely K_R†K_R). Exact ratio p_{m+tP_R}/p_m positive and
+log ratio=1/4 logdet((I+tK_R)†(I+tK_R))
+≥1/4 Tr log(I+2mt P_R|K_m|²P_R)
+≥(1−o) (mt/2) Tr(P_R|K_m|²),
+since operator 2mt|K_m|²≤2t/m→0. Therefore for any η>0
+P_m(Tr(P_R|K_m|²)>(C_nat+η)M)≤exp(−cη mt M)
+by exact same-law Markov E ratio=Z_ratio. Deterministic catalogue comparable boxes, even exponential size O(a^{-C}), union paid. Adaptive boxes chosen afterward, no adaptive mass profile. Sharp total local inverse-square trace, stronger than previous log-density tail. Fixed old event cap residual-subphysical transfers physical-rapid failure. Also local row R_m inverse² average from R_m=I+(1−m)K_m gives deterministic anchor q_x≤P at all but arbitrarily small fixed fraction, with enlarged buffers.
+
+Actual local high Green comparison now simpler for any finite or slow low P under true contour cutoff r_high≥c m. C=P_R K_H P_R, K_H=Q K_m Q, ||C||HS²≤Tr(P_R|K_m|²)≤(C_nat+η)M. True fixed regular polynomial h(A), h(0)=0, G=(1−D)D†h(A); exact D D_m^-1=I−mK_m gives uniform bounded polynomial cross error O_h(m), omitted low P rank slow and h(A)=O(m²) there. Actual adaptive weak finite hull fraction (source65) yields free local trace densities of G†G and Re G†K_H close C_nat, boundary raw log(a^-1) core buffer exponential tails. Thus polarization directly ||C−G_R||HS²/M≤Cη+o, no SVD large tail. Average local anchor HS² small by bounded overlap. G local free regular approximation at fixed hull→actual free K kernel with fixed tolerance. Native high D^-1 exact Q+K_H(I−mK_H)^-1, ||mK_H||<1 fixed by cutoff r_high≥c m; compressed nuclear correction ≤Cm Tr(P_R|K_H|²)≤C m M, divided M→0. Q−I rank slow. This pays native vs centered local high Green at fixed tolerance on ≥1−small fraction in EVERY actual adaptive deterministic box of volume a^-d, d>2. No d≥3 restriction after true sharp local trace (global fallback unnecessary). All constants physical fixed tolerance, finite/slow rank P true, actual profile uniform catalogue as above.
+
+Relevance: sparse-overlap flow conditional receiver at d>max(3,6−2κ) can now get local high Green and anchor q bounds at most sites within genuine deterministic atlas region S_R of size a^-d, if sparse diffuse opposite pair has comparable co-location on fixed fraction there. Actual local wave supplier at a² amplitude in such sparse box additionally needs local full low-frame A_x control (diffuse cap plus strongly localized L outside buffer gives negligible leakage average; derive separately). Single-patch relative rank smallball sample within S_R avoids globally tiny fraction. Arbitrary scattered sparse overlap not automatically contained in such atlas; no generic coverage.

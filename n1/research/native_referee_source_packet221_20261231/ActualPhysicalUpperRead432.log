@@ -1,0 +1,5 @@
+'TwistedVacuum.native_odd_diag_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistedVacuum.native_physical_upper_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistedVacuum.native_physical_upper_diag_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistedVacuum.native_physical_pair_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistedVacuum.native_physical_pair_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]

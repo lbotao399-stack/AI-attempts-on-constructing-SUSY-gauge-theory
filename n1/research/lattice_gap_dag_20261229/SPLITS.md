@@ -13,7 +13,7 @@ The theorem is `final_of_small` (`LatticeDag/Split/Root.lean`): `Final`, with st
 |---|---|
 | `SeparatedWordsO`, `PointFunctions`, `Translations`, `Rotations`, `ReflectionPositivity` | `WordRotationO`, `RotationsOnLabels`, `OrderedKernel`, `LatticeTranslation`; with the bounds of group 1 of `CORE.md` |
 | `PeriodicBound`, `PeriodicLimits`, `PeriodicLocal` | `PeriodicEstimate`, `PeriodicDerivative`, `TorusTranslation` |
-| `ChargeScale`, `LabelAlgebra`, `ChargeSpin`, `ChargeAction`, `ChiralLabels`, `CurrentVariations`, `Reflection` | `StressWard`, `CurrentSpinHalf`, `RSquareHalf`, `HalfMultiplet`, `ChargesAct`, `ChargesFromLabels`, `TotalFromCharge` |
+| `ChargeScale`, `LabelAlgebra`, `ChargeSpin`, `ChargeAction`, `ChiralLabels`, `CurrentVariations`, `Reflection` | `StressWard`, `CurrentSpinHalf`, `RSquareHalf` (not needed for `Final` since #2414 (`ChargeSquare.final_of_massless_seven`); the definition and the older roots stay), `HalfMultiplet`, `ChargesAct`, `ChargesFromLabels`, `TotalFromCharge` |
 | `PowerDecay`, `LogLower` | `ExpansionBound`, `StressWard`, `SmallCluster`, `RunningWitness`, `LinearDilation` |
 | `FluxFormula` | `FluxFormulaHalf` |
 | `SpinTable`, `InfinitesimalExact` | `ShortDistanceFrame`, `FreeFacts` (and `SquareNotClosed`, unchanged) |
@@ -36,7 +36,7 @@ OA is `n1/research/overlap_adjoint_20261205/`, MG is `n1/research/mass_gap_20261
 | `PeriodicDerivative` | there the label `∂V` is the derivative of the field | MG Periodic functional §1; OA Schedule symmetry §1 |
 | `StressWard` | the flux of the stress tensor around a field is its derivative | OA Schedule symmetry, Theorem 1 (2), first line |
 | `CurrentSpinHalf` | the supercurrent rotates as a vector-spinor | OA Supercharge algebra, Theorem 5 |
-| `RSquareHalf` | `Q²` is zero on the axial current | Theorem 1 (15) |
+| `RSquareHalf` | `Q²` is zero on the axial current | Theorem 1 (15); not needed for `Final` since #2414 (`ChargeSquare.final_of_massless_seven`); the definition and the older roots stay |
 | `HalfMultiplet` | the variations of `φ`, `R`, `J` by one chirality, with two numbers `a`, `r` | Theorems 2 (17), (18) and 4 |
 | `ChargesAct` | some field has a variation that is not zero | OA Supercharge action, Theorem 4 |
 | `FluxFormulaHalf` | on one large lattice the flux of the reflected supercurrent around the supercurrent is `κ` times the energy density | Vacuum energy, Lemma 4; `overlap_flux_fixed_period_dec30.md` |
@@ -133,7 +133,7 @@ Its three remarks are in the table, marked "upstream". It compared texts and did
 | `LatticeTranslation` | DIFFERENT | all lattice translations, where the note has multiples of `a₀`. This is right: the exact mean is subtracted, and it is invariant |
 | `StressWard` | DIFFERENT | every limit functional of every selection; but only at zero vacuum energy, which the note does not need here |
 | `CurrentSpinHalf` | DIFFERENT | more: every selection, and the action of the complex group on labels, where the note has the flux of the rotation current. Less: only for `J` (the mirror for `J̄` is proved), and only if the vacuum energy is 0 |
-| `RSquareHalf` | DIFFERENT | every selection; but only the field `R` and `Q_0² = 0` (the rest follows by rotation and reflection), and only if the vacuum energy is 0 |
+| `RSquareHalf` | DIFFERENT | every selection; but only the field `R` and `Q_0² = 0` (the rest follows by rotation and reflection), and only if the vacuum energy is 0; not needed for `Final` since #2414 (`ChargeSquare.final_of_massless_seven`); the definition and the older roots stay |
 | `HalfMultiplet` | DIFFERENT | every selection, and the rotations of `φ` and `R` under the complex group (Lemma 2 (13), Theorem 5 (38); Schedule symmetry, Theorem 2 (b)); but one chirality, `a ≠ 0` and `r ≠ 0` are not asked, and only if the vacuum energy is 0. Upstream: the sign `ς = ±1` of the note is fixed to `+1`; a numerical test shows that this is right for our `tm` and `lc` |
 | `ChargesAct` | LEAN WEAKER | some variation of some label is not zero, where the note has the algebra with `a ≠ 0`; `a > 0` is proved from it. Asked only if the vacuum energy is 0, but for every selection |
 | `SmallCluster` | DIFFERENT | some positive power, where the note has `14/5 - ε`; every test function away from 0; every selection; products of two test functions. Asked only if the vacuum energy is 0. It uses that `T.dim 6` has only fields of dimension 3, which `Chosen` gives in the root |

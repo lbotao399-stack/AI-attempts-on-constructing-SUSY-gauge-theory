@@ -1,0 +1,66 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+checked SlopeSelection.Residual 2
+checked SlopeSelection.Facts 5
+checked SlopeSelection.Damp 12
+checked SlopeSelection.Magnetic 5
+checked SlopeSelection.Blaschke 6
+checked SlopeSelection.Compact 1
+checked SlopeSelection.Slow 6
+checked SlopeSelection.Seven 2
+checked SlopeSelection.Limits 6
+checked SlopeSelection.Penalty 4
+checked SlopeSelection.Barrier 6
+checked SlopeSelection.Rectangle 5
+checked SlopeSelection.Poles 9
+checked SlopeSelection.Roof 4
+checked SlopeSelection.Envelope 9
+checked SlopeSelection.Inequality 3
+checked SlopeSelection.Deficit 4
+checked SlopeSelection.Rescale 5
+checked SlopeSelection.Smooth 2
+checked SlopeSelection.Residues 5
+checked SlopeSelection.Trace 4
+checked SlopeSelection.Lift 9
+checked SlopeSelection.Half 3
+checked SlopeSelection.Weight 2
+checked SlopeSelection.Endpoint 4
+checked SlopeSelection.Pair 2
+checked SlopeSelection.Blend 11
+checked SlopeSelection.Window 8
+checked SlopeSelection.Almost 4
+checked SlopeSelection.Unit 2
+checked SlopeSelection.History 3
+checked SlopeSelection.Rate 3
+checked SlopeSelection.Tail 4
+checked SlopeSelection.Reading 1
+checked SlopeSelection.Shift 2
+checked SlopeSelection.Values 2
+checked SlopeSelection.Functions 5
+checked SlopeSelection.Chain 2
+checked SlopeSelection.Scale 2
+checked SlopeSelection.Speed 2
+checked SlopeSelection.Bounded 3
+checked SlopeSelection.Cost 2
+checked SlopeSelection.Sign 2
+checked SlopeSelection.Transfer 5
+checked SlopeSelection.Average 4
+checked SlopeSelection.Further 1
+checked SlopeSelection.Remove 2
+checked SlopeSelection.Common 2
+checked SlopeSelection.Lattice 1
+checked SlopeSelection.Vacuum 1
+checked SlopeSelection.Choice 1
+checked SlopeSelection.Final 2
+checked SlopeSelection.Averaged 2
+PASS 204 individual and joint reports
+leaves massless: 29 -> 28, removed only family.growth
+leaves programme: 30 -> 29, removed only family.growth
+averaged data zero: 72 -> 72
+direct data zero: 73 -> 73
+averaged data open: 68 -> 68
+direct data open: 69 -> 69
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+consumer audit passed, 94991 constants for four entry points
+kernel input 204 roots, 95021 constants
+kernel accepted 204 roots, axioms #[propext, Classical.choice, Quot.sound]

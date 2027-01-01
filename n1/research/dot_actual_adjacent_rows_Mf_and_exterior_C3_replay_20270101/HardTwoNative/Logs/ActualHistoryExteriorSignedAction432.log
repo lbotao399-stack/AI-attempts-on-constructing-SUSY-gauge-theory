@@ -1,0 +1,10 @@
+ActualHistoryExteriorSignedAction432.lean:113:17: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵hK]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualHistDnextSignedCovariance432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

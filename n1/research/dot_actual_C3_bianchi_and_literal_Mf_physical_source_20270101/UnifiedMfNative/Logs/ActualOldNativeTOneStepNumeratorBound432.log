@@ -1,0 +1,14 @@
+ActualOldNativeTOneStepNumeratorBound432.lean:11:36: warning: Variable name `hG` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldNativeTOneStepNumeratorBound432.lean:27:45: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldNativeTOneStepNumeratorBound432.lean:27:45: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.HardTwo.actualOldNativeOneStepPrincipalNumeratorBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

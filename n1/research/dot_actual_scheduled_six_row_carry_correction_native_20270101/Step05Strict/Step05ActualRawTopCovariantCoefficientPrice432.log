@@ -1,0 +1,6 @@
+'Step17Source.Occupied.Marked.rawTopPhysicalFaceLieCoeffPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopCovariantTriplePriceSum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

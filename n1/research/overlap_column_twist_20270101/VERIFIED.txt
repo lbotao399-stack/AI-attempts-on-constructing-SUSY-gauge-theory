@@ -1,0 +1,111 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 41 TrialShift source and object pairs
+PASS 32 VacuumShare source and object pairs
+PASS 36 PressureRatio source and object pairs
+PASS 45 SparseRunning source and object pairs
+PASS 42 ChargedWave source and object pairs
+PASS 25 MassScalar source and object pairs
+PASS 23 TraceSpin source and object pairs
+PASS 32 AxialCurrent source and object pairs
+PASS 42 ChiralAlignment source and object pairs
+PASS 55 FrameRotations source and object pairs
+PASS 17 LatticeSymm source and object pairs
+PASS 133 original fit and local reset modules
+PASS 55 LatticeCharacter source and object pairs
+PASS 465 finite sources and objects
+PASS 52 OrderedIndex source and object pairs
+PASS 16 IndexTransport source and object pairs
+PASS 19 WilsonCompare source and object pairs
+PASS 19 SplitIndex source and object pairs
+PASS 11 AffineLinks source and object pairs
+PASS 15 IndexFour source and object pairs
+PASS 19 LatticeLinks source and object pairs
+PASS 39 NullTwist source and object pairs
+PASS 53 WeightTurn source and object pairs
+checked ColumnTwist.Types 3
+checked ColumnTwist.Erasure 3
+checked ColumnTwist.Occupation 4
+checked ColumnTwist.Triplet 3
+checked ColumnTwist.Allowance 4
+checked ColumnTwist.Pairs 4
+checked ColumnTwist.Fock 3
+checked ColumnTwist.Decrease 3
+checked ColumnTwist.Deleting 2
+checked ColumnTwist.Flags 2
+checked ColumnTwist.Twist 3
+checked ColumnTwist.Power 6
+checked ColumnTwist.Filtered 4
+checked ColumnTwist.Colour 2
+checked ColumnTwist.Permutation 3
+checked ColumnTwist.Centered 3
+checked ColumnTwist.FermionRow 4
+checked ColumnTwist.Length 4
+checked ColumnTwist.ColourCut 4
+checked ColumnTwist.EraseSum 3
+checked ColumnTwist.Band 4
+checked ColumnTwist.Blade 3
+checked ColumnTwist.Counter 3
+checked ColumnTwist.Pair 5
+checked ColumnTwist.Rotation 5
+checked ColumnTwist.Rank 4
+checked ColumnTwist.Rotate 3
+checked ColumnTwist.Braiding 5
+checked ColumnTwist.Partner 2
+checked ColumnTwist.SumLaw 5
+checked ColumnTwist.AtBra 3
+checked ColumnTwist.Oblique 3
+checked ColumnTwist.Sea 4
+checked ColumnTwist.Orbit 3
+checked ColumnTwist.Normal 2
+checked ColumnTwist.Product 2
+checked ColumnTwist.Forced 4
+checked ColumnTwist.Compose 1
+checked ColumnTwist.Triple 3
+checked ColumnTwist.Coincident 4
+checked ColumnTwist.Cross 2
+checked ColumnTwist.Inverse 4
+checked ColumnTwist.Four 2
+checked ColumnTwist.Original 3
+checked ColumnTwist.Replace 3
+checked ColumnTwist.Ket 3
+checked ColumnTwist.Graph 4
+checked ColumnTwist.Flat 5
+checked ColumnTwist.Law 2
+checked ColumnTwist.Plane 5
+checked ColumnTwist.Cover 4
+checked ColumnTwist.Projected 4
+checked ColumnTwist.Probe 3
+checked ColumnTwist.Gauge 4
+checked ColumnTwist.Bijective 3
+checked ColumnTwist.Difference 6
+checked ColumnTwist.Source 4
+checked ColumnTwist.Visible 2
+checked ColumnTwist.Family 2
+checked ColumnTwist.Supply 2
+PASS 202 individual and joint reports
+PASS retained projections and programmes. Same theories, selections and names.
+leaves massless: 24 -> 24, one signed-test substitution
+leaves programme: 25 -> 25, one signed-test substitution
+PASS same selectors and ordered zero-mass fields in the charge-two test
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+occupied rank dependency check passed, 46402 constants
+ordered reading dependency check passed, 46888 constants
+flat ket dependency check passed, 24532 constants
+Wick inverse dependency check passed, 15734 constants
+nonempty excess dependency check passed, 31073 constants
+site dependency check passed, 48076 constants
+kernel input 202 roots, 48963 constants
+kernel accepted 202 roots, axioms #[propext, Classical.choice, Quot.sound]
+PASS 60 modules with identical sources, objects and reports

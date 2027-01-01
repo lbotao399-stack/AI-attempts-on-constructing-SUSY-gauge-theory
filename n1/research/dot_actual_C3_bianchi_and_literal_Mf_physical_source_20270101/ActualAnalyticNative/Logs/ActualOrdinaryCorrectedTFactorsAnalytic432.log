@@ -1,0 +1,10 @@
+ActualOrdinaryCorrectedTFactorsAnalytic432.lean:87:51: warning: This simp argument is unused:
+  Function.comp_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵a̵p̵p̵l̵y̵,̵a̵c̵t̵u̵a̵l̵R̵e̵g̵u̵l̵a̵r̵H̵s̵y̵m̵b̵o̵l̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵_̵e̵q̵]̵[̲a̲c̲t̲u̲a̲l̲R̲e̲g̲u̲l̲a̲r̲H̲s̲y̲m̲b̲o̲l̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲d̲i̲a̲g̲o̲n̲a̲l̲_̲a̲p̲p̲l̲y̲_̲e̲q̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualHistCorrectedHDeltaAnalyticAt432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

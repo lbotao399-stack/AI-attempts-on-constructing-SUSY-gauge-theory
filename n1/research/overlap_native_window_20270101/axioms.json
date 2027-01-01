@@ -1,0 +1,460 @@
+{
+  "NativeWindow.Before.mono": [
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.Before.spec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.Before.top": [
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.allow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.averaged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.both": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.both_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.centred": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.choose": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.compare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.cut_append": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.cut_dim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.cut_inside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.cut_labels": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.cut_nil": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.cut_ordered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.cut_plain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.cut_refl": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.cut_sep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.cut_smeared": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.cut_tied": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.designs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.direct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.eventually_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.exact_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.family_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.filled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.finite_height": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.fixed_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.flux_formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.from_cells": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.image_good": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.image_small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.install": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.install_average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.install_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.install_zero_average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.keep_renorm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.labels": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.list_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.lowerAll": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.lowerN": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.magnetic_correlation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.many": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.massless_data": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.mem_imageAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.mirrored": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.needed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.on_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.on_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.one_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.ordered_event": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.ordered_mean": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.ordered_notes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.ordinary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.periodic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.plain_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.plain_mean": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.plane": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.plus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.positive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.possible": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.quarter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.quarters": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.recover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.recover_orders": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.reflected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.respect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.respect_average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.reverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.rotate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.row_needed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.same_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.same_mixture": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.same_six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.scalars": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.separated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.shifted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.signal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.stay": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.turn_transfer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.variation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.ward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.zero_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.zero_exact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeWindow.zero_needed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

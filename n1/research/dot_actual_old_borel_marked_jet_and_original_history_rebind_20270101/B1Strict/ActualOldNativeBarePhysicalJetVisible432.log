@@ -1,0 +1,83 @@
+<stdin>:49:0: warning: automatically included section variable(s) unused in theorem `ActualOldNativeBareTest432.testLinear_basis`:
+  [Fintype O]
+  [LinearOrder O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype O] [LinearOrder O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<stdin>:140:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<stdin>:139:84: warning: 'contradiction' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<stdin>:140:84: warning: 'contradiction' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+<stdin>:157:0: warning: automatically included section variable(s) unused in theorem `ActualOldNativeBareTest432.diagonal_word`:
+  [Fintype O]
+  [LinearOrder O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype O] [LinearOrder O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<stdin>:186:10: warning: This simp argument is unused:
+  Finsupp.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵i̵n̵s̵u̵p̵p̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵n̵e̵,̵N̵e̵.̵s̵y̵m̵m̵[̲h̲n̲e̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<stdin>:186:31: warning: This simp argument is unused:
+  hne
+
+Hint: Omit it from the simp argument list.
+  simp [Finsupp.single_apply,h̵n̵e̵,̲ ̲Ne.symm hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ActualOldNativeBareTest432.character_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualOldNativeBareTest432.character_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualOldNativeBareTest432.diagonal_outputBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualOldNativeBareTest432.diagonal_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualOldNativeBareTest432.testDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualOldNativeBareTest432.testRead_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:247:0: warning: automatically included section variable(s) unused in theorem `ActualOldNativeBareTest432.rawTest_wrong`:
+  [LinearOrder (S ⊕ S)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (S ⊕ S)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'ActualOldNativeBareTest432.rawTest_wrong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualOldNativeBareTest432.atomTest_wrong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualOldNativeBareTest432.actualBareMarkedCoefficientMismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ActualOldNativeBareTest432.actualBareMarkedPhysicalJetMismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+<stdin>:375:48: warning: This simp argument is unused:
+  Complex.I_sq
+
+Hint: Omit it from the simp argument list.
+  simp [̵L̵a̵t̵t̵i̵c̵e̵C̵h̵a̵r̵a̵c̵t̵e̵r̵.̵s̵p̵i̵n̵P̵h̵a̵s̵e̵,̵s̵p̵i̵n̵C̵h̵a̵r̵g̵e̵,̵c̵h̵a̵r̵a̵c̵t̵e̵r̵,̵h̵,̵[̲L̲a̲t̲t̲i̲c̲e̲C̲h̲a̲r̲a̲c̲t̲e̲r̲.̲s̲p̲i̲n̲P̲h̲a̲s̲e̲,̲ ̲s̲p̲i̲n̲C̲h̲a̲r̲g̲e̲,̲ ̲c̲h̲a̲r̲a̲c̲t̲e̲r̲,̲ ̲h̲,̲
+      show (̵-̵1̵:̵Z̵M̵o̵d̵ ̵4̵)̵.̵v̵a̵l̵=̵3̵(̲-̲1̲ ̲:̲ ̲Z̲M̲o̲d̲ ̲4̲)̲.̲v̲a̲l̲ ̲=̲ ̲3̲ by d̵e̵c̵i̵d̵e̵,̵p̵o̵w̵_̵s̵u̵c̵c̵,̵C̵o̵m̵p̵l̵e̵x̵.̵I̵_̵s̵q̵]̵d̲e̲c̲i̲d̲e̲,̲ ̲p̲o̲w̲_̲s̲u̲c̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<stdin>:385:82: warning: This simp argument is unused:
+  List.get_cons_succ
+
+Hint: Omit it from the simp argument list.
+  simp only [̵R̵e̵a̵d̵i̵n̵g̵F̵i̵t̵.̵p̵h̵a̵s̵e̵,̵L̵i̵s̵t̵.̵m̵a̵p̵_̵c̵o̵n̵s̵,̵L̵i̵s̵t̵.̵p̵r̵o̵d̵_̵c̵o̵n̵s̵,̵L̵i̵s̵t̵.̵g̵e̵t̵_̵c̵o̵n̵s̵_̵z̵e̵r̵o̵,̵L̵i̵s̵t̵.̵g̵e̵t̵_̵c̵o̵n̵s̵_̵s̵u̵c̵c̵]̵[̲R̲e̲a̲d̲i̲n̲g̲F̲i̲t̲.̲p̲h̲a̲s̲e̲,̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲_̲c̲o̲n̲s̲,̲ ̲L̲i̲s̲t̲.̲p̲r̲o̲d̲_̲c̲o̲n̲s̲,̲ ̲L̲i̲s̲t̲.̲g̲e̲t̲_̲c̲o̲n̲s̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<stdin>:387:18: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+<stdin>:387:18: warning: 'simpa [ReadingFit.phase] using ih' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ActualOldNativeBareTest432.spinPhase_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualOldNativeBareTest432.readingFit_phase_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualOldNativeBareTest432.actualBarePhysicalJetVisibleMismatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

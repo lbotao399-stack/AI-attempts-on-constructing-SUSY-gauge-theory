@@ -1,0 +1,31 @@
+ActualPositiveContourReality432.lean:24:34: warning: This simp argument is unused:
+  map_add
+
+Hint: Omit it from the simp argument list.
+  simp [actualPositiveContourZ432, ̲map_a̵d̵d̵,̵ma̵p̵_̵m̵ul, ̲actualPositiveContourPhaseConj432]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPositiveContourReality432.lean:24:42: warning: This simp argument is unused:
+  map_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵s̵i̵t̵i̵v̵e̵C̵o̵n̵t̵o̵u̵r̵Z̵4̵3̵2̵,̵m̵a̵p̵_̵a̵d̵d̵,̵m̵a̵p̵_̵m̵u̵l̵,̵a̵c̵t̵u̵a̵l̵P̵o̵s̵i̵t̵i̵v̵e̵C̵o̵n̵t̵o̵u̵r̵P̵h̵a̵s̵e̵C̵o̵n̵j̵4̵3̵2̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲s̲i̲t̲i̲v̲e̲C̲o̲n̲t̲o̲u̲r̲Z̲4̲3̲2̲,̲ ̲m̲a̲p̲_̲a̲d̲d̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲s̲i̲t̲i̲v̲e̲C̲o̲n̲t̲o̲u̲r̲P̲h̲a̲s̲e̲C̲o̲n̲j̲4̲3̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPositiveContourReality432.lean:57:78: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵m̵a̵p̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵,̵[̲M̲a̲t̲r̲i̲x̲.̲m̲a̲p̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲u̲b̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲,̲ ̲h̲,̲ hZ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPositiveContourReality432.lean:91:81: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵m̵a̵p̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵]̵[̲M̲a̲t̲r̲i̲x̲.̲s̲u̲b̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲a̲p̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualDiagonalHistoryEllReality432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

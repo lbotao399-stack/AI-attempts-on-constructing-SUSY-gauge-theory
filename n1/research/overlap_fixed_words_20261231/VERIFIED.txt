@@ -1,0 +1,66 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 selection source and object pairs
+PASS 22 charge-square source and object pairs
+checked FixedWords.Capacity 3
+checked FixedWords.Unorder 2
+checked FixedWords.Inputs 0
+checked FixedWords.Contact 1
+checked FixedWords.Realize 1
+checked FixedWords.Price 4
+checked FixedWords.Chess 1
+checked FixedWords.Filling 2
+checked FixedWords.Zero 2
+checked FixedWords.Windows 2
+checked FixedWords.Ball 1
+checked FixedWords.Compare 1
+checked FixedWords.PeriodBoard 1
+checked FixedWords.Limits 2
+checked FixedWords.Mesh 1
+checked FixedWords.Flux 3
+checked FixedWords.Ordinary 2
+checked FixedWords.Stable 2
+checked FixedWords.Ward 1
+checked FixedWords.PlanesBoard 1
+checked FixedWords.Selection 2
+checked FixedWords.Gram 2
+checked FixedWords.Two 1
+checked FixedWords.Stage 1
+checked FixedWords.MixedBoard 1
+checked FixedWords.Box 3
+checked FixedWords.Periodic 2
+checked FixedWords.Translations 3
+checked FixedWords.GramWords 1
+checked FixedWords.Finish 1
+checked FixedWords.Slabs 1
+checked FixedWords.Reality 7
+checked FixedWords.Chain 1
+checked FixedWords.CutCore 2
+checked FixedWords.Far 5
+checked FixedWords.Labels 3
+checked FixedWords.Time 1
+checked FixedWords.Operator 2
+checked FixedWords.LimitsFar 2
+checked FixedWords.Cut 1
+checked FixedWords.Smooth 1
+checked FixedWords.Points 1
+checked FixedWords.Theory 2
+checked FixedWords.Magnetic 1
+checked FixedWords.Programme 1
+checked FixedWords.Existence 4
+checked FixedWords.Final 4
+PASS 89 individual and joint reports
+leaves massless: 27 -> 26, removed only filledCells
+leaves programme: 28 -> 27, removed only filledCells
+PASS length-dependent contact order at zero mass, same massive clause
+averaged data zero: 72 -> 72
+direct data zero: 73 -> 73
+averaged data open: 68 -> 68
+direct data open: 69 -> 69
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+early dependency check passed, 64251 constants
+construction dependency check passed, 81098 constants
+final dependency check passed, 94797 constants
+all dependency check passed, 94797 constants
+kernel input 89 roots, 94813 constants
+kernel accepted 89 roots, axioms #[propext, Classical.choice, Quot.sound]

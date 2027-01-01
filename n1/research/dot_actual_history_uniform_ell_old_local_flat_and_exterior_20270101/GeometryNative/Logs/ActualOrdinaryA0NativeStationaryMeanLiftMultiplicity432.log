@@ -1,0 +1,19 @@
+ActualOrdinaryA0NativeStationaryMeanLiftMultiplicity432.lean:128:18: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [HistAlias,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualA0NativeOrderedDrawLiftFiberCount432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualA0NativeOrderedDrawLiftWeight432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualA0NativeCentralPhysicalFiberCount432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualA0NativeStationaryMeanLiftReplication432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

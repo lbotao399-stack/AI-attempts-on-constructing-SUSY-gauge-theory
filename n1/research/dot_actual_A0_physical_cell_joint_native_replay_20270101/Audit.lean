@@ -1,0 +1,5 @@
+import ActualOrdinaryA0PhysicalCellRestriction432
+import ActualOrdinaryA0CommonLiftStrip432
+#print axioms Step17Source.Occupied.HardTwo.actualA0PhysicalCellRestrict432
+#print axioms Step17Source.Occupied.HardTwo.actualFlagshipBareA0CommonLiftStrip432
+#print axioms Step17Source.Occupied.HardTwo.actualHardTwoA0CommonLiftStrip432

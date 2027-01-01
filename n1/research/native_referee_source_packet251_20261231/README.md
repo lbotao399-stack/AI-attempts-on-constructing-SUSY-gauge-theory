@@ -1,0 +1,5 @@
+## Audited one-sided affine-tail local level anti-concentration and original depth/normalization
+
+B7 independently narrow ACCEPT actual one-sided affine-tail metric/Remez §§1–6, with both L and D_f one quaternion per sign and actual fixed contour, rank-one analytic scalar branch, genuine halo budget, fixed predetermined atlas and b>1, b<4/3, d>1. No comparable co-location or impossible opposite tail o(mA) needed. Actual occurrence remains an upstream physical question; not generic U1. Free lattice pulse coefficient independently B7/U13 accepted. The stronger artificial positive polynomial mixture is algebraic insufficiency only, not a Wilson/local gauge law or full theorem counterexample.
+
+B1/D01/U10 peer accepted selected cutoff k vs actual chronological n(k) and common u0 conversion, no conflation with observation u_t. Actual lower spinor/NullOn source D01 with prior exact stress frame, newest native typed source candidate. Native physical registrations remain, no score or target changes.

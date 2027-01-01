@@ -1,0 +1,14 @@
+'Step17Source.Occupied.Marked.rawTopNestedWilsonC4Regression432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNestedEllC4Regression432' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Step17Source.Occupied.Marked.rawTopNestedWilsonC4Regression432 : ∀ {X : Type u_1} {P : Type u_2} [inst : Fintype X]
+  [inst_1 : Fintype P] (F : X → P → ℕ → Fin 3 → ℝ),
+  (∀ (x : X) (p : P) (a : Fin 3), F x p 0 a = 0) →
+    ∑ x, ∑ p, Step17Source.Occupied.Marked.rawTopPhysicalWilsonHalfCoeff432 (F x p) 4 =
+      ∑ x, ∑ p, (∑ a, (F x p 1 a * F x p 3 a + 1 / 2 * F x p 2 a ^ 2) + 1 / 8 * (∑ a, F x p 1 a ^ 2) ^ 2)
+@Step17Source.Occupied.Marked.rawTopNestedEllC4Regression432 : ∀ {X : Type u_1} {P : Type u_2} [inst : Fintype X]
+  [inst_1 : Fintype P] (E : X → P → ℕ → Fin 3 → ℝ),
+  (∀ (x : X) (p : P) (a : Fin 3), E x p 0 a = 0) →
+    ∑ x, ∑ p, Step17Source.Occupied.Marked.rawTopPhysicalColorSquareCoeff432 (E x p) 4 / 2 =
+      ∑ x, ∑ p, ∑ a, (E x p 1 a * E x p 3 a + 1 / 2 * E x p 2 a ^ 2)

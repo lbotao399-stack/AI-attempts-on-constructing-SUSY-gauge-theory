@@ -1,0 +1,27 @@
+# Actual Polyakov phase and weighted auxiliary row restriction of AP-near-parallel class
+
+Companion/independent peer of B7-U13-actual-Polyakov-fractional-moment-and-near-AP-parallel-native-class-removal-dec31 and U13 actual one-link phase fiber source. Extends critical fraction to actual deterministic scalar row endpoint weights, compatible with moving high observer and polynomial supported coarse trial packet. No generic D-low gradient implication or full U08.
+
+## 1. Physical phase probability and adaptive class
+U13 actual bare Polyakov fiber source (B7 NARROW ACCEPT): held one-link staple cluster eligible, true pure gauge conditional density <=C beta^{3/2}; noncontractible loop q→AqB Haar arc |TrW|<=r probability O(r). Actual local displacement Pf envelope gives original same-law probability <=exp(N^o)r+e^-c beta; for k fixed separated deterministic temporal bonds, all-eligible product r^k, any ineligible e^-c beta. Spatial finite color degree6 ensures same-color distinct active links share no plaquette. B7 fixed k global fraction moments exactly E X_r^k<=rho^{alpha k-o} when r=rho^alpha: repeated tuple term O(n^-3)=O(a³), no spatial union.
+
+Literal AP temporal line telescoping gives (for any adaptive normalized ψ) Σ_x |Tr W_x|² M_x<=n²||∇4ψ||², M_x=Σ_time |ψ|². If ||∇4ψ||<=Ca rho^γ, noncritical mass <=C rho^{2(γ−alpha)} for r=rho^alpha, 0<alpha<γ. Extended line cap M_x<=H_N/n³, H_N exp(o(logrho^-1)), then any such ψ implies X_r>=1/(2H_N). Arbitrary fixed k moment pays every fixed inverseρ, no adaptive choice of link or union over vectors. This excludes the toron-like extended AP-near-parallel class under actual physical probability; does not imply arbitrary native D-low satisfies gradient/leverage.
+
+For any actual spectral-compatible P=⊕ P_c, P_c<=E_c, uniform near-parallel ∇4 bound γ on ran P, get ||P_noncrit P||<=C rho^{γ−alpha}. Original fixed external B_s row f with norm sqrt(a) exp(N^o) and site cap a^{5/2} exp(N^o) gives fP norm≤sqrt(a)E_N[√X_r+rho^{γ−alpha}]. Optimize alpha≈2γ/3 on typical fraction and high fixed moments rare; arbitrary exponent e<γ/3. Original rank-update independent-height absolute bound with F_I and any one/both such endpoints (within u≈m) pays p>1−γ/3 or p>1−2γ/3 respectively, typical fixed E F_I bounded, rare fixed pointwise inverseρ cap from actual transported row Pf, not conditional independence. Extended existence subclass pays all p. This independently checked B7 theorem is genuine partial class result.
+
+## 2. Deterministic weighted fraction for literal auxiliary row
+
+Let w(x_spatial) deterministic probability weights on spatial temporal lines, max w≤Wmax. Define X_{r,w}=Σ_x w(x)1_{|TrW_x|≤r}. Finite color convexity and expansion over ordered k tuples weighted product: distinct tuples total weight≤1 and same actual separated arc probability above; repeated tuple total≤k(k−1) Wmax/2 (independent scalar tuple sampling, NOT physical field independence). Thus
+ E X_{r,w}^k <= C_k[rho^{alpha k-o}+e^-c beta+Wmax].
+If Wmax decreases exponentially vs fixed inverseρ, same moments/tail as global fraction; no spatial site count.
+
+For literal B_s auxiliary row at starting coarse root y and width M=a_s/a, actual deterministic scalar endpoint probability p_M^{*4}(y,x) from four-box digit composition. Actual absolute row cap gives |B_s(y,x)|²<=E_N² M^-1 p_M(y,x) (p_M here denotes full fourfold distribution, use sup M^-4). Spatial marginal w_y=Σ_t p_M(y,x,t) deterministic probability with max<=M^-3 by product spatial boxes. For moving high observer s=N^eta from coarse, M=L^{N−s} exponential, so M^-3 beats all fixed rho powers. Then
+ ||B_s row_y Pcrit||²<=E_N² M^-1 X_{r,w_y}.
+Combine near-parallel leakage to get relative row restriction M^-1/2 E_N[√X_{r,w_y}+rho^{γ−alpha}], same exponent e<γ/3 with no physical fixed volume fraction dilution.
+
+## 3. Uniform polynomial supported coarse trial packet
+Exact B1 backward normalized lift T=√L S† gives |Tprod v(x)|²<=Σ_y |v_y|² p_M(y,x) for any v by scalar Jensen; B_s†v=e^{Σz/2}M^-1/2 Tprod v. Hence for deterministic coarse support P_0 with |P_0| polynomial/subpower vs rho and arbitrary history-dependent v supported P_0,
+ ||Pcrit B_s†v||²<=E_N² M^-1 max_{y∈P_0} X_{r,w_y} ||v||².
+Choose fixed k high enough, union ONLY over given P_0, not full lattice, obtaining high-prob simultaneous for all v, no vector sphere net or adaptive link. Then ||P B_s†v||<=E_N M^-1/2 rho^e ||v|| for near-parallel spectral-compatible P as above, any e<γ/3. Original physical near-mass external cell receiver when fixed scale s uses M^-1~a, moving scale requires its actual normalization (do not silently substitute).
+
+If B1 accepted high-start polynomial packet smooth native band Gram lower is invoked on same P_0, E_smooth=E_{c<=ε_N}, ||E_smooth B_s†v||²>=M^-1 exp(-N^o)||v||² on conditional marked-source event. For any near-parallel P<=E_smooth, orthogonality subtracts tiny E_N² M^-1 rho^{2e} and yields same positive lower for (E_smooth−P) B_s†v, since rho suppresses exp(N^o). This means observed smooth Gram lies in complement of toron-like temporal parallel subclass, not proof of physical exponentially small native band Gram. No new score. Fixed old F_I rare event pointwise cap as scoped; all original physical law and scalar weights retained.

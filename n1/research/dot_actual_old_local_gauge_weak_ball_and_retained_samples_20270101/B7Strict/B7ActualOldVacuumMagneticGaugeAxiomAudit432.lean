@@ -1,0 +1,3 @@
+import B7ActualOldVacuumTwoCutMagneticGauge432
+#print axioms B7ActualOldVacuumTwoCut.entrySeam_fixed
+#print axioms B7ActualOldVacuumTwoCut.exitSeam_fixed

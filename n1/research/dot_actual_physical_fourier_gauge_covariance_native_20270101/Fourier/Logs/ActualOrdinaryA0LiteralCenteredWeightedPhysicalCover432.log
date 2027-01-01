@@ -1,0 +1,12 @@
+'Step17Source.Occupied.Marked.actualA0LiteralCenteredPhysicalCoeffEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualA0LiteralNativeCenteredPhysicalCoeffEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFlagshipBareA0LiteralNativeCenteredWeightedCover432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualHardTwoA0LiteralNativeCenteredWeightedCover432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

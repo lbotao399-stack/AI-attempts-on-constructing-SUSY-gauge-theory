@@ -1,0 +1,7 @@
+ActualOldSelectedLocalOverlapFloor432.lean:43:35: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵i̵,̵m̵u̵l̵_̵c̵o̵m̵m̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]̵[̲h̲i̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲i̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

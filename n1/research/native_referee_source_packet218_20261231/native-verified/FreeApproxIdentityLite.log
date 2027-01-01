@@ -1,0 +1,25 @@
+FreeApproxIdentityLite.lean:16:0: warning: automatically included section variable(s) unused in theorem `FreeApproxIdentityLite.average_error`:
+  [PseudoMetricSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PseudoMetricSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FreeApproxIdentityLite.lean:16:64: warning: Variable name `hε` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+FreeApproxIdentityLite.lean:44:0: warning: automatically included section variable(s) unused in theorem `FreeApproxIdentityLite.average_bound`:
+  [PseudoMetricSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [PseudoMetricSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+FreeApproxIdentityLite.lean:44:55: warning: Variable name `hB` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'FreeApproxIdentityLite.average_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeApproxIdentityLite.average_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeApproxIdentityLite.average_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

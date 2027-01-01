@@ -1,0 +1,5 @@
+# Actual U05 calibration native source bundle (frozen 05:57)
+
+Exact 39-module source snapshot independently preserved, with manifest. D01 narrow mathematical acceptance of selected current/columns, q-reference and calibration cost, actual finite current/Ward/trace and selection, free smears, charge-two reference, connected-source restriction/deletion, 16-term moving mass contact, SmallCellGeometry and CellPrice, RootedScalarExtraction, SeparatedRGSweep, ShortResidualRows and PhysicalWardColumns/Residual. These conclusions retain named actual RG scalar/integrate, support, packing and selected physical limit sources. Terminal singleton clover link roster is literal minimum V3/weight-3.5 field only, not arbitrary derivative Raw.
+
+ConnectedParity and SeparatedDiagonal are finite support/sign supplements not separately reviewed at snapshot. ActualFreeWickKernelBind is an explicitly unreviewed source candidate, preserved for the next native test. The complete bundle has not been replayed; prior small independent Lite receipts (separate packets) do not imply this transitive compilation. No U05/score or canonical gate claim; no manuscript modification.

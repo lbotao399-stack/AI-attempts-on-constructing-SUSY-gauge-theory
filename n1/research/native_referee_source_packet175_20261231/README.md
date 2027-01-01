@@ -1,0 +1,5 @@
+# Actual fixed-period Step 05 finite error and reflection buffer
+
+Independent Cold2/D01 narrow actual source acceptance: only the exact frozen claim's positive D0 limit is required for the fixed-level scalar denominator; bounded actual scalar ledger yields D_s lower, then actual fitted marked auxiliary/physical comparison and buffer source give finite error via choose fixed s then large N, without assuming cut correlator limit. Actual strict half-word reflection buffers and scalar phases are traced to ScheduleReflection(10)–(14).
+
+The supplied Step05FiniteApprox.lean is a source-only native finite-error consumer of the literal actual Gram and delayed physical comparison (existing Step18 donor). It is not a complete proof of Step05: the actual full polynomial half-word identification with midpoint_complex_psd carriers, true composed conditional transfer on physical generated marked supports/scalar, and actual massless-to-heat fitted complete marked TV/ledger are still native source obligations. No score change.

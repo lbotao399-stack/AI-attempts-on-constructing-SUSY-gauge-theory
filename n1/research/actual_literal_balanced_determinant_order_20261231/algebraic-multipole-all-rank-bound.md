@@ -1,0 +1,51 @@
+# Actual literal finite-defect balanced overlap zeros, all algebraic: full determinant order at most twice complex kernel dimension (candidate)
+
+This improves mere linear coefficient-span transversality to an actual realizable finite-link direction in a stated subclass. Assume actual literal finite defect, equal quaternion dimensions r≥1 of opposite zero spaces, and neither sign contains any nonzero exponential zero (all nonzero zero vectors have an algebraic multipole). D=dim_C Z=4r. Use the accepted fixed actual Fredholm M_t=I−LR_t iota, with compact probes L preserving Gamma/J. No arbitrary finite-action tail or exponential subspace covered here.
+
+## 1. Leading multipole evaluation basis and full offdiagonal matrix span
+
+For each sign choose quaternion basis adapted to the filtration by first nonzero multipole order (a finite flag since no exponential zero subspace). In each graded piece choose independent leading homogeneous harmonic coefficients. For each basis vector f_i, actual finite-defect accepted multipole asymptotic is
+f_i(x)=|x|^(−d_i−2) F_i(x/|x|)+O(|x|^(−d_i−3)),
+with nonzero harmonic spin-color F_i; paired J vectors have same order and exact compatible coefficients. Work in a fixed compact annulus of real points xi, e.g. 1<|xi|<2. For any xi and lattice x_n/n→xi, normalized n^(d_i+2) f_i(x_n+h)→f_i^∞(xi)=|xi|^(−d_i−2) F_i(xi/|xi|) for each fixed h, uniformly in rapidly weighted local l2. The latter follows from polynomial asymptotic in |h|≤cn and exponential weight tail bounded by global ell2 for |h|>cn.
+
+Functions f_i^∞ are linearly independent over their physical scalar field: at same degree by filtration construction, across degrees by distinct radial powers. Thus for any nonzero coefficient vector in each opposite sign, the resulting analytic function is nonzero on an open dense subset of annulus. Choose common xi with both nonzero. The accepted literal free two-single-link mixed-pulse dictionary (arbitrary nonzero quaternion spin-color constants) gives some choice A,B of two fixed local raw link pulses whose paired effective second coefficient is nonzero for these constants. Consequently the real linear span of offdiagonal blocks of all such evaluated mixed matrices (xi and finite pulse/color choices) contains a full rank quaternion matrix, by maximal-rank argument from previous linear-span note. Select a finite signed real combination attaining full rank. Perturb points slightly if necessary to be distinct, preserving rank by analytic continuity (finite choices, no probability). Actual free single-link constant odd second coefficient is zero by accepted midpoint inversion.
+
+## 2. Exact free constant Born symmetry on both chirality blocks
+
+For actual free D0 and G0 inverse Hdot1→ell2, local compact-source Fourier identity G0+G0*=2I holds (half-overlap G0 is I plus antiHerm Cayley inverse). For constant free spinors, D0 f=0 and differentiated GW yields D_A* f=(2D0*−I)D_A f. Actual D_A f exponentially anchored, hence G0 acts ell1→ell2; all following pairings finite. Set
+T_AB=D_AB−D_A G0 D_B−D_B G0 D_A.
+Second differentiated GW, sandwiched between constants u,f, gives
+<u,(D_AB+D_AB*)f>=2<D_Au,D_B f>+2<D_Bu,D_A f>;
+terms D0* D_AB and D_AB*D0 vanish by locality and constant zero. Also
+<u,D_A G0 D_B f>=<D_Au,(2I−G0)D_B f>,
+and the conjugate-transpose partner uses (2I−G0*) by the same identity, e.g.
+<u,D_B* G0* D_A* f>=<D_Bu,(2I−G0*)D_A f>.
+Sum all four Born terms, using G0+G0*=2I, equals exactly the GW right side. Hence T_AB is antiHerm in constant pairings. Gamma conjugation of T_AB is T_AB* (actual Gamma hermiticity, mixed symmetric ordering), so it is Gamma-odd in these pairings. The same holds for a single-pulse second coefficient by setting A=B. Thus midpoint inversion of the single-link odd constant term kills its ENTIRE constant second matrix. All mixed matrices in §1 have whole block form [[0,−q*],[q,0]], J-compatible. The chosen signed sum with full rank offdiag is therefore invertible on the balanced full complex Z.
+
+## 3. Realizable far pulse groups: first coefficient cancels and second adds
+
+Take the finite distinct annulus points xi_j and patterns A_j,B_j with signed coefficients c_j from §1. Translate group j near x_jn with x_jn/n→xi_j, and duplicate the entire group at offset floor(sqrt n) e_μ (fixed coordinate chosen; no collision for large n). These two centers diverge from each other but share same limiting xi_j. At first group use actual tangent proportional to A_j+sign(c_j)B_j, and at duplicate its negative; amplitude proportional sqrt(|c_j|) with fixed common normalization to match the mixed coefficient factors. Within group, single-link self second constant terms zero by §2 and inversion, mixed sign controllable; between all distinct groups, cross terms vanish in normalized limit:
+- exact actual second polar derivative striking two separated supports has exponential separation bound with two-sided exponential anchor to union, by finite-range gapped resolvent expansions;
+- Born cross uses W_x R W_y, which tends zero when both translated centers tend to infinity and separation tends infinity: R−G0 compact ell2→Hdot1 and right W_y strongly zero, left W_x uniformly Hdot1→ell2; free G0 kernel decays O(distance^-3), exponentially weighted sandwich tends zero.
+Each actual local same-group derivative and R sandwich tends to free, and basis normalized local profiles tend constants of §1. All groups finite fixed number, support size independent of n. Every n therefore supplies a single literal finite physical gauge direction b_n, not separate abstract coefficient combinations.
+
+Let S_n diagonal of n^(d_i+2) in complex basis, multiplying both left and right coordinates (same quaternion pairs). Define M_n(t) as actual Fredholm matrix along this one direction; normalize B_n(t)=S_n M_n(t) S_n. Taylor coefficients at t=0:
+B_n(0)=0, B'_n(0)→0 (opposite duplicate directions and same limiting normalized first vertex), B''_n(0)→B2 invertible by §2 and construction.
+All normalized derivatives of any FIXED finite order j are uniformly bounded as n→∞. Exact inverse differentiation expresses each as finite sums of products D^(p) R ... D^(q) with positive orders on actual finite bank. Each D derivative admits common two-sided exponential scalar taper W_union of the finite translated bank and bounded middle op, by gapped polar endpoint locality (uniform size/separation). Outer weighted normalized basis norms bounded as in §1; intervening R sandwiches uniformly bounded by ell2→Hdot1 and W:Hdot1→ell2. Thus no hidden n-dependent derivative blowup. Fixed t complex analytic radius uniform since bank size/amplitude fixed, but coefficient bounds suffice.
+
+## 4. Actual full determinant order
+
+Coefficient [t^(2D)] det B_n(t) is a finite sum using D column degrees≥1. The term with all degrees2 is det(B''_n(0)/2); every other term must contain at least one degree1 column (otherwise total>2D). By §3 other terms tend zero and the all-degree2 term tends nonzero. For some sufficiently large finite n the coefficient is nonzero. Since det B_n=det(S_n)^2 det M_n, the actual determinant along that actual finite-link direction has first nonzero order≤2D. This argument does NOT require all first jets exactly vanish at ANY finite n, and avoids the rank-one polynomial coefficient-span obstruction by genuine physical duplicate group cancellation and uniform higher derivative bounds.
+
+## 5. Hard-coordinate Gram determinant comparison and conditional probability
+
+Assume the limiting compact kinetic domain contains all base Z (in particular whole Hdot1). For literal finite-defect with nonzero compact-domain kernel this is automatic if the domain is a limiting cube/halfspace: any proper such domain lies on one side of a coordinate plane, excluded by the independently accepted actual overlap fractional halfspace UCP; alternatively retain whole-domain hypothesis explicitly. Let S(t) be full hard-coordinate positive Schur, with d=dim_C hard space fixed, and minimizer psi_t(v) depending analytically/continuously on t by uniform ker T coercivity. Its kernel at base has complex dimension D and maps bijectively under L psi_0 to Z (actual zero correspondence, T injective). For real small t take V_t span of the D small eigenvalues of S(t), continuous projection by fixed gap to other eigenvalues. L psi_t:V_t→Z remains an isomorphism with uniformly bounded inverse, by continuity and the base statement.
+
+Exact Fredholm identity M_t L psi=L R_t D_t psi gives for every v∈V_t,
+v* S(t) v=||D_t psi_t(v)||² ≥c ||M_t L psi_t(v)||².
+Determinant monotonicity on V_t yields product of D small complex eigenvalues ≥c |det M_t|², since det(L psi_t) bounded below. All other eigenvalues bounded lower. Full quaternion Moore determinant det_H S(t) is polynomial Pf(J S)/Pf(J) on fixed hard probe coordinates as accepted rank-one note; hence det_H S(t)≥c |det M_t|. Along the direction from §4, first nonzero order of det_H S≤2D (not asserted equality). Individual sign Moore determinants have orders whose sum is this full order, so each is also ≤2D. No assumption all nearzero directions have same height.
+
+Conditional B7 bounded-hard-cluster compactness class: EVERY translated subsequential limiting actual field literal finite defect, no nonzero exp zero, balanced dimensions ≤r_max, and full compact-domain kernel as above. Then uniform finite pattern/coefficient existence with derivative order≤8 r_max (or per fixed limiting D), by exact analytic Schur convergence and the §4–5 determinant result. If actual compact near-mass event has at least k quaternion hard directions in each sign, full Moore determinant target ≤P_N (m² R²)^(2k), giving pure same-cube sublevel a^(4k/(8r_max)+o(1))=a^(k/(2r_max)+o(1)). In the fully occupied balanced rank class k=r_max this is a^(1/2+o(1)) independent of rank. Use accepted joint original positive profile/action tilt with actual native local mass rank≥4k complex, gain (m/t)^(2k), and correct actual spatial roster a^-4; only then a physical probability band follows. No assertion k=r_max from actual compactness, no arbitrary finite-action/exponential limits, and no full U1 determinant closure.
+
+
+Final review scope: B7 narrow acceptance §§1–5. No-exponential literal finite-defect subclass order≤2D.

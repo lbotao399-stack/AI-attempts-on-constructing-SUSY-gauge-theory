@@ -1,0 +1,1424 @@
+--- ActualChronologicalJoinedSupport432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualChronologicalJoinedSupport432.lean	2026-12-31 15:00:08.084174019 +0800
+@@ -78,7 +78,7 @@
+     (hp:p∈D.slots) : Paper.fineSite p.1∈decoratedSupport N D := by
+   simp [decoratedSupport,List.mem_map_of_mem hp]
+ 
+-variable {V : Type*} (D : V→ActualDecoratedRead N)
++variable {V : Type} (D : V→ActualDecoratedRead N)
+ 
+ def actualDecoratedComponents := XuGap.mixedPackingGraph944 (fun v=>decoratedSupport N (D v))
+ 
+
+--- ActualChronologicalProjectedSelectedWindow432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualChronologicalProjectedSelectedWindow432.lean	2026-12-31 15:04:49.275179001 +0800
+@@ -1,6 +1,5 @@
+ import ActualChronologicalProjectedSupport432
+-import XuGap.OriginalActualJoinedCovariance944
+-import XuGap.OriginalMarkedJoinedGaussianFactor944
++import OriginalActualFullIncidentNativeCombined432
+ 
+ /-! Correct original OUTPUT-cell grouped selected covariance, including
+ literal output-only query roots. Complete support lifted back to every
+@@ -11,7 +10,7 @@
+ open XuGap.MagneticGrid XuGap.Sprint19 XuGap.ActualGeneratedSeedGeometry851
+ open scoped BigOperators
+ variable (N M : ℕ+) (L:ℕ) (cutN:Paper.Lattice N)
+-variable {V G I C R : Type*} [Fintype G] [DecidableEq G] [Fintype R]
++variable {V G I C R : Type} [Fintype G] [DecidableEq G] [Fintype R]
+ variable (D : V→ActualOutputDecoratedRead N M) (p : V→C) (site : G→FSite N)
+ 
+ def actualProjectedComponentCoordinateSupport (c:C) : Finset G := by
+@@ -61,10 +60,10 @@
+ end Step17Source.Occupied.HardTwo
+ 
+ namespace Step17Source.Occupied.HardTwo
+-open XuGap.MagneticGrid XuGap.Sprint19 XuGap.ActualGeneratedSeedGeometry851 Matrix
++open XuGap XuGap.MagneticGrid XuGap.Sprint19 XuGap.ActualGeneratedSeedGeometry851 Matrix
+ open scoped BigOperators
+ variable (N M : ℕ+) (L:ℕ) (cutN:Paper.Lattice N)
+-variable {V G I₁ I₂ C R : Type*} [Fintype G] [DecidableEq G] [Fintype R]
++variable {V G I₁ I₂ C R : Type} [Fintype G] [DecidableEq G] [Fintype R]
+   [Fintype I₁] [DecidableEq I₁] [Fintype I₂] [DecidableEq I₂]
+ variable (D : V→ActualOutputDecoratedRead N M) (p : V→C) (site : G→FSite N)
+ 
+
+--- ActualChronologicalProjectedSupport432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualChronologicalProjectedSupport432.lean	2026-12-31 15:04:49.275179001 +0800
+@@ -29,7 +29,7 @@
+     (hx:x∈D.output):x∈projectedDecoratedSupport N M L cutN D:=
+   Finset.mem_union_right _ hx
+ 
+-variable {V:Type*}(D:V→ActualOutputDecoratedRead N M)
++variable {V:Type}(D:V→ActualOutputDecoratedRead N M)
+ 
+ def actualProjectedDecoratedComponents :=
+   XuGap.mixedPackingGraph944 (fun v=>projectedDecoratedSupport N M L cutN (D v))
+
+--- ActualChronologicalSelectedWindowSupport432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualChronologicalSelectedWindowSupport432.lean	2026-12-31 15:04:22.863239245 +0800
+@@ -1,6 +1,5 @@
+ import ActualChronologicalJoinedSupport432
+-import XuGap.OriginalActualJoinedCovariance944
+-import XuGap.OriginalMarkedJoinedGaussianFactor944
++import OriginalActualFullIncidentNativeCombined432
+ 
+ /-! Register the actual fine-site decorated component support to the
+ literal original selected Gaussian windows. Do NOT collapse many
+@@ -12,7 +11,7 @@
+ open XuGap.MagneticGrid XuGap.Sprint19
+ open scoped BigOperators
+ variable (N : ℕ+)
+-variable {V G I C R : Type*} [Fintype G] [DecidableEq G] [Fintype R]
++variable {V : Type} {G I C R : Type*} [Fintype G] [DecidableEq G] [Fintype R]
+ variable (D : V→ActualDecoratedRead N) (p : V→C) (site : G→FSite N)
+ 
+ def actualComponentCoordinateSupport (c:C) : Finset G := by
+@@ -61,10 +60,10 @@
+ end Step17Source.Occupied.HardTwo
+ 
+ namespace Step17Source.Occupied.HardTwo
+-open XuGap.MagneticGrid XuGap.Sprint19 Matrix
++open XuGap XuGap.MagneticGrid XuGap.Sprint19 Matrix
+ open scoped BigOperators
+ variable (N : ℕ+)
+-variable {V G I₁ I₂ C R : Type*} [Fintype G] [DecidableEq G] [Fintype R]
++variable {V G I₁ I₂ C R : Type} [Fintype G] [DecidableEq G] [Fintype R]
+   [Fintype I₁] [DecidableEq I₁] [Fintype I₂] [DecidableEq I₂]
+ variable (D : V→ActualDecoratedRead N) (p : V→C) (site : G→FSite N)
+ 
+
+--- ActualComparisonDistinctKeySource432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualComparisonDistinctKeySource432.lean	2026-12-31 14:55:24.289074367 +0800
+@@ -59,6 +59,7 @@
+       originalRawNormalRead944 i k := by
+   cases k <;> simp [modeBranches,modeAntiRead,originalRawNormalRead944,
+     originalRawComparisonLetter944,originalRawCreateEraseAnti944,originalRawEraseCreateAnti944]
++  exact neg_one_smul ℂ (originalRawAntiPair944 i)
+ 
+ def branchJoin (a b : ComparisonBranch n) : ComparisonBranch n :=
+   ⟨a.coeff*b.coeff,a.signedSlots++b.signedSlots⟩
+@@ -86,8 +87,9 @@
+       constructor
+       · apply List.nodup_append.mpr
+         refine ⟨ha'.1,hc'.1,?_⟩
+-        intro z hz hz'
+-        exact (List.nodup_cons.mp his).1 (ha'.2 z hz ▸ hc'.2 z hz')
++        intro z hz w hw hzw
++        subst hzw
++        exact (List.nodup_cons.mp his).1 (ha'.2 z hz ▸ hc'.2 z hw)
+       · intro z hz
+         rcases List.mem_append.mp hz with hz|hz
+         · exact List.mem_cons.mpr (Or.inl (ha'.2 z hz))
+@@ -146,10 +148,9 @@
+     (threeListKey raw incoming comparison).Nodup := by
+   unfold threeListKey
+   rw [List.nodup_append,List.nodup_append]
+-  refine ⟨hr.map Sum.inl_injective,⟨hi.map (Sum.inr_injective.comp Sum.inl_injective),
+-    hc.map (Sum.inr_injective.comp Sum.inr_injective),?_⟩,?_⟩
+-  · simp [List.disjoint_left]
+-  · simp [List.disjoint_left]
++  refine ⟨⟨hr.map Sum.inl_injective, hi.map (Sum.inr_injective.comp Sum.inl_injective), ?_⟩, hc.map (Sum.inr_injective.comp Sum.inr_injective), ?_⟩
++  · intro a ha b hb; simp only [List.mem_map] at ha hb; rcases ha with ⟨x, _, rfl⟩; rcases hb with ⟨y, _, rfl⟩; simp
++  · intro a ha b hb; simp only [List.mem_append, List.mem_map] at ha hb; rcases hb with ⟨y, _, rfl⟩; rcases ha with ⟨x, _, rfl⟩ | ⟨x, _, rfl⟩ <;> simp
+ 
+ #print axioms modeBranches_read
+ #print axioms modeBranch_price
+
+--- ActualCompoundAffineMaskAndAnnular432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualCompoundAffineMaskAndAnnular432.lean	2026-12-31 15:00:08.083173983 +0800
+@@ -13,7 +13,7 @@
+   XuGap.ActualInnerOwnerRefinement851 XuGap.ActualOwnerNativeAnchorAffineBind851
+   XuGap.ActualAnnularOwnerReserve851 XuGap.ActualOwnerEnergyBinding851
+   XuGap.ActualCompulsoryOwnerFinal851 XuGap.ActualPhysicalRowPriceBinding851
+-  XuGap.ActualSixPhysicalRows851 XuGap.NativeSchwartz
++  XuGap.ActualSixPhysicalRows851 XuGap.NativeSchwartz XuGap.ActualNativeOwnerRawReserve851
+ open scoped BigOperators
+ variable (N M : ℕ+) (L : ℕ)
+ local instance : PseudoMetricSpace (NativeSite M.val):=nativeCoarseMetric M.val
+@@ -72,7 +72,7 @@
+   have htri:=dist_triangle (compoundNativeParent N M L cutN e.1) (anchor p) y
+   linarith [hPotential p e he,dist_comm (compoundNativeParent N M L cutN e.1) (anchor p)]
+ 
+-variable {Y F B C K H : Type*}
++variable {Y F B C K H : Type}
+  [Fintype F] [Fintype B] [Fintype C] [Fintype K] [Fintype H]
+  [DecidableEq F] [DecidableEq C]
+ variable {nf nc:ℕ} [NeZero nf] [NeZero nc]
+
+--- ActualCompoundProjectedWindowBinding432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualCompoundProjectedWindowBinding432.lean	2026-12-31 15:04:49.275179001 +0800
+@@ -12,7 +12,7 @@
+ 
+ variable (N M:ℕ+) (L:ℕ) (cutN:Paper.Lattice N)
+ local instance : PseudoMetricSpace (NativeSite M.val):=nativeCoarseMetric M.val
+-variable {Seed V C R:Type*}[Fintype Seed][Fintype R]
++variable {Seed V C R : Type}[Fintype Seed][Fintype R]
+ variable (D:V→ActualOutputDecoratedRead N M)(p:V→C)
+ variable (sites:Seed→Finset (NativeSite M.val))(r:ℝ)(tree:FineLink N→Bool)(radius:ℕ)
+ 
+
+--- ActualCompoundSelectedRowsWindows432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualCompoundSelectedRowsWindows432.lean	2026-12-31 15:04:22.863239245 +0800
+@@ -15,7 +15,7 @@
+ open scoped BigOperators
+ variable (N M : ℕ+) (L : ℕ)
+ local instance : PseudoMetricSpace (NativeSite M.val):=nativeCoarseMetric M.val
+-variable {Seed : Type*} [Fintype Seed]
++variable {Seed : Type} [Fintype Seed]
+ 
+ abbrev FineCol := FineLink N × Fin 3
+ 
+@@ -55,11 +55,11 @@
+     (rawFrozen : FineCol N→ℝ) (q:FineCol N):ℝ :=
+   if actualCompoundFrozenLink N M L sites cutN r tree q.1 then rawFrozen q else 0
+ 
+-variable {F B C K H : Type*}[Fintype F] [Fintype B] [Fintype C] [Fintype K]
++variable {F B C K H : Type}[Fintype F] [Fintype B] [Fintype C] [Fintype K]
+   [Fintype H] [DecidableEq F] [DecidableEq C]
+ /-- The actual whole parent selection is copied to all fine
+ two-component colors and each coarse noise color. -/
+-abbrev AffineSlot (F B H:Type*) := H × InputRow F B
++abbrev AffineSlot (F B H : Type) := H × InputRow F B
+ def actualAffineRowSelected (sf:H→F→Bool)(sb:H→B→Bool)
+     (a:AffineSlot F B H):Bool:=
+   match a.2 with
+@@ -71,7 +71,7 @@
+ predictor/carry. dF/Qb are the literal curvature and predictor
+ fine-coordinate derivatives at that chart, not arbitrary fit. -/
+ def rawAffineCoeff
+-    (X : H→Input (n:=(N*2).val)(m:=M.val)(F:=F)(B:=B)(C:=C)(K:=K))
++    (X : H→Input (n := (N*2).val) (m := M.val) (F := F) (B := B) (C := C) (K := K))
+     (w:H→ℝ) (dF:H→F→Fin 3→FineCol N→ℝ)
+     (dQ:H→B→Fin 3→FineCol N→ℝ)
+     (a:AffineSlot F B H)(q:FineCol N):ℝ:=
+@@ -82,7 +82,7 @@
+     | .inr (b,c)=> -Real.sqrt (X a.1).κ*dQ a.1 b c q
+ 
+ def rawAffineOffset
+-    (X : H→Input (n:=(N*2).val)(m:=M.val)(F:=F)(B:=B)(C:=C)(K:=K))
++    (X : H→Input (n := (N*2).val) (m := M.val) (F := F) (B := B) (C := C) (K := K))
+     (w:H→ℝ)(a:AffineSlot F B H):ℝ:=
+   let D:=(X a.1).eval
+   Real.sqrt (w a.1) *
+@@ -96,7 +96,7 @@
+ def compoundSelectedRows
+     (sites:Seed→Finset (NativeSite M.val)) (cutN:Paper.Lattice N)
+     (r:ℝ)(tree:FineLink N→Bool)(rawFrozen:FineCol N→ℝ)
+-    (X : H→Input (n:=(N*2).val)(m:=M.val)(F:=F)(B:=B)(C:=C)(K:=K))
++    (X : H→Input (n := (N*2).val) (m := M.val) (F := F) (B := B) (C := C) (K := K))
+     (w:H→ℝ)(dF:H→F→Fin 3→FineCol N→ℝ)(dQ:H→B→Fin 3→FineCol N→ℝ)
+     (sf:H→F→Bool)(sb:H→B→Bool) : Rows (FineCol N) (AffineSlot F B H) where
+   L a q:=if actualAffineRowSelected sf sb a then rawAffineCoeff N M X w dF dQ a q else 0
+@@ -110,7 +110,7 @@
+ theorem actualCompoundAffineRead
+     (sites:Seed→Finset (NativeSite M.val)) (cutN:Paper.Lattice N)
+     (r:ℝ)(tree:FineLink N→Bool)(radius:ℕ)(rawFrozen z:FineCol N→ℝ)
+-    (X : H→Input (n:=(N*2).val)(m:=M.val)(F:=F)(B:=B)(C:=C)(K:=K))
++    (X : H→Input (n := (N*2).val) (m := M.val) (F := F) (B := B) (C := C) (K := K))
+     (w:H→ℝ)(dF:H→F→Fin 3→FineCol N→ℝ)(dQ:H→B→Fin 3→FineCol N→ℝ)
+     (sf:H→F→Bool)(sb:H→B→Bool)(a:AffineSlot F B H)
+     (ha:actualAffineRowSelected sf sb a=true):
+@@ -133,7 +133,7 @@
+ open scoped BigOperators
+ variable (N M : ℕ+) (L : ℕ)
+ local instance : PseudoMetricSpace (NativeSite M.val):=nativeCoarseMetric M.val
+-variable {Seed:Type*} [Fintype Seed]
++variable {Seed : Type} [Fintype Seed]
+ 
+ /-- Full original principal-column roster, including inactive
+ columns. For the identity-completed inactive Gram columns the
+
+--- ActualLemma11ComplexConnectedFlaggedRestore432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualLemma11ComplexConnectedFlaggedRestore432.lean	2026-12-31 15:07:25.196726805 +0800
+@@ -12,7 +12,7 @@
+ namespace Step17Source.Occupied.HardTwo
+ open XuGap.ActualFlaggedCorrectionOwner851
+ open scoped BigOperators
+-variable {Site Label:Type*}[DecidableEq Site][Fintype Label][DecidableEq Label]
++variable {Site Label : Type}[DecidableEq Site][Fintype Label][DecidableEq Label]
+ 
+ /-- Actual integrated local label record, after same-law component
+ integral. Label identity belongs to the finite outer actual label
+@@ -65,7 +65,7 @@
+       ∏i:Fin a.1.val,(Γ (a.2 i).1).value
+ 
+ section Exclusion
+-variable {F R:Type*}[Fintype F][Fintype R]
++variable {F R : Type}[Fintype F][Fintype R]
+ 
+ /-- The exact original real combinatorics also operates on complex
+ coefficients, no absolute-value substitution in the density. -/
+
+--- ActualLemma11DirectSelectionCompatibility432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualLemma11DirectSelectionCompatibility432.lean	2026-12-31 15:05:58.562644300 +0800
+@@ -11,25 +11,25 @@
+ open XuGap.ActualGeneratedSeedGeometry851
+ open scoped BigOperators
+ variable (N M:ℕ+) (L:ℕ)(cutN:Paper.Lattice N)
+-variable {Seed K Optional:Type*}
++variable {Seed K Optional : Type}
+ variable [DecidableEq Seed][DecidableEq K][DecidableEq Optional]
+ 
+ /-- One direct original connected local record bank with actual complete
+ decorated support for every locally selected key. B/optional choices
+ are numbered actual labels, not possible values of a branch. -/
+ structure ActualDirectLocalGasLabel where
+-  selection:ActualFiniteGasSelection (Seed:=Seed)(K:=K)(Optional:=Optional)
++  selection:ActualFiniteGasSelection (Seed:=Seed) (K:=K) (Optional:=Optional)
+   read:ActualSelectedGasKey selection→ActualOutputDecoratedRead N M
+ 
+ def actualDirectLocalSupport
+-    (A:ActualDirectLocalGasLabel N M (Seed:=Seed)(K:=K)(Optional:=Optional)):
++    (A:ActualDirectLocalGasLabel N M (Seed:=Seed) (K:=K) (Optional:=Optional)):
+     Finset (NativeSite M.val):=by
+   classical
+   exact Finset.univ.biUnion
+     (fun i=>projectedDecoratedSupport N M L cutN (A.read i))
+ 
+ theorem actualDirectRead_mem
+-    (A:ActualDirectLocalGasLabel N M (Seed:=Seed)(K:=K)(Optional:=Optional))
++    (A:ActualDirectLocalGasLabel N M (Seed:=Seed) (K:=K) (Optional:=Optional))
+     (i:ActualSelectedGasKey A.selection)(x:NativeSite M.val)
+     (hx:x∈projectedDecoratedSupport N M L cutN (A.read i)):
+     x∈actualDirectLocalSupport N M L cutN A:=by
+@@ -37,13 +37,13 @@
+   exact Finset.mem_biUnion.mpr ⟨i,Finset.mem_univ _,hx⟩
+ 
+ theorem actualDirectFineRead_mem
+-    (A:ActualDirectLocalGasLabel N M (Seed:=Seed)(K:=K)(Optional:=Optional))
++    (A:ActualDirectLocalGasLabel N M (Seed:=Seed) (K:=K) (Optional:=Optional))
+     (i:ActualSelectedGasKey A.selection)(x:FSite N)
+     (hx:x∈decoratedSupport N (A.read i).fine):
+     compoundNativeParent N M L cutN x∈actualDirectLocalSupport N M L cutN A:=
+   actualDirectRead_mem N M L cutN A i _ (actualProjectedFineReadMem N M L cutN _ _ hx)
+ 
+-variable (A B:ActualDirectLocalGasLabel N M (Seed:=Seed)(K:=K)(Optional:=Optional))
++variable (A B:ActualDirectLocalGasLabel N M (Seed:=Seed) (K:=K) (Optional:=Optional))
+ 
+ /-- Literal common physical key cannot recur in disjoint direct
+ components, even with different exclusive variants. The fixed actual
+
+--- ActualLemma11FiniteSelectedComponentPartition432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualLemma11FiniteSelectedComponentPartition432.lean	2026-12-31 15:06:14.562213576 +0800
+@@ -17,9 +17,9 @@
+ K records, and optional physical factor keys. A selected key stores
+ its exclusive actual variant in its factor/support record, never as
+ another independent optional key. -/
+-abbrev ActualGasFactorKey (Seed K Optional:Type*):=Seed⊕(K⊕Optional)
++abbrev ActualGasFactorKey (Seed K Optional : Type) := Seed ⊕ (K ⊕ Optional)
+ 
+-variable {Seed K Optional:Type*}
++variable {Seed K Optional : Type}
+ variable [DecidableEq Seed][DecidableEq K][DecidableEq Optional]
+ 
+ structure ActualFiniteGasSelection where
+@@ -27,13 +27,13 @@
+   incomingK:Finset K
+   optional:Finset Optional
+ 
+-def actualGasSelectedBank (S:ActualFiniteGasSelection (Seed:=Seed)(K:=K)(Optional:=Optional)):
++def actualGasSelectedBank (S:ActualFiniteGasSelection (Seed:=Seed) (K:=K) (Optional:=Optional)):
+     Finset (ActualGasFactorKey Seed K Optional):=
+   S.mandatorySeed.image Sum.inl ∪
+     (S.incomingK.image (fun k=>Sum.inr (Sum.inl k)) ∪
+      S.optional.image (fun k=>Sum.inr (Sum.inr k)))
+ 
+-variable (S:ActualFiniteGasSelection (Seed:=Seed)(K:=K)(Optional:=Optional))
++variable (S:ActualFiniteGasSelection (Seed:=Seed) (K:=K) (Optional:=Optional))
+ abbrev ActualSelectedGasKey:= {k // k∈actualGasSelectedBank S}
+ variable (D:ActualSelectedGasKey S→ActualOutputDecoratedRead N M)
+ 
+@@ -230,12 +230,12 @@
+ geometric half of Lemma 11.1. Actual cross-family selection compatibility
+ (K original overlap/variants/seed owner eligibility) is checked before
+ this step, not inferred from numeric factor values. -/
+-def actualDirectClass {C:Type*}(p:ActualSelectedGasKey S→C)(c:C):
++def actualDirectClass {C : Type}(p:ActualSelectedGasKey S→C)(c:C):
+     Finset (ActualSelectedGasKey S):=by
+   classical
+   exact Finset.univ.filter (fun i=>p i=c)
+ 
+-theorem actualDirectGasReachability {C:Type*}(p:ActualSelectedGasKey S→C)
++theorem actualDirectGasReachability {C : Type}(p:ActualSelectedGasKey S→C)
+     (hConn:∀i j,p i=p j→(actualProjectedDecoratedComponents N M L cutN D).Reachable i j)
+     (hDisj:∀c d,c≠d→Disjoint
+       (actualSelectedGasComponentSupport N M L cutN S D (actualDirectClass S p c))
+@@ -253,7 +253,7 @@
+     (Finset.mem_biUnion.mpr ⟨i,by simp [actualDirectClass,hi],hsi⟩)
+     (Finset.mem_biUnion.mpr ⟨j,by simp [actualDirectClass,hj],hsj⟩)
+ 
+-theorem actualDirectGasClass_eq {C:Type*}(p:ActualSelectedGasKey S→C)
++theorem actualDirectGasClass_eq {C : Type}(p:ActualSelectedGasKey S→C)
+     (hp:∀i j,p i=p j↔(actualProjectedDecoratedComponents N M L cutN D).Reachable i j)
+     (i:ActualSelectedGasKey S):
+     actualDirectClass S p (p i)=actualSelectedGasComponent N M L cutN S D i:=by
+
+--- ActualLemma11LocalWindowCompletion432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualLemma11LocalWindowCompletion432.lean	2026-12-31 15:12:39.767919478 +0800
+@@ -11,7 +11,7 @@
+ open Matrix
+ open scoped BigOperators
+ 
+-variable {I G R:Type*}[DecidableEq G][Fintype R]
++variable {I G R : Type}[DecidableEq G][Fintype R]
+ 
+ /-- One literal window bank and physical rows from two outside
+ completions. Require equal local projections/rows only where the
+@@ -76,7 +76,7 @@
+     simp only [Windows.cov,Matrix.of_apply]
+     rw [hEntry i (loc j),hEntry j (loc i)]
+   · funext i
+-    simp only [Windows.mean,hCol i,hSource i]
++    unfold Windows.mean; rw [hCol i, hSource i]
+ 
+ /-- Physical local completion theorem on actual selected used fibers:
+ the caller obtains patch/loc equality and active-mask equality from
+
+--- ActualLemma11PhysicalSeedFlagsAndKIncidence432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualLemma11PhysicalSeedFlagsAndKIncidence432.lean	2026-12-31 15:07:08.015115470 +0800
+@@ -13,10 +13,10 @@
+   XuGap.ActualPhysicalRowPriceBinding851 XuGap.ActualNativeCurvatureChord851
+   XuGap.ActualFiniteSU2OverlapU01 XuGap.ActualOutputBadMagnitudeCoverage851
+ open scoped BigOperators
+-variable {F B C K:Type*}[Fintype F][Fintype B][Fintype C][Fintype K]
++variable {F B C K : Type}[Fintype F][Fintype B][Fintype C][Fintype K]
+   [DecidableEq F][DecidableEq B][DecidableEq C]
+ variable {n m:ℕ}[NeZero n][NeZero m]
+-variable (X:Input (n:=n)(m:=m)(F:=F)(B:=B)(C:=C)(K:=K))
++variable (X:Input (n:=n) (m:=m) (F:=F) (B:=B) (C:=C) (K:=K))
+ 
+ /-- Actual four physical fine sites BEFORE hard2/ordinary projection. -/
+ def actualOriginalFineFaceIncident (p:F):Finset (NativeSite n):=
+@@ -64,7 +64,7 @@
+     (fun p hp=>(Finset.prod_ne_zero_iff.mp hIntact) p
+       (Finset.mem_sdiff.mpr ⟨Finset.mem_univ _,hp⟩)) XK DK hK x hx
+ 
+-variable (N M:ℕ+)(L:ℕ)(cutN:Paper.Lattice N)
++variable {M:ℕ+}(N:ℕ+)(L:ℕ)(cutN:Paper.Lattice N)
+ local instance : PseudoMetricSpace (NativeSite M.val):=nativeCoarseMetric M.val
+ 
+ variable (Sf:Finset F)(Sn:Finset B)(Bad:Finset (NativeSite M.val))
+@@ -92,7 +92,7 @@
+ 
+ /-- Literal B decorated output geometry retains its complete 500r
+ owner halo, adding it before component graph/overlap. -/
+-def actualBDecorate (owner:ActualFlagSeedOwner Sf Sn Bad sites r)
++def actualBDecorate (N M : ℕ+) (Sf : Finset F) (Sn : Finset B) (Bad : Finset (NativeSite M.val)) (sites : ActualFlagSeed Sf Sn Bad → Finset (NativeSite M.val)) (r : ℝ) (owner : ActualFlagSeedOwner Sf Sn Bad sites r)
+     (D:ActualOutputDecoratedRead N M):ActualOutputDecoratedRead N M:=
+   {D with output:=D.output∪actualBFullHalo Sf Sn Bad sites r owner}
+ 
+@@ -167,12 +167,12 @@
+   simp [s]
+ 
+ section PhysicalFlags
+-variable {KLabel Optional:Type*}[DecidableEq KLabel][DecidableEq Optional]
++variable {KLabel Optional : Type}[DecidableEq KLabel][DecidableEq Optional]
+ local instance : DecidableEq (ActualFlagSeedOwner Sf Sn Bad sites r):=Classical.decEq _
+ 
+ def actualBPhysicalSelection (incoming:Finset KLabel)(optional:Finset Optional):
+     ActualFiniteGasSelection (Seed:=ActualFlagSeedOwner Sf Sn Bad sites r)
+-      (K:=KLabel)(Optional:=Optional) where
++      (K:=KLabel) (Optional:=Optional) where
+   mandatorySeed:=actualRequiredBOwnerBank Sf Sn Bad sites r
+   incomingK:=incoming
+   optional:=optional
+@@ -183,8 +183,8 @@
+ /-- Literal complete projected graph inserts the entire actual B halo
+ on each required owner, leaving all actual K/optional read records
+ unchanged. -/
+-def actualBPhysicalDecoratedRead
+-    (D:ActualBPhysicalKey Sf Sn Bad sites r incoming optional→ActualOutputDecoratedRead N M)
++def actualBPhysicalDecoratedRead (N M : ℕ+) (Sf : Finset F) (Sn : Finset B) (Bad : Finset (NativeSite M.val)) (sites : ActualFlagSeed Sf Sn Bad → Finset (NativeSite M.val)) (r : ℝ) (incoming : Finset KLabel) (optional : Finset Optional)
++    (D : ActualBPhysicalKey Sf Sn Bad sites r incoming optional → ActualOutputDecoratedRead N M)
+     (i:ActualBPhysicalKey Sf Sn Bad sites r incoming optional):ActualOutputDecoratedRead N M:=
+   match i.1 with
+   | .inl owner=>actualBDecorate N M Sf Sn Bad sites r owner (D i)
+
+--- ActualLemma11ReferenceComponentArrays432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualLemma11ReferenceComponentArrays432.lean	2026-12-31 15:27:24.809441198 +0800
+@@ -12,7 +12,7 @@
+ must be bound separately, not appended as individual product factors. -/
+ noncomputable section
+ namespace Step17Source.Occupied.HardTwo
+-open XuGap.ActualGeneratedSeedGeometry851
++open XuGap.ActualGeneratedSeedGeometry851 XuGap.Sprint19 XuGap.MagneticGrid
+ open MeasureTheory
+ open scoped BigOperators
+ variable (N M:ℕ+)(L:ℕ)(cutN:Paper.Lattice N)
+@@ -35,8 +35,8 @@
+   | .inr (.frame y)=>y
+   | .inr (.connector y _)=>y
+ 
+-variable {Seed K Optional:Type*}[DecidableEq Seed][DecidableEq K][DecidableEq Optional]
+-variable (S:ActualFiniteGasSelection (Seed:=Seed)(K:=K)(Optional:=Optional))
++variable {Seed K Optional : Type}[DecidableEq Seed][DecidableEq K][DecidableEq Optional]
++variable (S:ActualFiniteGasSelection (Seed:=Seed) (K:=K) (Optional:=Optional))
+ variable (D:ActualSelectedGasKey S→ActualOutputDecoratedRead N M)
+ variable (read:ActualSelectedGasKey S→Finset (ActualReferenceKey N M))
+ 
+@@ -76,7 +76,7 @@
+     (hRead _ _ (actualReferenceOccurrence_mem N M S read k)) (hRead v _ hv)
+ 
+ section ProductMeasure
+-variable {C:Type*}[Fintype C]
++variable {C : Type}[Fintype C]
+ variable {Fib:C→Type*}[∀c,Fintype (Fib c)]
+ variable (X:∀c,Fib c→Type*)[∀c i,MeasurableSpace (X c i)]
+ variable (μ:∀c i,Measure (X c i))[∀c i,SigmaFinite (μ c i)]
+@@ -121,7 +121,8 @@
+ end ProductMeasure
+ 
+ section ActualGaussianIntegral
+-variable {I G R:Type*}[Fintype I][DecidableEq I][Fintype G][DecidableEq G][Fintype R]
++local instance : DecidableEq (ActualPhysicalComponent N M L cutN S D) := Classical.decEq _
++variable {I G R : Type}[Fintype I][DecidableEq I][Fintype G][DecidableEq G][Fintype R]
+ variable (site:G→FSite N)(zread:ActualSelectedGasKey S→Finset I)
+ 
+ /-- Each actual local even coefficient function is evaluated on its
+@@ -154,27 +155,39 @@
+     change actualComplexDensity Cov⁻¹ b z*_ = _
+     rw [actualComplexDensity,actualPhysicalUsedGaussianDensity N M L cutN S D site zread w A hW hCov b hb z]
+     rw [←Finset.prod_mul_distrib]
+-    rfl
++    apply Finset.prod_congr rfl
++    intro c _
++    dsimp only [localF, actualComplexDensity]
++    convert rfl
+   simp_rw [he]
+   have hp:=volume_measurePreserving_piCongrLeft (fun _ : U=>ℝ) e
+   rw [←hp.integral_comp']
+-  exact actualComponentReferenceIntegral (fun _ _=>ℝ) (fun _ _=>volume) localF
++  have hcomp : ∀ x : (j : Σ c, {i : U // p i = c}) → ℝ,
++      (∏ c, localF c (fun i => MeasurableEquiv.piCongrLeft (fun _ : U => ℝ) e x i.1)) =
++      ∏ c, localF c (fun i => x ⟨c, i⟩) := by
++    intro x; apply Finset.prod_congr rfl; intro c _; congr 1; funext i
++    have h1 := Equiv.piCongrLeft_apply_apply (fun _ : U => ℝ) e x ⟨c, i⟩
++    exact h1
++  simp_rw [hcomp]
++  exact actualComponentReferenceIntegral (Fib := fun c => {i : U // p i = c}) (fun _ _=>ℝ) (fun _ _=>volume) localF
+ 
+ end ActualGaussianIntegral
+ 
+ section ActualReferenceMeasure
+-variable (TagValue:ActualReferenceTag M→Type*)[∀t,MeasurableSpace (TagValue t)]
++variable (TagValue:ActualReferenceTag M→Type)[∀t,MeasurableSpace (TagValue t)]
+ variable (tagLaw:∀t,Measure (TagValue t))[∀t,IsProbabilityMeasure (tagLaw t)]
+ 
+ /-- Actual frozen group value and true selected reference tag alphabet.
+ The tag law is pre-eligibility normalized; actual likelihood remains
+ inside component factor, not in this reference product. -/
+-def actualReferenceValue (k:ActualReferenceKey N M):Type*:=match k with
++def actualReferenceValue (k:ActualReferenceKey N M):Type:=match k with
+   | .inl _=>Paper.SU2
+   | .inr t=>TagValue t
+ 
+ instance (k:ActualReferenceKey N M):MeasurableSpace (actualReferenceValue N M TagValue k):=by
+-  cases k <;> exact inferInstanceAs (MeasurableSpace _)
++  cases k
++  · exact inferInstanceAs (MeasurableSpace Paper.SU2)
++  · exact inferInstanceAs (MeasurableSpace (TagValue _))
+ 
+ def actualReferenceMeasure (k:ActualReferenceKey N M):
+     Measure (actualReferenceValue N M TagValue k):=match k with
+@@ -183,11 +196,13 @@
+ 
+ instance (k:ActualReferenceKey N M):IsProbabilityMeasure
+     (actualReferenceMeasure N M TagValue tagLaw k):=by
+-  cases k <;> exact inferInstanceAs (IsProbabilityMeasure _)
++  cases k
++  · exact inferInstanceAs (IsProbabilityMeasure Paper.haar)
++  · exact inferInstanceAs (IsProbabilityMeasure (tagLaw _))
+ 
+ abbrev UsedRef:=actualUsedReferenceKeys N M S read
+ 
+-def actualUsedReferenceValue (k:UsedRef N M S read):Type*:=actualReferenceValue N M TagValue k.1
++def actualUsedReferenceValue (k:UsedRef N M S read):Type:=actualReferenceValue N M TagValue k.1
+ instance (k:UsedRef N M S read):MeasurableSpace (actualUsedReferenceValue N M S read TagValue k):=
+   inferInstanceAs (MeasurableSpace (actualReferenceValue N M TagValue k.1))
+ def actualUsedReferenceMeasure (k:UsedRef N M S read):
+@@ -220,7 +235,12 @@
+   have hp:=measurePreserving_piCongrLeft (α:=X) μ e
+   change (∫x,g x ∂Measure.pi μ)=_
+   rw [←hp.integral_comp' g]
+-  exact actualComponentReferenceIntegral (fun _ i=>X i.1) (fun _ i=>μ i.1) f
++  have hcomp : ∀ x : (j : Σ c, {i : UsedRef N M S read // p i = c}) → X (e j),
++      g (MeasurableEquiv.piCongrLeft X e x) = ∏ c, f c (fun i => x ⟨c, i⟩) := by
++    intro x; apply Finset.prod_congr rfl; intro c _; congr 1; funext i
++    exact Equiv.piCongrLeft_apply_apply X e x ⟨c, i⟩
++  simp_rw [hcomp]
++  exact actualComponentReferenceIntegral (Fib := fun c => {i : UsedRef N M S read // p i = c}) (fun _ i => X i.1) (fun _ i => μ i.1) f
+ 
+ /-- Unused literal reference keys integrate to one by THEIR actual
+ pre-eligibility reference product. This is not a statement about
+
+--- ActualLemma11SameLawComponentFactor432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualLemma11SameLawComponentFactor432.lean	2026-12-31 15:37:56.231937225 +0800
+@@ -12,14 +12,14 @@
+ open Matrix MeasureTheory
+ open scoped Matrix BigOperators
+ variable (N M:ℕ+)(L:ℕ)(cutN:Paper.Lattice N)
+-variable {Seed K Optional I G R:Type*}
++variable {Seed K Optional I G R : Type}
+   [DecidableEq Seed][DecidableEq K][DecidableEq Optional]
+   [Fintype I][DecidableEq I][Fintype G][DecidableEq G][Fintype R]
+-variable (S:ActualFiniteGasSelection (Seed:=Seed)(K:=K)(Optional:=Optional))
++variable (S:ActualFiniteGasSelection (Seed:=Seed) (K:=K) (Optional:=Optional))
+ variable (D:ActualSelectedGasKey S→ActualOutputDecoratedRead N M)
+ variable (site:G→FSite N)(zread:ActualSelectedGasKey S→Finset I)
+ variable (read:ActualSelectedGasKey S→Finset (ActualReferenceKey N M))
+-variable (TagValue:ActualReferenceTag M→Type*)[∀t,MeasurableSpace (TagValue t)]
++variable (TagValue:ActualReferenceTag M→Type)[∀t,MeasurableSpace (TagValue t)]
+ 
+ abbrev ActualComp:=ActualPhysicalComponent N M L cutN S D
+ abbrev ActualUsedZ:=actualSelectedUsedCoordinates zread
+@@ -43,6 +43,7 @@
+ variable (hW:∀v i,i∈zread v→∀g,g∈w.patch i→site g∈(D v).fine.windowReads)
+ variable (hR:∀v k,k∈read v→actualReferenceAnchor N M L cutN k∈projectedDecoratedSupport N M L cutN (D v))
+ 
++omit [Fintype I] [(t : ActualReferenceTag M) → MeasurableSpace (TagValue t)] in
+ /-- Original selected vertex Gaussian used index -> common used bank. -/
+ def actualVertexUsedZ (v:ActualSelectedGasKey S)(i:zread v):ActualUsedZ S zread:=
+   ⟨i.1,Finset.mem_biUnion.mpr ⟨v,Finset.mem_univ _,i.2⟩⟩
+@@ -89,6 +90,7 @@
+     (fun i=>z (actualVertexZFiber N M L cutN S D site zread w hW c v i))
+     (fun i=>ref (actualVertexRFiber N M L cutN S D read hR c v i))
+ 
++omit [Fintype I] [(t : ActualReferenceTag M) → MeasurableSpace (TagValue t)] in
+ /-- Exact graph-derived full/local factor identity, preserving one
+ literal selected vertex per occurrence. Actual Gaussian and reference
+ splitting can now consume these SAME local factor functions. -/
+@@ -121,6 +123,7 @@
+   classical
+   exact fun i=>if h:actualReferenceComponent N M L cutN S D read i=c then ref ⟨i,h⟩ else base i
+ 
++omit [(t : ActualReferenceTag M) → MeasurableSpace (TagValue t)] in
+ theorem actualCompleteReferenceFiber_live
+     (base:∀i:ActualUsedR N M S read,actualUsedReferenceValue N M S read TagValue i)
+     (c:ActualComp N M L cutN S D)
+
+--- ActualLemma11StableRawSeedOwner432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualLemma11StableRawSeedOwner432.lean	2026-12-31 15:07:38.264191755 +0800
+@@ -9,11 +9,11 @@
+ open XuGap.ActualChosenSeedSector851 XuGap.ActualGeneratedSeedGeometry851
+   XuGap.ActualSeedOwnerCardinality851 XuGap.NativeSchwartz
+ open scoped BigOperators
+-variable {F B:Type*}[DecidableEq F][DecidableEq B]
++variable {F B : Type}[DecidableEq F][DecidableEq B]
+ variable (m:ℕ)[NeZero m]
+ local instance : PseudoMetricSpace (NativeSite m):=nativeCoarseMetric m
+ 
+-abbrev ActualRawSeed (F B:Type*)(m:ℕ):=F⊕(B⊕NativeSite m)
++abbrev ActualRawSeed (F B : Type) (m : ℕ):=F⊕(B⊕NativeSite m)
+ variable (Sf:Finset F)(Sn:Finset B)(Bad:Finset (NativeSite m))
+ abbrev ActualSelectedRawSeed:=actualChosenSeeds Sf Sn Bad
+ variable (rawSites:ActualRawSeed F B m→Finset (NativeSite m))(r:ℝ)
+@@ -66,12 +66,12 @@
+ /-- Direct local B member-set class, viewed in the assembled literal
+ selected seed bank. The owner p encodes each actual local raw member
+ set; graph connectivity inside classes is checked on local halos. -/
+-def actualDirectBID {C:Type*}(p:ActualSelectedRawSeed m Sf Sn Bad→C)(c:C):
++def actualDirectBID {C : Type}(p:ActualSelectedRawSeed m Sf Sn Bad→C)(c:C):
+     Finset (ActualRawSeed F B m):=by
+   classical
+   exact (Finset.univ.filter (fun s=>p s=c)).image Subtype.val
+ 
+-def actualDirectBHalo {C:Type*}(p:ActualSelectedRawSeed m Sf Sn Bad→C)(c:C):
++def actualDirectBHalo {C : Type}(p:ActualSelectedRawSeed m Sf Sn Bad→C)(c:C):
+     Finset (NativeSite m):=
+   (actualDirectBID m Sf Sn Bad p c).biUnion (actualRawSeedHalo m rawSites r)
+ 
+@@ -79,7 +79,7 @@
+ actual assembled seed union. No subtraction of old owner halos.
+ The actual graph in local connectivity is the literal H500 graph;
+ an inclusion of local raw vertices preserves adjacency. -/
+-theorem actualDirectBReachability {C:Type*}(p:ActualSelectedRawSeed m Sf Sn Bad→C)
++theorem actualDirectBReachability {C : Type}(p:ActualSelectedRawSeed m Sf Sn Bad→C)
+     (hConn:∀i j,p i=p j→
+       (XuGap.mixedPackingGraph944 (originalFullSeedHalo851
+         (actualRawSelectedSites m Sf Sn Bad rawSites) r)).Reachable i j)
+@@ -102,7 +102,7 @@
+ 
+ /-- A local B raw seed ID equals the full owner raw seed ID exactly,
+ even though the local/full quotient objects have different carriers. -/
+-theorem actualDirectBID_eq_owner {C:Type*}(p:ActualSelectedRawSeed m Sf Sn Bad→C)
++theorem actualDirectBID_eq_owner {C : Type}(p:ActualSelectedRawSeed m Sf Sn Bad→C)
+     (hp:∀i j,p i=p j↔(XuGap.mixedPackingGraph944 (originalFullSeedHalo851
+         (actualRawSelectedSites m Sf Sn Bad rawSites) r)).Reachable i j)
+     (i:ActualSelectedRawSeed m Sf Sn Bad):
+
+--- ActualLemma11UsedComponentGaussian432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualLemma11UsedComponentGaussian432.lean	2026-12-31 15:11:35.652638210 +0800
+@@ -1,5 +1,5 @@
+ import ActualLemma11OptionalVariantExpansion432
+-import XuGap.OriginalMarkedComplexMarginal944
++import OriginalActualFullIncidentNativeCombined432
+ import Mathlib.LinearAlgebra.Matrix.Block
+ 
+ /-! Literal all-component used-coordinate Gaussian density of original
+@@ -14,7 +14,7 @@
+ open scoped Matrix BigOperators
+ 
+ section FiniteDensity
+-variable {I C:Type*}[Fintype I][DecidableEq I][Fintype C][DecidableEq C]
++variable {I C : Type}[Fintype I][DecidableEq I][Fintype C][DecidableEq C]
+ 
+ /-- Actual complex partition including its phase (not just modulus).
+ Exact diagonal whitening on the same real positive precision and
+@@ -29,6 +29,7 @@
+     rw [originalRealQuadraticCongr944,hq,←diagonal_one,originalRealQuadraticDiagonal944]
+     simp
+   let f:=fun z:I→ℝ=>Complex.exp (-b*(originalRealQuadratic944 Q z:ℂ)/2)
++  have hqmeas:=originalRealQuadraticMeas944 Q
+   have hf:StronglyMeasurable f:=by dsimp [f]; exact (by fun_prop : Measurable
+     (fun z=>Complex.exp (-b*(originalRealQuadratic944 Q z:ℂ)/2))).stronglyMeasurable
+   have hform:∀z,f (M.toLin' z)=Complex.exp (∑i,-(b/2)*(z i:ℂ)^2):=by
+@@ -66,7 +67,7 @@
+ fibers, proved by block multiplication on the canonical sigma-fiber
+ bijection. No per-component covariance supplied independently. -/
+ theorem actualUsedPrecisionFibers (p:I→C)(Cov:Matrix I I ℝ)(hCov:Cov.PosDef)
+-    (hcross:∀i j,p i≠p j→Cov i j=0):
++    (hcross:∀i j,p i≠p j→ Cov i j=0):
+     ∀i j,(Cov⁻¹) i j=
+       if h:p i=p j then ((Cov.toSquareBlock p (p i))⁻¹)
+         ⟨i,rfl⟩ ⟨j,h.symm⟩ else 0:=by
+@@ -80,7 +81,7 @@
+     ext ⟨c,i⟩ ⟨d,j⟩
+     by_cases h:c=d
+     · subst d
+-      simp [B,e,Matrix.toSquareBlock_def,Matrix.blockDiagonal'_apply_eq]
++      simp [B,e,Matrix.toSquareBlock_def,Matrix.blockDiagonal'_apply_eq]; rfl
+     · rw [Matrix.blockDiagonal'_apply_ne B i j h]
+       exact hcross i.1 j.1 (by simpa [i.2,j.2] using h)
+   have hinv:(Cov.submatrix e e)⁻¹=blockDiagonal' (fun c=>(B c)⁻¹):=by
+@@ -93,9 +94,11 @@
+   rw [Matrix.inv_submatrix_equiv] at hinv
+   intro i j
+   have h:=congrFun (congrFun hinv ⟨p i,⟨i,rfl⟩⟩) ⟨p j,⟨j,rfl⟩⟩
+-  by_cases he:p i=p j
+-  · simpa [e,B,Matrix.blockDiagonal'_apply,he] using h
+-  · simpa [e,B,Matrix.blockDiagonal'_apply,he] using h
++  have hcast : ∀ (c d : C) (hcd : c = d) (x : Fib d), cast (congrArg Fib hcd.symm) x = ⟨x.1, x.2.trans hcd.symm⟩ := by rintro c _ rfl x; rfl
++  change (Cov⁻¹) i j = blockDiagonal' (fun c => (B c)⁻¹) ⟨p i, ⟨i, rfl⟩⟩ ⟨p j, ⟨j, rfl⟩⟩ at h
++  by_cases he : p i = p j
++  · rw [dif_pos he, h, Matrix.blockDiagonal'_apply]; dsimp only; rw [dif_pos he, hcast (p i) (p j) he ⟨j, rfl⟩]
++  · rw [dif_neg he, h, Matrix.blockDiagonal'_apply_ne _ _ _ he]
+ 
+ /-- Full block determinant and complex partition product, including
+ empty fibers (det=1, dimension=0). This is finite block induction
+@@ -150,7 +153,7 @@
+ /-- Full normalized complex density on same used numeric coordinates,
+ without any arbitrary independent normalized Gaussian factors. -/
+ theorem actualComplexDensityFiberProduct (p:I→C)(Cov:Matrix I I ℝ)
+-    (hCov:Cov.PosDef)(hcross:∀i j,p i≠p j→Cov i j=0)
++    (hCov:Cov.PosDef)(hcross:∀i j,p i≠p j→ Cov i j=0)
+     (b:ℂ)(hb:0<b.re)(z:I→ℝ):
+     (Complex.exp (-b*(originalRealQuadratic944 Cov⁻¹ z:ℂ)/2)/
+       originalComplexPartition944 Cov⁻¹ b)=
+@@ -164,8 +167,9 @@
+     rw [hprec i j,dif_neg h]
+   have hblock:∀c,(Cov⁻¹).toSquareBlock p c=(Cov.toSquareBlock p c)⁻¹:=by
+     intro c
+-    ext i j
+-    simp [Matrix.toSquareBlock_def,hprec,i.2,j.2]
++    ext ⟨i, hi⟩ ⟨j, hj⟩
++    subst hi
++    simp [Matrix.toSquareBlock_def, hprec, hj]
+   rw [actualComplexPartitionFiberProduct p Cov⁻¹ hCov.inv hcrossQ b hb,
+     actualRealQuadraticFiberSum p Cov⁻¹ hcrossQ z]
+   simp_rw [hblock]
+@@ -173,16 +177,15 @@
+   rw [Finset.prod_div_distrib,←Complex.exp_sum]
+   congr 2
+   rw [Finset.mul_sum,Finset.sum_div]
+-  exact Finset.sum_congr rfl (fun i _=>by ring)
+ 
+ end FiniteDensity
+ 
+ section ActualPhysical
+ variable (N M:ℕ+)(L:ℕ)(cutN:Paper.Lattice N)
+-variable {Seed K Optional I G R:Type*}
++variable {Seed K Optional I G R : Type}
+   [DecidableEq Seed][DecidableEq K][DecidableEq Optional]
+   [DecidableEq I][DecidableEq G][Fintype I][Fintype G][Fintype R]
+-variable (S:ActualFiniteGasSelection (Seed:=Seed)(K:=K)(Optional:=Optional))
++variable (S:ActualFiniteGasSelection (Seed:=Seed) (K:=K) (Optional:=Optional))
+ variable (D:ActualSelectedGasKey S→ActualOutputDecoratedRead N M)
+ variable (site:G→FSite N)(zread:ActualSelectedGasKey S→Finset I)
+ 
+@@ -198,7 +201,7 @@
+   constructor
+   · intro h
+     have hv:=actualSelectedGasComponent_self N M L cutN S D u
+-    have he:=congrArg Subtype.val h
++    have he : actualSelectedGasComponent N M L cutN S D v = actualSelectedGasComponent N M L cutN S D u := congrArg Subtype.val h
+     exact (actualSelectedGasComponent_mem N M L cutN S D v u).mp (he.symm ▸ hv)
+   · intro h
+     apply Subtype.ext
+
+--- ActualLemma11UsedMarginalExtraction432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualLemma11UsedMarginalExtraction432.lean	2026-12-31 15:22:40.323308383 +0800
+@@ -9,10 +9,10 @@
+ open XuGap XuGap.Sprint19 XuGap.MagneticGrid XuGap.ActualGeneratedSeedGeometry851
+ open scoped Matrix BigOperators
+ open Matrix MeasureTheory
+-variable {I G R:Type*}[Fintype I][DecidableEq I][DecidableEq G][Fintype R]
++variable {I G R : Type}[Fintype I][DecidableEq I][DecidableEq G][Fintype R]
+ 
+ /-- Original normalized density on the same selected numerical precision. -/
+-def actualComplexDensity {J:Type*}[Fintype J][DecidableEq J]
++def actualComplexDensity {J : Type}[Fintype J][DecidableEq J]
+     (Q:Matrix J J ℝ)(b:ℂ)(z:J→ℝ):ℂ:=
+   Complex.exp (-b*(originalRealQuadratic944 Q z:ℂ)/2)/originalComplexPartition944 Q b
+ 
+@@ -21,7 +21,7 @@
+ def actualUsedUnusedEquiv (U:Finset I):({i:I // i∈U}⊕{i:I // i∉U})≃I:=
+   Equiv.sumCompl (fun i:I=>i∈U)
+ 
+-theorem actualComplexDensityReindex {J:Type*}[Fintype J][DecidableEq J]
++theorem actualComplexDensityReindex {J : Type}[Fintype J][DecidableEq J]
+     (Q:Matrix I I ℝ)(hQ:Q.PosDef)(e:J≃I)(b:ℂ)(hb:0<b.re)(z:J→ℝ):
+     actualComplexDensity Q b (z∘e.symm)=
+       actualComplexDensity (Q.submatrix e e) b z:=by
+@@ -68,22 +68,24 @@
+     rw [←h21,fromBlocks_toBlocks]
+   have hSchur:=originalComplexMarginalNormalized944 Q.toBlocks₁₁ Q.toBlocks₁₂ Q.toBlocks₂₂
+     hD Cov (hB ▸ hQ) (hB ▸ hmul) b hb x
+-  simp_rw [actualComplexDensityReindex (w.cov A)⁻¹ hCov.inv e b hb]
+-  change (∫y,actualComplexDensity Q b (Sum.elim x y))=_
+-  rw [actualComplexDensity,hB]
+-  rw [hSchur,hU]
+-  rfl
++  have hre : ∀ y, actualComplexDensity (w.cov A)⁻¹ b (Sum.elim x y ∘ e.symm) = actualComplexDensity Q b (Sum.elim x y) :=
++    fun y => actualComplexDensityReindex (w.cov A)⁻¹ hCov.inv e b hb (Sum.elim x y)
++  change (∫ y, actualComplexDensity (w.cov A)⁻¹ b (Sum.elim x y ∘ e.symm)) = _
++  simp_rw [hre]
++  simp_rw [actualComplexDensity]
++  rw [hB, hSchur, hU]
+ 
+ section FirstPhysical
+ variable (N M:ℕ+)(L:ℕ)(cutN:Paper.Lattice N)
+ local instance : PseudoMetricSpace (NativeSite M.val):=nativeCoarseMetric M.val
+-variable {Seed K Optional SSeed R':Type*}
++variable {Seed K Optional SSeed R' : Type}
+   [DecidableEq Seed][DecidableEq K][DecidableEq Optional][Fintype SSeed][Fintype R']
+-variable (S:ActualFiniteGasSelection (Seed:=Seed)(K:=K)(Optional:=Optional))
++variable (S:ActualFiniteGasSelection (Seed:=Seed) (K:=K) (Optional:=Optional))
+ variable (D:ActualSelectedGasKey S→ActualOutputDecoratedRead N M)
+ variable (sites:SSeed→Finset (NativeSite M.val))(r:ℝ)(tree:FineLink N→Bool)(radius:ℕ)
+ 
+ abbrev FirstFullI:=ActiveCol N M L sites cutN r tree
++local instance : DecidableEq (FirstFullI N M L cutN sites r tree) := Classical.decEq _
+ variable (zread:ActualSelectedGasKey S→Finset (FirstFullI N M L cutN sites r tree))
+ 
+ /-- Literal first physical FineCol site map g.1.1 (both hard half
+
+--- ActualOccupiedComponentLiteralOccurrenceRoster432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualOccupiedComponentLiteralOccurrenceRoster432.lean	2026-12-31 15:38:17.683701588 +0800
+@@ -14,19 +14,20 @@
+ open XuGap.ActualGeneratedSeedGeometry851
+ open scoped BigOperators
+ 
+-variable {E Seed K Optional Label:Type*}[Fintype E][DecidableEq E]
++variable {E Seed K Optional Label : Type}[Fintype E][DecidableEq E]
+   [DecidableEq Seed][DecidableEq K][DecidableEq Optional][DecidableEq Label]
+-variable (mult:E→ℕ)
+ variable (N M:ℕ+)(L:ℕ)(cutN:Paper.Lattice N)
++variable (mult:E→ℕ)
+ variable (Bset:Finset Seed)(Kset:Finset K)(O:Finset Optional)
+-local notation "S" => actualOccupiedSelectedBank mult Bset Kset O
+-local notation "Key" => ActualSelectedGasKey S
+-variable (D:Key→ActualOutputDecoratedRead N M)
+-local notation "Comp" => ActualPhysicalComponent N M L cutN S D
+-variable (c:Comp)
++local notation "S" => OccupiedS mult Bset Kset O
++local notation "Key" => OccupiedKey mult Bset Kset O
++variable (D : OccupiedKey mult Bset Kset O → ActualOutputDecoratedRead N M)
++local notation "Comp" => OccupiedComp N M L cutN mult Bset Kset O D
++variable (c : OccupiedComp N M L cutN mult Bset Kset O D)
+ 
+ abbrev ActualOldComponentPosition:=Fin c.1.card
+ 
++omit [DecidableEq Label] in
+ /-- Bijection with ALL members of the actual finite component. -/
+ def actualOldComponentPositionEquiv : c.1 ≃ ActualOldComponentPosition N M L cutN mult Bset Kset O D c :=
+   (Fintype.equivFin c.1).trans (finCongr (Fintype.card_coe c.1))
+@@ -93,7 +94,7 @@
+ not optional branch answers or output log copies. -/
+ def actualOldExponentialPositions (e:E):
+     Finset (ActualOldComponentPosition N M L cutN mult Bset Kset O D c):=
+-  Finset.univ.filter fun i=>∃ j:Fin(mult e),
++  Finset.univ.filter fun i=>∃ j:Fin (mult e),
+     actualOldComponentKey N M L cutN mult Bset Kset O D c i=
+       actualIncomingCopyKey mult Bset Kset O e j
+ 
+@@ -102,8 +103,8 @@
+       (actualOldExponentialPositions N M L cutN mult Bset Kset O D c f):=by
+   apply Finset.disjoint_left.mpr
+   intro i hi hj
+-  obtain ⟨a,ha⟩:∃a:Fin(mult e),_ :=(Finset.mem_filter.mp hi).2
+-  obtain ⟨b,hb⟩:∃b:Fin(mult f),_ :=(Finset.mem_filter.mp hj).2
++  obtain ⟨a,ha⟩:∃a:Fin (mult e),_ :=(Finset.mem_filter.mp hi).2
++  obtain ⟨b,hb⟩:∃b:Fin (mult f),_ :=(Finset.mem_filter.mp hj).2
+   have hh:=congrArg Subtype.val (ha.symm.trans hb)
+   simp only [actualIncomingCopyKey,Sum.inr.injEq,Sigma.mk.injEq] at hh
+   exact h hh.1
+@@ -113,47 +114,53 @@
+ No proof by simply identifying different local quotient universes. -/
+ def actualOldExponentialCopyEquiv (e:E):
+     actualOldExponentialPositions N M L cutN mult Bset Kset O D c e ≃
+-      {j:Fin(mult e)//actualPhysicalComponentOf N M L cutN S D
++      {j:Fin (mult e)//actualPhysicalComponentOf N M L cutN S D
+         (actualIncomingCopyKey mult Bset Kset O e j)=c}:=by
+   classical
+   let forward:∀i:actualOldExponentialPositions N M L cutN mult Bset Kset O D c e,
+-      {j:Fin(mult e)//actualPhysicalComponentOf N M L cutN S D
++      {j:Fin (mult e)//actualPhysicalComponentOf N M L cutN S D
+         (actualIncomingCopyKey mult Bset Kset O e j)=c}:=fun i=>
+-    let h:∃j:Fin(mult e),actualOldComponentKey N M L cutN mult Bset Kset O D c i.1=
++    let h:∃j:Fin (mult e),actualOldComponentKey N M L cutN mult Bset Kset O D c i.1=
+       actualIncomingCopyKey mult Bset Kset O e j:=(Finset.mem_filter.mp i.2).2
+     ⟨Classical.choose h,by
+       rw [←Classical.choose_spec h]
+       exact actualVertexMemberComponent N M L cutN S D c _
+         (actualOldComponentKey_mem N M L cutN mult Bset Kset O D c i.1)⟩
+-  let backward:∀j:{j:Fin(mult e)//actualPhysicalComponentOf N M L cutN S D
++  let backward:∀j:{j:Fin (mult e)//actualPhysicalComponentOf N M L cutN S D
+         (actualIncomingCopyKey mult Bset Kset O e j)=c},
+       actualOldExponentialPositions N M L cutN mult Bset Kset O D c e:=fun j=>
+     let key:=actualIncomingCopyKey mult Bset Kset O e j.1
+     have hk:key∈c.1:=by
+       rw [←j.2]
+       exact (actualSelectedGasComponent_mem N M L cutN S D key key).mpr
+-        (Relation.ReflTransGen.refl)
++        (SimpleGraph.Reachable.refl _)
+     let i:=actualOldComponentPositionEquiv N M L cutN mult Bset Kset O D c ⟨key,hk⟩
+-    ⟨i,Finset.mem_filter.mpr ⟨Finset.mem_univ _,j.1,by simp [i,actualOldComponentKey]⟩⟩
++    ⟨i,Finset.mem_filter.mpr ⟨Finset.mem_univ _,j.1,by simp [i,key,actualOldComponentKey]⟩⟩
+   refine ⟨forward,backward,?_,?_⟩
+   · intro i
+     apply Subtype.ext
+     apply actualOldComponentKey_injective N M L cutN mult Bset Kset O D c
+-    simp [backward,forward,actualOldComponentKey,Classical.choose_spec]
++    dsimp only [backward,forward,actualOldComponentKey]
++    rw [Equiv.symm_apply_apply]
++    exact (Classical.choose_spec (Finset.mem_filter.mp i.2).2).symm
+   · intro j
+     apply Subtype.ext
+     have hkey:actualIncomingCopyKey mult Bset Kset O e (forward (backward j)).1=
+         actualIncomingCopyKey mult Bset Kset O e j.1:=by
+-      simp [forward,backward,actualOldComponentKey,Classical.choose_spec]
++      dsimp only [forward,backward]
++      rw [← Classical.choose_spec (Finset.mem_filter.mp (backward j).2).2]
++      simp [backward,actualOldComponentKey]
+     have hh:=congrArg Subtype.val hkey
+     simpa [actualIncomingCopyKey] using hh
+ 
+ theorem actualOldExponentialCard (e:E):
+     (actualOldExponentialPositions N M L cutN mult Bset Kset O D c e).card=
+       actualIncomingCountAt N M L cutN mult Bset Kset O D e c:=by
++  classical
+   have hh:=Fintype.card_congr (actualOldExponentialCopyEquiv N M L cutN mult Bset Kset O D c e)
+-  rw [Fintype.card_coe] at hh
+-  simpa [actualIncomingCountAt,Fintype.card_subtype] using hh
++  rw [Fintype.card_coe,Fintype.card_subtype] at hh
++  unfold actualIncomingCountAt
++  convert hh
+ 
+ /-- Cast to the precise Fin domain of oldOccurrenceIDs in the
+ original actual selected term record. -/
+@@ -192,7 +199,7 @@
+   unfold actualFirstExponentGroup
+   rw [Finset.disjoint_map]
+   apply actualOldExponentialPositions_disjoint
+-  exact fun h=>ne_of_lt hij ((Fintype.equivFin E).symm.injective h)
++  exact fun h=>ne_of_lt hij (Fin.cast_injective _ ((Fintype.equivFin E).symm.injective h))
+ 
+ /-- One actual first incidence factorial per literal E, at the
+ physical component where all its copies belong. -/
+@@ -202,13 +209,13 @@
+     ∏e:E,( (actualIncomingCountAt N M L cutN mult Bset Kset O D e c).factorial:ℂ)⁻¹:=by
+   unfold actualFirstExponentialGroups
+   rw [List.map_ofFn,List.prod_ofFn]
+-  simp_rw [actualFirstExponentGroup_card]
++  simp only [Function.comp_apply, actualFirstExponentGroup_card]
+   exact Fintype.prod_equiv (Fintype.equivFin E).symm _ _ (fun _=>rfl)
+ 
+-/-- External subsets are existing previous-stage entry/physical
++/- External subsets are existing previous-stage entry/physical
+ mark assignments. We select exactly the component members with
+ nonempty labels, rather than equating mark count with label count. -/
+-variable (labels:Key→Finset Label)
++variable (labels : OccupiedKey mult Bset Kset O → Finset Label)
+ 
+ def actualOldMarkedPositions:
+     Finset (ActualOldComponentPosition N M L cutN mult Bset Kset O D c):=
+@@ -232,11 +239,13 @@
+   List.ofFn fun i=>labels (actualOldComponentKey N M L cutN mult Bset Kset O D c
+     (actualOldMarkedOccurrence N M L cutN mult Bset Kset O D c labels i))
+ 
++omit [DecidableEq Label] in
+ theorem actualOldMarkedInput_length:
+     (actualOldMarkedInput N M L cutN mult Bset Kset O D c labels).length=
+       (actualOldMarkedPositions N M L cutN mult Bset Kset O D c labels).card:=by
+   simp [actualOldMarkedInput]
+ 
++omit [DecidableEq Label] in
+ theorem actualOldMarkedInput_nonempty:
+     ∀I∈actualOldMarkedInput N M L cutN mult Bset Kset O D c labels,I.Nonempty:=by
+   intro I hI
+@@ -245,6 +254,7 @@
+   exact (Finset.mem_filter.mp
+     ((actualOldMarkedPositionEquiv N M L cutN mult Bset Kset O D c labels).symm i).2).2
+ 
++omit [DecidableEq Label] in
+ /-- Exact external square-zero legality is imposed on the actual
+ selected occurrences before Wick and before later products. This
+ proves the corresponding marked list legality, without assuming
+@@ -259,7 +269,7 @@
+   simp only [List.get_ofFn]
+   apply hLegal
+   intro h
+-  exact (ne_of_lt hij) ((actualOldMarkedOccurrence N M L cutN mult Bset Kset O D c labels).injective h)
++  exact (ne_of_lt hij) (Fin.cast_injective _ ((actualOldMarkedOccurrence N M L cutN mult Bset Kset O D c labels).injective h))
+ 
+ /-- The actual marked occurrence index, in the exact receipt's
+ Fin domains. This can be inserted in the original source record
+
+--- ActualOccupiedIncomingRegularCopies432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualOccupiedIncomingRegularCopies432.lean	2026-12-31 15:38:17.682701552 +0800
+@@ -10,28 +10,29 @@
+ namespace Step17Source.Occupied.HardTwo
+ open XuGap.ActualGeneratedSeedGeometry851
+ open scoped BigOperators
+-variable {E Seed K Optional:Type*}[Fintype E][DecidableEq E]
++variable {E Seed K Optional : Type}[Fintype E][DecidableEq E]
+   [DecidableEq Seed][DecidableEq K][DecidableEq Optional]
++variable (N M:ℕ+)(L:ℕ)(cutN:Paper.Lattice N)
+ variable (mult:E→ℕ)
+ 
+-abbrev ActualIncomingRegularCopy:=Σ e:E,Fin(mult e)
++abbrev ActualIncomingRegularCopy:=Σ e:E,Fin (mult e)
+ abbrev ActualOccupiedOptionalKey:=Optional⊕ActualIncomingRegularCopy mult
+ 
++omit [DecidableEq E] in
+ /-- Actual complete chosen multiplicity and ordinary optional keys.
+ Every incoming regular copy occurs exactly once in this fixed term. -/
+ def actualOccupiedSelectedBank (B:Finset Seed)(Kset:Finset K)(O:Finset Optional):
+-    ActualFiniteGasSelection (Seed:=Seed)(K:=K)(Optional:=ActualOccupiedOptionalKey (Optional:=Optional) mult) where
++    ActualFiniteGasSelection (Seed:=Seed) (K:=K) (Optional:=ActualOccupiedOptionalKey (Optional:=Optional) mult) where
+   mandatorySeed:=B
+   incomingK:=Kset
+   optional:=O.image Sum.inl ∪ Finset.univ.image Sum.inr
+ 
+-variable (N M:ℕ+)(L:ℕ)(cutN:Paper.Lattice N)
+ variable (Bset:Finset Seed)(Kset:Finset K)(O:Finset Optional)
+ abbrev OccupiedS:=actualOccupiedSelectedBank mult Bset Kset O
+ abbrev OccupiedKey:=ActualSelectedGasKey (OccupiedS mult Bset Kset O)
+ variable (D:OccupiedKey mult Bset Kset O→ActualOutputDecoratedRead N M)
+ 
+-def actualIncomingCopyKey (e:E)(i:Fin(mult e)):OccupiedKey mult Bset Kset O:=
++def actualIncomingCopyKey (e:E)(i:Fin (mult e)):OccupiedKey mult Bset Kset O:=
+   ⟨.inr (.inr (.inr ⟨e,i⟩)),by
+     classical
+     apply Finset.mem_union_right
+@@ -48,7 +49,7 @@
+     (anchor:E→NativeSite M.val)
+     (hAnchor:∀e i,anchor e∈projectedDecoratedSupport N M L cutN
+       (D (actualIncomingCopyKey mult Bset Kset O e i)))
+-    (e:E)(i j:Fin(mult e)):
++    (e:E)(i j:Fin (mult e)):
+     actualPhysicalComponentOf N M L cutN (OccupiedS mult Bset Kset O) D
+       (actualIncomingCopyKey mult Bset Kset O e i)=
+     actualPhysicalComponentOf N M L cutN (OccupiedS mult Bset Kset O) D
+@@ -57,10 +58,11 @@
+     (actualProjectedSharedRead_join N M L cutN D _ _ (anchor e) (hAnchor e i) (hAnchor e j))
+ 
+ abbrev OccupiedComp:=ActualPhysicalComponent N M L cutN (OccupiedS mult Bset Kset O) D
++local instance : DecidableEq (OccupiedComp N M L cutN mult Bset Kset O D) := Classical.decEq _
+ 
+ def actualIncomingCountAt (e:E)(c:OccupiedComp N M L cutN mult Bset Kset O D):ℕ:=by
+   classical
+-  exact (Finset.univ.filter (fun i:Fin(mult e)=>
++  exact (Finset.univ.filter (fun i:Fin (mult e)=>
+     actualPhysicalComponentOf N M L cutN (OccupiedS mult Bset Kset O) D
+       (actualIncomingCopyKey mult Bset Kset O e i)=c)).card
+ 
+@@ -70,20 +72,20 @@
+     (anchor:E→NativeSite M.val)
+     (hAnchor:∀e i,anchor e∈projectedDecoratedSupport N M L cutN
+       (D (actualIncomingCopyKey mult Bset Kset O e i)))
+-    (e:E)(hm:0<mult e)(c:OccupiedComp N M L cutN mult Bset Kset O D):
++    (e:E)(hm:0 < mult e)(c:OccupiedComp N M L cutN mult Bset Kset O D):
+     actualIncomingCountAt N M L cutN mult Bset Kset O D e c=
+       if actualPhysicalComponentOf N M L cutN (OccupiedS mult Bset Kset O) D
+         (actualIncomingCopyKey mult Bset Kset O e ⟨0,hm⟩)=c then mult e else 0:=by
+   classical
+   let C0:=actualPhysicalComponentOf N M L cutN (OccupiedS mult Bset Kset O) D
+     (actualIncomingCopyKey mult Bset Kset O e ⟨0,hm⟩)
+-  have he:∀i:Fin(mult e),actualPhysicalComponentOf N M L cutN (OccupiedS mult Bset Kset O) D
++  have he:∀i:Fin (mult e),actualPhysicalComponentOf N M L cutN (OccupiedS mult Bset Kset O) D
+       (actualIncomingCopyKey mult Bset Kset O e i)=C0:=
+     fun i=>actualIncomingCopiesOneComponent N M L cutN mult Bset Kset O D anchor hAnchor e i ⟨0,hm⟩
+   unfold actualIncomingCountAt
+   by_cases hc:C0=c
+   · rw [if_pos hc]
+-    have hf:(Finset.univ.filter(fun i:Fin(mult e)=>
++    have hf:(Finset.univ.filter (fun i:Fin (mult e)=>
+       actualPhysicalComponentOf N M L cutN (OccupiedS mult Bset Kset O) D
+         (actualIncomingCopyKey mult Bset Kset O e i)=c))=Finset.univ:=by
+       ext i
+@@ -91,7 +93,7 @@
+       exact (he i).trans hc
+     rw [hf,Finset.card_univ,Fintype.card_fin]
+   · rw [if_neg hc]
+-    have hf:(Finset.univ.filter(fun i:Fin(mult e)=>
++    have hf:(Finset.univ.filter (fun i:Fin (mult e)=>
+       actualPhysicalComponentOf N M L cutN (OccupiedS mult Bset Kset O) D
+         (actualIncomingCopyKey mult Bset Kset O e i)=c))=∅:=by
+       ext i
+@@ -110,7 +112,7 @@
+     (∏c:OccupiedComp N M L cutN mult Bset Kset O D,
+       (actualIncomingCountAt N M L cutN mult Bset Kset O D e c).factorial)=(mult e).factorial:=by
+   classical
+-  by_cases hm:0<mult e
++  by_cases hm:0 < mult e
+   · let c0:=actualPhysicalComponentOf N M L cutN (OccupiedS mult Bset Kset O) D
+       (actualIncomingCopyKey mult Bset Kset O e ⟨0,hm⟩)
+     calc
+@@ -132,6 +134,7 @@
+       exact hm (Nat.zero_lt_of_lt i.isLt)
+     simp [hzero,hm0]
+ 
++omit [DecidableEq E] in
+ /-- Exact incoming numerator power before gas, on the literal
+ numbered copy roster. Original exponential factorial stays separate
+ from all occurrence/target exterior coefficients. -/
+
+--- ActualOwnerOrdinaryChildFiber432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualOwnerOrdinaryChildFiber432.lean	2026-12-31 14:56:42.328853094 +0800
+@@ -16,7 +16,7 @@
+ 
+ /-- Actual native centered child fiber at the original source root,
+ transported to literal author coordinates. -/
+-def OwnerChildFiber (p : Paper.Lattice M) :=
++abbrev OwnerChildFiber (p : Paper.Lattice M) :=
+   {x : Paper.Lattice N //
+     nativeCenteredParent (m:=M.val) L ((siteEquiv N cutN).symm x) =
+       toNativeSite ((siteEquiv M cutM).symm p)}
+
+--- ActualOwnerOriginalHeldHaar432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualOwnerOriginalHeldHaar432.lean	2026-12-31 14:56:42.329853129 +0800
+@@ -48,12 +48,13 @@
+     intro g
+     change Measure.map (g*·) (Measure.map e Paper.haar) =
+       Measure.map e Paper.haar
+-    rw [Measure.map_map (measurable_const_mul g) sourceLink_continuous.measurable]
++    have he_meas : Measurable e := sourceLink_continuous.measurable
++    rw [Measure.map_map (measurable_const_mul g) he_meas]
+     have he : (g*·) ∘ e = e ∘ (e.symm g*·) := by
+       funext x
+       change g*e x=e (e.symm g*x)
+       rw [map_mul, e.apply_symm_apply]
+-    rw [he,←Measure.map_map sourceLink_continuous.measurable
++    rw [he,←Measure.map_map he_meas
+       (measurable_const_mul (e.symm g)),Measure.IsMulLeftInvariant.map_mul_left_eq_self]
+   exact ⟨ownerSourceMeasEquiv.measurable,
+     XuGap.ActualSU2HaarU01.haar_unique μ⟩
+@@ -95,8 +96,8 @@
+   letI : IsProbabilityMeasure (volume : Measure Paper.SU2) := by
+     change IsProbabilityMeasure Paper.haar
+     infer_instance
+-  change (∫ v : I → Paper.SU2, ∏ i : I, ownerBondDensity y (q i) (v i))=1
+-  rw [integral_fintype_prod_eq_prod]
++  unfold ownerRosterDensity
++  rw [MeasureTheory.integral_fintype_prod_eq_prod (f := fun i v => ownerBondDensity y (q i) v)]
+   change (∏ i : I, ∫ v : Paper.SU2,ownerBondDensity y (q i) v ∂Paper.haar)=1
+   simp only [ownerBondUnit y hy,Finset.prod_const_one]
+ 
+
+--- ActualSelectedUsedCoordinateMarginal432.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualSelectedUsedCoordinateMarginal432.lean	2026-12-31 15:05:28.803585451 +0800
+@@ -9,12 +9,12 @@
+ open XuGap.Sprint19 XuGap.MagneticGrid XuGap.ActualGeneratedSeedGeometry851
+ open scoped BigOperators
+ 
+-variable {I G R V:Type*} [DecidableEq I] [DecidableEq G] [Fintype R]
++variable {I G R V : Type} [DecidableEq I] [DecidableEq G] [Fintype R]
+ 
+ /-- Restrict output index only, not active coordinates or the principal
+ compression. This is the principal marginal of full localized C. -/
+ def actualUsedCoordinateWindow (w:Windows I G)(S:Finset I):Windows S G where
+-  loc:=w.loc.comp ⟨Subtype.val,Subtype.val_injective⟩
++  loc:=(⟨Subtype.val,Subtype.val_injective⟩ : S ↪ I).trans w.loc
+   active:=w.active
+   patch:=fun i=>w.patch i.1
+   center:=fun i=>w.center i.1
+@@ -53,7 +53,7 @@
+   Classical.choose_spec (actualSelectedUsedCoordinateWitness zread i)
+ 
+ variable (N M:ℕ+) (L:ℕ)(cutN:Paper.Lattice N)
+-variable {C:Type*}[Fintype V][Fintype G]
++variable {C : Type}[Fintype V][Fintype G]
+ variable (D:V→ActualOutputDecoratedRead N M)(p:V→C)(site:G→FSite N)
+ 
+ /-- If the same numeric coordinate is read by two occurrences, its
+
+--- ActualU2QuaternionicBasis.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ ActualU2QuaternionicBasis.lean	2026-12-31 14:57:39.761896604 +0800
+@@ -72,7 +72,7 @@
+           have : ⟪u,u⟫_ℂ=0:=hh.2.1
+           rw [huu] at this
+           exact one_ne_zero this
+-      have hsm : Module.finrank ℂ R<m := by
++      have hsm : Module.finrank ℂ R < m := by
+         rw [←hm]
+         exact Submodule.finrank_lt_finrank_of_lt hRS
+       obtain ⟨L,hL⟩:=ih (Module.finrank ℂ R) hsm R hR rfl
+
+--- FlatGaussianOrdered.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ FlatGaussianOrdered.lean	2026-12-31 14:56:42.329853129 +0800
+@@ -273,7 +273,7 @@
+     intro g
+     rw [←exterior_concat,berezin_other_degree _ _ h]
+   simp [map_smul,hz]
+-theorem gaussian_read_valid (k r m:ℕ) (hr:r≤m) (A:Matrix (Fin (k+r*2)) (Fin (k+r*2)) ℂ)
++theorem gaussian_read_valid (k r m : ℕ) (hr : r ≤ m) (A:Matrix (Fin (k+r*2)) (Fin (k+r*2)) ℂ)
+     (f:Fin k→Vec (k+r*2)):
+     gaussianIntegralAt A m (ExteriorAlgebra.ιMulti ℂ k f)=orderedWord (k+r*2) k A f := by
+   change berezin _ (ExteriorAlgebra.ιMulti ℂ k f*gaussianExp A m)=_
+
+--- NativeOccupiedCoefficient.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ NativeOccupiedCoefficient.lean	2026-12-31 14:59:16.592341902 +0800
+@@ -73,10 +73,10 @@
+ theorem gaussian_read_half {m k : ℕ} (A : Matrix (Fin (m*2)) (Fin (m*2)) ℂ)
+     (f : Fin k → Fin (m*2) → ℂ) :
+     gaussianIntegralAt A m (ExteriorAlgebra.ιMulti ℂ k f)=orderedWord (m*2) k A f := by
+-  by_cases h:k≤m*2 ∧ (m*2-k)%2=0
++  by_cases h : k ≤ m * 2 ∧ (m * 2 - k) % 2 = 0
+   · let r := (m*2-k)/2
+     have e : k+r*2=m*2 := by dsimp [r]; omega
+-    have hr : r≤m := by dsimp [r]; omega
++    have hr : r ≤ m := by dsimp [r]; omega
+     have general (n : ℕ) (hn:n=k+r*2) (B : Matrix (Fin n) (Fin n) ℂ)
+         (g : Fin k → Fin n → ℂ) :
+         gaussianIntegralAt B m (ExteriorAlgebra.ιMulti ℂ k g)=orderedWord n k B g := by
+
+--- OriginalActualOwnerAllFlaggedMagnitude851.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ OriginalActualOwnerAllFlaggedMagnitude851.lean	2026-12-31 14:57:39.761896604 +0800
+@@ -53,10 +53,10 @@
+ 
+ theorem directMagnitudeSource (q:C):
+     |chord (X.coarseGroup q)|≤
+-      ∑ z:C×Fin 3,|directMagnitudeColumn z q|*chord (X.coarseGroup z.1):=by
++      ∑ z:C×Fin 3,|directMagnitudeColumn z q| * chord (X.coarseGroup z.1):=by
+   classical
+   rw [Finset.sum_eq_single (q,0)]
+-  · simp [directMagnitudeColumn,abs_of_nonneg (Real.sqrt_nonneg _)]
++  · simp [directMagnitudeColumn, chord, abs_of_nonneg (Real.sqrt_nonneg _)]
+   · intro z _ hz; simp [directMagnitudeColumn,hz]
+   · simp
+ 
+@@ -108,7 +108,8 @@
+         have hnb:b∉bd q:=fun he=>hb (hOwnB q (hA hq) b he hstrong)
+         exact Or.inr (by simp [noiseBoxCoef,hnb])
+       · exact Or.inl (by simp [directMagnitudeColumn,hz]))
+-  simp only [one_mul,abs_of_nonneg (Real.sqrt_nonneg _)] at hP
++  have hchord : ∀ q, |chord (X.coarseGroup q)| = chord (X.coarseGroup q) := fun q => abs_of_nonneg (Real.sqrt_nonneg _)
++  simp only [one_mul, hchord] at hP
+   have hδ:δ*(A.card:ℝ)≤∑ q∈A,chord (X.coarseGroup q):=by
+     calc
+       _=∑ _q∈A,δ:=by simp [Finset.sum_const,nsmul_eq_mul,mul_comm]
+@@ -170,7 +171,7 @@
+ positiveOwner, before allocating the half-reserve to loss and seed
+ count. The coefficient μ is chosen smaller than true row constants. -/
+ theorem actualPositiveOwnerMagnitude (Af:Finset F)(Ab:Finset B)(Ac:Finset C)
+-    (δf W δc μ Lfc Lnc:ℝ)(hμ:0≤μ)(ht:0≤X.t)(hW:0<W)(hbf:0≤X.bf)(hκ:0≤X.κ)
++    (δf W δc μ Lfc Lnc:ℝ)(hμ:0≤μ)(ht:0≤X.t)(hW:0<W)(hcd:0≤X.cd)(hbf:0≤X.bf)(hκ:0≤X.κ)
+     (hLfc:0≤Lfc)(hLnc:0≤Lnc)
+     (hMedium:μ*X.t≤X.cdc*X.tc/4)(hFine:μ*(2*Lfc)≤X.bf/4)
+     (hNoise:μ*(Lnc/W)≤X.κ/4)
+@@ -191,11 +192,14 @@
+   have hf:=mul_le_mul_of_nonneg_right hFine hf0
+   have hn:=mul_le_mul_of_nonneg_right hNoise hn0
+   have hm:=mul_le_mul_of_nonneg_right hMedium hm0
+-  rw [flaggedMagnitudeSplit X, mul_add]
++  rw [flaggedMagnitudeSplit X Ac δc, mul_add]
+   unfold positiveOwner
+   rw [actualNoiseReserveSquares X,actualMediumMagnitudePrice X]
+   unfold fineLinear at *
+-  nlinarith only [hl,hf,hn,hm,hw0]
++  have h1 : X.bf / 4 * (X.t * ∑ p ∈ S X ∩ Af, chord (X.fineGroup p)) = X.bf * X.t / 4 * ∑ p ∈ S X ∩ Af, chord (X.fineGroup p) := by ring
++  have h2 : μ * (2 * Lfc * (X.t * ∑ p ∈ S X ∩ Af, chord (X.fineGroup p)) + Lnc / W * noiseSquares X Ab W) = μ * (2 * Lfc) * (X.t * ∑ p ∈ S X ∩ Af, chord (X.fineGroup p)) + μ * (Lnc / W) * noiseSquares X Ab W := by ring
++  have h3 : μ * (X.t * ∑ q ∈ thirdOutputSet X Ac δc, chord (X.coarseGroup q)) = μ * X.t * ∑ q ∈ thirdOutputSet X Ac δc, chord (X.coarseGroup q) := by ring
++  linarith only [hl,hf,hn,hm,hw0,h1,h2,h3]
+ 
+ /-- Keep the true seed price and ALL output magnitudes simultaneously
+ from the same positiveOwner after half loss. Smaller fixed fractions,
+
+--- XuGap/OriginalMarkedComplexGaussian944.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ XuGap/OriginalMarkedComplexGaussian944.lean	2026-12-31 14:54:46.633732540 +0800
+@@ -28,7 +28,8 @@
+     (∫ z:ι→ℝ,Complex.exp (∑ i,-(b/2)*(z i:ℂ)^2)) =
+       ∏ _i:ι,((Real.pi:ℂ)/(b/2))^(1/2:ℂ) := by
+   simp_rw [Complex.exp_sum]
+-  rw [integral_fintype_prod_eq_prod ι (E:=fun _=>ℝ) (fun _ z=>Complex.exp (-(b/2)*(z:ℂ)^2))]
++  change (∫ z:ι→ℝ,∏ i,Complex.exp (-(b/2)*(z i:ℂ)^2) ∂Measure.pi (fun _ => volume)) = _
++  rw [MeasureTheory.integral_fintype_prod_eq_prod (f := fun _ (z:ℝ) => Complex.exp (-(b/2)*(z:ℂ)^2))]
+   refine Finset.prod_congr rfl fun i _=>integral_gaussian_complex ?_
+   simpa [Complex.div_ofNat_re] using (show 0<b.re/2 by positivity)
+ 
+@@ -68,7 +69,7 @@
+     intro z
+     change Real.exp (-originalRealQuadratic944 (b.re • Q) (M.toLin' z)/2)=_
+     have e:originalRealQuadratic944 (b.re • Q) (M.toLin' z)=b.re*originalRealQuadratic944 Q (M.toLin' z):=by
+-      simp only [originalRealQuadratic944,smul_mulVec_assoc,dotProduct_smul,smul_eq_mul]
++      simp only [originalRealQuadratic944,Matrix.smul_mulVec,dotProduct_smul,smul_eq_mul]
+     rw [e,qform]
+     congr 1
+     rw [←neg_mul,Finset.mul_sum,Finset.sum_div]
+@@ -88,7 +89,7 @@
+   have hc:|M.det⁻¹|≠0:=abs_ne_zero.mpr (inv_ne_zero hM)
+   rw [←mul_div_mul_left _ _ hc,←hgint,←hfn,←div_pow]
+   have e:Real.pi/(b.re/2)/(Real.pi/(‖b‖/2))=‖b‖/b.re:=by
+-    field_simp [hb.ne',hn.ne',Real.pi_pos.ne'];ring
++    field_simp [hb.ne',hn.ne',Real.pi_pos.ne']
+   have es:Real.sqrt (Real.pi/(b.re/2))/Real.sqrt (Real.pi/(‖b‖/2))=Real.sqrt (‖b‖/b.re):=by
+     rw [←Real.sqrt_div (by positivity : 0≤Real.pi/(b.re/2)),e]
+   rw [es,Real.sqrt_eq_rpow,←Real.rpow_mul_natCast (by positivity)]
+@@ -106,13 +107,12 @@
+   have hG:=originalGaussianPartitionPositive944 (b.re • Q) (originalPositiveCovarianceScale944 hQ hb)
+   rw [←hR,norm_div,Complex.norm_exp]
+   have hq:originalRealQuadratic944 (b.re • Q) z=b.re*originalRealQuadratic944 Q z:=by
+-    simp [originalRealQuadratic944,smul_mulVec_assoc,dotProduct_smul,smul_eq_mul]
++    simp [originalRealQuadratic944,Matrix.smul_mulVec,dotProduct_smul,smul_eq_mul]
+   rw [hq]
+   have e:(-b*(originalRealQuadratic944 Q z:ℂ)/2).re=- (b.re*originalRealQuadratic944 Q z)/2:=by
+     simp [Complex.div_ofNat_re,Complex.mul_re]
+   rw [e]
+   field_simp [hG.ne',hC.ne']
+-  ring
+ 
+ /-- The actual admissible complex strip incurs only the explicitly
+ stated volume-coordinate factor; no modulus per bond is added. -/
+@@ -128,7 +128,6 @@
+   have e:(‖b‖/b.re)^2 = 1+(b.im/b.re)^2:=by
+     rw [div_pow,Complex.sq_norm,Complex.normSq_apply]
+     field_simp [hb.ne']
+-    ring
+   have hl:0<‖b‖/b.re:=div_pos hn hb
+   have hlog:Real.log (‖b‖/b.re) ≤ (b.im/b.re)^2/2 := by
+     have h:=Real.log_le_sub_one_of_pos (show 0<1+(b.im/b.re)^2 by positivity)
+
+--- XuGap/OriginalMarkedComplexMarginal944.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ XuGap/OriginalMarkedComplexMarginal944.lean	2026-12-31 14:55:24.289074367 +0800
+@@ -87,7 +87,6 @@
+   have eq:=originalSchurInverse944 A B D hD C hC
+   rw [←eq]
+   field_simp [hd,hs]
+-  ring
+ 
+ #print axioms originalComplexMarginalUnnormalized944
+ #print axioms originalComplexBlockIntegrable944
+
+--- XuGap/OriginalNativeBondNoise944.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ XuGap/OriginalNativeBondNoise944.lean	2026-12-31 14:53:42.958463508 +0800
+@@ -86,8 +86,8 @@
+     (∫ V:Config m,originalNativeBondProduct944 m y Q V ∂linkMeasure m)=1:=by
+   letI:MeasureSpace SU2:={toMeasurableSpace:=inferInstance,volume:=gaugeHaar}
+   letI:IsProbabilityMeasure (volume:Measure SU2):=by change IsProbabilityMeasure gaugeHaar;infer_instance
+-  change (∫ V:Config m,∏ b:Link m,originalNativeBondDensity944 y (Q b) (V b))=1
+-  rw [integral_fintype_prod_eq_prod]
++  unfold originalNativeBondProduct944 linkMeasure
++  rw [MeasureTheory.integral_fintype_prod_eq_prod (f := fun b v => originalNativeBondDensity944 y (Q b) v)]
+   change (∏ b:Link m,∫ v:SU2,originalNativeBondDensity944 y (Q b) v ∂gaugeHaar)=1
+   simp only [originalNativeBondUnit944 y hy,Finset.prod_const_one]
+ 
+
+--- XuGap/OriginalNativeRawLinkMarginal944.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ XuGap/OriginalNativeRawLinkMarginal944.lean	2026-12-31 14:54:46.633732540 +0800
+@@ -20,8 +20,8 @@
+     (∫ V:K→SU2,originalRawRosterDensity944 y Q V ∂(Measure.pi fun _ :K=>gaugeHaar))=1:=by
+   letI:MeasureSpace SU2:={toMeasurableSpace:=inferInstance,volume:=gaugeHaar}
+   letI:IsProbabilityMeasure (volume:Measure SU2):=by change IsProbabilityMeasure gaugeHaar;infer_instance
+-  change (∫ V:K→SU2,∏ b:K,originalNativeBondDensity944 y (Q b) (V b))=1
+-  rw [integral_fintype_prod_eq_prod]
++  unfold originalRawRosterDensity944
++  rw [MeasureTheory.integral_fintype_prod_eq_prod (f := fun b v => originalNativeBondDensity944 y (Q b) v)]
+   change (∏ b:K,∫ v:SU2,originalNativeBondDensity944 y (Q b) v ∂gaugeHaar)=1
+   simp only [originalNativeBondUnit944 y hy,Finset.prod_const_one]
+ 
+
+--- XuGap/Sprint19Gaussian.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ XuGap/Sprint19Gaussian.lean	2026-12-31 14:54:46.632732505 +0800
+@@ -144,10 +144,9 @@
+     (∫ x, X x ^ 2 ∂μ) = w + u ^ 2 := by
+   have e (t : ℝ) : HasDerivAt (mgf X μ) (exp (t * u + t ^ 2 * w / 2) * (u + t * w)) t := by
+     rw [funext h]
+-    apply HasDerivAt.exp
+-    convert ((hasDerivAt_id' t).mul_const u).add
+-      ((((hasDerivAt_id' t).pow 2).mul_const w).div_const 2) using 1
+-    ring
++    have h1 : HasDerivAt (fun x : ℝ => x * u + x ^ 2 * w / 2) (1 * u + ↑2 * t ^ (2 - 1) * 1 * w / 2) t :=
++      ((hasDerivAt_id t).mul_const u).add ((((hasDerivAt_id t).pow 2).mul_const w).div_const 2)
++    exact h1.exp.congr_deriv (by ring)
+   have d : deriv (mgf X μ) = fun t => mgf X μ t * (u + t * w) := by
+     funext t
+     rw [(e t).deriv, h]
+
+--- XuGap/Sprint19JointEntropy.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ XuGap/Sprint19JointEntropy.lean	2026-12-31 14:56:42.328853094 +0800
+@@ -53,7 +53,7 @@
+   obtain ⟨hj, ej⟩ := A.quadratic_projection ha (Pi.single j 1) c
+   obtain ⟨hs, es⟩ := A.quadratic_projection ha (Pi.single i 1 + Pi.single j 1) c
+   simp only [add_dotProduct, mulVec_add, dotProduct_add, single_one_dotProduct,
+-    mulVec_single_one, Pi.add_apply, transpose_apply] at hi ei hj ej hs es
++    mulVec_single_one, Matrix.col_apply, Pi.add_apply, transpose_apply] at hi ei hj ej hs es
+   have e : (fun x => (x - c) i * (x - c) j) =
+       fun x => (((x - c) i + (x - c) j) ^ 2 - (x - c) i ^ 2 - (x - c) j ^ 2) / 2 := by
+     funext x
+@@ -108,7 +108,6 @@
+   refine ⟨(hi.const_mul _).sub hconst, ?_⟩
+   rw [integral_sub (hi.const_mul _) hconst, integral_const_mul, ei, c]
+   field_simp
+-  ring
+ 
+ def divergence (a : ℝ) : ℝ :=
+   (pairing (P.Q - A.Q) (A.C - P.C) +
+
+--- XuGap/Sprint19SignedTransport.lean.orig	1970-01-01 08:00:00.000000000 +0800
++++ XuGap/Sprint19SignedTransport.lean	2026-12-31 14:54:46.632732505 +0800
+@@ -24,12 +24,12 @@
+     2 * (p - q) ^ 2 ≤ (p + q) * jeff p q := by
+   have hp := hq.trans_le h
+   have e := Real.le_log_one_add_of_nonneg (div_nonneg (sub_nonneg.mpr h) hq.le)
+-  rw [show 1 + (p - q) / q = p / q by field_simp, Real.log_div hp.ne' hq.ne',
++  rw [show 1 + (p - q) / q = p / q by field_simp; ring, Real.log_div hp.ne' hq.ne',
+     show (p - q) / q + 2 = (p + q) / q by field_simp; ring] at e
+   have he := (div_le_iff₀ (div_pos (add_pos hp hq) hq)).mp e
+   have hf : 2 * (p - q) ≤ (log p - log q) * (p + q) := by
+     field_simp at he
+-    exact (div_le_div_iff_of_pos_right hq).mp he
++    linarith only [he]
+   unfold jeff
+   linarith only [mul_le_mul_of_nonneg_left hf (sub_nonneg.mpr h)]
+ 
+@@ -59,8 +59,7 @@
+     _ ≤ _ := h ▸ norm_add_le _ _
+     _ ≤ |p - q| * (p * ‖f‖ + q * ‖g‖) + 2 * p * q * ‖f - g‖ := by
+       rw [norm_smul, norm_smul, Real.norm_eq_abs, Real.norm_of_nonneg (by positivity)]
+-      apply add_le_add_right
+-      apply mul_le_mul_of_nonneg_left _ (abs_nonneg _)
++      gcongr
+       simpa only [norm_smul, Real.norm_of_nonneg hp.le, Real.norm_of_nonneg hq.le] using
+         norm_add_le (p • f) (q • g)
+     _ = _ := by unfold overlap; field_simp
+@@ -126,7 +125,7 @@
+   rw [integral_const_mul, integral_sub hi hr,
+     integral_add (hj.div_const 2) (hm.const_mul (t ^ 2)),
+     integral_div, integral_const_mul] at e
+-  exact e.trans (add_le_add_right (div_le_div_of_nonneg_right hprice (by norm_num)) _)
++  exact e.trans (by gcongr)
+ 
+ end XuGap.Sprint19
+ 

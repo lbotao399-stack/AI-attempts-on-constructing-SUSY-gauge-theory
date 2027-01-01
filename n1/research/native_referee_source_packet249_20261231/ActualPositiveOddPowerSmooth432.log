@@ -1,0 +1,2 @@
+'ActualCompactPrimitiveIBP.actualPositiveOddPowerEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualCompactPrimitiveIBP.actualPositiveOddPowerSmooth' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,19 @@
+ActualOrdinaryEllLiteralCoefficientCore432.lean:28:20: warning: Variable name `hC` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOrdinaryEllLiteralCoefficientCore432.lean:91:12: warning: Variable name `hC` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOrdinaryEllLiteralCoefficientCore432.lean:116:36: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOrdinaryEllLiteralCoefficientCore432.lean:116:36: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualOrdinaryEllAbsFromShift432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

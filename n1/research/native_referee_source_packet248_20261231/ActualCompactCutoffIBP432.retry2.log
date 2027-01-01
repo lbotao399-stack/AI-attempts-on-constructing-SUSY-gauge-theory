@@ -1,0 +1,9 @@
+ActualCompactCutoffIBP432.lean:44:34: warning: This simp argument is unused:
+  Real.dist_eq
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵e̵t̵r̵i̵c̵.̵m̵e̵m̵_̵c̵l̵o̵s̵e̵d̵B̵a̵l̵l̵,̵R̵e̵a̵l̵.̵d̵i̵s̵t̵_̵e̵q̵,̵a̵b̵s̵_̵o̵f̵_̵p̵o̵s̵[̲M̲e̲t̲r̲i̲c̲.̲m̲e̲m̲_̲c̲l̲o̲s̲e̲d̲B̲a̲l̲l̲,̲ ̲a̲b̲s̲_̲o̲f̲_̲p̲o̲s̲ hR]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ActualCompactPrimitiveIBP.actualPrimitiveQCutoffJets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualCompactPrimitiveIBP.actualCompactCutoffIBP' depends on axioms: [propext, Classical.choice, Quot.sound]

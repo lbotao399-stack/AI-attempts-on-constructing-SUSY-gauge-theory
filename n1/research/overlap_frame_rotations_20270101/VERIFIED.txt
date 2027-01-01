@@ -1,0 +1,104 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 41 TrialShift source and object pairs
+PASS 32 VacuumShare source and object pairs
+PASS 36 PressureRatio source and object pairs
+PASS 45 SparseRunning source and object pairs
+PASS 42 ChargedWave source and object pairs
+PASS 25 MassScalar source and object pairs
+PASS 23 TraceSpin source and object pairs
+PASS 32 AxialCurrent source and object pairs
+PASS 42 ChiralAlignment source and object pairs
+PASS 17 LatticeSymm source and object pairs
+PASS 133 original fit and local reset modules
+checked FrameRotations.Average 2
+checked FrameRotations.Angle 3
+checked FrameRotations.Extension 4
+checked FrameRotations.Laurent 6
+checked FrameRotations.Nodes 3
+checked FrameRotations.Paths 4
+checked FrameRotations.Slices 6
+checked FrameRotations.Quarter 4
+checked FrameRotations.Rule 3
+checked FrameRotations.Spin 2
+checked FrameRotations.Generation 3
+checked FrameRotations.Push 4
+checked FrameRotations.Invert 3
+checked FrameRotations.Columns 2
+checked FrameRotations.Correct 4
+checked FrameRotations.Graph 2
+checked FrameRotations.Stability 2
+checked FrameRotations.Canonical 2
+checked FrameRotations.Labels 3
+checked FrameRotations.Tori 3
+checked FrameRotations.Natural 3
+checked FrameRotations.Near 4
+checked FrameRotations.Defining 2
+checked FrameRotations.FreeAction 4
+checked FrameRotations.Bounds 2
+checked FrameRotations.One 2
+checked FrameRotations.Filtration 4
+checked FrameRotations.Mirror 4
+checked FrameRotations.Tests 5
+checked FrameRotations.Shell 2
+checked FrameRotations.Early 3
+checked FrameRotations.Gauge 2
+checked FrameRotations.Level 1
+checked FrameRotations.Before 3
+checked FrameRotations.Readout 3
+checked FrameRotations.Window 1
+checked FrameRotations.Adjacent 2
+checked FrameRotations.Square 1
+checked FrameRotations.Recover 3
+checked FrameRotations.Reverse 1
+checked FrameRotations.Complete 3
+checked FrameRotations.Single 4
+checked FrameRotations.Tower 4
+checked FrameRotations.Exact 4
+checked FrameRotations.Preserve 2
+checked FrameRotations.Criterion 4
+checked FrameRotations.Stage 2
+checked FrameRotations.Order 2
+checked FrameRotations.Inputs 1
+checked FrameRotations.Ordinary 1
+checked FrameRotations.Points 2
+checked FrameRotations.Programme 3
+checked FrameRotations.Equivalent 3
+checked FrameRotations.Existence 4
+checked FrameRotations.Final 4
+PASS 160 individual and joint reports
+PASS retained projections and programmes. Same theories, selections and names.
+leaves massless: 24 -> 24, one frame substitution
+leaves programme: 25 -> 25, one frame substitution
+PASS same selectors, two rotations and one calibrated component in place of the frame
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+moving dependency check passed, 41369 constants
+euclidean dependency check passed, 47044 constants
+minimal dependency check passed, 43590 constants
+tower dependency check passed, 46228 constants
+all_clauses dependency check passed, 46318 constants
+calibration dependency check passed, 36891 constants
+opposite dependency check passed, 45822 constants
+square dependency check passed, 63615 constants
+prior dependency check passed, 63631 constants
+restore dependency check passed, 63725 constants
+smooth dependency check passed, 58522 constants
+zero dependency check passed, 67121 constants
+FrameRotations.final_of_open_staged dependency check passed, 95732 constants
+FrameRotations.final_of_massless_staged dependency check passed, 95754 constants
+FrameRotations.final_of_open_averaged_staged dependency check passed, 95775 constants
+FrameRotations.final_of_massless_averaged_staged dependency check passed, 95797 constants
+kernel input 160 roots, 95949 constants
+kernel accepted 160 roots, axioms #[propext, Classical.choice, Quot.sound]
+PASS 55 modules with identical sources, objects and reports

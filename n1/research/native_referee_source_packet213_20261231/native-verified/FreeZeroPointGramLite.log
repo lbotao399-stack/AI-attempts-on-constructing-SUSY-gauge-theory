@@ -1,0 +1,4 @@
+'FreeZeroPointGramLite.zero_integral_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeZeroPointGramLite.sector_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeZeroPointGramLite.sector_integral_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeZeroPointGramLite.remove_heat' depends on axioms: [propext, Classical.choice, Quot.sound]

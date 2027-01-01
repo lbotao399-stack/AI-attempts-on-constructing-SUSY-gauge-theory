@@ -1,0 +1,25 @@
+ActualMeasuredForestCycle432.lean:21:74: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualMeasuredForestCycle432.lean:21:74: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualMeasuredForestCycle432.lean:26:74: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualMeasuredForestCycle432.lean:26:74: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualMeasuredForestCycle432.lean:40:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualMeasuredForestCycle432.lean:46:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualMeasuredForestCycle432.lean:52:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ActualMeasuredForestCycle432.cycleUnitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMeasuredForestCycle432.cycleDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMeasuredForestCycle432.cycleConj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMeasuredForestCycle432.cycleAdjoint' depends on axioms: [propext, Classical.choice, Quot.sound]

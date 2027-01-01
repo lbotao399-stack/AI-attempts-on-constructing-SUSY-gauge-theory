@@ -1,0 +1,11 @@
+OriginalActualLocalGaugeTerms851.lean:58:102: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'XuGap.ActualCommonTreeGauge851.localCreators_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualCommonTreeGauge851.localRemovers_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualCommonTreeGauge851.localVacuumProjectorWord_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualCommonTreeGauge851.actualLocalGaugeUnitaryTerm_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

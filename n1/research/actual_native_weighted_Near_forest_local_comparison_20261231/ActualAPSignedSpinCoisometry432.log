@@ -1,0 +1,17 @@
+ActualAPSignedSpinCoisometry432.lean:14:0: warning: automatically included section variable(s) unused in theorem `Paper.actualSignedTransport_unitary`:
+  [Fintype Site]
+  [DecidableEq Site]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Site] [DecidableEq Site] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualAPSignedSpinCoisometry432.lean:20:0: warning: automatically included section variable(s) unused in theorem `Paper.actualSignedTransport_real`:
+  [Fintype Site]
+  [DecidableEq Site]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Site] [DecidableEq Site] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualSignedTransport_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualSignedTransport_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualAPSignedSpinCoisometry' depends on axioms: [propext, Classical.choice, Quot.sound]

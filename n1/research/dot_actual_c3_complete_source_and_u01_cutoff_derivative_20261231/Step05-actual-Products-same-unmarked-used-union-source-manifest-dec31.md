@@ -1,0 +1,11 @@
+# Original Products same unmarked used union, actual selected window source
+
+Three-file exact source packet (actual Windows-specific path preferred over redundant standalone matrix split). Original Products §3 Eq(6) same unmarked integration: matched actual components have one unmarked physical carrier, union used positions before comparison; exact complete read/owner/negative/conditional instruction union still required. No separate density correction or independent law if the unmarked carrier is the same.
+
+|File|SHA256|
+|---|---|
+|Step05-actual-Products-common-unmarked-union-marginal-not-density-change-dec31.md|1a1f4a81e914f985ee9558be77f98eda17a1b2ee3e539e1cca837776c435cfbb|
+|Step05-ActualProductsUsedUnionMarginalGeometry432-source-draft-dec31.lean|b73b2775e359986e7df21b831918766224f21f963bfc95ae0e3569ef2af26886|
+|Step05-ActualProductsActualWindowsUnionMarginal432-source-draft-dec31.lean|1b3ab92079acdc1a7d612a5254334301b2482a085d853b1c1fb512844988e0a0|
+
+Native actual used output-index restriction keeps original full active set, actual patch, physical row and own mean. Nested restriction from union to actual A subset is exactly the original A covariance and mean via literal coordinate equivalence. Apply original actualUsedMarginalFromFullWindows (ActualLemma11UsedMarginalExtraction432) exact complex normalized marginal with real shift to w_union, before any numerical graph split. B symmetric by swapping A,B. Standalone matrix split source d96a459e is not necessary and excluded. Actual complete source read data from B1 ActualOldCompleteProjectedOccurrenceGraph432, ActualOldSelectedComponentRestriction432, ActualOldGlobalComponentOneMarginal432, ActualOldExceptionalMarkOwnerGraphJoin432, ActualOldCompleteExplicitReadAgreement432 and U13 complete union/mask read; no inference actual parser/population or matched flags from covariance. Native replay separate, no score. B1 final NARROW ACCEPT exact note and both current native source mathematical scope: actual union same physical coordinates, exact A membership/equivalence inside union, nested actual mean/cov and genuine SPD compression, original normalized complex unused marginal. No density Δ/refit from same marked comparison; union is positive support, not changed selector. Native tactics/replay separate.

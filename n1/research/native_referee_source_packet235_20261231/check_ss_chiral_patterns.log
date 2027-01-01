@@ -1,0 +1,5 @@
+PASS six chiral pairings, exact ordered signs; 2 no-local + 4 local
+PASS exact color factor9 on no-local and3 on local (unique F-F match)
+PASS f2 outer barS has no local B1 mate; f1 inner S local only for four patterns
+PASS all four local pattern signs assemble exact derivative of −G02 G13+G03 G12
+PASS physical spinAnti 16 coefficient times actual B12 first derivative, no extra parity sign

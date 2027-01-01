@@ -1,0 +1,6 @@
+# Quantitative exterior gauge and fixed-core open determinant class
+
+The literal finite-defect determinant order bound extends by compactness to an open, fixed-core class of admitted finite-action fields with sufficiently small exterior ℓ4 link deviations and index zero. Separately, the primary punctured-ball small-energy Uhlenbeck theorem (Oh–Tataru, arXiv:1709.08604, Theorem 3.12) and the actual edge-holonomy exterior interpolation yield a gauge with ℓ4 exterior link norm ≤ C√(exterior chord action), uniform in the exterior radius. This gives a deterministic route to the required small-tail hypothesis for fixed core. The allowed threshold may depend on the core radius; arbitrary finite-action tails, actual index and stochastic tail supplier are not inferred. No score change.
+
+- [fixed-core-small-l4-open-jet-bridge.md](fixed-core-small-l4-open-jet-bridge.md): B7 independent narrow acceptance: fixed R0, sufficiently small exterior ℓ4, index0 and hard probe actual class. Does not imply arbitrary tails.
+- [quantitative-exterior-gauge-from-small-tail-action.md](quantitative-exterior-gauge-from-small-tail-action.md): B7 independently accepted actual punctured-ball small-energy gauge application and conformal/ACL/ribbon transfer. Deterministic bound, original stochastic occurrence/index separate.

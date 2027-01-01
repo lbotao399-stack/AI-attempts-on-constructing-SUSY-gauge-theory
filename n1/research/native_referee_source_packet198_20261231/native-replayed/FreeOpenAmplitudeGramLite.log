@@ -1,0 +1,3 @@
+'FreeOpenAmplitudeGramLite.gram_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeOpenAmplitudeGramLite.gram_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeOpenAmplitudeGramLite.reflected_gram_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]

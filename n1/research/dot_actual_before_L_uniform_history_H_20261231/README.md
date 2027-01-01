@@ -1,0 +1,5 @@
+# Actual before-L uniform diagonal history H source packet
+
+41 exact source candidates, SHA-256 independently verified against all three manifest lists with authoritative corrected hashes. Cold2 narrow mathematical acceptance of cumulative/trigonometric/safe-complex H source; source-only and not native proof or official score. The explicit history-independent analytic width and real lower bound use actual hard2 special base followed by admissible odd ordinary histories. Ordinary author source has to adopt its actual ordinary-only schedule, not silently insert hard2. The modified metric/contour quantitative extension is separate work. Previous actual seam/pole sources archived in #2658 and fixed-history contours in #2664 are not duplicated.
+
+Native dependency progress: actual `ActualHardTwoDiagonalHistorySymbol432.lean` SHA b23a8fa31bd74bfe24fa9a4ee915ed89b741a30f76fc48f7e3abaadc02fcc8da compiled in Lean 4.32 (exit 0, default trust=max, six standard-axiom reports; NOT trust-zero end-to-end). Trust-zero downstream candidate replay is in progress. All 41 new files remain source-candidate scope until their own replay.

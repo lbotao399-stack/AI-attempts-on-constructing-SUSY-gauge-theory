@@ -1,0 +1,19 @@
+ActualMeasuredForestU01HaarOrbit432.lean:42:42: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualMeasuredForestU01HaarOrbit432.lean:42:42: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualMeasuredForestU01HaarOrbit432.lean:78:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ActualMeasuredForestU01432.basis_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMeasuredForestU01432.basis_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMeasuredForestU01432.axisConj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMeasuredForestU01432.axisAdjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMeasuredForestU01432.axisLeftNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMeasuredForestU01432.terminal_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMeasuredForestU01432.held_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMeasuredForestU01432.realize_terminal_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMeasuredForestU01432.one_open_terminal_haar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMeasuredForestU01432.one_open_terminal_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]

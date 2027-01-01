@@ -1,0 +1,14 @@
+# Actual low-reweighted vs original mass-value law: whole raw history TV and undivided fixed coefficients
+
+Independent U13 peer of B7 uniform low scalar normalization §§1–6 and immediate real-law consequence. Same frozen original bare gauge and normalized ordinary forward physical kernels; no refitted trajectory, no native low spectral gap.
+
+Let original positive canonical m>0, comparative real 0<=t<=M=aκ/β, original physical Pf p_t>=0, Z_t=∫G p_t>0, and literal measured first-even high factor H_t>0 through t=0; L_t=p_t/H_t. Let ω denote the COMPLETE original raw ordinary gauge/tag sampling history (not formal fermion Wick coefficients or selected analysis chart probabilities). Original same-fixed-fit normalized kernel K(dω|U) is independent of proof mass: all ordinary raw predictor/tag selections with their exact conditional laws, fresh central noises, normalized auxiliary after measured word. Thus actual original π_t(dU,dω)=Z_t^-1 G(U)p_t(U)dU K(dω|U).
+
+Define probability πtilde_{m→t} by density (L_t/L_m)/E_m[L_t/L_m] relative π_m; m>0 gives L_m>0, t=0 zeros simply ratio0. Exact undivided algebra:
+ dπtilde = [G p_t H_m/H_t /(Z_t E_t[H_m/H_t])] dU K,
+ so dπtilde/dπ_t=(H_m/H_t)/E_t(H_m/H_t).
+B7 accepted uniform real centered high concentration under EVERY original π_t, with deterministic common mean μ0, yields H_m/H_t exp[−(m²−t²)μ0]→1 in L²(π_t) uniformly. Its expectation→1, hence normalized density above tends1 in L²(π_t) and TV uniformly t∈[0,M]. This is WHOLE raw gauge/ordinary history TV for bounded measurable observables, e.g. adaptive bare spectral event or actual hard flag. It compares the normalized LOW-reweighted law to actual π_t, NOT π_m to π_t, and says no low ratio L²/high moments under π_m. No assertion of positive law for complex t or formal selected Gaussian/owner representation.
+
+B7 §6 independently NARROW ACCEPT: fixed actual retained B_s complete coefficient P_{I,t} is undivided analytic numerator including real source mass factors/contacts, may nonzero where p0=0. L_t^I=P_{I,t}/H_t analytic. E_m[L_t^I/L_m]=(Z_t/Z_m) times ∫G P_{I,t}(H_m/H_t)/Z_t with original normalized K; no p_t division. Same actual complex Ball and fixed held terminal linear read, common above-s scalar extraction, actual neutral c2 and q>=4 tilt norm O(p_N R²) gives F_I(v)+o(1) normalized, no numerator lower. After exact residual U_N^low scalar normalization, analytic uniform Dcomp ratio ×[F_I(v)+o(1)] on fixed smaller disk, Cauchy all fixed coefficients incl t=0 zero saturation. Do not log arbitrary fixed I (may vanish); no adaptive spectral coefficient/growing bank/old T_s comparator or unbounded arbitrary read.
+
+No score. Upstream original source assumptions as B7 notes; no broader physical gap claim.

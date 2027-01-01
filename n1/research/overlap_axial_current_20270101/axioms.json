@@ -1,0 +1,450 @@
+{
+  "AxialCurrent.DottedZero.on_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.act_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.act_insert": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.active": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.adjoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.all_rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.alternate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.annihilate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.answer_spin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.assemble": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.at_dotted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.b_answer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.b_column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.before_first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.both_killed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.cancel_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.closed_top": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.clover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.difference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.double_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.early": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.entries": [
+    "propext"
+  ],
+  "AxialCurrent.existence_of_massless_averaged_dotted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.existence_of_massless_dotted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.existence_of_open_averaged_dotted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.existence_of_open_dotted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.expand": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.final_of_massless_averaged_dotted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.final_of_massless_dotted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.final_of_open_averaged_dotted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.final_of_open_dotted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.first_law": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.forget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.from_triple": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.graded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.inverse_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.kill_rot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.killed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.lamb_spin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.low_of_names": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.magnetic_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.mirrored": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.mix_applied": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.mix_defect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.mix_rot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.moves": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.nil": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.on_programme": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.open_of_triple": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.original": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.pair_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.pair_euler": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.pair_insert": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.physical_active": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.plane_moves": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.polarize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.proportional": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.q_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.radial_small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.ray": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.realize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.reconstruct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.recover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.recover_first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.rem_spin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.reorder_b": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.restore": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.rotate_axial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.rotate_scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.scalar_act": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.scalar_axial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.scalar_source": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.scale_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.shuffle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.silence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.source_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.square_of_three": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.square_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.stationary_euler": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.stationary_slope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.t_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.test_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.test_odd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.top_weights": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.top_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.transport_source": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.weight_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "AxialCurrent.zero_of_triple": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

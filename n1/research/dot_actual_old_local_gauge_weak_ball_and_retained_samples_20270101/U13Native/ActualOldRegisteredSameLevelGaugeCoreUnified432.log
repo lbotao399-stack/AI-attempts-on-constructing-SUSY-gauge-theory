@@ -1,0 +1,12 @@
+'Step17Source.Occupied.Marked.actualOldRegisteredMnGaugeBlock432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldRegisteredNGaugeBlock432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldRegisteredOutEllGaugeBlock432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldRegisteredFineEllGaugeBlock432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

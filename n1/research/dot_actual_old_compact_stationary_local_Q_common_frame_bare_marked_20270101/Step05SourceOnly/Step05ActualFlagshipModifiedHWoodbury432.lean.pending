@@ -1,0 +1,75 @@
+import ActualOrdinaryPositiveRowsSymbol432
+
+/-! Exact literal original modified curvature metric identity
+for actual history S. This is the missing quadratic-kernel
+bridge from primary ~H to flagship H, not a replacement
+gauge action. The analytic/path local correction is separate. -/
+noncomputable section
+namespace Step17Source.Occupied.HardTwo
+open Matrix
+open scoped BigOperators Matrix
+
+def actualFlagshipModifiedHCorrectionMiddle432
+    (S:ActualDiagonalPoleSplit)(σ:ℝ)(p:HistMomentum):Matrix HistThree HistThree ℂ:=
+  1+(σ:ℂ) • (histDnext 2 p*(actualRegularHsymbol S p)⁻¹*histDnextStar 2 p)
+
+/-- Actual algebraic Woodbury correction. Uses same actual
+history regular metric H, its true inverse, actual Dnext/dstar.
+No change of c_d, contour constants, or lower action. -/
+theorem actualFlagshipModifiedHWoodbury432
+    (S:ActualDiagonalPoleSplit)(σ:ℝ)(p:HistMomentum)
+    (hH:IsUnit (actualRegularHsymbol S p).det)
+    (hB:IsUnit (actualFlagshipModifiedHCorrectionMiddle432 S σ p).det):
+    actualModifiedH S σ p-actualRegularHsymbol S p=
+      (- (σ:ℂ)) • (histDnextStar 2 p*
+        (actualFlagshipModifiedHCorrectionMiddle432 S σ p)⁻¹*histDnext 2 p):=by
+  let H:=actualRegularHsymbol S p
+  let A:=H⁻¹
+  let D:=histDnext 2 p
+  let Dt:=histDnextStar 2 p
+  let B:=actualFlagshipModifiedHCorrectionMiddle432 S σ p
+  let G:=H-(σ:ℂ) • (Dt*B⁻¹*D)
+  have hAH:A*H=1:=Matrix.nonsing_inv_mul _ hH
+  have hBB:B*B⁻¹=1:=Matrix.mul_nonsing_inv _ hB
+  have hBi:B=1+(σ:ℂ) • (D*A*Dt):=rfl
+  have hres:actualModifiedHinv S σ p*G=1:=by
+    change (A+(σ:ℂ) • (A*Dt*D*A))*G=1
+    have hAG:A*G=1-(σ:ℂ) • (A*Dt*B⁻¹*D):=by
+      unfold G
+      rw [Matrix.mul_sub,Matrix.mul_smul,hAH]
+      simp only [mul_assoc]
+    have hfac:A+(σ:ℂ) • (A*Dt*D*A)=(1+(σ:ℂ) • (A*Dt*D))*A:=by
+      rw [Matrix.add_mul,Matrix.one_mul,Matrix.smul_mul]
+    rw [hfac,mul_assoc,hAG]
+    -- Rectangular core: P=A*Dt, Q=D, B=I+σ QP.
+    let P:Matrix HistTwo HistThree ℂ:=A*Dt
+    let Q:Matrix HistThree HistTwo ℂ:=D
+    change (1+(σ:ℂ) • (P*Q))*(1-(σ:ℂ) • (P*B⁻¹*Q))=1
+    have hBQ:Q=B*B⁻¹*Q:=by rw [hBB,one_mul]
+    have hcore:
+      (σ:ℂ) • (P*Q)-(σ:ℂ) • (P*B⁻¹*Q)-
+        ((σ:ℂ) • (P*Q))*((σ:ℂ) • (P*B⁻¹*Q))=0:=by
+      have he:P*Q=P*B⁻¹*Q+(σ:ℂ) • (P*Q*P*B⁻¹*Q):=by
+        calc
+          _=P*B*B⁻¹*Q:=by rw [mul_assoc P B B⁻¹,hBB,Matrix.mul_one]
+          _=_:=by
+            change P*(1+(σ:ℂ) • (Q*P))*B⁻¹*Q=_
+            rw [Matrix.mul_add,Matrix.mul_one,Matrix.mul_smul,
+              Matrix.add_mul,Matrix.smul_mul,Matrix.add_mul,Matrix.smul_mul]
+            simp only [mul_assoc]
+      rw [he,smul_add]
+      simp only [add_sub_cancel_left,Matrix.smul_mul,Matrix.mul_smul,smul_smul,mul_assoc]
+      abel
+    calc
+      _=1+((σ:ℂ) • (P*Q)-(σ:ℂ) • (P*B⁻¹*Q)-
+        ((σ:ℂ) • (P*Q))*((σ:ℂ) • (P*B⁻¹*Q))) :=by
+        rw [Matrix.add_mul,Matrix.mul_sub,Matrix.mul_sub,Matrix.one_mul,Matrix.one_mul,Matrix.mul_one]
+        abel
+      _=1:=by rw [hcore,add_zero]
+  have he:actualModifiedH S σ p=G:=Matrix.inv_eq_right_inv hres
+  rw [he]
+  unfold G
+  simp [sub_eq_add_neg,neg_smul]
+
+end Step17Source.Occupied.HardTwo
+#print axioms Step17Source.Occupied.HardTwo.actualFlagshipModifiedHWoodbury432

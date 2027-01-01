@@ -1,0 +1,35 @@
+typeclass inference of Zero took 103ms
+overlappingInstancesLinter took 226ms
+linting took 107ms
+attribute application took 846ms
+attribute application took 117ms
+elaboration took 344ms
+attribute application took 129ms
+elaboration took 170ms
+elaboration took 217ms
+elaboration took 179ms
+tacticAnalysis took 198ms
+'Step17Source.Occupied.HardTwo.actualOldWeakSharedWitnessBank432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 1.35s
+	compilation (IR) 6.32ms
+	compilation (LCNF base) 158ms
+	compilation (LCNF impure) 14ms
+	compilation (LCNF mono) 62.2ms
+	congr simp thm 0.551ms
+	elaboration 1.22s
+	fix level params 0.25ms
+	instantiate metavars 0.141ms
+	interpretation 22.4ms
+	let-to-have transformation 0.231ms
+	linting 476ms
+	overlappingInstancesLinter 254ms
+	parsing 6.04ms
+	process pre-definitions 22.5ms
+	share common exprs 2.79ms
+	simp 2.34ms
+	tacticAnalysis 307ms
+	type checking 106ms
+	typeclass inference 544ms

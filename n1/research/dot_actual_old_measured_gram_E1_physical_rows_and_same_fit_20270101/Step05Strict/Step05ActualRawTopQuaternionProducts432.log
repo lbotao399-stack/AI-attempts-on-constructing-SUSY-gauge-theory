@@ -1,0 +1,9 @@
+restore-native/step05-lane/imports/Step05ActualRawTopQuaternionProducts432.lean:41:27: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+restore-native/step05-lane/imports/Step05ActualRawTopQuaternionProducts432.lean:41:27: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.rawTopQuatMatrixMul432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopQuatMatrixConj432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopQuatOfCurvatureMatrix432' depends on axioms: [propext, Classical.choice, Quot.sound]

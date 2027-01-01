@@ -1,0 +1,44 @@
+# Actual centered directional hard-augmented positive high determinant receiver
+Dec 31, 02:26 UTC. New exact finite actual original positive residual source. Builds on accepted B7 actual-hard-halo first-block augmented coercivity. Different from its uncentered auxiliary inverse: this uses literal centered native mass insertion and true physical Pf orientation, hence a genuine positive-normal high/low determinant factor on every fixed actual history. No physical scalar compensation/dynamical high pressure fully paid.
+
+Actual original D half-overlap native, Γ-hermitian, Re D=D†D, physical charge skew compatibility and J-real. Let W=(C,P_H) be true actual normalized ordinary row plus actual hard coordinate bank as in B7, M=W†W=C†C+P_H≥0, Γ/J/C compatible, ||M||≤2. From actual augmented coercivity
+ ||ψ||²≤C_L(||Dψ||²+||Wψ||²)
+on every admitted history with the specified hard halo. Fix r>0 small, e.g. r≤1/8, and positive real m≤1/4 so S_m²=I−mI−rM≥c I. Same original chosen m=aρ eventually; r is auxiliary directional mass, not physical retuning.
+
+## 1. Genuine centered mass high factor with uniform gap
+Define unsymmetric but local A_m=D_m+r M(1−D)=(I−m−rM)D+m+rM. It is similar by S_m=(I−m−rM)^1/2 to genuine physical charge-skew-real matrix
+ H_m=S_m D S_m+m+rM,
+ A_m=S_m H_m S_m^-1.
+This follows because S commutes M. Original physical C relation for symmetric directional mass: M^T C=C M, hence S^T C=C S, D^T C=C D, so H_m^T C=C H_m; J and Γ compatibility retained. Re H_m=S_m D†D S_m+m+rM. For φ=S_mψ, ||ψ||≤c^-1/2||φ||, and ||Wφ||²=<ψ,S_m M S_mψ>≤<ψ,Mψ>. Apply actual augmented coercivity to φ:
+ Re<ψ,H_mψ>≥||D S_mψ||²+r||Wψ||²≥c_L||ψ||².
+Thus H_m and A_m have uniform inverse norm (fixed actual L,r), including at m=0 despite native zeros. S_m itself and inverse local by convergent analytic polynomial calculus in finite-range M with spectrum bounded away from branch. More directly A_m local uniformly; its inverse is exponentially local by weighted conjugation and uniform actual inverse norm (no need A_m accretive itself). All true actual fields admitted; H may adaptive but is a fixed diagonal at the given configuration.
+
+The physical Pf p_hi(m)=Pf(C H_m) with same original constant orientation is real positive at m>0: deform directional mass mI+rM towards I in positive cone, H positive-real since mass≥m, no zero, physical skew-real/J property holds along, orientation matches p(1)>0. At m=0 use continuity and proved uniform nonzero determinant, so positive. This is exactly the original positive directional mass addition (not arbitrary matrix modulus); det A_m=det H_m. The global sign of p_hi is fixed even if H contains all sites.
+
+## 2. Exact centered positive-normal inverse and determinant split including doublers
+Let P be projection onto complement of native D=1 (unit-height doubler slots). On P, native Cayley T=D(1−D)^-1 skew antiHermitian, Γ-odd, physical paired. Since A_m acts as identity on every input in ker(1−D), in decomposition P⊕(1−P), its upper active block equals (T+m+r P M P)(1−D)_P, upper offblock from doubler inputs zero, lower offblock possibly nonzero from M but irrelevant for centered inverse. Thus
+ K_hi(m):=(1−D) A_m^-1=P(T+m+rP M P)^-1P.
+This includes exact native zeros and exact D=1 slots, no inverse of (1−D) on its kernel. For m≥0 actual high gap implies inverse on active P; for m>0 immediate accretivity. Hence
+ Re K_hi=K_hi†(mI+rM)K_hi =K_hi(mI+rM)K_hi†
+on full space with zero doubler action (depending adjoint ordering both identities follow inverse accretive). Physical Γ/J pairing inherited. Let T_m=W K_hi W† in actual redundant output pair coordinates. Then Re T_m≥r T_m†T_m and ≥r T_m T_m†, so R_m=I−r T_m obeys Re R_m≥R_m†R_m, local at fixed first block (W finite support except diagonal hard bank). No exact GW asserted after hard/unnormalized bank.
+
+Actual matrix determinant lemma, valid with arbitrary redundant W:
+ det D_m=det A_m det(I−r W(1−D) A_m^-1 W†)=det H_m det R_m.
+For m>0 native p_m>0, p_hi>0; thus p_m/p_hi=positive sqrt(det R_m), exact true physical factor, no independent law or separate normalization. At m=0 low may vanish and extends by continuity. Exact Woodbury for actual original K_m=(1−D)D_m^-1:
+ W K_m W†=T_m (I−rT_m)^-1,
+since D_m=A_m−rW†W(1−D) and R invertible for m>0 by determinant identity. This is the centered native covariance identity, arbitrary actual hard/ordinary row duplication retained. The physical C charge orientation in source is unchanged; matrix determinant is squared Pf factor only, not an independent Dirac determinant.
+
+## 3. Local analytic high pressure at zero physical mass
+A_m=A_0+m(1−D) affine, with true A_0 inverse norm uniformly bounded; for complex |m|<c_L choose Neumann directly, uniform inverse and fixed weighted exponential locality at smaller rate. No admitted path change or analytic continuation of collar; only proof mass variable. p_hi(m) holomorphic via S_m analytic branch and skew Pf, nonzero on this disk. Log derivative
+ ∂_m log p_hi(m)= (1/2) Tr[A_m^-1(1−D)],
+ ∂_m^q log p_hi(m)=(-1)^{q-1}(q−1)!/2 Tr[(A_m^-1(1−D))^q].
+Exact derivative comes from det A_m=det H_m, positive reference branch at m=0. Each trace diagonal is a true local coefficient with bound C^q(q−1)! independent volume, from actual exponential kernel and row sums (factor spin/color fixed); coordinate hard H held fixed along proof mass. Thus the high factor is uniformly analytic with local mass-pressure coefficients through zero, despite original native low singularities. This is an actual centered positive high determinant source, not just an uncentered auxiliary inverse or ideal free determinant.
+
+But det split by itself does not identify high local scalar coefficients with original integrated pure mass scalar compensation, or guarantee their extensive sum small. Directional mass rM breaks chiral cancellation on high factor alone; linear pressure can require compensation by low factor. Hard local mass-source atlas or nonlinear matched RG is still needed for original complete high-complement pressure. Do NOT compare separately normalized p_hi law with original Z(m), change selected trajectory/m, or infer arbitrary spectral independent height moments from T_m. All earlier physical external reentry unchanged; this is a source of exact high positive-normal determinant structure at fixed actual scale. No U score.
+
+## 4. Actual even high factor and only two local scalar coefficients on physical mass path
+Original native Words(2),(5) paired block decomposition has regular quartets c²+m²(1−c²), and zero unmatched complete Kramers pairs factor m. The number of such zero pairs is n0/2, even because n0^+−n0^- =ν∈4Z with both chiral dimensions even; total pair parity equals difference parity. Equivalently exact mass polynomial has only even powers by literal mismatch selection. Thus p_m=p_{−m} pointwise including zero strata, with same physical orientation. No generic signed mass outside original orientation inserted.
+
+The high p_hi(m) above is holomorphic and nonzero on a uniform small complex m disk and positive on both small real signs (real skew orientation along m from 0, no zero). Define even proof factor p_hi,ev(m)=exp[(log p_hi(m)+log p_hi(−m))/2] with common log branch real at 0. Positive for real m and exactly even holomorphic. Then original p_m/p_hi,ev(m) is positive geometric mean of the two exact low determinant ratios p_m/p_hi(m) and p_{−m}/p_hi(−m); each uses true same fixed H,W with its signed proof mass and determinant identity. This does not claim accretive low R_{−m}, only determinant ratio positivity for small real sign. No normalization or sampling of a new law. The even factor is bookkeeping, not an additional physical mass assignment.
+
+By §3 local trace Taylor, log p_hi,ev(m)−log p_hi,ev(0)=m² Σ_x c_2(U,H;x)+m⁴ Σ_x c_4(U,H;x)+error, with exact local c_q=(-1)^{q-1}/(2q) tr_spin,color[(A_0^-1(1−D))^q]_{xx} for even q. The operator local coefficients and their bounds uniform in actual gauge and H. Entire Taylor remainder after q4 ≤C |V_sites| |m|^6 on fixed smaller disk, since determinant log series converges in operator norm and trace volume count; no derivative of H, held fixed in proof mass. For actual fixed physical period V_sites~a^-4 and all |m|≤aR_mass with R_mass subpower, this is ≤C a² R_mass^6→0 uniformly actual histories. Thus the centered positive high factor's mass-dependent scalar matching can be reduced exactly to two actual local coefficients (plus mass-independent constant). This is a genuine simplification of the required pressure ledger, but it does NOT identify these history-dependent c_2,c_4 with original compensated RG scalar or pay their extensive expectation. Nor does the low determinant geometric mean control independent height remainder. Keep original physical Z_m and compensation; no grade.

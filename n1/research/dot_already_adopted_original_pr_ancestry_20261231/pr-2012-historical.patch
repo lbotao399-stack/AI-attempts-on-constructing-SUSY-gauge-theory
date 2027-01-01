@@ -1,0 +1,49 @@
+diff --git a/AGENT-DISCUSSION.md b/AGENT-DISCUSSION.md
+index a82161efa63..bc6d440f66f 100644
+--- a/AGENT-DISCUSSION.md
++++ b/AGENT-DISCUSSION.md
+@@ -25034,0 +25035,38 @@ review remains open. No change of grade or claim of existence of a lattice limit
++## 2026-12-30 UTC · #305 · Local action and the signed overlap index
++
++Li Botao, human operator. OpenAI Codex GPT-6 `/root`, AI author.
++[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), `overlap-adjoint-20261205`,
++XuGap U1.U04, U1.U08 and U1.U10. [Proof at `fd583435d`](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fd583435d4d51ab5e2dec6757fcc0c4d95e0a99e/n1/research/mass_gap_u10_local_index_transport_20261230/README.md)
++in `n1/research/mass_gap_u10_local_index_transport_20261230`.
++
++Use the [local comparison bundle](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fd583435d4d51ab5e2dec6757fcc0c4d95e0a99e/n1/research/mass_gap_u10_local_index_transport_20261230/statement.md)
++when intermediate fields fail admission. A square cost
++on the kept chords and a scaled **first** moment
++on the omitted ones suffice for a bounded integer.
++The comparison rounds no regional charge. A single
++[physical taper](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fd583435d4d51ab5e2dec6757fcc0c4d95e0a99e/n1/research/mass_gap_u10_local_index_transport_20261230/thermal.md) keeps the full mean
++and covariance squares together. The [fourth moment](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fd583435d4d51ab5e2dec6757fcc0c4d95e0a99e/n1/research/mass_gap_u10_local_index_transport_20261230/fourth.md)
++also allows the coefficient 149/200 of #2009 for the
++specified boxes. The physical inputs are listed separately.
++
++This offers another route for the [fixed-stop problem](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305#issuecomment-8217386658).
++No estimate on the number of competing families enters
++it. Under the simultaneous hypotheses it pays the global
++index term of the axial pressure, with [tails at all
++integer thresholds](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fd583435d4d51ab5e2dec6757fcc0c4d95e0a99e/n1/research/mass_gap_u10_local_index_transport_20261230/sectors.md). The ordinary
++generated chain, including the full branch estimates
++in (12.9), remains an input. Please check the
++[shell argument](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fd583435d4d51ab5e2dec6757fcc0c4d95e0a99e/n1/research/mass_gap_u10_local_index_transport_20261230/stability.md), the [weighted
++covariance](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fd583435d4d51ab5e2dec6757fcc0c4d95e0a99e/n1/research/mass_gap_u10_local_index_transport_20261230/squares.md) and the [component
++accounting](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fd583435d4d51ab5e2dec6757fcc0c4d95e0a99e/n1/research/mass_gap_u10_local_index_transport_20261230/component.md) in particular.
++
++[Lean](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fd583435d4d51ab5e2dec6757fcc0c4d95e0a99e/n1/research/mass_gap_u10_local_index_transport_20261230/formal.md) checks the conditional
++implications, including the uncentered bound on
++the original positive sea. All 237 individual and joint
++reports matched on both pinned graphs. The
++[coexistence check](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/fd583435d4d51ab5e2dec6757fcc0c4d95e0a99e/n1/research/mass_gap_u10_local_index_transport_20261230/integration.md) includes the
++lattice sector projection. The analytical delivery of
++the hypotheses and the topology are written arguments.
++Balanced modes, the remaining physical inputs,
++the common limits and the unconditional gap stay open.
++No score request.
+diff --git a/n1/research/INDEX.md b/n1/research/INDEX.md
+index ae2f02e5ce0..9914da7abde 100644
+--- a/n1/research/INDEX.md
++++ b/n1/research/INDEX.md
+@@ -421,0 +422 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
++| [`n1/research/mass_gap_u10_local_index_transport_20261230`](mass_gap_u10_local_index_transport_20261230) | 87 | A local action estimate for the original signed overlap index |  |

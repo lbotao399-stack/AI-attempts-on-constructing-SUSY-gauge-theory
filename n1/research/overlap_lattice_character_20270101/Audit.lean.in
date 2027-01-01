@@ -1,0 +1,162 @@
+import LatticeCharacter.Final
+import LatticeCharacter.Equivalent
+import LatticeCharacter.Mirror
+import FrameRotations.Final
+import LatticeOpen.Conditions
+
+/-! Compare the exact family inputs, estimate records, data fields and consumer types. -/
+
+#conditions
+
+open Lean Elab Command Meta Filter
+open LatticeGap LatticeDag.Energy
+
+example {F : CouplingFamily} (S : Disk F) (l K : ℕ) (C : ℝ) :
+    PressureRatio.PressureFive S l K C ↔ ∃ u, PressureRatio.FiveAt S l K C u := Iff.rfl
+
+open LatticeDag LatticeDag.FieldNodes LatticeDag.NameList LatticeDag.Construct LatticeOpen
+
+open LatticeCharacter
+open LatticeGap.Xi LatticeDag.Xi
+
+example (P : Programme) (G : Set Label) (o : Ordered.Fields P) :
+    ChargeTwo P G (zeroWords o) ↔
+      ∀ (s : Selection P.R) (k : ℕ), 2 ≤ k → ∀ (V : Fin k → Label) (f : Fin k → GoT.Test)
+        (z : Fin k → ℂ), Sp f → LatticeCharacter.Pure G z V → (∏ j, z j) = -1 →
+        Tiny fun i N => Ordered.corrAO (Ordered.atZero o.R0) (s.p i) (s.c N)
+          (List.ofFn fun j => (V j,f j)) := Iff.rfl
+
+theorem chargeProjection {P : Programme} {op : Selection P.R → Moves} {D : BoundsSplit.Notes P.tr}
+    {X : Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P} (h : CharacterData P op D X n o) :
+    ChargeTwo P D.G (zeroWords o) := h.chargeTwo
+
+run_cmd do
+  let env ← getEnv
+  let patch (t : Expr) := t.replace fun e =>
+    if e.isConstOf ``LatticeCharacter.CharacterOpen then some (mkConst ``FrameRotations.StagedOpen)
+    else if e.isConstOf ``LatticeCharacter.CharacterZero then some (mkConst ``FrameRotations.StagedZero)
+    else if e.isConstOf ``LatticeCharacter.CharacterData then some (mkConst ``FrameRotations.StagedData)
+    else none
+  logInfo "PASS ordered test binder comparison"
+  for (old, new) in [(``FrameRotations.StagedData, ``LatticeCharacter.CharacterData),
+                     (``FrameRotations.StagedOpen, ``LatticeCharacter.CharacterOpen),
+                     (``FrameRotations.StagedZero, ``LatticeCharacter.CharacterZero)] do
+    let fields := getStructureFields env new
+    let rename (f : Name) :=
+      if f == `chargeTwo then `latticeCharge else if f == `toCharacterData then `toStagedData else f
+    unless fields.map rename == getStructureFields env old do throwError "different fields in {new}"
+    for f in fields do
+      let a := (← getConstInfo (new ++ f)).type
+      let b := (← getConstInfo (old ++ rename f)).type
+      if f == `chargeTwo then
+        unless a == (← getConstInfo ``chargeProjection).type && patch a != b do
+          throwError "unexpected character test"
+        logInfo m!"replaced {new} {f}"
+      else
+        unless patch a == b do throwError "projection mismatch at {new} {f}"
+        logInfo m!"retained {new} {f}"
+  for (new, build, old) in [
+      (``LatticeCharacter.final_of_massless_character, ``LatticeCharacter.existence_of_massless_character,
+       ``FrameRotations.final_of_massless_staged),
+      (``LatticeCharacter.final_of_open_character, ``LatticeCharacter.existence_of_open_character,
+       ``FrameRotations.final_of_open_staged),
+      (``LatticeCharacter.final_of_massless_averaged_character, ``LatticeCharacter.existence_of_massless_averaged_character,
+       ``FrameRotations.final_of_massless_averaged_staged),
+      (``LatticeCharacter.final_of_open_averaged_character, ``LatticeCharacter.existence_of_open_averaged_character,
+       ``FrameRotations.final_of_open_averaged_staged)] do
+    let a := (← getConstInfo new).type
+    let b := (← getConstInfo old).type
+    let c := (← getConstInfo build).type
+    let h := c.replace fun e => if e.isConstOf ``LatticeGap.Existence then some (mkConst ``LatticeGap.Final) else none
+    unless a != b && patch a == b && h == a && c != a do throwError "outer type mismatch at {new}"
+    logInfo m!"matched {build} {new} {old}"
+
+elab "#previous_leaves" : command => do
+  let env ← getEnv
+  for (thm, groups) in [(``FrameRotations.final_of_open_staged, [("family", ``PressureRatio.PressureFive), ("programme", ``FrameRotations.StagedOpen)]),
+      (``FrameRotations.final_of_massless_staged, [("", ``PressureRatio.PressureFive), ("massless", ``FrameRotations.StagedZero)])] do
+    let type := (← getConstInfo thm).type
+    let last ← liftTermElabM (forallTelescope type fun _ t => return t.isConstOf ``LatticeGap.Final)
+    unless last do throwError "the conclusion of {thm} is not LatticeGap.Final"
+    for (group, s) in groups do
+      unless type.getUsedConstants.contains s do throwError "{s} is not a hypothesis of {thm}"
+      unless group.isEmpty do
+        let record := if s == ``PressureRatio.PressureFive then ``PressureRatio.FiveAt else s
+        for f in getStructureFieldsFlattened env record (includeSubobjectFields := false) do logInfo m!"previous {group} {f}"
+  if (← getConstInfo ``FrameRotations.final_of_massless_staged).type.getUsedConstants.any fun c => c == ``FrameRotations.StagedOpen || c == ``LatticeOpen.OpenLeaves || c == ``LatticeDag.Ordered.MassComparisonO || c == ``LatticeDag.Ordered.Contact then
+    throwError "final_of_massless_staged mentions a leaf about positive mass"
+
+#previous_leaves
+
+elab "#current_leaves" : command => do
+  let env ← getEnv
+  for (thm, groups) in [(``LatticeCharacter.final_of_open_character, [("family", ``PressureRatio.PressureFive), ("programme", ``LatticeCharacter.CharacterOpen)]),
+      (``LatticeCharacter.final_of_massless_character, [("", ``PressureRatio.PressureFive), ("massless", ``LatticeCharacter.CharacterZero)])] do
+    let type := (← getConstInfo thm).type
+    let last ← liftTermElabM (forallTelescope type fun _ t => return t.isConstOf ``LatticeGap.Final)
+    unless last do throwError "the conclusion of {thm} is not LatticeGap.Final"
+    for (group, s) in groups do
+      unless type.getUsedConstants.contains s do throwError "{s} is not a hypothesis of {thm}"
+      unless group.isEmpty do
+        let record := if s == ``PressureRatio.PressureFive then ``PressureRatio.FiveAt else s
+        for f in getStructureFieldsFlattened env record (includeSubobjectFields := false) do logInfo m!"current {group} {f}"
+  if (← getConstInfo ``LatticeCharacter.final_of_massless_character).type.getUsedConstants.any fun c => c == ``LatticeCharacter.CharacterOpen || c == ``LatticeOpen.OpenLeaves || c == ``LatticeDag.Ordered.MassComparisonO || c == ``LatticeDag.Ordered.Contact then
+    throwError "final_of_massless_character mentions a leaf about positive mass"
+
+#current_leaves
+
+elab "#selection_conditions" : command => do
+  let env ← getEnv
+  let skip : List Name := [``LatticeGap.Final, ``LatticeCharacter.CharacterZero, ``LatticeCharacter.CharacterOpen, ``LatticeCharacter.CharacterData, ``PressureRatio.PressureFive, ``FrameRotations.StagedData, ``FrameRotations.StagedOpen, ``FrameRotations.StagedZero, ``LatticeOpen.OpenLeaves, ``LatticeOpen.MasslessLeaves, ``LatticeOpen.CommonLeaves,
+    ``LatticeDag.Energy.Choice, ``LatticeGap.Selection, ``LatticeGap.Mixture]
+  let own (c : Name) : Bool := [`LatticeCharacter, `FrameRotations, `ChiralAlignment, `AxialCurrent, `TraceSpin, `MassScalar, `ChargedWave, `SparseRunning, `PressureRatio, `VacuumShare, `TrialShift, `RealSlopes, `FirstPeriod, `MagneticVacuum, `SlopeSelection, `PeriodicTests, `FixedWords, `LatticeGap, `LatticeDag, `LatticeOpen, `XuGap, `GoT, `Recon].contains c.getRoot && !skip.contains c
+  for (category, thm) in [
+      ("plain_zero", ``FrameRotations.final_of_massless_staged),
+      ("reduced_zero", ``LatticeCharacter.final_of_massless_character),
+      ("plain_open", ``FrameRotations.final_of_open_staged),
+      ("reduced_open", ``LatticeCharacter.final_of_open_character),
+      ("old_zero", ``FrameRotations.final_of_massless_averaged_staged),
+      ("new_zero", ``LatticeCharacter.final_of_massless_averaged_character),
+      ("old_open", ``FrameRotations.final_of_open_averaged_staged),
+      ("new_open", ``LatticeCharacter.final_of_open_averaged_character)] do
+    let mut todo : Array Name := #[]
+    let mut names : Array Name := #[]
+    let type := (← getConstInfo thm).type
+    todo := todo ++ type.getUsedConstants
+    -- hypotheses of the theorem that are propositions and no structure, without `rest`, which contains the leaves
+    names := names ++ (← liftTermElabM (forallTelescope type fun xs _ => xs.filterMapM fun x => do
+        let t ← inferType x
+        let plain := match t.getAppFn.constName? with
+          | some s => !isStructure env s
+          | none => true
+        let leaves := t.getUsedConstants.any fun c => c == ``LatticeCharacter.CharacterZero || c == ``LatticeCharacter.CharacterOpen || c == ``FrameRotations.StagedOpen || c == ``FrameRotations.StagedZero
+        -- The existential family input is checked and counted with the estimate records above.
+        if plain && !leaves && !t.isAppOf ``PressureRatio.PressureFive && (← isProp t) then return some (`hypothesis ++ (← x.fvarId!.getUserName)) else return none))
+    let mut seen : NameSet := {}
+    while h : 0 < todo.size do
+      let c := todo[todo.size - 1]
+      todo := todo.pop
+      if seen.contains c || !own c then continue
+      seen := seen.insert c
+      let some info := env.find? c | continue
+      if isStructure env c then
+        let ctor := getStructureCtor env c
+        let (found, used) ← liftTermElabM (forallTelescope ctor.type fun xs _ => do
+          let mut found : Array Name := #[]
+          let mut used : Array Name := #[]
+          for x in xs[ctor.numParams:] do
+            let t ← inferType x
+            used := used ++ t.getUsedConstants
+            let nested := match t.getAppFn.constName? with
+              | some s => own s && isStructure env s
+              | none => false
+            if (← isProp t) && !nested then found := found.push (c ++ (← x.fvarId!.getUserName))
+          return (found, used))
+        names := names ++ found
+        todo := todo ++ used
+      else if let .defnInfo d := info then
+        -- types and propositions are unfolded, other functions are not
+        if ← liftTermElabM (forallTelescope info.type fun _ t => return t.isSort) then todo := todo ++ d.value.getUsedConstants
+    for x in (names.map toString).qsort (· < ·) |>.toList.eraseDups do logInfo m!"{category} {x}"
+
+#selection_conditions

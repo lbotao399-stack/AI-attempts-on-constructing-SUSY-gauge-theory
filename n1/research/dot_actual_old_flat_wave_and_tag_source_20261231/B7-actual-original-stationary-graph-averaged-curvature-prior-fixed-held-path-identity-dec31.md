@@ -1,0 +1,26 @@
+# Actual original stationary graph prior has a fixed held path shape (first/ordinary variable source)
+
+## 1. Literal donor
+
+The original source `ActualStationaryGraphHav432.lean` already provides `actualStationaryPeriodicDegreeBank` and `actualStationaryAveragedDegreeBank`, on a specified actual curvature-incidence `inc`, actual path key family `Key`, exact `decode`, actual numerical stationary Taylor tensor B, actual U, true cut, complete physical readMap, stride and rate a. This is not an arbitrary full matrix supplied after integration. The degree bank has Path=Key; lift is stride times signedNet of its endpoint, read-list from actual degree reads inc/readMap/decode, weight exp(a*stride*actual degree length). Its coefficient alone uses actual U and B. The actual degree 1 and 2 tensors are the genuine prior stationary G1,G2 produced by the original recovery recurrence; this note does NOT manufacture those tensors or their actual estimates.
+
+The averaged donor literally pulls U back by every fixed finite signed-coordinate channel h and translation t, with actual negative-predecessor reads and the same normalized Haar color tensor. It applies the fixed spin-reality average, improper particle-hole adjoint branch and spatial pushforward; then unions all t,h labels and divides by their genuine finite counts and restores AP exactly once with the real lifted endpoint. Its coefficient may depend on U and B; its Path, read, weight and lift do not. The complete original selected branch/tensor/curvature key and every actual read are retained, rather than using the evaluation field to choose a new path label.
+
+## 2. Exact structural identity before any finite truncation
+
+For any SAME literal inc/Key/decode/readMap/stride/a/cut, compare evaluations at U_z,B_z and U_0,B_0. For the periodic degree bank the identity label equivalence is the identity on Key, and the other three identities (lift, reads, weight) hold literally. Transfer these four identities through actual donor operations:
+
+- finite whole-block color Haar average is coefficient-only;
+- spin-reality image adds exactly two spin labels and reuses the corresponding underlying path key, preserving structural identity, and the average is a fixed disjoint-sum key followed by scalar scale;
+- actual improper test depends only on deterministic h, so both evaluations take the same branch. Adjoint swaps endpoints, reverses the same signed lift and transforms the actual read list by the same fixed operation. The minus sign scales only coefficient;
+- spatial push adds fixed spin labels and fixed shifted endpoints, with the same signed coordinate lift and physical read list;
+- sum over t,h is dependent-sum congruence at the SAME deterministic t,h and the preceding key equivalence, no averaging of the path supports. It carries exact weight, lift and read-list equality term by term;
+- restoreAP scales only coefficient by the same actual cut and lifted endpoint. No independent gauge law enters.
+
+Thus the complete averaged degree bank satisfies exactly the four fields of `ActualHeldPhysicalPathIdentity` (original `ActualFirstHeldAuthorPrimitiveBindings432.lean`). This uses identity/deterministic dependent-sum equivalences of the same actual keys, not equal cardinalities. Combining actual degree1 and degree2 banks by disjoint sum gives the actual prior stationary graph Γ=G1+G2 on one fixed physical held label shape; actual original higher-degree discarded terms are elsewhere and are not set equal to these two degrees. Coefficient evaluation is on W of the corrected pair, while output graph uses Ustar, with properly distinct physical read maps. The respective fixed inc, Key, decode, complete readMap, cut, stride and rate are those of the actual selected group before the held draw; arbitrary moving fit/branch rosters do not satisfy this identity.
+
+## 3. Source consequence and genuine remaining producer
+
+Use the same ordinary variable-history numerical W/X/P1 bank in the companion four files. Unlike feeding arbitrary GinW, instantiate GinW by precisely this degree bank evaluated on W and Gout by the corresponding actual outgoing G1,G2 bank on Ustar. Their structural identity, plus the literal fixed variable-history S/P0/H/corrector, determines the same primitive and Graph/Contour path shapes at all used z. Ordinary finite held families can then use the original actualPhysicalHeldFamily (path identity four fields), selecting the true finite subrosters at z0 and using the original author slot reindex. The actual stationary Iout−Iin, coupling compensation, and one physical scalar ledger enter separately, not duplicate contour log.
+
+This genuinely supplies the structural held-path identity from existing actual stationary source, conditional on the actual tensor and fixed-key selected source registration. It does not supply the old stationary G1,G2 tensor recovery and complete per-key physical numerical bound, actually populated decode/negative/read guard or the positive full selected hCost. No native replay, no actual U19 source closure or score. In Lean, if the dependent projection through the deterministic improper branch does not reduce by rfl, use the branch split and dependent Sigma/Sum congruence; do not claim reflexivity for arbitrary GinW.

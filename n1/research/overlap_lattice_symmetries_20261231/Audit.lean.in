@@ -1,0 +1,105 @@
+import LatticeSymm.Roots
+import LatticeSymm.Independent
+import LatticeOpen.Count
+import LatticeOpen.Conditions
+
+/-!
+Mechanical comparison with both frozen roots. Only the data conjunction
+may change. Its contents are checked in both directions by core_iff
+and massless_iff with the *same* witnesses. The enumeration below adapts
+LatticeOpen.Count and LatticeOpen.Conditions to the new pair of consumers.
+-/
+
+#open_leaves
+#conditions
+
+open Lean Elab Command Meta
+
+private def stripData (t : Expr) (head : Name) (skip : Nat) : Expr :=
+  t.replace fun e => do
+    guard (e.isAppOfArity ``And 2)
+    let x := e.appFn!.appArg!
+    guard (x.isAppOfArity ``Exists 2)
+    let .lam _ _ b _ := x.appArg! | none
+    guard (b.isAppOf head)
+    let mut tail := e.appArg!
+    for _ in [:skip] do
+      guard (tail.isAppOfArity ``And 2)
+      tail := tail.appArg!
+    return tail
+
+run_cmd do
+  for (new, old, skip) in
+      [(``LatticeSymm.final_of_massless, ``LatticeOpen.final_of_massless_averaged, 0),
+       (``LatticeSymm.final_of_open, ``LatticeOpen.final_of_open_averaged, 1)] do
+    let a := (← getConstInfo new).type
+    let b := (← getConstInfo old).type
+    let a' := stripData a ``LatticeSymm.Core skip
+    let b' := stripData b ``LatticeOpen.AveragedRenorm 2
+    unless a != a' && b != b' && a' == b' do throwError "outer type mismatch at {new}"
+    logInfo m!"matched {new} {old}"
+
+elab "#symm_leaves" : command => do
+  let env ← getEnv
+  for (thm, groups) in [(``LatticeSymm.final_of_open, [("family", ``Recon.ScalarEstimates), ("programme", ``LatticeOpen.OpenLeaves)]),
+      (``LatticeSymm.final_of_massless, [("", ``Recon.ScalarEstimates), ("massless", ``LatticeOpen.MasslessLeaves)])] do
+    let type := (← getConstInfo thm).type
+    let last ← liftTermElabM (forallTelescope type fun _ t => return t.isConstOf ``LatticeGap.Final)
+    unless last do throwError "the conclusion of {thm} is not LatticeGap.Final"
+    for (group, s) in groups do
+      unless type.getUsedConstants.contains s do throwError "{s} is not a hypothesis of {thm}"
+      unless group.isEmpty do
+        for f in getStructureFieldsFlattened env s (includeSubobjectFields := false) do logInfo m!"after {group} {f}"
+  if (← getConstInfo ``LatticeSymm.final_of_massless).type.getUsedConstants.any fun c => c == ``LatticeOpen.OpenLeaves || c == ``LatticeDag.Ordered.MassComparisonO || c == ``LatticeDag.Ordered.Contact then
+    throwError "final_of_massless mentions a leaf about positive mass"
+
+#symm_leaves
+
+elab "#symm_conditions" : command => do
+  let env ← getEnv
+  let skip : List Name := [``LatticeGap.Final, ``Recon.ScalarEstimates, ``LatticeOpen.OpenLeaves, ``LatticeOpen.MasslessLeaves, ``LatticeOpen.CommonLeaves,
+    ``LatticeDag.Energy.Choice, ``LatticeGap.Selection, ``LatticeGap.Mixture]
+  let own (c : Name) : Bool := [`LatticeSymm, `LatticeGap, `LatticeDag, `LatticeOpen, `XuGap, `GoT, `Recon].contains c.getRoot && !skip.contains c
+  for (category, thm) in [("old_zero", ``LatticeOpen.final_of_massless_averaged),
+      ("old_open", ``LatticeOpen.final_of_open_averaged), ("new_zero", ``LatticeSymm.final_of_massless),
+      ("new_open", ``LatticeSymm.final_of_open)] do
+    let mut todo : Array Name := #[]
+    let mut names : Array Name := #[]
+    let type := (← getConstInfo thm).type
+    todo := todo ++ type.getUsedConstants
+    -- hypotheses of the theorem that are propositions and no structure, without `rest`, which contains the leaves
+    names := names ++ (← liftTermElabM (forallTelescope type fun xs _ => xs.filterMapM fun x => do
+        let t ← inferType x
+        let plain := match t.getAppFn.constName? with
+          | some s => !isStructure env s
+          | none => true
+        let leaves := t.getUsedConstants.any fun c => c == ``LatticeOpen.OpenLeaves || c == ``LatticeOpen.MasslessLeaves
+        if plain && !leaves && (← isProp t) then return some (`hypothesis ++ (← x.fvarId!.getUserName)) else return none))
+    let mut seen : NameSet := {}
+    while h : 0 < todo.size do
+      let c := todo[todo.size - 1]
+      todo := todo.pop
+      if seen.contains c || !own c then continue
+      seen := seen.insert c
+      let some info := env.find? c | continue
+      if isStructure env c then
+        let ctor := getStructureCtor env c
+        let (found, used) ← liftTermElabM (forallTelescope ctor.type fun xs _ => do
+          let mut found : Array Name := #[]
+          let mut used : Array Name := #[]
+          for x in xs[ctor.numParams:] do
+            let t ← inferType x
+            used := used ++ t.getUsedConstants
+            let nested := match t.getAppFn.constName? with
+              | some s => own s && isStructure env s
+              | none => false
+            if (← isProp t) && !nested then found := found.push (c ++ (← x.fvarId!.getUserName))
+          return (found, used))
+        names := names ++ found
+        todo := todo ++ used
+      else if let .defnInfo d := info then
+        -- types and propositions are unfolded, other functions are not
+        if ← liftTermElabM (forallTelescope info.type fun _ t => return t.isSort) then todo := todo ++ d.value.getUsedConstants
+    for x in (names.map toString).qsort (· < ·) |>.toList.eraseDups do logInfo m!"{category} {x}"
+
+#symm_conditions

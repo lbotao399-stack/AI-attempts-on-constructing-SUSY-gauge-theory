@@ -1,0 +1,12 @@
+'Step17Source.Occupied.Marked.actualStationaryCoverAnchorSplit432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualStationaryCoverAnchorEndpoint432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualStationaryCoverAnchorLast432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualStationaryCoverAnchorPeriodic432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

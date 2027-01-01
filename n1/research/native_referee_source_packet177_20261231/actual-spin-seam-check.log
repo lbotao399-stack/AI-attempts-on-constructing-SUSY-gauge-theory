@@ -1,0 +1,3 @@
+PASS 47 exact author spin heat-crossing identities
+PASS 55 including actual charge conjugation/initial-final pair reflection
+PASS 10153 including actual seam relocation, N=4...200

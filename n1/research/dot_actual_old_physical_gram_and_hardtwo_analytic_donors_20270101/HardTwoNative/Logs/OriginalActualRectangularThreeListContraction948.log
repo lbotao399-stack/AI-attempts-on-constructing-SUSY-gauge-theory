@@ -1,0 +1,24 @@
+'OriginalActualRectangularThreeListContraction948.rectangular_pair_CAR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualRectangularThreeListContraction948.inherited_mixed_CAR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualRectangularThreeListContraction948.inherited_mixed_antisym' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualRectangularThreeListContraction948.inherited_mixed_intact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualRectangularThreeListContraction948.rowBound_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualRectangularThreeListContraction948.bothBound_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualRectangularThreeListContraction948.rectangular_contract_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualRectangularThreeListContraction948.rectangular_three_list_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

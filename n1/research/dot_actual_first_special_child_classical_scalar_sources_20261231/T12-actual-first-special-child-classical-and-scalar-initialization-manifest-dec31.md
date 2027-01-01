@@ -1,0 +1,9 @@
+# Actual first special stationary child classical and scalar initialization: exact source manifest
+Independent Author ACCEPT mathematical scope:
+10d23d6d01b8b355827a12f2449406c7a03b14973caa67c0edf9682d3a703343  T12-actual-first-special-stationary-hypercubic-kinetic-and-zero-moment-bank-dec31.md
+78838d91cb3e8746d9a58e93b532822e9398576e06dd31e3543564d3765620e9  T12-actual-first-compound-stationary-child-C3-C4-fixed-initial-radius-dec31.md
+5f75b058b555212ffc2781fe9c0f4152a73a92fdc31e6c2eff2d32545f55fb4b  ActualFirstUncutStationaryChildQuartic432.lean
+
+First: actual signed hypercubic degree2 tensor, Ward a=0,c=-b, actual physical H(0)=I and complete transverse row subtraction, midpoint evenness after lower zeros, existing actual coupled n2 lift at smaller strip yields U(0)=0 and positive finite initial gauge-loop/matter-scalar radius.
+Second: actual hard V3 ordered BCH, full composite Q3 incl mixed DQ2[V2], exact soft relative J3; raw Wilson log chord quartic equivalent sine+1/8; full real physical first stationary f and exchange, complete B-only terms retained, modified hard-two+one-soft outgoing represented base and fresh full transported C3 quartic subtraction before n4. Actual fixed stage radius, no arbitrary uniform L*.
+Third: exact source candidate imports ActualFirstStationaryUncutWilsonJet432 and ActualOrdinaryStationaryNextQuarticResidual432; uses actual measured QGerm3 with literal hard input V1+tV2+t²V3, true sine coordinate third jet, color fourth norm with one κ/H weighting, true LtreeᵀLtree and physical exchange under actual full solve. Output base []+[step] in modified hard-two history, not raw top or bare-only ordinary. Amended final SHA (supersedes 10cef3b…). Native syntax/replay remains separate. The true actual QGerm3 identification, H_out Schur, universal absolute cover and coupled Laurent source registration are required. No selected all-assignment Hreg, full T12 or score.

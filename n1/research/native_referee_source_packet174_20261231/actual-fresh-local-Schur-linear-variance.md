@@ -1,0 +1,24 @@
+# Fresh local linear perturbation through exact renormalized Schur endpoints: stochastic contraction receiver
+
+Companion B7 actual free renormalized derivative endpoints (correct nested metric) and B1 true ordinary normalized fresh bond noise. This is a conditional finite-layer stochastic operator receiver, not proof accumulated raw Schur perturbation remains in this class. Same actual forward filtration; first hard2 physical Pf-reweighted noise excluded.
+
+Let F=O(D+rP)^-1, G=(D+rP)^-1 O† be actual derivative endpoints on a HELD reference, r=1/(L−1), and suppose true endpoint kernel bounds (proved free, or actual reference separately)
+ ||F(y,x)||,||G(x,y)||≤C L^-1 exp(−c d(x,Ly)/L)
+with uniform constants. Thus column ℓ² norm of F at each fine x ≤C L^-1 (bounded coarse exponential lattice sum); ||G||op≤C L by Schur (fine row/col ∼L^-1 and L³). Genuine exact D-direction renormalized Schur derivative is Lr² F X G, with Lr²≤C/L.
+
+Let X=Σ_b Σ_{α=1}^3 ξ_{b,α} A_{b,α}, where actual fresh local bond vector ξ_b independent centered conditional on held past, E||ξ_b||²≤C δ² (B1 exact ordinary k(E) with δ²=1/t≈1/β). A_{b,α} deterministic/held linear response matrices to these actual local noises, localized about literal bond b with two-endpoint envelope
+ ||A_{b,α}(x,z)||≤C exp(−c'[d(x,b)+d(z,b)]).
+For native D this type of true link derivative was previously proven by gap resolvent. For arbitrary accumulated effective raw operator, this envelope and predictability must be independently established; not assumed.
+
+For fixed held coarse vector v, put w=Gv. From column ℓ² F bound and exponential A envelope, weighted Cauchy over input z gives
+ ||F A_{b,α} w||² ≤C L^-2 Σ_z exp(−c''d(z,b)) ||w(z)||².
+Indeed F A acting on w: triangle over x of column norm F times A_xz, then exponential sum in x bounded; CS in z. Sum b,α finite incidence exponential tails yields
+ Σ||F A_{b,α} w||²≤C L^-2||w||²≤C||v||².
+
+Conditional centered independent bond noises have zero cross terms between distinct b (within bond component covariance bounded by Cδ² I, no independent components assumed). Therefore EXACT same-law quadratic stochastic source
+ E[||Lr² F X G v||² | past] ≤ (Lr²)² Cδ² Σ||F A_{b,α} Gv||² ≤ C δ² L^-2 ||v||²,
+and mean zero. Uniform on any held subspace as quadratic form, no ancestor volume or deterministic CL amplification. This is the variance counterpart to deterministic stationary curvature derivative CL × L^-2=C/L. For ordinary true noise δ²≈1/β, linear local stochastic input is suppressed by L^-2 in variance. Could use matrix Bernstein/positive covariance if actual fresh link dependence and finite/exponential neighborhoods quantified, but not asserted here.
+
+Physical scope: endpoint maps must be held before current fresh noise or comparison made at held coherent reference; actual derivative of accumulated raw effective Schur may depend on earlier shared histories and need larger/nonlocal response. Nonlinear Taylor remainder, row-coordinate O variation, geometric coherent predictor drift and actual physical low spectral comparison remain separate. This is not changing sea or using arbitrary stochastic surrogate. Parent notified, peer requested.
+## Whole predictable delocalized subspace concentration (conditional, optional)
+On held subspace L_test of coarse input, max evaluation leverage ℓ, actual bounded centered k-bond noises, the same derivative response Z=Lr² F X G has deterministic operator norm C_L by Schur, local exponential kernels. Truncate endpoint and A_b path distances at R in corresponding fixed lattice units, preserving locality relative actual fresh bond b; op difference ≤C_L exp(−cR) uniformly because bounded noise and coefficient tails. Finite shifted support now has polynomial R neighborhood. Each coarse output site row of Z_R restricted to L_test has op norm≤P(R,L)√ℓ (finite scalar coefficient row sum and leverage). Its PSD row Gram X_y≤Pℓ I, total Σ X_y=Z_R† Z_R≤C_L I. Deterministic output dependency graph on fresh bonds degree polynomial R; finite coloring yields independence within color. Then Σ E(X_y−EX_y)²≤Pℓ ΣE X_y≤Pℓ I in each color. Matrix Bernstein and union over colors gives conditional Gram deviation τ with probability ≤P(R,L) dim(L_test) exp(−c τ²/(P(R,L)ℓ)) for 0<τ≤1 (polynomial losses absorbed through color count). Combined with preceding expected norm ≤Cδ²/L² and truncation error, gives actual whole predictable L_test operator squared norm ≤Cδ²/L²+τ+Ce^-cR except that conditional failure. At wide observer j*=N^η and true leverage ℓ≤exp(−cN^η), choosing polynomial R and τ=β^-K makes failure superrapid despite polynomial losses. This is not independence of physical repaired outputs: only actual held derivative linear response to fresh ordinary noise, and any future/adaptive subspace would need preceding candidate correction. No accumulated raw proof.

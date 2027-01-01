@@ -1,0 +1,33 @@
+cold2-period-native/ActualSelectedPeriodCells432.lean:32:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+cold2-period-native/ActualSelectedPeriodCells432.lean:46:17: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+cold2-period-native/ActualSelectedPeriodCells432.lean:46:17: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+cold2-period-native/ActualSelectedPeriodCells432.lean:58:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+cold2-period-native/ActualSelectedPeriodCells432.lean:82:19: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+cold2-period-native/ActualSelectedPeriodCells432.lean:82:19: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'TargetReconstruction.Reconstruction.ActualSelected.Periods.selected_periods' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TargetReconstruction.Reconstruction.ActualSelected.Periods.selected_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TargetReconstruction.Reconstruction.ActualSelected.Periods.midSide_physical_period' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TargetReconstruction.Reconstruction.ActualSelected.Periods.common_link_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'TargetReconstruction.Reconstruction.ActualSelected.Periods.fine_site_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

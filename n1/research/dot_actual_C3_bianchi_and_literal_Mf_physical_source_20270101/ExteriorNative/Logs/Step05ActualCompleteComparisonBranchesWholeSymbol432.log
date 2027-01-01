@@ -1,0 +1,26 @@
+restore-native/step05-lane/imports/Step05ActualCompleteComparisonBranchesWholeSymbol432.lean:41:65: warning: This simp argument is unused:
+  smul_mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [actualComparisonModeBranchValue432, ̲branchJoin, ̲actualComparisonExteriorModeWord432,
+      actualExteriorVectorWord432, ̲List.map_append, ̲List.prod_append,s̵ ̲mul_m̵u̵l̵_̵a̵ss̵o̵c̵,̵mul_s̵m̵u̵l̵_̵comm, ̲smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+restore-native/step05-lane/imports/Step05ActualCompleteComparisonBranchesWholeSymbol432.lean:41:80: warning: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  simp [actualComparisonModeBranchValue432, ̲branchJoin, ̲actualComparisonExteriorModeWord432,
+      actualExteriorVectorWord432, ̲List.map_append, ̲List.prod_append, ̲smul_mul_assoc,m̵u̵l̵_̵ ̲smul_c̵o̵m̵m̵,̵smul_̵s̵m̵u̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+restore-native/step05-lane/imports/Step05ActualCompleteComparisonBranchesWholeSymbol432.lean:71:8: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵a̵c̵t̵u̵a̵l̵O̵r̵i̵g̵i̵n̵a̵l̵C̵o̵m̵p̵a̵r̵i̵s̵o̵n̵M̵o̵d̵e̵S̵l̵o̵t̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵C̵o̵m̵p̵a̵r̵i̵s̵o̵n̵S̵i̵g̵n̵e̵d̵M̵o̵d̵e̵4̵3̵2̵,̵h̵]̵[̲a̲c̲t̲u̲a̲l̲O̲r̲i̲g̲i̲n̲a̲l̲C̲o̲m̲p̲a̲r̲i̲s̲o̲n̲M̲o̲d̲e̲S̲l̲o̲t̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲C̲o̲m̲p̲a̲r̲i̲s̲o̲n̲S̲i̲g̲n̲e̲d̲M̲o̲d̲e̲4̲3̲2̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualCompleteComparisonBranchesWholeSymbol432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

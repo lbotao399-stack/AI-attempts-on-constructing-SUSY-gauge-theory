@@ -1,0 +1,82 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 41 TrialShift source and object pairs
+PASS 32 VacuumShare source and object pairs
+PASS 36 PressureRatio source and object pairs
+PASS 45 SparseRunning source and object pairs
+PASS 42 ChargedWave source and object pairs
+PASS 25 MassScalar source and object pairs
+PASS 23 TraceSpin source and object pairs
+PASS 32 AxialCurrent source and object pairs
+PASS 42 ChiralAlignment source and object pairs
+PASS 55 FrameRotations source and object pairs
+PASS 17 LatticeSymm source and object pairs
+PASS 133 original fit and local reset modules
+PASS 55 LatticeCharacter source and object pairs
+PASS 465 finite sources and objects
+PASS 52 OrderedIndex source and object pairs
+PASS 456 vacuum sources and objects
+PASS 41 OddVacuum source and object pairs
+checked FittedMoments.Turn 2
+checked FittedMoments.Budget 5
+checked FittedMoments.Raw 3
+checked FittedMoments.Sums 4
+checked FittedMoments.Powers 3
+checked FittedMoments.Sampling 3
+checked FittedMoments.Mean 5
+checked FittedMoments.Ceiling 3
+checked FittedMoments.Smear 3
+checked FittedMoments.Products 4
+checked FittedMoments.Correction 1
+checked FittedMoments.Answer 2
+checked FittedMoments.Finite 3
+checked FittedMoments.Adjacent 6
+checked FittedMoments.Cofinal 3
+checked FittedMoments.Common 5
+checked FittedMoments.Ladder 3
+checked FittedMoments.Rapid 4
+checked FittedMoments.Volume 3
+checked FittedMoments.Comparison 3
+checked FittedMoments.Diagonal 5
+checked FittedMoments.Gain 2
+checked FittedMoments.Scan 3
+checked FittedMoments.Prices 5
+checked FittedMoments.Occupation 4
+checked FittedMoments.PowersPaid 3
+checked FittedMoments.Three 2
+checked FittedMoments.Estimate 3
+checked FittedMoments.Scaled 4
+checked FittedMoments.Original 3
+checked FittedMoments.Climb 3
+checked FittedMoments.Detector 5
+checked FittedMoments.Absorb 2
+checked FittedMoments.MassRange 2
+checked FittedMoments.Physical 5
+PASS 119 individual and joint reports
+PASS retained projections and programmes. Same theories, selections and names.
+leaves massless: 24 -> 24, one signed-test substitution
+leaves programme: 25 -> 25, one signed-test substitution
+PASS same selectors and ordered zero-mass fields in the charge-two test
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+finite dependency check passed, 50756 constants
+cutoff dependency check passed, 50838 constants
+probability dependency check passed, 47819 constants
+spacing dependency check passed, 48044 constants
+cofinal dependency check passed, 51877 constants
+reference dependency check passed, 48050 constants
+charge dependency check passed, 51955 constants
+leakage dependency check passed, 51947 constants
+kernel input 119 roots, 52051 constants
+kernel accepted 119 roots, axioms #[propext, Classical.choice, Quot.sound]
+PASS 35 modules with identical sources, objects and reports

@@ -7,7 +7,7 @@ Closed statements for Steps 19 to 22 and for the choice of sequences, in the typ
 only; every statement is a `Prop` with its own name. No statement mentions the renormalization group. What the earlier steps have to supply is a
 hypothesis.
 
-**Labels.** The fields are labelled by a complex vector space `V`, not by the 18 labels of `Paper.Field`. The target is the
+**Labels.** The fields are labelled by a complex vector space `V`, not by the labels of `Paper.Field`. The target is the
 case `V = Field → ℂ` (section 4). A larger `V`, for example all local fields, uses the same theorems, and `Restriction`
 leads from it to the target.
 
@@ -70,7 +70,7 @@ def ForwardCone {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H] (U :
     ∀ ψ, ∫ a : Space, f a • U a ψ = 0
 
 /-- The clauses of `Paper.IsWightman`, without `vacuum_unique`, for labels in `V`. The clause `antisymmetric` is about the
-18 labels and stands in section 4. -/
+labels of the target and stands in section 4. -/
 structure Wightman (o : Ops V) (T : Theory V) : Prop where
   vacuum_unit : ‖T.vacuum‖ = 1
   vacuum_mem : T.vacuum ∈ T.domain
@@ -250,7 +250,7 @@ def Restriction : Prop :=
       ∀ Ω : T.domain, (Ω:T.H) = T.vacuum → T'.domain.map i.toLinearMap =
         Submodule.span ℂ {ψ : T.H | ∃ w : List (V' × Test), ψ = T.word (w.map fun e => (j e.1,e.2)) Ω}
 
-/-! ## 4. The 18 labels of the target -/
+/-! ## 4. The labels of the target -/
 
 /-- `o` has the coefficients `Paper.covariance` and `Paper.conjugation`. -/
 structure ForTarget (o : Ops (Field → ℂ)) : Prop where
@@ -260,7 +260,7 @@ structure ForTarget (o : Ops (Field → ℂ)) : Prop where
 /-- Such operations exist. -/
 def TargetOps : Prop := ∃ o, ForTarget o
 
-/-- The theory with the 18 fields of `Paper.Field`. -/
+/-- The theory with the fields of `Paper.Field`. -/
 def Theory.toTarget (T : Theory (Field → ℂ)) : QuantumTheory where
   H := T.H
   vacuum := T.vacuum

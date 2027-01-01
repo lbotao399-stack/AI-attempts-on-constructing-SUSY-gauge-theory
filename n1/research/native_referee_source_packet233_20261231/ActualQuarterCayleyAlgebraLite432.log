@@ -1,0 +1,2 @@
+'ActualQuarterCayleyAlgebraLite.cayley_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualQuarterCayleyAlgebraLite.cayley_pair_of_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,786 @@
+{
+  "NullTwist.Equivalent.descend": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Equivalent.fields": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Equivalent.ordered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Equivalent.ordered_corr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Equivalent.ordered_mean": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Equivalent.ordinary_corr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Equivalent.plain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Equivalent.plain_mean": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Equivalent.reverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Equivalent.zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Preserves.contact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Preserves.data": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Preserves.many": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Preserves.massless": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Preserves.models": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Preserves.open_data": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Preserves.reflection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Preserves.rotation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Preserves.test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Preserves.ward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Preserves.words": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Shift.compatible_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Shift.component": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Shift.fails": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Shift.never": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Shift.parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.Shift.same_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.actual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.agrees.average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.agrees.from_aligned": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.agrees.refl": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.agrees.trans": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.agrees.turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.as_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.at_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.at_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.at_site": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.average_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.average_modulo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.centered_congr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.charge_without_matching": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.companion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.equivariant.average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.equivariant.on_generators": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.equivariant.step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.eventuallyRaw.plus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.exists_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.expect_congr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.exteriorTest.realize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.exteriorTest.separated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.exterior_charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.exterior_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.exterior_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.from_each": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.functional": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.good_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.good_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.high_coeff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.invisible_dim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.invisible_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.invisible_quarter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.invisible_slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.isRen_switch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.kernel_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.late_null": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.leading": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.level_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.lifted_charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.linked.error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.linked.into_ordered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.linked.into_plain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.linked.represented": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.linked.test_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.list_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.literal_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.local_moment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.massive_mon": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.massive_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.mean_congr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.moment_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.moment_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.moment_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.nontrivial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.of_each": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.onLevels.each": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.onSeeds.full": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.one_character": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.open_boundary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.open_companion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.order_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.order_congr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.pair_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.parity_radical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.patch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.perturb_good": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.perturb_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.perturb_null": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.perturb_parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.perturb_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.physical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.product_congr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.radical_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.raw_on_level": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.raw_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.read_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.read_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.read_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.replace_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.replace_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.replace_slots": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.representative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.restore_open": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.restore_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.row_update": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.same.plus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.same_moment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.same_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.same_representatives": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.same_smear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.same_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.seed_parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.seed_project": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.seed_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.separate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.separate_tiny": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.signed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.small_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.smaller": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.smear_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.span_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.spin_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.stable_radical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.stable_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.strict_exterior": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.strictly_weaker": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.switch_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.switch_raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.switch_same": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.tails_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.tails_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.tails_on_level": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.tails_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.test_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.to_levels": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.turn_four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.turn_update": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.unchanged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.uniform": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.update_labels": [
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.weighted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.word_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.word_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.word_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.zero_boundary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NullTwist.zero_companion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

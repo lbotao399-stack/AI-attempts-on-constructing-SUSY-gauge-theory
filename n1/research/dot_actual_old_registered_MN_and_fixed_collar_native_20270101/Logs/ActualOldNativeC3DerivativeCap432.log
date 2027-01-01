@@ -1,0 +1,11 @@
+ActualOldNativeC3DerivativeCap432.lean:11:68: warning: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldNativeC3DerivativeCap432.lean:25:43: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.actualOldNativeC3DerivativeCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

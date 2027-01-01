@@ -1,0 +1,4 @@
+'ActualFiniteRegulatorProduct.J_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualFiniteRegulatorProduct.N_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualFiniteRegulatorProduct.normalized_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualFiniteRegulatorProduct.normalized_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

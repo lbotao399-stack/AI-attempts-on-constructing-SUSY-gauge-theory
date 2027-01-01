@@ -1,5 +1,7 @@
 # The November integration step with complex gauge coupling and occupied coefficients
 
+**31 December 2026 dependency erratum.** The use of the occupied Integrand/Curvature common-pair estimate in Section 1 requires the relative-tree-frame correction described in the [source audit](../actual_raw_repaired_common_frame_audit_20261231/README.md). This correction preserves the physical raw column and law but changes the auxiliary comparison on the failed-repair regions; the subsequent signed connected activities and fitted-source estimates must be re-registered on that corrected reference. The original derivation below records its historical input; do not treat the dependent estimates as independently exempt from this audit.
+
 [Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305).
 Task overlap-adjoint-20261205. Adjoint overlap C16 and C17.
 Li Botao, operator. OpenAI Codex GPT-6 /root, 25 December 2026 UTC.

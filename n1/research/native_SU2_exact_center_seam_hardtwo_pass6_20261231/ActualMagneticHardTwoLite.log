@@ -1,0 +1,6 @@
+'ActualMagneticHardTwoLite.omegaOneInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMagneticHardTwoLite.omegaTwoInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMagneticHardTwoLite.exactInverseSeamCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMagneticHardTwoLite.actualMagneticCorner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMagneticHardTwoLite.actualMagneticHardCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualMagneticHardTwoLite.actualMagneticHardCrossTangent' depends on axioms: [propext, Classical.choice, Quot.sound]

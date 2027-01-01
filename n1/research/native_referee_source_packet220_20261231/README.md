@@ -1,0 +1,5 @@
+# Actual Generation columns, broad OS carrier, and physical hybrid-gap refinements
+
+Independent mathematical source reviews: Cold2 accepted the measured finite generation coefficient construction (high spanning case only); D01 accepted the broad OS long-pair, compact continuity, narrow slab and old spectrum arguments; B7 and U13 accepted the buffered cutoff and held coherent multipulse conditional hybrid-gap bounds. The buffered single-pulse bound reaches every 0<b<2 if actual strong physical leakage is available; choose the gap exponent strictly below 2 as well as the stated coupling exponents, so the low mass-squared error is negligible. Actual localized frame abundance remains required. The alternative coherent held four-dimensional frame requires independent physical proof and is not a consequence of local rank alone.
+
+These are exact mathematical source notes, not full native transitive replay or a score claim. The actual chronological quantitative estimate, arbitrary-word native continuity integration and unconditional coverage of hybridized native modes remain open. No score or manuscript body edited.

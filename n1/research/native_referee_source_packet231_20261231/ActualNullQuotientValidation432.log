@@ -1,0 +1,5 @@
+'ActualNullQuotientValidation.actualPointNull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualNullQuotientValidation.actualNullSlotReplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualNullQuotientValidation.actualQuotientPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualNullQuotientValidation.actualQuotientPointsMk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualNullQuotientValidation.actualQuotientNullZero' depends on axioms: [propext, Classical.choice, Quot.sound]

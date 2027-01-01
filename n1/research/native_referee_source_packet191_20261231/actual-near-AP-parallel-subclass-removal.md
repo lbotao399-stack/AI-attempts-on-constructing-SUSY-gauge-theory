@@ -1,0 +1,35 @@
+# Actual Polyakov phase fraction moments and removal of extended nearly AP-parallel native modes
+
+December 31, 2026. A real original same-positive-sea probability consequence of U13's admitted Polyakov fiber small-ball and B7 order-uniform local Pf displacement. Covers a concrete toron/coherent-parallel low class, not all native positive nearzero. No claim D-low by itself gives the temporal gradient estimate used here. No score.
+
+## 1. Count-free arbitrary fixed moments of critical spatial line fraction
+
+At fixed original physical period d, microscopic n=d/a, let C_r(U) be spatial sites x with actual temporal Polyakov loop W_x fundamental |Tr W_x|≤r, and X_r=|C_r|/n³. Choose r=ρ^α with any fixed α>0. Deterministically color the spatial nearest-neighbor periodic graph by finitely many colors (≤7, fixed degree); choose one actual temporal bond at common base time per line. Distinct sites same color give active bare bonds sharing no plaquette. For any FIXED number k of such distinct lines, partition held fiber by whether all k staple clusters eligible. On all eligible, exact pure gauge product Haar-arc bound (Cβ^1.5 r)^k and actual deterministic k-link displacement envelope cost exp[Ck(1+log(P_N k))^5] give actual same-law joint arc probability ≤ρ^{αk-o(1)}. Any ineligible cluster costs actual bare fixed strong-face probability ≤C e^-cβ per chosen link; union k fixed is superrapid relative any fixed ρ power. This simpler all-eligible/ineligible split gives full exponent αk for fixed k, unlike half-eligible bound needed for growing sets. All source65 deterministic rosters fixed and original positive bare law; auxiliary normalized draws integrate out. No independence of physical Pf.
+
+For integer k≥1 expand X_r^k using finite color convexity (Σ X_h)^k≤J^(k−1)Σ X_h^k, X_h each color critical count divided by n³. Ordered k-tuples of distinct sites in one color each paid above uniformly, count≤n^{3k}; repeated sites at most C_k n^{3(k−1)} with probability≤1. After dividing the physical count, exact
+ E_m X_r^k ≤ C_k[ρ^{αk-o(1)}+e^-cβ+a³] = ρ^{αk-o(1)}
+since β~N and logρ^-1=o(N), for every fixed k. No union over n³ temporal lines, no independence of loops. Thus for any fixed δ∈(0,α) the actual event X_r>ρ^{α−δ} has probability≤ρ^{δk-o(1)} for arbitrarily large fixed k; beats any prescribed fixed inverseρ pointwise old source cap. Constants may depend on k; no growing-k claim.
+
+## 2. Exact AP temporal line mass inequality
+
+For any adaptive actual normalized spin-adjoint vector ψ, define E_x=Σ_t ||∇_4 ψ(x,t)||² using literal forward transported difference and actual AP spin boundary sign. Parallel transport all values along line back to each base t; telescoping the full period with AP gives
+ ||(Ad W_{x,t}+I) ψ(x,t)|| ≤ √n E_x^1/2.
+The fundamental SU2 W has eigenvalues e^{±iθ}; adjoint complex eigenvalues 1,e^{±2iθ}, so minimum singular of Ad W+I is exactly 2|cos θ|=|Tr W| (neutral value 2). W at different bases conjugate; same trace. Therefore on every noncritical line |Tr W|>r,
+ r² ||ψ(x,t)||² ≤ n E_x  all t,
+ p_x:=Σ_t||ψ(x,t)||² ≤ n² E_x/r².
+In particular for actual ∥∇_4 ψ∥≤C aρ^γ ∥ψ∥ (γ>0 fixed), summing all noncritical lines yields
+ ||P_noncrit ψ||²≤C_d ρ^{2(γ−α)} ||ψ||².
+Choose 0<α<γ, good leakage→0. This is exact geometric covariant near-parallelism condition, not a general consequence of native Dψ small in thermal rough gauge.
+
+If transverse line mass is extended, p_x≤H_N/n³ for all x with H_N=exp(o(logρ^-1)), and ψ normalized, then eventually ≥1/2 norm mass belongs to critical lines by the above. Hence X_r≥1/(2H_N). The event that ANY adaptive normalized vector with these two bounds exists is contained in this Borel critical-fraction event (no entropy or union over vectors). Markov with §1 gives probability≤(2H_N)^k ρ^{αk-o(1)}, and thus decays faster than any prescribed fixed inverseρ. This is an ACTUAL physical probability exclusion of extended ultralow approximately AP-parallel modes, including toron-like mechanism, not only deterministic flat obstruction. It holds regardless of native spectrum; in particular any such native low mode. Multiply actual fixed old F_I≤P_N ρ^-K or any fixed pointwise source cap, exact original law, choose k sufficiently large. Rank-completion independent-height bound q/m then also paid (even with no fractional weight). No assumption microscopic gauge is close to flat. It does not exclude localized or curvature-supported modes with appreciable temporal gradient.
+
+## 3. Spectral-compatible near-parallel subspaces without extension: partial cell bound
+
+Let L be any actual spectral-compatible subspace with orthogonal projector P=⊕_c P_c, P_c≤E_c (native whole heights), on which ∥∇_4 ψ∥≤C aρ^γ∥ψ∥ holds uniformly on L. Then §2 gives operator bound ||P_noncrit P||≤Cρ^{γ−α}; adjoint yields same. For actual smooth retained external row f with literal per-site bound C√a a² E_N and norm≤C√a E_N at fixed physical scale, E_N=exp(o(logρ^-1)) (actual auxiliary B_s cap, or separately established literal external row; no arbitrary ℓ² row inference), split
+ ||f P||≤||f P_crit||+||f P_noncrit P||
+ ≤C√a E_N [X_r^1/2 + ρ^{γ−α}].
+The first estimate uses n temporal sites per critical line and n³ total lines, so total critical sites fraction X_r; row ∞² C a^5 E_N² times C a^-4 X_r yields a E_N² X_r. No localization of P assumed; P may depend on all histories. On typical event X_r≤ρ^{α−δ}, get ||fP||≤√a E_N ρ^{min((α−δ)/2,γ−α)}. Choosing α≈2γ/3 and δ small gives arbitrary fixed exponent e<γ/3. Exceptional event probability by §1 beats any fixed inverseρ (choose k after δ).
+
+For old fixed complete I, original K_I=K+Δ with Δ rank≤2k_old, ||Δ||₁≤4k_old/m, ||K||≤1/m. For P_c≤E_c, independent-height CS for rank-one terms plus native same-height direct K gives
+ Σ_{c,d}|f P_c K_I P'_d g^#| ≤C_{k_old}/m ||fP|| ||gP'||,
+where P'_d can be any other spectral-compatible family, including full U or a second near-parallel one. No commutation P_c with K_I or K assumed; K preserves whole native heights, so direct terms only c=d. On actual near-mass U⊂{c≤Cm}, weight v_a(max)^p≤Cρ^p. Both external literal smooth rows with cap above, and both endpoints satisfy near-parallel uniform condition γ, then typical old-weighted sum bounded C E_N² ρ^{p−1+2e} E_m F_I, vanishes for p>1−2γ/3 (choose e<γ/3). If only one endpoint near-parallel and other has true ||g||≤√a subpower, vanish p>1−γ/3. Rare fraction exception is paid by actual old pointwise inverseρ bound and rank-completion q/m or literal row aE_N²/m, via arbitrary fixed k in §1. For γ=1 these are p>1/3 and p>2/3 respectively; extended existence class §2 pays every p>0 with no need these restrictions. A physical sharp comparator row must have actual ∞ bound or prior rapid undivided comparison to literal B_s; not inferred from ℓ² sharp norm alone. This isolates a genuine paid geometric subclass of the remaining even matched near-mass cell without assuming all native low modes are temporally parallel.

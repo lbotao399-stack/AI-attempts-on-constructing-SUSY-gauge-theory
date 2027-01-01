@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.rawTopPhysicalWilsonHalfThree432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopPhysicalWilsonHalfFour432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopPhysicalWilsonChordResidual432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

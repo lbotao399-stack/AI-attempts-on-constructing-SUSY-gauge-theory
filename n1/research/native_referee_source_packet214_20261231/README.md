@@ -1,0 +1,5 @@
+# Actual adaptive localization removal with old weighted spatial estimates
+
+The original positive residual-mass law, fixed even old paired coefficient and literal external row caps are retained. A finite family of deterministic shifted coarse-box partitions detects strongly localized native near-mass height subspaces. A positive fusion bound controls repeated height-wise local selectors. Every active box must carry constrained inverse energy or finite old-rank leverage. The expected weighted spatial fraction is small without a union across exponentially many boxes. The resulting localized subspace's weighted row contributions vanish with an explicit strong-localization leakage threshold. Moderate localization and delocalized classes remain separate.
+
+The actual fixed-even-old local charge source supplies the weighted site inverse estimate, and the true sparse thermal reservoir remains stable along the specified physical A path. Collective marginal score/initial current frame and all U1 native gates are not closed by these results. Reciprocal independent B7/U13 mathematical source review, no canonical score change.
