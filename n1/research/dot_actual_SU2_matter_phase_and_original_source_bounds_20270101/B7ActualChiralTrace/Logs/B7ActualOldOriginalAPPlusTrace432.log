@@ -1,0 +1,2 @@
+'B7ActualOldOriginalObsGauge.actual_A_plus_site_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_plus_site_trace' depends on axioms: [propext, Classical.choice, Quot.sound]

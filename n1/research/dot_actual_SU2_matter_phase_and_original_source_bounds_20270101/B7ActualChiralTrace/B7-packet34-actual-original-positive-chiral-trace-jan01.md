@@ -1,0 +1,5 @@
+# Actual original chiral plusSite normalized Wick trace
+Lean4.32 trust0 EXIT0 final actual A/P roots standard3; B1 independently ACCEPT 05307299. Actual original positive projector diag[1,1,0,0], upper charge coeff (0,1)=-1,(1,0)=+1, original charge inverse on-site sign partner cancels exactly in ordered insertion. Thus each own original plusSite / own vacuum = (1/2) plusScale(a)^2 × localPlusTrace(actual massive inverse), actual 2 spin ×3 color at one site. Own admitted positive mass only, no massless or normalized law comparison. Author Paper.Target bilinear uses different explicit charge sign but its own paired inverse, and subtracts 6 via its own auxiliary Gaussian; old plusSite extra physical scaling retained. No doubled-law equality inferred.
+| Module | Source SHA256 | Object SHA256 | Log SHA256 |
+|---|---|---|---|
+| B7ActualOldOriginalAPPlusTrace432 | 053072991457248bf78384b757edd2a7b976e66f69504b571e9537aee27456d0 | 67c24e5d7721e35f40053725fc68b29982c0fb72ab8b7e42f59e86e4cbd3bb97 | f466402284f583dddc1b3e169729292c4c368b65e4d066d32b6345d10958e942 |
