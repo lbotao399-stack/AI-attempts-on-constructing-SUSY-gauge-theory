@@ -1,0 +1,33 @@
+src/B7ActualOldOriginalTraceIndex432.lean:17:0: warning: automatically included section variable(s) unused in theorem `B7ActualOldOriginalObsGauge.halfProj_idempotent`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+src/B7ActualOldOriginalTraceIndex432.lean:19:42: warning: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  simp only [mul_smul_comm, ̲smul_mul_assoc,s̵ ̲mul_s̵m̵u̵l̵,̵m̵u̵l̵_̵add, ̲add_mul, ̲mul_one, ̲one_mul, ̲h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/B7ActualOldOriginalTraceIndex432.lean:22:0: warning: automatically included section variable(s) unused in theorem `B7ActualOldOriginalObsGauge.halfProj_hermitian`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+src/B7ActualOldOriginalTraceIndex432.lean:26:0: warning: automatically included section variable(s) unused in theorem `B7ActualOldOriginalObsGauge.halfProj_fixed`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+src/B7ActualOldOriginalTraceIndex432.lean:47:0: warning: automatically included section variable(s) unused in theorem `B7ActualOldOriginalObsGauge.halfProj_ker`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'B7ActualOldOriginalObsGauge.actual_A_trace_index_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_trace_index_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]

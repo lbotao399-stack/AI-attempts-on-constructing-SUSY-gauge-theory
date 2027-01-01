@@ -1,0 +1,26 @@
+ActualOldNativeFlatRawRowColorScalar432.lean:47:36: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [̵i̵t̵e̵_̵m̵u̵l̵,̵m̵u̵l̵_̵i̵t̵e̵,̵e̵q̵_̵c̵o̵m̵m̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲i̲t̲e̲_̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲i̲t̲e̲,̲ ̲e̲q̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeFlatRawRowColorScalar432.lean:48:39: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [̵i̵t̵e̵_̵m̵u̵l̵,̵m̵u̵l̵_̵i̵t̵e̵,̵e̵q̵_̵c̵o̵m̵m̵,̵h̵c̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲i̲t̲e̲_̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲i̲t̲e̲,̲ ̲e̲q̲_̲c̲o̲m̲m̲,̲ ̲h̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeFlatRawFineRowColorScalar432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeFlatRawNoiseRowColorScalar432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeFlatSelectedFineRowColorScalar432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeFlatSelectedNoiseRowColorScalar432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
