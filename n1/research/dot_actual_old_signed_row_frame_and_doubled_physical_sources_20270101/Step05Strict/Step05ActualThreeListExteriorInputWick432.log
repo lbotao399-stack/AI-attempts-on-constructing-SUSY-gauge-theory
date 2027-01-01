@@ -1,0 +1,45 @@
+restore-native/step05-lane/imports/Step05ActualThreeListExteriorInputWick432.lean:85:21: warning: This simp argument is unused:
+  actualThreeListRawTag432
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵h̵r̵e̵e̵L̵i̵s̵t̵K̵e̵y̵,̵a̵c̵t̵u̵a̵l̵T̵h̵r̵e̵e̵L̵i̵s̵t̵R̵a̵w̵T̵a̵g̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵T̵h̵r̵e̵e̵L̵i̵s̵t̵I̵n̵h̵e̵r̵i̵t̵e̵d̵T̵a̵g̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵T̵h̵r̵e̵e̵L̵i̵s̵t̵C̵o̵m̵p̵a̵r̵i̵s̵o̵n̵T̵a̵g̵4̵3̵2̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵]̵[̲t̲h̲r̲e̲e̲L̲i̲s̲t̲K̲e̲y̲,̲ ̲a̲c̲t̲u̲a̲l̲T̲h̲r̲e̲e̲L̲i̲s̲t̲I̲n̲h̲e̲r̲i̲t̲e̲d̲T̲a̲g̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲T̲h̲r̲e̲e̲L̲i̲s̲t̲C̲o̲m̲p̲a̲r̲i̲s̲o̲n̲T̲a̲g̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲F̲u̲n̲c̲t̲i̲o̲n̲.̲c̲o̲m̲p̲_̲d̲e̲f̲,̲ ̲L̲i̲s̲t̲.̲a̲p̲p̲e̲n̲d̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+restore-native/step05-lane/imports/Step05ActualThreeListExteriorInputWick432.lean:85:46: warning: This simp argument is unused:
+  actualThreeListInheritedTag432
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵h̵r̵e̵e̵L̵i̵s̵t̵K̵e̵y̵,̵a̵c̵t̵u̵a̵l̵T̵h̵r̵e̵e̵L̵i̵s̵t̵R̵a̵w̵T̵a̵g̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵T̵h̵r̵e̵e̵L̵i̵s̵t̵I̵n̵h̵e̵r̵i̵t̵e̵d̵T̵a̵g̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵T̵h̵r̵e̵e̵L̵i̵s̵t̵C̵o̵m̵p̵a̵r̵i̵s̵o̵n̵T̵a̵g̵4̵3̵2̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵]̵[̲t̲h̲r̲e̲e̲L̲i̲s̲t̲K̲e̲y̲,̲ ̲a̲c̲t̲u̲a̲l̲T̲h̲r̲e̲e̲L̲i̲s̲t̲R̲a̲w̲T̲a̲g̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲T̲h̲r̲e̲e̲L̲i̲s̲t̲C̲o̲m̲p̲a̲r̲i̲s̲o̲n̲T̲a̲g̲4̲3̲2̲,̲ ̲F̲u̲n̲c̲t̲i̲o̲n̲.̲c̲o̲m̲p̲_̲d̲e̲f̲,̲
+  ̲ ̲ ̲ ̲ ̲L̲i̲s̲t̲.̲a̲p̲p̲e̲n̲d̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+restore-native/step05-lane/imports/Step05ActualThreeListExteriorInputWick432.lean:85:77: warning: This simp argument is unused:
+  actualThreeListComparisonTag432
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵h̵r̵e̵e̵L̵i̵s̵t̵K̵e̵y̵,̵a̵c̵t̵u̵a̵l̵T̵h̵r̵e̵e̵L̵i̵s̵t̵R̵a̵w̵T̵a̵g̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵T̵h̵r̵e̵e̵L̵i̵s̵t̵I̵n̵h̵e̵r̵i̵t̵e̵d̵T̵a̵g̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵T̵h̵r̵e̵e̵L̵i̵s̵t̵C̵o̵m̵p̵a̵r̵i̵s̵o̵n̵T̵a̵g̵4̵3̵2̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵]̵[̲t̲h̲r̲e̲e̲L̲i̲s̲t̲K̲e̲y̲,̲ ̲a̲c̲t̲u̲a̲l̲T̲h̲r̲e̲e̲L̲i̲s̲t̲R̲a̲w̲T̲a̲g̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲T̲h̲r̲e̲e̲L̲i̲s̲t̲I̲n̲h̲e̲r̲i̲t̲e̲d̲T̲a̲g̲4̲3̲2̲,̲ ̲F̲u̲n̲c̲t̲i̲o̲n̲.̲c̲o̲m̲p̲_̲d̲e̲f̲,̲
+  ̲ ̲ ̲ ̲ ̲L̲i̲s̲t̲.̲a̲p̲p̲e̲n̲d̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualThreeListExteriorInputWickWords432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualThreeListExteriorInputWickAddRaw432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualThreeListExteriorInputWickAddOld432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualThreeListExteriorInputWickAddComparison432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualThreeListExteriorInputWickSMulRaw432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualThreeListExteriorInputWickSMulOld432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualThreeListExteriorInputWickSMulComparison432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

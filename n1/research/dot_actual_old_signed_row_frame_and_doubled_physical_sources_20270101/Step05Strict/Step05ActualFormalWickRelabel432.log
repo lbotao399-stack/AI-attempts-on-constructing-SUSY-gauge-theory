@@ -1,0 +1,9 @@
+restore-native/step05-lane/imports/Step05ActualFormalWickRelabel432.lean:32:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualWickOrderedRecords851.actualWickFormalRelabelContraction432`:
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualWickOrderedRecords851.actualWickFormalRelabel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
