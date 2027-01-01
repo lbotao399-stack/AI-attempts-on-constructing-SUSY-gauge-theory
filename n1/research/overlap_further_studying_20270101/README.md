@@ -312,6 +312,8 @@ results below serve as inputs.
 
 * [Moving a support](moved-support.md) specifies the missing regular term and its actual hit estimate in every use of Local flux, including magnetic comparison. This applies the January 1 main-branch repair. The [test](test_np_moved_support.py) includes multiple witnesses. [Current size](current-size.md) fixes the absolute order of the current column from a physical mass pair. [Long window](long-window.md) gives an error of order $g^{1-o(1)}$ for the merged Wick comparison and $T_j/s_j$, with both $s_j$ and $\alpha_j/s_j$ of size $g^{1+o(1)}$, $g=(\log M)^{-1/2}$. The estimates do not resolve the square of $X$ at the next order.
 
+* [One chart](one-chart.md) transports a smooth separated product at every output grade to common spectator positions. It proves the first test of [Slot transfer](slot-transfer.md). The second test on orders and powers would determine the dimension-fourteen square and both remaining arrows, with no comparison of small singular vectors at the full output grade. [Checks](test_np_one_chart.py) cover alignment, loss exponents and the two upper subtractions.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
