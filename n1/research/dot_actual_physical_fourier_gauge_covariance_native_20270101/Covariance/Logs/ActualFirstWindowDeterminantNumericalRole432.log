@@ -1,0 +1,7 @@
+'Step17Source.Occupied.Marked.actualWindowOrderedWord_sum432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstWindowResolventWord_sum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstPhysicalLocalPair_sum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

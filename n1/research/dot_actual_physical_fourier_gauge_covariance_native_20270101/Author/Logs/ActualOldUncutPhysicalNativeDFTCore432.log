@@ -1,0 +1,11 @@
+'Step17Source.Occupied.Marked.actualOldNativeDFTPhaseNorm432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeDFTFromCentered432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeDFTColumnOrth432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeDFTRowOrth432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeDFTExactInversion432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

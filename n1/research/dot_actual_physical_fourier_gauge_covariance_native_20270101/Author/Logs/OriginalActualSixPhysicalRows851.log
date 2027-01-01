@@ -1,0 +1,3 @@
+'XuGap.ActualSixPhysicalRows851.dot_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSixPhysicalRows851.dot_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSixPhysicalRows851.sixRows_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
