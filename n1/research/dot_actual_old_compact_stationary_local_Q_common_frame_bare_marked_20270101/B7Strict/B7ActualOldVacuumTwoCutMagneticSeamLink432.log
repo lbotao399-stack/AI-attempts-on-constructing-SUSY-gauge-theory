@@ -1,0 +1,2 @@
+'B7ActualOldVacuumTwoCut.seamLinkOf_moved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldVacuumTwoCut.seamLinkOf_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
