@@ -1986,6 +1986,22 @@ open ChargeLimit.Physical
 #check ChargeLimit.Thermal.Signed.disintegrate
 #check ChargeLimit.Thermal.Signed.weighted_integrable
 #check ChargeLimit.Thermal.Signed.expectation_eq
+#check ChargeLimit.Thermal.Vacuum.at_regular
+#check ChargeLimit.Thermal.Vacuum.dirac_smooth
+#check ChargeLimit.Thermal.Vacuum.factor_smooth
+#check ChargeLimit.Thermal.Vacuum.regularity
+#check ChargeLimit.Thermal.Vacuum.stationary
+#check ChargeLimit.Thermal.Vacuum.quadratic
+#check ChargeLimit.Thermal.Vacuum.variation
+#check ChargeLimit.Thermal.Vacuum.support
+#check ChargeLimit.Thermal.Vacuum.fixed_temperature
+#check ChargeLimit.Thermal.Vacuum.exact_coefficient
+#check ChargeLimit.Thermal.Vacuum.inner
+#check ChargeLimit.Thermal.Vacuum.joint
+#check ChargeLimit.Thermal.Vacuum.reversed
+#check ChargeLimit.Thermal.Vacuum.ordered
+#check ChargeLimit.Thermal.Vacuum.agree
+#check ChargeLimit.Thermal.Vacuum.integrated
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3955,6 +3971,22 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Thermal.Signed.disintegrate
 #print axioms ChargeLimit.Thermal.Signed.weighted_integrable
 #print axioms ChargeLimit.Thermal.Signed.expectation_eq
+#print axioms ChargeLimit.Thermal.Vacuum.at_regular
+#print axioms ChargeLimit.Thermal.Vacuum.dirac_smooth
+#print axioms ChargeLimit.Thermal.Vacuum.factor_smooth
+#print axioms ChargeLimit.Thermal.Vacuum.regularity
+#print axioms ChargeLimit.Thermal.Vacuum.stationary
+#print axioms ChargeLimit.Thermal.Vacuum.quadratic
+#print axioms ChargeLimit.Thermal.Vacuum.variation
+#print axioms ChargeLimit.Thermal.Vacuum.support
+#print axioms ChargeLimit.Thermal.Vacuum.fixed_temperature
+#print axioms ChargeLimit.Thermal.Vacuum.exact_coefficient
+#print axioms ChargeLimit.Thermal.Vacuum.inner
+#print axioms ChargeLimit.Thermal.Vacuum.joint
+#print axioms ChargeLimit.Thermal.Vacuum.reversed
+#print axioms ChargeLimit.Thermal.Vacuum.ordered
+#print axioms ChargeLimit.Thermal.Vacuum.agree
+#print axioms ChargeLimit.Thermal.Vacuum.integrated
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4778,5 +4810,12 @@ run_cmd do
   checkInput env `ChargeLimit.Thermal.Signed.density true
   checkInput env `ChargeLimit.Thermal.Signed.observable true
   checkInput env `ChargeLimit.Thermal.Signed.expectation_eq true
+  checkInput env `ChargeLimit.Thermal.Vacuum.potential true
+  checkInput env `ChargeLimit.Thermal.Vacuum.logPf true
+  checkInput env `ChargeLimit.Thermal.Vacuum.secant true
+  checkInput env `ChargeLimit.Thermal.Vacuum.curvature true
+  checkInput env `ChargeLimit.Thermal.Vacuum.cost true
+  checkInput env `ChargeLimit.Thermal.Vacuum.coefficient true
+  checkInput env `ChargeLimit.Thermal.Vacuum.agree true
 
 end ChargeLimitAudit

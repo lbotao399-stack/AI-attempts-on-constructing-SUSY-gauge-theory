@@ -172,6 +172,7 @@ import ChargeLimit.IntegratedFitted
 import ChargeLimit.SignedDisintegrate
 import ChargeLimit.SignedProjection
 import ChargeLimit.SignedSign
+import ChargeLimit.VacuumLimit
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

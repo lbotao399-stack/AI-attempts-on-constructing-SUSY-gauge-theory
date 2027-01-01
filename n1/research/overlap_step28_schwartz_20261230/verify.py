@@ -777,6 +777,13 @@ INPUTS = (
     "ChargeLimit.Thermal.Signed.density",
     "ChargeLimit.Thermal.Signed.observable",
     "ChargeLimit.Thermal.Signed.expectation_eq",
+    "ChargeLimit.Thermal.Vacuum.potential",
+    "ChargeLimit.Thermal.Vacuum.logPf",
+    "ChargeLimit.Thermal.Vacuum.secant",
+    "ChargeLimit.Thermal.Vacuum.curvature",
+    "ChargeLimit.Thermal.Vacuum.cost",
+    "ChargeLimit.Thermal.Vacuum.coefficient",
+    "ChargeLimit.Thermal.Vacuum.agree",
 )
 
 

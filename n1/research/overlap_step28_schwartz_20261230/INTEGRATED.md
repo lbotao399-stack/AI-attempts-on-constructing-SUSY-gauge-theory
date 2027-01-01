@@ -1,6 +1,6 @@
 # Integrated Wilson density on the actual two-link fiber
 
-[Construction](CONSTRUCTION.md) · [Tree measure](TREEHAAR.md) · [Color insertions](INSERTION.md) · [Ordered rate](GAUGERATE.md) · [Joint estimate](THERMAL.md) · [Schur form](WHITNEY.md) · [Verification](VERIFY.md)
+[Construction](CONSTRUCTION.md) · [Massless coarse marginal](VACUUMSCHUR.md) · [Tree measure](TREEHAAR.md) · [Color insertions](INSERTION.md) · [Ordered rate](GAUGERATE.md) · [Joint estimate](THERMAL.md) · [Schur form](WHITNEY.md) · [Verification](VERIFY.md)
 
 ## Statement
 

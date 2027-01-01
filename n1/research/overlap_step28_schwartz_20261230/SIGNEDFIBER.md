@@ -1,6 +1,6 @@
 # What survives the actual massless Berezin integral
 
-[Integrated rows](INTEGRATEDWARD.md) · [Tree disintegration](TREEHAAR.md) · [Vacuum conventions](CONTACTS.md) · [Pushdown](PUSHDOWN.md) · [Construction](CONSTRUCTION.md) · [Verification](VERIFY.md)
+[Integrated rows](INTEGRATEDWARD.md) · [Vacuum Schur limit](VACUUMSCHUR.md) · [Tree disintegration](TREEHAAR.md) · [Vacuum conventions](CONTACTS.md) · [Pushdown](PUSHDOWN.md) · [Construction](CONSTRUCTION.md) · [Verification](VERIFY.md)
 
 There are two results here. The first is a joint limit on a prescribed
 coarse curve. The second is an exact disintegration **over all coarse

@@ -111,6 +111,9 @@ coefficient combination on the full gauge fiber.
 the actual massless vacuum denominator, including a nonzero bare
 gluino sign witness. An undivided identity pushes the corresponding
 amputated expectation through all coarse fields at finite cutoff.
+[The massless coarse marginal](VACUUMSCHUR.md) has the same leading
+Schur form in the joint and both iterated limits, with the signed
+quadratic correction retained at finite inverse coupling.
 [The exact overlap mode calculation](DISPERSION.md) includes the
 discrete low-momentum limit and identifies both projected equation
 rows on a common centered product test at finite period.
