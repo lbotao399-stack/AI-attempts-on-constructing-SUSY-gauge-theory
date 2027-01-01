@@ -1,0 +1,11 @@
+b1-resume/ActualOldNativeForwardNoiseConditionalGeneric432.lean:54:10: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+b1-resume/ActualOldNativeForwardNoiseConditionalGeneric432.lean:54:44: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+b1-resume/ActualOldNativeForwardNoiseConditionalGeneric432.lean:55:8: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+b1-resume/ActualOldNativeForwardNoiseConditionalGeneric432.lean:55:40: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+b1-resume/ActualOldNativeForwardNoiseConditionalGeneric432.lean:60:12: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeForwardNoiseConditionalNonneg432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeForwardNoiseConditionalUnit432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

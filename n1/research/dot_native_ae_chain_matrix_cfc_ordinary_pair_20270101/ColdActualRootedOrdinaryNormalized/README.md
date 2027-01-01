@@ -1,0 +1,2 @@
+# Exact native receipt
+Actual rooted signed-reflected ordinary physical whole-word numerator and totalized normalized ratio on true same raw Haar/smooth cutoff/actual launch and original Fixed.evalNormalized. Same actual positive separated labels, original scalar scales/seam/contact, one fixed nonzero orientation and original marked reference cancel with literal empty denominator. No fitted limit. Native trust0 EXIT0 all roots standard three axioms.

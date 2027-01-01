@@ -1,0 +1,2 @@
+# Exact native receipt
+Actual signed reflected physical local sigma after true original inverse Majorana basis equals explicit local linear/quadratic coefficients at the genuine partner site. Signed reflection strength and spin/color theta coefficients retained, no arbitrary selector, general charge contact not yet applied to the whole actual word. Native trust0 EXIT0 all roots standard three axioms.

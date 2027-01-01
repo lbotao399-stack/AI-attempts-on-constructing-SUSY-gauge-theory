@@ -1,0 +1,11 @@
+# Same-read normalized columns, eventual final comparison quantifier and actual copied fine raw gauge rows
+
+Strict native source-only receipts and updated source audit, independently reviewed.
+
+- Root: exact Packet211 finite rectangular same-read normalized-column difference using the actual own right/left read inverse assumptions, zero reading under both right inverses, dimension-free Euclidean operator-norm price with explicit residual and inverse caps. The original physical weighted profile is not assumed to be this Euclidean norm and both actual born columns remain separate. The final RawArray comparison rate logical reassembly uses sufficiently large natural t, then eventually n, all mirror maps and finite pairs, in contrast to the independent stronger Auxiliary.Compared all-t statement. No actual fitted rates supplied.
+- Cold: exact original contracted Fourier one-sum with actual postC cut support and original reflectP, exact target real time spin involution and anti-symplectic relation and the precise pre-sigma chord/degree phase including AP minus. Complete target physical mirror source/orientation is not inferred. Updated static audit distinguishes final RawArray close from literal stronger Compared and preserves one external shared Y and PastFields.
+- U13: literal original selector independent of numeric V via actual fixed geometry, actual copied ell block gauge, finite real color contour contraction, exact raw primary DF and corrected-history secondary ell·DF for same arbitrary physical parent gauge and actual signed columns. Whole selected DQ/Gram not yet inferred.
+- B1: exact original before-chart chosen sector product and true input flag/coverage factor, complete finite raw sector partition and Haar integral sum under explicit per-sector Integrable, before sector-dependent A/Win/covariance/Gaussian. No full interacting normalization.
+- Step05: literal original covariant numbered monomial uniform-order4 under explicit local factor caps; actual original A0 weighted rows/cols under admitted historical physical source and one same actual radius/ψ for original Q0 inverse and full radial P4 physical minimum. Full matrix action/multivariate final remainder and actual fitted comparison remain distinct.
+
+No completed U03/U04 or Compared gate, no assessment change.

@@ -1,0 +1,10 @@
+ActualPaperNativeOriginalCompensatedRelativeError432.lean:11:23: warning: Variable name `hε` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPaperNativeOriginalCompensatedRelativeError432.lean:24:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Paper.actualPaperNativeOriginalRelativeRatioError432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOriginalCompensatedRelativeError432' depends on axioms: [propext, Classical.choice, Quot.sound]

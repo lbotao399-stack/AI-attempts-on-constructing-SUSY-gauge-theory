@@ -1,0 +1,2 @@
+# Step05 packet-resume125
+Native Lean 4.32 trust0, exit 0, named result standard three axioms only. Exact original fixed ambient ψ reenters the actual same selected Borel frame read through the physical stored-link input, by p184 local uniqueness and exact physical inserted field CLM. B1 independent accepted ec6595b3/bd938a55. No uniform physical neighborhood across periods or higher relative jet claim inferred; no score.
