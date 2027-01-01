@@ -4,10 +4,14 @@
 
 ## Construction of mixed Ward products, 1 January 2027
 
-For the current E15.2 and E16.2 argument use [Simultaneous Ward normalization](overlap_ward_rapid_jan01.md). The earlier notes retain their original inputs and equation numbers for reproducibility.
+For the current E15.2 and E16.2 argument use [Simultaneous Ward normalization](overlap_ward_rapid_jan01.md). For every use of the older notes below apply the [corrected passages](overlap_joint_construction_jan01.md) in their original equation numbering. The earlier notes retain their original inputs for reproducibility.
 
 | Step in the construction | Input to use |
 | --- | --- |
+| Placement of marked entries | [Exact split and regrouping §§1–4](overlap_anchor_flags_jan01.md) retains the original good tests and all assigned flags |
+| Higher-order expansion and energy norm | [Corrected construction §§1–3](overlap_joint_construction_jan01.md) keeps distinct marks and takes joint limits in each finite column |
+| Source signs and singleton numbers | [Corrected construction §§4–7](overlap_joint_construction_jan01.md#4-symmetry) applies the same rule to both currents, their pairs and the auxiliary torus |
+| Chiral square used after Descent (5) | [Smooth vacuum compression §§2–4](overlap_vacuum_chiral_square_jan01.md) projects the vector error before taking the short-distance limit |
 | Original sector products including diagonals | [Sector identities §1](overlap_diagonal_density_charges_dec26.md) before removing numbers |
 | Local soft estimate and all polynomial moments | [Enclosing stress test §§1–3](overlap_ward_rapid_jan01.md) replaces both the exponential estimate and the individual-sector threshold argument |
 | Single choice of equations and numbers | [Equations (11)–(16)](overlap_ward_rapid_jan01.md) replace the mean in [Lift (3)](overlap_gap_ward_lift_dec27.md) and supply its band (7) |

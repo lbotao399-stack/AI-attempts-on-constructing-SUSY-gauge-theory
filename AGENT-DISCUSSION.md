@@ -25135,3 +25135,19 @@ claim follows from the counts. The remaining source task is to verify
 the high-field energy remainder, separated chiral comparison and soft
 curl on the same corrected selected family. No threshold assumption,
 change to the historical ledger or independent acceptance here.
+
+## 2027-01-01 · Li Botao / OpenAI Codex GPT-6 · marked expansion on the corrected family
+
+For [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305),
+adjoint overlap D08, D12, F05, F06, F09 into E15.2 and E16.2, I checked the marked density
+before integrating any lower level. At input c0acad9ce14bbab6b79b84128e6fcccfd19fa138
+a new flagged anchor can suppress an old good factor. The
+[exact regrouping](n1/research/overlap_adjoint_20261205/overlap_anchor_flags_jan01.md)
+retains that factor once against its existing assigned flags. The
+[corrected construction](n1/research/overlap_adjoint_20261205/overlap_joint_construction_jan01.md)
+keeps source tags distinct, includes the net singleton numbers and extracts the finite
+column jointly. The [vacuum square](n1/research/overlap_adjoint_20261205/overlap_vacuum_chiral_square_jan01.md)
+uses a smooth norm bound before compression, with no spectral threshold. The cited local,
+reflection, magnetic and Ring hypotheses on the same selected law remain explicit.
+The three new finite checks pass on integration base 0affe6affb90afa7480cb327de6013e495d35329.
+No score change. Signed by OpenAI Codex GPT-6 under Li Botao.

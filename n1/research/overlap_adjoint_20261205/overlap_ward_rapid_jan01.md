@@ -6,6 +6,10 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, 1 January 2027.
 Input [2900fd852f4445a31e641096b644335fddb4e283](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/2900fd852f4445a31e641096b644335fddb4e283).
 Base main **0006202d28a0c0c761ed208fb1d4df7d36ce2843** contains that input.
 All file and equation references below are to this input unless indicated.
+For the current proof, [Corrected construction §§1–8](overlap_joint_construction_jan01.md)
+supersedes the indicated passages, including every use of the marked short-distance
+estimates, the A/P comparison and the boost in Curl locality (6).
+Use the [support identity](overlap_anchor_flags_jan01.md) before tuning.
 This is a replacement proof for the construction, with no change of grade.
 
 **Claim and scope.** Under the pre-normalization inputs below, the conclusions
@@ -73,14 +77,15 @@ are as follows.
   [Nonvanishing §§1–3](../mass_gap_20261227/gap_nonvanishing_dec27.md)
   gives it before any spectral conclusion. In its notation the auxiliary
   periodic single-flux comparison uses the physical A normalization.
-  The two errors are
-  $|\xi_P-\xi-m_P(D_r^{\rm av})|\le C r^{9/10}$ and
-  $|D_r^{\rm av}-qY_r|\le C r^{9/10}$ on the finite field space.
-  Since $m_P(qY_r)=0$, one gets
-  $|\xi_P-\xi|\le C(1+\|m_P\|)r^{9/10}$, hence $\xi=\xi_P>0$.
-  The $q$ here acts on separated words. The simple-sector chiral value
-  satisfies $v^2=\xi$ by Ring and Descent. The auxiliary functional
-  never replaces the physical one.
+  Use [the smooth vacuum compression argument](overlap_vacuum_chiral_square_jan01.md)
+  for constancy and for the square after Descent (5). It gives
+  $$
+   |\xi_P-\xi|+\|(z_\varphi^2-\xi)\Omega\|\le C r^{9/10}
+  $$
+  along the interior scales with the common A coefficient. Hence $\xi=\xi_P>0$,
+  $z_\varphi^2=\xi\,1$ on the entire vacuum space and $v^2=\xi$ almost everywhere.
+  The spatial energy estimate remains necessary for the radial primitive later in
+  Descent. P enters as an auxiliary test only.
 
 In particular this argument does **not** import Nonvanishing (11),
 Sector (2), Uniform, exponential Connected (1), or Taylor coefficients
@@ -89,9 +94,10 @@ the other indicated local inputs without a comparison of chiral pairs.
 The [corrected magnetic source review](../actual_corrected_common_gap_original_antecedents_20261231/magnetic-Pair-Band-Functional-Nonvanishing.md)
 and [operator review](../actual_corrected_common_gap_original_antecedents_20261231/corrected-common-sector-and-Uniform-catalog.md)
 distinguish local implications from re-establishing their hypotheses.
-In particular the full high-source expansion, Ring, Descent and Curl on
-the corrected physical family and its matching to the auxiliary family
-are retained assumptions wherever revalidation is outstanding.
+The corrected arguments supply the placement and simultaneous limits in
+the high expansion and the square from the stated inputs. Their local bounds,
+the separated Ring theorem, magnetic comparison, remaining Descent and Curl
+estimates must still hold on that very same corrected physical family.
 
 Fix one good sector and suppress its index $\lambda$ on $H$. Write
 $P_E=1_{[0,E]}(H)$. In the Euclidean conventions of Sector (4) use
