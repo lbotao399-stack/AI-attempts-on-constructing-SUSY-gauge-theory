@@ -2492,6 +2492,12 @@ open ChargeLimit.Physical
 #check ChargeLimit.Brascamp.Mesh.Lower.covariance_bound
 #check ChargeLimit.Brascamp.Mesh.Lower.product
 #check ChargeLimit.Brascamp.Mesh.Lower.poincare
+#check ChargeLimit.Brascamp.Mesh.hess_tilt
+#check ChargeLimit.Brascamp.Mesh.tilted_variance
+#check ChargeLimit.Brascamp.Mesh.Lower.laplace
+#check ChargeLimit.Brascamp.Mesh.Lower.square
+#check ChargeLimit.Brascamp.Mesh.Lower.tail
+#check ChargeLimit.Brascamp.Mesh.Lower.excursion
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4967,6 +4973,12 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Brascamp.Mesh.Lower.covariance_bound
 #print axioms ChargeLimit.Brascamp.Mesh.Lower.product
 #print axioms ChargeLimit.Brascamp.Mesh.Lower.poincare
+#print axioms ChargeLimit.Brascamp.Mesh.hess_tilt
+#print axioms ChargeLimit.Brascamp.Mesh.tilted_variance
+#print axioms ChargeLimit.Brascamp.Mesh.Lower.laplace
+#print axioms ChargeLimit.Brascamp.Mesh.Lower.square
+#print axioms ChargeLimit.Brascamp.Mesh.Lower.tail
+#print axioms ChargeLimit.Brascamp.Mesh.Lower.excursion
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6093,5 +6105,11 @@ run_cmd do
   checkInput env `ChargeLimit.Brascamp.Mesh.Lower.covariance_bound true
   checkInput env `ChargeLimit.Brascamp.Mesh.Lower.product true
   checkInput env `ChargeLimit.Brascamp.Mesh.Lower.poincare true
+  checkInput env `ChargeLimit.Brascamp.Mesh.hess_tilt true
+  checkInput env `ChargeLimit.Brascamp.Mesh.tilted_variance true
+  checkInput env `ChargeLimit.Brascamp.Mesh.Lower.laplace true
+  checkInput env `ChargeLimit.Brascamp.Mesh.Lower.square true
+  checkInput env `ChargeLimit.Brascamp.Mesh.Lower.tail true
+  checkInput env `ChargeLimit.Brascamp.Mesh.Lower.excursion true
 
 end ChargeLimitAudit

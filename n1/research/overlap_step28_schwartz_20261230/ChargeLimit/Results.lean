@@ -225,6 +225,7 @@ import ChargeLimit.CouplingMeasured
 import ChargeLimit.AliasIntegrated
 import ChargeLimit.BLConnected
 import ChargeLimit.NeumannProduct
+import ChargeLimit.TiltTail
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

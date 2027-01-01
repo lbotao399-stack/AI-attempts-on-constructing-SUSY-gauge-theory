@@ -1058,6 +1058,12 @@ INPUTS = (
     "ChargeLimit.Brascamp.Mesh.Lower.covariance_bound",
     "ChargeLimit.Brascamp.Mesh.Lower.product",
     "ChargeLimit.Brascamp.Mesh.Lower.poincare",
+    "ChargeLimit.Brascamp.Mesh.hess_tilt",
+    "ChargeLimit.Brascamp.Mesh.tilted_variance",
+    "ChargeLimit.Brascamp.Mesh.Lower.laplace",
+    "ChargeLimit.Brascamp.Mesh.Lower.square",
+    "ChargeLimit.Brascamp.Mesh.Lower.tail",
+    "ChargeLimit.Brascamp.Mesh.Lower.excursion",
 )
 
 
