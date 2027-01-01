@@ -2084,6 +2084,11 @@ open ChargeLimit.Physical
 #check ChargeLimit.Gibbs.tail
 #check ChargeLimit.Gibbs.large_deviation
 #check ChargeLimit.Gibbs.concentration
+#check ChargeLimit.Chart.Bounds.small_slope
+#check ChargeLimit.Chart.Coordinates.Control.Zone.lift_mass
+#check ChargeLimit.Chart.Coordinates.Control.Zone.profile_change
+#check ChargeLimit.Gibbs.classical_bound
+#check ChargeLimit.Gibbs.classical_limit
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4151,6 +4156,11 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Gibbs.tail
 #print axioms ChargeLimit.Gibbs.large_deviation
 #print axioms ChargeLimit.Gibbs.concentration
+#print axioms ChargeLimit.Chart.Bounds.small_slope
+#print axioms ChargeLimit.Chart.Coordinates.Control.Zone.lift_mass
+#print axioms ChargeLimit.Chart.Coordinates.Control.Zone.profile_change
+#print axioms ChargeLimit.Gibbs.classical_bound
+#print axioms ChargeLimit.Gibbs.classical_limit
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5023,5 +5033,9 @@ run_cmd do
   checkInput env `ChargeLimit.Gibbs.Estimate true
   checkInput env `ChargeLimit.Gibbs.Common true
   checkInput env `ChargeLimit.Gibbs.concentration true
+  checkInput env `ChargeLimit.Chart.Bounds.slope true
+  checkInput env `ChargeLimit.Chart.Coordinates.Control.Zone.charge true
+  checkInput env `ChargeLimit.Gibbs.classical_bound true
+  checkInput env `ChargeLimit.Gibbs.classical_limit true
 
 end ChargeLimitAudit

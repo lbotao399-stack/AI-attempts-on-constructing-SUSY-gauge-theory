@@ -826,6 +826,10 @@ INPUTS = (
     "ChargeLimit.Gibbs.Estimate",
     "ChargeLimit.Gibbs.Common",
     "ChargeLimit.Gibbs.concentration",
+    "ChargeLimit.Chart.Bounds.slope",
+    "ChargeLimit.Chart.Coordinates.Control.Zone.charge",
+    "ChargeLimit.Gibbs.classical_bound",
+    "ChargeLimit.Gibbs.classical_limit",
 )
 
 

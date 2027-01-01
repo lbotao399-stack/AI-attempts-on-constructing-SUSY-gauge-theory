@@ -97,6 +97,8 @@ small **total** squared chord of the coarse field, uniformly in period.
 [Conditional Haar concentration](GIBBS.md) bounds the mean squared
 displacement per free link by `O(1/β)` and gives exponentially small
 tails in the number of free links under the same type of hypothesis.
+[Uniform classical comparison](COLD.md) bounds the total error
+between integrated log cost and global minimum by `O(N⁴/β)`.
 [The exact tree measure](TREEHAAR.md) splits the full fine integral into
 4 coarse links, 45 free links and 15 anchored vertex matrices per cell.
 The conditional identities hold at every prescribed coarse field.

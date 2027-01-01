@@ -1,6 +1,6 @@
 # The zero-temperature limit of the conditional gauge integral
 
-[Tree measure](TREEHAAR.md) · [Uniform Haar bounds](GIBBS.md) · [Joint Wilson limit](INTEGRATED.md) · [Joint estimate](THERMAL.md) · [Concentration](LAPLACE.md) · [Nonlinear extrema](OPTIMUM.md) · [Construction](CONSTRUCTION.md) · [Verification](VERIFY.md)
+[Tree measure](TREEHAAR.md) · [Uniform classical comparison](COLD.md) · [Uniform Haar bounds](GIBBS.md) · [Joint Wilson limit](INTEGRATED.md) · [Joint estimate](THERMAL.md) · [Concentration](LAPLACE.md) · [Nonlinear extrema](OPTIMUM.md) · [Construction](CONSTRUCTION.md) · [Verification](VERIFY.md)
 
 Fix any period $N$ and any paper cutoff $c$. Write $D_{\beta,c}(V)$
 for the actual gauge density after integration over the fine links
