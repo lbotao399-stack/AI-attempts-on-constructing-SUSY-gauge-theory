@@ -65,5 +65,7 @@ velocity $A$ in the three $-i\sigma_a/2$ coordinates,
 Every inner limit sufficiently near zero exists. This uses the
 [actual minimizing-selection theorem](OPTIMUM.md). The order of
 limits matters in this proof. The fixed-field comparison constants
-can degenerate as $V$ changes. This result concerns the gauge
+can degenerate as $V$ changes. A [separate argument](THERMAL.md)
+handles a translated integral with the prescribed first and second
+variations and first-order cancellations. This result concerns the gauge
 density before multiplying by the signed gluino factor.

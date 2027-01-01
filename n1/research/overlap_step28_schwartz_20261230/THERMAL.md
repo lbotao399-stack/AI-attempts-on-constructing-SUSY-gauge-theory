@@ -75,3 +75,25 @@ Consequently for each fixed $\epsilon>0$ one eventually has
 $e^{-2\epsilon\lambda}\le Y\le e^{4\epsilon\lambda}$.
 Dividing $\log Y$ by $\lambda$ now works even for arbitrarily
 small nonzero $\lambda$. No bound uniform in $N$ is asserted.
+
+## Taking the field limit first
+
+The same hypotheses give a numerical coefficient at **every**
+fixed $\beta>0$. Use the [continuous divided difference](ChargeLimit/ResponseContinuous.lean)
+of the exponential, with value $1/2$ at zero. Writing
+$Y(t)=1+\beta t^2 C_\beta(t)$, [`exact_relative`](ChargeLimit/ResponseRatio.lean)
+constructs $C_\beta$ continuous through the origin. In terms of
+the data above, [`fluctuation`](ChargeLimit/ResponseFluctuation.lean)
+gives
+\[
+ C_\beta(0)=Lh_0/\beta - L(q_0 b_0+j l)
+              +(\beta/2)\mathbb E_\beta(l^2).
+\]
+Here $\mathbb E_\beta(l)=0$. Even the last term tends to zero by
+scaled vanishing of $l^2$. In particular $C_\beta(0)\to0$.
+
+[`small_field`](ChargeLimit/ResponseReversal.lean) gives the exact
+fixed-temperature limit $4(\kappa-C_\beta(0))$ for the gauge rate
+divided by $t^2$. For $\kappa=\sum_a K(A^a)/16$ and a path with
+physical tangent $A$, `agree` gives the joint limit and both iterated
+limits $\sum_a K(A^a)/4$, under the stated representation hypotheses.

@@ -734,6 +734,14 @@ INPUTS = (
     "ChargeLimit.Thermal.Expansion",
     "ChargeLimit.Thermal.Expansion.relative",
     "ChargeLimit.Thermal.Expansion.Represents",
+    "ChargeLimit.Thermal.Taylor.first",
+    "ChargeLimit.Thermal.Taylor.second",
+    "ChargeLimit.Thermal.Taylor.rem",
+    "ChargeLimit.Thermal.ratioLog",
+    "ChargeLimit.Thermal.ratioExp",
+    "ChargeLimit.Thermal.Expansion.slope",
+    "ChargeLimit.Thermal.Expansion.correction",
+    "ChargeLimit.Thermal.Expansion.coefficient",
 )
 
 

@@ -1900,6 +1900,17 @@ open ChargeLimit.Physical
 #check ChargeLimit.Thermal.Expansion.negligible
 #check ChargeLimit.Thermal.Expansion.convert_rate
 #check ChargeLimit.Thermal.Expansion.joint
+#check ChargeLimit.Thermal.Taylor.exact_eq
+#check ChargeLimit.Thermal.Taylor.continuous
+#check ChargeLimit.Thermal.Expansion.exact_relative
+#check ChargeLimit.Thermal.Expansion.at_zero
+#check ChargeLimit.Thermal.Expansion.centered
+#check ChargeLimit.Thermal.Expansion.fluctuation
+#check ChargeLimit.Thermal.Expansion.fluctuation_zero
+#check ChargeLimit.Thermal.Expansion.coefficient_limit
+#check ChargeLimit.Thermal.Expansion.small_field
+#check ChargeLimit.Thermal.Expansion.reversed
+#check ChargeLimit.Thermal.Expansion.agree
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3783,6 +3794,17 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Thermal.Expansion.negligible
 #print axioms ChargeLimit.Thermal.Expansion.convert_rate
 #print axioms ChargeLimit.Thermal.Expansion.joint
+#print axioms ChargeLimit.Thermal.Taylor.exact_eq
+#print axioms ChargeLimit.Thermal.Taylor.continuous
+#print axioms ChargeLimit.Thermal.Expansion.exact_relative
+#print axioms ChargeLimit.Thermal.Expansion.at_zero
+#print axioms ChargeLimit.Thermal.Expansion.centered
+#print axioms ChargeLimit.Thermal.Expansion.fluctuation
+#print axioms ChargeLimit.Thermal.Expansion.fluctuation_zero
+#print axioms ChargeLimit.Thermal.Expansion.coefficient_limit
+#print axioms ChargeLimit.Thermal.Expansion.small_field
+#print axioms ChargeLimit.Thermal.Expansion.reversed
+#print axioms ChargeLimit.Thermal.Expansion.agree
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4557,5 +4579,13 @@ run_cmd do
   checkInput env `ChargeLimit.Thermal.Expansion true
   checkInput env `ChargeLimit.Thermal.Expansion.relative true
   checkInput env `ChargeLimit.Thermal.Expansion.Represents true
+  checkInput env `ChargeLimit.Thermal.Taylor.first true
+  checkInput env `ChargeLimit.Thermal.Taylor.second true
+  checkInput env `ChargeLimit.Thermal.Taylor.rem true
+  checkInput env `ChargeLimit.Thermal.ratioLog true
+  checkInput env `ChargeLimit.Thermal.ratioExp true
+  checkInput env `ChargeLimit.Thermal.Expansion.slope true
+  checkInput env `ChargeLimit.Thermal.Expansion.correction true
+  checkInput env `ChargeLimit.Thermal.Expansion.coefficient true
 
 end ChargeLimitAudit
