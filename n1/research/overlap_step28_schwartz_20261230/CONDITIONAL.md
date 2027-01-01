@@ -1,6 +1,6 @@
 # Conditional response of the actual spin insertion
 
-[Color insertion theorem](INSERTION.md) · [Clover coefficients](CLOVERTREE.md) · [Signed conventions](ADAPTER.md) · [Construction](CONSTRUCTION.md) · [Verification](VERIFY.md)
+[Color insertion theorem](INSERTION.md) · [Clover coefficients](CLOVERTREE.md) · [Signed conventions](ADAPTER.md) · [Gauge response](INTEGRATEDWARD.md) · [Construction](CONSTRUCTION.md) · [Verification](VERIFY.md)
 
 Use the same fixed period, cutoff, coarse curve $P$ and tangent $A$
 as in [the joint Wilson theorem](INTEGRATED.md). For a complex

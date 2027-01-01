@@ -1952,6 +1952,18 @@ open ChargeLimit.Physical
 #check ChargeLimit.Thermal.Model.physical_read
 #check ChargeLimit.Thermal.Model.spin_read
 #check ChargeLimit.Thermal.Model.spin_row
+#check ChargeLimit.Thermal.Model.undivided_slope
+#check ChargeLimit.Thermal.Model.split_link
+#check ChargeLimit.Thermal.Model.bulk_reading
+#check ChargeLimit.Thermal.Model.split_average
+#check ChargeLimit.Thermal.Model.single
+#check ChargeLimit.Thermal.Model.ward
+#check ChargeLimit.Thermal.Model.literal
+#check ChargeLimit.Thermal.Model.equations
+#check ChargeLimit.Thermal.Model.sign_test
+#check ChargeLimit.Thermal.Model.estimates
+#check ChargeLimit.Thermal.Model.fitted
+#check ChargeLimit.Thermal.Projection.equations
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3887,6 +3899,18 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Thermal.Model.physical_read
 #print axioms ChargeLimit.Thermal.Model.spin_read
 #print axioms ChargeLimit.Thermal.Model.spin_row
+#print axioms ChargeLimit.Thermal.Model.undivided_slope
+#print axioms ChargeLimit.Thermal.Model.split_link
+#print axioms ChargeLimit.Thermal.Model.bulk_reading
+#print axioms ChargeLimit.Thermal.Model.split_average
+#print axioms ChargeLimit.Thermal.Model.single
+#print axioms ChargeLimit.Thermal.Model.ward
+#print axioms ChargeLimit.Thermal.Model.literal
+#print axioms ChargeLimit.Thermal.Model.equations
+#print axioms ChargeLimit.Thermal.Model.sign_test
+#print axioms ChargeLimit.Thermal.Model.estimates
+#print axioms ChargeLimit.Thermal.Model.fitted
+#print axioms ChargeLimit.Thermal.Projection.equations
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4592,6 +4616,9 @@ run_cmd do
   checkInput env `ChargeLimit.Dispersion.projected true
   checkInput env `ChargeLimit.Forest.Branch true
   checkInput env `ChargeLimit.Forest.Anchored true
+
+run_cmd do
+  let env ← getEnv
   checkInput env `ChargeLimit.Forest.Fixed true
   checkInput env `ChargeLimit.Forest.lift true
   checkInput env `ChargeLimit.Forest.reduce true
@@ -4682,5 +4709,19 @@ run_cmd do
   checkInput env `ChargeLimit.Thermal.Model.coefficient true
   checkInput env `ChargeLimit.Thermal.Model.responds true
   checkInput env `ChargeLimit.Thermal.Model.spin_row true
+  checkInput env `ChargeLimit.Thermal.Model.bulkMark true
+  checkInput env `ChargeLimit.Thermal.Model.edgeMark true
+  checkInput env `ChargeLimit.Thermal.Model.average true
+  checkInput env `ChargeLimit.Thermal.Model.averageC true
+  checkInput env `ChargeLimit.Thermal.Model.Reads true
+  checkInput env `ChargeLimit.Thermal.Model.equations true
+  checkInput env `ChargeLimit.Thermal.Model.sign_test true
+  checkInput env `ChargeLimit.Thermal.Model.estimates true
+  checkInput env `ChargeLimit.Thermal.Model.fitted true
+  checkInput env `ChargeLimit.Thermal.Projection.output true
+
+run_cmd do
+  let env ← getEnv
+  checkInput env `ChargeLimit.Thermal.Projection.equations true
 
 end ChargeLimitAudit

@@ -755,6 +755,17 @@ INPUTS = (
     "ChargeLimit.Thermal.Model.coefficient",
     "ChargeLimit.Thermal.Model.responds",
     "ChargeLimit.Thermal.Model.spin_row",
+    "ChargeLimit.Thermal.Model.bulkMark",
+    "ChargeLimit.Thermal.Model.edgeMark",
+    "ChargeLimit.Thermal.Model.average",
+    "ChargeLimit.Thermal.Model.averageC",
+    "ChargeLimit.Thermal.Model.Reads",
+    "ChargeLimit.Thermal.Model.equations",
+    "ChargeLimit.Thermal.Model.sign_test",
+    "ChargeLimit.Thermal.Model.estimates",
+    "ChargeLimit.Thermal.Model.fitted",
+    "ChargeLimit.Thermal.Projection.output",
+    "ChargeLimit.Thermal.Projection.equations",
 )
 
 

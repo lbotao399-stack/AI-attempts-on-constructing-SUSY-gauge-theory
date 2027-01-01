@@ -38,29 +38,44 @@ lemma cutoff_value (K : Force.Collar c) (U : GaugeField (N*2)) :
   rw [Laplace.weight_eq _ K.valid,zero_mul,Real.exp_zero,one_mul,cutoff]
   simp only [traceFace_value,K.eq]
 
-lemma traceFace_smooth (p : Force.Face N) : ContDiff ℝ 2 (traceFace p) := by
-  have e (i : Edge (N*2)) : ContDiff ℝ 2 (fun X : Fields N => X i) :=
+variable (n : ℕ)
+
+lemma traceFace_regular (p : Force.Face N) : ContDiff ℝ n (traceFace p) := by
+  have e (i : Edge (N*2)) : ContDiff ℝ n (fun X : Fields N => X i) :=
     contDiff_apply ℝ _ i
   exact Tree.realTrace.contDiff.comp (((e (p.1,p.2.1)).mul
     (e (p.1 + unitStep p.2.1,p.2.2))).mul ((starL' ℝ).contDiff.comp
       ((e (p.1,p.2.2)).mul (e (p.1 + unitStep p.2.2,p.2.1)))))
 
-lemma energy_smooth (N : ℕ+) : ContDiff ℝ 2 (energy (N:=N)) :=
-  ContDiff.sum fun p _ => contDiff_const.sub ((traceFace_smooth p).div_const 2)
+lemma energy_regular (N : ℕ+) : ContDiff ℝ n (energy (N:=N)) :=
+  ContDiff.sum fun p _ => contDiff_const.sub ((traceFace_regular n p).div_const 2)
 
-lemma product_smooth (K : Force.Collar c) (s : Finset (Force.Face N)) :
-    ContDiff ℝ 2 (fun X => ∏ p ∈ s, K.k (traceFace p X)) := by
+lemma product_regular (K : Force.Collar c) (s : Finset (Force.Face N)) :
+    ContDiff ℝ n (fun X => ∏ p ∈ s, K.k (traceFace p X)) := by
   induction s using Finset.induction_on with
   | empty =>
     simp only [Finset.prod_empty]
     exact contDiff_const
   | @insert p s hp ih =>
     simp only [Finset.prod_insert hp]
-    have hk : ContDiff ℝ 2 K.k := by simpa using contDiff_infty.mp K.smooth 2
-    exact (hk.comp (traceFace_smooth p)).mul ih
+    have hk : ContDiff ℝ n K.k := by simpa using contDiff_infty.mp K.smooth n
+    exact (hk.comp (traceFace_regular n p)).mul ih
+
+lemma cutoff_regular (K : Force.Collar c) (N : ℕ+) :
+    ContDiff ℝ n (cutoff (N:=N) K) := product_regular n K _
+
+lemma traceFace_smooth (p : Force.Face N) : ContDiff ℝ 2 (traceFace p) :=
+  traceFace_regular 2 p
+
+lemma energy_smooth (N : ℕ+) : ContDiff ℝ 2 (energy (N:=N)) :=
+  energy_regular 2 N
+
+lemma product_smooth (K : Force.Collar c) (s : Finset (Force.Face N)) :
+    ContDiff ℝ 2 (fun X => ∏ p ∈ s, K.k (traceFace p X)) :=
+  product_regular 2 K s
 
 lemma cutoff_smooth (K : Force.Collar c) (N : ℕ+) :
-    ContDiff ℝ 2 (cutoff (N:=N) K) := product_smooth K _
+    ContDiff ℝ 2 (cutoff (N:=N) K) := cutoff_regular 2 K N
 
 end Model
 

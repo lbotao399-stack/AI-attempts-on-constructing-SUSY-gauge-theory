@@ -104,6 +104,9 @@ for arbitrary linear probes with the actual coarse overlap operator.
 [The actual Wilson force](SCORE.md) on those same lifts gives
 the symmetric Maxwell divergence with a fourth-difference error.
 A nonzero minimizing example distinguishes the two proposed signs.
+[The actual integrated Wilson force](INTEGRATEDWARD.md) realizes the
+same nonzero sign test, with both projected responses and the fitted
+coefficient combination on the full gauge fiber.
 [The exact overlap mode calculation](DISPERSION.md) includes the
 discrete low-momentum limit and identifies both projected equation
 rows on a common centered product test at finite period.

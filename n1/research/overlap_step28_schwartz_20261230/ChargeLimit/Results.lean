@@ -166,6 +166,9 @@ import ChargeLimit.ResponseReversal
 import ChargeLimit.SlideLimit
 import ChargeLimit.ProbeDerivative
 import ChargeLimit.ConditionalSpin
+import ChargeLimit.IntegratedBounds
+import ChargeLimit.IntegratedProjection
+import ChargeLimit.IntegratedFitted
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/
