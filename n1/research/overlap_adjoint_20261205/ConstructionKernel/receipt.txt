@@ -1,27 +1,38 @@
 Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
-[30/188] XuGap.PairTransport
-[32/188] Su2Construction.Coefficient
-[60/188] XuGap.PairedFrame
-[90/188] SeaRows.Integrable
-[120/188] XuGap.PhysicalModes
-[150/188] XuGap.AxialSource
-[174/188] Su2Construction.Normalization
-[175/188] Su2Construction.Definitions
-[176/188] Su2Construction.Gauge
-[177/188] Su2Construction.Boundary
-[178/188] Su2Construction.Truncation
-[179/188] Su2Construction.Statement
-[180/188] Su2Construction.Mixed
-[181/188] Su2Construction.Clover
-[182/188] Su2Construction.Mesh
-[183/188] Su2Construction.Removal
-[184/188] Su2Construction.Order
-[185/188] Su2Construction.Domain
-[186/188] Su2Construction.Rows
-[187/188] Su2Construction.Saturation
-'XuGap.Su2Construction.finite_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
-[188/188] Su2Construction.Finite
+[30/212] XuGap.ActualU2PfaffianReal
+[42/212] Su2Construction.Coefficient
+[60/212] SeaRows.Commute
+[90/212] XuGap.ChargeOrientation
+[120/212] XuGap.EquationUnits
+[150/212] XuGap.SectorSum
+[180/212] XuGap.MassOrder
+[188/212] Su2Construction.Definitions
+[189/212] Su2Construction.Normalization
+[190/212] Su2Construction.Hits
+[191/212] Su2Construction.Statement
+[192/212] Su2Construction.Truncation
+[193/212] Su2Construction.Gauge
+[194/212] Su2Construction.Boundary
+[195/212] Su2Construction.Polynomial
+[196/212] Su2Construction.CollarTerms
+[197/212] Su2Construction.Removal
+[198/212] Su2Construction.Mixed
+[199/212] Su2Construction.Clover
+[200/212] Su2Construction.Mesh
+[201/212] Su2Construction.Convolution
+[202/212] Su2Construction.HaarStatement
+[203/212] Su2Construction.Domain
+[204/212] Su2Construction.Order
+[205/212] Su2Construction.Rows
+[206/212] Su2Construction.Haar
+[207/212] Su2Construction.Saturation
+[208/212] Su2Construction.Density
+[209/212] Su2Construction.SmoothRows
+[210/212] Su2Construction.Finite
+[211/212] Su2Construction.Translation
+'XuGap.Su2Construction.regulated_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+[212/212] Su2Construction.Regulated
 Independent statement compilation agrees byte for byte.
-replay: 188 project modules, 3905 in all; 42525 constants
-replay: the kernel accepts XuGap.Su2Construction.finite_construction : XuGap.Su2Construction.FiniteConstruction; axioms #[propext, Classical.choice, Quot.sound]
-PASS 188 project modules, source lock 005295cb137552f0e6a3915bac04e36290d4cd35cf221de6800d8988ce225786
+replay: 212 project modules, 3952 in all; 43632 constants
+replay: the kernel accepts XuGap.Su2Construction.regulated_construction : XuGap.Su2Construction.RegulatedConstruction; axioms #[propext, Classical.choice, Quot.sound]
+PASS 212 project modules, source lock 4ddeb460a6f00697236ee0d0765d7771ff248fba1c596e8213e771cadb2be224

@@ -17,13 +17,14 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 PROJECT = HERE.parents[1] / "mass_gap_formal_20261227"
-ENTRY = "Su2Construction.Finite"
-APART = ("Su2Construction.Definitions", "Su2Construction.Statement")
-LOCK = "005295cb137552f0e6a3915bac04e36290d4cd35cf221de6800d8988ce225786"
-REPLAY = "63a013daf13d080ee781780dd17628196af6c7102775132725cc1da97172f9f1"
+ENTRY = "Su2Construction.Regulated"
+APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
+         "Su2Construction.Hits", "Su2Construction.CollarTerms", "Su2Construction.HaarStatement")
+LOCK = "4ddeb460a6f00697236ee0d0765d7771ff248fba1c596e8213e771cadb2be224"
+REPLAY = "1b703a6c46d70afbbd75646d5abe2a418c23fcb3ec2b82cc6846402cb2efdf92"
 MANIFEST = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
-TARGET = "XuGap.Su2Construction.finite_construction"
-GOAL = "XuGap.Su2Construction.FiniteConstruction"
+TARGET = "XuGap.Su2Construction.regulated_construction"
+GOAL = "XuGap.Su2Construction.RegulatedConstruction"
 PROHIBITED = re.compile(r"\b(sorry|admit|sorryAx|axiom|unsafe|partial|opaque|native_decide|ofReduceBool|"
                         r"ofReduceNat|reduceBool|reduceNat|extern|implemented_by|initialize|debug|run_tac|"
                         r"run_cmd|run_meta|elab|macro|macro_rules|elab_rules)\b")
@@ -139,7 +140,7 @@ def compile_graph(lean, libs, stage, texts, graph, jobs):
 def verify(directory, lean, jobs):
     texts, graph = source_graph()
     binary, libs = dependencies(directory, lean)
-    # The upstream definitions are also recompiled. Only the two local statement
+    # The upstream definitions are also recompiled. Only the pinned local statement
     # modules can supply local data to the proposition, checked by the replayer.
     with tempfile.TemporaryDirectory() as tmp:
         base = Path(tmp)

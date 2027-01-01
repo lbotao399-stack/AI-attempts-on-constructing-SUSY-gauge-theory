@@ -14,3 +14,5 @@ A06	1	proveAuxiliaryRemoval	remove_polynomial remove_before_division	True sign-p
 A06	2	proveFullWeight	spectral_kernel finite_coefficient	The sign function on the actual support is a finite spectral function of the Hermitian Wilson kernel.
 A07	1	proveNormalization	partition_law compact_floor	Real strictly positive integrated partition at every nonnegative mass, with a positive floor on each compact mass interval at fixed lattice.
 A07	2	proveNormalization	coefficient_normalized partition_law	All sources use this denominator, with the same fixed orientation, weight, domain and empty word.
+A08	1	proveHaarLaw	generator smooth_test uniform_test smooth_currents smooth_equation mass_hit translated_request haar_undivided translated_derivative	All one-link rotations and regular tests on the closed support, including differentiation of every ordered row and matrix factor before global division.
+A08	2	proveHaarLaw	hit_bump hit_collar hit_density full_gauge_hit dead_hit	The bump derivative vanishes at its endpoint. The entire convolution and the nested product are differentiated, and the weighted derivative vanishes whenever the gauge factor does.

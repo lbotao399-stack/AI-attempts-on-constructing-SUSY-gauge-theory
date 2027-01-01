@@ -7,9 +7,10 @@ Research branch. Independent physical-scope review remains pending.
 
 ## What the kernel checks
 
-Read the [statement](Su2Construction/Statement.lean), the [proof](Su2Construction/Finite.lean)
+Read the [finite statement](Su2Construction/Statement.lean), its [proof](Su2Construction/Finite.lean),
+the [Haar statement](Su2Construction/HaarStatement.lean), the [joint proof](Su2Construction/Regulated.lean)
 and the [clause mapping](scope.tsv) together. The conclusion
-`XuGap.Su2Construction.finite_construction : FiniteConstruction` takes no inputs.
+`XuGap.Su2Construction.regulated_construction : RegulatedConstruction` takes no inputs.
 It supplies the following results at **every** fixed even equal-sided lattice,
 spacing $a>0$, $\beta\geq 0$ and real $m\geq 0$. Its massless and residual
 specializations have exactly the same definitions of the links, slots and sources.
@@ -41,6 +42,18 @@ The source of the convention is [§1 of the spin prescription](../overlap_spin_r
   No source divides by a background Pfaffian. At zero mass the proof uses
   invertibility at the identity links and positivity on an open neighborhood.
 
+* A08 differentiates the Haar integrand at all three generators of every link.
+  The [Leibniz formula](Su2Construction/Polynomial.lean) includes each moving
+  row and each ordered matrix pair. The [gauge term](Su2Construction/Density.lean)
+  differentiates the full [inner convolution](Su2Construction/Convolution.lean).
+  Every zero of the gauge density kills the weighted first derivative. A zero of the
+  Pfaffian does not justify that deletion. Regularity of the rows and scalar test
+  is only used on the closed support. Smooth functions of fundamental matrix
+  entries and the [microscopic rows](Su2Construction/SmoothRows.lean) qualify.
+  This extends the link-flow and spectral calculations of the [original link
+  proof](../../mass_gap_u12_link_differentiation_20261229/) to arbitrary moving
+  ordered coefficients expressed in the same polynomial as A04.
+
 The imported source definitions include [the original regulator](../../mass_gap_u01_finite_input_20261228/ActualFiniteSU2OverlapU01.lean)
 and [the finite laws](../../mass_gap_u02_finite_measure_20261228/FiniteMeasure.lean).
 The [source manifest](sources.json) fixes every path and SHA-256. The directories
@@ -64,7 +77,7 @@ This diagnostic leaves all scientific assessments and grades unchanged.
 | 20 | All 103 leaves in one unconditional physical theorem with the same history and a fresh kernel replay. No partial award. |
 
 A route alternative fills the common obligation only once. In A05 the direct proof
-settles the choice in clause 1 through clause 2. The 55 covered clause slots include
+settles the choice in clause 1 through clause 2. The 57 covered clause slots include
 that alternative, not a separate proof about the native regulator. A06 proves both
 finite-matrix sufficiency and removal of the auxiliary polynomial.
 The scope interpretation is the author's, subject to independent review.
@@ -77,11 +90,11 @@ Their kernel closures have not all been rebuilt here.
 
 $$
 \frac{265}{12}\frac1{10}=\frac{53}{24},\qquad
-\frac{103}{40}+\frac{12}{5}+\frac{16}{5}+0=\frac{327}{40}.
+\frac{107}{40}+\frac{27}{10}+\frac{18}{5}+0=\frac{359}{40}.
 $$
 
-[Current table](score.tsv) · seven finite gates A01–A07 of combined weight 8.
-The joint replay covers these seven. The full-theory award remains zero.
+[Current table](score.tsv) · eight finite gates A01–A08 of combined weight 9.
+The joint replay covers these eight. The full-theory award remains zero.
 
 ## Reproduction
 
@@ -97,11 +110,11 @@ python3 -I -B -W error score.py --check
 python3 -I -B -W error tests.py
 ```
 
-[Verification log](receipt.txt). The full command rebuilt 188 project modules
+[Verification log](receipt.txt). The full command rebuilt 212 project modules
 with `--trust=0` in an empty directory. It rebuilt the local definitions and
 statement separately and matched their objects byte for byte. [Replay](Replay.lean)
 read the objects as data, checked the root type and the use of each supplier, and
-sent 42,525 constants from 3,905 modules through an empty kernel environment.
+sent 43,632 constants from 3,952 modules through an empty kernel environment.
 Only `propext`, `Classical.choice` and `Quot.sound` occurred. This is a second run
 of the Lean kernel, using the method of the [existing verifier](../../gap_of_theory_20261227/Replay.lean).
 It is not a second kernel implementation. The short score command checks the
@@ -109,9 +122,8 @@ recorded replay, source pins, scope and arithmetic. It does not repeat the repla
 
 ## Remaining work
 
-A08 requires the full differentiated Haar formula, including the convolved
-cutoff, moving tests and every finite minor. Later gates require the actual
-center-background response, uniform estimates, joint continuum and volume
+Open gates require the actual center-background response, uniform estimates,
+joint continuum and volume
 limits, reconstruction and the supersymmetric vacuum. In particular the
 [scope correction](../../../milestones/CONSTRUCTION_SCOPE_CURRENT.md) for the
 common frame and the E15.2/E16.2 threshold must be resolved within the proof.

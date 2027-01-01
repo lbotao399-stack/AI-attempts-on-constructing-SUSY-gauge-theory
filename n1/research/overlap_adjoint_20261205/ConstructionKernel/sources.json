@@ -159,9 +159,21 @@
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Coefficient.lean",
     "sha256": "dc6532bc39e5f7d135d331b0b6926ef1545ae9cb2d4863e6ced3b636bafcb4d7"
   },
+  "Su2Construction.CollarTerms": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/CollarTerms.lean",
+    "sha256": "a600bba20869aba59b2a683f1038dd0041ed6c76519ca8b183930923d154817f"
+  },
+  "Su2Construction.Convolution": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Convolution.lean",
+    "sha256": "d01b2e2d20eca6834bdb5b28fc2142ca9ae6bf7f9e645720b196a8922cee459c"
+  },
   "Su2Construction.Definitions": {
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Definitions.lean",
     "sha256": "0dbdd30ff1011aca91d5bb1bc7c6da5d97b1f4d7a7c0f1c6ba30921ea0bf73c8"
+  },
+  "Su2Construction.Density": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Density.lean",
+    "sha256": "b946fd44693750138fbb8ed5feb6e0e9c8eda99deff57a4c61c47652ea7b6978"
   },
   "Su2Construction.Domain": {
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Domain.lean",
@@ -174,6 +186,18 @@
   "Su2Construction.Gauge": {
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Gauge.lean",
     "sha256": "e44f0ef8fb13d89035c4ddae5e7f09266bb7c102b20b797e433b8d1f0111999b"
+  },
+  "Su2Construction.Haar": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Haar.lean",
+    "sha256": "03e29eb9085489e862f83e8fb8f1cabb76a7643097bda4830f910c02b3da6cc1"
+  },
+  "Su2Construction.HaarStatement": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/HaarStatement.lean",
+    "sha256": "654538cdb56f8a212783eec950d60405b7fdb8b9c71221f6c197f2a1ef24185d"
+  },
+  "Su2Construction.Hits": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Hits.lean",
+    "sha256": "500891c1efb4625df7a815416f021ba6663c9cf8db25a931d36556b5166d3345"
   },
   "Su2Construction.Mesh": {
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Mesh.lean",
@@ -191,6 +215,14 @@
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Order.lean",
     "sha256": "d3981756425d4d0289a0018d789e2d3f8fca68acaa930c82a14a8e87c8c62f30"
   },
+  "Su2Construction.Polynomial": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Polynomial.lean",
+    "sha256": "e55c2925eabc254ab05089e13130022aaa1c838cf2523af5d97f4c5212371419"
+  },
+  "Su2Construction.Regulated": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Regulated.lean",
+    "sha256": "f3e8f8fb82f3091f6be692cc71fe76b68389de87c538b882aeab632b38df5621"
+  },
   "Su2Construction.Removal": {
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Removal.lean",
     "sha256": "af364dc016a2fc6c4a82e59aed7ef39d292fce096ffe0e6acc2ad0048208fcce"
@@ -203,9 +235,17 @@
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Saturation.lean",
     "sha256": "e022ca38adb57b5250a37e1cfa7dbdd0623b50b6cfd714a36da30080d0291fde"
   },
+  "Su2Construction.SmoothRows": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/SmoothRows.lean",
+    "sha256": "0e826be4dc3bc24a0fdeedb1f14fdb842f73d5ba68c04fc48ea83fc2d21aef61"
+  },
   "Su2Construction.Statement": {
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Statement.lean",
     "sha256": "e2be83906b61a5811221d0f1e31b0b4cc9027fb1cb86d04d8f578bca1afce6b3"
+  },
+  "Su2Construction.Translation": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Translation.lean",
+    "sha256": "44df9363477e71fb2629b8a522d3ad25c2c5f4cc755c59444946f2ed8a2efbd6"
   },
   "Su2Construction.Truncation": {
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Truncation.lean",
@@ -742,6 +782,62 @@
   "XuGap.VacuumSupport": {
     "path": "n1/research/mass_gap_u02_finite_measure_20261228/VacuumSupport.lean",
     "sha256": "dc7b9b02e31cc6a03e5b6ce01dedadb3351bc620708a42e739393c38d2769718"
+  },
+  "XuGap.WardAxes": {
+    "path": "n1/research/mass_gap_u12_link_differentiation_20261229/WardAxes.lean",
+    "sha256": "ba0dd564d820fbfb1e5738a760011d944fe47ce003820c288050cfd93a7bb649"
+  },
+  "XuGap.WardCollar": {
+    "path": "n1/research/mass_gap_u12_link_differentiation_20261229/WardCollar.lean",
+    "sha256": "0ccdcd338e882e5a50c47c4ae43b4f4c0d08a3b85292c108a1cebc99e9872973"
+  },
+  "XuGap.WardCoordinates": {
+    "path": "n1/research/mass_gap_u12_link_differentiation_20261229/WardCoordinates.lean",
+    "sha256": "91be53b06cd076fae8bee7b39d9b28cc6a4354cca9aab4a64578cbc73c580360"
+  },
+  "XuGap.WardDensity": {
+    "path": "n1/research/mass_gap_u12_link_differentiation_20261229/WardDensity.lean",
+    "sha256": "67a3d3392f32ca464032d560042f50bb03fccb2e998e9c9f769d2a310025ce40"
+  },
+  "XuGap.WardFiber": {
+    "path": "n1/research/mass_gap_u12_link_differentiation_20261229/WardFiber.lean",
+    "sha256": "0dc11469b39f4be7cef1a9134c84b93d188f76b511e623e84ad442c3108a724d"
+  },
+  "XuGap.WardHaar": {
+    "path": "n1/research/mass_gap_u12_link_differentiation_20261229/WardHaar.lean",
+    "sha256": "7a1f54b2dd079f29e6437392cf481782aee5cdd494be925add056a7162693b9f"
+  },
+  "XuGap.WardLinkFlow": {
+    "path": "n1/research/mass_gap_u12_link_differentiation_20261229/WardLinkFlow.lean",
+    "sha256": "5fd10552173faff594dc4b6285b4327ffcd663c14f57cd7da556a663c4b72988"
+  },
+  "XuGap.WardLinkFlowOps": {
+    "path": "n1/research/mass_gap_u12_link_differentiation_20261229/WardLinkFlowOps.lean",
+    "sha256": "36b9b250172d356cfadc81779127669a818fecb2e4d1fed684b387137fa4abe9"
+  },
+  "XuGap.WardLinkRotation": {
+    "path": "n1/research/mass_gap_u12_link_differentiation_20261229/WardLinkRotation.lean",
+    "sha256": "37055d69b7e55a4f30c9f46cf982ec017fada5ee50cca12f94f42ef941e6c089"
+  },
+  "XuGap.WardMatrices": {
+    "path": "n1/research/mass_gap_u12_link_differentiation_20261229/WardMatrices.lean",
+    "sha256": "6564c5ab91a76303fe791f78e36c39f4fa202cf392ef3b7006cb9d3f4d8ff158"
+  },
+  "XuGap.WardPolarity": {
+    "path": "n1/research/mass_gap_u12_link_differentiation_20261229/WardPolarity.lean",
+    "sha256": "70a6cb496f1236262a25f424c7ca417d517302461a5c5a69b513274d6bfdb031"
+  },
+  "XuGap.WardRotor": {
+    "path": "n1/research/mass_gap_u12_link_differentiation_20261229/WardRotor.lean",
+    "sha256": "df8a4ae8b44f1596ce665c39abc40fe010fae29d25dd5e183a6f8cb00b377576"
+  },
+  "XuGap.WardSeries": {
+    "path": "n1/research/mass_gap_u12_link_differentiation_20261229/WardSeries.lean",
+    "sha256": "312c4a8d21ec17267349f504182d44036035e39919e9ac55b558489db3c4d302"
+  },
+  "XuGap.WardWilson": {
+    "path": "n1/research/mass_gap_u12_link_differentiation_20261229/WardWilson.lean",
+    "sha256": "9d6ddde70f94aae66de73cc8f37b3206326fbb8cf6989258a0d9c58081379e83"
   },
   "XuGap.WeightedFlags": {
     "path": "n1/research/mass_gap_u02_finite_measure_20261228/WeightedFlags.lean",
