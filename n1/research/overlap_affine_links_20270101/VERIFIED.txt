@@ -1,0 +1,58 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 41 TrialShift source and object pairs
+PASS 32 VacuumShare source and object pairs
+PASS 36 PressureRatio source and object pairs
+PASS 45 SparseRunning source and object pairs
+PASS 42 ChargedWave source and object pairs
+PASS 25 MassScalar source and object pairs
+PASS 23 TraceSpin source and object pairs
+PASS 32 AxialCurrent source and object pairs
+PASS 42 ChiralAlignment source and object pairs
+PASS 55 FrameRotations source and object pairs
+PASS 17 LatticeSymm source and object pairs
+PASS 133 original fit and local reset modules
+PASS 55 LatticeCharacter source and object pairs
+PASS 465 finite sources and objects
+PASS 52 OrderedIndex source and object pairs
+PASS 16 IndexTransport source and object pairs
+PASS 19 WilsonCompare source and object pairs
+PASS 19 SplitIndex source and object pairs
+checked AffineLinks.Special 6
+checked AffineLinks.Radial 4
+checked AffineLinks.Normalize 6
+checked AffineLinks.Cost 7
+checked AffineLinks.Ends 5
+checked AffineLinks.Metric 7
+checked AffineLinks.Carry 5
+checked AffineLinks.Path 4
+checked AffineLinks.Vertical 3
+checked AffineLinks.Transverse 2
+checked AffineLinks.Budget 4
+PASS 53 individual and joint reports
+The initial Scope test had an ambiguous short name. After qualification, resumed at Scope with all 53 reports rechecked.
+PASS retained projections and programmes. Same theories, selections and names.
+leaves massless: 24 -> 24, one signed-test substitution
+leaves programme: 25 -> 25, one signed-test substitution
+PASS same selectors and ordered zero-mass fields in the charge-two test
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+normalization dependency check passed, 25540 constants
+endpoints dependency check passed, 25544 constants
+transport dependency check passed, 25040 constants
+edges dependency check passed, 25560 constants
+vertical dependency check passed, 25559 constants
+transverse dependency check passed, 25566 constants
+kernel input 53 roots, 25649 constants
+kernel accepted 53 roots, axioms #[propext, Classical.choice, Quot.sound]
+PASS 11 modules with identical sources, objects and reports
