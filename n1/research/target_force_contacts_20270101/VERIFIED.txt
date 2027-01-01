@@ -1,0 +1,51 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-01T21:54:57+08:00
+Source base d471540715fbb1a887fa45e4257e74779a942261
+One-list statement tree 4fec4146cc4a385c7ce7b3372f98642fab95ab4f
+365 upstream source pins, 365 verified object files
+26 new modules, 1 import and query file, two separate output directories
+62 public theorems, 17 public definitions
+79 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 644af0ff00f72a004627d9b373c0a6d57e390b597bc553b735a5564dca26799e
+f3e7d28b416abd61095d2555d676b6ae37f92e3dc5d057c6b69b61dc095430ec MODULES.sha256
+47dbfe136775dab534576bd254e2ff330d77a87a26bcdb6dc1504b1ba89787c7 declarations.tsv
+e280a8b246791fd5cfab469d01bc00bc609ba2d3472b36b4d038a6dfe7c7300e upstream.tsv
+09e4254390c7cde7dee29ae47e97f1524b7862a48b0c6d5bbc2de890bd4bc599 outputs.sha256
+2a5e59bb611b3b28419ca0d719c3af5bbb21e0f143406259d4e3e2ce045a91a2 upstream-objects.sha256
+73c8f113a5d3a4c52c33cbe52091b109bfc4a910c2c934d87fdd4777a97b0df2 axioms.json
+8e849e18482b1f6931506f0c1eb724d1320b4bd47bfe79bc40f828ed6684c105 verify.py
+Source rebuild from empty local output, upstream reused
+ok TargetForceContacts/Skew 2027-01-01T21:55:01+08:00
+ok TargetForceContacts/Cross 2027-01-01T21:55:06+08:00
+ok TargetForceContacts/Fold 2027-01-01T21:55:09+08:00
+ok TargetForceContacts/Four 2027-01-01T21:55:13+08:00
+ok TargetForceContacts/Force 2027-01-01T21:55:17+08:00
+ok TargetForceContacts/Spectator 2027-01-01T21:55:21+08:00
+ok TargetForceContacts/Color 2027-01-01T21:55:25+08:00
+ok TargetForceContacts/Fixed 2027-01-01T21:55:28+08:00
+ok TargetForceContacts/Flat 2027-01-01T21:55:32+08:00
+ok TargetForceContacts/Law 2027-01-01T21:55:36+08:00
+ok TargetForceContacts/Difference 2027-01-01T21:55:39+08:00
+ok TargetForceContacts/Parts 2027-01-01T21:55:43+08:00
+ok TargetForceContacts/Zero 2027-01-01T21:55:47+08:00
+ok TargetForceContacts/Combined 2027-01-01T21:55:50+08:00
+ok TargetForceContacts/Finite 2027-01-01T21:55:54+08:00
+ok TargetForceContacts/Exact 2027-01-01T21:55:58+08:00
+ok TargetForceContacts/Array 2027-01-01T21:56:01+08:00
+ok TargetForceContacts/Tail 2027-01-01T21:56:05+08:00
+ok TargetForceContacts/Charged 2027-01-01T21:56:09+08:00
+ok TargetForceContacts/Far 2027-01-01T21:56:13+08:00
+ok TargetForceContacts/Equation 2027-01-01T21:56:16+08:00
+ok TargetForceContacts/Vacuum 2027-01-01T21:56:20+08:00
+ok TargetForceContacts/Fermion 2027-01-01T21:56:24+08:00
+ok TargetForceContacts/Local 2027-01-01T21:56:28+08:00
+ok TargetForceContacts/Smear 2027-01-01T21:56:31+08:00
+ok TargetForceContacts/Separated 2027-01-01T21:56:35+08:00
+ok CheckForceContacts 2027-01-01T21:56:38+08:00
+byte-exact
+Cold verification finished 2027-01-01T21:56:38+08:00
+Independent process, leanchecker -v --fresh CheckForceContacts
+replaying CheckForceContacts with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 20:52.88
+Maximum resident set size (kbytes): 8408720
+Exit status: 0
+Replay and integrity verification finished 2027-01-01T22:15:54+08:00
