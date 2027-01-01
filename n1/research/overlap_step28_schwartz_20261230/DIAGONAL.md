@@ -55,6 +55,9 @@ possible limits. In particular no normal derivatives of $\Delta$
 occur in a convergent unsubtracted sequence of this form.
 For $i\ne k$, $0<d_{ik}\le10^{-6}$, so $z^2a^4\to0$ suffices
 for a zero limit, including the bare normalization $z=1$.
+[The thermal scale](LOCALCOST.md) gives a necessary and sufficient
+condition in bare variables when $\beta\to\infty$ and $\log\beta/N^4$
+is bounded.
 
 ## What can vary on one bare trajectory
 

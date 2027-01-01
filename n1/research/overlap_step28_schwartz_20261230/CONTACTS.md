@@ -78,8 +78,9 @@ to this matrix. Its energy is $\sin^2 t$. The opposite edge is a
 distinct link even on a fine lattice of side two. Every neighborhood
 of the trivial field therefore contains a point with $E>0$. Continuity
 and full support of Haar measure give strict integral positivity.
-See [the path proof](ChargeLimit/ContactPath.lean). The lower bound is
-qualitative, with no uniformity as $N$ or $\beta$ grows.
+See [the path proof](ChargeLimit/ContactPath.lean). This path proof gives qualitative positivity.
+[The thermal argument](LOCALCOST.md) additionally gives the exact
+order $1/\beta$ when $\log\beta/N^4$ is bounded and $N\ge2$.
 
 ## The entire contraction map
 

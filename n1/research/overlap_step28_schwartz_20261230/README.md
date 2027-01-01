@@ -131,6 +131,8 @@ See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [an exponential obstruction to pure Wilson comparison](PRESSURE.md),
 [the common pressure of the original Wilson and massless integrals](BULK.md),
 [normalized action tails and a restricted construction criterion](ACTION.md),
+[the local thermal scale and variational bound](THERMALFIELD.md),
+[an integral-free criterion for a signed contact](LOCALCOST.md),
 [positive-mass bounds for the massless expectation](MASS.md),
 [fixed-order control using only massless scalar moments](SCALAR.md),
 [reduction to the even moments and one two-point test](SUSCEPTIBILITY.md),
@@ -359,6 +361,9 @@ a limitation of the pure Wilson comparison.
 $e^{K N^4}\beta^6$ for sufficiently large $\beta$, and a common
 $-72N^4\log\beta$ term. [The action tail](ACTION.md) is small even
 for mixed words normalized by the massless vacuum.
+[The local theorem](THERMALFIELD.md) gives the exact order $1/\beta$
+of the mean squared plaquette distance, at every fine offset and
+both sizes, if $\log\beta/N^4$ stays bounded.
 
 [Optimizing the comparison mass](MASS.md) keeps the massless
 numerator, denominator and field mixing unchanged. For any nonempty
@@ -403,6 +408,9 @@ strong convergence of this channel on all joint Schwartz tests. The
 possible limits are scalar multiples of the diagonal measure. The
 same bare trajectory also allows bounded oscillations of that
 coefficient undetected by strict ordering in this channel.
+[Its bare scale](LOCALCOST.md) is $|z|^2a^4/\beta$ under the same
+logarithmic growth condition. One explicit scalar normalization gives
+nonzero strong limits along a common subsequence for all planes.
 [The subtraction criterion](SUBTRACTION.md) permits divergent
 coefficients. For a continuum scalar diagonal subtraction to
 converge on all Schwartz tests, its coefficient must be polynomially

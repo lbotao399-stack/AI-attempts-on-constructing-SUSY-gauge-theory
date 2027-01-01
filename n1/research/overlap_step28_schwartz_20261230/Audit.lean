@@ -2853,6 +2853,30 @@ open ChargeLimit.Physical
 #check ChargeLimit.Bulk.small_support
 #check ChargeLimit.Bulk.standard_limit
 #check ChargeLimit.Bulk.pressures
+#check ChargeLimit.Plaquettes.density
+#check ChargeLimit.Plaquettes.upper
+#check ChargeLimit.Plaquettes.integral_mixed
+#check ChargeLimit.Plaquettes.entropy
+#check ChargeLimit.Plaquettes.resolution
+#check ChargeLimit.Plaquettes.anti
+#check ChargeLimit.Plaquettes.lower
+#check ChargeLimit.Plaquettes.all_upper
+#check ChargeLimit.Plaquettes.fluctuations
+#check ChargeLimit.Plaquettes.collapse
+#check ChargeLimit.Plaquettes.variational
+#check ChargeLimit.Plaquettes.measured_sandwich
+#check ChargeLimit.Plaquettes.Thermal.contact
+#check ChargeLimit.Plaquettes.Thermal.signed
+#check ChargeLimit.Plaquettes.Thermal.amplitude
+#check ChargeLimit.Plaquettes.Path.vanish
+#check ChargeLimit.Plaquettes.Path.moderate
+#check ChargeLimit.Plaquettes.admits
+#check ChargeLimit.Plaquettes.Path.subtract
+#check ChargeLimit.Plaquettes.Path.diverge
+#check ChargeLimit.Plaquettes.simultaneous
+#check ChargeLimit.Plaquettes.ordered_zero
+#check ChargeLimit.Plaquettes.supply
+#check ChargeLimit.Plaquettes.physical
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5689,6 +5713,30 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Bulk.small_support
 #print axioms ChargeLimit.Bulk.standard_limit
 #print axioms ChargeLimit.Bulk.pressures
+#print axioms ChargeLimit.Plaquettes.density
+#print axioms ChargeLimit.Plaquettes.upper
+#print axioms ChargeLimit.Plaquettes.integral_mixed
+#print axioms ChargeLimit.Plaquettes.entropy
+#print axioms ChargeLimit.Plaquettes.resolution
+#print axioms ChargeLimit.Plaquettes.anti
+#print axioms ChargeLimit.Plaquettes.lower
+#print axioms ChargeLimit.Plaquettes.all_upper
+#print axioms ChargeLimit.Plaquettes.fluctuations
+#print axioms ChargeLimit.Plaquettes.collapse
+#print axioms ChargeLimit.Plaquettes.variational
+#print axioms ChargeLimit.Plaquettes.measured_sandwich
+#print axioms ChargeLimit.Plaquettes.Thermal.contact
+#print axioms ChargeLimit.Plaquettes.Thermal.signed
+#print axioms ChargeLimit.Plaquettes.Thermal.amplitude
+#print axioms ChargeLimit.Plaquettes.Path.vanish
+#print axioms ChargeLimit.Plaquettes.Path.moderate
+#print axioms ChargeLimit.Plaquettes.admits
+#print axioms ChargeLimit.Plaquettes.Path.subtract
+#print axioms ChargeLimit.Plaquettes.Path.diverge
+#print axioms ChargeLimit.Plaquettes.simultaneous
+#print axioms ChargeLimit.Plaquettes.ordered_zero
+#print axioms ChargeLimit.Plaquettes.supply
+#print axioms ChargeLimit.Plaquettes.physical
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -7183,5 +7231,29 @@ run_cmd do
   checkInput env `ChargeLimit.Bulk.small_support true
   checkInput env `ChargeLimit.Bulk.standard_limit true
   checkInput env `ChargeLimit.Bulk.pressures true
+  checkInput env `ChargeLimit.Plaquettes.density true
+  checkInput env `ChargeLimit.Plaquettes.upper true
+  checkInput env `ChargeLimit.Plaquettes.integral_mixed true
+  checkInput env `ChargeLimit.Plaquettes.entropy true
+  checkInput env `ChargeLimit.Plaquettes.resolution true
+  checkInput env `ChargeLimit.Plaquettes.anti true
+  checkInput env `ChargeLimit.Plaquettes.lower true
+  checkInput env `ChargeLimit.Plaquettes.all_upper true
+  checkInput env `ChargeLimit.Plaquettes.fluctuations true
+  checkInput env `ChargeLimit.Plaquettes.collapse true
+  checkInput env `ChargeLimit.Plaquettes.variational true
+  checkInput env `ChargeLimit.Plaquettes.measured_sandwich true
+  checkInput env `ChargeLimit.Plaquettes.Thermal.contact true
+  checkInput env `ChargeLimit.Plaquettes.Thermal.signed true
+  checkInput env `ChargeLimit.Plaquettes.Thermal.amplitude true
+  checkInput env `ChargeLimit.Plaquettes.Path.vanish true
+  checkInput env `ChargeLimit.Plaquettes.Path.moderate true
+  checkInput env `ChargeLimit.Plaquettes.admits true
+  checkInput env `ChargeLimit.Plaquettes.Path.subtract true
+  checkInput env `ChargeLimit.Plaquettes.Path.diverge true
+  checkInput env `ChargeLimit.Plaquettes.simultaneous true
+  checkInput env `ChargeLimit.Plaquettes.ordered_zero true
+  checkInput env `ChargeLimit.Plaquettes.supply true
+  checkInput env `ChargeLimit.Plaquettes.physical true
 
 end ChargeLimitAudit
