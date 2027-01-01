@@ -1,0 +1,1 @@
+For each literal quaternionic partner v=-J conjugate(u), real J square-minus-one, the actual rank-two dyadic pair projector satisfies J P = conjugate(u) wedge conjugate(v), and its Grassmann two-form squares to zero. Strict native EXIT0 two standard-three roots. Orthonormal projector/cross population/physical thermal density remain separate.

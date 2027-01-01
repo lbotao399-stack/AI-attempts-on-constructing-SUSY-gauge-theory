@@ -1,0 +1,13 @@
+ActualPortNativeMidpointPackedMatrix432.lean:44:55: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵N̵a̵t̵i̵v̵e̵M̵i̵d̵p̵o̵i̵n̵t̵P̵a̵c̵k̵e̵d̵M̵a̵t̵r̵i̵x̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵M̵i̵d̵p̵o̵i̵n̵t̵S̵i̵g̵n̵e̵d̵P̵h̵a̵s̵e̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵M̵i̵d̵p̵o̵i̵n̵t̵S̵i̵g̵n̵e̵d̵E̵q̵u̵i̵v̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵M̵i̵d̵p̵o̵i̵n̵t̵S̵i̵t̵e̵E̵q̵u̵i̵v̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵M̵i̵d̵p̵o̵i̵n̵t̵R̵S̵i̵g̵n̵e̵d̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵M̵i̵d̵p̵o̵i̵n̵t̵S̵p̵i̵n̵S̵i̵g̵n̵4̵3̵2̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵i̵t̵e̵_̵e̵q̵'̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵a̵p̵p̵l̵y̵_̵i̵t̵e̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲N̲a̲t̲i̲v̲e̲M̲i̲d̲p̲o̲i̲n̲t̲P̲a̲c̲k̲e̲d̲M̲a̲t̲r̲i̲x̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲M̲i̲d̲p̲o̲i̲n̲t̲S̲i̲g̲n̲e̲d̲P̲h̲a̲s̲e̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲M̲i̲d̲p̲o̲i̲n̲t̲S̲i̲g̲n̲e̲d̲E̲q̲u̲i̲v̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲M̲i̲d̲p̲o̲i̲n̲t̲S̲i̲t̲e̲E̲q̲u̲i̲v̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲M̲i̲d̲p̲o̲i̲n̲t̲R̲S̲i̲g̲n̲e̲d̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲M̲i̲d̲p̲o̲i̲n̲t̲S̲p̲i̲n̲S̲i̲g̲n̲4̲3̲2̲,̲ ̲F̲i̲n̲s̲e̲t̲.̲s̲u̲m̲_̲i̲t̲e̲_̲e̲q̲'̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲a̲p̲p̲l̲y̲_̲i̲t̲e̲ (starRingEnd ℂ)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortNativeMidpointPackedSigned432' depends on axioms: [propext, Classical.choice, Quot.sound]
