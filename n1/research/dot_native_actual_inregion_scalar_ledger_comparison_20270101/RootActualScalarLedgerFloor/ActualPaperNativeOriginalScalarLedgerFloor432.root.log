@@ -1,0 +1,3 @@
+'Paper.actualPaperNativeOriginalCompensatedForward432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOriginalScalarLedgerRealBound432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOriginalCompensatedFloor432' depends on axioms: [propext, Classical.choice, Quot.sound]

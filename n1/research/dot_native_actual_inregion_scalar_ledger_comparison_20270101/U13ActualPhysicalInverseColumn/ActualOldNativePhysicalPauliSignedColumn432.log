@@ -1,0 +1,44 @@
+ActualOldNativePhysicalPauliSignedColumn432.lean:30:13: warning: This simp argument is unused:
+  actualOldNativePhysicalPauliFieldInv432
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵e̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵P̵h̵y̵s̵i̵c̵a̵l̵P̵a̵u̵l̵i̵F̵i̵e̵l̵d̵I̵n̵v̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵P̵h̵y̵s̵i̵c̵a̵l̵P̵a̵u̵l̵i̵F̵i̵e̵l̵d̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵J̵e̵t̵G̵a̵u̵g̵e̵F̵i̵e̵l̵d̵4̵3̵2̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲h̲e̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲P̲h̲y̲s̲i̲c̲a̲l̲P̲a̲u̲l̲i̲F̲i̲e̲l̲d̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲J̲e̲t̲G̲a̲u̲g̲e̲F̲i̲e̲l̲d̲4̲3̲2̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativePhysicalPauliSignedColumn432.lean:50:15: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  simp only [h̵e̵,̵if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativePhysicalPauliSignedColumn432.lean:50:18: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  simp only [he,̵i̵f̵_̵t̵r̵u̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativePhysicalPauliSignedColumn432.lean:55:15: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  simp only [h̵e̵,̵if_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativePhysicalPauliSignedColumn432.lean:55:18: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [he,̵i̵f̵_̵f̵a̵l̵s̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativePhysicalPauliSignedField432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativePhysicalPauliReplica432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativePhysicalPauliSignedColumn432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
