@@ -1,6 +1,6 @@
 # The index of the adjoint overlap operator is divisible by four
 
-Status: paper argument, 2026-12-31. No Lean proof. Read once by Gemini (question: a false step or a missing hypothesis): no false step; its text repairs are in.
+Status: the argument in words, 2026-12-31; read once by Gemini, whose text repairs are in. Sections 1-6 are proved in Lean (`IndexFour/Main.lean`), given the refined links.
 Statements in Lean: [`IndexFour/Statements.lean`](IndexFour/Statements.lean); section 8 says where they are more general than this note.
 One input is cited and not proved here: Theorem 0 (one split does not change the ADJOINT index).
 
