@@ -1,21 +1,24 @@
 #!/usr/bin/env python3
 """Replay the charge reduction against pinned assembled article sources.
 
-Run with python3 -I -B verify.py /path/to/project. All 28 upstream source
+Run with python3 -I -B verify.py /path/to/project. All 99 upstream source
 files in the target's import closure are re-elaborated in a temporary tree.
 Two proof scripts in a copy of Paper.TargetTests use explicit matrix
 entries to avoid Lean simplifier panics. Paper.Target is unchanged. Only
 the pinned Lean distribution and mathlib and its packages are reused.
 """
 import argparse
+from collections import Counter
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 from graphlib import TopologicalSorter
 import hashlib
+import io
 import json
 import os
 from pathlib import Path
 import re
 import subprocess
+import tarfile
 import tempfile
 
 HERE = Path(__file__).resolve().parent
@@ -1188,7 +1191,186 @@ def packages(project):
     return versions
 
 
-def check(project, jobs, workers):
+# Build an external checker from two pinned Git objects. Neither a working
+# tree nor an executable supplied by the caller is used as checker code.
+L4L = "779c51fdea49c57c60f8039703605faae126b17f"
+BATT = "023ce7d62a0531e22a5331e20b587817a80d49ff"
+L4L_HASH = "b2ad25efba486406253281e5b109baf2bd8d81db7fb9b74985973fb84d359050"
+BATT_HASH = "8c4176eb7ae3d364502a54123f8712fc0beda39471ff8cb2213c2544d6d7d191"
+LAKE_CONFIG = """name = "lean4lean"
+[[require]]
+name = "batteries"
+path = "batteries"
+[[lean_lib]]
+name = "Lean4Lean"
+[[lean_exe]]
+name = "chargeReplay"
+root = "ReplayBundle"
+supportInterpreter = true
+"""
+
+
+def archive(repo, ref, paths, target, expected):
+    target.mkdir()
+    raw = subprocess.check_output(
+        ["git", "--no-replace-objects", "archive", "--format=tar", ref, "--", *paths.split()],
+        cwd=repo)
+    h = hashlib.sha256()
+    with tarfile.open(fileobj=io.BytesIO(raw)) as tar:
+        for info in tar:
+            if info.isdir():
+                continue
+            dst = target / info.name
+            require(info.isreg() and not Path(info.name).is_absolute()
+                    and ".." not in Path(info.name).parts, f"unexpected file {info.name}")
+            data = tar.extractfile(info).read()
+            h.update(info.name.encode() + b"\0" + hashlib.sha256(data).digest())
+            dst.parent.mkdir(exist_ok=True, parents=True)
+            with dst.open("xb") as out:
+                out.write(data)
+    require(h.hexdigest() == expected, f"checker archive mismatch at {ref}")
+
+
+def build_checker(project, checkout, target, clean):
+    say(f"CHECKER building Lean4Lean {L4L}")
+    archive(checkout, L4L, "LICENSE Lean4Lean Lean4Lean.lean lean-toolchain", target, L4L_HASH)
+    archive(project / ".lake/packages/batteries", BATT,
+            "Batteries Batteries.lean LICENSE lakefile.toml lake-manifest.json lean-toolchain",
+            target / "batteries", BATT_HASH)
+    upstream = (target / "lean-toolchain").read_text().strip()
+    require(upstream == "leanprover/lean4:v4.32.2", f"unexpected upstream toolchain {upstream}")
+    (target / "lean-toolchain").write_text("leanprover/lean4:v4.32.0\n")
+    (target / "lakefile.toml").write_text(LAKE_CONFIG)
+    driver = (HERE / "checker/ReplayBundle.lean").read_bytes()
+    (target / "ReplayBundle.lean").write_bytes(driver)
+    require(LEAN in run(["lean", "--version"], target, clean), "checker toolchain mismatch")
+    build = run(["lake", "build", "chargeReplay"], target, clean)
+    require("sorryAx" not in build and "declaration uses 'sorry'" not in build,
+            "unexpected diagnostic in checker build")
+    exe = target / ".lake/build/bin/chargeReplay"
+    return exe, {"revision": L4L, "batteries": BATT, "checker_source_sha256": L4L_HASH,
+                 "batteries_source_sha256": BATT_HASH, "driver_sha256": sha(driver),
+                 "config_sha256": sha(LAKE_CONFIG.encode()), "binary_sha256": sha(exe.read_bytes())}
+
+
+def bundle(audit, counts):
+    """Classify every occurrence, including repeated names in distinct modules."""
+    items = {}
+    observed = Counter()
+    for line in audit.splitlines():
+        if not line.startswith("BUNDLE "):
+            continue
+        fields = line.split(" ", 3)
+        require(len(fields) == 4, f"bad audit entry: {line}")
+        _, kind, m, n = fields
+        require(kind in {"theorem", "item", "skipped"} and n and m in counts
+                and (m, n) not in items, f"bad audit entry: {line}")
+        require(kind != "skipped" or n.endswith("._unsafe_rec"), f"unexpected helper {n}")
+        items[m, n] = kind
+        observed[m] += 1
+    thms = sum(k == "theorem" for k in items.values())
+    summary = [s for s in audit.splitlines() if s.startswith("AUDIT ")]
+    require(observed == counts and thms > 0, "declaration inventory mismatch")
+    require(summary == [f"AUDIT {len(counts)} modules {len(items)} declarations "
+                        f"{thms} theorem declarations"], "audit summary mismatch")
+    return items
+
+
+def digest(items):
+    return sha(json.dumps(sorted((m, n, k) for (m, n), k in items.items()),
+                          separators=(",", ":")).encode())
+
+
+def check_replay(text, inventory, counts):
+    """Require exact coverage and an unambiguous record of every rename."""
+    seen, originals, verified = {}, set(), {}
+    copies, pending, helpers = {}, set(), []
+    proof_names = set()
+    checked, skipped = Counter(), Counter()
+    lines = text.splitlines()
+    require(bool(lines), "empty second replay")
+    for line in lines[:-1]:
+        if re.fullmatch(r"ChargeReplay:\S+ .+: lean4lean took \d+", line):
+            continue
+        fields = line.split(" ", 2)
+        require(len(fields) == 3, f"bad second replay line: {line}")
+        kind, m, tail = fields
+        require(m in counts and m not in verified, f"unexpected module: {line}")
+        if kind == "verified":
+            nums = tail.split()
+            require(len(nums) == 3 and all(x.isdecimal() for x in nums), line)
+            added, size, raw = map(int, nums)
+            require(0 < added <= size == checked[m] and size + skipped[m] == raw == counts[m],
+                    f"checker counts mismatch: {line}")
+            verified[m] = added
+            continue
+        if kind == "copy":
+            entry = tail.split()
+            require(len(entry) == 4, f"bad copy: {line}")
+            n, fresh, local, same = entry
+            require(fresh == f"ChargeReplay.{m}.{n}" and fresh not in copies
+                    and same in ("true", "false") and local == str(n in proof_names).lower()
+                    and inventory.get((m, n)) == "theorem", f"bad name provenance: {line}")
+            copies[fresh] = (m, n, local == "true", same == "true")
+            pending.add(fresh)
+            continue
+        n = tail
+        if n.startswith("ChargeReplay."):
+            require(n in pending and copies[n][0] == m and kind == "theorem",
+                    f"bad replayed copy: {line}")
+            pending.remove(n)
+            n = copies[n][1]
+        else:
+            require(n not in originals, f"unrenamed duplicate: {line}")
+            originals.add(n)
+            if kind == "theorem":
+                proof_names.add(n)
+        require((m, n) not in seen and inventory.get((m, n)) == kind,
+                f"unexpected declaration: {line}")
+        seen[m, n] = kind
+        if kind == "skipped":
+            helpers.append([m, n])
+            skipped[m] += 1
+        else:
+            checked[m] += 1
+    added = sum(verified.values())
+    require(lines[-1] == f"closed {len(counts)} modules {added} declarations",
+            "missing or invalid checker summary")
+    require(verified.keys() == counts.keys() and not pending and seen == inventory,
+            "incomplete second replay")
+    return {"modules": len(verified), "additions": added, "items": sum(checked.values()),
+            "theorems": sum(k == "theorem" for k in seen.values()),
+            "inventory_sha256": digest(seen), "helpers": sorted(helpers),
+            "copies": copies, "output_sha256": sha(text.encode())}
+
+
+def second_check(project, exe, env, inventory, counts):
+    # Raise the main-thread stack limit for deep recursive proof traversal.
+    # This child runs after the pool has shut down. The parent is unaffected.
+    import resource
+
+    def stack():
+        soft, hard = resource.getrlimit(resource.RLIMIT_STACK)
+        wanted = 128 * 1024**2
+        if hard != resource.RLIM_INFINITY:
+            wanted = min(wanted, hard)
+        if soft != resource.RLIM_INFINITY and soft < wanted:
+            resource.setrlimit(resource.RLIMIT_STACK, (wanted, hard))
+
+    say("CHECKER replaying the fresh closure in Lean4Lean")
+    p = subprocess.run([exe, "ChargeLimit.Results"], cwd=project,
+                       env=dict(env, LEAN_NUM_THREADS="1"), preexec_fn=stack,
+                       stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+    if p.returncode or "PANIC" in p.stdout:
+        say(p.stdout[-5000:])
+        raise SystemExit(f"second checker failed ({p.returncode})")
+    report = check_replay(p.stdout, inventory, counts)
+    say(f"CHECKER {report['modules']} modules, {report['items']} items, "
+        f"{report['theorems']} theorem occurrences, {len(report['helpers'])} partial helpers")
+    return report
+
+
+def check(project, jobs, workers, checker=None, replay_threads=1):
     audit_data = (HERE / "Audit.lean").read_bytes()
     sources = inputs(project)
     order, math = order_of(sources)
@@ -1216,6 +1398,8 @@ def check(project, jobs, workers):
               "pin_file_sha256": sha((HERE / "upstream-sha256.json").read_bytes())}
     with tempfile.TemporaryDirectory(prefix="charge-check-") as scratch:
         tmp = Path(scratch)
+        if checker:
+            exe, metadata = build_checker(project, checker, tmp / "checker", clean)
         lib = tmp / "lib"
         env = dict(clean, LEAN_PATH=os.pathsep.join([str(lib), *allow]))
         base = ["lean", "--trust=0", "-DautoImplicit=false", f"--root={tmp}"]
@@ -1255,21 +1439,28 @@ def check(project, jobs, workers):
         audit.write_bytes(audit_data)
         say("AUDIT inspecting imported declarations and the input dependencies")
         output = run([*base, "-DwarningAsError=true", audit], project, env)
-        say(output.strip())
+        say("\n".join(s for s in output.splitlines() if not s.startswith("BUNDLE ")))
         require(re.findall(r"^TRUST ([0-9]+)$", output, re.M) == ["0"], "unexpected Lean trust level")
         result["trust_level"] = 0
-        counts = dict((m, int(n)) for m, n in re.findall(r"^MODULE (\S+) (\d+)$", output, re.M))
+        records = re.findall(r"^MODULE (\S+) (\d+)$", output, re.M)
+        counts = {m: int(n) for m, n in records}
+        require(len(records) == len(counts), "duplicate module in audit")
         expected = set(order)
         require(set(counts) == expected and min(counts.values()) > 0,
                 f"audit module mismatch {sorted(expected ^ set(counts))}")
         result["audit"] = [s for s in output.splitlines() if s.startswith(("AUDIT ", "INPUT "))]
         result["declarations"] = counts
+        inventory = bundle(output, counts)
+        result["inventory_sha256"] = digest(inventory)
         inputs_seen = re.findall(r"^INPUT (\S+) [1-9]\d* declarations$", output, re.M)
         require(tuple(inputs_seen) == INPUTS, f"audit input mismatch: {inputs_seen}")
         require(len(result["audit"]) == len(INPUTS) + 1, "missing audit output")
+        if checker:
+            result["lean4lean"] = {**metadata, **second_check(project, exe, env, inventory, counts)}
+        result["replay_threads"] = replay_threads
         say("REPLAY rechecking every non-mathlib module against its imports")
         replay = run(["leanchecker", "-v", "ChargeLimit", "D4Bridge", "SchwartzKernel", "FiniteTranslations", "Paper", "YM"],
-                     project, dict(env, LEAN_NUM_THREADS="1"))
+                     project, dict(env, LEAN_NUM_THREADS=str(replay_threads)))
         say(replay.strip())
         names = re.findall(r"^replaying (\S+)$", replay, re.M)
         require(sorted(names) == sorted(order),
@@ -1282,13 +1473,18 @@ def check(project, jobs, workers):
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("project", type=Path, help="project produced by the article's port.py assemble")
-    ap.add_argument("--jobs", type=int, default=4, help="Lean thread limit (kernel replay uses one)")
+    ap.add_argument("--jobs", type=int, default=4, help="Lean thread limit during build")
     ap.add_argument("--workers", type=int, default=1, help="independent Lean processes")
+    ap.add_argument("--lean4lean", type=Path, metavar="GIT_DIR",
+                    help="also build and run the pinned Lean4Lean checker from this local clone")
+    ap.add_argument("--replay-threads", type=int, default=1, help="leanchecker threads")
     ap.add_argument("--receipt", type=Path, help="write a new JSON receipt after all checks pass")
     args = ap.parse_args()
     require(args.jobs > 0, "jobs must be positive")
     require(args.workers > 0, "workers must be positive")
-    receipt = check(args.project.resolve(), args.jobs, args.workers)
+    require(args.replay_threads > 0, "replay threads must be positive")
+    checker = args.lean4lean.resolve() if args.lean4lean else None
+    receipt = check(args.project.resolve(), args.jobs, args.workers, checker, args.replay_threads)
     if args.receipt:
         with args.receipt.open("x") as out:
             json.dump(receipt, out, sort_keys=True, indent=2)

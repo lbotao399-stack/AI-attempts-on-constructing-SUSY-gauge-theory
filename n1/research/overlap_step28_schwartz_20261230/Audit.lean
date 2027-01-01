@@ -4492,14 +4492,33 @@ run_cmd do
   let env ← getEnv
   IO.println s!"TRUST {env.header.trustLevel}"
   let allowed := [`propext, `Classical.choice, `Quot.sound]
+  let mut visited : NameSet := {}
   let mut counts : NameMap Nat := {}
   let mut total := 0
   let mut thms := 0
   for m in env.header.moduleNames, data in env.header.moduleData do
     unless localOwner m || m.getRoot == `Paper || m.getRoot == `YM do continue
+    unless data.constNames.size == data.constants.size do throwError "incomplete data {m}"
     for name in data.constNames, i in data.constants do
+      unless i.name == name do throwError "mismatched name {m} {name}"
       if i.isUnsafe then throwError "unsafe declaration {name}"
       if i matches .axiomInfo _ then throwError "new axiom {name}"
+      -- A generated theorem can appear in more than one module with the
+      -- same name but a different proof. Inspect each occurrence too.
+      let mut kind := "item"
+      if let .thmInfo d := i then
+        kind := "theorem"
+        for ref in d.type.getUsedConstants ++ d.value.getUsedConstants do
+          if visited.contains ref then continue
+          visited := visited.insert ref
+          for a in ← liftCoreM (collectAxioms ref) do
+            unless allowed.contains a do throwError "{m} {name} references {ref} using {a}"
+      if i.isPartial then
+        unless kind == "item" && name == name.getPrefix.str "_unsafe_rec" &&
+            data.constants.any (fun v => v.name == name.getPrefix && !v.isPartial && !v.isUnsafe) do
+          throwError "unexpected partial declaration {m} {name}"
+        kind := "skipped"
+      IO.println s!"BUNDLE {kind} {m} {name}"
       let ax ← liftCoreM (collectAxioms name)
       for a in ax do
         unless allowed.contains a do throwError "{name} uses {a}"

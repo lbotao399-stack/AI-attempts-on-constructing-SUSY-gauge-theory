@@ -70,6 +70,62 @@ in the research directory.
   library, Mathlib and its pinned packages are trusted in this test. Scientific
   scope review and independent refereeing remain necessary.
 
+## Cross-check with Lean4Lean
+
+Use the same assembly commands through toolchain installation. To add a
+second type checker to the full clean build, run the following commands
+on a Unix host with a C compiler. The paths `root` and `packet` refer to
+the variables in the reproduction instructions.
+
+```sh
+git clone --no-checkout https://github.com/digama0/lean4lean.git "$root/lean4lean"
+python3 -I -B "$packet/checker/test_replay.py"
+python3 -I -B "$packet/verify.py" "$root/project" --jobs 2 --workers 2 \
+  --lean4lean "$root/lean4lean" --receipt "$root/cross-check.json"
+```
+
+The optional `--replay-threads` sets the thread count of Lean's own
+`leanchecker`, defaulting to one. Both the ordinary and extended commands
+require a complete kernel replay. The second checker uses one thread.
+
+* The extended mode extracts selected Git objects for
+  [Lean4Lean](https://github.com/digama0/lean4lean/tree/779c51fdea49c57c60f8039703605faae126b17f)
+  and the project's Batteries revision `023ce7d62a0531e22a5331e20b587817a80d49ff`
+  into an empty build directory. A SHA-256 digest covers each sequence of
+  relative paths and file digests before building. The Lean4Lean sources
+  are unchanged. Its upstream toolchain specifies 4.32.2. This build uses
+  the project's 4.32.0 toolchain and a local Lake description with the
+  pinned Batteries sources. The receipt records this configuration,
+  the driver, the executable and the declarations checked.
+* The [driver](checker/ReplayBundle.lean) adapts the
+  [Ward replay](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/302c2f812075e1f0d94c76617b6085bc389e34b0/paper/ward/ReplayClosure.lean).
+  It begins with Mathlib and its dependencies at trust level zero. It
+  recursively reads the freshly built objects reachable from
+  `ChargeLimit.Results` as data and submits declarations in dependency
+  order to `Lean4Lean.Replay.replay`. It rejects project axioms, unsafe
+  definitions and unrecognized conflicts. This provides a different
+  implementation of type checking. It still shares Lean's compiler,
+  runtime, object format, environment import code and the Mathlib base.
+* Some Lean-generated theorems occur in several modules. The checker
+  requires identical type expressions and universe parameters and
+  checks **each** duplicate proof under a fresh name. A copied term
+  cannot reference the original name. The audit also walks the constants
+  referenced by each stored theorem type and proof to check axiom
+  dependencies, including when another occurrence has the same name.
+  The receipt's `copies` entries give the module, original theorem, whether
+  the first declaration came from this closure, and whether proof terms
+  compare equal.
+* The only permitted omissions in this second checker are generated
+  partial `_unsafe_rec` executables whose total companions are present in
+  the same module. Every such name is listed. There is no theorem
+  exemption. Numbers of additions can be smaller than numbers of
+  declarations since a single inductive declaration generates several
+  entries. The verifier compares **all** original module/name pairs and
+  their classifications with the independent audit inventory. Both
+  inventory digests are retained. The [negative tests](checker/test_replay.py)
+  exercise losses, substitutions and false provenance. Timing messages
+  can change the raw log digest without changing the inventory.
+
 ### A compiler failure retained for review
 
 The initial unmodified build of [TargetTests](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7e958aa62187c293baa94044c5a5abf1d67488c0/formal/overlay/Paper/TargetTests.lean)
