@@ -1072,6 +1072,12 @@ INPUTS = (
     "ChargeLimit.BoxLaw.Region.square",
     "ChargeLimit.BoxLaw.Region.excursion",
     "ChargeLimit.BoxLaw.Region.tail",
+    "ChargeLimit.BoxLaw.Region.face",
+    "ChargeLimit.BoxLaw.Region.change",
+    "ChargeLimit.BoxLaw.rate_exists",
+    "ChargeLimit.BoxLaw.Rate.slow",
+    "ChargeLimit.BoxLaw.Rate.damp",
+    "ChargeLimit.BoxLaw.Region.stiff_bound",
 )
 
 
