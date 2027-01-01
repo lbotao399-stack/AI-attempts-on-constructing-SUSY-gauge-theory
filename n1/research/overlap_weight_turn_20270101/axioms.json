@@ -1,0 +1,1057 @@
+{
+  "WeightTurn.Lift.faithful": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.Lift.inverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.Lift.parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.PureWeight.character": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.PureWeight.mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.PureWeight.parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.PureWeight.phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.PureWeight.reflect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.PureWeight.rotate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.Reflects.inverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.Reflects.pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.Reflects.parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.Section.filtered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.Section.half": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.Section.parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.Section.partner": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.Section.reflect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.Section.rep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.above": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.active_drop": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.active_exterior": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.active_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.active_tail": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.actual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.actual_letter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.aligned_pure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.at_rep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.axial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.bare_aligned": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.bare_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.bare_covariant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.build": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.built_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.by_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.change": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.choose_section": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.classical_mk": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.coefficient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.colour": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.combine_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.combine_pure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.computed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.cov": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.covs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.curvature": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.curvature_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.cut_dim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.delayed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.density_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.density_par": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.density_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.density_reflect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.derivativeLine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.derivativePot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.detecting": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.diagonal_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.diagonal_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.diagonal_piece": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.difference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.dilation_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.discrepancy_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.discrepancy_low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.disparity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.distinct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.eigen_pick": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.entire": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.equivariant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.exact_small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.exists_lift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.ext_coeff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.exterior_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.extract": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.extracts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.face_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.face_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.face_reflect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.face_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.face_visible": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.field_curv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.finite_poly": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.finite_weights": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.fixed_functional": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.four_labels": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.four_letters": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.four_raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.free": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.freeLine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.free_block": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.free_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.free_mk": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.free_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.free_poly": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.gauge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.gauge_dim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.genuine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.glued_mirror": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.glued_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.grade": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.grade_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.grade_label": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.homogeneous_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.in_band": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.in_eight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.increment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.insertion_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.intertwine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.inverse_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.isolate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.lands": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.leading_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.letter_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.lower_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.lower_coeff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.lower_dim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.lower_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.mean_full": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.mirror": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.mirror_pure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.nested": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.new_at_eight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.obstruction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.of_covariant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.on_letter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.on_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.one_map": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.onto": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.opposite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.other": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.outside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.pair01": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.pair23": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.pair_act": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.pair_gap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.pair_nz": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.parity_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.parity_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.part_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.part_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.partner_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.parts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.phase_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.phase_ratio": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.pick": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.piece_piece": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.piece_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.plane": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.potential": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.priced_switch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.promote": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.pull_partial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.pull_s": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.pure_eight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.raw_grade_parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.raw_parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.real_dir": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.real_s": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.realized": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.realized_difference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.realizes.priced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.recover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.reflect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.reflect_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.reflected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.reflection_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.rejected_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.rejected_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.relation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.relative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.release_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.reversed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.rotate_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.same_parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.sample": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.scalar_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.scalar_good": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.scalar_move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.select_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.sharp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.signed_parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.simultaneous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.spatial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.spectral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.spin_line": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.spinor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.stable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.switched_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.truncation_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.turn_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.turn_injective": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.turn_of_columns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.two_rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.visible": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.window_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.window_dim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.window_fixes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.window_free": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.window_parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.window_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.window_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.window_plane": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.window_reflection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.wrong_coeff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.wrong_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.zero_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WeightTurn.zero_tail": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
