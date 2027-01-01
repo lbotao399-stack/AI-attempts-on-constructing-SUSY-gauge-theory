@@ -314,6 +314,8 @@ results below serve as inputs.
 
 * [One chart](one-chart.md) transports a smooth separated product at every output grade to common spectator positions. It proves the first test of [Slot transfer](slot-transfer.md). The second test on orders and powers would determine the dimension-fourteen square and both remaining arrows, with no comparison of small singular vectors at the full output grade. [Checks](test_np_one_chart.py) cover alignment, loss exponents and the two upper subtractions.
 
+* [Invariant order](invariant-order.md) eliminates all additional charge estimates from the preceding implication. It suffices to control two orders of the binary product on invariant words using iterated signed differences. The proof lifts symbols using eight overlapping color-frame charts. The [test](test_np_invariant_order.py) checks graded differences before taking zero excess.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
