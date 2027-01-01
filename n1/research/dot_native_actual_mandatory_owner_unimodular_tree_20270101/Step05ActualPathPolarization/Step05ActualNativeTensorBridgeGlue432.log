@@ -1,0 +1,26 @@
+Step05ActualNativeTensorBridgeGlue432.lean:17:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopNativeTensorBridgeMajorant432`:
+  [Fintype R]
+  [Fintype U]
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype U] [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Step05ActualNativeTensorBridgeGlue432.lean:21:5: warning: Variable name `hA0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Step05ActualNativeTensorBridgeGlue432.lean:21:27: warning: Variable name `hB0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Step05ActualNativeTensorBridgeGlue432.lean:21:45: warning: Variable name `hC0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.rawTopNativeTensorBridgeRootCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

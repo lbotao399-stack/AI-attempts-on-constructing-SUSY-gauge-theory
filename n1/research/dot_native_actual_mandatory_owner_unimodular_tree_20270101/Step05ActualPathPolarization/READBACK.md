@@ -1,0 +1,2 @@
+# Step05 native resume packet 90
+Exact native Lean4.32 trust=0 EXIT0, named standard3 axioms. B1 narrow ACCEPT ef99de8d/2103eaae/1829ae64/c90e9b87. Original signed predecessor/forward path support and full path length price. Actual numbered physical coordinate polarization repeated slots retained, 2^k/k! times actual factorial Taylor coefficient cap. Generic weighted linear substitution B^k and two-force bridge root sum with all ordered labels under explicit positive majorants and row caps. No actual full physical bank, actual Q0 inverse, or Compared.

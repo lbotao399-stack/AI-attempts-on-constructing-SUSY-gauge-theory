@@ -1,0 +1,5 @@
+'Paper.actualPortPauliExpand432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAdjointSpec432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAdjointReal432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAdjointInvTranspose432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativePhysicalStrengthGauge432' depends on axioms: [propext, Classical.choice, Quot.sound]

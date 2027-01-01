@@ -1,0 +1,7 @@
+'XuGap.NativeSchwartz.actualOldNativeFrozenOwnerProduct432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeFrozenPhysicalOwnerCover432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeFrozenPhysicalOwnerProduct432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
