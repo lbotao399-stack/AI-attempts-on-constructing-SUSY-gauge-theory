@@ -1,0 +1,1 @@
+B1 independent narrow ACCEPT 06deef6d/1d085a49 at 15:41 UTC. Same literal A0 normal Qv=κDᵀβ and true original q PSD. Exact P2=½ pᵀQp−κβ·Dp+½κβ², stationarity cancels cross term, true semidefinite nonnegative difference ½(w−v)ᵀQ(w−v). No strict uniqueness or completed-gauge confusion.
