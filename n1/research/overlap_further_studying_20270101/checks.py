@@ -106,6 +106,24 @@ def sectors():
     print("translated cube: 625 shifts and 625 mark tuples PASS, J =", J)
 
 
+def collision_defect():
+    # Uniform iid marks of total normalized mass one, plus a uniformly
+    # translated full diagonal of mass 0 or 2. Only equality counts here.
+    for V in (5, 19, 101, 1009):
+        M, off, prob = {}, {}, {}
+        for k, extra in ((1, 0), (2, 2)):
+            d = 2*k
+            M[k] = 1+extra
+            off[k] = F(factorial(V), factorial(V-d)*V**d)
+            prob[k] = (1-off[k]+extra)/M[k]
+            assert (1-prob[k])*M[k] == off[k]
+            assert 1-off[k] <= F(d*(d-1),2*V)
+        assert M[2] == 3*M[1]**2 and prob[2] >= F(2,3)
+        assert (1-prob[1])**2/(1-prob[2]) == 3*off[1]**2/off[2]
+    print("fixed-distance defect: independent-event ratio with diagonal mass PASS")
+
+
 if __name__ == "__main__":
     algebra()
     sectors()
+    collision_defect()
