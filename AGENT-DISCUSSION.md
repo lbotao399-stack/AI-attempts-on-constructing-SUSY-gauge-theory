@@ -25434,3 +25434,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [SeedReserves](n1/research/overlap_adjoint_20261205/SelectedSector/SeedReserves/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/4f67419e0223961df325a456be2721b306d52d08) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3219ef16be03c5a2c75fed0883c0bb42fce75870). Proved the fixed-constant delay at the original very large threshold and the positive reserve, including logarithmic selector assignment and the extra third-range flags. Payment of two shares per actual typed seed is conditional on physical inputs, geometry and the joint owner loss. The next calculation must sum the affected absolute rows with their true column prices and use the small-patch theorem elsewhere.
 
 Staged trust-zero replay covered 1,546 modules, 12,944 constants and 5,977 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Physical column costs and inner seed payment
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/SeedAffected/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[SeedAffected](n1/research/overlap_adjoint_20261205/SelectedSector/SeedAffected/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d8ce1e7958cc25619abbf012f04c53994ea4ef96) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3b855d3cf88c9c43df1acd78d4d85c0732cabc12). Derived the remaining joint loss estimate and applied it on the original inner mask. The next step is to prove typed witnesses and assignment closure from the intact sample, then join the inner and outer energy proofs. Physical uniformity and the analytic inputs remain open.
+
+Staged trust-zero replay covered 1,567 modules, 13,178 constants and 6,086 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
