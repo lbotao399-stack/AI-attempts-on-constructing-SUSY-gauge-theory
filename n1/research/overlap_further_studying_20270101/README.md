@@ -179,6 +179,17 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Opposite fluxes in one box](mixed-normalization.md) calibrates both charged masses by the same positive coefficient and obtains the derivative of the magnetic ratio. Averaging the seam orbit allows the measurement on the scalar quotient. [Checks](test_np_mixed_normalization.py) include a control for unbounded changes of basis.
 
+* [Energy sign](energy-sign.md) bounds the negative part of the
+  original flux energy at finite physical period by the inverse
+  period times an exponential of the vacuum deficit. It uses
+  reflection on the spin circle and a nonnegative moment
+  replacement near the singular time plane.
+
+* [Zero selection](zero-selection.md) gives a power bound for the
+  pressure difference and integrated absolute energy, summability
+  over all period exponents at almost every displacement, and
+  zero mixed current mean on the selected four-space limit.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
