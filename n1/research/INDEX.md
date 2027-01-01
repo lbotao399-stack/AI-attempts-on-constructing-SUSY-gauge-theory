@@ -300,6 +300,7 @@ Short statements about sectors, charges, rotations, locality and limits, mostly 
 | [`overlap_frame_rotations_20270101`](overlap_frame_rotations_20270101) | 66 | Two rotations and one dotted component for the short-distance frame |  |
 | [`overlap_free_jets_20261231`](overlap_free_jets_20261231) | 48 | Free fields in every weight and the two coupling intervals |  |
 | [`overlap_heat_projection_20261231`](overlap_heat_projection_20261231) | 28 | Heat limits and the exact sector variance |  |
+| [`overlap_index_four_copies_20270101`](overlap_index_four_copies_20270101) | 3 | Four copies: the index of the adjoint overlap operator modulo four |  |
 | [`overlap_index_transport_20270101`](overlap_index_transport_20270101) | 27 | Spin holonomy and the physical overlap index |  |
 | [`overlap_invariant_closure_20261230`](overlap_invariant_closure_20261230) | 29 | Weak and strong closure of the compressed local algebra |  |
 | [`overlap_invariant_lift_20261230`](overlap_invariant_lift_20261230) | 33 | The isometric lift from the invariant space |  |
