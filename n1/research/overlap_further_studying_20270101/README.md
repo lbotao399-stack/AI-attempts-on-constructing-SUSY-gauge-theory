@@ -148,6 +148,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Bare Wilson rows](bare-rows.md) prove the two-chord estimate on arbitrary links, the short subtraction with the transported initial rows and the order-dependent cost of repeated hits on the same original gauge collar. [Exact checks](test_np_bare_rows.py) include all oriented corners and a two-point model of the derivative identities.
 
+* [One fine gauge](root-gauge.md) removes all polynomial gradients simultaneously and proves the short single-insertion gauge bounds through the last available derivative. [Radial and weight checks](test_np_root_gauge.py) include negative displacements.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
