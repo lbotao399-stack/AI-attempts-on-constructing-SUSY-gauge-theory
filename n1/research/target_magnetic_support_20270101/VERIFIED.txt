@@ -1,0 +1,48 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-01T20:08:55+08:00
+Source base 4adef1e53c35a28c1d3fcdcfb2923e1d58246c7b
+One-list statement tree 4fec4146cc4a385c7ce7b3372f98642fab95ab4f
+279 upstream source pins, 279 verified object files
+23 new modules, 1 import and query file, two separate output directories
+63 public theorems, 12 public definitions
+75 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 196e52276545db8db8902541aaac12277e73a90fd9865fcc8c8b23c1322868b9
+18f188cfc58bb9e068ef5ab612b10a6d36178616c5d6a63dbbd2d664e7037057 MODULES.sha256
+3d4a38b89061204a1efb37faba176cc1e1823062eb0a24a6eeaa8829218e2e52 declarations.tsv
+715f890bda23623b079cf16b610b1282c39458e0054fa576a534d0a8b1ab8b18 upstream.tsv
+0cee7bacb64aa529c79f502f9a2d914f1ae98eda98172ec0efc493c57bd34693 outputs.sha256
+c5348653db495f070e510799d4f4a8fda5a883bb4a25844c2767085515da3505 upstream-objects.sha256
+48e0d688b4dc558b85c81c9c0e73a2b9622a17a13366c55b11dda8f450ea69d5 axioms.json
+16dafbf10d81c8bc3498b41f16bdcb5c89934d92c6bcc179d9e5e85eb58c5920 verify.py
+Source rebuild from empty local output, upstream reused
+ok TargetMagneticSupport/Quaternion 2027-01-01T20:09:00+08:00
+ok TargetMagneticSupport/Colour 2027-01-01T20:09:05+08:00
+ok TargetMagneticSupport/Seam 2027-01-01T20:09:09+08:00
+ok TargetMagneticSupport/Diagonal 2027-01-01T20:09:12+08:00
+ok TargetMagneticSupport/SignedShift 2027-01-01T20:09:16+08:00
+ok TargetMagneticSupport/Shift 2027-01-01T20:09:19+08:00
+ok TargetMagneticSupport/Block 2027-01-01T20:09:23+08:00
+ok TargetMagneticSupport/Sign 2027-01-01T20:09:27+08:00
+ok TargetMagneticSupport/Kernel 2027-01-01T20:09:30+08:00
+ok TargetMagneticSupport/Symmetric 2027-01-01T20:09:34+08:00
+ok TargetMagneticSupport/Energy 2027-01-01T20:09:38+08:00
+ok TargetMagneticSupport/Frame 2027-01-01T20:09:41+08:00
+ok TargetMagneticSupport/Flat 2027-01-01T20:09:45+08:00
+ok TargetMagneticSupport/Witness 2027-01-01T20:09:48+08:00
+ok TargetMagneticSupport/Mass 2027-01-01T20:09:52+08:00
+ok TargetMagneticSupport/Open 2027-01-01T20:09:55+08:00
+ok TargetMagneticSupport/Strict 2027-01-01T20:09:59+08:00
+ok TargetMagneticSupport/Tilt 2027-01-01T20:10:02+08:00
+ok TargetMagneticSupport/Slope 2027-01-01T20:10:06+08:00
+ok TargetMagneticSupport/Ratio 2027-01-01T20:10:09+08:00
+ok TargetMagneticSupport/Anchor 2027-01-01T20:10:13+08:00
+ok TargetMagneticSupport/Schedule 2027-01-01T20:10:16+08:00
+ok TargetMagneticSupport/Floor 2027-01-01T20:10:19+08:00
+ok CheckMagnetic 2027-01-01T20:10:22+08:00
+byte-exact
+Cold verification finished 2027-01-01T20:10:23+08:00
+Independent process, leanchecker -v --fresh CheckMagnetic
+replaying CheckMagnetic with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 20:37.94
+Maximum resident set size (kbytes): 8382940
+Exit status: 0
+Replay and integrity verification finished 2027-01-01T20:29:37+08:00
