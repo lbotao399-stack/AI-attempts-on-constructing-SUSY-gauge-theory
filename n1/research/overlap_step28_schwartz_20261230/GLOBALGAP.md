@@ -1,6 +1,6 @@
 # A global gap on the full two-link fiber
 
-[Construction](CONSTRUCTION.md) · [Stationary action](STATIONVALUE.md) · [Rooted control](FOREST.md) · [Extremal limits](OPTIMUM.md) · [Verification](VERIFY.md)
+[Construction](CONSTRUCTION.md) · [Conditional Haar fluctuations](GIBBS.md) · [Stationary action](STATIONVALUE.md) · [Rooted control](FOREST.md) · [Extremal limits](OPTIMUM.md) · [Verification](VERIFY.md)
 
 ## The theorem
 

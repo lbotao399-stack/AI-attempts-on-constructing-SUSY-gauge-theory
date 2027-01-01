@@ -816,6 +816,16 @@ INPUTS = (
     "ChargeLimit.Chart.Coordinates.Control.radius",
     "ChargeLimit.Chart.Coordinates.Control.constant",
     "ChargeLimit.Chart.Coordinates.global_extrema",
+    "ChargeLimit.Gibbs.weight",
+    "ChargeLimit.Gibbs.peak",
+    "ChargeLimit.Gibbs.distSq",
+    "ChargeLimit.Gibbs.mass",
+    "ChargeLimit.Gibbs.tilt",
+    "ChargeLimit.Gibbs.event",
+    "ChargeLimit.Gibbs.probability",
+    "ChargeLimit.Gibbs.Estimate",
+    "ChargeLimit.Gibbs.Common",
+    "ChargeLimit.Gibbs.concentration",
 )
 
 

@@ -178,6 +178,7 @@ import ChargeLimit.DampTheorem
 import ChargeLimit.GreenTangent
 import ChargeLimit.StationLocal
 import ChargeLimit.CoordinateTheorem
+import ChargeLimit.GibbsConcentration
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

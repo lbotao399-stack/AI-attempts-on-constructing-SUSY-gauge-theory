@@ -2071,6 +2071,19 @@ open ChargeLimit.Physical
 #check ChargeLimit.Chart.Coordinates.Control.profile
 #check ChargeLimit.Chart.Coordinates.Control.classical_gap
 #check ChargeLimit.Chart.Coordinates.global_extrema
+#check ChargeLimit.Gibbs.upper
+#check ChargeLimit.Gibbs.product
+#check ChargeLimit.Gibbs.exact_distance
+#check ChargeLimit.Gibbs.pinned
+#check ChargeLimit.Gibbs.Pinned.lower
+#check ChargeLimit.Gibbs.uniform
+#check ChargeLimit.Gibbs.log_estimate
+#check ChargeLimit.Gibbs.exponential_moment
+#check ChargeLimit.Gibbs.per_link
+#check ChargeLimit.Gibbs.average_distance
+#check ChargeLimit.Gibbs.tail
+#check ChargeLimit.Gibbs.large_deviation
+#check ChargeLimit.Gibbs.concentration
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4125,6 +4138,19 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Chart.Coordinates.Control.profile
 #print axioms ChargeLimit.Chart.Coordinates.Control.classical_gap
 #print axioms ChargeLimit.Chart.Coordinates.global_extrema
+#print axioms ChargeLimit.Gibbs.upper
+#print axioms ChargeLimit.Gibbs.product
+#print axioms ChargeLimit.Gibbs.exact_distance
+#print axioms ChargeLimit.Gibbs.pinned
+#print axioms ChargeLimit.Gibbs.Pinned.lower
+#print axioms ChargeLimit.Gibbs.uniform
+#print axioms ChargeLimit.Gibbs.log_estimate
+#print axioms ChargeLimit.Gibbs.exponential_moment
+#print axioms ChargeLimit.Gibbs.per_link
+#print axioms ChargeLimit.Gibbs.average_distance
+#print axioms ChargeLimit.Gibbs.tail
+#print axioms ChargeLimit.Gibbs.large_deviation
+#print axioms ChargeLimit.Gibbs.concentration
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4987,5 +5013,15 @@ run_cmd do
   checkInput env `ChargeLimit.Chart.Coordinates.Control.radius true
   checkInput env `ChargeLimit.Chart.Coordinates.Control.constant true
   checkInput env `ChargeLimit.Chart.Coordinates.global_extrema true
+  checkInput env `ChargeLimit.Gibbs.weight true
+  checkInput env `ChargeLimit.Gibbs.peak true
+  checkInput env `ChargeLimit.Gibbs.distSq true
+  checkInput env `ChargeLimit.Gibbs.mass true
+  checkInput env `ChargeLimit.Gibbs.tilt true
+  checkInput env `ChargeLimit.Gibbs.event true
+  checkInput env `ChargeLimit.Gibbs.probability true
+  checkInput env `ChargeLimit.Gibbs.Estimate true
+  checkInput env `ChargeLimit.Gibbs.Common true
+  checkInput env `ChargeLimit.Gibbs.concentration true
 
 end ChargeLimitAudit
