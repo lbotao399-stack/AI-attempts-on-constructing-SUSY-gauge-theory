@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+    "OriginalActualSelectedGramWindowBinding851": "54462bb72f229c58bf74d3238308104284c876bf3e45704509fc38318509334e"
+  },
+  "exit": 0,
+  "logSHA256": "d3f766ecaf1f5429efba2b77fc14ec4abeac2cfefc6ea767ce6870b858b859f3",
+  "module": "OriginalActualFullGramEnergy851",
+  "objectSHA256": "56aa2de2c4fb37addfa8e6e68236fce218e7e7b42dbe45253f56a82556712e0d",
+  "sourceSHA256": "af3a5d507bc0fed33e36866644f8762cad7e0d290feb4b34ed94283fb898421d",
+  "wallSeconds": 101.77733492199332
+}

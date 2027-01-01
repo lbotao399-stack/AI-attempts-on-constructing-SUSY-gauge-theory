@@ -1,0 +1,198 @@
+{
+  "objects": {
+    "Mathlib.Analysis.Calculus.Deriv.Mul": {
+      "path": "mathlib/.lake/build/lib/lean/Mathlib/Analysis/Calculus/Deriv/Mul.olean",
+      "sha256": "84b06e0d4ca0d1931ebab4a28fe00546fe0a605fc1a236a0e178915db5c91717"
+    },
+    "Mathlib.Analysis.Calculus.Deriv.Polynomial": {
+      "path": "mathlib/.lake/build/lib/lean/Mathlib/Analysis/Calculus/Deriv/Polynomial.olean",
+      "sha256": "16dec0262abf7005d5db43652830ef7dee532df2b9fa592f579c9baac4cb6f98"
+    },
+    "Mathlib.Analysis.Complex.RealDeriv": {
+      "path": "mathlib/.lake/build/lib/lean/Mathlib/Analysis/Complex/RealDeriv.olean",
+      "sha256": "a1208174f503729506cea69e44cac96fc52514956e589018637c0d8fc99455e0"
+    },
+    "Mathlib.Analysis.SpecialFunctions.ExpDeriv": {
+      "path": "mathlib/.lake/build/lib/lean/Mathlib/Analysis/SpecialFunctions/ExpDeriv.olean",
+      "sha256": "43e56f1dd7ac6f98115fbd1d89f869ae745dfe44237861cc16ebaa459fc11582"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Log.Deriv": {
+      "path": "mathlib/.lake/build/lib/lean/Mathlib/Analysis/SpecialFunctions/Log/Deriv.olean",
+      "sha256": "b40f20e7d894add807b5c1b80f980a19b9cba61a62365726ed1f270940ecd4ae"
+    },
+    "Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff": {
+      "path": "mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/Charpoly/Coeff.olean",
+      "sha256": "4b29c244dbf4d15bf63d0e7dcaaa0e83e368d6e087c14bec9389517db13134bd"
+    },
+    "Mathlib.Tactic": {
+      "path": "mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean",
+      "sha256": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "path": "mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith.olean",
+      "sha256": "bbe0c9d1f3d5471ae115ccd10d9ef2f6dc5ec645bad49ee5a04830c178e42091"
+    },
+    "OriginalActualPhysicalWindowDecay851": {
+      "path": "cold2-lane/imports/OriginalActualPhysicalWindowDecay851.olean",
+      "sha256": "cb8d6c75f292df9772f9fd43dcff5de3e9a40d4fc6b84a8203a9abc251640b14"
+    },
+    "OriginalActualSelectedGramWindowBinding851": {
+      "path": "cold2-lane/imports/OriginalActualSelectedGramWindowBinding851.olean",
+      "sha256": "54462bb72f229c58bf74d3238308104284c876bf3e45704509fc38318509334e"
+    }
+  },
+  "order": [
+    "OriginalActualHeldDeterminantDerivative432",
+    "OriginalActualHeldInverseQuadraticScore432",
+    "OriginalActualHeldScorePrice432",
+    "OriginalActualPhysicalGramJet432",
+    "OriginalActualMixedPhysicalRows432",
+    "OriginalActualFullGramEnergy851",
+    "OriginalActualFullGramWeighted851",
+    "OriginalActualPhysicalWeightedGramJet432",
+    "OriginalActualPhysicalWeightedSourceJet432",
+    "OriginalActualMixedPhysicalRowsWeighted432",
+    "OriginalActualMixedPhysicalRowsBudget432",
+    "OriginalActualMixedPhysicalRowsColumns432",
+    "OriginalActualMixedPhysicalRowsFixedOrder432",
+    "OriginalActualMixedProducts432"
+  ],
+  "ref": "12304d6b0767626a2990d9987f6110c250722189",
+  "sources": {
+    "OriginalActualFullGramEnergy851": {
+      "blob": "bdafec778c26d0a853202723002f371323bef438",
+      "imports": [
+        "OriginalActualSelectedGramWindowBinding851",
+        "Mathlib.Tactic"
+      ],
+      "path": "n1/research/u03_actual_native_window_delta432_20261230/OriginalActualFullGramEnergy851.lean",
+      "sha256": "af3a5d507bc0fed33e36866644f8762cad7e0d290feb4b34ed94283fb898421d"
+    },
+    "OriginalActualFullGramWeighted851": {
+      "blob": "f8014eae32d8b4c68d900f01648151beacd7b0c9",
+      "imports": [
+        "OriginalActualFullGramEnergy851",
+        "OriginalActualPhysicalWindowDecay851",
+        "Mathlib.Tactic"
+      ],
+      "path": "n1/research/u03_actual_native_window_delta432_20261230/OriginalActualFullGramWeighted851.lean",
+      "sha256": "95c506446c30dca90388befa35915c7fe690eab69e3d98db170962bb797bcfc0"
+    },
+    "OriginalActualHeldDeterminantDerivative432": {
+      "blob": "4d9a02c6f9e5ae3760a87b83051504c180ae03ad",
+      "imports": [
+        "Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff",
+        "Mathlib.Analysis.Calculus.Deriv.Polynomial",
+        "Mathlib.Analysis.Calculus.Deriv.Mul",
+        "Mathlib.Tactic"
+      ],
+      "path": "n1/research/native_referee_source_packet113_20261230/OriginalActualHeldDeterminantDerivative432.lean",
+      "sha256": "53d8467d64abeb3032fcfc45632de54069a257145a615c1ccf6118120bf322db"
+    },
+    "OriginalActualHeldInverseQuadraticScore432": {
+      "blob": "226a24a21ae26befb2d4605174c9becc40341cf7",
+      "imports": [
+        "OriginalActualHeldDeterminantDerivative432",
+        "Mathlib.Analysis.Complex.RealDeriv",
+        "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.ExpDeriv"
+      ],
+      "path": "n1/research/native_referee_source_packet113_20261230/OriginalActualHeldInverseQuadraticScore432.lean",
+      "sha256": "956bf7ecfcf44ca11cd69e6d9b19dd4dedc21b984db3aec670537de83f879f42"
+    },
+    "OriginalActualHeldScorePrice432": {
+      "blob": "75e7f9ff2328ed6d4fadae7293a902e2c34d0796",
+      "imports": [
+        "OriginalActualHeldInverseQuadraticScore432",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "path": "n1/research/native_referee_source_packet114_20261230/OriginalActualHeldScorePrice432.lean",
+      "sha256": "f448642d6eea61731a5b524def63a6bc2c3c71d92a6fbea062c93da4a9ba45e7"
+    },
+    "OriginalActualMixedPhysicalRows432": {
+      "blob": "1e32ee3cbd42b2f295d688b7360e457b7761af14",
+      "imports": [
+        "OriginalActualPhysicalGramJet432",
+        "Mathlib.Tactic"
+      ],
+      "path": "n1/research/native_referee_source_packet117_20261230/OriginalActualMixedPhysicalRows432.lean",
+      "sha256": "665d3482a5120377f2b7fa365489b4e6114e340d62ccaa10f265f32f329e421b"
+    },
+    "OriginalActualMixedPhysicalRowsBudget432": {
+      "blob": "61b234653f98033031f76448c9ff53e85ad208e2",
+      "imports": [
+        "OriginalActualMixedPhysicalRowsWeighted432",
+        "Mathlib.Tactic"
+      ],
+      "path": "n1/research/native_referee_source_packet118_20261230/OriginalActualMixedPhysicalRowsBudget432.lean",
+      "sha256": "ea526e8ae30541c8511a30353b4384f22ca6232700abc1e96bd5b3adb23c0a65"
+    },
+    "OriginalActualMixedPhysicalRowsColumns432": {
+      "blob": "286702d54077d1a73ef6bb62ce3c82277ca7ffc5",
+      "imports": [
+        "OriginalActualMixedPhysicalRowsBudget432",
+        "Mathlib.Tactic"
+      ],
+      "path": "n1/research/native_referee_source_packet118_20261230/OriginalActualMixedPhysicalRowsColumns432.lean",
+      "sha256": "a3ceaa77d436bcd95ff9d3f0409eaa44c1e0bf9a0ce905f912d43b3b64a3e9e7"
+    },
+    "OriginalActualMixedPhysicalRowsFixedOrder432": {
+      "blob": "bd858fd1e464d1b519de7eccbb286f2096a5ed5d",
+      "imports": [
+        "OriginalActualMixedPhysicalRowsColumns432",
+        "Mathlib.Tactic"
+      ],
+      "path": "n1/research/native_referee_source_packet118_20261230/OriginalActualMixedPhysicalRowsFixedOrder432.lean",
+      "sha256": "2bd4b47bdb6c7cb39e71edd7295ba7013f70f08df1a95d018f9e0678c0ccc978"
+    },
+    "OriginalActualMixedPhysicalRowsWeighted432": {
+      "blob": "778ca9f0272463fa96da36c5c0099f00372bdfac",
+      "imports": [
+        "OriginalActualMixedPhysicalRows432",
+        "OriginalActualPhysicalWeightedSourceJet432",
+        "Mathlib.Tactic"
+      ],
+      "path": "n1/research/native_referee_source_packet118_20261230/OriginalActualMixedPhysicalRowsWeighted432.lean",
+      "sha256": "f1a5d89a4d69019b800c48e257a8c22b530c03a4078204933d34a23a60463155"
+    },
+    "OriginalActualMixedProducts432": {
+      "blob": "1e8f901a960ada36b224e7124540edeaeee8dbf9",
+      "imports": [
+        "OriginalActualMixedPhysicalRowsBudget432",
+        "Mathlib.Tactic"
+      ],
+      "path": "n1/research/native_referee_source_packet121_20261230/OriginalActualMixedProducts432.lean",
+      "sha256": "8aca7276e90392630ca992d6866fc5552e218c3038454a777e254f108497ad91"
+    },
+    "OriginalActualPhysicalGramJet432": {
+      "blob": "590eb8c4f4cab5e6654712f4c6f4ea61048c24e4",
+      "imports": [
+        "OriginalActualSelectedGramWindowBinding851",
+        "OriginalActualHeldScorePrice432",
+        "Mathlib.Tactic"
+      ],
+      "path": "n1/research/native_referee_source_packet116_20261230/OriginalActualPhysicalGramJet432.lean",
+      "sha256": "4cbc3a56084b0ea3abc9b29f6772e4728d9f63710a4c14965770593f65893c65"
+    },
+    "OriginalActualPhysicalWeightedGramJet432": {
+      "blob": "323feba2a028a656c350c721aa694768bf837a03",
+      "imports": [
+        "OriginalActualPhysicalGramJet432",
+        "OriginalActualFullGramWeighted851",
+        "Mathlib.Tactic"
+      ],
+      "path": "n1/research/native_referee_source_packet117_20261230/OriginalActualPhysicalWeightedGramJet432.lean",
+      "sha256": "ccf96a3ba6991daac67bdeac05d9b3388b92b4f32474ca189ea39c37238936f6"
+    },
+    "OriginalActualPhysicalWeightedSourceJet432": {
+      "blob": "9c59e573ac7b0503a4f87cb38deb449cbb8e23de",
+      "imports": [
+        "OriginalActualPhysicalWeightedGramJet432",
+        "Mathlib.Tactic"
+      ],
+      "path": "n1/research/native_referee_source_packet117_20261230/OriginalActualPhysicalWeightedSourceJet432.lean",
+      "sha256": "5c65f46ac9bc98694bed7228fc367f05d39aa6c8a29d583be809496524f4c6b2"
+    }
+  },
+  "unresolved": {}
+}

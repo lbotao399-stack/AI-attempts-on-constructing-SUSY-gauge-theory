@@ -1,0 +1,72 @@
+[
+  {
+    "module": "OriginalActualHeldDeterminantDerivative432",
+    "source": "original-mixed-physical-rows/OriginalActualHeldDeterminantDerivative432.lean",
+    "sha256": "53d8467d64abeb3032fcfc45632de54069a257145a615c1ccf6118120bf322db"
+  },
+  {
+    "module": "OriginalActualHeldInverseQuadraticScore432",
+    "source": "original-mixed-physical-rows/OriginalActualHeldInverseQuadraticScore432.lean",
+    "sha256": "956bf7ecfcf44ca11cd69e6d9b19dd4dedc21b984db3aec670537de83f879f42"
+  },
+  {
+    "module": "OriginalActualHeldScorePrice432",
+    "source": "original-mixed-physical-rows/OriginalActualHeldScorePrice432.lean",
+    "sha256": "f448642d6eea61731a5b524def63a6bc2c3c71d92a6fbea062c93da4a9ba45e7"
+  },
+  {
+    "module": "OriginalActualPhysicalGramJet432",
+    "source": "original-mixed-physical-rows/OriginalActualPhysicalGramJet432.lean",
+    "sha256": "4cbc3a56084b0ea3abc9b29f6772e4728d9f63710a4c14965770593f65893c65"
+  },
+  {
+    "module": "OriginalActualMixedPhysicalRows432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedPhysicalRows432.lean",
+    "sha256": "665d3482a5120377f2b7fa365489b4e6114e340d62ccaa10f265f32f329e421b"
+  },
+  {
+    "module": "OriginalActualFullGramEnergy851",
+    "source": "original-mixed-physical-rows/OriginalActualFullGramEnergy851.lean",
+    "sha256": "af3a5d507bc0fed33e36866644f8762cad7e0d290feb4b34ed94283fb898421d"
+  },
+  {
+    "module": "OriginalActualFullGramWeighted851",
+    "source": "original-mixed-physical-rows/OriginalActualFullGramWeighted851.lean",
+    "sha256": "95c506446c30dca90388befa35915c7fe690eab69e3d98db170962bb797bcfc0"
+  },
+  {
+    "module": "OriginalActualPhysicalWeightedGramJet432",
+    "source": "original-mixed-physical-rows/OriginalActualPhysicalWeightedGramJet432.lean",
+    "sha256": "ccf96a3ba6991daac67bdeac05d9b3388b92b4f32474ca189ea39c37238936f6"
+  },
+  {
+    "module": "OriginalActualPhysicalWeightedSourceJet432",
+    "source": "original-mixed-physical-rows/OriginalActualPhysicalWeightedSourceJet432.lean",
+    "sha256": "5c65f46ac9bc98694bed7228fc367f05d39aa6c8a29d583be809496524f4c6b2"
+  },
+  {
+    "module": "OriginalActualMixedPhysicalRowsWeighted432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedPhysicalRowsWeighted432.lean",
+    "sha256": "f1a5d89a4d69019b800c48e257a8c22b530c03a4078204933d34a23a60463155"
+  },
+  {
+    "module": "OriginalActualMixedPhysicalRowsBudget432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedPhysicalRowsBudget432.lean",
+    "sha256": "ea526e8ae30541c8511a30353b4384f22ca6232700abc1e96bd5b3adb23c0a65"
+  },
+  {
+    "module": "OriginalActualMixedPhysicalRowsColumns432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedPhysicalRowsColumns432.lean",
+    "sha256": "a3ceaa77d436bcd95ff9d3f0409eaa44c1e0bf9a0ce905f912d43b3b64a3e9e7"
+  },
+  {
+    "module": "OriginalActualMixedPhysicalRowsFixedOrder432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedPhysicalRowsFixedOrder432.lean",
+    "sha256": "2bd4b47bdb6c7cb39e71edd7295ba7013f70f08df1a95d018f9e0678c0ccc978"
+  },
+  {
+    "module": "OriginalActualMixedProducts432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedProducts432.lean",
+    "sha256": "8aca7276e90392630ca992d6866fc5552e218c3038454a777e254f108497ad91"
+  }
+]

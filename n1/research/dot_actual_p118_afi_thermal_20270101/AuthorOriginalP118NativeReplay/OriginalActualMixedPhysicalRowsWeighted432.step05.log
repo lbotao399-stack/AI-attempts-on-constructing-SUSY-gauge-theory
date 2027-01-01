@@ -1,0 +1,12 @@
+'XuGap.OriginalActualMixedPhysicalRowsWeighted432.mixedNormalizedPath_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedPhysicalRowsWeighted432.mixedNormalizedPath_restore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedPhysicalRowsWeighted432.mixedAnchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedPhysicalRowsWeighted432.literal_pair_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

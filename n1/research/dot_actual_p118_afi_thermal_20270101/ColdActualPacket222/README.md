@@ -1,0 +1,1 @@
+Actual original native marked fiber polynomial is literal PRE block Gaussian with affine lower-right physical kernel C(1-B)+JP and same first-copy sigma embedding, arbitrary projection P, arbitrary exterior O. Exact earlier matrix affine identity and definitional fromBlocks; strict EXIT0 std3. No physical spectral sum/heat population or fit.

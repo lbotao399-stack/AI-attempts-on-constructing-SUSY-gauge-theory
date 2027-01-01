@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+    "OriginalActualPhysicalWeightedGramJet432": "35454954b8309acecd9ef9ce945cce25c30f46e12f232cdd7d282b09159ba810"
+  },
+  "exit": 0,
+  "logSHA256": "e6b3eb5e908781b7109b71a41a0a255754ef8c0b1fc5b68ad156155640d80ab4",
+  "module": "OriginalActualPhysicalWeightedSourceJet432",
+  "objectSHA256": "fb42fd09c85fe57c656b0a116d1190930b4dcd26b565bfa2882888edfb3f1b39",
+  "sourceSHA256": "5c65f46ac9bc98694bed7228fc367f05d39aa6c8a29d583be809496524f4c6b2",
+  "wallSeconds": 56.696854334993986
+}

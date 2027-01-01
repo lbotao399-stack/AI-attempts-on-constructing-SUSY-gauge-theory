@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "Mathlib.Analysis.Complex.RealDeriv": "a1208174f503729506cea69e44cac96fc52514956e589018637c0d8fc99455e0",
+    "Mathlib.Analysis.SpecialFunctions.ExpDeriv": "43e56f1dd7ac6f98115fbd1d89f869ae745dfe44237861cc16ebaa459fc11582",
+    "Mathlib.Analysis.SpecialFunctions.Log.Deriv": "b40f20e7d894add807b5c1b80f980a19b9cba61a62365726ed1f270940ecd4ae",
+    "OriginalActualHeldDeterminantDerivative432": "133716fc3c23b74e40305d81a71d1b68403cac24e8276b0a6431cc5d9b499f12"
+  },
+  "exit": 0,
+  "logSHA256": "0fb46a3c502ec8c71a0d36ce4396fd8ea66ff172ada5cf16a2cf2158dd99bbd6",
+  "module": "OriginalActualHeldInverseQuadraticScore432",
+  "objectSHA256": "cca3301bdbe1bcb863261d977d429815f1f197809ab9af1fba71140c5c00d154",
+  "sourceSHA256": "956bf7ecfcf44ca11cd69e6d9b19dd4dedc21b984db3aec670537de83f879f42",
+  "wallSeconds": 80.85799167200457
+}

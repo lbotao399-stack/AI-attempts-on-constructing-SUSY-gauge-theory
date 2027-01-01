@@ -1,0 +1,1 @@
+Exact shared actual selected-pair list roster for both thermal native weighted ket and affine Gaussian read. Every selected list keeps original order and multiplicity, true sublist; same subset P_S sum gives right pair matrix P_S J and left read J P_S, exact map identities. Strict EXIT0 three std3. No independent selected tables, no phase, density or fitted comparison claim.

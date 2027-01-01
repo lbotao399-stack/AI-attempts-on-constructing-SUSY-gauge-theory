@@ -1,0 +1,12 @@
+'XuGap.OriginalActualPhysicalWeightedSourceJet432.actual_root_polynomial_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualPhysicalWeightedSourceJet432.actual_gram_jet_symmetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualPhysicalWeightedSourceJet432.actual_gram_jet_weighted_root_columns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualPhysicalWeightedSourceJet432.actual_affine_jet_weighted_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
