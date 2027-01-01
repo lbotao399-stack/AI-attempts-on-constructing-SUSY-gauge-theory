@@ -10,7 +10,7 @@ from zipfile import ZipFile
 
 from detector import solve
 from normal import BRACKET, COLORS, DIGEST, gauge, read, signed, vary
-from upper import dimension
+from upper import dimension, odd
 
 LABELS = {"E": "e12", "F": "e21", "H": "h1"}
 REVERSE = {v: k for k, v in LABELS.items()}
@@ -43,18 +43,45 @@ def colors():
                 yield ("b"+LABELS[u],)+tuple("c"+LABELS[t] for t in (x,y,z,w)), c
 
 
-def graph(T, code):
+def paired_colors():
+    def trace(x,y):
+        return 2 if x == y == "H" else int({x,y} == {"E","F"})
+    for x,y,z,w,v in product(COLORS,repeat=5):
+        c = trace(y,z)*trace(w,v)
+        if c:
+            yield ("b"+LABELS[x],)+tuple("c"+LABELS[t] for t in (x,y,z,w,v)), c
+
+
+def minimal(T):
+    def sing(w):
+        return sum(odd(8,5,w,-z)-odd(8,5,w,1-z) for z in (-1,0,1))
+
+    codes = ("12121345", "12122345", "12123445", "12132345",
+             "12132445", "12142435", "12232345", "12232445",
+             "12233445", "12242435", "12243435", "12243445")
+    cols = []
+    for code in codes:
+        p = graph(T,code,slots=6)
+        scalar(T,p)
+        assert all(len(w)==6 and w[0][1:]==(0,0) for w in p)
+        cols.append(T.add(T.q0(p),T.qn(1,p)))
+    rank = solve(cols,[F(0)]*len(cols))[1]
+    assert rank == sing(4)-sing(3) == 12
+    print("undifferentiated b dimension and joint rank",rank)
+
+
+def graph(T, code, slots=5):
     assert len(code) == 8
     edges = list(zip(map(int,code[::2]),map(int,code[1::2])))
-    assert all(0 <= i < j <= 4 for i,j in edges) and code.count("0") <= 1
-    assert all(str(i) in code for i in range(1,5))
+    assert all(0 <= i < j < slots for i,j in edges) and code.count("0") <= 6-slots
+    assert all(str(i) in code for i in range(1,slots))
     acc = defaultdict(F)
     for mask in product((0,1),repeat=4):
-        indices = [[0,0] for _ in range(5)]
+        indices = [[0,0] for _ in range(slots)]
         for bit, (i,j) in zip(mask,edges):
             indices[i][bit] += 1
             indices[j][1-bit] += 1
-        for labels, a in colors():
+        for labels, a in (colors() if slots == 5 else paired_colors()):
             key, sign = T.canon(tuple((l,i,j) for l,(i,j) in zip(labels,indices)))
             if sign:
                 acc[key] += a*sign*(-1)**sum(mask)
@@ -125,6 +152,7 @@ def main():
     response = vary(unpack(new))
     print("primitive, partner, Cartan coefficient",len(u),len(new),new[test])
     print("smooth connection b,c",*conn,"elementary tensor",len(response))
+    minimal(T)
     if len(sys.argv)>2:
         out = Path(sys.argv[2])
         out.mkdir(exist_ok=True,parents=True)

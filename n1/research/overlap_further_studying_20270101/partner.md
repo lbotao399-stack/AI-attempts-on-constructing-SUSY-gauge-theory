@@ -39,6 +39,17 @@ In increasing lexicographic order of the odd jet indices the coefficient of
 \]
 is $-60$ in both $M_1$ and $P$. Here $b_H$ is the undifferentiated dual Cartan component. Every tree image restricts to zero on this axis. Thus $P$ has a nonzero tree class, with its normalization unchanged. The simultaneous vanishing in (1) is stronger than vanishing modulo tree images.
 
+### A derivative on the even letter is necessary
+
+Within one-$b$ scalar representatives of this bidegree the derivative bound is optimal for simultaneous closure. To see this, put no derivative on $b$ and take all five ghost jets positive. The multiplicity of colour singlets at residual bidegrees $(4,4)$ and $(5,3)$ is respectively 73 and 61, by the same exterior character multiplied by $u^{-1}+1+u$ for $b$. The scalar dimension is therefore 12.
+
+Use six slots with the seed
+\[
+             b_0(c_1)\operatorname{tr}(c_2c_3)
+                             \operatorname{tr}(c_4c_5).
+\]
+Apply the four edge contractions as before, using the twelve strings in the function `minimal` of [partner.py](partner.py). The sum of the two variations on these columns has rank twelve over the rationals. Their target even counts differ, so this is the rank of the joint map $(Q_0,Q_1)$. Consequently its kernel on this entire space is zero. The proof applies before dividing out any total derivatives, as required for a local field.
+
 ## 2. What changes in the smooth normal calculation
 
 Consider smooth covariant jets with the [symmetrization of the physical source](normal.md). Use the elementary rules

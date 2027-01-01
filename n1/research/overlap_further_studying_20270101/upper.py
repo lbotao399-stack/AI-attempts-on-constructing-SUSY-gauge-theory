@@ -45,7 +45,7 @@ PIN = "f065c745d892b4e9d96f92a364493ec6d7a4ddef73d9674deb66cbb60c98fca9"
 
 
 def jobs(end):
-    for n,b,lo,hi in [(17,0,7,9),(17,1,7,8),(18,0,8,9)]:
+    for n,b,lo,hi in [(17,0,7,9),(17,1,7,8),(18,0,8,9),(19,0,8,9)]:
         if n <= end:
             for w in range(1,n//2+1):
                 yield n-w,w,b,lo,hi
@@ -82,7 +82,7 @@ def parse(text,end):
 
 
 def check(data,end):
-    for n,r,b in [(17,7,0),(17,7,1),(17,8,0),(18,8,0)]:
+    for n,r,b in [(17,7,0),(17,7,1),(17,8,0),(18,8,0),(19,8,0)]:
         if n>end:
             continue
         counts = [0,0,0,0]
@@ -105,7 +105,7 @@ if __name__=="__main__":
     if not __debug__:
         raise SystemExit("Run with assertions enabled")
     parser = argparse.ArgumentParser()
-    parser.add_argument("--end",type=int,choices=[17,18],default=18)
+    parser.add_argument("--end",type=int,choices=[17,18,19],default=19)
     parser.add_argument("--jobs",type=int,default=2)
     parser.add_argument("--threads",type=int,default=2)
     parser.add_argument("--rebuild",type=Path)
