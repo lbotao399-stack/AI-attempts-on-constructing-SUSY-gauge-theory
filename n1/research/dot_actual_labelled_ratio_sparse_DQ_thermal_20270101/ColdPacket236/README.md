@@ -1,0 +1,1 @@
+Exact generic ordered native Grassmann scalar map aI: every actual generator scales by a, every true pair two-form by a² via actual GrassMapGen/GrassMapForm and matrix congruence. Strict EXIT0 two std3, no arbitrary field renormalization or physical local/thermal comparison yet.

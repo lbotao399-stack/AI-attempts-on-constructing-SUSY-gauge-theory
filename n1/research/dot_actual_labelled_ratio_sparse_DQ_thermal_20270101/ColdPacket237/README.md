@@ -1,0 +1,1 @@
+Exact literal physical target ordinary local field scalar exterior map aI: odd strength scales a, actual even bilinear with its original −6 becomes a² times corrected field +6(a²−1), no double contact. Same fixed Z and actual whole ordered word product transport through map. Strict EXIT0 two std3. This is finite source normalization, not physical fitted or integrated comparison.

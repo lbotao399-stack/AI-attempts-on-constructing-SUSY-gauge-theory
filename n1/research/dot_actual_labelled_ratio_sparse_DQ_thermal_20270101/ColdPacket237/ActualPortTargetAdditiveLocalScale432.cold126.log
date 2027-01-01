@@ -1,0 +1,2 @@
+'Paper.actualPortTargetAdditiveLocalScale432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetAdditiveWordScale432' depends on axioms: [propext, Classical.choice, Quot.sound]

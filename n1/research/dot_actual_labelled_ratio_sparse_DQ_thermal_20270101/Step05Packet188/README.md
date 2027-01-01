@@ -1,0 +1,1 @@
+Exact scalar arbitrary chosen derivative radius r>0: actual original δF, ΔF and true original linear logBound ε give ε>0 satisfying δF/ΔF and ε,3 logBound ε<r. Chosen from scalar data only, before actual frame roster I/L and physical period. No actual all-order chord weak source. EXIT0 trust0 std3 and independently B1 ACCEPT 50aae222/log66668a21/obj41a67ca7.

@@ -1,0 +1,3 @@
+'Paper.actualPortAuxConstLocalReplace432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxConstWholeSeparated432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortGeneralConstPhysicalOrdinarySeparated432' depends on axioms: [propext, Classical.choice, Quot.sound]
