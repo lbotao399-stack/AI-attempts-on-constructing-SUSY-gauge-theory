@@ -1,0 +1,33 @@
+b1-resume/ActualOldNativeMandatoryProfileAnchorDiameter432.lean:33:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeMandatoryFineRootDist432`:
+  [Fintype F]
+  [Fintype B]
+  [Fintype C]
+  [Fintype K]
+  [DecidableEq F]
+  [DecidableEq B]
+  [DecidableEq C]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype
+  F] [Fintype B] [Fintype C] [Fintype K] [DecidableEq F] [DecidableEq B] [DecidableEq C] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+b1-resume/ActualOldNativeMandatoryProfileAnchorDiameter432.lean:49:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeMandatoryNoiseRootDist432`:
+  [NeZero n]
+  [Fintype F]
+  [Fintype B]
+  [Fintype C]
+  [Fintype K]
+  [DecidableEq F]
+  [DecidableEq B]
+  [DecidableEq C]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero
+  n] [Fintype
+  F] [Fintype B] [Fintype C] [Fintype K] [DecidableEq F] [DecidableEq B] [DecidableEq C] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeMandatoryProfileAnchorDiameter432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,3 @@
+'Paper.actualPaperNativeOriginalTankSmul432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOriginalBoardScalarReceiver432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOriginalBoardScalarPartition432' depends on axioms: [propext, Classical.choice, Quot.sound]
