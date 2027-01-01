@@ -1,0 +1,3 @@
+'Paper.actualPortNativeCfieldIndependent432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalPostCIndependent432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalMarkedReferenceIndependent432' depends on axioms: [propext, Classical.choice, Quot.sound]
