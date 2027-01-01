@@ -923,6 +923,12 @@ INPUTS = (
     "ChargeLimit.FreeHessian.inverse",
     "ChargeLimit.FreeHessian.entries",
     "ChargeLimit.FreeHessian.decay",
+    "ChargeLimit.FreeHessian.shifted",
+    "ChargeLimit.FreeHessian.panel",
+    "ChargeLimit.FreeHessian.potential",
+    "ChargeLimit.FreeHessian.ray",
+    "ChargeLimit.FreeHessian.stationary",
+    "ChargeLimit.FreeHessian.reduction",
 )
 
 
