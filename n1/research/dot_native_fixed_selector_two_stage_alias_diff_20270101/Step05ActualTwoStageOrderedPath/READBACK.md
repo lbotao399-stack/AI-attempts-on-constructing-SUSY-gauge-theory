@@ -1,0 +1,2 @@
+# Step05 packet-resume139
+Native Lean4.32 trust0 EXIT0 both std3; B1 ACCEPT33441748/18dddc78. Actual independent two-stage physical path exact old actualFramePathMatrix (U externally inserted, fine input inserted second), literal three factors per original stored signed occurrence, exact path/group/read and all arbitrary finite K weighted norm (3len)^k D^k. Fixed background unitary k0=1 positive jets zero, physical real color factors actual compact bound. No exp(a+b), no actual selected DQ yet.
