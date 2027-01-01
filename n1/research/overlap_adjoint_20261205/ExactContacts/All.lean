@@ -12,6 +12,8 @@ import ExactContacts.SimultaneousTests
 import ExactContacts.LogWords
 import ExactContacts.LinearTest
 import ExactContacts.GridLimits
+import ExactContacts.CouplingDisk
+import ExactContacts.ShellSignal
 import GapOfTheory
 
 /-! # Combined import for the contact, field and original magnetic calculations -/

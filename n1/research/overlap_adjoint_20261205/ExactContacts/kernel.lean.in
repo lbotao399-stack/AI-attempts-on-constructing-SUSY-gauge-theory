@@ -87,6 +87,11 @@ def main (args : List String) : IO UInt32 := do
       (`ExactContacts.Sampling.uniform_grid, [`ExactContacts.Sampling.finite_grid, `ExactContacts.Radial.p_ratio, `ExactContacts.Radial.pair_ratio, `ExactContacts.Sampling.budget_change]),
       (`ExactContacts.Sampling.finite_tests, [`ExactContacts.Sampling.normalized_grid, `ExactContacts.Sampling.finite_grid, `ExactContacts.Radial.comparable_tests]),
       (`ExactContacts.Sampling.grid_limits, [`ExactContacts.Sampling.uniform_grid, `ExactContacts.Sampling.reference_limits]),
+      (`ExactContacts.Curvature.common_shell, [`ExactContacts.Curvature.shell, `ExactContacts.Curvature.cold, `ExactContacts.Curvature.warm, `ExactContacts.Radial.ap_floor, `ExactContacts.Radial.p_floor, `ExactContacts.Radial.pair_floor]),
+      (`ExactContacts.Curvature.shell_signal, [`ExactContacts.Curvature.common_shell, `ExactContacts.Curvature.spread_tails, `ExactContacts.Marked.signal_retained, `ExactContacts.Marked.pairs_retained]),
+      (`ExactContacts.Curvature.physical_range, [`ExactContacts.Curvature.vacuum_tails, `ExactContacts.Curvature.vacuum_moment, `ExactContacts.Curvature.perSite_lower]),
+      (`ExactContacts.Curvature.physical_energy, [`ExactContacts.Curvature.mass_derivative, `ExactContacts.Curvature.actual_ratio, `ExactContacts.Curvature.action_difference]),
+      (`ExactContacts.Curvature.coupling_disk, [`ExactContacts.Curvature.phase_bound, `ExactContacts.Curvature.centered, `ExactContacts.Curvature.vacuum_moment, `ExactContacts.Curvature.positive]),
       (`ExactContacts.Marked.outside_tubes, [`ExactContacts.Marked.tree_numerator,
         `ExactContacts.Marked.tree_empty, `ExactContacts.Marked.tube_volume])] do
     let used ← closure s.info [n]

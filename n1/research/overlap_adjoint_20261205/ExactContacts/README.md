@@ -57,7 +57,11 @@ The normalized pair now has a linear variation bound $2D^{n^4}m$ times its massl
 
 [Sampling](SAMPLING.md) recovers the P vacuum and every unscaled marked column exactly from one set of positive source strengths. The extraction costs at most $2(12V+1)^9$ times the maximum absolute error for $V=n^4$. One depth linear in $V$ preserves the three physical tests and the sets of simultaneous limits of all separated complex pairs. These are still gauge integrals on the original continuous link space.
 
-## 7. Conditional endpoint and reproduction
+## 7. The physical action and energy
+
+[Action bounds](ACTION.md) give one cutoff-independent window for the action deficit per site times the coupling. Removing its complement preserves the signal and separated upper tests. Both massless vacua and the marked law have uniform exponential moments at this scale. The physical energy is exactly the difference of the P and A mean deficits times the original coefficient. A common zero-free disk in the bare coupling has radius a constant times $\beta/n^4$.
+
+## 8. Conditional endpoint and reproduction
 
 `derived_massless` concludes `LatticeGap.Existence ∧ LatticeGap.FinalMassless` from the declared lattice family, disk, `PressureFive`, almost-everywhere condition and `AfterSelection ... FromTests`. The open-mass result also needs the comparison in `FromTestsWithMass`. [The interface](DerivedRoot.lean) quantifies over actual seed data and choices. Its sixteen fields are printed in [the recorded statements](statements.txt). They include field bounds, reflection positivity, rotations, flux, sector and frame limits, charge, expansion, the two Ward conditions, measured law, magnetic signal, periodic estimates, null comparison and common expansion. Field counts describe the interface only.
 
