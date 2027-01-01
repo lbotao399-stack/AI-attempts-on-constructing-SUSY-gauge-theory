@@ -1376,6 +1376,15 @@ INPUTS = (
     "ChargeLimit.VectorLoop.Secant.Window.joint_limit",
     "ChargeLimit.VectorLoop.Secant.Window.step",
     "ChargeLimit.VectorLoop.Secant.experiment",
+    "ChargeLimit.VectorLoop.WindowBound.zero_free",
+    "ChargeLimit.VectorLoop.WindowBound.Probe.linear_bound",
+    "ChargeLimit.VectorLoop.WindowBound.taylor",
+    "ChargeLimit.VectorLoop.WindowBound.wilson_cost",
+    "ChargeLimit.VectorLoop.WindowBound.joint_remainder",
+    "ChargeLimit.VectorLoop.WindowBound.polynomial",
+    "ChargeLimit.VectorLoop.WindowBound.simultaneous",
+    "ChargeLimit.VectorLoop.WindowBound.step",
+    "ChargeLimit.VectorLoop.WindowBound.explicit",
 )
 
 
@@ -1553,7 +1562,7 @@ def inputs(project):
                 first = f"import FiniteTranslations.{dep}".encode()
                 break
         sources[f"FiniteTranslations.{key}"] = first + sep + rest
-    for src in sorted((HERE / "ChargeLimit").glob("*.lean")):
+    for src in sorted((HERE / "ChargeLimit").rglob("*.lean")):
         data = src.read_bytes()
         # Convenience check only. The axiom audit and kernel replay below
         # run on the elaborated declarations, independently of this check.
@@ -1562,7 +1571,10 @@ def inputs(project):
                               r"run_cmd|elab|macro|extern|partial|opaque)\b|"
                               r"set_option\s+(?:debug\.|pp\.|autoImplicit|warningAsError)", clean)
         require(not forbidden, f"unexpected command in {src}: {forbidden}")
-        sources[f"ChargeLimit.{src.stem}"] = data
+        module = ".".join(src.relative_to(HERE).with_suffix("").parts)
+        require(lean_file(module) == src.relative_to(HERE) and module not in sources,
+                f"ambiguous module name: {src}")
+        sources[module] = data
     return sources
 
 

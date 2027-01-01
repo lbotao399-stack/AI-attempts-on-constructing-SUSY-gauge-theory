@@ -2815,6 +2815,15 @@ open ChargeLimit.Physical
 #check ChargeLimit.VectorLoop.Secant.Window.joint_limit
 #check ChargeLimit.VectorLoop.Secant.Window.step
 #check ChargeLimit.VectorLoop.Secant.experiment
+#check ChargeLimit.VectorLoop.WindowBound.zero_free
+#check ChargeLimit.VectorLoop.WindowBound.Probe.linear_bound
+#check ChargeLimit.VectorLoop.WindowBound.taylor
+#check ChargeLimit.VectorLoop.WindowBound.wilson_cost
+#check ChargeLimit.VectorLoop.WindowBound.joint_remainder
+#check ChargeLimit.VectorLoop.WindowBound.polynomial
+#check ChargeLimit.VectorLoop.WindowBound.simultaneous
+#check ChargeLimit.VectorLoop.WindowBound.step
+#check ChargeLimit.VectorLoop.WindowBound.explicit
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5613,6 +5622,15 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.VectorLoop.Secant.Window.joint_limit
 #print axioms ChargeLimit.VectorLoop.Secant.Window.step
 #print axioms ChargeLimit.VectorLoop.Secant.experiment
+#print axioms ChargeLimit.VectorLoop.WindowBound.zero_free
+#print axioms ChargeLimit.VectorLoop.WindowBound.Probe.linear_bound
+#print axioms ChargeLimit.VectorLoop.WindowBound.taylor
+#print axioms ChargeLimit.VectorLoop.WindowBound.wilson_cost
+#print axioms ChargeLimit.VectorLoop.WindowBound.joint_remainder
+#print axioms ChargeLimit.VectorLoop.WindowBound.polynomial
+#print axioms ChargeLimit.VectorLoop.WindowBound.simultaneous
+#print axioms ChargeLimit.VectorLoop.WindowBound.step
+#print axioms ChargeLimit.VectorLoop.WindowBound.explicit
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -7069,5 +7087,14 @@ run_cmd do
   checkInput env `ChargeLimit.VectorLoop.Secant.Window.joint_limit true
   checkInput env `ChargeLimit.VectorLoop.Secant.Window.step true
   checkInput env `ChargeLimit.VectorLoop.Secant.experiment true
+  checkInput env `ChargeLimit.VectorLoop.WindowBound.zero_free true
+  checkInput env `ChargeLimit.VectorLoop.WindowBound.Probe.linear_bound true
+  checkInput env `ChargeLimit.VectorLoop.WindowBound.taylor true
+  checkInput env `ChargeLimit.VectorLoop.WindowBound.wilson_cost true
+  checkInput env `ChargeLimit.VectorLoop.WindowBound.joint_remainder true
+  checkInput env `ChargeLimit.VectorLoop.WindowBound.polynomial true
+  checkInput env `ChargeLimit.VectorLoop.WindowBound.simultaneous true
+  checkInput env `ChargeLimit.VectorLoop.WindowBound.step true
+  checkInput env `ChargeLimit.VectorLoop.WindowBound.explicit true
 
 end ChargeLimitAudit

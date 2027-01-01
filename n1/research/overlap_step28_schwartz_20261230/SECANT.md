@@ -25,6 +25,10 @@ normalization in these readings. The gauge term uses the regulated
 one-loop reference. The [fully nonlinear fibre law](DIRECT.md) is
 a separate result with its own normalization.
 
+[The quantitative theorem](POLYNOMIAL.md) now allows every eventually
+nonzero sequence with $|t_N|N^3\to0$, in particular $N^{-4}$.
+The argument below also covers arbitrarily prescribed tolerances.
+
 ## Quantifiers
 
 [Secant.experiment](ChargeLimit/GSStep.lean) gives a sequence

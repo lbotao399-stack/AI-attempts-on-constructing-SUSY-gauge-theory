@@ -94,6 +94,10 @@ rediscovers files for every requested module prefix, so there can be
 a long pause before the first verbose line. The verifier checks the
 exact object directory contents, the module list of each process
 and the combined list with multiplicities. The default is one process.
+Both source enumeration and object inventory are recursive. Each path
+must round-trip through its Lean module name. In particular the files
+under `ChargeLimit/Periodic/` participate in the same import, reachability,
+axiom and replay checks as the top-level modules.
 
 * The extended mode extracts selected Git objects for
   [Lean4Lean](https://github.com/digama0/lean4lean/tree/779c51fdea49c57c60f8039703605faae126b17f)
