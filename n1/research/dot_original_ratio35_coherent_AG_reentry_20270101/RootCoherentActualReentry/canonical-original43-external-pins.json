@@ -1,0 +1,50 @@
+{
+  "ActualOldNativeInverseShellUnified432": {
+    "resolution": "../../author-lane/ActualOldNativeInverseShellUnified432.olean",
+    "sha256": "febe0b7567e9737c38ec0a0837bc5f7521cfff2b36e0456b78ae72a0d22f2ac7"
+  },
+  "ActualOldNativePhysicalWindowDecayUnified432": {
+    "resolution": "../../author-lane/ActualOldNativePhysicalWindowDecayUnified432.olean",
+    "sha256": "b6cc3706df2d6b9103a1b84861b996b8ed43e1ba046feca256f99e691aaf5ca7"
+  },
+  "ActualOldNativePhysicalWindowResidualUnified432": {
+    "resolution": "../../author-lane/ActualOldNativePhysicalWindowResidualUnified432.olean",
+    "sha256": "5db537e54dd410a713a66c386b9d40ae09ac0daf46e53f98e27b3bd5fd505ed3"
+  },
+  "ActualOldNativeSelectedCovarianceUnified432": {
+    "resolution": "../../author-lane/ActualOldNativeSelectedCovarianceUnified432.olean",
+    "sha256": "2863d53ec4839f39ad59860c01985f673c685676e089f83feaf1f6173204f615"
+  },
+  "ActualOldNativeSelectedGramBindingUnified432": {
+    "resolution": "../../author-lane/ActualOldNativeSelectedGramBindingUnified432.olean",
+    "sha256": "dcd6974f7e46ddc5e125f4ad5ce8e56b4b0b01124c3f92b3cb4342c372d29638"
+  },
+  "Mathlib.Analysis.Complex.Exponential": {
+    "resolution": "../../mathlib/.lake/build/lib/lean/Mathlib/Analysis/Complex/Exponential.olean",
+    "sha256": "43155a7680c51e2e721cf6af791ed64315159df39369428bbaeee18be18a6058"
+  },
+  "Mathlib.Tactic": {
+    "resolution": "../../mathlib/.lake/build/lib/lean/Mathlib/Tactic.olean",
+    "sha256": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+  },
+  "OriginalActualHeldDerivedInverse432": {
+    "resolution": "objects-step05-canonical-original-base/OriginalActualHeldDerivedInverse432.olean",
+    "sha256": "db2d030e634a0457ac883334423b203ce7407088468c0f037567ef3d7cad61b4"
+  },
+  "OriginalActualHeldInverseQuadraticScore432": {
+    "resolution": "objects-step05-canonical-original-base/OriginalActualHeldInverseQuadraticScore432.olean",
+    "sha256": "cca3301bdbe1bcb863261d977d429815f1f197809ab9af1fba71140c5c00d154"
+  },
+  "OriginalActualHeldScorePrice432": {
+    "resolution": "objects-step05-canonical-original-base/OriginalActualHeldScorePrice432.olean",
+    "sha256": "a4bf42c92357ebca9b18c0dd5edfdbd5737d9cd20ac46a9dc2bc7f81b1469271"
+  },
+  "OriginalActualResolventExponential851": {
+    "resolution": "../../cold2-lane/imports/OriginalActualResolventExponential851.olean",
+    "sha256": "4b8f0caa108d31d94a733fe8467f78ed68990dc9cd70e735f34ab7b9f3a95f27"
+  },
+  "OriginalActualSelectedWeightedCovariance432": {
+    "resolution": "objects-step05-canonical-original-base/OriginalActualSelectedWeightedCovariance432.olean",
+    "sha256": "016f85bc6e269ec66d3198782d735d14c16a1e2222aa9daefe7901665d545f38"
+  }
+}

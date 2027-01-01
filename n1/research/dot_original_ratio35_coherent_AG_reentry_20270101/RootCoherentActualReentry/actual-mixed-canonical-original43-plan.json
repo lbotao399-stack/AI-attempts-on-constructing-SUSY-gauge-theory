@@ -1,0 +1,217 @@
+[
+  {
+    "module": "OriginalActualPhysicalGramJet432",
+    "source": "mixed-canonical-import-rebound/OriginalActualPhysicalGramJet432.lean",
+    "sha256": "836d68ccf7710458c60ff8663efb102b6141bd645cb3612e9ae4288bfc1e41c0"
+  },
+  {
+    "module": "OriginalActualMixedPhysicalRows432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedPhysicalRows432.lean",
+    "sha256": "665d3482a5120377f2b7fa365489b4e6114e340d62ccaa10f265f32f329e421b"
+  },
+  {
+    "module": "OriginalActualFullGramEnergy851",
+    "source": "mixed-canonical-import-rebound/OriginalActualFullGramEnergy851.lean",
+    "sha256": "d581c936dc5ee80b6a3cff3cd2da402237bb0082aec177ed5e950331d1d6460c"
+  },
+  {
+    "module": "OriginalActualFullGramWeighted851",
+    "source": "mixed-canonical-import-rebound/OriginalActualFullGramWeighted851.lean",
+    "sha256": "dd3d774f26b7a4a8020e98e75e7eb73799615b93c72bd2b01625f7360dbed980"
+  },
+  {
+    "module": "OriginalActualPhysicalWeightedGramJet432",
+    "source": "original-mixed-physical-rows/OriginalActualPhysicalWeightedGramJet432.lean",
+    "sha256": "ccf96a3ba6991daac67bdeac05d9b3388b92b4f32474ca189ea39c37238936f6"
+  },
+  {
+    "module": "OriginalActualPhysicalWeightedSourceJet432",
+    "source": "original-mixed-physical-rows/OriginalActualPhysicalWeightedSourceJet432.lean",
+    "sha256": "5c65f46ac9bc98694bed7228fc367f05d39aa6c8a29d583be809496524f4c6b2"
+  },
+  {
+    "module": "OriginalActualMixedPhysicalRowsWeighted432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedPhysicalRowsWeighted432.lean",
+    "sha256": "f1a5d89a4d69019b800c48e257a8c22b530c03a4078204933d34a23a60463155"
+  },
+  {
+    "module": "OriginalActualMixedPhysicalRowsBudget432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedPhysicalRowsBudget432.lean",
+    "sha256": "ea526e8ae30541c8511a30353b4384f22ca6232700abc1e96bd5b3adb23c0a65"
+  },
+  {
+    "module": "OriginalActualMixedPhysicalRowsColumns432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedPhysicalRowsColumns432.lean",
+    "sha256": "a3ceaa77d436bcd95ff9d3f0409eaa44c1e0bf9a0ce905f912d43b3b64a3e9e7"
+  },
+  {
+    "module": "OriginalActualMixedPhysicalRowsFixedOrder432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedPhysicalRowsFixedOrder432.lean",
+    "sha256": "2bd4b47bdb6c7cb39e71edd7295ba7013f70f08df1a95d018f9e0678c0ccc978"
+  },
+  {
+    "module": "OriginalActualMixedProducts432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedProducts432.lean",
+    "sha256": "8aca7276e90392630ca992d6866fc5552e218c3038454a777e254f108497ad91"
+  },
+  {
+    "module": "OriginalActualPhysicalWindowJet432",
+    "source": "mixed-canonical-import-rebound/OriginalActualPhysicalWindowJet432.lean",
+    "sha256": "787992e726e9a59a6c5b3e020cc7a209f22473281603fdc6762bb7e211f5a4bf"
+  },
+  {
+    "module": "OriginalActualOrderedInverseWords432",
+    "source": "original-mixed-physical-rows/OriginalActualOrderedInverseWords432.lean",
+    "sha256": "66a4ca43736224f67f00be4ca2b978d2d6cc60ae17abbef90d643e76cd279f19"
+  },
+  {
+    "module": "OriginalActualOrderedInverseCounts432",
+    "source": "original-mixed-physical-rows/OriginalActualOrderedInverseCounts432.lean",
+    "sha256": "9be63c19827a42a65057fdb0bb5396ad24985a85815768f1788cce1f725e5a8c"
+  },
+  {
+    "module": "OriginalActualSelectedMixedInverse432",
+    "source": "original-mixed-physical-rows/OriginalActualSelectedMixedInverse432.lean",
+    "sha256": "dd318dc669526bd306dbab5cdca6f1715be545e835abb47d0fd9f2deeca1508c"
+  },
+  {
+    "module": "OriginalActualInverseWordWeighted432",
+    "source": "original-mixed-physical-rows/OriginalActualInverseWordWeighted432.lean",
+    "sha256": "a46a819a7809974d15c6955d30b7b7babd8bf66abf136f22c482248c13b50622"
+  },
+  {
+    "module": "OriginalActualInverseWordResolventRate432",
+    "source": "original-mixed-physical-rows/OriginalActualInverseWordResolventRate432.lean",
+    "sha256": "f9e781fee5ccc051ed2f1df97c26caca8151a18bfc2da9c612a7f96665ae6367"
+  },
+  {
+    "module": "OriginalActualInverseMixedExpBudget432",
+    "source": "original-mixed-physical-rows/OriginalActualInverseMixedExpBudget432.lean",
+    "sha256": "67e6b6a82dd829995a12cd7e8cd040d7e3129f327ed0d47a6bc8515cb38d9021"
+  },
+  {
+    "module": "OriginalActualInverseOrderConstant432",
+    "source": "original-mixed-physical-rows/OriginalActualInverseOrderConstant432.lean",
+    "sha256": "4434e8f1de1970a29f6579ab3cf527a3256a702d4ea6d1e675af1f6e88245451"
+  },
+  {
+    "module": "OriginalActualPhysicalWindowExponentialJet432",
+    "source": "mixed-canonical-import-rebound/OriginalActualPhysicalWindowExponentialJet432.lean",
+    "sha256": "3cf2b82a2f4a5cfad0870dcaf1bb61f1be3f2a3a0dd912a34c0ce6e07eda9a6e"
+  },
+  {
+    "module": "OriginalActualPhysicalWindowExponentialBind432",
+    "source": "original-mixed-physical-rows/OriginalActualPhysicalWindowExponentialBind432.lean",
+    "sha256": "da36b093e3526bbeb54b95c0243a528701c67381d430cad027fcf64f5310dd5e"
+  },
+  {
+    "module": "OriginalActualSelectedMixedInverseExp432",
+    "source": "original-mixed-physical-rows/OriginalActualSelectedMixedInverseExp432.lean",
+    "sha256": "dba291e5e2b997086aec14a114e3eac7b0467459e0592f34fdb952eae56a8ecc"
+  },
+  {
+    "module": "OriginalActualPhysicalWindowDefectJet432",
+    "source": "mixed-canonical-import-rebound/OriginalActualPhysicalWindowDefectJet432.lean",
+    "sha256": "8545bffc94baad09fcbf313cf462715123dd9e01b0f4918e0b6368539dbfe23e"
+  },
+  {
+    "module": "OriginalActualMixedWindowExterior432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedWindowExterior432.lean",
+    "sha256": "7b8e2630fea97f1fb3b5178375e4769056e06b3ef3c59da25bdc922337101ff0"
+  },
+  {
+    "module": "OriginalActualPhysicalWindowJetPrice432",
+    "source": "original-mixed-physical-rows/OriginalActualPhysicalWindowJetPrice432.lean",
+    "sha256": "03121499f917a548566eb6087bd5cb9934d024dc211153facb2047edf060d7e4"
+  },
+  {
+    "module": "OriginalActualPhysicalWindowRootScore432",
+    "source": "original-mixed-physical-rows/OriginalActualPhysicalWindowRootScore432.lean",
+    "sha256": "87a736e8fb7a6ac9a3294bf6dba90519ac12a809600b7d102ec33d30b080b543"
+  },
+  {
+    "module": "OriginalActualSelectedWindowMean851",
+    "source": "mixed-canonical-import-rebound/OriginalActualSelectedWindowMean851.lean",
+    "sha256": "5c572b4d3b9ba51a40b1653d0aa8eea174f38a7e6f13750059fd5852a367bc99"
+  },
+  {
+    "module": "OriginalActualPhysicalWindowMeanJet432",
+    "source": "original-mixed-physical-rows/OriginalActualPhysicalWindowMeanJet432.lean",
+    "sha256": "5d73673b0ab74e385e776ee3c7328283b214b13cab0d3dbd9e32afbff1c92061"
+  },
+  {
+    "module": "OriginalActualMeanResidualDerivative432",
+    "source": "original-mixed-physical-rows/OriginalActualMeanResidualDerivative432.lean",
+    "sha256": "485dc4cf788b626424cf7bd01a1a2f20ff95b9f6bc1c560adaeb22d1cfe5d86d"
+  },
+  {
+    "module": "OriginalActualMixedMeanRare432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedMeanRare432.lean",
+    "sha256": "7c673451ac4877e69679e2c2a9f31580cbff465493effdd69f66df8f3e786b46"
+  },
+  {
+    "module": "OriginalActualMixedCovarianceRare432",
+    "source": "mixed-canonical-import-rebound/OriginalActualMixedCovarianceRare432.lean",
+    "sha256": "f241d7cd1024d2fb75d1d712e7494923ef94007c1ec3ff1d8661462e5a34a567"
+  },
+  {
+    "module": "OriginalActualMixedCovarianceSym432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedCovarianceSym432.lean",
+    "sha256": "e47844e3410f74160df00078365e11a8387fd1586b36f07bde0447a7074d3942"
+  },
+  {
+    "module": "OriginalActualMixedCovDefect432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedCovDefect432.lean",
+    "sha256": "e96f4792c33573df92fb8376adca39f4972a7d8fa70e8a59c7ae46f7b634b209"
+  },
+  {
+    "module": "OriginalActualMixedProductsWeighted432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedProductsWeighted432.lean",
+    "sha256": "378f6c794448efb3b38a6cde22d69e5fc1e5e0ecd5d43c6d92022af8a815188d"
+  },
+  {
+    "module": "OriginalActualMixedProductsPositive432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedProductsPositive432.lean",
+    "sha256": "75e6b204e70bce370497e6c2a7ac8acf5af9a0aa3e47db6a00e12d0033ce4065"
+  },
+  {
+    "module": "OriginalActualMixedCovariancePriceFixed432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedCovariancePriceFixed432.lean",
+    "sha256": "e0c38218481e29c5b88cb8c7d44a676656a3d6c9f2959de03a439ad88ff31795"
+  },
+  {
+    "module": "OriginalActualMixedCovDefectPrice432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedCovDefectPrice432.lean",
+    "sha256": "50ee8da52614c6dd2a9b57be20049a88eb7426a32cb855e9671407768c497093"
+  },
+  {
+    "module": "OriginalActualMixedRatioChainWords432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedRatioChainWords432.lean",
+    "sha256": "85a1b4304278ec33c57230a85e7e818e1c0c391c8074919c7be192191ba9166f"
+  },
+  {
+    "module": "OriginalActualPhysicalRatioChainBound432",
+    "source": "original-mixed-physical-rows/OriginalActualPhysicalRatioChainBound432.lean",
+    "sha256": "5fd63fb78182d68877a1aaaa85d36ff99a5f635f7c1dbe220b4424a7364ca0fb"
+  },
+  {
+    "module": "OriginalActualMixedRareMeanPrice432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedRareMeanPrice432.lean",
+    "sha256": "edb1213623ed6e4b958314ba0f1f4ba1390a8459512d6d2678a623ee4e522b3c"
+  },
+  {
+    "module": "OriginalActualMixedWindowInterior432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedWindowInterior432.lean",
+    "sha256": "385798dad18ab6365edcb71f5e8adccc0a5cecabed7adf8f0bc9cbe11ed7dab9"
+  },
+  {
+    "module": "OriginalActualMixedExteriorOutside432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedExteriorOutside432.lean",
+    "sha256": "6fd033c3995202d20ebbf7a27d528339914da12ef6faece938f4bd15deb07a07"
+  },
+  {
+    "module": "OriginalActualMixedExteriorExp432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedExteriorExp432.lean",
+    "sha256": "dbdfc4e6b822f3ccdd790d8120fef54ff637ae2368a76b541f5cc87749ffe940"
+  }
+]

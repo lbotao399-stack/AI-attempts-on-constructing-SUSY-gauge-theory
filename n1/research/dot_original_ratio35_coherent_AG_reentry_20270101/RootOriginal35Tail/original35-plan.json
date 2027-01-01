@@ -1,0 +1,177 @@
+[
+  {
+    "module": "OriginalActualHeldDerivedInverse432",
+    "source": "original-mixed-physical-rows/OriginalActualHeldDerivedInverse432.lean",
+    "sha256": "5c1aff4c0af677da1a5dc8d2d9f0c755b062cfa051832b9b8c5acfa4dd1c2e6f"
+  },
+  {
+    "module": "OriginalActualHeldLocalTracePrice432",
+    "source": "original-mixed-physical-rows/OriginalActualHeldLocalTracePrice432.lean",
+    "sha256": "a2255be8db8eb3d206a267075f3ef29f8b7a488f0440f45f49fc92c455e1f6dc"
+  },
+  {
+    "module": "OriginalActualSelectedWeightedCovariance432",
+    "source": "original-mixed-physical-rows/OriginalActualSelectedWeightedCovariance432.lean",
+    "sha256": "795723243665bd9e0db85e3fbcddfc45a5014194ddef9bfa165fa7d2c7b9b40e"
+  },
+  {
+    "module": "OriginalActualPhysicalWindowJet432",
+    "source": "original-mixed-physical-rows/OriginalActualPhysicalWindowJet432.lean",
+    "sha256": "52ebf3503d800fc533a6506d70bf55e6a4fe40cfa7a610123fa8aa17ec88f28b"
+  },
+  {
+    "module": "OriginalActualOrderedInverseWords432",
+    "source": "original-mixed-physical-rows/OriginalActualOrderedInverseWords432.lean",
+    "sha256": "66a4ca43736224f67f00be4ca2b978d2d6cc60ae17abbef90d643e76cd279f19"
+  },
+  {
+    "module": "OriginalActualOrderedInverseCounts432",
+    "source": "original-mixed-physical-rows/OriginalActualOrderedInverseCounts432.lean",
+    "sha256": "9be63c19827a42a65057fdb0bb5396ad24985a85815768f1788cce1f725e5a8c"
+  },
+  {
+    "module": "OriginalActualSelectedMixedInverse432",
+    "source": "original-mixed-physical-rows/OriginalActualSelectedMixedInverse432.lean",
+    "sha256": "dd318dc669526bd306dbab5cdca6f1715be545e835abb47d0fd9f2deeca1508c"
+  },
+  {
+    "module": "OriginalActualInverseWordWeighted432",
+    "source": "original-mixed-physical-rows/OriginalActualInverseWordWeighted432.lean",
+    "sha256": "a46a819a7809974d15c6955d30b7b7babd8bf66abf136f22c482248c13b50622"
+  },
+  {
+    "module": "OriginalActualInverseWordResolventRate432",
+    "source": "original-mixed-physical-rows/OriginalActualInverseWordResolventRate432.lean",
+    "sha256": "f9e781fee5ccc051ed2f1df97c26caca8151a18bfc2da9c612a7f96665ae6367"
+  },
+  {
+    "module": "OriginalActualInverseMixedExpBudget432",
+    "source": "original-mixed-physical-rows/OriginalActualInverseMixedExpBudget432.lean",
+    "sha256": "67e6b6a82dd829995a12cd7e8cd040d7e3129f327ed0d47a6bc8515cb38d9021"
+  },
+  {
+    "module": "OriginalActualInverseOrderConstant432",
+    "source": "original-mixed-physical-rows/OriginalActualInverseOrderConstant432.lean",
+    "sha256": "4434e8f1de1970a29f6579ab3cf527a3256a702d4ea6d1e675af1f6e88245451"
+  },
+  {
+    "module": "OriginalActualPhysicalWindowExponentialJet432",
+    "source": "original-mixed-physical-rows/OriginalActualPhysicalWindowExponentialJet432.lean",
+    "sha256": "08c5959e583409902d5c8309cbc1edb814b6c6834381da7fba16386ce6483e20"
+  },
+  {
+    "module": "OriginalActualPhysicalWindowExponentialBind432",
+    "source": "original-mixed-physical-rows/OriginalActualPhysicalWindowExponentialBind432.lean",
+    "sha256": "da36b093e3526bbeb54b95c0243a528701c67381d430cad027fcf64f5310dd5e"
+  },
+  {
+    "module": "OriginalActualSelectedMixedInverseExp432",
+    "source": "original-mixed-physical-rows/OriginalActualSelectedMixedInverseExp432.lean",
+    "sha256": "dba291e5e2b997086aec14a114e3eac7b0467459e0592f34fdb952eae56a8ecc"
+  },
+  {
+    "module": "OriginalActualPhysicalWindowDefectJet432",
+    "source": "original-mixed-physical-rows/OriginalActualPhysicalWindowDefectJet432.lean",
+    "sha256": "3b747a5ecfce67fb786e9418cfecbfdfe4b3148455aae873ec620bab4c99c19a"
+  },
+  {
+    "module": "OriginalActualMixedWindowExterior432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedWindowExterior432.lean",
+    "sha256": "7b8e2630fea97f1fb3b5178375e4769056e06b3ef3c59da25bdc922337101ff0"
+  },
+  {
+    "module": "OriginalActualPhysicalWindowJetPrice432",
+    "source": "original-mixed-physical-rows/OriginalActualPhysicalWindowJetPrice432.lean",
+    "sha256": "03121499f917a548566eb6087bd5cb9934d024dc211153facb2047edf060d7e4"
+  },
+  {
+    "module": "OriginalActualPhysicalWindowRootScore432",
+    "source": "original-mixed-physical-rows/OriginalActualPhysicalWindowRootScore432.lean",
+    "sha256": "87a736e8fb7a6ac9a3294bf6dba90519ac12a809600b7d102ec33d30b080b543"
+  },
+  {
+    "module": "OriginalActualSelectedWindowMean851",
+    "source": "original-mixed-physical-rows/OriginalActualSelectedWindowMean851.lean",
+    "sha256": "d7ab0339939e4a76fb2af4b83961984778b5c725989bc0a6fe691d99a296b237"
+  },
+  {
+    "module": "OriginalActualPhysicalWindowMeanJet432",
+    "source": "original-mixed-physical-rows/OriginalActualPhysicalWindowMeanJet432.lean",
+    "sha256": "5d73673b0ab74e385e776ee3c7328283b214b13cab0d3dbd9e32afbff1c92061"
+  },
+  {
+    "module": "OriginalActualMeanResidualDerivative432",
+    "source": "original-mixed-physical-rows/OriginalActualMeanResidualDerivative432.lean",
+    "sha256": "485dc4cf788b626424cf7bd01a1a2f20ff95b9f6bc1c560adaeb22d1cfe5d86d"
+  },
+  {
+    "module": "OriginalActualMixedMeanRare432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedMeanRare432.lean",
+    "sha256": "7c673451ac4877e69679e2c2a9f31580cbff465493effdd69f66df8f3e786b46"
+  },
+  {
+    "module": "OriginalActualMixedCovarianceRare432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedCovarianceRare432.lean",
+    "sha256": "dcc2bf9863bdeb82647a32d55c81887fa7fabf07bfecdd9b11b8f9c38d050bbd"
+  },
+  {
+    "module": "OriginalActualMixedCovarianceSym432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedCovarianceSym432.lean",
+    "sha256": "e47844e3410f74160df00078365e11a8387fd1586b36f07bde0447a7074d3942"
+  },
+  {
+    "module": "OriginalActualMixedCovDefect432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedCovDefect432.lean",
+    "sha256": "e96f4792c33573df92fb8376adca39f4972a7d8fa70e8a59c7ae46f7b634b209"
+  },
+  {
+    "module": "OriginalActualMixedProductsWeighted432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedProductsWeighted432.lean",
+    "sha256": "378f6c794448efb3b38a6cde22d69e5fc1e5e0ecd5d43c6d92022af8a815188d"
+  },
+  {
+    "module": "OriginalActualMixedProductsPositive432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedProductsPositive432.lean",
+    "sha256": "75e6b204e70bce370497e6c2a7ac8acf5af9a0aa3e47db6a00e12d0033ce4065"
+  },
+  {
+    "module": "OriginalActualMixedCovariancePriceFixed432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedCovariancePriceFixed432.lean",
+    "sha256": "e0c38218481e29c5b88cb8c7d44a676656a3d6c9f2959de03a439ad88ff31795"
+  },
+  {
+    "module": "OriginalActualMixedCovDefectPrice432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedCovDefectPrice432.lean",
+    "sha256": "50ee8da52614c6dd2a9b57be20049a88eb7426a32cb855e9671407768c497093"
+  },
+  {
+    "module": "OriginalActualMixedRatioChainWords432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedRatioChainWords432.lean",
+    "sha256": "85a1b4304278ec33c57230a85e7e818e1c0c391c8074919c7be192191ba9166f"
+  },
+  {
+    "module": "OriginalActualPhysicalRatioChainBound432",
+    "source": "original-mixed-physical-rows/OriginalActualPhysicalRatioChainBound432.lean",
+    "sha256": "5fd63fb78182d68877a1aaaa85d36ff99a5f635f7c1dbe220b4424a7364ca0fb"
+  },
+  {
+    "module": "OriginalActualMixedRareMeanPrice432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedRareMeanPrice432.lean",
+    "sha256": "edb1213623ed6e4b958314ba0f1f4ba1390a8459512d6d2678a623ee4e522b3c"
+  },
+  {
+    "module": "OriginalActualMixedWindowInterior432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedWindowInterior432.lean",
+    "sha256": "385798dad18ab6365edcb71f5e8adccc0a5cecabed7adf8f0bc9cbe11ed7dab9"
+  },
+  {
+    "module": "OriginalActualMixedExteriorOutside432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedExteriorOutside432.lean",
+    "sha256": "6fd033c3995202d20ebbf7a27d528339914da12ef6faece938f4bd15deb07a07"
+  },
+  {
+    "module": "OriginalActualMixedExteriorExp432",
+    "source": "original-mixed-physical-rows/OriginalActualMixedExteriorExp432.lean",
+    "sha256": "dbdfc4e6b822f3ccdd790d8120fef54ff637ae2368a76b541f5cc87749ffe940"
+  }
+]

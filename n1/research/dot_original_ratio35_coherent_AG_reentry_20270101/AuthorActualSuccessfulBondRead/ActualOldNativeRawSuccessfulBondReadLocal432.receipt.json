@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeRawRootedMinimumLocal432": "adedc97b8a619e78e108d14a10a7722075cd80011f47f09ae9943e48e3053ade"
+  },
+  "exit": 0,
+  "logSHA256": "9728373bcd00bdcb24c6d73f0a071e177b68363b4af154a67a238f6cf6ea34be",
+  "module": "ActualOldNativeRawSuccessfulBondReadLocal432",
+  "objectSHA256": "7191b88d3001db8a574e98eba22e32f39197c737e738f63c3794f78ecbac1784",
+  "sourceSHA256": "92212e8d2618a6494c3f2b8ff34ad81871b52ea0647b6a0db881863be8fa39dc",
+  "wallSeconds": 32.88581471701036
+}

@@ -1,0 +1,12 @@
+'Step17Source.Occupied.Marked.actualOldNativeCanonicalAGEmptyGram432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeCanonicalAGEmptySource432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeCanonicalAGMixedEmptyGram432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeCanonicalAGMixedEmptySource432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
