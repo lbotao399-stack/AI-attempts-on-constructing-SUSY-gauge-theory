@@ -187,6 +187,7 @@ import ChargeLimit.HaarLaw
 import ChargeLimit.AsymTheorem
 import ChargeLimit.FluctSigned
 import ChargeLimit.GaussLoops
+import ChargeLimit.JetExpansion
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

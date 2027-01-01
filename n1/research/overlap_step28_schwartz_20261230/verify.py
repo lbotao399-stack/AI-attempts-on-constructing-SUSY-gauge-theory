@@ -877,6 +877,11 @@ INPUTS = (
     "ChargeLimit.Fluctuation.gaugeLoop",
     "ChargeLimit.Fluctuation.signedLoop",
     "ChargeLimit.Fluctuation.loops",
+    "ChargeLimit.ThermalJet.Regular",
+    "ChargeLimit.ThermalJet.Moving",
+    "ChargeLimit.ThermalJet.partition",
+    "ChargeLimit.ThermalJet.Expansion",
+    "ChargeLimit.ThermalJet.Moving.expansion",
 )
 
 

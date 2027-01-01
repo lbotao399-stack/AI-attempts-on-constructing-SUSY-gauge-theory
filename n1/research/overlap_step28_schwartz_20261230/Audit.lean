@@ -2159,6 +2159,10 @@ open ChargeLimit.Physical
 #check ChargeLimit.Fluctuation.relative
 #check ChargeLimit.Fluctuation.signed_relative
 #check ChargeLimit.Fluctuation.loops
+#check ChargeLimit.ThermalJet.Regular.global
+#check ChargeLimit.ThermalJet.scaled_upper
+#check ChargeLimit.ThermalJet.Moving.remainder
+#check ChargeLimit.ThermalJet.Moving.expansion
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4301,6 +4305,10 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Fluctuation.relative
 #print axioms ChargeLimit.Fluctuation.signed_relative
 #print axioms ChargeLimit.Fluctuation.loops
+#print axioms ChargeLimit.ThermalJet.Regular.global
+#print axioms ChargeLimit.ThermalJet.scaled_upper
+#print axioms ChargeLimit.ThermalJet.Moving.remainder
+#print axioms ChargeLimit.ThermalJet.Moving.expansion
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5227,5 +5235,10 @@ run_cmd do
   checkInput env `ChargeLimit.Fluctuation.gaugeLoop true
   checkInput env `ChargeLimit.Fluctuation.signedLoop true
   checkInput env `ChargeLimit.Fluctuation.loops true
+  checkInput env `ChargeLimit.ThermalJet.Regular true
+  checkInput env `ChargeLimit.ThermalJet.Moving true
+  checkInput env `ChargeLimit.ThermalJet.partition true
+  checkInput env `ChargeLimit.ThermalJet.Expansion true
+  checkInput env `ChargeLimit.ThermalJet.Moving.expansion true
 
 end ChargeLimitAudit
