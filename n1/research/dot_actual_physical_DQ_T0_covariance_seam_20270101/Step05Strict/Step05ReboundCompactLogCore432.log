@@ -1,0 +1,10 @@
+Step05ReboundCompactLogCore432.lean:52:75: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Step05ReboundCompactLogCore432.lean:52:75: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.HardTwo.actualOldCompactLogExp432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldCompactLogCoordLeAngle432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
