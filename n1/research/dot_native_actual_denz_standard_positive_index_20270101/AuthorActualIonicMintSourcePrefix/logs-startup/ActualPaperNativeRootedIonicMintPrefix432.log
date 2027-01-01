@@ -1,0 +1,12 @@
+'Paper.NativeBeauPrefix432.actualRootedIonicPrefix432' depends on axioms: [propext, Classical.choice, Quot.sound]
+ActualPaperNativeRootedIonicMintPrefix432.lean:71:22: warning: This simp argument is unused:
+  act_zero
+
+Hint: Omit it from the simp argument list.
+  simp [̵o̵r̵b̵i̵t̵P̵H̵,̵p̵o̵r̵t̵B̵,̵a̵c̵t̵_̵z̵e̵r̵o̵]̵[̲o̲r̲b̲i̲t̲P̲H̲,̲ ̲p̲o̲r̲t̲B̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.NativeHaroPrefix432.actualRootedRegFlatPrefix432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NativeHaroPrefix432.actualRootedStackZeroPrefix432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NativeHaroPrefix432.actualHeroZeroPrefix432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NativeHaroPrefix432.actualRootedMintPrefix432' depends on axioms: [propext, Classical.choice, Quot.sound]

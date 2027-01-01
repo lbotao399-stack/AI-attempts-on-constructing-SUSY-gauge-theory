@@ -1,0 +1,4 @@
+'Paper.actualPaperNativeRootedRegPane432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeRootedRegCrumb432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeRootedThemeZero432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeRootedStandard432' depends on axioms: [propext, Classical.choice, Quot.sound]

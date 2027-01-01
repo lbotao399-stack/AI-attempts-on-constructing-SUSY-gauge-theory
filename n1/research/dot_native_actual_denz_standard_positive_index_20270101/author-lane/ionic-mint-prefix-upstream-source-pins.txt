@@ -1,0 +1,9 @@
+b85a2d062db6da31fccc5d134ebbacae8c3d3f4acc56f80be8b576a41e23f3a1  project/YM/CF/Beau/Sign.lean
+8f689c9f9f7d45b251b61d50b424c6d7ead28af65b10f94c15b0e7de47e56184  project/YM/CF/Beau/Pour.lean
+c312758cb040e11288d0c29908a5f5401521300797aa342567848190df26415a  project/YM/CF/Prism/Meter.lean
+c76200a3609784556878bb3975197b5849bed3ba3ae65ee51f52d86feedffe6d  project/YM/CF/Haro/Cubit.lean
+a13220fd3d5901bc244a1bba719457fd51fb453d33309139f5bd2d7d89e66c5a  project/YM/CF/Haro/Ledge.lean
+2c4b8ba63ed303c4fae10577b6659c8ef53470aae6580a740b7ccaaa51d015f7  project/YM/CF/Haro/Power.lean
+16d02b7f6617f3da05f496c57f2a8a7c7f895fc661b258f702d54da1e91446fb  project/YM/CF/Haro/Lantern.lean
+04a84de03009c6814580d240a3fda9d6180d48f94c30072570b43213f944d46e  project/YM/CF/Haro/Fig.lean
+09913a131df148d5784f2fae068555fcf41dd048df8b5dc91241ef7094b5c361  project/YM/CF/Song/Jags.lean

@@ -1,0 +1,3 @@
+'YM.CF.Fixed.functional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Fixed.numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Fixed.evalNormalized' depends on axioms: [propext, Classical.choice, Quot.sound]
