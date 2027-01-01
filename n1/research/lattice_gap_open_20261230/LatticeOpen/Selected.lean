@@ -9,6 +9,12 @@ import AxialCurrent.Final
 import FrameRotations.Final
 import LatticeCharacter.Final
 import IndexRoot.Final
+import NativeStages.Open
+import NativeStages.OpenAverage
+import NativeStages.Massless
+import NativeStages.MasslessAverage
+import NativeStages.Other
+import NativeStages.Restrict
 
 /-!
 # The open leaves left by the shorter root theorems
@@ -54,6 +60,10 @@ The index theorem removes the leaf `ChargeTwo`. The index of the adjoint overlap
 So the ordered words vanish exactly on each lattice, once their fields turn exactly. The roots `IndexRoot.final_of_…_index` ask for a weaker form of this in `turn : NullTwist.exteriorTest o.R0 D.G` (#2820): for each
 name by itself and each fourth root of unity, from some period and then from some spacing on, the quarter turn of the gluino letters (`lQuarter`, not a turn of the lattice axes) multiplies the lattice field of the part
 of the name with this charge by the same root, up to an error whose value in the exterior algebra of the letters is zero on every link field. This is a condition on the choice of the fields, not one of the open leaves, and it is not proved: `ConditionsLeft.lean` lists it.
+#2844 (GPT-6.3 Astra, operator Guo Shaoyang) gives the present roots `NativeStages.final_of_…_stages`. They ask for reflection positivity and for the contact estimate at each bound on the weight of the labels from some period on, which may
+depend on this bound and on nothing else (`NativeWindow.PositiveAt`, `zeroAt`, `massiveAt`). `ReflectionPositiveO`, `ContactIsLowerN` and `ContactN` asked for one period for all labels. At mass 0 the two estimates together are the
+test `NativeWindow.ZeroTests`; with a small mass they are `NativeWindow.BoundedTests` (`NativeStages.zero_inputs`, `open_inputs`). We still count them as two estimates. They ask for less (`NativeStages.restrict_zero`, `restrict_open`), and neither is proved.
+The number of derivatives in the contact estimate must not depend on the period. A proof of `ZeroTests` or `BoundedTests` must not use anything that is derived from the list of leaves.
 Here we also use two weaker forms of `Weaker.lean`. They belong to the roots of #2558 and are sufficient conditions for the present estimates (`SelectedEstimates.pressure`). The older root theorems stay as they are.
 -/
 
@@ -150,7 +160,8 @@ with the roots of `RealSlopes`: only the five estimates differ. Then compare the
 the running of the coupling differ. Then compare the four roots of `ChargedWave` with the roots of `SparseRunning`: only the running of the coupling differs.
 Then compare the four roots of `TraceSpin` with the roots of `ChargedWave`: only the equations of the multiplet differ.
 Then compare the four roots of `AxialCurrent` with the roots of `TraceSpin`, the four roots of `FrameRotations` with the roots of `AxialCurrent`,
-the four roots of `LatticeCharacter` with the roots of `FrameRotations`, and the four present roots, those of `IndexRoot`, with the roots of `LatticeCharacter`, in the same way. Print the leaves of the present roots. -/
+the four roots of `LatticeCharacter` with the roots of `FrameRotations`, the four roots of `IndexRoot` with the roots of `LatticeCharacter`,
+and the four present roots, those of `NativeStages`, with the roots of `IndexRoot`, in the same way. Print the leaves of the present roots. -/
 
 open Lean Elab Command Meta in
 elab "#open_leaves_left" : command => do
@@ -387,7 +398,7 @@ elab "#open_leaves_left" : command => do
           let (s, t) := (← fieldType new f, ← fieldType old (was f))
           let ok := if f == `chargeTwo then s.isAppOfArity ``LatticeCharacter.ChargeTwo 3 && t.getUsedConstants.contains ``LatticeDag.RingSplit.LatticeCharge else s == t
           unless ok do throwError "unexpected propositions for {new}.{f} and {old}.{was f}"
-  -- the present roots are those of `LatticeCharacter` with `TurnOpen` or `TurnZero`, and nothing else differs.
+  -- the roots of `IndexRoot` are those of `LatticeCharacter` with `TurnOpen` or `TurnZero`, and nothing else differs.
   -- `turn : NullTwist.exteriorTest o.R0 D.G`, a condition on the choice of the fields, stands where the leaf `chargeTwo : ChargeTwo P D.G (zeroWords o)` stood
   for (new, old, rest, before) in [
       (``IndexRoot.final_of_open_index, ``LatticeCharacter.final_of_open_character, ``IndexRoot.TurnOpen, ``LatticeCharacter.CharacterOpen),
@@ -411,15 +422,42 @@ elab "#open_leaves_left" : command => do
           let (s, t) := (← fieldType new f, ← fieldType old (was f))
           let ok := if f == `turn then s.isAppOfArity ``NullTwist.exteriorTest 3 && t.isAppOfArity ``LatticeCharacter.ChargeTwo 3 else s == t
           unless ok do throwError "unexpected propositions for {new}.{f} and {old}.{was f}"
+  -- the present roots are those of `IndexRoot` with `StageOpen` or `StageZero`, and nothing else differs.
+  -- the period from which `reflectionPositive`, `contact` and `contactZero` hold may depend on the weight of the labels; the other fields are the same propositions
+  for (new, old, rest, before) in [
+      (``NativeStages.final_of_open_stages, ``IndexRoot.final_of_open_index, ``NativeStages.StageOpen, ``IndexRoot.TurnOpen),
+      (``NativeStages.final_of_massless_stages, ``IndexRoot.final_of_massless_index, ``NativeStages.StageZero, ``IndexRoot.TurnZero),
+      (``NativeStages.final_of_open_averaged_stages, ``IndexRoot.final_of_open_averaged_index, ``NativeStages.StageOpen, ``IndexRoot.TurnOpen),
+      (``NativeStages.final_of_massless_averaged_stages, ``IndexRoot.final_of_massless_averaged_index, ``NativeStages.StageZero, ``IndexRoot.TurnZero)] do
+    let t := (← getConstInfo new).type
+    unless t.getUsedConstants.contains ``PressureRatio.PressureFive && t.getUsedConstants.contains rest do throwError "expected PressureFive and {rest} in {new}"
+    unless t.replace (fun e => if e.isConstOf rest then some (mkConst before) else none) == (← getConstInfo old).type do throwError "{new} differs from {old} outside {rest}"
+  for (new, old) in [(``NativeStages.StageData, ``IndexRoot.TurnData), (``NativeStages.StageOpen, ``IndexRoot.TurnOpen), (``NativeStages.StageZero, ``IndexRoot.TurnZero)] do
+    unless fields new == fields old do throwError "the fields of {new} are not those of {old}"
+    liftTermElabM do
+      forallTelescope (← getConstInfo new).type fun args _ => do
+        let fieldType (s f : Name) : MetaM Expr := do
+          let some owner := findField? env s f | throwError "missing field {s}.{f}"
+          let t ← inferType (mkAppN (mkConst (owner ++ f)) args)
+          unless t.isForall && !t.bindingBody!.hasLooseBVars do throwError "unexpected projection type for {owner}.{f}"
+          return t.bindingBody!
+        for f in fields new do
+          let (s, t) := (← fieldType new f, ← fieldType old f)
+          let (now, was) := (s.getUsedConstants.contains, t.getUsedConstants.contains)
+          let ok := if f == `reflectionPositive then now ``NativeWindow.PositiveAt && was ``LatticeDag.Ordered.ReflectionPositiveO
+            else if f == `contact then now ``NativeWindow.massiveAt && now ``NativeWindow.zeroAt && was ``FixedWords.ContactN
+            else if f == `contactZero then now ``NativeWindow.zeroAt && was ``LatticeDag.Ordered.ContactIsLowerN
+            else s == t
+          unless ok do throwError "unexpected propositions for {new}.{f} and {old}.{f}"
   -- the leaves that were exchanged are used nowhere else in the present lists
-  for s in [``PressureRatio.FiveAt, ``IndexRoot.TurnData, ``IndexRoot.TurnOpen, ``IndexRoot.TurnZero] do
-    for leaf in [``LatticeCharacter.ChargeTwo, ``LatticeDag.RingSplit.LatticeCharge, ``LatticeDag.RingSplit.ShortDistanceFrame, ``AxialCurrent.TwoMultiplet, ``LatticeDag.Action.HalfMultiplet, ``TraceSpin.ThreeMultiplet, ``MassScalar.LocalMultiplet, ``SparseRunning.NativePair, ``VacuumShare.Visible, ``VacuumShare.WeightedSign, ``LatticeDag.Decay.RunningWitness, ``LatticeDag.NameList.RSquareHalf, ``LatticeDag.Ordered.FilledCellsO,
+  for s in [``PressureRatio.FiveAt, ``NativeStages.StageData, ``NativeStages.StageOpen, ``NativeStages.StageZero] do
+    for leaf in [``LatticeDag.Ordered.ReflectionPositiveO, ``FixedWords.ContactN, ``LatticeDag.Ordered.ContactIsLowerN, ``LatticeCharacter.ChargeTwo, ``LatticeDag.RingSplit.LatticeCharge, ``LatticeDag.RingSplit.ShortDistanceFrame, ``AxialCurrent.TwoMultiplet, ``LatticeDag.Action.HalfMultiplet, ``TraceSpin.ThreeMultiplet, ``MassScalar.LocalMultiplet, ``SparseRunning.NativePair, ``VacuumShare.Visible, ``VacuumShare.WeightedSign, ``LatticeDag.Decay.RunningWitness, ``LatticeDag.NameList.RSquareHalf, ``LatticeDag.Ordered.FilledCellsO,
         ``LatticeDag.Xi.TwistedPair, ``LatticeDag.Split.PeriodicEstimate] do
       if (← getConstInfo (s ++ `mk)).type.getUsedConstants.contains leaf then throwError "{leaf} is still a leaf of {s}"
     for leaf in [``LatticeDag.Energy.CouplingShift, ``LatticeDag.Energy.TwistBound, ``FirstPeriod.PointFloor, ``LatticeDag.Energy.EnergyNonneg, ``LatticeDag.Energy.EnergyGrowth, ``Recon.ScalarShift,
         ``LatticeDag.Energy.SmallBoxes, ``LatticeDag.Energy.CouplingRate, ``LatticeDag.Energy.PartitionBound, ``LatticeDag.Energy.Formulas] do
       if (← getConstInfo (s ++ `mk)).type.getUsedConstants.contains leaf then throwError "{leaf} is still a leaf of {s}"
-  for (group, s) in [("family", ``PressureRatio.FiveAt), ("programme", ``IndexRoot.TurnOpen), ("massless", ``IndexRoot.TurnZero)] do
+  for (group, s) in [("family", ``PressureRatio.FiveAt), ("programme", ``NativeStages.StageOpen), ("massless", ``NativeStages.StageZero)] do
     for f in fields s do unless f == `turn do logInfo m!"left {group} {f}"
 
 #open_leaves_left
