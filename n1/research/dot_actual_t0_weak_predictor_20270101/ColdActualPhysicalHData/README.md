@@ -1,0 +1,1 @@
+Strict native actual doubled target H & J data in one theorem: literal H selfadjoint, real spinJ skew and square−1, exact HJ=J cc H under same U,d and original native charge transpose. No Safe, gap, separate eigentable. Actual complete spectral list already separately strict; this small client isolates physical typeclass elaboration for actual all-f CFC rebind.
