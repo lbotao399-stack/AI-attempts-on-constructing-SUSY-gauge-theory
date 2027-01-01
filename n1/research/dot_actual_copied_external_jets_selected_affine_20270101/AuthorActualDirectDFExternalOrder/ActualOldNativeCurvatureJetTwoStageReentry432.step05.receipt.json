@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "ActualOldDirectReferenceDQCore432": "d7aab6a53e794c77d8ecd8fe34a79815dae1f4b4bf4042936c7d73eaf11f5dd8",
+    "ActualOldNativeCurvatureJetDeltaRebound432": "a0c469e431715461c488ae11889d043109ba564fd0ba5ded9a0ae8b8ff1e3484",
+    "ActualOldPhysicalPathJetReentry432": "923c48d47f5481f41f7e21547b590e743cc3922e8c200176323cde72e1594d32",
+    "Step05ActualNativeTwoStageInsertedWord432": "d3dca7d9224720161d8ad61244533837a966d2a28b403623ee8fd77cf10fd5e9"
+  },
+  "exit": 0,
+  "logSHA256": "4f1d4f5032ff8b6a0541d149149febeaea76954e8f5ab417e0b24f2d06f8993f",
+  "module": "ActualOldNativeCurvatureJetTwoStageReentry432",
+  "objectSHA256": "1eadd2d3b2822967dacdeac68f6a32cc7ee56d0d435a5764c40346c8c09dd449",
+  "sourceSHA256": "d8e2c69dd9e964608f92870902017b05b6d7920e8b6a5913fd201530a5956686",
+  "wallSeconds": 13.580168193002464
+}
