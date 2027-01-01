@@ -142,6 +142,8 @@ import ChargeLimit.CrossRows
 import ChargeLimit.ScalarBilinear
 import ChargeLimit.ScalarLetters
 import ChargeLimit.ShellOrders
+import ChargeLimit.SusceptibilityOrders
+import ChargeLimit.SusceptibilityValue
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

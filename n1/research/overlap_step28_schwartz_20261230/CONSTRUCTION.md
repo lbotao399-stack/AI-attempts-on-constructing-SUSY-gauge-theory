@@ -37,6 +37,9 @@ The [centered comparison](SEPARATED.md) then gives uniform
 suppression of the cross contractions on separated compact tests
 under finite-order growth bounds. It includes both projected
 charges with unrestricted external mixing on the index window.
+On that window the [scalar part of the comparison](SUSCEPTIBILITY.md)
+at order two reduces to growth of one actual lattice reading,
+the second moment of the unperturbed integrated scalar.
 
 ## Equivalent input using the actual breaking
 

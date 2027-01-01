@@ -1630,6 +1630,18 @@ open ChargeLimit.Physical
 #check ChargeLimit.Separated.limit
 #check ChargeLimit.Separated.test_iff
 #check ChargeLimit.Separated.orders
+#check ChargeLimit.Susceptibility.recurrence
+#check ChargeLimit.Susceptibility.vanish
+#check ChargeLimit.Susceptibility.first_mean
+#check ChargeLimit.Susceptibility.third_mean
+#check ChargeLimit.Susceptibility.volume
+#check ChargeLimit.Susceptibility.two_point
+#check ChargeLimit.Susceptibility.triangle
+#check ChargeLimit.Susceptibility.even_iff
+#check ChargeLimit.Susceptibility.identity
+#check ChargeLimit.Susceptibility.test_iff
+#check ChargeLimit.Susceptibility.compare
+#check ChargeLimit.Susceptibility.orders
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3243,6 +3255,18 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Separated.limit
 #print axioms ChargeLimit.Separated.test_iff
 #print axioms ChargeLimit.Separated.orders
+#print axioms ChargeLimit.Susceptibility.recurrence
+#print axioms ChargeLimit.Susceptibility.vanish
+#print axioms ChargeLimit.Susceptibility.first_mean
+#print axioms ChargeLimit.Susceptibility.third_mean
+#print axioms ChargeLimit.Susceptibility.volume
+#print axioms ChargeLimit.Susceptibility.two_point
+#print axioms ChargeLimit.Susceptibility.triangle
+#print axioms ChargeLimit.Susceptibility.even_iff
+#print axioms ChargeLimit.Susceptibility.identity
+#print axioms ChargeLimit.Susceptibility.test_iff
+#print axioms ChargeLimit.Susceptibility.compare
+#print axioms ChargeLimit.Susceptibility.orders
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -3861,5 +3885,13 @@ run_cmd do
   checkInput env `ChargeLimit.Separated.Probes true
   checkInput env `ChargeLimit.Separated.Permit true
   checkInput env `ChargeLimit.Separated.Test true
+  checkInput env `ChargeLimit.Susceptibility.wickPower true
+  checkInput env `ChargeLimit.Susceptibility.state true
+  checkInput env `ChargeLimit.Susceptibility.Window true
+  checkInput env `ChargeLimit.Susceptibility.Bound true
+  checkInput env `ChargeLimit.Susceptibility.Volume true
+  checkInput env `ChargeLimit.Susceptibility.EvenBounds true
+  checkInput env `ChargeLimit.Susceptibility.susceptibility true
+  checkInput env `ChargeLimit.Susceptibility.Test true
 
 end ChargeLimitAudit

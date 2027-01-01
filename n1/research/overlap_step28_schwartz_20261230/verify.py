@@ -581,6 +581,14 @@ INPUTS = (
     "ChargeLimit.Separated.Probes",
     "ChargeLimit.Separated.Permit",
     "ChargeLimit.Separated.Test",
+    "ChargeLimit.Susceptibility.wickPower",
+    "ChargeLimit.Susceptibility.state",
+    "ChargeLimit.Susceptibility.Window",
+    "ChargeLimit.Susceptibility.Bound",
+    "ChargeLimit.Susceptibility.Volume",
+    "ChargeLimit.Susceptibility.EvenBounds",
+    "ChargeLimit.Susceptibility.susceptibility",
+    "ChargeLimit.Susceptibility.Test",
 )
 
 

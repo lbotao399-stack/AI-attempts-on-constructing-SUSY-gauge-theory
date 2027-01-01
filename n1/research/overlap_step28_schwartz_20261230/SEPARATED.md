@@ -144,7 +144,8 @@ $v=-4\,\mathrm{scale}$ in the [units of the coarse equation](PUSHDOWN.md).
 In a valid transport schedule the first ordered coefficient tends to
 $1/2$ and $q\to1$. Thus [only the first column scale](ChargeLimit/ShellScale.lean)
 needs a slow bound. At order two the moment condition stops at
-$j=3$. With those inputs for each external probe,
+$j=3$. On the eventual index window [one scalar test](SUSCEPTIBILITY.md)
+is equivalent to all four growth conditions. With those inputs for each external probe,
 [`Separated.test_iff`](ChargeLimit/ShellFitted.lean) identifies the
 centered test with `Push.Estimate`. The divisor $1+|r|$ is at
 least one, even for an unbounded mixing ratio. With calibration,
