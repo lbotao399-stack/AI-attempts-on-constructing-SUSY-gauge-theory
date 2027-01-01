@@ -2931,6 +2931,30 @@ open ChargeLimit.Physical
 #check ChargeLimit.FlatPressure.one_sided
 #check ChargeLimit.FlatPressure.fixed
 #check ChargeLimit.FlatPressure.moving
+#check ChargeLimit.Brillouin.diagonalize
+#check ChargeLimit.Brillouin.determinant
+#check ChargeLimit.Brillouin.product
+#check ChargeLimit.Brillouin.exact_log
+#check ChargeLimit.Brillouin.smooth
+#check ChargeLimit.Brillouin.lipschitz
+#check ChargeLimit.Brillouin.tile_eq
+#check ChargeLimit.Brillouin.choice
+#check ChargeLimit.Brillouin.sum
+#check ChargeLimit.Brillouin.mode_int
+#check ChargeLimit.Brillouin.expression
+#check ChargeLimit.Brillouin.sample_bound
+#check ChargeLimit.Brillouin.continuity_bound
+#check ChargeLimit.Brillouin.uniform
+#check ChargeLimit.Brillouin.finite_limit
+#check ChargeLimit.Brillouin.gap
+#check ChargeLimit.Brillouin.negative
+#check ChargeLimit.Brillouin.comparison
+#check ChargeLimit.Brillouin.massless
+#check ChargeLimit.Brillouin.continuous
+#check ChargeLimit.Brillouin.moving
+#check ChargeLimit.Brillouin.fixed
+#check ChargeLimit.Brillouin.lower_loss
+#check ChargeLimit.Brillouin.iterated
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5845,6 +5869,30 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.FlatPressure.one_sided
 #print axioms ChargeLimit.FlatPressure.fixed
 #print axioms ChargeLimit.FlatPressure.moving
+#print axioms ChargeLimit.Brillouin.diagonalize
+#print axioms ChargeLimit.Brillouin.determinant
+#print axioms ChargeLimit.Brillouin.product
+#print axioms ChargeLimit.Brillouin.exact_log
+#print axioms ChargeLimit.Brillouin.smooth
+#print axioms ChargeLimit.Brillouin.lipschitz
+#print axioms ChargeLimit.Brillouin.tile_eq
+#print axioms ChargeLimit.Brillouin.choice
+#print axioms ChargeLimit.Brillouin.sum
+#print axioms ChargeLimit.Brillouin.mode_int
+#print axioms ChargeLimit.Brillouin.expression
+#print axioms ChargeLimit.Brillouin.sample_bound
+#print axioms ChargeLimit.Brillouin.continuity_bound
+#print axioms ChargeLimit.Brillouin.uniform
+#print axioms ChargeLimit.Brillouin.finite_limit
+#print axioms ChargeLimit.Brillouin.gap
+#print axioms ChargeLimit.Brillouin.negative
+#print axioms ChargeLimit.Brillouin.comparison
+#print axioms ChargeLimit.Brillouin.massless
+#print axioms ChargeLimit.Brillouin.continuous
+#print axioms ChargeLimit.Brillouin.moving
+#print axioms ChargeLimit.Brillouin.fixed
+#print axioms ChargeLimit.Brillouin.lower_loss
+#print axioms ChargeLimit.Brillouin.iterated
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -7420,5 +7468,29 @@ run_cmd do
   checkInput env `ChargeLimit.FlatPressure.one_sided true
   checkInput env `ChargeLimit.FlatPressure.fixed true
   checkInput env `ChargeLimit.FlatPressure.moving true
+  checkInput env `ChargeLimit.Brillouin.diagonalize true
+  checkInput env `ChargeLimit.Brillouin.determinant true
+  checkInput env `ChargeLimit.Brillouin.product true
+  checkInput env `ChargeLimit.Brillouin.exact_log true
+  checkInput env `ChargeLimit.Brillouin.smooth true
+  checkInput env `ChargeLimit.Brillouin.lipschitz true
+  checkInput env `ChargeLimit.Brillouin.tile_eq true
+  checkInput env `ChargeLimit.Brillouin.choice true
+  checkInput env `ChargeLimit.Brillouin.sum true
+  checkInput env `ChargeLimit.Brillouin.mode_int true
+  checkInput env `ChargeLimit.Brillouin.expression true
+  checkInput env `ChargeLimit.Brillouin.sample_bound true
+  checkInput env `ChargeLimit.Brillouin.continuity_bound true
+  checkInput env `ChargeLimit.Brillouin.uniform true
+  checkInput env `ChargeLimit.Brillouin.finite_limit true
+  checkInput env `ChargeLimit.Brillouin.gap true
+  checkInput env `ChargeLimit.Brillouin.negative true
+  checkInput env `ChargeLimit.Brillouin.comparison true
+  checkInput env `ChargeLimit.Brillouin.massless true
+  checkInput env `ChargeLimit.Brillouin.continuous true
+  checkInput env `ChargeLimit.Brillouin.moving true
+  checkInput env `ChargeLimit.Brillouin.fixed true
+  checkInput env `ChargeLimit.Brillouin.lower_loss true
+  checkInput env `ChargeLimit.Brillouin.iterated true
 
 end ChargeLimitAudit

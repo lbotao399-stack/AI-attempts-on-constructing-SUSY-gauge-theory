@@ -131,6 +131,7 @@ See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [an exponential obstruction to pure Wilson comparison](PRESSURE.md),
 [the common pressure of the original Wilson and massless integrals](BULK.md),
 [the intensive comparison with the free Pfaffian](FLATPRESSURE.md),
+[the limiting relative pressure and its endpoint](FREEENERGY.md),
 [the deterministic gauge and relative determinant bounds](GAUGECHOICE.md),
 [normalized action tails and a restricted construction criterion](ACTION.md),
 [the local thermal scale and variational bound](THERMALFIELD.md),
@@ -377,7 +378,10 @@ along a common subsequence with $Z=(\sqrt\beta/a^2)1$.
 ratio to the pure Wilson partition per coarse cell by the free
 Pfaffian pressure, with error $O((1+|\log m|)(N^{-1}+\beta^{-1/3}))$
 for $0<m\le1$. At zero mass the upper bound still holds with error
-$O(N^{-1}+\beta^{-1/3})$.
+$O(N^{-1}+\beta^{-1/3})$. The free term has an [explicit limiting
+integral](FREEENERGY.md) with error $O(N^{-1})$ uniform down to zero
+mass. This identifies the iterated limit and bounds the physical
+massless vacuum loss from below.
 
 [Optimizing the comparison mass](MASS.md) keeps the massless
 numerator, denominator and field mixing unchanged. For any nonempty

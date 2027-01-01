@@ -1,6 +1,6 @@
 # Comparing the intensive pressure with the free Pfaffian
 
-[Guide](README.md) · [Bulk pressure](BULK.md) · [Pointwise argument](GAUGECHOICE.md) · [Mass comparison](MASS.md) · [Verification](VERIFY.md)
+[Guide](README.md) · [Limiting integral](FREEENERGY.md) · [Bulk pressure](BULK.md) · [Pointwise argument](GAUGECHOICE.md) · [Mass comparison](MASS.md) · [Verification](VERIFY.md)
 
 Fix any article cutoff $c$. Write $V=N^4$, $Z_W$ for the pure Wilson
 partition, $p_m(U)$ for the oriented massive Pfaffian at coarse field
