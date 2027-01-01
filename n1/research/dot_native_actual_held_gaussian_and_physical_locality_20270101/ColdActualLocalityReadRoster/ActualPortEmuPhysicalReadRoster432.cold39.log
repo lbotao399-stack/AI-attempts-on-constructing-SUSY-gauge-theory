@@ -1,0 +1,3 @@
+'Paper.actualPortPhysicalLocalReadCard432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalWordReadCard432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalWordReadRegionFinset432' depends on axioms: [propext, Classical.choice, Quot.sound]
