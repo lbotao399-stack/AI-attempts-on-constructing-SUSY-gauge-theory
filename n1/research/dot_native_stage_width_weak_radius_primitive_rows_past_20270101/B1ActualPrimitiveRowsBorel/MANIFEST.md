@@ -1,0 +1,2 @@
+# B1 packet118 actual original moving physical row primitive Borel
+Native Lean4.32 trust0 EXIT0 all four named standard3; independent B7 ACCEPT84afd964/5f30866c. True same registered eval r/n chord via actual group measurable U,Q, literal finite canonical ell via original full coefficient, original retained mask exactly finite intersection of closed real comparisons. No arbitrary coefficient or smooth threshold derivative assumed. Split prior giant module, full fine/noise and raw action still pending.
