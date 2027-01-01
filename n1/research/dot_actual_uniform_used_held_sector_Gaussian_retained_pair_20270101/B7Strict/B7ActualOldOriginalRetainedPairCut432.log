@@ -1,0 +1,2 @@
+'B7ActualOldOriginalObsGauge.actual_P_pair_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_A_pair_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

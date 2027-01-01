@@ -1,0 +1,15 @@
+'XuGap.ActualPhysicalWindowResidual851.actualExteriorColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPhysicalWindowResidual851.actualLocalGramPosDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPhysicalWindowResidual851.actualProductColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPhysicalWindowResidual851.actualWindowDefectInside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualPhysicalWindowResidual851.actualWindowDefectOutside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualPhysicalWindowResidual851.actualSelectedRtildeEntry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualPhysicalWindowResidual851.actualSelectedCovSubmatrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

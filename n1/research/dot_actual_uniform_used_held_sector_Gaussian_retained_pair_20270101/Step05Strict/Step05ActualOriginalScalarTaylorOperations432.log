@@ -1,0 +1,7 @@
+'Step17Source.Occupied.Marked.rawTopNormalizedTaylorEq432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNormalizedTaylorProduct432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopOriginalPhysicalScalarAnalytic432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

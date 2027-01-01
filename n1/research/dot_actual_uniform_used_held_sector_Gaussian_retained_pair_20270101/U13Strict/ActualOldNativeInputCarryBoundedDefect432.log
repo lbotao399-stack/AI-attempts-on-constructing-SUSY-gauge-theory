@@ -1,0 +1,17 @@
+ActualOldNativeInputCarryBoundedDefect432.lean:48:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeInputDefectBoundFromCarry432`:
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeInputCarryBoundedDefect432.lean:50:13: warning: Variable name `hH` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeInputCarryAllAbs432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeInputDefectBoundFromCarry432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

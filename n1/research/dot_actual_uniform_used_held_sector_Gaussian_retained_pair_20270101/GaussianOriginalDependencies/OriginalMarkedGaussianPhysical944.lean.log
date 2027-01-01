@@ -1,0 +1,4 @@
+'XuGap.originalRealQuadraticMeas944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRealQuadraticCongr944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalRealQuadraticDiagonal944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalPhysicalMarkedGaussianBound944' depends on axioms: [propext, Classical.choice, Quot.sound]

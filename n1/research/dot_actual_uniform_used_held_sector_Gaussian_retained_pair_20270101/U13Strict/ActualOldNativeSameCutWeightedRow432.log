@@ -1,0 +1,23 @@
+ActualOldNativeSameCutWeightedRow432.lean:21:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeSameCutWeightedEntry432`:
+  [Fintype A]
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeSameCutWeightedRow432.lean:59:19: warning: This simp argument is unused:
+  hz
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵z̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeSameCutWeightedRow432.lean:86:31: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldNativeSameCutWeightedEntry432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSameCutWeightedRow432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

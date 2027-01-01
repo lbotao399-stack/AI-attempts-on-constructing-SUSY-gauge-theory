@@ -1,0 +1,27 @@
+XuGap/OriginalMarkedGaussianProbability944.lean:130:86: warning: This simp argument is unused:
+  Matrix.transpose_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵←̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵s̵t̵a̵r̵,̵s̵t̵a̵r̵_̵o̵n̵e̵,̵m̵u̵l̵V̵e̵c̵_̵s̵i̵n̵g̵l̵e̵_̵o̵n̵e̵,̵s̵i̵n̵g̵l̵e̵_̵d̵o̵t̵P̵r̵o̵d̵u̵c̵t̵,̵o̵n̵e̵_̵m̵u̵l̵,̵M̵a̵t̵r̵i̵x̵.̵t̵r̵a̵n̵s̵p̵o̵s̵e̵_̵a̵p̵p̵l̵y̵]̵[̲←̲ ̲P̲i̲.̲s̲i̲n̲g̲l̲e̲_̲s̲t̲a̲r̲,̲ ̲s̲t̲a̲r̲_̲o̲n̲e̲,̲ ̲m̲u̲l̲V̲e̲c̲_̲s̲i̲n̲g̲l̲e̲_̲o̲n̲e̲,̲ ̲s̲i̲n̲g̲l̲e̲_̲d̲o̲t̲P̲r̲o̲d̲u̲c̲t̲,̲ ̲o̲n̲e̲_̲m̲u̲l̲]̲ at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+XuGap/OriginalMarkedGaussianProbability944.lean:131:12: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵[̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]̵ ̵a̵t̵ ̵h̵s̲i̲m̲p̲ ̲a̲t̲ ̲h̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+XuGap/OriginalMarkedGaussianProbability944.lean:143:15: warning: This simp argument is unused:
+  T
+
+Hint: Omit it from the simp argument list.
+  simp only [T̵,̵t, ̲ite_mul, ̲zero_mul, ̲Finset.sum_ite_mem, ̲Finset.univ_inter, ̲Finset.sum_map]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'XuGap.originalGaussianProbability944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGaussianDistinctPhysicalTail944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGaussianPartitionPositive944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGaussianIntegrable944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGaussianLIntegral944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGaussianMomentBound944' depends on axioms: [propext, Classical.choice, Quot.sound]
