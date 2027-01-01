@@ -1,0 +1,25 @@
+restore-native/step05-lane/imports/Step05ActualConcreteThreeListComparisonProvenance432.lean:23:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualConcreteComparisonBranches_forget432`:
+  [Fintype f]
+  [LinearOrder f]
+  [LinearOrder (SignedSlot f)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype f] [LinearOrder f] [LinearOrder (SignedSlot f)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+restore-native/step05-lane/imports/Step05ActualConcreteThreeListComparisonProvenance432.lean:30:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualConcreteComparisonBranches_choice432`:
+  [Fintype f]
+  [LinearOrder f]
+  [LinearOrder (SignedSlot f)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype f] [LinearOrder f] [LinearOrder (SignedSlot f)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualConcreteComparisonBranches_forget432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualConcreteComparisonBranches_choice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualConcreteThreeListComparisonProvenance_forget432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

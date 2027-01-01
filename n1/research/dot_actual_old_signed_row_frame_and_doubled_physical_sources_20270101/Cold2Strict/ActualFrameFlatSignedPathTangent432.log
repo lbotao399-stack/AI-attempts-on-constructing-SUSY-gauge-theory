@@ -1,0 +1,17 @@
+ActualFrameFlatSignedPathTangent432.lean:22:76: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp [actualFrameLie, ̲Matrix.sum_apply, ̲Matrix.smul_apply, ̲Complex.real_smul,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFrameFlatSignedPathTangent432.lean:47:4: warning: This simp argument is unused:
+  zero_smul
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵F̵r̵a̵m̵e̵S̵t̵e̵p̵M̵a̵t̵r̵i̵x̵,̵a̵c̵t̵u̵a̵l̵F̵r̵a̵m̵e̵E̵x̵p̵A̵t̵Z̵e̵r̵o̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵z̵e̵r̵o̵_̵s̵m̵u̵l̵,̵i̵n̵v̵_̵o̵n̵e̵,̵f̵u̵n̵d̵_̵o̵n̵e̵,̵s̵h̵o̵w̵[̲a̲c̲t̲u̲a̲l̲F̲r̲a̲m̲e̲S̲t̲e̲p̲M̲a̲t̲r̲i̲x̲,̲ ̲a̲c̲t̲u̲a̲l̲F̲r̲a̲m̲e̲E̲x̲p̲A̲t̲Z̲e̲r̲o̲4̲3̲2̲,̲ ̲i̲n̲v̲_̲o̲n̲e̲,̲ ̲f̲u̲n̲d̲_̲o̲n̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲s̲h̲o̲w̲ (fun _̵:̵F̵i̵n̵ ̵3̵=̵>̵(̵0̵:̵ℝ̵)̵)̵=̵0̵_̲ ̲:̲ ̲F̲i̲n̲ ̲3̲ ̲=̲>̲ ̲(̲0̲ ̲:̲ ̲ℝ̲)̲)̲ ̲=̲ ̲0̲ from rfl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualFrameFlatPathTangent432' depends on axioms: [propext, Classical.choice, Quot.sound]

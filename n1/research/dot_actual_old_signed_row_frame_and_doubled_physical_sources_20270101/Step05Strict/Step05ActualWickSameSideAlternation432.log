@@ -1,0 +1,9 @@
+'XuGap.ActualWickOrderedRecords851.actualWickLetterActionCAR432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickOrderedRecords851.actualWickStateAdjacentSwapPrefix432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickOrderedRecords851.actualWickStateRepeatedAdjacent432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
