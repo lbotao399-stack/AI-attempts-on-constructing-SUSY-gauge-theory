@@ -1,0 +1,72 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T04:25:53+08:00
+Original Step 16 and Euclidean coordinates 6918a44058210b1390e2ecf4390368110dde54b7
+TargetEnclosingTest input manifest 027dc78ff23819cfbaadb5b6ec638c5affa071214e30ba9368c58521cec9d6f8
+TargetGradedClusters input manifest 98ebe9ec567cb22b8631b1a736deebb14139a7718ba2078bb5f6e111faee8182
+TargetPlaneJets input manifest 1ba075acdca8dc76afc9cb2bd6683c1e7c3c26bc7e607bbf543431f3e375e9f6
+TargetContactJets input manifest edcca6cf3eb40a2910d6e7aa4a27e376955d1dfebad69cd47919ac332600a651
+Original WardSectorJets source 617e9080b19400f9da768496193e37061c710a02102d39256c608cb3454237b4
+Rapid stress paper SHA256 9fc2b199a2fb1bdfe694388f37025178a810706aaf86d223c07e7fc1a95316d6
+141 upstream source pins, 141 verified object files
+42 new modules, 1 import and query file, two separate output directories
+153 theorems, 48 definitions, 3 abbreviations and 2 structures
+206 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 683ceef980426889d423b13fe74db04b8c5b6965f40a1833b5c01f04055ecf71
+01bde5079d731600ec14bb64443002ae547d0ddc265e66aa0c493983b63b96fc MODULES.sha256
+97958493e6073ecce4d3f8d9cce9915bbcd5c0d51e97c6074390cb37cf1b24ed declarations.tsv
+45d37fc885d2385232a733c8c1636691942211820278a66e1a5e6ef54794e8df upstream.tsv
+00b2af056b6e677459f725eb8f31c2e361a1291d91c037f38dc1136859910927 outputs.sha256
+92800846bd74cb334d724728f8574cdf0ad5db553a7ed40ed3da08affc7a76cf upstream-objects.sha256
+fd852dc13c3ff556d3e74fbdf94b43208d52d513ff00a5b34a9e03b70b31d754 axioms.json
+79c1f72434e607c18b7d0a9793d7990bcbfa637dde2eed30a322e6e475f443fa verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetWardExponential/Algebra 2027-01-02T04:25:57+08:00
+ok TargetWardExponential/Mark 2027-01-02T04:26:01+08:00
+ok TargetWardExponential/Leibniz 2027-01-02T04:26:04+08:00
+ok TargetWardExponential/Crossing 2027-01-02T04:26:08+08:00
+ok TargetWardExponential/Taylor 2027-01-02T04:26:11+08:00
+ok TargetWardExponential/Euler 2027-01-02T04:26:14+08:00
+ok TargetWardExponential/Inverse 2027-01-02T04:26:18+08:00
+ok TargetWardExponential/Log 2027-01-02T04:26:21+08:00
+ok TargetWardExponential/Restriction 2027-01-02T04:26:24+08:00
+ok TargetWardExponential/Chain 2027-01-02T04:26:28+08:00
+ok TargetWardExponential/Twist 2027-01-02T04:26:31+08:00
+ok TargetWardExponential/Sums 2027-01-02T04:26:35+08:00
+ok TargetWardExponential/Direction 2027-01-02T04:26:38+08:00
+ok TargetWardExponential/Action 2027-01-02T04:26:41+08:00
+ok TargetWardExponential/Subwords 2027-01-02T04:26:45+08:00
+ok TargetWardExponential/Blocks 2027-01-02T04:26:48+08:00
+ok TargetWardExponential/Separated 2027-01-02T04:26:51+08:00
+ok TargetWardExponential/Sheet 2027-01-02T04:26:55+08:00
+ok TargetWardExponential/Wall 2027-01-02T04:26:58+08:00
+ok TargetWardExponential/Time 2027-01-02T04:27:02+08:00
+ok TargetWardExponential/Reversal 2027-01-02T04:27:05+08:00
+ok TargetWardExponential/Partition 2027-01-02T04:27:09+08:00
+ok TargetWardExponential/Conjugate 2027-01-02T04:27:13+08:00
+ok TargetWardExponential/CrossSign 2027-01-02T04:27:16+08:00
+ok TargetWardExponential/Deletion 2027-01-02T04:27:19+08:00
+ok TargetWardExponential/Quadratic 2027-01-02T04:27:23+08:00
+ok TargetWardExponential/InverseMatrix 2027-01-02T04:27:26+08:00
+ok TargetWardExponential/Placement 2027-01-02T04:27:30+08:00
+ok TargetWardExponential/Exchange 2027-01-02T04:27:33+08:00
+ok TargetWardExponential/Symmetry 2027-01-02T04:27:37+08:00
+ok TargetWardExponential/Bracket 2027-01-02T04:27:40+08:00
+ok TargetWardExponential/Numbers 2027-01-02T04:27:44+08:00
+ok TargetWardExponential/Closed 2027-01-02T04:27:47+08:00
+ok TargetWardExponential/Registration 2027-01-02T04:27:51+08:00
+ok TargetWardExponential/Subfamily 2027-01-02T04:27:54+08:00
+ok TargetWardExponential/Vacuum 2027-01-02T04:27:58+08:00
+ok TargetWardExponential/Null 2027-01-02T04:28:01+08:00
+ok TargetWardExponential/Loss 2027-01-02T04:28:05+08:00
+ok TargetWardExponential/Price 2027-01-02T04:28:08+08:00
+ok TargetWardExponential/Iteration 2027-01-02T04:28:11+08:00
+ok TargetWardExponential/Odd 2027-01-02T04:28:15+08:00
+ok TargetWardExponential/Final 2027-01-02T04:28:19+08:00
+ok CheckWardExponential 2027-01-02T04:28:22+08:00
+byte-exact
+Cold verification finished 2027-01-02T04:28:22+08:00
+Independent process, leanchecker -v --fresh CheckWardExponential
+replaying CheckWardExponential with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 20:28.04
+Maximum resident set size (kbytes): 8330800
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T04:46:06+08:00
