@@ -1,0 +1,482 @@
+{
+  "TargetDistinctPairContacts.actual_window": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.adaptive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.apart": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.append_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.cofactor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.cofactor_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.cofactor_raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.cofactor_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.complement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.continuous_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.deficit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.deficit_mask": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.density": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.density_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.density_integral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.density_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.density_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.diagonal_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.distinct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.dominated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.dominates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.each": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.edge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.edge_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.envelope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.envelope_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.exact_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.exterior": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.exterior_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.first_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.flatten_window": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.gate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.gate_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.gate_det": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.intensity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.intensity_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.kernel_rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.le_second": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.loadAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.load_marginal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.load_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.load_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.localPrice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.localQ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.local_gap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.local_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.mark": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.mark_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.marked": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.marked_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.nonnegative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.off_diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.one_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.one_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.optimum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.pair_debit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.persistent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.physical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.pointwise": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.positive_panel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.price_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.raw_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.reality": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.realizes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.recurrence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.repeat_negative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.repeat_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.repeat_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.response": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.rigidity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.selected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.selected_contraction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.sharp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.shifted_total": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.site_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.site_single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.site_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.square_off": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.strict_before": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.switched": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.switched_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.switches": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.switches_cons": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.total": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.unitary_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.via_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.window": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.windowSum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.window_mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.window_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetDistinctPairContacts.word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
