@@ -22,10 +22,14 @@ calculate = score["calculate"]
 empty = set()
 if calculate(weights, clauses, baseline, empty, empty)[1] != Fraction(53, 24):
     raise RuntimeError("baseline")
-complete = score["scope"](clauses)
-for g in complete:
-    baseline[g].update(complete[g])
-if calculate(weights, clauses, baseline, complete, complete)[1] != Fraction(387, 40):
+reviewed = score["scope"](clauses)
+complete = set(score["CONNECTED"])
+for g in reviewed:
+    baseline[g].update(reviewed[g])
+if "A09" in complete or "A09" not in score["COMPONENTS"]:
+    raise RuntimeError("missing nonzero-flux comparison")
+rejects(calculate, weights, clauses, baseline, complete, complete | {"A09"})
+if calculate(weights, clauses, baseline, complete, complete)[1] != Fraction(1169, 120):
     raise RuntimeError("finite scope")
 rejects(calculate, weights, clauses, baseline, empty, {"A01"})
 rejects(calculate, weights, clauses, baseline, complete, {"E15.2"})
@@ -39,4 +43,4 @@ with tempfile.TemporaryDirectory() as temp:
     rejects(verify["checked"], fake, verify["LOCK"])
     fake.write_bytes((HERE / "Replay.lean").read_bytes() + b" ")
     rejects(verify["checked"], fake, verify["REPLAY"])
-print("PASS baseline, connected scope, all-gates ceiling, four invalid scope cases and two modified inputs")
+print("PASS baseline, connected scope, all-gates ceiling, five invalid scope cases and two modified inputs")

@@ -20,9 +20,9 @@ PINS = {
     COVERAGE / "coverage.py": "ed17294952f33941f3defd613e2296071bca000aa7b8416ffecebe190e9a29b3",
     COVERAGE / "CLAUSES.tsv": "d5f865d2737236a3b11e0ef16d42338e9c84b3342eea2064428141246638dbff",
     COVERAGE / "witnesses.tsv": "44d85fd2a0b1f687221a118f7c388e7d747d7aeac2d69951fe9ba7c3a5c32c6a",
-    HERE / "scope.tsv": "e2c2230c609aabdc66ae019e4f7ed6a9e0ce035228b01e62c9b1638bfe850381",
-    HERE / "verify.py": "0ab5ec0e41339de8adee5b2d45d89c07dc6f9fd4ac2bf7de40e602bc0c45006c",
-    HERE / "receipt.txt": "a7a6e58ff697b272c45d0df9ff88a298dbbf2403d5f0d1ea8917694e0d1e3743",
+    HERE / "scope.tsv": "e05148240c3f2ac4966bd28daad7072b184bc2f03ea81733c0a913eb7dc61e5f",
+    HERE / "verify.py": "f6afc19510cc249841af408e729883961392a32dc3e08fb9a8c5bd81cfab1bdd",
+    HERE / "receipt.txt": "1bb271733a1683b7316958d700bddb6d7407c17385a5ac0c766f0d7195032b08",
 }
 # Only the following suppliers and scope assignments have been inspected.
 # No declaration discovery, file count or imported result can promote a gate.
@@ -36,6 +36,12 @@ CONNECTED = {
     "A07": ("proveNormalization",),
     "A08": ("proveHaarLaw",),
     "B01": ("proveLocalityLaw",),
+}
+
+
+# These suppliers carry clause-level results but no whole-gate credit.
+COMPONENTS = {
+    "A09": ("proveCenterLaw", "provePhysicalAxialLaw", "proveAxialLaw"),
 }
 
 
@@ -83,12 +89,15 @@ def scope(clauses):
     proof = (HERE / "Su2Construction/Finite.lean").read_text()
     proof += "\n" + (HERE / "Su2Construction/Regulated.lean").read_text()
     proof += "\n" + (HERE / "Su2Construction/Microscopic.lean").read_text()
+    proof += "\n" + (HERE / "Su2Construction/Axial.lean").read_text()
+    require(not (CONNECTED.keys() & COMPONENTS.keys()), "ambiguous scope")
+    reviewed = {**CONNECTED, **COMPONENTS}
     replay = (HERE / "Replay.lean").read_text()
     used = defaultdict(set)
     mapped = defaultdict(set)
     for row in rows(HERE / "scope.tsv"):
         gate, number, supplier = row["gate"], int(row["clause"]), row["supplier"]
-        require(supplier in CONNECTED[gate] and number in clauses[gate], row)
+        require(supplier in reviewed[gate] and number in clauses[gate], row)
         require(number not in mapped[gate] and len(row["scope"]) > 30, row)
         require(f"`XuGap.Su2Construction.{supplier}" in replay, supplier)
         definition = proof.split("theorem " + supplier + " ", 1)[1].split("\n\n", 1)[0]
@@ -96,9 +105,11 @@ def scope(clauses):
         require(row["fields"] and set(row["fields"].split()) <= fields, row)
         used[gate].add(supplier)
         mapped[gate].add(number)
-    require(set(mapped) == set(CONNECTED), "missing gate")
-    for g in CONNECTED:
-        require(mapped[g] == clauses[g] and used[g] == set(CONNECTED[g]), "incomplete " + g)
+    require(set(mapped) == set(reviewed), "missing gate")
+    for g in reviewed:
+        require(used[g] == set(reviewed[g]), "supplier coverage " + g)
+        if g in CONNECTED:
+            require(mapped[g] == clauses[g], "incomplete " + g)
     return mapped
 
 
@@ -133,13 +144,14 @@ def audit():
     receipt = (HERE / "receipt.txt").read_text()
     digest = hashlib.sha256((HERE / "sources.json").read_bytes()).hexdigest()
     require(receipt.rstrip().endswith("source lock " + digest), "wrong replayed sources")
-    require("the kernel accepts XuGap.Su2Construction.microscopic_construction : "
-            "XuGap.Su2Construction.MicroscopicConstruction" in receipt, "no replay")
+    require("the kernel accepts XuGap.Su2Construction.axial_construction : "
+            "XuGap.Su2Construction.AxialConstruction" in receipt, "no replay")
     w, clauses, checked = population()
     _, baseline = calculate(w, clauses, checked, set(), set())
     require(baseline == Fraction(53, 24), "baseline")
-    connected = scope(clauses)
-    for g, numbers in connected.items():
+    reviewed = scope(clauses)
+    connected = set(CONNECTED)
+    for g, numbers in reviewed.items():
         checked[g].update(numbers)
     table, score = calculate(w, clauses, checked, connected, connected)
     print(f"Research progress only. Baseline {baseline}, present {score} out of 100, "

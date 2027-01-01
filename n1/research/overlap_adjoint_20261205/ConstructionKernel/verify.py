@@ -17,15 +17,16 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 PROJECT = HERE.parents[1] / "mass_gap_formal_20261227"
-ENTRY = "Su2Construction.Microscopic"
+ENTRY = "Su2Construction.Axial"
 APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Construction.Hits", "Su2Construction.CollarTerms", "Su2Construction.HaarStatement",
-         "Su2Construction.Range", "Su2Construction.LocalStatement")
-LOCK = "1e06a8576756871e9ebf7a205dc2f5c8e8c2a3bee7ec5d76931b13b181219fc0"
-REPLAY = "76e3329e6157da92643655e3b1267f26b618b131be462e6c1dc7d2177b608d3d"
+         "Su2Construction.Range", "Su2Construction.LocalStatement",
+         "Su2Construction.CenterData", "Su2Construction.ProbeStatement", "Su2Construction.AxialStatement")
+LOCK = "c6bd80fee64e482ed8531783a66a13f5d9817d8c6ab4b2676fee1c37699726da"
+REPLAY = "6f1efb08e59705be975ebee014a560b2b989ff19a33fcca7801dfa3fefbbb56c"
 MANIFEST = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
-TARGET = "XuGap.Su2Construction.microscopic_construction"
-GOAL = "XuGap.Su2Construction.MicroscopicConstruction"
+TARGET = "XuGap.Su2Construction.axial_construction"
+GOAL = "XuGap.Su2Construction.AxialConstruction"
 PROHIBITED = re.compile(r"\b(sorry|admit|sorryAx|axiom|unsafe|partial|opaque|native_decide|ofReduceBool|"
                         r"ofReduceNat|reduceBool|reduceNat|extern|implemented_by|initialize|debug|run_tac|"
                         r"run_cmd|run_meta|elab|macro|macro_rules|elab_rules)\b")
@@ -83,7 +84,7 @@ def dependencies(directory, lean):
         require(command(["git", "rev-parse", "HEAD"], pkg) == p["rev"], f"wrong dependency {pkg}")
         lib = (pkg / ".lake/build/lib/lean").resolve()
         if lib.is_dir():
-            for top in ("Su2Construction", "XuGap", "SeaRows", "SeaRoots"):
+            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "SeaRoots"):
                 require(not (lib / top).exists() and not (lib / (top + ".olean")).exists(),
                         f"project objects in {lib}")
             libs.append(lib)
