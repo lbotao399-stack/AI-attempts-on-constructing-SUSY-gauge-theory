@@ -1,0 +1,19 @@
+ActualPortMatterSlotFrameReindex432.lean:27:28: warning: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵_̵a̵p̵p̵l̵y̵,̵Y̵M̵.̵C̵F̵.̵S̵U̵.̵m̵a̵t̵t̵e̵r̵_̵m̵a̵t̵r̵i̵x̵,̵Y̵M̵.̵C̵F̵.̵S̵U̵.̵t̵r̵i̵p̵l̵e̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵S̵y̵m̵m̵e̵t̵r̵i̵c̵S̵q̵u̵a̵r̵e̵H̵o̵m̵4̵3̵2̵]̵[̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲Y̲M̲.̲C̲F̲.̲S̲U̲.̲m̲a̲t̲t̲e̲r̲_̲m̲a̲t̲r̲i̲x̲,̲ ̲Y̲M̲.̲C̲F̲.̲S̲U̲.̲t̲r̲i̲p̲l̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲S̲y̲m̲m̲e̲t̲r̲i̲c̲S̲q̲u̲a̲r̲e̲H̲o̲m̲4̲3̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortMatterSlotFrameReindex432.lean:34:24: warning: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵p̵i̵n̵,̵j̵u̵m̵p̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]̵[̲s̲p̲i̲n̲,̲ ̲j̲u̲m̲p̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortMatterShiftReindex432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMatterSpinReindex432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMatterOverlapReindex432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMatterRealOverlap432' depends on axioms: [propext, Classical.choice, Quot.sound]

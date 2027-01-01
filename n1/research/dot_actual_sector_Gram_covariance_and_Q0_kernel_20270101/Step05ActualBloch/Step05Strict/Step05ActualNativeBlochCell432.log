@@ -1,0 +1,14 @@
+Step05ActualNativeBlochCell432.lean:36:42: warning: Variable name `hL` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Step05ActualNativeBlochCell432.lean:65:10: warning: This simp argument is unused:
+  apply_ite (fun k : ℤ => u _ ^ k)
+
+Hint: Omit it from the simp argument list.
+  simp [a̵p̵p̵l̵y̵_̵i̵t̵e̵ ̵(̵f̵u̵n̵ ̵k̵:̵ℤ̵=̵>̵u̵ ̵_̵^̵k̵)̵,̵Finset.prod_ite_eq']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopBlochCellExtendEmbed432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopBlochCellExtendShift432' depends on axioms: [propext, Classical.choice, Quot.sound]

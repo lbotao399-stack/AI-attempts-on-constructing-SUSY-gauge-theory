@@ -1,0 +1,9 @@
+Step05ActualNativeFineLinear432.lean:32:22: warning: This simp argument is unused:
+  add_comm
+
+Hint: Omit it from the simp argument list.
+  simp_all ̵[̵a̵d̵d̵_̵c̵o̵m̵m̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeFineLinearF432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeFineLinearE432' depends on axioms: [propext, Classical.choice, Quot.sound]

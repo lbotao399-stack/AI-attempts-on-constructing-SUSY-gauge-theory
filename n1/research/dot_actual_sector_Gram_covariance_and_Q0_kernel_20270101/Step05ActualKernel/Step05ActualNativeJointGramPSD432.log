@@ -1,0 +1,19 @@
+Step05ActualNativeJointGramPSD432.lean:55:57: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵a̵w̵T̵o̵p̵O̵r̵i̵g̵i̵n̵a̵l̵N̵a̵t̵i̵v̵e̵U̵n̵i̵t̵4̵3̵2̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲r̲a̲w̲T̲o̲p̲O̲r̲i̲g̲i̲n̲a̲l̲N̲a̲t̲i̲v̲e̲U̲n̲i̲t̲4̲3̲2̲,̲ ̲h̲,̲ ̲e̲q̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeJointGramPSD432.lean:55:75: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  simp [rawTopOriginalNativeUnit432, ̲Pi.single_apply, ̲h,̵e̵q̵_̵c̵o̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeJointqGram432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeJointqPSD432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeJointqKernelReads432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

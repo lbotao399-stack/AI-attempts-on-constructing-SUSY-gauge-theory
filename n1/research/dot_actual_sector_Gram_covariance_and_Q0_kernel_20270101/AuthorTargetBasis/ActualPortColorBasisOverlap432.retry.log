@@ -1,0 +1,22 @@
+ActualPortColorBasisOverlap432.lean:20:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortColorChangeShift432`:
+  [Nonempty n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortColorBasisOverlap432.lean:35:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortColorChangeSpin432`:
+  [Nonempty n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortColorBasisOverlap432.lean:41:46: warning: This simp argument is unused:
+  Equiv.refl_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵E̵q̵u̵i̵v̵.̵r̵e̵f̵l̵_̵s̵y̵m̵m̵,̵E̵q̵u̵i̵v̵.̵r̵e̵f̵l̵_̵t̵r̵a̵n̵s̵,̵E̵q̵u̵i̵v̵.̵r̵e̵f̵l̵_̵a̵p̵p̵l̵y̵]̵[̲E̲q̲u̲i̲v̲.̲r̲e̲f̲l̲_̲s̲y̲m̲m̲,̲ ̲E̲q̲u̲i̲v̲.̲r̲e̲f̲l̲_̲t̲r̲a̲n̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortColorChangeShift432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortColorChangeSpin432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortColorChangePolar432' depends on axioms: [propext, Classical.choice, Quot.sound]

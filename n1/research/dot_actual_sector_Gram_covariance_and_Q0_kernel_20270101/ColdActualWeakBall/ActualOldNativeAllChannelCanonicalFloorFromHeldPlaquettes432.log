@@ -1,0 +1,19 @@
+ActualOldNativeAllChannelCanonicalFloorFromHeldPlaquettes432.lean:45:10: warning: Variable name `Ubar` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldNativeAllChannelCanonicalFloorFromHeldPlaquettes432.lean:46:10: warning: Variable name `D` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldNativeAllChannelCanonicalFloorFromHeldPlaquettes432.lean:76:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualOldNativeAllChannelCanonicalFloorFromHeldPlaquettes432.lean:76:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldNativeAllChannelCanonicalFloorFromHeldPlaquettes432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

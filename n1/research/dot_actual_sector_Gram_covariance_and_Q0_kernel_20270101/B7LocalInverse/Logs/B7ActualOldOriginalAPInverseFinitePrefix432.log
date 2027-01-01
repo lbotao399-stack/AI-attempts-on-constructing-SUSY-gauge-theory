@@ -1,0 +1,5 @@
+'B7ActualOldOriginalObsGauge.inversePrefix_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.inversePrefix_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_AP_inversePrefix_normalized_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
