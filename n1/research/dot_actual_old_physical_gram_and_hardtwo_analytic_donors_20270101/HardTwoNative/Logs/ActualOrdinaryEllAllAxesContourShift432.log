@@ -1,0 +1,9 @@
+ActualOrdinaryEllAllAxesContourShift432.lean:97:51: warning: Variable name `hi` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOrdinaryEllAllAxesContourShift432.lean:164:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualEllAllAxesBoxShift432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+OriginalActualSixPhysicalRows851.lean:133:63: warning: This simp argument is unused:
+  Finset.sum_add_distrib
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵o̵a̵r̵s̵e̵E̵n̵e̵r̵g̵y̵,̵d̵o̵t̵P̵r̵o̵d̵u̵c̵t̵,̵s̵q̵N̵o̵r̵m̵,̵F̵i̵n̵t̵y̵p̵e̵.̵s̵u̵m̵_̵p̵r̵o̵d̵_̵t̵y̵p̵e̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵a̵d̵d̵_̵d̵i̵s̵t̵r̵i̵b̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵s̵u̵b̵_̵d̵i̵s̵t̵r̵i̵b̵,̵←̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵d̵i̵v̵]̵[̲c̲o̲a̲r̲s̲e̲E̲n̲e̲r̲g̲y̲,̲ ̲d̲o̲t̲P̲r̲o̲d̲u̲c̲t̲,̲ ̲s̲q̲N̲o̲r̲m̲,̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲s̲u̲m̲_̲p̲r̲o̲d̲_̲t̲y̲p̲e̲,̲ ̲F̲i̲n̲s̲e̲t̲.̲s̲u̲m̲_̲s̲u̲b̲_̲d̲i̲s̲t̲r̲i̲b̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲←̲ ̲F̲i̲n̲s̲e̲t̲.̲s̲u̲m̲_̲d̲i̲v̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'XuGap.ActualSixPhysicalRows851.dot_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSixPhysicalRows851.dot_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSixPhysicalRows851.sixRows_identity' depends on axioms: [propext, Classical.choice, Quot.sound]

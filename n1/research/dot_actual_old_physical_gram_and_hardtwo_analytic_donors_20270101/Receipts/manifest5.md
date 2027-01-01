@@ -1,0 +1,24 @@
+# Actual old native physical perturbation and covariance bridge supplement
+
+Lean 4.32, trust=0. Exact source/object/log hashes. Each listed source replayed independently; every printed theorem has only propext, Classical.choice, Quot.sound. The actual selected physical Gram is invariant under finite decidable selection instance. Local perturbation and true physical overlap give a global floor conditional on actual flat row floor, support/entry comparison and late absorption; covariance bridge derives original native Csym and Q from the same full physical PSD floor. No combined independent physical supplier, actual hLocal population or 4.19 replay claimed.
+
+```
+42a0b2fa45d297cdbe359f7581502614f0fc29fe9d19e1bcab8e7c08d506ccb0  imports/ActualOldNativeSelectedLocalPerturbationDecision432.lean
+3dbf3707baccf8324b618d7095edc1110c3ffa79c41f5918b41c062d87f0121c  imports/ActualOldNativeSelectedLocalPerturbationDecision432.olean
+21775858081dc6ff4c30f532d40331160fea0e74a534b837157887569a9fb001  logs/ActualOldNativeSelectedLocalPerturbationDecision432.log
+```
+```
+f056e113aedceddc51782d7797dbd4a25197e29b4a53e021a37243122247b9d8  imports/ActualOldSelectedPhysicalPerturbedFloor432.lean
+f6e526b86d691c26e37579bf7bc8b857100413f1e7345c738de6f59adfcbe6d2  imports/ActualOldSelectedPhysicalPerturbedFloor432.olean
+bb87a80b3cd432abe12902ae79cb43e9e8b07f7d2748dc312db84fa024ed48aa  logs/ActualOldSelectedPhysicalPerturbedFloor432.log
+```
+```
+3d468b8c566557b86ea67f917aa766b615db5a4562a5534033bb1f6ca8bf7118  imports/ActualOldSelectedGramDecisionBridge432.lean
+9741517eff64a4d6a47e4cf33f91b9ddbe677e9e054c36f5e49c7222e001fd9a  imports/ActualOldSelectedGramDecisionBridge432.olean
+ad74b285160ea31ded875907f8d74fb82597a9b1058303dc89c0b6c83b7777ee  logs/ActualOldSelectedGramDecisionBridge432.log
+```
+```
+ea59e5e82d3cf04951636c80c60121eadcb6066cee5aecfccc1372375c59d363  imports/ActualOldGlobalNativeCovarianceFromPhysicalFloorBridge432.lean
+f59d6459c88e9d2bc2ec26e672906073366cd276b39de3ecebe61d19403aa932  imports/ActualOldGlobalNativeCovarianceFromPhysicalFloorBridge432.olean
+29676c6bcf3d27e6cc353354cc640d8c536d392d160a12121a6b09f491462661  logs/ActualOldGlobalNativeCovarianceFromPhysicalFloorBridge432.log
+```
