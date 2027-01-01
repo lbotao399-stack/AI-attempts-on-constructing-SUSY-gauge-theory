@@ -1,0 +1,61 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T07:12:30+08:00
+Input commit a1b16de1a27df73692c86585263f887174391fa8
+Formal assembly 42f7a7c53f36b457914ee117de7a1a465633b998
+1384 upstream sources and verified object files, all direct dependency lists checked
+36 new modules, 1 import and query file, two separate output directories
+89 theorems, 26 definitions and 1 abbreviation
+116 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 39e8594b705e35d7a2ebf23d838b10794830d45f05cb1e9c1342814a26ee6d5a
+dde93a8254f3ddc1a5101e8f5807b330979d722d69593af6aa8c2347ff9c537f MODULES.sha256
+e1d881f12f0e9386cac59cb3fae2e20523c13370e73ec6f74e3d1ef1657ab6a8 declarations.tsv
+411374eeef624f74a911d4b382308bef57cd80b9265f3c2fb313e6d9c382b26c upstream.tsv
+53918de450c58090116112cc79563d3132c56d91e230782accaeecb45af4aa06 outputs.sha256
+c8910a07f96583fec8176ca80f248c01361b7c03c8a5aed2c911c26c3373636a upstream-objects.sha256
+8ce575d865cc8835ca55cf661dbff214042b6b9653ac3f5dfedb72eb8f1c86aa axioms.json
+881b7378b010bfbb26942e9b019a607dbd1fa979dc98ff3d8d71313b1c7e16e5 verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetGenerationSeeds/Null 2027-01-02T07:12:35+08:00
+ok TargetGenerationSeeds/Envelope 2027-01-02T07:12:39+08:00
+ok TargetGenerationSeeds/AtSites 2027-01-02T07:12:43+08:00
+ok TargetGenerationSeeds/Differentiate 2027-01-02T07:12:47+08:00
+ok TargetGenerationSeeds/Packed 2027-01-02T07:12:51+08:00
+ok TargetGenerationSeeds/Coverage 2027-01-02T07:12:55+08:00
+ok TargetGenerationSeeds/Monomials 2027-01-02T07:12:58+08:00
+ok TargetGenerationSeeds/Complement 2027-01-02T07:13:03+08:00
+ok TargetGenerationSeeds/Centered 2027-01-02T07:13:07+08:00
+ok TargetGenerationSeeds/Visible 2027-01-02T07:13:12+08:00
+ok TargetGenerationSeeds/Forward 2027-01-02T07:13:15+08:00
+ok TargetGenerationSeeds/Lift 2027-01-02T07:13:19+08:00
+ok TargetGenerationSeeds/Interior 2027-01-02T07:13:22+08:00
+ok TargetGenerationSeeds/Pairing 2027-01-02T07:13:26+08:00
+ok TargetGenerationSeeds/Projection 2027-01-02T07:13:30+08:00
+ok TargetGenerationSeeds/Equivalence 2027-01-02T07:13:34+08:00
+ok TargetGenerationSeeds/Seed 2027-01-02T07:13:39+08:00
+ok TargetGenerationSeeds/Spanning 2027-01-02T07:13:43+08:00
+ok TargetGenerationSeeds/Fitted 2027-01-02T07:13:47+08:00
+ok TargetGenerationSeeds/Orders 2027-01-02T07:13:52+08:00
+ok TargetGenerationSeeds/Rank 2027-01-02T07:13:56+08:00
+ok TargetGenerationSeeds/Roster 2027-01-02T07:14:00+08:00
+ok TargetGenerationSeeds/Compact 2027-01-02T07:14:04+08:00
+ok TargetGenerationSeeds/Many 2027-01-02T07:14:07+08:00
+ok TargetGenerationSeeds/Inner 2027-01-02T07:14:11+08:00
+ok TargetGenerationSeeds/Outer 2027-01-02T07:14:15+08:00
+ok TargetGenerationSeeds/Limits 2027-01-02T07:14:19+08:00
+ok TargetGenerationSeeds/FittedColumns 2027-01-02T07:14:23+08:00
+ok TargetGenerationSeeds/Groups 2027-01-02T07:14:28+08:00
+ok TargetGenerationSeeds/Offered 2027-01-02T07:14:33+08:00
+ok TargetGenerationSeeds/Compression 2027-01-02T07:14:37+08:00
+ok TargetGenerationSeeds/Completion 2027-01-02T07:14:42+08:00
+ok TargetGenerationSeeds/Fixed 2027-01-02T07:14:47+08:00
+ok TargetGenerationSeeds/LowRank 2027-01-02T07:14:52+08:00
+ok TargetGenerationSeeds/Readout 2027-01-02T07:14:56+08:00
+ok TargetGenerationSeeds/Root 2027-01-02T07:15:00+08:00
+ok CheckGenerationSeeds 2027-01-02T07:15:03+08:00
+byte-exact
+Cold verification finished 2027-01-02T07:15:05+08:00
+Independent process, leanchecker -v --fresh CheckGenerationSeeds
+replaying CheckGenerationSeeds with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 22:09.54
+Maximum resident set size (kbytes): 8914156
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T07:34:28+08:00
