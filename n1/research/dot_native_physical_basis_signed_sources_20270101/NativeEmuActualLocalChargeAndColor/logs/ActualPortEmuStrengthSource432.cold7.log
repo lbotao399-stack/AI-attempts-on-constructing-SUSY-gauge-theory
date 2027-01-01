@@ -1,0 +1,9 @@
+ActualPortEmuStrengthSource432.lean:36:17: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  simp only [h,̵i̵f̵_̵t̵r̵u̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortEmuScaleLinear432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuStrengthSource432' depends on axioms: [propext, Classical.choice, Quot.sound]

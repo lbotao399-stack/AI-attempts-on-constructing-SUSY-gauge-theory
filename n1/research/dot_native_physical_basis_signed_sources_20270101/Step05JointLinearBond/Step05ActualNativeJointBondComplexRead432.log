@@ -1,0 +1,10 @@
+Step05ActualNativeJointBondComplexRead432.lean:64:38: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵←̵p̵o̵w̵_̵m̵u̵l̵]̵[̲←̲ ̲p̲o̲w̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeJointBondComplexRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

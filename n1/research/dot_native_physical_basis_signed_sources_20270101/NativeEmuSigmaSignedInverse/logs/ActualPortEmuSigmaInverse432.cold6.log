@@ -1,0 +1,36 @@
+ActualPortEmuSigmaInverse432.lean:18:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortSigmaUpperSignedInverse432`:
+  [LinearOrder n]
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder n] [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortEmuSigmaInverse432.lean:24:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortSigmaUpperSignedKey432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortEmuSigmaInverse432.lean:35:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortSigmaLowerSignedInverse432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortEmuSigmaInverse432.lean:49:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortSigmaLowerSignedKey432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortEmuSigmaInverse432.lean:64:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortSigmaLowerSignedSite432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortSigmaUpperSignedInverse432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortSigmaUpperSignedKey432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortSigmaLowerSignedInverse432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortSigmaLowerSignedKey432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortSigmaLowerSignedSite432' depends on axioms: [propext, Classical.choice, Quot.sound]

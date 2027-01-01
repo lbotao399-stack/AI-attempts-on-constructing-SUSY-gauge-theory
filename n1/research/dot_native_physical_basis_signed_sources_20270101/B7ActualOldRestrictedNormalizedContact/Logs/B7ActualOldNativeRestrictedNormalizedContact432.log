@@ -1,0 +1,4 @@
+'B7ActualOldOriginalObsGauge.oldRestrictedADenominatorNe432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.oldRestrictedANormalizedContactZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

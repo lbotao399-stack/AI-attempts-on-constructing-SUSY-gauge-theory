@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "YM.Next.MULTISOURCE.Fibers": "b7115de26b6199a21f6b1d21646ae99c06fb988d19929d6121e2eb8cac4bb9d8",
+    "YM.RG.History": "73a576933d2d62c09a8330ef54460b8a01087a63976b9e640f1b75e2b7224599"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.Next.MULTISOURCE.Packs",
+  "objectSHA256": "93666a3d22483f72c00604e3bcd6b381d50eaa1c3ae49ba725b75c7ad53a6737",
+  "source": "YM/Next/MULTISOURCE/Packs.lean",
+  "sourceSHA256": "2c797bfe76d64ce2b16ae1fa2dbad2366629b7f4f82e99a4333c251de9b05a7b"
+}

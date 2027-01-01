@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "YM.CF.Reef.Aqua": "4922a46f29afe30cbe5b4970745d3cb9b029431baa7def3ab6a9f4d7a7cf909a",
+    "YM.Next.STATIONARY.Level.SliceGate": "4f0f6ce154152f5167448c35ed5c19d0e1e406f7aaeb17ada8d747eeaf78a124"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.CF.Reef.Tes",
+  "objectSHA256": "6b753109577488908999342562411673845013918ad7bf9ad8068679a38664a9",
+  "source": "YM/CF/Reef/Tes.lean",
+  "sourceSHA256": "ad957c668cec9225288d91672a8494a8a33f4130724fda494da8ac2a4e44b6de"
+}
