@@ -387,3 +387,20 @@ Chronological append-only verbatim record of all inline PDF annotations and auth
 - **Resolution:**
   1. Explained the entire proof step-by-step in chat (nearest-neighbour hopping $(H q_k(H^2))(x,y)=0$ for $\lvert x-y\rvert > 2k+1$, the off-diagonal norm reduction $\lVert(\operatorname{sgn} H)(x,y)\rVert \le \lVert H\rVert\sup_{z\in[1/2,169]}\lvert z^{-1/2}-q_k(z)\rvert$, both the elementary binomial expansion at $M=256$ yielding $\rho_0=\frac{511}{512}$ in `Paper.step02` and Bernstein's Chebyshev ellipse theorem, why the spectral gap $H^2\ge\frac{1}{2}>0$ is essential, and why fixed Dunford–Taylor contours $\Gamma_\pm\subset\{\pm\operatorname{Re} z>0\}$ around $[\sqrt{2/5},13]$ and $[-13,-\sqrt{2/5}]$ prove $C^\infty$ smoothness in the gauge links $U$).
   2. Fixed the `\norm[\big]` macro typo (`∥[∥]`) in Proposition 2.7's proof in [`chapters/sec02.tex`](chapters/sec02.tex), expanded the intermediate hopping/binomial/contour steps in situ, and created [`companions/04-exponential-locality-chebyshev-and-dunford-taylor.pdf`](companions/04-exponential-locality-chebyshev-and-dunford-taylor.pdf) (`Companion Note C04`) with bidirectional links and a Dunford–Taylor contour diagram.
+
+
+---
+
+## Round 11 — `2026-12-31 21:23 PST`
+
+**Location:** Section 2.3 (`Exact chiral symmetry and its anomaly`, Equation `(2.21)`), Page 16
+
+### Comment 11.1 — Unify $\gamma^\mu$ and $C$ in Equation `(2.21)` with `lbotao399-stack/my-knowledge` Weinberg–Srednicki conventions
+- **Selected excerpt:**
+  ```text
+  \gamma^0 = (0 -i; i 0) and \gamma^i = (0 \sigma_i; \sigma_i 0) the charge conjugation matrix is the real matrix
+  C = (\epsilon 0; 0 \epsilon), \epsilon = (0 1; -1 0); C^T = C^{-1} = -C, C\gamma^\mu = -(\gamma^\mu)^T C, C\gamma_5 = \gamma_5^T C. (2.21)
+  ```
+- **Verbatim user comment:**
+  > 捉。这和我的记号约定不一致。你看我github知识库。统一以那个为准
+- **Resolution:** Replaced the leftover non-Weinberg representation in Section 2.3 ([`chapters/sec02.tex`](chapters/sec02.tex), Eq. `(2.21)`) with the canonical Euclidean Weinberg–Srednicki representation established in [`lbotao399-stack/my-knowledge`](https://github.com/lbotao399-stack/my-knowledge) (`NOTATION.md`, `notes/20-weinberg-superspace.md`, `notes/20-spinors-twists.md`) and Appendix A (`\eqref{eq:app-gamma}`): in the four-spinor basis $\alpha = (a, \dot a)$ with $\varepsilon^{+-} = \varepsilon^{\dot+\dot-} = 1 = -\varepsilon_{+-} = -\varepsilon_{\dot+\dot-}$, $\sigma_E^\mu = (-\mathrm{i}\mathbf{1}_2, \boldsymbol{\sigma})$, and $\bar{\sigma}_E^{\mu\dot a b} = \varepsilon^{\dot a\dot c}\varepsilon^{bd}(\sigma_E^\mu)_{d\dot c} = (-\mathrm{i}\mathbf{1}_2, -\boldsymbol{\sigma})$, the Hermitian Euclidean Dirac matrices $\gamma^\mu = -\mathrm{i}\bigl(\begin{smallmatrix}0&\sigma_E^\mu\\\bar{\sigma}_E^\mu&0\end{smallmatrix}\bigr)$ evaluate to $\gamma^0 = -\bigl(\begin{smallmatrix}0&\mathbf{1}_2\\\mathbf{1}_2&0\end{smallmatrix}\bigr)$ and $\gamma^k = \bigl(\begin{smallmatrix}0&-\mathrm{i}\sigma_k\\\mathrm{i}\sigma_k&0\end{smallmatrix}\bigr)$ ($k=1,2,3$) with $\gamma_5 = \gamma^0\gamma^1\gamma^2\gamma^3 = \operatorname{diag}(\mathbf{1}_2, -\mathbf{1}_2)$, and the charge-conjugation matrix is $C = (C^{\alpha\beta}) = \operatorname{diag}(\varepsilon^{ab}, \varepsilon_{\dot a\dot b}) = \operatorname{diag}(\varepsilon, -\varepsilon)$ with $\varepsilon = \bigl(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\bigr)$. Verified all downstream identities across every chapter: $C^{\mathsf{T}} = C^{-1} = -C$, $(C\gamma^\mu)^{\mathsf{T}} = C\gamma^\mu \iff C\gamma^\mu = -(\gamma^\mu)^{\mathsf{T}}C$, $C\gamma_5 = \gamma_5^{\mathsf{T}}C$, $\mathcal{J} := -C\gamma_5 = \operatorname{diag}(-\varepsilon, -\varepsilon)$ real orthogonal with $\det\mathcal{J} = 1$, $\mathcal{J}C = C\mathcal{J}$, and $\mathcal{J}\overline{\gamma^\mu} = \gamma^\mu\mathcal{J}$ for all $\mu\in\{0,1,2,3\}$, plus simultaneous reality of $(\gamma^0, \gamma_5, C)$ used in Section 9.2 reflection positivity.

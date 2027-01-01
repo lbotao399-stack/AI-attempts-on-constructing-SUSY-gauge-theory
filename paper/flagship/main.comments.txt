@@ -336,3 +336,16 @@ Verbatim User Comment:
 Status / Action Summary:
 Addressed: explained the entire exponential-locality and Dunford-Taylor smoothness proof step-by-step in chat, fixed the \norm[\big] delimiter typo in Proposition 2.7's proof in chapters/sec02.tex while adding the explicit binomial M=256 (\rho_0 = 511/512) and contour steps, and authored Companion Note C04 (companions/04-exponential-locality-chebyshev-and-dunford-taylor.pdf) with bidirectional links.
 ================================================================================
+
+
+================================================================================
+[2026-12-31 21:23 PST]
+File: paper/flagship/main.pdf
+Location: Section 2.3 ("Exact chiral symmetry and its anomaly", Eq. (2.21)), Page 16
+Selected Excerpt:
+\gamma^0 = (0 -i; i 0) and \gamma^i = (0 \sigma_i; \sigma_i 0) the charge conjugation matrix is the real matrix C = (\epsilon 0; 0 \epsilon), \epsilon = (0 1; -1 0); C^T = C^{-1} = -C, C\gamma^\mu = -(\gamma^\mu)^T C, C\gamma_5 = \gamma_5^T C. (2.21)
+Verbatim User Comment:
+捉。这和我的记号约定不一致。你看我github知识库。统一以那个为准
+Status / Action Summary:
+Addressed: unified Section 2.3 Eq. (2.21) (chapters/sec02.tex) with the canonical Euclidean Weinberg-Srednicki conventions in lbotao399-stack/my-knowledge (NOTATION.md, notes/20-weinberg-superspace.md, notes/20-spinors-twists.md) and Appendix A (Eq. (A.1)): \gamma^\mu = -i(0, \sigma_E^\mu; \bar\sigma_E^\mu, 0) giving \gamma^0 = -(0, 1_2; 1_2, 0) and \gamma^k = (0, -i\sigma_k; i\sigma_k, 0) (k=1,2,3), \gamma_5 = \gamma^0\gamma^1\gamma^2\gamma^3 = diag(1_2, -1_2), and C = (C^{\alpha\beta}) = diag(\varepsilon^{ab}, \varepsilon_{\dot a\dot b}) = diag(\varepsilon, -\varepsilon) with \varepsilon = (0, 1; -1, 0), verifying all downstream identities (\mathcal J = -C\gamma_5 = diag(-\varepsilon, -\varepsilon), \mathcal J \overline{\gamma^\mu} = \gamma^\mu \mathcal J, Fock paired blocks in Section 3.3, and real (\gamma^0, \gamma_5, C) reflection positivity in Section 9.2).
+================================================================================
