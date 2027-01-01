@@ -1,0 +1,19 @@
+ActualOldUncutPhysicalMNActualPairsRetry432.lean:29:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldPhysicalMNFineModeRead432`:
+  hMn
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hMn in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldUncutPhysicalMNActualPairsRetry432.lean:48:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldPhysicalMNNoiseModeRead432`:
+  hMf
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hMf in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldPhysicalMNFinePair432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldPhysicalMNNoisePair432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldPhysicalMNComplementPair432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,2 @@
+'XuGap.ActualNativeSameLiftSeam851.sameLiftSeam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSameLiftSeam851.seamNorm' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,23 @@
+ActualHistoryHardTwoAliasBaseBound432.lean:16:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualHistoryHardTwoAliasBaseBound432.lean:20:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualHistoryHardTwoAliasBaseBound432.lean:26:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+ActualHistoryHardTwoAliasBaseBound432.lean:42:33: warning: This simp argument is unused:
+  Complex.div_natCast_re
+
+Hint: Omit it from the simp argument list.
+  simp [̵k̵,̵h̵i̵s̵t̵A̵l̵i̵a̵s̵M̵o̵m̵e̵n̵t̵u̵m̵,̵h̵j̵,̵C̵o̵m̵p̵l̵e̵x̵.̵d̵i̵v̵_̵n̵a̵t̵C̵a̵s̵t̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵r̵e̵]̵[̲k̲,̲ ̲h̲i̲s̲t̲A̲l̲i̲a̲s̲M̲o̲m̲e̲n̲t̲u̲m̲,̲ ̲h̲j̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲r̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualHardTwoRemainderUpper432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
