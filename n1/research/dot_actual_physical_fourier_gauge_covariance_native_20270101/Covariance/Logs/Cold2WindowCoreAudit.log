@@ -1,0 +1,10 @@
+'Step17Source.Occupied.Marked.actualOldOrdinaryMidpoint432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryMidpointWindow432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryNativeWindows432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryActiveBothEndpointsFar432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

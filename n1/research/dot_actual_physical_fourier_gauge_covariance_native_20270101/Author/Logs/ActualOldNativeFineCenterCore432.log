@@ -1,0 +1,3 @@
+'XuGap.ActualReplicaPlaquette851.siteCoordInjective' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualRepairCompatiblePair851.fineCenterCoord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairCompatiblePair851.fineCenterParent' depends on axioms: [propext, Classical.choice, Quot.sound]

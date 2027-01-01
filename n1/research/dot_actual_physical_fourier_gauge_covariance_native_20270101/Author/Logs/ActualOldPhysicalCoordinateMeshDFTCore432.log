@@ -1,0 +1,13 @@
+ActualOldPhysicalCoordinateMeshDFTCore432.lean:76:18: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualOldPhysicalCoordinateMeshDFTCore432.lean:96:12: warning: This simp argument is unused:
+  fun he => h ((actualPhysicalResidueEquiv432 N).injective he)
+
+Hint: Omit it from the simp argument list.
+  simp [h,̵f̵u̵n̵ ̵h̵e̵=̵>̵h̵ ̵(̵(̵a̵c̵t̵u̵a̵l̵P̵h̵y̵s̵i̵c̵a̵l̵R̵e̵s̵i̵d̵u̵e̵E̵q̵u̵i̵v̵4̵3̵2̵ ̵N̵)̵.̵i̵n̵j̵e̵c̵t̵i̵v̵e̵ ̵h̵e̵)̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualPhysicalDFTExactInversion432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
