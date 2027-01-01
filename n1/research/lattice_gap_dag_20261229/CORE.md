@@ -59,7 +59,7 @@ The 25 leaves one by one, grouped by subject. `FreeLimitLevel`, the same stateme
 
 | leaf | in words | place | what is missing |
 |---|---|---|---|
-| `Contact` | the notes remove contractions inside a field, `Final` does not; at a fixed period this changes no word in the cutoff limit; for labels in `D.G`. Since #2463 the number of derivatives may depend on the number of fields (`ContactIsLowerN`) | #1884 Theorem 3; #1910 Theorem 2 | the estimates marked there, for all dimensions, also at positive mass and on the torus with its period |
+| `Contact` | the notes remove contractions inside a field, `Final` does not; at a fixed period this changes no word in the cutoff limit; for labels in `D.G`. Since #2463 the number of derivatives may depend on the number of fields (`ContactIsLowerN`), and since #2844 the first period may depend on the weight of the labels | #1884 Theorem 3; #1910 Theorem 2 | the estimates marked there, for all dimensions, also at positive mass and on the torus with its period |
 
 ## 3. The fields: derivatives, field equations, rotations
 
