@@ -1,0 +1,353 @@
+{
+  "TargetLocalPairMass.Slot": [],
+  "TargetLocalPairMass.add_mass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.affine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.axis_form": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.ballSum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.ball_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.ball_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.ball_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.ball_upper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.charges": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.coarse_costs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.coloured": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.diagonal_energy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.endpoint_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.expand": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.expand_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.factors": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.finish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.hard": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.hard_inner": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.hard_outer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.hard_panel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.identity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.interior": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.joint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.joint_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.letter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.letter_nil": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.linear_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.marginal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.marginal_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.more": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.nil_exp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.ordered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.orientation_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.oriented": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.oriented_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.oriented_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.oriented_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.overlap_energy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.pencil": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.pencil_charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.pencil_conjugation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.pencil_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.positive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.pullback": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.quotient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.rawWindow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.rawWindow_mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.rawWindow_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.raw_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.raw_single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.raw_site": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.read_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.shiftedWindow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.slope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.slotMass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.slot_charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.slot_conjugation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.slot_diag": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.slot_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.soft": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.soft_range": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.total_marginal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.unshifted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.upper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.weight_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalPairMass.zero_mass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
