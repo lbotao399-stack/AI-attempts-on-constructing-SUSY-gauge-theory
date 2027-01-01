@@ -382,7 +382,7 @@ The adjoint links are real, so $T_\mu^T=T_\mu^\dagger$. Transposition fixes $u_\
 So $D_t^TC=CD_t$, and $(CD_t)^T=-D_t^TC=-CD_t$.
 \end{proof}
 
-Antisymmetry is what a Majorana fermion needs. Collect the $12n^4$ gluino components into a lower-indexed column $\lambda_I$ with composite index $I=(x,\alpha,A)$ (lowering $A$ with $\delta_{AB}$), paired with the antisymmetric upper bilinear form $(CD_t)^{IJ}$ (from $C=(C^{\alpha\beta})$ and $D_t=((D_t)_\gamma{}^\beta)$). The gluino weight is $\exp(\frac12\lambda^TCD\lambda)$ with $\lambda^TCD\lambda=\lambda_I(CD)^{IJ}\lambda_J$; the $\lambda_I$ anticommute, and $\int\dd\lambda$ is the Berezin integral: the linear functional that vanishes on polynomials of lower degree and takes a fixed constant on the top monomial of all $\lambda_I$. In terms of a classical gluino field normalized as in $\Scl$, the lattice variable is $\lambda=\ii g^{-1}(2a^3)^{1/2}\lambda_{\mathrm{cl}}$, so $\frac12\lambda^TCD\lambda=-\frac1{g^2}\sum_xa^4\,\frac12\bar\lambda_{\mathrm{cl}}\Dov\lambda_{\mathrm{cl}}$ with $\bar\lambda=\lambda^TC$.
+Antisymmetry is what a Majorana fermion needs. Collect the $12n^4$ gluino components into a lower-indexed column $\lambda_I$ with $I=(x,\alpha,A)$ (lowering $A$ with $\delta_{AB}$), paired with the antisymmetric upper form $(CD_t)^{IJ}$ (from $C=(C^{\alpha\beta})$ and $D_t=((D_t)_\gamma{}^\beta)$). The gluino weight is $\exp(\frac12\lambda^TCD\lambda)$ with $\lambda^TCD\lambda=\lambda_I(CD)^{IJ}\lambda_J$; the $\lambda_I$ anticommute, and $\int\dd\lambda$ is the Berezin integral: the linear functional vanishing on lower-degree polynomials and normalized on the top monomial of all $\lambda_I$. In terms of $\lambda_{\mathrm{cl}}$ normalized as in $\Scl$, $\lambda=\ii g^{-1}(2a^3)^{1/2}\lambda_{\mathrm{cl}}$, so $\frac12\lambda^TCD\lambda=-\frac1{g^2}\sum_xa^4\,\frac12\bar\lambda_{\mathrm{cl}}\Dov\lambda_{\mathrm{cl}}$ ($\bar\lambda=\lambda^TC$).
 
 For anticommuting sources $\eta^I$ (with $\eta^T\lambda=\eta^I\lambda_I$) we write the massless gluino generating functional as $\ee^{W(U;\eta)}$ (with $W(U;\eta)=\log\Pf(CD)-\frac12\eta^T(CD)^{-1}\eta$ where $D$ is invertible; when $D$ has zero modes, $\ee^{W(U;\eta)}$ denotes the Berezin polynomial directly):
 \begin{equation}\label{eq:lattice-source}
@@ -411,7 +411,7 @@ Since $\Tr\gamma_5=0$ and $\gamma_5\mathsf V\gamma_5=\mathsf V^\dagger$, $\gamma
 where $r$ is the number of positive eigenvalues of $H$.
 \end{proof}
 
-The first identity, for every insertion, and its infinitesimal form are checked in Lean (\lean{Paper/Step04.lean}{Paper.step04}, parts 2 and 3). On fields that vary slowly $\Gamma$ acts like $\gamma_5$. At the corners of momentum space that belong to the doublers $\Gamma=0$. The phase $\ee^{\ii\varphi\nu}$ is the axial anomaly: the integrand is invariant and the measure is not. A rotation is a symmetry of the full theory only if $\varphi\nu\in2\pi\Z$ for every gauge field that contributes. The next question is therefore which values $\nu$ takes.
+The first identity, for every insertion, and its infinitesimal form are checked in Lean (\lean{Paper/Step04.lean}{Paper.step04}, parts 2 and 3). On slowly varying fields $\Gamma$ acts like $\gamma_5$, whereas at the doubler corners of momentum space $\Gamma=0$. The phase $\ee^{\ii\varphi\nu}$ is the axial anomaly: the integrand is invariant and the measure is not. A rotation is a symmetry of the full theory only if $\varphi\nu\in2\pi\Z$ on every contributing gauge field. The next question is therefore which values $\nu$ takes.
 
 \subsection{The index is a multiple of four}\label{sec:lattice-index}
 
@@ -427,35 +427,43 @@ There is $\varepsilon_*\in(0,\frac1{120}]$ such that for every $n$ and every gau
 In particular $\nu\in4\Z$ on the whole support of the weight of Definition~\ref{def:weight}, for every $\beta$, every period and every lattice spacing.
 \end{theorem}
 
-The number $\varepsilon_*$ is constructed in the proof from the operators $H_\rho$ only, so there is no circle between the theorem and Definition~\ref{def:weight}. The second sentence follows from the first because the support is contained in the set of admissible fields, $\varepsilon_0=\varepsilon_*$.
+We now turn to the proof of Theorem~\ref{thm:index}, using an idea from topological $K$-theory. Over a four-manifold (such as $S^4=S^7/\SU(2)$, where $\pi_3(\mathrm U(8))=\Z$), unitary bundles of equal rank are isomorphic when their second Chern classes agree; by \eqref{eq:lattice-dynkin}, the $\SU(2)$-representations $\Ad\oplus5\cdot\mathbf 1$ and $4\cdot\mathbf 2$ share rank $8$ and Dynkin index $4$ (unlike $\Ad\oplus\mathbf 1$ and $2\cdot\mathbf 2$, whose indices $4\ne2$ disagree). Since the two representations are inequivalent, no constant matrix $K$ satisfies $K(\Ad g\oplus\mathbf 1_5)=g^{\oplus4}K$, yet a unitary clutching family $K_q$ exists depending on a unit reference vector $q=(q_0,q_1)$ in $\mathbf 2\oplus\mathbf 2=\C^2\oplus\C^2\cong\C^4$ ($\abs q=1$ defines $S^7\subset\C^2\oplus\C^2$) with $K_{gq}(\Ad g\oplus\mathbf 1_5)=g^{\oplus4}K_q$, comparing the two lattice Dirac operators once $q(x)\in S^7$ varies slowly under parallel transport. A single unit doublet in $\C^2$ ($S^3\cong\SU(2)$) has no global slowly varying choice in general, its $\pi_3(S^3)=\Z$ obstruction being the instanton charge itself. However, a pair of doublets $q=(q_0,q_1)\in\C^2\oplus\C^2$ does: its unit sphere is $S^7$ (the quaternionic Hopf bundle $\SU(2)\to S^7\to S^4$), which has enough room to extend any map from the boundary of a four-dimensional cell.
 
-The idea is this. $\Ad\oplus5\cdot\mathbf 1$ and $4\cdot\mathbf 2$ both have dimension eight, and by \eqref{eq:lattice-dynkin} they have the same index density. If there were a matrix $K$ with $K\,(\Ad g\oplus1)=(g\oplus g\oplus g\oplus g)\,K$ for all $g$, the two operators $H$ would be unitarily equivalent and the theorem would follow by counting. The representations are inequivalent, so no constant $K$ exists. But a $K$ exists that depends on a reference vector $q$ and satisfies $K_{gq}\,(\Ad g\oplus1)=(g\oplus g\oplus g\oplus g)\,K_q$. It can be used if a reference vector $q(x)$ can be chosen at each site such that $q$ is almost constant under parallel transport. A single doublet of unit vectors has no such choice in general, since the obstruction is the topological charge itself. A pair of doublets does. Its unit sphere is $S^7$, and there is enough room in $S^7$ to fill in any map from the boundary of a four-dimensional cell.
-
-\paragraph{The clutching map.} For $q=(q_0,q_1)\in\C^2\oplus\C^2$ and $g\in\SU(2)$ let $gq=(gq_0,gq_1)$. To each doublet we associate the matrix
+\paragraph{The clutching map in doublet spinor indices.} Write fundamental $\SU(2)$ doublet spinors with upper indices $i,j,k\in\{1,2\}$ and invariant tensor $\varepsilon^{ij}$ ($\varepsilon^{12}=1=-\varepsilon_{12}$). Under $g=(g^i{}_j)\in\SU(2)$, each doublet $q_c=(q_c^i)\in\C^2$ ($c=0,1$) transforms by $(gq_c)^i=g^i{}_jq_c^j$, and pseudoreality $\varepsilon^{ij}\overline{g^j{}_l}=g^i{}_k\varepsilon^{kl}$ ($\det g=1$) makes $\tilde q_c^i:=-\varepsilon^{ij}\overline{q_c^j}=\bigl(-\overline{q_c^2},\,\overline{q_c^1}\bigr)^T$ transform identically: $(\widetilde{gq_c})^i=g^i{}_k\tilde q_c^k$. Placing the two doublet columns $r\in\{1,2\}$ side by side defines $P_c(q)=\bigl((P_c(q))^i{}_r\bigr)$:
 \[
-P_c=\begin{pmatrix}q_{c1}&-\bar q_{c2}\\q_{c2}&\bar q_{c1}\end{pmatrix}\qquad(c=0,1),\qquad P_c^\dagger P_c=P_cP_c^\dagger=\abs{q_c}^2 .
+(P_c(q))^i{}_r:=\bigl(\,q_c^i\ \ \tilde q_c^i\,\bigr)=\begin{pmatrix}q_c^1&-\overline{q_c^2}\\q_c^2&\overline{q_c^1}\end{pmatrix},\quad
+P_c(q)^\dagger P_c(q)=\abs{q_c}^2\mathbf 1_2=P_c(q)P_c(q)^\dagger,\quad
+P_c(gq)=g\,P_c(q),
 \]
-Its second column is again a doublet, so $q\mapsto gq$ changes $P_c$ into $gP_c$. On pairs $(v,w)$ of complex $2\times2$ matrices consider the two representations
+meaning $(P_c(gq))^i{}_r=g^i{}_j(P_c(q))^j{}_r$ (left multiplication of the $2\times2$ matrix $P_c(q)$ by $g$, with $P_c(gq)^\dagger=P_c(q)^\dagger g^{-1}$). For $v=(v^i{}_j)$ with doublet indices and $w=(w^r{}_s)$ ($r,s\in\{1,2\}$) with singlet multiplicity indices, define on pairs of $2\times2$ matrices:
 \begin{equation}\label{eq:lattice-tworeps}
-\rho_1(g)(v,w)=(gvg^{-1},w),\qquad\rho_2(g)(v,w)=(gv,wg^{-1}).
+\rho_1(g)(v,w)=(gvg^{-1},w),\qquad\rho_2(g)(u,\tilde u)=(gu,\tilde ug^{-1}).
 \end{equation}
-In $\rho_1$ the traceless part of $v$ is the adjoint, and the trace of $v$ and the four entries of $w$ are invariant: $\rho_1\cong\Ad\oplus5\cdot\mathbf 1$. In $\rho_2$ the two columns of $v$ are doublets. The two rows of $w$ transform with the complex conjugate of the doublet, which is equivalent to the doublet: $\rho_2\cong4\cdot\mathbf 2$.
+In $\rho_1$, $(gvg^{-1})^i{}_j=g^i{}_kv^k{}_l(g^{-1})^l{}_j$ splits into traceless $\Ad$ and trace $v^i{}_i$, while $w^r{}_s$ are four singlets ($\rho_1\cong\Ad\oplus5\cdot\mathbf 1$); in $\rho_2$, the columns $u^i{}_s$ transform in $\mathbf 2$ and rows $\tilde u^r{}_j$ in $\bar{\mathbf 2}\cong\mathbf 2$ ($\rho_2\cong4\cdot\mathbf 2$).
 
 \begin{lemma}\label{lattice:clutch}
-The map $K_q(v,w)=(vP_1+P_0w,\;-P_0^\dagger v+wP_1^\dagger)$ satisfies
+Contracting doublet indices $i,j$ with singlet indices $r,s$ via $(P_c(q))^i{}_r$, the map $K_q(v,w):=\bigl(vP_1(q)+P_0(q)w,\;-P_0(q)^\dagger v+wP_1(q)^\dagger\bigr)$, where $(K_q(v,w))_1{}^i{}_s=v^i{}_j(P_1(q))^j{}_s+(P_0(q))^i{}_rw^r{}_s$ and $(K_q(v,w))_2{}^r{}_j=-(P_0(q)^\dagger)^r{}_iv^i{}_j+w^r{}_s(P_1(q)^\dagger)^s{}_j$, satisfies
 \begin{equation}\label{eq:lattice-clutch}
 K_{gq}\,\rho_1(g)=\rho_2(g)\,K_q\qquad(g\in\SU(2)).
 \end{equation}
-For the scalar product $\Tr v^\dagger v'+\Tr w^\dagger w'$ it is $\abs q$ times a unitary map. In particular $\norm{K_q-K_{q'}}=\abs{q-q'}$.
+For the scalar product $\Tr v^\dagger v'+\Tr w^\dagger w'$ it is $\abs q$ times a unitary map; in particular $\norm{K_q-K_{q'}}=\abs{q-q'}$.
 \end{lemma}
 \begin{proof}
-The left side of \eqref{eq:lattice-clutch} maps $(v,w)$ to
+Using $P_c(gq)=gP_c(q)$ and $P_c(gq)^\dagger=P_c(q)^\dagger g^{-1}$ cancels $g^{-1}g=\mathbf 1_2$ on the contracted doublet index:
+\begin{align*}
+K_{gq}\bigl(\rho_1(g)(v,w)\bigr)
+&=\bigl(gvg^{-1}gP_1(q)+gP_0(q)w,\;-P_0(q)^\dagger g^{-1}gvg^{-1}+wP_1(q)^\dagger g^{-1}\bigr)\\
+&=\bigl(g(vP_1(q)+P_0(q)w),\;(-P_0(q)^\dagger v+wP_1(q)^\dagger)g^{-1}\bigr)=\rho_2(g)\,K_q(v,w).
+\end{align*}
+Expanding the norm squared via $P_c^\dagger P_c=\abs{q_c}^2\mathbf 1_2=P_cP_c^\dagger$ and $\Tr(P_1^\dagger v^\dagger P_0w)=\Tr(v^\dagger P_0wP_1^\dagger)$ gives
 \[
-\bigl(gvg^{-1}gP_1+gP_0w,\;-P_0^\dagger g^{-1}gvg^{-1}+wP_1^\dagger g^{-1}\bigr)=\bigl(g(vP_1+P_0w),\;(-P_0^\dagger v+wP_1^\dagger)g^{-1}\bigr),
+\norm{(K_q(v,w))_1}^2+\norm{(K_q(v,w))_2}^2
+=\bigl(\abs{q_1}^2+\abs{q_0}^2\bigr)\norm v^2+\bigl(\abs{q_0}^2+\abs{q_1}^2\bigr)\norm w^2
+=\abs q^2\bigl(\norm v^2+\norm w^2\bigr),
 \]
-which is the right side. In the sum of the squares of the two components the mixed terms are $2\re\Tr(P_1^\dagger v^\dagger P_0w)-2\re\Tr(v^\dagger P_0wP_1^\dagger)=0$. The remaining terms are $(\abs{q_0}^2+\abs{q_1}^2)(\norm v^2+\norm w^2)$. Since $K_q$ is linear in $q$ over the real numbers, $K_q-K_{q'}=K_{q-q'}$.
+and real linearity $K_q-K_{q'}=K_{q-q'}$ yields $\norm{K_q-K_{q'}}=\abs{q-q'}$.
 \end{proof}
-The Lean form of \eqref{eq:lattice-clutch} is \lean{YM/CF/Index/Clutch.lean}{YM.CF.Index.Section.clutch_turn}. In topological terms, $\SU(2)$ acts freely on $S^7$ with quotient $S^4$, the quaternionic Hopf fibration. The two representations define vector bundles of rank eight over $S^4$. Such bundles are classified by the homotopy class of the clutching function $S^3\to\mathrm U(8)$ on the equator, that is by the second Chern number, $\pi_3(\mathrm U(8))=\Z$. The factor $4$ in \eqref{eq:lattice-dynkin} says that the two numbers agree, and $K$ is an explicit isomorphism. For $\Ad\oplus1$ and $2\cdot\mathbf 2$ there is none.
+The Lean form of \eqref{eq:lattice-clutch} is \lean{YM/CF/Index/Clutch.lean}{YM.CF.Index.Section.clutch_turn}.
 
 \paragraph{The slowly varying section.} We first show that maps into $S^7$ extend over cells, with control of the derivative.
 
@@ -579,7 +587,7 @@ is positive.
 \end{proof}
 The statements on the Pfaffian are part of the Lean theorem \lean{Paper/Step03.lean}{Paper.step03}, which also contains the positivity of the partition function for gauge links on a lattice of half the spacing.
 
-The set of admissible gauge fields may have several components, distinguished for example by $\nu$. The homotopy moves $t$ at a fixed gauge field and never has to pass from one component to another.
+The set of admissible gauge fields may have several components, distinguished for example by $\nu$. The homotopy moves $t$ at fixed $U$ without passing between components.
 
 \subsection{Expectation values and exact identities}\label{sec:lattice-exact}
 

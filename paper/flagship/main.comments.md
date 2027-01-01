@@ -425,3 +425,61 @@ Chronological append-only verbatim record of all inline PDF annotations and auth
 - **Resolution:**
   1. Dropped the unneeded homotopy parameter $t$ from Eq. `(2.22)` (noting in Definition 2.4 that $D_t = t + (1 - t)D$ is used solely in Section 2.5 to fix the sign $\operatorname{Pf}(C D) \ge 0$ by homotopy from $D_1 = \mathbf{1}$ to $D_0 = D$) and replaced $\mathcal{G}_t(U;\eta)$ / $\mathcal{G}_0(U;\eta)$ in Eqs. `(2.22)`–`(2.23)` by $\mathrm{e}^{W(U;\eta)} = \int\mathrm{d}\lambda\,\exp(\frac{1}{2}\lambda^{\mathsf{T}} C D\lambda + \eta^{\mathsf{T}}\lambda)$ (with $W(U;\eta) = \log\operatorname{Pf}(C D) - \frac{1}{2}\eta^{\mathsf{T}}(C D)^{-1}\eta$ when $D$ is invertible, and $\mathrm{e}^{W(U;\eta)}$ standing directly for the Berezin polynomial where $D$ has zero modes), so Lüscher's axial identity reads $\mathrm{e}^{W(U;\,(\mathrm{e}^{\mathrm{i}\varphi\Gamma})^{\mathsf{T}}\eta)} = \mathrm{e}^{\mathrm{i}\varphi\nu}\,\mathrm{e}^{W(U;\eta)}$.
   2. Documented in Section 2.4 (`Consequence.`) and Section 15 (`Uniqueness`)—and proved step-by-step in chat—that unlike pure Yang–Mills theory (where $\theta \neq 0$ causes a complex-measure sign problem), our exact-chiral overlap construction **constructs the continuum limit for all $\theta \in (-\pi, \pi]$ simultaneously**: on the admissible lattice, $\nu_{\mathbf{2}}(U) = \frac{1}{4}\nu(U) \in \mathbb{Z}$ is an exact integer topological charge (Theorem 2.10), $\mathcal{Z}_{\ell,N}^{(\theta)} = \mathcal{Z}_{\ell,N}^{(0)} > 0$ is strictly $\theta$-independent because $\operatorname{Pf}(C D) = 0$ whenever $\nu \neq 0$, and inserting $\mathrm{e}^{\mathrm{i}\theta\nu_{\mathbf{2}}(U)} = \mathrm{e}^{\mathrm{i}\frac{\theta}{4}\nu(U)}$ is absorbed **identically at every finite lattice spacing** by Lüscher's chiral rotation $\varphi = \frac{\theta}{4}$ (Eq. `(2.23)` and Theorem 6.1(a)), preserving reflection positivity, Poincaré invariance, $e = 0$, and the supercharge algebra while rotating chiral phases by $\mathrm{e}^{\mathrm{i}\frac{\theta}{4} q}$ (with $\theta \mapsto \theta + 2\pi$ permuting the two $\mathbb{Z}_4/\mathbb{Z}_2$ chiral sectors).
+
+
+---
+
+## Round 13 — `2026-12-31 22:04 PST`
+
+**Location:** Section 2.4 (`The index is a multiple of four`, right after Theorem 2.10 through Lemma 2.11), Pages 17–18 (`6` inline comments)
+
+### Comment 13.1 — Remove defensive `"no circle between the theorem and Definition 2.1"` remark
+- **Selected excerpt:**
+  ```text
+  The number \varepsilon_* is constructed in the proof from the operators H_\rho only, so there is no circle
+  between the theorem and Definition 2.1.
+  ```
+- **Verbatim user comment:**
+  > 有点泄露，这句话无所谓，还是别了
+- **Resolution:** Deleted the defensive meta-commentary paragraph completely.
+
+### Comment 13.2 — Open the proof strategy explicitly via topological $K$-theory
+- **Selected excerpt:**
+  ```text
+  The idea is this
+  ```
+- **Verbatim user comment:**
+  > 应该说now we start to prove it：We can use the idea related to K theory:
+- **Resolution:** Opened directly after Theorem 2.10 with `"We now turn to the proof of Theorem 2.10, using an idea from topological K-theory"` and stated the $K$-theoretic rank-and-$c_2$ bundle comparison up front ($\operatorname{Ad}\oplus 5\cdot\mathbf{1}$ vs. $4\cdot\mathbf{2}$ both having rank $8$ and matching Dynkin index $4 = 4\cdot 1$).
+
+### Comment 13.3 — Specify the vector space of the reference vector $q$
+- **Selected excerpt:**
+  ```text
+  a reference vector q
+  ```
+- **Verbatim user comment:**
+  > 在什么vectorspace
+- **Resolution:** Specified immediately on first entry that $q = (q_0, q_1)$ lies in the two-doublet representation space $\mathbf{2}\oplus\mathbf{2} = \mathbb{C}^2\oplus\mathbb{C}^2 \cong \mathbb{C}^4$ (with unit norm $\lvert q\rvert = 1$ defining the unit seven-sphere $S^7 \subset \mathbb{C}^2\oplus\mathbb{C}^2$).
+
+### Comment 13.4 — Add explicit contrast transition `"However, a pair of doublets..."`
+- **Selected excerpt:**
+  ```text
+  A p
+  ```
+- **Verbatim user comment:**
+  > However, A.
+- **Resolution:** Rewrote the transition contrasting the obstructed single doublet ($S^3 \subset \mathbb{C}^2$, $\pi_3(S^3)=\mathbb{Z}$) with two doublets as `"However, a pair of doublets q = (q_0, q_1) \in \mathbb{C}^2\oplus\mathbb{C}^2 does: its unit sphere is S^7..."`.
+
+### Comment 13.5 & Comment 13.6 — Clarify $P_c(gq) = g P_c(q)$ and write the clutching map in explicit $\operatorname{SU}(2)$ doublet spinor index notation
+- **Selected excerpts:**
+  ```text
+  so q \mapsto gq changes P_c into g P_c
+  ```
+  ```text
+  gq_1).
+  ```
+- **Verbatim user comments:**
+  > what do you mena by g P_c
+  >
+  > 如果可能，我建议你保留指标，用spinor的记号写，起码我们还熟悉一点。
+- **Resolution:** Rewrote `The clutching map in doublet spinor indices.` and **Lemma 2.11** using typed two-component $\operatorname{SU}(2)$ doublet spinor indices $i, j, k \in \{1, 2\}$ (with $\varepsilon^{12} = 1 = -\varepsilon_{12}$) paired cleanly against singlet multiplicity indices $r, s \in \{1, 2\}$: for $q_c = (q_c^i) \in \mathbb{C}^2$ transforming as $(g q_c)^i = g^i{}_j q_c^j$, $\operatorname{SU}(2)$ pseudoreality $\varepsilon^{ij}\overline{g^j{}_l} = g^i{}_k\varepsilon^{kl}$ makes the charge-conjugated column $\tilde{q}_c^i := -\varepsilon^{ij}\overline{q_c^j} = (-\overline{q_c^2}, \overline{q_c^1})^{\mathsf{T}}$ transform with the same left factor $(\widetilde{g q_c})^i = g^i{}_k \tilde{q}_c^k$, so the $2\times 2$ matrix $(P_c(q))^i{}_r := (q_c^i\ \tilde{q}_c^i)$ satisfies $(P_c(gq))^i{}_r = g^i{}_j(P_c(q))^j{}_r$, i.e. $P_c(gq) = g\,P_c(q)$ (left multiplication of the $2\times 2$ matrix $P_c(q)$ by $g \in \operatorname{SU}(2)$), and every index contraction in $(K_q(v,w))_1{}^i{}_s = v^i{}_j(P_1(q))^j{}_s + (P_0(q))^i{}_r w^r{}_s$ and $(K_q(v,w))_2{}^r{}_j = -(P_0(q)^\dagger)^r{}_i v^i{}_j + w^r{}_s(P_1(q)^\dagger)^s{}_j$ pairs upper and lower doublet/singlet indices manifestly.

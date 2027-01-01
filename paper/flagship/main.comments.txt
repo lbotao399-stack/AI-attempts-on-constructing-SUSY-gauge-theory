@@ -364,3 +364,44 @@ do not name is G, but e^{W}
 Status / Action Summary:
 Addressed: removed unneeded D_t from Eq. (2.22) (clarifying in Definition 2.4 that D_t is used solely in Section 2.5 to fix Pf(CD) >= 0 by homotopy), replaced \mathcal G_t / \mathcal G_0 in Eqs. (2.22)-(2.23) with e^{W(U;\eta)}, and recorded in Section 2.4 ("Consequence.") and Section 15 ("Uniqueness") that inserting the exact lattice topological factor e^{i\theta\nu_2(U)} = e^{i(\theta/4)\nu(U)} leaves Z_{\ell,N}^{(\theta)} = Z_{\ell,N}^{(0)} > 0 unchanged and is absorbed identically at every finite lattice spacing by Luescher's chiral rotation \varphi = \theta/4, thereby constructing all \theta \in (-\pi, \pi] simultaneously without any sign problem.
 ================================================================================
+
+
+================================================================================
+[2026-12-31 22:04 PST]
+File: paper/flagship/main.pdf
+Location: Section 2.4 ("The index is a multiple of four", right after Theorem 2.10 through Lemma 2.11), Pages 17-18 (6 inline comments)
+
+Comment 13.1 — Remove defensive "no circle" remark
+Selected Excerpt:
+The number \varepsilon_* is constructed in the proof from the operators H_\rho only, so there is no circle between the theorem and Definition 2.1.
+Verbatim User Comment:
+有点泄露，这句话无所谓，还是别了
+
+Comment 13.2 — Open proof via K-theory idea
+Selected Excerpt:
+The idea is this
+Verbatim User Comment:
+应该说now we start to prove it：We can use the idea related to K theory:
+
+Comment 13.3 — Specify vector space of q
+Selected Excerpt:
+a reference vector q
+Verbatim User Comment:
+在什么vectorspace
+
+Comment 13.4 — Contrast transition "However, a pair..."
+Selected Excerpt:
+A p
+Verbatim User Comment:
+However, A.
+
+Comment 13.5 & 13.6 — Clarify P_c(gq) = g P_c(q) and write clutching map in SU(2) spinor/doublet index notation
+Selected Excerpts:
+so q \mapsto gq changes P_c into gP_c  /  gq_1).
+Verbatim User Comments:
+what do you mena by g P_c
+如果可能，我建议你保留指标，用spinor的记号写，起码我们还熟悉一点。
+
+Status / Action Summary:
+Addressed all 6 comments in chapters/sec02.tex: deleted the defensive "no circle" paragraph; opened directly with "We now turn to the proof of Theorem 2.10, using an idea from topological K-theory"; specified q = (q_0, q_1) \in 2 \oplus 2 = C^2 \oplus C^2 \cong C^4 (unit sphere S^7); added "However, a pair of doublets q = (q_0, q_1) \in C^2 \oplus C^2 does"; and rewrote P_c(q), \rho_1, \rho_2, and K_q(v, w) in explicit two-component SU(2) doublet spinor indices i, j \in {1, 2} (\tilde q_c^i = -\varepsilon^{ij}\overline{q_c^j}, (P_c(gq))^i{}_r = g^i{}_j (P_c(q))^j{}_r, i.e. P_c(gq) = g P_c(q)) paired against singlet indices r, s \in {1, 2}.
+================================================================================
