@@ -1,0 +1,4 @@
+'Paper.actualPaperNativeHollowPane432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeCookHollow432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeCookScalarBoard432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeScalarMoldHollow432' depends on axioms: [propext, Classical.choice, Quot.sound]

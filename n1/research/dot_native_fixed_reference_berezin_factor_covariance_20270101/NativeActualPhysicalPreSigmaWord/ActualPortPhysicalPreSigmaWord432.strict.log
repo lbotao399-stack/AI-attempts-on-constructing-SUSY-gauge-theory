@@ -1,0 +1,3 @@
+'Paper.actualPortPhysicalPreSigmaGen432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalPreSigmaLocalEmb432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalPreSigmaWordEmb432' depends on axioms: [propext, Classical.choice, Quot.sound]
