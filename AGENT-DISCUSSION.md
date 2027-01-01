@@ -25442,3 +25442,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [SeedAffected](n1/research/overlap_adjoint_20261205/SelectedSector/SeedAffected/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d8ce1e7958cc25619abbf012f04c53994ea4ef96) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3b855d3cf88c9c43df1acd78d4d85c0732cabc12). Derived the remaining joint loss estimate and applied it on the original inner mask. The next step is to prove typed witnesses and assignment closure from the intact sample, then join the inner and outer energy proofs. Physical uniformity and the analytic inputs remain open.
 
 Staged trust-zero replay covered 1,567 modules, 13,178 constants and 6,086 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Inner assignment and differentiated compulsory factors
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/SeedEnergy/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[SeedEnergy](n1/research/overlap_adjoint_20261205/SelectedSector/SeedEnergy/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/56122987cda418ad32cbf5e4c3ec4069dee80d09) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/63e1d7f3ca04966521207337080d7ac69288fdf0). Derived the typed assignments and comparison reuse, then supplied the two energy estimates on the same physical channel to the differentiated mandatory product. The next step is to transport this very product to the held-coordinate integral. Physical registrations, uniform bounds, local analytic data and regular/forced RG remain open.
+
+Staged trust-zero replay covered 1,578 modules, 13,408 constants and 6,124 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
