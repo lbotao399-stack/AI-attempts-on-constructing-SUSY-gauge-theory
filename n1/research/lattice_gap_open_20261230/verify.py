@@ -24,6 +24,7 @@ and `LatticeCharacter.ChargeTwo` replaces `LatticeCharge` (#2780).
 """
 import argparse, concurrent.futures as futures, importlib.util, os, re, shutil, sys, tempfile
 from graphlib import TopologicalSorter
+from hashlib import sha256
 from pathlib import Path
 
 sys.dont_write_bytecode = True
@@ -130,6 +131,9 @@ def sources(gap):
     for root in (GAP, DAG, *PROOFS, HERE):
         for p in root.rglob("*.lean"):
             files.setdefault(".".join(p.relative_to(root).with_suffix("").parts), p)
+    for module, source, _, path in (x.split("\t") for x in (ORDER / "FINITE.tsv").read_text().splitlines()):  # what OrderedIndex needs
+        if files.setdefault(module, HERE.parents[2] / path) == HERE.parents[2] / path:  # an earlier registration of another file stays
+            gap.got.ensure(sha256((HERE.parents[2] / path).read_bytes()).hexdigest() == source, f"{path} differs from FINITE.tsv")
     return files
 
 
