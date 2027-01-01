@@ -1,0 +1,21 @@
+ActualPortOriginalReflectedPhysicalPairCutFiber432.lean:21:33: warning: Variable name `k` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortOriginalReflectedPhysicalPairCutFiber432.lean:21:63: warning: Variable name `hU` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortOriginalReflectedPhysicalPairCutFiber432.lean:22:27: warning: Variable name `hR` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortOriginalReflectedPhysicalPairCutFiber432.lean:24:7: warning: Variable name `hZ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Paper.actualPortOriginalReflectedPhysicalPairCutFiber432' depends on axioms: [propext, Classical.choice, Quot.sound]
