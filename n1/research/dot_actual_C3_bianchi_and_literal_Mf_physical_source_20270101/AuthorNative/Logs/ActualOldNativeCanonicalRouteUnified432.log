@@ -1,0 +1,14 @@
+ActualOldNativeCanonicalRouteUnified432.lean:45:51: warning: This simp argument is unused:
+  Int.cast_add
+
+Hint: Omit it from the simp argument list.
+  simp [̵y̵,̵a̵c̵t̵u̵a̵l̵A̵0̵N̵a̵t̵i̵v̵e̵S̵t̵a̵t̵i̵o̵n̵a̵r̵y̵C̵o̵a̵r̵s̵e̵S̵h̵i̵f̵t̵4̵3̵2̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵a̵d̵d̵]̵[̲y̲,̲ ̲a̲c̲t̲u̲a̲l̲A̲0̲N̲a̲t̲i̲v̲e̲S̲t̲a̲t̲i̲o̲n̲a̲r̲y̲C̲o̲a̲r̲s̲e̲S̲h̲i̲f̲t̲4̲3̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeCanonicalRouteUnified432.lean:84:89: warning: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp [Finset.sum_add_distrib, ̲← ̲Finset.mul_sum, ̲actualOrdinaryEllCoverLength432,̵n̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

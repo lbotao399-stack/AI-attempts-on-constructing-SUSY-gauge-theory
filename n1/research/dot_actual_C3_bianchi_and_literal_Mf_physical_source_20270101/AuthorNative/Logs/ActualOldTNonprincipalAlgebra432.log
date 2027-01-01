@@ -1,0 +1,10 @@
+ActualOldTNonprincipalAlgebra432.lean:12:90: warning: This simp argument is unused:
+  star_mul'
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵s̵t̵a̵r̵_̵m̵u̵l̵'̵]̵[̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualTNonprincipalFormStar432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

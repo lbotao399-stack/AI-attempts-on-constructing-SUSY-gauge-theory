@@ -1,0 +1,9 @@
+'Step17Source.Occupied.HardTwo.actualComparisonContractMulOfZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualComparisonContractSymbolOfOrthogonal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualComparisonWholeSymbolOrthogonalAppend432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

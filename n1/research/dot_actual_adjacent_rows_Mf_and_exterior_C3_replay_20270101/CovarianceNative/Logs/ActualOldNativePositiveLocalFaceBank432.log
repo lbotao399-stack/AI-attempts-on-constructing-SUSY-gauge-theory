@@ -1,0 +1,6 @@
+'Step17Source.Occupied.Marked.actualOldNativePositiveLocalFaceBankRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativePositiveLocalFaceBankCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

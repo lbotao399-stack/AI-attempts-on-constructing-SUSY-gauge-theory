@@ -1,0 +1,10 @@
+ActualHistoryExteriorTopAnalyticZero432.lean:28:33: warning: This simp argument is unused:
+  Function.update_eq_self
+
+Hint: Omit it from the simp argument list.
+  simp [f,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵u̵p̵d̵a̵t̵e̵_̵e̵q̵_̵s̵e̵l̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualHistoryExteriorTopAnalyticZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

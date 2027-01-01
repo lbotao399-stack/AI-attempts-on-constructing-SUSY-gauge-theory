@@ -1,0 +1,10 @@
+# Native actual OLD bare literal ell weighted cover and positive J dual supplement 14
+
+Lean4.32 strict trust zero. All printed roots standard3. The actual literal old physical Fourier coefficient of ell (the actual original uncut same-level coefficient, not arbitrary coefficient) has common before-L cap C exp[-w/2 times its true integer lift length] and full absolute Fourier summability; actual weighted exp[w/4 length] cover retains genuine summable geometric bound C times true four-axis mass. No period count or separate fit. Real ordinary reversal of actual old regular H is even and real diagonal, actual modified inverse and H conjugate at −p using exact d2 reversal and true unit inverse. Actual literal positive ell contour conjugates by t↦1−t on real compact physical box with actual positive row interval, so analytic J dual J(-p)^T = Hermitian J(p)^* (direct real and ell). Actual row choices, current stage hA, and κ band retained. No T alias reality or C3/Mf/Mn/N full bank or selected proof. Retry variant with explicit f only, do not import both failed/old drafts.
+
+| Module | source SHA256 | olean SHA256 | log SHA256 |
+|---|---|---|---|
+| ActualOldUniformEllCoverRetry432 | 280a46ccd1335ce2b64e156aba562e746480404a6519b90af77c4918ad363eb8 | a7348799d3ca33b8e08b9510bcd192dbae38929e079191a34a3c9d86461147fb | 5ce78edd5699ddbcb568cfb18fd978ccbb8e9208d8f401a2a515515cfc9ba33b |
+| ActualOldUniformEllWeightedCover432 | 5bea6c525a01e199eee8d26e1e40f69db46ec11ca07ef150f191cabe01389c76 | 2e2e9c07305cd8c009a1d23b74be94a77e6629750e093af93161d1f93a7ba698 | 2a92482ad7d855800cbb5ded4e68ef71f2b86b3b77818264e6db00fc40db69c3 |
+| ActualOldModifiedReality432 | ab0358d69a8f4b58d17fbe9706b1eaccf39ac287f4c26c7f6c18adbfcd5426b4 | 9e17ff0bd6cd7bdaa9155c8b0e3e7b15e082cdac22beeffbc3a8af6cb82c4361 | 7e4fac5bce7cdc77a1bfd0e43b62789bbfdf12caa3073c634ed8d488be3d4755 |
+| ActualOldEllRealityJDual432 | c281ac80d52514b29e679780e9455e41b1b2a1a58858180cb5076332d5e49cc3 | da7b0f2435288916e9d516bbee0ce6e0082be569a0d8b879b9d7fe3cb1e82fbc | 223a87c4d4793f2b8cd1022a6a9c61c6db26cff81077cb3fbc4fa2e03238cea7 |

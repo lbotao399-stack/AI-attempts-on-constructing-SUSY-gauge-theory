@@ -1,0 +1,10 @@
+# PR2651 part4 addendum 12: actual common ambient ratio observer and exact pointwise restriction
+
+U13 exact native source and note narrow mathematical ACCEPT Jan 1 01:27 by direct read. Original actual full ambient covariance on same fixed w, rows, positive C, true β/y normalization (packet203 exact actualUsedMarginalFromFullWindows and actualUsedUnusedEquiv). Literal used/unused finite product coordinate split (even empty) preserves Lebesgue by product rectangles, actual complex Schur marginal and true absolute integrability; same physical Sat and original Used T⊆Sat complete full observer before unused integration, no independent density. hRaw replaced by actual pointwise full signed product and Fubini. Exact original nested endpoint subtype exponent preserves full ordered arbitrary list, repeated endpoint product, actual full A/O/j and comparison g; Sat exponent only genuine complete label image, hWeight exact original one scalar split and hOmitted (pointwise ratio-free observer equality) still true source receipts. Nonempty fixed image connectivity by union and actual one-ticket insertion equality, not bare mean equality. Actual full original guard/population, complete same physical Sat/dependencies, all original absolute integrability and cofinal rooted sum still required. Native tactics unreplayed, no score. All .
+
+- ActualOldRatioFullAmbientObserverIntegral432.lean SHA256 33d01b00bc2f2b52309f2d51a76a157e1cb46d58d3d77cfb11279007a1f48ea8
+- ActualOldRatioCommonSaturatedObserverRaw432.lean SHA256 eb6f08b1bb92d769fca8ee7fd14af2dd854d47975a17b39f69d11d64d1264d8a
+- ActualOldRatioSaturatedEndpointExponent432.lean SHA256 6631c24eac99fc02d903c29ee01fe2149eedfbf231c4e05dc7a02aa0bd097929
+- ActualOldRatioOriginalSaturatedPointwiseObserver432.lean SHA256 09751313a3f0d677339620a8996a3dc509862200c49dda0e9e622d31ea442cec
+- ActualOldRatioNonemptyFiberInsertionConnectivity432.lean SHA256 0e31625cc7475e9316313817771757d7c994662138322a308be79d69fa95f1a8
+- PR2651-actual-old-ratio-common-saturated-full-ambient-observer-source-jan01.md SHA256 40a5773d93e0ada4ec14e40029c1d292f1713b3f63cbabd35f05c3fb3e701804

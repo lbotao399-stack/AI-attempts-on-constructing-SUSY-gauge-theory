@@ -1,0 +1,16 @@
+ActualOldNativeInjectiveLocalLift432.lean:42:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeIntCastInjectiveSmall432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeInjectiveLocalLift432.lean:107:27: warning: This simp argument is unused:
+  Ne.symm hj
+
+Hint: Omit it from the simp argument list.
+  simp [signedNet,h̵j̵,̵N̵e̵.̵s̵y̵m̵m̵ hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeShortLiftEdge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

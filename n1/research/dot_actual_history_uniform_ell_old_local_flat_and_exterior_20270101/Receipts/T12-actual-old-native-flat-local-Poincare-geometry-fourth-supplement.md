@@ -1,0 +1,49 @@
+# Actual old physical local Poincare geometry fourth native supplement
+
+Independent Lean 4.32 trust-zero replay. Exact original source definitions and theorem statements, with tactic/explicit argument corrections and geometry-only core split. Original same-lift signed-square edits give exactly the stored positive curl, reverse orientation negates and same axis vanishes. One actual positive physical face bank then supplies the local prefix cap. The actual centered old forest zero, local axial potential, native original rootedBond gradient and read formula derive both internal and crossing curl-energy pointwise estimates. Crossing depends on original finite pair/connector table normalization and physical endpoints, and retains finite actual local lift/read memberships. No standalone flat Poincare inequality is assumed, but the actual measured flat row registration, local geometric population, complete positive row assembly and curved measured comparison are separate. This does not assert full selected law or all-depth gate.
+
+```
+2fdd5a33807c05b62b643e28c97eecccd094bd4b6e19062732728ed51415d0d2  imports/ActualFirstNativeLinearPathEditGap432.lean
+b99fe79192cfa35b4fe8b4f1e4d764f783fa7bcf74e7afa437cdc1912debe1e7  imports/ActualFirstNativeLinearPathEditGap432.olean
+a55128296017b16c988d60d500a6242e26384bff48dd358839187af20b6b7035  logs/ActualFirstNativeLinearPathEditGap432.log
+```
+```
+24942797d222619780f83bf953e81977524fa00593d08d5b13fff52d02959d52  imports/ActualFirstLocalSameLiftLinearGap432.lean
+c9631fc303b9d35606e866ec721090eb231aa4d4ab856f2a8925087e8b904022  imports/ActualFirstLocalSameLiftLinearGap432.olean
+92900df331370545e93787bcf9fcd94a65f6a1c790c23d0fcdbe56c97b5cfbf0  logs/ActualFirstLocalSameLiftLinearGap432.log
+```
+```
+a384255aa998b203e70b21906cc4de59a792e26f62049c232cda810dd8ac7098  imports/ActualFirstRootedBondLinearBound432.lean
+97e5eba289fe7d73acce2c66e82fe11cd5ab51675d502604afbf576ef5c02083  imports/ActualFirstRootedBondLinearBound432.olean
+02d307856371c38f65cd8a6ba47ee6e30cbd29f8d8d0c3c935648c0d4629c7e2  logs/ActualFirstRootedBondLinearBound432.log
+```
+```
+5097d6daf4b3582603bf6f4648ca6ee46f11e705fb682d68096e5c9775639340  imports/ActualOldLocalPatchAxialResidual432.lean
+0e2e47b9377c2271b349af96e3cf23c7b30690fc65572a5530a168618691a17f  imports/ActualOldLocalPatchAxialResidual432.olean
+03c1af3a26c2ac0ab29c7b2f492ea39ae93b085eccf2cb8bd091368763b6854b  logs/ActualOldLocalPatchAxialResidual432.log
+```
+```
+e6d3c2466a5fb9166f5a621dcfd2d2c22238082a2655e4c490a2bd79552085d1  imports/ActualOldLocalTreeRootedGapCore432.lean
+b36beb4836c39ed8328ced7ea7a23e9d35983aec49d67af605f907fa70fc8d8b  imports/ActualOldLocalTreeRootedGapCore432.olean
+49ed10579ddcc8116599499e979f261201e5eb235efe50d35b4b6d17614eebd2  logs/ActualOldLocalTreeRootedGapCore432.log
+```
+```
+8d632e6a20fa4cfcab3a165382826a642f673f7d917a3cf23ee8dd98313598e1  imports/ActualOldLocalPhysicalCurlCap432.lean
+f9cf2d6662b66692db3bd4878c8c0b2c24b63793a1ab9c299530c0ec41129e5e  imports/ActualOldLocalPhysicalCurlCap432.olean
+6aff93e567cfda2ea691a37e80c28ad563d6ea1fc3138dfffa728ba0b3b1f89b  logs/ActualOldLocalPhysicalCurlCap432.log
+```
+```
+96239a6d5c5c1336d13f7df38ce935a11a79ecc608f00302f36eee86bbe0a216  imports/ActualOldLocalTreeCrossingRootedBond432.lean
+a60a75249811d379fc561f0dd1ff08c7705d60053c9781e305e0e5a205e4991a  imports/ActualOldLocalTreeCrossingRootedBond432.olean
+bff835f5822618b222d267a668c61a776d214e1a3c537991cc3fdd1ef4d54eb6  logs/ActualOldLocalTreeCrossingRootedBond432.log
+```
+```
+78ccadd5ad27bd5fabf5579040cca93151808d5ae8747594e62e75d070902b43  imports/ActualOldLocalInternalCurlEnergyBound432.lean
+a11d2f69c1b557f14c88a0f408d12bbce7a1269c69cba8adec9164f8a0f37746  imports/ActualOldLocalInternalCurlEnergyBound432.olean
+d57c6e21ee4bb8fa912600fb82ef92e5eba80452885fa197497ac4cc5b54a79c  logs/ActualOldLocalInternalCurlEnergyBound432.log
+```
+```
+11205b0d595bec73c29bec31b3fabfa071c4ad1348ee62d0ae7b673d80943163  imports/ActualOldLocalCrossingCurlEnergyBound432.lean
+242674a19e617ef8191dd2a3b2f2fe2058bb4543216c75a996e8a3b3dc563c6e  imports/ActualOldLocalCrossingCurlEnergyBound432.olean
+4628adb6ca3ce82a20ad0a27166a154b50cb030a52b58c8158becf45cad0fb06  logs/ActualOldLocalCrossingCurlEnergyBound432.log
+```

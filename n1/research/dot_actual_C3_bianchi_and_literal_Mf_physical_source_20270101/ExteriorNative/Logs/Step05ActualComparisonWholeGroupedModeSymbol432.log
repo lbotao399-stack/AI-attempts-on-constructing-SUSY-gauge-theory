@@ -1,0 +1,10 @@
+restore-native/step05-lane/imports/Step05ActualComparisonWholeGroupedModeSymbol432.lean:92:29: warning: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵g̵r̵o̵u̵p̵e̵d̵R̵a̵w̵S̵i̵g̵n̵,̵a̵,̵r̵,̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵]̵[̲g̲r̲o̲u̲p̲e̲d̲R̲a̲w̲S̲i̲g̲n̲,̲ ̲a̲,̲ ̲r̲,̲ ̲s̲m̲u̲l̲_̲s̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualComparisonWholeGroupedModeSymbol432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

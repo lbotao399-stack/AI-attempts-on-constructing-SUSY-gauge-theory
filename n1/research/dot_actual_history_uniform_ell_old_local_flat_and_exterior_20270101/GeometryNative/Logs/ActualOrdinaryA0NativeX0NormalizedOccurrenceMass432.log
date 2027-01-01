@@ -1,0 +1,45 @@
+ActualOrdinaryA0NativeX0NormalizedOccurrenceMass432.lean:16:39: warning: Variable name `π` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOrdinaryA0NativeX0NormalizedOccurrenceMass432.lean:39:41: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [̵A̵c̵t̵u̵a̵l̵S̵t̵a̵t̵i̵o̵n̵a̵r̵y̵R̵e̵c̵t̵P̵o̵i̵n̵t̵4̵3̵2̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵h̵p̵,̵n̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲A̲c̲t̲u̲a̲l̲S̲t̲a̲t̲i̲o̲n̲a̲r̲y̲R̲e̲c̲t̲P̲o̲i̲n̲t̲4̲3̲2̲,̲ ̲h̲p̲,̲ ̲n̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryA0NativeX0NormalizedOccurrenceMass432.lean:39:61: warning: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵A̵c̵t̵u̵a̵l̵S̵t̵a̵t̵i̵o̵n̵a̵r̵y̵R̵e̵c̵t̵P̵o̵i̵n̵t̵4̵3̵2̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵h̵p̵,̵n̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲A̲c̲t̲u̲a̲l̲S̲t̲a̲t̲i̲o̲n̲a̲r̲y̲R̲e̲c̲t̲P̲o̲i̲n̲t̲4̲3̲2̲,̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲c̲a̲r̲d̲_̲f̲u̲n̲,̲ ̲h̲p̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryA0NativeX0NormalizedOccurrenceMass432.lean:76:50: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [̵A̵c̵t̵u̵a̵l̵A̵0̵N̵a̵t̵i̵v̵e̵S̵t̵a̵t̵i̵o̵n̵a̵r̵y̵D̵r̵a̵w̵4̵3̵2̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵n̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵←̵p̵o̵w̵_̵m̵u̵l̵]̵[̲A̲c̲t̲u̲a̲l̲A̲0̲N̲a̲t̲i̲v̲e̲S̲t̲a̲t̲i̲o̲n̲a̲r̲y̲D̲r̲a̲w̲4̲3̲2̲,̲ ̲n̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲,̲ ̲←̲ ̲p̲o̲w̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryA0NativeX0NormalizedOccurrenceMass432.lean:76:67: warning: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵A̵c̵t̵u̵a̵l̵A̵0̵N̵a̵t̵i̵v̵e̵S̵t̵a̵t̵i̵o̵n̵a̵r̵y̵D̵r̵a̵w̵4̵3̵2̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵n̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵←̵p̵o̵w̵_̵m̵u̵l̵]̵[̲A̲c̲t̲u̲a̲l̲A̲0̲N̲a̲t̲i̲v̲e̲S̲t̲a̲t̲i̲o̲n̲a̲r̲y̲D̲r̲a̲w̲4̲3̲2̲,̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲c̲a̲r̲d̲_̲f̲u̲n̲,̲ ̲←̲ ̲p̲o̲w̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualA0NativeRectPairNormalizedRowMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualA0NativeX0MeanNormalizedRowBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualA0NativeX0CenteredNormalizedRowBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualA0NativeX0CenteredNormalizedColumnBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
