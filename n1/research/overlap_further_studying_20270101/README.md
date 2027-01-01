@@ -70,6 +70,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Scalar current images](scalar-flux.md) gives conditional ranks three and five for the two individual and joint chiral contractions through six on the physical quotient by derivatives. The small singular value of the top test is comparable to the independent cubic charge coefficient. [Checks](test_np_scalar_flux.py) include all colors and spin weights.
 
+* [Translation descent](translation-square.md) gives a second physical test for lifting weight four, using $p_1,p_2$ and products of the mass and its descendants with $X$ and its descendants. The two-form obstruction satisfies $\Delta=lu-kp$ under the physical expansion hypotheses. [Tests](test_np_translation_square.py) check cuts and signs.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
