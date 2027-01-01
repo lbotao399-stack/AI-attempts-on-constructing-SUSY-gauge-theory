@@ -2691,6 +2691,15 @@ open ChargeLimit.Physical
 #check ChargeLimit.FiniteScreen.translation_step
 #check ChargeLimit.FiniteScreen.joint
 #check ChargeLimit.FiniteScreen.prediction
+#check ChargeLimit.VectorLoop.FiniteDet.normalized
+#check ChargeLimit.VectorLoop.FiniteDet.jacobi
+#check ChargeLimit.VectorLoop.FiniteDet.loop
+#check ChargeLimit.VectorLoop.FiniteDet.routed
+#check ChargeLimit.VectorLoop.FiniteDet.wrap
+#check ChargeLimit.VectorLoop.FiniteDet.propagators
+#check ChargeLimit.VectorLoop.FiniteDet.weight
+#check ChargeLimit.VectorLoop.FiniteDet.finite
+#check ChargeLimit.VectorLoop.FiniteDet.trace_eq
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5365,6 +5374,15 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.FiniteScreen.translation_step
 #print axioms ChargeLimit.FiniteScreen.joint
 #print axioms ChargeLimit.FiniteScreen.prediction
+#print axioms ChargeLimit.VectorLoop.FiniteDet.normalized
+#print axioms ChargeLimit.VectorLoop.FiniteDet.jacobi
+#print axioms ChargeLimit.VectorLoop.FiniteDet.loop
+#print axioms ChargeLimit.VectorLoop.FiniteDet.routed
+#print axioms ChargeLimit.VectorLoop.FiniteDet.wrap
+#print axioms ChargeLimit.VectorLoop.FiniteDet.propagators
+#print axioms ChargeLimit.VectorLoop.FiniteDet.weight
+#print axioms ChargeLimit.VectorLoop.FiniteDet.finite
+#print axioms ChargeLimit.VectorLoop.FiniteDet.trace_eq
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6691,5 +6709,14 @@ run_cmd do
   checkInput env `ChargeLimit.FiniteScreen.translation_step true
   checkInput env `ChargeLimit.FiniteScreen.joint true
   checkInput env `ChargeLimit.FiniteScreen.prediction true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.normalized true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.jacobi true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.loop true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.routed true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.wrap true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.propagators true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.weight true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.finite true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.trace_eq true
 
 end ChargeLimitAudit

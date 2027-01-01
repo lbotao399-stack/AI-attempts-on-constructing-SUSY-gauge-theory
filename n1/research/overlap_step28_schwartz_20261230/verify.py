@@ -1252,6 +1252,15 @@ INPUTS = (
     "ChargeLimit.FiniteScreen.translation_step",
     "ChargeLimit.FiniteScreen.joint",
     "ChargeLimit.FiniteScreen.prediction",
+    "ChargeLimit.VectorLoop.FiniteDet.normalized",
+    "ChargeLimit.VectorLoop.FiniteDet.jacobi",
+    "ChargeLimit.VectorLoop.FiniteDet.loop",
+    "ChargeLimit.VectorLoop.FiniteDet.routed",
+    "ChargeLimit.VectorLoop.FiniteDet.wrap",
+    "ChargeLimit.VectorLoop.FiniteDet.propagators",
+    "ChargeLimit.VectorLoop.FiniteDet.weight",
+    "ChargeLimit.VectorLoop.FiniteDet.finite",
+    "ChargeLimit.VectorLoop.FiniteDet.trace_eq",
 )
 
 
