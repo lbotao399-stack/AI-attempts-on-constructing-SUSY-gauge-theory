@@ -2101,6 +2101,12 @@ open ChargeLimit.Physical
 #check ChargeLimit.Chart.Bounds.Modulus.displacement
 #check ChargeLimit.Chart.Bounds.Modulus.differential
 #check ChargeLimit.Chart.Bounds.cubic
+#check ChargeLimit.Chart.Coordinates.parametrize
+#check ChargeLimit.Chart.Coordinates.total_small
+#check ChargeLimit.Gibbs.schur_estimate
+#check ChargeLimit.Gibbs.relative
+#check ChargeLimit.Gibbs.ray_error
+#check ChargeLimit.Gibbs.varying
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4185,6 +4191,12 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Chart.Bounds.Modulus.displacement
 #print axioms ChargeLimit.Chart.Bounds.Modulus.differential
 #print axioms ChargeLimit.Chart.Bounds.cubic
+#print axioms ChargeLimit.Chart.Coordinates.parametrize
+#print axioms ChargeLimit.Chart.Coordinates.total_small
+#print axioms ChargeLimit.Gibbs.schur_estimate
+#print axioms ChargeLimit.Gibbs.relative
+#print axioms ChargeLimit.Gibbs.ray_error
+#print axioms ChargeLimit.Gibbs.varying
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5064,5 +5076,9 @@ run_cmd do
   checkInput env `ChargeLimit.Chart.Bounds.Modulus true
   checkInput env `ChargeLimit.Chart.Bounds.amplitude true
   checkInput env `ChargeLimit.Chart.Bounds.cubic true
+  checkInput env `ChargeLimit.Chart.Coordinates.vector true
+  checkInput env `ChargeLimit.Gibbs.schur_estimate true
+  checkInput env `ChargeLimit.Gibbs.relative true
+  checkInput env `ChargeLimit.Gibbs.varying true
 
 end ChargeLimitAudit

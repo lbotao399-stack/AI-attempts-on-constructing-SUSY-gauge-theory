@@ -1,6 +1,6 @@
 # Integrated cost versus the global classical minimum
 
-[Construction](CONSTRUCTION.md) · [Haar estimates](GIBBS.md) · [Stationary extrema](GLOBALGAP.md) · [Fixed-period limits](GAUGERATE.md) · [Verification](VERIFY.md)
+[Construction](CONSTRUCTION.md) · [Varying period](JOINT.md) · [Haar estimates](GIBBS.md) · [Stationary extrema](GLOBALGAP.md) · [Fixed-period limits](GAUGERATE.md) · [Verification](VERIFY.md)
 
 Let $M(V)=\sum_e\|V_e-1\|_{\rm op}^2$, let $D_\beta$ be the actual
 conditional Wilson density, and let $S_{\min}(V)$ be the global minimum

@@ -833,6 +833,10 @@ INPUTS = (
     "ChargeLimit.Chart.Bounds.Modulus",
     "ChargeLimit.Chart.Bounds.amplitude",
     "ChargeLimit.Chart.Bounds.cubic",
+    "ChargeLimit.Chart.Coordinates.vector",
+    "ChargeLimit.Gibbs.schur_estimate",
+    "ChargeLimit.Gibbs.relative",
+    "ChargeLimit.Gibbs.varying",
 )
 
 

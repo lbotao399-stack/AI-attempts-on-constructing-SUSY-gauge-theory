@@ -1,6 +1,6 @@
 # Quantitative Schur expansion of the nonlinear stationary branch
 
-[Construction](CONSTRUCTION.md) · [Stationarity](STATIONARY.md) · [Linear response](GREEN.md) · [Reduced action](STATIONVALUE.md) · [Global extrema](GLOBALGAP.md) · [Verification](VERIFY.md)
+[Construction](CONSTRUCTION.md) · [Varying period](JOINT.md) · [Stationarity](STATIONARY.md) · [Linear response](GREEN.md) · [Reduced action](STATIONVALUE.md) · [Global extrema](GLOBALGAP.md) · [Verification](VERIFY.md)
 
 ## A volume-independent estimate in a supremum ball
 
