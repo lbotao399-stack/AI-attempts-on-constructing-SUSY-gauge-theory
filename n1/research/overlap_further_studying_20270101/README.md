@@ -136,6 +136,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Vacuum ranks](vacuum-ranks.md) isolates the three low arrows by ordinary unvaried vacuum measurements without high-spin decomposition or a charge normalization. [Rational code](vacuum_ranks.py) computes exact quotient ranks and bounds finite threshold counts with supplied errors. [Tests](test_np_vacuum_ranks.py) use synthetic data.
 
+* [Gaussian windows](window-floor.md) gives the physical local reconstruction and derivative bounds from the selected row data. [Variable reads](adaptive-read.md) sums marked ratios, held scores and distinct rare events even on overlapping marginal lists of one history. [Tests](test_np_windows.py) check ordered mixed derivatives and principal compressions.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
