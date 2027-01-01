@@ -1,0 +1,48 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T07:26:22+08:00
+Input commit e5bd5fe044de1478b89da7b9450c23746e3e726d
+Formal assembly 42f7a7c53f36b457914ee117de7a1a465633b998
+1420 upstream sources and verified object files, all direct dependency lists checked
+23 new modules, 1 import and query file, two separate output directories
+39 theorems and 12 definitions
+51 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 446a75c3cb807974faaf15f468e3ab46a9e6e592d9b23ee70ff6a5b67e3d6419
+1fcbb5b633148c4be49fb22ac4704b59d2216358f2ca6d0bd6a7d4a0f011b6b3 MODULES.sha256
+5e4361d42983c82b19087f104a7ec82be1118c3f2cc24b832efade5cba58895f declarations.tsv
+1ef806793e0423a87254d16fb06e5a427617aa618d9803363dd30c8fc422ecbc upstream.tsv
+e9278f8a130b15867356fc0cc0853191b45ad51eccae4a86f1737639c63391da outputs.sha256
+40dcd46c143d3170c5ebc44ffb18eb97f45af3f33bb6663df31091800748a2ad upstream-objects.sha256
+123e10e5d932aa75287460fc7e18760bddcc150bca47f139280a7d94629d82b2 axioms.json
+f773f9ccdb99a997b77c80b7db89cfa7ebe77f6f491b4e56f0c60147d0f38186 verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetGenerationPolynomials/Native 2027-01-02T07:26:27+08:00
+ok TargetGenerationPolynomials/Matrices 2027-01-02T07:26:31+08:00
+ok TargetGenerationPolynomials/Transfer 2027-01-02T07:26:34+08:00
+ok TargetGenerationPolynomials/Ordered 2027-01-02T07:26:38+08:00
+ok TargetGenerationPolynomials/Symmetry 2027-01-02T07:26:42+08:00
+ok TargetGenerationPolynomials/Insert 2027-01-02T07:26:45+08:00
+ok TargetGenerationPolynomials/TwoSides 2027-01-02T07:26:48+08:00
+ok TargetGenerationPolynomials/FutureForm 2027-01-02T07:26:51+08:00
+ok TargetGenerationPolynomials/Constant 2027-01-02T07:26:54+08:00
+ok TargetGenerationPolynomials/Factor 2027-01-02T07:26:57+08:00
+ok TargetGenerationPolynomials/Families 2027-01-02T07:27:01+08:00
+ok TargetGenerationPolynomials/Classes 2027-01-02T07:27:04+08:00
+ok TargetGenerationPolynomials/Equivalence 2027-01-02T07:27:07+08:00
+ok TargetGenerationPolynomials/LowRows 2027-01-02T07:27:12+08:00
+ok TargetGenerationPolynomials/Generation 2027-01-02T07:27:16+08:00
+ok TargetGenerationPolynomials/Physical 2027-01-02T07:27:22+08:00
+ok TargetGenerationPolynomials/OrderedSum 2027-01-02T07:27:25+08:00
+ok TargetGenerationPolynomials/Scalar 2027-01-02T07:27:28+08:00
+ok TargetGenerationPolynomials/Bounds 2027-01-02T07:27:31+08:00
+ok TargetGenerationPolynomials/OneSum 2027-01-02T07:27:34+08:00
+ok TargetGenerationPolynomials/Positive 2027-01-02T07:27:38+08:00
+ok TargetGenerationPolynomials/Trace 2027-01-02T07:27:41+08:00
+ok TargetGenerationPolynomials/Root 2027-01-02T07:27:46+08:00
+ok CheckGenerationPolynomials 2027-01-02T07:27:48+08:00
+byte-exact
+Cold verification finished 2027-01-02T07:27:50+08:00
+Independent process, leanchecker -v --fresh CheckGenerationPolynomials
+replaying CheckGenerationPolynomials with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 22:40.79
+Maximum resident set size (kbytes): 8915744
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T07:48:52+08:00
