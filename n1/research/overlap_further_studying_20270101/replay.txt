@@ -72,3 +72,7 @@ primitive joint rank, test terms 11 11
 primitive terms 24 326 48
 secondary summands 0 16/15 -1/15 0
 secondary leading Cartan coefficient, pairing -60 1
+
+Pure coefficient argument
+trace Casimir 4, separated allocations through 3, fibre identity through 4 PASS
+pure left input, connected component counts through 20 PASS
