@@ -1,0 +1,1 @@
+Literal target physical real-color spinJ across every lattice site: cc J=J, Jᵀ=−J, J²=−I. Exact native spin matrices, actual jump and finite Kronecker entries, no arbitrary quaternionic structure. One strict standard3 root. This and actual HᵀJ=JH supply the genuine antiunitary data; per-eigenspace paired list still separate.

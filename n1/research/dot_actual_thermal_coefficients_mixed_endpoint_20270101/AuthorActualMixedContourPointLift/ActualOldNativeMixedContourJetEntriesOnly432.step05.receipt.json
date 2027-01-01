@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "ActualOldNativePhysicalContourJetCover432": "9b4bb251eeed51d2ab5240f31d75ae875a1605512177073514cab8704c682462"
+  },
+  "exit": 0,
+  "logSHA256": "b839255d0abdc49f8fbe0618c68beae3d6f8058bcba6e9263882ce8cb53400fe",
+  "module": "ActualOldNativeMixedContourJetEntriesOnly432",
+  "objectSHA256": "b175782e60e1d465280c5a9b354ba8b04c7e3a7db47a41c68d828f42c8e0e85e",
+  "sourceSHA256": "45a49b8e8e0c587dd954c9afa68f6a2684deb01b13aae1203bb71989e62db82e",
+  "wallSeconds": 141.71510261199728
+}

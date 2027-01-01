@@ -1,0 +1,130 @@
+ActualPortCenteredPreMassScale432.lean:21:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortCenteredPreMassAdd432`:
+  [Fintype n]
+  [LinearOrder n]
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [LinearOrder n] [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortCenteredPreMassScale432.lean:26:20: warning: This simp argument is unused:
+  neg_sub
+
+Hint: Omit it from the simp argument list.
+  simp [̵n̵e̵g̵_̵s̵u̵b̵,̵s̵u̵b̵_̵e̵q̵_̵a̵d̵d̵_̵n̵e̵g̵,̵a̵d̵d̵_̵s̵m̵u̵l̵,̵n̵e̵g̵_̵s̵m̵u̵l̵,̵o̵n̵e̵_̵s̵m̵u̵l̵]̵[̲s̲u̲b̲_̲e̲q̲_̲a̲d̲d̲_̲n̲e̲g̲,̲ ̲a̲d̲d̲_̲s̲m̲u̲l̲,̲ ̲n̲e̲g̲_̲s̲m̲u̲l̲,̲ ̲o̲n̲e̲_̲s̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortCenteredPreMassScale432.lean:26:71: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualPortCenteredPreMassScale432.lean:28:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortCenteredPreScaleTranspose432`:
+  [Fintype n]
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortCenteredPreMassScale432.lean:32:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortCenteredPreScaleDet432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortCenteredPreMassScale432.lean:54:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortCenteredPreScaleSource432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortCenteredPreMassScale432.lean:70:8: warning: This simp argument is unused:
+  Matrix.mulVec
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵A̵u̵x̵F̵i̵r̵s̵t̵L̵i̵n̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵C̵e̵n̵t̵e̵r̵e̵d̵P̵r̵e̵S̵c̵a̵l̵e̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵t̵o̵L̵i̵n̵'̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵V̵e̵c̵,̵F̵i̵n̵t̵y̵p̵e̵.̵s̵u̵m̵_̵s̵u̵m̵_̵t̵y̵p̵e̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵a̵b̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵s̵h̵o̵w̵ ̵b̵*̵a̵=̵1̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲A̲u̲x̲F̲i̲r̲s̲t̲L̲i̲n̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲C̲e̲n̲t̲e̲r̲e̲d̲P̲r̲e̲S̲c̲a̲l̲e̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲o̲L̲i̲n̲'̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲s̲u̲m̲_̲s̲u̲m̲_̲t̲y̲p̲e̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲a̲b̲,̲ ̲P̲i̲.̲s̲i̲n̲g̲l̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲h̲o̲w̲ ̲b̲ ̲*̲ ̲a̲ ̲=̲ ̲1̲ by rw [̵m̵u̵l̵_̵c̵o̵m̵m̵,̵h̵a̵b̵]̵]̵[̲m̲u̲l̲_̲c̲o̲m̲m̲,̲ ̲h̲a̲b̲]̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortCenteredPreMassScale432.lean:70:22: warning: This simp argument is unused:
+  Fintype.sum_sum_type
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵A̵u̵x̵F̵i̵r̵s̵t̵L̵i̵n̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵C̵e̵n̵t̵e̵r̵e̵d̵P̵r̵e̵S̵c̵a̵l̵e̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵t̵o̵L̵i̵n̵'̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵V̵e̵c̵,̵F̵i̵n̵t̵y̵p̵e̵.̵s̵u̵m̵_̵s̵u̵m̵_̵t̵y̵p̵e̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵a̵b̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵s̵h̵o̵w̵ ̵b̵*̵a̵=̵1̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲A̲u̲x̲F̲i̲r̲s̲t̲L̲i̲n̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲C̲e̲n̲t̲e̲r̲e̲d̲P̲r̲e̲S̲c̲a̲l̲e̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲o̲L̲i̲n̲'̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲V̲e̲c̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲a̲b̲,̲ ̲P̲i̲.̲s̲i̲n̲g̲l̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲h̲o̲w̲ ̲b̲ ̲*̲ ̲a̲ ̲=̲ ̲1̲ by rw [̵m̵u̵l̵_̵c̵o̵m̵m̵,̵h̵a̵b̵]̵]̵[̲m̲u̲l̲_̲c̲o̲m̲m̲,̲ ̲h̲a̲b̲]̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortCenteredPreMassScale432.lean:70:78: warning: This simp argument is unused:
+  hab
+
+Hint: Omit it from the simp argument list.
+  simp [actualPortAuxFirstLin432, ̲actualPortCenteredPreScale432, ̲Matrix.toLin'_apply,
+          Matrix.mulVec, ̲Fintype.sum_sum_type, ̲Matrix.smul_apply, ̲Matrix.one_apply,h̵a̵b̵,̵ ̲Pi.single_apply,
+          mul_assoc, ̲show b̵*̵b̲ ̲*̲ ̲a ̲= ̲1 by rw [mul_comm, ̲hab]]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortCenteredPreMassScale432.lean:71:8: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵A̵u̵x̵F̵i̵r̵s̵t̵L̵i̵n̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵C̵e̵n̵t̵e̵r̵e̵d̵P̵r̵e̵S̵c̵a̵l̵e̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵t̵o̵L̵i̵n̵'̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵V̵e̵c̵,̵F̵i̵n̵t̵y̵p̵e̵.̵s̵u̵m̵_̵s̵u̵m̵_̵t̵y̵p̵e̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵a̵b̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵s̵h̵o̵w̵ ̵b̵*̵a̵=̵1̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲A̲u̲x̲F̲i̲r̲s̲t̲L̲i̲n̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲C̲e̲n̲t̲e̲r̲e̲d̲P̲r̲e̲S̲c̲a̲l̲e̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲o̲L̲i̲n̲'̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲V̲e̲c̲,̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲s̲u̲m̲_̲s̲u̲m̲_̲t̲y̲p̲e̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲a̲b̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲P̲i̲.̲s̲i̲n̲g̲l̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲s̲h̲o̲w̲ ̲b̲ ̲*̲ ̲a̲ ̲=̲ ̲1̲ by rw [̵m̵u̵l̵_̵c̵o̵m̵m̵,̵h̵a̵b̵]̵]̵[̲m̲u̲l̲_̲c̲o̲m̲m̲,̲ ̲h̲a̲b̲]̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortCenteredPreMassScale432.lean:74:8: warning: This simp argument is unused:
+  Matrix.mulVec
+
+Hint: Omit it from the simp argument list.
+  simp [actualPortAuxFirstLin432, ̲actualPortCenteredPreScale432, ̲Matrix.toLin'_apply,
+          M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵V̵e̵c̵,̵Fintype.sum_sum_type, ̲Matrix.smul_apply, ̲Matrix.one_apply, ̲Pi.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortCenteredPreMassScale432.lean:74:22: warning: This simp argument is unused:
+  Fintype.sum_sum_type
+
+Hint: Omit it from the simp argument list.
+  simp [actualPortAuxFirstLin432, ̲actualPortCenteredPreScale432, ̲Matrix.toLin'_apply,
+          Matrix.mulVec,F̵i̵n̵t̵y̵p̵e̵.̵s̵u̵m̵_̵s̵u̵m̵_̵t̵y̵p̵e̵,̵ ̲Matrix.smul_apply, ̲Matrix.one_apply, ̲Pi.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortCenteredPreMassScale432.lean:74:43: warning: This simp argument is unused:
+  Matrix.smul_apply
+
+Hint: Omit it from the simp argument list.
+  simp [actualPortAuxFirstLin432, ̲actualPortCenteredPreScale432, ̲Matrix.toLin'_apply,
+          Matrix.mulVec, ̲Fintype.sum_sum_type, ̲Matrix.s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵one_apply, ̲Pi.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortCenteredPreMassScale432.lean:74:61: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [actualPortAuxFirstLin432, ̲actualPortCenteredPreScale432, ̲Matrix.toLin'_apply,
+          Matrix.mulVec, ̲Fintype.sum_sum_type, ̲Matrix.smul_apply,M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵ ̲Pi.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortCenteredPreMassScale432.lean:74:78: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [actualPortAuxFirstLin432, ̲actualPortCenteredPreScale432, ̲Matrix.toLin'_apply,
+          Matrix.mulVec, ̲Fintype.sum_sum_type, ̲Matrix.smul_apply, ̲Matrix.one_apply,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortCenteredPreMassScale432.lean:115:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPortCenteredPreMassScale432.lean:115:16: warning: 'try congr 1 <;> try exact Subsingleton.elim _ _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Paper.actualPortCenteredPreMassAdd432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortCenteredPreScaleDet432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortCenteredPreMassKernel432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortCenteredPreScaleSource432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortCenteredPreMassAllSources432' depends on axioms: [propext, Classical.choice, Quot.sound]

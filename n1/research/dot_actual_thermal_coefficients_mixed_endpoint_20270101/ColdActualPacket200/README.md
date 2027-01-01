@@ -1,0 +1,1 @@
+Strict generic finite exterior charge Gaussian transport: actual basis transpose Sᵀ C S and explicit finite equivalence e, exact S map and reindex, arbitrary scalar r gives same r-scaled native charge Gaussian. One std3 root. Literal original Single/helix and physical target specialization separate; no mass or whole heat claim.
