@@ -1,0 +1,1 @@
+Native strict Lean 4.32 --trust=0, -j1 EXIT0 one std3 root. Exact generic transpose pairing under actual unitary similarity H and charge congruence PᵀJP=J0. Does not claim a particular physical H pairing or physical skew heat, which require actual rebind.

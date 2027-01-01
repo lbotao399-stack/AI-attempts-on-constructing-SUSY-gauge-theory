@@ -1,0 +1,22 @@
+ActualOldOrdinaryFineCellL2Price432.lean:15:47: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [̵A̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵F̵i̵n̵e̵C̵e̵l̵l̵4̵3̵2̵,̵H̵i̵s̵t̵A̵l̵i̵a̵s̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵N̵a̵t̵.̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲A̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲F̲i̲n̲e̲C̲e̲l̲l̲4̲3̲2̲,̲ ̲H̲i̲s̲t̲A̲l̲i̲a̲s̲,̲ ̲N̲a̲t̲.̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryFineCellL2Price432.lean:37:31: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualOldOrdinaryFineCellL2Price432.lean:56:31: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryFineCellCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryFineCellL2Price432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryFineCellL2PairPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
