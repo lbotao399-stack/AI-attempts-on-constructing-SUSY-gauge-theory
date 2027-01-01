@@ -43,9 +43,14 @@
   attach title to upper={.\enspace},title={#1}}
 
 % ---- links to complete proofs ----
-\newcommand{\repobase}{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/main/}
+\newcommand{\repomainbase}{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/main/}
+\newcommand{\repobase}{https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/work/flagship-article-20261230/}
 % \repo{path in the repository}{readable text}
-\newcommand{\repo}[2]{\href{\repobase#1}{#2}}
+\makeatletter
+\newcommand{\repo}[2]{%
+  \in@{n1/}{#1}%
+  \ifin@\href{\repomainbase#1}{#2}\else\href{\repobase#1}{#2}\fi}
+\makeatother
 % \lean{file under formal/overlay}{theorem name}
 \newcommand{\lean}[2]{\href{\repobase formal/overlay/#1}{\texttt{\detokenize{#2}}}}
 % \step{NN}: invisible anchor of the statement that corresponds to step NN of paper/claims.json
