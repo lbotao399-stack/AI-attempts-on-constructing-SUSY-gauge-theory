@@ -34,3 +34,8 @@ N,r,b 17 7 0 dimension,tree,incoming,outgoing 16868 16868 0 0
 N,r,b 17 7 1 dimension,tree,incoming,outgoing 24395 24385 9 1
 N,r,b 17 8 0 dimension,tree,incoming,outgoing 9567 9566 1 0
 N,r,b 18 8 0 dimension,tree,incoming,outgoing 21867 21861 6 0
+
+One-b representative with no pure-ghost correction
+Q1 graph rank and target dimension 22
+primitive, partner, Cartan coefficient 1384 851 -60
+smooth connection b,c 608 1428 elementary tensor 5038

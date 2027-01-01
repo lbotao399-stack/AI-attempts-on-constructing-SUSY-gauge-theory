@@ -9,7 +9,7 @@ The first missing estimate is the projection of a separated physical product ont
 1. [Filtered multiplication](filtered.md) derives the physical spherical chain product up to filtered homotopy. The binary proof uses the separated expansion and supersymmetry identities. The associator proof additionally uses unequal-distance and reflected bounds. These are conditional arguments, awaiting independent review.
 2. [Weight four](weight-four.md) derives the physical secondary image in a specified normalization and constructs a matric source. The single missing product condition, assuming nonzero chiral square and the cited physical inputs, is to exclude $[X]^2=0$ with $[S][C_4]\ne0$ on the physical associated graded cohomology. A finite model demonstrates why the rank table and filtered algebra alone leave this possibility.
 3. [A 14-coordinate test](detector.md) evaluates both raw perturbative products and kills all incoming scalar boundaries. The [two-coordinate physical test](physical-test.md) gives a rate dichotomy on the actual quotient without transporting a marked product through a change of basis. Which rate the physical sphere achieves is open. [The rank bound](tower.md) gives a test for other weights.
-4. [Collective contact](contact.md) computes the size law and spatial face and compares two distributions on moduli space. [Normal jets](normal.md) constructs the elementary variation and second response tensors and checks a gauge transfer. The subtracted microscopic coefficient is open.
+4. [Collective contact](contact.md) computes the size law and spatial face and compares two distributions on moduli space. [Normal jets](normal.md) constructs the elementary variation and second response tensors and checks a gauge transfer. [A new representative of the partner](partner.md) eliminates its pure-ghost term by a regular perturbative boundary. The subtracted microscopic coefficient is open.
 5. [Vacuum sectors](sectors.md) gives an exact one-cube collision test and a signed dilation criterion. The two estimates for the selected measure and a mass-gap implication remain open.
 6. [Above weight four](above-four.md) extends the physical calculation to all dimensions at left weights $9/2$ and $5$. Only the two possible sources remain at $9/2$ on the graded cohomology and weight $5$ is empty, subject to the physical field comparison. [Fixed-distance transport](transport.md) locates the sector coefficient defect under an additional finite-period Ward estimate.
 
@@ -31,6 +31,7 @@ cmp residual.json /tmp/residual.json
 python3 -B detector.py "$BPS" --output /tmp/recomputed.json
 cmp detector.json /tmp/recomputed.json
 python3 -B normal.py "$BPS" --export /tmp/normal
+python3 -B partner.py "$BPS" /tmp/partner
 ```
 
 The checks cover the finite algebra countermodel, a rational commuting compression example of the collision identity, the scalar perturbative detector, and source-level normal variation tensors. None checks a continuum estimate. See [the run record](replay.txt).
