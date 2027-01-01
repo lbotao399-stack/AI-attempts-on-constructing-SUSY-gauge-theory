@@ -1,0 +1,11 @@
+ActualPortAuxNativeRightGaussian432.lean:65:31: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [actualPortAuxWord432,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortAuxWordKill432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxWordRepeat432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxFormPowerZero432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxBerezinDeriv432' depends on axioms: [propext, Classical.choice, Quot.sound]

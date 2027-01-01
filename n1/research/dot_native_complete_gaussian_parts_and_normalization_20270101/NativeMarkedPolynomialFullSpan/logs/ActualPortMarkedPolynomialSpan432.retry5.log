@@ -1,0 +1,42 @@
+ActualPortMarkedPolynomialSpan432.lean:25:76: warning: This simp argument is unused:
+  Finset.sum_ite_eq'
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵S̵i̵g̵m̵a̵L̵i̵n̵e̵a̵r̵E̵m̵b̵4̵3̵2̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵i̵t̵e̵_̵e̵q̵'̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲S̲i̲g̲m̲a̲L̲i̲n̲e̲a̲r̲E̲m̲b̲4̲3̲2̲,̲ ̲P̲i̲.̲s̲i̲n̲g̲l̲e̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortMarkedPolynomialSpan432.lean:35:43: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortMarkedPolynomialSpan432.lean:43:75: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualPortMarkedPolynomialSpan432.lean:52:111: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualPortMarkedPolynomialSpan432.lean:79:73: warning: `ContinuousLinearMap.add_apply` has been deprecated: Use `_root_.add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `_root_.add_apply x`).
+ActualPortMarkedPolynomialSpan432.lean:82:81: warning: `ContinuousLinearMap.smul_apply` has been deprecated: Use `_root_.smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `_root_.smul_apply x`).
+ActualPortMarkedPolynomialSpan432.lean:80:21: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPortMarkedPolynomialSpan432.lean:73:69: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualPortMarkedPolynomialSpan432.lean:84:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualPortMarkedPolynomialSpan432.lean:80:21: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Paper.actualPortSigmaEmbIota432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortSigmaEmbWord432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeReaderAlgAntiWord432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedPolynomialSpan432' depends on axioms: [propext, Classical.choice, Quot.sound]
