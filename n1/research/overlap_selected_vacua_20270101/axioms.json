@@ -1,0 +1,287 @@
+{
+  "SelectedVacua.Carries.axes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.Carries.existence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.Constructed.good": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.Constructed.sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.Covered.existence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.Covered.exists_coupling": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.Covered.final": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.Covered.massless": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.Family.all_further": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.Family.original": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.Family.stable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.OnAxes.massless": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.admission": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.area": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.at_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.at_selection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.balance_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.balance_mean": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.balance_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.common_set": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.converges_along": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.countable_margins": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.cover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.covered_of_massless_averaged_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.covered_of_massless_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.covered_of_open_averaged_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.covered_of_open_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.detected_on": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.exclude": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.final_massless_of_averaged_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.final_massless_of_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.free_budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.from_charges": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.from_programme": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.make_family": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.measurable_returns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.of_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.of_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.on_massless_stage": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.on_stage": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.on_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.on_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.pressure_set": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.recorded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.recurrent_set": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.refinement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.refines": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.resolve_after": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.retain_floor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.return_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.same_tr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.select_set": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.stable_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.under_budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.volume_of_subset": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SelectedVacua.within_budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
