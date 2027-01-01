@@ -349,3 +349,18 @@ Verbatim User Comment:
 Status / Action Summary:
 Addressed: unified Section 2.3 Eq. (2.21) (chapters/sec02.tex) with the canonical Euclidean Weinberg-Srednicki conventions in lbotao399-stack/my-knowledge (NOTATION.md, notes/20-weinberg-superspace.md, notes/20-spinors-twists.md) and Appendix A (Eq. (A.1)): \gamma^\mu = -i(0, \sigma_E^\mu; \bar\sigma_E^\mu, 0) giving \gamma^0 = -(0, 1_2; 1_2, 0) and \gamma^k = (0, -i\sigma_k; i\sigma_k, 0) (k=1,2,3), \gamma_5 = \gamma^0\gamma^1\gamma^2\gamma^3 = diag(1_2, -1_2), and C = (C^{\alpha\beta}) = diag(\varepsilon^{ab}, \varepsilon_{\dot a\dot b}) = diag(\varepsilon, -\varepsilon) with \varepsilon = (0, 1; -1, 0), verifying all downstream identities (\mathcal J = -C\gamma_5 = diag(-\varepsilon, -\varepsilon), \mathcal J \overline{\gamma^\mu} = \gamma^\mu \mathcal J, Fock paired blocks in Section 3.3, and real (\gamma^0, \gamma_5, C) reflection positivity in Section 9.2).
 ================================================================================
+
+
+================================================================================
+[2026-12-31 21:41 PST]
+File: paper/flagship/main.pdf
+Location: Section 2.3 ("Exact chiral symmetry and its anomaly", Eq. (2.22)), Page 17 + Global theta-angle question
+Selected Excerpt:
+(2.22)
+Verbatim User Comment & Question:
+why do we need D_t? 
+do not name is G, but e^{W}
+以及，我们究竟构造了theta=0的N=1SYM，还是所有theta的N=1 SYM？ 后者会好得多
+Status / Action Summary:
+Addressed: removed unneeded D_t from Eq. (2.22) (clarifying in Definition 2.4 that D_t is used solely in Section 2.5 to fix Pf(CD) >= 0 by homotopy), replaced \mathcal G_t / \mathcal G_0 in Eqs. (2.22)-(2.23) with e^{W(U;\eta)}, and recorded in Section 2.4 ("Consequence.") and Section 15 ("Uniqueness") that inserting the exact lattice topological factor e^{i\theta\nu_2(U)} = e^{i(\theta/4)\nu(U)} leaves Z_{\ell,N}^{(\theta)} = Z_{\ell,N}^{(0)} > 0 unchanged and is absorbed identically at every finite lattice spacing by Luescher's chiral rotation \varphi = \theta/4, thereby constructing all \theta \in (-\pi, \pi] simultaneously without any sign problem.
+================================================================================

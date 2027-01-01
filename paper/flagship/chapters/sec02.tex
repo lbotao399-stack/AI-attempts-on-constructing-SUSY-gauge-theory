@@ -247,7 +247,7 @@ For $U=1$ the term $u_\mu$ equals $1-\cos p_\mu$. It is of second order at $p=0$
 Where $D$ is invertible this says $D^{-1}\gamma_5+\gamma_5D^{-1}=2\gamma_5$. The propagator anticommutes with $\gamma_5$ except at coincident points. Neuberger~\cite{neuberger} found a closed-form solution built from the operator $H=\gamma_5(\Dw-1)$ of \eqref{eq:lattice-wilson}. Because $u_\mu^\dagger=u_\mu$ commutes with $\gamma_5$ while $s_\mu^\dagger=-s_\mu$ and $\gamma^\mu\gamma_5=-\gamma_5\gamma^\mu$, left-multiplying $\Dw-1$ by $\gamma_5$ produces a Hermitian operator, $H^\dagger=H$. Physically, $\Dw-1$ is the Wilson--Dirac operator with supercritical negative bare mass $-1/a$ (in lattice units, $-1$), and $H=\gamma_5(\Dw-1)$ acts as the auxiliary five-dimensional bulk Dirac Hamiltonian in the domain-wall / Dirac-sea overlap picture (\repo{paper/flagship/companions/03-hermitian-wilson-hamiltonian-and-overlap-sign.pdf}{Companion Note~C03}): its momentum-dependent mass $k(p)=-1+\sum_\mu(1-\cos p_\mu)$ is negative ($-1$) at the physical corner $p=0$ and positive ($2r-1\ge1$) at all fifteen doubler corners, separating the physical mode from the doublers by the sign of the spectrum of $H$. At $p=0$ the operator sign of $H$ equals $-\gamma_5$, whereas at the fifteen other corners it equals $+\gamma_5$; thus $1+\gamma_5\sgn H$ vanishes at $p=0$ and equals $2$ at every doubler corner.
 
 \begin{definition}[Operator sign, overlap operator, and linear homotopy]\label{def:overlap}
-For an invertible Hermitian operator $H=H^\dagger$ with orthogonal spectral projections $P_+$ and $P_-$ onto its positive and negative eigenspaces, its \emph{operator sign} is defined by functional calculus as $\sgn H:=H(H^2)^{-1/2}=P_+-P_-$, satisfying $(\sgn H)^\dagger=\sgn H$ and $(\sgn H)^2=1$. When $H=\gamma_5(\Dw-1)$ in \eqref{eq:lattice-wilson} is invertible, the \emph{overlap operator} is $\Dov=\frac1a(1+\gamma_5\sgn H)$. In the proofs we use the dimensionless operator $D$ and the linear homotopy $D_t$ from $D_0=D$ to $D_1=1$:
+For an invertible Hermitian operator $H=H^\dagger$ with orthogonal spectral projections $P_+$ and $P_-$ onto its positive and negative eigenspaces, its \emph{operator sign} is defined by functional calculus as $\sgn H:=H(H^2)^{-1/2}=P_+-P_-$, satisfying $(\sgn H)^\dagger=\sgn H$ and $(\sgn H)^2=1$. When $H=\gamma_5(\Dw-1)$ in \eqref{eq:lattice-wilson} is invertible, the \emph{overlap operator} is $\Dov=\frac1a(1+\gamma_5\sgn H)$. In the proofs we use the dimensionless operator $D$ (and, in Section~\ref{sec:lattice-pf}, the linear homotopy $D_t$ from $D_0=D$ to $D_1=1$ to fix the sign of the Pfaffian):
 \begin{equation}\label{eq:lattice-overlap}
 D=\frac a2\,\Dov=\tfrac12(1+\gamma_5\sgn H),\qquad D_t=t+(1-t)D\quad(0\le t\le1).
 \end{equation}
@@ -384,16 +384,16 @@ So $D_t^TC=CD_t$, and $(CD_t)^T=-D_t^TC=-CD_t$.
 
 Antisymmetry is what a Majorana fermion needs. Collect the $12n^4$ gluino components into a lower-indexed column $\lambda_I$ with composite index $I=(x,\alpha,A)$ (lowering $A$ with $\delta_{AB}$), paired with the antisymmetric upper bilinear form $(CD_t)^{IJ}$ (from $C=(C^{\alpha\beta})$ and $D_t=((D_t)_\gamma{}^\beta)$). The gluino weight is $\exp(\frac12\lambda^TCD\lambda)$ with $\lambda^TCD\lambda=\lambda_I(CD)^{IJ}\lambda_J$; the $\lambda_I$ anticommute, and $\int\dd\lambda$ is the Berezin integral: the linear functional that vanishes on polynomials of lower degree and takes a fixed constant on the top monomial of all $\lambda_I$. In terms of a classical gluino field normalized as in $\Scl$, the lattice variable is $\lambda=\ii g^{-1}(2a^3)^{1/2}\lambda_{\mathrm{cl}}$, so $\frac12\lambda^TCD\lambda=-\frac1{g^2}\sum_xa^4\,\frac12\bar\lambda_{\mathrm{cl}}\Dov\lambda_{\mathrm{cl}}$ with $\bar\lambda=\lambda^TC$.
 
-For anticommuting sources $\eta^I$ (with $\eta^T\lambda=\eta^I\lambda_I$) we study the generating polynomial
+For anticommuting sources $\eta^I$ (with $\eta^T\lambda=\eta^I\lambda_I$) we write the massless gluino generating functional as $\ee^{W(U;\eta)}$ (with $W(U;\eta)=\log\Pf(CD)-\frac12\eta^T(CD)^{-1}\eta$ where $D$ is invertible; when $D$ has zero modes, $\ee^{W(U;\eta)}$ denotes the Berezin polynomial directly):
 \begin{equation}\label{eq:lattice-source}
-\mathcal G_t(U;\eta)=\int\dd\lambda\,\exp\bigl(\tfrac12\lambda^TCD_t\lambda+\eta^T\lambda\bigr).
+\ee^{W(U;\eta)}=\int\dd\lambda\,\exp\bigl(\tfrac12\lambda^TCD\lambda+\eta^T\lambda\bigr).
 \end{equation}
 L\"uscher~\cite{luescher} observed that \eqref{eq:lattice-gw} implies an exact symmetry with a modified generator.
 
 \begin{proposition}[Axial identity]\label{prop:chiral}
 Let $\Gamma=\gamma_5(1-D)$ and $\nu=\Tr\Gamma$. For all real $\varphi$
 \begin{equation}\label{eq:lattice-axial}
-\mathcal G_0\bigl(U;(\ee^{\ii\varphi\Gamma})^T\eta\bigr)=\ee^{\ii\varphi\nu}\,\mathcal G_0(U;\eta),\qquad \nu=-\tfrac12\Tr\sgn H=n_+-n_-\in\Z,
+\ee^{W(U;\,(\ee^{\ii\varphi\Gamma})^T\eta)}=\ee^{\ii\varphi\nu}\,\ee^{W(U;\eta)},\qquad \nu=-\tfrac12\Tr\sgn H=n_+-n_-\in\Z,
 \end{equation}
 where $n_\pm$ is the number of zero modes of $D$ with $\gamma_5=\pm1$.
 \end{proposition}
@@ -548,7 +548,7 @@ The proof uses the signs $\epsilon_\mu$ only through their cancellation around p
 \begin{equation}\label{eq:lattice-z4}
 \lambda\longmapsto\ee^{\ii\frac\pi2\Gamma}\lambda
 \end{equation}
-is an exact symmetry at every lattice spacing. On slowly varying fields it is $\lambda\mapsto\ii\gamma_5\lambda$, which changes the sign of a mass term: $\lambda^TC\lambda\mapsto-\lambda^TC\lambda$. If $\nu$ could be an odd multiple of two, the integrand would change its sign instead, and a gluino mass would not be excluded. The generator depends on the gauge field through $D$, so \eqref{eq:lattice-z4} is not yet a symmetry of the usual form. Section~\ref{sec:flow} shows that it becomes one after the first averaging and that it excludes a gluino mass at all scales.
+is an exact symmetry at every lattice spacing. On slowly varying fields it is $\lambda\mapsto\ii\gamma_5\lambda$, which changes the sign of a mass term: $\lambda^TC\lambda\mapsto-\lambda^TC\lambda$. If $\nu$ could be an odd multiple of two, the integrand would change its sign instead, and a gluino mass would not be excluded. The generator depends on the gauge field through $D$, so \eqref{eq:lattice-z4} is not yet a symmetry of the usual form. Section~\ref{sec:flow} shows that it becomes one after the first averaging and that it excludes a gluino mass at all scales. More generally, for any topological angle $\theta\in\R/2\pi\Z$, multiplying the admissible gauge weight by $\ee^{\ii\theta\nu_{\mathbf 2}(U)}=\ee^{\ii\frac\theta4\nu(U)}$ leaves the partition function unchanged (since $\Pf(CD)=0$ whenever $\nu\ne0$) and, by \eqref{eq:lattice-axial} at $\varphi=\frac\theta4$, acts identically at every lattice spacing by the chiral rotation $\lambda\mapsto\ee^{\ii\frac\theta4\Gamma}\lambda$.
 
 \subsection{The sign of the gluino integral}\label{sec:lattice-pf}
 

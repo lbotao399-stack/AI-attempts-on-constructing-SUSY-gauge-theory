@@ -404,3 +404,24 @@ Chronological append-only verbatim record of all inline PDF annotations and auth
 - **Verbatim user comment:**
   > 捉。这和我的记号约定不一致。你看我github知识库。统一以那个为准
 - **Resolution:** Replaced the leftover non-Weinberg representation in Section 2.3 ([`chapters/sec02.tex`](chapters/sec02.tex), Eq. `(2.21)`) with the canonical Euclidean Weinberg–Srednicki representation established in [`lbotao399-stack/my-knowledge`](https://github.com/lbotao399-stack/my-knowledge) (`NOTATION.md`, `notes/20-weinberg-superspace.md`, `notes/20-spinors-twists.md`) and Appendix A (`\eqref{eq:app-gamma}`): in the four-spinor basis $\alpha = (a, \dot a)$ with $\varepsilon^{+-} = \varepsilon^{\dot+\dot-} = 1 = -\varepsilon_{+-} = -\varepsilon_{\dot+\dot-}$, $\sigma_E^\mu = (-\mathrm{i}\mathbf{1}_2, \boldsymbol{\sigma})$, and $\bar{\sigma}_E^{\mu\dot a b} = \varepsilon^{\dot a\dot c}\varepsilon^{bd}(\sigma_E^\mu)_{d\dot c} = (-\mathrm{i}\mathbf{1}_2, -\boldsymbol{\sigma})$, the Hermitian Euclidean Dirac matrices $\gamma^\mu = -\mathrm{i}\bigl(\begin{smallmatrix}0&\sigma_E^\mu\\\bar{\sigma}_E^\mu&0\end{smallmatrix}\bigr)$ evaluate to $\gamma^0 = -\bigl(\begin{smallmatrix}0&\mathbf{1}_2\\\mathbf{1}_2&0\end{smallmatrix}\bigr)$ and $\gamma^k = \bigl(\begin{smallmatrix}0&-\mathrm{i}\sigma_k\\\mathrm{i}\sigma_k&0\end{smallmatrix}\bigr)$ ($k=1,2,3$) with $\gamma_5 = \gamma^0\gamma^1\gamma^2\gamma^3 = \operatorname{diag}(\mathbf{1}_2, -\mathbf{1}_2)$, and the charge-conjugation matrix is $C = (C^{\alpha\beta}) = \operatorname{diag}(\varepsilon^{ab}, \varepsilon_{\dot a\dot b}) = \operatorname{diag}(\varepsilon, -\varepsilon)$ with $\varepsilon = \bigl(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\bigr)$. Verified all downstream identities across every chapter: $C^{\mathsf{T}} = C^{-1} = -C$, $(C\gamma^\mu)^{\mathsf{T}} = C\gamma^\mu \iff C\gamma^\mu = -(\gamma^\mu)^{\mathsf{T}}C$, $C\gamma_5 = \gamma_5^{\mathsf{T}}C$, $\mathcal{J} := -C\gamma_5 = \operatorname{diag}(-\varepsilon, -\varepsilon)$ real orthogonal with $\det\mathcal{J} = 1$, $\mathcal{J}C = C\mathcal{J}$, and $\mathcal{J}\overline{\gamma^\mu} = \gamma^\mu\mathcal{J}$ for all $\mu\in\{0,1,2,3\}$, plus simultaneous reality of $(\gamma^0, \gamma_5, C)$ used in Section 9.2 reflection positivity.
+
+
+---
+
+## Round 12 — `2026-12-31 21:41 PST`
+
+**Location:** Section 2.3 (`Exact chiral symmetry and its anomaly`, Equation `(2.22)`), Page 17 + Global $\theta$-angle question
+
+### Comment 12.1 — Drop unneeded $D_t$ in `(2.22)`, denote the generating functional by $\mathrm{e}^{W(U;\eta)}$, and clarify construction for all $\theta \in (-\pi, \pi]$
+- **Selected excerpt:**
+  ```text
+  (2.22)
+  ```
+- **Verbatim user comment & question:**
+  > why do we need D_t? 
+  > do not name is G, but e^{W}
+  >
+  > 以及，我们究竟构造了theta=0的N=1SYM，还是所有theta的N=1 SYM？ 后者会好得多
+- **Resolution:**
+  1. Dropped the unneeded homotopy parameter $t$ from Eq. `(2.22)` (noting in Definition 2.4 that $D_t = t + (1 - t)D$ is used solely in Section 2.5 to fix the sign $\operatorname{Pf}(C D) \ge 0$ by homotopy from $D_1 = \mathbf{1}$ to $D_0 = D$) and replaced $\mathcal{G}_t(U;\eta)$ / $\mathcal{G}_0(U;\eta)$ in Eqs. `(2.22)`–`(2.23)` by $\mathrm{e}^{W(U;\eta)} = \int\mathrm{d}\lambda\,\exp(\frac{1}{2}\lambda^{\mathsf{T}} C D\lambda + \eta^{\mathsf{T}}\lambda)$ (with $W(U;\eta) = \log\operatorname{Pf}(C D) - \frac{1}{2}\eta^{\mathsf{T}}(C D)^{-1}\eta$ when $D$ is invertible, and $\mathrm{e}^{W(U;\eta)}$ standing directly for the Berezin polynomial where $D$ has zero modes), so Lüscher's axial identity reads $\mathrm{e}^{W(U;\,(\mathrm{e}^{\mathrm{i}\varphi\Gamma})^{\mathsf{T}}\eta)} = \mathrm{e}^{\mathrm{i}\varphi\nu}\,\mathrm{e}^{W(U;\eta)}$.
+  2. Documented in Section 2.4 (`Consequence.`) and Section 15 (`Uniqueness`)—and proved step-by-step in chat—that unlike pure Yang–Mills theory (where $\theta \neq 0$ causes a complex-measure sign problem), our exact-chiral overlap construction **constructs the continuum limit for all $\theta \in (-\pi, \pi]$ simultaneously**: on the admissible lattice, $\nu_{\mathbf{2}}(U) = \frac{1}{4}\nu(U) \in \mathbb{Z}$ is an exact integer topological charge (Theorem 2.10), $\mathcal{Z}_{\ell,N}^{(\theta)} = \mathcal{Z}_{\ell,N}^{(0)} > 0$ is strictly $\theta$-independent because $\operatorname{Pf}(C D) = 0$ whenever $\nu \neq 0$, and inserting $\mathrm{e}^{\mathrm{i}\theta\nu_{\mathbf{2}}(U)} = \mathrm{e}^{\mathrm{i}\frac{\theta}{4}\nu(U)}$ is absorbed **identically at every finite lattice spacing** by Lüscher's chiral rotation $\varphi = \frac{\theta}{4}$ (Eq. `(2.23)` and Theorem 6.1(a)), preserving reflection positivity, Poincaré invariance, $e = 0$, and the supercharge algebra while rotating chiral phases by $\mathrm{e}^{\mathrm{i}\frac{\theta}{4} q}$ (with $\theta \mapsto \theta + 2\pi$ permuting the two $\mathbb{Z}_4/\mathbb{Z}_2$ chiral sectors).
