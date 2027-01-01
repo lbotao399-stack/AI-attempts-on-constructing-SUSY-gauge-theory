@@ -2782,6 +2782,25 @@ open ChargeLimit.Physical
 #check ChargeLimit.VectorLoop.Holonomy.gauge_step
 #check ChargeLimit.VectorLoop.Holonomy.combined_step
 #check ChargeLimit.VectorLoop.Holonomy.measured_step
+#check ChargeLimit.VectorLoop.FlatGauge.step
+#check ChargeLimit.VectorLoop.FlatGauge.longitudinal
+#check ChargeLimit.VectorLoop.FlatGauge.Pure.prefix
+#check ChargeLimit.VectorLoop.FlatGauge.action
+#check ChargeLimit.VectorLoop.FlatGauge.unit
+#check ChargeLimit.VectorLoop.FlatGauge.test_edge
+#check ChargeLimit.VectorLoop.FlatGauge.Pure.R_eq
+#check ChargeLimit.VectorLoop.FlatGauge.Pure.W_eq
+#check ChargeLimit.VectorLoop.FlatGauge.Same.inv
+#check ChargeLimit.VectorLoop.FlatGauge.Pure.gradient
+#check ChargeLimit.VectorLoop.FlatGauge.Pure.wilson
+#check ChargeLimit.VectorLoop.FlatGauge.Pure.ghost
+#check ChargeLimit.VectorLoop.FlatGauge.Pure.vector
+#check ChargeLimit.VectorLoop.FlatGauge.Pure.det
+#check ChargeLimit.VectorLoop.FlatGauge.Pure.nonzero
+#check ChargeLimit.VectorLoop.FlatGauge.ward
+#check ChargeLimit.VectorLoop.FlatGauge.cancel
+#check ChargeLimit.VectorLoop.FlatGauge.longitudinal_loop
+#check ChargeLimit.VectorLoop.FlatGauge.combined_zero
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5547,6 +5566,25 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.VectorLoop.Holonomy.gauge_step
 #print axioms ChargeLimit.VectorLoop.Holonomy.combined_step
 #print axioms ChargeLimit.VectorLoop.Holonomy.measured_step
+#print axioms ChargeLimit.VectorLoop.FlatGauge.step
+#print axioms ChargeLimit.VectorLoop.FlatGauge.longitudinal
+#print axioms ChargeLimit.VectorLoop.FlatGauge.Pure.prefix
+#print axioms ChargeLimit.VectorLoop.FlatGauge.action
+#print axioms ChargeLimit.VectorLoop.FlatGauge.unit
+#print axioms ChargeLimit.VectorLoop.FlatGauge.test_edge
+#print axioms ChargeLimit.VectorLoop.FlatGauge.Pure.R_eq
+#print axioms ChargeLimit.VectorLoop.FlatGauge.Pure.W_eq
+#print axioms ChargeLimit.VectorLoop.FlatGauge.Same.inv
+#print axioms ChargeLimit.VectorLoop.FlatGauge.Pure.gradient
+#print axioms ChargeLimit.VectorLoop.FlatGauge.Pure.wilson
+#print axioms ChargeLimit.VectorLoop.FlatGauge.Pure.ghost
+#print axioms ChargeLimit.VectorLoop.FlatGauge.Pure.vector
+#print axioms ChargeLimit.VectorLoop.FlatGauge.Pure.det
+#print axioms ChargeLimit.VectorLoop.FlatGauge.Pure.nonzero
+#print axioms ChargeLimit.VectorLoop.FlatGauge.ward
+#print axioms ChargeLimit.VectorLoop.FlatGauge.cancel
+#print axioms ChargeLimit.VectorLoop.FlatGauge.longitudinal_loop
+#print axioms ChargeLimit.VectorLoop.FlatGauge.combined_zero
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6967,5 +7005,24 @@ run_cmd do
   checkInput env `ChargeLimit.VectorLoop.Holonomy.gauge_step true
   checkInput env `ChargeLimit.VectorLoop.Holonomy.combined_step true
   checkInput env `ChargeLimit.VectorLoop.Holonomy.measured_step true
+  checkInput env `ChargeLimit.VectorLoop.FlatGauge.step true
+  checkInput env `ChargeLimit.VectorLoop.FlatGauge.longitudinal true
+  checkInput env `ChargeLimit.VectorLoop.FlatGauge.Pure.prefix true
+  checkInput env `ChargeLimit.VectorLoop.FlatGauge.action true
+  checkInput env `ChargeLimit.VectorLoop.FlatGauge.unit true
+  checkInput env `ChargeLimit.VectorLoop.FlatGauge.test_edge true
+  checkInput env `ChargeLimit.VectorLoop.FlatGauge.Pure.R_eq true
+  checkInput env `ChargeLimit.VectorLoop.FlatGauge.Pure.W_eq true
+  checkInput env `ChargeLimit.VectorLoop.FlatGauge.Same.inv true
+  checkInput env `ChargeLimit.VectorLoop.FlatGauge.Pure.gradient true
+  checkInput env `ChargeLimit.VectorLoop.FlatGauge.Pure.wilson true
+  checkInput env `ChargeLimit.VectorLoop.FlatGauge.Pure.ghost true
+  checkInput env `ChargeLimit.VectorLoop.FlatGauge.Pure.vector true
+  checkInput env `ChargeLimit.VectorLoop.FlatGauge.Pure.det true
+  checkInput env `ChargeLimit.VectorLoop.FlatGauge.Pure.nonzero true
+  checkInput env `ChargeLimit.VectorLoop.FlatGauge.ward true
+  checkInput env `ChargeLimit.VectorLoop.FlatGauge.cancel true
+  checkInput env `ChargeLimit.VectorLoop.FlatGauge.longitudinal_loop true
+  checkInput env `ChargeLimit.VectorLoop.FlatGauge.combined_zero true
 
 end ChargeLimitAudit
