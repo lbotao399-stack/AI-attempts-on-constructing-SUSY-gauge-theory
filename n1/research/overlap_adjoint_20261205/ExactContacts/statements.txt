@@ -1030,3 +1030,114 @@ ExactContacts.Radial.exponential_tests :
           (∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop, 0 ≤ m i N ∧ m i N ≤ r ^ X.size N ^ 4) →
             ExactContacts.Radial.PhysicalTests X fun i N f g => (ExactContacts.Marked.massivePair X i N f g (m i N)).re
 'ExactContacts.Radial.exponential_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Volume.envelopes :
+  ∃ C,
+    1 ≤ C ∧
+      ∀ (tr : LatticeGap.Trajectory) (i : ℕ),
+        ∀ᶠ (N : ℕ) in Filter.atTop,
+          (∀ (w : List (XuGap.ActualFiniteSU2OverlapU01.Slot (tr.size i N))),
+              SeaDisk.total (tr.β i N) w / ‖PairedWords.denominatorA tr i N‖ ≤ C ^ LinkVolume.sites tr i N) ∧
+            ∀ j ≤ ThermalWords.pairCount (tr.size i N),
+              ‖SeaDisk.amplitude (tr.size i N) (tr.β i N) j‖ ≤ ↑j.factorial * C ^ LinkVolume.sites tr i N
+'ExactContacts.Volume.envelopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Volume.log_orders :
+  ∃ k,
+    ∀ (tr : LatticeGap.Trajectory) (i m : ℕ),
+      ∀ᶠ (N : ℕ) in Filter.atTop,
+        (∀ (w : List (XuGap.ActualFiniteSU2OverlapU01.Slot (tr.size i N))),
+            LinkVolume.sites tr i N ≤ m * (LinkVolume.middle tr i N * w.length) →
+              SeaDisk.total (tr.β i N) w / ‖PairedWords.denominatorA tr i N‖ ≤
+                (BoundaryWords.scale tr N ^ (2 * k * m)) ^ w.length) ∧
+          ∀ j ≤ ThermalWords.pairCount (tr.size i N),
+            LinkVolume.sites tr i N ≤ m * (LinkVolume.middle tr i N * j) →
+              ‖SeaDisk.amplitude (tr.size i N) (tr.β i N) j‖ ≤
+                ↑j.factorial * (BoundaryWords.scale tr N ^ (2 * k * m)) ^ j
+'ExactContacts.Volume.log_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Volume.words (tr : LatticeGap.Trajectory) (i : ℕ) :
+  SeaDisk.AllAbsolute tr i ↔
+    ∀ (w : (N : ℕ) → List (XuGap.ActualFiniteSU2OverlapU01.Slot (tr.size i N))),
+      (LinkVolume.Vanishing tr i fun N => LinkVolume.middle tr i N * (w N).length) →
+        ∃ b,
+          ∀ᶠ (N : ℕ) in Filter.atTop,
+            SeaDisk.total (tr.β i N) (w N) / ‖PairedWords.denominatorA tr i N‖ ≤
+              (BoundaryWords.scale tr N ^ b) ^ (w N).length
+'ExactContacts.Volume.words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Volume.log_escape {tr : LatticeGap.Trajectory} {i : ℕ} (h : ¬LinkVolume.Late tr i) :
+  ∃ f,
+    Filter.Tendsto f Filter.atTop Filter.atTop ∧
+      (LinkVolume.Vanishing tr i fun N => LinkVolume.middle tr i N * 2 ^ (f N + 1)) ∧
+        ∀ (b : ℕ), ∃ᶠ (N : ℕ) in Filter.atTop, ¬LinkVolume.capped tr i N (f N) b
+'ExactContacts.Volume.log_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Volume.path_iff (tr : LatticeGap.Trajectory) (i : ℕ) :
+  ExactContacts.Volume.Test tr i (LinkVolume.original tr i) ↔ SeaDisk.Dyadic tr i
+'ExactContacts.Volume.path_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Volume.table_iff {tr : LatticeGap.Trajectory} {i : ℕ} {F : ℕ → ℕ → ℂ}
+  (e :
+    ∀ᶠ (N : ℕ) in Filter.atTop,
+      ∀ j ≤ ThermalWords.pairCount (tr.size i N), ‖F N j - LinkVolume.original tr i N j‖ ≤ ↑j.factorial) :
+  ExactContacts.Volume.Test tr i F ↔ SeaDisk.Dyadic tr i
+'ExactContacts.Volume.table_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Volume.cut_iff (tr : LatticeGap.Trajectory) (i : ℕ) :
+  ExactContacts.Volume.Test tr i (LinkVolume.cutTable tr i) ↔ SeaDisk.Dyadic tr i
+'ExactContacts.Volume.cut_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Volume.factorial_price (n j : ℕ) [NeZero n] :
+  BoundaryWords.weighted 1 (SeaDisk.bilinear n ^ j) ≤ Real.exp 6 ^ n ^ 4 * ↑j.factorial
+'ExactContacts.Volume.factorial_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Volume.uniform_near :
+  ∃ C,
+    1 ≤ C ∧
+      ∀ (g : XuGap.ActualFiniteSU2OverlapU01.Geometry) (β : ℝ),
+        0 ≤ β →
+          β ≤ ↑g.n ^ 2 →
+            ∀ (r : ℝ),
+              0 ≤ r →
+                C ^ g.n ^ 4 * r ≤ 1 →
+                  ∀ (S : XuGap.ActualFiniteSU2OverlapU01.Config g.n → XuGap.ActualFiniteSU2OverlapU01.Op g.n),
+                    SeaDisk.Near β S r →
+                      SeaDisk.Probeable β S →
+                        ‖XuGap.ActualFiniteSU2OverlapU01.denominator β 0‖ / 2 ≤ ‖SeaDisk.partition β S‖ ∧
+                          ∀ P ∈ LatticeDag.Compact.Good g.n,
+                            ∀ (B : ℝ),
+                              0 ≤ B →
+                                (∀ (U : XuGap.ActualFiniteSU2OverlapU01.Config g.n),
+                                    BoundaryWords.weighted 1 (P U) ≤ B) →
+                                  ThermalWords.SummableLinks β (SeaDisk.inserted S P) →
+                                    ‖LinkVolume.readPerturbed β S P - LatticeGap.expect β 0 P‖ ≤ C ^ g.n ^ 4 * r * B
+'ExactContacts.Volume.uniform_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Volume.exponential_disk :
+  ∃ c,
+    0 < c ∧
+      c ≤ 1 ∧
+        ∀ (g : XuGap.ActualFiniteSU2OverlapU01.Geometry) (β : ℝ),
+          0 ≤ β → β ≤ ↑g.n ^ 2 → SeaDisk.Free (SeaDisk.sea g.n β) (c ^ g.n ^ 4)
+'ExactContacts.Volume.exponential_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Volume.accurate_table :
+  ∃ k,
+    0 < k ∧
+      ∀ (g : XuGap.ActualFiniteSU2OverlapU01.Geometry) (β : ℝ),
+        0 ≤ β →
+          β ≤ ↑g.n ^ 2 →
+            ∀ (l d : ℕ),
+              k * (g.n ^ 4 + l) ≤ d →
+                ‖XuGap.ActualFiniteSU2OverlapU01.denominator β 0‖ / 2 ≤
+                    ‖SeaDisk.partition β (LinkVolume.finiteOverlap d)‖ ∧
+                  (∀ (w : List (XuGap.ActualFiniteSU2OverlapU01.Slot g.n)),
+                      ‖(LinkVolume.readPerturbed β (LinkVolume.finiteOverlap d) fun x => LatticeDag.Exchange.mon w) -
+                            LatticeGap.expect β 0 fun x => LatticeDag.Exchange.mon w‖ ≤
+                        (1 / 2) ^ (g.n ^ 4 + l)) ∧
+                    ∀ (j : ℕ),
+                      ‖LinkVolume.finiteMoment g.n β d j - SeaDisk.amplitude g.n β j‖ ≤
+                        (1 / 2) ^ (g.n ^ 4 + l) * ↑j.factorial
+'ExactContacts.Volume.accurate_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Volume.linear_test :
+  ∃ k,
+    0 < k ∧
+      ∀ (tr : LatticeGap.Trajectory) (i : ℕ) (d : ℕ → ℕ),
+        (∀ᶠ (N : ℕ) in Filter.atTop, k * LinkVolume.sites tr i N ≤ d N) →
+          let F := fun N => LinkVolume.finiteMoment (tr.size i N) (tr.β i N) (d N);
+          (ExactContacts.Volume.Test tr i F ↔ SeaDisk.Exclusion tr i) ∧
+            (ExactContacts.Volume.Test tr i F ↔ SeaDisk.AllAbsolute tr i) ∧
+              (ExactContacts.Volume.Test tr i F ↔ BoundaryWords.BareTest tr i) ∧
+                (ExactContacts.Volume.Test tr i F ↔ SeaDisk.Regular tr i) ∧
+                  (ExactContacts.Volume.Test tr i F ↔ SeaDisk.Uniform tr i)
+'ExactContacts.Volume.linear_test' depends on axioms: [propext, Classical.choice, Quot.sound]

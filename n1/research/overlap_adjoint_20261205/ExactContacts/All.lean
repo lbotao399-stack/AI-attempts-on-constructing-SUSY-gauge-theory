@@ -9,6 +9,8 @@ import ExactContacts.Obstruction
 import ExactContacts.Outside
 import ExactContacts.UniformProjection
 import ExactContacts.SimultaneousTests
+import ExactContacts.LogWords
+import ExactContacts.LinearTest
 import GapOfTheory
 
 /-! # Combined import for the contact, field and original magnetic calculations -/

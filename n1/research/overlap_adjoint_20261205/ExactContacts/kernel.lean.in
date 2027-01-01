@@ -78,6 +78,10 @@ def main (args : List String) : IO UInt32 := do
       (`ExactContacts.Radial.p_ratio, [`ExactContacts.Radial.p_floor, `ExactContacts.Radial.switch_bound, `ExactContacts.Radial.gauge_ceiling]),
       (`ExactContacts.Radial.pair_ratio, [`ExactContacts.Radial.reference_value, `ExactContacts.Radial.largest_mixed, `ExactContacts.Radial.magnetic_transfer, `ExactContacts.Radial.strip_count]),
       (`ExactContacts.Radial.exponential_tests, [`ExactContacts.Radial.volume_accuracy, `ExactContacts.Radial.pair_ratio, `ExactContacts.Radial.p_ratio, `ExactContacts.Majorana.magnetic_words]),
+      (`ExactContacts.Volume.words, [`ExactContacts.Radial.ap_uniform, `ExactContacts.Volume.log_orders]),
+      (`ExactContacts.Volume.exponential_disk, [`ExactContacts.Volume.uniform_near, `ExactContacts.Radial.ap_uniform]),
+      (`ExactContacts.Volume.accurate_table, [`ExactContacts.Volume.depth_price, `ExactContacts.Volume.uniform_near, `ExactContacts.Volume.charge_row]),
+      (`ExactContacts.Volume.linear_test, [`ExactContacts.Volume.accurate_table, `ExactContacts.Volume.log_escape, `ExactContacts.Volume.log_orders, `ExactContacts.Volume.test_transport]),
       (`ExactContacts.Marked.outside_tubes, [`ExactContacts.Marked.tree_numerator,
         `ExactContacts.Marked.tree_empty, `ExactContacts.Marked.tube_volume])] do
     let used ← closure s.info [n]

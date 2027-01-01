@@ -104,3 +104,15 @@ ExactContacts.Radial.vacuum_slope
 ExactContacts.Radial.pair_slope
 ExactContacts.Radial.volume_accuracy
 ExactContacts.Radial.exponential_tests
+ExactContacts.Volume.envelopes
+ExactContacts.Volume.log_orders
+ExactContacts.Volume.words
+ExactContacts.Volume.log_escape
+ExactContacts.Volume.path_iff
+ExactContacts.Volume.table_iff
+ExactContacts.Volume.cut_iff
+ExactContacts.Volume.factorial_price
+ExactContacts.Volume.uniform_near
+ExactContacts.Volume.exponential_disk
+ExactContacts.Volume.accurate_table
+ExactContacts.Volume.linear_test
