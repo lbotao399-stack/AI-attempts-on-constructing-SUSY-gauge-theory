@@ -1,0 +1,66 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T06:04:01+08:00
+Input commit 1f23f834beaa0839404d0af9fb87f00ccfbafdfe
+Formal assembly 42f7a7c53f36b457914ee117de7a1a465633b998
+1305 upstream sources and verified object files, all direct dependency lists checked
+41 new modules, 1 import and query file, two separate output directories
+181 theorems, 66 definitions, 3 abbreviations and 1 structure
+251 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 7b18df96e0e08996007ba5d641a476f90e68900451685f5cb6088f4efbac636c
+3429a366fbed6acd225cbea911ee2845d7d36489fb30c362fda8d6056fb1571d MODULES.sha256
+871f6c0040d7acb379888f9ea0b114e59d62dd7e868a146e2c783e46b6666f81 declarations.tsv
+786d5df1b2623858f804069fc7df243d5ec1262a591d15e968f8b104f15a1299 upstream.tsv
+9b1c5552fbcee7e1067634599b71dbe1599c29dd1eb9597646a9666e38142ab8 outputs.sha256
+ef8961874ffa66767209d834f5caff27e0ab5c804b22206a99d4774580bebfd0 upstream-objects.sha256
+dada3a8f6e4e4249627aca644b274231e788b9338b4a21136004003d45a0c630 axioms.json
+5b23ea452af809a7c4d8269265af25332128c2c4ef5fea7d00a55e78d95935f1 verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetBareSeeds/Margin 2027-01-02T06:04:09+08:00
+ok TargetBareSeeds/Uniform 2027-01-02T06:04:13+08:00
+ok TargetBareSeeds/Difference 2027-01-02T06:04:17+08:00
+ok TargetBareSeeds/Tests 2027-01-02T06:04:21+08:00
+ok TargetBareSeeds/Control 2027-01-02T06:04:24+08:00
+ok TargetBareSeeds/Packet 2027-01-02T06:04:28+08:00
+ok TargetBareSeeds/Slots 2027-01-02T06:04:32+08:00
+ok TargetBareSeeds/Sign 2027-01-02T06:04:36+08:00
+ok TargetBareSeeds/Column 2027-01-02T06:04:40+08:00
+ok TargetBareSeeds/Seed 2027-01-02T06:04:45+08:00
+ok TargetBareSeeds/Path 2027-01-02T06:04:49+08:00
+ok TargetBareSeeds/Pieces 2027-01-02T06:04:53+08:00
+ok TargetBareSeeds/Dual 2027-01-02T06:04:57+08:00
+ok TargetBareSeeds/Witness 2027-01-02T06:05:01+08:00
+ok TargetBareSeeds/Approved 2027-01-02T06:05:06+08:00
+ok TargetBareSeeds/Inside 2027-01-02T06:05:09+08:00
+ok TargetBareSeeds/Ordered 2027-01-02T06:05:13+08:00
+ok TargetBareSeeds/Prices 2027-01-02T06:05:17+08:00
+ok TargetBareSeeds/Marked 2027-01-02T06:05:22+08:00
+ok TargetBareSeeds/Probes 2027-01-02T06:05:27+08:00
+ok TargetBareSeeds/Cost 2027-01-02T06:05:31+08:00
+ok TargetBareSeeds/Roster 2027-01-02T06:05:35+08:00
+ok TargetBareSeeds/Budget 2027-01-02T06:05:38+08:00
+ok TargetBareSeeds/Volume 2027-01-02T06:05:42+08:00
+ok TargetBareSeeds/Many 2027-01-02T06:05:46+08:00
+ok TargetBareSeeds/Mirror 2027-01-02T06:05:50+08:00
+ok TargetBareSeeds/Star 2027-01-02T06:05:55+08:00
+ok TargetBareSeeds/Retract 2027-01-02T06:06:01+08:00
+ok TargetBareSeeds/Rectangle 2027-01-02T06:06:04+08:00
+ok TargetBareSeeds/Batch 2027-01-02T06:06:08+08:00
+ok TargetBareSeeds/Unfitted 2027-01-02T06:06:13+08:00
+ok TargetBareSeeds/Selection 2027-01-02T06:06:17+08:00
+ok TargetBareSeeds/Reversal 2027-01-02T06:06:21+08:00
+ok TargetBareSeeds/LiftComparison 2027-01-02T06:06:24+08:00
+ok TargetBareSeeds/Restrict 2027-01-02T06:06:28+08:00
+ok TargetBareSeeds/Restore 2027-01-02T06:06:33+08:00
+ok TargetBareSeeds/Cofinal 2027-01-02T06:06:37+08:00
+ok TargetBareSeeds/Residual 2027-01-02T06:06:41+08:00
+ok TargetBareSeeds/Transfer 2027-01-02T06:06:46+08:00
+ok TargetBareSeeds/TestsOnly 2027-01-02T06:06:49+08:00
+ok TargetBareSeeds/Root 2027-01-02T06:06:53+08:00
+ok CheckBareSeeds 2027-01-02T06:06:56+08:00
+byte-exact
+Cold verification finished 2027-01-02T06:06:58+08:00
+Independent process, leanchecker -v --fresh CheckBareSeeds
+replaying CheckBareSeeds with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 21:55.54
+Maximum resident set size (kbytes): 8905320
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T06:25:27+08:00
