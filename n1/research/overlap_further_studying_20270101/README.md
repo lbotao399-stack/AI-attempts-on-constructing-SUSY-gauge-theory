@@ -171,6 +171,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Volume limit for the current tests](volume-currents.md) bounds both current frames and their inverses after the cutoff limit. The separated pair estimate keeps the terminal exponent $29/10$ uniformly in the period. [Finite checks](test_np_volume_currents.py) test slab reflections, partitions and the source radius. This step leaves the Ward identities and the vacuum energy open.
 
+* [Magnetic denominators](magnetic-denominators.md) compares the thermal and same-size magnetically twisted integrals up to $\exp(C_\gamma V-\gamma N)$ for $\gamma<\log 2$ in the thermal scalar units. It gives common analytic windows and the signed Wilson derivative before any trace identity. [Checks](test_np_magnetic_denominators.py) include the change of scalar and both seams.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
