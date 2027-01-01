@@ -1,0 +1,570 @@
+{
+  "NativeDelay.Active.live": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Active.test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.After.live": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.After.release": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Alphabet.corr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Alphabet.filled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Alphabet.many": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Alphabet.mass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Alphabet.transfer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Alphabet.zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Audited.aligned": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Audited.prices": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Audited.select": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Checked.aligned": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Checked.prices": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Common.alphabet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Common.contact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Common.contactN": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Common.reflection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Common.zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Delay.both_keep": [
+    "propext"
+  ],
+  "NativeDelay.Fine.constant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Fine.of_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Fine.ready": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.From.at_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.From.delay": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.From.supply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Implements.agree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Implements.all_lists": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Implements.alphabet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Implements.geometry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Implements.limit_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Implements.prices": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Implements.raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Implements.verified": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Kept.common": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Kept.entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Kept.from_prices": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Kept.implements": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.LocalPrices.common": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.LocalPrices.priced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.LocalPrices.select": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.LocalPrices.unique": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Ready.cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Rising.preserve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Together.common": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Uniform.fine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Uniform.reduce": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Verified.charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Verified.exterior": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.Verified.fields": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.alphabet_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.at_cell": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.budget_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.choose_delay": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.common_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.contact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.contactN": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.delay_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.distinct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.drop": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.equality": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.face_dim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.face_layer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.filled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.filtered_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.for_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.geometry_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.implements_of_switch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.in_slots_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.inherit_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.keep_late": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.kept_of_switch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.late_onset": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.layer.grade": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.layer.raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.layer.step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.letters": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.many": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.mass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.measured": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.missed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.one_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.panel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.pay": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.power_free": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.power_nz": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.power_pure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.price_of_equal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.priced_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.protect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.queries": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.realization_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.reflection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.restrict_release": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.same_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.select_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.slack_lim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.slack_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.slots_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.staircase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.truncate_aligned": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.truncate_covariant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.truncate_implements": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.two_windows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.uniform_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.uniform_label": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.uniform_of_ready": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.window_cap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.window_parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.window_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.window_refl": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.window_small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeDelay.word_equal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
