@@ -82,6 +82,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Weight-four arrow formula](second-arrow.md) yields $a_C(\Delta b+r c)=-p\xi d_U$ on independently calibrated lines, with $r\ne0$. Here $b,c$ read $XC_4,SC_6$ on the dimension-eighteen line. [Checks](test_np_second_arrow.py) include 600 homogeneous identities.
 
+* [Displaced pairs](displaced-pairs.md) and [two triples](two-triples.md) give a [four-point Ward relation](four-point-ward.md) between the two odd products and the even measurements, including when the square of the first target vanishes. It identifies the two exceptional zero tests on that branch under the physical hypotheses. [Finite checks](test_np_four_point.py) treat the signs, power choices and line units.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
