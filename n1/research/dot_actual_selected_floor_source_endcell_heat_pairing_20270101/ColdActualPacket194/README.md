@@ -1,0 +1,1 @@
+Actual physical doubled target heat H trace zero at same literal U and selected AP cut, via verified original WilsonFrame trace theorem. One standard3 root. No spectral paired roster, fixed-dimensional weight factor or packed/marked heat claim yet.

@@ -1,0 +1,14 @@
+ActualOldOrdinaryShiftedEndCellCauchy432.lean:61:37: warning: Variable name `hC₂` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldOrdinaryShiftedEndCellCauchy432.lean:79:77: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryShiftedEndCellCauchy432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryShiftedEndCellScale432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

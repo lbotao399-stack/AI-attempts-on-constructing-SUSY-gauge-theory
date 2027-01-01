@@ -1,0 +1,8 @@
+ActualPortPackedMassPhase432.lean:19:16: warning: This simp argument is unused:
+  neg_one_smul
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵i̵,̵n̵e̵g̵_̵o̵n̵e̵_̵s̵m̵u̵l̵,̵s̵m̵u̵l̵_̵n̵e̵g̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵n̵e̵g̵_̵d̵i̵s̵t̵r̵i̵b̵,̵s̵m̵u̵l̵_̵n̵e̵g̵,̵n̵e̵g̵_̵s̵m̵u̵l̵,̵n̵e̵g̵_̵n̵e̵g̵,̵o̵n̵e̵_̵s̵m̵u̵l̵]̵[̲h̲i̲,̲ ̲s̲m̲u̲l̲_̲n̲e̲g̲,̲ ̲F̲i̲n̲s̲e̲t̲.̲s̲u̲m̲_̲n̲e̲g̲_̲d̲i̲s̲t̲r̲i̲b̲,̲ ̲s̲m̲u̲l̲_̲n̲e̲g̲,̲ ̲n̲e̲g̲_̲s̲m̲u̲l̲,̲ ̲n̲e̲g̲_̲n̲e̲g̲,̲ ̲o̲n̲e̲_̲s̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortPackedMassPhase432' depends on axioms: [propext, Classical.choice, Quot.sound]
