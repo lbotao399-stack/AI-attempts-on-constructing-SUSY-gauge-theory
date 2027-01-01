@@ -2389,6 +2389,14 @@ open ChargeLimit.Physical
 #check ChargeLimit.Laplace.Probe.Regime.logs
 #check ChargeLimit.Laplace.Probe.uniform
 #check ChargeLimit.Laplace.Probe.coefficient
+#check ChargeLimit.Saddle.Matching.Pair.zero
+#check ChargeLimit.Saddle.Matching.Pair.all
+#check ChargeLimit.Saddle.Matching.cancellation
+#check ChargeLimit.Saddle.Matching.quantitative
+#check ChargeLimit.Saddle.Matching.shrinking
+#check ChargeLimit.Saddle.Matching.joint
+#check ChargeLimit.Saddle.Matching.coefficients
+#check ChargeLimit.Saddle.Matching.both
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4761,6 +4769,14 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Laplace.Probe.Regime.logs
 #print axioms ChargeLimit.Laplace.Probe.uniform
 #print axioms ChargeLimit.Laplace.Probe.coefficient
+#print axioms ChargeLimit.Saddle.Matching.Pair.zero
+#print axioms ChargeLimit.Saddle.Matching.Pair.all
+#print axioms ChargeLimit.Saddle.Matching.cancellation
+#print axioms ChargeLimit.Saddle.Matching.quantitative
+#print axioms ChargeLimit.Saddle.Matching.shrinking
+#print axioms ChargeLimit.Saddle.Matching.joint
+#print axioms ChargeLimit.Saddle.Matching.coefficients
+#print axioms ChargeLimit.Saddle.Matching.both
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5840,5 +5856,13 @@ run_cmd do
   checkInput env `ChargeLimit.Laplace.Probe.Constants.tame true
   checkInput env `ChargeLimit.Laplace.Probe.uniform true
   checkInput env `ChargeLimit.Laplace.Probe.coefficient true
+  checkInput env `ChargeLimit.Saddle.Matching.balance true
+  checkInput env `ChargeLimit.Saddle.Matching.wilsonAt true
+  checkInput env `ChargeLimit.Saddle.Matching.signedAt true
+  checkInput env `ChargeLimit.Saddle.Matching.quantitative true
+  checkInput env `ChargeLimit.Saddle.Matching.shrinking true
+  checkInput env `ChargeLimit.Saddle.Matching.joint true
+  checkInput env `ChargeLimit.Saddle.Matching.coefficients true
+  checkInput env `ChargeLimit.Saddle.Matching.both true
 
 end ChargeLimitAudit

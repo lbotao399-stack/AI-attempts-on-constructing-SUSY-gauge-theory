@@ -1,6 +1,6 @@
 # The actual finite-temperature coefficient at arbitrarily small probes
 
-[Finite-coupling bound](FULLRATE.md) · [Fixed-period exchange](EXCHANGE.md) · [Uniform minimizing section](CUBIC.md) · [Verification](VERIFY.md)
+[Coefficient convergence](MATCHING.md) · [Finite-coupling bound](FULLRATE.md) · [Fixed-period exchange](EXCHANGE.md) · [Uniform minimizing section](CUBIC.md) · [Verification](VERIFY.md)
 
 Fix an article cutoff $c$. At coarse period $N$ put $m=45N^4$,
 $L=\sqrt{\mathrm{mass}(A)}$, $V(t)=\mathrm{Tree.lift}(A,t)$. Let

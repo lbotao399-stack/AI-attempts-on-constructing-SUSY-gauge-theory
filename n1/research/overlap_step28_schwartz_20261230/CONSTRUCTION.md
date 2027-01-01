@@ -129,6 +129,9 @@ logarithm is used only where the density is proved positive.
 the **actual conditional Wilson integral** has this coefficient in
 the joint limit and in both orders. The proof includes the finite
 fluctuation term and covers every three-color velocity at fixed period.
+[The changing-period comparison](MATCHING.md) controls both true
+one-loop coefficients and all probe speeds on the ordered Pauli rays
+when $m^{15}/\beta\to0$, where $m=45N^4$.
 [Color-balanced insertions](INSERTION.md) also have an integrated
 joint response with the full cutoff denominator and a converging
 fixed-temperature derivative.

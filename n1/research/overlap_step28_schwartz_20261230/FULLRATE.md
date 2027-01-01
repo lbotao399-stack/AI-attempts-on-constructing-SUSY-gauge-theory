@@ -1,6 +1,6 @@
 # Integrated signed response with a period-independent error bound
 
-[Gauge normalization](RATIO.md) · [Strict positivity](MASSPOSITIVE.md) · [All massless orders](MASSLESSJET.md) · [Transverse forms](TRANSVERSE.md) · [Verification](VERIFY.md)
+[Arbitrarily small probes](MATCHING.md) · [Gauge normalization](RATIO.md) · [Strict positivity](MASSPOSITIVE.md) · [All massless orders](MASSLESSJET.md) · [Transverse forms](TRANSVERSE.md) · [Verification](VERIFY.md)
 
 Take an admissible smooth cutoff $c$. At coarse period $N$, set
 $m=45N^4$, $w=\sqrt{(m+\log\beta)/\beta}$, $L=\sqrt{\mathrm{mass}(A)}$
