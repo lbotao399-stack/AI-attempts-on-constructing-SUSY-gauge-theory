@@ -6,18 +6,19 @@ DIR holds the compiled modules of `n1/research/gap_of_theory_20261227/verify.py 
 given. All other modules (LatticeGap, LatticeDag, the packages with the proofs of the leaves, upstream's) are compiled again with
 `--trust=0`. Then the script checks that the conclusion of both theorems is `LatticeGap.Final`, that the open leaves are those of `open.txt`,
 that the conditions inside the data types are those of `conditions.txt` (the kind of each is a judgement, Lean does not check it), and the axioms.
-`open.txt` lists the leaves of `LatticeCharacter.final_of_open_character`. At gluino mass 0, `LatticeCharacter.final_of_massless_character` drops
+`open.txt` lists the leaves of `IndexRoot.final_of_open_index`. At gluino mass 0, `IndexRoot.final_of_massless_index` drops
 `MassComparisonO` and takes only the clause `zero` of `ContactN`.
-`LatticeOpen/Selected.lean` compares these roots with those of `FrameRotations`, these with those of `AxialCurrent`, these with those of `TraceSpin`, these with those of `ChargedWave`, these with those of `SparseRunning`, these with those of `VacuumShare`, the latter with those of `RealSlopes`, and these and their weaker forms with `LatticeOpen.final_of_open` and
+`LatticeOpen/Selected.lean` compares these roots with those of `LatticeCharacter`, these with those of `FrameRotations`, these with those of `AxialCurrent`, these with those of `TraceSpin`, these with those of `ChargedWave`, these with those of `SparseRunning`, these with those of `VacuumShare`, the latter with those of `RealSlopes`, and these and their weaker forms with `LatticeOpen.final_of_open` and
 `LatticeOpen.final_of_massless`. The estimates omit `growth` (#2368). The programme omits `rSquareHalf` (#2414)
 and `filledCells`, and the contact estimate is `ContactIsLowerN` (#2463). `Pointwise` replaces `PeriodicEstimate` (#2510),
 `Signal` replaces `TwistedPair` (#2528), `PointFloor` replaces `ScalarShift` and `SmallBoxes` (#2545), `TwoMultiplet` replaces `HalfMultiplet` (#2718, #2732, #2746),
 `ChiralAlignment.Input` replaces `TwoMultiplet` (#2758), `FrameRotations.Staged` replaces `ShortDistanceFrame` (#2771),
 and `LatticeCharacter.ChargeTwo` replaces `LatticeCharge` (#2780).
+`ChargeTwo` is a theorem from the index modulo four and the condition `turn` on the renormalization.
 `CouplingRate` and the data `Energy.Formulas` are gone, and `PartitionSize` replaces `PartitionBound` (#2558). `Narrow` replaces `CouplingShift` (#2591). `Visible`, `LateFloor` and `WeightedSign` replace
 `TwistBound`, `PointFloor` and `EnergyNonneg` (#2620). `Comparison` and `AtScaleSign`, with the same weights, replace `Visible` and `WeightedSign` (#2651), and `NativePair` replaces `RunningWitness` (#2673). `Pair` replaces
 `NativePair` (#2691).
-`conditions.txt` lists the conditions of the older averaged roots. Those of the present roots are the same without the four fields of `Formulas`.
+`conditions.txt` lists the conditions of the older averaged roots. Those of the present roots are the same without the four fields of `Formulas`, and with `IndexRoot.TurnData.turn`.
 `Weaker.lean` and `Scalar.lean` compare their statements with the same older roots. They change only the estimates
 (`WeakEstimates`) or the scalar (`AveragedRenorm`), respectively. The conditions are listed for the averaged scalar.
 """
@@ -57,9 +58,24 @@ AXIAL = HERE.parent / "overlap_axial_current_20270101"  # upstream's: the equati
 CHIRAL = HERE.parent / "overlap_chiral_alignment_20270101"  # upstream's: a test of the flux in place of the equation for the scalar
 ROTATIONS = HERE.parent / "overlap_frame_rotations_20270101"  # upstream's: the frame at short distance in two stages, first the rotations, then the charge
 CHARACTER = HERE.parent / "overlap_lattice_character_20270101"  # upstream's: one given quarter turn is the charge, from ordered lattice words at mass 0
+ORDER = HERE.parent / "overlap_ordered_index_20270101"  # upstream's: an index divisible by four makes the ordered words vanish exactly
+INDEX = {  # the index theorem: divisible by four on every link field in the support of the cutoff
+    "IndexTransport": HERE.parent / "overlap_index_transport_20270101",
+    "WilsonCompare": HERE.parent / "overlap_wilson_comparison_20270101",
+    "SplitIndex": HERE.parent / "overlap_split_index_20270101",
+    "AffineLinks": HERE.parent / "overlap_affine_links_20270101",
+    "IndexFour": HERE.parent / "overlap_index_four_copies_20270101",
+    "LatticeLinks": HERE.parent / "overlap_lattice_links_20270101",
+}
+FLAT = {  # upstream's packages with their modules beside the README: ordered bases of words, used by the ordered index
+    "PairedWords": HERE.parent / "mass_gap_u05_paired_words_20261230",
+    "TwistedVacuum": HERE.parent / "mass_gap_u05_twisted_vacuum_20261230",
+}
+INDEXROOT = HERE.parent / "lattice_gap_index_root_20270101"  # the present roots: the index theorem in place of `ChargeTwo`
 FORMULAS = {"LatticeDag.Energy.Formulas." + x for x in ("W_hol", "W_eq", "F_def", "FP_def")}  # the conditions that the present roots do not ask for
+TURN = "IndexRoot.TurnData.turn"  # the condition that only the present roots ask for; it has to be proved for the fields of the notes
 THEOREMS = "final_of_open final_of_massless final_of_open_averaged final_of_massless_averaged AveragedRenorm.renorm final_of_open_weak final_of_massless_weak weak_iff final_of_open_selected final_of_massless_selected selected_of_five SelectedEstimates.share SelectedEstimates.pressure shift_iff_bounds equations_of_frame strictFinal_of_massless renorm_exact renorm_atMassZero act_of_frame facts_of_words chargesAct Massless.massComparison Massless.contact massless_atMassZero closed family small".split()
-LEFT = "LatticeCharacter.final_of_open_character LatticeCharacter.final_of_massless_character LatticeCharacter.final_of_open_averaged_character LatticeCharacter.final_of_massless_averaged_character".split()
+LEFT = "IndexRoot.final_of_open_index IndexRoot.final_of_massless_index IndexRoot.final_of_open_averaged_index IndexRoot.final_of_massless_averaged_index".split()
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 PLAIN = {f"overlap_{x}_20261230" for x in ("stress_translation", "current_conservation", "spinor_trace_recovery", "translation_core",
                                            "odd_locality", "vacuum_recovery", "spectrum_condition")}  # their modules have no prefix
@@ -103,6 +119,12 @@ def sources(gap):
     files.update(("ChiralAlignment." + p.stem, p) for p in (CHIRAL / "ChiralAlignment").glob("*.lean"))
     files.update(("FrameRotations." + p.stem, p) for p in (ROTATIONS / "FrameRotations").glob("*.lean"))
     files.update(("LatticeCharacter." + p.stem, p) for p in (CHARACTER / "LatticeCharacter").glob("*.lean"))
+    files.update(("OrderedIndex." + p.stem, p) for p in (ORDER / "OrderedIndex").glob("*.lean"))
+    for name, where in FLAT.items():
+        files.update((name + "." + p.stem, p) for p in where.glob("*.lean"))
+    for name, where in INDEX.items():
+        files.update((name + "." + p.stem, p) for p in (where / name).glob("*.lean"))
+    files.update(("IndexRoot." + p.stem, p) for p in (INDEXROOT / "IndexRoot").glob("*.lean"))
     for module, *_, path in (x.split("\t") for x in (TRIAL / "TRIAL.tsv").read_text().splitlines()):
         files.setdefault(module, HERE.parents[2] / path)
     for root in (GAP, DAG, *PROOFS, HERE):
@@ -126,7 +148,7 @@ def main():
     leaves = [x.split()[:2] for x in (HERE / "open.txt").read_text().splitlines() if x.strip()]
     conditions = [x.split("#")[0].split() for x in (HERE / "conditions.txt").read_text().splitlines() if x.strip()]
     got.ensure({x[0] for x in conditions} == {"prove", "scalar", "definition", "choice"}, "unknown kind in conditions.txt")
-    tops = {"LatticeGap", "LatticeDag", "LatticeOpen", "PhysicalSector", "MassLift", "OrderedMass", "PositiveMass", "SlopeSelection", "ChargeSquare", "FixedWords", "PeriodicTests", "MagneticVacuum", "FirstPeriod", "RealSlopes", "TrialShift", "VacuumShare", "PressureRatio", "SparseRunning", "ChargedWave", "MassScalar", "TraceSpin", "LatticeSymm", "AxialCurrent", "ChiralAlignment", "FrameRotations", "LatticeCharacter", "FittedCoupling"} | {q.name for p in PROOFS for q in p.iterdir() if q.is_dir()}
+    tops = {"LatticeGap", "LatticeDag", "LatticeOpen", "PhysicalSector", "MassLift", "OrderedMass", "PositiveMass", "SlopeSelection", "ChargeSquare", "FixedWords", "PeriodicTests", "MagneticVacuum", "FirstPeriod", "RealSlopes", "TrialShift", "VacuumShare", "PressureRatio", "SparseRunning", "ChargedWave", "MassScalar", "TraceSpin", "LatticeSymm", "AxialCurrent", "ChiralAlignment", "FrameRotations", "LatticeCharacter", "OrderedIndex", "IndexRoot", "FittedCoupling", *INDEX, *FLAT} | {q.name for p in PROOFS for q in p.iterdir() if q.is_dir()}
     deps, todo = {}, list(ours)
     while todo:
         m = todo.pop()
@@ -180,8 +202,8 @@ def main():
         inside, listed = set(re.findall(r"(?<!left )\bcondition (\S+)", out)), {x for _, x in conditions}
         got.ensure(inside == listed, f"the conditions inside the data types differ from conditions.txt: {inside ^ listed}")
         left = set(re.findall(r"\bleft condition (\S+)", out))
-        got.ensure(FORMULAS <= inside and left == inside - FORMULAS, f"the conditions of the present roots are not those of conditions.txt without Formulas: {left ^ (inside - FORMULAS)}")
-        conditions = [x for x in conditions if x[1] in left]
+        got.ensure(FORMULAS <= inside and left == (inside - FORMULAS) | {TURN}, f"the conditions of the present roots are not those of conditions.txt without Formulas and with {TURN}: {left ^ (inside - FORMULAS | {TURN})}")
+        conditions = [x for x in conditions if x[1] in left] + [["prove", TURN]]
         lists = re.findall(r"depends on axioms: \[([^\]]*)\]", out)
         got.ensure(len(lists) + out.count("does not depend on any axioms") == len(THEOREMS + LEFT), out)
         used = {x.strip() for y in lists for x in y.split(",")}
