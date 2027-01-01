@@ -264,6 +264,7 @@ import ChargeLimit.JointLaw.EndPoint
 import ChargeLimit.FlatPressure.Limit
 import ChargeLimit.Brillouin.Endpoint
 import ChargeLimit.NearRay.Haar
+import ChargeLimit.OrbitPatch.Limit
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

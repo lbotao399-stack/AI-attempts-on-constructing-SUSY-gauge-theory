@@ -1,6 +1,6 @@
 # Short-interval sampling for the massless overlap Pfaffian
 
-[Guide](README.md) · [Free pressure](FREEENERGY.md) · [Complex perturbations](GAUGECHOICE.md) · [Haar comparison](BULK.md)
+[Guide](README.md) · [Application to Wilson integrals](ORBITPATCH.md) · [Free pressure](FREEENERGY.md) · [Complex perturbations](GAUGECHOICE.md) · [Haar comparison](BULK.md)
 
 A lower bound for the normalized massless determinant has to accommodate
 zeros. The [previous sampling argument](BULK.md) loses a constant in the
@@ -84,6 +84,6 @@ In particular
  \frac{\log B}V\le
  (K r^2+2/V)(1+\log(48D))+12/D.
 \]
-The small-angle restriction and the change of the other density
-factors still have to be accounted for when applying this result
-to the full Wilson integral.
+The [orbit comparison](ORBITPATCH.md) accounts for the small-angle
+restriction and the change of the other density factors in the full
+Wilson integral.

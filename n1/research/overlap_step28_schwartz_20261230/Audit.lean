@@ -2972,6 +2972,30 @@ open ChargeLimit.Physical
 #check ChargeLimit.NearRay.Test.integrate
 #check ChargeLimit.NearRay.Test.haar
 #check ChargeLimit.NearRay.log_toll
+#check ChargeLimit.OrbitPatch.gauge_dist
+#check ChargeLimit.OrbitPatch.law_mean
+#check ChargeLimit.OrbitPatch.unit
+#check ChargeLimit.OrbitPatch.change
+#check ChargeLimit.OrbitPatch.orbit
+#check ChargeLimit.OrbitPatch.normalized
+#check ChargeLimit.OrbitPatch.bound
+#check ChargeLimit.OrbitPatch.room
+#check ChargeLimit.OrbitPatch.guard_fixed
+#check ChargeLimit.OrbitPatch.Room.product
+#check ChargeLimit.OrbitPatch.marginal_integral
+#check ChargeLimit.OrbitPatch.Room.marginal
+#check ChargeLimit.OrbitPatch.compact
+#check ChargeLimit.OrbitPatch.retained_le
+#check ChargeLimit.OrbitPatch.source_ge
+#check ChargeLimit.OrbitPatch.window
+#check ChargeLimit.OrbitPatch.shift
+#check ChargeLimit.OrbitPatch.Inputs.test
+#check ChargeLimit.OrbitPatch.comparison
+#check ChargeLimit.OrbitPatch.feasible
+#check ChargeLimit.OrbitPatch.expense_le
+#check ChargeLimit.OrbitPatch.law_exists
+#check ChargeLimit.OrbitPatch.Law.lower
+#check ChargeLimit.OrbitPatch.limit
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5927,6 +5951,30 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.NearRay.Test.integrate
 #print axioms ChargeLimit.NearRay.Test.haar
 #print axioms ChargeLimit.NearRay.log_toll
+#print axioms ChargeLimit.OrbitPatch.gauge_dist
+#print axioms ChargeLimit.OrbitPatch.law_mean
+#print axioms ChargeLimit.OrbitPatch.unit
+#print axioms ChargeLimit.OrbitPatch.change
+#print axioms ChargeLimit.OrbitPatch.orbit
+#print axioms ChargeLimit.OrbitPatch.normalized
+#print axioms ChargeLimit.OrbitPatch.bound
+#print axioms ChargeLimit.OrbitPatch.room
+#print axioms ChargeLimit.OrbitPatch.guard_fixed
+#print axioms ChargeLimit.OrbitPatch.Room.product
+#print axioms ChargeLimit.OrbitPatch.marginal_integral
+#print axioms ChargeLimit.OrbitPatch.Room.marginal
+#print axioms ChargeLimit.OrbitPatch.compact
+#print axioms ChargeLimit.OrbitPatch.retained_le
+#print axioms ChargeLimit.OrbitPatch.source_ge
+#print axioms ChargeLimit.OrbitPatch.window
+#print axioms ChargeLimit.OrbitPatch.shift
+#print axioms ChargeLimit.OrbitPatch.Inputs.test
+#print axioms ChargeLimit.OrbitPatch.comparison
+#print axioms ChargeLimit.OrbitPatch.feasible
+#print axioms ChargeLimit.OrbitPatch.expense_le
+#print axioms ChargeLimit.OrbitPatch.law_exists
+#print axioms ChargeLimit.OrbitPatch.Law.lower
+#print axioms ChargeLimit.OrbitPatch.limit
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -7543,5 +7591,29 @@ run_cmd do
   checkInput env `ChargeLimit.NearRay.Test.integrate true
   checkInput env `ChargeLimit.NearRay.Test.haar true
   checkInput env `ChargeLimit.NearRay.log_toll true
+  checkInput env `ChargeLimit.OrbitPatch.gauge_dist true
+  checkInput env `ChargeLimit.OrbitPatch.law_mean true
+  checkInput env `ChargeLimit.OrbitPatch.unit true
+  checkInput env `ChargeLimit.OrbitPatch.change true
+  checkInput env `ChargeLimit.OrbitPatch.orbit true
+  checkInput env `ChargeLimit.OrbitPatch.normalized true
+  checkInput env `ChargeLimit.OrbitPatch.bound true
+  checkInput env `ChargeLimit.OrbitPatch.room true
+  checkInput env `ChargeLimit.OrbitPatch.guard_fixed true
+  checkInput env `ChargeLimit.OrbitPatch.Room.product true
+  checkInput env `ChargeLimit.OrbitPatch.marginal_integral true
+  checkInput env `ChargeLimit.OrbitPatch.Room.marginal true
+  checkInput env `ChargeLimit.OrbitPatch.compact true
+  checkInput env `ChargeLimit.OrbitPatch.retained_le true
+  checkInput env `ChargeLimit.OrbitPatch.source_ge true
+  checkInput env `ChargeLimit.OrbitPatch.window true
+  checkInput env `ChargeLimit.OrbitPatch.shift true
+  checkInput env `ChargeLimit.OrbitPatch.Inputs.test true
+  checkInput env `ChargeLimit.OrbitPatch.comparison true
+  checkInput env `ChargeLimit.OrbitPatch.feasible true
+  checkInput env `ChargeLimit.OrbitPatch.expense_le true
+  checkInput env `ChargeLimit.OrbitPatch.law_exists true
+  checkInput env `ChargeLimit.OrbitPatch.Law.lower true
+  checkInput env `ChargeLimit.OrbitPatch.limit true
 
 end ChargeLimitAudit
