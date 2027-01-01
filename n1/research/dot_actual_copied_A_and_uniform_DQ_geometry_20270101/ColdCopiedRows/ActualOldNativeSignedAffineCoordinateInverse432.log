@@ -1,0 +1,26 @@
+ActualOldNativeSignedAffineCoordinateInverse432.lean:29:18: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵i̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵t̵o̵N̵a̵t̵i̵v̵e̵S̵i̵t̵e̵]̵[̲h̲i̲,̲ ̲t̲o̲N̲a̲t̲i̲v̲e̲S̲i̲t̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeSignedAffineCoordinateInverse432.lean:45:18: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵i̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵t̵o̵N̵a̵t̵i̵v̵e̵S̵i̵t̵e̵]̵[̲h̲i̲,̲ ̲t̲o̲N̲a̲t̲i̲v̲e̲S̲i̲t̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeAffineChannelCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAffineSignedStoredInvLeft432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAffineSignedStoredInvRight432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAffinePhysicalColumnOutside432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

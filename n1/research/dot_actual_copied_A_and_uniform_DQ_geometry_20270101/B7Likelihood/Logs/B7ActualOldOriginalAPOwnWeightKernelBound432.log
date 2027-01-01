@@ -1,0 +1,3 @@
+'B7ActualOldOriginalObsGauge.actual_charge_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_A_majorana_entry_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_majorana_entry_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]

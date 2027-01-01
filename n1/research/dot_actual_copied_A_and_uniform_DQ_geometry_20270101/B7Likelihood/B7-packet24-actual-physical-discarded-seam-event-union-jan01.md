@@ -1,0 +1,7 @@
+# Actual discarded physical support reduces to opposite seam face failure probabilities
+Native Lean4.32 --trust=0 EXIT0, named roots standard3. If normalized actual original A weight nonzero outside common admission, all own original face factors nonzero, opposite original P gaugeDensity zero, so an opposite Pface=0 must occur on active seam (not common face, not inactive μ≥ν). Symmetric for P weight outside common. Face functions continuous by true original plaquette and magnetic lift continuity, zero event closed. Finite indicator union integration under the exact own law gives each discarded physical probability ≤ sum of opposite seam collar-zero event own probabilities. Exact active seam cardinality≤12n³, so a uniform bound δ for these actual one-face probabilities gives ≤12n³δ. No assumption or proof yet that δ decays, no score.
+| Module | Source SHA256 | Object SHA256 | Log SHA256 |
+|---|---|---|---|
+| B7ActualOldOriginalAPSeamSupportEvents432 | 6b9e3d108b40964ebb5bc55c0d4ab901baed971d6a038840890378883645adcd | a294484c9120e845f4fb0f682bd9e1fd1d90e14c720a248abb394b866bd71299 | 45428eb79f007307d4459de682e3479f6c8cfa2990341a9f8eccaf4382abc618 |
+| B7ActualOldOriginalAPSeamLossUnion432 | c9548d08ba5322b8ed1d529f0865d1216d2644dfe858e5205e0ada8c984aa1ad | 243680b2fbb7daefec8d3e6a8b551a9a717f7bcce13027aabeed23d03ce1c0bf | e331ef54ffa95c125e26ed693549e1ac50d58860bcde67dafd01ecfd9a2b4c7c |
+Prior exact support/likelihood ratio manifest 3190d63a3a4d31e6e9ef21dd28f5d096ba2b3e593d28a369f9d21f21d5fcfd26.

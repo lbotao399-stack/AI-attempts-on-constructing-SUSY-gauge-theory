@@ -1,0 +1,3 @@
+'B7ActualOldOriginalObsGauge.actual_interiorA_Haar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_interiorP_Haar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.interiorPCoordinates_second' depends on axioms: [propext, Classical.choice, Quot.sound]

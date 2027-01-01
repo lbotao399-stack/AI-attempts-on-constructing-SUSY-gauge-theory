@@ -1,0 +1,31 @@
+ActualOldNativeCommonAxialGaugeRectangle432.lean:72:49: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵R̵a̵w̵P̵a̵t̵c̵h̵U̵n̵i̵t̵4̵3̵2̵,̵h̵j̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵j̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲R̲a̲w̲P̲a̲t̲c̲h̲U̲n̲i̲t̲4̲3̲2̲,̲ ̲h̲j̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeCommonAxialGaugeRectangle432.lean:70:48: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldNativeCommonAxialGaugeRectangle432.lean:72:62: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldNativeCommonAxialGaugeRectangle432.lean:72:76: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldNativeCommonAxialGaugeRectangle432.lean:72:62: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldNativeCommonAxialGaugeRectangle432.lean:72:76: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldNativeCommonAxialGaugeRectangle432.lean:70:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualOldNativeCommonAxialGaugeRectangle432.lean:70:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldRectCommonAxialGaugeBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,10 @@
+src/B7ActualOldOriginalAPRawPureGaugeObstruction432.lean:38:21: warning: This simp argument is unused:
+  OfNat.ofNat_ne_one
+
+Hint: Omit it from the simp argument list.
+  simp only [̵i̵f̵_̵t̵r̵u̵e̵,̵O̵f̵N̵a̵t̵.̵o̵f̵N̵a̵t̵_̵n̵e̵_̵o̵n̵e̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵s̵h̵o̵w̵ ̵(̵0̵:̵F̵i̵n̵ ̵4̵)̵≠̵2̵[̲i̲f̲_̲t̲r̲u̲e̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲,̲ ̲s̲h̲o̲w̲ ̲(̲0̲ ̲:̲ ̲F̲i̲n̲ ̲4̲)̲ ̲≠̲ ̲2̲ by d̵e̵c̵i̵d̵e̵,̵s̵h̵o̵w̵ ̵(̵0̵:̵F̵i̵n̵ ̵4̵)̵≠̵3̵d̲e̲c̲i̲d̲e̲,̲ ̲s̲h̲o̲w̲ ̲(̲0̲ ̲:̲ ̲F̲i̲n̲ ̲4̲)̲ ̲≠̲ ̲3̲ by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'B7ActualOldOriginalObsGauge.specialGauge_magnetic_seam_matrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

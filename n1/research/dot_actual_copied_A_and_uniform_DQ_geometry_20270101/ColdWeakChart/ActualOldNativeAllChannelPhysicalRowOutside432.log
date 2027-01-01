@@ -1,0 +1,12 @@
+'Step17Source.Occupied.Marked.actualOldNativeAllChannelRawFineOutside432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAllChannelRawNoiseOutside432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAllChannelSelectedFineOutside432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAllChannelSelectedNoiseOutside432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

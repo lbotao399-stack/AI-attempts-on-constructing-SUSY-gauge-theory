@@ -1,0 +1,8 @@
+b1-resume/ActualOldNativeAnchorEnvelopeToWeightedCaps432.lean:22:32: warning: Variable name `hρ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeAnchorEnvelopeToWeightedCaps432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
