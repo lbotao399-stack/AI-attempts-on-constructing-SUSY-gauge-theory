@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "YM.Push.FREE_RESOLVENT.BlockRate": "f8f6955016ae73b5106011bce8049427a4b3cfb8270befba4ede05cbe0932777",
+    "YM.Push.FREE_RESOLVENT.TensorPrice": "af7812ff14a303eb168a3b3ee493b1bf9260b4342676ddd92c612973edc7d3fd",
+    "YM.Work.B02.Slab": "a3f315379518bdd154ab8e95184b30bd31c0734483f2445c39a7fd55c667b8e0"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.Push.FREE_RESOLVENT.Growth",
+  "objectSHA256": "fd64c239eb210323dc2ec93b9532569645e141c87453a22b708061cf3f9e5375",
+  "source": "YM/Push/FREE_RESOLVENT/Growth.lean",
+  "sourceSHA256": "eaaedb24aca66f1f8d1ffd3e77e96e288b7d4170afa57a76d39d871f9cbb2a62"
+}
