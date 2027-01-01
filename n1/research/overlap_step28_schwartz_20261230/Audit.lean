@@ -2737,6 +2737,27 @@ open ChargeLimit.Physical
 #check ChargeLimit.VectorLoop.MeshLimit.gauge_step
 #check ChargeLimit.VectorLoop.MeshLimit.coupled_step
 #check ChargeLimit.VectorLoop.MeshLimit.measured_step
+#check ChargeLimit.VectorLoop.RealWave.polarize
+#check ChargeLimit.VectorLoop.RealWave.backward_s
+#check ChargeLimit.VectorLoop.RealWave.wilson_s
+#check ChargeLimit.VectorLoop.RealWave.smooth
+#check ChargeLimit.VectorLoop.RealWave.real_plane
+#check ChargeLimit.VectorLoop.RealWave.signal_at
+#check ChargeLimit.VectorLoop.RealWave.link_eq
+#check ChargeLimit.VectorLoop.RealWave.first
+#check ChargeLimit.VectorLoop.RealWave.invariant
+#check ChargeLimit.VectorLoop.RealWave.corners_eq
+#check ChargeLimit.VectorLoop.RealWave.forward_eq
+#check ChargeLimit.VectorLoop.RealWave.backward_eq
+#check ChargeLimit.VectorLoop.RealWave.wilson_eq
+#check ChargeLimit.VectorLoop.RealWave.energy_eq
+#check ChargeLimit.VectorLoop.RealWave.pair_eq
+#check ChargeLimit.VectorLoop.RealWave.regular
+#check ChargeLimit.VectorLoop.RealWave.twice_energy
+#check ChargeLimit.VectorLoop.RealWave.mixed_neg
+#check ChargeLimit.VectorLoop.RealWave.response_eq
+#check ChargeLimit.VectorLoop.RealWave.joint_eq
+#check ChargeLimit.VectorLoop.RealWave.joint_limit
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5457,6 +5478,27 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.VectorLoop.MeshLimit.gauge_step
 #print axioms ChargeLimit.VectorLoop.MeshLimit.coupled_step
 #print axioms ChargeLimit.VectorLoop.MeshLimit.measured_step
+#print axioms ChargeLimit.VectorLoop.RealWave.polarize
+#print axioms ChargeLimit.VectorLoop.RealWave.backward_s
+#print axioms ChargeLimit.VectorLoop.RealWave.wilson_s
+#print axioms ChargeLimit.VectorLoop.RealWave.smooth
+#print axioms ChargeLimit.VectorLoop.RealWave.real_plane
+#print axioms ChargeLimit.VectorLoop.RealWave.signal_at
+#print axioms ChargeLimit.VectorLoop.RealWave.link_eq
+#print axioms ChargeLimit.VectorLoop.RealWave.first
+#print axioms ChargeLimit.VectorLoop.RealWave.invariant
+#print axioms ChargeLimit.VectorLoop.RealWave.corners_eq
+#print axioms ChargeLimit.VectorLoop.RealWave.forward_eq
+#print axioms ChargeLimit.VectorLoop.RealWave.backward_eq
+#print axioms ChargeLimit.VectorLoop.RealWave.wilson_eq
+#print axioms ChargeLimit.VectorLoop.RealWave.energy_eq
+#print axioms ChargeLimit.VectorLoop.RealWave.pair_eq
+#print axioms ChargeLimit.VectorLoop.RealWave.regular
+#print axioms ChargeLimit.VectorLoop.RealWave.twice_energy
+#print axioms ChargeLimit.VectorLoop.RealWave.mixed_neg
+#print axioms ChargeLimit.VectorLoop.RealWave.response_eq
+#print axioms ChargeLimit.VectorLoop.RealWave.joint_eq
+#print axioms ChargeLimit.VectorLoop.RealWave.joint_limit
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6832,5 +6874,26 @@ run_cmd do
   checkInput env `ChargeLimit.VectorLoop.MeshLimit.gauge_step true
   checkInput env `ChargeLimit.VectorLoop.MeshLimit.coupled_step true
   checkInput env `ChargeLimit.VectorLoop.MeshLimit.measured_step true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.polarize true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.backward_s true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.wilson_s true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.smooth true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.real_plane true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.signal_at true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.link_eq true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.first true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.invariant true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.corners_eq true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.forward_eq true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.backward_eq true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.wilson_eq true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.energy_eq true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.pair_eq true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.regular true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.twice_energy true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.mixed_neg true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.response_eq true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.joint_eq true
+  checkInput env `ChargeLimit.VectorLoop.RealWave.joint_limit true
 
 end ChargeLimitAudit
