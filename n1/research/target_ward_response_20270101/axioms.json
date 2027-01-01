@@ -1,0 +1,397 @@
+{
+  "TargetWardResponse.actual_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.add_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.all_absolute": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.all_colors": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.all_cutoffs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.all_pointwise": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.allowance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.charge_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.column_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.column_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.continuous_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.contract": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.contract_absolute": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.contract_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.contract_congr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.contract_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.contract_integral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.contract_law": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.contract_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.difference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.difference_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.each_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.either": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.exact_reading": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.fermion_raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.first_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.follow_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.forceCentered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.forceCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.forceRaw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.force_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.force_mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.gamma_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.gaugePart": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.gauge_absolute": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.gauge_finite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.gauge_reading": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.insertion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.interchange": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.mass_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.observed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.one_color": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.one_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.original_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.panel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.panel_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.panel_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.plane": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.poly_column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.poly_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.polynomial_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.price_on_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.product_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.raw_shift_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.raw_vanishes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.reorder_slope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.reorder_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.response_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.response_from_mass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.response_on_list": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.rowPrice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.row_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.shiftCentered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.shiftCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.shiftRaw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.shift_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.shift_law": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.shift_measurable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.shift_pointwise": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.signed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.slope_mark": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.slope_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.small_mass_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.spin_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.three_terms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.total": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.total_decay": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.total_mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardResponse.triple_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
