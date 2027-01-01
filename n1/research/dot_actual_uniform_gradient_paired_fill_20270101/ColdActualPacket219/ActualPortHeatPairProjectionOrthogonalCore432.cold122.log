@@ -1,0 +1,9 @@
+ActualPortHeatPairProjectionOrthogonalCore432.lean:56:48: warning: This simp argument is unused:
+  IsStarProjection
+
+Hint: Omit it from the simp argument list.
+  simp [actualPortHeatPairsProjection432,̵I̵s̵S̵t̵a̵r̵P̵r̵o̵j̵e̵c̵t̵i̵o̵n̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortHeatPairProjectionOrthogonal432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortHeatPairsProjectionFacts432' depends on axioms: [propext, Classical.choice, Quot.sound]

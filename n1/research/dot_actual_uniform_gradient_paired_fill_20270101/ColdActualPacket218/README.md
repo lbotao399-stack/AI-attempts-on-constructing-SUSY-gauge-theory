@@ -1,0 +1,1 @@
+Exact finite CFC thermal scalar on same paired eigenroster. If trace P_i=2 and trace H=0, sum of real pair eigenvalues zero, exact product (1+exp(2sλ))=2^paircount exp(Re trace logcosh(sH)/2). Strict EXIT0 std3. Actual physical trace H zero proved separately p194, actual pair roster normalization and marked density remain separate.

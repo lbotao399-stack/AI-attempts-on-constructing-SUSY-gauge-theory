@@ -1,0 +1,7 @@
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryAliasReflectOffset432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryAliasReflectMomentum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryAliasInverseOppositePhase432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
