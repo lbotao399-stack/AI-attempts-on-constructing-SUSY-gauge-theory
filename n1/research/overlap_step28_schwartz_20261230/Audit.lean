@@ -2375,6 +2375,20 @@ open ChargeLimit.Physical
 #check ChargeLimit.Saddle.signed_ray
 #check ChargeLimit.Saddle.signed_cubic
 #check ChargeLimit.Saddle.full_rate
+#check ChargeLimit.Laplace.Probe.restore_group
+#check ChargeLimit.Laplace.Probe.restore_tangent
+#check ChargeLimit.Laplace.Probe.zero_sum
+#check ChargeLimit.Laplace.Probe.phase_eq
+#check ChargeLimit.Laplace.Probe.stamp_total
+#check ChargeLimit.Laplace.Probe.phase_control
+#check ChargeLimit.Laplace.Probe.major_small
+#check ChargeLimit.Laplace.Probe.Constants.tame
+#check ChargeLimit.Laplace.Probe.turn_field
+#check ChargeLimit.Laplace.Probe.turn_raw
+#check ChargeLimit.Laplace.Probe.average_eq
+#check ChargeLimit.Laplace.Probe.Regime.logs
+#check ChargeLimit.Laplace.Probe.uniform
+#check ChargeLimit.Laplace.Probe.coefficient
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4733,6 +4747,20 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Saddle.signed_ray
 #print axioms ChargeLimit.Saddle.signed_cubic
 #print axioms ChargeLimit.Saddle.full_rate
+#print axioms ChargeLimit.Laplace.Probe.restore_group
+#print axioms ChargeLimit.Laplace.Probe.restore_tangent
+#print axioms ChargeLimit.Laplace.Probe.zero_sum
+#print axioms ChargeLimit.Laplace.Probe.phase_eq
+#print axioms ChargeLimit.Laplace.Probe.stamp_total
+#print axioms ChargeLimit.Laplace.Probe.phase_control
+#print axioms ChargeLimit.Laplace.Probe.major_small
+#print axioms ChargeLimit.Laplace.Probe.Constants.tame
+#print axioms ChargeLimit.Laplace.Probe.turn_field
+#print axioms ChargeLimit.Laplace.Probe.turn_raw
+#print axioms ChargeLimit.Laplace.Probe.average_eq
+#print axioms ChargeLimit.Laplace.Probe.Regime.logs
+#print axioms ChargeLimit.Laplace.Probe.uniform
+#print axioms ChargeLimit.Laplace.Probe.coefficient
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5807,5 +5835,10 @@ run_cmd do
   checkInput env `ChargeLimit.Massless.Chart true
   checkInput env `ChargeLimit.Saddle.Both true
   checkInput env `ChargeLimit.Saddle.fermion true
+  checkInput env `ChargeLimit.Laplace.Probe.extent true
+  checkInput env `ChargeLimit.Laplace.Probe.Curves true
+  checkInput env `ChargeLimit.Laplace.Probe.Constants.tame true
+  checkInput env `ChargeLimit.Laplace.Probe.uniform true
+  checkInput env `ChargeLimit.Laplace.Probe.coefficient true
 
 end ChargeLimitAudit

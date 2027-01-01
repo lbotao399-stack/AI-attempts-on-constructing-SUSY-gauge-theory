@@ -1006,6 +1006,11 @@ INPUTS = (
     "ChargeLimit.Massless.Chart",
     "ChargeLimit.Saddle.Both",
     "ChargeLimit.Saddle.fermion",
+    "ChargeLimit.Laplace.Probe.extent",
+    "ChargeLimit.Laplace.Probe.Curves",
+    "ChargeLimit.Laplace.Probe.Constants.tame",
+    "ChargeLimit.Laplace.Probe.uniform",
+    "ChargeLimit.Laplace.Probe.coefficient",
 )
 
 
