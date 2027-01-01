@@ -1689,6 +1689,21 @@ open ChargeLimit.Physical
 #check ChargeLimit.Whitney.pythagoras
 #check ChargeLimit.Whitney.equality
 #check ChargeLimit.Whitney.bounds
+#check ChargeLimit.Whitney.variance
+#check ChargeLimit.Whitney.trial
+#check ChargeLimit.Whitney.bridge
+#check ChargeLimit.Whitney.flux_price
+#check ChargeLimit.Whitney.off
+#check ChargeLimit.Whitney.close
+#check ChargeLimit.Whitney.kinetic
+#check ChargeLimit.Whitney.flat
+#check ChargeLimit.Whitney.mixed
+#check ChargeLimit.Whitney.force
+#check ChargeLimit.Whitney.shift_schur
+#check ChargeLimit.Whitney.transfer
+#check ChargeLimit.Whitney.strong
+#check ChargeLimit.Whitney.principal
+#check ChargeLimit.Whitney.eigen
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3361,6 +3376,21 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Whitney.pythagoras
 #print axioms ChargeLimit.Whitney.equality
 #print axioms ChargeLimit.Whitney.bounds
+#print axioms ChargeLimit.Whitney.variance
+#print axioms ChargeLimit.Whitney.trial
+#print axioms ChargeLimit.Whitney.bridge
+#print axioms ChargeLimit.Whitney.flux_price
+#print axioms ChargeLimit.Whitney.off
+#print axioms ChargeLimit.Whitney.close
+#print axioms ChargeLimit.Whitney.kinetic
+#print axioms ChargeLimit.Whitney.flat
+#print axioms ChargeLimit.Whitney.mixed
+#print axioms ChargeLimit.Whitney.force
+#print axioms ChargeLimit.Whitney.shift_schur
+#print axioms ChargeLimit.Whitney.transfer
+#print axioms ChargeLimit.Whitney.strong
+#print axioms ChargeLimit.Whitney.principal
+#print axioms ChargeLimit.Whitney.eigen
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4017,5 +4047,12 @@ run_cmd do
   checkInput env `ChargeLimit.Whitney.vertical true
   checkInput env `ChargeLimit.Whitney.minimizing true
   checkInput env `ChargeLimit.Whitney.schur true
+  checkInput env `ChargeLimit.Whitney.defect true
+  checkInput env `ChargeLimit.Whitney.slope true
+  checkInput env `ChargeLimit.Whitney.lap true
+  checkInput env `ChargeLimit.Whitney.lapEdges true
+  checkInput env `ChargeLimit.Whitney.kernel true
+  checkInput env `ChargeLimit.Whitney.induced true
+  checkInput env `ChargeLimit.Whitney.remainder true
 
 end ChargeLimitAudit

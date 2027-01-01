@@ -222,8 +222,9 @@ symmetries. Applying the theorem to the interacting arrays requires
 a derivation of that slot list at the relevant grading, covariance
 after localization and an estimate on the remaining array. The two
 tree identities apply **after** the generator, field and source
-conventions have been synchronized. The actual two-link pushdown,
-its leading symbols and the nonlinear correction to the measured
-tree values need separate control. The finite-dimensional
+conventions have been synchronized. The [constrained real quadratic action](WHITNEY.md)
+has the required principal force with a uniform fourth-difference
+error. Passing to the interacting two-link pushdown and bounding
+nonlinear corrections to the measured tree values need further work. The finite-dimensional
 calculation by itself gives no estimate on the transported leakage
 or the separated signed correlations.

@@ -616,6 +616,13 @@ INPUTS = (
     "ChargeLimit.Whitney.vertical",
     "ChargeLimit.Whitney.minimizing",
     "ChargeLimit.Whitney.schur",
+    "ChargeLimit.Whitney.defect",
+    "ChargeLimit.Whitney.slope",
+    "ChargeLimit.Whitney.lap",
+    "ChargeLimit.Whitney.lapEdges",
+    "ChargeLimit.Whitney.kernel",
+    "ChargeLimit.Whitney.induced",
+    "ChargeLimit.Whitney.remainder",
 )
 
 

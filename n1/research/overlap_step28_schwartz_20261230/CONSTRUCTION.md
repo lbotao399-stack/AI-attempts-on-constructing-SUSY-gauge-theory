@@ -69,7 +69,8 @@ equation coefficients running, in this same separated reading.
 [The coarse action formula](PUSHDOWN.md) gives the same readings
 by differentiating the common conditional polynomial.
 [The flat constrained problem](WHITNEY.md) has a unique minimizing
-curvature and uniform two-sided bounds by the coarse action.
+curvature. Its leading Maxwell coefficient is one and the force
+error is bounded by the square of the lattice Laplacian.
 [The fine-link estimate](FORCE.md) bounds its undivided density
 derivative, retaining action suppression for distinct failed squares.
 [The centered equations](CENTERED.md) identify the two remaining
