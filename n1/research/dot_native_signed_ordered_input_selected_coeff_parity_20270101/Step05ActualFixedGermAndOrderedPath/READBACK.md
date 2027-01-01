@@ -1,0 +1,2 @@
+# Step05 packet-resume135
+Native Lean4.32 trust0 EXIT0 standard3; independent B1 accepts exact 7bc87951/9e742287 and84fd3a67/9c5a16d4. Fixed ambient finite-dimensional C∞ germ compact small-ball uniform all finite K jets and comp bound k! C D^k before arbitrary input ambient. Actual original physical arbitrary-background signed path same actual ordered descriptor group/product exact actualFramePathMatrix and uniform all K path length costs. No selected DQ C7 yet.

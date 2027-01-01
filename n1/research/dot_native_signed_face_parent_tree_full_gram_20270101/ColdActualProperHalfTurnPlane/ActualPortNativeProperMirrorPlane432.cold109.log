@@ -1,0 +1,11 @@
+ActualPortNativeProperMirrorPlane432.lean:21:26: warning: This simp argument is unused:
+  Pi.smul_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵P̵i̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵n̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵[̲P̲i̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲ ̲n̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortNativeMirrorTurnTime432' depends on axioms: [propext, Quot.sound]
+'Paper.actualPortNativeMirrorTurnNodeTime432' depends on axioms: [propext, Quot.sound]
+'Paper.actualPortNativeMirrorPlaneTranslation432' depends on axioms: [propext]
+'Paper.actualPortNativeOddMirrorPlane432' depends on axioms: [propext]

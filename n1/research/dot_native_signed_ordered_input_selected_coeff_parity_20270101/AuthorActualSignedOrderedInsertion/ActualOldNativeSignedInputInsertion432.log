@@ -1,0 +1,20 @@
+ActualOldNativeSignedInputInsertion432.lean:60:78: warning: This simp argument is unused:
+  neg_add
+
+Hint: Omit it from the simp argument list.
+  simp [actualOldNativeSignedFrameInput432, ̲hh, ̲actualOldRootColorRotate432,n̵e̵g̵_̵a̵d̵d̵,̵ ̲mul_add,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲Finset.sum_add_distrib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeSignedInputInsertion432.lean:60:118: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldNativeFrameExpGroupGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSignedInputInsertion432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSignedCopiedInsertion432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

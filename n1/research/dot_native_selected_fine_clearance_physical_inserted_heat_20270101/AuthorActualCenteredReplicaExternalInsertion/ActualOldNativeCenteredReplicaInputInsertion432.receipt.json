@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativePhysicalInputInsertion432": "a12656cb8b003689b615c2dc375d0f96daa88497e4f1150de025abed378f63c4",
+    "ActualOldNativeSignedAffineCoordinates432": "e78a36d7e638f83f76c13632a4824579195e129ea4f0fa13999f0f297d5a31cf"
+  },
+  "exit": 0,
+  "logSHA256": "7e13620a0460138f27943607747f1782ca5c67b56de34d1dd1d64c58cd809556",
+  "module": "ActualOldNativeCenteredReplicaInputInsertion432",
+  "objectSHA256": "cc6c27298ae94dcda86796e38852ff7569d944b6b5517018c59949d678e0f954",
+  "sourceSHA256": "65bcf7e5799dd0cf0721049d62734dd611a4d21fc0b71c709712f172f786de28",
+  "wallSeconds": 21.95451371499803
+}
