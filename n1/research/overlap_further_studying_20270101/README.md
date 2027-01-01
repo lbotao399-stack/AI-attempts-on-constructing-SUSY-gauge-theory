@@ -152,6 +152,12 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Deleting default tests](deleted-tests.md) gives one bounded prescription for every term with the raw column, independent incoming projector and aligned compatible compression. It records the real data determining the local integral. [SU(2) checks](test_np_deleted_tests.py) include a change on a non-tree edge with no change of the tree gauge.
 
+* [Physical step](physical-step.md) assembles the actual one-step
+  massless integral and its polarized marked bounds, including the
+  signed raw lists, a common gauge sample and the sharp estimate
+  before the two readings. [Finite test](test_np_physical_step.py)
+  checks the joint moment and the multiplicity in restoring exclusions.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
