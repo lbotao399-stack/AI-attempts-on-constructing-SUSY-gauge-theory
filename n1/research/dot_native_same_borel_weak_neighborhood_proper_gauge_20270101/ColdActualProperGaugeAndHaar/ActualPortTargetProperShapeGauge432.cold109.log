@@ -1,0 +1,15 @@
+ActualPortTargetProperShapeGauge432.lean:26:14: warning: 'linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualPortTargetProperShapeGauge432.lean:26:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPortTargetProperShapeGauge432.lean:35:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Paper.actualPortNativeSmoothCutoffInv432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeSmoothCutoffConj432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeShapeCutoffProd432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetShapeWilsonWeight432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetShapeGaugeNative432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetShapeGaugeHaar432' depends on axioms: [propext, Classical.choice, Quot.sound]
