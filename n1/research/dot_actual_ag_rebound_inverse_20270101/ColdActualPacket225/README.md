@@ -1,0 +1,1 @@
+Exact finite arbitrary Grassmann exterior scaling for C(D+μI) from centered affine qK: when a nonzero and a²q=1, Berezin G(qK)O = a^{-dim} Berezin G(K)map(aI)O. Determinant orientation explicit, no physical fibre division. Strict EXIT0 std3. Same scalar external factor cancels normalized mass law once actual packed/ordinary source receiver proved.

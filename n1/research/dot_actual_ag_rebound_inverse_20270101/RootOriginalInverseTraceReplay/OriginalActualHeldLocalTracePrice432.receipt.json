@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+    "OriginalActualHeldScorePrice432": "a4bf42c92357ebca9b18c0dd5edfdbd5737d9cd20ac46a9dc2bc7f81b1469271"
+  },
+  "exit": 0,
+  "logSHA256": "4bc818b978d652c38f8dbfcf22ddd2f07d616edeffceeb13c5678567b61f9edb",
+  "module": "OriginalActualHeldLocalTracePrice432",
+  "objectSHA256": "83ab0b6d9cff21fcb7ca3d1f9d454b6523e9cf5280ebe4dc6183815430074080",
+  "sourceSHA256": "a2255be8db8eb3d206a267075f3ef29f8b7a488f0440f45f49fc92c455e1f6dc",
+  "wallSeconds": 21.45521866600029
+}

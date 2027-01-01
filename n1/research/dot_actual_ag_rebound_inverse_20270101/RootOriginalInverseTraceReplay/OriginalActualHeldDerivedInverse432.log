@@ -1,0 +1,9 @@
+'XuGap.OriginalActualHeldDerivedInverse432.matrix_curve_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualHeldDerivedInverse432.actual_inverse_curve_from_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualHeldDerivedInverse432.actual_inverse_entry_from_covariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

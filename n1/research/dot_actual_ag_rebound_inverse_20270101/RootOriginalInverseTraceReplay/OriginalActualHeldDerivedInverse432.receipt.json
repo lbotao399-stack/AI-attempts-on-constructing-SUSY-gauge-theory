@@ -1,0 +1,16 @@
+{
+  "directImportObjects": {
+    "Mathlib.Analysis.CStarAlgebra.Matrix": "f1b10b2dff76086dbb9162e47e3c60a0dd6d1bfd2b8e94d8e2945c4d751537a9",
+    "Mathlib.Analysis.Calculus.Deriv.Comp": "cb7cc9fb1268277b1bf6371433b6122c8c9c01b515454651946ec4d54824aaef",
+    "Mathlib.Analysis.Calculus.FDeriv.Mul": "bfee28d5961b27ebadc7b0c8e0cd245c3d2f95ff00313bd2f8242b2d4b32200a",
+    "Mathlib.Data.Matrix.Basis": "9cd3bc14c3d09a8c87d593f5bec34ac7c6ea18536cab96da155f5adfc799cee7",
+    "Mathlib.Topology.Algebra.Module.FiniteDimension": "f97f84756ad5c168b4d39dc43e74752a65cd0a2ec8d9ca22b7571fdbea29cab9",
+    "OriginalActualHeldDeterminantDerivative432": "133716fc3c23b74e40305d81a71d1b68403cac24e8276b0a6431cc5d9b499f12"
+  },
+  "exit": 0,
+  "logSHA256": "5ccc00d0f8977218d18c7c2c4898a78346aa536a776d24420a456138b8de3487",
+  "module": "OriginalActualHeldDerivedInverse432",
+  "objectSHA256": "db2d030e634a0457ac883334423b203ce7407088468c0f037567ef3d7cad61b4",
+  "sourceSHA256": "5c1aff4c0af677da1a5dc8d2d9f0c755b062cfa051832b9b8c5acfa4dd1c2e6f",
+  "wallSeconds": 20.828848813995137
+}

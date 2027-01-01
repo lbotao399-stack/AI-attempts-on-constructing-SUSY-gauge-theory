@@ -1,0 +1,1 @@
+Two strict native roots: generic actual pf_unit cut-norm theorem (unitary A, skew, commutes exact cut), plus literal doubled target physical cut geometry, true grading and spinJ cut commute and matrix-unitary equalities. Strict EXIT0 1+3 std3; specialized actual Pf reference rebind next, no arbitrary reference phase.
