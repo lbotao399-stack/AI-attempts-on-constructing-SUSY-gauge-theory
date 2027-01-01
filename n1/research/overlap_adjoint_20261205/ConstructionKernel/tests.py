@@ -30,10 +30,13 @@ if "B02" in reviewed or "B03" in complete or reviewed["B03"] != {1, 3, 4}:
     raise RuntimeError("reflection defect or Wilson construction overcounted")
 rejects(calculate, weights, clauses, baseline, complete, complete | {"B03"})
 rejects(calculate, weights, clauses, baseline, complete, complete | {"B02"})
+if "B06" in complete or reviewed["B06"] != {1, 2, 3}:
+    raise RuntimeError("fixed thermal period needs its own proof")
+rejects(calculate, weights, clauses, baseline, complete, complete | {"B06"})
 if "A09" in complete or "A09" not in score["COMPONENTS"]:
     raise RuntimeError("missing nonzero-flux comparison")
 rejects(calculate, weights, clauses, baseline, complete, complete | {"A09"})
-if calculate(weights, clauses, baseline, complete, complete)[1] != Fraction(137, 12):
+if calculate(weights, clauses, baseline, complete, complete)[1] != Fraction(691, 60):
     raise RuntimeError("finite scope")
 rejects(calculate, weights, clauses, baseline, empty, {"A01"})
 rejects(calculate, weights, clauses, baseline, complete, {"E15.2"})
@@ -47,4 +50,4 @@ with tempfile.TemporaryDirectory() as temp:
     rejects(verify["checked"], fake, verify["LOCK"])
     fake.write_bytes((HERE / "Replay.lean").read_bytes() + b" ")
     rejects(verify["checked"], fake, verify["REPLAY"])
-print("PASS baseline, connected scope, all-gates ceiling, seven invalid scope cases and two modified inputs")
+print("PASS baseline, connected scope, all-gates ceiling, eight invalid scope cases and two modified inputs")

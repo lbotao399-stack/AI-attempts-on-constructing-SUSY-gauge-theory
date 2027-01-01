@@ -12,9 +12,11 @@ the [Haar statement](Su2Construction/HaarStatement.lean), the [locality statemen
 the [probe laws](Su2Construction/ProbeStatement.lean), the [physical axial law](Su2Construction/AxialStatement.lean),
 the [test norm](Su2Construction/TestStatement.lean), the [time reflection](Su2Construction/TimeStatement.lean),
 the [contact product](Su2Construction/ChartStatement.lean), the [smearing laws](Su2Construction/SmearStatement.lean),
-the [combined statement](Su2Construction/TemporalStatement.lean), its [joint proof](Su2Construction/Temporal.lean)
+the [temporal statement](Su2Construction/TemporalStatement.lean), the [common boxes](Su2Construction/BoxStatement.lean),
+the [dressed algebra](Su2Construction/DressStatement.lean), the [uniform bounds](Su2Construction/RadiusStatement.lean),
+the [combined statement](Su2Construction/SpatialStatement.lean), its [joint proof](Su2Construction/Spatial.lean)
 and the [clause mapping](scope.tsv) together. The conclusion
-`XuGap.Su2Construction.temporal_construction : TemporalConstruction` takes no inputs.
+`XuGap.Su2Construction.spatial_construction : SpatialConstruction` takes no inputs.
 It supplies the following results at **every** fixed even equal-sided lattice,
 spacing $a>0$, $\beta\geq 0$ and real $m\geq 0$. Its massless and residual
 specializations have exactly the same definitions of the links, slots and sources.
@@ -144,6 +146,35 @@ The finite torus transformations adapt the cited parts of
 by Hope7Happiness and Claude Opus 5.6. The adapted files record source
 ranges. Only the finite original-measure transformations enter this proof.
 
+### Common lift and quantitative hopping error
+
+[Integer labels](Su2Construction/BoxData.lean) carry the sign of every
+winding. A scalar cylinder at radius $R$ agrees whenever the actual links
+on the lifted cube agree and each period exceeds $2R$. Vectors and
+polynomials are the finite linear combinations and ordered words on
+those labels. [The map between boxes](Su2Construction/BoxBridge.lean)
+acts on the whole exterior algebra and has a left inverse on the local
+words. [Contacts](Su2Construction/BoxContact.lean) retain the same
+charge matrix. The reflected adjoint costs one step and a time translation
+costs at most the magnitude of its shift. [Both directions of each
+hop](Su2Construction/BoxEntries.lean) use the positive link at its
+stored origin. The polynomial reads only the cube of radius $R+1+2L$.
+
+At degree at most $d$, [the full overlap dressing](Su2Construction/DressNorm.lean)
+is contractive. Replacing it by its $L$-term polynomial has test-norm
+error at most $((1+256(1023/1024)^L)^d-1)$ times the original norm.
+[The proof](Su2Construction/DressCut.lean) allows presentations of
+higher degree and takes the actual infimum. [Gauge covariance](Su2Construction/DressGauge.lean)
+holds for both maps. Both changes of chart multiply the error by at most
+$M_d$. [One depth](Su2Construction/DressUniform.lean) suffices for all
+polynomials with these fixed bounds, including the normalized integral,
+the reflected square and the change in its negative part.
+
+This implements the joint expansion off all four cuts allowed in
+[the spin prescription, §3](../overlap_spin_regulator_dec25.md).
+A separate rectangular comparison at fixed thermal period remains to be
+checked. Neither comparison would imply equality of different box expectations.
+
 The imported source definitions include [the original regulator](../../mass_gap_u01_finite_input_20261228/ActualFiniteSU2OverlapU01.lean)
 and [the finite laws](../../mass_gap_u02_finite_measure_20261228/FiniteMeasure.lean).
 The [source manifest](sources.json) fixes every path and SHA-256. The directories
@@ -167,7 +198,7 @@ This diagnostic leaves all scientific assessments and grades unchanged.
 | 20 | All 103 leaves in one unconditional physical theorem with the same history and a fresh kernel replay. No partial award. |
 
 A route alternative fills the common obligation only once. In A05 the direct proof
-settles the choice in clause 1 through clause 2. The 69 covered clause slots include
+settles the choice in clause 1 through clause 2. The 72 covered clause slots include
 that alternative, not a separate proof about the native regulator. A06 proves both
 finite-matrix sufficiency and removal of the auxiliary polynomial.
 A09 has clause components only. Clause 2 already had a component in the
@@ -176,6 +207,7 @@ the route without using a Wilson tuning alternative.
 B03 uses only the prelimit parts of clauses 1, 3 and 4. B04 and B05
 use the Euclidean route. No Wilson alternative has been counted as a
 second proof.
+B06 receives component credit only for the joint expansion.
 The scope interpretation is the author's, subject to independent review.
 Neither filenames nor axiom counts supply scope.
 
@@ -186,11 +218,11 @@ Their kernel closures have not all been rebuilt here.
 
 $$
 \frac{265}{12}\frac1{10}=\frac{53}{24},\qquad
-\frac{181}{60}+\frac{18}{5}+\frac{24}{5}+0=\frac{137}{12}.
+\frac{187}{60}+\frac{18}{5}+\frac{24}{5}+0=\frac{691}{60}.
 $$
 
 [Current table](score.tsv) · eleven finite gates A01–A08, B01, B04 and B05 of combined weight 12.
-The joint replay covers these eleven and the stated A09 and B03 components. The full-theory award remains zero.
+The joint replay covers these eleven and the stated A09, B03 and B06 components. The full-theory award remains zero.
 
 ## Reproduction
 
@@ -206,11 +238,11 @@ python3 -I -B -W error score.py --check
 python3 -I -B -W error tests.py
 ```
 
-[Verification log](receipt.txt). The full command rebuilt 417 project modules
+[Verification log](receipt.txt). The full command rebuilt 447 project modules
 with `--trust=0` in an empty directory. It rebuilt the local definitions and
 statement separately and matched their objects byte for byte. [Replay](Replay.lean)
 read the objects as data, checked the root type and the use of each supplier, and
-sent 52,182 constants from 4,279 modules through an empty kernel environment.
+sent 52,421 constants from 4,309 modules through an empty kernel environment.
 Only `propext`, `Classical.choice` and `Quot.sound` occurred. This is a second run
 of the Lean kernel, using the method of the [existing verifier](../../gap_of_theory_20261227/Replay.lean).
 It is not a second kernel implementation. The short score command checks the

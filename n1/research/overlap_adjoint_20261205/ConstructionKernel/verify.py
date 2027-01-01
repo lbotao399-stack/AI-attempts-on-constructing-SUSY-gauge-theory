@@ -17,17 +17,18 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 PROJECT = HERE.parents[1] / "mass_gap_formal_20261227"
-ENTRY = "Su2Construction.Temporal"
+ENTRY = "Su2Construction.Spatial"
 APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Construction.Hits", "Su2Construction.CollarTerms", "Su2Construction.HaarStatement",
          "Su2Construction.Range", "Su2Construction.LocalStatement",
          "Su2Construction.CenterData", "Su2Construction.ProbeStatement", "Su2Construction.AxialStatement",
-         "Su2Construction.TestData", "Su2Construction.TorusMove", "Su2Construction.TorusShift", "Su2Construction.TorusHaar", "Su2Construction.TorusMirror", "Su2Construction.TorusOperator", "Su2Construction.TorusReversal", "Su2Construction.AntiLift", "Su2Construction.MoveRow", "Su2Construction.MirrorRead", "Su2Construction.TimeData", "Su2Construction.WickData", "Su2Construction.DegreeData", "Su2Construction.InvariantData", "Su2Construction.SmearData", "Su2Construction.TestStatement", "Su2Construction.TimeStatement", "Su2Construction.ChartStatement", "Su2Construction.SmearStatement", "Su2Construction.TemporalStatement")
-LOCK = "ad802efa4854e6d5f7034b43e7256191a3c7707772dd9a70a4b184c5df87cb27"
-REPLAY = "f94d56066845eb28385631e277521d42a055003ef149f7405f751a603a4bc4e4"
+         "Su2Construction.TestData", "Su2Construction.TorusMove", "Su2Construction.TorusShift", "Su2Construction.TorusHaar", "Su2Construction.TorusMirror", "Su2Construction.TorusOperator", "Su2Construction.TorusReversal", "Su2Construction.AntiLift", "Su2Construction.MoveRow", "Su2Construction.MirrorRead", "Su2Construction.TimeData", "Su2Construction.WickData", "Su2Construction.DegreeData", "Su2Construction.InvariantData", "Su2Construction.SmearData", "Su2Construction.TestStatement", "Su2Construction.TimeStatement", "Su2Construction.ChartStatement", "Su2Construction.SmearStatement", "Su2Construction.TemporalStatement",
+         "Su2Construction.DressData", "Su2Construction.DressMap", "Su2Construction.BoxData", "Su2Construction.BoxStatement", "Su2Construction.DressStatement", "Su2Construction.RadiusStatement", "Su2Construction.SpatialStatement")
+LOCK = "96d026146b80564faea11d4d81bb7d48fe0f899eb092e493160619e688574006"
+REPLAY = "4a823060e53e7bb4dcbe6018996eef4505f972ee1dc620b1e105efef5575cabf"
 MANIFEST = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
-TARGET = "XuGap.Su2Construction.temporal_construction"
-GOAL = "XuGap.Su2Construction.TemporalConstruction"
+TARGET = "XuGap.Su2Construction.spatial_construction"
+GOAL = "XuGap.Su2Construction.SpatialConstruction"
 PROHIBITED = re.compile(r"\b(sorry|admit|sorryAx|axiom|unsafe|partial|opaque|native_decide|ofReduceBool|"
                         r"ofReduceNat|reduceBool|reduceNat|extern|implemented_by|initialize|debug|run_tac|"
                         r"run_cmd|run_meta|elab|macro|macro_rules|elab_rules)\b")

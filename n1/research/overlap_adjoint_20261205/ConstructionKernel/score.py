@@ -20,9 +20,9 @@ PINS = {
     COVERAGE / "coverage.py": "ed17294952f33941f3defd613e2296071bca000aa7b8416ffecebe190e9a29b3",
     COVERAGE / "CLAUSES.tsv": "d5f865d2737236a3b11e0ef16d42338e9c84b3342eea2064428141246638dbff",
     COVERAGE / "witnesses.tsv": "44d85fd2a0b1f687221a118f7c388e7d747d7aeac2d69951fe9ba7c3a5c32c6a",
-    HERE / "scope.tsv": "d3ab54fd7a889fc49aa0d858612fef27ff55220ed5596ad66ac87c92fd3e123c",
-    HERE / "verify.py": "20c4f81727814e9f7d542b55564c24ddb726e930e3138eebf14a02444a69d6a8",
-    HERE / "receipt.txt": "7be1345ae93689ab11b2d407c905cd86d726e7c7a8be83e77eff55169db33820",
+    HERE / "scope.tsv": "25804927831955f9d42548154c8860e3efb722fc9f6c11c87fc0cea7df7191b7",
+    HERE / "verify.py": "d7f0876642b5dc334a0c9c31e5e0d0a0b8dd4b3fdcd4bf543f7c9007fbcd4865",
+    HERE / "receipt.txt": "9526cb06274cf2511fdfff1bc6d85d1de0902df89fdda9bc9e7ec0166d8dedcf",
 }
 # Only the following suppliers and scope assignments have been inspected.
 # No declaration discovery, file count or imported result can promote a gate.
@@ -43,6 +43,7 @@ CONNECTED = {
 
 # These suppliers carry clause-level results but no whole-gate credit.
 COMPONENTS = {
+    "B06": ("proveRadiusLaw", "proveBoxLaw", "proveDressLaw"),
     "B03": ("proveTimeLaw", "proveSmearLaw"),
     "A09": ("proveCenterLaw", "provePhysicalAxialLaw", "proveAxialLaw"),
 }
@@ -94,6 +95,7 @@ def scope(clauses):
     proof += "\n" + (HERE / "Su2Construction/Microscopic.lean").read_text()
     proof += "\n" + (HERE / "Su2Construction/Axial.lean").read_text()
     proof += "\n" + (HERE / "Su2Construction/Temporal.lean").read_text()
+    proof += "\n" + (HERE / "Su2Construction/Spatial.lean").read_text()
     require(not (CONNECTED.keys() & COMPONENTS.keys()), "ambiguous scope")
     reviewed = {**CONNECTED, **COMPONENTS}
     replay = (HERE / "Replay.lean").read_text()
@@ -148,8 +150,8 @@ def audit():
     receipt = (HERE / "receipt.txt").read_text()
     digest = hashlib.sha256((HERE / "sources.json").read_bytes()).hexdigest()
     require(receipt.rstrip().endswith("source lock " + digest), "wrong replayed sources")
-    require("the kernel accepts XuGap.Su2Construction.temporal_construction : "
-            "XuGap.Su2Construction.TemporalConstruction" in receipt, "no replay")
+    require("the kernel accepts XuGap.Su2Construction.spatial_construction : "
+            "XuGap.Su2Construction.SpatialConstruction" in receipt, "no replay")
     w, clauses, checked = population()
     _, baseline = calculate(w, clauses, checked, set(), set())
     require(baseline == Fraction(53, 24), "baseline")
