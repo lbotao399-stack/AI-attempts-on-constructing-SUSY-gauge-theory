@@ -1,0 +1,58 @@
+ActualPortAuxFullShear432.lean:19:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortAuxFullShearKernel432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortAuxFullShear432.lean:25:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualPortAuxFullShear432.lean:27:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortAuxFullShearDet432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortAuxFullShear432.lean:28:34: warning: This simp argument is unused:
+  det_fromBlocks_zero₂₁
+
+Hint: Omit it from the simp argument list.
+  simp [actualPortAuxFullShear432,̵d̵e̵t̵_̵f̵r̵o̵m̵B̵l̵o̵c̵k̵s̵_̵z̵e̵r̵o̵₂̵₁̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortAuxFullShear432.lean:46:75: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵A̵u̵x̵F̵u̵l̵l̵S̵h̵e̵a̵r̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵t̵o̵L̵i̵n̵'̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲A̲u̲x̲F̲u̲l̲l̲S̲h̲e̲a̲r̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲o̲L̲i̲n̲'̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲s̲i̲n̲g̲l̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲e̲q̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortAuxFullShear432.lean:46:92: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵A̵u̵x̵F̵u̵l̵l̵S̵h̵e̵a̵r̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵t̵o̵L̵i̵n̵'̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲A̲u̲x̲F̲u̲l̲l̲S̲h̲e̲a̲r̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲o̲L̲i̲n̲'̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲e̲q̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortAuxFullShear432.lean:48:75: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵A̵u̵x̵F̵u̵l̵l̵S̵h̵e̵a̵r̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵t̵o̵L̵i̵n̵'̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲A̲u̲x̲F̲u̲l̲l̲S̲h̲e̲a̲r̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲o̲L̲i̲n̲'̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲s̲i̲n̲g̲l̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲e̲q̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortAuxFullShear432.lean:48:92: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵A̵u̵x̵F̵u̵l̵l̵S̵h̵e̵a̵r̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵t̵o̵L̵i̵n̵'̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲A̲u̲x̲F̲u̲l̲l̲S̲h̲e̲a̲r̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲o̲L̲i̲n̲'̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲e̲q̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortAuxFullShearKernel432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxFullShearGen432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxFullShearIntegral432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxFullShearWord432' depends on axioms: [propext, Classical.choice, Quot.sound]

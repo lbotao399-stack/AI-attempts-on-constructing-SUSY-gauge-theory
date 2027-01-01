@@ -1,0 +1,9 @@
+ActualPortAuxNativeGaussianIBP432.lean:13:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortNativeBlockSlope432`:
+  [LinearOrder n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortNativeBlockSlope432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeGaussianParts432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxIBPCompleteNative432' depends on axioms: [propext, Classical.choice, Quot.sound]
