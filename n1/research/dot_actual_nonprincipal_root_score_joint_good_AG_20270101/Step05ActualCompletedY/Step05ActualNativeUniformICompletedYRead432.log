@@ -1,0 +1,28 @@
+Step05ActualNativeUniformICompletedYRead432.lean:26:13: warning: This simp argument is unused:
+  Function.comp_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵a̵p̵p̵l̵y̵,̵Pi.add_apply, ̲rawTopNativeActualGradientScaled432,
+      rawTopNativeActualJointFrameProjection432, ̲ContinuousLinearMap.prod_apply,
+      ContinuousLinearMap.comp_apply,
+  ̵  ̵ ̵ ̵rawTopNativeActualJointFrameComplement432,
+  ̲ ̲ ̲ ̲ ̲actualOldFrameMatrixMapRead432]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeUniformICompletedYRead432.lean:26:33: warning: This simp argument is unused:
+  Pi.add_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [Function.comp_apply,P̵i̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵ ̲rawTopNativeActualGradientScaled432,
+      rawTopNativeActualJointFrameProjection432, ̲ContinuousLinearMap.prod_apply,
+      ContinuousLinearMap.comp_apply,
+  ̵  ̵ ̵ ̵rawTopNativeActualJointFrameComplement432,
+  ̲ ̲ ̲ ̲ ̲actualOldFrameMatrixMapRead432]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeUniformICompletedYRead432.lean:31:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.rawTopNativeActualCompletedYScaledRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

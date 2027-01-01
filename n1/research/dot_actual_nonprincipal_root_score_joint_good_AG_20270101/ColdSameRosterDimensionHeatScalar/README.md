@@ -1,0 +1,1 @@
+Exact same paired eigenlist all-f CFC and trace2 on each actual dyadic: cfc(1)=I and trace give 2*list.length=dimension, so no gauge-dependent count. Under true traceH=0, exact thermal scalar product equals 2^(dimension/2) exp(Re tr logcosh(sH)/2), same roster. Strict EXIT0 std3. Actual physical traceH0 separate p194; packed density and fitted comparison not claimed.
