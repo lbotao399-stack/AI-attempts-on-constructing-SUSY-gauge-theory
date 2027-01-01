@@ -132,6 +132,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Bounded exterior tests](bounded-probes.md) limits each charge row to $10d$ words of the six bilinears and conserved currents, of length at most $4k+\lfloor k/2\rfloor+3$ for a target allowing $k$ letters. Selection uses unvaried readings. [Exact checks](test_np_bounded_probes.py) include the incidence ranks and color signs.
 
+* [Mass Ward recovery](mass-ward-recovery.md) gives a fixed-shape inverse on any finite cut using only unvaried vacuum measurements and the two mass variations. The mixed translation bracket and the spinor lines suffice for calibration up to phase. This uses physical separated limits and Ward identities. [Tests](test_np_mass_ward.py) check the two endpoint ranks, the 21 and 60 polarizations and the odd-color sign.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
