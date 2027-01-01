@@ -1,0 +1,795 @@
+{
+  "TargetCenteredSusceptibility.Blocks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassJet.additiveJet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassJet.additive_coeff0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassJet.additive_coeff1": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassJet.additive_coeff2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassJet.choose_two_complex": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassJet.literalSixVolumeShift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassJet.negScalarJet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassJet.shifted_coeff2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeIntegrability.blocked_nativeSecondJet_of_cutoff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeIntegrability.literal_three_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeIntegrability.nativeDensity_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeIntegrability.nativeSecondJet_of_cutoff_guard": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeIntegrability.nativeVacuum_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeJets.additive_affine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeJets.affine_gaussian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeJets.center_eval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeJets.center_second_coeff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeJets.centered_affine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeJets.component_card_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeJets.jetDensity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeJets.nativeA": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeJets.nativeB": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeJets.nativePoly": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeJets.native_coeff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeJets.native_eval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeJets.pointPoly": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeJets.point_coeff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeJets.point_eval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeJets.quad_eq_form": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeJets.quad_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeJets.raw_first_coeff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeJets.raw_mark_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeJets.raw_second_coeff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.blocked_center_first_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.centeredPoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.centeredPoint_eval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.centeredPoint_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.centeredPoint_first_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.charge_five_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.fiveP": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.fiveP_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.fiveP_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.fiveP_transpose": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.five_real_charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.flip_coeff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.gluino_flip_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.massive_flip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.native_center_first_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.phaseW": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.phaseW_congr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.phaseW_det": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.phaseW_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.signedV": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.signedV_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativePhase.signedV_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.blocked_nativeSecondJet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.centeredPoint_degree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.centeredPoint_pf": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.comp_card": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.degree_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.nativeBerezin_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.nativeSecondJet_of_guard": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.native_raw_jets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.pfDegree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.pfDegree_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.pfLine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.pfLine_degree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.pfLine_eval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.point_raw_moments": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.rawPoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.rawPoint_first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.rawPoint_reparam": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.rawPoint_second": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.real_segment_ext": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.reparam": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.reparam_coeff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassNativeReparam.reparam_eval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.NativeSecondJet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.actualCenterPartition": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.actualCenterSecond": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.actualD": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.actualShiftSecond": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.additive_matrix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.arrayCenterSecond": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.bareAddMark": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.centeredD": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.literalBilinears": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.localRawMass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.localShift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.localShift_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.nativeAdditivePf": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.nativeDensity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.nativePf_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.nativeShiftExpansion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.quad": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.rawAddFirst": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.rawAddSecond": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.shiftSquare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.shiftedMark": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.shiftedMark_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.targetCenterFromRawJets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.targetCenterSecond_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.DoubledMassTarget.vacuumZ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.OnSupport": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.all_grids": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.array_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.bilinear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.bound_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.center_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.cofactor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.cofactor_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.collar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.collar_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.column_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.common": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.contact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.direction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.faces": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.first_bilinears": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.fitted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.full": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.inner": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.labels": [
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.matching": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.minor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.native_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.odd_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.original_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.outer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.partition_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.powers": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.radii": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.raw_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.read_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.reading": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.recover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.restore": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.second_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.shifted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.simultaneous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.site": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.suitable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.trace_four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.undivided": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.unit_blocks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.unit_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.wall": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.weighted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.weighted_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.z": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetCenteredSusceptibility.zeroMode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
