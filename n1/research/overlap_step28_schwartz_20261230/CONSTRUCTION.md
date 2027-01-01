@@ -77,6 +77,9 @@ curvature. Its leading Maxwell coefficient is one and the force
 error is bounded by the square of the lattice Laplacian.
 [The linearized clover](CLOVERTREE.md) on every minimizing lift gives
 the affine quarter with a volume-independent second-difference error.
+[The actual Wilson force](SCORE.md) on those same lifts gives
+the symmetric Maxwell divergence with a fourth-difference error.
+A nonzero minimizing example distinguishes the two proposed signs.
 [The fine-link estimate](FORCE.md) bounds its undivided density
 derivative, retaining action suppression for distinct failed squares.
 [The centered equations](CENTERED.md) identify the two remaining

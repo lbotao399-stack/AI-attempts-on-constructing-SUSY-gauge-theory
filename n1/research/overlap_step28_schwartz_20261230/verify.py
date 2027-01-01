@@ -642,6 +642,13 @@ INPUTS = (
     "ChargeLimit.Tree.forwardError",
     "ChargeLimit.Whitney.centered",
     "ChargeLimit.Whitney.readClover",
+    "ChargeLimit.Tree.pairing",
+    "ChargeLimit.Tree.inducedForce",
+    "ChargeLimit.Tree.stencil",
+    "ChargeLimit.Tree.forceReading",
+    "ChargeLimit.Tree.response",
+    "ChargeLimit.Tree.symbol",
+    "ChargeLimit.Tree.stripeField",
 )
 
 

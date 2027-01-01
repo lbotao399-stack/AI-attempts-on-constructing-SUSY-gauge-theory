@@ -1743,6 +1743,19 @@ open ChargeLimit.Physical
 #check ChargeLimit.Tree.Tangent.clover_current
 #check ChargeLimit.Tree.spin_minimum
 #check ChargeLimit.Tree.Tangent.weighted_optimal
+#check ChargeLimit.Tree.mixed
+#check ChargeLimit.Tree.pulse_tangent
+#check ChargeLimit.Tree.Tangent.strike
+#check ChargeLimit.Tree.Tangent.logSlope
+#check ChargeLimit.Tree.Tangent.force
+#check ChargeLimit.Tree.divergence
+#check ChargeLimit.Tree.all_links
+#check ChargeLimit.Tree.table
+#check ChargeLimit.Tree.actual_force
+#check ChargeLimit.Tree.bound
+#check ChargeLimit.Tree.equations
+#check ChargeLimit.Tree.nonvanishing
+#check ChargeLimit.Tree.tree_sign
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3469,6 +3482,19 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Tree.Tangent.clover_current
 #print axioms ChargeLimit.Tree.spin_minimum
 #print axioms ChargeLimit.Tree.Tangent.weighted_optimal
+#print axioms ChargeLimit.Tree.mixed
+#print axioms ChargeLimit.Tree.pulse_tangent
+#print axioms ChargeLimit.Tree.Tangent.strike
+#print axioms ChargeLimit.Tree.Tangent.logSlope
+#print axioms ChargeLimit.Tree.Tangent.force
+#print axioms ChargeLimit.Tree.divergence
+#print axioms ChargeLimit.Tree.all_links
+#print axioms ChargeLimit.Tree.table
+#print axioms ChargeLimit.Tree.actual_force
+#print axioms ChargeLimit.Tree.bound
+#print axioms ChargeLimit.Tree.equations
+#print axioms ChargeLimit.Tree.nonvanishing
+#print axioms ChargeLimit.Tree.tree_sign
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4151,5 +4177,12 @@ run_cmd do
   checkInput env `ChargeLimit.Tree.forwardError true
   checkInput env `ChargeLimit.Whitney.centered true
   checkInput env `ChargeLimit.Whitney.readClover true
+  checkInput env `ChargeLimit.Tree.pairing true
+  checkInput env `ChargeLimit.Tree.inducedForce true
+  checkInput env `ChargeLimit.Tree.stencil true
+  checkInput env `ChargeLimit.Tree.forceReading true
+  checkInput env `ChargeLimit.Tree.response true
+  checkInput env `ChargeLimit.Tree.symbol true
+  checkInput env `ChargeLimit.Tree.stripeField true
 
 end ChargeLimitAudit

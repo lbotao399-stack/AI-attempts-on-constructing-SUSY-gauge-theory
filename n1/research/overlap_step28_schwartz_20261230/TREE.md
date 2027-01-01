@@ -1,6 +1,6 @@
 # The quadratic coefficient on the actual constrained SU(2) paths
 
-[Verification](VERIFY.md) · [Haar coordinates](REDUCTION.md) · [Maxwell bounds](WHITNEY.md) · [Clover coefficient](CLOVERTREE.md) · [Equation signs](ADAPTER.md) · [Construction](CONSTRUCTION.md)
+[Verification](VERIFY.md) · [Signed force on optimal curves](SCORE.md) · [Haar coordinates](REDUCTION.md) · [Maxwell bounds](WHITNEY.md) · [Clover coefficient](CLOVERTREE.md) · [Equation signs](ADAPTER.md) · [Construction](CONSTRUCTION.md)
 
 ## Order of operations
 
