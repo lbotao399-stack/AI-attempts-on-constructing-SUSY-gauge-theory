@@ -2397,6 +2397,10 @@ open ChargeLimit.Physical
 #check ChargeLimit.Saddle.Matching.joint
 #check ChargeLimit.Saddle.Matching.coefficients
 #check ChargeLimit.Saddle.Matching.both
+#check ChargeLimit.Screening.curvature
+#check ChargeLimit.Screening.equations
+#check ChargeLimit.Screening.polar
+#check ChargeLimit.Screening.pf_trace
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4777,6 +4781,10 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Saddle.Matching.joint
 #print axioms ChargeLimit.Saddle.Matching.coefficients
 #print axioms ChargeLimit.Saddle.Matching.both
+#print axioms ChargeLimit.Screening.curvature
+#print axioms ChargeLimit.Screening.equations
+#print axioms ChargeLimit.Screening.polar
+#print axioms ChargeLimit.Screening.pf_trace
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=

@@ -213,6 +213,7 @@ import ChargeLimit.SignedOperator
 import ChargeLimit.SignedRates
 import ChargeLimit.ProbeCoefficient
 import ChargeLimit.MatchBoth
+import ChargeLimit.ScreenPolar
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/
