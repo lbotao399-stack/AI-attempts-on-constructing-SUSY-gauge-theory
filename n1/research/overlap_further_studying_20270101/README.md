@@ -92,6 +92,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Two neutral pairs](two-neutral-pairs.md) reads the remaining two scalar differences on separated opposite masses and contracted axial currents, both supported on index zero in the ordinary preparation. It includes a fixed-side transfer for neutral marks under the absolute array estimates. [Exact checks](test_np_two_neutral.py) cover exterior signs and the control matrix.
 
+* [Iterating the original equations](iterated-variation.md) differentiates the other forces and subtraction terms through arbitrary compositions in the centered lattice variables. It includes a sectorwise localization estimate. [Cutoff rate](mixed-rate.md) gives a power arbitrarily close to one on the projected channel under the common marked estimates. [Exterior checks](test_np_iterated.py) cover ordered compositions and integrated anticommutators.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
