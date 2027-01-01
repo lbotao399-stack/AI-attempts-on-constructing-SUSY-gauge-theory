@@ -955,6 +955,14 @@ INPUTS = (
     "ChargeLimit.Saddle.damping",
     "ChargeLimit.Saddle.tail",
     "ChargeLimit.Saddle.comparison",
+    "ChargeLimit.Saddle.reference",
+    "ChargeLimit.Saddle.residual",
+    "ChargeLimit.Saddle.deviation",
+    "ChargeLimit.Saddle.signedDeviation",
+    "ChargeLimit.Saddle.width",
+    "ChargeLimit.Saddle.errorScale",
+    "ChargeLimit.Saddle.estimate",
+    "ChargeLimit.Saddle.quantitative",
 )
 
 

@@ -2252,6 +2252,17 @@ open ChargeLimit.Physical
 #check ChargeLimit.Saddle.integral_lo
 #check ChargeLimit.Saddle.global_hi
 #check ChargeLimit.Saddle.comparison
+#check ChargeLimit.Saddle.vacuum_bound
+#check ChargeLimit.Saddle.scaled_bound
+#check ChargeLimit.Saddle.to_scaled
+#check ChargeLimit.Saddle.doubling
+#check ChargeLimit.Saddle.cancel
+#check ChargeLimit.Saddle.subtract
+#check ChargeLimit.Saddle.common_error
+#check ChargeLimit.Saddle.estimate
+#check ChargeLimit.Saddle.width_pos
+#check ChargeLimit.Saddle.scaled_tail
+#check ChargeLimit.Saddle.quantitative
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4487,6 +4498,17 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Saddle.integral_lo
 #print axioms ChargeLimit.Saddle.global_hi
 #print axioms ChargeLimit.Saddle.comparison
+#print axioms ChargeLimit.Saddle.vacuum_bound
+#print axioms ChargeLimit.Saddle.scaled_bound
+#print axioms ChargeLimit.Saddle.to_scaled
+#print axioms ChargeLimit.Saddle.doubling
+#print axioms ChargeLimit.Saddle.cancel
+#print axioms ChargeLimit.Saddle.subtract
+#print axioms ChargeLimit.Saddle.common_error
+#print axioms ChargeLimit.Saddle.estimate
+#print axioms ChargeLimit.Saddle.width_pos
+#print axioms ChargeLimit.Saddle.scaled_tail
+#print axioms ChargeLimit.Saddle.quantitative
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5507,5 +5529,13 @@ run_cmd do
   checkInput env `ChargeLimit.Saddle.damping true
   checkInput env `ChargeLimit.Saddle.tail true
   checkInput env `ChargeLimit.Saddle.comparison true
+  checkInput env `ChargeLimit.Saddle.reference true
+  checkInput env `ChargeLimit.Saddle.residual true
+  checkInput env `ChargeLimit.Saddle.deviation true
+  checkInput env `ChargeLimit.Saddle.signedDeviation true
+  checkInput env `ChargeLimit.Saddle.width true
+  checkInput env `ChargeLimit.Saddle.errorScale true
+  checkInput env `ChargeLimit.Saddle.estimate true
+  checkInput env `ChargeLimit.Saddle.quantitative true
 
 end ChargeLimitAudit

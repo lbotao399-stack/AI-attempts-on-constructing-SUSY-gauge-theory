@@ -200,6 +200,7 @@ import ChargeLimit.LoopVarying
 import ChargeLimit.HaarUniform
 import ChargeLimit.GasModel
 import ChargeLimit.BoxCompare
+import ChargeLimit.RatioBound
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

@@ -1,6 +1,6 @@
 # A quantitative Laplace comparison in growing dimension
 
-[Physical integrand](SADDLE.md) · [Haar normalization](HAARCOS.md) · [Gaussian determinant](DETERMINANT.md) · [Verification](VERIFY.md)
+[Physical integrand](SADDLE.md) · [Application to the actual integral](RATIO.md) · [Haar normalization](HAARCOS.md) · [Gaussian determinant](DETERMINANT.md) · [Verification](VERIFY.md)
 
 Write $m=|E|$ for the number of independent links, $t>0$ for the
 square root of the inverse coupling, and
