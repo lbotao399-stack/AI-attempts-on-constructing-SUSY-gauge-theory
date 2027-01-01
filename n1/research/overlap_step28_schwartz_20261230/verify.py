@@ -1085,6 +1085,16 @@ INPUTS = (
     "ChargeLimit.BoxLaw.Region.identity",
     "ChargeLimit.BoxLaw.exponential",
     "ChargeLimit.BoxLaw.summable_rows",
+    "ChargeLimit.BoxLaw.Profile",
+    "ChargeLimit.BoxLaw.SmallLoops.links",
+    "ChargeLimit.BoxLaw.volume_pack",
+    "ChargeLimit.BoxLaw.Fit.integrate",
+    "ChargeLimit.BoxLaw.Fit.coefficient",
+    "ChargeLimit.BoxLaw.Fit.uniform",
+    "ChargeLimit.BoxLaw.actual",
+    "ChargeLimit.BoxLaw.Fit.frechet",
+    "ChargeLimit.BoxLaw.setup",
+    "ChargeLimit.BoxLaw.Setup.diagonal",
 )
 
 

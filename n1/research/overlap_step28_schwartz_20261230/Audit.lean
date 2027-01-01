@@ -2519,6 +2519,18 @@ open ChargeLimit.Physical
 #check ChargeLimit.BoxLaw.Region.identity
 #check ChargeLimit.BoxLaw.exponential
 #check ChargeLimit.BoxLaw.summable_rows
+#check ChargeLimit.BoxLaw.profile
+#check ChargeLimit.BoxLaw.SmallLoops.links
+#check ChargeLimit.BoxLaw.volume_pack
+#check ChargeLimit.BoxLaw.Fit.integrate
+#check ChargeLimit.BoxLaw.Fit.coefficient
+#check ChargeLimit.BoxLaw.Fit.uniform
+#check ChargeLimit.BoxLaw.Fit.regular
+#check ChargeLimit.BoxLaw.Fit.stationary
+#check ChargeLimit.BoxLaw.Fit.frechet
+#check ChargeLimit.BoxLaw.setup
+#check ChargeLimit.BoxLaw.Setup.diagonal
+#check ChargeLimit.BoxLaw.Setup.symmetric
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5021,6 +5033,18 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.BoxLaw.Region.identity
 #print axioms ChargeLimit.BoxLaw.exponential
 #print axioms ChargeLimit.BoxLaw.summable_rows
+#print axioms ChargeLimit.BoxLaw.profile
+#print axioms ChargeLimit.BoxLaw.SmallLoops.links
+#print axioms ChargeLimit.BoxLaw.volume_pack
+#print axioms ChargeLimit.BoxLaw.Fit.integrate
+#print axioms ChargeLimit.BoxLaw.Fit.coefficient
+#print axioms ChargeLimit.BoxLaw.Fit.uniform
+#print axioms ChargeLimit.BoxLaw.Fit.regular
+#print axioms ChargeLimit.BoxLaw.Fit.stationary
+#print axioms ChargeLimit.BoxLaw.Fit.frechet
+#print axioms ChargeLimit.BoxLaw.setup
+#print axioms ChargeLimit.BoxLaw.Setup.diagonal
+#print axioms ChargeLimit.BoxLaw.Setup.symmetric
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6177,5 +6201,15 @@ run_cmd do
   checkInput env `ChargeLimit.BoxLaw.Region.identity true
   checkInput env `ChargeLimit.BoxLaw.exponential true
   checkInput env `ChargeLimit.BoxLaw.summable_rows true
+  checkInput env `ChargeLimit.BoxLaw.Profile true
+  checkInput env `ChargeLimit.BoxLaw.SmallLoops.links true
+  checkInput env `ChargeLimit.BoxLaw.volume_pack true
+  checkInput env `ChargeLimit.BoxLaw.Fit.integrate true
+  checkInput env `ChargeLimit.BoxLaw.Fit.coefficient true
+  checkInput env `ChargeLimit.BoxLaw.Fit.uniform true
+  checkInput env `ChargeLimit.BoxLaw.actual true
+  checkInput env `ChargeLimit.BoxLaw.Fit.frechet true
+  checkInput env `ChargeLimit.BoxLaw.setup true
+  checkInput env `ChargeLimit.BoxLaw.Setup.diagonal true
 
 end ChargeLimitAudit

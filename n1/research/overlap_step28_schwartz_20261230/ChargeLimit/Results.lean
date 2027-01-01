@@ -229,6 +229,7 @@ import ChargeLimit.TiltTail
 import ChargeLimit.WallLaw
 import ChargeLimit.BrickStiff
 import ChargeLimit.MarginTheorem
+import ChargeLimit.SealSetup
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/
