@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "YM.SectorNext.LARGE_FIELD_REMAINDERS.Delay": "1af0287d2320ad6ef5f21557e7190ec697498d192d8b7c9181874877c2b771f5"
+  },
+  "exit": 0,
+  "logSHA256": "0194f686373a66c490fdca3657c9521b0c6b88fccedfe70739431e34d2d08719",
+  "module": "YM.SectorNext.LARGE_FIELD_REMAINDERS.WeakRows",
+  "objectSHA256": "3d0d66003bebce544c476db4742bb176744f225b124c546788479d9fdef6c21c",
+  "source": "YM/SectorNext/LARGE_FIELD_REMAINDERS/WeakRows.lean",
+  "sourceSHA256": "9e36ffadf56bc14c0cfa9a0f47f77ccedcc5de7e202b49a6371afbfda3a74c65"
+}

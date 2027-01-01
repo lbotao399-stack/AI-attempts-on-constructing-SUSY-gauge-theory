@@ -1,0 +1,14 @@
+{
+  "mode": "Lean 4.32 trust=0; native source-prefix scope",
+  "exit": 0,
+  "sha256": {
+    "ActualPaperNativeRootedCanonicalPrefix432.lean": "5f7796b710894a5ce2f4a132411e2e2ab0023c969ab01a6a016b514478e00fbe",
+    "ActualPaperNativeRootedCanonicalPrefix432.olean": "2859b94f2f1bf3efa44f4bf83d753f0679395cbce3976efd1d4c6077f242164b",
+    "logs-startup/ActualPaperNativeRootedCanonicalPrefix432.root4.log": "8e493a6607f9d0085467f05dc22e0d184783f359b9c488dbc50d7aa0f493ead3",
+    "ActualPaperNativeRootedLocusIndependent432.lean": "7f19238820e09c19e75f23e47ec0bd283cf9305d341017b15f1f4316c7574d7e",
+    "ActualPaperNativeRootedIonicMintPrefix432.lean": "06a9125221c9673d910d638c639095226beceeb197328ebe5fb9e69b9942491b",
+    "project/YM/CF/Tap/Mantel.lean": "6a2b15f9b39790b3b296f17acdd84f4acefc9e05493a254e531ccb892b5a2115",
+    "project/YM/CF/Scree/Locus.lean": "feb0b27e17bde499a372726fd9a295ade02dabe83d406b0937926a2e92e36c35",
+    "project/YM/CF/Vp929/Stage/API.lean": "b422658733ee299498c9f06f74b9750faaa2d3bcc7a48fb9ee2f1eef1148903a"
+  }
+}
