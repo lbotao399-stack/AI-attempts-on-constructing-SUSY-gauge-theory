@@ -1,0 +1,39 @@
+ActualPortEmuSourceOperatorNorm432.lean:55:22: warning: This simp argument is unused:
+  norm_smul
+
+Hint: Omit it from the simp argument list.
+  simp [̵n̵o̵r̵m̵_̵s̵m̵u̵l̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵E̵m̵u̵G̵a̵i̵n̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵E̵m̵u̵H̵i̵n̵t̵N̵o̵r̵m̵4̵3̵2̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲E̲m̲u̲G̲a̲i̲n̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲E̲m̲u̲H̲i̲n̲t̲N̲o̲r̲m̲4̲3̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortEmuSourceOperatorNorm432.lean:90:52: warning: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  simp [List.map_cons, ̲List.prod_cons,n̵o̵r̵m̵_̵m̵u̵l̵,̵ ̲actualPortSeamFieldSignNorm432, ̲ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortEmuSourceOperatorNorm432.lean:96:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortEmuReaderScaleOne432`:
+  [LinearOrder (Tx (CSide m B) (Fin 3))]
+  [LinearOrder (Single (CSide m B) ⊕ Single (CSide m B))]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Tx (CSide m B) (Fin 3))] [LinearOrder (Single (CSide m B) ⊕ Single (CSide m B))] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortEmuSourceOperatorNorm432.lean:102:44: warning: This simp argument is unused:
+  ih
+
+Hint: Omit it from the simp argument list.
+  simp only [List.map_cons, ̲List.prod_cons,i̵h̵,̵ ̲mul_one, ̲actualPortEmuPreFieldScale432,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲actualPortEmuCanonicalCover432,
+  ̵  ̵ ̵ ̵ ̵ ̵actualPortEmuCanonicalWind432, ̲actualPortEmuGain432]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortEmuCARCreationRemovalNorm432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuCARCreedNorm432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuOriginalNacNormOne432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuOriginalZoneNormOne432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuDressedTestTermsNormOne432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortSeamFieldSignNorm432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortWordSeamSignNorm432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuReaderScaleOne432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalPreCARWordNormBound432' depends on axioms: [propext, Classical.choice, Quot.sound]
