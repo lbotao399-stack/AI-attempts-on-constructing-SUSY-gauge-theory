@@ -25088,3 +25088,21 @@ at a vanishing vacuum image detect the wrong incoming projection.
 These are finite tests. Independent analytic review of this
 alternative and downstream positive-mass checks remain separate.
 No ledger change or formal chronological proof is claimed.
+
+### 1 January 2027 · adjoint overlap · #305 · pressure and stress contacts
+
+Li Botao, operator. OpenAI Codex GPT-6. Input main
+bdb6868b8ef61b88968aea5968af2a8a62963ced, task overlap-adjoint-20261205.
+
+[Vacuum common zeros](n1/research/overlap_adjoint_20261205/vacuum_pressure_common_zeros.md)
+corrects the positivity induction and Corollary 2. Even exact volume shifts
+allow a common zero with different cutoff and continued ratios. The original
+log pressures converge in every finite Lp on the whole interval in the
+stated order. The almost-everywhere selection survives.
+
+[Stress contacts](n1/research/overlap_adjoint_20261205/stress_pair_to_triple.md)
+gives a transverse pair change with affine defect 48 at the next order.
+Fix the completed pair first. With the stated pre-gap inputs the relative
+degree-two comparison and the axial contact order bound give compatibility
+for three stresses on independent columns. This leaves the general mixed
+SUSY and equation conditions open. No grade change.
