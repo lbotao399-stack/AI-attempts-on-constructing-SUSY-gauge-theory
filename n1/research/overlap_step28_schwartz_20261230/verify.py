@@ -944,6 +944,9 @@ INPUTS = (
     "ChargeLimit.FreeHessian.gauge_cubic",
     "ChargeLimit.FreeHessian.varying",
     "ChargeLimit.LocalHaar.cosines",
+    "ChargeLimit.FreeHessian.activity",
+    "ChargeLimit.Saddle.Model",
+    "ChargeLimit.Saddle.models",
 )
 
 

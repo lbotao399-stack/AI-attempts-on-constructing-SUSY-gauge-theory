@@ -198,6 +198,7 @@ import ChargeLimit.VertexMix
 import ChargeLimit.PanelRemainder
 import ChargeLimit.LoopVarying
 import ChargeLimit.HaarUniform
+import ChargeLimit.GasModel
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

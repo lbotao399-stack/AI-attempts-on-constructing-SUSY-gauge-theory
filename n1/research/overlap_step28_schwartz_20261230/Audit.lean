@@ -2228,6 +2228,18 @@ open ChargeLimit.Physical
 #check ChargeLimit.LocalHaar.sandwich
 #check ChargeLimit.LocalHaar.uniform
 #check ChargeLimit.LocalHaar.Window.law_on
+#check ChargeLimit.FreeHessian.tile_bound
+#check ChargeLimit.FreeHessian.tile_error
+#check ChargeLimit.FreeHessian.extend_mass
+#check ChargeLimit.FreeHessian.grab_mass
+#check ChargeLimit.FreeHessian.form_sum
+#check ChargeLimit.FreeHessian.shifted_error
+#check ChargeLimit.FreeHessian.phase_error
+#check ChargeLimit.FreeHessian.active_box
+#check ChargeLimit.FreeHessian.amplitude_product
+#check ChargeLimit.FreeHessian.amplitude_bound
+#check ChargeLimit.Saddle.Model
+#check ChargeLimit.Saddle.models
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4439,6 +4451,18 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.LocalHaar.sandwich
 #print axioms ChargeLimit.LocalHaar.uniform
 #print axioms ChargeLimit.LocalHaar.Window.law_on
+#print axioms ChargeLimit.FreeHessian.tile_bound
+#print axioms ChargeLimit.FreeHessian.tile_error
+#print axioms ChargeLimit.FreeHessian.extend_mass
+#print axioms ChargeLimit.FreeHessian.grab_mass
+#print axioms ChargeLimit.FreeHessian.form_sum
+#print axioms ChargeLimit.FreeHessian.shifted_error
+#print axioms ChargeLimit.FreeHessian.phase_error
+#print axioms ChargeLimit.FreeHessian.active_box
+#print axioms ChargeLimit.FreeHessian.amplitude_product
+#print axioms ChargeLimit.FreeHessian.amplitude_bound
+#print axioms ChargeLimit.Saddle.Model
+#print axioms ChargeLimit.Saddle.models
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5448,5 +5472,8 @@ run_cmd do
   checkInput env `ChargeLimit.FreeHessian.gauge_cubic true
   checkInput env `ChargeLimit.FreeHessian.varying true
   checkInput env `ChargeLimit.LocalHaar.cosines true
+  checkInput env `ChargeLimit.FreeHessian.activity true
+  checkInput env `ChargeLimit.Saddle.Model true
+  checkInput env `ChargeLimit.Saddle.models true
 
 end ChargeLimitAudit
