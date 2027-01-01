@@ -2188,6 +2188,12 @@ open ChargeLimit.Physical
 #check ChargeLimit.Fluctuation.gauge_identity
 #check ChargeLimit.Fluctuation.gradients
 #check ChargeLimit.Fluctuation.transverse
+#check ChargeLimit.FreeHessian.action_eq
+#check ChargeLimit.FreeHessian.joint
+#check ChargeLimit.FreeHessian.entry
+#check ChargeLimit.FreeHessian.entries
+#check ChargeLimit.FreeHessian.row
+#check ChargeLimit.FreeHessian.decay
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4359,6 +4365,12 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Fluctuation.gauge_identity
 #print axioms ChargeLimit.Fluctuation.gradients
 #print axioms ChargeLimit.Fluctuation.transverse
+#print axioms ChargeLimit.FreeHessian.action_eq
+#print axioms ChargeLimit.FreeHessian.joint
+#print axioms ChargeLimit.FreeHessian.entry
+#print axioms ChargeLimit.FreeHessian.entries
+#print axioms ChargeLimit.FreeHessian.row
+#print axioms ChargeLimit.FreeHessian.decay
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5326,5 +5338,10 @@ run_cmd do
   checkInput env `ChargeLimit.Fluctuation.gauge_identity true
   checkInput env `ChargeLimit.Fluctuation.gradients true
   checkInput env `ChargeLimit.Fluctuation.transverse true
+  checkInput env `ChargeLimit.FreeHessian.idx true
+  checkInput env `ChargeLimit.FreeHessian.H true
+  checkInput env `ChargeLimit.FreeHessian.inverse true
+  checkInput env `ChargeLimit.FreeHessian.entries true
+  checkInput env `ChargeLimit.FreeHessian.decay true
 
 end ChargeLimitAudit

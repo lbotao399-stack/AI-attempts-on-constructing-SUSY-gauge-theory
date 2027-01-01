@@ -918,6 +918,11 @@ INPUTS = (
     "ChargeLimit.Fluctuation.gauge_identity",
     "ChargeLimit.Fluctuation.gradients",
     "ChargeLimit.Fluctuation.transverse",
+    "ChargeLimit.FreeHessian.idx",
+    "ChargeLimit.FreeHessian.H",
+    "ChargeLimit.FreeHessian.inverse",
+    "ChargeLimit.FreeHessian.entries",
+    "ChargeLimit.FreeHessian.decay",
 )
 
 

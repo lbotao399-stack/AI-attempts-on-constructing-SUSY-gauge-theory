@@ -192,6 +192,7 @@ import ChargeLimit.JetBoth
 import ChargeLimit.TraceFormula
 import ChargeLimit.TraceComparison
 import ChargeLimit.ResponseWard
+import ChargeLimit.ShellDecay
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/
