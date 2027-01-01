@@ -25378,3 +25378,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [MovingIntegral](n1/research/overlap_adjoint_20261205/SelectedSector/MovingIntegral/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ad22b60656143e488212640ee788898ab9890902) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2bf6e67b37daac8a87313735e3bd517bfa00207b). All raw ordered derivatives through the chosen order now pass through the signed fixed-chart integral of the physical density quotient and distinct moving Mayer factors. The aggregate bound covers priced smooth insertions and bounded hard decisions on the protected inputs. Event and physical coverage, the other factors and all-depth RG remain open.
 
 Staged trust-zero replay covered 1,369 modules, 11,243 constants and 5,353 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Signed observed marginal and uncut free integral
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/ObservedIntegral/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[ObservedIntegral](n1/research/overlap_adjoint_20261205/SelectedSector/ObservedIntegral/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a53d8b4cd683f6cd36da57b1db0d9eac8d76b49c) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/926b4da0418f6fd89d54cb5eab6c1d840340d8ce). The observed, physically scaled integral now has the actual ordered derivatives, their returned-jet formula and both aggregate estimates. A failed old event needs only a pointwise zero germ. The free all-space test requires no chart cut. For held links supply displacement protection on the entire array. The full source product, normalized RG and (12.9) remain open.
+
+Staged trust-zero replay covered 1,385 modules, 11,299 constants and 5,398 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
