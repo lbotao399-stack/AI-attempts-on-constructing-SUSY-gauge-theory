@@ -1,0 +1,1434 @@
+{
+  "TargetBareClover.ColumnsMap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.Mixing": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.Modes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.Wave": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.about_back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.about_center": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.about_displacement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.against": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.allowed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.angles": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.array_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.as_columns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.as_psi": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.augment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.augment_psi": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.averageTurn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.averageTurn_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.averageTurn_commutes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.averageTurn_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.averageTurn_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.away": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.back_center": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.back_lattice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.back_letter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.backwards": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.bilinear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.byParity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.calibrate_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.calibrate_erase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.calibrate_id": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.calibrate_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.calibrated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.calibrated_column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.cancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.cancel_total": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.carry": [],
+  "TargetBareClover.center_psi": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.centered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.chiral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.chiral_bilinear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.chiral_joint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.circle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.circle_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.circle_signal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.circle_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.clover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.clover_poly": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.clover_pull": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.clover_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.clover_swap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.coefficient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.col_head": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.col_tail": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.colour_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.column": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.commutes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.complete": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.complete_allowed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.conjugated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.conjugated_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.conjugated_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.constant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.coordinates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.coordinates_face": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.criterion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.cut_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.cut_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.cut_psi": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.decode_encode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.decoder": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.delta": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.delta_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.density": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.density_cast": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.density_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.descends": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.discrepancy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.displacement": [
+    "propext"
+  ],
+  "TargetBareClover.distinct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.doubled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.edge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.edge_pull": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.edged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.encode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.encode_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.equivariant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.erase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.erase_reference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.evaluate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.evaluate_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.exact_bilinear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.exact_difference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.exact_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.exact_kernel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.exchange": [],
+  "TargetBareClover.ext_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.extend": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.extend_on": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.extend_project": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.extend_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.extend_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.face": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.faceScalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.faceScalar_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.face_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.face_pull": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.face_swap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.finePulse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.finite_angles": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.first_bilinear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.first_joint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.first_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.first_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.first_psi": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.first_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.first_strength": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.fitted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.forward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.halfSum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.halfSum_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.halfSum_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.height": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.initial_root": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.injective": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.into_image": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.joint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.joint_basis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.joint_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.joint_exact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.joint_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.lattice_flip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.level": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.lifts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.linear_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.literal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.literal_colour": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.literal_face": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.local_clover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.local_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.local_forward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.local_loop": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.local_path": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.lower_loop": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.lower_moves": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.lower_on": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.lower_path": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.maps": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.matching": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.mirror_wedge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.mismatch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.mixtures": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.moment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.moment_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.moves": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.moves_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.near_free": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.neg_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.no_strength": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.normalized": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.normalized_positive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.observes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.on_columns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.on_coordinates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.onto_image": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.orbit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.orbit_action": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.orbit_allowed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.orbit_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.orbit_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.outer": [
+    "propext"
+  ],
+  "TargetBareClover.outside_center": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.path": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.path_pull": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.pauli_self": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.phaseLink": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.phase_signal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.physical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.physical_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.pick": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.polynomial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.probe_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.project": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.project_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.project_idem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.project_range": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.project_reflect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.project_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.projection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.projection_idem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.psi": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.pulse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.pulse_clover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.pulse_on": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.pulse_path": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.pulse_signal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.raw_basis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.raw_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.read_b": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.read_bilinear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.read_letter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.read_rooted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.read_s": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.read_strength": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.read_wedge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.realized": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.reconstruct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.recover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.recover_rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.reference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.reference_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.reference_single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.reference_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.reflect_bilinear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.reflect_column": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.reflect_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.reflect_strength": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.reflected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.restriction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.reversePulse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.reversed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.rooted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.rotate_image": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.rotated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.same": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.same_scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.schedule_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.second": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.second_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.second_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.second_psi": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.second_root": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.second_strength": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.seenPoint": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.seen_center": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.seen_next": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.select": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.signal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.signal_inv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.signal_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.single_head": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.site_evaluation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.six_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.small_circle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.south": [
+    "propext"
+  ],
+  "TargetBareClover.south_center": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.south_clover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.south_path": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.south_signal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.south_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.strength": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.strength_average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.strength_on_site": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.strength_swap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.strict": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.test_strength": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.tested_positive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.times": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.total": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.trace_inv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.turn_bilinear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.turn_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.turn_strength": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.turn_wedge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.undo_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.vanish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.via_basis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.wave": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.wave_block": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.wave_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.wave_swap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.waves": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.wedge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.window": [],
+  "TargetBareClover.window_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.window_back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.window_injective": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareClover.zero_signal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
