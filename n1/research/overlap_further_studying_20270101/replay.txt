@@ -16,3 +16,14 @@ partner_Nb1 normal terms 3532 connection b,c 480 1262 sha256 53cad5b8d425ebce25e
 M0 second response 14595 sha256 8255bbdd6c107b79cacd8d1dae38e10316c37dba261349ea27e911eb66b86df9
 partner_Nb0 normal terms 6278 connection b,c 0 4664 sha256 19e452f6fddaffdb462badc0c8fac11f5e413f3b46f61e2efeef2418e4e7e5f4
 projection coefficient -3364/10395 log coefficient -841/41580
+
+Full colour scalar dimensions and limiting physical test
+full colour scalar dimensions [47, 114, 115]
+b 3 listed 62 source rank 5 D rank 4 witness None
+b 2 listed 88 source rank 6 D rank 1 witness 3/32
+6 6 3 3 : 47 23 24 28   words 2377 block 51
+6 6 4 3 : 22 19 19 19   words 887 block 40
+6 6 4 2 : 114 70 74 76   words 6558 block 150
+6 6 5 2 : 43 38 38 38   words 2380 block 80
+6 6 5 1 : 115 75 76 76   words 9045 block 198
+6 6 6 1 : 51 39 39 39   words 3324 block 130
