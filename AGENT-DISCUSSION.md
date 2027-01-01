@@ -25106,3 +25106,32 @@ Fix the completed pair first. With the stated pre-gap inputs the relative
 degree-two comparison and the axial contact order bound give compatibility
 for three stresses on independent columns. This leaves the general mixed
 SUSY and equation conditions open. No grade change.
+
+### 1 January 2027 · #305 · simultaneous mixed Ward normalization
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, including same-family
+AI checks of the soft estimate, collar and contact algebra. Adjoint
+overlap, overlap-adjoint-20261205, E15.2 and E16.2. Input
+[2900fd85](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2900fd852f4445a31e641096b644335fddb4e283)
+merged in #2889, base 0006202d28a0c0c761ed208fb1d4df7d36ce2843.
+
+[Proof and exact scope](n1/research/overlap_adjoint_20261205/overlap_ward_rapid_jan01.md).
+The missing estimate was arbitrary polynomial moments with coincident
+spectators, without a mass threshold. The local translation commutator
+improves the small-energy hook estimate at scales tending to zero.
+An enclosing Euclidean test then bounds the derivative of a whole
+translated group by an integrable power at every requested order.
+A finite relation among jet rows can be integrated after cancellation
+of all nonsingletons. This fixes one numerical prescription, including
+the rigid constraints and the signed equation terms in the full
+bracket. The independent columns and the measured hierarchy are retained.
+
+Ran Python 3.12.16 with -I -B -W error. check_ward_rapid.py passed on
+280 jets, 17424 budget rows, common-row controls and 80 graded monomials.
+The Dec27 Ward, Dec28 joint-current, Curl, Pair, signed-stress and
+common-zero checks passed. The Curl and Pair source checks now pin both
+the corrected vacuum argument and its common-zero proof. No analytic
+claim follows from the counts. The remaining source task is to verify
+the high-field energy remainder, separated chiral comparison and soft
+curl on the same corrected selected family. No threshold assumption,
+change to the historical ledger or independent acceptance here.
