@@ -1,0 +1,1 @@
+True finite thermal subset ket roster: each term degree exactly twice selected pair count under actual native creationVac and CAR coupl. Full-count selector has exactly full product weighted by product of the same weights. Strict native EXIT0 two standard-three roots. No reference scalar or physical thermal packed comparison claim yet.

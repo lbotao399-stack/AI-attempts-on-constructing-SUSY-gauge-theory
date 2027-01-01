@@ -1,0 +1,1 @@
+Native full actual Hermitian quaternionic spectral list constructed by p207 gives one genuine paired roster with all four finite orthogonality conditions and full vector span: every real f has exact CFC sum over this same list. Strict trust0 EXIT0 one std3. No independently chosen weight table/phase, target literal physical client and complete heat law separate.

@@ -1,0 +1,1 @@
+Exact native pair dyadic from orthonormal columns is star-projection and trace two; same literal quaternionic partner v=-J conjugate(u) implies P J=u wedge v and P J=J cc P. Strict trust0 EXIT0 four standard-three roots. Full cross projection roster and actual physical packed density separate.
