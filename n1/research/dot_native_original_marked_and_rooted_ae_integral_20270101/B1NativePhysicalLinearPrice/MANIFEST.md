@@ -1,0 +1,4 @@
+# B1 packet53: actual original physical linear residual price
+
+Strict native Lean4.32 trust0 EXIT0 standard3; standalone source f499e9ee/log86e9c906 independent Step05 ACCEPT. Archived coimport-safe a3b7bf39 same exact theorem/body/log, only unique local instance names changed and replayed strict. Standalone not included.
+Exact same full selected physical G, positive lower spectral floor and upper, weighted row/column cap B, physical own midpoint windows. True inverse and local column solver K from existing actual donor; true exterior distance r/25 and unshifted u=0 weighted residual D price ε. Exact original mean column, no independent inverse/defect callbacks; actual original linear residual coordinate ≤B*(ε*K)*J using supplied actual source coordinate bound J. No hSmall required for this identity. Actual original j/f source price registration follows. No score change.

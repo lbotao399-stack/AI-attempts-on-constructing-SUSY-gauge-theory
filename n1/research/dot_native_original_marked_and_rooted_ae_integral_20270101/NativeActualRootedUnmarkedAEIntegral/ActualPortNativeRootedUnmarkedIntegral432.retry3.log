@@ -1,0 +1,4 @@
+'Paper.actualPortNativeRootedGaugeWeightAE432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeGuardFromNonzeroCutoff432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeRootedUnmarkedAE432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeRootedUnmarkedIntegral432' depends on axioms: [propext, Classical.choice, Quot.sound]
