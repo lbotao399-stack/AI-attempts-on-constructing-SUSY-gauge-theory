@@ -1,0 +1,16 @@
+ActualPaperNativeOrderedReplicaPathCrossingPrice432.lean:53:47: warning: This simp argument is unused:
+  endSigned_append
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵o̵u̵t̵e̵R̵e̵a̵d̵s̵_̵a̵p̵p̵e̵n̵d̵,̵L̵i̵s̵t̵.̵c̵o̵u̵n̵t̵P̵_̵a̵p̵p̵e̵n̵d̵,̵e̵n̵d̵S̵i̵g̵n̵e̵d̵_̵a̵p̵p̵e̵n̵d̵,̵x̵1̵,̵x̵2̵,̵x̵3̵,̵p̵0̵,̵p̵1̵,̵p̵2̵,̵N̵a̵t̵.̵a̵d̵d̵_̵a̵s̵s̵o̵c̵]̵[̲r̲o̲u̲t̲e̲R̲e̲a̲d̲s̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲L̲i̲s̲t̲.̲c̲o̲u̲n̲t̲P̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲x̲1̲,̲ ̲x̲2̲,̲ ̲x̲3̲,̲ ̲p̲0̲,̲ ̲p̲1̲,̲ ̲p̲2̲,̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualPaperSignedAxisCountGeneral432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualPaperOrderedReplicaCrossingCount432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualPaperOrderedReplicaPathChord432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

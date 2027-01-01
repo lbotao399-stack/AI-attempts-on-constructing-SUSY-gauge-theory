@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAffectedInnerOwner432": "6db6f428f990805dba42f4f0e5ce454d91af60e259f3d7179fa93fb45d26d4b5",
+    "ActualOldNativeOrderedPlaquetteChord432": "e53f36c8dba594082c26c569a00866cee22644f41b236dde295171150f10e585",
+    "ActualOldRegisteredOrdinaryInputCoreUnified432": "cef1b12c3dc100030de738296d5857b47b3346300f6db5fcff39b3a66de8fc4f"
+  },
+  "exit": 0,
+  "logSHA256": "3e1260219f1949a3246da32894a21714500f77414cba6859115e4bf927ad730d",
+  "module": "ActualOldNativeOutputBadClearance432",
+  "objectSHA256": "88e9825afa84fa9618a4ec714de9036b80aca2eecb00751ab26b4ff53d840de4",
+  "sourceSHA256": "105afc83133849f91c81548521717c03cb07f3282d8bd12965ede35c887c55d0",
+  "wallSeconds": 8.226676032005344
+}

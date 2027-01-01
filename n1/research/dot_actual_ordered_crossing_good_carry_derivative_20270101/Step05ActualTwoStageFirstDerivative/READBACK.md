@@ -1,0 +1,2 @@
+# Step05 packet-resume145
+Native Lean4.32 trust0 EXIT0 standard3; B1 ACCEPT4b0a6b74/f778ef57. Exact generic first inner derivative at independent physical two-stage fderiv f(a,0)(0,b), actual exterior embedding and eval CLM each norm≤1. Local C^(K+1) true fderiv C^K, exact iteratedFDeriv_fderiv norm identity yields D^(k+1) for all k≤K. Author consumes exact DF receiver; physical direct DQ reentry separate.

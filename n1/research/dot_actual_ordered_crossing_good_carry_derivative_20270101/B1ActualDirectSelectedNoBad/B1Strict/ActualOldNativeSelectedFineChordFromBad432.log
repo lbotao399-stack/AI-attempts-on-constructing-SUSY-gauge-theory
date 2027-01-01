@@ -1,0 +1,16 @@
+b1-resume/ActualOldNativeSelectedFineChordFromBad432.lean:51:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeSelectedFineChordFromBad432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+  T
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] T in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Error in Linarith.normalizeDenominatorsLHS: Expr.rewrite may not produce subgoals.
+'Step17Source.Occupied.Marked.actualOldNativeSignedLowerParentNear432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSelectedFineChordFromBad432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
