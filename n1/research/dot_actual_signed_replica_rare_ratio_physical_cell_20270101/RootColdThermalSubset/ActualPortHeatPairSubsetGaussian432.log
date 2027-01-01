@@ -1,0 +1,5 @@
+'Paper.actualPortHeatPairFormDecomposable432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortHeatPairFormSquareZero432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortHeatPairWeightedFactor432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortHeatPairWeightedProduct432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortHeatPairSubsetProduct432' depends on axioms: [propext, Classical.choice, Quot.sound]

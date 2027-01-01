@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAllChannelCopiedAffineRows432": "bc65255715e805d5a2d92e544c1148f0fbf164a6a1cb74d283148ff223e5bc42",
+    "ActualOldNativeDFActualReadLocality432": "392179d6a1a0ad112a5e8a389a9b4a21fe3796147913a2aca0dc2f65f575cdfb",
+    "ActualOldNativeSignedAffineCoordinateInverse432": "2a8611142bf573c6ad872db9b693ac05d1ad2fa2edbddbacc7dcfd6722725279"
+  },
+  "exit": 0,
+  "logSHA256": "749dda956f20b452e673a1f67905855360ccae0d89b7bb4f804853a09758b559",
+  "module": "ActualOldNativeSignedDFCoarseReadLocality432",
+  "objectSHA256": "1382322d784a9d60491d7eb73cb7bdbe586be63f9f5002d3f0b7abccdd4980b9",
+  "sourceSHA256": "c28881caa10e09a3c736b3c02e3fdaaafb8e837baba7ba1a80f7b1a0faaf66e6",
+  "wallSeconds": 211.75626256699616
+}

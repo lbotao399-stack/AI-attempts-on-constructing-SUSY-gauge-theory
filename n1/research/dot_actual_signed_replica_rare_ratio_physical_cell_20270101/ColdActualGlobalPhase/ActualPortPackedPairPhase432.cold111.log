@@ -1,0 +1,18 @@
+ActualPortPackedPairPhase432.lean:54:28: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵C̵o̵m̵p̵l̵e̵x̵.̵c̵o̵n̵j̵_̵I̵]̵[̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲c̲o̲n̲j̲_̲I̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortPackedPairPhase432.lean:56:28: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵n̵e̵]̵[̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲n̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortPackedPhaseTwist432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPackedPhasePair432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPackedPhaseFilled432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPackedPhaseX432' depends on axioms: [propext, Classical.choice, Quot.sound]

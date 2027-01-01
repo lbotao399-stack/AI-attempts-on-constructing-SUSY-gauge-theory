@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAffineSignedReplicaCrossing432": "43cb74f1b4f486273cffbcadae084922a348a47b37879cd41b4ca2d9203a03f2",
+    "OriginalActualReplicaPlaquetteRebound851": "cca31170df6565bd665fe7d8fed86e69f9ce1fc7d22b082b27707f0a956d6502"
+  },
+  "exit": 0,
+  "logSHA256": "22cf1d1ff1072cd4d68c51383de217934b319b03e14d456afae2c4e0f7db3dfe",
+  "module": "ActualOldNativeAffineSignedReplicaCommute432",
+  "objectSHA256": "acc9310127e8ef07dcb6e0fb0347e4971afe8b833d3b8e6f845c3d89f6586afe",
+  "sourceSHA256": "6a4eac0713ded1a950c8f0f96ad973c605d7fb9699151e5b73bd213f5ea0a5df",
+  "wallSeconds": 228.88630087400088
+}
