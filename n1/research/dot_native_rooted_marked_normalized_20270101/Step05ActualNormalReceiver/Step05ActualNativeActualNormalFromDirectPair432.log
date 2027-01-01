@@ -1,0 +1,13 @@
+Step05ActualNativeActualNormalFromDirectPair432.lean:69:5: warning: Variable name `hMember` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Step05ActualNativeActualNormalFromDirectPair432.lean:70:5: warning: Variable name `hParent` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.rawTopNativeActualNormalFromDirectPair432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
