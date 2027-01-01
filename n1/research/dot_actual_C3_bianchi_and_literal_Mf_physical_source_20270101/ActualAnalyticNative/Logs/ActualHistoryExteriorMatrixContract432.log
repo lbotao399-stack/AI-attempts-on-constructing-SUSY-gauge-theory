@@ -1,0 +1,12 @@
+ActualHistoryExteriorMatrixContract432.lean:41:6: warning: Try `simp at hh` instead of `simpa using hh`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+ActualHistoryExteriorMatrixContract432.lean:76:47: warning: 'ring_nf' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualHistoryExteriorMatrixContract432.lean:76:47: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.HardTwo.actualHistExteriorMatrixContract432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

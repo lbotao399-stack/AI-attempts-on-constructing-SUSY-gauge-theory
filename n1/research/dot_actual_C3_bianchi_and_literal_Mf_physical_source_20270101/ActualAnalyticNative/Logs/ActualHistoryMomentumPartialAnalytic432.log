@@ -1,0 +1,21 @@
+ActualHistoryMomentumPartialAnalytic432.lean:36:41: warning: 'simp [Function.comp_apply, id_eq]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualHistoryMomentumPartialAnalytic432.lean:37:4: warning: 'all_goals (funext z; rfl)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualHistoryMomentumPartialAnalytic432.lean:36:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualHistoryMomentumPartialAnalytic432.lean:37:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualHistoryMomentumPartialAnalytic432.lean:83:2: warning: 'change DifferentiableAt ℂ (fun z : ℂ => f (Function.update p i z)) _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.HardTwo.actualHistoryMomentumPartialAnalytic432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualHistoryMomentumPartialLineContinuous432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

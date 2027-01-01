@@ -1,0 +1,8 @@
+restore-native/step05-lane/imports/Step05ActualRotationProjectedWordEven432.lean:30:68: warning: This simp argument is unused:
+  List.countP_cons
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵R̵o̵t̵a̵t̵i̵o̵n̵C̵h̵a̵r̵g̵e̵,̵a̵c̵t̵u̵a̵l̵R̵o̵t̵a̵t̵i̵o̵n̵R̵e̵m̵o̵v̵e̵r̵4̵3̵2̵,̵L̵i̵s̵t̵.̵c̵o̵u̵n̵t̵P̵_̵c̵o̵n̵s̵]̵[̲a̲c̲t̲u̲a̲l̲R̲o̲t̲a̲t̲i̲o̲n̲C̲h̲a̲r̲g̲e̲,̲ ̲a̲c̲t̲u̲a̲l̲R̲o̲t̲a̲t̲i̲o̲n̲R̲e̲m̲o̲v̲e̲r̲4̲3̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualRotationProjectedWordEven432' depends on axioms: [propext, Quot.sound]

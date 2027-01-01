@@ -1,0 +1,54 @@
+restore-native/step05-lane/imports/Step05ActualComparisonStableModeGrouping432.lean:58:84: warning: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵C̵o̵m̵p̵a̵r̵i̵s̵o̵n̵M̵o̵d̵e̵W̵o̵r̵d̵C̵o̵n̵s̵4̵3̵2̵,̵o̵r̵i̵g̵i̵n̵a̵l̵R̵a̵w̵G̵r̵o̵u̵p̵S̵i̵g̵n̵9̵4̵4̵,̵h̵i̵,̵i̵h̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲a̲c̲t̲u̲a̲l̲C̲o̲m̲p̲a̲r̲i̲s̲o̲n̲M̲o̲d̲e̲W̲o̲r̲d̲C̲o̲n̲s̲4̲3̲2̲,̲ ̲o̲r̲i̲g̲i̲n̲a̲l̲R̲a̲w̲G̲r̲o̲u̲p̲S̲i̲g̲n̲9̲4̲4̲,̲ ̲h̲i̲,̲ ̲i̲h̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+restore-native/step05-lane/imports/Step05ActualComparisonStableModeGrouping432.lean:65:48: warning: This simp argument is unused:
+  decide_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵L̵i̵s̵t̵.̵f̵i̵l̵t̵e̵r̵_̵c̵o̵n̵s̵,̵b̵e̵q̵_̵i̵f̵f̵_̵e̵q̵,̵h̵i̵,̵d̵e̵c̵i̵d̵e̵_̵f̵a̵l̵s̵e̵,̵ ̵B̵o̵o̵l̵.̵f̵a̵l̵s̵e̵_̵e̵q̵_̵t̵r̵u̵e̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵B̵o̵o̵l̵.̵n̵o̵t̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵C̵o̵m̵p̵a̵r̵i̵s̵o̵n̵M̵o̵d̵e̵W̵o̵r̵d̵C̵o̵n̵s̵4̵3̵2̵,̵i̵h̵,̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲L̲i̲s̲t̲.̲f̲i̲l̲t̲e̲r̲_̲c̲o̲n̲s̲,̲ ̲b̲e̲q̲_̲i̲f̲f̲_̲e̲q̲,̲ ̲h̲i̲,̲ ̲B̲o̲o̲l̲.̲f̲a̲l̲s̲e̲_̲e̲q̲_̲t̲r̲u̲e̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲,̲ ̲B̲o̲o̲l̲.̲n̲o̲t̲_̲f̲a̲l̲s̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲i̲f̲_̲t̲r̲u̲e̲,̲ ̲a̲c̲t̲u̲a̲l̲C̲o̲m̲p̲a̲r̲i̲s̲o̲n̲M̲o̲d̲e̲W̲o̲r̲d̲C̲o̲n̲s̲4̲3̲2̲,̲ ̲i̲h̲,̲ ̲m̲u̲l̲_̲s̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+restore-native/step05-lane/imports/Step05ActualComparisonStableModeGrouping432.lean:65:62: warning: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵L̵i̵s̵t̵.̵f̵i̵l̵t̵e̵r̵_̵c̵o̵n̵s̵,̵b̵e̵q̵_̵i̵f̵f̵_̵e̵q̵,̵h̵i̵,̵d̵e̵c̵i̵d̵e̵_̵f̵a̵l̵s̵e̵,̵ ̵B̵o̵o̵l̵.̵f̵a̵l̵s̵e̵_̵e̵q̵_̵t̵r̵u̵e̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵B̵o̵o̵l̵.̵n̵o̵t̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵C̵o̵m̵p̵a̵r̵i̵s̵o̵n̵M̵o̵d̵e̵W̵o̵r̵d̵C̵o̵n̵s̵4̵3̵2̵,̵i̵h̵,̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲L̲i̲s̲t̲.̲f̲i̲l̲t̲e̲r̲_̲c̲o̲n̲s̲,̲ ̲b̲e̲q̲_̲i̲f̲f̲_̲e̲q̲,̲ ̲h̲i̲,̲ ̲d̲e̲c̲i̲d̲e̲_̲f̲a̲l̲s̲e̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲,̲ ̲B̲o̲o̲l̲.̲n̲o̲t̲_̲f̲a̲l̲s̲e̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲C̲o̲m̲p̲a̲r̲i̲s̲o̲n̲M̲o̲d̲e̲W̲o̲r̲d̲C̲o̲n̲s̲4̲3̲2̲,̲ ̲i̲h̲,̲ ̲m̲u̲l̲_̲s̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+restore-native/step05-lane/imports/Step05ActualComparisonStableModeGrouping432.lean:65:90: warning: This simp argument is unused:
+  Bool.not_false
+
+Hint: Omit it from the simp argument list.
+  simp only [̵L̵i̵s̵t̵.̵f̵i̵l̵t̵e̵r̵_̵c̵o̵n̵s̵,̵b̵e̵q̵_̵i̵f̵f̵_̵e̵q̵,̵h̵i̵,̵d̵e̵c̵i̵d̵e̵_̵f̵a̵l̵s̵e̵,̵ ̵B̵o̵o̵l̵.̵f̵a̵l̵s̵e̵_̵e̵q̵_̵t̵r̵u̵e̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵B̵o̵o̵l̵.̵n̵o̵t̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵C̵o̵m̵p̵a̵r̵i̵s̵o̵n̵M̵o̵d̵e̵W̵o̵r̵d̵C̵o̵n̵s̵4̵3̵2̵,̵i̵h̵,̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲L̲i̲s̲t̲.̲f̲i̲l̲t̲e̲r̲_̲c̲o̲n̲s̲,̲ ̲b̲e̲q̲_̲i̲f̲f̲_̲e̲q̲,̲ ̲h̲i̲,̲ ̲d̲e̲c̲i̲d̲e̲_̲f̲a̲l̲s̲e̲,̲ ̲B̲o̲o̲l̲.̲f̲a̲l̲s̲e̲_̲e̲q̲_̲t̲r̲u̲e̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲i̲f̲_̲t̲r̲u̲e̲,̲ ̲a̲c̲t̲u̲a̲l̲C̲o̲m̲p̲a̲r̲i̲s̲o̲n̲M̲o̲d̲e̲W̲o̲r̲d̲C̲o̲n̲s̲4̲3̲2̲,̲ ̲i̲h̲,̲ ̲m̲u̲l̲_̲s̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+restore-native/step05-lane/imports/Step05ActualComparisonStableModeGrouping432.lean:65:105: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵L̵i̵s̵t̵.̵f̵i̵l̵t̵e̵r̵_̵c̵o̵n̵s̵,̵b̵e̵q̵_̵i̵f̵f̵_̵e̵q̵,̵h̵i̵,̵d̵e̵c̵i̵d̵e̵_̵f̵a̵l̵s̵e̵,̵ ̵B̵o̵o̵l̵.̵f̵a̵l̵s̵e̵_̵e̵q̵_̵t̵r̵u̵e̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵B̵o̵o̵l̵.̵n̵o̵t̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵C̵o̵m̵p̵a̵r̵i̵s̵o̵n̵M̵o̵d̵e̵W̵o̵r̵d̵C̵o̵n̵s̵4̵3̵2̵,̵i̵h̵,̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲L̲i̲s̲t̲.̲f̲i̲l̲t̲e̲r̲_̲c̲o̲n̲s̲,̲ ̲b̲e̲q̲_̲i̲f̲f̲_̲e̲q̲,̲ ̲h̲i̲,̲ ̲d̲e̲c̲i̲d̲e̲_̲f̲a̲l̲s̲e̲,̲ ̲B̲o̲o̲l̲.̲f̲a̲l̲s̲e̲_̲e̲q̲_̲t̲r̲u̲e̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲B̲o̲o̲l̲.̲n̲o̲t̲_̲f̲a̲l̲s̲e̲,̲ ̲a̲c̲t̲u̲a̲l̲C̲o̲m̲p̲a̲r̲i̲s̲o̲n̲M̲o̲d̲e̲W̲o̲r̲d̲C̲o̲n̲s̲4̲3̲2̲,̲ ̲i̲h̲,̲ ̲m̲u̲l̲_̲s̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+restore-native/step05-lane/imports/Step05ActualComparisonStableModeGrouping432.lean:66:8: warning: This simp argument is unused:
+  actualComparisonModeWordCons432
+
+Hint: Omit it from the simp argument list.
+  simp only [̵L̵i̵s̵t̵.̵f̵i̵l̵t̵e̵r̵_̵c̵o̵n̵s̵,̵b̵e̵q̵_̵i̵f̵f̵_̵e̵q̵,̵h̵i̵,̵d̵e̵c̵i̵d̵e̵_̵f̵a̵l̵s̵e̵,̵ ̵B̵o̵o̵l̵.̵f̵a̵l̵s̵e̵_̵e̵q̵_̵t̵r̵u̵e̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵B̵o̵o̵l̵.̵n̵o̵t̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵t̵r̵u̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵C̵o̵m̵p̵a̵r̵i̵s̵o̵n̵M̵o̵d̵e̵W̵o̵r̵d̵C̵o̵n̵s̵4̵3̵2̵,̵i̵h̵,̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲L̲i̲s̲t̲.̲f̲i̲l̲t̲e̲r̲_̲c̲o̲n̲s̲,̲ ̲b̲e̲q̲_̲i̲f̲f̲_̲e̲q̲,̲ ̲h̲i̲,̲ ̲d̲e̲c̲i̲d̲e̲_̲f̲a̲l̲s̲e̲,̲ ̲B̲o̲o̲l̲.̲f̲a̲l̲s̲e̲_̲e̲q̲_̲t̲r̲u̲e̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲B̲o̲o̲l̲.̲n̲o̲t̲_̲f̲a̲l̲s̲e̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲,̲ ̲i̲h̲,̲ ̲m̲u̲l̲_̲s̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'XuGap.MagneticFock947.actualComparisonModeCross432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.MagneticFock947.actualComparisonStableModeGrouping432' depends on axioms: [propext, Classical.choice, Quot.sound]
