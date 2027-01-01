@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAffineSignedCenteredParent432": "e7fe8889d7390f660386524d43778d96c512f6211b7893c023e2664edf7f2bfb",
+    "ActualOldNativeCenteredForestCoordinateCore432": "e32bea6c87bfe74d8c67c128ae2dfa47464c69b6c916c116324430adad9b48bd"
+  },
+  "exit": 0,
+  "logSHA256": "7862648204252895cf24b62984f92a254725a33a14edb4e6895cfa4905d5e1fa",
+  "module": "ActualOldNativeAffineSignedCenteredOffset432",
+  "objectSHA256": "dc1daa133fa0e23e8d6358e6849a09f10f452a56684baa15ad7b1464fa710553",
+  "sourceSHA256": "b45c129fab7af3c9faccdfd8d7aa1e88bc00625c1e39c760334c8354ed6636cd",
+  "wallSeconds": 273.1807147109939
+}

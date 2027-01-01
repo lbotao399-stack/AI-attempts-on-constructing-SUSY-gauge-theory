@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeCurvatureJetTwoStageReentry432": "1eadd2d3b2822967dacdeac68f6a32cc7ee56d0d435a5764c40346c8c09dd449",
+    "ActualOldNativePhysicalRowReadSupport432": "0096aa9753eed2f98053bc3816ccfbe68fcce9b0c0f29b31e5503ac8e7b538c2"
+  },
+  "exit": 0,
+  "logSHA256": "434398c65a37f225822b62a4822fe3d93e9bcebf1cad2cdf7552c87bbae22b0b",
+  "module": "ActualOldNativeDFActualReadLocality432",
+  "objectSHA256": "392179d6a1a0ad112a5e8a389a9b4a21fe3796147913a2aca0dc2f65f575cdfb",
+  "sourceSHA256": "e83a50aae579c3edfd3295d0649c1f3749f0599cea777ffde57a7e0f778ecc94",
+  "wallSeconds": 128.11702270800015
+}

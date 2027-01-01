@@ -1,0 +1,23 @@
+ActualPaperNativeBasedPairExternalCrossingCount432.lean:20:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualPaperActualBasedPairExternalCrossingCount432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPaperNativeBasedPairExternalCrossingCount432.lean:74:23: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualPaperNativeBasedPairExternalCrossingCount432.lean:74:23: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPaperNativeBasedPairExternalCrossingCount432.lean:86:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualPaperActualBasedPairExternalCrossingCount432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualPaperActualBasedPairExternalBeforeL432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
