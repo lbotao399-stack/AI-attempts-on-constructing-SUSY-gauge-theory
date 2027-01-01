@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAllChannelGoodAffineRows432": "65e1f36ac0449719831abe36c1843674c25a5d1bcf535337055c685f74c82030",
+    "ActualOldNativeGoodCarryCandidates432": "2f29246546c8181a61d9c3f092bc47322e7be21502ca6313b1483d7883aefc59"
+  },
+  "exit": 0,
+  "logSHA256": "2856192486597b4ada4168d4323b113b273029aaf93e05e9187f4692a7d6473f",
+  "module": "ActualOldNativeAllChannelGoodCandidateRows432",
+  "objectSHA256": "3bd17d559565f1db8de60c70f97848f45bd153fa098d370a104667f4cfffc01e",
+  "sourceSHA256": "3cc0beaf5d2a69b361ba34c3b28922518ffa9ced04d4b78a0af7c541e1d25aff",
+  "wallSeconds": 153.869542497996
+}

@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.actualOldNativeDirectLieBasis432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeTwoStagePathJetOne432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeCurvatureJetTwoStageReentry432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

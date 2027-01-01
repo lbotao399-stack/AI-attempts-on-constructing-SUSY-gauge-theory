@@ -1,0 +1,66 @@
+[
+  {
+    "module": "ActualPaperNativeCopiedReadFactors432",
+    "priorObjectSHA256": "e455ced0100f7dac37db2670ead714c32d3f1c6fa34fcff2024b03dfcb1ce1f7",
+    "sourceSHA256": "728f3ac3cfbdb7cda1ca3b79b084689b7f651f0c50513930566f0ec2426bf6ac",
+    "sourceRelative": "author-port/ActualPaperNativeCopiedReadFactors432.lean",
+    "priorObjectRelative": "author-port/ActualPaperNativeCopiedReadFactors432.olean",
+    "replay": "prior exact immutable object, no fresh native claim"
+  },
+  {
+    "module": "ActualPaperNativeOrderedReplicaPathCrossingPrice432",
+    "priorObjectSHA256": "247cba6fced80729dd1b6043e2a0e5f51e29d45c292689abb72de200eac49c8e",
+    "sourceSHA256": "a1fee4868e3d4d2b5edbb6bec49903a77c9fa2b86461425269cdb5c30634c8b5",
+    "sourceRelative": "author-port/ActualPaperNativeOrderedReplicaPathCrossingPrice432.lean",
+    "priorObjectRelative": "author-port/ActualPaperNativeOrderedReplicaPathCrossingPrice432.olean",
+    "replay": "prior exact immutable object, no fresh native claim"
+  },
+  {
+    "module": "ActualPaperNativeReplicaActualReadCrossingCount432",
+    "priorObjectSHA256": "43c2c698e991b907837d347bc39b3be7b4657f3916d55bf95f2cfefb2da47062",
+    "sourceSHA256": "6f5d19d4e02fb67d798b52e6140348c2a68795effa4c8edf26d49c1fc4dc2431",
+    "sourceRelative": "author-port/ActualPaperNativeReplicaActualReadCrossingCount432.lean",
+    "priorObjectRelative": "author-port/ActualPaperNativeReplicaActualReadCrossingCount432.olean",
+    "replay": "prior exact immutable object, no fresh native claim"
+  },
+  {
+    "module": "ActualPaperNativeMixedCanonicalCrossingCount432",
+    "priorObjectSHA256": "48fef66b5c11a7227f578b61f212c39b9dbb19b171930f9a18b464024ab8473a",
+    "sourceSHA256": "203b7a52531504e7e5be26e48abdda28d2ed116ea184d9ada77cdeb9428a6357",
+    "sourceRelative": "author-port/ActualPaperNativeMixedCanonicalCrossingCount432.lean",
+    "priorObjectRelative": "author-port/ActualPaperNativeMixedCanonicalCrossingCount432.olean",
+    "replay": "prior exact immutable object, no fresh native claim"
+  },
+  {
+    "module": "ActualPaperNativeNegativeReplicaCrossingCount432",
+    "priorObjectSHA256": "edd5b3c8552a5d0b6baf47c8016db6b751a62733c875a69d45dc30571799dce2",
+    "sourceSHA256": "8ca8cf75d8fdcdab870311af8107e31ff95c93f5cedf945cad042d9923151d33",
+    "sourceRelative": "author-port/ActualPaperNativeNegativeReplicaCrossingCount432.lean",
+    "priorObjectRelative": "author-port/ActualPaperNativeNegativeReplicaCrossingCount432.olean",
+    "replay": "prior exact immutable object, no fresh native claim"
+  },
+  {
+    "module": "ActualPaperNativeMonotoneReplicaCrossingCount432",
+    "priorObjectSHA256": "9a316617707cabb6f33b1268759391e54a88072a2da84c93d4e785f8610aedc6",
+    "sourceSHA256": "5bb5ef226a228a16f34990ec167b6ba4c1aa1eb73fda25784f8e0b0672f5b49f",
+    "sourceRelative": "author-port/ActualPaperNativeMonotoneReplicaCrossingCount432.lean",
+    "priorObjectRelative": "author-port/ActualPaperNativeMonotoneReplicaCrossingCount432.olean",
+    "replay": "prior exact immutable object, no fresh native claim"
+  },
+  {
+    "module": "ActualPaperReplicaAxisCountArithmetic432",
+    "priorObjectSHA256": "dde5e548ee16d50bcdf9045efeafeb525ada99e4c9349fd82f85e5da4001aba9",
+    "sourceSHA256": "9a8e18b733c88170a309905e3c6b264f01b3dc338b75b1166ad8219edfa06b95",
+    "sourceRelative": "author-port/ActualPaperReplicaAxisCountArithmetic432.lean",
+    "priorObjectRelative": "author-port/ActualPaperReplicaAxisCountArithmetic432.olean",
+    "replay": "prior exact immutable object, no fresh native claim"
+  },
+  {
+    "module": "ActualPaperNativeReplicaCrossingChord432",
+    "priorObjectSHA256": "291f1ffc84cd5ccca7a95e59d57120cb0ef7225d195311df8a330568d6d8c0b3",
+    "sourceSHA256": "fc8a088a47039bdfa04fa63ae31ff03fda40907b8c6db9e356ade58b72088125",
+    "sourceRelative": "author-port/ActualPaperNativeReplicaCrossingChord432.lean",
+    "priorObjectRelative": "author-port/ActualPaperNativeReplicaCrossingChord432.olean",
+    "replay": "prior exact immutable object, no fresh native claim"
+  }
+]
