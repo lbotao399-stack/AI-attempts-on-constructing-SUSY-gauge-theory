@@ -1204,6 +1204,15 @@ INPUTS = (
     "ChargeLimit.VectorLoop.coefficient_limit",
     "ChargeLimit.VectorLoop.angular",
     "ChargeLimit.VectorLoop.chart_safe",
+    "ChargeLimit.VectorLoop.Change.gradient",
+    "ChargeLimit.VectorLoop.Change.wilson",
+    "ChargeLimit.VectorLoop.Change.reg",
+    "ChargeLimit.VectorLoop.Change.free",
+    "ChargeLimit.VectorLoop.Change.vector_law",
+    "ChargeLimit.VectorLoop.Change.total_eq",
+    "ChargeLimit.VectorLoop.Change.coefficient",
+    "ChargeLimit.VectorLoop.raw_entry",
+    "ChargeLimit.VectorLoop.mass_even",
 )
 
 
