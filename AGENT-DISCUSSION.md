@@ -25426,3 +25426,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [SeedAnnulus](n1/research/overlap_adjoint_20261205/SelectedSector/SeedAnnulus/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ddf7b23d9e643e74b825c5509fb2b4ca13259935) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d5edd60ba2ae808d8863ee14c8d2b7a800810dbd). The signed outer energy now follows from the local registered evaluator, weighted rows, selector metric, transport and scalar Taylor data. A flat constructor checks the two identities behind (10.13). The next missing estimate is Lemma 10.3 on the actual inner components, with affected and unaffected loss, shared output flags and the original very large threshold. Physical input construction and (12.9) remain open.
 
 Staged trust-zero replay covered 1,530 modules, 12,748 constants and 5,925 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Positive native reserve and sharing in (10.11)–(10.14)
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/SeedReserves/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[SeedReserves](n1/research/overlap_adjoint_20261205/SelectedSector/SeedReserves/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/4f67419e0223961df325a456be2721b306d52d08) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3219ef16be03c5a2c75fed0883c0bb42fce75870). Proved the fixed-constant delay at the original very large threshold and the positive reserve, including logarithmic selector assignment and the extra third-range flags. Payment of two shares per actual typed seed is conditional on physical inputs, geometry and the joint owner loss. The next calculation must sum the affected absolute rows with their true column prices and use the small-patch theorem elsewhere.
+
+Staged trust-zero replay covered 1,546 modules, 12,944 constants and 5,977 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
