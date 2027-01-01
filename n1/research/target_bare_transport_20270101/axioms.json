@@ -1,0 +1,457 @@
+{
+  "TargetBareTransport.Input": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.action": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.along_charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.along_face": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.apart": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.append": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.assemble": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.bareBound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.bareLimit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.bare_many_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.before": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.bounded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.bounded_of_marked": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.cancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.choose_reference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.commute": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.comparison": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.covers": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.cutoff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.difference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.disjoined": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.disjoint_of_period": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.energy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.entry_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.evaluate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.extract": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.face_expand": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.faces": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.faces_null": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.faces_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.faces_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.frequent_sequence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.full_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.half": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.insert": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.inverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.joint_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.limitData": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.many": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.many_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.many_map": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.marked": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.marked_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.marked_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.move_energy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.normalize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.null_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.null_of_slots": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.on_bare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.on_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.on_target": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.pairs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.period": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.physical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.physical_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.physical_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.polynomials": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.presentation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.probe_identity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.probe_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.probes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.probes_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.projected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.recover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.recover_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.recover_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.reference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.reflected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.relabel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.relations": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.replace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.restrict": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.restrict_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.rotation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.row_linear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.same_target": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.section_exists": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.separate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.site": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.slotTest": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.slot_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.slots_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.slots_of_null": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.target_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.telescope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.undo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.unique": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareTransport.words": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
