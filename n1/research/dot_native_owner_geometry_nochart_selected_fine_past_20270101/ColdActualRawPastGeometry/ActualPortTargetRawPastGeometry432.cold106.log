@@ -1,0 +1,25 @@
+ActualPortTargetRawPastGeometry432.lean:70:56: warning: This simp argument is unused:
+  ha
+
+Hint: Omit it from the simp argument list.
+  simp [step,h̵a̵,̵ ̲Ne.symm ha]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetRawPastGeometry432.lean:71:17: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  simp only [̵P̵r̵o̵d̵.̵f̵s̵t̵,̵P̵r̵o̵d̵.̵s̵n̵d̵]̵[̲P̲r̲o̲d̲.̲s̲n̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetRawPastGeometry432.lean:71:26: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  simp only [Prod.fst,̵P̵r̵o̵d̵.̵s̵n̵d̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortTargetNodePast432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetNodeNextPast432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetPastSquareReads432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetPastStrength432' depends on axioms: [propext, Classical.choice, Quot.sound]
