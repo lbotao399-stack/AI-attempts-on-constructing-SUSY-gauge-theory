@@ -1,0 +1,38 @@
+ActualOldNativeRawRootedSineRecord432.lean:38:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeRawRootedSineRecordLinear432`:
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeRawRootedSineRecord432.lean:52:12: warning: This simp argument is unused:
+  actualOldUniformReference432
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵R̵a̵w̵S̵h̵a̵r̵e̵d̵S̵i̵t̵e̵G̵e̵o̵m̵e̵t̵r̵y̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵r̵d̵e̵r̵e̵d̵F̵r̵a̵m̵e̵T̵a̵b̵l̵e̵,̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲R̲a̲w̲S̲h̲a̲r̲e̲d̲S̲i̲t̲e̲G̲e̲o̲m̲e̲t̲r̲y̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲r̲d̲e̲r̲e̲d̲F̲r̲a̲m̲e̲T̲a̲b̲l̲e̲,̲
+      actualFirstSharedSiteBondRecord432, h̵M̵e̵m̵b̵e̵r̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵U̵n̵i̵f̵o̵r̵m̵R̵e̵f̵e̵r̵e̵n̵c̵e̵4̵3̵2̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵p̵e̵r̵m̵,̵N̵a̵t̵.̵f̵a̵c̵t̵o̵r̵i̵a̵l̵,̵s̵t̵e̵p̵.̵h̵L̵.̵n̵e̵'̵]̵h̲M̲e̲m̲b̲e̲r̲,̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲c̲a̲r̲d̲_̲p̲e̲r̲m̲,̲ ̲N̲a̲t̲.̲f̲a̲c̲t̲o̲r̲i̲a̲l̲,̲ ̲s̲t̲e̲p̲.̲h̲L̲.̲n̲e̲'̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeRawRootedSineRecord432.lean:52:73: warning: This simp argument is unused:
+  step.hL.ne'
+
+Hint: Omit it from the simp argument list.
+  simp [actualOldNativeRawSharedSiteGeometry432, ̲actualOrderedFrameTable,
+      actualFirstSharedSiteBondRecord432,
+  ̵  ̵ ̵ ̵hMember, ̲actualOldUniformReference432, ̲Fintype.card_perm,
+  ̲ ̲ ̲ ̲ ̲Nat.factorial,̵s̵t̵e̵p̵.̵h̵L̵.̵n̵e̵'̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeRawRootedSineRecord432.lean:55:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldRootedRecordCompleteLinearReadEq432`:
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativeRawRootedSineRecordLinear432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldRootedRecordCompleteLinearReadEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
