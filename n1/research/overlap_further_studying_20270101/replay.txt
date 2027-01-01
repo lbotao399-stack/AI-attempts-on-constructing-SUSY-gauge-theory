@@ -80,3 +80,6 @@ pure left input, connected component counts through 20 PASS
 Two-chart descent
 absolute first-order Ward equations on 45 even jets through degree four PASS
 chart projections on B 9 133 Cartan pairing -64/15
+
+Simultaneous deformation
+20 states, secondary via contractible pair, both homotopy changes and both free ranks PASS
