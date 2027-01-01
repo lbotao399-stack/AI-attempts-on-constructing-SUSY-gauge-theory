@@ -1,0 +1,507 @@
+{
+  "NativeBound.Control.add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Control.down": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Control.fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Control.mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Control.pow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Design.on": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Design.timing": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Estimated.build": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Estimated.exterior": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Estimated.priced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Estimated.supplies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Expansion.cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Expansion.degree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Expansion.pure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Expansion.term": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.InputsAt.end_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.InputsAt.ends": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.InputsAt.fitted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.InputsAt.matrix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.InputsAt.power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.InputsAt.pure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Local.cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Schedule.estimated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Schedule.supply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Schedule.turns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Subpower.add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Subpower.below": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Subpower.mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Subpower.power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Templates.dimension": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Templates.grading": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Templates.prices": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Turns.reads": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Turns.release": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Uses.active": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Uses.agree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Uses.at_start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Uses.charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Uses.correlations": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Uses.fits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Uses.fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Uses.inactive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Uses.limit_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Uses.on_level": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Uses.transfer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.Uses.vanish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.absorb": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.apart": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.at_least": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.basis_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.basis_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.bounded_slow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.charge_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.charge_total": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.coefficient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.combine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.constant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.coord_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.delay_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.depth_mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.early": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.growing": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.half_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.inverse_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.inverse_cons": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.inverse_size": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.later": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.matrix_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.matrix_ge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.menu": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.mesh_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.off": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.placed_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.positive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.ratio_ge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.ratio_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.reference_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.reference_mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.restricted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.row_coord": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.row_ge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.same_corr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.slope_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.slow_log": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.solve_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.spike_unbounded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.start_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.start_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.stencil_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.steps": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.stretch_ge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.subtotal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.sweep_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.telescope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.test_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.together": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.uniform": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.unit_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.width": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.width_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeBound.word_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
