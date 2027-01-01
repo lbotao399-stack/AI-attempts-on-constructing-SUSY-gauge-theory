@@ -2681,6 +2681,16 @@ open ChargeLimit.Physical
 #check ChargeLimit.FiniteScreen.combined
 #check ChargeLimit.FiniteScreen.ap_step
 #check ChargeLimit.FiniteScreen.step
+#check ChargeLimit.FiniteScreen.amplitude
+#check ChargeLimit.FiniteScreen.tiny_loss
+#check ChargeLimit.FiniteScreen.exact_cost
+#check ChargeLimit.FiniteScreen.difference
+#check ChargeLimit.FiniteScreen.readout
+#check ChargeLimit.FiniteScreen.translation
+#check ChargeLimit.FiniteScreen.density_gap
+#check ChargeLimit.FiniteScreen.translation_step
+#check ChargeLimit.FiniteScreen.joint
+#check ChargeLimit.FiniteScreen.prediction
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5345,6 +5355,16 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.FiniteScreen.combined
 #print axioms ChargeLimit.FiniteScreen.ap_step
 #print axioms ChargeLimit.FiniteScreen.step
+#print axioms ChargeLimit.FiniteScreen.amplitude
+#print axioms ChargeLimit.FiniteScreen.tiny_loss
+#print axioms ChargeLimit.FiniteScreen.exact_cost
+#print axioms ChargeLimit.FiniteScreen.difference
+#print axioms ChargeLimit.FiniteScreen.readout
+#print axioms ChargeLimit.FiniteScreen.translation
+#print axioms ChargeLimit.FiniteScreen.density_gap
+#print axioms ChargeLimit.FiniteScreen.translation_step
+#print axioms ChargeLimit.FiniteScreen.joint
+#print axioms ChargeLimit.FiniteScreen.prediction
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6661,5 +6681,15 @@ run_cmd do
   checkInput env `ChargeLimit.FiniteScreen.combined true
   checkInput env `ChargeLimit.FiniteScreen.ap_step true
   checkInput env `ChargeLimit.FiniteScreen.step true
+  checkInput env `ChargeLimit.FiniteScreen.amplitude true
+  checkInput env `ChargeLimit.FiniteScreen.tiny_loss true
+  checkInput env `ChargeLimit.FiniteScreen.exact_cost true
+  checkInput env `ChargeLimit.FiniteScreen.difference true
+  checkInput env `ChargeLimit.FiniteScreen.readout true
+  checkInput env `ChargeLimit.FiniteScreen.translation true
+  checkInput env `ChargeLimit.FiniteScreen.density_gap true
+  checkInput env `ChargeLimit.FiniteScreen.translation_step true
+  checkInput env `ChargeLimit.FiniteScreen.joint true
+  checkInput env `ChargeLimit.FiniteScreen.prediction true
 
 end ChargeLimitAudit

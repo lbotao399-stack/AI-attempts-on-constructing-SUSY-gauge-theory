@@ -79,6 +79,10 @@ solvability and, for every choice of solutions in the band,
 converse correspondence between the slopes of the bare and observed
 parameters along any sequence in the band.
 
+For a gauge target specified through constant order, the
+[signed prediction](PREDICTION.md) determines the corresponding
+constant term for every solution in the band.
+
 This matches one finite observable. It supplies neither the iteration
 of a blocked action nor the short-distance two-point and Ward
 estimates required by the article target. The sufficient threshold

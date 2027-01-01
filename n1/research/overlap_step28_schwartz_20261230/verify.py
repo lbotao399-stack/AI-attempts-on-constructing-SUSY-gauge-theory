@@ -1242,6 +1242,16 @@ INPUTS = (
     "ChargeLimit.FiniteScreen.combined",
     "ChargeLimit.FiniteScreen.ap_step",
     "ChargeLimit.FiniteScreen.step",
+    "ChargeLimit.FiniteScreen.amplitude",
+    "ChargeLimit.FiniteScreen.tiny_loss",
+    "ChargeLimit.FiniteScreen.exact_cost",
+    "ChargeLimit.FiniteScreen.difference",
+    "ChargeLimit.FiniteScreen.readout",
+    "ChargeLimit.FiniteScreen.translation",
+    "ChargeLimit.FiniteScreen.density_gap",
+    "ChargeLimit.FiniteScreen.translation_step",
+    "ChargeLimit.FiniteScreen.joint",
+    "ChargeLimit.FiniteScreen.prediction",
 )
 
 
