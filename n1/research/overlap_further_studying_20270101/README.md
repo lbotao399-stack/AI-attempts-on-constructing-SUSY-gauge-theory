@@ -62,6 +62,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Three spinors](three-spinors.md) reduces the one-point part of the chiral-square comparison to three fixed current probes at the product radius. It retains the two-label expansion and the low-field movement estimates. [Kinematic checks](test_np_three_spinors.py) verify the spin counts, translations and remainder powers.
 
+* [Cubic coefficient row](cubic-row.md) isolates one microscopic column for invariant spinor-current probes, proves its coefficient norm before the equation quotient and gives a zero-index vacuum estimator. Its overlap with a specified physical lift is open. [Rational tests](test_np_cubic_row.py) include the null-direction obstruction.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
