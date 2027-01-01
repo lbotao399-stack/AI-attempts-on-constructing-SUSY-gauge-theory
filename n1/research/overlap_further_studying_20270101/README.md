@@ -324,6 +324,8 @@ results below serve as inputs.
 
 * [Matched powers](matched-powers.md) treats the packing of separated columns and fixes their numerical representatives by translation of paired curvature powers. [The color tests](test_np_matched_powers.py) include the dependence of a partial trace on the number of probes.
 
+* [Dual probes](dual-slots.md) controls the physical projection, current measurements, symmetry change and free cancellation on invariant inputs. [Checks](test_np_dual_slots.py) test both basis changes and dual multiplicities.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
