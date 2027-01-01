@@ -2668,6 +2668,19 @@ open ChargeLimit.Physical
 #check ChargeLimit.FiniteScreen.low_eq
 #check ChargeLimit.FiniteScreen.low_convergence
 #check ChargeLimit.FiniteScreen.soft_int
+#check ChargeLimit.FiniteScreen.cube_ae
+#check ChargeLimit.FiniteScreen.high_limit
+#check ChargeLimit.FiniteScreen.boundPart_int
+#check ChargeLimit.FiniteScreen.reassemble
+#check ChargeLimit.FiniteScreen.vacuum_limit
+#check ChargeLimit.FiniteScreen.cost_limit
+#check ChargeLimit.FiniteScreen.log_vanish
+#check ChargeLimit.FiniteScreen.constant
+#check ChargeLimit.FiniteScreen.partner
+#check ChargeLimit.FiniteScreen.partner_step
+#check ChargeLimit.FiniteScreen.combined
+#check ChargeLimit.FiniteScreen.ap_step
+#check ChargeLimit.FiniteScreen.step
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5319,6 +5332,19 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.FiniteScreen.low_eq
 #print axioms ChargeLimit.FiniteScreen.low_convergence
 #print axioms ChargeLimit.FiniteScreen.soft_int
+#print axioms ChargeLimit.FiniteScreen.cube_ae
+#print axioms ChargeLimit.FiniteScreen.high_limit
+#print axioms ChargeLimit.FiniteScreen.boundPart_int
+#print axioms ChargeLimit.FiniteScreen.reassemble
+#print axioms ChargeLimit.FiniteScreen.vacuum_limit
+#print axioms ChargeLimit.FiniteScreen.cost_limit
+#print axioms ChargeLimit.FiniteScreen.log_vanish
+#print axioms ChargeLimit.FiniteScreen.constant
+#print axioms ChargeLimit.FiniteScreen.partner
+#print axioms ChargeLimit.FiniteScreen.partner_step
+#print axioms ChargeLimit.FiniteScreen.combined
+#print axioms ChargeLimit.FiniteScreen.ap_step
+#print axioms ChargeLimit.FiniteScreen.step
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6622,5 +6648,18 @@ run_cmd do
   checkInput env `ChargeLimit.FiniteScreen.low_eq true
   checkInput env `ChargeLimit.FiniteScreen.low_convergence true
   checkInput env `ChargeLimit.FiniteScreen.soft_int true
+  checkInput env `ChargeLimit.FiniteScreen.cube_ae true
+  checkInput env `ChargeLimit.FiniteScreen.high_limit true
+  checkInput env `ChargeLimit.FiniteScreen.boundPart_int true
+  checkInput env `ChargeLimit.FiniteScreen.reassemble true
+  checkInput env `ChargeLimit.FiniteScreen.vacuum_limit true
+  checkInput env `ChargeLimit.FiniteScreen.cost_limit true
+  checkInput env `ChargeLimit.FiniteScreen.log_vanish true
+  checkInput env `ChargeLimit.FiniteScreen.constant true
+  checkInput env `ChargeLimit.FiniteScreen.partner true
+  checkInput env `ChargeLimit.FiniteScreen.partner_step true
+  checkInput env `ChargeLimit.FiniteScreen.combined true
+  checkInput env `ChargeLimit.FiniteScreen.ap_step true
+  checkInput env `ChargeLimit.FiniteScreen.step true
 
 end ChargeLimitAudit

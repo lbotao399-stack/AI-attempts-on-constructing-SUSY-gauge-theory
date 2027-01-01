@@ -29,7 +29,8 @@ and \(i\ne j\),
 \]
 The error at zero is independent of both \(c\) and \(\beta\).
 [`HardStep.limit`](ChargeLimit/MIDPaired.lean) even lets both
-change with the period.
+change with the period. [The finite part](APFINITE.md)
+converges under the same hypotheses.
 
 ## Finite amplitude
 

@@ -90,6 +90,6 @@ angular term gives the first claim. Finally
 this last replacement even after multiplication by \(\log N\).
 
 A bounded remainder gives a slope after division by \(\log N\).
-It leaves open convergence of the finite part and summability of
-errors between adjacent periods. There is no iterated blocking or
-interacting continuum limit in this theorem.
+[The two-scale subtraction](APFINITE.md) strengthens this to
+convergence of the finite part. Absolute summability of adjacent
+errors and the interacting continuum limit are separate questions.
