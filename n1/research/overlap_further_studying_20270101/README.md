@@ -46,6 +46,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Spin reflection](spin-reflection.md) gives an undivided bound for words with periodic spin by reflected readings with four antiperiodic signs. [Periodic testing](periodic-testing.md) transports the local Ward and square identities using this bound. It isolates a single periodic mass-pair signal. [Heat checks](test_np_reflection.py) include double insertions at the same site.
 
+* [Paired density](paired-density.md) estimates the change in both preparations on a second torus with the A scalar compensation, including the extensive scalar error. [Moving pair](moving-pair.md) compares a retained chiral pair to the original bare pair with a depth-dependent estimate. [Exact arithmetic](paired_bounds.py) and [checks](test_np_paired.py) retain all volume factors.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
