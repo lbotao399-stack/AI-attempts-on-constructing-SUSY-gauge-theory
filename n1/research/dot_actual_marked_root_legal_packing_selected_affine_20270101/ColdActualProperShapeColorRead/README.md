@@ -1,0 +1,1 @@
+Exact strict native selected proper shape entry in physical real-color coordinates and actual AP seam. The same native proper shape mealU is conjugated through the actual physical color map and seam, with finite entry formula. No full transformed Gaussian or fitted WordComparison claimed. One named root strict standard3 axioms.

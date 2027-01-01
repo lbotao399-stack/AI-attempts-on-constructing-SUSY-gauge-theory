@@ -1,0 +1,1 @@
+Native strict Lean4.32 trust0 EXIT0 both named standard3. Literal two AP winding parities combined with actual pure-parity target field sign; nonzero combined wrapped field test has same strict centered past support. Actual lattice position a=d/N, signed valMinAbs in centered chart proven. Full finite raw smear receiver pending, not fitted RawArray W/WordComparison.
