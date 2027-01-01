@@ -154,9 +154,9 @@ def replay (newConstants : Std.HashMap Name ConstantInfo) (env : Kernel.Environm
 end Lean.KReplay
 open Lean System
 
-def theoremName := `XuGap.Su2Construction.thermal_construction
-def entry := `Su2Construction.Thermal
-def statement := `XuGap.Su2Construction.ThermalConstruction
+def theoremName := `XuGap.Su2Construction.thermodynamic_construction
+def entry := `Su2Construction.Thermodynamic
+def statement := `XuGap.Su2Construction.ThermodynamicConstruction
 def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statement,
   `Su2Construction.Hits, `Su2Construction.CollarTerms, `Su2Construction.HaarStatement,
   `Su2Construction.Range, `Su2Construction.LocalStatement,
@@ -181,7 +181,19 @@ def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statemen
   `Su2Thermal.Dress,
   `Su2Thermal.Cover,
   `Su2Thermal.Statement,
-  `Su2Construction.ThermalStatement]
+  `Su2Construction.ThermalStatement,
+  `Su2Spatial.Cylinders,
+  `Su2Spatial.Common,
+  `Su2Spatial.Local,
+  `Su2Spatial.FullSites,
+  `Su2Spatial.Coordinates,
+  `Su2Spatial.ThermalRows,
+  `Su2Spatial.Iterated,
+  `Su2Spatial.CellRow,
+  `Su2Spatial.Completion,
+  `Su2Spatial.Quasilocal,
+  `Su2Spatial.Statement,
+  `Su2Construction.ThermodynamicStatement]
 def suppliers := [
   (`XuGap.Su2Construction.provePrescription, `Su2Construction.Finite),
   (`XuGap.Su2Construction.proveCompactGauge, `Su2Construction.Finite),
@@ -225,7 +237,25 @@ def suppliers := [
   (`Thermal.Su2Construction.square_integral, `Su2Construction.Thermal),
   (`Thermal.Su2Construction.proveSquareLaw, `Su2Construction.Thermal),
   (`Thermal.Su2Construction.proveThermalLaw, `Su2Construction.Thermal),
-  (`Thermal.Su2Construction.proveThermalApproximation, `Su2Construction.Thermal)]
+  (`Thermal.Su2Construction.proveThermalApproximation, `Su2Construction.Thermal),
+  (`XuGap.Su2Construction.thermal_construction, `Su2Construction.Thermal),
+  (`Thermal.Su2Construction.proveSpatialTestLaw, `Su2Spatial.Proof),
+  (`Thermal.Su2Construction.proveCellTestLaw, `Su2Spatial.Proof),
+  (`Thermal.Su2Construction.proveQuasilocalLaw, `Su2Spatial.Proof),
+  (`Thermal.Su2Construction.proveSpatialLimitLaw, `Su2Spatial.Proof),
+  (`Thermal.Su2Construction.proveThermalLimitLaw, `Su2Spatial.Proof),
+  (`Thermal.Su2Construction.proveMarginalLaw, `Su2Spatial.Proof),
+  (`Thermal.Su2Construction.common_subsequence, `Su2Spatial.Common),
+  (`Thermal.Su2Construction.patch_subsequence, `Su2Spatial.Diagonal),
+  (`Thermal.Su2Construction.thermal_subsequence, `Su2Spatial.Extraction),
+  (`Thermal.Su2Construction.two_extractions, `Su2Spatial.Extraction),
+  (`Thermal.Su2Construction.spatialFamily.extended, `Su2Spatial.Extension),
+  (`Thermal.Su2Construction.commonThermal.extended, `Su2Spatial.Extension),
+  (`Thermal.Su2Construction.commonThermal.qdefect, `Su2Spatial.QuasiReading),
+  (`Thermal.Su2Construction.uniform_borel, `Su2Spatial.Marginal),
+  (`Thermal.Su2Construction.commonThermal.smear, `Su2Spatial.LimitSeries),
+  (`Thermal.Su2Construction.uniformLimit.dress, `Su2Spatial.FullOverlap),
+  (`XuGap.Su2Construction.proveInfiniteVolume, `Su2Construction.Thermodynamic)]
 def allowed := [``propext, ``Classical.choice, ``Quot.sound]
 def coreTops := [`Init, `Std, `Lean]
 def libraryTops := [`Mathlib, `Batteries, `Aesop, `Qq, `ProofWidgets, `ImportGraph, `LeanSearchClient, `Plausible, `Cli]
@@ -306,10 +336,10 @@ def main (args : List String) : IO UInt32 := do
   -- The original regulator and the other upstream modules are hash-pinned.
   for (n, _) in (← closure s.info [statement]).toList do
     let some m := s.origin[n]? | refuse s!"no origin of {n}"
-    if (m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
+    if (m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
       refuse s!"statement depends on proof module {m} through {n}"
   let some root := s.info[statement]? | refuse "no statement"
-  unless s.origin[statement]? == some `Su2Construction.ThermalStatement &&
+  unless s.origin[statement]? == some `Su2Construction.ThermodynamicStatement &&
       (root matches .defnInfo _) && root.levelParams.isEmpty && root.type == mkSort .zero do
     refuse s!"bad statement {statement}"
   unless s.origin[theoremName]? == some entry do refuse "wrong theorem module"

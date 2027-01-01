@@ -1,4 +1,4 @@
-# One finite SU(2) construction on the original overlap regulator
+# The original SU(2) overlap regulator and its fixed-spacing limits
 
 [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) ·
 `overlap-adjoint-20261205` · [input 7b56eecdf](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/7b56eecdfacc9c327b71d1d26bb0ee3ee80b19ae).
@@ -15,10 +15,11 @@ the [contact product](Su2Construction/ChartStatement.lean), the [smearing laws](
 the [temporal statement](Su2Construction/TemporalStatement.lean), the [common boxes](Su2Construction/BoxStatement.lean),
 the [dressed algebra](Su2Construction/DressStatement.lean), the [uniform bounds](Su2Construction/RadiusStatement.lean),
 the [joint expansion](Su2Construction/SpatialStatement.lean), the [fixed-period laws](Su2Thermal/Statement.lean),
-the [combined statement](Su2Construction/ThermalStatement.lean), its [joint proof](Su2Construction/Thermal.lean)
+the [rectangular theorem](Su2Construction/ThermalStatement.lean), the [limiting laws](Su2Spatial/Statement.lean),
+the [combined statement](Su2Construction/ThermodynamicStatement.lean), its [joint proof](Su2Construction/Thermodynamic.lean)
 and the [clause mapping](scope.tsv) together. The conclusion
-`XuGap.Su2Construction.thermal_construction : ThermalConstruction` takes no inputs.
-It supplies the following results at **every** fixed even equal-sided lattice,
+`XuGap.Su2Construction.thermodynamic_construction : ThermodynamicConstruction` takes no inputs.
+Its original finite part applies at **every** fixed even equal-sided lattice,
 spacing $a>0$, $\beta\geq 0$ and real $m\geq 0$. Its massless and residual
 specializations have exactly the same definitions of the links, slots and sources.
 The source of the convention is [§1 of the spin prescription](../overlap_spin_regulator_dec25.md).
@@ -209,6 +210,46 @@ The [source manifest](sources.json) fixes every path and SHA-256. The directorie
 of those inputs retain their historical names. No theorem about a physical mass
 gap is an assumption.
 
+### Spatial and zero-temperature limits
+
+Fix $a>0$, $\beta\ge0$, $0<m\le1$. The AP [boundary prescription](../overlap_antiperiodic_transfer_dec25.md)
+distinguishes this fixed-spacing question from the continuum construction.
+At fixed thermal period every spatial sequence going to infinity admits a
+single subsequence for all finite ordered words with bounded Borel local
+coefficients. The proof uses the actual integrated Majorana weight.
+
+* [Pressure](Su2Spatial/Pressure.lean) bounds the normalized vacuum density
+  by $\exp(CV)$ for $V=S^3T$. For a set of $k$ distinct links the
+  [packing](Su2Spatial/Packing.lean) chooses disjoint translates. Independent
+  Haar integrals on these translates, together with invariance of the
+  interacting reading, give the following [marginal estimate](Su2Spatial/Marginal.lean).
+  For any measurable event on these links of product Haar probability
+  at most $\exp(-t)$, $t\ge0$, its normalized probability times $t$ is at
+  most $(k^2+1)C+1$. The result is uniform in both periods.
+* [Countable approximation](Su2Spatial/Approximate.lean) and the
+  [first extraction](Su2Spatial/Common.lean) use this uniform absolute
+  continuity. They cover discontinuous Borel tests without a separability
+  assumption in the supremum norm. Gauge invariance is imposed on the
+  entire polynomial. The [exchange sign](Su2Spatial/Grading.lean) for
+  degrees $d,k$ is $(-1)^{dk}$ before any integration.
+* [Two extractions](Su2Spatial/Extraction.lean) give strictly increasing
+  $u,v_t$ with $T=2(u(t)+1)$ and $S=2(v_t(j)+1)$. First take $j$ to
+  infinity, then $t$. The [second limit](Su2Spatial/Iterated.lean)
+  covers all finite spacetime supports. The normalized functional preserves
+  translations, Hermitian reflection, gauge invariance and signed contacts.
+  Both limits commute with absolutely summable integer-time smearings.
+* The [norm closure](Su2Spatial/Quasilocal.lean) is defined before choosing
+  either subsequence. It contains full overlap dressings, their mixed products
+  with local words and subsequent reflections and smearings. The proof
+  [extends both limits](Su2Spatial/Extension.lean) using the same subsequences.
+  The [negative part](Su2Spatial/LimitDefect.lean) converges and every
+  eventual lower bound passes to the limit. The bounds depend on the fixed
+  mass and cutoff. Neither positivity nor decay of the defect is proved.
+
+These limits give no interchange with the continuum limit along the prescribed
+equal-sided boxes. In particular they do not identify any two possible
+subsequence limits or a common critical trajectory.
+
 ## Independent research metric
 
 [The 103 gates](../../overlap_construction_lean_coverage_20261230/GATES.md)
@@ -226,7 +267,7 @@ This diagnostic leaves all scientific assessments and grades unchanged.
 | 20 | All 103 leaves in one unconditional physical theorem with the same history and a fresh kernel replay. No partial award. |
 
 A route alternative fills the common obligation only once. In A05 the direct proof
-settles the choice in clause 1 through clause 2. The 72 covered clause slots include
+settles the choice in clause 1 through clause 2. The 75 covered clause slots include
 that alternative, not a separate proof about the native regulator. A06 proves both
 finite-matrix sufficiency and removal of the auxiliary polynomial.
 A09 has clause components only. Clause 2 already had a component in the
@@ -236,6 +277,8 @@ B03 uses only the prelimit parts of clauses 1, 3 and 4. B04 and B05
 use the Euclidean route. No Wilson alternative has been counted as a
 second proof.
 B06 now includes both the joint expansion and fixed-period comparisons.
+B07 has components for clauses 1, 3 and 4. A complete B07 award would require
+the actual B02 estimate as well.
 The scope interpretation is the author's, subject to independent review.
 Neither filenames nor axiom counts supply scope.
 
@@ -246,11 +289,11 @@ Their kernel closures have not all been rebuilt here.
 
 $$
 \frac{265}{12}\frac1{10}=\frac{53}{24},\qquad
-\frac{187}{60}+\frac{39}{10}+\frac{26}{5}+0=\frac{733}{60}.
+\frac{383}{120}+\frac{39}{10}+\frac{26}{5}+0=\frac{295}{24}.
 $$
 
 [Current table](score.tsv) · twelve finite gates A01–A08, B01 and B04–B06 of combined weight 13.
-The joint replay covers these twelve and the stated A09 and B03 components. The full-theory award remains zero.
+The joint replay covers these twelve and the stated A09, B03 and B07 components. The full-theory award remains zero.
 
 ## Reproduction
 
@@ -266,11 +309,11 @@ python3 -I -B -W error score.py --check
 python3 -I -B -W error tests.py
 ```
 
-[Verification log](receipt.txt). The full command rebuilt 481 project modules
+[Verification log](receipt.txt). The full command rebuilt 539 project modules
 with `--trust=0` in an empty directory. It rebuilt the local definitions and
 statement separately and matched their objects byte for byte. [Replay](Replay.lean)
 read the objects as data, checked the root type and the use of each supplier, and
-sent 53,465 constants from 4,343 modules through an empty kernel environment.
+sent 54,106 constants from 4,405 modules through an empty kernel environment.
 Only `propext`, `Classical.choice` and `Quot.sound` occurred. This is a second run
 of the Lean kernel, using the method of the [existing verifier](../../gap_of_theory_20261227/Replay.lean).
 It is not a second kernel implementation. The short score command checks the

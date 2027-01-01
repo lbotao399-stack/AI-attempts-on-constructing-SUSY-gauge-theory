@@ -931,6 +931,14 @@
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/ThermalStatement.lean",
     "sha256": "6917cc8ad05589959d3c69281d99642f9fe9b2a5005937aaa3bc149baeee4b77"
   },
+  "Su2Construction.Thermodynamic": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Thermodynamic.lean",
+    "sha256": "cc3a762fcf770b01c1951186c09d8d774c9b20ed447dbb0969123efccb247ac7"
+  },
+  "Su2Construction.ThermodynamicStatement": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/ThermodynamicStatement.lean",
+    "sha256": "9f986af0f605d2e34df4283d8de56a5566953bca1b82fbfeddcf2403026cdb41"
+  },
   "Su2Construction.TimeAction": {
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/TimeAction.lean",
     "sha256": "586e0d8324cedc97d9940413bd0fe53323bd17ae7a93cc084defed83089c8236"
@@ -1034,6 +1042,230 @@
   "Su2Construction.WordLift": {
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/WordLift.lean",
     "sha256": "c606ad45eb2f88b8e6cdfe8f9da4d6e85e3910c5086b03059eedcd82de893393"
+  },
+  "Su2Spatial.Algebra": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Algebra.lean",
+    "sha256": "2449cc3413a4dca6119bd573cade22b973ddadddd29c6a5f9f40c7d3061508ad"
+  },
+  "Su2Spatial.Approximate": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Approximate.lean",
+    "sha256": "86f615fdfb8e59cfd6e4cb41156224b980d36a5d8a1a2baa856ec4c37bbb23a4"
+  },
+  "Su2Spatial.BoundPair": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/BoundPair.lean",
+    "sha256": "5a7ec5025f44d0cdabc34b54b88bf3512f10e18f37001a9fc40e51c6e7c026a2"
+  },
+  "Su2Spatial.Bounded": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Bounded.lean",
+    "sha256": "f9030d93e7b00e2c248b5360072fbcc95c05168c8dcd4504c629040572295f83"
+  },
+  "Su2Spatial.CellAlgebra": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/CellAlgebra.lean",
+    "sha256": "6638975e111f8872ef45bc0bef2f9d28a1b20d301183106b6d9e1a2901d1b9f3"
+  },
+  "Su2Spatial.CellContacts": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/CellContacts.lean",
+    "sha256": "e421c3a32c8fbed63683d31c198052ec6515b266e41360f691612f79fc266953"
+  },
+  "Su2Spatial.CellHop": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/CellHop.lean",
+    "sha256": "fc86ab8fe13ce0efa38d0d9706eab95b97588f93a1f595a6eb1e3001818d6ce0"
+  },
+  "Su2Spatial.CellLaw": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/CellLaw.lean",
+    "sha256": "e0725444aee0ef0ce9ee22cda7404ddfc696b388ba5e4b15a2e3b9c7bdf630db"
+  },
+  "Su2Spatial.CellMoves": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/CellMoves.lean",
+    "sha256": "7be7afc13da6991d2aa94a92362e40f0fe5c808f6962aa3a4f2761e017161a29"
+  },
+  "Su2Spatial.CellPhysical": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/CellPhysical.lean",
+    "sha256": "d815a8a82e19cd8e2d8d59a6d58b8f8d766b11a57d2a120b232fca75719be065"
+  },
+  "Su2Spatial.CellRange": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/CellRange.lean",
+    "sha256": "125d37664ff016a57f3ca8f2b1da7e469f2affe69aa17e75c77f702380882b11"
+  },
+  "Su2Spatial.CellRow": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/CellRow.lean",
+    "sha256": "337c48ea18df63cf42c8c1e000b5c251ca01442a9e3730ba0b8627773be504a6"
+  },
+  "Su2Spatial.ClosedSeries": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/ClosedSeries.lean",
+    "sha256": "c3a2afaf555349c05b7535b8d274d5a2979481e5aa62456e3e937ff1c61b288c"
+  },
+  "Su2Spatial.CollarBox": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/CollarBox.lean",
+    "sha256": "24f093ad61f9518e06c24403761d2b1af541a3fa45101f1fad02ab61f8434891"
+  },
+  "Su2Spatial.Common": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Common.lean",
+    "sha256": "bd35f63c6eaadcb6d7edcea5c6a22ddfa023ff1f8bf5bd406969188575bb57c5"
+  },
+  "Su2Spatial.Completion": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Completion.lean",
+    "sha256": "76766a0ebb99059cb55cfee20d69bafa76f8d60187c8e088c782021340a8b669"
+  },
+  "Su2Spatial.Coordinates": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Coordinates.lean",
+    "sha256": "f775fc48dd6221be8f756130fc9a46ab34c294d31fb7e4ba7dafcb332934745b"
+  },
+  "Su2Spatial.Cylinders": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Cylinders.lean",
+    "sha256": "aa31f9829266c4e88134e4800935b66d331d34e659b64cd45ac16959f562d432"
+  },
+  "Su2Spatial.Dense": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Dense.lean",
+    "sha256": "57f76efc8f41ec2f1c93295046c28ff67258cd7884f58545d874f5b6732ec77d"
+  },
+  "Su2Spatial.Diagonal": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Diagonal.lean",
+    "sha256": "e14c9594cdffc0feb917cf9fc3d010e5a2a535546e13013fe22d18839d914722"
+  },
+  "Su2Spatial.Exponential": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Exponential.lean",
+    "sha256": "5b9ac672d9a4440213abe1b779cadcad7697204f9c6a15b023d3454ddf3d6465"
+  },
+  "Su2Spatial.Extension": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Extension.lean",
+    "sha256": "e53fb28526ac7bc8ef5d696c55022d1049fe5e7631b8f43b123df88c2fe65325"
+  },
+  "Su2Spatial.Extraction": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Extraction.lean",
+    "sha256": "d8c11f51b4727e8d05048d36dfb9ee51fae5cd05d1246e2bd90404393bf5258c"
+  },
+  "Su2Spatial.FiniteRange": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/FiniteRange.lean",
+    "sha256": "ff3d234036d8a1407d4c7ad7ba06df46c6ad1872ca1d3ecd34f98062f57dd7e6"
+  },
+  "Su2Spatial.FullOverlap": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/FullOverlap.lean",
+    "sha256": "ace88923e12d3cc3aae76511f6daa7bb31b72d23e1cd88fc9767a9464194ca78"
+  },
+  "Su2Spatial.FullSites": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/FullSites.lean",
+    "sha256": "c981932e40b6a8efff32e99354a5039f61a8a586c6d6ee35df44ca85ca9dc216"
+  },
+  "Su2Spatial.Functional": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Functional.lean",
+    "sha256": "c749452ea5932c554ead4fcb0a0a2c5d79cafb06ae933eb9160260f3ade766c5"
+  },
+  "Su2Spatial.Grading": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Grading.lean",
+    "sha256": "3d109684efc0e5e90562b8a3ccd3a86d52ddad454b9652eef8869f12be681fce"
+  },
+  "Su2Spatial.Independence": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Independence.lean",
+    "sha256": "dccbc719e8900759427180badeb35ed3b8d8e0e0b75bb31ce2e9c6efd97acd8a"
+  },
+  "Su2Spatial.Iterated": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Iterated.lean",
+    "sha256": "b820de31c727a9b5bf51485ae35af0d7becddd57dea1098dd72722e8d168451e"
+  },
+  "Su2Spatial.LimitDefect": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/LimitDefect.lean",
+    "sha256": "a872f0214e9a75922d1ffe901124b600e271566156e29bba1bd8f9d43475aa28"
+  },
+  "Su2Spatial.LimitSeries": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/LimitSeries.lean",
+    "sha256": "c2823245231b5a8640540e1d15918f0be88a2e0776104df420bf6f33bc9a3c45"
+  },
+  "Su2Spatial.Local": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Local.lean",
+    "sha256": "7e0dbe8bd05eea00148230f8b174f98657b2864ce450a09fc53c938eb39e5492"
+  },
+  "Su2Spatial.LocalContacts": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/LocalContacts.lean",
+    "sha256": "3d1faab3d785f77bce30d8af998416d5fd4bb262bd7a34ef98a6b8716508ac96"
+  },
+  "Su2Spatial.LocalMoves": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/LocalMoves.lean",
+    "sha256": "c77e226341e02a595b4801acc5333482333f21a1527fe9774f32462a683ea6dc"
+  },
+  "Su2Spatial.Marginal": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Marginal.lean",
+    "sha256": "ca89de97371b81491d9a301ebaf747c8d4d9c31cded68c19db74ce37184482a8"
+  },
+  "Su2Spatial.Packing": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Packing.lean",
+    "sha256": "1fb6e77b6bee423fc4b4ba7632201bcb6952cccc39fc41d4a5a2ac6bed741c62"
+  },
+  "Su2Spatial.Physical": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Physical.lean",
+    "sha256": "739b1197c9a1fb338f05dad84b8758bce5a37cced651ba9aea3120aa97f047aa"
+  },
+  "Su2Spatial.Pressure": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Pressure.lean",
+    "sha256": "95f10efea962b2c07b31b4c2094d7c25078ee7c9fc27ba62daa408416401381a"
+  },
+  "Su2Spatial.Products": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Products.lean",
+    "sha256": "b59eb7a84b68cbca0fe4bfed91a940e03306f8aeaa2d97d593d4ce175bea8d01"
+  },
+  "Su2Spatial.Proof": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Proof.lean",
+    "sha256": "4fdc700094151fd90802a286a38b48c82102a9c6885f5f3bf1d3ec3c7d232ee9"
+  },
+  "Su2Spatial.QuasiReading": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/QuasiReading.lean",
+    "sha256": "f11b249c3fcb41cbd0d5dbd5662fa69a75343860bd13b00e114a92a697e2653b"
+  },
+  "Su2Spatial.Quasilocal": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Quasilocal.lean",
+    "sha256": "14521677bf4e52143aecb7d8c95f13cea0745a236b9e9f3a02b22fde65434864"
+  },
+  "Su2Spatial.Rows": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Rows.lean",
+    "sha256": "3ce6ae8d0884b9239a53569c39bdec52a974fd2e3b879467b2e4d4b522a60ccc"
+  },
+  "Su2Spatial.Series": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Series.lean",
+    "sha256": "c27847b5e5e952f41538223560197230dd25418bbe43abc7f1a2e3a8bdea86fa"
+  },
+  "Su2Spatial.ShiftLaw": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/ShiftLaw.lean",
+    "sha256": "e42e173a26c4cca48e0892ff69b8d4f8856e1f399b862981a2ba78a4445c2e6b"
+  },
+  "Su2Spatial.SmearingTail": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/SmearingTail.lean",
+    "sha256": "260cf19a9b0762d2ddfdc3a07c899d6c5d768e913c39099026da42487ec42ccc"
+  },
+  "Su2Spatial.Statement": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Statement.lean",
+    "sha256": "0e25f03b0160e15ceb0594eb946380f8500e2d9847f977eb1bd6b4647a5ff5bf"
+  },
+  "Su2Spatial.ThermalRows": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/ThermalRows.lean",
+    "sha256": "9edee2ec1770a306f9daf141ba284397e6b2c29a01c5d753b5a08af198e45710"
+  },
+  "Su2Spatial.Tilt": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Tilt.lean",
+    "sha256": "39c305ae46c064184fdaebd179c539d3ca63a7f32e87be813cdd332b80086846"
+  },
+  "Su2Spatial.Uniform": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Uniform.lean",
+    "sha256": "39bff72b122e17495a40db53686a91222538400e6bc3ed6dad614e245ccb2682"
+  },
+  "Su2Spatial.UniformCells": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/UniformCells.lean",
+    "sha256": "35297df3be19ffa589b65420a9422b68b72721ac40f6a6775648c04199537feb"
+  },
+  "Su2Spatial.VacuumBounds": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/VacuumBounds.lean",
+    "sha256": "92af3bafdd015c12bd4b18b5cfc9f69a98f0b22ffbf5420d5c3dbb058356c26c"
+  },
+  "Su2Spatial.Volume": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Volume.lean",
+    "sha256": "eee524aff15cbb42258e8c51395fd7524ea610e220304eb15a1ad7bb57459d12"
+  },
+  "Su2Spatial.Word": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/Word.lean",
+    "sha256": "6bbdcfa51929c1ba7d768069d1b1dd1ecf022ce532fba82199c461b8e1ee4e27"
+  },
+  "Su2Spatial.ZeroReading": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Spatial/ZeroReading.lean",
+    "sha256": "b685c7979e946abacacd3ad719bb81a8223faed3b453c1a924930894fd30d579"
   },
   "Su2Thermal.Admission": {
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Admission.lean",
