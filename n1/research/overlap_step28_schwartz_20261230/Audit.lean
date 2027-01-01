@@ -2758,6 +2758,30 @@ open ChargeLimit.Physical
 #check ChargeLimit.VectorLoop.RealWave.response_eq
 #check ChargeLimit.VectorLoop.RealWave.joint_eq
 #check ChargeLimit.VectorLoop.RealWave.joint_limit
+#check ChargeLimit.VectorLoop.Holonomy.phase_shift
+#check ChargeLimit.VectorLoop.Holonomy.wilson_shift
+#check ChargeLimit.VectorLoop.Holonomy.gradient_diag
+#check ChargeLimit.VectorLoop.Holonomy.wilson_diag
+#check ChargeLimit.VectorLoop.Holonomy.ghost_diag
+#check ChargeLimit.VectorLoop.Holonomy.vector_diag
+#check ChargeLimit.VectorLoop.Holonomy.energy_sum
+#check ChargeLimit.VectorLoop.Holonomy.lattice_period
+#check ChargeLimit.VectorLoop.Holonomy.vanishes
+#check ChargeLimit.VectorLoop.Holonomy.profile_scale
+#check ChargeLimit.VectorLoop.Holonomy.bound
+#check ChargeLimit.VectorLoop.Holonomy.stencil_bound
+#check ChargeLimit.VectorLoop.Holonomy.subtracted
+#check ChargeLimit.VectorLoop.Holonomy.tail
+#check ChargeLimit.VectorLoop.Holonomy.absolute
+#check ChargeLimit.VectorLoop.Holonomy.constant_limit
+#check ChargeLimit.VectorLoop.Holonomy.finite_limit
+#check ChargeLimit.VectorLoop.Holonomy.gauge_limit
+#check ChargeLimit.VectorLoop.Holonomy.combined_limit
+#check ChargeLimit.VectorLoop.Holonomy.measured_limit
+#check ChargeLimit.VectorLoop.Holonomy.unit_mass
+#check ChargeLimit.VectorLoop.Holonomy.gauge_step
+#check ChargeLimit.VectorLoop.Holonomy.combined_step
+#check ChargeLimit.VectorLoop.Holonomy.measured_step
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5499,6 +5523,30 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.VectorLoop.RealWave.response_eq
 #print axioms ChargeLimit.VectorLoop.RealWave.joint_eq
 #print axioms ChargeLimit.VectorLoop.RealWave.joint_limit
+#print axioms ChargeLimit.VectorLoop.Holonomy.phase_shift
+#print axioms ChargeLimit.VectorLoop.Holonomy.wilson_shift
+#print axioms ChargeLimit.VectorLoop.Holonomy.gradient_diag
+#print axioms ChargeLimit.VectorLoop.Holonomy.wilson_diag
+#print axioms ChargeLimit.VectorLoop.Holonomy.ghost_diag
+#print axioms ChargeLimit.VectorLoop.Holonomy.vector_diag
+#print axioms ChargeLimit.VectorLoop.Holonomy.energy_sum
+#print axioms ChargeLimit.VectorLoop.Holonomy.lattice_period
+#print axioms ChargeLimit.VectorLoop.Holonomy.vanishes
+#print axioms ChargeLimit.VectorLoop.Holonomy.profile_scale
+#print axioms ChargeLimit.VectorLoop.Holonomy.bound
+#print axioms ChargeLimit.VectorLoop.Holonomy.stencil_bound
+#print axioms ChargeLimit.VectorLoop.Holonomy.subtracted
+#print axioms ChargeLimit.VectorLoop.Holonomy.tail
+#print axioms ChargeLimit.VectorLoop.Holonomy.absolute
+#print axioms ChargeLimit.VectorLoop.Holonomy.constant_limit
+#print axioms ChargeLimit.VectorLoop.Holonomy.finite_limit
+#print axioms ChargeLimit.VectorLoop.Holonomy.gauge_limit
+#print axioms ChargeLimit.VectorLoop.Holonomy.combined_limit
+#print axioms ChargeLimit.VectorLoop.Holonomy.measured_limit
+#print axioms ChargeLimit.VectorLoop.Holonomy.unit_mass
+#print axioms ChargeLimit.VectorLoop.Holonomy.gauge_step
+#print axioms ChargeLimit.VectorLoop.Holonomy.combined_step
+#print axioms ChargeLimit.VectorLoop.Holonomy.measured_step
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6895,5 +6943,29 @@ run_cmd do
   checkInput env `ChargeLimit.VectorLoop.RealWave.response_eq true
   checkInput env `ChargeLimit.VectorLoop.RealWave.joint_eq true
   checkInput env `ChargeLimit.VectorLoop.RealWave.joint_limit true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.phase_shift true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.wilson_shift true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.gradient_diag true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.wilson_diag true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.ghost_diag true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.vector_diag true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.energy_sum true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.lattice_period true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.vanishes true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.profile_scale true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.bound true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.stencil_bound true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.subtracted true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.tail true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.absolute true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.constant_limit true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.finite_limit true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.gauge_limit true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.combined_limit true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.measured_limit true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.unit_mass true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.gauge_step true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.combined_step true
+  checkInput env `ChargeLimit.VectorLoop.Holonomy.measured_step true
 
 end ChargeLimitAudit

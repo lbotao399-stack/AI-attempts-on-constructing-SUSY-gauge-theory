@@ -55,7 +55,7 @@ At \(d=0\) only the constant profile contributes.
 [response_eq](ChargeLimit/GRObservable.lean) and [joint_limit](ChargeLimit/GRJoint.lean)
 give the [same-period finite expansion](MESHLIMIT.md) directly for
 \[
- \frac{[t^2](E_{\cos}+E_{\sin}-E_1)-\mathcal L_{ij}}{C_N},
+ \frac{[t^2]\,(E_{\cos}+E_{\sin}-E_1)-\mathcal L_{ij}}{C_N},
 \]
 where the first harmonic and the massless AP terms use precisely the
 same two real paths. The constant-profile subtraction is explicit.
