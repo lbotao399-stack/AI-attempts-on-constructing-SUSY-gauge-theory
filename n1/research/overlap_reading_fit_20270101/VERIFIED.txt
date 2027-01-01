@@ -1,0 +1,122 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 41 TrialShift source and object pairs
+PASS 32 VacuumShare source and object pairs
+PASS 36 PressureRatio source and object pairs
+PASS 45 SparseRunning source and object pairs
+PASS 42 ChargedWave source and object pairs
+PASS 25 MassScalar source and object pairs
+PASS 23 TraceSpin source and object pairs
+PASS 32 AxialCurrent source and object pairs
+PASS 42 ChiralAlignment source and object pairs
+PASS 55 FrameRotations source and object pairs
+PASS 17 LatticeSymm source and object pairs
+PASS 133 original fit and local reset modules
+PASS 55 LatticeCharacter source and object pairs
+PASS 465 finite sources and objects
+PASS 52 OrderedIndex source and object pairs
+PASS 16 IndexTransport source and object pairs
+PASS 19 WilsonCompare source and object pairs
+PASS 19 SplitIndex source and object pairs
+PASS 11 AffineLinks source and object pairs
+PASS 15 IndexFour source and object pairs
+PASS 19 LatticeLinks source and object pairs
+PASS 39 NullTwist source and object pairs
+PASS 53 WeightTurn source and object pairs
+PASS 60 ColumnTwist source and object pairs
+checked ReadingFit.Order 5
+checked ReadingFit.Degree 5
+checked ReadingFit.Separation 3
+checked ReadingFit.Sweep 3
+checked ReadingFit.Box 4
+checked ReadingFit.Grid 3
+checked ReadingFit.Wilson 5
+checked ReadingFit.Inverse 4
+checked ReadingFit.Stencil 3
+checked ReadingFit.Aliases 3
+checked ReadingFit.Regular 8
+checked ReadingFit.Symbol 3
+checked ReadingFit.Trace 3
+checked ReadingFit.Terms 3
+checked ReadingFit.Slot 4
+checked ReadingFit.Removal 5
+checked ReadingFit.Monomial 3
+checked ReadingFit.Word 3
+checked ReadingFit.Resolve 4
+checked ReadingFit.Smooth 7
+checked ReadingFit.Reach 5
+checked ReadingFit.Joint 3
+checked ReadingFit.Axis 4
+checked ReadingFit.Ratio 7
+checked ReadingFit.Arity 2
+checked ReadingFit.Pole 4
+checked ReadingFit.Puncture 2
+checked ReadingFit.Sphere 4
+checked ReadingFit.Down 4
+checked ReadingFit.Cliff 5
+checked ReadingFit.Letters 5
+checked ReadingFit.Roster 2
+checked ReadingFit.Slash 5
+checked ReadingFit.Paths 4
+checked ReadingFit.Turn 5
+checked ReadingFit.Names 4
+checked ReadingFit.Part 4
+checked ReadingFit.Menu 4
+checked ReadingFit.Band 3
+checked ReadingFit.Profile 3
+checked ReadingFit.Entries 3
+checked ReadingFit.Response 2
+checked ReadingFit.Taylor 5
+checked ReadingFit.Blocks 4
+checked ReadingFit.FirstOrder 3
+checked ReadingFit.Measured 6
+checked ReadingFit.Fit 5
+checked ReadingFit.OffDiagonal 6
+checked ReadingFit.Tests 3
+checked ReadingFit.Omission 4
+checked ReadingFit.Invisible 3
+checked ReadingFit.Missing 4
+checked ReadingFit.Leading 4
+checked ReadingFit.Pair 3
+checked ReadingFit.Columns 5
+checked ReadingFit.Colour 3
+checked ReadingFit.Coincide 3
+checked ReadingFit.Even 4
+checked ReadingFit.Diagonal 4
+checked ReadingFit.Bilinear 4
+checked ReadingFit.Normalized 4
+checked ReadingFit.Finite 3
+checked ReadingFit.Assemble 3
+checked ReadingFit.Failure 5
+checked ReadingFit.Induction 3
+checked ReadingFit.Equation 3
+checked ReadingFit.Prices 2
+checked ReadingFit.Short 3
+checked ReadingFit.Flat 2
+checked ReadingFit.Complete 4
+checked ReadingFit.Coordinates 3
+PASS 273 individual and joint reports
+PASS retained projections and programmes. Same theories, selections and names.
+leaves massless: 24 -> 24, one signed-test substitution
+leaves programme: 25 -> 25, one signed-test substitution
+PASS same selectors and ordered zero-mass fields in the charge-two test
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+symbol dependency check passed, 26174 constants
+finite support dependency check passed, 28836 constants
+joint fit dependency check passed, 14611 constants
+recursion dependency check passed, 17109 constants
+regular start dependency check passed, 33611 constants
+kernel input 273 roots, 36905 constants
+kernel accepted 273 roots, axioms #[propext, Classical.choice, Quot.sound]
+PASS 71 modules with identical sources, objects and reports

@@ -1,0 +1,1362 @@
+{
+  "ReadingFit.AtOrigin.all_slots": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.AtOrigin.base": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.AtOrigin.below": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.AtOrigin.change": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.AtOrigin.diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.AtOrigin.evaluation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.AtOrigin.expansion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.AtOrigin.forward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.AtOrigin.head": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.AtOrigin.leading": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.AtOrigin.lift_atom": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.AtOrigin.list_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.AtOrigin.onto": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.AtOrigin.rotate_list": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.AtOrigin.solve_slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.AtOrigin.split": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.AtOrigin.through": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.AtOrigin.top": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.AtOrigin.tri": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Before.restrict": [
+    "propext"
+  ],
+  "ReadingFit.Kernel.transfer_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.OnMenu.diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.OnMenu.matching": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.OnMenu.off": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.OnMenu.recover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.OnMenu.stable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.OnMenu.system": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.OnMenu.unique": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.OnMenu.zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.act_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.all_on": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.at_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.available": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.bare_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.blind_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.blind_of": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.check": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.coefficients": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.coherent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.common": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.construct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.diagonal_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.eight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.expand": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.here": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.keep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.leading": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.leading_bare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.leading_below": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.leftover_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.lower_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.matrices": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.next_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.next_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.next_valid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.on_span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.remainder": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.rotate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.same_fit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.same_remove": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.short": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.split": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.success": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.switch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Tests.wick_start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Unitri.back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Unitri.iff_before": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Unitri.inj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Unitri.inverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Unitri.maps": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Unitri.reflects": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Unitri.residual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Unitri.solved": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Unitri.stationary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.Unitri.truncate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.accept_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.actual_failure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.actual_missing": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.actual_pass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.actual_rotated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.actual_short": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.actual_slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.actual_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.adjoint_dot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.alias_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.alternating_swap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.alternating_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.anti_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.at_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.axis_has": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.axis_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.band_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.bare_constant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.before_top": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.below_restrict": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.bounded_inverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.box_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.box_ratio": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.box_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.box_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.central": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.colour_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.coord": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.cost_floor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.cost_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.count_indices": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.cover_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.cube_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.denom_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.denom_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.denom_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.donor_mixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.draw_root": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.dual_grid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.dual_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.empty_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.entry_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.evaluate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.even_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.even_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.even_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.even_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.factor_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.first_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.first_fact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.first_list": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.first_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.first_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.first_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.fit_exact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.flat_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.flat_coincide": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.flat_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.flat_ok": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.flat_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.flat_valid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.frame_gauge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.frame_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.identity_W": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.in_through": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.isomorphism": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.k_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.length_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.length_indices": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.level_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.linear_monomial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.local_alternating": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.local_flat": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.local_invariant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.low_has": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.low_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.low_positive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.low_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.lower_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.lower_closed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.lower_cube": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.mass_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.mass_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.mass_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.matrix_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.measured_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.mid_adj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.mid_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.minus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.mixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.monomial_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.no_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.nodes_inj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.nonempty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.normalized_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.numerator_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.numerator_has": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.numerator_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.off_cos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.omega_ge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.omega_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.omega_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.one_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.one_coeff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.order_lt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.original_list": [
+    "propext"
+  ],
+  "ReadingFit.original_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.original_set": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.paint_slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.pair_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.partial_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.path_gauge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.phase_four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.physical_first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.physical_onto": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.physical_origin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.physical_punctured": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.physical_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.projection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.projector_adj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.projector_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.pull_sites": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.rad_ge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.rad_id": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.read_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.reduced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.regularized": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.resolvent_identity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.rho_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.rho_four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.same_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.scalar_has": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.scalar_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.scale_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.seed_after": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.seed_colour": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.seed_constant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.seed_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.seed_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.seed_query": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.seed_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.shift_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.shift_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.site_moment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.slash_adj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.slash_grade": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.slash_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.smooth_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.smooth_cover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.smooth_denom": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.smooth_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.smooth_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.smooth_folded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.smooth_high": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.smooth_k": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.smooth_low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.smooth_numerator": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.smooth_omega": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.smooth_rest": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.smooth_scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.smooth_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.smooth_vector": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.smooth_wave": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.span_exact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.sphere": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.split_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.split_vector": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.sq_affine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.sq_divide": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.sq_translate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.square_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.stencil_deg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.stencil_rep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.step_endpoint": [
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.sub_profile": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.sweep_next": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.tails": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.term": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.test_cons": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.test_length": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.transfer_short": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.true_fit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.true_formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.underlying_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.valid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.value_coeff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.vector_has": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.vector_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.vertex_cross": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.vertex_grade": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.vertex_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.vertex_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.vertex_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.wave_has": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.weighted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.word_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ReadingFit.word_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
