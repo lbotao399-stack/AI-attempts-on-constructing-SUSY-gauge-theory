@@ -1,0 +1,12 @@
+Step05ActualNativeCanonicalQ0QuarticRadialMinimum432.lean:122:23: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Step05ActualNativeCanonicalQ0QuarticRadialMinimum432.lean:122:23: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Step05ActualNativeCanonicalQ0QuarticRadialMinimum432.lean:113:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.rawTopNativeCanonicalRectangleQ0QuarticRadialMinimum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,25 @@
+ActualPortPhysicalMixedLocalContactCoefficients432.lean:85:69: warning: This simp argument is unused:
+  actualPortSeamSiteSignSquare432
+
+Hint: Omit it from the simp argument list.
+  simp only [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵G̵e̵n̵e̵r̵a̵l̵P̵r̵e̵S̵i̵g̵m̵a̵L̵o̵c̵a̵l̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵S̵e̵a̵m̵L̵o̵c̵a̵l̵C̵o̵e̵f̵f̵s̵4̵3̵2̵,̵m̵a̵p̵_̵a̵d̵d̵,̵m̵a̵p̵_̵s̵u̵m̵,̵m̵a̵p̵_̵s̵m̵u̵l̵,̵m̵a̵p̵_̵m̵u̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵S̵e̵a̵m̵G̵e̵n̵e̵r̵a̵t̵o̵r̵4̵3̵2̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵,̵s̵m̵u̵l̵_̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵←̵p̵o̵w̵_̵t̵w̵o̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵S̵e̵a̵m̵S̵i̵t̵e̵S̵i̵g̵n̵S̵q̵u̵a̵r̵e̵4̵3̵2̵,̵o̵n̵e̵_̵s̵m̵u̵l̵,̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲G̲e̲n̲e̲r̲a̲l̲P̲r̲e̲S̲i̲g̲m̲a̲L̲o̲c̲a̲l̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲S̲e̲a̲m̲L̲o̲c̲a̲l̲C̲o̲e̲f̲f̲s̲4̲3̲2̲,̲ ̲m̲a̲p̲_̲a̲d̲d̲,̲ ̲m̲a̲p̲_̲s̲u̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲m̲a̲p̲_̲s̲m̲u̲l̲,̲ ̲m̲a̲p̲_̲m̲u̲l̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲S̲e̲a̲m̲G̲e̲n̲e̲r̲a̲t̲o̲r̲4̲3̲2̲,̲ ̲s̲m̲u̲l̲_̲s̲m̲u̲l̲,̲ ̲s̲m̲u̲l̲_̲m̲u̲l̲_̲s̲m̲u̲l̲_̲c̲o̲m̲m̲,̲ ̲←̲ ̲p̲o̲w̲_̲t̲w̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲o̲n̲e̲_̲s̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortPhysicalMixedLocalContactCoefficients432.lean:85:101: warning: This simp argument is unused:
+  one_smul
+
+Hint: Omit it from the simp argument list.
+  simp only [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵G̵e̵n̵e̵r̵a̵l̵P̵r̵e̵S̵i̵g̵m̵a̵L̵o̵c̵a̵l̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵S̵e̵a̵m̵L̵o̵c̵a̵l̵C̵o̵e̵f̵f̵s̵4̵3̵2̵,̵m̵a̵p̵_̵a̵d̵d̵,̵m̵a̵p̵_̵s̵u̵m̵,̵m̵a̵p̵_̵s̵m̵u̵l̵,̵m̵a̵p̵_̵m̵u̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵S̵e̵a̵m̵G̵e̵n̵e̵r̵a̵t̵o̵r̵4̵3̵2̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵,̵s̵m̵u̵l̵_̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵←̵p̵o̵w̵_̵t̵w̵o̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵S̵e̵a̵m̵S̵i̵t̵e̵S̵i̵g̵n̵S̵q̵u̵a̵r̵e̵4̵3̵2̵,̵o̵n̵e̵_̵s̵m̵u̵l̵,̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲G̲e̲n̲e̲r̲a̲l̲P̲r̲e̲S̲i̲g̲m̲a̲L̲o̲c̲a̲l̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲S̲e̲a̲m̲L̲o̲c̲a̲l̲C̲o̲e̲f̲f̲s̲4̲3̲2̲,̲ ̲m̲a̲p̲_̲a̲d̲d̲,̲ ̲m̲a̲p̲_̲s̲u̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲m̲a̲p̲_̲s̲m̲u̲l̲,̲ ̲m̲a̲p̲_̲m̲u̲l̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲S̲e̲a̲m̲G̲e̲n̲e̲r̲a̲t̲o̲r̲4̲3̲2̲,̲ ̲s̲m̲u̲l̲_̲s̲m̲u̲l̲,̲ ̲s̲m̲u̲l̲_̲m̲u̲l̲_̲s̲m̲u̲l̲_̲c̲o̲m̲m̲,̲ ̲←̲ ̲p̲o̲w̲_̲t̲w̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲S̲e̲a̲m̲S̲i̲t̲e̲S̲i̲g̲n̲S̲q̲u̲a̲r̲e̲4̲3̲2̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortPhysicalDirectLocCoeffsExact432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMixedLocalCoeffsExact432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalReflectedMixedCoeffsExact432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalDirectMixedCoeffsExact432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortSeamLocalCoeffsExact432' depends on axioms: [propext, Classical.choice, Quot.sound]

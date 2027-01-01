@@ -1,0 +1,1 @@
+Strict native trust0 -j1 EXIT0 named root standard3. Generic closed one-sum Fourier reflection rebinds true native postC cut J and original reflectP with genuine left support from original cut/charge commutation, exact right support and true cut flip. No arbitrary support premise. Actual final spin/color component and target half orientation still separate.

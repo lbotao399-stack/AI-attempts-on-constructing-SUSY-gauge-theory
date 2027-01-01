@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.rawTopNativeA0PhysicalRootLeafRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeA0PhysicalRootLeafAbsolute432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeA0PhysicalEndpointDistance432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,2 @@
+# Step05 packet-resume131
+Native Lean4.32 trust0 EXIT0, all named standard3. B1 accepted a8d425f5/8b761cb5 and d4940d72/8c911297. Ordered noncommutative product derivative bounds at arbitrary fixed finite order K, both global and true local C^K germs with common open domain. Exact ordered occurrences, zero-order unit norm caps, Leibniz/binomial (len D)^k. No actual physical derivative population assumed. U03 needs K≥7; this is receiver only, no score.

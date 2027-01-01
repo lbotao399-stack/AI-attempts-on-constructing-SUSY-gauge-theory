@@ -1,0 +1,12 @@
+b1-resume/ActualOldNativeGaugePhysicalCoefficientBorel432.lean:30:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+b1-resume/ActualOldNativeGaugePhysicalCoefficientBorel432.lean:48:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+b1-resume/ActualOldNativeGaugePhysicalCoefficientBorel432.lean:72:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+'Step17Source.Occupied.Marked.actualOldNativeCurvatureColorContinuous432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeCanonicalGaugeCoefficientContinuous432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSignedCanonicalGaugeCoefficientBorel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

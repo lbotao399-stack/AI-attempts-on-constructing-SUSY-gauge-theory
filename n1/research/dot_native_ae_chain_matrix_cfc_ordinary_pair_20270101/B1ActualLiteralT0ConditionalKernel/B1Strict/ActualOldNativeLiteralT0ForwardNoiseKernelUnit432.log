@@ -1,0 +1,13 @@
+Step17Source.Occupied.Marked.actualOldNativeLiteralT0ForwardNoiseKernel432 {N M : ℕ+} {step : ActualOrdinaryHistoryStep}
+  {hNM : ↑N = step.L * ↑M} (δF δQ Cn : ℝ) (order : Site ↑M → FrameOrder)
+  (zz : Site ↑M → FrameVec (ActualOldNativeT0Label432 step.L step.J)) (hδQ : δQ ≤ 1) (β : ℝ) (U : Config ↑N)
+  (V : Config ↑M) : ℝ
+'Step17Source.Occupied.Marked.actualOldNativeLiteralT0ForwardNoiseKernel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeLiteralT0ForwardNoiseKernelNonneg432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeLiteralT0ForwardNoiseKernelUnit432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

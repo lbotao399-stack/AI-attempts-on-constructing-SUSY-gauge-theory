@@ -1,0 +1,15 @@
+ActualPortNativePauliCoefficientReflection432.lean:30:40: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵t̵r̵a̵c̵e̵_̵f̵i̵n̵_̵t̵w̵o̵]̵[̲t̲r̲a̲c̲e̲_̲f̲i̲n̲_̲t̲w̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortNativePauliCoefficientReflection432.lean:30:76: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPortNativePauliCoefficientReflection432.lean:30:76: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Paper.actualPortNativeFundInverseTrace432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativePauliCoefficientInverse432' depends on axioms: [propext, Classical.choice, Quot.sound]

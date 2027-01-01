@@ -1,0 +1,2 @@
+'Paper.actualPortNativeShapeStrength432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetShapeStrength432' depends on axioms: [propext, Classical.choice, Quot.sound]

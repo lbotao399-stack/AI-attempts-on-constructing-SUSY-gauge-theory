@@ -1,0 +1,1 @@
+Native Lean4.32 trust=0 EXIT0 all three named roots standard three axioms. Literal original AP mealU entries, actual site permutation, proper local spin and identity real-color, commutation with fixed Majorana real-color basis, and exact selected-cut shape transporter simplified to E W E*. No charge determinant or marked measure inferred.

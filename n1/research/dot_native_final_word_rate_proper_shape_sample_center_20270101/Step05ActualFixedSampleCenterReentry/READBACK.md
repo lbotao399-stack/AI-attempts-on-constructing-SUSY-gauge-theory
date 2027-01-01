@@ -1,0 +1,2 @@
+# Step05 packet-resume127
+Native Lean4.32 trust0 EXIT0; standard3 only. Independent B1 accepted 4f55393f/5409fe6e. Same original sampled rootedMin values each literal draw, true compact log at identity, chord<2 eventually and exact exp(log)=u. Fixed sample uniqueness pulled through actual smooth ell→0; original center condition equivalent and correctly selected rawTopOriginalCenter_spec. No independent center branch or uniform neighborhood; no score.

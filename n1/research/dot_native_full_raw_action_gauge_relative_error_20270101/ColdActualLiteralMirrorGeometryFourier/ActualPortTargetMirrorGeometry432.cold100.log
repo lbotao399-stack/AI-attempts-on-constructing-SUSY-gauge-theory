@@ -1,0 +1,17 @@
+ActualPortTargetMirrorGeometry432.lean:32:15: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [step,h̵,̵ ̲Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetMirrorGeometry432.lean:55:63: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [posDir, ̲Step.rotate, ̲Signed.mirror, ̲Step.read, ̲Step.used,h̵,̵ ̲Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortTargetMirrorAct432' depends on axioms: [propext, Quot.sound]
+'Paper.actualPortTargetMirrorMatter432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetMirrorLinksExact432' depends on axioms: [propext, Classical.choice, Quot.sound]

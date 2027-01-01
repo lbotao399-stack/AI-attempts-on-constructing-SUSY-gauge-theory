@@ -1,0 +1,36 @@
+ActualPortTargetMirrorInvolution432.lean:27:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortTargetMirrorSiteSquare432`:
+  [LinearOrder (Tx N (Fin 3))]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Tx N (Fin 3))] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortTargetMirrorInvolution432.lean:33:10: warning: This simp argument is unused:
+  Function.update_of_ne h
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵[̵F̵u̵n̵c̵t̵i̵o̵n̵.̵u̵p̵d̵a̵t̵e̵_̵o̵f̵_̵n̵e̵ ̵h̵,̵h̵]̵s̲i̲m̲p̲ ̲[̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetMirrorInvolution432.lean:32:22: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPortTargetMirrorInvolution432.lean:32:22: warning: 'abel' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualPortTargetMirrorInvolution432.lean:70:32: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵hp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetMirrorInvolution432.lean:77:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortTargetMirrorLinksSquare432`:
+  [LinearOrder (Tx N (Fin 3))]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Tx N (Fin 3))] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortTargetMirrorSiteSquare432' depends on axioms: [propext, Quot.sound]
+'Paper.actualPortTargetMirrorGenSquare432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetMirrorSquare432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetMirrorLinksSquare432' depends on axioms: [propext, Classical.choice, Quot.sound]

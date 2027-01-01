@@ -1,0 +1,11 @@
+ActualPortTargetRawPastTame432.lean:27:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortTargetRawStrengthCont432`:
+  [LinearOrder (Tx N (Fin 3))]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Tx N (Fin 3))] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortTargetRawPastTame432.lean:64:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+ActualPortTargetRawPastTame432.lean:72:12: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+'Paper.actualPortTargetRawStrengthCont432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetRawWordScalarCont432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetRawWordTame432' depends on axioms: [propext, Classical.choice, Quot.sound]

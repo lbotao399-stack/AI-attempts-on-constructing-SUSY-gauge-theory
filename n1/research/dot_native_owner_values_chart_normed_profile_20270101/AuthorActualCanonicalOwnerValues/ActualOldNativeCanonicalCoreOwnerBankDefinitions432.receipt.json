@@ -1,0 +1,12 @@
+{
+  "canonicalRun": "Jan01-1722-canonical3",
+  "directImportObjects": {
+    "ActualOldNativeCanonicalCoreOwnerGeometry432": "53285c5ffa018cf7e5787e4dde77ff6e87a7733e4a70ffd732c2434967dc57d7"
+  },
+  "exit": 0,
+  "logSHA256": "21e5561d376903cbc4a1e8b7cfaea5432de37a11c94beb4f2d1b5856de4dc6d7",
+  "module": "ActualOldNativeCanonicalCoreOwnerBankDefinitions432",
+  "objectSHA256": "fa5c4722264fa5f47cab36159a786b0b8ab882f77401a37c349e3bea205a33ef",
+  "sourceSHA256": "b2315e41f7b31c92939476da7b949f8f2bf67536f5e4838ca794d3d94b85ae2e",
+  "wallSeconds": 127.01317904399184
+}

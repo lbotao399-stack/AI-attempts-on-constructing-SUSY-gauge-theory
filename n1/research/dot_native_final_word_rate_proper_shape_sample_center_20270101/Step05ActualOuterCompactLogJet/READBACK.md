@@ -1,0 +1,2 @@
+# Step05 packet-resume126
+Native Lean4.32 trust0 EXIT0; all three named roots standard three axioms. Independent B1 accepted 9547531c/97b483f2 (fixed C∞ outer finite-dimensional germ uniform derivative composition through degree4 on arbitrary ambient E), and 2b031990/7ef7371d (true original compact log angle/sinc matches fixed local inverse χ of literal quaternion matrix read at identity, no new branch, fixed outer derivative price). No full physical nonlinear derivative budget or Compared claimed.

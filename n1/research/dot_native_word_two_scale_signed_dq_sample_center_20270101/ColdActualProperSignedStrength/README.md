@@ -1,0 +1,1 @@
+Native Lean4.32 trust=0 EXIT0 both named roots standard three axioms. Exact original proper shape signed square travel at the actual transformed doubled matter node, transported to the same physical real-Pauli target strength read. No forward-square replacement, test shift, field normalization or fitted comparison inferred.

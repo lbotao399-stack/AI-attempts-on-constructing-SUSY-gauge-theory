@@ -1,0 +1,13 @@
+ActualOldNativeColorCompletedGramGauge432.lean:24:52: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵I̵n̵a̵c̵t̵i̵v̵e̵C̵o̵l̵o̵r̵I̵d̵e̵n̵t̵i̵t̵y̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵h̵e̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲I̲n̲a̲c̲t̲i̲v̲e̲C̲o̲l̲o̲r̲I̲d̲e̲n̲t̲i̲t̲y̲4̲3̲2̲,̲ ̲h̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeInactiveColorIdentityCommute432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeColorCompletedGramGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

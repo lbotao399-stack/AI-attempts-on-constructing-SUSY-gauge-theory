@@ -1,0 +1,2 @@
+# B1 packet101: exact original finite six-row base equality receiver
+Native Lean4.32 trust0 EXIT0 named standard3. Independent B7 ACCEPT f98b2318/log00e78f47. Actual original generic Rows fineBase exact component equality from the same cd,bf,t,r,mask and actual color-square sum, and rawAllRows exact full finite six-row scalar from the literal fine/noise/coarse base families. This is a generic receiver on the original row evaluator, not yet the populated actual physical gauge equalities. No score.

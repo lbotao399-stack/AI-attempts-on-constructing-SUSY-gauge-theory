@@ -1,0 +1,2 @@
+# B1 packet117 actual finite canonical gauge coefficient Borel
+Native Lean4.32 trust0 EXIT0 named standard3; independent B7 ACCEPT be8619cb/log6c5e2a0a. Exact original full physical coefficient module (not duplicate prefix), actual fundamental matrix and adjColor/curvature continuous, true stored signed path transports continuous, actual finite bounded-lift Fourier coefficient with fixed geometric guards continuous in physical compact field, actual signed field predecessor/inverse measurable. No arbitrary coefficient measurability assumption or full action/covariance yet.

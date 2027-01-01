@@ -1,0 +1,2 @@
+# Actual physical reflected strength shifted source
+The original reflected native physical strength at a true matter label is exactly the negative forward Pauli strength at the adjacent fine basepoint with actual adjoint color parallel transport for either temporal orientation. Pure spatial strength is exact unchanged evaluation at the actual partner node. Both signed orientation and half-fine-spacing displacement explicit, no fictitious same-node temporal forward equality or continuum comparison. Native trust0 EXIT0 all three standard axioms.

@@ -1,0 +1,36 @@
+ActualPortOriginalReflectedPhysicalOrdinary432.lean:20:33: warning: Variable name `k` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortOriginalReflectedPhysicalOrdinary432.lean:20:63: warning: Variable name `hU` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortOriginalReflectedPhysicalOrdinary432.lean:21:27: warning: Variable name `hR` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortOriginalReflectedPhysicalOrdinary432.lean:23:7: warning: Variable name `hZ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortOriginalReflectedPhysicalOrdinary432.lean:25:7: warning: Variable name `hw` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortOriginalReflectedPhysicalOrdinary432.lean:25:34: warning: Variable name `hv` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortOriginalReflectedPhysicalOrdinary432.lean:26:7: warning: Variable name `hpos` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Paper.actualPortOriginalReflectedPhysicalOrdinary432' depends on axioms: [propext, Classical.choice, Quot.sound]
