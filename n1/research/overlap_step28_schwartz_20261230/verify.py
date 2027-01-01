@@ -869,6 +869,14 @@ INPUTS = (
     "ChargeLimit.Fluctuation.signedCorrection",
     "ChargeLimit.Fluctuation.integrated",
     "ChargeLimit.Fluctuation.massless",
+    "ChargeLimit.Asymptotic.Gaussian.basis",
+    "ChargeLimit.Asymptotic.Gaussian.bilinear",
+    "ChargeLimit.Asymptotic.Gaussian.matrix",
+    "ChargeLimit.Asymptotic.Gaussian.determinant",
+    "ChargeLimit.Asymptotic.Gaussian.evaluate",
+    "ChargeLimit.Fluctuation.gaugeLoop",
+    "ChargeLimit.Fluctuation.signedLoop",
+    "ChargeLimit.Fluctuation.loops",
 )
 
 

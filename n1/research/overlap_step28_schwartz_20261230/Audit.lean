@@ -2146,6 +2146,19 @@ open ChargeLimit.Physical
 #check ChargeLimit.Fluctuation.separation
 #check ChargeLimit.Fluctuation.signed
 #check ChargeLimit.Fluctuation.massless
+#check ChargeLimit.Asymptotic.Gaussian.entries
+#check ChargeLimit.Asymptotic.Gaussian.positive
+#check ChargeLimit.Asymptotic.Gaussian.symmetric
+#check ChargeLimit.Asymptotic.Gaussian.normalize
+#check ChargeLimit.Asymptotic.Gaussian.Frame.congruence
+#check ChargeLimit.Asymptotic.Gaussian.Frame.jacobian
+#check ChargeLimit.Asymptotic.Gaussian.evaluate
+#check ChargeLimit.Asymptotic.Gaussian.log_mass
+#check ChargeLimit.Fluctuation.positive_det
+#check ChargeLimit.Fluctuation.explicit
+#check ChargeLimit.Fluctuation.relative
+#check ChargeLimit.Fluctuation.signed_relative
+#check ChargeLimit.Fluctuation.loops
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4275,6 +4288,19 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Fluctuation.separation
 #print axioms ChargeLimit.Fluctuation.signed
 #print axioms ChargeLimit.Fluctuation.massless
+#print axioms ChargeLimit.Asymptotic.Gaussian.entries
+#print axioms ChargeLimit.Asymptotic.Gaussian.positive
+#print axioms ChargeLimit.Asymptotic.Gaussian.symmetric
+#print axioms ChargeLimit.Asymptotic.Gaussian.normalize
+#print axioms ChargeLimit.Asymptotic.Gaussian.Frame.congruence
+#print axioms ChargeLimit.Asymptotic.Gaussian.Frame.jacobian
+#print axioms ChargeLimit.Asymptotic.Gaussian.evaluate
+#print axioms ChargeLimit.Asymptotic.Gaussian.log_mass
+#print axioms ChargeLimit.Fluctuation.positive_det
+#print axioms ChargeLimit.Fluctuation.explicit
+#print axioms ChargeLimit.Fluctuation.relative
+#print axioms ChargeLimit.Fluctuation.signed_relative
+#print axioms ChargeLimit.Fluctuation.loops
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5193,5 +5219,13 @@ run_cmd do
   checkInput env `ChargeLimit.Fluctuation.signedCorrection true
   checkInput env `ChargeLimit.Fluctuation.integrated true
   checkInput env `ChargeLimit.Fluctuation.massless true
+  checkInput env `ChargeLimit.Asymptotic.Gaussian.basis true
+  checkInput env `ChargeLimit.Asymptotic.Gaussian.bilinear true
+  checkInput env `ChargeLimit.Asymptotic.Gaussian.matrix true
+  checkInput env `ChargeLimit.Asymptotic.Gaussian.determinant true
+  checkInput env `ChargeLimit.Asymptotic.Gaussian.evaluate true
+  checkInput env `ChargeLimit.Fluctuation.gaugeLoop true
+  checkInput env `ChargeLimit.Fluctuation.signedLoop true
+  checkInput env `ChargeLimit.Fluctuation.loops true
 
 end ChargeLimitAudit

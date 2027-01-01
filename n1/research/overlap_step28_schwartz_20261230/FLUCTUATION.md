@@ -1,6 +1,6 @@
 # The first finite-temperature correction at a fixed boundary
 
-[Construction](CONSTRUCTION.md) · [Compact Laplace formula](GAUSSIAN.md) · [Uniform leading cost](COLD.md) · [Signed marginal](SIGNEDFIBER.md) · [Verification](VERIFY.md)
+[Construction](CONSTRUCTION.md) · [Determinant evaluation](DETERMINANT.md) · [Compact Laplace formula](GAUSSIAN.md) · [Uniform leading cost](COLD.md) · [Signed marginal](SIGNEDFIBER.md) · [Verification](VERIFY.md)
 
 ## Actual normalization
 

@@ -107,6 +107,8 @@ coordinate density positive at zero and common to every center.
 prefactor for every continuous amplitude at fixed period.
 [The fixed-boundary correction](FLUCTUATION.md) identifies the
 coefficient of `1/β` for both the gauge and massless marginal costs.
+[The determinant formula](DETERMINANT.md) evaluates the Gaussian
+factor on the actual free axes and fixes the signs of all three terms.
 [Uniform classical comparison](COLD.md) bounds the total error
 between integrated log cost and global minimum by `O(N⁴/β)`.
 [A varying-period Schur limit](JOINT.md) allows changing velocities
