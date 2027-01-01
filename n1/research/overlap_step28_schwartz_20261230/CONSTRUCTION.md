@@ -87,6 +87,9 @@ numerator omits the cutoff. Its constants depend on the period.
 [The pointwise optimization theorem](OPTIMUM.md) takes the actual
 extremum first on the full nonlinear fiber. It proves the same
 quadratic limit and the rooted derivative of every global optimizer.
+[The integrated coarse gauge density](GAUGERATE.md) gives the same
+coefficient when the zero-temperature limit is taken first. Its
+logarithm is used only where the density is proved positive.
 [The linearized clover](CLOVERTREE.md) on every minimizing lift gives
 the affine quarter with a volume-independent second-difference error.
 [The actual Wilson force](SCORE.md) on those same lifts gives

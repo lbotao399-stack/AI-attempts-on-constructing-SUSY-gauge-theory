@@ -160,6 +160,7 @@ import ChargeLimit.OptSign
 import ChargeLimit.TreeHaarGauge
 import ChargeLimit.TreeHaarCoarse
 import ChargeLimit.LaplaceGibbs
+import ChargeLimit.GaugeRateCold
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

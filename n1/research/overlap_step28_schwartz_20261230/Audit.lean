@@ -1874,6 +1874,19 @@ open ChargeLimit.Physical
 #check ChargeLimit.Laplace.average_eq
 #check ChargeLimit.Laplace.gibbs
 #check ChargeLimit.Laplace.gibbs_remainder
+#check ChargeLimit.Laplace.available_iff
+#check ChargeLimit.Laplace.attained
+#check ChargeLimit.Laplace.threshold
+#check ChargeLimit.Laplace.valid
+#check ChargeLimit.Laplace.near_one
+#check ChargeLimit.Laplace.upper_exp
+#check ChargeLimit.Laplace.lower_exp
+#check ChargeLimit.Laplace.free_limit
+#check ChargeLimit.Laplace.rate_eq
+#check ChargeLimit.Laplace.rate_limit
+#check ChargeLimit.Laplace.cold_limit
+#check ChargeLimit.Laplace.inner
+#check ChargeLimit.Laplace.ordered
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3731,6 +3744,19 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Laplace.average_eq
 #print axioms ChargeLimit.Laplace.gibbs
 #print axioms ChargeLimit.Laplace.gibbs_remainder
+#print axioms ChargeLimit.Laplace.available_iff
+#print axioms ChargeLimit.Laplace.attained
+#print axioms ChargeLimit.Laplace.threshold
+#print axioms ChargeLimit.Laplace.valid
+#print axioms ChargeLimit.Laplace.near_one
+#print axioms ChargeLimit.Laplace.upper_exp
+#print axioms ChargeLimit.Laplace.lower_exp
+#print axioms ChargeLimit.Laplace.free_limit
+#print axioms ChargeLimit.Laplace.rate_eq
+#print axioms ChargeLimit.Laplace.rate_limit
+#print axioms ChargeLimit.Laplace.cold_limit
+#print axioms ChargeLimit.Laplace.inner
+#print axioms ChargeLimit.Laplace.ordered
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4491,5 +4517,10 @@ run_cmd do
   checkInput env `ChargeLimit.Laplace.power true
   checkInput env `ChargeLimit.Laplace.Vanishes true
   checkInput env `ChargeLimit.Laplace.average true
+  checkInput env `ChargeLimit.Laplace.Available true
+  checkInput env `ChargeLimit.Laplace.levels true
+  checkInput env `ChargeLimit.Laplace.bottom true
+  checkInput env `ChargeLimit.Laplace.free true
+  checkInput env `ChargeLimit.Laplace.rate true
 
 end ChargeLimitAudit

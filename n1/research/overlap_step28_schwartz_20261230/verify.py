@@ -720,6 +720,11 @@ INPUTS = (
     "ChargeLimit.Laplace.power",
     "ChargeLimit.Laplace.Vanishes",
     "ChargeLimit.Laplace.average",
+    "ChargeLimit.Laplace.Available",
+    "ChargeLimit.Laplace.levels",
+    "ChargeLimit.Laplace.bottom",
+    "ChargeLimit.Laplace.free",
+    "ChargeLimit.Laplace.rate",
 )
 
 

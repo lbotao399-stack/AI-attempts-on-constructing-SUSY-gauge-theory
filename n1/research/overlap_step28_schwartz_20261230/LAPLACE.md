@@ -1,6 +1,6 @@
 # Concentration in the actual Wilson integral at the cold coarse field
 
-[Exact coordinates](TREEHAAR.md) · [Global tree estimate](FOREST.md) · [Extrema](OPTIMUM.md) · [Construction](CONSTRUCTION.md) · [Verification](VERIFY.md)
+[Exact coordinates](TREEHAAR.md) · [Global tree estimate](FOREST.md) · [Integrated rate](GAUGERATE.md) · [Extrema](OPTIMUM.md) · [Construction](CONSTRUCTION.md) · [Verification](VERIFY.md)
 
 Fix $N$ and any `Paper.IsCutoff` function $c$. All limits below
 are for real $\beta\to+\infty$. Let $F$ denote the $45N^4$ free
