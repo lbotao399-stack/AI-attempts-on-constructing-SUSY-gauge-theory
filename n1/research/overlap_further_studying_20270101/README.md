@@ -96,6 +96,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Three physical mass insertions](three-masses.md) give two successive commutation identities on the top of the physical complex. [Chiral contraction](chiral-contraction.md) uses them to prove exactness of the first lowering on $\ker S_0/\operatorname{im}S_0$ at every weight, assuming the physical inputs and $\xi\ne0$. [Tests](test_np_chiral_contraction.py) include noncommuting projection corrections.
 
+* [Normal forms for higher liftings](mass-strings.md) classifies the physical differential under the nonzero-square and field hypotheses using homology on the filtration cuts. Besides isolated first arrows there are paired arrows of equal or consecutive orders. In the latter case the ratio in mass-related units is $\xi$. [Checks](test_np_mass_strings.py) include a nonsplit extension and a nonzero homotopy correction.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
