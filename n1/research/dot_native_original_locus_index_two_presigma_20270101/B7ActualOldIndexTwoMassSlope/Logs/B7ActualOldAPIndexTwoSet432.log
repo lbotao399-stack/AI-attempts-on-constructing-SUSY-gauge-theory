@@ -1,0 +1,2 @@
+'B7ActualOldOriginalObsGauge.oldAContactIndexTwo_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.oldPContactIndexTwo_support' depends on axioms: [propext, Classical.choice, Quot.sound]
