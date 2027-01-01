@@ -882,6 +882,18 @@ INPUTS = (
     "ChargeLimit.ThermalJet.partition",
     "ChargeLimit.ThermalJet.Expansion",
     "ChargeLimit.ThermalJet.Moving.expansion",
+    "ChargeLimit.ThermalJet.changeLog",
+    "ChargeLimit.ThermalJet.Expansion.logs",
+    "ChargeLimit.Fluctuation.SmoothPath",
+    "ChargeLimit.Fluctuation.shift",
+    "ChargeLimit.Fluctuation.rateShift",
+    "ChargeLimit.Fluctuation.loopSecant",
+    "ChargeLimit.Fluctuation.signedShift",
+    "ChargeLimit.Fluctuation.signedRateShift",
+    "ChargeLimit.Fluctuation.signedSecant",
+    "ChargeLimit.Fluctuation.SecondOrder",
+    "ChargeLimit.Fluctuation.second_order",
+    "ChargeLimit.Fluctuation.rays",
 )
 
 

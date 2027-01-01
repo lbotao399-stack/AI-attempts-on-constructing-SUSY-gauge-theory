@@ -2163,6 +2163,11 @@ open ChargeLimit.Physical
 #check ChargeLimit.ThermalJet.scaled_upper
 #check ChargeLimit.ThermalJet.Moving.remainder
 #check ChargeLimit.ThermalJet.Moving.expansion
+#check ChargeLimit.ThermalJet.Expansion.logs
+#check ChargeLimit.Fluctuation.scaled_expansion
+#check ChargeLimit.Fluctuation.gauge_exchange
+#check ChargeLimit.Fluctuation.second_order
+#check ChargeLimit.Fluctuation.rays
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4309,6 +4314,11 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.ThermalJet.scaled_upper
 #print axioms ChargeLimit.ThermalJet.Moving.remainder
 #print axioms ChargeLimit.ThermalJet.Moving.expansion
+#print axioms ChargeLimit.ThermalJet.Expansion.logs
+#print axioms ChargeLimit.Fluctuation.scaled_expansion
+#print axioms ChargeLimit.Fluctuation.gauge_exchange
+#print axioms ChargeLimit.Fluctuation.second_order
+#print axioms ChargeLimit.Fluctuation.rays
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5240,5 +5250,17 @@ run_cmd do
   checkInput env `ChargeLimit.ThermalJet.partition true
   checkInput env `ChargeLimit.ThermalJet.Expansion true
   checkInput env `ChargeLimit.ThermalJet.Moving.expansion true
+  checkInput env `ChargeLimit.ThermalJet.changeLog true
+  checkInput env `ChargeLimit.ThermalJet.Expansion.logs true
+  checkInput env `ChargeLimit.Fluctuation.SmoothPath true
+  checkInput env `ChargeLimit.Fluctuation.shift true
+  checkInput env `ChargeLimit.Fluctuation.rateShift true
+  checkInput env `ChargeLimit.Fluctuation.loopSecant true
+  checkInput env `ChargeLimit.Fluctuation.signedShift true
+  checkInput env `ChargeLimit.Fluctuation.signedRateShift true
+  checkInput env `ChargeLimit.Fluctuation.signedSecant true
+  checkInput env `ChargeLimit.Fluctuation.SecondOrder true
+  checkInput env `ChargeLimit.Fluctuation.second_order true
+  checkInput env `ChargeLimit.Fluctuation.rays true
 
 end ChargeLimitAudit
