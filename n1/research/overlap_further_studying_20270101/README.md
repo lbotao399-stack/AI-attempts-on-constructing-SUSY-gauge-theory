@@ -254,6 +254,12 @@ results below serve as inputs.
   state. Both gamma traces are nonzero. It fixes the descent on each
   chiral line relative to its trace and the translation normalization.
 
+* [Two scales](two-scales.md) establishes the two physical comparisons
+  on every fixed cut by bounding the current column first and using
+  the curvature shell in reverse. The supplied ranks then identify
+  the diagonal through $N=16$ and leave three possible lowerings
+  affecting $n\le4$. Their nonvanishing is a separate question.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
