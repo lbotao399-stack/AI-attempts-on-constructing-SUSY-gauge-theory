@@ -2168,6 +2168,11 @@ open ChargeLimit.Physical
 #check ChargeLimit.Fluctuation.gauge_exchange
 #check ChargeLimit.Fluctuation.second_order
 #check ChargeLimit.Fluctuation.rays
+#check ChargeLimit.LogDet.Has.det
+#check ChargeLimit.LogDet.jacobi
+#check ChargeLimit.Fluctuation.loop_explicit
+#check ChargeLimit.Fluctuation.formula
+#check ChargeLimit.Fluctuation.explicit_rays
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4319,6 +4324,11 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Fluctuation.gauge_exchange
 #print axioms ChargeLimit.Fluctuation.second_order
 #print axioms ChargeLimit.Fluctuation.rays
+#print axioms ChargeLimit.LogDet.Has.det
+#print axioms ChargeLimit.LogDet.jacobi
+#print axioms ChargeLimit.Fluctuation.loop_explicit
+#print axioms ChargeLimit.Fluctuation.formula
+#print axioms ChargeLimit.Fluctuation.explicit_rays
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5262,5 +5272,12 @@ run_cmd do
   checkInput env `ChargeLimit.Fluctuation.SecondOrder true
   checkInput env `ChargeLimit.Fluctuation.second_order true
   checkInput env `ChargeLimit.Fluctuation.rays true
+  checkInput env `ChargeLimit.LogDet.speed true
+  checkInput env `ChargeLimit.LogDet.secondTrace true
+  checkInput env `ChargeLimit.LogDet.jacobi true
+  checkInput env `ChargeLimit.Fluctuation.traceTerm true
+  checkInput env `ChargeLimit.Fluctuation.response true
+  checkInput env `ChargeLimit.Fluctuation.formula true
+  checkInput env `ChargeLimit.Fluctuation.explicit_rays true
 
 end ChargeLimitAudit

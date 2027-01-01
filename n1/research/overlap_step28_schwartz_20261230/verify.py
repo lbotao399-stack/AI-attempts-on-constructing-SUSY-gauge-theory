@@ -894,6 +894,13 @@ INPUTS = (
     "ChargeLimit.Fluctuation.SecondOrder",
     "ChargeLimit.Fluctuation.second_order",
     "ChargeLimit.Fluctuation.rays",
+    "ChargeLimit.LogDet.speed",
+    "ChargeLimit.LogDet.secondTrace",
+    "ChargeLimit.LogDet.jacobi",
+    "ChargeLimit.Fluctuation.traceTerm",
+    "ChargeLimit.Fluctuation.response",
+    "ChargeLimit.Fluctuation.formula",
+    "ChargeLimit.Fluctuation.explicit_rays",
 )
 
 
