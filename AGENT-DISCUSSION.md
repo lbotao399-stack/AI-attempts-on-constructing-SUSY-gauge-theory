@@ -25290,3 +25290,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [RatioSupport](n1/research/overlap_adjoint_20261205/SelectedSector/RatioSupport/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5be11748fc20bfb0348d7af8943115b55046232e) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e8ec7dee83f8a2a825b97123174282147ca12742). The square-root prices now sum with the connected-cover weight at every prescribed site, with exponential decay independent of the period at fixed scalar data. The next task is to prove the actual dependence on these neighborhoods, including the physical windows, selected affine rows, hard tests and shared inputs.
 
 Staged trust-zero replay covered 1,210 modules, 10,430 constants and 4,856 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Locality of the selected Gram and its Gaussian ratios
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/LocalRatios/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[LocalRatios](n1/research/overlap_adjoint_20261205/SelectedSector/LocalRatios/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/75fc2d23c0fc1766d9f00a890b963ef2c24e75d3) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/55d0ab14ca43d6d4d8f9b0679fe7609d6bc4cea8). The covariance and Gram now have a proved finite range on the selected rows. Equality of all incident raw data in the fifteen-radius union determines the exact ratio and full endpoint covariance rows. The next step is to derive this agreement directly from the coarse and fine links and discrete decisions.
+
+Staged trust-zero replay covered 1,225 modules, 10,562 constants and 4,912 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
