@@ -25346,3 +25346,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [MayerDerivatives](n1/research/overlap_adjoint_20261205/SelectedSector/MayerDerivatives/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ed11843631ea79fea1a18ee46b3927eb9bb9eed0) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8e29470786ab7ff25c66806baf4cc1f0868e6797). The two fixed-coordinate forms of (10.27) now hold for the same selected roster, with actual nested raw differentiability, continuous Gaussian arguments and the unchanged endpoint tilt. The proof keeps the spatial rates explicit and supplies a reserve for a fixed cost per occurrence.
 
 Staged trust-zero replay covered 1,319 modules, 11,024 constants and 5,205 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Integrated connected tails for ordered ratio derivatives
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/MayerRoots/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[MayerRoots](n1/research/overlap_adjoint_20261205/SelectedSector/MayerRoots/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6e006b4d72f3d4a8f06c5779c290ed429f832c8c) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7d6b951367a5f9f7254af003de49c86b7cdfb0a0). The integrated sum over connected selections meeting the raw derivative origin now has an exponential gain for each distinct label. Complex selection weights, almost-everywhere convergence and exchange with the integral are included under a common insertion bound. The Gaussian law stays fixed.
+
+Staged trust-zero replay covered 1,332 modules, 11,067 constants and 5,236 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
