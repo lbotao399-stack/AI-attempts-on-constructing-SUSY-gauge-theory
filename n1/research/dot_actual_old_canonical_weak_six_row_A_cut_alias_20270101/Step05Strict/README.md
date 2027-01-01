@@ -1,0 +1,6 @@
+# Native actual original numbered mesh cover limit receiver and child registration
+
+Two Lean 4.32 `-j1 --trust=0` modules, each EXIT0, all six theorem axiom queries exactly standard3. Independent B1 ACCEPT exact aliases 183bafa3/log1c19453c and child adc0c144/logd92dbc92.
+
+- Actual congruence on numbered relative physical lifted coordinates (ZMod actual period p): a different tuple has one nonzero integer coordinate difference; if congruent p divides that difference so p≤natAbs difference. Actual periods tend to ∞, thus each indicator converges eventually to equality. Tannery dominated convergence with norm-summable complete cover proves exact alias sum→K(z), no shortest lift or independence assumption. Given actual finite mesh emitter equals that alias sum eventually, its limUnder equals K(z).
+- Same actual C3/C4 mesh child client uses the literal M.val period from each actual Mesh. Pointwise hperiod3/4 and all coordinate absolute summability recover K3/K4 as functions; hperiod4 reads the same fresh cubic lift recovered from K3. Exact returned raw child equals the actual lifted banks under the original cover source premises. No actual K existence, absolute physical source proof, or finite mesh equality obtained here; those remain precisely named. No full Compared/physical normalized comparison or score claim.

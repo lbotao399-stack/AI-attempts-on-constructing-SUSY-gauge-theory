@@ -1,0 +1,13 @@
+ActualOldPhysicalBorelTaggedSharedBank432.lean:45:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldPhysicalBorelTaggedSharedStationary432`:
+  [Fintype K]
+  [MeasurableSpace Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] [MeasurableSpace Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualOldPhysicalBorelTaggedSharedReadMeasurable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldPhysicalBorelTaggedSharedStationary432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

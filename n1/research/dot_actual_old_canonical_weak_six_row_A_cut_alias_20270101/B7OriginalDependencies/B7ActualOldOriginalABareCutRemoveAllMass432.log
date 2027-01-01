@@ -1,0 +1,3 @@
+'B7ActualOldOriginalA.actual_original_A_bare_cut_remove_allMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,15 @@
+src/XuGap/ActualU1WilsonGapAlgebraU01.lean:97:76: warning: This simp argument is unused:
+  neg_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [inc, ̲star_add, ̲W.lap_star, ̲star_mul, ̲W.gammaSA, ̲W.diff_skew, ̲mul_neg,n̵e̵g̵_̵m̵u̵l̵,̵
+      (W.spin_diff i i).eq, ̲sub_eq_add_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU1WilsonGapAlgebraU01.lean:162:36: warning: This simp argument is unused:
+  star_star
+
+Hint: Omit it from the simp argument list.
+  simp only [B, ̲star_smul, ̲star_mul,s̵t̵a̵r̵_̵s̵t̵a̵r̵,̵ ̲Algebra.smul_mul_assoc, ̲Algebra.mul_smul_comm, ̲smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

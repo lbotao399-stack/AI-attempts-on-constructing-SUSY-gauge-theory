@@ -1,0 +1,83 @@
+src/XuGap/ActualU1WilsonFrameU01.lean:26:8: warning: This simp argument is unused:
+  Matrix.kronecker
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵M̵a̵p̵,̵s̵t̵a̵r̵_̵m̵u̵l̵,̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲M̲a̲t̲r̲i̲x̲.̲k̲r̲o̲n̲e̲c̲k̲e̲r̲M̲a̲p̲,̲ ̲s̲t̲a̲r̲_̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU1WilsonFrameU01.lean:42:18: warning: This simp argument is unused:
+  Matrix.kronecker
+
+Hint: Omit it from the simp argument list.
+  simp [̵f̵i̵b̵e̵r̵S̵p̵i̵n̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵M̵a̵p̵]̵[̲f̲i̲b̲e̲r̲S̲p̲i̲n̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲k̲r̲o̲n̲e̲c̲k̲e̲r̲M̲a̲p̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU1WilsonFrameU01.lean:45:19: warning: This simp argument is unused:
+  Matrix.kronecker
+
+Hint: Omit it from the simp argument list.
+  simp [̵f̵i̵b̵e̵r̵C̵o̵l̵o̵r̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵M̵a̵p̵,̵m̵u̵l̵_̵s̵u̵b̵]̵[̲f̲i̲b̲e̲r̲C̲o̲l̲o̲r̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲k̲r̲o̲n̲e̲c̲k̲e̲r̲M̲a̲p̲,̲ ̲m̲u̲l̲_̲s̲u̲b̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU1WilsonFrameU01.lean:55:42: warning: This simp argument is unused:
+  Matrix.kronecker
+
+Hint: Omit it from the simp argument list.
+  simp [̵f̵i̵b̵e̵r̵C̵o̵l̵o̵r̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵M̵a̵p̵,̵
+  ̵ ̵ ̵ ̵ ̵b̵l̵o̵c̵k̵S̵h̵i̵f̵t̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲f̲i̲b̲e̲r̲C̲o̲l̲o̲r̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲k̲r̲o̲n̲e̲c̲k̲e̲r̲M̲a̲p̲,̲ ̲b̲l̲o̲c̲k̲S̲h̲i̲f̲t̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲,̲
+  ̲ ̲ ̲ ̲ ̲e̲q̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU1WilsonFrameU01.lean:92:6: warning: This simp argument is unused:
+  Matrix.kronecker
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵h̵i̵f̵t̵,̵b̵l̵o̵c̵k̵S̵h̵i̵f̵t̵,̵a̵d̵v̵a̵n̵c̵e̵P̵e̵r̵m̵,̵s̵h̵i̵f̵t̵F̵i̵b̵e̵r̵,̵f̵i̵b̵e̵r̵C̵o̵l̵o̵r̵,̵a̵d̵M̵a̵t̵r̵i̵x̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵M̵a̵p̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵1̵,̵h̵2̵]̵[̲s̲h̲i̲f̲t̲,̲ ̲b̲l̲o̲c̲k̲S̲h̲i̲f̲t̲,̲ ̲a̲d̲v̲a̲n̲c̲e̲P̲e̲r̲m̲,̲ ̲s̲h̲i̲f̲t̲F̲i̲b̲e̲r̲,̲ ̲f̲i̲b̲e̲r̲C̲o̲l̲o̲r̲,̲ ̲a̲d̲M̲a̲t̲r̲i̲x̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲k̲r̲o̲n̲e̲c̲k̲e̲r̲M̲a̲p̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲1̲,̲ ̲h̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU1WilsonFrameU01.lean:98:40: warning: This simp argument is unused:
+  Matrix.kronecker
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵S̵p̵i̵n̵,̵b̵l̵o̵c̵k̵S̵h̵i̵f̵t̵,̵f̵i̵b̵e̵r̵S̵p̵i̵n̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵M̵a̵p̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵1̵,̵h̵2̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲l̲i̲f̲t̲S̲p̲i̲n̲,̲ ̲b̲l̲o̲c̲k̲S̲h̲i̲f̲t̲,̲ ̲f̲i̲b̲e̲r̲S̲p̲i̲n̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲k̲r̲o̲n̲e̲c̲k̲e̲r̲M̲a̲p̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲e̲q̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU1WilsonFrameU01.lean:149:6: warning: This simp argument is unused:
+  show (2 : Fin 3) = Fin.succ (Fin.succ 0) from rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [show (̵2̵:̵F̵i̵n̵ ̵4̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵(̲2̲ ̲:̲ ̲F̲i̲n̲ ̲4̲)̲ ̲=̲ ̲F̲i̲n̲.̲s̲u̲c̲c̲ (Fin.succ 0) from rfl,
+        show (̵3̵:̵F̵i̵n̵ ̵4̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵(̲3̲ ̲:̲ ̲F̲i̲n̲ ̲4̲)̲ ̲=̲ ̲F̲i̲n̲.̲s̲u̲c̲c̲ (Fin.succ (Fin.succ 0)) from rfl, s̵h̵o̵w̵ ̵(̵2̵:̵F̵i̵n̵ ̵3̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵ ̵(̵F̵i̵n̵.̵s̵u̵c̵c̵ ̵0̵)̵ ̵f̵r̵o̵m̵ ̵r̵f̵l̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵s̵u̵c̵c̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵z̵e̵r̵o̵]̵M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲s̲_̲v̲a̲l̲_̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲s̲_̲v̲a̲l̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU1WilsonFrameU01.lean:158:6: warning: This simp argument is unused:
+  show (2 : Fin 3) = Fin.succ (Fin.succ 0) from rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [show (̵2̵:̵F̵i̵n̵ ̵4̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵(̲2̲ ̲:̲ ̲F̲i̲n̲ ̲4̲)̲ ̲=̲ ̲F̲i̲n̲.̲s̲u̲c̲c̲ (Fin.succ 0) from rfl,
+        show (̵3̵:̵F̵i̵n̵ ̵4̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵(̲3̲ ̲:̲ ̲F̲i̲n̲ ̲4̲)̲ ̲=̲ ̲F̲i̲n̲.̲s̲u̲c̲c̲ (Fin.succ (Fin.succ 0)) from rfl, s̵h̵o̵w̵ ̵(̵2̵:̵F̵i̵n̵ ̵3̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵ ̵(̵F̵i̵n̵.̵s̵u̵c̵c̵ ̵0̵)̵ ̵f̵r̵o̵m̵ ̵r̵f̵l̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵s̵u̵c̵c̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵z̵e̵r̵o̵]̵M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲s̲_̲v̲a̲l̲_̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲s̲_̲v̲a̲l̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU1WilsonFrameU01.lean:169:6: warning: This simp argument is unused:
+  show (2 : Fin 3) = Fin.succ (Fin.succ 0) from rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [show (̵2̵:̵F̵i̵n̵ ̵4̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵(̲2̲ ̲:̲ ̲F̲i̲n̲ ̲4̲)̲ ̲=̲ ̲F̲i̲n̲.̲s̲u̲c̲c̲ (Fin.succ 0) from rfl,
+        show (̵3̵:̵F̵i̵n̵ ̵4̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵(̲3̲ ̲:̲ ̲F̲i̲n̲ ̲4̲)̲ ̲=̲ ̲F̲i̲n̲.̲s̲u̲c̲c̲ (Fin.succ (Fin.succ 0)) from rfl, s̵h̵o̵w̵ ̵(̵2̵:̵F̵i̵n̵ ̵3̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵ ̵(̵F̵i̵n̵.̵s̵u̵c̵c̵ ̵0̵)̵ ̵f̵r̵o̵m̵ ̵r̵f̵l̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵s̵u̵c̵c̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵z̵e̵r̵o̵]̵M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲s̲_̲v̲a̲l̲_̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲s̲_̲v̲a̲l̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU1WilsonFrameU01.lean:175:6: warning: This simp argument is unused:
+  show (2 : Fin 3) = Fin.succ (Fin.succ 0) from rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [show (̵2̵:̵F̵i̵n̵ ̵4̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵(̲2̲ ̲:̲ ̲F̲i̲n̲ ̲4̲)̲ ̲=̲ ̲F̲i̲n̲.̲s̲u̲c̲c̲ (Fin.succ 0) from rfl,
+        show (̵3̵:̵F̵i̵n̵ ̵4̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵(̲3̲ ̲:̲ ̲F̲i̲n̲ ̲4̲)̲ ̲=̲ ̲F̲i̲n̲.̲s̲u̲c̲c̲ (Fin.succ (Fin.succ 0)) from rfl, s̵h̵o̵w̵ ̵(̵2̵:̵F̵i̵n̵ ̵3̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵ ̵(̵F̵i̵n̵.̵s̵u̵c̵c̵ ̵0̵)̵ ̵f̵r̵o̵m̵ ̵r̵f̵l̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵s̵u̵c̵c̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵z̵e̵r̵o̵]̵M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲s̲_̲v̲a̲l̲_̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲s̲_̲v̲a̲l̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
