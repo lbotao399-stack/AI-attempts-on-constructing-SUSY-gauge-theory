@@ -206,6 +206,12 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
   independent equation rows and short-distance tests. It
   includes the finite change of coordinates on Wick jets.
 
+* [Local flux](flux-collapse.md) constructs the four local
+  odd maps on all separated cuts by merging the shell with the
+  field. It bounds the error in their physical measurements and
+  keeps the unit coefficient. [Finite checks](test_np_flux_collapse.py)
+  include partial clusters joining an exterior label.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
