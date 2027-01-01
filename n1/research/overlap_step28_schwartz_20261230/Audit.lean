@@ -2366,6 +2366,15 @@ open ChargeLimit.Physical
 #check ChargeLimit.Massless.Chart.secant
 #check ChargeLimit.Massless.rate
 #check ChargeLimit.Massless.varying
+#check ChargeLimit.Saddle.full_estimate
+#check ChargeLimit.Saddle.full_growth
+#check ChargeLimit.Saddle.full_joint
+#check ChargeLimit.Saddle.fermion_eq
+#check ChargeLimit.Saddle.fermion_bound
+#check ChargeLimit.Saddle.signed_bound
+#check ChargeLimit.Saddle.signed_ray
+#check ChargeLimit.Saddle.signed_cubic
+#check ChargeLimit.Saddle.full_rate
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4715,6 +4724,15 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Massless.Chart.secant
 #print axioms ChargeLimit.Massless.rate
 #print axioms ChargeLimit.Massless.varying
+#print axioms ChargeLimit.Saddle.full_estimate
+#print axioms ChargeLimit.Saddle.full_growth
+#print axioms ChargeLimit.Saddle.full_joint
+#print axioms ChargeLimit.Saddle.fermion_eq
+#print axioms ChargeLimit.Saddle.fermion_bound
+#print axioms ChargeLimit.Saddle.signed_bound
+#print axioms ChargeLimit.Saddle.signed_ray
+#print axioms ChargeLimit.Saddle.signed_cubic
+#print axioms ChargeLimit.Saddle.full_rate
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5787,5 +5805,7 @@ run_cmd do
   checkInput env `ChargeLimit.Massless.value true
   checkInput env `ChargeLimit.Massless.increment true
   checkInput env `ChargeLimit.Massless.Chart true
+  checkInput env `ChargeLimit.Saddle.Both true
+  checkInput env `ChargeLimit.Saddle.fermion true
 
 end ChargeLimitAudit

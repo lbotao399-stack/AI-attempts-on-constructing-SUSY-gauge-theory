@@ -1,6 +1,6 @@
 # All-order control of the massless logarithm
 
-[Common nonvanishing disk](MASSPOSITIVE.md) · [Changing periods](GROWING.md) · [Verification](VERIFY.md)
+[Common nonvanishing disk](MASSPOSITIVE.md) · [Joint signed theorem](FULLRATE.md) · [Changing periods](GROWING.md) · [Verification](VERIFY.md)
 
 Let $L=\sqrt{\sum_{a,i,x} A_{aix}^2}$, $V(t)=\mathrm{Tree.lift}(A,t)$,
 and $P$ be the oriented real massless factor at a fixed cut. There is

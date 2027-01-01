@@ -1,6 +1,6 @@
 # The actual first correction with varying periods
 
-[Finite-coupling theorem](RATIO.md) · [Trace formula](TRACEFORMULA.md) · [Varying Schur limit](JOINT.md) · [Verification](VERIFY.md)
+[Full signed theorem](FULLRATE.md) · [Finite-coupling theorem](RATIO.md) · [Trace formula](TRACEFORMULA.md) · [Varying Schur limit](JOINT.md) · [Verification](VERIFY.md)
 
 Let $\beta_i\to\infty$, $N_i$ be arbitrary positive periods and
 $m_i=45N_i^4$. Assume the total squared coarse chord of $V_i$
@@ -16,8 +16,8 @@ $$
 $$
 
 The true density and the actual determinant are eventually positive.
-If the massless Pfaffians are eventually positive, both conclusions
-also apply to the signed correction. The powers of $m_i$ give
+After shrinking the common threshold, both conclusions apply directly
+to the signed correction by [`Saddle.full_growth`](ChargeLimit/SignedGrowth.lean). The powers of $m_i$ give
 sufficient conditions. For the second implication one bounds the
 square of the [error scale](ChargeLimit/LimitScale.lean) by
 $(2m_i^3+\log^3\beta_i)/\beta_i$.
@@ -47,7 +47,7 @@ with the [uniform cubic bound for the nonlinear correction](LOOPCUBIC.md).
 It retains the exact nonlinear minimum in the subtraction.
 
 On the [uniform positivity neighborhood](MASSPOSITIVE.md),
-the massless Pfaffians are strictly positive. For positive massless Pfaffians the signed version subtracts
+the massless Pfaffians are strictly positive. The signed version subtracts
 
 $$
  \mathcal R_{N_i,c}(A_i)-

@@ -1,6 +1,6 @@
 # A finite-coupling error bound for the physical one-loop term
 
-[Construction](CONSTRUCTION.md) · [Varying periods](GROWING.md) · [Model](SADDLE.md) · [Gaussian comparison](BOX.md) · [Determinant](DETERMINANT.md) · [Verification](VERIFY.md)
+[Signed estimate](FULLRATE.md) · [Construction](CONSTRUCTION.md) · [Varying periods](GROWING.md) · [Model](SADDLE.md) · [Gaussian comparison](BOX.md) · [Determinant](DETERMINANT.md) · [Verification](VERIFY.md)
 
 Let $m=45N^4$, let $R_\beta(V)$ be the actual coarse Wilson log ratio
 with the paper's $4/\beta$ normalization, and let $S_*(V)$ be the
