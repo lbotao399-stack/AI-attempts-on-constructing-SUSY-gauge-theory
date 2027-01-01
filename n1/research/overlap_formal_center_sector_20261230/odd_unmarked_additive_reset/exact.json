@@ -1,0 +1,43 @@
+{
+  "check_cumulant.py": {
+    "cumulant": {
+      "grades": [
+        0,
+        7
+      ],
+      "legs_0_2_4": [
+        "9/8*rho",
+        "-3/4*rho",
+        "-17/12*rho"
+      ],
+      "lost_overlap_error": "1/3*rho",
+      "tag_covariance": "-2/81*lam*u*v**2*w"
+    },
+    "reset": {
+      "clover": "u",
+      "dq": "5/14",
+      "masks": 8,
+      "uncorrected": "1/2*u"
+    }
+  },
+  "check_pair.py": {
+    "connected": "142/9",
+    "crossing": {
+      "27": 629856,
+      "3": 864,
+      "9": 23328
+    },
+    "slope": {
+      "3": "I/2",
+      "9": "I/2"
+    }
+  },
+  "check_wave.py": {
+    "log_first": "63751/29575",
+    "log_second": "17136768/34987225",
+    "minor_checks": 56,
+    "plus_rank": 4,
+    "rank": 6,
+    "ratio": "1508315490657/895672960000"
+  }
+}

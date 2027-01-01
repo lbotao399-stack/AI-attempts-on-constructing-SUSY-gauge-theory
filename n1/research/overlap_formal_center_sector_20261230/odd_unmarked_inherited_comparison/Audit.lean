@@ -1,0 +1,56 @@
+import Geometry
+import Charge
+import Splice
+
+#print axioms InheritedGeometry.spread
+#print axioms InheritedGeometry.transportDeck
+#print axioms InheritedGeometry.strictLift
+#print axioms InheritedGeometry.childNear
+#print axioms InheritedGeometry.childSmall
+#print axioms InheritedGeometry.subsetSmall
+#print axioms InheritedGeometry.distantParent
+#print axioms InheritedGeometry.neverShort
+#print axioms InheritedGeometry.boundary
+#print axioms InheritedGeometry.pointSmall
+#print axioms InheritedGeometry.forgetting
+#print axioms InheritedGeometry.allChildren
+#print axioms InheritedCharge.opposite
+#print axioms InheritedCharge.join
+#print axioms InheritedCharge.join_neutral
+#print axioms InheritedCharge.product_neutral
+#print axioms InheritedCharge.reorder
+#print axioms InheritedCharge.reverse_charge
+#print axioms InheritedCharge.exchange
+#print axioms InheritedCharge.reverse_exchange
+#print axioms InheritedCharge.parity
+#print axioms InheritedCharge.neutral_even
+#print axioms InheritedCharge.transport
+#print axioms InheritedCharge.change_signs
+#print axioms InheritedCharge.quarter_sum
+#print axioms InheritedCharge.retained_iff
+#print axioms InheritedCharge.preserve_target
+#print axioms InheritedCharge.projection_is_global
+#print axioms InheritedCharge.reduction
+#print axioms InheritedCharge.opposite_contact
+#print axioms InheritedCharge.inherit_charge
+#print axioms InheritedCharge.rectangular
+#print axioms InheritedCharge.odd_base
+#print axioms InheritedCharge.prepend_action
+#print axioms InheritedCharge.local_normal
+#print axioms InheritedCharge.surviving_charge
+#print axioms InheritedCharge.normal_charge
+#print axioms InheritedCharge.half_contact
+#print axioms InheritedCharge.symbol_bound
+#print axioms InheritedCharge.elementary_bound
+#print axioms InheritedCharge.choices_length
+#print axioms InheritedCharge.expand_bound
+#print axioms InheritedCharge.projected_transfer
+#print axioms InheritedSplice.form_eq
+#print axioms InheritedSplice.compare
+#print axioms InheritedSplice.noFeedback
+#print axioms InheritedSplice.duplicate
+#print axioms InheritedSplice.dual_sum
+#print axioms InheritedSplice.exclusion
+#print axioms InheritedSplice.touch_iff
+#print axioms InheritedSplice.extend_disjoint
+#print axioms InheritedSplice.two_touch
