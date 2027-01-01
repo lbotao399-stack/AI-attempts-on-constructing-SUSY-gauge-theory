@@ -38,6 +38,8 @@ def examples(T,root):
         full = RationalWitness(BytesIO(data)).load()
     assert list(full["C2"])==[Q.plus((2,a)) for a in x]
     assert Q.plus((2,full["C0"]))==get("C0")
+    from secondary import prep
+    assert prep()==(get("C0"),get("x2"),*x)
     return p,m1,m0,x
 
 

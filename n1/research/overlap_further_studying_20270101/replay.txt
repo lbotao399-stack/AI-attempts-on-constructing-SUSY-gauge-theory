@@ -64,3 +64,11 @@ nonempty columns, dimension, tree rank, test terms 34 18 18 10
 missing term, total, doubled-X square 1/4 3/4 3
 first and second dimensions, joint rank, joint test terms 6 21 27 19
 independent corrected joins, second dimension, joint and augmented ranks 41 38 39
+
+Secondary normalization without product kernels
+first-join coefficients from the charge 2/3 1/2
+theta(B), eta(B), L2(B) terms 9 133 6
+primitive joint rank, test terms 11 11
+primitive terms 24 326 48
+secondary summands 0 16/15 -1/15 0
+secondary leading Cartan coefficient, pairing -60 1

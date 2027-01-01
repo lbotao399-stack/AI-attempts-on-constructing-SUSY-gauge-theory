@@ -6,6 +6,7 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
 
+* [The first secondary normalization](secondary.md) derives the leading product and homotopy images from the charge on small spaces, without product kernels. Under its operator hypotheses the normalized arrow satisfies $hk=-\xi$ in common units. Matching those hypotheses to physical fields and evaluating the separated square remain open.
 * [Reconstruction from the supercurrent](reduction.md) gives a formula for every entry at fixed cut in terms of separated Schwinger functions. Under the cited physical comparison the reduced normal form through $N=16$ has three unknown coefficients. The Schwinger integrals have not been evaluated here.
 * [The finite-order obstruction](order.md) constrains the number of elementary letters a first correction must act on. [The composite-source BV equation](source-bv.md) realizes the first representative including arbitrarily many spectators, and gives a scale test for the physical map. Derivation from the microscopic BV action still requires a field and measure comparison.
 * [Separated multiplication](separated.md) studies existence and uniqueness up to homotopy with finitely many selected letters at each perturbative order. [The separated square](separated-square.md) recovers the nonzero $X^2$ test using $q_0,q_1,q_2$ and the one-loop join. It also gives a finite rank-27 criterion independent of the general theorem. The actual physical projection at dimension fourteen still needs the comparison in §4 there.
@@ -26,6 +27,7 @@ Use Python 3.10 or newer with assertions enabled and an OpenMP C++ compiler for 
 ```sh
 python3 -B test_quantum_q.py "$BPS" /tmp/P.json
 python3 -B quantum_q.py --first-arrow --check-square /tmp/P.json > /tmp/kX.json
+python3 -B secondary.py
 python3 -B test_order.py
 python3 -B test_reduction.py
 python3 -B separated_square.py --output /tmp/separated_row.json
@@ -51,6 +53,7 @@ The checks cover the finite algebra countermodel, a rational commuting compressi
 ## Next calculations
 
 * Control the two transverse errors in [the separated square §4](separated-square.md) in a common charge basis. Alternatively prove the relative bound (5) of the physical test from normalized shell data, or decide (1) there directly. A bound on the complete higher-loop charge up to a linear change of basis leaves this product comparison open.
+* Test the first two orders of the transferred chiral multiplication and the first order of the transferred square homotopy against [the operator conditions](secondary.md).
 * Evaluate the elementary response on the full normal Green family and retain the action, BV, measure, surface and coincident contributions with the same subtraction.
 * Test relative collisions and macroscopic signed drift in the reduced sectors. A claim at positive mass needs uniformity beyond fixed Taylor orders.
 * Extend the symbol-rank test to higher generators. Center sectors, confining strings and microscopic Seiberg–Witten geometry remain longer-term objectives.
