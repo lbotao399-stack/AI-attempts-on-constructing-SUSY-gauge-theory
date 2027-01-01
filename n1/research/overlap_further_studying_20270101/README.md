@@ -90,6 +90,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [The signed Gram measurement](signed-gram.md) recovers the full charge on any fixed cut in a nonzero limiting comparison functional. At most two dimension-six scalars affect the first neutral differences. The paired change of Ward rows has relative power suppression even on a small lifting. [Exact checks](test_np_signed_gram.py) include vanishing empty weight.
 
+* [Two neutral pairs](two-neutral-pairs.md) reads the remaining two scalar differences on separated opposite masses and contracted axial currents, both supported on index zero in the ordinary preparation. It includes a fixed-side transfer for neutral marks under the absolute array estimates. [Exact checks](test_np_two_neutral.py) cover exterior signs and the control matrix.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
