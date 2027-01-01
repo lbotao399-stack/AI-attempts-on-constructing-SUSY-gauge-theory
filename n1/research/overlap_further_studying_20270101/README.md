@@ -44,6 +44,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Point recovery](point-recovery.md) controls the error of a local insertion reconstructed from low fields between two heat factors. [Four products](four-products.md) uses just the time direction to read $X^2,SC_4,YX,SU$ on the associated graded cohomology, with common phases for the three charge amplitudes. [Tests](test_np_projections.py) exercise the projections and mixing.
 
+* [Spin reflection](spin-reflection.md) gives an undivided bound for words with periodic spin by reflected readings with four antiperiodic signs. [Periodic testing](periodic-testing.md) transports the local Ward and square identities using this bound. It isolates a single periodic mass-pair signal. [Heat checks](test_np_reflection.py) include double insertions at the same site.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
