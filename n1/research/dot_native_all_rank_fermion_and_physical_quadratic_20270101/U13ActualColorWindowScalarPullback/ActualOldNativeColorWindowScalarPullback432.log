@@ -1,0 +1,28 @@
+ActualOldNativeColorWindowScalarPullback432.lean:18:8: warning: Variable name `P` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldNativeColorWindowScalarPullback432.lean:45:44: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵S̵c̵a̵l̵a̵r̵C̵o̵l̵o̵r̵L̵i̵f̵t̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵P̵r̵o̵d̵.̵m̵k̵.̵i̵n̵j̵E̵q̵,̵h̵c̵,̵h̵i̵j̵,̵S̵u̵b̵t̵y̵p̵e̵.̵c̵o̵e̵_̵i̵n̵j̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲S̲c̲a̲l̲a̲r̲C̲o̲l̲o̲r̲L̲i̲f̲t̲4̲3̲2̲,̲ ̲P̲r̲o̲d̲.̲m̲k̲.̲i̲n̲j̲E̲q̲,̲ ̲h̲c̲,̲ ̲h̲i̲j̲,̲ ̲S̲u̲b̲t̲y̲p̲e̲.̲c̲o̲e̲_̲i̲n̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeColorWindowScalarPullback432.lean:45:82: warning: This simp argument is unused:
+  Subtype.coe_inj
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵S̵c̵a̵l̵a̵r̵C̵o̵l̵o̵r̵L̵i̵f̵t̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵P̵r̵o̵d̵.̵m̵k̵.̵i̵n̵j̵E̵q̵,̵h̵c̵,̵h̵i̵j̵,̵S̵u̵b̵t̵y̵p̵e̵.̵c̵o̵e̵_̵i̵n̵j̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲S̲c̲a̲l̲a̲r̲C̲o̲l̲o̲r̲L̲i̲f̲t̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲r̲o̲d̲.̲m̲k̲.̲i̲n̲j̲E̲q̲,̲ ̲h̲c̲,̲ ̲h̲i̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeDetFlatWindowScalarPullback432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeMatrixReindexInv432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeDetWindowSubmatrixReindex432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
