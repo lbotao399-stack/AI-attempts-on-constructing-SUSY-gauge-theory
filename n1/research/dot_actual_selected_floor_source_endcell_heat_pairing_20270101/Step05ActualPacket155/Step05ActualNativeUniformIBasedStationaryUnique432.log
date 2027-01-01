@@ -1,0 +1,6 @@
+Step05ActualNativeUniformIBasedStationaryUnique432.lean:34:8: warning: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+'Step17Source.Occupied.Marked.rawTopNativeActualBasedWeakStationaryUnique432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

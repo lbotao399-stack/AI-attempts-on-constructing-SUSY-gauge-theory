@@ -1,0 +1,12 @@
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryFineShiftOffset432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryFineShiftEquiv432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryFineShiftCarryChoiceExact432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryFineShiftCarryRosterCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

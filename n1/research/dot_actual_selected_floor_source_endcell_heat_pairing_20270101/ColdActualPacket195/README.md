@@ -1,0 +1,1 @@
+Actual literal doubled raw target thermal massless charge matrix C D0=(C−J)/2+J(I+tanh(uH/2))/2. Same U, AP cutoff and literal target charge/grading. One strict standard3 root. This is the exact affine matrix for paired subset reads, not the actual paired H roster or packed thermal transfer.
