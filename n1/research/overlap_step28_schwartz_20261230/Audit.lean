@@ -2603,6 +2603,17 @@ open ChargeLimit.Physical
 #check ChargeLimit.BoxLaw.DirectWindow.joint
 #check ChargeLimit.BoxLaw.DirectWindow.at_log
 #check ChargeLimit.BoxLaw.DirectWindow.density_limit
+#check ChargeLimit.BoxLaw.Channel.continuous
+#check ChargeLimit.BoxLaw.AffineBound.spec
+#check ChargeLimit.BoxLaw.AffineBound.strict
+#check ChargeLimit.BoxLaw.fixed_multiplier
+#check ChargeLimit.BoxLaw.Setup.calibration
+#check ChargeLimit.BoxLaw.calibration
+#check ChargeLimit.BoxLaw.Calibration.exact_fit
+#check ChargeLimit.BoxLaw.Calibration.inverse_limit
+#check ChargeLimit.BoxLaw.Calibration.fit_limit
+#check ChargeLimit.BoxLaw.Calibration.shift
+#check ChargeLimit.BoxLaw.Calibration.fit_error
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5189,6 +5200,17 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.BoxLaw.DirectWindow.joint
 #print axioms ChargeLimit.BoxLaw.DirectWindow.at_log
 #print axioms ChargeLimit.BoxLaw.DirectWindow.density_limit
+#print axioms ChargeLimit.BoxLaw.Channel.continuous
+#print axioms ChargeLimit.BoxLaw.AffineBound.spec
+#print axioms ChargeLimit.BoxLaw.AffineBound.strict
+#print axioms ChargeLimit.BoxLaw.fixed_multiplier
+#print axioms ChargeLimit.BoxLaw.Setup.calibration
+#print axioms ChargeLimit.BoxLaw.calibration
+#print axioms ChargeLimit.BoxLaw.Calibration.exact_fit
+#print axioms ChargeLimit.BoxLaw.Calibration.inverse_limit
+#print axioms ChargeLimit.BoxLaw.Calibration.fit_limit
+#print axioms ChargeLimit.BoxLaw.Calibration.shift
+#print axioms ChargeLimit.BoxLaw.Calibration.fit_error
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6424,5 +6446,19 @@ run_cmd do
   checkInput env `ChargeLimit.BoxLaw.DirectWindow.joint true
   checkInput env `ChargeLimit.BoxLaw.DirectWindow.at_log true
   checkInput env `ChargeLimit.BoxLaw.DirectWindow.density_limit true
+  checkInput env `ChargeLimit.BoxLaw.Channel.continuous true
+  checkInput env `ChargeLimit.BoxLaw.AffineBound.spec true
+  checkInput env `ChargeLimit.BoxLaw.AffineBound.strict true
+  checkInput env `ChargeLimit.BoxLaw.fixed_multiplier true
+
+run_cmd do
+  let env ← getEnv
+  checkInput env `ChargeLimit.BoxLaw.Setup.calibration true
+  checkInput env `ChargeLimit.BoxLaw.calibration true
+  checkInput env `ChargeLimit.BoxLaw.Calibration.exact_fit true
+  checkInput env `ChargeLimit.BoxLaw.Calibration.inverse_limit true
+  checkInput env `ChargeLimit.BoxLaw.Calibration.fit_limit true
+  checkInput env `ChargeLimit.BoxLaw.Calibration.shift true
+  checkInput env `ChargeLimit.BoxLaw.Calibration.fit_error true
 
 end ChargeLimitAudit

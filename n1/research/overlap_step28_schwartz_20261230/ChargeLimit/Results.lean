@@ -240,6 +240,7 @@ import ChargeLimit.ParityCompare
 import ChargeLimit.TraceSlope
 import ChargeLimit.FiniteLimit
 import ChargeLimit.DirectLog
+import ChargeLimit.FitBound
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

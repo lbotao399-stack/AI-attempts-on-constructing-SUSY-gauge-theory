@@ -1164,6 +1164,17 @@ INPUTS = (
     "ChargeLimit.BoxLaw.DirectWindow.joint",
     "ChargeLimit.BoxLaw.DirectWindow.at_log",
     "ChargeLimit.BoxLaw.DirectWindow.density_limit",
+    "ChargeLimit.BoxLaw.Channel.continuous",
+    "ChargeLimit.BoxLaw.AffineBound.spec",
+    "ChargeLimit.BoxLaw.AffineBound.strict",
+    "ChargeLimit.BoxLaw.fixed_multiplier",
+    "ChargeLimit.BoxLaw.Setup.calibration",
+    "ChargeLimit.BoxLaw.calibration",
+    "ChargeLimit.BoxLaw.Calibration.exact_fit",
+    "ChargeLimit.BoxLaw.Calibration.inverse_limit",
+    "ChargeLimit.BoxLaw.Calibration.fit_limit",
+    "ChargeLimit.BoxLaw.Calibration.shift",
+    "ChargeLimit.BoxLaw.Calibration.fit_error",
 )
 
 
