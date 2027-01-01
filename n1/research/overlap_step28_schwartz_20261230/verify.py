@@ -1044,6 +1044,12 @@ INPUTS = (
     "ChargeLimit.HardStep.estimates",
     "ChargeLimit.HardStep.joint",
     "ChargeLimit.HardStep.coefficient_limit",
+    "ChargeLimit.AxialSchur.multiplier",
+    "ChargeLimit.AxialSchur.optimum",
+    "ChargeLimit.AxialSchur.physical",
+    "ChargeLimit.AxialSchur.logarithm",
+    "ChargeLimit.AxialSchur.joint",
+    "ChargeLimit.AxialSchur.coefficient_limit",
 )
 
 

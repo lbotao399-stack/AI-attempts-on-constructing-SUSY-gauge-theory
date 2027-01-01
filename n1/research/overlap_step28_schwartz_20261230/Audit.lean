@@ -2468,6 +2468,18 @@ open ChargeLimit.Physical
 #check ChargeLimit.HardStep.original
 #check ChargeLimit.HardStep.actual
 #check ChargeLimit.HardStep.coefficient_limit
+#check ChargeLimit.AxialSchur.source
+#check ChargeLimit.AxialSchur.fine
+#check ChargeLimit.AxialSchur.multiplier
+#check ChargeLimit.AxialSchur.optimum
+#check ChargeLimit.AxialSchur.cost
+#check ChargeLimit.AxialSchur.physical
+#check ChargeLimit.AxialSchur.strict
+#check ChargeLimit.AxialSchur.correction
+#check ChargeLimit.AxialSchur.defect
+#check ChargeLimit.AxialSchur.logarithm
+#check ChargeLimit.AxialSchur.joint
+#check ChargeLimit.AxialSchur.coefficient_limit
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4919,6 +4931,18 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.HardStep.original
 #print axioms ChargeLimit.HardStep.actual
 #print axioms ChargeLimit.HardStep.coefficient_limit
+#print axioms ChargeLimit.AxialSchur.source
+#print axioms ChargeLimit.AxialSchur.fine
+#print axioms ChargeLimit.AxialSchur.multiplier
+#print axioms ChargeLimit.AxialSchur.optimum
+#print axioms ChargeLimit.AxialSchur.cost
+#print axioms ChargeLimit.AxialSchur.physical
+#print axioms ChargeLimit.AxialSchur.strict
+#print axioms ChargeLimit.AxialSchur.correction
+#print axioms ChargeLimit.AxialSchur.defect
+#print axioms ChargeLimit.AxialSchur.logarithm
+#print axioms ChargeLimit.AxialSchur.joint
+#print axioms ChargeLimit.AxialSchur.coefficient_limit
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6031,5 +6055,11 @@ run_cmd do
   checkInput env `ChargeLimit.HardStep.estimates true
   checkInput env `ChargeLimit.HardStep.joint true
   checkInput env `ChargeLimit.HardStep.coefficient_limit true
+  checkInput env `ChargeLimit.AxialSchur.multiplier true
+  checkInput env `ChargeLimit.AxialSchur.optimum true
+  checkInput env `ChargeLimit.AxialSchur.physical true
+  checkInput env `ChargeLimit.AxialSchur.logarithm true
+  checkInput env `ChargeLimit.AxialSchur.joint true
+  checkInput env `ChargeLimit.AxialSchur.coefficient_limit true
 
 end ChargeLimitAudit
