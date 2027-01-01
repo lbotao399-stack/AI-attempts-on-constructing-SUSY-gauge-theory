@@ -2002,6 +2002,22 @@ open ChargeLimit.Physical
 #check ChargeLimit.Thermal.Vacuum.ordered
 #check ChargeLimit.Thermal.Vacuum.agree
 #check ChargeLimit.Thermal.Vacuum.integrated
+#check ChargeLimit.Chart.bounds
+#check ChargeLimit.Chart.incidence
+#check ChargeLimit.Chart.classical
+#check ChargeLimit.Chart.Free.gap
+#check ChargeLimit.Chart.Ready.second
+#check ChargeLimit.Chart.Bounds.stationary
+#check ChargeLimit.Chart.Bounds.flat
+#check ChargeLimit.Chart.Bounds.drift
+#check ChargeLimit.Chart.Bounds.coercive
+#check ChargeLimit.Chart.Bounds.unique
+#check ChargeLimit.Chart.Bounds.minimum
+#check ChargeLimit.Chart.Fiber.fixed
+#check ChargeLimit.Chart.Fiber.product
+#check ChargeLimit.Chart.Bounds.weight
+#check ChargeLimit.Chart.Bounds.maximum
+#check ChargeLimit.Chart.uniform
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3987,6 +4003,22 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Thermal.Vacuum.ordered
 #print axioms ChargeLimit.Thermal.Vacuum.agree
 #print axioms ChargeLimit.Thermal.Vacuum.integrated
+#print axioms ChargeLimit.Chart.bounds
+#print axioms ChargeLimit.Chart.incidence
+#print axioms ChargeLimit.Chart.classical
+#print axioms ChargeLimit.Chart.Free.gap
+#print axioms ChargeLimit.Chart.Ready.second
+#print axioms ChargeLimit.Chart.Bounds.stationary
+#print axioms ChargeLimit.Chart.Bounds.flat
+#print axioms ChargeLimit.Chart.Bounds.drift
+#print axioms ChargeLimit.Chart.Bounds.coercive
+#print axioms ChargeLimit.Chart.Bounds.unique
+#print axioms ChargeLimit.Chart.Bounds.minimum
+#print axioms ChargeLimit.Chart.Fiber.fixed
+#print axioms ChargeLimit.Chart.Fiber.product
+#print axioms ChargeLimit.Chart.Bounds.weight
+#print axioms ChargeLimit.Chart.Bounds.maximum
+#print axioms ChargeLimit.Chart.uniform
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4817,5 +4849,12 @@ run_cmd do
   checkInput env `ChargeLimit.Thermal.Vacuum.cost true
   checkInput env `ChargeLimit.Thermal.Vacuum.coefficient true
   checkInput env `ChargeLimit.Thermal.Vacuum.agree true
+  checkInput env `ChargeLimit.Chart.action true
+  checkInput env `ChargeLimit.Chart.field true
+  checkInput env `ChargeLimit.Chart.Free true
+  checkInput env `ChargeLimit.Chart.grad true
+  checkInput env `ChargeLimit.Chart.Fiber true
+  checkInput env `ChargeLimit.Chart.diag true
+  checkInput env `ChargeLimit.Chart.uniform true
 
 end ChargeLimitAudit

@@ -784,6 +784,13 @@ INPUTS = (
     "ChargeLimit.Thermal.Vacuum.cost",
     "ChargeLimit.Thermal.Vacuum.coefficient",
     "ChargeLimit.Thermal.Vacuum.agree",
+    "ChargeLimit.Chart.action",
+    "ChargeLimit.Chart.field",
+    "ChargeLimit.Chart.Free",
+    "ChargeLimit.Chart.grad",
+    "ChargeLimit.Chart.Fiber",
+    "ChargeLimit.Chart.diag",
+    "ChargeLimit.Chart.uniform",
 )
 
 

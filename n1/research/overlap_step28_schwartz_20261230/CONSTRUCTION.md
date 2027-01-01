@@ -78,7 +78,10 @@ error is bounded by the square of the lattice Laplacian.
 [Relative gauge fixing](FOREST.md) gives a nonlinear bound on all
 fine links, the uniform flat Hessian gap and the unique minimizing
 velocity in that gauge.
-[Its exact measure](TREEHAAR.md) splits the full fine integral into
+[The nonlinear chart estimate](SMALLCHART.md) preserves a Hessian
+lower bound of $1/128$ throughout a volume-independent box, including
+the cutoff correction at sufficiently large inverse coupling.
+[The exact tree measure](TREEHAAR.md) splits the full fine integral into
 4 coarse links, 45 free links and 15 anchored vertex matrices per cell.
 The conditional identities hold at every prescribed coarse field.
 [Concentration at the identity](LAPLACE.md) controls all powers of
