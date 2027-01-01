@@ -329,6 +329,8 @@ F2 and G. Existing perturbative results below serve as inputs.
 
 * [The physical decoder](physical-decoder.md) handles the top rows at arbitrary weight, including the lower admixtures in a translated singleton. [The low liftings](fourth-weight-lift.md) apply the two selection estimates and give all three source equations. [Tests](test_np_fourth_weight.py) check conversions, cutoffs and signs.
 
+* [Deep returns](deep-returns.md) controls inherited interactions to arbitrary fixed precision. [All losses](all-losses.md) compares every fixed grade of the physical diagonal charge and the separated product after rescaling. [Tests](test_np_all_losses.py) include the conditions for extra rank.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
