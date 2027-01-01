@@ -608,6 +608,14 @@ INPUTS = (
     "ChargeLimit.Curvature.response",
     "ChargeLimit.Curvature.full",
     "ChargeLimit.Curvature.cost",
+    "ChargeLimit.Whitney.down",
+    "ChargeLimit.Whitney.up",
+    "ChargeLimit.Whitney.curl",
+    "ChargeLimit.Whitney.spread",
+    "ChargeLimit.Whitney.action",
+    "ChargeLimit.Whitney.vertical",
+    "ChargeLimit.Whitney.minimizing",
+    "ChargeLimit.Whitney.schur",
 )
 
 

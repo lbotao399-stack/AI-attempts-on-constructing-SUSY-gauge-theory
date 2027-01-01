@@ -1676,6 +1676,19 @@ open ChargeLimit.Physical
 #check ChargeLimit.Curvature.normalized
 #check ChargeLimit.Curvature.fourth
 #check ChargeLimit.Neutral.slow_price
+#check ChargeLimit.Whitney.node_eq
+#check ChargeLimit.Whitney.down_grad
+#check ChargeLimit.Whitney.block
+#check ChargeLimit.Whitney.halves
+#check ChargeLimit.Whitney.down_up
+#check ChargeLimit.Whitney.curl_up
+#check ChargeLimit.Whitney.lower
+#check ChargeLimit.Whitney.upper
+#check ChargeLimit.Whitney.attained
+#check ChargeLimit.Whitney.normal
+#check ChargeLimit.Whitney.pythagoras
+#check ChargeLimit.Whitney.equality
+#check ChargeLimit.Whitney.bounds
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3335,6 +3348,19 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Curvature.normalized
 #print axioms ChargeLimit.Curvature.fourth
 #print axioms ChargeLimit.Neutral.slow_price
+#print axioms ChargeLimit.Whitney.node_eq
+#print axioms ChargeLimit.Whitney.down_grad
+#print axioms ChargeLimit.Whitney.block
+#print axioms ChargeLimit.Whitney.halves
+#print axioms ChargeLimit.Whitney.down_up
+#print axioms ChargeLimit.Whitney.curl_up
+#print axioms ChargeLimit.Whitney.lower
+#print axioms ChargeLimit.Whitney.upper
+#print axioms ChargeLimit.Whitney.attained
+#print axioms ChargeLimit.Whitney.normal
+#print axioms ChargeLimit.Whitney.pythagoras
+#print axioms ChargeLimit.Whitney.equality
+#print axioms ChargeLimit.Whitney.bounds
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -3983,5 +4009,13 @@ run_cmd do
   checkInput env `ChargeLimit.Curvature.response true
   checkInput env `ChargeLimit.Curvature.full true
   checkInput env `ChargeLimit.Curvature.cost true
+  checkInput env `ChargeLimit.Whitney.down true
+  checkInput env `ChargeLimit.Whitney.up true
+  checkInput env `ChargeLimit.Whitney.curl true
+  checkInput env `ChargeLimit.Whitney.spread true
+  checkInput env `ChargeLimit.Whitney.action true
+  checkInput env `ChargeLimit.Whitney.vertical true
+  checkInput env `ChargeLimit.Whitney.minimizing true
+  checkInput env `ChargeLimit.Whitney.schur true
 
 end ChargeLimitAudit
