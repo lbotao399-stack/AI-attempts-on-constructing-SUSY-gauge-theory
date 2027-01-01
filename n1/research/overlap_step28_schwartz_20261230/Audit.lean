@@ -2480,6 +2480,12 @@ open ChargeLimit.Physical
 #check ChargeLimit.AxialSchur.logarithm
 #check ChargeLimit.AxialSchur.joint
 #check ChargeLimit.AxialSchur.coefficient_limit
+#check ChargeLimit.Brascamp.Grid.Rates.poisson
+#check ChargeLimit.Brascamp.Grid.commute_D
+#check ChargeLimit.Brascamp.Grid.Rates.bochner
+#check ChargeLimit.Brascamp.Grid.Rates.resolvent
+#check ChargeLimit.Brascamp.Grid.Rates.covariance
+#check ChargeLimit.Brascamp.Mesh.connected
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4943,6 +4949,12 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.AxialSchur.logarithm
 #print axioms ChargeLimit.AxialSchur.joint
 #print axioms ChargeLimit.AxialSchur.coefficient_limit
+#print axioms ChargeLimit.Brascamp.Grid.Rates.poisson
+#print axioms ChargeLimit.Brascamp.Grid.commute_D
+#print axioms ChargeLimit.Brascamp.Grid.Rates.bochner
+#print axioms ChargeLimit.Brascamp.Grid.Rates.resolvent
+#print axioms ChargeLimit.Brascamp.Grid.Rates.covariance
+#print axioms ChargeLimit.Brascamp.Mesh.connected
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6061,5 +6073,7 @@ run_cmd do
   checkInput env `ChargeLimit.AxialSchur.logarithm true
   checkInput env `ChargeLimit.AxialSchur.joint true
   checkInput env `ChargeLimit.AxialSchur.coefficient_limit true
+  checkInput env `ChargeLimit.Brascamp.Grid.Rates.bochner true
+  checkInput env `ChargeLimit.Brascamp.Grid.Rates.covariance true
 
 end ChargeLimitAudit

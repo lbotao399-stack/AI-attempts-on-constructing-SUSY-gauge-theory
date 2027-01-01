@@ -223,6 +223,7 @@ import ChargeLimit.ReachWeighted
 import ChargeLimit.ToneStep
 import ChargeLimit.CouplingMeasured
 import ChargeLimit.AliasIntegrated
+import ChargeLimit.BLConnected
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

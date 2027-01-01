@@ -1050,6 +1050,8 @@ INPUTS = (
     "ChargeLimit.AxialSchur.logarithm",
     "ChargeLimit.AxialSchur.joint",
     "ChargeLimit.AxialSchur.coefficient_limit",
+    "ChargeLimit.Brascamp.Grid.Rates.bochner",
+    "ChargeLimit.Brascamp.Grid.Rates.covariance",
 )
 
 
