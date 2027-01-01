@@ -1945,6 +1945,13 @@ open ChargeLimit.Physical
 #check ChargeLimit.Thermal.Model.exact_derivative
 #check ChargeLimit.Thermal.Model.responds
 #check ChargeLimit.Thermal.Responds.reversed
+#check ChargeLimit.Thermal.Model.average_response
+#check ChargeLimit.Thermal.Model.strength
+#check ChargeLimit.Thermal.Model.physical
+#check ChargeLimit.Thermal.Model.clover_read
+#check ChargeLimit.Thermal.Model.physical_read
+#check ChargeLimit.Thermal.Model.spin_read
+#check ChargeLimit.Thermal.Model.spin_row
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3873,6 +3880,13 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Thermal.Model.exact_derivative
 #print axioms ChargeLimit.Thermal.Model.responds
 #print axioms ChargeLimit.Thermal.Responds.reversed
+#print axioms ChargeLimit.Thermal.Model.average_response
+#print axioms ChargeLimit.Thermal.Model.strength
+#print axioms ChargeLimit.Thermal.Model.physical
+#print axioms ChargeLimit.Thermal.Model.clover_read
+#print axioms ChargeLimit.Thermal.Model.physical_read
+#print axioms ChargeLimit.Thermal.Model.spin_read
+#print axioms ChargeLimit.Thermal.Model.spin_row
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4667,5 +4681,6 @@ run_cmd do
   checkInput env `ChargeLimit.Thermal.Model.expansion true
   checkInput env `ChargeLimit.Thermal.Model.coefficient true
   checkInput env `ChargeLimit.Thermal.Model.responds true
+  checkInput env `ChargeLimit.Thermal.Model.spin_row true
 
 end ChargeLimitAudit

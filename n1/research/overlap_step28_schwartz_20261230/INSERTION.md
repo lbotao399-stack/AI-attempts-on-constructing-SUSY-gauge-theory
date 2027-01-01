@@ -1,6 +1,6 @@
 # Integrated response of a color insertion
 
-[Wilson marginal](INTEGRATED.md) · [Tree measure](TREEHAAR.md) · [Proof of concentration](LAPLACE.md) · [Construction](CONSTRUCTION.md) · [Verification](VERIFY.md)
+[Wilson marginal](INTEGRATED.md) · [Clover and spin](CONDITIONAL.md) · [Tree measure](TREEHAAR.md) · [Proof of concentration](LAPLACE.md) · [Construction](CONSTRUCTION.md) · [Verification](VERIFY.md)
 
 ## Result
 

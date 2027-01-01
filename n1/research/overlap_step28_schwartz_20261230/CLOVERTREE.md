@@ -1,6 +1,6 @@
 # The affine quarter on the actual minimizing velocities
 
-[Group paths](TREE.md) · [Equation signs](ADAPTER.md) · [Insertion definitions](CLOVER.md) · [Verification](VERIFY.md) · [Signed force on optimal curves](SCORE.md)
+[Group paths](TREE.md) · [Integrated spin](CONDITIONAL.md) · [Equation signs](ADAPTER.md) · [Insertion definitions](CLOVER.md) · [Verification](VERIFY.md) · [Signed force on optimal curves](SCORE.md)
 
 Keep the coarse path $V$ and fine path $U$ of the [group
 calculation](TREE.md), with $U$ attaining the least quadratic

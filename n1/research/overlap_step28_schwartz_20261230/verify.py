@@ -754,6 +754,7 @@ INPUTS = (
     "ChargeLimit.Thermal.Model.expansion",
     "ChargeLimit.Thermal.Model.coefficient",
     "ChargeLimit.Thermal.Model.responds",
+    "ChargeLimit.Thermal.Model.spin_row",
 )
 
 

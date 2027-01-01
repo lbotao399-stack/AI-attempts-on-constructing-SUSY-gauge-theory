@@ -99,6 +99,8 @@ joint response with the full cutoff denominator and a converging
 fixed-temperature derivative.
 [The linearized clover](CLOVERTREE.md) on every minimizing lift gives
 the affine quarter with a volume-independent second-difference error.
+[The integrated spin row](CONDITIONAL.md) realizes the same response
+for arbitrary linear probes with the actual coarse overlap operator.
 [The actual Wilson force](SCORE.md) on those same lifts gives
 the symmetric Maxwell divergence with a fourth-difference error.
 A nonzero minimizing example distinguishes the two proposed signs.

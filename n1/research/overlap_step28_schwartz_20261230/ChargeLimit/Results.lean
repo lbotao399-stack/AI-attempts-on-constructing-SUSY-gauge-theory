@@ -165,6 +165,7 @@ import ChargeLimit.ThermalLog
 import ChargeLimit.ResponseReversal
 import ChargeLimit.SlideLimit
 import ChargeLimit.ProbeDerivative
+import ChargeLimit.ConditionalSpin
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/
