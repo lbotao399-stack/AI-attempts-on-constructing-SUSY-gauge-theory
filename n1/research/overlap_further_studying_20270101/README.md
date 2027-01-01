@@ -249,6 +249,11 @@ results below serve as inputs.
   physical supercharge on every cut and proves the singular exponents
   of its shell measurements. A rank still has to be measured or forced.
 
+* [Current descent](current-descent.md) uses the fixed-history mass
+  eigenline to exclude a traceless translation current on the selected
+  state. Both gamma traces are nonzero. It fixes the descent on each
+  chiral line relative to its trace and the translation normalization.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
