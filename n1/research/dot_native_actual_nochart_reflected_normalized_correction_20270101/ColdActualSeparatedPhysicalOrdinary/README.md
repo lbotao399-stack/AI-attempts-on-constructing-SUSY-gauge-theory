@@ -1,0 +1,2 @@
+# Exact common physical ordinary local contact
+Actual whole separated source roster of arbitrary local linear and quadratic sigma coefficients (including future signed reflected coefficients) is mapped to exact ordinary lambda with physical pairing C(q,p) contact. Actual physical Gaussian IBP supplied via previous native theorem, exact determinant-one shear and block factor, one fixed nonzero rho from literal negative physical reference orientation. No factorization or physical reflection/continuum claim yet. Native trust0 EXIT0, all eight roots standard three axioms.
