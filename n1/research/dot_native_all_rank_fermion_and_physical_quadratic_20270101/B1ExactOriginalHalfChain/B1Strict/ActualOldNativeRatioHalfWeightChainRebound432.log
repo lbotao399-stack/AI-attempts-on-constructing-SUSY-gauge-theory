@@ -1,0 +1,6 @@
+'XuGap.ActualRatioHalfWeightChain851.halfWeight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRatioHalfWeightChain851.actualHalfWeightEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRatioHalfWeightChain851.actualHalfWeightRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRatioHalfWeightChain851.actualHalfChainRowsBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

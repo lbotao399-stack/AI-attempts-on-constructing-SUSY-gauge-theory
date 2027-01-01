@@ -1,0 +1,12 @@
+ActualPortNativeSeaChargePfAll432.lean:30:109: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualPortNativeSeaChargePfAll432.lean:78:84: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualPortNativeSeaChargePfAll432.lean:103:109: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Paper.actualPortNativePfUnderRank432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativePfOffRank432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeSeaChargePfAll432' depends on axioms: [propext, Classical.choice, Quot.sound]
