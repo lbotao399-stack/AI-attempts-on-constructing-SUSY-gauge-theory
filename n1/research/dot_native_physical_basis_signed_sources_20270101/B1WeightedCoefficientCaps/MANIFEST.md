@@ -1,0 +1,3 @@
+# B1 packet61: exact scalar weighted coefficient removal
+
+Native Lean4.32 trust0 EXIT0 standard3, independent Step05 ACCEPT exact e64d0d4d/logf7e97bd7. For any true same finite coefficient function L and anchors, ρ≥0 and actual weighted row/column bounds B imply corresponding unweighted row/column bounds B because each absolute coefficient times exp(ρ dist) is no smaller. Intended exact literal A.L client; no alternative coefficient fit or physical row population claimed by this leaf. Existing actual packet50 supplies weighted A.L, packet59 uses unweighted actual A.L, direct combined client is still native replaying. No score.

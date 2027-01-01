@@ -1,0 +1,14 @@
+ActualPortEmuSigmaDressing432.lean:53:167: warning: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  simp [h, ̲actualPortEmuUpperSourceLinear432, ̲actualPortEmuUpperSourceSum432,
+  ̲ ̲ ̲ ̲ ̲actualPortEmuHub432, ̲star_mul', ̲actualPortEmuGainReal432, ̲actualPortEmuWindReal432, ̲smul_smul,̵m̵u̵l̵_̵c̵o̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortEmuUpperSourceLinear432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuUpperSourceSum432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuLowerSourceLinear432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuLowerSourceSum432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuSigmaDressing432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuDressingScaleSquare432' depends on axioms: [propext, Classical.choice, Quot.sound]

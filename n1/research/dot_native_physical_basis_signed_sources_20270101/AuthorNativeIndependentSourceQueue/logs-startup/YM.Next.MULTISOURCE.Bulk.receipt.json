@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "YM.Corona.Halo": "1d6b5484d07d9555f61d8e9c08a88e3f558a182744741ac1aef9e97efee1997b",
+    "YM.Next.MULTISOURCE.Packs": "93666a3d22483f72c00604e3bcd6b381d50eaa1c3ae49ba725b75c7ad53a6737",
+    "YM.Shoot.Criteria": "f57c16d7bf8fca25828f20206b47b3a25bb302713e8c3634f3949225f501c3d3"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.Next.MULTISOURCE.Bulk",
+  "objectSHA256": "7257cea0b77a87d6fbad89a7ae02487499a68e0a4e4ef94e89902c3efff86c99",
+  "source": "YM/Next/MULTISOURCE/Bulk.lean",
+  "sourceSHA256": "8190bac140b49e230b54ed9b597c17b6b08a506e95a602d9ecb65c539326f953"
+}

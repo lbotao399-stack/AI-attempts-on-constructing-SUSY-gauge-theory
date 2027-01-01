@@ -1,0 +1,5 @@
+# Actual original retained old A own normalization and normalized massless contact
+Native Lean 4.32 trust0 standard3 exact independently B1 ACCEPT. True actual closed retained tight fundamental face cutoff contains open strict-cut neighborhood of actual identity for ε>0. Actual continuous nonnegative original absolute vacuum weight nonzero at true flat original m0 vacuum; original product Haar open-positive proves strictly positive retained weighted mass. Actual original physical m0 weight equals its abs, gives actual complex denominator nonzero. Prior exact original weighted contact vanishes identically on cutoff, hence actual restricted normalized contact zero. Native Ample and period with positive e retained; no full original cutoff/normalization comparison or magnetic P law statement.
+| Module | Source SHA256 | Object SHA256 | Log SHA256 |
+|---|---|---|---|
+| B7ActualOldNativeRestrictedNormalizedContact432 | 26248cf685e1b8f992b55cfe939ef00e20ab34965d72319adec576fb4865d793 | d67e17b8335f2c0404ad39d547a539f92093a9f5be738a5682e47ceb486d1e3e | ba1769f9f455152d3d66699f879337ea597424220bbcd2ed8a5d0a771545eb6f |

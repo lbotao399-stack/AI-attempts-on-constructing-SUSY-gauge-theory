@@ -1,0 +1,56 @@
+ActualPortEmuDressedSourceLight432.lean:51:58: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  simp only [WithLp.ofLp_sum, ̲Finset.sum_apply, ̲basis_apply,i̵t̵e̵_̵t̵r̵u̵e̵,̵ ̲WithLp.ofLp_smul, ̲Pi.smul_apply,
+      smul_eq_mul, ̲mul_ite, ̲mul_one, ̲mul_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortEmuDressedSourceLight432.lean:62:44: warning: This simp argument is unused:
+  and_self
+
+Hint: Omit it from the simp argument list.
+  simp only [Equiv.refl_apply, ̲Prod.mk.injEq, ̲and_s̵e̵l̵f̵,̵a̵n̵d̵_̵true, ̲eq_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortEmuDressedSourceLight432.lean:60:2: warning: 'change jump _ _ _ _ = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualPortEmuDressedSourceLight432.lean:77:21: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵u̵p̵p̵e̵r̵P̵,̵h̵e̵l̵i̵x̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵]̵[̲u̲p̲p̲e̲r̲P̲,̲ ̲h̲e̲l̲i̲x̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortEmuDressedSourceLight432.lean:89:54: warning: This simp argument is unused:
+  basis_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵E̵m̵u̵H̵u̵b̵4̵3̵2̵,̵b̵a̵s̵i̵s̵_̵a̵p̵p̵l̵y̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵E̵m̵u̵S̵i̵g̵n̵4̵3̵2̵,̵h̵,̵l̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲E̲m̲u̲H̲u̲b̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲E̲m̲u̲S̲i̲g̲n̲4̲3̲2̲,̲ ̲h̲,̲ ̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortEmuDressedSourceLight432.lean:89:87: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [actualPortEmuHub432, ̲basis_apply, ̲actualPortEmuSign432,h̵,̵ ̲l]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortEmuDressedSourceLight432.lean:90:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPortEmuDressedSourceLight432.lean:90:14: warning: 'simp [h, l, actualPortEmuSign432, basis_apply]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Paper.actualPortEmuTint432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuHintExactColor432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuWingMatrix432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuHinge432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuNacKey432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuHintNorm432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuSigmaEndpointExact432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuDressedPathEndpoint432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuWindReal432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuWindSquare432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuGainSquare432' depends on axioms: [propext, Classical.choice, Quot.sound]
