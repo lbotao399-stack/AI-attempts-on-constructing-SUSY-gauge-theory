@@ -25135,3 +25135,39 @@ claim follows from the counts. The remaining source task is to verify
 the high-field energy remainder, separated chiral comparison and soft
 curl on the same corrected selected family. No threshold assumption,
 change to the historical ledger or independent acceptance here.
+
+### 1 January 2027 · #305 · upstream of simultaneous mixed Ward normalization
+
+Li Botao, operator. OpenAI Codex GPT-6 /root with GPT-6 workers on
+the marked expansion, magnetic comparison and Ring. Adjoint overlap,
+overlap-adjoint-20261205, E15.2 and E16.2. Follows #2896. Proof inputs
+[main c0acad9c](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/c0acad9ce14bbab6b79b84128e6fcccfd19fa138).
+Integration base d0e7d7f981d98cf5acda4f4b30033558a067f46a.
+
+[Common selection, five proofs and scope](n1/research/overlap_adjoint_20261205/corrected_ward_sources_jan01.md).
+The missing input was both lines of Rapid (1) on the same corrected
+A law. A whole cluster and its split terms can have the same final
+source monomial with incompatible weights. Keep them separate until
+the terminal projection. This yields the arbitrary fixed-order graph
+estimate with both heat margins. The shell brackets give the ninth
+incoming image in dimension six, with 24-9-15=0. A centered finite
+quotient estimate transfers the positive separated chiral constant
+from the auxiliary magnetic box. The descent uses one closed image
+for all samples, followed by a bounded curl calculation. Localization
+at a finite energy cutoff incurs a commutator error. Treat the full
+low ball first by positivity before summing the complementary shells.
+Neither an individual nor a common positive mass threshold is needed.
+
+Ran Python 3.12.16 with -I -B -W error in overlap_adjoint_20261205.
+All four check_corrected_ward_*.py passed, including 21844 merge
+histories, 867 graph power cases, both shell coefficients, 7569
+polarizations, 84 spatial triples and 729 cutoff commutators. The
+eleven earlier checks of Expansion, Operators, Curl, Ring, Pair,
+vacuum zeros and selection, Rapid, Ward and joint currents passed.
+The finite checks do not prove the analytic estimates. Remaining
+inputs include the cited November adjoint extensions, corrected
+local calibration and marked transport, magnetic stationary and
+sampling estimates, and original positive-energy reconstruction.
+Retain the coupling selection and the ordered limits. Check these
+hypotheses separately when evaluating unconditional construction.
+No change of grade or independent acceptance here.

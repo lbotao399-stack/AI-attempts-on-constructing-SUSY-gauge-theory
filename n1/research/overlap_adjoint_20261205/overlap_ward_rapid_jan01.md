@@ -60,41 +60,29 @@ are as follows.
   countable dense tests, labels and strict rational margins, then
   extending by the stated bounds. Only finitely many rotations per
   arity will be needed.
-* For the soft estimate use [Descent (1)–(9)](../mass_gap_20261227/gap_separated_descent_dec27.md),
-  [Curl locality (1), (9)](../mass_gap_20261227/gap_curl_locality_dec27.md)
-  and [Sector (3)–(7)](../mass_gap_20261227/gap_sector_dec27.md).
-  This includes the short-distance expansion in the spatial energy norm,
-  [Ring, Theorems 1–2](overlap_chiral_ring_relation_dec27.md),
-  the [curl identity](overlap_curl_identity_dec27.md) and the **separated**
-  supersymmetry identities. The nonzero separated chiral pair is material.
-  At the scope of [Pair](../mass_gap_20261227/gap_twisted_pair_dec27.md),
-  [Band](../mass_gap_20261227/gap_twisted_band_dec27.md) and
-  [Functional (7)–(9)](../mass_gap_20261227/gap_periodic_functional_dec27.md),
-  [Nonvanishing §§1–3](../mass_gap_20261227/gap_nonvanishing_dec27.md)
-  gives it before any spectral conclusion. In its notation the auxiliary
-  periodic single-flux comparison uses the physical A normalization.
-  The two errors are
-  $|\xi_P-\xi-m_P(D_r^{\rm av})|\le C r^{9/10}$ and
-  $|D_r^{\rm av}-qY_r|\le C r^{9/10}$ on the finite field space.
-  Since $m_P(qY_r)=0$, one gets
-  $|\xi_P-\xi|\le C(1+\|m_P\|)r^{9/10}$, hence $\xi=\xi_P>0$.
-  The $q$ here acts on separated words. The simple-sector chiral value
-  satisfies $v^2=\xi$ by Ring and Descent. The auxiliary functional
-  never replaces the physical one.
+* For the soft estimate use the [same-family calculation](corrected_ward_sources_jan01.md)
+  added on 1 January 2027 after PR #2896. Its five companion proofs
+  are references to this update. On the selected A boxes, use the
+  [high-order energy expansion](corrected_ward_energy_jan01.md) and
+  [Ring and the curl identity](corrected_ward_ring_jan01.md) before
+  [the magnetic comparison](corrected_ward_nonvanishing_jan01.md).
+  The latter only needs the smooth version of the short-distance bound.
+  The physical centering and the finite quotient estimate there give
+  $|\xi_P-\xi|\le C r^{9/10}$, hence $\xi=\xi_P>0$.
+  [Descent](corrected_ward_descent_jan01.md) uses the spatial graph
+  estimate and gives $v^2=\xi$ on the common set of sectors.
+  [Soft curl §5](corrected_ward_soft_curl_jan01.md) gives both lines
+  of (1) below without assuming a spectral threshold.
 
-In particular this argument does **not** import Nonvanishing (11),
-Sector (2), Uniform, exponential Connected (1), or Taylor coefficients
-of the mean. It also works directly from the soft estimates below and
-the other indicated local inputs without a comparison of chiral pairs.
-The [corrected magnetic source review](../actual_corrected_common_gap_original_antecedents_20261231/magnetic-Pair-Band-Functional-Nonvanishing.md)
-and [operator review](../actual_corrected_common_gap_original_antecedents_20261231/corrected-common-sector-and-Uniform-catalog.md)
-distinguish local implications from re-establishing their hypotheses.
-In particular the full high-source expansion, Ring, Descent and Curl on
-the corrected physical family and its matching to the auxiliary family
-are retained assumptions wherever revalidation is outstanding.
+Use the local lattice estimates, stationary sampling and reconstruction
+hypotheses in [the same-family calculation §1](corrected_ward_sources_jan01.md).
+These stop before removing numerical contacts. The argument uses
+neither a spectral conclusion of the magnetic comparison nor Sector (2),
+Uniform, exponential Connected (1), or Taylor coefficients of the mean.
 
 Fix one good sector and suppress its index $\lambda$ on $H$. Write
-$P_E=1_{[0,E]}(H)$. In the Euclidean conventions of Sector (4) use
+$P_E=1_{[0,E]}(H)$. In the Euclidean conventions of
+[Sector (4)](../mass_gap_20261227/gap_sector_dec27.md) use
 $$
  D_{\alpha\beta\gamma}
  =\Pi\left(\partial_\alpha\Theta_{\beta\gamma}
@@ -111,8 +99,8 @@ opposite polarization. The two polarizations generate both hook
 summands. The opposite curl has the adjoint bounds there. Each charge
 preserves $P_E$ and costs at most $c\sqrt E$ on it, also after a
 transfer cutoff since the charges commute with translations. Thus
-the $o(E^{9/2})$ curl bound and the small-transfer bound of Curl
-locality give Sector (5) for the full tensor. With $B(E)$ the maximum
+the $o(E^{9/2})$ curl bound and the small-transfer bound of
+[Soft curl §§2–5](corrected_ward_soft_curl_jan01.md) give Sector (5) for the full tensor. With $B(E)$ the maximum
 of the norms $\|P_E D_I(0)P_E\|$ over components and adjoints,
 $$
  \frac{B(E)}{E^5}\longrightarrow0,\qquad

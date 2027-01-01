@@ -9,3 +9,5 @@ Follow-up to the explicit E15/E16 inherited common positive threshold audit. Thi
 - [original-all-high-Symmetry-thin-charge-matrix.md](original-all-high-Symmetry-thin-charge-matrix.md): B1 and D01 independently accept actual all-high Symmetry §§1–3.
 - [corrected-common-sector-and-Uniform-catalog.md](corrected-common-sector-and-Uniform-catalog.md): Cold2 independent narrow acceptance §§1–4. Exact conditional common spectral threshold producer, actual named upstream source obligations retained.
 - [direct-identity-contact-alternative.md](direct-identity-contact-alternative.md): B1 narrow accepts mathematical/rubric possibility under actual measured genuine contacts and residual vanishing; no automatic rubric closure.
+
+**Construction update, 1 January 2027.** For the E15.2 and E16.2 applications use the [corrected common selection and five upstream calculations](../overlap_adjoint_20261205/corrected_ward_sources_jan01.md). They stop at the two local estimates in [Rapid (1)](../overlap_adjoint_20261205/overlap_ward_rapid_jan01.md). The earlier spectral continuation and its reviews are separate.

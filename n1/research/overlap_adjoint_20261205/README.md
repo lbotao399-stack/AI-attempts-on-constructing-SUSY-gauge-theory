@@ -9,7 +9,9 @@ For the current E15.2 and E16.2 argument use [Simultaneous Ward normalization](o
 | Step in the construction | Input to use |
 | --- | --- |
 | Original sector products including diagonals | [Sector identities §1](overlap_diagonal_density_charges_dec26.md) before removing numbers |
-| Local soft estimate and all polynomial moments | [Enclosing stress test §§1–3](overlap_ward_rapid_jan01.md) replaces both the exponential estimate and the individual-sector threshold argument |
+| High-order energy expansion, Ring and chiral nonvanishing | [Same-family hypotheses, selection and proofs](corrected_ward_sources_jan01.md) keep the A frame and the A centering even for the magnetic comparison |
+| Local soft estimate | [Descent](corrected_ward_descent_jan01.md) and [Soft curl §§1–5](corrected_ward_soft_curl_jan01.md) give both bounds of Rapid (1) |
+| All polynomial moments | [Enclosing stress test §§1–3](overlap_ward_rapid_jan01.md) uses those bounds without a spectral threshold |
 | Single choice of equations and numbers | [Equations (11)–(16)](overlap_ward_rapid_jan01.md) replace the mean in [Lift (3)](overlap_gap_ward_lift_dec27.md) and supply its band (7) |
 | Mixed measured products | [Equation (17) and §5](overlap_ward_rapid_jan01.md) apply that same prescription to [Joint ordered](overlap_joint_currents_ordered_dec28.md) including its complementary lists |
 
