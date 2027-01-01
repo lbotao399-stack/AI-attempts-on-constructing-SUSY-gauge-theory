@@ -1078,6 +1078,13 @@ INPUTS = (
     "ChargeLimit.BoxLaw.Rate.slow",
     "ChargeLimit.BoxLaw.Rate.damp",
     "ChargeLimit.BoxLaw.Region.stiff_bound",
+    "ChargeLimit.BoxLaw.optimal",
+    "ChargeLimit.BoxLaw.Region.score_covariance",
+    "ChargeLimit.BoxLaw.Valid.smooth",
+    "ChargeLimit.BoxLaw.Valid.second",
+    "ChargeLimit.BoxLaw.Region.identity",
+    "ChargeLimit.BoxLaw.exponential",
+    "ChargeLimit.BoxLaw.summable_rows",
 )
 
 

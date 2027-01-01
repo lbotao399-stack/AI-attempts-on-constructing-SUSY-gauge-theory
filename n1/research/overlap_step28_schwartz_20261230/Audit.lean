@@ -2512,6 +2512,13 @@ open ChargeLimit.Physical
 #check ChargeLimit.BoxLaw.Rate.slow
 #check ChargeLimit.BoxLaw.Rate.damp
 #check ChargeLimit.BoxLaw.Region.stiff_bound
+#check ChargeLimit.BoxLaw.optimal
+#check ChargeLimit.BoxLaw.Region.score_covariance
+#check ChargeLimit.BoxLaw.Valid.smooth
+#check ChargeLimit.BoxLaw.Valid.second
+#check ChargeLimit.BoxLaw.Region.identity
+#check ChargeLimit.BoxLaw.exponential
+#check ChargeLimit.BoxLaw.summable_rows
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5007,6 +5014,13 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.BoxLaw.Rate.slow
 #print axioms ChargeLimit.BoxLaw.Rate.damp
 #print axioms ChargeLimit.BoxLaw.Region.stiff_bound
+#print axioms ChargeLimit.BoxLaw.optimal
+#print axioms ChargeLimit.BoxLaw.Region.score_covariance
+#print axioms ChargeLimit.BoxLaw.Valid.smooth
+#print axioms ChargeLimit.BoxLaw.Valid.second
+#print axioms ChargeLimit.BoxLaw.Region.identity
+#print axioms ChargeLimit.BoxLaw.exponential
+#print axioms ChargeLimit.BoxLaw.summable_rows
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6156,5 +6170,12 @@ run_cmd do
   checkInput env `ChargeLimit.BoxLaw.Rate.slow true
   checkInput env `ChargeLimit.BoxLaw.Rate.damp true
   checkInput env `ChargeLimit.BoxLaw.Region.stiff_bound true
+  checkInput env `ChargeLimit.BoxLaw.optimal true
+  checkInput env `ChargeLimit.BoxLaw.Region.score_covariance true
+  checkInput env `ChargeLimit.BoxLaw.Valid.smooth true
+  checkInput env `ChargeLimit.BoxLaw.Valid.second true
+  checkInput env `ChargeLimit.BoxLaw.Region.identity true
+  checkInput env `ChargeLimit.BoxLaw.exponential true
+  checkInput env `ChargeLimit.BoxLaw.summable_rows true
 
 end ChargeLimitAudit
