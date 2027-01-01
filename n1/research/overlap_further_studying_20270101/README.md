@@ -150,6 +150,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [One fine gauge](root-gauge.md) removes all polynomial gradients simultaneously and proves the short single-insertion gauge bounds through the last available derivative. [Radial and weight checks](test_np_root_gauge.py) include negative displacements.
 
+* [Deleting default tests](deleted-tests.md) gives one bounded prescription for every term with the raw column, independent incoming projector and aligned compatible compression. It records the real data determining the local integral. [SU(2) checks](test_np_deleted_tests.py) include a change on a non-tree edge with no change of the tree gauge.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
