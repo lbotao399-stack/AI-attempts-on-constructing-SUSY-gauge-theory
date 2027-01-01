@@ -48,6 +48,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Paired density](paired-density.md) estimates the change in both preparations on a second torus with the A scalar compensation, including the extensive scalar error. [Moving pair](moving-pair.md) compares a retained chiral pair to the original bare pair with a depth-dependent estimate. [Exact arithmetic](paired_bounds.py) and [checks](test_np_paired.py) retain all volume factors.
 
+* [Two-point Ward contacts](two-point-ward.md) gives a local numerical subtraction for both supercurrents and stress with an arbitrary single spectator, without any gap. [Polynomial inverses](ward_pairs.py), [column checks](test_np_ward_pairs.py) and [signed-axis ranks](test_np_stress_axes.py) include both divergence constraints. [Sector jets](sector-jets.md) supplies one all-arity subtraction under separate sector thresholds, without a uniform lower bound or integrable inverse threshold.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
