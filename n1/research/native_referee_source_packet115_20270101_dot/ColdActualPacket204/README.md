@@ -1,0 +1,1 @@
+Exact real additive mass μ>−1, centered fraction r=μ/(1+μ), positive a=sqrt(1+μ), b=a^-1 supplies a²(1−r)=1,b²=1−r,ab=1 for the actual PRE affine mass identity. Literal additive quadratic C(D+μI)=(1+μ)[(1−r) C D+r C]. Two strict std3 roots. No physical source/field normalization or whole heat claim here.

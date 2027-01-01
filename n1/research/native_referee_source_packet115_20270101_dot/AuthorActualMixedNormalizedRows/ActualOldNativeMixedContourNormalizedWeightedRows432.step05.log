@@ -1,0 +1,9 @@
+ActualOldNativeMixedContourNormalizedWeightedRows432.lean:60:98: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldNativeMixedContourNormalizedWeightedPoint432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeMixedContourNormalizedWeightedRows432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
