@@ -2441,6 +2441,16 @@ open ChargeLimit.Physical
 #check ChargeLimit.HardStep.error
 #check ChargeLimit.HardStep.measured_log
 #check ChargeLimit.HardStep.measured_limit
+#check ChargeLimit.LocalResponse.moments
+#check ChargeLimit.LocalResponse.exists_core
+#check ChargeLimit.LocalResponse.diagonal
+#check ChargeLimit.LocalResponse.pair_bound
+#check ChargeLimit.LocalResponse.schur
+#check ChargeLimit.LocalResponse.identity
+#check ChargeLimit.LocalResponse.exponential
+#check ChargeLimit.LocalResponse.decay
+#check ChargeLimit.LocalResponse.weighted
+#check ChargeLimit.LocalResponse.row_sum
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4865,6 +4875,16 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.HardStep.error
 #print axioms ChargeLimit.HardStep.measured_log
 #print axioms ChargeLimit.HardStep.measured_limit
+#print axioms ChargeLimit.LocalResponse.moments
+#print axioms ChargeLimit.LocalResponse.exists_core
+#print axioms ChargeLimit.LocalResponse.diagonal
+#print axioms ChargeLimit.LocalResponse.pair_bound
+#print axioms ChargeLimit.LocalResponse.schur
+#print axioms ChargeLimit.LocalResponse.identity
+#print axioms ChargeLimit.LocalResponse.exponential
+#print axioms ChargeLimit.LocalResponse.decay
+#print axioms ChargeLimit.LocalResponse.weighted
+#print axioms ChargeLimit.LocalResponse.row_sum
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5966,5 +5986,8 @@ run_cmd do
   checkInput env `ChargeLimit.HardStep.identity true
   checkInput env `ChargeLimit.HardStep.limit true
   checkInput env `ChargeLimit.HardStep.measured_limit true
+  checkInput env `ChargeLimit.LocalResponse.identity true
+  checkInput env `ChargeLimit.LocalResponse.exponential true
+  checkInput env `ChargeLimit.LocalResponse.weighted true
 
 end ChargeLimitAudit

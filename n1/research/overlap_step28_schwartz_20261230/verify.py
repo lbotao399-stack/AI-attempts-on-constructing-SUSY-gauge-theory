@@ -1033,6 +1033,9 @@ INPUTS = (
     "ChargeLimit.HardStep.identity",
     "ChargeLimit.HardStep.limit",
     "ChargeLimit.HardStep.measured_limit",
+    "ChargeLimit.LocalResponse.identity",
+    "ChargeLimit.LocalResponse.exponential",
+    "ChargeLimit.LocalResponse.weighted",
 )
 
 

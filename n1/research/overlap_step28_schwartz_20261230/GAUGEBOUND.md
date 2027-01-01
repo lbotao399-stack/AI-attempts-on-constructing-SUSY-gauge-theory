@@ -49,7 +49,7 @@ includes the cutoff shift. The parallelogram identity and polarization
 applied to $\|B\|_2 A$ and $\|A\|_2 B$ give the mixed estimate with the
 same constant. Zero velocities are handled directly.
 
-This controls the family of gauge coefficients. The proof gives
-neither a uniform remainder for extracting them at finite $\beta$
-nor a bound on the massless Pfaffian contribution. It does not
-assert convergence as $N\to\infty$.
+See [local response](LOCALRESPONSE.md) for the stronger exponential
+entry estimate, [the uniform massless jet](MASSLESSJET.md) for the
+matter contribution and [joint matching](MATCHING.md) for the
+remainder at finite $\beta$.
