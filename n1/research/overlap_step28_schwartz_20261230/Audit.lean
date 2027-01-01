@@ -2549,6 +2549,14 @@ open ChargeLimit.Physical
 #check ChargeLimit.BoxLaw.logarithm
 #check ChargeLimit.BoxLaw.Readings.joint
 #check ChargeLimit.BoxLaw.Readings.at_log
+#check ChargeLimit.BoxLaw.Region.half
+#check ChargeLimit.BoxLaw.Region.radial
+#check ChargeLimit.BoxLaw.Controlled.poincare
+#check ChargeLimit.BoxLaw.Controlled.twice
+#check ChargeLimit.BoxLaw.Controlled.moment
+#check ChargeLimit.BoxLaw.Controlled.cover_bound
+#check ChargeLimit.BoxLaw.fourth_cover
+#check ChargeLimit.BoxLaw.fourth_moment
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5081,6 +5089,14 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.BoxLaw.logarithm
 #print axioms ChargeLimit.BoxLaw.Readings.joint
 #print axioms ChargeLimit.BoxLaw.Readings.at_log
+#print axioms ChargeLimit.BoxLaw.Region.half
+#print axioms ChargeLimit.BoxLaw.Region.radial
+#print axioms ChargeLimit.BoxLaw.Controlled.poincare
+#print axioms ChargeLimit.BoxLaw.Controlled.twice
+#print axioms ChargeLimit.BoxLaw.Controlled.moment
+#print axioms ChargeLimit.BoxLaw.Controlled.cover_bound
+#print axioms ChargeLimit.BoxLaw.fourth_cover
+#print axioms ChargeLimit.BoxLaw.fourth_moment
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6262,5 +6278,13 @@ run_cmd do
   checkInput env `ChargeLimit.BoxLaw.logarithm true
   checkInput env `ChargeLimit.BoxLaw.Readings.joint true
   checkInput env `ChargeLimit.BoxLaw.Readings.at_log true
+  checkInput env `ChargeLimit.BoxLaw.Region.half true
+  checkInput env `ChargeLimit.BoxLaw.Region.radial true
+  checkInput env `ChargeLimit.BoxLaw.Controlled.poincare true
+  checkInput env `ChargeLimit.BoxLaw.Controlled.twice true
+  checkInput env `ChargeLimit.BoxLaw.Controlled.moment true
+  checkInput env `ChargeLimit.BoxLaw.Controlled.cover_bound true
+  checkInput env `ChargeLimit.BoxLaw.fourth_cover true
+  checkInput env `ChargeLimit.BoxLaw.fourth_moment true
 
 end ChargeLimitAudit

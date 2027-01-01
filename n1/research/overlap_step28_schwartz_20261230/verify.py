@@ -1110,6 +1110,14 @@ INPUTS = (
     "ChargeLimit.BoxLaw.logarithm",
     "ChargeLimit.BoxLaw.Readings.joint",
     "ChargeLimit.BoxLaw.Readings.at_log",
+    "ChargeLimit.BoxLaw.Region.half",
+    "ChargeLimit.BoxLaw.Region.radial",
+    "ChargeLimit.BoxLaw.Controlled.poincare",
+    "ChargeLimit.BoxLaw.Controlled.twice",
+    "ChargeLimit.BoxLaw.Controlled.moment",
+    "ChargeLimit.BoxLaw.Controlled.cover_bound",
+    "ChargeLimit.BoxLaw.fourth_cover",
+    "ChargeLimit.BoxLaw.fourth_moment",
 )
 
 
