@@ -1,0 +1,2 @@
+'Paper.actualPortOriginalMarkedRightSupport432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalMarkedPolynomial432' depends on axioms: [propext, Classical.choice, Quot.sound]

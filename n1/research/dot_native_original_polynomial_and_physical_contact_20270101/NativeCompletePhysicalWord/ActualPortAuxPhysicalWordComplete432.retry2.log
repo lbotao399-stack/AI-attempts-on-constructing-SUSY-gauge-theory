@@ -1,0 +1,2 @@
+'Paper.actualPortAuxPhysicalIBPComplete432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxPhysicalWordComplete432' depends on axioms: [propext, Classical.choice, Quot.sound]
