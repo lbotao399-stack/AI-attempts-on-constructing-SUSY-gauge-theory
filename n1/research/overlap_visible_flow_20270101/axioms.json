@@ -1,0 +1,682 @@
+{
+  "VisibleFlow.Agree.build": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Agree.coefficient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Agree.five": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Agree.full": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Agree.lead": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Agree.lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Agree.rest": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Agree.step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Agree.truncate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Agree.works": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Checked.exterior": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Checked.supply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Entries.blocks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Entries.fit_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Entries.fit_same": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Entries.pivot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Entries.response": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Entries.span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Entries.subtract": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Equivalent.inverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Equivalent.ref": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Equivalent.up": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Measured.supplied": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Seen.difference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Seen.list": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Seen.point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Seen.rotate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Seen.shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Seen.symm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Seen.trans": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.Seen.turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.act_four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.admit_old": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.agrees": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.aligned": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.at_cross": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.at_eight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.at_six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.at_start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.average_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.bare_pass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.before_eight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.block8": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.build_same": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.charged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.chart_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.checked_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.complete_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.complete_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.component": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.counter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.cycle_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.cycle_four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.detect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.different": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.down_spin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.earlier": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.eight_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.eliminate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.enough": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.evaluate_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.exact_seed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.fails": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.first_mass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.fourth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.from_good": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.high_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.install_same": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.inverse8": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.layer_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.lower_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.matrix_spin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.measured_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.missed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.nilpotent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.norm_changed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.normalized_build": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.normalized_lead": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.normalized_rest": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.normalized_works": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.not_symmetric": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.observe": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.of_regular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.old": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.only_fit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.origin_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.own": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.pass_span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.pass_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.pick": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.preserve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.previous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.recorded_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.reflects.agree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.reflects.original": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.reflects.works": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.reflects_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.reflects_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.regular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.representative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.representatives": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.residual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.retained": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.rotation_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.route": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.same_match": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.same_rotation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.same_seed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.sample_cycle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.sample_split": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.seen_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.short_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.sign6": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.sign8": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.signed_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.single_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.single_spin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.solve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.span_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.spin_four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.split_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.start_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.symmetry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.transport": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.unchanged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.unchanged_columns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.unchanged_matrix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.upper_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.works_changed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.works_eight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.works_same": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.works_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.wrong8": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "VisibleFlow.wrong_block": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
