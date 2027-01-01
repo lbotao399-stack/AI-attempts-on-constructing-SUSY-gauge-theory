@@ -219,6 +219,11 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
   [Checks](test_np_plane_tests.py) include the two spectral
   inequalities and the Fourier cancellation.
 
+* [Physical brackets](physical-brackets.md) proves the local
+  anticommutators on all separated cuts from the mass tests,
+  the plane identities and Jacobi. [Rank checks](test_np_physical_brackets.py)
+  include the additional signed-rotation coupling.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
