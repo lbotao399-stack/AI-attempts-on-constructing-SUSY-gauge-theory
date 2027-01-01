@@ -1,0 +1,59 @@
+ActualPortOrientedSeaPf432.lean:44:19: warning: This simp argument is unused:
+  WithLp.ofLp_smul
+
+Hint: Omit it from the simp argument list.
+  simp [basisKet,̵W̵i̵t̵h̵L̵p̵.̵o̵f̵L̵p̵_̵s̵m̵u̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortOrientedSeaPf432.lean:48:19: warning: This simp argument is unused:
+  WithLp.ofLp_smul
+
+Hint: Omit it from the simp argument list.
+  simp [̵b̵a̵s̵i̵s̵K̵e̵t̵,̵W̵i̵t̵h̵L̵p̵.̵o̵f̵L̵p̵_̵s̵m̵u̵l̵,̵h̵,̵N̵e̵.̵s̵y̵m̵m̵[̲b̲a̲s̲i̲s̲K̲e̲t̲,̲ ̲h̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortOrientedSeaPf432.lean:48:38: warning: This simp argument is unused:
+  Ne.symm h
+
+Hint: Omit it from the simp argument list.
+  simp [̵b̵a̵s̵i̵s̵K̵e̵t̵,̵W̵i̵t̵h̵L̵p̵.̵o̵f̵L̵p̵_̵s̵m̵u̵l̵,̵h̵,̵N̵e̵.̵s̵y̵m̵m̵[̲b̲a̲s̲i̲s̲K̲e̲t̲,̲ ̲W̲i̲t̲h̲L̲p̲.̲o̲f̲L̲p̲_̲s̲m̲u̲l̲,̲ h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortOrientedSeaPf432.lean:61:14: warning: This simp argument is unused:
+  pf
+
+Hint: Omit it from the simp argument list.
+  simp [G, ̲z,p̵f̵,̵ ̲act_smul, ̲WithLp.ofLp_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortOrientedSeaPf432.lean:61:17: warning: This simp argument is unused:
+  act_smul
+
+Hint: Omit it from the simp argument list.
+  simp [̵G̵,̵z̵,̵p̵f̵,̵a̵c̵t̵_̵s̵m̵u̵l̵,̵W̵i̵t̵h̵L̵p̵.̵o̵f̵L̵p̵_̵s̵m̵u̵l̵]̵[̲G̲,̲ ̲z̲,̲ ̲p̲f̲,̲ ̲W̲i̲t̲h̲L̲p̲.̲o̲f̲L̲p̲_̲s̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortOrientedSeaPf432.lean:61:26: warning: This simp argument is unused:
+  WithLp.ofLp_smul
+
+Hint: Omit it from the simp argument list.
+  simp [̵G̵,̵z̵,̵p̵f̵,̵a̵c̵t̵_̵s̵m̵u̵l̵,̵W̵i̵t̵h̵L̵p̵.̵o̵f̵L̵p̵_̵s̵m̵u̵l̵]̵[̲G̲,̲ ̲z̲,̲ ̲p̲f̲,̲ ̲a̲c̲t̲_̲s̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortOrientedSeaPf432.lean:66:17: warning: This simp argument is unused:
+  act_smul
+
+Hint: Omit it from the simp argument list.
+  simp [̵G̵,̵z̵,̵p̵f̵,̵a̵c̵t̵_̵s̵m̵u̵l̵,̵W̵i̵t̵h̵L̵p̵.̵o̵f̵L̵p̵_̵s̵m̵u̵l̵]̵[̲G̲,̲ ̲z̲,̲ ̲p̲f̲,̲ ̲W̲i̲t̲h̲L̲p̲.̲o̲f̲L̲p̲_̲s̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortOrientedSeaPf432.lean:66:26: warning: This simp argument is unused:
+  WithLp.ofLp_smul
+
+Hint: Omit it from the simp argument list.
+  simp [̵G̵,̵z̵,̵p̵f̵,̵a̵c̵t̵_̵s̵m̵u̵l̵,̵W̵i̵t̵h̵L̵p̵.̵o̵f̵L̵p̵_̵s̵m̵u̵l̵]̵[̲G̲,̲ ̲z̲,̲ ̲p̲f̲,̲ ̲a̲c̲t̲_̲s̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortPairPolyAdd432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOrientedPfCross432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOrientedPfSea432' depends on axioms: [propext, Classical.choice, Quot.sound]

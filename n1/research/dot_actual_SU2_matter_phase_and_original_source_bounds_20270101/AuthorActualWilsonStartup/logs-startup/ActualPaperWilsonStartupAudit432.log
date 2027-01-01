@@ -1,0 +1,8 @@
+'YM.WilsonStartup.residual_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.WilsonStartup.residual_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.WilsonStartup.residual_hess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.WilsonStartup.Start.ink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.WilsonStartup.Start.evaluates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.WilsonStartup.Start.digests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.WilsonStartup.Timing.afford' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.WilsonStartup.Timing.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
