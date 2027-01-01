@@ -1,0 +1,1 @@
+Native strict 4.32 `--trust=0 -j1` PASS, standard3, exact5b4171e7/logbad9542b. B1 independent ACCEPT: same actual admitted adjacent history A0 uniform positive width, η=w/2, centered residue, axes=[] and literal physical coefficient. True original exponential bound + four-axis geometric mass gives absolute summability. No Fourier inversion or physical stationarity yet.

@@ -1,0 +1,3 @@
+'Paper.actualPortEmuColorUndo432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuMatterColorUndo432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuConjugateMatterColorUndo432' depends on axioms: [propext, Classical.choice, Quot.sound]
