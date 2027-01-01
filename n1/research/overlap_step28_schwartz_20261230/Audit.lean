@@ -2583,6 +2583,11 @@ open ChargeLimit.Physical
 #check ChargeLimit.BoxLaw.cubic_section
 #check ChargeLimit.BoxLaw.quartic_section
 #check ChargeLimit.BoxLaw.Expansion.compare
+#check ChargeLimit.BoxLaw.minimum_quartic
+#check ChargeLimit.BoxLaw.Setup.along
+#check ChargeLimit.BoxLaw.Setup.normalized_ball
+#check ChargeLimit.BoxLaw.Setup.rate_control
+#check ChargeLimit.BoxLaw.Setup.slope
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5149,6 +5154,11 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.BoxLaw.cubic_section
 #print axioms ChargeLimit.BoxLaw.quartic_section
 #print axioms ChargeLimit.BoxLaw.Expansion.compare
+#print axioms ChargeLimit.BoxLaw.minimum_quartic
+#print axioms ChargeLimit.BoxLaw.Setup.along
+#print axioms ChargeLimit.BoxLaw.Setup.normalized_ball
+#print axioms ChargeLimit.BoxLaw.Setup.rate_control
+#print axioms ChargeLimit.BoxLaw.Setup.slope
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6364,5 +6374,10 @@ run_cmd do
   checkInput env `ChargeLimit.BoxLaw.cubic_section true
   checkInput env `ChargeLimit.BoxLaw.quartic_section true
   checkInput env `ChargeLimit.BoxLaw.Expansion.compare true
+  checkInput env `ChargeLimit.BoxLaw.minimum_quartic true
+  checkInput env `ChargeLimit.BoxLaw.Setup.along true
+  checkInput env `ChargeLimit.BoxLaw.Setup.normalized_ball true
+  checkInput env `ChargeLimit.BoxLaw.Setup.rate_control true
+  checkInput env `ChargeLimit.BoxLaw.Setup.slope true
 
 end ChargeLimitAudit

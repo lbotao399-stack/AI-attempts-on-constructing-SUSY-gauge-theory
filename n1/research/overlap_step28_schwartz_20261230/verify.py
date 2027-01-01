@@ -1144,6 +1144,11 @@ INPUTS = (
     "ChargeLimit.BoxLaw.cubic_section",
     "ChargeLimit.BoxLaw.quartic_section",
     "ChargeLimit.BoxLaw.Expansion.compare",
+    "ChargeLimit.BoxLaw.minimum_quartic",
+    "ChargeLimit.BoxLaw.Setup.along",
+    "ChargeLimit.BoxLaw.Setup.normalized_ball",
+    "ChargeLimit.BoxLaw.Setup.rate_control",
+    "ChargeLimit.BoxLaw.Setup.slope",
 )
 
 
