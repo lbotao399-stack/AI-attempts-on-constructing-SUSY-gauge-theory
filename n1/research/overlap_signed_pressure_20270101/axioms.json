@@ -1,0 +1,262 @@
+{
+  "SignedPressure.Source.absolute": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.Source.full": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.abs_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.absolute_area": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.absolute_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.absolute_mean": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.absolute_of_full": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.area_small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.below_ticket": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.combine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.common_cap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.depth_area": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.diff_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.diff_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.diff_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.diff_int": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.electric": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.finalAE_of_massless_averaged_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.finalAE_of_massless_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.finalAE_of_open_averaged_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.finalAE_of_open_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.from_five": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.full_of_mean": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.growing": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.inside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.interval_of_massless_averaged_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.interval_of_massless_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.interval_of_open_averaged_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.interval_of_open_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.low_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.lower_panel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.mean_absolute": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.mean_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.mean_of_area": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.mean_of_full": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.negative_mean": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.panel_area": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.positive_mean": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.priced_mean": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.raise_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.ratio_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.remove_padding": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.restore_offsets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.sign_of_energy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.small_negative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.source_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.source_of_original": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.tangent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.test_with_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.ticket_mean": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.unit_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SignedPressure.unpad": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
