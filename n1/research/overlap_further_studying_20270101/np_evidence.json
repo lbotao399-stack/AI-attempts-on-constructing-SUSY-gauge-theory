@@ -38,6 +38,28 @@
         "adaptive-read.md": "178187cdcad6a199bcbbc435bcf412e9b9f075b573343bb8c0d1b522bb3653c1",
         "ward-density.md": "cf067ca9eea2c04dbd160d15aefaba692311fdf945055b4e73c44e8f38444db3"
       }
+    },
+    {
+      "gate": "B2",
+      "result": "Selected four-AP volume limit, vanishing total Ward flux, closed charges and normalized algebra on the common core of all completed smooth local products.",
+      "proofs": {
+        "common-domain.md": "12476fe6a4e0294b60de424be02a5379b6c584d41a9b1f91a960e5ae630b04bb",
+        "physical-brackets.md": "dbece5560155bd71172b419d2be19d2feab55a69ad9dc9a19c3a03c3b9580296",
+        "plane-tests.md": "15995e32feb8cbe51a8679832f79ad69333ef97a49e5b356e3fc5436089a4479",
+        "flux-collapse.md": "88d4b9c7bb807d6074769efe6cabd11adffd5ba639d21375e0da0589727a411c",
+        "thin-frame.md": "7d13e2ec583b47a9403d5469f19d17d43deb1cc1e514776fae3d22322f2bd085",
+        "full-divergence.md": "82497686acff1fbb59268064125747c97834a9070c5de779dcef7f37cdbc699a",
+        "rotation-detectors.md": "3d5bb2d37734c37aa1a94ba8dbab8f57a48736487cb7c1c76c9ed4931df7bcb6",
+        "zero-selection.md": "dbd0d14a86fc617b698bb6d376865e8a8fc685c5f0fb35ee0e6bdabc00a9a7da",
+        "energy-sign.md": "5ba5ac7a0edf03c9bed2be3e19802cbb45eedb4d793e1dfe3753fd03809c3d2d",
+        "mixed-normalization.md": "af31b49b8ae68bb908bee7152691b9b552f7a86279f487e5fa8ace0304edc3a9",
+        "separated-currents.md": "282fd9a0fbb1a9ae35c245e720584983ea30f048080cf6bfef209586427db1f7",
+        "trace-contrast.md": "f304981cf59bf3a002fb70eeb0c23d498ad7913e15dac88b78f30819d9f26279",
+        "magnetic-denominators.md": "0d516cb64292936b19828a08c6b8ade97f2edbf36ea64679730669656681ab66",
+        "volume-currents.md": "cea08e4605258920e4bc1e00e3c5ff468076ad5d8ab701662b0097f07e81b5a5",
+        "reflection-rate.md": "b5aaa97c01a4976397115eb3f4dd440e172c9c2bf1cd6e378215faa0c045c70b",
+        "separated-regularity.md": "98f021129d7c20b3646eaf2a1906de4ca977a2f88f9a11f3f514c60b534ef541"
+      }
     }
   ]
 }

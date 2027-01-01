@@ -4,7 +4,12 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 ## Nonperturbative work
 
-[Physical target and fixed score](np_score.md) · [evidence](np_evidence.json) · [replay](np_score.py). Existing perturbative results below serve as inputs.
+[Physical target and fixed score](np_score.md) · [evidence](np_evidence.json) · [replay](np_score.py). The author assessment is **23/100**, through B2,
+pending independent review. The [domain theorem](common-domain.md)
+and [local brackets](physical-brackets.md) concern the selected
+physical trajectory. Matching the additional filtration and
+computing the lowering entries remain open. Existing perturbative
+results below serve as inputs.
 
 * [Microscopic action](ward-density.md) gives an odd variation of the weighted lattice source polynomial, the contact terms for any number of shells, and an interior first-order representative on each signed sector.
 * [Signed extraction](signed-charge.md) isolates the true single unit in the determinant formula and separates mixing and multiple gauge copies. In the reflected convention the three candidate arrows have nominal sector $-1$.
@@ -223,6 +228,14 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
   anticommutators on all separated cuts from the mass tests,
   the plane identities and Jacobi. [Rank checks](test_np_physical_brackets.py)
   include the additional signed-rotation coupling.
+
+* [Common physical domain](common-domain.md) derives the
+  spectral cone and the normalized algebra of the closed charges,
+  with simultaneous approximation of each completed product and
+  its total flux. [Finite tests](test_np_common_domain.py) check
+  signs, gap order and diagonal exponents. This completes the
+  author's B2 assessment. The total flux leaves the internal
+  distribution of contact terms open.
 
 ## The quantum supercharge
 
