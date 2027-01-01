@@ -7,13 +7,13 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | topic | directories |
 |---|---:|
 | [Adjoint overlap construction: the proof notes](#adjoint-overlap-construction-the-proof-notes) | 1 |
-| [Adjoint overlap construction: supplements and reviews by milestone](#adjoint-overlap-construction-supplements-and-reviews-by-milestone) | 277 |
+| [Adjoint overlap construction: supplements and reviews by milestone](#adjoint-overlap-construction-supplements-and-reviews-by-milestone) | 278 |
 | [Adjoint overlap construction: lemmas for the formal proof](#adjoint-overlap-construction-lemmas-for-the-formal-proof) | 117 |
 | [Mass gap: continuum theorem (H1)](#mass-gap-continuum-theorem-h1) | 95 |
 | [Mass gap: lattice input (U1)](#mass-gap-lattice-input-u1) | 643 |
 | [Wilson-Majorana route](#wilson-majorana-route) | 99 |
 | [Study of published constructions](#study-of-published-constructions) | 27 |
-| [Other](#other) | 139 |
+| [Other](#other) | 138 |
 
 ## Adjoint overlap construction: the proof notes
 
@@ -178,6 +178,7 @@ Limits and actual Hardy sources (D), current and contacts (E), source assays (NP
 | [`dot_native_joint_completion_neutral_quartic_20261231`](dot_native_joint_completion_neutral_quartic_20261231) | 7 | Actual joint completion native replay |  |
 | [`dot_native_marked_reference_and_old_contact_20270101`](dot_native_marked_reference_and_old_contact_20270101) | 45 | Exact physical ordinary marked law and actual restricted index contact |  |
 | [`dot_native_matrix_cfc_marked_correlations_20270101`](dot_native_matrix_cfc_marked_correlations_20270101) | 109 | Actual matrix Haar, ordinary CFC marked correlations, and native graph closure |  |
+| [`dot_native_original_locus_index_two_presigma_20270101`](dot_native_original_locus_index_two_presigma_20270101) | 18 | Actual original Locus, pre-sigma dressed word, and index-two residual |  |
 | [`dot_native_original_marked_and_rooted_ae_integral_20270101`](dot_native_original_marked_and_rooted_ae_integral_20270101) | 46 | Exact original Elys marked receiver and rooted finite integral |  |
 | [`dot_native_original_polynomial_and_physical_contact_20270101`](dot_native_original_polynomial_and_physical_contact_20270101) | 24 | Literal original marked polynomial and complete physical contact word |  |
 | [`dot_native_physical_basis_signed_sources_20270101`](dot_native_physical_basis_signed_sources_20270101) | 130 | Exact physical basis, native marked sources, and signed local estimates |  |
@@ -1433,7 +1434,6 @@ Reproduction and audit of the October and November 2026 manuscripts of OpenAI.
 | [`target_actual_board_20261231`](target_actual_board_20261231) | 11 | Step 16. Exact torus shift/reflection covariance, actual-board carrier, and centered-grid atlas bridge |  |
 | [`target_auxiliary_positive_20261231`](target_auxiliary_positive_20261231) | 33 | Step 5 in Lean: prove `TargetReconstruction.AuxiliaryPositive` (all 8/8 `#2440` statements) |  |
 | [`target_bare_clover_20270101`](target_bare_clover_20270101) | 57 | A centered bare reference and its exact finite-lattice comparison |  |
-| [`target_bare_list_20270101`](target_bare_list_20270101) | 7 | The one list with one bare presentation |  |
 | [`target_bare_transport_20270101`](target_bare_transport_20270101) | 36 | One presentation and a marked slot for the bare array |  |
 | [`target_broad_motion_20261231`](target_broad_motion_20261231) | 24 | Broad half-disjoined OS motions and global Spin(4) chart read in Lean 4.32 |  |
 | [`target_broad_os_core_20261231`](target_broad_os_core_20261231) | 18 | Broad OS core, chain-energy bounds, and past-word embedding from periodic smeared correlations |  |

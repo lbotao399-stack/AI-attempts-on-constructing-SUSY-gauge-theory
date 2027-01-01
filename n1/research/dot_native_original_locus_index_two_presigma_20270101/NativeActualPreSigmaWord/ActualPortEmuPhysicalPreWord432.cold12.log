@@ -1,0 +1,6 @@
+'Paper.actualPortEmuPreFieldScaleEq432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuPreFieldScaleNonzero432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalPreDressedGenScale432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalPreDressedLocalField432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuPhysicalPreMixedField432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuPhysicalPreWholeWord432' depends on axioms: [propext, Classical.choice, Quot.sound]
