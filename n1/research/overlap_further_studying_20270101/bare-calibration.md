@@ -63,7 +63,7 @@ weight correction does not act a second time on $G$.
 Write, on either scheme without its label,
 \[
  K_{i,t}=\frac{\beta_i}{\beta_t}\prod_{i\le s<t}d_s,\qquad
- \mathcal C_i=\frac{a_i^3\beta_i}{h_i^2 K_{i,N}}.
+ \mathcal C_i=\frac{a_i^3\beta_i}{h_i^2 K_{i,N}}\frac{\mathsf b}{\beta_N}.
 \]
 Here $i$ is now a **level**. The field of reference $i$ uses
 the corresponding tail of $G$. For $i=0$ its pure insertion
@@ -72,7 +72,12 @@ at cutoff is exactly
        a Z\sum_o f(ao)m_\pm(o)=\mathcal C_0 B_{\pm,N}(f).          \tag{2}
 \]
 Indeed $h_N^2\prod\lambda_s=h_0^2\prod d_s$ and
-$\beta_N=\mathsf b$. The same identity holds from any eligible
+$\beta_N=\mathsf b+2\kappa$ by
+[Trajectory (3)](../overlap_adjoint_20261205/overlap_occupied_trajectory_dec24.md)
+and Common (1). The factor $\mathsf b/\beta_N$ distinguishes
+the coefficient in the Wilson exponential from the input to the
+first blocking step after the quadratic collar term is included.
+It is common to both schemes. The same identity holds from any eligible
 level $i$. Equation (2) is a polynomial identity on the
 common mesh with the same external fit. It holds in each
 index sector separately and on an auxiliary law to which we
@@ -130,7 +135,10 @@ $S_x=\exp((\log\log x)^2)$. Tangent (2) gives
      +\frac{(1+\log x)^{1/100}}{n_0}
      +\frac{(1+\log x)^2}{S_x}\right)=:\delta_x .                   \tag{5}
 \]
-Here we used $|\beta_0/x-1|\le(1+\log x)^{-30}/40$.
+Here we used $|\beta_0/x-1|\le(1+\log x)^{-30}/40$
+and absorbed $|\log(\mathsf b/\beta_N)|=O_\kappa(1/x_N)$
+in the first term after the delay. This last correction
+vanishes at fixed reference as the cutoff is removed.
 No estimate of a reflected form at a scale moving with $x$
 is needed. Since $n_0\ge b_0^2$ and $b_0=\lceil(\log x)^2\rceil$,
 $\delta_x=o(1)$ uniformly on the admitted tail. The

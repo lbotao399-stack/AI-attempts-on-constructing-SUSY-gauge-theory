@@ -14,7 +14,8 @@ def scaled(a, m):
 def check(bare, a, widths, seed, fixed):
     n = len(widths)
     h = [Q(7+seed)]*(n+1)
-    beta = [bare-Q(sum(widths[i:]), 9) for i in range(n+1)]
+    collar = Q(2*seed+1, 13)
+    beta = [bare+collar-Q(sum(widths[i:]), 9) for i in range(n+1)]
     steps = []
     for j, width in enumerate(widths):
         if not fixed:
@@ -27,7 +28,7 @@ def check(bare, a, widths, seed, fixed):
         g = [[eye(2)[i][k]-off[i][k] for k in range(2)] for i in range(2)]
         step = scaled(lam/l**3, g)
         steps.append((step, g, l, lam, d))
-    assert beta[-1] == bare
+    assert beta[-1] == bare+collar
     if not fixed:
         assert h[-1] != h[0]
     ref = None
@@ -40,8 +41,10 @@ def check(bare, a, widths, seed, fixed):
             assert raw == g
             assert product(raw, [[1], [1]]) == [[1], [1]]
         ai = a*prod(3**j for j in widths[i:])
-        k = beta[i]/bare * prod(s[-1] for s in steps[i:])
-        c = ai**3 * beta[i]/(h[i]**2*k)
+        k = beta[i]/beta[-1] * prod(s[-1] for s in steps[i:])
+        unshifted = ai**3 * beta[i]/(h[i]**2*k)
+        c = unshifted * (bare/beta[-1])
+        assert c != unshifted
         measured = scaled(a**4/h[-1]**2, product(lift, mix))
         assert measured == scaled(c*a/bare, eye(2))
         assert c == ai**3 * bare / (h[-1]**2 * prod(s[-2] for s in steps[i:]))
