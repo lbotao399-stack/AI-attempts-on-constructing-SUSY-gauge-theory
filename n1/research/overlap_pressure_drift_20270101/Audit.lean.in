@@ -1,0 +1,311 @@
+import PressureDrift.Open
+import PressureDrift.OpenAverage
+import PressureDrift.Massless
+import PressureDrift.MasslessAverage
+import SignedPressure.Massless
+import SignedPressure.MasslessAverage
+import SignedPressure.Open
+import SignedPressure.OpenAverage
+import PressureWindow.Massless
+import PressureWindow.MasslessAverage
+import PressureWindow.Open
+import PressureWindow.OpenAverage
+import SelectedVacua.Exact
+import SelectedVacua.ExactAverage
+import SelectedVacua.Open
+import SelectedVacua.OpenAverage
+import SelectedVacua.BudgetFinal
+import SelectedVacua.Boundary
+import NativeStages.Transfer
+import NativeStages.Massless
+import NativeStages.Open
+import NativeStages.MasslessAverage
+import NativeStages.OpenAverage
+import NativeStages.ExistMassless
+import NativeStages.ExistOpen
+import NativeStages.ExistMasslessAverage
+import NativeStages.ExistOpenAverage
+import NativeStages.ExactOpen
+import NativeStages.ExactZero
+import LatticeOpen.Conditions
+
+/-! Repeat the four #2844 checks and compare the hypotheses with the six new consumers. -/
+
+#conditions
+
+open Lean Elab Command Meta Filter
+open LatticeGap LatticeDag LatticeDag.NameList LatticeDag.Construct
+open NativeWindow NativeStages LatticeDag.FieldNodes
+
+theorem reflectionInput {P : Programme} {op : Selection P.R → Moves} {D : BoundsSplit.Notes P.tr}
+    {X : Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P} (h : StageData P op D X n o) :
+    ∀ d, ∀ᶠ i in atTop, PositiveAt (o.notes D) d i := h.reflectionPositive
+
+theorem generalInput {P : Programme} {op : Selection P.R → Moves} {D : BoundsSplit.Notes P.tr}
+    {X : Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P} (h : StageOpen P op D X n o) :
+    ∃ r s, ∀ d, ∀ᶠ i in atTop, massiveAt D o r d i ∧ zeroAt D o s d i := h.contact
+
+theorem zeroInput {P : Programme} {op : Selection P.R → Moves} {D : BoundsSplit.Notes P.tr}
+    {X : Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P} (h : StageZero P op D X n o) :
+    ∃ s, ∀ d, ∀ᶠ i in atTop, zeroAt D o s d i := h.contactZero
+
+example (w : Observations) (avg : Bool) :
+    Attainable (AtZero IndexRoot.TurnZero) avg w ↔ Attainable (AtZero StageZero) avg w :=
+  NativeStages.massless_iff avg w
+
+example (w : Observations) (avg : Bool) :
+    Attainable IndexRoot.TurnOpen avg w ↔ Attainable StageOpen avg w :=
+  NativeStages.open_iff avg w
+
+run_cmd do
+  let env ← getEnv
+  let patch (t : Expr) := t.replace fun e =>
+    if e.isConstOf ``StageOpen then some (mkConst ``IndexRoot.TurnOpen)
+    else if e.isConstOf ``StageZero then some (mkConst ``IndexRoot.TurnZero)
+    else if e.isConstOf ``StageData then some (mkConst ``IndexRoot.TurnData)
+    else none
+  for (old, new) in [(``IndexRoot.TurnData, ``StageData),
+                     (``IndexRoot.TurnOpen, ``StageOpen),
+                     (``IndexRoot.TurnZero, ``StageZero)] do
+    let fields := getStructureFields env new
+    let rename (f : Name) := if f == `toStageData then `toTurnData else f
+    unless fields.map rename == getStructureFields env old do throwError "different fields in {new}"
+    for f in fields do
+      let a := (← getConstInfo (new ++ f)).type
+      let b := (← getConstInfo (old ++ rename f)).type
+      let changed := [(`reflectionPositive, ``reflectionInput), (`contact, ``generalInput),
+                      (`contactZero, ``zeroInput)]
+      if let some (_, check) := changed.find? (·.1 == f) then
+        unless a == (← getConstInfo check).type && patch a != b do
+          throwError "unexpected change at {new} {f}"
+        logInfo m!"replaced {new} {f}"
+      else
+        unless patch a == b do throwError "projection mismatch at {new} {f}"
+        logInfo m!"retained {new} {f}"
+  for (new, build, old) in [
+      (``NativeStages.final_of_massless_stages, ``NativeStages.existence_of_massless_stages,
+       ``IndexRoot.final_of_massless_index),
+      (``NativeStages.final_of_open_stages, ``NativeStages.existence_of_open_stages,
+       ``IndexRoot.final_of_open_index),
+      (``NativeStages.final_of_massless_averaged_stages, ``NativeStages.existence_of_massless_averaged_stages,
+       ``IndexRoot.final_of_massless_averaged_index),
+      (``NativeStages.final_of_open_averaged_stages, ``NativeStages.existence_of_open_averaged_stages,
+       ``IndexRoot.final_of_open_averaged_index)] do
+    let a := (← getConstInfo new).type
+    let b := (← getConstInfo old).type
+    let c := (← getConstInfo build).type
+    let h := c.replace fun e => if e.isConstOf ``LatticeGap.Existence then some (mkConst ``LatticeGap.Final) else none
+    unless a != b && patch a == b && h == a && c != a do throwError "outer type mismatch at {new}"
+    logInfo m!"matched {build} {new} {old}"
+
+elab "#previous_leaves" : command => do
+  let env ← getEnv
+  for (thm, groups) in [(``IndexRoot.final_of_open_index, [("family", ``PressureRatio.PressureFive), ("programme", ``IndexRoot.TurnOpen)]),
+      (``IndexRoot.final_of_massless_index, [("", ``PressureRatio.PressureFive), ("massless", ``IndexRoot.TurnZero)])] do
+    let type := (← getConstInfo thm).type
+    let last ← liftTermElabM (forallTelescope type fun _ t => return t.isConstOf ``LatticeGap.Final)
+    unless last do throwError "the conclusion of {thm} is not LatticeGap.Final"
+    for (group, s) in groups do
+      unless type.getUsedConstants.contains s do throwError "{s} is not a hypothesis of {thm}"
+      unless group.isEmpty do
+        let record := if s == ``PressureRatio.PressureFive then ``PressureRatio.FiveAt else s
+        for f in getStructureFieldsFlattened env record (includeSubobjectFields := false) do logInfo m!"previous {group} {f}"
+  if (← getConstInfo ``IndexRoot.final_of_massless_index).type.getUsedConstants.any fun c => c == ``IndexRoot.TurnOpen || c == ``LatticeOpen.OpenLeaves || c == ``LatticeDag.Ordered.MassComparisonO || c == ``LatticeDag.Ordered.Contact then
+    throwError "final_of_massless_index mentions a leaf about positive mass"
+
+#previous_leaves
+
+elab "#current_leaves" : command => do
+  let env ← getEnv
+  for (thm, groups) in [(``NativeStages.final_of_open_stages, [("family", ``PressureRatio.PressureFive), ("programme", ``NativeStages.StageOpen)]),
+      (``NativeStages.final_of_massless_stages, [("", ``PressureRatio.PressureFive), ("massless", ``NativeStages.StageZero)])] do
+    let type := (← getConstInfo thm).type
+    let last ← liftTermElabM (forallTelescope type fun _ t => return t.isConstOf ``LatticeGap.Final)
+    unless last do throwError "the conclusion of {thm} is not LatticeGap.Final"
+    for (group, s) in groups do
+      unless type.getUsedConstants.contains s do throwError "{s} is not a hypothesis of {thm}"
+      unless group.isEmpty do
+        let record := if s == ``PressureRatio.PressureFive then ``PressureRatio.FiveAt else s
+        for f in getStructureFieldsFlattened env record (includeSubobjectFields := false) do logInfo m!"current {group} {f}"
+  if (← getConstInfo ``NativeStages.final_of_massless_stages).type.getUsedConstants.any fun c => c == ``NativeStages.StageOpen || c == ``LatticeOpen.OpenLeaves || c == ``LatticeDag.Ordered.MassComparisonO || c == ``LatticeDag.Ordered.Contact then
+    throwError "final_of_massless_stages mentions a leaf about positive mass"
+
+#current_leaves
+
+elab "#selection_conditions" : command => do
+  let env ← getEnv
+  let skip : List Name := [``LatticeGap.Final, ``NativeStages.StageZero, ``NativeStages.StageOpen, ``NativeStages.StageData, ``PressureRatio.PressureFive, ``IndexRoot.TurnData, ``IndexRoot.TurnOpen, ``IndexRoot.TurnZero, ``LatticeOpen.OpenLeaves, ``LatticeOpen.MasslessLeaves, ``LatticeOpen.CommonLeaves,
+    ``LatticeDag.Energy.Choice, ``LatticeGap.Selection, ``LatticeGap.Mixture]
+  let own (c : Name) : Bool := [`NativeStages, `IndexRoot, `FrameRotations, `ChiralAlignment, `AxialCurrent, `TraceSpin, `MassScalar, `ChargedWave, `SparseRunning, `PressureRatio, `VacuumShare, `TrialShift, `RealSlopes, `FirstPeriod, `MagneticVacuum, `SlopeSelection, `PeriodicTests, `FixedWords, `LatticeGap, `LatticeDag, `LatticeOpen, `XuGap, `GoT, `Recon].contains c.getRoot && !skip.contains c
+  for (category, thm) in [
+      ("plain_zero", ``IndexRoot.final_of_massless_index),
+      ("reduced_zero", ``NativeStages.final_of_massless_stages),
+      ("plain_open", ``IndexRoot.final_of_open_index),
+      ("reduced_open", ``NativeStages.final_of_open_stages),
+      ("old_zero", ``IndexRoot.final_of_massless_averaged_index),
+      ("new_zero", ``NativeStages.final_of_massless_averaged_stages),
+      ("old_open", ``IndexRoot.final_of_open_averaged_index),
+      ("new_open", ``NativeStages.final_of_open_averaged_stages)] do
+    let mut todo : Array Name := #[]
+    let mut names : Array Name := #[]
+    let type := (← getConstInfo thm).type
+    todo := todo ++ type.getUsedConstants
+    -- hypotheses of the theorem that are propositions and no structure, without `rest`, which contains the leaves
+    names := names ++ (← liftTermElabM (forallTelescope type fun xs _ => xs.filterMapM fun x => do
+        let t ← inferType x
+        let plain := match t.getAppFn.constName? with
+          | some s => !isStructure env s
+          | none => true
+        let leaves := t.getUsedConstants.any fun c => c == ``NativeStages.StageZero || c == ``NativeStages.StageOpen || c == ``IndexRoot.TurnOpen || c == ``IndexRoot.TurnZero
+        -- The existential family input is checked and counted with the estimate records above.
+        if plain && !leaves && !t.isAppOf ``PressureRatio.PressureFive && (← isProp t) then return some (`hypothesis ++ (← x.fvarId!.getUserName)) else return none))
+    let mut seen : NameSet := {}
+    while h : 0 < todo.size do
+      let c := todo[todo.size - 1]
+      todo := todo.pop
+      if seen.contains c || !own c then continue
+      seen := seen.insert c
+      let some info := env.find? c | continue
+      if isStructure env c then
+        let ctor := getStructureCtor env c
+        let (found, used) ← liftTermElabM (forallTelescope ctor.type fun xs _ => do
+          let mut found : Array Name := #[]
+          let mut used : Array Name := #[]
+          for x in xs[ctor.numParams:] do
+            let t ← inferType x
+            used := used ++ t.getUsedConstants
+            let nested := match t.getAppFn.constName? with
+              | some s => own s && isStructure env s
+              | none => false
+            if (← isProp t) && !nested then found := found.push (c ++ (← x.fvarId!.getUserName))
+          return (found, used))
+        names := names ++ found
+        todo := todo ++ used
+      else if let .defnInfo d := info then
+        -- types and propositions are unfolded, other functions are not
+        if ← liftTermElabM (forallTelescope info.type fun _ t => return t.isSort) then todo := todo ++ d.value.getUsedConstants
+    for x in (names.map toString).qsort (· < ·) |>.toList.eraseDups do logInfo m!"{category} {x}"
+
+#selection_conditions
+
+example {P : Programme} {B : BoundsSplit.Notes P.tr} {op : Selection P.R → Moves}
+    {X : Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P} :
+    StageZero P op B X n o ↔ OtherData P op B X n o ∧ ZeroTests B o := zero_inputs
+
+example {P : Programme} {B : BoundsSplit.Notes P.tr} {op : Selection P.R → Moves}
+    {X : Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P} :
+    StageOpen P op B X n o ↔ OtherData P op B X n o ∧
+      Ordered.MassComparisonO o.R o.z (o.notes B) ∧ BoundedTests B o := open_inputs
+
+open SelectedVacua
+
+private def matchInputs (a b : Expr) : Bool :=
+  match a, b with
+  | .forallE _ s t i, .forallE _ u v j => s == u && i == j && matchInputs t v
+  | .forallE .., _ => false
+  | _, .forallE .. => false
+  | _, _ => true
+
+run_cmd do
+  for (a,b,z) in [
+      (``NativeStages.final_of_massless_stages,``covered_of_massless_stages,true),
+      (``NativeStages.final_of_massless_averaged_stages,``covered_of_massless_averaged_stages,true),
+      (``NativeStages.final_of_open_stages,``covered_of_open_stages,false),
+      (``NativeStages.final_of_open_averaged_stages,``covered_of_open_averaged_stages,false)] do
+    let s := (← getConstInfo a).type
+    let t := (← getConstInfo b).type
+    unless matchInputs s t do throwError "different inputs at {b}"
+    let good ← liftTermElabM (forallTelescope t fun _ e => pure (e.isAppOf ``SelectedVacua.Covered && e.appArg!.isConstOf (if z then ``Bool.true else ``Bool.false)))
+    unless good do throwError "incorrect mode at {b}"
+    logInfo m!"same inputs for {b} as {a}"
+  for (a,b) in [
+      (``NativeStages.final_of_massless_stages,``final_massless_of_stages),
+      (``NativeStages.final_of_massless_averaged_stages,``final_massless_of_averaged_stages)] do
+    let s := (← getConstInfo a).type
+    let t := (← getConstInfo b).type
+    let h := t.replace fun e =>
+      if e.isConstOf ``LatticeGap.FinalMassless then some (mkConst ``LatticeGap.Final) else none
+    unless h == s && t != s do throwError "massless output mismatch at {b}"
+    logInfo m!"strict output for {b} from {a}"
+
+run_cmd do
+  for (a,b,d,z) in [
+      (``SelectedVacua.covered_of_massless_stages,``PressureWindow.interval_of_massless_stages,
+        ``PressureWindow.finalAE_of_massless_stages,true),
+      (``SelectedVacua.covered_of_massless_averaged_stages,``PressureWindow.interval_of_massless_averaged_stages,
+        ``PressureWindow.finalAE_of_massless_averaged_stages,true),
+      (``SelectedVacua.covered_of_open_stages,``PressureWindow.interval_of_open_stages,
+        ``PressureWindow.finalAE_of_open_stages,false),
+      (``SelectedVacua.covered_of_open_averaged_stages,``PressureWindow.interval_of_open_averaged_stages,
+        ``PressureWindow.finalAE_of_open_averaged_stages,false)] do
+    let changeFloor (e : Expr) := e.replace fun k =>
+      if k.isConstOf ``PressureWindow.FullPressure then some (mkConst ``PressureRatio.PressureFive) else none
+    let s := (← getConstInfo a).type
+    let t := (← getConstInfo b).type
+    let f := (← getConstInfo d).type
+    unless matchInputs s (changeFloor t) && matchInputs t f && changeFloor t != t do
+      throwError "unexpected inputs at {b} or {d}"
+    let good ← liftTermElabM (forallTelescope t fun _ e => pure
+      (e.isAppOf ``PressureWindow.RealInterval && e.appArg!.isConstOf (if z then ``Bool.true else ``Bool.false)))
+    unless good do throwError "incorrect output tag at {b}"
+    let target ← liftTermElabM (forallTelescope f fun _ e => pure (e.isConstOf ``LatticeGap.FinalAE))
+    unless target do throwError "wrong target at {d}"
+    logInfo m!"only pressure floor changed for {b}, paired with {d}"
+
+run_cmd do
+  for (a,b,d,z) in [
+      (``PressureWindow.interval_of_massless_stages,``SignedPressure.interval_of_massless_stages,
+        ``SignedPressure.finalAE_of_massless_stages,true),
+      (``PressureWindow.interval_of_massless_averaged_stages,``SignedPressure.interval_of_massless_averaged_stages,
+        ``SignedPressure.finalAE_of_massless_averaged_stages,true),
+      (``PressureWindow.interval_of_open_stages,``SignedPressure.interval_of_open_stages,
+        ``SignedPressure.finalAE_of_open_stages,false),
+      (``PressureWindow.interval_of_open_averaged_stages,``SignedPressure.interval_of_open_averaged_stages,
+        ``SignedPressure.finalAE_of_open_averaged_stages,false)] do
+    let changeTest (e : Expr) := e.replace fun k =>
+      if k.isConstOf ``SignedPressure.Source then some (mkConst ``PressureWindow.FullPressure) else none
+    let s := (← getConstInfo a).type
+    let t := (← getConstInfo b).type
+    let f := (← getConstInfo d).type
+    unless matchInputs s (changeTest t) && matchInputs t f && changeTest t != t do
+      throwError "unexpected inputs at {b} or {d}"
+    let good ← liftTermElabM (forallTelescope t fun _ e => pure
+      (e.isAppOf ``PressureWindow.RealInterval && e.appArg!.isConstOf (if z then ``Bool.true else ``Bool.false)))
+    unless good do throwError "incorrect output tag at {b}"
+    let target ← liftTermElabM (forallTelescope f fun _ e => pure (e.isConstOf ``LatticeGap.FinalAE))
+    unless target do throwError "wrong target at {d}"
+    logInfo m!"only signed source changed for {b}, paired with {d}"
+
+run_cmd do
+  for (a,b,d,z) in [
+      (``PressureWindow.interval_of_massless_stages,``PressureDrift.interval_of_massless_stages,
+        ``PressureDrift.finalAE_of_massless_stages,true),
+      (``PressureWindow.interval_of_massless_averaged_stages,``PressureDrift.interval_of_massless_averaged_stages,
+        ``PressureDrift.finalAE_of_massless_averaged_stages,true),
+      (``PressureWindow.interval_of_open_stages,``PressureDrift.interval_of_open_stages,
+        ``PressureDrift.finalAE_of_open_stages,false),
+      (``PressureWindow.interval_of_open_averaged_stages,``PressureDrift.interval_of_open_averaged_stages,
+        ``PressureDrift.finalAE_of_open_averaged_stages,false)] do
+    let s := (← getConstInfo a).type
+    let t := (← getConstInfo b).type
+    let f := (← getConstInfo d).type
+    let mut r := s
+    let mut p := t
+    for _ in [:10] do
+      unless r.bindingDomain! == p.bindingDomain! && r.binderInfo == p.binderInfo do
+        throwError "changed shared prefix at {b}"
+      r := r.bindingBody!
+      p := p.bindingBody!
+    unless r.bindingDomain!.isAppOf ``PressureWindow.FullPressure do
+      throwError "expected interval test at {a}"
+    let tail := r.bindingBody!
+    for _ in [:6] do p := p.bindingBody!
+    unless !(tail.hasLooseBVar 0) && !((List.range 6).any p.hasLooseBVar) &&
+        matchInputs (tail.instantiate1 (mkConst ``True)) (p.instantiateRev (Array.replicate 6 (mkConst ``True))) && matchInputs t f do
+      throwError "other inputs at {b} or {d}, isolated={!(tail.hasLooseBVar 0) && !((List.range 6).any p.hasLooseBVar)}, same app={matchInputs t f}"
+    let good ← liftTermElabM (forallTelescope t fun _ e => pure
+      (e.isAppOf ``PressureWindow.RealInterval && e.appArg!.isConstOf (if z then ``Bool.true else ``Bool.false)))
+    unless good do throwError "incorrect output tag at {b}"
+    let target ← liftTermElabM (forallTelescope f fun _ e => pure (e.isConstOf ``LatticeGap.FinalAE))
+    unless target do throwError "wrong target at {d}"
+    logInfo m!"only interval test expanded for {b}, paired with {d}"
