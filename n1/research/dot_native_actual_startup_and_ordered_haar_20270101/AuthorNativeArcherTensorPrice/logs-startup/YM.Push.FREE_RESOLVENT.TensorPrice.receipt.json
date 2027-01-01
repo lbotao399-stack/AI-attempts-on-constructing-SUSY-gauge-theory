@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "YM.Push.FREE_RESOLVENT.JetWindows": "8082f435b5cbe584a6f00faeac8bd72b8687aa32ad0718a68590f1cb68ea6f57"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.Push.FREE_RESOLVENT.TensorPrice",
+  "objectSHA256": "af7812ff14a303eb168a3b3ee493b1bf9260b4342676ddd92c612973edc7d3fd",
+  "source": "YM/Push/FREE_RESOLVENT/TensorPrice.lean",
+  "sourceSHA256": "062fd59d16d4cf685e0eaa2a6c0b9cb023407dce9a690a62d3199237e1b9ffe8"
+}

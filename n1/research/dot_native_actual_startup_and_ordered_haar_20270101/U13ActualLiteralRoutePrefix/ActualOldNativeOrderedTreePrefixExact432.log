@@ -1,0 +1,10 @@
+ActualOldNativeOrderedTreePrefixExact432.lean:56:44: warning: This simp argument is unused:
+  show cs.flatMap (fun i => axisRoute i 0) = [] from ih
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵x̵e̵s̵R̵o̵u̵t̵e̵,̵a̵x̵i̵s̵R̵o̵u̵t̵e̵,̵s̵h̵o̵w̵ ̵c̵s̵.̵f̵l̵a̵t̵M̵a̵p̵ ̵(̵f̵u̵n̵ ̵i̵=̵>̵a̵x̵i̵s̵R̵o̵u̵t̵e̵ ̵i̵ ̵0̵)̵=̵[̵]̵ ̵f̵r̵o̵m̵ ̵i̵h̵]̵[̲a̲x̲e̲s̲R̲o̲u̲t̲e̲,̲ ̲a̲x̲i̲s̲R̲o̲u̲t̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldRawLocalOrderedRoutePrefixExact432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
