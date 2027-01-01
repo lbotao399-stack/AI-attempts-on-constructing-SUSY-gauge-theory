@@ -1,0 +1,52 @@
+ActualPortTargetProperShapeUnitaryEntry432.lean:18:8: warning: This simp argument is unused:
+  mealU
+
+Hint: Omit it from the simp argument list.
+  simp [m̵e̵a̵l̵U̵,̵portX, ̲milU, ̲spinQ, ̲inert, ̲jump_apply, ̲Matrix.kronecker_apply, ̲Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetProperShapeUnitaryEntry432.lean:18:14: warning: This simp argument is unused:
+  portX
+
+Hint: Omit it from the simp argument list.
+  simp [mealU,p̵o̵r̵t̵X̵,̵ ̲milU, ̲spinQ, ̲inert, ̲jump_apply, ̲Matrix.kronecker_apply, ̲Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetProperShapeUnitaryEntry432.lean:18:20: warning: This simp argument is unused:
+  milU
+
+Hint: Omit it from the simp argument list.
+  simp [mealU, ̲portX,m̵i̵l̵U̵,̵ ̲spinQ, ̲inert, ̲jump_apply, ̲Matrix.kronecker_apply, ̲Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetProperShapeUnitaryEntry432.lean:18:25: warning: This simp argument is unused:
+  spinQ
+
+Hint: Omit it from the simp argument list.
+  simp [mealU, ̲portX, ̲milU,s̵p̵ ̲inQ̵,̵i̵n̵ert, ̲jump_apply, ̲Matrix.kronecker_apply, ̲Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetProperShapeUnitaryEntry432.lean:18:48: warning: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵m̵e̵a̵l̵U̵,̵p̵o̵r̵t̵X̵,̵m̵i̵l̵U̵,̵s̵p̵i̵n̵Q̵,̵i̵n̵e̵r̵t̵,̵j̵u̵m̵p̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]̵[̲m̲e̲a̲l̲U̲,̲ ̲p̲o̲r̲t̲X̲,̲ ̲m̲i̲l̲U̲,̲ ̲s̲p̲i̲n̲Q̲,̲ ̲i̲n̲e̲r̲t̲,̲ ̲j̲u̲m̲p̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetProperShapeUnitaryEntry432.lean:37:8: warning: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵s̵m̵u̵l̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵m̵u̵l̵,̵o̵p̵_̵k̵r̵o̵n̵_̵m̵u̵l̵]̵[̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲m̲u̲l̲,̲ ̲o̲p̲_̲k̲r̲o̲n̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetProperShapeUnitaryEntry432.lean:37:24: warning: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵s̵m̵u̵l̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵m̵u̵l̵,̵o̵p̵_̵k̵r̵o̵n̵_̵m̵u̵l̵]̵[̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲s̲m̲u̲l̲,̲ ̲o̲p̲_̲k̲r̲o̲n̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortNativeShapeReindexEntry432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeShapeColorCommute432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeShapeRealCutSimplify432' depends on axioms: [propext, Classical.choice, Quot.sound]
