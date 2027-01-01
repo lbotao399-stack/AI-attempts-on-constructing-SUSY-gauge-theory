@@ -1,0 +1,1 @@
+Native strict Lean4.32 trust0 EXIT0 one std3 root. Exact centered block-diagonal Berezin integral with arbitrary first-copy mark, second copy unmarked, fixed common top orientation. No physical Pf branch, contact map, fitted heat or normalized interacting law.

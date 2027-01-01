@@ -1,0 +1,1 @@
+Both native strict Lean4.32 trust0 EXIT0; three and two named std3 roots. Actual integer both-half plane buffer recurrence under explicit parent radius/read support, fixed chain. Exact Euclidean Schwartz test one-axis shift O(a) from one derivative seminorm. No fitted source bank or interacting marked shift estimate paid. In particular no WordComparison.

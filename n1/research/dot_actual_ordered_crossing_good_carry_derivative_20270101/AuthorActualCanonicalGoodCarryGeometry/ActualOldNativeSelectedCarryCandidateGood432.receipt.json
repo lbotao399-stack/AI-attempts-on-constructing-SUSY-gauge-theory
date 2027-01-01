@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAffineSignedCenteredParent432": "e7fe8889d7390f660386524d43778d96c512f6211b7893c023e2664edf7f2bfb",
+    "ActualOldNativeGoodCarryCandidateReach432": "1dd25f6000380a516648b7a3024bbf7cb22e896c6f79f3b5710fc56c6180bef1",
+    "ActualOldNativeSelectedNoiseSeedClearance432": "f1e2c907ba48319def6f230bd1eda364383f913913e67c10cc68f6a0dc2017e0",
+    "ActualOldNativeSignedCarryGoodFromClearance432": "19f1c838d7a536aebc6d5e3ff8f3f8d14bd2de1a436713a438797c496e1f9325",
+    "ActualPaperSelectedFineSeedClearance432": "41aefcfb102488bb79bd66f1c87e29aecbb9bb33dd51a80adf6f54951e582cd2"
+  },
+  "exit": 0,
+  "logSHA256": "d6baefcc1995272cca7c7ccbe62c588e044e96c5057dfb3afefa8f163fa5ecc2",
+  "module": "ActualOldNativeSelectedCarryCandidateGood432",
+  "objectSHA256": "04007108f88caa028c9fa9cc466a303b6a130baa5e1260786356f82f17abd280",
+  "sourceSHA256": "c158b9b986d6c04e52ab2f7b2a6d4fb7ce7a441b058a10d45491b663f24624f6",
+  "wallSeconds": 40.07541534600023
+}

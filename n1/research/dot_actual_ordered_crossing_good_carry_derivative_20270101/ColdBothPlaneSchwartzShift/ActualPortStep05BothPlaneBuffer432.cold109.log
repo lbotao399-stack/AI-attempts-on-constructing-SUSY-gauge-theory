@@ -1,0 +1,8 @@
+ActualPortStep05BothPlaneBuffer432.lean:35:19: warning: Variable name `y` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Paper.actualPortStep05BothPlaneBuffer432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortStep05BothPlaneBuffers432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortStep05BothPlaneBufferChain432' depends on axioms: [propext, Classical.choice, Quot.sound]

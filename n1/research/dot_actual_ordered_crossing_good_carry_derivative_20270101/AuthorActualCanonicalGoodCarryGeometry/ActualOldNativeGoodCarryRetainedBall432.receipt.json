@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldRegisteredOrdinaryInputCoreUnified432": "cef1b12c3dc100030de738296d5857b47b3346300f6db5fcff39b3a66de8fc4f",
+    "OriginalActualNativeSelectorCut851": "d2562499fe096d3bca43bc340ac8a52c5d201c1bc43954685d4da82db215d63f"
+  },
+  "exit": 0,
+  "logSHA256": "bccae0f0a7396d34f9242b624199569be8779804ed941fa3c9b01f4172b30a76",
+  "module": "ActualOldNativeGoodCarryRetainedBall432",
+  "objectSHA256": "9ecec34c5f87517152707fd4e73bba8da3bc5537c330a5164e1ad983b8a0f96c",
+  "sourceSHA256": "bceac2d746b3ff8de2d17b91b006460376a1e2b5c84120ed0854343403f693c9",
+  "wallSeconds": 7.154612633006764
+}

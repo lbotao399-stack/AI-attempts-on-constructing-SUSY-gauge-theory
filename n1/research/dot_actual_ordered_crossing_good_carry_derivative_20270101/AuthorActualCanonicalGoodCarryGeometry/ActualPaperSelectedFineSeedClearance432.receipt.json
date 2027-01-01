@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAllChannelSupportRadius432": "8585b18fcae0031ae48c5c24acf7ce33a90e954074cbbe4f38a4aefcfdaadf39",
+    "ActualOldNativeSelectedNoiseSeedClearance432": "f1e2c907ba48319def6f230bd1eda364383f913913e67c10cc68f6a0dc2017e0"
+  },
+  "exit": 0,
+  "logSHA256": "a7fc772f961743abddd46b5d29a51c87c48126c8b23e631aa80f736ef748e128",
+  "module": "ActualPaperSelectedFineSeedClearance432",
+  "objectSHA256": "41aefcfb102488bb79bd66f1c87e29aecbb9bb33dd51a80adf6f54951e582cd2",
+  "sourceSHA256": "df5e4cee7096f9ebec51c3b63784784cd52f12ac3250e65f5feb05cdc63e6af7",
+  "wallSeconds": 45.92061001599359
+}

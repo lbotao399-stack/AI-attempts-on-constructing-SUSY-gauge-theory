@@ -1,0 +1,2 @@
+# Step05 packet-resume144
+Native Lean4.32 trust0 EXIT0 standard3; B1 ACCEPTcc2be995/bc967906. One fixed ambient C∞ ψ germ at genuine original flat complete bank, choose small compact norm-difference ball where ψ logs norm≤1. Actual true two-stage named based bank and uniform 48P derivative cap composed via exact local k! C(D48P)^k, arbitrary physical U,n and joint input unit ball. Original selected physical Borel branch equality remains separate.

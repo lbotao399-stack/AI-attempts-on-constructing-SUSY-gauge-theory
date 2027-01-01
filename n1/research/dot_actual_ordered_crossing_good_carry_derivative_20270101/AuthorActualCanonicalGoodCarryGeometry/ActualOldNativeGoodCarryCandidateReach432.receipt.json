@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeGoodCarryCandidates432": "2f29246546c8181a61d9c3f092bc47322e7be21502ca6313b1483d7883aefc59",
+    "ActualOldNativeWeakCutSupport432": "53837ca1ad28eadf4afed2135001c6be8ac7c8539b384b361ed37bcd7d3b425f"
+  },
+  "exit": 0,
+  "logSHA256": "70f668d7fd71afb1385212b49fd7e2991f7c09b67b840dc22b23b0ec8596ecff",
+  "module": "ActualOldNativeGoodCarryCandidateReach432",
+  "objectSHA256": "1dd25f6000380a516648b7a3024bbf7cb22e896c6f79f3b5710fc56c6180bef1",
+  "sourceSHA256": "2c1cd76b975439549d2d52f04e4270dde4a026085ee41edd6063f653d0024826",
+  "wallSeconds": 13.953079243001412
+}

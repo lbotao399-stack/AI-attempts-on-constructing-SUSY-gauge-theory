@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeSignedFineCenter432": "2f0f3d0a126915daedec4893f27135b05a2408c753e4b80938df9e24ae263aad",
+    "ActualOldNativeSignedParentMetric432": "096e1cfc7d61f3378df02ce69c896f9dd33425a8c07448dc0e1539ba020cc385"
+  },
+  "exit": 0,
+  "logSHA256": "a5c241815b864a1b385ef38778febe8f2869e900c142e4ea098b15c8ee03dd08",
+  "module": "ActualOldNativeAffineSignedCenteredParent432",
+  "objectSHA256": "e7fe8889d7390f660386524d43778d96c512f6211b7893c023e2664edf7f2bfb",
+  "sourceSHA256": "2f71b448a54ca92135e739879ba609669d7e0e12b963e1842e5bcf08b43f9cc9",
+  "wallSeconds": 16.907429742001113
+}
