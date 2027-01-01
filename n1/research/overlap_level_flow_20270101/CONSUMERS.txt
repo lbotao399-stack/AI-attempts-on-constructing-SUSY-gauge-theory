@@ -1,0 +1,17 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 4746 inputs from the verified tree plus three pinned IndexRoot modules
+'LevelRoot.FlowData.register' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevelRoot.FlowOpen.register' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevelRoot.FlowZero.register' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevelRoot.final_of_open_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevelRoot.final_of_massless_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevelRoot.final_of_open_averaged_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevelRoot.final_of_massless_averaged_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+application object bc7d5fd9a406d201022befb1c8205dd33f73c54da80c238a855a324025cd6060
+consumer registration 40707
+LevelRoot.final_of_open_flow 99113
+LevelRoot.final_of_massless_flow 99133
+LevelRoot.final_of_open_averaged_flow 99156
+LevelRoot.final_of_massless_averaged_flow 99176
+kernel input 7 roots, 99215 constants
+kernel accepted 7 roots, axioms #[propext, Classical.choice, Quot.sound]
