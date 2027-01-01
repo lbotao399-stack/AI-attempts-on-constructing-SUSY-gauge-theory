@@ -28,6 +28,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Index-zero test](neutral-test.md) gives an increasing lower bound for the chiral square from two positive opposite-mass readings and a second bound from a fixed current measurement. [Rational intervals](neutral_bounds.py) require supplied enclosures of physical limits. [Tests](test_np_neutral.py) use synthetic positive measures.
 
+* [Axial inversion](axial-inversion.md) isolates all lowering entries on each cut with a bounded inverse. [Index response](index-response.md) gives a single-source version using the index outside a ball. [Three readings](three-readings.md) reduces the remaining three lifts through $N=16$ to scalar differences with denominators tending to four under the field hypotheses. Their physical values remain open. See the [matrix](test_np_axial.py) and [response](test_np_response.py) checks.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
