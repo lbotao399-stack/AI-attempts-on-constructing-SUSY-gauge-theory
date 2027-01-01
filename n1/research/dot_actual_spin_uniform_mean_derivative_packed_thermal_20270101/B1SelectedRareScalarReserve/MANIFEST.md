@@ -1,0 +1,2 @@
+# Exact scalar rare linear ratio stage reserve
+Native Lean4.32 trust0 EXIT0 standard3, B7 independent ACCEPT 978c3f6d/log48ae6dfb and a164b211/log32aa3e69. Explicit eventual schedule r>=c s², y<=Cy exp(qs), t in [0,1]. Fixed positive σ,c and nonnegative C. Quadratic-log physical radius dominates growth, exact selected O(t) price sqrt(sqrt(y) C t exp(-σr/25)) eventually<=exp(-σr/100). No original stage registration, independent Gaussian, or uniform before L claim; explicit scalar source inputs.

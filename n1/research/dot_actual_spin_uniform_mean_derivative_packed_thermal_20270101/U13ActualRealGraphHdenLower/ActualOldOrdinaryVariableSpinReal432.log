@@ -1,0 +1,16 @@
+ActualOldOrdinaryVariableSpinReal432.lean:29:60: warning: This simp argument is unused:
+  map_neg
+
+Hint: Omit it from the simp argument list.
+  simp only [map_mul, ̲map_sub, ̲map_natCast, ̲Complex.conj_I,m̵a̵p̵_̵n̵e̵g̵,̵ ̲hq, ̲Pi.neg_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryHistBoxReal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryVariableGraphReal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryVariableHdenRealLower432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
