@@ -1,0 +1,3 @@
+# B1 packet65: exact original Gaussian determinant + sg sign factor
+
+Native Lean4.32 trust0 EXIT0 standard3, independent U13 ACCEPT exact c7f0d649/log19ea59b3. For same A,C,Aflat positive determinants and E=A C−I, actual scalar algebra sqrt det AC and exp-log half yields sg^nActive sqrt det C = (sg^nNonTree /sqrt det Aflat) sg^(-nFrozen) exp(−(logdet A−logdet Aflat)/2+logdet(I+E)/2) under sg>0 and nNonTree=nActive+nFrozen. Sign matches exp(−ΣF) in original §11.3–11.4 and exact signed determinant sum receiver. True actual active/full covariance determinant equality, nonTree/frozen count partition, original Gaussian partition and actual physical Haar value still separate native sources. No new fitted determinant or new law. No score.
