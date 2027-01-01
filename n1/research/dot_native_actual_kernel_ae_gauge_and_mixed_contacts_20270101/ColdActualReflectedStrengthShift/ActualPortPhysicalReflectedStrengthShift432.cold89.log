@@ -1,0 +1,19 @@
+ActualPortPhysicalReflectedStrengthShift432.lean:34:13: warning: This simp argument is unused:
+  inv_inv
+
+Hint: Omit it from the simp argument list.
+  simp only [i̵n̵v̵_̵i̵n̵v̵,̵actualPortNativePauliCoefficientInverse432, ̲actualPortFineBaseStrength432, ̲mul_neg,
+  ̲ ̲ ̲ ̲ ̲Finset.sum_neg_distrib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortPhysicalReflectedStrengthShift432.lean:52:13: warning: This simp argument is unused:
+  inv_inv
+
+Hint: Omit it from the simp argument list.
+  simp only [i̵n̵v̵_̵i̵n̵v̵,̵actualPortNativePauliCoefficientInverse432, ̲actualPortFineBaseStrength432, ̲mul_neg,
+  ̲ ̲ ̲ ̲ ̲Finset.sum_neg_distrib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortPhysicalReflectedStrengthFirstShift432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalReflectedStrengthSecondShift432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalReflectedStrengthSpatial432' depends on axioms: [propext, Classical.choice, Quot.sound]

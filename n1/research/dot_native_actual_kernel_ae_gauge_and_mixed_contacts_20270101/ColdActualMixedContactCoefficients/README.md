@@ -1,0 +1,2 @@
+# Exact actual direct/reflected local coefficient mix and seam
+Actual direct local physical linear/quadratic coefficients, actual reflected Z conjugate row mixing and direct Z row mixing, local AP seam degree (linear sign, quadratic unchanged by true seam square1) all exact. Mixed source depends on same actual U and true signed reflected partner labels; no arbitrary coefficient callback or ordinary whole contact yet. Native trust0 EXIT0 all five standard-three-axiom roots.
