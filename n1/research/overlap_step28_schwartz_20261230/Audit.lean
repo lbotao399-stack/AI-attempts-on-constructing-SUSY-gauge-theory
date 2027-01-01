@@ -2269,6 +2269,24 @@ open ChargeLimit.Physical
 #check ChargeLimit.Saddle.growing
 #check ChargeLimit.Saddle.ray_law
 #check ChargeLimit.Saddle.joint
+#check ChargeLimit.Propagator.frequency_injective
+#check ChargeLimit.Propagator.anti
+#check ChargeLimit.Propagator.gap
+#check ChargeLimit.Propagator.eigen_pos
+#check ChargeLimit.Propagator.inverse_bound
+#check ChargeLimit.Propagator.trace_bound
+#check ChargeLimit.Propagator.moment_bound
+#check ChargeLimit.Propagator.real_part
+#check ChargeLimit.Propagator.star_flat
+#check ChargeLimit.Propagator.gram_action
+#check ChargeLimit.Propagator.orthogonal
+#check ChargeLimit.Propagator.complete
+#check ChargeLimit.Propagator.cancels
+#check ChargeLimit.Propagator.green_action
+#check ChargeLimit.Propagator.diagonal
+#check ChargeLimit.Propagator.row
+#check ChargeLimit.Propagator.col
+#check ChargeLimit.Propagator.uniform
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4521,6 +4539,24 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Saddle.growing
 #print axioms ChargeLimit.Saddle.ray_law
 #print axioms ChargeLimit.Saddle.joint
+#print axioms ChargeLimit.Propagator.frequency_injective
+#print axioms ChargeLimit.Propagator.anti
+#print axioms ChargeLimit.Propagator.gap
+#print axioms ChargeLimit.Propagator.eigen_pos
+#print axioms ChargeLimit.Propagator.inverse_bound
+#print axioms ChargeLimit.Propagator.trace_bound
+#print axioms ChargeLimit.Propagator.moment_bound
+#print axioms ChargeLimit.Propagator.real_part
+#print axioms ChargeLimit.Propagator.star_flat
+#print axioms ChargeLimit.Propagator.gram_action
+#print axioms ChargeLimit.Propagator.orthogonal
+#print axioms ChargeLimit.Propagator.complete
+#print axioms ChargeLimit.Propagator.cancels
+#print axioms ChargeLimit.Propagator.green_action
+#print axioms ChargeLimit.Propagator.diagonal
+#print axioms ChargeLimit.Propagator.row
+#print axioms ChargeLimit.Propagator.col
+#print axioms ChargeLimit.Propagator.uniform
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5553,5 +5589,15 @@ run_cmd do
   checkInput env `ChargeLimit.Saddle.limits true
   checkInput env `ChargeLimit.Saddle.growing true
   checkInput env `ChargeLimit.Saddle.joint true
+  checkInput env `ChargeLimit.Propagator.label true
+
+run_cmd do
+  let env ← getEnv
+  checkInput env `ChargeLimit.Propagator.frequency true
+  checkInput env `ChargeLimit.Propagator.eigen true
+  checkInput env `ChargeLimit.Propagator.moment true
+  checkInput env `ChargeLimit.Propagator.flat true
+  checkInput env `ChargeLimit.Propagator.green true
+  checkInput env `ChargeLimit.Propagator.fourier true
 
 end ChargeLimitAudit

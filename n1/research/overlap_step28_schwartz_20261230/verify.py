@@ -967,6 +967,13 @@ INPUTS = (
     "ChargeLimit.Saddle.limits",
     "ChargeLimit.Saddle.growing",
     "ChargeLimit.Saddle.joint",
+    "ChargeLimit.Propagator.label",
+    "ChargeLimit.Propagator.frequency",
+    "ChargeLimit.Propagator.eigen",
+    "ChargeLimit.Propagator.moment",
+    "ChargeLimit.Propagator.flat",
+    "ChargeLimit.Propagator.green",
+    "ChargeLimit.Propagator.fourier",
 )
 
 
