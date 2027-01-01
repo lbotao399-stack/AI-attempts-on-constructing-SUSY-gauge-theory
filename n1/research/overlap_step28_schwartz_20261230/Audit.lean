@@ -1756,6 +1756,26 @@ open ChargeLimit.Physical
 #check ChargeLimit.Tree.equations
 #check ChargeLimit.Tree.nonvanishing
 #check ChargeLimit.Tree.tree_sign
+#check ChargeLimit.Dispersion.Unitary.quartic
+#check ChargeLimit.Dispersion.Joint.square
+#check ChargeLimit.Dispersion.Joint.action
+#check ChargeLimit.Dispersion.Unitary.scalar_bound
+#check ChargeLimit.Dispersion.Unitary.norm_eq
+#check ChargeLimit.Dispersion.Anti.plane_action
+#check ChargeLimit.Dispersion.antiperiodic
+#check ChargeLimit.Dispersion.even_bound
+#check ChargeLimit.Dispersion.principal
+#check ChargeLimit.Dispersion.odd_centered
+#check ChargeLimit.Dispersion.odd_bound
+#check ChargeLimit.Dispersion.velocity
+#check ChargeLimit.Dispersion.measured
+#check ChargeLimit.Dispersion.discrete
+#check ChargeLimit.Dispersion.channel_limit
+#check ChargeLimit.Dispersion.Anti.spin
+#check ChargeLimit.Dispersion.Anti.force
+#check ChargeLimit.Dispersion.alternating
+#check ChargeLimit.Dispersion.Anti.project
+#check ChargeLimit.Dispersion.equations
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3495,6 +3515,26 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Tree.equations
 #print axioms ChargeLimit.Tree.nonvanishing
 #print axioms ChargeLimit.Tree.tree_sign
+#print axioms ChargeLimit.Dispersion.Unitary.quartic
+#print axioms ChargeLimit.Dispersion.Joint.square
+#print axioms ChargeLimit.Dispersion.Joint.action
+#print axioms ChargeLimit.Dispersion.Unitary.scalar_bound
+#print axioms ChargeLimit.Dispersion.Unitary.norm_eq
+#print axioms ChargeLimit.Dispersion.Anti.plane_action
+#print axioms ChargeLimit.Dispersion.antiperiodic
+#print axioms ChargeLimit.Dispersion.even_bound
+#print axioms ChargeLimit.Dispersion.principal
+#print axioms ChargeLimit.Dispersion.odd_centered
+#print axioms ChargeLimit.Dispersion.odd_bound
+#print axioms ChargeLimit.Dispersion.velocity
+#print axioms ChargeLimit.Dispersion.measured
+#print axioms ChargeLimit.Dispersion.discrete
+#print axioms ChargeLimit.Dispersion.channel_limit
+#print axioms ChargeLimit.Dispersion.Anti.spin
+#print axioms ChargeLimit.Dispersion.Anti.force
+#print axioms ChargeLimit.Dispersion.alternating
+#print axioms ChargeLimit.Dispersion.Anti.project
+#print axioms ChargeLimit.Dispersion.equations
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4184,5 +4224,19 @@ run_cmd do
   checkInput env `ChargeLimit.Tree.response true
   checkInput env `ChargeLimit.Tree.symbol true
   checkInput env `ChargeLimit.Tree.stripeField true
+  checkInput env `ChargeLimit.Dispersion.Anti true
+  checkInput env `ChargeLimit.Dispersion.Joint true
+  checkInput env `ChargeLimit.Dispersion.radius true
+  checkInput env `ChargeLimit.Dispersion.symbol true
+  checkInput env `ChargeLimit.Dispersion.wave true
+  checkInput env `ChargeLimit.Dispersion.phase true
+  checkInput env `ChargeLimit.Dispersion.angle true
+  checkInput env `ChargeLimit.Dispersion.observed true
+  checkInput env `ChargeLimit.Dispersion.probe true
+  checkInput env `ChargeLimit.Dispersion.test true
+  checkInput env `ChargeLimit.Dispersion.record true
+  checkInput env `ChargeLimit.Dispersion.reading true
+  checkInput env `ChargeLimit.Dispersion.output true
+  checkInput env `ChargeLimit.Dispersion.projected true
 
 end ChargeLimitAudit

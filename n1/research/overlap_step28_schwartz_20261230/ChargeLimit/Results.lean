@@ -154,6 +154,7 @@ import ChargeLimit.TreeColor
 import ChargeLimit.TreeWeighted
 import ChargeLimit.LeafBounds
 import ChargeLimit.ScoreStripe
+import ChargeLimit.ModeResponse
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

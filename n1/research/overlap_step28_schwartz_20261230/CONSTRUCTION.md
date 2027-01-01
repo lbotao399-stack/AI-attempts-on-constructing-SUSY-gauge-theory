@@ -80,6 +80,9 @@ the affine quarter with a volume-independent second-difference error.
 [The actual Wilson force](SCORE.md) on those same lifts gives
 the symmetric Maxwell divergence with a fourth-difference error.
 A nonzero minimizing example distinguishes the two proposed signs.
+[The exact overlap mode calculation](DISPERSION.md) includes the
+discrete low-momentum limit and identifies both projected equation
+rows on a common centered product test at finite period.
 [The fine-link estimate](FORCE.md) bounds its undivided density
 derivative, retaining action suppression for distinct failed squares.
 [The centered equations](CENTERED.md) identify the two remaining
