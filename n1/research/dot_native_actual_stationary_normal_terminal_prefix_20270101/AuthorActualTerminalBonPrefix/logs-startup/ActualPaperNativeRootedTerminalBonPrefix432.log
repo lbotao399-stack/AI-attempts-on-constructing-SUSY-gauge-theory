@@ -1,0 +1,5 @@
+'Paper.NativeStartupPrefix432.actualPaperNativeHatStep432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NativeStartupPrefix432.actualPaperNativeHatBefore432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NativeStartupPrefix432.actualPaperNativeRootedTerminalBonPrefix432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
