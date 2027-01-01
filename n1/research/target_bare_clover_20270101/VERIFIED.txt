@@ -1,0 +1,70 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-01T18:51:42+08:00
+Source base b9090bd9b2adb6546cd7c5c822001cecb36c51c7
+One-list statement tree 4fec4146cc4a385c7ce7b3372f98642fab95ab4f
+377 upstream source pins, 377 verified object files
+45 new modules, 1 import and query file, two separate output directories
+217 public theorems, 69 public definitions, 5 abbreviations
+291 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 7d9ea65b9f75ee9fde300d5f250e73d9661aecae99d5f86bd5cf4aae3bb789e4
+9deb6f205fe6b122730d1fe0b6828a761bbf5c0c5e36a0e239ffebc8d5ffe102 MODULES.sha256
+0f7cce1c8dfeda3578ad40725d2f8b9bae2c2535616b44cb689ae2402317f435 declarations.tsv
+b4d779524fc8e287d40ce31daffe98f4be6999900977563684c28bfe0a5fb49d upstream.tsv
+99790b32345791b492de6e0e0e31dd23093a60df5fcfca1d1fe72e19d9ee4132 outputs.sha256
+fe0f76f8f917eff683303037b68556f09bce57fac295b26db590c64aef3cdbb4 upstream-objects.sha256
+a9b7249624243c5de55d1c24a3655b6eb8b8aeebece94c43658715bf4b75280a axioms.json
+6b7adc7f911a4cbfc36399bbe567e387512f1cf237b643ca9d8fa5f0ce073a66 verify.py
+Source rebuild from empty local output, upstream reused
+ok TargetBareClover/Edge 2027-01-01T18:51:46+08:00
+ok TargetBareClover/Face 2027-01-01T18:51:49+08:00
+ok TargetBareClover/Colour 2027-01-01T18:51:53+08:00
+ok TargetBareClover/Coordinate 2027-01-01T18:51:56+08:00
+ok TargetBareClover/Observable 2027-01-01T18:51:59+08:00
+ok TargetBareClover/Clover 2027-01-01T18:52:02+08:00
+ok TargetBareClover/Strength 2027-01-01T18:52:06+08:00
+ok TargetBareClover/Wedge 2027-01-01T18:52:10+08:00
+ok TargetBareClover/Bilinear 2027-01-01T18:52:14+08:00
+ok TargetBareClover/Spin 2027-01-01T18:52:17+08:00
+ok TargetBareClover/Reference 2027-01-01T18:52:22+08:00
+ok TargetBareClover/Fine 2027-01-01T18:52:25+08:00
+ok TargetBareClover/Forward 2027-01-01T18:52:28+08:00
+ok TargetBareClover/Pulse 2027-01-01T18:52:31+08:00
+ok TargetBareClover/Support 2027-01-01T18:52:35+08:00
+ok TargetBareClover/Coefficients 2027-01-01T18:52:38+08:00
+ok TargetBareClover/Tests 2027-01-01T18:52:42+08:00
+ok TargetBareClover/Selective 2027-01-01T18:52:45+08:00
+ok TargetBareClover/South 2027-01-01T18:52:48+08:00
+ok TargetBareClover/Circle 2027-01-01T18:52:52+08:00
+ok TargetBareClover/Window 2027-01-01T18:52:55+08:00
+ok TargetBareClover/OnLattice 2027-01-01T18:52:58+08:00
+ok TargetBareClover/Difference 2027-01-01T18:53:02+08:00
+ok TargetBareClover/Corners 2027-01-01T18:53:05+08:00
+ok TargetBareClover/Kernel 2027-01-01T18:53:09+08:00
+ok TargetBareClover/Reader 2027-01-01T18:53:12+08:00
+ok TargetBareClover/Restriction 2027-01-01T18:53:16+08:00
+ok TargetBareClover/Joint 2027-01-01T18:53:20+08:00
+ok TargetBareClover/Vacuum 2027-01-01T18:53:24+08:00
+ok TargetBareClover/Scalar 2027-01-01T18:53:27+08:00
+ok TargetBareClover/Moment 2027-01-01T18:53:30+08:00
+ok TargetBareClover/Separation 2027-01-01T18:53:34+08:00
+ok TargetBareClover/Detection 2027-01-01T18:53:37+08:00
+ok TargetBareClover/Strict 2027-01-01T18:53:41+08:00
+ok TargetBareClover/Retraction 2027-01-01T18:53:44+08:00
+ok TargetBareClover/Action 2027-01-01T18:53:47+08:00
+ok TargetBareClover/Average 2027-01-01T18:53:51+08:00
+ok TargetBareClover/Real 2027-01-01T18:53:55+08:00
+ok TargetBareClover/Extension 2027-01-01T18:53:58+08:00
+ok TargetBareClover/Freedom 2027-01-01T18:54:03+08:00
+ok TargetBareClover/Orbit 2027-01-01T18:54:07+08:00
+ok TargetBareClover/Wave 2027-01-01T18:54:10+08:00
+ok TargetBareClover/Frame 2027-01-01T18:54:13+08:00
+ok TargetBareClover/OneArray 2027-01-01T18:54:17+08:00
+ok TargetBareClover/Physical 2027-01-01T18:54:20+08:00
+ok CheckClover 2027-01-01T18:54:23+08:00
+byte-exact
+Cold verification finished 2027-01-01T18:54:23+08:00
+Independent process, leanchecker -v --fresh CheckClover
+replaying CheckClover with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 20:40.39
+Maximum resident set size (kbytes): 8487748
+Exit status: 0
+Replay and integrity verification finished 2027-01-01T19:12:17+08:00

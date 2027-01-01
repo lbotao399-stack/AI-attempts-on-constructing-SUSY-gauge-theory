@@ -1,0 +1,56 @@
+ActualPortMarkedStrength432.lean:57:21: warning: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵C̵o̵l̵o̵r̵C̵h̵a̵n̵g̵e̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵M̵a̵j̵o̵r̵a̵n̵a̵C̵o̵l̵o̵r̵U̵n̵i̵t̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵t̵r̵a̵n̵s̵p̵o̵s̵e̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵j̵u̵m̵p̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲C̲o̲l̲o̲r̲C̲h̲a̲n̲g̲e̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲M̲a̲j̲o̲r̲a̲n̲a̲C̲o̲l̲o̲r̲U̲n̲i̲t̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲r̲a̲n̲s̲p̲o̲s̲e̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲j̲u̲m̲p̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲s̲i̲n̲g̲l̲e̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortMarkedStrength432.lean:59:21: warning: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵C̵o̵l̵o̵r̵C̵h̵a̵n̵g̵e̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵M̵a̵j̵o̵r̵a̵n̵a̵C̵o̵l̵o̵r̵U̵n̵i̵t̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵t̵r̵a̵n̵s̵p̵o̵s̵e̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵j̵u̵m̵p̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵t̵,̵N̵e̵.̵s̵y̵m̵m̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲C̲o̲l̲o̲r̲C̲h̲a̲n̲g̲e̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲M̲a̲j̲o̲r̲a̲n̲a̲C̲o̲l̲o̲r̲U̲n̲i̲t̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲r̲a̲n̲s̲p̲o̲s̲e̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲j̲u̲m̲p̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲s̲i̲n̲g̲l̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲t̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortMarkedStrength432.lean:59:44: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [actualPortColorChange432, ̲actualPortMajoranaColorUnit432, ̲Matrix.transpose_apply,
+           ̵ ̵jump_apply, ̲Matrix.kronecker_apply,P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̲ht, ̲Ne.symm ht]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortMarkedStrength432.lean:61:19: warning: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵C̵o̵l̵o̵r̵C̵h̵a̵n̵g̵e̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵M̵a̵j̵o̵r̵a̵n̵a̵C̵o̵l̵o̵r̵U̵n̵i̵t̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵t̵r̵a̵n̵s̵p̵o̵s̵e̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵j̵u̵m̵p̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵s̵,̵N̵e̵.̵s̵y̵m̵m̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲C̲o̲l̲o̲r̲C̲h̲a̲n̲g̲e̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲M̲a̲j̲o̲r̲a̲n̲a̲C̲o̲l̲o̲r̲U̲n̲i̲t̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲r̲a̲n̲s̲p̲o̲s̲e̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲j̲u̲m̲p̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲s̲i̲n̲g̲l̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲s̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ hs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortMarkedStrength432.lean:61:42: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [actualPortColorChange432, ̲actualPortMajoranaColorUnit432, ̲Matrix.transpose_apply,
+         ̵ ̵jump_apply, ̲Matrix.kronecker_apply,P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̲hs, ̲Ne.symm hs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortMarkedStrength432.lean:66:30: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [Matrix.toLin'_apply,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortMarkedStrength432.lean:64:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Paper.actualPortMarkedStrengthGeometry432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedGeneratorTransport432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedStrengthTransport432' depends on axioms: [propext, Classical.choice, Quot.sound]

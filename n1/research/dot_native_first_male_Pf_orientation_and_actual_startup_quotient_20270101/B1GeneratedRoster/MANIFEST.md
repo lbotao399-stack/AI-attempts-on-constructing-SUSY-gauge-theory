@@ -1,0 +1,2 @@
+# B1 packet35 — literal original generated held owner
+Exact native Lean4.32 trust0 EXIT0 standard3 46e5e9f9/05526bb7. Independent U13 ACCEPT. The packet34 actual populated fixed owner is now specialized to original generated Sf/Sn/Bad roster from same copied registered Xbar; true chosen seed fine/noise/flag incidences; same fixed A0, true held active coordinate z, same tree, y, actual owner type. Original roster field-independent reentry previous exact sources. No arbitrary sites; no selectedK physical support proof, Bad source equality or full scalar integration. No score.

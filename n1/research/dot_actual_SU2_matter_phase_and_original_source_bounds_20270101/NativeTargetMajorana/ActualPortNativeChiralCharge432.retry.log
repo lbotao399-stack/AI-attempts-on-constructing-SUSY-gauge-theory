@@ -1,0 +1,19 @@
+ActualPortNativeChiralCharge432.lean:31:15: warning: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵C̵f̵i̵e̵l̵d̵,̵l̵o̵c̵a̵l̵P̵a̵i̵r̵,̵Y̵M̵.̵C̵F̵.̵S̵U̵.̵P̵a̵i̵r̵.̵f̵u̵l̵l̵M̵,̵Y̵M̵.̵C̵F̵.̵S̵U̵.̵P̵a̵i̵r̵.̵p̵a̵i̵r̵M̵,̵
+  ̵ ̵ ̵ ̵ ̵j̵u̵m̵p̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵_̵a̵p̵p̵l̵y̵]̵[̲C̲f̲i̲e̲l̲d̲,̲ ̲l̲o̲c̲a̲l̲P̲a̲i̲r̲,̲ ̲Y̲M̲.̲C̲F̲.̲S̲U̲.̲P̲a̲i̲r̲.̲f̲u̲l̲l̲M̲,̲ ̲Y̲M̲.̲C̲F̲.̲S̲U̲.̲P̲a̲i̲r̲.̲p̲a̲i̲r̲M̲,̲ ̲j̲u̲m̲p̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortNativeChiralCharge432.lean:41:30: warning: This simp argument is unused:
+  Equiv.refl_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵E̵q̵u̵i̵v̵.̵r̵e̵f̵l̵_̵t̵r̵a̵n̵s̵,̵E̵q̵u̵i̵v̵.̵r̵e̵f̵l̵_̵a̵p̵p̵l̵y̵,̵o̵p̵_̵k̵r̵o̵n̵_̵m̵u̵l̵,̵m̵u̵l̵_̵o̵n̵e̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵T̵a̵r̵g̵e̵t̵C̵h̵a̵r̵g̵e̵G̵r̵a̵d̵i̵n̵g̵4̵3̵2̵]̵[̲E̲q̲u̲i̲v̲.̲r̲e̲f̲l̲_̲t̲r̲a̲n̲s̲,̲ ̲o̲p̲_̲k̲r̲o̲n̲_̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲o̲n̲e̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲T̲a̲r̲g̲e̲t̲C̲h̲a̲r̲g̲e̲G̲r̲a̲d̲i̲n̲g̲4̲3̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortTargetChargeGrading432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeCfieldReindex432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortFullChiralPair432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortFullChiralCongruence432' depends on axioms: [propext, Classical.choice, Quot.sound]

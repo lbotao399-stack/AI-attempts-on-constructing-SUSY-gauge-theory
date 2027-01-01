@@ -1,0 +1,3 @@
+'B7ActualOldOriginalObsGauge.actual_AP_contact_integrated_difference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

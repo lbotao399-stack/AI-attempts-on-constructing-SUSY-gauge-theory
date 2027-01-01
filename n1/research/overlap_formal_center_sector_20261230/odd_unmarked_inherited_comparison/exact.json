@@ -1,0 +1,48 @@
+{
+  "check_clusters.py": {
+    "exclusion_differences": 35,
+    "log_records": 75,
+    "order": 5,
+    "q_response": 50,
+    "repeated": "243/15625",
+    "survivors": 45
+  },
+  "check_geometry.py": {
+    "depth12": [
+      3,
+      3,
+      3,
+      48,
+      2,
+      3,
+      3,
+      48,
+      3,
+      3,
+      4,
+      48,
+      3,
+      3,
+      3,
+      48,
+      3,
+      3,
+      3,
+      48
+    ],
+    "pairs": 340704,
+    "placement": [
+      10,
+      5
+    ]
+  },
+  "check_history.py": {
+    "assigned_sites": 28,
+    "attached_TU": "192/4375",
+    "classes": 28,
+    "edge_checks": 10752,
+    "inherited": "192/625",
+    "m": 27,
+    "scope": "local geometry and rational CAR fixture"
+  }
+}

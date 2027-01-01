@@ -1,0 +1,3 @@
+'Paper.actualPaperStartupResidualEcho432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperStartupPureWilsonWeight432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeStartupBookRate432' depends on axioms: [propext, Classical.choice, Quot.sound]
