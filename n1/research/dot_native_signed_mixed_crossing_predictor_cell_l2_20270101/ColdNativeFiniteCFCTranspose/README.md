@@ -1,0 +1,1 @@
+Native strict Lean 4.32 --trust=0, -j1 EXIT0 four std3 theorem roots. Exact finite real polynomial interpolation of real CFC on selfadjoint matrices and transpose intertwining for arbitrary real function, same original Paper.Pfaffian technique. Actual physical same H/charge must still be re-bound, no Safe, marked heat normalization or fitted comparison inferred here.
