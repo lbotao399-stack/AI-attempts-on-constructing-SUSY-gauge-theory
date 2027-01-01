@@ -1,0 +1,6 @@
+'YM.ConnectedActivityE6.Pulse.Itinerary.actualRatioColorCombo432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'YM.ConnectedActivityE6.Pulse.Itinerary.actualCoatCircleColorRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

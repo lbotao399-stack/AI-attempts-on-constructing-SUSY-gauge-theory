@@ -1,0 +1,9 @@
+b1-resume/ActualOldNativeRatioNeumannPartial432.lean:53:4: warning: 'change (∑ j : G, |(-(A * C - 1)) i j|) ≤ δ' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.Marked.actualOldNativeRatioNeumannPartial432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRatioNeumannRemainder432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

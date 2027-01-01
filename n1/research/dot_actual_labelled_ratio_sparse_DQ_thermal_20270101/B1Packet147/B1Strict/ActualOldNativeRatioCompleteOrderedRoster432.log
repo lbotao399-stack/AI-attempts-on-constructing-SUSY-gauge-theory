@@ -1,0 +1,3 @@
+'Step17Source.Occupied.Marked.actualOldNativeQuadraticRatioDecoderInjective432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeQuadraticRatioDecoderComplete432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeQuadraticRatioDecoderReads432' does not depend on any axioms

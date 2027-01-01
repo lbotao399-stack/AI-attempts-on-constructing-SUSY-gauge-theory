@@ -1,0 +1,1 @@
+Exact actual original centered charge Gaussian under physical basis congruence (same literal original charge and actual target receiver). Arbitrary scalar mass and full exterior Gaussian mapping, no field-dependent phase. Strict EXIT0 std3. No packed mass/actual source reader or fitted comparison claim.
