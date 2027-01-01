@@ -2824,6 +2824,35 @@ open ChargeLimit.Physical
 #check ChargeLimit.VectorLoop.WindowBound.simultaneous
 #check ChargeLimit.VectorLoop.WindowBound.step
 #check ChargeLimit.VectorLoop.WindowBound.explicit
+#check ChargeLimit.Bulk.nodes
+#check ChargeLimit.Bulk.analytic
+#check ChargeLimit.Bulk.massless
+#check ChargeLimit.Bulk.local_average
+#check ChargeLimit.Bulk.fiber_bound
+#check ChargeLimit.Bulk.cube_bound
+#check ChargeLimit.Bulk.tree_law
+#check ChargeLimit.Bulk.square_law
+#check ChargeLimit.Bulk.lower
+#check ChargeLimit.Bulk.upper
+#check ChargeLimit.Bulk.pressure
+#check ChargeLimit.Bulk.two_sided
+#check ChargeLimit.Bulk.moment
+#check ChargeLimit.Bulk.tail
+#check ChargeLimit.Bulk.vacuum_tail
+#check ChargeLimit.Bulk.energy
+#check ChargeLimit.Bulk.words
+#check ChargeLimit.Bulk.joint
+#check ChargeLimit.Bulk.strong
+#check ChargeLimit.Bulk.denominator
+#check ChargeLimit.Bulk.equivalence
+#check ChargeLimit.Bulk.normalizers
+#check ChargeLimit.Bulk.recover
+#check ChargeLimit.Bulk.localize
+#check ChargeLimit.Bulk.criterion
+#check ChargeLimit.Bulk.cold_limit
+#check ChargeLimit.Bulk.small_support
+#check ChargeLimit.Bulk.standard_limit
+#check ChargeLimit.Bulk.pressures
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5631,6 +5660,35 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.VectorLoop.WindowBound.simultaneous
 #print axioms ChargeLimit.VectorLoop.WindowBound.step
 #print axioms ChargeLimit.VectorLoop.WindowBound.explicit
+#print axioms ChargeLimit.Bulk.nodes
+#print axioms ChargeLimit.Bulk.analytic
+#print axioms ChargeLimit.Bulk.massless
+#print axioms ChargeLimit.Bulk.local_average
+#print axioms ChargeLimit.Bulk.fiber_bound
+#print axioms ChargeLimit.Bulk.cube_bound
+#print axioms ChargeLimit.Bulk.tree_law
+#print axioms ChargeLimit.Bulk.square_law
+#print axioms ChargeLimit.Bulk.lower
+#print axioms ChargeLimit.Bulk.upper
+#print axioms ChargeLimit.Bulk.pressure
+#print axioms ChargeLimit.Bulk.two_sided
+#print axioms ChargeLimit.Bulk.moment
+#print axioms ChargeLimit.Bulk.tail
+#print axioms ChargeLimit.Bulk.vacuum_tail
+#print axioms ChargeLimit.Bulk.energy
+#print axioms ChargeLimit.Bulk.words
+#print axioms ChargeLimit.Bulk.joint
+#print axioms ChargeLimit.Bulk.strong
+#print axioms ChargeLimit.Bulk.denominator
+#print axioms ChargeLimit.Bulk.equivalence
+#print axioms ChargeLimit.Bulk.normalizers
+#print axioms ChargeLimit.Bulk.recover
+#print axioms ChargeLimit.Bulk.localize
+#print axioms ChargeLimit.Bulk.criterion
+#print axioms ChargeLimit.Bulk.cold_limit
+#print axioms ChargeLimit.Bulk.small_support
+#print axioms ChargeLimit.Bulk.standard_limit
+#print axioms ChargeLimit.Bulk.pressures
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -7096,5 +7154,34 @@ run_cmd do
   checkInput env `ChargeLimit.VectorLoop.WindowBound.simultaneous true
   checkInput env `ChargeLimit.VectorLoop.WindowBound.step true
   checkInput env `ChargeLimit.VectorLoop.WindowBound.explicit true
+  checkInput env `ChargeLimit.Bulk.nodes true
+  checkInput env `ChargeLimit.Bulk.analytic true
+  checkInput env `ChargeLimit.Bulk.massless true
+  checkInput env `ChargeLimit.Bulk.local_average true
+  checkInput env `ChargeLimit.Bulk.fiber_bound true
+  checkInput env `ChargeLimit.Bulk.cube_bound true
+  checkInput env `ChargeLimit.Bulk.tree_law true
+  checkInput env `ChargeLimit.Bulk.square_law true
+  checkInput env `ChargeLimit.Bulk.lower true
+  checkInput env `ChargeLimit.Bulk.upper true
+  checkInput env `ChargeLimit.Bulk.pressure true
+  checkInput env `ChargeLimit.Bulk.two_sided true
+  checkInput env `ChargeLimit.Bulk.moment true
+  checkInput env `ChargeLimit.Bulk.tail true
+  checkInput env `ChargeLimit.Bulk.vacuum_tail true
+  checkInput env `ChargeLimit.Bulk.energy true
+  checkInput env `ChargeLimit.Bulk.words true
+  checkInput env `ChargeLimit.Bulk.joint true
+  checkInput env `ChargeLimit.Bulk.strong true
+  checkInput env `ChargeLimit.Bulk.denominator true
+  checkInput env `ChargeLimit.Bulk.equivalence true
+  checkInput env `ChargeLimit.Bulk.normalizers true
+  checkInput env `ChargeLimit.Bulk.recover true
+  checkInput env `ChargeLimit.Bulk.localize true
+  checkInput env `ChargeLimit.Bulk.RestrictedConstruction true
+  checkInput env `ChargeLimit.Bulk.cold_limit true
+  checkInput env `ChargeLimit.Bulk.small_support true
+  checkInput env `ChargeLimit.Bulk.standard_limit true
+  checkInput env `ChargeLimit.Bulk.pressures true
 
 end ChargeLimitAudit

@@ -103,6 +103,10 @@ The elementary absolute bound keeps the partition ratio explicit.
 It supplies neither a uniform normalization estimate nor the nonzero
 ordered limits required for the physical construction.
 
+The [action restriction](ACTION.md) makes the discarded part of the
+normalized bound exponentially small, using the [bulk pressure](BULK.md).
+The retained expectation still needs control.
+
 The [scalar moment theorem](SCALAR.md) also gives an absolute
 bound after division by the massless vacuum using only finitely
 many signed massless observables.

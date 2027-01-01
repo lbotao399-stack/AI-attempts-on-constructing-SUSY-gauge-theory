@@ -32,6 +32,10 @@ uses a nondegeneracy test on three fixed entries and one varying
 further reading. The finite search pools in the last section here
 are unnecessary in that version.
 
+The [action-restricted version](ACTION.md) keeps the same sector tests.
+It permits restricting the fine integral and its vacuum to one common
+event for every arity. It also quantifies the discarded contribution.
+
 ## The measurements
 
 Fix a test family $B$ with a countable dense set of compactly

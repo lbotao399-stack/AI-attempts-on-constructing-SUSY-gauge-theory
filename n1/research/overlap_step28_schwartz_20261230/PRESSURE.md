@@ -71,6 +71,11 @@ No mod-four index restriction is needed.
    a vanishing determinant. Integration uses the support and
    nonnegativity proved in Step 3 of the article.
 
+[A matching bound in volume order](BULK.md) gives $R\le e^{KV}\beta^6$
+for $V=N^4$ and all sufficiently large $\beta$, with one constant
+per cutoff. The [exponential moment](ACTION.md) controls the loss
+on the high-action tail.
+
 The numerical rate is an explicit rigorous bound. Optimality of this
 constant and the existence of a thermodynamic pressure limit are
 separate questions.
