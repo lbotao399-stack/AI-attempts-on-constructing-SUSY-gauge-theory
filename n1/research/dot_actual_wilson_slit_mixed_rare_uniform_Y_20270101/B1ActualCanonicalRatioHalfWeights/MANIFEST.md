@@ -1,0 +1,2 @@
+# Exact actual canonical ratio half-weight both row and column caps
+Native Lean4.32 trust0 EXIT0 standard3, B7 independent ACCEPT 3fc97e9a/logf211214a. Same actual selected Win/A/G and O, actual canonical chosen radius pays positive covariance reserve and same true raw residual E=G symCov−I with literal r/25 margin. Both half-weight E row/column caps <=1/2, both G <=sqrt(B) times actual physical metric shell. No independent inverse or support, fixed stage before period (B,m may depend on L). No completed mixed derivative or normalization.
