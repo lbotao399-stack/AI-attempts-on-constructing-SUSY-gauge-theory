@@ -201,6 +201,11 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
   list. The separated tests use the same current as the vacuum
   response.
 
+* [Thin frame](thin-frame.md) identifies the dimension of
+  the physical separated field space at every cut by its
+  independent equation rows and short-distance tests. It
+  includes the finite change of coordinates on Wick jets.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
