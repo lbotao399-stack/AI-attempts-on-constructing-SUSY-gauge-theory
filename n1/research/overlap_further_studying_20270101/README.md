@@ -26,6 +26,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Charge on a source](charge-source.md) gives the same physical charge component on any number of mass marks with one current, including all coincidences in the common calibration. [Resolved powers](resolved-powers.md) constructs a convergent primitive for the square at fixed spatial separation as an energy-bounded form, and for every smooth completed power on vectors. [Checks](test_np_source.py) cover the current spin factors, subtraction and primitive signs.
 
+* [Index-zero test](neutral-test.md) gives an increasing lower bound for the chiral square from two positive opposite-mass readings and a second bound from a fixed current measurement. [Rational intervals](neutral_bounds.py) require supplied enclosures of physical limits. [Tests](test_np_neutral.py) use synthetic positive measures.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
