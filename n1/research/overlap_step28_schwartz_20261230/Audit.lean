@@ -2263,6 +2263,12 @@ open ChargeLimit.Physical
 #check ChargeLimit.Saddle.width_pos
 #check ChargeLimit.Saddle.scaled_tail
 #check ChargeLimit.Saddle.quantitative
+#check ChargeLimit.Saddle.width_limit
+#check ChargeLimit.Saddle.scale_limit
+#check ChargeLimit.Saddle.limits
+#check ChargeLimit.Saddle.growing
+#check ChargeLimit.Saddle.ray_law
+#check ChargeLimit.Saddle.joint
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4509,6 +4515,12 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Saddle.width_pos
 #print axioms ChargeLimit.Saddle.scaled_tail
 #print axioms ChargeLimit.Saddle.quantitative
+#print axioms ChargeLimit.Saddle.width_limit
+#print axioms ChargeLimit.Saddle.scale_limit
+#print axioms ChargeLimit.Saddle.limits
+#print axioms ChargeLimit.Saddle.growing
+#print axioms ChargeLimit.Saddle.ray_law
+#print axioms ChargeLimit.Saddle.joint
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5537,5 +5549,9 @@ run_cmd do
   checkInput env `ChargeLimit.Saddle.errorScale true
   checkInput env `ChargeLimit.Saddle.estimate true
   checkInput env `ChargeLimit.Saddle.quantitative true
+  checkInput env `ChargeLimit.Saddle.Converges true
+  checkInput env `ChargeLimit.Saddle.limits true
+  checkInput env `ChargeLimit.Saddle.growing true
+  checkInput env `ChargeLimit.Saddle.joint true
 
 end ChargeLimitAudit

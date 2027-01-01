@@ -963,6 +963,10 @@ INPUTS = (
     "ChargeLimit.Saddle.errorScale",
     "ChargeLimit.Saddle.estimate",
     "ChargeLimit.Saddle.quantitative",
+    "ChargeLimit.Saddle.Converges",
+    "ChargeLimit.Saddle.limits",
+    "ChargeLimit.Saddle.growing",
+    "ChargeLimit.Saddle.joint",
 )
 
 
