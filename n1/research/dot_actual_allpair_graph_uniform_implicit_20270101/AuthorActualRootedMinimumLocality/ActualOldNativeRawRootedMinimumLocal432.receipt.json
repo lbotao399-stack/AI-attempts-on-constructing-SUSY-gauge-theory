@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeRawTaggedPredictorCore432": "c18d7f6aea75a58fe5b2fe3fdaa9383f260fa66b592fcc94cb203fd8a1075018",
+    "OriginalActualNativeGroupedPathPrice851": "ff39bb80bb5ab32b00bd48123f0fc1a14425320972b379569c3564d37d04b1e0"
+  },
+  "exit": 0,
+  "logSHA256": "cbc55f967cd4541d27a95887fa877e441d80855115451e7beb844ced7f2168a2",
+  "module": "ActualOldNativeRawRootedMinimumLocal432",
+  "objectSHA256": "adedc97b8a619e78e108d14a10a7722075cd80011f47f09ae9943e48e3053ade",
+  "sourceSHA256": "edeb57913e724442f4c641fb9c9bd9751fec5af33bd0677c529428e903ef5a74",
+  "wallSeconds": 140.615759170003
+}

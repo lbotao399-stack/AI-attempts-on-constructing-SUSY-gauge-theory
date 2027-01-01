@@ -1,0 +1,13 @@
+ActualOldOrdinaryAliasGraphCompression432.lean:35:15: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only ̵[̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryAliasDiagUp432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryAliasGraphCompression432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
