@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.actualOldNativeGenericSectorPartition432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSectorProductNonneg432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeOriginalSectorPartition432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

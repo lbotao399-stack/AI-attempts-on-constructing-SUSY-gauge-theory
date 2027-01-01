@@ -1,0 +1,28 @@
+src/B7ActualOldOriginalPEmbeddedPlaquetteSign432.lean:18:0: warning: automatically included section variable(s) unused in theorem `B7ActualOldOriginalP.actual_step_middle`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+src/B7ActualOldOriginalPEmbeddedPlaquetteSign432.lean:25:8: warning: This simp argument is unused:
+  fund_inv
+
+Hint: Omit it from the simp argument list.
+  simp_all [̵s̵t̵e̵p̵,̵e̵m̵b̵e̵d̵d̵e̵d̵S̵e̵a̵m̵S̵i̵g̵n̵,̵M̵a̵g̵n̵e̵t̵i̵c̵.̵o̵m̵e̵g̵a̵,̵M̵a̵g̵n̵e̵t̵i̵c̵.̵o̵m̵e̵g̵a̵0̵,̵M̵a̵g̵n̵e̵t̵i̵c̵.̵o̵m̵e̵g̵a̵1̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵f̵u̵n̵d̵_̵i̵n̵v̵,̵f̵u̵n̵d̵_̵o̵n̵e̵]̵[̲s̲t̲e̲p̲,̲ ̲e̲m̲b̲e̲d̲d̲e̲d̲S̲e̲a̲m̲S̲i̲g̲n̲,̲ ̲M̲a̲g̲n̲e̲t̲i̲c̲.̲o̲m̲e̲g̲a̲,̲ ̲M̲a̲g̲n̲e̲t̲i̲c̲.̲o̲m̲e̲g̲a̲0̲,̲ ̲M̲a̲g̲n̲e̲t̲i̲c̲.̲o̲m̲e̲g̲a̲1̲,̲ ̲f̲u̲n̲d̲_̲o̲n̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/B7ActualOldOriginalPEmbeddedPlaquetteSign432.lean:44:8: warning: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵s̵m̵u̵l̵_̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲s̲m̲u̲l̲_̲m̲u̲l̲_̲a̲s̲s̲o̲c̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/B7ActualOldOriginalPEmbeddedPlaquetteSign432.lean:44:22: warning: This simp argument is unused:
+  smul_mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵s̵m̵u̵l̵_̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲m̲u̲l̲_̲s̲m̲u̲l̲_̲c̲o̲m̲m̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

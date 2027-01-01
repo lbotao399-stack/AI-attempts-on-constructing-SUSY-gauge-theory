@@ -1,0 +1,6 @@
+'Step17Source.Occupied.Marked.rawTopOriginalFinitePlaneAbs432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopOriginalFinitePlaneSeries432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

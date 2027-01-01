@@ -1,0 +1,44 @@
+'Step17Source.Occupied.HardTwo.actualHistBoxAliasSmooth432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualNonprincipalBoxAllOrder432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualNonprincipalBoxRegularProduct432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualNonprincipalFilterAllOrder432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+<stdin>:155:4: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵s̵t̵F̵1̵D̵i̵a̵g̵,̵h̵i̵s̵t̵F̵i̵l̵t̵e̵r̵,̵h̵i̵s̵t̵L̵o̵c̵a̵l̵B̵o̵x̵P̵o̵w̵e̵r̵,̵h̵i̵s̵t̵F̵1̵W̵i̵t̵h̵o̵u̵t̵B̵o̵x̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵e̵]̵[̲h̲i̲s̲t̲F̲1̲D̲i̲a̲g̲,̲ ̲h̲i̲s̲t̲F̲i̲l̲t̲e̲r̲,̲ ̲h̲i̲s̲t̲L̲o̲c̲a̲l̲B̲o̲x̲P̲o̲w̲e̲r̲,̲ ̲h̲i̲s̲t̲F̲1̲W̲i̲t̲h̲o̲u̲t̲B̲o̲x̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<stdin>:161:4: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵s̵t̵F̵2̵D̵i̵a̵g̵,̵h̵i̵s̵t̵F̵2̵E̵n̵t̵r̵y̵,̵h̵i̵s̵t̵F̵2̵W̵i̵t̵h̵o̵u̵t̵B̵o̵x̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵e̵]̵[̲h̲i̲s̲t̲F̲2̲D̲i̲a̲g̲,̲ ̲h̲i̲s̲t̲F̲2̲E̲n̲t̲r̲y̲,̲ ̲h̲i̲s̲t̲F̲2̲W̲i̲t̲h̲o̲u̲t̲B̲o̲x̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualHistF1BoxFactor432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualHistF2BoxFactor432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualTNonprincipalFactorEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualHistF1WithoutBoxAnalytic432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualHistF2WithoutBoxAnalytic432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualTNonprincipalFactorAnalytic432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualTNonprincipalAllOrder432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

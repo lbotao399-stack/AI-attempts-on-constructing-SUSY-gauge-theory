@@ -1,0 +1,6 @@
+'Step17Source.Occupied.HardTwo.actualOldAmbientJacobianBorel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldAmbientInputSlopeBorel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

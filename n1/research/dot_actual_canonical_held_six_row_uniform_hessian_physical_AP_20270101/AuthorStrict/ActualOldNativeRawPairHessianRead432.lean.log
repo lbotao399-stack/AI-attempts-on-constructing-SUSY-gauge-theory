@@ -1,0 +1,81 @@
+ActualOldNativeRawPairHessianRead432.lean:16:130: warning: This simp argument is unused:
+  Pi.zero_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [pairEndpointSlot432, ̲pairRoleDir432, ̲Prod.fst_add, ̲Prod.fst_sum, ̲Finset.sum_apply,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲Pi.add_apply, ̲apply_ite, ̲Prod.fst_zero,̵P̵i̵.̵z̵e̵r̵o̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeRawPairHessianRead432.lean:17:69: warning: This simp argument is unused:
+  apply_ite
+
+Hint: Omit it from the simp argument list.
+  simp only [ite_self, ̲Pi.zero_apply, ̲Finset.sum_const_zero, ̲add_zero,̵a̵p̵p̵l̵y̵_̵i̵t̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeRawPairHessianRead432.lean:19:51: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeRawPairHessianRead432.lean:21:22: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵n̵e̵,̵N̵e̵.̵s̵y̵m̵m̵[̲h̲n̲e̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeRawPairHessianRead432.lean:21:38: warning: This simp argument is unused:
+  hne
+
+Hint: Omit it from the simp argument list.
+  simp [Pi.single_apply,h̵n̵e̵,̵ ̲Ne.symm hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeRawPairHessianRead432.lean:24:130: warning: This simp argument is unused:
+  Pi.zero_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [pairEndpointSlot432, ̲pairRoleDir432, ̲Prod.snd_add, ̲Prod.snd_sum, ̲Finset.sum_apply,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲Pi.add_apply, ̲apply_ite, ̲Prod.snd_zero,̵P̵i̵.̵z̵e̵r̵o̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeRawPairHessianRead432.lean:25:69: warning: This simp argument is unused:
+  apply_ite
+
+Hint: Omit it from the simp argument list.
+  simp only [ite_self, ̲Pi.zero_apply, ̲Finset.sum_const_zero, ̲zero_add,̵a̵p̵p̵l̵y̵_̵i̵t̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeRawPairHessianRead432.lean:27:51: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeRawPairHessianRead432.lean:29:22: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵n̵e̵,̵N̵e̵.̵s̵y̵m̵m̵[̲h̲n̲e̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeRawPairHessianRead432.lean:29:38: warning: This simp argument is unused:
+  hne
+
+Hint: Omit it from the simp argument list.
+  simp [Pi.single_apply,h̵n̵e̵,̵ ̲Ne.symm hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeRawPairHessianRead432.lean:36:13: warning: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+ActualOldNativeRawPairHessianRead432.lean:38:21: warning: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+'Step17Source.Occupied.HardTwo.actualOldBasedObjectiveHessianRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
