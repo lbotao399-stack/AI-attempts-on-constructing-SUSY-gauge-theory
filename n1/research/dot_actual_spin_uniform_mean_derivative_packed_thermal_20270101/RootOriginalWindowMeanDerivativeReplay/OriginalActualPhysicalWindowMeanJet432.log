@@ -1,0 +1,9 @@
+'XuGap.OriginalActualPhysicalWindowMeanJet432.actual_mean_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualPhysicalWindowMeanJet432.actual_mean_jet_restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualPhysicalWindowMeanJet432.actual_mean_jet_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
