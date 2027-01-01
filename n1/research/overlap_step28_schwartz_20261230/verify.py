@@ -1040,6 +1040,10 @@ INPUTS = (
     "ChargeLimit.GaugeWave.wilson",
     "ChargeLimit.HardStep.signed_log",
     "ChargeLimit.HardStep.signed_limit",
+    "ChargeLimit.HardStep.quantitative",
+    "ChargeLimit.HardStep.estimates",
+    "ChargeLimit.HardStep.joint",
+    "ChargeLimit.HardStep.coefficient_limit",
 )
 
 
