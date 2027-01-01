@@ -1,0 +1,2 @@
+'B7ActualOldOriginalObsGauge.actual_A_contact_sum_index_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_contact_sum_index_two' depends on axioms: [propext, Classical.choice, Quot.sound]

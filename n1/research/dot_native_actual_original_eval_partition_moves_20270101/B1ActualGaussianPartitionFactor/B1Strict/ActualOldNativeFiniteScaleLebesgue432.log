@@ -1,0 +1,19 @@
+b1-resume/ActualOldNativeFiniteScaleLebesgue432.lean:11:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeFiniteScaleLebesgue432`:
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+b1-resume/ActualOldNativeFiniteScaleLebesgue432.lean:14:47: warning: This simp argument is unused:
+  Matrix.det_smul
+
+Hint: Omit it from the simp argument list.
+  simp [M,̵M̵a̵t̵r̵i̵x̵.̵d̵e̵t̵_̵s̵m̵u̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeFiniteScaleLebesgue432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeFiniteAffineLebesgue432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
