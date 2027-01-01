@@ -12,6 +12,10 @@ For the current E15.2 and E16.2 argument use [Simultaneous Ward normalization](o
 | Local soft estimate and all polynomial moments | [Enclosing stress test §§1–3](overlap_ward_rapid_jan01.md) replaces both the exponential estimate and the individual-sector threshold argument |
 | Single choice of equations and numbers | [Equations (11)–(16)](overlap_ward_rapid_jan01.md) replace the mean in [Lift (3)](overlap_gap_ward_lift_dec27.md) and supply its band (7) |
 | Mixed measured products | [Equation (17) and §5](overlap_ward_rapid_jan01.md) apply that same prescription to [Joint ordered](overlap_joint_currents_ordered_dec28.md) including its complementary lists |
+| Marked insertion placement and finite columns | [Corrected joint construction §§1–8](overlap_joint_construction_jan01.md) |
+| Support products and flagged grouping | [Anchor flags](overlap_anchor_flags_jan01.md) |
+| Whole-vacuum chiral square | [Chiral-square compression](overlap_vacuum_chiral_square_jan01.md) |
+| Same-family source hypotheses and conditional proof chain | [Energy, ring, nonvanishing, descent and soft curl](corrected_ward_sources_jan01.md) |
 
 The condition on the same physical source family in §1 is essential. The proof derives the long-distance moments from a soft bound for one tensor. Generic positivity and simple vacuum alone would not give these moments.
 
