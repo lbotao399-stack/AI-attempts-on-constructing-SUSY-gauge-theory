@@ -1,0 +1,103 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 41 TrialShift source and object pairs
+PASS 32 VacuumShare source and object pairs
+PASS 36 PressureRatio source and object pairs
+PASS 45 SparseRunning source and object pairs
+PASS 42 ChargedWave source and object pairs
+PASS 25 MassScalar source and object pairs
+PASS 23 TraceSpin source and object pairs
+PASS 32 AxialCurrent source and object pairs
+PASS 42 ChiralAlignment source and object pairs
+PASS 55 FrameRotations source and object pairs
+PASS 17 LatticeSymm source and object pairs
+PASS 133 original fit and local reset modules
+PASS 55 LatticeCharacter source and object pairs
+PASS 465 finite sources and objects
+PASS 52 OrderedIndex source and object pairs
+PASS 16 IndexTransport source and object pairs
+PASS 19 WilsonCompare source and object pairs
+PASS 19 SplitIndex source and object pairs
+PASS 11 AffineLinks source and object pairs
+PASS 15 IndexFour source and object pairs
+PASS 19 LatticeLinks source and object pairs
+PASS 39 NullTwist source and object pairs
+checked WeightTurn.Block 3
+checked WeightTurn.Invert 2
+checked WeightTurn.Rescale 3
+checked WeightTurn.Finite 4
+checked WeightTurn.Phase 3
+checked WeightTurn.Character 3
+checked WeightTurn.Paired 4
+checked WeightTurn.Geometric 3
+checked WeightTurn.Bound 2
+checked WeightTurn.Four 3
+checked WeightTurn.Action 5
+checked WeightTurn.Maxwell 3
+checked WeightTurn.Spectrum 4
+checked WeightTurn.Isolate 2
+checked WeightTurn.Symmetric 3
+checked WeightTurn.Axes 3
+checked WeightTurn.Invariant 5
+checked WeightTurn.Filter 4
+checked WeightTurn.Quotient 6
+checked WeightTurn.Free 4
+checked WeightTurn.Parts 8
+checked WeightTurn.Section 3
+checked WeightTurn.Projection 7
+checked WeightTurn.Symmetries 9
+checked WeightTurn.Average 4
+checked WeightTurn.Windows 7
+checked WeightTurn.Assemble 5
+checked WeightTurn.Reversal 5
+checked WeightTurn.AxialSection 3
+checked WeightTurn.Entries 3
+checked WeightTurn.Graded 5
+checked WeightTurn.Mismatch 3
+checked WeightTurn.Plaquette 4
+checked WeightTurn.Scalar 4
+checked WeightTurn.Lift 4
+checked WeightTurn.Defect 4
+checked WeightTurn.Radial 3
+checked WeightTurn.Detector 2
+checked WeightTurn.Bare 4
+checked WeightTurn.Extract 4
+checked WeightTurn.Detected 5
+checked WeightTurn.Visible 4
+checked WeightTurn.Budget 3
+checked WeightTurn.Erase 5
+checked WeightTurn.Release 5
+checked WeightTurn.Functional 2
+checked WeightTurn.Switch 3
+checked WeightTurn.Change 4
+checked WeightTurn.Glue 5
+checked WeightTurn.Sharp 4
+checked WeightTurn.Mirror 3
+checked WeightTurn.Active 4
+checked WeightTurn.Supply 4
+PASS 211 individual and joint reports
+PASS retained projections and programmes. Same theories, selections and names.
+leaves massless: 24 -> 24, one signed-test substitution
+leaves programme: 25 -> 25, one signed-test substitution
+PASS same selectors and ordered zero-mass fields in the charge-two test
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+homogeneous quotient dependency check passed, 29080 constants
+bare map dependency check passed, 29886 constants
+lower blocks dependency check passed, 30593 constants
+counterexample dependency check passed, 30847 constants
+active rows dependency check passed, 30872 constants
+selection dependency check passed, 51565 constants
+kernel input 211 roots, 51825 constants
+kernel accepted 211 roots, axioms #[propext, Classical.choice, Quot.sound]
+PASS 53 modules with identical sources, objects and reports
