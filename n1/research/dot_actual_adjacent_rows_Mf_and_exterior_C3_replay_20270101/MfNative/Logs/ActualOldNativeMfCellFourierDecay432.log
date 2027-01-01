@@ -1,0 +1,26 @@
+ActualOldNativeMfCellFourierDecay432.lean:46:63: warning: This simp argument is unused:
+  Finset.sum_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵i̵m̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵n̵e̵g̵_̵d̵i̵s̵t̵r̵i̵b̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵m̵u̵l̵]̵[̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲i̲m̲,̲ ̲F̲i̲n̲s̲e̲t̲.̲s̲u̲m̲_̲n̲e̲g̲_̲d̲i̲s̲t̲r̲i̲b̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeMfCellFourierDecay432.lean:60:40: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldNativeMfCellFourierDecay432.lean:60:40: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldNativeMfCellFourierDecay432.lean:61:17: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.actualOldNativeHistAliasWeightLinearMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeMfCellPhaseCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeMfCellCap432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeMfCellFourierDecay432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

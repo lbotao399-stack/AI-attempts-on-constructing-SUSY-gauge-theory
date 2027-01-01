@@ -1,0 +1,15 @@
+ActualOldNativeTNonprincipalScaledEntry432.lean:71:87: warning: 'norm_num' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldNativeTNonprincipalScaledEntry432.lean:71:144: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldNativeTNonprincipalScaledEntry432.lean:71:144: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldNativeTNonprincipalScaledEntry432.lean:66:99: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.actualOldNativeTNonprincipalScaledEntry432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

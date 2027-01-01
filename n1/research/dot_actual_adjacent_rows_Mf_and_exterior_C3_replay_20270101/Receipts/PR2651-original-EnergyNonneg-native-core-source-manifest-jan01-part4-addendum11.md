@@ -1,0 +1,5 @@
+# PR2651 part4 addendum 11: original pure scalar ratio eligibility and missing actual branch producer
+
+B7 exact narrow mathematical ACCEPT Jan 1 01:22 incl appended direct native source pin. Original Components/Regions/Integrand exact cited blobs, actual finite original selectedRatioMayer coefficient/exponent without extra guard, pure ratio scalar selected once and same chart, no tensor leg or old hard/rare profile. Genuine nonempty physical block insertion leaves the ratio-omitted observer pointwise identical only if same complete actual dependency/old guards/source/whole-site physical record, original numerical values and one saturated Used marginal. Missing literal actualProvenanceRegisteredBranchPhysicalOwner in original main explicitly not fabricated; existing named read bridge is only conditional. No arbitrary pAllowed symmetry, native replay, or score.
+
+- PR2651-actual-old-original-components-integrand-ratio-insertion-eligibility-source-jan01.md SHA256 0265e31c08c6f49cf3bf9d9bb0f7a94306579c5bbf28bb2c627bf6e80ec50294
