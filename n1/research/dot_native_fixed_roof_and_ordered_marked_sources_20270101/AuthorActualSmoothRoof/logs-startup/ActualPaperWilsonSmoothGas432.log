@@ -1,0 +1,10 @@
+ActualPaperWilsonSmoothGas432.lean:90:8: warning: `continuous_finset_prod` has been deprecated: Use `continuous_finsetProd` instead
+'Paper.actualPaperSmoothStartupGas432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperSmoothStartupKBound432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeFaceCutoffChord432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeCutoffComponentGauge432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeCutoffComponentMeas432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperSmoothStartupForcedFamily432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeCutoffComponentMove432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperSmoothStartupMoves432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperSmoothStartupValid432' depends on axioms: [propext, Classical.choice, Quot.sound]
