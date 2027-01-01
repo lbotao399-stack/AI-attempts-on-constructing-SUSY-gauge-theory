@@ -18,6 +18,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [The cubic source](square-source.md) fixes the running coefficient of the supplied primitive by a current column independent of the vacuum pair. [The link calculation](cubic-link.md) evaluates its bare contact with a positive error bound. [Finite sector projection](cubic-sector.md) isolates the unique cubic in the signed vacuum measurement, including the separate zero-index term. The common-subtraction limit retains the hypotheses of the field construction. See [link](test_np_cubic.py) and [finite group](test_np_hypercubic.py) checks.
 
+* [Unequal distances](unequal-scales.md) gives a polynomial loss in inverse relative separation for the point-field expansion. This supplies the extra triple estimate used by the filtered product under the underlying marked-array hypotheses.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
