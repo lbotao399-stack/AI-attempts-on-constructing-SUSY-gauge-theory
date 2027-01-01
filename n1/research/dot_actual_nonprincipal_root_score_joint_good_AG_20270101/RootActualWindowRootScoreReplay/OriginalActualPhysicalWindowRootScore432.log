@@ -1,0 +1,9 @@
+'XuGap.OriginalActualPhysicalWindowRootScore432.windowInversePrice_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualPhysicalWindowRootScore432.actual_local_inverse_from_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualPhysicalWindowRootScore432.actual_selected_covariance_jet_from_physical_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
