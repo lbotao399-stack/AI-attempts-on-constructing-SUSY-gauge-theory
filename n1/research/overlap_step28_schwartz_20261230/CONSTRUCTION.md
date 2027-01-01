@@ -78,6 +78,9 @@ error is bounded by the square of the lattice Laplacian.
 [Relative gauge fixing](FOREST.md) gives a nonlinear bound on all
 fine links, the uniform flat Hessian gap and the unique minimizing
 velocity in that gauge.
+[The pointwise optimization theorem](OPTIMUM.md) takes the actual
+extremum first on the full nonlinear fiber. It proves the same
+quadratic limit and the rooted derivative of every global optimizer.
 [The linearized clover](CLOVERTREE.md) on every minimizing lift gives
 the affine quarter with a volume-independent second-difference error.
 [The actual Wilson force](SCORE.md) on those same lifts gives

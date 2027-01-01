@@ -27,9 +27,11 @@ proves
 \]
 
 Every displayed limit exists and the least value is attained.
-Here one minimizes **coefficients of curves**. This statement does
-not exchange the minimum and the limit, take an infinite-volume
-limit, or evaluate a conditional partition function.
+Here one minimizes **coefficients of curves**. A separate
+[optimization theorem](OPTIMUM.md) proves the same limit when one
+optimizes first over the complete fiber at every parameter. Both
+statements concern fixed finite volume. Neither evaluates a conditional
+partition function.
 
 ## Proof on the group
 

@@ -1799,6 +1799,27 @@ open ChargeLimit.Physical
 #check ChargeLimit.Forest.tight
 #check ChargeLimit.Forest.uniform_gap
 #check ChargeLimit.Forest.estimate
+#check ChargeLimit.Optimum.Slope.recover
+#check ChargeLimit.Optimum.compact
+#check ChargeLimit.Optimum.automatic
+#check ChargeLimit.Optimum.minimize
+#check ChargeLimit.Optimum.maximize
+#check ChargeLimit.Optimum.reserve
+#check ChargeLimit.Optimum.minimizer
+#check ChargeLimit.Optimum.minimum_limit
+#check ChargeLimit.Optimum.approximate_minimum
+#check ChargeLimit.Optimum.maximizer
+#check ChargeLimit.Optimum.maximum_limit
+#check ChargeLimit.Optimum.approximate_maximum
+#check ChargeLimit.Optimum.exchange
+#check ChargeLimit.Optimum.weighted
+#check ChargeLimit.Optimum.for_cutoff
+#check ChargeLimit.Optimum.response_anchored
+#check ChargeLimit.Optimum.force_bound
+#check ChargeLimit.Optimum.equations
+#check ChargeLimit.Optimum.modes
+#check ChargeLimit.Optimum.signed
+#check ChargeLimit.Optimum.witnesses
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3581,6 +3602,27 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Forest.tight
 #print axioms ChargeLimit.Forest.uniform_gap
 #print axioms ChargeLimit.Forest.estimate
+#print axioms ChargeLimit.Optimum.Slope.recover
+#print axioms ChargeLimit.Optimum.compact
+#print axioms ChargeLimit.Optimum.automatic
+#print axioms ChargeLimit.Optimum.minimize
+#print axioms ChargeLimit.Optimum.maximize
+#print axioms ChargeLimit.Optimum.reserve
+#print axioms ChargeLimit.Optimum.minimizer
+#print axioms ChargeLimit.Optimum.minimum_limit
+#print axioms ChargeLimit.Optimum.approximate_minimum
+#print axioms ChargeLimit.Optimum.maximizer
+#print axioms ChargeLimit.Optimum.maximum_limit
+#print axioms ChargeLimit.Optimum.approximate_maximum
+#print axioms ChargeLimit.Optimum.exchange
+#print axioms ChargeLimit.Optimum.weighted
+#print axioms ChargeLimit.Optimum.for_cutoff
+#print axioms ChargeLimit.Optimum.response_anchored
+#print axioms ChargeLimit.Optimum.force_bound
+#print axioms ChargeLimit.Optimum.equations
+#print axioms ChargeLimit.Optimum.modes
+#print axioms ChargeLimit.Optimum.signed
+#print axioms ChargeLimit.Optimum.witnesses
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4298,5 +4340,17 @@ run_cmd do
   checkInput env `ChargeLimit.Forest.sectionMap true
   checkInput env `ChargeLimit.Forest.Slice true
   checkInput env `ChargeLimit.Forest.optimum true
+  checkInput env `ChargeLimit.Optimum.Slope true
+  checkInput env `ChargeLimit.Optimum.Velocity true
+  checkInput env `ChargeLimit.Optimum.Rooted true
+  checkInput env `ChargeLimit.Optimum.Trial true
+  checkInput env `ChargeLimit.Optimum.Minimizes true
+  checkInput env `ChargeLimit.Optimum.Maximizes true
+  checkInput env `ChargeLimit.Optimum.minimum true
+  checkInput env `ChargeLimit.Optimum.maximum true
+  checkInput env `ChargeLimit.Optimum.Large true
+  checkInput env `ChargeLimit.Optimum.profile true
+  checkInput env `ChargeLimit.Optimum.rooted true
+  checkInput env `ChargeLimit.Optimum.stripe true
 
 end ChargeLimitAudit

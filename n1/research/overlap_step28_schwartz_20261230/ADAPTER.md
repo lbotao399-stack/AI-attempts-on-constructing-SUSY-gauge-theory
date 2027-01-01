@@ -27,6 +27,11 @@ The comparison imports neither an interacting-limit estimate nor a
 choice of equation signs from these references. It tests the definitions
 using the pinned [paper modules](VERIFY.md).
 
+For a test **after global maximization** of the same cutoff weight,
+[the optimized sign theorem](OPTIMUM.md) gives a nonzero distinction
+in both chiralities for every allowed mode. It holds at every period
+larger than one for all sufficiently large couplings $\beta$.
+
 ## Chain rule on the actual links
 
 Keep a root $x$, direction $i$, color $a$ and the same odd factor

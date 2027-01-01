@@ -1,6 +1,6 @@
 # The signed Maxwell response on minimizing SU(2) curves
 
-[Verification](VERIFY.md) · [Finite overlap modes](DISPERSION.md) · [Equation convention](ADAPTER.md) · [Constrained coefficient](TREE.md) · [Real action](WHITNEY.md) · [Clover](CLOVERTREE.md) · [Construction](CONSTRUCTION.md)
+[Verification](VERIFY.md) · [Actual extrema](OPTIMUM.md) · [Finite overlap modes](DISPERSION.md) · [Equation convention](ADAPTER.md) · [Constrained coefficient](TREE.md) · [Real action](WHITNEY.md) · [Clover](CLOVERTREE.md) · [Construction](CONSTRUCTION.md)
 
 ## Result for the literal Wilson force
 

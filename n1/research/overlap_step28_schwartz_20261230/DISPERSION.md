@@ -1,6 +1,6 @@
 # From the finite overlap to the two chiral readings
 
-[Verification](VERIFY.md) · [Constrained response](SCORE.md) · [Clover](CLOVERTREE.md) · [Channel](CHANNEL.md) · [Construction](CONSTRUCTION.md)
+[Verification](VERIFY.md) · [Actual extrema](OPTIMUM.md) · [Constrained response](SCORE.md) · [Clover](CLOVERTREE.md) · [Channel](CHANNEL.md) · [Construction](CONSTRUCTION.md)
 
 The following results in `ChargeLimit.Dispersion` hold for the
 operator `Paper.overlap` at the trivial field. They fix the

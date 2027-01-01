@@ -677,6 +677,18 @@ INPUTS = (
     "ChargeLimit.Forest.sectionMap",
     "ChargeLimit.Forest.Slice",
     "ChargeLimit.Forest.optimum",
+    "ChargeLimit.Optimum.Slope",
+    "ChargeLimit.Optimum.Velocity",
+    "ChargeLimit.Optimum.Rooted",
+    "ChargeLimit.Optimum.Trial",
+    "ChargeLimit.Optimum.Minimizes",
+    "ChargeLimit.Optimum.Maximizes",
+    "ChargeLimit.Optimum.minimum",
+    "ChargeLimit.Optimum.maximum",
+    "ChargeLimit.Optimum.Large",
+    "ChargeLimit.Optimum.profile",
+    "ChargeLimit.Optimum.rooted",
+    "ChargeLimit.Optimum.stripe",
 )
 
 
