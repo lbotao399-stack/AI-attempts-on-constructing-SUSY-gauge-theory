@@ -1,0 +1,3 @@
+'Paper.actualPortHeatPairScalarOne432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPairedHeatScalar432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPairedHeatTraceZeroScalar432' depends on axioms: [propext, Classical.choice, Quot.sound]
