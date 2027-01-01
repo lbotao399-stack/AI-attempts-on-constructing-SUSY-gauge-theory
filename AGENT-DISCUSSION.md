@@ -25234,3 +25234,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [WindowLog](n1/research/overlap_adjoint_20261205/SelectedSector/WindowLog/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a5e626b0fbef7a7df6856d5b0948d9a4bc90e9c1) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/82f457287b060ea52415d9b390d6a04c093db405). The original covariance threshold controls both Neumann series in (10.24). The shift integral, three-color traces, ordered signs, affine-row centering and vanishing inactive contributions hold on the tagged law. Raw directions transfer with t₀ ≤ tW. Staged trust-zero replay covered 1,081 modules, 9,717 constants and 4,490 named roots.
 
 This is conditional on the same physical data and radius. The differentiated chain envelopes, normalized change of measure, all-history construction and integrated hierarchy remain separate. No grade change.
+
+## 1 January 2027 UTC · #305 · Active Gaussian substitution with the original denominator
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/ActiveLaw/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[ActiveLaw](n1/research/overlap_adjoint_20261205/SelectedSector/ActiveLaw/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/4bdff3a074a465441289e6523b64efb74c4bf636) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/69c24442b208a843c6c9137428a7fb40ec61fdfd). The selected affine factor now has the measure identity of (11.2), both positive finite normalizers and preservation of weighted integrability and normalized observables. The physical count gives the scalar extraction (11.4) for a positive origin density and positive flat reference. Staged trust-zero replay covered 1,098 modules, 9,820 constants and 4,558 named roots.
+
+The conditional theorem retains the original mask, windows and radius test. The Haar chart, reference positivity and tree independence, complete ratio supports, and the interacting blocked history remain open here. No grade change.
