@@ -1,0 +1,26 @@
+ActualPortReflectedEmptyPolynomial432.lean:16:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortOriginalReflectedPhysicalPairEmpty432`:
+  [LinearOrder (Tx (CSide m B) (Fin 3) ⊕ Tx (CSide m B) (Fin 3))]
+  [LinearOrder (Single (CSide m B) ⊕ Single (CSide m B))]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder
+  (Tx (CSide m B) (Fin 3) ⊕
+    Tx (CSide m B) (Fin 3))] [LinearOrder (Single (CSide m B) ⊕ Single (CSide m B))] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortReflectedEmptyPolynomial432.lean:23:56: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵O̵r̵i̵g̵i̵n̵a̵l̵R̵e̵f̵l̵e̵c̵t̵e̵d̵P̵h̵y̵s̵i̵c̵a̵l̵P̵a̵i̵r̵P̵o̵l̵y̵n̵o̵m̵i̵a̵l̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵O̵r̵i̵g̵i̵n̵a̵l̵T̵o̵P̵h̵y̵s̵i̵c̵a̵l̵S̵i̵g̵m̵a̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵E̵m̵u̵R̵e̵f̵l̵e̵c̵t̵e̵d̵O̵r̵i̵g̵i̵n̵a̵l̵S̵i̵g̵m̵a̵W̵o̵r̵d̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵E̵m̵u̵D̵i̵r̵e̵c̵t̵O̵r̵i̵g̵i̵n̵a̵l̵S̵i̵g̵m̵a̵W̵o̵r̵d̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵P̵h̵y̵s̵i̵c̵a̵l̵R̵e̵f̵l̵e̵c̵t̵e̵d̵S̵i̵g̵m̵a̵W̵o̵r̵d̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵P̵h̵y̵s̵i̵c̵a̵l̵P̵r̵e̵S̵i̵g̵m̵a̵W̵o̵r̵d̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵P̵h̵y̵s̵i̵c̵a̵l̵T̵o̵O̵r̵i̵g̵i̵n̵a̵l̵S̵i̵g̵m̵a̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵P̵h̵y̵s̵i̵c̵a̵l̵W̵o̵r̵d̵P̵a̵r̵i̵t̵y̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵E̵m̵u̵R̵e̵a̵d̵e̵r̵S̵c̵a̵l̵e̵4̵3̵2̵,̵Y̵M̵.̵C̵F̵.̵R̵e̵f̵l̵e̵c̵t̵.̵c̵h̵o̵r̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵L̵i̵s̵t̵.̵m̵a̵p̵_̵n̵i̵l̵,̵L̵i̵s̵t̵.̵p̵r̵o̵d̵_̵n̵i̵l̵,̵m̵a̵p̵_̵o̵n̵e̵,̵s̵t̵a̵r̵_̵o̵n̵e̵,̵m̵u̵l̵_̵o̵n̵e̵,̵o̵n̵e̵_̵m̵u̵l̵,̵o̵n̵e̵_̵s̵m̵u̵l̵,̵B̵o̵o̵l̵.̵f̵a̵l̵s̵e̵_̵e̵q̵_̵t̵r̵u̵e̵,̵i̵f̵_̵f̵a̵l̵s̵e̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲O̲r̲i̲g̲i̲n̲a̲l̲R̲e̲f̲l̲e̲c̲t̲e̲d̲P̲h̲y̲s̲i̲c̲a̲l̲P̲a̲i̲r̲P̲o̲l̲y̲n̲o̲m̲i̲a̲l̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲O̲r̲i̲g̲i̲n̲a̲l̲T̲o̲P̲h̲y̲s̲i̲c̲a̲l̲S̲i̲g̲m̲a̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲E̲m̲u̲R̲e̲f̲l̲e̲c̲t̲e̲d̲O̲r̲i̲g̲i̲n̲a̲l̲S̲i̲g̲m̲a̲W̲o̲r̲d̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲E̲m̲u̲D̲i̲r̲e̲c̲t̲O̲r̲i̲g̲i̲n̲a̲l̲S̲i̲g̲m̲a̲W̲o̲r̲d̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲P̲h̲y̲s̲i̲c̲a̲l̲R̲e̲f̲l̲e̲c̲t̲e̲d̲S̲i̲g̲m̲a̲W̲o̲r̲d̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲P̲h̲y̲s̲i̲c̲a̲l̲P̲r̲e̲S̲i̲g̲m̲a̲W̲o̲r̲d̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲P̲h̲y̲s̲i̲c̲a̲l̲T̲o̲O̲r̲i̲g̲i̲n̲a̲l̲S̲i̲g̲m̲a̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲P̲h̲y̲s̲i̲c̲a̲l̲W̲o̲r̲d̲P̲a̲r̲i̲t̲y̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲E̲m̲u̲R̲e̲a̲d̲e̲r̲S̲c̲a̲l̲e̲4̲3̲2̲,̲ ̲Y̲M̲.̲C̲F̲.̲R̲e̲f̲l̲e̲c̲t̲.̲c̲h̲o̲r̲d̲,̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲_̲n̲i̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲L̲i̲s̲t̲.̲p̲r̲o̲d̲_̲n̲i̲l̲,̲ ̲m̲a̲p̲_̲o̲n̲e̲,̲ ̲s̲t̲a̲r̲_̲o̲n̲e̲,̲ ̲m̲u̲l̲_̲o̲n̲e̲,̲ ̲o̲n̲e̲_̲s̲m̲u̲l̲,̲ ̲B̲o̲o̲l̲.̲f̲a̲l̲s̲e̲_̲e̲q̲_̲t̲r̲u̲e̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortOriginalReflectedPhysicalPairEmpty432' depends on axioms: [propext, Classical.choice, Quot.sound]

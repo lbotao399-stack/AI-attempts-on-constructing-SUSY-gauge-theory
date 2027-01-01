@@ -1,0 +1,2 @@
+# Exact signed mirror labels
+Actual original Signed.mirror first/second temporal orientation maps the true square to the inverse forward square at adjacent fine basepoint transported by actual temporal link; purely spatial square equals the unchanged forward path at reflected node. Exact signed path and displacement, no continuum or pointwise equivalence with temporal forward at same node. Native trust0 EXIT0 all three roots propext/Quot.sound only.
