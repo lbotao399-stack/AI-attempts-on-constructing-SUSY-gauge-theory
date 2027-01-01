@@ -259,3 +259,18 @@ Chronological append-only verbatim record of all inline PDF annotations and auth
   >
   > 我给的这些批注的那个markdown也默认同步保存github
 - **Resolution:** Fast-forwarded `origin/work/flagship-article-20261230` (`PR #2574`) directly so every manuscript revision pushes immediately to the main flagship branch on GitHub, added [`main.comments.md`](main.comments.md) (synchronized alongside `main.comments.txt`) directly in `paper/flagship/` on GitHub, and permanently updated local global rules (`~/.gemini/GEMINI.md`) and [`lbotao399-stack/research-writing-skills`](https://github.com/lbotao399-stack/research-writing-skills) so `<pdf-basename>.comments.md` is always saved and pushed to GitHub by default.
+
+---
+
+## Round 6 — `2026-12-31 17:37 PST`
+
+**Location:** Section 2.1 (`Transfer matrix and lattice Hamiltonian of the pure gauge field`), Page 11, item `(2)`
+
+### Comment 6.1 — Why no gauge fixing is involved in the transfer-matrix decomposition
+- **Selected excerpt:**
+  ```text
+  In temporal gauge (U(t,x),0 = 1), a
+  ```
+- **Verbatim user comment:**
+  > I can t understand why we have a gauge  fixing here
+- **Resolution:** Removed the misleading `"In temporal gauge ($U_{(t,\mathbf x),0}=1$)"` phrase and explained directly from the **un-gauge-fixed** four-dimensional path integral how integrating freely over the temporal links $h(\mathbf x) := U_{(t,\mathbf x),0} \in \operatorname{SU}(2)$ factorizes automatically into $K\circ P$: just as $A_0$ in continuum Yang–Mills theory has no time derivative and acts as the Lagrange multiplier enforcing Gauss's law, conjugation invariance $W_\beta\bigl(h(\mathbf x)U'_e h(\mathbf y)^{-1}U_e^{-1}\bigr) = W_\beta\bigl(U'_e((U^{h^{-1}})_e)^{-1}\bigr)$ absorbs $h(\mathbf x)$ into the spatial gauge shift $\widetilde U := U^{h^{-1}}$ ($\mathrm{d}U = \mathrm{d}\widetilde U$), so integrating over the temporal links $h(\mathbf x) = U_{(t,\mathbf x),0}$ **is** the Gauss-law gauge-invariance projection $P$, while the remaining timelike-plaquette weight $\prod_{e\in E_{\mathrm{sp}}}W_\beta(U'_e\widetilde U_e^{-1})$ defines the kinetic integral operator $K$.

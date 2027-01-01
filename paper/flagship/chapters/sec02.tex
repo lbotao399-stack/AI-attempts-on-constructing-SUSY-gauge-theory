@@ -127,23 +127,31 @@ is positive semidefinite.
 \end{proof}
 
 \paragraph{Transfer matrix and lattice Hamiltonian of the pure gauge field.}
-The physical role of the positive-semidefiniteness property in Lemma~\ref{lattice:weight} appears clearly in the pure gauge integral (before adding the gluino): slicing the four-dimensional torus $\Lambda=(\Z/n)\times\Lambda_{\mathrm{sp}}$ along Euclidean time $t=x_0\in\Z/n$, where $\Lambda_{\mathrm{sp}}=(\Z/n)^3$, rewrites the four-dimensional Euclidean path integral as $\Tr(T^n)$ for a self-adjoint operator $T\ge0$ advancing quantum states by one Euclidean time step $\Delta\tau=a$~\cite{wilson,os-lattice}. Let $E_{\mathrm{sp}}=\{(\mathbf x,k):\mathbf x\in\Lambda_{\mathrm{sp}},\,k\in\{1,2,3\}\}$ be the $3n^3$ oriented spatial links of one time slice, and form the single-slice Hilbert space $\cH_{\mathrm{slice}}:=L^2\bigl(\SU(2)^{E_{\mathrm{sp}}},\dd U\bigr)$, where $\dd U=\prod_{e\in E_{\mathrm{sp}}}\dd U_e$. On $\cH_{\mathrm{slice}}$ define three bounded self-adjoint operators:
+The physical role of the positive-semidefiniteness property in Lemma~\ref{lattice:weight} appears clearly in the pure gauge integral (before adding the gluino): slicing the four-dimensional torus $\Lambda=(\Z/n)\times\Lambda_{\mathrm{sp}}$ along Euclidean time $t=x_0\in\Z/n$, where $\Lambda_{\mathrm{sp}}=(\Z/n)^3$, rewrites the un-gauge-fixed four-dimensional Euclidean path integral directly as $\Tr(T^n)$ for a self-adjoint operator $T\ge0$ advancing quantum states by one Euclidean time step $\Delta\tau=a$~\cite{wilson,os-lattice}. Let $E_{\mathrm{sp}}=\{(\mathbf x,k):\mathbf x\in\Lambda_{\mathrm{sp}},\,k\in\{1,2,3\}\}$ be the $3n^3$ oriented spatial links of one time slice, and form the single-slice Hilbert space $\cH_{\mathrm{slice}}:=L^2\bigl(\SU(2)^{E_{\mathrm{sp}}},\dd U\bigr)$, where $\dd U=\prod_{e\in E_{\mathrm{sp}}}\dd U_e$.
+
+No gauge is fixed in the integral: between slices $t$ (spatial links $U_e:=U_{(t,\mathbf x),k}$) and $t+1$ (spatial links $U'_e:=U_{(t+1,\mathbf x),k}$) we integrate freely over all temporal links $h(\mathbf x):=U_{(t,\mathbf x),0}\in\SU(2)$. Just as $A_0$ in continuum Yang--Mills theory has no time derivative and acts as the Lagrange multiplier enforcing Gauss's law, each temporal link enters the timelike plaquette $U_{(t,\mathbf x;\,0,k)}=h(\mathbf x)U'_eh(\mathbf y)^{-1}U_e^{-1}$ ($\mathbf y=\mathbf x+\hat k$) only through a spatial gauge shift $(U^g)_{\mathbf x,k}:=g(\mathbf x)U_{\mathbf x,k}g(\mathbf y)^{-1}$: by conjugation invariance of $W_\beta$,
+\[
+W_\beta\bigl(h(\mathbf x)U'_eh(\mathbf y)^{-1}U_e^{-1}\bigr)
+=W_\beta\bigl(U'_eh(\mathbf y)^{-1}U_e^{-1}h(\mathbf x)\bigr)
+=W_\beta\Bigl(U'_e\bigl((U^{h^{-1}})_e\bigr)^{-1}\Bigr).
+\]
+Changing the slice-$t$ integration variable to $\widetilde U:=U^{h^{-1}}$ ($U=\widetilde U^h$, $\dd U=\dd\widetilde U$) therefore splits each Euclidean time step on $\cH_{\mathrm{slice}}$ into three bounded self-adjoint operators:
 \begin{enumerate}[label=(\arabic*)]
 \item \emph{Spatial potential half-weight $M$.} Plaquettes lying entirely inside one time slice have the weight $\prod_{p\subset\Lambda_{\mathrm{sp}}}W_\beta(U_p)\ge0$, representing $\ee^{-aV(U)}$ for the magnetic potential energy; we split it symmetrically into the multiplication operator
 \[
 (M\Psi)(U):=\Bigl(\prod_{p\subset\Lambda_{\mathrm{sp}}}W_\beta(U_p)\Bigr)^{1/2}\Psi(U),\qquad M^\dagger=M\ge0 .
 \]
-\item \emph{Temporal kinetic integral operator $K$.} In temporal gauge ($U_{(t,\mathbf x),0}=1$), a timelike plaquette above $e=(\mathbf x,k)$ between slices $t$ and $t+1$ has holonomy $U'_eU_e^{-1}\approx\exp(\ii a^2F_{0k})$, carrying the Euclidean electric kinetic action. Its transition amplitude defines the integral operator $K$ on $\cH_{\mathrm{slice}}$ mapping $\Psi$ to the function $K\Psi$ given by
+\item \emph{Temporal kinetic integral operator $K$.} Once the temporal links $h(\mathbf x)$ have been absorbed into $\widetilde U=U^{h^{-1}}$, the remaining timelike-plaquette factor $\prod_{e\in E_{\mathrm{sp}}}W_\beta(U'_e\widetilde U_e^{-1})$ weights the displacement $U'_e\widetilde U_e^{-1}$ of each spatial link across one step $\Delta\tau=a$ (the Euclidean electric kinetic transition amplitude), defining the integral operator
 \begin{equation}\label{eq:lattice-K}
-(K\Psi)(U'):=\int_{\SU(2)^{E_{\mathrm{sp}}}}\Bigl(\prod_{e\in E_{\mathrm{sp}}}W_\beta(U'_eU_e^{-1})\Bigr)\,\Psi(U)\,\dd U .
+(K\Psi)(U'):=\int_{\SU(2)^{E_{\mathrm{sp}}}}\Bigl(\prod_{e\in E_{\mathrm{sp}}}W_\beta(U'_e\widetilde U_e^{-1})\Bigr)\,\Psi(\widetilde U)\,\dd\widetilde U .
 \end{equation}
-Because $W_\beta(U'_eU_e^{-1})$ is Hermitian and positive semidefinite on each link $e$ by Lemma~\ref{lattice:weight}, their tensor product is positive semidefinite on $\cH_{\mathrm{slice}}$, so $K^\dagger=K\ge0$.
-\item \emph{Gauge-invariance projection $P$.} A spatial gauge transformation $h:\Lambda_{\mathrm{sp}}\to\SU(2)$ acts on spatial links by $(U^h)_{\mathbf x,k}:=h(\mathbf x)\,U_{\mathbf x,k}\,h(\mathbf x+\hat k)^{-1}$. Averaging over normalized Haar measure $\dd h:=\prod_{\mathbf x\in\Lambda_{\mathrm{sp}}}\dd h(\mathbf x)$ defines the orthogonal projection onto the physical subspace $\cH_{\mathrm{phys}}:=P\cH_{\mathrm{slice}}$ of gauge-invariant wave functions:
+Because $W_\beta(U'_e\widetilde U_e^{-1})$ is Hermitian and positive semidefinite on each link $e$ by Lemma~\ref{lattice:weight}, their tensor product is positive semidefinite on $\cH_{\mathrm{slice}}$, so $K^\dagger=K\ge0$.
+\item \emph{Gauss-law gauge-invariance projection $P$.} Integrating over the temporal link variables $h(\mathbf x)=U_{(t,\mathbf x),0}\in\SU(2)$ with normalized Haar measure $\dd h:=\prod_{\mathbf x\in\Lambda_{\mathrm{sp}}}\dd h(\mathbf x)$ averages the wave function over all spatial gauge transformations, defining the orthogonal projection onto the physical subspace $\cH_{\mathrm{phys}}:=P\cH_{\mathrm{slice}}$ of gauge-invariant states:
 \begin{equation}\label{eq:lattice-P}
-(P\Psi)(U):=\int_{\SU(2)^{\Lambda_{\mathrm{sp}}}}\Psi(U^h)\,\dd h,\qquad P^\dagger=P=P^2 .
+(P\Psi)(\widetilde U):=\int_{\SU(2)^{\Lambda_{\mathrm{sp}}}}\Psi(\widetilde U^h)\,\dd h,\qquad P^\dagger=P=P^2 .
 \end{equation}
 \end{enumerate}
-Gauge invariance of $\Tr U_p$ and conjugation invariance of $W_\beta$ on $(U'^h)_e(U^h)_e^{-1}=h(\mathbf x)U'_eU_e^{-1}h(\mathbf x)^{-1}$ imply $PM=MP$ and $PK=KP$. Defining the one-step \emph{transfer matrix} $T:=PMKMP$ (Figure~\ref{fig:lattice-transfer}, right), positivity $K\ge0$ gives
+Gauge invariance of $\Tr U_p$ and conjugation invariance of $W_\beta$ on $(U'^h)_e(\widetilde U^h)_e^{-1}=h(\mathbf x)U'_e\widetilde U_e^{-1}h(\mathbf x)^{-1}$ imply $PM=MP$ and $PK=KP$. Defining the one-step \emph{transfer matrix} $T:=PMKMP$ (Figure~\ref{fig:lattice-transfer}, right), positivity $K\ge0$ gives
 \begin{equation}\label{eq:lattice-transfer}
 T=PMKMP=(K^{1/2}MP)^\dagger(K^{1/2}MP)\ge0,\qquad \Tr_{\cH_{\mathrm{slice}}}(T^n)=\int\prod_pW_\beta(U_p)\prod_{x,\mu}\dd U_{x,\mu} .
 \end{equation}
@@ -173,11 +181,11 @@ T=PMKMP=(K^{1/2}MP)^\dagger(K^{1/2}MP)\ge0,\qquad \Tr_{\cH_{\mathrm{slice}}}(T^n
   {action order (right to left): gauge projection $P\to$ half spatial weight $M\to$ temporal kernel $K\to M\to P$};
 \end{scope}
 \end{tikzpicture}
-\caption{The positive transfer matrix $T=PMKMP$ in \eqref{eq:lattice-transfer}. Left: integrating the gauge projection $P$ over slice gauge transformations $h(x)$ supplies the temporal links of each space-time plaquette $h_xU'_eh_y^{-1}U_e^{-1}$. Right: right-to-left operator order acting on a wave function $\Psi(U)\in\cH_{\mathrm{slice}}$ of one time slice.}
+\caption{The positive transfer matrix $T=PMKMP$ in \eqref{eq:lattice-transfer}. Left: integrating the Gauss-law projection $P$ over $h(x)=U_{(x_0,x),0}$ supplies the un-gauge-fixed temporal links of each space-time plaquette $h_xU'_eh_y^{-1}U_e^{-1}$. Right: right-to-left operator order acting on a wave function $\Psi(U)\in\cH_{\mathrm{slice}}$ of one time slice.}
 \label{fig:lattice-transfer}
 \end{figure}
 
-To verify the trace identity in \eqref{eq:lattice-transfer}, note that $PMKMP=MKMP$, so $T^n=(MKMP)^n$. For the step from slice $t$ (links $U^{(t)}$) to slice $t+1$ (links $U^{(t+1)}$), changing variable $U\mapsto U^{(t)}:=U^{h^{(t)}}$ in $(KPM\Psi)(U^{(t+1)})$ turns $U'_eU_e^{-1}$ on $e=(\mathbf x,k)$ ($\mathbf y=\mathbf x+\hat k$) into $U^{(t+1)}_eh^{(t)}(\mathbf y)^{-1}(U^{(t)}_e)^{-1}h^{(t)}(\mathbf x)$, which is conjugate to the temporal plaquette $U_{(t,\mathbf x;\,0,k)}=h^{(t)}(\mathbf x)U^{(t+1)}_eh^{(t)}(\mathbf y)^{-1}(U^{(t)}_e)^{-1}$ when $h^{(t)}(\mathbf x)=:U_{(t,\mathbf x),0}$ is identified with the temporal link variable (Figure~\ref{fig:lattice-transfer}, left). Hence $T$ has the explicit integral kernel
+Indeed, since $PMKMP=MKPM$, reversing the substitution $U=\widetilde U^{h^{(t)}}$ ($\widetilde U=(U^{(t)})^{(h^{(t)})^{-1}}$) between slices $t$ and $t+1$ writes the integral kernel of $T$ directly in terms of the spatial links $U^{(t)},U^{(t+1)}$ and the temporal links $h^{(t)}(\mathbf x)=U_{(t,\mathbf x),0}$ (Figure~\ref{fig:lattice-transfer}, left):
 \begin{align*}
 T\bigl(U^{(t+1)},U^{(t)}\bigr)
 &=\int_{\SU(2)^{\Lambda_{\mathrm{sp}}}}\dd h^{(t)}\,M\bigl(U^{(t+1)}\bigr)\,M\bigl(U^{(t)}\bigr)\\

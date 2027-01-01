@@ -235,3 +235,15 @@ Verbatim User Instruction:
 Status / Action Summary:
 Addressed: created paper/flagship/main.comments.md containing the full chronological verbatim Markdown record of all 5 rounds of inline PDF comments and resolutions, pushed it directly to origin/work/flagship-article-20261230 (PR #2574), and permanently updated ~/.gemini/GEMINI.md and lbotao399-stack/research-writing-skills so <pdf-basename>.comments.md is always saved and pushed to GitHub by default on every revision step.
 ================================================================================
+
+================================================================================
+[2026-12-31 17:37 PST]
+File: paper/flagship/main.pdf
+Location: Section 2.1 ("Transfer matrix and lattice Hamiltonian of the pure gauge field"), Page 11, item (2)
+Selected Excerpt:
+In temporal gauge (U(t,x),0 = 1), a
+Verbatim User Comment:
+I can t understand why we have a gauge  fixing here
+Status / Action Summary:
+Addressed: removed the misleading "In temporal gauge (U_{(t,\mathbf x),0}=1)" wording and explained directly from the un-gauge-fixed 4D path integral how integrating freely over the temporal links h(\mathbf x) := U_{(t,\mathbf x),0} (the lattice counterpart of the continuum Lagrange multiplier A_0 enforcing Gauss's law) uses conjugation invariance W_\beta(h(\mathbf x)U'_e h(\mathbf y)^{-1}U_e^{-1}) = W_\beta(U'_e((U^{h^{-1}})_e)^{-1}) and the Haar shift \widetilde U := U^{h^{-1}} to factorize automatically into the Gauss-law projection P and the bare link-transition kinetic integral operator K.
+================================================================================
