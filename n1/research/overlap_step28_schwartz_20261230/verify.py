@@ -1222,6 +1222,13 @@ INPUTS = (
     "ChargeLimit.VectorLoop.expansion",
     "ChargeLimit.VectorLoop.subtracted_limit",
     "ChargeLimit.VectorLoop.fixed_ratio",
+    "ChargeLimit.FiniteScreen.lattice_eq",
+    "ChargeLimit.FiniteScreen.summable_bound",
+    "ChargeLimit.FiniteScreen.radial_bound",
+    "ChargeLimit.FiniteScreen.fixed_discrete",
+    "ChargeLimit.FiniteScreen.low_eq",
+    "ChargeLimit.FiniteScreen.low_convergence",
+    "ChargeLimit.FiniteScreen.soft_int",
 )
 
 

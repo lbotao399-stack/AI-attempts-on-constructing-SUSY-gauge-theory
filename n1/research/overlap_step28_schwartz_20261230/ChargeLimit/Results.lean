@@ -247,6 +247,7 @@ import ChargeLimit.GLAngular
 import ChargeLimit.GLChart
 import ChargeLimit.GLPhysical
 import ChargeLimit.GLTheorem
+import ChargeLimit.FSLowPart
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

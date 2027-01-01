@@ -2661,6 +2661,13 @@ open ChargeLimit.Physical
 #check ChargeLimit.VectorLoop.expansion
 #check ChargeLimit.VectorLoop.subtracted_limit
 #check ChargeLimit.VectorLoop.fixed_ratio
+#check ChargeLimit.FiniteScreen.lattice_eq
+#check ChargeLimit.FiniteScreen.summable_bound
+#check ChargeLimit.FiniteScreen.radial_bound
+#check ChargeLimit.FiniteScreen.fixed_discrete
+#check ChargeLimit.FiniteScreen.low_eq
+#check ChargeLimit.FiniteScreen.low_convergence
+#check ChargeLimit.FiniteScreen.soft_int
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5305,6 +5312,13 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.VectorLoop.expansion
 #print axioms ChargeLimit.VectorLoop.subtracted_limit
 #print axioms ChargeLimit.VectorLoop.fixed_ratio
+#print axioms ChargeLimit.FiniteScreen.lattice_eq
+#print axioms ChargeLimit.FiniteScreen.summable_bound
+#print axioms ChargeLimit.FiniteScreen.radial_bound
+#print axioms ChargeLimit.FiniteScreen.fixed_discrete
+#print axioms ChargeLimit.FiniteScreen.low_eq
+#print axioms ChargeLimit.FiniteScreen.low_convergence
+#print axioms ChargeLimit.FiniteScreen.soft_int
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6601,5 +6615,12 @@ run_cmd do
   checkInput env `ChargeLimit.VectorLoop.expansion true
   checkInput env `ChargeLimit.VectorLoop.subtracted_limit true
   checkInput env `ChargeLimit.VectorLoop.fixed_ratio true
+  checkInput env `ChargeLimit.FiniteScreen.lattice_eq true
+  checkInput env `ChargeLimit.FiniteScreen.summable_bound true
+  checkInput env `ChargeLimit.FiniteScreen.radial_bound true
+  checkInput env `ChargeLimit.FiniteScreen.fixed_discrete true
+  checkInput env `ChargeLimit.FiniteScreen.low_eq true
+  checkInput env `ChargeLimit.FiniteScreen.low_convergence true
+  checkInput env `ChargeLimit.FiniteScreen.soft_int true
 
 end ChargeLimitAudit
