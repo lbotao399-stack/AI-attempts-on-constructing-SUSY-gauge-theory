@@ -9,6 +9,8 @@ Use the **first-partner** units of [the charge note](quantum-q.md), including th
 \]
 Let $a$ be the scalar pure-ghost primitive $\delta a=S^2$. The three-ghost space at $(2,2)$ is one-dimensional, and [the calculation](secondary.py) constructs $a$ from the trace bracket and checks the equation. In particular $da=S^2$.
 
+[The all-jet construction](all-jets.md) realizes the assumptions below in the formal fan model by two-chart descent.
+
 ## 1. Statement and precise assumptions
 
 Suppose the diagonal chiral multiplication $L$ and square homotopy $H$ satisfy

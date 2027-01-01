@@ -8,7 +8,7 @@ Start with [the explicit chain formula](quantum-q.md) and [its implementation](q
 
 * [The first secondary normalization](secondary.md) derives the leading product and homotopy images from the charge on small spaces, without product kernels. Under its operator hypotheses the normalized arrow satisfies $hk=-\xi$ in common units. Matching those hypotheses to physical fields and evaluating the separated square remain open.
 * [Reconstruction from the supercurrent](reduction.md) gives a formula for every entry at fixed cut in terms of separated Schwinger functions. Under the cited physical comparison the reduced normal form through $N=16$ has three unknown coefficients. The Schwinger integrals have not been evaluated here.
-* [The pure coefficient extension theorem](pure-extensions.md) shows that chiral multiplication through order two and a square homotopy through order three, **on all jets** in that class, extend to every higher order. Its lowest-degree cohomology argument needs independent review. Existence of the required low-order homotopies on arbitrary jets remains open.
+* [The pure coefficient extension theorem](pure-extensions.md) shows that chiral multiplication through order two and a square homotopy through order three, **on all jets** in that class, extend to every higher order. Its lowest-degree cohomology argument needs independent review. [Two-chart descent](all-jets.md) supplies a proposed all-jet construction in the absolute formal fan model. It gives $[d,L]=0$, $\{d,H\}=L^2$, $[L,H]=H^2=0$ in the pure class. The test of the chart comparison covers all single even jets through derivative degree four at first order.
 * [The finite-order obstruction](order.md) constrains the number of elementary letters a first correction must act on. [The composite-source BV equation](source-bv.md) realizes the first representative including arbitrarily many spectators, and gives a scale test for the physical map. Derivation from the microscopic BV action still requires a field and measure comparison.
 * [Separated multiplication](separated.md) studies existence and uniqueness up to homotopy with finitely many selected letters at each perturbative order. [The separated square](separated-square.md) recovers the nonzero $X^2$ test using $q_0,q_1,q_2$ and the one-loop join. It also gives a finite rank-27 criterion independent of the general theorem. The actual physical projection at dimension fourteen still needs the comparison in §4 there.
 
@@ -31,6 +31,7 @@ python3 -B quantum_q.py --first-arrow --check-square /tmp/P.json > /tmp/kX.json
 python3 -B secondary.py
 python3 -B test_order.py
 python3 -B test_pure.py
+python3 -B test_charts.py
 python3 -B test_reduction.py
 python3 -B separated_square.py --output /tmp/separated_row.json
 cmp separated_row.json /tmp/separated_row.json

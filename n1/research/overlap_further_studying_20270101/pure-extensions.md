@@ -2,6 +2,8 @@
 
 This is a formal result about the perturbative BV complex. Its application is to [the small normalization test](secondary.md) and the arbitrary-jet problem in [Quantum-BPS-Ring §9](https://github.com/lbotao399-stack/Quantum-BPS-Ring/blob/86eeab26c07b5b144f67d4e5b7ebda3ff67b3b55/nonperturbative-lift/research/09-secondary-pairing.md). We use the ordinary polynomial current algebra in the proof, with no odd variable in that Lie algebra. In this case the lowest possible cohomology with tensor coefficients has a useful degree bound.
 
+[Two-chart descent](all-jets.md) gives a separate construction of the low orders and of the full homotopy in the absolute formal fan model. The extension criterion below only needs the pure operator complex and its cohomology bound.
+
 **Extension theorem.** Use $d=\sum h^i q_i$ of [the charge note](quantum-q.md). Work in the class of operators with pure positive-ghost coefficients and only derivatives with respect to even jets, with $j$ such derivatives at order $h^j$. Allow all jet indices. Work on invariants and with the gradings of [the secondary note](secondary.md).
 
 1. A solution of $[d,L]=0$ through order two on all jets extends to all orders in this class. With fixed terms through order one any two full extensions differ by a $[d,-]$ boundary in this class.
