@@ -2415,6 +2415,12 @@ open ChargeLimit.Physical
 #check ChargeLimit.Screening.wilson_limit
 #check ChargeLimit.Screening.screening_eq
 #check ChargeLimit.Screening.modes
+#check ChargeLimit.Annulus.angular
+#check ChargeLimit.Annulus.logarithm
+#check ChargeLimit.Annulus.third
+#check ChargeLimit.Annulus.fifth
+#check ChargeLimit.Annulus.boundary
+#check ChargeLimit.Annulus.midpoint
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4813,6 +4819,12 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Screening.wilson_limit
 #print axioms ChargeLimit.Screening.screening_eq
 #print axioms ChargeLimit.Screening.modes
+#print axioms ChargeLimit.Annulus.angular
+#print axioms ChargeLimit.Annulus.logarithm
+#print axioms ChargeLimit.Annulus.third
+#print axioms ChargeLimit.Annulus.fifth
+#print axioms ChargeLimit.Annulus.boundary
+#print axioms ChargeLimit.Annulus.midpoint
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5903,5 +5915,7 @@ run_cmd do
   checkInput env `ChargeLimit.Screening.screening_eq true
   checkInput env `ChargeLimit.Screening.wilson_limit true
   checkInput env `ChargeLimit.Screening.discrete true
+  checkInput env `ChargeLimit.Annulus.logarithm true
+  checkInput env `ChargeLimit.Annulus.angular true
 
 end ChargeLimitAudit

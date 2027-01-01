@@ -1022,6 +1022,8 @@ INPUTS = (
     "ChargeLimit.Screening.screening_eq",
     "ChargeLimit.Screening.wilson_limit",
     "ChargeLimit.Screening.discrete",
+    "ChargeLimit.Annulus.logarithm",
+    "ChargeLimit.Annulus.angular",
 )
 
 
