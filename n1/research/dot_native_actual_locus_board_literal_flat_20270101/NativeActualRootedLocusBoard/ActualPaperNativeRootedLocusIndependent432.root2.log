@@ -1,0 +1,8 @@
+ActualPaperNativeRootedLocusIndependent432.lean:66:4: warning: 'change (if pingS b.threshold (i.val.1.val.2 \ i.val.2) V.1 then _ else 0) = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Paper.actualPaperNativeLocusMoldValue432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeLocusStrictGoodEq432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeRootedExponentL432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeRootedOriginalFueled432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeRootedBoard432' depends on axioms: [propext, Classical.choice, Quot.sound]
