@@ -1,0 +1,56 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-01T21:35:16+08:00
+Source base f1e28f1ec186cfaca1361868f8a3976617406df0
+One-list statement tree 4fec4146cc4a385c7ce7b3372f98642fab95ab4f
+334 upstream source pins, 334 verified object files
+31 new modules, 1 import and query file, two separate output directories
+91 public theorems, 21 public definitions
+112 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 ec9fc8ba38074065d7adc6ffbca2cc25693bed59beb43226408831183608d8c5
+0e5fc9f89d6179c8d67adad8ee7a8317370bf692b3ff44e599ed1a81b807f04f MODULES.sha256
+f6d0f32af63b6cad797a7c6a3744f13d209f7b10883c3122c0aaa8dab4753882 declarations.tsv
+1ce1c9e49b3bbd56776d3570089e3547ba7ca925d5f089ab30ebeafc219e14ce upstream.tsv
+56bc838bacadd9394d43172e96e420b9902ff700037309121a8726c93e3acd2f outputs.sha256
+b0c3967507ae5e2a9bc79dc9b0abdc1288ae9e107e1dcd86bc74f2e1dbcc8076 upstream-objects.sha256
+c25efb1ddd7c80eb6f465cc0abbc81f856879c3230db4afbc64c041e86c94d21 axioms.json
+5b4146456fe369697587eb76fc289930fabf7a3de1fff7da2b8ad494b1e4a8f7 verify.py
+Source rebuild from empty local output, upstream reused
+ok TargetOverlapRow/Chord 2027-01-01T21:35:20+08:00
+ok TargetOverlapRow/Quarter 2027-01-01T21:35:24+08:00
+ok TargetOverlapRow/Disk 2027-01-01T21:35:28+08:00
+ok TargetOverlapRow/Analytic 2027-01-01T21:35:32+08:00
+ok TargetOverlapRow/Cauchy 2027-01-01T21:35:35+08:00
+ok TargetOverlapRow/Tangent 2027-01-01T21:35:40+08:00
+ok TargetOverlapRow/Footprint 2027-01-01T21:35:43+08:00
+ok TargetOverlapRow/Support 2027-01-01T21:35:47+08:00
+ok TargetOverlapRow/Overlap 2027-01-01T21:35:51+08:00
+ok TargetOverlapRow/Shift 2027-01-01T21:35:54+08:00
+ok TargetOverlapRow/Hermitian 2027-01-01T21:35:58+08:00
+ok TargetOverlapRow/Uniform 2027-01-01T21:36:02+08:00
+ok TargetOverlapRow/Row 2027-01-01T21:36:05+08:00
+ok TargetOverlapRow/Reading 2027-01-01T21:36:09+08:00
+ok TargetOverlapRow/Strength 2027-01-01T21:36:13+08:00
+ok TargetOverlapRow/Letter 2027-01-01T21:36:16+08:00
+ok TargetOverlapRow/Doubled 2027-01-01T21:36:20+08:00
+ok TargetOverlapRow/Actual 2027-01-01T21:36:24+08:00
+ok TargetOverlapRow/Gram 2027-01-01T21:36:27+08:00
+ok TargetOverlapRow/Half 2027-01-01T21:36:31+08:00
+ok TargetOverlapRow/RowPrice 2027-01-01T21:36:35+08:00
+ok TargetOverlapRow/Transport 2027-01-01T21:36:39+08:00
+ok TargetOverlapRow/Contact 2027-01-01T21:36:42+08:00
+ok TargetOverlapRow/Joint 2027-01-01T21:36:46+08:00
+ok TargetOverlapRow/Integrate 2027-01-01T21:36:50+08:00
+ok TargetOverlapRow/Result 2027-01-01T21:36:53+08:00
+ok TargetOverlapRow/Backward 2027-01-01T21:36:57+08:00
+ok TargetOverlapRow/Site 2027-01-01T21:37:01+08:00
+ok TargetOverlapRow/Symmetric 2027-01-01T21:37:04+08:00
+ok TargetOverlapRow/Generator 2027-01-01T21:37:08+08:00
+ok TargetOverlapRow/Array 2027-01-01T21:37:12+08:00
+ok CheckOverlapRow 2027-01-01T21:37:15+08:00
+byte-exact
+Cold verification finished 2027-01-01T21:37:15+08:00
+Independent process, leanchecker -v --fresh CheckOverlapRow
+replaying CheckOverlapRow with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 20:40.21
+Maximum resident set size (kbytes): 8385676
+Exit status: 0
+Replay and integrity verification finished 2027-01-01T21:55:59+08:00
