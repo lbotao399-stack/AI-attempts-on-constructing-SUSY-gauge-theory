@@ -588,7 +588,87 @@ For the chosen sector, Step~28 uses the actual current norm estimates, not a dec
 \]
 where $C_\infty$ is invertible and the maps preserve the adjoint. The inverse coupling satisfies $\beta_q\sim(3/\pi^2)\log(1/a_q)$. This uses the ordered product of the two-by-two charged one-mark matrices, not just the running of the scalar coupling in Step~12.
 
-Second, the normalized short-distance words, including their reflected products, approach their free Wick readings with errors controlled by fixed profile seminorms. Let $Y_q$ be the vector of such a word on the vacuum, $E$ the projection onto the translation-invariant vectors, $H=P_0$, and $c_q(s)$ its vacuum value in sector $s$. The central disintegration of Step~21 gives
+\paragraph{The first marked block on the physical lattice.}
+Let $\widetilde V_\mu(x)=U_\mu(x)U_\mu(x+\hat\mu)$ at the odd
+sites, so that the gluino link in the lattice section of the main article is
+$\Ad(\widetilde V_\mu(x))$. The first block is the deterministic
+two-link map followed by an ordinary block of ratio $b$.
+There is only one noisy gauge block. Let $\widetilde V_*$ be
+the two-link image of the independently repaired fine gauge field,
+and let $X$ be the compatible field obtained by clipping
+$\widetilde V$ in its tree gauge against the repaired output field.
+Write $P_1$ for the occupied projection at $\widetilde V_*$,
+$P_0$ for that at $X$, and $P'$ for the output projection.
+The auxiliary spinor column is $S(X)$.
+
+\emph{First-block source identity.}
+On a chart with its sector tests in place, the occupied part
+of the marked transfer is as follows. Let $A$ be the original
+ordered product of lattice fields, in its finite occupied-word
+representation, and let $F$ be the incoming interaction polynomial.
+The initial restoration of the microscopic occupied state is
+part of $F$. Let $Q$ be the ordered product of the changes of
+reference from $X$ to $\widetilde V_*$. For the rectangular
+spinor transfer $\mathcal C_S$,
+\[
+ \mathcal C_{S(X)} A E_{P_1}(F)\Psi_{P_1}
+ =
+ \mathcal C_{S(X)} A E_{P_1}(F)Q\Psi_{P_0}.
+\]
+Here $E_P$ evaluates particle and hole generators as canonical
+operations projected by $1-P$ and $P$. If $A_F,A_G$ are the
+fine and coarse columns of the rectangular transfer defined by
+$S(X)$, its matrix at the first step for real arguments is
+\[
+ \mathcal G=A_F P_0 A_F^*+A_G(1-P')A_G^*.
+\]
+It uses $P_0$, not $P_1$; the incoming arguments still use $P_1$. The compatible gap of this Gram matrix keeps the chosen scalar logarithm on the chart.
+With first incoming graph and scalar zero, write
+$\lambda,Y$ for the scalar and graph of this compression and
+$I',C'$ for the stationary scalar and graph at the output.
+Relative to the stationary output state the multiplier is
+\[
+  e^{I'+\log\lambda}\,
+  \exp\!\left(\sum_{ij}(Y-C')_{ij}p_i h_j\right)
+  \mathcal W(A,F,Q).
+\]
+The $p_i,h_j$ are formal particle and hole generators.
+The polynomial $\mathcal W$ is the ordered Wick evaluation,
+including the contact of the raw bilinear. The common scalar
+and graph are taken only once.
+
+To prove the identity, group the changed links so that a
+plaquette containing two changes belongs to one group.
+During successive replacement each plaquette is then from
+one of the original two fields. The ordered projected rotations
+thus give $Q\Psi_{P_0}=\Psi_{P_1}$; the admitted intermediate
+middle-lattice fields have the rank congruence of the index
+argument. The rectangular formula applies to the common
+compatible field $X$. The clipping estimate is used for
+$P_0$ and $S(X)$ in the \emph{same} tree gauge; separate
+small-plaquette bounds in two different tree gauges do not
+give this assertion. None of the incoming arguments is changed.
+When an optional test is expanded, use the bounded local path
+expansion of the changes; the identity of occupied states is
+used on the intact charts only.
+
+For the integration, expand the ordered Wick paths, the occupied
+changes, graph and scalar before joining supports. A contraction
+joins both input supports, also when its output degree is zero.
+Retain the complete numerical windows, repair dependencies and
+negative tests in the joined supports. The conditional Gaussian
+in a joined region is the marginal of the selected Gaussian of
+the gauge block, not an inverse of a restricted precision matrix.
+At fixed held data the covariance of the used variables has
+zero cross entries between disjoint complete joined components.
+Their retained Haar variables and joint repair restrictions
+factor as well. Regroup their signed coefficients
+in the output exterior algebra before its connected expansion.
+This is the connected-coefficient construction for the original
+marked functional, in particular the two-, four- and eight-field
+tests used here.
+
+The main article uses a finite-test criterion. For the stronger conclusion with all compact separated profiles, suppose instead that the normalized short-distance words, including their reflected products, approach their free Wick readings with errors controlled by fixed profile seminorms. Let $Y_q$ be the vector of such a word on the vacuum, $E$ the projection onto the translation-invariant vectors, $H=P_0$, and $c_q(s)$ its vacuum value in sector $s$. The central disintegration of Step~21 gives
 \[
   \int |c_q(s)|^2\,d\mu(s)=\|EY_q\|^2\le\|e^{-T a_q H}Y_q\|^2.
 \]
