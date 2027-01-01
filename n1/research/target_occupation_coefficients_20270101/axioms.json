@@ -1,0 +1,422 @@
+{
+  "TargetOccupationCoefficients.absoluteSum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.absolute_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.admission": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.all_orders": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.amount": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.at_point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.atom": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.atom_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.atom_integral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.atom_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.atoms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.beyond_first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.beyond_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.bounded_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.cap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.charged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.coefficient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.complete": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.cutoff_degree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.disk_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.disk_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.exact_reading": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.excess": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.finite_degree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.from_array": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.from_atoms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.generating": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.generating_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.generating_eval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.generating_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.in_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.insert_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.isolate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.membership": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.no_odd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.normalized": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.odd_atom": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.odd_coefficient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.odd_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.odd_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.on_uniform": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.order_three": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.orderedSets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.packet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.packet_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.positive_excess": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.quartic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.radius_exact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.remainderCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.rescale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.residual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.residual_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.roster": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.same": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.saturated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.seriesWord": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.sharp_disk": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.sharp_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.shrink": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.shrink_odd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.split_excess": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.split_orders": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.stratum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.sub_nodup": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.subsequence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.support_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.switched_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.tested": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.twice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.two_radii": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.two_radii_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.uniform_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.unique": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.vacancy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.vacancy_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.variation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.variation_complex": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.variation_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.variation_exact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.variation_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.variation_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.weighted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetOccupationCoefficients.weighted_total": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
