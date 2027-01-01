@@ -177,6 +177,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [One conserved current for both seam laws](separated-currents.md) returns the two exact equations through the same five coordinates. It retains the collar price in the force and estimates the normalized divergence against separated low fields. [Checks](test_np_separated_currents.py) cover the spin multiplicities and every intermediate residual.
 
+* [Opposite fluxes in one box](mixed-normalization.md) calibrates both charged masses by the same positive coefficient and obtains the derivative of the magnetic ratio. Averaging the seam orbit allows the measurement on the scalar quotient. [Checks](test_np_mixed_normalization.py) include a control for unbounded changes of basis.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.

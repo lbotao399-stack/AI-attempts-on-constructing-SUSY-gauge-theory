@@ -12,7 +12,7 @@ def sign(p):
 
 
 n = 0
-sums = [0]*5
+sums = [0]*7
 for p in permutations(range(4)):
     for s in product((-1, 1), repeat=4):
         if sign(p)*s[0]*s[1]*s[2]*s[3] != 1:
@@ -29,9 +29,9 @@ for p in permutations(range(4)):
                 star += u*sign([a, b, i, j])
         A, B = 1+Q(f+star, 2), 1+Q(f-star, 2)
         assert A*B == v*v
-        for i, term in enumerate((v*f, v*v*f, v*v*(f-1), A*(A-2), A*(B-1))):
+        for i, term in enumerate((v*f, v*v*f, v*v*(f-1), A*(A-2), A*(B-1), v*v*(A-1), v*v*(B-1))):
             sums[i] += term
-assert n == 192 and sums == [0, 2*n, n, 0, 0]
+assert n == 192 and sums == [0, 2*n, n, 0, 0, n, n]
 
 
 def add(x, y, c=1):
