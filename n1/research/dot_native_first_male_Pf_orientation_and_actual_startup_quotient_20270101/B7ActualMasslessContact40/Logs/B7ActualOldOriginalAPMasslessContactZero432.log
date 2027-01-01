@@ -1,0 +1,8 @@
+'B7ActualOldOriginalObsGauge.actual_A_four_kernel_contact_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_four_kernel_contact_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_A_contact_zero_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_contact_zero_unit' depends on axioms: [propext, Classical.choice, Quot.sound]

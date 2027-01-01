@@ -1,0 +1,8 @@
+src/B7ActualOldOriginalMasslessKernelDet432.lean:12:56: warning: Variable name `hm1` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'B7ActualOldOriginalObsGauge.actual_massless_kernel_det_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,8 @@
+Step05ActualNativeUniformInverseEnergy432.lean:13:10: warning: Variable name `hB` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.rawTopNativeUniformInverseEnergy432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
