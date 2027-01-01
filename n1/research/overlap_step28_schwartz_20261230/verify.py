@@ -947,6 +947,14 @@ INPUTS = (
     "ChargeLimit.FreeHessian.activity",
     "ChargeLimit.Saddle.Model",
     "ChargeLimit.Saddle.models",
+    "ChargeLimit.Saddle.Fits",
+    "ChargeLimit.Saddle.Doubling",
+    "ChargeLimit.Saddle.total",
+    "ChargeLimit.Saddle.centerMass",
+    "ChargeLimit.Saddle.expense",
+    "ChargeLimit.Saddle.damping",
+    "ChargeLimit.Saddle.tail",
+    "ChargeLimit.Saddle.comparison",
 )
 
 

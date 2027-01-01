@@ -2240,6 +2240,18 @@ open ChargeLimit.Physical
 #check ChargeLimit.FreeHessian.amplitude_bound
 #check ChargeLimit.Saddle.Model
 #check ChargeLimit.Saddle.models
+#check ChargeLimit.Saddle.geometry
+#check ChargeLimit.Saddle.windows
+#check ChargeLimit.Saddle.size_lower
+#check ChargeLimit.Saddle.size_upper
+#check ChargeLimit.Saddle.coercive
+#check ChargeLimit.Saddle.zoom_error
+#check ChargeLimit.Saddle.weighted
+#check ChargeLimit.Saddle.mass
+#check ChargeLimit.Saddle.integral_hi
+#check ChargeLimit.Saddle.integral_lo
+#check ChargeLimit.Saddle.global_hi
+#check ChargeLimit.Saddle.comparison
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4463,6 +4475,18 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.FreeHessian.amplitude_bound
 #print axioms ChargeLimit.Saddle.Model
 #print axioms ChargeLimit.Saddle.models
+#print axioms ChargeLimit.Saddle.geometry
+#print axioms ChargeLimit.Saddle.windows
+#print axioms ChargeLimit.Saddle.size_lower
+#print axioms ChargeLimit.Saddle.size_upper
+#print axioms ChargeLimit.Saddle.coercive
+#print axioms ChargeLimit.Saddle.zoom_error
+#print axioms ChargeLimit.Saddle.weighted
+#print axioms ChargeLimit.Saddle.mass
+#print axioms ChargeLimit.Saddle.integral_hi
+#print axioms ChargeLimit.Saddle.integral_lo
+#print axioms ChargeLimit.Saddle.global_hi
+#print axioms ChargeLimit.Saddle.comparison
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5475,5 +5499,13 @@ run_cmd do
   checkInput env `ChargeLimit.FreeHessian.activity true
   checkInput env `ChargeLimit.Saddle.Model true
   checkInput env `ChargeLimit.Saddle.models true
+  checkInput env `ChargeLimit.Saddle.Fits true
+  checkInput env `ChargeLimit.Saddle.Doubling true
+  checkInput env `ChargeLimit.Saddle.total true
+  checkInput env `ChargeLimit.Saddle.centerMass true
+  checkInput env `ChargeLimit.Saddle.expense true
+  checkInput env `ChargeLimit.Saddle.damping true
+  checkInput env `ChargeLimit.Saddle.tail true
+  checkInput env `ChargeLimit.Saddle.comparison true
 
 end ChargeLimitAudit
