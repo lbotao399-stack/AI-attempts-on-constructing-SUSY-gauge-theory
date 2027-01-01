@@ -1,0 +1,4 @@
+'Paper.actualPortAdjointOrthogonalRows432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalPreCARPairGauge432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalPreCARLocalBilinear432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalPreCARLocalGauge432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+# Actual original rendered scalar, physical tree geometry and local source
+
+Strict native Lean 4.32 source-only receipts, independently reviewed. These exact component statements register the original physical operators and measure pieces without adjusting any assessment.
+
+- Original GramM and RelayZ: exact common numerical reset on both sides of an existing true relay, with original carrier, finite forest average and original city integral, preserving its original auxiliary hypotheses. Literal masked scalar exponent addition uses the actual ping event; no field-dependent mask is identified with a constant. Given the actual common rendered-board scalar and the same original J and full betaL, the physical wave, partition and fixed linear marked read agree with the constant-v reset; the normalized read is identical. The physical rendered-board equality is an explicit premise.
+- B1: exact raw Haar ratio product and literal compact log/angle under the same original active held chart. True original mandatory owner uniqueness under actual seed halo and anchor diameter bounds; physical five profile labels satisfy these bounds, yielding the original full product partition into actual owner and background factors. No arbitrary independent assignment or global interacting normalization.
+- U13: genuine original noncenter-to-tree last-read equivalence gives number of tree reads plus M^4 = N^4 and number of free reads 3N^4+M^4. Exact actual finite forward tagged integral, same gauge-invariant density and per-tag integrability hypotheses, same physical field. Original additive tree projector kills tree coordinates, fixes the corresponding slice and absorbs any other tag with the same coarse roots. No determinant or changing-measure assertion.
+- Cold: true original native Fourier anti-generator and site-supported Fine CAR word; physical dressed FC test is continuous in the literal stored gauge matrices; ordered whole word retains exact parity and support. No uniform continuum estimate.
+- Step05: actual nonlinear joint fine and coarse compensating frame curve, original G0 nearest-neighbor stencil, physical cell anchor, periodization and weighted algebra receipts. Component identities are not full interacting normalized transfer.
+
+All source/receipt files and checksum manifest are included. No new complete U03/U04 gate and no score change.

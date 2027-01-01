@@ -1,0 +1,1 @@
+Exact full original P4 radial db398888/log58147b3a native strict std3/independent B7 ACCEPT. Same actual joint fine/noise C4 scalar plus all literal signed original old3/old4 weighted bank derivatives. Chooses actual finite direction radius, exact normalized Taylor equals literal original P4 before correction. No multivar inherited bank or uniform derivative/bank radius inferred.

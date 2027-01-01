@@ -1,0 +1,35 @@
+ActualPortEmuUndoubledSourceOperator432.lean:14:11: warning: Variable name `a` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortEmuUndoubledSourceOperator432.lean:14:13: warning: Variable name `b` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortEmuUndoubledSourceOperator432.lean:15:12: warning: Variable name `c` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortEmuUndoubledSourceOperator432.lean:15:14: warning: Variable name `a` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortEmuUndoubledSourceOperator432.lean:60:42: warning: This simp argument is unused:
+  YM.CF.Flare.ton
+
+Hint: Omit it from the simp argument list.
+  simp [̵Y̵M̵.̵C̵F̵.̵E̵m̵u̵.̵z̵o̵n̵e̵A̵,̵Y̵M̵.̵C̵F̵.̵E̵m̵u̵.̵t̵r̵a̵i̵n̵,̵Y̵M̵.̵C̵F̵.̵F̵l̵a̵r̵e̵.̵t̵o̵n̵,̵r̵o̵l̵l̵C̵,̵L̵i̵s̵t̵.̵m̵a̵p̵_̵m̵a̵p̵]̵[̲Y̲M̲.̲C̲F̲.̲E̲m̲u̲.̲z̲o̲n̲e̲A̲,̲ ̲Y̲M̲.̲C̲F̲.̲E̲m̲u̲.̲t̲r̲a̲i̲n̲,̲ ̲r̲o̲l̲l̲C̲,̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲_̲m̲a̲p̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortEmuUndoubledSourceOperator432.lean:60:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Paper.actualPortSigmaEmbInjective432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuUndoubledWordEmb432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuUndoubledEvalEmb432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuUndoubledWordOperator432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuUndoubledEvalOperator432' depends on axioms: [propext, Classical.choice, Quot.sound]

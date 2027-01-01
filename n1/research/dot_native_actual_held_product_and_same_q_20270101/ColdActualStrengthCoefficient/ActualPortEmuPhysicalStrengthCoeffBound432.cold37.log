@@ -1,0 +1,3 @@
+'Paper.actualPortTargetPauliEntryNorm432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetPauliTraceBound432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetStrengthCoeffNorm432' depends on axioms: [propext, Classical.choice, Quot.sound]

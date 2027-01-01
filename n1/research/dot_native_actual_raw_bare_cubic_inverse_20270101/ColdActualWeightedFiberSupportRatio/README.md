@@ -1,0 +1,2 @@
+# Exact scalar support and normalization
+The generic common complex fibre orientation can be applied only on nonzero real cutoff product; zero cutoff pays both weighted sides without evaluating Guard. Same fixed nonzero reference constants cancel from marked and empty ratios in totalized division, including zero denominator. No physical law, positivity or continuum is supplied by these scalar helpers alone. Native Lean 4.32 trust0 EXIT0 and all roots standard three axioms.

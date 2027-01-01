@@ -1,0 +1,10 @@
+ActualPortAuxPhysicalSeamPolynomial432.lean:43:41: warning: 'try exact Subsingleton.elim _ _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualPortAuxPhysicalSeamPolynomial432.lean:43:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPortAuxPhysicalSeamPolynomial432.lean:43:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Paper.actualPortAuxPhysicalSeamSigma432' depends on axioms: [propext, Classical.choice, Quot.sound]

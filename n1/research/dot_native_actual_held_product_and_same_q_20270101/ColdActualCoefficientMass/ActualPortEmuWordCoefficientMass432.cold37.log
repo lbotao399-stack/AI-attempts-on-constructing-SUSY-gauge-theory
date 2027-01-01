@@ -1,0 +1,13 @@
+ActualPortEmuWordCoefficientMass432.lean:39:48: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Paper.actualPortEmuWordCoeffMassNonneg432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuWordCoeffMassAppend432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuWordCoeffMassScale432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuWordCoeffMassFlatMap432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuWordCoeffMassMulTerm432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuWordCoeffMassMul432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuWordCoeffMassFinSum432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalDressedGenMassBound432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalDressedIntertwinerEntry432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalPreDressedGenMassBound432' depends on axioms: [propext, Classical.choice, Quot.sound]

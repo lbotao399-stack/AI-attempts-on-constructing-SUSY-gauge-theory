@@ -1,0 +1,84 @@
+graph 6381 sha 9dc6a2cb31fc487cab818c66fd7f40b1014d770e5bb0c9edcba634a65f463672 known parent 2043 dry-run exact candidates 33 hypothetical synced 2076
+goal YM.CF.Vale.Archer missing 1187 ready 170 critical_path_units 88
+goal YM.CF.Vp929.Stage.API missing 3421 ready 220 critical_path_units 583
+goal YM.CF.Vp929.Budget.Correction missing 3420 ready 220 critical_path_units 582
+goal YM.CF.Vp929.Fixed.Delivery missing 3906 ready 231 critical_path_units 615
+goal Paper.Step13 missing 4302 ready 237 critical_path_units 678
+goal Paper.Step08 missing 4301 ready 237 critical_path_units 678
+goal Paper.Step09 missing 4302 ready 237 critical_path_units 679
+goal Paper.Step10 missing 4300 ready 237 critical_path_units 677
+goal Paper.Step12 missing 4303 ready 237 critical_path_units 679
+goal Paper.Step24 missing 0 ready 0 critical_path_units 0
+goal YM.CF.Scree.Brief missing 0 ready 0 critical_path_units 0
+schedule lex workers 2 complete rounds 2180 modules 4305 first ['YM.AnalyticBridge.ANNULUS_GAUSSIAN_INTERFACE_1AD.Guard', 'YM.AnalyticBridge.ANNULUS_GAUSSIAN_INTERFACE_1AD.Void', 'YM.AnalyticBridge.ANNULUS_RATIO_INSERTIONS.CovBound', 'YM.AnalyticBridge.SELECTED_ORDERED_KERNELS.Frame', 'YM.AnalyticBridge.ANNULUS_RATIO_INSERTIONS.Brume', 'YM.AnalyticBridge.SELECTED_ORDERED_KERNELS.Slots', 'YM.AnalyticBridge.ANNULUS_RATIO_INSERTIONS.Buoy', 'YM.AnalyticNext.CONNECTED_ACTIVITY_JETS_E6.Fact', 'YM.AnalyticBridge.ANNULUS_RATIO_INSERTIONS.Arc', 'YM.CF.Fixed.Stencil']
+ finish YM.CF.Vale.Archer 1213
+ finish YM.CF.Vp929.Stage.API 2083
+ finish YM.CF.Vp929.Budget.Correction 2061
+ finish YM.CF.Vp929.Fixed.Delivery 2102
+ finish Paper.Step13 2179
+ finish Paper.Step08 2179
+ finish Paper.Step09 2180
+ finish Paper.Step10 2178
+ finish Paper.Step12 2180
+ finish Paper.Step24 0
+ finish YM.CF.Scree.Brief 0
+schedule lex workers 2 complete rounds 2169 modules 4305 first ['YM.AnalyticBridge.ANNULUS_GAUSSIAN_INTERFACE_1AD.Guard', 'YM.AnalyticBridge.ANNULUS_GAUSSIAN_INTERFACE_1AD.Void', 'YM.AnalyticBridge.ANNULUS_RATIO_INSERTIONS.CovBound', 'YM.AnalyticBridge.SELECTED_ORDERED_KERNELS.Frame', 'YM.AnalyticBridge.ANNULUS_RATIO_INSERTIONS.Brume', 'YM.AnalyticBridge.SELECTED_ORDERED_KERNELS.Slots', 'YM.AnalyticBridge.ANNULUS_RATIO_INSERTIONS.Buoy', 'YM.CF.Reef.Inert', 'YM.AnalyticBridge.ANNULUS_RATIO_INSERTIONS.Arc', 'YM.CF.Reef.Bronze']
+ finish YM.CF.Vale.Archer 607
+ finish YM.CF.Vp929.Stage.API 1752
+ finish YM.CF.Vp929.Budget.Correction 1751
+ finish YM.CF.Vp929.Fixed.Delivery 1957
+ finish Paper.Step13 2168
+ finish Paper.Step08 2168
+ finish Paper.Step09 2169
+ finish Paper.Step10 2167
+ finish Paper.Step12 2169
+ finish Paper.Step24 0
+ finish YM.CF.Scree.Brief 0
+schedule critical workers 2 complete rounds 2153 modules 4305 first ['YM.Next.MAXWELL.Jets', 'YM.Push.FREE_RESOLVENT.TensorPrice', 'YM.Next.MAXWELL.Kernel', 'YM.Push.FREE_RESOLVENT.Growth', 'YM.Next.MAXWELL.Turn', 'YM.Next.MAXWELL.Pole', 'YM.Next.MAXWELL.House', 'YM.Next.MAXWELL.Source', 'YM.Next.MAXWELL.Current', 'YM.Extra.WEAK_SCALING_ACTLAW.Geometry']
+ finish YM.CF.Vale.Archer 596
+ finish YM.CF.Vp929.Stage.API 1712
+ finish YM.CF.Vp929.Budget.Correction 1711
+ finish YM.CF.Vp929.Fixed.Delivery 1955
+ finish Paper.Step13 2152
+ finish Paper.Step08 2152
+ finish Paper.Step09 2153
+ finish Paper.Step10 2151
+ finish Paper.Step12 2153
+ finish Paper.Step24 0
+ finish YM.CF.Scree.Brief 0
+schedule lex workers 3 complete rounds 1556 modules 4305 first ['YM.AnalyticBridge.ANNULUS_GAUSSIAN_INTERFACE_1AD.Guard', 'YM.AnalyticBridge.ANNULUS_GAUSSIAN_INTERFACE_1AD.Void', 'YM.AnalyticBridge.ANNULUS_RATIO_INSERTIONS.CovBound', 'YM.AnalyticBridge.ANNULUS_RATIO_INSERTIONS.Brume', 'YM.AnalyticBridge.SELECTED_ORDERED_KERNELS.Frame', 'YM.AnalyticNext.CONNECTED_ACTIVITY_JETS_E6.Fact', 'YM.AnalyticBridge.ANNULUS_RATIO_INSERTIONS.Buoy', 'YM.AnalyticBridge.SELECTED_ORDERED_KERNELS.Slots', 'YM.CF.Fixed.Stencil', 'YM.AnalyticBridge.ANNULUS_RATIO_INSERTIONS.Arc']
+ finish YM.CF.Vale.Archer 809
+ finish YM.CF.Vp929.Stage.API 1472
+ finish YM.CF.Vp929.Budget.Correction 1460
+ finish YM.CF.Vp929.Fixed.Delivery 1489
+ finish Paper.Step13 1555
+ finish Paper.Step08 1555
+ finish Paper.Step09 1556
+ finish Paper.Step10 1554
+ finish Paper.Step12 1556
+ finish Paper.Step24 0
+ finish YM.CF.Scree.Brief 0
+schedule lex workers 3 complete rounds 1463 modules 4305 first ['YM.AnalyticBridge.ANNULUS_GAUSSIAN_INTERFACE_1AD.Guard', 'YM.AnalyticBridge.ANNULUS_GAUSSIAN_INTERFACE_1AD.Void', 'YM.AnalyticBridge.ANNULUS_RATIO_INSERTIONS.CovBound', 'YM.AnalyticBridge.ANNULUS_RATIO_INSERTIONS.Brume', 'YM.AnalyticBridge.SELECTED_ORDERED_KERNELS.Frame', 'YM.CF.Reef.Inert', 'YM.AnalyticBridge.ANNULUS_RATIO_INSERTIONS.Buoy', 'YM.AnalyticBridge.SELECTED_ORDERED_KERNELS.Slots', 'YM.CF.Reef.Bronze', 'YM.AnalyticBridge.ANNULUS_RATIO_INSERTIONS.Arc']
+ finish YM.CF.Vale.Archer 426
+ finish YM.CF.Vp929.Stage.API 1266
+ finish YM.CF.Vp929.Budget.Correction 1265
+ finish YM.CF.Vp929.Fixed.Delivery 1331
+ finish Paper.Step13 1462
+ finish Paper.Step08 1462
+ finish Paper.Step09 1463
+ finish Paper.Step10 1461
+ finish Paper.Step12 1463
+ finish Paper.Step24 0
+ finish YM.CF.Scree.Brief 0
+schedule critical workers 3 complete rounds 1437 modules 4305 first ['YM.Next.MAXWELL.Jets', 'YM.Push.FREE_RESOLVENT.TensorPrice', 'YM.Extra.WEAK_SCALING_ACTLAW.Geometry', 'YM.Next.MAXWELL.Kernel', 'YM.Push.FREE_RESOLVENT.Growth', 'YM.Next.WARD_BIN.Linear', 'YM.Next.MAXWELL.Turn', 'YM.Next.MAXWELL.Pole', 'YM.AnalyticBridge.SECTOR_AFFINE_JETS.Neighborhood', 'YM.Next.MAXWELL.House']
+ finish YM.CF.Vale.Archer 400
+ finish YM.CF.Vp929.Stage.API 1142
+ finish YM.CF.Vp929.Budget.Correction 1141
+ finish YM.CF.Vp929.Fixed.Delivery 1304
+ finish Paper.Step13 1436
+ finish Paper.Step08 1436
+ finish Paper.Step09 1437
+ finish Paper.Step10 1435
+ finish Paper.Step12 1437
+ finish Paper.Step24 0
+ finish YM.CF.Scree.Brief 0

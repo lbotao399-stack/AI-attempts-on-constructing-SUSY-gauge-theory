@@ -1,0 +1,12 @@
+'Step17Source.Occupied.Marked.rawTopActualSignedPriorTaylor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopActualSignedC3PriorLeading432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopActualSignedC3PriorQuartic432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopActualSignedC4PriorLeading432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

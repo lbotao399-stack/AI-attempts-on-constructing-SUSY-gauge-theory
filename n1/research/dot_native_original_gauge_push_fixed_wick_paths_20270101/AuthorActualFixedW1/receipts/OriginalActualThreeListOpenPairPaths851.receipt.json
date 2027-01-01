@@ -1,0 +1,17 @@
+{
+  "canonicalRun": "Jan01-1722-canonical3",
+  "directImportObjects": {
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+    "OriginalActualThreeListPhysicalPaths851": "70d3ebc86e3268b9e529fcfbcbfc0530303df0d278d134357f15877e18a7ac40"
+  },
+  "exit": 0,
+  "logSHA256": "012651bf398ca0702b2e6fedda643a8c83b1a1c39b716ae89e57b1c7758f3067",
+  "module": "OriginalActualThreeListOpenPairPaths851",
+  "objectSHA256": "26bdb50bcd05dbc1eacde5a671a768c1d0dd61917e5380904316df6560048b3a",
+  "priorStrictReuse": {
+    "receiptSHA256": "0532a43fc5aa7efdbc1814bb62787aeb90c07a04c9e1b64a28478a76462de599",
+    "run": "Jan01-1743-physical3"
+  },
+  "sourceSHA256": "315d7a200dac4fa11959f1807aa82eef57e5c0a517fe5b8cec835408a1bd985a",
+  "wallSeconds": 6.743827807993512
+}

@@ -1,0 +1,16 @@
+Step05ActualNativeFactorialConvolutionPrice432.lean:28:13: warning: Variable name `hD` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Step05ActualNativeFactorialConvolutionPrice432.lean:28:29: warning: Variable name `hy` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.rawTopNativeFactorialConvolutionScalar432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeFactorialConvolutionNorm432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

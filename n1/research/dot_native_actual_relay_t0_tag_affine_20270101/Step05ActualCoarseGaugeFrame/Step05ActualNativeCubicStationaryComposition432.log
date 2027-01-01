@@ -1,0 +1,6 @@
+Step05ActualNativeCubicStationaryComposition432.lean:26:13: warning: `ContinuousMultilinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+'Step17Source.Occupied.Marked.rawTopNativeCubicStationaryComposition432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

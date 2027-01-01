@@ -1,0 +1,8 @@
+ActualPortSignedSquareTransportShift432.lean:17:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualPortSignedSquareTransportShift432.lean:32:48: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Paper.actualPortSignedSquareFirstShift432' depends on axioms: [propext, Quot.sound]
+'Paper.actualPortSignedSquareSecondShift432' depends on axioms: [propext, Quot.sound]

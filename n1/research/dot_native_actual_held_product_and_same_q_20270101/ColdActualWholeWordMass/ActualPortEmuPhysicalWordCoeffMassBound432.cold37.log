@@ -1,0 +1,5 @@
+'Paper.actualPortEmuFieldCoeffBudgetNonneg432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuPhysicalFieldCoeffMassBound432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuMixedCoeffBudgetNonneg432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuMixedCoeffMassBound432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuWholeCoeffMassBound432' depends on axioms: [propext, Classical.choice, Quot.sound]

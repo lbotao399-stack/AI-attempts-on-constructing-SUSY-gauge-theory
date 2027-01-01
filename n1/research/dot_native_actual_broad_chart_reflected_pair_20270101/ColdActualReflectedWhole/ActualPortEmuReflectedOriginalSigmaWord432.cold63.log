@@ -1,0 +1,9 @@
+ActualPortEmuReflectedOriginalSigmaWord432.lean:40:44: warning: Variable name `X` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Paper.actualPortPhysicalReflectedSigmaWordEval432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuDirectOriginalSigmaWordEval432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuReflectedOriginalSigmaWordEval432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuReflectedPairOriginalSigmaEval432' depends on axioms: [propext, Classical.choice, Quot.sound]

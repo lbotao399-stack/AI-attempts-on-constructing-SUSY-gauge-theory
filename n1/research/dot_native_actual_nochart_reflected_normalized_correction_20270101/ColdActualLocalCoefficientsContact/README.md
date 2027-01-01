@@ -1,0 +1,2 @@
+# Exact generic local physical source contact
+General linear/quadratic local coefficients replace each physical sigma generator by lambda in separated spectators, with the exact physical charge C(q,p) contact on quadratic terms. Finite complex coefficient sums retain any signed reflected coefficients; hparts is the genuine original integration-by-parts premise, not yet discharged in this packet. No assumed universal -6 contact or factorization. Native trust0 EXIT0, both roots standard three axioms.

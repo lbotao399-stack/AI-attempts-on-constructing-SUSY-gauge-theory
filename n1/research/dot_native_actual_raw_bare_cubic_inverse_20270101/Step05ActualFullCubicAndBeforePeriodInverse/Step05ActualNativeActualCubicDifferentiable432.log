@@ -1,0 +1,18 @@
+Step05ActualNativeActualCubicDifferentiable432.lean:45:31: warning: Variable name `hψ0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Step05ActualNativeActualCubicDifferentiable432.lean:50:5: warning: Variable name `hcd` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Step05ActualNativeActualCubicDifferentiable432.lean:50:23: warning: Variable name `hκ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.rawTopNativeActualCubicDifferentiable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

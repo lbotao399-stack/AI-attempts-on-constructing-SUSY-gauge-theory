@@ -1,0 +1,5 @@
+'Paper.actualPortPhysicalCARGenFine432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalCARLocalFine432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalCARMixedFine432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalCARWordFine432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuDressedPhysicalFine432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+# Actual physical active chart, signed scalar compensation, and local operator source
+
+Strict Lean 4.32 source and receipt packet; original physical source registration, independently reviewed. No assessment change.
+
+- Root: exact literal original forced negative compensation of the masked scalar support roster leaves the selected cold sum; original support flags and city measure are used under the explicit threshold hypothesis. No identification of different source records or field-dependent scalar reset.
+- B1: exact actual held field completion and active chart surjectivity for the same fixed replica, selected mean and frozen field. True active/frozen decomposition of the old free non-tree product Haar measure, with actual tree values one and explicit integrability for iterated integration. Under actual positive definite Win covariance, the restricted active Haar integral is the original unscaled inverse-covariance Gaussian integral with determinant, half-ball indicator and exact one Haar sinc factor per active link. Original profile nonzero supplies the local half-ball guard, and the profile extraction retains every other factor. No global interacting measure normalization or moving-field factorization asserted.
+- Cold: original whole local FC operator depends only on actual visited fine square vertices (at most 80 per word occurrence). Exact PRE CAR ordered product with conjugated fixed Z word coefficients. Gauge dependence and algebraic expansion, not a continuum estimate.
+- Step05: original completed neutral force solve, signed native parent path and pin reserve, exact polar absent-slot factorial convolution; local cubic smooth bump series and actual stored exp(±A) ordered path descriptor, stationary cubic orbit and original P2 cross relation. Physical multivariate remainder remains distinct from these exact component receipts.
+
+Sources and standard-axiom query logs are included; no binary proof artifacts. No new complete U03/U04 gate or change to any official score.

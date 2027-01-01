@@ -1,0 +1,11 @@
+Step05ActualNativePhysicalJetUniformPrice432.lean:17:58: warning: Variable name `hD` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.rawTopNativePhysicalPathCoeffUniform432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativePhysicalCovCoeffUniform432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

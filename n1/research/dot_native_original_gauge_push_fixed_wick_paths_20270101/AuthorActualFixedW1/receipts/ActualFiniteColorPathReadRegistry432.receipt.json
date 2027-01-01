@@ -1,0 +1,13 @@
+{
+  "canonicalRun": "Jan01-1722-canonical3",
+  "directImportObjects": {
+    "ActualOccupiedCountableColourPath432": "8ad878cec6d354f731e4bd4d5830da08c4d8325a94fe5fe27b643ae11a73892c",
+    "OriginalActualThreeListOpenPairPaths851": "26bdb50bcd05dbc1eacde5a671a768c1d0dd61917e5380904316df6560048b3a"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "ActualFiniteColorPathReadRegistry432",
+  "objectSHA256": "a3ef7b2641b458cbd58528af8a288ff28db8d44248a99d13e1671d781b11306c",
+  "sourceSHA256": "15388ec841c34178c9cb32c695097195532e083c6376dc8239c64e3a81cf8962",
+  "wallSeconds": 5.9065749809960835
+}

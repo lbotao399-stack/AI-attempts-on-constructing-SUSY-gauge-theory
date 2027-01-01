@@ -1,0 +1,21 @@
+b1-resume/ActualOldNativeOwnerPreHaarChartRemoval432.lean:28:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeOwnerPreHaarChartRemoval432`:
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+b1-resume/ActualOldNativeOwnerPreHaarChartRemoval432.lean:59:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeOwnerPreChartProfileProduct432`:
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+b1-resume/ActualOldNativeOwnerPreHaarChartRemoval432.lean:67:7: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeOwnerPreHaarChartRemoval432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeOwnerPreChartProfileProduct432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

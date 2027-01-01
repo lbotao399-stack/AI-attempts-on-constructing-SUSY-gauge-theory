@@ -1,0 +1,12 @@
+'Step17Source.Occupied.Marked.actualOldRawLocalGaugeCoordinatesMeasure432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldRawLocalGaugeCoordinatesFirst432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldRawLocalGaugeCoordinatesSecond432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldRawLocalGaugeCoordinatesReduced432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

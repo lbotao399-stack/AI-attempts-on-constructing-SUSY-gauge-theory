@@ -1,0 +1,17 @@
+ActualOldNativeRawReverseLikelihoodBorel432.lean:38:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+ActualOldNativeRawReverseLikelihoodBorel432.lean:45:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+'Step17Source.Occupied.Marked.actualOldNativeRawSiteEligibleClosed432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawSiteEligibleCountBorel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawSiteBranchWeightBorel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawBondBranchWeightBorel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawReverseLikelihoodBorel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

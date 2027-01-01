@@ -1,0 +1,8 @@
+ActualPortEmuDressedPhysicalContinuity432.lean:22:9: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+ActualPortEmuDressedPhysicalContinuity432.lean:37:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+ActualPortEmuDressedPhysicalContinuity432.lean:42:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+'Paper.actualPortPhysicalStrengthContinuous432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalPreCARLocalContinuous432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalPreCARMixedContinuous432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalPreCARTestContinuous432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuDressedPhysicalContinuous432' depends on axioms: [propext, Classical.choice, Quot.sound]

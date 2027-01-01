@@ -1,0 +1,11 @@
+ActualPortPhysicalAmbientStrength432.lean:29:28: warning: This simp argument is unused:
+  SU.fund_one
+
+Hint: Omit it from the simp argument list.
+  simp only [̵s̵q̵u̵a̵r̵e̵,̵t̵r̵a̵v̵e̵l̵,̵S̵t̵e̵p̵.̵p̵o̵s̵_̵r̵e̵a̵d̵,̵S̵t̵e̵p̵.̵n̵e̵g̵_̵r̵e̵a̵d̵,̵S̵t̵e̵p̵.̵v̵e̵c̵_̵p̵o̵s̵,̵S̵t̵e̵p̵.̵v̵e̵c̵_̵n̵e̵g̵,̵
+  ̵ ̵ ̵ ̵ ̵S̵U̵.̵f̵u̵n̵d̵_̵m̵u̵l̵,̵S̵U̵.̵f̵u̵n̵d̵_̵i̵n̵v̵,̵S̵U̵.̵f̵u̵n̵d̵_̵o̵n̵e̵,̵m̵u̵l̵_̵o̵n̵e̵]̵[̲s̲q̲u̲a̲r̲e̲,̲ ̲t̲r̲a̲v̲e̲l̲,̲ ̲S̲t̲e̲p̲.̲p̲o̲s̲_̲r̲e̲a̲d̲,̲ ̲S̲t̲e̲p̲.̲n̲e̲g̲_̲r̲e̲a̲d̲,̲ ̲S̲t̲e̲p̲.̲v̲e̲c̲_̲p̲o̲s̲,̲ ̲S̲t̲e̲p̲.̲v̲e̲c̲_̲n̲e̲g̲,̲ ̲S̲U̲.̲f̲u̲n̲d̲_̲m̲u̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲S̲U̲.̲f̲u̲n̲d̲_̲i̲n̲v̲,̲ ̲m̲u̲l̲_̲o̲n̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortPhysicalStrengthAmbientRebind432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAmbientPhysicalStrengthSmooth432' depends on axioms: [propext, Classical.choice, Quot.sound]

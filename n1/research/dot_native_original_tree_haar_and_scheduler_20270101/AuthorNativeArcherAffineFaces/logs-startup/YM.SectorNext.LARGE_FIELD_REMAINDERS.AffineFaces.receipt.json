@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "YM.SectorNext.LARGE_FIELD_REMAINDERS.AffineCharts": "c567682b665415f8f2a3782e97689975eb60c7f91d5e627252f8aead5cf3a589"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.SectorNext.LARGE_FIELD_REMAINDERS.AffineFaces",
+  "objectSHA256": "3b090c95a4e80c4119d11cd9a9c35671dcd732d8a85d72bb97935e01039e4b74",
+  "source": "YM/SectorNext/LARGE_FIELD_REMAINDERS/AffineFaces.lean",
+  "sourceSHA256": "5b5ee236f21fbb8c44aa81245636464ee884e931877ad6a68f1f020fb1e82e4d"
+}

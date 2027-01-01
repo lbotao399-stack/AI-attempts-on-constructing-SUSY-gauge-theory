@@ -1,0 +1,10 @@
+Step05ActualNativeX0WeightedSupport432.lean:92:12: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵p̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵n̵e̵]̵[̲p̲,̲ ̲h̲n̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeX0WeightedSupport432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,13 @@
+{
+  "coreManifestSHA256": "88d4e8a743dd8d47a8aed322d1c42d55d7136bf2ff2d0001a26278403e1950aa",
+  "directImportObjects": {
+    "ActualOldReverseOwnerMagnitudeEnergyReentry432": "9a8455a88b24c524266d901dc23c81ea2d5eec4502467dcc6bb803353fc49acb",
+    "OriginalActualGeneratedOwnerData851": "9dbcf4ebefeeaa580167cb7b521b9d981a09a1f28cc28282dc4da0cf8431297f"
+  },
+  "exit": 0,
+  "logSHA256": "69f14686a2a147e66c5117442d238d32071fd842df335f4636a51155bdaaf788",
+  "module": "ActualGeneratedPhysicalStrongNumerics432",
+  "objectSHA256": "a460e8a21e257e8cf65c900ffe5ad30ea052a27e55002bf8f3471d77c9804057",
+  "sourceSHA256": "7b6b11ce9c8296dafb998736d74c738dcd64ef154e8b7251064c87c6fdcaa7e3",
+  "wallSeconds": 12.693779106004513
+}

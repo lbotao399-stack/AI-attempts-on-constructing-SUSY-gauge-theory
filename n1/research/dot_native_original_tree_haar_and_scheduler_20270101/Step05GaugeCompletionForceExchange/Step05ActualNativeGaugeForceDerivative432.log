@@ -1,0 +1,16 @@
+Step05ActualNativeGaugeForceDerivative432.lean:28:51: warning: `ContinuousLinearMap.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+Step05ActualNativeGaugeForceDerivative432.lean:34:48: warning: `ContinuousLinearMap.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+Step05ActualNativeGaugeForceDerivative432.lean:34:48: warning: This simp argument is unused:
+  ContinuousLinearMap.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵D̵,̵C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵R̵i̵g̵h̵t̵_̵a̵p̵p̵l̵y̵,̵C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]̵[̲D̲,̲ ̲C̲o̲n̲t̲i̲n̲u̲o̲u̲s̲L̲i̲n̲e̲a̲r̲M̲a̲p̲.̲s̲m̲u̲l̲R̲i̲g̲h̲t̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeGaugeForceDerivative432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

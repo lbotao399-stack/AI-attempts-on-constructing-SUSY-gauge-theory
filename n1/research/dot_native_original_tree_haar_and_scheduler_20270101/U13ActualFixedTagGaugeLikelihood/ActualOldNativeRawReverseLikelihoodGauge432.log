@@ -1,0 +1,15 @@
+'Step17Source.Occupied.Marked.actualOldNativeRawSiteEligibleGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawSiteWeightGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawBondOKFullGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawBondWeightGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawReverseLikelihoodGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
