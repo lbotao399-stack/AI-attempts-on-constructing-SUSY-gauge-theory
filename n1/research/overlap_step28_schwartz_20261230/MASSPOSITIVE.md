@@ -1,6 +1,6 @@
 # Strict positivity of the massless Pfaffian in a common neighborhood
 
-[Relative determinant](RELATIVE.md) · [Growing periods](GROWING.md) · [Verification](VERIFY.md)
+[Relative determinant](RELATIVE.md) · [Logarithmic coefficients](MASSLESSJET.md) · [Growing periods](GROWING.md) · [Verification](VERIFY.md)
 
 There is a single $\delta>0$ such that, for every positive period,
 every physical gauge field $V$ satisfying

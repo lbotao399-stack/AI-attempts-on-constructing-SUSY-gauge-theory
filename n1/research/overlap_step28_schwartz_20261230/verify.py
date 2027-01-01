@@ -996,6 +996,14 @@ INPUTS = (
     "ChargeLimit.ComplexLink.wilson",
     "ChargeLimit.ComplexLink.Domain",
     "ChargeLimit.ComplexLink.family",
+    "ChargeLimit.DiskJet.Region",
+    "ChargeLimit.DiskJet.step",
+    "ChargeLimit.DiskJet.logarithm",
+    "ChargeLimit.DiskJet.coefficient",
+    "ChargeLimit.DiskJet.Second",
+    "ChargeLimit.Massless.value",
+    "ChargeLimit.Massless.increment",
+    "ChargeLimit.Massless.Chart",
 )
 
 

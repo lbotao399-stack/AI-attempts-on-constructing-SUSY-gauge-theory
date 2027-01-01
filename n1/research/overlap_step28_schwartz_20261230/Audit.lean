@@ -2347,6 +2347,25 @@ open ChargeLimit.Physical
 #check ChargeLimit.ComplexLink.from_field
 #check ChargeLimit.ComplexLink.positive
 #check ChargeLimit.ComplexLink.pf_positive
+#check ChargeLimit.DiskJet.Region.slope
+#check ChargeLimit.DiskJet.log_region
+#check ChargeLimit.DiskJet.match_terms
+#check ChargeLimit.DiskJet.expansion
+#check ChargeLimit.DiskJet.Region.taylor
+#check ChargeLimit.DiskJet.Region.series
+#check ChargeLimit.DiskJet.Region.cubic
+#check ChargeLimit.Massless.real_value
+#check ChargeLimit.Massless.uniform
+#check ChargeLimit.Massless.axis
+#check ChargeLimit.Massless.second
+#check ChargeLimit.Massless.leading
+#check ChargeLimit.Massless.Chart.series
+#check ChargeLimit.Massless.Chart.coefficients
+#check ChargeLimit.Massless.Chart.curvature_bound
+#check ChargeLimit.Massless.Chart.cubic
+#check ChargeLimit.Massless.Chart.secant
+#check ChargeLimit.Massless.rate
+#check ChargeLimit.Massless.varying
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4677,6 +4696,25 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.ComplexLink.from_field
 #print axioms ChargeLimit.ComplexLink.positive
 #print axioms ChargeLimit.ComplexLink.pf_positive
+#print axioms ChargeLimit.DiskJet.Region.slope
+#print axioms ChargeLimit.DiskJet.log_region
+#print axioms ChargeLimit.DiskJet.match_terms
+#print axioms ChargeLimit.DiskJet.expansion
+#print axioms ChargeLimit.DiskJet.Region.taylor
+#print axioms ChargeLimit.DiskJet.Region.series
+#print axioms ChargeLimit.DiskJet.Region.cubic
+#print axioms ChargeLimit.Massless.real_value
+#print axioms ChargeLimit.Massless.uniform
+#print axioms ChargeLimit.Massless.axis
+#print axioms ChargeLimit.Massless.second
+#print axioms ChargeLimit.Massless.leading
+#print axioms ChargeLimit.Massless.Chart.series
+#print axioms ChargeLimit.Massless.Chart.coefficients
+#print axioms ChargeLimit.Massless.Chart.curvature_bound
+#print axioms ChargeLimit.Massless.Chart.cubic
+#print axioms ChargeLimit.Massless.Chart.secant
+#print axioms ChargeLimit.Massless.rate
+#print axioms ChargeLimit.Massless.varying
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5741,5 +5779,13 @@ run_cmd do
   checkInput env `ChargeLimit.ComplexLink.wilson true
   checkInput env `ChargeLimit.ComplexLink.Domain true
   checkInput env `ChargeLimit.ComplexLink.family true
+  checkInput env `ChargeLimit.DiskJet.Region true
+  checkInput env `ChargeLimit.DiskJet.step true
+  checkInput env `ChargeLimit.DiskJet.logarithm true
+  checkInput env `ChargeLimit.DiskJet.coefficient true
+  checkInput env `ChargeLimit.DiskJet.Second true
+  checkInput env `ChargeLimit.Massless.value true
+  checkInput env `ChargeLimit.Massless.increment true
+  checkInput env `ChargeLimit.Massless.Chart true
 
 end ChargeLimitAudit

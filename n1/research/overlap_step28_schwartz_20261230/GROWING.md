@@ -55,7 +55,7 @@ $$
 $$
 
 This formula retains the finite difference of the fermionic logarithm.
-Replacing that difference by its curvature in a changing period needs
-a separate uniform estimate. The results concern one integration of
+[The uniform logarithmic remainder](MASSLESSJET.md) allows that
+finite difference to be replaced by its changing-period curvature. The results concern one integration of
 the fine links at fixed two-link coarse products. They do not by
 themselves give the continuum limit of the article's iterated flow.
