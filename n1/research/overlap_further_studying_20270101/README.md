@@ -142,6 +142,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Varying the finer history](schedule-comparison.md) propagates the cutoff comparison to the selected Gaussian and all prescribed jets. [Stationary gauge inputs](stationary-input.md) joins these rows and the physical Haar slice to the existing classical, determinant and interval arguments for changing smoothing index. [Filter checks](test_np_schedule.py) use a momentum plane of the four-dimensional law.
 
+* [Vacuum division](vacuum-window.md) obtains a complex window of inverse terminal volume for the original bare coupling and bounds the compensated Wilson cumulants, given the unmarked preselection estimates. [Pole and series checks](test_np_vacuum_window.py) include conjugate and repeated zeros.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
