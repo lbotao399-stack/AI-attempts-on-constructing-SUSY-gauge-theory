@@ -1887,6 +1887,19 @@ open ChargeLimit.Physical
 #check ChargeLimit.Laplace.cold_limit
 #check ChargeLimit.Laplace.inner
 #check ChargeLimit.Laplace.ordered
+#check ChargeLimit.Thermal.Joint.mean_limit
+#check ChargeLimit.Thermal.Joint.half_zero
+#check ChargeLimit.Thermal.half_scaled
+#check ChargeLimit.Thermal.Phase.stationary
+#check ChargeLimit.Thermal.Phase.absorb
+#check ChargeLimit.Thermal.Expansion.mass_limit
+#check ChargeLimit.Thermal.Expansion.error_zero
+#check ChargeLimit.Thermal.Expansion.lower
+#check ChargeLimit.Thermal.Expansion.upper
+#check ChargeLimit.Thermal.Expansion.log_bound
+#check ChargeLimit.Thermal.Expansion.negligible
+#check ChargeLimit.Thermal.Expansion.convert_rate
+#check ChargeLimit.Thermal.Expansion.joint
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3757,6 +3770,19 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Laplace.cold_limit
 #print axioms ChargeLimit.Laplace.inner
 #print axioms ChargeLimit.Laplace.ordered
+#print axioms ChargeLimit.Thermal.Joint.mean_limit
+#print axioms ChargeLimit.Thermal.Joint.half_zero
+#print axioms ChargeLimit.Thermal.half_scaled
+#print axioms ChargeLimit.Thermal.Phase.stationary
+#print axioms ChargeLimit.Thermal.Phase.absorb
+#print axioms ChargeLimit.Thermal.Expansion.mass_limit
+#print axioms ChargeLimit.Thermal.Expansion.error_zero
+#print axioms ChargeLimit.Thermal.Expansion.lower
+#print axioms ChargeLimit.Thermal.Expansion.upper
+#print axioms ChargeLimit.Thermal.Expansion.log_bound
+#print axioms ChargeLimit.Thermal.Expansion.negligible
+#print axioms ChargeLimit.Thermal.Expansion.convert_rate
+#print axioms ChargeLimit.Thermal.Expansion.joint
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4522,5 +4548,14 @@ run_cmd do
   checkInput env `ChargeLimit.Laplace.bottom true
   checkInput env `ChargeLimit.Laplace.free true
   checkInput env `ChargeLimit.Laplace.rate true
+  checkInput env `ChargeLimit.Thermal.both true
+  checkInput env `ChargeLimit.Thermal.punctured true
+  checkInput env `ChargeLimit.Thermal.Joint true
+  checkInput env `ChargeLimit.Thermal.half true
+  checkInput env `ChargeLimit.Thermal.Phase true
+  checkInput env `ChargeLimit.Thermal.Phase.change true
+  checkInput env `ChargeLimit.Thermal.Expansion true
+  checkInput env `ChargeLimit.Thermal.Expansion.relative true
+  checkInput env `ChargeLimit.Thermal.Expansion.Represents true
 
 end ChargeLimitAudit

@@ -725,6 +725,15 @@ INPUTS = (
     "ChargeLimit.Laplace.bottom",
     "ChargeLimit.Laplace.free",
     "ChargeLimit.Laplace.rate",
+    "ChargeLimit.Thermal.both",
+    "ChargeLimit.Thermal.punctured",
+    "ChargeLimit.Thermal.Joint",
+    "ChargeLimit.Thermal.half",
+    "ChargeLimit.Thermal.Phase",
+    "ChargeLimit.Thermal.Phase.change",
+    "ChargeLimit.Thermal.Expansion",
+    "ChargeLimit.Thermal.Expansion.relative",
+    "ChargeLimit.Thermal.Expansion.Represents",
 )
 
 
