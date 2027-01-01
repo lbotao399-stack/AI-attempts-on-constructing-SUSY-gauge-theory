@@ -1,0 +1,8 @@
+ActualPortGrassmannCreation432.lean:25:58: warning: Variable name `x` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Paper.actualPortCreationGen432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortCreationForm432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortCreationGaussian432' depends on axioms: [propext, Classical.choice, Quot.sound]

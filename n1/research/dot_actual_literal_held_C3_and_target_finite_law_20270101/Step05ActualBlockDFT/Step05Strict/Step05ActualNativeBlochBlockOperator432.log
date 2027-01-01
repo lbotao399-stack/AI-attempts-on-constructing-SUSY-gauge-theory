@@ -1,0 +1,9 @@
+Step05ActualNativeBlochBlockOperator432.lean:16:24: warning: This simp argument is unused:
+  Finset.sum_ite_eq'
+
+Hint: Omit it from the simp argument list.
+  simp [̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵i̵t̵e̵_̵e̵q̵'̵,̵m̵u̵l̵_̵i̵t̵e̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲P̲i̲.̲s̲i̲n̲g̲l̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲m̲u̲l̲_̲i̲t̲e̲,̲ ̲e̲q̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeBlockReadDFT432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeBlockGaugeDFT432' depends on axioms: [propext, Classical.choice, Quot.sound]

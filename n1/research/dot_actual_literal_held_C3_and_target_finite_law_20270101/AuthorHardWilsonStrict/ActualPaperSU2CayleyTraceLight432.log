@@ -1,0 +1,11 @@
+ActualPaperSU2CayleyTraceLight432.lean:42:19: warning: This simp argument is unused:
+  Complex.mul_im
+
+Hint: Omit it from the simp argument list.
+  simp [actualPaperCayleyMatrix432, ̲Matrix.mul_apply, ̲Fin.sum_univ_two, ̲← ̲h11, ̲actualPaperCayley432,
+      Complex.mul_re,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵i̵m̵] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPaperCayleyUnit432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperCayleyMatrixMember432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperCayleyTrace432' depends on axioms: [propext, Classical.choice, Quot.sound]

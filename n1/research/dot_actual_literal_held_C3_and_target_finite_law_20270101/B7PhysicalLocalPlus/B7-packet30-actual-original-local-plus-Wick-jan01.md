@@ -1,0 +1,6 @@
+# Original finite positive-mass local normalized plus-site comparison
+Lean4.32 --trust=0 EXIT0 named standard3. Original charge inverse is its transpose, exactly signed on-site permutation; actual Majorana inverse local entry bound inherits original massive overlap inverse tail and finite prefix without loss. Literal basis-field two-word over own vacuum inherits same bound. Exact original gauge-invariant plusSite is the original FreeAlgebra quadratic polynomial, monomial and fieldWord bridges verified; its difference at common admitted U, common positive m, actual SafeCone margin is bounded by actual half scaling squared times finite plusCoeffBudget times previous inverse bound. No distinct-law, massless or continuum conclusion. Packet29 manifest dca9f9d8 and packet27 manifest7fc7f3eb dependency.
+| Module | Source SHA256 | Object SHA256 | Log SHA256 |
+|---|---|---|---|
+| B7ActualOldOriginalAPLocalWick432 | c872fffb151d6bfcb96b8acfd1b9a9f4299d7f8a14ac594ce94df390e5a68db7 | a274afa7938f52ead0f63f6294f0b1b2de95cf5954bdc91b0b7d782c810c7aaf | 56a962f830c758abfa81432ffce0a1fd8483843a44eb15b58bdd5cfbe87ae6fc |
+| B7ActualOldOriginalAPLocalPlusWick432 | 346b890082cba1c1017cd3a457733b6d5e88a55d01a496a0fb79ecc137de32dc | 2df9337c33c5b1c99ed5b99320516212ef9933ee4af6a008381ac6606820bf7b | 59bd1295293dda84c1831c9793e370e978b13c38592846e31ec92673414be3c7 |

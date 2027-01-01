@@ -1,0 +1,2 @@
+'Paper.actualPortDetCompress432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOverlapDetProjection432' depends on axioms: [propext, Classical.choice, Quot.sound]

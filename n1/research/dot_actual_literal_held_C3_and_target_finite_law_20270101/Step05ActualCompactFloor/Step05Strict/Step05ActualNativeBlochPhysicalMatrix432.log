@@ -1,0 +1,9 @@
+Step05ActualNativeBlochPhysicalMatrix432.lean:79:8: warning: `continuous_finset_prod` has been deprecated: Use `continuous_finsetProd` instead
+Step05ActualNativeBlochPhysicalMatrix432.lean:101:11: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Step05ActualNativeBlochPhysicalMatrix432.lean:120:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Step05ActualNativeBlochPhysicalMatrix432.lean:120:42: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+'Step17Source.Occupied.Marked.rawTopBlochJoinedMatrixInjective432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopBlochExtendContinuous432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopBlochJoinedFloor432' depends on axioms: [propext, Classical.choice, Quot.sound]

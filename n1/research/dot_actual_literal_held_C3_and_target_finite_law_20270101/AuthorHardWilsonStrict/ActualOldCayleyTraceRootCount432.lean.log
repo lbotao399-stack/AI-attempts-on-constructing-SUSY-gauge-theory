@@ -1,0 +1,15 @@
+ActualOldCayleyTraceRootCount432.lean:30:81: warning: This simp argument is unused:
+  natDegree_X
+
+Hint: Omit it from the simp argument list.
+  simp only [̵n̵a̵t̵D̵e̵g̵r̵e̵e̵_̵C̵,̵n̵a̵t̵D̵e̵g̵r̵e̵e̵_̵X̵_̵p̵o̵w̵,̵n̵a̵t̵D̵e̵g̵r̵e̵e̵_̵X̵,̵z̵e̵r̵o̵_̵a̵d̵d̵]̵[̲n̲a̲t̲D̲e̲g̲r̲e̲e̲_̲C̲,̲ ̲n̲a̲t̲D̲e̲g̲r̲e̲e̲_̲X̲_̲p̲o̲w̲,̲ ̲z̲e̲r̲o̲_̲a̲d̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldCayleyTraceRootCount432.lean:31:65: warning: This simp argument is unused:
+  natDegree_X_pow
+
+Hint: Omit it from the simp argument list.
+  simp only [̵n̵a̵t̵D̵e̵g̵r̵e̵e̵_̵C̵,̵n̵a̵t̵D̵e̵g̵r̵e̵e̵_̵X̵_̵p̵o̵w̵,̵n̵a̵t̵D̵e̵g̵r̵e̵e̵_̵X̵,̵z̵e̵r̵o̵_̵a̵d̵d̵]̵[̲n̲a̲t̲D̲e̲g̲r̲e̲e̲_̲C̲,̲ ̲n̲a̲t̲D̲e̲g̲r̲e̲e̲_̲X̲,̲ ̲z̲e̲r̲o̲_̲a̲d̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ActualOldCayleyTraceRootCount.count' depends on axioms: [propext, Classical.choice, Quot.sound]
