@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeActualWeakPhysicalEntry432": "2a36adfb13d49142d01aeae0bf26b7a5070bf9e9f9c05f356cac9fa604cd0317",
+    "ActualOldNativeContourWeightedMoment432": "d33697fe2c34606980787836999c4ce53b86620eb1d93db4a583a4d5c18be034",
+    "ActualOldNativeGaugeTransportScaledJet432": "e3ccabdcafa52b12d5dd4cd7828556c80fdaceb8b31172fd54b51d057055b3a2",
+    "ActualOldNativeMixedContourJetWeightedRows432": "85de2968776fcf329a1d99b7ed17e2e1bb707c52e4e8bb9c565a68b50ccc943c"
+  },
+  "exit": 0,
+  "logSHA256": "c4f73f88ef9c7d2b9b1219763b1be52119f7d02c1aa9d0ab703dbd8a03c13cb9",
+  "module": "ActualOldNativeMixedContourScaledWeighted432",
+  "objectSHA256": "1ad9548a04012d9369fdc5f32e7dd071f04c969b778b54c532cb45a705ea7ef8",
+  "sourceSHA256": "a0c93acf2e9a586ff361ae61714cec0d5dd1604e3efd8fee65f0b779b2dfe251",
+  "wallSeconds": 142.8997604190081
+}
