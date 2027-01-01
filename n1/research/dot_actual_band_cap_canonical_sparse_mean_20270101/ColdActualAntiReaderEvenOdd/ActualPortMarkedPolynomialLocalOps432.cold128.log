@@ -1,0 +1,10 @@
+ActualPortMarkedPolynomialLocalOps432.lean:36:18: warning: This simp argument is unused:
+  cc_one
+
+Hint: Omit it from the simp argument list.
+  simp [smul_smul,̵c̵c̵_̵o̵n̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortNativeReaderAlgAntiGen432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeReaderAlgAntiForm432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeReaderAlgAntiContact432' depends on axioms: [propext, Classical.choice, Quot.sound]

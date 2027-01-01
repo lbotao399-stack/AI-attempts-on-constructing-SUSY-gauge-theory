@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "ActualOldOrdinaryPrincipalWilsonUniform432": "4790687d06ad84e4c4fcc7e2b3e6b2ebb81fd82f5cb4cbf1d79125080e7856ed",
+    "ActualOldOrdinarySpinNonprincipalUniform432": "0f9d3e403220140b5d1efd790aa73e4812bcd1049ced57ea9f544d035b452d40",
+    "ActualOldOrdinaryVariableHdenUniformCap432": "39231a8a8f79fdba4beb0fafeea6bcf80c3f94e025013691badf9b36bf6b9485",
+    "Mathlib.Analysis.Real.Pi.Bounds": "ab780b670b9e3b0727c7f3e50c48a44c8aa149ad8e232e663a2e7f981f6e960d"
+  },
+  "exit": 0,
+  "logSHA256": "991077a36653e3faf209ed91c5bccfd9194cfe74af64b548f90434abf9361173",
+  "module": "ActualOldOrdinaryVariableHdenCapFromFilter432",
+  "objectSHA256": "cb9ff1d4b4fccb05caa6dec06134e873b44d27c49dbbf51f1e71d58fcd90004a",
+  "planSHA256": "98794d525019cee00abbd5442d7a82cf847ce64e7eadb7e551086f9dd214781a",
+  "sourceSHA256": "e4f1cdd55ffe4de9a512cf596c24ea0ea4b3fd4c7d4c2e790c03542d6bb8a137",
+  "wallSeconds": 125.15594346199941
+}

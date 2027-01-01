@@ -1,0 +1,1 @@
+Exact actual native anti-reader on original ordered exterior generators, quadratic Grass form and original −6 contact. Same real J and lower support, actual CAR Fourier and complex-conjugated coefficient; contact scalar preserved exactly. Strict EXIT0 three std3. No original packed mass phase or integrated physical transfer asserted yet.
