@@ -743,3 +743,290 @@ ExactContacts.Majorana.magnetic_words {k n : ℕ} [NeZero n] {x y : ℝ} (p : -1
           (XuGap.OriginalMeasure.Occupied.blade f)‖ ≤
     ExactContacts.Majorana.price f * (y - x)
 'ExactContacts.Majorana.magnetic_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.kinetic_anchor (g : XuGap.ActualFiniteSU2OverlapU01.Geometry) :
+  (1 / 2) ^ Fintype.card (XuGap.ActualFiniteSU2OverlapU01.Slot g.n) ≤
+    ‖Matrix.det (XuGap.ActualU2FlatKinetic.kinetic g.n)‖
+'ExactContacts.Radial.kinetic_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.flat_anchor (g : XuGap.ActualFiniteSU2OverlapU01.Geometry) :
+  ((1 / 64) ^ 12) ^ g.n ^ 4 ≤
+    ‖Matrix.det (XuGap.ActualFiniteSU2OverlapU01.overlap (XuGap.ActualU2GaugeMass.identityConfig g.n))‖
+'ExactContacts.Radial.flat_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.transfer {a B : ℝ} (ha : 0 < a) (hb : 0 < B) :
+  ∃ c,
+    0 < c ∧
+      ∀ {V : ℕ},
+        0 < V →
+          ∀ (F : ℂ → ℂ),
+            (∀ (z : ℂ), ‖z‖ < 2 → DifferentiableAt ℂ F z) →
+              (∀ (z : ℂ), ‖z‖ < 2 → ‖F z‖ ≤ B ^ V) → a ^ V ≤ ‖F 0‖ → ∃ t ∈ Set.Icc (1 / 4) 1, c ^ V ≤ ‖F ↑t‖
+'ExactContacts.Radial.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.integrated_transfer {a B : ℝ} (ha : 0 < a) (hb : 0 < B) :
+  ∃ c,
+    0 < c ∧
+      ∀ {α : Type} [inst : MeasurableSpace α] (μ : MeasureTheory.Measure α) [inst_1 : MeasureTheory.IsFiniteMeasure μ]
+        {V : ℕ},
+        0 < V →
+          ∀ (F : ℂ → α → ℂ),
+            (∀ (z : ℂ), ‖z‖ < 2 → MeasureTheory.AEStronglyMeasurable (F z) μ) →
+              (∀ᵐ (x : α) ∂μ, ∀ (z : ℂ), ‖z‖ < 2 → DifferentiableAt ℂ (fun u => F u x) z ∧ ‖F z x‖ ≤ B ^ V) →
+                a ^ V * μ.real Set.univ ≤ ‖∫ (x : α), F 0 x ∂μ‖ →
+                  ∃ t ∈ Set.Icc (1 / 4) 1, c ^ V * μ.real Set.univ ≤ ‖∫ (x : α), F (↑t) x ∂μ‖
+'ExactContacts.Radial.integrated_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.dirac_diff {n : ℕ} {U : XuGap.ActualFiniteSU2OverlapU01.Config n} {z : ℂ} {r : ℝ}
+  (W : XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame (XuGap.ActualFiniteSU2OverlapU01.Slot n)) [NeZero n]
+  (p : ExactContacts.Radial.Usable r) (e : ‖XuGap.ActualFiniteSU2OverlapU01.slack W.H‖ ≤ 1023 / 1024)
+  (a : U ∈ XuGap.MagneticGrid.patch 1 r) (h : ‖z‖ < 2) : DifferentiableAt ℂ (ExactContacts.Radial.dirac W U) z
+'ExactContacts.Radial.dirac_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.dirac_norm {n : ℕ} {U : XuGap.ActualFiniteSU2OverlapU01.Config n} {z : ℂ} {r : ℝ}
+  (W : XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame (XuGap.ActualFiniteSU2OverlapU01.Slot n)) [NeZero n]
+  (p : ExactContacts.Radial.Usable r) (e : ‖XuGap.ActualFiniteSU2OverlapU01.slack W.H‖ ≤ 1023 / 1024)
+  (a : U ∈ XuGap.MagneticGrid.patch 1 r) (h : ‖z‖ < 2) : ‖ExactContacts.Radial.dirac W U z‖ ≤ 897
+'ExactContacts.Radial.dirac_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.haar_transfer {t : ℝ} {n : ℕ} {r : ℝ} (V : XuGap.ActualFiniteSU2OverlapU01.Config n)
+  {f : XuGap.ActualFiniteSU2OverlapU01.Config n → ℝ} (c : Continuous f)
+  (p : ∀ (U : XuGap.ActualFiniteSU2OverlapU01.Config n), 0 ≤ f U) (h : t ∈ Set.Icc (1 / 4) 1) (e : r ≤ 1 / 4)
+  (a : 0 < r) :
+  ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config n) in XuGap.MagneticGrid.patch 1 r,
+      f (ExactContacts.Radial.transport V t U) ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n ≤
+    (ExactContacts.Radial.distortion ^ 4) ^ n ^ 4 *
+      ∫ (W : XuGap.ActualFiniteSU2OverlapU01.Config n) in XuGap.MagneticGrid.patch V (4 * r),
+        f W ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n
+'ExactContacts.Radial.haar_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.transfer_price {a B : ℝ} (ha : 0 < a) (hb : 0 < B) :
+  ∃ c,
+    0 < c ∧
+      ∀ {n : ℕ} [inst : NeZero n]
+        (W : XuGap.ActualU1WilsonGapAlgebraU01.WilsonFrame (XuGap.ActualFiniteSU2OverlapU01.Slot n)) {r : ℝ},
+        ExactContacts.Radial.Usable r →
+          ‖XuGap.ActualFiniteSU2OverlapU01.slack W.H‖ ≤ 1023 / 1024 →
+            ∀ (G : XuGap.ActualFiniteSU2OverlapU01.Op n → ℂ),
+              Differentiable ℂ G →
+                (∀ (D : XuGap.ActualFiniteSU2OverlapU01.Op n), ‖D‖ ≤ 897 → ‖G D‖ ≤ B ^ n ^ 4) →
+                  a ^ n ^ 4 ≤ ‖G (ExactContacts.Radial.initial W)‖ →
+                    ∀ (V : XuGap.ActualFiniteSU2OverlapU01.Config n) (f : XuGap.ActualFiniteSU2OverlapU01.Config n → ℝ),
+                      Continuous f →
+                        (∀ (A : XuGap.ActualFiniteSU2OverlapU01.Config n), 0 ≤ f A) →
+                          ∀ (L : ℝ),
+                            0 < L →
+                              (∀ t ∈ Set.Icc (1 / 4) 1,
+                                  ∀ U ∈ XuGap.MagneticGrid.patch 1 r,
+                                    L * ‖G (ExactContacts.Radial.dirac W U ↑t)‖ ≤
+                                      f (ExactContacts.Radial.transport V t U)) →
+                                L * c ^ n ^ 4 * ExactContacts.Marked.linkFraction r ^ (4 * n ^ 4) ≤
+                                  ∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config n) in
+                                    XuGap.MagneticGrid.patch V (4 * r),
+                                    f A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n
+'ExactContacts.Radial.transfer_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.ap_integral {n : ℕ} [NeZero n] (e : Even n) (β : ℝ) :
+  ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config n),
+      ExactContacts.Radial.apWeight β U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n =
+    ‖XuGap.ActualFiniteSU2OverlapU01.denominator β 0‖
+'ExactContacts.Radial.ap_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.ap_tree {n : ℕ} [NeZero n] (e : Even n) (A : XuGap.ActualFiniteSU2OverlapU01.Config n) (β r : ℝ) :
+  ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config n) in XuGap.MagneticGrid.patch A r,
+      ExactContacts.Radial.apWeight β U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n ≤
+    ExactContacts.Marked.linkFraction r ^ (n ^ 4 - 1) * ‖XuGap.ActualFiniteSU2OverlapU01.denominator β 0‖
+'ExactContacts.Radial.ap_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.ap_floor :
+  ∃ d,
+    0 < d ∧
+      ∀ (g : XuGap.ActualFiniteSU2OverlapU01.Geometry) (β R : ℝ),
+        0 ≤ β →
+          1 ≤ R →
+            β ≤ R ^ 2 →
+              Real.exp β ^ (6 * g.n ^ 4) * d ^ g.n ^ 4 * R⁻¹ ^ (9 * g.n ^ 4 + 3) ≤
+                ‖XuGap.ActualFiniteSU2OverlapU01.denominator β 0‖
+'ExactContacts.Radial.ap_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.face_scale {R : ℝ} (p : 0 < R) : ExactContacts.Radial.faceAverage R ≤ 65536 * R⁻¹ ^ 3
+'ExactContacts.Radial.face_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.time_average {n : ℕ} [NeZero n] {s : Finset (XuGap.ActualFiniteSU2OverlapU01.Link n)} (R : ℝ)
+  (h : s ⊆ ExactContacts.Radial.strips n) :
+  ∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config n),
+      ExactContacts.Radial.timeProduct s R A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n =
+    ExactContacts.Radial.faceAverage R ^ s.card
+'ExactContacts.Radial.time_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.strip_count (n : ℕ) [NeZero n] : (ExactContacts.Radial.strips n).card = 3 * (n - 1) * n ^ 3
+'ExactContacts.Radial.strip_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.gauge_ceiling {β : ℝ} {n : ℕ} [NeZero n] {K : ℝ} (d : 0 ≤ β) (q : 1 ≤ K) (e : √(β + 1) ≤ K ^ n) :
+  max
+      (∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config n),
+        XuGap.ActualFiniteSU2OverlapU01.gaugeDensity β A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n)
+      (∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config n),
+        LatticeGap.Magnetic.gaugeDensity β A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n) ≤
+    Real.exp β ^ (6 * n ^ 4) * ExactContacts.Radial.gaugeCost K ^ n ^ 4 * (√(β + 1))⁻¹ ^ (9 * n ^ 4 + 3)
+'ExactContacts.Radial.gauge_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.ap_ratio (K : ℝ) :
+  1 ≤ K →
+    ∃ C,
+      1 ≤ C ∧
+        ∀ (g : XuGap.ActualFiniteSU2OverlapU01.Geometry) (β : ℝ),
+          0 ≤ β →
+            √(β + 1) ≤ K ^ g.n →
+              max
+                  (∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config g.n),
+                    XuGap.ActualFiniteSU2OverlapU01.gaugeDensity β A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure g.n)
+                  (∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config g.n),
+                    LatticeGap.Magnetic.gaugeDensity β A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure g.n) ≤
+                C ^ g.n ^ 4 * ‖XuGap.ActualFiniteSU2OverlapU01.denominator β 0‖
+'ExactContacts.Radial.ap_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.ap_uniform :
+  ∃ C,
+    1 ≤ C ∧
+      ∀ (g : XuGap.ActualFiniteSU2OverlapU01.Geometry) (β : ℝ),
+        0 ≤ β →
+          β ≤ ↑g.n ^ 2 →
+            ∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config g.n),
+                XuGap.ActualFiniteSU2OverlapU01.gaugeDensity β A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure g.n ≤
+              C ^ g.n ^ 4 * ‖XuGap.ActualFiniteSU2OverlapU01.denominator β 0‖
+'ExactContacts.Radial.ap_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.magnetic_transfer {a : ℝ} (p : 0 < a) :
+  ∃ c,
+    0 < c ∧
+      ∀ {n : ℕ} [inst : NeZero n] (V : XuGap.ActualFiniteSU2OverlapU01.Config n) (β r L : ℝ)
+        (s : Finset (XuGap.ActualFiniteSU2OverlapU01.Slot n)),
+        ExactContacts.Radial.Usable r →
+          XuGap.MagneticGrid.twistedGauge β V ≠ 0 →
+            0 < L →
+              a ^ n ^ 4 ≤
+                  ExactContacts.Marked.magnitude (ExactContacts.Marked.switched (LatticeGap.Magnetic.overlap V) s) →
+                (∀ t ∈ Set.Icc (1 / 4) 1,
+                    ∀ U ∈ XuGap.MagneticGrid.patch 1 r,
+                      L ≤ XuGap.MagneticGrid.twistedGauge β (ExactContacts.Radial.transport V t U)) →
+                  ∀ (f : XuGap.ActualFiniteSU2OverlapU01.Config n → ℝ) (z : ℝ),
+                    0 < z →
+                      Continuous f →
+                        (∀ (A : XuGap.ActualFiniteSU2OverlapU01.Config n), 0 ≤ f A) →
+                          (∀ (g : XuGap.ActualFiniteSU2OverlapU01.Site n → ↥XuGap.ActualFiniteSU2OverlapU01.SU2)
+                              (A : XuGap.ActualFiniteSU2OverlapU01.Config n),
+                              f (ExactContacts.Marked.gaugeMove g A) = f A) →
+                            (∀ (A : XuGap.ActualFiniteSU2OverlapU01.Config n),
+                                XuGap.MagneticGrid.twistedGauge β A ≠ 0 →
+                                  z *
+                                      (XuGap.MagneticGrid.twistedGauge β A *
+                                        ExactContacts.Marked.magnitude
+                                          (ExactContacts.Marked.switched (LatticeGap.Magnetic.overlap A) s)) ≤
+                                    f A) →
+                              z * L * c ^ n ^ 4 * r ^ (9 * n ^ 4 + 3) ≤
+                                ∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config n),
+                                  f A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n
+'ExactContacts.Radial.magnetic_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.p_floor :
+  ∃ c,
+    0 < c ∧
+      ∃ N,
+        ∀ (b : XuGap.ActualFiniteSU2OverlapU01.Geometry),
+          N ≤ b.n →
+            ∀ (β : ℝ),
+              0 ≤ β →
+                β ≤ ↑b.n ^ 2 →
+                  Real.exp β ^ (6 * b.n ^ 4) * c ^ b.n ^ 4 * (√(β + 1))⁻¹ ^ (9 * b.n ^ 4 + 3) ≤
+                    (LatticeGap.Magnetic.vacuum b.n β 0).re
+'ExactContacts.Radial.p_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.p_ratio :
+  ∃ C,
+    1 ≤ C ∧
+      ∃ N,
+        ∀ (b : XuGap.ActualFiniteSU2OverlapU01.Geometry),
+          N ≤ b.n →
+            ∀ (β : ℝ),
+              0 ≤ β →
+                β ≤ ↑b.n ^ 2 →
+                  max
+                      (∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n),
+                        XuGap.ActualFiniteSU2OverlapU01.gaugeDensity β
+                          A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure b.n)
+                      (∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n),
+                        LatticeGap.Magnetic.gaugeDensity β A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure b.n) ≤
+                    C ^ b.n ^ 4 * (LatticeGap.Magnetic.vacuum b.n β 0).re
+'ExactContacts.Radial.p_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.pair_floor :
+  ∃ c,
+    0 < c ∧
+      ∀ {P : LatticeGap.Programme} {X : LatticeGap.Xi.Auxiliary P} {f g : GoT.Test},
+        ExactContacts.Marked.Profiles X.d f g →
+          f ≠ 0 →
+            g ≠ 0 →
+              ∀ᶠ (N : ℕ) in Filter.atTop,
+                ∀ (i : ℕ),
+                  2 * X.d ≤ P.tr.side i →
+                    P.tr.β i N ≤ ↑(X.size N) ^ 2 →
+                      Real.exp (P.tr.β i N) ^ (6 * X.size N ^ 4) * c ^ X.size N ^ 4 *
+                          (√(P.tr.β i N + 1))⁻¹ ^ (9 * X.size N ^ 4 + 3) ≤
+                        ExactContacts.Marked.total X i N f g
+'ExactContacts.Radial.pair_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.pair_ratio :
+  ∃ C,
+    1 ≤ C ∧
+      ∀ {P : LatticeGap.Programme} {X : LatticeGap.Xi.Auxiliary P} {f g : GoT.Test},
+        ExactContacts.Marked.Profiles X.d f g →
+          f ≠ 0 →
+            g ≠ 0 →
+              ∀ᶠ (N : ℕ) in Filter.atTop,
+                ∀ (i : ℕ),
+                  2 * X.d ≤ P.tr.side i →
+                    P.tr.β i N ≤ ↑(X.size N) ^ 2 →
+                      max
+                          (∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config (X.size N)),
+                            XuGap.ActualFiniteSU2OverlapU01.gaugeDensity (P.tr.β i N)
+                              A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure (X.size N))
+                          (∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config (X.size N)),
+                            LatticeGap.Magnetic.gaugeDensity (P.tr.β i N)
+                              A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure (X.size N)) ≤
+                        C ^ X.size N ^ 4 * ExactContacts.Marked.total X i N f g
+'ExactContacts.Radial.pair_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.vacuum_slope :
+  ∃ D,
+    1 ≤ D ∧
+      ∃ N,
+        ∀ (b : XuGap.ActualFiniteSU2OverlapU01.Geometry),
+          N ≤ b.n →
+            ∀ (β : ℝ),
+              0 ≤ β →
+                β ≤ ↑b.n ^ 2 →
+                  ∀ (m : ℝ),
+                    0 ≤ m →
+                      m ≤ 1 →
+                        |(LatticeGap.Magnetic.vacuum b.n β m).re - (LatticeGap.Magnetic.vacuum b.n β 0).re| ≤
+                          D ^ b.n ^ 4 * m * (LatticeGap.Magnetic.vacuum b.n β 0).re
+'ExactContacts.Radial.vacuum_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.pair_slope :
+  ∃ D,
+    1 ≤ D ∧
+      ∀ {P : LatticeGap.Programme} {X : LatticeGap.Xi.Auxiliary P} {f g : GoT.Test},
+        ExactContacts.Marked.Profiles X.d f g →
+          f ≠ 0 →
+            g ≠ 0 →
+              ∀ᶠ (N : ℕ) in Filter.atTop,
+                ∀ (i : ℕ),
+                  2 * X.d ≤ P.tr.side i →
+                    P.tr.β i N ≤ ↑(X.size N) ^ 2 →
+                      ∀ (m : ℝ),
+                        0 ≤ m →
+                          m ≤ 1 →
+                            ‖ExactContacts.Marked.massivePair X i N f g m - X.pair i N f g‖ ≤
+                              2 * (D ^ X.size N ^ 4 * m) * (X.pair i N f g).re
+'ExactContacts.Radial.pair_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.volume_accuracy {q : ℝ} (p : 0 < q) (j : q ≤ 1) :
+  ∃ r,
+    0 < r ∧
+      r ≤ 1 ∧
+        ∀ {P : LatticeGap.Programme} {X : LatticeGap.Xi.Auxiliary P} {f g : GoT.Test},
+          ExactContacts.Marked.Profiles X.d f g →
+            ∀ᶠ (N : ℕ) in Filter.atTop,
+              ∀ (i : ℕ),
+                2 * X.d ≤ P.tr.side i →
+                  P.tr.β i N ≤ ↑(X.size N) ^ 2 →
+                    ∀ (m : ℝ),
+                      0 ≤ m →
+                        m ≤ r ^ X.size N ^ 4 →
+                          ‖ExactContacts.Marked.massivePair X i N f g m - X.pair i N f g‖ ≤
+                            2 * q ^ X.size N ^ 4 * (X.pair i N f g).re
+'ExactContacts.Radial.volume_accuracy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Radial.exponential_tests :
+  ∃ r,
+    0 < r ∧
+      r ≤ 1 ∧
+        ∀ {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) (m : ℕ → ℕ → ℝ),
+          (∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop, 0 ≤ m i N ∧ m i N ≤ r ^ X.size N ^ 4) →
+            ExactContacts.Radial.PhysicalTests X fun i N f g => (ExactContacts.Marked.massivePair X i N f g (m i N)).re
+'ExactContacts.Radial.exponential_tests' depends on axioms: [propext, Classical.choice, Quot.sound]

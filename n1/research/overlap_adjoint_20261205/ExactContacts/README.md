@@ -43,7 +43,13 @@ For the ordinary mass deformation $D+m(1-D)$ use [MassScale](MassScale.lean), $m
 
 [SingularWord](SingularWord.lean) extends the bordered determinant identity across all ranks. [WordVariation](WordVariation.lean) and [AllWords](AllWords.lean) control the **signed**, unnormalized coefficient of arbitrary ordered linear rows on A and P, even for masses between $-1$ and $1$. The price is $\exp(1)$ times the product of the row Euclidean norms and the number of unfilled pairs. This estimate alone would lose the vacuum divisor.
 
-## 4. Conditional endpoint and reproduction
+## 4. Normalization on the interacting links
+
+[Volume bounds and derivation](VOLUME.md) gives the two comparisons on A and P and the bound for the marked numerator. For side $n$ and $0\le\beta\le n^2$, the ratio of the A pure gauge mass to the massless denominator improves from the [previous](../../mass_gap_u05_extensive_orders_20261231/README.md) $(C n^{18})^{n^4}$ to $C^{n^4}$. The corresponding P statement holds on all sufficiently large allowed sides. The proof uses an integer determinant at the flat A reference, holomorphic continuation of the actual overlap on both backgrounds, Haar integration and an exact product law for time plaquettes.
+
+The normalized pair now has a linear variation bound $2D^{n^4}m$ times its massless real part. There is one $0<r\le1$ for which every choice $0\le m\le r^{n^4}$ preserves all three tests in [SimultaneousTests](SimultaneousTests.lean). The cutoff threshold may depend on the fixed pair. The estimates do not assume a uniform lower bound on the normalized signal.
+
+## 5. Conditional endpoint and reproduction
 
 `derived_massless` concludes `LatticeGap.Existence ∧ LatticeGap.FinalMassless` from the declared lattice family, disk, `PressureFive`, almost-everywhere condition and `AfterSelection ... FromTests`. The open-mass result also needs the comparison in `FromTestsWithMass`. [The interface](DerivedRoot.lean) quantifies over actual seed data and choices. Its sixteen fields are printed in [the recorded statements](statements.txt). They include field bounds, reflection positivity, rotations, flux, sector and frame limits, charge, expansion, the two Ward conditions, measured law, magnetic signal, periodic estimates, null comparison and common expansion. Field counts describe the interface only.
 

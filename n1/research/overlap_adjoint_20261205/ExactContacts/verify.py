@@ -310,18 +310,20 @@ def finish(stage, files, edges, lean, libs, paths, records):
 def main():
     a = argparse.ArgumentParser(description=__doc__)
     a.add_argument('--env', type=Path, default=FORMAL)
-    a.add_argument('--out', type=Path, required=True)
+    a.add_argument('--out', type=Path)
     a.add_argument('--jobs', type=int, default=2)
     a.add_argument('--upstream-only', action='store_true')
     a.add_argument('--resume', action='store_true')
     a.add_argument('--sources-only', action='store_true')
     opts = a.parse_args()
-    stage = opts.out.resolve()
     files, edges = read(opts.upstream_only)
     paths = {k: digest(b) for k, b in files.items()}
     print('sources', len(files), index(paths), flush=True)
     if opts.sources_only:
         return
+    if opts.out is None:
+        a.error('--out is required except with --sources-only')
+    stage = opts.out.resolve()
     lean, libs = toolchain(opts.env.resolve())
     stage.mkdir(parents=True, exist_ok=opts.resume)
     ensure(not any(p.is_symlink() for p in stage.rglob('*')), 'no symlinks permitted in stage')

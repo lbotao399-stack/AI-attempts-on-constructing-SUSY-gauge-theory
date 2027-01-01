@@ -74,6 +74,10 @@ def main (args : List String) : IO UInt32 := do
         `ExactContacts.Majorana.word_slope]),
       (`ExactContacts.Majorana.ordinary_words, [`ExactContacts.Majorana.word_interval]),
       (`ExactContacts.Majorana.magnetic_words, [`ExactContacts.Majorana.word_interval]),
+      (`ExactContacts.Radial.ap_uniform, [`ExactContacts.Radial.ap_ratio, `ExactContacts.Radial.flat_anchor, `ExactContacts.Radial.ap_tree, `ExactContacts.Radial.haar_transfer, `ExactContacts.Radial.time_average]),
+      (`ExactContacts.Radial.p_ratio, [`ExactContacts.Radial.p_floor, `ExactContacts.Radial.switch_bound, `ExactContacts.Radial.gauge_ceiling]),
+      (`ExactContacts.Radial.pair_ratio, [`ExactContacts.Radial.reference_value, `ExactContacts.Radial.largest_mixed, `ExactContacts.Radial.magnetic_transfer, `ExactContacts.Radial.strip_count]),
+      (`ExactContacts.Radial.exponential_tests, [`ExactContacts.Radial.volume_accuracy, `ExactContacts.Radial.pair_ratio, `ExactContacts.Radial.p_ratio, `ExactContacts.Majorana.magnetic_words]),
       (`ExactContacts.Marked.outside_tubes, [`ExactContacts.Marked.tree_numerator,
         `ExactContacts.Marked.tree_empty, `ExactContacts.Marked.tube_volume])] do
     let used ← closure s.info [n]
