@@ -1,0 +1,1 @@
+Exact generic gauge correction of arbitrary physical stationary representative. B1 ACCEPT cdd7d956/log2de3e91b strict standard3. Uses only true QR=0, LR=G unit and same Q0 positive from actual previous sources when rebound; assumes Qv=b explicit. p=v−R G^-1 Lv, not assertion of old v_B stationary.
