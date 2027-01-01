@@ -1,0 +1,76 @@
+ActualFullSelectedAssignmentPreSum432.lean:62:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualGeneratedComponentIntegrated851.actualGeneratedSelectedAssignmentSum432`:
+  [Fintype Y]
+  [Fintype ι]
+  [DecidableEq ι]
+  [Fintype Out]
+  [Fintype SK]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Y] [Fintype ι] [DecidableEq ι] [Fintype Out] [Fintype SK] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualFullSelectedAssignmentPreSum432.lean:92:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualGeneratedComponentIntegrated851.actualAssignmentLiveMandatoryProduct432`:
+  [Fintype Y]
+  [Fintype ι]
+  [DecidableEq ι]
+  [Fintype κ]
+  [Fintype Out]
+  [Fintype SK]
+  [(i : Fin n) → Fintype (O i)]
+  [(i : Fin n) → (j : SK) → Fintype (PT i j)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype
+  Y] [Fintype
+  ι] [DecidableEq
+  ι] [Fintype
+  κ] [Fintype Out] [Fintype SK] [(i : Fin n) → Fintype (O i)] [(i : Fin n) → (j : SK) → Fintype (PT i j)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualFullSelectedAssignmentPreSum432.lean:120:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualGeneratedComponentIntegrated851.actualAssignmentLiveRare432`:
+  [Fintype Y]
+  [Fintype ι]
+  [DecidableEq ι]
+  [Fintype Out]
+  [Fintype SK]
+  [(i : Fin n) → Fintype (O i)]
+  [(i : Fin n) → (j : SK) → Fintype (PT i j)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype
+  Y] [Fintype
+  ι] [DecidableEq
+  ι] [Fintype Out] [Fintype SK] [(i : Fin n) → Fintype (O i)] [(i : Fin n) → (j : SK) → Fintype (PT i j)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualFullSelectedAssignmentPreSum432.lean:131:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualGeneratedComponentIntegrated851.actualAssignmentPreSumZero432`:
+  [Fintype Y]
+  [Fintype ι]
+  [DecidableEq ι]
+  [Fintype κ]
+  [Fintype SK]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Y] [Fintype ι] [DecidableEq ι] [Fintype κ] [Fintype SK] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualGeneratedComponentIntegrated851.actualGeneratedSelectedAssignmentSum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedComponentIntegrated851.actualSignedLiveImpliesAssignment432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedComponentIntegrated851.actualAssignmentLiveMandatoryProduct432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedComponentIntegrated851.actualSignedOutputL1LePreSum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedComponentIntegrated851.actualAssignmentLiveRare432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedComponentIntegrated851.actualAssignmentPreSumZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedComponentIntegrated851.actualClippedWickAssignmentAllTargetsBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedComponentIntegrated851.actualFullSelectedAssignmentGuardedMagnitudeReserve432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
