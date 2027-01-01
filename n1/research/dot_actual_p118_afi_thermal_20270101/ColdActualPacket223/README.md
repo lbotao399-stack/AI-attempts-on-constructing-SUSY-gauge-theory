@@ -1,0 +1,1 @@
+True native quant(cfc exp(sH)) on pairWave J gives pairWave(cfc exp(2sH) J), under Hermitian H and H transpose intertwining J, exact functional calculus transpose/multiplication and native pair_cov. Strict EXIT0 std3. True physical H and J supply separate p217; marked thermal weighted read and fitted comparison remain.

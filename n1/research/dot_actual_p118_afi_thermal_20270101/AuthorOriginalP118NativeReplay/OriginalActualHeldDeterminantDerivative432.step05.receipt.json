@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "Mathlib.Analysis.Calculus.Deriv.Mul": "84b06e0d4ca0d1931ebab4a28fe00546fe0a605fc1a236a0e178915db5c91717",
+    "Mathlib.Analysis.Calculus.Deriv.Polynomial": "16dec0262abf7005d5db43652830ef7dee532df2b9fa592f579c9baac4cb6f98",
+    "Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff": "4b29c244dbf4d15bf63d0e7dcaaa0e83e368d6e087c14bec9389517db13134bd",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+  },
+  "exit": 0,
+  "logSHA256": "0df41c8ec15fb4d6fb4bc0917268f85acf190a9214ff7e9fa5b523a38ec4a856",
+  "module": "OriginalActualHeldDeterminantDerivative432",
+  "objectSHA256": "133716fc3c23b74e40305d81a71d1b68403cac24e8276b0a6431cc5d9b499f12",
+  "sourceSHA256": "53d8467d64abeb3032fcfc45632de54069a257145a615c1ccf6118120bf322db",
+  "wallSeconds": 53.445546882998315
+}

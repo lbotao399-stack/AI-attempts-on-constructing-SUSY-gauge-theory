@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "Mathlib.Tactic.Linarith": "bbe0c9d1f3d5471ae115ccd10d9ef2f6dc5ec645bad49ee5a04830c178e42091",
+    "OriginalActualHeldInverseQuadraticScore432": "cca3301bdbe1bcb863261d977d429815f1f197809ab9af1fba71140c5c00d154"
+  },
+  "exit": 0,
+  "logSHA256": "3d2c32694ce53e0de8cac69d3053f41d5db012b1385db951a538876146de2e77",
+  "module": "OriginalActualHeldScorePrice432",
+  "objectSHA256": "a4bf42c92357ebca9b18c0dd5edfdbd5737d9cd20ac46a9dc2bc7f81b1469271",
+  "sourceSHA256": "f448642d6eea61731a5b524def63a6bc2c3c71d92a6fbea062c93da4a9ba45e7",
+  "wallSeconds": 103.92725279499427
+}

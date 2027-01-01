@@ -1,0 +1,12 @@
+'XuGap.OriginalActualPhysicalWeightedGramJet432.normalizedDerivativePath_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualPhysicalWeightedGramJet432.derivative_path_restore' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualPhysicalWeightedGramJet432.actual_gram_jet_weighted_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualPhysicalWeightedGramJet432.actual_gram_jet_weighted_root_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

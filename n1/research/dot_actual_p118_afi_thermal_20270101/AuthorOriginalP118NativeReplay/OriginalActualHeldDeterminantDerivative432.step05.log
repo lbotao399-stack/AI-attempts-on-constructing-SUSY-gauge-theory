@@ -1,0 +1,12 @@
+'XuGap.OriginalActualHeldDeterminantDerivative432.det_curve_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualHeldDeterminantDerivative432.det_identity_affine_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualHeldDeterminantDerivative432.affine_det_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualHeldDeterminantDerivative432.actual_det_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,14 @@
+'XuGap.OriginalActualMixedPhysicalRowsBudget432.splitSum_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedPhysicalRowsBudget432.splitSum_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualMixedPhysicalRowsBudget432.splitSum_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedPhysicalRowsBudget432.sum_splitSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualMixedPhysicalRowsBudget432.actual_mixed_row_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedPhysicalRowsBudget432.actual_mixed_source_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
