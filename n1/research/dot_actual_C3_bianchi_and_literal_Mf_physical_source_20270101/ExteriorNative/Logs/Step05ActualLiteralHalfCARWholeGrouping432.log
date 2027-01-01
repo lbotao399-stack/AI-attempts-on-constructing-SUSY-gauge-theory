@@ -1,0 +1,10 @@
+restore-native/step05-lane/imports/Step05ActualLiteralHalfCARWholeGrouping432.lean:104:91: warning: This simp argument is unused:
+  Ne.symm hh
+
+Hint: Omit it from the simp argument list.
+  simp [actualComparisonSignedMode432, ̲actualComparisonHalfCAR,h̵h̵,̵N̵e̵.̵s̵y̵m̵m̵ hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualComparisonLiteralWholeGroupedSymbol432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

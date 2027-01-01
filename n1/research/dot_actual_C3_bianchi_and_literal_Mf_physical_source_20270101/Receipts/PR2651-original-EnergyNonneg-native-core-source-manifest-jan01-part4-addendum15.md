@@ -1,0 +1,10 @@
+# PR2651 part4 addendum 15: actual trace covariance source and complete factor-root half-chain
+
+B7 exact source math narrow ACCEPT Jan 1 01:40–01:44 five native candidates and original half-chain note. Actual positive tilt covariance trace by true original square-root BB=P and orthogonal T spectrum, cyclic trace 2p Σd_i Pii ≤2p s²Σd_i. True shifted precision Qp exact inverse via B and spectrum, actual coordinate diagonal ≤s²/(1−r), original normalized Schur principal marginal generic matrix specialization from exact packet203 (positive moment only). Actual ordered half-coefficient chain n E and terminal G (rest length n−1) from pinned original native halfWeight true square-root entry and physical weighted shell, row+col caps. Mark one true complete factor hit X (includes interior and negative/nested reads, not endpoint-only), finite matrix insertion prefix columns/suffix rows and actual total root hit entry, n positions and terminal G yield n ε^(n−1) c δ_E + ε^n δ_G. Full degree sum/tail explicit. True full factor packet locality/read root price and endpoint/test-only attachments separate, actual weighted support/delay must pay δ C_L(1+b)^4 n_b(X), not arbitrary site-card exponent. Native syntax unreplayed; no complete Γ/population/fit/score. Shared .
+
+- ActualOldRatioPositiveGaussianTraceSource432.lean SHA256 6ef542f78cc53b5991e367dc9aa2e8a1540e9b1ad07520ad9cfa1ef0b9058b38
+- ActualOldRatioPositiveTiltCovarianceSource432.lean SHA256 f3e448073250b38688ceb12479b9033ad8aee6f7cd2bf2f43e9b6e0750175c0e
+- ActualOldRatioPositiveGaussianPrincipalMarginal432.lean SHA256 03d0dbd506fabe03c65936f518aac78baf2a19fb122535b5ae948f55ec11c3b5
+- ActualOldRatioHalfChainMarkedFactorMatrix432.lean SHA256 53c9a35dba59a06532b5cfa5c3bae425d914743b04e6bc60766f4101b192ab35
+- ActualOldRatioHalfChainCompleteRootPrice432.lean SHA256 90bc47bea0527be6a67ebfb090781113b9cb6df6bd451d56860a465ada62acc8
+- PR2651-actual-old-ratio-half-chain-complete-factor-root-hit-jan01.md SHA256 60d140ca6406fc7d92870d70b330c70c05f698d7570460968921af224700264f

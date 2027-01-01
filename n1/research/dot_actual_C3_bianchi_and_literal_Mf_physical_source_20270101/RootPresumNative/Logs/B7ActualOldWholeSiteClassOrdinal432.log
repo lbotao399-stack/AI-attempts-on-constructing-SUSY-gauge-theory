@@ -1,0 +1,6 @@
+B7ActualOldWholeSiteClassOrdinal432.lean:30:8: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldWholeSiteClassLegClass432`:
+  [Fintype Class]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Class] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

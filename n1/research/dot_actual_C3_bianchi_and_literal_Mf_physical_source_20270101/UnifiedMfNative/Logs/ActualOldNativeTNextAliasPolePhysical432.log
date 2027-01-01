@@ -1,0 +1,12 @@
+'Step17Source.Occupied.HardTwo.actualOldNativeAliasRadiusOne432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeAliasOffsetRadius432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeNextAliasPoleLower432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeAliasQLinear432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

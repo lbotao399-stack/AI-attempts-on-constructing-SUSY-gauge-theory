@@ -1,0 +1,32 @@
+ActualHistoryC3SymmetricFactor432.lean:25:51: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵h̵i̵s̵t̵Q̵,̵←̵C̵o̵m̵p̵l̵e̵x̵.̵e̵x̵p̵_̵c̵o̵n̵j̵,̵C̵o̵m̵p̵l̵e̵x̵.̵c̵o̵n̵j̵_̵I̵,̵C̵o̵m̵p̵l̵e̵x̵.̵s̵t̵a̵r̵_̵d̵e̵f̵,̵[̲h̲,̲ ̲h̲i̲s̲t̲Q̲,̲ ̲←̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲e̲x̲p̲_̲c̲o̲n̲j̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲c̲o̲n̲j̲_̲I̲,̲ mul_comm, mul_left_comm, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryC3SymmetricFactor432.lean:25:79: warning: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵h̵i̵s̵t̵Q̵,̵←̵C̵o̵m̵p̵l̵e̵x̵.̵e̵x̵p̵_̵c̵o̵n̵j̵,̵C̵o̵m̵p̵l̵e̵x̵.̵c̵o̵n̵j̵_̵I̵,̵C̵o̵m̵p̵l̵e̵x̵.̵s̵t̵a̵r̵_̵d̵e̵f̵,̵[̲h̲,̲ ̲h̲i̲s̲t̲Q̲,̲ ̲←̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲e̲x̲p̲_̲c̲o̲n̲j̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲c̲o̲n̲j̲_̲I̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲s̲t̲a̲r̲_̲d̲e̲f̲,̲ mul_comm, m̵u̵l̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵ ̵mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryC3SymmetricFactor432.lean:25:94: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [h, ̲histQ, ̲← ̲Complex.exp_conj, ̲Complex.conj_I, ̲Complex.star_def, mul_comm, mul_left_comm,̵ ̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryC3SymmetricFactor432.lean:40:41: warning: Variable name `hp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.HardTwo.actualHistSignedAverageFactor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualHistGammaThreeFactorZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

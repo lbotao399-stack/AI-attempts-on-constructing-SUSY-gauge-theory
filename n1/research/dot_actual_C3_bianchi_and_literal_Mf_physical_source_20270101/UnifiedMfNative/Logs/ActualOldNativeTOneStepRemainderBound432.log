@@ -1,0 +1,18 @@
+ActualOldNativeTOneStepRemainderBound432.lean:58:38: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldNativeTOneStepRemainderBound432.lean:92:150: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldNativeTOneStepRemainderBound432.lean:58:38: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldNativeTOneStepRemainderBound432.lean:92:150: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.HardTwo.actualOldNativeOneStepFilterBoth432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeOneStepRemainderBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

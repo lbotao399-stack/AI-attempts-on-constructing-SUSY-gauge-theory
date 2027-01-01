@@ -1,0 +1,17 @@
+'Step17Source.Occupied.Marked.actualSlotJetProductDerivative432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+restore-native/step05-lane/imports/Step05ActualSlotJetProductDerivative432.lean:111:62: warning: This simp argument is unused:
+  List.map_ofFn
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵r̵d̵e̵r̵e̵d̵S̵l̵o̵t̵A̵l̵l̵o̵c̵a̵t̵i̵o̵n̵s̵4̵3̵2̵,̵L̵i̵s̵t̵.̵l̵e̵n̵g̵t̵h̵_̵f̵l̵a̵t̵M̵a̵p̵,̵L̵i̵s̵t̵.̵m̵a̵p̵_̵o̵f̵F̵n̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵i̵h̵,̵p̵o̵w̵_̵s̵u̵c̵c̵,̵N̵a̵t̵.̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲a̲c̲t̲u̲a̲l̲O̲r̲d̲e̲r̲e̲d̲S̲l̲o̲t̲A̲l̲l̲o̲c̲a̲t̲i̲o̲n̲s̲4̲3̲2̲,̲ ̲L̲i̲s̲t̲.̲l̲e̲n̲g̲t̲h̲_̲f̲l̲a̲t̲M̲a̲p̲,̲ ̲i̲h̲,̲ ̲p̲o̲w̲_̲s̲u̲c̲c̲,̲ ̲N̲a̲t̲.̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOrderedSlotProductJetStep432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOrderedSlotAllocationStruckCount432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

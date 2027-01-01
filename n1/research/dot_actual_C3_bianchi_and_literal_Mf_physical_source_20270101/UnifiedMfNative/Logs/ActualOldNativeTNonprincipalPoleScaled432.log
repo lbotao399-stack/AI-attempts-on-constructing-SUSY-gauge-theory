@@ -1,0 +1,30 @@
+ActualOldNativeTNonprincipalPoleScaled432.lean:43:53: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldNativeTNonprincipalPoleScaled432.lean:47:63: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldNativeTNonprincipalPoleScaled432.lean:43:53: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldNativeTNonprincipalPoleScaled432.lean:47:63: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldNativeTNonprincipalPoleScaled432.lean:88:58: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldNativeTNonprincipalPoleScaled432.lean:99:86: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldNativeTNonprincipalPoleScaled432.lean:88:58: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldNativeTNonprincipalPoleScaled432.lean:99:86: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.HardTwo.actualOldNativeTNonprincipalDGScaled432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeTNonprincipalRhoScaled432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
