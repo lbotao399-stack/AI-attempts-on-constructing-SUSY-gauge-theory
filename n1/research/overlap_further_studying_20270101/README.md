@@ -260,6 +260,11 @@ results below serve as inputs.
   the diagonal through $N=16$ and leave three possible lowerings
   affecting $n\le4$. Their nonvanishing is a separate question.
 
+* [Nested estimates](nested-estimates.md) controls point expansion on
+  the selected state with an extra field on a shrinking outer sphere.
+  The outside power loss is independent of the inner order. Local
+  angular shells give covariance to the same accuracy.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
