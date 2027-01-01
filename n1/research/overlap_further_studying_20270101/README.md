@@ -4,12 +4,13 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 ## Nonperturbative work
 
-[Physical target and fixed score](np_score.md) · [evidence](np_evidence.json) · [replay](np_score.py). The author assessment is **31/100**, A1–B2 and C2,
+[Physical target and fixed score](np_score.md) · [evidence](np_evidence.json) · [replay](np_score.py). The author assessment is **40/100**, A1–B2, C2 and D1,
 pending independent review. The [domain theorem](common-domain.md)
 and [local brackets](physical-brackets.md) concern the selected
 physical trajectory. The [common product](common-product.md) and
 [local Ward identities](individual-contacts.md) use the same
-physical subtraction. C1 remains open beyond the diagonal
+physical subtraction. [Magnetic transfer (9)](magnetic-transfer.md) identifies
+the positive separated square with the physical signed-sector integral. C1 remains open beyond the diagonal
 comparison through $N=16$. The three lowering ranks affecting
 $n\le4$ have yet to be determined. Existing perturbative
 results below serve as inputs.
@@ -22,7 +23,7 @@ results below serve as inputs.
 
 * [Centered equation row](centered-row.md) retains the overlap derivative in the current deletion. With bounded bare weights $u,v,q$ its normalized signed reading is $q(u-v)$ times the mass moment plus vanishing error under the marked estimates. [The field comparison](contact-field.md) tests the finite stencil against ordinary separated currents and pairs. [Deletion checks](test_np_row.py) use exact exterior arithmetic.
 
-* [Magnetic comparison](magnetic-comparison.md) bounds the error in transferring a positive magnetic pair to the physical chiral square by a finite list of movements, local expansions and flux readings at a chosen resolution. The common lower bound and error estimates remain conditional.
+* [Magnetic comparison](magnetic-comparison.md) bounds the error in transferring a positive magnetic pair to the physical chiral square by a finite list of movements, local expansions and flux readings at a chosen resolution. The later [magnetic transfer](magnetic-transfer.md) uses a common smearing and the full neutral cut.
 
 * [The cubic source](square-source.md) fixes the running coefficient of the supplied primitive by a current column independent of the vacuum pair. [The link calculation](cubic-link.md) evaluates its bare contact with a positive error bound. [Finite sector projection](cubic-sector.md) isolates the unique cubic in the signed vacuum measurement, including the separate zero-index term. The common-subtraction limit retains the hypotheses of the field construction. See [link](test_np_cubic.py) and [finite group](test_np_hypercubic.py) checks.
 
@@ -295,6 +296,11 @@ results below serve as inputs.
   one periodic magnetic box on the increasing trajectory. It uses a
   four-column graph bound and the actual common A calibration.
   The physical state is still the four-AP limit.
+
+* [Magnetic transfer](magnetic-transfer.md) carries the A null space
+  and Ward operations to the probe. The same local subtraction and
+  neutral exactness through six give the physical signed reading
+  $\xi>0$ in [Pure chiral mass (7)](pure-chiral.md).
 
 ## The quantum supercharge
 

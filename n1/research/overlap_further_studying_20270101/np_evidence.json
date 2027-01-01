@@ -77,6 +77,24 @@
         "filtered-charge.md": "b2a22c6b95dc1739683aa566e542ec1ce0125b89c0d759bc5c737f9636eb5e41",
         "local-rotations.md": "d4a7cd16c187776f50978c5d99770e22bc450ce82eb8ac89a3703eb973cf3650"
       }
+    },
+    {
+      "gate": "D1",
+      "result": "Strictly positive separated square in physical increasing units, measured by the signed (4,0) kernel and the normalized periodic magnetic pair on the same bare trajectory.",
+      "proofs": {
+        "pure-chiral.md": "ece2780b9a1b668e54ee6e44a4b85eeba09a61eca20cd13a489baeafa3dc4c33",
+        "magnetic-floor.md": "a07976a1531275da9304eb43408d21286d6edfe2efa31a77fd0590d477317e78",
+        "terminal-four.md": "ca100e4d9387128dddc076201c7396a0aa5afd5c39895959d696043025d2b937",
+        "magnetic-transfer.md": "2b993bcbe49f08a2cbb9ab2d73b059f0d889e759645ed8ef8ddedeb159714f29",
+        "magnetic-denominators.md": "0d516cb64292936b19828a08c6b8ade97f2edbf36ea64679730669656681ab66",
+        "same-vacuum.md": "cc61fb30087c34bf37fe063db6771310fc4386eae3251be4a703f3ea4be880ce",
+        "thin-frame.md": "7d13e2ec583b47a9403d5469f19d17d43deb1cc1e514776fae3d22322f2bd085",
+        "flux-collapse.md": "88d4b9c7bb807d6074769efe6cabd11adffd5ba639d21375e0da0589727a411c",
+        "two-scales.md": "560a336f2df1c7ba5529df1d531cf829632667422be1e0fcee592510381c37e7",
+        "current-descent.md": "e83d1d13222ec32af933fe9a18c860cf26bbeaa0522e3b8626fcf568524afdb6",
+        "filtered-charge.md": "b2a22c6b95dc1739683aa566e542ec1ce0125b89c0d759bc5c737f9636eb5e41",
+        "common-product.md": "f8e5da0dce6ce7cd90a865cd2d3679b28675406a85eb9836cf15e8228ec04102"
+      }
     }
   ]
 }
