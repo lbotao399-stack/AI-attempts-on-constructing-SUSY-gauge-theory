@@ -1,0 +1,261 @@
+# Inline PDF Comments & Revision Log — `paper/flagship/main.pdf`
+
+Chronological append-only verbatim record of all inline PDF annotations and author instructions on [`main.pdf`](main.pdf), preserved alongside [`main.comments.txt`](main.comments.txt) and synchronized to GitHub on every revision.
+
+---
+
+## Round 1 — `2026-12-31 06:21 PST` (`89e89e65a`)
+
+- **Location:** Page 2, Section 1 (`Introduction`), Equations `(1.1)`–`(1.2)`
+- **Selected excerpt:**
+  ```text
+  The coupling g is the only parameter. Classically the theory has four conserved supercharges, a
+  Weyl spinor \hat Q_a and its adjoint, with
+  {\hat Q_a, \hat Q^\dagger_{\dot b}} = -2\sigma^\mu_{a\dot b} \hat P_\mu, {\hat Q_a, \hat Q_b} = 0. (1.2)
+  The metric is \eta = diag(-1, 1, 1, 1), so the right-hand side is 2(\hat H - \sigma \cdot \hat P)
+  ```
+- **Verbatim user comment:**
+  > 复杂微妙的问题，加一个block进行一些基本的。例如Q之间的代数的建立。这是Euclidean的，而我前面github知识库里的记号本质服务Minkowski的，但那里后来又很多变成Euclidean了，其实有点混乱，需要统一为一个准确无误的。并且按照默认无特殊情况下平移类满足Q_L=iQ_E作为默认定义，Q是任意对称荷。即按照标准的诺特定理来定义所有统一。（有些不这样，例如Lorentz下才有明确意义的东西，特别是String里世界面上很多守恒荷，本质上用的全都是Q_L）
+- **Resolution:** Added the gray-framed `convblock` after Eq. `(1.2)` in [`chapters/sec01.tex`](chapters/sec01.tex) deriving $\widehat Q_{L,A} = \mathrm{i}\,\widehat Q_{E,A}$ and the Minkowski–Euclidean supercharge algebra from the standard Noether variational identity (including the two-dimensional string worldsheet contour-charge $Q_L$ remark), harmonized Eq. `(1.8)`, [`chapters/appA.tex`](chapters/appA.tex), and [`NOTATION.md`](NOTATION.md), and synchronized the unified convention to [`lbotao399-stack/my-knowledge`](https://github.com/lbotao399-stack/my-knowledge) (`2d8965d`).
+
+---
+
+## Round 2 — `2026-12-31 07:02 PST` (`118e4d8e1`)
+
+**Location:** Section 1 (`Introduction`), Pages 3–6 (`9` inline comments)
+
+### Comment 2.1 — `Supersymmetry and the renormalization group`
+- **Selected excerpt:**
+  ```text
+  The variation of the lattice action under supersymmetry is a local operator b with an explicit factor a.
+  ```
+- **Verbatim user comment:**
+  > 有点泄露主要是命名智慧问题，这里b可以写类似[{S,S}]或许会更漂亮说一声是QME defect。
+- **Resolution:** Renamed generic breaking `$b$` to the Majorana spinor QME defect `$\mathfrak B_\alpha$` across Sections 1, 10, Appendix A, and `NOTATION.md`, explicitly identifying it as the local quantum-master-equation defect (the spinor coefficient of $\frac{1}{2}\{S,S\}$ along the supersymmetry variation, with zero Haar–Berezin Jacobian).
+
+### Comment 2.2 — `Theorem 1.1(c)` & `Eq. (1.4)`
+- **Selected excerpt:**
+  ```text
+  of J\mu and their adjoints are defined on the common domain, act on the local fields by graded commutators, satisfy (1.2), and annihilate \Omega. The energy density of the vacuum is zero.
+  ```
+- **Verbatim user comment:**
+  > another problem , it should fix the notation (you can add a comment on the github to let it see the knowledge repo of my github to make sure the notation is the same). the Q_a you used here is sometimes a weyl and sometimes seems a majorana
+- **Resolution:** Made the Weinberg–Srednicki 4-spinor Majorana column vs. 2-spinor Weyl block decomposition ($\lambda_\alpha^A = -\mathrm{i}(\lambda_a^A, \bar\lambda^{\dot a A})_\alpha$, $J_{\mu\alpha} = \mathrm{i}(J_{\mu a}, \bar J_\mu{}^{\dot a})_\alpha$, $\widehat Q_\alpha = \mathrm{i}(\widehat Q_a, \widehat{\bar Q}^{\dot a})_\alpha$) explicit across Sections 1, 11, Appendix A, and `NOTATION.md`, and posted the `my-knowledge` notation directive on `PR #2574`.
+
+### Comment 2.3 — `Theorem 1.1(d)`
+- **Selected excerpt:**
+  ```text
+  H is a direct integral of sectors in which the vacuum is unique and in which (b) and (c) hold.
+  ```
+- **Verbatim user comment:**
+  > how many? have we proved the number of the vacuum?
+- **Resolution:** Clarified right after Theorem 1.1 that `(d)` establishes the ergodic decomposition into extremal pure phases without yet proving the sector count; proving spontaneous $\mathbb{Z}_4 \to \mathbb{Z}_2$ chiral symmetry breaking with $\omega_v(\varphi)\neq 0$ (giving the expected $2$ vacua) requires strong-coupling infrared control beyond $a_0$ and remains open (Section 15).
+
+### Comment 2.4 — `One step, and all steps`
+- **Selected excerpt:**
+  ```text
+  Its Gaussian part
+  ```
+- **Verbatim user comment:**
+  > what is its gaussian part?
+- **Resolution:** Explained explicitly that holding the coarse block-averaged fields fixed, expanding the fine gauge links to second order around the classical block minimizer inside each $L_{s+1}^4$ cell together with the free overlap gluino coupled to the block-averaging noise gives a gapped quadratic fluctuation operator (mass gap $\sim 1/a_{s+1}$) with exponentially decaying propagators.
+
+### Comment 2.5 — `One step, and all steps`, Eq. `(1.5)`
+- **Selected excerpt:**
+  ```text
+  the density
+  ```
+- **Verbatim user comment:**
+  > what do you mean by the density
+- **Resolution:** Defined *"the effective Boltzmann weight (the marginal measure density $\rho_s$ of the coarse fields with respect to Haar measure at scale $a_s$)"* explicitly before Eq. `(1.5)`.
+
+### Comment 2.6 — `One step, and all steps`, Eq. `(1.6)`
+- **Selected excerpt:**
+  ```text
+  small
+  ```
+- **Verbatim user comment:**
+  > exactly what is small
+- **Resolution:** Replaced `+ small` in Eq. `(1.6)` with `+ r_s` and stated the quantitative bounds on $r_s$ (telescoping one-loop lattice difference summing to $O(1 + (\log\beta_N)^{1/100})$ plus $O(g_s^2)=O(\beta_s^{-1})$ higher-loop and nonperturbative terms summing to $O(\beta_N(1+\log\beta_N)^{-30}) = o(\log(a_0/a_N))$).
+
+### Comment 2.7 — `One step, and all steps`, paragraph 2
+- **Selected excerpt:**
+  ```text
+  let the smoothness of the block averages increase slowly along the scales.
+  ```
+- **Verbatim user comment:**
+  > a little bit weird , hard to understand
+- **Resolution:** Explained concretely how convolving $J_s$ uniform cube averages yields $C^{J_s-2}$-smooth block kernels (needed to renormalize composite operators up to scaling dimension $w \lesssim J_s$) and how letting $J_s$ grow slowly toward the UV cutoff constructs renormalized local fields of all scaling dimensions simultaneously.
+
+### Comment 2.8 — `The energy of the vacuum`
+- **Selected excerpt:**
+  ```text
+  It appears in the flux of the current around the current itself, and (1.2) holds if e = 0
+  ```
+- **Verbatim user comment:**
+  > a little bit more clear. what do you mean by the flus
+- **Resolution:** Explained geometrically how Euclidean charges act by 3-sphere surface integrals ("fluxes") of the supercurrent and how exchanging two nested 3-spheres of $J_{\mu a}$ and $\bar J_{\nu\dot b}$ shrinks by Stokes's theorem to a small 3-sphere of $\bar J_{\nu\dot b}$ around $J_{\mu a}$, yielding $-2\mathrm{i}(\sigma_E^\nu)_{a\dot b}(\Theta_{\mu\nu} - e\delta_{\mu\nu})$.
+
+### Comment 2.9 — `Outline` (closing paragraph on `[nov]`)
+- **Selected excerpt:**
+  ```text
+  he proofs in this paper do not rely on them.
+  ```
+- **Verbatim user comment:**
+  > 准确地说是不是我们的精神和路径（尤其是overlap fermion路径本身）受他们启发很大，但整体来说是独立的
+- **Resolution:** Revised the closing paragraph of Section 1 to acknowledge directly that our multi-scale RG architecture and massless overlap-fermion filled-state route were strongly inspired by `[nov]` (and part of our Lean formalization adapts their published Lean library), while stating clearly that all proofs here are self-contained and highlighting the mechanisms developed from scratch for supersymmetry.
+
+---
+
+## Round 3 — `2026-12-31 07:16 PST` (`d9260c034`)
+
+**Location:** Section 2.1 (`Links, plaquettes and the weight of the gauge field`), Page 8 (`4` inline comments + manuscript-wide lattice figure request)
+
+### Comment 3.1 — Paragraph heading `Why links are group elements` + manuscript figures
+- **Selected excerpt:**
+  ```text
+  Why links are group elements
+  ```
+- **Verbatim user comment:**
+  > 这句话有点太蠢了。就说links are group elements（Wilson line)即可。
+  > 然后文章里适当配图。当初claude写作几乎没这个能力，你涉及lattice的帮助适当配一下，大约一共20-30张图是合理的。
+  > 有些作用顺序的，例如2.2式子就很适合配图
+- **Resolution:** Replaced `Why links are group elements` with `Links as Wilson lines`, redrew Figure 2.1 to show the explicit 4-step path/matrix multiplication order `(1)(2)(3)(4)` and intermediate-corner gauge cancellation, and added 7 new in-situ lattice & operator-ordering vector TikZ figures across Sections 2, 3, 5, 6, and 10 (bringing total manuscript figures from `20` to `27`).
+
+### Comment 3.2 — Definition of link variable $U_{x,\mu}$
+- **Selected excerpt:**
+  ```text
+  a gauge field assigns a matrix Ux,\mu \in SU(2) to the link from x to x + \hat\mu, and U^{-1}_{x,\mu} to the reversed link
+  ```
+- **Verbatim user comment:**
+  > here, please  make sure the definition is clear, it is somewhat e^{-i \int _x^x+\mu A} or what
+- **Resolution:** Wrote out Eq. `(2.1)` explicitly as $U_{x,\mu} = \overrightarrow{\mathcal P}\exp\bigl(-\mathrm{i}\int_0^a A_\mu^A(x+s\hat\mu)t_A\,\mathrm{d}s\bigr)$ with left-to-right path ordering from $s=0$ (at $x$) to $s=a$ (at $x+a\hat\mu$), solving $\frac{\mathrm{d}}{\mathrm{d}s}W(s) = -\mathrm{i}\,W(s)A_\mu^A(x+s\hat\mu)t_A$ so that $U^g_{x,\mu} = g(x)U_{x,\mu}g(x+\hat\mu)^{-1}$ and $U_p = \exp(-\mathrm{i}a^2 F_{\mu\nu}^A(x)t_A + O(a^3))$.
+
+### Comment 3.3 — End of paragraph 1 of Section 2.1
+- **Selected excerpt:**
+  ```text
+  A discretized potential A\mu would have it only up to terms of order a.
+  ```
+- **Verbatim user comment:**
+  > 说法有点怪
+- **Resolution:** Removed the awkward straw-man comparison with a naively discretized potential $A_\mu$.
+
+### Comment 3.4 — Paragraph 2 of Section 2.1
+- **Selected excerpt:**
+  ```text
+  The second advantage is compactnes
+  ```
+- **Verbatim user comment:**
+  > 感觉这个不用强调，A变成Wilson line来代替是众所周知的，不用对比一个极其蠢的方案
+- **Resolution:** Removed the redundant `The second advantage is compactness` comparison paragraph and stated the normalized Haar measure $\mathrm{d}U_{x,\mu}$ on $\operatorname{SU}(2)\cong S^3$ directly inside the Wilson-line definition paragraph.
+
+---
+
+## Round 4 — `2026-12-31 07:34 PST` (`f681c0ad8`)
+
+**Location:** Section 2.1 (`Links, plaquettes and the weight of the gauge field`), Pages 8–9 (`5` inline comments + permanent cross-repository writing-skill and index-variance rules)
+
+### Comment 4.1 — Eq. `(2.4)`, operator norm $\|1 - U_p\|^2$
+- **Selected excerpt:**
+  ```text
+  \|1 - U_p\|^2
+  ```
+- **Verbatim user comment:**
+  > 稍微补充定义一下|1-U_p||^2
+- **Resolution:** Defined the $\mathbb{C}^d$ operator (spectral) norm $\|X\| := \sup_{|v|=1}|Xv| = \sqrt{\lambda_{\max}(X^\dagger X)}$ explicitly before Eq. `(2.4)` and displayed $\|1 - U_p\|^2 = |1 - \mathrm{e}^{\mathrm{i}\theta}|^2 = 2 - 2\cos\theta = 2 - \operatorname{Tr}U_p$ for $U_p\in\operatorname{SU}(2)$ with eigenvalues $\mathrm{e}^{\pm\mathrm{i}\theta}$.
+
+### Comment 4.2 — Paragraph `The cutoff.`
+- **Selected excerpt:**
+  ```text
+  The gluino operator of Section 2.2 is defined only if no plaquette is far from 1.
+  ```
+- **Verbatim user comment:**
+  > 我觉得得讲一下，凭什么这么设定，即，凭什么可以cut off后得到物理，或者至少argue一下我们后面如何看到gauge field真的不会有过大的涨落
+- **Resolution:** Added an explicit three-point justification in `The cutoff.` explaining (1) exponential suppression $O(\mathrm{e}^{-2\varepsilon_0^2/g_N^2})$ of $O(1)$ plaquette excursions by asymptotic freedom ($\beta_N \sim \frac{3}{\pi^2}\log(a_0/a_N)\to\infty$, typical fluctuations $O(g_N)\to 0$) and multiscale polymer large-field bounds (Proposition 5.6, Lemma 5.9), (2) survival of all smooth continuum fields and instantons of physical scale $\rho \gg a_N$ inside $\|1 - U_p\| < \varepsilon_0$ with exact topological sector decomposition $\nu\in 4\mathbb{Z}$ (Theorem 2.9), and (3) RG irrelevance of $\log c(U_p)$ near $U_p = 1$ (finite bare shift $\beta_N = \beta_{\mathrm{bare}} + 2\kappa$ plus dimension-$\ge 6$ remainders contracting as $O(L^{-1})$ per step, Theorem 5.8).
+
+### Comment 4.3 — Continuum limit of Wilson plaquette weight $\prod_p \mathrm{e}^{(\beta/2)\operatorname{Tr}U_p}$
+- **Selected excerpt:**
+  ```text
+  ht \prod_p e^{\frac{\beta}{2}\Tr U_p}, with one factor for each unoriented plaquette, is up to a constant \exp[-\frac{\beta}{16}\int F^A_{\mu\nu} F^A_{\mu\nu}]
+  ```
+- **Verbatim user comment:**
+  > 这里看起来系数好怪，为什么是1、16而不是1、8.毕竟TrU不是正比于1、4么。而且事实上代入你上面那个Up，看起来根本没有系数1、4，就是系数1.彻底该明确
+- **Resolution:** Displayed the exact four-factor derivation in Eqs. `(2.5)`–`(2.6)`: (i) quadratic Taylor factor $\frac{1}{2!}$ in $U_p = \exp(-\mathrm{i}a^2 F_{\mu\nu}^A t_A + O(a^3))$ and (ii) generator trace $\operatorname{Tr}(t_A t_B) = \frac{1}{2}\delta_{AB}$ for $t_A = \frac{1}{2}\sigma_A$ (equivalently $\theta = \frac{1}{2}a^2|F_{\mu\nu}| + O(a^3)$) combine to give $2 - \operatorname{Tr}U_p = \frac{1}{4}a^4\delta_{AB}F_{\mu\nu}^A F_{\mu\nu}^B + O(a^6)$; (iii) multiplying by $\beta/2$ gives $-\beta/8$ per unoriented plaquette $\mu < \nu$; and (iv) rewriting $\sum_{0\le\mu<\nu\le 3} = \frac{1}{2}\sum_{\mu,\nu=0}^3$ over all $16$ ordered pairs gives $-\frac{\beta}{16}\int\mathrm{d}^4x\sum_{\mu,\nu}\delta_{AB}F_{\mu\nu}^A F_{\mu\nu}^B = -\frac{1}{4g^2}\int\mathrm{d}^4x\,F_{\mu\nu}^A F_{\mu\nu}^A$ at $\beta = 4/g^2$.
+
+### Comment 4.4 — Proof of Lemma 2.2 (`lattice:weight`) + cross-repository writing-skill & knowledge-base lock
+- **Selected excerpt:**
+  ```text
+  Proof. By (2.3) f is a smooth function of the conjugacy class...
+  ```
+- **Verbatim user comment:**
+  > 这里记住一点，proof  block不要堆一群文字和行内公式，尽量少一点文字而多利用块公式，即标准的那种数学书里解答题目的感觉。这点可以永远记住，并改。并记住writing skill github里。
+  > 在knowledge 库github里醒目位置建立一个link转到writing skill github，表示当写东西时要参考这个writing skill里的格式等等。然后这种文章文字字体和block的默认格式我目前锁定了就是现在这种
+- **Resolution:** Refactored Lemma 2.2 and the proof blocks across Section 2 into display-formula-led mathematics-textbook proofs, locked the display-led proof-block rule and `Latin Modern 11pt / A4 25mm / gray-frame` format permanently into [`lbotao399-stack/research-writing-skills`](https://github.com/lbotao399-stack/research-writing-skills) (`00e2303`, `29` unit tests `OK`), and added a prominent top-level callout linking `research-writing-skills` in [`lbotao399-stack/my-knowledge`](https://github.com/lbotao399-stack/my-knowledge) (`cf1f2a9`).
+
+### Comment 4.5 — Positive-semidefinite Hermitian form in Lemma 2.2
+- **Selected excerpt:**
+  ```text
+  \sum_{i,j} \bar z_i z_j W_\beta(U_i^{-1} U_j) \ge 0.
+  ```
+- **Verbatim user comment:**
+  > 注意上下指标，建议z^i，bar z bar j这种。
+  > 时刻铭记指标上下问题可以写入writing skill
+- **Resolution:** Rewrote Lemma 2.2 and its proof with proper upper/lower index variance $\bar z^{\bar\jmath}\,z^i\,(W_\beta)_{\bar\jmath i} \ge 0$ ($\bar z^{\bar\jmath} = \overline{z^j}$, $(W_\beta)_{\bar\jmath i} := W_\beta(U_j^{-1}U_i)$, $M^a{}_b = z^i(U_i)^a{}_b$), harmonized upper/lower indices across Section 2 ($(\operatorname{Ad}U)^A{}_B$, $\lambda_\alpha^A$, $\eta^I\lambda_I$, $v_e^A\partial_{e,A}$, $w_I\partial/\partial\lambda_I$), and recorded universal upper/lower index variance mindfulness permanently in `lbotao399-stack/research-writing-skills`.
+
+---
+
+## Round 5 — `2026-12-31 07:52 PST` (`00530f168`) & `17:20 PST`
+
+**Location:** Section 2.1 (`Links, plaquettes and the weight of the gauge field`), Pages 9–12 (`5` inline comments + default GitHub sync of manuscript and Markdown comment log)
+
+### Comment 5.1 — Proof of Lemma 2.2 (Gram-matrix trace indices)
+- **Selected excerpt:**
+  ```text
+  Tr(U_i^{-1} U_j) = \sum_{k,l} \overline{(U_i)_{kl}} (U_j)_{kl}
+  ```
+- **Verbatim user comment:**
+  > 这里也是注意上下标
+- **Resolution:** Wrote out the explicit entry-level Gram contraction in Lemma 2.2 with genuine upper/lower operator variance on $\mathbb{C}^2$: $G_{\bar\jmath i} = (U_j^\dagger)^b{}_a(U_i)^a{}_b = \delta_{\bar a a}\delta^{b\bar b}\,\overline{(U_j)}^{\,\bar a}{}_{\bar b}(U_i)^a{}_b$ and $\bar z^{\bar\jmath}\,z^i\,G_{\bar\jmath i} = (M^\dagger)^b{}_a M^a{}_b = \delta_{\bar a a}\delta^{b\bar b}\,\overline M^{\,\bar a}{}_{\bar b}M^a{}_b = \operatorname{Tr}(M^\dagger M)\ge 0$.
+
+### Comment 5.2 — Pure-gauge transfer matrix paragraph, integral operator $K$
+- **Selected excerpt:**
+  ```text
+  let K be the integral operat
+  ```
+- **Verbatim user comment:**
+  > what do you mena by integral operator
+- **Resolution:** Defined the single-slice Hilbert space $\mathcal H_{\mathrm{slice}} := L^2(\operatorname{SU}(2)^{E_{\mathrm{sp}}},\mathrm{d}U)$ and wrote out the integral operator $K$ explicitly as $(K\Psi)(U') := \int_{\operatorname{SU}(2)^{E_{\mathrm{sp}}}}\bigl(\prod_{e\in E_{\mathrm{sp}}}W_\beta(U'_e U_e^{-1})\bigr)\Psi(U)\,\mathrm{d}U$ (Eq. `(2.9)`), explaining its physical meaning as the Euclidean electric kinetic transition amplitude between adjacent time slices in temporal gauge.
+
+### Comment 5.3 — Opening sentence after Lemma 2.2
+- **Selected excerpt:**
+  ```text
+  the last property
+  ```
+- **Verbatim user comment:**
+  > the last property ( seme positive definite)
+- **Resolution:** Replaced vague `the last property` with `the positive-semidefiniteness property in Lemma 2.2` and opened the paragraph by stating the physical goal of slicing the 4D Euclidean torus along $x_0$ to obtain $\operatorname{Tr}(T^n)$.
+
+### Comment 5.4 — Gauge-invariant projection $P$
+- **Selected excerpt:**
+  ```text
+  d let P be the projection to gauge-invariant functions
+  ```
+- **Verbatim user comment:**
+  > be exact,现在太粗糙
+- **Resolution:** Wrote out the spatial gauge action $(U^h)_{\mathbf x,k} := h(\mathbf x)U_{\mathbf x,k}h(\mathbf x+\hat k)^{-1}$ and defined the Haar-averaging orthogonal projection explicitly in Eq. `(2.10)`: $(P\Psi)(U) := \int_{\operatorname{SU}(2)^{\Lambda_{\mathrm{sp}}}}\Psi(U^h)\,\mathrm{d}h$ with $P^\dagger = P = P^2$ and $\mathcal H_{\mathrm{phys}} := P\mathcal H_{\mathrm{slice}}$.
+
+### Comment 5.5 — Derivation of $\operatorname{Tr}(T^n)$, physical meaning of $K$ and $T$, and lattice Hamiltonian $\widehat H$
+- **Selected excerpt:**
+  ```text
+  For the second formula write each P as an integral over gauge transformations h of the slice. The kernel W_\beta(h(x) U'_e h(y)^{-1} U_e^{-1}) is the weight of a temporal plaquette with the temporal links h(x), h(y) (Figure 2.2). Outside its kernel one can write T = e^{-a\hat H} with a Hamiltonian that is bounded below
+  ```
+- **Verbatim user comment:**
+  > 这段还是太突兀，T^n公式怎么得到的不知道，K 物理意义是什么不知道，整段在干什么不知道，最后为什么突然得到哈密顿量（为什么T本质是转移矩阵）不知道
+- **Resolution:** Rewrote the transfer-matrix subsection into a complete, self-contained derivation: (1) physical split of 4D plaquettes into spatial magnetic potential $M^2$ and temporal electric kinetic kernel $K$; (2) explicit proof $T = PMKMP = (K^{1/2}MP)^\dagger(K^{1/2}MP)\ge 0$; (3) explicit formula for the one-step integral kernel $T(U^{(t+1)},U^{(t)})$ showing how integrating over slice gauge transformations $h^{(t)}(\mathbf x) =: U_{(t,\mathbf x),0}$ supplies the temporal links and temporal plaquettes $h^{(t)}(\mathbf x)U^{(t+1)}_e h^{(t)}(\mathbf y)^{-1}(U^{(t)}_e)^{-1}$ (matching updated Figure 2.2) so cyclic multiplication yields $\operatorname{Tr}(T^n) = \int\prod_p W_\beta(U_p)\prod_{x,\mu}\mathrm{d}U_{x,\mu}$; and (4) identification with $\operatorname{Tr}_{\mathcal H_{\mathrm{phys}}}((\mathrm{e}^{-a\widehat H})^n)$ at $\ell = na$ and spectral logarithm $\widehat H := -a^{-1}\log T \ge -a^{-1}\log\|T\|$ on $(\ker T)^\perp$, plus the bridge to Section 9 when the nonlocal overlap gluino is included.
+
+### Standing GitHub Synchronization Rules (`2026-12-31 07:52 & 17:20 PST`)
+- **Verbatim user instructions:**
+  > 我稍微补充一下，就是我这里每一步让改文章都默认在github同步
+  >
+  > 我给的这些批注的那个markdown也默认同步保存github
+- **Resolution:** Fast-forwarded `origin/work/flagship-article-20261230` (`PR #2574`) directly so every manuscript revision pushes immediately to the main flagship branch on GitHub, added [`main.comments.md`](main.comments.md) (synchronized alongside `main.comments.txt`) directly in `paper/flagship/` on GitHub, and permanently updated local global rules (`~/.gemini/GEMINI.md`) and [`lbotao399-stack/research-writing-skills`](https://github.com/lbotao399-stack/research-writing-skills) so `<pdf-basename>.comments.md` is always saved and pushed to GitHub by default.

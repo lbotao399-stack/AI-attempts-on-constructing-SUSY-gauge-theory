@@ -226,3 +226,12 @@ Verbatim User Comment:
 Status / Action Summary:
 Addressed: rewrote the transfer-matrix subsection into a complete, self-contained derivation: (1) physical split of 4D plaquettes into spatial magnetic potential M^2 and temporal electric kinetic kernel K; (2) explicit proof T = PMKMP = (K^{1/2}MP)^\dagger(K^{1/2}MP) \ge 0; (3) explicit formula for the one-step integral kernel T(U^{(t+1)}, U^{(t)}) showing how integrating over slice gauge transformations h^{(t)}(\mathbf x) =: U_{(t,\mathbf x),0} supplies the temporal links and temporal plaquettes h^{(t)}(\mathbf x) U^{(t+1)}_e h^{(t)}(\mathbf y)^{-1} (U^{(t)}_e)^{-1} (matching updated Figure 2.2) so cyclic multiplication yields \Tr(T^n) = \int \prod_p W_\beta(U_p)\prod_{x,\mu} dU_{x,\mu}; and (4) identification with \Tr_{\mathcal H_{\mathrm{phys}}}((e^{-a\hat H})^n) at \ell = na and spectral logarithm \hat H := -a^{-1}\log T \ge -a^{-1}\log\|T\| on (\ker T)^\perp, plus the bridge to Section 9 when the nonlocal overlap gluino is included.
 ================================================================================
+
+================================================================================
+[2026-12-31 17:20 PST]
+File: paper/flagship/main.pdf & paper/flagship/main.comments.md
+Verbatim User Instruction:
+我给的这些批注的那个markdown也默认同步保存github
+Status / Action Summary:
+Addressed: created paper/flagship/main.comments.md containing the full chronological verbatim Markdown record of all 5 rounds of inline PDF comments and resolutions, pushed it directly to origin/work/flagship-article-20261230 (PR #2574), and permanently updated ~/.gemini/GEMINI.md and lbotao399-stack/research-writing-skills so <pdf-basename>.comments.md is always saved and pushed to GitHub by default on every revision step.
+================================================================================
