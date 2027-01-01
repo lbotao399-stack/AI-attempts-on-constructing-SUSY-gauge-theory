@@ -25314,3 +25314,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [RatioGas](n1/research/overlap_adjoint_20261205/SelectedSector/RatioGas/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5388a4c5ce97e3c7cd1d3c1a97f5fdf3f3028b6a) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5f81952afa31caa992f07209b0b3ee5379a97609). The selected ratio products and both generated integral estimates have summable anchored and connected tails with the original cover weight. The ratio contribution is uniform at fixed scalar data. The separate component cost remains explicit. The next step is disjoint factorization and cancellation against the original denominator.
 
 Staged trust-zero replay covered 1,258 modules, 10,719 constants and 5,014 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Separation and normalization of Gaussian ratio activities
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/IndependentRatios/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[IndependentRatios](n1/research/overlap_adjoint_20261205/SelectedSector/IndependentRatios/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a047fa04a829318b46456d87ea212e34d8f38941) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/0502f008b6c95edd132c8d27d33676616a117262). Disjoint supports now imply the actual Gaussian product rule at fixed external data. The original affine integral equals the quotient of the inserted and vacuum activity sums with their common scalar removed. The next step is to estimate the quotient uniformly by separating its attached part.
+
+Staged trust-zero replay covered 1,275 modules, 10,813 constants and 5,068 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
