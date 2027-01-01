@@ -1,0 +1,11 @@
+ActualPortNativeFourierReflectGeneric432.lean:67:33: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵u̵t̵M̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵N̵e̵.̵s̵y̵m̵m̵[̲c̲u̲t̲M̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ hki]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortNativeFourierToBare432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeBareToFourier432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeThetaBare432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeThetaFourier432' depends on axioms: [propext, Classical.choice, Quot.sound]
