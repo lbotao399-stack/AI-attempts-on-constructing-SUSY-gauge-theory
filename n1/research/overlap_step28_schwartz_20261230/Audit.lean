@@ -2568,6 +2568,17 @@ open ChargeLimit.Physical
 #check ChargeLimit.BoxLaw.scores
 #check ChargeLimit.BoxLaw.Scores.exponential
 #check ChargeLimit.BoxLaw.Scores.uniform
+#check ChargeLimit.BoxLaw.fourth_symmetric
+#check ChargeLimit.BoxLaw.Profile.four
+#check ChargeLimit.BoxLaw.PhaseBound.jet
+#check ChargeLimit.BoxLaw.PhaseBound.layer_second
+#check ChargeLimit.BoxLaw.PhaseBound.layer_fourth
+#check ChargeLimit.BoxLaw.PhaseBound.taylor
+#check ChargeLimit.BoxLaw.Scores.curvature
+#check ChargeLimit.BoxLaw.Scores.taylor
+#check ChargeLimit.BoxLaw.log_quadratic
+#check ChargeLimit.BoxLaw.Scores.expansion
+#check ChargeLimit.BoxLaw.Setup.expansion
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5119,6 +5130,17 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.BoxLaw.scores
 #print axioms ChargeLimit.BoxLaw.Scores.exponential
 #print axioms ChargeLimit.BoxLaw.Scores.uniform
+#print axioms ChargeLimit.BoxLaw.fourth_symmetric
+#print axioms ChargeLimit.BoxLaw.Profile.four
+#print axioms ChargeLimit.BoxLaw.PhaseBound.jet
+#print axioms ChargeLimit.BoxLaw.PhaseBound.layer_second
+#print axioms ChargeLimit.BoxLaw.PhaseBound.layer_fourth
+#print axioms ChargeLimit.BoxLaw.PhaseBound.taylor
+#print axioms ChargeLimit.BoxLaw.Scores.curvature
+#print axioms ChargeLimit.BoxLaw.Scores.taylor
+#print axioms ChargeLimit.BoxLaw.log_quadratic
+#print axioms ChargeLimit.BoxLaw.Scores.expansion
+#print axioms ChargeLimit.BoxLaw.Setup.expansion
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6319,5 +6341,16 @@ run_cmd do
   checkInput env `ChargeLimit.BoxLaw.scores true
   checkInput env `ChargeLimit.BoxLaw.Scores.exponential true
   checkInput env `ChargeLimit.BoxLaw.Scores.uniform true
+  checkInput env `ChargeLimit.BoxLaw.fourth_symmetric true
+  checkInput env `ChargeLimit.BoxLaw.Profile.four true
+  checkInput env `ChargeLimit.BoxLaw.PhaseBound.jet true
+  checkInput env `ChargeLimit.BoxLaw.PhaseBound.layer_second true
+  checkInput env `ChargeLimit.BoxLaw.PhaseBound.layer_fourth true
+  checkInput env `ChargeLimit.BoxLaw.PhaseBound.taylor true
+  checkInput env `ChargeLimit.BoxLaw.Scores.curvature true
+  checkInput env `ChargeLimit.BoxLaw.Scores.taylor true
+  checkInput env `ChargeLimit.BoxLaw.log_quadratic true
+  checkInput env `ChargeLimit.BoxLaw.Scores.expansion true
+  checkInput env `ChargeLimit.BoxLaw.Setup.expansion true
 
 end ChargeLimitAudit

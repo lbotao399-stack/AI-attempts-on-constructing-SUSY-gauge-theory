@@ -1129,6 +1129,17 @@ INPUTS = (
     "ChargeLimit.BoxLaw.scores",
     "ChargeLimit.BoxLaw.Scores.exponential",
     "ChargeLimit.BoxLaw.Scores.uniform",
+    "ChargeLimit.BoxLaw.fourth_symmetric",
+    "ChargeLimit.BoxLaw.Profile.four",
+    "ChargeLimit.BoxLaw.PhaseBound.jet",
+    "ChargeLimit.BoxLaw.PhaseBound.layer_second",
+    "ChargeLimit.BoxLaw.PhaseBound.layer_fourth",
+    "ChargeLimit.BoxLaw.PhaseBound.taylor",
+    "ChargeLimit.BoxLaw.Scores.curvature",
+    "ChargeLimit.BoxLaw.Scores.taylor",
+    "ChargeLimit.BoxLaw.log_quadratic",
+    "ChargeLimit.BoxLaw.Scores.expansion",
+    "ChargeLimit.BoxLaw.Setup.expansion",
 )
 
 
