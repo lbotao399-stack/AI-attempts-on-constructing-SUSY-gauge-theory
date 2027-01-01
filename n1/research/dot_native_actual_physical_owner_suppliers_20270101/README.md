@@ -1,0 +1,7 @@
+# Actual physical owner numerical supplier extension
+
+An exact native 17-module extension on the archived 118-module strict structural-live core. Actual original inner seed and flagged magnitude partition, same original local physical Box reserve, structural-live mandatory/owner factor, physically owned packet and NoInner conclusions under the true support reach, exact single weighted annular reserve, and the strengthened original GeneratedOwnerNumerics recipient. The four visible roots and their receipts show the actual numerical record and integrated subtype interface.
+
+The source-only compressed archive contains every extension source, native strict log, exact direct-dependency receipt and replay/provenance manifest; no binary proof objects. Archive SHA256 aaaa43897f762d4ba6f00084a49600109fe4e6adcf7c70599a8f6cc86d747ff3, internal manifest SHA256 84d232a84be2c35b7b72c63ef174d7c1f7a89d0e1f8b1e522f93bc0cc4ec9e4b. Extraction in a new directory: tar -xzf purephysical.tar.gz; cd strict-purephysical-packet; sha256sum -c SHA256SUMS. For dependency context see the pinned 118-module core in the preceding research archive.
+
+The exact local/annular numerical bounds, physical reach, ancillary caps, and actual same-history canonical bank registration remain explicit. No fresh all-dependency kernel replay or complete U03/U04 theorem is asserted. This is a source-only formalization receipt, not an assessment change.
