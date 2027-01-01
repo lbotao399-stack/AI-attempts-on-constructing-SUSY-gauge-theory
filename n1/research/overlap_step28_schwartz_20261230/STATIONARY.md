@@ -1,6 +1,6 @@
 # Uniform stationary section for two-link blocking
 
-[Construction](CONSTRUCTION.md) · [Chart Hessian](SMALLCHART.md) · [Relative gauge](FOREST.md) · [Classical Schur form](WHITNEY.md) · [Verification](VERIFY.md)
+[Construction](CONSTRUCTION.md) · [Inverse and response](GREEN.md) · [Chart Hessian](SMALLCHART.md) · [Relative gauge](FOREST.md) · [Classical Schur form](WHITNEY.md) · [Verification](VERIFY.md)
 
 [`Chart.stationary_section`](ChargeLimit/DampTheorem.lean) proves
 the existence and locality part of the

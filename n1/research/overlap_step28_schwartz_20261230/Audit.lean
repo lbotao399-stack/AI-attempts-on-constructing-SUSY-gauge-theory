@@ -2031,6 +2031,19 @@ open ChargeLimit.Physical
 #check ChargeLimit.Chart.Bounds.greatest
 #check ChargeLimit.Chart.Bounds.only
 #check ChargeLimit.Chart.stationary_section
+#check ChargeLimit.Chart.Ready.derivative
+#check ChargeLimit.Chart.fiber_iff
+#check ChargeLimit.Chart.Bounds.right
+#check ChargeLimit.Chart.Bounds.left
+#check ChargeLimit.Chart.Bounds.operator
+#check ChargeLimit.Chart.Bounds.rows_exp
+#check ChargeLimit.Chart.Bounds.response_exp
+#check ChargeLimit.Chart.Bounds.differential
+#check ChargeLimit.Chart.Bounds.lift_derivative
+#check ChargeLimit.Chart.Bounds.variational
+#check ChargeLimit.Chart.Bounds.identify
+#check ChargeLimit.Chart.Bounds.tangent
+#check ChargeLimit.Chart.Bounds.tangent_energy
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4045,6 +4058,19 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Chart.Bounds.greatest
 #print axioms ChargeLimit.Chart.Bounds.only
 #print axioms ChargeLimit.Chart.stationary_section
+#print axioms ChargeLimit.Chart.Ready.derivative
+#print axioms ChargeLimit.Chart.fiber_iff
+#print axioms ChargeLimit.Chart.Bounds.right
+#print axioms ChargeLimit.Chart.Bounds.left
+#print axioms ChargeLimit.Chart.Bounds.operator
+#print axioms ChargeLimit.Chart.Bounds.rows_exp
+#print axioms ChargeLimit.Chart.Bounds.response_exp
+#print axioms ChargeLimit.Chart.Bounds.differential
+#print axioms ChargeLimit.Chart.Bounds.lift_derivative
+#print axioms ChargeLimit.Chart.Bounds.variational
+#print axioms ChargeLimit.Chart.Bounds.identify
+#print axioms ChargeLimit.Chart.Bounds.tangent
+#print axioms ChargeLimit.Chart.Bounds.tangent_energy
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4889,5 +4915,10 @@ run_cmd do
   checkInput env `ChargeLimit.Chart.Bounds.solve true
   checkInput env `ChargeLimit.Chart.Bounds.lift true
   checkInput env `ChargeLimit.Chart.stationary_section true
+  checkInput env `ChargeLimit.Chart.block true
+  checkInput env `ChargeLimit.Chart.Bounds.green true
+  checkInput env `ChargeLimit.Chart.Bounds.response true
+  checkInput env `ChargeLimit.Chart.farRow true
+  checkInput env `ChargeLimit.Chart.Bounds.tangent true
 
 end ChargeLimitAudit

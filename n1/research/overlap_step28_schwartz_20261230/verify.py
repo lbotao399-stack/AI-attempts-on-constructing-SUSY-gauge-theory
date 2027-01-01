@@ -798,6 +798,11 @@ INPUTS = (
     "ChargeLimit.Chart.Bounds.solve",
     "ChargeLimit.Chart.Bounds.lift",
     "ChargeLimit.Chart.stationary_section",
+    "ChargeLimit.Chart.block",
+    "ChargeLimit.Chart.Bounds.green",
+    "ChargeLimit.Chart.Bounds.response",
+    "ChargeLimit.Chart.farRow",
+    "ChargeLimit.Chart.Bounds.tangent",
 )
 
 

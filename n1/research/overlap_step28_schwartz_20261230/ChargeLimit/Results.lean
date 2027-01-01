@@ -175,6 +175,7 @@ import ChargeLimit.SignedSign
 import ChargeLimit.VacuumLimit
 import ChargeLimit.ChartUniform
 import ChargeLimit.DampTheorem
+import ChargeLimit.GreenTangent
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/
