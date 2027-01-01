@@ -1,0 +1,8 @@
+src/B7ActualOldNativeDoubledPointwiseAdmission432.lean:22:0: warning: automatically included section variable(s) unused in theorem `B7ActualOldNativeDoubledNode.actual_old_admitted_all_face`:
+  [n.AtLeastTwo]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [n.AtLeastTwo] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'B7ActualOldNativeDoubledNode.actual_replica_admission' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldNativeDoubledNode.actual_old_admitted_replica' depends on axioms: [propext, Classical.choice, Quot.sound]

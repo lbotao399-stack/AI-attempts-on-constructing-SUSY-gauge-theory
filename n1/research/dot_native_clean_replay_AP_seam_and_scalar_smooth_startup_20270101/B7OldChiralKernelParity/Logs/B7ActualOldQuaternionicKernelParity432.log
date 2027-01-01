@@ -1,0 +1,2 @@
+src/B7ActualOldQuaternionicKernelParity432.lean:25:23: warning: `Finsupp.finset_sum_apply` has been deprecated: Use `Finsupp.finsetSum_apply` instead
+'B7ActualOldOriginalObsGauge.even_finrank_of_anti_square' depends on axioms: [propext, Classical.choice, Quot.sound]
