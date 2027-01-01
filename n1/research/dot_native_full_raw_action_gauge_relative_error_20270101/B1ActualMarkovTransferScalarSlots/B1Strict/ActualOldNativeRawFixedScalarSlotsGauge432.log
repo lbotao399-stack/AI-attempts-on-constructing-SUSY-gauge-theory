@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.actualOldNativeRegisteredFineScalarSlotsGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRegisteredNoiseBaseGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRegisteredCoarseBaseGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

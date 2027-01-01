@@ -1,0 +1,11 @@
+b1-resume/ActualOldNativeLiteralT0ForwardNoiseTransfer432.lean:45:65: warning: Variable name `hCn` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeLiteralT0ForwardNoiseMassPreserved432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeLiteralT0ForwardNoiseTransfer432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
