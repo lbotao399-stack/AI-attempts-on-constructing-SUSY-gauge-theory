@@ -322,3 +322,47 @@ Chronological append-only verbatim record of all inline PDF annotations and auth
      - [`companions/01-antiperiodic-fourier-modes.pdf`](companions/01-antiperiodic-fourier-modes.pdf) (`C01`: antiperiodic plane waves $\psi_p(x)=\mathrm{e}^{\mathrm{i}p\cdot x}$, seam cancellation, and the 15 doublers);
      - [`companions/02-ginsparg-wilson-cell-averaging.pdf`](companions/02-ginsparg-wilson-cell-averaging.pdf) (`C02`: Gaussian cell-averaging RG derivation of $\gamma_5 D + D\gamma_5 = 2 D\gamma_5 D$, Neuberger's overlap operator, and Lüscher's exact lattice chiral symmetry).
   3. Recorded the **Companion Micro-Supplements (`附文章` / bidirectionally linked standalone micro-PDFs `companions/*.pdf`)** workflow permanently in [`lbotao399-stack/research-writing-skills`](https://github.com/lbotao399-stack/research-writing-skills), [`lbotao399-stack/my-knowledge`](https://github.com/lbotao399-stack/my-knowledge), and local global rules (`~/.gemini/GEMINI.md` and `write-article/SKILL.md`).
+
+
+---
+
+## Round 9 — `2026-12-31 20:37 PST`
+
+**Location:** Section 2.2 (`The gluino on the lattice`, paragraph `The overlap operator.`, Definition 2.4, and Lemma 2.5), Page 14 (`4` inline comments)
+
+### Comment 9.1 — Physical meaning of the Hermitian operator $H = \gamma_5(D_{\mathrm{W}} - 1)$
+- **Selected excerpt:**
+  ```text
+  Consider the sign
+  of the Hermitian operator H.
+  ```
+- **Verbatim user comment:**
+  > what is its physical menaing? is it the gamma_5 (D_W-1) in wilson?
+- **Resolution:** Explicitly anchored $H$ back to $H = \gamma_5(D_{\mathrm{W}} - 1)$ of Eq. `(2.14)`, showed why left-multiplying $D_{\mathrm{W}} - 1$ by $\gamma_5$ makes $H^\dagger = H$ Hermitian ($u_\mu^\dagger = u_\mu$ commutes with $\gamma_5$ while $s_\mu^\dagger = -s_\mu$ and $\gamma^\mu\gamma_5 = -\gamma_5\gamma^\mu$), and explained its physical meaning in [`chapters/sec02.tex`](chapters/sec02.tex) and in [`companions/03-hermitian-wilson-hamiltonian-and-overlap-sign.pdf`](companions/03-hermitian-wilson-hamiltonian-and-overlap-sign.pdf) (`Companion Note C03`): $D_{\mathrm{W}} - 1$ is the Wilson–Dirac operator with supercritical negative bare mass $-1/a$, and $H = \gamma_5(D_{\mathrm{W}} - 1)$ is the auxiliary five-dimensional bulk Dirac Hamiltonian in the domain-wall / Dirac-sea overlap picture whose momentum-dependent mass $k(p) = -1 + \sum_\mu(1 - \cos p_\mu)$ flips sign between the physical corner $p = 0$ ($k = -1 < 0$) and the fifteen doubler corners ($k = 2r - 1 \ge 1$).
+
+### Comment 9.2 — Exact functional-calculus definition of $\operatorname{sgn} H$
+- **Selected excerpt:**
+  ```text
+  sgn H
+  ```
+- **Verbatim user comment:**
+  > what is the definition of sgn H
+- **Resolution:** Defined the operator sign explicitly inside **Definition 2.4** (`Operator sign, overlap operator, and linear homotopy`) before defining $D_{\mathrm{ov}}$: for an invertible Hermitian operator $H = H^\dagger$ with orthogonal spectral projections $P_+$ and $P_-$ onto its positive and negative eigenspaces, $\operatorname{sgn} H := H(H^2)^{-1/2} = P_+ - P_-$, satisfying $(\operatorname{sgn} H)^\dagger = \operatorname{sgn} H$ and $(\operatorname{sgn} H)^2 = \mathbf{1}$ (expanded together with the Cauchy integral representation $\frac{1}{\pi}\int_{-\infty}^\infty \frac{\mathrm{d}\sigma}{\sigma^2 + H^2}H$ in [`companions/03-hermitian-wilson-hamiltonian-and-overlap-sign.pdf`](companions/03-hermitian-wilson-hamiltonian-and-overlap-sign.pdf)).
+
+### Comment 9.3 — Rename $D_m = m + (1 - m)D$ to the linear homotopy $D_t = t + (1 - t)D$
+- **Selected excerpt:**
+  ```text
+  D_m = m + (1 - m)D (0 <= m <= 1).
+  ```
+- **Verbatim user comment:**
+  > name it D_t, not m maybe is better, since it looks like homotopy
+- **Resolution:** Renamed $D_m \to D_t = t + (1 - t)D$ ($0 \le t \le 1$) and $\mathcal{G}_m \to \mathcal{G}_t$ uniformly across [`chapters/sec02.tex`](chapters/sec02.tex) (Definition 2.4, Section 2.3, and the Pfaffian positivity proof in Section 2.5) and [`chapters/sec06.tex`](chapters/sec06.tex) (where renaming $m \to t$ also eliminates a local clash with the short-support ball count $m = \lceil L(J_s)^{1/3}\rceil$), explicitly identifying $D_t$ as the linear homotopy from $D_0 = D$ to $D_1 = \mathbf{1}$ and illustrating its complex-plane circle contraction $\lvert z - \frac{1+t}{2}\rvert = \frac{1-t}{2} \subset \{\operatorname{Re} z \ge t > 0\}$ in `Companion Note C03`.
+
+### Comment 9.4 — State and prove the free momentum-space overlap formula `(2.17)` as a Lemma
+- **Selected excerpt:**
+  ```text
+  D(p) = 1/2 (1 + (k(p) + i \sum_\mu \gamma^\mu \sin p_\mu) / \omega(p)),  \omega^2 = 1 + \sum_{\mu != \nu} (1 - \cos p_\mu)(1 - \cos p_\nu) >= 1.  (2.17)
+  ```
+- **Verbatim user comment:**
+  > this shoule be a Lemma and proved
+- **Resolution:** Promoted Equation `(2.17)` to **Lemma 2.5 (`Free overlap symbol`, `\label{lem:free-overlap}`)** in [`chapters/sec02.tex`](chapters/sec02.tex) followed immediately by a framed display-formula-led textbook `proof` block deriving $H(p)^2 = \bigl(k(p)^2 + \sum_{\mu=0}^3 \sin^2 p_\mu\bigr)\mathbf{1}_4 = \omega(p)^2\mathbf{1}_4$, canceling $-2v_\mu + v_\mu^2$ against $\sin^2 p_\mu = 2v_\mu - v_\mu^2$ ($v_\mu = 1 - \cos p_\mu \ge 0$) to obtain $\omega(p)^2 = 1 + \sum_{\mu\neq\nu} v_\mu v_\nu \ge 1$, and evaluating $\gamma_5\operatorname{sgn} H(p) = \gamma_5 H(p)\omega(p)^{-1}$.

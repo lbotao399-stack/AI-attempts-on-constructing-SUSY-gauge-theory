@@ -284,3 +284,42 @@ Verbatim User Comment:
 Status / Action Summary:
 Addressed: explained Ginsparg-Wilson cell averaging in chat and in sec02.tex, built paper/flagship/companions/{01-antiperiodic-fourier-modes.pdf, 02-ginsparg-wilson-cell-averaging.pdf} (same locked Latin Modern 11pt / A4 25mm / gray-frame typography with bidirectional section/equation anchors to main.pdf), regenerated proofs/README.md, and recorded the Companion Micro-Supplements (companions/*.pdf) architecture permanently in lbotao399-stack/research-writing-skills, lbotao399-stack/my-knowledge, and ~/.gemini/GEMINI.md.
 ================================================================================
+
+
+================================================================================
+[2026-12-31 20:37 PST]
+File: paper/flagship/main.pdf
+Location: Section 2.2 ("The gluino on the lattice", paragraph "The overlap operator.", Definition 2.4, and Lemma 2.5), Page 14 (4 inline comments)
+
+Comment 9.1 — Physical meaning of H = \gamma_5 (D_W - 1)
+Selected Excerpt:
+Consider the sign of the Hermitian operator H.
+Verbatim User Comment:
+what is its physical menaing? is it the gamma_5 (D_W-1) in wilson?
+Status / Action Summary:
+Addressed: explicitly connected H back to H = \gamma_5 (D_W - 1) of Eq. (2.14), proved Hermiticity H^\dagger = H, and explained its physical meaning in sec02.tex and Companion Note C03 (companions/03-hermitian-wilson-hamiltonian-and-overlap-sign.pdf) as the auxiliary 5D bulk Dirac Hamiltonian with supercritical negative bare Wilson mass -1/a whose momentum-dependent mass k(p) = -1 + \sum_\mu (1 - \cos p_\mu) flips sign between p = 0 (-1) and all 15 doubler corners (2r - 1 >= 1).
+
+Comment 9.2 — Definition of sgn H
+Selected Excerpt:
+sgn H
+Verbatim User Comment:
+what is the definition of sgn H
+Status / Action Summary:
+Addressed: defined \sgn H := H(H^2)^{-1/2} = P_+ - P_- (orthogonal difference of positive and negative spectral projections of invertible Hermitian H = H^\dagger, satisfying (\sgn H)^\dagger = \sgn H and (\sgn H)^2 = 1) explicitly inside Definition 2.4 before defining D_ov.
+
+Comment 9.3 — Rename D_m to linear homotopy D_t
+Selected Excerpt:
+D_m = m + (1 - m)D (0 <= m <= 1).
+Verbatim User Comment:
+name it D_t, not m maybe is better, since it looks like homotopy
+Status / Action Summary:
+Addressed: renamed D_m -> D_t = t + (1 - t)D (0 <= t <= 1) and \mathcal G_m -> \mathcal G_t uniformly across chapters/sec02.tex and chapters/sec06.tex, explicitly identifying D_t as the linear homotopy from D_0 = D to D_1 = 1 and illustrating its circle contraction in Companion Note C03.
+
+Comment 9.4 — Promote Eq. (2.17) to a Lemma with proof
+Selected Excerpt:
+D(p) = 1/2 (1 + (k(p) + i \sum_\mu \gamma^\mu \sin p_\mu)/\omega(p)), \omega^2 = 1 + \sum_{\mu != \nu}(1 - \cos p_\mu)(1 - \cos p_\nu) >= 1. (2.17)
+Verbatim User Comment:
+this shoule be a Lemma and proved
+Status / Action Summary:
+Addressed: promoted Eq. (2.17) to Lemma 2.5 ("Free overlap symbol") in chapters/sec02.tex with a complete display-formula-led textbook proof deriving H(p)^2 = \omega(p)^2, \omega(p)^2 = 1 + \sum_{\mu != \nu}(1 - \cos p_\mu)(1 - \cos p_\nu) >= 1, and \gamma_5 \sgn H(p).
+================================================================================

@@ -244,20 +244,35 @@ For $U=1$ the term $u_\mu$ equals $1-\cos p_\mu$. It is of second order at $p=0$
 \begin{equation}\label{eq:lattice-gw}
 \gamma_5D+D\gamma_5=2D\gamma_5D .
 \end{equation}
-Where $D$ is invertible this says $D^{-1}\gamma_5+\gamma_5D^{-1}=2\gamma_5$. The propagator anticommutes with $\gamma_5$ except at coincident points. Neuberger~\cite{neuberger} found a solution in closed form. Consider the sign of the Hermitian operator $H$. At $p=0$ it is $-\gamma_5$, at the fifteen other corners it is $+\gamma_5$. So $1+\gamma_5\sgn H$ vanishes at the first point and equals $2$ at the others.
+Where $D$ is invertible this says $D^{-1}\gamma_5+\gamma_5D^{-1}=2\gamma_5$. The propagator anticommutes with $\gamma_5$ except at coincident points. Neuberger~\cite{neuberger} found a closed-form solution built from the operator $H=\gamma_5(\Dw-1)$ of \eqref{eq:lattice-wilson}. Because $u_\mu^\dagger=u_\mu$ commutes with $\gamma_5$ while $s_\mu^\dagger=-s_\mu$ and $\gamma^\mu\gamma_5=-\gamma_5\gamma^\mu$, left-multiplying $\Dw-1$ by $\gamma_5$ produces a Hermitian operator, $H^\dagger=H$. Physically, $\Dw-1$ is the Wilson--Dirac operator with supercritical negative bare mass $-1/a$ (in lattice units, $-1$), and $H=\gamma_5(\Dw-1)$ acts as the auxiliary five-dimensional bulk Dirac Hamiltonian in the domain-wall / Dirac-sea overlap picture (\repo{paper/flagship/companions/03-hermitian-wilson-hamiltonian-and-overlap-sign.pdf}{Companion Note~C03}): its momentum-dependent mass $k(p)=-1+\sum_\mu(1-\cos p_\mu)$ is negative ($-1$) at the physical corner $p=0$ and positive ($2r-1\ge1$) at all fifteen doubler corners, separating the physical mode from the doublers by the sign of the spectrum of $H$. At $p=0$ the operator sign of $H$ equals $-\gamma_5$, whereas at the fifteen other corners it equals $+\gamma_5$; thus $1+\gamma_5\sgn H$ vanishes at $p=0$ and equals $2$ at every doubler corner.
 
-\begin{definition}[Overlap operator]\label{def:overlap}
-Let $H$ in \eqref{eq:lattice-wilson} be invertible. The overlap operator is $\Dov=\frac1a(1+\gamma_5\sgn H)$. In the proofs we use the dimensionless operators
+\begin{definition}[Operator sign, overlap operator, and linear homotopy]\label{def:overlap}
+For an invertible Hermitian operator $H=H^\dagger$ with orthogonal spectral projections $P_+$ and $P_-$ onto its positive and negative eigenspaces, its \emph{operator sign} is defined by functional calculus as $\sgn H:=H(H^2)^{-1/2}=P_+-P_-$, satisfying $(\sgn H)^\dagger=\sgn H$ and $(\sgn H)^2=1$. When $H=\gamma_5(\Dw-1)$ in \eqref{eq:lattice-wilson} is invertible, the \emph{overlap operator} is $\Dov=\frac1a(1+\gamma_5\sgn H)$. In the proofs we use the dimensionless operator $D$ and the linear homotopy $D_t$ from $D_0=D$ to $D_1=1$:
 \begin{equation}\label{eq:lattice-overlap}
-D=\frac a2\,\Dov=\tfrac12(1+\gamma_5\sgn H),\qquad D_m=m+(1-m)D\quad(0\le m\le1).
+D=\frac a2\,\Dov=\tfrac12(1+\gamma_5\sgn H),\qquad D_t=t+(1-t)D\quad(0\le t\le1).
 \end{equation}
 \end{definition}
 
-For $U=1$ all shifts are diagonal in momentum space, with $p_\mu\in\frac{2\pi}n(\Z+\frac12)$. With $k(p)=-1+\sum_\mu(1-\cos p_\mu)$ and $\omega(p)^2=k^2+\sum_\mu\sin^2p_\mu$ one finds
+\begin{lemma}[Free overlap symbol]\label{lem:free-overlap}
+For $U=1$, all shifts are diagonal on the antiperiodic Fourier modes $\psi_p(x)=\ee^{\ii p\cdot x}$ with $p_\mu\in\frac{2\pi}n(\Z+\frac12)$. Set $k(p):=-1+\sum_{\mu=0}^3(1-\cos p_\mu)$ and $\omega(p):=\bigl(k(p)^2+\sum_{\mu=0}^3\sin^2p_\mu\bigr)^{1/2}$. Then $H(p)^2=\omega(p)^2\mathbf 1_4$ and
 \begin{equation}\label{eq:lattice-free}
-D(p)=\frac12\Bigl(1+\frac{k(p)+\ii\sum_\mu\gamma^\mu\sin p_\mu}{\omega(p)}\Bigr),\qquad \omega^2=1+\sum_{\mu\ne\nu}(1-\cos p_\mu)(1-\cos p_\nu)\ge1 .
+D(p)=\frac12\Bigl(1+\frac{k(p)+\ii\sum_\mu\gamma^\mu\sin p_\mu}{\omega(p)}\Bigr),\qquad \omega(p)^2=1+\sum_{\mu\ne\nu}(1-\cos p_\mu)(1-\cos p_\nu)\ge1 .
 \end{equation}
-Near $p=0$ this is $\frac\ii2\sum\gamma^\mu p_\mu+O(p^2)$, one massless fermion, and $\Dov\to\gamma^\mu\nabla_\mu$. At the other corners $D=1$ (Figure~\ref{fig:lattice-overlap}).
+\end{lemma}
+\begin{proof}
+On $\psi_p$ at $U=1$, $u_\mu$ and $s_\mu$ act by $1-\cos p_\mu$ and $\ii\sin p_\mu$, so $H(p)=\gamma_5\bigl(k(p)+\ii\sum_\mu\gamma^\mu\sin p_\mu\bigr)$. Since $\gamma_5^2=1$, $\gamma_5\gamma^\mu=-\gamma^\mu\gamma_5$, and $\{\gamma^\mu,\gamma^\nu\}=2\delta^{\mu\nu}$,
+\[
+H(p)^2=\bigl(k(p)-\ii\sum_\mu\gamma^\mu\sin p_\mu\bigr)\bigl(k(p)+\ii\sum_\nu\gamma^\nu\sin p_\nu\bigr)
+=k(p)^2+\sum_{\mu=0}^3\sin^2p_\mu=\omega(p)^2 .
+\]
+Writing $v_\mu:=1-\cos p_\mu\ge0$ gives $\sin^2p_\mu=1-(1-v_\mu)^2=2v_\mu-v_\mu^2$, so the linear and diagonal quadratic terms in $k(p)^2=(-1+\sum_\mu v_\mu)^2$ cancel:
+\[
+\omega(p)^2=1-2\sum_{\mu=0}^3v_\mu+\sum_{\mu=0}^3v_\mu^2+\sum_{\mu\ne\nu}v_\mu v_\nu+\sum_{\mu=0}^3(2v_\mu-v_\mu^2)
+=1+\sum_{\mu\ne\nu}v_\mu v_\nu\ge1 .
+\]
+Thus $(H(p)^2)^{-1/2}=\omega(p)^{-1}$ and $\gamma_5\sgn H(p)=\gamma_5H(p)\omega(p)^{-1}=\omega(p)^{-1}\bigl(k(p)+\ii\sum_\mu\gamma^\mu\sin p_\mu\bigr)$, yielding \eqref{eq:lattice-free}.
+\end{proof}
+Near $p=0$, \eqref{eq:lattice-free} expands as $\frac\ii2\sum_\mu\gamma^\mu p_\mu+O(p^2)$, one massless fermion, and $\Dov\to\gamma^\mu\nabla_\mu$. At the fifteen other corners $D=1$ (Figure~\ref{fig:lattice-overlap}).
 
 \begin{figure}[ht]
 \centering
@@ -350,7 +365,7 @@ C=\begin{pmatrix}\epsilon&0\\0&\epsilon\end{pmatrix},\ \ \epsilon=\begin{pmatrix
 \end{equation}
 
 \begin{proposition}\label{prop:gw}
-$\mathsf V=2D-1=\gamma_5\sgn H$ is unitary, $\gamma_5\mathsf V\gamma_5=\mathsf V^\dagger$, and $D$ satisfies \eqref{eq:lattice-gw} and $D+D^\dagger=2D^\dagger D$. The matrix $CD_m$ is antisymmetric.
+$\mathsf V=2D-1=\gamma_5\sgn H$ is unitary, $\gamma_5\mathsf V\gamma_5=\mathsf V^\dagger$, and $D$ satisfies \eqref{eq:lattice-gw} and $D+D^\dagger=2D^\dagger D$. The matrix $CD_t$ is antisymmetric for every $t\in[0,1]$.
 \end{proposition}
 \begin{proof}
 $\mathsf V$ is a product of two unitary Hermitian matrices, and $\gamma_5\mathsf V\gamma_5=\sgn(H)\gamma_5=\mathsf V^\dagger$. So $\mathsf V\gamma_5\mathsf V=\gamma_5\mathsf V^\dagger\mathsf V=\gamma_5$, and
@@ -363,14 +378,14 @@ The adjoint links are real, so $T_\mu^T=T_\mu^\dagger$. Transposition fixes $u_\
 \[
 \mathsf V^TC=\bigl((M^\dagger M)^{-1/2}\bigr)^TM^TC=C(MM^\dagger)^{-1/2}M=C\mathsf V .
 \]
-So $D_m^TC=CD_m$, and $(CD_m)^T=-D_m^TC=-CD_m$.
+So $D_t^TC=CD_t$, and $(CD_t)^T=-D_t^TC=-CD_t$.
 \end{proof}
 
-Antisymmetry is what a Majorana fermion needs. Collect the $12n^4$ gluino components into a lower-indexed column $\lambda_I$ with composite index $I=(x,\alpha,A)$ (lowering $A$ with $\delta_{AB}$), paired with the antisymmetric upper bilinear form $(CD_m)^{IJ}$ (from $C=(C^{\alpha\beta})$ and $D_m=((D_m)_\gamma{}^\beta)$). The gluino weight is $\exp(\frac12\lambda^TCD\lambda)$ with $\lambda^TCD\lambda=\lambda_I(CD)^{IJ}\lambda_J$; the $\lambda_I$ anticommute, and $\int\dd\lambda$ is the Berezin integral: the linear functional that vanishes on polynomials of lower degree and takes a fixed constant on the top monomial of all $\lambda_I$. In terms of a classical gluino field normalized as in $\Scl$, the lattice variable is $\lambda=\ii g^{-1}(2a^3)^{1/2}\lambda_{\mathrm{cl}}$, so $\frac12\lambda^TCD\lambda=-\frac1{g^2}\sum_xa^4\,\frac12\bar\lambda_{\mathrm{cl}}\Dov\lambda_{\mathrm{cl}}$ with $\bar\lambda=\lambda^TC$.
+Antisymmetry is what a Majorana fermion needs. Collect the $12n^4$ gluino components into a lower-indexed column $\lambda_I$ with composite index $I=(x,\alpha,A)$ (lowering $A$ with $\delta_{AB}$), paired with the antisymmetric upper bilinear form $(CD_t)^{IJ}$ (from $C=(C^{\alpha\beta})$ and $D_t=((D_t)_\gamma{}^\beta)$). The gluino weight is $\exp(\frac12\lambda^TCD\lambda)$ with $\lambda^TCD\lambda=\lambda_I(CD)^{IJ}\lambda_J$; the $\lambda_I$ anticommute, and $\int\dd\lambda$ is the Berezin integral: the linear functional that vanishes on polynomials of lower degree and takes a fixed constant on the top monomial of all $\lambda_I$. In terms of a classical gluino field normalized as in $\Scl$, the lattice variable is $\lambda=\ii g^{-1}(2a^3)^{1/2}\lambda_{\mathrm{cl}}$, so $\frac12\lambda^TCD\lambda=-\frac1{g^2}\sum_xa^4\,\frac12\bar\lambda_{\mathrm{cl}}\Dov\lambda_{\mathrm{cl}}$ with $\bar\lambda=\lambda^TC$.
 
 For anticommuting sources $\eta^I$ (with $\eta^T\lambda=\eta^I\lambda_I$) we study the generating polynomial
 \begin{equation}\label{eq:lattice-source}
-\mathcal G_m(U;\eta)=\int\dd\lambda\,\exp\bigl(\tfrac12\lambda^TCD_m\lambda+\eta^T\lambda\bigr).
+\mathcal G_t(U;\eta)=\int\dd\lambda\,\exp\bigl(\tfrac12\lambda^TCD_t\lambda+\eta^T\lambda\bigr).
 \end{equation}
 L\"uscher~\cite{luescher} observed that \eqref{eq:lattice-gw} implies an exact symmetry with a modified generator.
 
@@ -540,30 +555,30 @@ The Gaussian Berezin integral is a Pfaffian, a polynomial in the matrix elements
 \begin{equation}\label{eq:lattice-orient}
 \int\dd\lambda\,\ee^{\frac12\lambda^TC\lambda}=\Pf(C)=1 .
 \end{equation}
-For a fermion in a complex representation the determinant is complex in general, and estimates of expectation values lose the phase. For the adjoint the links are real. This makes the Pfaffian real, and the mass can be used to fix its sign.
+For a fermion in a complex representation the determinant is complex in general, and estimates of expectation values lose the phase. For the adjoint the links are real. This makes the Pfaffian real, and the homotopy $D_t=t+(1-t)D$ from $D_1=1$ to $D_0=D$ fixes its sign.
 
 \begin{proposition}[Pfaffian]\label{prop:pf}\step{03}
-For every admissible gauge field $\Pf(CD_m)>0$ if $0<m\le1$, and $\Pf(CD)\ge0$. The partition function
+For every admissible gauge field $\Pf(CD_t)>0$ if $0<t\le1$, and $\Pf(CD)\ge0$. The partition function
 \begin{equation}\label{eq:lattice-Z}
 \cZ_{\per,N}=\int\prod_pW_\beta(U_p)\,\Pf(CD(U))\,\dd U
 \end{equation}
 is positive.
 \end{proposition}
 \begin{proof}
-\emph{Not zero.} Writing $D_m=\frac{1+m}2+\frac{1-m}2\mathsf V$ with unitary $\mathsf V$ gives
+\emph{Not zero.} Writing $D_t=\frac{1+t}2+\frac{1-t}2\mathsf V$ with unitary $\mathsf V$ gives
 \[
-\norm{D_m\psi}\ge\Bigl(\frac{1+m}2-\frac{1-m}2\Bigr)\norm\psi=m\norm\psi .
+\norm{D_t\psi}\ge\Bigl(\frac{1+t}2-\frac{1-t}2\Bigr)\norm\psi=t\norm\psi .
 \]
-\emph{Real.} The real orthogonal matrix $\mathcal J:=-C\gamma_5$ satisfies $\det\mathcal J=1$, $\mathcal JC=C\mathcal J$ and $\mathcal J\,\overline{\gamma^\mu}=\gamma^\mu\mathcal J$. Since $\Ad U$ is real, $\mathcal J\,\overline{D_m}=D_m\mathcal J$, whence $\Pf(X^TMX)=(\det X)\Pf(M)$ yields
+\emph{Real.} The real orthogonal matrix $\mathcal J:=-C\gamma_5$ satisfies $\det\mathcal J=1$, $\mathcal JC=C\mathcal J$ and $\mathcal J\,\overline{\gamma^\mu}=\gamma^\mu\mathcal J$. Since $\Ad U$ is real, $\mathcal J\,\overline{D_t}=D_t\mathcal J$, whence $\Pf(X^TMX)=(\det X)\Pf(M)$ yields
 \[
-\overline{CD_m}=C\mathcal J^{-1}D_m\mathcal J=\mathcal J^T(CD_m)\mathcal J,\qquad
-\overline{\Pf(CD_m)}=(\det\mathcal J)\,\Pf(CD_m)=\Pf(CD_m).
+\overline{CD_t}=C\mathcal J^{-1}D_t\mathcal J=\mathcal J^T(CD_t)\mathcal J,\qquad
+\overline{\Pf(CD_t)}=(\det\mathcal J)\,\Pf(CD_t)=\Pf(CD_t).
 \]
-\emph{Sign and partition function.} At fixed $U$, $m\mapsto\Pf(CD_m)$ is real, continuous and nonvanishing on $(0,1]$ with $\Pf(CD_1)=\Pf(C)=1$, so $\Pf(CD_m)>0$ and $\Pf(CD_0)=\lim_{m\downarrow0}\Pf(CD_m)\ge0$. At $U=1$, antiperiodicity excludes $p=0$ in \eqref{eq:lattice-free}, so $\Pf(CD(1))>0$; continuity gives $\cZ_{\per,N}>0$.
+\emph{Sign and partition function.} At fixed $U$, $t\mapsto\Pf(CD_t)$ is real, continuous and nonvanishing on $(0,1]$ with $\Pf(CD_1)=\Pf(C)=1$, so $\Pf(CD_t)>0$ and $\Pf(CD_0)=\lim_{t\downarrow0}\Pf(CD_t)\ge0$. At $U=1$, antiperiodicity excludes $p=0$ in \eqref{eq:lattice-free}, so $\Pf(CD(1))>0$; continuity gives $\cZ_{\per,N}>0$.
 \end{proof}
 The statements on the Pfaffian are part of the Lean theorem \lean{Paper/Step03.lean}{Paper.step03}, which also contains the positivity of the partition function for gauge links on a lattice of half the spacing.
 
-The set of admissible gauge fields may have several components, distinguished for example by $\nu$. The argument moves the mass at a fixed gauge field and never has to pass from one component to another.
+The set of admissible gauge fields may have several components, distinguished for example by $\nu$. The homotopy moves $t$ at a fixed gauge field and never has to pass from one component to another.
 
 \subsection{Expectation values and exact identities}\label{sec:lattice-exact}
 

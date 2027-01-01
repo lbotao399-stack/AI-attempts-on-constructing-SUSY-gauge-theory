@@ -28,11 +28,11 @@ Let $D=\frac12(1+\mathsf V)$ be the massless overlap operator, with $\mathsf V=\
  Z_U(\eta)=\int\dd\lambda\,\exp\Bigl(\tfrac12\lambda^TCD\lambda+\eta^T\lambda\Bigr),\qquad
  \Phi_U(\eta)=\ee^{-\frac12\eta^TC^{-1}\eta}\,Z_U(\eta).
 \]
-The factor in $\Phi_U$ removes a contact term which couples $\eta$ to itself at one site and does not affect correlations between different sites. It carries the whole breaking of $\gamma_5$ in the Ginsparg--Wilson relation (Proposition~\ref{prop:gw}). We call $\Phi_U$ the \emph{centred} source polynomial. Write $P_\pm=\frac12(1\pm\gamma_5)$ and $\eta_\pm=P_\pm^T\eta$; this is the source of $P_\pm\lambda$. The \emph{charge} of a monomial is the number of its factors $\eta_+$ minus the number of its factors $\eta_-$. A mass would produce the monomials $\eta_+\eta_+$ and $\eta_-\eta_-$ of charge $\pm2$. Indeed, if $D$ is replaced by $m+(1-m)D=:D_m$, then the part of $D_m^{-1}-1$ that commutes with $\gamma_5$ is
+The factor in $\Phi_U$ removes a contact term which couples $\eta$ to itself at one site and does not affect correlations between different sites. It carries the whole breaking of $\gamma_5$ in the Ginsparg--Wilson relation (Proposition~\ref{prop:gw}). We call $\Phi_U$ the \emph{centred} source polynomial. Write $P_\pm=\frac12(1\pm\gamma_5)$ and $\eta_\pm=P_\pm^T\eta$; this is the source of $P_\pm\lambda$. The \emph{charge} of a monomial is the number of its factors $\eta_+$ minus the number of its factors $\eta_-$. A mass deformation along the homotopy $D_t=t+(1-t)D$ ($0\le t\le1$) of \eqref{eq:lattice-overlap} would produce the monomials $\eta_+\eta_+$ and $\eta_-\eta_-$ of charge $\pm2$: indeed, the part of $D_t^{-1}-1$ that commutes with $\gamma_5$ is
 \[
- \frac{m(1-m)}2\,\bigl(D_m^\dagger D_m\bigr)^{-1}\Bigl(1-\frac{\mathsf V+\mathsf V^{-1}}2\Bigr),
+ \frac{t(1-t)}2\,\bigl(D_t^\dagger D_t\bigr)^{-1}\Bigl(1-\frac{\mathsf V+\mathsf V^{-1}}2\Bigr),
 \]
-which vanishes only for $m=0$ and $m=1$.
+which vanishes only for $t=0$ and $t=1$.
 
 At level $s$ and fixed coarse links $U$ let $\Phi_s(U;\eta)$ be the centred source polynomial of the density obtained by the blocking of Section~\ref{sec:block}. In the logarithmic form \eqref{eq:density} of this density the gluino enters through slots, which create or remove a particle relative to the filled state of the reference projection $P_s(U)$ of Section~\ref{sec:gauss}. The regular interaction $E_s$ and the exceptional one $K_s$ are families of coefficients of products of slots.
 

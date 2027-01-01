@@ -11,13 +11,13 @@ A statement without an entry is proved in the article itself.
 
 | Statement | Complete proof |
 |---|---|
-| Proposition 2.3 (The adjoint representation) | [`Paper.step01`](../formal/overlay/Paper/Step01.lean); [Companion Note C01](../paper/flagship/companions/01-antiperiodic-fourier-modes.pdf); [Companion Note C02](../paper/flagship/companions/02-ginsparg-wilson-cell-averaging.pdf) |
-| Proposition 2.6 (Locality) | [`Paper.step02`](../formal/overlay/Paper/Step02.lean) |
-| Proposition 2.8 (Axial identity) | [`Paper.step04`](../formal/overlay/Paper/Step04.lean) |
-| Lemma 2.10 | [`YM.CF.Index.Section.clutch_turn`](../formal/overlay/YM/CF/Index/Clutch.lean) |
-| Lemma 2.12 | [`Paper.step04`](../formal/overlay/Paper/Step04.lean) |
-| Proposition 2.13 (Pfaffian) | [`Paper.step03`](../formal/overlay/Paper/Step03.lean) |
-| Proposition 2.15 (Exact identities) | [`Paper.step04`](../formal/overlay/Paper/Step04.lean); [`Paper.link_identity`](../formal/overlay/Paper/Variation.lean) |
+| Proposition 2.3 (The adjoint representation) | [`Paper.step01`](../formal/overlay/Paper/Step01.lean); [Companion Note C01](../paper/flagship/companions/01-antiperiodic-fourier-modes.pdf); [Companion Note C02](../paper/flagship/companions/02-ginsparg-wilson-cell-averaging.pdf); [Companion Note C03](../paper/flagship/companions/03-hermitian-wilson-hamiltonian-and-overlap-sign.pdf) |
+| Proposition 2.7 (Locality) | [`Paper.step02`](../formal/overlay/Paper/Step02.lean) |
+| Proposition 2.9 (Axial identity) | [`Paper.step04`](../formal/overlay/Paper/Step04.lean) |
+| Lemma 2.11 | [`YM.CF.Index.Section.clutch_turn`](../formal/overlay/YM/CF/Index/Clutch.lean) |
+| Lemma 2.13 | [`Paper.step04`](../formal/overlay/Paper/Step04.lean) |
+| Proposition 2.14 (Pfaffian) | [`Paper.step03`](../formal/overlay/Paper/Step03.lean) |
+| Proposition 2.16 (Exact identities) | [`Paper.step04`](../formal/overlay/Paper/Step04.lean); [`Paper.link_identity`](../formal/overlay/Paper/Variation.lean) |
 
 ## 3. Integrating out one scale
 
