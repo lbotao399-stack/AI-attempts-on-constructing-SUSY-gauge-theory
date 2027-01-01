@@ -274,3 +274,19 @@ Chronological append-only verbatim record of all inline PDF annotations and auth
 - **Verbatim user comment:**
   > I can t understand why we have a gauge  fixing here
 - **Resolution:** Removed the misleading `"In temporal gauge ($U_{(t,\mathbf x),0}=1$)"` phrase and explained directly from the **un-gauge-fixed** four-dimensional path integral how integrating freely over the temporal links $h(\mathbf x) := U_{(t,\mathbf x),0} \in \operatorname{SU}(2)$ factorizes automatically into $K\circ P$: just as $A_0$ in continuum Yang–Mills theory has no time derivative and acts as the Lagrange multiplier enforcing Gauss's law, conjugation invariance $W_\beta\bigl(h(\mathbf x)U'_e h(\mathbf y)^{-1}U_e^{-1}\bigr) = W_\beta\bigl(U'_e((U^{h^{-1}})_e)^{-1}\bigr)$ absorbs $h(\mathbf x)$ into the spatial gauge shift $\widetilde U := U^{h^{-1}}$ ($\mathrm{d}U = \mathrm{d}\widetilde U$), so integrating over the temporal links $h(\mathbf x) = U_{(t,\mathbf x),0}$ **is** the Gauss-law gauge-invariance projection $P$, while the remaining timelike-plaquette weight $\prod_{e\in E_{\mathrm{sp}}}W_\beta(U'_e\widetilde U_e^{-1})$ defines the kinetic integral operator $K$.
+
+---
+
+## Round 7 — `2026-12-31 20:16 PST`
+
+**Location:** Section 2.2 (`The gluino on the lattice`, paragraph `Fermion doubling.`), Page 13
+
+### Comment 7.1 — Momentum-space action $\mathrm{i}\sum_\mu\gamma^\mu\sin p_\mu$ on antiperiodic plane waves $\psi_p(x)=\mathrm{e}^{\mathrm{i}p\cdot x}$
+- **Selected excerpt:**
+  ```text
+  with s\mu = 1/2 (T\mu - T^\dagger_\mu).
+  For U = 1 it is i \sum_\mu \gamma^\mu \sin p_\mu in momentum space
+  ```
+- **Verbatim user comment:**
+  > prove it in chat and add a line to explain it. (psi=e^{ipx}?)
+- **Resolution:** Proved the identity explicitly in chat (including the $L^2((\mathbb{Z}/n)^4)$ adjoint $T_\mu^\dagger$ and cancellation between $\mathrm{e}^{-\mathrm{i}n p_\mu}=-1$ and the antiperiodic seam factor $\epsilon_\mu(n-1)=-1$ for $p_\mu\in\frac{2\pi}{n}(\mathbb{Z}+\frac{1}{2})$) and added an explicit explanation in `Fermion doubling.` ([`chapters/sec02.tex`](chapters/sec02.tex)) showing $(T_\mu^\dagger\psi)(x)=\epsilon_\mu(x-\hat\mu)(\operatorname{Ad}U_{x-\hat\mu,\mu})^{-1}\psi(x-\hat\mu)$, $T_\mu\psi_p=\mathrm{e}^{\mathrm{i}p_\mu}\psi_p$, $T_\mu^\dagger\psi_p=\mathrm{e}^{-\mathrm{i}p_\mu}\psi_p$, and $s_\mu\psi_p=\frac{1}{2}(\mathrm{e}^{\mathrm{i}p_\mu}-\mathrm{e}^{-\mathrm{i}p_\mu})\psi_p=\mathrm{i}\sin p_\mu\,\psi_p$ on $\psi_p(x)=\mathrm{e}^{\mathrm{i}p\cdot x}$.

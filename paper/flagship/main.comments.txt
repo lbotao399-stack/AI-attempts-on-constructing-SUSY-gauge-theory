@@ -247,3 +247,15 @@ I can t understand why we have a gauge  fixing here
 Status / Action Summary:
 Addressed: removed the misleading "In temporal gauge (U_{(t,\mathbf x),0}=1)" wording and explained directly from the un-gauge-fixed 4D path integral how integrating freely over the temporal links h(\mathbf x) := U_{(t,\mathbf x),0} (the lattice counterpart of the continuum Lagrange multiplier A_0 enforcing Gauss's law) uses conjugation invariance W_\beta(h(\mathbf x)U'_e h(\mathbf y)^{-1}U_e^{-1}) = W_\beta(U'_e((U^{h^{-1}})_e)^{-1}) and the Haar shift \widetilde U := U^{h^{-1}} to factorize automatically into the Gauss-law projection P and the bare link-transition kinetic integral operator K.
 ================================================================================
+
+================================================================================
+[2026-12-31 20:16 PST]
+File: paper/flagship/main.pdf
+Location: Section 2.2 ("The gluino on the lattice", paragraph "Fermion doubling."), Page 13
+Selected Excerpt:
+with s_\mu = 1/2 (T_\mu - T_\mu^\dagger). For U = 1 it is i \sum_\mu \gamma^\mu \sin p_\mu in momentum space
+Verbatim User Comment:
+prove it in chat and add a line to explain it. (psi=e^{ipx}?)
+Status / Action Summary:
+Addressed: proved the Fourier-mode identity in chat (including the antiperiodic seam cancellation e^{-i n p_\mu} = -1 = \epsilon_\mu(n-1) for p_\mu \in \frac{2\pi}{n}(\mathbb Z + \frac{1}{2})) and added an explicit explanation in "Fermion doubling." (sec02.tex) showing T_\mu \psi_p = e^{i p_\mu}\psi_p, T_\mu^\dagger \psi_p = e^{-i p_\mu}\psi_p, and s_\mu \psi_p = \frac{1}{2}(e^{i p_\mu} - e^{-i p_\mu})\psi_p = i\sin p_\mu\,\psi_p on \psi_p(x) = e^{i p\cdot x}.
+================================================================================
