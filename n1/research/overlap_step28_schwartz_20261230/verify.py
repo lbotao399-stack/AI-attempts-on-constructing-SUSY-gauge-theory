@@ -791,6 +791,13 @@ INPUTS = (
     "ChargeLimit.Chart.Fiber",
     "ChargeLimit.Chart.diag",
     "ChargeLimit.Chart.uniform",
+    "ChargeLimit.Chart.Near",
+    "ChargeLimit.Chart.seed",
+    "ChargeLimit.Chart.Bounds.ratio",
+    "ChargeLimit.Chart.Bounds.margin",
+    "ChargeLimit.Chart.Bounds.solve",
+    "ChargeLimit.Chart.Bounds.lift",
+    "ChargeLimit.Chart.stationary_section",
 )
 
 

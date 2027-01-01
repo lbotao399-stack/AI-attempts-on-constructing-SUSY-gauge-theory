@@ -81,6 +81,9 @@ velocity in that gauge.
 [The nonlinear chart estimate](SMALLCHART.md) preserves a Hessian
 lower bound of $1/128$ throughout a volume-independent box, including
 the cutoff correction at sufficiently large inverse coupling.
+[The stationary section](STATIONARY.md) exists uniquely in that box
+for small coarse inputs, with uniform Lipschitz and exponential
+spatial bounds for the full nonlinear equations.
 [The exact tree measure](TREEHAAR.md) splits the full fine integral into
 4 coarse links, 45 free links and 15 anchored vertex matrices per cell.
 The conditional identities hold at every prescribed coarse field.

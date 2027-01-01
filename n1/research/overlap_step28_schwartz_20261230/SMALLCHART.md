@@ -1,6 +1,6 @@
 # A volume-independent chart estimate for the constrained Wilson action
 
-[Construction](CONSTRUCTION.md) · [Relative tree gauge](FOREST.md) · [Actual extrema](OPTIMUM.md) · [Whitney extension](WHITNEY.md) · [Verification](VERIFY.md)
+[Construction](CONSTRUCTION.md) · [Stationary section](STATIONARY.md) · [Relative tree gauge](FOREST.md) · [Actual extrema](OPTIMUM.md) · [Whitney extension](WHITNEY.md) · [Verification](VERIFY.md)
 
 This addresses the nonlinear small-field Hessian assertion of
 [the stationary chart note](../native_referee_source_packet130_20261230/PR1639-target-hard-two-actual-stationary-chart-and-flat-Schur-kinetic-metric-dec30.md)

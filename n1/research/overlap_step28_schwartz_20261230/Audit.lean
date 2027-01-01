@@ -2018,6 +2018,19 @@ open ChargeLimit.Physical
 #check ChargeLimit.Chart.Bounds.weight
 #check ChargeLimit.Chart.Bounds.maximum
 #check ChargeLimit.Chart.uniform
+#check ChargeLimit.Chart.Bounds.lipschitz
+#check ChargeLimit.Chart.Bounds.contraction
+#check ChargeLimit.Chart.growth
+#check ChargeLimit.Chart.local_gradient
+#check ChargeLimit.Chart.Bounds.iterations
+#check ChargeLimit.Chart.Bounds.exponential
+#check ChargeLimit.Chart.Bounds.Mixes.fixed
+#check ChargeLimit.Chart.Bounds.Mixes.residual
+#check ChargeLimit.Chart.Bounds.euler
+#check ChargeLimit.Chart.Bounds.spatial
+#check ChargeLimit.Chart.Bounds.greatest
+#check ChargeLimit.Chart.Bounds.only
+#check ChargeLimit.Chart.stationary_section
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4019,6 +4032,19 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Chart.Bounds.weight
 #print axioms ChargeLimit.Chart.Bounds.maximum
 #print axioms ChargeLimit.Chart.uniform
+#print axioms ChargeLimit.Chart.Bounds.lipschitz
+#print axioms ChargeLimit.Chart.Bounds.contraction
+#print axioms ChargeLimit.Chart.growth
+#print axioms ChargeLimit.Chart.local_gradient
+#print axioms ChargeLimit.Chart.Bounds.iterations
+#print axioms ChargeLimit.Chart.Bounds.exponential
+#print axioms ChargeLimit.Chart.Bounds.Mixes.fixed
+#print axioms ChargeLimit.Chart.Bounds.Mixes.residual
+#print axioms ChargeLimit.Chart.Bounds.euler
+#print axioms ChargeLimit.Chart.Bounds.spatial
+#print axioms ChargeLimit.Chart.Bounds.greatest
+#print axioms ChargeLimit.Chart.Bounds.only
+#print axioms ChargeLimit.Chart.stationary_section
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4856,5 +4882,12 @@ run_cmd do
   checkInput env `ChargeLimit.Chart.Fiber true
   checkInput env `ChargeLimit.Chart.diag true
   checkInput env `ChargeLimit.Chart.uniform true
+  checkInput env `ChargeLimit.Chart.Near true
+  checkInput env `ChargeLimit.Chart.seed true
+  checkInput env `ChargeLimit.Chart.Bounds.ratio true
+  checkInput env `ChargeLimit.Chart.Bounds.margin true
+  checkInput env `ChargeLimit.Chart.Bounds.solve true
+  checkInput env `ChargeLimit.Chart.Bounds.lift true
+  checkInput env `ChargeLimit.Chart.stationary_section true
 
 end ChargeLimitAudit
