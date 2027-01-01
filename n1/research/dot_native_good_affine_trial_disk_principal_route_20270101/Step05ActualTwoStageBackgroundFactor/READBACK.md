@@ -1,0 +1,2 @@
+# Step05 packet-resume137
+Native Lean4.32 trust0 EXIT0 both standard3; B1 ACCEPT37528da9/815e14da. Actual two-stage physical left insert exp(b) exp(a) U, negative order U⁻¹ exp(-a) exp(-b), literal original three factors. Distinct independent actual color CLM pulls product-max contractive. Uniform all finite K derivative price fixed before native period and U. Not yet ordered full word or actual selected predictor/DQ.
