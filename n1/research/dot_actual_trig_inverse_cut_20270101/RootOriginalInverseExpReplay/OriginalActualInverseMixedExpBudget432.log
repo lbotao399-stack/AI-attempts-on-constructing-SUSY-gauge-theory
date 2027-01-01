@@ -1,0 +1,12 @@
+'XuGap.OriginalActualInverseMixedExpBudget432.actual_word_sum_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualInverseMixedExpBudget432.list_sum_map_mono_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualInverseMixedExpBudget432.list_sum_map_scale_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualInverseMixedExpBudget432.actual_full_mixed_inverse_exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
