@@ -91,8 +91,8 @@ such that
    &= b_l\,\omega\big(\overline O(I_lv_l;g)W\big)
                    +O_{g,W}(|b_l| M^{-3+3\epsilon}),\\
  v_l&\longrightarrow S^2,\qquad
-                 \|d_l v_l\|\le C M^{-1+5\epsilon}.                  \tag{3}
- \end{split}
+                 \|d_l v_l\|\le C M^{-1+5\epsilon}.
+ \end{split} \tag{3}
 \]
 Here the limit uses the fixed free representatives of the contraction,
 with $S^2$ taken as the representative itself. To see the factor

@@ -20,6 +20,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Unequal distances](unequal-scales.md) gives a polynomial loss in inverse relative separation for the point-field expansion. This supplies the extra triple estimate used by the filtered product under the underlying marked-array hypotheses.
 
+* [Chiral contacts](chiral-contacts.md) derives the pure-source functional at all coincidences and an unsubtracted connected test from order six. [Three profiles](three-profiles.md) cancel both local ambiguities on a single signed gauge copy. This gives the two-branch ratios for a spatially weighted test, leaving the homogeneous torus limit open. [Exact series checks](test_np_chiral.py) go through degree 24.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
