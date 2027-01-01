@@ -1,6 +1,6 @@
 # Joint small-field and low-temperature estimate
 
-[Gauge rate](GAUGERATE.md) · [Concentration](LAPLACE.md) · [Extrema](OPTIMUM.md) · [Verification](VERIFY.md)
+[Actual Wilson limit](INTEGRATED.md) · [Gauge rate](GAUGERATE.md) · [Concentration](LAPLACE.md) · [Extrema](OPTIMUM.md) · [Verification](VERIFY.md)
 
 This is the general estimate used to pass from a translated integral
 to the two-parameter limit. Its hypotheses are recorded by

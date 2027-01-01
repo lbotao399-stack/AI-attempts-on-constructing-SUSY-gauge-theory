@@ -1,6 +1,6 @@
 # Exact tree coordinates and their conditional measure
 
-[Relative gauge](FOREST.md) · [Conditional sources](PUSHDOWN.md) · [Other retained fields](REDUCTION.md) · [Concentration](LAPLACE.md) · [Extrema](OPTIMUM.md) · [Verification](VERIFY.md)
+[Relative gauge](FOREST.md) · [Conditional sources](PUSHDOWN.md) · [Other retained fields](REDUCTION.md) · [Integrated limit](INTEGRATED.md) · [Concentration](LAPLACE.md) · [Extrema](OPTIMUM.md) · [Verification](VERIFY.md)
 
 Write $s_x=2x+1$ componentwise and let $U$ be a field of SU(2)
 matrices on all positive links of the doubled periodic lattice. Its

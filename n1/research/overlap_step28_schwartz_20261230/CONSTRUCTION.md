@@ -90,6 +90,10 @@ quadratic limit and the rooted derivative of every global optimizer.
 [The integrated coarse gauge density](GAUGERATE.md) gives the same
 coefficient when the zero-temperature limit is taken first. Its
 logarithm is used only where the density is proved positive.
+[For every twice continuously differentiable coarse curve](INTEGRATED.md),
+the **actual conditional Wilson integral** has this coefficient in
+the joint limit and in both orders. The proof includes the finite
+fluctuation term and covers every three-color velocity at fixed period.
 [The linearized clover](CLOVERTREE.md) on every minimizing lift gives
 the affine quarter with a volume-independent second-difference error.
 [The actual Wilson force](SCORE.md) on those same lifts gives

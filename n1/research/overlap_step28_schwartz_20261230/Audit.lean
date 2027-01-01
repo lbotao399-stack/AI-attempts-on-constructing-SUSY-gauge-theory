@@ -1911,6 +1911,30 @@ open ChargeLimit.Physical
 #check ChargeLimit.Thermal.Expansion.small_field
 #check ChargeLimit.Thermal.Expansion.reversed
 #check ChargeLimit.Thermal.Expansion.agree
+#check ChargeLimit.Thermal.Model.velocity
+#check ChargeLimit.Thermal.Model.path_cost
+#check ChargeLimit.Thermal.Model.lifted
+#check ChargeLimit.Thermal.Model.smooth_path
+#check ChargeLimit.Thermal.Model.coordinates
+#check ChargeLimit.Thermal.Model.energy_value
+#check ChargeLimit.Thermal.Model.cutoff_value
+#check ChargeLimit.Thermal.Model.minimum
+#check ChargeLimit.Thermal.Model.cold
+#check ChargeLimit.Thermal.Model.min_rate
+#check ChargeLimit.Thermal.Model.twirl
+#check ChargeLimit.Thermal.Model.cancel
+#check ChargeLimit.Thermal.Model.four
+#check ChargeLimit.Thermal.Model.cancel_cutoff
+#check ChargeLimit.Thermal.Model.cancel_action
+#check ChargeLimit.Thermal.Model.shift_eq
+#check ChargeLimit.Thermal.Model.represents
+#check ChargeLimit.Thermal.Model.positive
+#check ChargeLimit.Thermal.Model.exact_coefficient
+#check ChargeLimit.Thermal.Model.fixed_temperature
+#check ChargeLimit.Thermal.Model.agree
+#check ChargeLimit.Thermal.Model.integrated
+#check ChargeLimit.Thermal.Model.canonical
+#check ChargeLimit.Thermal.Model.response
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3805,6 +3829,30 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Thermal.Expansion.small_field
 #print axioms ChargeLimit.Thermal.Expansion.reversed
 #print axioms ChargeLimit.Thermal.Expansion.agree
+#print axioms ChargeLimit.Thermal.Model.velocity
+#print axioms ChargeLimit.Thermal.Model.path_cost
+#print axioms ChargeLimit.Thermal.Model.lifted
+#print axioms ChargeLimit.Thermal.Model.smooth_path
+#print axioms ChargeLimit.Thermal.Model.coordinates
+#print axioms ChargeLimit.Thermal.Model.energy_value
+#print axioms ChargeLimit.Thermal.Model.cutoff_value
+#print axioms ChargeLimit.Thermal.Model.minimum
+#print axioms ChargeLimit.Thermal.Model.cold
+#print axioms ChargeLimit.Thermal.Model.min_rate
+#print axioms ChargeLimit.Thermal.Model.twirl
+#print axioms ChargeLimit.Thermal.Model.cancel
+#print axioms ChargeLimit.Thermal.Model.four
+#print axioms ChargeLimit.Thermal.Model.cancel_cutoff
+#print axioms ChargeLimit.Thermal.Model.cancel_action
+#print axioms ChargeLimit.Thermal.Model.shift_eq
+#print axioms ChargeLimit.Thermal.Model.represents
+#print axioms ChargeLimit.Thermal.Model.positive
+#print axioms ChargeLimit.Thermal.Model.exact_coefficient
+#print axioms ChargeLimit.Thermal.Model.fixed_temperature
+#print axioms ChargeLimit.Thermal.Model.agree
+#print axioms ChargeLimit.Thermal.Model.integrated
+#print axioms ChargeLimit.Thermal.Model.canonical
+#print axioms ChargeLimit.Thermal.Model.response
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4587,5 +4635,16 @@ run_cmd do
   checkInput env `ChargeLimit.Thermal.Expansion.slope true
   checkInput env `ChargeLimit.Thermal.Expansion.correction true
   checkInput env `ChargeLimit.Thermal.Expansion.coefficient true
+  checkInput env `ChargeLimit.Thermal.Model.shift true
+  checkInput env `ChargeLimit.Thermal.Model.path true
+  checkInput env `ChargeLimit.Thermal.Model.Smooth true
+  checkInput env `ChargeLimit.Thermal.Model.matrices true
+  checkInput env `ChargeLimit.Thermal.Model.field true
+  checkInput env `ChargeLimit.Thermal.Model.deform true
+  checkInput env `ChargeLimit.Thermal.Model.energy true
+  checkInput env `ChargeLimit.Thermal.Model.cutoff true
+  checkInput env `ChargeLimit.Thermal.Model.phase true
+  checkInput env `ChargeLimit.Thermal.Model.expansion true
+  checkInput env `ChargeLimit.Thermal.Model.coefficient true
 
 end ChargeLimitAudit

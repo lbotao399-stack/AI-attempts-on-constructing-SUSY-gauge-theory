@@ -742,6 +742,17 @@ INPUTS = (
     "ChargeLimit.Thermal.Expansion.slope",
     "ChargeLimit.Thermal.Expansion.correction",
     "ChargeLimit.Thermal.Expansion.coefficient",
+    "ChargeLimit.Thermal.Model.shift",
+    "ChargeLimit.Thermal.Model.path",
+    "ChargeLimit.Thermal.Model.Smooth",
+    "ChargeLimit.Thermal.Model.matrices",
+    "ChargeLimit.Thermal.Model.field",
+    "ChargeLimit.Thermal.Model.deform",
+    "ChargeLimit.Thermal.Model.energy",
+    "ChargeLimit.Thermal.Model.cutoff",
+    "ChargeLimit.Thermal.Model.phase",
+    "ChargeLimit.Thermal.Model.expansion",
+    "ChargeLimit.Thermal.Model.coefficient",
 )
 
 
