@@ -1935,6 +1935,16 @@ open ChargeLimit.Physical
 #check ChargeLimit.Thermal.Model.integrated
 #check ChargeLimit.Thermal.Model.canonical
 #check ChargeLimit.Thermal.Model.response
+#check ChargeLimit.Thermal.Insertion.reserve
+#check ChargeLimit.Thermal.Insertion.cancel
+#check ChargeLimit.Thermal.Insertion.tail_limit
+#check ChargeLimit.Thermal.Insertion.negligible
+#check ChargeLimit.Thermal.Insertion.transfer
+#check ChargeLimit.Thermal.Model.probe_bound
+#check ChargeLimit.Thermal.Model.marked
+#check ChargeLimit.Thermal.Model.exact_derivative
+#check ChargeLimit.Thermal.Model.responds
+#check ChargeLimit.Thermal.Responds.reversed
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3853,6 +3863,16 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Thermal.Model.integrated
 #print axioms ChargeLimit.Thermal.Model.canonical
 #print axioms ChargeLimit.Thermal.Model.response
+#print axioms ChargeLimit.Thermal.Insertion.reserve
+#print axioms ChargeLimit.Thermal.Insertion.cancel
+#print axioms ChargeLimit.Thermal.Insertion.tail_limit
+#print axioms ChargeLimit.Thermal.Insertion.negligible
+#print axioms ChargeLimit.Thermal.Insertion.transfer
+#print axioms ChargeLimit.Thermal.Model.probe_bound
+#print axioms ChargeLimit.Thermal.Model.marked
+#print axioms ChargeLimit.Thermal.Model.exact_derivative
+#print axioms ChargeLimit.Thermal.Model.responds
+#print axioms ChargeLimit.Thermal.Responds.reversed
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4646,5 +4666,6 @@ run_cmd do
   checkInput env `ChargeLimit.Thermal.Model.phase true
   checkInput env `ChargeLimit.Thermal.Model.expansion true
   checkInput env `ChargeLimit.Thermal.Model.coefficient true
+  checkInput env `ChargeLimit.Thermal.Model.responds true
 
 end ChargeLimitAudit

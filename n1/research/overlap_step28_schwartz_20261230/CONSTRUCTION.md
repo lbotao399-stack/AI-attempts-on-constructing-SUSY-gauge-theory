@@ -94,6 +94,9 @@ logarithm is used only where the density is proved positive.
 the **actual conditional Wilson integral** has this coefficient in
 the joint limit and in both orders. The proof includes the finite
 fluctuation term and covers every three-color velocity at fixed period.
+[Color-balanced insertions](INSERTION.md) also have an integrated
+joint response with the full cutoff denominator and a converging
+fixed-temperature derivative.
 [The linearized clover](CLOVERTREE.md) on every minimizing lift gives
 the affine quarter with a volume-independent second-difference error.
 [The actual Wilson force](SCORE.md) on those same lifts gives
