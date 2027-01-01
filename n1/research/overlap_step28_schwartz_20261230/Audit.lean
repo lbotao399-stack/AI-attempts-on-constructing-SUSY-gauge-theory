@@ -2716,6 +2716,27 @@ open ChargeLimit.Physical
 #check ChargeLimit.VectorLoop.FiniteDet.same
 #check ChargeLimit.VectorLoop.FiniteDet.nonzero
 #check ChargeLimit.VectorLoop.FiniteDet.regular
+#check ChargeLimit.VectorLoop.MeshLimit.control
+#check ChargeLimit.VectorLoop.MeshLimit.Control.taylor
+#check ChargeLimit.VectorLoop.MeshLimit.origin
+#check ChargeLimit.VectorLoop.MeshLimit.pointwise
+#check ChargeLimit.VectorLoop.MeshLimit.far
+#check ChargeLimit.VectorLoop.MeshLimit.remainder_int
+#check ChargeLimit.VectorLoop.MeshLimit.low_converges
+#check ChargeLimit.VectorLoop.MeshLimit.excess_limit
+#check ChargeLimit.VectorLoop.MeshLimit.discrepancy
+#check ChargeLimit.VectorLoop.MeshLimit.reading_eq
+#check ChargeLimit.VectorLoop.MeshLimit.comparison
+#check ChargeLimit.VectorLoop.MeshLimit.asymptotic
+#check ChargeLimit.VectorLoop.MeshLimit.gauge_eq
+#check ChargeLimit.VectorLoop.MeshLimit.gauge_limit
+#check ChargeLimit.VectorLoop.MeshLimit.schur_limit
+#check ChargeLimit.VectorLoop.MeshLimit.coupled_limit
+#check ChargeLimit.VectorLoop.MeshLimit.measured_limit
+#check ChargeLimit.VectorLoop.MeshLimit.unit_scale
+#check ChargeLimit.VectorLoop.MeshLimit.gauge_step
+#check ChargeLimit.VectorLoop.MeshLimit.coupled_step
+#check ChargeLimit.VectorLoop.MeshLimit.measured_step
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5415,6 +5436,27 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.VectorLoop.FiniteDet.same
 #print axioms ChargeLimit.VectorLoop.FiniteDet.nonzero
 #print axioms ChargeLimit.VectorLoop.FiniteDet.regular
+#print axioms ChargeLimit.VectorLoop.MeshLimit.control
+#print axioms ChargeLimit.VectorLoop.MeshLimit.Control.taylor
+#print axioms ChargeLimit.VectorLoop.MeshLimit.origin
+#print axioms ChargeLimit.VectorLoop.MeshLimit.pointwise
+#print axioms ChargeLimit.VectorLoop.MeshLimit.far
+#print axioms ChargeLimit.VectorLoop.MeshLimit.remainder_int
+#print axioms ChargeLimit.VectorLoop.MeshLimit.low_converges
+#print axioms ChargeLimit.VectorLoop.MeshLimit.excess_limit
+#print axioms ChargeLimit.VectorLoop.MeshLimit.discrepancy
+#print axioms ChargeLimit.VectorLoop.MeshLimit.reading_eq
+#print axioms ChargeLimit.VectorLoop.MeshLimit.comparison
+#print axioms ChargeLimit.VectorLoop.MeshLimit.asymptotic
+#print axioms ChargeLimit.VectorLoop.MeshLimit.gauge_eq
+#print axioms ChargeLimit.VectorLoop.MeshLimit.gauge_limit
+#print axioms ChargeLimit.VectorLoop.MeshLimit.schur_limit
+#print axioms ChargeLimit.VectorLoop.MeshLimit.coupled_limit
+#print axioms ChargeLimit.VectorLoop.MeshLimit.measured_limit
+#print axioms ChargeLimit.VectorLoop.MeshLimit.unit_scale
+#print axioms ChargeLimit.VectorLoop.MeshLimit.gauge_step
+#print axioms ChargeLimit.VectorLoop.MeshLimit.coupled_step
+#print axioms ChargeLimit.VectorLoop.MeshLimit.measured_step
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6769,5 +6811,26 @@ run_cmd do
   checkInput env `ChargeLimit.VectorLoop.FiniteDet.same true
   checkInput env `ChargeLimit.VectorLoop.FiniteDet.nonzero true
   checkInput env `ChargeLimit.VectorLoop.FiniteDet.regular true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.control true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.Control.taylor true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.origin true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.pointwise true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.far true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.remainder_int true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.low_converges true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.excess_limit true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.discrepancy true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.reading_eq true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.comparison true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.asymptotic true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.gauge_eq true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.gauge_limit true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.schur_limit true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.coupled_limit true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.measured_limit true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.unit_scale true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.gauge_step true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.coupled_step true
+  checkInput env `ChargeLimit.VectorLoop.MeshLimit.measured_step true
 
 end ChargeLimitAudit

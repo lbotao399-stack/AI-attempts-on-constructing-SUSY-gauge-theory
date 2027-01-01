@@ -252,6 +252,7 @@ import ChargeLimit.FSCombined
 import ChargeLimit.FSPrediction
 import ChargeLimit.GDTheorem
 import ChargeLimit.GXRegular
+import ChargeLimit.GMSteps
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/
