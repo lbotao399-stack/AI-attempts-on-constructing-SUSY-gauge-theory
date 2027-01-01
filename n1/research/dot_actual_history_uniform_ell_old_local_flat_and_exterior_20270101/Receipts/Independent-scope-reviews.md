@@ -1,0 +1,9 @@
+# Exact scope review
+
+- Author old supplements 10–12: B1 independently recomputed 22 source and log SHA256 (15+4+3), standard-three/definition-only logs and narrow mathematical scope; no independent object replay in that review.
+- Cold2 fourth/fifth supplements: Author independently recomputed 19 exact source and log SHA256, terminal internal and crossing weighted square proof scope; pointwise on exact finite local tree/positive face/record and read/geometry premises, no full selected floor.
+- X0 stationary normalized occurrence: B1 exact mathematical acceptance, four standalone independent root native replays. 
+- Step05 parity and raw whole center: B1 independently recomputed 8 exact source and log SHA256, accepted literal split original sign/product, ordered permutation and raw whole center parity scope; tagged provenance final subsequently accepted mathematical peer. No actual physical source population inferred.
+- Hard-two terminal: Author reviewed exact generic compact parametric integral and actual literal integral derivative, 10 terminal source math scopes and literal stage interval, uniform determinant, positive root spectral Gram, uniform tube and normalized absolute cover; fixed admitted filter/row, no populated full physical law or old/hard-two equality. Independent root successful actual entry conjugation and complete 76-module dependency replay. Prior files and all new exact native source/object/log digests are linked by NATIVE-RECEIPTS.tsv.
+- B1, B7 and Step05 source-only mathematical candidate scopes are recorded in their individual files; no native claims for these candidates.
+- B7 exact corrected protected raw terminal 506eb3a8 (B1 and U13 final narrow mathematical acceptance), true original protected occupied profiles and intact own-window/complete prior source premises. No native replay or source population.

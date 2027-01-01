@@ -1,0 +1,49 @@
+# Actual old generated local lifted hull and registered positive face sixth native supplement
+
+Strict Lean4.32 trust-zero individual replay, every printed root standard3. Original actual one-grid signed path endpoint and centered-tree routes give true reach of **both** endpoints of all stored physical reads. Exact original complete protected record reaches every actual all-order frame and J-fold connector read from its same left root in B=L+siteMax+pairMax+4(L−1). Construct native local lift by a true short path at each required endpoint; period >2B+1 proves same lifted copy and actual canonical route length bound, total edit length≤12B+1. Every prefix-square base reached in R+2; actual positive bank = finite actual coordinate image times the six sorted axis pairs, cardinal ≤6(2(R+2)+1)^4, includes all actual prefix reads. Actual internal/crossing flat pointwise square now derived without separate hRead/hGeom/hFlat premises. Exact type/axis core splits of HistFace/HistTwo/RegisteredFace/orderedFaceAxis reindex the generated positive bank injectively into original physical registered faces and exact unscaled identity-channel fine-row square sum, actual sqrt(1/384) once. Actual selected same-record numeric DQ and dF coefficient binding and local support/anchor/overlap plus curved comparison remaining; not full selected hLocal or integrated all-stage. Same old physical gauge law only.
+
+```
+bf31db8acb271c90fc792547997b908367eef0965e8fcfa1d147aa130075786d  imports/ActualOldFlatIdentityRowWeight432.lean
+e0363614099b365a4568943ce0dc173105020a053478678192bdb1bc15b31a9f  imports/ActualOldFlatIdentityRowWeight432.olean
+f719786deac23953053cc45166bd017e8c368826846754a874047d61b79eacc1  logs/ActualOldFlatIdentityRowWeight432.log
+```
+```
+d07517a56077e40e07cb7f6dbb86b88ca1ff3eb0f11575b0fe16e2d9df22772b  imports/ActualOldNativeInjectiveLocalLift432.lean
+1f3bec82c05beb74dd7ba63cf4a1fe8ff2239497509234d81d2300c52801a2ef  imports/ActualOldNativeInjectiveLocalLift432.olean
+1fb0e2990898786e2b00392ad8a49f188c41fd1d94e05bee50e29d82d957f522  logs/ActualOldNativeInjectiveLocalLift432.log
+```
+```
+f531afacf6977efa3aae21a8873c26b258dad2772491ed01999f24f98c4b4bb8  imports/ActualOldNativeRouteReadReach432.lean
+f9f9fce6d3aa3aaceb9bff670715007932e5a7f41322a20eac9a1f69792e8778  imports/ActualOldNativeRouteReadReach432.olean
+97edde434cfbe30176c24ae55e0f1d656d3a5993ccf4048e95bf0fa98f049887  logs/ActualOldNativeRouteReadReach432.log
+```
+```
+3e468d8a96e6cdfa8d10759c030487220a254a9fb3b6cde3b9f397011d3afa5a  imports/ActualOldNativeProtectedRecordReadReach432.lean
+d08cf2c98673e506779ab3cdc36745bbd7e41fdad8674e45c33e97ebdd517126  imports/ActualOldNativeProtectedRecordReadReach432.olean
+8a333deb4ca722d3d9f8ea9147004325b041c5d69159a5ea92705dbf2cadb774  logs/ActualOldNativeProtectedRecordReadReach432.log
+```
+```
+5a78411e7c78163897b14bb06917bc24b4fdc918b6a14098c9e7d97966d625a6  imports/ActualOldNativePositiveLocalFaceBank432.lean
+5dca71d13795b6214a6250cc1405f364c8997d7d41a477dceb74ebd6660fae49  imports/ActualOldNativePositiveLocalFaceBank432.olean
+4b5fc5d7b02405b0ba941281ccb84364c3ffd831bf4c90f3d04051615c276ef0  logs/ActualOldNativePositiveLocalFaceBank432.log
+```
+```
+58fefe4e2688c159c6e4fc3f12746bd0e474af9690021a40a1e94bbf99a4f0ad  imports/ActualOldNativeRecordTreePatchReach432.lean
+a11f954127d171c1f8167b5b4de0dd3c77e05a12d5703cc1b133be4b927cad4d  imports/ActualOldNativeRecordTreePatchReach432.olean
+65675daa7182fae007f9c5371a3862bb4efbc24e844c85725615aea6b3323eb6  logs/ActualOldNativeRecordTreePatchReach432.log
+```
+```
+3ff179d6e18237c713159604aa0b6767529d59db4f41d1b267d82c440f97bb14  imports/ActualOldNativePhysicalFlatPatchSquare432.lean
+ad2828f6133803eea93fa698618565e8e774ba993d18cbc48bbe025323835b02  imports/ActualOldNativePhysicalFlatPatchSquare432.olean
+b8e1ad4eb95828aea2e5b4afa15947a86092f5c90fc81cefbea203d3d3436f40  logs/ActualOldNativePhysicalFlatPatchSquare432.log
+```
+```
+1b12711f68906d1017c4af5bb85da16556c5f65a522d68eb0664ea64a4806272  imports/ActualRegisteredPositiveFaceCore432.lean
+c2aea80c3c18435331da2ccede09dc6db883c2ea3d2fcf3081a78d00452ac4d5  imports/ActualRegisteredPositiveFaceCore432.olean
+c273240150ee7417f9808f3d54a997a4668c7093d1fc7bcf5a93339e4b3bed2f  logs/ActualRegisteredPositiveFaceCore432.log
+```
+```
+a7aa40bc52c2deb5a41a7a75df76a55cf939f12084eef2c6af800723b7539c76  imports/ActualOldNativeLocalRegisteredFaceBank432.lean
+1f6e208081bd44055bc2f3f5c949095e61f459faeb8eed678f3b8db9e6fb8bcb  imports/ActualOldNativeLocalRegisteredFaceBank432.olean
+545c1280e263b71aa65b49464a1e36aa1a3683ef2ceef26fb27a85f88736be71  logs/ActualOldNativeLocalRegisteredFaceBank432.log
+```
