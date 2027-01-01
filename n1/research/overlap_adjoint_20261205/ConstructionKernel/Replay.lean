@@ -154,9 +154,9 @@ def replay (newConstants : Std.HashMap Name ConstantInfo) (env : Kernel.Environm
 end Lean.KReplay
 open Lean System
 
-def theoremName := `XuGap.Su2Construction.endpoint_construction
-def entry := `Su2Construction.Endpoint
-def statement := `XuGap.Su2Construction.EndpointConstruction
+def theoremName := `XuGap.Su2Construction.blocking_construction
+def entry := `Su2Construction.Blocking
+def statement := `XuGap.Su2Construction.BlockingConstruction
 def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statement,
   `Su2Construction.Hits, `Su2Construction.CollarTerms, `Su2Construction.HaarStatement,
   `Su2Construction.Range, `Su2Construction.LocalStatement,
@@ -197,7 +197,39 @@ def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statemen
   `Su2Mass.Data,
   `Su2Mass.Scale,
   `Su2Mass.Statement,
-  `Su2Construction.EndpointStatement]
+  `Su2Construction.EndpointStatement,
+  `Su2Construction.Normalization,
+  `Su2Construction.TestProducts,
+  `Su2Block.Cells,
+  `Su2Construction.WordLift,
+  `Su2Construction.TestNorm,
+  `Su2Construction.TestSeparation,
+  `Su2Block.Free,
+  `Su2Construction.TestIntegrable,
+  `Su2Block.Separate,
+  `Su2Block.Fiber,
+  `Su2Block.Haar,
+  `Su2Block.Borel,
+  `Su2Block.Collapse,
+  `Su2Block.Observable,
+  `Su2Block.Tree,
+  `Su2Block.Coisometry,
+  `Su2Block.Internal,
+  `Su2Block.Entries,
+  `Su2Block.Mean,
+  `Su2Block.GaugeTree,
+  `Su2Block.Precision,
+  `Su2Block.Centered,
+  `Su2Block.Normal,
+  `Su2Block.Mixed,
+  `Su2Block.Operators,
+  `Su2Block.Original,
+  `Su2Block.Density,
+  `Su2Block.Push,
+  `Su2Block.Events,
+  `Su2Block.Physical,
+  `Su2Block.Statement,
+  `Su2Construction.BlockingStatement]
 def suppliers := [
   (`XuGap.Su2Construction.provePrescription, `Su2Construction.Finite),
   (`XuGap.Su2Construction.proveCompactGauge, `Su2Construction.Finite),
@@ -275,7 +307,33 @@ def suppliers := [
   (`XuGap.Su2Construction.polynomial_rate, `Su2Mass.Rate),
   (`XuGap.Su2Construction.stage_limit, `Su2Mass.Rate),
   (`XuGap.Su2Construction.partition_increasing, `Su2Mass.Monotone),
-  (`XuGap.Su2Construction.partition_difference, `Su2Mass.Monotone)]
+  (`XuGap.Su2Construction.partition_difference, `Su2Mass.Monotone),
+  (`XuGap.Su2Construction.endpoint_construction, `Su2Construction.Endpoint),
+  (`XuGap.Su2Construction.Block.proveHaarBlock, `Su2Block.Proof),
+  (`XuGap.Su2Construction.Block.proveAverageLaw, `Su2Block.Proof),
+  (`XuGap.Su2Construction.Block.proveMajoranaBlock, `Su2Block.Proof),
+  (`XuGap.Su2Construction.Block.proveImageLaw, `Su2Block.Proof),
+  (`XuGap.Su2Construction.Block.coordinates_haar, `Su2Block.Haar),
+  (`XuGap.Su2Construction.Block.haar_formula, `Su2Block.Haar),
+  (`XuGap.Su2Construction.Block.all_fibers, `Su2Block.Fiber),
+  (`XuGap.Su2Construction.Block.rebuild_solved, `Su2Block.Fiber),
+  (`XuGap.Su2Construction.Block.gaussian_contract, `Su2Block.Gaussian),
+  (`XuGap.Su2Construction.Block.gaussian_wick, `Su2Block.Centered),
+  (`XuGap.Su2Construction.Block.noise_berezin, `Su2Block.Noise),
+  (`XuGap.Su2Construction.Block.kernel_identity, `Su2Block.Noise),
+  (`XuGap.Su2Construction.Block.translation, `Su2Block.Translation),
+  (`XuGap.Su2Construction.Block.average_orthogonal, `Su2Block.Coisometry),
+  (`XuGap.Su2Construction.Block.average_charge, `Su2Block.Coisometry),
+  (`XuGap.Su2Construction.Block.mean_gauge, `Su2Block.Gauge),
+  (`XuGap.Su2Construction.Block.block_density, `Su2Block.Push),
+  (`XuGap.Su2Construction.Block.block_total, `Su2Block.Push),
+  (`XuGap.Su2Construction.Block.retained, `Su2Block.Push),
+  (`XuGap.Su2Construction.Block.image_read, `Su2Block.Physical),
+  (`XuGap.Su2Construction.Block.image_partition, `Su2Block.Physical),
+  (`XuGap.Su2Construction.Block.image_sources, `Su2Block.Physical),
+  (`XuGap.Su2Construction.Block.image_measured, `Su2Block.Physical),
+  (`XuGap.Su2Construction.Block.saturated_image, `Su2Block.Detection),
+  (`XuGap.Su2Construction.proveBlockingLaw, `Su2Construction.Blocking)]
 def allowed := [``propext, ``Classical.choice, ``Quot.sound]
 def coreTops := [`Init, `Std, `Lean]
 def libraryTops := [`Mathlib, `Batteries, `Aesop, `Qq, `ProofWidgets, `ImportGraph, `LeanSearchClient, `Plausible, `Cli]
@@ -356,10 +414,10 @@ def main (args : List String) : IO UInt32 := do
   -- The original regulator and the other upstream modules are hash-pinned.
   for (n, _) in (← closure s.info [statement]).toList do
     let some m := s.origin[n]? | refuse s!"no origin of {n}"
-    if (m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
+    if (m.getRoot == `Su2Block || m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
       refuse s!"statement depends on proof module {m} through {n}"
   let some root := s.info[statement]? | refuse "no statement"
-  unless s.origin[statement]? == some `Su2Construction.EndpointStatement &&
+  unless s.origin[statement]? == some `Su2Construction.BlockingStatement &&
       (root matches .defnInfo _) && root.levelParams.isEmpty && root.type == mkSort .zero do
     refuse s!"bad statement {statement}"
   unless s.origin[theoremName]? == some entry do refuse "wrong theorem module"

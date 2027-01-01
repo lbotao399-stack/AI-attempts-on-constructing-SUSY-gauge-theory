@@ -20,13 +20,14 @@ PINS = {
     COVERAGE / "coverage.py": "ed17294952f33941f3defd613e2296071bca000aa7b8416ffecebe190e9a29b3",
     COVERAGE / "CLAUSES.tsv": "d5f865d2737236a3b11e0ef16d42338e9c84b3342eea2064428141246638dbff",
     COVERAGE / "witnesses.tsv": "44d85fd2a0b1f687221a118f7c388e7d747d7aeac2d69951fe9ba7c3a5c32c6a",
-    HERE / "scope.tsv": "19a5660ed396cbd68ed50621b3470f718bd68e830a3282d61c248ce0502cd330",
-    HERE / "verify.py": "ce047d2f48412d946fa8b057c165f37c1333fae17ccf04f106ecc7039f75cc3d",
-    HERE / "receipt.txt": "5d0c84349172f304d03fe5ea94eee4d3960df206699aef31eba547ec2be6d36e",
+    HERE / "scope.tsv": "6eba0891a781c7191091cd27925e2b2bab092adbe0ab9d1fa7abde426381a57e",
+    HERE / "verify.py": "92c8981d49753709beda6e4380e6d999597a1fbc6fd562c9f2e482164304fae0",
+    HERE / "receipt.txt": "cbcbb89849a97e796f4878b0cfe86ec212350bc189eb6425c5c5ff4c9591dab3",
 }
 # Only the following suppliers and scope assignments have been inspected.
 # No declaration discovery, file count or imported result can promote a gate.
 CONNECTED = {
+    "C05": ("proveBlockingLaw",),
     "C08": ("proveMassEndpoint",),
     "B06": ("proveRadiusLaw", "proveBoxLaw", "proveDressLaw"),
     "A01": ("provePrescription",),
@@ -100,6 +101,7 @@ def scope(clauses):
     proof += "\n" + (HERE / "Su2Construction/Spatial.lean").read_text()
     proof += "\n" + (HERE / "Su2Construction/Thermodynamic.lean").read_text()
     proof += "\n" + (HERE / "Su2Mass/Proof.lean").read_text()
+    proof += "\n" + (HERE / "Su2Construction/Blocking.lean").read_text()
     require(not (CONNECTED.keys() & COMPONENTS.keys()), "ambiguous scope")
     reviewed = {**CONNECTED, **COMPONENTS}
     replay = (HERE / "Replay.lean").read_text()
@@ -134,6 +136,13 @@ def scope(clauses):
                  "variation", "stage_limit", "polynomial_rate", "mass_endpoint", "coefficient_array",
                  "array_limit", "saturated_endpoint", "residual_endpoint", "polynomial_endpoint"):
         require(f"`XuGap.Su2Construction.{name}," in replay, name)
+    for name in ("proveHaarBlock", "proveAverageLaw", "proveMajoranaBlock", "proveImageLaw",
+                 "coordinates_haar", "haar_formula", "all_fibers", "rebuild_solved",
+                 "gaussian_contract", "gaussian_wick", "noise_berezin", "kernel_identity",
+                 "translation", "average_orthogonal", "average_charge", "mean_gauge",
+                 "block_density", "block_total", "retained", "image_read", "image_partition",
+                 "image_sources", "image_measured", "saturated_image"):
+        require(f"`XuGap.Su2Construction.Block.{name}," in replay, name)
     return mapped
 
 
@@ -168,8 +177,8 @@ def audit():
     receipt = (HERE / "receipt.txt").read_text()
     digest = hashlib.sha256((HERE / "sources.json").read_bytes()).hexdigest()
     require(receipt.rstrip().endswith("source lock " + digest), "wrong replayed sources")
-    require("the kernel accepts XuGap.Su2Construction.endpoint_construction : "
-            "XuGap.Su2Construction.EndpointConstruction" in receipt, "no replay")
+    require("the kernel accepts XuGap.Su2Construction.blocking_construction : "
+            "XuGap.Su2Construction.BlockingConstruction" in receipt, "no replay")
     w, clauses, checked = population()
     _, baseline = calculate(w, clauses, checked, set(), set())
     require(baseline == Fraction(53, 24), "baseline")

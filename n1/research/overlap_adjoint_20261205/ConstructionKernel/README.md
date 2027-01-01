@@ -17,9 +17,10 @@ the [dressed algebra](Su2Construction/DressStatement.lean), the [uniform bounds]
 the [joint expansion](Su2Construction/SpatialStatement.lean), the [fixed-period laws](Su2Thermal/Statement.lean),
 the [rectangular theorem](Su2Construction/ThermalStatement.lean), the [limiting laws](Su2Spatial/Statement.lean),
 the [iterated limit](Su2Construction/ThermodynamicStatement.lean), the [mass endpoint](Su2Mass/Statement.lean),
-the [combined statement](Su2Construction/EndpointStatement.lean), its [joint proof](Su2Construction/Endpoint.lean)
+the [exact block](Su2Block/Statement.lean),
+the [combined statement](Su2Construction/BlockingStatement.lean), its [joint proof](Su2Construction/Blocking.lean)
 and the [clause mapping](scope.tsv) together. The conclusion
-`XuGap.Su2Construction.endpoint_construction : EndpointConstruction` takes no inputs.
+`XuGap.Su2Construction.blocking_construction : BlockingConstruction` takes no inputs.
 Its original finite part applies at **every** fixed even equal-sided lattice,
 spacing $a>0$, $\beta\geq 0$ and real $m\geq 0$. Its massless and residual
 specializations have exactly the same definitions of the links, slots and sources.
@@ -283,6 +284,31 @@ The trajectory changes no physical row or normalizing convention.
 This comparison supplies neither convergence from one spacing to another
 nor a prescription for the interacting renormalized mass.
 
+### One exact blocking step
+
+[C05](../uv20_exact_blocking.md) starts at period $3N$ and spacing $a$,
+ends at period $N$ and spacing $3a$, and preserves the side length.
+[The change of Haar coordinates](Su2Block/Haar.lean) solves the last
+of each triple of positive links. The inverse is continuous on the
+whole product of coarse links and 320 free links per cell. The four
+[spin signs](Su2Block/Seam.lean) multiply along the same ordered paths.
+
+[Tree transport](Su2Block/GaugeTree.lean) on the 81 sites per cell gives
+the real coisometry $Q$ with the original charge and chirality. The mean
+$Q/\sqrt{3}$ has the [physical arithmetic-average factor](Su2Block/Mean.lean).
+In the ordered plus convention, precision $sC$ has Pfaffian $s^{6N^4}$
+for $s>0$. At $s=3$ the normalized covariance is $-C^{-1}/3$.
+[Translation in the mixed exterior algebra](Su2Block/Translation.lean)
+and [integration of the centered variables](Su2Block/Noise.lean)
+hold with arbitrary odd or even spectators.
+
+The [unnormalized image](Su2Block/Physical.lean) is a bounded Borel
+functional on every exterior degree. At each coarse field it integrates
+the original action and ordered coefficients over the actual fiber.
+Its total returns all the original tests, including arbitrary fine
+Borel events and [saturated readings](Su2Block/Detection.lean).
+This step supplies no uniform bound on an iteration of physical images.
+
 ## Independent research metric
 
 [The 103 gates](../../overlap_construction_lean_coverage_20261230/GATES.md)
@@ -300,7 +326,7 @@ This diagnostic leaves all scientific assessments and grades unchanged.
 | 20 | All 103 leaves in one unconditional physical theorem with the same history and a fresh kernel replay. No partial award. |
 
 A route alternative fills the common obligation only once. In A05 the direct proof
-settles the choice in clause 1 through clause 2. The 78 covered clause slots include
+settles the choice in clause 1 through clause 2. The 80 covered clause slots include
 that alternative, not a separate proof about the native regulator. A06 proves both
 finite-matrix sufficiency and removal of the auxiliary polynomial.
 A09 has clause components only. Clause 2 already had a component in the
@@ -322,11 +348,11 @@ Their kernel closures have not all been rebuilt here.
 
 $$
 \frac{265}{12}\frac1{10}=\frac{53}{24},\qquad
-\frac{79}{24}+\frac{21}{5}+\frac{28}{5}+0=\frac{1571}{120}.
+\frac{403}{120}+\frac{9}{2}+6+0=\frac{1663}{120}.
 $$
 
-[Current table](score.tsv) · thirteen gates A01–A08, B01, B04–B06 and C08 of combined weight 14.
-The joint replay covers these thirteen and the stated A09, B03 and B07 components. The full-theory award remains zero.
+[Current table](score.tsv) · fourteen gates A01–A08, B01, B04–B06, C05 and C08 of combined weight 15.
+The joint replay covers these fourteen and the stated A09, B03 and B07 components. The full-theory award remains zero.
 
 ## Reproduction
 
@@ -342,11 +368,11 @@ python3 -I -B -W error score.py --check
 python3 -I -B -W error tests.py
 ```
 
-[Verification log](receipt.txt). The full command rebuilt 560 project modules
+[Verification log](receipt.txt). The full command rebuilt 596 project modules
 with `--trust=0` in an empty directory. It rebuilt the local definitions and
 statement separately and matched their objects byte for byte. [Replay](Replay.lean)
 read the objects as data, checked the root type and the use of each supplier, and
-sent 54,207 constants from 4,426 modules through an empty kernel environment.
+sent 54,556 constants from 4,462 modules through an empty kernel environment.
 Only `propext`, `Classical.choice` and `Quot.sound` occurred. This is a second run
 of the Lean kernel, using the method of the [existing verifier](../../gap_of_theory_20261227/Replay.lean).
 It is not a second kernel implementation. The short score command checks the

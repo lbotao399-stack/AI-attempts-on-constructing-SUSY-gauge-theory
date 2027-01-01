@@ -36,13 +36,16 @@ rejects(calculate, weights, clauses, {**baseline, "B06": {1, 3}}, complete, comp
 if "B07" in complete or reviewed["B07"] != {1, 3, 4}:
     raise RuntimeError("limit of the negative part gives no positivity")
 rejects(calculate, weights, clauses, baseline, complete, complete | {"B07"})
+if "C05" not in complete or reviewed["C05"] != {1, 2, 3}:
+    raise RuntimeError("one-step blocking")
+rejects(calculate, weights, clauses, {**baseline, "C05": {1, 2}}, complete, complete)
 if "C08" not in complete or reviewed["C08"] != {1, 2, 3}:
     raise RuntimeError("auxiliary mass endpoint")
 rejects(calculate, weights, clauses, {**baseline, "C08": {1, 3}}, complete, complete)
 if "A09" in complete or "A09" not in score["COMPONENTS"]:
     raise RuntimeError("missing nonzero-flux comparison")
 rejects(calculate, weights, clauses, baseline, complete, complete | {"A09"})
-if calculate(weights, clauses, baseline, complete, complete)[1] != Fraction(1571, 120):
+if calculate(weights, clauses, baseline, complete, complete)[1] != Fraction(1663, 120):
     raise RuntimeError("finite scope")
 rejects(calculate, weights, clauses, baseline, empty, {"A01"})
 rejects(calculate, weights, clauses, baseline, complete, {"E15.2"})
@@ -56,4 +59,4 @@ with tempfile.TemporaryDirectory() as temp:
     rejects(verify["checked"], fake, verify["LOCK"])
     fake.write_bytes((HERE / "Replay.lean").read_bytes() + b" ")
     rejects(verify["checked"], fake, verify["REPLAY"])
-print("PASS baseline, connected scope, all-gates ceiling, ten invalid scope cases and two modified inputs")
+print("PASS baseline, connected scope, all-gates ceiling, eleven invalid scope cases and two modified inputs")

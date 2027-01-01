@@ -17,7 +17,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 PROJECT = HERE.parents[1] / "mass_gap_formal_20261227"
-ENTRY = "Su2Construction.Endpoint"
+ENTRY = "Su2Construction.Blocking"
 APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Construction.Hits", "Su2Construction.CollarTerms", "Su2Construction.HaarStatement",
          "Su2Construction.Range", "Su2Construction.LocalStatement",
@@ -58,12 +58,44 @@ APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Mass.Data",
          "Su2Mass.Scale",
          "Su2Mass.Statement",
-         "Su2Construction.EndpointStatement")
-LOCK = "e691d9ccf3751ffe8bb30b45222815babf2f890cca19f9c6a417f5737b9fcead"
-REPLAY = "1dc7a765b68451fbc9d2a932af4576a469f91ab1097395afaaee7dcb3515edcf"
+         "Su2Construction.EndpointStatement",
+         "Su2Construction.Normalization",
+         "Su2Construction.TestProducts",
+         "Su2Block.Cells",
+         "Su2Construction.WordLift",
+         "Su2Construction.TestNorm",
+         "Su2Construction.TestSeparation",
+         "Su2Block.Free",
+         "Su2Construction.TestIntegrable",
+         "Su2Block.Separate",
+         "Su2Block.Fiber",
+         "Su2Block.Haar",
+         "Su2Block.Borel",
+         "Su2Block.Collapse",
+         "Su2Block.Observable",
+         "Su2Block.Tree",
+         "Su2Block.Coisometry",
+         "Su2Block.Internal",
+         "Su2Block.Entries",
+         "Su2Block.Mean",
+         "Su2Block.GaugeTree",
+         "Su2Block.Precision",
+         "Su2Block.Centered",
+         "Su2Block.Normal",
+         "Su2Block.Mixed",
+         "Su2Block.Operators",
+         "Su2Block.Original",
+         "Su2Block.Density",
+         "Su2Block.Push",
+         "Su2Block.Events",
+         "Su2Block.Physical",
+         "Su2Block.Statement",
+         "Su2Construction.BlockingStatement")
+LOCK = "a3c9f339620ec794a6d5c627aece9831e5b43442da3c4a7e4cdb7e5877a372ff"
+REPLAY = "6d94fdba5f3fd92c1f6dcd6ec4f23f1fc27849cefcfad58f73588d1f2923b9d5"
 MANIFEST = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
-TARGET = "XuGap.Su2Construction.endpoint_construction"
-GOAL = "XuGap.Su2Construction.EndpointConstruction"
+TARGET = "XuGap.Su2Construction.blocking_construction"
+GOAL = "XuGap.Su2Construction.BlockingConstruction"
 PROHIBITED = re.compile(r"\b(sorry|admit|sorryAx|axiom|unsafe|partial|opaque|native_decide|ofReduceBool|"
                         r"ofReduceNat|reduceBool|reduceNat|extern|implemented_by|initialize|debug|run_tac|"
                         r"run_cmd|run_meta|elab|macro|macro_rules|elab_rules)\b")
@@ -121,7 +153,7 @@ def dependencies(directory, lean):
         require(command(["git", "rev-parse", "HEAD"], pkg) == p["rev"], f"wrong dependency {pkg}")
         lib = (pkg / ".lake/build/lib/lean").resolve()
         if lib.is_dir():
-            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "Su2Spatial", "Su2Mass", "SeaRoots"):
+            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "Su2Spatial", "Su2Mass", "Su2Block", "SeaRoots"):
                 require(not (lib / top).exists() and not (lib / (top + ".olean")).exists(),
                         f"project objects in {lib}")
             libs.append(lib)
@@ -171,7 +203,7 @@ def compile_graph(lean, libs, stage, texts, graph, jobs):
                     apart[name] = data
                 order.done(name)
                 count += 1
-                if count % 30 == 0 or name.startswith(("Su2Mass.", "Su2Spatial.", "Su2Construction.", "Su2Thermal.")):
+                if count % 30 == 0 or name.startswith(("Su2Block.", "Su2Mass.", "Su2Spatial.", "Su2Construction.", "Su2Thermal.")):
                     print(f"[{count}/{len(graph)}] {name}", flush=True)
     return apart
 
@@ -196,7 +228,11 @@ def verify(directory, lean, jobs):
             obj = Path(*name.split(".")).with_suffix(".olean")
             (apart / obj).parent.mkdir(parents=True, exist_ok=True)
             (apart / obj).symlink_to(stage / obj)
-        for name in APART:
+        # A new statement can expose a transitive dependency of an older
+        # statement. Use the whole graph, including the symlinked modules.
+        for name in TopologicalSorter(graph).static_order():
+            if name not in APART:
+                continue
             second = compile_one(name, texts[name], apart, binary, [apart, *libs])
             require(second == copies[name], f"second compilation disagrees for {name}")
         print("Independent statement compilation agrees byte for byte.", flush=True)
