@@ -290,3 +290,35 @@ Chronological append-only verbatim record of all inline PDF annotations and auth
 - **Verbatim user comment:**
   > prove it in chat and add a line to explain it. (psi=e^{ipx}?)
 - **Resolution:** Proved the identity explicitly in chat (including the $L^2((\mathbb{Z}/n)^4)$ adjoint $T_\mu^\dagger$ and cancellation between $\mathrm{e}^{-\mathrm{i}n p_\mu}=-1$ and the antiperiodic seam factor $\epsilon_\mu(n-1)=-1$ for $p_\mu\in\frac{2\pi}{n}(\mathbb{Z}+\frac{1}{2})$) and added an explicit explanation in `Fermion doubling.` ([`chapters/sec02.tex`](chapters/sec02.tex)) showing $(T_\mu^\dagger\psi)(x)=\epsilon_\mu(x-\hat\mu)(\operatorname{Ad}U_{x-\hat\mu,\mu})^{-1}\psi(x-\hat\mu)$, $T_\mu\psi_p=\mathrm{e}^{\mathrm{i}p_\mu}\psi_p$, $T_\mu^\dagger\psi_p=\mathrm{e}^{-\mathrm{i}p_\mu}\psi_p$, and $s_\mu\psi_p=\frac{1}{2}(\mathrm{e}^{\mathrm{i}p_\mu}-\mathrm{e}^{-\mathrm{i}p_\mu})\psi_p=\mathrm{i}\sin p_\mu\,\psi_p$ on $\psi_p(x)=\mathrm{e}^{\mathrm{i}p\cdot x}$.
+
+---
+
+## Round 8 — `2026-12-31 20:26 PST`
+
+**Location:** Section 2.2 (`The gluino on the lattice`, paragraphs `Fermion doubling.` and `The overlap operator.`), Page 13 (`2` inline comments + permanent companion micro-PDF architecture across repositories)
+
+### Comment 8.1 — Motivation for turning from Wilson–Majorana mass tuning to overlap fermions
+- **Selected excerpt:**
+  ```text
+  n such a formulation a mass counterterm has to be tuned [3]
+  ```
+- **Verbatim user comment:**
+  > , we have tried on this routine to build, but the mass tuning problem is hard to solve. Then we turn to the overlap fermion method, which is also the routine the openai Nov SU5 routine
+- **Resolution:** Added an explicit sentence at the end of `Fermion doubling.` ([`chapters/sec02.tex`](chapters/sec02.tex)) noting that we initially pursued the Wilson–Majorana mass-tuning route, where controlling the additive mass counterterm nonperturbatively across all RG scales alongside potential Pfaffian sign changes proved formidable, and therefore turned to Neuberger's overlap-fermion formulation (`\cite{neuberger}`), the same exact-chiral route adopted in the chiral $\operatorname{SU}(5)$ construction of `\cite{nov}`.
+
+### Comment 8.2 — Ginsparg–Wilson cell-averaging explanation + Companion Micro-PDFs (`附文章` / `companions/*.pdf`) architecture
+- **Selected excerpt:**
+  ```text
+  Ginsparg and Wilson [8] asked what remains of chiral symmetry if a chiral fermion is averaged over cells
+  ```
+- **Verbatim user comment:**
+  > 这一段chat里面给我讲讲。你这个averaged over cells思想有趣但我没懂
+  > 我觉得这样：
+  > 有些我让你chat里面讲的，我们维护一个主文章的解读---附文章。附文章文字字体等相同，但是可以是多个小pdf。我刚刚说的p的推导就可以放在里面，也别爆炸，就正常复杂度。且和主文章有明显链接位置关系即可。
+  > 这件事（要设置附文章，即多个微小独立附录）记录在github的知识库、weitingskill等等，这很好用。并且我们几乎就是这么干的
+- **Resolution:**
+  1. Explained Ginsparg–Wilson block-cell Gaussian averaging ($D_{\mathrm{ov}}^{-1} = \Pi D_{\mathrm{cont}}^{-1}\Pi^\dagger + \frac{a}{2}\mathbf{1}$, $[\gamma_5,\Pi]=0 \implies \{\gamma_5,D_{\mathrm{ov}}^{-1}\} = a\gamma_5 \iff \gamma_5 D + D\gamma_5 = 2 D\gamma_5 D$) step-by-step in chat and added a concise summary in `The overlap operator.` ([`chapters/sec02.tex`](chapters/sec02.tex)).
+  2. Created [`companions/`](companions/README.md) in the exact locked `11pt` `Latin Modern` / `A4` `25 mm` / gray-frame layout with explicit bidirectional location links between [`main.pdf`](main.pdf) (`\repo{...}{Companion Note C01/C02}`) and the micro-PDFs:
+     - [`companions/01-antiperiodic-fourier-modes.pdf`](companions/01-antiperiodic-fourier-modes.pdf) (`C01`: antiperiodic plane waves $\psi_p(x)=\mathrm{e}^{\mathrm{i}p\cdot x}$, seam cancellation, and the 15 doublers);
+     - [`companions/02-ginsparg-wilson-cell-averaging.pdf`](companions/02-ginsparg-wilson-cell-averaging.pdf) (`C02`: Gaussian cell-averaging RG derivation of $\gamma_5 D + D\gamma_5 = 2 D\gamma_5 D$, Neuberger's overlap operator, and Lüscher's exact lattice chiral symmetry).
+  3. Recorded the **Companion Micro-Supplements (`附文章` / bidirectionally linked standalone micro-PDFs `companions/*.pdf`)** workflow permanently in [`lbotao399-stack/research-writing-skills`](https://github.com/lbotao399-stack/research-writing-skills), [`lbotao399-stack/my-knowledge`](https://github.com/lbotao399-stack/my-knowledge), and local global rules (`~/.gemini/GEMINI.md` and `write-article/SKILL.md`).

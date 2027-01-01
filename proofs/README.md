@@ -11,7 +11,7 @@ A statement without an entry is proved in the article itself.
 
 | Statement | Complete proof |
 |---|---|
-| Proposition 2.3 (The adjoint representation) | [`Paper.step01`](../formal/overlay/Paper/Step01.lean) |
+| Proposition 2.3 (The adjoint representation) | [`Paper.step01`](../formal/overlay/Paper/Step01.lean); [Companion Note C01](../paper/flagship/companions/01-antiperiodic-fourier-modes.pdf); [Companion Note C02](../paper/flagship/companions/02-ginsparg-wilson-cell-averaging.pdf) |
 | Proposition 2.6 (Locality) | [`Paper.step02`](../formal/overlay/Paper/Step02.lean) |
 | Proposition 2.8 (Axial identity) | [`Paper.step04`](../formal/overlay/Paper/Step04.lean) |
 | Lemma 2.10 | [`YM.CF.Index.Section.clutch_turn`](../formal/overlay/YM/CF/Index/Clutch.lean) |

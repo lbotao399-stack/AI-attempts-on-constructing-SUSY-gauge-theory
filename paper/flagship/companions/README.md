@@ -1,0 +1,8 @@
+# Companion Micro-Notes to the Flagship Article (`paper/flagship/companions/`)
+
+Focused, standalone pedagogical companion notes (`2–3` pages each, compiled in the same `11pt` `Latin Modern` / `A4` `25 mm` / gray-frame layout as [`../main.pdf`](../main.pdf)) explaining local derivations and physical mechanisms without bloating the main manuscript. Each note opens with an explicit section/equation anchor pointing back to [`../main.pdf`](../main.pdf), and [`../chapters/`](../chapters/) links directly to each note at its point of use.
+
+| ID | Standalone PDF & TeX source | Main-article anchor (`../main.pdf`) | Topic |
+|---|---|---|---|
+| **C01** | [`01-antiperiodic-fourier-modes.pdf`](01-antiperiodic-fourier-modes.pdf) · [`.tex`](01-antiperiodic-fourier-modes.tex) | Section 2.2 (*The gluino on the lattice* — *Fermion doubling*), Eqs. `(2.13)`–`(2.14)`, p. 13 | Antiperiodic plane waves $\psi_p(x)=\mathrm{e}^{\mathrm{i}p\cdot x}$ on $(\mathbb{Z}/n)^4$, seam-sign cancellation $\mathrm{e}^{-\mathrm{i}n p_\mu}=-1=\epsilon_\mu(n-1)$, momentum-space action of $s_\mu$ and $u_\mu$, and the 15 Brillouin-zone doublers. |
+| **C02** | [`02-ginsparg-wilson-cell-averaging.pdf`](02-ginsparg-wilson-cell-averaging.pdf) · [`.tex`](02-ginsparg-wilson-cell-averaging.tex) | Section 2.2 (*The gluino on the lattice* — *The overlap operator*), Eqs. `(2.15)`–`(2.16)`, pp. 13–14 | Ginsparg–Wilson block-cell Gaussian averaging of a continuum chiral fermion, why $\{\gamma_5, D_{\mathrm{ov}}^{-1}(x,x')\}=0$ holds at $x\neq x'$ while a contact term $a\gamma_5\delta_{x,x'}$ produces $\gamma_5 D + D\gamma_5 = 2 D\gamma_5 D$, Neuberger's overlap operator, and Lüscher's modified chiral symmetry. |

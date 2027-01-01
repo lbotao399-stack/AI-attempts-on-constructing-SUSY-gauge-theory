@@ -259,3 +259,28 @@ prove it in chat and add a line to explain it. (psi=e^{ipx}?)
 Status / Action Summary:
 Addressed: proved the Fourier-mode identity in chat (including the antiperiodic seam cancellation e^{-i n p_\mu} = -1 = \epsilon_\mu(n-1) for p_\mu \in \frac{2\pi}{n}(\mathbb Z + \frac{1}{2})) and added an explicit explanation in "Fermion doubling." (sec02.tex) showing T_\mu \psi_p = e^{i p_\mu}\psi_p, T_\mu^\dagger \psi_p = e^{-i p_\mu}\psi_p, and s_\mu \psi_p = \frac{1}{2}(e^{i p_\mu} - e^{-i p_\mu})\psi_p = i\sin p_\mu\,\psi_p on \psi_p(x) = e^{i p\cdot x}.
 ================================================================================
+
+================================================================================
+[2026-12-31 20:26 PST]
+File: paper/flagship/main.pdf
+Location: Section 2.2 ("The gluino on the lattice"), Page 13 (2 inline comments + permanent companion micro-PDF architecture)
+
+Comment 8.1 — Location: End of "Fermion doubling."
+Selected Excerpt:
+n such a formulation a mass counterterm has to be tuned [3]
+Verbatim User Comment:
+, we have tried on this routine to build, but the mass tuning problem is hard to solve. Then we turn to the overlap fermion method, which is also the routine the openai Nov SU5 routine
+Status / Action Summary:
+Addressed: added an explicit sentence at the end of "Fermion doubling." noting our initial exploration of the Wilson-Majorana mass-tuning route, why nonperturbative multi-scale mass tuning alongside potential Pfaffian sign changes proved formidable, and why we turned to Neuberger's overlap-fermion formulation (the same exact-chiral route adopted in the November 2026 chiral SU(5) construction [nov]).
+
+Comment 8.2 — Location: Opening of "The overlap operator." + permanent Companion Micro-PDFs architecture
+Selected Excerpt:
+Ginsparg and Wilson [8] asked what remains of chiral symmetry if a chiral fermion is averaged over cells
+Verbatim User Comment:
+这一段chat里面给我讲讲。你这个averaged over cells思想有趣但我没懂
+我觉得这样：
+有些我让你chat里面讲的，我们维护一个主文章的解读---附文章。附文章文字字体等相同，但是可以是多个小pdf。我刚刚说的p的推导就可以放在里面，也别爆炸，就正常复杂度。且和主文章有明显链接位置关系即可。
+这件事（要设置附文章，即多个微小独立附录）记录在github的知识库、weitingskill等等，这很好用。并且我们几乎就是这么干的
+Status / Action Summary:
+Addressed: explained Ginsparg-Wilson cell averaging in chat and in sec02.tex, built paper/flagship/companions/{01-antiperiodic-fourier-modes.pdf, 02-ginsparg-wilson-cell-averaging.pdf} (same locked Latin Modern 11pt / A4 25mm / gray-frame typography with bidirectional section/equation anchors to main.pdf), regenerated proofs/README.md, and recorded the Companion Micro-Supplements (companions/*.pdf) architecture permanently in lbotao399-stack/research-writing-skills, lbotao399-stack/my-knowledge, and ~/.gemini/GEMINI.md.
+================================================================================
