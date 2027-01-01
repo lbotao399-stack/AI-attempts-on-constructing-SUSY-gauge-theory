@@ -1,0 +1,736 @@
+{
+  "LevelFlow.Aligned.adjoin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Aligned.back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Aligned.reference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Aligned.travel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Aligned.up": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Chart.continue_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Chart.correct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Chart.filtered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Chart.identify": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Chart.native": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Chart.recognize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Chart.turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Five.cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Five.inverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Five.matrix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Five.position": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Five.profile": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Five.small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Five.success": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Five.whole_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Layer.aligned.inverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Layer.aligned.step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Layer.filtration": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Reference.rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Start.E_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Start.E_supported": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Start.E_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Start.absent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Start.anchor_independent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Start.e_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Start.each": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Start.insert_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Start.insert_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Start.pure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Start.solve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Start.unique": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Supplied.equiv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Supplied.exterior": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Supported.back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Supported.reference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Supported.scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.Supported.up": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.anchor_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.anchor_single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.anchor_small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.anchor_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.any_degree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.any_supported": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.applied": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.at_field": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.at_least": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.at_most": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.backward_forward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.baseline": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.below": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.below_top": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.by_span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.cancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.conversion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.count_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.count_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.delayed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.earlier": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.emit_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.emit_degree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.emit_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.empty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.exact_span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.fee_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.field_lt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.filtered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.fixed_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.forward_backward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.forward_supported": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.forward_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.from_menu": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.homogeneous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.inc": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.inv_append": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.inv_cons": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.inv_supported": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.left_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.local_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.main_regular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.main_spin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.mass_delta": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.mass_diag": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.multi_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.native_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.on_axis": [
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.one_site": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.order_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.order_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.order_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.original_direction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.outside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.part_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.path_append": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.path_cons": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.path_supported": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.physical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.pivot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.position_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.pure_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.quarter_val": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.read_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.recording": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.recover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.recover'": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.reflected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.released": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.rest_spin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.restore": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.restrict": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.return_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.roster_pure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.same": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.same_start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.same_start_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.sector": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.self_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.spin_edge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.stretch_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.strip_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.strip_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.stripped_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.to_menu": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.top_node": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.top_unique": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.total_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.triangular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.true_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.undo_inj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.units_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.units_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LevelFlow.vanished": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
