@@ -1,0 +1,15 @@
+Step05ActualNativeGaugeCompletionEnergyReceiver432.lean:31:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopNativeGaugeCompletionEnergyReceiver432`:
+  [DecidableEq I]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Step05ActualNativeGaugeCompletionEnergyReceiver432.lean:32:30: warning: Variable name `hK` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.rawTopNativeGaugeCompletionEnergyReceiver432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

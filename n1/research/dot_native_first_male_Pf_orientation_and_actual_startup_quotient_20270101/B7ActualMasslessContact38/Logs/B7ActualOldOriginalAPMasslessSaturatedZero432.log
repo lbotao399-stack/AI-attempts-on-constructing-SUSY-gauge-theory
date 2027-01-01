@@ -1,0 +1,11 @@
+src/B7ActualOldOriginalAPMasslessSaturatedZero432.lean:15:41: warning: Variable name `hm` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'B7ActualOldOriginalObsGauge.actual_A_four_kernel_twoWord_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_four_kernel_twoWord_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

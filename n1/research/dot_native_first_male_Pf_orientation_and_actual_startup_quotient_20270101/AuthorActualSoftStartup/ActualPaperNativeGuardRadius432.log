@@ -1,0 +1,4 @@
+'Paper.actualPaperNativeChordZero432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperGuardGroupRadius432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperSquareReverse432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeGuardRadius432' depends on axioms: [propext, Classical.choice, Quot.sound]
