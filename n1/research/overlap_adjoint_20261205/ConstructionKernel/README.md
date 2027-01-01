@@ -14,9 +14,10 @@ the [test norm](Su2Construction/TestStatement.lean), the [time reflection](Su2Co
 the [contact product](Su2Construction/ChartStatement.lean), the [smearing laws](Su2Construction/SmearStatement.lean),
 the [temporal statement](Su2Construction/TemporalStatement.lean), the [common boxes](Su2Construction/BoxStatement.lean),
 the [dressed algebra](Su2Construction/DressStatement.lean), the [uniform bounds](Su2Construction/RadiusStatement.lean),
-the [combined statement](Su2Construction/SpatialStatement.lean), its [joint proof](Su2Construction/Spatial.lean)
+the [joint expansion](Su2Construction/SpatialStatement.lean), the [fixed-period laws](Su2Thermal/Statement.lean),
+the [combined statement](Su2Construction/ThermalStatement.lean), its [joint proof](Su2Construction/Thermal.lean)
 and the [clause mapping](scope.tsv) together. The conclusion
-`XuGap.Su2Construction.spatial_construction : SpatialConstruction` takes no inputs.
+`XuGap.Su2Construction.thermal_construction : ThermalConstruction` takes no inputs.
 It supplies the following results at **every** fixed even equal-sided lattice,
 spacing $a>0$, $\beta\geq 0$ and real $m\geq 0$. Its massless and residual
 specializations have exactly the same definitions of the links, slots and sources.
@@ -172,8 +173,35 @@ the reflected square and the change in its negative part.
 
 This implements the joint expansion off all four cuts allowed in
 [the spin prescription, §3](../overlap_spin_regulator_dec25.md).
-A separate rectangular comparison at fixed thermal period remains to be
-checked. Neither comparison would imply equality of different box expectations.
+### Fixed thermal period
+
+[The rectangular regulator](Su2Thermal/Regulator.lean) allows independent
+even periods $S,T\ge 2$ on $S^3\times T$. Its order has $12S^3T$ slots.
+The rectangular source estimates use positive mass. The [joint proof](Su2Construction/Thermal.lean)
+gives the identity of Haar laws, cutoffs, signed hops, Majorana matrices,
+Pfaffians, denominators and event-restricted integrals of **every** exterior
+polynomial at $S=T$, including the original residual trajectory. These
+identities hold at all real masses. They do not require a positive lower
+bound on a background Pfaffian.
+
+[The cylinder](Su2Thermal/Cover.lean) now restricts just the three spatial
+coordinates. At equal time periods and spatial periods above twice the
+radius, coinciding projections force equality of spatial lifts. The time
+lifts can still differ by any multiple of $T$. The product of their two
+winding signs agrees between boxes, which makes [the map](Su2Thermal/Bridge.lean)
+independent of the chosen lift and preserves [every contact](Su2Thermal/Contacts.lean).
+[Time translations and reflection](Su2Thermal/Shift.lean) cost no spatial
+radius even after an arbitrary finite time word. The same depth $L$ as above
+gives radius $R+1+2L$, before and after the reflected chart. The combined
+approximation statement uses that very polynomial for the exact comparison,
+the test norm and the normalized estimates. It makes no assertion of equality
+between expectations in different box measures or disappearance of the
+original reflection defect.
+
+Source paths are recorded at each adapted section. The finite spin and
+link identities retain the attribution to Hope7Happiness and Claude Opus 5.6
+given above. The common objects, including SU(2) and its Haar law, are
+[shared directly](Su2Thermal/Base.lean).
 
 The imported source definitions include [the original regulator](../../mass_gap_u01_finite_input_20261228/ActualFiniteSU2OverlapU01.lean)
 and [the finite laws](../../mass_gap_u02_finite_measure_20261228/FiniteMeasure.lean).
@@ -207,7 +235,7 @@ the route without using a Wilson tuning alternative.
 B03 uses only the prelimit parts of clauses 1, 3 and 4. B04 and B05
 use the Euclidean route. No Wilson alternative has been counted as a
 second proof.
-B06 receives component credit only for the joint expansion.
+B06 now includes both the joint expansion and fixed-period comparisons.
 The scope interpretation is the author's, subject to independent review.
 Neither filenames nor axiom counts supply scope.
 
@@ -218,11 +246,11 @@ Their kernel closures have not all been rebuilt here.
 
 $$
 \frac{265}{12}\frac1{10}=\frac{53}{24},\qquad
-\frac{187}{60}+\frac{18}{5}+\frac{24}{5}+0=\frac{691}{60}.
+\frac{187}{60}+\frac{39}{10}+\frac{26}{5}+0=\frac{733}{60}.
 $$
 
-[Current table](score.tsv) · eleven finite gates A01–A08, B01, B04 and B05 of combined weight 12.
-The joint replay covers these eleven and the stated A09, B03 and B06 components. The full-theory award remains zero.
+[Current table](score.tsv) · twelve finite gates A01–A08, B01 and B04–B06 of combined weight 13.
+The joint replay covers these twelve and the stated A09 and B03 components. The full-theory award remains zero.
 
 ## Reproduction
 
@@ -238,11 +266,11 @@ python3 -I -B -W error score.py --check
 python3 -I -B -W error tests.py
 ```
 
-[Verification log](receipt.txt). The full command rebuilt 447 project modules
+[Verification log](receipt.txt). The full command rebuilt 481 project modules
 with `--trust=0` in an empty directory. It rebuilt the local definitions and
 statement separately and matched their objects byte for byte. [Replay](Replay.lean)
 read the objects as data, checked the root type and the use of each supplier, and
-sent 52,421 constants from 4,309 modules through an empty kernel environment.
+sent 53,465 constants from 4,343 modules through an empty kernel environment.
 Only `propext`, `Classical.choice` and `Quot.sound` occurred. This is a second run
 of the Lean kernel, using the method of the [existing verifier](../../gap_of_theory_20261227/Replay.lean).
 It is not a second kernel implementation. The short score command checks the

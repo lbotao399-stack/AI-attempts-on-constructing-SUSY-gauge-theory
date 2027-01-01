@@ -154,15 +154,34 @@ def replay (newConstants : Std.HashMap Name ConstantInfo) (env : Kernel.Environm
 end Lean.KReplay
 open Lean System
 
-def theoremName := `XuGap.Su2Construction.spatial_construction
-def entry := `Su2Construction.Spatial
-def statement := `XuGap.Su2Construction.SpatialConstruction
+def theoremName := `XuGap.Su2Construction.thermal_construction
+def entry := `Su2Construction.Thermal
+def statement := `XuGap.Su2Construction.ThermalConstruction
 def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statement,
   `Su2Construction.Hits, `Su2Construction.CollarTerms, `Su2Construction.HaarStatement,
   `Su2Construction.Range, `Su2Construction.LocalStatement,
   `Su2Construction.CenterData, `Su2Construction.ProbeStatement, `Su2Construction.AxialStatement,
   `Su2Construction.TestData, `Su2Construction.TorusMove, `Su2Construction.TorusShift, `Su2Construction.TorusHaar, `Su2Construction.TorusMirror, `Su2Construction.TorusOperator, `Su2Construction.TorusReversal, `Su2Construction.AntiLift, `Su2Construction.MoveRow, `Su2Construction.MirrorRead, `Su2Construction.TimeData, `Su2Construction.WickData, `Su2Construction.DegreeData, `Su2Construction.InvariantData, `Su2Construction.SmearData, `Su2Construction.TestStatement, `Su2Construction.TimeStatement, `Su2Construction.ChartStatement, `Su2Construction.SmearStatement, `Su2Construction.TemporalStatement,
-  `Su2Construction.DressData, `Su2Construction.DressMap, `Su2Construction.BoxData, `Su2Construction.BoxStatement, `Su2Construction.DressStatement, `Su2Construction.RadiusStatement, `Su2Construction.SpatialStatement]
+  `Su2Construction.DressData, `Su2Construction.DressMap, `Su2Construction.BoxData, `Su2Construction.BoxStatement, `Su2Construction.DressStatement, `Su2Construction.RadiusStatement, `Su2Construction.SpatialStatement,
+  `Su2Thermal.Base,
+  `Su2Thermal.Regulator,
+  `Su2Thermal.Wilson,
+  `Su2Thermal.Orientation,
+  `Su2Thermal.Vacuum,
+  `Su2Thermal.Sources,
+  `Su2Thermal.Rotations,
+  `Su2Thermal.TestData,
+  `Su2Thermal.Moves,
+  `Su2Thermal.Symmetry,
+  `Su2Thermal.Transport,
+  `Su2Thermal.Time,
+  `Su2Thermal.Wick,
+  `Su2Thermal.Invariant,
+  `Su2Thermal.Smear,
+  `Su2Thermal.Dress,
+  `Su2Thermal.Cover,
+  `Su2Thermal.Statement,
+  `Su2Construction.ThermalStatement]
 def suppliers := [
   (`XuGap.Su2Construction.provePrescription, `Su2Construction.Finite),
   (`XuGap.Su2Construction.proveCompactGauge, `Su2Construction.Finite),
@@ -188,7 +207,25 @@ def suppliers := [
   (`XuGap.Su2Construction.temporal_construction, `Su2Construction.Temporal),
   (`XuGap.Su2Construction.proveBoxLaw, `Su2Construction.Spatial),
   (`XuGap.Su2Construction.proveDressLaw, `Su2Construction.Spatial),
-  (`XuGap.Su2Construction.proveRadiusLaw, `Su2Construction.Spatial)]
+  (`XuGap.Su2Construction.proveRadiusLaw, `Su2Construction.Spatial),
+  (`XuGap.Su2Construction.spatial_construction, `Su2Construction.Spatial),
+  (`Thermal.Su2Construction.proveTestLaw, `Su2Thermal.Proof),
+  (`Thermal.Su2Construction.proveTimeLaw, `Su2Thermal.Proof),
+  (`Thermal.Su2Construction.proveChartLaw, `Su2Thermal.Proof),
+  (`Thermal.Su2Construction.proveSmearLaw, `Su2Thermal.Proof),
+  (`Thermal.Su2Construction.proveBoxLaw, `Su2Thermal.Proof),
+  (`Thermal.Su2Construction.proveDressLaw, `Su2Thermal.Proof),
+  (`Thermal.Su2Construction.proveRadiusLaw, `Su2Thermal.Proof),
+  (`Thermal.Su2Construction.square_shift, `Su2Construction.Thermal),
+  (`Thermal.Su2Construction.square_kernel, `Su2Construction.Thermal),
+  (`Thermal.Su2Construction.square_vacuum, `Su2Construction.Thermal),
+  (`Thermal.Su2Construction.square_partition, `Su2Construction.Thermal),
+  (`Thermal.Su2Construction.square_field, `Su2Construction.Thermal),
+  (`Thermal.Su2Construction.square_density, `Su2Construction.Thermal),
+  (`Thermal.Su2Construction.square_integral, `Su2Construction.Thermal),
+  (`Thermal.Su2Construction.proveSquareLaw, `Su2Construction.Thermal),
+  (`Thermal.Su2Construction.proveThermalLaw, `Su2Construction.Thermal),
+  (`Thermal.Su2Construction.proveThermalApproximation, `Su2Construction.Thermal)]
 def allowed := [``propext, ``Classical.choice, ``Quot.sound]
 def coreTops := [`Init, `Std, `Lean]
 def libraryTops := [`Mathlib, `Batteries, `Aesop, `Qq, `ProofWidgets, `ImportGraph, `LeanSearchClient, `Plausible, `Cli]
@@ -269,10 +306,10 @@ def main (args : List String) : IO UInt32 := do
   -- The original regulator and the other upstream modules are hash-pinned.
   for (n, _) in (← closure s.info [statement]).toList do
     let some m := s.origin[n]? | refuse s!"no origin of {n}"
-    if m.getRoot == `Su2Construction && !statementModules.contains m then
+    if (m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
       refuse s!"statement depends on proof module {m} through {n}"
   let some root := s.info[statement]? | refuse "no statement"
-  unless s.origin[statement]? == some `Su2Construction.SpatialStatement &&
+  unless s.origin[statement]? == some `Su2Construction.ThermalStatement &&
       (root matches .defnInfo _) && root.levelParams.isEmpty && root.type == mkSort .zero do
     refuse s!"bad statement {statement}"
   unless s.origin[theoremName]? == some entry do refuse "wrong theorem module"

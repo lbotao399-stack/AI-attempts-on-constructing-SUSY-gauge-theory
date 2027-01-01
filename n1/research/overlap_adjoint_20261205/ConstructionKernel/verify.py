@@ -17,18 +17,37 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 PROJECT = HERE.parents[1] / "mass_gap_formal_20261227"
-ENTRY = "Su2Construction.Spatial"
+ENTRY = "Su2Construction.Thermal"
 APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Construction.Hits", "Su2Construction.CollarTerms", "Su2Construction.HaarStatement",
          "Su2Construction.Range", "Su2Construction.LocalStatement",
          "Su2Construction.CenterData", "Su2Construction.ProbeStatement", "Su2Construction.AxialStatement",
          "Su2Construction.TestData", "Su2Construction.TorusMove", "Su2Construction.TorusShift", "Su2Construction.TorusHaar", "Su2Construction.TorusMirror", "Su2Construction.TorusOperator", "Su2Construction.TorusReversal", "Su2Construction.AntiLift", "Su2Construction.MoveRow", "Su2Construction.MirrorRead", "Su2Construction.TimeData", "Su2Construction.WickData", "Su2Construction.DegreeData", "Su2Construction.InvariantData", "Su2Construction.SmearData", "Su2Construction.TestStatement", "Su2Construction.TimeStatement", "Su2Construction.ChartStatement", "Su2Construction.SmearStatement", "Su2Construction.TemporalStatement",
-         "Su2Construction.DressData", "Su2Construction.DressMap", "Su2Construction.BoxData", "Su2Construction.BoxStatement", "Su2Construction.DressStatement", "Su2Construction.RadiusStatement", "Su2Construction.SpatialStatement")
-LOCK = "96d026146b80564faea11d4d81bb7d48fe0f899eb092e493160619e688574006"
-REPLAY = "4a823060e53e7bb4dcbe6018996eef4505f972ee1dc620b1e105efef5575cabf"
+         "Su2Construction.DressData", "Su2Construction.DressMap", "Su2Construction.BoxData", "Su2Construction.BoxStatement", "Su2Construction.DressStatement", "Su2Construction.RadiusStatement", "Su2Construction.SpatialStatement",
+         "Su2Thermal.Base",
+         "Su2Thermal.Regulator",
+         "Su2Thermal.Wilson",
+         "Su2Thermal.Orientation",
+         "Su2Thermal.Vacuum",
+         "Su2Thermal.Sources",
+         "Su2Thermal.Rotations",
+         "Su2Thermal.TestData",
+         "Su2Thermal.Moves",
+         "Su2Thermal.Symmetry",
+         "Su2Thermal.Transport",
+         "Su2Thermal.Time",
+         "Su2Thermal.Wick",
+         "Su2Thermal.Invariant",
+         "Su2Thermal.Smear",
+         "Su2Thermal.Dress",
+         "Su2Thermal.Cover",
+         "Su2Thermal.Statement",
+         "Su2Construction.ThermalStatement")
+LOCK = "f48c94cc5be7bfe6e91631ceb73b413c6fcc3f6e217cf39f172bcb380038bf8c"
+REPLAY = "efd4cd5056020b069a80d1ac5d3ced676653d78e26d19cc0c4be072f0fb4bc1d"
 MANIFEST = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
-TARGET = "XuGap.Su2Construction.spatial_construction"
-GOAL = "XuGap.Su2Construction.SpatialConstruction"
+TARGET = "XuGap.Su2Construction.thermal_construction"
+GOAL = "XuGap.Su2Construction.ThermalConstruction"
 PROHIBITED = re.compile(r"\b(sorry|admit|sorryAx|axiom|unsafe|partial|opaque|native_decide|ofReduceBool|"
                         r"ofReduceNat|reduceBool|reduceNat|extern|implemented_by|initialize|debug|run_tac|"
                         r"run_cmd|run_meta|elab|macro|macro_rules|elab_rules)\b")
@@ -86,7 +105,7 @@ def dependencies(directory, lean):
         require(command(["git", "rev-parse", "HEAD"], pkg) == p["rev"], f"wrong dependency {pkg}")
         lib = (pkg / ".lake/build/lib/lean").resolve()
         if lib.is_dir():
-            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "SeaRoots"):
+            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "SeaRoots"):
                 require(not (lib / top).exists() and not (lib / (top + ".olean")).exists(),
                         f"project objects in {lib}")
             libs.append(lib)
@@ -136,7 +155,7 @@ def compile_graph(lean, libs, stage, texts, graph, jobs):
                     apart[name] = data
                 order.done(name)
                 count += 1
-                if count % 30 == 0 or name.startswith("Su2Construction."):
+                if count % 30 == 0 or name.startswith(("Su2Construction.", "Su2Thermal.")):
                     print(f"[{count}/{len(graph)}] {name}", flush=True)
     return apart
 
@@ -152,8 +171,17 @@ def verify(directory, lean, jobs):
         stage.mkdir()
         apart.mkdir()
         copies = compile_graph(binary, libs, stage, texts, graph, jobs)
+        # Lean selects a whole namespace root from the first matching
+        # search directory. Make the clean upstream objects available
+        # there while leaving every independent object absent initially.
+        for name in graph:
+            if name in APART:
+                continue
+            obj = Path(*name.split(".")).with_suffix(".olean")
+            (apart / obj).parent.mkdir(parents=True, exist_ok=True)
+            (apart / obj).symlink_to(stage / obj)
         for name in APART:
-            second = compile_one(name, texts[name], apart, binary, [apart, stage, *libs])
+            second = compile_one(name, texts[name], apart, binary, [apart, *libs])
             require(second == copies[name], f"second compilation disagrees for {name}")
         print("Independent statement compilation agrees byte for byte.", flush=True)
         (base / "Replay.lean").write_bytes(checked(HERE / "Replay.lean", REPLAY))

@@ -20,13 +20,14 @@ PINS = {
     COVERAGE / "coverage.py": "ed17294952f33941f3defd613e2296071bca000aa7b8416ffecebe190e9a29b3",
     COVERAGE / "CLAUSES.tsv": "d5f865d2737236a3b11e0ef16d42338e9c84b3342eea2064428141246638dbff",
     COVERAGE / "witnesses.tsv": "44d85fd2a0b1f687221a118f7c388e7d747d7aeac2d69951fe9ba7c3a5c32c6a",
-    HERE / "scope.tsv": "25804927831955f9d42548154c8860e3efb722fc9f6c11c87fc0cea7df7191b7",
-    HERE / "verify.py": "d7f0876642b5dc334a0c9c31e5e0d0a0b8dd4b3fdcd4bf543f7c9007fbcd4865",
-    HERE / "receipt.txt": "9526cb06274cf2511fdfff1bc6d85d1de0902df89fdda9bc9e7ec0166d8dedcf",
+    HERE / "scope.tsv": "c41bba328847cce850ff8dedb51aad4a5f5c756fd0663c30fd3859b0dd96af4f",
+    HERE / "verify.py": "08f4ac343890c62573e012cb94729f1423758a5856db1a2ef91e033c5cd4d849",
+    HERE / "receipt.txt": "5f99a169f81be17590ff1d23fb21f991b030c1a701ea054256f13be232bb7460",
 }
 # Only the following suppliers and scope assignments have been inspected.
 # No declaration discovery, file count or imported result can promote a gate.
 CONNECTED = {
+    "B06": ("proveRadiusLaw", "proveBoxLaw", "proveDressLaw"),
     "A01": ("provePrescription",),
     "A02": ("proveCompactGauge",),
     "A03": ("proveOrientation",),
@@ -43,7 +44,6 @@ CONNECTED = {
 
 # These suppliers carry clause-level results but no whole-gate credit.
 COMPONENTS = {
-    "B06": ("proveRadiusLaw", "proveBoxLaw", "proveDressLaw"),
     "B03": ("proveTimeLaw", "proveSmearLaw"),
     "A09": ("proveCenterLaw", "provePhysicalAxialLaw", "proveAxialLaw"),
 }
@@ -116,6 +116,11 @@ def scope(clauses):
         require(used[g] == set(reviewed[g]), "supplier coverage " + g)
         if g in CONNECTED:
             require(mapped[g] == clauses[g], "incomplete " + g)
+    for name in ("proveBoxLaw", "proveRadiusLaw", "proveDressLaw",
+                 "proveTestLaw", "proveTimeLaw", "proveChartLaw", "proveSmearLaw",
+                 "proveThermalLaw", "proveThermalApproximation", "proveSquareLaw",
+                 "square_integral", "square_partition", "square_kernel", "square_shift"):
+        require(f"`Thermal.Su2Construction.{name}," in replay, name)
     return mapped
 
 
@@ -150,8 +155,8 @@ def audit():
     receipt = (HERE / "receipt.txt").read_text()
     digest = hashlib.sha256((HERE / "sources.json").read_bytes()).hexdigest()
     require(receipt.rstrip().endswith("source lock " + digest), "wrong replayed sources")
-    require("the kernel accepts XuGap.Su2Construction.spatial_construction : "
-            "XuGap.Su2Construction.SpatialConstruction" in receipt, "no replay")
+    require("the kernel accepts XuGap.Su2Construction.thermal_construction : "
+            "XuGap.Su2Construction.ThermalConstruction" in receipt, "no replay")
     w, clauses, checked = population()
     _, baseline = calculate(w, clauses, checked, set(), set())
     require(baseline == Fraction(53, 24), "baseline")

@@ -923,6 +923,14 @@
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/TestUnits.lean",
     "sha256": "e77cadb07b47e283e7b3a6e869b4fb96ff57475371a18e70d8b04f35c51bf11f"
   },
+  "Su2Construction.Thermal": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Thermal.lean",
+    "sha256": "818215928fd8a11c7af85fe20b11d5750c25df851530273e9c6f7d9f3737195b"
+  },
+  "Su2Construction.ThermalStatement": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/ThermalStatement.lean",
+    "sha256": "6917cc8ad05589959d3c69281d99642f9fe9b2a5005937aaa3bc149baeee4b77"
+  },
   "Su2Construction.TimeAction": {
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/TimeAction.lean",
     "sha256": "586e0d8324cedc97d9940413bd0fe53323bd17ae7a93cc084defed83089c8236"
@@ -1026,6 +1034,134 @@
   "Su2Construction.WordLift": {
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/WordLift.lean",
     "sha256": "c606ad45eb2f88b8e6cdfe8f9da4d6e85e3910c5086b03059eedcd82de893393"
+  },
+  "Su2Thermal.Admission": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Admission.lean",
+    "sha256": "eb20d77ac8403f0abc055c24875c53223f356c81af043bb2b70bab0bfcc31560"
+  },
+  "Su2Thermal.Base": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Base.lean",
+    "sha256": "689ba1ebf7d9d28aacf14e79fedc24138b1d0c6cc6082f2de8203ce939b373c2"
+  },
+  "Su2Thermal.Bounds": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Bounds.lean",
+    "sha256": "d8245e314755d1ee33ab7f187718d8698d173a0122a57b501637f62aec9311b7"
+  },
+  "Su2Thermal.Bridge": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Bridge.lean",
+    "sha256": "ca417b684ee008136b4241349953c677ebce575892036c8e592d13d34200ce64"
+  },
+  "Su2Thermal.Chart": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Chart.lean",
+    "sha256": "23ecb2850550027391386cb1a3ba3c29252145f85f061f5151206d41b89e588a"
+  },
+  "Su2Thermal.Contacts": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Contacts.lean",
+    "sha256": "cfb13495f5d5f3de93a3cd27d6feac752b3c098360a5708b7f8691b5de3eac33"
+  },
+  "Su2Thermal.Cover": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Cover.lean",
+    "sha256": "623220c596645c1a198a9a46b892e02888f7a554bf516aef97d4982478cff603"
+  },
+  "Su2Thermal.Dress": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Dress.lean",
+    "sha256": "573714793391f6306527aaf52737ebd59e7fc1b9f4b83779bc961e83d0857605"
+  },
+  "Su2Thermal.Gram": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Gram.lean",
+    "sha256": "e6133a8710683f0c5c977b17bf929b654c3d01441701f315c49c6f8f28598e3e"
+  },
+  "Su2Thermal.Invariant": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Invariant.lean",
+    "sha256": "86d7d1b7b9d30f39692f0ed02cb2fcb57190919248529a7dfec3ef4425ab2922"
+  },
+  "Su2Thermal.Moves": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Moves.lean",
+    "sha256": "23026fedf9ea8dfa6392a2f6c30747569960484d5210766722e0a3db9cf5936c"
+  },
+  "Su2Thermal.Norm": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Norm.lean",
+    "sha256": "e57ebb83fa10b810052bfeb34991cd62f5bf1b194a19f4526fb15d757b805aac"
+  },
+  "Su2Thermal.Orientation": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Orientation.lean",
+    "sha256": "62f6815ad807721694ddad046bdea64cdcc277968a0ea9203c650c9018d97973"
+  },
+  "Su2Thermal.Proof": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Proof.lean",
+    "sha256": "3f03a1015170f1e13814e7302738459c140b55550a266b6d22842a5b03170f39"
+  },
+  "Su2Thermal.Radius": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Radius.lean",
+    "sha256": "60a2e4b7304b1abdbc2347d3fd9321c2f3835999b0ee2d3a4cdf78ed7798d453"
+  },
+  "Su2Thermal.Reading": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Reading.lean",
+    "sha256": "c07a1fc9689b2934bfa500630a2b0eb9f9edab4cd5b19dc799a0a9e52f3b2194"
+  },
+  "Su2Thermal.Reality": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Reality.lean",
+    "sha256": "860d71ee7e5d5ed0fa5b8821fca58fce123e3606c3739438739afaaeaec74b85"
+  },
+  "Su2Thermal.Regulator": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Regulator.lean",
+    "sha256": "573706e5f0c86e75101de2e3bc3262a251ea69af678ae7591df54c8b42db5802"
+  },
+  "Su2Thermal.Rotations": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Rotations.lean",
+    "sha256": "6a6b1390a1a0dfe48db5ea28d916b9df813f5da313fff6ed012cd29ae982a1aa"
+  },
+  "Su2Thermal.Shift": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Shift.lean",
+    "sha256": "5225d44dd481dacff92672e3ac52495111b3845255a07da80ac022f8c79fa8c7"
+  },
+  "Su2Thermal.Smear": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Smear.lean",
+    "sha256": "b374e24951d0c660dd97b53dda67432c3faa08e95e653c4419543ab2da5bcbbe"
+  },
+  "Su2Thermal.Sources": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Sources.lean",
+    "sha256": "26a28d232ed9dbc214d7e7568034bc73609d06d973432b81dc6de786c9d06bb7"
+  },
+  "Su2Thermal.Spectral": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Spectral.lean",
+    "sha256": "005f60af8131fbd41644481389d168cf0a52924314f7c9bf24bdb8e7cefba122"
+  },
+  "Su2Thermal.Statement": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Statement.lean",
+    "sha256": "d84c8dd8a13c9fe45bc51bbcce28d2013966ec0a9ec4384bddaa7e7bba58d795"
+  },
+  "Su2Thermal.Symmetry": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Symmetry.lean",
+    "sha256": "5ca8e1cea94d8511e2c01219377121cca45bf2824330e3d2858fd74bbf4c80b5"
+  },
+  "Su2Thermal.TestData": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/TestData.lean",
+    "sha256": "a8864d696e2e5c8177b2afa827431231e738230d2178b6523ac873cf28ab9a7f"
+  },
+  "Su2Thermal.Time": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Time.lean",
+    "sha256": "de8e46e578c05a023a0e38b9ad8904cc8943c98ab8dc554466c1be7ea08dde76"
+  },
+  "Su2Thermal.Transport": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Transport.lean",
+    "sha256": "728a97fb2917fe5273b6947f1c8e4cd0f46800eeff453c4e5c760db8d0dc9e56"
+  },
+  "Su2Thermal.Vacuum": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Vacuum.lean",
+    "sha256": "ef0734e28aab05b05880fd9734983993815d4093360f9272cc7b10f46d8c6778"
+  },
+  "Su2Thermal.Wick": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Wick.lean",
+    "sha256": "1bd67e764a4094efe87e6f743da0615f6ae556a699fe83b1d4c85a5eda0ab259"
+  },
+  "Su2Thermal.Wilson": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/Wilson.lean",
+    "sha256": "c67a7230534d90ff2865023f4101f262f6e7a123fa626eb67e930c6cc1576430"
+  },
+  "Su2Thermal.WilsonRange": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Thermal/WilsonRange.lean",
+    "sha256": "92863e4d43b2202aef85b8a75efd35954bec2235825e6c08240980f6b20aba2d"
   },
   "WilsonCompare.Branches": {
     "path": "n1/research/overlap_wilson_comparison_20270101/WilsonCompare/Branches.lean",
