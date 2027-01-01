@@ -8,6 +8,8 @@ Base main **0006202d28a0c0c761ed208fb1d4df7d36ce2843** contains that input.
 All file and equation references below are to this input unless indicated.
 This is a replacement proof for the construction, with no change of grade.
 
+For applications, use the [corrected joint construction §§1–8](overlap_joint_construction_jan01.md) and [support identity](overlap_anchor_flags_jan01.md) for marked placement and simultaneous limits, [whole-vacuum compression](overlap_vacuum_chiral_square_jan01.md) for the chiral square, and [same-family hypotheses and proofs](corrected_ward_sources_jan01.md) alongside §1. The original local and common-family inputs remain explicit.
+
 **Claim and scope.** Under the pre-normalization inputs below, the conclusions
 of [Lift](overlap_gap_ward_lift_dec27.md) hold with a single choice of
 local numbers for stress and both chiralities, at once on every finite list,
