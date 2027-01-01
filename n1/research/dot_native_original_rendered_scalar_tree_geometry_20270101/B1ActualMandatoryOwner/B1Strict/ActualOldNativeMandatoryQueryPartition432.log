@@ -1,0 +1,3 @@
+'XuGap.NativeSchwartz.actualOldNativeMandatoryOwnerUnique432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.actualOldNativeMandatoryOwnerSome432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.actualOldNativeMandatoryOwnerNone432' depends on axioms: [propext, Classical.choice, Quot.sound]

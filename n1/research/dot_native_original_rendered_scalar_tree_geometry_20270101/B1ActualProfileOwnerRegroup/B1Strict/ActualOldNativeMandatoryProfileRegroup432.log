@@ -1,0 +1,4 @@
+'XuGap.NativeSchwartz.actualOldNativeMandatoryFullProduct432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeMandatoryProfileRegroup432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
