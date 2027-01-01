@@ -13,7 +13,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [Mass gap: lattice input (U1)](#mass-gap-lattice-input-u1) | 643 |
 | [Wilson-Majorana route](#wilson-majorana-route) | 99 |
 | [Study of published constructions](#study-of-published-constructions) | 27 |
-| [Other](#other) | 131 |
+| [Other](#other) | 132 |
 
 ## Adjoint overlap construction: the proof notes
 
@@ -1415,6 +1415,7 @@ Reproduction and audit of the October and November 2026 manuscripts of OpenAI.
 | [`referee_source_errata_20261230`](referee_source_errata_20261230) | 23 | Erratum: packet128/129 original column transport is averaged, not per child |  |
 | [`target_actual_board_20261231`](target_actual_board_20261231) | 11 | Step 16. Exact torus shift/reflection covariance, actual-board carrier, and centered-grid atlas bridge |  |
 | [`target_auxiliary_positive_20261231`](target_auxiliary_positive_20261231) | 33 | Step 5 in Lean: prove `TargetReconstruction.AuxiliaryPositive` (all 8/8 `#2440` statements) |  |
+| [`target_bare_clover_20270101`](target_bare_clover_20270101) | 57 | A centered bare reference and its exact finite-lattice comparison |  |
 | [`target_bare_transport_20270101`](target_bare_transport_20270101) | 36 | One presentation and a marked slot for the bare array |  |
 | [`target_broad_motion_20261231`](target_broad_motion_20261231) | 24 | Broad half-disjoined OS motions and global Spin(4) chart read in Lean 4.32 |  |
 | [`target_broad_os_core_20261231`](target_broad_os_core_20261231) | 18 | Broad OS core, chain-energy bounds, and past-word embedding from periodic smeared correlations |  |
