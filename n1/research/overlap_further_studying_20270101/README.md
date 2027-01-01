@@ -113,6 +113,11 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
   the explicit overlap and collar derivatives vanish. The Wilson
   derivative carries the full limit in this prescription.
 
+* [Wilson insertion](wilson-field.md) calibrates the same local
+  Wilson derivative with both mass signs. Under the two integrations'
+  field estimates it gives $S_-$ amid arbitrary separated physical
+  polynomials and in the specified completed products.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
