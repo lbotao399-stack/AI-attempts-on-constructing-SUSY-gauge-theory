@@ -154,9 +154,9 @@ def replay (newConstants : Std.HashMap Name ConstantInfo) (env : Kernel.Environm
 end Lean.KReplay
 open Lean System
 
-def theoremName := `XuGap.Su2Construction.thermodynamic_construction
-def entry := `Su2Construction.Thermodynamic
-def statement := `XuGap.Su2Construction.ThermodynamicConstruction
+def theoremName := `XuGap.Su2Construction.endpoint_construction
+def entry := `Su2Construction.Endpoint
+def statement := `XuGap.Su2Construction.EndpointConstruction
 def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statement,
   `Su2Construction.Hits, `Su2Construction.CollarTerms, `Su2Construction.HaarStatement,
   `Su2Construction.Range, `Su2Construction.LocalStatement,
@@ -193,7 +193,11 @@ def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statemen
   `Su2Spatial.Completion,
   `Su2Spatial.Quasilocal,
   `Su2Spatial.Statement,
-  `Su2Construction.ThermodynamicStatement]
+  `Su2Construction.ThermodynamicStatement,
+  `Su2Mass.Data,
+  `Su2Mass.Scale,
+  `Su2Mass.Statement,
+  `Su2Construction.EndpointStatement]
 def suppliers := [
   (`XuGap.Su2Construction.provePrescription, `Su2Construction.Finite),
   (`XuGap.Su2Construction.proveCompactGauge, `Su2Construction.Finite),
@@ -255,7 +259,23 @@ def suppliers := [
   (`Thermal.Su2Construction.uniform_borel, `Su2Spatial.Marginal),
   (`Thermal.Su2Construction.commonThermal.smear, `Su2Spatial.LimitSeries),
   (`Thermal.Su2Construction.uniformLimit.dress, `Su2Spatial.FullOverlap),
-  (`XuGap.Su2Construction.proveInfiniteVolume, `Su2Construction.Thermodynamic)]
+  (`XuGap.Su2Construction.proveInfiniteVolume, `Su2Construction.Thermodynamic),
+  (`XuGap.Su2Construction.thermodynamic_construction, `Su2Construction.Thermodynamic),
+  (`XuGap.Su2Construction.proveMassEndpoint, `Su2Mass.Proof),
+  (`XuGap.Su2Construction.polynomial_endpoint, `Su2Mass.Polynomial),
+  (`XuGap.Su2Construction.source_endpoint, `Su2Mass.Polynomial),
+  (`XuGap.Su2Construction.residual_endpoint, `Su2Mass.Polynomial),
+  (`XuGap.Su2Construction.coefficient_array, `Su2Mass.Array),
+  (`XuGap.Su2Construction.array_limit, `Su2Mass.Array),
+  (`XuGap.Su2Construction.saturated_endpoint, `Su2Mass.Saturated),
+  (`XuGap.Su2Construction.vacuum_product, `Su2Mass.VacuumProduct),
+  (`XuGap.Su2Construction.normalized_difference, `Su2Mass.Variation),
+  (`XuGap.Su2Construction.variation, `Su2Mass.Variation),
+  (`XuGap.Su2Construction.mass_endpoint, `Su2Mass.Convergence),
+  (`XuGap.Su2Construction.polynomial_rate, `Su2Mass.Rate),
+  (`XuGap.Su2Construction.stage_limit, `Su2Mass.Rate),
+  (`XuGap.Su2Construction.partition_increasing, `Su2Mass.Monotone),
+  (`XuGap.Su2Construction.partition_difference, `Su2Mass.Monotone)]
 def allowed := [``propext, ``Classical.choice, ``Quot.sound]
 def coreTops := [`Init, `Std, `Lean]
 def libraryTops := [`Mathlib, `Batteries, `Aesop, `Qq, `ProofWidgets, `ImportGraph, `LeanSearchClient, `Plausible, `Cli]
@@ -336,10 +356,10 @@ def main (args : List String) : IO UInt32 := do
   -- The original regulator and the other upstream modules are hash-pinned.
   for (n, _) in (← closure s.info [statement]).toList do
     let some m := s.origin[n]? | refuse s!"no origin of {n}"
-    if (m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
+    if (m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
       refuse s!"statement depends on proof module {m} through {n}"
   let some root := s.info[statement]? | refuse "no statement"
-  unless s.origin[statement]? == some `Su2Construction.ThermodynamicStatement &&
+  unless s.origin[statement]? == some `Su2Construction.EndpointStatement &&
       (root matches .defnInfo _) && root.levelParams.isEmpty && root.type == mkSort .zero do
     refuse s!"bad statement {statement}"
   unless s.origin[theoremName]? == some entry do refuse "wrong theorem module"

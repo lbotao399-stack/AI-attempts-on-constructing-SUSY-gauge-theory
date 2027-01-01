@@ -17,7 +17,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 PROJECT = HERE.parents[1] / "mass_gap_formal_20261227"
-ENTRY = "Su2Construction.Thermodynamic"
+ENTRY = "Su2Construction.Endpoint"
 APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Construction.Hits", "Su2Construction.CollarTerms", "Su2Construction.HaarStatement",
          "Su2Construction.Range", "Su2Construction.LocalStatement",
@@ -54,12 +54,16 @@ APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Spatial.Completion",
          "Su2Spatial.Quasilocal",
          "Su2Spatial.Statement",
-         "Su2Construction.ThermodynamicStatement")
-LOCK = "c0d39584e7ed48f3b29416585e790f60e8d3ed7731021bc399c10246e4cc6841"
-REPLAY = "05d77f159d1140e93930c1b076fcfdcb70ff8cfc924b9898cdc1969956ceb954"
+         "Su2Construction.ThermodynamicStatement",
+         "Su2Mass.Data",
+         "Su2Mass.Scale",
+         "Su2Mass.Statement",
+         "Su2Construction.EndpointStatement")
+LOCK = "e691d9ccf3751ffe8bb30b45222815babf2f890cca19f9c6a417f5737b9fcead"
+REPLAY = "1dc7a765b68451fbc9d2a932af4576a469f91ab1097395afaaee7dcb3515edcf"
 MANIFEST = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
-TARGET = "XuGap.Su2Construction.thermodynamic_construction"
-GOAL = "XuGap.Su2Construction.ThermodynamicConstruction"
+TARGET = "XuGap.Su2Construction.endpoint_construction"
+GOAL = "XuGap.Su2Construction.EndpointConstruction"
 PROHIBITED = re.compile(r"\b(sorry|admit|sorryAx|axiom|unsafe|partial|opaque|native_decide|ofReduceBool|"
                         r"ofReduceNat|reduceBool|reduceNat|extern|implemented_by|initialize|debug|run_tac|"
                         r"run_cmd|run_meta|elab|macro|macro_rules|elab_rules)\b")
@@ -117,7 +121,7 @@ def dependencies(directory, lean):
         require(command(["git", "rev-parse", "HEAD"], pkg) == p["rev"], f"wrong dependency {pkg}")
         lib = (pkg / ".lake/build/lib/lean").resolve()
         if lib.is_dir():
-            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "Su2Spatial", "SeaRoots"):
+            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "Su2Spatial", "Su2Mass", "SeaRoots"):
                 require(not (lib / top).exists() and not (lib / (top + ".olean")).exists(),
                         f"project objects in {lib}")
             libs.append(lib)
@@ -167,7 +171,7 @@ def compile_graph(lean, libs, stage, texts, graph, jobs):
                     apart[name] = data
                 order.done(name)
                 count += 1
-                if count % 30 == 0 or name.startswith(("Su2Spatial.", "Su2Construction.", "Su2Thermal.")):
+                if count % 30 == 0 or name.startswith(("Su2Mass.", "Su2Spatial.", "Su2Construction.", "Su2Thermal.")):
                     print(f"[{count}/{len(graph)}] {name}", flush=True)
     return apart
 

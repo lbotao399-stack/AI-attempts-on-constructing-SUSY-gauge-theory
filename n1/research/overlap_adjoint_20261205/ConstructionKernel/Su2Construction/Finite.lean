@@ -60,8 +60,8 @@ theorem proveCompactGauge (r : FixedRegulator) (m : ℝ) : CompactGauge r m wher
 
 theorem proveOrientation (r : FixedRegulator) (m : ℝ) : Orientation r m where
   oriented := oriented r m
-  mass_continuity := fun {_} {_} => mass_continuity r
-  positive_to_zero := fun {_} {_} => positive_to_zero r
+  mass_continuity := fun {_} => mass_continuity r
+  positive_to_zero := fun {_} => positive_to_zero r
 
 theorem proveOrderedSources (r : FixedRegulator) (m : ℝ) (hm : 0 ≤ m) : OrderedSources r m where
   physical := (finite_laws r).physical

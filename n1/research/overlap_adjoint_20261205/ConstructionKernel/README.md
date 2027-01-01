@@ -16,9 +16,10 @@ the [temporal statement](Su2Construction/TemporalStatement.lean), the [common bo
 the [dressed algebra](Su2Construction/DressStatement.lean), the [uniform bounds](Su2Construction/RadiusStatement.lean),
 the [joint expansion](Su2Construction/SpatialStatement.lean), the [fixed-period laws](Su2Thermal/Statement.lean),
 the [rectangular theorem](Su2Construction/ThermalStatement.lean), the [limiting laws](Su2Spatial/Statement.lean),
-the [combined statement](Su2Construction/ThermodynamicStatement.lean), its [joint proof](Su2Construction/Thermodynamic.lean)
+the [iterated limit](Su2Construction/ThermodynamicStatement.lean), the [mass endpoint](Su2Mass/Statement.lean),
+the [combined statement](Su2Construction/EndpointStatement.lean), its [joint proof](Su2Construction/Endpoint.lean)
 and the [clause mapping](scope.tsv) together. The conclusion
-`XuGap.Su2Construction.thermodynamic_construction : ThermodynamicConstruction` takes no inputs.
+`XuGap.Su2Construction.endpoint_construction : EndpointConstruction` takes no inputs.
 Its original finite part applies at **every** fixed even equal-sided lattice,
 spacing $a>0$, $\beta\geq 0$ and real $m\geq 0$. Its massless and residual
 specializations have exactly the same definitions of the links, slots and sources.
@@ -250,6 +251,38 @@ These limits give no interchange with the continuum limit along the prescribed
 equal-sided boxes. In particular they do not identify any two possible
 subsequence limits or a common critical trajectory.
 
+### Removal of the temporary mass
+
+[C08](../density_continuation_mass_endpoint.md) compares two masses at the
+same cutoff. Here the choice uses the two finite positive partition integrals
+directly. The [signed product formula](Su2Mass/VacuumProduct.lean) and
+[monotonicity](Su2Mass/Monotone.lean) give $Z(0)\le Z(m)\le Z(1)$ for
+$0\le m\le1$, even on lattices admitting zero modes. With $N$ the period
+and $D=12N^4$ the original slot count, the [costs](Su2Mass/Data.lean) are
+
+$$
+E=\frac{Z(1)D!}{Z(0)},\qquad B=E(1+E)D,\qquad
+m_N=\frac{\min(1,a)}{N^N(1+2^D B)}.
+$$
+
+* [Ordered minors](Su2Mass/Minors.lean) and [both denominator terms](Su2Mass/Quotient.lean)
+  bound the integral of the absolute difference of two normalized source
+  densities by $B|m-t|$ times the existing projective test norm at one.
+  At zero mass this uses the original Haar measure even for
+  [saturated sources](Su2Mass/Saturated.lean).
+* Both $m_N$ and $m_N/a$ lie in $(0,N^{-N}]$. The sum of variations
+  over the [entire ordered coefficient array](Su2Mass/Array.lean) is at most
+  $N^{-N}$. The gauge event can be chosen separately for each component.
+* For any [polynomial family](Su2Mass/Polynomial.lean) of norm at most
+  $K N^q$, the error is at most $K/N$ once $N\ge q+1$ and that bound
+  holds. [Term counts, Borel spectators and individual rows](Su2Mass/Families.lean)
+  each bounded by $K N^q$ with $K\ge1$ give a norm at most
+  $(K N^q)^{L+2}$ for degrees at most $L$.
+
+The trajectory changes no physical row or normalizing convention.
+This comparison supplies neither convergence from one spacing to another
+nor a prescription for the interacting renormalized mass.
+
 ## Independent research metric
 
 [The 103 gates](../../overlap_construction_lean_coverage_20261230/GATES.md)
@@ -267,7 +300,7 @@ This diagnostic leaves all scientific assessments and grades unchanged.
 | 20 | All 103 leaves in one unconditional physical theorem with the same history and a fresh kernel replay. No partial award. |
 
 A route alternative fills the common obligation only once. In A05 the direct proof
-settles the choice in clause 1 through clause 2. The 75 covered clause slots include
+settles the choice in clause 1 through clause 2. The 78 covered clause slots include
 that alternative, not a separate proof about the native regulator. A06 proves both
 finite-matrix sufficiency and removal of the auxiliary polynomial.
 A09 has clause components only. Clause 2 already had a component in the
@@ -289,11 +322,11 @@ Their kernel closures have not all been rebuilt here.
 
 $$
 \frac{265}{12}\frac1{10}=\frac{53}{24},\qquad
-\frac{383}{120}+\frac{39}{10}+\frac{26}{5}+0=\frac{295}{24}.
+\frac{79}{24}+\frac{21}{5}+\frac{28}{5}+0=\frac{1571}{120}.
 $$
 
-[Current table](score.tsv) · twelve finite gates A01–A08, B01 and B04–B06 of combined weight 13.
-The joint replay covers these twelve and the stated A09, B03 and B07 components. The full-theory award remains zero.
+[Current table](score.tsv) · thirteen gates A01–A08, B01, B04–B06 and C08 of combined weight 14.
+The joint replay covers these thirteen and the stated A09, B03 and B07 components. The full-theory award remains zero.
 
 ## Reproduction
 
@@ -309,11 +342,11 @@ python3 -I -B -W error score.py --check
 python3 -I -B -W error tests.py
 ```
 
-[Verification log](receipt.txt). The full command rebuilt 539 project modules
+[Verification log](receipt.txt). The full command rebuilt 560 project modules
 with `--trust=0` in an empty directory. It rebuilt the local definitions and
 statement separately and matched their objects byte for byte. [Replay](Replay.lean)
 read the objects as data, checked the root type and the use of each supplier, and
-sent 54,106 constants from 4,405 modules through an empty kernel environment.
+sent 54,207 constants from 4,426 modules through an empty kernel environment.
 Only `propext`, `Classical.choice` and `Quot.sound` occurred. This is a second run
 of the Lean kernel, using the method of the [existing verifier](../../gap_of_theory_20261227/Replay.lean).
 It is not a second kernel implementation. The short score command checks the

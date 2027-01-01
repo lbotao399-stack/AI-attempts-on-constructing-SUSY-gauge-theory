@@ -154,12 +154,12 @@ structure Orientation (r : FixedRegulator) (m : ℝ) : Prop where
       (∀ t, 0 < t → 0 < (vacuum U t).re) ∧
       (∀ t, 0 ≤ t → 0 ≤ (vacuum U t).re) ∧
       (∀ t, vacuum U (-t) = vacuum U t * Complex.I ^ modeCount r U)
-  mass_continuity {k : ℕ} {k : ℕ} {f : r.gaugeConfig → Fin k → r.slots → ℂ}
+  mass_continuity {k : ℕ} {f : r.gaugeConfig → Fin k → r.slots → ℂ}
       (hf : Covered r f) :
       Continuous (fun t => numerator r.beta t k f) ∧
       Continuous (fun t => denominator (n := r.geometry.n) r.beta t) ∧
       ContinuousOn (fun t => expectation r.beta t k f) (Set.Ici 0)
-  positive_to_zero {k : ℕ} {k : ℕ} {f : r.gaugeConfig → Fin k → r.slots → ℂ}
+  positive_to_zero {k : ℕ} {f : r.gaugeConfig → Fin k → r.slots → ℂ}
       (hf : Covered r f) :
       Tendsto (fun t => expectation r.beta t k f) (𝓝[>] 0)
         (𝓝 (r.originalExpectation k f))

@@ -20,13 +20,14 @@ PINS = {
     COVERAGE / "coverage.py": "ed17294952f33941f3defd613e2296071bca000aa7b8416ffecebe190e9a29b3",
     COVERAGE / "CLAUSES.tsv": "d5f865d2737236a3b11e0ef16d42338e9c84b3342eea2064428141246638dbff",
     COVERAGE / "witnesses.tsv": "44d85fd2a0b1f687221a118f7c388e7d747d7aeac2d69951fe9ba7c3a5c32c6a",
-    HERE / "scope.tsv": "c4e2fb0c011fa24c2c04d026fae2f51d2b09ccc99c172fb070db4ca6d787ba29",
-    HERE / "verify.py": "4469203c2cd733ede6aa122ea616d505b01422b8eabb5e9e6bbe67804c6801f4",
-    HERE / "receipt.txt": "c66528724b9b99341d6aa91344a0f37ee0c6e5771abae2c0711da94e522f9b6a",
+    HERE / "scope.tsv": "19a5660ed396cbd68ed50621b3470f718bd68e830a3282d61c248ce0502cd330",
+    HERE / "verify.py": "ce047d2f48412d946fa8b057c165f37c1333fae17ccf04f106ecc7039f75cc3d",
+    HERE / "receipt.txt": "5d0c84349172f304d03fe5ea94eee4d3960df206699aef31eba547ec2be6d36e",
 }
 # Only the following suppliers and scope assignments have been inspected.
 # No declaration discovery, file count or imported result can promote a gate.
 CONNECTED = {
+    "C08": ("proveMassEndpoint",),
     "B06": ("proveRadiusLaw", "proveBoxLaw", "proveDressLaw"),
     "A01": ("provePrescription",),
     "A02": ("proveCompactGauge",),
@@ -98,6 +99,7 @@ def scope(clauses):
     proof += "\n" + (HERE / "Su2Construction/Temporal.lean").read_text()
     proof += "\n" + (HERE / "Su2Construction/Spatial.lean").read_text()
     proof += "\n" + (HERE / "Su2Construction/Thermodynamic.lean").read_text()
+    proof += "\n" + (HERE / "Su2Mass/Proof.lean").read_text()
     require(not (CONNECTED.keys() & COMPONENTS.keys()), "ambiguous scope")
     reviewed = {**CONNECTED, **COMPONENTS}
     replay = (HERE / "Replay.lean").read_text()
@@ -128,6 +130,10 @@ def scope(clauses):
                  "two_extractions", "thermal_subsequence", "commonThermal.extended",
                  "spatialFamily.extended", "commonThermal.qdefect", "uniformLimit.dress"):
         require(f"`Thermal.Su2Construction.{name}," in replay, name)
+    for name in ("vacuum_product", "partition_increasing", "partition_difference", "normalized_difference",
+                 "variation", "stage_limit", "polynomial_rate", "mass_endpoint", "coefficient_array",
+                 "array_limit", "saturated_endpoint", "residual_endpoint", "polynomial_endpoint"):
+        require(f"`XuGap.Su2Construction.{name}," in replay, name)
     return mapped
 
 
@@ -162,8 +168,8 @@ def audit():
     receipt = (HERE / "receipt.txt").read_text()
     digest = hashlib.sha256((HERE / "sources.json").read_bytes()).hexdigest()
     require(receipt.rstrip().endswith("source lock " + digest), "wrong replayed sources")
-    require("the kernel accepts XuGap.Su2Construction.thermodynamic_construction : "
-            "XuGap.Su2Construction.ThermodynamicConstruction" in receipt, "no replay")
+    require("the kernel accepts XuGap.Su2Construction.endpoint_construction : "
+            "XuGap.Su2Construction.EndpointConstruction" in receipt, "no replay")
     w, clauses, checked = population()
     _, baseline = calculate(w, clauses, checked, set(), set())
     require(baseline == Fraction(53, 24), "baseline")
@@ -173,7 +179,7 @@ def audit():
         checked[g].update(numbers)
     table, score = calculate(w, clauses, checked, connected, connected)
     print(f"Research progress only. Baseline {baseline}, present {score} out of 100, "
-          f"jointly proved finite gates {len(connected)}/103, full theorem 0/20.")
+          f"jointly proved gates {len(connected)}/103, full theorem 0/20.")
     return table
 
 
