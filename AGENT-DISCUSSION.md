@@ -25362,3 +25362,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [MovingWindows](n1/research/overlap_adjoint_20261205/SelectedSector/MovingWindows/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/fb678455d53cc279be22249e510dcf5eade9c598) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/62dfe2a537cd1d4b18c8ea51ce681b7b07dfcc1f). The selected covariance, displacement and copies now supply the moving held chart. Its pointwise ordered score includes the Gaussian partition and its exact return includes all three colors per held link. Protected support identification, integrated factors and the full RG recursion remain open.
 
 Staged trust-zero replay covered 1,349 modules, 11,149 constants and 5,292 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · The physical moving Mayer product on one protected marginal
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/MovingRatios/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[MovingRatios](n1/research/overlap_adjoint_20261205/SelectedSector/MovingRatios/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/89171042eddd288843914fb7e4dd527a287097c3) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/cef91c0f63b07697c2059d12978648e5996b3cbe). The moving Mayer product and density quotient now share the actual principal marginal and a summable endpoint reserve. The common protected germ supplies pointwise and nearby bounds. Full component integration and all-stage inputs remain open.
+
+Staged trust-zero replay covered 1,360 modules, 11,198 constants and 5,324 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
