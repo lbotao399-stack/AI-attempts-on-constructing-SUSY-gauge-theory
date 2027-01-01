@@ -1,0 +1,107 @@
+{
+  "missing": {},
+  "records": {
+    "ActualCountablePathReadAgreement432": {
+      "blob": "1a2d9fb0ea00f55ef9e8d5fd920c10e7629d98cf",
+      "imports": [
+        "ActualOccupiedCountableColourPath432"
+      ],
+      "path": "n1/research/dot_actual_ratio_geometric_guard_and_native_root_reads_20270101/Step05Native/ActualCountablePathReadAgreement432.lean",
+      "sha256": "3b75c61dc40b8501ee4f1a5e94d43d1d022269ceede290e296d777446992b58a"
+    },
+    "ActualFiniteColorCommonChartPath432": {
+      "blob": "6ddea3590ad786b074d9217b343c0eb1f0ee4c26",
+      "imports": [
+        "ActualFiniteColorPathReadRegistry432",
+        "ActualCountablePathReadAgreement432"
+      ],
+      "path": "n1/research/dot_actual_old_complete_path_read_compression_registry_sources_20261231/ActualFiniteColorCommonChartPath432.lean",
+      "sha256": "3f8be732377e05fbc073c393a6d79f59e54e3bdd5247ff6bbb6c55ef88bc0f03"
+    },
+    "ActualFiniteColorPathReadRegistry432": {
+      "blob": "5eeec56b9bf7717019dbd222a90a0575d3ea02b8",
+      "imports": [
+        "ActualOccupiedCountableColourPath432",
+        "OriginalActualThreeListOpenPairPaths851"
+      ],
+      "path": "n1/research/dot_actual_old_complete_path_read_compression_registry_sources_20261231/ActualFiniteColorPathReadRegistry432.lean",
+      "sha256": "15388ec841c34178c9cb32c695097195532e083c6376dc8239c64e3a81cf8962"
+    },
+    "ActualOccupiedCountableColourPath432": {
+      "blob": "f35195bf251934236cbd2321f06da2a6e1e31790",
+      "imports": [
+        "OriginalActualNativeCanonicalLiftPath851",
+        "Mathlib.Analysis.Normed.Ring.InfiniteSum"
+      ],
+      "path": "n1/research/dot_actual_ratio_geometric_guard_and_native_root_reads_20270101/Step05Native/ActualOccupiedCountableColourPath432.lean",
+      "sha256": "02abbea674399198bea2da5a824dccbc5ece4807f144782cfaa0f945a302fc56"
+    },
+    "OriginalActualCompleteContinuedPath948": {
+      "blob": "df8f6d3e9dc7c373c51b19b7cb089e1172a4a822",
+      "imports": [
+        "OriginalActualCompleteThreeListPrice948"
+      ],
+      "path": "n1/research/post100_actual_physical_source73_20261230/B7/OriginalActualCompleteContinuedPath948.lean",
+      "sha256": "fb846e95729545397a7ac44bbb66dd77590cebd0fbb89079d478da5535ff54f1"
+    },
+    "OriginalActualCompleteNeumannPath948": {
+      "blob": "ed6b9f663e794cd514691087ece72f5b670e65ae",
+      "imports": [
+        "OriginalActualCompleteThreeListPrice948"
+      ],
+      "path": "n1/research/target_many_fields_20261231/research/OriginalActualCompleteNeumannPath948.lean",
+      "sha256": "9fabc22b5ea7a9979ed82a022b59a0eaf20df2774902b3a0e7b8987eadc55d96"
+    },
+    "OriginalActualCompleteThreeListPrice948": {
+      "blob": "1f150a6b11393fbf9d9ffbb336414bdbf3d4ea0f",
+      "imports": [
+        "OriginalActualCompletePathMatrix948"
+      ],
+      "path": "n1/research/target_many_fields_20261231/research/OriginalActualCompleteThreeListPrice948.lean",
+      "sha256": "50aa4114d9754016584e6dc1fa3c9b3ebdf6660a8682945538520de40f8f24a6"
+    },
+    "OriginalActualPathMatrixWickRead851": {
+      "blob": "8699aa6c97ae4fad2c3db3bd99ff9701a394babc",
+      "imports": [
+        "OriginalActualThreeListOpenPairPaths851",
+        "OriginalActualWickPhysicalKey851",
+        "Mathlib.Tactic"
+      ],
+      "path": "n1/research/target_many_fields_20261231/research/OriginalActualPathMatrixWickRead851.lean",
+      "sha256": "2f35ee5f1e7f8b934e57032b31782c99b097538d5307aa1155b9255e5d968097"
+    },
+    "OriginalActualThreeListOpenPairPaths851": {
+      "blob": "48f567dc0c0676aaa67350d2d8004a314a20eff7",
+      "imports": [
+        "OriginalActualThreeListPhysicalPaths851",
+        "Mathlib.Tactic"
+      ],
+      "path": "n1/research/target_many_fields_20261231/research/OriginalActualThreeListOpenPairPaths851.lean",
+      "sha256": "315d7a200dac4fa11959f1807aa82eef57e5c0a517fe5b8cec835408a1bd985a"
+    },
+    "OriginalActualThreeListPhysicalPaths851": {
+      "blob": "aa55d781199bb7cfa35de62b9400bd71824caeda",
+      "imports": [
+        "OriginalActualCompleteNeumannPath948",
+        "OriginalActualCompleteContinuedPath948",
+        "OriginalActualThreeListArgumentMatrices948",
+        "Mathlib.Tactic"
+      ],
+      "path": "n1/research/target_many_fields_20261231/research/OriginalActualThreeListPhysicalPaths851.lean",
+      "sha256": "d079281c790c7d0763f084ec925548372310b079bae65963448f3774a25006c7"
+    }
+  },
+  "ref": "b4993db35abd74c013447fd8f2a050dabf066f4e",
+  "seq": [
+    "OriginalActualCompleteThreeListPrice948",
+    "OriginalActualCompleteNeumannPath948",
+    "OriginalActualCompleteContinuedPath948",
+    "OriginalActualThreeListPhysicalPaths851",
+    "OriginalActualThreeListOpenPairPaths851",
+    "OriginalActualPathMatrixWickRead851",
+    "ActualOccupiedCountableColourPath432",
+    "ActualFiniteColorPathReadRegistry432",
+    "ActualCountablePathReadAgreement432",
+    "ActualFiniteColorCommonChartPath432"
+  ]
+}

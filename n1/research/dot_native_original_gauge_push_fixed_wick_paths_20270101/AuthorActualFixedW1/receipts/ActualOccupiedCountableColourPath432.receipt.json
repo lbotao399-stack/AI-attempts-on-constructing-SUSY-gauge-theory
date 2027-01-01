@@ -1,0 +1,13 @@
+{
+  "canonicalRun": "Jan01-1722-canonical3",
+  "directImportObjects": {
+    "Mathlib.Analysis.Normed.Ring.InfiniteSum": "a12ed5d33f898e0f25f2c716cb0e5a592f0570df734095ae52b54e3976fd1b28",
+    "OriginalActualNativeCanonicalLiftPath851": "0443e2e6d22acfe85559562f11918e2930693fe56a8ecd44ca2a3340fd0f884c"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "ActualOccupiedCountableColourPath432",
+  "objectSHA256": "8ad878cec6d354f731e4bd4d5830da08c4d8325a94fe5fe27b643ae11a73892c",
+  "sourceSHA256": "02abbea674399198bea2da5a824dccbc5ece4807f144782cfaa0f945a302fc56",
+  "wallSeconds": 20.721008049004013
+}

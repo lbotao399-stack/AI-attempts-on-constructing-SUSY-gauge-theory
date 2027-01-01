@@ -1,0 +1,8 @@
+'OriginalActualThreeListOpenPairPaths851.actualOpenPath_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualThreeListOpenPairPaths851.actualPairPath_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualThreeListOpenPairPaths851.actualOpenPath_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualThreeListOpenPairPaths851.actualPairPathBoth' depends on axioms: [propext, Classical.choice, Quot.sound]

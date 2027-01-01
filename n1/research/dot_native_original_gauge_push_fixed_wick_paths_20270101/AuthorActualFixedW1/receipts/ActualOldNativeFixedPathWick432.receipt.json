@@ -1,0 +1,14 @@
+{
+  "canonicalRun": "Jan01-1722-canonical3",
+  "directImportObjects": {
+    "OriginalActualCompletePathMatrix948": "23e1818bcbd4d50a796c52aa4341fd091b81569cda6207ba05c6f359bb5f50b3",
+    "OriginalActualCompleteThreeListPrice948": "928e8d5fcd7be6fa14e05b29e8c5fdab4587b73a3d2cece495c510108fb1b852",
+    "OriginalActualGeneratedComponentIntegrated851": "6af9f5560e130836efce7838bd6924dd629c822772f8cfd8e9dde228bba25528"
+  },
+  "exit": 0,
+  "logSHA256": "67fef6f1c05e35ea3e9c5f568382187def4e2ce5446fb9e8544c21119afe185c",
+  "module": "ActualOldNativeFixedPathWick432",
+  "objectSHA256": "d16655a76ef9445a82a73486c657ad11c45583a7b1fb3a9a6a212716932da83c",
+  "sourceSHA256": "88de99e2631848b437d4fda1f4f488c93c13d9afb3d3ee87b5782ebe46c4622a",
+  "wallSeconds": 14.056516437995015
+}
