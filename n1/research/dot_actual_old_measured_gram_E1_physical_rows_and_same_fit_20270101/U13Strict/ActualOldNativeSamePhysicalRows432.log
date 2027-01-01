@@ -1,0 +1,62 @@
+ActualOldNativeSamePhysicalRows432.lean:47:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeSameCutColumnCap432`:
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeSamePhysicalRows432.lean:61:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeSameFlatRowCap432`:
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeSamePhysicalRows432.lean:75:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeSameWeakRowCap432`:
+  [Fintype A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeSamePhysicalRows432.lean:93:104: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [Fintype.card_prod, ̲Fintype.card_fin, ̲Nat.cast_mul, ̲Nat.cast_ofNat,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲actualOldWeakSameCap432,o̵n̵e̵_̵ ̲mul,̵m̵u̵l̵_zero, ̲add_zero, ̲div_one, ̲mul_one, ̲sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeSamePhysicalRows432.lean:93:112: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [Fintype.card_prod, ̲Fintype.card_fin, ̲Nat.cast_mul, ̲Nat.cast_ofNat,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲actualOldWeakSameCap432, ̲one_mul,m̵u̵l̵_̵z̵e̵r̵o̵,̵ ̲add_zero, ̲div_one, ̲mul_one, ̲sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeSamePhysicalRows432.lean:96:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeSameWeakColCap432`:
+  [Fintype B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeSamePhysicalRows432.lean:114:104: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [Fintype.card_prod, ̲Fintype.card_fin, ̲Nat.cast_mul, ̲Nat.cast_ofNat,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲actualOldWeakSameCap432,o̵n̵e̵_̵ ̲mul,̵m̵u̵l̵_zero, ̲add_zero, ̲div_one, ̲mul_one, ̲sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeSamePhysicalRows432.lean:114:112: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [Fintype.card_prod, ̲Fintype.card_fin, ̲Nat.cast_mul, ̲Nat.cast_ofNat,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲actualOldWeakSameCap432, ̲one_mul,m̵u̵l̵_̵z̵e̵r̵o̵,̵ ̲add_zero, ̲div_one, ̲mul_one, ̲sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeSameWeakRowCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSameWeakColCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

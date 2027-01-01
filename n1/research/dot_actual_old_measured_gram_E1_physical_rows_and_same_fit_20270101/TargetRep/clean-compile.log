@@ -1,0 +1,12 @@
+project target dependency count 10 targets ['YM.CF.Matter.Rep']
+PASS 1 YM.CF.Operator.Basic
+PASS 2 YM.CF.Operator.Blocks
+PASS 3 YM.CF.Matter.Wedge
+PASS 4 YM.CF.Matter.Det
+PASS 5 YM.CF.Operator.SignScalar
+PASS 6 YM.CF.Operator.Spectral
+PASS 7 YM.CF.Operator.Series
+PASS 8 YM.CF.Operator.Commute
+PASS 9 YM.Gauge.MatrixGroup
+PASS 10 YM.CF.Matter.Rep
+SUMMARY 10 failed 0 blocked 0

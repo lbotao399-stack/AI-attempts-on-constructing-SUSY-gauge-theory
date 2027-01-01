@@ -1,0 +1,8 @@
+'WeightTurn.actualOldFitKernelInvariant432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldLowerColumnProjection432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldLowerCoefficientQuarter432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldLowerResidualQuarter432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldActualTopColumnQuarter432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldColumnInverseQuarter432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldOrderedColumnInverseQuarter432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldScaledOrderedColumnInverseQuarter432' depends on axioms: [propext, Classical.choice, Quot.sound]

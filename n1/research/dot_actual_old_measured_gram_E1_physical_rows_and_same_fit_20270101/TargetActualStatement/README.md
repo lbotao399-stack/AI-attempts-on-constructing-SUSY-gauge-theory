@@ -1,0 +1,3 @@
+# Exact actual author target statement and tests, development reproduction
+
+The exact original SU(2) adjoint patched source for author branch 302c2f812075e1f0d94c76617b6085bc389e34b0, assembled from pinned upstream 986dd35e0c0c930b90b0cd5886fb066ff7126be0 using the author's overlay and edit scripts, was compiled in a plain pinned Lean4.32 toolchain, Mathlib81a5d257. The complete 28 project-module closure of Paper.Target and Paper.TargetTests is pinned by SHA256. The original upstream source is not redistributed. The target is a definition and tests, not a construction theorem. No score increase; this independently verifies the statement and small actual dependency source. The broad theorem build continues.

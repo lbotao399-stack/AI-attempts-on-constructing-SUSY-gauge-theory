@@ -1,0 +1,3 @@
+B7ActualOldTwoHopShiftCompression432.lean:44:2: warning: 'change _ = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
