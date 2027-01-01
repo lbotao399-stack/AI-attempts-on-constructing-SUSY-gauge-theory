@@ -1,0 +1,3 @@
+'MagneticVacuum.flat_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticVacuum.power_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticVacuum.anti_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]

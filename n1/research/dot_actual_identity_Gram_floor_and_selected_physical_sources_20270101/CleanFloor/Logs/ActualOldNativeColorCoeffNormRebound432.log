@@ -1,0 +1,10 @@
+ActualOldNativeColorCoeffNormRebound432.lean:16:12: warning: This simp argument is unused:
+  Matrix.mulVec_single_one
+
+Hint: Omit it from the simp argument list.
+  simp [x,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵V̵e̵c̵_̵s̵i̵n̵g̵l̵e̵_̵o̵n̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'XuGap.ActualNativePathJetPrice851.actualOldColorCoeffNorm432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

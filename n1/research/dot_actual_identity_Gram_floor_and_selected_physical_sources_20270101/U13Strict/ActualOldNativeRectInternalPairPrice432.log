@@ -1,0 +1,10 @@
+ActualOldNativeRectInternalPairPrice432.lean:21:13: warning: This simp argument is unused:
+  if_pos (show i = i from rfl)
+
+Hint: Omit it from the simp argument list.
+  simp only ̵[̵i̵f̵_̵p̵o̵s̵ ̵(̵s̵h̵o̵w̵ ̵i̵=̵i̵ ̵f̵r̵o̵m̵ ̵r̵f̵l̵)̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeRectPairChordTotal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

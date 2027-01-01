@@ -1,0 +1,6 @@
+'B7ActualOldOriginalObsGauge.actual_A_sameLaw_commonSupport_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_sameLaw_commonSupport_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

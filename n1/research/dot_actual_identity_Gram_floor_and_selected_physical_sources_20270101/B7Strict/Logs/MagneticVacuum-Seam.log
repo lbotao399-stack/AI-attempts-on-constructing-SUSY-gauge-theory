@@ -1,0 +1,45 @@
+src/MagneticVacuum/Seam.lean:24:37: warning: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  simp [traceReal, Matrix.trace, M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵ ̵Fin.sum_univ_two, Matrix.vecMul, dotProduct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/MagneticVacuum/Seam.lean:29:37: warning: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  simp [traceReal, Matrix.trace, M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵ ̵Fin.sum_univ_two, Matrix.vecMul, dotProduct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/MagneticVacuum/Seam.lean:33:26: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/MagneticVacuum/Seam.lean:36:26: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/MagneticVacuum/Seam.lean:39:26: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/MagneticVacuum/Seam.lean:59:32: warning: This simp argument is unused:
+  and_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [Prod.mk.injEq, eq_comm, a̵n̵d̵_̵a̵s̵s̵o̵c̵,̵ ̵ite_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MagneticVacuum.negative_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticVacuum.step_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticVacuum.flat_row' depends on axioms: [propext, Classical.choice, Quot.sound]

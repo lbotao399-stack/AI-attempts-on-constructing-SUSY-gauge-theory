@@ -1,0 +1,10 @@
+'Step17Source.Occupied.Marked.rawTopGroupProductEntrySmoothAt432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopGroupInverseEntrySmoothAt432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopGroupExpEntrySmoothAt432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawJointNoiseFlatSmooth432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
