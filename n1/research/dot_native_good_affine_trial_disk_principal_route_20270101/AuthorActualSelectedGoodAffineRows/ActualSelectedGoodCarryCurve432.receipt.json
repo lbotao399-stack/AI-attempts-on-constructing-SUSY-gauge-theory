@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "Mathlib.Analysis.Calculus.FDeriv.Congr": "0a499a745aadd8d9a466aa442a6f3128e51eaba184bb866278add600b09e9db4",
+    "Mathlib.Analysis.Calculus.FDeriv.Mul": "bfee28d5961b27ebadc7b0c8e0cd245c3d2f95ff00313bd2f8242b2d4b32200a",
+    "OriginalActualPhysicalRowPriceBinding851": "51fb29994e545e99b43074a95e30f56f8fa2e755251d37e2a859f44a6606a31e"
+  },
+  "exit": 0,
+  "logSHA256": "75c999f5bb74e4b01a75086cd00efdd39acfb5f83bdfaee839c068ded0810858",
+  "module": "ActualSelectedGoodCarryCurve432",
+  "objectSHA256": "768cb56c84506cead3396d3eb1d0f84d404fd02427c7a13481264566e2fb2a64",
+  "sourceSHA256": "8ed9495736b25fd74dce00d5725e5b5376f0cfa0709deeb84b2272936cc3c740",
+  "wallSeconds": 9.317934496997623
+}
