@@ -10,6 +10,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 * [Signed extraction](signed-charge.md) isolates the true single unit in the determinant formula and separates mixing and multiple gauge copies. In the reflected convention the three candidate arrows have nominal sector $-1$.
 * [An ordered contact](index-contact.md) bounds one antisymmetric double Ward contact between $0.91$ and $1.017$ times the mass mark on every negative overlap kernel after normalization. The absolute sector intensity remains open. Run `python3 -I -B test_np_ward.py` for the finite checks, including four-axis antiperiodic lattices with eight exact zero modes.
 
+* [Localization](local-contact.md) removes the diagonal at fixed period. [The coefficient](contact-limit.md) and [higher contacts](higher-contacts.md) give additive convergence to the same signed mass marks on separated windows, under the original marked estimates. [Exact identities](test_np_comparison.py) include the noncommuting Wilson square and the local curvature bound.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
