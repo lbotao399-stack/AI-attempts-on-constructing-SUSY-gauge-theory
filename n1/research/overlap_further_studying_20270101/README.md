@@ -40,6 +40,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Low words](low-words.md) recovers a spanning system on every fixed cut from separated fields through $9/2$. [Lift ranks](lift-ranks.md) gives a physical charge reconstruction and a four-rank formula for every drop with quantitative singular value bounds. [A single scale](square-shell.md) fits the chiral subtraction using at most four low insertions, including the shell. The underlying field estimates, numerical ranks and auxiliary comparison remain open. See the [rational evaluation](lift_ranks.py) and [tests](test_np_lift_ranks.py).
 
+* [Mass minors](mass-minors.md) bounds the whole fixed-degree vector of unnormalized fermion insertions by the central coefficients of one mass polynomial, tested on [90 finite frames](test_np_mass_minors.py). [Periodic rows](periodic-rows.md) gives a cutoff bound on the moving equations and identifies the limited null tests needed for the periodic shell comparison, conditional on the common marked estimates.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
