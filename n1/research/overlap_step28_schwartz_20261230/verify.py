@@ -974,6 +974,12 @@ INPUTS = (
     "ChargeLimit.Propagator.flat",
     "ChargeLimit.Propagator.green",
     "ChargeLimit.Propagator.fourier",
+    "ChargeLimit.Schatten.hs",
+    "ChargeLimit.Schatten.load",
+    "ChargeLimit.Schatten.line",
+    "ChargeLimit.Propagator.Clean",
+    "ChargeLimit.Propagator.Free",
+    "ChargeLimit.Propagator.colorLoad",
 )
 
 

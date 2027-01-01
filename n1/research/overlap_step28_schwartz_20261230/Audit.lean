@@ -2287,6 +2287,25 @@ open ChargeLimit.Physical
 #check ChargeLimit.Propagator.row
 #check ChargeLimit.Propagator.col
 #check ChargeLimit.Propagator.uniform
+#check ChargeLimit.Schatten.square
+#check ChargeLimit.Schatten.adjoint
+#check ChargeLimit.Schatten.trace
+#check ChargeLimit.Schatten.operator
+#check ChargeLimit.Schatten.left
+#check ChargeLimit.Schatten.right
+#check ChargeLimit.Schatten.same
+#check ChargeLimit.Schatten.insert
+#check ChargeLimit.Schatten.sandwich
+#check ChargeLimit.Schatten.weighted
+#check ChargeLimit.Schatten.entry
+#check ChargeLimit.Propagator.spin_basis
+#check ChargeLimit.Propagator.wilson_free
+#check ChargeLimit.Propagator.flat_free
+#check ChargeLimit.Propagator.green_clean
+#check ChargeLimit.Propagator.weighted_square
+#check ChargeLimit.Propagator.probe
+#check ChargeLimit.Propagator.color_trace
+#check ChargeLimit.Propagator.trace_pair
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4557,6 +4576,25 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Propagator.row
 #print axioms ChargeLimit.Propagator.col
 #print axioms ChargeLimit.Propagator.uniform
+#print axioms ChargeLimit.Schatten.square
+#print axioms ChargeLimit.Schatten.adjoint
+#print axioms ChargeLimit.Schatten.trace
+#print axioms ChargeLimit.Schatten.operator
+#print axioms ChargeLimit.Schatten.left
+#print axioms ChargeLimit.Schatten.right
+#print axioms ChargeLimit.Schatten.same
+#print axioms ChargeLimit.Schatten.insert
+#print axioms ChargeLimit.Schatten.sandwich
+#print axioms ChargeLimit.Schatten.weighted
+#print axioms ChargeLimit.Schatten.entry
+#print axioms ChargeLimit.Propagator.spin_basis
+#print axioms ChargeLimit.Propagator.wilson_free
+#print axioms ChargeLimit.Propagator.flat_free
+#print axioms ChargeLimit.Propagator.green_clean
+#print axioms ChargeLimit.Propagator.weighted_square
+#print axioms ChargeLimit.Propagator.probe
+#print axioms ChargeLimit.Propagator.color_trace
+#print axioms ChargeLimit.Propagator.trace_pair
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5599,5 +5637,11 @@ run_cmd do
   checkInput env `ChargeLimit.Propagator.flat true
   checkInput env `ChargeLimit.Propagator.green true
   checkInput env `ChargeLimit.Propagator.fourier true
+  checkInput env `ChargeLimit.Schatten.hs true
+  checkInput env `ChargeLimit.Schatten.load true
+  checkInput env `ChargeLimit.Schatten.line true
+  checkInput env `ChargeLimit.Propagator.Clean true
+  checkInput env `ChargeLimit.Propagator.Free true
+  checkInput env `ChargeLimit.Propagator.colorLoad true
 
 end ChargeLimitAudit

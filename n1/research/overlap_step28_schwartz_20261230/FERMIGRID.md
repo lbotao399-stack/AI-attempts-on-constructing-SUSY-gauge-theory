@@ -1,6 +1,6 @@
 # A uniform massless free row bound at every cut
 
-[Dispersion](DISPERSION.md) · [Growing periods](GROWING.md) · [Verification](VERIFY.md)
+[Dispersion](DISPERSION.md) · [Trace insertions](MASSLESSTRACE.md) · [Growing periods](GROWING.md) · [Verification](VERIFY.md)
 
 Let $D_0$ be `Paper.overlap cut (trivialField N)` and $G=D_0^{-1}$.
 The [two inverse identities](ChargeLimit/FermiGreen.lean) use the
