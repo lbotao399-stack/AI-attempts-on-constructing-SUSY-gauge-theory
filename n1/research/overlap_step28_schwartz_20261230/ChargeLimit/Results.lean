@@ -260,6 +260,7 @@ import ChargeLimit.GSStep
 import ChargeLimit.Periodic.EndPoint
 import ChargeLimit.Bulk.EndPoint
 import ChargeLimit.Plaquettes.EndPoint
+import ChargeLimit.JointLaw.EndPoint
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

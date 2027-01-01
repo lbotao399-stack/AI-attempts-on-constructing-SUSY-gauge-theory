@@ -2877,6 +2877,31 @@ open ChargeLimit.Physical
 #check ChargeLimit.Plaquettes.ordered_zero
 #check ChargeLimit.Plaquettes.supply
 #check ChargeLimit.Plaquettes.physical
+#check ChargeLimit.JointLaw.Aligned.law
+#check ChargeLimit.JointLaw.conditional
+#check ChargeLimit.JointLaw.closest
+#check ChargeLimit.JointLaw.expense
+#check ChargeLimit.JointLaw.prediction
+#check ChargeLimit.JointLaw.coercive
+#check ChargeLimit.JointLaw.quadratic
+#check ChargeLimit.JointLaw.spectral
+#check ChargeLimit.JointLaw.constant
+#check ChargeLimit.JointLaw.Spectral.full
+#check ChargeLimit.JointLaw.Spectral.eigenvalues
+#check ChargeLimit.JointLaw.Spectral.determinant
+#check ChargeLimit.JointLaw.chiral_scale
+#check ChargeLimit.JointLaw.Spectral.chiral_det
+#check ChargeLimit.JointLaw.compact
+#check ChargeLimit.JointLaw.limit_bounds
+#check ChargeLimit.JointLaw.positive
+#check ChargeLimit.JointLaw.nonsingular
+#check ChargeLimit.JointLaw.opposite
+#check ChargeLimit.JointLaw.strong
+#check ChargeLimit.JointLaw.simultaneous
+#check ChargeLimit.JointLaw.physical
+#check ChargeLimit.JointLaw.Budget.chain
+#check ChargeLimit.JointLaw.zero
+#check ChargeLimit.JointLaw.variational
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5737,6 +5762,31 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Plaquettes.ordered_zero
 #print axioms ChargeLimit.Plaquettes.supply
 #print axioms ChargeLimit.Plaquettes.physical
+#print axioms ChargeLimit.JointLaw.Aligned.law
+#print axioms ChargeLimit.JointLaw.conditional
+#print axioms ChargeLimit.JointLaw.closest
+#print axioms ChargeLimit.JointLaw.expense
+#print axioms ChargeLimit.JointLaw.prediction
+#print axioms ChargeLimit.JointLaw.coercive
+#print axioms ChargeLimit.JointLaw.quadratic
+#print axioms ChargeLimit.JointLaw.spectral
+#print axioms ChargeLimit.JointLaw.constant
+#print axioms ChargeLimit.JointLaw.Spectral.full
+#print axioms ChargeLimit.JointLaw.Spectral.eigenvalues
+#print axioms ChargeLimit.JointLaw.Spectral.determinant
+#print axioms ChargeLimit.JointLaw.chiral_scale
+#print axioms ChargeLimit.JointLaw.Spectral.chiral_det
+#print axioms ChargeLimit.JointLaw.compact
+#print axioms ChargeLimit.JointLaw.limit_bounds
+#print axioms ChargeLimit.JointLaw.positive
+#print axioms ChargeLimit.JointLaw.nonsingular
+#print axioms ChargeLimit.JointLaw.opposite
+#print axioms ChargeLimit.JointLaw.strong
+#print axioms ChargeLimit.JointLaw.simultaneous
+#print axioms ChargeLimit.JointLaw.physical
+#print axioms ChargeLimit.JointLaw.Budget.chain
+#print axioms ChargeLimit.JointLaw.zero
+#print axioms ChargeLimit.JointLaw.variational
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -7255,5 +7305,30 @@ run_cmd do
   checkInput env `ChargeLimit.Plaquettes.ordered_zero true
   checkInput env `ChargeLimit.Plaquettes.supply true
   checkInput env `ChargeLimit.Plaquettes.physical true
+  checkInput env `ChargeLimit.JointLaw.Aligned.law true
+  checkInput env `ChargeLimit.JointLaw.conditional true
+  checkInput env `ChargeLimit.JointLaw.closest true
+  checkInput env `ChargeLimit.JointLaw.expense true
+  checkInput env `ChargeLimit.JointLaw.prediction true
+  checkInput env `ChargeLimit.JointLaw.coercive true
+  checkInput env `ChargeLimit.JointLaw.quadratic true
+  checkInput env `ChargeLimit.JointLaw.spectral true
+  checkInput env `ChargeLimit.JointLaw.constant true
+  checkInput env `ChargeLimit.JointLaw.Spectral.full true
+  checkInput env `ChargeLimit.JointLaw.Spectral.eigenvalues true
+  checkInput env `ChargeLimit.JointLaw.Spectral.determinant true
+  checkInput env `ChargeLimit.JointLaw.chiral_scale true
+  checkInput env `ChargeLimit.JointLaw.Spectral.chiral_det true
+  checkInput env `ChargeLimit.JointLaw.compact true
+  checkInput env `ChargeLimit.JointLaw.limit_bounds true
+  checkInput env `ChargeLimit.JointLaw.positive true
+  checkInput env `ChargeLimit.JointLaw.nonsingular true
+  checkInput env `ChargeLimit.JointLaw.opposite true
+  checkInput env `ChargeLimit.JointLaw.strong true
+  checkInput env `ChargeLimit.JointLaw.simultaneous true
+  checkInput env `ChargeLimit.JointLaw.physical true
+  checkInput env `ChargeLimit.JointLaw.Budget.chain true
+  checkInput env `ChargeLimit.JointLaw.zero true
+  checkInput env `ChargeLimit.JointLaw.variational true
 
 end ChargeLimitAudit

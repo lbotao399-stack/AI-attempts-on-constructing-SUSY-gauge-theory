@@ -75,8 +75,10 @@ at every positive integer period and real coupling. All entries have
 absolute value at most $10^{-6}$, and
 $G_{pq}^2<G_{pp}G_{qq}$ for distinct indices by
 [the two-by-two minor test](ChargeLimit/PlaquetteBounds.lean).
-These statements do not require a mod-four window. They give no
-volume-uniform lower bound on the smallest eigenvalue.
+These statements do not require a mod-four window. The
+[joint thermal estimate](CHIRALSCALE.md) gives a volume-uniform
+lower bound on the smallest eigenvalue of $\beta G$ for large
+$\beta$ with bounded $\log\beta/N^4$ and $N\ge2$.
 
 ## The sign and the number of powers of the spacing
 

@@ -132,6 +132,8 @@ See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [the common pressure of the original Wilson and massless integrals](BULK.md),
 [normalized action tails and a restricted construction criterion](ACTION.md),
 [the local thermal scale and variational bound](THERMALFIELD.md),
+[the six-face joint law](SIXFACES.md),
+[simultaneous chiral limits with one scalar](CHIRALSCALE.md),
 [an integral-free criterion for a signed contact](LOCALCOST.md),
 [positive-mass bounds for the massless expectation](MASS.md),
 [fixed-order control using only massless scalar moments](SCALAR.md),
@@ -363,7 +365,11 @@ $-72N^4\log\beta$ term. [The action tail](ACTION.md) is small even
 for mixed words normalized by the massless vacuum.
 [The local theorem](THERMALFIELD.md) gives the exact order $1/\beta$
 of the mean squared plaquette distance, at every fine offset and
-both sizes, if $\log\beta/N^4$ stays bounded.
+both sizes, if $\log\beta/N^4$ stays bounded. Even the best continuous
+[prediction of a face from the other five](SIXFACES.md) has mean square
+Pauli error bounded below by this order. The resulting spectral bounds
+give [two nonsingular chiral contact coefficients](CHIRALSCALE.md)
+along a common subsequence with $Z=(\sqrt\beta/a^2)1$.
 
 [Optimizing the comparison mass](MASS.md) keeps the massless
 numerator, denominator and field mixing unchanged. For any nonempty
