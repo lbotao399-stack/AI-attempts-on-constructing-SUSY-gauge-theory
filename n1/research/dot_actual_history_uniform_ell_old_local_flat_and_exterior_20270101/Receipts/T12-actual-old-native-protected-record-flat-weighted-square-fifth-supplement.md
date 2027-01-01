@@ -1,0 +1,54 @@
+# Actual old protected record and weighted physical flat-square fifth native supplement
+
+Lean 4.32 trust-zero replay, no sorry, all printed theorem roots standard3. Exact geometry-only splits: ActualFramePairRoutes and ActualFrameRoute data, original ActualOrderedStationaryFrameTable table/all-order physical reads, original ActualFirstProtectedBondRecord with same zL,zR and exact J-fold member/lift/rootSpacing, original protected complete reference MID read definition. The same record is evaluated directly in the OLD N native cochain (not hard-half), true normalized pair/connector weights. Native actual gradient/full-read cap and old crossing geometry composed into physical weighted fine curl + rooted-noise pointwise square; actual old internal geometry weighted square likewise. We retain explicit same-lift local finite support registration, positive bank and roots/tree-zero, and actual positive cdfine and κ. This eliminates a standalone pointwise flat Poincare premise, not whole selected measured row population. Analytic same-record DQ equality, literal selected row registration and full three-color overlap floor remain separate. Future full numerical modules import these literal core definitions instead of redeclaring.
+
+```
+cbcc7282f8b563976074e43eee71d3325919e2e9c2c598e92cb9d4cb8854b258  imports/ActualFirstVariableBox432.lean
+fd11dec144922c2ee1d5821d3a1b45e537b86c41a4805824f5cec6e83701801d  imports/ActualFirstVariableBox432.olean
+9943a2b30237e006e8b9d4428025c6fc7b73a354db2992e9593ef49a2c24670b  logs/ActualFirstVariableBox432.log
+```
+```
+5b30c036770f03542d97b26b9f1250bb5b5295c27843def8aaaab9995d97b5b3  imports/ActualProtectedRecordGeometryCore432.lean
+836943135601f92da7556e5e6156fa238252de7625d89d5a8110dbe6ff1c2a4c  imports/ActualProtectedRecordGeometryCore432.olean
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  logs/ActualProtectedRecordGeometryCore432.log
+```
+```
+8e577ba06453a9d6a87e08697b82d766ffe783720c0b72b3eb2e565bc8bbc7e5  imports/ActualProtectedRecordRootedLinearCore432.lean
+ba459be316ba34c981d97752db4c3e808b1a8cc2813e9e0722f3a19eba0cf4ce  imports/ActualProtectedRecordRootedLinearCore432.olean
+d7c32a1b1b4f32b38391b098652e8ef70196e797fa5e4d38bfd3ca49374b3804  logs/ActualProtectedRecordRootedLinearCore432.log
+```
+```
+5d6d94aa62cde9187059c1dba0a8322f594dfbf6c9ab4634622f1955568a107c  imports/ActualProtectedRecordCompleteReadCore432.lean
+7824d78cf6647453f03f098b6bae82d5be066b2b2eb499c579913ea2c0830ef3  imports/ActualProtectedRecordCompleteReadCore432.olean
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  logs/ActualProtectedRecordCompleteReadCore432.log
+```
+```
+cedf3e4c9d50907e1d622f13ad92c960e5a66cee36b81df5b4fee0e3e88f601e  imports/ActualFirstRecordRootedBondReadBound432.lean
+eb3326d790f6268f0d9b1e464f81f932e445f8133b0a7fdbd7a070e81c08387d  imports/ActualFirstRecordRootedBondReadBound432.olean
+db5017e1acd4a0b1bfff949792d7e350ded318cae5968252b42bdce9c3b7a314  logs/ActualFirstRecordRootedBondReadBound432.log
+```
+```
+c514a2ceb7de6e2755aa0c9df7dbbb47da9d41f64609efc45e7242cb486656d4  imports/ActualOldRecordCrossingRootedAxial432.lean
+c5c3f7e9dcc8bb04db511110974c4e7f0a24d391969aec3ae796c78bd8d8c79b  imports/ActualOldRecordCrossingRootedAxial432.olean
+b70a09ce10eb5d53d1de6018cd516a5db5672c9b4a237684491fab87ef14ef1b  logs/ActualOldRecordCrossingRootedAxial432.log
+```
+```
+2d2f904b42c307f3271fd4570ed7f751d8880ae3c8c6677ad42dff9733eb915f  imports/ActualOldRecordCrossingCurlEnergy432.lean
+9329793138eca460f309d2956030f37b5a330f0f610ab1cbcde3d817465e59c8  imports/ActualOldRecordCrossingCurlEnergy432.olean
+8dda81ed8eb9622d232d858daabb1d501f2c5371cbd16d5f05be403d2af90bdc  logs/ActualOldRecordCrossingCurlEnergy432.log
+```
+```
+d8ad7a76102b249c1fcd2c6e27daa79cb7dc50da464c238b2edafd041c22c54a  imports/ActualOldLocalFlatWeightedRowEnergy432.lean
+4f0b3b25046a8aaafd9fe53e36e23d0df4835d2fc26a80a39632e90e6910936d  imports/ActualOldLocalFlatWeightedRowEnergy432.olean
+c5ee2e842d3b5b4c92bccdf05c2f874a8499417ab37e9eeb3cbf7d31879347d1  logs/ActualOldLocalFlatWeightedRowEnergy432.log
+```
+```
+eb22cf1932f0d6976950025961c6fa67ecaa0b6877debdbe4f8640c5a31a5cfe  imports/ActualOldRecordCrossingPhysicalFlatSquare432.lean
+ca094a5644176fd4506d92b56dc5d3d7f9fcac1d162304eb2bb4c82f7cd9aa10  imports/ActualOldRecordCrossingPhysicalFlatSquare432.olean
+80be776e5e36feb36e23907adb912efadd381e4fde7dcd24c48584f105249451  logs/ActualOldRecordCrossingPhysicalFlatSquare432.log
+```
+```
+54ebe5d26a189c213d7983c3c4581a8e8c132b2ffc9f438715f7390105504ba4  imports/ActualOldLocalInternalPhysicalFlatSquare432.lean
+35d09fd0a4d97b63791acb1ae03cec2b0b430539072e1730413b856ef58bf3c7  imports/ActualOldLocalInternalPhysicalFlatSquare432.olean
+2319f0b340194060dc8b83cba7df1572c49c15cda925b125a7983fe0d066b2e0  logs/ActualOldLocalInternalPhysicalFlatSquare432.log
+```

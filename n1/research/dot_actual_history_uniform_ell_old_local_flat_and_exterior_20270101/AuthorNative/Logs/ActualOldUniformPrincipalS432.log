@@ -1,0 +1,15 @@
+ActualOldUniformPrincipalS432.lean:50:33: warning: This simp argument is unused:
+  ← Real.exp_add
+
+Hint: Omit it from the simp argument list.
+  simp [̵n̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵p̵o̵w̵_̵t̵w̵o̵,̵←̵R̵e̵a̵l̵.̵e̵x̵p̵_̵a̵d̵d̵]̵[̲n̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲,̲ ̲p̲o̲w̲_̲t̲w̲o̲]̲
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldUniformPrincipalS432.lean:52:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.actualOldDiagonalHistoryUniformSUpper432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
