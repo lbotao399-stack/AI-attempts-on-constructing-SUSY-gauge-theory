@@ -1,0 +1,3 @@
+'B7ActualOldOriginalObsGauge.actual_AP_uniform_local_polarity_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

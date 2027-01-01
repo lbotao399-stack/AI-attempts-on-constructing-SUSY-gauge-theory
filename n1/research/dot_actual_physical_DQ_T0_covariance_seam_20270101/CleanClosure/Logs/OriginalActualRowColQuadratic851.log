@@ -1,0 +1,6 @@
+'XuGap.ActualRowColQuadratic851.actualAbsRowMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRowColQuadratic851.actualAbsColMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRowColQuadratic851.actualSymRowCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRowColQuadratic851.actualSymColCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRowColQuadratic851.actualQuadraticAbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRowColQuadratic851.actualSymmetricRowColBounds' depends on axioms: [propext, Classical.choice, Quot.sound]

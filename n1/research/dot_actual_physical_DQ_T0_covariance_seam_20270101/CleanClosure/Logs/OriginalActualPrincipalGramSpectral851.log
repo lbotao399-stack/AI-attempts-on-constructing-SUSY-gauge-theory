@@ -1,0 +1,10 @@
+'XuGap.ActualPrincipalGramSpectral851.actualPrincipalBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualPrincipalGramSpectral851.actualPositiveMatrixNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualPrincipalGramSpectral851.actualResolventPowerContraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualPrincipalGramSpectral851.actualPrincipalSpectralPowers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

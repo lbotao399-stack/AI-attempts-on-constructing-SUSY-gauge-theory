@@ -1,0 +1,4 @@
+'XuGap.originalGaussianSeparated944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGaussianOneRatio944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGaussianTiltRatio944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalGaussianTiltBound944' depends on axioms: [propext, Classical.choice, Quot.sound]

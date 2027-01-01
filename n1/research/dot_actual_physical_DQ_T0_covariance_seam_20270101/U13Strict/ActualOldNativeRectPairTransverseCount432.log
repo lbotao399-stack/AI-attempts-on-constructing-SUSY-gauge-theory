@@ -1,0 +1,10 @@
+ActualOldNativeRectPairTransverseCount432.lean:71:76: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [̵A̵c̵t̵u̵a̵l̵S̵t̵a̵t̵i̵o̵n̵a̵r̵y̵R̵e̵c̵t̵P̵o̵i̵n̵t̵4̵3̵2̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵p̵r̵o̵d̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵]̵[̲A̲c̲t̲u̲a̲l̲S̲t̲a̲t̲i̲o̲n̲a̲r̲y̲R̲e̲c̲t̲P̲o̲i̲n̲t̲4̲3̲2̲,̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲c̲a̲r̲d̲_̲p̲r̲o̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualStationaryPairTransverseCount432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

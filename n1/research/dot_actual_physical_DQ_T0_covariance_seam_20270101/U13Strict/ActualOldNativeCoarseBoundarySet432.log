@@ -1,0 +1,20 @@
+ActualOldNativeCoarseBoundarySet432.lean:22:13: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵s̵h̵o̵w̵ ̵(̵1̵:̵F̵i̵n̵ ̵2̵)̵≠̵0̵[̲s̲h̲o̲w̲ ̲(̲1̲ ̲:̲ ̲F̲i̲n̲ ̲2̲)̲ ̲≠̲ ̲0̲ by d̵e̵c̵i̵d̵e̵,̵i̵f̵_̵n̵e̵g̵]̵d̲e̲c̲i̲d̲e̲,̲ ̲i̲f̲_̲n̲e̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeCoarseBoundarySet432.lean:22:51: warning: This simp argument is unused:
+  if_neg
+
+Hint: Omit it from the simp argument list.
+  simp only [if_pos r̵f̵l̵,̵s̵h̵o̵w̵ ̵(̵1̵:̵F̵i̵n̵ ̵2̵)̵≠̵0̵r̲f̲l̲,̲ ̲s̲h̲o̲w̲ ̲(̲1̲ ̲:̲ ̲F̲i̲n̲ ̲2̲)̲ ̲≠̲ ̲0̲ by d̵e̵c̵i̵d̵e̵,̵i̵f̵_̵n̵e̵g̵]̵d̲e̲c̲i̲d̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeCoarseBoundarySetSum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeCoarseBoundarySetCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

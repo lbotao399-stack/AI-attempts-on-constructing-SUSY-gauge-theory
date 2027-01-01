@@ -1,0 +1,16 @@
+src/B7ActualOldOriginalAPLocalPowers432.lean:43:37: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵w̵i̵l̵s̵o̵n̵L̵a̵p̵,̵M̵a̵g̵n̵e̵t̵i̵c̵.̵w̵i̵l̵s̵o̵n̵L̵a̵p̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵n̵o̵N̵e̵a̵r̵_̵s̵l̵o̵t̵ ̵h̵,̵h̵1̵.̵1̵,̵h̵1̵.̵2̵,̵h̵2̵.̵1̵,̵h̵2̵.̵2̵]̵[̲w̲i̲l̲s̲o̲n̲L̲a̲p̲,̲ ̲M̲a̲g̲n̲e̲t̲i̲c̲.̲w̲i̲l̲s̲o̲n̲L̲a̲p̲,̲ ̲n̲o̲N̲e̲a̲r̲_̲s̲l̲o̲t̲ ̲h̲,̲ ̲h̲1̲.̲1̲,̲ ̲h̲1̲.̲2̲,̲ ̲h̲2̲.̲1̲,̲ ̲h̲2̲.̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/B7ActualOldOriginalAPLocalPowers432.lean:63:50: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵w̵i̵l̵s̵o̵n̵X̵,̵M̵a̵t̵r̵i̵x̵.̵s̵u̵m̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵n̵o̵N̵e̵a̵r̵_̵s̵l̵o̵t̵ ̵h̵,̵h̵A̵,̵h̵P̵,̵(̵a̵c̵t̵u̵a̵l̵_̵o̵f̵f̵N̵e̵a̵r̵_̵l̵a̵p̵[̲w̲i̲l̲s̲o̲n̲X̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲u̲m̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲ ̲n̲o̲N̲e̲a̲r̲_̲s̲l̲o̲t̲ ̲h̲,̲ ̲h̲A̲,̲ ̲h̲P̲,̲
+  ̲ ̲ ̲ ̲ ̲(̲a̲c̲t̲u̲a̲l̲_̲o̲f̲f̲N̲e̲a̲r̲_̲l̲a̲p̲ U _ i j h).1, (actual_offNear_lap U _ i j h).2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'B7ActualOldOriginalObsGauge.actual_AP_local_power' depends on axioms: [propext, Classical.choice, Quot.sound]

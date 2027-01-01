@@ -1,0 +1,15 @@
+src/B7ActualOldOriginalAPWilsonSeamRank432.lean:69:37: warning: This simp argument is unused:
+  pow_succ
+
+Hint: Omit it from the simp argument list.
+  simp [Fintype.card_prod, ̲Transverse, ̲pow_s̵u̵c̵c̵,̵p̵o̵w̵_̵two, ̲mul_assoc] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/B7ActualOldOriginalAPWilsonSeamRank432.lean:69:46: warning: This simp argument is unused:
+  pow_two
+
+Hint: Omit it from the simp argument list.
+  simp [Fintype.card_prod, ̲Transverse, ̲pow_succ,p̵o̵w̵_̵t̵w̵o̵,̵ ̲mul_assoc] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'B7ActualOldOriginalObsGauge.actual_AP_Wilson_rank_le' depends on axioms: [propext, Classical.choice, Quot.sound]
