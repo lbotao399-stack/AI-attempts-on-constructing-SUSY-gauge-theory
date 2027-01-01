@@ -1,0 +1,12 @@
+ActualOldNativeSplitPhysicalGramCutSupported432.lean:106:26: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldNativeSplitPhysicalGramCutSupported432.lean:106:26: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.Marked.actualOldNativeSplitPhysicalGramCutSupported432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeMixedGramScaleCancel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

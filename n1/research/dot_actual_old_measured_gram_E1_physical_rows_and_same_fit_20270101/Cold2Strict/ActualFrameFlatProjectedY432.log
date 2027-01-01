@@ -1,0 +1,25 @@
+ActualFrameFlatProjectedY432.lean:15:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualFrameMeanMatrixRead432`:
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualFrameFlatProjectedY432.lean:99:24: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualFrameFlatProjectedY432.lean:99:24: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualFrameFlatProjectedY432.lean:129:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualFrameInputDerivativeMulVec432`:
+  [Nonempty I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualFrameFlatJacobianEqH0432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFrameFlatInputDerivativeMean432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

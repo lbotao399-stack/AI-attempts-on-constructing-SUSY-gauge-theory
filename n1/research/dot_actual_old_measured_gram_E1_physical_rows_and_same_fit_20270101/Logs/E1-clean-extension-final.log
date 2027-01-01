@@ -1,0 +1,12 @@
+REUSED from clean exact MN source build 411 unchanged source modules; 34 new modules
+RECEIPT resume 436 modules
+PASS 437 ActualProtectedRecordRootedLinearCore432
+PASS 438 ActualOldNativeSharedRootGradient432
+PASS 439 ActualOldNativeSharedRootGradientFamily432
+PASS 440 ActualOldNativeRecordStraightRebind432
+PASS 441 ActualOldNativeRootedPhysicalNoiseRebind432
+PASS 442 ActualOldNativeScheduledRootedRecordE1Transfer432
+PASS 443 ActualOldNativeSharedRootRecordsFromSite432
+PASS 444 ActualOldNativeScheduledSharedSiteE1Transfer432
+PASS 445 ActualOldNativeScheduledRealSharedSiteE1Transfer432
+PASS exact clean extended real E1 445

@@ -1,0 +1,40 @@
+ActualFrameFullPairFlatTangent432.lean:22:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualFramePairMatrixFlatZero432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualFrameFullPairFlatTangent432.lean:28:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualFramePairMatrixFlatTangent432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualFrameFullPairFlatTangent432.lean:91:4: warning: This simp argument is unused:
+  Matrix.smul_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵F̵r̵a̵m̵e̵L̵i̵e̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵t̵w̵o̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵t̵h̵r̵e̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵c̵o̵l̵o̵r̵B̵a̵s̵i̵s̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵i̵m̵]̵[̲a̲c̲t̲u̲a̲l̲F̲r̲a̲m̲e̲L̲i̲e̲,̲ ̲F̲i̲n̲.̲s̲u̲m̲_̲u̲n̲i̲v̲_̲t̲w̲o̲,̲ ̲F̲i̲n̲.̲s̲u̲m̲_̲u̲n̲i̲v̲_̲t̲h̲r̲e̲e̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲,̲ ̲c̲o̲l̲o̲r̲B̲a̲s̲i̲s̲,̲
+  ̲ ̲ ̲ ̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲i̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFrameFullPairFlatTangent432.lean:91:22: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp [actualFrameLie, ̲Fin.sum_univ_two, ̲Fin.sum_univ_three,
+  ̵  ̵ ̵ ̵Matrix.smul_apply,s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵ ̲colorBasis,
+  ̲ ̲ ̲ ̲ ̲Complex.mul_re, ̲Complex.mul_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualFrameFullPairFlatTangent432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFrameLieFrobenius432' depends on axioms: [propext, Classical.choice, Quot.sound]

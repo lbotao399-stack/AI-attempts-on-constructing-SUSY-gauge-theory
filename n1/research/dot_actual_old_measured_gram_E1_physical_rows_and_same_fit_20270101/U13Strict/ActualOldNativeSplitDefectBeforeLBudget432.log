@@ -1,0 +1,24 @@
+ActualOldNativeSplitDefectBeforeLBudget432.lean:12:13: warning: Variable name `hKf` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldNativeSplitDefectBeforeLBudget432.lean:12:23: warning: Variable name `hKn` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldNativeSplitDefectBeforeLBudget432.lean:12:33: warning: Variable name `hKc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldNativeSplitDefectBeforeLBudget432.lean:28:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualOldNativeSplitDefectBeforeLBudget432.lean:40:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldNativeSplitDefectBeforeLBudget432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
