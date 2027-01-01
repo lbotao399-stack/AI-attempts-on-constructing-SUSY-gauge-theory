@@ -1,0 +1,12 @@
+Step05ActualNativeGaugeOrbitFineLog432.lean:28:38: warning: This simp argument is unused:
+  actualOldFrameExpZero432
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵G̵a̵u̵g̵e̵O̵r̵b̵i̵t̵F̵i̵n̵e̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵L̵o̵c̵a̵l̵G̵a̵u̵g̵e̵F̵i̵e̵l̵d̵4̵3̵2̵,̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵G̵a̵u̵g̵e̵C̵u̵r̵v̵e̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵O̵l̵d̵P̵h̵y̵s̵i̵c̵a̵l̵I̵n̵s̵e̵r̵t̵e̵d̵F̵i̵e̵l̵d̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵F̵r̵a̵m̵e̵E̵x̵p̵Z̵e̵r̵o̵4̵3̵2̵]̵[̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲G̲a̲u̲g̲e̲O̲r̲b̲i̲t̲F̲i̲n̲e̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲L̲o̲c̲a̲l̲G̲a̲u̲g̲e̲F̲i̲e̲l̲d̲4̲3̲2̲,̲ ̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲G̲a̲u̲g̲e̲C̲u̲r̲v̲e̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲P̲h̲y̲s̲i̲c̲a̲l̲I̲n̲s̲e̲r̲t̲e̲d̲F̲i̲e̲l̲d̲4̲3̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeGaugeOrbitFineLogDerivative432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

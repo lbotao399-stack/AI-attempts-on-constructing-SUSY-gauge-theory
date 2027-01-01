@@ -1,0 +1,15 @@
+{
+  "mode": "Lean 4.32 trust=0; native source-prefix scope",
+  "exit": 0,
+  "sha256": {
+    "ActualPaperNativeRootedCanonicalWaveOnly432.lean": "43468aa3da1a83be6777f6d46058259a6e64db28e39628fef3c664ab3c8b83ee",
+    "ActualPaperNativeRootedCanonicalWaveOnly432.olean": "d44a2219552b27cb71c7441ff425c4fc82c18ececa176a22b8b01d4145341bad",
+    "logs-startup/ActualPaperNativeRootedCanonicalWaveOnly432.root3.log": "a6327f42ca0deb366a495d357f3180b292699b62b87de39df908df0b34508c9c",
+    "ActualPaperNativeRootedIonicMintPrefix432.lean": "06a9125221c9673d910d638c639095226beceeb197328ebe5fb9e69b9942491b",
+    "ActualPaperNativeRootedDenZIndependent432.lean": "7216982be97fa54bd319031a1223d37cd537c656b8f9fbde13cf0c45fbc3be3a",
+    "project/YM/CF/Vp929/Stage/API.lean": "b422658733ee299498c9f06f74b9750faaa2d3bcc7a48fb9ee2f1eef1148903a",
+    "project/YM/CF/Tap/Sink.lean": "a1c8518bcdb209af2da474b3c90744e3ed75a0a2d29604fb56b8d1b15ad421a0",
+    "project/YM/CF/Song/Agape.lean": "673482d6d5e80a99e071b56c766669af8115e1c7167f2afdc2b1d32c77615bc8",
+    "project/YM/CF/Vp929/Budget/Correction.lean": "e895a2bcce020e9a1281cc94c23e70a379ae71c34c7e6344d233dd0ac2f7b54a"
+  }
+}

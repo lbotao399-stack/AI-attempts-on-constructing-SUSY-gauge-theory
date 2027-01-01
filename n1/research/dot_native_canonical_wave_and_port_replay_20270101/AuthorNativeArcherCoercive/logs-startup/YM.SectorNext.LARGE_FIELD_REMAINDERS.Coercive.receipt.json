@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "YM.Next.FLUCTUATIONS.Sector": "474fcdaab71c54185cab34f4ed70e919b5ee590fd1bed3a6c3b54db221b57be1",
+    "YM.SectorNext.LARGE_FIELD_REMAINDERS.WeakTicket": "cfbb6c85898851d787d3d230fa5706bd84e6f907d939ff4135565a1d33b1e330"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.SectorNext.LARGE_FIELD_REMAINDERS.Coercive",
+  "objectSHA256": "fa35b896e4e113badfb2a6648e61ef699ae71cc992d97d59406870a0df1ff762",
+  "source": "YM/SectorNext/LARGE_FIELD_REMAINDERS/Coercive.lean",
+  "sourceSHA256": "0e9604ac89d188251eda26345ca8b55f4eb35161f435787655dba97482b83e2d"
+}
