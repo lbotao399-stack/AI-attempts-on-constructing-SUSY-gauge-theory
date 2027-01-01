@@ -1140,6 +1140,10 @@ INPUTS = (
     "ChargeLimit.BoxLaw.log_quadratic",
     "ChargeLimit.BoxLaw.Scores.expansion",
     "ChargeLimit.BoxLaw.Setup.expansion",
+    "ChargeLimit.BoxLaw.polarized_probe",
+    "ChargeLimit.BoxLaw.cubic_section",
+    "ChargeLimit.BoxLaw.quartic_section",
+    "ChargeLimit.BoxLaw.Expansion.compare",
 )
 
 
