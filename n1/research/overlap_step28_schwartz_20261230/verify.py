@@ -1095,6 +1095,11 @@ INPUTS = (
     "ChargeLimit.BoxLaw.Fit.frechet",
     "ChargeLimit.BoxLaw.setup",
     "ChargeLimit.BoxLaw.Setup.diagonal",
+    "ChargeLimit.BoxLaw.Tiles.weights",
+    "ChargeLimit.BoxLaw.Region.mass_error",
+    "ChargeLimit.BoxLaw.Setup.comparison",
+    "ChargeLimit.BoxLaw.entry",
+    "ChargeLimit.BoxLaw.Setup.entry_bound",
 )
 
 

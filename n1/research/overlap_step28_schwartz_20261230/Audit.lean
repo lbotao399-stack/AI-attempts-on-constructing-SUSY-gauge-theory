@@ -2531,6 +2531,12 @@ open ChargeLimit.Physical
 #check ChargeLimit.BoxLaw.setup
 #check ChargeLimit.BoxLaw.Setup.diagonal
 #check ChargeLimit.BoxLaw.Setup.symmetric
+#check ChargeLimit.BoxLaw.Invariant.stationary
+#check ChargeLimit.BoxLaw.Tiles.weights
+#check ChargeLimit.BoxLaw.Region.mass_error
+#check ChargeLimit.BoxLaw.Setup.tail_second
+#check ChargeLimit.BoxLaw.Setup.comparison
+#check ChargeLimit.BoxLaw.Setup.entry_bound
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5045,6 +5051,12 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.BoxLaw.setup
 #print axioms ChargeLimit.BoxLaw.Setup.diagonal
 #print axioms ChargeLimit.BoxLaw.Setup.symmetric
+#print axioms ChargeLimit.BoxLaw.Invariant.stationary
+#print axioms ChargeLimit.BoxLaw.Tiles.weights
+#print axioms ChargeLimit.BoxLaw.Region.mass_error
+#print axioms ChargeLimit.BoxLaw.Setup.tail_second
+#print axioms ChargeLimit.BoxLaw.Setup.comparison
+#print axioms ChargeLimit.BoxLaw.Setup.entry_bound
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6211,5 +6223,10 @@ run_cmd do
   checkInput env `ChargeLimit.BoxLaw.Fit.frechet true
   checkInput env `ChargeLimit.BoxLaw.setup true
   checkInput env `ChargeLimit.BoxLaw.Setup.diagonal true
+  checkInput env `ChargeLimit.BoxLaw.Tiles.weights true
+  checkInput env `ChargeLimit.BoxLaw.Region.mass_error true
+  checkInput env `ChargeLimit.BoxLaw.Setup.comparison true
+  checkInput env `ChargeLimit.BoxLaw.entry true
+  checkInput env `ChargeLimit.BoxLaw.Setup.entry_bound true
 
 end ChargeLimitAudit
