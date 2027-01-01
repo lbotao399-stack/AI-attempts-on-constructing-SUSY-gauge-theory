@@ -1,0 +1,633 @@
+{
+  "TargetGradedClusters.ActsOnProducts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.Bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.Bound.add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.Bound.cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.Bound.mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.Bound.raise": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.Bound.scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.Bound.split": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.Bound.unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.Bound.zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.Chart": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.Crosses": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.Fits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.Graded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.Index": [],
+  "TargetGradedClusters.LocalData": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.ProductOf": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.Pure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.Readings": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.Size": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.Table": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.Test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.Tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.add_conv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.add_log": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.all_box_moments": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.all_diameters": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.arrangement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.block": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.book": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.book_pure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.book_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.bounded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.clean": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.common_box": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.connected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.constant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.constantLog": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.conv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.conv_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.conv_assoc": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.conv_left_cancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.conv_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.conv_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.conv_swap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.conv_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.cost_log": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.cost_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.deg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.deg_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.deg_conv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.deg_power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.deg_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.deg_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.deg_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.diam": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.diam_cases": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.diam_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.distribution_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.distribution_series": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.euler": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.euler_partial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.even_commutes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.factored": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.finite_relative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.invert": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.joint_series": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.le_diam": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.left_empty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.left_union": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.majorant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.mixed_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.mode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.mode_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.moments": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.off_log": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.off_power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.on_one_side": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.order": [],
+  "TargetGradedClusters.pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.partial_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.passive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.passive_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.perturb": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.power_zeros": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.powers_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.powers_diff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.prefactor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.prefactor_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.product_modes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.prof": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.profile_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.pure_center": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.pure_conv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.pure_deg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.pure_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.rapid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.relative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.restrictTo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.right_empty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.right_union": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.scaleAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.scale_out": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.series": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.series_diff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.series_empty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.shell": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.shuffle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.shuffle_abs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.splitValue": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.sub_conv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.summand": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.swap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.to_schwartz": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.transfer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.translate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.triples": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.unitTable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.unit_conv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGradedClusters.unit_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
