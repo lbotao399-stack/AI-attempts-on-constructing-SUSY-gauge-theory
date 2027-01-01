@@ -1,0 +1,12 @@
+restore-native/step05-lane/imports/Step05ActualWholeComparisonRegionBranches432.lean:75:68: warning: This simp argument is unused:
+  actualComparisonOccurrenceTermCAR432
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵W̵h̵o̵l̵e̵C̵o̵m̵p̵a̵r̵i̵s̵o̵n̵C̵A̵R̵,̵a̵c̵t̵u̵a̵l̵C̵o̵m̵p̵a̵r̵i̵s̵o̵n̵R̵e̵g̵i̵o̵n̵P̵o̵l̵y̵n̵o̵m̵i̵a̵l̵,̵a̵c̵t̵u̵a̵l̵C̵o̵m̵p̵a̵r̵i̵s̵o̵n̵O̵c̵c̵u̵r̵r̵e̵n̵c̵e̵T̵e̵r̵m̵C̵A̵R̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵L̵i̵s̵t̵.̵m̵a̵p̵_̵m̵a̵p̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]̵[̲a̲c̲t̲u̲a̲l̲W̲h̲o̲l̲e̲C̲o̲m̲p̲a̲r̲i̲s̲o̲n̲C̲A̲R̲,̲ ̲a̲c̲t̲u̲a̲l̲C̲o̲m̲p̲a̲r̲i̲s̲o̲n̲R̲e̲g̲i̲o̲n̲P̲o̲l̲y̲n̲o̲m̲i̲a̲l̲,̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲_̲m̲a̲p̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲F̲u̲n̲c̲t̲i̲o̲n̲.̲c̲o̲m̲p̲_̲d̲e̲f̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualWholeComparisonRegionBranches432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

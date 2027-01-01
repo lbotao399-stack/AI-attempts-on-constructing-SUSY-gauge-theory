@@ -1,0 +1,5 @@
+'Step17Source.Occupied.HardTwo.actualHistC3HodgeNorm432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualHistVecQuadPSD432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualHistVecQuadRangeFromPSD432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

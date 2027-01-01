@@ -1,0 +1,9 @@
+ActualHistoryC3HermitianReal432.lean:63:12: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵C̵o̵m̵p̵l̵e̵x̵.̵s̵t̵a̵r̵_̵d̵e̵f̵,̵←̵C̵o̵m̵p̵l̵e̵x̵.̵e̵x̵p̵_̵c̵o̵n̵j̵,̵C̵o̵m̵p̵l̵e̵x̵.̵c̵o̵n̵j̵_̵I̵,̵P̵i̵.̵n̵e̵g̵_̵a̵p̵p̵l̵y̵,̵[̲h̲,̲ ̲←̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲e̲x̲p̲_̲c̲o̲n̲j̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲c̲o̲n̲j̲_̲I̲,̲ ̲P̲i̲.̲n̲e̲g̲_̲a̲p̲p̲l̲y̲,̲
+      show (starRingEnd ℂ) (p a̵)̵=̵p̵a̲)̲ ̲=̲ ̲p̲ a from hP, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualHistC3HermitianReal432' depends on axioms: [propext, Classical.choice, Quot.sound]

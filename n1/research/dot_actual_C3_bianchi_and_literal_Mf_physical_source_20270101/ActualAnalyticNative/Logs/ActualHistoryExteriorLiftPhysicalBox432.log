@@ -1,0 +1,20 @@
+ActualHistoryExteriorLiftPhysicalBox432.lean:43:62: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  simp only [histMomentumLine, ̲Function.update_self, ̲Complex.mul_re, ̲Complex.mul_im,
+          Complex.ofReal_re, ̲Complex.ofReal_im, ̲zero_mul, ̲sub_zero,z̵e̵r̵o̵_̵a̵d̵d̵,̵ ̲mul_zero, ̲add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryExteriorLiftPhysicalBox432.lean:43:71: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [histMomentumLine, ̲Function.update_self, ̲Complex.mul_re, ̲Complex.mul_im,
+          Complex.ofReal_re, ̲Complex.ofReal_im, ̲zero_mul, ̲sub_zero, ̲zero_add,m̵u̵l̵_̵z̵e̵r̵o̵,̵ ̲add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryExteriorLiftPhysicalBox432.lean:24:4: warning: Try this: intro p hp a i
+'Step17Source.Occupied.HardTwo.actualHistoryExteriorPhysicalBoxDomain432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,6 @@
+'Step17Source.Occupied.HardTwo.actualOldNativeFstarComplexClosureBox432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeFstarDoubleBianchiBox432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

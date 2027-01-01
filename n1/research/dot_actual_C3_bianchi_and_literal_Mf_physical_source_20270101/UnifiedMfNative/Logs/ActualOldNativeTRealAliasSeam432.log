@@ -1,0 +1,18 @@
+ActualOldNativeTRealAliasSeam432.lean:67:47: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵o̵r̵y̵M̵o̵m̵e̵n̵t̵u̵m̵T̵r̵a̵n̵s̵l̵a̵t̵e̵4̵3̵2̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵a̵b̵s̵_̵o̵f̵_̵p̵o̵s̵[̲h̲0̲,̲ ̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲o̲r̲y̲M̲o̲m̲e̲n̲t̲u̲m̲T̲r̲a̲n̲s̲l̲a̲t̲e̲4̲3̲2̲,̲ ̲a̲b̲s̲_̲o̲f̲_̲p̲o̲s̲ (by p̵o̵s̵i̵t̵i̵v̵i̵t̵y̵:̵0̵<̵2̵*̵R̵e̵a̵l̵.̵p̵i̵)̵]̵p̲o̲s̲i̲t̲i̲v̲i̲t̲y̲ ̲:̲ ̲0̲ ̲<̲ ̲2̲ ̲*̲ ̲R̲e̲a̲l̲.̲p̲i̲)̲]̲ at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeTRealAliasSeam432.lean:82:65: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵,̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵o̵r̵y̵A̵l̵i̵a̵s̵W̵r̵a̵p̵4̵3̵2̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵j̵,̵h̵w̵]̵[̲d̲,̲ ̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲o̲r̲y̲A̲l̲i̲a̲s̲W̲r̲a̲p̲4̲3̲2̲,̲ ̲h̲j̲,̲ ̲h̲w̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualOldNativeTMerReal432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeTRealAliasSeam432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
