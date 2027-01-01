@@ -1,0 +1,6 @@
+'B7ActualOldOriginalObsGauge.oldAContactSpatialAverage_normalized_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.oldPContactSpatialAverage_normalized_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
