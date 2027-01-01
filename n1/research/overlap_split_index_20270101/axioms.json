@@ -1,0 +1,480 @@
+{
+  "SplitIndex.Valid.mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.Valid.neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.across_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.across_identity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.across_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.anti_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.at_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.at_transverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.child_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.child_chir": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.child_entries": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.child_gamma": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.child_index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.child_off": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.child_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.child_tight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.child_valid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.child_valid_again": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.chir_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.compose": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.correction_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.correction_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.covered_neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.cycle_apply": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.diag_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.diag_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.diag_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.diag_neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.diag_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.diag_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.diag_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.diag_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.diag_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.empty_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.enter_diag": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.flip_switch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.frame_ext": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.hold_index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.hold_tight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.hold_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.inc_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.multiply_switch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.odd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.original_child": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.original_three": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.padded_tight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.parent_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.parent_chir": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.parent_gamma": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.parent_index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.parent_off": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.parent_tight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.perturbed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.place_tight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.pulse_commute": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.pulse_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.pulse_pi": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.pulse_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.pulse_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.returns": [
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.rows_commute": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.rows_diag": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.rows_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.rows_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.rows_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.rows_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.rows_swap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.scalar_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.sign_diag": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.slide_gram": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.slide_path": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.slide_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.slide_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.squares": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.stack_h": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.stack_inc": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.stack_index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.stack_tight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.stop_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.stop_h": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.stop_index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.stop_off": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.stop_tight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.sum_index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.tight_any": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.trisect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.turn_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.turn_index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.turn_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.turn_tight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.valid_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.valid_pulse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "SplitIndex.valid_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

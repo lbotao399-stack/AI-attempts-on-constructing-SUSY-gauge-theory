@@ -1,0 +1,229 @@
+import SplitIndex.Original
+import WilsonCompare.Physical
+import IndexTransport.Support
+import IndexTransport.Integral
+import OrderedIndex.Final
+import OrderedIndex.Supply
+import OrderedIndex.Saturate
+import LatticeCharacter.Final
+import LatticeOpen.Conditions
+
+/-! Compare the exact family inputs, estimate records, data fields and consumer types. -/
+
+#conditions
+
+open Lean Elab Command Meta Filter
+open LatticeGap LatticeDag.Energy
+
+example {F : CouplingFamily} (S : Disk F) (l K : ℕ) (C : ℝ) :
+    PressureRatio.PressureFive S l K C ↔ ∃ u, PressureRatio.FiveAt S l K C u := Iff.rfl
+
+open LatticeDag LatticeDag.FieldNodes LatticeDag.NameList LatticeDag.Construct LatticeOpen
+
+open OrderedIndex LatticeCharacter LatticeGap.Xi LatticeDag.Xi Topology
+
+example (P : Programme) (G : Set Label) (o : Ordered.Fields P)
+    (m : Late o.R0 G) (t : Fin 4)
+    (h : ∀ᶠ i in atTop, ∀ᶠ N in atTop,
+      IndexTransport.TraceTest (IndexTransport.thermal t) P.tr i N) :
+    ChargeTwo P G (zeroWords o) := IndexTransport.of_thermal m t h
+
+example (r : XuGap.ActualU1FiniteRegulator) (V : r.gaugeConfig)
+    (h : XuGap.ActualFiniteSU2OverlapU01.gaugeDensity r.beta V ≠ 0)
+    (s : Fin 4 → Bool) :
+    (XuGap.ActualFiniteSU2OverlapU01.polarity (IndexTransport.kernel V s)).trace =
+      -2 * (XuGap.OriginalMeasure.indexValue r V : ℂ) :=
+  IndexTransport.exact_trace r V h s
+
+open LatticeGap.Xi LatticeDag.Xi
+
+example (P : Programme) (G : Set Label) (o : Ordered.Fields P) :
+    Relative o G ↔
+      ∀ (s : Selection P.R) (k : ℕ), 2 ≤ k → ∀ (V : Fin k → Label) (f : Fin k → GoT.Test)
+        (z : Fin k → ℂ), Sp f → LatticeCharacter.Pure G z V → (∏ j, z j) = -1 →
+        ∀ ε : ℝ, 0 < ε → ∀ᶠ i in atTop, ∀ᶠ N in atTop,
+          ‖OrderedIndex.raw o (s.p i) (s.c N) (packet V f)‖ <
+            ε * unitZ P (s.p i) (s.c N) := Iff.rfl
+
+theorem chargeProjection {P : Programme} {op : Selection P.R → Moves} {D : BoundsSplit.Notes P.tr}
+    {X : Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P} (h : IndexData P op D X n o) :
+    Relative o D.G := h.signedSource
+
+run_cmd do
+  let env ← getEnv
+  let patch (t : Expr) := t.replace fun e =>
+    if e.isConstOf ``OrderedIndex.IndexOpen then some (mkConst ``LatticeCharacter.CharacterOpen)
+    else if e.isConstOf ``OrderedIndex.IndexZero then some (mkConst ``LatticeCharacter.CharacterZero)
+    else if e.isConstOf ``OrderedIndex.IndexData then some (mkConst ``LatticeCharacter.CharacterData)
+    else none
+  logInfo "PASS signed integral binder comparison"
+  for (old, new) in [(``LatticeCharacter.CharacterData, ``OrderedIndex.IndexData),
+                     (``LatticeCharacter.CharacterOpen, ``OrderedIndex.IndexOpen),
+                     (``LatticeCharacter.CharacterZero, ``OrderedIndex.IndexZero)] do
+    let fields := getStructureFields env new
+    let rename (f : Name) :=
+      if f == `signedSource then `chargeTwo else if f == `toIndexData then `toCharacterData else f
+    unless fields.map rename == getStructureFields env old do throwError "different fields in {new}"
+    for f in fields do
+      let a := (← getConstInfo (new ++ f)).type
+      let b := (← getConstInfo (old ++ rename f)).type
+      if f == `signedSource then
+        unless a == (← getConstInfo ``chargeProjection).type && patch a != b do
+          throwError "unexpected signed test"
+        logInfo m!"replaced {new} {f}"
+      else
+        unless patch a == b do throwError "projection mismatch at {new} {f}"
+        logInfo m!"retained {new} {f}"
+  for (new, build, old) in [
+      (``OrderedIndex.final_of_massless_index, ``OrderedIndex.existence_of_massless_index,
+       ``LatticeCharacter.final_of_massless_character),
+      (``OrderedIndex.final_of_open_index, ``OrderedIndex.existence_of_open_index,
+       ``LatticeCharacter.final_of_open_character),
+      (``OrderedIndex.final_of_massless_averaged_index, ``OrderedIndex.existence_of_massless_averaged_index,
+       ``LatticeCharacter.final_of_massless_averaged_character),
+      (``OrderedIndex.final_of_open_averaged_index, ``OrderedIndex.existence_of_open_averaged_index,
+       ``LatticeCharacter.final_of_open_averaged_character)] do
+    let a := (← getConstInfo new).type
+    let b := (← getConstInfo old).type
+    let c := (← getConstInfo build).type
+    let h := c.replace fun e => if e.isConstOf ``LatticeGap.Existence then some (mkConst ``LatticeGap.Final) else none
+    unless a != b && patch a == b && h == a && c != a do throwError "outer type mismatch at {new}"
+    logInfo m!"matched {build} {new} {old}"
+
+elab "#previous_leaves" : command => do
+  let env ← getEnv
+  for (thm, groups) in [(``LatticeCharacter.final_of_open_character, [("family", ``PressureRatio.PressureFive), ("programme", ``LatticeCharacter.CharacterOpen)]),
+      (``LatticeCharacter.final_of_massless_character, [("", ``PressureRatio.PressureFive), ("massless", ``LatticeCharacter.CharacterZero)])] do
+    let type := (← getConstInfo thm).type
+    let last ← liftTermElabM (forallTelescope type fun _ t => return t.isConstOf ``LatticeGap.Final)
+    unless last do throwError "the conclusion of {thm} is not LatticeGap.Final"
+    for (group, s) in groups do
+      unless type.getUsedConstants.contains s do throwError "{s} is not a hypothesis of {thm}"
+      unless group.isEmpty do
+        let record := if s == ``PressureRatio.PressureFive then ``PressureRatio.FiveAt else s
+        for f in getStructureFieldsFlattened env record (includeSubobjectFields := false) do logInfo m!"previous {group} {f}"
+  if (← getConstInfo ``LatticeCharacter.final_of_massless_character).type.getUsedConstants.any fun c => c == ``LatticeCharacter.CharacterOpen || c == ``LatticeOpen.OpenLeaves || c == ``LatticeDag.Ordered.MassComparisonO || c == ``LatticeDag.Ordered.Contact then
+    throwError "final_of_massless_character mentions a leaf about positive mass"
+
+#previous_leaves
+
+elab "#current_leaves" : command => do
+  let env ← getEnv
+  for (thm, groups) in [(``OrderedIndex.final_of_open_index, [("family", ``PressureRatio.PressureFive), ("programme", ``OrderedIndex.IndexOpen)]),
+      (``OrderedIndex.final_of_massless_index, [("", ``PressureRatio.PressureFive), ("massless", ``OrderedIndex.IndexZero)])] do
+    let type := (← getConstInfo thm).type
+    let last ← liftTermElabM (forallTelescope type fun _ t => return t.isConstOf ``LatticeGap.Final)
+    unless last do throwError "the conclusion of {thm} is not LatticeGap.Final"
+    for (group, s) in groups do
+      unless type.getUsedConstants.contains s do throwError "{s} is not a hypothesis of {thm}"
+      unless group.isEmpty do
+        let record := if s == ``PressureRatio.PressureFive then ``PressureRatio.FiveAt else s
+        for f in getStructureFieldsFlattened env record (includeSubobjectFields := false) do logInfo m!"current {group} {f}"
+  if (← getConstInfo ``OrderedIndex.final_of_massless_index).type.getUsedConstants.any fun c => c == ``OrderedIndex.IndexOpen || c == ``LatticeOpen.OpenLeaves || c == ``LatticeDag.Ordered.MassComparisonO || c == ``LatticeDag.Ordered.Contact then
+    throwError "final_of_massless_index mentions a leaf about positive mass"
+
+#current_leaves
+
+elab "#selection_conditions" : command => do
+  let env ← getEnv
+  let skip : List Name := [``LatticeGap.Final, ``OrderedIndex.IndexZero, ``OrderedIndex.IndexOpen, ``OrderedIndex.IndexData, ``PressureRatio.PressureFive, ``LatticeCharacter.CharacterData, ``LatticeCharacter.CharacterOpen, ``LatticeCharacter.CharacterZero, ``LatticeOpen.OpenLeaves, ``LatticeOpen.MasslessLeaves, ``LatticeOpen.CommonLeaves,
+    ``LatticeDag.Energy.Choice, ``LatticeGap.Selection, ``LatticeGap.Mixture]
+  let own (c : Name) : Bool := [`OrderedIndex, `LatticeCharacter, `FrameRotations, `ChiralAlignment, `AxialCurrent, `TraceSpin, `MassScalar, `ChargedWave, `SparseRunning, `PressureRatio, `VacuumShare, `TrialShift, `RealSlopes, `FirstPeriod, `MagneticVacuum, `SlopeSelection, `PeriodicTests, `FixedWords, `LatticeGap, `LatticeDag, `LatticeOpen, `XuGap, `GoT, `Recon].contains c.getRoot && !skip.contains c
+  for (category, thm) in [
+      ("plain_zero", ``LatticeCharacter.final_of_massless_character),
+      ("reduced_zero", ``OrderedIndex.final_of_massless_index),
+      ("plain_open", ``LatticeCharacter.final_of_open_character),
+      ("reduced_open", ``OrderedIndex.final_of_open_index),
+      ("old_zero", ``LatticeCharacter.final_of_massless_averaged_character),
+      ("new_zero", ``OrderedIndex.final_of_massless_averaged_index),
+      ("old_open", ``LatticeCharacter.final_of_open_averaged_character),
+      ("new_open", ``OrderedIndex.final_of_open_averaged_index)] do
+    let mut todo : Array Name := #[]
+    let mut names : Array Name := #[]
+    let type := (← getConstInfo thm).type
+    todo := todo ++ type.getUsedConstants
+    -- hypotheses of the theorem that are propositions and no structure, without `rest`, which contains the leaves
+    names := names ++ (← liftTermElabM (forallTelescope type fun xs _ => xs.filterMapM fun x => do
+        let t ← inferType x
+        let plain := match t.getAppFn.constName? with
+          | some s => !isStructure env s
+          | none => true
+        let leaves := t.getUsedConstants.any fun c => c == ``OrderedIndex.IndexZero || c == ``OrderedIndex.IndexOpen || c == ``LatticeCharacter.CharacterOpen || c == ``LatticeCharacter.CharacterZero
+        -- The existential family input is checked and counted with the estimate records above.
+        if plain && !leaves && !t.isAppOf ``PressureRatio.PressureFive && (← isProp t) then return some (`hypothesis ++ (← x.fvarId!.getUserName)) else return none))
+    let mut seen : NameSet := {}
+    while h : 0 < todo.size do
+      let c := todo[todo.size - 1]
+      todo := todo.pop
+      if seen.contains c || !own c then continue
+      seen := seen.insert c
+      let some info := env.find? c | continue
+      if isStructure env c then
+        let ctor := getStructureCtor env c
+        let (found, used) ← liftTermElabM (forallTelescope ctor.type fun xs _ => do
+          let mut found : Array Name := #[]
+          let mut used : Array Name := #[]
+          for x in xs[ctor.numParams:] do
+            let t ← inferType x
+            used := used ++ t.getUsedConstants
+            let nested := match t.getAppFn.constName? with
+              | some s => own s && isStructure env s
+              | none => false
+            if (← isProp t) && !nested then found := found.push (c ++ (← x.fvarId!.getUserName))
+          return (found, used))
+        names := names ++ found
+        todo := todo ++ used
+      else if let .defnInfo d := info then
+        -- types and propositions are unfolded, other functions are not
+        if ← liftTermElabM (forallTelescope info.type fun _ t => return t.isSort) then todo := todo ++ d.value.getUsedConstants
+    for x in (names.map toString).qsort (· < ·) |>.toList.eraseDups do logInfo m!"{category} {x}"
+
+#selection_conditions
+
+section
+open scoped Matrix Matrix.L2OpNorm
+open WilsonCompare IndexTransport XuGap.ActualU1WilsonGapAlgebraU01
+open XuGap.ActualFiniteSU2OverlapU01 XuGap.OriginalMeasure
+open XuGap (ActualU1FiniteRegulator)
+
+example {I J : Type} [Fintype I] [DecidableEq I] [Fintype J] [DecidableEq J]
+    (W : WilsonFrame I) (V : WilsonFrame J) (i : Fin 4) (M : Matrix J I ℂ)
+    (h : V.gamma i * M = M * W.gamma i) :
+    ‖V.inc i * M - M * W.inc i‖ = ‖V.T i * M - M * W.T i‖ :=
+  inc_norm_error h
+
+example {J : Type} [Fintype J] [DecidableEq J] [Nonempty J]
+    (r : ActualU1FiniteRegulator) (U : r.gaugeConfig)
+    (a : gaugeDensity r.beta U ≠ 0) {z : Fin 4 → ℂ} (p : Circular z)
+    (V : WilsonFrame J) (b : Tight V) (M : Matrix J r.slots ℂ)
+    (src : Mᴴ * M = 1) (dst : M * Mᴴ = 1)
+    (g : ∀ i, V.gamma i * M = M * (rotate U p).gamma i)
+    (c : V.chir * M = M * (rotate U p).chir)
+    (d : ∑ i, ‖V.T i * M - M * changed U z i‖ ≤ 1/2) :
+    (4:ℤ) ∣ indexValue r U ↔ ∃ k : ℤ, signIndex V.H = 4*(k:ℂ) :=
+  WilsonCompare.divided r U a p V b M src dst g c d
+
+end
+
+section
+open scoped Matrix Matrix.L2OpNorm
+open SplitIndex WilsonCompare IndexTransport XuGap.ActualU1WilsonGapAlgebraU01
+open XuGap.ActualFiniteSU2OverlapU01 XuGap.OriginalMeasure
+open XuGap (ActualU1FiniteRegulator)
+
+example {I P : Type} [Fintype I] [DecidableEq I] [Nonempty I] [Fintype P] [DecidableEq P]
+    (W : WilsonFrame I) (μ : Fin 4) (p : P) (π : Equiv.Perm P) (w : Tight W) :
+    signIndex (child W μ p π).H = signIndex W.H := child_index W μ p π w
+
+example (r : ActualU1FiniteRegulator) (U : r.gaugeConfig)
+    (a : gaugeDensity r.beta U ≠ 0) {z : Fin 4 → ℂ} (p : Circular z) (μ : Fin 4)
+    {J : Type} [Fintype J] [DecidableEq J] [Nonempty J]
+    (V : WilsonFrame J) (M : Matrix J (Fin 3 × r.slots) ℂ)
+    (b : Tight V) (src : Mᴴ * M = 1) (dst : M * Mᴴ = 1)
+    (g : ∀ i, V.gamma i * M = M * diag (fun _ => (rotate U p).gamma i))
+    (c : V.chir * M = M * diag (fun _ => (rotate U p).chir))
+    (l : V.T μ * M = M * along (rotate U p) μ)
+    (d : ∀ i, i ≠ μ → ‖V.T i * M - M * diag (fun _ => changed U z i)‖ ≤ 1/6) :
+    signIndex V.H = (indexValue r U : ℂ) :=
+  SplitIndex.original_three r U a p μ V M b src dst g c l d
+end
