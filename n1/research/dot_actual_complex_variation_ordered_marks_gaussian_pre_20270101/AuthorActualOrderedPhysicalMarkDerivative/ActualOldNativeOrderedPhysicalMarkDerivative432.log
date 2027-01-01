@@ -1,0 +1,24 @@
+ActualOldNativeOrderedPhysicalMarkDerivative432.lean:27:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeOrderedPhysicalMarkFamilyCons432`:
+  [NeZero m]
+  [NormedAddCommGroup Fout]
+  [NormedSpace ℝ Fout]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero m] [NormedAddCommGroup Fout] [NormedSpace ℝ Fout] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeOrderedPhysicalMarkDerivative432.lean:62:43: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [actualOldNativeMarkSplitCLM432,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeOrderedPhysicalMarkDerivative432.lean:105:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldNativeOrderedPhysicalMarkFamilyCons432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeOrderedPhysicalMarkDerivative432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

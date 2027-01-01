@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "Mathlib.Analysis.Calculus.ContDiff.Comp": "a08f2460feee37ea809d3803e45faedf5149acf0649cb26306e7cfaf6ac9b4b1",
+    "Mathlib.Analysis.Calculus.ContDiff.Operations": "78cfb540e404807b3c02f92464466d85a242874989f35e74befa75fad9c30bfa",
+    "Mathlib.Analysis.Calculus.Deriv.Comp": "cb7cc9fb1268277b1bf6371433b6122c8c9c01b515454651946ec4d54824aaef",
+    "Mathlib.Analysis.Calculus.Deriv.Prod": "24e215ee25765c0ac9239c8a6eb0e4430eb976a00b234a6b8519c5bc3fb870c7",
+    "Step05ActualNativeLocalLinearJetNormAt432": "2cf1c19fd55b01f1cf6067e63718be8b6e90933f28d9a0c73ad47d61a01a417f"
+  },
+  "exit": 0,
+  "logSHA256": "282916129ad054934d7be21e92e133bedd8e6f7d5cfcbcba054cb37fa5e67eb2",
+  "module": "ActualOldNativeOrderedMixedSliceDerivative432",
+  "objectSHA256": "5f0f0840c23febdfa1e302a2f5a4b592adf4a93f61b2003e35cc8d6b2477407c",
+  "sourceSHA256": "211997ca9db7582e5138d741bc92b8c69e7a9db7f57f1839f2129d6f4f132ba5",
+  "wallSeconds": 73.35690732799412
+}
