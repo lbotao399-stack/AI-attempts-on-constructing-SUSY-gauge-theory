@@ -25529,3 +25529,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [TreePaths](n1/research/overlap_adjoint_20261205/SelectedSector/TreePaths/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/81b3c918e20e71a3510cd76832be31f58772a7c1) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e0801d16e63d0339ddecba31099ee78fc9e92e4d). Constructed the signed axial routes, identified one eliminated link per nonroot and proved the exact product Haar law on the gauge slice, including pushforwards and integral identities for measurable root-invariant readings. Next apply this to the original weighted words and then vary the tree and retained rosters. No grade change.
 
 Staged trust-zero replay covered 1,652 modules, 13,802 constants and 6,349 named roots, with 50 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · The original signed Majorana law on a centered tree
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/WeightedTree/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[WeightedTree](n1/research/overlap_adjoint_20261205/SelectedSector/WeightedTree/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d39e8e845dfb782c678f3b26582f2f0e3f32d97e) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d838e4813e76f32ff455534774f56e67df1997ac). Proved the fixed-tree product-Haar formula with the full original U01 weighting, arbitrary restored and rotated source rows and the unchanged vacuum. Measurable covariant rows eliminate the tree array. Next discharge absolute integrability for bounded measurable rows.
+
+Staged trust-zero replay covered 1,681 modules, 14,040 constants and 6,430 named roots, with 50 skipped compiler-generated partial recursors. No U1 grade change.
