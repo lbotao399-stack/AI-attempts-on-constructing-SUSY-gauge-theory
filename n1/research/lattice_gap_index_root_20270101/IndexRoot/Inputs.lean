@@ -31,7 +31,7 @@ structure TurnData (P : Programme) (op : Selection P.R → Moves) (D : BoundsSpl
   stressWard : ∀ G t, Theories P op n o G t → WardLabels.StressWard (withLimit P t)
   measuredLaw : ∀ G t, Theories P op n o G t →
     LatticeFacts (withLimit P t) ⟨opsOf op,G⟩ → ChiralAlignment.Input (withLimit P t) n
-  turn : LateEach o.R0 D.G
+  turn : NullTwist.exteriorTest o.R0 D.G
   signal : Signal X
   periodicEstimate : PeriodicTests.Pointwise X
   nullOnP : ∀ G t, Theories P op n o G t → Recon.NullOnP (auxOf X t)
@@ -50,10 +50,10 @@ variable {P : Programme} {op : Selection P.R → Moves} {D : BoundsSplit.Notes P
   {X : Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P}
 
 theorem TurnOpen.character (h : TurnOpen P op D X n o) : CharacterOpen P op D X n o :=
-  { h with chargeTwo := chargeTwo_of_index h.turn }
+  { h with chargeTwo := NullTwist.exterior_charge h.turn }
 
 theorem TurnZero.character (h : TurnZero P op D X n o) : CharacterZero P op D X n o :=
-  { h with chargeTwo := chargeTwo_of_index h.turn }
+  { h with chargeTwo := NullTwist.exterior_charge h.turn }
 
 end IndexRoot
 
