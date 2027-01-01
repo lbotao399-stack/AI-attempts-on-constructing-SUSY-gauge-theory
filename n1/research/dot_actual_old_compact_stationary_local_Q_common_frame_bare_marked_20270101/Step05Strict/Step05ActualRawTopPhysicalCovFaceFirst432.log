@@ -1,0 +1,10 @@
+restore-native/step05-lane/imports/Step05ActualRawTopPhysicalCovFaceFirst432.lean:17:8: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵e̵q̵_̵c̵o̵m̵m̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopPhysicalCovFaceCoeffOne432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

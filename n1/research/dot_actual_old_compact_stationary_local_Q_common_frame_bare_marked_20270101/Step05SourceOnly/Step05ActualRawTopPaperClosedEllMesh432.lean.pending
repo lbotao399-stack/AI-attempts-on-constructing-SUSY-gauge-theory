@@ -1,0 +1,133 @@
+import Step05ActualRawTopCenteredPhysicalMesh432
+import Step05ActualRawTopHardFineClosedRoot432
+import Step05ActualRawTopHardEllBareContour432
+import ActualFlagshipBareEllPhysicalMeshRead432
+import ActualPhysicalRowMatrixRegistration432
+
+/-! True finite RAW physical complexified first curl and the
+actual full uncut hard ell action on it. Direct original native
+four positive stored reads, not missing old ordinary F1.
+Exact finite ZMod wave inversion plus existing actual bare
+contour/Fourier receiver on the SAME h fine row. -/
+noncomputable section
+namespace Step17Source.Occupied.Marked
+open Step17Source.Occupied.HardTwo
+open XuGap.ActualNativeCanonicalLiftPath851 XuGap.ActualPhysicalFlatSymbolEntry851
+open scoped BigOperators Matrix
+
+variable {N:ℕ+}
+
+def rawTopPaperComplexCurl432
+    (V:Paper.Lattice N→Fin 4×Fin 3→ℂ)
+    (e:Paper.Lattice N×HistTwo×Fin 3):ℂ:=
+  let i:=orderedFaceAxis e.2.1 0
+  let j:=orderedFaceAxis e.2.1 1
+  V e.1 (i,e.2.2)+V (e.1+Paper.unitStep i) (j,e.2.2)-
+    V (e.1+Paper.unitStep j) (i,e.2.2)-V e.1 (j,e.2.2)
+
+/-- Literal original HistTwo wedge coefficient proof extracted
+from the standalone actualHistD1FaceRead432 donor, without
+importing missing old physical F1. -/
+theorem rawTopHistD1FaceRead432(p:HistMomentum)(f:HistTwo)(v:Fin 4→ℂ):
+    (∑j:Fin 4,histD1 p f j*v j)=
+      histQ p (orderedFaceAxis f 0)*v (orderedFaceAxis f 1)-
+        histQ p (orderedFaceAxis f 1)*v (orderedFaceAxis f 0):=by
+  have h:f=actualHistFace01_432∨f=actualHistFace02_432∨f=actualHistFace03_432∨
+      f=actualHistFace12_432∨f=actualHistFace13_432∨f=actualHistFace23_432:=by
+    revert f;decide
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl <;>
+    simp [histD1,actualHistFace01_432,actualHistFace02_432,actualHistFace03_432,
+      actualHistFace12_432,actualHistFace13_432,actualHistFace23_432,orderedFaceAxis,
+      Fin.sum_univ_succ,Finset.sum_insert,Finset.sum_singleton,Finset.filter_insert] <;> ring
+
+theorem rawTopMeshPositiveStep432(m:LiftVector)(x:Paper.Lattice N)(i:Fin 4):
+    actualPhysicalCenteredMeshWave432 N m 0 (x+Paper.unitStep i)=
+      actualPhysicalCenteredMeshWave432 N m 0 x*
+        Complex.exp (Complex.I*(actualPhysicalMeshMomentum432 N m i:ℂ)):=by
+  have he:x+Paper.unitStep i=actualOrdinaryPeriodicLift x (Pi.single i 1):=by
+    funext j
+    by_cases h:j=i <;> simp [actualOrdinaryPeriodicLift,Paper.unitStep,Pi.single_apply,h,Pi.add_apply]
+  rw [he,actualPhysicalCenteredMeshWaveShift432]
+  unfold dotLift
+  simp [Pi.single_apply]
+
+theorem rawTopPaperCurlMesh432(m:LiftVector)(v:Fin 4×Fin 3→ℂ)
+    (e:Paper.Lattice N×HistTwo×Fin 3):
+    rawTopPaperComplexCurl432 (fun x a=>actualPhysicalCenteredMeshWave432 N m 0 x*v a) e=
+      actualPhysicalCenteredMeshWave432 N m 0 e.1*
+        (∑j:Fin 4,histD1 (fun i=>(actualPhysicalMeshMomentum432 N m i:ℂ)) e.2.1 j*v (j,e.2.2)):=by
+  unfold rawTopPaperComplexCurl432
+  rw [rawTopMeshPositiveStep432,rawTopMeshPositiveStep432,rawTopHistD1FaceRead432]
+  unfold histQ
+  ring
+
+theorem rawTopPaperCurlSum432 {K:Type*}[Fintype K]
+    (V:K→Paper.Lattice N→Fin 4×Fin 3→ℂ)(e:Paper.Lattice N×HistTwo×Fin 3):
+    rawTopPaperComplexCurl432 (fun x a=>∑k,V k x a) e=
+      ∑k,rawTopPaperComplexCurl432 (V k) e:=by
+  simp [rawTopPaperComplexCurl432,Finset.sum_add_distrib,Finset.sum_sub_distrib]
+
+/-- Finite linearity on actual full lifted bare ell: direct
+same coefficient formula and actual cover abs, no old F bank. -/
+theorem rawTopBareEllFiniteSum432 {K:Type*}[Fintype K]
+    (row:ActualOrdinaryRowConstants)(hAbs:ActualFlagshipBareEllCoverAbs432 [] row)
+    (F:K→Paper.Lattice N×HistTwo×Fin 3→ℂ)(e:Paper.Lattice N×HistTwo×Fin 3):
+    actualFlagshipBareComplexEll0432 [] row (fun i=>∑k,F k i) e=
+      ∑k,actualFlagshipBareComplexEll0432 [] row (F k) e:=by
+  unfold actualFlagshipBareComplexEll0432
+  simp_rw [Finset.mul_sum,Finset.sum_comm (s:=Finset.univ) (t:=Finset.univ)]
+  rw [tsum_sum]
+  intro k hk
+  let B:=∑p:Paper.Lattice N×HistTwo×Fin 3,‖F k p‖
+  apply summable_sum
+  intro q hq
+  apply Summable.of_norm_bounded ((hAbs e.2.1 q).mul_right B)
+  intro z
+  rw [norm_mul,Complex.norm_real]
+  exact mul_le_mul_of_nonneg_left
+    (Finset.single_le_sum (fun p _=>norm_nonneg _) (Finset.mem_univ _)) (abs_nonneg _)
+
+/-- Exact true closed amplitude on each physical mesh mode.
+Original before-L hRow or its direct fixed-h spectral/strip
+proof supplies these named actual same-h receipts. -/
+theorem rawTopBareEllMeshClosed432(h:ActualHardRowConstants)
+    (J:ℕ)(hJ:1≤J)(κmin:ℝ)(hmin:0<κmin)
+    (hA:ActualHistUniformAdmission432 J [])
+    (hRow:ActualBareUniformRowChoice432 J κmin (rawTopHardBareRow432 h))
+    (m:LiftVector)(hmMesh:actualPhysicalMeshMomentum432 N m∈physicalMomentumBox)
+    (v:Fin 4×Fin 3→ℂ)
+    (hInv:∀p:ActualPhysicalClosedMomentum432,
+      IsUnit ((1+(h.σfine:ℂ) • (histDnextStar 2 (fun i=>(p.val i:ℂ))*
+        histDnext 2 (fun i=>(p.val i:ℂ)))):Matrix HistTwo HistTwo ℂ).det)
+    (hm:0<h.fineRoot.lower)
+    (hHerm:∀p:ActualPhysicalClosedMomentum432,
+      (rawTopHardFineOperand432 h (fun i=>(p.val i:ℂ))).IsHermitian)
+    (hLow:∀p i,h.fineRoot.lower≤(hHerm p).eigenvalues i)
+    (hHigh:∀p i,(hHerm p).eigenvalues i≤h.fineRoot.upper)
+    (e:Paper.Lattice N×HistTwo×Fin 3):
+    actualFlagshipBareComplexEll0432 [] (rawTopHardBareRow432 h)
+      (rawTopPaperComplexCurl432 (fun x a=>actualPhysicalCenteredMeshWave432 N m 0 x*v a)) e=
+      (Real.sqrt(1-h.cdfine):ℂ)*
+        rawTopPaperComplexCurl432 (fun x a=>actualPhysicalCenteredMeshWave432 N m 0 x*v a) e:=by
+  let p:ActualPhysicalClosedMomentum432:=⟨actualPhysicalMeshMomentum432 N m,hmMesh⟩
+  let w:=fun f:HistTwo×Fin 3=>
+    (histD1 (fun i=>(p.val i:ℂ)) *ᵥ fun j=>v (j,f.2)) f.1
+  have he:rawTopPaperComplexCurl432 (fun x a=>actualPhysicalCenteredMeshWave432 N m 0 x*v a)=
+      fun i=>actualPhysicalCenteredMeshWave432 N m 0 i.1*w i.2:=by
+    funext i
+    rw [rawTopPaperCurlMesh432]
+    rfl
+  rw [he,actualFlagshipBareEllPhysicalMeshRead432 J [] hA hJ κmin hmin (by simp)
+    (rawTopHardBareRow432 h) hRow m 0 hmMesh w e]
+  have hroot:=rawTopHardFineCurlRoot432 h (fun i=>(p.val i:ℂ))
+    (fun j=>v (j,e.2.2)) (hInv p) hm (hHerm p) (hLow p) (hHigh p)
+  have hentry:=congrFun hroot e.2.1
+  simp only [Matrix.mulVec,dotProduct,Pi.smul_apply,smul_eq_mul] at hentry
+  simp_rw [actualBareEllPhysicalScalar432,←rawTopHardFineEllBareScalar432]
+  change _=_
+  rw [show (∑q:HistTwo,actualHardFineEllPhysical h (fun i=>(p.val i:ℂ)) e.2.1 q*w (q,e.2.2))
+      =(Real.sqrt(1-h.cdfine):ℂ)*w e.2 by exact hentry]
+  ring
+
+end Step17Source.Occupied.Marked
+#print axioms Step17Source.Occupied.Marked.rawTopBareEllMeshClosed432

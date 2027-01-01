@@ -1,0 +1,40 @@
+ActualOldCompactGlobalStationaryAllSites432.lean:24:38: warning: This simp argument is unused:
+  Fin.sum_univ_three
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵C̵u̵t̵L̵o̵c̵u̵s̵D̵i̵r̵e̵c̵t̵i̵o̵n̵4̵3̵2̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵t̵h̵r̵e̵e̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲C̲u̲t̲L̲o̲c̲u̲s̲D̲i̲r̲e̲c̲t̲i̲o̲n̲4̲3̲2̲,̲ ̲P̲i̲.̲s̲i̲n̲g̲l̲e̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldCompactGlobalStationaryAllSites432.lean:46:43: warning: This simp argument is unused:
+  ← Complex.ofReal_cos
+
+Hint: Omit it from the simp argument list.
+  simp [̵q̵u̵a̵t̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵a̵d̵d̵_̵r̵e̵,̵←̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵c̵o̵s̵]̵[̲q̲u̲a̲t̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲a̲d̲d̲_̲r̲e̲]̲
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualOldCompactSymAngleDerivative432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ActualOldCompactGlobalStationaryAllSites432.lean:116:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldCompactMeanMinNoAntipode432`:
+  [Nonempty I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldCompactGlobalStationaryAllSites432.lean:136:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.actualOldCompactMeanMinNoAntipode432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldCompactStationaryGivenMinAll432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldCompactStationaryAllWitness432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldCompactAllSiteStationary432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

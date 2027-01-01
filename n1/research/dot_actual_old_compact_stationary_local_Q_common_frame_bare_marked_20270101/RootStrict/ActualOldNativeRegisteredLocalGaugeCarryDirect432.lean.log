@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.actualOldNativeRegisteredLocalGaugeDefectRows432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRegisteredLocalGaugeMismatchRows432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRegisteredLocalGaugeCarryDirect432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

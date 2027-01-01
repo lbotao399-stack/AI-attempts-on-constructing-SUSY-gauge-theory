@@ -1,0 +1,4 @@
+import B7ActualOldVacuumTwoCutHaar432
+#print axioms B7ActualOldVacuumTwoCut.actual_cut_coordinates_measure
+#print axioms B7ActualOldVacuumTwoCut.cutCoordinates_first
+#print axioms B7ActualOldVacuumTwoCut.cutCoordinates_second
