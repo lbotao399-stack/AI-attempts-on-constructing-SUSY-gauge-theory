@@ -42,6 +42,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Mass minors](mass-minors.md) bounds the whole fixed-degree vector of unnormalized fermion insertions by the central coefficients of one mass polynomial, tested on [90 finite frames](test_np_mass_minors.py). [Periodic rows](periodic-rows.md) gives a cutoff bound on the moving equations and identifies the limited null tests needed for the periodic shell comparison, conditional on the common marked estimates.
 
+* [Point recovery](point-recovery.md) controls the error of a local insertion reconstructed from low fields between two heat factors. [Four products](four-products.md) uses just the time direction to read $X^2,SC_4,YX,SU$ on the associated graded cohomology, with common phases for the three charge amplitudes. [Tests](test_np_projections.py) exercise the projections and mixing.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
