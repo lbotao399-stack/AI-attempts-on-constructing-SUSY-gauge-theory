@@ -1,0 +1,67 @@
+'Step17Source.Occupied.HardTwo.actualOldBasedObjectiveSmooth432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldBasedObjectivePhysical432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ActualOldNativeRawQLocalComplete432.lean:103:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldBasedFrameGradientJointRead432`:
+  [Nonempty I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeRawQLocalComplete432.lean:170:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldBasedFrameGradientPhysical432`:
+  [Nonempty I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualOldBasedFrameYPhysical432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldBasedFrameYSmooth432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldBasedJacobianPhysical432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldBasedJacobianContinuous432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ActualOldNativeRawQLocalComplete432.lean:334:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldBasedPhysicalPairEntry432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualOldBasedHessianUniformRadius432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldBasedPhysicalBankNorm432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ActualOldNativeRawQLocalComplete432.lean:368:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldBasedLogCapLinear432`:
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeRawQLocalComplete432.lean:372:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldBasedLogCapNonneg432`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualOldBasedWeakRadiusChoice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldBasedWeakConvexChart432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawQLocalFromBall432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawQLocalFromBallAtThreshold432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,4 @@
+import B7ActualOldVacuumTwoCutMagneticUndividedRemoval432
+#print axioms B7ActualOldVacuumTwoCut.actual_seam_cut_coordinates_measure
+#print axioms B7ActualOldVacuumTwoCut.actual_movedSeam_eq_cutFixedConfig
+#print axioms B7ActualOldVacuumTwoCut.actual_magnetic_undivided_cut_remove

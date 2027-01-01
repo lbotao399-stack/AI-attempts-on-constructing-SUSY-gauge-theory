@@ -1,0 +1,6 @@
+Step05ActualOriginalOrdinaryPriorCoefficientRegression432.lean:26:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.rawTopDirectC3CoeffThree432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopDirectC3CoeffFour432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopDirectC4CoeffFour432' depends on axioms: [propext, Classical.choice, Quot.sound]
