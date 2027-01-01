@@ -1,0 +1,12 @@
+ActualOldNativeContourWeightedMoment432.lean:27:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualOldNativeContourWeightedMoment432.lean:33:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldNativeContourWeightedMoment432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeContourWeightedRootMoment432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

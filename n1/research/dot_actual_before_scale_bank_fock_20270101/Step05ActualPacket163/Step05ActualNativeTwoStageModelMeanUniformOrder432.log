@@ -1,0 +1,10 @@
+Step05ActualNativeTwoStageModelMeanUniformOrder432.lean:84:10: warning: This simp argument is unused:
+  Complex.real_smul
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵C̵o̵m̵p̵l̵e̵x̵.̵r̵e̵a̵l̵_̵s̵m̵u̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeTwoStageModelMeanUniformOrder432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

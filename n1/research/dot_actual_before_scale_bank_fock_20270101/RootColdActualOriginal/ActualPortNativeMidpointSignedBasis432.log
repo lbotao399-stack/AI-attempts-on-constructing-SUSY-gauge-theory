@@ -1,0 +1,12 @@
+ActualPortNativeMidpointSignedBasis432.lean:49:54: warning: Variable name `hP` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortNativeMidpointSignedBasis432.lean:100:84: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Paper.actualPortMidpointRSigned432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMidpointReflectOriginal432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMidpointReflectHalf432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMidpointSignedOcc432' depends on axioms: [propext, Classical.choice, Quot.sound]

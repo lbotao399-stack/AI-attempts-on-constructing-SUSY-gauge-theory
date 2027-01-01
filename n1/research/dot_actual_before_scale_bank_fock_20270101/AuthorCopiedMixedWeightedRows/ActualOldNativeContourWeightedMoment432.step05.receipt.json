@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativePhysicalEndpointMass432": "e1617e733712691ca62c956a17c1bfb8b6a5fb086dd6c76e8778ae5dcfd7f898",
+    "Mathlib.Analysis.Complex.Exponential": "43155a7680c51e2e721cf6af791ed64315159df39369428bbaeee18be18a6058"
+  },
+  "exit": 0,
+  "logSHA256": "a935ebb7a944bcc0d4f25a6ddb15c23055b3898e0cf0050a0b66528d55f9c8ab",
+  "module": "ActualOldNativeContourWeightedMoment432",
+  "objectSHA256": "d33697fe2c34606980787836999c4ce53b86620eb1d93db4a583a4d5c18be034",
+  "sourceSHA256": "ef8bbe2630127dd745e0c4e3b6828b157e4740d6b2ece514805aa390ffbb6f81",
+  "wallSeconds": 81.09780665001017
+}

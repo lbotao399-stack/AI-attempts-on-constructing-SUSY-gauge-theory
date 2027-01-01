@@ -1,0 +1,2 @@
+# Native per-eigenspace quaternionic basis
+Exact Lean 4.32 strict trust0 EXIT0. The finite Euclidean antiunitary built from the literal real skew square-minus-one matrix J is norm antiunitary (inner conjugation), squares to -1, and preserves EVERY real eigenspace of the same H satisfying HJ=J cc H. Original GoodPairs induction now supplies orthonormal paired basis of that specific eigenspace, not merely of the entire space. No Hermitian spectral roster assembly, actual physical target heat law, fitted array comparison or score claim in this packet.
