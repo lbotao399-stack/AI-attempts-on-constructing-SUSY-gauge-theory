@@ -25330,3 +25330,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [RootedRatios](n1/research/overlap_adjoint_20261205/SelectedSector/RootedRatios/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f85c7327950a49758bacb94718471ede219ec09d) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2a373bb3edd9c65f11254f8ef48186841507725c). The original normalized affine square integral now has an exponentially small local error against its translated window Gaussian, with the actual fourth-norm dual cost. The restricted vacuum denominators are all nonzero. The next step is weighted differentiation of the ordered ratio labels.
 
 Staged trust-zero replay covered 1,293 modules, 10,910 constants and 5,131 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Ordered physical derivatives of the Gaussian ratio exponents
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/RatioDerivatives/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[RatioDerivatives](n1/research/overlap_adjoint_20261205/SelectedSector/RatioDerivatives/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d43d277b7a9c45fa1666252d7d6ac62cb10027ca) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5daafe97a573e0376feb035f980c6e814d1cd5d8). For the original complex ratio at fixed Gaussian coordinates the proof controls all raw orders at one common price. A weight transport bound at each residual step yields the connected-cover site sum for every fixed halo. Identification of changing-history dependencies and integrated differentiated products remains separate.
+
+Staged trust-zero replay covered 1,306 modules, 10,974 constants and 5,169 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
