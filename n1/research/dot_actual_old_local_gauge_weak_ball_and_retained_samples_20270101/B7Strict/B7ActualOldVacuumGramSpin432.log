@@ -1,0 +1,3 @@
+'B7ActualOldVacuumGramSpin.R_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldVacuumGramSpin.R_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldVacuumGramSpin.S_charge' depends on axioms: [propext, Classical.choice, Quot.sound]

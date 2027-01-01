@@ -1,0 +1,16 @@
+ActualOldRegisteredGaugeAbsoluteReturnSameScheduled432.lean:36:69: warning: Variable name `hE` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldRegisteredGaugeAbsoluteReturnSameScheduled432.lean:56:67: warning: Variable name `hE` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldRegisteredMismatchGaugeReturn432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldRegisteredDefectGaugeReturn432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

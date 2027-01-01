@@ -1,0 +1,135 @@
+import Step05ActualRawTopGaugeCovariantLeaf432
+import Step05ActualRawTopAdjointColorSquare432
+import Step05ActualRawTopRegisteredHardEllTaylor432
+import Step05ActualRawTopSignedNativeGaugeEq432
+
+/-! Actual full uncut raw h ell and Wilson gauge invariance.
+The original actual contour ℓ¹ coefficient supplier gives
+all-compact-field summability, not just weak real chart.
+Every original lifted integer occurrence and physical HistTwo
+orientation remains. No finite cutoff-wall Ward assertion. -/
+noncomputable section
+namespace Step17Source.Occupied.Marked
+open Step17Source.Occupied.HardTwo
+open XuGap.ActualFiniteSU2OverlapU01 XuGap.ActualNativeCurvatureChord851
+  XuGap.ActualNativeCanonicalLiftPath851 XuGap.ActualNativeSignedRootedPredictor851
+  XuGap.ActualPhysicalFlatSymbolEntry851
+open scoped BigOperators
+variable {n:ℕ}[NeZero n]
+
+theorem rawTopActualCurvatureAbsLeOne432(U:SU2)(a:Fin 3):
+    |curvature U a|≤1:=by
+  have hb:(curvature U a)^2≤∑b:Fin 3,(curvature U b)^2:=
+    Finset.single_le_sum (fun b _=>sq_nonneg _) (Finset.mem_univ a)
+  rw [curvature_sq] at hb
+  rw [abs_le]
+  constructor <;> nlinarith [sq_nonneg ((fundamental U 0 0).re)]
+
+def rawTopActualEllGroupLeaf432(U:Config n)(x:Site n)(z:RawTopEllLiftLabel432):SU2:=
+  rawTopActualCovFaceGroup432 U x (canonicalRoute z.1)
+    (orderedFaceAxis z.2 0) (orderedFaceAxis z.2 1)
+
+theorem rawTopActualEllUncutLeafEq432(h:ActualHardRowConstants)(U:Config n)
+    (x:Site n)(f:HistTwo)(a:Fin 3):
+    rawTopActualEllUncut432 h U x f a=
+      ∑' z:RawTopEllLiftLabel432,rawTopActualEllCoeff432 h f z*
+        curvature (rawTopActualEllGroupLeaf432 U x z) a:=by
+  unfold rawTopActualEllUncut432
+  apply tsum_congr
+  intro z
+  unfold rawTopActualEllGroupLeaf432 rawTopActualCovFaceGroup432 gaugeTransportEntry
+  rw [rawTopConjugationCurvature432]
+
+theorem rawTopActualEllGroupLeafGauge432(U:Config n)(g:Site n→SU2)
+    (x:Site n)(z:RawTopEllLiftLabel432):
+    rawTopActualEllGroupLeaf432 (rawTopAxialGauge432 U g) x z=
+      g x*rawTopActualEllGroupLeaf432 U x z*(g x)⁻¹:=by
+  unfold rawTopActualEllGroupLeaf432
+  exact rawTopActualCovFaceGauge432 _ _ _ _ _ _
+
+/-- True coefficient absolute sum on actual h, sufficient
+for ANY actual compact group raw U (not a potential chart). -/
+theorem rawTopActualEllUncutTermAbsolute432(h:ActualHardRowConstants)(U:Config n)
+    (x:Site n)(f:HistTwo)(a:Fin 3)
+    (hAbs:Summable fun z:RawTopEllLiftLabel432=>|rawTopActualEllCoeff432 h f z|):
+    Summable fun z:RawTopEllLiftLabel432=>rawTopActualEllCoeff432 h f z*
+      curvature (rawTopActualEllGroupLeaf432 U x z) a:=by
+  apply Summable.of_norm_bounded hAbs
+  intro z
+  rw [Real.norm_eq_abs,abs_mul]
+  exact mul_le_of_le_one_right (abs_nonneg _) (rawTopActualCurvatureAbsLeOne432 _ _)
+
+theorem rawTopActualEllUncutGauge432(h:ActualHardRowConstants)(U:Config n)
+    (g:Site n→SU2)(x:Site n)(f:HistTwo)(a:Fin 3)
+    (hAbs:Summable fun z:RawTopEllLiftLabel432=>|rawTopActualEllCoeff432 h f z|):
+    rawTopActualEllUncut432 h (rawTopAxialGauge432 U g) x f a=
+      ∑b:Fin 3,adjColor (g x) a b*rawTopActualEllUncut432 h U x f b:=by
+  simp_rw [rawTopActualEllUncutLeafEq432,rawTopActualEllGroupLeafGauge432,
+    rawTopConjugationCurvature432,Finset.mul_sum]
+  rw [tsum_sum]
+  · apply Finset.sum_congr rfl
+    intro b hb
+    simp_rw [mul_left_comm (rawTopActualEllCoeff432 h f _) (adjColor (g x) a b)]
+    rw [tsum_mul_left]
+  · intro b hb
+    convert (rawTopActualEllUncutTermAbsolute432 h U x f b hAbs).mul_left
+      (adjColor (g x) a b) using 1
+    funext z
+    ring
+
+def rawTopActualWilsonAction432(U:Config n):ℝ:=
+  ∑x:Site n,∑f:HistTwo,
+    chord (rawTopPositiveSquareGroup432 U x (orderedFaceAxis f 0) (orderedFaceAxis f 1))^2/2
+
+def rawTopActualUncutPositiveBase432(h:ActualHardRowConstants)(U:Config n):ℝ:=
+  h.cdfine*rawTopActualWilsonAction432 U+
+    ∑x:Site n,∑f:HistTwo,(∑a:Fin 3,(rawTopActualEllUncut432 h U x f a)^2)/2
+
+theorem rawTopActualWilsonGauge432(U:Config n)(g:Site n→SU2):
+    rawTopActualWilsonAction432 (rawTopAxialGauge432 U g)=rawTopActualWilsonAction432 U:=by
+  unfold rawTopActualWilsonAction432
+  simp_rw [rawTopPhysicalFaceGauge432,rawTopConjugationChord432]
+
+theorem rawTopActualUncutPositiveBaseGauge432(h:ActualHardRowConstants)(U:Config n)
+    (g:Site n→SU2)(hAbs:∀f:HistTwo,
+      Summable fun z:RawTopEllLiftLabel432=>|rawTopActualEllCoeff432 h f z|):
+    rawTopActualUncutPositiveBase432 h (rawTopAxialGauge432 U g)=
+      rawTopActualUncutPositiveBase432 h U:=by
+  unfold rawTopActualUncutPositiveBase432
+  rw [rawTopActualWilsonGauge432]
+  congr 1
+  apply Finset.sum_congr rfl
+  intro x hx
+  apply Finset.sum_congr rfl
+  intro f hf
+  simp_rw [rawTopActualEllUncutGauge432 h U g x f _ (hAbs f)]
+  rw [rawTopAdjointColorSquare432]
+
+variable (N:ℕ+)
+local instance : NeZero (N*2).val:=⟨(N*2).ne_zero⟩
+
+/-- Actual full raw signed initial scalar before masks. Same
+actual physical H bank, exact one normalization 384. -/
+def rawTopActualUncutStartupDifference432(h:ActualHardRowConstants)
+    (cut:Paper.Lattice(N*2))(center:Paper.Lattice N)(U:Config (N*2).val):ℝ:=
+  rawTopActualWilsonAction432 U-
+    (∑g:ActualFirstSignedChannel432,rawTopActualUncutPositiveBase432 h
+      (actualFirstSignedFineNativeField432 N cut center g U))/384
+
+theorem rawTopActualUncutStartupDifferenceGauge432(h:ActualHardRowConstants)
+    (cut:Paper.Lattice(N*2))(center:Paper.Lattice N)
+    (U:Config (N*2).val)(g:Site (N*2).val→SU2)
+    (hAbs:∀f:HistTwo,
+      Summable fun z:RawTopEllLiftLabel432=>|rawTopActualEllCoeff432 h f z|):
+    rawTopActualUncutStartupDifference432 N h cut center (rawTopAxialGauge432 U g)=
+      rawTopActualUncutStartupDifference432 N h cut center U:=by
+  unfold rawTopActualUncutStartupDifference432
+  rw [rawTopActualWilsonGauge432]
+  congr 1
+  congr 1
+  apply Finset.sum_congr rfl
+  intro t ht
+  rw [rawTopSignedNativeGaugeEq432,rawTopActualUncutPositiveBaseGauge432 _ _ _ hAbs]
+
+end Step17Source.Occupied.Marked
+#print axioms Step17Source.Occupied.Marked.rawTopActualUncutStartupDifferenceGauge432

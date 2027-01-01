@@ -1,0 +1,96 @@
+import ActualPositiveContourSpectralRoot432
+import ActualHardTwoPositiveRowsSymbol432
+import ActualHistoryExteriorD2D1432
+
+/-! Exact literal raw hard-fine contour on physical closed
+two-form amplitude. Same h.fineRoot and cd, no new root
+or hard-incoming soft metric. Actual d2d1 gives closed v. -/
+noncomputable section
+namespace Step17Source.Occupied.Marked
+open Step17Source.Occupied.HardTwo
+open Matrix
+open scoped BigOperators Matrix
+
+def rawTopHardFineOperand432(h:ActualHardRowConstants)(p:HistMomentum):Matrix HistTwo HistTwo ℂ:=
+  (1+(h.σfine:ℂ) • (histDnextStar 2 p*histDnext 2 p))⁻¹-
+      (h.cdfine:ℂ) • 1
+
+theorem rawTopHardFineClosedOperand432(h:ActualHardRowConstants)(p:HistMomentum)
+    (v:HistTwo→ℂ)(hv:histDnext 2 p *ᵥ v=0)
+    (hInv:IsUnit ((1+(h.σfine:ℂ) • (histDnextStar 2 p*histDnext 2 p)):
+      Matrix HistTwo HistTwo ℂ).det):
+    rawTopHardFineOperand432 h p *ᵥ v=((1-h.cdfine:ℝ):ℂ) • v:=by
+  let A:Matrix HistTwo HistTwo ℂ:=
+    1+(h.σfine:ℂ) • (histDnextStar 2 p*histDnext 2 p)
+  have hAv:A *ᵥ v=v:=by
+    unfold A
+    rw [add_mulVec,one_mulVec,smul_mulVec,←mulVec_mulVec,hv,mulVec_zero,smul_zero,add_zero]
+  have hAinv:A⁻¹ *ᵥ v=v:=by
+    nth_rw 1 [←hAv]
+    rw [mulVec_mulVec,Matrix.nonsing_inv_mul _ hInv,one_mulVec]
+  change (A⁻¹-(h.cdfine:ℂ) • 1) *ᵥ v=_
+  rw [sub_mulVec,hAinv,smul_mulVec,one_mulVec]
+  funext i
+  push_cast
+  simp [Pi.smul_apply]
+  ring
+
+/-- The true positive contour's spectral matrix action on a
+genuine eigenvector, using the exact existing eigenbasis and
+scalar positive root, not an independently chosen root. -/
+theorem rawTopHardFineClosedRoot432(h:ActualHardRowConstants)(p:HistMomentum)
+    (v:HistTwo→ℂ)(hv:histDnext 2 p *ᵥ v=0)
+    (hInv:IsUnit ((1+(h.σfine:ℂ) • (histDnextStar 2 p*histDnext 2 p)):
+      Matrix HistTwo HistTwo ℂ).det)
+    (hm:0<h.fineRoot.lower)
+    (hHerm:(rawTopHardFineOperand432 h p).IsHermitian)
+    (hLow:∀i,h.fineRoot.lower≤hHerm.eigenvalues i)
+    (hHigh:∀i,hHerm.eigenvalues i≤h.fineRoot.upper):
+    actualHardFineEllPhysical h p *ᵥ v=(Real.sqrt (1-h.cdfine):ℂ) • v:=by
+  let A:=rawTopHardFineOperand432 h p
+  let U:Matrix HistTwo HistTwo ℂ:=hHerm.eigenvectorUnitary
+  let D:=Matrix.diagonal (fun i=>(hHerm.eigenvalues i:ℂ))
+  let R:=Matrix.diagonal (fun i=>(Real.sqrt (hHerm.eigenvalues i):ℂ))
+  let w:=star U *ᵥ v
+  let λ:ℂ:=((1-h.cdfine:ℝ):ℂ)
+  let r:ℂ:=(Real.sqrt (1-h.cdfine):ℂ)
+  have hSpec:A=U*D*star U:=hHerm.spectral_theorem
+  have hU:star U*U=1:=Unitary.coe_star_mul_self hHerm.eigenvectorUnitary
+  have hU':U*star U=1:=Unitary.mul_star_self_of_mem hHerm.eigenvectorUnitary.property
+  have hL:star U*A=D*star U:=by rw [hSpec,←mul_assoc,←mul_assoc,hU,one_mul]
+  have hAv:A *ᵥ v=λ • v:=rawTopHardFineClosedOperand432 h p v hv hInv
+  have hD:D *ᵥ w=λ • w:=by
+    unfold w
+    rw [mulVec_mulVec,←hL,←mulVec_mulVec,hAv,mulVec_smul]
+  have hR:R *ᵥ w=r • w:=by
+    funext i
+    have hh:=congrFun hD i
+    change (hHerm.eigenvalues i:ℂ)*w i=λ*w i at hh
+    by_cases he:w i=0
+    · simp [R,Matrix.mulVec,he,Pi.smul_apply]
+    · have hh':(hHerm.eigenvalues i:ℂ)=λ:=mul_right_cancel₀ he hh
+      have hr:hHerm.eigenvalues i=1-h.cdfine:=Complex.ofReal_injective hh'
+      simp [R,Matrix.mulVec,hr,r,Pi.smul_apply]
+  have hv':U *ᵥ w=v:=by
+    unfold w
+    rw [mulVec_mulVec,hU',one_mulVec]
+  have hRoot:actualHardFineEllPhysical h p=U*R*star U:=
+    actualPositiveContourRootSpectral432 h.fineRoot.lower h.fineRoot.upper
+      (rawTopHardFineOperand432 h) p hm hHerm hLow hHigh
+  rw [hRoot,←mulVec_mulVec,←mulVec_mulVec,hR,mulVec_smul,hv']
+
+theorem rawTopHardFineCurlRoot432(h:ActualHardRowConstants)(p:HistMomentum)
+    (a:Fin 4→ℂ)
+    (hInv:IsUnit ((1+(h.σfine:ℂ) • (histDnextStar 2 p*histDnext 2 p)):
+      Matrix HistTwo HistTwo ℂ).det)
+    (hm:0<h.fineRoot.lower)
+    (hHerm:(rawTopHardFineOperand432 h p).IsHermitian)
+    (hLow:∀i,h.fineRoot.lower≤hHerm.eigenvalues i)
+    (hHigh:∀i,hHerm.eigenvalues i≤h.fineRoot.upper):
+    actualHardFineEllPhysical h p *ᵥ (histD1 p *ᵥ a)=
+      (Real.sqrt (1-h.cdfine):ℂ) • (histD1 p *ᵥ a):=by
+  apply rawTopHardFineClosedRoot432 h p _ _ hInv hm hHerm hLow hHigh
+  rw [mulVec_mulVec,actualHistD2D1Zero432,zero_mulVec]
+
+end Step17Source.Occupied.Marked
+#print axioms Step17Source.Occupied.Marked.rawTopHardFineCurlRoot432
