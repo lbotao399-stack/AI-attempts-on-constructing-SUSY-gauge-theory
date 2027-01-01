@@ -1,0 +1,53 @@
+ActualPortTargetGrassParity432.lean:24:26: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵hji]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetGrassParity432.lean:66:18: warning: This simp argument is unused:
+  map_nsmul
+
+Hint: Omit it from the simp argument list.
+  simp [̵m̵a̵p̵_̵s̵u̵b̵,̵m̵a̵p̵_̵n̵s̵m̵u̵l̵,̵m̵a̵p̵_̵o̵n̵e̵,̵m̵a̵p̵_̵s̵u̵m̵,̵m̵a̵p̵_̵s̵m̵u̵l̵,̵m̵a̵p̵_̵m̵u̵l̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵G̵r̵a̵s̵s̵P̵a̵r̵i̵t̵y̵G̵e̵n̵4̵3̵2̵,̵o̵n̵e̵_̵s̵m̵u̵l̵,̵m̵a̵p̵_̵n̵a̵t̵C̵a̵s̵t̵,̵m̵a̵p̵_̵o̵f̵N̵a̵t̵]̵[̲m̲a̲p̲_̲s̲u̲b̲,̲ ̲m̲a̲p̲_̲o̲n̲e̲,̲ ̲m̲a̲p̲_̲s̲u̲m̲,̲ ̲m̲a̲p̲_̲s̲m̲u̲l̲,̲ ̲m̲a̲p̲_̲m̲u̲l̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲G̲r̲a̲s̲s̲P̲a̲r̲i̲t̲y̲G̲e̲n̲4̲3̲2̲,̲ ̲o̲n̲e̲_̲s̲m̲u̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲a̲p̲_̲n̲a̲t̲C̲a̲s̲t̲,̲ ̲m̲a̲p̲_̲o̲f̲N̲a̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetGrassParity432.lean:66:28: warning: This simp argument is unused:
+  map_one
+
+Hint: Omit it from the simp argument list.
+  simp [̵m̵a̵p̵_̵s̵u̵b̵,̵m̵a̵p̵_̵n̵s̵m̵u̵l̵,̵m̵a̵p̵_̵o̵n̵e̵,̵m̵a̵p̵_̵s̵u̵m̵,̵m̵a̵p̵_̵s̵m̵u̵l̵,̵m̵a̵p̵_̵m̵u̵l̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵G̵r̵a̵s̵s̵P̵a̵r̵i̵t̵y̵G̵e̵n̵4̵3̵2̵,̵o̵n̵e̵_̵s̵m̵u̵l̵,̵m̵a̵p̵_̵n̵a̵t̵C̵a̵s̵t̵,̵m̵a̵p̵_̵o̵f̵N̵a̵t̵]̵[̲m̲a̲p̲_̲s̲u̲b̲,̲ ̲m̲a̲p̲_̲n̲s̲m̲u̲l̲,̲ ̲m̲a̲p̲_̲s̲u̲m̲,̲ ̲m̲a̲p̲_̲s̲m̲u̲l̲,̲ ̲m̲a̲p̲_̲m̲u̲l̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲G̲r̲a̲s̲s̲P̲a̲r̲i̲t̲y̲G̲e̲n̲4̲3̲2̲,̲ ̲o̲n̲e̲_̲s̲m̲u̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲a̲p̲_̲n̲a̲t̲C̲a̲s̲t̲,̲ ̲m̲a̲p̲_̲o̲f̲N̲a̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetGrassParity432.lean:66:89: warning: This simp argument is unused:
+  one_smul
+
+Hint: Omit it from the simp argument list.
+  simp [map_sub, ̲map_nsmul, ̲map_one, ̲map_sum, ̲map_smul, ̲map_mul, ̲actualPortGrassParityGen432,o̵n̵e̵_̵s̵
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲mu̵l̵,̵m̵ap_natCast, ̲map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetGrassParity432.lean:66:98: warning: This simp argument is unused:
+  map_natCast
+
+Hint: Omit it from the simp argument list.
+  simp [̵m̵a̵p̵_̵s̵u̵b̵,̵m̵a̵p̵_̵n̵s̵m̵u̵l̵,̵m̵a̵p̵_̵o̵n̵e̵,̵m̵a̵p̵_̵s̵u̵m̵,̵m̵a̵p̵_̵s̵m̵u̵l̵,̵m̵a̵p̵_̵m̵u̵l̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵G̵r̵a̵s̵s̵P̵a̵r̵i̵t̵y̵G̵e̵n̵4̵3̵2̵,̵o̵n̵e̵_̵s̵m̵u̵l̵,̵m̵a̵p̵_̵n̵a̵t̵C̵a̵s̵t̵,̵m̵a̵p̵_̵o̵f̵N̵a̵t̵]̵[̲m̲a̲p̲_̲s̲u̲b̲,̲ ̲m̲a̲p̲_̲n̲s̲m̲u̲l̲,̲ ̲m̲a̲p̲_̲o̲n̲e̲,̲ ̲m̲a̲p̲_̲s̲u̲m̲,̲ ̲m̲a̲p̲_̲s̲m̲u̲l̲,̲ ̲m̲a̲p̲_̲m̲u̲l̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲G̲r̲a̲s̲s̲P̲a̲r̲i̲t̲y̲G̲e̲n̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲o̲n̲e̲_̲s̲m̲u̲l̲,̲ ̲m̲a̲p̲_̲o̲f̲N̲a̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetGrassParity432.lean:67:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPortTargetGrassParity432.lean:67:4: warning: 'all_goals exact map_natCast actualPortGrassParity432 6' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Paper.actualPortGrassParityGen432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortGrassParityGaussian432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortGrassParityBerezinEven432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOddGaussianFibreZero432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalCardEven432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetLocalParity432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetMixedParity432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetWholeParity432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+# Step05 packet-resume134
+Native Lean4.32 trust0 EXIT0 standard3; B1 independently ACCEPT exact 1452aa9e/be377e1b and87e96881/75a4d96e. Fixed three-color original positive/inverse group factor at any point of closed unit ball, arbitrary finite K compact bounds before period. Actual arbitrary-background inserted descriptor factors exp(a)U and U⁻¹exp(-a), exact color CLM and unitary multiplier CLM contractive, same bound without lattice card factor. No full selected DQ or L/f jet yet.

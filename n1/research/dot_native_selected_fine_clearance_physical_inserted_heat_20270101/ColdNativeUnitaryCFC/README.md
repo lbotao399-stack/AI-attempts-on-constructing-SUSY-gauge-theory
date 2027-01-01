@@ -1,0 +1,1 @@
+Native Lean4.32 trust=0 EXIT0 one named root standard three axioms. Generic actual native Op/UNI unitary twist and continuous selfadjoint real functional calculus commute, using original breeze and Mathlib star-algebra CFC. Actual target H/Γ/heat weight client separate.
