@@ -1,0 +1,375 @@
+{
+  "TargetMagneticSupport.across": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.adj_g": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.adj_h": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.allowed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.anchor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.anti": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.backward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.blocked": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.bond": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.both": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.change_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.chir_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.coeff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.colour": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.commuting": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.compare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.constant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.corner": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.cost_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.energy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.flips": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.floor_of_prices": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.forward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.fp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.frame_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.full_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.g": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.gram": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.h": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.interval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.invertible": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.last": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.lift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.lift_adj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.log_compare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.nearby": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.neighbourhood": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.no_flat_section": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.nonsingular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.null": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.odd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.origin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.periodic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.polar_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.pressure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.probe": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.q_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.q_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.ratio_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.real_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.real_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.relative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.same_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.sample": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.seamAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.signAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.slope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.square_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.stay": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.strict": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.strip_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.support_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.tested": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.unitarity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.unnormalised": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMagneticSupport.wilson_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
