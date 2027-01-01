@@ -1,0 +1,3 @@
+'B7ActualOldOrderedWordGauge.positionEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOrderedWordGauge.position_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOrderedWordGauge.position_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

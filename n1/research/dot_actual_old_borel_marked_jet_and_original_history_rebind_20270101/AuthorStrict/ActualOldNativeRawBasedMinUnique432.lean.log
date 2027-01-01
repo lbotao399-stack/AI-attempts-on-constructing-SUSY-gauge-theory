@@ -1,0 +1,23 @@
+ActualOldNativeRawBasedMinUnique432.lean:27:95: warning: This simp argument is unused:
+  h0
+
+Hint: Omit it from the simp argument list.
+  simp [actualFramePathGroup432, ̲actualFrameStepGroup432, ̲signedTransport, ̲stepUnit,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲h0,̵h̵0̵', ̲ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeRawBasedMinUnique432.lean:98:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeSharedRawRootTransportOne432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativeBasedRootedMinUnique432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawBasedCost432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSharedRawRootedMinUnique432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
