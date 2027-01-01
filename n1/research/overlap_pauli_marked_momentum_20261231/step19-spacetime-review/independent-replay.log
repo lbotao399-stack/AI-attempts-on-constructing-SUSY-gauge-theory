@@ -1,0 +1,17 @@
+EXIT0: SpacetimeTranslation
+EXIT0: DirectionAverage
+EXIT0: DirectionalMomentum
+EXIT0: CommonMomentumDomain
+EXIT0: DirectionLinearity
+PASS exact all 105 public theorem/def statements, standard/free: (105, 0)
+PASS extra public spacePart abbreviation, standard/free: (1, 0)
+SpacetimeTranslation.lean: OK
+DirectionAverage.lean: OK
+DirectionalMomentum.lean: OK
+CommonMomentumDomain.lean: OK
+DirectionLinearity.lean: OK
+Audit.lean: OK
+README.md: OK
+compile.sh: OK
+replay.sh: OK
+check_momentum.py: OK

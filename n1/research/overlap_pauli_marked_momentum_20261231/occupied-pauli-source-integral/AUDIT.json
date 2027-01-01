@@ -1,0 +1,60 @@
+{
+  "exit": 0,
+  "lean": "4.32.0",
+  "trust": 0,
+  "warningAsError": true,
+  "threads": 1,
+  "unique": 9,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declarations": {
+    "Step17Source.Occupied.HardTwo.pauliMat_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliFieldWrite_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliExpField_measurable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliFieldWrite_read_ae": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_pauli_logHaar_read": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_pauliSource_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.pauliSource_vacuum_ne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_pauliSource_expectation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_pauliSource_correlation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

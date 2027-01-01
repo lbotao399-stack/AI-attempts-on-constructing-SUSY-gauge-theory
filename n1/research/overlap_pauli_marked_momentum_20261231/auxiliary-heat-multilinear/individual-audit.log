@@ -1,0 +1,74 @@
+'Step18Aux.LocalHeat.Derivative.finePolar_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.finePolar_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorPolar_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorPolar_smul_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.pauli_norm_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorPolar_entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorPolar_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorArrayPolar_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorHop_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawHopping_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorHop_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorWilsonResponse_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorWilsonResponse_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorWilsonResponse_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.constantH_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_rawH_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineH_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.fineHMultilinear_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.fineHQuartic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.fineHQuarticCLM_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineH_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.fine_SU2_base_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.fineDiagonal_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.quartic_diagonal_derivative_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineH_derivative_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineH_derivative_zero_above_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_SU2_ambient_H_derivative_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_SU2_H_six_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.six_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.vanish_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_fineH_sixBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_fineSlack_sixBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineSlack_vanishAbove_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_fineSlackPower_sixBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineSlackPower_vanishAbove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.extractSiteBlock_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_fineUnclippedBlock_sixBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.radial_six_fixed_block_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineClippedBlock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineClippedBlock_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_fineClippedBlock_sixBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_clipped_ambient_direction_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawH_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawSlackPower_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineClippedBlock_read_agree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineClippedBlock_stops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.fineReadMask_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineClippedBlock_jet_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_clipped_read_direction_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineClippedBlock_unread_direction_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

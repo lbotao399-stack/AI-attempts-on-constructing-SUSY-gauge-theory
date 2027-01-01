@@ -1,0 +1,8 @@
+'Step18Aux.LocalHeat.Radial.siteBall_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.block_rows_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.block_cols_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.hsNorm_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.block_rows_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.block_rows_bounded_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.clippedSlack_power_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.clippedSlack_power_cols' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,362 @@
+{
+  "exit": 0,
+  "lean": "4.32.0",
+  "trust": 0,
+  "warningAsError": true,
+  "threads": 1,
+  "unique": 72,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declarations": {
+    "Step17Source.Occupied.HardTwo.relative_decode_val": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.encode_decode": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.decode_encode": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.decode_eq_root": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.cellBits_internal": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.cellBits_crossing": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.decode_internal_step": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.decode_crossing_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.decode_offset": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.decode_tree_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.digit_reinsert": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.digit_ne_one_zero": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.decode_zero": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.decode_only": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.transverseCount_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.transverseSet_clear": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.transverseCount_clear": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.treeSlice_fixed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.su2_size_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.su2_size_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.upperLink_square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.interior_chord_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.interior_chord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.treeFixed_second": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.crossing_square_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.crossing_chord_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.crossing_chord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.replicaValue_cell": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_replica_slice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.relativeFree_preserving": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.relativeSlice_coarse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.relativeSlice_tree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.relativeSlice_free": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_relative_chord_cap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.relativeSlice_read": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actualRelativeCap_measurable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_relative_support": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_coarse_supported_cap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_relative_strict_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_relative_zero_outside": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_relative_weighted_read_cap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_relative_jointCoefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_relative_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_relative_vacuum_ne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_relative_expectation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.principalHermitian_norm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.principalHermitian_small": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.principalLog_exp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.principalLog_skew": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.exp_diag_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.principalHermitian_traceless": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.principalLog_traceless": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.principalHermitian_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_supported_principalLog": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_supported_relative_exp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.fundamentalUnitary_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.principalField_continuousOn": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.principalField_measurable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.principalField_at": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.su2OfUnitary_measurable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.su2OfUnitary_fundamental": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.expPrincipalField_measurable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.expPrincipalField_recover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.logHaar_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.logHaar_traceless_small": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.relativeSlice_measurable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_logHaar_read": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_logHaar_jointCoefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_logHaar_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_logHaar_vacuum_ne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_logHaar_expectation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Step17Source.Occupied.HardTwo.actual_logHaar_correlation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

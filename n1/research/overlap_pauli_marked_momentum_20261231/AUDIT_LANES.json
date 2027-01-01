@@ -1,0 +1,56 @@
+[
+  {
+    "lane": "step19-spacetime",
+    "audit_log": "step19-spacetime/axioms.log",
+    "distinct_standard_or_axiom_free": 105,
+    "independent_review": "step19-spacetime-review"
+  },
+  {
+    "lane": "step19-heat-word-core",
+    "audit_log": "step19-heat-word-core/axioms.log",
+    "distinct_standard_or_axiom_free": 34,
+    "independent_review": "step19-heat-word-core-review"
+  },
+  {
+    "lane": "step19-momentum-word-core",
+    "audit_log": "step19-momentum-word-core/axioms.log",
+    "distinct_standard_or_axiom_free": 47,
+    "independent_review": "step19-momentum-word-core-review"
+  },
+  {
+    "lane": "auxiliary-heat-arc",
+    "audit_log": "auxiliary-heat-arc/replay.log",
+    "distinct_standard_or_axiom_free": 26,
+    "independent_review": "auxiliary-heat-arc-review"
+  },
+  {
+    "lane": "occupied-relative-chart",
+    "audit_log": "occupied-relative-chart/strict-audit.log",
+    "distinct_standard_or_axiom_free": 72,
+    "independent_review": "occupied-relative-chart-review"
+  },
+  {
+    "lane": "auxiliary-heat-radial",
+    "audit_log": "auxiliary-heat-radial/replay.log",
+    "distinct_standard_or_axiom_free": 47,
+    "independent_review": "auxiliary-heat-radial-review"
+  },
+  {
+    "lane": "occupied-haar-jacobian",
+    "audit_log": "occupied-haar-jacobian/strict-audit.log",
+    "distinct_standard_or_axiom_free": 120,
+    "independent_review": "occupied-haar-jacobian-review"
+  },
+  {
+    "lane": "occupied-pauli-source-integral",
+    "audit_log": "occupied-pauli-source-integral/strict-replay.log",
+    "distinct_standard_or_axiom_free": 9,
+    "independent_review": "occupied-pauli-source-integral-review"
+  },
+  {
+    "lane": "auxiliary-heat-multilinear",
+    "audit_log": "auxiliary-heat-multilinear/replay.log",
+    "distinct_standard_or_axiom_free": 50,
+    "independent_review": "auxiliary-heat-multilinear-review"
+  }
+]

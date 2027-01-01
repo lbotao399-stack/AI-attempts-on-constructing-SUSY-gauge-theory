@@ -1,0 +1,100 @@
+START Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic
+EXIT0 Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/ExpLog/Basic
+START Mathlib/Analysis/CStarAlgebra/Unitary/Connected
+EXIT0 Mathlib/Analysis/CStarAlgebra/Unitary/Connected
+START ActualRelativeCells
+EXIT0 ActualRelativeCells
+START ActualRelativeCellSteps
+EXIT0 ActualRelativeCellSteps
+START ActualRelativeInternalBound
+EXIT0 ActualRelativeInternalBound
+START ActualRelativeCrossingBound
+EXIT0 ActualRelativeCrossingBound
+START ActualRelativeReplica
+EXIT0 ActualRelativeReplica
+START ActualRelativeSupportedIntegral
+EXIT0 ActualRelativeSupportedIntegral
+START ActualPrincipalSU2Log
+EXIT0 ActualPrincipalSU2Log
+START ActualRelativeLogHaar
+EXIT0 ActualRelativeLogHaar
+START AuditRelativeChart
+'Step17Source.Occupied.HardTwo.relative_decode_val' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.encode_decode' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.decode_encode' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.decode_eq_root' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.cellBits_internal' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.cellBits_crossing' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.decode_internal_step' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.decode_crossing_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.decode_offset' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.decode_tree_iff' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.digit_reinsert' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.digit_ne_one_zero' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.decode_zero' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.decode_only' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.transverseCount_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.transverseSet_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.transverseCount_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.treeSlice_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.su2_size_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.su2_size_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.upperLink_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.interior_chord_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.interior_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.treeFixed_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.crossing_square_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.crossing_chord_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.crossing_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.replicaValue_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_replica_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.relativeFree_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.relativeSlice_coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.relativeSlice_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.relativeSlice_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_relative_chord_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.relativeSlice_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualRelativeCap_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_relative_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_coarse_supported_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_relative_strict_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_relative_zero_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_relative_weighted_read_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_relative_jointCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_relative_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_relative_vacuum_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_relative_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.principalHermitian_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.principalHermitian_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.principalLog_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.principalLog_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.exp_diag_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.principalHermitian_traceless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.principalLog_traceless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.principalHermitian_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_supported_principalLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_supported_relative_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.fundamentalUnitary_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.principalField_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.principalField_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.principalField_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.su2OfUnitary_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.su2OfUnitary_fundamental' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.expPrincipalField_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.expPrincipalField_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.logHaar_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.logHaar_traceless_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.relativeSlice_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_logHaar_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_logHaar_jointCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_logHaar_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_logHaar_vacuum_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_logHaar_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actual_logHaar_correlation' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT0 AuditRelativeChart

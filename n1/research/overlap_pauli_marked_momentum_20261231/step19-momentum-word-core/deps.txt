@@ -1,0 +1,10 @@
+Mathlib/Analysis/Calculus/LineDeriv/Basic
+Mathlib/MeasureTheory/Integral/IntegralEqImproper
+Mathlib/Analysis/Calculus/LineDeriv/IntegrationByParts
+Mathlib/Analysis/InnerProductSpace/CanonicalTensor
+Mathlib/Analysis/Distribution/DerivNotation
+Mathlib/Analysis/InnerProductSpace/Laplacian
+Mathlib/Analysis/Distribution/SchwartzSpace/Deriv
+Mathlib/Analysis/Calculus/ContDiff/CPolynomial
+Mathlib/Analysis/Analytic/IteratedFDeriv
+Mathlib/Analysis/Calculus/FDeriv/Symmetric

@@ -1,0 +1,4 @@
+'Step18Aux.LocalHeat.Arc.adjoint_markArc_mul_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.actual_hop_arc_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.actual_coarse_H_arc_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.actual_fine_H_arc_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]

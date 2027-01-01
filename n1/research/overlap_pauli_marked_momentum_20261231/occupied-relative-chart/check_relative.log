@@ -1,0 +1,4 @@
+N=1: exact path caps, periodic cells, and far-flat coarse-link shortcut rejected
+N=2: exact path caps, periodic cells, and far-flat coarse-link shortcut rejected
+N=3: exact path caps, periodic cells, and far-flat coarse-link shortcut rejected
+{'cells': 1568, 'fine_edges': 6272, 'internal': 3136, 'crossing': 3136, 'plaquettes': 9408}

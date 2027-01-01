@@ -1,0 +1,4 @@
+'Step18Aux.LocalHeat.Arc.arcMatrix_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.arcMatrix_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.markArc_entry_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.adjoint_markArc_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
