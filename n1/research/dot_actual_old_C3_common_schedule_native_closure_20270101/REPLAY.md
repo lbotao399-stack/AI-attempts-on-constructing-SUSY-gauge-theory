@@ -1,0 +1,3 @@
+# Clean independent replay
+
+All 355 exact pinned project modules were materialized and rebuilt from source in a separate empty object directory with Lean 4.32.0, `--trust=0`, and the pinned Mathlib. No imported project object was reused. `ActualOldNativeC3CommonScheduleSupplier432` compiled, reported only the standard three axioms (`propext`, `Classical.choice`, `Quot.sound`), and the clean build's `leanchecker -v ActualOldNativeC3CommonScheduleSupplier432` exited 0. The complete 355-module compilation sequence and terminal root/kernel logs are included. The optional `--fresh` kernel re-elaboration was still running at archive cut; no claim of completed fresh kernel replay here.
