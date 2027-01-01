@@ -1437,6 +1437,7 @@ Reproduction and audit of the October and November 2026 manuscripts of OpenAI.
 | [`target_product_periods_20261231`](target_product_periods_20261231) | 57 | Step 16. Shared cutoff depths and compensated marked limits across periods |  |
 | [`target_product_readings_20261231`](target_product_readings_20261231) | 68 | Step 16. From ordered products to joint tests |  |
 | [`target_reconstruction_20261230`](target_reconstruction_20261230) | 1006 | Closed statements for Steps 17, 19–22, 28 and 30 of `Paper.SuperYangMills` (Lean 4.32) |  |
+| [`target_schedule_suffix_20270101`](target_schedule_suffix_20270101) | 43 | Comparing the bare coupling on two schedules |  |
 | [`target_sector_transfer_20261231`](target_sector_transfer_20261231) | 27 | Step 21(b). Supercharges on almost every sector and on the average |  |
 | [`target_short_distance_20261231`](target_short_distance_20261231) | 67 | Step 22. Short-distance tests for the average vacuum |  |
 | [`target_uniform_order_20261231`](target_uniform_order_20261231) | 73 | Step 16. From finite lattice readings to the joint-test limit |  |
