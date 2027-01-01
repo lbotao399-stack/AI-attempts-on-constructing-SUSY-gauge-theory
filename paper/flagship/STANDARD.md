@@ -9,7 +9,7 @@ them is not merged.
 
 ## 1. Form
 
-1. The compiled PDF has **110 to 125 pages** (with 20 to 30 figures illustrating the lattice geometry, operator orderings and renormalization-group steps), references and appendices included. `build.py` fails outside this range.
+1. The compiled PDF has **110 to 140 pages** (with 20 to 35 figures illustrating the lattice geometry, operator orderings and renormalization-group steps, plus self-contained background/convention blocks), references and appendices included. `build.py` fails outside this range.
 2. It is a manuscript that can be submitted to a journal: title, abstract, numbered sections, theorems, proofs,
    figures with captions, bibliography. No project history, no scores, no gate or task numbers, no file names in the
    running text. Links to the repository are links with a readable text.

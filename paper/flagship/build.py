@@ -12,7 +12,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-PAGES = range(110, 126)
+PAGES = range(110, 141)
 FORBIDDEN = [r'\bconditional(ly)?\b(?! (expectation|integral|probabilit|measure|law|densit|distribution|on\b))',
              r'\bAI\b(?=.*\breview)', r'\bnot (been )?checked\b', r'\bwe do not claim\b',
              r'\\newcommand', r'\\begin\{external\}', r'\\nov\b', r'\\note\b', r'\\src\b', r'\bTODO\b', r'\?\?']

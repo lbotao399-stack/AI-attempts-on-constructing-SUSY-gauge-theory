@@ -483,3 +483,47 @@ Chronological append-only verbatim record of all inline PDF annotations and auth
   >
   > 如果可能，我建议你保留指标，用spinor的记号写，起码我们还熟悉一点。
 - **Resolution:** Rewrote `The clutching map in doublet spinor indices.` and **Lemma 2.11** using typed two-component $\operatorname{SU}(2)$ doublet spinor indices $i, j, k \in \{1, 2\}$ (with $\varepsilon^{12} = 1 = -\varepsilon_{12}$) paired cleanly against singlet multiplicity indices $r, s \in \{1, 2\}$: for $q_c = (q_c^i) \in \mathbb{C}^2$ transforming as $(g q_c)^i = g^i{}_j q_c^j$, $\operatorname{SU}(2)$ pseudoreality $\varepsilon^{ij}\overline{g^j{}_l} = g^i{}_k\varepsilon^{kl}$ makes the charge-conjugated column $\tilde{q}_c^i := -\varepsilon^{ij}\overline{q_c^j} = (-\overline{q_c^2}, \overline{q_c^1})^{\mathsf{T}}$ transform with the same left factor $(\widetilde{g q_c})^i = g^i{}_k \tilde{q}_c^k$, so the $2\times 2$ matrix $(P_c(q))^i{}_r := (q_c^i\ \tilde{q}_c^i)$ satisfies $(P_c(gq))^i{}_r = g^i{}_j(P_c(q))^j{}_r$, i.e. $P_c(gq) = g\,P_c(q)$ (left multiplication of the $2\times 2$ matrix $P_c(q)$ by $g \in \operatorname{SU}(2)$), and every index contraction in $(K_q(v,w))_1{}^i{}_s = v^i{}_j(P_1(q))^j{}_s + (P_0(q))^i{}_r w^r{}_s$ and $(K_q(v,w))_2{}^r{}_j = -(P_0(q)^\dagger)^r{}_i v^i{}_j + w^r{}_s(P_1(q)^\dagger)^s{}_j$ pairs upper and lower doublet/singlet indices manifestly.
+
+
+---
+
+## Round 14 — `2026-12-31 23:47 PST`
+
+**Location:** Sections 2.4–2.6 (`The index is a multiple of four`, `The sign of the gluino integral`, `Expectation values and exact identities`), Pages 18–23 (`4` inline comments)
+
+### Comment 14.1 — Define `Lipschitz constant`
+- **Selected excerpt:**
+  ```text
+  Lipschitz constant K
+  ```
+- **Verbatim user comment:**
+  > what is Lipschitz constant
+- **Resolution:** Defined Lipschitz continuity and the Lipschitz constant $K \ge 0$ explicitly in `\paragraph{The slowly varying section.}` right before Lemma 2.12: a map $f : X \to Y$ between subsets of Euclidean spaces has Lipschitz constant $K$ if $\lvert f(x) - f(x')\rvert \le K\lvert x - x'\rvert$ for all $x, x' \in X$, bounding its difference quotients (and $\lVert\mathrm{d}f\rVert$ wherever $f$ is differentiable) uniformly by $K$.
+
+### Comment 14.2 — Add a zero-skip block in front of Section 2.4 deriving the continuum chiral anomaly and connecting it to the discrete lattice index analysis
+- **Selected excerpt:**
+  ```text
+  Consequence. For \varphi = \pi/2 the phase in (2.23) equals 1 for every gauge field in the support of the weight. The substitution \lambda \longmapsto e^{i\frac{\pi}{2}\Gamma}\lambda ...
+  ```
+- **Verbatim user comment:**
+  > I want to add a block in front of this subchapter: somewhat review the deriviation the chiral anomaly exactly (do not skip steps, use the most wisely mehtod), and show that the result is simialar. 
+  > and what we do here is the discrete version of analyzis
+- **Resolution:** Added a framed `convblock` (`Continuum chiral anomaly and the discrete lattice index`) at the beginning of Section 2.4 giving a zero-skip derivation of the Majorana gluino chiral anomaly by Fujikawa's path-integral Berezin Jacobian + McKean–Singer spectral pairing + Lichnerowicz plane-wave heat-kernel evaluation ($\delta_\varphi S_{\mathrm{f}} = \int\mathrm{d}^4x\,(\partial_\mu\varphi)j_5^\mu$, $D_{\mathrm{cont},\rho}^2 = \nabla^\mu\nabla_\mu - \frac{\mathrm{i}}{2}\gamma^\mu\gamma^\nu\rho(F_{\mu\nu})$, $\operatorname{Tr}_{\mathrm{spin}}(\gamma_5\gamma^\mu\gamma^\nu\gamma^\rho\gamma^\sigma) = 4\varepsilon^{\mu\nu\rho\sigma}$, $\lim_{M\to\infty}\operatorname{Tr}(\varphi\gamma_5\mathrm{e}^{D_{\mathrm{cont},\rho}^2/M^2}) = -\frac{1}{32\pi^2}\int\mathrm{d}^4x\,\varphi\,\varepsilon^{\mu\nu\rho\sigma}\operatorname{Tr}_{V_\rho}(\rho(F_{\mu\nu})\rho(F_{\rho\sigma}))$, and $\nu_{\operatorname{Ad}}^{\mathrm{cont}} = 4\nu_{\mathbf{2}}^{\mathrm{cont}} \in 4\mathbb{Z}$ via `(2.12)`), and explained side-by-side how Proposition 2.9 ($\Gamma = \gamma_5(1 - D)$, $\nu = \operatorname{Tr}\Gamma = n_+ - n_-$) and Theorem 2.10 (discrete operator comparison via `(2.12)` without smooth curvature forms) constitute the exact discrete lattice version of this analysis.
+
+### Comment 14.3 — Illustrate the disconnected topological components of admissible gauge fields and remove the second sentence
+- **Selected excerpt:**
+  ```text
+  The set of admissible gauge fields may have several components, distinguished for example by \nu. The homotopy moves t at fixed U without passing between components
+  ```
+- **Verbatim user comment:**
+  > 前一句很有启发，配个图；后一句很蠢
+- **Resolution:** Deleted the second sentence (`The homotopy moves t at fixed U without passing between components.`), sharpened the geometric explanation of how excising the rough-plaquette barrier $\max_p\lVert 1 - U_p\rVert \ge \varepsilon_0$ (where $H(U)$ can close its spectral gap) partitions the connected link manifold $\operatorname{SU}(2)^{4n^4}$ into disconnected topological sectors $\mathcal{U}_{\nu_{\mathbf{2}}}$ labelled by $\nu = 4\nu_{\mathbf{2}} \in 4\mathbb{Z}$, and added the adjacent vector diagram **Figure 2.5** (`\label{fig:lattice-sectors}`) illustrating the sectors $\mathcal{U}_{-1}, \mathcal{U}_0, \mathcal{U}_{+1}$ separated by $\det H = 0$ rough-plaquette barriers.
+
+### Comment 14.4 — Explain the origin of `the 384 signed permutations R of the axes`
+- **Selected excerpt:**
+  ```text
+  the 384 signed permutations R of the axe
+  ```
+- **Verbatim user comment:**
+  > 这是哪里来的，啥玩意
+- **Resolution:** Explained explicitly in Proposition 2.16(i) (and in chat) that $384 = 2^4 \cdot 4! = 16 \cdot 24$ is the order of the four-dimensional hypercubic point group $W(B_4) = \{\pm 1\}^4 \rtimes S_4 \subset \operatorname{O}(4)$ of the lattice $\mathbb{Z}^4$, combining all $4! = 24$ coordinate-axis permutations $\pi \in S_4$ with all $2^4 = 16$ sign flips $x_\mu \mapsto \pm x_{\pi(\mu)}$, generated by coordinate reflections ($\mathsf{n} = \hat\mu$) and diagonal swap-reflections ($\mathsf{n} = (\hat\mu \pm \hat\nu)/\sqrt{2}$).

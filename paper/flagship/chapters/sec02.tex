@@ -415,7 +415,47 @@ The first identity, for every insertion, and its infinitesimal form are checked 
 
 \subsection{The index is a multiple of four}\label{sec:lattice-index}
 
-In the continuum the index of the Dirac operator in a representation $\rho$ is proportional to $\int\Tr\rho(F\wedge F)$. By \eqref{eq:lattice-dynkin} the index for the adjoint is four times the index for the doublet, and the latter is an integer. For example, a constant Abelian field with one unit of doublet flux in the planes $01$ and $23$ has the index $\pm2$ for the doublet and $\pm8$ for the adjoint. On the lattice $\nu$ is defined by counting eigenvalues of $H$. An admissible gauge field may be rough at the scale of the lattice spacing, so there is no curvature form to integrate. We compare the operators themselves.
+\begin{convblock}{Continuum chiral anomaly and the discrete lattice index}
+In the continuum Euclidean integral $\int\mathcal D\lambda\,\ee^{-S_{\mathrm f}(\lambda)}O(\lambda)$ with Majorana gluino action $S_{\mathrm f}(\lambda)=\frac1{2g^2}\int\dd^4x\,\lambda^TC\,\gamma^\mu\nabla_\mu\lambda$ ($\nabla_\mu=\partial_\mu-\ii A_\mu^A\operatorname{ad}t_A$, $\bar\lambda=\lambda^TC$), perform a chiral rotation $\lambda(x)\mapsto\ee^{\ii\varphi(x)\gamma_5}\lambda(x)$. By \eqref{eq:lattice-C}, $\gamma_5^TC\gamma^\mu+C\gamma^\mu\gamma_5=C\{\gamma_5,\gamma^\mu\}=0$, whereas $(C\gamma^\mu\gamma_5)^T=-C\gamma^\mu\gamma_5$ keeps the axial current $j_5^\mu:=\frac\ii{2g^2}\bar\lambda\gamma^\mu\gamma_5\lambda$ nonzero on anticommuting $\lambda$, giving the classical variation
+\[
+\delta_\varphi S_{\mathrm f}
+=\frac\ii{2g^2}\int\dd^4x\,\Bigl[\varphi\,\lambda^T(\gamma_5^TC\gamma^\mu+C\gamma^\mu\gamma_5)\nabla_\mu\lambda+(\partial_\mu\varphi)\,\lambda^TC\gamma^\mu\gamma_5\lambda\Bigr]
+=\int\dd^4x\,(\partial_\mu\varphi)\,j_5^\mu,
+\]
+which vanishes for constant $\varphi$. As in Proposition~\ref{prop:chiral}, substituting $\lambda\mapsto\ee^{\ii\varphi\gamma_5}\lambda$ in the Berezin measure (one Majorana field $\lambda$, half of a Dirac pair $\psi,\bar\psi$) yields a Jacobian $J_{\Ad}[\varphi]$ whose formal exponent $\ii\Tr(\varphi\gamma_5)$ requires ultraviolet regularization. Following Fujikawa, for the anti-Hermitian continuum Dirac operator $D_{\mathrm{cont},\rho}:=\gamma^\mu(\partial_\mu-\ii A_\mu^A\rho(t_A))$ in any unitary representation $\rho$ ($D_{\mathrm{cont},\rho}^\dagger=-D_{\mathrm{cont},\rho}$, $D_{\mathrm{cont},\rho}^2\le0$), we regularize gauge-invariantly with the heat kernel $\ee^{D_{\mathrm{cont},\rho}^2/M^2}$:
+\[
+\log J_\rho[\varphi]:=\lim_{M\to\infty}\ii\Tr\bigl(\varphi\,\gamma_5\,\ee^{D_{\mathrm{cont},\rho}^2/M^2}\bigr).
+\]
+For constant $\varphi$, if $-\ii D_{\mathrm{cont},\rho}\phi_m=\mu_m\phi_m$ ($\mu_m\in\R$), then $\{\gamma_5,-\ii D_{\mathrm{cont},\rho}\}=0$ pairs each $\mu_m\ne0$ mode $\phi_m$ with the orthogonal mode $\gamma_5\phi_m$ of eigenvalue $-\mu_m$ and identical weight $\ee^{-\mu_m^2/M^2}$, so $\Tr_{\operatorname{Span}\{\phi_m,\gamma_5\phi_m\}}(\gamma_5)=0$ cancels all nonzero modes (McKean--Singer) and leaves the $M$-independent Atiyah--Singer index $\nu_\rho^{\mathrm{cont}}:=n_+(\rho)-n_-(\rho)=\Tr(\gamma_5\,\ee^{D_{\mathrm{cont},\rho}^2/M^2})\in\Z$.
+
+To evaluate the trace as $M\to\infty$, split $\gamma^\mu\gamma^\nu=\delta^{\mu\nu}+\frac12[\gamma^\mu,\gamma^\nu]$ with $[\nabla_\mu,\nabla_\nu]=-\ii\,\rho(F_{\mu\nu})$ ($F_{\mu\nu}=F_{\mu\nu}^At_A$) to obtain the Lichnerowicz identity
+\[
+D_{\mathrm{cont},\rho}^2=\gamma^\mu\gamma^\nu\nabla_\mu\nabla_\nu
+=\nabla^\mu\nabla_\mu+\tfrac14[\gamma^\mu,\gamma^\nu][\nabla_\mu,\nabla_\nu]
+=\nabla^\mu\nabla_\mu-\frac\ii2\gamma^\mu\gamma^\nu\,\rho(F_{\mu\nu}).
+\]
+Evaluating the diagonal kernel in plane waves $\ee^{\ii k\cdot x}$ via $\ee^{-\ii k\cdot x}\nabla_\mu\ee^{\ii k\cdot x}=\ii k_\mu+\nabla_\mu$ and rescaling $k_\mu=Mq_\mu$ ($\dd^4k=M^4\dd^4q$) gives
+\begin{align*}
+\Tr\bigl(\varphi\,\gamma_5\,\ee^{D_{\mathrm{cont},\rho}^2/M^2}\bigr)
+&=\int\dd^4x\,\varphi(x)\,M^4\!\int_{\R^4}\frac{\dd^4q}{(2\pi)^4}\\
+&\qquad\times\Tr_{\mathrm{spin}\otimes V_\rho}\!\left[\gamma_5\,\exp\!\left(-q^2+\frac{2\ii q^\mu\nabla_\mu+\nabla^2}{M}-\frac\ii{2M^2}\gamma^\mu\gamma^\nu\rho(F_{\mu\nu})\right)\mathbf 1\right].
+\end{align*}
+With $\gamma_5=\gamma^0\gamma^1\gamma^2\gamma^3$ \eqref{eq:lattice-C}, $\Tr_{\mathrm{spin}}(\gamma_5)=0$, $\Tr_{\mathrm{spin}}(\gamma_5\gamma^\mu\gamma^\nu)=0$, and $\Tr_{\mathrm{spin}}(\gamma_5\gamma^\mu\gamma^\nu\gamma^\rho\gamma^\sigma)=4\varepsilon^{\mu\nu\rho\sigma}$ ($\varepsilon^{0123}=+1$, since $\gamma_5^2=\mathbf 1_4$). Expanding in $1/M$, terms with fewer than two curvature factors have fewer than four $\gamma$-matrices and zero spin trace, whereas terms with more factors or extra $1/M$ derivatives are $O(M^{-5})$ and vanish against $M^4$ as $M\to\infty$. Only $\frac1{2!}\bigl(-\frac\ii{2M^2}\gamma^\mu\gamma^\nu\rho(F_{\mu\nu})\bigr)^2$ survives; using $\int_{\R^4}\frac{\dd^4q}{(2\pi)^4}\ee^{-q^2}=\frac{\pi^2}{(2\pi)^4}=\frac1{16\pi^2}$ and $\frac1{16\pi^2}\cdot\frac1{2!}\cdot\bigl(-\frac\ii2\bigr)^2\cdot4=-\frac1{32\pi^2}$ gives
+\[
+\lim_{M\to\infty}\Tr\bigl(\varphi\,\gamma_5\,\ee^{D_{\mathrm{cont},\rho}^2/M^2}\bigr)
+=-\frac1{32\pi^2}\int\dd^4x\,\varphi(x)\,\varepsilon^{\mu\nu\rho\sigma}\Tr_{V_\rho}\!\bigl(\rho(F_{\mu\nu})\rho(F_{\rho\sigma})\bigr).
+\]
+Equating $\varphi(x)$ terms in $\int\mathcal D\lambda\,\ee^{-S_{\mathrm f}(\ee^{\ii\varphi\gamma_5}\lambda)}=J_{\Ad}[\varphi]\int\mathcal D\lambda\,\ee^{-S_{\mathrm f}(\lambda)}$ yields the local axial anomaly $\langle\partial_\mu j_5^\mu(x)\rangle=-\frac\ii{32\pi^2}\varepsilon^{\mu\nu\rho\sigma}\Tr_{\Ad}(F_{\mu\nu}F_{\rho\sigma})$, while constant $\varphi$ produces the global anomaly phase $\ee^{\ii\varphi\nu_{\Ad}^{\mathrm{cont}}}$. By the Dynkin trace ratio \eqref{eq:lattice-dynkin}, $\Tr_{\Ad}(F_{\mu\nu}F_{\rho\sigma})=4\Tr_{\mathbf 2}(F_{\mu\nu}F_{\rho\sigma})=2\,\delta_{AB}F_{\mu\nu}^AF_{\rho\sigma}^B$, whence ($F:=\frac12F_{\mu\nu}\dd x^\mu\wedge\dd x^\nu$)
+\[
+\nu_{\Ad}^{\mathrm{cont}}
+=-\frac1{32\pi^2}\int\dd^4x\,\varepsilon^{\mu\nu\rho\sigma}\Tr_{\Ad}(F_{\mu\nu}F_{\rho\sigma})
+=4\,\nu_{\mathbf 2}^{\mathrm{cont}}\in4\Z,\qquad
+\nu_{\mathbf 2}^{\mathrm{cont}}=-\frac1{8\pi^2}\int\Tr_{\mathbf 2}(F\wedge F)\in\Z
+\]
+(for example, a constant Abelian field on $\T^4$ with one unit of doublet flux in the planes $01$ and $23$ has $\nu_{\mathbf 2}^{\mathrm{cont}}=\pm2$ and $\nu_{\Ad}^{\mathrm{cont}}=\pm8$).
+
+Sections~\ref{sec:lattice-chiral} and~\ref{sec:lattice-index} perform the \emph{exact discrete version of this analysis}. In Proposition~\ref{prop:chiral}, the finite-dimensional modified generator $\Gamma=\gamma_5(1-D)$ replaces the heat-kernel-regulated $\gamma_5\,\ee^{D_{\mathrm{cont},\Ad}^2/M^2}$: $1-D=0$ cuts off the fifteen $O(1/a)$ doublers while $\gamma_5\mathsf V\gamma_5=\mathsf V^\dagger$ pairs all nonzero modes, giving the exact Berezin Jacobian phase $\ee^{\ii\varphi\nu}$ with $\nu=\Tr\Gamma=n_+-n_-$. On the lattice, however, an admissible gauge field may be rough at the scale of $a$, so there is no smooth curvature form $F\wedge F$ to integrate; Theorem~\ref{thm:index} below therefore proves $\nu=4\nu_{\mathbf 2}\in4\Z$ directly by comparing the discrete operators $H_{\Ad}$ and $H_{\mathbf 2}$ via the same Dynkin identity \eqref{eq:lattice-dynkin}.
+\end{convblock}
 
 For a representation $\rho$ let $r_\rho$ be the number of positive eigenvalues of $H_\rho$ and $\nu_\rho=-\frac12\Tr\sgn H_\rho$. We write $\mathbf 1$ and $\mathbf 2$ for the trivial representation and the doublet. $H_{\mathbf 2}$ acts on a space of dimension $8n^4$, hence $\nu_{\mathbf 2}=4n^4-r_{\mathbf 2}$ is an integer.
 
@@ -465,7 +505,7 @@ and real linearity $K_q-K_{q'}=K_{q-q'}$ yields $\norm{K_q-K_{q'}}=\abs{q-q'}$.
 \end{proof}
 The Lean form of \eqref{eq:lattice-clutch} is \lean{YM/CF/Index/Clutch.lean}{YM.CF.Index.Section.clutch_turn}.
 
-\paragraph{The slowly varying section.} We first show that maps into $S^7$ extend over cells, with control of the derivative.
+\paragraph{The slowly varying section.} Recall that a map $f:X\to Y$ between subsets of Euclidean spaces (with the Euclidean norm $\abs{\,\cdot\,}$) is \emph{Lipschitz} with \emph{Lipschitz constant} $K\ge0$ if $\abs{f(x)-f(x')}\le K\abs{x-x'}$ for all $x,x'\in X$, bounding its difference quotients (and $\norm{\dd f}$ wherever $f$ is differentiable) uniformly by $K$. We first show that Lipschitz maps into $S^7$ extend over cells with controlled Lipschitz constant.
 
 \begin{lemma}\label{lattice:extend}
 For $1\le k\le4$ and $K\ge1$ there is $K'$ such that every map $f:\partial[0,1]^k\to S^7$ with Lipschitz constant $K$ extends to a map $[0,1]^k\to S^7$ with Lipschitz constant $K'$.
@@ -587,7 +627,44 @@ is positive.
 \end{proof}
 The statements on the Pfaffian are part of the Lean theorem \lean{Paper/Step03.lean}{Paper.step03}, which also contains the positivity of the partition function for gauge links on a lattice of half the spacing.
 
-The set of admissible gauge fields may have several components, distinguished for example by $\nu$. The homotopy moves $t$ at fixed $U$ without passing between components.
+Although the full link manifold $\SU(2)^{4n^4}$ is connected, excising the rough-plaquette wall $\max_p\norm{1-U_p}\ge\varepsilon_0$ (where $H(U)$ can close its spectral gap) partitions the admissible configuration space $\mathcal U=\{U:\max_p\norm{1-U_p}<\varepsilon_0\}$ into disconnected topological components distinguished by the locally constant integer index $\nu(U)=4\nu_{\mathbf 2}(U)\in4\Z$ (Figure~\ref{fig:lattice-sectors}).
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[font=\footnotesize,>=Stealth,x=0.96cm,y=0.98cm]
+\draw[black!55,rounded corners=3pt,fill=black!5] (0,0) rectangle (14.4,3.62);
+\node[black!75,anchor=north,font=\scriptsize] at (7.2,3.50)
+  {connected link manifold $\SU(2)^{4n^4}$:\quad gray barrier $\max_p\norm{1-U_p}\ge\varepsilon_0$ ($W_\beta=0$)};
+\node[black!60] at (0.42,1.38) {$\cdots$};
+\node[black!60] at (13.98,1.38) {$\cdots$};
+
+\filldraw[fill=white,draw=blue!60!black,line width=0.95pt]
+  (2.55,1.38) ellipse (1.68 and 0.96);
+\node[blue!60!black,font=\bfseries] at (2.55,1.82) {$\mathcal U_{-1}\ (\nu=-4)$};
+\node[font=\scriptsize] at (2.55,1.30) {$\nu_{\mathbf 2}=-1,\ \Pf(CD)=0$};
+\node[black!75,font=\scriptsize] at (2.55,0.88) {($4$ zero modes)};
+
+\filldraw[fill=white,draw=blue!60!black,line width=0.95pt]
+  (7.20,1.38) ellipse (1.92 and 1.02);
+\node[blue!60!black,font=\bfseries] at (7.20,1.88) {$\mathcal U_0\ (\nu=0)$};
+\fill[red!65!black] (5.92,1.34) circle (1.9pt);
+\node[right=2pt,font=\scriptsize] at (5.94,1.34) {$U=1\ (\Pf(CD)>0)$};
+\node[font=\scriptsize] at (7.20,0.84) {$\nu_{\mathbf 2}=0,\ \Pf(CD)\ge0$};
+
+\filldraw[fill=white,draw=blue!60!black,line width=0.95pt]
+  (11.85,1.38) ellipse (1.68 and 0.96);
+\node[blue!60!black,font=\bfseries] at (11.85,1.82) {$\mathcal U_{+1}\ (\nu=+4)$};
+\node[font=\scriptsize] at (11.85,1.30) {$\nu_{\mathbf 2}=+1,\ \Pf(CD)=0$};
+\node[black!75,font=\scriptsize] at (11.85,0.88) {($4$ zero modes)};
+
+\draw[red!65!black,densely dashed,line width=0.85pt] (4.76,0.28)--(4.76,2.50);
+\node[red!65!black,fill=black!5,inner sep=1.5pt,font=\scriptsize] at (4.76,2.72) {wall $\det H=0$};
+\draw[red!65!black,densely dashed,line width=0.85pt] (9.64,0.28)--(9.64,2.50);
+\node[red!65!black,fill=black!5,inner sep=1.5pt,font=\scriptsize] at (9.64,2.72) {wall $\det H=0$};
+\end{tikzpicture}
+\caption{Topological sectors of the admissible gauge-field space $\mathcal U\subset\SU(2)^{4n^4}$. Excising the rough-plaquette region $\max_p\norm{1-U_p}\ge\varepsilon_0$ (gray), where $W_\beta=0$ and eigenvalues of $H(U)$ can cross zero, separates $\mathcal U$ into disconnected components across which $\nu(U)=-\frac12\Tr\sgn H(U)=4\nu_{\mathbf 2}(U)\in4\Z$ cannot change. Sectors with $\nu\ne0$ have $\Pf(CD)=0$ and contribute only when gluino insertions saturate their zero modes (Section~\ref{sec:lattice-exact}).}
+\label{fig:lattice-sectors}
+\end{figure}
 
 \subsection{Expectation values and exact identities}\label{sec:lattice-exact}
 
@@ -618,7 +695,7 @@ The quantum equations of motion express that a total derivative integrates to ze
 \begin{proposition}[Exact identities]\label{prop:exact}
 Let $F$ be a polynomial in $\lambda$ with smooth coefficients in the links.
 \begin{enumerate}[label=(\roman*)]
-\item $\om_{\per,N}(F^g)=\om_{\per,N}(F)$ with $F^g(U,\lambda)=F(U^g,\Ad g\,\lambda)$. The same holds for translations of the lattice and for the $384$ signed permutations $R$ of the axes. The reflection $R$ along a unit vector $\mathsf n=\hat\mu$ or $(\hat\mu\pm\hat\nu)/\sqrt2$ acts on the gluino by $\lambda(x)\mapsto\ii(\gamma\cdot\mathsf n)\gamma_5\,\lambda(R^{-1}x)$.
+\item $\om_{\per,N}(F^g)=\om_{\per,N}(F)$ with $F^g(U,\lambda)=F(U^g,\Ad g\,\lambda)$. The same holds for lattice translations and for the four-dimensional hypercubic point group $W(B_4)=\{\pm1\}^4\rtimes S_4\subset\mathrm O(4)$ of the $2^4\cdot4!=384$ signed axis permutations $R:(x_0,x_1,x_2,x_3)\mapsto(\pm x_{\pi(0)},\dots,\pm x_{\pi(3)})$ ($\pi\in S_4$). Every element of $W(B_4)$ is a product of coordinate reflections ($\mathsf n=\hat\mu$, flipping $x_\mu\mapsto -x_\mu$) and diagonal swap-reflections ($\mathsf n=(\hat\mu\pm\hat\nu)/\sqrt2$, sending $x_\mu\leftrightarrow\mp x_\nu$), each acting on the gluino by $\lambda(x)\mapsto\ii(\gamma\cdot\mathsf n)\gamma_5\,\lambda(R^{-1}x)$.
 \item For every link $e$ and every gluino component $I=(x,\alpha,A)$
 \begin{align}
 \om_{\per,N}(\partial_{e,A}F)&=\om_{\per,N}\bigl((\partial_{e,A}\mathcal S)\,F\bigr),\label{eq:lattice-haar}\\
