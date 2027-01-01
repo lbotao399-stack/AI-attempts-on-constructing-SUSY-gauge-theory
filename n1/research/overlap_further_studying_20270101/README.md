@@ -316,6 +316,8 @@ results below serve as inputs.
 
 * [Invariant order](invariant-order.md) eliminates all additional charge estimates from the preceding implication. It suffices to control two orders of the binary product on invariant words using iterated signed differences. The proof lifts symbols using eight overlapping color-frame charts. The [test](test_np_invariant_order.py) checks graded differences before taking zero excess.
 
+* [Marked return](finite-step.md) bounds the number of active letters in a single corrected lattice step. [Punctured jets](punctured-jets.md) recovers order at zero from the nonnegative shifts of distributional Taylor tests. [Checks](test_np_finite_step.py) cover Wick conversion and the extra invariant tests.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
