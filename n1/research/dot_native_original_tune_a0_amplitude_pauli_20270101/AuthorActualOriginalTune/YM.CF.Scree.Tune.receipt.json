@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "YM.CF.Scree.Locus": "0de059a98594b20bda70cdc6eb0ad81eb751c48e818ca11fe785cf3c8f03d582"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.CF.Scree.Tune",
+  "objectSHA256": "fdeca52fe6ba02eea90daf3c6ebf4e30b03aed278ee9cf041004ffd47491a7bd",
+  "source": "YM/CF/Scree/Tune.lean",
+  "sourceSHA256": "d51e56f04afdac75a865323e6f7bc29e4334e8e782f050168f834a9342d491fc"
+}
