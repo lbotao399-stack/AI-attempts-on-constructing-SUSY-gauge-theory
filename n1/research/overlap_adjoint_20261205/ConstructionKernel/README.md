@@ -10,9 +10,11 @@ Research branch. Independent physical-scope review remains pending.
 Read the [finite statement](Su2Construction/Statement.lean), its [proof](Su2Construction/Finite.lean),
 the [Haar statement](Su2Construction/HaarStatement.lean), the [locality statement](Su2Construction/LocalStatement.lean),
 the [probe laws](Su2Construction/ProbeStatement.lean), the [physical axial law](Su2Construction/AxialStatement.lean),
-the [joint proof](Su2Construction/Axial.lean)
+the [test norm](Su2Construction/TestStatement.lean), the [time reflection](Su2Construction/TimeStatement.lean),
+the [contact product](Su2Construction/ChartStatement.lean), the [smearing laws](Su2Construction/SmearStatement.lean),
+the [combined statement](Su2Construction/TemporalStatement.lean), its [joint proof](Su2Construction/Temporal.lean)
 and the [clause mapping](scope.tsv) together. The conclusion
-`XuGap.Su2Construction.axial_construction : AxialConstruction` takes no inputs.
+`XuGap.Su2Construction.temporal_construction : TemporalConstruction` takes no inputs.
 It supplies the following results at **every** fixed even equal-sided lattice,
 spacing $a>0$, $\beta\geq 0$ and real $m\geq 0$. Its massless and residual
 specializations have exactly the same definitions of the links, slots and sources.
@@ -102,6 +104,46 @@ is an equivalence with the assertion for every supported field on each
 nonzero double-seam representative. The proof has no such assumption.
 It does not establish this assertion. All 63 nonzero classes remain to be treated.
 
+### Euclidean source forms and contacts
+
+[The temporal construction](../sources20_temporal_forms.md) is read on the
+equal-sided spin prescription above. For a mass floor $0<\mu\leq1$, a
+[finite presentation](Su2Construction/TestData.lean) of a polynomial costs the
+sum over its words of $C\prod_j(\sqrt{\mu^{-1}}L_j)$, where $C$ bounds the
+scalar coefficient and $L_j$ bounds the Euclidean length of row $j$. The
+infimum is taken over all presentations on the active gauge domain.
+[Separation](Su2Construction/TestSeparation.lean) uses algebraic dual tests
+on each fiber. No equivalence constant depending on the number of slots
+enters the [bound on normalized total variation](Su2Construction/TestBound.lean)
+for $m\geq\mu$. Integrability and the original ordered coefficient formula
+also hold at $m=0$. The physical point factor is $1/(a\sqrt a)$ and the
+cell factor is $a^4$. Neither estimate is uniform as $\mu$ tends to zero.
+
+Time is the last coordinate. The reflection acts at $t\mapsto1-t$, inverts
+the reflected temporal link, conjugates coefficients and reverses the
+entire word. The signs of all integer lifts are included. [Integer
+smearing](Su2Construction/TimeSmear.lean) groups the shifts modulo twice
+the period and converges in the test norm for every absolutely summable
+coefficient on the integer tuples. [Evaluation](Su2Construction/SmearRead.lean)
+commutes with this sum. [Gauge invariance](Su2Construction/InvariantAlgebra.lean)
+is imposed on the whole polynomial.
+
+The inverse chart acts on the complete source. The [recursion](Su2Construction/WickExpansion.lean)
+pairs the first row with each possible later row, with the sign from removing
+the intervening rows. [The product](Su2Construction/ChartProduct.lean) is
+transported through that exact inverse. Both chart directions cost at most
+$M_d$ on degree at most $d$, where $M_0=M_1=1$ and
+$M_{j+2}=M_{j+1}+(j+1)\mu M_j$. The reflected pairing is the same normalized
+integral. On the unit ball its negative part is at most one. The B02
+positivity or vanishing estimate and the corresponding part of B03 remain
+open. No positive transfer matrix is claimed.
+
+The finite torus transformations adapt the cited parts of
+[the lattice moves](../../lattice_moves_20261230/LatticeMove/) and
+[the finite symmetry calculation](../../lattice_gap_dag_20261229/LatticeDag/Symmetry.lean)
+by Hope7Happiness and Claude Opus 5.6. The adapted files record source
+ranges. Only the finite original-measure transformations enter this proof.
+
 The imported source definitions include [the original regulator](../../mass_gap_u01_finite_input_20261228/ActualFiniteSU2OverlapU01.lean)
 and [the finite laws](../../mass_gap_u02_finite_measure_20261228/FiniteMeasure.lean).
 The [source manifest](sources.json) fixes every path and SHA-256. The directories
@@ -125,12 +167,15 @@ This diagnostic leaves all scientific assessments and grades unchanged.
 | 20 | All 103 leaves in one unconditional physical theorem with the same history and a fresh kernel replay. No partial award. |
 
 A route alternative fills the common obligation only once. In A05 the direct proof
-settles the choice in clause 1 through clause 2. The 59 covered clause slots include
+settles the choice in clause 1 through clause 2. The 69 covered clause slots include
 that alternative, not a separate proof about the native regulator. A06 proves both
 finite-matrix sufficiency and removal of the auxiliary polynomial.
 A09 has clause components only. Clause 2 already had a component in the
 baseline. The explicit mass term and exact massless symmetry in clause 3 fix
 the route without using a Wilson tuning alternative.
+B03 uses only the prelimit parts of clauses 1, 3 and 4. B04 and B05
+use the Euclidean route. No Wilson alternative has been counted as a
+second proof.
 The scope interpretation is the author's, subject to independent review.
 Neither filenames nor axiom counts supply scope.
 
@@ -141,11 +186,11 @@ Their kernel closures have not all been rebuilt here.
 
 $$
 \frac{265}{12}\frac1{10}=\frac{53}{24},\qquad
-\frac{329}{120}+3+4+0=\frac{1169}{120}.
+\frac{181}{60}+\frac{18}{5}+\frac{24}{5}+0=\frac{137}{12}.
 $$
 
-[Current table](score.tsv) · nine finite gates A01–A08 and B01 of combined weight 10.
-The joint replay covers these nine and the stated A09 components. The full-theory award remains zero.
+[Current table](score.tsv) · eleven finite gates A01–A08, B01, B04 and B05 of combined weight 12.
+The joint replay covers these eleven and the stated A09 and B03 components. The full-theory award remains zero.
 
 ## Reproduction
 
@@ -161,11 +206,11 @@ python3 -I -B -W error score.py --check
 python3 -I -B -W error tests.py
 ```
 
-[Verification log](receipt.txt). The full command rebuilt 340 project modules
+[Verification log](receipt.txt). The full command rebuilt 417 project modules
 with `--trust=0` in an empty directory. It rebuilt the local definitions and
 statement separately and matched their objects byte for byte. [Replay](Replay.lean)
 read the objects as data, checked the root type and the use of each supplier, and
-sent 50,035 constants from 4,200 modules through an empty kernel environment.
+sent 52,182 constants from 4,279 modules through an empty kernel environment.
 Only `propext`, `Classical.choice` and `Quot.sound` occurred. This is a second run
 of the Lean kernel, using the method of the [existing verifier](../../gap_of_theory_20261227/Replay.lean).
 It is not a second kernel implementation. The short score command checks the

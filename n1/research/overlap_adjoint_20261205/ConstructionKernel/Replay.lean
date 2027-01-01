@@ -154,13 +154,14 @@ def replay (newConstants : Std.HashMap Name ConstantInfo) (env : Kernel.Environm
 end Lean.KReplay
 open Lean System
 
-def theoremName := `XuGap.Su2Construction.axial_construction
-def entry := `Su2Construction.Axial
-def statement := `XuGap.Su2Construction.AxialConstruction
+def theoremName := `XuGap.Su2Construction.temporal_construction
+def entry := `Su2Construction.Temporal
+def statement := `XuGap.Su2Construction.TemporalConstruction
 def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statement,
   `Su2Construction.Hits, `Su2Construction.CollarTerms, `Su2Construction.HaarStatement,
   `Su2Construction.Range, `Su2Construction.LocalStatement,
-  `Su2Construction.CenterData, `Su2Construction.ProbeStatement, `Su2Construction.AxialStatement]
+  `Su2Construction.CenterData, `Su2Construction.ProbeStatement, `Su2Construction.AxialStatement,
+  `Su2Construction.TestData, `Su2Construction.TorusMove, `Su2Construction.TorusShift, `Su2Construction.TorusHaar, `Su2Construction.TorusMirror, `Su2Construction.TorusOperator, `Su2Construction.TorusReversal, `Su2Construction.AntiLift, `Su2Construction.MoveRow, `Su2Construction.MirrorRead, `Su2Construction.TimeData, `Su2Construction.WickData, `Su2Construction.DegreeData, `Su2Construction.InvariantData, `Su2Construction.SmearData, `Su2Construction.TestStatement, `Su2Construction.TimeStatement, `Su2Construction.ChartStatement, `Su2Construction.SmearStatement, `Su2Construction.TemporalStatement]
 def suppliers := [
   (`XuGap.Su2Construction.provePrescription, `Su2Construction.Finite),
   (`XuGap.Su2Construction.proveCompactGauge, `Su2Construction.Finite),
@@ -177,7 +178,12 @@ def suppliers := [
   (`XuGap.Su2Construction.microscopic_construction, `Su2Construction.Microscopic),
   (`XuGap.Su2Construction.proveCenterLaw, `Su2Construction.Axial),
   (`XuGap.Su2Construction.proveAxialLaw, `Su2Construction.Axial),
-  (`XuGap.Su2Construction.provePhysicalAxialLaw, `Su2Construction.Axial)]
+  (`XuGap.Su2Construction.provePhysicalAxialLaw, `Su2Construction.Axial),
+  (`XuGap.Su2Construction.axial_construction, `Su2Construction.Axial),
+  (`XuGap.Su2Construction.proveTestLaw, `Su2Construction.Temporal),
+  (`XuGap.Su2Construction.proveTimeLaw, `Su2Construction.Temporal),
+  (`XuGap.Su2Construction.proveChartLaw, `Su2Construction.Temporal),
+  (`XuGap.Su2Construction.proveSmearLaw, `Su2Construction.Temporal)]
 def allowed := [``propext, ``Classical.choice, ``Quot.sound]
 def coreTops := [`Init, `Std, `Lean]
 def libraryTops := [`Mathlib, `Batteries, `Aesop, `Qq, `ProofWidgets, `ImportGraph, `LeanSearchClient, `Plausible, `Cli]
@@ -261,7 +267,7 @@ def main (args : List String) : IO UInt32 := do
     if m.getRoot == `Su2Construction && !statementModules.contains m then
       refuse s!"statement depends on proof module {m} through {n}"
   let some root := s.info[statement]? | refuse "no statement"
-  unless s.origin[statement]? == some `Su2Construction.AxialStatement &&
+  unless s.origin[statement]? == some `Su2Construction.TemporalStatement &&
       (root matches .defnInfo _) && root.levelParams.isEmpty && root.type == mkSort .zero do
     refuse s!"bad statement {statement}"
   unless s.origin[theoremName]? == some entry do refuse "wrong theorem module"
