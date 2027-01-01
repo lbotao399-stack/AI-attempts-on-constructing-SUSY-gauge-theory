@@ -1,0 +1,88 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 41 TrialShift source and object pairs
+PASS 32 VacuumShare source and object pairs
+PASS 36 PressureRatio source and object pairs
+PASS 45 SparseRunning source and object pairs
+PASS 42 ChargedWave source and object pairs
+PASS 25 MassScalar source and object pairs
+PASS 23 TraceSpin source and object pairs
+PASS 32 AxialCurrent source and object pairs
+PASS 42 ChiralAlignment source and object pairs
+PASS 55 FrameRotations source and object pairs
+PASS 17 LatticeSymm source and object pairs
+PASS 133 original fit and local reset modules
+PASS 55 LatticeCharacter source and object pairs
+PASS 465 finite sources and objects
+PASS 52 OrderedIndex source and object pairs
+PASS 16 IndexTransport source and object pairs
+PASS 19 WilsonCompare source and object pairs
+PASS 19 SplitIndex source and object pairs
+PASS 11 AffineLinks source and object pairs
+PASS 15 IndexFour source and object pairs
+PASS 19 LatticeLinks source and object pairs
+PASS 39 NullTwist source and object pairs
+PASS 53 WeightTurn source and object pairs
+PASS 60 ColumnTwist source and object pairs
+PASS 71 ReadingFit source and object pairs
+PASS 37 LevelFlow source and object pairs
+PASS 31 VisibleFlow source and object pairs
+PASS 28 NativeFlow source and object pairs
+checked NativeBound.Coordinates 2
+checked NativeBound.Design 2
+checked NativeBound.Prices 4
+checked NativeBound.Sweep 2
+checked NativeBound.Terminal 3
+checked NativeBound.Early 3
+checked NativeBound.Powers 2
+checked NativeBound.Sums 3
+checked NativeBound.Start 2
+checked NativeBound.Accumulate 2
+checked NativeBound.Step 3
+checked NativeBound.Control 6
+checked NativeBound.Logarithm 7
+checked NativeBound.Readings 4
+checked NativeBound.Inverse 3
+checked NativeBound.Diagonal 2
+checked NativeBound.Letters 4
+checked NativeBound.Widths 3
+checked NativeBound.Chain 3
+checked NativeBound.Stencil 4
+checked NativeBound.Plateau 3
+checked NativeBound.Point 2
+checked NativeBound.Tests 2
+checked NativeBound.Finite 3
+checked NativeBound.Fitted 2
+checked NativeBound.Endpoints 2
+checked NativeBound.Build 5
+checked NativeBound.Independence 3
+checked NativeBound.Release 4
+checked NativeBound.Limits 4
+checked NativeBound.Schedule 1
+checked NativeBound.Rotation 3
+checked NativeBound.Supply 3
+PASS 101 individual and joint reports
+PASS retained projections and programmes. Same theories, selections and names.
+leaves massless: 24 -> 24, one signed-test substitution
+leaves programme: 25 -> 25, one signed-test substitution
+PASS same selectors and ordered zero-mass fields in the charge-two test
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+coefficient bounds dependency check passed, 35661 constants
+schedule dependency check passed, 36083 constants
+lattice supply dependency check passed, 38069 constants
+inactive cells dependency check passed, 35265 constants
+charge application dependency check passed, 52597 constants
+kernel input 101 roots, 53070 constants
+kernel accepted 101 roots, axioms #[propext, Classical.choice, Quot.sound]
+PASS 33 modules with identical sources, objects and reports
