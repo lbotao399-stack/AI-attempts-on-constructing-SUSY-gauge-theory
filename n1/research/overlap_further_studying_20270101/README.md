@@ -104,6 +104,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Sixth weight](sixth-weight.md) constructs grade-18 and grade-20 first-instanton sources when $XC_4\ne0$ on the graded line. It excludes the positive-grade ghost-zero obstruction at every weight and gives a rank criterion for the whole two-ghost family, under the stated physical assumptions. [Checks](test_np_sixth_weight.py) cover the filtered primitives and the intersection criterion.
 
+* [Sector harmonics](sector-harmonics.md) gives a nonnegative single-sector weight for the first image in bare units, a shape measurement predicting the unweighted ratios and positive higher-sector tests without fitted contacts. [Checks](test_np_sector_harmonics.py) include exact diagonal cancellation in Fourier space.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
