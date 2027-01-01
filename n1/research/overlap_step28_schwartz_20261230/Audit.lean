@@ -2044,6 +2044,19 @@ open ChargeLimit.Physical
 #check ChargeLimit.Chart.Bounds.identify
 #check ChargeLimit.Chart.Bounds.tangent
 #check ChargeLimit.Chart.Bounds.tangent_energy
+#check ChargeLimit.Chart.Bounds.analytic_lift
+#check ChargeLimit.Chart.Bounds.smooth_lift
+#check ChargeLimit.Chart.Bounds.envelope
+#check ChargeLimit.Chart.Bounds.envelope_second
+#check ChargeLimit.Chart.Bounds.schur
+#check ChargeLimit.Chart.Bounds.value_row
+#check ChargeLimit.Chart.Bounds.value_exp
+#check ChargeLimit.Chart.Bounds.reduced_schur
+#check ChargeLimit.Chart.Bounds.coarse_tail
+#check ChargeLimit.Chart.Bounds.classical_hessian
+#check ChargeLimit.Chart.Bounds.classical_bounds
+#check ChargeLimit.Chart.Bounds.integrated
+#check ChargeLimit.Chart.Bounds.locality
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4071,6 +4084,19 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Chart.Bounds.identify
 #print axioms ChargeLimit.Chart.Bounds.tangent
 #print axioms ChargeLimit.Chart.Bounds.tangent_energy
+#print axioms ChargeLimit.Chart.Bounds.analytic_lift
+#print axioms ChargeLimit.Chart.Bounds.smooth_lift
+#print axioms ChargeLimit.Chart.Bounds.envelope
+#print axioms ChargeLimit.Chart.Bounds.envelope_second
+#print axioms ChargeLimit.Chart.Bounds.schur
+#print axioms ChargeLimit.Chart.Bounds.value_row
+#print axioms ChargeLimit.Chart.Bounds.value_exp
+#print axioms ChargeLimit.Chart.Bounds.reduced_schur
+#print axioms ChargeLimit.Chart.Bounds.coarse_tail
+#print axioms ChargeLimit.Chart.Bounds.classical_hessian
+#print axioms ChargeLimit.Chart.Bounds.classical_bounds
+#print axioms ChargeLimit.Chart.Bounds.integrated
+#print axioms ChargeLimit.Chart.Bounds.locality
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4920,5 +4946,10 @@ run_cmd do
   checkInput env `ChargeLimit.Chart.Bounds.response true
   checkInput env `ChargeLimit.Chart.farRow true
   checkInput env `ChargeLimit.Chart.Bounds.tangent true
+  checkInput env `ChargeLimit.Chart.Bounds.equations true
+  checkInput env `ChargeLimit.Chart.Bounds.value true
+  checkInput env `ChargeLimit.Chart.Bounds.reduced true
+  checkInput env `ChargeLimit.Chart.Bounds.coarseRow true
+  checkInput env `ChargeLimit.Chart.Bounds.locality true
 
 end ChargeLimitAudit

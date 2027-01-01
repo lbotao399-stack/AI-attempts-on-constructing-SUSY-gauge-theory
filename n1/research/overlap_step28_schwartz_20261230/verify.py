@@ -803,6 +803,11 @@ INPUTS = (
     "ChargeLimit.Chart.Bounds.response",
     "ChargeLimit.Chart.farRow",
     "ChargeLimit.Chart.Bounds.tangent",
+    "ChargeLimit.Chart.Bounds.equations",
+    "ChargeLimit.Chart.Bounds.value",
+    "ChargeLimit.Chart.Bounds.reduced",
+    "ChargeLimit.Chart.Bounds.coarseRow",
+    "ChargeLimit.Chart.Bounds.locality",
 )
 
 

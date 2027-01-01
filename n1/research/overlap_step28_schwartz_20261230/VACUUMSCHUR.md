@@ -1,6 +1,6 @@
 # The massless coarse marginal has the same leading Schur form
 
-[Construction](CONSTRUCTION.md) · [Integrated Wilson action](INTEGRATED.md) · [Berezin disintegration](SIGNEDFIBER.md) · [Whitney energy](WHITNEY.md) · [Verification](VERIFY.md)
+[Construction](CONSTRUCTION.md) · [Stationary Hessian](STATIONVALUE.md) · [Integrated Wilson action](INTEGRATED.md) · [Berezin disintegration](SIGNEDFIBER.md) · [Whitney energy](WHITNEY.md) · [Verification](VERIFY.md)
 
 ## What changes after integrating the fermions
 

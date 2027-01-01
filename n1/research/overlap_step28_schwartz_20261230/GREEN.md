@@ -1,6 +1,6 @@
 # Free inverse, response and the exact Schur tangent
 
-[Construction](CONSTRUCTION.md) · [Stationary section](STATIONARY.md) · [Uniform coercivity](SMALLCHART.md) · [Linear solution](FOREST.md) · [Verification](VERIFY.md)
+[Construction](CONSTRUCTION.md) · [Stationary action](STATIONVALUE.md) · [Stationary section](STATIONARY.md) · [Uniform coercivity](SMALLCHART.md) · [Linear solution](FOREST.md) · [Verification](VERIFY.md)
 
 Use the anchored coordinates of [the stationary section](STATIONARY.md).
 Write $\Pi$ for zeroing the fixed entries, $H=D^2S_s(X)$,

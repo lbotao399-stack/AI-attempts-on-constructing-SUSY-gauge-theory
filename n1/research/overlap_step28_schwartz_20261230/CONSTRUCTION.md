@@ -87,6 +87,10 @@ spatial bounds for the full nonlinear equations.
 [The free inverse and response](GREEN.md) have uniform absolute
 row bounds with exponential tails. The derivative of the classical
 stationary section at zero equals the independent tree optimizer.
+[The stationary action](STATIONVALUE.md) is analytic in the classical
+case and smooth with the cutoff. The Hessian has exponential row
+tails and its cold value agrees with the integrated vacuum coefficient
+after the Taylor factor of one half.
 [The exact tree measure](TREEHAAR.md) splits the full fine integral into
 4 coarse links, 45 free links and 15 anchored vertex matrices per cell.
 The conditional identities hold at every prescribed coarse field.
