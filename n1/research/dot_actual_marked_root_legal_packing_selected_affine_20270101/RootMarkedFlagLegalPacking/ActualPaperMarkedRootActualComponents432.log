@@ -1,0 +1,30 @@
+ActualPaperMarkedRootActualComponents432.lean:20:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualPaperMarkedComponentClosed432`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPaperMarkedRootActualComponents432.lean:43:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualPaperDistinctMarkedComponentsDisjoint432`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPaperMarkedRootActualComponents432.lean:59:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualPaperOriginalFlagOwnerUnique432`:
+  [DecidableEq X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualPaperMarkedComponentClosed432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualPaperMarkedComponentFlagEquality432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualPaperDistinctMarkedComponentsDisjoint432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualPaperOriginalFlagOwnerUnique432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
