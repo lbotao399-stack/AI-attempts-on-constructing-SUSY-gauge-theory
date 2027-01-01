@@ -87,6 +87,13 @@ python3 -I -B "$packet/verify.py" "$root/project" --jobs 2 --workers 2 \
 The optional `--replay-threads` sets the thread count of Lean's own
 `leanchecker`, defaulting to one. Both the ordinary and extended commands
 require a complete kernel replay. The second checker uses one thread.
+On machines with sufficient memory, `--replay-workers 3` splits the
+same replay into three independent processes, each using the requested
+thread count. This can save time on a large closure. Each process
+rediscovers files for every requested module prefix, so there can be
+a long pause before the first verbose line. The verifier checks the
+exact object directory contents, the module list of each process
+and the combined list with multiplicities. The default is one process.
 
 * The extended mode extracts selected Git objects for
   [Lean4Lean](https://github.com/digama0/lean4lean/tree/779c51fdea49c57c60f8039703605faae126b17f)

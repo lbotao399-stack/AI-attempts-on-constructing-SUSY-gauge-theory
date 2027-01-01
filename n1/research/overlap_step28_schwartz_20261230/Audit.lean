@@ -2801,6 +2801,20 @@ open ChargeLimit.Physical
 #check ChargeLimit.VectorLoop.FlatGauge.cancel
 #check ChargeLimit.VectorLoop.FlatGauge.longitudinal_loop
 #check ChargeLimit.VectorLoop.FlatGauge.combined_zero
+#check ChargeLimit.VectorLoop.Secant.W_flip
+#check ChargeLimit.VectorLoop.Secant.even
+#check ChargeLimit.VectorLoop.Secant.stationary
+#check ChargeLimit.VectorLoop.Secant.logarithm
+#check ChargeLimit.VectorLoop.Secant.variation
+#check ChargeLimit.VectorLoop.Secant.gauge_fixed
+#check ChargeLimit.VectorLoop.Secant.joint_fixed
+#check ChargeLimit.VectorLoop.Secant.near_all
+#check ChargeLimit.VectorLoop.Secant.width
+#check ChargeLimit.VectorLoop.Secant.Window.eventual
+#check ChargeLimit.VectorLoop.Secant.Window.gauge_limit
+#check ChargeLimit.VectorLoop.Secant.Window.joint_limit
+#check ChargeLimit.VectorLoop.Secant.Window.step
+#check ChargeLimit.VectorLoop.Secant.experiment
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5585,6 +5599,20 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.VectorLoop.FlatGauge.cancel
 #print axioms ChargeLimit.VectorLoop.FlatGauge.longitudinal_loop
 #print axioms ChargeLimit.VectorLoop.FlatGauge.combined_zero
+#print axioms ChargeLimit.VectorLoop.Secant.W_flip
+#print axioms ChargeLimit.VectorLoop.Secant.even
+#print axioms ChargeLimit.VectorLoop.Secant.stationary
+#print axioms ChargeLimit.VectorLoop.Secant.logarithm
+#print axioms ChargeLimit.VectorLoop.Secant.variation
+#print axioms ChargeLimit.VectorLoop.Secant.gauge_fixed
+#print axioms ChargeLimit.VectorLoop.Secant.joint_fixed
+#print axioms ChargeLimit.VectorLoop.Secant.near_all
+#print axioms ChargeLimit.VectorLoop.Secant.width
+#print axioms ChargeLimit.VectorLoop.Secant.Window.eventual
+#print axioms ChargeLimit.VectorLoop.Secant.Window.gauge_limit
+#print axioms ChargeLimit.VectorLoop.Secant.Window.joint_limit
+#print axioms ChargeLimit.VectorLoop.Secant.Window.step
+#print axioms ChargeLimit.VectorLoop.Secant.experiment
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -7024,5 +7052,22 @@ run_cmd do
   checkInput env `ChargeLimit.VectorLoop.FlatGauge.cancel true
   checkInput env `ChargeLimit.VectorLoop.FlatGauge.longitudinal_loop true
   checkInput env `ChargeLimit.VectorLoop.FlatGauge.combined_zero true
+  checkInput env `ChargeLimit.VectorLoop.Secant.W_flip true
+  checkInput env `ChargeLimit.VectorLoop.Secant.even true
+  checkInput env `ChargeLimit.VectorLoop.Secant.stationary true
+  checkInput env `ChargeLimit.VectorLoop.Secant.logarithm true
+  checkInput env `ChargeLimit.VectorLoop.Secant.variation true
+  checkInput env `ChargeLimit.VectorLoop.Secant.gauge_fixed true
+
+run_cmd do
+  let env ← getEnv
+  checkInput env `ChargeLimit.VectorLoop.Secant.joint_fixed true
+  checkInput env `ChargeLimit.VectorLoop.Secant.near_all true
+  checkInput env `ChargeLimit.VectorLoop.Secant.width true
+  checkInput env `ChargeLimit.VectorLoop.Secant.Window.eventual true
+  checkInput env `ChargeLimit.VectorLoop.Secant.Window.gauge_limit true
+  checkInput env `ChargeLimit.VectorLoop.Secant.Window.joint_limit true
+  checkInput env `ChargeLimit.VectorLoop.Secant.Window.step true
+  checkInput env `ChargeLimit.VectorLoop.Secant.experiment true
 
 end ChargeLimitAudit

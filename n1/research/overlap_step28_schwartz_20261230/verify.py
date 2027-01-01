@@ -1362,6 +1362,20 @@ INPUTS = (
     "ChargeLimit.VectorLoop.FlatGauge.cancel",
     "ChargeLimit.VectorLoop.FlatGauge.longitudinal_loop",
     "ChargeLimit.VectorLoop.FlatGauge.combined_zero",
+    "ChargeLimit.VectorLoop.Secant.W_flip",
+    "ChargeLimit.VectorLoop.Secant.even",
+    "ChargeLimit.VectorLoop.Secant.stationary",
+    "ChargeLimit.VectorLoop.Secant.logarithm",
+    "ChargeLimit.VectorLoop.Secant.variation",
+    "ChargeLimit.VectorLoop.Secant.gauge_fixed",
+    "ChargeLimit.VectorLoop.Secant.joint_fixed",
+    "ChargeLimit.VectorLoop.Secant.near_all",
+    "ChargeLimit.VectorLoop.Secant.width",
+    "ChargeLimit.VectorLoop.Secant.Window.eventual",
+    "ChargeLimit.VectorLoop.Secant.Window.gauge_limit",
+    "ChargeLimit.VectorLoop.Secant.Window.joint_limit",
+    "ChargeLimit.VectorLoop.Secant.Window.step",
+    "ChargeLimit.VectorLoop.Secant.experiment",
 )
 
 
@@ -1788,7 +1802,71 @@ def second_check(project, exe, env, inventory, counts):
     return report
 
 
-def check(project, jobs, workers, checker=None, replay_threads=1):
+REPLAY_ROOTS = ("ChargeLimit", "D4Bridge", "SchwartzKernel", "FiniteTranslations", "Paper", "YM")
+
+
+def replay_groups(order, workers):
+    """Partition whole leanchecker prefixes. Never split a module from a submodule."""
+    require(workers > 0 and len(order) == len(set(order)), "invalid replay partition")
+    families = {}
+    for m in order:
+        root, _, tail = m.partition(".")
+        require(root in REPLAY_ROOTS and tail, f"unexpected module: {m}")
+        prefix = root
+        if workers > 1 and root == "ChargeLimit":
+            prefix += "." + tail.split(".")[0]
+        families.setdefault(prefix, []).append(m)
+    if workers == 1:
+        return [(list(REPLAY_ROOTS), list(order))]
+    require(workers <= len(families), "more replay workers than module families")
+    groups = [([], []) for _ in range(workers)]
+    for name, members in sorted(families.items(), key=lambda p: (-len(p[1]), p[0])):
+        targets, expected = min(groups, key=lambda g: len(g[1]))
+        targets.append(name)
+        expected.extend(members)
+    return groups
+
+
+def run_replay(args, project, env):
+    """Leave a live log even during multi-hour kernel checks."""
+    lines = []
+    with subprocess.Popen(args, cwd=project, env=env, text=True,
+                          stdout=subprocess.PIPE, stderr=subprocess.STDOUT) as p:
+        for line in p.stdout:
+            lines.append(line)
+            say(line.rstrip("\n"))
+        p.wait()
+    text = "".join(lines)
+    require(not p.returncode and "PANIC" not in text, f"kernel replay failed ({p.returncode})")
+    return text
+
+
+def replay_names(text, expected):
+    names = re.findall(r"^replaying (\S+)$", text, re.M)
+    require(sorted(names) == sorted(expected),
+            f"kernel replay mismatch, missing {sorted(set(expected) - set(names))}, "
+            f"unexpected {sorted(set(names) - set(expected))}, "
+            f"duplicates {sorted(n for n, k in Counter(names).items() if k > 1)}")
+    return names
+
+
+def kernel_replay(project, env, lib, order, workers):
+    required = {lib / lean_file(m).with_suffix(".olean") for m in order}
+    require(set(lib.rglob("*.olean")) == required, "unexpected object directory contents")
+    groups = replay_groups(order, workers)
+
+    def replay_one(group):
+        targets, expected = group
+        text = run_replay(["leanchecker", "-v", *targets], project, env)
+        return replay_names(text, expected)
+
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        names = [name for group in pool.map(replay_one, groups) for name in group]
+    require(sorted(names) == sorted(order), "incomplete combined kernel replay")
+    return len(names)
+
+
+def check(project, jobs, workers, checker=None, replay_threads=1, replay_workers=1):
     audit_data = (HERE / "Audit.lean").read_bytes()
     sources = inputs(project)
     order, math = order_of(sources)
@@ -1877,14 +1955,9 @@ def check(project, jobs, workers, checker=None, replay_threads=1):
             result["lean4lean"] = {**metadata, **second_check(project, exe, env, inventory, counts)}
         result["replay_threads"] = replay_threads
         say("REPLAY rechecking every non-mathlib module against its imports")
-        replay = run(["leanchecker", "-v", "ChargeLimit", "D4Bridge", "SchwartzKernel", "FiniteTranslations", "Paper", "YM"],
-                     project, dict(env, LEAN_NUM_THREADS=str(replay_threads)))
-        say(replay.strip())
-        names = re.findall(r"^replaying (\S+)$", replay, re.M)
-        require(sorted(names) == sorted(order),
-                f"incomplete kernel replay, missing {sorted(set(order) - set(names))}, "
-                f"unexpected {sorted(set(names) - set(order))}")
-        result["replayed"] = len(names)
+        result["replay_workers"] = replay_workers
+        result["replayed"] = kernel_replay(project, dict(env, LEAN_NUM_THREADS=str(replay_threads)),
+                                            lib, order, replay_workers)
     return result
 
 
@@ -1896,13 +1969,15 @@ def main():
     ap.add_argument("--lean4lean", type=Path, metavar="GIT_DIR",
                     help="also build and run the pinned Lean4Lean checker from this local clone")
     ap.add_argument("--replay-threads", type=int, default=1, help="leanchecker threads")
+    ap.add_argument("--replay-workers", type=int, default=1, help="independent leanchecker processes")
     ap.add_argument("--receipt", type=Path, help="write a new JSON receipt after all checks pass")
     args = ap.parse_args()
     require(args.jobs > 0, "jobs must be positive")
     require(args.workers > 0, "workers must be positive")
     require(args.replay_threads > 0, "replay threads must be positive")
+    require(args.replay_workers > 0, "replay workers must be positive")
     checker = args.lean4lean.resolve() if args.lean4lean else None
-    receipt = check(args.project.resolve(), args.jobs, args.workers, checker, args.replay_threads)
+    receipt = check(args.project.resolve(), args.jobs, args.workers, checker, args.replay_threads, args.replay_workers)
     if args.receipt:
         with args.receipt.open("x") as out:
             json.dump(receipt, out, sort_keys=True, indent=2)

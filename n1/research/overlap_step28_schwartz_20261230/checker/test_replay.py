@@ -1,5 +1,8 @@
 """Run with python3 -I -B checker/test_replay.py. Uses no compiled objects."""
+import contextlib
+import io
 from pathlib import Path
+import sys
 import runpy
 import unittest
 
@@ -62,6 +65,44 @@ class ReplayTest(unittest.TestCase):
         for old, new in changes:
             with self.subTest(old=old, new=new), self.assertRaises(SystemExit):
                 check(TEXT.replace(old, new), inv, COUNTS)
+
+
+class KernelReplayTest(unittest.TestCase):
+    def test_partitions(self):
+        order = ["ChargeLimit.Foo", "ChargeLimit.Foo.Bar", "ChargeLimit.Food",
+                 "ChargeLimit.G", "YM.Example", "Paper.Example"]
+        for workers in (1, 2, 3, 5):
+            groups = verify["replay_groups"](order, workers)
+            self.assertEqual(len(groups), workers)
+            for targets, names in groups:
+                found = [m for m in order if any(m == t or m.startswith(t + ".") for t in targets)]
+                self.assertCountEqual(found, names)
+            self.assertCountEqual([m for _, names in groups for m in names], order)
+        for modules, workers in [(order, 0), (order, 6), (order + order, 2),
+                                 (["Unknown.Example"], 1), (["ChargeLimit"], 1)]:
+            with self.subTest(modules=modules, workers=workers), self.assertRaises(SystemExit):
+                verify["replay_groups"](modules, workers)
+
+    def test_coverage(self):
+        check_names = verify["replay_names"]
+        msg = "replaying A\nreplaying B\n"
+        self.assertEqual(check_names(msg, ["B", "A"]), ["A", "B"])
+        for bad in ("", "replaying A\n", msg + msg, msg + "replaying C\n", msg.replace("B", "A")):
+            with self.subTest(bad=bad), self.assertRaises(SystemExit):
+                check_names(bad, ["A", "B"])
+
+    def test_stream(self):
+        def run(code):
+            with contextlib.redirect_stdout(io.StringIO()) as log:
+                text = verify["run_replay"]([sys.executable, "-I", "-c", code], Path.cwd(), None)
+                self.assertEqual(log.getvalue(), text)
+                return text
+
+        self.assertEqual(run("print('replaying A')"), "replaying A\n")
+        for bad in ("raise SystemExit(1)", "print('PANIC')",
+                    "import sys; print('PANIC', file=sys.stderr)"):
+            with self.subTest(bad=bad), self.assertRaises(SystemExit):
+                run(bad)
 
 
 if __name__ == "__main__":
