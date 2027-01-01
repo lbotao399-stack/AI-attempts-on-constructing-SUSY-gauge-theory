@@ -1019,6 +1019,9 @@ INPUTS = (
     "ChargeLimit.Saddle.Matching.joint",
     "ChargeLimit.Saddle.Matching.coefficients",
     "ChargeLimit.Saddle.Matching.both",
+    "ChargeLimit.Screening.screening_eq",
+    "ChargeLimit.Screening.wilson_limit",
+    "ChargeLimit.Screening.discrete",
 )
 
 

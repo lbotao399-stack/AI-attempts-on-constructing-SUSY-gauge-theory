@@ -2408,6 +2408,13 @@ open ChargeLimit.Physical
 #check ChargeLimit.Screening.Equations.vertex_eq
 #check ChargeLimit.Screening.Equations.contact_eq
 #check ChargeLimit.Screening.L_trace
+#check ChargeLimit.Screening.longitudinal
+#check ChargeLimit.Screening.difference
+#check ChargeLimit.Screening.seam
+#check ChargeLimit.Screening.discrete
+#check ChargeLimit.Screening.wilson_limit
+#check ChargeLimit.Screening.screening_eq
+#check ChargeLimit.Screening.modes
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4799,6 +4806,13 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Screening.Equations.vertex_eq
 #print axioms ChargeLimit.Screening.Equations.contact_eq
 #print axioms ChargeLimit.Screening.L_trace
+#print axioms ChargeLimit.Screening.longitudinal
+#print axioms ChargeLimit.Screening.difference
+#print axioms ChargeLimit.Screening.seam
+#print axioms ChargeLimit.Screening.discrete
+#print axioms ChargeLimit.Screening.wilson_limit
+#print axioms ChargeLimit.Screening.screening_eq
+#print axioms ChargeLimit.Screening.modes
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5886,5 +5900,8 @@ run_cmd do
   checkInput env `ChargeLimit.Saddle.Matching.joint true
   checkInput env `ChargeLimit.Saddle.Matching.coefficients true
   checkInput env `ChargeLimit.Saddle.Matching.both true
+  checkInput env `ChargeLimit.Screening.screening_eq true
+  checkInput env `ChargeLimit.Screening.wilson_limit true
+  checkInput env `ChargeLimit.Screening.discrete true
 
 end ChargeLimitAudit
