@@ -22,6 +22,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Chiral contacts](chiral-contacts.md) derives the pure-source functional at all coincidences and an unsubtracted connected test from order six. [Three profiles](three-profiles.md) cancel both local ambiguities on a single signed gauge copy. This gives the two-branch ratios for a spatially weighted test, leaving the homogeneous torus limit open. [Exact series checks](test_np_chiral.py) go through degree 24.
 
+* [Marginal mass contacts](marginal-mass.md) strengthens the last result using the running mass estimates. The unsubtracted fourth cumulant and the pair weighted by squared distance have no local remainder. One quadratic calibration then suffices at all orders on fixed windows. [Polarization and cumulant tests](test_np_marginal.py) use exact arithmetic.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
