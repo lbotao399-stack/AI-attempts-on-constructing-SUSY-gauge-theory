@@ -1,0 +1,5 @@
+'Paper.actualPortGeneralPreShearLocal432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortGeneralOrdinaryLambdaLocal432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortGeneralPreShearWord432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortGeneralOrdinaryLambdaWord432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortGeneralPhysicalOrdinarySeparated432' depends on axioms: [propext, Classical.choice, Quot.sound]
