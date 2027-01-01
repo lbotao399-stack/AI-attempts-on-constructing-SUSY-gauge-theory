@@ -83,17 +83,20 @@ tends to zero for every $\epsilon>0$.
 
 ## Error estimate and the fitted test
 
-Set $C=8(1+m+J)$. At each fixed regulator all degree-two
-insertions with a one-pair [price](SCALAR.md) $b$ satisfy
-[`Neutral.normalized`](ChargeLimit/NeutralBound.lean),
+With $C=\sqrt{1+R}$, all insertions with a one-pair
+[price](SCALAR.md) $b$ satisfy
+[`Curvature.normalized`](ChargeLimit/CurvatureNormalized.lean),
 
 \[
  |\langle Y\rangle_0|\le C b .
 \]
 
-Indeed both the insertion and the vacuum are supported on zero
-index. The [finite scalar envelope](ChargeLimit/NeutralEnvelope.lean)
-keeps only the corresponding part of the $j=2$ coefficient.
+The [spectral calculation](CURVATURE.md) gives this constant from
+the centered response and proves that the undivided insertion
+vanishes wherever the vacuum does. There is also a direct
+[degree-two bound](ChargeLimit/NeutralBound.lean) with constant
+$8(1+m+J)$, obtained by restricting the scalar envelope to index zero.
+
 A graded mixture of strengths has Grassmann degree at most one.
 Taking the derivative in a cross contraction removes a generator.
 Even the link error, after appending two letters, therefore has

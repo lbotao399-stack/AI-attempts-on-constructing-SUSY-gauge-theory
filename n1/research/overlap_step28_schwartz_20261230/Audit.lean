@@ -1661,6 +1661,21 @@ open ChargeLimit.Physical
 #check ChargeLimit.Neutral.joint
 #check ChargeLimit.Neutral.compare
 #check ChargeLimit.Neutral.orders
+#check ChargeLimit.Jacobi.columns
+#check ChargeLimit.Jacobi.word_bound
+#check ChargeLimit.Jacobi.test
+#check ChargeLimit.Curvature.roots
+#check ChargeLimit.Curvature.physical
+#check ChargeLimit.Curvature.right_inverse
+#check ChargeLimit.Curvature.controlled
+#check ChargeLimit.Curvature.on_vacuum
+#check ChargeLimit.Curvature.zero
+#check ChargeLimit.Curvature.one_pair
+#check ChargeLimit.Curvature.two_pairs
+#check ChargeLimit.Curvature.measure
+#check ChargeLimit.Curvature.normalized
+#check ChargeLimit.Curvature.fourth
+#check ChargeLimit.Neutral.slow_price
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3305,6 +3320,21 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Neutral.joint
 #print axioms ChargeLimit.Neutral.compare
 #print axioms ChargeLimit.Neutral.orders
+#print axioms ChargeLimit.Jacobi.columns
+#print axioms ChargeLimit.Jacobi.word_bound
+#print axioms ChargeLimit.Jacobi.test
+#print axioms ChargeLimit.Curvature.roots
+#print axioms ChargeLimit.Curvature.physical
+#print axioms ChargeLimit.Curvature.right_inverse
+#print axioms ChargeLimit.Curvature.controlled
+#print axioms ChargeLimit.Curvature.on_vacuum
+#print axioms ChargeLimit.Curvature.zero
+#print axioms ChargeLimit.Curvature.one_pair
+#print axioms ChargeLimit.Curvature.two_pairs
+#print axioms ChargeLimit.Curvature.measure
+#print axioms ChargeLimit.Curvature.normalized
+#print axioms ChargeLimit.Curvature.fourth
+#print axioms ChargeLimit.Neutral.slow_price
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -3947,5 +3977,11 @@ run_cmd do
   checkInput env `ChargeLimit.Neutral.share true
   checkInput env `ChargeLimit.Neutral.Joint true
   checkInput env `ChargeLimit.Neutral.Relative true
+  checkInput env `ChargeLimit.Curvature.rate true
+  checkInput env `ChargeLimit.Curvature.modes true
+  checkInput env `ChargeLimit.Curvature.profile true
+  checkInput env `ChargeLimit.Curvature.response true
+  checkInput env `ChargeLimit.Curvature.full true
+  checkInput env `ChargeLimit.Curvature.cost true
 
 end ChargeLimitAudit

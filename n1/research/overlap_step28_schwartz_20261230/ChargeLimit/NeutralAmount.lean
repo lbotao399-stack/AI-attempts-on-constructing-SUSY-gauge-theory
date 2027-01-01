@@ -26,12 +26,12 @@ variable {t : ℝ} {Z : MatrixZ} {l : Fin 1 → Paper.Field} {y : Fin 1 → Latt
 open Separated (ward response)
 def amount (u v : ℂ) (N : ℕ+) (β : ℝ) (κ : SU2 → ℝ) (Z : MatrixZ)
     (l : Fin 1 → Paper.Field) (α : Fin 4) :=
-  ‖u‖ * (cost N β κ * L α Z l) + ‖v‖ * (cost N β κ * S α β Z l)
+  ‖u‖ * (Curvature.cost N β κ * L α Z l) + ‖v‖ * (Curvature.cost N β κ * S α β Z l)
 
-lemma amount_nonneg (u v : ℂ) (β : ℝ) (hc : IsCutoff κ) (hw : IndexWindow N κ)
+lemma amount_nonneg (u v : ℂ) (β : ℝ) (_hc : IsCutoff κ) (_hw : IndexWindow N κ)
     (Z : MatrixZ) (l : Fin 1 → Paper.Field) (α : Fin 4) :
     0 ≤ amount u v N β κ Z l α := by
-  have h := cost_nonneg β hc hw
+  have h := (Curvature.cost_pos N β κ).le
   exact add_nonneg (mul_nonneg (norm_nonneg _) (mul_nonneg h (L_nonneg _ _ _)))
     (mul_nonneg (norm_nonneg _) (mul_nonneg h (S_nonneg _ _ _ _)))
 

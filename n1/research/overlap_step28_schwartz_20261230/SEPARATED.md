@@ -148,7 +148,8 @@ $j=3$. On the eventual index window [one scalar test](SUSCEPTIBILITY.md)
 is equivalent to all four growth conditions.
 For these probes the [zero-index bound](NEUTRAL.md) even permits
 testing only the opposite-chirality pair and using relative
-normalization throughout. With those inputs for each external probe,
+normalization throughout. The [new price](CURVATURE.md) grows as
+the square root of one plus that pair. With those inputs for each external probe,
 [`Separated.test_iff`](ChargeLimit/ShellFitted.lean) identifies the
 centered test with `Push.Estimate`. The divisor $1+|r|$ is at
 least one, even for an unbounded mixing ratio. With calibration,

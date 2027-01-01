@@ -17,7 +17,7 @@ variable {P : Regulators} {l : Fin 1 → Paper.Field} {u v d : ℕ → ℂ} {e :
   {g : 𝓢(Points 2,ℂ)} {K : Set (Points 2)} {α : Fin 4} {r : Fin 2}
 
 def share (P : Regulators) (l : Fin 1 → Paper.Field) (u d : ℕ → ℂ) (n : ℕ) :=
-  cost (P.N n) (P.β n) P.c * Minor.total (P.Z n) l * (‖u n‖/‖d n‖)
+  Curvature.cost (P.N n) (P.β n) P.c * Minor.total (P.Z n) l * (‖u n‖/‖d n‖)
 
 lemma scale (h : P.Scaling) (hs : Slow P (share P l u d)) {z : ℂ}
     {f : ℕ → ℂ} (hf : Tendsto f atTop (𝓝 z)) :

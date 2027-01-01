@@ -33,9 +33,9 @@ theorem selected (hz : Finite.Graded Z) (hl : (l 0).fermionic)
     (β : ℝ) (hc : IsCutoff κ) (hw : IndexWindow N κ) (hf : Far x y m)
     (hm : 0 < m) (α : Fin 4) (e : Option Bool) :
     Small β κ (product (ext Z l y) (choose e (Center.link β hc x α)))
-      (cost N β κ * L α Z l * ray m) ∧
+      (Curvature.cost N β κ * L α Z l * ray m) ∧
     Small β κ (product (ext Z l y) (choose e (Center.spin β x α)))
-      (cost N β κ * S α β Z l * ray m) := by
+      (Curvature.cost N β κ * S α β Z l * ray m) := by
   cases e with
   | none => exact rows hz hl β hc hw hf hm α
   | some f =>

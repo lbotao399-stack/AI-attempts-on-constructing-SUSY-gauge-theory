@@ -602,6 +602,12 @@ INPUTS = (
     "ChargeLimit.Neutral.share",
     "ChargeLimit.Neutral.Joint",
     "ChargeLimit.Neutral.Relative",
+    "ChargeLimit.Curvature.rate",
+    "ChargeLimit.Curvature.modes",
+    "ChargeLimit.Curvature.profile",
+    "ChargeLimit.Curvature.response",
+    "ChargeLimit.Curvature.full",
+    "ChargeLimit.Curvature.cost",
 )
 
 

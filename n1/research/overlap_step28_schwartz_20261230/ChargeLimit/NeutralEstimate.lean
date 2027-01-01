@@ -1,9 +1,10 @@
 import ChargeLimit.NeutralPrice
 import ChargeLimit.NeutralRows
 import ChargeLimit.NeutralBound
+import ChargeLimit.CurvatureNormalized
 
 /-! Both finite centered errors with a graded external strength.
-All scalar prices are restricted to zero index. -/
+The scalar price is the square root of one plus the opposite reading. -/
 noncomputable section
 open Paper
 open scoped Matrix
@@ -28,19 +29,18 @@ theorem rows (hz : Finite.Graded Z) (hl : (l 0).fermionic)
     (β : ℝ) (hc : IsCutoff κ) (hw : IndexWindow N κ) (hf : Far x y m)
     (hm : 0 < m) (α : Fin 4) :
     Small β κ (product (ext Z l y) (Center.link β hc x α))
-      (cost N β κ * L α Z l * ray m) ∧
+      (Curvature.cost N β κ * L α Z l * ray m) ∧
     Small β κ (product (ext Z l y) (Center.spin β x α))
-      (cost N β κ * S α β Z l * ray m) := by
+      (Curvature.cost N β κ * S α β Z l * ray m) := by
   obtain ⟨ha,hb⟩ := Center.two_rows Z l (hf.away hm) β hc α
-  have hd (U : GaugeField (N*2)) := degrees (external hz hl y U) β x α U
   refine ⟨⟨ha.left,?_⟩,⟨hb.left,?_⟩⟩
   · unfold Center.product
     rw [ha.eq,norm_neg,mul_assoc]
-    exact normalized hc hw (mul_nonneg (L_nonneg α Z l) (Tail.ray_pos m).le)
-      (fun _ hu => link hz hl hc hu hf α) (fun U => (hd U).1)
+    exact Curvature.normalized hc hw (mul_nonneg (L_nonneg α Z l) (Tail.ray_pos m).le)
+      (fun _ hu => link hz hl hc hu hf α)
   unfold Center.product
   rw [hb.eq,norm_neg,mul_assoc]
-  exact normalized hc hw (mul_nonneg (S_nonneg α β Z l) (Tail.ray_pos m).le)
-    (fun _ hu => Separated.spin Z l hc hu hf α) (fun U => (hd U).2)
+  exact Curvature.normalized hc hw (mul_nonneg (S_nonneg α β Z l) (Tail.ray_pos m).le)
+    (fun _ hu => Separated.spin Z l hc hu hf α)
 
 end ChargeLimit.Neutral

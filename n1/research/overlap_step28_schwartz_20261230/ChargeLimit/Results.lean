@@ -145,6 +145,7 @@ import ChargeLimit.ShellOrders
 import ChargeLimit.SusceptibilityOrders
 import ChargeLimit.SusceptibilityValue
 import ChargeLimit.NeutralOrders
+import ChargeLimit.CurvatureNormalized
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

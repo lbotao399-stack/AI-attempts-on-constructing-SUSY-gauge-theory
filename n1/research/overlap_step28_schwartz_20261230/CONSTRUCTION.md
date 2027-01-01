@@ -42,7 +42,9 @@ at order two reduces to growth of one actual lattice reading,
 the second moment of the unperturbed integrated scalar.
 For the actual strength probes the [zero-index comparison](NEUTRAL.md)
 uses only the opposite-chirality pair, including its diagonal.
-It also proves an extensive lower bound for that pair.
+It also proves an extensive lower bound for that pair. The
+[complementary minor estimate](CURVATURE.md) puts only the square
+root of one plus that reading in the normalized comparison.
 
 ## Equivalent input using the actual breaking
 
