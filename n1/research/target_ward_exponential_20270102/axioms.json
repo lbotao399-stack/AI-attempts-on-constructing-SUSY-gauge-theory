@@ -1,0 +1,1031 @@
+{
+  "TargetWardExponential.Agree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.AwayOn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.Clustered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.Column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.Conjugates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.Directions": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.EvenTests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.Family": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.Marked": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.Matches": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.Mirror": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.OneSide": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.OrderedTests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.Paired": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.Places": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.Reflected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.Registered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.Separate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.Sheet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.Ward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.Within": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.act": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.act_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.act_agree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.act_neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.act_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.act_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.act_vector": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.adjusted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.along": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.along_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.band_number": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.bracket": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.bracket_number": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.bracket_old": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.cancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.cancel_reading": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.chain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.chain_on": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.changeBy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.change_components": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.changed_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.closed_separation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.cluster_empty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.clustered_neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.coefficient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.collect_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.commutator": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.commutator_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.constant_degree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.conv_neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.conv_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.corrected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.cross_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.crossing": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.crossing_single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.deg_neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.degree_identifies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.differentiate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.differentiate_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.double_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.evalColumn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.even_neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.even_power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.even_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.even_series": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.even_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.even_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.exchange": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.expTable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.exp_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.exp_degree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.exp_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.exp_log": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.exp_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.exp_rule": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.expand_twice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.expansion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.flat_wall": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.freshOn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.from_measurements": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.from_solution": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.generation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.grade": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.half": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.half_coefficients": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.incidentColumn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.invFac": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.joint_direction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.kernel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.kernel_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.kernel_restricted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.kernel_vec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.left_selection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.left_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.log_exp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.loss": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.lost_band": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.map_sum_words": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.mark": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.mark_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.mark_agree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.mark_exchange": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.mark_poly": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.mark_power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.mark_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.mark_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.markedOdd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.marked_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.mirror_disjoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.mirror_exp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.mirror_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.mirror_negative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.mirror_poly": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.mirror_power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.mirror_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.mul_agree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.multiplier": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.neg_conv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.no_small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.null_change": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.numbers": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.odd_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.odd_single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.one_mark": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.opposite_sides": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.pair_count": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.placement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.poly": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.poly_above": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.poly_degree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.poly_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.poly_full": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.poly_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.polynomial_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.polynomial_difference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.precedes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.product_degree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.product_rule": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.quadratic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.raiseBy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.read_bracket": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.read_log": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.real_shuffle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.reflected_shuffle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.reflected_words": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.reflection_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.registered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.removeWeight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.repeated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.repetition": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.residual_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.restored": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.restrict_change": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.restrict_exp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.restrict_power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.restrict_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.restrict_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.restriction_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.right_agree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.right_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.scalar_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.sdiff_halves": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.second": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.second_symm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.separated_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.shift_across": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.shifted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.signed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.signed_band": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.signed_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.small_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.smaller": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.smul_conv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.solution": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.split_component": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.split_exp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.split_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.split_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.split_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.step_fac": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.sum_halves": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.sum_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.sum_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.timeGap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.time_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.transformed_log": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.translated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.triangular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.triangular_inverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.truncated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.twice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.two_halves": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.undo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.unit_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.unmark_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.unused": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.used": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.vector": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.vector_onto": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.wall_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.within_conjugate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.within_separate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetWardExponential.zero_conv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
