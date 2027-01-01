@@ -766,6 +766,17 @@ INPUTS = (
     "ChargeLimit.Thermal.Model.fitted",
     "ChargeLimit.Thermal.Projection.output",
     "ChargeLimit.Thermal.Projection.equations",
+    "ChargeLimit.Thermal.Signed.vacuum",
+    "ChargeLimit.Thermal.Signed.test",
+    "ChargeLimit.Thermal.Signed.partitionC",
+    "ChargeLimit.Thermal.Signed.ratio",
+    "ChargeLimit.Thermal.Signed.equations",
+    "ChargeLimit.Thermal.Signed.fitted",
+    "ChargeLimit.Thermal.Signed.projected",
+    "ChargeLimit.Thermal.Signed.sign_test",
+    "ChargeLimit.Thermal.Signed.density",
+    "ChargeLimit.Thermal.Signed.observable",
+    "ChargeLimit.Thermal.Signed.expectation_eq",
 )
 
 

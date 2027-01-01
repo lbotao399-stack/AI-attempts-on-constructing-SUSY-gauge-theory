@@ -1964,6 +1964,28 @@ open ChargeLimit.Physical
 #check ChargeLimit.Thermal.Model.estimates
 #check ChargeLimit.Thermal.Model.fitted
 #check ChargeLimit.Thermal.Projection.equations
+#check ChargeLimit.Thermal.Signed.gaussian
+#check ChargeLimit.Thermal.Signed.cold
+#check ChargeLimit.Thermal.Signed.positive
+#check ChargeLimit.Thermal.Signed.partition_eq
+#check ChargeLimit.Thermal.Signed.partition_ne
+#check ChargeLimit.Thermal.Signed.reduce
+#check ChargeLimit.Thermal.Signed.tame
+#check ChargeLimit.Thermal.Signed.transfer
+#check ChargeLimit.Thermal.Signed.equations
+#check ChargeLimit.Thermal.Signed.fitted
+#check ChargeLimit.Thermal.Signed.amputated
+#check ChargeLimit.Thermal.Signed.projected
+#check ChargeLimit.Thermal.Signed.sign_test
+#check ChargeLimit.Thermal.Signed.undivided_response
+#check ChargeLimit.Thermal.Signed.fine_integrable
+#check ChargeLimit.Thermal.Signed.coarse_integrable
+#check ChargeLimit.Thermal.Signed.full
+#check ChargeLimit.Thermal.Signed.orientation
+#check ChargeLimit.Thermal.Signed.normalizer
+#check ChargeLimit.Thermal.Signed.disintegrate
+#check ChargeLimit.Thermal.Signed.weighted_integrable
+#check ChargeLimit.Thermal.Signed.expectation_eq
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3911,6 +3933,28 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Thermal.Model.estimates
 #print axioms ChargeLimit.Thermal.Model.fitted
 #print axioms ChargeLimit.Thermal.Projection.equations
+#print axioms ChargeLimit.Thermal.Signed.gaussian
+#print axioms ChargeLimit.Thermal.Signed.cold
+#print axioms ChargeLimit.Thermal.Signed.positive
+#print axioms ChargeLimit.Thermal.Signed.partition_eq
+#print axioms ChargeLimit.Thermal.Signed.partition_ne
+#print axioms ChargeLimit.Thermal.Signed.reduce
+#print axioms ChargeLimit.Thermal.Signed.tame
+#print axioms ChargeLimit.Thermal.Signed.transfer
+#print axioms ChargeLimit.Thermal.Signed.equations
+#print axioms ChargeLimit.Thermal.Signed.fitted
+#print axioms ChargeLimit.Thermal.Signed.amputated
+#print axioms ChargeLimit.Thermal.Signed.projected
+#print axioms ChargeLimit.Thermal.Signed.sign_test
+#print axioms ChargeLimit.Thermal.Signed.undivided_response
+#print axioms ChargeLimit.Thermal.Signed.fine_integrable
+#print axioms ChargeLimit.Thermal.Signed.coarse_integrable
+#print axioms ChargeLimit.Thermal.Signed.full
+#print axioms ChargeLimit.Thermal.Signed.orientation
+#print axioms ChargeLimit.Thermal.Signed.normalizer
+#print axioms ChargeLimit.Thermal.Signed.disintegrate
+#print axioms ChargeLimit.Thermal.Signed.weighted_integrable
+#print axioms ChargeLimit.Thermal.Signed.expectation_eq
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4723,5 +4767,16 @@ run_cmd do
 run_cmd do
   let env ← getEnv
   checkInput env `ChargeLimit.Thermal.Projection.equations true
+  checkInput env `ChargeLimit.Thermal.Signed.vacuum true
+  checkInput env `ChargeLimit.Thermal.Signed.test true
+  checkInput env `ChargeLimit.Thermal.Signed.partitionC true
+  checkInput env `ChargeLimit.Thermal.Signed.ratio true
+  checkInput env `ChargeLimit.Thermal.Signed.equations true
+  checkInput env `ChargeLimit.Thermal.Signed.fitted true
+  checkInput env `ChargeLimit.Thermal.Signed.projected true
+  checkInput env `ChargeLimit.Thermal.Signed.sign_test true
+  checkInput env `ChargeLimit.Thermal.Signed.density true
+  checkInput env `ChargeLimit.Thermal.Signed.observable true
+  checkInput env `ChargeLimit.Thermal.Signed.expectation_eq true
 
 end ChargeLimitAudit

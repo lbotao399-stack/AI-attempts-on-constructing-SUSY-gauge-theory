@@ -65,5 +65,5 @@ overlap row through the integral, using only continuity at the cold
 field because its multiplier vanishes there. The identity with the
 literal spin row only needs regularity on nonzero Wilson weight.
 
-These are readings at fixed coarse field. Signed integration over
-that field with the fermionic factors remains a separate problem.
+These are readings at fixed coarse field. [The signed calculation](SIGNEDFIBER.md) includes the coarse Gaussian
+and gives a global identity for one-letter amputated tests.

@@ -1,6 +1,6 @@
 # Sign and normalization after the actual Wilson integral
 
-[Insertion estimate](INSERTION.md) · [Spin row](CONDITIONAL.md) · [On minimizing paths](SCORE.md) · [Chiral measurements](DISPERSION.md) · [Definitions](ADAPTER.md) · [Verification](VERIFY.md)
+[Insertion estimate](INSERTION.md) · [Signed vacuum](SIGNEDFIBER.md) · [Spin row](CONDITIONAL.md) · [On minimizing paths](SCORE.md) · [Chiral measurements](DISPERSION.md) · [Definitions](ADAPTER.md) · [Verification](VERIFY.md)
 
 ## What is measured
 

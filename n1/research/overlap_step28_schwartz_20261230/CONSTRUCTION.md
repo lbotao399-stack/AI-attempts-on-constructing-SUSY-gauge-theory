@@ -107,6 +107,10 @@ A nonzero minimizing example distinguishes the two proposed signs.
 [The actual integrated Wilson force](INTEGRATEDWARD.md) realizes the
 same nonzero sign test, with both projected responses and the fitted
 coefficient combination on the full gauge fiber.
+[The signed conditional ratio](SIGNEDFIBER.md) gives both rows with
+the actual massless vacuum denominator, including a nonzero bare
+gluino sign witness. An undivided identity pushes the corresponding
+amputated expectation through all coarse fields at finite cutoff.
 [The exact overlap mode calculation](DISPERSION.md) includes the
 discrete low-momentum limit and identifies both projected equation
 rows on a common centered product test at finite period.
