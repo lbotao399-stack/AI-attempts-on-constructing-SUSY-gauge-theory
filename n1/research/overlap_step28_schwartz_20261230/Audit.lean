@@ -2401,6 +2401,13 @@ open ChargeLimit.Physical
 #check ChargeLimit.Screening.equations
 #check ChargeLimit.Screening.polar
 #check ChargeLimit.Screening.pf_trace
+#check ChargeLimit.Screening.formula
+#check ChargeLimit.Screening.along
+#check ChargeLimit.Screening.g_diag
+#check ChargeLimit.Screening.r_diag
+#check ChargeLimit.Screening.Equations.vertex_eq
+#check ChargeLimit.Screening.Equations.contact_eq
+#check ChargeLimit.Screening.L_trace
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4785,6 +4792,13 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Screening.equations
 #print axioms ChargeLimit.Screening.polar
 #print axioms ChargeLimit.Screening.pf_trace
+#print axioms ChargeLimit.Screening.formula
+#print axioms ChargeLimit.Screening.along
+#print axioms ChargeLimit.Screening.g_diag
+#print axioms ChargeLimit.Screening.r_diag
+#print axioms ChargeLimit.Screening.Equations.vertex_eq
+#print axioms ChargeLimit.Screening.Equations.contact_eq
+#print axioms ChargeLimit.Screening.L_trace
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
