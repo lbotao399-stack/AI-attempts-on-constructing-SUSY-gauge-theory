@@ -1,0 +1,3 @@
+direct original dependency (precedence B1 affine-donor, author-lane, step05 rebound-ell, cold2)	sha256
+b1-resume/ActualOldNativeAllChannelCanonicalHeldSectorScheduled432.lean	c45effb833ac1484885eedcb1f71f9083657c3f618607846247ce35bf457c8a8
+cold2-lane/imports/ActualOldNativeAllChannelLiteralT0HeldWitnessCovariance432.lean	5350368ed4635b9b5011dbfb03f545e7398dd89cafd0b03843774e9ec80c8312

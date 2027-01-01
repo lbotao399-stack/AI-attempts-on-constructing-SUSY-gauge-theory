@@ -1,0 +1,8 @@
+src/B7ActualOldOriginalDetRankNorm432.lean:27:12: warning: This simp argument is unused:
+  Multiset.count_cons
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵u̵l̵t̵i̵s̵e̵t̵.̵c̵o̵u̵n̵t̵_̵c̵o̵n̵s̵,̵i̵h̵[̲i̲h̲ hrest]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'B7ActualOldOriginalObsGauge.actual_det_one_add_rank_norm' depends on axioms: [propext, Classical.choice, Quot.sound]

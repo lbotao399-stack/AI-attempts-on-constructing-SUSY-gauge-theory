@@ -1,0 +1,2 @@
+'B7ActualOldOriginalObsGauge.actual_ordered_two_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_ordered_two_inverse_even' depends on axioms: [propext, Classical.choice, Quot.sound]

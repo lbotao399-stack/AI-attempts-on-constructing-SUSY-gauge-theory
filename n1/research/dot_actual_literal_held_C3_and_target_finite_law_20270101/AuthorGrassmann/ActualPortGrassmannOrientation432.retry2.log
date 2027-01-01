@@ -1,0 +1,23 @@
+ActualPortGrassmannOrientation432.lean:15:44: warning: This simp argument is unused:
+  act_one
+
+Hint: Omit it from the simp argument list.
+  simp [vacuum,̵a̵c̵t̵_̵o̵n̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortGrassmannOrientation432.lean:21:76: warning: This simp argument is unused:
+  act_smul
+
+Hint: Omit it from the simp argument list.
+  simp only [List.map_cons, ̲List.prod_cons, ̲List.toFinset_cons, ̲act_mul, ̲hv,̵a̵c̵t̵_̵s̵m̵u̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortGrassmannOrientation432.lean:40:28: warning: This simp argument is unused:
+  actualPortCreationGen432
+
+Hint: Omit it from the simp argument list.
+  simp [̵L̵i̵s̵t̵.̵m̵a̵p̵_̵o̵f̵F̵n̵,̵l̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵C̵r̵e̵a̵t̵i̵o̵n̵G̵e̵n̵4̵3̵2̵]̵[̲L̲i̲s̲t̲.̲m̲a̲p̲_̲o̲f̲F̲n̲,̲ ̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortOrientationSign432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortFockGaussianTop432' depends on axioms: [propext, Classical.choice, Quot.sound]

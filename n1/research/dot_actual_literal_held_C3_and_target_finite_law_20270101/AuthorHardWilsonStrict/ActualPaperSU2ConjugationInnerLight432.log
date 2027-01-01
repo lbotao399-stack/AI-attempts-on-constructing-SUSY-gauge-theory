@@ -1,0 +1,2 @@
+'Paper.actualPaperSU2InnerJMember432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperSU2ConjInner432' depends on axioms: [propext, Classical.choice, Quot.sound]

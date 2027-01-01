@@ -1,0 +1,3 @@
+'Paper.actualPortMajoranaColorUnitary432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMajoranaSpinColorCongruence432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMajoranaQuadraticTransport432' depends on axioms: [propext, Classical.choice, Quot.sound]

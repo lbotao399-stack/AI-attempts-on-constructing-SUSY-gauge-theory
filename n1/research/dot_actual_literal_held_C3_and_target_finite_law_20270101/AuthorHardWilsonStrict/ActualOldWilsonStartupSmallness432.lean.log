@@ -1,0 +1,2 @@
+'ActualOldWilsonStartupRate.smallness_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualOldWilsonStartupRate.rate_smallness' depends on axioms: [propext, Classical.choice, Quot.sound]
