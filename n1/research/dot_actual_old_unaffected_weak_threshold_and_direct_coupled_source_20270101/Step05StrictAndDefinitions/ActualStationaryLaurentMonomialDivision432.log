@@ -1,0 +1,8 @@
+'Step17Source.Occupied.Marked.actualLaurentPositiveDiv_mul432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualLaurentNegativeDiv_mul432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualLaurentNegativePartialRange432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualLaurentDivisionWidth432' depends on axioms: [propext, Classical.choice, Quot.sound]

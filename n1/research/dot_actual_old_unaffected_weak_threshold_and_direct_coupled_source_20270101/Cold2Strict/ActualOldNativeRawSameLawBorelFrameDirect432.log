@@ -1,0 +1,36 @@
+ActualOldNativeRawSameLawBorelFrameDirect432.lean:51:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeRawRootContinuous432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeRawSameLawBorelFrameDirect432.lean:54:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeRawPairContinuous432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeRawSameLawBorelFrameDirect432.lean:85:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+ActualOldNativeRawSameLawBorelFrameDirect432.lean:87:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+ActualOldNativeRawSameLawBorelFrameDirect432.lean:89:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+ActualOldNativeRawSameLawBorelFrameDirect432.lean:132:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeRawAxialContinuous432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativeRawSiteOKOpen432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawBorelRootMinCost432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawSelectedFrameBorel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

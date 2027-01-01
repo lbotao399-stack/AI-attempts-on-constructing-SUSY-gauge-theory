@@ -1,0 +1,5 @@
+'Step17Source.Occupied.Marked.actualPhysicalLaurentLiftExteriorCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualPhysicalLaurentLiftFutureZero432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualPhysicalLaurentLiftOtherGroup432' depends on axioms: [propext, Quot.sound]

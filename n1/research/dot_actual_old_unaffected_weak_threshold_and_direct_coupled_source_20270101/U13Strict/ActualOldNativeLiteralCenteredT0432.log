@@ -1,0 +1,13 @@
+ActualOldNativeLiteralCenteredT0432.lean:60:28: warning: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵n̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualOldNativeLiteralT0432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeT0LiftInjective432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeT0LabelOfLiftEq432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeLiteralT0Routes432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

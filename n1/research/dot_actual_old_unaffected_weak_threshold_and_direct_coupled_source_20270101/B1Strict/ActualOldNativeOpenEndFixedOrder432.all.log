@@ -1,0 +1,7 @@
+'XuGap.ActualStationaryOpenAliasMajorant948.decay_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualStationaryOpenAliasMajorant948.product_decay_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualStationaryOpenAliasMajorant948.alias_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualOldNativeOpenEndFixedOrder432.ordered_alias_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualOldNativeOpenEndFixedOrder432.zero_order_alias_price' depends on axioms: [propext, Classical.choice, Quot.sound]
