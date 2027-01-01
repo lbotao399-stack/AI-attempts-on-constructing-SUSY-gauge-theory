@@ -1,0 +1,16 @@
+# Exact algebraic GW/chiral/quaternionic covariance counterexamples for neutral X6 sign
+Signed /root/np_coefficient_rg, Dec27. Companion fixed-reader dim6 scalar candidate and absolute scalar ledger. These are finite centered covariance algebra controls, NOT actual admissible Wilson kernel backgrounds or a modified physical reader. They show a specific positivity shortcut for the unproved native condensate is invalid.
+
+At index zero with integer-preserving Gaussian centered spin, same-chiral propagators vanish. Let G=⟨λ_L^a λ_R^b⟩ be the color-block quaternionic 2×2 matrix (Majorana reality); full S=[[0,G],[-G^T,0]]. With J antisymmetric ε and D(G,H)=Σ J_{ij}J_{kl} G_{ik} H_{jl}, for quaternionic blocks D is twice real Euclidean dot product and D(G,G)=2det G≥0. Wick exactly gives, in the centered spin convention of companion,
+   φbarφ expectation = −2 Σ_ab D(G_ab,G_ab),
+   Tr(MbarM) expectation = −Σ_ab [D(G_ab,G_ba)+D(G_aa,G_bb)].
+Thus X6 difference is
+   X6=(2/3)||Tr G||_Q² − ||G_{S,0}||_Q² −3||G_A||_Q²
+where G_S/G_A are symmetric/antisymmetric in COLOR transpose (not spin transpose), G_{S,0} removes color trace. So even if each individual quaternionic determinant is positive, their difference is indefinite. A change of overall physical phase changes simultaneous sign, not mixed-sign conclusion. No color symmetry of individual fixed gauge configuration forces one channel absent; actual integrated gauge invariance only constrains full scalar contraction.
+
+Exact code check_np_QO_dim6_neutral_covariance_sign_counterexample_dec27.py independently verifies with full 12-spin covariance:
+   T1=I_3, G=T1⊗I_2: φbarφ=−12, Tr(MbarM)=−24, X6=+12;
+   T2=[[1/2,1,0],[-1,1/2,0],[0,0,1/2]], G=T2⊗I_2: φbarφ=−11, Tr(MbarM)=−2, X6=−9.
+Both G invertible and real quaternionic. Form C=diag(−J repeated3,+J repeated3), Γ=diag(+1_6,−1_6), D_c=−C^-1 S^-1. It is antihermitian and anticommutes with Γ (for these real blocks). D_ov=D_c(1+D_c)^−1 obeys EXACT GW ΓD+DΓ=2DΓD, D^T C=C D, Γ hermiticity, and the centered covariance −(D_ov^-1−1)C^-1=S. No index zero mode. Exact finite Pf(C D_ov) in the same displayed slot orientation is −1/8 and −64/405 respectively; the common orientation can be fixed once to make both positive, as they lie in the same nonsingular connected family T=ε I+t anti with ε>0. Thus even algebraic GW, Majorana/quaternionic structure, centered rank0 and positive consistently oriented Pf do not dictate X6 sign. Independent direct Wick component summation matches the compact formula exactly. These matrices are NOT proved to arise as on-site covariance blocks of actual SU2 Wilson-sign overlap fields and no sign counterexample to the actual chosen measure is asserted.
+
+If actual gauge integration or a special local support identity bounds Tr G vs traceless/antisymmetric color amplitudes, it could determine a bare sign, but such an estimate is additional. Moreover a bare coincident Wick expectation contains UV pieces and does not determine the sign or nonzero value of the renormalized uncentered high-field VEV after the original full scalar/identity subtractions. Thus positive microscopic Pf, exact chiral sectors, and opposite-chiral mass Gram positivity cannot by themselves close the physical flat candidate. No nonzero renormalized condensate claim.

@@ -1,0 +1,15 @@
+# Independent exact audit: digit-copy refinement overlap index
+Signed /root/945_scope_review, December 27 UTC. ACCEPT of finite periodic gauge/AP spin torus one-axis digital-copy Wilson Hermitian homotopy, subject to the binding symmetric R repair below. No geodesic refinement estimate, continuum index equality or D01 grade.
+
+§1: with bit order and AP seam as stated, T'_μ=[[0,T],[I,0]], offdiag Wilson blocks −C,−D are exact. ΓC†Γ=D, old H=Γ(B−CD), Γ' diag makes the entire interpolation Hermitian. At u=0 odd Γ block has zero signature, Schur complement ΓB−ΓCD is precisely old H, so Sylvester inertia. Kernel elimination yields Y_u as stated. At u=1 exact digital copy, plaquette cap unchanged. All endpoint/group dimensions and phases match.
+
+Binding repair: the original written identity {W_i,W_j}=R_i†W_jR_i−(T_i†W_jT_i−W_j) for R_i=1−T_i alone misses a commutator term. Similarly the claimed Σ R_i†WR_i=2W²+Δ with only forward R misses one. Average both R_i^σ=1−T_i^σ, σ=±1. Then
+ {W_i,W_j}=½Σσ[(R_i^σ)†W_j R_i^σ−(T_i^{-σ}W_jT_i^σ−W_j)],
+ ½Σ_{i,σ}(R_i^σ)†W R_i^σ=2W²+Δ, Δ=½Σ_{i,σ}(T_i^{-σ}WT_i^σ−W).
+These are exact by expansion, with bounds ≥−εI and ||Δ||≤6ε respectively. Use M²=¼Σ_{i,σ}||B R_i^σ x||² and ⟨B†WB⟩=¼Σ||R_i^σ Bx||². Each R commutator ≤2ε; direct sum triangle error √6 ε, exactly original constant. Since B†B≥2W−12ε and ≤6W, M²≥2q−6ε−12εm and ≤6q+18ε. All subsequent constants unchanged. This repair is necessary, not a cosmetic matter of link orientation.
+
+§2 remaining: B_i†B_i=2W_i, ||Bx||²≤6m. A²−ΣS_i² consists of 3 two-axis commutators ≤3ε; [W,A]≤6ε. Hence B†B≥2W−12ε and q+z≥2m−6ε. C†B=Z's W bound loses ≤3ε||Bx||²≤18εm; combine −30εm. E anticommutation follows Eγ_i=γ_i V; D†γ_i S_i C†=γ_i(P+ S_i+P−T S_i T†), error≤ε per i. D† W C†≈EW with ≤3ε, hence total ≤6ε.
+
+§3: cross expansion exact since Y0=D†Z−I, Y1=D†BZ−I. Z†D=B†V, Re(WV) inequality via (I−V)†W(I−V) works with commutator of W,V≤3ε, spin residual ≤1.5ε. Re(EW²)≤q+3ε√q, Re(EWA) split into E[W,A]+(EA−AE†)W+A[E†,W] divided2 gives ≤3ε+1.5ε√q+1.5ε√z; Re(AW)≤3ε and A²=−A†A. Remaining explicit perturbation 6ε||Bx||≤6√6 ε√m. Combining exact cross lower bound as author. At ε=1/60 the conservative constant is >.57551 (or use ≥.575) and sqrt s coefficient <.44935 (or ≤.450), with s slope .25. Completing square gives ≥.575−.450²=.3725>.37. Positive cross implies every convex combination Y_u injective including endpoints; hence no eigenvalue crossing and exact sign trace equality. All these are finite-dimensional fixed-cap statements including AP holonomy. No relation to interpolation's continuum curvature energy or probability result.
+
+Author confirmed BOTH-direction symmetrization amendment. Widened ε≤.019 also checks: C=.504407672759918, slope d=.215, sqrt coefficient .5122465810526888, completed-square margin C−b²/(4d)=.19929539392251244 (use rigorous simple bounds C>.5044,d≥.215,b<.51225, hence >.1992). Four-axis Wilson H²≥1−24ε from 6 symmetric W anticomm, 12 [W,A] and 6 γ commutator losses in B†B≥2W−24ε, then (B−1)†(B−1)=B†B−2W+1. Signed final finite index homotopy ACCEPT including widened cap; no other scope change.

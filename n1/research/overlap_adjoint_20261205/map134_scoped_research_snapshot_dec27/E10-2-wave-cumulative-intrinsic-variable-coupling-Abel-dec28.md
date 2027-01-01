@@ -1,0 +1,26 @@
+# Cumulative intrinsic spin-wave direct term with actual variable weak variances: Abel bound
+Dec28, 944scope. Research candidate extending single-stiffness ideal direct intrinsic graph comparison to ACTUAL adjacent weak variances in the complete linear Gaussian model. No nonlinear multigraded remainder, no full passive drift. It uses actual frozen transverse startup operator and actual variable history stationary kernels; no replacing measured links.
+
+## 1. Tail innovation covariance and uniform partial-sum read
+In exact full homogeneous-linear Gaussian history with actual stationary mean maps (independent of scalar β), let C_{N|s} denote fine microscopic physical transverse covariance conditional on actual retained level s, normalized in common unit weak variance. By exact Gaussian chain completion,
+ C_{N|s}=Σ_{r=s+1}^N A_{N←r} C_{r|r−1} A_{N←r}^*,
+with actual physical linear predictors and independent centered conditional innovations. This is a SAME joint covariance tail, not sum of separate sampled physical Pfaffians. Actual finite ratio/reference choices, root quotient as earlier, additive-noise chain covariance exact. If actual per-level weak variance is g_r², the physical ideal linear covariance is Σ_r g_r² times those same innovation covariances; mean matrices unchanged.
+
+Fix desired retained t and fine N. Let F_{t,N}(C) be the scalar TRUE final Wave read of the DIRECT intrinsic bare-spin quadratic response S_{t,N,0} X_F,2(C) S_{t,N,0}*, with exact full projector band conversion by H_t and all actual constant degree0 reference transfers. It is LINEAR in covariance C (only two gauge variables in one-loop bare spin response). The relative graph nonlinear pair is NOT included in F; it has separate exact telescope.
+
+For each intermediate s≥t, with covariance tail C_{N|s}, the same actual cumulatively conditioned intrinsic comparison of previous note applies at level s with total width M_{s,N}: actual effective Q and accumulated noise, principal covariance bound, nonprincipal rapidly filtered, unconditioned high transverse spin self-energy angular log zero, conditional correction bounded. Stronger than just wave read, that argument gives the diagonal coarse-s graph-over-plus direct response X_s,2(k) bounded by C_{J_s}/|k| for small nonzero coarse k and C_{J_s} elsewhere (outer physical two end poles plus actual amputated odd Σ gain and even chiral block; actual complete signed inversion). It is diagonal by translation under s cells. This is uniform deeper N in ideal linear history, with actual selected degree0 fine reference and cumulative smooth filters. No assumption actual relative graph low coordinate has no pole; here correct bare graph has 1/k bound.
+
+Now propagate that direct response to final t by exact deterministic flat S_{t,s} composition, since S_{t,N}=S_{t,s}S_{s,N}. Its over-plus alias sum
+   X_t,2(p)=Σ_l |t_l|² X_s,2((p+2πl)/M_{t,s})
+with actual cumulative normalized filter t_l≤C_{J_t} M^-1/2 ω(l). Principal bound gives C_{J_s} /|p|, nonprincipal sum bounded C_{J_s} by rapid filter. Actual final H_t projections/graph conversion give O(C_{J_s}|p|), then TRUE diagonal Wave(q_f,t) derivative quotient O(C_{J_s}). Hence
+             | F_{t,N}(C_{N|s}) | ≤ C_{J_s}
+for EVERY tail s between t,N, independent N−s and s−t. This is the needed bounded partial-sum statement, not one-step O(C_J) errors summed blindly. Binding actual variable-history cumulative Q/flat spin filters and physical transverse low pole comparisons; root direct terms separate.
+
+## 2. Actual variable variance weighted sum
+Let w_r=g_r²=4/(β_r−2κ_col) actual trajectory. The actual ideal covariance with changing variances is Σ_{r>t} w_r I_r, where I_r=C_{N|r−1}−C_{N|r}. Linearity and exact finite Abel algebra give
+ F_{t,N}(Σ w_r I_r)
+   = w_{t+1} F_{t,N}(C_{N|t})
+     + Σ_{s=t+1}^{N−1} (w_{s+1}−w_s) F_{t,N}(C_{N|s}),
+since C_{N|N}=0. No constant-β freezing or product of wave errors. Actual β recurrence Step(5) gives |w_{s+1}−w_s|≤C g_s^4(1+|u_s|) with u_s actual finite gauge+fermion increment plus small defect; β comparable x. Delayed fixed-stage constants C_J_s and u_s are x_s^o (Step(3),(4), choose actual finite comparison list). Thus Σ_s |Δw_s| C_J_s <∞, since x_s increments at least fixed log3 and summand ≤x_s^-2+o(1). Uniform bound at fixed t follows even without full convergence of F_{t,N}(C_{N|s}) as N→∞. If actual fixed-s shallow endpoint references and coefficients converge on original Common subsequence, dominated convergence would then give limit of this ideal direct component as well; do not assert convergence from bounds alone.
+
+This resolves the actual weak-variance weighting for direct INTRINSIC transverse spin wave of the literal initial overlap in the ideal linear-history covariance, not generic physical high state. It cannot produce an unbounded Σ g_r² per-step residual merely because each local bound is O(C_J); tail-sum cancellation eliminates that. Other direct terms from composed S path and cross path-spin, passive gauge covariance affine derivative, physical root/frame and actual nonlinear/weak-order remainders remain. Need analogous tail-sum or exact local drift normalization for them. No score or total E10 conclusion. Signed 944scope.

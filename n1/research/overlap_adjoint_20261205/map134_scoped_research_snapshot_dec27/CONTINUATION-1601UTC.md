@@ -1,0 +1,26 @@
+# Research continuation — 16:01 UTC, 27 December 2026
+
+Research-only, no frozen grade change. E16 exact scope package is explicit HOLD, invites substantive scientific scrutiny of full original Family and simultaneous incident matching; independent reviewed expanded subclass does not automatically pay the original gate. Includes conditional medium TV, active conjugacy and same-reference matching, alongside D01 conditional harmonic reconstruction/regular source targets, E08 provenance architecture, E15 comparator ledger, and qO exact ordinary source code pending final actual coefficient interval. Earlier proof snapshots remain unchanged.
+
+- [E16-2-frozen-clause-scope-review-package-dec27.md](E16-2-frozen-clause-scope-review-package-dec27.md)
+- [E16-2-medium-source-profile-exclusion-TV-final-dec27.md](E16-2-medium-source-profile-exclusion-TV-final-dec27.md)
+- [E16-2-full-source-completion-Ward-incident-conjugacy-dec27.md](E16-2-full-source-completion-Ward-incident-conjugacy-dec27.md)
+- [E16-2-exact-retained-contact-equivalence-expanded-subclass-dec27.md](E16-2-exact-retained-contact-equivalence-expanded-subclass-dec27.md)
+- [np-E08-critical-spin-pair-provenance-and-thin-open-Hilbert-transfer-dec27.md](np-E08-critical-spin-pair-provenance-and-thin-open-Hilbert-transfer-dec27.md)
+- [np-E08-regular-provenance-induction-unroll-scalar-root-dec27.md](np-E08-regular-provenance-induction-unroll-scalar-root-dec27.md)
+- [np-E08-packed-normalization-common-regular-factor-provenance-lemma-dec27.md](np-E08-packed-normalization-common-regular-factor-provenance-lemma-dec27.md)
+- [D01-generalized-harmonic-coarse-low-filter-exact-intertwining-dec27.md](D01-generalized-harmonic-coarse-low-filter-exact-intertwining-dec27.md)
+- [D01-native-compatible-end-exact-resolvent-source-identity-dec27.md](D01-native-compatible-end-exact-resolvent-source-identity-dec27.md)
+- [D01-harmonic-native-source-matching-free-anchor-and-actual-jet-dec27.md](D01-harmonic-native-source-matching-free-anchor-and-actual-jet-dec27.md)
+- [D01-harmonic-native-exact-source-rebase-and-free-low-dirac-high-correction-dec27.md](D01-harmonic-native-exact-source-rebase-and-free-low-dirac-high-correction-dec27.md)
+- [D01-compatible-low-native-end-range-reconstruction-bridge-dec27.md](D01-compatible-low-native-end-range-reconstruction-bridge-dec27.md)
+- [E15-2-QG-R-complete-direct-Bminus-integral-ledger-relative-sign-dec27.md](E15-2-QG-R-complete-direct-Bminus-integral-ledger-relative-sign-dec27.md)
+- [E15-2-QG-R-opposite-Weyl-Bplus-terminal-row-and-ordinary-sign-target-dec27.md](E15-2-QG-R-opposite-Weyl-Bplus-terminal-row-and-ordinary-sign-target-dec27.md)
+- [E15-2-QG-R-energy-first-variation-with-one-spin-cross-and-W1-high-birth-947local-dec27.md](E15-2-QG-R-energy-first-variation-with-one-spin-cross-and-W1-high-birth-947local-dec27.md)
+- [E15-2-QG-R-native-smooth-second-variation-regular-augmented-row-947local-dec27.md](E15-2-QG-R-native-smooth-second-variation-regular-augmented-row-947local-dec27.md)
+- [E15-2-QG-R-ideal-normalized-connected-weak2-high-arity-ledger-947local-dec27.md](E15-2-QG-R-ideal-normalized-connected-weak2-high-arity-ledger-947local-dec27.md)
+- [check_np_QO_direct_SD_mixed_jet_DAG_dec27.py](check_np_QO_direct_SD_mixed_jet_DAG_dec27.py)
+- [check_np_QO_direct_SD_exact_scalar_dec27.py](check_np_QO_direct_SD_exact_scalar_dec27.py)
+- [check_np_QO_direct_SD_analytic_numeric_dec27.py](check_np_QO_direct_SD_analytic_numeric_dec27.py)
+- [check_np_QO_direct_SD_constant_Ward_dec27.py](check_np_QO_direct_SD_constant_Ward_dec27.py)
+- [E16-2-variable-history-scalar-transfer-bypass-dec27-final.md](E16-2-variable-history-scalar-transfer-bypass-dec27-final.md)

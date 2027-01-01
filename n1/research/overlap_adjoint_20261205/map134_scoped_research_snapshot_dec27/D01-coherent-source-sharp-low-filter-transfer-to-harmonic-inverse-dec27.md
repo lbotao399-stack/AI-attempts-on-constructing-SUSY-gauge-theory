@@ -1,0 +1,47 @@
+# Sharp low-window transfer to orthogonal harmonic compressed inverse, with paid coherent-source error
+Signed 947_breaking_scope Dec27. New exact deterministic spectral bridge and ACTUAL source-weighted error for smooth held coherent means from previous native UV patch. Uses actual H=D†D, K=D^-1−I and common Q with true microscopic high gap, no assumption coarse overlap/Wilson form or bounded harmonic lift norm. Coarse compressed inverse moment and global fluctuation filter remain open.
+
+## 1. Exact high complement identities and spectral intertwining
+On original p0>0 K anti-Hermitian, chirality odd, commutes H; H K=D†−H (literal D normal half-overlap). Actual Q=(regular microscopic means, all retained rough/defect rows) coisometry, P=ker Q, P H P≥γ²≈c/h² by accepted genuine microscopic analysis, no thin physical h extrapolation. Embedded high G=P(PHP)^-1P. Harmonic L=Q†−G H Q†, J=L†L≥I, U=L J^-1/2 isometry, P_U=UU†, W=I−P_U orthogonal complement of harmonic range. Exact I=LQ+G H. No norm cap on L needed. Thus
+ W = W G H,   W K = W G H K = W G(D†−H).
+Energy projection H^.5 G H^.5 orthogonal gives ||G D†||≤γ^-1 and ||G H||≤γ^-1||D||, so
+           ||W K||=||K W||≤C γ^-1.
+For E=1_{0<|D|≤q}, H norm≤q² on E and ||H K E||≤q (squared λ⁴(λ^-2−1)≤q²), hence
+        ||W E||≤γ^-2 q²,     ||W E K||=||E K W||≤γ^-2 q.       (1)
+These are exact actual low projector energy-order gains, not general high-component P bound for arbitrary low spinor.
+
+Let A=iK selfadjoint (real chirality phases harmless), A_U=U† A U selfadjoint on observed harmonic coordinates. Define s_q=√(q^-2−1)≈1/q for q≤1/2. E splits into E_± with ±A≥s_q. Let F=1_{|A_U|≥s_q/2} coarse large-inverse band. Exact intertwining defect on low E:
+ A_U U† E−U† E A =− U† A W E,
+norm ≤ C γ^-3 q² by ||A W||≤Cγ^-1 and ||W E||≤γ^-2 q². Project to coarse small F⊥ and one sign E_±. Let B=F⊥ U† E_±, T=A_U|F⊥, A_±=A|E_±. Then T B−B A_±=C_def, ||T||≤s_q/2, ||A_±^-1||≤1/s_q. Exact norm solution identity B=T B A_±^-1−C_def A_±^-1 gives ||B||≤2||C_def||/s_q and ||B A_±||≤2||C_def||. Combine signs by triangle or orthogonality. Taking adjoint,
+         ||E A U F⊥||≤C γ^-3 q².                           (2)
+No derivative of discontinuous spectral projectors, no high inverse factors, dimension independent (just operator norms). Also
+ E A U−E U A_U=E W A U=E W(W A U),
+norm ≤C γ^-3 q². Therefore for ANY fine source f and harmonic coordinates z=U†f,
+ ||E K f|| ≤ ||A_U F z|| + C γ^-3 q² ||z|| + γ^-2 q ||W f||.   (3)
+Use f=Uz+Wf, (1) on last term, split F and complement, exact adjoint above; leading coefficient1, no arbitrary norm product. Stronger than additive direct K remainder O(h). Works Q including defects even if J large because U isometry. 
+
+Rescale actual coarse inverse K_c=h^-1 U† K U, source f_c=h² U† f, coarse cutoff q_c=h q=a_c δ. Then (3)
+ ||E K f|| ≤ h^-1 ||K_c 1_{|K_c|≥s_q/(2h)} f_c|| + C h q² ||f_c|| + C h² q ||W f||.
+s_q/(2h)≈1/(2 q_c). This is an exact sharp bare low-window transfer into SAME-HISTORY orthogonal harmonic compressed inverse. K_c not claimed native centered K_s or inverse of coarse Wilson; it is actual compression in U metric. A coarse bound E0||K_c high(a_c δ) f_c||²≤C a_c² would give leading fine a². Unlike prior generalized T comparison, no coarse H matrix or multiplier root needed; all inverse orientation direct. 
+
+## 2. Actual smooth coherent source pays complementary and intertwiner errors
+Construct global coherent source f_coh on original fine coordinates from previous weak-patch local held Maxwell mean q_B* (or smooth bounded Gaussian polar response M(q_B*)). Use fixed smooth physical spin profile (bounded derivatives) and deterministic partition of unity φ_p over proof patch centers with finite overlap, support well inside harmonic inner region, |∇φ|≤C/R, R=h^10≈x^.01. Each summand on its own actual literal no-flag weak patch G_p only (indicator constant over spatial support), in its held tree gauge:
+       f_p(x)= a² φ_p(x) c_profile(a x) q_B,p*(x)
+or polar M(q_B,p*(x)). Rotate color/spin frame back to original actual field at each site before summing (common actual covariant difference); no equality of overlapping patch gauges needed. AP signs via local lifts. Actual q_B* true held mean defined on G_p contained Eχ, original pressure+variance gave E0 1_G|q_B*(x)|²≤C log x, and harmonic sup gradient bound E0 1_G sup_inner |∇q_B*|²≤C R^-2 log x. Polar M globally bounded, Lipschitz in q at fixed C∞, same gradient bound. Actual local gauge links in that tree frame on G_p have log≤C R² t_N (literal no flags + root loop fill). Thus covariant lattice forward difference of f_p, including partition derivative and physical profile derivative, obeys pointwise product estimate in own gauge. Summing original expectation over all sites and fixed bounded patch overlap,
+ E0 Wener(f_coh) ≤ C a⁴ V log x [R^-2+R⁴ t_N²+a²].
+Also E0||f_coh||²≤C a⁴ V log x=C_d log x. Indicator G_p does not create extra spatial jump at patch boundary (fixed smooth φ taper supported inside region), and no derivative w.r.t gauge taken here. Outside bad patch omit only its coherent part; actual full raw fluctuation/rare remainder separate. Covariant links on a union of overlapping rotated summands handled by linearity before Cauchy finite overlap, no flat identification. Literal overlap energy upper ∥D v∥≤C√Wener(v) previously accepted fixed-cap proof, hence same bound for E||D f_coh||².
+
+From identity W=W G H and energy norm ||G H f||≤γ^-1||D f||,
+     E0 ||W f_coh||² ≤C h² E0 ||D f_coh||².
+Therefore last additive term in (3) squared on this coherent source is
+ C h^4 q² E||W f_coh||² ≤ C a² δ² h⁶ log x [R^-2+R⁴ t_N²+a²] = o(a²).
+Indeed R=h^10, h⁶/R²=h^-14, h⁶ R⁴ t_N²=x^(.006+.04−1+o) small. Middle additive term squared ≤C h⁶ q⁴ E||U† f_coh||²≤C h⁶ a⁴ δ⁴ log x=o(a²). This is a TRUE original p0 source-weighted low-filter transfer error with physical a² gain for coherent source, no probability times inverse product. Works on actual admitted high-gap roster event (previous microscopic proof), restrict event inside expectation, no extra factor. Leading term remains E0||K_c large-band f_c||² scaled h^-2.
+
+## 3. Exact observed mean/native row relation and remaining scale step
+For measured S_h=Q_h/√h on regular coordinates, previous sharp column sum (local L̃) yields unmetricized coherent cell coefficient a²h² q_B*(center), and native UV gauge mean bridge identified h²q_B* with true conditional mean of sampled level-h F_s/g_N (same history). If actual Q_h simple coordinate tree differs from composed measured ternary paths, on weak patch their transports differ O(h² t_N) via loop fill; same exact scaling h^-5/2 and per-cell source comparison o(a⁴) (no global inverse estimate). For exact measured S, pullback S†[h^-3/2 a_h² F_h/g_N] reproduces coherent fine gauge coefficient engineering a², using held mean at cell center and profile. For orthogonal harmonic U† source in (3), J_metric remains; sharp constant result applies L† f, U†=J^-1/2 L†. Need actual matching of K_c=h^-1 U†KU to native measured/auxiliary centered compressed K_s in correct J metric, or run new generalized hierarchy with actual source moment. Coarse H/overlap form NOT inferred; actual regular h-scale only.
+
+This proves a real transfer of coherent physical low-source across microscopic observation with paid error, removing need to bound direct high K remainder by h and multiply log losses. Does NOT bound the coarse compressed inverse weighted moment (still main Cobs) or apply to high-fluctuation source whose D-energy not small; global corrected covariance and native mean martingale previous separate. Actual rare complement source/inverse and full fixed physical scale transfer remain. No grade. Signed.
+
+
+### Independent 945scope audit, Dec27 22:37 UTC — ACCEPT narrow §§1–2
+Exact finite algebra verified. The harmonic projection identity is (I=LQ+GH), so (W=WGH) independently of (J)'s size. The positive energy projection (H^{1/2}GH^{1/2}) is orthogonal; using the normal polar of (D) gives the uniform bound on (GD^dagger). The inequalities for (WE) and (WEK) follow with powers (q^2,q) respectively. The coarse Sylvester equation on each sign band gives (BA_pm=T B-C_{m def}), hence (|BA_pm|le 2|C_{m def}|), without division by a smaller eigenvalue. The adjoint bound and compression comparison yield (3), with leading coefficient one before rescaling; putting (f_c=h^2U^dagger f) gives exactly the stated (h^{-1}K_c f_c). No derivative of a spectral step is taken. Coherent finite-overlap partition energy estimate uses actual rotated local gauge frames, taper and per-patch indicator constant spatially. Globally the original overlap obeys (|Dv|le Csqrt{W_{m ener}(v)}): writing (X=W_{m Wilson}-I+A) and (V=X|X|^{-1}), both ((X+I)v,(X^dagger+I)v) obey that bound, and (X^dagger X-I=X^dagger(X+I)-(X^dagger+I)). Thus ((|X|-I)v) obeys it by ((|X|+I)^{-1}) contraction, and (2D=I+V=X+I+V(I-|X|)). This verifies global energy upper even with admitted rough cells, independently of weak local frames (also prior signed adaptive derivative note §1). Error squares (h^6R^{-2}), (h^6R^4 t^2), (h^6a^2) times (log x) tend to zero at specified powers; (h^6q^4log x=o(a^2)). Binding actual held mean bounds, admitted high roster and finite-overlap smooth patch construction; no extension to full fluctuation source, rare complement or arbitrary Borel adaptive coordinate. Section 3 remains an explicitly unresolved coarse compressed inverse and J metric/native comparison, not a Cobs result. No score claim.

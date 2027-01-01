@@ -1,0 +1,37 @@
+# Uniform ℓ4 energy on actual growing microscopic high+stable complement
+Signed 947_breaking_scope Dec27. Removes hR0 loss in prior hard-site quotient (2) by using actual support/curvature and sparse Schur IMS, rather than ambient ℓ² gap. Uses original massless AP admitted fields, native rough-stable roster and fixed-cap curvature inequality, no new measure or regular Cobs bound. Conditional same small-cluster hard concentration and exact roster as prior. No grade.
+
+## 1. Actual good high space uniform Sobolev energy
+Exact original D01-microscopic-rough-Schur-sparse-IMS-rare-inclusion-dec27.md §§1–2: h≈x^.001, R≈x^.24, t=x^-1/2 S, original disjoint good-cell mean S and all rough site coordinates B. P0=ker(S,B) projector, H=D†D, H|P0≥c h^-2. Good cells selected so their large Kh halo contains no actual flag (plaquette chord>t); therefore every plaquette in any fixed finite stencil touching a nonzero u∈P0 is weak, |F_p|≤C t, including shifts in old operator form. All estimates pure chirality; S,B spin-blind. Retain global fixed-cap constants in operator lower spectral inequality, even though u supported only good sites.
+
+Use actual old fixed-cap wrong-sign quadratic inequality
+ (1−a0/2)W(u)≤−(1/2)<u,E_spin u>+(1/2)Bpot(u)+c0||E u||²+26||D u||²
+from D01-fixed-cap-sharp-curvature-kinetic-explicit-constants-dec27.md §1. Here E finite-stencil spin/odd commutators−a0 W−Bpot, global a0=3/120, c0≈.172, Wener=<u,Wu>. Local form bounds §§2–3 are sign-averaged finite paths. For u supported good, M=sign-average weighted plaquette squares ≤C t²||u||₂²; all plaquette multiplication in E_spin, [W,A] and their endpoint shift remainder sees only weak plaquettes, since either input endpoint is nonzero inside good halo or the term is zero. Thus leading spin expectation bounded Ct||u||₂² (operator at site has norm≤Ct), path N error ≤Ct N+CM, with original N≤(24+6ε)Wener+M/2. Odd/even norms exactly as prior with local fmax replaced by Ct in those terms; global −a0 W retained, so
+ ||E u||² ≤C M +2(a0√8+Ct)² Wener + C t² Wener
+by elementary Cauchy/Young separately on even/odd sectors (coefficients of √M uniformly bounded). For t→0, global W coefficient on right from E² tends 2 c0*8 a0²≈.00172, and spin-path W coefficient O(t); left 1−a0/2>.98. Absorb to obtain
+ Wener≤C||D u||²+C t||u||₂².
+High actual gap gives ||u||₂²≤C h²||D u||², h²t→0. Thus Wener≤C||D u||² uniformly. Scalar discrete Sobolev previously proved for compact spinors extends to periodic AP lattice with an extra C n^-2||u||₂² term by finite fixed partition/cutoff (cover torus by finitely many boxes of size n, χ derivatives O(1/n); apply infinite Z⁴ estimate to each χu scalar norm, actual covariant IMS, Minkowski in ℓ4; no boundary wrap). Hence ||u||4²≤C(Wener+n^-2||u||₂²)≤C||D u||². Actual high support, NOT arbitrary weak but unconstrained low physical mode. All constants independent h,R,n.
+
+## 2. Stable rough energy has uniform ℓ4 bound via local action and double commutator
+Original exact defect lift L=B†−G H B†, BL=I, S L=0, energy-orthogonal to P0, M=L† H L. From original h-scale resolvent, L kernel bounded C h² exp(−c d/h³) plus direct local B†; row and column absolute second moments ≤C h^{20} (4D lattice count exponent h^{3(4+2)} times h²). Coordinate restrictions B do not increase row sums. Original smooth sparse patch partition η_i on fine sites, Ση_i²=1, slope C/R, bounded overlap. Stable B_s consists of rough rows meeting no rare patch support. For w on B_s, η_i w=0 on every rare patch. Exact Schur IMS
+ Σ_i||D L η_i w||₂²=Σ_i <η_i w,Mη_i w>≤<w,Mw>+C m2 R^-2||w||₂²≤C<w,Mw>,
+by actual stable gap M|B_s≥c m2/R², m2≥1 and ≤poly h. Denote E=<w,Mw>.
+For each nonzero η_i w, v_i=L η_i w. Nonrare patch has actual action≤A0=.025 on enlarged support with fixed plaquette buffer. As earlier sparse IMS proof, choose compact cutoff χ_i equal1 near supp η_i with distance≫R to boundary of same enlarged patch, ψ_i=χ_i v_i. Exponential tail gives ||v_i−ψ_i||₂≤C poly(h,R)e^-cR/h³||η_i w||₂ uniformly, using Schur row/column kernel bound; no ambient count. Hence Σ_i||Dψ_i||₂²≤2Σ||D v_i||²+2Σ||v_i−ψ_i||²≤C E (since D contraction and Σ||η_i w||²=||w||²≤C R²/m2 E).
+The original Wilson action relation at fixed cap gives F2²≤8A0/(1−f*²/48)<.201, so F2<.448<.5. Earlier independently accepted explicit fixed-cap localized kinetic floor: any compact pure-chiral ψ with normalized residual 26||Dψ||²/||ψ||4² sufficiently small (e.g. <.29) has F2>.5 on its actual support buffer. Contrapositive gives uniform ||ψ_i||4²≤C||Dψ_i||₂² on each nonrare patch. Thus
+ Σ_i||v_i||4² ≤2Σ||ψ_i||4²+2Σ||v_i−ψ_i||₂² ≤ C E.
+All source/input decompositions here deterministic, no flags probability.
+
+Reconstruct actual v=Lw. Pointwise scalar partition also on input B rows at site coords. Exact kernel identity
+ (L−Σ_i η_i L η_i)_{xy}=L_{xy}(1−Σ_i η_i(x)η_i(y))=(1/2)L_{xy}Σ_i(η_i(x)−η_i(y))².
+Bound last ≤C min(1,d²/R²). L kernel second moment therefore ||error op||₂→₂≤C h^{20}/R² by Schur. Hence
+ ||v−Σ_i η_i v_i||4≤||error||₂≤C h^{20}/(R√m2) √E=o(√E)
+since h≈x^.001,R≈x^.24,m2≥1. Pointwise ||Σ_i η_i v_i||²≤Σ_i||v_i||² by Cauchy and Ση²=1; taking ℓ² of squared norms and Minkowski yields ||Σ η_i v_i||4²≤Σ||v_i||4²≤C E. Therefore
+ ||Lw||4≤C||D Lw||₂
+uniformly for all stable rough rows w. Same proof also works fixed h,R sufficiently large with errors bounded, no independent stochastic factor.
+
+## 3. Upgrade original hard-site quotient mod-hard estimate
+Actual held full space V={S=0,B_r outside C=0}; prior energy decomposition V=ℓ0 ⊕_H L_C domain, ℓ0=ker(S,B_r all rare observations). On ℓ0, split arbitrary u into good high u_g∈ker(S,B) and Lw_s with stable B_s coords; exact S=0, B L=I and D-energy orthogonality. §§1–2 give ||u||4≤||u_g||4+||Lw_s||4≤C||D u||₂ (sqrt2). Thus unlike ambient ℓ² gap estimate, uniform energy→ℓ4 on actual HIGH+STABLE complement, with growing native analysis h,R. On rare lift L_C, prior hard-site concentration (1) gives ||L_C w||4≤C(||D L_C w||₂+||R_I L_C w||4) for actual small-cluster strong-budget guard, all directions. For v=u+L_C w ∈V, energy-orth orth implies ||D u||,||D L_C w||≤||D v||. Triangle ||R_I L_C w||4≤||R_I v||4+||u||4. Therefore
+                     ||v||4≤C(||D v||₂+||R_I v||4)
+with C independent h,R,x. This is precisely previous literal (2) WITHOUT hR0 loss. If rare roster augmented by forced hard balls, ensure every patch meeting these balls marked rare and removed stable B_s as in previously accepted augmentation note; then remaining nonrare stable patches and good cells still satisfy all old estimates, so proof unchanged. No arbitrary removal of S outside paid forced groups.
+
+This closes the uniform mod-hard supplier for fixed finite local analytic perturbation and actual growing original sparse roster, conditional the same rare lift hard-concentration (1), source-paid roster and held constraints previously used. Consequently new D01-actual-separated-isolated-group-finite-coupling-chart-compactness-dec27.md fixed analytic coupling chart can use THIS uniform estimate without choosing fixed observation h,R0, for actual isolated-line groups. Still need actual compact local tests admitted by growing forced neighborhoods, full actual gauge-only saturated source chart/coverage, all unresolved local rank/exp/multi-line classes. This does NOT control regular Cobs or physical normalized raw currents; it is only complementary energy norm for rare coarea. No grade.

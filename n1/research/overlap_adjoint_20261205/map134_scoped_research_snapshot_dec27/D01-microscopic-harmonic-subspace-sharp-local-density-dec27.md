@@ -1,0 +1,26 @@
+# Sharp actual microscopic harmonic subspace local density on weak patches
+Signed 947_breaking_scope Dec27. New deterministic local density h^-4 (not crude h^-2 or exponential width loss) for orthogonal actual harmonic U range on original weak good central sites. Exact free alias proof and literal weak local comparison. This is microscopic, not physical-scale Weyl density or full Cobs.
+
+## 1. Exact free harmonic L0 row bound by alias convolution
+Take free actual half-overlap D0 on fixed AP torus, H0=D0†D0 scalar spin/color, H0(p) comparable |p|² for p in Brillouin [-π,π]^4, only continuum zero p=0, finite AP removes. Cell h^4 disjoint mean Q0=h^-2 sum (coisometry), h integer odd/divisor actual lattice. Harmonic lift L0=H0^-1 Q0† (Q0 H0^-1 Q0†)^-1. Coarse Bloch k in [-π,π]^4 (actual AP), fine aliases p_a=(k+2π a)/h reduced to Brillouin, h⁴ balanced a representatives. Let α_a(k)=∏_μ b_h(p_{a,μ}) times midpoint unit phases, b_h one normalized h-box finite geometric sum. Exact unitary Fourier row Q0 maps alias plane to coarse plane with coefficient α_a (fine/ coarse volume normalization h² cancels h^-2 sum), Σ_a |α_a|²=1. Therefore L0 alias coefficient
+ ℓ_a(k)=H0(p_a)^-1 conjugate α_a(k) / M(k), 
+ M(k)=Σ_a |α_a|² H0(p_a)^-1.
+Principal a=0 has |α_0|≥(2/π)^4 fixed and H0(p0)^-1≥c h²/|k|². Thus M(k)≥c h²/|k|² (k≠0 actual; limiting0 okay). For other aliases |α_a|≤C ∏(1+|a_μ|)^-1 using sin ratio (h|sin(p/2)|≥c|k+2πa| on representative); H0(p_a)^-1≤C h²/(1+|a|²) for a≠0. Hence
+ Σ_a |ℓ_a(k)| ≤ C[1+|k|² Σ_{a≠0} (1+|a|²)^-1 ∏(1+|a_μ|)^-1]≤C,
+uniform h,k. Last series absolutely finite: dyadic max norm m, choose one coordinate in [m,2m], its reciprocal sum O(1), other three ≤C(log(2m))³, factor m^-2, summable in dyadic m. This avoids a false ℓ1 log growth of box tails; extra inverse Laplace supplies it. Exact spin identity and fixed color finite factors.
+
+Then row ℓ² over all coarse cells j:
+ Σ_j |L0(x,j)|² = (1/V_c) Σ_k | h^-2 Σ_a ℓ_a(k)e^{ip_a x} |² ≤ C h^-4
+by coarse Parseval and V=h⁴ V_c. This is exact finite AP uniform row density upper for free MINIMUM-ENERGY harmonic lift, not just ordinary block mean. No interpolation of continuum Green. Free global ||L0||≤C and high inverse exp locality same previous smooth bump/high gap.
+
+## 2. Actual original weak good-patch local comparison
+Use accepted actual h-microscopic high roster, R=h^10 proof patch centered at site x, full interior/buffer regular good cells (binding actual guard), common held tree gauge all cell trees fixed. Actual local ~L constructed with literal auxiliary weak links cut to identity outside buffer and local Dirichlet P_Ω, same mean Q on entire complete-cell Ω. All regular columns with anchors distance≤cR from x use same local cut, actual global L vs local ~L operator difference exp(-cR/h³) from previous exact block localization. All free local L̃0 vs free global L0 on those columns similarly (same high local gap/complete cells). In admitted weak no-flag patch actual link log max≤C R² t_N; even larger χ plateau≤C g R^16S →0. Auxiliary cut ~H−H0 op≤C maxlink by literal sign resolvent fixed gap. Same local Q harmonic difference identity gives
+ ||~L−~L0||₂→₂ ≤ C h² maxlink
+because local high inverse norm h² and free lift op C. This is on all central columns simultaneously, so row ℓ² difference ≤same operator norm, no factor #columns. For h=x^.001,R=h^10, both h²R²t_N and h²gR^16S are o(h^-2) (h⁴ times maxlink→0). Thus near regular columns actual ∥row_x L∥₂ ≤C h^-2+exp tails. Columns centered outside patch (including rough identity rows; interior all regular) have deterministic exp-local row/column envelope ≤poly(h)exp(−c dist/h³) from exact actual L=Q†−G H Q† and bounded local Q support; sum their squares at x ≤poly(h,R)exp(−cR/h³)=o(h^-4), independent total lattice volume by shell sum. This yields actual
+       Σ_all observed columns |L(x,j)|² ≤C h^-4
+at every good central site with qualifying original weak halo. No claim rough sites or arbitrary deterministic all admitted global fields. For U=L J^-1/2, J≥I, pointwise row norm squared (LL†) comparison UU†≤LL†, so same bound
+       diag_x (U U†) ≤ C h^-4                             (1)
+(summed finite spin/color). Bounds uniform on explicit local chart, actual p0 irrelevant/deterministic. Unlike global physical thin-frame false gap, h here genuine original micro h-scale; no larger fixed physical coarse basis smoothness inferred.
+
+## 3. Immediate use and remaining derivative issue
+For local literal link tangent δD exp-local double endpoint, (1) bounds ||δD U||_HS²≤C h^-4 around a qualified regular site (allow finite shifted neighborhood, outside weak halo exponentially small). Also ||U†δD U||_HS≤C h^-4 by two local row factors (not squared; HS finite local kernel). Sum over all fine links in such weak patch: ∑||δD U||_HS²≤C (#links) h^-4; ∑||U†δD U||_HS²≤C (#links) h^-8. This is actual sharp micro source derivative density for orthogonal harmonic observation, no independent probability. Could exploit in derivative of D_c=(I+h^-1 U†K U)^-1: actual K derivative inverse factors canceled by D_c on both sides (nontrivial W K direct and δU end terms remain). Need derive true localized δU metric/horizontal bounds and propagate next generalized scale. Does NOT give physical low projector density at scale a, rough sites or native spin wave. No Cobs grade. Signed.

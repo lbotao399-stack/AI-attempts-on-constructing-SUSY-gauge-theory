@@ -1,0 +1,20 @@
+# Direct Gram-independent normalized hard-even derivative on local inverse-good patches
+Signed 947 scope Dec 28 UTC. Original p0, actual native Q=(BB†)^−1/2 B (or any numerical contraction on same fine space), literal physical a²/β trace current and exact hard-even Δ decomposition. Pays joint bad-Gram ∩ LOCAL inverse-good patch term, not entire inverse-bad complement. No grade.
+
+Let R_even= (a²/β) Σ_i J_μ D_i Δ_e ℓ_i, J_μ actual local hard kernel, D_i=∂_i D actual weak derivative carrying g, ℓ_i actual local high-Pf OU source direction with strict held chart and radial extension, Δ_e=T_m^e−T, m=aδ. As in wave-capped Gram note §3, deterministic local output support/weighted Schur gives for any bounded numerical selector χ_i (no differentiation)
+ ||Q Σ_i χ_i (a²/β) J_μ D_i Δ_e ℓ_i||²
+ ≤ C a⁴ β^-3 P Σ_i |χ_i|² ||W_i Δ_e W_i'||HS².            (1)
+Here W_i,W_i' actual positive diagonal exponential/local envelopes at active patch (include all hard paths, |W_i|≤poly local); finite total square overlap ΣW_i²≤P I and similarly primed, P=poly(R,S,μ^-1), with proof patch exponent chosen arbitrarily small as previous. This is norm of full grouped sum, not sum without overlap justification: each output site only weighted local active stencils, use Schur Cauchy to sum squared outputs, then middle Δ block norm. It holds even on a bad global Gram event because Q contraction; no pointwise terminal column coefficient used.
+
+Define χ_good to restrict to local inverse-good guard where at least ONE of ||W_i K||HS or ||K W_i'||HS≤B=x^b (absorbing harmless local envelope constants; T=I+K comparable). This is original same-field inverse guard (synthetic guard may be compared to actual by previous Woodbury). No derivative of selector. Let P_λ be genuine singular dyadic height shell [λ/2,λ], λ≤c<1, commute K by normality/chirality; ω_λ=m²/(λ²+m²), |Δ_e P_λ|≤C ω_λ |K P_λ| and the exact factorization through TWO K ends
+ W_i Δ_e P_λ W_i' = (W_i K P_λ) J_λ (P_λ K W_i'), ||J_λ||≤C ω_λ λ.
+Indeed K invertible on this shell, J_λ=K^-1 Δ_e K^-1 P_λ (normal functional calculus, includes even identity part). Hence
+ Σ_i χ_good²||W_i Δ_e P_λ W_i'||HS²
+ ≤P B² ω_λ² λ² Tr(A P_λ)≤P B² ω_λ² λ² Tr A
+pointwise, choosing either guarded end and using finite square overlap on other, A=K†K. Actual original microscopic E Tr A≤CV. Take L² norm of combined vector over all i and histories before Minkowski over λ. Sum λ ω_λ over dyadic shells≤C m, both sides geometric. s≤O(1) high rest has Δ_e op≤C m², finite local square overlap and trace V, negligible. Thus
+ E0 Σ_i χ_good²||W_i Δ_e W_i'||HS²≤P B² m² V.
+Plug (1), V=O(a^-4):
+ E0 ||Q R_even,local-good||² ≤ Cδ a² x^{-3+2b+κ+o},          (2)
+where κ arbitrarily small fixed deterministic patch polynomial exponent (choose proof patch small). For b<3/2 with margin, o(a²) at every fixed δ, uniformly with arbitrary GLOBAL Gram-bad indicator (drop by positivity). This exact source derivative local contribution does not require B wave, rank density, or observer row min. Normalized physical source retained. The original Q may depend on history; contraction pointwise, no independent covariance.
+
+Remaining LOCAL inverse-bad: same factorization would require weighted product of local inverse norms, repeated singular line not controlled by original paired distinct moments. Prior actual weighted inverse-bad tail gives E[1_bad||WT||²]≤poly R_loc^-2+a^b_act, but (1) naive Trace A bound on bad yields a⁴β^-3 V times polynomial loss only; physical target a² needs additional a². Compact outgoing-only trial action may give arbitrarily small positive action weight, not guaranteed b_act>2, and broad opposite partner requires both actual chiral co-visibility factors. Do NOT infer entire bad Gram paid from (2). Other genuinely outer-low inverse terms and raw physical leading low variation also separate. No grade. Independent audit requested exact local grouped square and shell factorization.
