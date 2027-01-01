@@ -1052,6 +1052,12 @@ INPUTS = (
     "ChargeLimit.AxialSchur.coefficient_limit",
     "ChargeLimit.Brascamp.Grid.Rates.bochner",
     "ChargeLimit.Brascamp.Grid.Rates.covariance",
+    "ChargeLimit.Brascamp.Mesh.Jet.riemann",
+    "ChargeLimit.Brascamp.Mesh.bend_to",
+    "ChargeLimit.Brascamp.Mesh.Strong.lower",
+    "ChargeLimit.Brascamp.Mesh.Lower.covariance_bound",
+    "ChargeLimit.Brascamp.Mesh.Lower.product",
+    "ChargeLimit.Brascamp.Mesh.Lower.poincare",
 )
 
 
