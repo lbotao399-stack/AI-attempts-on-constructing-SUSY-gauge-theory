@@ -173,6 +173,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Magnetic denominators](magnetic-denominators.md) compares the thermal and same-size magnetically twisted integrals up to $\exp(C_\gamma V-\gamma N)$ for $\gamma<\log 2$ in the thermal scalar units. It gives common analytic windows and the signed Wilson derivative before any trace identity. [Checks](test_np_magnetic_denominators.py) include the change of scalar and both seams.
 
+* [Two scale integrals for the Wilson insertion](trace-contrast.md) eliminate scalar contacts at the cutoff. The direct connected response gives $(2\pi^2/3)\log(4/3)$. For a separated tensor generating translations this fixes the trace coefficient on the magnetic difference without a prior trace rank assumption. [Finite controls](test_np_trace_contrast.py) check signs and scalar propagation.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
