@@ -1064,6 +1064,14 @@ INPUTS = (
     "ChargeLimit.Brascamp.Mesh.Lower.square",
     "ChargeLimit.Brascamp.Mesh.Lower.tail",
     "ChargeLimit.Brascamp.Mesh.Lower.excursion",
+    "ChargeLimit.BoxLaw.weighted_gap",
+    "ChargeLimit.BoxLaw.energy_second",
+    "ChargeLimit.BoxLaw.lower",
+    "ChargeLimit.BoxLaw.centered",
+    "ChargeLimit.BoxLaw.Region.mixed",
+    "ChargeLimit.BoxLaw.Region.square",
+    "ChargeLimit.BoxLaw.Region.excursion",
+    "ChargeLimit.BoxLaw.Region.tail",
 )
 
 

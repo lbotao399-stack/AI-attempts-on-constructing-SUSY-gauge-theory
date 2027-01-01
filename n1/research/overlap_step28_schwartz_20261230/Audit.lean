@@ -2498,6 +2498,14 @@ open ChargeLimit.Physical
 #check ChargeLimit.Brascamp.Mesh.Lower.square
 #check ChargeLimit.Brascamp.Mesh.Lower.tail
 #check ChargeLimit.Brascamp.Mesh.Lower.excursion
+#check ChargeLimit.BoxLaw.weighted_gap
+#check ChargeLimit.BoxLaw.energy_second
+#check ChargeLimit.BoxLaw.lower
+#check ChargeLimit.BoxLaw.centered
+#check ChargeLimit.BoxLaw.Region.mixed
+#check ChargeLimit.BoxLaw.Region.square
+#check ChargeLimit.BoxLaw.Region.excursion
+#check ChargeLimit.BoxLaw.Region.tail
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4979,6 +4987,14 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Brascamp.Mesh.Lower.square
 #print axioms ChargeLimit.Brascamp.Mesh.Lower.tail
 #print axioms ChargeLimit.Brascamp.Mesh.Lower.excursion
+#print axioms ChargeLimit.BoxLaw.weighted_gap
+#print axioms ChargeLimit.BoxLaw.energy_second
+#print axioms ChargeLimit.BoxLaw.lower
+#print axioms ChargeLimit.BoxLaw.centered
+#print axioms ChargeLimit.BoxLaw.Region.mixed
+#print axioms ChargeLimit.BoxLaw.Region.square
+#print axioms ChargeLimit.BoxLaw.Region.excursion
+#print axioms ChargeLimit.BoxLaw.Region.tail
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6111,5 +6127,16 @@ run_cmd do
   checkInput env `ChargeLimit.Brascamp.Mesh.Lower.square true
   checkInput env `ChargeLimit.Brascamp.Mesh.Lower.tail true
   checkInput env `ChargeLimit.Brascamp.Mesh.Lower.excursion true
+  checkInput env `ChargeLimit.BoxLaw.weighted_gap true
+  checkInput env `ChargeLimit.BoxLaw.energy_second true
+  checkInput env `ChargeLimit.BoxLaw.lower true
+  checkInput env `ChargeLimit.BoxLaw.centered true
+
+run_cmd do
+  let env ← getEnv
+  checkInput env `ChargeLimit.BoxLaw.Region.mixed true
+  checkInput env `ChargeLimit.BoxLaw.Region.square true
+  checkInput env `ChargeLimit.BoxLaw.Region.excursion true
+  checkInput env `ChargeLimit.BoxLaw.Region.tail true
 
 end ChargeLimitAudit
