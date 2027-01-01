@@ -10,7 +10,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [Adjoint overlap construction: supplements and reviews by milestone](#adjoint-overlap-construction-supplements-and-reviews-by-milestone) | 245 |
 | [Adjoint overlap construction: lemmas for the formal proof](#adjoint-overlap-construction-lemmas-for-the-formal-proof) | 107 |
 | [Mass gap: continuum theorem (H1)](#mass-gap-continuum-theorem-h1) | 95 |
-| [Mass gap: lattice input (U1)](#mass-gap-lattice-input-u1) | 642 |
+| [Mass gap: lattice input (U1)](#mass-gap-lattice-input-u1) | 643 |
 | [Wilson-Majorana route](#wilson-majorana-route) | 99 |
 | [Study of published constructions](#study-of-published-constructions) | 27 |
 | [Other](#other) | 123 |
@@ -505,6 +505,7 @@ Bounds for the lattice theory that would imply the gap.
 | [`lattice_gap_open_20261230`](lattice_gap_open_20261230) | 16 | What is still open below the lattice gap theorem |  |
 | [`lattice_gap_scalar_centering_20261230`](lattice_gap_scalar_centering_20261230) | 43 | The small-cell bilinear scalar at the original AP cutoff |  |
 | [`lattice_gap_statement_20261229`](lattice_gap_statement_20261229) | 44 | The lattice mass gap theorem as a Lean statement, and the nodes that would give it |  |
+| [`lattice_gap_ward_interpolation_20261230`](lattice_gap_ward_interpolation_20261230) | 26 | A common linear combination of S and T from relative Ward tests |  |
 | [`mass_gap_20261227`](mass_gap_20261227) | 15 | Xu's mass gap argument and our construction |  |
 | [`mass_gap_D01_actual_flagged_shell_cofactor_and_adaptive_core_20261230`](mass_gap_D01_actual_flagged_shell_cofactor_and_adaptive_core_20261230) | 13 | Actual flagged shell, mixed-spike and adaptive core cofactor audits |  |
 | [`mass_gap_actual_E10_passive_inverse_and_active_cubic_audits_20261229`](mass_gap_actual_E10_passive_inverse_and_active_cubic_audits_20261229) | 14 | Actual local E2 response, historical inverse and transported contact audits |  |
