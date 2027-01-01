@@ -43,5 +43,5 @@ mixed derivative with
 in the notation of [GLPrice](ChargeLimit/GLPrice.lean). No factor of
 the number of sites is absorbed into this equality. This theorem
 computes the determinant of a polynomial matrix with the given
-derivatives. An operator with a more general dependence on the
-amplitudes requires an identification of its actual derivatives.
+derivatives. [The full background calculation](BACKGROUND.md) proves the same
+derivative with the unexpanded Wilson and regulator matrices.

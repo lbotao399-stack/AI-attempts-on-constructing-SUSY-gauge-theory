@@ -1261,6 +1261,22 @@ INPUTS = (
     "ChargeLimit.VectorLoop.FiniteDet.weight",
     "ChargeLimit.VectorLoop.FiniteDet.finite",
     "ChargeLimit.VectorLoop.FiniteDet.trace_eq",
+    "ChargeLimit.VectorLoop.FiniteDet.nonlinear",
+    "ChargeLimit.VectorLoop.FiniteDet.Data2.inverse",
+    "ChargeLimit.VectorLoop.FiniteDet.project",
+    "ChargeLimit.VectorLoop.FiniteDet.Sampled.realize",
+    "ChargeLimit.VectorLoop.FiniteDet.gradient_dual",
+    "ChargeLimit.VectorLoop.FiniteDet.Realizes.inv",
+    "ChargeLimit.VectorLoop.FiniteDet.replacement",
+    "ChargeLimit.VectorLoop.FiniteDet.ghost_op",
+    "ChargeLimit.VectorLoop.FiniteDet.completion_op",
+    "ChargeLimit.VectorLoop.FiniteDet.faces_ok",
+    "ChargeLimit.VectorLoop.FiniteDet.ghost_ok",
+    "ChargeLimit.VectorLoop.FiniteDet.vector_ok",
+    "ChargeLimit.VectorLoop.FiniteDet.full_loop",
+    "ChargeLimit.VectorLoop.FiniteDet.same",
+    "ChargeLimit.VectorLoop.FiniteDet.nonzero",
+    "ChargeLimit.VectorLoop.FiniteDet.regular",
 )
 
 

@@ -2700,6 +2700,22 @@ open ChargeLimit.Physical
 #check ChargeLimit.VectorLoop.FiniteDet.weight
 #check ChargeLimit.VectorLoop.FiniteDet.finite
 #check ChargeLimit.VectorLoop.FiniteDet.trace_eq
+#check ChargeLimit.VectorLoop.FiniteDet.nonlinear
+#check ChargeLimit.VectorLoop.FiniteDet.Data2.inverse
+#check ChargeLimit.VectorLoop.FiniteDet.project
+#check ChargeLimit.VectorLoop.FiniteDet.Sampled.realize
+#check ChargeLimit.VectorLoop.FiniteDet.gradient_dual
+#check ChargeLimit.VectorLoop.FiniteDet.Realizes.inv
+#check ChargeLimit.VectorLoop.FiniteDet.replacement
+#check ChargeLimit.VectorLoop.FiniteDet.ghost_op
+#check ChargeLimit.VectorLoop.FiniteDet.completion_op
+#check ChargeLimit.VectorLoop.FiniteDet.faces_ok
+#check ChargeLimit.VectorLoop.FiniteDet.ghost_ok
+#check ChargeLimit.VectorLoop.FiniteDet.vector_ok
+#check ChargeLimit.VectorLoop.FiniteDet.full_loop
+#check ChargeLimit.VectorLoop.FiniteDet.same
+#check ChargeLimit.VectorLoop.FiniteDet.nonzero
+#check ChargeLimit.VectorLoop.FiniteDet.regular
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5383,6 +5399,22 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.VectorLoop.FiniteDet.weight
 #print axioms ChargeLimit.VectorLoop.FiniteDet.finite
 #print axioms ChargeLimit.VectorLoop.FiniteDet.trace_eq
+#print axioms ChargeLimit.VectorLoop.FiniteDet.nonlinear
+#print axioms ChargeLimit.VectorLoop.FiniteDet.Data2.inverse
+#print axioms ChargeLimit.VectorLoop.FiniteDet.project
+#print axioms ChargeLimit.VectorLoop.FiniteDet.Sampled.realize
+#print axioms ChargeLimit.VectorLoop.FiniteDet.gradient_dual
+#print axioms ChargeLimit.VectorLoop.FiniteDet.Realizes.inv
+#print axioms ChargeLimit.VectorLoop.FiniteDet.replacement
+#print axioms ChargeLimit.VectorLoop.FiniteDet.ghost_op
+#print axioms ChargeLimit.VectorLoop.FiniteDet.completion_op
+#print axioms ChargeLimit.VectorLoop.FiniteDet.faces_ok
+#print axioms ChargeLimit.VectorLoop.FiniteDet.ghost_ok
+#print axioms ChargeLimit.VectorLoop.FiniteDet.vector_ok
+#print axioms ChargeLimit.VectorLoop.FiniteDet.full_loop
+#print axioms ChargeLimit.VectorLoop.FiniteDet.same
+#print axioms ChargeLimit.VectorLoop.FiniteDet.nonzero
+#print axioms ChargeLimit.VectorLoop.FiniteDet.regular
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6718,5 +6750,24 @@ run_cmd do
   checkInput env `ChargeLimit.VectorLoop.FiniteDet.weight true
   checkInput env `ChargeLimit.VectorLoop.FiniteDet.finite true
   checkInput env `ChargeLimit.VectorLoop.FiniteDet.trace_eq true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.nonlinear true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.Data2.inverse true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.project true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.Sampled.realize true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.gradient_dual true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.Realizes.inv true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.replacement true
+
+run_cmd do
+  let env ← getEnv
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.ghost_op true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.completion_op true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.faces_ok true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.ghost_ok true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.vector_ok true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.full_loop true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.same true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.nonzero true
+  checkInput env `ChargeLimit.VectorLoop.FiniteDet.regular true
 
 end ChargeLimitAudit
