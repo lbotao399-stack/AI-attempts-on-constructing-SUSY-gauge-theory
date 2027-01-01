@@ -1,0 +1,4 @@
+# B1 packet71 — exact original unscaled Gaussian partition factor
+Native Lean4.32 strict trust0 EXIT0; both named roots standard3. Independent U13 exact source peer ACCEPT.
+ActualOldNativeHaarGaussianPartitionFactor432 55ffe9cd/log05526b37: true original j0 Pauli density, g=1/√y, actual sg=(g√(2π))³ j0, actual original unscaled Q=C⁻¹ positive covariance and card I=3n. Exact (g³j0)^n originalGaussianPartition944 C⁻¹ = sg^n sqrt(det C). Not the scaled comparison Gaussian unless its actual scale is unity. No altered physical normalization.
+Actual physical p70 exact determinant factor and counts are already strict; combined trans-only wrapper not promoted (first rewrite under let failed and retry silent). U13 signed same-tag literal p124 owns physical signed coefficient binding. Actual Haar measure change still in native replay. No score.

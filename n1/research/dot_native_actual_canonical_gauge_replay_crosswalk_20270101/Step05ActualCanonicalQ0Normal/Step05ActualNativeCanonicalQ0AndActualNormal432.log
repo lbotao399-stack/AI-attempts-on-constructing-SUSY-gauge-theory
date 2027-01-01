@@ -1,0 +1,6 @@
+Step05ActualNativeCanonicalQ0AndActualNormal432.lean:88:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.rawTopNativeCanonicalRectangleQ0AndActualA0Normal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
