@@ -84,7 +84,7 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Displaced pairs](displaced-pairs.md) and [two triples](two-triples.md) give a [four-point Ward relation](four-point-ward.md) between the two odd products and the even measurements, including when the square of the first target vanishes. It identifies the two exceptional zero tests on that branch under the physical hypotheses. [Finite checks](test_np_four_point.py) treat the signs, power choices and line units.
 
-* [Reflection of filled slabs](slab-moments.md) reduces [the separated volume law at every fixed order](one-pair-volume.md) to a single index-zero two-point reading at half the period under the physical comparison. The half-period limit and the local same-sign subtraction remain open. [Checks](test_np_slab.py) include a slow-mode example.
+* [Reflection of filled slabs](slab-moments.md) reduces [the separated volume law at every fixed order](one-pair-volume.md) to a single index-zero two-point reading at half the period under the physical comparison. The half-period limit follows below in Volume transport. The local same-sign subtraction remains open. [Checks](test_np_slab.py) include a slow-mode example.
 
 * [Vacuum sectors under a spin change](spin-sectors.md) bounds the limiting sector densities after every change of signs in the common comparison preparation. It transfers sectorwise local Ward identities and even chiral moments in AP vacuum units on the selected periods. [Finite checks](test_np_spin_sectors.py) include 1,024 sign changes.
 
@@ -101,6 +101,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 * [Four cut measurements](mass-cut-reading.md) count the length multiplicities by two shell matrices and at most one separated mass per cut. Only the shell blocks are rescaled to suppress the effect of divergent exact terms. [Rational code](mass_cuts.py) and [tests](test_np_mass_cuts.py) include complex readings and measurement error intervals.
 
 * [Separated regularity](separated-regularity.md) bounds the finite-period pair and every derivative uniformly off coincidence. [Volume transport](volume-transport.md) uses all four reflections to prove $J_k\to\xi^k$ and the subtracted homogeneous law under the cited field inputs. The value of $\xi$ and the raw contact $c/V$ are open. [Checks](test_np_transport_bound.py) cover the cancellations and the dimension dependence.
+
+* [Sixth weight](sixth-weight.md) constructs grade-18 and grade-20 first-instanton sources when $XC_4\ne0$ on the graded line. It excludes the positive-grade ghost-zero obstruction at every weight and gives a rank criterion for the whole two-ghost family, under the stated physical assumptions. [Checks](test_np_sixth_weight.py) cover the filtered primitives and the intersection criterion.
 
 ## The quantum supercharge
 
