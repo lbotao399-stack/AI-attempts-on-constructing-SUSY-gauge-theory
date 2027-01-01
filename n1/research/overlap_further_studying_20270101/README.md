@@ -212,6 +212,13 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
   keeps the unit coefficient. [Finite checks](test_np_flux_collapse.py)
   include partial clusters joining an exterior label.
 
+* [Plane tests](plane-tests.md) proves convergence of the
+  rescaled kernels with all derivatives, and the Ward identities
+  for arbitrary jets on a coordinate plane. The residual vector
+  test then needs only this restricted Ward identity.
+  [Checks](test_np_plane_tests.py) include the two spectral
+  inequalities and the Fourier cancellation.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
