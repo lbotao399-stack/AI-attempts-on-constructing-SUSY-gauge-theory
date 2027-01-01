@@ -366,3 +366,24 @@ Chronological append-only verbatim record of all inline PDF annotations and auth
 - **Verbatim user comment:**
   > this shoule be a Lemma and proved
 - **Resolution:** Promoted Equation `(2.17)` to **Lemma 2.5 (`Free overlap symbol`, `\label{lem:free-overlap}`)** in [`chapters/sec02.tex`](chapters/sec02.tex) followed immediately by a framed display-formula-led textbook `proof` block deriving $H(p)^2 = \bigl(k(p)^2 + \sum_{\mu=0}^3 \sin^2 p_\mu\bigr)\mathbf{1}_4 = \omega(p)^2\mathbf{1}_4$, canceling $-2v_\mu + v_\mu^2$ against $\sin^2 p_\mu = 2v_\mu - v_\mu^2$ ($v_\mu = 1 - \cos p_\mu \ge 0$) to obtain $\omega(p)^2 = 1 + \sum_{\mu\neq\nu} v_\mu v_\nu \ge 1$, and evaluating $\gamma_5\operatorname{sgn} H(p) = \gamma_5 H(p)\omega(p)^{-1}$.
+
+
+---
+
+## Round 10 — `2026-12-31 21:20 PST`
+
+**Location:** Section 2.2 (`The gluino on the lattice`, Proof of Proposition 2.7 `Locality`), Page 16
+
+### Comment 10.1 — Companion micro-PDF (`C04`) and chat explanation of exponential locality, Bernstein/binomial polynomial approximation, and Dunford–Taylor smoothness
+- **Selected excerpt:**
+  ```text
+  on 2.6, spec(H^2) \subset [1/2, 169] and sgn H = H(H^2)^{-1/2}. By Bernstein's
+  theorem for z^{-1/2} on [1/2, 169], there exist degree-k polynomials q_k and \rho \in (0, 1) such that,
+  since (H q_k(H^2))(x, y) = 0 whenever |x - y| > 2k + 1, ...
+  On the open set ||1 - U_p|| < 1/100 one still has H^2 > 1 - 30/50 = 2/5, so sgn H is ...
+  ```
+- **Verbatim user comment:**
+  > 这段给附加材料，我不懂。chat里讲解。
+- **Resolution:**
+  1. Explained the entire proof step-by-step in chat (nearest-neighbour hopping $(H q_k(H^2))(x,y)=0$ for $\lvert x-y\rvert > 2k+1$, the off-diagonal norm reduction $\lVert(\operatorname{sgn} H)(x,y)\rVert \le \lVert H\rVert\sup_{z\in[1/2,169]}\lvert z^{-1/2}-q_k(z)\rvert$, both the elementary binomial expansion at $M=256$ yielding $\rho_0=\frac{511}{512}$ in `Paper.step02` and Bernstein's Chebyshev ellipse theorem, why the spectral gap $H^2\ge\frac{1}{2}>0$ is essential, and why fixed Dunford–Taylor contours $\Gamma_\pm\subset\{\pm\operatorname{Re} z>0\}$ around $[\sqrt{2/5},13]$ and $[-13,-\sqrt{2/5}]$ prove $C^\infty$ smoothness in the gauge links $U$).
+  2. Fixed the `\norm[\big]` macro typo (`∥[∥]`) in Proposition 2.7's proof in [`chapters/sec02.tex`](chapters/sec02.tex), expanded the intermediate hopping/binomial/contour steps in situ, and created [`companions/04-exponential-locality-chebyshev-and-dunford-taylor.pdf`](companions/04-exponential-locality-chebyshev-and-dunford-taylor.pdf) (`Companion Note C04`) with bidirectional links and a Dunford–Taylor contour diagram.

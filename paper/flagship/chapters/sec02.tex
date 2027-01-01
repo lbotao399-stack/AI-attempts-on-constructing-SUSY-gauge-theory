@@ -347,12 +347,13 @@ There are constants $C_0,\kappa_0>0$, independent of $n$ and of the gauge field,
 with the periodic distance $\abs{x-y}$. $D$ is a smooth function of the links on the open set where $\norm{1-U_p}<\frac1{100}$ for all $p$.
 \end{proposition}
 \begin{proof}
-By Proposition~\ref{prop:gap}, $\operatorname{spec}(H^2)\subset[\frac12,169]$ and $\sgn H=H(H^2)^{-1/2}$. By Bernstein's theorem for $z^{-1/2}$ on $[\frac12,169]$, there exist degree-$k$ polynomials $q_k$ and $\rho\in(0,1)$ such that, since $(Hq_k(H^2))(x,y)=0$ whenever $\abs{x-y}>2k+1$,
+By Proposition~\ref{prop:gap}, $\operatorname{spec}(H^2)\subset[\frac12,169]$ and $\sgn H=H(H^2)^{-1/2}$. Because $H$ couples only nearest neighbours ($\abs{x-y}\le1$), any degree-$k$ polynomial $q_k$ satisfies $(Hq_k(H^2))(x,y)=0$ whenever $\abs{x-y}>2k+1$. Setting $z=256(1-u)$ maps $z\in[\frac12,169]$ into $u\in[0,\rho_0]$ with $\rho_0=\frac{511}{512}<1$; truncating the binomial series for $(1-u)^{-1/2}$ at degree $k$ (or using Chebyshev polynomials on $[\frac12,169]$ by Bernstein's theorem; \repo{paper/flagship/companions/04-exponential-locality-chebyshev-and-dunford-taylor.pdf}{Companion Note~C04}) provides degree-$k$ polynomials $q_k$ and $\rho\in(0,1)$ such that
 \begin{align*}
 \sup_{z\in[\frac12,169]}\abs{z^{-1/2}-q_k(z)}&\le C\rho^k,\\
-\norm{(\sgn H)(x,y)}&=\norm[\big]{\bigl(H((H^2)^{-1/2}-q_k(H^2))\bigr)(x,y)}\le13\,C\rho^k\qquad(\abs{x-y}>2k+1).
+\norm{(\sgn H)(x,y)}&=\bigl\lVert\bigl(H((H^2)^{-1/2}-q_k(H^2))\bigr)(x,y)\bigr\rVert\\
+&\le\norm{H}\sup_{z\in[\frac12,169]}\abs{z^{-1/2}-q_k(z)}\le13\,C\rho^k
 \end{align*}
-On the open set $\norm{1-U_p}<\frac1{100}$ one still has $H^2>1-\frac{30}{50}=\frac25$, so $\sgn H$ is given by a fixed Dunford--Taylor contour integral of $(z-H)^{-1}$ and depends smoothly on the links.
+for $\abs{x-y}>2k+1$; taking $k=\lfloor(\abs{x-y}-2)/2\rfloor$ yields \eqref{eq:lattice-locality}. On the open set $\norm{1-U_p}<\frac1{100}$ one still has $H^2>1-\frac{30}{50}=\frac25$, so $\operatorname{spec}(H)\subset[-13,-\sqrt{2/5}]\cup[\sqrt{2/5},13]$ stays separated from fixed contours $\Gamma_\pm\subset\{\pm\re z>0\}$ enclosing the two intervals, and the Dunford--Taylor integral $\sgn H=\frac1{2\pi\ii}\oint_{\Gamma_+}(z-H)^{-1}\dd z-\frac1{2\pi\ii}\oint_{\Gamma_-}(z-H)^{-1}\dd z$ depends smoothly on the links.
 \end{proof}
 
 The gap, the decay with explicit constants, namely $300\,(\frac{511}{512})^{\lfloor r/2\rfloor}$ at maximum distance $r$ for each matrix element, and the relation \eqref{eq:lattice-gw} are contained in the Lean theorem \lean{Paper/Step02.lean}{Paper.step02}. In physical units the range of $D$ is a fixed number of lattice spacings. It shrinks to zero in the continuum limit.

@@ -12,7 +12,7 @@ A statement without an entry is proved in the article itself.
 | Statement | Complete proof |
 |---|---|
 | Proposition 2.3 (The adjoint representation) | [`Paper.step01`](../formal/overlay/Paper/Step01.lean); [Companion Note C01](../paper/flagship/companions/01-antiperiodic-fourier-modes.pdf); [Companion Note C02](../paper/flagship/companions/02-ginsparg-wilson-cell-averaging.pdf); [Companion Note C03](../paper/flagship/companions/03-hermitian-wilson-hamiltonian-and-overlap-sign.pdf) |
-| Proposition 2.7 (Locality) | [`Paper.step02`](../formal/overlay/Paper/Step02.lean) |
+| Proposition 2.7 (Locality) | [Companion Note C04](../paper/flagship/companions/04-exponential-locality-chebyshev-and-dunford-taylor.pdf); [`Paper.step02`](../formal/overlay/Paper/Step02.lean) |
 | Proposition 2.9 (Axial identity) | [`Paper.step04`](../formal/overlay/Paper/Step04.lean) |
 | Lemma 2.11 | [`YM.CF.Index.Section.clutch_turn`](../formal/overlay/YM/CF/Index/Clutch.lean) |
 | Lemma 2.13 | [`Paper.step04`](../formal/overlay/Paper/Step04.lean) |

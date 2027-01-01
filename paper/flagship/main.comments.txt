@@ -323,3 +323,16 @@ this shoule be a Lemma and proved
 Status / Action Summary:
 Addressed: promoted Eq. (2.17) to Lemma 2.5 ("Free overlap symbol") in chapters/sec02.tex with a complete display-formula-led textbook proof deriving H(p)^2 = \omega(p)^2, \omega(p)^2 = 1 + \sum_{\mu != \nu}(1 - \cos p_\mu)(1 - \cos p_\nu) >= 1, and \gamma_5 \sgn H(p).
 ================================================================================
+
+
+================================================================================
+[2026-12-31 21:20 PST]
+File: paper/flagship/main.pdf
+Location: Section 2.2 ("The gluino on the lattice", Proof of Proposition 2.7 "Locality"), Page 16
+Selected Excerpt:
+By Proposition 2.6, spec(H^2) \subset [1/2, 169] and sgn H = H(H^2)^{-1/2}. By Bernstein's theorem for z^{-1/2} on [1/2, 169], ... On the open set ||1 - U_p|| < 1/100 one still has H^2 > 1 - 30/50 = 2/5, so sgn H is ...
+Verbatim User Comment:
+这段给附加材料，我不懂。chat里讲解。
+Status / Action Summary:
+Addressed: explained the entire exponential-locality and Dunford-Taylor smoothness proof step-by-step in chat, fixed the \norm[\big] delimiter typo in Proposition 2.7's proof in chapters/sec02.tex while adding the explicit binomial M=256 (\rho_0 = 511/512) and contour steps, and authored Companion Note C04 (companions/04-exponential-locality-chebyshev-and-dunford-taylor.pdf) with bidirectional links.
+================================================================================
