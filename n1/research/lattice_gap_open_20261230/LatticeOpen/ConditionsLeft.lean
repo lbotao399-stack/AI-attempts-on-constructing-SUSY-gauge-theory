@@ -49,7 +49,7 @@ elab "#conditions_left" : command => do
     else if let .defnInfo d := info then
       -- types and propositions are unfolded, other functions are not
       if ← liftTermElabM (forallTelescope info.type fun _ t => return t.isSort) then todo := todo ++ d.value.getUsedConstants
-  unless (← getConstInfo ``IndexRoot.TurnData.turn).type.getUsedConstants.contains ``IndexRoot.LateEach do throwError "unexpected type of turn"
+  unless (← getConstInfo ``IndexRoot.TurnData.turn).type.getUsedConstants.contains ``NullTwist.exteriorTest do throwError "unexpected type of turn"
   names := names.push ``IndexRoot.TurnData.turn
   for x in (names.map toString).qsort (· < ·) |>.toList.eraseDups do logInfo m!"left condition {x}"
 

@@ -51,9 +51,9 @@ one given quarter turn (`lQuarter`) tend to zero. The old leaf asked for some ch
 `ChargeTwo` must not use `charge_at`, `LatticeCharacter.previous` or anything that is derived from the character, such as the neutrality of the exact terms, the ring relation or the gap.
 The index theorem removes the leaf `ChargeTwo`. The index of the adjoint overlap operator is divisible by four on every link field in the support of the plaquette cutoff
 (`LatticeLinks.four`, #2815; the transport of the index, the comparison of two lattices and the refinement of the links by GPT-6.3 Astra, operator Guo Shaoyang, the four copies in `overlap_index_four_copies_20270101`).
-So the ordered words vanish exactly on each lattice, once their fields turn exactly. The roots `IndexRoot.final_of_…_index` ask for this in `turn : LateEach o.R0 D.G`: for each name by itself and each fourth root
-of unity, from some period and then from some spacing on, the quarter turn of the gluino letters (`lQuarter`, not a turn of the lattice axes) multiplies the lattice field of the part of the name with
-this charge by the same root. This is a condition on the choice of the fields, not one of the open leaves, and it is not proved: `ConditionsLeft.lean` lists it.
+So the ordered words vanish exactly on each lattice, once their fields turn exactly. The roots `IndexRoot.final_of_…_index` ask for a weaker form of this in `turn : NullTwist.exteriorTest o.R0 D.G` (#2820): for each
+name by itself and each fourth root of unity, from some period and then from some spacing on, the quarter turn of the gluino letters (`lQuarter`, not a turn of the lattice axes) multiplies the lattice field of the part
+of the name with this charge by the same root, up to an error whose value in the exterior algebra of the letters is zero on every link field. This is a condition on the choice of the fields, not one of the open leaves, and it is not proved: `ConditionsLeft.lean` lists it.
 Here we also use two weaker forms of `Weaker.lean`. They belong to the roots of #2558 and are sufficient conditions for the present estimates (`SelectedEstimates.pressure`). The older root theorems stay as they are.
 -/
 
@@ -388,7 +388,7 @@ elab "#open_leaves_left" : command => do
           let ok := if f == `chargeTwo then s.isAppOfArity ``LatticeCharacter.ChargeTwo 3 && t.getUsedConstants.contains ``LatticeDag.RingSplit.LatticeCharge else s == t
           unless ok do throwError "unexpected propositions for {new}.{f} and {old}.{was f}"
   -- the present roots are those of `LatticeCharacter` with `TurnOpen` or `TurnZero`, and nothing else differs.
-  -- `turn : LateEach o.R0 D.G`, a condition on the choice of the fields, stands where the leaf `chargeTwo : ChargeTwo P D.G (zeroWords o)` stood
+  -- `turn : NullTwist.exteriorTest o.R0 D.G`, a condition on the choice of the fields, stands where the leaf `chargeTwo : ChargeTwo P D.G (zeroWords o)` stood
   for (new, old, rest, before) in [
       (``IndexRoot.final_of_open_index, ``LatticeCharacter.final_of_open_character, ``IndexRoot.TurnOpen, ``LatticeCharacter.CharacterOpen),
       (``IndexRoot.final_of_massless_index, ``LatticeCharacter.final_of_massless_character, ``IndexRoot.TurnZero, ``LatticeCharacter.CharacterZero),
@@ -409,7 +409,7 @@ elab "#open_leaves_left" : command => do
           return t.bindingBody!
         for f in fields new do
           let (s, t) := (← fieldType new f, ← fieldType old (was f))
-          let ok := if f == `turn then s.isAppOfArity ``IndexRoot.LateEach 3 && t.isAppOfArity ``LatticeCharacter.ChargeTwo 3 else s == t
+          let ok := if f == `turn then s.isAppOfArity ``NullTwist.exteriorTest 3 && t.isAppOfArity ``LatticeCharacter.ChargeTwo 3 else s == t
           unless ok do throwError "unexpected propositions for {new}.{f} and {old}.{was f}"
   -- the leaves that were exchanged are used nowhere else in the present lists
   for s in [``PressureRatio.FiveAt, ``IndexRoot.TurnData, ``IndexRoot.TurnOpen, ``IndexRoot.TurnZero] do

@@ -68,6 +68,7 @@ INDEX = {  # the index theorem: divisible by four on every link field in the sup
     "IndexFour": HERE.parent / "overlap_index_four_copies_20270101",
     "LatticeLinks": HERE.parent / "overlap_lattice_links_20270101",
 }
+NULLTWIST = HERE.parent / "overlap_null_twist_20270101"  # upstream's: the condition `turn` asks for the values in the exterior algebra only
 FLAT = {  # upstream's packages with their modules beside the README: ordered bases of words, used by the ordered index
     "PairedWords": HERE.parent / "mass_gap_u05_paired_words_20261230",
     "TwistedVacuum": HERE.parent / "mass_gap_u05_twisted_vacuum_20261230",
@@ -125,6 +126,7 @@ def sources(gap):
         files.update((name + "." + p.stem, p) for p in where.glob("*.lean"))
     for name, where in INDEX.items():
         files.update((name + "." + p.stem, p) for p in (where / name).glob("*.lean"))
+    files.update(("NullTwist." + p.stem, p) for p in (NULLTWIST / "NullTwist").glob("*.lean"))
     files.update(("IndexRoot." + p.stem, p) for p in (INDEXROOT / "IndexRoot").glob("*.lean"))
     for module, *_, path in (x.split("\t") for x in (TRIAL / "TRIAL.tsv").read_text().splitlines()):
         files.setdefault(module, HERE.parents[2] / path)
@@ -152,7 +154,7 @@ def main():
     leaves = [x.split()[:2] for x in (HERE / "open.txt").read_text().splitlines() if x.strip()]
     conditions = [x.split("#")[0].split() for x in (HERE / "conditions.txt").read_text().splitlines() if x.strip()]
     got.ensure({x[0] for x in conditions} == {"prove", "scalar", "definition", "choice"}, "unknown kind in conditions.txt")
-    tops = {"LatticeGap", "LatticeDag", "LatticeOpen", "PhysicalSector", "MassLift", "OrderedMass", "PositiveMass", "SlopeSelection", "ChargeSquare", "FixedWords", "PeriodicTests", "MagneticVacuum", "FirstPeriod", "RealSlopes", "TrialShift", "VacuumShare", "PressureRatio", "SparseRunning", "ChargedWave", "MassScalar", "TraceSpin", "LatticeSymm", "AxialCurrent", "ChiralAlignment", "FrameRotations", "LatticeCharacter", "OrderedIndex", "IndexRoot", "FittedCoupling", *INDEX, *FLAT} | {q.name for p in PROOFS for q in p.iterdir() if q.is_dir()}
+    tops = {"LatticeGap", "LatticeDag", "LatticeOpen", "PhysicalSector", "MassLift", "OrderedMass", "PositiveMass", "SlopeSelection", "ChargeSquare", "FixedWords", "PeriodicTests", "MagneticVacuum", "FirstPeriod", "RealSlopes", "TrialShift", "VacuumShare", "PressureRatio", "SparseRunning", "ChargedWave", "MassScalar", "TraceSpin", "LatticeSymm", "AxialCurrent", "ChiralAlignment", "FrameRotations", "LatticeCharacter", "OrderedIndex", "NullTwist", "IndexRoot", "FittedCoupling", *INDEX, *FLAT} | {q.name for p in PROOFS for q in p.iterdir() if q.is_dir()}
     deps, todo = {}, list(ours)
     while todo:
         m = todo.pop()
