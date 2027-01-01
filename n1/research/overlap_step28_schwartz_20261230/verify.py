@@ -1175,6 +1175,13 @@ INPUTS = (
     "ChargeLimit.BoxLaw.Calibration.fit_limit",
     "ChargeLimit.BoxLaw.Calibration.shift",
     "ChargeLimit.BoxLaw.Calibration.fit_error",
+    "ChargeLimit.VectorLoop.diff_eq",
+    "ChargeLimit.VectorLoop.bare_eq",
+    "ChargeLimit.VectorLoop.ghost_rules",
+    "ChargeLimit.VectorLoop.completed_flat",
+    "ChargeLimit.VectorLoop.free_inverses",
+    "ChargeLimit.VectorLoop.good_vector",
+    "ChargeLimit.VectorLoop.works_completion",
 )
 
 

@@ -2614,6 +2614,13 @@ open ChargeLimit.Physical
 #check ChargeLimit.BoxLaw.Calibration.fit_limit
 #check ChargeLimit.BoxLaw.Calibration.shift
 #check ChargeLimit.BoxLaw.Calibration.fit_error
+#check ChargeLimit.VectorLoop.diff_eq
+#check ChargeLimit.VectorLoop.bare_eq
+#check ChargeLimit.VectorLoop.ghost_rules
+#check ChargeLimit.VectorLoop.completed_flat
+#check ChargeLimit.VectorLoop.free_inverses
+#check ChargeLimit.VectorLoop.good_vector
+#check ChargeLimit.VectorLoop.works_completion
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5211,6 +5218,13 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.BoxLaw.Calibration.fit_limit
 #print axioms ChargeLimit.BoxLaw.Calibration.shift
 #print axioms ChargeLimit.BoxLaw.Calibration.fit_error
+#print axioms ChargeLimit.VectorLoop.diff_eq
+#print axioms ChargeLimit.VectorLoop.bare_eq
+#print axioms ChargeLimit.VectorLoop.ghost_rules
+#print axioms ChargeLimit.VectorLoop.completed_flat
+#print axioms ChargeLimit.VectorLoop.free_inverses
+#print axioms ChargeLimit.VectorLoop.good_vector
+#print axioms ChargeLimit.VectorLoop.works_completion
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6460,5 +6474,12 @@ run_cmd do
   checkInput env `ChargeLimit.BoxLaw.Calibration.fit_limit true
   checkInput env `ChargeLimit.BoxLaw.Calibration.shift true
   checkInput env `ChargeLimit.BoxLaw.Calibration.fit_error true
+  checkInput env `ChargeLimit.VectorLoop.diff_eq true
+  checkInput env `ChargeLimit.VectorLoop.bare_eq true
+  checkInput env `ChargeLimit.VectorLoop.ghost_rules true
+  checkInput env `ChargeLimit.VectorLoop.completed_flat true
+  checkInput env `ChargeLimit.VectorLoop.free_inverses true
+  checkInput env `ChargeLimit.VectorLoop.good_vector true
+  checkInput env `ChargeLimit.VectorLoop.works_completion true
 
 end ChargeLimitAudit
