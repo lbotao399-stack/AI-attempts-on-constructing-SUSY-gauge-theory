@@ -128,6 +128,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
   The shifted system has limiting inverse norm at most $1/2$ under
   the stated physical hypotheses. It requires low exterior variations.
 
+* [The complete insertion](complete-insertion.md) gives the centered operator on the entire ket, with a mixed contact for every earlier test. This fixes the input to the three lists at the marked return, including coincident slots. [Exact matrix tests](test_np_complete_insertion.py) at three widths detect both missing contacts.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
