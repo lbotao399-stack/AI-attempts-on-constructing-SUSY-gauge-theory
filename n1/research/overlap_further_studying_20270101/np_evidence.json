@@ -119,6 +119,49 @@
         "weight-four.md": "3bef4f6a071e562a7cc6fedbac58879df08ed717397a33734e3a552b865e4703",
         "moved-support.md": "0a51af0f585288c5c1be5b6b49cce83b379e6818034bccd9f805b3e6cee4821f"
       }
+    },
+    {
+      "gate": "E1",
+      "result": "Nonzero physical weight-four square after full tuning and actual image subtraction. Value 3/4 in the moving detector divided by h^2, with fixed-unit conversion (2). Product source maps to -xi times this square.",
+      "proofs": {
+        "finite-step.md": "b878dd5fb416250bedc5dd0b62d1a0b3bdf90ec2fcbf93dd1b707e5ef6099c21",
+        "punctured-jets.md": "9877f77b03f577734d647790ccdbc8a270bef39f6e1ead82009250088ee02963",
+        "open-inverses.md": "1fcfb41124d38ac8cc07338c6253184270077c96c515832a042f60f094762b39",
+        "selected-lifts.md": "597f246c5fc9938416acf44eedb8ec8e2b715f46ad79d35bebd9199822ad11a5",
+        "matched-powers.md": "fde66fbc83de7967be65c4dd5fd907ac8b1d8c8e47970feef679237ecca761e9",
+        "dual-slots.md": "27715bd4b44a68a39c3f2d6454c73912747edea4446080ce0ba67d295ddc602c",
+        "physical-decoder.md": "1de503fb4bad8c8526994c269fccd61bc7bbb05d01d078367bfc364efeacca80",
+        "fourth-weight-lift.md": "870ce14ab8f0eec2fd4ca1c91eb155592942da5fa892ab690aeaf42f54223eaf",
+        "invariant-order.md": "fa4643e5c4d40d3b80acb621d297209547c66faab6e95528701d977e64aee832",
+        "one-chart.md": "6cbeba978891fd04a419688a66fc409f7d37345b1bb69f022e64dde866c2e00f",
+        "slot-transfer.md": "7623316ea7aea64f23f83a7caa5cb259423c52acad7ba81ea4e3784564240aab",
+        "separated.md": "7ca6b5df97a368629ae35c54006fe703bf3f73579e40b0bfc72a1655e4a47ac7",
+        "separated-square.md": "d612ee436e0cf709a4fe8d027e7cc0daf82612412b0a48da4967df8fc621157a",
+        "physical-test.md": "0cb1860b8b6e433a86d2048c4c5028e86fc139794e90f1fe1abb5a16feb52803",
+        "detector.md": "0ae9e083c3c3a671846bc711b9e0db5c5b31a56704534f1c214302e4b2fcfe67",
+        "current-size.md": "c78959f730b6331cef8b4d5194fc323ce3cdaa5cb4fa6d0b31ec2ab751d34d30",
+        "long-window.md": "7910d778826facdaf84182f6bf5952df40ddf14711c360194b3a24bf8cd686f5",
+        "two-scales.md": "560a336f2df1c7ba5529df1d531cf829632667422be1e0fcee592510381c37e7",
+        "first-physical-lift.md": "8c6183178bf37f96051082933809b5ecd939259a318ca27f6112cb4d2a5bc497",
+        "first-arrow.md": "15a782453a21b436cab8fa87126f978312d1c9e1c53407bb18975a6790cde64e",
+        "common-product.md": "f8e5da0dce6ce7cd90a865cd2d3679b28675406a85eb9836cf15e8228ec04102",
+        "descendant-products.md": "6773ba923223dd6bb9bd6b212f1ed7ac6d0d8f2568d0507703c4ced8e8503f4f",
+        "filtered-charge.md": "b2a22c6b95dc1739683aa566e542ec1ce0125b89c0d759bc5c737f9636eb5e41",
+        "moved-support.md": "0a51af0f585288c5c1be5b6b49cce83b379e6818034bccd9f805b3e6cee4821f"
+      }
+    },
+    {
+      "gate": "E2",
+      "result": "All three first drops affecting left weight through four have rank one, each -xi in the specified secondary source and target units. Unit and S survive, with S squared equal to xi.",
+      "proofs": {
+        "fourth-weight-lift.md": "870ce14ab8f0eec2fd4ca1c91eb155592942da5fa892ab690aeaf42f54223eaf",
+        "weight-four.md": "3bef4f6a071e562a7cc6fedbac58879df08ed717397a33734e3a552b865e4703",
+        "first-physical-lift.md": "8c6183178bf37f96051082933809b5ecd939259a318ca27f6112cb4d2a5bc497",
+        "two-scales.md": "560a336f2df1c7ba5529df1d531cf829632667422be1e0fcee592510381c37e7",
+        "common-product.md": "f8e5da0dce6ce7cd90a865cd2d3679b28675406a85eb9836cf15e8228ec04102",
+        "magnetic-transfer.md": "2b993bcbe49f08a2cbb9ab2d73b059f0d889e759645ed8ef8ddedeb159714f29",
+        "filtered-charge.md": "b2a22c6b95dc1739683aa566e542ec1ce0125b89c0d759bc5c737f9636eb5e41"
+      }
     }
   ]
 }

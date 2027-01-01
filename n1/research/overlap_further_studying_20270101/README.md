@@ -4,7 +4,7 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 ## Nonperturbative work
 
-[Physical target and fixed score](np_score.md) · [evidence](np_evidence.json) · [replay](np_score.py). The author assessment is **49/100**, A1–B2, C2, D1 and D2,
+[Physical target and fixed score](np_score.md) · [evidence](np_evidence.json) · [replay](np_score.py). The author assessment is **62/100**, A1–B2, C2 and D1–E2,
 pending independent review. The [domain theorem](common-domain.md)
 and [local brackets](physical-brackets.md) concern the selected
 physical trajectory. The [common product](common-product.md) and
@@ -12,9 +12,10 @@ physical trajectory. The [common product](common-product.md) and
 physical subtraction. [Magnetic transfer (9)](magnetic-transfer.md) identifies
 the positive separated square with the physical signed-sector integral. C1 remains open beyond the diagonal
 comparison through $N=16$. The [first lowering](first-physical-lift.md)
-has rank one. The two remaining ranks at $n=4$ and the
-dimension-fourteen product projection are open. Existing perturbative
-results below serve as inputs.
+and [two weight-four maps](fourth-weight-lift.md) have rank one.
+The dimension-fourteen projection uses [the top coefficient](physical-decoder.md)
+and the actual boundary quotient. The remaining steps are C1, F1,
+F2 and G. Existing perturbative results below serve as inputs.
 
 * [Microscopic action](ward-density.md) gives an odd variation of the weighted lattice source polynomial, the contact terms for any number of shells, and an interior first-order representative on each signed sector.
 * [Signed extraction](signed-charge.md) isolates the true single unit in the determinant formula and separates mixing and multiple gauge copies. In the reflected convention the three candidate arrows have nominal sector $-1$.
@@ -325,6 +326,8 @@ results below serve as inputs.
 * [Matched powers](matched-powers.md) treats the packing of separated columns and fixes their numerical representatives by translation of paired curvature powers. [The color tests](test_np_matched_powers.py) include the dependence of a partial trace on the number of probes.
 
 * [Dual probes](dual-slots.md) controls the physical projection, current measurements, symmetry change and free cancellation on invariant inputs. [Checks](test_np_dual_slots.py) test both basis changes and dual multiplicities.
+
+* [The physical decoder](physical-decoder.md) handles the top rows at arbitrary weight, including the lower admixtures in a translated singleton. [The low liftings](fourth-weight-lift.md) apply the two selection estimates and give all three source equations. [Tests](test_np_fourth_weight.py) check conversions, cutoffs and signs.
 
 ## The quantum supercharge
 
