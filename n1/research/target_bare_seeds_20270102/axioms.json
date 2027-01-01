@@ -1,0 +1,1249 @@
+{
+  "TargetBareSeeds.thick": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.thick_compact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.thick_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.thick_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.thick_room": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.torus_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.bounded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.close": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.one_position": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.moving": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.lower_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.small_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.quotient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.shrink": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.applyTests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.step_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.Term": [],
+  "TargetBareSeeds.action": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.actions": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.seed_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.at_seed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.bounded.zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.bounded.add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.close.refl": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.close.eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.close.symm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.close.trans": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.close.add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.close.bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.close.limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.close.sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.bounded.sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.Packet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.dataOf": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.body": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.prepend": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.expand": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.joinWords": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.body_append": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.body_data": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.prepend_join": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.expand_append": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.nested_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.prepend_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.join_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.positionBound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.neg_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.value_move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.value_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.same_field": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.neg_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.signed_code": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.lower_signed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.sumSlot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.Column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.Column.bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.simple": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.Column.congr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.Column.add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.Column.zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.Column.sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.embedded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.seed_kernel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.embedSeed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.embed_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.embed_bare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.embed_target": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.embed_site": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.embed_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.coded_column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.target_column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.reference_column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.defect_column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.piece": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.live": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.active": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.packed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.pieces_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.roster": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.singleton_flat": [
+    "propext"
+  ],
+  "TargetBareSeeds.packed_column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.reverseAxes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.reflected_piece": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.dualTerm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.dual_roster": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.paired": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.paired_first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.paired_second": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.Represents": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.representatives": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.terms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.duals": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.terms_valid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.duals_valid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.terms_dual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.Approved": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.Approved.append": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.forward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.backward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.defect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.singleDefect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.hold_defect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.expand_defect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.body_defect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.push_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.inside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.expansion_inside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.inside.origin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.inside.apart": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.inside.sep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.inside.half": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.inside.cube": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.move_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.move_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.bounded_back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.bounded_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.sum_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.vanish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.pull": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.seed_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.original_values": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.holds_mark": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.marked_forward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.marked_back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.joint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.price_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.no_new_probes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.raw_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.price_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.single_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.step_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.word_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.derivative_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.labels": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.depth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.copies": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.in_labels": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.in_depth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.in_copies": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.liftWord": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.lift_cons": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.lift_inside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.lift_member": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.share": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.share_cons": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.share_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.aggregate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.sum_scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.share_join": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.share_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.share_abs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.share_mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.sum_budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.total": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.enlarge_C": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.raise": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.transfer_many": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.raise_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.as_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.many_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.signedVector": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.vector_rule": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.reflected_vector": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.test_mirror_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.test_mirror": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.auxOps": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.conjugate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.starred": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.reflected_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.starred_unique": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.across": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.dual_lift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.sum_get": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.commute_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.kernel_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.erase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.erase_eval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.erase_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.erase_target": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.erase_bare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.erase_kernel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.erase_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.Obs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.bracket": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.filled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.filled_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.bracket_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.bracket_rectangle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.placed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.placed_lift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.batch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.finite_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.tolerance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.reflectBare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.erase_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.bare_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.erase_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.direct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.erase_close": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.Plain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.projectComparison": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.sumPast": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.seedGram": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.select_once": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.lift_append": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.lift_last": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.starred_cons": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.reversal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.comparison_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.gram_close": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.gram_event": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.comparison_up": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.reflected_seed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.embedded_adjoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.embedded_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.comparison_down": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.comparison_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.erase_event": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.restoreComparison": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.plain_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.plain_many": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.inside.disjoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.fromBare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.raise_bare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.raise_period": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.period_unique": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.changeReadings": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.viewBare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.view_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.view_period": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.restore_period": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.last": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.last_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.torus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.many_bare_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.auxiliary_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.transfer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.same_data": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.required": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.same_seed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.sources": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.equivalent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.one_inputs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBareSeeds.construction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
