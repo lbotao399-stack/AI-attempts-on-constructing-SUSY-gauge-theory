@@ -1,0 +1,36 @@
+ActualOldNativeDetTailHalfWordShell432.lean:12:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeDetWordDistanceNonneg432`:
+  [Fintype G]
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeDetTailHalfWordShell432.lean:18:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeDetWordShell432`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeDetTailHalfWordShell432.lean:49:39: warning: Variable name `hD` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldNativeDetTailHalfWordShell432.lean:49:47: warning: Variable name `hσ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeDetWordDistanceNonneg432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeDetWordShell432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeDetLeadingWordShell432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeDetTailHalfPriceFromIntegral432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeDetTailHalfShellFromIntegral432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
