@@ -1,0 +1,63 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T06:41:50+08:00
+Input commit 97208182f89268942b0d4f07f1f6a30cd1a4a043
+Formal assembly 42f7a7c53f36b457914ee117de7a1a465633b998
+1305 upstream sources and verified object files, all direct dependency lists checked
+38 new modules, 1 import and query file, two separate output directories
+127 theorems, 43 definitions and 3 abbreviations
+173 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 b241db0a9db168e1d9480277d9c8381e06e90ef6d515941c3f4b05a7cbf2b8fa
+67bb672b9707146677a1c027eff4fe48c29ab3cca68fcd75818cdca707aa34ab MODULES.sha256
+1057ae75fb00c2cc1d8681270dd3b7a772af8e69e32a4bb0e1e0176f145c78f4 declarations.tsv
+786d5df1b2623858f804069fc7df243d5ec1262a591d15e968f8b104f15a1299 upstream.tsv
+5d637f2437ad19882e3549b8bc8e4a9d1488b69b7f3bdbf3fec345246861a1fd outputs.sha256
+ef8961874ffa66767209d834f5caff27e0ab5c804b22206a99d4774580bebfd0 upstream-objects.sha256
+ba49af60f355bce4ee36c539f8dcc550463efa7ae2a67f20c80011a078aa9e7c axioms.json
+9290c1395e380e584d875be394793272241c1b447c449d3a125a49e53527c258 verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetGenerationWords/Parity 2027-01-02T06:41:55+08:00
+ok TargetGenerationWords/Slots 2027-01-02T06:41:58+08:00
+ok TargetGenerationWords/Through 2027-01-02T06:42:01+08:00
+ok TargetGenerationWords/Cycle 2027-01-02T06:42:04+08:00
+ok TargetGenerationWords/Half 2027-01-02T06:42:07+08:00
+ok TargetGenerationWords/Involution 2027-01-02T06:42:10+08:00
+ok TargetGenerationWords/Gram 2027-01-02T06:42:13+08:00
+ok TargetGenerationWords/Future 2027-01-02T06:42:16+08:00
+ok TargetGenerationWords/Vacuum 2027-01-02T06:42:19+08:00
+ok TargetGenerationWords/Error 2027-01-02T06:42:22+08:00
+ok TargetGenerationWords/Translation 2027-01-02T06:42:25+08:00
+ok TargetGenerationWords/Placement 2027-01-02T06:42:28+08:00
+ok TargetGenerationWords/Local 2027-01-02T06:42:31+08:00
+ok TargetGenerationWords/Pullback 2027-01-02T06:42:34+08:00
+ok TargetGenerationWords/Contexts 2027-01-02T06:42:37+08:00
+ok TargetGenerationWords/Approximation 2027-01-02T06:42:40+08:00
+ok TargetGenerationWords/Closed 2027-01-02T06:42:43+08:00
+ok TargetGenerationWords/Neighbourhood 2027-01-02T06:42:46+08:00
+ok TargetGenerationWords/Product 2027-01-02T06:42:49+08:00
+ok TargetGenerationWords/Descent 2027-01-02T06:42:52+08:00
+ok TargetGenerationWords/Rate 2027-01-02T06:42:55+08:00
+ok TargetGenerationWords/Derivatives 2027-01-02T06:42:58+08:00
+ok TargetGenerationWords/Spanning 2027-01-02T06:43:01+08:00
+ok TargetGenerationWords/Witnesses 2027-01-02T06:43:05+08:00
+ok TargetGenerationWords/Rows 2027-01-02T06:43:08+08:00
+ok TargetGenerationWords/RowSlot 2027-01-02T06:43:11+08:00
+ok TargetGenerationWords/RowClass 2027-01-02T06:43:14+08:00
+ok TargetGenerationWords/Primitive 2027-01-02T06:43:17+08:00
+ok TargetGenerationWords/Roster 2027-01-02T06:43:20+08:00
+ok TargetGenerationWords/Generation 2027-01-02T06:43:23+08:00
+ok TargetGenerationWords/Projected 2027-01-02T06:43:27+08:00
+ok TargetGenerationWords/Nested 2027-01-02T06:43:30+08:00
+ok TargetGenerationWords/Raw 2027-01-02T06:43:38+08:00
+ok TargetGenerationWords/Finite 2027-01-02T06:43:41+08:00
+ok TargetGenerationWords/Observed 2027-01-02T06:43:45+08:00
+ok TargetGenerationWords/ErrorRows 2027-01-02T06:43:48+08:00
+ok TargetGenerationWords/Replace 2027-01-02T06:43:52+08:00
+ok TargetGenerationWords/Root 2027-01-02T06:43:56+08:00
+ok CheckGenerationWords 2027-01-02T06:43:59+08:00
+byte-exact
+Cold verification finished 2027-01-02T06:44:00+08:00
+Independent process, leanchecker -v --fresh CheckGenerationWords
+replaying CheckGenerationWords with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 21:52.96
+Maximum resident set size (kbytes): 8849232
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T07:03:39+08:00
