@@ -1,6 +1,6 @@
 # A compact Laplace theorem with the leading Gaussian factor
 
-[Construction](CONSTRUCTION.md) · [Local Haar coordinates](LOCALHAAR.md) · [Uniform logarithmic estimate](VOLUME.md) · [Verification](VERIFY.md)
+[Construction](CONSTRUCTION.md) · [Actual coarse densities](FLUCTUATION.md) · [Local Haar coordinates](LOCALHAAR.md) · [Uniform logarithmic estimate](VOLUME.md) · [Verification](VERIFY.md)
 
 Let $G=\mathrm{SU}(2)^E$ for a finite set $E$, $d=3|E|$, $\Phi$ the
 ordered link chart and $\mu$ the normalized product Haar law. Suppose

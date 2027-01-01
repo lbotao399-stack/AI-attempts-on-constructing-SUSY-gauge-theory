@@ -858,6 +858,17 @@ INPUTS = (
     "ChargeLimit.Asymptotic.gaussianMass",
     "ChargeLimit.Asymptotic.damped",
     "ChargeLimit.Asymptotic.prefactor",
+    "ChargeLimit.Fluctuation.center",
+    "ChargeLimit.Fluctuation.energy",
+    "ChargeLimit.Fluctuation.amplitude",
+    "ChargeLimit.Fluctuation.coefficient",
+    "ChargeLimit.Fluctuation.scaled",
+    "ChargeLimit.Fluctuation.correction",
+    "ChargeLimit.Fluctuation.pf",
+    "ChargeLimit.Fluctuation.marked",
+    "ChargeLimit.Fluctuation.signedCorrection",
+    "ChargeLimit.Fluctuation.integrated",
+    "ChargeLimit.Fluctuation.massless",
 )
 
 

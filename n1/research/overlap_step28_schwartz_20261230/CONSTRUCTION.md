@@ -105,6 +105,8 @@ per free link relative to the maximum.
 coordinate density positive at zero and common to every center.
 [The compact Laplace theorem](GAUSSIAN.md) retains the Gaussian
 prefactor for every continuous amplitude at fixed period.
+[The fixed-boundary correction](FLUCTUATION.md) identifies the
+coefficient of `1/β` for both the gauge and massless marginal costs.
 [Uniform classical comparison](COLD.md) bounds the total error
 between integrated log cost and global minimum by `O(N⁴/β)`.
 [A varying-period Schur limit](JOINT.md) allows changing velocities

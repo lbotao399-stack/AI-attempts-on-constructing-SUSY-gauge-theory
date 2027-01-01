@@ -2132,6 +2132,20 @@ open ChargeLimit.Physical
 #check ChargeLimit.Asymptotic.Window.full
 #check ChargeLimit.Asymptotic.Window.laplace
 #check ChargeLimit.Asymptotic.prefactor
+#check ChargeLimit.Fluctuation.identify
+#check ChargeLimit.Fluctuation.intrinsic
+#check ChargeLimit.Fluctuation.smooth
+#check ChargeLimit.Fluctuation.phase
+#check ChargeLimit.Fluctuation.coefficient_pos
+#check ChargeLimit.Fluctuation.asymptotic
+#check ChargeLimit.Fluctuation.unscaled
+#check ChargeLimit.Fluctuation.difference
+#check ChargeLimit.Fluctuation.first_order
+#check ChargeLimit.Fluctuation.integrated
+#check ChargeLimit.Fluctuation.near
+#check ChargeLimit.Fluctuation.separation
+#check ChargeLimit.Fluctuation.signed
+#check ChargeLimit.Fluctuation.massless
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4247,6 +4261,20 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Asymptotic.Window.full
 #print axioms ChargeLimit.Asymptotic.Window.laplace
 #print axioms ChargeLimit.Asymptotic.prefactor
+#print axioms ChargeLimit.Fluctuation.identify
+#print axioms ChargeLimit.Fluctuation.intrinsic
+#print axioms ChargeLimit.Fluctuation.smooth
+#print axioms ChargeLimit.Fluctuation.phase
+#print axioms ChargeLimit.Fluctuation.coefficient_pos
+#print axioms ChargeLimit.Fluctuation.asymptotic
+#print axioms ChargeLimit.Fluctuation.unscaled
+#print axioms ChargeLimit.Fluctuation.difference
+#print axioms ChargeLimit.Fluctuation.first_order
+#print axioms ChargeLimit.Fluctuation.integrated
+#print axioms ChargeLimit.Fluctuation.near
+#print axioms ChargeLimit.Fluctuation.separation
+#print axioms ChargeLimit.Fluctuation.signed
+#print axioms ChargeLimit.Fluctuation.massless
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5151,5 +5179,19 @@ run_cmd do
   checkInput env `ChargeLimit.Asymptotic.gaussianMass true
   checkInput env `ChargeLimit.Asymptotic.damped true
   checkInput env `ChargeLimit.Asymptotic.prefactor true
+  checkInput env `ChargeLimit.Fluctuation.center true
+  checkInput env `ChargeLimit.Fluctuation.energy true
+  checkInput env `ChargeLimit.Fluctuation.amplitude true
+  checkInput env `ChargeLimit.Fluctuation.coefficient true
+  checkInput env `ChargeLimit.Fluctuation.scaled true
+  checkInput env `ChargeLimit.Fluctuation.correction true
+  checkInput env `ChargeLimit.Fluctuation.pf true
+
+run_cmd do
+  let env ← getEnv
+  checkInput env `ChargeLimit.Fluctuation.marked true
+  checkInput env `ChargeLimit.Fluctuation.signedCorrection true
+  checkInput env `ChargeLimit.Fluctuation.integrated true
+  checkInput env `ChargeLimit.Fluctuation.massless true
 
 end ChargeLimitAudit
