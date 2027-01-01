@@ -2173,6 +2173,12 @@ open ChargeLimit.Physical
 #check ChargeLimit.Fluctuation.loop_explicit
 #check ChargeLimit.Fluctuation.formula
 #check ChargeLimit.Fluctuation.explicit_rays
+#check ChargeLimit.Fluctuation.cutoff_limit
+#check ChargeLimit.Fluctuation.intrinsic_shift
+#check ChargeLimit.Fluctuation.split_response
+#check ChargeLimit.Fluctuation.shell_response
+#check ChargeLimit.Fluctuation.shell_rays
+#check ChargeLimit.Fluctuation.compare_cutoffs
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4329,6 +4335,12 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Fluctuation.loop_explicit
 #print axioms ChargeLimit.Fluctuation.formula
 #print axioms ChargeLimit.Fluctuation.explicit_rays
+#print axioms ChargeLimit.Fluctuation.cutoff_limit
+#print axioms ChargeLimit.Fluctuation.intrinsic_shift
+#print axioms ChargeLimit.Fluctuation.split_response
+#print axioms ChargeLimit.Fluctuation.shell_response
+#print axioms ChargeLimit.Fluctuation.shell_rays
+#print axioms ChargeLimit.Fluctuation.compare_cutoffs
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5279,5 +5291,11 @@ run_cmd do
   checkInput env `ChargeLimit.Fluctuation.response true
   checkInput env `ChargeLimit.Fluctuation.formula true
   checkInput env `ChargeLimit.Fluctuation.explicit_rays true
+  checkInput env `ChargeLimit.Fluctuation.shell true
+  checkInput env `ChargeLimit.Fluctuation.localShift true
+  checkInput env `ChargeLimit.Fluctuation.intrinsic_shift true
+  checkInput env `ChargeLimit.Fluctuation.split_response true
+  checkInput env `ChargeLimit.Fluctuation.shell_response true
+  checkInput env `ChargeLimit.Fluctuation.compare_cutoffs true
 
 end ChargeLimitAudit

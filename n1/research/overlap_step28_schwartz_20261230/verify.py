@@ -901,6 +901,12 @@ INPUTS = (
     "ChargeLimit.Fluctuation.response",
     "ChargeLimit.Fluctuation.formula",
     "ChargeLimit.Fluctuation.explicit_rays",
+    "ChargeLimit.Fluctuation.shell",
+    "ChargeLimit.Fluctuation.localShift",
+    "ChargeLimit.Fluctuation.intrinsic_shift",
+    "ChargeLimit.Fluctuation.split_response",
+    "ChargeLimit.Fluctuation.shell_response",
+    "ChargeLimit.Fluctuation.compare_cutoffs",
 )
 
 

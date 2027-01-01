@@ -190,6 +190,7 @@ import ChargeLimit.GaussLoops
 import ChargeLimit.JetExpansion
 import ChargeLimit.JetBoth
 import ChargeLimit.TraceFormula
+import ChargeLimit.TraceComparison
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/
