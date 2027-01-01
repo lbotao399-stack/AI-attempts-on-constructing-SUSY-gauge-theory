@@ -830,6 +830,9 @@ INPUTS = (
     "ChargeLimit.Chart.Coordinates.Control.Zone.charge",
     "ChargeLimit.Gibbs.classical_bound",
     "ChargeLimit.Gibbs.classical_limit",
+    "ChargeLimit.Chart.Bounds.Modulus",
+    "ChargeLimit.Chart.Bounds.amplitude",
+    "ChargeLimit.Chart.Bounds.cubic",
 )
 
 

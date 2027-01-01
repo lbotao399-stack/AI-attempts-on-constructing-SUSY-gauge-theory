@@ -2089,6 +2089,18 @@ open ChargeLimit.Physical
 #check ChargeLimit.Chart.Coordinates.Control.Zone.profile_change
 #check ChargeLimit.Gibbs.classical_bound
 #check ChargeLimit.Gibbs.classical_limit
+#check ChargeLimit.Chart.Bounds.modulus
+#check ChargeLimit.Chart.Bounds.Modulus.diagonal
+#check ChargeLimit.Chart.Bounds.Modulus.expand
+#check ChargeLimit.Chart.Bounds.Modulus.opt_bound
+#check ChargeLimit.Chart.Bounds.Modulus.size
+#check ChargeLimit.Chart.Bounds.Modulus.pinch
+#check ChargeLimit.Chart.Bounds.Modulus.response_size
+#check ChargeLimit.Chart.Bounds.Modulus.hessian_bound
+#check ChargeLimit.Chart.Bounds.Modulus.stable
+#check ChargeLimit.Chart.Bounds.Modulus.displacement
+#check ChargeLimit.Chart.Bounds.Modulus.differential
+#check ChargeLimit.Chart.Bounds.cubic
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4161,6 +4173,18 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Chart.Coordinates.Control.Zone.profile_change
 #print axioms ChargeLimit.Gibbs.classical_bound
 #print axioms ChargeLimit.Gibbs.classical_limit
+#print axioms ChargeLimit.Chart.Bounds.modulus
+#print axioms ChargeLimit.Chart.Bounds.Modulus.diagonal
+#print axioms ChargeLimit.Chart.Bounds.Modulus.expand
+#print axioms ChargeLimit.Chart.Bounds.Modulus.opt_bound
+#print axioms ChargeLimit.Chart.Bounds.Modulus.size
+#print axioms ChargeLimit.Chart.Bounds.Modulus.pinch
+#print axioms ChargeLimit.Chart.Bounds.Modulus.response_size
+#print axioms ChargeLimit.Chart.Bounds.Modulus.hessian_bound
+#print axioms ChargeLimit.Chart.Bounds.Modulus.stable
+#print axioms ChargeLimit.Chart.Bounds.Modulus.displacement
+#print axioms ChargeLimit.Chart.Bounds.Modulus.differential
+#print axioms ChargeLimit.Chart.Bounds.cubic
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5037,5 +5061,8 @@ run_cmd do
   checkInput env `ChargeLimit.Chart.Coordinates.Control.Zone.charge true
   checkInput env `ChargeLimit.Gibbs.classical_bound true
   checkInput env `ChargeLimit.Gibbs.classical_limit true
+  checkInput env `ChargeLimit.Chart.Bounds.Modulus true
+  checkInput env `ChargeLimit.Chart.Bounds.amplitude true
+  checkInput env `ChargeLimit.Chart.Bounds.cubic true
 
 end ChargeLimitAudit

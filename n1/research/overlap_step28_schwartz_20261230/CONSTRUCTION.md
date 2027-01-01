@@ -91,6 +91,8 @@ stationary section at zero equals the independent tree optimizer.
 case and smooth with the cutoff. The Hessian has exponential row
 tails and its cold value agrees with the integrated vacuum coefficient
 after the Taylor factor of one half.
+[The quantitative Schur expansion](CUBIC.md) controls the value,
+section, response and reduced Hessian on a uniform supremum ball.
 [A global fiber gap](GLOBALGAP.md) identifies every extremizer after
 tree reduction and bounds the actual weight by Gaussian decay for
 small **total** squared chord of the coarse field, uniformly in period.

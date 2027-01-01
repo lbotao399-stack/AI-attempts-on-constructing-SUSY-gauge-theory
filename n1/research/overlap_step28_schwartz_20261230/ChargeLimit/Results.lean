@@ -180,6 +180,7 @@ import ChargeLimit.StationLocal
 import ChargeLimit.CoordinateTheorem
 import ChargeLimit.GibbsConcentration
 import ChargeLimit.ColdLimit
+import ChargeLimit.CubicTheorem
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/
