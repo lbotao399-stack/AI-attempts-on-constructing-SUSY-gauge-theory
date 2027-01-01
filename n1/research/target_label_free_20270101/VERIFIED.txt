@@ -1,0 +1,65 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-01T17:44:18+08:00
+Source base 75a7d9687b39d5b1a1c87ec65411cc70f4350875
+One-list statement tree 4fec4146cc4a385c7ce7b3372f98642fab95ab4f
+292 upstream source pins, 292 verified object files
+40 new modules, 1 import and query file, two separate output directories
+141 public theorems, 83 public definitions, 9 abbreviations
+233 queries, 7 without axioms, 226 with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 febc01a255d88ba09915dab75db8758c1417055125e650f4b30c190a6975ef8b
+81c4a2ec57faa11bf8a87c7923c25abcf3fecb70d3bfcc7ca6903f2a010c1660 MODULES.sha256
+a6ded48d7a44cae1ee7ffb25ecbe8ae12dfb99c47a163408f9a80952f2e71055 declarations.tsv
+51e571eaed954284564b727bfae69f532a5f71bca5cc7c605081d57768abaf32 upstream.tsv
+f490c4838979cb7bedd5871f412577463f6412f293f6a958397459061b709f6c outputs.sha256
+459f5af12919804baf25fab6044e7aa6a0956fd8934fed6c6619d6f67c378da3 upstream-objects.sha256
+625a450ce041fff2bb823b69f37de7272bf2a3d81dfd40de943a1a9eedfd128e axioms.json
+4bfe30bd93f1e7450fbd2b0fb15c5de3380b134e4be734502b0d9b712154e36c verify.py
+Source rebuild from empty local output, upstream reused
+ok TargetFree/Planes 2027-01-01T17:44:22+08:00
+ok TargetFree/Compound 2027-01-01T17:44:25+08:00
+ok TargetFree/Reflection 2027-01-01T17:44:28+08:00
+ok TargetFree/Green 2027-01-01T17:44:31+08:00
+ok TargetFree/Wick 2027-01-01T17:44:35+08:00
+ok TargetFree/Spin 2027-01-01T17:44:39+08:00
+ok TargetFree/Maxwell 2027-01-01T17:44:42+08:00
+ok TargetFree/Profiles 2027-01-01T17:44:45+08:00
+ok TargetFree/Product 2027-01-01T17:44:49+08:00
+ok TargetFree/Kernel 2027-01-01T17:44:52+08:00
+ok TargetFree/Ray 2027-01-01T17:44:55+08:00
+ok TargetFree/ThreeTimes 2027-01-01T17:44:59+08:00
+ok TargetFree/Hankel 2027-01-01T17:45:02+08:00
+ok TargetFree/Average 2027-01-01T17:45:05+08:00
+ok TargetFree/Smear 2027-01-01T17:45:08+08:00
+ok TargetFree/Connected 2027-01-01T17:45:11+08:00
+ok TargetFree/Columns 2027-01-01T17:45:14+08:00
+ok TargetFree/Embedding 2027-01-01T17:45:18+08:00
+ok TargetFree/SpinPairs 2027-01-01T17:45:21+08:00
+ok TargetFree/SmallPanel 2027-01-01T17:45:24+08:00
+ok TargetFree/Comparison 2027-01-01T17:45:28+08:00
+ok TargetFree/Zoom 2027-01-01T17:45:31+08:00
+ok TargetFree/SixTests 2027-01-01T17:45:34+08:00
+ok TargetFree/NoScalar 2027-01-01T17:45:38+08:00
+ok TargetFree/BlockLoss 2027-01-01T17:45:41+08:00
+ok TargetFree/Recentering 2027-01-01T17:45:44+08:00
+ok TargetFree/Rectangle 2027-01-01T17:45:47+08:00
+ok TargetFree/PanelReading 2027-01-01T17:45:51+08:00
+ok TargetFree/OnlyPairs 2027-01-01T17:45:54+08:00
+ok TargetFree/Readings 2027-01-01T17:45:58+08:00
+ok TargetFree/Perturb 2027-01-01T17:46:01+08:00
+ok TargetFree/Covariance 2027-01-01T17:46:04+08:00
+ok TargetFree/Rebase 2027-01-01T17:46:08+08:00
+ok TargetFree/Chiral 2027-01-01T17:46:15+08:00
+ok TargetFree/ShortDistance 2027-01-01T17:46:19+08:00
+ok TargetFree/Prices 2027-01-01T17:46:22+08:00
+ok TargetFree/Nine 2027-01-01T17:46:25+08:00
+ok TargetFree/Application 2027-01-01T17:46:29+08:00
+ok TargetFree/Leading 2027-01-01T17:46:32+08:00
+ok TargetFree/BothSides 2027-01-01T17:46:36+08:00
+ok CheckFree 2027-01-01T17:46:39+08:00
+byte-exact
+Cold verification finished 2027-01-01T17:46:39+08:00
+Independent process, leanchecker -v --fresh CheckFree
+replaying CheckFree with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 20:37.55
+Maximum resident set size (kbytes): 8469656
+Exit status: 0
+Replay and integrity verification finished 2027-01-01T18:04:40+08:00
