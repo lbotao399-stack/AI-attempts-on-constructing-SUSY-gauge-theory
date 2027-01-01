@@ -158,6 +158,15 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
   before the two readings. [Finite test](test_np_physical_step.py)
   checks the joint moment and the multiplicity in restoring exclusions.
 
+* [Same vacuum](same-vacuum.md) derives the selection bounds,
+  continues the increasing schedule on the same bare links and
+  compares both scalar normalizations per site. [Fixed period](fixed-period.md)
+  gives a joint continuum subsequence, a fixed-box comparison on
+  all six and twenty-four minimal directions and the integrated
+  ordered-shell identity for the full current. [Checks](test_np_fixed_period.py)
+  exercise inverse order, congruence, reflections and differentiated
+  diagonals. Period-dependent bounds still need a volume argument.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.

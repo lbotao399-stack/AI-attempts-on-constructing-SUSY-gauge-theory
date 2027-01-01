@@ -15,6 +15,29 @@
       "proofs": {
         "signed-charge.md": "315f031ee6c37b128fe68e72531f35a17620f47f93627f095855e63897630192"
       }
+    },
+    {
+      "gate": "B1",
+      "result": "Fixed-period massless subsequence for all polynomial field and current tests, full 6+24 comparison, ordered fluxes with original vacuum. Period-dependent bounds.",
+      "proofs": {
+        "fixed-period.md": "5b476efba7a4536411fb0852b7642d6188ee9af628126327608c25ec4f2c2cd6",
+        "same-vacuum.md": "cc61fb30087c34bf37fe063db6771310fc4386eae3251be4a703f3ea4be880ce",
+        "physical-step.md": "d7f345cd1e2c91eb722d8120ca56af28c3000b97167318ace5f393106034716a",
+        "vacuum-window.md": "1bc840c6af63fd269b7f4833d1104ef6f855d997601854b090da733991e8a425",
+        "deleted-tests.md": "1a84dbbb11c0a8d003222cfb763a8546e62fdc4a788cc9dcddb3f3811271e931",
+        "root-gauge.md": "5d6928c6004b3d2e1bc07b92f78c22f08409ce57a0cfd572d8b4c29615681451",
+        "bare-rows.md": "4323532595d5c0f58dda1c8d7443230421bb32ee5324c86d7b2a2501497dbb99",
+        "rooted-germs.md": "19af9e8144ea84c74f26344b22321ea0ad231b29911d3dda69b63dbb8eb27b7c",
+        "stationary-input.md": "9b9b694a2662026b6122f1a26099644dfa0cbbd2924e901a201760065546c340",
+        "schedule-comparison.md": "9c6a8c374539cb2f618d389518e4bf8bddc2758a85cc66db791857d01debe936",
+        "sector-energy.md": "f1342df412c7763ab659fdf6d42fce1b8cc1f5b0d1da497030d9a5230706e736",
+        "remote-response.md": "b42763c5fb4ba9fd5642250f657579b6f50316ba0e9448abd784bf0433e8fe2b",
+        "gauge-completion.md": "a3810fa841e53ecb86bff7ddfd8fc742099e136f08d9eed23ccd4ee3c2602a5b",
+        "quaternion-frame.md": "2311f05f4831688d048447347b155cb02ed894218063e02bc3ec0aac1941978a",
+        "window-floor.md": "51ceeb3a86e14d1658d12623059ac835a88c531229224e2697e58bdd16aaa5d5",
+        "adaptive-read.md": "178187cdcad6a199bcbbc435bcf412e9b9f075b573343bb8c0d1b522bb3653c1",
+        "ward-density.md": "cf067ca9eea2c04dbd160d15aefaba692311fdf945055b4e73c44e8f38444db3"
+      }
     }
   ]
 }
