@@ -1,0 +1,34 @@
+ActualPortAuxPhysicalMarkedWord432.lean:104:31: warning: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [map_sub, ̲map_nsmul, ̲map_one, ̲map_sum, ̲map_smul, ̲map_mul, ̲actualPortLambdaMapGen432,
+        Matrix.one_apply, ̲mul_ite,i̵t̵e̵_̵m̵u̵l̵,̵ ̲one_mul, ̲mul_one, ̲mul_zero, ̲ite_smul, ̲zero_smul,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲Finset.sum_ite_eq', ̲Finset.sum_ite_eq,
+  ̵  ̵ ̵ ̵ ̵ ̵Finset.mem_univ, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortAuxPhysicalMarkedWord432.lean:104:39: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [map_sub, ̲map_nsmul, ̲map_one, ̲map_sum, ̲map_smul, ̲map_mul, ̲actualPortLambdaMapGen432,
+        Matrix.one_apply, ̲mul_ite, ̲ite_mul,o̵n̵e̵_̵ ̲mul,̵m̵u̵l̵_one, ̲mul_zero, ̲ite_smul, ̲zero_smul,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲Finset.sum_ite_eq', ̲Finset.sum_ite_eq,
+  ̵  ̵ ̵ ̵ ̵ ̵Finset.mem_univ, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortAuxPhysicalMarkedWord432.lean:104:83: warning: This simp argument is unused:
+  Finset.sum_ite_eq'
+
+Hint: Omit it from the simp argument list.
+  simp only [̵m̵a̵p̵_̵s̵u̵b̵,̵m̵a̵p̵_̵n̵s̵m̵u̵l̵,̵m̵a̵p̵_̵o̵n̵e̵,̵m̵a̵p̵_̵s̵u̵m̵,̵m̵a̵p̵_̵s̵m̵u̵l̵,̵m̵a̵p̵_̵m̵u̵l̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵L̵a̵m̵b̵d̵a̵M̵a̵p̵G̵e̵n̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵m̵u̵l̵_̵i̵t̵e̵,̵i̵t̵e̵_̵m̵u̵l̵,̵o̵n̵e̵_̵m̵u̵l̵,̵m̵u̵l̵_̵o̵n̵e̵,̵m̵u̵l̵_̵z̵e̵r̵o̵,̵i̵t̵e̵_̵s̵m̵u̵l̵,̵z̵e̵r̵o̵_̵s̵m̵u̵l̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵i̵t̵e̵_̵e̵q̵'̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵i̵t̵e̵_̵e̵q̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵F̵i̵n̵s̵e̵t̵.̵m̵e̵m̵_̵u̵n̵i̵v̵,̵i̵f̵_̵t̵r̵u̵e̵]̵[̲m̲a̲p̲_̲s̲u̲b̲,̲ ̲m̲a̲p̲_̲n̲s̲m̲u̲l̲,̲ ̲m̲a̲p̲_̲o̲n̲e̲,̲ ̲m̲a̲p̲_̲s̲u̲m̲,̲ ̲m̲a̲p̲_̲s̲m̲u̲l̲,̲ ̲m̲a̲p̲_̲m̲u̲l̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲L̲a̲m̲b̲d̲a̲M̲a̲p̲G̲e̲n̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲m̲u̲l̲_̲i̲t̲e̲,̲ ̲i̲t̲e̲_̲m̲u̲l̲,̲ ̲o̲n̲e̲_̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲o̲n̲e̲,̲ ̲m̲u̲l̲_̲z̲e̲r̲o̲,̲ ̲i̲t̲e̲_̲s̲m̲u̲l̲,̲ ̲z̲e̲r̲o̲_̲s̲m̲u̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲F̲i̲n̲s̲e̲t̲.̲s̲u̲m̲_̲i̲t̲e̲_̲e̲q̲,̲ ̲F̲i̲n̲s̲e̲t̲.̲m̲e̲m̲_̲u̲n̲i̲v̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortAuxLocalReplace432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxLambdaLocalLiteral432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxSeparatedPhysicalWord432' depends on axioms: [propext, Classical.choice, Quot.sound]

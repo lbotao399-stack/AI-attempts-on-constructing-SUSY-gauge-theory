@@ -1,0 +1,20 @@
+ActualOldNativeDetTailEntryContinuous432.lean:43:8: warning: `continuousOn_finset_sum` has been deprecated: Use `continuousOn_finsetSum` instead
+ActualOldNativeDetTailEntryContinuous432.lean:47:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeDetOrderedWordContinuous432`:
+  [Fintype G]
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativeRtildeEntryContinuous432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeDetDefectEntryContinuous432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeDetOrderedWordContinuous432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeDetWindowWordContinuous432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
