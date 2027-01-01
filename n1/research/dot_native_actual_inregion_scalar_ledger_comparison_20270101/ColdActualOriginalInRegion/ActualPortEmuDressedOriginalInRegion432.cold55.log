@@ -1,0 +1,3 @@
+'Paper.actualPortPhysicalPreCARWordGauge432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuDressedPhysicalWordGauge432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuDressedOriginalInRegion432' depends on axioms: [propext, Classical.choice, Quot.sound]

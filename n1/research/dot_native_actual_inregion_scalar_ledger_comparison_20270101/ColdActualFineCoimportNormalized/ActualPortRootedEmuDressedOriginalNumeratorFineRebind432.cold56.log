@@ -1,0 +1,14 @@
+ActualPortRootedEmuDressedOriginalNumeratorFineRebind432.lean:23:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortRootedDressedOriginalNumerator432`:
+  [LinearOrder (Tx (CSide m B) (Fin 3))]
+  [LinearOrder (Tx (CSide m B) (Fin 3) ⊕ Tx (CSide m B) (Fin 3))]
+  [LinearOrder (Single (CSide m B) ⊕ Single (CSide m B))]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder
+  (Tx (CSide m B)
+    (Fin
+      3))] [LinearOrder
+  (Tx (CSide m B) (Fin 3) ⊕
+    Tx (CSide m B) (Fin 3))] [LinearOrder (Single (CSide m B) ⊕ Single (CSide m B))] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortRootedDressedOriginalNumerator432' depends on axioms: [propext, Classical.choice, Quot.sound]

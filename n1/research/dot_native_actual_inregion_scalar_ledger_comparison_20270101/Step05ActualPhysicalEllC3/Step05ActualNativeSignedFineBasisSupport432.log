@@ -1,0 +1,23 @@
+Step05ActualNativeSignedFineBasisSupport432.lean:50:13: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵e̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵x̵,̵j̵,̵h̵p̵o̵s̵]̵[̲h̲e̲,̲ ̲x̲,̲ ̲j̲,̲ ̲h̲p̲o̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeSignedFineBasisSupport432.lean:51:13: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵e̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵x̵,̵j̵,̵h̵n̵e̵g̵]̵[̲h̲e̲,̲ ̲x̲,̲ ̲j̲,̲ ̲h̲n̲e̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeSignedFineBasisCurlZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeSignedFineBasisCurlAbs432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeSignedFineBasisCurlWeighted432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

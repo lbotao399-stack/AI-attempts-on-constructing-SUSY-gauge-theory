@@ -1,0 +1,5 @@
+'Paper.actualPortNativeGaugeBlockCross432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeGaugeCutCommute432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeGaugeChargeInvariant432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeGaugeJIntertwine432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalNativeFourierGauge432' depends on axioms: [propext, Classical.choice, Quot.sound]

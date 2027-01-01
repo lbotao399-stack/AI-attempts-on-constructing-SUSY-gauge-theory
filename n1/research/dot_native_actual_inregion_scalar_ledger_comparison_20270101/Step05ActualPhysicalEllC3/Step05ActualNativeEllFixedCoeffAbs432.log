@@ -1,0 +1,10 @@
+Step05ActualNativeEllFixedCoeffAbs432.lean:57:37: warning: This simp argument is unused:
+  abs_pow
+
+Hint: Omit it from the simp argument list.
+  simp [̵R̵e̵a̵l̵.̵n̵o̵r̵m̵_̵e̵q̵_̵a̵b̵s̵,̵a̵b̵s̵_̵m̵u̵l̵,̵a̵b̵s̵_̵p̵o̵w̵,̵a̵b̵s̵_̵o̵f̵_̵p̵o̵s̵[̲R̲e̲a̲l̲.̲n̲o̲r̲m̲_̲e̲q̲_̲a̲b̲s̲,̲ ̲a̲b̲s̲_̲m̲u̲l̲,̲ ̲a̲b̲s̲_̲o̲f̲_̲p̲o̲s̲ hw]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeEllFixedCoeffAbs432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
