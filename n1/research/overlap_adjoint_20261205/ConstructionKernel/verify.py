@@ -17,14 +17,15 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 PROJECT = HERE.parents[1] / "mass_gap_formal_20261227"
-ENTRY = "Su2Construction.Regulated"
+ENTRY = "Su2Construction.Microscopic"
 APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
-         "Su2Construction.Hits", "Su2Construction.CollarTerms", "Su2Construction.HaarStatement")
-LOCK = "4ddeb460a6f00697236ee0d0765d7771ff248fba1c596e8213e771cadb2be224"
-REPLAY = "1b703a6c46d70afbbd75646d5abe2a418c23fcb3ec2b82cc6846402cb2efdf92"
+         "Su2Construction.Hits", "Su2Construction.CollarTerms", "Su2Construction.HaarStatement",
+         "Su2Construction.Range", "Su2Construction.LocalStatement")
+LOCK = "1e06a8576756871e9ebf7a205dc2f5c8e8c2a3bee7ec5d76931b13b181219fc0"
+REPLAY = "76e3329e6157da92643655e3b1267f26b618b131be462e6c1dc7d2177b608d3d"
 MANIFEST = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
-TARGET = "XuGap.Su2Construction.regulated_construction"
-GOAL = "XuGap.Su2Construction.RegulatedConstruction"
+TARGET = "XuGap.Su2Construction.microscopic_construction"
+GOAL = "XuGap.Su2Construction.MicroscopicConstruction"
 PROHIBITED = re.compile(r"\b(sorry|admit|sorryAx|axiom|unsafe|partial|opaque|native_decide|ofReduceBool|"
                         r"ofReduceNat|reduceBool|reduceNat|extern|implemented_by|initialize|debug|run_tac|"
                         r"run_cmd|run_meta|elab|macro|macro_rules|elab_rules)\b")

@@ -154,22 +154,25 @@ def replay (newConstants : Std.HashMap Name ConstantInfo) (env : Kernel.Environm
 end Lean.KReplay
 open Lean System
 
-def theoremName := `XuGap.Su2Construction.regulated_construction
-def entry := `Su2Construction.Regulated
-def statement := `XuGap.Su2Construction.RegulatedConstruction
+def theoremName := `XuGap.Su2Construction.microscopic_construction
+def entry := `Su2Construction.Microscopic
+def statement := `XuGap.Su2Construction.MicroscopicConstruction
 def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statement,
-  `Su2Construction.Hits, `Su2Construction.CollarTerms, `Su2Construction.HaarStatement]
+  `Su2Construction.Hits, `Su2Construction.CollarTerms, `Su2Construction.HaarStatement,
+  `Su2Construction.Range, `Su2Construction.LocalStatement]
 def suppliers := [
-  `XuGap.Su2Construction.provePrescription,
-  `XuGap.Su2Construction.proveCompactGauge,
-  `XuGap.Su2Construction.proveOrientation,
-  `XuGap.Su2Construction.proveOrderedSources,
-  `XuGap.Su2Construction.proveFullWeight,
-  `XuGap.Su2Construction.proveAuxiliaryRemoval,
-  `XuGap.Su2Construction.proveNormalization,
-  `XuGap.Su2Construction.finite_stage,
-  `XuGap.Su2Construction.finite_construction,
-  `XuGap.Su2Construction.proveHaarLaw]
+  (`XuGap.Su2Construction.provePrescription, `Su2Construction.Finite),
+  (`XuGap.Su2Construction.proveCompactGauge, `Su2Construction.Finite),
+  (`XuGap.Su2Construction.proveOrientation, `Su2Construction.Finite),
+  (`XuGap.Su2Construction.proveOrderedSources, `Su2Construction.Finite),
+  (`XuGap.Su2Construction.proveFullWeight, `Su2Construction.Finite),
+  (`XuGap.Su2Construction.proveAuxiliaryRemoval, `Su2Construction.Finite),
+  (`XuGap.Su2Construction.proveNormalization, `Su2Construction.Finite),
+  (`XuGap.Su2Construction.finite_stage, `Su2Construction.Finite),
+  (`XuGap.Su2Construction.finite_construction, `Su2Construction.Finite),
+  (`XuGap.Su2Construction.proveHaarLaw, `Su2Construction.Regulated),
+  (`XuGap.Su2Construction.regulated_construction, `Su2Construction.Regulated),
+  (`XuGap.Su2Construction.proveLocalityLaw, `Su2Construction.Microscopic)]
 def allowed := [``propext, ``Classical.choice, ``Quot.sound]
 def coreTops := [`Init, `Std, `Lean]
 def libraryTops := [`Mathlib, `Batteries, `Aesop, `Qq, `ProofWidgets, `ImportGraph, `LeanSearchClient, `Plausible, `Cli]
@@ -253,7 +256,7 @@ def main (args : List String) : IO UInt32 := do
     if m.getRoot == `Su2Construction && !statementModules.contains m then
       refuse s!"statement depends on proof module {m} through {n}"
   let some root := s.info[statement]? | refuse "no statement"
-  unless s.origin[statement]? == some `Su2Construction.HaarStatement &&
+  unless s.origin[statement]? == some `Su2Construction.LocalStatement &&
       (root matches .defnInfo _) && root.levelParams.isEmpty && root.type == mkSort .zero do
     refuse s!"bad statement {statement}"
   unless s.origin[theoremName]? == some entry do refuse "wrong theorem module"
@@ -264,9 +267,8 @@ def main (args : List String) : IO UInt32 := do
   let base ← closure s.info literals
   for (n, _) in base.toList do unless isCore n do refuse s!"{n} does not come from core"
   let all ← closure s.info (theoremName :: literals)
-  for n in suppliers do
+  for (n, expected) in suppliers do
     let some c := all[n]? | refuse s!"unused theorem {n}"
-    let expected := if n == `XuGap.Su2Construction.proveHaarLaw then entry else `Su2Construction.Finite
     unless (c matches .thmInfo _) && s.origin[n]? == some expected do refuse s!"supplier {n}"
   for n in verified do
     unless s.modules.contains n do refuse s!"unreachable module {n}"

@@ -25,7 +25,7 @@ if calculate(weights, clauses, baseline, empty, empty)[1] != Fraction(53, 24):
 complete = score["scope"](clauses)
 for g in complete:
     baseline[g].update(complete[g])
-if calculate(weights, clauses, baseline, complete, complete)[1] != Fraction(359, 40):
+if calculate(weights, clauses, baseline, complete, complete)[1] != Fraction(387, 40):
     raise RuntimeError("finite scope")
 rejects(calculate, weights, clauses, baseline, empty, {"A01"})
 rejects(calculate, weights, clauses, baseline, complete, {"E15.2"})

@@ -20,9 +20,9 @@ PINS = {
     COVERAGE / "coverage.py": "ed17294952f33941f3defd613e2296071bca000aa7b8416ffecebe190e9a29b3",
     COVERAGE / "CLAUSES.tsv": "d5f865d2737236a3b11e0ef16d42338e9c84b3342eea2064428141246638dbff",
     COVERAGE / "witnesses.tsv": "44d85fd2a0b1f687221a118f7c388e7d747d7aeac2d69951fe9ba7c3a5c32c6a",
-    HERE / "scope.tsv": "27066c1dfa38b0b4c4d552b2aef3a1c01cafcaa134cc8e80f01ad8d8612d59e2",
-    HERE / "verify.py": "b15164c03670bc93d434ea2b23bcc8a6664b7bd30130eb666a5e53b23d26b486",
-    HERE / "receipt.txt": "bf0fa369e1bd581603dac96d8caf77cc213f885317bcecfda5b32a0d74f519f1",
+    HERE / "scope.tsv": "e2c2230c609aabdc66ae019e4f7ed6a9e0ce035228b01e62c9b1638bfe850381",
+    HERE / "verify.py": "0ab5ec0e41339de8adee5b2d45d89c07dc6f9fd4ac2bf7de40e602bc0c45006c",
+    HERE / "receipt.txt": "a7a6e58ff697b272c45d0df9ff88a298dbbf2403d5f0d1ea8917694e0d1e3743",
 }
 # Only the following suppliers and scope assignments have been inspected.
 # No declaration discovery, file count or imported result can promote a gate.
@@ -35,6 +35,7 @@ CONNECTED = {
     "A06": ("proveAuxiliaryRemoval", "proveFullWeight"),
     "A07": ("proveNormalization",),
     "A08": ("proveHaarLaw",),
+    "B01": ("proveLocalityLaw",),
 }
 
 
@@ -81,6 +82,7 @@ def population():
 def scope(clauses):
     proof = (HERE / "Su2Construction/Finite.lean").read_text()
     proof += "\n" + (HERE / "Su2Construction/Regulated.lean").read_text()
+    proof += "\n" + (HERE / "Su2Construction/Microscopic.lean").read_text()
     replay = (HERE / "Replay.lean").read_text()
     used = defaultdict(set)
     mapped = defaultdict(set)
@@ -131,8 +133,8 @@ def audit():
     receipt = (HERE / "receipt.txt").read_text()
     digest = hashlib.sha256((HERE / "sources.json").read_bytes()).hexdigest()
     require(receipt.rstrip().endswith("source lock " + digest), "wrong replayed sources")
-    require("the kernel accepts XuGap.Su2Construction.regulated_construction : "
-            "XuGap.Su2Construction.RegulatedConstruction" in receipt, "no replay")
+    require("the kernel accepts XuGap.Su2Construction.microscopic_construction : "
+            "XuGap.Su2Construction.MicroscopicConstruction" in receipt, "no replay")
     w, clauses, checked = population()
     _, baseline = calculate(w, clauses, checked, set(), set())
     require(baseline == Fraction(53, 24), "baseline")
