@@ -2652,6 +2652,15 @@ open ChargeLimit.Physical
 #check ChargeLimit.VectorLoop.Change.coefficient
 #check ChargeLimit.VectorLoop.raw_entry
 #check ChargeLimit.VectorLoop.mass_even
+#check ChargeLimit.VectorLoop.estimates
+#check ChargeLimit.VectorLoop.raw_eq
+#check ChargeLimit.VectorLoop.hard_integral
+#check ChargeLimit.VectorLoop.soft_integral
+#check ChargeLimit.VectorLoop.band_integral
+#check ChargeLimit.VectorLoop.assemble
+#check ChargeLimit.VectorLoop.expansion
+#check ChargeLimit.VectorLoop.subtracted_limit
+#check ChargeLimit.VectorLoop.fixed_ratio
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5287,6 +5296,15 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.VectorLoop.Change.coefficient
 #print axioms ChargeLimit.VectorLoop.raw_entry
 #print axioms ChargeLimit.VectorLoop.mass_even
+#print axioms ChargeLimit.VectorLoop.estimates
+#print axioms ChargeLimit.VectorLoop.raw_eq
+#print axioms ChargeLimit.VectorLoop.hard_integral
+#print axioms ChargeLimit.VectorLoop.soft_integral
+#print axioms ChargeLimit.VectorLoop.band_integral
+#print axioms ChargeLimit.VectorLoop.assemble
+#print axioms ChargeLimit.VectorLoop.expansion
+#print axioms ChargeLimit.VectorLoop.subtracted_limit
+#print axioms ChargeLimit.VectorLoop.fixed_ratio
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6574,5 +6592,14 @@ run_cmd do
   checkInput env `ChargeLimit.VectorLoop.Change.coefficient true
   checkInput env `ChargeLimit.VectorLoop.raw_entry true
   checkInput env `ChargeLimit.VectorLoop.mass_even true
+  checkInput env `ChargeLimit.VectorLoop.estimates true
+  checkInput env `ChargeLimit.VectorLoop.raw_eq true
+  checkInput env `ChargeLimit.VectorLoop.hard_integral true
+  checkInput env `ChargeLimit.VectorLoop.soft_integral true
+  checkInput env `ChargeLimit.VectorLoop.band_integral true
+  checkInput env `ChargeLimit.VectorLoop.assemble true
+  checkInput env `ChargeLimit.VectorLoop.expansion true
+  checkInput env `ChargeLimit.VectorLoop.subtracted_limit true
+  checkInput env `ChargeLimit.VectorLoop.fixed_ratio true
 
 end ChargeLimitAudit

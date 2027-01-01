@@ -1213,6 +1213,15 @@ INPUTS = (
     "ChargeLimit.VectorLoop.Change.coefficient",
     "ChargeLimit.VectorLoop.raw_entry",
     "ChargeLimit.VectorLoop.mass_even",
+    "ChargeLimit.VectorLoop.estimates",
+    "ChargeLimit.VectorLoop.raw_eq",
+    "ChargeLimit.VectorLoop.hard_integral",
+    "ChargeLimit.VectorLoop.soft_integral",
+    "ChargeLimit.VectorLoop.band_integral",
+    "ChargeLimit.VectorLoop.assemble",
+    "ChargeLimit.VectorLoop.expansion",
+    "ChargeLimit.VectorLoop.subtracted_limit",
+    "ChargeLimit.VectorLoop.fixed_ratio",
 )
 
 
