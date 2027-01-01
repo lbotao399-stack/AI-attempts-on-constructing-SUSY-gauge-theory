@@ -2208,6 +2208,17 @@ open ChargeLimit.Physical
 #check ChargeLimit.FreeHessian.fine_bound
 #check ChargeLimit.FreeHessian.third_bound
 #check ChargeLimit.FreeHessian.log_cubic
+#check ChargeLimit.FreeHessian.quad_bound
+#check ChargeLimit.FreeHessian.fine_cubic
+#check ChargeLimit.FreeHessian.loop_value
+#check ChargeLimit.FreeHessian.branch_cubic
+#check ChargeLimit.FreeHessian.coarse_estimate
+#check ChargeLimit.FreeHessian.identify_leading
+#check ChargeLimit.FreeHessian.branch_expansion
+#check ChargeLimit.FreeHessian.gauge_cubic
+#check ChargeLimit.FreeHessian.gauge_ray
+#check ChargeLimit.FreeHessian.varying
+#check ChargeLimit.FreeHessian.relative
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4399,6 +4410,17 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.FreeHessian.fine_bound
 #print axioms ChargeLimit.FreeHessian.third_bound
 #print axioms ChargeLimit.FreeHessian.log_cubic
+#print axioms ChargeLimit.FreeHessian.quad_bound
+#print axioms ChargeLimit.FreeHessian.fine_cubic
+#print axioms ChargeLimit.FreeHessian.loop_value
+#print axioms ChargeLimit.FreeHessian.branch_cubic
+#print axioms ChargeLimit.FreeHessian.coarse_estimate
+#print axioms ChargeLimit.FreeHessian.identify_leading
+#print axioms ChargeLimit.FreeHessian.branch_expansion
+#print axioms ChargeLimit.FreeHessian.gauge_cubic
+#print axioms ChargeLimit.FreeHessian.gauge_ray
+#print axioms ChargeLimit.FreeHessian.varying
+#print axioms ChargeLimit.FreeHessian.relative
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5381,5 +5403,12 @@ run_cmd do
   checkInput env `ChargeLimit.FreeHessian.inverse_ball true
   checkInput env `ChargeLimit.FreeHessian.fine_bound true
   checkInput env `ChargeLimit.FreeHessian.log_cubic true
+  checkInput env `ChargeLimit.FreeHessian.quad true
+  checkInput env `ChargeLimit.FreeHessian.jointCost true
+  checkInput env `ChargeLimit.FreeHessian.branch true
+  checkInput env `ChargeLimit.FreeHessian.leading true
+  checkInput env `ChargeLimit.FreeHessian.branch_expansion true
+  checkInput env `ChargeLimit.FreeHessian.gauge_cubic true
+  checkInput env `ChargeLimit.FreeHessian.varying true
 
 end ChargeLimitAudit

@@ -196,6 +196,7 @@ import ChargeLimit.ShellDecay
 import ChargeLimit.VertexReduction
 import ChargeLimit.VertexMix
 import ChargeLimit.PanelRemainder
+import ChargeLimit.LoopVarying
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

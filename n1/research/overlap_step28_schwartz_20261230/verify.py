@@ -933,6 +933,13 @@ INPUTS = (
     "ChargeLimit.FreeHessian.inverse_ball",
     "ChargeLimit.FreeHessian.fine_bound",
     "ChargeLimit.FreeHessian.log_cubic",
+    "ChargeLimit.FreeHessian.quad",
+    "ChargeLimit.FreeHessian.jointCost",
+    "ChargeLimit.FreeHessian.branch",
+    "ChargeLimit.FreeHessian.leading",
+    "ChargeLimit.FreeHessian.branch_expansion",
+    "ChargeLimit.FreeHessian.gauge_cubic",
+    "ChargeLimit.FreeHessian.varying",
 )
 
 
