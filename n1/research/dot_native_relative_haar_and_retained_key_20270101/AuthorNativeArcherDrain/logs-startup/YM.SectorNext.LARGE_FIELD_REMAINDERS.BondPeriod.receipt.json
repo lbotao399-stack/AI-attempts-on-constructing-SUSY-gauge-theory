@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "YM.Next.EXTRACTION.Raw": "84b899d32429acf6eddb9ffe54fa13a159762458522a7ceef2ef0f05a98db731",
+    "YM.Next.FOUNDATIONS.SU2": "678278707ddd7ec9053ca78df3236af202c037703c216b0c9ef61a1b845330d1",
+    "YM.SectorNext.LARGE_FIELD_REMAINDERS.BondKernel": "cb8adbeeeba251995d806ffcd53984cb6024bb7adbccc9d60d4b9252b433c59b",
+    "YM.Work.C22": "0d30aea986f3fd38a1ea97fdbf065d6a1d845de669fe1dc3d1046b6f8435244a"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.SectorNext.LARGE_FIELD_REMAINDERS.BondPeriod",
+  "objectSHA256": "6e10747257634ee1d373fdb233e484f3d9359907e9967d45c6915c0d91ef0e24",
+  "source": "YM/SectorNext/LARGE_FIELD_REMAINDERS/BondPeriod.lean",
+  "sourceSHA256": "a8ceeff0c82c12e6b3bd5ba3cb854b7ef4323357453466a4193a54750ea063b5"
+}
