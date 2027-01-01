@@ -1,0 +1,11 @@
+Step05ActualOriginalScalarTaylorLinear432.lean:20:57: warning: Variable name `hf` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.rawTopNormalizedTaylorAdd432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNormalizedTaylorSub432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNormalizedTaylorScalar432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNormalizedTaylorSum432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'B7ActualOldOrderedWordGauge.actual_orderedWord_expand_source_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
