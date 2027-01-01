@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldFrameExpGauge432": "779c1c2f54e218e3e04ce58ea4a14d61f94e31f05b417e3a499c3b25494283ed",
+    "ActualOldNativeCenteredReplicaInputInsertion432": "cc6c27298ae94dcda86796e38852ff7569d944b6b5517018c59949d678e0f954",
+    "Mathlib.Topology.Algebra.Module.FiniteDimension": "f97f84756ad5c168b4d39dc43e74752a65cd0a2ec8d9ca22b7571fdbea29cab9"
+  },
+  "exit": 0,
+  "logSHA256": "79eb112efd7fec28e535022a04570f28a87f16ffb14c4115f496110fb342de90",
+  "module": "ActualOldNativeSignedInputInsertion432",
+  "objectSHA256": "4e5562c8b703f7f74baeede4fc8d50b323bc7e3ccdc6d0eb260c3c794faa3d8c",
+  "sourceSHA256": "045fcf0b16dea001cc09dc1004724e7a63da502ac678738197b5006c380e0064",
+  "wallSeconds": 179.90819613001077
+}
