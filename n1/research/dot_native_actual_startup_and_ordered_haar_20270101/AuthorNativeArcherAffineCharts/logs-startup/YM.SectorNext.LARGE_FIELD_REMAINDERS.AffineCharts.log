@@ -1,0 +1,16 @@
+YM/SectorNext/LARGE_FIELD_REMAINDERS/AffineCharts.lean:148:70: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  simp only [̵P̵r̵o̵d̵.̵f̵s̵t̵,̵s̵u̵b̵_̵e̵q̵_̵a̵d̵d̵_̵n̵e̵g̵,̵h̵v̵,̵L̵i̵s̵t̵.̵m̵e̵m̵_̵t̵o̵F̵i̵n̵s̵e̵t̵,̵L̵i̵s̵t̵.̵m̵e̵m̵_̵c̵o̵n̵s̵_̵s̵e̵l̵f̵,̵L̵i̵s̵t̵.̵m̵e̵m̵_̵c̵o̵n̵s̵]̵[̲s̲u̲b̲_̲e̲q̲_̲a̲d̲d̲_̲n̲e̲g̲,̲ ̲h̲v̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲L̲i̲s̲t̲.̲m̲e̲m̲_̲t̲o̲F̲i̲n̲s̲e̲t̲,̲ ̲L̲i̲s̲t̲.̲m̲e̲m̲_̲c̲o̲n̲s̲_̲s̲e̲l̲f̲,̲ ̲L̲i̲s̲t̲.̲m̲e̲m̲_̲c̲o̲n̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+YM/SectorNext/LARGE_FIELD_REMAINDERS/AffineCharts.lean:148:115: warning: This simp argument is unused:
+  List.mem_cons_self
+
+Hint: Omit it from the simp argument list.
+  simp only [̵P̵r̵o̵d̵.̵f̵s̵t̵,̵s̵u̵b̵_̵e̵q̵_̵a̵d̵d̵_̵n̵e̵g̵,̵h̵v̵,̵L̵i̵s̵t̵.̵m̵e̵m̵_̵t̵o̵F̵i̵n̵s̵e̵t̵,̵L̵i̵s̵t̵.̵m̵e̵m̵_̵c̵o̵n̵s̵_̵s̵e̵l̵f̵,̵L̵i̵s̵t̵.̵m̵e̵m̵_̵c̵o̵n̵s̵]̵[̲P̲r̲o̲d̲.̲f̲s̲t̲,̲ ̲s̲u̲b̲_̲e̲q̲_̲a̲d̲d̲_̲n̲e̲g̲,̲ ̲h̲v̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲L̲i̲s̲t̲.̲m̲e̲m̲_̲t̲o̲F̲i̲n̲s̲e̲t̲,̲ ̲L̲i̲s̲t̲.̲m̲e̲m̲_̲c̲o̲n̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

@@ -1,0 +1,10 @@
+YM/SectorNext/LARGE_FIELD_REMAINDERS/RemoteGap.lean:55:43: warning: Variable name `F` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+YM/SectorNext/LARGE_FIELD_REMAINDERS/RemoteGap.lean:58:13: warning: Variable name `hD` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
