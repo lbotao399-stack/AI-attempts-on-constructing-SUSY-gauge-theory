@@ -218,5 +218,5 @@ Two equations inside the hypothesis `rest` are no fields, so the list and its ch
 
     python3 n1/research/lattice_gap_open_20261230/verify.py --objects DIR --jobs 8
 
-`DIR` is the output directory of `n1/research/gap_of_theory_20261227/verify.py --out DIR`. Run that script in a checkout of commit `3eff9b49f`: on the present tree it stops with "unexpected upstream source lock", because the lock file that it pins has changed since. The script compiles the four `IndexRoot` roots and all modules below them with `--trust=0`, among them all proofs of leaves. It fails if
+`DIR` is the output directory of `n1/research/gap_of_theory_20261227/verify.py --out DIR`. Run that script in a checkout of commit `3eff9b49f`: on the present tree it stops with "unexpected upstream source lock", because the lock file that it pins has changed since. The command above compiles the four `IndexRoot` roots and all modules below them with `--trust=0`, among them all proofs of leaves. It fails if
 the open leaves in Lean differ from `open.txt`, if the conditions differ from `conditions.txt` (for the present roots: without the four fields of `Energy.Formulas`), if the conclusion is not `LatticeGap.Final`, or if another axiom is used.
