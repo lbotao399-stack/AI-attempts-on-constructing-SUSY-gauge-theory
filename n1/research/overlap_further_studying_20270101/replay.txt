@@ -42,3 +42,15 @@ primitive, partner, Cartan coefficient 1384 851 -60
 smooth connection b,c 608 1428 elementary tensor 5038
 undifferentiated b dimension and joint rank 12
 finite-ball gauge compensator 3364/10395 841/41580 -841/17820
+
+Charge and first lowering representative
+source BV spectator coefficients for 0 through 8 even squares PASS
+source terms 851 image terms by loop [6, 33, 6] square zero
+incoming scalar dimensions at b=0,1,2,3 [10, 36, 9, 0]
+tree rank at b=2 2 triangle Cartan row [0, 0, 0, 0, Fraction(-96, 1), Fraction(48, 1), Fraction(96, 1), Fraction(-48, 1), Fraction(96, 1)]
+tree correction row [0, Fraction(0, 1), Fraction(0, 1), 0, Fraction(96, 1), Fraction(-48, 1), Fraction(-96, 1), Fraction(48, 1), Fraction(-96, 1)]
+independent Wick comparison on 15 active words through order four PASS
+degree ten, positive triples, triples with constant, survivors 326 129 0
+flux change, chain section, square and drops 2,3 PASS -21 165
+3d6067468f11cc1a9579128fa9c16152b5b123cf74bf2e206d76ff45764fe2d5  ../overlap_bf_quadratic_jets_20261229/fans.py
+b227d73ebfb83f299673363ddc4e6bf970c131acaa12b89eb3eb67deae7ad33c  ../overlap_bf_quadratic_jets_20261229/pure_bf.py

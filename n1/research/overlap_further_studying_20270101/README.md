@@ -2,7 +2,13 @@
 
 Exploratory research on the selected adjoint overlap route. Operator Li Botao (lbotao399-stack), OpenAI Codex, 1 January 2027. Task `305-further-studying-su2-20270101` extends the physical field and charge analysis of [issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), F02 and E12.2 applications. Branch base `f8b7fd7d8711a7ff6f5ccfa1f55a86137fb74ac7`. Scientific inputs are pinned in the notes. All results await independent review. The physical claims retain the construction hypotheses, including the outstanding common-frame and threshold comparisons where used. No ledger changes.
 
-The first missing estimate is the projection of a separated physical product onto the scalar channel at dimension fourteen. The finite companion calculations here specify the numerical comparison for that physical measurement. They do not supply it.
+## The quantum supercharge
+
+Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
+
+* [Reconstruction from the supercurrent](reduction.md) gives a formula for every entry at fixed cut in terms of separated Schwinger functions. Under the cited physical comparison the reduced normal form through $N=16$ has three unknown coefficients. The Schwinger integrals have not been evaluated here.
+* [The finite-order obstruction](order.md) constrains the number of elementary letters a first correction must act on. [The composite-source BV equation](source-bv.md) realizes the first representative including arbitrarily many spectators, and gives a scale test for the physical map. Derivation from the microscopic BV action still requires a field and measure comparison.
+* At weight four the missing product estimate is the projection of a separated physical product onto the scalar channel at dimension fourteen. The finite companion calculations specify the numerical comparison for that measurement.
 
 ## Results and limits
 
@@ -15,9 +21,13 @@ The first missing estimate is the projection of a separated physical product ont
 
 ## Replay
 
-Use Python 3.10 or newer with assertions enabled and an OpenMP C++ compiler for the full colour ranks. Set BPS to the nonperturbative-lift directory at [86eeab26](https://github.com/lbotao399-stack/Quantum-BPS-Ring/tree/86eeab26c07b5b144f67d4e5b7ebda3ff67b3b55/nonperturbative-lift). The required files for the detector are listed in its note. The lattice inputs are linked and pinned in the first note.
+Use Python 3.10 or newer with assertions enabled and an OpenMP C++ compiler for the full colour ranks. Set BPS to the nonperturbative-lift directory at [86eeab26](https://github.com/lbotao399-stack/Quantum-BPS-Ring/tree/86eeab26c07b5b144f67d4e5b7ebda3ff67b3b55/nonperturbative-lift). The required files for the detector are listed in its note. The analytic lattice inputs are pinned in the filtered multiplication note. The charge uses [fans.py and pure_bf.py](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/f8b7fd7d8711a7ff6f5ccfa1f55a86137fb74ac7/n1/research/overlap_bf_quadratic_jets_20261229) from the sibling directory. Run in this directory.
 
 ```sh
+python3 -B test_quantum_q.py "$BPS" /tmp/P.json
+python3 -B quantum_q.py --first-arrow --check-square /tmp/P.json > /tmp/kX.json
+python3 -B test_order.py
+python3 -B test_reduction.py
 python3 -B checks.py
 python3 -B upper.py
 # Full rebuild of the higher-weight ranks
