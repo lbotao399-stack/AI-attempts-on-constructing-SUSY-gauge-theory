@@ -1182,6 +1182,16 @@ INPUTS = (
     "ChargeLimit.VectorLoop.free_inverses",
     "ChargeLimit.VectorLoop.good_vector",
     "ChargeLimit.VectorLoop.works_completion",
+    "ChargeLimit.VectorLoop.torus_real",
+    "ChargeLimit.VectorLoop.color_dual",
+    "ChargeLimit.VectorLoop.acted_right",
+    "ChargeLimit.VectorLoop.exponential_hessian",
+    "ChargeLimit.VectorLoop.transported_trace",
+    "ChargeLimit.VectorLoop.wilson_identity",
+    "ChargeLimit.VectorLoop.wilson_entries",
+    "ChargeLimit.VectorLoop.gradient_entries",
+    "ChargeLimit.VectorLoop.vector_rules",
+    "ChargeLimit.VectorLoop.works_vector",
 )
 
 

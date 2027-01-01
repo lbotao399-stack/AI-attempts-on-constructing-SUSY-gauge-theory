@@ -2621,6 +2621,16 @@ open ChargeLimit.Physical
 #check ChargeLimit.VectorLoop.free_inverses
 #check ChargeLimit.VectorLoop.good_vector
 #check ChargeLimit.VectorLoop.works_completion
+#check ChargeLimit.VectorLoop.torus_real
+#check ChargeLimit.VectorLoop.color_dual
+#check ChargeLimit.VectorLoop.acted_right
+#check ChargeLimit.VectorLoop.exponential_hessian
+#check ChargeLimit.VectorLoop.transported_trace
+#check ChargeLimit.VectorLoop.wilson_identity
+#check ChargeLimit.VectorLoop.wilson_entries
+#check ChargeLimit.VectorLoop.gradient_entries
+#check ChargeLimit.VectorLoop.vector_rules
+#check ChargeLimit.VectorLoop.works_vector
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5225,6 +5235,16 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.VectorLoop.free_inverses
 #print axioms ChargeLimit.VectorLoop.good_vector
 #print axioms ChargeLimit.VectorLoop.works_completion
+#print axioms ChargeLimit.VectorLoop.torus_real
+#print axioms ChargeLimit.VectorLoop.color_dual
+#print axioms ChargeLimit.VectorLoop.acted_right
+#print axioms ChargeLimit.VectorLoop.exponential_hessian
+#print axioms ChargeLimit.VectorLoop.transported_trace
+#print axioms ChargeLimit.VectorLoop.wilson_identity
+#print axioms ChargeLimit.VectorLoop.wilson_entries
+#print axioms ChargeLimit.VectorLoop.gradient_entries
+#print axioms ChargeLimit.VectorLoop.vector_rules
+#print axioms ChargeLimit.VectorLoop.works_vector
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6481,5 +6501,15 @@ run_cmd do
   checkInput env `ChargeLimit.VectorLoop.free_inverses true
   checkInput env `ChargeLimit.VectorLoop.good_vector true
   checkInput env `ChargeLimit.VectorLoop.works_completion true
+  checkInput env `ChargeLimit.VectorLoop.torus_real true
+  checkInput env `ChargeLimit.VectorLoop.color_dual true
+  checkInput env `ChargeLimit.VectorLoop.acted_right true
+  checkInput env `ChargeLimit.VectorLoop.exponential_hessian true
+  checkInput env `ChargeLimit.VectorLoop.transported_trace true
+  checkInput env `ChargeLimit.VectorLoop.wilson_identity true
+  checkInput env `ChargeLimit.VectorLoop.wilson_entries true
+  checkInput env `ChargeLimit.VectorLoop.gradient_entries true
+  checkInput env `ChargeLimit.VectorLoop.vector_rules true
+  checkInput env `ChargeLimit.VectorLoop.works_vector true
 
 end ChargeLimitAudit
