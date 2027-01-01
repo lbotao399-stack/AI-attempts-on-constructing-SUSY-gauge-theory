@@ -2593,6 +2593,16 @@ open ChargeLimit.Physical
 #check ChargeLimit.BoxLaw.finite_logarithm
 #check ChargeLimit.BoxLaw.amplitude_bounded
 #check ChargeLimit.BoxLaw.FiniteReadings.joint
+#check ChargeLimit.BoxLaw.classical_pair
+#check ChargeLimit.BoxLaw.Channel.formula
+#check ChargeLimit.BoxLaw.Setup.direct
+#check ChargeLimit.BoxLaw.direct_logarithm
+#check ChargeLimit.BoxLaw.DirectWindow.physical
+#check ChargeLimit.BoxLaw.DirectWindow.error
+#check ChargeLimit.BoxLaw.DirectWindow.tracking
+#check ChargeLimit.BoxLaw.DirectWindow.joint
+#check ChargeLimit.BoxLaw.DirectWindow.at_log
+#check ChargeLimit.BoxLaw.DirectWindow.density_limit
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5169,6 +5179,16 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.BoxLaw.finite_logarithm
 #print axioms ChargeLimit.BoxLaw.amplitude_bounded
 #print axioms ChargeLimit.BoxLaw.FiniteReadings.joint
+#print axioms ChargeLimit.BoxLaw.classical_pair
+#print axioms ChargeLimit.BoxLaw.Channel.formula
+#print axioms ChargeLimit.BoxLaw.Setup.direct
+#print axioms ChargeLimit.BoxLaw.direct_logarithm
+#print axioms ChargeLimit.BoxLaw.DirectWindow.physical
+#print axioms ChargeLimit.BoxLaw.DirectWindow.error
+#print axioms ChargeLimit.BoxLaw.DirectWindow.tracking
+#print axioms ChargeLimit.BoxLaw.DirectWindow.joint
+#print axioms ChargeLimit.BoxLaw.DirectWindow.at_log
+#print axioms ChargeLimit.BoxLaw.DirectWindow.density_limit
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6394,5 +6414,15 @@ run_cmd do
   checkInput env `ChargeLimit.BoxLaw.finite_logarithm true
   checkInput env `ChargeLimit.BoxLaw.amplitude_bounded true
   checkInput env `ChargeLimit.BoxLaw.FiniteReadings.joint true
+  checkInput env `ChargeLimit.BoxLaw.classical_pair true
+  checkInput env `ChargeLimit.BoxLaw.Channel.formula true
+  checkInput env `ChargeLimit.BoxLaw.Setup.direct true
+  checkInput env `ChargeLimit.BoxLaw.direct_logarithm true
+  checkInput env `ChargeLimit.BoxLaw.DirectWindow.physical true
+  checkInput env `ChargeLimit.BoxLaw.DirectWindow.error true
+  checkInput env `ChargeLimit.BoxLaw.DirectWindow.tracking true
+  checkInput env `ChargeLimit.BoxLaw.DirectWindow.joint true
+  checkInput env `ChargeLimit.BoxLaw.DirectWindow.at_log true
+  checkInput env `ChargeLimit.BoxLaw.DirectWindow.density_limit true
 
 end ChargeLimitAudit

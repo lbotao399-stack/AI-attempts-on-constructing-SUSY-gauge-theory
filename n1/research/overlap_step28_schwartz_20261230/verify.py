@@ -1154,6 +1154,16 @@ INPUTS = (
     "ChargeLimit.BoxLaw.finite_logarithm",
     "ChargeLimit.BoxLaw.amplitude_bounded",
     "ChargeLimit.BoxLaw.FiniteReadings.joint",
+    "ChargeLimit.BoxLaw.classical_pair",
+    "ChargeLimit.BoxLaw.Channel.formula",
+    "ChargeLimit.BoxLaw.Setup.direct",
+    "ChargeLimit.BoxLaw.direct_logarithm",
+    "ChargeLimit.BoxLaw.DirectWindow.physical",
+    "ChargeLimit.BoxLaw.DirectWindow.error",
+    "ChargeLimit.BoxLaw.DirectWindow.tracking",
+    "ChargeLimit.BoxLaw.DirectWindow.joint",
+    "ChargeLimit.BoxLaw.DirectWindow.at_log",
+    "ChargeLimit.BoxLaw.DirectWindow.density_limit",
 )
 
 
