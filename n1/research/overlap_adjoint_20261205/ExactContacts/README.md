@@ -53,7 +53,11 @@ The normalized pair now has a linear variation bound $2D^{n^4}m$ times its massl
 
 [Logarithmic threshold and finite tables](ORDERS.md) derives a fixed power per insertion for every moment of order $j$ with $n^4\le m j\lfloor\log_2 n\rfloor$, for each fixed $m$ at a fixed physical period. The same estimate holds on absolute slot words. For the remaining dyadic test it suffices to take paths with $j\to\infty$ and $j\lfloor\log_2 n\rfloor/n^4\to0$. A single binomial depth linear in volume works for every word and every factorial-scaled moment, with exponential accuracy. The unconditional zero-free disk has radius $c^{n^4}$. A disk with radius a fixed power of the spacing is still open.
 
-## 6. Conditional endpoint and reproduction
+## 6. Finite sampling of the magnetic pair
+
+[Sampling](SAMPLING.md) recovers the P vacuum and every unscaled marked column exactly from one set of positive source strengths. The extraction costs at most $2(12V+1)^9$ times the maximum absolute error for $V=n^4$. One depth linear in $V$ preserves the three physical tests and the sets of simultaneous limits of all separated complex pairs. These are still gauge integrals on the original continuous link space.
+
+## 7. Conditional endpoint and reproduction
 
 `derived_massless` concludes `LatticeGap.Existence ∧ LatticeGap.FinalMassless` from the declared lattice family, disk, `PressureFive`, almost-everywhere condition and `AfterSelection ... FromTests`. The open-mass result also needs the comparison in `FromTestsWithMass`. [The interface](DerivedRoot.lean) quantifies over actual seed data and choices. Its sixteen fields are printed in [the recorded statements](statements.txt). They include field bounds, reflection positivity, rotations, flux, sector and frame limits, charge, expansion, the two Ward conditions, measured law, magnetic signal, periodic estimates, null comparison and common expansion. Field counts describe the interface only.
 

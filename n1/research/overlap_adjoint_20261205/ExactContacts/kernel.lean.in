@@ -82,6 +82,11 @@ def main (args : List String) : IO UInt32 := do
       (`ExactContacts.Volume.exponential_disk, [`ExactContacts.Volume.uniform_near, `ExactContacts.Radial.ap_uniform]),
       (`ExactContacts.Volume.accurate_table, [`ExactContacts.Volume.depth_price, `ExactContacts.Volume.uniform_near, `ExactContacts.Volume.charge_row]),
       (`ExactContacts.Volume.linear_test, [`ExactContacts.Volume.accurate_table, `ExactContacts.Volume.log_escape, `ExactContacts.Volume.log_orders, `ExactContacts.Volume.test_transport]),
+      (`ExactContacts.Sampling.exact_pair, [`ExactContacts.Sampling.quadrature, `ExactContacts.Sampling.empty_sample, `ExactContacts.Sampling.chiral_sample, `ExactContacts.Marked.aligned_pair]),
+      (`ExactContacts.Sampling.finite_grid, [`ExactContacts.Sampling.sample_error, `ExactContacts.Sampling.sample_vacuum, `ExactContacts.Sampling.sample_entry, `ExactContacts.Sampling.cut_error, `ExactContacts.Sampling.det_change]),
+      (`ExactContacts.Sampling.uniform_grid, [`ExactContacts.Sampling.finite_grid, `ExactContacts.Radial.p_ratio, `ExactContacts.Radial.pair_ratio, `ExactContacts.Sampling.budget_change]),
+      (`ExactContacts.Sampling.finite_tests, [`ExactContacts.Sampling.normalized_grid, `ExactContacts.Sampling.finite_grid, `ExactContacts.Radial.comparable_tests]),
+      (`ExactContacts.Sampling.grid_limits, [`ExactContacts.Sampling.uniform_grid, `ExactContacts.Sampling.reference_limits]),
       (`ExactContacts.Marked.outside_tubes, [`ExactContacts.Marked.tree_numerator,
         `ExactContacts.Marked.tree_empty, `ExactContacts.Marked.tube_volume])] do
     let used ← closure s.info [n]
