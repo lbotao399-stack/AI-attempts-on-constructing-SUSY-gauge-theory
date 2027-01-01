@@ -1,6 +1,6 @@
 # The limiting relative pressure and its massless endpoint
 
-[Guide](README.md) · [Interacting estimate](FLATPRESSURE.md) · [Bulk pressure](BULK.md) · [Verification](VERIFY.md)
+[Guide](README.md) · [Massless sampling](NEARRAY.md) · [Interacting estimate](FLATPRESSURE.md) · [Bulk pressure](BULK.md) · [Verification](VERIFY.md)
 
 Use the original fine Wilson integral $Z_W$ and its coarse Pfaffian
 tilt $Z_m$ from [the finite comparison](FLATPRESSURE.md).

@@ -2955,6 +2955,23 @@ open ChargeLimit.Physical
 #check ChargeLimit.Brillouin.fixed
 #check ChargeLimit.Brillouin.lower_loss
 #check ChargeLimit.Brillouin.iterated
+#check ChargeLimit.NearRay.kernel
+#check ChargeLimit.NearRay.sharp
+#check ChargeLimit.NearRay.disk
+#check ChargeLimit.NearRay.backward
+#check ChargeLimit.NearRay.across
+#check ChargeLimit.NearRay.extrapolate
+#check ChargeLimit.NearRay.witness
+#check ChargeLimit.NearRay.good
+#check ChargeLimit.NearRay.exact_sq
+#check ChargeLimit.NearRay.transfer
+#check ChargeLimit.NearRay.point
+#check ChargeLimit.NearRay.grid
+#check ChargeLimit.NearRay.jacobian
+#check ChargeLimit.NearRay.volume_price
+#check ChargeLimit.NearRay.Test.integrate
+#check ChargeLimit.NearRay.Test.haar
+#check ChargeLimit.NearRay.log_toll
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5893,6 +5910,23 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Brillouin.fixed
 #print axioms ChargeLimit.Brillouin.lower_loss
 #print axioms ChargeLimit.Brillouin.iterated
+#print axioms ChargeLimit.NearRay.kernel
+#print axioms ChargeLimit.NearRay.sharp
+#print axioms ChargeLimit.NearRay.disk
+#print axioms ChargeLimit.NearRay.backward
+#print axioms ChargeLimit.NearRay.across
+#print axioms ChargeLimit.NearRay.extrapolate
+#print axioms ChargeLimit.NearRay.witness
+#print axioms ChargeLimit.NearRay.good
+#print axioms ChargeLimit.NearRay.exact_sq
+#print axioms ChargeLimit.NearRay.transfer
+#print axioms ChargeLimit.NearRay.point
+#print axioms ChargeLimit.NearRay.grid
+#print axioms ChargeLimit.NearRay.jacobian
+#print axioms ChargeLimit.NearRay.volume_price
+#print axioms ChargeLimit.NearRay.Test.integrate
+#print axioms ChargeLimit.NearRay.Test.haar
+#print axioms ChargeLimit.NearRay.log_toll
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -7492,5 +7526,22 @@ run_cmd do
   checkInput env `ChargeLimit.Brillouin.fixed true
   checkInput env `ChargeLimit.Brillouin.lower_loss true
   checkInput env `ChargeLimit.Brillouin.iterated true
+  checkInput env `ChargeLimit.NearRay.kernel true
+  checkInput env `ChargeLimit.NearRay.sharp true
+  checkInput env `ChargeLimit.NearRay.disk true
+  checkInput env `ChargeLimit.NearRay.backward true
+  checkInput env `ChargeLimit.NearRay.across true
+  checkInput env `ChargeLimit.NearRay.extrapolate true
+  checkInput env `ChargeLimit.NearRay.witness true
+  checkInput env `ChargeLimit.NearRay.good true
+  checkInput env `ChargeLimit.NearRay.exact_sq true
+  checkInput env `ChargeLimit.NearRay.transfer true
+  checkInput env `ChargeLimit.NearRay.point true
+  checkInput env `ChargeLimit.NearRay.grid true
+  checkInput env `ChargeLimit.NearRay.jacobian true
+  checkInput env `ChargeLimit.NearRay.volume_price true
+  checkInput env `ChargeLimit.NearRay.Test.integrate true
+  checkInput env `ChargeLimit.NearRay.Test.haar true
+  checkInput env `ChargeLimit.NearRay.log_toll true
 
 end ChargeLimitAudit

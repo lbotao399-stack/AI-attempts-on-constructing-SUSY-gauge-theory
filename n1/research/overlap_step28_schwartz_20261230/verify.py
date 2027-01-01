@@ -1516,6 +1516,23 @@ INPUTS = (
     "ChargeLimit.Brillouin.fixed",
     "ChargeLimit.Brillouin.lower_loss",
     "ChargeLimit.Brillouin.iterated",
+    "ChargeLimit.NearRay.kernel",
+    "ChargeLimit.NearRay.sharp",
+    "ChargeLimit.NearRay.disk",
+    "ChargeLimit.NearRay.backward",
+    "ChargeLimit.NearRay.across",
+    "ChargeLimit.NearRay.extrapolate",
+    "ChargeLimit.NearRay.witness",
+    "ChargeLimit.NearRay.good",
+    "ChargeLimit.NearRay.exact_sq",
+    "ChargeLimit.NearRay.transfer",
+    "ChargeLimit.NearRay.point",
+    "ChargeLimit.NearRay.grid",
+    "ChargeLimit.NearRay.jacobian",
+    "ChargeLimit.NearRay.volume_price",
+    "ChargeLimit.NearRay.Test.integrate",
+    "ChargeLimit.NearRay.Test.haar",
+    "ChargeLimit.NearRay.log_toll",
 )
 
 
