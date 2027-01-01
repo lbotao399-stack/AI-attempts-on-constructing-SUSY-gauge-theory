@@ -2430,6 +2430,17 @@ open ChargeLimit.Physical
 #check ChargeLimit.Infrared.conventional
 #check ChargeLimit.Infrared.fourfold
 #check ChargeLimit.Infrared.limit
+#check ChargeLimit.HardStep.measured
+#check ChargeLimit.HardStep.form
+#check ChargeLimit.HardStep.identity
+#check ChargeLimit.HardStep.integrated
+#check ChargeLimit.HardStep.logarithm
+#check ChargeLimit.HardStep.limit
+#check ChargeLimit.HardStep.quartic
+#check ChargeLimit.HardStep.secant
+#check ChargeLimit.HardStep.error
+#check ChargeLimit.HardStep.measured_log
+#check ChargeLimit.HardStep.measured_limit
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4843,6 +4854,17 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Infrared.conventional
 #print axioms ChargeLimit.Infrared.fourfold
 #print axioms ChargeLimit.Infrared.limit
+#print axioms ChargeLimit.HardStep.measured
+#print axioms ChargeLimit.HardStep.form
+#print axioms ChargeLimit.HardStep.identity
+#print axioms ChargeLimit.HardStep.integrated
+#print axioms ChargeLimit.HardStep.logarithm
+#print axioms ChargeLimit.HardStep.limit
+#print axioms ChargeLimit.HardStep.quartic
+#print axioms ChargeLimit.HardStep.secant
+#print axioms ChargeLimit.HardStep.error
+#print axioms ChargeLimit.HardStep.measured_log
+#print axioms ChargeLimit.HardStep.measured_limit
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5940,5 +5962,9 @@ run_cmd do
   checkInput env `ChargeLimit.Infrared.conventional true
   checkInput env `ChargeLimit.Infrared.fourfold true
   checkInput env `ChargeLimit.Infrared.limit true
+  checkInput env `ChargeLimit.HardStep.measured true
+  checkInput env `ChargeLimit.HardStep.identity true
+  checkInput env `ChargeLimit.HardStep.limit true
+  checkInput env `ChargeLimit.HardStep.measured_limit true
 
 end ChargeLimitAudit

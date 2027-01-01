@@ -1029,6 +1029,10 @@ INPUTS = (
     "ChargeLimit.Infrared.conventional",
     "ChargeLimit.Infrared.fourfold",
     "ChargeLimit.Infrared.limit",
+    "ChargeLimit.HardStep.measured",
+    "ChargeLimit.HardStep.identity",
+    "ChargeLimit.HardStep.limit",
+    "ChargeLimit.HardStep.measured_limit",
 )
 
 
