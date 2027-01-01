@@ -99,6 +99,8 @@ small **total** squared chord of the coarse field, uniformly in period.
 [Conditional Haar concentration](GIBBS.md) bounds the mean squared
 displacement per free link by `O(1/β)` and gives exponentially small
 tails in the number of free links under the same type of hypothesis.
+[The Haar exponent](VOLUME.md) gives a log cost of `(3/2) log β + O(1)`
+per free link relative to the maximum.
 [Uniform classical comparison](COLD.md) bounds the total error
 between integrated log cost and global minimum by `O(N⁴/β)`.
 [A varying-period Schur limit](JOINT.md) allows changing velocities

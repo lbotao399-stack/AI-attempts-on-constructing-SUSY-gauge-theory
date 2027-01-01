@@ -837,6 +837,10 @@ INPUTS = (
     "ChargeLimit.Gibbs.schur_estimate",
     "ChargeLimit.Gibbs.relative",
     "ChargeLimit.Gibbs.varying",
+    "ChargeLimit.Gibbs.Volume.sectionAt",
+    "ChargeLimit.Gibbs.Volume.cubic_mass",
+    "ChargeLimit.Gibbs.entropy",
+    "ChargeLimit.Gibbs.entropy_limit",
 )
 
 

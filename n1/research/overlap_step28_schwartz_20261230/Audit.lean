@@ -2107,6 +2107,11 @@ open ChargeLimit.Physical
 #check ChargeLimit.Gibbs.relative
 #check ChargeLimit.Gibbs.ray_error
 #check ChargeLimit.Gibbs.varying
+#check ChargeLimit.Gibbs.Volume.swap
+#check ChargeLimit.Gibbs.Volume.cubic_mass
+#check ChargeLimit.Gibbs.Volume.thermal_scale
+#check ChargeLimit.Gibbs.entropy
+#check ChargeLimit.Gibbs.entropy_limit
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4197,6 +4202,11 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Gibbs.relative
 #print axioms ChargeLimit.Gibbs.ray_error
 #print axioms ChargeLimit.Gibbs.varying
+#print axioms ChargeLimit.Gibbs.Volume.swap
+#print axioms ChargeLimit.Gibbs.Volume.cubic_mass
+#print axioms ChargeLimit.Gibbs.Volume.thermal_scale
+#print axioms ChargeLimit.Gibbs.entropy
+#print axioms ChargeLimit.Gibbs.entropy_limit
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5080,5 +5090,9 @@ run_cmd do
   checkInput env `ChargeLimit.Gibbs.schur_estimate true
   checkInput env `ChargeLimit.Gibbs.relative true
   checkInput env `ChargeLimit.Gibbs.varying true
+  checkInput env `ChargeLimit.Gibbs.Volume.sectionAt true
+  checkInput env `ChargeLimit.Gibbs.Volume.cubic_mass true
+  checkInput env `ChargeLimit.Gibbs.entropy true
+  checkInput env `ChargeLimit.Gibbs.entropy_limit true
 
 end ChargeLimitAudit

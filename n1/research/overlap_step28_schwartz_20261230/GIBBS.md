@@ -1,6 +1,6 @@
 # Conditional Haar fluctuations at a global Wilson maximum
 
-[Construction](CONSTRUCTION.md) · [Uniform classical comparison](COLD.md) · [Tree disintegration](TREEHAAR.md) · [Global gap](GLOBALGAP.md) · [Integrated rate](GAUGERATE.md) · [Verification](VERIFY.md)
+[Construction](CONSTRUCTION.md) · [Intrinsic Haar exponent](VOLUME.md) · [Uniform classical comparison](COLD.md) · [Tree disintegration](TREEHAAR.md) · [Global gap](GLOBALGAP.md) · [Integrated rate](GAUGERATE.md) · [Verification](VERIFY.md)
 
 ## Volume dependence
 
