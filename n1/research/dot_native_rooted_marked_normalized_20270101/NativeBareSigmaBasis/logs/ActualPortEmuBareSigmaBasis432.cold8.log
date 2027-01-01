@@ -1,0 +1,58 @@
+ActualPortEmuBareSigmaBasis432.lean:16:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortSigmaBareLower432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortEmuBareSigmaBasis432.lean:18:76: warning: This simp argument is unused:
+  basis_apply
+
+Hint: Omit it from the simp argument list.
+  simp [actualPortSigmaBareBasis432, ̲hi, ̲actualPortMarkedLowerReaderSource432,b̵a̵s̵i̵s̵_̵a̵p̵p̵l̵y̵,̵ ̲mul_ite]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortEmuBareSigmaBasis432.lean:20:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortSigmaBareUpper432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortEmuBareSigmaBasis432.lean:23:76: warning: This simp argument is unused:
+  basis_apply
+
+Hint: Omit it from the simp argument list.
+  simp [actualPortSigmaBareBasis432, ̲hi, ̲actualPortMarkedUpperReaderSource432,b̵a̵s̵i̵s̵_̵a̵p̵p̵l̵y̵,̵ ̲Pi.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortEmuBareSigmaBasis432.lean:43:19: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵u̵t̵M̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵j̵]̵[̲c̲u̲t̲M̲,̲ ̲P̲i̲.̲s̲i̲n̲g̲l̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortEmuBareSigmaBasis432.lean:43:41: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵u̵t̵M̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵j̵]̵[̲c̲u̲t̲M̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲d̲i̲a̲g̲o̲n̲a̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortEmuBareSigmaBasis432.lean:44:19: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵u̵t̵M̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵]̵[̲c̲u̲t̲M̲,̲ ̲P̲i̲.̲s̲i̲n̲g̲l̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortEmuBareSigmaBasis432.lean:44:41: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵u̵t̵M̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵]̵[̲c̲u̲t̲M̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲d̲i̲a̲g̲o̲n̲a̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortSigmaBareLower432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortSigmaBareUpper432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortSigmaBareLowerInverse432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortSigmaGrassLowerInverse432' depends on axioms: [propext, Classical.choice, Quot.sound]

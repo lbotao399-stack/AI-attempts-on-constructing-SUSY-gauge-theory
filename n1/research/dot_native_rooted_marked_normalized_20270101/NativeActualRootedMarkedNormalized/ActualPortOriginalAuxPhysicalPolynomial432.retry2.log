@@ -1,0 +1,30 @@
+ActualPortOriginalAuxPhysicalPolynomial432.lean:30:101: warning: This simp argument is unused:
+  Fintype.sum_sum_type
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵S̵i̵g̵m̵a̵L̵i̵n̵e̵a̵r̵E̵m̵b̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵A̵u̵x̵B̵l̵o̵c̵k̵B̵a̵s̵i̵s̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵t̵o̵L̵i̵n̵'̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵V̵e̵c̵,̵F̵i̵n̵t̵y̵p̵e̵.̵s̵u̵m̵_̵s̵u̵m̵_̵t̵y̵p̵e̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲S̲i̲g̲m̲a̲L̲i̲n̲e̲a̲r̲E̲m̲b̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲A̲u̲x̲B̲l̲o̲c̲k̲B̲a̲s̲i̲s̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲o̲L̲i̲n̲'̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲V̲e̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortOriginalAuxPhysicalPolynomial432.lean:32:101: warning: This simp argument is unused:
+  Fintype.sum_sum_type
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵S̵i̵g̵m̵a̵L̵i̵n̵e̵a̵r̵E̵m̵b̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵A̵u̵x̵B̵l̵o̵c̵k̵B̵a̵s̵i̵s̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵t̵o̵L̵i̵n̵'̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵V̵e̵c̵,̵F̵i̵n̵t̵y̵p̵e̵.̵s̵u̵m̵_̵s̵u̵m̵_̵t̵y̵p̵e̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲S̲i̲g̲m̲a̲L̲i̲n̲e̲a̲r̲E̲m̲b̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲A̲u̲x̲B̲l̲o̲c̲k̲B̲a̲s̲i̲s̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲o̲L̲i̲n̲'̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲V̲e̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortOriginalAuxPhysicalPolynomial432.lean:78:33: warning: Variable name `k` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortOriginalAuxPhysicalPolynomial432.lean:79:19: warning: Variable name `hU` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Paper.actualPortAuxBlockSigmaEmb432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxSigmaReindex432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalAuxSigma432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalPhysicalMarkedPolynomial432' depends on axioms: [propext, Classical.choice, Quot.sound]

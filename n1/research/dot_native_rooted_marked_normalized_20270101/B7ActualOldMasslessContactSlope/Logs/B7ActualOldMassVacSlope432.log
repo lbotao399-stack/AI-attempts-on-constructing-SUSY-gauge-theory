@@ -1,0 +1,15 @@
+src/B7ActualOldMassVacSlope432.lean:24:0: warning: automatically included section variable(s) unused in theorem `B7ActualOldOriginalObsGauge.oldMassVac_hasDeriv`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+src/B7ActualOldMassVacSlope432.lean:34:0: warning: automatically included section variable(s) unused in theorem `B7ActualOldOriginalObsGauge.oldMassVac_ordered_affine`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'B7ActualOldOriginalObsGauge.oldMassVac_hasDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.oldMassVac_actual_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.oldMassVac_actual_P' depends on axioms: [propext, Classical.choice, Quot.sound]
