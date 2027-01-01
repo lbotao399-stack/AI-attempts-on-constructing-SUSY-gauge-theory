@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldOrdinaryVariableSpinReal432": "832166e82b6d628a0b5da72f861cce0bc48188faaa0570628211cc6f41642347",
+    "ActualOldOrdinaryWilsonRealCone432": "2184fa143f0f9571a8f25652be5864ba55c2e793c2e008b2738222284a30fa60"
+  },
+  "exit": 0,
+  "logSHA256": "e284511d90d547225be35fc6c951c8b55c7f724acdceac59773c7927e7d14a8a",
+  "module": "ActualOldOrdinaryVariableBandRealCone432",
+  "objectSHA256": "26762ffb31a6b6ff3f81e896aeb773f6ef80b70c19917ff177f0609b9e4f4320",
+  "planSHA256": "f7dfade6246ad502287a027ced1713d036b50fc3af07507edff50ad6f1285bf5",
+  "sourceSHA256": "86cec7c19f4f85148a16f17e8a6b202f399efc7971583626549136f864290f29",
+  "wallSeconds": 29.57023309300712
+}

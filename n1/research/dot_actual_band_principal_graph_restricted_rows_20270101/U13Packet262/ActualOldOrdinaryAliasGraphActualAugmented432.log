@@ -1,0 +1,20 @@
+ActualOldOrdinaryAliasGraphActualAugmented432.lean:63:17: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵C̵o̵a̵r̵s̵e̵E̵m̵p̵t̵y̵J̵o̵i̵n̵4̵3̵2̵,̵s̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲C̲o̲a̲r̲s̲e̲E̲m̲p̲t̲y̲J̲o̲i̲n̲4̲3̲2̲,̲ ̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryAliasGraphActualAugmented432.lean:99:15: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵i̵f̵_̵t̵r̵u̵e̵,̵o̵n̵e̵_̵m̵u̵l̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵C̵o̵a̵r̵s̵e̵E̵m̵p̵t̵y̵J̵o̵i̵n̵4̵3̵2̵,̵s̵]̵[̲i̲f̲_̲t̲r̲u̲e̲,̲ ̲o̲n̲e̲_̲m̲u̲l̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲C̲o̲a̲r̲s̲e̲E̲m̲p̲t̲y̲J̲o̲i̲n̲4̲3̲2̲,̲ ̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryActualAugmentedFinePlus432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryActualAugmentedCoarseMinus432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
