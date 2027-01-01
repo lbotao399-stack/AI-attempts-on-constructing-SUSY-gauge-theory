@@ -808,6 +808,14 @@ INPUTS = (
     "ChargeLimit.Chart.Bounds.reduced",
     "ChargeLimit.Chart.Bounds.coarseRow",
     "ChargeLimit.Chart.Bounds.locality",
+    "ChargeLimit.Chart.Coordinates.ambient",
+    "ChargeLimit.Chart.Coordinates.log",
+    "ChargeLimit.Chart.Coordinates.data",
+    "ChargeLimit.Chart.Coordinates.distance",
+    "ChargeLimit.Chart.Coordinates.Control.point",
+    "ChargeLimit.Chart.Coordinates.Control.radius",
+    "ChargeLimit.Chart.Coordinates.Control.constant",
+    "ChargeLimit.Chart.Coordinates.global_extrema",
 )
 
 

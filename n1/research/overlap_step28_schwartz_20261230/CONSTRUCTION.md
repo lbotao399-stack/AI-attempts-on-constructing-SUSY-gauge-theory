@@ -91,6 +91,9 @@ stationary section at zero equals the independent tree optimizer.
 case and smooth with the cutoff. The Hessian has exponential row
 tails and its cold value agrees with the integrated vacuum coefficient
 after the Taylor factor of one half.
+[A global fiber gap](GLOBALGAP.md) identifies every extremizer after
+tree reduction and bounds the actual weight by Gaussian decay for
+small **total** squared chord of the coarse field, uniformly in period.
 [The exact tree measure](TREEHAAR.md) splits the full fine integral into
 4 coarse links, 45 free links and 15 anchored vertex matrices per cell.
 The conditional identities hold at every prescribed coarse field.

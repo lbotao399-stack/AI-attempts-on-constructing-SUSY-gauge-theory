@@ -1,6 +1,6 @@
 # Optimizing the actual finite gauge weight before taking the limit
 
-[Verification](VERIFY.md) · [Relative gauge](FOREST.md) · [Nonlinear Hessian](SMALLCHART.md) · [Conditional concentration](LAPLACE.md) · [Integrated limit](INTEGRATED.md) · [Integrated rate](GAUGERATE.md) · [Quadratic coefficients](TREE.md) · [Signed force](SCORE.md) · [Chiral tests](DISPERSION.md) · [Construction](CONSTRUCTION.md)
+[Verification](VERIFY.md) · [Global fiber gap](GLOBALGAP.md) · [Relative gauge](FOREST.md) · [Nonlinear Hessian](SMALLCHART.md) · [Conditional concentration](LAPLACE.md) · [Integrated limit](INTEGRATED.md) · [Integrated rate](GAUGERATE.md) · [Quadratic coefficients](TREE.md) · [Signed force](SCORE.md) · [Chiral tests](DISPERSION.md) · [Construction](CONSTRUCTION.md)
 
 ## What can be interchanged
 

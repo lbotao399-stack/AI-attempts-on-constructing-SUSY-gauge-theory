@@ -1,6 +1,6 @@
 # Stationary action on physical coarse coordinates
 
-[Construction](CONSTRUCTION.md) · [Stationary existence](STATIONARY.md) · [Response](GREEN.md) · [Integrated vacuum](VACUUMSCHUR.md) · [Verification](VERIFY.md)
+[Construction](CONSTRUCTION.md) · [Global fiber gap](GLOBALGAP.md) · [Stationary existence](STATIONARY.md) · [Response](GREEN.md) · [Integrated vacuum](VACUUMSCHUR.md) · [Verification](VERIFY.md)
 
 For the stationary section $P_s(A)$ on a prescribed coarse array
 $A$, set $J_s(A)=S_s(P_s(A))$. The functions are

@@ -2057,6 +2057,20 @@ open ChargeLimit.Physical
 #check ChargeLimit.Chart.Bounds.classical_bounds
 #check ChargeLimit.Chart.Bounds.integrated
 #check ChargeLimit.Chart.Bounds.locality
+#check ChargeLimit.Chart.Coordinates.genuine
+#check ChargeLimit.Chart.Coordinates.patch
+#check ChargeLimit.Chart.Coordinates.seed_mass
+#check ChargeLimit.Chart.Coordinates.mass_le
+#check ChargeLimit.Chart.Coordinates.group_fiber
+#check ChargeLimit.Chart.Coordinates.control
+#check ChargeLimit.Chart.Coordinates.Control.gap
+#check ChargeLimit.Chart.Coordinates.Control.best
+#check ChargeLimit.Chart.Coordinates.Control.minimizes_iff
+#check ChargeLimit.Chart.Coordinates.Control.maximizes_iff
+#check ChargeLimit.Chart.Coordinates.Control.gaussian
+#check ChargeLimit.Chart.Coordinates.Control.profile
+#check ChargeLimit.Chart.Coordinates.Control.classical_gap
+#check ChargeLimit.Chart.Coordinates.global_extrema
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4097,6 +4111,20 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Chart.Bounds.classical_bounds
 #print axioms ChargeLimit.Chart.Bounds.integrated
 #print axioms ChargeLimit.Chart.Bounds.locality
+#print axioms ChargeLimit.Chart.Coordinates.genuine
+#print axioms ChargeLimit.Chart.Coordinates.patch
+#print axioms ChargeLimit.Chart.Coordinates.seed_mass
+#print axioms ChargeLimit.Chart.Coordinates.mass_le
+#print axioms ChargeLimit.Chart.Coordinates.group_fiber
+#print axioms ChargeLimit.Chart.Coordinates.control
+#print axioms ChargeLimit.Chart.Coordinates.Control.gap
+#print axioms ChargeLimit.Chart.Coordinates.Control.best
+#print axioms ChargeLimit.Chart.Coordinates.Control.minimizes_iff
+#print axioms ChargeLimit.Chart.Coordinates.Control.maximizes_iff
+#print axioms ChargeLimit.Chart.Coordinates.Control.gaussian
+#print axioms ChargeLimit.Chart.Coordinates.Control.profile
+#print axioms ChargeLimit.Chart.Coordinates.Control.classical_gap
+#print axioms ChargeLimit.Chart.Coordinates.global_extrema
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4951,5 +4979,13 @@ run_cmd do
   checkInput env `ChargeLimit.Chart.Bounds.reduced true
   checkInput env `ChargeLimit.Chart.Bounds.coarseRow true
   checkInput env `ChargeLimit.Chart.Bounds.locality true
+  checkInput env `ChargeLimit.Chart.Coordinates.ambient true
+  checkInput env `ChargeLimit.Chart.Coordinates.log true
+  checkInput env `ChargeLimit.Chart.Coordinates.data true
+  checkInput env `ChargeLimit.Chart.Coordinates.distance true
+  checkInput env `ChargeLimit.Chart.Coordinates.Control.point true
+  checkInput env `ChargeLimit.Chart.Coordinates.Control.radius true
+  checkInput env `ChargeLimit.Chart.Coordinates.Control.constant true
+  checkInput env `ChargeLimit.Chart.Coordinates.global_extrema true
 
 end ChargeLimitAudit
