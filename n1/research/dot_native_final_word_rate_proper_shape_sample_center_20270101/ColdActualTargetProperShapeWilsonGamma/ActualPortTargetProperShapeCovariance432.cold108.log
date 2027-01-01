@@ -1,0 +1,6 @@
+'Paper.actualPortNativeShapeReindexTwist432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeShapeSymHermitian432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeShapeSymGrading432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeShapeRealHermitian432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeShapeRealGrading432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeShapeMatrixHermitian432' depends on axioms: [propext, Classical.choice, Quot.sound]
