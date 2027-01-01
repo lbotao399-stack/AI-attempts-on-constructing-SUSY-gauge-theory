@@ -1,0 +1,14 @@
+ActualOldNativeDetShiftedDifferenceL1432.lean:10:69: warning: Variable name `hE` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldNativeDetShiftedDifferenceL1432.lean:31:53: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldNativeDetShiftedDifferenceL1432.lean:31:53: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualOldNativeDetShiftedDifferenceL1432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

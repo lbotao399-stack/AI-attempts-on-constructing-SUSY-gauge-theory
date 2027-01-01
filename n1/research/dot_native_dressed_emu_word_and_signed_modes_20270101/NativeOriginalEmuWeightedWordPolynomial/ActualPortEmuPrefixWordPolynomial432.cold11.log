@@ -1,0 +1,5 @@
+'Paper.actualPortEmuPrefixSigmaWordAppend432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuPrefixWordEvalAppend432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuPrefixTermMulEval432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuPrefixWordPolyMulEval432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalEmuWordPolyBeam432' depends on axioms: [propext, Classical.choice, Quot.sound]
