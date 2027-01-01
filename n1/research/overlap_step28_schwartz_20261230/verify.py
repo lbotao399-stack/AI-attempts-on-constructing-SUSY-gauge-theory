@@ -1024,6 +1024,11 @@ INPUTS = (
     "ChargeLimit.Screening.discrete",
     "ChargeLimit.Annulus.logarithm",
     "ChargeLimit.Annulus.angular",
+    "ChargeLimit.Infrared.term_bound",
+    "ChargeLimit.Infrared.logarithm",
+    "ChargeLimit.Infrared.conventional",
+    "ChargeLimit.Infrared.fourfold",
+    "ChargeLimit.Infrared.limit",
 )
 
 

@@ -217,6 +217,7 @@ import ChargeLimit.ScreenPolar
 import ChargeLimit.APBilinear
 import ChargeLimit.APNormalization
 import ChargeLimit.AnnLog
+import ChargeLimit.IRLimit
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

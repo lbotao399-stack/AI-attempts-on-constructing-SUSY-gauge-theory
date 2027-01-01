@@ -2421,6 +2421,15 @@ open ChargeLimit.Physical
 #check ChargeLimit.Annulus.fifth
 #check ChargeLimit.Annulus.boundary
 #check ChargeLimit.Annulus.midpoint
+#check ChargeLimit.Infrared.smooth
+#check ChargeLimit.Infrared.at_zero
+#check ChargeLimit.Infrared.uniform
+#check ChargeLimit.Infrared.term_bound
+#check ChargeLimit.Infrared.logarithm
+#check ChargeLimit.Infrared.replacement
+#check ChargeLimit.Infrared.conventional
+#check ChargeLimit.Infrared.fourfold
+#check ChargeLimit.Infrared.limit
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4825,6 +4834,15 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Annulus.fifth
 #print axioms ChargeLimit.Annulus.boundary
 #print axioms ChargeLimit.Annulus.midpoint
+#print axioms ChargeLimit.Infrared.smooth
+#print axioms ChargeLimit.Infrared.at_zero
+#print axioms ChargeLimit.Infrared.uniform
+#print axioms ChargeLimit.Infrared.term_bound
+#print axioms ChargeLimit.Infrared.logarithm
+#print axioms ChargeLimit.Infrared.replacement
+#print axioms ChargeLimit.Infrared.conventional
+#print axioms ChargeLimit.Infrared.fourfold
+#print axioms ChargeLimit.Infrared.limit
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5917,5 +5935,10 @@ run_cmd do
   checkInput env `ChargeLimit.Screening.discrete true
   checkInput env `ChargeLimit.Annulus.logarithm true
   checkInput env `ChargeLimit.Annulus.angular true
+  checkInput env `ChargeLimit.Infrared.term_bound true
+  checkInput env `ChargeLimit.Infrared.logarithm true
+  checkInput env `ChargeLimit.Infrared.conventional true
+  checkInput env `ChargeLimit.Infrared.fourfold true
+  checkInput env `ChargeLimit.Infrared.limit true
 
 end ChargeLimitAudit

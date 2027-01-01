@@ -49,6 +49,6 @@ The norm here is Euclidean. In [AnnLog](ChargeLimit/AnnLog.lean),
   of cells and the outer sphere costs at most
   \(48\cdot2\pi^2\log 8\), uniformly in \(N\).
 
-This result treats the homogeneous sum. Identifying its role in the
-massless response requires estimates on the difference between the
-full two-hop kernel and its value after rescaling at the origin.
+[The massless logarithm](SCREENING.md) uses this result after
+bounding the difference between the full two-hop kernel and its
+homogeneous approximation, including the lowest AP modes.
