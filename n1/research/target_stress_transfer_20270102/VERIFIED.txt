@@ -1,0 +1,61 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T01:25:25+08:00
+Source base 8f32209d063c7bc294085a3cdd08cdcd20ff79d9
+Rapid stress paper SHA256 9fc2b199a2fb1bdfe694388f37025178a810706aaf86d223c07e7fc1a95316d6
+95 upstream source pins, 95 verified object files
+36 new modules, 1 import and query file, two separate output directories
+108 public theorems and 40 public definitions
+148 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 e8df848646b2f41ef22e21e862bf62576d8e17fb46129bf1ce38d5bd77f1d4e3
+36ae833114dd27bab2cc10f16b7730952d416461764df6e901000eb02c12a148 MODULES.sha256
+9b6ba7d1dcfa4a6ddffa0a26b1dc854243229435534eafdfb8f69672d7a34d54 declarations.tsv
+906b77a3f10c29bb919e454297c72fd85efafd8a129023ab3ee7aaff8468f594 upstream.tsv
+c03e6d537c1efa5b39d9cb7b824e5421bf78e3ef9aa3dbf0175ca105c3559ea0 outputs.sha256
+8cae0ebcbfb3abb8fe507602092685b005cb9733ec78f5c507d3247bcf4b2636 upstream-objects.sha256
+ade35dbe1ea7d9ccc5a88881150549080c8a077eb19fb657a678ba1c69955aac axioms.json
+b1e406dd16079449a4653d92f19651e4f1536508914283992364300d8203ecc8 verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetStressTransfer/Generator 2027-01-02T01:25:30+08:00
+ok TargetStressTransfer/Translated 2027-01-02T01:25:34+08:00
+ok TargetStressTransfer/Average 2027-01-02T01:25:39+08:00
+ok TargetStressTransfer/Edges 2027-01-02T01:25:43+08:00
+ok TargetStressTransfer/Separation 2027-01-02T01:25:46+08:00
+ok TargetStressTransfer/Compression 2027-01-02T01:25:51+08:00
+ok TargetStressTransfer/OrbitDerivative 2027-01-02T01:25:55+08:00
+ok TargetStressTransfer/MatrixEntry 2027-01-02T01:26:00+08:00
+ok TargetStressTransfer/Blocks 2027-01-02T01:26:04+08:00
+ok TargetStressTransfer/Orders 2027-01-02T01:26:08+08:00
+ok TargetStressTransfer/Support 2027-01-02T01:26:12+08:00
+ok TargetStressTransfer/Increment 2027-01-02T01:26:16+08:00
+ok TargetStressTransfer/Parts 2027-01-02T01:26:20+08:00
+ok TargetStressTransfer/Dilation 2027-01-02T01:26:25+08:00
+ok TargetStressTransfer/Moment 2027-01-02T01:26:29+08:00
+ok TargetStressTransfer/Deviation 2027-01-02T01:26:33+08:00
+ok TargetStressTransfer/Low 2027-01-02T01:26:37+08:00
+ok TargetStressTransfer/Scale 2027-01-02T01:26:41+08:00
+ok TargetStressTransfer/Profile 2027-01-02T01:26:45+08:00
+ok TargetStressTransfer/Native 2027-01-02T01:26:49+08:00
+ok TargetStressTransfer/Graph 2027-01-02T01:26:53+08:00
+ok TargetStressTransfer/Product 2027-01-02T01:26:57+08:00
+ok TargetStressTransfer/RealCharge 2027-01-02T01:27:01+08:00
+ok TargetStressTransfer/Mollifier 2027-01-02T01:27:05+08:00
+ok TargetStressTransfer/Action 2027-01-02T01:27:09+08:00
+ok TargetStressTransfer/Common 2027-01-02T01:27:13+08:00
+ok TargetStressTransfer/Linearity 2027-01-02T01:27:17+08:00
+ok TargetStressTransfer/TestTopology 2027-01-02T01:27:23+08:00
+ok TargetStressTransfer/Category 2027-01-02T01:27:28+08:00
+ok TargetStressTransfer/Difference 2027-01-02T01:27:32+08:00
+ok TargetStressTransfer/Original 2027-01-02T01:27:35+08:00
+ok TargetStressTransfer/Compact 2027-01-02T01:27:40+08:00
+ok TargetStressTransfer/Fixed 2027-01-02T01:27:44+08:00
+ok TargetStressTransfer/Numerical 2027-01-02T01:27:48+08:00
+ok TargetStressTransfer/MatrixTest 2027-01-02T01:27:52+08:00
+ok TargetStressTransfer/Final 2027-01-02T01:27:56+08:00
+ok CheckStressTransfer 2027-01-02T01:27:59+08:00
+byte-exact
+Cold verification finished 2027-01-02T01:27:59+08:00
+Independent process, leanchecker -v --fresh CheckStressTransfer
+replaying CheckStressTransfer with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 20:18.66
+Maximum resident set size (kbytes): 8344804
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T01:47:45+08:00
