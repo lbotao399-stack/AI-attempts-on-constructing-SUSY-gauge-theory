@@ -1,0 +1,31 @@
+ActualPortMarkedLightHoist432.lean:16:0: warning: automatically included section variable(s) unused in theorem `YM.CF.Fock.actualPortLightCoil_hit432`:
+  [LinearOrder n]
+  [LinearOrder m]
+  [Fintype n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder n] [LinearOrder m] [Fintype n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortMarkedLightHoist432.lean:20:0: warning: automatically included section variable(s) unused in theorem `YM.CF.Fock.actualPortLightKnot_empty432`:
+  [Fintype m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortMarkedLightHoist432.lean:21:0: warning: automatically included section variable(s) unused in theorem `YM.CF.Fock.actualPortLightKnots432`:
+  [Fintype m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortMarkedLightHoist432.lean:35:10: warning: This simp argument is unused:
+  act_neg
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵a̵c̵t̵_̵n̵e̵g̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'YM.CF.Fock.actualPortLightHoops432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Fock.actualPortLightHoist_put432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Fock.actualPortLightHoist_t432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Fock.actualPortLightKnotW432' depends on axioms: [propext, Classical.choice, Quot.sound]

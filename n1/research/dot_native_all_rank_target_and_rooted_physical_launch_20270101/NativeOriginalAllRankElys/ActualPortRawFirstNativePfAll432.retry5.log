@@ -1,0 +1,2 @@
+'Paper.actualPortRawFirstNativePfAll432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortRawFirstNativeBerezinAll432' depends on axioms: [propext, Classical.choice, Quot.sound]

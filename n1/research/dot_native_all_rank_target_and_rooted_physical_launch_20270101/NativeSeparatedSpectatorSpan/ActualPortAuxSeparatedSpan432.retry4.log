@@ -1,0 +1,22 @@
+ActualPortAuxSeparatedSpan432.lean:17:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortAuxAvoidAppendNative432`:
+  [LinearOrder (AuxTx432 N)]
+  [LinearOrder (AuxTx432 N ⊕ AuxTx432 N)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (AuxTx432 N)] [LinearOrder (AuxTx432 N ⊕ AuxTx432 N)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortAuxSeparatedSpan432.lean:24:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortAuxAwayOneNative432`:
+  [LinearOrder (AuxTx432 N)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (AuxTx432 N)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortAuxSeparatedSpan432.lean:28:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortAuxAwayWordNative432`:
+  [LinearOrder (AuxTx432 N)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (AuxTx432 N)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortAuxAwayMulNative432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxSpanReplaceNative432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxWholeSeparatedNative432' depends on axioms: [propext, Classical.choice, Quot.sound]

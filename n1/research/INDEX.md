@@ -7,13 +7,13 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | topic | directories |
 |---|---:|
 | [Adjoint overlap construction: the proof notes](#adjoint-overlap-construction-the-proof-notes) | 1 |
-| [Adjoint overlap construction: supplements and reviews by milestone](#adjoint-overlap-construction-supplements-and-reviews-by-milestone) | 264 |
+| [Adjoint overlap construction: supplements and reviews by milestone](#adjoint-overlap-construction-supplements-and-reviews-by-milestone) | 265 |
 | [Adjoint overlap construction: lemmas for the formal proof](#adjoint-overlap-construction-lemmas-for-the-formal-proof) | 117 |
 | [Mass gap: continuum theorem (H1)](#mass-gap-continuum-theorem-h1) | 95 |
 | [Mass gap: lattice input (U1)](#mass-gap-lattice-input-u1) | 643 |
 | [Wilson-Majorana route](#wilson-majorana-route) | 99 |
 | [Study of published constructions](#study-of-published-constructions) | 27 |
-| [Other](#other) | 135 |
+| [Other](#other) | 134 |
 
 ## Adjoint overlap construction: the proof notes
 
@@ -162,6 +162,7 @@ Limits and actual Hardy sources (D), current and contacts (E), source assays (NP
 | [`dot_g2201_finite_moment_20261230`](dot_g2201_finite_moment_20261230) | 7 | Finite-energy conditional moment bound and ordered CAR contact (Lean 4.32) |  |
 | [`dot_historical_five_pr_intake_20270101`](dot_historical_five_pr_intake_20270101) | 4 | Historical source intake: five original PRs |  |
 | [`dot_native_all_rank_fermion_and_physical_quadratic_20270101`](dot_native_all_rank_fermion_and_physical_quadratic_20270101) | 58 | Exact native marked change of cut and registered physical quadratic suppliers |  |
+| [`dot_native_all_rank_target_and_rooted_physical_launch_20270101`](dot_native_all_rank_target_and_rooted_physical_launch_20270101) | 103 | Original all-rank finite fermion source and complete rooted scalar budgets |  |
 | [`dot_native_anchor_swap_replay_20261231`](dot_native_anchor_swap_replay_20261231) | 4 | Exact native replay: stationary cover anchor and dependent Laurent swaps |  |
 | [`dot_native_clean_replay_AP_seam_and_scalar_smooth_startup_20270101`](dot_native_clean_replay_AP_seam_and_scalar_smooth_startup_20270101) | 59 | Exact native clean replay, AP seam and scalar smooth startup |  |
 | [`dot_native_corrected_ordinary_transfer_and_old_read_sources_20270101`](dot_native_corrected_ordinary_transfer_and_old_read_sources_20270101) | 84 | Corrected ordinary transfer, fixed-tag pair law, and original occupied read sources |  |
@@ -1420,7 +1421,6 @@ Reproduction and audit of the October and November 2026 manuscripts of OpenAI.
 | [`target_actual_board_20261231`](target_actual_board_20261231) | 11 | Step 16. Exact torus shift/reflection covariance, actual-board carrier, and centered-grid atlas bridge |  |
 | [`target_auxiliary_positive_20261231`](target_auxiliary_positive_20261231) | 33 | Step 5 in Lean: prove `TargetReconstruction.AuxiliaryPositive` (all 8/8 `#2440` statements) |  |
 | [`target_bare_clover_20270101`](target_bare_clover_20270101) | 57 | A centered bare reference and its exact finite-lattice comparison |  |
-| [`target_bare_list_20270101`](target_bare_list_20270101) | 7 | The one list with one bare presentation |  |
 | [`target_bare_transport_20270101`](target_bare_transport_20270101) | 36 | One presentation and a marked slot for the bare array |  |
 | [`target_broad_motion_20261231`](target_broad_motion_20261231) | 24 | Broad half-disjoined OS motions and global Spin(4) chart read in Lean 4.32 |  |
 | [`target_broad_os_core_20261231`](target_broad_os_core_20261231) | 18 | Broad OS core, chain-energy bounds, and past-word embedding from periodic smeared correlations |  |

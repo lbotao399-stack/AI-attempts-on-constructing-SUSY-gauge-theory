@@ -1,0 +1,2 @@
+'B7ActualOldOriginalObsGauge.original_chiral_kernel_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_kernel_zero_or_four_of_chiral_index' depends on axioms: [propext, Quot.sound]

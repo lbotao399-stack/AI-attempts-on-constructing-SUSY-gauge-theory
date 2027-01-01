@@ -1,0 +1,17 @@
+ActualPortSeamGaussian432.lean:14:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortSeamUnitaryStar432`:
+  [Nonempty n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortSeamGaussian432.lean:54:41: warning: 'try exact Subsingleton.elim _ _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualPortSeamGaussian432.lean:54:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPortSeamGaussian432.lean:54:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Paper.actualPortSeamChargedQuadratic432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortSeamChargedBerezin432' depends on axioms: [propext, Classical.choice, Quot.sound]
