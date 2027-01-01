@@ -1,0 +1,9 @@
+ActualOldNativeCoarseBoxStraightGeometry432.lean:123:6: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.Marked.actualOldFramePatchSiteInjective432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldCoarseBoxStraightEmbedSite432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

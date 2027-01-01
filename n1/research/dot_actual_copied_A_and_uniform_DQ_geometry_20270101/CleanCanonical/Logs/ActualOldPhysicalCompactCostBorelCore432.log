@@ -1,0 +1,44 @@
+typeclass inference of NonUnitalNonAssocSemiring took 104ms
+ActualOldPhysicalCompactCostBorelCore432.lean:38:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldCompactBasedPairContinuous432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+typeclass inference of NonUnitalNonAssocSemiring took 111ms
+ActualOldPhysicalCompactCostBorelCore432.lean:50:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+ActualOldPhysicalCompactCostBorelCore432.lean:52:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+ActualOldPhysicalCompactCostBorelCore432.lean:54:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+ActualOldPhysicalCompactCostBorelCore432.lean:66:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+ActualOldPhysicalCompactCostBorelCore432.lean:63:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldCompactMeanAngleJointContinuous432`:
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualOldCompactFullCostJointContinuous432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldCompactLogVectorBorel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 0.107ms
+	congr simp thm 2.19ms
+	elaboration 88.9ms
+	fix level params 0.632ms
+	instantiate metavars 2.42ms
+	let-to-have transformation 0.269ms
+	linting 76.8ms
+	overlappingInstancesLinter 5.64ms
+	parsing 7.11ms
+	process pre-definitions 9.37ms
+	share common exprs 3.81ms
+	simp 11.3ms
+	tactic execution 297ms
+	tacticAnalysis 16.8ms
+	type checking 59.4ms
+	typeclass inference 874ms

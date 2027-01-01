@@ -1,0 +1,16 @@
+ActualOldNativeSelectedDQWeakAbsBoundRebound432.lean:94:29: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵z̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵k̵]̵[̲z̲,̲ ̲h̲k̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeSelectedDQWeakAbsBoundRebound432.lean:111:17: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldNativeRotatedColumnColorAbs432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSelectedDQWeakAbsBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

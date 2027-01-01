@@ -1,0 +1,50 @@
+Step05ActualNativeRtotGaugeCurve432.lean:65:8: warning: This simp argument is unused:
+  mul_sub
+
+Hint: Omit it from the simp argument list.
+  simp [m̵u̵l̵_̵sub,̵s̵u̵b̵_mul, ̲Finset.sum_sub_distrib, ̲Finset.sum_ite_eq', ̲Finset.sum_ite_eq, ̲eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeRtotGaugeCurve432.lean:65:66: warning: This simp argument is unused:
+  Finset.sum_ite_eq
+
+Hint: Omit it from the simp argument list.
+  simp [̵m̵u̵l̵_̵s̵u̵b̵,̵s̵u̵b̵_̵m̵u̵l̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵s̵u̵b̵_̵d̵i̵s̵t̵r̵i̵b̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵i̵t̵e̵_̵e̵q̵'̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵i̵t̵e̵_̵e̵q̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲m̲u̲l̲_̲s̲u̲b̲,̲ ̲s̲u̲b̲_̲m̲u̲l̲,̲ ̲F̲i̲n̲s̲e̲t̲.̲s̲u̲m̲_̲s̲u̲b̲_̲d̲i̲s̲t̲r̲i̲b̲,̲ ̲F̲i̲n̲s̲e̲t̲.̲s̲u̲m̲_̲i̲t̲e̲_̲e̲q̲'̲,̲ ̲e̲q̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeRtotGaugeCurve432.lean:67:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopNativeRtotFineAction432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Step05ActualNativeRtotGaugeCurve432.lean:71:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopNativeRtotFrameAction432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Step05ActualNativeRtotGaugeCurve432.lean:101:27: warning: This simp argument is unused:
+  Finset.sum_ite_eq
+
+Hint: Omit it from the simp argument list.
+  simp [Finset.sum_ite_eq',̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵i̵t̵e̵_̵e̵q̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeRtotGaugeCurve432.lean:108:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopNativeGaugeJointCurveZero432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.rawTopNativeRfineAction432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeRtotFrameAction432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeGaugeJointCurveDeriv432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

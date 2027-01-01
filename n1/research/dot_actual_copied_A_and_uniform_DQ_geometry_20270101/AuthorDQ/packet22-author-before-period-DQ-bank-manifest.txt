@@ -1,0 +1,105 @@
+Native strict source/log receipts for actual weak DQ before-period finite-bank reduction. Quantitative hWeak final receiver still in progress.
+---- ActualOldNativeSameBorelSelectedDQGauge432
+23c8f5f7f42281d76d375af7291bda67818d35736d44c175e7a226e561a09e97  ActualOldNativeSameBorelSelectedDQGauge432.lean
+833dd23967d8507e20ac0770cded4cf1498c480f05d506dcddbd849ae1f4ad33  logs/ActualOldNativeSameBorelSelectedDQGauge432.lean.log
+import ActualOldNativeSameBorelSelectedDQReentry432
+import ActualOldNativeRawSelectedDQBorel432
+import ActualOldDirectDQColorGaugeFromPhysical432
+import ActualOldPhysicalBorelFrameBank432
+import ActualOldNativeChosenLogBasedMin432
+import ActualOldPhysicalReferenceGermDerivativeRebind432
+import ActualOldNativeRawPhysicalPathEq432
+'Step17Source.Occupied.Marked.actualOldNativeSameBorelSelectedDQGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldBasedInputVelocity432
+8699fde270495ac33bcd72e9362ea2be12f1fb2aec3b3b5e2ebc34ac7cd18859  ActualOldBasedInputVelocity432.lean
+c8b36aec26e9a37007bcc992609545087ac485b4eac4d599ec82514ef1da79b4  logs/ActualOldBasedInputVelocity432.lean.log
+import ActualOldNativeRawUniformHessian432
+import ActualOldFrameAmbientVelocitySmooth432
+'Step17Source.Occupied.HardTwo.actualOldBasedInputSlopeContinuous432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldBasedYPhysicalAllInput432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldBasedVelocityPhysicalRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldPhysicalPathJetReentry432
+9927042a6370ebc913adeb40d9ffbf4d54ea9f6586ad01fb1f8e5b85d333c42b  ActualOldPhysicalPathJetReentry432.lean
+38e7693bf8c1845a1511bc6072c014bbdec9bfc6424060d0accfe10f069e6d51  logs/ActualOldPhysicalPathJetReentry432.lean.log
+import ActualOldNativeLocalPathJetDeltaRebound432
+import ActualFrameFlatSignedPathTangent432
+import ActualOldBasedInputVelocity432
+'Step17Source.Occupied.HardTwo.actualOldPhysicalPathJetZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldPhysicalPathJetOne432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldPhysicalBasedBankJet432
+d1bd34ba3623917ed53f897937602573611a7845638d94a0749a81289cacbadc  ActualOldPhysicalBasedBankJet432.lean
+54cbe0ca90e3b51f22bf74858b351793a0476ad93c4791fa6259b07fef885394  logs/ActualOldPhysicalBasedBankJet432.lean.log
+import ActualOldPhysicalPathJetReentry432
+import ActualOldOrderedFrameRouteCertificate432
+import Mathlib.Analysis.Calculus.Deriv.Prod
+'Step17Source.Occupied.HardTwo.actualOldPhysicalBasedBankOne432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldPhysicalBasedVelocityJet432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldBasedVelocityWeakComparison432
+ed416c200ff60eb8b2ecf779f189b39ac8c79a0f0a80ce0aaa129d8ede4d87a6  ActualOldBasedVelocityWeakComparison432.lean
+97b1e0743154b9235856fa257fbd8233716b3eeb75116e1eb5f16f2bfdc5737e  logs/ActualOldBasedVelocityWeakComparison432.lean.log
+import ActualOldBasedInputVelocity432
+import ActualOldActualFrameHInverseFromUniform432
+'Step17Source.Occupied.HardTwo.actualOldBasedWeakOperatorRadius432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldBasedVelocityWeakComparison432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldFiniteConnectorBank432
+46392c5bc7fe378a46c26c5ca2c63d8ee4fefa314b1ee0f41b6e98c8bec196fc  ActualOldFiniteConnectorBank432.lean
+931e181b65272de18ea4168c7f450043db98a87a141d382254db3cf8aa033f25  logs/ActualOldFiniteConnectorBank432.lean.log
+import ActualOldPhysicalPathJetReentry432
+import ActualOldCompactNormalizedDQBound432
+'Step17Source.Occupied.HardTwo.actualOldFiniteConnectorMeanEntrySmooth432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldFiniteConnectorMeanFlat432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldFiniteConnectorPhysicalJet432
+9eb133badfd341223717a1b9abce4be40343e6528e8d6fcff877ea96e7a87897  ActualOldFiniteConnectorPhysicalJet432.lean
+154c4919bdc70782088089c1b1f6fa6a514ebefc487bc59dc88fa5feb4d71653  logs/ActualOldFiniteConnectorPhysicalJet432.lean.log
+import ActualOldFiniteConnectorBank432
+import Mathlib.Analysis.Calculus.Deriv.Prod
+'Step17Source.Occupied.HardTwo.actualOldFiniteConnectorPhysicalMean432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldFiniteConnectorPhysicalBankOne432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldFiniteConnectorDQPhysical432
+0892fb523c4185a93982d3d3da37b15ffe9a6622126f6fc6ddb21ca434587cd6  ActualOldFiniteConnectorDQPhysical432.lean
+ea23e993737842b645c995309e4eac87436e003d3f1aa29c1f667d0041e0cbda  logs/ActualOldFiniteConnectorDQPhysical432.lean.log
+import ActualOldFiniteConnectorPhysicalJet432
+import ActualOldPhysicalBasedBankJet432
+import ActualOldDirectDQColorGauge432
+'Step17Source.Occupied.HardTwo.actualOldFiniteConnectorDQPhysical432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldLocalPathJetEntryDelta432
+0259b0d9f419d28999bed497a64726d0c4ff4b96c9b4ec4d5a4bc7329f12d7b7  ActualOldLocalPathJetEntryDelta432.lean
+850a7c1d23ca9e25772b8843886bc6e00d24bf76369a7509dd838373401e5c50  logs/ActualOldLocalPathJetEntryDelta432.lean.log
+import ActualOldNativeLocalPathJetDeltaRebound432
+import ActualOldNativePathJetFlatRebound432
+'XuGap.ActualNativePathJetPrice851.actualOldLocalPathJetZeroEntryDelta432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativePathJetPrice851.actualOldLocalPathJetOneEntryDelta432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

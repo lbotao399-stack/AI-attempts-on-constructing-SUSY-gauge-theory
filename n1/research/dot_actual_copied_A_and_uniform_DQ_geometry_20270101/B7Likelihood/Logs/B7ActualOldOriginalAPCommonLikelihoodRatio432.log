@@ -1,0 +1,16 @@
+src/B7ActualOldOriginalAPCommonLikelihoodRatio432.lean:33:5: warning: Variable name `hm` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+src/B7ActualOldOriginalAPCommonLikelihoodRatio432.lean:33:13: warning: Variable name `hm1` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'B7ActualOldOriginalObsGauge.actual_positiveMass_common_likelihood_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_positiveMass_common_likelihood_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

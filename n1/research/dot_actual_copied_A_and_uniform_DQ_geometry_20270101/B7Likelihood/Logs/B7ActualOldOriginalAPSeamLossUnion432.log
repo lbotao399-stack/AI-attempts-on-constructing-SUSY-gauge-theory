@@ -1,0 +1,3 @@
+'B7ActualOldOriginalObsGauge.actual_A_discarded_seam_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_discarded_seam_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.seamLossSum_surface_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

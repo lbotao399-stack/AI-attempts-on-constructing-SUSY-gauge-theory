@@ -1,0 +1,8 @@
+# B1 packet25 actual gated weak DQ physical source, same canonical Gram
+All four native Lean4.32 strict standard3. First two exact reference sources imported via actual existing coimport-safe DQ rebound dependencies, mathematical statements and proof bodies unchanged:
+- actual physical DQ gauge transformation from actual branch Hessian/positive mean
+- actual chosen Borel same-law selected DQ gauge transform via true successful raw masks and exact member decoder.
+
+Actual all-channel gated DQ weak price: same literal chosen signed Borel h/c table and same copied Ubar. For each genuinely selected noise row, actual endpoint/bond success and actual prescribed member decoder yield exact DQ gauge transformation. True lifted table coordinate enclosure P bounds pair lengths by 8P, K=L+8P. Same physical all-color weak residual for each column with actual local gauge, norm²≤epsilon², genuine original flat rooted price 5K and rotated single color norm≤1, output adjoint components≤1. Therefore BQ=3(5K+epsilon) bounds the actual unsigned DQ coefficient only for actual selected rows. No hGauge or independent hD callback.
+
+Actual full canonical WeakGram: packet24 exact same A and windows (not generic alternative), all true physical fine/ell/coarse anchor estimates, BQ from this actual gated weak source. Weighted Gram ≤B²+1. Explicit actual history/lift and true active mask/decoder plus actual local weak multicolor residual remain; parent using original unaffected macro region, Author deriving uniform finite-min weak threshold. No before-L Gram upper, no physical global coercivity or score claim.

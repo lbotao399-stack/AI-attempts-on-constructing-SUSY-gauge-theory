@@ -1,0 +1,23 @@
+ActualOldNativeAllChannelCopiedIdentityWeakGauge432.lean:33:8: warning: Variable name `axialDecode` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldNativeAllChannelCopiedIdentityWeakGauge432.lean:35:13: warning: Variable name `Cn` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldNativeAllChannelCopiedIdentityWeakGauge432.lean:36:7: warning: Variable name `a` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldNativeAllChannelCopiedIdentityWeakGauge432.lean:36:26: warning: Variable name `β` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeAllChannelCopiedIdentityWeakGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

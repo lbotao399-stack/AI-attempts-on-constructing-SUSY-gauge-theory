@@ -1,0 +1,5 @@
+'B7ActualOldOriginalObsGauge.actual_AP_likelihood_support_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_A_discarded_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_discarded_probability' depends on axioms: [propext, Classical.choice, Quot.sound]

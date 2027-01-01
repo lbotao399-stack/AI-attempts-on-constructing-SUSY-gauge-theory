@@ -1,0 +1,36 @@
+ActualOldFiniteConnectorBank432.lean:33:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldFiniteConnectorSampleEntrySmooth432`:
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldFiniteConnectorBank432.lean:81:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldFiniteConnectorMeanFlat432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldFiniteConnectorBank432.lean:87:44: warning: This simp argument is unused:
+  actualOldFiniteConnectorFlatBank432
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵F̵i̵n̵i̵t̵e̵C̵o̵n̵n̵e̵c̵t̵o̵r̵S̵a̵m̵p̵l̵e̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵F̵i̵n̵i̵t̵e̵C̵o̵n̵n̵e̵c̵t̵o̵r̵F̵l̵a̵t̵B̵a̵n̵k̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵F̵r̵a̵m̵e̵E̵x̵p̵A̵t̵Z̵e̵r̵o̵4̵3̵2̵,̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲F̲i̲n̲i̲t̲e̲C̲o̲n̲n̲e̲c̲t̲o̲r̲S̲a̲m̲p̲l̲e̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲F̲r̲a̲m̲e̲E̲x̲p̲A̲t̲Z̲e̲r̲o̲4̲3̲2̲,̲
+        show (fun _̵:̵F̵i̵n̵ ̵3̵=̵>̵(̵0̵:̵ℝ̵)̵)̵=̵0̵_̲ ̲:̲ ̲F̲i̲n̲ ̲3̲ ̲=̲>̲ ̲(̲0̲ ̲:̲ ̲ℝ̲)̲)̲ ̲=̲ ̲0̲ from rfl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldFiniteConnectorBank432.lean:94:42: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [̵A̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵V̵a̵r̵i̵a̵b̵l̵e̵O̵f̵f̵s̵e̵t̵C̵h̵o̵i̵c̵e̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵p̵o̵w̵_̵m̵u̵l̵]̵[̲A̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲V̲a̲r̲i̲a̲b̲l̲e̲O̲f̲f̲s̲e̲t̲C̲h̲o̲i̲c̲e̲,̲ ̲p̲o̲w̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualOldFiniteConnectorMeanEntrySmooth432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldFiniteConnectorMeanFlat432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

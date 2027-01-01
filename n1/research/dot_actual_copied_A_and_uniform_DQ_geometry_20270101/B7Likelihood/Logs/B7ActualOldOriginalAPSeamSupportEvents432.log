@@ -1,0 +1,6 @@
+'B7ActualOldOriginalObsGauge.actual_A_outside_common_has_Pseam_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_outside_common_has_Aseam_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

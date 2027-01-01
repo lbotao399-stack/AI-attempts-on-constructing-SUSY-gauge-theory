@@ -1,0 +1,7 @@
+# Actual separate physical support loss and common positive-mass seam likelihood
+Strict native Lean4.32 --trust=0 sequential EXIT0, named roots standard3. On outside actual common gauge admission S, either own original A or P normalized physical weight zero; L1 difference equals their sum. Therefore ∫|wA−wP|=∫_S|wA−wP|+∫_{Sᶜ}wA+∫_{Sᶜ}wP; each discarded probability exactly 1−its own common admission mass. Holds all m∈[0,1]. For 0<m≤1 original physical own weights strictly positive exactly on their own admission, so on S only, ratio wA/wP cancels common bulk and equals true original seam×Pfaffian/normalizer factor ratio. Common discrepancy is ∫_S wP|seamA×|vacA|/ZA /(seamP×|vacP|/ZP)−1|. No undefined ratio on lost support, no vanishing bounds or score.
+| Module | Source SHA256 | Object SHA256 | Log SHA256 |
+|---|---|---|---|
+| B7ActualOldOriginalAPActualSupportDefect432 | 72d26c97231ef3ae7121313e82722738ae498f8344110bcf00e88ae242ff60a8 | f4f8fd4ba8ec127dfd1ba8c368f9e7f813cc530ce11faa3a93a6d07decc67ec4 | fc56723c31b1f064fc55a4d9a72bf9bf0118f5fabff3c3c40636482912952721 |
+| B7ActualOldOriginalAPCommonLikelihoodRatio432 | 0a2fd5d0967868bdb6f56736f807ece16bda12b3972d1207105ca7d729d2ad4b | d3358149c6f68fcb6fd8d846859ec47dcc49ab80aaedac4b5d27a80622ad7b09 | f40af6114bde300c6780b6a0c7f6a3d1feddd62c97007d5f6f8a21d2e3fcbd8d |
+Prior exact seam likelihood manifest 530e1b2e5d9ec511ad3ec142c2bc7e7d747e1c5dee83b0025961f74831ce54ed.
