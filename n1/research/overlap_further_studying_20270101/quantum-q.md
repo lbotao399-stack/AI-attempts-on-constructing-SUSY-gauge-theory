@@ -10,7 +10,7 @@ Work on the SU(2) relative jet algebra of [physical.md](../overlap_quantum_super
  X=X_2+h X_1+h^2 X_0,\qquad
  Y=h M_1+h^2 M_0=hP+d(h A).
 \]
-Here $q_j$ uses the stored [Quantum-BPS-Ring convention](https://github.com/lbotao399-stack/Quantum-BPS-Ring/tree/86eeab26c07b5b144f67d4e5b7ebda3ff67b3b55/nonperturbative-lift), $h$ is a formal variable, and $X$ is the stored C2 triple. The pinned source gives $X_2=-\frac14\kappa^{AB} b_A b_B C_0$ with $C_0=2\kappa_{AB} c^A_{10} c^B_{01}$. In these units $q_0P=q_1P=0$ and $dX=0$.
+Here $q_j$ uses the stored [Quantum-BPS-Ring convention](https://github.com/lbotao399-stack/Quantum-BPS-Ring/tree/86eeab26c07b5b144f67d4e5b7ebda3ff67b3b55/nonperturbative-lift), $h$ is a formal variable, and $X$ is the C2 triple in the first partner file `C2_complete_exact.json`. For [the product detector](detector.md), the other file `full_hidden_product_exact.pkl` uses $2X$ as its C2 and $C_0/2$ as its C0. The conversion is checked coefficientwise in [the replay](test_quantum_q.py). The pinned source gives $X_2=-\frac14\kappa^{AB} b_A b_B C_0$ with $C_0=2\kappa_{AB} c^A_{10} c^B_{01}$. In these units $q_0P=q_1P=0$ and $dX=0$.
 
 **Proposition.** There is a functional $\lambda=\lambda_0+h\lambda_1$ supported at $(N,r)=(10,5)$, using three monomial coefficients after scalar projection, such that
 \[

@@ -2,6 +2,7 @@
 from collections import Counter, defaultdict
 from fractions import Fraction as F
 from hashlib import sha256
+from io import BytesIO
 from itertools import product
 import json
 from pathlib import Path
@@ -9,7 +10,7 @@ import sys
 from zipfile import ZipFile
 
 import quantum_q as Q
-from detector import solve
+from detector import HASHES, solve
 from normal import DIGEST, read
 from partner import COLORS, LABELS, convert, graph, scalar
 from upper import odd
@@ -28,6 +29,15 @@ def examples(T,root):
     a = Q.plus(*[(F(c),graph(T,code)) for code,c in coeff.items()])
     p = Q.plus((1,m1),(-1,Q.fan(0,a)))
     x = [get("C2_Nb"+str(i)) for i in (2,1,0)]
+    # Different source normalizations in the two pinned certificates.
+    from su2_boundary import RationalWitness
+    name = "full_hidden_product_exact"
+    with ZipFile(root/"artifacts/nonperturbative-certificates.zip") as z:
+        data = z.read("rational_c4/"+name+".pkl")
+        assert sha256(data).hexdigest()==HASHES[name]
+        full = RationalWitness(BytesIO(data)).load()
+    assert list(full["C2"])==[Q.plus((2,a)) for a in x]
+    assert Q.plus((2,full["C0"]))==get("C0")
     return p,m1,m0,x
 
 

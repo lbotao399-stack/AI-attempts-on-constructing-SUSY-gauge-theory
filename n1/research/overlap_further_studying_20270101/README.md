@@ -8,7 +8,7 @@ Start with [the explicit chain formula](quantum-q.md) and [its implementation](q
 
 * [Reconstruction from the supercurrent](reduction.md) gives a formula for every entry at fixed cut in terms of separated Schwinger functions. Under the cited physical comparison the reduced normal form through $N=16$ has three unknown coefficients. The Schwinger integrals have not been evaluated here.
 * [The finite-order obstruction](order.md) constrains the number of elementary letters a first correction must act on. [The composite-source BV equation](source-bv.md) realizes the first representative including arbitrarily many spectators, and gives a scale test for the physical map. Derivation from the microscopic BV action still requires a field and measure comparison.
-* At weight four the missing product estimate is the projection of a separated physical product onto the scalar channel at dimension fourteen. The finite companion calculations specify the numerical comparison for that measurement.
+* [Separated multiplication](separated.md) studies existence and uniqueness up to homotopy with finitely many selected letters at each perturbative order. [The separated square](separated-square.md) recovers the nonzero $X^2$ test using $q_0,q_1,q_2$ and the one-loop join. It also gives a finite rank-27 criterion independent of the general theorem. The actual physical projection at dimension fourteen still needs the comparison in §4 there.
 
 ## Results and limits
 
@@ -28,6 +28,8 @@ python3 -B test_quantum_q.py "$BPS" /tmp/P.json
 python3 -B quantum_q.py --first-arrow --check-square /tmp/P.json > /tmp/kX.json
 python3 -B test_order.py
 python3 -B test_reduction.py
+python3 -B separated_square.py --output /tmp/separated_row.json
+cmp separated_row.json /tmp/separated_row.json
 python3 -B checks.py
 python3 -B upper.py
 # Full rebuild of the higher-weight ranks
@@ -48,7 +50,7 @@ The checks cover the finite algebra countermodel, a rational commuting compressi
 
 ## Next calculations
 
-* Prove the relative bound (5) of the physical test from normalized shell data, or decide (1) there directly. A bound on the complete higher-loop charge up to a linear change of basis leaves this product comparison open.
+* Control the two transverse errors in [the separated square §4](separated-square.md) in a common charge basis. Alternatively prove the relative bound (5) of the physical test from normalized shell data, or decide (1) there directly. A bound on the complete higher-loop charge up to a linear change of basis leaves this product comparison open.
 * Evaluate the elementary response on the full normal Green family and retain the action, BV, measure, surface and coincident contributions with the same subtraction.
 * Test relative collisions and macroscopic signed drift in the reduced sectors. A claim at positive mass needs uniformity beyond fixed Taylor orders.
 * Extend the symbol-rank test to higher generators. Center sectors, confining strings and microscopic Seiberg–Witten geometry remain longer-term objectives.

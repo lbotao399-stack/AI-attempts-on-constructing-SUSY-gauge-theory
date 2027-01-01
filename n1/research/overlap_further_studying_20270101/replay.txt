@@ -54,3 +54,13 @@ degree ten, positive triples, triples with constant, survivors 326 129 0
 flux change, chain section, square and drops 2,3 PASS -21 165
 3d6067468f11cc1a9579128fa9c16152b5b123cf74bf2e206d76ff45764fe2d5  ../overlap_bf_quadratic_jets_20261229/fans.py
 b227d73ebfb83f299673363ddc4e6bf970c131acaa12b89eb3eb67deae7ad33c  ../overlap_bf_quadratic_jets_20261229/pure_bf.py
+
+Separated square without any second-order product kernel
+one 9 150 430 470
+two 447 5036 4248 5786
+known [Fraction(13, 18), Fraction(0, 1), Fraction(-7, 36), Fraction(0, 1), Fraction(-1, 36)] 1/2
+needed 2096
+nonempty columns, dimension, tree rank, test terms 34 18 18 10
+missing term, total, doubled-X square 1/4 3/4 3
+first and second dimensions, joint rank, joint test terms 6 21 27 19
+independent corrected joins, second dimension, joint and augmented ranks 41 38 39
