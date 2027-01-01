@@ -1,0 +1,56 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-01T20:36:08+08:00
+Source base 4adef1e53c35a28c1d3fcdcfb2923e1d58246c7b
+One-list statement tree 4fec4146cc4a385c7ce7b3372f98642fab95ab4f
+264 upstream source pins, 264 verified object files
+31 new modules, 1 import and query file, two separate output directories
+113 public theorems, 46 public definitions
+159 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 cd91e278707878c40bee31ba22670eb2780dbcd54c362dd39b5dc830d193ddb2
+82baa96c88f0a74b333b508f3b6ff66792bcb03adb76b7247b32b1a5a6f2bc00 MODULES.sha256
+1112e38ac394ffa6c3001bb75adabfe228907f423d47cb0b0ce4d1c3a033355e declarations.tsv
+1bc9c542fd3ae8da0b641d003ab13fa0b17f434ef36910eee6658c4eb3c70073 upstream.tsv
+a6c9d9b8e354d88c25a2682b62777bc2068bd5711e4ba6590fdc876c50614738 outputs.sha256
+feb09d43e49494dd6c7d7200acfd0f3d1b749d3956ff271524b2a942a2a2222c upstream-objects.sha256
+990d88da867dbc619f1c5dd9fc05588730e2aa9afe40447b3741ccd01e0dae5d axioms.json
+637966746449ae7a60e4413283b6b4dfbad0e097adafb72151c429a3c3e0e9e0 verify.py
+Source rebuild from empty local output, upstream reused
+ok TargetCenteredSusceptibility/Scalar 2027-01-01T20:36:12+08:00
+ok TargetCenteredSusceptibility/Bilinears 2027-01-01T20:36:16+08:00
+ok TargetCenteredSusceptibility/Mass 2027-01-01T20:36:19+08:00
+ok TargetCenteredSusceptibility/Shift 2027-01-01T20:36:24+08:00
+ok TargetCenteredSusceptibility/Second 2027-01-01T20:36:28+08:00
+ok TargetCenteredSusceptibility/Gaussian 2027-01-01T20:36:32+08:00
+ok TargetCenteredSusceptibility/Integrated 2027-01-01T20:36:36+08:00
+ok TargetCenteredSusceptibility/Phase 2027-01-01T20:36:40+08:00
+ok TargetCenteredSusceptibility/Grading 2027-01-01T20:36:45+08:00
+ok TargetCenteredSusceptibility/Index 2027-01-01T20:36:49+08:00
+ok TargetCenteredSusceptibility/Flip 2027-01-01T20:36:53+08:00
+ok TargetCenteredSusceptibility/First 2027-01-01T20:36:58+08:00
+ok TargetCenteredSusceptibility/Degree 2027-01-01T20:37:02+08:00
+ok TargetCenteredSusceptibility/Homogeneous 2027-01-01T20:37:06+08:00
+ok TargetCenteredSusceptibility/Moments 2027-01-01T20:37:10+08:00
+ok TargetCenteredSusceptibility/Raw 2027-01-01T20:37:15+08:00
+ok TargetCenteredSusceptibility/Support 2027-01-01T20:37:18+08:00
+ok TargetCenteredSusceptibility/Vacuum 2027-01-01T20:37:22+08:00
+ok TargetCenteredSusceptibility/Plateau 2027-01-01T20:37:26+08:00
+ok TargetCenteredSusceptibility/Guard 2027-01-01T20:37:30+08:00
+ok TargetCenteredSusceptibility/Tame 2027-01-01T20:37:33+08:00
+ok TargetCenteredSusceptibility/Even 2027-01-01T20:37:37+08:00
+ok TargetCenteredSusceptibility/Common 2027-01-01T20:37:41+08:00
+ok TargetCenteredSusceptibility/Linear 2027-01-01T20:37:45+08:00
+ok TargetCenteredSusceptibility/Fitted 2027-01-01T20:37:49+08:00
+ok TargetCenteredSusceptibility/Reading 2027-01-01T20:37:53+08:00
+ok TargetCenteredSusceptibility/Minor 2027-01-01T20:37:57+08:00
+ok TargetCenteredSusceptibility/Price 2027-01-01T20:38:01+08:00
+ok TargetCenteredSusceptibility/Unmixed 2027-01-01T20:38:05+08:00
+ok TargetCenteredSusceptibility/Array 2027-01-01T20:38:09+08:00
+ok TargetCenteredSusceptibility/Grid 2027-01-01T20:38:12+08:00
+ok CheckSusceptibility 2027-01-01T20:38:30+08:00
+byte-exact
+Cold verification finished 2027-01-01T20:38:30+08:00
+Independent process, leanchecker -v --fresh CheckSusceptibility
+replaying CheckSusceptibility with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 21:10.14
+Maximum resident set size (kbytes): 8395752
+Exit status: 0
+Replay and integrity verification finished 2027-01-01T20:59:36+08:00
