@@ -1,0 +1,46 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-01T23:16:23+08:00
+Source base c841020fe6c15360d6b98dc1c8c52249acd657e7
+One-list statement tree 4fec4146cc4a385c7ce7b3372f98642fab95ab4f
+457 upstream source pins, 457 verified object files
+21 new modules, 1 import and query file, two separate output directories
+58 public theorems, 12 public definitions and one abbreviation
+71 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 230da3d07de927d822a55045f23532e13dde33b3d6a13f508bf09979fceec791
+e12aa9127fca3b9bfe3b6266dd3e8e6c780bc6db983c565e403e55edcd3ebc28 MODULES.sha256
+4d8a4df8d9503bcc1ca531593f7d0c33e156294b172d5d6942a0ad043c412786 declarations.tsv
+19ea8798e5e478fa64a9091dd3aa4927b433b7e7807fbee660c2b0a5966e8dbf upstream.tsv
+9090bb2c98bc0aab8ffb10f6768f88990c49bbca3b24a1faf338491ddfc9c3df outputs.sha256
+ec4d93602a12e187644f4844fd4e93ebcc7ebaef8086410e19abed2c87a1fb09 upstream-objects.sha256
+823eeacacfe10d22f65fca2b6b46dda1d5f24aeef21b34320180ca3eaa92df43 axioms.json
+8c13381fd18575261ca880085b23cd68f15a14f087133d419abff9e8b6bf904b verify.py
+Source rebuild from empty local output, upstream reused
+ok TargetLocalPairMass/Diagonal 2027-01-01T23:16:29+08:00
+ok TargetLocalPairMass/Axis 2027-01-01T23:16:33+08:00
+ok TargetLocalPairMass/Affine 2027-01-01T23:16:37+08:00
+ok TargetLocalPairMass/Path 2027-01-01T23:16:41+08:00
+ok TargetLocalPairMass/Orientation 2027-01-01T23:16:45+08:00
+ok TargetLocalPairMass/Slope 2027-01-01T23:16:49+08:00
+ok TargetLocalPairMass/Accretive 2027-01-01T23:16:53+08:00
+ok TargetLocalPairMass/Interior 2027-01-01T23:16:57+08:00
+ok TargetLocalPairMass/Positive 2027-01-01T23:17:01+08:00
+ok TargetLocalPairMass/Ordered 2027-01-01T23:17:05+08:00
+ok TargetLocalPairMass/Density 2027-01-01T23:17:09+08:00
+ok TargetLocalPairMass/Sites 2027-01-01T23:17:14+08:00
+ok TargetLocalPairMass/Sum 2027-01-01T23:17:18+08:00
+ok TargetLocalPairMass/Shift 2027-01-01T23:17:22+08:00
+ok TargetLocalPairMass/Charges 2027-01-01T23:17:26+08:00
+ok TargetLocalPairMass/Costs 2027-01-01T23:17:30+08:00
+ok TargetLocalPairMass/Geometry 2027-01-01T23:17:33+08:00
+ok TargetLocalPairMass/Ball 2027-01-01T23:17:37+08:00
+ok TargetLocalPairMass/Forward 2027-01-01T23:17:41+08:00
+ok TargetLocalPairMass/Converse 2027-01-01T23:17:46+08:00
+ok TargetLocalPairMass/Final 2027-01-01T23:17:49+08:00
+ok CheckLocalPairMass 2027-01-01T23:17:53+08:00
+byte-exact
+Cold verification finished 2027-01-01T23:17:53+08:00
+Independent process, leanchecker -v --fresh CheckLocalPairMass
+replaying CheckLocalPairMass with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 21:33.68
+Maximum resident set size (kbytes): 8501688
+Exit status: 0
+Replay and integrity verification finished 2027-01-01T23:37:43+08:00
