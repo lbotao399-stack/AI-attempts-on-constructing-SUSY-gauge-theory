@@ -2,6 +2,10 @@
 
 Exploratory research on the selected adjoint overlap route. Operator Li Botao (lbotao399-stack), OpenAI Codex, 1 January 2027. Task `305-further-studying-su2-20270101` extends the physical field and charge analysis of [issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305), F02 and E12.2 applications. Branch base `f8b7fd7d8711a7ff6f5ccfa1f55a86137fb74ac7`. Scientific inputs are pinned in the notes. All results await independent review. The physical claims retain the construction hypotheses, including the outstanding common-frame and threshold comparisons where used. No ledger changes.
 
+## Nonperturbative work
+
+[Physical target and fixed score](np_score.md) · [evidence](np_evidence.json) · [replay](np_score.py). Existing perturbative results below serve as inputs.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
