@@ -1118,6 +1118,17 @@ INPUTS = (
     "ChargeLimit.BoxLaw.Controlled.cover_bound",
     "ChargeLimit.BoxLaw.fourth_cover",
     "ChargeLimit.BoxLaw.fourth_moment",
+    "ChargeLimit.BoxLaw.excess_bound",
+    "ChargeLimit.BoxLaw.haar_bound",
+    "ChargeLimit.BoxLaw.phase_bound",
+    "ChargeLimit.BoxLaw.phase_zero",
+    "ChargeLimit.BoxLaw.phase_physical",
+    "ChargeLimit.BoxLaw.centeredScore_eq",
+    "ChargeLimit.BoxLaw.Region.partial_centered",
+    "ChargeLimit.BoxLaw.Region.column",
+    "ChargeLimit.BoxLaw.scores",
+    "ChargeLimit.BoxLaw.Scores.exponential",
+    "ChargeLimit.BoxLaw.Scores.uniform",
 )
 
 

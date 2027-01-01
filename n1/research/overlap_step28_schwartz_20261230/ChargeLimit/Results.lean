@@ -233,6 +233,7 @@ import ChargeLimit.SealSetup
 import ChargeLimit.FringeComparison
 import ChargeLimit.HarvestLimit
 import ChargeLimit.PulseMajor
+import ChargeLimit.FourthControl
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

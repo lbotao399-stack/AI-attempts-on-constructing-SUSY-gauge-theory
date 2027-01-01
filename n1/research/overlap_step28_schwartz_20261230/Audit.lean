@@ -2557,6 +2557,17 @@ open ChargeLimit.Physical
 #check ChargeLimit.BoxLaw.Controlled.cover_bound
 #check ChargeLimit.BoxLaw.fourth_cover
 #check ChargeLimit.BoxLaw.fourth_moment
+#check ChargeLimit.BoxLaw.excess_bound
+#check ChargeLimit.BoxLaw.haar_bound
+#check ChargeLimit.BoxLaw.phase_bound
+#check ChargeLimit.BoxLaw.phase_zero
+#check ChargeLimit.BoxLaw.phase_physical
+#check ChargeLimit.BoxLaw.centeredScore_eq
+#check ChargeLimit.BoxLaw.Region.partial_centered
+#check ChargeLimit.BoxLaw.Region.column
+#check ChargeLimit.BoxLaw.scores
+#check ChargeLimit.BoxLaw.Scores.exponential
+#check ChargeLimit.BoxLaw.Scores.uniform
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5097,6 +5108,17 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.BoxLaw.Controlled.cover_bound
 #print axioms ChargeLimit.BoxLaw.fourth_cover
 #print axioms ChargeLimit.BoxLaw.fourth_moment
+#print axioms ChargeLimit.BoxLaw.excess_bound
+#print axioms ChargeLimit.BoxLaw.haar_bound
+#print axioms ChargeLimit.BoxLaw.phase_bound
+#print axioms ChargeLimit.BoxLaw.phase_zero
+#print axioms ChargeLimit.BoxLaw.phase_physical
+#print axioms ChargeLimit.BoxLaw.centeredScore_eq
+#print axioms ChargeLimit.BoxLaw.Region.partial_centered
+#print axioms ChargeLimit.BoxLaw.Region.column
+#print axioms ChargeLimit.BoxLaw.scores
+#print axioms ChargeLimit.BoxLaw.Scores.exponential
+#print axioms ChargeLimit.BoxLaw.Scores.uniform
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6286,5 +6308,16 @@ run_cmd do
   checkInput env `ChargeLimit.BoxLaw.Controlled.cover_bound true
   checkInput env `ChargeLimit.BoxLaw.fourth_cover true
   checkInput env `ChargeLimit.BoxLaw.fourth_moment true
+  checkInput env `ChargeLimit.BoxLaw.excess_bound true
+  checkInput env `ChargeLimit.BoxLaw.haar_bound true
+  checkInput env `ChargeLimit.BoxLaw.phase_bound true
+  checkInput env `ChargeLimit.BoxLaw.phase_zero true
+  checkInput env `ChargeLimit.BoxLaw.phase_physical true
+  checkInput env `ChargeLimit.BoxLaw.centeredScore_eq true
+  checkInput env `ChargeLimit.BoxLaw.Region.partial_centered true
+  checkInput env `ChargeLimit.BoxLaw.Region.column true
+  checkInput env `ChargeLimit.BoxLaw.scores true
+  checkInput env `ChargeLimit.BoxLaw.Scores.exponential true
+  checkInput env `ChargeLimit.BoxLaw.Scores.uniform true
 
 end ChargeLimitAudit
