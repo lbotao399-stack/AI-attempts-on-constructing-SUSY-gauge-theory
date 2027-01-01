@@ -25266,3 +25266,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [GaussianProjection](n1/research/overlap_adjoint_20261205/SelectedSector/GaussianProjection/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a51b4791853d3ee39c04acb717b6b221ae0ed670) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e46e00e7377139385d4857ef2fba56abfda6ed2b). Every live projection has its inherited principal law. The finite generated estimate now controls the full signed integral after the complement is integrated out. Equality of absolute integrals is proved at the physical real coupling. The external owner and Wick history still need realization. Next sum the distinct-label expansions in the Gaussian integral.
 
 Staged trust-zero replay covered 1,158 modules, 10,210 constants and 4,722 named roots, with 47 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · The normalized affine integral as a convergent series of finite selections
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/MayerSeries/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[MayerSeries](n1/research/overlap_adjoint_20261205/SelectedSector/MayerSeries/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d9cd5839832abd0b43afb7dbeb679ab37b23035c) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/fdc0298019b31eb38622203b4c16f8eff275fc45). All distinct finite selections of the original linear and ordered quadratic labels now give the normalized affine integral. The series of absolute integrals converges for a common translated insertion of finite dual norm. The estimate permits arbitrary regrouping, with a tail in the number of selected factors. It retains the volume cost. Physical complete supports, derivative bounds and the interacting hierarchy remain open.
+
+Staged trust-zero replay covered 1,177 modules, 10,274 constants and 4,766 named roots, with 47 skipped compiler-generated partial recursors. No U1 grade change.
