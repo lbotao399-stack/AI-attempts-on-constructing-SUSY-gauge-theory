@@ -190,6 +190,11 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
   over all period exponents at almost every displacement, and
   zero mixed current mean on the selected four-space limit.
 
+* [Rotation detectors](rotation-detectors.md) separates all
+  free jet outputs with bilinear and supercurrent spectators
+  and at most one cubic probe. It gives a criterion for an
+  exact residual vector action to vanish on every cut.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
