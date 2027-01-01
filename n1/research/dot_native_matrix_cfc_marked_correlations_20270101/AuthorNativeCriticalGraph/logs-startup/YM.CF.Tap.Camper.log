@@ -1,0 +1,33 @@
+YM/CF/Tap/Camper.lean:37:8: warning: automatically included section variable(s) unused in theorem `_private.YM.CF.Tap.Camper.0.YM.CF.Tap.archP`:
+  h
+  e
+  p
+  M
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit h e p M in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+YM/CF/Tap/Camper.lean:39:8: warning: automatically included section variable(s) unused in theorem `_private.YM.CF.Tap.Camper.0.YM.CF.Tap.sumHop`:
+  h
+  e
+  p
+  M
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit h e p M in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+YM/CF/Tap/Camper.lean:42:120: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp_all [̵j̵u̵m̵p̵_̵a̵p̵p̵l̵y̵,̵L̵a̵t̵.̵a̵d̵v̵a̵n̵c̵e̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵N̵e̵.̵s̵y̵m̵m̵]̵[̲j̲u̲m̲p̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲L̲a̲t̲.̲a̲d̲v̲a̲n̲c̲e̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+YM/CF/Tap/Camper.lean:48:0: warning: automatically included section variable(s) unused in theorem `YM.CF.Tap.fan_s`:
+  e
+  p
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit e p in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

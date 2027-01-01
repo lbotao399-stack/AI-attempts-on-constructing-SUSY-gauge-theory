@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "YM.Next.MULTISOURCE.Boxes": "0ffa657835fffeebd30cf98ddc934aee3ff71f764e583d591322f60c7509fc5e"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.Next.MULTISOURCE.Couple",
+  "objectSHA256": "fc7fe6c2a6ba15249c4bf22c9de3d162331408f663a7bc31531dadf83752b4e1",
+  "source": "YM/Next/MULTISOURCE/Couple.lean",
+  "sourceSHA256": "45fb3a7ca6b0ab47205c76222b7bea2d6dcb22f3a43f39564d9a5b29ff9f92f3"
+}

@@ -1,0 +1,13 @@
+Step05ActualNativeA0AdmittedFullModes432.lean:30:5: warning: Variable name `hL` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Step05ActualNativeA0AdmittedFullModes432.lean:30:24: warning: Variable name `hOdd` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.rawTopNativeComplexA0AdmittedFullModeRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

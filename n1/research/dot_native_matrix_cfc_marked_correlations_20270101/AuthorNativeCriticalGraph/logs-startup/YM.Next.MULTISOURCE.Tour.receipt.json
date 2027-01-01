@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "YM.Work.I01": "00cd6447af5ae6046ff81eeb9b50ea8e2a03d5fd4bfb9b0e0ddbb551617c014b"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.Next.MULTISOURCE.Tour",
+  "objectSHA256": "b470428ad2eb320b93e79c93a414be4344b44c6b403f63544ae51b504e578ba4",
+  "source": "YM/Next/MULTISOURCE/Tour.lean",
+  "sourceSHA256": "a43663263c49ce8d0027d6c93f8bd8c206cba8043a0b0385ededed3735411056"
+}

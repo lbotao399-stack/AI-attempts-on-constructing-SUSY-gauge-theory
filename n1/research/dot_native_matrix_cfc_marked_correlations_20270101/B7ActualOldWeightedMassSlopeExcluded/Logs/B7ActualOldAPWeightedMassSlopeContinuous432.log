@@ -1,0 +1,18 @@
+src/B7ActualOldAPWeightedMassSlopeContinuous432.lean:14:0: warning: automatically included section variable(s) unused in theorem `B7ActualOldOriginalObsGauge.oldOrderedMatrix_continuous`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+src/B7ActualOldAPWeightedMassSlopeContinuous432.lean:20:0: warning: automatically included section variable(s) unused in theorem `B7ActualOldOriginalObsGauge.oldMassVacSlope_eq_paired`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'B7ActualOldOriginalObsGauge.actual_A_weighted_massSlope_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_weighted_massSlope_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
