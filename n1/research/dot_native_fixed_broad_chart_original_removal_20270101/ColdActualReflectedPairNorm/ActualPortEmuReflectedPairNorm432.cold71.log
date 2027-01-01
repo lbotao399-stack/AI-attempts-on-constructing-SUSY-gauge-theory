@@ -1,0 +1,4 @@
+'Paper.actualPortFixedThetaNorm432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortFixedReflectTestNorm432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuDressedScaledNorm432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuDressedReflectedPairNorm432' depends on axioms: [propext, Classical.choice, Quot.sound]
