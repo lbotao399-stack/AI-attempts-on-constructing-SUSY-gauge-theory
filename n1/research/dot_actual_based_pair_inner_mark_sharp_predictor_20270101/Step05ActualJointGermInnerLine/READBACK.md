@@ -1,0 +1,2 @@
+# Step05 packet-resume148
+Native Lean4.32 trust0 EXIT0 all three standard3; B1 ACCEPT137c3b64/086502fb. Actual product max neighborhood of genuine two-stage equality, external slice and whole small inner line at each sufficiently small external a. C¹ yields differentiability on (a,0). Actual scalar line derivative HasDerivAt.prodMk gives exact fderiv g(a,0)(0,b), no artificial finite differences. Author consumes for physical DF. No original selected DQ reentry alone.
