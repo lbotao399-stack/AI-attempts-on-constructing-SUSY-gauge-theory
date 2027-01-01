@@ -25386,3 +25386,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [ObservedIntegral](n1/research/overlap_adjoint_20261205/SelectedSector/ObservedIntegral/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a53d8b4cd683f6cd36da57b1db0d9eac8d76b49c) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/926b4da0418f6fd89d54cb5eab6c1d840340d8ce). The observed, physically scaled integral now has the actual ordered derivatives, their returned-jet formula and both aggregate estimates. A failed old event needs only a pointwise zero germ. The free all-space test requires no chart cut. For held links supply displacement protection on the entire array. The full source product, normalized RG and (12.9) remain open.
 
 Staged trust-zero replay covered 1,385 modules, 11,299 constants and 5,398 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Physical protectors for bounded products
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/ProtectedIntegral/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[ProtectedIntegral](n1/research/overlap_adjoint_20261205/SelectedSector/ProtectedIntegral/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/987ab7c73226ecca1382f16e40ede0a80d4bfec4) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/736ab57f595e4b6d4184933e6bee2aa9f6030c91). The physical direct and exponential hard products now enforce inner support on the full array. A cutoff multiplies the direct test or enters the exponent. Its velocity pays the inverse width at every positive derivative order. The fixed tests retain their full amplitudes, including zero. The declared reads, ceilings, joint bill, old tail test and chart scale are explicit. The remaining mixed product and all-stage suppliers stay open.
+
+Staged trust-zero replay covered 1,401 modules, 11,426 constants and 5,461 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
