@@ -1,0 +1,176 @@
+"""Build and kernel-replay the pinned finite SU(2) theorem. Python >= 3.9.
+
+No project .olean files are used as input. Only a built Mathlib environment
+matching the repository manifest is needed. See README.md for the command.
+"""
+import argparse
+import concurrent.futures
+import hashlib
+import json
+import os
+import re
+import subprocess
+import tempfile
+from graphlib import TopologicalSorter
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[3]
+PROJECT = HERE.parents[1] / "mass_gap_formal_20261227"
+ENTRY = "Su2Construction.Finite"
+APART = ("Su2Construction.Definitions", "Su2Construction.Statement")
+LOCK = "005295cb137552f0e6a3915bac04e36290d4cd35cf221de6800d8988ce225786"
+REPLAY = "63a013daf13d080ee781780dd17628196af6c7102775132725cc1da97172f9f1"
+MANIFEST = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
+TARGET = "XuGap.Su2Construction.finite_construction"
+GOAL = "XuGap.Su2Construction.FiniteConstruction"
+PROHIBITED = re.compile(r"\b(sorry|admit|sorryAx|axiom|unsafe|partial|opaque|native_decide|ofReduceBool|"
+                        r"ofReduceNat|reduceBool|reduceNat|extern|implemented_by|initialize|debug|run_tac|"
+                        r"run_cmd|run_meta|elab|macro|macro_rules|elab_rules)\b")
+
+
+def require(test, reason):
+    if not test:
+        raise ValueError(reason)
+
+
+def checked(path, digest):
+    data = path.read_bytes()
+    require(hashlib.sha256(data).hexdigest() == digest, f"source mismatch: {path}")
+    return data
+
+
+def source_graph():
+    sources = json.loads(checked(HERE / "sources.json", LOCK))
+    graph, texts, todo = {}, {}, [ENTRY]
+    while todo:
+        name = todo.pop()
+        if name in graph:
+            continue
+        record = sources[name]
+        path = ROOT / record["path"]
+        require(path.resolve().is_relative_to(ROOT), f"unbounded source path {name}")
+        data = checked(path, record["sha256"])
+        texts[name] = data
+        # Only an additional hygiene check. The proof check is in Replay.lean.
+        plain = re.sub(r"/-.*?-/|--[^\n]*", " ", data.decode(), flags=re.S)
+        bad = PROHIBITED.search(plain)
+        require(not bad, f"prohibited token {bad} in {name}")
+        imports = re.findall(r"^import (\S+)", plain, re.M)
+        graph[name] = [s for s in imports if s.split(".")[0] != "Mathlib"]
+        todo.extend(graph[name])
+    require(set(graph) == set(sources), "unreachable source in lock")
+    require(set(APART).issubset(graph), "missing independent statement")
+    tuple(TopologicalSorter(graph).static_order())
+    checked(HERE / "Replay.lean", REPLAY)
+    return texts, graph
+
+
+def command(args, cwd, env=None):
+    run = subprocess.run(args, cwd=cwd, env=env, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    require(run.returncode == 0, f"failed {args[:5]}\n{run.stdout[-4000:]}")
+    return run.stdout.strip()
+
+
+def dependencies(directory, lean):
+    manifest = json.loads(checked(directory / "lake-manifest.json", MANIFEST))
+    checked(PROJECT / "lake-manifest.json", MANIFEST)
+    libs = []
+    for p in manifest["packages"]:
+        pkg = directory / ".lake/packages" / p["name"]
+        require(command(["git", "rev-parse", "HEAD"], pkg) == p["rev"], f"wrong dependency {pkg}")
+        lib = (pkg / ".lake/build/lib/lean").resolve()
+        if lib.is_dir():
+            for top in ("Su2Construction", "XuGap", "SeaRows", "SeaRoots"):
+                require(not (lib / top).exists() and not (lib / (top + ".olean")).exists(),
+                        f"project objects in {lib}")
+            libs.append(lib)
+    require(any((p / "Mathlib.olean").is_file() for p in libs), "build Mathlib first")
+    binary = Path(command([lean, "--print-prefix"], directory)) / "bin/lean"
+    version = command([binary, "--version"], directory)
+    require("version 4.19.0," in version, version)
+    print(version, flush=True)
+    return binary, libs
+
+
+def clean_environment(paths):
+    env = {k: v for k, v in os.environ.items() if not k.startswith("LEAN")}
+    env.update(LEAN_NUM_THREADS="1", LEAN_ABORT_ON_PANIC="1")
+    if paths:
+        env.update(LEAN_PATH=os.pathsep.join(map(str, paths)))
+    return env
+
+
+def compile_one(name, data, directory, lean, paths):
+    src = Path(*name.split(".")).with_suffix(".lean")
+    (directory / src).parent.mkdir(parents=True, exist_ok=True)
+    (directory / src).write_bytes(data)
+    obj = src.with_suffix(".olean")
+    out = command([lean, "-j1", "--trust=0", "-o", obj, src], directory, clean_environment(paths))
+    require("declaration uses 'sorry'" not in out, name)
+    if name == ENTRY:
+        require(f"'{TARGET}' depends on axioms: [propext, Classical.choice, Quot.sound]" in out, out)
+        print(out, flush=True)
+    return (directory / obj).read_bytes() if name in APART else None
+
+
+def compile_graph(lean, libs, stage, texts, graph, jobs):
+    order = TopologicalSorter(graph)
+    order.prepare()
+    tasks, apart, count = {}, {}, 0
+    with concurrent.futures.ThreadPoolExecutor(jobs) as pool:
+        while order.is_active():
+            for name in order.get_ready():
+                task = pool.submit(compile_one, name, texts[name], stage, lean, [stage, *libs])
+                tasks[task] = name
+            done, _ = concurrent.futures.wait(tasks, return_when=concurrent.futures.FIRST_COMPLETED)
+            for task in done:
+                name = tasks.pop(task)
+                data = task.result()
+                if name in APART:
+                    apart[name] = data
+                order.done(name)
+                count += 1
+                if count % 30 == 0 or name.startswith("Su2Construction."):
+                    print(f"[{count}/{len(graph)}] {name}", flush=True)
+    return apart
+
+
+def verify(directory, lean, jobs):
+    texts, graph = source_graph()
+    binary, libs = dependencies(directory, lean)
+    # The upstream definitions are also recompiled. Only the two local statement
+    # modules can supply local data to the proposition, checked by the replayer.
+    with tempfile.TemporaryDirectory() as tmp:
+        base = Path(tmp)
+        stage, apart = base / "stage", base / "apart"
+        stage.mkdir()
+        apart.mkdir()
+        copies = compile_graph(binary, libs, stage, texts, graph, jobs)
+        for name in APART:
+            second = compile_one(name, texts[name], apart, binary, [apart, stage, *libs])
+            require(second == copies[name], f"second compilation disagrees for {name}")
+        print("Independent statement compilation agrees byte for byte.", flush=True)
+        (base / "Replay.lean").write_bytes(checked(HERE / "Replay.lean", REPLAY))
+        (base / "modules.txt").write_text("".join(n + "\n" for n in sorted(graph)))
+        args = [binary, "-j1", "--run", "Replay.lean", stage, apart, "modules.txt",
+                binary.parents[1] / "lib/lean", *libs]
+        result = subprocess.run(args, cwd=base, env=clean_environment([]), text=True,
+                                stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+        print(result.stdout, end="", flush=True)
+        require(result.returncode == 0 and f"the kernel accepts {TARGET} : {GOAL}" in result.stdout,
+                "kernel replay incomplete")
+    print(f"PASS {len(graph)} project modules, source lock {LOCK}", flush=True)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--env", type=Path, default=PROJECT, help="directory of the pinned Lake environment")
+    parser.add_argument("--lean", default="lean")
+    parser.add_argument("--jobs", type=int, default=1)
+    parser.add_argument("--sources-only", action="store_true", help="source hashes and graph, no proof verification")
+    args = parser.parse_args()
+    if args.sources_only:
+        print(f"{len(source_graph()[0])} pinned project sources, no proof check")
+    else:
+        verify(args.env.resolve(), args.lean, args.jobs)

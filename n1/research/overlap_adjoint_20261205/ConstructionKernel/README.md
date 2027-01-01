@@ -1,0 +1,119 @@
+# One finite SU(2) construction on the original overlap regulator
+
+[Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) ·
+`overlap-adjoint-20261205` · [input 7b56eecdf](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/7b56eecdfacc9c327b71d1d26bb0ee3ee80b19ae).
+Li Botao, operator. OpenAI Codex GPT-6, proof and verification work, 1 January 2027 UTC.
+Research branch. Independent physical-scope review remains pending.
+
+## What the kernel checks
+
+Read the [statement](Su2Construction/Statement.lean), the [proof](Su2Construction/Finite.lean)
+and the [clause mapping](scope.tsv) together. The conclusion
+`XuGap.Su2Construction.finite_construction : FiniteConstruction` takes no inputs.
+It supplies the following results at **every** fixed even equal-sided lattice,
+spacing $a>0$, $\beta\geq 0$ and real $m\geq 0$. Its massless and residual
+specializations have exactly the same definitions of the links, slots and sources.
+The source of the convention is [§1 of the spin prescription](../overlap_spin_regulator_dec25.md).
+
+* A01 fixes the model and the order of limits. Every spin circuit has sign $-1$.
+  A gauge circuit returns to its starting site. This is the ordinary trace boundary
+  condition on any chosen time axis. At a fixed physical side the increasing mesh
+  sends the spacing to zero. For $m=a\rho$, $\rho\to0^+$ implies $m\to0^+$.
+  All sides then grow together. No transfer matrix or interacting limit is inferred.
+* A02 transports the compact product Haar law, the whole weight, the ordered
+  sources, scalar spectators and measurable flags by the same site rotation.
+  The clover proof follows all four paths before taking a spin component.
+* A03 fixes the Pfaffian at $m=1$ to one in the same ordered basis everywhere.
+  The real continuation is nonnegative at zero, positive at positive mass.
+* A04 proves the minimum insertion degree and the kernel separation criterion.
+  A nonzero saturated entry is detectable by integrating against its conjugate
+  weighted coefficient. This uses the full support of product Haar. The scalar test
+  can depend on the gauge configuration. It gives no lower bound for an arbitrary
+  prescribed spectator. The equation recurrence allows every position, including
+  repeats and coincident contacts, with the exact $a^4$ coefficient.
+* A05 uses the direct finite-matrix alternative specified in the ledger's
+  adjoint-overlap closure note. The native fine determinant has no role here.
+  Both integrals are displayed with the full finite polynomial and the same
+  convolved cutoff. A06 identifies the true spectral sign on the support and
+  passes its polynomial approximations through every fixed finite source integral.
+* A07 proves a finite strictly positive partition for every allowed mass and
+  a positive minimum on each compact mass interval at a fixed lattice.
+  No source divides by a background Pfaffian. At zero mass the proof uses
+  invertibility at the identity links and positivity on an open neighborhood.
+
+The imported source definitions include [the original regulator](../../mass_gap_u01_finite_input_20261228/ActualFiniteSU2OverlapU01.lean)
+and [the finite laws](../../mass_gap_u02_finite_measure_20261228/FiniteMeasure.lean).
+The [source manifest](sources.json) fixes every path and SHA-256. The directories
+of those inputs retain their historical names. No theorem about a physical mass
+gap is an assumption.
+
+## Independent research metric
+
+[The 103 gates](../../overlap_construction_lean_coverage_20261230/GATES.md)
+are the leaves of [map 1.40.0](../../../milestones/ledger.json).
+An unsplit gate has the recorded weight. Each child weight is its own
+`credit_units` divided by its immediate parent's `credit_divisor`.
+Every split preserves weight and the leaves add to exactly 100.
+This diagnostic leaves all scientific assessments and grades unchanged.
+
+| Allocation | Evidence for a leaf of weight $w$ |
+| --- | --- |
+| 10 | $w/10$ times the fraction of distinct acceptance clauses with a checked component. One clause counts at most once. |
+| 30 | $3w/10$ when the whole route-specific local conclusion is proved in Lean. |
+| 40 | $4w/10$ when those hypotheses are discharged from the same physical data in the joint proof, with kernel replay. For a limit claim this must include the actual history and its estimates. |
+| 20 | All 103 leaves in one unconditional physical theorem with the same history and a fresh kernel replay. No partial award. |
+
+A route alternative fills the common obligation only once. In A05 the direct proof
+settles the choice in clause 1 through clause 2. The 55 covered clause slots include
+that alternative, not a separate proof about the native regulator. A06 proves both
+finite-matrix sufficiency and removal of the auxiliary polynomial.
+The scope interpretation is the author's, subject to independent review.
+Neither filenames nor axiom counts supply scope.
+
+The starting [component crosswalk](../../overlap_construction_lean_coverage_20261230/README.md)
+records 48 of 322 clauses. Its declaration anchors and blobs are rechecked.
+The historical proofs outside this replay retain their crosswalk status.
+Their kernel closures have not all been rebuilt here.
+
+$$
+\frac{265}{12}\frac1{10}=\frac{53}{24},\qquad
+\frac{103}{40}+\frac{12}{5}+\frac{16}{5}+0=\frac{327}{40}.
+$$
+
+[Current table](score.tsv) · seven finite gates A01–A07 of combined weight 8.
+The joint replay covers these seven. The full-theory award remains zero.
+
+## Reproduction
+
+Use Lean 4.19.0 and a materialized Mathlib environment matching the pinned
+[Lake manifest](../../mass_gap_formal_20261227/lake-manifest.json).
+Mathlib revision `c44e0c8ee63ca166450922a373c7409c5d26b00b`.
+From this directory run the commands below, setting `E` to that environment.
+Omit `--env "$E"` when using the built repository project.
+
+```sh
+python3 -I -B -W error verify.py --env "$E" --jobs 1
+python3 -I -B -W error score.py --check
+python3 -I -B -W error tests.py
+```
+
+[Verification log](receipt.txt). The full command rebuilt 188 project modules
+with `--trust=0` in an empty directory. It rebuilt the local definitions and
+statement separately and matched their objects byte for byte. [Replay](Replay.lean)
+read the objects as data, checked the root type and the use of each supplier, and
+sent 42,525 constants from 3,905 modules through an empty kernel environment.
+Only `propext`, `Classical.choice` and `Quot.sound` occurred. This is a second run
+of the Lean kernel, using the method of the [existing verifier](../../gap_of_theory_20261227/Replay.lean).
+It is not a second kernel implementation. The short score command checks the
+recorded replay, source pins, scope and arithmetic. It does not repeat the replay.
+
+## Remaining work
+
+A08 requires the full differentiated Haar formula, including the convolved
+cutoff, moving tests and every finite minor. Later gates require the actual
+center-background response, uniform estimates, joint continuum and volume
+limits, reconstruction and the supersymmetric vacuum. In particular the
+[scope correction](../../../milestones/CONSTRUCTION_SCOPE_CURRENT.md) for the
+common frame and the E15.2/E16.2 threshold must be resolved within the proof.
+Continuity in $m$ at fixed spacing supplies no diagonal limit or uniform
+comparison of sharp source windows.

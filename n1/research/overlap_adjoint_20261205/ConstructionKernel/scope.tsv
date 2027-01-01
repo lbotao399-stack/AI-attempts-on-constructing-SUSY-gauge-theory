@@ -1,0 +1,16 @@
+gate	clause	supplier	fields	scope
+A01	1	provePrescription	spin_boundary stage_at_side residual_bound	Original even all-axis spin mesh, field, action, orientation and source units from the same finite stage.
+A01	2	provePrescription	nonempty_mesh mass_range fixed_side iterated_sides measured_residual	Ordinary trace boundary in any choice of time direction. Mesh limit at fixed side precedes growth of equal sides. No existence claim here.
+A02	1	proveCompactGauge	compact probability full positive_link collar_domain closed_slack	Full compact product Haar domain, convolved collar, zero frontier and strict spectral margin in a neighborhood of its support.
+A02	2	proveCompactGauge	product orientation orthogonal action gauge_covered gauge_word gauge_density gauge_expectation gauge_tested gauge_measured gauge_field gauge_equation path_transport clover_transport curvature_transport current_row trace_row row_algebra	Same adjoint congruence on action, words, flags and microscopic composite rows, including the singular strata.
+A03	1	proveOrientation	oriented	The complete ordered Majorana matrix is skew with unit-mass Pfaffian one, fixed in the original slot order.
+A03	2	proveOrientation	oriented mass_continuity positive_to_zero	Reality, global signs, mass reversal and continuity including every zero crossing. The normalized mass limit here is at fixed cutoff.
+A04	1	proveOrderedSources	physical measured_original measured_integrable	All finite words with continuous representatives on nonzero weight, including every smooth gauge-dependent row, with bounded continuous spectators.
+A04	2	proveOrderedSources	saturation_all_masses survives_in_the_integral detect_weighted	Exact minimum degree, kernel separation criterion and a continuous scalar test detecting a nonzero coefficient in the same integral.
+A04	3	proveOrderedSources	left_sign measured_permutation measured_repeat measured_degree withEquation_domain measured_equation measured_slot separated_slot physical_pair	Ordered signs, all degrees, arbitrary equation position, exact cell contact and the covariance in A02.
+A05	1	proveFullWeight	finite_coefficient	The native fine determinant clause is an alternative. The finite-matrix route discharges the common completeness obligation by A05.2.
+A05	2	proveFullWeight	slots finite_coefficient spectral_kernel	All twelve slots per site, actual finite matrix and a common unmodified Haar density multiplying both ordered polynomials.
+A06	1	proveAuxiliaryRemoval	remove_polynomial remove_before_division	True sign-polynomial approximants, coefficient integrability, convergence under Haar integration and eventual nonzero denominator.
+A06	2	proveFullWeight	spectral_kernel finite_coefficient	The sign function on the actual support is a finite spectral function of the Hermitian Wilson kernel.
+A07	1	proveNormalization	partition_law compact_floor	Real strictly positive integrated partition at every nonnegative mass, with a positive floor on each compact mass interval at fixed lattice.
+A07	2	proveNormalization	coefficient_normalized partition_law	All sources use this denominator, with the same fixed orientation, weight, domain and empty word.

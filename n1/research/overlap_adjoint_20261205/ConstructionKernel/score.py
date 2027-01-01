@@ -1,0 +1,155 @@
+"""Private progress metric for the construction kernel. No scientific ledger writes."""
+import argparse
+import csv
+import hashlib
+import io
+import json
+import re
+import subprocess
+import sys
+from collections import defaultdict
+from fractions import Fraction
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+RESEARCH = HERE.parents[1]
+COVERAGE = RESEARCH / "overlap_construction_lean_coverage_20261230"
+LEDGER = RESEARCH.parent / "milestones/ledger.json"
+PINS = {
+    LEDGER: "e39c7d74f1c539a5c70718b99a474a68bf8badbf0271f85dffbc466b1c5f979f",
+    COVERAGE / "coverage.py": "ed17294952f33941f3defd613e2296071bca000aa7b8416ffecebe190e9a29b3",
+    COVERAGE / "CLAUSES.tsv": "d5f865d2737236a3b11e0ef16d42338e9c84b3342eea2064428141246638dbff",
+    COVERAGE / "witnesses.tsv": "44d85fd2a0b1f687221a118f7c388e7d747d7aeac2d69951fe9ba7c3a5c32c6a",
+    HERE / "scope.tsv": "2544870f891d8e6a14564933845988cfbef829eaeca1f9281f4a49d0f489b0c6",
+    HERE / "verify.py": "8ed282e1e02d413c053bcaa10ae49edba8ffd100c80866a878680d1e5f571437",
+    HERE / "receipt.txt": "4298b00f8495298a51e83a8aad37bad674db0a5cdcb0c99613a9a7df293c988e",
+}
+# Only the following suppliers and scope assignments have been inspected.
+# No declaration discovery, file count or imported result can promote a gate.
+CONNECTED = {
+    "A01": ("provePrescription",),
+    "A02": ("proveCompactGauge",),
+    "A03": ("proveOrientation",),
+    "A04": ("proveOrderedSources",),
+    "A05": ("proveFullWeight",),
+    "A06": ("proveAuxiliaryRemoval", "proveFullWeight"),
+    "A07": ("proveNormalization",),
+}
+
+
+def require(value, reason):
+    if not value:
+        raise ValueError(reason)
+
+
+def walk(record, weight):
+    children = record.get("credit_parts")
+    if not children:
+        yield record["id"], weight
+        return
+    parts = [(part, Fraction(part["credit_units"], record["credit_divisor"])) for part in children]
+    require(sum(v for _, v in parts) == weight, record["id"])
+    for child, part_weight in parts:
+        yield from walk(child, part_weight)
+
+
+def rows(path):
+    return csv.DictReader(io.StringIO(path.read_text()), delimiter="\t")
+
+
+def population():
+    data = json.loads(LEDGER.read_bytes())
+    ordered = [leaf for top in data["milestones"] for leaf in walk(top, Fraction(str(top["weight"])))]
+    weights = dict(ordered)
+    require(len(weights) == len(ordered) == 103 and sum(weights.values()) == 100, "gate weights")
+    clauses, checked = defaultdict(set), defaultdict(set)
+    for row in rows(COVERAGE / "CLAUSES.tsv"):
+        gate, number = row["gate"], int(row["clause"])
+        require(gate in weights and number not in clauses[gate], "duplicate or unknown clause")
+        clauses[gate].add(number)
+        if row["status"] == "conditional":
+            require(row["witnesses"], "witness")
+            checked[gate].add(number)
+        else:
+            require(row["status"] == "unmapped", "unknown coverage grade")
+    require(set(clauses) == set(weights) and sum(map(len, clauses.values())) == 322, "clause population")
+    require(sum(map(len, checked.values())) == 48, "component baseline")
+    return weights, clauses, checked
+
+
+def scope(clauses):
+    proof = (HERE / "Su2Construction/Finite.lean").read_text()
+    replay = (HERE / "Replay.lean").read_text()
+    used = defaultdict(set)
+    mapped = defaultdict(set)
+    for row in rows(HERE / "scope.tsv"):
+        gate, number, supplier = row["gate"], int(row["clause"]), row["supplier"]
+        require(supplier in CONNECTED[gate] and number in clauses[gate], row)
+        require(number not in mapped[gate] and len(row["scope"]) > 30, row)
+        require(f"`XuGap.Su2Construction.{supplier}" in replay, supplier)
+        definition = proof.split("theorem " + supplier + " ", 1)[1].split("\n\n", 1)[0]
+        fields = set(re.findall(r"^  (\w+) := ", definition, re.M))
+        require(row["fields"] and set(row["fields"].split()) <= fields, row)
+        used[gate].add(supplier)
+        mapped[gate].add(number)
+    require(set(mapped) == set(CONNECTED), "missing gate")
+    for g in CONNECTED:
+        require(mapped[g] == clauses[g] and used[g] == set(CONNECTED[g]), "incomplete " + g)
+    return mapped
+
+
+def calculate(weights, clauses, components, local, realized):
+    require(set(realized) <= set(local) <= set(weights), "invalid supplier chain")
+    buf = io.StringIO()
+    writer = csv.writer(buf, delimiter="\t", lineterminator="\n")
+    writer.writerow("gate weight component_slots clauses component_points local_points realized_points total".split())
+    totals = [Fraction(0) for _ in range(3)]
+    for g, w in weights.items():
+        seen = components.get(g, set())
+        require(seen <= clauses[g], g)
+        if g in local:
+            require(seen == clauses[g], "missing component " + g)
+        part = [w * len(seen) / (10 * len(clauses[g])),
+                w * 3 / 10 if g in local else Fraction(0),
+                w * 4 / 10 if g in realized else Fraction(0)]
+        totals = [x + y for x, y in zip(totals, part)]
+        writer.writerow([g, w, len(seen), len(clauses[g]), *part, sum(part)])
+    # No 20-point award path exists without a new independent full-theory proof check.
+    writer.writerow(["TOTAL", sum(weights.values()), sum(map(len, components.values())),
+                     sum(map(len, clauses.values())), *totals, sum(totals)])
+    return buf.getvalue(), sum(totals)
+
+
+def audit():
+    for path, pin in PINS.items():
+        require(hashlib.sha256(path.read_bytes()).hexdigest() == pin, f"review changed input {path}")
+    cmd = [sys.executable, "-I", "-B", "-W", "error"]
+    subprocess.run([*cmd, COVERAGE / "coverage.py", "--check"], check=True)
+    subprocess.run([*cmd, HERE / "verify.py", "--sources-only"], check=True)
+    receipt = (HERE / "receipt.txt").read_text()
+    digest = hashlib.sha256((HERE / "sources.json").read_bytes()).hexdigest()
+    require(receipt.rstrip().endswith("source lock " + digest), "wrong replayed sources")
+    require("the kernel accepts XuGap.Su2Construction.finite_construction : "
+            "XuGap.Su2Construction.FiniteConstruction" in receipt, "no replay")
+    w, clauses, checked = population()
+    _, baseline = calculate(w, clauses, checked, set(), set())
+    require(baseline == Fraction(53, 24), "baseline")
+    connected = scope(clauses)
+    for g, numbers in connected.items():
+        checked[g].update(numbers)
+    table, score = calculate(w, clauses, checked, connected, connected)
+    print(f"Research progress only. Baseline {baseline}, present {score} out of 100, "
+          f"jointly proved finite gates {len(connected)}/103, full theorem 0/20.")
+    return table
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true")
+    args = parser.parse_args()
+    expected = audit()
+    path = HERE / "score.tsv"
+    if args.check:
+        require(path.read_text() == expected, "stale score.tsv")
+    else:
+        path.write_text(expected)

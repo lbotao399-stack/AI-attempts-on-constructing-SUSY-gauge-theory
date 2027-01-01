@@ -1,0 +1,283 @@
+import Lean
+
+/-! Empty-environment kernel replay for the SU(2) finite construction.
+Adapted from n1/research/gap_of_theory_20261227/Replay.lean (Hope7Happiness,
+Claude Opus 5.6). This is a verifier only. It imports no scientific results.
+The original kernel replay implementation and its attribution follow. -/
+
+/- From here to `end Lean.KReplay`: `Lean/Replay.lean` of Lean 4.19.0 (Copyright (c) 2023 Kim Morrison, Apache 2.0), with
+`Kernel.Environment` in place of the elaborator's environment. -/
+namespace Lean.KReplay
+
+namespace Replay
+
+structure Context where
+  newConstants : Std.HashMap Name ConstantInfo
+
+structure State where
+  env : Kernel.Environment
+  remaining : NameSet := {}
+  pending : NameSet := {}
+  postponedConstructors : NameSet := {}
+  postponedRecursors : NameSet := {}
+
+abbrev M := ReaderT Context <| StateRefT State IO
+
+/-- Check if a `Name` still needs processing. If so, move it from `remaining` to `pending`. -/
+def isTodo (name : Name) : M Bool := do
+  let r := (← get).remaining
+  if r.contains name then
+    modify fun s => { s with remaining := s.remaining.erase name, pending := s.pending.insert name }
+    return true
+  else
+    return false
+
+/-- Use the current `Environment` to throw a `Kernel.Exception`. -/
+def throwKernelException (ex : Kernel.Exception) : M Unit := do
+  throw <| .userError <| (← ex.toMessageData {} |>.toString)
+
+/-- Add a declaration, possibly throwing a `Kernel.Exception`. -/
+def addDecl (d : Declaration) : M Unit := do
+  match (← get).env.addDeclCore 0 d (cancelTk? := none) with
+  | .ok env => modify fun s => { s with env := env }
+  | .error ex => throwKernelException ex
+
+mutual
+/--
+Check if a `Name` still needs to be processed (i.e. is in `remaining`).
+
+If so, recursively replay any constants it refers to,
+to ensure we add declarations in the right order.
+
+The construct the `Declaration` from its stored `ConstantInfo`,
+and add it to the environment.
+-/
+partial def replayConstant (name : Name) : M Unit := do
+  if ← isTodo name then
+    let some ci := (← read).newConstants[name]? | unreachable!
+    replayConstants ci.getUsedConstantsAsSet
+    -- Check that this name is still pending: a mutual block may have taken care of it.
+    if (← get).pending.contains name then
+      match ci with
+      | .defnInfo   info =>
+        addDecl (Declaration.defnDecl   info)
+      | .thmInfo    info =>
+        addDecl (Declaration.thmDecl    info)
+      | .axiomInfo  info =>
+        addDecl (Declaration.axiomDecl  info)
+      | .opaqueInfo info =>
+        addDecl (Declaration.opaqueDecl info)
+      | .inductInfo info =>
+        let lparams := info.levelParams
+        let nparams := info.numParams
+        let all ← info.all.mapM fun n => do pure <| ((← read).newConstants[n]!)
+        for o in all do
+          modify fun s =>
+            { s with remaining := s.remaining.erase o.name, pending := s.pending.erase o.name }
+        let ctorInfo ← all.mapM fun ci => do
+          pure (ci, ← ci.inductiveVal!.ctors.mapM fun n => do
+            pure ((← read).newConstants[n]!))
+        -- Make sure we are really finished with the constructors.
+        for (_, ctors) in ctorInfo do
+          for ctor in ctors do
+            replayConstants ctor.getUsedConstantsAsSet
+        let types : List InductiveType := ctorInfo.map fun ⟨ci, ctors⟩ =>
+          { name := ci.name
+            type := ci.type
+            ctors := ctors.map fun ci => { name := ci.name, type := ci.type } }
+        addDecl (Declaration.inductDecl lparams nparams types false)
+      -- We postpone checking constructors,
+      -- and at the end make sure they are identical
+      -- to the constructors generated when we replay the inductives.
+      | .ctorInfo info =>
+        modify fun s => { s with postponedConstructors := s.postponedConstructors.insert info.name }
+      -- Similarly we postpone checking recursors.
+      | .recInfo info =>
+        modify fun s => { s with postponedRecursors := s.postponedRecursors.insert info.name }
+      | .quotInfo _ =>
+        addDecl (Declaration.quotDecl)
+      modify fun s => { s with pending := s.pending.erase name }
+
+/-- Replay a set of constants one at a time. -/
+partial def replayConstants (names : NameSet) : M Unit := do
+  for n in names do replayConstant n
+
+end
+
+/--
+Check that all postponed constructors are identical to those generated
+when we replayed the inductives.
+-/
+def checkPostponedConstructors : M Unit := do
+  for ctor in (← get).postponedConstructors do
+    match (← get).env.find? ctor, (← read).newConstants[ctor]? with
+    | some (.ctorInfo info), some (.ctorInfo info') =>
+      if ! (info == info') then throw <| IO.userError s!"Invalid constructor {ctor}"
+    | _, _ => throw <| IO.userError s!"No such constructor {ctor}"
+
+/--
+Check that all postponed recursors are identical to those generated
+when we replayed the inductives.
+-/
+def checkPostponedRecursors : M Unit := do
+  for ctor in (← get).postponedRecursors do
+    match (← get).env.find? ctor, (← read).newConstants[ctor]? with
+    | some (.recInfo info), some (.recInfo info') =>
+      if ! (info == info') then throw <| IO.userError s!"Invalid recursor {ctor}"
+    | _, _ => throw <| IO.userError s!"No such recursor {ctor}"
+
+end Replay
+
+open Replay
+
+/--
+"Replay" some constants into an `Environment`, sending them to the kernel for checking.
+
+Throws a `IO.userError` if the kernel rejects a constant,
+or if there are malformed recursors or constructors for inductive types.
+-/
+def replay (newConstants : Std.HashMap Name ConstantInfo) (env : Kernel.Environment) : IO Kernel.Environment := do
+  let mut remaining : NameSet := ∅
+  for (n, ci) in newConstants.toList do
+    -- We skip unsafe constants, and also partial constants.
+    -- Later we may want to handle partial constants.
+    if !ci.isUnsafe && !ci.isPartial then
+      remaining := remaining.insert n
+  let (_, s) ← StateRefT'.run (s := { env, remaining }) do
+    ReaderT.run (r := { newConstants }) do
+      for n in remaining do
+        replayConstant n
+      checkPostponedConstructors
+      checkPostponedRecursors
+  return s.env
+
+end Lean.KReplay
+open Lean System
+
+def theoremName := `XuGap.Su2Construction.finite_construction
+def entry := `Su2Construction.Finite
+def statement := `XuGap.Su2Construction.FiniteConstruction
+def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statement]
+def suppliers := [
+  `XuGap.Su2Construction.provePrescription,
+  `XuGap.Su2Construction.proveCompactGauge,
+  `XuGap.Su2Construction.proveOrientation,
+  `XuGap.Su2Construction.proveOrderedSources,
+  `XuGap.Su2Construction.proveFullWeight,
+  `XuGap.Su2Construction.proveAuxiliaryRemoval,
+  `XuGap.Su2Construction.proveNormalization,
+  `XuGap.Su2Construction.finite_stage]
+def allowed := [``propext, ``Classical.choice, ``Quot.sound]
+def coreTops := [`Init, `Std, `Lean]
+def libraryTops := [`Mathlib, `Batteries, `Aesop, `Qq, `ProofWidgets, `ImportGraph, `LeanSearchClient, `Plausible, `Cli]
+/-- These make the kernel run compiled code. -/
+def native := [``Lean.reduceBool, ``Lean.reduceNat]
+/-- The kernel computes with literals through these names, so they are replayed first and must come from core. -/
+def literals := [``Eq, ``Nat, ``Nat.add, ``Nat.sub, ``Nat.mul, ``Nat.div, ``Nat.mod, ``Nat.gcd, ``Nat.beq, ``Nat.ble, ``Nat.land,
+  ``Nat.lor, ``Nat.xor, ``Nat.shiftLeft, ``Nat.shiftRight, ``Nat.pow, ``Nat.log2, ``String.mk, ``Char.ofNat, ``List.cons]
+
+def refuse {α} (s : String) : IO α := throw <| .userError ("REFUSED " ++ s)
+
+structure Loaded where
+  modules : NameSet := {}
+  info : Std.HashMap Name ConstantInfo := {}
+  origin : Std.HashMap Name Name := {}
+
+/-- Lean itself lets two modules contain the same theorem, for instance an equation lemma made on demand. Nothing else may occur twice. -/
+def sameTheorem : ConstantInfo → ConstantInfo → Bool
+  | .thmInfo a, .thmInfo b => a.levelParams == b.levelParams && a.type == b.type
+  | _, _ => false
+
+/-- Load a module after the modules that its object file imports. -/
+partial def load (path : Name → IO FilePath) (m : Name) : StateRefT Loaded IO Unit := do
+  if (← get).modules.contains m then return
+  modify fun s => { s with modules := s.modules.insert m }
+  let (data, _) ← readModuleData (← path m)
+  for i in data.imports do load path i.module
+  for c in data.constants do
+    match (← get).info[c.name]? with
+    | none => modify fun s => { s with info := s.info.insert c.name c, origin := s.origin.insert c.name m }
+    | some old => unless sameTheorem old c do refuse s!"{c.name} is defined in {(← get).origin[c.name]?} and again in {m}"
+
+/-- Every constant below the roots. -/
+def closure (info : Std.HashMap Name ConstantInfo) (roots : List Name) : IO (Std.HashMap Name ConstantInfo) := do
+  let mut found : Std.HashMap Name ConstantInfo := {}
+  let mut todo := roots.toArray
+  while !todo.isEmpty do
+    let n := todo.back!
+    todo := todo.pop
+    if found.contains n then continue
+    let some c := info[n]? | refuse s!"constant {n} is missing"
+    found := found.insert n c
+    todo := todo ++ c.getUsedConstantsAsSet.toArray
+    match c with
+    | .inductInfo i => todo := todo ++ i.all ++ i.ctors
+    | .ctorInfo i => todo := todo.push i.induct
+    | .recInfo i => todo := todo ++ i.all
+    | _ => pure ()
+  return found
+
+/-- The constant that the kernel accepted is the one that was read. -/
+def agree : ConstantInfo → ConstantInfo → Bool
+  | .axiomInfo a, .axiomInfo b => a == b
+  | .defnInfo a, .defnInfo b => a == b
+  | .thmInfo a, .thmInfo b => a == b
+  | .opaqueInfo a, .opaqueInfo b => a == b
+  | .quotInfo a, .quotInfo b => a.name == b.name && a.levelParams == b.levelParams && a.type == b.type
+  | .inductInfo a, .inductInfo b => a.name == b.name && a.levelParams == b.levelParams && a.type == b.type
+      && a.numParams == b.numParams && a.numIndices == b.numIndices && a.all == b.all && a.ctors == b.ctors
+  | .ctorInfo a, .ctorInfo b => a == b
+  | .recInfo a, .recInfo b => a == b
+  | _, _ => false
+
+def main (args : List String) : IO UInt32 := do
+  let stage :: apart :: list :: core :: libraries := args | refuse "wrong arguments"
+  let verified := (← IO.FS.lines list).foldl (fun s l => s.insert l.toName) ({} : NameSet)
+  let path (m : Name) : IO FilePath := do
+    let file (d : String) := modToFilePath d m "olean"
+    if statementModules.contains m then return file apart
+    if verified.contains m then return file stage
+    if coreTops.contains m.getRoot then return file core
+    unless libraryTops.contains m.getRoot do refuse s!"module {m} is not in the verified list"
+    for d in libraries do if ← (file d).pathExists then return file d
+    refuse s!"no object of {m}"
+  let ((), s) ← (load path entry).run {}
+  let isCore (n : Name) := (s.origin[n]?.map fun m => coreTops.contains m.getRoot).getD false
+  -- Only the independent statement and definitions may supply new statement data.
+  -- The original regulator and the other upstream modules are hash-pinned.
+  for (n, _) in (← closure s.info [statement]).toList do
+    let some m := s.origin[n]? | refuse s!"no origin of {n}"
+    if m.getRoot == `Su2Construction && !statementModules.contains m then
+      refuse s!"statement depends on proof module {m} through {n}"
+  let some root := s.info[statement]? | refuse "no statement"
+  unless s.origin[statement]? == some `Su2Construction.Statement &&
+      (root matches .defnInfo _) && root.levelParams.isEmpty && root.type == mkSort .zero do
+    refuse s!"bad statement {statement}"
+  unless s.origin[theoremName]? == some entry do refuse "wrong theorem module"
+  -- the theorem
+  let some thm := s.info[theoremName]? | refuse s!"no {theoremName}"
+  unless (thm matches .thmInfo _) && thm.levelParams.isEmpty && thm.type == mkConst statement do
+    refuse s!"{theoremName} is not a theorem of type {statement}; its type is {thm.type}"
+  let base ← closure s.info literals
+  for (n, _) in base.toList do unless isCore n do refuse s!"{n} does not come from core"
+  let all ← closure s.info (theoremName :: literals)
+  for n in suppliers do
+    let some c := all[n]? | refuse s!"unused theorem {n}"
+    unless (c matches .thmInfo _) && s.origin[n]? == some entry do refuse s!"supplier {n}"
+  for n in verified do
+    unless s.modules.contains n do refuse s!"unreachable module {n}"
+  let mut axioms := #[]
+  for (n, c) in all.toList do
+    if c.isUnsafe || c.isPartial then refuse s!"unsafe or partial constant {n}"
+    if native.contains n then refuse s!"{n} makes the kernel run compiled code"
+    if c matches .axiomInfo _ then
+      unless allowed.contains n && isCore n do refuse s!"axiom {n}"
+      axioms := axioms.push n
+  IO.println s!"replay: {(s.modules.toList.filter verified.contains).length} project modules, {s.modules.size} in all; {all.size} constants"
+  (← IO.getStdout).flush
+  let env ← KReplay.replay base (← mkEmptyEnvironment 0).toKernelEnv
+  let env ← KReplay.replay (all.filter fun n _ => !base.contains n) env
+  for (n, c) in all.toList do
+    unless (env.find? n).any (agree c) do refuse s!"the kernel did not accept {n} as it stands"
+  IO.println s!"replay: the kernel accepts {theoremName} : {statement}; axioms {axioms.qsort Name.lt}"
+  return 0

@@ -1,0 +1,27 @@
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+[30/188] XuGap.PairTransport
+[32/188] Su2Construction.Coefficient
+[60/188] XuGap.PairedFrame
+[90/188] SeaRows.Integrable
+[120/188] XuGap.PhysicalModes
+[150/188] XuGap.AxialSource
+[174/188] Su2Construction.Normalization
+[175/188] Su2Construction.Definitions
+[176/188] Su2Construction.Gauge
+[177/188] Su2Construction.Boundary
+[178/188] Su2Construction.Truncation
+[179/188] Su2Construction.Statement
+[180/188] Su2Construction.Mixed
+[181/188] Su2Construction.Clover
+[182/188] Su2Construction.Mesh
+[183/188] Su2Construction.Removal
+[184/188] Su2Construction.Order
+[185/188] Su2Construction.Domain
+[186/188] Su2Construction.Rows
+[187/188] Su2Construction.Saturation
+'XuGap.Su2Construction.finite_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+[188/188] Su2Construction.Finite
+Independent statement compilation agrees byte for byte.
+replay: 188 project modules, 3905 in all; 42525 constants
+replay: the kernel accepts XuGap.Su2Construction.finite_construction : XuGap.Su2Construction.FiniteConstruction; axioms #[propext, Classical.choice, Quot.sound]
+PASS 188 project modules, source lock 005295cb137552f0e6a3915bac04e36290d4cd35cf221de6800d8988ce225786

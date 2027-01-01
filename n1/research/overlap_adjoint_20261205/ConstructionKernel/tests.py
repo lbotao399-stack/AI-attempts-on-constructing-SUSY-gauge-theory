@@ -1,0 +1,42 @@
+"""Negative controls on the score, pins and dependency graph. No checkout edits."""
+from pathlib import Path
+import runpy
+import tempfile
+from fractions import Fraction
+
+HERE = Path(__file__).resolve().parent
+score = runpy.run_path(str(HERE / "score.py"))
+verify = runpy.run_path(str(HERE / "verify.py"))
+
+
+def rejects(f, *args):
+    try:
+        f(*args)
+    except ValueError:
+        return
+    raise RuntimeError("negative control passed unexpectedly")
+
+
+weights, clauses, baseline = score["population"]()
+calculate = score["calculate"]
+empty = set()
+if calculate(weights, clauses, baseline, empty, empty)[1] != Fraction(53, 24):
+    raise RuntimeError("baseline")
+complete = score["scope"](clauses)
+for g in complete:
+    baseline[g].update(complete[g])
+if calculate(weights, clauses, baseline, complete, complete)[1] != Fraction(327, 40):
+    raise RuntimeError("finite scope")
+rejects(calculate, weights, clauses, baseline, empty, {"A01"})
+rejects(calculate, weights, clauses, baseline, complete, {"E15.2"})
+rejects(calculate, weights, clauses, {**baseline, "A01": {1}}, complete, complete)
+rejects(calculate, weights, clauses, {**baseline, "A01": {1, 2, 3}}, complete, complete)
+if calculate(weights, clauses, clauses, weights, weights)[1] != 80:
+    raise RuntimeError("the final 20 points cannot follow from a tally")
+with tempfile.TemporaryDirectory() as temp:
+    fake = Path(temp) / "sources.json"
+    fake.write_bytes((HERE / "sources.json").read_bytes() + b" ")
+    rejects(verify["checked"], fake, verify["LOCK"])
+    fake.write_bytes((HERE / "Replay.lean").read_bytes() + b" ")
+    rejects(verify["checked"], fake, verify["REPLAY"])
+print("PASS baseline, connected scope, all-gates ceiling, four invalid scope cases and two modified inputs")
