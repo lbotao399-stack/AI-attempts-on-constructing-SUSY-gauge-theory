@@ -68,6 +68,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Adjacent sectors](adjacent-sectors.md) gives the lattice variation and density defect beside every fixed even chiral mass power. Under the physical input estimates the preceding index determines the signed cubic flux in mass units even for an unbounded quadratic contact. [Series tests](test_np_adjacent.py) include an empty sector.
 
+* [Scalar current images](scalar-flux.md) gives conditional ranks three and five for the two individual and joint chiral contractions through six on the physical quotient by derivatives. The small singular value of the top test is comparable to the independent cubic charge coefficient. [Checks](test_np_scalar_flux.py) include all colors and spin weights.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
