@@ -32,6 +32,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Spatial primitive](spatial-primitive.md) and [null bands](null-band.md) give energy-bounded primitives for compactly smeared closed fields through weight four modulo their central values under the physical comparison. These primitives can extend to infinity or involve spectral projections. The separate question of strict locality remains. [Finite checks](test_np_null.py) cover the graded signs and spectral decomposition.
 
+* [Periodic patch](periodic-band.md) constructs exactly four plus modes with ordinary periodic links and spin, and a separate invertible patch. [Undivided pair](undivided-pair.md) gives a test for the physical chiral square without a lower bound on the auxiliary vacuum. The terminal marked estimates and the comparison with the physical spin signs are still needed. [Spin checks](test_np_periodic.py) include 30 bare Wilson blocks.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
