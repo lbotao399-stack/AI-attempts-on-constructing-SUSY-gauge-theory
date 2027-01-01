@@ -76,6 +76,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Descendant products](descendant-products.md) proves $k,l\ne0$ by applying the sphere comparison to full closed inputs and projecting only after the lower Taylor terms have been controlled. The two moving limits are $-1,-3/4$ under the existing physical and list hypotheses. [Checks](test_np_descendants.py) include the output subtraction and scaling.
 
+* [First physical arrow](first-arrow.md) gives $d_1Y=-\xi\,dX/(lu-kp)$ in independent line units, where $d$ is the single translation obstruction coefficient. With the physical inputs and nonzero square the denominator cannot vanish. [Tests](test_np_first_arrow.py) cover changes of basis and cancellation.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
