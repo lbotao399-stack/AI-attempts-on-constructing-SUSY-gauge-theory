@@ -75,6 +75,8 @@ coefficient for the full cutoff weight in all three colors.
 [The flat constrained problem](WHITNEY.md) has a unique minimizing
 curvature. Its leading Maxwell coefficient is one and the force
 error is bounded by the square of the lattice Laplacian.
+[The linearized clover](CLOVERTREE.md) on every minimizing lift gives
+the affine quarter with a volume-independent second-difference error.
 [The fine-link estimate](FORCE.md) bounds its undivided density
 derivative, retaining action suppression for distinct failed squares.
 [The centered equations](CENTERED.md) identify the two remaining

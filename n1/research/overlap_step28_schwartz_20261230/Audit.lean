@@ -1730,6 +1730,19 @@ open ChargeLimit.Physical
 #check ChargeLimit.Tree.actual_minimum
 #check ChargeLimit.Tree.eventual
 #check ChargeLimit.Tree.schedule
+#check ChargeLimit.Tree.Tangent.clover
+#check ChargeLimit.Tree.Tangent.reference
+#check ChargeLimit.Whitney.two_strips
+#check ChargeLimit.Whitney.gain
+#check ChargeLimit.Whitney.mode
+#check ChargeLimit.Tree.quarter
+#check ChargeLimit.Tree.forward_error
+#check ChargeLimit.Tree.joint
+#check ChargeLimit.Tree.Tangent.spin_row
+#check ChargeLimit.Tree.Tangent.paper_current
+#check ChargeLimit.Tree.Tangent.clover_current
+#check ChargeLimit.Tree.spin_minimum
+#check ChargeLimit.Tree.Tangent.weighted_optimal
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3443,6 +3456,19 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Tree.actual_minimum
 #print axioms ChargeLimit.Tree.eventual
 #print axioms ChargeLimit.Tree.schedule
+#print axioms ChargeLimit.Tree.Tangent.clover
+#print axioms ChargeLimit.Tree.Tangent.reference
+#print axioms ChargeLimit.Whitney.two_strips
+#print axioms ChargeLimit.Whitney.gain
+#print axioms ChargeLimit.Whitney.mode
+#print axioms ChargeLimit.Tree.quarter
+#print axioms ChargeLimit.Tree.forward_error
+#print axioms ChargeLimit.Tree.joint
+#print axioms ChargeLimit.Tree.Tangent.spin_row
+#print axioms ChargeLimit.Tree.Tangent.paper_current
+#print axioms ChargeLimit.Tree.Tangent.clover_current
+#print axioms ChargeLimit.Tree.spin_minimum
+#print axioms ChargeLimit.Tree.Tangent.weighted_optimal
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4118,5 +4144,12 @@ run_cmd do
   checkInput env `ChargeLimit.Tree.factor true
   checkInput env `ChargeLimit.Tree.Aligned true
   checkInput env `ChargeLimit.Tree.effective true
+  checkInput env `ChargeLimit.Tree.measured true
+  checkInput env `ChargeLimit.Tree.forward true
+  checkInput env `ChargeLimit.Tree.currentTerm true
+  checkInput env `ChargeLimit.Tree.discrepancy true
+  checkInput env `ChargeLimit.Tree.forwardError true
+  checkInput env `ChargeLimit.Whitney.centered true
+  checkInput env `ChargeLimit.Whitney.readClover true
 
 end ChargeLimitAudit

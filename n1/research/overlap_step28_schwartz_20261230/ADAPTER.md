@@ -92,9 +92,9 @@ the [actual fitted identity](ChargeLimit/AdapterFitted.lean) is
  =\lambda\big[X(4F_f^T)-qY\big].
 \]
 
-The factor 4 here rescales the measured fine clover. Identifying
-that field with the leading coarse curvature is a separate small-field
-calculation. This identity imposes no smallness assumption on $C_L$.
+The factor 4 here rescales the measured fine clover. The [clover calculation](CLOVERTREE.md) controls
+its linearization relative to the centered coarse curvature by a
+second-difference error on every minimizing velocity. This identity imposes no smallness assumption on $C_L$.
 In particular its Wick contractions and the other contacts still
 have to be estimated in an interacting marked calculation.
 
