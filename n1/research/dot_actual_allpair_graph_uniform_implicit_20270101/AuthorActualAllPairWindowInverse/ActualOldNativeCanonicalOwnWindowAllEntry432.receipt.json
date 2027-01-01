@@ -1,0 +1,39 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeMidpointParentBoundUnified432": "73ffdd26aaa1425464c6ef411880b3dba5330471602270fecd216720293b7e0e",
+    "ActualOldNativeSelectedOwnWindowUniformInverseUnified432": "5fcd8fa11956c80949dde3126b4dd6a2f5defbe505b57131c87e2761637d3014"
+  },
+  "directImportResolution": {
+    "ActualOldNativeMidpointParentBoundUnified432": "author-lane/ActualOldNativeMidpointParentBoundUnified432.olean",
+    "ActualOldNativeSelectedOwnWindowUniformInverseUnified432": "author-lane/ActualOldNativeSelectedOwnWindowUniformInverseUnified432.olean"
+  },
+  "exit": 0,
+  "leanPath": [
+    "root-author-all-entry",
+    "author-presum-lane/mixed-jets-native/objects-step05-exact",
+    "step05-lane/rebound-ell",
+    "author-lane",
+    "step05-lane/imports",
+    "cold2-lane/imports",
+    "u13-weak-independent",
+    "b1-resume/delta-donor",
+    "packet20-CanonicalUsedHeldGaussianSectorMassFromGram-clean",
+    "packet19-ScheduledSixCarryCanonicalUniformUsedHeld-clean",
+    "packet11-ScheduledSixCarryAllAnchors-clean",
+    "dag",
+    "ell-dag",
+    "mathlib/.lake/build/lib/lean",
+    "mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "mathlib/.lake/packages/Qq/.lake/build/lib/lean",
+    "mathlib/.lake/packages/aesop/.lake/build/lib/lean",
+    "mathlib/.lake/packages/batteries/.lake/build/lib/lean",
+    "mathlib/.lake/packages/importGraph/.lake/build/lib/lean",
+    "mathlib/.lake/packages/plausible/.lake/build/lib/lean",
+    "mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean",
+    "toolchain/lib/lean"
+  ],
+  "logSHA256": "0d7d2d925b9ef72370fb658e2adf22df57b26af74d6fbfd9ef3b37a57a5e9d6d",
+  "module": "ActualOldNativeCanonicalOwnWindowAllEntry432",
+  "objectSHA256": "1b8da0708dfbbbc5c1936adb738e72bb03156780c17ef89d1c8a870665331c96",
+  "sourceSHA256": "2542721713999b2368f6912c5f7c1d7284668383cd9c963b80ae333460e1dbbd"
+}

@@ -1,0 +1,6 @@
+'XuGap.OriginalActualMixedCovarianceSym432.actual_full_inverse_mixed_symmetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedCovarianceSym432.actual_mixed_covariance_rare_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
