@@ -25537,3 +25537,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [WeightedTree](n1/research/overlap_adjoint_20261205/SelectedSector/WeightedTree/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d39e8e845dfb782c678f3b26582f2f0e3f32d97e) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d838e4813e76f32ff455534774f56e67df1997ac). Proved the fixed-tree product-Haar formula with the full original U01 weighting, arbitrary restored and rotated source rows and the unchanged vacuum. Measurable covariant rows eliminate the tree array. Next discharge absolute integrability for bounded measurable rows.
 
 Staged trust-zero replay covered 1,681 modules, 14,040 constants and 6,430 named roots, with 50 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · The interacting vacuum law and bounded Borel sources on a tree
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/BareBound/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[BareBound](n1/research/overlap_adjoint_20261205/SelectedSector/BareBound/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/257760914e9a5d25f0ddfcf4a17991a9b6ed7c0e) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c54e7ddff4be778793f27197db0063d3041df297). Bound the actual Majorana matrix on all link arrays and integrated bounded marked requests in both orders. The strictly positive U02 partition and normalized retained marginal give the full interacting vacuum split. The factorial price is volume dependent. Next attach the original conditional frame and bond law and normalized gauge noise.
+
+Staged trust-zero replay covered 1,732 modules, 14,736 constants and 6,809 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
