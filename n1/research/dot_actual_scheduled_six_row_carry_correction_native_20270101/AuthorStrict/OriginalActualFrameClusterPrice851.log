@@ -1,0 +1,4 @@
+'XuGap.ActualFrameRowMinimizer851.pairSquaredBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameRowMinimizer851.actualGlobalPairBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameRowMinimizer851.actualClusterRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameRowMinimizer851.actualClusterMean' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,14 @@
+B7ActualOldOriginalMagneticColorAPLocalSeam432.lean:31:0: warning: automatically included section variable(s) unused in theorem `B7ActualOldLocalMagneticRead.sheetSign_sq`:
+  [NeZero n]
+  [n.AtLeastTwo]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] [n.AtLeastTwo] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+B7ActualOldOriginalMagneticColorAPLocalSeam432.lean:40:22: warning: This simp argument is unused:
+  Fin.val_one'
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵i̵n̵.̵v̵a̵l̵_̵a̵d̵d̵,̵F̵i̵n̵.̵v̵a̵l̵_̵o̵n̵e̵'̵,̵N̵a̵t̵.̵m̵o̵d̵_̵e̵q̵_̵o̵f̵_̵l̵t̵[̲F̲i̲n̲.̲v̲a̲l̲_̲a̲d̲d̲,̲ ̲N̲a̲t̲.̲m̲o̲d̲_̲e̲q̲_̲o̲f̲_̲l̲t̲ (by omega : 1̵<̵2̵*̵n̵)̵]̵1̲ ̲<̲ ̲2̲ ̲*̲ ̲n̲)̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

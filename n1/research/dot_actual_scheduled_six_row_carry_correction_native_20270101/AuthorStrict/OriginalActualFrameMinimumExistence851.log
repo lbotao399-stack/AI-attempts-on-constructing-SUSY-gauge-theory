@@ -1,0 +1,3 @@
+'XuGap.ActualFrameRowMinimizer851.actualPairCostContinuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameRowMinimizer851.actualGlobalMinimumExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFrameRowMinimizer851.actualRootedMinimumExists' depends on axioms: [propext, Classical.choice, Quot.sound]

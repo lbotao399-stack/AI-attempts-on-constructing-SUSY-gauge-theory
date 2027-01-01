@@ -1,0 +1,21 @@
+'Step17Source.Occupied.Marked.actualOldNativeSelectedMfWeakColLiteral432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSelectedMfWeakRowLiteral432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSelectedSameWeakRowLiteral432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSelectedMfFlatRowLiteral432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSelectedSameFlatRowLiteral432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSelectedNoiseCutColLiteral432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSelectedNoiseWeakColLiteral432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,16 @@
+B7ActualOldVacuumScalarShiftFinite432.lean:23:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+B7ActualOldVacuumScalarShiftFinite432.lean:29:18: warning: Variable name `hv` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+B7ActualOldVacuumScalarShiftFinite432.lean:29:26: warning: Variable name `hh` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'B7ActualOldVacuumShift.paired_line_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldVacuumShift.finite_reset_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldVacuumShift.scalar_shift_same_actual_identity' depends on axioms: [propext, Classical.choice, Quot.sound]

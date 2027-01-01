@@ -1,0 +1,10 @@
+import OriginalActualNativeCurvatureChord851
+import Mathlib.Tactic.FunProp
+namespace XuGap.ActualRepairReferenceMeasurable851
+open ActualFiniteSU2OverlapU01 ActualU1GaugeAdmissionU01 ActualNativeCurvatureChord851
+theorem chordContinuous:Continuous chord:=by
+  unfold chord traceReal fundamental ActualSU2HaarU01.mat
+  fun_prop
+
+end XuGap.ActualRepairReferenceMeasurable851
+#print axioms XuGap.ActualRepairReferenceMeasurable851.chordContinuous

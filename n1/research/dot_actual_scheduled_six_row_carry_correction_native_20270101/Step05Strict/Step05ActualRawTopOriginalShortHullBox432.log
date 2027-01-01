@@ -1,0 +1,8 @@
+restore-native/step05-lane/imports/Step05ActualRawTopOriginalShortHullBox432.lean:39:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopShortHullWidth432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.rawTopShortHullBoxMem432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopShortHullReadRoster432' depends on axioms: [propext, Classical.choice, Quot.sound]
