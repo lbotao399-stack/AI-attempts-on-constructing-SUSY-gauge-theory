@@ -2179,6 +2179,15 @@ open ChargeLimit.Physical
 #check ChargeLimit.Fluctuation.shell_response
 #check ChargeLimit.Fluctuation.shell_rays
 #check ChargeLimit.Fluctuation.compare_cutoffs
+#check ChargeLimit.Fluctuation.diagonal
+#check ChargeLimit.Fluctuation.symmetric
+#check ChargeLimit.Fluctuation.tangent_secants
+#check ChargeLimit.Fluctuation.insensitive
+#check ChargeLimit.Fluctuation.gauge_invariance
+#check ChargeLimit.Fluctuation.signed_invariance
+#check ChargeLimit.Fluctuation.gauge_identity
+#check ChargeLimit.Fluctuation.gradients
+#check ChargeLimit.Fluctuation.transverse
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4341,6 +4350,15 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Fluctuation.shell_response
 #print axioms ChargeLimit.Fluctuation.shell_rays
 #print axioms ChargeLimit.Fluctuation.compare_cutoffs
+#print axioms ChargeLimit.Fluctuation.diagonal
+#print axioms ChargeLimit.Fluctuation.symmetric
+#print axioms ChargeLimit.Fluctuation.tangent_secants
+#print axioms ChargeLimit.Fluctuation.insensitive
+#print axioms ChargeLimit.Fluctuation.gauge_invariance
+#print axioms ChargeLimit.Fluctuation.signed_invariance
+#print axioms ChargeLimit.Fluctuation.gauge_identity
+#print axioms ChargeLimit.Fluctuation.gradients
+#print axioms ChargeLimit.Fluctuation.transverse
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5297,5 +5315,16 @@ run_cmd do
   checkInput env `ChargeLimit.Fluctuation.split_response true
   checkInput env `ChargeLimit.Fluctuation.shell_response true
   checkInput env `ChargeLimit.Fluctuation.compare_cutoffs true
+  checkInput env `ChargeLimit.Fluctuation.gaugePotential true
+  checkInput env `ChargeLimit.Fluctuation.signedPotential true
+  checkInput env `ChargeLimit.Fluctuation.gaugeForm true
+  checkInput env `ChargeLimit.Fluctuation.signedForm true
+  checkInput env `ChargeLimit.Fluctuation.tangent_secants true
+  checkInput env `ChargeLimit.Fluctuation.insensitive true
+  checkInput env `ChargeLimit.Fluctuation.gradient true
+  checkInput env `ChargeLimit.Fluctuation.divergence true
+  checkInput env `ChargeLimit.Fluctuation.gauge_identity true
+  checkInput env `ChargeLimit.Fluctuation.gradients true
+  checkInput env `ChargeLimit.Fluctuation.transverse true
 
 end ChargeLimitAudit

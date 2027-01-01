@@ -907,6 +907,17 @@ INPUTS = (
     "ChargeLimit.Fluctuation.split_response",
     "ChargeLimit.Fluctuation.shell_response",
     "ChargeLimit.Fluctuation.compare_cutoffs",
+    "ChargeLimit.Fluctuation.gaugePotential",
+    "ChargeLimit.Fluctuation.signedPotential",
+    "ChargeLimit.Fluctuation.gaugeForm",
+    "ChargeLimit.Fluctuation.signedForm",
+    "ChargeLimit.Fluctuation.tangent_secants",
+    "ChargeLimit.Fluctuation.insensitive",
+    "ChargeLimit.Fluctuation.gradient",
+    "ChargeLimit.Fluctuation.divergence",
+    "ChargeLimit.Fluctuation.gauge_identity",
+    "ChargeLimit.Fluctuation.gradients",
+    "ChargeLimit.Fluctuation.transverse",
 )
 
 
