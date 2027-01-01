@@ -41,3 +41,4 @@ Q1 graph rank and target dimension 22
 primitive, partner, Cartan coefficient 1384 851 -60
 smooth connection b,c 608 1428 elementary tensor 5038
 undifferentiated b dimension and joint rank 12
+finite-ball gauge compensator 3364/10395 841/41580 -841/17820

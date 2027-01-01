@@ -182,6 +182,20 @@ def main():
     assert result == -F(3364,10395)
     assert result/16 == -F(841,41580)
     assert -F(7,48)*result-F(724901,27941760) == F(197929,9313920)
+    # The incomplete beta integrals in projection.md are polynomials.
+    # Check their derivative, their value at one and the finite part.
+    poly = defaultdict(F)
+    for a,b,weight in [(5,7,463),(6,6,-51)]:
+        for i in range(b):
+            poly[a+i] += F(16*weight*(-1)**i*comb(b-1,i),9*(a+i))
+    assert sum(poly.values()) == -result
+    for j in range(12):
+        v = F(j,11)
+        deriv = sum(n*c*v**(n-1) for n,c in poly.items())
+        assert deriv == F(16,9)*v**4*(1-v)**5*(463-514*v)
+    assert result*F(7,48) == -F(841,17820)
+    assert F(197929,9313920)-F(841,17820) == -F(724901,27941760)
+    print("finite-ball gauge compensator", -result, -result/16, result*F(7,48))
     print("projection coefficient",result,"log coefficient",result/16)
 
 
