@@ -1,0 +1,9 @@
+exact cases {'actual quartic mixed': 30, 'degree/derivatives': 36, 'read support': 15}
+KILLED commute hard-two fine factors
+KILLED differentiate H as quadratic in fine links
+KILLED drop second fine read in hard-two map
+KILLED erroneous degree4k of raw slack powers
+KILLED erroneous global raw H bound
+KILLED infer sixth angle derivative zero from quartic ambient
+KILLED treat polarized adjoint as complex bilinear
+PASS

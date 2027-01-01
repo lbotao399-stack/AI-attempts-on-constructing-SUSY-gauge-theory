@@ -1,0 +1,4 @@
+PASS exact independent rotated momentum identities: {'split': 30, 'resolvent_shifts': 90, 'adjoint_norm': 90, 'average_shift': 150, 'direction_linearity': 30, 'group': 300, 'covariance': 600, 'domain_scope_samples': 778}
+PASS 8 wrong-formula mutants: plus_shift_wrong_sign, minus_shift_reuses_original_A, minus_shift_wrong_edge_direction, average_adjoint_not_antipodal, drop_edge_weight, momentum_derivative_sign_reversed, time_index_zero, drop_negative_direction_coefficient
+Cone guard: vacuum + spacelike p=(5,-2,3,1), P3>=0, norm metric p^2=-37.
+Domain guards: D_(e0+e1) not equal commonDomain; commonDomain not invariant under H=diag(n²), let y_n=1/n³.

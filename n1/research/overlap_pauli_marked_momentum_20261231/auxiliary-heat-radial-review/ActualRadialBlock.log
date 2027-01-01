@@ -1,0 +1,7 @@
+'Step18Aux.LocalHeat.Radial.radialTrunc_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.radialTrunc_outer_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.radialTrunc_hsSq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.radialTrunc_hsNorm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.radialTrunc_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.hsSq_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.radialTrunc_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]

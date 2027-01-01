@@ -1,0 +1,67 @@
+SchwartzDirectionalShift.lean: OK
+HalfProfilePlant.lean: OK
+CompactWordMomentum.lean: OK
+CompactMixedMomentum.lean: OK
+JointWordLeibniz.lean: OK
+Audit.lean: OK
+README.md: OK
+MATHLIB_SHA256SUMS: OK
+deps.txt: OK
+overlay.py: OK
+compile-mathlib.sh: OK
+compile.sh: OK
+replay.sh: OK
+check_shift.py: OK
+FlowAverage.lean: OK
+FlowDerivative.lean: OK
+SelfAdjointGenerator.lean: OK
+GeneratorDomain.lean: OK
+PhysicalGenerator.lean: OK
+Audit.lean: OK
+ActualResolvent.lean: OK
+Audit.lean: OK
+SpectralPower.lean: OK
+SpectralProfiles.lean: OK
+Audit.lean: OK
+RealTimeGroup.lean: OK
+WeightedPhase.lean: OK
+Audit.lean: OK
+PhaseFTC.lean: OK
+RealTimeDomain.lean: OK
+Audit.lean: OK
+CommonMomentumDomain.lean: OK
+DirectionAverage.lean: OK
+DirectionLinearity.lean: OK
+DirectionalMomentum.lean: OK
+SpacetimeTranslation.lean: OK
+Audit.lean: OK
+CompactGraphCore.lean: OK
+CompactHeatWords.lean: OK
+CompactPlantDensity.lean: OK
+EnergyGraphPowers.lean: OK
+HeatGraphProfiles.lean: OK
+Disk free 1053476 KiB before SchwartzDirectionalShift
+EXIT0: SchwartzDirectionalShift
+Disk free 1052272 KiB before HalfProfilePlant
+EXIT0: HalfProfilePlant
+Disk free 1052556 KiB before CompactWordMomentum
+EXIT0: CompactWordMomentum
+Disk free 1051544 KiB before CompactMixedMomentum
+EXIT0: CompactMixedMomentum
+Disk free 1051272 KiB before JointWordLeibniz
+EXIT0: JointWordLeibniz
+PASS exact 47 distinct public declarations, 47 standard and 0 axiom-free.
+SchwartzDirectionalShift.lean: OK
+HalfProfilePlant.lean: OK
+CompactWordMomentum.lean: OK
+CompactMixedMomentum.lean: OK
+JointWordLeibniz.lean: OK
+Audit.lean: OK
+README.md: OK
+MATHLIB_SHA256SUMS: OK
+deps.txt: OK
+overlay.py: OK
+compile-mathlib.sh: OK
+compile.sh: OK
+replay.sh: OK
+check_shift.py: OK

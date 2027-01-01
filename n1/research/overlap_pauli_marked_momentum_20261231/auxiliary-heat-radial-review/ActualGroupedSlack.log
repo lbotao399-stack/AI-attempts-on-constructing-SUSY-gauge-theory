@@ -1,0 +1,14 @@
+'Step18Aux.LocalHeat.Radial.clippedSlackPower_regular_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.closed_weight_support_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.clippedSlackPower_closed_support_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Radial.clippedSlackBlock_global_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.actualSlackPower_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.clippedSlackBlock_stops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.clippedSlackBlock_read_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.fineReadSet_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.clippedSlackBlock_actual_fine_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Radial.clippedSlackPower_selfadjoint' depends on axioms: [propext, Classical.choice, Quot.sound]

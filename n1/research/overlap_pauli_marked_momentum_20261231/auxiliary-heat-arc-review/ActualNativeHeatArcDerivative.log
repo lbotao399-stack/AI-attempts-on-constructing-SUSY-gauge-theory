@@ -1,0 +1,4 @@
+'Step18Aux.LocalHeat.Arc.nativeCreatorPath_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.nativeRemoverPath_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.arc_derivative_root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.actual_native_heat_arc_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
