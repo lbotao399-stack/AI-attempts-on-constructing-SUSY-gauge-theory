@@ -1,0 +1,743 @@
+{
+  "TargetContactJets.Admissible": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.Atom": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.Centered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.Choice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.Coord": [],
+  "TargetContactJets.Data": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.Evaluates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.Frame": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.Functions": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.Holds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.Measurement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.NoSingleton": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.Numerical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.Output": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.ReadingsOn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.Row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.Smeared": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.Smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.Solution": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.Symmetric": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.Tested": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.admissible": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.ae_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.anchor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.anchor_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.anchor_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.anchor_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.anchor_project": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.anchor_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.anchored": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.apply_block": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.apply_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.approx": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.approx_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.at_contact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.atom_average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.available": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.away": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.band": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.before_measurement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.below": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.block": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.bump": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.capture": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.center_from_singletons": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.common": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.compact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.coordinates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.costJet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.coverBump": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.cut_bounded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.cut_twice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.dense_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.diagonal_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.diagonal_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.expand": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.exponential": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.extension": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.finite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.from_array": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.from_distributions": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.from_rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.homogeneous_block": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.homogeneous_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.identify": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.identify_ae": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.jet_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.jet_congr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.jet_conjugate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.jet_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.jet_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.keep_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.lift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.liftIndex": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.local_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.low_part_unchanged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.measured": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.mem_band": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.missing": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.mode_derivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.moving": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.moving_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.multiply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.near_diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.near_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.no_single_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.numberTerm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.numerical_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.omission": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.omitted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.on_slice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.operator": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.operator_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.order_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.orient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.orient_average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.phaseMap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.phase_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.preserve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.probe": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.probe_compact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.probe_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.productAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.rawTerm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.read_block": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.read_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.read_probe": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.reflection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.row_average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.row_germ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.row_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.sample": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.sample_anchor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.sample_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.sample_congr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.sample_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.scaleFunctional": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.selected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.selected_singletons": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.signed_loss": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.signed_omission": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.simultaneous_contacts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.simultaneously": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.single_moment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.singleton_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.singleton_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.slice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.smooth_anchored": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.symbol": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.target": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.termMap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.termMap_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.term_transfer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.testedRow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.tested_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.together": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.together_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.transfer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.transforms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.trunc": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.trunc_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetContactJets.zero_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
