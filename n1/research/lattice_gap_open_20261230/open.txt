@@ -16,7 +16,6 @@ programme expansionBound ExpansionBound
 programme wardBeside WardBesideHalf
 programme stressWard StressWard
 programme measuredLaw Input
-programme chargeTwo ChargeTwo
 programme signal Signal
 programme periodicEstimate Pointwise
 programme nullOnP NullOnP
