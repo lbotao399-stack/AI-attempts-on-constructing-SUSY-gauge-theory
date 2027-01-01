@@ -1,0 +1,43 @@
+ActualOldNativeRawCompletedHessianRead432.lean:12:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldFrameMatrixMapRead432`:
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeRawCompletedHessianRead432.lean:17:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldFrameCLMRead432`:
+  [Nonempty I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeRawCompletedHessianRead432.lean:68:42: warning: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+ActualOldNativeRawCompletedHessianRead432.lean:68:72: warning: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+ActualOldNativeRawCompletedHessianRead432.lean:69:16: warning: `ContinuousLinearMap.sum_apply` has been deprecated: Use `sum_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sum_apply` to `sum_apply x`).
+ActualOldNativeRawCompletedHessianRead432.lean:74:17: warning: This simp argument is unused:
+  C
+
+Hint: Omit it from the simp argument list.
+  simp [̵H̵,̵G̵,̵P̵m̵a̵p̵,̵C̵,̵P̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵F̵r̵a̵m̵e̵M̵a̵t̵r̵i̵x̵M̵a̵p̵R̵e̵a̵d̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵B̵a̵s̵e̵d̵O̵b̵j̵e̵c̵t̵i̵v̵e̵H̵e̵s̵s̵i̵a̵n̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵F̵i̵n̵s̵e̵t̵.̵m̵u̵l̵_̵s̵u̵m̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵m̵u̵l̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲H̲,̲ ̲G̲,̲ ̲P̲m̲a̲p̲,̲ ̲P̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲F̲r̲a̲m̲e̲M̲a̲t̲r̲i̲x̲M̲a̲p̲R̲e̲a̲d̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲B̲a̲s̲e̲d̲O̲b̲j̲e̲c̲t̲i̲v̲e̲H̲e̲s̲s̲i̲a̲n̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲F̲i̲n̲s̲e̲t̲.̲m̲u̲l̲_̲s̲u̲m̲,̲ ̲F̲i̲n̲s̲e̲t̲.̲s̲u̲m̲_̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeRawCompletedHessianRead432.lean:75:19: warning: This simp argument is unused:
+  Finset.sum_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵H̵,̵G̵,̵P̵m̵a̵p̵,̵C̵,̵P̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵F̵r̵a̵m̵e̵M̵a̵t̵r̵i̵x̵M̵a̵p̵R̵e̵a̵d̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵B̵a̵s̵e̵d̵O̵b̵j̵e̵c̵t̵i̵v̵e̵H̵e̵s̵s̵i̵a̵n̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵F̵i̵n̵s̵e̵t̵.̵m̵u̵l̵_̵s̵u̵m̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵m̵u̵l̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲H̲,̲ ̲G̲,̲ ̲P̲m̲a̲p̲,̲ ̲C̲,̲ ̲P̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲F̲r̲a̲m̲e̲M̲a̲t̲r̲i̲x̲M̲a̲p̲R̲e̲a̲d̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲B̲a̲s̲e̲d̲O̲b̲j̲e̲c̲t̲i̲v̲e̲H̲e̲s̲s̲i̲a̲n̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲F̲i̲n̲s̲e̲t̲.̲m̲u̲l̲_̲s̲u̲m̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualOldCompletedHessianRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

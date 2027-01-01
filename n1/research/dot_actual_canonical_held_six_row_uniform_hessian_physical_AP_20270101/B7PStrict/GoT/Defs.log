@@ -1,0 +1,4 @@
+src/GoT/Defs.lean:1:0: warning: 
+'Mathlib.Analysis.Distribution.SchwartzSpace' has been deprecated: please replace this import by
+
+import Mathlib.Analysis.Distribution.SchwartzSpace.Deriv
