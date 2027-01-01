@@ -46,7 +46,8 @@ The proof combines the [physical residual](ChargeLimit/LimitResidual.lean)
 with the [uniform cubic bound for the nonlinear correction](LOOPCUBIC.md).
 It retains the exact nonlinear minimum in the subtraction.
 
-For positive massless Pfaffians the signed version subtracts
+On the [uniform positivity neighborhood](MASSPOSITIVE.md),
+the massless Pfaffians are strictly positive. For positive massless Pfaffians the signed version subtracts
 
 $$
  \mathcal R_{N_i,c}(A_i)-

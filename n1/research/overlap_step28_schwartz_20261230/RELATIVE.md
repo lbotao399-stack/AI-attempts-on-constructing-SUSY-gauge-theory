@@ -1,6 +1,6 @@
 # A complex Wilson neighborhood with uniform control of the relative determinant
 
-[Trace estimates](MASSLESSTRACE.md) · [Growing periods](GROWING.md) · [Verification](VERIFY.md)
+[Trace estimates](MASSLESSTRACE.md) · [Physical positivity](MASSPOSITIVE.md) · [Growing periods](GROWING.md) · [Verification](VERIFY.md)
 
 Fix a cut. Put $H_0$ equal to the Hermitian Wilson operator of the
 trivial field, $D_0$ equal to its overlap, and $G=D_0^{-1}$.

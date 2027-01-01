@@ -986,6 +986,16 @@ INPUTS = (
     "ChargeLimit.Relative.dirac",
     "ChargeLimit.Relative.ratio",
     "ChargeLimit.Relative.width",
+    "ChargeLimit.ComplexLink.color",
+    "ChargeLimit.ComplexLink.ray",
+    "ChargeLimit.ComplexLink.Patch",
+    "ChargeLimit.ComplexLink.place",
+    "ChargeLimit.ComplexLink.forward",
+    "ChargeLimit.ComplexLink.backward",
+    "ChargeLimit.ComplexLink.length",
+    "ChargeLimit.ComplexLink.wilson",
+    "ChargeLimit.ComplexLink.Domain",
+    "ChargeLimit.ComplexLink.family",
 )
 
 

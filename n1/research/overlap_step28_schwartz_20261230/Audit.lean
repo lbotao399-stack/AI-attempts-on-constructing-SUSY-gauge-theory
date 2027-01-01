@@ -2329,6 +2329,24 @@ open ChargeLimit.Physical
 #check ChargeLimit.Relative.positive
 #check ChargeLimit.Relative.complex_dirac
 #check ChargeLimit.Relative.analytic
+#check ChargeLimit.ComplexLink.real_color
+#check ChargeLimit.ComplexLink.local_bound
+#check ChargeLimit.ComplexLink.orthogonal
+#check ChargeLimit.ComplexLink.column_identity
+#check ChargeLimit.ComplexLink.color_quadratic
+#check ChargeLimit.ComplexLink.Small.price
+#check ChargeLimit.ComplexLink.backward_real
+#check ChargeLimit.ComplexLink.orientations
+#check ChargeLimit.ComplexLink.wilson_real
+#check ChargeLimit.ComplexLink.assemble
+#check ChargeLimit.ComplexLink.wilson_diff
+#check ChargeLimit.ComplexLink.regular
+#check ChargeLimit.ComplexLink.exists_domain
+#check ChargeLimit.ComplexLink.Domain.disk
+#check ChargeLimit.ComplexLink.Domain.physical
+#check ChargeLimit.ComplexLink.from_field
+#check ChargeLimit.ComplexLink.positive
+#check ChargeLimit.ComplexLink.pf_positive
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4641,6 +4659,24 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Relative.positive
 #print axioms ChargeLimit.Relative.complex_dirac
 #print axioms ChargeLimit.Relative.analytic
+#print axioms ChargeLimit.ComplexLink.real_color
+#print axioms ChargeLimit.ComplexLink.local_bound
+#print axioms ChargeLimit.ComplexLink.orthogonal
+#print axioms ChargeLimit.ComplexLink.column_identity
+#print axioms ChargeLimit.ComplexLink.color_quadratic
+#print axioms ChargeLimit.ComplexLink.Small.price
+#print axioms ChargeLimit.ComplexLink.backward_real
+#print axioms ChargeLimit.ComplexLink.orientations
+#print axioms ChargeLimit.ComplexLink.wilson_real
+#print axioms ChargeLimit.ComplexLink.assemble
+#print axioms ChargeLimit.ComplexLink.wilson_diff
+#print axioms ChargeLimit.ComplexLink.regular
+#print axioms ChargeLimit.ComplexLink.exists_domain
+#print axioms ChargeLimit.ComplexLink.Domain.disk
+#print axioms ChargeLimit.ComplexLink.Domain.physical
+#print axioms ChargeLimit.ComplexLink.from_field
+#print axioms ChargeLimit.ComplexLink.positive
+#print axioms ChargeLimit.ComplexLink.pf_positive
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5695,5 +5731,15 @@ run_cmd do
   checkInput env `ChargeLimit.Relative.dirac true
   checkInput env `ChargeLimit.Relative.ratio true
   checkInput env `ChargeLimit.Relative.width true
+  checkInput env `ChargeLimit.ComplexLink.color true
+  checkInput env `ChargeLimit.ComplexLink.ray true
+  checkInput env `ChargeLimit.ComplexLink.Patch true
+  checkInput env `ChargeLimit.ComplexLink.place true
+  checkInput env `ChargeLimit.ComplexLink.forward true
+  checkInput env `ChargeLimit.ComplexLink.backward true
+  checkInput env `ChargeLimit.ComplexLink.length true
+  checkInput env `ChargeLimit.ComplexLink.wilson true
+  checkInput env `ChargeLimit.ComplexLink.Domain true
+  checkInput env `ChargeLimit.ComplexLink.family true
 
 end ChargeLimitAudit
