@@ -1,0 +1,13 @@
+Step05ActualNativeJointKernelGauge432.lean:141:17: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  simp only ̵[̵P̵r̵o̵d̵.̵s̵n̵d̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeJointBondLinearGaugeZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeJointqKernelGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

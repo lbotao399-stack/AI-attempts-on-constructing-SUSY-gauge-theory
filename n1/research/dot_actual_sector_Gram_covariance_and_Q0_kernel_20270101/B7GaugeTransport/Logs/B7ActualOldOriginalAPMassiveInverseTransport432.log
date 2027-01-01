@@ -1,0 +1,5 @@
+'B7ActualOldOriginalObsGauge.actual_A_massive_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_massive_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_AP_massive_inverse_lowRank_plus_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

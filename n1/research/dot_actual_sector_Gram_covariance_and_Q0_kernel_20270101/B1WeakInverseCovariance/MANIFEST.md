@@ -1,0 +1,9 @@
+# B1 packet26 actual same canonical full/own response and covariance
+Native strict Lean4.32 --trust=0 sequential, all named roots standard3; exact imports actual copied A source and actual active center floor.
+- WeakInverse same full GG=fullSelectedGram Win A and actual own O midpoint roster, m actual uniform floor lambda named stage; exact weighted upper Bw=B^2+1 yields spectral Mx=B^2+3. Actual full/own inverse entry exponential γ>0 and exact weighted half-rate row and column caps on original physical coarse metric.
+- WeakInverseFromIdentityPaths uses true Cold active-only floor from actual local physical identity copied field path bank with actual fixed before-period r0/member. No numerical hL.
+- SelectedWeakPaths uses actual all-channel same signed copied local pair/root/tagged connector gauge source at before-period uniform threshold, selected noise only; exact raw masks and per-column actual weak residual.
+- BothPaths direct same inverse from these two actual weak path banks, no hL, hD, hMask, hWeak or arbitrary Gram upper. Explicit actual physical local gauge paths remain.
+- CovarianceFromBothPaths uses same exact actual weighted Gram and PSD floor, original before-period r≥chosen large-window radius with exact stage m/Bw. Literal Win.cov A PosDef and y^-1 C^-1 PosDef, (yQ)C=1. No arbitrary defect callback.
+- SelectedWeakBall and CovarianceFromBothBalls replace path families with exact actual selected signed e-centered and identity active-center weak-parent balls, both before-period uniform positive thresholds (including finite r0/member min on lower). Exact same original A, windows, actual held copy and chosen tables. No local weak chart population assumed; author actual nonzero-sector signed chart and Cold actual held plaquette lower being integrated next.
+Peer Step05 accepted exact 7adf18ec,4c008156,1c056d1c,29021510 narrow. Covariance/Ball proof peer pending. No score.

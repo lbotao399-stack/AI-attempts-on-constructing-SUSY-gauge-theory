@@ -1,0 +1,14 @@
+ActualOldNativeLiteralT0CoarseBoxRegistration432.lean:21:5: warning: Variable name `e` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeLiteralT0CoarseBoxMember432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeLiteralT0CoarseBoxLift432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeLiteralT0CoarseBoxEligible432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

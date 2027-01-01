@@ -1,0 +1,7 @@
+Step05ActualNativeCompactBlochMatrixFloor432.lean:23:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+Step05ActualNativeCompactBlochMatrixFloor432.lean:26:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Step17Source.Occupied.Marked.rawTopNativeCompactMatrixFloor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

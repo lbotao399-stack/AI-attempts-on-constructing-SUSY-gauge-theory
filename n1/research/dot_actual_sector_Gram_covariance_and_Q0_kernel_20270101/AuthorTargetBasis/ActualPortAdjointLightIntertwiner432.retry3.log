@@ -1,0 +1,15 @@
+ActualPortAdjointLightIntertwiner432.lean:32:44: warning: This simp argument is unused:
+  hr
+
+Hint: Omit it from the simp argument list.
+  simp only [Complex.I_sq, ̲hr2,h̵r̵,̵ map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortAdjointLightIntertwiner432.lean:32:76: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPortAdjointLightIntertwiner432.lean:32:76: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Paper.actualPortAdjointLightIntertwinerUnitary432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAdjointLightIntertwiner432_spec' depends on axioms: [propext, Classical.choice, Quot.sound]

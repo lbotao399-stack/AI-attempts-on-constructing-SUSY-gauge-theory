@@ -1,0 +1,8 @@
+'B7ActualOldOriginalObsGauge.actual_A_interior_bare_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_interior_bare_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_A_pair_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_pair_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
