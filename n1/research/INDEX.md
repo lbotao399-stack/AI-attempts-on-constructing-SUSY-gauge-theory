@@ -13,7 +13,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [Mass gap: lattice input (U1)](#mass-gap-lattice-input-u1) | 643 |
 | [Wilson-Majorana route](#wilson-majorana-route) | 99 |
 | [Study of published constructions](#study-of-published-constructions) | 27 |
-| [Other](#other) | 123 |
+| [Other](#other) | 124 |
 
 ## Adjoint overlap construction: the proof notes
 
@@ -46,7 +46,7 @@ Limits and actual Hardy sources (D), current and contacts (E), source assays (NP
 | [`dot_actual_before_L_uniform_history_H_20261231`](dot_actual_before_L_uniform_history_H_20261231) | 46 | Actual before-L uniform diagonal history H source packet |  |
 | [`dot_actual_boundary_loop_rooted_kernel_sources_20261231`](dot_actual_boundary_loop_rooted_kernel_sources_20261231) | 14 | Actual original finite repair boundary, stationary loop and rooted kernel sources |  |
 | [`dot_actual_c3_complete_source_and_u01_cutoff_derivative_20261231`](dot_actual_c3_complete_source_and_u01_cutoff_derivative_20261231) | 54 | Actual corrected C3 and original U01 finite cutoff derivative |  |
-| [`dot_actual_canonical_held_six_row_uniform_hessian_physical_AP_20270101`](dot_actual_canonical_held_six_row_uniform_hessian_physical_AP_20270101) | 1 | Actual original canonical held and used-held six-row roots, actual source and physical A/P cut certificates |  |
+| [`dot_actual_canonical_held_six_row_uniform_hessian_physical_AP_20270101`](dot_actual_canonical_held_six_row_uniform_hessian_physical_AP_20270101) | 152 | Actual original canonical held and used-held six-row roots, actual source and physical A/P cut certificates |  |
 | [`dot_actual_centered_transfer_symmetric_read_and_live_box_20270101`](dot_actual_centered_transfer_symmetric_read_and_live_box_20270101) | 138 | Actual centered physical transfer, symmetric history read, and live first Box |  |
 | [`dot_actual_chart_marked_input_selected_forest_sources_20261231`](dot_actual_chart_marked_input_selected_forest_sources_20261231) | 12 | Actual old E1/E2 marked input norm on the original fixed-mark source |  |
 | [`dot_actual_classical_and_u19_supply_registration_20261231`](dot_actual_classical_and_u19_supply_registration_20261231) | 7 | Actual classical source integration and U19 source-receiver registration |  |
@@ -87,7 +87,7 @@ Limits and actual Hardy sources (D), current and contacts (E), source assays (NP
 | [`dot_actual_old_C3_common_schedule_native_closure_20270101`](dot_actual_old_C3_common_schedule_native_closure_20270101) | 190 | Scheduled actual C3: exact uniform positive contour source |  |
 | [`dot_actual_old_EK_complete_owner_selected_graph_dependencies_20261231`](dot_actual_old_EK_complete_owner_selected_graph_dependencies_20261231) | 15 | United original first E/K carrier, exact owner, complete selected assignment and physical component graph depe |  |
 | [`dot_actual_old_borel_marked_jet_and_original_history_rebind_20270101`](dot_actual_old_borel_marked_jet_and_original_history_rebind_20270101) | 45 | Actual original compact Borel selector, bare marked physical jet, and classical history rebind |  |
-| [`dot_actual_old_canonical_weak_six_row_A_cut_alias_20270101`](dot_actual_old_canonical_weak_six_row_A_cut_alias_20270101) | 1 | Actual original canonical weak/rough six-row estimate, uniform local ingredients and original A cut identity |  |
+| [`dot_actual_old_canonical_weak_six_row_A_cut_alias_20270101`](dot_actual_old_canonical_weak_six_row_A_cut_alias_20270101) | 91 | Actual original canonical weak/rough six-row estimate, uniform local ingredients and original A cut identity |  |
 | [`dot_actual_old_centered_axis_forest_native_minimal_receipt_20261231`](dot_actual_old_centered_axis_forest_native_minimal_receipt_20261231) | 6 | Native actual centered axis order forest and isolated receiver |  |
 | [`dot_actual_old_compact_stationary_local_Q_common_frame_bare_marked_20270101`](dot_actual_old_compact_stationary_local_Q_common_frame_bare_marked_20270101) | 93 | Actual original compact stationary law, local Q support, common physical frame, and literal bare marked read |  |
 | [`dot_actual_old_complete_path_read_compression_registry_sources_20261231`](dot_actual_old_complete_path_read_compression_registry_sources_20261231) | 18 | Actual old complete chosen path/read registry and fixed physical primitive equality (17:01 UTC) |  |
@@ -108,7 +108,7 @@ Limits and actual Hardy sources (D), current and contacts (E), source assays (NP
 | [`dot_actual_old_same_history_reference_derivatives_cumulant_sources_20261231`](dot_actual_old_same_history_reference_derivatives_cumulant_sources_20261231) | 9 | Actual old filled-cell reference independence and stable volume open-run law (Limits §§3–4) |  |
 | [`dot_actual_old_signed_row_frame_and_doubled_physical_sources_20270101`](dot_actual_old_signed_row_frame_and_doubled_physical_sources_20270101) | 159 | Actual original selected sources, physical color and doubled Haar, and exact native continuations |  |
 | [`dot_actual_old_unaffected_same_Q_borel_physical_ordered_word_20270101`](dot_actual_old_unaffected_same_Q_borel_physical_ordered_word_20270101) | 72 | Actual original local Q-support, physical weak/affected geometry, compact Borel frame, and physical ordered wo |  |
-| [`dot_actual_old_unaffected_weak_threshold_and_direct_coupled_source_20270101`](dot_actual_old_unaffected_weak_threshold_and_direct_coupled_source_20270101) | 1 | Actual original unaffected weak-ball, fixed local Q threshold, Borel predictor and direct coupled source |  |
+| [`dot_actual_old_unaffected_weak_threshold_and_direct_coupled_source_20270101`](dot_actual_old_unaffected_weak_threshold_and_direct_coupled_source_20270101) | 79 | Actual original unaffected weak-ball, fixed local Q threshold, Borel predictor and direct coupled source |  |
 | [`dot_actual_ordinary_A0_stationarity_analytic_sources_20261231`](dot_actual_ordinary_A0_stationarity_analytic_sources_20261231) | 25 | January 1 exact source intake |  |
 | [`dot_actual_ordinary_before_L_physical_complex_inverse_sources_20261231`](dot_actual_ordinary_before_L_physical_complex_inverse_sources_20261231) | 27 | Actual analytic completed Q form and before-L relative inverse (physical alias normalization) |  |
 | [`dot_actual_ordinary_centered_analytic_inverse_20261231`](dot_actual_ordinary_centered_analytic_inverse_20261231) | 8 | Actual ordinary centered-weighted inverse: source and exact determinant leaf |  |
@@ -139,7 +139,7 @@ Limits and actual Hardy sources (D), current and contacts (E), source assays (NP
 | [`dot_actual_two_root_and_local_coercivity_audit_20261231`](dot_actual_two_root_and_local_coercivity_audit_20261231) | 4 | Actual opposite-Weyl kernel, local coercivity and high-factor precision bounds |  |
 | [`dot_actual_u19_prices_complete_scalar_seam_20261231`](dot_actual_u19_prices_complete_scalar_seam_20261231) | 5 | Actual U19 Prices and complete original scalar seam sources |  |
 | [`dot_actual_uniform_ell_contour_native_digit_pass_20261231`](dot_actual_uniform_ell_contour_native_digit_pass_20261231) | 17 | Actual before-L uniform modified contour source and exact native digit pass |  |
-| [`dot_actual_uniform_used_held_sector_Gaussian_retained_pair_20270101`](dot_actual_uniform_used_held_sector_Gaussian_retained_pair_20270101) | 1 | Original uniform raw Q, canonical used-held six-row clean root, exact physical Borel sector law and retained A |  |
+| [`dot_actual_uniform_used_held_sector_Gaussian_retained_pair_20270101`](dot_actual_uniform_used_held_sector_Gaussian_retained_pair_20270101) | 166 | Original uniform raw Q, canonical used-held six-row clean root, exact physical Borel sector law and retained A |  |
 | [`dot_actual_variable_held_read_intake_20261231`](dot_actual_variable_held_read_intake_20261231) | 5 | Step05 corrected variable-m actual held/read source intake (exact freeze) |  |
 | [`dot_actual_variable_m_quantitative_primitive_delta_sources_20261231`](dot_actual_variable_m_quantitative_primitive_delta_sources_20261231) | 12 | Actual variable-m quantitative primitive Δ / marked same-label source intake |  |
 | [`dot_actual_ward_absolute_laurent_ell_20261231`](dot_actual_ward_absolute_laurent_ell_20261231) | 20 | Actual stationary Ward syzygy, absolute Laurent lift and ell physical contour source manifest |  |
@@ -1411,6 +1411,7 @@ Reproduction and audit of the October and November 2026 manuscripts of OpenAI.
 | [`target_broad_os_core_20261231`](target_broad_os_core_20261231) | 18 | Broad OS core, chain-energy bounds, and past-word embedding from periodic smeared correlations |  |
 | [`target_charged_product_20261231`](target_charged_product_20261231) | 34 | Step 22. From the ordered charged columns to the logarithmic pair |  |
 | [`target_free_flux_20261231`](target_free_flux_20261231) | 45 | Actual free-field supercurrent conservation, Wick/T/Z registration, and local flux |  |
+| [`target_label_motion_20270101`](target_label_motion_20270101) | 44 | Detecting the target labels in the one-array construction |  |
 | [`target_many_fields_20261231`](target_many_fields_20261231) | 235 | Actual finite selected-gas component factorization, occupied incoming copies, and literal occurrence roster |  |
 | [`target_no_aux_root_20261231`](target_no_aux_root_20261231) | 7 | Target root in Lean without `AuxiliaryPositive`: `#2573` + `#2534`/`#2474`/`#2431` |  |
 | [`target_packet231_20261231`](target_packet231_20261231) | 36 | Actual HardTwo parent flips, physical upper-read phase, and PrePoint null quotient in Lean 4.32 |  |
