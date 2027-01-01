@@ -1,0 +1,82 @@
+[
+  {
+    "directImportObjects": {
+      "Mathlib.Analysis.Calculus.Deriv.Mul": "84b06e0d4ca0d1931ebab4a28fe00546fe0a605fc1a236a0e178915db5c91717",
+      "Mathlib.Analysis.Calculus.Deriv.Polynomial": "16dec0262abf7005d5db43652830ef7dee532df2b9fa592f579c9baac4cb6f98",
+      "Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff": "4b29c244dbf4d15bf63d0e7dcaaa0e83e368d6e087c14bec9389517db13134bd",
+      "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+    },
+    "logSHA256": "0df41c8ec15fb4d6fb4bc0917268f85acf190a9214ff7e9fa5b523a38ec4a856",
+    "module": "OriginalActualHeldDeterminantDerivative432",
+    "objectSHA256": "133716fc3c23b74e40305d81a71d1b68403cac24e8276b0a6431cc5d9b499f12",
+    "priorReceipt": "OriginalActualHeldDeterminantDerivative432.step05.receipt.json",
+    "priorReceiptSHA256": "92f0e96b0a9ab2b3c87301439c921f8ade37ac591a6ef9f360db5ab2c017aca3",
+    "sourceSHA256": "53d8467d64abeb3032fcfc45632de54069a257145a615c1ccf6118120bf322db"
+  },
+  {
+    "directImportObjects": {
+      "Mathlib.Analysis.Complex.RealDeriv": "a1208174f503729506cea69e44cac96fc52514956e589018637c0d8fc99455e0",
+      "Mathlib.Analysis.SpecialFunctions.ExpDeriv": "43e56f1dd7ac6f98115fbd1d89f869ae745dfe44237861cc16ebaa459fc11582",
+      "Mathlib.Analysis.SpecialFunctions.Log.Deriv": "b40f20e7d894add807b5c1b80f980a19b9cba61a62365726ed1f270940ecd4ae",
+      "OriginalActualHeldDeterminantDerivative432": "133716fc3c23b74e40305d81a71d1b68403cac24e8276b0a6431cc5d9b499f12"
+    },
+    "logSHA256": "0fb46a3c502ec8c71a0d36ce4396fd8ea66ff172ada5cf16a2cf2158dd99bbd6",
+    "module": "OriginalActualHeldInverseQuadraticScore432",
+    "objectSHA256": "cca3301bdbe1bcb863261d977d429815f1f197809ab9af1fba71140c5c00d154",
+    "priorReceipt": "OriginalActualHeldInverseQuadraticScore432.step05.receipt.json",
+    "priorReceiptSHA256": "3d52f6f7b11f265c1266e0b9c755878799ef451279e41dccd246c845886e7cca",
+    "sourceSHA256": "956bf7ecfcf44ca11cd69e6d9b19dd4dedc21b984db3aec670537de83f879f42"
+  },
+  {
+    "directImportObjects": {
+      "Mathlib.Tactic.Linarith": "bbe0c9d1f3d5471ae115ccd10d9ef2f6dc5ec645bad49ee5a04830c178e42091",
+      "OriginalActualHeldInverseQuadraticScore432": "cca3301bdbe1bcb863261d977d429815f1f197809ab9af1fba71140c5c00d154"
+    },
+    "logSHA256": "3d2c32694ce53e0de8cac69d3053f41d5db012b1385db951a538876146de2e77",
+    "module": "OriginalActualHeldScorePrice432",
+    "objectSHA256": "a4bf42c92357ebca9b18c0dd5edfdbd5737d9cd20ac46a9dc2bc7f81b1469271",
+    "priorReceipt": "OriginalActualHeldScorePrice432.step05.receipt.json",
+    "priorReceiptSHA256": "7eaa5a9efb12abd3d74f4c0a41b508deb8a8737c8c231701a45f59a89f80bd26",
+    "sourceSHA256": "f448642d6eea61731a5b524def63a6bc2c3c71d92a6fbea062c93da4a9ba45e7"
+  },
+  {
+    "directImportObjects": {
+      "Mathlib.Analysis.CStarAlgebra.Matrix": "f1b10b2dff76086dbb9162e47e3c60a0dd6d1bfd2b8e94d8e2945c4d751537a9",
+      "Mathlib.Analysis.Calculus.Deriv.Comp": "cb7cc9fb1268277b1bf6371433b6122c8c9c01b515454651946ec4d54824aaef",
+      "Mathlib.Analysis.Calculus.FDeriv.Mul": "bfee28d5961b27ebadc7b0c8e0cd245c3d2f95ff00313bd2f8242b2d4b32200a",
+      "Mathlib.Data.Matrix.Basis": "9cd3bc14c3d09a8c87d593f5bec34ac7c6ea18536cab96da155f5adfc799cee7",
+      "Mathlib.Topology.Algebra.Module.FiniteDimension": "f97f84756ad5c168b4d39dc43e74752a65cd0a2ec8d9ca22b7571fdbea29cab9",
+      "OriginalActualHeldDeterminantDerivative432": "133716fc3c23b74e40305d81a71d1b68403cac24e8276b0a6431cc5d9b499f12"
+    },
+    "logSHA256": "5ccc00d0f8977218d18c7c2c4898a78346aa536a776d24420a456138b8de3487",
+    "module": "OriginalActualHeldDerivedInverse432",
+    "objectSHA256": "db2d030e634a0457ac883334423b203ce7407088468c0f037567ef3d7cad61b4",
+    "priorReceipt": "../../root-original-mixed-ratio/OriginalActualHeldDerivedInverse432.receipt.json",
+    "priorReceiptSHA256": "2c1001cd73851f67a0299a415f12de656baf37778cf02f74b69abd4e25a9839e",
+    "sourceSHA256": "5c1aff4c0af677da1a5dc8d2d9f0c755b062cfa051832b9b8c5acfa4dd1c2e6f"
+  },
+  {
+    "directImportObjects": {
+      "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+      "OriginalActualHeldScorePrice432": "a4bf42c92357ebca9b18c0dd5edfdbd5737d9cd20ac46a9dc2bc7f81b1469271"
+    },
+    "logSHA256": "4bc818b978d652c38f8dbfcf22ddd2f07d616edeffceeb13c5678567b61f9edb",
+    "module": "OriginalActualHeldLocalTracePrice432",
+    "objectSHA256": "83ab0b6d9cff21fcb7ca3d1f9d454b6523e9cf5280ebe4dc6183815430074080",
+    "priorReceipt": "../../root-original-mixed-ratio/OriginalActualHeldLocalTracePrice432.receipt.json",
+    "priorReceiptSHA256": "05ff81d991525d13a2aa26db6b5687d03e37f20a2d7f98376f259e61074d0aec",
+    "sourceSHA256": "a2255be8db8eb3d206a267075f3ef29f8b7a488f0440f45f49fc92c455e1f6dc"
+  },
+  {
+    "directImportObjects": {
+      "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+      "OriginalActualHeldLocalTracePrice432": "83ab0b6d9cff21fcb7ca3d1f9d454b6523e9cf5280ebe4dc6183815430074080"
+    },
+    "logSHA256": "3c3a34ba3ae9bc6fb5a30d56ebc380684193c97a9b9176e32b6ef1c4863bb2c0",
+    "module": "OriginalActualSelectedWeightedCovariance432",
+    "objectSHA256": "016f85bc6e269ec66d3198782d735d14c16a1e2222aa9daefe7901665d545f38",
+    "priorReceipt": "../../root-original-mixed-ratio/OriginalActualSelectedWeightedCovariance432.receipt.json",
+    "priorReceiptSHA256": "6631d6aa56eb20d7fcf518e41b3120fb7ac67e3b99a1376b16796fb39d7273f4",
+    "sourceSHA256": "795723243665bd9e0db85e3fbcddfc45a5014194ddef9bfa165fa7d2c7b9b40e"
+  }
+]

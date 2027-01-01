@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeCanonicalAGOrderedRows432": "e5918392c4e879d3305dcce04bbe34199d549aca9b94db59810c772dba0a98de",
+    "ActualOldNativeSelectedGramBindingUnified432": "dcd6974f7e46ddc5e125f4ad5ce8e56b4b0b01124c3f92b3cb4342c372d29638"
+  },
+  "exit": 0,
+  "logSHA256": "fb8ce76319bac7e21695de0c9a6ab60dfae8b836774afa24acac2334e2acbca4",
+  "module": "ActualOldNativeCanonicalAGOriginalBaseCore432",
+  "objectSHA256": "e411fc79cefd5d5dc8ae4f8baa546aa48df6cce5b22ca59e3d1736de57952dd0",
+  "sourceSHA256": "511875eee2c6c5f3e5d9c87d06d78a35032c2cbb125f7ac31a0535b14e4cf3e5",
+  "wallSeconds": 97.37924146000296
+}

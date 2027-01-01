@@ -1,0 +1,13 @@
+'XuGap.OriginalActualPhysicalGramJet432.actual_coeff_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualPhysicalGramJet432.actual_fullGram_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualPhysicalGramJet432.actual_fullSource_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualPhysicalGramJet432.actual_fullGram_jet_entry_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualPhysicalGramJet432.actual_fullSource_jet_incident_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
