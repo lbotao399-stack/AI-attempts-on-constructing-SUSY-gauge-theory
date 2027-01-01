@@ -2219,6 +2219,15 @@ open ChargeLimit.Physical
 #check ChargeLimit.FreeHessian.gauge_ray
 #check ChargeLimit.FreeHessian.varying
 #check ChargeLimit.FreeHessian.relative
+#check ChargeLimit.LocalHaar.Regular.Core.density_jac
+#check ChargeLimit.LocalHaar.Regular.Core.exact_density
+#check ChargeLimit.LocalHaar.cosine
+#check ChargeLimit.LocalHaar.factor
+#check ChargeLimit.LocalHaar.positive
+#check ChargeLimit.LocalHaar.log_bound
+#check ChargeLimit.LocalHaar.sandwich
+#check ChargeLimit.LocalHaar.uniform
+#check ChargeLimit.LocalHaar.Window.law_on
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4421,6 +4430,15 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.FreeHessian.gauge_ray
 #print axioms ChargeLimit.FreeHessian.varying
 #print axioms ChargeLimit.FreeHessian.relative
+#print axioms ChargeLimit.LocalHaar.Regular.Core.density_jac
+#print axioms ChargeLimit.LocalHaar.Regular.Core.exact_density
+#print axioms ChargeLimit.LocalHaar.cosine
+#print axioms ChargeLimit.LocalHaar.factor
+#print axioms ChargeLimit.LocalHaar.positive
+#print axioms ChargeLimit.LocalHaar.log_bound
+#print axioms ChargeLimit.LocalHaar.sandwich
+#print axioms ChargeLimit.LocalHaar.uniform
+#print axioms ChargeLimit.LocalHaar.Window.law_on
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5410,5 +5428,6 @@ run_cmd do
   checkInput env `ChargeLimit.FreeHessian.branch_expansion true
   checkInput env `ChargeLimit.FreeHessian.gauge_cubic true
   checkInput env `ChargeLimit.FreeHessian.varying true
+  checkInput env `ChargeLimit.LocalHaar.cosines true
 
 end ChargeLimitAudit

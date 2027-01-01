@@ -940,6 +940,7 @@ INPUTS = (
     "ChargeLimit.FreeHessian.branch_expansion",
     "ChargeLimit.FreeHessian.gauge_cubic",
     "ChargeLimit.FreeHessian.varying",
+    "ChargeLimit.LocalHaar.cosines",
 )
 
 

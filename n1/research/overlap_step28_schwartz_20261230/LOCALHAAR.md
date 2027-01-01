@@ -16,7 +16,9 @@ $$
 The conclusion holds for **every** center $z\in G$ and every continuous
 real $f$ vanishing when $z^{-1}g$ is outside the closed $d$-ball at the
 identity. The real measure is the usual product volume. The same
-density works for all centers. These radii may depend on $E$.
+density works for all centers. The [exact cosine formula](HAARCOS.md) strengthens this statement
+by giving common radii for all $E$ and identifying $w/w(0)$ on the
+support needed in the formula.
 
 ## Derivation
 
