@@ -323,7 +323,7 @@ Short statements about sectors, charges, rotations, locality and limits, mostly 
 | [`overlap_first_period_20261231`](overlap_first_period_20261231) | 31 | Vacuum selection from one magnetic reading per retained period |  |
 | [`overlap_fitted_moments_20270101`](overlap_fitted_moments_20270101) | 46 | Three occupation probabilities for the fitted charge-two response |  |
 | [`overlap_fixed_words_20261231`](overlap_fixed_words_20261231) | 61 | Adjoint overlap construction from estimates on each fixed word |  |
-| [`overlap_formal_center_sector_20261230`](overlap_formal_center_sector_20261230) | 780 | Adjoint center-sector and zero-mode-safe finite source suppliers |  |
+| [`overlap_formal_center_sector_20261230`](overlap_formal_center_sector_20261230) | 1019 | Adjoint center-sector and zero-mode-safe finite source suppliers |  |
 | [`overlap_formal_sp4_two_loop_intake_20270101`](overlap_formal_sp4_two_loop_intake_20270101) | 9 | Independent rank intake: formal Sp(4) two-loop candidate, weight (6,6) |  |
 | [`overlap_frame_columns_20261231`](overlap_frame_columns_20261231) | 47 | Finite tests for the short-distance frame |  |
 | [`overlap_frame_rotations_20270101`](overlap_frame_rotations_20270101) | 66 | Two rotations and one dotted component for the short-distance frame |  |
