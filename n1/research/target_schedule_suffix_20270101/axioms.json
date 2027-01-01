@@ -1,0 +1,710 @@
+{
+  "TargetScheduleSuffix.Aligned": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.Common": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.Fits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.Functions": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.Grid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.History": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.RealSteps": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.Registered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.Relates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.actual_rate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.actual_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.admits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.alone": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.along": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.assemble": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.at_start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.band": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.bareCurve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.bare_hol": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.bare_re": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.bare_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.before": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.cancel_exp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.cap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.cap_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.cell": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.center": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.center_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.changeAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.choose_depth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.common_cover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.common_start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.comparison": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.compensated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.compensated_hol": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.compensated_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.compensated_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.consecutive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.cover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.cover_of_growth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.departure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.displaced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.displacement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.domain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.drift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.equation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.exact_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.extra": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.extracted_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.family": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.fit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.fitted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.from_trial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.front": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.front_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.gauge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.gauge_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.growth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.identified": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.in_disk": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.in_room": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.inside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.inside_cell": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.later": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.local_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.log_drop": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.loopInput": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.nonnegativeCell": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.of_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.offset": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.one_loop": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.paired": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.payment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.payment_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.physical_offset": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.physical_prices": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.prefix_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.preimage": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.prices": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.radius": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.radius_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.radius_deriv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.radius_initial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.radius_move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.radius_move_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.radius_small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.radius_top": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.rate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.read_departure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.read_domain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.ready": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.ready_late": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.real_domain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.real_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.real_fit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.registered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.reserve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.reserve_ratio": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.response": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.rise_of_loop": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.rising": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.roomFor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.same_bare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.same_partition": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.scalarCurve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.scalar_hol": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.scalar_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.scale_mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.scale_top": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.secant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.shared": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.shift_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.shift_secant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.shooting": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.slope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.state_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.states": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.steps": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.subsequent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.supply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.tail": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.terminal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.terminalMesh": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.terminal_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.toll": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.total": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.total_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.total_front": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.transferred": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.trial_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.undo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.undone": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.uniform_weak": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.up": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.weak": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.weak_of_cells": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetScheduleSuffix.weak_of_loop": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
