@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeOrderedCoarseMarkCompression432": "8c02e4a2859854431763b1ee40a7bd005ac3118215d807111db9502fcc32be34",
+    "ActualOldNativeOrderedMixedSliceDerivative432": "5f0f0840c23febdfa1e302a2f5a4b592adf4a93f61b2003e35cc8d6b2477407c",
+    "Mathlib.Topology.Algebra.Module.FiniteDimension": "f97f84756ad5c168b4d39dc43e74752a65cd0a2ec8d9ca22b7571fdbea29cab9"
+  },
+  "exit": 0,
+  "logSHA256": "865714b199b2481cc85eaa2580deb249437b8b83255d5d513de66b47e812a3dd",
+  "module": "ActualOldNativeOrderedPhysicalMarkDerivative432",
+  "objectSHA256": "d420fc9bfee244cf66f7433b125d630dd4515807e0fa181bf4cc2699f255dcaa",
+  "sourceSHA256": "88eb2b564a2776b50405a6120a75d8fcaf11f93b1fefacc9450ea7dea7ff89f5",
+  "wallSeconds": 101.78494438099733
+}

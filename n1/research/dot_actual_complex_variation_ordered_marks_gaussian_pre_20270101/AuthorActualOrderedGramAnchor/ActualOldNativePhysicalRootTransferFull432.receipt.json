@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeOrderedRootReadNorm432": "6ea74fa64b8bef10bd33255478e9c1ebec41784a9b8cbff47e2ac7e08b2fd1d4"
+  },
+  "exit": 0,
+  "logSHA256": "22a41bef8ee9fe003f15e365a610f54a93da607ab71f56931b6cf800a4d29da4",
+  "module": "ActualOldNativePhysicalRootTransferFull432",
+  "objectSHA256": "36e5d2e29e97e4735bc3b52628d99285a7a189d04fd985dedcd4b55926cc145f",
+  "sourceSHA256": "6b646c9811628ffe645f4a0294e58a1fc66474255d54be9fc364dd8f1c485cf6",
+  "wallSeconds": 49.105063612994854
+}
