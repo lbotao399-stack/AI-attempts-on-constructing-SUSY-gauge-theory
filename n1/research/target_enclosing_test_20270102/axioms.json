@@ -1,0 +1,1077 @@
+{
+  "TargetEnclosingTest.Array3": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.AtPoints": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.C": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Conserves": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Covers": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Cross": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Diameter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Flat": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Flat.near": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Flat.slope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Flat.support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Flat.value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Flat.vanish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Hook": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Isolated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.IsolatedBound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Joint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Joint.add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Joint.derivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Joint.list": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Joint.sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Joint.times": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Kernel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Laws": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Near": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Panel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.PointPanel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Scaled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Scaled.add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Scaled.derivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Scaled.list": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Scaled.sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Scaled.times": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Separates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Split": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.Triple": [],
+  "TargetEnclosingTest.Within": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.add_project": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.agrees": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.all_axes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.all_jets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.all_motions": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.alternating_hessian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.anti": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.aspect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.axialTest": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.axial_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.axis_spread": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.band": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.bianchi": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.bump": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.cascade": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.centers": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.clearance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.clock": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.clock_dist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.cluster": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.cluster_estimate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.collar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.combine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.common": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.commute": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.compact_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.compact_difference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.compact_shape": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.component": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.condition": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.constant_near": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.contained": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.contract": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.contract_reading": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.contributions": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.coordinate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.coordinate_gap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.covers": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.curl": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.cutoff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.d": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.d_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.d_germ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.d_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.decompose": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.delta": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.delta_swap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.derivative_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.diameter_of_distinct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.direction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.disk": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.distant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.div_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.e": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.enclosing": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.evaluator": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.first_div": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.flat_near": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.footprint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.frame": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.hessian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.inner": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.is_hook": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.jet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.jet_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.jet_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.joint_first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.joint_potential": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.joint_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.joint_tensor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.joint_w": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.laplace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.larger": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.last_div": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.levi": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.local_to_isolated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.margin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.measureFactor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.menu": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.move_estimate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.norm_four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.on_collar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.one_near": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.orientation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.outer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.parabola": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.parabola_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.parameter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.parameter_injective": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.part_mass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.part_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.patch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.patch_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.patch_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.patch_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.patch_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.piece": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.piece_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.piece_eval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.piece_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.piece_total": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.piece_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.place": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.plateau": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.poleVector": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.poleVector_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.potential": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.potential_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.primitive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.primitive_deriv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.profile": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.profile_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.project": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.radial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.read_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.read_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.reading": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.recover_four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.reduce": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.region": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.remove_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.replace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.robust": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.same_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.scale_in_y": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.scaled_curl": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.scaled_potential": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.scaled_slope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.scaled_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.scaled_tensor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.scaled_w": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.screen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.screen_full": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.screen_open": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.screen_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.screen_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.second": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.separates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.shape": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.shape_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.simultaneous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.size": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.skew": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.slope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.smaller": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.speed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.spin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.spin_law": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.spin_unitary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.split_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.stress": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.subcenters": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.swap_first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.swap_middle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.tensor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.threshold": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.timeBump": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.time_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.trajectory": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.unchanged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.uniform_reading": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.unitVector": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.unitVector_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.unit_direction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.volume_region": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.w": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.widening": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.within_of_kernel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetEnclosingTest.zero_away": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

@@ -1,0 +1,210 @@
+Current exact 14-file lock
+SchwartzDirectionalShift.lean: OK
+HalfProfilePlant.lean: OK
+CompactWordMomentum.lean: OK
+CompactMixedMomentum.lean: OK
+JointWordLeibniz.lean: OK
+Audit.lean: OK
+README.md: OK
+MATHLIB_SHA256SUMS: OK
+deps.txt: OK
+overlay.py: OK
+compile-mathlib.sh: OK
+compile.sh: OK
+replay.sh: OK
+check_shift.py: OK
+Prior author and independent reviewer step19-generator
+FlowAverage.lean: OK
+FlowDerivative.lean: OK
+SelfAdjointGenerator.lean: OK
+GeneratorDomain.lean: OK
+PhysicalGenerator.lean: OK
+Audit.lean: OK
+README.md: OK
+MATHLIB_SHA256SUMS: OK
+prepare_overlay.py: OK
+compile-mathlib.sh: OK
+compile.sh: OK
+replay.sh: OK
+check_generator.py: OK
+FlowAverage.lean: OK
+FlowDerivative.lean: OK
+SelfAdjointGenerator.lean: OK
+GeneratorDomain.lean: OK
+PhysicalGenerator.lean: OK
+Audit.lean: OK
+REVIEW.md: OK
+reviewed-source-sha256.txt: OK
+dependency-verification.log: OK
+independent-replay.log: OK
+initial-overlay.log: OK
+axiom-replay.log: OK
+check_generator.py: OK
+exact-regression.log: OK
+Prior author and independent reviewer step19-spectral-flow
+SpectralPower.lean: OK
+SpectralProfiles.lean: OK
+ActualResolvent.lean: OK
+Audit.lean: OK
+README.md: OK
+MATHLIB_SHA256SUMS: OK
+deps.txt: OK
+compile.sh: OK
+compile-mathlib.sh: OK
+overlay.py: OK
+closure.py: OK
+replay.sh: OK
+check_spectral.py: OK
+ActualResolvent.lean: OK
+Audit.lean: OK
+SpectralPower.lean: OK
+SpectralProfiles.lean: OK
+REVIEW.md: OK
+reviewed-source-sha256.txt: OK
+dependency-verification.log: OK
+mathlib-independent-replay.log: OK
+independent-replay.log: OK
+axiom-replay.log: OK
+exact-regression.log: OK
+check_spectral_review.py: OK
+check_audit.py: OK
+replay-independent.sh: OK
+resource-diagnostic.log: OK
+Prior author and independent reviewer step19-real-time
+WeightedPhase.lean: OK
+RealTimeGroup.lean: OK
+README.md: OK
+Audit.lean: OK
+compile.sh: OK
+replay.sh: OK
+check_phase.py: OK
+Audit.lean: OK
+RealTimeGroup.lean: OK
+WeightedPhase.lean: OK
+REVIEW.md: OK
+reviewed-source-sha256.txt: OK
+dependency-verification.log: OK
+independent-replay.log: OK
+axiom-replay.log: OK
+exact-regression.log: OK
+check_phase_review.py: OK
+check_audit.py: OK
+replay-independent.sh: OK
+Prior author and independent reviewer step19-real-time-generator
+PhaseFTC.lean: OK
+RealTimeDomain.lean: OK
+README.md: OK
+Audit.lean: OK
+compile.sh: OK
+replay.sh: OK
+check_ftc.py: OK
+Audit.lean: OK
+PhaseFTC.lean: OK
+RealTimeDomain.lean: OK
+REVIEW.md: OK
+reviewed-source-sha256.txt: OK
+dependency-verification.log: OK
+independent-replay.log: OK
+axiom-replay.log: OK
+exact-regression.log: OK
+check_ftc_review.py: OK
+check_audit.py: OK
+replay-independent.sh: OK
+Prior author and independent reviewer step19-spacetime
+SpacetimeTranslation.lean: OK
+DirectionAverage.lean: OK
+DirectionalMomentum.lean: OK
+CommonMomentumDomain.lean: OK
+DirectionLinearity.lean: OK
+Audit.lean: OK
+README.md: OK
+compile.sh: OK
+replay.sh: OK
+check_momentum.py: OK
+Audit.lean: OK
+CommonMomentumDomain.lean: OK
+DirectionAverage.lean: OK
+DirectionLinearity.lean: OK
+DirectionalMomentum.lean: OK
+SpacetimeTranslation.lean: OK
+REVIEW.md: OK
+reviewed-source-sha256.txt: OK
+dependency-verification.log: OK
+independent-replay.log: OK
+axiom-replay.log: OK
+axiom-extra.log: OK
+AuditExtra.lean: OK
+exact-regression.log: OK
+check_momentum_review.py: OK
+check_audit.py: OK
+replay-independent.sh: OK
+Prior author and independent reviewer step19-heat-word-core
+HeatGraphProfiles.lean: OK
+EnergyGraphPowers.lean: OK
+CompactHeatWords.lean: OK
+CompactPlantDensity.lean: OK
+CompactGraphCore.lean: OK
+Audit.lean: OK
+README.md: OK
+compile.sh: OK
+replay.sh: OK
+check_heat_words.py: OK
+Audit.lean: OK
+CompactGraphCore.lean: OK
+CompactHeatWords.lean: OK
+CompactPlantDensity.lean: OK
+EnergyGraphPowers.lean: OK
+HeatGraphProfiles.lean: OK
+REVIEW.md: OK
+reviewed-source-sha256.txt: OK
+dependency-verification.log: OK
+independent-replay.log: OK
+axiom-replay.log: OK
+exact-regression.log: OK
+check_heat_core_review.py: OK
+check_audit.py: OK
+replay-independent.sh: OK
+Owner 80c3aceb7149061e117278363512257c700404e8
+a88ed9090e9757a8e5d05ee6405417ee1d4ccc6a paper/main.tex
+18b3e8c1fb832c7187944ed662f9f137862351e3 paper/claims.json
+0b7cdd164e900f3dd4a3ddb969cdec4847999795 paper/STATUS.md
+967fa99dc901bf0d66349b641fde1156cf62364c formal/overlay/Paper/Target.lean
+2b9b1c37bda496f88ed336b11f6a8e62aadace43 paper/ward/README.md
+9c4858e78302f2e8c9d61f85628e8adbd2d2f714 paper/ward/SmearedWard.lean
+a9b0947d724b220ecafd6d6e89f8f33d06449d8e paper/ward/WickBridge.lean
+Step19 actual lean: None
+lean count: 13
+semigroup/CanonicalOSFlow.lean exact adopted 3d536b67da58e70273c989d2bb30b7ad35de434f
+semigroup/ActualWordFlow.lean exact adopted bae1ad3a4969578feab862a32478488ebefadb29
+hilbert/HilbertCore.lean exact adopted 615137ecc0906d53cae88a39632325a14cb1f8fc
+hilbert/SchwartzTranslationContinuity.lean exact adopted de27a0b9673ca112a67a13127371e6c834ccd00e
+hilbert/SchwartzGramContinuity.lean exact adopted 6a1ecad33875ff57b13919777e74124874b29305
+words/CanonicalWords.lean exact adopted 245f06cf62a9e8a102613e878d9c404fece8c71a
+words/CompactCore.lean exact adopted 4fbd859dfa714965ec7d553f7a8fe992615ee32b
+PhysicalCompactReconstruction.lean exact adopted 6d586a545feead4809c1f1c69eeee727f3fe86fa
+100644 blob d62c681a43badce702f3eccd0bf1cf00f0b3b70a	n1/research/overlap_adjoint_20261205/overlap_forward_cone_dec26.md
+100644 blob 281d0e02b4fc24ba511461eba6619b8f7912c4a7	n1/research/mass_gap_u05_actual_forward_cone_dec29/THIN_WARD_SOURCE.md
+Ten exact Mathlib leaves pin 81a5d...
+Mathlib/Analysis/Calculus/LineDeriv/Basic.lean: OK
+Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean: OK
+Mathlib/Analysis/Calculus/LineDeriv/IntegrationByParts.lean: OK
+Mathlib/Analysis/InnerProductSpace/CanonicalTensor.lean: OK
+Mathlib/Analysis/Distribution/DerivNotation.lean: OK
+Mathlib/Analysis/InnerProductSpace/Laplacian.lean: OK
+Mathlib/Analysis/Distribution/SchwartzSpace/Deriv.lean: OK
+Mathlib/Analysis/Calculus/ContDiff/CPolynomial.lean: OK
+Mathlib/Analysis/Analytic/IteratedFDeriv.lean: OK
+Mathlib/Analysis/Calculus/FDeriv/Symmetric.lean: OK
+205985ca6109f213f242fdf8e60583fe7e9ab072 Mathlib/Analysis/Calculus/LineDeriv/Basic.lean
+23db79f3ecf25c6c7f0321a9d0c7351aa7d6f4c8 Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean
+8340a614624533478340a7ea4d25e319873fb64e Mathlib/Analysis/Calculus/LineDeriv/IntegrationByParts.lean
+517fa66e7d678bd09b78808c3a06c28255d1e8bd Mathlib/Analysis/InnerProductSpace/CanonicalTensor.lean
+ac41360aa6d6233659cc86748eda595cbdb782cb Mathlib/Analysis/Distribution/DerivNotation.lean
+2041f4bc929c6dab1dd37b758070ab9b3bb2c214 Mathlib/Analysis/InnerProductSpace/Laplacian.lean
+3b24d3f773f2378173566ea2cfd90ff4d5df81e9 Mathlib/Analysis/Distribution/SchwartzSpace/Deriv.lean
+091ddad107ffc96315383271951aba38f6a7c804 Mathlib/Analysis/Calculus/ContDiff/CPolynomial.lean
+2d519981981421a3a610102cd4cdb2c027aacb21 Mathlib/Analysis/Analytic/IteratedFDeriv.lean
+f6490c818ee8c85dc1b09728f8e40e96829bd6b9 Mathlib/Analysis/Calculus/FDeriv/Symmetric.lean
+Metadata scope note: owner generated STATUS exact 8/30 and 43.87/100,
+claims.json exact has 13 non-null lean entries including 08/09/10/12/13.
+No independent validation of those owner entries in this audit; Step19 null.

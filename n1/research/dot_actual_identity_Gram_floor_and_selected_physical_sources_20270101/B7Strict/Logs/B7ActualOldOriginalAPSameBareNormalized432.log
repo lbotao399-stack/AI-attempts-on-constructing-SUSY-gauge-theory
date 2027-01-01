@@ -1,0 +1,12 @@
+'B7ActualOldOriginalObsGauge.actual_A_bare_sameLaw_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_bare_sameLaw_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_A_absVac_sameLaw_normalized_of_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_absVac_sameLaw_normalized_of_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

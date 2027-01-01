@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.actualOldNativeParentBallCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeParentAnchorColParent432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativePhysicalParentRowOverlap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

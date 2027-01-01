@@ -1,0 +1,21 @@
+ActualPortSU2MatrixGroup432.lean:13:11: warning: Variable name `u` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortSU2MatrixGroup432.lean:14:12: warning: Variable name `u` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortSU2MatrixGroup432.lean:15:11: warning: Variable name `u` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortSU2MatrixGroup432.lean:15:13: warning: Variable name `v` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Paper.actualPortSU2MatrixValue432' depends on axioms: [propext, Classical.choice, Quot.sound]

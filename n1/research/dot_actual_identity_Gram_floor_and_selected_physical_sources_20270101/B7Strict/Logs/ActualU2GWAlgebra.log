@@ -1,0 +1,53 @@
+src/XuGap/ActualU2GWAlgebra.lean:36:42: warning: This simp argument is unused:
+  Matrix.star_eq_conjTranspose
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵s̵t̵a̵r̵_̵e̵q̵_̵c̵o̵n̵j̵T̵r̵a̵n̵s̵p̵o̵s̵e̵,̵h̵i̵j̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲h̲i̲j̲,̲ ̲e̲q̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU2GWAlgebra.lean:44:66: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [mul_smul_comm, ̲smul_mul_assoc, ̲mul_add, ̲add_mul, ̲mul_one,̵o̵n̵e̵_̵m̵u̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU2GWAlgebra.lean:50:42: warning: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  simp only [mul_smul_comm, ̲smul_mul_assoc,s̵ ̲mul_s̵m̵u̵l̵,̵m̵u̵l̵_̵add, ̲add_mul, ̲one_mul, ̲mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Try this:
+  [apply] abel_nf
+src/XuGap/ActualU2GWAlgebra.lean:60:42: warning: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  simp only [mul_smul_comm, ̲smul_mul_assoc,s̵ ̲mul_s̵m̵u̵l̵,̵m̵u̵l̵_̵add, ̲add_mul, ̲one_mul, ̲mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU2GWAlgebra.lean:61:67: warning: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  simp only [mul_assoc, ̲← ̲mul_assoc chir chir, ̲actual_chir_sq, ̲one_mul,m̵u̵l̵_̵o̵n̵e̵,̵
+      actual_polarity_square β U h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU2GWAlgebra.lean:71:42: warning: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  simp only [mul_smul_comm, ̲smul_mul_assoc,s̵ ̲mul_s̵m̵u̵l̵,̵m̵u̵l̵_̵add, ̲add_mul, ̲one_mul, ̲mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU2GWAlgebra.lean:72:67: warning: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  simp only [mul_assoc, ̲← ̲mul_assoc chir chir, ̲actual_chir_sq, ̲one_mul,m̵u̵l̵_̵o̵n̵e̵,̵
+      actual_polarity_square β U h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

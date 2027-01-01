@@ -1,0 +1,3 @@
+'Paper.actualPaperNativeOriginalNumbEAdd432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOriginalExponentAdd432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOriginalMaskedScalarExponent432' depends on axioms: [propext, Classical.choice, Quot.sound]

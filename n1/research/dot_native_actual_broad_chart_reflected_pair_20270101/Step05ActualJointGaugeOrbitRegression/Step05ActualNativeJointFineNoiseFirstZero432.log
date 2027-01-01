@@ -1,0 +1,13 @@
+Step05ActualNativeJointFineNoiseFirstZero432.lean:80:77: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵a̵w̵T̵o̵p̵P̵o̵s̵i̵t̵i̵v̵e̵S̵q̵u̵a̵r̵e̵G̵r̵o̵u̵p̵4̵3̵2̵,̵c̵h̵o̵r̵d̵,̵f̵u̵n̵d̵_̵o̵n̵e̵,̵t̵r̵a̵c̵e̵R̵e̵a̵l̵,̵M̵a̵t̵r̵i̵x̵.̵t̵r̵a̵c̵e̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵t̵w̵o̵]̵[̲r̲a̲w̲T̲o̲p̲P̲o̲s̲i̲t̲i̲v̲e̲S̲q̲u̲a̲r̲e̲G̲r̲o̲u̲p̲4̲3̲2̲,̲ ̲c̲h̲o̲r̲d̲,̲ ̲f̲u̲n̲d̲_̲o̲n̲e̲,̲ ̲t̲r̲a̲c̲e̲R̲e̲a̲l̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲r̲a̲c̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeSignedFineGroupFlatZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeJointFineNoiseFirstZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

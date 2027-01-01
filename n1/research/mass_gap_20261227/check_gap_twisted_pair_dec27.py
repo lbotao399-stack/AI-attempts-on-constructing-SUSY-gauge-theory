@@ -53,7 +53,9 @@ PINS = {
     "overlap_schedule_symmetry_dec26": "3d37f7dc1b91786a7556e9a66f32785911267f97",
     "overlap_schedule_translations_dec26": "5f988c639db34254db83b538ce41e709b3d2a66e",
     "overlap_supercharge_algebra_dec25": "5d6e73239bb2937d3225e85794f27910c7446791",
-    "overlap_vacuum_energy_zero_dec26": "d87fb1310b7d3b671f2ba9de82f79f0a4be96c0a",
+    # The selected e=0 theorem uses the cutoff-first correction in #2889.
+    "overlap_vacuum_energy_zero_dec26": "9add3260ec356234e2830f08dcce1a0f779e7396",
+    "vacuum_pressure_common_zeros": "10fcddb9b5d765c1300fd2f470cf86b93bdba150",
     "smooth_thermal_singular_values": "154a1450f519a8c53060da8484afc4ce9901749d",
     "thermal_charge_one": "0fe92b78b7991192b601a93c7a769c1a06405871",
     "gap_curl_locality_dec27": "245ece04edc5cc37323482d22c8e54d2e7b28239",

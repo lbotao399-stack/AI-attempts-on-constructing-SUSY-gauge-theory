@@ -1,0 +1,1 @@
+Strict exact old ordinary A0 actual fine/coarse fiber stationary pairing. Prior source actual real stationary alias equations. Exact original donor mathematical statements, import/tactic-only port. B1 ACCEPT 86892982/logbdcb465a. No finite native DFT physical pairing inferred, no original v_B physical normal eq asserted yet.

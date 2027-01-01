@@ -1,0 +1,15 @@
+'Step17Source.Occupied.Marked.rawTopActualOriginalFineFaceScalarAnalytic432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopActualOriginalFineFaceScalarTaylor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopActualOriginalFineScalarTaylor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopActualOriginalFineScalarP3_432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopActualOriginalFineScalarP4_432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

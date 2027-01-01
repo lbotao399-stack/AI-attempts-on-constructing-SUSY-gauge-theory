@@ -1,0 +1,35 @@
+ActualPortMarkedFourierHoist432.lean:22:8: warning: automatically included section variable(s) unused in theorem `Paper.actualPortSigmaMem432`:
+  [Fintype n]
+  [LinearOrder n]
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [LinearOrder n] [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortMarkedFourierHoist432.lean:23:8: warning: automatically included section variable(s) unused in theorem `Paper.actualPortLambdaMem432`:
+  [Fintype n]
+  [LinearOrder n]
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [LinearOrder n] [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortMarkedFourierHoist432.lean:24:8: warning: automatically included section variable(s) unused in theorem `Paper.actualPortSigmaNotLambda432`:
+  [Fintype n]
+  [LinearOrder n]
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [LinearOrder n] [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortMarkedFourierHoist432.lean:25:8: warning: automatically included section variable(s) unused in theorem `Paper.actualPortLambdaNotSigma432`:
+  [Fintype n]
+  [LinearOrder n]
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [LinearOrder n] [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortMixedSigmaGrade432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortHoistBasisFourierZero432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortFourierHoistCoefficient432' depends on axioms: [propext, Classical.choice, Quot.sound]

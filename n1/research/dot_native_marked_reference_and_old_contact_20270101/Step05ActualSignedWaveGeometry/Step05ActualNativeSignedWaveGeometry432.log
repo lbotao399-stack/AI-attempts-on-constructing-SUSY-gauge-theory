@@ -1,0 +1,8 @@
+Step05ActualNativeSignedWaveGeometry432.lean:46:13: warning: This simp argument is unused:
+  Int.cast_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [̵I̵n̵t̵.̵c̵a̵s̵t̵_̵z̵e̵r̵o̵,̵s̵u̵b̵_̵z̵e̵r̵o̵]̵[̲s̲u̲b̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeSignedWaveRead432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,27 @@
+# Literal original raw predictor Borel: same selected law
+
+Exact actual source: `ActualOldNativeRawTaggedPredictorCore432` (Author strict native), `ActualOldNativeRawBasedMinUnique432` source 2f01db8c, in particular `actualOldNativeRawBasedPairRead432`, `actualOldNativeRawBasedCost432`, `actualOldNativeSharedRawRootTransportOne432`, `actualOldNativeSharedRawRootedMinUnique432`. The native actual Borel compact minimizer bank `ActualOldPhysicalBorelFrameBank432` source 9a0d4106 is strict. The true finite-I completed Hessian weak threshold source is Author's pending `actualOldBasedWeakThreshold432`, no independent Hessian supplied here.
+
+## 1. Success is precisely the based weak test, not min cost
+
+At fixed actual geometry G, rawSiteOK432 U y is literally
+
+  for all i,j and o,sigma: chord(rawRoot_i(sigma) rawPair_ij(o) rawRoot_j(sigma)^-1)<deltaF.
+
+Take the actual shared site's sigma=T.order y; actual native based-pair read identifies this with the physical complete based W_ij^o of the actual ordered frame cost, all weights 1/24. Thus on the true rawSiteOK event, max W chord≤deltaF, directly; no global weak field, no physical gauge, no lower estimate or inferred small min cost. This success event is open in the actual finite raw field U because each signed stored transport and inverse is continuous and there are finitely many genuine i,j,o,sigma. The exact same finite geometry and threshold remain fixed.
+
+## 2. The historical arbitrary compact min agrees with a certified Borel min only on success
+
+Let P_i=rawRoot432 G U y i (T.order y). Let h(U)=the h of strict typed Borel bank at the same actual root/lift/order. It minimizes the complete based W cost on all U. Set k_i=h(r0)^-1 h_i and q_i=k_i P_i. The based cost is invariant under the one common left multiplication by h(r0)^-1; hence k is again a minimizer. The actual native `actualOldNativeRawBasedCost432` gives Cost_W(f_i P_i^-1)=Cost_raw(f_i), and P_r0=1 is native exact, so q is a rooted (q_r0=1) global raw minimizer. k and q are Borel from the certified h(U), continuous group product/inverse and true raw signed P_i.
+
+Choose actual stage deltaF nonnegative and below Author's finite-I weak threshold so the complete W ball of radius deltaF and the small convex mean-zero log cube obey the native H−H0≤1/2 bound and log radius<pi. The native given-min/rooted uniqueness argument applies to BOTH actual raw global min q and historical `rawRootedMin432 G U y`. On rawSiteOK they are equal, because both are rooted and minimize the same raw cost. This is equality to the original historical arbitrary choice on its actual read domain, not a new selection or equality on rough outside.
+
+On failure, rawSelectedFrame432 uses literal rawAxial432 G U y (a y) i, an ordered product of two true signed paths, with fixed actual tag a. Therefore rawSelectedFrame432 is exactly the Borel piecewise function q on success and original axial fallback on failure; no arbitrary pointwise chosen minimum is ever read on failure. All tags are genuine finite labels; glue on the same actual Borel tag strata if tags vary.
+
+## 3. Actual normalized bond and full raw predictor are Borel on both branches
+
+The literal rawConnector432 uses the two such selected physical site frames and the actual positive length-L line, falls entirely within measurable group products/inverses, and is therefore Borel under the same fixed tags. The literal rawBondAverage432=actualAvg is the finite weighted sum of physical qvec connector vectors, with original J-box pushed weights, hence Borel since qvec is continuous. rawBondOK432 is precisely 1−norm(average)<deltaQ and Borel; for the actual deltaQ≤1 this success implies nonzero average by native rawBondOKNonzero432, including endpoint deltaQ=1.
+
+Use original normalizedGroup from OriginalActualPredictorTrueMean851 (not the missing historical Step05 helper). It has exact normalizedGroupRead qvec(normalizedGroup A hn)=norm(A)^-1 • A. On success qvec of rawSelectedBond432 equals this literal Borel vector, and on failure equals qvec of the original tagged rawConnector, also Borel. qvec is a continuous injective map from actual compact SU2 to finite real Hausdorff QSpace; its image is closed, so its measurable embedding transports the piecewise result back to the actual SU2 group. This proves literal original rawSelectedBond and full rawPredictor432 (finite product) measurable, without selecting any new branch or proving a global gauge-equivariant arbitrary selector. Original eligibility/likelihood Borel can now use these exact same values; normalization zero tests remain original, no resampling. Actual finite geometry tags and exact uniform Hessian threshold still original prerequisites, not new law. Native source clients pending.
+
+**Parameter-order precision (root original §8.7.2, pp.70–72):** δF is fixed before L in the original schedule. The finite-I threshold alone does NOT supply this original guard. The actual same-law Borel identification is conditional on the original before-L uniform rooted uniqueness radius, which Author is proving using natural p0 normalization, same actual full ordered pair Hessian row/column O((δF+r)/p0), and the mean-zero projection. None of the previous claims pay that uniform estimate; do not refit the fixed threshold. The raw Borel frame source explicitly consumes the true successful branch uniqueness and can receive the uniform proof unchanged.

@@ -1,0 +1,2 @@
+# B1 packet120 actual moving registered physical fine and noise rows Borel
+Native Lean4.32 trust0 EXIT0 both named standard3. B7 ACCEPTf7cd2ea9/745af23b. Same original actual eval fine primary sqrt cdfine times true physical plaquette curvature and secondary exact finite canonical ell times same curvature, plus actual positive sqrtκ noise group curvature(V Q^-1), all Borel under true moving U,Q Borel. Fixed Ubar,V,cut. No full action or covariance inferred, no arbitrary numerical fit; affine L noise derivative remains negative sqrtκ distinct from eAll noise.

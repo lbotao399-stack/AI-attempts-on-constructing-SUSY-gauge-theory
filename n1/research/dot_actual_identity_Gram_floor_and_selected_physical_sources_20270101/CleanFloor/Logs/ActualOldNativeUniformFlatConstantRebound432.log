@@ -1,0 +1,21 @@
+ActualOldNativeUniformFlatConstantRebound432.lean:29:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualOldNativeUniformFlatConstantRebound432.lean:33:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeUniformCrossingFlatConstant432`:
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeUniformFlatConstantRebound432.lean:35:15: warning: Variable name `hκ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeUniformCrossingFlatConstant432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeUniformInternalFlatConstant432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

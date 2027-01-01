@@ -1,0 +1,33 @@
+Step05ActualNativePhysicalPathDerivative432.lean:51:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopNativeDescriptorProductAppend432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Step05ActualNativePhysicalPathDerivative432.lean:59:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopNativeReverseDescriptorLength432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Step05ActualNativePhysicalPathDerivative432.lean:63:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopNativeDescriptorGroupInv432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Step05ActualNativePhysicalPathDerivative432.lean:79:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopNativeDescriptorProductMatrix432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.rawTopNativePathDescriptorProduct432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeReverseDescriptorProduct432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeDescriptorProductMatrix432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

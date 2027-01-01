@@ -1,0 +1,21 @@
+ActualOldNativeUnaffectedAnchor432.lean:40:67: warning: This simp argument is unused:
+  Finset.min'_pair
+
+Hint: Omit it from the simp argument list.
+  simp [̵o̵r̵d̵e̵r̵e̵d̵F̵a̵c̵e̵A̵x̵i̵s̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵C̵o̵m̵p̵a̵r̵i̵s̵o̵n̵P̵o̵s̵i̵t̵i̵v̵e̵F̵a̵c̵e̵4̵3̵2̵,̵F̵i̵n̵s̵e̵t̵.̵m̵i̵n̵'̵_̵p̵a̵i̵r̵,̵m̵i̵n̵_̵e̵q̵_̵l̵e̵f̵t̵[̲o̲r̲d̲e̲r̲e̲d̲F̲a̲c̲e̲A̲x̲i̲s̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲C̲o̲m̲p̲a̲r̲i̲s̲o̲n̲P̲o̲s̲i̲t̲i̲v̲e̲F̲a̲c̲e̲4̲3̲2̲,̲ ̲m̲i̲n̲_̲e̲q̲_̲l̲e̲f̲t̲ h.le]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeUnaffectedAnchor432.lean:41:67: warning: This simp argument is unused:
+  Finset.max'_pair
+
+Hint: Omit it from the simp argument list.
+  simp [̵o̵r̵d̵e̵r̵e̵d̵F̵a̵c̵e̵A̵x̵i̵s̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵C̵o̵m̵p̵a̵r̵i̵s̵o̵n̵P̵o̵s̵i̵t̵i̵v̵e̵F̵a̵c̵e̵4̵3̵2̵,̵F̵i̵n̵s̵e̵t̵.̵m̵a̵x̵'̵_̵p̵a̵i̵r̵,̵m̵a̵x̵_̵e̵q̵_̵r̵i̵g̵h̵t̵[̲o̲r̲d̲e̲r̲e̲d̲F̲a̲c̲e̲A̲x̲i̲s̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲C̲o̲m̲p̲a̲r̲i̲s̲o̲n̲P̲o̲s̲i̲t̲i̲v̲e̲F̲a̲c̲e̲4̲3̲2̲,̲ ̲m̲a̲x̲_̲e̲q̲_̲r̲i̲g̲h̲t̲ h.le,
+      show (̵1̵:̵F̵i̵n̵ ̵2̵)̵≠̵0̵(̲1̲ ̲:̲ ̲F̲i̲n̲ ̲2̲)̲ ̲≠̲ ̲0̲ by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeUnaffectedFinePlaquette432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeUnaffectedNoiseRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

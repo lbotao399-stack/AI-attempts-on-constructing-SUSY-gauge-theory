@@ -1,0 +1,28 @@
+Step05ActualNativeA0AliasWaveLight432.lean:58:27: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Step05ActualNativeA0AliasWaveLight432.lean:58:27: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Step05ActualNativeA0AliasWaveLight432.lean:69:13: warning: This simp argument is unused:
+  Int.cast_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [̵I̵n̵t̵.̵c̵a̵s̵t̵_̵z̵e̵r̵o̵,̵s̵u̵b̵_̵z̵e̵r̵o̵]̵[̲s̲u̲b̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeA0AliasWaveLight432.lean:96:25: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Step05ActualNativeA0AliasWaveLight432.lean:101:25: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Step05ActualNativeA0AliasWaveLight432.lean:96:25: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Step05ActualNativeA0AliasWaveLight432.lean:101:25: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualOldFineAliasNativeWave432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

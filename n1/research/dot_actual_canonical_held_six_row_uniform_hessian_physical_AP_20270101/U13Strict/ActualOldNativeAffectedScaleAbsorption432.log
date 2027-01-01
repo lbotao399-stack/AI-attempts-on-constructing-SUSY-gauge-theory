@@ -1,0 +1,20 @@
+ActualOldNativeAffectedScaleAbsorption432.lean:39:15: warning: Variable name `hCt` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldNativeAffectedScaleAbsorption432.lean:77:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualOldNativeAffectedScaleAbsorption432.lean:77:69: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldNativeLogSquareExpAbsorption432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAffectedLogCoordinate432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAffectedScaleAbsorption432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

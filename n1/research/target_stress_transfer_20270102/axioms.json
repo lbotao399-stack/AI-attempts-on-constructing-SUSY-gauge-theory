@@ -1,0 +1,742 @@
+{
+  "TargetStressTransfer.Acts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.Diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.LowReading": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.OnTests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.Plateau": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.Realizes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.Through": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.across": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.affine_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.approx": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.average_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.average_change": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.average_compressed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.average_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.backwards": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.band_momentum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.band_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.both": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.budget_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.budget_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.by_derivatives": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.by_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.changeBy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.charge_graph": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.charge_native": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.coherent_average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.common_radius": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.compact_action": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.compact_mollifier": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.confined": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.confined_closed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.core": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.core_fix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.cost_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.cost_spread": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.cutoff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.decay": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.derivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.derivative_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.derivatives": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.derivatives_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.deviation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.diagonal_decay": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.diagonal_low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.diff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.dilate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.directional": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.directional_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.directions": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.discrepancy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.discrepancy_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.displacement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.enlarge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.entry_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.entry_compressed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.entry_deriv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.entry_diff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.evalField": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.finite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.from_diagonals": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.from_fields": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.from_plateau": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.gradient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.graph": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.ibp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.increment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.inner_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.iterated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.linear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.low_diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.mass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.middle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.middle_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.moment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.moment_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.moment_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.momentum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.momentum_core": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.momentum_ge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.momentum_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.momentum_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.move_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.native": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.numerical_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.on_low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.one_increment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.orbit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.orbit_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.orbit_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.orbit_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.ordered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.outer_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.outer_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.outside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.pairField": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.phase_conj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.phase_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.point_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.power_core": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.profile": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.profile_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.profile_coherent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.read_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.remove_middle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.reproduce": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.residual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.resolve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.restricted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.rise": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.rise_scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.rise_succ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.rise_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.scalar_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.scaled_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.scaled_diff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.separated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.simultaneous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.smooth_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.smooth_low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.spread": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.support_change": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.supported": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.test_converges": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.transfer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.translated_band": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.translated_low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.undo_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.undo_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.uniform_on_compact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.unitAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.unitAt_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.unit_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.unit_mass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.unit_moment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.vectorIntegral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.vector_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.velocity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.width": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.width_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressTransfer.width_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

@@ -1,0 +1,14 @@
+src/MagneticVacuum/Normal.lean:34:2: warning: 'change -1 + ∑ i, ((flat n).lap i + (flat n).gamma i * (flat n).diff i) = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+src/MagneticVacuum/Normal.lean:40:49: warning: This simp argument is unused:
+  neg_neg
+
+Hint: Omit it from the simp argument list.
+  simp only [add_mul, mul_add, mul_neg, neg_mul,̵ ̵n̵e̵g̵_̵n̵e̵g̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MagneticVacuum.WilsonEven_commute_kinetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticVacuum.flat_X_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticVacuum.flat_X_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticVacuum.normal_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]

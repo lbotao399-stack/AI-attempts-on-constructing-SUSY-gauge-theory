@@ -1,0 +1,47 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-01T23:47:57+08:00
+Source base 869b49a68bf6b573554fedcc0d04a658b9bebb1c
+One-list statement tree 4fec4146cc4a385c7ce7b3372f98642fab95ab4f
+503 upstream source pins, 503 verified object files
+22 new modules, 1 import and query file, two separate output directories
+70 public theorems and 14 public definitions
+84 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 6813adb69d53bb6a6e228e57fff3444245a42a8f8805201181a7418a595042d9
+2901d834c106257f2604cd1e925f5932bd72918b0235afff4f0c37c48b08047d MODULES.sha256
+b0b6231d7db0289e78ad68293b91e34c5a7a20422991ef683b973181071e6c96 declarations.tsv
+7b9cf85178dcd64862995421a482f4f7f3717730fb86fa208580c55b07f0f667 upstream.tsv
+15b329da421463bd1cd5c15f8393a628c8bc4347370f6151d576bec66c5c4a67 outputs.sha256
+23bcfeb8054a6278879aac2d129ecc16e9188d3ffcb60821ea833d956e2b33d6 upstream-objects.sha256
+97d53a28dd3cc55b73f69556c240e92529f73c78b2e61825ea4539185ec1c1c9 axioms.json
+dc54d03cd6130845c13202ef6a67901332d9a92b452e34cdd3d97214a1e86816 verify.py
+Source rebuild from empty local output, upstream reused
+ok TargetOccupationCoefficients/Sublists 2027-01-01T23:48:01+08:00
+ok TargetOccupationCoefficients/Expansion 2027-01-01T23:48:04+08:00
+ok TargetOccupationCoefficients/Uniform 2027-01-01T23:48:08+08:00
+ok TargetOccupationCoefficients/Generating 2027-01-01T23:48:11+08:00
+ok TargetOccupationCoefficients/Coefficient 2027-01-01T23:48:15+08:00
+ok TargetOccupationCoefficients/Location 2027-01-01T23:48:18+08:00
+ok TargetOccupationCoefficients/Ordering 2027-01-01T23:48:22+08:00
+ok TargetOccupationCoefficients/Odd 2027-01-01T23:48:25+08:00
+ok TargetOccupationCoefficients/Integrals 2027-01-01T23:48:28+08:00
+ok TargetOccupationCoefficients/Orders 2027-01-01T23:48:32+08:00
+ok TargetOccupationCoefficients/TotalVariation 2027-01-01T23:48:35+08:00
+ok TargetOccupationCoefficients/Multipliers 2027-01-01T23:48:38+08:00
+ok TargetOccupationCoefficients/Envelope 2027-01-01T23:48:42+08:00
+ok TargetOccupationCoefficients/Disk 2027-01-01T23:48:45+08:00
+ok TargetOccupationCoefficients/Saturation 2027-01-01T23:48:49+08:00
+ok TargetOccupationCoefficients/Tails 2027-01-01T23:48:52+08:00
+ok TargetOccupationCoefficients/Filtered 2027-01-01T23:48:55+08:00
+ok TargetOccupationCoefficients/Quartic 2027-01-01T23:48:59+08:00
+ok TargetOccupationCoefficients/Vacancy 2027-01-01T23:49:02+08:00
+ok TargetOccupationCoefficients/Common 2027-01-01T23:49:05+08:00
+ok TargetOccupationCoefficients/Excess 2027-01-01T23:49:09+08:00
+ok TargetOccupationCoefficients/Final 2027-01-01T23:49:12+08:00
+ok CheckOccupationCoefficients 2027-01-01T23:49:15+08:00
+byte-exact
+Cold verification finished 2027-01-01T23:49:16+08:00
+Independent process, leanchecker -v --fresh CheckOccupationCoefficients
+replaying CheckOccupationCoefficients with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 21:33.87
+Maximum resident set size (kbytes): 8506792
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T00:09:15+08:00

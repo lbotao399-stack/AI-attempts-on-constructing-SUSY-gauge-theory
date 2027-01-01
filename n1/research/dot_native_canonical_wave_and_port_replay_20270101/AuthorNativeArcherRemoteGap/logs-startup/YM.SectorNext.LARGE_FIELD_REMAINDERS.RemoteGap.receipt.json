@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "YM.SectorNext.LARGE_FIELD_REMAINDERS.Coercive": "fa35b896e4e113badfb2a6648e61ef699ae71cc992d97d59406870a0df1ff762"
+  },
+  "exit": 0,
+  "logSHA256": "0182598d8a6a31a0c73a93dece145c2e7a30f54e6bfe40b0d40545cec5029838",
+  "module": "YM.SectorNext.LARGE_FIELD_REMAINDERS.RemoteGap",
+  "objectSHA256": "4e2c9df8bf7aa54fad1e5af3687ea139a8361c06046c58f9e7a7d1d88a7a790e",
+  "source": "YM/SectorNext/LARGE_FIELD_REMAINDERS/RemoteGap.lean",
+  "sourceSHA256": "0fae72db52a2b6955d4ce3b41a52a89573f8fa3ac07a8f47bf35773b9b3c8ea1"
+}

@@ -1,0 +1,1 @@
+Exact native literal packed marked kernel is affine in occupied P. With actual cut B, G=B−(1−B), C=JG, D=B P+(1−B)(1−P), G²=1 and C D=C(1−B)+J P. The identical PRE kernel is fromBlocks(−C,C,C,C(1−B)+JP−C). No projection restriction on P for this matrix algebra, one strict std3 root. Whole marked polynomial and actual thermal rebind separate.

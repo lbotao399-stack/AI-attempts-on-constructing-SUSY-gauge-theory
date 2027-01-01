@@ -1,0 +1,2 @@
+# Exact sharp selected stage radius and threshold before L/M
+Native Lean4.32 trust0 EXIT0 standard3, exact independent B7 ACCEPT158ccecb/a025b0e9. Literal P=(J+3)L for positive L gives k=K/L=1+8(J+3), d=2k+3. Choose r0=200+d+5+12(J+3), T0=min(1,δF)/(2(1+C)), C true sharp prefactor 3(k+4)6(2d+2), before L and physical periods. Under actual period M>2d+2, cut≤Lr, r≥r0, 0≤tc≤T0, derive exact selected both fine/noise clearance margins and true δF and 1 thresholds. Original scheduled P/cut/coupling/period admissions must instantiate these scalar premises. No score.

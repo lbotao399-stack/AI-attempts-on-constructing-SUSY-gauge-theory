@@ -1,0 +1,55 @@
+ActualOldOrdinaryPaperGraphProjection432.lean:23:35: warning: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵P̵a̵p̵e̵r̵B̵a̵n̵d̵P̵r̵o̵j̵e̵c̵t̵i̵o̵n̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵P̵a̵p̵e̵r̵G̵a̵m̵m̵a̵F̵i̵v̵e̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵P̵a̵p̵e̵r̵G̵B̵l̵o̵c̵k̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵P̵a̵p̵e̵r̵G̵a̵m̵m̵a̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵P̵l̵u̵s̵S̵p̵i̵n̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵v̵e̵c̵M̵u̵l̵,̵d̵o̵t̵P̵r̵o̵d̵u̵c̵t̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵s̵u̵c̵c̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲P̲a̲p̲e̲r̲B̲a̲n̲d̲P̲r̲o̲j̲e̲c̲t̲i̲o̲n̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲P̲a̲p̲e̲r̲G̲a̲m̲m̲a̲F̲i̲v̲e̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲P̲a̲p̲e̲r̲G̲B̲l̲o̲c̲k̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲P̲a̲p̲e̲r̲G̲a̲m̲m̲a̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲P̲l̲u̲s̲S̲p̲i̲n̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲v̲e̲c̲M̲u̲l̲,̲ ̲d̲o̲t̲P̲r̲o̲d̲u̲c̲t̲,̲ ̲F̲i̲n̲.̲s̲u̲m̲_̲u̲n̲i̲v̲_̲s̲u̲c̲c̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryPaperGraphProjection432.lean:33:6: warning: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  simp [actualOldOrdinaryPaperBandProjection432, ̲actualOldOrdinaryPaperGammaFive432,
+        actualOldOrdinaryPaperGBlock432, ̲actualOldOrdinaryPaperGamma432,
+        actualOldOrdinaryPaperGraphX432, ̲actualOldOrdinaryPlusSpin432, ̲actualOldOrdinaryMinusSpin432,
+        Matrix.m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵vecMul, ̲dotProduct, ̲Fin.sum_univ_succ, ̲Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryPaperGraphProjection432.lean:43:6: warning: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  simp [actualOldOrdinaryPaperBandProjection432, ̲actualOldOrdinaryPaperGammaFive432,
+        actualOldOrdinaryPaperGBlock432, ̲actualOldOrdinaryPaperGamma432,
+        actualOldOrdinaryPaperGraphY432, ̲actualOldOrdinaryPlusSpin432, ̲actualOldOrdinaryMinusSpin432,
+        Matrix.m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵vecMul, ̲dotProduct, ̲Fin.sum_univ_succ, ̲Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryPaperGraphProjection432.lean:52:36: warning: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  simp [actualOldOrdinaryPaperBandProjection432, ̲actualOldOrdinaryPaperGammaFive432,
+        actualOldOrdinaryPaperGBlock432, ̲actualOldOrdinaryPaperGamma432,
+        actualOldOrdinaryMinusSpin432, ̲Matrix.m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵vecMul, ̲dotProduct, ̲Fin.sum_univ_succ, ̲Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryPaperBandPlusPlus432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryPaperBandMinusPlus432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryPaperBandPlusMinus432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryPaperBandMinusMinus432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryPaperBandGraphBlocks432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

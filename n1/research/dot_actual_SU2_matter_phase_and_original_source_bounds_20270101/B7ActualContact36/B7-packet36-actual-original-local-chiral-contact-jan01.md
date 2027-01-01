@@ -1,0 +1,5 @@
+# Original actual positive-chirality local contact and inverse energy
+Native Lean4.32 trust0 EXIT0 standard3 actual A and magnetic P. Exact final2262143d independently B1 ACCEPT. Original chir diagonal ±1; actual gamma-hermitian inverse has identical local diagonal trace to adjoint. Apply exact massive GW inverse circle (packet35) and tr_+ I=2spin×3color=6; then localPlusTrace R=(6+m localPlusTrace(R†R))/(1+m). Combine with actual original plusSite scaling and Wick trace (packet34), no guessed coefficient. Generic formula valid at m=0 when D0 separately invertible; no assertion all actual configurations invertible, no massless k=2 or integrated law claim. Author distinct geometric source not equated.
+| Module | Source SHA256 | Object SHA256 | Log SHA256 |
+|---|---|---|---|
+| B7ActualOldOriginalAPPlusContact432 | 2262143db93a0545e06ad0a0d39061ae4a51d07699ab14b5587812e15e284cd7 | b6ff9759d9ca41fdb8c3ff2c4f3a961bd56ffc325181497519c1945256c5698e | df16ddda3222a80517a4779a4d0cb37985982ae2f7662f859befced551dfe56a |

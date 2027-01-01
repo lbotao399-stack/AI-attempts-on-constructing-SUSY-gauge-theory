@@ -1,0 +1,10 @@
+ActualOldNativeStepJetDeltaRebound432.lean:35:40: warning: This simp argument is unused:
+  norm_neg
+
+Hint: Omit it from the simp argument list.
+  simp only [̵s̵t̵e̵p̵J̵e̵t̵,̵p̵o̵w̵_̵o̵n̵e̵,̵←̵s̵u̵b̵_̵m̵u̵l̵,̵n̵o̵r̵m̵_̵n̵e̵g̵]̵[̲s̲t̲e̲p̲J̲e̲t̲,̲ ̲p̲o̲w̲_̲o̲n̲e̲,̲ ̲←̲ ̲s̲u̲b̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'XuGap.ActualNativePathJetPrice851.actualOldStepJetDeltaOne432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

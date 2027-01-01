@@ -1,0 +1,34 @@
+=== ActualSU2MarkArc ===
+'Step18Aux.LocalHeat.Arc.arcMatrix_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.arcMatrix_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.markArc_entry_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.adjoint_markArc_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualMarkedHDerivative ===
+'Step18Aux.LocalHeat.Arc.adjoint_markArc_mul_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.actual_hop_arc_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.actual_coarse_H_arc_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.actual_fine_H_arc_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualHeatFunctionalSmooth ===
+'Step18Aux.LocalHeat.Arc.rsSeries_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.actual_rsEval_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.actual_projector_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.absFromH_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.heatFromH_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.creatorFromH_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.removerFromH_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.creatorFromH_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.removerFromH_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualNativeHeatArcDerivative ===
+'Step18Aux.LocalHeat.Arc.nativeCreatorPath_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.nativeRemoverPath_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.arc_derivative_root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.actual_native_heat_arc_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== PauliDirectionNorm ===
+'Step18Aux.LocalHeat.Arc.adjointDirection_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.adjointDirection_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.adjointDirection_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== NormalizedHeatArcMark ===
+'Step18Aux.LocalHeat.Arc.derivativeFactor_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Arc.scaled_actual_native_heat_arc_derivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

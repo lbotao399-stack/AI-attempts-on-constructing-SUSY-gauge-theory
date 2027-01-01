@@ -1,0 +1,32 @@
+Step05ActualNativeQuadraticGram432.lean:14:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopMatrixUnitRead432`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Step05ActualNativeQuadraticGram432.lean:16:49: warning: This simp argument is unused:
+  Finset.sum_ite_eq'
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵V̵e̵c̵,̵d̵o̵t̵P̵r̵o̵d̵u̵c̵t̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵i̵t̵e̵_̵e̵q̵'̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵i̵t̵e̵_̵e̵q̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲V̲e̲c̲,̲ ̲d̲o̲t̲P̲r̲o̲d̲u̲c̲t̲,̲ ̲P̲i̲.̲s̲i̲n̲g̲l̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲F̲i̲n̲s̲e̲t̲.̲s̲u̲m̲_̲i̲t̲e̲_̲e̲q̲,̲ ̲e̲q̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeQuadraticGram432.lean:35:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopFiniteQuadraticEnergy432`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Step05ActualNativeQuadraticGram432.lean:42:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopFiniteQuadraticPolarPSD432`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.rawTopFiniteQuadraticPolarization432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopFiniteQuadraticEnergy432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopFiniteQuadraticPolarPSD432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

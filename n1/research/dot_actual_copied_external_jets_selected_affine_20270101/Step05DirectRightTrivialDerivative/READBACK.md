@@ -1,0 +1,2 @@
+# Step05 packet-resume146
+Native Lean4.32 trust0 EXIT0 standard3; B1 ACCEPT846c2e4b/60488fa3. Exact actual right-trivial derivative model: independent true first inner fderiv(a,0)(0,b) multiplied by genuine matrix adjoint of f(a,0); star CLM and exterior embedding contractive. Common true local product germs and binomial with D^(i+1)×D^(k−i) yields C^K and D(2D)^k. Original selected physical DQ equality remains to populate.

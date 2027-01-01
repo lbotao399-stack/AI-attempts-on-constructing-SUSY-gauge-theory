@@ -1,0 +1,11 @@
+ActualPortOriginalAuxPhysicalBasis432.lean:14:33: warning: Variable name `k` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortOriginalAuxPhysicalBasis432.lean:15:19: warning: Variable name `hU` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Paper.actualPortOriginalAuxBasis432' depends on axioms: [propext, Classical.choice, Quot.sound]

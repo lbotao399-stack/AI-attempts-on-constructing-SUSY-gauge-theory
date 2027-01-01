@@ -1,0 +1,2 @@
+# Step05 packet-resume149
+Native Lean4.32 trust0 EXIT0 standard3; B1 ACCEPT08035de3/639ad73e. Actual fixed ambient ψ close bank, log norm≤1 in compact chart, true contractive root/member read and actual compact inverse/positive color factors, literal original signed preliminary route length≤4P, exact three-factor local derivative price (B(1+P))^k all k≤K. Constants fixed before physical N/M for fixed I,P,K, not before varying I/L; original weak Borel reentry separate.

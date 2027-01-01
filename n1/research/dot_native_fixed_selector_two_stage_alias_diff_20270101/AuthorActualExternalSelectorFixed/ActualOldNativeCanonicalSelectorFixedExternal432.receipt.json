@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAllChannelGeneratedSelectors432": "1f89dac2a7dd2bd3fbcb638a6d2deb627ce9693bbb5c80c1e99dc4d1b17b0767"
+  },
+  "exit": 0,
+  "logSHA256": "1a65635bf110f90d4d26128e99fc1817594a9a72bf571c34aca2a3d51084a16a",
+  "module": "ActualOldNativeCanonicalSelectorFixedExternal432",
+  "objectSHA256": "20f3311a5de72193de65498793724a49f862042ee6b972fc53fc2d4ab4061d3b",
+  "sourceSHA256": "f81ef62eecc17218961cc3e1568b48164bdf4a73091bae848c8c6c07e61746fd",
+  "wallSeconds": 87.87347580399364
+}

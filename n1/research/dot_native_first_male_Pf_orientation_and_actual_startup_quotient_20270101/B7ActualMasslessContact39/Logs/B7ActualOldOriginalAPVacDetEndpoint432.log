@@ -1,0 +1,6 @@
+'B7ActualOldOriginalObsGauge.actual_A_massless_vacuum_norm_sq_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_massless_vacuum_norm_sq_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

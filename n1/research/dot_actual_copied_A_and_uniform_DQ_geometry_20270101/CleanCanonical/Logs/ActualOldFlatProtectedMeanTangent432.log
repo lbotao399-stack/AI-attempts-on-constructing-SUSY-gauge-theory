@@ -1,0 +1,41 @@
+ActualOldFlatProtectedMeanTangent432.lean:21:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldFlatProtectedMeanEq432`:
+  [Nonempty I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldFlatProtectedMeanTangent432.lean:37:42: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [̵A̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵V̵a̵r̵i̵a̵b̵l̵e̵O̵f̵f̵s̵e̵t̵C̵h̵o̵i̵c̵e̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵p̵o̵w̵_̵m̵u̵l̵]̵[̲A̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲V̲a̲r̲i̲a̲b̲l̲e̲O̲f̲f̲s̲e̲t̲C̲h̲o̲i̲c̲e̲,̲ ̲p̲o̲w̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldFlatProtectedMeanTangent432.lean:62:6: warning: This simp argument is unused:
+  Complex.real_smul
+
+Hint: Omit it from the simp argument list.
+  simp only [actualOldFlatProtectedSampleResponse432, Matrix.sum_apply, ̲Matrix.smul_apply,
+        C̵o̵m̵p̵l̵e̵x̵.̵r̵e̵a̵l̵_̵smul,̵s̵m̵u̵l̵_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldFlatProtectedMeanTangent432.lean:84:26: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  simp [mul_ite,̵e̵q̵_̵c̵o̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldFlatProtectedMeanTangent432.lean:120:59: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵P̵r̵o̵t̵e̵c̵t̵e̵d̵N̵o̵r̵m̵a̵l̵i̵z̵e̵d̵M̵e̵a̵n̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵t̵r̵a̵c̵e̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵t̵w̵o̵]̵[̲a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲P̲r̲o̲t̲e̲c̲t̲e̲d̲N̲o̲r̲m̲a̲l̲i̲z̲e̲d̲M̲e̲a̲n̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲r̲a̲c̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualOldDirectProtectedFlatRootedDQ432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldDirectFlatMeasuredDQ432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,9 @@
+ActualPaperSmoothRadiusCutoffLight432.lean:59:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Paper.actualPaperSmoothRadiusDiff432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperSmoothRadiusRange432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperSmoothRadiusNativeFlat432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperSmoothRadiusNativeSupport432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperSmoothRadiusOne432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperSmoothRadiusTargetNorm432' depends on axioms: [propext, Classical.choice, Quot.sound]

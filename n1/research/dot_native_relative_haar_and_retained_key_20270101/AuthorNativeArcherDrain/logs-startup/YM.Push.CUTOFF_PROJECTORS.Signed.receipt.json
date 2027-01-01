@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "YM.Push.CUTOFF_PROJECTORS.Equations": "5ff38579423ebd9c826f4e7b0936c9892acedccf77872168e2b965a3fb021034"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.Push.CUTOFF_PROJECTORS.Signed",
+  "objectSHA256": "9c8ab62035f9843b7be8e3be587f6961014b612946ae6969c0754a79c790e731",
+  "source": "YM/Push/CUTOFF_PROJECTORS/Signed.lean",
+  "sourceSHA256": "c7614f0ab4c55e257e64e70937bf4e5c98cfcd42b218a0840931b0d51912c28e"
+}

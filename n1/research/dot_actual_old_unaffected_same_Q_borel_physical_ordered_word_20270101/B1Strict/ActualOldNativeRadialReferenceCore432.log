@@ -1,0 +1,11 @@
+<stdin>:43:16: warning: Variable name `hK` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ActualOldNativeRadialReferenceCore432.actual_type_reference_leftInv432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ActualOldNativeRadialReferenceCore432.actual_type_reference_norm432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

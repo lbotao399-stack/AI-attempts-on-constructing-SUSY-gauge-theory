@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "YM.Next.MULTISOURCE.Formal": "5fae90c4be5dacd29a9067345fa6d663010e32aa4b260d9f6c8377420f52a4bb",
+    "YM.Next.MULTISOURCE.Packs": "93666a3d22483f72c00604e3bcd6b381d50eaa1c3ae49ba725b75c7ad53a6737"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.Next.MULTISOURCE.Evaluate",
+  "objectSHA256": "6dc0d9409a8cc0bb6c23ab3174f06012bc906515cc9f1477ea9912db3828a3f9",
+  "source": "YM/Next/MULTISOURCE/Evaluate.lean",
+  "sourceSHA256": "da9304385b77322bc9b4cf7133cbc2dcdd5a818c888f871e1f0665181d757acb"
+}

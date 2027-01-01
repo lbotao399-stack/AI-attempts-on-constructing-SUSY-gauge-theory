@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAffineSignedPlaquetteChord432": "aac96b1328a457d5b793a220e73a0bd5dba385e7404e3969dd767a6ab0074267",
+    "ActualOldNativeSignedParentMetric432": "096e1cfc7d61f3378df02ce69c896f9dd33425a8c07448dc0e1539ba020cc385",
+    "ActualOldNativeWeakPhysicalGeometry432": "a6a2bbd980846b6d49182fc6d42a67776037a6e21b48f1ec4aa2765683235ab8"
+  },
+  "exit": 0,
+  "logSHA256": "11054fb1f66946ad37cf8d6ccf81f4ff3f9c388a339fffa70543e51579afbc30",
+  "module": "ActualOldNativeSignedCarryLowerMetric432",
+  "objectSHA256": "f0d0c34ac83cdc290e0587db52d035fe6e2748aa0071e1c5b618b18170cc9678",
+  "sourceSHA256": "f724bcac58ec442ee252b3c07a71ccf57237a108312530941128150bd3dbe18c",
+  "wallSeconds": 54.19570331799332
+}

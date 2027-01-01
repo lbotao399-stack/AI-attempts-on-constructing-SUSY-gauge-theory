@@ -1,0 +1,4 @@
+'XuGap.originalRatioCharge944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalOneTiltEigen944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalJointTilt944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalEndpointTrace944' depends on axioms: [propext, Classical.choice, Quot.sound]

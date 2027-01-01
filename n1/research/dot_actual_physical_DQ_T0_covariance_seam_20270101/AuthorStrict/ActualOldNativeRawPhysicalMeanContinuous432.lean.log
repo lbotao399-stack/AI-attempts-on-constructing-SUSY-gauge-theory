@@ -1,0 +1,12 @@
+ActualOldNativeRawPhysicalMeanContinuous432.lean:19:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativePhysicalSampleGroupContinuous432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeRawPhysicalMeanContinuous432.lean:48:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+'Step17Source.Occupied.Marked.actualOldNativePhysicalQuaternionAverageContinuous432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

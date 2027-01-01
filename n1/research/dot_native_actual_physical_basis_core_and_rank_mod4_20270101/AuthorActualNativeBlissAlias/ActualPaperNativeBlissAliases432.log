@@ -1,0 +1,5 @@
+'YM.CF.Pastry.hullB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Pastry.cookH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Pastry.expReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeBlissPaneAlias432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeBlissCookAlias432' depends on axioms: [propext, Classical.choice, Quot.sound]

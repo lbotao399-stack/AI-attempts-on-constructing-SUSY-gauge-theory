@@ -1,0 +1,19 @@
+main and supplemental source pins 56 2132234d97c878a75827fbc268fe8642d228f42d
+compiled ArrayFrame 0514520c8c7bddcaca7d31006d62e1ae95389c0cff4278acc259acd104eeb0dc audits 34
+compiled ArrayTilt a032e579ebf6ba9c101e1e4ac9f2daaca326bdff231d6e9cde50c5918fcf519e audits 8
+python3 -I -B localize_checks.py SHA256 95eb69527ce870a7be2ae7ac2928851312358c0285eaa20cc482ebbe94066848
+Digital frames: 17496 root/edge tests, 25272 plaquette swaps, 12122 nonzero path errors
+Periodic convolution and square tails on sides 4,6,8 passed
+Paired restrictions: 6 tied/zero and orientation cases, 12 block equations passed
+Weighted inverse trace identity and 729 dyadic array cases passed
+python3 -I -B mass_checks.py SHA256 86aa9c69c78dcf6bf3dc58c714c15aa7f4a424a476c3b037e23d78b6c9091757
+ResponseMass OK: 8 paired updates, 225 scores, 16 separated scales
+python3 -I -B tilt_checks.py SHA256 62f51b9b8e4f57b7761293d2025756e8981118dd38138689d72374ee074be20c
+A1 internal cubical cochain and Wilson force tests 12
+M4-M5 paired window checks including zero and endpoints 845
+M6-M7 cumulative allocations, with two traps 73728
+A3-A4 paired endpoint and singular graph checks 12
+M8-M10 reindexing with correlated endpoints 343
+A8 cumulative hard trace identity 1016
+A5-A7 clipped competitor sums and buffered mask tests 468
+PASS ancillary

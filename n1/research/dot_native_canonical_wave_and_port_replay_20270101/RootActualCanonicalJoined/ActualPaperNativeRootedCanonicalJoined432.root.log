@@ -1,0 +1,4 @@
+'Paper.NativeStagePrefix432.actualNativeCanonicalGauge432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NativeStagePrefix432.actualNativeRootedLaunchCanonical432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

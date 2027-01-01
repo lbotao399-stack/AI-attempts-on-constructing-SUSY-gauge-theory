@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "YM.CF.Pec.Breath": "b407dd2787f3e27ded0d09f4fba1f01e0754809a993f519147217653ca3db6bb",
+    "YM.CF.Reef.Pole": "71b1c534f31687eed2260f4cd76ed35ecf2b3ae34abd0cfa49c8abe8e3e2ecdb",
+    "YM.CF.Thera.Jolt": "f18e43e03b71b3376c02450722f4ee76788d4df25915cc00d4f35fd2c92ec440",
+    "YM.PCalc.Chart": "f1a0b2aa791434cd98f3bf179cc5642e0c8bafb2405af325b596475f41b54205"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.CF.Reef.Aqua",
+  "objectSHA256": "4922a46f29afe30cbe5b4970745d3cb9b029431baa7def3ab6a9f4d7a7cf909a",
+  "source": "YM/CF/Reef/Aqua.lean",
+  "sourceSHA256": "9f07c31329698d95a665d18b8095ee40f25e60a3c5f1bee5403d7e4963561b71"
+}

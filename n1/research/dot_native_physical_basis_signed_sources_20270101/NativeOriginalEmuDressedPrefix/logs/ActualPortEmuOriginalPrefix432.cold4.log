@@ -1,0 +1,53 @@
+ActualPortEmuOriginalPrefix432.lean:40:116: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  simp only [WithLp.ofLp_sum,
+  ̲ ̲ ̲ ̲Finset.sum_apply, ̲basis_apply,i̵t̵e̵_̵t̵r̵u̵e̵,̵ ̲WithLp.ofLp_smul, ̲Pi.smul_apply, smul_eq_mul, mul_ite, ̲mul_one,
+  ̲ ̲ ̲ ̲mul_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortEmuOriginalPrefix432.lean:43:84: warning: This simp argument is unused:
+  and_self
+
+Hint: Omit it from the simp argument list.
+  simp only [̵E̵q̵u̵i̵v̵.̵r̵e̵f̵l̵_̵a̵p̵p̵l̵y̵,̵P̵r̵o̵d̵.̵m̵k̵.̵i̵n̵j̵E̵q̵,̵ ̵a̵n̵d̵_̵s̵e̵l̵f̵,̵a̵n̵d̵_̵t̵r̵u̵e̵,̵e̵q̵_̵s̵e̵l̵f̵]̵[̲E̲q̲u̲i̲v̲.̲r̲e̲f̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲r̲o̲d̲.̲m̲k̲.̲i̲n̲j̲E̲q̲,̲ ̲a̲n̲d̲_̲t̲r̲u̲e̲,̲
+  ̲ ̲ ̲ ̲e̲q̲_̲s̲e̲l̲f̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortEmuOriginalPrefix432.lean:43:1: warning: 'change jump _ _ _ _ = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualPortEmuOriginalPrefix432.lean:47:98: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵u̵p̵p̵e̵r̵P̵,̵h̵e̵l̵i̵x̵,̵ ̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵]̵[̲u̲p̲p̲e̲r̲P̲,̲ ̲h̲e̲l̲i̲x̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortEmuOriginalPrefix432.lean:52:146: warning: This simp argument is unused:
+  basis_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵u̵b̵,̵b̵a̵s̵i̵s̵_̵a̵p̵p̵l̵y̵,̵s̵i̵g̵n̵W̵,̵h̵,̵l̵]̵[̲h̲u̲b̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲i̲g̲n̲W̲,̲ ̲h̲,̲ ̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortEmuOriginalPrefix432.lean:52:164: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵u̵b̵,̵b̵a̵s̵i̵s̵_̵a̵p̵p̵l̵y̵,̵s̵i̵g̵n̵W̵,̵h̵,̵l̵]̵[̲h̲u̲b̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲b̲a̲s̲i̲s̲_̲a̲p̲p̲l̲y̲,̲ ̲s̲i̲g̲n̲W̲,̲ ̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortEmuOriginalPrefix432.lean:52:169: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPortEmuOriginalPrefix432.lean:52:169: warning: 'simp [h, l, signW, basis_apply]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'YM.CF.Emu.tint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Emu.wing_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Emu.hinge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Emu.nac_k' depends on axioms: [propext, Classical.choice, Quot.sound]

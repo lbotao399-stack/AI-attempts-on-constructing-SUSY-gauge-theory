@@ -1,0 +1,24 @@
+src/XuGap/ActualU2APShiftPower.lean:24:60: warning: This simp argument is unused:
+  Fin.val_one'
+
+Hint: Omit it from the simp argument list.
+  simp [Fin.val_add, Fin.val_natCast,̵ ̵F̵i̵n̵.̵v̵a̵l̵_̵o̵n̵e̵'̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU2APShiftPower.lean:62:2: warning: 'change shiftFiber (identityConfig n) μ x = spinSeam x μ • (1 : FiberM)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+src/XuGap/ActualU2APShiftPower.lean:80:10: warning: This simp argument is unused:
+  smul_mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵m̵u̵l̵_̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵,̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲m̲u̲l̲_̲s̲m̲u̲l̲_̲c̲o̲m̲m̲,̲ ̲s̲m̲u̲l̲_̲s̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU2APShiftPower.lean:80:25: warning: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵m̵u̵l̵_̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵,̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲s̲m̲u̲l̲_̲m̲u̲l̲_̲a̲s̲s̲o̲c̲,̲ ̲s̲m̲u̲l̲_̲s̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

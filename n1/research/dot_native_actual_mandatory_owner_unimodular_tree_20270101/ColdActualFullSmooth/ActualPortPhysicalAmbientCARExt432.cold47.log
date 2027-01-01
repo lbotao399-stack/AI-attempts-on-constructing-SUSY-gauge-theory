@@ -1,0 +1,5 @@
+'Paper.actualPortPhysicalPreCARLocalStrength432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAmbientCARLocalRebind432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAmbientCARLocalSmooth432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAmbientCARWordRebind432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAmbientCARWordSmooth432' depends on axioms: [propext, Classical.choice, Quot.sound]

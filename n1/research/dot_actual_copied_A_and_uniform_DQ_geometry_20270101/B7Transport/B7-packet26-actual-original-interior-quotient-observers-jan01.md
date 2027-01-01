@@ -1,0 +1,6 @@
+# Actual gauge-transported original whole physical observers on common interior-tree free Haar
+Strict Lean4.32 --trust=0 EXIT0, all four named roots standard3. Common actual tree-fix section fills tree links1 and free links with corresponding coordinate. True A gauge motion equals own section lift after actual A measurable coordinate map, true magnetic P gauge motion likewise after own actual magnetic deck map. Projection to free factor pushes each original Haar to identical free Haar; exact original continuous weighted Berezin observer with actual constant physical Obs and gauge invariance integrates identically on own transported section, using true original A/P covariance. Both normalized original physical law restricted to common tree section have full integral1 for all β and 0≤m≤1 true even geometry. No raw discarded mass assumption, no equality of transported laws or smallness claim. No score.
+| Module | Source SHA256 | Object SHA256 | Log SHA256 |
+|---|---|---|---|
+| B7ActualOldOriginalAPInteriorQuotientLaw432 | c7660d9a3dbbfb0e18a25bdfb584bde2db012ccc0e9817b12cdc3e1a9eacfa39 | 882dabe9bd23aa12e966c1225431f4871edc4b7831fe7d189119e7c8875b71d8 | 85bb17ef769915d888f3b828b88892b3714a90d38a8b37a361a7d68ff58f6e2a |
+Previous actual common interior tree Haar manifest b16c84f8bdd230d08bd2f48007e3921a144ab0a68145bf9ea5aa70e9240ca5cd.

@@ -1,0 +1,1 @@
+Literal actual before-M G0 row/column weighted price (not inverse): true Rfine row6eρ and col24eρ, actual product RᵀR at same centered physical parent metric gives 144e^{2ρ}, symmetric both caps, add actual mass α=(1/L)^2 identity. B1 independently ACCEPT exact30e3ef3b/loga7d31dc5. Native strict std3, no Q0 locality or score.

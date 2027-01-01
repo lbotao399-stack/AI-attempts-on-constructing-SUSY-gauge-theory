@@ -1,0 +1,10 @@
+ActualPaperNativeRootedBranchCapPrefix432.lean:39:72: warning: Variable name `hr` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Paper.NativeStartupPrefix432.actualPaperNativeDleafShift432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NativeStartupPrefix432.actualPaperNativeEntersRect432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NativeStartupPrefix432.actualPaperNativeRootedBranchCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

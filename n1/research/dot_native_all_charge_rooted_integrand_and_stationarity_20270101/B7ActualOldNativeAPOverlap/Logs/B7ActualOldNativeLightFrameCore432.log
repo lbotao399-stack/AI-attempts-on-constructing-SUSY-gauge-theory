@@ -1,0 +1,39 @@
+src/B7ActualOldNativeLightFrameCore432.lean:82:55: warning: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵l̵i̵f̵t̵S̵p̵i̵n̵,̵s̵p̵i̵n̵,̵j̵u̵m̵p̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵r̵e̵f̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵_̵a̵p̵p̵l̵y̵,̵[̲l̲i̲f̲t̲S̲p̲i̲n̲,̲ ̲s̲p̲i̲n̲,̲ ̲j̲u̲m̲p̲_̲a̲p̲p̲l̲y̲,̲ ̲E̲q̲u̲i̲v̲.̲r̲e̲f̲l̲_̲a̲p̲p̲l̲y̲,̲ (siteEquiv N c̵u̵t̵)̵.̵i̵n̵j̵e̵c̵t̵i̵v̵e̵.̵e̵q̵_̵i̵f̵f̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]̵c̲u̲t̲)̲.̲i̲n̲j̲e̲c̲t̲i̲v̲e̲.̲e̲q̲_̲i̲f̲f̲,̲
+  ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/B7ActualOldNativeLightFrameCore432.lean:83:39: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [liftSpin, ̲spin, ̲jump_apply, ̲Equiv.refl_apply, ̲Matrix.kronecker_apply,
+      (siteEquiv N cut).injective.eq_iff,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/B7ActualOldNativeLightFrameCore432.lean:93:4: warning: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵X̵u̵G̵a̵p̵.̵A̵c̵t̵u̵a̵l̵F̵i̵n̵i̵t̵e̵S̵U̵2̵O̵v̵e̵r̵l̵a̵p̵U̵0̵1̵.̵s̵h̵i̵f̵t̵,̵Y̵M̵.̵C̵F̵.̵L̵a̵t̵.̵s̵h̵i̵f̵t̵,̵h̵o̵p̵,̵c̵o̵l̵o̵r̵,̵j̵u̵m̵p̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵Y̵M̵.̵C̵F̵.̵L̵a̵t̵.̵a̵d̵v̵a̵n̵c̵e̵,̵E̵q̵u̵i̵v̵.̵c̵o̵e̵_̵f̵n̵_̵m̵k̵]̵[̲X̲u̲G̲a̲p̲.̲A̲c̲t̲u̲a̲l̲F̲i̲n̲i̲t̲e̲S̲U̲2̲O̲v̲e̲r̲l̲a̲p̲U̲0̲1̲.̲s̲h̲i̲f̲t̲,̲ ̲Y̲M̲.̲C̲F̲.̲L̲a̲t̲.̲s̲h̲i̲f̲t̲,̲ ̲h̲o̲p̲,̲ ̲c̲o̲l̲o̲r̲,̲ ̲j̲u̲m̲p̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲,̲ ̲Y̲M̲.̲C̲F̲.̲L̲a̲t̲.̲a̲d̲v̲a̲n̲c̲e̲,̲ ̲E̲q̲u̲i̲v̲.̲c̲o̲e̲_̲f̲n̲_̲m̲k̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/B7ActualOldNativeLightFrameCore432.lean:93:27: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵X̵u̵G̵a̵p̵.̵A̵c̵t̵u̵a̵l̵F̵i̵n̵i̵t̵e̵S̵U̵2̵O̵v̵e̵r̵l̵a̵p̵U̵0̵1̵.̵s̵h̵i̵f̵t̵,̵Y̵M̵.̵C̵F̵.̵L̵a̵t̵.̵s̵h̵i̵f̵t̵,̵h̵o̵p̵,̵c̵o̵l̵o̵r̵,̵j̵u̵m̵p̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵Y̵M̵.̵C̵F̵.̵L̵a̵t̵.̵a̵d̵v̵a̵n̵c̵e̵,̵E̵q̵u̵i̵v̵.̵c̵o̵e̵_̵f̵n̵_̵m̵k̵]̵[̲X̲u̲G̲a̲p̲.̲A̲c̲t̲u̲a̲l̲F̲i̲n̲i̲t̲e̲S̲U̲2̲O̲v̲e̲r̲l̲a̲p̲U̲0̲1̲.̲s̲h̲i̲f̲t̲,̲ ̲Y̲M̲.̲C̲F̲.̲L̲a̲t̲.̲s̲h̲i̲f̲t̲,̲ ̲h̲o̲p̲,̲ ̲c̲o̲l̲o̲r̲,̲ ̲j̲u̲m̲p̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲k̲r̲o̲n̲e̲c̲k̲e̲r̲_̲a̲p̲p̲l̲y̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲,̲ ̲Y̲M̲.̲C̲F̲.̲L̲a̲t̲.̲a̲d̲v̲a̲n̲c̲e̲,̲ ̲E̲q̲u̲i̲v̲.̲c̲o̲e̲_̲f̲n̲_̲m̲k̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/B7ActualOldNativeLightFrameCore432.lean:104:68: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'B7ActualOldOriginalObsGauge.oldNativeSpinEqual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.oldNativeShiftEqual' depends on axioms: [propext, Classical.choice, Quot.sound]

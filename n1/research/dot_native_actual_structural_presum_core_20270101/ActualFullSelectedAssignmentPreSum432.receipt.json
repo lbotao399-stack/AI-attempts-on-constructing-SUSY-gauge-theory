@@ -1,0 +1,19 @@
+{
+  "directImportObjects": {
+    "OriginalActualFinitePayloadAllTargetsBound851": "fd477aca61f83b79601408136087a3bc9df8166e83efa620f2adef8450cd9042",
+    "OriginalActualFullMandatoryMagnitudeReserve851": "5092c68ce888e82767d35fe8317315c85453bf24d0e5d8cb2cb9e8566ee55efb",
+    "OriginalActualGeneratedComponentIntegrated851": "52622676b1e44398670c71f44f3b8b13ec7ce5c75cc90f018b9924bea5a9b765"
+  },
+  "exit": 0,
+  "logSHA256": "399f9a371f11f338cd74d8f2b830d473817f51488604347321fae32dcaeb8748",
+  "module": "ActualFullSelectedAssignmentPreSum432",
+  "objectSHA256": "d82fbb096de425f512376a1af75627ad4bc9dd1cf78b8d75b4220ecf2316465f",
+  "sourceProvenance": [
+    "new-draft",
+    "ActualFullSelectedAssignmentPreSum432.lean",
+    "f82e32115d2fc11a3f1b6388dce0ccdc1f70b6cace72cfd6e74889b23a12ba8e",
+    "-"
+  ],
+  "sourceSHA256": "f82e32115d2fc11a3f1b6388dce0ccdc1f70b6cace72cfd6e74889b23a12ba8e",
+  "wallSeconds": 20.25532442000258
+}

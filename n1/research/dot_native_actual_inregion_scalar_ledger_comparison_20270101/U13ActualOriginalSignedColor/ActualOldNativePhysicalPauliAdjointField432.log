@@ -1,0 +1,13 @@
+ActualOldNativePhysicalPauliAdjointField432.lean:34:68: warning: This simp argument is unused:
+  Complex.ofReal_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵i̵t̵e̵_̵m̵u̵l̵,̵m̵u̵l̵_̵i̵t̵e̵,̵e̵q̵_̵c̵o̵m̵m̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵P̵h̵y̵s̵i̵c̵a̵l̵P̵a̵u̵l̵i̵S̵i̵g̵n̵4̵3̵2̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵m̵u̵l̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵r̵e̵]̵[̲i̲t̲e̲_̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲i̲t̲e̲,̲ ̲e̲q̲_̲c̲o̲m̲m̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲P̲h̲y̲s̲i̲c̲a̲l̲P̲a̲u̲l̲i̲S̲i̲g̲n̲4̲3̲2̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲r̲e̲]̲ at h' ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativePhysicalPauliAdjInverse432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativePhysicalPauliAdjointConj432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

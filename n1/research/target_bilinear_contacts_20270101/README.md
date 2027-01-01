@@ -1,0 +1,17 @@
+# What remains of the bilinear response price at one fixed period
+
+At a fixed period, the first mass coefficient and the part of the second coefficient away from contacts can be bounded by ordinary separated tests. This leaves the **real part of one signed, local, two-insertion sum**. It is a specified sum of the original finite lattice correlations, independent of the choice of a recovering row. The theorem retains the cost of that row. It does not assert a cutoff-uniform bound on this last sum.
+
+This is a Lean 4.32 research contribution to #1639, adjoint #305, following the [forward response](../target_ward_response_20270101) and the [common underlying array](../target_reconstruction_20261230). It concerns the construction before energy selection. No change to the physical target or score is proposed.
+
+## Entry points
+
+* [Correction](TargetBilinearContacts/Correction.lean) and [Signed](TargetBilinearContacts/Signed.lean) give the exact coefficient correction under `IsCutoff` alone. The first coefficient must be retained unless separately shown to vanish. [Triangle](TargetBilinearContacts/Triangle.lean) proves the entire triangular change of coefficients up to the Pfaffian degree.
+* [Mask](TargetBilinearContacts/Mask.lean) constructs a smooth-test decomposition for every positive period $d$ and width $h$. Its near mask includes the periodic diagonal, equals one at periodic distance below $h$ and vanishes at distance at least $13h$. The complementary pairs of tests have separated supports.
+* [Literal](TargetBilinearContacts/Literal.lean) identifies the fitted reading with the same masked mass product. [Fixed](TargetBilinearContacts/Fixed.lean) bounds the error for any bounded raw array with the given bilinear blocks, eventually for **all** recovering rows. Its test list is finite and independent of the cutoff.
+* [Array](TargetBilinearContacts/Array.lean) takes the bare-array boundedness clause from `OneArray.Products`, with the same fitted matrix throughout. For $B$ covering $1$, the square root of the coarse volume and the scaled recovering row, a one-sided upper bound $B^2$ on the real local sum gives a response price at most $(3+C)B$. Conversely a response price at most $B$ bounds the absolute value of the real local sum by $(3+C)B^2$.
+* [Final](TargetBilinearContacts/Final.lean) applies the first implication to a polynomially priced, separated, weighted panel. Its conclusion is rapid decay of the **signed expectation** of the centered forward response. The geometry of that panel is independent of the geometry of the auxiliary mass tests.
+
+See [the proof and hypotheses](PROOF.md), [the import and axiom audit](CheckBilinearContacts.lean) and [reproduction instructions](RECEIPT.md). The source follows the split between the selected support computation in [the centered packet](../target_centered_susceptibility_20270101) and the coefficient positivity in [the mass packet](../target_mass_coefficients_20270101). In particular the support condition of the former is not inferred from `IsCutoff`.
+
+The bounds allow dependence on $d,h$ and on the original array. They give no control for a shrinking $h$ or a changing period. Supplying the actual row costs, local sum estimate and array bounds without circular dependence on the constructed theory remains a separate problem. A full fitted Ward identity would require further insertions and the other terms of the breaking operator.

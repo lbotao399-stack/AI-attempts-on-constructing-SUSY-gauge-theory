@@ -465,8 +465,8 @@ $r_i^{[l]}(\delta)>0$. So there $e_i^{[l]}$ is one measurable function.
 
 Put $u_i^{[l]}=-\mathcal V_i^{-1}\log r_i^{[l]}\in[0,\infty]$, and $e^-=\max(0,-e)$.
 
-**Lemma 5.** *Assume that $\int_I|e_i^{[l]}|\,\mathrm d\delta<\infty$ for all $i,l$ and for each
-choice of $e_i^{[l]}$ at the points where (13) does not determine it. Then all $u_i^{[l]}$ are
+**Lemma 5.** *Assume the integrability estimate of Lemma 6 on the set where (13)
+determines the energy, using zero elsewhere. Then all $u_i^{[l]}$ are
 finite and absolutely continuous on $I$, with $\partial_\delta u_i=4\varkappa_ie_i$ almost
 everywhere, and for $i\ge k'$, $\delta\in I$, $\delta\ge C_1$*
 $$
@@ -493,11 +493,14 @@ $$
 first at these points and then everywhere, because both sides are continuous. At the excluded points
 nothing is said on the quotients at finite $N$. They need not converge there.
 
-*Positivity.* Suppose that $r_i^{[l]}$ is not identically zero. It has finitely many zeros on $I$,
-and off these and the zeros of $D_i$ (13) gives $\partial_\delta u_i=4\varkappa_ie_i$. Since $e_i$
-is integrable, $u_i$ is bounded near each such point. So $r_i$ has no zero on $I$. For $i<k'$
-Lemmas 2 and 3 give $r_i^{[l]}\ge e^{-(A_1+M)V_0}$, so $r_i\not\equiv0$. For $i\ge k'$ it follows
-by induction from (16a), since $r^{[l+1]}_{i-k'}>0$ on $I$. Divide the logarithm of (16a) by
+*Positivity.* First exclude identically zero ratios for all $l$ by induction on $i$.
+For $i<k'$ use Lemmas 2 and 3. At a subsequent step the smaller continued ratio has
+only finitely many zeros on $I$, so (16a) and strict increase of $f$ give a point
+of positivity in $I'$. This part precedes any use of a logarithm or of integrability.
+Now (13) determines $e_i$ off a finite set at each $i,l$. By Lemma 6 the derivative
+$4\varkappa_i e_i$ of $u_i$ there is integrable. Integrating on either adjacent interval
+rules out divergence to $+\infty$ at each exceptional point, including the endpoints.
+Thus the continued $r_i$ is strictly positive throughout $I$. Divide the logarithm of (16a) by
 $\mathcal V_i=L^{4K}\mathcal V_{i-k'}$. With $\delta'=f(\delta)$ this gives
 $$
    u_i^{[l]}(\delta)=L^{-4K}u_{i-k'}^{[l+1]}(\delta')=L^{-4K}\Big(u^{[l+1]}_{i-k'}(\delta)-\int_{\delta'}^\delta4\varkappa_{i-k'}e_{i-k'}^{[l+1]}\Big) ,        \tag{18}
@@ -683,8 +686,17 @@ $\bar{\mathsf q}\bar\Lambda$, $\mathsf q\Lambda$ are $-4m/r$ and $-4\tilde m/\ba
 fluxes have mean zero by charge, parity or inversion, by the paragraph on numbers there. (b) is
 (15) of the sign note. $\square$
 
-**Corollary 2.** *$\mathcal V_i^{-1}\log(\mathcal Z_P/\mathcal Z_A)\to0$ as $i\to\infty$ after
-$N\to\infty$ along $(N_j)$, uniformly on $I'$.*
+**Corollary 2 (corrected).** *The continued $\mathcal V_i^{-1}\log r_i=-u_i$ tends
+uniformly to zero on $I'$. The pointwise cutoff limit of
+$\mathcal V_i^{-1}\log(\mathcal Z_P/\mathcal Z_A)$ equals this function off the zeros
+of $D_i$. The outer convergence of those limits is uniform on the complement of the
+countable union of the zero sets. On all of $I'$ the original log pressures converge
+strongly in every $L^p$, $1\le p<\infty$, first as $N=N_j\to\infty$ at fixed $i$
+and then to zero as $i\to\infty$.*
+
+See [common zeros §§1–4](vacuum_pressure_common_zeros.md) for the proof, a counterexample
+to interchanging division and limits even with the volume recursion, and the precise
+meaning of the derivative ratio. The selection in Theorem 1 already excludes the zeros.
 
 ## 8. What this gives and what it does not
 

@@ -1,0 +1,16 @@
+'XuGap.ActualSelectedCovarianceDerived851.actualPositiveFromFloor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedCovarianceDerived851.actualWindowErrorIdentity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedCovarianceDerived851.actualSymErrorIdentity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedCovarianceDerived851.actualSymHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSelectedCovarianceDerived851.actualCovarianceFullBounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedCovarianceDerived851.actualOriginalCovarianceDerived' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

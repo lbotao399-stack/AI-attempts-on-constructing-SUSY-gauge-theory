@@ -1,0 +1,262 @@
+{
+  "PressureWindow.FullPressure.five": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.RealInterval.finalAE": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.almost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.amount": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.area_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.area_of_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.closed_area": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.comparison": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.complete": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.covers_of_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.exact_area": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.expensive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.extend_family": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.extend_grid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.farther": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.finalAE_of_massless_averaged_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.finalAE_of_massless_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.finalAE_of_open_averaged_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.finalAE_of_open_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.fixed_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.from_band": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.from_region": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.full_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.full_of_area": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.full_of_original": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.full_of_twist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.interval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.interval_of_massless_averaged_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.interval_of_massless_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.interval_of_open_averaged_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.interval_of_open_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.late_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.on_template": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.original": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.patch_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.patch_lim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.patch_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.patch_off": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.prescribed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.price_bad": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.rescale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.result": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.strengthen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.test_of_area": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.test_of_floors": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.tilt_bad": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.to_band": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.to_final": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.twist_band": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PressureWindow.uniform_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

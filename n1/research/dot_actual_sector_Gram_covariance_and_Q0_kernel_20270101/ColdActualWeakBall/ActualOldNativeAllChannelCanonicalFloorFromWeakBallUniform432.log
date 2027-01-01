@@ -1,0 +1,8 @@
+ActualOldNativeAllChannelCanonicalFloorFromWeakBallUniform432.lean:56:10: warning: Variable name `D` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeAllChannelCanonicalFloorFromWeakBallUniform432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

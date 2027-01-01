@@ -1,0 +1,4 @@
+'B7ActualOldOriginalObsGauge.actual_plusA_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_plusP_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_plusA_obsGauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_plusP_obsGauge' depends on axioms: [propext, Classical.choice, Quot.sound]

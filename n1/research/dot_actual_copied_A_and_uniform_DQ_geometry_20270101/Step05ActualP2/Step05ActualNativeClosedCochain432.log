@@ -1,0 +1,8 @@
+Step05ActualNativeClosedCochain432.lean:38:54: warning: This simp argument is unused:
+  add_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [coord, ̲advance, ̲Nat.cast_succ, ̲add_a̵s̵s̵o̵c,̵a̵d̵d̵_̵c̵omm, ̲add_left_comm] at h0 h1 h2 h3 ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeClosedCochain432' depends on axioms: [propext, Classical.choice, Quot.sound]

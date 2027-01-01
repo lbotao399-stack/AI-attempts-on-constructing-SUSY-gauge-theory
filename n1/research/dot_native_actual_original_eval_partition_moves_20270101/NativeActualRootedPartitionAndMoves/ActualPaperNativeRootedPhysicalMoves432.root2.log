@@ -1,0 +1,13 @@
+ActualPaperNativeRootedPhysicalMoves432.lean:34:20: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h̵,̵Lattice.gauge]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPaperNativePhysicalMoveSupport432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeFlashPureGauge432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativePhysicalScalarMove432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativePhysicalForceMove432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeRootedPhysicalInc432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeRootedPhysicalDark432' depends on axioms: [propext, Classical.choice, Quot.sound]

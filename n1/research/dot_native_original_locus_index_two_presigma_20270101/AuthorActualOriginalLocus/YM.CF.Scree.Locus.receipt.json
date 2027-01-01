@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "YM.CF.Scree.Brief": "272b550d63d16c6cfeb369983a3b8ecd41d672bca5087eb8cff967c46cf53d6d"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.CF.Scree.Locus",
+  "objectSHA256": "0de059a98594b20bda70cdc6eb0ad81eb751c48e818ca11fe785cf3c8f03d582",
+  "source": "YM/CF/Scree/Locus.lean",
+  "sourceSHA256": "feb0b27e17bde499a372726fd9a295ade02dabe83d406b0937926a2e92e36c35"
+}

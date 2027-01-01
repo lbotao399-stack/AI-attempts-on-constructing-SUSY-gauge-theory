@@ -1,0 +1,23 @@
+ActualOldNativePhysicalContourJetCover432.lean:68:29: warning: This simp argument is unused:
+  norm_iteratedFDeriv_zero
+
+Hint: Omit it from the simp argument list.
+  simp [̵Q̵,̵h̵,̵n̵o̵r̵m̵_̵i̵t̵e̵r̵a̵t̵e̵d̵F̵D̵e̵r̵i̵v̵_̵z̵e̵r̵o̵,̵m̵u̵l̵_̵n̵o̵n̵n̵e̵g̵[̲Q̲,̲ ̲h̲,̲ ̲m̲u̲l̲_̲n̲o̲n̲n̲e̲g̲ (h0 z) (hJ z)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativePhysicalContourJetCover432.lean:72:22: warning: This simp argument is unused:
+  norm_iteratedFDeriv_zero
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵n̵o̵r̵m̵_̵i̵t̵e̵r̵a̵t̵e̵d̵F̵D̵e̵r̵i̵v̵_̵z̵e̵r̵o̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativePhysicalContourJetCover432.lean:91:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldNativeCutContourJetCover432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeContourLengthMoment432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

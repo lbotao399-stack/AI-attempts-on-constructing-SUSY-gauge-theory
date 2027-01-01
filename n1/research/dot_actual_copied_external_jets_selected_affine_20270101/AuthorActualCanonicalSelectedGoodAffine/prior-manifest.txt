@@ -1,0 +1,2 @@
+strict-actual-canonical-good-carry-geometry-packet SHA256SUMS 367a70ea476d15df06473a5f5db22bb3730ed948056ac8546724b259e2752afb
+strict-actual-good-affine-rows-packet original good-side A and original public donor, manifest d950da77

@@ -1,0 +1,613 @@
+{
+  "TargetLabelMotion.selected_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.finite_cluster": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.energy_cap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.observable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.product_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.Slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.Slot.fill": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.Slot.disjoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.Slot.factored": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.cutoff_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.relabel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.relabel_ok": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.slot_ok": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.Slot.map": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.Slot.fill_map": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.Slot.map_map": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.relabel_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.eventual_separation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.stages": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.stages_neBot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.ordered_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.limiting_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.reference_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.all_spectators": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.reference_panel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.profiles": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.projection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.onto": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.same_profile": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.profile_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.projected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.bare_onto": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.bare_section": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.pull": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.original": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.kernel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.untimed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.adjoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.discrete": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.respects": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.respects.mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.respects.conjugate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.upper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.upper_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.test_lorentz": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.respects.natural": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.weyl": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.unitary_weyl": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.angle_diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.angle_weyl": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.along": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.complex_line": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.twist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.transpose_shear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.independent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.transvections": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.generate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.symmetric": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.direct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.symmetric_time": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.kills": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.antisymmetric": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.faithful_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.shearTest": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.respects_of_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.test_of_labels": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.recover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.criterion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.oriented": [],
+  "TargetLabelMotion.count": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.swapped": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.ordered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.Index": [],
+  "TargetLabelMotion.expand": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.reduce": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.at_index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.outside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.direct_expansion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.exchange": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.remainder": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.matrix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.witness": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.minor_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.exact_witness": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.bare_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.table": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.select": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.detectable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.read_combination": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.can_detect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.fixed_readings": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.removeTime": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.read_equation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.unique_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.oneMatrix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.exactly": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.rank_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.nondegenerate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.raw_independent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.raw_range": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.raw_dimension": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.faithful_of_detection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.faithful_of_minor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.test_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.test_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.bare_detection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.exact_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.any_quotient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.section_independent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.atLimit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.necessary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.bare_turns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.bare_shear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.untimed_reference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.from_measurements": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.energy_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.scheduled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLabelMotion.at_stage": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

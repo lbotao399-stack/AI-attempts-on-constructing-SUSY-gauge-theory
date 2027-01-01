@@ -1,0 +1,1 @@
+Exact local C4 ordered noncomm product on common true germ a64e7e93, fixed original compact log=χ of true quaternion read c65b6247 (local inverse explicit), actual original A0 literal centered root leaf/absolute cap/physical endpoint-distance15b366c5. Native strict std3 B1 ACCEPT. No periodized full matrix action or uniform log radius inferred.

@@ -1,0 +1,7 @@
+ActualPortOriginalAuxPhysicalBasisCore432.lean:76:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Paper.actualPortAuxBlockReindex432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalChargeReindex432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalQuadraticReindex432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedNativeKernelBlock432' depends on axioms: [propext, Classical.choice, Quot.sound]

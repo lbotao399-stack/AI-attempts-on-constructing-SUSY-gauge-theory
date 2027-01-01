@@ -1,0 +1,9 @@
+ActualPortEmuDressedEvaluatedTest432.lean:21:48: warning: This simp argument is unused:
+  act_zero
+
+Hint: Omit it from the simp argument list.
+  simp [actualPortEmuDressedTestTerms432,̵a̵c̵t̵_̵z̵e̵r̵o̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortEmuDressedTestTermsBeam432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuDressedEvaluatedTestBeam432' depends on axioms: [propext, Classical.choice, Quot.sound]

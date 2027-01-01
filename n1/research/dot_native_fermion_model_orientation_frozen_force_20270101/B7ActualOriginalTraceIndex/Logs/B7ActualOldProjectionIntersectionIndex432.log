@@ -1,0 +1,16 @@
+src/B7ActualOldProjectionIntersectionIndex432.lean:31:0: warning: automatically included section variable(s) unused in theorem `B7ActualOldOriginalObsGauge.actual_rows_ker`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+src/B7ActualOldProjectionIntersectionIndex432.lean:45:0: warning: automatically included section variable(s) unused in theorem `B7ActualOldOriginalObsGauge.actual_cols_range`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'B7ActualOldOriginalObsGauge.actual_proj_trace_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_projection_intersection_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

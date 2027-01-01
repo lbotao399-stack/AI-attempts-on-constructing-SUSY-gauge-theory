@@ -1,0 +1,1 @@
+B1 ACCEPT 924f7923/ee3128cc exact original fine degree0/1 zero, degree2 P2 regression with true Wilson half-chord and E1 square; C3/C4 retained finite same x/p/color. k0–2 named queries pending final signed source; C3/C4 standard3. Actual chord analytic same true physical path and flat zero/linear min. No stationary Ward.

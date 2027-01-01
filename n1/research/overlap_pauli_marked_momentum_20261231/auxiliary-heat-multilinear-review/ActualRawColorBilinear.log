@@ -1,0 +1,8 @@
+'Step18Aux.LocalHeat.Derivative.finePolar_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.finePolar_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorPolar_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorPolar_smul_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.pauli_norm_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorPolar_entry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorPolar_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.colorArrayPolar_norm' depends on axioms: [propext, Classical.choice, Quot.sound]

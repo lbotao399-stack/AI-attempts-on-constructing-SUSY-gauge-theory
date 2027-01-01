@@ -1,0 +1,18 @@
+src/XuGap/ActualU1AdjointChordU01.lean:14:47: warning: This simp argument is unused:
+  Matrix.trace_conjTranspose
+
+Hint: Omit it from the simp argument list.
+  simp only [̵M̵a̵t̵r̵i̵x̵.̵t̵r̵a̵c̵e̵_̵s̵u̵b̵,̵M̵a̵t̵r̵i̵x̵.̵t̵r̵a̵c̵e̵_̵o̵n̵e̵,̵M̵a̵t̵r̵i̵x̵.̵t̵r̵a̵c̵e̵_̵c̵o̵n̵j̵T̵r̵a̵n̵s̵p̵o̵s̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵C̵o̵m̵p̵l̵e̵x̵.̵s̵u̵b̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵c̵o̵n̵j̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵a̵t̵C̵a̵s̵t̵_̵r̵e̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵i̵n̵]̵[̲M̲a̲t̲r̲i̲x̲.̲t̲r̲a̲c̲e̲_̲s̲u̲b̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲r̲a̲c̲e̲_̲o̲n̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲s̲u̲b̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲c̲o̲n̲j̲_̲r̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲a̲t̲C̲a̲s̲t̲_̲r̲e̲,̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲c̲a̲r̲d̲_̲f̲i̲n̲]̲ at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU1AdjointChordU01.lean:15:19: warning: This simp argument is unused:
+  Complex.conj_re
+
+Hint: Omit it from the simp argument list.
+  simp only [̵M̵a̵t̵r̵i̵x̵.̵t̵r̵a̵c̵e̵_̵s̵u̵b̵,̵M̵a̵t̵r̵i̵x̵.̵t̵r̵a̵c̵e̵_̵o̵n̵e̵,̵M̵a̵t̵r̵i̵x̵.̵t̵r̵a̵c̵e̵_̵c̵o̵n̵j̵T̵r̵a̵n̵s̵p̵o̵s̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵C̵o̵m̵p̵l̵e̵x̵.̵s̵u̵b̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵c̵o̵n̵j̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵a̵t̵C̵a̵s̵t̵_̵r̵e̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵i̵n̵]̵[̲M̲a̲t̲r̲i̲x̲.̲t̲r̲a̲c̲e̲_̲s̲u̲b̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲r̲a̲c̲e̲_̲o̲n̲e̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲r̲a̲c̲e̲_̲c̲o̲n̲j̲T̲r̲a̲n̲s̲p̲o̲s̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲s̲u̲b̲_̲r̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲a̲t̲C̲a̲s̲t̲_̲r̲e̲,̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲c̲a̲r̲d̲_̲f̲i̲n̲]̲ at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

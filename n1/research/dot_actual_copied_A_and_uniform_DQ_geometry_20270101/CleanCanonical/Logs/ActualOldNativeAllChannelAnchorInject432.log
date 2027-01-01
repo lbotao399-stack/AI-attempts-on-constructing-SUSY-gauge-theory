@@ -1,0 +1,21 @@
+ActualOldNativeAllChannelAnchorInject432.lean:34:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeToNativeSiteInjective432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeAllChannelAnchorInject432.lean:95:39: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [̵A̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵A̵l̵l̵C̵h̵a̵n̵n̵e̵l̵A̵n̵c̵h̵o̵r̵L̵a̵b̵e̵l̵4̵3̵2̵,̵A̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵A̵f̵f̵i̵n̵e̵C̵h̵a̵n̵n̵e̵l̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵p̵r̵o̵d̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵s̵u̵m̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵p̵e̵r̵m̵,̵h̵6̵]̵[̲A̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲A̲l̲l̲C̲h̲a̲n̲n̲e̲l̲A̲n̲c̲h̲o̲r̲L̲a̲b̲e̲l̲4̲3̲2̲,̲ ̲A̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲A̲f̲f̲i̲n̲e̲C̲h̲a̲n̲n̲e̲l̲4̲3̲2̲,̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲c̲a̲r̲d̲_̲p̲r̲o̲d̲,̲
+  ̲ ̲ ̲ ̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲c̲a̲r̲d̲_̲s̲u̲m̲,̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲c̲a̲r̲d̲_̲p̲e̲r̲m̲,̲ ̲h̲6̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeAllChannelAnchorInject432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAllChannelAnchorLabelCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

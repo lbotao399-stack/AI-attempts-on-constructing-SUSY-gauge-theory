@@ -1,0 +1,9 @@
+'B7ActualOldOriginalObsGauge.actual_A_law_is_original_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_law_is_original_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_AP_full_physical_likelihood_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

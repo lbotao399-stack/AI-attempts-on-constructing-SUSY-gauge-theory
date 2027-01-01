@@ -1,0 +1,13 @@
+b1-resume/ActualOldNativePhysicalLineDifference432.lean:29:59: warning: This simp argument is unused:
+  Int.natCast_succ
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵L̵i̵f̵t̵L̵i̵n̵e̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵F̵i̵n̵e̵S̵h̵i̵f̵t̵4̵3̵2̵,̵I̵n̵t̵.̵n̵a̵t̵C̵a̵s̵t̵_̵s̵u̵c̵c̵,̵a̵d̵d̵_̵a̵s̵s̵o̵c̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲L̲i̲f̲t̲L̲i̲n̲e̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲F̲i̲n̲e̲S̲h̲i̲f̲t̲4̲3̲2̲,̲ ̲a̲d̲d̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeA0LineDifference432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeTLineDifference432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

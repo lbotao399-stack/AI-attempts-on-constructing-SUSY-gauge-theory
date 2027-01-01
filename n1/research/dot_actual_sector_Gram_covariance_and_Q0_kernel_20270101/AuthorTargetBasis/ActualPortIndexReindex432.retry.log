@@ -1,0 +1,2 @@
+'Paper.actualIndexSafeReindex432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualIndexReindexPolarity432' depends on axioms: [propext, Classical.choice, Quot.sound]

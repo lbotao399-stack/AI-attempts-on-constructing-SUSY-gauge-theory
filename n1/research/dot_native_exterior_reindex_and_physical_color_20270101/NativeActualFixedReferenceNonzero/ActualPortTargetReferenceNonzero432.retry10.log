@@ -1,0 +1,11 @@
+ActualPortTargetReferenceNonzero432.lean:22:76: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵T̵a̵r̵g̵e̵t̵C̵h̵a̵r̵g̵e̵L̵i̵g̵h̵t̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵f̵o̵u̵r̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲T̲a̲r̲g̲e̲t̲C̲h̲a̲r̲g̲e̲L̲i̲g̲h̲t̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲F̲i̲n̲.̲s̲u̲m̲_̲u̲n̲i̲v̲_̲f̲o̲u̲r̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortTargetSpinChargeSkew432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetSpinChargeUnitary432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortReferenceUnitaryNonzero432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetReferenceNonzero432' depends on axioms: [propext, Classical.choice, Quot.sound]

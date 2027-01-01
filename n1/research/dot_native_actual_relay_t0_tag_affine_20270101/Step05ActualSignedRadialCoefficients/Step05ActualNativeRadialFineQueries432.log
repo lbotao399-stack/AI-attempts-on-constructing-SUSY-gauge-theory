@@ -1,0 +1,18 @@
+'Step17Source.Occupied.Marked.rawTopOriginalNativeFineZeroCoefficient432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopOriginalNativeFineLinearCoefficient432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopOriginalNativeFineQuadraticCoefficient432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeRadialSignedFineZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeRadialSignedFineLinear432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeRadialSignedFineQuadratic432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

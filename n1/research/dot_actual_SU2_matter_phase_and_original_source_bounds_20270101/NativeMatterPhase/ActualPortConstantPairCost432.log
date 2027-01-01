@@ -1,0 +1,4 @@
+'Paper.actualPortTreadZero432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortGraspCostZero432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortSongZero432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortChantConstantPair432' depends on axioms: [propext, Classical.choice, Quot.sound]

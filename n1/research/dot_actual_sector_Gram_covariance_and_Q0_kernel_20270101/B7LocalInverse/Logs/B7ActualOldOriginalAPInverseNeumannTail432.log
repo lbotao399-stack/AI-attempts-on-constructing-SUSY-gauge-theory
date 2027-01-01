@@ -1,0 +1,9 @@
+src/B7ActualOldOriginalAPInverseNeumannTail432.lean:15:48: warning: Variable name `hm` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+src/B7ActualOldOriginalAPInverseNeumannTail432.lean:24:4: warning: 'change S * (D) = 1 - Z ^ K' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'B7ActualOldOriginalObsGauge.inversePrefix_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

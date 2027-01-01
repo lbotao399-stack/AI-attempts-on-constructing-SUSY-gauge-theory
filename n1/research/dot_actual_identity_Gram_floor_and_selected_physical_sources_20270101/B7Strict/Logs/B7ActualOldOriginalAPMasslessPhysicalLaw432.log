@@ -1,0 +1,15 @@
+'B7ActualOldOriginalObsGauge.actual_A_massless_vacuum_ref_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_massless_vacuum_ref_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_pointwise_massless_nonnegative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_A_massless_physical_sameLaw_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_massless_physical_sameLaw_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

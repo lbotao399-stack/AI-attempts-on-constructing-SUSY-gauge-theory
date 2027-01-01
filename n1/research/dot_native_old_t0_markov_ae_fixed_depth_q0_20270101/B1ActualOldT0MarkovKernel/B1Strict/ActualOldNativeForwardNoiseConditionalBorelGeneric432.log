@@ -1,0 +1,6 @@
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeForwardNoiseConditionalBorel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeForwardNoiseConditionalProbability432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

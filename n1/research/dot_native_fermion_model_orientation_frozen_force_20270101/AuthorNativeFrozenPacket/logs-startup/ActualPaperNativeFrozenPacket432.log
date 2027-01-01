@@ -1,0 +1,7 @@
+'Paper.actualPaperNativeFrozenPacketLocal432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeFrozenPacketProtect432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeFrozenPacketEq432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeFrozenPacketGauge432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeFrozenPacketMove432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeFrozenPacketMeas432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeFrozenPacketAdmitted432' depends on axioms: [propext, Classical.choice, Quot.sound]

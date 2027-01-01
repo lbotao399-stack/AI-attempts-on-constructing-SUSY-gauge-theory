@@ -1,0 +1,77 @@
+ActualPortMarkedHoistCore432.lean:35:15: warning: `ContinuousLinearMap.smul_apply` has been deprecated: Use `_root_.smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `_root_.smul_apply x`).
+ActualPortMarkedHoistCore432.lean:31:15: warning: This simp argument is unused:
+  act_smul
+
+Hint: Omit it from the simp argument list.
+  simp only [̵a̵c̵t̵_̵s̵m̵u̵l̵,̵m̵a̵p̵_̵s̵m̵u̵l̵]̵[̲m̲a̲p̲_̲s̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortMarkedHoistOp432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedHoistWord432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedHoistTransfer432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedHoistCoupl432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedHoistCouplPow432' depends on axioms: [propext, Classical.choice, Quot.sound]
+ActualPortMarkedHoistCore432.lean:131:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortMarkedNativeRankSum432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortMarkedNativeRankSum432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedLambdaRankHoist432' depends on axioms: [propext, Classical.choice, Quot.sound]
+ActualPortMarkedHoistCore432.lean:187:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortIntGradePut432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortMarkedHoistCore432.lean:195:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortIntGradeTake432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortMarkedHoistCore432.lean:225:17: warning: This simp argument is unused:
+  if_pos hi
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵o̵n̵l̵y̵ ̵[̵i̵f̵_̵p̵o̵s̵ ̵h̵i̵,̵L̵i̵s̵t̵.̵f̵i̵l̵t̵e̵r̵_̵c̵o̵n̵s̵,̵h̵i̵,̵n̵o̵t̵_̵t̵r̵u̵e̵_̵e̵q̵_̵f̵a̵l̵s̵e̵,̵d̵e̵c̵i̵d̵e̵_̵f̵a̵l̵s̵e̵,̵d̵e̵c̵i̵d̵e̵_̵t̵r̵u̵e̵,̵i̵f̵_̵t̵r̵u̵e̵,̵B̵o̵o̵l̵.̵f̵a̵l̵s̵e̵_̵e̵q̵_̵t̵r̵u̵e̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵L̵i̵s̵t̵.̵l̵e̵n̵g̵t̵h̵_̵c̵o̵n̵s̵,̵I̵n̵t̵.̵n̵a̵t̵C̵a̵s̵t̵_̵s̵u̵c̵c̵]̵ ̵a̵t̵ ̵h̵ ̵⊢̵s̲i̲m̲p̲ ̲o̲n̲l̲y̲ ̲[̲L̲i̲s̲t̲.̲f̲i̲l̲t̲e̲r̲_̲c̲o̲n̲s̲,̲ ̲h̲i̲,̲ ̲n̲o̲t̲_̲t̲r̲u̲e̲_̲e̲q̲_̲f̲a̲l̲s̲e̲,̲ ̲d̲e̲c̲i̲d̲e̲_̲f̲a̲l̲s̲e̲,̲ ̲d̲e̲c̲i̲d̲e̲_̲t̲r̲u̲e̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲B̲o̲o̲l̲.̲f̲a̲l̲s̲e̲_̲e̲q̲_̲t̲r̲u̲e̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲,̲ ̲L̲i̲s̲t̲.̲l̲e̲n̲g̲t̲h̲_̲c̲o̲n̲s̲,̲ ̲I̲n̲t̲.̲n̲a̲t̲C̲a̲s̲t̲_̲s̲u̲c̲c̲]̲ ̲a̲t̲ ̲h̲ ̲⊢̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortMarkedHoistCore432.lean:227:17: warning: This simp argument is unused:
+  if_neg hi
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵o̵n̵l̵y̵ ̵[̵i̵f̵_̵n̵e̵g̵ ̵h̵i̵,̵L̵i̵s̵t̵.̵f̵i̵l̵t̵e̵r̵_̵c̵o̵n̵s̵,̵h̵i̵,̵n̵o̵t̵_̵f̵a̵l̵s̵e̵_̵e̵q̵_̵t̵r̵u̵e̵,̵d̵e̵c̵i̵d̵e̵_̵f̵a̵l̵s̵e̵,̵d̵e̵c̵i̵d̵e̵_̵t̵r̵u̵e̵,̵i̵f̵_̵t̵r̵u̵e̵,̵B̵o̵o̵l̵.̵f̵a̵l̵s̵e̵_̵e̵q̵_̵t̵r̵u̵e̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵L̵i̵s̵t̵.̵l̵e̵n̵g̵t̵h̵_̵c̵o̵n̵s̵,̵I̵n̵t̵.̵n̵a̵t̵C̵a̵s̵t̵_̵s̵u̵c̵c̵]̵ ̵a̵t̵ ̵h̵ ̵⊢̵s̲i̲m̲p̲ ̲o̲n̲l̲y̲ ̲[̲L̲i̲s̲t̲.̲f̲i̲l̲t̲e̲r̲_̲c̲o̲n̲s̲,̲ ̲h̲i̲,̲ ̲n̲o̲t̲_̲f̲a̲l̲s̲e̲_̲e̲q̲_̲t̲r̲u̲e̲,̲ ̲d̲e̲c̲i̲d̲e̲_̲f̲a̲l̲s̲e̲,̲ ̲d̲e̲c̲i̲d̲e̲_̲t̲r̲u̲e̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲B̲o̲o̲l̲.̲f̲a̲l̲s̲e̲_̲e̲q̲_̲t̲r̲u̲e̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲,̲ ̲L̲i̲s̲t̲.̲l̲e̲n̲g̲t̲h̲_̲c̲o̲n̲s̲,̲ ̲I̲n̲t̲.̲n̲a̲t̲C̲a̲s̲t̲_̲s̲u̲c̲c̲]̲ ̲a̲t̲ ̲h̲ ̲⊢̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortMarkedHoistCore432.lean:226:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualPortMarkedHoistCore432.lean:228:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualPortMarkedHoistCore432.lean:230:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortIntGradeFilled432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortIntGradePut432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortIntGradeTake432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortIntGradeFourierWord432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortIntGradeFilled432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedUpperSpectator432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedUpperHomVac432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedUpperHomSpectator432' depends on axioms: [propext, Classical.choice, Quot.sound]
+ActualPortMarkedHoistCore432.lean:347:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortNativeLowerReaderInverse432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortNativeLowerReaderInverse432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+src/B7ActualOldOriginalAPLocalPlusWick432.lean:32:42: warning: Variable name `b` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'B7ActualOldOriginalObsGauge.actual_AP_local_plus_site' depends on axioms: [propext, Classical.choice, Quot.sound]

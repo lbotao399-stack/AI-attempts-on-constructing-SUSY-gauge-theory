@@ -1,0 +1,1 @@
+Native Lean4.32 --trust=0 -j1 EXIT0 one std3 root. Literal same actual target raw doubled field and heat CFC residual R=1-D at mass zero satisfies operator norm≤1 for every raw field and real heat time, exact tanh CFC norm and native chirality norm. Pays finite Q=1+mR Neumann radius once |m|<1, no actual Q branch/skew/packed ket or fitted transfer claimed.

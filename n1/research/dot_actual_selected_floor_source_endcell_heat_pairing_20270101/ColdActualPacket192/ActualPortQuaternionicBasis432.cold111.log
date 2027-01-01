@@ -1,0 +1,2 @@
+'XuGap.ActualU2QuaternionicBasis.antiunitary_self_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualU2QuaternionicBasis.quaternionic_basis_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,20 @@
+{
+  "canonicalRun": "Jan01-1722-canonical3",
+  "directImportObjects": {
+    "Mathlib.Algebra.BigOperators.Ring.Finset": "c7e5f04a69633a14b57a58099c82285c8250b738c4cd38ac256fcae7e26c7bbb",
+    "Mathlib.Algebra.Field.Basic": "ff5f68630f14777938de324d2dbb1b162dc2f27d851d976e474cf7196e0409e0",
+    "Mathlib.Tactic.FieldSimp": "2e4e3b4384f5a4c133704ff6ccb90e7cbca90ce65ed34e2662f75a2dd7526dc9",
+    "Mathlib.Tactic.LinearCombination": "e4487ef3e033c8a8cfe8562ee7a96d2926444bd73c7f138f265b58a8d1d14c08",
+    "Mathlib.Tactic.Ring.Basic": "c484032ffd53babd7f989124e53b8346b62e04e843d2c52f701498628b70934d"
+  },
+  "exit": 0,
+  "logSHA256": "e6df6387cd941a14e6ea0c543ccc93231cbba5db884d3bb8df573bc9e4c3d075",
+  "module": "OriginalOccupiedBandBilinearPole851",
+  "objectSHA256": "a86538539b2093e2f0ac8d95c9212338934f8a3a01679ca4e307ceb37f2dc5bf",
+  "priorStrictReuse": {
+    "receiptSHA256": "80305e8b1f391d587651f14ae212055dc3b628c8e65bb03fe4440fca7f391fc6",
+    "run": "Jan01-1800-physical7"
+  },
+  "sourceSHA256": "146e8f15d8d16cd0683d7b092c1d6a9caafa0e02be7d608c09c91925a126a93c",
+  "wallSeconds": 6.35378309499356
+}

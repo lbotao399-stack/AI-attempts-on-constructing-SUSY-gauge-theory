@@ -1,0 +1,7 @@
+# Actual original A/P massless contact controlled by the first mass Pfaffian coefficient
+Native Lean4.32 trust0 standard3. Original finite affine mass extension uses true ordered slot Pf and actual charge times D+m(1-D); oriented pair derivative at 0. Each own A/P original real-mass vacuum rebind exact. At admitted singular overlap actual massless vacuum=0, positive mass norm-vac/m tends to norm first exact derivative. Continuous bare plus insertion and off-endpoint own positive-mass Wick bound yield pointwise undivided contact norm ≤ true plusBudget(a) times own first mass vacuum derivative norm. Unit overlap contact exactly zero. No endpoint division, no k2 extinction, no global uniform suppression or equality of A/P laws.
+| Module | Source SHA256 | Object SHA256 | Log SHA256 |
+|---|---|---|---|
+| B7ActualOldMassVacSlope432 | fc108e5a21bd0f0079988b9d6f89d67a62c719bcd4e7f6eb87f061f8b6a93c40 | 18a9b16f4cd36ced69dc1cdf2fdeefb2ce12908f0512339fc347cfee3276a7e1 | da66e6c3118e724031a432395fb11bac2afdfced759061d869b3528bbea520ad |
+| B7ActualOldMassVacEndpointSlope432 | 0eea27e998db16f5c5b1df55e3abc9a6f7e2653d9aedf0af2c958d3744481945 | a099ee7358fa2ce737db94f4785893941d65a3938ad18afb58d57ab4ead45b01 | 9510eb179069ea27d35c333e869f89865cb5f7f968288e20b2dca033f909ca38 |
+| B7ActualOldAPMassContactSlopeBound432 | 8858150907932cb3b4c0641600d7eded042f4f4f93ee60fdcec878da7b588fc5 | 635d2ede8aac9afd6356cf1d6edeb0e127899fe1988d32590fc542f87e50f417 | 00a89297a39fa92684f908d09d30933cd9cacf5bb8c9d14c7a45d9a85ff566b3 |

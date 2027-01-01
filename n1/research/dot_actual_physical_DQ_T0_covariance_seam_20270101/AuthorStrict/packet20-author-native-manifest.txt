@@ -1,0 +1,283 @@
+Packet20 author exact source/log receipts (Lean4.32 -j1 --trust=0). Only original raw same-law proof scope, no score claim.
+Actual canonical physical DQ co-import requires author-lane before cold2-lane/imports, preserving source bodies of six downstream gauge modules; BasedFrameGauge import rebound to ActualOldCompactGivenMinSameRaw432.
+---- ActualOldNativePhysicalInputInsertion432
+b8ab636867c3b250e3947c746b9612d1a1a56f88a5a0ab708d9dcb25f4bd3e44  ActualOldNativePhysicalInputInsertion432.lean
+68e45a3a26359ec6b4b36b9d4c0c3ef3bf07ccb4956fa09a1f7a758cf1908139  logs/ActualOldNativePhysicalInputInsertion432.lean.log
+import ActualOldCompactGivenMinSameRaw432
+import ActualOldFrameExpSmooth432
+import ActualFramePairChordSquare432
+import ActualOldFrameJacobianGauge432
+'Step17Source.Occupied.HardTwo.actualOldPhysicalPathGroupInsertion432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldPhysicalPathMatrixInsertion432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldPhysicalYInsertion432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldPhysicalJacobianInsertion432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativePhysicalInputInsertionContinuous432
+78d4292090ea232e267dc019cc82cfec5a5c7303003cfb885ecf6636caa52485  ActualOldNativePhysicalInputInsertionContinuous432.lean
+6fdde5e244f392c44629d3aab35b2a0b9ae45e8ee4fe89f10490dc5c0ac39e97  logs/ActualOldNativePhysicalInputInsertionContinuous432.lean.log
+import ActualOldNativePhysicalInputInsertion432
+'Step17Source.Occupied.HardTwo.actualOldPhysicalInsertedFieldContinuous432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldPhysicalInsertedCurveContinuous432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeRawSiteOKAlongInsertion432
+fbd980fdba84ed65a7dfa5fe50ebeb0f2e110b38555bfa855c9ac41ac702a54f  ActualOldNativeRawSiteOKAlongInsertion432.lean
+c358bfde67459eb9c7c6a4752451d633d21d57fb0f8b5f2b215dc44d62683d38  logs/ActualOldNativeRawSiteOKAlongInsertion432.lean.log
+import ActualOldNativePhysicalInputInsertionContinuous432
+import ActualOldNativeRawSameLawBorelFrameDirect432
+'Step17Source.Occupied.Marked.actualOldNativeRawSiteOKEventuallyInserted432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawAllSitesEventuallyInserted432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldRawPushWeightMean432
+e8b5cf007a66b0816401caa160caffd1726baa45c98a707acb26cb3dbfee6de1  ActualOldRawPushWeightMean432.lean
+7d92c95b38b596d7c037c284c14e18fc47b7eaac8c08aa704f5457049cc8ce45  logs/ActualOldRawPushWeightMean432.lean.log
+import ActualOldNativeRawTagWeightCore432
+import OriginalActualPredictorTrueMean851
+'Step17Source.Occupied.Marked.actualOldRawPushWeightMean432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldRawUniformOffsetWeight432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeRawDecodedConnector432
+40219ab0c5aca4be04bdf4095fc87214910e0c1c7fb517d2bdc36f968596f4b8  ActualOldNativeRawDecodedConnector432.lean
+0ab79a22dc42fa239b6b0efcced15b03b63f555c2f8d850a7e991a0164b3c1ae  logs/ActualOldNativeRawDecodedConnector432.lean.log
+import ActualOldNativeRawSelectedFrameFromBasedLogs432
+'Step17Source.Occupied.Marked.actualOldNativeRawDecodedConnectorRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldBasedFrameGauge432
+3b85cf38f1ad7e479fe5cdcc00e856411c200641dfd4f57f245fcc0a0bb7a99e  ActualOldBasedFrameGauge432.lean
+ac72cb5df7d406fcf0456848634965ef984c1121a5e16f95d6cc08a0142671a2  logs/ActualOldBasedFrameGauge432.lean.log
+import ActualOldCompactGivenMinSameRaw432
+'XuGap.ActualFrameRowMinimizer851.actualOldBasedFrameGaugeMinimum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFrameRowMinimizer851.actualOldFullProtectedConnectorGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNormalizedConnectorGauge432
+0f5296b800451d11d448a8899f72a52f13aaa6d60cd85e502822475335a8b654  ActualOldNormalizedConnectorGauge432.lean
+1bb40148b90097059d8e688e3a69fbc68708c0c20d459cf9ac85e827e35050bb  logs/ActualOldNormalizedConnectorGauge432.lean.log
+import ActualOldNativeStepJetGauge432
+import ActualOldBasedFrameGauge432
+'Step17Source.Occupied.HardTwo.actualOldNormalizedConnectorGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNormalizedConnectorMeanGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldProtectedRootedFrameGauge432
+0004afb0b812fd52a45f2c5ebde13c480a5fb5f50943469619bb1cf6666d3ebf  ActualOldProtectedRootedFrameGauge432.lean
+db71957246f9417f614aa7c0a74e6f2e9ddcc9925cf80563e795c3b795dad228  logs/ActualOldProtectedRootedFrameGauge432.lean.log
+import ActualOldFramePairMatrixGauge432
+import ActualOldFrameObjectiveGauge432
+import ActualOldNormalizedConnectorGauge432
+'Step17Source.Occupied.HardTwo.actualOldProtectedRootFrameGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldProtectedRootFrameInverseGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldProtectedConnectorMeanGauge432
+2a9e50cb168095d7266ee84b807d50b3d0376550099b565eb6bbde2ceee457d3  ActualOldProtectedConnectorMeanGauge432.lean
+5383a8e3c3c4d471bb89ec01301f697458bd28562ccb86ab4507dc09b677bc20  logs/ActualOldProtectedConnectorMeanGauge432.lean.log
+import ActualOldProtectedRootedFrameGauge432
+'Step17Source.Occupied.HardTwo.actualOldProtectedConnectorMeanGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNormalizedConnectorRightTangentGauge432
+e974547d95ae66104533cf0d6d3ad941aecfa479905e75f860c9a6be3222872b  ActualOldNormalizedConnectorRightTangentGauge432.lean
+610faa5723235b4983ebaded6bbe702d25ea2e89d1061408dbc92d753266be14  logs/ActualOldNormalizedConnectorRightTangentGauge432.lean.log
+import ActualOldNormalizedConnectorGauge432
+import Mathlib.Analysis.Calculus.Deriv.Mul
+import Mathlib.Analysis.Calculus.FDeriv.Linear
+import Mathlib.Topology.Algebra.Module.FiniteDimension
+'Step17Source.Occupied.HardTwo.actualOldNormalizedConnectorRightTangentGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldDirectProtectedGermGauge432
+76a36b26bfb88865b4ffd7f78c18e16d32c2e6ee8be40ff092f5b1cd3e65899c  ActualOldDirectProtectedGermGauge432.lean
+122c484d5d88527acee302d4949f290d651c79425d42a95a1b1384bd1f4d3271  logs/ActualOldDirectProtectedGermGauge432.lean.log
+import ActualOldProtectedConnectorMeanGauge432
+import ActualOldFrameVelocityGauge432
+import ActualOldNormalizedConnectorRightTangentGauge432
+'Step17Source.Occupied.HardTwo.actualOldDirectProtectedGermGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldDirectReferenceDQCore432
+313b174927eb7f13f2646072577de9dfd4b95e1b42b4afabb7637a5d59a8d7df  ActualOldDirectReferenceDQCore432.lean
+f3e9aa360ac58693af45bbcda102cf454966e4cb3305ee76beaa5bd6e2317602  logs/ActualOldDirectReferenceDQCore432.lean.log
+import ActualOldDirectProtectedGermGauge432
+'Step17Source.Occupied.Marked.actualOldDirectReferenceGermEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeRawPhysicalUniformMean432
+a98653b5e06fe7302aa08aa34fbdb1f3d48ca04a91b5fe33e964565bb9053b39  ActualOldNativeRawPhysicalUniformMean432.lean
+b1118a0a9295d8ee973bdfa23edb1bb0d3f872a70efba828b3738159e5e5a618  logs/ActualOldNativeRawPhysicalUniformMean432.lean.log
+import ActualOldNativeRawDecodedConnector432
+import ActualOldRawPushWeightMean432
+import ActualOldDirectReferenceDQCore432
+import ActualOldNativeRawUniformThresholdSpec432
+import ActualOldNativeRawSiteOKUniformUnique432
+'Step17Source.Occupied.Marked.actualOldNativeRawDecodedPhysicalSample432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawPhysicalMean432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawPhysicalNormalizedMean432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeRawPhysicalMeanContinuous432
+9dc218e7866374e13dd1c0350d89c95913d5661856e068a7d3a6a569fb3c331f  ActualOldNativeRawPhysicalMeanContinuous432.lean
+a55c7af78f29e5662efcf53703c7cd5818f48edf37bcf5f9d25e14a6939304ce  logs/ActualOldNativeRawPhysicalMeanContinuous432.lean.log
+import ActualOldNativeRawPhysicalUniformMean432
+import ActualOldNativePhysicalInputInsertionContinuous432
+import ActualOldNativeRawSameLawBorelBondCore432
+import ActualOldNativeRawSameLawBorelFrameDirect432
+'Step17Source.Occupied.Marked.actualOldNativePhysicalQuaternionAverageContinuous432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeRawPhysicalMeanWithZ432
+fe5273be2cf27a48dbdc4123e02885b62375eb277d9cc04389e20c086862891b  ActualOldNativeRawPhysicalMeanWithZ432.lean
+51c08d506bbcadc682989be40e0be10fdc83e489843ab35aeaecd25b2b0230fc  logs/ActualOldNativeRawPhysicalMeanWithZ432.lean.log
+import ActualOldNativeRawPhysicalMeanContinuous432
+import ActualOldNativeRawSiteOKAlongInsertion432
+'Step17Source.Occupied.Marked.actualOldNativeRawPhysicalMeanWithZ432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeProtectedMeanInsertion432
+ee5702ae57337cdd8cc111141b900930e8556219e5f5fae77afb7ec45dec76af  ActualOldNativeProtectedMeanInsertion432.lean
+d65e27aad332556347d20dc2e72f6a06f6c8f4ba04a99bbcc18b8fde14b7ef13  logs/ActualOldNativeProtectedMeanInsertion432.lean.log
+import ActualOldNativePhysicalInputInsertion432
+import ActualOldDirectReferenceDQCore432
+'Step17Source.Occupied.HardTwo.actualOldNativeProtectedConnectorMeanInsertion432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeDirectPredictorMatrixInsertion432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeRawPhysicalMeanAt432
+3acbd3610306388a5bf44fec1693f012a91e2f5acfe9ddffa0086aa2a582c4af  ActualOldNativeRawPhysicalMeanAt432.lean
+d57522dda4914fb7230550482802e943062e99eb86c12614e0421458644bdde8  logs/ActualOldNativeRawPhysicalMeanAt432.lean.log
+import ActualOldNativeRawPhysicalMeanContinuous432
+import ActualOldNativePhysicalInputInsertionContinuous432
+import ActualOldNativeRawSameLawBorelBondCore432
+import ActualOldNativeRawSameLawBorelFrameDirect432
+'Step17Source.Occupied.Marked.actualOldNativePhysicalQuaternionAverageContinuousAt432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeRawBondOKAlongInsertion432
+04479c0e04db7fa8cc4358b012aca10d378781b02bcae8842de4631364e41a32  ActualOldNativeRawBondOKAlongInsertion432.lean
+6a6ba04a78cc21168367461ac4ee45e76f2d0124697ce7bc276fd7a7d660e112  logs/ActualOldNativeRawBondOKAlongInsertion432.lean.log
+import ActualOldNativeRawPhysicalMeanWithZ432
+import ActualOldNativeRawPhysicalMeanAt432
+import ActualOldNativeRawSiteOKAlongInsertion432
+'Step17Source.Occupied.Marked.actualOldNativeRawBondOKEventuallyInserted432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeRawDecodedConnectorEndpoints432
+751f48dcb2e78b393fdfaee583b6682fded2475b5a6fd35e4589e0c3c567a8e9  ActualOldNativeRawDecodedConnectorEndpoints432.lean
+cb20333341b159edbbbb1da4f74bb08a5d63f4e2ee1fd405d9eacff3c50f3482  logs/ActualOldNativeRawDecodedConnectorEndpoints432.lean.log
+import ActualOldNativeRawDecodedConnector432
+'Step17Source.Occupied.Marked.actualOldNativeRawDecodedConnectorEndpointRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeRawPhysicalMeanEndpoints432
+36249dc0d81441e678a9657862bfc3e98e610fb9afa4507ac4725668bfae1370  ActualOldNativeRawPhysicalMeanEndpoints432.lean
+f8d05e2ef07bed04513a0ba600e87d06a35407b67801c76d828a31434d5bb4b8  logs/ActualOldNativeRawPhysicalMeanEndpoints432.lean.log
+import ActualOldNativeRawPhysicalUniformMean432
+import ActualOldNativeRawDecodedConnectorEndpoints432
+import ActualOldRawPushWeightMean432
+import ActualOldDirectReferenceDQCore432
+import ActualOldNativeRawUniformThresholdSpec432
+import ActualOldNativeRawSiteOKUniformUnique432
+'Step17Source.Occupied.Marked.actualOldNativeRawPhysicalNormalizedMeanEndpoints432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeRawPhysicalMeanWithEndpointsZ432
+104da24cab4e761fe8511ada0b4afb2cfd0b30cb95c41747e8bea6606162b440  ActualOldNativeRawPhysicalMeanWithEndpointsZ432.lean
+c7063f8ab21a3f7f653a6035f239ac1e35e4b9d3c4331899ffb7967f43fc98fd  logs/ActualOldNativeRawPhysicalMeanWithEndpointsZ432.lean.log
+import ActualOldNativeRawPhysicalMeanContinuous432
+import ActualOldNativeRawPhysicalMeanEndpoints432
+import ActualOldNativeRawSiteOKAlongInsertion432
+'Step17Source.Occupied.Marked.actualOldNativeRawPhysicalMeanWithEndpointsZ432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeRawBondOKAlongInsertionEndpoints432
+0215993a5b9d9bed4be3f695aa749e9010cde4c106213ddf41543ecbabbdf3c2  ActualOldNativeRawBondOKAlongInsertionEndpoints432.lean
+741b07effb6322bbae1c4a4820efd9769a92fc872428ecd08cafa45070e7e104  logs/ActualOldNativeRawBondOKAlongInsertionEndpoints432.lean.log
+import ActualOldNativeRawPhysicalMeanWithEndpointsZ432
+import ActualOldNativeRawPhysicalMeanAt432
+import ActualOldNativeRawSiteOKAlongInsertion432
+'Step17Source.Occupied.Marked.actualOldNativeRawBondOKEventuallyInsertedEndpoints432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeLiteralT0RawGeometry432
+3d32af1b57a5f7c09fecffe4d3ef46c144ab3dc49d92e5fbcdc706c0d8189f06  ActualOldNativeLiteralT0RawGeometry432.lean
+fd99883cea3645652446bb83f8fc5a9177a286d3072542803c452b0c2261124d  logs/ActualOldNativeLiteralT0RawGeometry432.lean.log
+import ActualOldNativeRawPhysicalMeanEndpoints432
+import ActualOldNativeLiteralT0Tags432
+'Step17Source.Occupied.Marked.actualOldNativeLiteralT0RawGeometry432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeLiteralT0PhysicalMean432
+cd9fcaa82d0591fc332ba4bc5dc101c3e7eaa118215a8f2377aa3c2f4c3c5a39  ActualOldNativeLiteralT0PhysicalMean432.lean
+ec98ddbc55eaedba918470dfd90df42a8878b78166c41b082d4f239299b7f83b  logs/ActualOldNativeLiteralT0PhysicalMean432.lean.log
+import ActualOldNativeLiteralT0RawGeometry432
+import ActualOldNativeLiteralT0Tags432
+'Step17Source.Occupied.Marked.actualOldNativeLiteralT0RawDecodeMember432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeLiteralT0PhysicalNormalizedMean432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeExistingT0RawDecode432
+24d3fd3a48086d6390402fd460b7c68a976fee75f8ce52856053a0338f47f6d1  ActualOldNativeExistingT0RawDecode432.lean
+834f14fc08a9a6e0f6d56f313f7086350ed32e08d3532be9d0aa716c0f08a7d4  logs/ActualOldNativeExistingT0RawDecode432.lean.log
+import ActualOldNativeLiteralT0PhysicalMean432
+import ActualOldNativeLiteralT0Registration432
+'Step17Source.Occupied.Marked.actualOldNativeExistingT0RawDecodeMember432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeExistingT0PhysicalMean432
+c7613d1e1e0de93842b67f073aa72bdc6809cad66fd41f13e94d890b42d7fb25  ActualOldNativeExistingT0PhysicalMean432.lean
+5a37132dc9ce6be4fd5c8bbee382e82c42c2e9b88825ede0c31984c893f99a41  logs/ActualOldNativeExistingT0PhysicalMean432.lean.log
+import ActualOldNativeExistingT0RawDecode432
+import ActualOldNativeLiteralT0Registration432
+'Step17Source.Occupied.Marked.actualOldNativeExistingT0PhysicalNormalizedMean432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeLiteralT0RawLawFixed432
+681c717c8f845796dfc0ce762db077de77f45fde3fe27cc490148f598a0c61d6  ActualOldNativeLiteralT0RawLawFixed432.lean
+685eafa1b93da43856e182d97d738ff865ca5e3296b6a70e8addccaea5b4e87e  logs/ActualOldNativeLiteralT0RawLawFixed432.lean.log
+import ActualOldNativeLiteralT0PhysicalMean432
+'Step17Source.Occupied.Marked.actualOldNativeLiteralT0RawGeometryFixed432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- U13 exact dependency ActualOldNativeLiteralCenteredT0432
+2ad292a71de18bdabc735a23dd6b2e128f2f4b4dfb525f2e7413dcdc2236e8c3  ../u13-weak-independent/ActualOldNativeLiteralCenteredT0432.lean
+3189d676d22934ebb71846dbb1491d2154e6080113efbd069a75eba16a41b971  ../u13-weak-independent/logs/ActualOldNativeLiteralCenteredT0432.log
+import ActualOldSharedProtectedSiteGeometryCoreUnified432
+import ActualOldNativePatchAllRouteLength432
+---- U13 exact dependency ActualOldNativeLiteralT0Tags432
+90fc3f178ec12cd0423ffe057346f17b14bee954691cdbedab08514796e65453  ../u13-weak-independent/ActualOldNativeLiteralT0Tags432.lean
+dbd2a4aabb93bc56b38efb5998e875ac71edc613bc942b36b2a98aec137d8862  ../u13-weak-independent/logs/ActualOldNativeLiteralT0Tags432.log
+import ActualOldNativeLiteralCenteredT0432
+import ActualOldNativeRawTagWeightCore432
+---- U13 exact dependency ActualOldNativeLiteralT0Registration432
+a36dbb0ddc4f123c1aebdadf0ae708e3bde2889225076c4ebc4a0ca11609a819  ../u13-weak-independent/ActualOldNativeLiteralT0Registration432.lean
+893919ea9c06533fb15b369378e1ecce1baf9366589e0b0144c395fd4da7e202  ../u13-weak-independent/logs/ActualOldNativeLiteralT0Registration432.log
+import ActualOldNativeLiteralCenteredT0432
+import ActualOldNativeWaveEndpointCore432

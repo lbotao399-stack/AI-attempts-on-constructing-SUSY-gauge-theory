@@ -1,0 +1,15 @@
+python3 -I -B flat_checks.py
+spin norm and characteristic polynomial, two soft quartets, diagonal expansion, radial cutoff and Laplacian passed
+N=2: 10^7 H4/(N^4 p_AP) at zero in (10347688, 10347689), detuned in (10250589, 10250590)
+N=4: 10^7 H4/(N^4 p_AP) at zero in (1267274, 1267275), detuned in (1264842, 1264843)
+N=8: 10^7 H4/(N^4 p_AP) at zero in (899290, 899291), detuned in (898024, 898025)
+python3 -I -B local_checks.py
+Max shared faces (N=2,4,6) (2, 1, 1)
+Shell majorants checked for seven even sides
+N=4 charged blocks and soft skew pairs (512, 4)
+Six-link constants and 3 block rescalings passed
+python3 -I -B tube_checks.py
+Phase-area Jacobian, five radial integrals and Wilson HS coefficient passed
+Disjoint shifted intervals and fourth-power packing passed
+Triangular corrected-face recovery, N = 2 recovered 192
+Triangular corrected-face recovery, N = 4 recovered 9216

@@ -1,0 +1,10 @@
+ActualPortAdjointColorHom432.lean:44:102: warning: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵S̵l̵o̵t̵E̵q̵u̵i̵v̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵S̵y̵m̵m̵e̵t̵r̵i̵c̵S̵q̵u̵a̵r̵e̵H̵o̵m̵4̵3̵2̵,̵Y̵M̵.̵C̵F̵.̵S̵U̵.̵m̵a̵t̵t̵e̵r̵_̵m̵a̵t̵r̵i̵x̵,̵Y̵M̵.̵C̵F̵.̵S̵U̵.̵t̵r̵i̵p̵l̵e̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵_̵a̵p̵p̵l̵y̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲S̲l̲o̲t̲E̲q̲u̲i̲v̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲S̲y̲m̲m̲e̲t̲r̲i̲c̲S̲q̲u̲a̲r̲e̲H̲o̲m̲4̲3̲2̲,̲ ̲Y̲M̲.̲C̲F̲.̲S̲U̲.̲m̲a̲t̲t̲e̲r̲_̲m̲a̲t̲r̲i̲x̲,̲
+  ̲ ̲ ̲ ̲ ̲Y̲M̲.̲C̲F̲.̲S̲U̲.̲t̲r̲i̲p̲l̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortRealColorHomLiteral432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortActualMatterReindex432' depends on axioms: [propext, Classical.choice, Quot.sound]

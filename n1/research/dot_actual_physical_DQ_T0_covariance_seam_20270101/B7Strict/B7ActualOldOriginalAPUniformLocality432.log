@@ -1,0 +1,6 @@
+src/B7ActualOldOriginalAPUniformLocality432.lean:17:55: warning: 'norm_num at hh' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'B7ActualOldOriginalObsGauge.actual_AP_uniform_local_polarity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

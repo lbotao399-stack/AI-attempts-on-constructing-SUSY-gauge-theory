@@ -1,0 +1,16 @@
+{
+  "canonicalRun": "Jan01-1722-canonical3",
+  "directImportObjects": {
+    "OriginalActualCompleteThreeListPrice948": "928e8d5fcd7be6fa14e05b29e8c5fdab4587b73a3d2cece495c510108fb1b852"
+  },
+  "exit": 0,
+  "logSHA256": "4f562e31536df4561206446c4f6875d7c68d4dd1820732665a3fd2d0f98c532d",
+  "module": "OriginalActualCompleteNeumannPath948",
+  "objectSHA256": "6113271195eb32001713c36ad67545650410273a9c63e4a03d50271d1dd6f204",
+  "priorStrictReuse": {
+    "receiptSHA256": "7ca0411e9939c43c555783498c5d9484f82574982823fc59f5473a6480b2a76a",
+    "run": "Jan01-1743-physical3"
+  },
+  "sourceSHA256": "9fabc22b5ea7a9979ed82a022b59a0eaf20df2774902b3a0e7b8987eadc55d96",
+  "wallSeconds": 6.199346487002913
+}

@@ -1,0 +1,6 @@
+# Original common admitted positive-mass A/P surface-rank determinant comparison
+Native Lean4.32 trust0 EXIT0 standard3. B1 independent ACCEPT exact b985c2cd and 93207c4c. Generic complex actual finite slot determinant norm ‖det(1+A)‖≤(1+‖A‖)^rank(A), characteristic roots bounded by spectrum norm; zero multiplicity at least geometric nullity, no diagonalizability. Then for actual A/P massive overlap contractions, own inverse ≤1/m, difference L+E with rank L≤192Rn³ and ε=512|1−m|q^R, ε/m≤1/2, factor H=P⁻¹E, T=1+H, ‖T⁻¹‖≤2, V=T⁻¹P⁻¹L, A=PT(1+V). Both determinant norms ≤ other × (1+ε/m)^dim × (1+2(2+ε)/m)^(192Rn³). Common admitted U (hence common transported section), positive common m only. Does not bound quotient normalized law, no Pf/log yet. Packet27 actual seam-rank and inverse dependency.
+| Module | Source SHA256 | Object SHA256 | Log SHA256 |
+|---|---|---|---|
+| B7ActualOldOriginalDetRankNorm432 | b985c2cd563fc73f5dd2ef69daea5efeea86191e20c5b741e4bb187a625c27cc | ec04e95c0823cc05b5eae00f5e765ced5d2beb98af61092cb7db04e42b88d5e3 | 77cbb5ad1e766e13cf5e631e0f6d54fc82ae9a313564c52471da3b4fc1950b68 |
+| B7ActualOldOriginalAPSurfaceDetBound432 | 93207c4ca85e64ef20086a64e9c1b8a016a40e2f7ea2ff0981aba0f96984797d | 75eeaaa0ec8390d33f59e5c9a8ffb582b07b1782003328dd9058677489994146 | 16f58d5bd344abdd0f9c9366332e16806101edf8d8b1f465379ce582f750e612 |

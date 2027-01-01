@@ -1,0 +1,8 @@
+Step05ActualNativeActualP2ReadWeighted432.lean:56:45: warning: Variable name `hσ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.rawTopNativeActualP2ReadWeighted432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

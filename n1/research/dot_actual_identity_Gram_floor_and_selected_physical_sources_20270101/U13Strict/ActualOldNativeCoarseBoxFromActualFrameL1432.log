@@ -1,0 +1,13 @@
+ActualOldNativeCoarseBoxFromActualFrameL1432.lean:43:53: warning: Variable name `hKf` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldNativeCoarseBoxFromActualFrameL1432.lean:43:63: warning: Variable name `hKg` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeCoarseBoxFromActualFrameL1432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

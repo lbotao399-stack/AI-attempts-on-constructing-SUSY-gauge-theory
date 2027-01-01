@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "ActualOldNativePhysicalEndpointMass432": "e1617e733712691ca62c956a17c1bfb8b6a5fb086dd6c76e8778ae5dcfd7f898",
+    "Step05ActualNativeInsertedPathUniformOrder432": "543562e457b6ced3c2a9e6d76ec36ed330a297426be4a73244e1bcfea3493a2a",
+    "Step05ActualNativeLocalProductDerivativeOrder432": "e15e3eedf7e6932ae94f6b7dc34dff23ec3dd3d6cc271df2161fe88eb1f9c5ba",
+    "Step05ActualNativeMat2StarCLM432": "9a9b3eba0bc0b5e12c85e1d3bbc9eb7f675e52530338ace20541912ac2fc4ccd",
+    "Step05ActualRawTopPhysicalFaceLieSeries432Rebound": "105ef95e64a78cd188f377b5e69fa3901a9ade7586477c8e03cc464762c60bbf"
+  },
+  "exit": 0,
+  "logSHA256": "1f5ed19b02a33d04b8010db63e4bac76e53d1fe7a9a34b2a78f50a9016753df2",
+  "module": "ActualOldNativeDescriptorGaugeJetOrder432",
+  "objectSHA256": "d5a97cce4ce442e680aa8580b61e4780af62755ba759ff87164938c5915627c3",
+  "sourceSHA256": "9683472d9a8eddbe1c424bdea9a6beb088af1ae0ca576566ea5882415469e08d",
+  "wallSeconds": 11.836462083010701
+}

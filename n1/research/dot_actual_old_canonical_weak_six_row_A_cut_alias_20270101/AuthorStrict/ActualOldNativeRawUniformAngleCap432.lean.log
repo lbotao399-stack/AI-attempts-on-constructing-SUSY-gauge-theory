@@ -1,0 +1,16 @@
+ActualOldNativeRawUniformAngleCap432.lean:49:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'Step17Source.Occupied.HardTwo.actualOldNativeMeanAngleMinUniform432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeRootedMinUniformChord432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldNativeRootedMinUniformAngle432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,6 @@
+ActualPaperComparedFiniteFamilyRate432.lean:17:17: warning: Variable name `t` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Paper.actualPaperComparedFiniteFamilyRate432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+ActualOldNativeCanonicalUsedHeldPhysicalDQGramEntryIntegrable432.lean:62:8: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+'Step17Source.Occupied.Marked.actualOldNativeCanonicalUsedHeldPhysicalDQGramEntryIntegrable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

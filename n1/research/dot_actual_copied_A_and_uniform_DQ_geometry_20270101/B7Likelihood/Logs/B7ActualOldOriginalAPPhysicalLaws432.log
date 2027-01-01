@@ -1,0 +1,5 @@
+'B7ActualOldOriginalObsGauge.actual_A_Z_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_Z_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_physical_likelihood_pointwise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

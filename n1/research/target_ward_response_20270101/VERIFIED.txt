@@ -1,0 +1,48 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-01T22:14:55+08:00
+Source base b989e63933a5e758179cbd9327619081d25d1a5a
+One-list statement tree 4fec4146cc4a385c7ce7b3372f98642fab95ab4f
+391 upstream source pins, 391 verified object files
+23 new modules, 1 import and query file, two separate output directories
+64 public theorems, 15 public definitions
+79 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 91fd1fc077d532e248b3668842d9eec997d5d02d5eaba492640456393837c217
+ced62ddf87f9928e776fa71298971d73f66c07643faa827ef6cc3753e6b1275e MODULES.sha256
+19536b9686de37e86fc877ef50efd5630aa856fc354a16bd274559f1dfef632f declarations.tsv
+ad51e7ef3d9c5c1d9c86f2e4b67b23f039ea90cefc2a1d06f43b0dd8990e99bc upstream.tsv
+03419fc05480f00fb1184391bce52ecfee94afcb92ba3b6f8ad93a277f10b915 outputs.sha256
+1bdff200af0b8f09dfd88b40bd1fc5bbfee01108630ba3fabba3c37c6595028e upstream-objects.sha256
+6fa4395802edff461059c3d8c6ce19a74edbf5c208ba78b11f4df24a3c6da299 axioms.json
+db5a19de209c537caafe8a54fad15e3e29f0ed6f3ee54e89cb84d4618a5dbe9b verify.py
+Source rebuild from empty local output, upstream reused
+ok TargetWardResponse/Self 2027-01-01T22:15:00+08:00
+ok TargetWardResponse/Column 2027-01-01T22:15:04+08:00
+ok TargetWardResponse/TwoSided 2027-01-01T22:15:07+08:00
+ok TargetWardResponse/Clifford 2027-01-01T22:15:12+08:00
+ok TargetWardResponse/Shift 2027-01-01T22:15:15+08:00
+ok TargetWardResponse/Order 2027-01-01T22:15:19+08:00
+ok TargetWardResponse/Raw 2027-01-01T22:15:24+08:00
+ok TargetWardResponse/Point 2027-01-01T22:15:28+08:00
+ok TargetWardResponse/ShiftSpin 2027-01-01T22:15:32+08:00
+ok TargetWardResponse/ShiftLaw 2027-01-01T22:15:36+08:00
+ok TargetWardResponse/ShiftBound 2027-01-01T22:15:40+08:00
+ok TargetWardResponse/Contract 2027-01-01T22:15:44+08:00
+ok TargetWardResponse/Gauge 2027-01-01T22:15:48+08:00
+ok TargetWardResponse/Defect 2027-01-01T22:15:53+08:00
+ok TargetWardResponse/GaugePrice 2027-01-01T22:15:56+08:00
+ok TargetWardResponse/Reading 2027-01-01T22:16:00+08:00
+ok TargetWardResponse/AllRows 2027-01-01T22:16:04+08:00
+ok TargetWardResponse/OneMass 2027-01-01T22:16:13+08:00
+ok TargetWardResponse/Paid 2027-01-01T22:16:17+08:00
+ok TargetWardResponse/Uniform 2027-01-01T22:16:20+08:00
+ok TargetWardResponse/Array 2027-01-01T22:16:24+08:00
+ok TargetWardResponse/Panel 2027-01-01T22:16:28+08:00
+ok TargetWardResponse/Final 2027-01-01T22:16:31+08:00
+ok CheckWardResponse 2027-01-01T22:16:35+08:00
+byte-exact
+Cold verification finished 2027-01-01T22:16:35+08:00
+Independent process, leanchecker -v --fresh CheckWardResponse
+replaying CheckWardResponse with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 20:46.80
+Maximum resident set size (kbytes): 8338032
+Exit status: 0
+Replay and integrity verification finished 2027-01-01T22:35:46+08:00

@@ -1,0 +1,4 @@
+'B7ActualOldOriginalObsGauge.strongPBad_P_density_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_A_positiveMass_discarded_probability_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,25 @@
+ActualPaperNativePhysicalHoloPrefix432.lean:54:80: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualPaperNativePhysicalHoloPrefix432.lean:61:17: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  simp only [h,̵i̵f̵_̵t̵r̵u̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.NativeStartupPrefix432.actualPaperNativeRegularLinear432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper.NativeStartupPrefix432.actualPaperNativePhysicalForceHolo432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper.NativeStartupPrefix432.actualPaperNativePhysicalStartHolo432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper.NativeStartupPrefix432.actualPaperNativePhysicalStartReal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper.NativeStartupPrefix432.actualPaperNativePhysicalStartLocusReal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

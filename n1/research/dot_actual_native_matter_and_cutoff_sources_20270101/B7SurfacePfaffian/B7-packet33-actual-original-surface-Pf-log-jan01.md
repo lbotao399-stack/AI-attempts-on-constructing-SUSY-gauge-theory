@@ -1,0 +1,6 @@
+# Original positive-mass Pfaffian log ratio with a surface-rank term
+Lean4.32 --trust=0 standard3 final actual A/P endpoints. Exact actual original binomial congruence yields Pf norm² = ||chargePf||² × determinant norm of D_m (B1 ACCEPT f985a8c8). Uses actual charge inverse and determinant under original slot reindex; no change of Pf convention, no assumption of generic Pf-square theorem. The exact packet32 determinant surface norm ratio yields |log||vacA||−log||vacP||| ≤ (dim·log(1+ε/m)+192Rn³·log(1+2(2+ε)/m))/2, ε=512|1−m|q^R, ε/m≤1/2, 0<m≤1 and actual both admitted. This is pointwise on common section, not normalized gauge law, no assertion on quotient likelihood, massless nearzero or continuum. Packet32 f056c74c checked predecessor.
+| Module | Source SHA256 | Object SHA256 | Log SHA256 |
+|---|---|---|---|
+| B7ActualOldOriginalPfVacDet432 | f985a8c830c45d20580cb842c1f234fea2eef4d68a39a6ec2a71f31ed0b8f1e3 | 52dce42e7756fd8dd8e62579bfd53226f5e1339293e079b8383eb74e3314573f | 65bc6846045e8a36b7a21ad456b3453c6b47f8d34ecd47acf51e3584c4f7a0d1 |
+| B7ActualOldOriginalAPSurfacePfLog432 | 02b4d17434eb011ba51ccf77cee9a70c11c553559e8f0ef909eaa1656dc66774 | 224351d88ba70f09cf757908069d7f58e842f6c625d596f4744de4e74aea2046 | 0a96779707e74a37465e9d99ba24b172d5ee46d19bda0ad5828abd1189d1edbe |

@@ -1,0 +1,5 @@
+'Step17Source.Occupied.Marked.fiveLiftSiteInjective432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.fiveLiftSiteAdvance432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.fiveLiftPhysicalPotentialRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

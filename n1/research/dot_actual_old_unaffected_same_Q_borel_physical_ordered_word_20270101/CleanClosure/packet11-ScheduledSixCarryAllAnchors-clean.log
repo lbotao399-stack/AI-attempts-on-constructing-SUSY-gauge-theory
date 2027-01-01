@@ -1,0 +1,12 @@
+REUSED from clean exact scheduled piecewise six-row source build 550 unchanged source modules; 9 new modules
+RECEIPT resume 550 modules
+PASS 551 ActualOldNativeInputRoughMismatch432
+PASS 552 ActualOldNativeMixedCutRowCap432
+PASS 553 ActualOldNativeRegisteredRoughMismatchContour432
+PASS 554 ActualOldNativeScheduledRoughMismatch432
+PASS 555 ActualOldNativeSelectedCutRowLiteral432
+PASS 556 ActualOldNativeStrongDefectRowPrice432
+PASS 557 ActualOldNativeRegisteredStrongDefect432
+PASS 558 ActualOldNativeScheduledRegisteredStrongDefect432
+PASS 559 ActualOldNativeScheduledRawSixCarryAllAnchors432
+PASS exact clean scheduled all-anchor physical six-row combined 559

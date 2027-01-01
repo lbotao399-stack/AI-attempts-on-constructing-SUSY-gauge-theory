@@ -1,0 +1,1 @@
+Initial independent test attempted structural SymPy matrix equality for B(a+b)=Ba+Bb, failed on unevaluated complex algebra. Replaced with entrywise exact expand-to-zero, an equality-preserving correction. No candidate Lean change or mathematical counterexample.

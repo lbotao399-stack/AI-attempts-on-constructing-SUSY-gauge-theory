@@ -1,0 +1,15 @@
+ActualOldOrdinaryVariableBandGraphParameters432.lean:40:29: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldOrdinaryVariableBandGraphParameters432.lean:47:29: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldOrdinaryVariableBandGraphParameters432.lean:40:29: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldOrdinaryVariableBandGraphParameters432.lean:47:29: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryVariableBandGraphParameters432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

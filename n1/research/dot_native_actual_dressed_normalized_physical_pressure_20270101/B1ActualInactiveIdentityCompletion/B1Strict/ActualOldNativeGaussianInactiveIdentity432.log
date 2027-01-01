@@ -1,0 +1,57 @@
+b1-resume/ActualOldNativeGaussianInactiveIdentity432.lean:11:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeSelectedGramInactive432`:
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+b1-resume/ActualOldNativeGaussianInactiveIdentity432.lean:19:46: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵f̵u̵l̵l̵S̵e̵l̵e̵c̵t̵e̵d̵G̵r̵a̵m̵,̵W̵i̵n̵d̵o̵w̵s̵.̵c̵o̵e̵f̵f̵,̵h̵x̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]̵[̲f̲u̲l̲l̲S̲e̲l̲e̲c̲t̲e̲d̲G̲r̲a̲m̲,̲ ̲W̲i̲n̲d̲o̲w̲s̲.̲c̲o̲e̲f̲f̲,̲ ̲h̲x̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+b1-resume/ActualOldNativeGaussianInactiveIdentity432.lean:20:46: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵f̵u̵l̵l̵S̵e̵l̵e̵c̵t̵e̵d̵G̵r̵a̵m̵,̵W̵i̵n̵d̵o̵w̵s̵.̵c̵o̵e̵f̵f̵,̵h̵x̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵]̵[̲f̲u̲l̲l̲S̲e̲l̲e̲c̲t̲e̲d̲G̲r̲a̲m̲,̲ ̲W̲i̲n̲d̲o̲w̲s̲.̲c̲o̲e̲f̲f̲,̲ ̲h̲x̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+b1-resume/ActualOldNativeGaussianInactiveIdentity432.lean:61:12: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+b1-resume/ActualOldNativeGaussianInactiveIdentity432.lean:68:12: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+b1-resume/ActualOldNativeGaussianInactiveIdentity432.lean:78:13: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [h1,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+b1-resume/ActualOldNativeGaussianInactiveIdentity432.lean:79:16: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵1̵,̵h̵2̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵,̵N̵e̵.̵s̵y̵m̵m̵[̲h̲1̲,̲ ̲h̲2̲,̲ ̲h̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+b1-resume/ActualOldNativeGaussianInactiveIdentity432.lean:78:31: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldNativeSelectedGramInactive432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSelectedSymCovInactive432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

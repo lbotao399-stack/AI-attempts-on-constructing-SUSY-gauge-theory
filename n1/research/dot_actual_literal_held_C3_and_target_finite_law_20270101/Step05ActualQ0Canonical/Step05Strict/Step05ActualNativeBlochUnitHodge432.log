@@ -1,0 +1,38 @@
+Step05ActualNativeBlochUnitHodge432.lean:21:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopBlochNativeCellInv432`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Step05ActualNativeBlochUnitHodge432.lean:36:22: warning: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵i̵n̵.̵v̵a̵l̵_̵a̵d̵d̵,̵F̵i̵n̵.̵v̵a̵l̵_̵o̵n̵e̵,̵←̵I̵n̵t̵.̵n̵a̵t̵C̵a̵s̵t̵_̵a̵d̵d̵,̵←̵I̵n̵t̵.̵n̵a̵t̵C̵a̵s̵t̵_̵m̵o̵d̵,̵N̵a̵t̵.̵a̵d̵d̵_̵m̵o̵d̵_̵m̵o̵d̵]̵[̲F̲i̲n̲.̲v̲a̲l̲_̲a̲d̲d̲,̲ ̲←̲ ̲I̲n̲t̲.̲n̲a̲t̲C̲a̲s̲t̲_̲a̲d̲d̲,̲ ̲←̲ ̲I̲n̲t̲.̲n̲a̲t̲C̲a̲s̲t̲_̲m̲o̲d̲,̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲m̲o̲d̲_̲m̲o̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeBlochUnitHodge432.lean:36:34: warning: This simp argument is unused:
+  ← Int.natCast_add
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵i̵n̵.̵v̵a̵l̵_̵a̵d̵d̵,̵F̵i̵n̵.̵v̵a̵l̵_̵o̵n̵e̵,̵←̵I̵n̵t̵.̵n̵a̵t̵C̵a̵s̵t̵_̵a̵d̵d̵,̵←̵I̵n̵t̵.̵n̵a̵t̵C̵a̵s̵t̵_̵m̵o̵d̵,̵N̵a̵t̵.̵a̵d̵d̵_̵m̵o̵d̵_̵m̵o̵d̵]̵[̲F̲i̲n̲.̲v̲a̲l̲_̲a̲d̲d̲,̲ ̲F̲i̲n̲.̲v̲a̲l̲_̲o̲n̲e̲,̲ ̲←̲ ̲I̲n̲t̲.̲n̲a̲t̲C̲a̲s̲t̲_̲m̲o̲d̲,̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲m̲o̲d̲_̲m̲o̲d̲]̲
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeBlochUnitHodge432.lean:36:51: warning: This simp argument is unused:
+  ← Int.natCast_mod
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵i̵n̵.̵v̵a̵l̵_̵a̵d̵d̵,̵F̵i̵n̵.̵v̵a̵l̵_̵o̵n̵e̵,̵←̵I̵n̵t̵.̵n̵a̵t̵C̵a̵s̵t̵_̵a̵d̵d̵,̵←̵I̵n̵t̵.̵n̵a̵t̵C̵a̵s̵t̵_̵m̵o̵d̵,̵N̵a̵t̵.̵a̵d̵d̵_̵m̵o̵d̵_̵m̵o̵d̵]̵[̲F̲i̲n̲.̲v̲a̲l̲_̲a̲d̲d̲,̲ ̲F̲i̲n̲.̲v̲a̲l̲_̲o̲n̲e̲,̲ ̲←̲ ̲I̲n̲t̲.̲n̲a̲t̲C̲a̲s̲t̲_̲a̲d̲d̲,̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲m̲o̲d̲_̲m̲o̲d̲]̲
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeBlochUnitHodge432.lean:43:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopBlochUnitExtend432`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.rawTopBlochUnitHodge432' depends on axioms: [propext, Classical.choice, Quot.sound]

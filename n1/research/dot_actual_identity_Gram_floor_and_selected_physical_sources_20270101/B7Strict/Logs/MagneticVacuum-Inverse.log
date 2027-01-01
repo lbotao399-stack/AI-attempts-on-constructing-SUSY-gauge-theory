@@ -1,0 +1,8 @@
+src/MagneticVacuum/Inverse.lean:54:31: warning: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  simp only [smul_mul_assoc, m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵ ̵one_mul, smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MagneticVacuum.flat_overlap_unit' depends on axioms: [propext, Classical.choice, Quot.sound]

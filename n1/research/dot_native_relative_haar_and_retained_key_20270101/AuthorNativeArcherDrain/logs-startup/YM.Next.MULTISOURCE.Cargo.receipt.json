@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "YM.Ac.Table": "917668d08182197f00476966f1f613c4502aa6657f369ead2fe8efec612bcd48",
+    "YM.Next.MULTISOURCE.Couple": "fc7fe6c2a6ba15249c4bf22c9de3d162331408f663a7bc31531dadf83752b4e1",
+    "YM.Next.MULTISOURCE.Measure": "fea1475f648ccad6c4ad1279a4cad0460e1a0ad3b91ea98155353b138436c229",
+    "YM.Next.MULTISOURCE.Monomial": "95bf392c9b01c2bf5f7b8ba64437ddee0a42eee216185fda1d1bca80385d6c5a",
+    "YM.Next.MULTISOURCE.Touch": "d71ea4626ac7474748bb29e4c78450de97f581140b9d1940da05976621b88e5b"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.Next.MULTISOURCE.Cargo",
+  "objectSHA256": "3e0066476977cb4b897329a6299f47a9c5cb1625c282a8f3014edfefa184551f",
+  "source": "YM/Next/MULTISOURCE/Cargo.lean",
+  "sourceSHA256": "2bc93a4ec46bd87f72a55255ebe9086592596d5d67da7471e4650c011e3e4fb8"
+}

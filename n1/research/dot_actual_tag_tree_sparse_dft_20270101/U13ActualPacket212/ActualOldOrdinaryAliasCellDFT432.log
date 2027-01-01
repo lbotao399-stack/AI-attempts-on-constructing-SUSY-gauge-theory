@@ -1,0 +1,21 @@
+ActualOldOrdinaryAliasCellDFT432.lean:48:11: warning: `Matrix.mul_eq_one_comm` has been deprecated: Use `mul_eq_one_comm` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_eq_one_comm` to `mul_eq_one_comm x`).
+ActualOldOrdinaryAliasCellDFT432.lean:42:29: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldOrdinaryAliasCellDFT432.lean:42:29: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldOrdinaryAliasCellDFT432.lean:91:11: warning: `Matrix.mul_eq_one_comm` has been deprecated: Use `mul_eq_one_comm` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_eq_one_comm` to `mul_eq_one_comm x`).
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryAliasPhaseExisting432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryCellDFTInverse432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinarySpinCellDFTInverse432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,3 @@
+'Paper.actualPortOriginalToPhysicalSigmaSum432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalToPhysicalSigmaSmul432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalToPhysicalSigmaMul432' depends on axioms: [propext, Classical.choice, Quot.sound]

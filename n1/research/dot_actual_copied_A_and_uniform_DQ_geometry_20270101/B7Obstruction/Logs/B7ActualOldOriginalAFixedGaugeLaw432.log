@@ -1,0 +1,13 @@
+src/B7ActualOldOriginalAFixedGaugeLaw432.lean:55:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+src/B7ActualOldOriginalAFixedGaugeLaw432.lean:55:35: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+src/B7ActualOldOriginalAFixedGaugeLaw432.lean:55:48: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'B7ActualOldOriginalObsGauge.actual_A_fixedGauge_law_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_rawGaugeMove_Haar' depends on axioms: [propext, Classical.choice, Quot.sound]

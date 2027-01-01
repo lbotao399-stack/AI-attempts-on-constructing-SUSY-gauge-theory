@@ -1,0 +1,43 @@
+ActualPortTargetHeatPhysicalCutCore432.lean:15:56: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [grading,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetHeatPhysicalCutCore432.lean:35:17: warning: This simp argument is unused:
+  Ne.symm ha
+
+Hint: Omit it from the simp argument list.
+  simp [ha,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵a̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetHeatPhysicalCutCore432.lean:36:15: warning: This simp argument is unused:
+  Ne.symm hi
+
+Hint: Omit it from the simp argument list.
+  simp [hi,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵i̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetHeatPhysicalCutCore432.lean:37:13: warning: This simp argument is unused:
+  Ne.symm hx
+
+Hint: Omit it from the simp argument list.
+  simp [hx,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵x̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetHeatPhysicalCutCore432.lean:34:46: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPortTargetHeatPhysicalCutCore432.lean:34:46: warning: 'norm_num' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualPortTargetHeatPhysicalCutCore432.lean:46:26: warning: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵p̵i̵n̵,̵j̵u̵m̵p̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵_̵a̵p̵p̵l̵y̵,̵h̵x̵,̵h̵0̵]̵[̲s̲p̲i̲n̲,̲ ̲j̲u̲m̲p̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲x̲,̲ ̲h̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortTargetPhysicalCutGradingCore432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetPhysicalCutCommuteCore432' depends on axioms: [propext, Classical.choice, Quot.sound]

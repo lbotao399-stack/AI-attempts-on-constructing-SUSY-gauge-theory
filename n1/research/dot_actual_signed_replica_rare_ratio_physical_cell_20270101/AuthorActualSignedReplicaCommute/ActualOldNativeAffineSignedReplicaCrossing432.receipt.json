@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAffineSignedCenteredOffset432": "dc1daa133fa0e23e8d6358e6849a09f10f452a56684baa15ad7b1464fa710553",
+    "ActualOldNativeAffineSignedWeakGauge432": "9f04ed66ec47f43a6a12e5db009b7c9df22f63c932419ce81f6d6c7dee1166e9",
+    "OriginalActualReplicaStraightRebound851": "ca30018fa081c6bdd4d28278f521aeefecc070b684481bd8d8490db9779e7125"
+  },
+  "exit": 0,
+  "logSHA256": "4bbf393ee9c70b08c8d151b163d23618d38ac3ee10cf06cf441a77dad01b43f8",
+  "module": "ActualOldNativeAffineSignedReplicaCrossing432",
+  "objectSHA256": "43cb74f1b4f486273cffbcadae084922a348a47b37879cd41b4ca2d9203a03f2",
+  "sourceSHA256": "e37b06a48ba47a6477a7e4e832089957753cdaf5c86ab13a8d07faf7693217c0",
+  "wallSeconds": 210.44265882000036
+}

@@ -1,0 +1,13 @@
+ActualOldNativeRawLocalTreeCardinality432.lean:52:13: warning: This simp argument is unused:
+  physicalSiteCard
+
+Hint: Omit it from the simp argument list.
+  simp [Link,̵p̵h̵y̵s̵i̵c̵a̵l̵S̵i̵t̵e̵C̵a̵r̵d̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldRawLocalTreeCardinality432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldRawLocalFreeCardinality432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

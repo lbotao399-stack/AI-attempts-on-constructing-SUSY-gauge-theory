@@ -1,0 +1,25 @@
+src/B7ActualOldOriginalAPLowSubspaceTransfer432.lean:15:0: warning: automatically included section variable(s) unused in theorem `B7ActualOldOriginalObsGauge.rawL2Norm_sub`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+src/B7ActualOldOriginalAPLowSubspaceTransfer432.lean:20:0: warning: automatically included section variable(s) unused in theorem `B7ActualOldOriginalObsGauge.rawL2Norm_op`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+src/B7ActualOldOriginalAPLowSubspaceTransfer432.lean:23:0: warning: automatically included section variable(s) unused in theorem `B7ActualOldOriginalObsGauge.rawL2Norm_nonneg`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+src/B7ActualOldOriginalAPLowSubspaceTransfer432.lean:25:0: warning: automatically included section variable(s) unused in theorem `B7ActualOldOriginalObsGauge.lowSubspace_intersect_kernel`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'B7ActualOldOriginalObsGauge.actual_AP_massive_lowSubspace' depends on axioms: [propext, Classical.choice, Quot.sound]

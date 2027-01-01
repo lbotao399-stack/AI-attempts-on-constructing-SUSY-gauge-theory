@@ -1,0 +1,21 @@
+src/B7ActualOldMassVacEndpointSlope432.lean:27:8: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵s̵l̵o̵p̵e̵_̵d̵e̵f̵_̵f̵i̵e̵l̵d̵,̵h̵z̵,̵n̵o̵r̵m̵_̵d̵i̵v̵,̵a̵b̵s̵_̵o̵f̵_̵p̵o̵s̵[̲s̲l̲o̲p̲e̲_̲d̲e̲f̲_̲f̲i̲e̲l̲d̲,̲ ̲h̲z̲,̲ ̲n̲o̲r̲m̲_̲d̲i̲v̲,̲ ̲a̲b̲s̲_̲o̲f̲_̲p̲o̲s̲ hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/B7ActualOldMassVacEndpointSlope432.lean:27:45: warning: This simp argument is unused:
+  norm_div
+
+Hint: Omit it from the simp argument list.
+  simp [Function.comp_def, ̲slope_def_field, ̲hz,n̵o̵r̵m̵_̵d̵i̵v̵,̵ ̲abs_of_pos hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'B7ActualOldOriginalObsGauge.endpoint_norm_le_mass_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_A_massless_singular_vac_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_massless_singular_vac_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

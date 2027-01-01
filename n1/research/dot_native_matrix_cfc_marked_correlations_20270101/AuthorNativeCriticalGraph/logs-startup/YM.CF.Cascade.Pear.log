@@ -1,0 +1,9 @@
+YM/CF/Cascade/Pear.lean:53:64: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+YM/CF/Cascade/Pear.lean:59:30: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+YM/CF/Cascade/Pear.lean:61:23: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

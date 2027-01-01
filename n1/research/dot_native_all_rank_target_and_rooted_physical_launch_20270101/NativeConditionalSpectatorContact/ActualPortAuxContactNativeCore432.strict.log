@@ -1,0 +1,103 @@
+ActualPortAuxContactNativeCore432.lean:16:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortAuxGenSwap432`:
+  [Fintype n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortAuxContactNativeCore432.lean:17:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortAuxGenSq432`:
+  [Fintype n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortAuxContactNativeCore432.lean:20:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortAuxDerivOne432`:
+  [Fintype n]
+  [LinearOrder n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [LinearOrder n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortAuxContactNativeCore432.lean:21:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortAuxDerivGen432`:
+  [Fintype n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortAuxContactNativeCore432.lean:30:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortAuxWordAppend432`:
+  [Fintype n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortAuxContactNativeCore432.lean:31:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortAuxWordSingle432`:
+  [Fintype n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortAuxContactNativeCore432.lean:67:64: warning: Variable name `a` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortAuxContactNativeCore432.lean:67:74: warning: Variable name `s` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortAuxContactNativeCore432.lean:79:65: warning: Variable name `a` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortAuxContactNativeCore432.lean:79:75: warning: Variable name `s` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortAuxContactNativeCore432.lean:97:70: warning: Variable name `a` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortAuxContactNativeCore432.lean:97:80: warning: Variable name `s` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortAuxContactNativeCore432.lean:157:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortAuxEvalAddNativeCore432`:
+  [LinearOrder n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortAuxContactNativeCore432.lean:161:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortAuxEvalSmulNativeCore432`:
+  [LinearOrder n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortAuxContactNativeCore432.lean:165:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortAuxEvalSumNativeCore432`:
+  [LinearOrder n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortAuxContactNativeCore432.lean:169:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortAuxEvalSubNativeCore432`:
+  [LinearOrder n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortAuxContactNativeCore432.lean:195:68: warning: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [actualPortAuxSigmaNativeCore432, ̲add_mul, ̲mul_add, ̲actualPortAuxEvalAddNativeCore432,
+      actualPortAuxPairInsideNativeCore432 C B a s hparts p q l r hq, ̲hm,
+      actualPortAuxMixedInsideNativeCore432 C B a s hparts p q l r hq,a̵d̵d̵_̵ ̲zero,̵z̵e̵r̵o̵_add, ̲add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortAuxSingleZeroNativeCore432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxPairContactNativeCore432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxSigmaPairInsideNativeCore432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'XuGap.originalCommonGaussianChange944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalCommonGaussianRatio944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalPhysicalGaussianTilt944' depends on axioms: [propext, Classical.choice, Quot.sound]

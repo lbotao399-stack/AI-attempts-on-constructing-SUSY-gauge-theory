@@ -1,0 +1,6 @@
+'B7ActualOldOriginalObsGauge.actual_AP_likelihood_exact_bulkFactor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_AP_full_physical_seamLikelihood_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

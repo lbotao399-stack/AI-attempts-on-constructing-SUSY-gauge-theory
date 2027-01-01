@@ -1,0 +1,3 @@
+'Paper.actualPortPhysicalCorrelationScaleNonzero432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetCFCDressedOriginalAnchorAverage432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetCFCDressedOriginalUnscaled432' depends on axioms: [propext, Classical.choice, Quot.sound]

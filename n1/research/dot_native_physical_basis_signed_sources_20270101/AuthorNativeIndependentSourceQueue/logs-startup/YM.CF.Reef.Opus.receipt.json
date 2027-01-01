@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "YM.CF.Laic.Hope": "9452bd779d141277512f9d5f23d52fb488fcd528c8cb0883c9e15fadf3d29947",
+    "YM.CF.Reef.Tes": "6b753109577488908999342562411673845013918ad7bf9ad8068679a38664a9"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.CF.Reef.Opus",
+  "objectSHA256": "1b56ce9a4ac7e86f46cb23c47e9a852f1e05dd236c940d1fc7a4a127bfacae72",
+  "source": "YM/CF/Reef/Opus.lean",
+  "sourceSHA256": "51b5dbc8a09b407bd479454bd594655c643ea17d0ff068faf200b26c6cc1c74f"
+}

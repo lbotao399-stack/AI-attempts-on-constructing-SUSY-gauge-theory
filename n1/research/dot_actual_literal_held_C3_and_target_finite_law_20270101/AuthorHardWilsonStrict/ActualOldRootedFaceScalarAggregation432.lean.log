@@ -1,0 +1,2 @@
+'ActualOldRootedFaceScalarAggregation.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualOldRootedFaceScalarAggregation.root_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

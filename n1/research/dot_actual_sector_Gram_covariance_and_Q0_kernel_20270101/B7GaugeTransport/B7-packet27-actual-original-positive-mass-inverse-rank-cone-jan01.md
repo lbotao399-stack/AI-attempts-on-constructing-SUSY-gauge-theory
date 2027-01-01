@@ -1,0 +1,7 @@
+# Actual original positive-mass inverse overlap rank/norm transport and finite cone
+Strict Lean4.32 --trust=0 EXIT0, named roots standard3. On true actual admitted finite geometry, 0<m≤1, massive inverse exists and norm≤1/m via actual original overlap complement contraction and finite exact resolvent equation. Existing true A/P massive low-rank+small norm decomposition inserted between exact own inverses; inverse difference rank≤192 R n³ plus norm≤512|1−m|q^R/m². Actual nonwrap SafeCone propagates through literal original WilsonH, finite polynomial approximation, chir site diagonal and arbitrary powers of finite overlap complement approximation; A/P approximant powers coincide at interior cone depth2Rk. On transported interior section this applies directly to common admitted true physical fields, no comparison of their measures or massless inverse claim. No score.
+| Module | Source SHA256 | Object SHA256 | Log SHA256 |
+|---|---|---|---|
+| B7ActualOldOriginalAPMassiveInverseTransport432 | 4685f336a02cba903b6be8fc3bcec038accc4c36b0315bee3b9d7b933a460755 | 5def39402edb35dd32aa26de953cbbf3eb83faa206877926c79ccbcc746dd76e | 28ec905096ef2e65cbba30a18102593dbc1942ae7b5834e2c427972a61170943 |
+| B7ActualOldOriginalAPInverseLocalCone432 | 41761235dd7d336a401ad92c5637bbe38e0116e3182f98e07511ba3ffbdd5b79 | 5f67d0fb56f636bfb92be29bacc8cbf9af5f578048f3372bc8b08563fd01644f | c3cf6df053381f16e362774059bf443f3deaafccd50a652c505b29fe26fc3f5e |
+Prior actual common interior residual theorem manifest2b03d4cfa80b67efc555c8259d13c10987b3c86749aeba2be762690f0fc81588.

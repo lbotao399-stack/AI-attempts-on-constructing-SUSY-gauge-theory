@@ -1,0 +1,6 @@
+ActualPaperHardCutoffBoundaryLight432.lean:11:2: warning: Try `simp at h1` instead of `simpa using h1`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Paper.actualPaperStepNonzero432' depends on axioms: [propext, Quot.sound]
+'Paper.actualPaperFaceChordBoundaryNull432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperHardCutoffStrictAE432' depends on axioms: [propext, Classical.choice, Quot.sound]

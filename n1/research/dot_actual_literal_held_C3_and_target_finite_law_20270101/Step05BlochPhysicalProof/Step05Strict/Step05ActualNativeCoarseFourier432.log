@@ -1,0 +1,12 @@
+Step05ActualNativeCoarseFourier432.lean:72:24: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  simp [neg_add_eq_zero,̵e̵q̵_̵c̵o̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopCoarseDFTParsevalComplex432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopCoarseDFTShift432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopCoarseDFTIDFT432' depends on axioms: [propext, Classical.choice, Quot.sound]

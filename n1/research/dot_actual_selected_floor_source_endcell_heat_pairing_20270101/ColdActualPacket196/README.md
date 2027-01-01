@@ -1,0 +1,1 @@
+Strict native packed quadratic phase: actual original negative Xᵀ C X/2 in the negative pair convention −J is carried by the single shared i-unitary quantization to +Xᵀ C X/2 in positive J. Exact ordered factors, same C, no per-word phase. One standard3 root. Physical actual native charge rebind and thermal read separate.

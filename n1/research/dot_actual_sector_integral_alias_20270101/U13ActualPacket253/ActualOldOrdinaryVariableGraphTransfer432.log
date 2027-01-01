@@ -1,0 +1,12 @@
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryPaperGraphXSum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryPaperGraphYSum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryVariableAliasTSquared432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryVariableGraphTransfer432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

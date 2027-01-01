@@ -1,0 +1,70 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T05:26:26+08:00
+Input commit 6c4af020f003a65e4c7df0654a0dcf7b95804834
+Formal assembly 42f7a7c53f36b457914ee117de7a1a465633b998
+1260 upstream sources and verified object files, all direct dependency lists checked
+45 new modules, 1 import and query file, two separate output directories
+227 theorems, 86 definitions, 10 abbreviations and 3 structures
+326 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 58855b59fe38b0abd7f21e99bfd69b5d48614f1752ceb7223e7b35fcf4289c89
+dc37ff21b1dd07f4337a14db4738c135e316e81bca1ad11eed925ded8f893992 MODULES.sha256
+734833642d90fcec84355f0701ce33a4d563039858094cd4400b9ad6f89ef4a4 declarations.tsv
+1cefd500567dac68bb303a9e36d0203f620fd9565102f53ea8afe29a46fa441a upstream.tsv
+f385679e2cbe7da4fe2a8ec286b413fd197194bfe91581ceff8e003324dadfc6 outputs.sha256
+98981c2a3eed3932587c37db172d64f61fb5d57aeab4c617efb6fcdc88e55810 upstream-objects.sha256
+91f92691dc6876dbf786f69e96671ff693a58219141cf8d2d0ddda176064080e axioms.json
+91f08b6c664e7158bac058a633ef564905613404afd8e531714cc1b3514ee8b8 verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetBareDifferences/Section 2027-01-02T05:26:31+08:00
+ok TargetBareDifferences/Insertion 2027-01-02T05:26:35+08:00
+ok TargetBareDifferences/Regularity 2027-01-02T05:26:39+08:00
+ok TargetBareDifferences/Order 2027-01-02T05:26:45+08:00
+ok TargetBareDifferences/Linearity 2027-01-02T05:26:49+08:00
+ok TargetBareDifferences/TestAction 2027-01-02T05:26:53+08:00
+ok TargetBareDifferences/Identities 2027-01-02T05:26:57+08:00
+ok TargetBareDifferences/Equations 2027-01-02T05:27:01+08:00
+ok TargetBareDifferences/Independence 2027-01-02T05:27:04+08:00
+ok TargetBareDifferences/Eliminate 2027-01-02T05:27:08+08:00
+ok TargetBareDifferences/Readings 2027-01-02T05:27:13+08:00
+ok TargetBareDifferences/Address 2027-01-02T05:27:16+08:00
+ok TargetBareDifferences/Frame 2027-01-02T05:27:20+08:00
+ok TargetBareDifferences/Edges 2027-01-02T05:27:23+08:00
+ok TargetBareDifferences/Dilate 2027-01-02T05:27:27+08:00
+ok TargetBareDifferences/Wiring 2027-01-02T05:27:31+08:00
+ok TargetBareDifferences/Pullback 2027-01-02T05:27:34+08:00
+ok TargetBareDifferences/Depth 2027-01-02T05:27:37+08:00
+ok TargetBareDifferences/Substitution 2027-01-02T05:27:41+08:00
+ok TargetBareDifferences/Deep 2027-01-02T05:27:44+08:00
+ok TargetBareDifferences/Slide 2027-01-02T05:27:48+08:00
+ok TargetBareDifferences/Seams 2027-01-02T05:27:52+08:00
+ok TargetBareDifferences/Components 2027-01-02T05:27:55+08:00
+ok TargetBareDifferences/Colours 2027-01-02T05:27:59+08:00
+ok TargetBareDifferences/Paint 2027-01-02T05:28:03+08:00
+ok TargetBareDifferences/Assemble 2027-01-02T05:28:07+08:00
+ok TargetBareDifferences/Difference 2027-01-02T05:28:11+08:00
+ok TargetBareDifferences/Central 2027-01-02T05:28:15+08:00
+ok TargetBareDifferences/Splice 2027-01-02T05:28:19+08:00
+ok TargetBareDifferences/Relate 2027-01-02T05:28:22+08:00
+ok TargetBareDifferences/Natural 2027-01-02T05:28:25+08:00
+ok TargetBareDifferences/Preserve 2027-01-02T05:28:29+08:00
+ok TargetBareDifferences/Directions 2027-01-02T05:28:32+08:00
+ok TargetBareDifferences/Vectors 2027-01-02T05:28:36+08:00
+ok TargetBareDifferences/Symmetries 2027-01-02T05:28:39+08:00
+ok TargetBareDifferences/Equivariance 2027-01-02T05:28:43+08:00
+ok TargetBareDifferences/Columns 2027-01-02T05:28:46+08:00
+ok TargetBareDifferences/AllScales 2027-01-02T05:28:49+08:00
+ok TargetBareDifferences/Lattice 2027-01-02T05:28:52+08:00
+ok TargetBareDifferences/Common 2027-01-02T05:28:55+08:00
+ok TargetBareDifferences/Family 2027-01-02T05:28:59+08:00
+ok TargetBareDifferences/Energy 2027-01-02T05:29:03+08:00
+ok TargetBareDifferences/Selection 2027-01-02T05:29:07+08:00
+ok TargetBareDifferences/Array 2027-01-02T05:29:10+08:00
+ok TargetBareDifferences/Root 2027-01-02T05:29:13+08:00
+ok CheckBareDifferences 2027-01-02T05:29:16+08:00
+byte-exact
+Cold verification finished 2027-01-02T05:29:18+08:00
+Independent process, leanchecker -v --fresh CheckBareDifferences
+replaying CheckBareDifferences with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 22:36.02
+Maximum resident set size (kbytes): 8895588
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T05:47:03+08:00

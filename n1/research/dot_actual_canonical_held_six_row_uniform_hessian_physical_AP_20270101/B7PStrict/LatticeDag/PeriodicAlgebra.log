@@ -1,0 +1,35 @@
+src/LatticeDag/PeriodicAlgebra.lean:43:6: warning: This simp argument is unused:
+  Matrix.kronecker
+
+Hint: Omit it from the simp argument list.
+  simp [Magnetic.shift, blockShift, advancePerm, fiber, fiberColor, adMatrix, M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵,̵ ̵Matrix.kroneckerMap,
+  ̲  ̲ ̲ ̲ ̲ ̲Matrix.one_apply, h1, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/LatticeDag/PeriodicAlgebra.lean:75:37: warning: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  simp [traceReal, Matrix.trace, M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵ ̵Fin.sum_univ_two, Matrix.vecMul, dotProduct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/LatticeDag/PeriodicAlgebra.lean:80:37: warning: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  simp [traceReal, Matrix.trace, M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵ ̵Fin.sum_univ_two, Matrix.vecMul, dotProduct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/LatticeDag/PeriodicAlgebra.lean:384:69: warning: `SchwartzMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+src/LatticeDag/PeriodicAlgebra.lean:384:92: warning: `SchwartzMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+src/LatticeDag/PeriodicAlgebra.lean:393:75: warning: This simp argument is unused:
+  map_add
+
+Hint: Omit it from the simp argument list.
+  simp only [Pi.add_apply, Pi.sub_apply, Pi.smul_apply, smul_sub, map_mul, m̵a̵p̵_̵a̵d̵d̵,̵ ̵← Algebra.smul_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

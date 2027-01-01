@@ -1,0 +1,3 @@
+PASS independent exact Gaussian/Gram/ordered differentiation checks: {'gaussian_linearity': 200, 'gaussian_commutation': 100, 'gaussian_path_slope': 160, 'slot_sum': 20, 'ordered_word': 7, 'tensor_Leibniz': 45, 'gram_linearity': 20, 'gram_norm': 10, 'boundary_arithmetic': 10}
+PASS 10 mutants: translation_plus_direction_sign, only_first_slot_derivative, wrong_spatial_minus_i, wrong_energy_negative_sign, drop_repeated_derivative, ignore_mixed_direction, drop_tensor_second_term, wrong_scalar_conjugation, wrong_first_slot_scalar, omit_cross_gram
+Analytic scope guards: weak rows not strong norm; dense derivative-stable smooth subspace need not be graph-core. All tests factored Gaussian or finite algebra, not physical source proof.

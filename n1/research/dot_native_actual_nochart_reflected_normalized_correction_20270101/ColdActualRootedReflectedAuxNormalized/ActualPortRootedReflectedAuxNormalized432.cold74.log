@@ -1,0 +1,46 @@
+ActualPortRootedReflectedAuxNormalized432.lean:17:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortEmuDressedOriginalEmptyTest432`:
+  [LinearOrder (Tx (CSide m B) (Fin 3))]
+  [LinearOrder (Tx (CSide m B) (Fin 3) ⊕ Tx (CSide m B) (Fin 3))]
+  [LinearOrder (Single (CSide m B) ⊕ Single (CSide m B))]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder
+  (Tx (CSide m B)
+    (Fin
+      3))] [LinearOrder
+  (Tx (CSide m B) (Fin 3) ⊕
+    Tx (CSide m B) (Fin 3))] [LinearOrder (Single (CSide m B) ⊕ Single (CSide m B))] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortRootedReflectedAuxNormalized432.lean:35:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortOriginalNumeratorOne432`:
+  [LinearOrder (Tx (CSide m B) (Fin 3))]
+  [LinearOrder (Tx (CSide m B) (Fin 3) ⊕ Tx (CSide m B) (Fin 3))]
+  [LinearOrder (Single (CSide m B) ⊕ Single (CSide m B))]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder
+  (Tx (CSide m B)
+    (Fin
+      3))] [LinearOrder
+  (Tx (CSide m B) (Fin 3) ⊕
+    Tx (CSide m B) (Fin 3))] [LinearOrder (Single (CSide m B) ⊕ Single (CSide m B))] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortRootedReflectedAuxNormalized432.lean:37:64: warning: This simp argument is unused:
+  act_one
+
+Hint: Omit it from the simp argument list.
+  simp [YM.CF.Fixed.numerator, ̲YM.CF.Fixed.functional, ̲partitionZ,̵a̵c̵t̵_̵o̵n̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortRootedReflectedAuxNormalized432.lean:39:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortOriginalFixedMarkedReferenceNonzero432`:
+  [LinearOrder (Tx (CSide m B) (Fin 3))]
+  [LinearOrder (Tx (CSide m B) (Fin 3) ⊕ Tx (CSide m B) (Fin 3))]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder
+  (Tx (CSide m B) (Fin 3))] [LinearOrder (Tx (CSide m B) (Fin 3) ⊕ Tx (CSide m B) (Fin 3))] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortEmuDressedOriginalEmptyTest432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalReflectedEmptyPair432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalNumeratorOne432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalFixedMarkedReferenceNonzero432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortRootedReflectedAuxNormalized432' depends on axioms: [propext, Classical.choice, Quot.sound]

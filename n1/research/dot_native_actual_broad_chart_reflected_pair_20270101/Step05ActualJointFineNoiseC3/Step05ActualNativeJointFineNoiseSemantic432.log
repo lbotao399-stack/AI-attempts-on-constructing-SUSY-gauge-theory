@@ -1,0 +1,17 @@
+Step05ActualNativeJointFineNoiseSemantic432.lean:100:106: warning: This simp argument is unused:
+  Prod.smul_fst
+
+Hint: Omit it from the simp argument list.
+  simp [rawTopNativeJointFineExtractCLM432, ̲rawTopNativeJointFineExtractLM432,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲rawTopNativeJointStrike432, ̲Pr̵o̵d̵.̵s̵m̵u̵l̵_̵f̵s̵t̵,̵P̵i.smul_apply, ̲smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeJointFineNoiseActionSmooth432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeJointFineNoiseActionRadial432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeJointFineNoiseTaylorSplit432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,23 @@
+Step05ActualNativeRawRootedFlat432.lean:52:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeRawFlatSiteOK432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Step05ActualNativeRawRootedFlat432.lean:70:55: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [rawPair432, ̲rawTopSignedTransportFlat432,o̵n̵e̵_̵ ̲mul,̵m̵u̵l̵_one, ̲inv_one, ̲hz,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲zero_pow (by decide ̲: ̲2 ̲≠ ̲0), ̲mul_zero, ̲Finset.sum_const_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopSignedTransportFlat432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawFlatSiteOK432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawRootedFlat432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

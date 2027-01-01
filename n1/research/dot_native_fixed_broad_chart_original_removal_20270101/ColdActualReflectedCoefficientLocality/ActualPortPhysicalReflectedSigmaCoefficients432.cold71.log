@@ -1,0 +1,24 @@
+ActualPortPhysicalReflectedSigmaCoefficients432.lean:44:12: warning: This simp argument is unused:
+  hzp
+
+Hint: Omit it from the simp argument list.
+  simp [h̵z̵p̵,̵Ne.symm hzp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortPhysicalReflectedSigmaCoefficients432.lean:60:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortPhysicalReflectedGenCoeffLocal432`:
+  [LinearOrder (Tx (CSide m B) (Fin 3))]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Tx (CSide m B) (Fin 3))] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortPhysicalReflectedSigmaCoefficients432.lean:73:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortPhysicalReflectedSigmaGenPhysical432`:
+  [LinearOrder (Single (CSide m B) ⊕ Single (CSide m B))]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Single (CSide m B) ⊕ Single (CSide m B))] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortOriginalSigmaInverseCoeffLocal432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalSigmaInverseGen432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalReflectedGenCoeffLocal432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalReflectedSigmaGenPhysical432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalReflectedSigmaGenLocalPhysical432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+# B1 packet82: actual native fixed relative Pauli product integral
+Strict Lean4.32 trust0 EXIT0, named actual product integral standard3. Independent B7 acceptance a21f75cf/loga58c75de relayed root. Same finite roster and fixed q, normalized original SU2 product Haar restricted all positive relative hemispheres, true previous product chart pushforward, actual frame exp(q relative) reconstruction a.e., arbitrary strongly measurable Bochner F. Equality of totalized integrals, no independence of interacting law and no U-dependent q asserted. No score.

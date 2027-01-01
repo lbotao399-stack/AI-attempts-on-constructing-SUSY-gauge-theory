@@ -1,0 +1,6 @@
+# Exact actual original A/P massless trace-index and chiral kernel dimension identity
+Native Lean 4.32 trust0 standard3. The generic rank identity is B1 independently accepted exact165e5a17; actual old roots ab553238 independently B1 ACCEPT. For finite Hermitian projections P,T, rectangular row/column adjoint rank and rank-nullity show dim(range P ∩ range T)−dim(ker P ∩ ker T)=rank P+rank T−dim. Idempotent trace=rank. For true original overlap, Q=−polarity and Γ=chir are Hermitian involutions under each respective original gauge admission; D=(1−ΓQ)/2 and original charge is invertible. Therefore original Majorana ± chiral kernel are exactly those two intersections and tr Γ(1−D) equals their signed dimension. No mod4 index supplied, no A/P measure transfer or author doubled-law assumption.
+| Module | Source SHA256 | Object SHA256 | Log SHA256 |
+|---|---|---|---|
+| B7ActualOldProjectionIntersectionIndex432 | 165e5a17e584843bdad7836b891539723a08da7669d40332c33721cc620c56ad | fbc6f79054cd8f0b0abd5291d5065ee68a61caaf57f5fac8970d5c654d6d1fd2 | c0bd175e0a01e578ce9225a4af683c0162288f4b2e31537e27abd2177ce210a3 |
+| B7ActualOldOriginalTraceIndex432 | ab5532383de25d7e59aafa6ab896be8253d2f3f9a88e426e483403b80f1e950d | ddb22939737ca8c7617832fee294996db4ed816d04c76810584451df61fbab51 | adb8e9c46cd33165a4cf4b13a2cd0eebd6ebb56ee30dfc76f0a9b1ae61095f67 |

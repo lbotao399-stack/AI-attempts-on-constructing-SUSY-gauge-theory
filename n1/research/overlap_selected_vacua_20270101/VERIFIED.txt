@@ -1,0 +1,96 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 41 TrialShift source and object pairs
+PASS 32 VacuumShare source and object pairs
+PASS 36 PressureRatio source and object pairs
+PASS 45 SparseRunning source and object pairs
+PASS 42 ChargedWave source and object pairs
+PASS 25 MassScalar source and object pairs
+PASS 23 TraceSpin source and object pairs
+PASS 32 AxialCurrent source and object pairs
+PASS 42 ChiralAlignment source and object pairs
+PASS 55 FrameRotations source and object pairs
+PASS 17 LatticeSymm source and object pairs
+PASS 133 original fit and local reset modules
+PASS 55 LatticeCharacter source and object pairs
+PASS 465 finite sources and objects
+PASS 52 OrderedIndex source and object pairs
+PASS 16 IndexTransport source and object pairs
+PASS 19 WilsonCompare source and object pairs
+PASS 19 SplitIndex source and object pairs
+PASS 11 AffineLinks source and object pairs
+PASS 15 IndexFour source and object pairs
+PASS 19 LatticeLinks source and object pairs
+PASS 39 NullTwist source and object pairs
+PASS 53 WeightTurn source and object pairs
+PASS 60 ColumnTwist source and object pairs
+PASS 71 ReadingFit source and object pairs
+PASS 37 LevelFlow source and object pairs
+PASS 31 VisibleFlow source and object pairs
+PASS 28 NativeFlow source and object pairs
+PASS 33 NativeBound source and object pairs
+PASS 31 NativeDelay source and object pairs
+PASS 26 NativeWindow source and object pairs
+PASS three pinned IndexRoot modules
+PASS 29 NativeStages source and object pairs
+checked SelectedVacua.Exclusion 1
+checked SelectedVacua.Crossing 2
+checked SelectedVacua.Outcome 2
+checked SelectedVacua.Boundary 3
+checked SelectedVacua.CommonSet 1
+checked SelectedVacua.Sector 1
+checked SelectedVacua.Thinning 3
+checked SelectedVacua.Area 2
+checked SelectedVacua.Limit 1
+checked SelectedVacua.Recurrent 1
+checked SelectedVacua.Charges 1
+checked SelectedVacua.Numerator 1
+checked SelectedVacua.Select 1
+checked SelectedVacua.Programme 1
+checked SelectedVacua.Pressure 1
+checked SelectedVacua.Character 3
+checked SelectedVacua.Refinement 1
+checked SelectedVacua.Family 3
+checked SelectedVacua.Persistence 3
+checked SelectedVacua.Return 3
+checked SelectedVacua.Trajectory 3
+checked SelectedVacua.Stages 2
+checked SelectedVacua.Range 3
+checked SelectedVacua.Budget 2
+checked SelectedVacua.Final 4
+checked SelectedVacua.Massless 1
+checked SelectedVacua.MasslessAverage 1
+checked SelectedVacua.Open 1
+checked SelectedVacua.OpenAverage 1
+checked SelectedVacua.Rejected 1
+checked SelectedVacua.Exact 1
+checked SelectedVacua.ExactAverage 1
+checked SelectedVacua.BudgetFinal 1
+PASS 57 individual and joint reports
+PASS four unchanged input telescopes and two exact massless targets
+PASS unchanged root types modulo three period tests. Matched four existence statements.
+leaves massless: 23 -> 23
+leaves programme: 24 -> 24
+PASS turn retained as a data condition on the same ordered zero map
+averaged data zero: 69 -> 69
+direct data zero: 70 -> 70
+averaged data open: 65 -> 65
+direct data open: 66 -> 66
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+measurable recurrence dependency check passed, 28764 constants
+coupling set dependency check passed, 49078 constants
+specified selection dependency check passed, 83962 constants
+whole families dependency check passed, 85209 constants
+same vacua dependency check passed, 35888 constants
+strict mass dependency check passed, 98877 constants
+rejections dependency check passed, 98894 constants
+kernel input 57 roots, 98935 constants
+kernel accepted 57 roots, axioms #[propext, Classical.choice, Quot.sound]
+PASS 33 modules with identical sources, objects and reports

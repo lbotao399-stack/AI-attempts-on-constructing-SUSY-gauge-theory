@@ -1,0 +1,68 @@
+[
+  {
+    "module": "ActualOldNativeAffineSignedPlaquetteChord432",
+    "source": "upstream-good/ActualOldNativeAffineSignedPlaquetteChord432.lean",
+    "sha256": "0855fdae729590d01008a248b433f5f71004d0799e3eafae1d40cba64ce7a0f5",
+    "originRelative": "../../author-port/ActualOldNativeAffineSignedPlaquetteChord432.lean"
+  },
+  {
+    "module": "ActualOldNativeSignedCarryLowerMetric432",
+    "source": "ActualOldNativeSignedCarryLowerMetric432.lean",
+    "sha256": "f724bcac58ec442ee252b3c07a71ccf57237a108312530941128150bd3dbe18c",
+    "originRelative": "ActualOldNativeSignedCarryLowerMetric432.lean"
+  },
+  {
+    "module": "ActualOldNativeGoodCarryRetainedBall432",
+    "source": "ActualOldNativeGoodCarryRetainedBall432.lean",
+    "sha256": "bceac2d746b3ff8de2d17b91b006460376a1e2b5c84120ed0854343403f693c9",
+    "originRelative": "ActualOldNativeGoodCarryRetainedBall432.lean"
+  },
+  {
+    "module": "ActualOldNativeOutputBadClearance432",
+    "source": "upstream-good/ActualOldNativeOutputBadClearance432.lean",
+    "sha256": "105afc83133849f91c81548521717c03cb07f3282d8bd12965ede35c887c55d0",
+    "originRelative": "../../b1-resume/ActualOldNativeOutputBadClearance432.lean"
+  },
+  {
+    "module": "ActualOldNativeSignedCarryGoodFromClearance432",
+    "source": "ActualOldNativeSignedCarryGoodFromClearance432.lean",
+    "sha256": "c183bf2e5765ed649bb5c0fae45cdcd9bd069a77121acfdb9b0604d048399309",
+    "originRelative": "ActualOldNativeSignedCarryGoodFromClearance432.lean"
+  },
+  {
+    "module": "ActualOldNativeGoodCarryCandidates432",
+    "source": "ActualOldNativeGoodCarryCandidates432.lean",
+    "sha256": "af52a03756af881bfc77a8f41db2adbff6c9003b53e950c9c30993c274060206",
+    "originRelative": "ActualOldNativeGoodCarryCandidates432.lean"
+  },
+  {
+    "module": "ActualOldNativeGoodCarryCandidateReach432",
+    "source": "ActualOldNativeGoodCarryCandidateReach432.lean",
+    "sha256": "2c1cd76b975439549d2d52f04e4270dde4a026085ee41edd6063f653d0024826",
+    "originRelative": "ActualOldNativeGoodCarryCandidateReach432.lean"
+  },
+  {
+    "module": "ActualOldNativeAffineSignedCenteredParent432",
+    "source": "upstream-good/ActualOldNativeAffineSignedCenteredParent432.lean",
+    "sha256": "2f71b448a54ca92135e739879ba609669d7e0e12b963e1842e5bcf08b43f9cc9",
+    "originRelative": "../../author-port/ActualOldNativeAffineSignedCenteredParent432.lean"
+  },
+  {
+    "module": "ActualOldNativeSelectedNoiseSeedClearance432",
+    "source": "upstream-good/ActualOldNativeSelectedNoiseSeedClearance432.lean",
+    "sha256": "63ff3c0949b3c2fd1ac2f63a913350efa3359f82137fa8bbf185479cb3932c51",
+    "originRelative": "../../author-lane/ActualOldNativeSelectedNoiseSeedClearance432.lean"
+  },
+  {
+    "module": "ActualPaperSelectedFineSeedClearance432",
+    "source": "upstream-good/ActualPaperSelectedFineSeedClearance432.lean",
+    "sha256": "df5e4cee7096f9ebec51c3b63784784cd52f12ac3250e65f5feb05cdc63e6af7",
+    "originRelative": "../../author-port/ActualPaperSelectedFineSeedClearance432.lean"
+  },
+  {
+    "module": "ActualOldNativeSelectedCarryCandidateGood432",
+    "source": "ActualOldNativeSelectedCarryCandidateGood432.lean",
+    "sha256": "c158b9b986d6c04e52ab2f7b2a6d4fb7ce7a441b058a10d45491b663f24624f6",
+    "originRelative": "ActualOldNativeSelectedCarryCandidateGood432.lean"
+  }
+]

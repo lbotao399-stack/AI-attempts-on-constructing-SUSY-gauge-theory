@@ -1,0 +1,6 @@
+'XuGap.ActualFrameRowMinimizer851.actualOldBasedFrameGaugeMinimum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFrameRowMinimizer851.actualOldFullProtectedConnectorGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

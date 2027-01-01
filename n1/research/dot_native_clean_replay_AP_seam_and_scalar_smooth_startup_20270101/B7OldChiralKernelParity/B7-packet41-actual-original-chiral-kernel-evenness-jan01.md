@@ -1,0 +1,6 @@
+# Exact original A/P quaternionic chiral kernel evenness
+Native Lean4.32 trust0 EXIT0 actual A/P final standard3; B1 independently ACCEPT932c9c6a and 7e73af45. Generic finite complex semilinear square−1 yields B·conjB=−I in arbitrary finite basis; determinant real-part nonnegative rules out odd dim. Actual original spin J real, J²=−I, true A original Majorana conjugation and independent P actual quaternionic algebra; actual real chir commutes J, so actual anti-linear map restricts to ker Majorana∩eig chir(s) for real s. Each true own admitted original A/P massless chiral kernel complex dimension even. No total kernel decomposition or actual index mod4 supplied yet, no unrelated author doubled geometry.
+| Module | Source SHA256 | Object SHA256 | Log SHA256 |
+|---|---|---|---|
+| B7ActualOldQuaternionicKernelParity432 | 932c9c6acb10331e8dfb35da133571668521307bb72ed61df75b8627cd435127 | c665b99a9efe5235905477fc96e2c83fe4ee2d056d032f3a0592393ae614680d | 298f1ecdc1cad08160a0cc600fd1947966b44ea6aedce7c07459070afb090aa6 |
+| B7ActualOldOriginalChiralKernelParity432 | 7e73af45c524e3f6c7a4b6c5ab0277e243910245d5d8d221c34f411e633b7897 | 17603ab1881f58aec989df2f9475b17a3c532e155a11ec0ce62627b964117cbc | 1e5fd3145a26e6aa3a28afc89765cfeaa97e5455d8e8cf5f5c637504f540a1ba |

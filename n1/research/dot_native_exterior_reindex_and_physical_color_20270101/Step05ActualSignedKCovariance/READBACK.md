@@ -1,0 +1,1 @@
+Actual old signed stored-link curvature K covariance and real Hermitian Gram, exact 46c0c2da/logc2616c93 all4 standard3 B1 ACCEPT. True D1/D1star/C1/C2/H physical analytic cochains, real conjugate of actual negative predecessor phase. No actual native wave registration or normalization yet.

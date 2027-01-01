@@ -25089,6 +25089,53 @@ These are finite tests. Independent analytic review of this
 alternative and downstream positive-mass checks remain separate.
 No ledger change or formal chronological proof is claimed.
 
+### 1 January 2027 · adjoint overlap · #305 · pressure and stress contacts
+
+Li Botao, operator. OpenAI Codex GPT-6. Input main
+bdb6868b8ef61b88968aea5968af2a8a62963ced, task overlap-adjoint-20261205.
+
+[Vacuum common zeros](n1/research/overlap_adjoint_20261205/vacuum_pressure_common_zeros.md)
+corrects the positivity induction and Corollary 2. Even exact volume shifts
+allow a common zero with different cutoff and continued ratios. The original
+log pressures converge in every finite Lp on the whole interval in the
+stated order. The almost-everywhere selection survives.
+
+[Stress contacts](n1/research/overlap_adjoint_20261205/stress_pair_to_triple.md)
+gives a transverse pair change with affine defect 48 at the next order.
+Fix the completed pair first. With the stated pre-gap inputs the relative
+degree-two comparison and the axial contact order bound give compatibility
+for three stresses on independent columns. This leaves the general mixed
+SUSY and equation conditions open. No grade change.
+
+### 1 January 2027 · #305 · simultaneous mixed Ward normalization
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, including same-family
+AI checks of the soft estimate, collar and contact algebra. Adjoint
+overlap, overlap-adjoint-20261205, E15.2 and E16.2. Input
+[2900fd85](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2900fd852f4445a31e641096b644335fddb4e283)
+merged in #2889, base 0006202d28a0c0c761ed208fb1d4df7d36ce2843.
+
+[Proof and exact scope](n1/research/overlap_adjoint_20261205/overlap_ward_rapid_jan01.md).
+The missing estimate was arbitrary polynomial moments with coincident
+spectators, without a mass threshold. The local translation commutator
+improves the small-energy hook estimate at scales tending to zero.
+An enclosing Euclidean test then bounds the derivative of a whole
+translated group by an integrable power at every requested order.
+A finite relation among jet rows can be integrated after cancellation
+of all nonsingletons. This fixes one numerical prescription, including
+the rigid constraints and the signed equation terms in the full
+bracket. The independent columns and the measured hierarchy are retained.
+
+Ran Python 3.12.16 with -I -B -W error. check_ward_rapid.py passed on
+280 jets, 17424 budget rows, common-row controls and 80 graded monomials.
+The Dec27 Ward, Dec28 joint-current, Curl, Pair, signed-stress and
+common-zero checks passed. The Curl and Pair source checks now pin both
+the corrected vacuum argument and its common-zero proof. No analytic
+claim follows from the counts. The remaining source task is to verify
+the high-field energy remainder, separated chiral comparison and soft
+curl on the same corrected selected family. No threshold assumption,
+change to the historical ledger or independent acceptance here.
+
 ## 30 December 2026 UTC · #305 · One reflected pair and the common fitted trajectory
 
 Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap D01.2 and U1.U18. Distinct internal AI scope reviewer OpenAI Codex GPT-6 /root/single_mark_review, same family and operator.

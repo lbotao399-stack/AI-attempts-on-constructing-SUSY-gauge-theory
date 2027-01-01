@@ -1,0 +1,18 @@
+b1-resume/ActualOldNativeRawLikelihoodBound432.lean:15:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawSiteBranchBounds432`:
+  [NeZero m]
+  [Fintype Patch]
+  [Fintype Order]
+  [Nonempty Order]
+  [Fintype TagB]
+  [Nonempty TagB]
+  [Fintype Box]
+  [Nonempty Box]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero
+  m] [Fintype
+  Patch] [Fintype Order] [Nonempty Order] [Fintype TagB] [Nonempty TagB] [Fintype Box] [Nonempty Box] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawReverseLikelihoodBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

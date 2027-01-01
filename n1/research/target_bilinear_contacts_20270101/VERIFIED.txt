@@ -1,0 +1,55 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-01T22:48:20+08:00
+Source base ef028f1aa341545b6f1ce88d8b82fdaa1d67f859
+One-list statement tree 4fec4146cc4a385c7ce7b3372f98642fab95ab4f
+423 upstream source pins, 423 verified object files
+30 new modules, 1 import and query file, two separate output directories
+90 public theorems, 28 public definitions and one abbreviation
+119 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 02382b43761dde1003105483441350ac70c6610f72841c9e751e735039ba1802
+6510fd95fb471fc96fb4015df92e4c7d0ddb9915b41c2c5c5e34b85799c5fa74 MODULES.sha256
+f83598f5f843191de42213cb58b9df27054e5c042ef7b54689bbc745809d86ec declarations.tsv
+ee87c943dbb695d97bccf0b70fb157ed75ee1b44faf19a369c8fffe5da835fbc upstream.tsv
+3374eca8dd13ee359e77b091d3997153e27a72dcf97a1551a52e8bf2920bc9d8 outputs.sha256
+d0146c0dc535727c11528477a693f7e16daf022487263dc4d4e4f490bee0d93e upstream-objects.sha256
+a73d49bcdf3ca4920f31322d49187a5ebf3924c85d2fc614d194c4e9ed4afe94 axioms.json
+7288593e478ebcc69f14854941e69a127dd9e2f94aad2ee2b065f66d79a49708 verify.py
+Source rebuild from empty local output, upstream reused
+ok TargetBilinearContacts/Point 2027-01-01T22:48:24+08:00
+ok TargetBilinearContacts/Triangle 2027-01-01T22:48:27+08:00
+ok TargetBilinearContacts/Degree 2027-01-01T22:48:30+08:00
+ok TargetBilinearContacts/Correction 2027-01-01T22:48:34+08:00
+ok TargetBilinearContacts/Single 2027-01-01T22:48:37+08:00
+ok TargetBilinearContacts/Cell 2027-01-01T22:48:41+08:00
+ok TargetBilinearContacts/Finite 2027-01-01T22:48:44+08:00
+ok TargetBilinearContacts/Period 2027-01-01T22:48:48+08:00
+ok TargetBilinearContacts/Unity 2027-01-01T22:48:51+08:00
+ok TargetBilinearContacts/Wrapped 2027-01-01T22:48:56+08:00
+ok TargetBilinearContacts/Original 2027-01-01T22:48:59+08:00
+ok TargetBilinearContacts/Prices 2027-01-01T22:49:02+08:00
+ok TargetBilinearContacts/Undivided 2027-01-01T22:49:06+08:00
+ok TargetBilinearContacts/Signed 2027-01-01T22:49:09+08:00
+ok TargetBilinearContacts/Tiles 2027-01-01T22:49:12+08:00
+ok TargetBilinearContacts/Torus 2027-01-01T22:49:16+08:00
+ok TargetBilinearContacts/Near 2027-01-01T22:49:19+08:00
+ok TargetBilinearContacts/Pairs 2027-01-01T22:49:23+08:00
+ok TargetBilinearContacts/Mask 2027-01-01T22:49:26+08:00
+ok TargetBilinearContacts/Observations 2027-01-01T22:49:29+08:00
+ok TargetBilinearContacts/TwoWords 2027-01-01T22:49:33+08:00
+ok TargetBilinearContacts/Outer 2027-01-01T22:49:36+08:00
+ok TargetBilinearContacts/Contact 2027-01-01T22:49:40+08:00
+ok TargetBilinearContacts/Physical 2027-01-01T22:49:43+08:00
+ok TargetBilinearContacts/Literal 2027-01-01T22:49:47+08:00
+ok TargetBilinearContacts/Scaled 2027-01-01T22:49:51+08:00
+ok TargetBilinearContacts/Equivalent 2027-01-01T22:49:54+08:00
+ok TargetBilinearContacts/Fixed 2027-01-01T22:49:58+08:00
+ok TargetBilinearContacts/Array 2027-01-01T22:50:01+08:00
+ok TargetBilinearContacts/Final 2027-01-01T22:50:04+08:00
+ok CheckBilinearContacts 2027-01-01T22:50:07+08:00
+byte-exact
+Cold verification finished 2027-01-01T22:50:08+08:00
+Independent process, leanchecker -v --fresh CheckBilinearContacts
+replaying CheckBilinearContacts with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 20:40.71
+Maximum resident set size (kbytes): 8483884
+Exit status: 0
+Replay and integrity verification finished 2027-01-01T23:09:04+08:00

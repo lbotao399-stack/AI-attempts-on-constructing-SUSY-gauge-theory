@@ -1,0 +1,57 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-01T19:21:07+08:00
+Source base b9090bd9b2adb6546cd7c5c822001cecb36c51c7
+One-list statement tree 4fec4146cc4a385c7ce7b3372f98642fab95ab4f
+275 upstream source pins, 275 verified object files
+31 new modules, 1 import and query file, two separate output directories
+95 public theorems, 38 public definitions, 9 structures
+142 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+The initial shell filter also matched the theorem name admits. Rechecked the saved output with an exact token test.
+Check output A = B, SHA256 389f85c6d6ae06581b2830e537feb67072710052d765ccd20fc806105ef0d00f
+558f519807d80719e6aeaa2d8a8c0868cbfe357bb825eee9a210b49f70c889cb MODULES.sha256
+2d012369bea49fc8081fba6e696610ad477d1ade7c772b2884c308805fb852a8 declarations.tsv
+ccbfe5a70bef8b60e313fd42c64ee0718789bc2dc1a688b3c5d794a3388f13d2 upstream.tsv
+3d604c5c0724fa3bc600e683b4e2e0fc7981693798de2ff44dc1e102679a63aa outputs.sha256
+9883fc5b5eff220ecdeca93c49a0ae34bed6583c008488f96412a410982ab9a3 upstream-objects.sha256
+422fc4f9afc445bdeac568f6d80b604435e499378ffe869751e8c1ec738fb28c axioms.json
+4d64e3107dfbac14d821e7422104743f7166da568cf1f29e00d443384d019834 verify.py
+Source rebuild from empty local output, upstream reused
+ok TargetScheduleSuffix/Trajectory 2027-01-01T19:21:12+08:00
+ok TargetScheduleSuffix/Radius 2027-01-01T19:21:15+08:00
+ok TargetScheduleSuffix/LocalPrice 2027-01-01T19:21:19+08:00
+ok TargetScheduleSuffix/Prices 2027-01-01T19:21:23+08:00
+ok TargetScheduleSuffix/Delay 2027-01-01T19:21:27+08:00
+ok TargetScheduleSuffix/Response 2027-01-01T19:21:30+08:00
+ok TargetScheduleSuffix/Center 2027-01-01T19:21:34+08:00
+ok TargetScheduleSuffix/HistoryStep 2027-01-01T19:21:37+08:00
+ok TargetScheduleSuffix/Transport 2027-01-01T19:21:41+08:00
+ok TargetScheduleSuffix/BackRead 2027-01-01T19:21:45+08:00
+ok TargetScheduleSuffix/Monotone 2027-01-01T19:21:48+08:00
+ok TargetScheduleSuffix/Inverse 2027-01-01T19:21:52+08:00
+ok TargetScheduleSuffix/Prefix 2027-01-01T19:21:56+08:00
+ok TargetScheduleSuffix/Overlap 2027-01-01T19:21:59+08:00
+ok TargetScheduleSuffix/Large 2027-01-01T19:22:03+08:00
+ok TargetScheduleSuffix/Spacing 2027-01-01T19:22:07+08:00
+ok TargetScheduleSuffix/Alignment 2027-01-01T19:22:10+08:00
+ok TargetScheduleSuffix/Collar 2027-01-01T19:22:14+08:00
+ok TargetScheduleSuffix/Register 2027-01-01T19:22:18+08:00
+ok TargetScheduleSuffix/Weak 2027-01-01T19:22:21+08:00
+ok TargetScheduleSuffix/Loop 2027-01-01T19:22:25+08:00
+ok TargetScheduleSuffix/PositiveBox 2027-01-01T19:22:29+08:00
+ok TargetScheduleSuffix/PairedSchedule 2027-01-01T19:22:32+08:00
+ok TargetScheduleSuffix/Vacua 2027-01-01T19:22:36+08:00
+ok TargetScheduleSuffix/Estimates 2027-01-01T19:22:39+08:00
+ok TargetScheduleSuffix/Explicit 2027-01-01T19:22:42+08:00
+ok TargetScheduleSuffix/Reading 2027-01-01T19:22:46+08:00
+ok TargetScheduleSuffix/RealScalar 2027-01-01T19:22:49+08:00
+ok TargetScheduleSuffix/Compensate 2027-01-01T19:22:53+08:00
+ok TargetScheduleSuffix/Grid 2027-01-01T19:22:56+08:00
+ok TargetScheduleSuffix/Assembly 2027-01-01T19:23:00+08:00
+ok CheckSuffix 2027-01-01T19:23:03+08:00
+byte-exact
+Cold verification finished 2027-01-01T19:23:03+08:00
+Independent process, leanchecker -v --fresh CheckSuffix
+replaying CheckSuffix with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 20:46.00
+Maximum resident set size (kbytes): 8389032
+Exit status: 0
+Replay and integrity verification finished 2027-01-01T19:41:54+08:00

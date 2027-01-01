@@ -1,0 +1,4 @@
+'B7ActualOldOriginalObsGauge.specialGauge_magnetic_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_opposite_P_admission_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

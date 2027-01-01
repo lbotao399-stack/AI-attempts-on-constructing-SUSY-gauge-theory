@@ -1,0 +1,593 @@
+{
+  "TargetBilinearContacts.Cell": [],
+  "TargetBilinearContacts.active": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.actual_degree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.actual_eval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.additive_first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.additive_point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.additive_second": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.apart": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.at_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.backward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.box": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.card_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.centered_first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.centered_point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.centre": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.closePairs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.closure_meet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.coeff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.compare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.contact_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.corrected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.cover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.denom": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.deviation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.err": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.errors": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.farPairs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.far_patches": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.finite_readings": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.finite_tiles": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.first_reading": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.fixed_period": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.flip_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.floor_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.forward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.full_polynomial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.literal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.literal_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.localRead": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.local_panel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.local_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.mask": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.mask_diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.mask_inner": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.mask_outer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.mask_range": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.massSite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.meet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.move_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.move_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.move_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.move_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.near": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.norm_is_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.observations": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.oddMass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.old_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.original": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.outer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.outer_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.pack_site": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.pairWord": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.pair_apart": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.pair_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.pair_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.patch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.patch_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.piece": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.piece_meet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.piece_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.piece_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.price_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.probe": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.probe_split": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.profile": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.profile_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.profile_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.reparam_degree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.reverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.roster2": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.secondRead": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.signed_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.signed_mass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.signed_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.singleMode": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.single_match": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.singleton": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.singleton_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.site_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.site_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.sites": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.size": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.size_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.slide": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.split": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.sub_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.support_close": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.support_far": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.tile_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.tiles": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.total_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.touch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.translate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.triangle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.triangular_point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.two_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.unfit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.unitTest": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.unit_period": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.unit_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.unit_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.weighted_both": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.weighted_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.window": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.wrap_site": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetBilinearContacts.wrap_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

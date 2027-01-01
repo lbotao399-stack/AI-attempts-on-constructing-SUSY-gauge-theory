@@ -1,0 +1,7 @@
+import Step05ActualNativeRadialSignedFineScalar432
+#print axioms Step17Source.Occupied.Marked.rawTopOriginalNativeFineZeroCoefficient432
+#print axioms Step17Source.Occupied.Marked.rawTopOriginalNativeFineLinearCoefficient432
+#print axioms Step17Source.Occupied.Marked.rawTopOriginalNativeFineQuadraticCoefficient432
+#print axioms Step17Source.Occupied.Marked.rawTopNativeRadialSignedFineZero432
+#print axioms Step17Source.Occupied.Marked.rawTopNativeRadialSignedFineLinear432
+#print axioms Step17Source.Occupied.Marked.rawTopNativeRadialSignedFineQuadratic432

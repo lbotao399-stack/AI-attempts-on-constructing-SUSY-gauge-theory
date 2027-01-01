@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "ActualOldRegisteredOrdinaryInputCoreUnified432": "cef1b12c3dc100030de738296d5857b47b3346300f6db5fcff39b3a66de8fc4f"
+  },
+  "exit": 0,
+  "logSHA256": "5c1da89cd15c174f97ab9d8cd9ca18ffc26919ae5819496fcc7cee649edd28af",
+  "module": "ActualOldNativeGoodCarryCandidates432",
+  "objectSHA256": "2f29246546c8181a61d9c3f092bc47322e7be21502ca6313b1483d7883aefc59",
+  "sourceSHA256": "af52a03756af881bfc77a8f41db2adbff6c9003b53e950c9c30993c274060206",
+  "wallSeconds": 18.424638041004073
+}

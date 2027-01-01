@@ -1,0 +1,1 @@
+Strict original WilsonFrame H trace zero from literal chirality, true gamma involutions/anticommutation, actual translation/lap/diff commutations and actual H0 increment. Holds even finite degenerate periods, no Safe. This pays the paired heat vacuum scalar Tr H=0 (actual target rebind separate). Two named roots standard3. No paired list/cardinality or heat law yet.

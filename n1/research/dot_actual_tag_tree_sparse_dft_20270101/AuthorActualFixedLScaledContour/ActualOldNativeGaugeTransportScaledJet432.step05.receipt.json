@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeGaugeTransportJetOrder432": "b062bef81e0cc9b9362357f8713a0b44d49a3b3684dbd3cbdccb29a70c4a4caf",
+    "Step05ActualNativeLocalLinearJetNormAt432": "2cf1c19fd55b01f1cf6067e63718be8b6e90933f28d9a0c73ad47d61a01a417f"
+  },
+  "exit": 0,
+  "logSHA256": "cde5a4484e0b1da540d0c3bfa02987b2d5104f3cba1c4f24d5a9065ee6680012",
+  "module": "ActualOldNativeGaugeTransportScaledJet432",
+  "objectSHA256": "e3ccabdcafa52b12d5dd4cd7828556c80fdaceb8b31172fd54b51d057055b3a2",
+  "sourceSHA256": "3e642d671369012baaa1e448a7438f921221e8466c13e0d243a6f124d81558ab",
+  "wallSeconds": 145.85687298899575
+}

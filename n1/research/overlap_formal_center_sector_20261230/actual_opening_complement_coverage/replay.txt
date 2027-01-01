@@ -1,0 +1,140 @@
+Python 3.12.14 SymPy 1.14.0
+level full pins SHA256 b99f0c357479e7a8c58a6bccb444c1b9043d4fa2e2f081e8f6e7b6d4c0ef9392
+main files 52 {'commit': '2132234d97c878a75827fbc268fe8642d228f42d', 'tree': '967f700802ecee881992ac170871f40dbf43e6eb'}
+client e3e62d0e2ee696eaca6c353433b8f178c23ff52a d1a5c4b42af495e04ef8d6f9eb4520ed3ac68207 b34d228a5a2df4b64424c4ff481730f74342217605b6b409577f91e96291bf0d
+contact db304286e4aee88ccf2dcbe86e4de706653d35c0 35d33b7677863e5045753a692d55d8b5ff7ebe2c 2aebfa45ab041f6f1ba169d4044f217130c5827a0837c6a575b6868260e599b3
+support cf6cf904524f4c7c78e0d26bf306c64240abc48e b89dfde47e01e3549f38258c2b33c71a5fc288e7 b5ea2d467741379f8e76b71ce89d47064429ef5ec0c16d2612636dde871c9d65
+integral 7ffe0f82ca6d2f6b31e2874357b1a18f927b5274 931164b785f6c1348d9c87cc3c2d05fd3eaa50c3 05a2595fbd006ea6923c71200db99b941efb1c6d497a9fbbf9d1bdc505268fa0
+spectral 863ebcae41a0d6cfca0b2ce6a9da2fa39205e1bf 100e09c747a8fea66ba3905e2becfe9124b6c3cb 1e4ca5cdb67ad560d2e4ff64375edbf1a612a3d4494c71125b78519b574531d7
+moments 7ee01532cbae1dd07158ccf0e82a0d19b193ae15 dbbe61570242875c173eaf4bf2faa66b2465e815 e354b1f9f6c63b169d6bde9a9020ddcfd6359fbe14576fdca9371434d24f7fd9
+higher 16d3c3388c4ee82517a573a7b65eded3f7df2d18 1ec95e3850723622e12b473ac97b13b7ead7081d 5c08e518918e773fb4ac203923762e8f62400b54c3e600d6d6f8619d9e9ced7d
+opening f307b2962259547cec44d6081b84733c9f452b2d 737599f019dfa501eb6251da7d839763b9b77460 af596ec5e02fb49f54b2bdd53f0f515ece9457ba4b2cbc946cf386b5776fa295
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+base SHA256 verified 13
+donor SHA256 verified 42
+port SHA256 verified 2
+frozen SHA256 verified 42
+manifest pins verified 9 mathlib 81a5d257c8e410db227a6665ed08f64fea08e997
+supplier ZIP SHA256 ba81f9980e1c22fcfdd7ca7e8575d2dc829b3174a9fa7dddcba015071a8ba1bd
+lean flags ['-j1', '-DwarningAsError=true']
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+4.19 archived Moving audits 5 ['Quot.sound']
+compiled Majorana d8e6458c2a95b08ce34835db61d3c88901fbe85b786d7d5870bffc95c8a67d48 audits 14
+compiled Ordered 0494a94f68961ac07eb5ab61f15ba485da41e314dd5e9ec53dec1145d8911297 audits 5
+compiled Laplace ea98bc29c09f2b8d2ed088a611ae0c1f3b38a9ae2aeb0e3fb2afdc829b0f4f62 audits 6
+compiled Signs 89c7b1c61d25a83a7debc34457561ec9eee35e961201d668d56b242298043018 audits 7
+compiled PFCore 30b6b9cc7624cfb4476b75de8648483b583d78f36a8729e8aa0a34e50db78b1c audits 7
+compiled Coordinate a443e97cc6a6978d66dcddda946c9dcfec29eac747ee2be0f3f9fa086d390448 audits 8
+compiled Charge ac78db160f39a23fdab65fec8c1ca5d5490e0f88dcb1c5573c169d46635bda47 audits 13
+compiled Orientation 780905a4febe955c86148152d40d0cf9a97ef4008dc20bbe6848a1468722b5db audits 7
+compiled Flow 1450bbb5f2e6498a049608000ae90ab5cbb5c5a2ff5a3b463fe0d3d8286f7931 audits 9
+compiled Exponential aff345f3837114e55b3166d7f1d620cf089f5bae1dcef5aa79c236ebbb132a59 audits 9
+compiled Action 0609f2d507c9eca0cd8eea6e352878c95d3de58fc7b9deee0bf2b54182bfc16e audits 11
+compiled Unique b495a87c89ae87f9cadeda81c183d23c7aad8097a1757ae49039aae7b4003961 audits 4
+compiled Source cc75d8ab72f14156193b716d1e25022db3afeed84ccb7d006ce02fa862efdafa audits 6
+compiled Polynomial 41d4645ad523661c882a94ef30f1a887adefdfdeb2af1b3afa508479c8ed81eb audits 8
+compiled Flat f640ea7a791e1d73dd7887cc679679b9eba3272b6fb1cfeb8ddca855d4bcf8de audits 6
+compiled FullSlots 9cc7bef71a162c0ee05165eeda323b28a80b1ac904394ce84738fffebbd33c77 audits 23
+compiled Moving 546b9179a97d2ddd5c44c80a48bafebc7e1430f5e23b6fc1732a8bf42753c5e1 audits 5
+compiled Contacts c61f2549c8e0aa71c852d3e474dadcd9836295fdf5c00e613fefb996374d79dd audits 15
+compiled Normal 5362eaff0c7f8e7e6de51f8766f8501f95739f59cc0b7323ad8db9ae50c11cf6 audits 12
+compiled Vary 072e821aff2cfd4b60b3b4c2035b0fc27e6e83327942a76df4fc6832ad02378a audits 12
+compiled Inverse 06efe5ca29bc53035b656c8b4817b87b9742c4c077420d7a9e12039781f517c9 audits 4
+compiled Bands 7eb0e0eb75d3a53cab3b85b5d36d5bd6fdf0bde9f2bbf8f0b7203a1613a45552 audits 5
+compiled Derivative bd84048656a4a8e734bf84cf1c2bcee4a8405ae994476d233ba76e4d5c7185f5 audits 12
+compiled Physical 225edb5e72cd60ccd7fc33347857c8ed46a5b2b2dfb409af46297eebd0704e74 audits 6
+compiled Client f0cf44a7c3a48f40a172387288acc79b04432427772d3a11deb0d87856abff4c audits 4
+compiled Kernel 6aefb8af892a75b09c2f2407febc546a7e1edcd637db9c121ab7e0a65912e33f audits 8
+compiled AllOrders 636beb5bf8688bc608caa5ab383da0489e24b42533868967e88a43636728575d audits 11
+compiled Jets 358d55455177e085b3ee7920147513244d98c0898427cb5848184c758842f66d audits 7
+compiled GaugeBase 3f0a4e186227603d9c47e06348fcb6bbe93b5eca52de020fd38e47c87ae55a68 audits 0
+compiled GaugeSeries a671ac372b091948fa4394ec42ae900653e55aae47c38eb3903438155c0bed6a audits 13
+compiled GaugeRows 45f785d1de9aa3992c6e7f405001c9bc48a3f5aa476b9699375fafe8758c3d8b audits 11
+compiled GaugeContact 4929c96ce3bded930e7beaa184365641f3f96e7a22a6b2d9d1feaece54fcd393 audits 8
+compiled GaugeTrace 00670ff37c9c502a1046a50e55b928392dba9101798ca546370058ffbe877f4f audits 8
+compiled GaugeCuts 840e1daee80b2ba2b98f8422f349b36fa0df17356d853b8e8d527a7f679d8c5d audits 2
+compiled BochnerLayer 48cc58efee68554d6f3be4e00012e1c29a702310468e9c22d4d5d9b09c3106d4 audits 14
+compiled GaugeAverage cc007e987b8a5967f13919c41cb80ae4dd6d90fdd0aa5bea59a688746541de4a audits 2
+compiled Direct e025e718bf7bc319b6fa61d0f21ce1bb4ce5635f1a0b4c86f5256ea82f657a02 audits 16
+compiled Wilson 66489bbdf05d88044b87a6a45f6b7013a065dc58640495f65ec156e343e63676 audits 12
+compiled LatticeClient f1c0c41b6a7edab0179c22c2471ada8bfd02fb92cac0f14b6ec9ac80e1bd771e audits 14
+compiled LinkSigns c034f41256b65f1c7625e3d24f1931c0604cbc06866bebf4c3d08b2cb2575fc4 audits 8
+compiled TensorBound 556c16a815c19e9d46463afe9870130a2d528f4be8daaf7571d5cdcadbaae3aa audits 8
+compiled Pauli 48e3367e58dcb9fae63bb7e4190b7040452545ad57a047d93d3498309b826f40 audits 22
+compiled Rotate 0b3fd7e51140e9ea5ae264f8e002dc23fa42df63279e45a4b1f474f7bb172526 audits 8
+compiled FieldBasis 1ea3ecabd15c997bc2fe31cf28049508b047c033e861d6723d45d95665efcad1 audits 15
+compiled FockTransport 1265ffc0d949de9cd843029ec0c523643721e4acf1d9d3c25fd75439ced3dbea audits 18
+compiled Collar 54f3dab63f3acd47bf4f1822951ee4342554e9210f0a4c50790e56224babfdd6 audits 35
+compiled Gate a6af07301cfd87ba4c2f4d0d0490795951105564aa754195b09a657d70a7a57f audits 12
+compiled Support 0fa2bf41b706921ed25eecf6ca0cb6568643ce63e0c5a53872c51cba5d721d3f audits 10
+compiled Integral a9f3e3691e2fcfc5d04baf76fd3c7fc2dc705f762c8856e5dd558c2148b07729 audits 9
+compiled Extract 2e2c11373b27021756fb3f873adbb3ae80945ab5af71e2bf329059ad0587383b audits 4
+compiled Coefficients 99270be9278c5b34a1bc0c1eb10a416a7b3c53c704df67bf212b6d8f174fb491 audits 5
+compiled GaugeLift 9824abbf20b0577a6934d4c280692d7ae0e1a3a469c506c451b0eda18ca6033a audits 8
+compiled GaugePolar 08b15648bf74c7f5642e68e9d012c5448a66b4261c5495aea0d2336c008b1b37 audits 13
+compiled GaugeTags 7e1c5db1faff1a58807af0df8aa95393c2afaa1111da50250e78df97f8dd291a audits 5
+compiled GaugeHaar 16e87fe4640e0104158c720126fdd1da9626d9f56f609f0b1d5802eb8d9aa765 audits 10
+compiled GaugeSum cf92bcf574cf952ca8b2ac25941b55d759bba46a28631751a710e4c6919f9ab0 audits 7
+compiled Diagonal de2e59605eb1ef5632ddc72016eed427b6f944cefb9f5630221e1ff212645752 audits 5
+compiled Pair cc3fc5ab2ac9959a36d9e5f20ec2fe0b12e777b530ba458a9f25c1035ebe0500 audits 12
+compiled Power 4e4944dda1f22e02793bf59ea27152396616b6eee21759f5656e9c8c017d2895 audits 12
+compiled ExpansionPoly 5dd897b8e10d2f109cc985ef6b1f14167e4e5fb065819c87936c0924a148f6dd audits 4
+compiled Kramers 4cfc66657ec59fcd40cd4988fbf00babf42b660c6cc5416af5baf046e386a7cc audits 17
+compiled Modes f71acd68ae11fe5719c97c99e0df1245eef64f371bbc6c8477176fc3194f6ea9 audits 8
+compiled LatticeModes 034ff17699c949673099fa6468be10aa1eb79c202b72bfdfe2802b0df8ea623b audits 17
+compiled Factor 81b87fddfd00be302acc19d26b6203f59cb322562da3f0f02b73dc918ea3f3f2 audits 13
+compiled Vacuum 0ad2a9099e944c263ad3b955455cfa291f1dca1c7affc7f30ac46e8681d92f94 audits 14
+compiled MomentHaar f5d338c5dc8d7f5c5646b83f4015485f6b3f6fbc0980f0c62d64473b4bc7af53 audits 10
+compiled MomentPoint f6b6a89052fca936331d89b123c9eae4cd9a48bd802653682e942db1c951a2d7 audits 8
+compiled MomentSpectral 4ca355aab9fb4efce2d8b39d4e7799286d6e833bd81ad6e4541bf815de665dc3 audits 8
+compiled MomentBound ebbcbb59291253e421be961440125f23ea8426a86f41e02dc819653a0aaf90de audits 6
+compiled MomentEvent 804a7d7c42e7d39db610f580d058783f738fb0729c7e9776c837ea6be27a5bdd audits 5
+compiled HigherSpectral f0cfa1ec26f92c561e4a3372e1eb96cad6ca9787ec44e488fff4caf00fb726d9 audits 29
+compiled HigherHeat 7cc396251269da019e68d735d6fe91815f88bd220f62f1a51102ea4198e768ba audits 3
+compiled HigherFilter a71757242384dd424375eccc7f0fe5389c227b5bd40e85c2f3539f88d9525030 audits 8
+compiled HigherLaw 30b12b5e83a78b16a2afc965668c9bafe4c389fffc5a8e0454e5219c48fcac4f audits 9
+compiled Response 9231a37141041c34743c05ae8db17996bce686e1a99f645f27f5e18d00dcddbe audits 22
+compiled Coverage d53836079dd6cb97518318e45e3bc4be36705604c17cd733cb49143fd1bfdeea audits 6
+compiled Checker c017c5302281cfdf8231717604b00f352b4a65fde11ea803b10e7ebce6137174 audits 33
+'Complement1655.checker_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.checker_inc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.checker_wilson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.checker_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.checker_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.checker_square_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.checker_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.checker_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.checker_hopping_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.checker_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.checker_safe0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.checker_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.checker_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.rotate_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.rotate_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.rotate_projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.checker_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.complement_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.rotate_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.checker_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.checker_folded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.moved_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.moved_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.two_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.diagonal_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.checker_response_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.energy_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.hs_op' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.increment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.wilson_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.checker_detuned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.checker_detuned_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.folded_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiled Payment 20bea25de06a2525d063588a4922d2942ef38ff88d93243a78b90b9f93ec0fcf audits 6
+'Complement1655.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.clip_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.first_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complement1655.filling' depends on axioms: [propext, Classical.choice, Quot.sound]
+audit counts {'modules': 78, 'theorems': 789, 'local_theorems': 39, 'checks': 796} axioms ['Classical.choice', 'Quot.sound', 'propext']
+PASS full

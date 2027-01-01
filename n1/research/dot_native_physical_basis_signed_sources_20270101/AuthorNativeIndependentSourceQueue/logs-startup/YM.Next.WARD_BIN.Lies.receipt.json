@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "YM.Next.WARD_BIN.Stencils": "300da546afdfe3efcdd730f89a8211f02ed60db9ade773a307881a167c8bba43"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.Next.WARD_BIN.Lies",
+  "objectSHA256": "058fade5ade7f5ed055be09084c4d92dac6f03c10dd4485a845a5e68d1bf6a82",
+  "source": "YM/Next/WARD_BIN/Lies.lean",
+  "sourceSHA256": "2901deed989ac37f91280ada2ee4776f68f1d09a1d69c302bd6bda81c2590cf5"
+}

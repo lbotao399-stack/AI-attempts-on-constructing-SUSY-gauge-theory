@@ -1,0 +1,101 @@
+ActualSiteBlocksHS.lean: OK
+ActualRadialBlock.lean: OK
+ActualGroupedSlack.lean: OK
+ActualRawGroupedSmooth.lean: OK
+ActualSiteBlockRows.lean: OK
+ActualGroupedPowerBudget.lean: OK
+README.md: OK
+compile.sh: OK
+replay.sh: OK
+cached-lean-path.sh: OK
+provenance.py: OK
+check_radial.py: OK
+owner exact same at both pins: formal/overlay/Paper/Step02.lean 05b9b49bd9aad357d41816d2670d6ebcc51a69f3
+owner exact same at both pins: formal/overlay/Paper/Functional.lean 94efc3da320d6b8cc7790a6336668904fe9387a5
+owner exact same at both pins: formal/overlay/Paper/Wilson.lean 9f544d5afb34ebabf69083f1927bdefa1126e916
+owner exact same at both pins: formal/overlay/Paper/Symmetry.lean 1f877ca29e8b6266f3a345859153cde3827a2c0d
+donor exact: YM/CF/Lattice/Local.lean 26fdb72e7f23ce04b9faf07b8f989fa47b42e131
+donor exact: YM/CF/Lattice/Frame.lean e422816d1e2a14c432510e05d4921517252b0fbc
+donor exact: YM/CF/Operator/Blocks.lean 58c836d6bac34bdc4feb1f38c286475e1a0c8614
+donor exact: YM/CF/Operator/Gap.lean db71bd3e8cf38dc64154e75552717e434acbc64d
+donor exact: YM/CF/Operator/Series.lean 1b15fc0b5224a50fdef22230ab250d9506651ff4
+donor exact: YM/CF/Operator/Spectral.lean 6efebfffbea3599ef44b41a85ee0adb750157b4a
+donor exact: YM/Lattice/Site.lean 8f1fbf59a4036a3796f600b3023f8a3c27f0d6b0
+source exact: n1/research/overlap_adjoint_20261205/overlap_gram_heat_dec25.md 811a954fedcb13e86aaf8f6061994c41a71e7e8d
+source exact: n1/research/overlap_adjoint_20261205/overlap_occupied_rotation_dec24.md 9b74dea22bc3b6cf0aa8807c834afbf127780494
+source exact: n1/research/overlap_adjoint_20261205/overlap_occupied_lifts_dec24.md fe1f110e8e3131c4253062172201c54d73afc2d4
+reviewed source lock: auxiliary-local-heat a84be34ad9d815b74de55705a9d407206f6e2ce4f231b03081bc84b3dfdf728c
+reviewed source lock: auxiliary-heat-mark b5fa7769a2dcb59b3099d722734bb64772583abdaf68ed51cd2078dd26f1964e
+reviewed source lock: auxiliary-boundary 0a6b5e0ea37c1553a9b952bc377469bbfddbeba3bf5f5f9e45e60edc1f783503
+Lean4.32 / Mathlib verified.
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+=== ActualSiteBlocksHS ===
+'Step18Aux.LocalHeat.Radial.siteBlock_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.hsNorm_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.hsNorm_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.hsNorm_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.hsSq_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.siteBlock_hsSq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualRadialBlock ===
+'Step18Aux.LocalHeat.Radial.radialTrunc_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.radialTrunc_outer_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.radialTrunc_hsSq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.radialTrunc_hsNorm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.radialTrunc_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.hsSq_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.radialTrunc_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualGroupedSlack ===
+'Step18Aux.LocalHeat.Radial.clippedSlackPower_regular_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.closed_weight_support_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.clippedSlackPower_closed_support_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Radial.clippedSlackBlock_global_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.actualSlackPower_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.clippedSlackBlock_stops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.clippedSlackBlock_read_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.fineReadSet_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.clippedSlackBlock_actual_fine_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Radial.clippedSlackPower_selfadjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualRawGroupedSmooth ===
+'Step18Aux.LocalHeat.Radial.matrix_contDiff_of_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.rawAdjoint_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.rawAdjoint_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.rawH_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.rawH_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.rawClippedPower_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.rawClippedBlock_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.rawClippedPower_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.rawClippedBlock_global_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualSiteBlockRows ===
+'Step18Aux.LocalHeat.Radial.siteBall_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.block_rows_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.block_cols_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.hsNorm_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.block_rows_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.block_rows_bounded_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.clippedSlack_power_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.clippedSlack_power_cols' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== ActualGroupedPowerBudget ===
+'Step18Aux.LocalHeat.Radial.choose_group_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.chosen_group_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.H_norm_unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.remainder_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.replacedSlackPower_closed_support_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Radial.replacedSlack_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Radial.replacedSlack_cols' depends on axioms: [propext, Classical.choice, Quot.sound]
+47 distinct standard-only/axiom-free audits.
+checked conservative explicit group length 65536
+exact checks {'HS block algebra': 40, 'plateau/envelope': 27, 'fine read sets': 7832, 'periodic site balls': 20, 'grouping': 1}
+KILLED clip entries instead of full HS block
+KILLED clip paths before summing complete block
+KILLED exclude inner plateau boundary
+KILLED forget twelve-column HS normalization
+KILLED omit second hard-two fine constituent
+KILLED reverse grouped power / remainder order
+PASS
+6 modules, exact diagnostics: EXIT0

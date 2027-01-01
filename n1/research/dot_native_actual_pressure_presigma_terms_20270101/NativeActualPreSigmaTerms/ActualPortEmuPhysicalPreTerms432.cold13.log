@@ -1,0 +1,5 @@
+'Paper.actualPortEmuPrefixPreWordPolySumEval432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalPreDressedGenTermsEval432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalPreDressedFieldTermsEval432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuPhysicalPreMixedTermsEval432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuPhysicalPreWholeTermsEval432' depends on axioms: [propext, Classical.choice, Quot.sound]

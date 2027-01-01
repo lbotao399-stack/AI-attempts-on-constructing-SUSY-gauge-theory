@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "YM.Marker.Weight": "421f8f0df748394531511d375cfe801ad47adf545636d88e60dfbfde6623a907"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.Next.MULTISOURCE.Split",
+  "objectSHA256": "c1c5d2284105d9459376796547d3cac519db97e5a2cadd7ff12e5066bde5c618",
+  "source": "YM/Next/MULTISOURCE/Split.lean",
+  "sourceSHA256": "28ffe19531103e09d8416c1e7e408622215047d654caf987d7bb2ba342081fb7"
+}

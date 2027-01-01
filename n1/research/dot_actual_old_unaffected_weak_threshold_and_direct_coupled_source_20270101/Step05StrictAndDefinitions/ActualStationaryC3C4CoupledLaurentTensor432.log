@@ -1,0 +1,14 @@
+/workspace/scratch/8020d1d0ddba/restore-native/step05-lane/imports/ActualStationaryC3C4CoupledLaurentTensor432.lean:60:44: warning: This simp argument is unused:
+  hr
+
+Hint: Omit it from the simp argument list.
+  simp [actualTensorDependentSwap432, ̲hp, ̲hr̵,̵h̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/step05-lane/imports/ActualStationaryC3C4CoupledLaurentTensor432.lean:61:54: warning: 'abel' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/step05-lane/imports/ActualStationaryC3C4CoupledLaurentTensor432.lean:61:54: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualTensorDependentSwapInvol432' depends on axioms: [propext, Quot.sound]

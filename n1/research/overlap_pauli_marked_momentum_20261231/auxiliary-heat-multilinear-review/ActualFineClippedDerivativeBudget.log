@@ -1,0 +1,13 @@
+'Step18Aux.LocalHeat.Derivative.extractSiteBlock_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_fineUnclippedBlock_sixBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.radial_six_fixed_block_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineClippedBlock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.rawFineClippedBlock_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_fineClippedBlock_sixBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step18Aux.LocalHeat.Derivative.actual_clipped_ambient_direction_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

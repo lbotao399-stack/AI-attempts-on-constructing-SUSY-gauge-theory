@@ -1,0 +1,9 @@
+'B7ActualOldOriginalObsGauge.oldNativeFineIndexMod4Contact432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.oldNativeFineIndexMod4ContactFund432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.oldNativeFineIndexMod4ContactExists432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

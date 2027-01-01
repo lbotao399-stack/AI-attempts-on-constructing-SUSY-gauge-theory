@@ -1,0 +1,47 @@
+Python 3.12.14 SymPy 1.14.0
+main 2132234d97c878a75827fbc268fe8642d228f42d 967f700802ecee881992ac170871f40dbf43e6eb 166 blobs
+907-input 2ceab7367bc3dd79ec7c26d7ad9fa9b5a3629250 a13908134dc7fa3fa1c5d8993ea6e819ed4fe0d5 47 blobs
+914-primary 67aea1b299a523e7915c2d114ba5f2188f0dc623 ef2b20985f0094c6754c1054fcf56621291ce724 5 blobs
+914-ready 3bf0f32190306a4e27fc1fea2c0d90853a5b9426 4d7f248ca8af342cac5623d4c270e4cffcad857b 8 blobs
+936-merge c26ffd1ab7b04d2df1a0c359c62a289902d50b93 407defd6f637070af641600f3103f4477cff6bb9 9 blobs
+D11 historical input, unchanged #914/#936 blobs and donor pins match
+first b052ad2d600422a39d28ff89a068b74c13c8c0de 107c3cb5267cb9b1d944ebf92c5cbbdc157573cf 7 blobs
+second 74586ba7cadf0ff1af43efab241b58d87b858a72 c53bfce0866b62cc97178ebe7a6ba2a2bafb8248 8 blobs
+pressure 757712ea760e6d794c32193f434b6d025916c9f9 95e895571ec47163b79975076cd4e4ca189314f9 16 blobs
+words 8c24cb1ead6a933d3448a19077527f4b9e2f6d6b 916eb86cb18b65685e81aa30d7b672b917ad6a6d 4 blobs
+quartet 4f99f0a73f2802cf541fdeafbdfb56ce7f72b9bf 6a3cf60070f1cfb52231046a38919ec3fb60e084 20 blobs
+protected 2e90ae4cc365489f5bd511cdacfdc84745e7ccce 90027f8ed635aee2121a022fefb2d4e768555321 24 blobs
+counts 93a114007a00833e22d218fd022e851dee9551d4 5cb1061febf6e37cd51e09a89fc53529b456b34f 20 blobs
+defect c58ea1dab5f8e20f96645ed08d7d4223796eb34f cf5e935a697f0040b0a39c8712853941dc05d9db 25 blobs
+matched 51077b86d69e8984500aeeac676e66995771dbd7 4a2b45c4c3c0710726a2ca784949c6c8b0d1c4b4 23 blobs
+signed 09ccd76a858ba8696a23f844847ec09f1d4e8987 fc19018b38afff930d5c4114cfea01054f7a43bc 24 blobs
+1639 f16318c1a7f9c442db24e901d70bd5e6a54a14a5 e8df6fc3b0e18f4d3445a6c61b0649a72366b286 8 blobs
+donor 986dd35e0c0c930b90b0cd5886fb066ff7126be0 91795db484ac3175bc4de69403ee9ddd356db381 15 blobs
+Pressure ZIP and bundle a45d1a4cc378956198afd5ccc193ec37659f3f3b41215abd776defde9227d5d4 9f9ab7281dbf93f90425a487806e70dddce1bdf8dcf0d77790f38c26920d98f3 16 blobs
+Quartet ZIP and bundle efae8ae36f8c382575d3ce61802965cdfbc54e3579455bd75bc734be3f8b51f2 4ae84f367d845990075269bf150a4ac0f7f901b95fcd66414775f15be58281bd 20 blobs
+Protected ZIP and bundle e81b3e5ac339d96eb1f08a6207c625ffdcbf54cb58d9aba348888f1afbabed18 544be3177934564e33c7a8c878c19bfa8ea6a5768c73440c691570487eb47781 24 blobs
+Counts ZIP and bundle d2116099eaf29a61b61958c8204934d7dd091189d831be876a6d464e27ffb2bd 0aeffcacbee7f76a325834a8c1726b69b011628313d66970f49d4636dc17528b 20 blobs
+Defect ZIP and bundle c6287d6d0c798134d0c4519d9ca8d1711f44b527f20123dd142ff5fbd9e3f39f 9c81cb593faef45ffe45d8b325808b785dcfad74fc7a84d383114e6b7a91b51a 25 blobs
+Matched ZIP and bundle 7c962a1f2361010ca4f26f13330379aaf0d2ba05099a2ea9aceeb4d47e5f97f3 c806ea60d353113dcdfc95811e14e6e113dc7d1d67cda9e65f5b8b7f4cb95071 23 blobs
+Signed ZIP and bundle 6e71087785c68ba6a69969d21d2e3e3d7d499a63ea3af2753fc80dfc4cbac826 bc659143914b1e11138a81bf9076536d95eee61cf8610193f7d5f046c1f8631e 24 blobs
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 8c9756b28d64dab099da31a4c09229a9e6a2ef35
+lean -o <temp>/Sweep.olean Sweep.lean OK
+lean -o <temp>/Clip.olean Clip.lean OK
+lean -o <temp>/Dyadic.olean Dyadic.lean OK
+lean -o <temp>/Gram.olean Gram.lean OK
+lean -o <temp>/Collar.olean Collar.lean OK
+lean Audit.lean OK
+36 public declarations ['Quot.sound', 'propext'] byte match axioms432.txt
+python3 -I -B -W error check_transfer.py
+T1-T7 oriented masks, noncommuting clips 424 192
+python3 -I -B -W error check_coarse.py
+N1-N7 sparse stars, trigonometric support, exponents and retention passed
+Exact high-slot minor tests passed 4096
+N8-N9 shell powers and L17 stops 8 21
+python3 -I -B -W error check_probes.py
+P1-P9 quaternion weights, interpolation, compressed cuts, exponents 3 15 4 2
+python3 -I -B -W error check_local.py
+L8 charged block (dimension, poles) (64, 2)
+L7-L10 AP telescopes [32, 32]
+L11-L15 powers, period Gram, centered eighth counts {1: 1, 2: 119, 3: 490, 4: 105}
+Finite replay complete

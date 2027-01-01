@@ -1,0 +1,4 @@
+'XuGap.ActualAffectedOwnedPathPrice851.actualOutsidePathZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualAffectedOwnedPathPrice851.actualOwnedAffectedPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

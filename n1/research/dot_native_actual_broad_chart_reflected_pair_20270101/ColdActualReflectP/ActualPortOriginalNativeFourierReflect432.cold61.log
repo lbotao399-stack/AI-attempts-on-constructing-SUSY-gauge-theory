@@ -1,0 +1,4 @@
+'Paper.actualPortOriginalReflectCutFlip432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalReflectSite432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalNativeFourierTheta432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalReflectFourierCoeffLocal432' depends on axioms: [propext, Classical.choice, Quot.sound]

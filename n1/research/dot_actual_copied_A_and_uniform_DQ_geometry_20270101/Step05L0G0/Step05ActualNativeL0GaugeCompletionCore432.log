@@ -1,0 +1,8 @@
+Step05ActualNativeL0GaugeCompletionCore432.lean:74:39: warning: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  simp [D,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵s̵m̵u̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopActualL0Rtot432' depends on axioms: [propext, Classical.choice, Quot.sound]

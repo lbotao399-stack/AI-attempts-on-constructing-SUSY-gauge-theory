@@ -1,0 +1,1 @@
+Native Lean 4.32 --trust=0, -j1 EXIT0, one named root standard3. Actual proper JetS charge conservation from p175 and exact literal target charge=spinJ*grading. Native spin-only selected target charge, no full physical site/AP marked integral, fit, continuum or WordComparison.

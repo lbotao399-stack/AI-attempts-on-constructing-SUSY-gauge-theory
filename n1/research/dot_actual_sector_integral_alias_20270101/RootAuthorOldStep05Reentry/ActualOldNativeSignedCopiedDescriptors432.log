@@ -1,0 +1,7 @@
+'Step17Source.Occupied.Marked.actualOldNativeAffineSignedDescriptorFactor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSignedCopiedDescriptorsLength432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSignedCopiedDescriptorWord432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

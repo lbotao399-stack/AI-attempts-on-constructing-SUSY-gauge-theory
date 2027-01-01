@@ -1,0 +1,572 @@
+{
+  "TargetMassCoefficients.absolute_coeff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.absolute_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.absolute_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.actual_grams": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.aggregate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.all_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.at_radius": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.budget_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.budget_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.budget_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.centerSize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.centerSize_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.center_total": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.center_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.centered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.centered_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.charge_inverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.charge_isometry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.charge_trace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.complete": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.complex_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.contact_split": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.corners": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.correlation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.cross_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.deletion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.density_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.det_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.dimension": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.direction_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.disk": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.dual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.envelope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.event": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.fieldCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.finite_deletion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.finite_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.first_equation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.follow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.forward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.frobenius": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.from_one_mass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.gain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.gain_balance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.gain_exact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.gain_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.gain_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.gain_recovers": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.identity_mass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.insertion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.joint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.law": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.law_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.law_vanish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.majorant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.mark": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.mark_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.mark_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.mass_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.maximum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.measured_joint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.no_atom": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.odd_point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.on_array": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.on_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.on_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.oneRemoved": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.pair_dvd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.pair_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.physical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.point_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.point_coeff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.point_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.point_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.polynomial_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.raw_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.real_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.real_segment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.residual_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.response_deriv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.roster": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.row_budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.row_charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.row_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.screened": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.second_equation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.sizePair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.skew_directions": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.slots": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.square_actual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.strike": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.strike_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.strike_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.strike_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.strip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.subtract_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.susceptibility": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.tangent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.to_expectation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.total": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.uniform_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.variable_mark": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.weighted_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.wick": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.wick_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetMassCoefficients.zero_coeff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

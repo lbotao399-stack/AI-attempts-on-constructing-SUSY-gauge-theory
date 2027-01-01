@@ -1,0 +1,6 @@
+'B7ActualOldOriginalObsGauge.original_kernel_positive_of_negative_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.projection_globalPlusTrace_rank_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

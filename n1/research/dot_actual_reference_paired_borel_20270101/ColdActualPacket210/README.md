@@ -1,0 +1,1 @@
+Actual same doubled physical H, spinJ and actual p191 charge transpose supply exact Kramers partner for each nonzero real eigenvector. Strict trust0 EXIT0 two standard-three roots. No full ket/density or fitted comparison claimed.

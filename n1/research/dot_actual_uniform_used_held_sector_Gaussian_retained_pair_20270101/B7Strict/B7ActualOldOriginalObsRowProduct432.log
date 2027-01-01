@@ -1,0 +1,8 @@
+src/B7ActualOldOriginalObsRowProduct432.lean:26:74: warning: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.sum_mul, ̲Finset.mul_sum, ̲smul_mul_assoc, ̲mul_smul_comm,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'B7ActualOldOriginalObsGauge.berezinOf_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

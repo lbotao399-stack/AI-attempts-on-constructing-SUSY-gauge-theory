@@ -1,0 +1,57 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T02:53:37+08:00
+Original Step 16 and Euclidean coordinates 6918a44058210b1390e2ecf4390368110dde54b7
+TargetEnclosingTest input manifest 027dc78ff23819cfbaadb5b6ec638c5affa071214e30ba9368c58521cec9d6f8
+Rapid stress paper SHA256 9fc2b199a2fb1bdfe694388f37025178a810706aaf86d223c07e7fc1a95316d6
+47 upstream source pins, 47 verified object files
+31 new modules, 1 import and query file, two separate output directories
+87 public theorems, 37 public definitions and four abbreviations
+128 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 aa5ebfe724e49e7c68ac4b792bc3eebbfe6ff8f00d2a426ee73cc6dec3402329
+98ebe9ec567cb22b8631b1a736deebb14139a7718ba2078bb5f6e111faee8182 MODULES.sha256
+619ef014aa4d42309f92c4d9f23020a2a3def41dd1c91ce6551ac01abbe64c95 declarations.tsv
+8602df0f05c8b1ec926de3c381300f1ee08559a7845a3f557f8ad93dce54ab43 upstream.tsv
+10b77110fd4942dc87971909064415404bb5a9671c37978f733ca7afed3b7f35 outputs.sha256
+aea15e6f2e7f7ef2551793c6e49348606dc87e934e11c9deb146a06b826fc585 upstream-objects.sha256
+e6bd628e92720016344be7f4cb2a608f4b4013e660facde5e01d1b512b05b068 axioms.json
+cfb885e92c9a4d97c5082a69579d7c690cf474a3343378bac6b5f440399ab3ce verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetGradedClusters/Schwartz 2027-01-02T02:53:42+08:00
+ok TargetGradedClusters/Modes 2027-01-02T02:53:45+08:00
+ok TargetGradedClusters/Shell 2027-01-02T02:53:49+08:00
+ok TargetGradedClusters/Relative 2027-01-02T02:53:52+08:00
+ok TargetGradedClusters/Reconstruct 2027-01-02T02:53:56+08:00
+ok TargetGradedClusters/Box 2027-01-02T02:54:00+08:00
+ok TargetGradedClusters/Profiles 2027-01-02T02:54:03+08:00
+ok TargetGradedClusters/Shuffle 2027-01-02T02:54:07+08:00
+ok TargetGradedClusters/Triples 2027-01-02T02:54:10+08:00
+ok TargetGradedClusters/Convolution 2027-01-02T02:54:14+08:00
+ok TargetGradedClusters/Gluing 2027-01-02T02:54:17+08:00
+ok TargetGradedClusters/Degree 2027-01-02T02:54:20+08:00
+ok TargetGradedClusters/Powers 2027-01-02T02:54:24+08:00
+ok TargetGradedClusters/Logarithm 2027-01-02T02:54:27+08:00
+ok TargetGradedClusters/Euler 2027-01-02T02:54:31+08:00
+ok TargetGradedClusters/Even 2027-01-02T02:54:34+08:00
+ok TargetGradedClusters/Support 2027-01-02T02:54:38+08:00
+ok TargetGradedClusters/Factor 2027-01-02T02:54:41+08:00
+ok TargetGradedClusters/Bounds 2027-01-02T02:54:44+08:00
+ok TargetGradedClusters/Weights 2027-01-02T02:54:48+08:00
+ok TargetGradedClusters/Perturb 2027-01-02T02:54:52+08:00
+ok TargetGradedClusters/Lipschitz 2027-01-02T02:54:55+08:00
+ok TargetGradedClusters/Small 2027-01-02T02:54:58+08:00
+ok TargetGradedClusters/Sector 2027-01-02T02:55:02+08:00
+ok TargetGradedClusters/Diameter 2027-01-02T02:55:11+08:00
+ok TargetGradedClusters/Lists 2027-01-02T02:55:15+08:00
+ok TargetGradedClusters/ProductTransfer 2027-01-02T02:55:18+08:00
+ok TargetGradedClusters/Rapid 2027-01-02T02:55:22+08:00
+ok TargetGradedClusters/Anchor 2027-01-02T02:55:25+08:00
+ok TargetGradedClusters/Moments 2027-01-02T02:55:29+08:00
+ok TargetGradedClusters/Final 2027-01-02T02:55:32+08:00
+ok CheckGradedClusters 2027-01-02T02:55:35+08:00
+byte-exact
+Cold verification finished 2027-01-02T02:55:36+08:00
+Independent process, leanchecker -v --fresh CheckGradedClusters
+replaying CheckGradedClusters with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 19:54.21
+Maximum resident set size (kbytes): 8292684
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T03:13:25+08:00

@@ -1,0 +1,49 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-01T18:12:02+08:00
+Source base a75061d51e7013a41379c811b4a3e3b85fbacd57
+One-list statement tree 4fec4146cc4a385c7ce7b3372f98642fab95ab4f
+313 upstream source pins, 313 verified object files
+24 new modules, 1 import and query file, two separate output directories
+72 public theorems, 18 public definitions, 1 abbreviation
+91 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 26e7c349c545c5727243d72b411e2b750b72a5ee1de56a8fe6ebf8f697e9cc6c
+c63d04e382e5fdbd7ed433e24b926e04e458af3a5dccdff9d81b88c46617fffb MODULES.sha256
+d53a2e6191dea1b57a566141e5765dc2258d45070dfa88898291ab8b92c0079f declarations.tsv
+3c1e23ae278d4392b055c12ae4e182cb4f0fc3e44a3bae1009de57155d4739d6 upstream.tsv
+7e21b91f8e270f6ee03b42fb638a29537accb81d5a16746485c6d7aaebc7bd3a outputs.sha256
+dab0ae9007d9528beff294a689bab8fa3f25925ea962fd9f9dfc8461460449d6 upstream-objects.sha256
+f5ad93ff765afef3fd6a34235338971e8539fb0cda2ec33502b126ffefaccfcc axioms.json
+3affa7f0a2fc462eb3e8a17fdca5efdffd376a83eaffc5333e6188695c1533d4 verify.py
+Source rebuild from empty local output, upstream reused
+ok TargetBareTransport/Labels 2027-01-01T18:12:07+08:00
+ok TargetBareTransport/Words 2027-01-01T18:12:10+08:00
+ok TargetBareTransport/Physical 2027-01-01T18:12:14+08:00
+ok TargetBareTransport/Value 2027-01-01T18:12:18+08:00
+ok TargetBareTransport/Limits 2027-01-01T18:12:21+08:00
+ok TargetBareTransport/Subsequence 2027-01-01T18:12:24+08:00
+ok TargetBareTransport/Defect 2027-01-01T18:12:27+08:00
+ok TargetBareTransport/OneSlot 2027-01-01T18:12:31+08:00
+ok TargetBareTransport/SlotLinear 2027-01-01T18:12:35+08:00
+ok TargetBareTransport/Telescope 2027-01-01T18:12:38+08:00
+ok TargetBareTransport/FiniteBound 2027-01-01T18:12:41+08:00
+ok TargetBareTransport/BareLimits 2027-01-01T18:12:45+08:00
+ok TargetBareTransport/Many 2027-01-01T18:12:48+08:00
+ok TargetBareTransport/Symmetry 2027-01-01T18:12:52+08:00
+ok TargetBareTransport/LimitData 2027-01-01T18:12:55+08:00
+ok TargetBareTransport/Energy 2027-01-01T18:12:58+08:00
+ok TargetBareTransport/Mirror 2027-01-01T18:13:01+08:00
+ok TargetBareTransport/Realize 2027-01-01T18:13:04+08:00
+ok TargetBareTransport/Assemble 2027-01-01T18:13:07+08:00
+ok TargetBareTransport/Faces 2027-01-01T18:13:11+08:00
+ok TargetBareTransport/FaceTurn 2027-01-01T18:13:14+08:00
+ok TargetBareTransport/Ordered 2027-01-01T18:13:18+08:00
+ok TargetBareTransport/ProbeLimit 2027-01-01T18:13:21+08:00
+ok TargetBareTransport/Fixed 2027-01-01T18:13:24+08:00
+ok CheckBare 2027-01-01T18:13:27+08:00
+byte-exact
+Cold verification finished 2027-01-01T18:13:28+08:00
+Independent process, leanchecker -v --fresh CheckBare
+replaying CheckBare with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 21:52.12
+Maximum resident set size (kbytes): 8459364
+Exit status: 0
+Replay and integrity verification finished 2027-01-01T18:34:08+08:00

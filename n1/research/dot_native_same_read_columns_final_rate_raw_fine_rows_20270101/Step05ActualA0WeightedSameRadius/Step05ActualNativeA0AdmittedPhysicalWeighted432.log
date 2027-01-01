@@ -1,0 +1,3 @@
+'Step17Source.Occupied.Marked.rawTopNativeA0AdmittedPhysicalWeighted432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

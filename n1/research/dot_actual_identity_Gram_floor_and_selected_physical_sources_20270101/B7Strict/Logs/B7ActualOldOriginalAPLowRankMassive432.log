@@ -1,0 +1,3 @@
+'B7ActualOldOriginalObsGauge.actual_AP_massive_lowRank_plus_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

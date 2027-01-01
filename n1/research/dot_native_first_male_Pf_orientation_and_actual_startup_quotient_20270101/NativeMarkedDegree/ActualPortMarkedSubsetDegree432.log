@@ -1,0 +1,29 @@
+ActualPortMarkedSubsetDegree432.lean:24:77: warning: This simp argument is unused:
+  sum_ite_eq'
+
+Hint: Omit it from the simp argument list.
+  simp only [Matrix.transpose_apply, ̲Matrix.diagonal_apply, ̲ite_smul, ̲zero_smul,s̵u̵ ̲m_̵i̵t̵e_̵e̵q̵'̵,̵me̵m̵_univ, ̲if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortMarkedSubsetDegree432.lean:24:89: warning: This simp argument is unused:
+  mem_univ
+
+Hint: Omit it from the simp argument list.
+  simp only [Matrix.transpose_apply, ̲Matrix.diagonal_apply, ̲ite_smul, ̲zero_smul, ̲sum_ite_eq',m̵e̵m̵_̵u̵n̵
+  ̲ ̲ ̲ ̲ ̲iv̵,̵i̵f_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortMarkedSubsetDegree432.lean:24:98: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  simp only [Matrix.transpose_apply, ̲Matrix.diagonal_apply, ̲ite_smul, ̲zero_smul, ̲sum_ite_eq',
+  ̲ ̲ ̲ ̲ ̲mem_univ,̵i̵f̵_̵t̵r̵u̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortMarkedSubsetDegree432.lean:85:2: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Paper.actualPortSubsetDegreeForm432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortSubsetScaleDet432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortSubsetDegreeBerezinZero432' depends on axioms: [propext, Classical.choice, Quot.sound]

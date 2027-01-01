@@ -1,0 +1,29 @@
+ActualPortRootedEmuDressedReader432.lean:32:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortEmuReaderScaleNonzero432`:
+  [LinearOrder (Tx (CSide m B) (Fin 3))]
+  [LinearOrder (Tx (CSide m B) (Fin 3) ⊕ Tx (CSide m B) (Fin 3))]
+  [LinearOrder (Single (CSide m B) ⊕ Single (CSide m B))]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder
+  (Tx (CSide m B)
+    (Fin
+      3))] [LinearOrder
+  (Tx (CSide m B) (Fin 3) ⊕
+    Tx (CSide m B) (Fin 3))] [LinearOrder (Single (CSide m B) ⊕ Single (CSide m B))] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortRootedEmuDressedReader432.lean:55:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortOriginalPhysicalReaderDressed432`:
+  [LinearOrder (Tx (CSide m B) (Fin 3) ⊕ Tx (CSide m B) (Fin 3))]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Tx (CSide m B) (Fin 3) ⊕ Tx (CSide m B) (Fin 3))] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortRootedEmuDressedReader432.lean:113:45: warning: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵M̵a̵r̵k̵e̵d̵N̵a̵t̵i̵v̵e̵F̵i̵b̵e̵r̵P̵o̵l̵y̵4̵3̵2̵,̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵m̵a̵p̵_̵s̵m̵u̵l̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲M̲a̲r̲k̲e̲d̲N̲a̲t̲i̲v̲e̲F̲i̲b̲e̲r̲P̲o̲l̲y̲4̲3̲2̲,̲ ̲m̲a̲p̲_̲s̲m̲u̲l̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortEmuCanonicalEndpoint432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortEmuReaderScaleNonzero432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortOriginalPhysicalReaderDressed432' depends on axioms: [propext, Classical.choice, Quot.sound]

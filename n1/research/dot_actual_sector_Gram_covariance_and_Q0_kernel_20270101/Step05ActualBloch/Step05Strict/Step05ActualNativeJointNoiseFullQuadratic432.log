@@ -1,0 +1,19 @@
+Step05ActualNativeJointNoiseFullQuadratic432.lean:62:39: warning: This simp argument is unused:
+  actualOldPhysicalInsertedFieldZero432
+
+Hint: Omit it from the simp argument list.
+  simp only [̵z̵e̵r̵o̵_̵s̵m̵u̵l̵,̵P̵i̵.̵z̵e̵r̵o̵_̵a̵p̵p̵l̵y̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵P̵h̵y̵s̵i̵c̵a̵l̵I̵n̵s̵e̵r̵t̵e̵d̵F̵i̵e̵l̵d̵Z̵e̵r̵o̵4̵3̵2̵]̵[̲z̲e̲r̲o̲_̲s̲m̲u̲l̲,̲ ̲P̲i̲.̲z̲e̲r̲o̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeJointNoiseFullQuadratic432.lean:66:13: warning: This simp argument is unused:
+  actualOldFrameExpZero432
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵c̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵F̵r̵a̵m̵e̵E̵x̵p̵Z̵e̵r̵o̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵R̵a̵w̵P̵r̵e̵d̵i̵c̵t̵o̵r̵F̵l̵a̵t̵V̵a̵l̵u̵e̵4̵3̵2̵ ̵(̵h̵N̵M̵:̵=̵h̵N̵M̵)̵[̲h̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲R̲a̲w̲P̲r̲e̲d̲i̲c̲t̲o̲r̲F̲l̲a̲t̲V̲a̲l̲u̲e̲4̲3̲2̲ ̲(̲h̲N̲M̲ ̲:̲=̲ ̲h̲N̲M̲)̲ T axialDecode member decode δF δQ Cn a e
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲b hδ hsmall hQpos hδQ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeJointNoiseFullQuadratic432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

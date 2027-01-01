@@ -1,0 +1,38 @@
+ActualPortAuxPhysicalContact432.lean:27:115: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵T̵a̵r̵g̵e̵t̵C̵h̵a̵r̵g̵e̵L̵i̵g̵h̵t̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵f̵o̵u̵r̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲T̲a̲r̲g̲e̲t̲C̲h̲a̲r̲g̲e̲L̲i̲g̲h̲t̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲F̲i̲n̲.̲s̲u̲m̲_̲u̲n̲i̲v̲_̲f̲o̲u̲r̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortAuxPhysicalContact432.lean:44:57: warning: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵A̵u̵x̵P̵h̵y̵s̵i̵c̵a̵l̵C̵h̵a̵r̵g̵e̵4̵3̵2̵,̵s̵p̵i̵n̵,̵j̵u̵m̵p̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵_̵a̵p̵p̵l̵y̵,̵h̵,̵N̵e̵.̵s̵y̵m̵m̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲A̲u̲x̲P̲h̲y̲s̲i̲c̲a̲l̲C̲h̲a̲r̲g̲e̲4̲3̲2̲,̲ ̲s̲p̲i̲n̲,̲ ̲j̲u̲m̲p̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortAuxPhysicalContact432.lean:49:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortAuxPhysicalRow432`:
+  [LinearOrder (AuxTx432 N)]
+  [LinearOrder (AuxTx432 N ⊕ AuxTx432 N)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (AuxTx432 N)] [LinearOrder (AuxTx432 N ⊕ AuxTx432 N)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortAuxPhysicalContact432.lean:93:59: warning: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵C̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵A̵u̵x̵P̵h̵y̵s̵i̵c̵a̵l̵C̵h̵a̵r̵g̵e̵4̵3̵2̵,̵s̵p̵i̵n̵,̵j̵u̵m̵p̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]̵[̲C̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲A̲u̲x̲P̲h̲y̲s̲i̲c̲a̲l̲C̲h̲a̲r̲g̲e̲4̲3̲2̲,̲ ̲s̲p̲i̲n̲,̲ ̲j̲u̲m̲p̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortAuxPhysicalContact432.lean:93:82: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵C̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵A̵u̵x̵P̵h̵y̵s̵i̵c̵a̵l̵C̵h̵a̵r̵g̵e̵4̵3̵2̵,̵s̵p̵i̵n̵,̵j̵u̵m̵p̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]̵[̲C̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲A̲u̲x̲P̲h̲y̲s̲i̲c̲a̲l̲C̲h̲a̲r̲g̲e̲4̲3̲2̲,̲ ̲s̲p̲i̲n̲,̲ ̲j̲u̲m̲p̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲k̲r̲o̲n̲e̲c̲k̲e̲r̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortAuxPhysicalContactSix432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxPhysicalBilinear432' depends on axioms: [propext, Classical.choice, Quot.sound]

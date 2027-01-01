@@ -1,0 +1,23 @@
+ActualOldNativeAffectedComponentAbsorption432.lean:21:62: warning: Variable name `hε` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldNativeAffectedComponentAbsorption432.lean:36:30: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldNativeAffectedComponentAbsorption432.lean:40:28: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldNativeAffectedComponentAbsorption432.lean:36:30: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldNativeAffectedComponentAbsorption432.lean:40:28: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualOldNativeAffectedCountAbsorptionScalar432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeVeryLargeEnergyLower432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

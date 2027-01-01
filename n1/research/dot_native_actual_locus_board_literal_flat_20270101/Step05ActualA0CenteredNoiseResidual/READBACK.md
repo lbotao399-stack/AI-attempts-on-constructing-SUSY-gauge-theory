@@ -1,0 +1,1 @@
+Native Lean 4.32 -j1 --trust=0 EXIT0 standard3. Same actual native A0B and original zero center, actual joint all-mode bond read, true A0AliasVector and actual B coarse DFT amplitude; exact frame zero DFT and one B subtraction reconstruct original A0CoarseResidual. Independent B1 ACCEPT c2caff3c/d68cbdd9. No complete normal, Compared or score.

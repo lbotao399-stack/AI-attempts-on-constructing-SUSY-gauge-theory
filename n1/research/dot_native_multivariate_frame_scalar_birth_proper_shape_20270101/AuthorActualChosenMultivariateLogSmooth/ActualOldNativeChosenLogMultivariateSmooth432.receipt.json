@@ -1,0 +1,20 @@
+{
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "canonicalOverlay": "Jan01-1859-physical-priority10 (strict common closure + exact installed actual source objects)",
+  "command": "lean -j1 --trust=0 -o module.olean module.lean",
+  "directImportObjects": {
+    "ActualOldNativeChosenLogDerivative432": "1279e39047c37007bdbacb6bffabb1125cf41916c80731b709f9fb086198fd26"
+  },
+  "directImportSourceSHA256": {
+    "ActualOldNativeChosenLogDerivative432": "3172150f49cc7253d25b5f08a9bc3f763e8d364773e161c9871187db46b0937c"
+  },
+  "exit": 0,
+  "logSHA256": "d15218651e967204a5a9f717eec89f28de7280773c5cb99f065b022edb9aa5cd",
+  "module": "ActualOldNativeChosenLogMultivariateSmooth432",
+  "objectSHA256": "ace48cdee77bec764cdf2994ff7139ee650b43c332714658e4da14db98c2f9d3",
+  "sourceSHA256": "42562d6f72858c574845890f00be0f51d74a28efe95c460fe95fce8b978cbc24"
+}

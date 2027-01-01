@@ -1,0 +1,2 @@
+'Paper.actualPortPhysicalSigmaGenerator432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalDressedGenerator432' depends on axioms: [propext, Classical.choice, Quot.sound]

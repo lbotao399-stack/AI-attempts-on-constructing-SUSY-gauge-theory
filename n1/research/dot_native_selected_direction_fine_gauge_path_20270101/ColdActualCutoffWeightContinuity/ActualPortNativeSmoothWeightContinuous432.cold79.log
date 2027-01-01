@@ -1,0 +1,2 @@
+'Paper.actualPortNativeFaceCutoffContinuous432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeSmoothWeightContinuous432' depends on axioms: [propext, Classical.choice, Quot.sound]

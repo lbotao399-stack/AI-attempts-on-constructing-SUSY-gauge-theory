@@ -1,0 +1,1 @@
+Exact generic local inner/outer C^k composition bound4851659a/log9aafbaba via true common open germ and within→actual derivative, factorial k! C D^k. Finite Pi actual exact projection component sup derivative6da4cf83/log8fec2f38, no cardinal factor. Native std3+B1 ACCEPT. No original branch population inferred.

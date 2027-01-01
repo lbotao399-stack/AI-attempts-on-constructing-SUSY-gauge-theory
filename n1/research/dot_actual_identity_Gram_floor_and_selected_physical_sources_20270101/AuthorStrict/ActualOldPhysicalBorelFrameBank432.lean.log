@@ -1,0 +1,25 @@
+elaboration took 365ms
+typeclass inference of PseudoEMetricSpace took 107ms
+typeclass inference of Nonempty took 153ms
+typeclass inference of Nonempty took 128ms
+'Step17Source.Occupied.HardTwo.actualOldPhysicalBorelFrameBank432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 0.0314ms
+	congr simp thm 45.6ms
+	elaboration 384ms
+	fix level params 0.077ms
+	instantiate metavars 0.16ms
+	interpretation 0.119ms
+	let-to-have transformation 0.0305ms
+	linting 35.3ms
+	overlappingInstancesLinter 3.38ms
+	parsing 3.32ms
+	process pre-definitions 7.24ms
+	share common exprs 0.608ms
+	simp 2.13ms
+	tactic execution 41.2ms
+	tacticAnalysis 7.77ms
+	type checking 97.9ms
+	typeclass inference 1.19s

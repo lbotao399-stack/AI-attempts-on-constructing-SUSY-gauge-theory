@@ -1,0 +1,57 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T03:16:25+08:00
+Original Step 16 and Euclidean coordinates 6918a44058210b1390e2ecf4390368110dde54b7
+TargetEnclosingTest input manifest 027dc78ff23819cfbaadb5b6ec638c5affa071214e30ba9368c58521cec9d6f8
+TargetGradedClusters input manifest 98ebe9ec567cb22b8631b1a736deebb14139a7718ba2078bb5f6e111faee8182
+Rapid stress paper SHA256 9fc2b199a2fb1bdfe694388f37025178a810706aaf86d223c07e7fc1a95316d6
+78 upstream source pins, 78 verified object files
+30 new modules, 1 import and query file, two separate output directories
+94 public theorems, 44 public definitions and four abbreviations
+142 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 b15e2c11957c180b5c93f4a6b2d9a159e5dc781166faa16e1f0c67e6f2c1c5cc
+1ba075acdca8dc76afc9cb2bd6683c1e7c3c26bc7e607bbf543431f3e375e9f6 MODULES.sha256
+0d7f09c36b7bb2565baee26bdd7baec76f0be596c566608524e6258cf47627d1 declarations.tsv
+34408f4b0ec7048101c6be60d22ddf4aa9b7cc82ed5016947285f57e4c9bee94 upstream.tsv
+ecf1e4e8b3de3705ade9974d0a07833dc0676b3084f39d7d2b7aa4f1d0ca27dc outputs.sha256
+8aed39c83fb5b832c52314fbf769c40d58283703355ba5e785a4c3a026257cd1 upstream-objects.sha256
+92ce473d200c78390984d91456c497989580ea2a953231f742a35149107ea737 axioms.json
+ab6e4794092fc1e3c9ccfbea8db0f8b0095e40b3f9036bdca1090c99efa67bd3 verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetPlaneJets/Spatial 2027-01-02T03:16:31+08:00
+ok TargetPlaneJets/Families 2027-01-02T03:16:35+08:00
+ok TargetPlaneJets/Secant 2027-01-02T03:16:38+08:00
+ok TargetPlaneJets/Gradient 2027-01-02T03:16:42+08:00
+ok TargetPlaneJets/Dressing 2027-01-02T03:16:46+08:00
+ok TargetPlaneJets/Frequency 2027-01-02T03:16:50+08:00
+ok TargetPlaneJets/Wave 2027-01-02T03:16:54+08:00
+ok TargetPlaneJets/BoxDerivative 2027-01-02T03:16:58+08:00
+ok TargetPlaneJets/Sizes 2027-01-02T03:17:01+08:00
+ok TargetPlaneJets/Reduced 2027-01-02T03:17:05+08:00
+ok TargetPlaneJets/Factor 2027-01-02T03:17:09+08:00
+ok TargetPlaneJets/Normalize 2027-01-02T03:17:12+08:00
+ok TargetPlaneJets/Uniform 2027-01-02T03:17:16+08:00
+ok TargetPlaneJets/Sector 2027-01-02T03:17:20+08:00
+ok TargetPlaneJets/Plane 2027-01-02T03:17:23+08:00
+ok TargetPlaneJets/Coordinates 2027-01-02T03:17:27+08:00
+ok TargetPlaneJets/Absolute 2027-01-02T03:17:32+08:00
+ok TargetPlaneJets/SumDerivative 2027-01-02T03:17:36+08:00
+ok TargetPlaneJets/Entries 2027-01-02T03:17:40+08:00
+ok TargetPlaneJets/Read 2027-01-02T03:17:44+08:00
+ok TargetPlaneJets/Incidence 2027-01-02T03:17:47+08:00
+ok TargetPlaneJets/Diagonal 2027-01-02T03:17:51+08:00
+ok TargetPlaneJets/Monomial 2027-01-02T03:17:55+08:00
+ok TargetPlaneJets/Leibniz 2027-01-02T03:17:58+08:00
+ok TargetPlaneJets/Truncate 2027-01-02T03:18:02+08:00
+ok TargetPlaneJets/Pullback 2027-01-02T03:18:06+08:00
+ok TargetPlaneJets/Polynomial 2027-01-02T03:18:09+08:00
+ok TargetPlaneJets/Weights 2027-01-02T03:18:13+08:00
+ok TargetPlaneJets/Incident 2027-01-02T03:18:16+08:00
+ok TargetPlaneJets/Final 2027-01-02T03:18:20+08:00
+ok CheckPlaneJets 2027-01-02T03:18:23+08:00
+byte-exact
+Cold verification finished 2027-01-02T03:18:23+08:00
+Independent process, leanchecker -v --fresh CheckPlaneJets
+replaying CheckPlaneJets with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 19:52.58
+Maximum resident set size (kbytes): 8297248
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T03:36:07+08:00

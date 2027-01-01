@@ -1,0 +1,28 @@
+src/XuGap/ActualU2PairPfStandard.lean:50:8: warning: This simp argument is unused:
+  Fin.prod_univ_two
+
+Hint: Omit it from the simp argument list.
+  simp [F̵i̵n̵.̵p̵r̵o̵d̵_̵u̵n̵i̵v̵_̵t̵w̵o̵,̵Int.units_mul_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU2PairPfStandard.lean:50:26: warning: This simp argument is unused:
+  Int.units_mul_self
+
+Hint: Omit it from the simp argument list.
+  simp [Fin.prod_univ_two,̵I̵n̵t̵.̵u̵n̵i̵t̵s̵_̵m̵u̵l̵_̵s̵e̵l̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU2PairPfStandard.lean:74:47: warning: This simp argument is unused:
+  sign_swap
+
+Hint: Omit it from the simp argument list.
+  simp [̵p̵a̵i̵r̵M̵a̵t̵r̵i̵x̵,̵h̵h̵,̵s̵i̵g̵n̵_̵s̵w̵a̵p̵,̵s̵h̵o̵w̵ ̵(̵0̵:̵F̵i̵n̵ ̵2̵)̵≠̵1̵[̲p̲a̲i̲r̲M̲a̲t̲r̲i̲x̲,̲ ̲h̲h̲,̲ ̲s̲h̲o̲w̲ ̲(̲0̲ ̲:̲ ̲F̲i̲n̲ ̲2̲)̲ ̲≠̲ ̲1̲ by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU2PairPfStandard.lean:91:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```

@@ -1,0 +1,18 @@
+b1-resume/ActualOldNativeRawAllForwardTreeAverageStage432.lean:106:6: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+b1-resume/ActualOldNativeRawAllForwardTreeAverageStage432.lean:106:39: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+b1-resume/ActualOldNativeRawAllForwardTreeAverageStage432.lean:109:6: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+'Step17Source.Occupied.Marked.actualOldNativeRawAllForwardFixedTreeStage432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawAllForwardTreeAverageStage432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativePhysicalTreeReferenceNonneg432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativePhysicalTreeReferenceUnit432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawAllForwardTreeProductStage432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

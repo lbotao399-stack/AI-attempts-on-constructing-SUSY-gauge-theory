@@ -1,0 +1,9 @@
+ActualPortExteriorReflectionReversal432.lean:31:24: warning: This simp argument is unused:
+  neg_one_smul
+
+Hint: Omit it from the simp argument list.
+  simp only [̵s̵m̵u̵l̵_̵n̵e̵g̵,̵n̵e̵g̵_̵o̵n̵e̵_̵s̵m̵u̵l̵,̵m̵u̵l̵_̵n̵e̵g̵,̵n̵e̵g̵_̵s̵m̵u̵l̵,̵m̵u̵l̵_̵o̵n̵e̵]̵[̲s̲m̲u̲l̲_̲n̲e̲g̲,̲ ̲m̲u̲l̲_̲n̲e̲g̲,̲ ̲n̲e̲g̲_̲s̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲o̲n̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortExteriorMoveGen432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortExteriorReverse432' depends on axioms: [propext, Classical.choice, Quot.sound]

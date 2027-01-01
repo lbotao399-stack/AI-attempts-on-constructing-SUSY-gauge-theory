@@ -1,0 +1,55 @@
+ActualOldNativeTreeRelativeFinePlaquettesComplete432.lean:35:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeRawLocalOffsetBound432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeTreeRelativeFinePlaquettesComplete432.lean:56:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeRawLocalRootFineCenter432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeTreeRelativeFinePlaquettesComplete432.lean:62:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeRawLocalRouteAtFineCenter432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativeRawLocalTreeRouteEnd432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawLocalTreeRouteLen432' depends on axioms: [propext, Quot.sound]
+ActualOldNativeTreeRelativeFinePlaquettesComplete432.lean:123:38: warning: This simp argument is unused:
+  stepEnd
+
+Hint: Omit it from the simp argument list.
+  simp only [signedTransport, ̲stepUnit,s̵t̵e̵p̵E̵n̵d̵,̵ ̲mul_one, ̲endSigned]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeTreeRelativeFinePlaquettesComplete432.lean:123:54: warning: This simp argument is unused:
+  endSigned
+
+Hint: Omit it from the simp argument list.
+  simp only [̵s̵i̵g̵n̵e̵d̵T̵r̵a̵n̵s̵p̵o̵r̵t̵,̵s̵t̵e̵p̵U̵n̵i̵t̵,̵s̵t̵e̵p̵E̵n̵d̵,̵m̵u̵l̵_̵o̵n̵e̵,̵e̵n̵d̵S̵i̵g̵n̵e̵d̵]̵[̲s̲i̲g̲n̲e̲d̲T̲r̲a̲n̲s̲p̲o̲r̲t̲,̲ ̲s̲t̲e̲p̲U̲n̲i̲t̲,̲ ̲s̲t̲e̲p̲E̲n̲d̲,̲ ̲m̲u̲l̲_̲o̲n̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeTreeLinkRouteTransport432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeTreeLinkRouteLength432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeTreeInternalCopyRelative432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeTreeCrossingCopyRelative432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeTreeRelativeFromOriginalRawQ432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeTreeRelativeFromFinePlaquettes432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawLocalTreeMaskReadsOne432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

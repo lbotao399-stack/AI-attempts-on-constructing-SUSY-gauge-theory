@@ -1,0 +1,6 @@
+'B7ActualOldOriginalObsGauge.oldAContactIndexTwo_normalized_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.oldPContactIndexTwo_normalized_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

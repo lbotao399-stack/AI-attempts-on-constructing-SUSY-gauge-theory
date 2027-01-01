@@ -1,0 +1,11 @@
+'B7ActualOldOriginalObsGauge.actual_P_pointwise_massive_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_A_physicalWeight_eq_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_physicalWeight_eq_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_A_positiveMass_physical_sameLaw_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_positiveMass_physical_sameLaw_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

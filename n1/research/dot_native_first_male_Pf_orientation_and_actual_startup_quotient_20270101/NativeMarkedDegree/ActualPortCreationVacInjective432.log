@@ -1,0 +1,9 @@
+ActualPortCreationVacInjective432.lean:58:21: warning: This simp argument is unused:
+  hts
+
+Hint: Omit it from the simp argument list.
+  simp [basisKet,h̵t̵s̵,̵ ̲Ne.symm hts]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortCreationVacBasis432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortCreationVacInjective432' depends on axioms: [propext, Classical.choice, Quot.sound]

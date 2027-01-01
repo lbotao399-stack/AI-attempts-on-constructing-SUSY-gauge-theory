@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "YM.CF.Font.Rise": "13a3466eb088f44f66c287f11dcabf8883e2e8a5a5939f08b02fb60a84d0cc66",
+    "YM.CF.Tap.Pallet": "4db17e36b06788016688cae36b7331cb24f9338dd38e28571b0811f13a8e0972"
+  },
+  "exit": 0,
+  "logSHA256": "7b1cf298f4f05911ae84a1e21da51ca0f594f11ea54adcb434d1bcf347dbbb61",
+  "module": "YM.CF.Tap.Camper",
+  "objectSHA256": "57741f00183908de3623c7fe7a07c0038d5bb7c5aedc134bb164880437af3447",
+  "source": "YM/CF/Tap/Camper.lean",
+  "sourceSHA256": "939856fbaf011437ebf914d2808000cea0d997dbf24841a2edb6aa69cc541cef"
+}

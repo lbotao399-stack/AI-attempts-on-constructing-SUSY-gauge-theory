@@ -1,0 +1,1 @@
+Exact original L0 weighted rows+columns c0495b64/log7171bc6d native strict trust0 std3, B1 ACCEPT. Same finite four-term T0 polynomial, literal Rfine transpose/Pfine, physical X0, α T0³ X0. Before physical period with actual component caps and native metric. No full Q0 weighted inverse or uniform bank inferred.

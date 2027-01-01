@@ -1,0 +1,15 @@
+'Step17Source.Occupied.Marked.actualOldNativeT0RegisteredAxialFactorLower432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeLiteralT0EligibleRootForOrder432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeLiteralT0EligibleRoot432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeExistingT0EligibleRootForOrder432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeExistingT0EligibleRoot432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

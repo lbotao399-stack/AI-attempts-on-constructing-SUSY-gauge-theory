@@ -1,0 +1,2 @@
+# Exact finite quadratic coefficient collection
+Abstract finite ring algebra linear form product preserves ordered multiplication, explicitly reorders only finite scalar-index summation and combines exact coefficients. Specializes to actual native physical Grassmann local generators at one site, no artificial coefficients or sign. Native trust0 EXIT0 both roots standard three axioms. This helper supports the actual signed reflected coefficient client; no physical correlation or limit on its own.

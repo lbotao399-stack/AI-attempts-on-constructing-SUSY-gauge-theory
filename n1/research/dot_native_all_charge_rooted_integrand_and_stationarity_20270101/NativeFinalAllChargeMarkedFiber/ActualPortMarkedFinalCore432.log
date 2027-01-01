@@ -1,0 +1,55 @@
+'Paper.actualPortMarkedLiteralSummandZero432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedLiteralFiniteCollapse432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedChargeBoundTerm432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedLiteralTermUnderChargeZero432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedReducedRead432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedFourGaussExpand432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedReducedGaussExpand432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedFullToReduced432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedNativeFiberRead432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedNativeFiberReferenceCross432' depends on axioms: [propext, Classical.choice, Quot.sound]
+ActualPortMarkedFinalCore432.lean:395:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortCCPut432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortMarkedFinalCore432.lean:405:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortCCSum432`:
+  [Fintype n]
+  [LinearOrder n]
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [LinearOrder n] [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortMarkedNativeRawBeam432' depends on axioms: [propext, Classical.choice, Quot.sound]
+ActualPortMarkedFinalCore432.lean:497:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortMarkedComplementProjection432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortMarkedFinalCore432.lean:505:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortMarkedComplementTrace432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortMarkedNativeFiberUnderChargeZero432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedNativeFiberComplement432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedNativeFiberOffChargeZero432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedNativeRawOffChargeBeam432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortMarkedAllChargeBeam432' depends on axioms: [propext, Classical.choice, Quot.sound]
+ActualPortMarkedFinalCore432.lean:621:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortSigmaPrefixAppend432`:
+  [LinearOrder n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortMarkedFinalCore432.lean:626:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortNativePrefixAppend432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortMarkedComplexWords432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,19 @@
+Step05ActualNativeFlatRootedDerivativeSplit432.lean:94:72: warning: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵c̵u̵r̵v̵a̵t̵u̵r̵e̵,̵c̵o̵l̵o̵r̵C̵o̵e̵f̵f̵,̵t̵r̵a̵c̵e̵R̵e̵a̵l̵,̵M̵a̵t̵r̵i̵x̵.̵t̵r̵a̵c̵e̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵t̵w̵o̵,̵q̵u̵a̵t̵,̵f̵u̵n̵d̵_̵o̵n̵e̵]̵[̲c̲u̲r̲v̲a̲t̲u̲r̲e̲,̲ ̲c̲o̲l̲o̲r̲C̲o̲e̲f̲f̲,̲ ̲t̲r̲a̲c̲e̲R̲e̲a̲l̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲r̲a̲c̲e̲,̲ ̲F̲i̲n̲.̲s̲u̲m̲_̲u̲n̲i̲v̲_̲t̲w̲o̲,̲ ̲q̲u̲a̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲f̲u̲n̲d̲_̲o̲n̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeFlatRootedDerivativeSplit432.lean:94:106: warning: This simp argument is unused:
+  quat
+
+Hint: Omit it from the simp argument list.
+  simp [curvature, ̲colorCoeff, ̲traceReal, ̲Matrix.trace, ̲Matrix.mul_apply,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Fin.sum_univ_two,q̵u̵a̵t̵,̵ ̲fund_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeFlatRootedDerivative432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

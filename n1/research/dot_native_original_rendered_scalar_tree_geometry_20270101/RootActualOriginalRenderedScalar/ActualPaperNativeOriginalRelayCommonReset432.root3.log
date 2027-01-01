@@ -1,0 +1,6 @@
+'Paper.actualPaperNativeOriginalScaleZSmul432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOriginalFireSmul432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOriginalResetCarrier432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOriginalResetIntegrated432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOriginalResetStove432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOriginalCommonResetRelay432' depends on axioms: [propext, Classical.choice, Quot.sound]

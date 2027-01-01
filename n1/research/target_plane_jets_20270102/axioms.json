@@ -1,0 +1,704 @@
+{
+  "TargetPlaneJets.Conserving": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.Input": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.Local": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.Momentum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.Parameters": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.Prices": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.RegularFactor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.Trans": [],
+  "TargetPlaneJets.actual_merged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.actual_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.add_terms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.along": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.amplitude": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.amplitude_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.at_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.axis_derivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.blockSum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.block_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.block_conserving": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.block_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.box_derivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.budget": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.coefficient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.compact_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.component": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.conserving": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.continuous_jets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.coordinate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.core": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.core_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.core_fit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.difference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.displacement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.divergence_budget": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.dress": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.dress_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.dress_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.dress_fit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.dress_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.entries": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.envelope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.evaluation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.exact_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.expQuot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.exponent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.exponent_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.exponent_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.exponential_difference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.factor_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.factorial_ratio": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.finite_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.fixed_degree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.fixed_uniform": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.forgetOrigin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.forget_insert": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.gradient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.gradient_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.gradient_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.gradient_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.gradient_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.gradient_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.incident": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.increment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.insertOrigin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.insert_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.insert_forget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.insert_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.insert_succ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.insert_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.insertion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.jet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.lengthScale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.length_ge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.letter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.letter_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.level_rule": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.linearPhase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.linear_diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.mapped_jet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.merge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.merge_budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.merge_plane": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.monomial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.monomial_at_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.monomial_regular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.negative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.offset": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.offset_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.operator_derivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.params": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.params_small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.piece": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.piece_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.place": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.planeEquiv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.profile": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.profile_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.pullback": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.pure_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.quotient_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.quotient_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.quotient_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.ray": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.reduced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.reduced_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.reduced_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.reindex": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.restrict_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.scaled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.sec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.sec_regular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.section_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.sector_jets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.sector_prices": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.series": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.shift_coefficient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.shift_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.shift_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.shift_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.shiftedWeight": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.slice_derivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.slope_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.slopes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.spatial_jets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.sum_derivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.tensor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.tensor_regular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.term": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.term_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.testAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.test_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.through": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.uniform_size": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.unitAxis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.upper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.vector": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.wave": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.wave_regular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetPlaneJets.wave_section": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

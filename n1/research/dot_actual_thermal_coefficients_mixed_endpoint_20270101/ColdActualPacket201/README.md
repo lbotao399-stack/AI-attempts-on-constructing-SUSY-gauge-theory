@@ -1,0 +1,1 @@
+Strict packed mass Fourier sign and ordered coefficient congruence. Common i phase converts negative X mass to positive, exact native Fourier F=−JX under actual cut block, J²=−1, and supplied Jᵀ C J=C then ordered quadratic contraction preserves each noncommuting product. One std3 root. Actual physical charge specialization still separate, no packed full heat.

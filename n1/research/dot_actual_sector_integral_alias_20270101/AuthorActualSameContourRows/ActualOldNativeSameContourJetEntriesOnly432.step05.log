@@ -1,0 +1,17 @@
+ActualOldNativeSameContourJetEntriesOnly432.lean:65:24: warning: This simp argument is unused:
+  norm_iteratedFDeriv_zero
+
+Hint: Omit it from the simp argument list.
+  simp [̵n̵o̵r̵m̵_̵i̵t̵e̵r̵a̵t̵e̵d̵F̵D̵e̵r̵i̵v̵_̵z̵e̵r̵o̵,̵m̵u̵l̵_̵n̵o̵n̵n̵e̵g̵[̲m̲u̲l̲_̲n̲o̲n̲n̲e̲g̲ (h0 z) (hJ z)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeSameContourJetEntriesOnly432.lean:69:22: warning: This simp argument is unused:
+  norm_iteratedFDeriv_zero
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵n̵o̵r̵m̵_̵i̵t̵e̵r̵a̵t̵e̵d̵F̵D̵e̵r̵i̵v̵_̵z̵e̵r̵o̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeSameContourJetEntry432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

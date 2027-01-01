@@ -1,0 +1,20 @@
+[
+  {
+    "module": "ActualOldNativeAffineSignedCenteredOffset432",
+    "source": "ActualOldNativeAffineSignedCenteredOffset432.lean",
+    "sha256": "b45c129fab7af3c9faccdfd8d7aa1e88bc00625c1e39c760334c8354ed6636cd",
+    "originRelative": "ActualOldNativeAffineSignedCenteredOffset432.lean"
+  },
+  {
+    "module": "ActualOldNativeAffineSignedReplicaCrossing432",
+    "source": "ActualOldNativeAffineSignedReplicaCrossing432.lean",
+    "sha256": "e37b06a48ba47a6477a7e4e832089957753cdaf5c86ab13a8d07faf7693217c0",
+    "originRelative": "ActualOldNativeAffineSignedReplicaCrossing432.lean"
+  },
+  {
+    "module": "ActualOldNativeAffineSignedReplicaCommute432",
+    "source": "ActualOldNativeAffineSignedReplicaCommute432.lean",
+    "sha256": "6a4eac0713ded1a950c8f0f96ad973c605d7fb9699151e5b73bd213f5ea0a5df",
+    "originRelative": "ActualOldNativeAffineSignedReplicaCommute432.lean"
+  }
+]

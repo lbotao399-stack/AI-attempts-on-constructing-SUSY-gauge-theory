@@ -1,0 +1,8 @@
+'XuGap.ActualAffectedNativeCoarseSource851.actualCoarseVectorIdentity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualAffectedNativeCoarseSource851.actualCoarseSource' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualAffectedNativeCoarseSource851.coarseCoefRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualAffectedNativeCoarseSource851.coarseCoefColumn' depends on axioms: [propext, Classical.choice, Quot.sound]

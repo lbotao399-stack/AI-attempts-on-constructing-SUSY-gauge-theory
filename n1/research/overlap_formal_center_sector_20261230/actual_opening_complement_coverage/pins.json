@@ -1,0 +1,411 @@
+{
+  "assembled_files": 16547,
+  "assembled_tree": "c7e69ac4ebaedb01cbee8e89bdcf4886e12ee671",
+  "base": {
+    "commit": "2132234d97c878a75827fbc268fe8642d228f42d",
+    "tree": "967f700802ecee881992ac170871f40dbf43e6eb"
+  },
+  "client": {
+    "b64": "libfile_fde3_f-16374ea1fd34819190d3acae3b570cbe_ac4d8ffdf50881918bae4c0128691740",
+    "base": "2132234d97c878a75827fbc268fe8642d228f42d",
+    "commit": "e3e62d0e2ee696eaca6c353433b8f178c23ff52a",
+    "lane_tree": "d1a5c4b42af495e04ef8d6f9eb4520ed3ac68207",
+    "path": "n1/research/overlap_formal_center_sector_20261230/actual_pf_client",
+    "pins_sha256": "abd67709e6ad9a93074c0a39610f23738e49e9afe38543ebef7ce511496b03c7",
+    "sha256": "b34d228a5a2df4b64424c4ff481730f74342217605b6b409577f91e96291bf0d",
+    "tree": "f5989d6302e7c8907ecfb4755ef3afe4f1668192"
+  },
+  "contact": {
+    "b64": "libfile_fde3_f-54ac939de4108191ad070d04ce4052cb_ac4d8ffdf50881918bae4c0128691740",
+    "base": "2132234d97c878a75827fbc268fe8642d228f42d",
+    "commit": "db304286e4aee88ccf2dcbe86e4de706653d35c0",
+    "lane_tree": "35d33b7677863e5045753a692d55d8b5ff7ebe2c",
+    "path": "n1/research/overlap_formal_center_sector_20261230/actual_contact_rows",
+    "pins_sha256": "d143d59b8e459fa42404806bf715965778d560a261ce7249ab61a42f0f5735d5",
+    "sha256": "2aebfa45ab041f6f1ba169d4044f217130c5827a0837c6a575b6868260e599b3",
+    "tree": "1bdc6014e6443c686cb7e1a25f63cb226f0ab7fa"
+  },
+  "coordination_snapshot": "4ec2067ae929cc6d6afc113a77720cc219719e1e",
+  "donor": {
+    "commit": "986dd35e0c0c930b90b0cd5886fb066ff7126be0",
+    "tree": "91795db484ac3175bc4de69403ee9ddd356db381"
+  },
+  "frozen": {
+    "commit": "f16318c1a7f9c442db24e901d70bd5e6a54a14a5",
+    "tree": "e8df6fc3b0e18f4d3445a6c61b0649a72366b286"
+  },
+  "higher": {
+    "b64": "libfile_fde3_f-ac3999632078819188c2ca1dc7d99e65_ac4d8ffdf50881918bae4c0128691740",
+    "base": "2132234d97c878a75827fbc268fe8642d228f42d",
+    "commit": "16d3c3388c4ee82517a573a7b65eded3f7df2d18",
+    "lane_tree": "1ec95e3850723622e12b473ac97b13b7ead7081d",
+    "path": "n1/research/overlap_formal_center_sector_20261230/actual_higher_saturation_budget",
+    "pins_sha256": "937485a221cf5ace7d887885803c0f3f7e231cc25c55562f81bc5391ba2ae57b",
+    "sha256": "5c08e518918e773fb4ac203923762e8f62400b54c3e600d6d6f8619d9e9ced7d",
+    "tree": "8ea561a0221479414238b1dbaf20d68d44b36fc5"
+  },
+  "integral": {
+    "b64": "libfile_fde3_f-546196e01ba081918e17d479dbc1d5ba_ac4d8ffdf50881918bae4c0128691740",
+    "base": "2132234d97c878a75827fbc268fe8642d228f42d",
+    "commit": "7ffe0f82ca6d2f6b31e2874357b1a18f927b5274",
+    "lane_tree": "931164b785f6c1348d9c87cc3c2d05fd3eaa50c3",
+    "path": "n1/research/overlap_formal_center_sector_20261230/actual_contact_integral",
+    "pins_sha256": "18c47f0fb6b0762ee15e274088fbfc3f69de6afd806fe8913fd810fcdc4b15cf",
+    "sha256": "05a2595fbd006ea6923c71200db99b941efb1c6d497a9fbbf9d1bdc505268fa0",
+    "tree": "953a44a624e435ca0fd88f32d986eb11a158c845"
+  },
+  "lean": "Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "lean419": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "main_files": {
+    "AGENTS.md": {
+      "blob": "0f53032d968cd97cbd7337640bdda7811d4c02fc",
+      "sha256": "5a1a18de20bffd5cf10c095e1c33a4af4173da0435ed2436faa82c653d39bf78"
+    },
+    "CONTRIBUTING.md": {
+      "blob": "09eedfc50ffcbb8c176fccbc5491d930aa75695d",
+      "sha256": "3d72043e082ee626b473e8d6ffd2bb3888e81164905f671dd394d92726003621"
+    },
+    "COORDINATION.md": {
+      "blob": "acae869c8a638970385346f40ac80d525a557b02",
+      "sha256": "5df4b075ba3074c4b26f2b68be24d210c47a2c4674b9cc162f6ac9455477f4ea"
+    },
+    "NOVEMBER-CONSTRUCTION-PRIORITY.md": {
+      "blob": "2291965f892ce36cbf42b84f2bae7d3afae8bd76",
+      "sha256": "af9953cf47967e7fd8dec0ca548a4ee231a54fd870cda89c6a512937acb2d4bc"
+    },
+    "n1/milestones/catalog.md": {
+      "blob": "ada53c76de8313ba9d0048fc37d674440e66130a",
+      "sha256": "4f26968fa7357ea73efcef7ce2913444737e5c5fd720b2e79fb60769a35f340b"
+    },
+    "n1/research/INDEX.md": {
+      "blob": "69cada36ad1436151fe01a0ba7dd78239f548ec0",
+      "sha256": "7999db760e1693661847b494d7708c9de89aa48907debcc5b112461387c6ac04"
+    },
+    "n1/research/november_majorana_transfer_20261201/wilson_clover_planes_dec23.md": {
+      "blob": "4680a29d74770166edeb177ccaf229aaaa8f5302",
+      "sha256": "fcde6182c1c7a48ec4b3b5fe8379cb1f0baa907e7097044ad1dfad8752529dff"
+    },
+    "n1/research/overlap_adjoint_20261205/four_space_balanced_equations.md": {
+      "blob": "2360875ccd895312c3a81387a997aa24de145a33",
+      "sha256": "76fba1ac9dd6edbeb4a06c76afa5d4d924ea0abd5787b0c6932e885e63c03850"
+    },
+    "n1/research/overlap_adjoint_20261205/gauge_weight.md": {
+      "blob": "b48862a87ad76d1e70707bb647f582671a73238f",
+      "sha256": "a9a6ae89ee618ed675866a1e5916a867cd9c7c1aa22da1280ae411bb007a191b"
+    },
+    "n1/research/overlap_adjoint_20261205/marked_locality.md": {
+      "blob": "0b5c0f5b8866befacdf4454b1467a008cdf697c7",
+      "sha256": "e1f1de028bf3d6fcca5bed50c6770c415c8480fa0991ea67d3be9e79e71e05bc"
+    },
+    "n1/research/overlap_adjoint_20261205/massive_vacuum_bulk.md": {
+      "blob": "4edc8e693b09c4f71a071c1a8e5c1aa959319a42",
+      "sha256": "e306b92933d7cbd8c7bc1cef1bbb40a953bd6531b35c9a81a0084f001ed5dcb5"
+    },
+    "n1/research/overlap_adjoint_20261205/measure_and_chiral.md": {
+      "blob": "1fd51842e3580d4434ec28a75565c891257b1d13",
+      "sha256": "9055d2f9277aab8a17c63934c7b89ebc5bead1fa73cfb06267add305f9326ca0"
+    },
+    "n1/research/overlap_adjoint_20261205/nonabelian_center_index.md": {
+      "blob": "2d17682fdcb527df320e3797973cdd1b4a13802c",
+      "sha256": "f9006f4364c8042322b34c7e2c1625b6094b1d622faf66d7c3068d61c013cdde"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_antiperiodic_common_dec25.md": {
+      "blob": "7b906167516995dad0b39bbe0d74309ae5ea4eb4",
+      "sha256": "b3a432fb97aa41031cb007afdcd02ed2cc4c72a75aa6cb355e9e38e2a2676c1f"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_ap_target_dec25.md": {
+      "blob": "bc78596011fe33d7340b7e248b3e566f00433c40",
+      "sha256": "9d6a89cdb052f6d3ccc44f77e4a0d02e1740b083a0e2df3b200e4c46edbb2098"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_clover_bands_dec23.md": {
+      "blob": "da49f1f817f34fd9c00be9e79abc1711144bc21a",
+      "sha256": "6f47be423d3e5f46efde170bbf268394f5404211ba6aa7229946f90a3c9a7774"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_clover_projection_dec23.md": {
+      "blob": "bd63fd3dc1138e20718add8a0e7def448cfa7844",
+      "sha256": "a73a26a39e07e666fa53fce1b498e988982e461d6aff2886475a47bd0f240977"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_clover_target_dec23.md": {
+      "blob": "fe76f85c087579e8a32ea9deabfe34052bbbe72e",
+      "sha256": "7760a87af83e55c129ebcd8930a9d8fe63ec3a12d2805fd6fedebdf0ed23edf4"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_conditional_increments_dec13.md": {
+      "blob": "a1c7d9dfc1d88bc553c9f32d2aa44aa825510781",
+      "sha256": "a2d29570ddd6d014406fa07e9c4b932ba0520472b6650143570a44d87b640d15"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_division_fourier_dec25.md": {
+      "blob": "09baae0e88e4283b77593fab9511b444aa374ec3",
+      "sha256": "059cad71c82085366cbb64c0c0233bec5a6146dec9494c8084de9ea962d54904"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_division_profiles_dec24.md": {
+      "blob": "4944a3e51a6941f607060b420a0d189d982d270e",
+      "sha256": "094a77881d2e692dc41d6c5038b67f7b3d9eafe66928b13fd7f9b99bac4b676d"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_division_retained_dec24.md": {
+      "blob": "59e21bc5fe4d4585840a014a9160bcfbcc16b8d2",
+      "sha256": "7b12acceed49c0c0025d48833937a4610806660a6255a504d0afa85c92a0e671"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_division_square_dec24.md": {
+      "blob": "d9abbdc1ba3f43b8fa719d4d302433128f12b480",
+      "sha256": "29ce2a0cbf9fe679a0c4cc6d98a18cabed1088d82c2332b7d18515a6a5527f94"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_division_target_dec24.md": {
+      "blob": "6936a3f4221a396b3ca9ba879d862c113940fb99",
+      "sha256": "da218cb84cc56ea3d55cf4423eb83e4538c40235dd87ac96d6c5d40fea820298"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_fine_susceptibility_dec14.md": {
+      "blob": "1c02ecf7185b8a5dafeed5474473c7b7d565c215",
+      "sha256": "43e9e1f3d7e75869bad4b186a632f4ca3d65ad7f1306912e431a46466f71e762"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_joint_covariance_periods_dec27.md": {
+      "blob": "0baa8e5ec7379551a5ec7088275a966aa3ea9905",
+      "sha256": "ba865764787ebb202a2e4153d7004bad2bf1c9ce01482dbdc160c7f7a700f746"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_mixed_expanding_dec25.md": {
+      "blob": "b94e7cdd3daca0583b8e50e49361dd81709a7269",
+      "sha256": "807b1d349af1fa0afa2abd726b031e1b060298a31e240d5c7633da14a83db3ff"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_occupied_trajectory_dec24.md": {
+      "blob": "861e6c03a5bd8857304e336f339076d1115f7b58",
+      "sha256": "a940c51dce9607f4d2f8a84f3aafbabf91e75ced290896868eddcd34b13befac"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_occupied_words_dec24.md": {
+      "blob": "72170af7001bbbb355ebe1409d7f09eb4df5b1f1",
+      "sha256": "1db1a19d6619a12c92a05b250b3ae1e77f35ce420a319db2937a548d960acf3e"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_radial_spectrum_dec23.md": {
+      "blob": "07d59fd9abfe1890673525bc1d5f7b013abed28c",
+      "sha256": "c2f28d2ba8e7c380d794d3cbc8b0fcff5206a031f9462fed6941560f5d96d5e1"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_slice_gaussian_dec23.md": {
+      "blob": "c920957dcf576c378a5e22941f9d35d52ec70686",
+      "sha256": "7db1db720e8297b0491a347552db79d9ee7a8dab36ac9010310a53f28429ad2e"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_slice_projection_dec23.md": {
+      "blob": "2987669e6d025231a89de5425cd3ee87b54ed7aa",
+      "sha256": "37a804689c2e044e5cf60e1a3237263e2b17c552df6581e570563d6290f76f58"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_spin_limits_dec25.md": {
+      "blob": "c6e4c1918bb588a343d9d1e9d32e0a35983d266a",
+      "sha256": "b36258cb221011958950430dbaf5951a92c4cfcd2d963a662131bf18b3479bdc"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_spin_pressure_dec25.md": {
+      "blob": "5d27e149e8883539f45656bd531fbb275fc9278a",
+      "sha256": "924b9f2da1220b7a9d788946ca4113dcce86364ca6efe2eacb6555b6ebd1f36d"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_spin_regulator_dec25.md": {
+      "blob": "e659b37f56ac5a4ba1bd13e4b9806ae4b4310ef4",
+      "sha256": "a0f9e8a32e8f9ac8125c0f6d31e5ac51e2b21afac2df6ab2e107be2048508045"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_thermal_boxes_pressure_dec23.md": {
+      "blob": "681984e1395e9c77b0456c6ec167b14705ea6397",
+      "sha256": "55d2990d39f7eceafd36ee8299cef94b8f20b5e1d4e5643630b69674e8e6e05f"
+    },
+    "n1/research/overlap_adjoint_20261205/overlap_thermal_rows_series_dec23.md": {
+      "blob": "3c1964e0d8b837825adc51bc7390bbe08e24f34f",
+      "sha256": "e80748f30db221e6ab44922ac182f296b38261489945ea268ee014ac39710b98"
+    },
+    "n1/research/overlap_adjoint_20261205/physical_gluino_equation_contacts.md": {
+      "blob": "300320df98048a49fc8316a4abe5372381745765",
+      "sha256": "465392ca973c4e029351c7c8c9aea6014a00be2661fb598c2063b0521111c856"
+    },
+    "n1/research/overlap_adjoint_20261205/plaquette_low_mode_count.md": {
+      "blob": "eabdc56e95619b72c8ac73711bea90fe9a2a365f",
+      "sha256": "8c6087ecd04158d1fdf65b820ccca94055ed7bdfa1a3fcc6fab3c8ac8f30e219"
+    },
+    "n1/research/overlap_adjoint_20261205/quantitative_normalization.md": {
+      "blob": "1c0b440b9dcc571ae4941fc828af3ff8a3554c9d",
+      "sha256": "cda0a113fefa2af668108ba4b8bef181db24f0164b7d3d79c4b8e750eb23d45e"
+    },
+    "n1/research/overlap_adjoint_20261205/resonant_holonomy_spectral_review.md": {
+      "blob": "15fc4e952d61ec7ef59ef970f9d330518371896c",
+      "sha256": "7de10fd35ce152fd4a53b787279a094bb815542e0578defd73724b82853ade49"
+    },
+    "n1/research/overlap_adjoint_20261205/spectral_mass.md": {
+      "blob": "a810a09999f758d7e4cd4db668409fff03e6bf27",
+      "sha256": "5e675e5ff11d177a23dff6f4f418949cb137157bdc3899e77d9729dd9e6da2b7"
+    },
+    "n1/research/overlap_adjoint_20261205/thermal_flat_determinants.md": {
+      "blob": "66e82c6e734ad47f53eb0d8c0e66c2bbf4b2ea8f",
+      "sha256": "34290b206aa1b06765579a547beb8a05cbed3b7b70a43e0ca24289cef08f73a9"
+    },
+    "n1/research/overlap_adjoint_20261205/ward20_current_and_defect.md": {
+      "blob": "b329e53892664337843c780a5750c964309e57af",
+      "sha256": "b08aafefc20a6f8c1ea1ee6c772dcb62904510f07191787fb53e680aa799b45e"
+    },
+    "n1/research/overlap_d11_nonexact_center_flux_20261226/README.md": {
+      "blob": "a43d3091aeb61aca6302191618b21d98ec3482d9",
+      "sha256": "81cb146527a515474045a7d048c43ce182d0f5fa02753642bdc823ab10d873d0"
+    },
+    "n1/research/overlap_d11_nonexact_center_flux_20261226/anchors.md": {
+      "blob": "e686669dd2444546b08c5de651ab5e9fe3053b64",
+      "sha256": "210774d08d50d244f3fe7a8f0479a5d0e87f8665e1de0eef5a7456627eb554e4"
+    },
+    "n1/research/overlap_d11_nonexact_center_flux_20261226/independent_volume/pressure.md": {
+      "blob": "672d20944f8513c7c779fd5d3e52c30476950273",
+      "sha256": "7cba0a7c41da60d4d346a41f7bec749025e38a4d42b1ca7792a053a1e9af4e55"
+    },
+    "n1/research/overlap_d11_nonexact_center_flux_20261226/independent_volume/sources.md": {
+      "blob": "e8e3c48c1c7d5d6789331f0e300a844cc94a00fe",
+      "sha256": "d2c708d52b7321b23c7967842a2ffa7801912f00de10f7dab6fb700970e07b11"
+    },
+    "n1/research/overlap_d11_nonexact_center_flux_20261226/pressure.md": {
+      "blob": "81f4852fd2fdfbe0ec1c12950ea25e2e38d889e5",
+      "sha256": "a531ac5310f496fb36ead5b718aadc766af4953ce5db4168c8c465b1e95f5694"
+    },
+    "n1/research/overlap_d11_nonexact_center_flux_20261226/sheet/cuts.md": {
+      "blob": "dd4f8fed718a84d8141c9150280101d0cb911ae7",
+      "sha256": "7b977f07756b782a0ba555e33be3d7aa11fdca781ecaa58a665931629ee7a825"
+    },
+    "n1/research/overlap_d11_nonexact_center_flux_20261226/sheet/folds.md": {
+      "blob": "8c0f09d2dcea40bb7fb1ebd4865a7019f9378497",
+      "sha256": "98eeef7f39d6b5b2e37e20c0f198337bede12142e81f3b19ec8842f6ae8b975d"
+    },
+    "n1/research/overlap_d11_nonexact_center_flux_20261226/sources.md": {
+      "blob": "dfe5aeeea49276fe93888dd2dfeebebd852e5d97",
+      "sha256": "54357215e207a12e8a8ec00c711c69c4b0e714d9eea81a11e558b7dae7d118ec"
+    }
+  },
+  "moments": {
+    "b64": "libfile_fde3_f-6139ddeef67081919e4e20fe10740a4c_ac4d8ffdf50881918bae4c0128691740",
+    "base": "2132234d97c878a75827fbc268fe8642d228f42d",
+    "commit": "7ee01532cbae1dd07158ccf0e82a0d19b193ae15",
+    "lane_tree": "dbbe61570242875c173eaf4bf2faa66b2465e815",
+    "path": "n1/research/overlap_formal_center_sector_20261230/actual_weighted_contact_moments",
+    "pins_sha256": "304f0ada3f6c77ad535a3ef086a492188a73b655f622db1391a4cc850a070ac9",
+    "sha256": "e354b1f9f6c63b169d6bde9a9020ddcfd6359fbe14576fdca9371434d24f7fd9",
+    "tree": "fc95c7850005aae22a719efc0716e10046629134"
+  },
+  "opening": {
+    "b64": "libfile_fde3_f-349b62d84404819184ec638d4472ac99_ac4d8ffdf50881918bae4c0128691740",
+    "base": "2132234d97c878a75827fbc268fe8642d228f42d",
+    "commit": "f307b2962259547cec44d6081b84733c9f452b2d",
+    "lane_tree": "737599f019dfa501eb6251da7d839763b9b77460",
+    "path": "n1/research/overlap_formal_center_sector_20261230/actual_one_link_opening_coverage",
+    "pins_sha256": "55dc8b0228aaf920d72984eb21d92ca9998690f25b61d4a440e6b4fe9a833336",
+    "sha256": "af596ec5e02fb49f54b2bdd53f0f515ece9457ba4b2cbc946cf386b5776fa295",
+    "tree": "f7a44ae1017f2696a3aa2ac0e1ace452e59814a8"
+  },
+  "packages": {
+    "Cli": "88679d088c9720c27ebdf2ba4dafe17341747f94",
+    "LeanSearchClient": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+    "Qq": "38d591e778f100aec9762bb582f9c7f55f50e9dc",
+    "aesop": "a7dbf0c63b694e47f425f3dcddbc0e178bb432d3",
+    "batteries": "023ce7d62a0531e22a5331e20b587817a80d49ff",
+    "importGraph": "7e9612bf0b9ee66db3cb5b9988a35afc706f5a12",
+    "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+    "plausible": "e12c1910fe855cbfc38803cd4e55543906d5fa62",
+    "proofwidgets": "6e311e2a844da9b2cc3971187df2fe0066947b93"
+  },
+  "references": {
+    "actual_cut_jet": {
+      "b64": "libfile_fde3_f-20925491a68c8191afc4d3a9efc2d162_ac4d8ffdf50881918bae4c0128691740",
+      "base": "2132234d97c878a75827fbc268fe8642d228f42d",
+      "commit": "4338cb6457e82f935ac129481907cc68113acd5b",
+      "lane_tree": "6e1f0751fff750abbc3c85e9da6db70b46606393",
+      "path": "n1/research/overlap_formal_center_sector_20261230/actual_cut_jet",
+      "sha256": "ddc7c4a01870d983ecd8a37bb9033c13ce7e5bba80b9591c65f038d12fe45e88",
+      "tree": "c0b14bb00f8f474dbb5c7085969ad71d8fa7c82d"
+    },
+    "actual_even_witnesses": {
+      "b64": "libfile_fde3_f-cbaf1e4be0208191a737ae4215e20fd0_ac4d8ffdf50881918bae4c0128691740",
+      "base": "2132234d97c878a75827fbc268fe8642d228f42d",
+      "commit": "2b107162d1df866554214fd5acec0e7c8973f3ef",
+      "lane_tree": "4ef6f86aefd554f9a086a2b92d100f6576371f8f",
+      "path": "n1/research/overlap_formal_center_sector_20261230/actual_even_witnesses",
+      "sha256": "facef70eec4fcbc4599006274d4065ab4b01528e19f0b2fca2b6eab690559dc8",
+      "tree": "62d899c7c31b9ec8b6b221fb8dae5c72af6063e0"
+    },
+    "actual_odd_cartan_witness": {
+      "b64": "libfile_fde3_f-e566b7b962108191a93428f4bb44e0a0_ac4d8ffdf50881918bae4c0128691740",
+      "base": "2132234d97c878a75827fbc268fe8642d228f42d",
+      "commit": "d091dda70d87269f13d7a7a43aacafcb099b07cf",
+      "lane_tree": "a91bb12f53fbe86080e71885289d62a74d102bad",
+      "path": "n1/research/overlap_formal_center_sector_20261230/actual_odd_cartan_witness",
+      "sha256": "81a0c2c4d4136f715922d3cec60b613a2c664c58f4551483c936b6f9cdbd7e99",
+      "tree": "4a454e35910ee1b6617a609a284ef228c329f795"
+    },
+    "first_quartet_integral": {
+      "b64": "libfile_fde3_f-b9a88c8551f08191b3a2e173f469c75b_ac4d8ffdf50881918bae4c0128691740",
+      "base": "2132234d97c878a75827fbc268fe8642d228f42d",
+      "commit": "4f99f0a73f2802cf541fdeafbdfb56ce7f72b9bf",
+      "lane_tree": "5ce2eb227970ebabd9884a6bcc16e8bf2a0f952e",
+      "path": "n1/research/overlap_formal_center_sector_20261230/first_quartet_integral",
+      "sha256": "efae8ae36f8c382575d3ce61802965cdfbc54e3579455bd75bc734be3f8b51f2",
+      "tree": "6a3cf60070f1cfb52231046a38919ec3fb60e084"
+    },
+    "low_list": {
+      "b64": "libfile_fde3_f-e31046c85258819191428dd4adfd143b_ac4d8ffdf50881918bae4c0128691740",
+      "base": "2132234d97c878a75827fbc268fe8642d228f42d",
+      "commit": "74586ba7cadf0ff1af43efab241b58d87b858a72",
+      "lane_tree": "519f419ef280083766e0fb05a7e5d7deead35ead",
+      "path": "n1/research/overlap_formal_center_sector_20261230/low_list",
+      "sha256": "9c93d40a8f6efcad6833cd23cb1624f692fb4d115cddaf6405d76c39f9df1019",
+      "tree": "c53bfce0866b62cc97178ebe7a6ba2a2bafb8248"
+    },
+    "low_rank_pressure": {
+      "b64": "libfile_fde3_f-3f125c3936588191ab6b53914811a2b5_ac4d8ffdf50881918bae4c0128691740",
+      "base": "2132234d97c878a75827fbc268fe8642d228f42d",
+      "commit": "757712ea760e6d794c32193f434b6d025916c9f9",
+      "lane_tree": "5263f9cd71858795e80a6c472fbbaf0272104161",
+      "path": "n1/research/overlap_formal_center_sector_20261230/low_rank_pressure",
+      "sha256": "a45d1a4cc378956198afd5ccc193ec37659f3f3b41215abd776defde9227d5d4",
+      "tree": "95e895571ec47163b79975076cd4e4ca189314f9"
+    },
+    "odd_branch_open_rows": {
+      "b64": "libfile_fde3_f-d9bd43562764819197e3381f8ed6b0ca_ac4d8ffdf50881918bae4c0128691740",
+      "base": "2132234d97c878a75827fbc268fe8642d228f42d",
+      "commit": "36f5c076db1ad61fa50cc739d40cf606f79241ef",
+      "lane_tree": "e5e335f2436a8edf5f1f741dba9d6b1ac1fca42d",
+      "path": "n1/research/overlap_formal_center_sector_20261230/odd_branch_open_rows",
+      "sha256": "8e549ea72c2658945bf09535b0cb210e896296db52b2013d626db144565f298b",
+      "tree": "25dc0ee8f396c98d8b98e6088068a4107096cdbb"
+    },
+    "odd_hard_group_payment": {
+      "b64": "libfile_fde3_f-46e1ef2f2cb08191a5f538741d53f98a_ac4d8ffdf50881918bae4c0128691740",
+      "base": "2132234d97c878a75827fbc268fe8642d228f42d",
+      "commit": "b96b53ccc13c51f95ea65531f20fa6fdc802e528",
+      "lane_tree": "69189d78880816d075f553c418e481981ae91755",
+      "path": "n1/research/overlap_formal_center_sector_20261230/odd_hard_group_payment",
+      "sha256": "b7fb3230b8680dac366605e11a85da1e8268b3b2048787372bbd1d1d5de12f76",
+      "tree": "c09be7e9eabff20d1a0bf3b42e9c1653407caf16"
+    },
+    "odd_sector_reference": {
+      "b64": "libfile_fde3_f-173ec52bae60819186d1c6b341462cf2_ac4d8ffdf50881918bae4c0128691740",
+      "base": "2132234d97c878a75827fbc268fe8642d228f42d",
+      "commit": "3cae68a71c6904de6283e9d423bcdba8bf9a1e8b",
+      "lane_tree": "abac24aeceaf210f50598d0a41a78ace04ba4acd",
+      "path": "n1/research/overlap_formal_center_sector_20261230/odd_sector_reference",
+      "sha256": "77ff3bd66719ee13026e534f08336bf1372b35b4b4b4eb580d5431e7838dd660",
+      "tree": "1946b4c61450a31c60d26b37baab7d2b597650e6"
+    }
+  },
+  "research_start_main": "4ec2067ae929cc6d6afc113a77720cc219719e1e",
+  "spectral": {
+    "b64": "libfile_fde3_f-2f6e8bff88188191a35753c7560711b3_ac4d8ffdf50881918bae4c0128691740",
+    "base": "2132234d97c878a75827fbc268fe8642d228f42d",
+    "commit": "863ebcae41a0d6cfca0b2ce6a9da2fa39205e1bf",
+    "lane_tree": "100e09c747a8fea66ba3905e2becfe9124b6c3cb",
+    "path": "n1/research/overlap_formal_center_sector_20261230/actual_spectral_mass",
+    "pins_sha256": "72bb0c6ff45e4beea038eb8edc282b6d784a1006a5784f835583f77d0958b955",
+    "sha256": "1e4ca5cdb67ad560d2e4ff64375edbf1a612a3d4494c71125b78519b574531d7",
+    "tree": "cf5f9f3c9258391259804355c492962335cecb8a"
+  },
+  "supplier": {
+    "commit": "b052ad2d600422a39d28ff89a068b74c13c8c0de",
+    "lane_tree": "32c76aa8c37427a9606dbdf83c8e3dfc2ae71874",
+    "path": "n1/research/overlap_formal_center_sector_20261230/pfaffian",
+    "tree": "107c3cb5267cb9b1d944ebf92c5cbbdc157573cf"
+  },
+  "supplier_zip_sha256": "ba81f9980e1c22fcfdd7ca7e8575d2dc829b3174a9fa7dddcba015071a8ba1bd",
+  "support": {
+    "b64": "libfile_fde3_f-c4c47cd35ef08191823ae4e851a23366_ac4d8ffdf50881918bae4c0128691740",
+    "base": "2132234d97c878a75827fbc268fe8642d228f42d",
+    "commit": "cf6cf904524f4c7c78e0d26bf306c64240abc48e",
+    "lane_tree": "b89dfde47e01e3549f38258c2b33c71a5fc288e7",
+    "path": "n1/research/overlap_formal_center_sector_20261230/actual_support_transport",
+    "pins_sha256": "3e0ca3f87e78448ee4736099fbde4d16d2edd6432a4ed1aedaa6ccc33921ca5f",
+    "sha256": "b5ea2d467741379f8e76b71ce89d47064429ef5ec0c16d2612636dde871c9d65",
+    "tree": "4b3d7a17fd5ce55edce35cd0fb8b154d993f412f"
+  }
+}
