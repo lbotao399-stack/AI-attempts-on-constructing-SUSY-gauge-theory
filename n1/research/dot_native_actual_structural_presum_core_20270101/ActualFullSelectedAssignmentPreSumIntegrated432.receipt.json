@@ -1,0 +1,18 @@
+{
+  "directImportObjects": {
+    "ActualFullSelectedAssignmentPreSum432": "d82fbb096de425f512376a1af75627ad4bc9dd1cf78b8d75b4220ecf2316465f",
+    "OriginalActualFullSelectedFlagReserveIntegrated851": "474b80be4c1fe2f7728903cc35e2385b491e32448ba100cf382c60c7fd891a94"
+  },
+  "exit": 0,
+  "logSHA256": "d890a81537fbde7f4bbe28ba4abe395064892028bef20f022b76fa14862770ab",
+  "module": "ActualFullSelectedAssignmentPreSumIntegrated432",
+  "objectSHA256": "eb26d21d780d2080d6f864ff521ed263bf8809ac0faf20af30d6b56b3d4f7ab1",
+  "sourceProvenance": [
+    "new-draft",
+    "ActualFullSelectedAssignmentPreSumIntegrated432.lean",
+    "8ead141917d9829fa9350841a7e4dab81f426833e69786c8c5f5175701d6f670",
+    "-"
+  ],
+  "sourceSHA256": "8ead141917d9829fa9350841a7e4dab81f426833e69786c8c5f5175701d6f670",
+  "wallSeconds": 9.738826490000065
+}

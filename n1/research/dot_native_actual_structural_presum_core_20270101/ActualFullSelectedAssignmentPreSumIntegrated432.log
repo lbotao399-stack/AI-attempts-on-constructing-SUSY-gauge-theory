@@ -1,0 +1,23 @@
+ActualFullSelectedAssignmentPreSumIntegrated432.lean:35:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualGeneratedComponentIntegrated851.actualSelectedAssignmentTiltNorm432`:
+  [Fintype Y]
+  [Fintype SK]
+  [Fintype ι]
+  [DecidableEq ι]
+  [Fintype κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Y] [Fintype SK] [Fintype ι] [DecidableEq ι] [Fintype κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualFullSelectedAssignmentPreSumIntegrated432.lean:66:28: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Finset.mul_sum,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'XuGap.ActualGeneratedComponentIntegrated851.actualSelectedAssignmentDensitySum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedComponentIntegrated851.actualFullSelectedAssignmentGuardedMagnitudeIntegrated432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
