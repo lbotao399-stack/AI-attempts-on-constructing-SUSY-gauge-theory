@@ -1,0 +1,1 @@
+Native strict 4.32 `--trust=0 -j1` PASS, exact original C4 emitter square completion. B1 independent ACCEPT source0b628124/log45758f5f. Same true actual original v_B/f/P4 and native Q0 from packet47 and packet18, C4=P4−1/2 fᵀQ0⁻¹ f. Actual Q0 PosDef gives exact unique δ=−Q0⁻¹f. No actual v_B physical normal, f gauge neutrality, higher stationary trajectory or Compared inferred.
