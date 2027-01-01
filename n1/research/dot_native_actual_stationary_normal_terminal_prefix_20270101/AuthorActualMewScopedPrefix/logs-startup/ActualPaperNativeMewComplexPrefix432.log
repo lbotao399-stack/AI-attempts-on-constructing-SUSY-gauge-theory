@@ -1,0 +1,5 @@
+'Paper.NativeMewPrefix432.dough_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NativeMewPrefix432.dough_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NativeMewPrefix432.dough_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeRootedDoughRegularHolo432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeRootedDoughForceHolo432' depends on axioms: [propext, Classical.choice, Quot.sound]
