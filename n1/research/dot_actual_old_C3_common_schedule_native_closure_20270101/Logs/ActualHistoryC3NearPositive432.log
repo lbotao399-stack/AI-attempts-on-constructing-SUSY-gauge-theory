@@ -1,0 +1,9 @@
+ActualHistoryC3NearPositive432.lean:11:55: warning: Variable name `hm` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualHistoryC3NearPositive432.lean:36:4: warning: 'change _ ≤ actualHistVecQuad432 B0 z + actualHistVecQuad432 D z' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.HardTwo.actualHistC3NearPositive432' depends on axioms: [propext, Classical.choice, Quot.sound]

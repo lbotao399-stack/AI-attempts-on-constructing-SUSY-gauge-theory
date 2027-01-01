@@ -1,0 +1,25 @@
+ActualOldNativeC3FromDefectSeam432.lean:22:47: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldNativeC3FromDefectSeam432.lean:22:47: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldNativeC3FromDefectSeam432.lean:74:78: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵s̵t̵S̵i̵g̵n̵e̵d̵M̵o̵m̵e̵n̵t̵u̵m̵,̵h̵i̵s̵t̵A̵x̵i̵s̵S̵i̵g̵n̵,̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵o̵r̵y̵M̵o̵m̵e̵n̵t̵u̵m̵T̵r̵a̵n̵s̵l̵a̵t̵e̵4̵3̵2̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵,̵h̵i̵,̵h̵i̵'̵]̵[̲h̲i̲s̲t̲S̲i̲g̲n̲e̲d̲M̲o̲m̲e̲n̲t̲u̲m̲,̲ ̲h̲i̲s̲t̲A̲x̲i̲s̲S̲i̲g̲n̲,̲ ̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲o̲r̲y̲M̲o̲m̲e̲n̲t̲u̲m̲T̲r̲a̲n̲s̲l̲a̲t̲e̲4̲3̲2̲,̲ ̲h̲,̲ ̲h̲i̲,̲ ̲h̲i̲'̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeC3FromDefectSeam432.lean:74:108: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldNativeC3FromDefectSeam432.lean:74:108: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldNativeC3FromDefectSeam432.lean:71:103: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.actualOldNativeC3FromDefectSeam432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

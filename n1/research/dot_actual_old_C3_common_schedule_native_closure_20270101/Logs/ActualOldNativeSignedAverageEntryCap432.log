@@ -1,0 +1,78 @@
+ActualOldNativeSignedAverageEntryCap432.lean:25:30: warning: This simp argument is unused:
+  Complex.neg_im
+
+Hint: Omit it from the simp argument list.
+  simp only [̵C̵o̵m̵p̵l̵e̵x̵.̵n̵e̵g̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵e̵g̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵I̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵I̵_̵i̵m̵,̵n̵e̵g̵_̵z̵e̵r̵o̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵z̵e̵r̵o̵_̵m̵u̵l̵,̵n̵e̵g̵_̵m̵u̵l̵,̵o̵n̵e̵_̵m̵u̵l̵,̵z̵e̵r̵o̵_̵s̵u̵b̵,̵s̵u̵b̵_̵n̵e̵g̵_̵e̵q̵_̵a̵d̵d̵,̵z̵e̵r̵o̵_̵a̵d̵d̵,̵C̵o̵m̵p̵l̵e̵x̵.̵i̵m̵_̵s̵u̵m̵,̵n̵e̵g̵_̵n̵e̵g̵]̵[̲C̲o̲m̲p̲l̲e̲x̲.̲n̲e̲g̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲I̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲I̲_̲i̲m̲,̲ ̲n̲e̲g̲_̲z̲e̲r̲o̲,̲ ̲z̲e̲r̲o̲_̲m̲u̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲n̲e̲g̲_̲m̲u̲l̲,̲ ̲o̲n̲e̲_̲m̲u̲l̲,̲ ̲z̲e̲r̲o̲_̲s̲u̲b̲,̲ ̲s̲u̲b̲_̲n̲e̲g̲_̲e̲q̲_̲a̲d̲d̲,̲ ̲z̲e̲r̲o̲_̲a̲d̲d̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲i̲m̲_̲s̲u̲m̲,̲ ̲n̲e̲g̲_̲n̲e̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeSignedAverageEntryCap432.lean:25:86: warning: This simp argument is unused:
+  neg_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [̵C̵o̵m̵p̵l̵e̵x̵.̵n̵e̵g̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵e̵g̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵I̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵I̵_̵i̵m̵,̵n̵e̵g̵_̵z̵e̵r̵o̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵z̵e̵r̵o̵_̵m̵u̵l̵,̵n̵e̵g̵_̵m̵u̵l̵,̵o̵n̵e̵_̵m̵u̵l̵,̵z̵e̵r̵o̵_̵s̵u̵b̵,̵s̵u̵b̵_̵n̵e̵g̵_̵e̵q̵_̵a̵d̵d̵,̵z̵e̵r̵o̵_̵a̵d̵d̵,̵C̵o̵m̵p̵l̵e̵x̵.̵i̵m̵_̵s̵u̵m̵,̵n̵e̵g̵_̵n̵e̵g̵]̵[̲C̲o̲m̲p̲l̲e̲x̲.̲n̲e̲g̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲e̲g̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲I̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲I̲_̲i̲m̲,̲ ̲z̲e̲r̲o̲_̲m̲u̲l̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲n̲e̲g̲_̲m̲u̲l̲,̲ ̲o̲n̲e̲_̲m̲u̲l̲,̲ ̲z̲e̲r̲o̲_̲s̲u̲b̲,̲ ̲s̲u̲b̲_̲n̲e̲g̲_̲e̲q̲_̲a̲d̲d̲,̲ ̲z̲e̲r̲o̲_̲a̲d̲d̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲i̲m̲_̲s̲u̲m̲,̲ ̲n̲e̲g̲_̲n̲e̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeSignedAverageEntryCap432.lean:26:40: warning: This simp argument is unused:
+  sub_neg_eq_add
+
+Hint: Omit it from the simp argument list.
+  simp only [Complex.neg_re, ̲Complex.neg_im, ̲Complex.mul_re, ̲Complex.I_re, ̲Complex.I_im, ̲neg_zero,
+        zero_mul, ̲neg_mul, ̲one_mul, ̲zero_sub,s̵u̵b̵_̵n̵e̵g̵_̵e̵q̵_̵a̵d̵d̵,̵ ̲zero_add, ̲Complex.im_sum, ̲neg_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeSignedAverageEntryCap432.lean:26:55: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  simp only [Complex.neg_re, ̲Complex.neg_im, ̲Complex.mul_re, ̲Complex.I_re, ̲Complex.I_im, ̲neg_zero,
+        zero_mul, ̲neg_mul, ̲one_mul, ̲zero_sub, ̲sub_neg_eq_add,z̵e̵r̵o̵_̵a̵d̵d̵,̵ ̲Complex.im_sum, ̲neg_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeSignedAverageEntryCap432.lean:51:27: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵e̵,̵i̵f̵_̵t̵r̵u̵e̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]̵[̲e̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeSignedAverageEntryCap432.lean:75:44: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [̵H̵i̵s̵t̵S̵i̵g̵n̵e̵d̵C̵o̵o̵r̵d̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵p̵e̵r̵m̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵]̵[̲H̲i̲s̲t̲S̲i̲g̲n̲e̲d̲C̲o̲o̲r̲d̲,̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲c̲a̲r̲d̲_̲p̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeSignedAverageEntryCap432.lean:84:23: warning: This simp argument is unused:
+  norm_div
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵3̵8̵4̵,̵n̵o̵r̵m̵_̵d̵i̵v̵,̵n̵o̵r̵m̵_̵n̵a̵t̵C̵a̵s̵t̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵o̵r̵m̵_̵n̵a̵t̵C̵a̵s̵t̵]̵[̲h̲3̲8̲4̲,̲ ̲n̲o̲r̲m̲_̲n̲a̲t̲C̲a̲s̲t̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲o̲r̲m̲_̲n̲a̲t̲C̲a̲s̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeSignedAverageEntryCap432.lean:84:32: warning: This simp argument is unused:
+  norm_natCast
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵3̵8̵4̵,̵n̵o̵r̵m̵_̵d̵i̵v̵,̵n̵o̵r̵m̵_̵n̵a̵t̵C̵a̵s̵t̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵o̵r̵m̵_̵n̵a̵t̵C̵a̵s̵t̵]̵[̲h̲3̲8̲4̲,̲ ̲n̲o̲r̲m̲_̲d̲i̲v̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲o̲r̲m̲_̲n̲a̲t̲C̲a̲s̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeSignedAverageEntryCap432.lean:84:45: warning: This simp argument is unused:
+  Complex.norm_natCast
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵3̵8̵4̵,̵n̵o̵r̵m̵_̵d̵i̵v̵,̵n̵o̵r̵m̵_̵n̵a̵t̵C̵a̵s̵t̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵o̵r̵m̵_̵n̵a̵t̵C̵a̵s̵t̵]̵[̲h̲3̲8̲4̲,̲ ̲n̲o̲r̲m̲_̲d̲i̲v̲,̲ ̲n̲o̲r̲m̲_̲n̲a̲t̲C̲a̲s̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeSignedAverageEntryCap432.lean:84:71: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldNativeSignedAverageEntryCap432.lean:84:71: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.HardTwo.actualOldNativeSignedAverageEntryCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
