@@ -318,6 +318,8 @@ results below serve as inputs.
 
 * [Marked return](finite-step.md) bounds the number of active letters in a single corrected lattice step. [Punctured jets](punctured-jets.md) recovers order at zero from the nonnegative shifts of distributional Taylor tests. [Checks](test_np_finite_step.py) cover Wick conversion and the extra invariant tests.
 
+* [Open inverses](open-inverses.md) gives forward and dual bounds on the two sides of the marked scale, with the polynomial readings fixed at one terminal level. [Tests](test_np_open_inverses.py) use triangular transports, boundary data and cancellation of total moments.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
