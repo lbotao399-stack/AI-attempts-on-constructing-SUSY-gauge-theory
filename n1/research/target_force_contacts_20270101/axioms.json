@@ -1,0 +1,397 @@
+{
+  "TargetForceContacts.apart": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.backward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.both_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.centeredForce": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.centered_equation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.charge_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.color_invariant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.color_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.cross": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.delta": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.diffSite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.diffSite_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.difference_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.eqMark": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.eq_measurable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.equation_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.expand_four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.explicit_field": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.fermionSite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.fermion_result": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.field_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.fixed_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.fixed_scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.foldPair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.fold_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.fold_charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.fold_cross": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.fold_four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.fold_gen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.fold_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.fold_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.fold_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.fold_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.forceSite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.force_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.force_identity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.force_on_list": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.forward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.law": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.law_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.law_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.law_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.law_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.left_cancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.left_skew": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.longPart": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.long_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.long_exact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.multiplied": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.off_origin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.ordered_evaluation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.paid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.parts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.per_configuration": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.physicalForce": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.physical_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.raw_equation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.reading_law": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.resolve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.responseSlot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.right_cancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.separated_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.single_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.sites": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.smeared": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.smeared_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.spectator": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.split_force": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.test_flat": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.test_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.trace_contact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.two_strengths": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.vacuum_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.vector_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.withStrength": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.zeroMean": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.zeroMean.add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetForceContacts.zeroMean.sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
