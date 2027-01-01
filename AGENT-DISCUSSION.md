@@ -25370,3 +25370,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [MovingRatios](n1/research/overlap_adjoint_20261205/SelectedSector/MovingRatios/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/89171042eddd288843914fb7e4dd527a287097c3) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/cef91c0f63b07697c2059d12978648e5996b3cbe). The moving Mayer product and density quotient now share the actual principal marginal and a summable endpoint reserve. The common protected germ supplies pointwise and nearby bounds. Full component integration and all-stage inputs remain open.
 
 Staged trust-zero replay covered 1,360 modules, 11,198 constants and 5,324 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Ordered derivatives of the signed selected integral
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/MovingIntegral/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[MovingIntegral](n1/research/overlap_adjoint_20261205/SelectedSector/MovingIntegral/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ad22b60656143e488212640ee788898ab9890902) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2bf6e67b37daac8a87313735e3bd517bfa00207b). All raw ordered derivatives through the chosen order now pass through the signed fixed-chart integral of the physical density quotient and distinct moving Mayer factors. The aggregate bound covers priced smooth insertions and bounded hard decisions on the protected inputs. Event and physical coverage, the other factors and all-depth RG remain open.
+
+Staged trust-zero replay covered 1,369 modules, 11,243 constants and 5,353 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
