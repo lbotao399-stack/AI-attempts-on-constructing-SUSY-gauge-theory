@@ -1,0 +1,877 @@
+{
+  "TargetStressDecay.Above": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.Calibrated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.Commutator": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.Compress": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.Cuts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.Factors": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.Heat": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.High": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.Inverts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.LocalAction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.Long": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.Low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.Panel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.Rapid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.Read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.Recover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.Resolution": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.Seed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.Short": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.Split": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.Test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.Weak": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.above_of_panel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.adjacent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.adjacent_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.all_cuts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.all_orders": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.atCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.atCost_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.at_energy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.back_commutes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.back_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.band": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.band_strong": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.bands": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.below": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.bootstrap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.bound_bracket": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.bound_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.bracket": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.calibrated_of_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.closed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.closest": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.coherent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.complete": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.component": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.cone_heat": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.critical_failure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.critical_high": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.critical_little": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.critical_split": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.cut_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.cut_tendsto": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.cutoff_inverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.cutoff_inverse_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.decayConstant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.decay_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.decay_start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.decay_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.dyadic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.exp_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.factors": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.family_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.family_growth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.finite_time": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.fix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.gain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.gain_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.geometric_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.global_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.grow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.growth_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.heatCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.heat_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.heat_exchange": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.heat_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.heat_of_rapid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.heat_start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.heat_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.heat_tail": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.heated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.height": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.height_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.height_mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.height_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.highCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.high_cost_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.high_gain_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.high_level": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.high_summed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.high_weaken": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.identity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.insert": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.insertion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.interpolate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.inverse_symbol": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.inverse_unique": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.inverts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.iteration": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.large_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.le_height": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.level": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.level_growth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.level_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.level_upper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.limit_of_calibrated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.little_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.local_six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.long_of_short": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.nest": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.next_above": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.norm_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.norm_cut_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.norm_cut_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.norm_mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.observe": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.of_local": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.original": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.panel_of_long": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.partial_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.projection_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.rapid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.rapid_of_sources": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.ratio_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.ratio_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.recovery": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.refine_bracket": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.remove_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.remove_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.remove_margin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.removed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.resolve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.sandwich": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.scale_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.scaled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.schedule": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.seed_of_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.series_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.sharp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.shell": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.shell_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.shell_positive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.shell_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.short_iff_long": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.short_of_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.slice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.smear_commutes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.smears": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.soft_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.spectral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.split_heat": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.split_low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.split_of_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.stable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.stable_orthogonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.start_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.starting": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.starting_rate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.step_constant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.subwindow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.summed_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.tail": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.threshold": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.threshold_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.trunc": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.two_heat": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.two_sides": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.unheated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.weak_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetStressDecay.windows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
