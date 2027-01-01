@@ -1,0 +1,1 @@
+B1 ACCEPT generic 6c3dd2da and 6b824d88. Actual Ward and differentiability explicitly assumed: directional derivative yields Rᵀf=0; same neutral force exchange under two invertible gauge completions. No physical Ward population.
