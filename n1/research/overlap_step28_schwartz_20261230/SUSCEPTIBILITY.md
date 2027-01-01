@@ -56,6 +56,8 @@ charge per probe. The [orders theorem](ChargeLimit/SusceptibilityOrders.lean)
 retains the other calibration, limit and nondegeneracy assumptions.
 The growth test itself and the breaking estimate remain open for
 the proposed construction.
+For a graded external strength [a sharper version](NEUTRAL.md)
+uses just the zero-index part of the second moment.
 
 ## Why all odd orders can be dropped
 

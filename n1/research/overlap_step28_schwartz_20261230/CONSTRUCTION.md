@@ -40,6 +40,9 @@ charges with unrestricted external mixing on the index window.
 On that window the [scalar part of the comparison](SUSCEPTIBILITY.md)
 at order two reduces to growth of one actual lattice reading,
 the second moment of the unperturbed integrated scalar.
+For the actual strength probes the [zero-index comparison](NEUTRAL.md)
+uses only the opposite-chirality pair, including its diagonal.
+It also proves an extensive lower bound for that pair.
 
 ## Equivalent input using the actual breaking
 

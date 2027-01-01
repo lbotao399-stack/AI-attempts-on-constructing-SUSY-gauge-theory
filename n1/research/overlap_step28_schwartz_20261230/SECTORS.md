@@ -1,6 +1,6 @@
 # Resolving the signed lattice index
 
-[Guide](README.md) · [Contact terms](CONTACTS.md) · [Positivity and selection](SELECTION.md) · [Audit](VERIFY.md)
+[Guide](README.md) · [Contact terms](CONTACTS.md) · [Opposite pair](NEUTRAL.md) · [Positivity and selection](SELECTION.md) · [Audit](VERIFY.md)
 
 Use $Q(U)$ for the article's complex-valued `latticeIndex` with
 the cut at `opposite N`. Write $E_f$ for the ordinary signed

@@ -1642,6 +1642,25 @@ open ChargeLimit.Physical
 #check ChargeLimit.Susceptibility.test_iff
 #check ChargeLimit.Susceptibility.compare
 #check ChargeLimit.Susceptibility.orders
+#check ChargeLimit.Neutral.separate
+#check ChargeLimit.Neutral.degree_zero
+#check ChargeLimit.Neutral.retained
+#check ChargeLimit.Neutral.filtered
+#check ChargeLimit.Neutral.between
+#check ChargeLimit.Neutral.measurement
+#check ChargeLimit.Neutral.normalized
+#check ChargeLimit.Neutral.degrees
+#check ChargeLimit.Neutral.rows
+#check ChargeLimit.Neutral.selected
+#check ChargeLimit.Neutral.quadratic
+#check ChargeLimit.Neutral.extensive
+#check ChargeLimit.Neutral.equivalent
+#check ChargeLimit.Neutral.uniform
+#check ChargeLimit.Neutral.paid
+#check ChargeLimit.Neutral.relative
+#check ChargeLimit.Neutral.joint
+#check ChargeLimit.Neutral.compare
+#check ChargeLimit.Neutral.orders
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3267,6 +3286,25 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Susceptibility.test_iff
 #print axioms ChargeLimit.Susceptibility.compare
 #print axioms ChargeLimit.Susceptibility.orders
+#print axioms ChargeLimit.Neutral.separate
+#print axioms ChargeLimit.Neutral.degree_zero
+#print axioms ChargeLimit.Neutral.retained
+#print axioms ChargeLimit.Neutral.filtered
+#print axioms ChargeLimit.Neutral.between
+#print axioms ChargeLimit.Neutral.measurement
+#print axioms ChargeLimit.Neutral.normalized
+#print axioms ChargeLimit.Neutral.degrees
+#print axioms ChargeLimit.Neutral.rows
+#print axioms ChargeLimit.Neutral.selected
+#print axioms ChargeLimit.Neutral.quadratic
+#print axioms ChargeLimit.Neutral.extensive
+#print axioms ChargeLimit.Neutral.equivalent
+#print axioms ChargeLimit.Neutral.uniform
+#print axioms ChargeLimit.Neutral.paid
+#print axioms ChargeLimit.Neutral.relative
+#print axioms ChargeLimit.Neutral.joint
+#print axioms ChargeLimit.Neutral.compare
+#print axioms ChargeLimit.Neutral.orders
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -3869,6 +3907,9 @@ run_cmd do
   checkInput env `ChargeLimit.ScalarMass.Priced true
   checkInput env `ChargeLimit.ScalarMass.mean true
   checkInput env `ChargeLimit.ScalarMass.cost true
+
+run_cmd do
+  let env ← getEnv
   checkInput env `ChargeLimit.Separated.Permitted true
   checkInput env `ChargeLimit.Separated.response true
   checkInput env `ChargeLimit.Separated.SpaceGap true
@@ -3893,5 +3934,18 @@ run_cmd do
   checkInput env `ChargeLimit.Susceptibility.EvenBounds true
   checkInput env `ChargeLimit.Susceptibility.susceptibility true
   checkInput env `ChargeLimit.Susceptibility.Test true
+  checkInput env `ChargeLimit.Neutral.half true
+  checkInput env `ChargeLimit.Neutral.literal true
+  checkInput env `ChargeLimit.Neutral.kept true
+  checkInput env `ChargeLimit.Neutral.weight true
+  checkInput env `ChargeLimit.Neutral.coefficient true
+  checkInput env `ChargeLimit.Neutral.reading true
+  checkInput env `ChargeLimit.Neutral.cost true
+  checkInput env `ChargeLimit.Neutral.Opposite true
+  checkInput env `ChargeLimit.Neutral.Retained true
+  checkInput env `ChargeLimit.Neutral.expense true
+  checkInput env `ChargeLimit.Neutral.share true
+  checkInput env `ChargeLimit.Neutral.Joint true
+  checkInput env `ChargeLimit.Neutral.Relative true
 
 end ChargeLimitAudit

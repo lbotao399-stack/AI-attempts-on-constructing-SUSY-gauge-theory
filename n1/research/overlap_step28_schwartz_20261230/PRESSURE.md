@@ -1,6 +1,6 @@
 # An exponential obstruction to the pure Wilson comparison
 
-[Guide](README.md) · [Positive mass](MASS.md) · [Absolute estimates](MINORS.md) · [Proof audit](VERIFY.md)
+[Guide](README.md) · [Positive mass](MASS.md) · [Opposite-pair lower bound](NEUTRAL.md) · [Absolute estimates](MINORS.md) · [Proof audit](VERIFY.md)
 
 The partition ratio in the elementary absolute estimate is inevitably
 large. For **every** positive integer period $N\ge3$, **every** real

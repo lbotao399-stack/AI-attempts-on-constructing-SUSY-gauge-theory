@@ -589,6 +589,19 @@ INPUTS = (
     "ChargeLimit.Susceptibility.EvenBounds",
     "ChargeLimit.Susceptibility.susceptibility",
     "ChargeLimit.Susceptibility.Test",
+    "ChargeLimit.Neutral.half",
+    "ChargeLimit.Neutral.literal",
+    "ChargeLimit.Neutral.kept",
+    "ChargeLimit.Neutral.weight",
+    "ChargeLimit.Neutral.coefficient",
+    "ChargeLimit.Neutral.reading",
+    "ChargeLimit.Neutral.cost",
+    "ChargeLimit.Neutral.Opposite",
+    "ChargeLimit.Neutral.Retained",
+    "ChargeLimit.Neutral.expense",
+    "ChargeLimit.Neutral.share",
+    "ChargeLimit.Neutral.Joint",
+    "ChargeLimit.Neutral.Relative",
 )
 
 
