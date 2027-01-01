@@ -1,0 +1,55 @@
+import TargetGenerationPolynomials.Root
+
+/-! Joint axiom queries for the bare polynomial measurements and their summed test. -/
+
+#print axioms TargetGenerationPolynomials.pair
+#print axioms TargetGenerationPolynomials.matrix
+#print axioms TargetGenerationPolynomials.probe
+#print axioms TargetGenerationPolynomials.pair_in_array
+#print axioms TargetGenerationPolynomials.full
+#print axioms TargetGenerationPolynomials.probe_eq
+#print axioms TargetGenerationPolynomials.code_matrix
+#print axioms TargetGenerationPolynomials.test
+#print axioms TargetGenerationPolynomials.transport
+#print axioms TargetGenerationPolynomials.checkRows
+#print axioms TargetGenerationPolynomials.raw_iff
+#print axioms TargetGenerationPolynomials.coded_iff
+#print axioms TargetGenerationPolynomials.pure_iff
+#print axioms TargetGenerationPolynomials.hermitian
+#print axioms TargetGenerationPolynomials.change_middle
+#print axioms TargetGenerationPolynomials.change_left
+#print axioms TargetGenerationPolynomials.change_ket
+#print axioms TargetGenerationPolynomials.two_sides
+#print axioms TargetGenerationPolynomials.value
+#print axioms TargetGenerationPolynomials.push_value
+#print axioms TargetGenerationPolynomials.constant_iff
+#print axioms TargetGenerationPolynomials.test_iff
+#print axioms TargetGenerationPolynomials.factor
+#print axioms TargetGenerationPolynomials.invisible_iff
+#print axioms TargetGenerationPolynomials.polynomials
+#print axioms TargetGenerationPolynomials.targets
+#print axioms TargetGenerationPolynomials.targets_image
+#print axioms TargetGenerationPolynomials.classes
+#print axioms TargetGenerationPolynomials.polynomial_iff
+#print axioms TargetGenerationPolynomials.finite_iff
+#print axioms TargetGenerationPolynomials.includes_center
+#print axioms TargetGenerationPolynomials.target_base
+#print axioms TargetGenerationPolynomials.offered_row
+#print axioms TargetGenerationPolynomials.generate
+#print axioms TargetGenerationPolynomials.physical
+#print axioms TargetGenerationPolynomials.converges
+#print axioms TargetGenerationPolynomials.small
+#print axioms TargetGenerationPolynomials.small_iff
+#print axioms TargetGenerationPolynomials.total
+#print axioms TargetGenerationPolynomials.total_limit
+#print axioms TargetGenerationPolynomials.observed_iff
+#print axioms TargetGenerationPolynomials.sum_upper
+#print axioms TargetGenerationPolynomials.sum_lower
+#print axioms TargetGenerationPolynomials.total_small
+#print axioms TargetGenerationPolynomials.all_small
+#print axioms TargetGenerationPolynomials.sumTest
+#print axioms TargetGenerationPolynomials.one_sum
+#print axioms TargetGenerationPolynomials.finite_limit
+#print axioms TargetGenerationPolynomials.trace_iff
+#print axioms TargetGenerationPolynomials.one_iff
+#print axioms TargetGenerationPolynomials.on_array
