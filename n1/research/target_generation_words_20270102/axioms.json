@@ -1,0 +1,867 @@
+{
+  "TargetGenerationWords.Limits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.by_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.signs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.signs_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.signs_twice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.same_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.central": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.laws": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.insertLabel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.two_parts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.exchange": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.odd_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.odd_first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.pass_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.pass_odd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.cycle_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.cycle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.sandwich": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.future": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.past": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.reflect_disjoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.to_past": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.to_future": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.join": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.mirror_twice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.twice_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.twice_in": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.reflect_gram": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.below_time": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.past_eventually": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.realPositive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.on_past": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.on_future": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.thetaPlus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.future_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.form": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.OS": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.oriented": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.with_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.vacuum_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.SumOf": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.osNorm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.norm_controls": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.one_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.slide": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.region": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.region_closure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.region_inverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.slide_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.disjoint_back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.beside_back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.inside_back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.translate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.above": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.later_region": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.later_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.together": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.beside_shrink": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.inside_grow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.ket": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.rightApprox": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.at_front": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.inside_future": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.localize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.returnWords": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.return_inside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.return_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.place": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.to_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.Context": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.poly": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.generated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.after": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.beside_after": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.both_sides": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.all_letters": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.from_kets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.admits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.term": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.approximate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.agrees": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.expand": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.generated_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.combine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.located": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.isolate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.enclose": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.enlarge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.insert_located": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.read_enclose": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.fill": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.lower_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.collapse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.lowerSpan": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.descend": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.high": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.by_dimension": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.by_span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.descended_derivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.jet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.jetSpan": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.descendants": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.through_jets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.negligible": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.indistinguishable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.covered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.covered_of_top": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.cover_words": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.by_jets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.enough": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.one_vector": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.testing_list": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.safe": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.same_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.separate_inside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.evaluate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.observe": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.reduce_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.prefix_slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.row_linear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.row_move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.row_null": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.tested": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.row_combine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.row_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.row_jet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.row_full": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.primary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.usable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.rowSpace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.primitive_rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.spectator_list": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.original": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.primary_estimate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.full_estimate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.primary_generation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.schedule": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.after_generation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.lower_to_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.projected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.observed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.nested": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.rawPair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.pair_projects": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.unproject": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.pair_disjoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.pair_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.rawForm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.finiteGram": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.rawForm_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.rawForm_os": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.at_cutoff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.finite_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.cutoffEstimate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.error_future": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.cutoff_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.target_null": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.from_bare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.change_section": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.on_selected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetGenerationWords.on_selected_span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
