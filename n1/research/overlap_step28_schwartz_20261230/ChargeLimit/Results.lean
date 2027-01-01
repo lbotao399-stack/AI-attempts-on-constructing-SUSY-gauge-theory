@@ -231,6 +231,7 @@ import ChargeLimit.BrickStiff
 import ChargeLimit.MarginTheorem
 import ChargeLimit.SealSetup
 import ChargeLimit.FringeComparison
+import ChargeLimit.HarvestLimit
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

@@ -2537,6 +2537,18 @@ open ChargeLimit.Physical
 #check ChargeLimit.BoxLaw.Setup.tail_second
 #check ChargeLimit.BoxLaw.Setup.comparison
 #check ChargeLimit.BoxLaw.Setup.entry_bound
+#check ChargeLimit.BoxLaw.Setup.entries
+#check ChargeLimit.BoxLaw.Setup.rows
+#check ChargeLimit.BoxLaw.Setup.variation
+#check ChargeLimit.BoxLaw.Setup.gradients
+#check ChargeLimit.BoxLaw.Setup.divergence
+#check ChargeLimit.BoxLaw.Setup.area
+#check ChargeLimit.BoxLaw.Setup.measured
+#check ChargeLimit.BoxLaw.Setup.estimates
+#check ChargeLimit.BoxLaw.Setup.readings
+#check ChargeLimit.BoxLaw.logarithm
+#check ChargeLimit.BoxLaw.Readings.joint
+#check ChargeLimit.BoxLaw.Readings.at_log
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5057,6 +5069,18 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.BoxLaw.Setup.tail_second
 #print axioms ChargeLimit.BoxLaw.Setup.comparison
 #print axioms ChargeLimit.BoxLaw.Setup.entry_bound
+#print axioms ChargeLimit.BoxLaw.Setup.entries
+#print axioms ChargeLimit.BoxLaw.Setup.rows
+#print axioms ChargeLimit.BoxLaw.Setup.variation
+#print axioms ChargeLimit.BoxLaw.Setup.gradients
+#print axioms ChargeLimit.BoxLaw.Setup.divergence
+#print axioms ChargeLimit.BoxLaw.Setup.area
+#print axioms ChargeLimit.BoxLaw.Setup.measured
+#print axioms ChargeLimit.BoxLaw.Setup.estimates
+#print axioms ChargeLimit.BoxLaw.Setup.readings
+#print axioms ChargeLimit.BoxLaw.logarithm
+#print axioms ChargeLimit.BoxLaw.Readings.joint
+#print axioms ChargeLimit.BoxLaw.Readings.at_log
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6228,5 +6252,15 @@ run_cmd do
   checkInput env `ChargeLimit.BoxLaw.Setup.comparison true
   checkInput env `ChargeLimit.BoxLaw.entry true
   checkInput env `ChargeLimit.BoxLaw.Setup.entry_bound true
+  checkInput env `ChargeLimit.BoxLaw.Setup.entries true
+  checkInput env `ChargeLimit.BoxLaw.Setup.rows true
+  checkInput env `ChargeLimit.BoxLaw.Setup.variation true
+  checkInput env `ChargeLimit.BoxLaw.Setup.gradients true
+  checkInput env `ChargeLimit.BoxLaw.Setup.area true
+  checkInput env `ChargeLimit.BoxLaw.Setup.measured true
+  checkInput env `ChargeLimit.BoxLaw.Setup.readings true
+  checkInput env `ChargeLimit.BoxLaw.logarithm true
+  checkInput env `ChargeLimit.BoxLaw.Readings.joint true
+  checkInput env `ChargeLimit.BoxLaw.Readings.at_log true
 
 end ChargeLimitAudit

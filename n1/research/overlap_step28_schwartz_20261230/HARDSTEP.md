@@ -60,8 +60,9 @@ Thus both smallness conditions eventually hold and the absolute
 error is bounded. The [full first correction](GAUGEWAVE.md) supplies
 the logarithm with the displayed sign.
 
-The high-power condition is sufficient. It does not reach a coupling
-proportional to \(\log N\) for the **full** integral. The isolated
+This high-power condition is sufficient for general cutoffs and a finite
+amplitude window. [LOGWINDOW](LOGWINDOW.md) reaches logarithmic
+coupling for the full Hessian with a fixed narrow cutoff. The isolated
 [fermionic difference](INTEGRATEDLOG.md) has a separate theorem at
 all positive couplings. No flow of repeated blockings is assumed or
 concluded here.

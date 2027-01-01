@@ -1100,6 +1100,16 @@ INPUTS = (
     "ChargeLimit.BoxLaw.Setup.comparison",
     "ChargeLimit.BoxLaw.entry",
     "ChargeLimit.BoxLaw.Setup.entry_bound",
+    "ChargeLimit.BoxLaw.Setup.entries",
+    "ChargeLimit.BoxLaw.Setup.rows",
+    "ChargeLimit.BoxLaw.Setup.variation",
+    "ChargeLimit.BoxLaw.Setup.gradients",
+    "ChargeLimit.BoxLaw.Setup.area",
+    "ChargeLimit.BoxLaw.Setup.measured",
+    "ChargeLimit.BoxLaw.Setup.readings",
+    "ChargeLimit.BoxLaw.logarithm",
+    "ChargeLimit.BoxLaw.Readings.joint",
+    "ChargeLimit.BoxLaw.Readings.at_log",
 )
 
 
