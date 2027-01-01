@@ -1,0 +1,3 @@
+'Paper.actualPaperNativeOriginalGaugeMarkApply432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOriginalGaugeMarkRelayRead432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeOriginalGaugeMarkRelayNormalized432' depends on axioms: [propext, Classical.choice, Quot.sound]
