@@ -1,0 +1,65 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T02:13:11+08:00
+Source base 6918a44058210b1390e2ecf4390368110dde54b7
+Rapid stress paper SHA256 9fc2b199a2fb1bdfe694388f37025178a810706aaf86d223c07e7fc1a95316d6
+4 upstream source pins, 4 verified object files
+40 new modules, 1 import and query file, two separate output directories
+142 public theorems, 72 public definitions and two abbreviations
+216 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 d38233721752e4d6c8580153be5819a9d70d25105fcce2cd39566419ea4bd1de
+027dc78ff23819cfbaadb5b6ec638c5affa071214e30ba9368c58521cec9d6f8 MODULES.sha256
+bf12c991af0709f5fc75c41016e792a779ae5c28aaef75fe0c4caa606cc7209c declarations.tsv
+37611ade069ebfe2cca0aca061082e4df405942102f0c0196036133a6e4295f9 upstream.tsv
+c03478f18f126476bd69219d4876f94f70a952b45860ce60b1387a5c1d714969 outputs.sha256
+c0ca8831cd7539d36b5d6bf6467ef8ca8972394e3f4ebcd1d70d9f681aee3f46 upstream-objects.sha256
+5c7c3d381bbe6222504b3a6a13bb7ff06cdc631106df86af250b4909d934308f axioms.json
+3ba1d04881ad8eef9ddcb5a14eb45547648fd2a91ff1a89b6a039c9f9958cf6d verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetEnclosingTest/Partials 2027-01-02T02:13:16+08:00
+ok TargetEnclosingTest/Gap 2027-01-02T02:13:19+08:00
+ok TargetEnclosingTest/Axis 2027-01-02T02:13:23+08:00
+ok TargetEnclosingTest/Frame 2027-01-02T02:13:26+08:00
+ok TargetEnclosingTest/Recover 2027-01-02T02:13:30+08:00
+ok TargetEnclosingTest/Menu 2027-01-02T02:13:33+08:00
+ok TargetEnclosingTest/Angle 2027-01-02T02:13:36+08:00
+ok TargetEnclosingTest/Partition 2027-01-02T02:13:39+08:00
+ok TargetEnclosingTest/Cut 2027-01-02T02:13:43+08:00
+ok TargetEnclosingTest/Tensor 2027-01-02T02:13:47+08:00
+ok TargetEnclosingTest/Quadratic 2027-01-02T02:13:52+08:00
+ok TargetEnclosingTest/Compact 2027-01-02T02:13:55+08:00
+ok TargetEnclosingTest/Flat 2027-01-02T02:13:58+08:00
+ok TargetEnclosingTest/Neighborhood 2027-01-02T02:14:01+08:00
+ok TargetEnclosingTest/Orientation 2027-01-02T02:14:12+08:00
+ok TargetEnclosingTest/Divergence 2027-01-02T02:14:17+08:00
+ok TargetEnclosingTest/Axial 2027-01-02T02:14:21+08:00
+ok TargetEnclosingTest/Reading 2027-01-02T02:14:24+08:00
+ok TargetEnclosingTest/Collar 2027-01-02T02:14:27+08:00
+ok TargetEnclosingTest/Ward 2027-01-02T02:14:31+08:00
+ok TargetEnclosingTest/Jets 2027-01-02T02:14:34+08:00
+ok TargetEnclosingTest/Dilation 2027-01-02T02:14:38+08:00
+ok TargetEnclosingTest/Unit 2027-01-02T02:14:41+08:00
+ok TargetEnclosingTest/Family 2027-01-02T02:14:46+08:00
+ok TargetEnclosingTest/Centers 2027-01-02T02:14:49+08:00
+ok TargetEnclosingTest/Uniform 2027-01-02T02:14:52+08:00
+ok TargetEnclosingTest/Rays 2027-01-02T02:14:55+08:00
+ok TargetEnclosingTest/Volume 2027-01-02T02:14:59+08:00
+ok TargetEnclosingTest/Margins 2027-01-02T02:15:02+08:00
+ok TargetEnclosingTest/Pieces 2027-01-02T02:15:06+08:00
+ok TargetEnclosingTest/Mass 2027-01-02T02:15:09+08:00
+ok TargetEnclosingTest/Peel 2027-01-02T02:15:13+08:00
+ok TargetEnclosingTest/Local 2027-01-02T02:15:16+08:00
+ok TargetEnclosingTest/Slots 2027-01-02T02:15:20+08:00
+ok TargetEnclosingTest/Kernel 2027-01-02T02:15:24+08:00
+ok TargetEnclosingTest/Price 2027-01-02T02:15:27+08:00
+ok TargetEnclosingTest/Compare 2027-01-02T02:15:30+08:00
+ok TargetEnclosingTest/Motion 2027-01-02T02:15:33+08:00
+ok TargetEnclosingTest/Common 2027-01-02T02:15:37+08:00
+ok TargetEnclosingTest/Final 2027-01-02T02:15:40+08:00
+ok CheckEnclosingTest 2027-01-02T02:15:43+08:00
+byte-exact
+Cold verification finished 2027-01-02T02:15:43+08:00
+Independent process, leanchecker -v --fresh CheckEnclosingTest
+replaying CheckEnclosingTest with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 20:58.48
+Maximum resident set size (kbytes): 8287812
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T02:36:06+08:00

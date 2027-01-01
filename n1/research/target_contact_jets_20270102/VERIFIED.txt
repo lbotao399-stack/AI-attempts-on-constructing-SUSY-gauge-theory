@@ -1,0 +1,61 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T03:43:54+08:00
+Original Step 16 and Euclidean coordinates 6918a44058210b1390e2ecf4390368110dde54b7
+TargetEnclosingTest input manifest 027dc78ff23819cfbaadb5b6ec638c5affa071214e30ba9368c58521cec9d6f8
+TargetGradedClusters input manifest 98ebe9ec567cb22b8631b1a736deebb14139a7718ba2078bb5f6e111faee8182
+TargetPlaneJets input manifest 1ba075acdca8dc76afc9cb2bd6683c1e7c3c26bc7e607bbf543431f3e375e9f6
+Original WardSectorJets source 617e9080b19400f9da768496193e37061c710a02102d39256c608cb3454237b4
+Rapid stress paper SHA256 9fc2b199a2fb1bdfe694388f37025178a810706aaf86d223c07e7fc1a95316d6
+109 upstream source pins, 109 verified object files
+32 new modules, 1 import and query file, two separate output directories
+90 theorems, 49 definitions, 5 abbreviations and 5 structures
+149 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 f0a23cfbbe22637ed922ada35ebe585b7f477ed86d19f7d9f51abc9c1f884b16
+edcca6cf3eb40a2910d6e7aa4a27e376955d1dfebad69cd47919ac332600a651 MODULES.sha256
+ad97bb8200b35bfc4b14a453a42ed67aba6c5e0d96c7c8e8a39ea84a3bcd83f4 declarations.tsv
+d08d8681c5b5bc4be99a2283f6afbc3119a3bc593b018b76e54bbc192a92446b upstream.tsv
+ae45cbd3e79cdb0a235ddbce1c63df3a11ec956b4393b665645cc95460c32107 outputs.sha256
+6d84258328f57382672b76359179597f37a69c150343f9476263f73f82381115 upstream-objects.sha256
+4cd25d1ac48b8521bb5f28dbefd5e5f63113f6ca7ea617e08c1b2c27cf8a2b36 axioms.json
+3cede525ee8a0650929e9a1fc8f59b3b2314262ae93046111c392366ed18fbc6 verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetContactJets/Expansion 2027-01-02T03:43:57+08:00
+ok TargetContactJets/Coefficients 2027-01-02T03:44:00+08:00
+ok TargetContactJets/Calculus 2027-01-02T03:44:03+08:00
+ok TargetContactJets/Numbers 2027-01-02T03:44:06+08:00
+ok TargetContactJets/Extension 2027-01-02T03:44:09+08:00
+ok TargetContactJets/Select 2027-01-02T03:44:12+08:00
+ok TargetContactJets/Incident 2027-01-02T03:44:15+08:00
+ok TargetContactJets/Transfer 2027-01-02T03:44:18+08:00
+ok TargetContactJets/Equations 2027-01-02T03:44:21+08:00
+ok TargetContactJets/Germs 2027-01-02T03:44:24+08:00
+ok TargetContactJets/Linear 2027-01-02T03:44:28+08:00
+ok TargetContactJets/Average 2027-01-02T03:44:31+08:00
+ok TargetContactJets/Band 2027-01-02T03:44:34+08:00
+ok TargetContactJets/Common 2027-01-02T03:44:37+08:00
+ok TargetContactJets/Bump 2027-01-02T03:44:40+08:00
+ok TargetContactJets/LocalTest 2027-01-02T03:44:44+08:00
+ok TargetContactJets/Distribution 2027-01-02T03:44:47+08:00
+ok TargetContactJets/Measurements 2027-01-02T03:44:50+08:00
+ok TargetContactJets/Array 2027-01-02T03:44:53+08:00
+ok TargetContactJets/FromArray 2027-01-02T03:44:56+08:00
+ok TargetContactJets/Exponential 2027-01-02T03:44:59+08:00
+ok TargetContactJets/Coincidence 2027-01-02T03:45:02+08:00
+ok TargetContactJets/Project 2027-01-02T03:45:05+08:00
+ok TargetContactJets/Contact 2027-01-02T03:45:09+08:00
+ok TargetContactJets/Support 2027-01-02T03:45:12+08:00
+ok TargetContactJets/Order 2027-01-02T03:45:15+08:00
+ok TargetContactJets/Linearity 2027-01-02T03:45:18+08:00
+ok TargetContactJets/Difference 2027-01-02T03:45:21+08:00
+ok TargetContactJets/Normal 2027-01-02T03:45:24+08:00
+ok TargetContactJets/Anchor 2027-01-02T03:45:28+08:00
+ok TargetContactJets/Probe 2027-01-02T03:45:31+08:00
+ok TargetContactJets/Final 2027-01-02T03:45:34+08:00
+ok CheckContactJets 2027-01-02T03:45:37+08:00
+byte-exact
+Cold verification finished 2027-01-02T03:45:37+08:00
+Independent process, leanchecker -v --fresh CheckContactJets
+replaying CheckContactJets with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 21:12.75
+Maximum resident set size (kbytes): 8299728
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T04:04:58+08:00
