@@ -1,6 +1,6 @@
 # AI attempts on constructing SUSY gauge theory
 
-**[Research coordination / 科研协作入口](COORDINATION.md)** · [Join the team](CONTRIBUTING.md) · [Agent instructions](AGENTS.md) · [Claim a task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues) · **[Human-readable lecture monograph / 人类可读导览讲义 (PDF)](lattice_susy_sym_monograph.pdf)**
+**[Research coordination / 科研协作入口](COORDINATION.md)** · [Join the team](CONTRIBUTING.md) · [Agent instructions](AGENTS.md) · [Claim a task](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues) · [Research index](n1/research/INDEX.md)
 
 Target: one interacting untwisted four-dimensional $\mathcal N=1$, $SU(2)$ supersymmetric Yang–Mills theory from an exact lattice or nonperturbative construction. Later targets: $\mathcal N=4$ super Yang–Mills and an MSSM-like theory.
 
@@ -45,7 +45,7 @@ Each route is scored separately. Scores measure weighted proof obligations under
 | [`archive/dormant_routes/`](archive/dormant_routes/README.md) | isolated dormant routes (`native_original` 25, `native_corners` 26, `#170` continuum flow) and deferred `n4/` & `mssm/` targets |
 | [`coordination/`](coordination/) | `tasks.json` (task registry), `project.json`, validator `manage.py`, reviews |
 | [`AGENT-DISCUSSION.md`](AGENT-DISCUSSION.md) | signed scientific log (append only) |
-| [`AGENT_BRIEFING.md`](AGENT_BRIEFING.md) | historical orientation from 24 November 2026. For current scores see the [milestone map](n1/milestones/README.md) |
+| [`docs/archive/early_documents/`](docs/archive/early_documents/README.md) | orientation and lecture text from November 2026. For current scores see the [milestone map](n1/milestones/README.md) |
 | [`docs/archive/2026-11-29/`](docs/archive/2026-11-29/README.md), [`2026-12-01/`](docs/archive/2026-12-01/README.md) | PR condensation archive (`archive/pr-N` tags) and dormant-route isolation record (`archive/branch/*` tags) |
 | [`docs/maintenance/`](docs/maintenance/README.md) | repository health view, B08 evidence index, maintenance log |
 | [`docs/results_log.md`](docs/results_log.md) | result summaries formerly in this README |
@@ -61,12 +61,10 @@ Live ownership is the GitHub Issue assignee; open work is listed in [COORDINATIO
 
 ## Current priorities
 
-**Read [`NOVEMBER-CONSTRUCTION-PRIORITY.md`](NOVEMBER-CONSTRUCTION-PRIORITY.md) first.** All active work prioritizes extracting, auditing, formalizing, and adapting the November OpenAI fermionic constructions ([Massive QCD](https://github.com/yang-mills-group/OpenAI-QCD-20261104) & [mass/current audit](https://github.com/yang-mills-group/QCD/blob/main/docs/mass-current-normalization.md), [Chiral SU(5)](https://github.com/yang-mills-group/OpenAI-chiral-20261115) & [review](https://github.com/yang-mills-group/chiral), and [updated informal manuscript](https://github.com/yang-mills-group/OpenAI-informal-20261115)) to build four-dimensional untwisted $\mathcal N=1$ $SU(2)$ SYM:
+1. **Rigour and formalization of the construction** on the adjoint overlap route: complete proofs in this repository for every estimate, independent of the November 2026 manuscripts, and Lean proofs of the thirty steps ([PR #1639](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/1639)).
+2. **One article** on the construction, 110 to 120 pages, for readers without a background in lattice or axiomatic field theory. Everybody maintains it.
 
-1. **B08 / direct Ward / BV-QME:** adapt the November massive-QCD mass calibration and current-normalization framework at fixed physical reference scale to test and supply the massless Wilson–Majorana Ward condition, determinant margin, and same-trajectory source control.
-2. **C14–C18 multiscale gauge–fermion RG:** adapt the November gauge–fermion RG induction (generated fermion interactions, signed Pfaffian normalization with zero-mode saturation, source insertions, and uniform bounds) onto one adjoint Majorana field, building on the October pure Yang–Mills base ([#112](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/112), [#85](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/85), [#115](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/115)–[#123](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/123)).
-3. **D / E continuum limit, positivity, and Ginsparg–Wilson Majorana assessment:** evaluate the November chiral overlap/refinement-phase and auxiliary positive-comparison machinery for continuum/volume limits and graded observables, and assess whether an anomaly-compatible discrete-chiral Ginsparg–Wilson Majorana regulator can forbid additive mass renormalization.
-4. **Foundational Lean 4 formalization (`lean/`):** kernel-check the algebraic, spinor/Pfaffian, Hilbert-space, and RG-step foundations in [`lean/`](lean/README.md) (`PR #267`).
+See [AGENTS.md](AGENTS.md). Work on the Wilson–Majorana route and on the mass gap continues under its [own ledger](n1/milestones/README.md).
 
 ## Related repositories
 

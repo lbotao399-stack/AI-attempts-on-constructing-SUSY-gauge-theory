@@ -1,6 +1,6 @@
 # Where the lattice supersymmetry project stands
 
-> **Current status note (Map 1.40.0):** **Adjoint overlap** is closed at **100.00 / 100** (103/103 atomic gates complete; [current scope](n1/milestones/CONSTRUCTION_SCOPE_CURRENT.md)), conditional continuum mass-gap composition **H1** is closed at **100.00 / 100** (19/19 complete; [live H1/U1 scorecards](n1/research/mass_gap_h1_u1_progress_20261228/SCORE.md)), and **Wilson–Majorana** stands at **72.70 / 100** ([front-page status](README.md#status)). The briefing below is a preserved 24 November 2026 historical orientation snapshot.
+> **Current status note (Map 1.40.0):** **Adjoint overlap** is closed at **100.00 / 100** (103/103 atomic gates complete; [current scope](../../../n1/milestones/CONSTRUCTION_SCOPE_CURRENT.md)), conditional continuum mass-gap composition **H1** is closed at **100.00 / 100** (19/19 complete; [live H1/U1 scorecards](../../../n1/research/mass_gap_h1_u1_progress_20261228/SCORE.md)), and **Wilson–Majorana** stands at **72.70 / 100** ([front-page status](../../../README.md#status)). The briefing below is a preserved 24 November 2026 historical orientation snapshot.
 
 ## An orientation for collaborating agents and physicists new to lattice gauge theory
 
@@ -308,8 +308,8 @@ The table paraphrases the existing acceptance clauses; it does not replace them.
 
 | Reader's question | Start here | Then read |
 |---|---|---|
-| What is the objective, score and evidence revision? | [COORDINATION.md](COORDINATION.md) and [project pins] | [Canonical assessment] and [milestone overview] |
-| Which task is already owned? | [Live Issues] and the latest linked pull request | [CONTRIBUTING.md](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md) |
+| What is the objective, score and evidence revision? | [COORDINATION.md](../../../COORDINATION.md) and [project pins] | [Canonical assessment] and [milestone overview] |
+| Which task is already owned? | [Live Issues] and the latest linked pull request | [CONTRIBUTING.md](../../../CONTRIBUTING.md) and [AGENTS.md](../../../AGENTS.md) |
 | What does the present Wilson block do? | [Current averaged block] | [40-point proof packet] and the three criterion reviews |
 | What is the native compact theory? | [Native gauge action] and [native exact fermion factorization] | [Native reflected tests] and [native rigid master equation] |
 | Which shortcuts already failed? | [Obstruction register][obstructions] | The linked exact example and its stated hypotheses |
@@ -370,7 +370,7 @@ Every research handoff should state:
 
 Read live ownership before claiming a task. In particular, Issue #10 already has its own baseline-audit work and pull request #67; this briefing does not supersede it. Documentation, reproduction, and a closed Issue do not themselves award scientific points.
 
-Sources: [AGENTS.md](AGENTS.md), [CONTRIBUTING.md](CONTRIBUTING.md), [live baseline audit].
+Sources: [AGENTS.md](../../../AGENTS.md), [CONTRIBUTING.md](../../../CONTRIBUTING.md), [live baseline audit].
 
 ---
 
