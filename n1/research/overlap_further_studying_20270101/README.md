@@ -106,6 +106,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Sector harmonics](sector-harmonics.md) gives a nonnegative single-sector weight for the first image in bare units, a shape measurement predicting the unweighted ratios and positive higher-sector tests without fitted contacts. [Checks](test_np_sector_harmonics.py) include exact diagonal cancellation in Fourier space.
 
+* [Integrated contact](integrated-contact.md) converts the harmonic measurement to an original supercurrent with the differentiated gauge and overlap densities. The argument includes neighboring and coincident sites, and transfers arbitrarily many ordered contacts at each fixed degree. [Tests](test_np_integrated_contact.py) check shifts and multiple collisions.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
