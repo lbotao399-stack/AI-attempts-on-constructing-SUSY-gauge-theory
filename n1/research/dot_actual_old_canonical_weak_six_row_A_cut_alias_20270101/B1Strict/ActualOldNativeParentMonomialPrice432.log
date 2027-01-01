@@ -1,0 +1,28 @@
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+<stdin>:28:16: warning: Variable name `hK` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<stdin>:28:27: warning: Variable name `hV` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'ActualOldNativeParentMonomialPrice432.actual_parent_scalar_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ActualOldNativeParentMonomialPrice432.actual_parent_positive_read_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ActualOldNativeParentMonomialPrice432.actual_parent_mean_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ActualOldNativeParentMonomialPrice432.actual_parent_original_child_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

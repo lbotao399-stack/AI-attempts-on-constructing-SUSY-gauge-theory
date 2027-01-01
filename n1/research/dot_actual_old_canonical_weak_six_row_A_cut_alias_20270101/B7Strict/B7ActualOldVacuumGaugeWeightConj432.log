@@ -1,0 +1,1 @@
+'B7ActualOldVacuumGaugeGram.actual_plaquetteWeight_conj' depends on axioms: [propext, Classical.choice, Quot.sound]

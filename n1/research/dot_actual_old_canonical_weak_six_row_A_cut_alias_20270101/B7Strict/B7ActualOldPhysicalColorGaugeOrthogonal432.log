@@ -1,0 +1,8 @@
+src/B7ActualOldPhysicalColorGaugeOrthogonal432.lean:53:35: warning: This simp argument is unused:
+  Matrix.star_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [if_pos h̵h̵,̵i̵f̵_̵p̵o̵s̵ ̵h̵j̵,̵M̵a̵t̵r̵i̵x̵.̵s̵t̵a̵r̵_̵a̵p̵p̵l̵y̵]̵h̲h̲,̲ ̲i̲f̲_̲p̲o̲s̲ ̲h̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'B7ActualOldPhysicalColorGauge.groupMatrix_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]

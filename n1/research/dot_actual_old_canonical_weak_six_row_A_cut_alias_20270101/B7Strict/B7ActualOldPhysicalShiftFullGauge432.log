@@ -1,0 +1,15 @@
+src/B7ActualOldPhysicalShiftFullGauge432.lean:41:34: warning: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵D̵,̵H̵,̵F̵,̵n̵e̵x̵t̵R̵o̵w̵,̵a̵d̵j̵o̵i̵n̵t̵_̵m̵u̵l̵,̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵s̵m̵u̵l̵_̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲D̲,̲ ̲H̲,̲ ̲F̲,̲ ̲n̲e̲x̲t̲R̲o̲w̲,̲ ̲a̲d̲j̲o̲i̲n̲t̲_̲m̲u̲l̲,̲ ̲s̲m̲u̲l̲_̲m̲u̲l̲_̲a̲s̲s̲o̲c̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/B7ActualOldPhysicalShiftFullGauge432.lean:41:48: warning: This simp argument is unused:
+  smul_mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [̵D̵,̵H̵,̵F̵,̵n̵e̵x̵t̵R̵o̵w̵,̵a̵d̵j̵o̵i̵n̵t̵_̵m̵u̵l̵,̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵s̵m̵u̵l̵_̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲D̲,̲ ̲H̲,̲ ̲F̲,̲ ̲n̲e̲x̲t̲R̲o̲w̲,̲ ̲a̲d̲j̲o̲i̲n̲t̲_̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲s̲m̲u̲l̲_̲c̲o̲m̲m̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'B7ActualOldPhysicalColorGauge.actualPhysicalShift_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
