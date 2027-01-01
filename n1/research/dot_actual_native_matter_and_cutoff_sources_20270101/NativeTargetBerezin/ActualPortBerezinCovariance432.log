@@ -1,0 +1,3 @@
+'Paper.actualPortBerezinMap432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortBerezinMapApply432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortBerezinMapRatio432' depends on axioms: [propext, Classical.choice, Quot.sound]

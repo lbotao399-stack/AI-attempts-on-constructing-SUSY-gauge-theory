@@ -1,0 +1,28 @@
+ActualOldNativeHeldProfileRegistration432.lean:66:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeCanonicalHeldProfileRadiusNonneg432`:
+  [Fintype Seed]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Seed] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeHeldProfileRegistration432.lean:69:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeCanonicalHeldProfileRadiusSq432`:
+  [Fintype Seed]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Seed] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeHeldProfileRegistration432.lean:76:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeCanonicalHeldProfileFieldActive432`:
+  [Fintype Seed]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Seed] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativeInputCoveredMem432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeCoverageProfileExact432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeCanonicalHeldProfileRadiusSq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeCanonicalHeldProfileFieldActive432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

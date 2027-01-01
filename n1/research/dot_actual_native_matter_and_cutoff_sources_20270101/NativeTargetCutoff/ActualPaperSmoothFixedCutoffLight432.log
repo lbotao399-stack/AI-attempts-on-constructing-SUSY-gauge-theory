@@ -1,0 +1,4 @@
+'Paper.actualPaperSmoothKDiff432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperSmoothNativeFlat432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperSmoothNativeSupport432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperSmoothTargetSupportNorm432' depends on axioms: [propext, Classical.choice, Quot.sound]
