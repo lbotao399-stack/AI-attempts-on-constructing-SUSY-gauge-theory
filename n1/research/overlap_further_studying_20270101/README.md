@@ -167,6 +167,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
   exercise inverse order, congruence, reflections and differentiated
   diagonals. Period-dependent bounds still need a volume argument.
 
+* [Reflection at growing resolution](reflection-rate.md) gives a fixed-period bound on the distance of the full finite current matrices to the positive cone, for every exponent below $1/80$ in the number of integration steps. It retains the centered mass only on the comparison state. [Arithmetic checks](test_np_reflection_rate.py) cover order signs, seam projectors, pair transport and the choice of resolution.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
