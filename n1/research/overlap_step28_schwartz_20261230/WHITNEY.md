@@ -1,6 +1,6 @@
 # The constrained quadratic action on the doubled gauge lattice
 
-[Guide](README.md) · [Exact Haar reduction](REDUCTION.md) · [Two equations](EQUATIONS.md) · [Channel](CHANNEL.md) · [Verification](VERIFY.md)
+[Guide](README.md) · [Exact Haar reduction](REDUCTION.md) · [Group paths](TREE.md) · [Two equations](EQUATIONS.md) · [Channel](CHANNEL.md) · [Verification](VERIFY.md)
 
 The real quadratic problem here is the one in the
 [stationary chart note](../native_referee_source_packet130_20261230/PR1639-target-hard-two-actual-stationary-chart-and-flat-Schur-kinetic-metric-dec30.md)
@@ -137,6 +137,8 @@ with $LB_0=0$ and $\|LD\|_2\le\|B\|_2$. Then $R(A,B_0)=0$.
 Applying the mixed estimate to $R(LA,D)$ yields the claim
 without estimating the inverse of $L$.
 
-The comparison concerns the constrained quadratic action. The
+[The group calculation](TREE.md) identifies this minimum with the
+least quadratic coefficient over all differentiable lifts of a fixed
+coarse SU(2) path, including the cutoff-dependent factor. The
 nonlinear chart and the integrated gauge density require further
 estimates, including the rough part of the same signed law.

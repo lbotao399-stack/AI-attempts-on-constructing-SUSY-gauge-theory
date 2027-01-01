@@ -150,6 +150,8 @@ import ChargeLimit.WhitneySchur
 import ChargeLimit.WhitneyNorm
 import ChargeLimit.WhitneyForce
 import ChargeLimit.AdapterFitted
+import ChargeLimit.TreeColor
+import ChargeLimit.TreeWeighted
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

@@ -1717,6 +1717,19 @@ open ChargeLimit.Physical
 #check ChargeLimit.Adapter.spin_normalized
 #check ChargeLimit.Adapter.fitted
 #check ChargeLimit.Push.invariant
+#check ChargeLimit.Tree.coordinates_iff
+#check ChargeLimit.Tree.smooth_iff
+#check ChargeLimit.Tree.realize
+#check ChargeLimit.Tree.fiber
+#check ChargeLimit.Tree.color
+#check ChargeLimit.Tree.face
+#check ChargeLimit.Tree.Tangent.cost
+#check ChargeLimit.Tree.realizing
+#check ChargeLimit.Tree.minimum
+#check ChargeLimit.Tree.Tangent.weight
+#check ChargeLimit.Tree.actual_minimum
+#check ChargeLimit.Tree.eventual
+#check ChargeLimit.Tree.schedule
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3417,6 +3430,19 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Adapter.spin_normalized
 #print axioms ChargeLimit.Adapter.fitted
 #print axioms ChargeLimit.Push.invariant
+#print axioms ChargeLimit.Tree.coordinates_iff
+#print axioms ChargeLimit.Tree.smooth_iff
+#print axioms ChargeLimit.Tree.realize
+#print axioms ChargeLimit.Tree.fiber
+#print axioms ChargeLimit.Tree.color
+#print axioms ChargeLimit.Tree.face
+#print axioms ChargeLimit.Tree.Tangent.cost
+#print axioms ChargeLimit.Tree.realizing
+#print axioms ChargeLimit.Tree.minimum
+#print axioms ChargeLimit.Tree.Tangent.weight
+#print axioms ChargeLimit.Tree.actual_minimum
+#print axioms ChargeLimit.Tree.eventual
+#print axioms ChargeLimit.Tree.schedule
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4085,5 +4111,12 @@ run_cmd do
   checkInput env `ChargeLimit.Adapter.correction true
   checkInput env `ChargeLimit.Adapter.ward true
   checkInput env `ChargeLimit.Adapter.literal true
+  checkInput env `ChargeLimit.Tree.Tangent true
+  checkInput env `ChargeLimit.Tree.Feasible true
+  checkInput env `ChargeLimit.Tree.HasCost true
+  checkInput env `ChargeLimit.Tree.HasRate true
+  checkInput env `ChargeLimit.Tree.factor true
+  checkInput env `ChargeLimit.Tree.Aligned true
+  checkInput env `ChargeLimit.Tree.effective true
 
 end ChargeLimitAudit

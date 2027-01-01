@@ -628,6 +628,13 @@ INPUTS = (
     "ChargeLimit.Adapter.correction",
     "ChargeLimit.Adapter.ward",
     "ChargeLimit.Adapter.literal",
+    "ChargeLimit.Tree.Tangent",
+    "ChargeLimit.Tree.Feasible",
+    "ChargeLimit.Tree.HasCost",
+    "ChargeLimit.Tree.HasRate",
+    "ChargeLimit.Tree.factor",
+    "ChargeLimit.Tree.Aligned",
+    "ChargeLimit.Tree.effective",
 )
 
 

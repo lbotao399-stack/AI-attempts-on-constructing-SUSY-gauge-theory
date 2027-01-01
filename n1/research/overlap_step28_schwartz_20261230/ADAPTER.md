@@ -1,6 +1,6 @@
 # Sign of the equation rows at fixed two-link data
 
-[Two equations](EQUATIONS.md) · [Pushdown](PUSHDOWN.md) · [Channel](CHANNEL.md) · [Action](WHITNEY.md) · [Verification](VERIFY.md)
+[Two equations](EQUATIONS.md) · [Pushdown](PUSHDOWN.md) · [Channel](CHANNEL.md) · [Action](WHITNEY.md) · [Group paths](TREE.md) · [Verification](VERIFY.md)
 
 ## Proposed correction to Step 25
 

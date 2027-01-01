@@ -70,6 +70,8 @@ equation coefficients running, in this same separated reading.
 link turns, with a positive-density test that distinguishes both choices.
 [The coarse action formula](PUSHDOWN.md) gives the same readings
 by differentiating the common conditional polynomial.
+[The actual constrained SU(2) paths](TREE.md) give a least quadratic
+coefficient for the full cutoff weight in all three colors.
 [The flat constrained problem](WHITNEY.md) has a unique minimizing
 curvature. Its leading Maxwell coefficient is one and the force
 error is bounded by the square of the lattice Laplacian.
