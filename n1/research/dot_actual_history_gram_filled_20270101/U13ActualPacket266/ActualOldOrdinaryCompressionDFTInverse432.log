@@ -1,0 +1,22 @@
+ActualOldOrdinaryCompressionDFTInverse432.lean:62:11: warning: `Matrix.mul_eq_one_comm` has been deprecated: Use `mul_eq_one_comm` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_eq_one_comm` to `mul_eq_one_comm x`).
+ActualOldOrdinaryCompressionDFTInverse432.lean:55:66: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [Matrix.mul_apply, ̲actualOldOrdinaryCompressionIDFT432,
+           ̵ ̵actualOldOrdinaryCompressionDFT432, ̲Fintype.sum_sum_type,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryCompressionDFTInverse432.lean:59:66: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [Matrix.mul_apply, ̲actualOldOrdinaryCompressionIDFT432,
+           ̵ ̵actualOldOrdinaryCompressionDFT432, ̲Fintype.sum_sum_type,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryCompressionDFTInverse432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
