@@ -1,0 +1,11 @@
+ActualOrdinaryEllCoverGeomCore432.lean:58:8: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵a̵c̵t̵u̵a̵l̵O̵r̵d̵i̵n̵a̵r̵y̵E̵l̵l̵C̵o̵v̵e̵r̵L̵e̵n̵g̵t̵h̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵r̵d̵i̵n̵a̵r̵y̵E̵l̵l̵L̵i̵f̵t̵E̵q̵u̵i̵v̵4̵3̵2̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵f̵o̵u̵r̵,̵p̵o̵w̵_̵a̵d̵d̵,̵f̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲a̲c̲t̲u̲a̲l̲O̲r̲d̲i̲n̲a̲r̲y̲E̲l̲l̲C̲o̲v̲e̲r̲L̲e̲n̲g̲t̲h̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲r̲d̲i̲n̲a̲r̲y̲E̲l̲l̲L̲i̲f̲t̲E̲q̲u̲i̲v̲4̲3̲2̲,̲ ̲F̲i̲n̲.̲s̲u̲m̲_̲u̲n̲i̲v̲_̲f̲o̲u̲r̲,̲ ̲p̲o̲w̲_̲a̲d̲d̲,̲
+  ̲ ̲ ̲ ̲ ̲f̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOrdinaryEllCoverGeomSummable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

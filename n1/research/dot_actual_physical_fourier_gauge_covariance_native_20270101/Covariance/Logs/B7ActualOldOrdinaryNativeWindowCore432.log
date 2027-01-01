@@ -1,0 +1,6 @@
+B7ActualOldOrdinaryNativeWindowCore432.lean:67:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldOrdinaryActiveBothEndpointsFar432`:
+  [Fintype Seed]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Seed] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
