@@ -25274,3 +25274,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [MayerSeries](n1/research/overlap_adjoint_20261205/SelectedSector/MayerSeries/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d9cd5839832abd0b43afb7dbeb679ab37b23035c) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/fdc0298019b31eb38622203b4c16f8eff275fc45). All distinct finite selections of the original linear and ordered quadratic labels now give the normalized affine integral. The series of absolute integrals converges for a common translated insertion of finite dual norm. The estimate permits arbitrary regrouping, with a tail in the number of selected factors. It retains the volume cost. Physical complete supports, derivative bounds and the interacting hierarchy remain open.
 
 Staged trust-zero replay covered 1,177 modules, 10,274 constants and 4,766 named roots, with 47 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Termwise integration of the generated ratio family
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/GeneratedSeries/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[GeneratedSeries](n1/research/overlap_adjoint_20261205/SelectedSector/GeneratedSeries/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/34d75c92405104c25749c9ec5b22a9c95564488f) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/29c76019123d51ed2389174d115ef0de128c9411). The actual generated owner and ordered Wick product now admits summation over the optional ratio labels on a fixed live injection. Both absolute and signed integrals are controlled, retaining the exact dimension multiplier at complex coupling. A prescribed-site support bound and realization of the common physical history remain open.
+
+Staged trust-zero replay covered 1,189 modules, 10,316 constants and 4,793 named roots, with 47 skipped compiler-generated partial recursors. No U1 grade change.
