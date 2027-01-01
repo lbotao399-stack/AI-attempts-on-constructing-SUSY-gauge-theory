@@ -320,6 +320,8 @@ results below serve as inputs.
 
 * [Open inverses](open-inverses.md) gives forward and dual bounds on the two sides of the marked scale, with the polynomial readings fixed at one terminal level. [Tests](test_np_open_inverses.py) use triangular transports, boundary data and cancellation of total moments.
 
+* [Selected lifts](selected-lifts.md) compares a column and the full linear tuning with inverses on the selected arguments. [Checks](test_np_selected_lifts.py) include low-mode leakage at the next size.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
