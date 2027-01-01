@@ -94,6 +94,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Iterating the original equations](iterated-variation.md) differentiates the other forces and subtraction terms through arbitrary compositions in the centered lattice variables. It includes a sectorwise localization estimate. [Cutoff rate](mixed-rate.md) gives a power arbitrarily close to one on the projected channel under the common marked estimates. [Exterior checks](test_np_iterated.py) cover ordered compositions and integrated anticommutators.
 
+* [Three physical mass insertions](three-masses.md) give two successive commutation identities on the top of the physical complex. [Chiral contraction](chiral-contraction.md) uses them to prove exactness of the first lowering on $\ker S_0/\operatorname{im}S_0$ at every weight, assuming the physical inputs and $\xi\ne0$. [Tests](test_np_chiral_contraction.py) include noncommuting projection corrections.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
