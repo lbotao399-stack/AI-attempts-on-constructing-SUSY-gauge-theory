@@ -2451,6 +2451,14 @@ open ChargeLimit.Physical
 #check ChargeLimit.LocalResponse.decay
 #check ChargeLimit.LocalResponse.weighted
 #check ChargeLimit.LocalResponse.row_sum
+#check ChargeLimit.GaugeWave.travel
+#check ChargeLimit.GaugeWave.ward
+#check ChargeLimit.GaugeWave.area
+#check ChargeLimit.GaugeWave.wilson
+#check ChargeLimit.HardStep.split
+#check ChargeLimit.HardStep.bounded
+#check ChargeLimit.HardStep.signed_log
+#check ChargeLimit.HardStep.signed_limit
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4885,6 +4893,14 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.LocalResponse.decay
 #print axioms ChargeLimit.LocalResponse.weighted
 #print axioms ChargeLimit.LocalResponse.row_sum
+#print axioms ChargeLimit.GaugeWave.travel
+#print axioms ChargeLimit.GaugeWave.ward
+#print axioms ChargeLimit.GaugeWave.area
+#print axioms ChargeLimit.GaugeWave.wilson
+#print axioms ChargeLimit.HardStep.split
+#print axioms ChargeLimit.HardStep.bounded
+#print axioms ChargeLimit.HardStep.signed_log
+#print axioms ChargeLimit.HardStep.signed_limit
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5989,5 +6005,9 @@ run_cmd do
   checkInput env `ChargeLimit.LocalResponse.identity true
   checkInput env `ChargeLimit.LocalResponse.exponential true
   checkInput env `ChargeLimit.LocalResponse.weighted true
+  checkInput env `ChargeLimit.GaugeWave.area true
+  checkInput env `ChargeLimit.GaugeWave.wilson true
+  checkInput env `ChargeLimit.HardStep.signed_log true
+  checkInput env `ChargeLimit.HardStep.signed_limit true
 
 end ChargeLimitAudit

@@ -1036,6 +1036,10 @@ INPUTS = (
     "ChargeLimit.LocalResponse.identity",
     "ChargeLimit.LocalResponse.exponential",
     "ChargeLimit.LocalResponse.weighted",
+    "ChargeLimit.GaugeWave.area",
+    "ChargeLimit.GaugeWave.wilson",
+    "ChargeLimit.HardStep.signed_log",
+    "ChargeLimit.HardStep.signed_limit",
 )
 
 
