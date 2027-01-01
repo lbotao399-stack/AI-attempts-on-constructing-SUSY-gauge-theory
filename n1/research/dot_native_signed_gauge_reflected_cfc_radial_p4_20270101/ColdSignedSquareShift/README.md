@@ -1,0 +1,2 @@
+# Exact temporal signed square shift
+Original path group transport for the first/second temporal orientation: the reflected signed square at y=z+e is the inverse of the forward square at neighbor z, conjugated by the actual temporal link U(z,e)^-1 ... U(z,e). The actual half-fine-spacing basepoint shift is retained, not identified with the forward square at y. This is a deterministic exact group identity, with no smoothness or fitted InPast continuum comparison. Native trust0 EXIT0 both roots propext and Quot.sound only.

@@ -1,0 +1,16 @@
+{
+  "canonicalRun": "Jan01-1722-canonical3",
+  "directImportObjects": {
+    "OriginalActualCompleteThreeListPrice948": "928e8d5fcd7be6fa14e05b29e8c5fdab4587b73a3d2cece495c510108fb1b852"
+  },
+  "exit": 0,
+  "logSHA256": "6d77b80dc83a9989247b76c8a4b09ed3654b18a68c9b38bc0c46567fed5a558d",
+  "module": "OriginalActualCompleteContinuedPath948",
+  "objectSHA256": "c74d256f48bc999c3afd2c7a97e7c960be4d4ed6a889a92cd9346247e0fdd7b4",
+  "priorStrictReuse": {
+    "receiptSHA256": "60a9b633fe6a69e12e6713244c91dd9b02c373a2c161168fd0be1b1c250153ae",
+    "run": "Jan01-1743-physical3"
+  },
+  "sourceSHA256": "fb846e95729545397a7ac44bbb66dd77590cebd0fbb89079d478da5535ff54f1",
+  "wallSeconds": 7.379571128010866
+}

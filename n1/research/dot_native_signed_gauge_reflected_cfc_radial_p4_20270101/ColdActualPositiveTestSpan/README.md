@@ -1,0 +1,2 @@
+# Actual original positive finite test linear combinations
+Finite list of actual original Fixed.PositiveTest with arbitrary complex coefficients remains in the true original positive probe algebra by literal InRegion zero, cash and add. Multiplicity and ordering retained. Native trust0 EXIT0 standard three axioms. This closure supplies finite test combinations, not positivity of expectation or continuum.

@@ -1,0 +1,12 @@
+'OriginalActualThreeListPhysicalPaths851.actualCreationPath_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualThreeListPhysicalPaths851.actualRemovalPath_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualThreeListPhysicalPaths851.actualCreationPathBoth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualThreeListPhysicalPaths851.actualRemovalPathBoth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

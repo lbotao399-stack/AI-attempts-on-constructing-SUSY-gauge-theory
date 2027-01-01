@@ -1,0 +1,2 @@
+# Exact bounded weighted source continuity
+A continuous scalar mask times a function continuous on its nonzero set and bounded there is globally continuous by norm squeezing at zero. The actual compact original raw Wilson smooth cutoff weight is globally continuous by original continuous group holonomy and literal smooth cutoff trace. This is a finite weight result, not an interacting field integrability claim yet. Native trust0 EXIT0 all three roots standard three axioms.

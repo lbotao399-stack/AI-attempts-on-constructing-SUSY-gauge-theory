@@ -1,0 +1,12 @@
+# Actual no-chart raw source, reflected normalized pair, and physical cubic correction
+
+Strict native original source receipts, independently reviewed. No assessment change.
+
+- Root: original marked RelayZ from actual E.out and E.fed sections, same original city product; marked Integrable and actual right receiver explicitly required. Exact complete normalized reading transfer then follows from original balanceX, including totalized division. The actual marked source receiver is not asserted by the unmarked relay.
+
+- B1 actual original raw pre-chart source removes precisely broad and rho from the same raw action, true likelihood and fine/noise/bad profiles on the literal sector; zero sector both original sources vanish, nonzero sector uses actual cutoff plateau. Actual fixed active/frozen raw nonzero gives same original held true sector witness by the native positive relative chart and actual affine inverse, or literal raw source zero before covariance. Exact bare original Haar integral restricts to actual relative chart support. No interacting Gaussian normalization claimed yet.
+- U13 exact arbitrary coarse-cell gauge covariance of actual copied/signed links, true physical all-color block trace of shifted inverse under explicit actual principal conjugacy on same midpoint reindex, integrated paired local negative log gauge identity without splitting divergent inverse integrals. Physical Gram covariance and uniform actual quadratic remainder remain separate.
+- Cold exact reflected rooted auxiliary marked numerator and normalized ratio on same original raw Haar/gauge cutoff, fixed reference and κ (actual empty reading), arbitrary actual AP cut and signed reflected pair. Generic physical arbitrary local linear/quadratic contact for separated sites and same exact auxiliary charge, entire ordinary lambda separated-polynomial receiver with actual native IBP and shear; actual physical reflected-specific roster replacement and fit/continuum still open. True positive physical spacing collar.
+- Step05 actual T0 inverse weighted rows/cols before-period and literal joint noise basis bound, original stationary cubic force exact gauge neutral from full physical P3 Ward without assumed neutrality, unaugmented same original Qδ+f=0 and L0δ=0 from exact correction. Ordered degree-four product and finite-coordinate derivative norm helpers retain actual coefficient hypotheses. Full higher bank and Compare are separate.
+
+Source and strict standard-axiom receipts included. No new U03/U04/Compared complete gate or score change.

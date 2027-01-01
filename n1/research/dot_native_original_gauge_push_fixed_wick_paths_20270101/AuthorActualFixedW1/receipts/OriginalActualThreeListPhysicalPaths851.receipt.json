@@ -1,0 +1,19 @@
+{
+  "canonicalRun": "Jan01-1722-canonical3",
+  "directImportObjects": {
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+    "OriginalActualCompleteContinuedPath948": "c74d256f48bc999c3afd2c7a97e7c960be4d4ed6a889a92cd9346247e0fdd7b4",
+    "OriginalActualCompleteNeumannPath948": "6113271195eb32001713c36ad67545650410273a9c63e4a03d50271d1dd6f204",
+    "OriginalActualThreeListArgumentMatrices948": "5c44580717121db3f73187be0db59651d03bc20f496ddfd9aeee449e695bb6bf"
+  },
+  "exit": 0,
+  "logSHA256": "122c0825abf1149ca6ea5dde89a7a4aa32a0eba430162e45121056bfe206e284",
+  "module": "OriginalActualThreeListPhysicalPaths851",
+  "objectSHA256": "70d3ebc86e3268b9e529fcfbcbfc0530303df0d278d134357f15877e18a7ac40",
+  "priorStrictReuse": {
+    "receiptSHA256": "e733f536d45215237266f045e90f4d25e002a11d6bc6c7964d77fc38b347ab17",
+    "run": "Jan01-1743-physical3"
+  },
+  "sourceSHA256": "d079281c790c7d0763f084ec925548372310b079bae65963448f3774a25006c7",
+  "wallSeconds": 8.316751808000845
+}

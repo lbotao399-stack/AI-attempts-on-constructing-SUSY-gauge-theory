@@ -1,0 +1,45 @@
+ActualOldNativePhysicalColorBlockTraceGauge432.lean:26:22: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵P̵h̵y̵s̵i̵c̵a̵l̵C̵o̵l̵o̵r̵B̵l̵o̵c̵k̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵t̵r̵a̵n̵s̵p̵o̵s̵e̵_̵a̵p̵p̵l̵y̵,̵F̵i̵n̵t̵y̵p̵e̵.̵s̵u̵m̵_̵p̵r̵o̵d̵_̵t̵y̵p̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵i̵t̵e̵_̵m̵u̵l̵,̵m̵u̵l̵_̵i̵t̵e̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵P̵r̵o̵d̵.̵m̵k̵.̵i̵n̵j̵E̵q̵,̵e̵q̵_̵c̵o̵m̵m̵,̵h̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲P̲h̲y̲s̲i̲c̲a̲l̲C̲o̲l̲o̲r̲B̲l̲o̲c̲k̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲r̲a̲n̲s̲p̲o̲s̲e̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲s̲u̲m̲_̲p̲r̲o̲d̲_̲t̲y̲p̲e̲,̲ ̲i̲t̲e̲_̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲i̲t̲e̲,̲ ̲P̲r̲o̲d̲.̲m̲k̲.̲i̲n̲j̲E̲q̲,̲ ̲e̲q̲_̲c̲o̲m̲m̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativePhysicalColorBlockTraceGauge432.lean:36:22: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵P̵h̵y̵s̵i̵c̵a̵l̵C̵o̵l̵o̵r̵B̵l̵o̵c̵k̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵t̵r̵a̵n̵s̵p̵o̵s̵e̵_̵a̵p̵p̵l̵y̵,̵F̵i̵n̵t̵y̵p̵e̵.̵s̵u̵m̵_̵p̵r̵o̵d̵_̵t̵y̵p̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵i̵t̵e̵_̵m̵u̵l̵,̵m̵u̵l̵_̵i̵t̵e̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵P̵r̵o̵d̵.̵m̵k̵.̵i̵n̵j̵E̵q̵,̵e̵q̵_̵c̵o̵m̵m̵,̵h̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲P̲h̲y̲s̲i̲c̲a̲l̲C̲o̲l̲o̲r̲B̲l̲o̲c̲k̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲r̲a̲n̲s̲p̲o̲s̲e̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲s̲u̲m̲_̲p̲r̲o̲d̲_̲t̲y̲p̲e̲,̲ ̲i̲t̲e̲_̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲i̲t̲e̲,̲ ̲P̲r̲o̲d̲.̲m̲k̲.̲i̲n̲j̲E̲q̲,̲ ̲e̲q̲_̲c̲o̲m̲m̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativePhysicalColorBlockTraceGauge432.lean:36:53: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  simp [actualOldNativePhysicalColorBlock432, ̲Matrix.mul_apply, ̲Matrix.transpose_apply,
+  ̲ ̲ ̲ ̲ ̲Fintype.sum_prod_type,
+  ̵  ̵ ̵ ̵ ̵ ̵ite_mul, ̲mul_ite, ̲Matrix.one_apply, ̲Prod.mk.injEq,e̵q̵_̵c̵o̵m̵m̵,̵ ̲h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativePhysicalColorBlockTraceGauge432.lean:44:37: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  simp [actualOldNativePhysicalColorBlock432, ̲Matrix.mul_apply, ̲Matrix.transpose_apply,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲Fintype.sum_prod_type,
+  ̵  ̵ ̵ ̵ ̵ ̵Finset.sum_mul, ̲ite_mul, ̲mul_ite,̵e̵q̵_̵c̵o̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativePhysicalColorBlockLeft432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativePhysicalColorBlockTrace432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativePhysicalColorBlockShiftedTrace432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
