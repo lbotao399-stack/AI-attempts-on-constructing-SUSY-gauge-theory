@@ -1,0 +1,29 @@
+# B1 packet12 accepted literal physical gauge, probe, LevelFlow same map source delta
+
+All source-only or mathematical notes; independently Step05 accepted exact Fields3 corrected radial projection, finite literal Raw/pure menu, image/separation, true physical band, exact native-current LevelFlow typed consumers and original actual coordinate prices; B7 accepted exterior/chronological/local Used/scalar action modules. No native source replay or new score. Generic ordered tensor finite sum helper native replay interrupted with no output; its source draft (d55cf7e0) is a pending dependency, not a strict result. Include the exact dependency draft in a source-only archive with explicit unreplayed status if needed, but do not label it independently verified. Native target #2829 now merged f082d27 and #2831 current native LevelFlow merged4ec3f643. Direct exact current Field=range part and same physical chart construction (not a duplicate inverse). Correct actual specific radial projection d(i_x F_r/(r+2)), not arbitrary retraction. Genuine actual full root invariant array/source registry, exact physical sample polar readback/hEval, actual Short and Columns numerical initial/block/route/unit and sibling contact/pressure remain. The original coordinate prices are not assumptions of a separate aligned map. 
+Raw single-shape304f and previous mathematical raw note hashes superseded; latest same-map source excludes unreviewed active gauge/quarter concrete response modules and current Cayley matrix source-only drafts pending exact source peer. 
+
+```
+befc198ac96a85db4498666e38d02b058067c4bf3b4e91303976fce48c1e8eb2  PR2651-actual-Fields3-tensor-literal-Raw-Label-representative-jan01.md
+66d20168ca733c26a6e8c9f4de73cf632b3cea86f52111e3beb1f4cdbfba124b  PR2651-actual-Smooth-finite-radial-Cayley-jet-separation-source-jan01.md
+96e6344afc75bc1f70da1151bae70281ec0000ce8fadd03db332353ada7f4df9  ActualOldRawFiniteColorTensorLabel432.lean
+42da3221e0a40ff6e8caf995cc7ac22ce1b0010decf4a76778f5018109b6bdcb  ActualOldRawFiniteColorTensorPureLabel432.lean
+113104ccdca343d7b86b36a0d06b0b65081849bd21478342d36e7d4b408f4b15  ActualOldReadingFitPureLabelMenu432.lean
+396a23c2c3eca57a7932fe9a40006b76973a2d9857aba07ceb6c30eabe6c6bf9  ActualOldReadingFitPureRegisteredProbeImage432.lean
+b1b2452d6573bf0180dd48ba35470760d3adb96a1eb3958121d574cd63edd8d0  ActualOldReadingFitLiteralSmoothProbeSeparation432.lean
+9db55d1299587adc2f6af6d1903ada8ac002c1ff5d7476db3366a0ba33b5e21d  ActualOldReadingFitPhysicalPureRegisteredTests432.lean
+d272fad7dcad166d8bed31578fa4df40223e91cf0eca5534f445a29fdbc33002  ActualOldReadingFitRegisteredArbitraryOrderBand432.lean
+cc87f5bcc1ea8d7368496d3ca9a1c7239d8f60038c0061ad53c05993ef9fe78e  ActualOldLevelFlowPhysicalTests432.lean
+9726369768326636fc7fdf9f74032a6f22659717e37151899ca232e9afc40cc6  ActualOldLevelFlowPhysicalInvariantStart432.lean
+2767a5ff9d531f6f774589b6be50893beb88e0edceacf152a1ffc1775e8b8d41  ActualOldBuildSameLevelFlowMap432.lean
+f5340d6763f72ab85417a21c6eb854f2862178ac7616bf19623d011a519a5c7e  ActualOldBuildSameLevelFlowFieldsTurn432.lean
+55d29d635b67eb7f1b3d876a2892b2ce8e73e51f36941bfe0b264d2c1065c67f  ActualOldLevelFlowFixedStampCoeffCost432.lean
+ed2894a1b1176eecbe6340bb2e81f113fd11c3ce05c5dd74c2a4885c7fec9a85  ActualOldLevelFlowFixedReferenceCoordinateCap432.lean
+e6b837ff1ed696b111e88809d850f69ba2322115934daea17dcb0065a371d122  ActualOldLevelFlowCoordinateRowFromBlocks432.lean
+7d0d5c8b0819ad963db1b29eb6d9501a843d06b57d939d7ab8ba8e7deca50917  ActualOldLevelFlowPhysicalFieldsFromPrices432.lean
+73fa1f1856dcd51d0f9739c55a3369bd48d099063f4f09964630a56d18d1fedd  ActualOldFullExteriorGaugeMap432.lean
+0895ef6a02566817b2ce3055c204f2fa998fa88a4a0866819d9d0ce341b8e99f  ActualOldFullChronologicalExteriorGaugeMove432.lean
+9cfb3d0760161e48082c7a092cf96af31c1306b3046b4b7c63dfa5cb6782648e  ActualOldPhysicalSignedGaugeExterior432.lean
+5c4f21567405811d06de9ef47da6a16e17855c1af15059c8c6e649ad0ca77e5e  ActualOldChronologicalScalarExteriorGaugeMove432.lean
+06a046acffbc82e6703e08180c22382acfe7afa25950abf6a363e93cabb0a9e0  ActualOldGroupedRatioHeldRootGauge432.lean
+```

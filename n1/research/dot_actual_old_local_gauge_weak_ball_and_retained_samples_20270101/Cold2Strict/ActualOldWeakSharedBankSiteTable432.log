@@ -1,0 +1,47 @@
+elaboration took 173ms
+typeclass inference of MonadExcept took 593ms
+elaboration took 121ms
+elaboration took 168ms
+attribute application took 112ms
+attribute application took 233ms
+attribute application took 123ms
+elaboration took 527ms
+compilation (LCNF base) took 191ms
+elaboration took 473ms
+ActualOldWeakSharedBankSiteTable432.lean:44:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldWeakSharedBankSiteGaugeRead432`:
+  [Nonempty I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldWeakSharedBankSiteTable432.lean:48:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldWeakSharedBankOutsideRead432`:
+  [Nonempty I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualOldWeakSharedBankSiteGaugeRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 963ms
+	compilation (IR) 10.4ms
+	compilation (LCNF base) 398ms
+	compilation (LCNF impure) 27ms
+	compilation (LCNF mono) 56.5ms
+	congr simp thm 30.2ms
+	elaboration 1.71s
+	fix level params 0.748ms
+	instantiate metavars 0.104ms
+	interpretation 8.38ms
+	let-to-have transformation 0.442ms
+	linting 231ms
+	overlappingInstancesLinter 32.5ms
+	parsing 11.9ms
+	process pre-definitions 48.3ms
+	share common exprs 11ms
+	simp 17.9ms
+	tactic execution 49ms
+	tacticAnalysis 119ms
+	type checking 44.4ms
+	typeclass inference 1.21s

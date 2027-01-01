@@ -1,0 +1,15 @@
+restore-native/step05-lane/imports/Step05ActualRawTopPhysicalMeshInversion432.lean:48:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+restore-native/step05-lane/imports/Step05ActualRawTopPhysicalMeshInversion432.lean:84:49: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵a̵w̵T̵o̵p̵P̵h̵y̵s̵i̵c̵a̵l̵M̵e̵s̵h̵W̵a̵v̵e̵S̵u̵m̵4̵3̵2̵,̵i̵t̵e̵_̵m̵u̵l̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲r̲a̲w̲T̲o̲p̲P̲h̲y̲s̲i̲c̲a̲l̲M̲e̲s̲h̲W̲a̲v̲e̲S̲u̲m̲4̲3̲2̲,̲ ̲i̲t̲e̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopPhysicalMeshInversion432' depends on axioms: [propext, Classical.choice, Quot.sound]
