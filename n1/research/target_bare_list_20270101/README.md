@@ -19,7 +19,9 @@ The statements are in `TargetBareList/Statements.lean` and `TargetBareList/Gap.l
 `ref` sends a target label to a bare polynomial, the reference with which the forward face is compared. `K` says which maps are allowed.
 
 * `K := fun _ => True`: the new list asks exactly as much as `OneInputs`.
-* `K := fun r => r = r₀` for a fixed map `r₀`, for example a clover map: the list then asks **more** than `OneInputs`, because the comparison is asked for this map. The implications to `OneInputs` and to the roots hold for every `K`.
+* `K := fun r => r = r₀` for a fixed map `r₀`, for example the clover map `TargetBareClover.reference` of #2870: the list then asks **more** than `OneInputs`, because the comparison is asked for this map. The implications to `OneInputs` and to the roots hold for every `K`.
+
+#2870 ([`target_bare_clover_20270101`](../target_bare_clover_20270101)) does not fix the reference either: its `calibrated m`, with `m` free, covers every equivariant reference, and `array_iff`, `schedule_iff` there write the array clauses of `OneInputs` as an equivalence in that form. So `K = True` is the main form of this list.
 
 ## Rule
 

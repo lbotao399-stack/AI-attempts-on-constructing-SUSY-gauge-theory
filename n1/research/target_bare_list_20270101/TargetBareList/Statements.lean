@@ -24,7 +24,9 @@ import TargetBareTransport.Fixed
 
 `ref` sends a target label to a bare polynomial. In `OneInputs` it is chosen last, after `z`, `δ`, `s`, `t`, `v`. `K` says which references are allowed.
 * `K := fun _ => True`: the list asks exactly as much as `OneInputs` (`AsksNoMore`, `AsksNoLess`).
-* `K := fun r => r = r₀` with a fixed map `r₀`, for example the clover map: one line. This asks **more** than `OneInputs`: the forward face has to be compared with this `r₀`, for all choices of the sequences. The notes compare the forward face with the clover in this way. `equivariant` is then a fact about `r₀`.
+* `K := fun r => r = r₀` with a fixed map `r₀`, for example the clover map `TargetBareClover.reference` of #2870: one line. This asks **more** than `OneInputs`: the forward face has to be compared with this `r₀`, for all choices of the sequences. The notes compare the forward face with the clover in this way. `equivariant` is then a fact about `r₀`.
+
+#2870 does not fix the reference. Its `TargetBareClover.calibrated m`, the clover map followed by the average of a linear map `m` of the bare polynomials, covers every equivariant reference, and `m = id` gives `TargetBareClover.reference` (`calibrate_id`). With `m` free it writes the array clauses of `OneInputs` as an equivalence: `TargetBareClover.array_iff` for one array, `TargetBareClover.schedule_iff` for a fixed family of schedules. So `K := fun _ => True` stays the main form here. This file does not import that package.
 
 `probes` uses only `ref (faces (unit l))`, so `ref` need not vanish on the symmetric part of `Field → ℂ`. The reference of the resulting `OneArray` is `ref ∘ faces`. It is `ref` itself only if `ref` already factors through `faces`.
 
