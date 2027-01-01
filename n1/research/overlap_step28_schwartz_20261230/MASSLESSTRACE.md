@@ -1,6 +1,6 @@
 # Inserting the free massless inverse in a trace
 
-[Free inverse](FERMIGRID.md) · [Verification](VERIFY.md)
+[Free inverse](FERMIGRID.md) · [Full sign series](RELATIVE.md) · [Verification](VERIFY.md)
 
 Write $G=D_0^{-1}$ and $B=GG^\ast$. Call a matrix color preserving
 if $A_{pq}=0$ whenever the adjoint colors of $p$ and $q$ differ.

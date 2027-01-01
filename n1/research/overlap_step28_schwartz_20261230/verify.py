@@ -980,6 +980,12 @@ INPUTS = (
     "ChargeLimit.Propagator.Clean",
     "ChargeLimit.Propagator.Free",
     "ChargeLimit.Propagator.colorLoad",
+    "ChargeLimit.Relative.Bound",
+    "ChargeLimit.Relative.Cost",
+    "ChargeLimit.Relative.core",
+    "ChargeLimit.Relative.dirac",
+    "ChargeLimit.Relative.ratio",
+    "ChargeLimit.Relative.width",
 )
 
 

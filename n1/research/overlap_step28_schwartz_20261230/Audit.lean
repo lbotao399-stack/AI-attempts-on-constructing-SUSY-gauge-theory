@@ -2306,6 +2306,29 @@ open ChargeLimit.Physical
 #check ChargeLimit.Propagator.probe
 #check ChargeLimit.Propagator.color_trace
 #check ChargeLimit.Propagator.trace_pair
+#check ChargeLimit.Relative.Bound.mul
+#check ChargeLimit.Relative.Bound.change
+#check ChargeLimit.Relative.Cost.actual
+#check ChargeLimit.Relative.Cost.mul
+#check ChargeLimit.Relative.Cost.pow
+#check ChargeLimit.Relative.limit_bound
+#check ChargeLimit.Relative.Cost.series
+#check ChargeLimit.Relative.contract
+#check ChargeLimit.Relative.inverse_root
+#check ChargeLimit.Relative.sign
+#check ChargeLimit.Relative.physical
+#check ChargeLimit.Relative.variation
+#check ChargeLimit.Relative.linear
+#check ChargeLimit.Relative.Bound.det
+#check ChargeLimit.Relative.Bound.unit
+#check ChargeLimit.Relative.ratio_eq
+#check ChargeLimit.Relative.bounded
+#check ChargeLimit.Relative.nonzero
+#check ChargeLimit.Relative.invertible
+#check ChargeLimit.Relative.relative_pf
+#check ChargeLimit.Relative.positive
+#check ChargeLimit.Relative.complex_dirac
+#check ChargeLimit.Relative.analytic
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4595,6 +4618,29 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Propagator.probe
 #print axioms ChargeLimit.Propagator.color_trace
 #print axioms ChargeLimit.Propagator.trace_pair
+#print axioms ChargeLimit.Relative.Bound.mul
+#print axioms ChargeLimit.Relative.Bound.change
+#print axioms ChargeLimit.Relative.Cost.actual
+#print axioms ChargeLimit.Relative.Cost.mul
+#print axioms ChargeLimit.Relative.Cost.pow
+#print axioms ChargeLimit.Relative.limit_bound
+#print axioms ChargeLimit.Relative.Cost.series
+#print axioms ChargeLimit.Relative.contract
+#print axioms ChargeLimit.Relative.inverse_root
+#print axioms ChargeLimit.Relative.sign
+#print axioms ChargeLimit.Relative.physical
+#print axioms ChargeLimit.Relative.variation
+#print axioms ChargeLimit.Relative.linear
+#print axioms ChargeLimit.Relative.Bound.det
+#print axioms ChargeLimit.Relative.Bound.unit
+#print axioms ChargeLimit.Relative.ratio_eq
+#print axioms ChargeLimit.Relative.bounded
+#print axioms ChargeLimit.Relative.nonzero
+#print axioms ChargeLimit.Relative.invertible
+#print axioms ChargeLimit.Relative.relative_pf
+#print axioms ChargeLimit.Relative.positive
+#print axioms ChargeLimit.Relative.complex_dirac
+#print axioms ChargeLimit.Relative.analytic
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5643,5 +5689,11 @@ run_cmd do
   checkInput env `ChargeLimit.Propagator.Clean true
   checkInput env `ChargeLimit.Propagator.Free true
   checkInput env `ChargeLimit.Propagator.colorLoad true
+  checkInput env `ChargeLimit.Relative.Bound true
+  checkInput env `ChargeLimit.Relative.Cost true
+  checkInput env `ChargeLimit.Relative.core true
+  checkInput env `ChargeLimit.Relative.dirac true
+  checkInput env `ChargeLimit.Relative.ratio true
+  checkInput env `ChargeLimit.Relative.width true
 
 end ChargeLimitAudit
