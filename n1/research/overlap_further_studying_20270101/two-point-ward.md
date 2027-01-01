@@ -22,6 +22,11 @@ function that can instead be done by a finite tensor solve.
 No numerical contact of higher arity is asserted to vanish.
 The identities are beside all separated exterior words.
 
+For the earlier solution of the polynomial equations see
+[the December 31 calculation §§6–12](../actual_E09_E11_E13_source_confluence_20261231/gap-free-polynomial-contact-systems-and-actual-plateau-obstruction.md).
+This is a second derivation with explicit inverses and
+finite matrix tests.
+
 ## 1. Coordinates and the actual scalar polynomials
 
 Use independent centered source columns and the profile

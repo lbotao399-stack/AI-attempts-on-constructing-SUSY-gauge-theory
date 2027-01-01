@@ -52,6 +52,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Simultaneous divergences](joint-divergences.md) gives necessary and sufficient lower-list tests at each length, including lists consisting entirely of currents. [Three-slot check](test_np_joint.py) verifies the exceptional finite tensor calculation.
 
+* [Current triples](current-triples.md) verifies the rigid and double divergence tests with two physical current-multiplet spectators under the pre-threshold field hypotheses. [Radial subtraction](radial-subtraction.md) handles continuum spectrum down to zero. [Cone completion](cone-completion.md) supplies an invariant numerator even for a massless axial-current pole. [Exact checks](test_np_cone.py) verify the auxiliary polynomial identities.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.

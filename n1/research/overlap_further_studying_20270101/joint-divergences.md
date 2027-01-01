@@ -9,6 +9,13 @@ current appearing also in other positions. At three currents
 there is a potential obstruction from momentum conservation
 which needs a separate check.
 
+For the earlier solution of the polynomial equations see
+[the December 31 calculation §§6–12](../actual_E09_E11_E13_source_confluence_20261231/gap-free-polynomial-contact-systems-and-actual-plateau-obstruction.md).
+Here we give a separate proof using a single obstruction
+group for every length and only the finite rotation group
+at three stresses. The exchange sign matters even for that
+smaller group.
+
 ## 1. Statement
 
 Use the independent coordinates of [Two-point Ward](two-point-ward.md).
