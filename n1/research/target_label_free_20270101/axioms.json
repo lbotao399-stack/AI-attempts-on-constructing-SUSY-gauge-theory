@@ -1,0 +1,1133 @@
+{
+  "TargetFree.Axis": [],
+  "TargetFree.Plane": [],
+  "TargetFree.Odd": [],
+  "TargetFree.Labels": [],
+  "TargetFree.counts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.pair_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.compound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.compound_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.compound_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.compound_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.sqr": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.sqr_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.proj": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.proj_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.reflect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.reflect_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.reflect_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.scale_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.move_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.move_deriv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.radius_deriv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.green": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.negative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.negative_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.mixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.mixed_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.colour": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.bilinears": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.strengths": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.wick": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.bilinears_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.strengths_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.wick_det": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.wick_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.slash_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.charge_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.spin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.spin_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.curl": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.complex_mixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.curl_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.curl_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.point_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.profile_exists": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.compact_of_profile": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.profile_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.product_radius": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.profile_room": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.Pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.weight_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.weight_compact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.ordered_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.weight_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.integrable_weighted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.mass_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.abs_mass_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.displacement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.distinct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.radius_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.coefficient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.coefficient_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.kernel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.kernel_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.spin_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.refl_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.curl_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.sqr_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.reflect_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.curl_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.slash_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.spin_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.GroupIndex": [],
+  "TargetFree.Panel": [],
+  "TargetFree.panel_count": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.front": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.axisTime": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.lag": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.time_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.lag_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.ordered_times": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.time_displacement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.moments": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.two_determinants": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.even_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.odd_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.panel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.pointMatrix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.splitIndex": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.timeEven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.timeOdd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.time_blocks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.pointMatrix_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.average_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.average_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.kernel_cont": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.smear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.det_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.eventually_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.smoothed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.two_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.connected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.lastSlot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.loneSlot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.row_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.scalar_killed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.pairing": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.pairing_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.responses": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.change": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.responses_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.old_columns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.full_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.arbitrary_scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.chirality": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.place": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.underlying": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.val_place": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.place_injective": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.factor_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.columns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.chiral_column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.keep_target": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.letter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.spinPair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.atSite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.atSite_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.letter_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.colourPair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.read_spinPair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.swap_colourPair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.Rows": [],
+  "TargetFree.centerRows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.from_31": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.menu": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.menu_form": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.select_pairs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.sheet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.observe": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.unmix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.target_rank": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.get_panel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.coordinates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.coordinates_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.zoom": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.zoom_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.zoom_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.zoom_separated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.Tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.freeSheet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.six_smoothed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.six_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.smaller": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.smaller_separated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.sum_detects": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.thirty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.twenty_six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.slab": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.injectBlock": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.inject_eval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.disjoint_columns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.escaping": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.after_loss": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.corrected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.cross": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.nuisance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.adjustment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.two_terms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.cross_eval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.a_block": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.cancel_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.unmix_long": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.pureSlots": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.pure_fill": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.leftValues": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.rightValues": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.rawPairs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.subtracted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.bareRows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.connectedRows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.restore": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.pure_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.distinguishes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.simultaneous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.tends": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.tends_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.readAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.readAt_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.word_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.close": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.room": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.outer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.adjusted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.change_means": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.close_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.covariance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.finiteWord": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.covariance_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.covariance_close": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.rebase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.seen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.common_index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.finite_comparison": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.projectedCharge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.diagonal_blocks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.lattice_expansion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.chiral_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.short": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.two_point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.fixed_panel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.faithful": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.price_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.prices": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.seen_of_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.of_nine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.at_energy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.firstSlot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.frontOnly": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.firstRows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.transpose_corrected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.transpose_cross": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.first_block": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.repeatLeft": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.first_nonconstant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.last_nonconstant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetFree.first_target": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

@@ -1,0 +1,16 @@
+# Detecting the 26 target labels with separated pairs
+
+This is the low-weight part of [Short Distance, §7, Theorem 3](../overlap_adjoint_20261205/overlap_schedule_short_distance_dec26.md#L657-L697), for the target in [Step 17](../target_reconstruction_20261230/TargetReconstruction/Statements/OpenInputs.lean). It builds on [the observation quotient and finite lattice criterion](../target_label_motion_20270101/README.md). All results use Lean 4.32.0.
+
+**What the free computation proves.** The colour contractions on the six spin pairs and the 24 curvature-spin labels give an invertible matrix off the diagonal. Use three test locations on each side, with common smearing for the 30 labels at a location. [Six compactly supported smooth profiles](TargetFree/SixTests.lean) with arbitrarily small support radii give an invertible 90 by 90 matrix. This statement has no interacting estimate as a hypothesis. [Chiral.lean](TargetFree/Chiral.lean) also checks the two literal lattice bilinears, including their opposite signs and their scalar subtractions.
+
+**What has to be supplied at short distances.** The condition [`short`](TargetFree/ShortDistance.lean) asks only for approximation of this kind of two-point matrix on the actual lattices, at arbitrarily late periods and then arbitrarily late cutoffs inside them. One set of left readings and one right change of coordinates must work for all the entries at the chosen scale. Scalar shifts may change even with the finite lattice. [`of_nine`](TargetFree/Nine.lean) gives a second way in, from the entrywise limiting estimate with the price in (9) and the specified field identifications. Neither input includes an inverse bound, a limit of the shifts, a one-point comparison with the free theory, or faithfulness.
+
+**What follows.** Given that comparison, the ordered limits and reference nullity, [`two_point`](TargetFree/ShortDistance.lean) finds one fixed right test and 26 distinct left rows of the original panel. The raw two-point determinant has a fixed positive margin along the prescribed nested cofinal indices. Beside the 90 left readings at the same right test, only the zero target combination can factor as a scalar. [`faithful`](TargetFree/ShortDistance.lean) gives injectivity on the original target labels in the observation quotient. [`at_energy`](TargetFree/Application.lean) uses the result in the precise energy conclusion of [`OneArray`](../target_reconstruction_20261230/TargetReconstruction/Statements/OneInputs.lean). For a zero-energy limit its remaining laws need to hold on just one section of the quotient.
+
+The argument does not invoke a reconstructed rotational action, forward spectrum or Ward identity to obtain the panel. Supplying the comparison from the same interacting lattice weights, mixing, reference and selected limits is still required. The other schedule, array and continuum laws in the application are also inputs. This does not construct `OneInputs` or prove unconditional existence.
+
+* [Proof, conventions and scope](PROOF.md)
+* [Joint import and declaration checks](CheckFree.lean)
+* [Source inputs](upstream.tsv), [ordered module hashes](MODULES.sha256), [declarations](declarations.tsv) and [axiom report](axioms.json)
+* [Verification and reproduction](RECEIPT.md)

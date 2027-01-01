@@ -13,7 +13,7 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
 | [Mass gap: lattice input (U1)](#mass-gap-lattice-input-u1) | 643 |
 | [Wilson-Majorana route](#wilson-majorana-route) | 99 |
 | [Study of published constructions](#study-of-published-constructions) | 27 |
-| [Other](#other) | 124 |
+| [Other](#other) | 125 |
 
 ## Adjoint overlap construction: the proof notes
 
@@ -1413,6 +1413,7 @@ Reproduction and audit of the October and November 2026 manuscripts of OpenAI.
 | [`target_broad_os_core_20261231`](target_broad_os_core_20261231) | 18 | Broad OS core, chain-energy bounds, and past-word embedding from periodic smeared correlations |  |
 | [`target_charged_product_20261231`](target_charged_product_20261231) | 34 | Step 22. From the ordered charged columns to the logarithmic pair |  |
 | [`target_free_flux_20261231`](target_free_flux_20261231) | 45 | Actual free-field supercurrent conservation, Wick/T/Z registration, and local flux |  |
+| [`target_label_free_20270101`](target_label_free_20270101) | 52 | Detecting the 26 target labels with separated pairs |  |
 | [`target_label_motion_20270101`](target_label_motion_20270101) | 44 | Detecting the target labels in the one-array construction |  |
 | [`target_many_fields_20261231`](target_many_fields_20261231) | 235 | Actual finite selected-gas component factorization, occupied incoming copies, and literal occurrence roster |  |
 | [`target_no_aux_root_20261231`](target_no_aux_root_20261231) | 7 | Target root in Lean without `AuxiliaryPositive`: `#2573` + `#2534`/`#2474`/`#2431` |  |
