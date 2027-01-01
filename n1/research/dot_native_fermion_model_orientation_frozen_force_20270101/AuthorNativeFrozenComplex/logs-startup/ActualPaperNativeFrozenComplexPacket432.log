@@ -1,0 +1,7 @@
+'Paper.actualPaperNativeFrozenComplexNorm432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeFrozenComplexReal432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeFrozenComplexLocal432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeFrozenComplexGauge432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeFrozenComplexMeas432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeFrozenComplexHolo432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeFrozenComplexConj432' depends on axioms: [propext, Classical.choice, Quot.sound]

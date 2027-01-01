@@ -1,0 +1,74 @@
+ActualPortSeamBerezin432.lean:14:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortSeamUnitaryTranspose432`:
+  [Nonempty n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortSeamBerezin432.lean:24:48: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵S̵e̵a̵m̵U̵n̵i̵t̵a̵r̵y̵4̵3̵2̵,̵j̵u̵m̵p̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵s̵t̵,̵N̵e̵.̵s̵y̵m̵m̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲S̲e̲a̲m̲U̲n̲i̲t̲a̲r̲y̲4̲3̲2̲,̲ ̲j̲u̲m̲p̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲s̲t̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ hst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortSeamBerezin432.lean:27:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortSeamDet432`:
+  [Nonempty n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortSeamBerezin432.lean:46:24: warning: 'try congr 1 <;> try exact Subsingleton.elim _ _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualPortSeamBerezin432.lean:46:24: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPortSeamBerezin432.lean:48:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortSeamGenerator432`:
+  [Nonempty n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortSeamBerezin432.lean:62:50: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵S̵e̵a̵m̵U̵n̵i̵t̵a̵r̵y̵4̵3̵2̵,̵j̵u̵m̵p̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵s̵,̵h̵a̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲S̲e̲a̲m̲U̲n̲i̲t̲a̲r̲y̲4̲3̲2̲,̲ ̲j̲u̲m̲p̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲s̲i̲n̲g̲l̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲s̲,̲ ̲h̲a̲,̲ ̲e̲q̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortSeamBerezin432.lean:62:67: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵S̵e̵a̵m̵U̵n̵i̵t̵a̵r̵y̵4̵3̵2̵,̵j̵u̵m̵p̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵s̵,̵h̵a̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲S̲e̲a̲m̲U̲n̲i̲t̲a̲r̲y̲4̲3̲2̲,̲ ̲j̲u̲m̲p̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲s̲,̲ ̲h̲a̲,̲ ̲e̲q̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortSeamBerezin432.lean:63:48: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵S̵e̵a̵m̵U̵n̵i̵t̵a̵r̵y̵4̵3̵2̵,̵j̵u̵m̵p̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵,̵N̵e̵.̵s̵y̵m̵m̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲S̲e̲a̲m̲U̲n̲i̲t̲a̲r̲y̲4̲3̲2̲,̲ ̲j̲u̲m̲p̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortSeamBerezin432.lean:69:68: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortSeamBerezin432.lean:66:44: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualPortSeamBerezin432.lean:66:52: warning: 'try exact Subsingleton.elim _ _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualPortSeamBerezin432.lean:66:52: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPortSeamBerezin432.lean:66:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Paper.actualPortSeamDet432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortSeamBerezin432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortSeamGenerator432' depends on axioms: [propext, Classical.choice, Quot.sound]
