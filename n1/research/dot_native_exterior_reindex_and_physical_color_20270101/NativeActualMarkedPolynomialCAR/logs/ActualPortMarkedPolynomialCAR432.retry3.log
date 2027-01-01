@@ -1,0 +1,18 @@
+ActualPortMarkedPolynomialCAR432.lean:11:8: warning: automatically included section variable(s) unused in theorem `_private.ActualPortMarkedPolynomialCAR432.0.Paper.antiBNeg`:
+  [LinearOrder n]
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder n] [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortMarkedPolynomialCAR432.lean:12:8: warning: automatically included section variable(s) unused in theorem `_private.ActualPortMarkedPolynomialCAR432.0.Paper.antiBNegRight`:
+  [LinearOrder n]
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder n] [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortNativeFourierCAR432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeReaderLinearSquare432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeReaderAlgIota432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativeReaderAlgAntiIota432' depends on axioms: [propext, Classical.choice, Quot.sound]

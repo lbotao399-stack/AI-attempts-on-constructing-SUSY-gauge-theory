@@ -1,0 +1,12 @@
+'Step17Source.Occupied.HardTwo.rawTopNativeSignedKCovariance432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.rawTopNativeSignedKSharpGram432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.rawTopNativeSignedC1RealStar432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.rawTopNativeSignedKRealGram432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

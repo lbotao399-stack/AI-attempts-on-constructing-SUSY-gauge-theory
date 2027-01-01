@@ -1,0 +1,3 @@
+'ActualOldComplexScalarStartupHolomorphy.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualOldComplexScalarStartupHolomorphy.minus_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualOldComplexScalarStartupHolomorphy.holo' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+src/B7ActualOldNativeFineReplica432.lean:85:89: warning: This simp argument is unused:
+  _root_.mul_inv_rev
+
+Hint: Omit it from the simp argument list.
+  simp only [̵←̵o̵l̵d̵F̵i̵n̵e̵C̵h̵a̵r̵t̵_̵a̵d̵v̵a̵n̵c̵e̵[̲←̲ ̲o̲l̲d̲F̲i̲n̲e̲C̲h̲a̲r̲t̲_̲a̲d̲v̲a̲n̲c̲e̲ N z̵,̵o̵l̵d̵F̵i̵n̵e̵N̵a̵t̵i̵v̵e̵G̵a̵u̵g̵e̵_̵r̵e̵a̵d̵,̵g̵r̵o̵u̵p̵F̵a̵c̵e̵,̵m̵a̵p̵_̵m̵u̵l̵,̵m̵a̵p̵_̵i̵n̵v̵,̵_̵r̵o̵o̵t̵_̵.̵m̵u̵l̵_̵i̵n̵v̵_̵r̵e̵v̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵z̲,̲ ̲o̲l̲d̲F̲i̲n̲e̲N̲a̲t̲i̲v̲e̲G̲a̲u̲g̲e̲_̲r̲e̲a̲d̲,̲ ̲g̲r̲o̲u̲p̲F̲a̲c̲e̲,̲ ̲m̲a̲p̲_̲m̲u̲l̲,̲ ̲m̲a̲p̲_̲i̲n̲v̲,̲
+  ̲ ̲ ̲ ̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'B7ActualOldOriginalObsGauge.oldFineReplica_links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.oldFineReplica_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
