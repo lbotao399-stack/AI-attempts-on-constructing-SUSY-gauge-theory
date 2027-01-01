@@ -1,0 +1,15 @@
+{
+  "record": {
+    "blob": "dee386aca131ce9ddcdf23b0f68e0c306888444b",
+    "imports": [
+      "Mathlib.Algebra.Field.Basic",
+      "Mathlib.Algebra.BigOperators.Ring.Finset",
+      "Mathlib.Tactic.FieldSimp",
+      "Mathlib.Tactic.Ring.Basic",
+      "Mathlib.Tactic.LinearCombination"
+    ],
+    "path": "n1/research/native_referee_source_packet150_20261231/portable-actual-band-bilinear-pole432/OriginalOccupiedBandBilinearPole851.lean",
+    "sha256": "146e8f15d8d16cd0683d7b092c1d6a9caafa0e02be7d608c09c91925a126a93c"
+  },
+  "ref": "b4993db35abd74c013447fd8f2a050dabf066f4e"
+}
