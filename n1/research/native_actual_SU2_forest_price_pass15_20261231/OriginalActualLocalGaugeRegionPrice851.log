@@ -1,0 +1,4 @@
+'XuGap.ActualLocalGaugeComparison851.localRegion_absCoefficientBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualLocalGaugeComparison851.localRegion_wordLength' depends on axioms: [propext, Classical.choice, Quot.sound]

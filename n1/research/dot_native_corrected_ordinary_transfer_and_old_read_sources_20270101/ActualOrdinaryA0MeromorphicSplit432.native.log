@@ -1,0 +1,28 @@
+ActualOrdinaryA0MeromorphicSplit432.lean:36:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualOrdinaryA0MeromorphicSplit432.lean:61:29: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOrdinaryA0MeromorphicSplit432.lean:63:22: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOrdinaryA0MeromorphicSplit432.lean:61:29: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOrdinaryA0MeromorphicSplit432.lean:63:22: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOrdinaryA0MeromorphicSplit432.lean:77:22: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOrdinaryA0MeromorphicSplit432.lean:77:22: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOrdinaryA0MeromorphicSplit432.lean:106:31: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualOrdinaryA0MeromorphicSplit432.lean:108:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.actualA0MerSplitExpanded432' depends on axioms: [propext, Classical.choice, Quot.sound]

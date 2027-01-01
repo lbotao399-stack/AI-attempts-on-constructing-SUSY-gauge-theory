@@ -1,0 +1,298 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{proposition}{Proposition}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Pf}{\operatorname{Pf}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\sign}{\operatorname{sign}}
+\newcommand{\SU}{\mathrm{SU}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\title{A reader's guide to the lattice construction of\\ $\mathcal N=1$ supersymmetric $\SU(2)$ Yang--Mills theory}
+\author{Project draft. Not reviewed by a human expert.}
+\date{30 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The project tries to construct four-dimensional $\mathcal N=1$ supersymmetric Yang--Mills theory with gauge group $\SU(2)$ as a limit of lattice theories.
+The argument has thirty steps, and \emph{it is not complete}. The first four steps are proved in Lean. One step (22, interaction) is marked open in the project's main article; the notes contain a written argument for a large part of it.
+The other twenty-five have written arguments that only AI systems have reviewed. These arguments rely on results cited from other work, among them a manuscript of November 2026.
+This guide explains the main ideas. It proves the exact lattice facts on which the rest is built (for one of them, the divisibility of the index by four, it gives only the idea). It then describes the later steps and lists what is missing.
+The precise statements are in the main article, \texttt{paper/main.tex}, whose step numbers we use.
+\end{abstract}
+
+\section{The problem}
+
+The theory contains an $\SU(2)$ gauge field $A_\mu$ and one massless Majorana field $\lambda$ in the adjoint representation, the \emph{gluino}:
+\[
+\mathcal L=\frac1{g^2}\Tr\Bigl(-\tfrac12F_{\mu\nu}F^{\mu\nu}+i\,\bar\lambda\gamma^\mu D_\mu\lambda\Bigr).
+\]
+The metric is $(+,-,-,-)$. Classically the theory is supersymmetric. The goal is a quantum theory with a Hilbert space, a vacuum $\Omega$, positive energy, local gauge-invariant fields, and supercharges $Q_\alpha$ with
+\begin{equation}\label{eq:alg}
+\{Q_\alpha,Q^*_{\dot\beta}\}=2\sigma^\mu_{\alpha\dot\beta}P_\mu,\qquad \{Q_\alpha,Q_\beta\}=0,\qquad Q_\alpha\Omega=Q^*_\alpha\Omega=0 ,
+\end{equation}
+where $\alpha,\beta=1,2$ and $\sigma^\mu=(1,\sigma_1,\sigma_2,\sigma_3)$.
+
+A lattice makes the functional integral a finite integral, but it causes three difficulties.
+\begin{enumerate}
+\item \textbf{The gluino mass.} A lattice fermion usually acquires a mass from the interaction, and a gluino mass breaks supersymmetry. Gauge symmetry does not forbid this mass.
+\item \textbf{The continuum limit.} The coupling grows with the distance. One must control all scales between the lattice spacing $a$ and a fixed physical length, uniformly as $a\to0$.
+\item \textbf{Supersymmetry.} The algebra \eqref{eq:alg} contains translations by arbitrary amounts, which a lattice does not have. The lattice theory is not supersymmetric, and the symmetry must emerge in the limit.
+\end{enumerate}
+For the first difficulty the lattice theory has an exact discrete chiral symmetry (Section~\ref{sec:exact}). That this symmetry excludes a mass at all scales is Step~11, a written argument that is not yet proved in Lean. The second is treated with a renormalization group analysis (Section~\ref{sec:flow}). The third follows a proposal of Curci and Veneziano \cite{cv}:
+if the gluino is massless, supersymmetry should return by itself in the limit (Section~\ref{sec:susy}). Figure~\ref{fig:map} shows the plan.
+
+\begin{figure}[ht]\centering
+\begin{tikzpicture}[font=\small,node distance=5mm,
+ b/.style={draw,rounded corners=2pt,align=center,text width=38mm,minimum height=13mm},
+ ok/.style={b,line width=1.4pt},op/.style={b,dashed},>={Stealth}]
+\node[ok](a){Steps 1--4\\ exact lattice facts};
+\node[b,right=of a](b){Steps 5--13\\ all scales, coupling flow};
+\node[b,right=of b](c){Steps 14--21\\ limit, vacuum sectors};
+\node[op,below=8mm of a](d){Step 22\\ interaction};
+\node[b,below=8mm of b](e){Step 23\\ stress tensor};
+\node[b,below=8mm of c](f){Steps 24--30\\ supersymmetry};
+\draw[->](a)--(b);\draw[->](b)--(c);\draw[->](c)--(f);\draw[->](e)--(f);\draw[->](b)--(d);\draw[->](c)--(e);
+\end{tikzpicture}
+\caption{The plan. Thick frame: proved in Lean. Thin frame: written argument, reviewed only by AI systems. Dashed frame: listed as open, see Section~\ref{sec:open}. Arrows show the main dependencies only. In addition, Step~17 (rotations) uses the stress tensor of Step~23. In the most detailed notes its proof also uses the supersymmetry algebra and zero vacuum energy (Steps 24--30), see Section~\ref{sec:open}.}\label{fig:map}
+\end{figure}
+
+\paragraph{What is not claimed.} The project does not claim that the limit is unique. It does not claim a mass gap, confinement, or a value of the gluino condensate.
+
+\section{The lattice theory}\label{sec:lattice}
+
+Space-time is a periodic lattice with $(2N)^4$ points and spacing $a/2$. Each link carries a matrix $U_\mu(x)\in\SU(2)$. The product of the four links around a square is a \emph{plaquette} $U_p$. The weight of a gauge field is
+$\prod_p e^{\frac\beta2\Tr U_p}\,\eta(U_p)$ with $\beta=4/g^2$, integrated with Haar measure. The factor $\eta\ge0$ is a smooth class function of positive type, $\eta(1)>0$, and $\eta(U_p)=0$ unless $\norm{1-U_p}<\varepsilon_0$.
+We call a gauge field \emph{admissible} if $\norm{1-U_p}<\varepsilon_0$ for every plaquette. The operators below are well defined for these fields. Perturbation theory suggests that the cutoff $\eta$ does not change the continuum limit; the project does not prove this.
+
+The gluino lives on the $N^4$ points with odd coordinates. Its links are the real orthogonal $3\times3$ matrices $V_\mu(x)=\Ad\bigl(U_\mu(x)\,U_\mu(x+\hat\mu)\bigr)$. Let
+\[
+(T_\mu\psi)(x)=V_\mu(x)\,\psi(x+2\hat\mu)
+\]
+be the covariant shift, with a minus sign when the shift crosses the boundary (antiperiodic boundary conditions). It is unitary. The Wilson operator of mass $-1$ and its Hermitian form are
+\begin{equation}\label{eq:wilson}
+D_W=-1+\sum_\mu(u_\mu+\gamma_\mu s_\mu),\quad u_\mu=1-\tfrac12(T_\mu+T_\mu^\dagger),\quad s_\mu=\tfrac12(T_\mu-T_\mu^\dagger),\quad H=\gamma_5D_W .
+\end{equation}
+The $\gamma_\mu$ are the Euclidean matrices: Hermitian, $\{\gamma_\mu,\gamma_\nu\}=2\delta_{\mu\nu}$. The \emph{overlap operator} \cite{neuberger} is
+\begin{equation}\label{eq:overlap}
+D=\tfrac12(1+V),\qquad V=\gamma_5\sign H,\qquad D_m=m+(1-m)D .
+\end{equation}
+The gluino has twelve Grassmann components at each point and the weight $\exp(\frac12\lambda^TCD_m\lambda)$, where $C$ is the charge conjugation matrix: $C^T=-C$, $C\gamma_\mu=-\gamma_\mu^TC$, $C\gamma_5=\gamma_5^TC$. The integral over $\lambda$ is the Pfaffian $\Pf(CD_m)$. The theory has $m=0$; the mass is only a tool.
+
+\emph{Why this operator?} Without gauge field $D$ describes one massless particle near momentum zero. At the other fifteen corners of the momentum space, where a naive lattice operator has unwanted additional particles, $\sum_\mu u_\mu\ge2$. There $H=\gamma_5\cdot(\text{positive number})$, so $D=1$, and nothing propagates.
+
+\section{Four exact facts}\label{sec:exact}
+
+Propositions~\ref{p:gap}, \ref{p:chiral} and~\ref{p:pf} hold in every volume. Proposition~\ref{p:index} holds on lattices whose size is a multiple of a fixed block size, with a constant $\varepsilon_0$ that does not depend on the volume.
+Steps 2 to 4 prove these facts in Lean (Proposition~\ref{p:gap} for $\varepsilon=\frac1{60}$, with $H^2\ge\frac12$). The proofs below are elementary, except that for Proposition~\ref{p:index} we give only the idea.
+Section~\ref{sec:mass} also uses Step~11, which is not proved in Lean.
+
+\subsection{The operator exists}
+
+\begin{proposition}\label{p:gap}
+Suppose that every plaquette $P$ of the links $V$ satisfies $\norm{P-1}\le\varepsilon$. Then $H^2\ge1-30\,\varepsilon$ and $\norm H\le13$. In particular $H^2\ge\frac12$ if $\varepsilon\le\frac1{60}$.
+\end{proposition}
+\begin{proof}
+The shift $T_\mu$ is unitary, so $u_\mu$ is Hermitian with $0\le u_\mu\le2$, $s_\mu$ is anti-Hermitian with $\norm{s_\mu}\le1$, and $-s_\mu^2=2u_\mu-u_\mu^2$. Since $H^2=D_W^\dagger D_W$, multiplying out gives
+\[
+H^2=1+\sum_{\mu\ne\nu}u_\mu u_\nu+\sum_{\mu\ne\nu}\gamma_\mu[u_\nu,s_\mu]-\sum_{\mu<\nu}\gamma_\mu\gamma_\nu[s_\mu,s_\nu].
+\]
+Two shifts in different directions commute up to a plaquette, so $\norm{[T_\mu,T_\nu]}\le\varepsilon$ and $\norm{[T_\mu,T_\nu^\dagger]}\le\varepsilon$. Each commutator $[u_\nu,s_\mu]$ and $[s_\mu,s_\nu]$ is a sum of four of these with coefficients $\pm\frac14$, so its norm is at most $\varepsilon$. There are $12$ terms of the first kind and $6$ of the second.
+For the product, write $u_\mu=X_\mu^\dagger X_\mu$ with $X_\mu=(1-T_\mu)/\sqrt2$. Then
+\[
+u_\mu u_\nu=X_\mu^\dagger u_\nu X_\mu+X_\mu^\dagger[X_\mu,u_\nu].
+\]
+The first term is nonnegative and the second has norm at most $\sqrt2\cdot\varepsilon/\sqrt2=\varepsilon$. The twelve products give at least $-12\varepsilon$. In total $H^2\ge1-(12+12+6)\varepsilon$. The bound $\norm H\le1+4(2+1)$ follows from \eqref{eq:wilson}.
+\end{proof}
+
+A plaquette of $V$ is $\Ad$ of a product of four plaquettes $U_p$, each conjugated by links, and $\norm{\Ad(g)-1}\le2\norm{g-1}$. So $\varepsilon\le8\varepsilon_0$, and $\varepsilon_0\le1/480$ is small enough for Proposition~\ref{p:gap}. Proposition~\ref{p:index} may need a smaller value.
+
+Because $H$ has no eigenvalue near zero, $\sign H=H(H^2)^{-1/2}$ is well defined and smooth in the gauge field. It is also nearly local. On the interval $[\frac12,169]$ polynomials of degree $n$ approximate $x^{-1/2}$ with an error that is exponentially small in $n$.
+A polynomial of degree $n$ in $H^2$ connects points at most $2n$ steps apart. Therefore $|D(x,y)|\le Ce^{-c|x-y|}$ with constants independent of the gauge field and the volume.
+
+\subsection{Exact chiral symmetry}
+
+$V$ is unitary, and $\gamma_5V\gamma_5=\sign(H)\,\gamma_5=V^\dagger$. From this one obtains the Ginsparg--Wilson relation
+\begin{equation}\label{eq:gw}
+\gamma_5D+D\gamma_5=2D\gamma_5D ,
+\end{equation}
+because the left side is $\gamma_5+\frac12(\gamma_5V+V\gamma_5)$, and $2D\gamma_5D=\frac12(\gamma_5+\gamma_5V+V\gamma_5+V\gamma_5V)$ with $V\gamma_5V=\gamma_5V^\dagger V=\gamma_5$.
+In the continuum the right side would be zero. Here it is not zero, but it still gives an exact symmetry \cite{luescher}.
+
+\begin{proposition}\label{p:chiral}
+Let $\Gamma=\gamma_5(1-D)$. The substitution $\lambda\to e^{i\alpha\Gamma}\lambda$ leaves the action $\frac12\lambda^TCD\lambda$ unchanged and multiplies the measure $d\lambda$ by $e^{-i\alpha\nu}$, where
+\[
+\nu=\Tr\Gamma=-\tfrac12\Tr\sign H\in\Z .
+\]
+\end{proposition}
+\begin{proof}
+First, $CD$ is antisymmetric. Because the links are real, $T_\mu^T=T_\mu^\dagger$. So transposition fixes $u_\mu$ and reverses the sign of $s_\mu$, and $C\gamma_\mu=-\gamma_\mu^TC$ gives $D_W^TC=CD_W$.
+Since $V=D_W(D_W^\dagger D_W)^{-1/2}$, also $D^TC=CD$, and $(CD)^T=D^TC^T=-CD$.
+
+The action is invariant if $\Gamma^TCD+CD\Gamma=0$. With $\Gamma^TC=(1-D^T)\gamma_5^TC=C(1-D)\gamma_5$ this sum is
+\[
+C\bigl((1-D)\gamma_5D+D\gamma_5(1-D)\bigr)=C\bigl(\gamma_5D+D\gamma_5-2D\gamma_5D\bigr)=0 .
+\]
+A linear substitution $\lambda\to X\lambda$ of Grassmann variables multiplies $d\lambda$ by $(\det X)^{-1}=e^{-i\alpha\Tr\Gamma}$. Finally $\Tr\Gamma=\Tr\gamma_5-\frac12\Tr\gamma_5-\frac12\Tr\sign H=-\frac12\Tr\sign H$. $H$ has $12N^4$ eigenvalues; if $r$ of them are positive, $\nu=6N^4-r$.
+\end{proof}
+
+The number $\nu$ is the lattice form of the index of the Dirac operator. That it appears in the measure is the axial anomaly. If $\nu$ could be any integer, no chiral symmetry would remain, except the change of sign $\lambda\to-\lambda$.
+
+\begin{proposition}\label{p:index}
+If $\varepsilon_0$ is small enough, then $\nu\in4\Z$ for every admissible gauge field on the lattices that the construction uses.
+\end{proposition}
+\begin{proof}[Idea]
+In the continuum the index of the adjoint is four times that of the doublet $\mathbf2$. On the lattice one compares $\Ad\oplus5\cdot\mathbf1$ with $4\cdot\mathbf2$; both have dimension $8$. Because all plaquettes are close to $1$, the bundle $\mathbf2\oplus\mathbf2$ has a unit vector field that changes slowly under parallel transport:
+the unit sphere of $\C^2\oplus\C^2$ has dimension seven, which leaves enough room on a four-dimensional grid. This field defines a unitary map between the two $8$-dimensional bundles which almost intertwines the two operators $H$. The error is smaller than the gap of Proposition~\ref{p:gap}, so both operators have the same number of positive eigenvalues:
+\[
+r_{\Ad}+5\,r_{\mathbf1}=4\,r_{\mathbf2}.
+\]
+Without gauge field the index is zero, so $r_{\mathbf1}=2N^4$, and $\nu=6N^4-r_{\Ad}=4(4N^4-r_{\mathbf2})$.
+\end{proof}
+
+With $\alpha=\pi/2$ the phase $e^{-i\alpha\nu}$ is therefore $1$. \emph{One exact discrete chiral symmetry survives at every gauge field}: the lattice form of the continuum map $\lambda\to e^{i\pi\gamma_5/2}\lambda=i\gamma_5\lambda$, which generates a group of order four.
+
+\subsection{The Pfaffian is nonnegative}
+
+A complex or oscillating fermion weight would destroy all estimates that use positivity. Here this problem does not arise.
+
+\begin{proposition}\label{p:pf}
+Orient the measure such that $\Pf(CD_1)>0$. Then $\Pf(CD_m)>0$ for $0<m\le1$ and $\Pf(CD_0)\ge0$ for every admissible gauge field. The partition function at $m=0$ is positive.
+\end{proposition}
+\begin{proof}
+\emph{Not zero.} $D_m=\frac{1+m}2+\frac{1-m}2V$ with $V$ unitary, so $\norm{D_m\psi}\ge\bigl(\frac{1+m}2-\frac{1-m}2\bigr)\norm\psi=m\norm\psi$. Hence $CD_m$ is invertible for $0<m\le1$.
+
+\emph{Real.} The complex conjugates $\bar\gamma_\mu$ satisfy the same relations as $\gamma_\mu$, so there is a spin matrix $J$ with $\gamma_\mu J=J\bar\gamma_\mu$ and $\det J=1$. The adjoint links are real, so $D_mJ=J\overline{D_m}$. By Schur's lemma $J^TCJ=\bar C$ after a choice of the phase of $C$. Therefore
+$\overline{CD_m}=\bar CJ^{-1}D_mJ=J^T(CD_m)J$, and $\overline{\Pf(CD_m)}=\det(J)^{3N^4}\Pf(CD_m)=\Pf(CD_m)$.
+
+\emph{Sign.} $\Pf(CD_m)$ is continuous in $m$, real, and not zero on $0<m\le1$. It keeps the positive sign that it has at $m=1$. The limit $m\to0$ gives $\Pf(CD_0)\ge0$.
+
+\emph{Partition function.} The integrand is nonnegative and continuous. At $U=1$ the operator $D$ has a zero mode only at momentum zero, which the antiperiodic boundary conditions exclude. So the integrand is positive at $U=1$, and also nearby.
+\end{proof}
+
+The proof uses that the adjoint representation is real. For fermions in a complex representation the weight is in general not real.
+
+\subsection{No gluino mass}\label{sec:mass}
+
+The mass term $\lambda^TC\lambda$ consists of parts with two factors $\lambda_L$ or two factors $\lambda_R$. Under $\lambda\to e^{i\pi\gamma_5/2}\lambda$ it changes sign. So a symmetry of this kind forbids it. The symmetry of Proposition~\ref{p:chiral} depends on the gauge field through $D$, and one has to show that a simple version survives when the short distances are integrated out (Step~11). If $D$ has no zero mode, then
+\[
+D^{-1}=1+S,\qquad S=\frac{1-V}{1+V},\qquad \gamma_5S\gamma_5=\frac{1-V^{-1}}{1+V^{-1}}=-S .
+\]
+The term $1$ connects a point only with itself. The first averaging step absorbs it, and the averaged gluino has a propagator made from $S$, which anticommutes with $\gamma_5$ exactly. From then on the symmetry is the ordinary one: $\lambda_L$ and $\lambda_R$ are multiplied by $i$ and $-i$. This is only the idea. The proof of Step~11 does not invert $D$, so it covers gauge fields with zero modes. It counts the chirality of the gluino factors in each term, and the zero modes contribute a multiple of four by Proposition~\ref{p:index}.
+The conclusion of Step~11 is that every term of the effective action has a chirality divisible by four. A mass term has chirality $\pm2$ and never appears. \emph{No fine tuning is needed.}
+
+\section{From the lattice to all scales}\label{sec:flow}
+
+The renormalization group replaces the fields on a lattice of spacing $a$ by averages over cells of side three, and repeats this until a fixed length $\ell$ is reached. Each step is an integral over the short-distance fluctuations. Its result is again a lattice weight, with a new coupling and corrections.
+
+\paragraph{One step (6--10).} If all plaquettes are close to $1$, the fluctuations are nearly Gaussian and a convergent expansion applies (small fields). Other gauge fields are suppressed by a factor smaller than every power of $g$ (large fields).
+A correction of dimension above four shrinks in every step. Only finitely many terms do not shrink: a constant, the gauge action, the gluino kinetic term, and the mass term, which is absent by Section~\ref{sec:mass}. The kinetic term only changes the normalization of $\lambda$, and $\Tr F\tilde F$ is excluded by reflection symmetry. So the coupling is the only parameter that has to be followed.
+
+\paragraph{The coupling (12, 13).} The one-loop calculation gives, for each step of ratio $3$ towards longer distances,
+\begin{equation}\label{eq:flow}
+\frac1{g^2}\;\longrightarrow\;\frac1{g^2}-\frac{b_0}{8\pi^2}\log3+O(g^2),\qquad b_0=\frac{11}3\cdot2-\frac23\cdot2=6 ,
+\end{equation}
+up to an error that is summable over the scales.
+The first part of $b_0$ comes from the gauge field and the second from the gluino. Since $b_0>0$, the coupling is small at short distances (asymptotic freedom): if it is small at the length $\ell$, then at the length $3^{-j}\ell$ the inverse coupling $1/g^2$ is larger by about $0.083\,j$.
+Therefore one can fix the coupling at $\ell$ and choose the bare coupling $g_n\to0$ accordingly, with bounds that do not depend on the number of steps.
+
+This part follows the 2026 construction of a chiral $\SU(5)$ gauge theory \cite{chiral}, which has a Lean proof. The matter field is different here, and this matters in two places. The first is the mass term, which the center of $\SU(5)$ forbids and the center of $\SU(2)$ does not. The second is explained in Section~\ref{sec:open}.
+
+\section{The continuum theory}\label{sec:continuum}
+
+\paragraph{Limits (14--18).} Uniform bounds give convergence along a subsequence, first for $a\to0$ in a fixed periodic box, then for growing boxes. The second limit takes place at the scale $\ell$, where the coupling no longer flows. It uses reflection positivity. At finite cutoff this is exact only for a comparison integral, in which the overlap operator is approximated by a transfer matrix. In a fixed box the difference from the true integral vanishes as $a\to0$ (Step~5). It also uses the positivity of Proposition~\ref{p:pf}.
+Together they bound the correlation functions independently of the size of the box. The lattice symmetries allow no operator of dimension at most four that breaks rotations. Together with the stress tensor of Step~23 and the inequality $H\ge|\mathbf P|$ this gives invariance under all Euclidean motions. The notes take the inequality from the supersymmetry algebra, so that Steps 17 and 19--21 depend on Step~30; there is no circle, because Step~30 uses only translations and the lattice rotations.
+
+\paragraph{Minkowski space (19, 20).} The theorem of Osterwalder and Schrader \cite{OS} turns reflection-positive, Euclidean-invariant correlations into a Hilbert space with a representation of the Poincar\'e group, positive energy, and local fields.
+
+\paragraph{Vacuum sectors (21).} The limit may be a mixture of several theories. Standard nonperturbative arguments (the Witten index and gluino condensation) suggest two vacua for $\SU(2)$, which the symmetry $\lambda\to e^{i\pi\gamma_5/2}\lambda$ exchanges. The construction does not decide this. Instead, it decomposes the limit into sectors. The argument is that almost every sector has a unique vacuum and inherits positivity, covariance, locality and the conservation laws. For the interaction property (Step~22) see Section~\ref{sec:open}.
+
+\section{Supersymmetry}\label{sec:susy}
+
+\paragraph{The supercurrent (24--27).} Apply a supersymmetry transformation with a position-dependent parameter to the lattice fields. This gives an exact identity
+\[
+\partial_\mu S^\mu=\text{contact terms}+X ,
+\]
+where $S^\mu$ is a lattice supercurrent, built from $\Tr F_{\rho\sigma}\lambda$, and $X$ is the breaking. $X$ carries one more power of $a$ than the other terms, but quantum effects multiply it by $1/a$. What survives is a combination of operators of dimension at most $9/2$ with the same symmetries. A gluino mass would contribute here through $m\,\sigma_{\rho\sigma}\Tr F^{\rho\sigma}\lambda$, and this is excluded.
+The remaining candidates are total derivatives and equations of motion. A derivative can be moved to the left side. The naive current is then replaced by a combination with constants $z$, $y$,
+\[
+S^\mu_{\rm ren}=\Tr F_{\rho\sigma}\bigl(z\,\gamma^\rho\gamma^\sigma\gamma^\mu+y\,\gamma^\mu\gamma^\rho\gamma^\sigma\bigr)\lambda ,
+\]
+which is conserved. The second term is expected: with $y=0$ the current satisfies $\gamma_\mu S^\mu_{\rm ren}=0$, which is possible only in a scale-invariant theory. It is the supersymmetric partner of the trace anomaly, and reflects the flow \eqref{eq:flow}.
+
+\paragraph{The charges (28, 29).} The $Q_\alpha$ are integrals of $S^0_{{\rm ren},\alpha}$ over space, defined first over large balls. By locality the surface of the ball does not influence the commutator with a field near the center. The matrix elements between vectors that local fields create from the vacuum converge, and this defines $Q_\alpha$. That $Q_\alpha\Omega=0$ follows only from Step~30.
+
+\paragraph{The vacuum energy (30).} The contact term of two supercurrents is $T_{\mu\nu}+e\,g_{\mu\nu}$ with one unknown constant $e$, the energy density of the vacuum in the normalization that supersymmetry prescribes. Only for $e=0$ does its integral give \eqref{eq:alg}. If $e\ne0$, supersymmetry is broken spontaneously and $Q_\alpha\Omega=0$ fails. The argument for $e=0$ has two halves.
+\begin{itemize}
+\item $e\ge0$, because $\{Q_\alpha,Q_\alpha^*\}\ge0$ also for the charges of a large ball. In the Euclidean correlations this is reflection positivity.
+\item $e\le0$, by a form of Witten's index argument \cite{witten}. Compare the partition function $Z_A$ of Section~\ref{sec:lattice} with $Z_P$, in which the gluino is periodic. In $Z_P$ the gauge field is periodic up to conjugation by $i\sigma_1$ in one direction and $i\sigma_2$ in another. These two matrices anticommute, and no constant adjoint field is compatible with both, so there are no zero modes at $U=1$. Therefore $Z_P$ has a positive lower bound in a small box, where the coupling is weak. The lattice breaks supersymmetry also in $Z_P$, so one cannot simply say that its energy vanishes. The argument works with the ratio $r=Z_P/Z_A$ in a fixed box after the limit $a\to0$. For periodic boundary conditions the supercurrent has no sign at the seams, so its total flux through a closed surface around a field vanishes; for $Z_A$ the flux is $e$. A trace identity relates a change of the coupling to the stress tensor, whose mean values in the two cases differ by $e$. Together they show that $r$ changes with the volume like $e^{\,e\cdot\mathrm{Vol}}$.
+Reflection positivity gives $Z_P\le Z_A$ for every volume. Hence $e\le0$.
+\end{itemize}
+The second half works for almost every value of the coupling at the length $\ell$ in an interval, and for a suitable sequence of boxes. The number $e$ is an average over the vacuum sectors. It is nonnegative in almost every sector, so it vanishes in almost every sector. With $e=0$ and $P_\mu\Omega=0$, \eqref{eq:alg} gives $\norm{Q_\alpha\Omega}^2+\norm{Q_\alpha^*\Omega}^2=0$, so the vacuum is supersymmetric.
+
+\section{What is established}\label{sec:open}
+
+\begin{center}\small
+\begin{tabular}{lll}
+\toprule
+Steps & Subject & State\\
+\midrule
+1--4 & exact lattice facts & proved in Lean\\
+5--13 & reflection positivity on the lattice, all scales, mass & written argument, AI review only\\
+14--21 & limits, reconstruction, vacuum sectors & written argument, AI review only\\
+22 & interaction & \textbf{open}; partial argument, see below\\
+23--30 & stress tensor, supersymmetry & written argument, AI review only\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+``Proved in Lean'' means that a computer has checked the proof down to the axioms of the system. ``AI review only'' is much weaker. Such arguments can contain errors, and no human expert has examined them. The main points are these.
+
+\begin{enumerate}
+\item \textbf{Interaction (Step 22).} One must show that the limit is not a free theory. The proposed test is the two-point function $G(r)$ of $\Tr\lambda_L\lambda_L$ and its adjoint. In a free or scale-invariant theory it is a pure power of $r$ at short distance. By \eqref{eq:flow} one expects $G(r)\sim r^{-6}(\log r)^{-2}$ instead. A note of 25 December (\texttt{overlap\_running\_witness\_dec25}, Theorem~2) gives a written argument for this law, for the infinite-volume limit before it is decomposed into sectors, and another note (\texttt{overlap\_sector\_wick\_dec26}) a corresponding statement for almost every sector along one sequence of distances. Both are conditional on the cited works. AI agents of two model families accepted the first (PR \#862). The step as the main article states it, the limit $r\to0$ in almost every sector, remains open. The law also matters for supersymmetry: in the notes the proof of zero vacuum energy (Step~30) uses a trace identity whose proof needs it.
+\item \textbf{Flat backgrounds.} On a torus there are gauge fields with zero curvature that are not trivial. For some of them the gluino has zero modes and its Pfaffian vanishes. For $\SU(5)$ a transformation by the center moves such a field away from the zero modes. The center of $\SU(2)$ acts trivially on the adjoint, so this does not work here. The Lean proof needs a replacement, namely that harmless fields carry enough of the total weight. An estimate of this kind was proved in Lean on 30 December 2026. Its use in the later steps is not complete. The gap was found in the Lean work on these steps. The written notes contain separate arguments about such fields; we have not checked for this guide whether they are complete.
+\item \textbf{The final theorem in Lean.} The claimed theorem is formulated in Lean, under the name \texttt{Paper.SuperYangMills}, but it is not proved. This work continues, and parts of later steps are being added. The table shows the state of the morning of 30 December 2026. The file \texttt{formal/README.md} of PR \#1639 has the current state.
+\item \textbf{Cited results.} The written arguments for the later steps are conditional on the works that they cite, including the November 2026 manuscript behind \cite{chiral}.
+\item \textbf{The second partition function.} The estimates of Section~4 are written for boundary conditions with signs. For $Z_P$, with rotated boundary conditions, a complete argument was written only on 30 December 2026 (\texttt{overlap\_color\_seams\_dec30}). AI agents of two model families have reviewed it, and the repairs they asked for were made. It is conditional on the estimates of Section~4. Step~30 depends on this, and with it the algebra and $Q_\alpha\Omega=0$. In the present notes the same holds for the invariance under all rotations (Step~17) and hence for the Poincar\'e representation, locality and the sectors (Steps 19--21).
+\end{enumerate}
+
+A reader who wants to test the construction should probably begin with three points: the survival of the discrete chiral symmetry under averaging (Step~11), the disappearance of the breaking term $X$ (Step~25), and the inequality $e\le0$ (Step~30). They are specific to this theory and have no counterpart in \cite{chiral}.
+
+\appendix
+\section{A numerical test of the formulas}
+
+As a protection against errors of sign or normalization, the formulas of Section~\ref{sec:exact} were evaluated for random $\SU(2)$ fields. The links were placed directly on the gluino lattice, with $N=2$ (matrices of size $192$) and in one case $N=3$ (size $972$). This is not part of the proof.
+
+\begin{center}\small
+\begin{tabular}{ll}
+\toprule
+Statement & Largest deviation\\
+\midrule
+expansion of $H^2$ in the proof of Proposition~\ref{p:gap} & $6\cdot10^{-15}$\\
+relation \eqref{eq:gw}; antisymmetry of $CD$; $\gamma_5S+S\gamma_5=0$ & $5\cdot10^{-15}$\\
+$\Pf(CD_m)^2/\Pf(CD_1)^2=\det D_m$ for $m=1,\frac12,\frac1{10},0$ ($N=2$) & $2\cdot10^{-14}$ (relative)\\
+$\Pf(CD_m)/\Pf(CD_1)$ real and positive ($N=2$) & imaginary part below $10^{-18}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent In the two cases with $\varepsilon\le\frac1{60}$ the bound of Proposition~\ref{p:gap} holds with a large margin: $H^2\ge12.9$ and $H^2\ge3.9$.
+
+All these random fields have $\nu=0$. To see a nonzero index we took a constant magnetic field in the third color direction, with one unit of flux for the doublet in each of the planes $12$ and $34$. For $N=4$ and $N=5$ the doublet has index $-2$, and the adjoint has $\nu=-8=4\cdot(-2)$. This is the pattern of Proposition~\ref{p:index}, although these fields are too strong for its assumption; $H$ still has no zero eigenvalue. The doublet index itself is not divisible by four.
+
+\begin{thebibliography}{9}
+\bibitem{chiral} OpenAI, \emph{Three-generation chiral $\SU(5)$}, Lean proof, November 2026,
+\url{https://github.com/yang-mills-group/OpenAI-chiral-20261115}; manuscript:
+\url{https://github.com/yang-mills-group/OpenAI-informal-20261115}.
+\bibitem{cv} G.~Curci and G.~Veneziano, \emph{Supersymmetry and the lattice: a reconciliation?}, Nucl.\ Phys.\ B \textbf{292} (1987) 555.
+\bibitem{luescher} M.~L\"uscher, \emph{Exact chiral symmetry on the lattice and the Ginsparg--Wilson relation}, Phys.\ Lett.\ B \textbf{428} (1998) 342.
+\bibitem{neuberger} H.~Neuberger, \emph{Exactly massless quarks on the lattice}, Phys.\ Lett.\ B \textbf{417} (1998) 141.
+\bibitem{OS} K.~Osterwalder and R.~Schrader, \emph{Axioms for Euclidean Green's functions}, Commun.\ Math.\ Phys.\ \textbf{31} (1973) 83; \textbf{42} (1975) 281.
+\bibitem{witten} E.~Witten, \emph{Constraints on supersymmetry breaking}, Nucl.\ Phys.\ B \textbf{202} (1982) 253.
+\end{thebibliography}
+\end{document}

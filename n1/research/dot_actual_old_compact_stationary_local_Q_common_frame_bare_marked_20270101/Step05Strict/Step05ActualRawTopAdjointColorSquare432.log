@@ -1,0 +1,11 @@
+restore-native/step05-lane/imports/Step05ActualRawTopAdjointColorSquare432.lean:43:44: warning: This simp argument is unused:
+  Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  simp [rawTopAdjointColorOrthogonal432,̵F̵i̵n̵s̵e̵t̵.̵m̵u̵l̵_̵s̵u̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopAdjointColorOrthogonal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopAdjointColorSquare432' depends on axioms: [propext, Classical.choice, Quot.sound]

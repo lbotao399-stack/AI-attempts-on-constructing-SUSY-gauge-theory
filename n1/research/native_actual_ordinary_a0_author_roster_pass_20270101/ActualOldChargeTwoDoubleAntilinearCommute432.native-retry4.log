@@ -1,0 +1,25 @@
+ActualOldChargeTwoDoubleAntilinearCommute432.lean:99:10: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵d̵,̵h̵o̵f̵f̵,̵d̵i̵v̵_̵m̵u̵l̵_̵c̵a̵n̵c̵e̵l̵₀̵[̲h̲d̲,̲ ̲h̲o̲f̲f̲,̲ ̲d̲i̲v̲_̲m̲u̲l̲_̲c̲a̲n̲c̲e̲l̲₀̲ _ hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldChargeTwoDoubleAntilinearCommute432.lean:96:48: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldChargeTwoDoubleAntilinearCommute432.lean:96:48: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.Marked.actualOldChargeTwoPairSlotsInjective432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldChargeTwoCompositionCommute432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldChargeTwoExchangeCentralizer432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldChargeTwoTwoHistoriesCommute432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

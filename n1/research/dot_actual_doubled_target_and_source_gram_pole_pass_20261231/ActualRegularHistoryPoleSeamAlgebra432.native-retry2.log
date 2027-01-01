@@ -1,0 +1,51 @@
+ActualRegularHistoryPoleSeamAlgebra432.lean:29:23: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualRegularHistoryPoleSeamAlgebra432.lean:29:23: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualRegularHistoryPoleSeamAlgebra432.lean:32:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualRegularHistoryPoleSeamAlgebra432.lean:43:17: warning: Variable name `hb` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualRegularHistoryPoleSeamAlgebra432.lean:53:71: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualRegularHistoryPoleSeamAlgebra432.lean:57:25: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualRegularHistoryPoleSeamAlgebra432.lean:53:71: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualRegularHistoryPoleSeamAlgebra432.lean:57:25: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualRegularHistoryPoleSeamAlgebra432.lean:53:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualRegularHistoryPoleSeamAlgebra432.lean:74:29: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualRegularHistoryPoleSeamAlgebra432.lean:76:22: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualRegularHistoryPoleSeamAlgebra432.lean:74:29: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualRegularHistoryPoleSeamAlgebra432.lean:76:22: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualRegularHistoryPoleSeamAlgebra432.lean:105:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.actualHistLineQChain432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualRegularHSeamDenominator432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOrdinaryPoleStepFullCovariance432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

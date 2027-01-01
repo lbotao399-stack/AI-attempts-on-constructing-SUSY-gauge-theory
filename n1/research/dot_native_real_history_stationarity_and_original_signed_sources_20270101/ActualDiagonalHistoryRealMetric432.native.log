@@ -1,0 +1,16 @@
+ActualDiagonalHistoryRealMetric432.lean:93:47: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵0̵,̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵o̵r̵y̵M̵o̵m̵e̵n̵t̵u̵m̵T̵r̵a̵n̵s̵l̵a̵t̵e̵4̵3̵2̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵a̵b̵s̵_̵o̵f̵_̵p̵o̵s̵[̲h̲0̲,̲ ̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲o̲r̲y̲M̲o̲m̲e̲n̲t̲u̲m̲T̲r̲a̲n̲s̲l̲a̲t̲e̲4̲3̲2̲,̲ ̲a̲b̲s̲_̲o̲f̲_̲p̲o̲s̲ (by positivity : 0̵<̵2̵*̵R̵e̵a̵l̵.̵p̵i̵)̵]̵0̲ ̲<̲ ̲2̲ ̲*̲ ̲R̲e̲a̲l̲.̲p̲i̲)̲]̲ at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualDiagonalHistoryRegularHAnalyticAtRealCube432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualDiagonalHistoryRealMetricSeam432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualDiagonalHistoryHentryPositive432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

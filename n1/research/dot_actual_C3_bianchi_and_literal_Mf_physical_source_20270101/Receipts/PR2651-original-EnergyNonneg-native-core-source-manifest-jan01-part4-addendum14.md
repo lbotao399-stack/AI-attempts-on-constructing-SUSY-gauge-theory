@@ -1,0 +1,9 @@
+# PR2651 part4 addendum 14: actual positive ratio endpoint TRACE moment, weighted true labels
+
+B7 exact narrow source-math ACCEPT Jan 1 01:35–01:38 four native files and note. Original ratioPrice x²=norm coefficient, repeated ordered endpoint count via actual endpointMult, exact linear constant B and nonnegative diagonal d; x≤1 implies d_i≤actual endpoint rho_i/2 and trace≤Σ x. True nonnegative structural/path weights w applied to actual absolute exponent only, not signed coefficient, weighted trace ≤Σ w x². Exact same original positive Gaussian normalization with shift Q−2p diag d, true covariance square-root B, orthogonal positive spectrum λ∈[0,r], strict reserve r<1 and actual trace Σλ≤2p s²Σd give determinant trace bound exp[p s²Σd/(1−r)], no ambient coordinate count beyond original complex density kβ exactly once. Tail numerator from actual endpoint coefficient mass, Minkowski on same tilted covariance, actual root-hit T weighted positive budget and complete one-law other observer Eq12.9 allocation remain required. Actual full Γ support and guard population, complete cofinal rooted sum not inferred. Native syntax unreplayed, no score. Shared .
+
+- ActualOldRatioActualEndpointTraceMajorant432.lean SHA256 15df62935599586bd6fd9be8a1e40f1450e7bca63081372543a87a466b99bc7c
+- ActualOldRatioActualWeightedEndpointTrace432.lean SHA256 3c765163e97cb04b2804b3c9395318cd6abc330049bd17f8fdc9f50995a85dc2
+- ActualOldRatioPositiveGaussianDiagonalPartition432.lean SHA256 078db63f39c64b55ce64f9e3471b14deeda57c45801389ed97caf843a6953c51
+- ActualOldRatioPositiveGaussianDiagonalTraceMoment432.lean SHA256 7451cb1a1cb4d29f11e06458d988461a2268bcba7e5ee52105b8530f67a0f91a
+- PR2651-actual-old-ratio-cofinal-diagonal-endpoint-trace-reserve-jan01.md SHA256 eaa96276317a8ad45bb08960aa35b8336e068a5ac2948992dd19f0689b187a06

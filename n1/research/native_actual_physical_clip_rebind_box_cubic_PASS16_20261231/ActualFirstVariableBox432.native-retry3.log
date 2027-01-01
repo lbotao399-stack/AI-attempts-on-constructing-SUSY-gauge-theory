@@ -1,0 +1,8 @@
+ActualFirstVariableBox432.lean:99:40: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [̵A̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵V̵a̵r̵i̵a̵b̵l̵e̵O̵f̵f̵s̵e̵t̵C̵h̵o̵i̵c̵e̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵p̵o̵w̵_̵m̵u̵l̵]̵[̲A̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲V̲a̲r̲i̲a̲b̲l̲e̲O̲f̲f̲s̲e̲t̲C̲h̲o̲i̲c̲e̲,̲ ̲p̲o̲w̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualFirstVariableResidueCard' depends on axioms: [propext, Classical.choice, Quot.sound]

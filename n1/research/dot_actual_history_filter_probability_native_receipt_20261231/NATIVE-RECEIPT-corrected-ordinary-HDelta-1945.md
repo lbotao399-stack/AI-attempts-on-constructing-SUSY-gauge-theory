@@ -1,0 +1,5 @@
+# Corrected ordinary dual principal module: isolated native receipt
+
+Exact corrected source `ActualOrdinaryRegularDualColumnSymbol432-corrected-HDelta.lean` (source SHA256 `edaee1f27d36aced07bf6be9ba5fc9b3b6f42f1e9a32a6f6d1eea1e14c469ca2`) was compiled under canonical module name in an isolated Lean 4.32 environment with `--trust=0`, EXIT 0. Object SHA256 `43747731b76b34acc95266ffabbeb319acade3bddf502daa834d3f90871fbea9`, full compiler log SHA256 `25a69127673d96509d3c1794621117737172438e410377e556d9b75335696e82`.
+
+Printed roots: `histOneStepGhatIdentity`, `histD1_zero`, `actualA0PrincipalAtZero`, `actualTPrincipalAtZero`, `actualNonprincipalHarmonicZero` all depend on propext, Classical.choice, Quot.sound only. These roots concern the algebraic recurrence and harmonic behavior; they do not independently prove the corrected nonzero curvature transfer (8.21), full complement, or downstream actual physical rows. Those remain held until corrected proof and exact recompile. No grade change.

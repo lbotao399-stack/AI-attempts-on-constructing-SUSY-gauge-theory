@@ -1,0 +1,30 @@
+ActualOrdinaryA0NativeStationaryRectangleRootIncidence432.lean:39:13: warning: This simp argument is unused:
+  Int.cast_sub
+
+Hint: Omit it from the simp argument list.
+  simp only [̵I̵n̵t̵.̵c̵a̵s̵t̵_̵s̵u̵b̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵a̵d̵d̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵m̵u̵l̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵n̵a̵t̵C̵a̵s̵t̵]̵[̲I̲n̲t̲.̲c̲a̲s̲t̲_̲a̲d̲d̲,̲ ̲I̲n̲t̲.̲c̲a̲s̲t̲_̲m̲u̲l̲,̲ ̲I̲n̲t̲.̲c̲a̲s̲t̲_̲n̲a̲t̲C̲a̲s̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryA0NativeStationaryRectangleRootIncidence432.lean:39:26: warning: This simp argument is unused:
+  Int.cast_add
+
+Hint: Omit it from the simp argument list.
+  simp only [̵I̵n̵t̵.̵c̵a̵s̵t̵_̵s̵u̵b̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵a̵d̵d̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵m̵u̵l̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵n̵a̵t̵C̵a̵s̵t̵]̵[̲I̲n̲t̲.̲c̲a̲s̲t̲_̲s̲u̲b̲,̲ ̲I̲n̲t̲.̲c̲a̲s̲t̲_̲m̲u̲l̲,̲ ̲I̲n̲t̲.̲c̲a̲s̲t̲_̲n̲a̲t̲C̲a̲s̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryA0NativeStationaryRectangleRootIncidence432.lean:39:39: warning: This simp argument is unused:
+  Int.cast_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [̵I̵n̵t̵.̵c̵a̵s̵t̵_̵s̵u̵b̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵a̵d̵d̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵m̵u̵l̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵n̵a̵t̵C̵a̵s̵t̵]̵[̲I̲n̲t̲.̲c̲a̲s̲t̲_̲s̲u̲b̲,̲ ̲I̲n̲t̲.̲c̲a̲s̲t̲_̲a̲d̲d̲,̲ ̲I̲n̲t̲.̲c̲a̲s̲t̲_̲n̲a̲t̲C̲a̲s̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualA0NativeRectangleRootResidueCoord432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualA0NativeRectangleRootSameRelativeCoord432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualA0NativePhysicalRectangleRootIncidence432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

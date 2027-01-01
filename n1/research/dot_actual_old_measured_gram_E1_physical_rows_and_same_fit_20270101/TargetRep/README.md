@@ -1,0 +1,6 @@
+# Exact author SU(2) adjoint representation module replay
+
+Actual author source assembled using its **exact** public `formal/port.py` and patch tree at `302c2f812075e1f0d94c76617b6085bc389e34b0`, pinned unlicensed upstream `986dd35e0c0c930b90b0cd5886fb066ff7126be0`. No upstream or assembled copyrighted source text is distributed here. Exact patched `YM/CF/Matter/Rep.lean` digest is `4433138827fe428d13425c301da2ff00a125324fe80f96a44be34db337882cab`. It is the author SU(2) defining and symmetric-square adjoint representation, not upstream SU(5).
+
+Ten exact project dependencies and `YM.CF.Matter.Rep` compiled from assembled sources using Lean4.32.0 and Mathlib81a5d257 at `--trust=0`, with exact source and compiled object digests. The root standard build source graph is pinned in `SOURCE-PINS.tsv`. Reproduction: assemble the exact public author patch on the pinned upstream checkout (as described by the author's `formal/README.md`), prepare compiled pinned Mathlib, then run `python3 verify.py --project /path/to/assembled/project --mathlib /path/to/mathlib --out /tmp/rep-native`. This receipt supplies actual target modules to cross-tree physical source adapters, not a proof of the entire author's Paper construction.
+The exact target module local kernel replay `leanchecker -v YM.CF.Matter.Rep` also exited 0; kernel receipt attached.

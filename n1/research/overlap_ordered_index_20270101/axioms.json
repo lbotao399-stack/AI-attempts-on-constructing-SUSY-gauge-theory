@@ -1,0 +1,962 @@
+{
+  "OrderedIndex.Aligned.late": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.Aligned.matched": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.Escape.vanish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.IndexOpen.character": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.IndexZero.character": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.IndexZero.on_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.Matched.fields": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.OnSupport.escape": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.Regular.split": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.Relative.matched": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.Relative.of_escape": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.above_ceiling": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.after_cons": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.aligned_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.aligned_parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.aligned_project": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.along": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.along_any": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.averageProjection_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.average_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.average_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.average_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.averaged_mod": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.averaged_quarter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.axial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.axial_mon": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.bad_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.bad_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.bad_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.bad_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.basic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.below_six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.bound_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.center_change": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.center_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.center_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.center_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.coeff_quarter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.combine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.combine_terms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.conjugate_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.conjugate_ren": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.consistent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.correction_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.criterion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.density_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.detect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.dichotomy": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.diff_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.eigen_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.eigen_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.erase_other": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.erase_slots": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.eval_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.eventually_equal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.exact_difference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.exact_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.exceptional_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.exceptional_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.existence_of_massless_averaged_index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.existence_of_massless_index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.existence_of_open_averaged_index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.existence_of_open_index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.exterior_letter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.exterior_mon": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.exterior_onto": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.exterior_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.factor_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.family_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.family_mean": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.family_reflect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.family_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.filter_coeff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.filter_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.final_of_massless_averaged_index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.final_of_massless_index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.final_of_open_averaged_index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.final_of_open_index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.finite_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.first_probe": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.first_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.first_slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.fock_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.follow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.follow_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.from_realization": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.from_realization_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.glue_maps": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.good_after": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.good_center": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.good_correction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.good_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.good_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.good_response": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.good_rotated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.invariant_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.joint_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.joint_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.joint_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.keep_conjugate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.leakage_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.leakage_of_aligned": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.letters_slots": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.levels_count": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.lift_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.lift_requested": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.list_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.mean_covariant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.mean_quarter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.mean_reflection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.mem_levels": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.midpoint_ren": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.midpoint_self": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.negative_det": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.negative_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.norm_coeff_quarter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.observed_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.observed_good": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.observed_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.occupied": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.of_escape": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.of_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.order_exterior": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.order_product_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.order_source": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.ordered_polynomial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.ordered_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.original_means": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.parity_mod": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.parity_stable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.probe_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.probe_exterior": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.product_cons": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.product_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.projected_residual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.quarter_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.quarter_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.quarter_letter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.quarter_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.quarter_site": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.quarter_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.raise": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.raw_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.read_mon": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.reduce": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.regular_list": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.rejected_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.rejected_good": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.relative_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.ren_ext": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.response_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.restore_open": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.restore_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.restricted_integrable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.restriction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.retraction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.room_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.room_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.room_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.rotated_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.rotated_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.rotated_smul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.selection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.separated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.signed_window": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.smear_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.smear_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.smear_regular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.source_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.source_local": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.splice_average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.splice_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.splice_good": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.split_filtration": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.stencil_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.supply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.telescope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.tiny_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.too_short": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.twice_bad": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.twice_project": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.twist_letter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.twist_mon": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.unit_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.weight_abs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.weight_four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.window": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.within_ceiling": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "OrderedIndex.word_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

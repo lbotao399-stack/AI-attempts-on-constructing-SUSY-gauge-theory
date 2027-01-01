@@ -1,0 +1,11 @@
+ActualOrdinaryA0RegularAliasAnalytic432.lean:67:38: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵a̵c̵t̵u̵a̵l̵R̵e̵g̵u̵l̵a̵r̵A̵0̵A̵l̵i̵a̵s̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵i̵f̵_̵t̵r̵u̵e̵,̵a̵c̵t̵u̵a̵l̵A̵0̵P̵r̵i̵n̵c̵i̵p̵a̵l̵S̵y̵m̵b̵o̵l̵,̵i̵f̵_̵p̵o̵s̵ ̵h̵i̵j̵,̵P̵i̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵m̵u̵l̵_̵d̵i̵v̵_̵a̵s̵s̵o̵c̵,̵O̵]̵[̲a̲c̲t̲u̲a̲l̲R̲e̲g̲u̲l̲a̲r̲A̲0̲A̲l̲i̲a̲s̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲,̲ ̲a̲c̲t̲u̲a̲l̲A̲0̲P̲r̲i̲n̲c̲i̲p̲a̲l̲S̲y̲m̲b̲o̲l̲,̲ ̲i̲f̲_̲p̲o̲s̲ ̲h̲i̲j̲,̲ ̲P̲i̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲u̲l̲_̲d̲i̲v̲_̲a̲s̲s̲o̲c̲,̲ ̲O̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualRegularA0AliasAnalyticAt432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

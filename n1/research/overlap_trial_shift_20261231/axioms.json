@@ -1,0 +1,575 @@
+{
+  "TrialShift.Sample.compare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sample.identify": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sparse.bounded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sparse.chart_real": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sparse.conflict": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sparse.e_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sparse.eventually_same": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sparse.exclusive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sparse.from_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sparse.hol": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sparse.inside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sparse.keep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sparse.keep_narrow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sparse.keep_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sparse.lattice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sparse.maps": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sparse.point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sparse.separation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sparse.transfer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sparse.twist": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sparse.za": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Sparse.zp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Test.at_top": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Test.centered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Test.correction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Test.error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Test.paid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Test.reads": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Test.separation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Test.shift_range": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.Test.solved_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.accumulated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.along": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.before": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.bracket": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.centered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.centers_diff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.centers_fit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.choose": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.closed_inside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.compare_walks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.couplingShift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.diff_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.early_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.endpoints": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.existence_of_massless_averaged_narrow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.existence_of_massless_narrow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.existence_of_open_averaged_narrow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.existence_of_open_narrow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.final_of_massless_averaged_narrow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.final_of_massless_narrow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.final_of_open_averaged_narrow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.final_of_open_narrow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.first_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.five": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.iterate_inside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.iterate_push": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.lane_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.lane_same": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.last_diff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.late_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.late_choice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.late_of_samples": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.late_probe": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.late_stationary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.level_delta": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.level_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.live_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.live_shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.live_size": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.live_volume": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.move_coarse": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.move_fine": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.move_point": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.move_top": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.native_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.native_matches": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.numerical_room": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.of_five": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.of_full": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.of_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.of_readings": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.on_window": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.one_link": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.one_walk": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.own_prediction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.paired": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.passes_strip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.point_strip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.predict": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.predict_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.prefix_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.profile_move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.push_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.ready": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.residual_diff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.residual_rate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.room": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.room'": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.short_box": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.sign_strip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.signed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.sites": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.stationary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.subset_strip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.suffix_end": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.tolerance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.top_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.translated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.translated_period": [],
+  "TrialShift.uniform": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.usable_tail": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.walk_budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TrialShift.weak": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

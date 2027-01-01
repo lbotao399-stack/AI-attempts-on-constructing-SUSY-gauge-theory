@@ -1,0 +1,44 @@
+ActualHistoryAliasSeam432.lean:26:47: warning: This simp argument is unused:
+  Fin.val_ofNat
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵o̵r̵y̵A̵l̵i̵a̵s̵S̵h̵i̵f̵t̵4̵3̵2̵,̵F̵i̵n̵.̵v̵a̵l̵_̵a̵d̵d̵,̵F̵i̵n̵.̵v̵a̵l̵_̵o̵f̵N̵a̵t̵,̵N̵a̵t̵.̵a̵d̵d̵_̵m̵o̵d̵_̵m̵o̵d̵,̵[̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲o̲r̲y̲A̲l̲i̲a̲s̲S̲h̲i̲f̲t̲4̲3̲2̲,̲ ̲F̲i̲n̲.̲v̲a̲l̲_̲a̲d̲d̲,̲ ̲N̲a̲t̲.̲a̲d̲d̲_̲m̲o̲d̲_̲m̲o̲d̲,̲ Nat.mod_eq_of_lt hL]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryAliasSeam432.lean:26:61: warning: This simp argument is unused:
+  Nat.add_mod_mod
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵o̵r̵y̵A̵l̵i̵a̵s̵S̵h̵i̵f̵t̵4̵3̵2̵,̵F̵i̵n̵.̵v̵a̵l̵_̵a̵d̵d̵,̵F̵i̵n̵.̵v̵a̵l̵_̵o̵f̵N̵a̵t̵,̵N̵a̵t̵.̵a̵d̵d̵_̵m̵o̵d̵_̵m̵o̵d̵,̵[̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲o̲r̲y̲A̲l̲i̲a̲s̲S̲h̲i̲f̲t̲4̲3̲2̲,̲ ̲F̲i̲n̲.̲v̲a̲l̲_̲a̲d̲d̲,̲ ̲F̲i̲n̲.̲v̲a̲l̲_̲o̲f̲N̲a̲t̲,̲ Nat.mod_eq_of_lt hL]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryAliasSeam432.lean:45:8: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵s̵t̵A̵l̵i̵a̵s̵M̵o̵m̵e̵n̵t̵u̵m̵,̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵o̵r̵y̵M̵o̵m̵e̵n̵t̵u̵m̵T̵r̵a̵n̵s̵l̵a̵t̵e̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵o̵r̵y̵A̵l̵i̵a̵s̵W̵r̵a̵p̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵z̵,̵h̵w̵]̵[̲h̲i̲s̲t̲A̲l̲i̲a̲s̲M̲o̲m̲e̲n̲t̲u̲m̲,̲ ̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲o̲r̲y̲M̲o̲m̲e̲n̲t̲u̲m̲T̲r̲a̲n̲s̲l̲a̲t̲e̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲o̲r̲y̲A̲l̲i̲a̲s̲W̲r̲a̲p̲4̲3̲2̲,̲ ̲h̲z̲,̲ ̲h̲w̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryAliasSeam432.lean:52:8: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵s̵t̵A̵l̵i̵a̵s̵M̵o̵m̵e̵n̵t̵u̵m̵,̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵o̵r̵y̵M̵o̵m̵e̵n̵t̵u̵m̵T̵r̵a̵n̵s̵l̵a̵t̵e̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵o̵r̵y̵A̵l̵i̵a̵s̵W̵r̵a̵p̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵v̵,̵h̵w̵]̵[̲h̲i̲s̲t̲A̲l̲i̲a̲s̲M̲o̲m̲e̲n̲t̲u̲m̲,̲ ̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲o̲r̲y̲M̲o̲m̲e̲n̲t̲u̲m̲T̲r̲a̲n̲s̲l̲a̲t̲e̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲o̲r̲y̲A̲l̲i̲a̲s̲W̲r̲a̲p̲4̲3̲2̲,̲ ̲h̲v̲,̲ ̲h̲w̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryAliasSeam432.lean:56:32: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [histAliasMomentum, ̲actualHistoryMomentumTranslate432, ̲actualHistoryAliasShift432,
+       ̵ ̵actualHistoryAliasWrap432,P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵ ̲hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualHistoryAliasMomentumSeam432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOrdinaryPoleCovarianceSeam432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

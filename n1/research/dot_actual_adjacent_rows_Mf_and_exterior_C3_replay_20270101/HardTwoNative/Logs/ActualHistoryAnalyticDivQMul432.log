@@ -1,0 +1,17 @@
+ActualHistoryAnalyticDivQMul432.lean:38:111: warning: This simp argument is unused:
+  Pi.mul_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵,̵h̵i̵s̵t̵E̵x̵t̵e̵r̵i̵o̵r̵C̵o̵o̵r̵d̵i̵n̵a̵t̵e̵M̵u̵l̵4̵3̵2̵,̵h̵i̵s̵t̵E̵x̵t̵e̵r̵i̵o̵r̵C̵o̵o̵r̵d̵i̵n̵a̵t̵e̵4̵3̵2̵,̵a̵,̵h̵p̵0̵,̵P̵i̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵]̵[̲F̲,̲ ̲h̲i̲s̲t̲E̲x̲t̲e̲r̲i̲o̲r̲C̲o̲o̲r̲d̲i̲n̲a̲t̲e̲M̲u̲l̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲h̲i̲s̲t̲E̲x̲t̲e̲r̲i̲o̲r̲C̲o̲o̲r̲d̲i̲n̲a̲t̲e̲4̲3̲2̲,̲ ̲a̲,̲ ̲h̲p̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryAnalyticDivQMul432.lean:57:122: warning: This simp argument is unused:
+  Pi.mul_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵,̵h̵i̵s̵t̵E̵x̵t̵e̵r̵i̵o̵r̵C̵o̵o̵r̵d̵i̵n̵a̵t̵e̵M̵u̵l̵4̵3̵2̵,̵h̵i̵s̵t̵E̵x̵t̵e̵r̵i̵o̵r̵C̵o̵o̵r̵d̵i̵n̵a̵t̵e̵4̵3̵2̵,̵a̵,̵P̵i̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵]̵[̲F̲,̲ ̲h̲i̲s̲t̲E̲x̲t̲e̲r̲i̲o̲r̲C̲o̲o̲r̲d̲i̲n̲a̲t̲e̲M̲u̲l̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲h̲i̲s̲t̲E̲x̲t̲e̲r̲i̲o̲r̲C̲o̲o̲r̲d̲i̲n̲a̲t̲e̲4̲3̲2̲,̲ ̲a̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualHistAnalyticDivQMul432' depends on axioms: [propext, Classical.choice, Quot.sound]

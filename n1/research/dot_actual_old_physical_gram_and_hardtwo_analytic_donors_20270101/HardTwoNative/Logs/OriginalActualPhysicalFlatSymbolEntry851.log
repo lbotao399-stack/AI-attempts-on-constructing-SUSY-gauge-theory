@@ -1,0 +1,13 @@
+'XuGap.ActualPhysicalFlatSymbolEntry851.boundedLiftVector_injective' depends on axioms: [propext, Quot.sound]
+'XuGap.ActualPhysicalFlatSymbolEntry851.gaugeTransportEntryActualReads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualPhysicalFlatSymbolEntry851.actualGaugeReverseEnd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualPhysicalFlatSymbolEntry851.actualGaugeReverseTransport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualPhysicalFlatSymbolEntry851.actualPrescribedGaugePathReverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

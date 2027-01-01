@@ -1,0 +1,322 @@
+{
+  "PeriodicTests.ZeroRest.on_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.assemble": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.baire_complete": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.budget_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.budget_empty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.budget_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.budget_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.budget_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.center_box": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.closure_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.converges_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.corr_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.countable_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.divide": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.existence_of_massless_averaged_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.existence_of_massless_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.existence_of_open_averaged_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.existence_of_open_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.expand": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.expand_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.field_eq_of_jets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.final_of_massless_averaged_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.final_of_massless_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.final_of_open_averaged_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.final_of_open_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.finite_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.generator_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.inner_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.inner_closure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.jets_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.limits_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.local_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.loss_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.loss_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.magnetic_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.normalize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.on_box": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.on_programme": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.outer_box": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.periodic_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.pointwise_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.pointwise_of_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.pointwise_of_estimate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.pointwise_of_generators": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.pointwise_of_upper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.positive_Z": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.positive_readings": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.positive_suffices": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.reading_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.real_part": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.realize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.reconstruct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.scale_tail": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.section_on_image": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.separated_windows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.shift_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.span_labels": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.split_surjection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.thick": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.three_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.three_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.translate_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.two_orders": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "PeriodicTests.upper_of_pointwise": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

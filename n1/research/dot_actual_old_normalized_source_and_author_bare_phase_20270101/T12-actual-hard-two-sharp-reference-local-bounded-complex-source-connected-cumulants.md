@@ -1,0 +1,17 @@
+# Actual fixed-V sharp/reference local bounded complex source disk and connected finite local cumulants
+
+This is a narrow COMPLEX local-source consequence of the exact same real normalized sharp conditional/reference comparison, not a complex temperature/background or extensive source disk. It does not continue the sharp face indicators in V.
+
+Fix an actual strict weak retained V and same positive hidden conditional ν and strongly convex reference μ. Let F_1,...,F_m be prescribed bounded genuine smooth functions of a fixed true hidden read union S (e.g. real or complex matrix entries of fixed physical ordered raw paths in the parity-tree chart, or their exact original hidden Haar averages). Their ambient normalized real x first/second derivative sup norms are bounded by the actual finite physical read coefficients; suppose |F_j|≤M_j globally on the real reference. For a bounded physical probe modified outside the true sharp containing cube, use that exact comparison modification and state it; there is no unbounded exponential polynomial assumption.
+
+For complex local source vector z use the two honest finite-dimensional generating functions on the SAME laws,
+  Z_ν(z)=E_ν exp(Σ_j z_j F_j), Z_μ(z)=E_μ exp(Σ_j z_j F_j).
+Since the exponent is bounded, they are entire in the finite z variables by dominated differentiation on compact z sets; their normalization at z=0 is exactly one. On the genuine local complex disk/polyball Σ |z_j| M_j≤c0 with e^{c0}−1<1/4, both |Z−1|≤1/4, hence both have the common log branch with log at zero 0, no global extensive partition zero-free assumption. The real normalized probe comparison may be applied to the real and imaginary parts of exp(Σ z_j F_j) as smooth functions of the same normalized real x. Its first derivative bound is ≤e^{c0} Σ |z_j| ||∇F_j||∞ and its Hessian bound is ≤e^{c0}(Σ |z_j| ||D²F_j||∞+(Σ |z_j| ||∇F_j||∞)^2), using the actual finite ordered product/read support. Consequently
+  |Z_ν(z)−Z_μ(z)|≤C_S(z) exp(−cβ t²)
+on that fixed local disk (absorb the earlier polynomial delayed S). The logarithmic difference satisfies the same bound, because the entire segment between the two values remains in the radius-1/4 circle about 1 and the log derivative is bounded there. This is an exact relative source comparison, no expansion of e^{extensive error}.
+
+Choose any smaller polydisk with radii ρ_j>0 inside Σρ_j M_j<c0; now fixed finite multivariate Cauchy estimates give
+  |∂_z^J[log Z_ν−log Z_μ](0)|≤J! ∏ρ_j^{−J_j} C_S exp(−cβt²).
+These are precisely the differences of the actual connected conditional cumulants of the finite fixed local probes, including repeated ordered derivative labels. They are not inferred from a pointwise covariance of separate sharp-selected laws. For a finite fixed raw source polynomial without bounded exponential growth one instead uses the earlier fixed-degree moment comparison coefficientwise; no entire function of arbitrary growing bosonic polynomial is asserted.
+
+The same argument applies after the exact author retained source rebind on the weak chart to coefficientwise local gauge-source probes under the SAME retained a_g and Z_A, with the original marked source absolute integral factor explicitly retained. It does not give a uniform disk for an arbitrary extensive sum of sources, complex β, varied gauge background/sharp indicator, unbounded interacting CAR rank, full selected original RG chronology or old-law equivalence. Native replay/score separate.

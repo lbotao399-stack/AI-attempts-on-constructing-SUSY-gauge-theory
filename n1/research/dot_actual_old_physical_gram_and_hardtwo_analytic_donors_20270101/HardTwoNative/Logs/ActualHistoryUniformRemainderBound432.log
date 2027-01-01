@@ -1,0 +1,36 @@
+ActualHistoryUniformRemainderBound432.lean:77:15: warning: This simp argument is unused:
+  actualHistEmptyCumulative432
+
+Hint: Omit it from the simp argument list.
+  simp only [̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵E̵m̵p̵t̵y̵C̵u̵m̵u̵l̵a̵t̵i̵v̵e̵4̵3̵2̵,̵N̵a̵t̵.̵c̵a̵s̵t̵_̵o̵n̵e̵,̵o̵n̵e̵_̵p̵o̵w̵,̵d̵i̵v̵_̵o̵n̵e̵]̵[̲N̲a̲t̲.̲c̲a̲s̲t̲_̲o̲n̲e̲,̲ ̲o̲n̲e̲_̲p̲o̲w̲,̲ ̲d̲i̲v̲_̲o̲n̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryUniformRemainderBound432.lean:77:44: warning: This simp argument is unused:
+  Nat.cast_one
+
+Hint: Omit it from the simp argument list.
+  simp only [̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵E̵m̵p̵t̵y̵C̵u̵m̵u̵l̵a̵t̵i̵v̵e̵4̵3̵2̵,̵N̵a̵t̵.̵c̵a̵s̵t̵_̵o̵n̵e̵,̵o̵n̵e̵_̵p̵o̵w̵,̵d̵i̵v̵_̵o̵n̵e̵]̵[̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲E̲m̲p̲t̲y̲C̲u̲m̲u̲l̲a̲t̲i̲v̲e̲4̲3̲2̲,̲ ̲o̲n̲e̲_̲p̲o̲w̲,̲ ̲d̲i̲v̲_̲o̲n̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryUniformRemainderBound432.lean:77:57: warning: This simp argument is unused:
+  one_pow
+
+Hint: Omit it from the simp argument list.
+  simp only [actualHistEmptyCumulative432, ̲Nat.cast_one,o̵n̵e̵_̵p̵o̵w̵,̵ ̲div_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryUniformRemainderBound432.lean:77:65: warning: This simp argument is unused:
+  div_one
+
+Hint: Omit it from the simp argument list.
+  simp only [actualHistEmptyCumulative432, ̲Nat.cast_one, ̲one_pow,̵d̵i̵v̵_̵o̵n̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryUniformRemainderBound432.lean:99:35: warning: Variable name `hK` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.HardTwo.actualDiagonalHistoryUniformRemainderBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

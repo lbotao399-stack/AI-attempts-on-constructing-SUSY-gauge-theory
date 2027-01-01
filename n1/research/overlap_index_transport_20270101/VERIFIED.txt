@@ -1,0 +1,59 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 41 TrialShift source and object pairs
+PASS 32 VacuumShare source and object pairs
+PASS 36 PressureRatio source and object pairs
+PASS 45 SparseRunning source and object pairs
+PASS 42 ChargedWave source and object pairs
+PASS 25 MassScalar source and object pairs
+PASS 23 TraceSpin source and object pairs
+PASS 32 AxialCurrent source and object pairs
+PASS 42 ChiralAlignment source and object pairs
+PASS 55 FrameRotations source and object pairs
+PASS 17 LatticeSymm source and object pairs
+PASS 133 original fit and local reset modules
+PASS 55 LatticeCharacter source and object pairs
+PASS 465 finite sources and objects
+PASS 52 OrderedIndex source and object pairs
+checked IndexTransport.Sign 3
+checked IndexTransport.Ranks 3
+checked IndexTransport.Axial 3
+checked IndexTransport.Diagonal 2
+checked IndexTransport.Frames 4
+checked IndexTransport.Integral 3
+checked IndexTransport.Boundary 4
+checked IndexTransport.Transport 3
+checked IndexTransport.Phases 4
+checked IndexTransport.Rotate 3
+checked IndexTransport.Commutator 3
+checked IndexTransport.Angles 4
+checked IndexTransport.Holonomy 4
+checked IndexTransport.Spin 5
+checked IndexTransport.Identity 5
+checked IndexTransport.Support 4
+PASS 57 individual and joint reports
+PASS retained projections and programmes. Same theories, selections and names.
+leaves massless: 24 -> 24, one signed-test substitution
+leaves programme: 25 -> 25, one signed-test substitution
+PASS same selectors and ordered zero-mass fields in the charge-two test
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+rank dependency check passed, 29862 constants
+holonomy dependency check passed, 34708 constants
+gap dependency check passed, 34106 constants
+original dependency check passed, 34860 constants
+support dependency check passed, 34884 constants
+charge dependency check passed, 43269 constants
+kernel input 57 roots, 43303 constants
+kernel accepted 57 roots, axioms #[propext, Classical.choice, Quot.sound]
+PASS 16 modules with identical sources, objects and reports

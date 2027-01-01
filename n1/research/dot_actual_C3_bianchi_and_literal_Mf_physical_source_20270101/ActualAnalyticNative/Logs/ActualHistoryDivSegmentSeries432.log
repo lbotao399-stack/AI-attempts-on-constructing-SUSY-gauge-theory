@@ -1,0 +1,15 @@
+ActualHistoryDivSegmentSeries432.lean:28:35: warning: This simp argument is unused:
+  Function.update_of_ne h
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵S̵e̵g̵m̵e̵n̵t̵C̵L̵M̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵C̵o̵o̵r̵d̵i̵n̵a̵t̵e̵S̵i̵n̵g̵l̵e̵4̵3̵2̵,̵h̵i̵s̵t̵M̵o̵m̵e̵n̵t̵u̵m̵L̵i̵n̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵P̵i̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵h̵,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵u̵p̵d̵a̵t̵e̵_̵o̵f̵_̵n̵e̵[̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲S̲e̲g̲m̲e̲n̲t̲C̲L̲M̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲C̲o̲o̲r̲d̲i̲n̲a̲t̲e̲S̲i̲n̲g̲l̲e̲4̲3̲2̲,̲ ̲h̲i̲s̲t̲M̲o̲m̲e̲n̲t̲u̲m̲L̲i̲n̲e̲,̲ ̲P̲i̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲P̲i̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualHistSegmentSeriesNorm432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualHistSegmentSeriesApply432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,7 @@
+ActualOldNativeFineModeIndexEquiv432.lean:8:47: warning: Variable name `hL` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeFineModeIndexEquiv432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeFineModeIndex432' depends on axioms: [propext, Quot.sound]

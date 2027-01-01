@@ -1,0 +1,10 @@
+ActualOldAdjColorInverseVectorCore432.lean:27:53: warning: This simp argument is unused:
+  mul_ite
+
+Hint: Omit it from the simp argument list.
+  simp [actualOldAdjColorInverseCompose432,̵m̵u̵l̵_̵i̵t̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldAdjColorInverseVector432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

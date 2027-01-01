@@ -1,0 +1,19 @@
+restore-native/step05-lane/imports/Step05ActualRawTopSignedSquareDecode432.lean:43:51: warning: This simp argument is unused:
+  retreat_advance
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵a̵w̵T̵o̵p̵A̵x̵i̵a̵l̵S̵w̵a̵p̵G̵r̵o̵u̵p̵4̵3̵2̵,̵r̵a̵w̵T̵o̵p̵S̵q̵u̵a̵r̵e̵D̵e̵c̵o̵d̵e̵G̵r̵o̵u̵p̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵r̵a̵w̵T̵o̵p̵S̵i̵g̵n̵e̵d̵S̵q̵u̵a̵r̵e̵R̵e̵b̵a̵s̵e̵4̵3̵2̵,̵r̵a̵w̵T̵o̵p̵S̵i̵g̵n̵e̵d̵P̵o̵s̵i̵t̵i̵v̵e̵4̵3̵2̵,̵r̵a̵w̵T̵o̵p̵S̵i̵g̵n̵e̵d̵A̵x̵i̵s̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵B̵o̵o̵l̵.̵t̵r̵u̵e̵_̵e̵q̵_̵f̵a̵l̵s̵e̵,̵B̵o̵o̵l̵.̵f̵a̵l̵s̵e̵_̵e̵q̵_̵t̵r̵u̵e̵,̵i̵f̵_̵t̵r̵u̵e̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵L̵i̵s̵t̵.̵n̵i̵l̵_̵a̵p̵p̵e̵n̵d̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵n̵i̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵L̵i̵s̵t̵.̵c̵o̵n̵s̵_̵a̵p̵p̵e̵n̵d̵,̵s̵i̵g̵n̵e̵d̵T̵r̵a̵n̵s̵p̵o̵r̵t̵_̵a̵p̵p̵e̵n̵d̵,̵ ̵e̵n̵d̵S̵i̵g̵n̵e̵d̵_̵a̵p̵p̵e̵n̵d̵,̵e̵n̵d̵S̵i̵g̵n̵e̵d̵,̵ ̵s̵i̵g̵n̵e̵d̵T̵r̵a̵n̵s̵p̵o̵r̵t̵,̵s̵t̵e̵p̵E̵n̵d̵,̵s̵t̵e̵p̵U̵n̵i̵t̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵r̵a̵w̵T̵o̵p̵P̵o̵s̵i̵t̵i̵v̵e̵S̵q̵u̵a̵r̵e̵G̵r̵o̵u̵p̵4̵3̵2̵,̵a̵d̵v̵a̵n̵c̵e̵_̵r̵e̵t̵r̵e̵a̵t̵,̵r̵e̵t̵r̵e̵a̵t̵_̵a̵d̵v̵a̵n̵c̵e̵,̵a̵d̵v̵a̵n̵c̵e̵_̵r̵e̵t̵r̵e̵a̵t̵_̵c̵o̵m̵m̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵r̵e̵t̵r̵e̵a̵t̵_̵c̵o̵m̵m̵,̵m̵u̵l̵_̵o̵n̵e̵]̵[̲r̲a̲w̲T̲o̲p̲A̲x̲i̲a̲l̲S̲w̲a̲p̲G̲r̲o̲u̲p̲4̲3̲2̲,̲ ̲r̲a̲w̲T̲o̲p̲S̲q̲u̲a̲r̲e̲D̲e̲c̲o̲d̲e̲G̲r̲o̲u̲p̲4̲3̲2̲,̲ ̲r̲a̲w̲T̲o̲p̲S̲i̲g̲n̲e̲d̲S̲q̲u̲a̲r̲e̲R̲e̲b̲a̲s̲e̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲r̲a̲w̲T̲o̲p̲S̲i̲g̲n̲e̲d̲P̲o̲s̲i̲t̲i̲v̲e̲4̲3̲2̲,̲ ̲r̲a̲w̲T̲o̲p̲S̲i̲g̲n̲e̲d̲A̲x̲i̲s̲4̲3̲2̲,̲ ̲B̲o̲o̲l̲.̲t̲r̲u̲e̲_̲e̲q̲_̲f̲a̲l̲s̲e̲,̲ ̲B̲o̲o̲l̲.̲f̲a̲l̲s̲e̲_̲e̲q̲_̲t̲r̲u̲e̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲,̲ ̲L̲i̲s̲t̲.̲n̲i̲l̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲L̲i̲s̲t̲.̲a̲p̲p̲e̲n̲d̲_̲n̲i̲l̲,̲ ̲L̲i̲s̲t̲.̲c̲o̲n̲s̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲s̲i̲g̲n̲e̲d̲T̲r̲a̲n̲s̲p̲o̲r̲t̲_̲a̲p̲p̲e̲n̲d̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲e̲n̲d̲S̲i̲g̲n̲e̲d̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲e̲n̲d̲S̲i̲g̲n̲e̲d̲,̲ ̲s̲i̲g̲n̲e̲d̲T̲r̲a̲n̲s̲p̲o̲r̲t̲,̲ ̲s̲t̲e̲p̲E̲n̲d̲,̲ ̲s̲t̲e̲p̲U̲n̲i̲t̲,̲ ̲r̲a̲w̲T̲o̲p̲P̲o̲s̲i̲t̲i̲v̲e̲S̲q̲u̲a̲r̲e̲G̲r̲o̲u̲p̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲a̲d̲v̲a̲n̲c̲e̲_̲r̲e̲t̲r̲e̲a̲t̲,̲ ̲a̲d̲v̲a̲n̲c̲e̲_̲r̲e̲t̲r̲e̲a̲t̲_̲c̲o̲m̲m̲,̲ ̲r̲e̲t̲r̲e̲a̲t̲_̲c̲o̲m̲m̲,̲ ̲m̲u̲l̲_̲o̲n̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopSignedSquareDecodeExact432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

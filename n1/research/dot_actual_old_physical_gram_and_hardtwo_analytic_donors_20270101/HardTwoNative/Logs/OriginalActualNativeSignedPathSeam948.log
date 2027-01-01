@@ -1,0 +1,3 @@
+'XuGap.ActualNativeSignedPathSeam948.spinSeam_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSignedPathSeam948.signedSeam_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativeSignedPathSeam948.signedPathSeam_stokes' depends on axioms: [propext, Classical.choice, Quot.sound]

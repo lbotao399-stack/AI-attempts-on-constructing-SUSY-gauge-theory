@@ -1,0 +1,5 @@
+'Step17Source.Occupied.HardTwo.actualHistC3ProjectionSum432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualHistC3ComplementPartEigen432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualHistC3Orthogonal432' depends on axioms: [propext, Classical.choice, Quot.sound]

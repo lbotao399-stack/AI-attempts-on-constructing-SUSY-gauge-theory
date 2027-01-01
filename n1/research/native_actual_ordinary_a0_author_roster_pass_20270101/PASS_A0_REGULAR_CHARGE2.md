@@ -1,0 +1,3 @@
+# Additional strict A0 regular and charge-two leaves
+
+Lean 4.32 `--trust=0`. Actual A0 regular meromorphic source byte-identical to original SHA256 8363d64f7a30f7928b302bcd8a99821d81142a9940adeecbe147a04a53d8e2c1, object 2f29787c56150f380371914f742c6cc359f86c528cd20a3ae40d91b1641eae6b. Charge-two anti-linear commutant original SHA256 ac60dcea962879806fdf685c06967607348f7e99412790dfc235cfbe5782d0a8; import/binder notation and proof-only finite injectivity and redundant tactic fixes, object f2c51f096753f976f462399f0771d61c113a38f0e3083eec6cd247e1dd6dec5b. Four printed charge roots and one A0 root depend only on standard three axioms. Neither proves full selected physical reading covariance or a target gate. No score.

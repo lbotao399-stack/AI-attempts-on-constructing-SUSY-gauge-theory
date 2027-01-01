@@ -1,0 +1,68 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 41 TrialShift source and object pairs
+PASS 32 VacuumShare source and object pairs
+PASS 36 PressureRatio source and object pairs
+PASS 45 SparseRunning source and object pairs
+PASS 42 ChargedWave source and object pairs
+PASS 25 MassScalar source and object pairs
+PASS 23 TraceSpin source and object pairs
+PASS 32 AxialCurrent source and object pairs
+PASS 42 ChiralAlignment source and object pairs
+PASS 55 FrameRotations source and object pairs
+PASS 17 LatticeSymm source and object pairs
+PASS 133 original fit and local reset modules
+PASS 55 LatticeCharacter source and object pairs
+PASS 465 finite sources and objects
+PASS 52 OrderedIndex source and object pairs
+PASS 16 IndexTransport source and object pairs
+PASS 19 WilsonCompare source and object pairs
+PASS 19 SplitIndex source and object pairs
+PASS 11 AffineLinks source and object pairs
+PASS 15 IndexFour source and object pairs
+checked LatticeLinks.Plaquette 6
+checked LatticeLinks.Permutation 5
+checked LatticeLinks.Allowance 7
+checked LatticeLinks.Links 7
+checked LatticeLinks.Sorting 2
+checked LatticeLinks.Split 3
+checked LatticeLinks.Longitudinal 1
+checked LatticeLinks.Faces 2
+checked LatticeLinks.Induction 5
+checked LatticeLinks.Rounds 8
+checked LatticeLinks.Refinement 3
+checked LatticeLinks.Commutators 4
+checked LatticeLinks.Transverse 3
+checked LatticeLinks.Tower 3
+checked LatticeLinks.Support 3
+checked LatticeLinks.Density 7
+checked LatticeLinks.Trace 5
+checked LatticeLinks.Words 6
+checked LatticeLinks.Supply 1
+PASS 81 individual and joint reports
+The initial Scope test had a noncomputable tower example. After marking it noncomputable, resumed at Scope with all 81 reports rechecked.
+PASS retained projections and programmes. Same theories, selections and names.
+leaves massless: 24 -> 24, one signed-test substitution
+leaves programme: 25 -> 25, one signed-test substitution
+PASS same selectors and ordered zero-mass fields in the charge-two test
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+all levels dependency check passed, 25759 constants
+transport dependency check passed, 44991 constants
+integer dependency check passed, 45843 constants
+trace dependency check passed, 45869 constants
+original units dependency check passed, 50279 constants
+ordered dependency check passed, 51228 constants
+kernel input 81 roots, 51271 constants
+kernel accepted 81 roots, axioms #[propext, Classical.choice, Quot.sound]
+PASS 19 modules with identical sources, objects and reports

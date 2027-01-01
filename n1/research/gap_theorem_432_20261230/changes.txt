@@ -1,0 +1,121 @@
+CHANGED D4Bridge.Rescale two 
+   old private def two : Momentum ≃L[ℝ] Momentum where toFun x := (2:ℝ) • x invFun x := (2:ℝ)⁻¹ • x left_inv x := inv_smul_smul₀ (by norm_num : (2:ℝ) ≠ 0) x right_inv x := smul_inv_smul₀ (by norm_num : (2:ℝ) ≠ 0) x map_add' := smul_add _ map_smul' c x := smul_comm _ c x continuous_toFun := continuous_const.smul continuous_id continuous_invFun := continuous_const.smul continuous_id 
+   new private def two : Momentum ≃L[ℝ] Momentum where toFun x := (2:ℝ) • x invFun x := (2:ℝ)⁻¹ • x left_inv x := inv_smul_smul₀ (by norm_num : (2:ℝ) ≠ 0) x right_inv x := smul_inv_smul₀ (by norm_num : (2:ℝ) ≠ 0) x map_add' := smul_add _ map_smul' c x := smul_comm _ c x continuous_toFun := continuous_id.const_smul (2:ℝ) continuous_invFun := continuous_id.const_smul (2:ℝ)⁻¹
+CHANGED XuGap.ActualFiniteBandUltralimitMaps completionCLM 
+   old def completionCLM (F : ActualUltraPreHilbert U S e he →L[ℂ] ActualUltraPreHilbert U S e he) : Hilbert U S e he →L[ℂ] Hilbert U S e he where toLinearMap := { toFun := UniformSpace.Completion.map F map_add' x y := by induction x,y using UniformSpace.Completion.induction_on₂ with | hp => exact isClosed_eq (UniformSpace.Completion.continuous_map.comp (continuous_fst.add continuous_snd)) ((UniformSpace.Completion.continuous_map.comp continuous_fst).add (UniformSpace.Completion.continuous_map.comp continuous_snd)) | ih x y => rw [← UniformSpace.Completion.coe_add, UniformSpace.Completion.map_coe F.uniformContinuous, UniformSpace.Completion.map_coe F.uniformContinuous, UniformSpace.Completion.map_c 
+   new def completionCLM (F : ActualUltraPreHilbert U S e he →L[ℂ] ActualUltraPreHilbert U S e he) : Hilbert U S e he →L[ℂ] Hilbert U S e he where toLinearMap := { toFun := UniformSpace.Completion.map F map_add' x y := by induction x,y using UniformSpace.Completion.induction_on₂ with | hp => exact isClosed_eq (UniformSpace.Completion.continuous_map.comp (continuous_fst.add continuous_snd)) (Continuous.add (M := Hilbert U S e he) (UniformSpace.Completion.continuous_map.comp continuous_fst) (UniformSpace.Completion.continuous_map.comp continuous_snd)) | ih x y => rw [← UniformSpace.Completion.coe_add, UniformSpace.Completion.map_coe F.uniformContinuous, UniformSpace.Completion.map_coe F.uniformContin
+CHANGED XuGap.ActualFiniteBandUltralimitRiesz actualLimitMeasure 
+   old def actualLimitMeasure (x : Hilbert U S e he) : Measure FourMomentum := RealRMK.rieszMeasure (scalarFunctional_nonneg U S e he x) 
+   new def actualLimitMeasure (x : Hilbert U S e he) : Measure FourMomentum := RealRMK.rieszMeasure (PositiveLinearMap.mk₀ (scalarFunctional U S e he x) (scalarFunctional_nonneg U S e he x))
+GONE XuGap.DisplacementKey variable [CompleteSpace H] {χ : CompactTransfer} {v : Moment
+new XuGap.DisplacementKey variable {χ : CompactTransfer} {v : Momentum} {R : ℝ} {w : ℂ
+CHANGED D4Bridge.FifthTest dilator 
+   old private def dilator {E : ℝ} (hE : 0 < E) : Momentum ≃L[ℝ] Momentum where toFun x := E • x invFun x := E⁻¹ • x left_inv x := inv_smul_smul₀ hE.ne' x right_inv x := smul_inv_smul₀ hE.ne' x map_add' := smul_add _ map_smul' c x := smul_comm _ c x continuous_toFun := continuous_const.smul continuous_id continuous_invFun := continuous_const.smul continuous_id 
+   new private def dilator {E : ℝ} (hE : 0 < E) : Momentum ≃L[ℝ] Momentum where toFun x := E • x invFun x := E⁻¹ • x left_inv x := inv_smul_smul₀ hE.ne' x right_inv x := smul_inv_smul₀ hE.ne' x map_add' := smul_add _ map_smul' c x := smul_comm _ c x continuous_toFun := continuous_id.const_smul E continuous_invFun := continuous_id.const_smul E⁻¹
+CHANGED XuGap.ActualMovingCoreConstant actualShellShift_rescale 
+   old theorem actualShellShift_rescale {r τ : ℝ} (_hr : 0< r) (hτ : 0<τ) (y : Momentum) : r • shellShift τ y=shellShift (τ/r) y 
+   new theorem actualShellShift_rescale {r τ : ℝ} (_hr : 0<r) (hτ : 0<τ) (y : Momentum) : r • shellShift τ y=shellShift (τ/r) y
+CHANGED XuGap.ActualMovingCoreConstant actualExcludesConstant_scale 
+   old theorem actualExcludesConstant_scale {r : ℝ} (hr : 0< r) {f : Momentum→ℂ} (h : ExcludesConstant f) : ExcludesConstant (fun x=>f (r • x)) 
+   new theorem actualExcludesConstant_scale {r : ℝ} (hr : 0<r) {f : Momentum→ℂ} (h : ExcludesConstant f) : ExcludesConstant (fun x=>f (r • x))
+CHANGED XuGap.ActualMovingCoreConstant actualMovingCore_constant 
+   old include S in theorem actualMovingCore_constant {E r τ : ℝ} (he : 0<E) (hr : 0< r) (hτ : 0<τ) (hY : ∀ v:H,Y v=S.cut E (B (p.core he.le v))) (g : 𝓢(Momentum,ℂ)) (hConst : ∀ (u v : S.resolution.smooth), ExcludesConstant (spaceSmear (inverseKernel g) (fun x=>⟪(u:H),(S.shiftCore x B v:H)⟫_ℂ) (τ/r))) (u v : H) : ExcludesConstant (fun x=>⟪u,shellRead g τ (fun y=>S.moving Y E r (x+y)) v⟫_ℂ) 
+   new include S in theorem actualMovingCore_constant {E r τ : ℝ} (he : 0<E) (hr : 0<r) (hτ : 0<τ) (hY : ∀ v:H,Y v=S.cut E (B (p.core he.le v))) (g : 𝓢(Momentum,ℂ)) (hConst : ∀ (u v : S.resolution.smooth), ExcludesConstant (spaceSmear (inverseKernel g) (fun x=>⟪(u:H),(S.shiftCore x B v:H)⟫_ℂ) (τ/r))) (u v : H) : ExcludesConstant (fun x=>⟪u,shellRead g τ (fun y=>S.moving Y E r (x+y)) v⟫_ℂ)
+CHANGED XuGap.ActualClippedMomentum actualClippedMomentum_bound 
+   old theorem actualClippedMomentum_bound (j:Fin 4) (m:ℕ) (p:FourMomentum): ‖actualClippedMomentum j m p‖≤m 
+   new theorem actualClippedMomentum_bound (j:Fin 4) (m:ℕ) (p:FourMomentum): ‖actualClippedMomentum j m p‖≤ m
+CHANGED XuGap.ActualMeasurementOrbit actualReadingFamily 
+   old def actualReadingFamily (x : Momentum) : ReadingFamily G g r 24 K where read y := actualReadAt T G g hMomentum hEnergy hGrade A (r • (x+spaceVector y)) localWard z _ _ hv := hRemote z _ _ (apart_translates hr x hv) strong z u := (actualVariationCont T G g hMomentum hEnergy hGrade A hSpin z u).comp (continuous_const.smul (continuous_const.add spaceVector.continuous)) 
+   new def actualReadingFamily (x : Momentum) : ReadingFamily G g r 24 K where read y := actualReadAt T G g hMomentum hEnergy hGrade A (r • (x+spaceVector y)) localWard z _ _ hv := hRemote z _ _ (apart_translates hr x hv) strong z u := (actualVariationCont T G g hMomentum hEnergy hGrade A hSpin z u).comp (((continuous_const (y := x)).fun_add spaceVector.continuous).const_smul r)
+CHANGED D4Bridge.MovingRings variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpa 
+   old variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] (S : JointSpectrum H) (e : ℕ → ℝ) (D : ℕ → ℕ → ℕ → H →L[ℂ] H) 
+   new variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+new D4Bridge.MovingRings section
+new D4Bridge.MovingRings variable (S : JointSpectrum H) (e : ℕ → ℝ) (D : ℕ → ℕ → ℕ → 
+new D4Bridge.MovingRings end
+new D4Bridge.MovingRings variable [CompleteSpace H] (S : JointSpectrum H) (e : ℕ → ℝ)
+CHANGED XuGap.SplitIntegral positionEquiv 
+   old def positionEquiv : Momentum ≃ᵐ FourMomentum := (EuclideanSpace.measurableEquiv (Fin 4)).trans ((MeasurableEquiv.piFinSuccAbove (fun _ : Fin 4 => ℝ) 0).trans ((MeasurableEquiv.refl ℝ).prodCongr (EuclideanSpace.measurableEquiv (Fin 3)).symm)) 
+   new def positionEquiv : Momentum ≃ᵐ FourMomentum := (MeasurableEquiv.toLp 2 (Fin 4 → ℝ)).symm.trans ((MeasurableEquiv.piFinSuccAbove (fun _ : Fin 4 => ℝ) 0).trans ((MeasurableEquiv.refl ℝ).prodCongr (MeasurableEquiv.toLp 2 (Fin 3 → ℝ))))
+CHANGED XuGap.PhysicalShell variable {H : Type} [NormedAddCommGroup H] [InnerProductSpac 
+   old variable {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] {P : ℝ → H →L[ℂ] H} {Ω : H} {T : ShellTranslations P Ω} {S : JointSpectrum H} 
+   new variable {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H] {P : ℝ → H →L[ℂ] H} {Ω : H} {T : ShellTranslations P Ω} {S : JointSpectrum H}
+CHANGED XuGap.PhysicalShell ShellTranslations.agrees.outer 
+   old theorem ShellTranslations.agrees.outer (w : T.agrees S) {A : ℝ → H →L[ℂ] H} (h : ∀ e, 0 < e → e ≤ 1/8 → compressed (S.cut e) (A e) = A e) : OuterBands T A 
+   new theorem ShellTranslations.agrees.outer (w : T.agrees S) {A : ℝ → H →L[ℂ] H} (h : ∀ e, 0 < e → e ≤ 1/8 → compressed (S.cut e) (A e) = A e) : (∀ E, 0 < E → E ≤ 1/8 → RegularBand (fun x => T.shift E x (A E)) ∧ ∃ U : TransferBand E (fun x => T.shift E x (A E)), U.shift = T.shift E) ∧ ∀ E, 0 < E → E ≤ 1/8 → T.shift E 0 (A E) = A E
+new XuGap.PhysicalShell variable [CompleteSpace H]
+CHANGED XuGap.SectorInterior variable {H ι L : Type} [NormedAddCommGroup H] [InnerProduct 
+   old variable {H ι L : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [Group L] [TopologicalSpace L] {S : JointSpectrum H} (X : ContinuumSector S L ι) 
+   new variable {H ι L : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+new XuGap.SectorInterior variable [CompleteSpace H] [Group L] [TopologicalSpace L] {S
+CHANGED XuGap.PauliTransfer variable {V τ : Type} [AddCommGroup V] [Module ℂ V] {H : Typ 
+   old variable {V τ : Type} [AddCommGroup V] [Module ℂ V] {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] {Λ ι : Type} [Group Λ] [TopologicalSpace Λ] {J : JointSpectrum H} {Z : ContinuumSector J Λ ι} {F : PointMultiplet Z.fields.susy V τ} 
+   new variable {V τ : Type} [AddCommGroup V] [Module ℂ V] {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+CHANGED XuGap.PauliTransfer ShellTranslations.Carries.reflect 
+   old theorem ShellTranslations.Carries.reflect {P : ℝ → H →L[ℂ] H} {Ω : H} {T : ShellTranslations P Ω} {A : ℝ → H →L[ℂ] H} (h : T.Carries (fun e x => T.shift e x (A e))) : T.reflect.Carries (fun e x => T.reflect.shift e x (A e)) 
+   new theorem ShellTranslations.Carries.reflect {P : ℝ → H →L[ℂ] H} {Ω : H} {T : ShellTranslations P Ω} {A : ℝ → H →L[ℂ] H} (h : ∀ e, 0 < e → e ≤ 1/8 → RegularBand (fun x => T.shift e x (A e)) ∧ ∃ U : TransferBand e (fun x => T.shift e x (A e)), U.shift = T.shift e) : ∀ e, 0 < e → e ≤ 1/8 → RegularBand (fun x => T.reflect.shift e x (A e)) ∧ ∃ U : TransferBand e (fun x => T.reflect.shift e x (A e)), U.shift = T.reflect.shift e
+new XuGap.PauliTransfer variable [CompleteSpace H] {Λ ι : Type} [Group Λ] [Topologic
+CHANGED XuGap.LiftSpectrum variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpa 
+   old variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] {V : H →L[ℂ] H} {Ω : H} {Y : ℕ → H →L[ℂ] H} {m : ℕ} {C : ℝ} 
+   new variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+GONE XuGap.LiftSpectrum variable (p : LiftCuts V Ω)
+new XuGap.LiftSpectrum section
+new XuGap.LiftSpectrum variable [CompleteSpace H]
+new XuGap.LiftSpectrum end
+new XuGap.LiftSpectrum variable [CompleteSpace H] {V : H →L[ℂ] H} {Ω : H} {Y : ℕ → 
+CHANGED XuGap.LocalPolynomial LocalPolynomial 
+   old inductive LocalPolynomial (F : ContinuumFields R ι) (O : Set Momentum) : Bool → Module.End ℂ R.smooth → Prop where | zero (p : Bool) : LocalPolynomial F O p 0 | unit : LocalPolynomial F O false 1 | basic (i : ι) (f : SpaceTest) (hc : HasCompactSupport (⇑f : Momentum → ℂ)) (hs : tsupport f ⊆ O) : LocalPolynomial F O (F.parity i) (F.smear i f).act | add {p a b} : LocalPolynomial F O p a → LocalPolynomial F O p b → LocalPolynomial F O p (a+b) | scale {p a} (z : ℂ) : LocalPolynomial F O p a → LocalPolynomial F O p (z • a) | product {p q a b} : LocalPolynomial F O p a → LocalPolynomial F O q b → LocalPolynomial F O (p ^^ q) (a*b) 
+   new inductive LocalPolynomial (F : ContinuumFields R ι) (O : Set Momentum) : Bool → Module.End ℂ R.smooth → Prop where | zero (p : Bool) : LocalPolynomial F O p 0 | unit : LocalPolynomial F O false 1 | basic (i : ι) (f : SpaceTest) (hc : HasCompactSupport (⇑f : Momentum → ℂ)) (hs : tsupport f ⊆ O) : LocalPolynomial F O (F.parity i) (F.smear i f).act | add {p : Bool} {a b : Module.End ℂ R.smooth} : LocalPolynomial F O p a → LocalPolynomial F O p b → LocalPolynomial F O p (a+b) | scale {p : Bool} {a : Module.End ℂ R.smooth} (z : ℂ) : LocalPolynomial F O p a → LocalPolynomial F O p (z • a) | product {p q : Bool} {a b : Module.End ℂ R.smooth} : LocalPolynomial F O p a → LocalPolynomial F O q b → Loc
+CHANGED XuGap.BandRead variable {H : Type} [NormedAddCommGroup H] [InnerProductSpac 
+   old variable {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] {P : ℝ → H →L[ℂ] H} {Ω : H} {S : JointSpectrum H} {E s : ℝ} 
+   new variable {H : Type} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+new XuGap.BandRead section
+new XuGap.BandRead variable {P : ℝ → H →L[ℂ] H} {Ω : H}
+new XuGap.BandRead end
+new XuGap.BandRead variable [CompleteSpace H] {P : ℝ → H →L[ℂ] H} {Ω : H} (T : 
+CHANGED XuGap.BackError variable (A : CapLift Z.action) (h : PhysicalMatch C x s u z 
+   old variable (A : CapLift Z.action) (h : PhysicalMatch C x s u z K) (hx : x ≠ 0) (hz : spinRay (conj z) 0 = 1) (M : MovingSite F x u z f (F.rayCurrent u) (F.oneForm (spaceVector x) (conj u)) b) (L : LineFrame C x u f (F.rayCurrent u) (F.oneForm (spaceVector x) (conj u)) b) (hf : SingleParity F false f) (hs : C.Centered s f v) (k : C.realTests) 
+   new variable (A : CapLift Z.action) (h : PhysicalMatch C x s u z K) (hx : x ≠ 0) (hz : spinRay (conj z) 0 = 1) (M : MovingSite F x u z f (F.rayCurrent u) (F.oneForm (spaceVector x) (conj u)) b) (L : LineFrame C x u f (F.rayCurrent u) (F.oneForm (spaceVector x) (conj u)) b) (hf : SingleParity F false f) (hs : C.Centered s f v)
+CHANGED XuGap.ActualCroppedCenteredSum variable {H:Type*} [NormedAddCommGroup H] [InnerProductSpace 
+   old variable {H:Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] (S:JointSpectrum H) {f:FourMomentum→ℂ} (hf:BoundedSymbol f) (Y:H→L[ℂ] H) 
+   new variable {H:Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+new XuGap.ActualCroppedCenteredSum section
+new XuGap.ActualCroppedCenteredSum variable (S:JointSpectrum H) {f:FourMomentum→ℂ} (hf:BoundedS
+new XuGap.ActualCroppedCenteredSum end
+new XuGap.ActualCroppedCenteredSum variable [CompleteSpace H] (S:JointSpectrum H) {f:FourMoment
+CHANGED XuGap.ActualNarrowCroppedBox BoostOrbit.insert_actual_support 
+   old theorem BoostOrbit.insert_actual_support {E:ℝ} (w:BoostOrbit E A) {τ:ℝ} (_ht:0<τ) {g:𝓢(Momentum,ℂ)} {b:Fin 3→ℝ} (hb:∀ i,0<b i) (hs:∀ᶠ n in atTop,∀ i,i<w.waves.size n→w.waves.coeff n i≠0→g (τ⁻¹ • w.waves.freq n i)≠0→ ∀ j, |boostSpace E (w.axes (w.waves.freq n i)) j|≤b j): shellRead g τ (fun x=>A x 0)=shellRead g τ (fun x=>∫ y,boxKernel spatialKernel b 0 y • A x y) 
+   new theorem BoostOrbit.insert_actual_support {E:ℝ} (w:BoostOrbit E A) {τ:ℝ} (_ht:0<τ) {g:𝓢(Momentum,ℂ)} {b:Fin 3→ℝ} (hb:∀ i,0<b i) (hs:∀ᶠ n in atTop,∀ i,i<w.waves.size n→w.waves.coeff n i≠0→ g (τ⁻¹ • w.waves.freq n i)≠0→ ∀ j, |boostSpace E (w.axes (w.waves.freq n i)) j|≤b j): shellRead g τ (fun x=>A x 0)=shellRead g τ (fun x=>∫ y,boxKernel spatialKernel b 0 y • A x y)
+CHANGED XuGap.ActualTimeBandUndo variable {H:Type*} [NormedAddCommGroup H] [InnerProductSpace 
+   old variable {H:Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] (S:JointSpectrum H) (E:ℝ) 
+   new variable {H:Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H] (S:JointSpectrum H) (E:ℝ)
+new XuGap.ActualTimeBandUndo variable [CompleteSpace H]
+CHANGED XuGap.RecoveredWord WeightedRay.along 
+   old theorem WeightedRay.along : WilsonAlong S w.k w.word M 
+   new theorem WeightedRay.along : ∀ c, 0 < c → ∀ t, 0 ≤ t → S.restore w.k (w.word.field t) c = M c (-t)
+GONE XuGap.LinearRadial variable {S : JointSpectrum H} {m n : ℕ} {U : WilsonWord (H 
+CHANGED XuGap.LinearRadial WilsonAlong.enlarge 
+   old theorem WilsonAlong.enlarge (h : WilsonAlong S m U M) (e : m ≤ n) : WilsonAlong S n (U.post (S.lower (n-m))) M 
+   new theorem WilsonAlong.enlarge (h : ∀ c, 0 < c → ∀ t, 0 ≤ t → S.restore m (U.field t) c = M c (-t)) (e : m ≤ n) : ∀ c, 0 < c → ∀ t, 0 ≤ t → S.restore n ((U.post (S.lower (n-m))).field t) c = M c (-t)
+new XuGap.LinearRadial section
+new XuGap.LinearRadial end
+new XuGap.LinearRadial variable {H : Type} [NormedAddCommGroup H] [InnerProductSpac
+GONE XuGap.AngularColumn omit [MeasurableSpace Λ] [NormedAddCommGroup E₂] [InnerProdu
+CHANGED LocalBounds.Hook D 
+   old def D (i : I) : S →ₗ[ℝ] S where toFun f := mk (fun x => fderiv ℝ f.val x (e i)) ( ((cd f).fderiv_right (m := ∞) (by simp)).clm_apply contDiff_const) map_add' f g := by apply extS; intro x change fderiv ℝ (fun x => f.val x + g.val x) x (e i) = _ rw [fderiv_add (dif f x) (dif g x)] rfl map_smul' c f := by apply extS; intro x change fderiv ℝ (fun x => c • f.val x) x (e i) = _ rw [fderiv_const_smul (dif f x)] rfl 
+   new def D (i : I) : S →ₗ[ℝ] S where toFun f := mk (fun x => fderiv ℝ f.val x (e i)) ( ((cd f).fderiv_right (m := ∞) (by simp)).clm_apply contDiff_const) map_add' f g := by apply extS; intro x change fderiv ℝ (fun x => f.val x + g.val x) x (e i) = _ rw [fderiv_fun_add (dif f x) (dif g x)] rfl map_smul' c f := by apply extS; intro x change fderiv ℝ (fun x => c • f.val x) x (e i) = _ rw [fderiv_fun_const_smul (dif f x) c] rfl
+CHANGED LocalBounds.Hook Hook.χ 
+   old def Hook.χ (R : ℝ) : S := mk (fun x => cutoff (R⁻¹ • spatial x)) (cutoff.contDiff.comp (contDiff_const.smul spatial.contDiff)) 
+   new def Hook.χ (R : ℝ) : S := mk (fun x => cutoff (R⁻¹ • spatial x)) (cutoff.contDiff.comp (spatial.contDiff.const_smul R⁻¹))
+CHANGED WardLib.MultipletMaps desc 
+   old def desc (D : Module.End ℂ T.L) (hD : ∀ V z, (V, z) ∈ LinearMap.ker (ext T) → D V = 0) : Module.End ℂ (Lab T) := Submodule.liftQ _ ((LinearMap.ker (ext T)).mkQ ∘ₗ LinearMap.inl ℂ T.L ℂ ∘ₗ D ∘ₗ LinearMap.fst ℂ T.L ℂ) (by rintro ⟨V, z⟩ e rw [LinearMap.mem_ker] simp [hD V z e]) 
+   new def desc (D : Module.End ℂ T.L) (hD : ∀ V z, (V, z) ∈ LinearMap.ker (ext T) → D V = 0) : Module.End ℂ (Lab T) := Submodule.liftQ _ ((LinearMap.ker (ext T)).mkQ ∘ₗ LinearMap.inl ℂ T.L ℂ ∘ₗ D ∘ₗ LinearMap.fst ℂ T.L ℂ) (by rintro ⟨V, z⟩ e rw [LinearMap.mem_ker] change (LinearMap.ker (ext T)).mkQ (LinearMap.inl ℂ T.L ℂ (D V)) = 0 rw [hD V z e, map_zero, map_zero])
+GONE WardProof.SpinTwoTable open GoT WardLib
+CHANGED WardProof.SpinTwoTable WardProof.SpinTwoTable 
+   old open WardLib WardProof.SpinTwoTable in theorem WardProof.SpinTwoTable (OC : Stmt.OppositeCurl) (AA : Stmt.AdjointAlgebra) : Ward.SpinTwoTable 
+   new open WardProof.SpinTwoTable in theorem WardProof.SpinTwoTable (OC : Stmt.OppositeCurl) (AA : Stmt.AdjointAlgebra) : Ward.SpinTwoTable
+new WardProof.SpinTwoTable open GoT
+CHANGED WardLib.SheetDelta Δ 
+   old def Δ (D : ℕ) : XuGap.AngularExpansion XuGap.UnitSphere₃ (EuclideanSpace ℂ (Fin (d₁ D))) (EuclideanSpace ℂ (Fin (d₂ D))) where μ := ν.map toF prob := isProbabilityMeasure_map toF_m.aemeasurable ev w := iC D (e1 D w.1 - m D) int := Δ_int D zero := Δ_zero D d := (iC D).toLinearMap ∘ₗ dL D ∘ₗ jj D arc := Δ_arc D 
+   new def Δ (D : ℕ) : XuGap.AngularExpansion XuGap.UnitSphere₃ (EuclideanSpace ℂ (Fin (d₁ D))) (EuclideanSpace ℂ (Fin (d₂ D))) where μ := ν.map toF prob := Measure.isProbabilityMeasure_map toF_m.aemeasurable ev w := iC D (e1 D w.1 - m D) int := Δ_int D zero := Δ_zero D d := (iC D).toLinearMap ∘ₗ dL D ∘ₗ jj D arc := Δ_arc D
+END cmp 35 to look at

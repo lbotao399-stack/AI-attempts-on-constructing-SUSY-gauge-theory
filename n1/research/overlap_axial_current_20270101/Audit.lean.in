@@ -1,0 +1,181 @@
+import AxialCurrent.Final
+import AxialCurrent.Previous
+import AxialCurrent.Columns
+import TraceSpin.Final
+import LatticeOpen.Conditions
+
+/-! Compare the exact family inputs, estimate records, data fields and consumer types. -/
+
+#conditions
+
+open Lean Elab Command Meta
+open LatticeGap LatticeDag.Energy
+
+example {F : CouplingFamily} (S : Disk F) (l K : ℕ) (C : ℝ) :
+    PressureRatio.PressureFive S l K C ↔ ∃ u, PressureRatio.FiveAt S l K C u := Iff.rfl
+
+open LatticeDag LatticeDag.FieldNodes LatticeDag.NameList LatticeDag.Construct LatticeOpen
+
+example (P : Programme) : AxialCurrent.TwoMultiplet P ↔
+    ∀ s, EnergyZero (P.limit s).T → (∀ μ i, (P.limit s).T.J μ i ∈ (P.limit s).T.dim 7) ∧
+      ∃ a : ℝ, AxialCurrent.TwoT (LatticeDag.Action.withNumbers (P.limit s).T a 0 0) := Iff.rfl
+
+example (P : Programme) : TraceSpin.ThreeMultiplet P ↔
+    ∀ s, EnergyZero (P.limit s).T → ∃ (a : ℝ) (r : ℂ),
+      TraceSpin.ThreeT (LatticeDag.Action.withNumbers (P.limit s).T a r 0) := Iff.rfl
+
+example {P : Programme} {op : Selection P.R → Moves} {D : BoundsSplit.Notes P.tr}
+    {X : Xi.Auxiliary P} {n : Names} {o : Ordered.Fields P} (h : AxialCurrent.DottedData P op D X n o) :
+    ∀ G t, Theories P op n o G t → LatticeFacts (withLimit P t) ⟨opsOf op,G⟩ →
+      AxialCurrent.TwoMultiplet (withLimit P t) := h.twoMultiplet
+
+run_cmd do
+  let env ← getEnv
+  let patch (t : Expr) := t.replace fun e =>
+    if e.isConstOf ``AxialCurrent.DottedOpen then some (mkConst ``TraceSpin.TripleOpen)
+    else if e.isConstOf ``AxialCurrent.DottedZero then some (mkConst ``TraceSpin.TripleZero)
+    else if e.isConstOf ``AxialCurrent.DottedData then some (mkConst ``TraceSpin.TripleData)
+    else none
+  let oldT := ``TraceSpin.ThreeT
+  let newT := ``AxialCurrent.TwoT
+  let names := getStructureFields env oldT
+  unless names == #[`chiral,`δR,`δbJ] &&
+      #[`chiral,`δbJ] == getStructureFields env newT do
+    throwError "different multiplet fields"
+  for n in getStructureFields env newT do
+    let a := (← getConstInfo (newT ++ n)).type
+    let b := (← getConstInfo (oldT ++ n)).type
+    let p := a.replace fun e => if e.isConstOf newT then some (mkConst oldT) else none
+    unless p == b do throwError "changed condition {n}"
+    logInfo m!"same inner condition {n}"
+  logInfo "PASS multiplet binder comparison"
+  for (old, new) in [(``TraceSpin.TripleData, ``AxialCurrent.DottedData),
+                     (``TraceSpin.TripleOpen, ``AxialCurrent.DottedOpen),
+                     (``TraceSpin.TripleZero, ``AxialCurrent.DottedZero)] do
+    let fields := getStructureFields env new
+    let rename (f : Name) :=
+      if f == `twoMultiplet then `threeMultiplet else if f == `toDottedData then `toTripleData else f
+    unless fields.map rename == getStructureFields env old do throwError "different fields in {new}"
+    for f in fields do
+      let a := (← getConstInfo (new ++ f)).type
+      let b := (← getConstInfo (old ++ rename f)).type
+      if f == `twoMultiplet then
+        let ungated := a.replace fun e =>
+          match e with
+          | .forallE _ d v _ =>
+            if d.isAppOf ``LatticeDag.FieldNodes.LatticeFacts && v.isAppOf ``AxialCurrent.TwoMultiplet && !v.hasLooseBVar 0 then
+              some (v.lowerLooseBVars 1 1)
+            else none
+          | _ => none
+        let h := ungated.replace fun e =>
+          if e.isConstOf ``AxialCurrent.TwoMultiplet then some (mkConst ``TraceSpin.ThreeMultiplet) else none
+        unless patch h == b && h != ungated && ungated != a do throwError "programme or name changed for {f}"
+        logInfo m!"replaced {new} {f}"
+      else
+        unless patch a == b do throwError "projection mismatch at {new} {f}"
+        logInfo m!"retained {new} {f}"
+  for (new, build, old) in [
+      (``AxialCurrent.final_of_massless_dotted, ``AxialCurrent.existence_of_massless_dotted,
+       ``TraceSpin.final_of_massless_triple),
+      (``AxialCurrent.final_of_open_dotted, ``AxialCurrent.existence_of_open_dotted,
+       ``TraceSpin.final_of_open_triple),
+      (``AxialCurrent.final_of_massless_averaged_dotted, ``AxialCurrent.existence_of_massless_averaged_dotted,
+       ``TraceSpin.final_of_massless_averaged_triple),
+      (``AxialCurrent.final_of_open_averaged_dotted, ``AxialCurrent.existence_of_open_averaged_dotted,
+       ``TraceSpin.final_of_open_averaged_triple)] do
+    let a := (← getConstInfo new).type
+    let b := (← getConstInfo old).type
+    let c := (← getConstInfo build).type
+    let h := c.replace fun e => if e.isConstOf ``LatticeGap.Existence then some (mkConst ``LatticeGap.Final) else none
+    unless a != b && patch a == b && h == a && c != a do throwError "outer type mismatch at {new}"
+    logInfo m!"matched {build} {new} {old}"
+
+elab "#previous_leaves" : command => do
+  let env ← getEnv
+  for (thm, groups) in [(``TraceSpin.final_of_open_triple, [("family", ``PressureRatio.PressureFive), ("programme", ``TraceSpin.TripleOpen)]),
+      (``TraceSpin.final_of_massless_triple, [("", ``PressureRatio.PressureFive), ("massless", ``TraceSpin.TripleZero)])] do
+    let type := (← getConstInfo thm).type
+    let last ← liftTermElabM (forallTelescope type fun _ t => return t.isConstOf ``LatticeGap.Final)
+    unless last do throwError "the conclusion of {thm} is not LatticeGap.Final"
+    for (group, s) in groups do
+      unless type.getUsedConstants.contains s do throwError "{s} is not a hypothesis of {thm}"
+      unless group.isEmpty do
+        let record := if s == ``PressureRatio.PressureFive then ``PressureRatio.FiveAt else s
+        for f in getStructureFieldsFlattened env record (includeSubobjectFields := false) do logInfo m!"previous {group} {f}"
+  if (← getConstInfo ``TraceSpin.final_of_massless_triple).type.getUsedConstants.any fun c => c == ``TraceSpin.TripleOpen || c == ``LatticeOpen.OpenLeaves || c == ``LatticeDag.Ordered.MassComparisonO || c == ``LatticeDag.Ordered.Contact then
+    throwError "final_of_massless_pressure mentions a leaf about positive mass"
+
+#previous_leaves
+
+elab "#current_leaves" : command => do
+  let env ← getEnv
+  for (thm, groups) in [(``AxialCurrent.final_of_open_dotted, [("family", ``PressureRatio.PressureFive), ("programme", ``AxialCurrent.DottedOpen)]),
+      (``AxialCurrent.final_of_massless_dotted, [("", ``PressureRatio.PressureFive), ("massless", ``AxialCurrent.DottedZero)])] do
+    let type := (← getConstInfo thm).type
+    let last ← liftTermElabM (forallTelescope type fun _ t => return t.isConstOf ``LatticeGap.Final)
+    unless last do throwError "the conclusion of {thm} is not LatticeGap.Final"
+    for (group, s) in groups do
+      unless type.getUsedConstants.contains s do throwError "{s} is not a hypothesis of {thm}"
+      unless group.isEmpty do
+        let record := if s == ``PressureRatio.PressureFive then ``PressureRatio.FiveAt else s
+        for f in getStructureFieldsFlattened env record (includeSubobjectFields := false) do logInfo m!"current {group} {f}"
+  if (← getConstInfo ``AxialCurrent.final_of_massless_dotted).type.getUsedConstants.any fun c => c == ``AxialCurrent.DottedOpen || c == ``LatticeOpen.OpenLeaves || c == ``LatticeDag.Ordered.MassComparisonO || c == ``LatticeDag.Ordered.Contact then
+    throwError "final_of_massless_triple mentions a leaf about positive mass"
+
+#current_leaves
+
+elab "#selection_conditions" : command => do
+  let env ← getEnv
+  let skip : List Name := [``LatticeGap.Final, ``AxialCurrent.DottedZero, ``AxialCurrent.DottedOpen, ``AxialCurrent.DottedData, ``PressureRatio.PressureFive, ``TraceSpin.TripleData, ``TraceSpin.TripleOpen, ``TraceSpin.TripleZero, ``LatticeOpen.OpenLeaves, ``LatticeOpen.MasslessLeaves, ``LatticeOpen.CommonLeaves,
+    ``LatticeDag.Energy.Choice, ``LatticeGap.Selection, ``LatticeGap.Mixture]
+  let own (c : Name) : Bool := [`AxialCurrent, `TraceSpin, `MassScalar, `ChargedWave, `SparseRunning, `PressureRatio, `VacuumShare, `TrialShift, `RealSlopes, `FirstPeriod, `MagneticVacuum, `SlopeSelection, `PeriodicTests, `FixedWords, `LatticeGap, `LatticeDag, `LatticeOpen, `XuGap, `GoT, `Recon].contains c.getRoot && !skip.contains c
+  for (category, thm) in [
+      ("plain_zero", ``TraceSpin.final_of_massless_triple),
+      ("reduced_zero", ``AxialCurrent.final_of_massless_dotted),
+      ("plain_open", ``TraceSpin.final_of_open_triple),
+      ("reduced_open", ``AxialCurrent.final_of_open_dotted),
+      ("old_zero", ``TraceSpin.final_of_massless_averaged_triple),
+      ("new_zero", ``AxialCurrent.final_of_massless_averaged_dotted),
+      ("old_open", ``TraceSpin.final_of_open_averaged_triple),
+      ("new_open", ``AxialCurrent.final_of_open_averaged_dotted)] do
+    let mut todo : Array Name := #[]
+    let mut names : Array Name := #[]
+    let type := (← getConstInfo thm).type
+    todo := todo ++ type.getUsedConstants
+    -- hypotheses of the theorem that are propositions and no structure, without `rest`, which contains the leaves
+    names := names ++ (← liftTermElabM (forallTelescope type fun xs _ => xs.filterMapM fun x => do
+        let t ← inferType x
+        let plain := match t.getAppFn.constName? with
+          | some s => !isStructure env s
+          | none => true
+        let leaves := t.getUsedConstants.any fun c => c == ``AxialCurrent.DottedZero || c == ``AxialCurrent.DottedOpen || c == ``TraceSpin.TripleOpen || c == ``TraceSpin.TripleZero
+        -- The existential family input is checked and counted with the estimate records above.
+        if plain && !leaves && !t.isAppOf ``PressureRatio.PressureFive && (← isProp t) then return some (`hypothesis ++ (← x.fvarId!.getUserName)) else return none))
+    let mut seen : NameSet := {}
+    while h : 0 < todo.size do
+      let c := todo[todo.size - 1]
+      todo := todo.pop
+      if seen.contains c || !own c then continue
+      seen := seen.insert c
+      let some info := env.find? c | continue
+      if isStructure env c then
+        let ctor := getStructureCtor env c
+        let (found, used) ← liftTermElabM (forallTelescope ctor.type fun xs _ => do
+          let mut found : Array Name := #[]
+          let mut used : Array Name := #[]
+          for x in xs[ctor.numParams:] do
+            let t ← inferType x
+            used := used ++ t.getUsedConstants
+            let nested := match t.getAppFn.constName? with
+              | some s => own s && isStructure env s
+              | none => false
+            if (← isProp t) && !nested then found := found.push (c ++ (← x.fvarId!.getUserName))
+          return (found, used))
+        names := names ++ found
+        todo := todo ++ used
+      else if let .defnInfo d := info then
+        -- types and propositions are unfolded, other functions are not
+        if ← liftTermElabM (forallTelescope info.type fun _ t => return t.isSort) then todo := todo ++ d.value.getUsedConstants
+    for x in (names.map toString).qsort (· < ·) |>.toList.eraseDups do logInfo m!"{category} {x}"
+
+#selection_conditions

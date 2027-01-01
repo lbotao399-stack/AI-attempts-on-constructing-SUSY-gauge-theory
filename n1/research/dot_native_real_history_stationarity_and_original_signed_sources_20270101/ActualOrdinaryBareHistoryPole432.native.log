@@ -1,0 +1,23 @@
+ActualOrdinaryBareHistoryPole432.lean:32:66: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵R̵e̵g̵u̵l̵a̵r̵H̵s̵y̵m̵b̵o̵l̵,̵a̵c̵t̵u̵a̵l̵R̵e̵g̵u̵l̵a̵r̵H̵e̵n̵t̵r̵y̵,̵a̵c̵t̵u̵a̵l̵R̵e̵g̵u̵l̵a̵r̵H̵s̵c̵a̵l̵a̵r̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵O̵r̵d̵i̵n̵a̵r̵y̵B̵a̵r̵e̵P̵o̵l̵e̵S̵p̵l̵i̵t̵4̵3̵2̵,̵A̵c̵t̵u̵a̵l̵D̵i̵a̵g̵o̵n̵a̵l̵P̵o̵l̵e̵S̵p̵l̵i̵t̵.̵G̵h̵a̵t̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵]̵[̲a̲c̲t̲u̲a̲l̲R̲e̲g̲u̲l̲a̲r̲H̲s̲y̲m̲b̲o̲l̲,̲ ̲a̲c̲t̲u̲a̲l̲R̲e̲g̲u̲l̲a̲r̲H̲e̲n̲t̲r̲y̲,̲ ̲a̲c̲t̲u̲a̲l̲R̲e̲g̲u̲l̲a̲r̲H̲s̲c̲a̲l̲a̲r̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲O̲r̲d̲i̲n̲a̲r̲y̲B̲a̲r̲e̲P̲o̲l̲e̲S̲p̲l̲i̲t̲4̲3̲2̲,̲ ̲A̲c̲t̲u̲a̲l̲D̲i̲a̲g̲o̲n̲a̲l̲P̲o̲l̲e̲S̲p̲l̲i̲t̲.̲G̲h̲a̲t̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOrdinaryBareHistoryPole432.lean:122:31: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOrdinaryBareHistoryPole432.lean:122:31: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOrdinaryBareHistoryPole432.lean:117:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.actualOrdinaryBareRegularH432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOrdinaryBareCumulativeRemainder432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

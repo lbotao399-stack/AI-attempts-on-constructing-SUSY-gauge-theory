@@ -1,0 +1,5 @@
+import B7ActualOldOrdinaryNativeWindowCore432
+#print axioms Step17Source.Occupied.Marked.actualOldOrdinaryMidpoint432
+#print axioms Step17Source.Occupied.Marked.actualOldOrdinaryMidpointWindow432
+#print axioms Step17Source.Occupied.Marked.actualOldOrdinaryNativeWindows432
+#print axioms Step17Source.Occupied.Marked.actualOldOrdinaryActiveBothEndpointsFar432

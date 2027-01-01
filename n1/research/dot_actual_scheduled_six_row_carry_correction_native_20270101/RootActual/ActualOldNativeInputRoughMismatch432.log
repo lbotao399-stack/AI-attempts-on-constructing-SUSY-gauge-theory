@@ -1,0 +1,21 @@
+ActualOldNativeInputRoughMismatch432.lean:39:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeInputRoughE432`:
+  [Fintype B]
+  [Fintype K]
+  [DecidableEq F]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] [Fintype K] [DecidableEq F] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldNativeInputRoughMismatch432.lean:72:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeInputRoughCoarse432`:
+  [Fintype B]
+  [Fintype K]
+  [DecidableEq F]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] [Fintype K] [DecidableEq F] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativeInputRoughMismatch432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

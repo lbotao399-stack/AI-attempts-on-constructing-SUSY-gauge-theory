@@ -1,0 +1,6 @@
+'Step17Source.Occupied.Marked.actualOldNativeSameLevelColumnIndicatorMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeMixedColumnIndicatorMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

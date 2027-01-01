@@ -1,0 +1,311 @@
+{
+  "NativeStages.Later.backwards": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.Later.limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.Later.list": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.Later.sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.Later.tiny": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.ScalarInput.preserve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.ScalarInput.respects": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.StageData.give": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.StageOpen.ready": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.StageOpen.supply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.StageZero.ready": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.StageZero.supply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.bounded_contact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.box": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.calibrated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.charged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.convergence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.derivatives": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.existence_of_massless_averaged_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.existence_of_massless_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.existence_of_open_averaged_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.existence_of_open_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.expansion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.facts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.final_of_massless_averaged_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.final_of_massless_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.final_of_open_averaged_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.final_of_open_stages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.flux_again": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.forward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.frames": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.lattice_rotations": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.limitA": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.limitP": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.limitZero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.massless_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.measured": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.on_A": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.on_P": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.on_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.open_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.open_inputs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.other": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.restrict_data": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.restrict_open": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.restrict_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.robust_open": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.robust_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.same_expansion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.same_observations": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.sectors": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.slower": [
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.stress": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.theories": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.transfer_open": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.transfer_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.word_rotate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.words": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.zeroP": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.zero_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeStages.zero_inputs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

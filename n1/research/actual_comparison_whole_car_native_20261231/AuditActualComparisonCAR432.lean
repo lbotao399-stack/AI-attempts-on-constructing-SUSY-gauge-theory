@@ -1,0 +1,14 @@
+import ActualComparisonCanonicalCARCore432
+import ActualOccupiedComparisonGeneratorCore432
+#print axioms Step17Source.Occupied.Marked.actualComparisonHalfCAR_symm
+#print axioms Step17Source.Occupied.Marked.actualComparisonBilin_basis
+#print axioms Step17Source.Occupied.Marked.actualComparisonQuadratic_basis
+#print axioms Step17Source.Occupied.Marked.actualComparisonCAR_nilsquare
+#print axioms Step17Source.Occupied.Marked.actualComparisonCAR_pair
+#print axioms Step17Source.Occupied.Marked.actualComparisonChangeFormProof
+#print axioms Step17Source.Occupied.Marked.actualComparisonCanonicalSymbol_exact
+#print axioms Step17Source.Occupied.Marked.actualWholeComparisonSymbol_one
+#print axioms Step17Source.Occupied.Marked.actualLocalCARAppend_exact
+#print axioms Step17Source.Occupied.Marked.actualLocalCARReduce_general
+#print axioms Step17Source.Occupied.Marked.actualLocalCARReduce_exact
+#print axioms Step17Source.Occupied.Marked.actualQuadraticCARcomm

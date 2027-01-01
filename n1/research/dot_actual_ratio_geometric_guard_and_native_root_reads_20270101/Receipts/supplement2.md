@@ -1,0 +1,11 @@
+# Actual old strict native replay supplement 2
+
+Five more strict Lean 4.32 trust-zero successful exact modules. Original namespaces retained, already-native `Site` imported to avoid duplicate declaration. `actualOrdinaryN` uses exact original C3 construction and contour root definition, no positivity or analytic correctness claims; full literal original physical `registeredOrdinaryInput` and evaluator now native (definitions), with true numerical M,N,ell,ell′ evaluated in their distinct raw/copied/held fields. Complete ordinary input is not an independently assumed numerical matrix. No complete selected estimate or physical Gram theorem inferred. Files and logs under `AuthorNative/` as `<name>.lean` and `<name>.lean.log`.
+
+|Module|Source SHA256|Object SHA256|Log SHA256|
+|---|---|---|---|
+|ActualOldOrdinaryComplementDefinitionCore432|ddbc1f310e05510d3e7a6dd44778b45690d91ff1d26145595022c11e0168b28f|d8877a3117a2e4470b37c83fc7cf5ebbf5d0985fe4e9dfe89d7afd9e04076752|8b653c6dfd2e5dda6124c8ced92818a3fb424039de9c947900588e3c1eca8b61|
+|ActualOldNativeSelectorDistanceCore432|19802532964196e3162cc95f0413b6b9e50fdc5239ba91443f1cd6ce4d2c7790|9441be7ee416c9dac60fb990386acaeea0a92870d1247b83e6d43372b21e23ca|06b7bd6d15bd99b281a738cb214a3021aef2f907d184a15539854373d386bdcd|
+|OriginalActualPhysicalRowsBuild851|f32ef18b254c6d7b723d4ed41be25276e9e0f2b4bf272d24cea661ae12e57ad3|7c551d872b3ada721d93a592e27656432201a6caad95c4428e79cadc0f940abe|2ac9d9174688c3afe81ac521285c5a79491ab955cd49bd2d847c9391116d895c|
+|OriginalActualPhysicalRowInputCore851|dd50b4021116354e0cb008af4023aa3ee703ec09788f4cc769d0ba8b39fafbd5|d032c7b1be40f406e4c839cf5ac81ea777e8bc05133038b95265866f8cefd2ba|f0788b05d7d69ef4aef92eddc96f966ae0fe48550e0a4409956322136b225737|
+|ActualOldRegisteredOrdinaryInputCore432|654facf6b6f4e4b856a26b8de562520c593acf44fcc2dff7f6269ec73764dd34|4fb3649964e0471d7448685730bdb072f6d5bd93d3351ea7573d93aa9ad123c2|f56fc35f2e5bfd5317d38b3eb9fb37a3acc3dfb8fa76698e5867cca67a3d35b4|

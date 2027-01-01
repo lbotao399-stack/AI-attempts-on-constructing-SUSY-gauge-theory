@@ -1,0 +1,5 @@
+# Actual compact balanced quaternion projective receiver
+
+Two independently reviewed mathematical extensions of the actual rank-one local receiver. In the buffered subthreshold action class, where the actual localized kinetic estimate and index-zero conclusion hold, the literal finite-defect all-algebraic limit allows arbitrary balanced quaternion rank. For fixed input vector use a joint real 4r-dimensional vector density, not a product of marginals; passing to quaternion projective input directions costs exactly 4(r-1), leaving the same four powers of the small parameter. Only one actual near-mass regular quartet need be occupied. Higher action is instead covered by the separate earlier strong-action estimate under its own shared source hypotheses. The second note extends the local receiver to finite-action limits conditional on common annular nonescape of every opposite pair.
+
+No assertion that these named limiting classes exhaust the actual normalized law, no multicore extension, no superpolynomial/exponential zero mode exclusion, no new canonical score.

@@ -1,0 +1,9 @@
+REUSED from clean exact GramE1 source build 466 unchanged source modules; 56 new modules
+RECEIPT resume 508 modules
+PASS 509 ActualOldFlatMeanNormalizationTangent432
+PASS 510 ActualOldNormalizedConnectorRightTangentGauge432
+PASS 511 ActualOldProtectedRootedFrameGauge432
+PASS 512 ActualOldFlatRootFrameTangent432
+PASS 513 ActualOldProtectedConnectorMeanGauge432
+PASS 514 ActualOldDirectProtectedGermGauge432
+PASS 515 ActualOldDirectReferenceDQCore432

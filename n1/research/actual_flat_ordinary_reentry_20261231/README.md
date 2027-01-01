@@ -1,0 +1,3 @@
+# Actual flat first-to-ordinary fixed-L reentry
+
+Cold2/author mutually accepted the mathematical scope (exact cumulative h_M filter identity, uniform analytic pole removal, true adjacent L^-3/2 source rows, separate degree-two/four inherited conditions, actual short reset and fixed special endpoint fee once). Source-only, conditional on actual same physical history and original ordinary analytic contracts; exact complete native structural assignment/modified-history generation and C16 composition remain unpaid. β=4/g_phys², giving 3/π² log(1/a) at the true physical endpoint if those contracts are satisfied. No paper or assessment changes.

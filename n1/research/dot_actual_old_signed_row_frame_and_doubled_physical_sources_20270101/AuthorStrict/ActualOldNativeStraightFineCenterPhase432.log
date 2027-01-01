@@ -1,0 +1,10 @@
+ActualOldNativeStraightFineCenterPhase432.lean:26:15: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  simp only [F̵i̵n̵.̵v̵a̵l̵_̵m̵k̵,̵Pi.zero_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeFineCenterAliasPhase432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

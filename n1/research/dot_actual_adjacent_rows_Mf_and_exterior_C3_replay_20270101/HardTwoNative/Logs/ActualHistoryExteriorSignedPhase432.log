@@ -1,0 +1,11 @@
+ActualHistoryExteriorSignedPhase432.lean:33:12: warning: This simp argument is unused:
+  ← Complex.exp_neg
+
+Hint: Omit it from the simp argument list.
+  simp [h,̵←̵C̵o̵m̵p̵l̵e̵x̵.̵e̵x̵p̵_̵n̵e̵g̵]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualHistFaceSignedInsert432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualHistFacePhaseSharp432' depends on axioms: [propext, Classical.choice, Quot.sound]

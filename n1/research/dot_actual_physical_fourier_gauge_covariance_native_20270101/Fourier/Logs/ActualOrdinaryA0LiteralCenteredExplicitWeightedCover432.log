@@ -1,0 +1,7 @@
+'Step17Source.Occupied.Marked.actualA0FixedLiftMassExact432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualFlagshipBareA0LiteralNativeCenteredExplicitWeightedCover432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualHardTwoA0LiteralNativeCenteredExplicitWeightedCover432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

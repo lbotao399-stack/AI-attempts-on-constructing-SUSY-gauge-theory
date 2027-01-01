@@ -1,0 +1,1009 @@
+{
+  "ColumnTwist.P\u2082_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.P\u2082_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.act_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.at_colour": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.at_state": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.at_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.averaged_gauge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.balance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.basis_top": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.basis_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.basis_turns": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.blade_character": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.bounded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.build_empty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.build_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.build_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.by_partners": [
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.centered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.changed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.chi_cons": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.chi_erase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.complete_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.compose": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.contact_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.contraction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.cover_balance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.cover_copies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.cover_parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.cover_type": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.cross_only": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.crossing_succ": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.crossing_term": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.crossing_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.deleted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.derivative_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.derivative_rotation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.derivative_start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.detected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.diagonal_body": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.difference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.difference_exterior": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.difference_free": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.different": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.differentiate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.dim_erase": [
+    "propext"
+  ],
+  "ColumnTwist.direct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.drop": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.equal_types": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.eval_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.exchange": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.exchange_partial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.expansion_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.factor_min": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.factor_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.faithful": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.filled_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.fixed_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.flag_defect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.flag_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.four_I": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.four_odd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.full": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.full_differs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.full_three": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.gauge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.graph_ident": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.graph_range": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.graph_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.graph_top": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.half_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.heat_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.hit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.insert_linear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.insert_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.intertwine": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.invariant_copies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.invariant_neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.inverse_bit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.joint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.ket_graph": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.kill_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.killed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.kind_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.label_faithful": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.label_gauge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.label_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.label_upper": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.line": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.mass_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.match_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.match_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.no_replace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.on_span": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.on_support": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.opposite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.order_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.ordered_start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.ordered_vanish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.orientation_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.original_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.original_site": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.orthogonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.pair_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.parity_neg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.parity_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.partial_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.partial_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.partial_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.pass_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.phase_four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.phase_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.phase_number": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.phase_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.prepend": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.preserves": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.probe_negative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.probe_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.probe_values": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.product_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.projected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.projected_copies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.projected_gauge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.rank_index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.raw_excess": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.raw_plane": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.raw_room": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.raw_touch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.read_centered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.read_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.read_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.redo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.reference_count": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.regular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.regular_plane": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.regular_reverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.remove_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.reserve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.residual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.reverse_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.reversed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.room_mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.room_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.rotate_contact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.rotated_expansion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.rotated_insert": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.rotated_slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.rotated_start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.rotated_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.rotation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.row_car": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.row_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.same_number": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.same_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.same_plane": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.sea": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.seed_character": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.sign_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.simultaneous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.singlet_grade": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.source_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.start_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.start_slot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.start_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.start_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.start_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.start_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.starts_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.stencil_parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.step_empty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.step_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.step_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.surplus_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.surplus_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.survives": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.switch_swap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.switch_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.test_dim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.test_expands": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.test_formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.test_gauge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.top": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.touch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.turn_act": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.turn_exp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.turn_four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.turn_letter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.turn_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.turn_row_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.turn_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.turn_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.two_rows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.typed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.undo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.vacant_bare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.vacant_col": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.vacuum_column": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.vanish_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.vanish_single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.zero_start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ColumnTwist.zero_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

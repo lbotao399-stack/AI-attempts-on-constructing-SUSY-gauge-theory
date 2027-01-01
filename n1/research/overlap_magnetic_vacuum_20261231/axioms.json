@@ -1,0 +1,380 @@
+{
+  "MagneticVacuum.WilsonEven_commute_kinetic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.WilsonEven_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.ZeroRest.on_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.absolute_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.anti_cycle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.assemble": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.at_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.blocks_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.common_kernel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.detect_single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.detect_sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.empty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.empty_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.existence_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.existence_of_massless_averaged_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.existence_of_massless_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.existence_of_open_averaged_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.existence_of_open_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.final_of_massless_averaged_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.final_of_massless_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.final_of_open_averaged_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.final_of_open_seven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.finish": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.flat_X_normal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.flat_X_parts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.flat_commute": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.flat_diff_commute": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.flat_lap_diff_commute": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.flat_lift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.flat_move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.flat_overlap_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.flat_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.functional": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.gauge_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.kinetic_gram": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.kinetic_pair_cancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.kinetic_self_mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.kinetic_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.kinetic_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.kinetic_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.kinetic_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.magnetic_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.negative_seam": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.normal_overlap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.numerator_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.numerator_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.on_programme": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.original_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.original_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.pair_div": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.power_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.power_move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.realize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.reconstruct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.rectangle_axes": [
+    "Classical.choice"
+  ],
+  "MagneticVacuum.rectangles_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.reference_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.rules": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.selection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.separate_recurrence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.signal_of_absolute": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.signal_of_averages": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.signal_of_menu": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.signal_of_rectangles": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.signal_of_twisted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.signal_of_witness": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.skew_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.sparse_recurrence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.step_commute": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.step_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.twisted_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.vacuum_ne_of_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.vacuum_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.weight_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.witness_of_signal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MagneticVacuum.xi_chosen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

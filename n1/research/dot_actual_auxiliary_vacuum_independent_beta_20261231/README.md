@@ -1,0 +1,3 @@
+# Actual auxiliary fitted comparison path for Vacuum Lemma 2
+
+B1 independent final narrow math acceptance of original same-lift finite sewing, complete named decorated support/held rough step contracts, independent fitted β schedule and source-only consumer. New explicit `AuxSchedule` leaves frozen native `Schedule` unchanged. Auxiliary comparison A/P use same fitted β̃, u=ceil(log² x_N), m=tilde v_N/h²; physical A/P remain fam.tr β, not equal at bare level. Actual populated AuxInputs chronological fit/metric source still required. No native replay, no score. Source-only Lean exact SHA d44967ce8ff5f5ad18f83c898ab71723b0d0953af3981253476e056f8c8a4531, original note SHA 063cc4ab75aab5691b7d85895ee341074009560cd9f4da3005b818c6b8343924 (public Markdown paths normalized).

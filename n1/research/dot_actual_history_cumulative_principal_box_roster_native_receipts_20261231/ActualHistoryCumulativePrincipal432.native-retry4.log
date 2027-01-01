@@ -1,0 +1,16 @@
+ActualHistoryCumulativePrincipal432.lean:52:86: warning: This simp argument is unused:
+  neg_div
+
+Hint: Omit it from the simp argument list.
+  simp [histScale,̵ ̵n̵e̵g̵_̵d̵i̵v̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryCumulativePrincipal432.lean:85:27: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualHistoryCumulativePrincipal432.lean:85:27: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.HardTwo.actualDiagonalHistoryCumulativePrincipal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,29 @@
+# Actual U19 filled-source internal depth differs from the selected physical index
+
+Critical exact registration distinction; no change to official U1 criterion. Source-only alternate receiver staged as B7FilledDepthIndexSource.lean, not compiled. Its mathematical target is unchanged FilledNumerator/FilledCells on the same actual physical trajectory. U13 narrow accepted exact index source.
+
+## 1. Literal mismatch and why relabeling is not enough
+
+Pinned #2057 dependencies DAG 9d44747d701ecd9e0d1e22fff45948675e013901: FilledLeaf.CellSources quantifies arbitrary selected physical outer cutoff N and LocalExpansion D u P i H N w. FilledLeafSources.LocalExpansion uses physical wordInt D.R D.z i N w and SAME integer N as the last argument to Actions P w.length ((2*H)^4) N. Latter is number of auxiliary integration levels: Sources Y N actual start at Y N and generated rule for every l<N; Account N charges scales l≤N. FilledRepresentation/undivided similarly use same N for physical word and Reading.
+
+Original Common continuation blob c07cdcd69795530093b3566ba10ce8640ca61923 Theorem (1),(4) selects actual variable schedule depth N2 on same exact original microscopic end. On arbitrary original selected cutoff subsequence, Lean outer N merely enumerates that subsequence, whereas n=N2(N) counts all actual intermediate RG levels. Generally n≠N; it can be arbitrarily larger, since arbitrary original cutoff subsequences and long variable plateaus allowed, one retained cutoff may be far beyond another. Outer N is not physical width, mesh exponent or auxiliary-step count. Original scalar/word source equality does not change indexing.
+
+Cannot fix by silent padding when n>N, nor by changing bare physical cutoffs/selection to match native depth. Collapsing omitted levels into one step changes actual source recursion, and arbitrary large spacing gaps need not satisfy fixed Scale.shifts d(l+1)≤F(1+d l) or its linear/scale-polynomial conditions. No actual combined macro-step producer supplied. Old literal CellSources a sufficient receiver, not itself official U1 physical target; an alternate sufficient receiver can expose real internal integration count.
+
+## 2. Exact index-aware receiver
+
+LocalExpansionAt D u P i H N n w: same actual physical equality e^{-u(i,N)} wordInt D.R D.z i N w = ∫F dμ, same probability/integrability, same physical root/cost/word. Only a.e. reading uses Actions P w.length ((2H)^4) n, true auxiliary depth.
+
+CellSourcesDepth D u: ∃ cofinal depth:ℕ→ℕ fixed BEFORE all finite label rosters, i,H,N,words, such that every original CellSources quantifier holds with LocalExpansionAt ... N (depth N). Exactly actual common physical variable-schedule map n=N2(c(N)) after allowed selection; no dependence on test, word, or period. Old CellSources implies this with depth=id. We do NOT claim converse implication to overly restrictive old literal data type. For each fixed roster terminal t fixed, so Tendsto depth atTop atTop gives eventually B.t≤depth N. Preserve original cutoff onset uniformly over words there.
+
+Proof unchanged downstream physical leaf: actual LocalExpansionAt gives a.e. Reading by existing actions_read at n; integrate_one with ht:B.t≤n and original word-length bound hk:w.length≤B.k·(2H)^4 gives ||∫F||≤P.base^((2H)^4). Substitute SAME physical equality, norm positive e^{-u(i,N)}, multiply e^{u(i,N)} to get exactly old FilledNumerator D u at physical index N. Use existing filled_count and original eventual filters to discharge hk, and one cofinal depth event to discharge ht. Existing filledCells with same actual VacuumLower gives unchanged FilledCells D. No denominator, normalization, geometry or physical assertion weakened. No score for index correction.
+
+Source-only staged Lean proof imports existing XuGap.FilledLeaf; uses old actions_read, integrate_one, filled_count, filledCells. It does not redefine old statement or attempt to prove actual data. Native build/replay required before claiming implementation.
+
+## 3. Exact minimal integration into PhysicalSector, preserving old receiver
+
+Factor unchanged #2057 PhysicalSector.construct proof into shared theorem construct_of_filled taking FilledCells D instead of (lower,CellSources), with same body starting: have filled := ordered_filled g.pos l.contact.zero filled0. All subsequent reconstruction and original leaves identical. Keep old construct wrapper via cell_bound D u lower sources. Add construct_depth wrapper via cell_bound_depth D u lower sources. No new reconstruction theorem or changed final physical result.
+
+Provide alternate PhysicalSector.SourcesDepth with EXACT old existential data and same massless trajectory equality, replacing only XuGap.Filled.CellSources D (fun i N => w (p i) (c N)) by XuGap.Filled.CellSourcesDepth with same scalar. Proof obtain_trajectory_depth identical old obtain_trajectory using construct_depth instead of construct; Obtained and all subtrajectory maps unchanged. SupplyDepth quantifies same arbitrary increasing p,c, Energy.Choice and actual VacuumLower as Supply, returns SourcesDepth. from_estimates_depth uses same interval and common cutoff selection, then obtain_trajectory_depth. Selected, FinalAE, Existence, FinalNonfree, FinalMassless, Final all identical. Thus sufficient route for original criterion, not new scored criterion or implication claiming old literal CellSources from new. Actual original CellSourcesDepth producer still requires complete named original prepared sources, corrected same fields/schedule/scalar, actual Funded, Account, OrderedActions and integrated equality as separately audited. No completed gate or native replay.
+
+B1 and U13 independently narrow accepted the exact mathematical helper: same physical numerator/scalar, common cofinal depth map and all roster/period/word filters, direct integrate_one and unchanged FilledCells. Native syntax/compilation and original source population remain open.

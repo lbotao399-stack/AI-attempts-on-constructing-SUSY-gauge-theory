@@ -1,0 +1,79 @@
+# Actual old native selected physical row and column patch, active action and all-color seventh supplement
+
+Strict Lean 4.32 trust-zero individual replay, printed roots all standard3. Exact actual native registered-face flat pointwise square, original typed FC/BC local row roster embedding and single true noise row, actual selected old active zero-filled color cochain is zero on actual forest. True measured direct fine and rooted DQ action identities supply actual scalar coordinate pointwise bound, no standalone hFlat. Native actual parent map positive stay/advance and reverse predecessor Lipschitz; constructed registered face anchors, literal direct stored route potential (core split) and original complete D read roster produce actual column bank, finite volume-independent cap and actual parent overlap. True crossing picks b=(original physical parent(e),axis), actual same D geometry; actual selected patch profiles and exact uniform geometric cap from stage-fixed true B bound for D and tree length. All three color subpatches disjoint by true row color, union sum exact; actual physical SU2 adjoint preserves full link norm (not a scalar component). Explicit common flat constant from B and true cd/κ. Remaining measured actual numerical row identities (dual-peer mathematical old DQ note) and curved local gauge O(t) difference/complete support, actual input law and history chronology. The timed-out direct full-matrix earlier attempt and interim failed versions are EXCLUDED. Actual native selected scalar action proof retains literal original active mask and is instantiated by the same flat*active action, not independent fitted row. A final full all-color action binding is separate.
+
+```
+d471055b3a7360b798c230b47c204f366e55ba2b5d6b0e8b0e5104126449fbbb  imports/ActualOldNativeRegisteredFlatPatchSquare432.lean
+7e7d769b97c1f54266401a53707d6479479bd7b6afdd953ac08b2598c72d8818  imports/ActualOldNativeRegisteredFlatPatchSquare432.olean
+69e4afe7f5cc1c7eb4132c83c96ec492362b3c113c424d87df431e66c3e22ae5  logs/ActualOldNativeRegisteredFlatPatchSquare432.log
+```
+```
+450ba434c8172088901bf3696f4b14110c631b34740a40cc5365f16c9bd80cb7  imports/ActualOldNativeIdentityInputRowBank432.lean
+7aafce7d835e070e995cf25256ab1c7aaa7a3e2e9cd498390e1c86f514c9b079  imports/ActualOldNativeIdentityInputRowBank432.olean
+22f69e2517690a4e63978094d7d716a9717d7315b7f1358ae11e9187828bbe55  logs/ActualOldNativeIdentityInputRowBank432.log
+```
+```
+3cb6ecdb1d3b87217f6c5d6491d1ba11d55d9f6461c215e18e608a244a4239f4  imports/ActualOldNativeActiveForestZero432.lean
+d7dea07cfeab09a596192fe2043e56ef3b547508dd7482bd7dc45f4844a6b43a  imports/ActualOldNativeActiveForestZero432.olean
+49fea965bd59dfc3c2021410c98c0d58aac2c4efb742841f7414a98bfa6a8e2d  logs/ActualOldNativeActiveForestZero432.log
+```
+```
+fc530ce267dd6e1b2c78e77b902bf139332e51100bfac4f33614728c46748025  imports/ActualOldNativeSelectedFlatActionPointwise432.lean
+49793b2e7388f7047d57ba25d266fc93bb6afe0af19197c40e80311c96adeba3  imports/ActualOldNativeSelectedFlatActionPointwise432.olean
+ce1ab24ea9ba0ebdc01072f6d48604a5719fcbf527b31b4f9bdd376a68b06677  logs/ActualOldNativeSelectedFlatActionPointwise432.log
+```
+```
+286186dbb20078712e4dab72801dc1674d811489a776681e3945c33253eb41e2  imports/ActualOldNativeParentPathLipschitz432.lean
+5bc3eb9244adc74f0c2573121fb2ee5262f467765d807f4b79f0ada2bb8d8700  imports/ActualOldNativeParentPathLipschitz432.olean
+3324fb832f5d59c3efa8212ce736984d2f1bdb66ca41352057c9cdac7c0b76ec  logs/ActualOldNativeParentPathLipschitz432.log
+```
+```
+5e9d8ffac1c5cfd55bc5aa1652994e13ce7a498aab7a3762bdb1ef3869e14296  imports/ActualOldNativeRegisteredFaceAnchor432.lean
+3f43dc664e2990ffbea8597b0789af4a1f134d407a6302e0708a15c24546e83b  imports/ActualOldNativeRegisteredFaceAnchor432.olean
+58b498a66a6936c639a3c5ced5934f960e2918889e556d81441a226f89794027  logs/ActualOldNativeRegisteredFaceAnchor432.log
+```
+```
+4ff8d0afeb5a9a2a268e2b53b215845ca24db2ccc1ca369f55b9779cf5459675  imports/ActualOldNativeDirectFaceReadCore432.lean
+db66107f8059ddfe2c1f8039ca9a5e124b85c21f23e4d93b027821b7d8cbb433  imports/ActualOldNativeDirectFaceReadCore432.olean
+a3740724b55a56c75ba307b0caf48bb1b29dd38a9f9c4b946b9e32c1d5cfca68  logs/ActualOldNativeDirectFaceReadCore432.log
+```
+```
+deb1c64428c0b86e92dd0cfb0117868cac6d4d784e826fbcb25d4dec938b1a00  imports/ActualOldNativeLocalColumnBank432.lean
+2794f511ffef363e9b831fa0223631e30379dc3f44a0047b9a777aec28765b56  imports/ActualOldNativeLocalColumnBank432.olean
+30c28f29757187fc7fe45ec1180b7bdd77a50ba3569b2416d382aac6966362f9  logs/ActualOldNativeLocalColumnBank432.log
+```
+```
+db8fb542bbf2a73e44a33ae55aef3b64a1420691fbff1a8b24cef2ba74d0c288  imports/ActualOldNativeLocalPatchParentAnchors432.lean
+bae1bd772e842abccc53b7e77ece3414449a627c7383a53cf904aef4944384a7  imports/ActualOldNativeLocalPatchParentAnchors432.olean
+9b8b1e834f564de041362ff962e75c4bc561e1053c98c5656da9caeaf0db9f35  logs/ActualOldNativeLocalPatchParentAnchors432.log
+```
+```
+efcfd84478616913ef31c87e2d9f15e54ddac8c486e884374a7da67f52b7f3df  imports/ActualOldNativeLocalRowOverlap432.lean
+f72c294775188ca3d853e524b96c90cbdfc9623ecf8a0902b0c6448c75f072fe  imports/ActualOldNativeLocalRowOverlap432.olean
+08d5de63ec61e0ed3b4fccad1769c632de690b1a87e3e90cb2734292a3119bba  logs/ActualOldNativeLocalRowOverlap432.log
+```
+```
+57f8b701eadf989ce48d070bd57257dd0da691393e8aaf02dccd2bc8c0b4063f  imports/ActualOldNativeSelectedPatchProfiles432.lean
+9df52a98afc88c5ac35d6b9006f418a65b560cccb94817c279f5013b7091e0a4  imports/ActualOldNativeSelectedPatchProfiles432.olean
+72863ea01aacc7855ee3abd93a0cdca7284c329dbb6c9e26b501db09204d12c7  logs/ActualOldNativeSelectedPatchProfiles432.log
+```
+```
+657c5b409e28a61ae5a2565f7de72daa8b39a3786e90d2439be5b2d2eb0b8e8b  imports/ActualOldNativeSelectedPatchCaps432.lean
+157fa775b312f6c5f62a7688220f0d14d0cee6283f6ea7d00ba06feee976a945  imports/ActualOldNativeSelectedPatchCaps432.olean
+1f04e595b85939e601af5fb658f544b908db5da8d9825d26a170b1252f4006ce  logs/ActualOldNativeSelectedPatchCaps432.log
+```
+```
+982a4271780071ab9da322cad3b96d7f7bb3e34e5bf840a30027502025a1413f  imports/ActualOldNativeAllColorPatch432.lean
+15a4f606eb69612d847380adfbb83ff2cb4fc53ef21ea7dc663afd9b49070ba4  imports/ActualOldNativeAllColorPatch432.olean
+c9463a34d542139f80bfa6606c6596b071af9981d6cb8f4eeeb61f26ec5bdd58  logs/ActualOldNativeAllColorPatch432.log
+```
+```
+6559f490a3020b325703c54930dfaae13d09fd4ab921748b6a33c69248208e7a  imports/ActualOldNativeLocalAdjointNorm432.lean
+b571a464d4ac4bdd2bd4290f004462580c8c9ee29536f74f281c7981628729b1  imports/ActualOldNativeLocalAdjointNorm432.olean
+626168224bf9b6890f0374390d73a12c585bef5dd1b55494a971c4f8b0c900f5  logs/ActualOldNativeLocalAdjointNorm432.log
+```
+```
+a0bdc1716bdaf2501a358a4c507a264d08623527c44a03d7f52aa5b94d7658cb  imports/ActualOldNativeUniformFlatConstant432.lean
+fa1016be71bb9968b22c7cd7b77545be5d925d9843b38db4ec48edd3dbcf322a  imports/ActualOldNativeUniformFlatConstant432.olean
+5218fe9503e36607d7927e61371590a913734037db8492431e50a0bdb562688b  logs/ActualOldNativeUniformFlatConstant432.log
+```

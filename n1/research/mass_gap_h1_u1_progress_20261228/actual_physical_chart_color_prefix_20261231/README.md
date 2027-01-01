@@ -1,0 +1,3 @@
+# Actual physical chart and correlated owner prefix
+
+Analytical source and uncompiled exact Lean client candidates. The scalar interval-FTC client and actual selector arithmetic are being replayed separately; the imported donor chain and physical quantitative estimates are not assumed complete. Independent Cold2 review accepts the physical quaternion angle/cos/sinc and normalized Haar chart derivations, and Author/B1 accept the literal four-color correlated instruction, shared prefix, and one-soft mass-one identity. The native compilation of the full linked chart/conditional path and the quantitative fitted remainder remain separate. No T or U1 gate credit.

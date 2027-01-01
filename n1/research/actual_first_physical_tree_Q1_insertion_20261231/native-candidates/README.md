@@ -1,0 +1,3 @@
+# Native source candidates (not a verification package)
+
+These 34 exact source files match the SHA-256 manifest in the parent directory. They were produced and source-reviewed as physical tree/Q1 insertion candidates, preserving the literal actual chosen raw tree and protected per-record geometry. They are not claimed compiled, accepted new theorem gates, or full physical source closure. Several small isolated replays timed out; no native verdict inferred. Use the ordered dependency graph and explicitly named original source receipts in the parent manifest; do not import duplicate old monolithic modules. All new files are archived for continuity and independent review. No score change.

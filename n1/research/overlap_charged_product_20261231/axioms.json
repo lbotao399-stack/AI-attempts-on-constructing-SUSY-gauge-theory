@@ -1,0 +1,552 @@
+{
+  "MarkedProduct.abel_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.actual_power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.aligned_of_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.at_ends": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.at_level": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.backward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.beta_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.block": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.both_sides": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.bounded_center": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.by_parts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.calibrated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.cap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.ceiling_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.charged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.closed_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.column_cap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.common_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.common_projection": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.compare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.compatible_ends": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.cost_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.difference_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.diverges": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.divide_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.erased": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.even_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.exp_prefix": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.expansion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.finite_factors": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.first_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.floor_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.for_estimates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.fraction_range": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.from_layers": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.from_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.grid_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.growth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.half_iteration": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.harmonic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.high_hit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.high_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.inverse_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.join": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.last_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.layer_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.len_min": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.len_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.len_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.linear_late": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.log_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.loop_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.loop_of_local": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.low_hit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.low_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.no_power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.no_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.normalized": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.odd_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.of_registered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.on_level": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.on_source": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.on_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.original_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.oscillating_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.pair_of_product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.pair_of_selected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.phase_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.placed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.placement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.polynomial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.positive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.prefixSum_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.prefix_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.ratio": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.read_cap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.relative_of_tendsto": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.rescale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.reverse_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.sampled_loop": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.scalar_abs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.scale_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.selected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.short_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.shrink": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.single_source": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.sum_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.survives": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.tail_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.target_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.target_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.telescope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.thresholds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.tier_large": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.tier_linear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.to_cut": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.tol_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.two_limits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.two_read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.vanishes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.variation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.vector_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.wave_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.wave_form": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.weight_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.weight_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.weighted_center": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "MarkedProduct.within_half": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

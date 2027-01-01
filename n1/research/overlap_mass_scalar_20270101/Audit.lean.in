@@ -1,0 +1,162 @@
+import MassScalar.Final
+import MassScalar.Previous
+import ChargedWave.Final
+import LatticeOpen.Conditions
+
+/-! Compare the exact family inputs, estimate records, data fields and consumer types. -/
+
+#conditions
+
+open Lean Elab Command Meta
+open LatticeGap LatticeDag.Energy
+
+example {F : CouplingFamily} (S : Disk F) (l K : ℕ) (C : ℝ) :
+    PressureRatio.PressureFive S l K C ↔ ∃ u, PressureRatio.FiveAt S l K C u := Iff.rfl
+
+run_cmd do
+  let env ← getEnv
+  let patch (t : Expr) := t.replace fun e =>
+    if e.isConstOf ``MassScalar.ReducedOpen then some (mkConst ``ChargedWave.WaveOpen)
+    else if e.isConstOf ``MassScalar.ReducedZero then some (mkConst ``ChargedWave.WaveZero)
+    else if e.isConstOf ``MassScalar.ReducedData then some (mkConst ``ChargedWave.WaveData)
+    else none
+  let oldT := ``LatticeDag.Action.HalfT
+  let newT := ``MassScalar.LocalT
+  let names := getStructureFields env oldT
+  unless names == #[`φ_scalar,`R_vector,`chiral,`δR,`J_trace,`δbJ] &&
+      names.extract 2 6 == getStructureFields env newT do
+    throwError "different multiplet fields"
+  for n in getStructureFields env newT do
+    let a := (← getConstInfo (newT ++ n)).type
+    let b := (← getConstInfo (oldT ++ n)).type
+    let p := a.replace fun e => if e.isConstOf newT then some (mkConst oldT) else none
+    unless p == b do throwError "changed condition {n}"
+    logInfo m!"same inner condition {n}"
+  let some (.defnInfo u) := env.find? ``MassScalar.LocalMultiplet | throwError "new body"
+  let some (.defnInfo v) := env.find? ``LatticeDag.Action.HalfMultiplet | throwError "old body"
+  let e := u.value.replace fun x => if x.isConstOf newT then some (mkConst oldT) else none
+  unless e == v.value do throwError "different coefficient or selection quantifiers"
+  logInfo "PASS multiplet binder comparison"
+  for (old, new) in [(``ChargedWave.WaveData, ``MassScalar.ReducedData),
+                     (``ChargedWave.WaveOpen, ``MassScalar.ReducedOpen),
+                     (``ChargedWave.WaveZero, ``MassScalar.ReducedZero)] do
+    let fields := getStructureFields env new
+    let rename (f : Name) :=
+      if f == `localMultiplet then `halfMultiplet else if f == `toReducedData then `toWaveData else f
+    unless fields.map rename == getStructureFields env old do throwError "different fields in {new}"
+    for f in fields do
+      let a := (← getConstInfo (new ++ f)).type
+      let b := (← getConstInfo (old ++ rename f)).type
+      if f == `localMultiplet then
+        let h := a.replace fun e =>
+          if e.isConstOf ``MassScalar.LocalMultiplet then some (mkConst ``LatticeDag.Action.HalfMultiplet) else none
+        unless patch h == b && h != a do throwError "programme or name changed for {f}"
+        logInfo m!"replaced {new} {f}"
+      else
+        unless patch a == b do throwError "projection mismatch at {new} {f}"
+        logInfo m!"retained {new} {f}"
+  for (new, build, old) in [
+      (``MassScalar.final_of_massless_reduced, ``MassScalar.existence_of_massless_reduced,
+       ``ChargedWave.final_of_massless_wave),
+      (``MassScalar.final_of_open_reduced, ``MassScalar.existence_of_open_reduced,
+       ``ChargedWave.final_of_open_wave),
+      (``MassScalar.final_of_massless_averaged_reduced, ``MassScalar.existence_of_massless_averaged_reduced,
+       ``ChargedWave.final_of_massless_averaged_wave),
+      (``MassScalar.final_of_open_averaged_reduced, ``MassScalar.existence_of_open_averaged_reduced,
+       ``ChargedWave.final_of_open_averaged_wave)] do
+    let a := (← getConstInfo new).type
+    let b := (← getConstInfo old).type
+    let c := (← getConstInfo build).type
+    let h := c.replace fun e => if e.isConstOf ``LatticeGap.Existence then some (mkConst ``LatticeGap.Final) else none
+    unless a != b && patch a == b && h == a && c != a do throwError "outer type mismatch at {new}"
+    logInfo m!"matched {build} {new} {old}"
+
+elab "#previous_leaves" : command => do
+  let env ← getEnv
+  for (thm, groups) in [(``ChargedWave.final_of_open_wave, [("family", ``PressureRatio.PressureFive), ("programme", ``ChargedWave.WaveOpen)]),
+      (``ChargedWave.final_of_massless_wave, [("", ``PressureRatio.PressureFive), ("massless", ``ChargedWave.WaveZero)])] do
+    let type := (← getConstInfo thm).type
+    let last ← liftTermElabM (forallTelescope type fun _ t => return t.isConstOf ``LatticeGap.Final)
+    unless last do throwError "the conclusion of {thm} is not LatticeGap.Final"
+    for (group, s) in groups do
+      unless type.getUsedConstants.contains s do throwError "{s} is not a hypothesis of {thm}"
+      unless group.isEmpty do
+        let record := if s == ``PressureRatio.PressureFive then ``PressureRatio.FiveAt else s
+        for f in getStructureFieldsFlattened env record (includeSubobjectFields := false) do logInfo m!"previous {group} {f}"
+  if (← getConstInfo ``ChargedWave.final_of_massless_wave).type.getUsedConstants.any fun c => c == ``ChargedWave.WaveOpen || c == ``LatticeOpen.OpenLeaves || c == ``LatticeDag.Ordered.MassComparisonO || c == ``LatticeDag.Ordered.Contact then
+    throwError "final_of_massless_pressure mentions a leaf about positive mass"
+
+#previous_leaves
+
+elab "#current_leaves" : command => do
+  let env ← getEnv
+  for (thm, groups) in [(``MassScalar.final_of_open_reduced, [("family", ``PressureRatio.PressureFive), ("programme", ``MassScalar.ReducedOpen)]),
+      (``MassScalar.final_of_massless_reduced, [("", ``PressureRatio.PressureFive), ("massless", ``MassScalar.ReducedZero)])] do
+    let type := (← getConstInfo thm).type
+    let last ← liftTermElabM (forallTelescope type fun _ t => return t.isConstOf ``LatticeGap.Final)
+    unless last do throwError "the conclusion of {thm} is not LatticeGap.Final"
+    for (group, s) in groups do
+      unless type.getUsedConstants.contains s do throwError "{s} is not a hypothesis of {thm}"
+      unless group.isEmpty do
+        let record := if s == ``PressureRatio.PressureFive then ``PressureRatio.FiveAt else s
+        for f in getStructureFieldsFlattened env record (includeSubobjectFields := false) do logInfo m!"current {group} {f}"
+  if (← getConstInfo ``MassScalar.final_of_massless_reduced).type.getUsedConstants.any fun c => c == ``MassScalar.ReducedOpen || c == ``LatticeOpen.OpenLeaves || c == ``LatticeDag.Ordered.MassComparisonO || c == ``LatticeDag.Ordered.Contact then
+    throwError "final_of_massless_wave mentions a leaf about positive mass"
+
+#current_leaves
+
+elab "#selection_conditions" : command => do
+  let env ← getEnv
+  let skip : List Name := [``LatticeGap.Final, ``MassScalar.ReducedZero, ``MassScalar.ReducedOpen, ``MassScalar.ReducedData, ``PressureRatio.PressureFive, ``ChargedWave.WaveData, ``ChargedWave.WaveOpen, ``ChargedWave.WaveZero, ``LatticeOpen.OpenLeaves, ``LatticeOpen.MasslessLeaves, ``LatticeOpen.CommonLeaves,
+    ``LatticeDag.Energy.Choice, ``LatticeGap.Selection, ``LatticeGap.Mixture]
+  let own (c : Name) : Bool := [`MassScalar, `ChargedWave, `SparseRunning, `PressureRatio, `VacuumShare, `TrialShift, `RealSlopes, `FirstPeriod, `MagneticVacuum, `SlopeSelection, `PeriodicTests, `FixedWords, `LatticeGap, `LatticeDag, `LatticeOpen, `XuGap, `GoT, `Recon].contains c.getRoot && !skip.contains c
+  for (category, thm) in [
+      ("plain_zero", ``ChargedWave.final_of_massless_wave),
+      ("reduced_zero", ``MassScalar.final_of_massless_reduced),
+      ("plain_open", ``ChargedWave.final_of_open_wave),
+      ("reduced_open", ``MassScalar.final_of_open_reduced),
+      ("old_zero", ``ChargedWave.final_of_massless_averaged_wave),
+      ("new_zero", ``MassScalar.final_of_massless_averaged_reduced),
+      ("old_open", ``ChargedWave.final_of_open_averaged_wave),
+      ("new_open", ``MassScalar.final_of_open_averaged_reduced)] do
+    let mut todo : Array Name := #[]
+    let mut names : Array Name := #[]
+    let type := (← getConstInfo thm).type
+    todo := todo ++ type.getUsedConstants
+    -- hypotheses of the theorem that are propositions and no structure, without `rest`, which contains the leaves
+    names := names ++ (← liftTermElabM (forallTelescope type fun xs _ => xs.filterMapM fun x => do
+        let t ← inferType x
+        let plain := match t.getAppFn.constName? with
+          | some s => !isStructure env s
+          | none => true
+        let leaves := t.getUsedConstants.any fun c => c == ``MassScalar.ReducedZero || c == ``MassScalar.ReducedOpen || c == ``ChargedWave.WaveOpen || c == ``ChargedWave.WaveZero
+        -- The existential family input is checked and counted with the estimate records above.
+        if plain && !leaves && !t.isAppOf ``PressureRatio.PressureFive && (← isProp t) then return some (`hypothesis ++ (← x.fvarId!.getUserName)) else return none))
+    let mut seen : NameSet := {}
+    while h : 0 < todo.size do
+      let c := todo[todo.size - 1]
+      todo := todo.pop
+      if seen.contains c || !own c then continue
+      seen := seen.insert c
+      let some info := env.find? c | continue
+      if isStructure env c then
+        let ctor := getStructureCtor env c
+        let (found, used) ← liftTermElabM (forallTelescope ctor.type fun xs _ => do
+          let mut found : Array Name := #[]
+          let mut used : Array Name := #[]
+          for x in xs[ctor.numParams:] do
+            let t ← inferType x
+            used := used ++ t.getUsedConstants
+            let nested := match t.getAppFn.constName? with
+              | some s => own s && isStructure env s
+              | none => false
+            if (← isProp t) && !nested then found := found.push (c ++ (← x.fvarId!.getUserName))
+          return (found, used))
+        names := names ++ found
+        todo := todo ++ used
+      else if let .defnInfo d := info then
+        -- types and propositions are unfolded, other functions are not
+        if ← liftTermElabM (forallTelescope info.type fun _ t => return t.isSort) then todo := todo ++ d.value.getUsedConstants
+    for x in (names.map toString).qsort (· < ·) |>.toList.eraseDups do logInfo m!"{category} {x}"
+
+#selection_conditions

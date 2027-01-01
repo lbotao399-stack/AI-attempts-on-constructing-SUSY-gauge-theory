@@ -1,0 +1,25 @@
+ActualOrdinaryA0NativeCenteredRootWeightedPrice432.lean:157:14: warning: This simp argument is unused:
+  Finset.sum_ite_eq'
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵i̵t̵e̵_̵e̵q̵'̵,̵n̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵[̲n̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualA0NativePhysicalResidueInjectiveOnParent432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualA0NativeFineSourceSpinCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualA0NativeRootCompleteRow432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualA0NativeRootCompleteColumn432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFlagshipBareA0NativeCenteredRootWeightedPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualHardTwoA0NativeCenteredRootWeightedPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

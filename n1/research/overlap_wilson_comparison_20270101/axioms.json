@@ -1,0 +1,432 @@
+{
+  "WilsonCompare.Gram.cover": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.Iso.bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.Iso.error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.Iso.gram": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.Iso.index": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.Iso.intertwines": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.Iso.norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.Iso.one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.Iso.square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.Tight.gram": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.Tight.small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.ad_difference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.admitted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.back_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.backward_minus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.backward_plus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.backward_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.blend_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.blend_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.block_commutator": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.carry_add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.carry_herm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.chord_formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.chord_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.chord_square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.close": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.close_shifts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.coefficient_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.commutator": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.compare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.conjugates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.continuous_blend": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.correction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.defect_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.defect_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.defect_quadratic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.distance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.divided": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.fund_difference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.hamiltonian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.hermitian_blend": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.inc_formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.inc_norm_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.interpolate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.intertwine_power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.intertwine_rest": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.intertwine_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.left_branch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.minus_back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.minus_backward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.minus_move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.minus_natural": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.minus_plus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.minus_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.minus_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.natural": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.near": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.nonnegative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.norm_blend": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.parts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.physical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.plus_back": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.plus_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.plus_minus": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.plus_move": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.plus_natural": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.plus_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.plus_star": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.positive_blend": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.quadratic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.real_colour": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.rect_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.reverse_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.right_branch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.rotation_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.scalar_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.scale_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.seam": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.separate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.summable_sign": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.trace_entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.transfer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.transfer_shifts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "WilsonCompare.unit_rect": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

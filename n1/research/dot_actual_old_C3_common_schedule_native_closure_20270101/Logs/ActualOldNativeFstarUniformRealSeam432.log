@@ -1,0 +1,10 @@
+ActualOldNativeFstarUniformRealSeam432.lean:58:67: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵,̵a̵c̵t̵u̵a̵l̵H̵i̵s̵t̵o̵r̵y̵A̵l̵i̵a̵s̵W̵r̵a̵p̵4̵3̵2̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵j̵,̵h̵w̵]̵[̲d̲,̲ ̲a̲c̲t̲u̲a̲l̲H̲i̲s̲t̲o̲r̲y̲A̲l̲i̲a̲s̲W̲r̲a̲p̲4̲3̲2̲,̲ ̲h̲j̲,̲ ̲h̲w̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualOldNativeFstarUniformRealSeam432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

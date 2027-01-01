@@ -1,0 +1,63 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 41 TrialShift source and object pairs
+PASS 32 VacuumShare source and object pairs
+PASS 36 PressureRatio source and object pairs
+PASS 45 SparseRunning source and object pairs
+PASS 42 ChargedWave source and object pairs
+PASS 133 original fit and local reset modules
+checked MarkedProduct.CommonCut 3
+checked MarkedProduct.Abel 4
+checked MarkedProduct.Harmonic 8
+checked MarkedProduct.Oscillation 6
+checked MarkedProduct.Couplings 4
+checked MarkedProduct.Index 4
+checked MarkedProduct.Expansion 3
+checked MarkedProduct.Local 2
+checked MarkedProduct.Placement 6
+checked MarkedProduct.Cancel 4
+checked MarkedProduct.Inverse 4
+checked MarkedProduct.Spin 4
+checked MarkedProduct.Power 5
+checked MarkedProduct.Rescale 3
+checked MarkedProduct.Long 3
+checked MarkedProduct.Incompatible 3
+checked MarkedProduct.Tiers 3
+checked MarkedProduct.Relative 2
+checked MarkedProduct.Endpoints 4
+checked MarkedProduct.Sharp 5
+checked MarkedProduct.Grid 3
+checked MarkedProduct.PrefixLimits 4
+checked MarkedProduct.Single 2
+checked MarkedProduct.Product 2
+checked MarkedProduct.Selected 4
+checked MarkedProduct.FreeScale 4
+checked MarkedProduct.AtLimit 2
+checked MarkedProduct.Original 3
+checked MarkedProduct.Branches 3
+checked MarkedProduct.Entry 3
+PASS 110 individual and joint reports
+Rechecked 30 sources, 110 reports and the joint list. Resumed from corrected Scope.lean
+PASS retained projections and programmes. Same theories and name roster for charged.
+leaves massless: 24 -> 24, charged projection unchanged by this supplement
+leaves programme: 25 -> 25, charged projection unchanged by this supplement
+PASS exact type of WaveData.charged
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+price dependency check passed, 15199 constants
+finite dependency check passed, 46514 constants
+limit dependency check passed, 47168 constants
+controls dependency check passed, 14263 constants
+kernel input 110 roots, 47340 constants
+kernel accepted 110 roots, axioms #[propext, Classical.choice, Quot.sound]
+PASS 30 modules with identical sources, objects and reports

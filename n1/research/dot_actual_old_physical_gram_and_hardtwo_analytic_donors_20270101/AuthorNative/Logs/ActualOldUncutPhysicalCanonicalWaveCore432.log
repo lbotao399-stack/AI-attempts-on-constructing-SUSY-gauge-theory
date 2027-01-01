@@ -1,0 +1,12 @@
+ActualOldUncutPhysicalCanonicalWaveCore432.lean:25:219: warning: This simp argument is unused:
+  Complex.zero_im
+
+Hint: Omit it from the simp argument list.
+  simp only [Complex.mul_re, ̲Complex.mul_im, ̲Complex.I_re, ̲Complex.I_im, ̲Complex.ofReal_re,
+  ̲ ̲ ̲ ̲ ̲Complex.ofReal_im, ̲Complex.natCast_re, ̲Complex.natCast_im, ̲Int.cast_zero, ̲sub_zero, ̲zero_mul,
+  ̲ ̲ ̲ ̲ ̲mul_zero, ̲sub_self, ̲sub_zero, ̲one_mul, ̲zero_add,C̵o̵m̵p̵l̵e̵x̵.̵z̵e̵r̵o̵_̵i̵m̵,̵ ̲Real.exp_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldUncutCanonicalOneWave432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

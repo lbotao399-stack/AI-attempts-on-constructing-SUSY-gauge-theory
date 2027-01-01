@@ -1,0 +1,92 @@
+elaboration took 110ms
+attribute application took 151ms
+attribute application took 109ms
+elaboration took 298ms
+attribute application took 128ms
+elaboration took 1.11s
+elaboration took 676ms
+elaboration took 167ms
+linting took 423ms
+'Step17Source.Occupied.HardTwo.actualOldWeakSharedWitnessBankFromReads432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 143ms
+attribute application took 532ms
+attribute application took 102ms
+elaboration took 431ms
+elaboration took 239ms
+elaboration took 356ms
+attribute application took 107ms
+elaboration took 1.21s
+linting took 544ms
+elaboration took 152ms
+tactic execution of Mathlib.Tactic.Positivity.positivity took 157ms
+attribute application took 1.47s
+elaboration took 559ms
+elaboration took 224ms
+elaboration took 1.09s
+'Step17Source.Occupied.HardTwo.actualOldWeakSharedBankPredictorNonzero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ActualOldWeakSharedBankPhysicalComplete432.lean:155:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldCompactBasedPairMatrix432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualOldOrderedCompactBasedGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldCompactExpGauge432' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 233ms
+attribute application took 115ms
+elaboration took 191ms
+attribute application took 139ms
+attribute application took 137ms
+elaboration took 818ms
+elaboration took 392ms
+typeclass inference of CoeT took 462ms
+attribute application took 158ms
+elaboration took 772ms
+compilation (LCNF base) took 106ms
+linting took 110ms
+ActualOldWeakSharedBankPhysicalComplete432.lean:222:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldWeakSharedBankMeanZero432`:
+  [Nonempty I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+typeclass inference of DivisionMonoid took 148ms
+tactic execution of Lean.Parser.Tactic.refine took 388ms
+ActualOldWeakSharedBankPhysicalComplete432.lean:242:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+linting took 114ms
+'Step17Source.Occupied.HardTwo.actualOldWeakSharedBankCompactMinimum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 4.58s
+	compilation (IR) 14.9ms
+	compilation (LCNF base) 786ms
+	compilation (LCNF impure) 61ms
+	compilation (LCNF mono) 326ms
+	congr simp thm 5.77ms
+	elaboration 9.8s
+	fix level params 2.77ms
+	instantiate metavars 11.8ms
+	interpretation 130ms
+	let-to-have transformation 2.9ms
+	linting 1.79s
+	norm_num 26.9ms
+	overlappingInstancesLinter 178ms
+	parsing 49.3ms
+	process pre-definitions 146ms
+	share common exprs 41.5ms
+	simp 169ms
+	tactic execution 1.24s
+	tacticAnalysis 346ms
+	type checking 190ms
+	typeclass inference 3.86s

@@ -1,0 +1,25 @@
+'WeightTurn.actualOldFitKernelInvariant432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldLowerColumnProjection432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldLowerCoefficientQuarter432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldLowerResidualQuarter432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldActualTopColumnQuarter432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldColumnInverseQuarter432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldOrderedColumnInverseQuarter432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldScaledOrderedColumnInverseQuarter432' depends on axioms: [propext, Classical.choice, Quot.sound]
+<stdin>:191:12: warning: Variable name `hB` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<stdin>:197:33: warning: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵n̵o̵r̵m̵_̵m̵u̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'WeightTurn.actualOldForwardColumnProductInverse432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldOrderedColumnInverseLinearScale432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldScaledColumnInverseForward432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldColumnMatrixRowBound432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeightTurn.actualOldForwardColumnProductBound432' depends on axioms: [propext, Classical.choice, Quot.sound]

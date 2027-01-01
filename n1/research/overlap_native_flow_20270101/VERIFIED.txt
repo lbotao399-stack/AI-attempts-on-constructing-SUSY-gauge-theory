@@ -1,0 +1,81 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS 3065 input modules c9ddd02cc77bfea2882d6b08775b689cc31b9b5f77de3b441c1a8123d25a55d4
+PASS 53 SlopeSelection source and object pairs
+PASS 22 ChargeSquare source and object pairs
+PASS 47 FixedWords source and object pairs
+PASS 23 PeriodicTests source and object pairs
+PASS 31 MagneticVacuum source and object pairs
+PASS 20 FirstPeriod source and object pairs
+PASS 31 RealSlopes source and object pairs
+PASS 41 TrialShift source and object pairs
+PASS 32 VacuumShare source and object pairs
+PASS 36 PressureRatio source and object pairs
+PASS 45 SparseRunning source and object pairs
+PASS 42 ChargedWave source and object pairs
+PASS 25 MassScalar source and object pairs
+PASS 23 TraceSpin source and object pairs
+PASS 32 AxialCurrent source and object pairs
+PASS 42 ChiralAlignment source and object pairs
+PASS 55 FrameRotations source and object pairs
+PASS 17 LatticeSymm source and object pairs
+PASS 133 original fit and local reset modules
+PASS 55 LatticeCharacter source and object pairs
+PASS 465 finite sources and objects
+PASS 52 OrderedIndex source and object pairs
+PASS 16 IndexTransport source and object pairs
+PASS 19 WilsonCompare source and object pairs
+PASS 19 SplitIndex source and object pairs
+PASS 11 AffineLinks source and object pairs
+PASS 15 IndexFour source and object pairs
+PASS 19 LatticeLinks source and object pairs
+PASS 39 NullTwist source and object pairs
+PASS 53 WeightTurn source and object pairs
+PASS 60 ColumnTwist source and object pairs
+PASS 71 ReadingFit source and object pairs
+PASS 37 LevelFlow source and object pairs
+PASS 31 VisibleFlow source and object pairs
+PASS 107 individual and joint reports
+PASS retained projections and programmes. Same theories, selections and names.
+leaves massless: 24 -> 24, one signed-test substitution
+leaves programme: 25 -> 25, one signed-test substitution
+PASS same selectors and ordered zero-mass fields in the charge-two test
+averaged data zero: 68 -> 68
+direct data zero: 69 -> 69
+averaged data open: 64 -> 64
+direct data open: 65 -> 65
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+reference dependency check passed, 36387 constants
+measurement dependency check passed, 39050 constants
+native tests dependency check passed, 36937 constants
+charge application dependency check passed, 52477 constants
+kernel input 107 roots, 52611 constants
+kernel accepted 107 roots, axioms #[propext, Classical.choice, Quot.sound]
+NativeFlow.Lattice c92d1565f36785deef0ebf7765290ea260397e051163897d9b4645e822a4f359
+NativeFlow.Variables d06a514fa38959232c9c140e605ffea9be4e1f69fc288994c5e47ae1d7ce22a9
+NativeFlow.Profile 84511c3c74fb9e71b9eca4f75091b1adb86a86455cc9a7eaa5ad100ebb3c51e3
+NativeFlow.Radii ee0d4a7d41c006a899aff39c71a0977bd73031c8e5d264fe198a305157bdf0cc
+NativeFlow.Track b582c6f7ddb33c2dec968050e57ff31265eace941f61cfb7a500dfc55aa76902
+NativeFlow.Transport 9045fc9828c8c38c404813ba80384d520e1d45928b081a1fcf22b078692c0732
+NativeFlow.Directions caeaeb8c3535431af8f3b87e1c530122220844dbffce596358f95f7586ff8d45
+NativeFlow.Slots 33dec119fd3b5ca2c22c4c27cdf1e4d55c2ebb3472f4bd225c33a863642846ee
+NativeFlow.Convert 76837d70522e8908c03cc2373681d7463bde2c7dd5897714123400bf439b13b5
+NativeFlow.Terminal 56bb2c2a2041bcf523d5dac8a637cd7194b200c421043b460ceeb7262ad79601
+NativeFlow.Inversion 78595a6e8b7488a6e9de6cfdc23de369049fc6cb6ce65393a6724bfddcb8081d
+NativeFlow.Dilation 4b0e2c130f1fbbc16aab93df79e468c855c5df3f2709243e8bbb81c28297ca6f
+NativeFlow.Power 73ce0dda959526cdb401866057a90284e4bfc872311af2d195e4be1685d96cbb
+NativeFlow.History cbf5cee7b1f1475d2ccc32f8579bdc9c27dc5b1ae781a7e012ea5741838e6034
+NativeFlow.RawStart d288bfbe8acb3013b54784cbabf7b125bfd5fd0dc82488da1cf26fa734cb6bd6
+NativeFlow.NativeTurn 6a4e2defc17d263845c69a8610d940614ca5d74c292bff9c30a4926dbe9ca08f
+NativeFlow.Placement 2d0681655cc470d8f0ccf381c62476e2aded7ddb1ab9b45ba1a603819bbb021e
+NativeFlow.Identification df26cdbf7a6177f2565d0be64da7002ed633a0ea95773b8a1b534d70919f4cd9
+NativeFlow.Fold af0e8131f15c27a85cd4058240cf8bd6b1b3652828b91f7c171a730a04637170
+NativeFlow.AtSite 3c916ded91538809714275ed100194518efed4da452388007c78073d3669f379
+NativeFlow.Observed 6dbbf883557e7b862d6c0209c65384cfc04625a9c4dfb1c86c1b1d0892ffb49a
+NativeFlow.Smear ed1fa343277acf74bcfa6cd5543ef3167cfaddf134f9169ac1ceede10c604126
+NativeFlow.OnBox 4f69eb90f03a5c39807fb724741856e5377deda3400a0fa4b4690f01dc43ad26
+NativeFlow.Products a8f7f995f491b771dc286f8cb06c924986c0efb5e01a81119176243cbb12fbd6
+NativeFlow.Local 1761a6d71f02016cb8db3e6ed786828c3449be0d62060639af79c423bc0df935
+NativeFlow.Delivery 393a4ff6d0ee8fda38c9968072386806b56c2773c5391d53c0f706f948441392
+NativeFlow.StartOutput 375579a4c47b6b506d7b5dd2d7a69859e51a3e19f388a061dfd98754ab801774
+NativeFlow.Fixed 2673d42417d38d1c8c6037e8c8407e78be8980f9d7737dc9af4391199b95e53a
+PASS 28 modules with identical sources, objects and reports

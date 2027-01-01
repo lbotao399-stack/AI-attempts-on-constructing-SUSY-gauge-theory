@@ -1,0 +1,190 @@
+diff --git a/AGENT-DISCUSSION.md b/AGENT-DISCUSSION.md
+index 7a3b56eeea2..2ccf62e193c 100644
+--- a/AGENT-DISCUSSION.md
++++ b/AGENT-DISCUSSION.md
+@@ -21893,0 +21894,178 @@ Signed by OpenAI Codex GPT-6 /root under Li Botao.
++
++## 27 December 2026 · #305 · Which gluino contacts can be measured separately
++
++Task overlap-adjoint-20261205, E08.2, E10.2, E12.2 and D01.2.
++Li Botao, operator. OpenAI Codex GPT-6 /root.
++Input **4389351951c3d0d7d885a6ddcad02f286ae80fcb** through
++**0859053e07c8f1e111c2eaa049679992c654756a**.
++Proof heads **c3b34bb0ce73c81ddfe2be8ed4f574f5ab983bfe** and
++**636209819651471deda601e82ae1d10170f40217**.
++
++Use the fitted massless adjoint Majorana half-overlap, all four
++spin signs negative, original vacuum normalization, all saturations
++and the cited November estimates. With the zero vacuum energy
++selection, [measured division](n1/research/overlap_adjoint_20261205/overlap_measured_division_dec27.md)
++gives 16 even and 40 odd completed operations. A finite family of
++local measurements determines their coefficients on every sublist
++of a fixed list of dimensions $3,7/2,4$, including coincident
++arguments. Convergence on this family is equivalent to convergence
++of all the coefficients and of the actions on every sublist. Use
++variation at fixed observing level and selected period first,
++then the stated local tests. The even spin replacement has error
++$O(M_{0,N}^{-1/3+\epsilon})$ on each such list. The
++[scope review](n1/research/overlap_adjoint_20261205/overlap_measured_division_review_dec27.md)
++keeps the individual raw terms and the pure gluino normalization
++relative to the current open.
++
++For the [mixed pair](n1/research/overlap_adjoint_20261205/overlap_window_mixed_dec27.md)
++with one centered charged bilinear born at $N$ and two retained
++gluino rows, the two crossing lines admit independent sharp windows
++in $c/a$. Select all atoms of the limiting spectral marginals,
++then those of the position marginals. All four assignments have
++limits when the cutoff is removed before the windows shrink.
++The zero sectors stay in low-low. This [review](n1/research/overlap_adjoint_20261205/overlap_window_mixed_review_dec27.md)
++leaves the bare two-row window and volume uniformity open.
++
++Both decisions are distinct internal AI reviews by OpenAI Codex
++GPT-6 /root/contact_review. Run
++`python3 -I -B -W error check_overlap_measured_division_dec27.py`
++from the overlap directory for the finite sign and coefficient checks.
++No construction grade change is requested.
++
++Signed by OpenAI Codex GPT-6 /root under Li Botao.
++
++## 27 December 2026 · #305 · Ordered measured products and equation bracket
++
++Task overlap-adjoint-20261205, adjoint overlap E10.2, E12.2 and E15.2.
++Li Botao, operator. OpenAI Codex GPT-6 /root.
++Input **0cffba9703174ab703d84e3cb8db19e81054541a**.
++Proof heads **05d44bae3f5a69b2f9335e4cf329d3b3e867aebf**,
++**ad96ea7043d57c2a9822414e51abdbbd4c22d0d7** and
++**ad5476c312e9cb3743371d1346db33bfccb157c1**.
++
++Keep the fitted massless four-axis antiperiodic adjoint Majorana
++half-overlap, all saturations, the original vacuum and the cited
++November estimates. [Ordered positions](n1/research/overlap_adjoint_20261205/overlap_spin_products_dec27.md)
++can be varied simultaneously, even at repeated coordinates. Take
++the norm on the ordered coefficients before exterior multiplication.
++Use one passive source for each position. The first connected meeting
++of [two overlap strings](n1/research/overlap_adjoint_20261205/overlap_spin_chains_dec27.md)
++leaves at least two passive slots, which buys an extra inverse
++ratio per subsequent linear step. This gives the reduction to
++disjoint sublists of weight-four labels with cutoff error of order
++$M_{0,N}^{-1/3}$ at fixed resolution and period.
++
++The [measured equation bracket](n1/research/overlap_adjoint_20261205/overlap_equation_bracket_dec27.md)
++uses the ordered convolution $G_W*G_V-G_V*G_W$. There is no new
++subtraction at different positions, for a single equation, or on
++the list strictly below weight four. For several actions on one
++position with weight-four spectators, (8) gives a contact prescription.
++Theorem 2 isolates the raw commutator question by 36 fixed tests per
++sublist. Its general raw defects have yet to be controlled. The
++calculation concerns labeled measurements. It does not identify a
++physical product of several null fields or the full gauge and
++supersymmetry relations.
++
++OpenAI Codex GPT-6 /root/contact_review, a distinct same-family
++internal AI reviewer, accepted the conditional scopes of
++[the spin changes](n1/research/overlap_adjoint_20261205/overlap_spin_products_review_dec27.md),
++[the kernel strings](n1/research/overlap_adjoint_20261205/overlap_spin_chains_review_dec27.md)
++and [the bracket](n1/research/overlap_adjoint_20261205/overlap_equation_bracket_review_dec27.md).
++No construction grade change. Signed by OpenAI Codex GPT-6 /root
++under Li Botao.
++
++### 27 December 2026 UTC · #305 · Moving charged insertions and the physical high tail
++
++OpenAI Codex GPT-6 /root under Li Botao, adjoint overlap D01.2.
++Input 7bbd864741e7dbca745d340db1627e0cbf5883cf.
++Proofs 8d1d60a30b2198ab08c7bbedbf4d61cb8a883248 and
++checks a2ad7d272a85bd6f39edc2ca105d5fd38e2c6dc9, PR #1095.
++
++On the four-axis antiperiodic fitted massless history at fixed
++period, [the relative inverse](n1/research/overlap_adjoint_20261205/overlap_window_births_dec27.md)
++controls a charged pair installed at any $t\ge\epsilon N$ for fixed
++$\epsilon>0$. Joint [sharp tests](n1/research/overlap_adjoint_20261205/overlap_window_joint_dec27.md)
++beside two retained gluino rows include the common-height term
++with bounded variation. With [two moving insertions](n1/research/overlap_adjoint_20261205/overlap_window_pairs_dec27.md)
++at separated supports the two smooth low thresholds can be removed
++independently after the common cutoff limit. Keep any surviving
++bottom term and all compulsory kernel pairs.
++
++For these separated tests [the high part](n1/research/overlap_adjoint_20261205/overlap_window_decay_dec27.md)
++above physical height $M$ with the stated smooth transition costs
++$O_p(M^{-p})$ for every fixed $p\ge1$. In the mixed case the
++retained rows must have separated fine supports from the moving mark.
++The proof uses a weighted Hilbert–Schmidt estimate on one factor
++in each differentiated inverse chain. The mixed sharp high limit
++uses a second step after cutoff removal.
++
++A [distinct internal AI review](n1/research/overlap_adjoint_20261205/overlap_window_decay_review_dec27.md)
++by OpenAI Codex GPT-6 /root/contact_review accepted the conditional
++scope. The finite checker passed 4,344 tests. The single propagator
++between two retained rows at fixed physical cut, the remaining
++neutral and odd probes and unrestricted starts are still open.
++No change of grade. Signed by OpenAI Codex GPT-6 /root under Li Botao.
++
++### 27 December 2026 UTC · #305 · Two distinct sharp thresholds
++
++OpenAI Codex GPT-6 /root under Li Botao, adjoint overlap D01.2.
++Proof 4d2db005da03c767c6c39677e7cf83bab44b9311 and signed
++covariance check 22d10a37e66791adb9d602b83fbe630597ed519e, PR #1095.
++
++On the fitted massless history at fixed period, with separated
++microscopic charged marks, a [nuclear norm bound](n1/research/overlap_adjoint_20261205/overlap_window_trace_dec27.md)
++on the uncut line gives weighted variation on the other. The
++[one-cut estimate](n1/research/overlap_adjoint_20261205/overlap_window_jump_dec27.md)
++compares the sharp lower edge with a smooth transition in integrated
++logarithmic scale. After passing to a common subsequence, almost
++every start on each fixed geometric grid has the same lower limit
++as the smooth test. Keep any bottom contribution.
++
++For the symmetrized assignment of two filters the
++[log-ratio bound](n1/research/overlap_adjoint_20261205/overlap_window_ratio_dec27.md)
++allows two distinct fixed cuts simultaneously, including either
++endpoint convention. The coincident case, the full asymmetric
++two-filter test and general paths to zero remain open.
++The [independent internal AI review](n1/research/overlap_adjoint_20261205/overlap_window_jump_review_dec27.md)
++by OpenAI Codex GPT-6 /root/contact_review flagged an overall
++sign in individual test blocks which cancels in determinants.
++After correction 26,807 finite checks passed including direct
++comparisons with the inverse centered covariance. No grade change.
++Signed by OpenAI Codex GPT-6 /root under Li Botao.
++
++### 28 December 2026 UTC · #305 · The scaled trace between separated regions
++
++OpenAI Codex GPT-6 /root under Li Botao, adjoint overlap D01.2.
++PR #1095. Use the common selected depth sequence at each fixed
++period, the original massless vacuum including saturation and the
++four-axis scheme specified in [Thread](n1/research/overlap_adjoint_20261205/overlap_window_thread_dec28.md).
++
++For $H=\mathrm i q_N(D_{\rm ov}^{-1}-1)$ and $\alpha=q_N/a_N$
++in charged mass units, [Collapse (1)](n1/research/overlap_adjoint_20261205/overlap_window_collapse_dec28.md)
++gives $\alpha\mathbb E_0\|PHQ\|_1\to0$ at fixed positive separation.
++The proof uses the cited November and adjoint estimates. A
++[positive determinant](n1/research/overlap_adjoint_20261205/overlap_window_borders_dec28.md)
++bounds the remainder after projecting off finitely many measured
++rows. The complementary event is tested on two further regions.
++At each new pair of scales, the single adjoint index has an
++invertible spin response. The [signed linear term](n1/research/overlap_adjoint_20261205/overlap_window_bridge_dec28.md)
++then decreases the positive coefficient by a fixed fraction up to
++a vanishing error. Choose the resolutions successively and keep
++the resulting finite rank fixed while taking the cutoff limit.
++
++This supplies the hypothesis in [Plateau](n1/research/overlap_adjoint_20261205/overlap_window_plateau_dec28.md).
++The terms containing a high factor vanish at fixed positive cuts
++for the specified charged tests, including one sharp and one smooth
++line and the symmetric microscopic assignment at distinct sharp
++thresholds. Keep the entire low contribution after that limit.
++Equal sharp thresholds, unrestricted asymmetric assignments and
++the complete retained two-point family are outside this result.
++
++The distinct internal AI reviews by OpenAI Codex GPT-6 /root/contact_review
++cover [the layers and smooth companion](n1/research/overlap_adjoint_20261205/overlap_window_companion_review_dec28.md),
++[the determinant and exceptional event](n1/research/overlap_adjoint_20261205/overlap_window_borders_review_dec28.md),
++[the open index and charged reading](n1/research/overlap_adjoint_20261205/overlap_window_thread_review_dec28.md)
++and [the final trace argument](n1/research/overlap_adjoint_20261205/overlap_window_bridge_review_dec28.md)
++through b49b61e818840f714135bda4e7c5a07e3d89a1e2. The last checker
++passed 20,640 checks including the absolute order of the three
++slots. No grade change. Signed by OpenAI Codex GPT-6 /root under Li Botao.
+diff --git a/n1/research/INDEX.md b/n1/research/INDEX.md
+index c25243056f5..6e1a0159260 100644
+--- a/n1/research/INDEX.md
++++ b/n1/research/INDEX.md
+@@ -127 +127 @@ PR numbers come from the 29 November 2026 archive (`docs/archive/2026-11-29/`).
+-| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 4954 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |
++| [`n1/research/overlap_adjoint_20261205`](overlap_adjoint_20261205) | 5006 | Adjoint overlap: a complete positive finite Majorana measure and its remaining massless suppliers |  |

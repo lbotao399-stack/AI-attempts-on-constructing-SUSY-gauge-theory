@@ -1,0 +1,62 @@
+import B7ActualOldOrdinaryNativeWindowCore432
+import ActualOrdinaryCumulativeHeldPhysical432
+import B7ActualOldOrdinarySharedReferenceTable432
+
+noncomputable section
+namespace Step17Source.Occupied.Marked
+open XuGap.Sprint19 XuGap.ActualGeneratedAffineMask851
+  XuGap.ActualGeneratedSeedGeometry851 XuGap.ActualNativeFaceSelectorBall851
+  XuGap.ActualSelectedGramWindowBinding851
+open XuGap.ActualFiniteSU2OverlapU01
+open scoped BigOperators
+variable (N M:ℕ+)(L:ℕ)
+local instance : NeZero N.val:=⟨N.ne_zero⟩
+local instance : NeZero M.val:=⟨M.ne_zero⟩
+local instance : NeZero (2*N.val):=⟨by positivity⟩
+local instance : PseudoMetricSpace (NativeSite M.val):=nativeCoarseMetric M.val
+variable {Seed:Type}[Fintype Seed]
+
+variable {R:Type}[Fintype R]
+
+/-- The current actual old ordinary physical coordinate record:
+native true midpoint windows and active subtype, literal copied
+Ubar=Replica(V), exact same true frozen mask and physical used
+subset. A true corrected selected Rows bank on this actual chart
+is supplied by the separately registered row source, and UF is
+the actual held raw frozen field. This does not itself establish
+that required row-bank registration or positive covariance. -/
+def actualOldOrdinaryNativeHeldChart432
+    (V:Config M.val)(sites:Seed→Finset (NativeSite M.val))(r:ℝ)(tree:Link N.val→Bool)
+    (rows:Rows (ActualOldOrdinaryNativeCol432 N) R)
+    (used:Finset (ActualOldOrdinaryActiveCol432 N M L sites r tree))
+    (UF:Config N.val)(unused:ActualOldOrdinaryActiveCol432 N M L sites r tree→ℝ)
+    (y:ℝ)(hy:0<y)(cut:Paper.Lattice N):
+    ActualOrdinaryHeldPhysicalCoordinates N
+      (ActualOldOrdinaryActiveCol432 N M L sites r tree) R where
+  w:=actualOldOrdinaryNativeWindows432 N M L sites r tree
+  rows:=rows
+  used:=used
+  Ubar:=actualOldOrdinaryCopiedField432 N L V
+  UF:=UF
+  frozen:=actualFrozenLink sites L r tree
+  unused:=unused
+  y:=y
+  hy:=hy
+  cut:=cut
+
+/-- Exact same Ubar field in the old copied predictor table and
+the actual physical held coordinate record (before determining
+selected rows); the physical fit's true equality of row banks and
+same used input source is separate. -/
+theorem actualOldOrdinaryHeldCopy_eq432
+    (step:ActualOrdinaryHistoryStep)(V:Config M.val)
+    (sites:Seed→Finset (NativeSite M.val))(r:ℝ)(tree:Link N.val→Bool)
+    (rows:Rows (ActualOldOrdinaryNativeCol432 N) R)
+    (used:Finset (ActualOldOrdinaryActiveCol432 N M step.L sites r tree))
+    (UF:Config N.val)(unused:ActualOldOrdinaryActiveCol432 N M step.L sites r tree→ℝ)
+    (y:ℝ)(hy:0<y)(cut:Paper.Lattice N):
+    actualNativeFieldToPaper N cut
+      (actualOldOrdinaryNativeHeldChart432 N M step.L V sites r tree rows used UF unused y hy cut).Ubar=
+      actualOldOrdinaryCopyPaper432 step cut V:=rfl
+
+end Step17Source.Occupied.Marked

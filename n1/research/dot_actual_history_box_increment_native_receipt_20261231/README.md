@@ -1,0 +1,3 @@
+# Native exact chronological box increment receipt
+
+Lean 4.32.0, single-job `--trust=0` exact source f7c5ed2e82b1ff9973673b957cc5eac3fc8a37daec620731655871dc25bd2380, kernel build exit 0; local object SHA256 a88cffd1a73a56841206ff160b725699e2f903ff66cfca25e0aab1a667e2095e. Axiom reports for exact value and extra-prefix update in log SHA256 3a6ea3973e52b57ff7af4a272532b426ef0e0ba8e12b74a090db2e46b0ff1843 list propext, Classical.choice, Quot.sound only. Imported actual cumulative digit filter previously replayed. The exact append factor uses odd ordinary widths and monotone J; one prefix box per unit decrease. No full uniform history or physical later input claim; no score change.

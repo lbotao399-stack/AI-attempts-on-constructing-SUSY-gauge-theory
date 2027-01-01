@@ -1,0 +1,39 @@
+ActualOldRawMeanColorQuadratic432.lean:29:10: warning: This simp argument is unused:
+  actualOldSineQuatIndex432
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵S̵i̵n̵e̵Q̵u̵a̵t̵I̵n̵d̵e̵x̵4̵3̵2̵,̵q̵v̵e̵c̵,̵h̵u̵,̵C̵o̵m̵p̵l̵e̵x̵.̵c̵o̵n̵j̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵e̵g̵_̵i̵m̵]̵[̲q̲v̲e̲c̲,̲ ̲h̲u̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲c̲o̲n̲j̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲e̲g̲_̲i̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldRawMeanColorQuadratic432.lean:32:10: warning: This simp argument is unused:
+  actualOldSineQuatIndex432
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵S̵i̵n̵e̵Q̵u̵a̵t̵I̵n̵d̵e̵x̵4̵3̵2̵,̵q̵v̵e̵c̵,̵h̵u̵,̵C̵o̵m̵p̵l̵e̵x̵.̵c̵o̵n̵j̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵e̵g̵_̵r̵e̵]̵[̲q̲v̲e̲c̲,̲ ̲h̲u̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲c̲o̲n̲j̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲e̲g̲_̲r̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldRawMeanColorQuadratic432.lean:35:10: warning: This simp argument is unused:
+  actualOldSineQuatIndex432
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵S̵i̵n̵e̵Q̵u̵a̵t̵I̵n̵d̵e̵x̵4̵3̵2̵,̵q̵v̵e̵c̵,̵h̵u̵,̵C̵o̵m̵p̵l̵e̵x̵.̵c̵o̵n̵j̵_̵i̵m̵]̵[̲q̲v̲e̲c̲,̲ ̲h̲u̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲c̲o̲n̲j̲_̲i̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldRawMeanColorQuadratic432.lean:29:80: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldRawMeanColorQuadratic432.lean:32:80: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldRawMeanColorQuadratic432.lean:35:65: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldRawMeanColorQuadratic432.lean:29:80: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldRawMeanColorQuadratic432.lean:32:80: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldRawMeanColorQuadratic432.lean:35:65: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`

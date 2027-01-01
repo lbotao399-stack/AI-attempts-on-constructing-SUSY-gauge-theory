@@ -1,0 +1,10 @@
+# Actual old strict native replay supplement 1
+
+Four further strict Lean 4.32 trust-zero sources. All exact native old physical coordinate or corrected ordinary source, not author doubled. Original donor six-row structure and positive-row symbol definitions provide the registered mixed Mf; no complement positivity or Gram claim. Source and log are preserved in this packet using `<name>.lean` and `Logs/<name>.log`.
+
+|Module|Source SHA256|Object SHA256|Log SHA256|
+|---|---|---|---|
+|ActualOldRegisteredMixedEndpointCore432|924e289e4798c8a4be3ec73086996866dde148fc7cde7cc8a8ecfb33f5f14b13|7bd250c779c2056cad3e7e6c60eed97de6a83a460ba1ec27024ef5d1c5c30978|e104010e47e9f8a7545ce17e74cdbc72acf59878b5ed6105ee4a45f55db697c0|
+|OriginalActualSixPhysicalRows851|c14787cccf1b43b85cbd811c9d49ad7bd794c4e66892c235c24ff50968141fe9|c915efd25d859a23a4543300638ffd1d696eeb5fc97bd35ff53ad799de493d7c|594e5c09cd7d3a005b88c2f1f2852119ffa62bd502a44e654d9a5123845c09f4|
+|ActualOldOrdinaryPositiveRowCore432|f9813dc1440d1ef3ba1de9a91e0fb010e2c677488ff9b74bae7423db4029af69|3d9ac0b11df968dc713f6f970c228d3d9078771a269ffdd7e00bebb3b297baa4|a0e0c81645e3251399e61c736bdad81efd81c9956d01505477556c0d07de2262|
+|ActualOldRegisteredMixedGaugeCore432|104f4a03d8698e67ecbcf8be4209caa18ba5a89ae4bf30874391a91822a643ce|5621a30fcf2b65fb6b1e8202da779a2207aa1666d3b1c75ff4c2fdcfb468d2f2|1417ed87fc81fa7ee38827348cb8c46bcf38d4bc7e0d281b4fd8f012077465a1|

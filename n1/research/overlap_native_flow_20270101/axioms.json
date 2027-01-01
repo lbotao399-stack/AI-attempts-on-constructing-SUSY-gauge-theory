@@ -1,0 +1,537 @@
+{
+  "NativeFlow.Fits.center": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.Fits.exterior_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.Fits.ordered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.Fits.value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.Fixed.charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.Fixed.exterior": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.Fixed.matched": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.History.cancel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.History.coordinates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.History.factor_fit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.History.factor_output": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.History.factor_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.History.filtration": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.History.input": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.History.meaning": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.History.measured": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.History.only_after": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.History.prolong": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.History.pure": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.History.smear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.History.solve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.History.symmetry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.History.tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.History.underlying": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.History.value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.Matched.fields": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.Matched.turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.PhysicalTurn.rotates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.PhysicalTurn.row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.Samples.admits": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.Samples.append": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.Samples.inverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.Samples.turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.Track.duration": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.Track.join": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.Track.lengths": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.Track.output": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.Track.reference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.Track.space": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.add_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.agrees_dilation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.at_label": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.at_list": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.at_site": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.cancel_volume": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.charge_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.class_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.collect_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.commute": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.component": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.correlation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.count": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.degree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.dims": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.direction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.evaluate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.exact_error": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.exact_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.expression": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.extra_profile": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.filtration": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.gauge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.homogeneous_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.in_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.integrated_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.lattice_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.letter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.letters": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.levels": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.little": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.local_basis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.local_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.mesh_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.no_signal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.on_lattice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.original": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.out_dim": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.out_spin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.packet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.per_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.per_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.phase_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.physical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.placed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.placed_fit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.product": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.pure_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.radius_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.reflection_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.restore": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.returned": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.root_power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.rotate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.scalar_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.scales_piece": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.send_other": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.send_same": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.site_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.small_ne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.start_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.start_ratio": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.start_test": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.width_norm": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.word_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "NativeFlow.word_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

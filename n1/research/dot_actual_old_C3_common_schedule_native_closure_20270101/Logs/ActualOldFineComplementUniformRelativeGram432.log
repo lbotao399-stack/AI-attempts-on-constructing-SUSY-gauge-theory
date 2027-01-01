@@ -1,0 +1,9 @@
+ActualOldFineComplementUniformRelativeGram432.lean:68:39: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldFineComplementUniformRelativeGram432.lean:68:39: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.HardTwo.actualOldFineComplementUniformRelativeGram432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

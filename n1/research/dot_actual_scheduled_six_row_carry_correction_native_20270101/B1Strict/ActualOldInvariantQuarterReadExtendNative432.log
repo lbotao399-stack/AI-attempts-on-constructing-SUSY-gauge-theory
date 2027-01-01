@@ -1,0 +1,7 @@
+'ReadingFit.actualOldQuarterRetraction_comm432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReadingFit.actualOldQuarterRetraction_mem432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReadingFit.actualOldQuarterRetraction_fix432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReadingFit.actualOldRootInvariantArray_turn432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReadingFit.actualOldArrayRetraction_fix432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReadingFit.actualOldInvariantQuarterReadExtend_fix432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReadingFit.actualOldInvariantQuarterReadExtend_comm432' depends on axioms: [propext, Classical.choice, Quot.sound]

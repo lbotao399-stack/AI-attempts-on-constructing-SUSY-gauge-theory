@@ -1,0 +1,28 @@
+ActualLaurentDependentSwap432.lean:25:29: warning: 'abel' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualLaurentDependentSwap432.lean:28:29: warning: 'abel' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualLaurentDependentSwap432.lean:25:29: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualLaurentDependentSwap432.lean:28:29: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualLaurentDependentSwap432.lean:40:29: warning: 'abel' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualLaurentDependentSwap432.lean:43:29: warning: 'abel' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualLaurentDependentSwap432.lean:40:29: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualLaurentDependentSwap432.lean:43:29: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualLaurentC3Swap432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualLaurentC4Swap432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualLaurentC4SwapPhase432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualLaurentC3SwapPhase432' depends on axioms: [propext, Quot.sound]

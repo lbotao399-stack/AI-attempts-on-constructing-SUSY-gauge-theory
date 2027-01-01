@@ -1,0 +1,14 @@
+ActualOldNativeRootedLinearGlobalBound432.lean:10:66: warning: Variable name `hd` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldNativeRootedLinearGlobalBound432.lean:43:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeRootedRecordGlobalBound432`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativeRootedRecordGlobalBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

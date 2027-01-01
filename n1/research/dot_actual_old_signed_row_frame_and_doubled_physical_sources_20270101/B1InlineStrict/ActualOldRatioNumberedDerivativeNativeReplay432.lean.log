@@ -1,0 +1,115 @@
+'XuGap.ActualSelectedWindowMean851.actualMeanResidualIdentity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOriginalSelectedMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualRowVectorBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOriginalMeanResidualBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+<stdin>:120:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualSelectedWindowMean851.actualOldRatioWeightCapMul432`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<stdin>:137:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualSelectedWindowMean851.actualOldRatioWeightCapTranspose432`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<stdin>:147:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualSelectedWindowMean851.actualOldRatioWeightCapHalfAdd432`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualSelectedWindowMean851.actualOldRatioOriginalSymDefect432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOldRatioOriginalSymDefectWeightCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+<stdin>:214:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualSelectedWindowMean851.actualOldRatioWeightedCapFiniteSum432`:
+  [DecidableEq G]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<stdin>:279:33: warning: Variable name `hc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<stdin>:413:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualSelectedWindowMean851.actualOldRatioWeightedCapVector432`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<stdin>:492:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualSelectedWindowMean851.actualOldRatioWeightedCapNeg432`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualSelectedWindowMean851.actualOldRatioOriginalSymDefect432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOldRatioWeightCapMul432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOldRatioWeightCapTranspose432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOldRatioWeightCapHalfAdd432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOldRatioOriginalSymDefectWeightCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOldRatioWeightedCapFiniteSum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOldRatioJetPriceMulNonneg432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOldRatioWeightedJetMul432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOldRatioExteriorJetWeightMargin432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOldRatioOriginalDefectJetWeight432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOldRatioOriginalSymDefectJetCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOldRatioJetPriceMulLeftScale432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOldRatioJetPriceMulRightScale432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOldRatioSymDefectJetPriceScale432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOldRatioWeightedCapVector432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOldRatioWeightedJetMulVec432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOldRatioOriginalMeanResidualJetCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOldRatioWeightedCapNeg432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOldRatioInverseJetRecurrenceWeight432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,9 @@
+ActualHistoryUniformHScalarRealLower432.lean:38:6: warning: 'change q i = Complex.ofReal ((p i).re / (2 * (P : ℝ)))' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualHistoryUniformHScalarRealLower432.lean:60:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.HardTwo.actualDiagonalHistoryUniformHscalarRealLower432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

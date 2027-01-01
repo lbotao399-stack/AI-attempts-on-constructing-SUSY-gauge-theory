@@ -1,0 +1,18 @@
+sorry expected type Unit → Nat
+sorry expected type Unit →
+  Step17Source.Occupied.HardTwo.RegisteredFace
+    (sorryAx.{1} (Unit → Nat) true
+      (@Function.const.{1, 1} Unit Name Unit.unit
+        `ActualOldNativeRegisteredLocalGaugeCarrySplit432.26.12.26.13.12.13._sorry._@.ActualOldNativeRegisteredLocalGaugeCarrySplit432.3752497140._hygCtx._hyg.36))
+sorry expected type Unit →
+  Step17Source.Occupied.HardTwo.RegisteredFace
+    (sorryAx.{1} (Unit → Nat) true
+      (@Function.const.{1, 1} Unit Name Unit.unit
+        `ActualOldNativeRegisteredLocalGaugeCarrySplit432.26.12.26.13.12.13._sorry._@.ActualOldNativeRegisteredLocalGaugeCarrySplit432.3752497140._hygCtx._hyg.36))
+sorry expected type Unit →
+  Step17Source.Occupied.HardTwo.RegisteredFace
+    (sorryAx.{1} (Unit → Nat) true
+      (@Function.const.{1, 1} Unit Name Unit.unit
+        `ActualOldNativeRegisteredLocalGaugeCarrySplit432.26.12.26.13.12.13._sorry._@.ActualOldNativeRegisteredLocalGaugeCarrySplit432.3752497140._hygCtx._hyg.36))
+sorry expected type Unit →
+  Step17Source.Occupied.HardTwo.RegisteredFace

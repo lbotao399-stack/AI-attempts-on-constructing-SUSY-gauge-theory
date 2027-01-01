@@ -1,0 +1,597 @@
+{
+  "FittedMoments.Budget.add": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.Budget.anomaly": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.Budget.centered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.Budget.enlarge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.Budget.mean": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.Budget.mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.Budget.scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.Budget.sub": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.Budget.total": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.Budget.turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.Common.mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.absorb": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.actual": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.adjacent_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.adjacent_mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.adjacent_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.aligned": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.amount_growth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.atom_formula": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.atoms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.bill_growth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.bounded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.budget_response": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.coeff_ceiling": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.common_bill": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.common_const": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.common_field": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.common_list": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.correct": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.diagonal_of_pairs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.empty": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.empty_positive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.estimate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.even_of_reference": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.factor_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.fast": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.fast_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.field_ceiling": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.finite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.fixed_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.fixed_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.from_check": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.full_nonzero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.gain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.grid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.height_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.independent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.leakage_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.list_growth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.lower_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.measurement_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.mixed_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.mixed_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.occupation_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.odd_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.of_even_growth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.of_global": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.of_occupation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.one_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.one_mass": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.original": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.paid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.paid_ladder": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.paid_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.pairs_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.pairs_of_diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.physical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.physical_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.physical_leakage": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.powers_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.powers_of_scan": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.price_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.prod": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.projected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.rate_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.raw_ceiling": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.raw_estimate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.reference_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.ren_estimate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.rescale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.reserve_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.response_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.sample": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.scaled_gain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.scan_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.scan_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.scan_of_check": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.score_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.score_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.score_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.selected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.size_ladder": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.size_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.size_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.smaller_slack": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.smear": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.spacing_admissible": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.split_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.supply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.swift_grows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.swift_mixed_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.swift_small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.swift_smaller": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.swift_times": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.three": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.tilted_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.tilted_lower": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.tilted_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.to_check": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.turn_room": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.turn_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.turned": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.unit_field": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.unit_raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.unit_word": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.unscale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.volume_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FittedMoments.word_estimate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

@@ -1,0 +1,10 @@
+# Actual represented-Wilson top and quantitative before-L P3/P4 source delta
+
+This supersedes unconditional physical zero-prior interpretation in prior chronology. Actual top Wilson minus represented canonical base C3 then C4, fresh top C3 transported quartic subtraction. This is a mathematically substantive correction; explicit same-color commuting counterexample shows top C4 nonzero at cd<1. Zero helper definitions remain condition-only. No native replay or score.
+- `T12-actual-represented-Wilson-top-C3-C4-initializer-erratum-dec31.md` SHA256 `d2c4ac568bfa07b9b78f2c0aa4756f6d424f8ace485441f99783091fe8bb859a`
+- `ActualFlagshipBareWilsonTopC3C4Initializer432.lean` SHA256 `50dcd4dcc1c4fd1513a76767b511e8d3e2569d39484c8f7f316cd5b36e9924ff`
+- `T12-actual-bare-A0-before-L-alias-wave-fine-difference-source-dec31.md` SHA256 `033b750c8ae3c740055454af3b52691304fbe1f10339faffea967eb2971136c2`
+- `T12-actual-bare-P3-P4-before-L-rooted-physical-rectangle-quantitative-source-dec31.md` SHA256 `936fd07bbe5d30c14dc81c51071043afc9ed4a88525008ee4bb775fcd98c2d11`
+- `ActualFlagshipRootResidueCounting432.lean` SHA256 `a2372cbf5ceea77a817777739538dc12fb6e526e97126c0cc3f076c1a53b2023`
+
+Independent Author NARROW ACCEPT exact top initializer erratum §§1–4 and actual A0 before-L wave math. Prior actual ordinary nonlinear ideal rectangle and true weighted Q0 inverse source independently math accepted; fixed-stage quantitative P3/P4 root/force table now explicitly binds these to literal actual full signed rows, true physical residue shifts, one soft noise, complete relative paths, and corrected top. Author also independently NARROW ACCEPT latest rooted quantitative note §§1–5 and actual RootResidueCounting432: full physical shift reanchor, actual root product norm and one coarse bond, actual weighted Q0, true top/adjacent schedule and exact counting-only finite bijection/Cauchy. No tactic replay. Native exact norm and quantitative/physical source replays, actual author T12 integration remain separate. No whole first-ledger status change.

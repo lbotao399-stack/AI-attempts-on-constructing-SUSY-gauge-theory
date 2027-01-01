@@ -1,0 +1,4 @@
+'Step17Source.Occupied.HardTwo.actualClipNormSq_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualClipOnSmallChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualSmoothClipMatrix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualSmoothClippedLink_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
