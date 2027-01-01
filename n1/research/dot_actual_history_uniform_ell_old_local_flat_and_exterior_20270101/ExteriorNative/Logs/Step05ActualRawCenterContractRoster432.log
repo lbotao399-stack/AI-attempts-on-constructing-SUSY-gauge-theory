@@ -1,0 +1,27 @@
+restore-native/step05-lane/imports/Step05ActualRawCenterContractRoster432.lean:39:32: warning: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵R̵a̵w̵C̵e̵n̵t̵e̵r̵T̵e̵r̵m̵P̵r̵e̵p̵e̵n̵d̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵R̵a̵w̵C̵e̵n̵t̵e̵r̵T̵e̵r̵m̵V̵a̵l̵u̵e̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵E̵x̵t̵e̵r̵i̵o̵r̵V̵e̵c̵t̵o̵r̵W̵o̵r̵d̵4̵3̵2̵,̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵]̵[̲a̲c̲t̲u̲a̲l̲R̲a̲w̲C̲e̲n̲t̲e̲r̲T̲e̲r̲m̲P̲r̲e̲p̲e̲n̲d̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲R̲a̲w̲C̲e̲n̲t̲e̲r̲T̲e̲r̲m̲V̲a̲l̲u̲e̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲E̲x̲t̲e̲r̲i̲o̲r̲V̲e̲c̲t̲o̲r̲W̲o̲r̲d̲4̲3̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualRawCenterContractRosterValue432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualRawCenterContractRosterLength432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+restore-native/step05-lane/imports/Step05ActualRawCenterContractRoster432.lean:140:55: warning: This simp argument is unused:
+  neg_add
+
+Hint: Omit it from the simp argument list.
+  simp [actualRawCenterTermValue432, ̲map_add, ̲map_smul, ̲neg_a̵d̵d̵,̵n̵e̵g̵_̵smul, ̲add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualRawCenterChangeRosterValue432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualRawCenterChangeRosterParity432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

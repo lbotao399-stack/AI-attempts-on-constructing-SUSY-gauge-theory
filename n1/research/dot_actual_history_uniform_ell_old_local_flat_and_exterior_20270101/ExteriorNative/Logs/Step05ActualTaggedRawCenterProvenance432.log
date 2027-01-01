@@ -1,0 +1,22 @@
+'Step17Source.Occupied.HardTwo.actualTaggedRawContractForgetExact432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualTaggedRawContractNodes432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualTaggedRawWholeCenterForgetExact432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualTaggedRawCenterNodes432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualTaggedRawWholeCenterContactsNonzero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualTaggedRawWholeCenterNodes432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualTaggedRawWholeCenterValue432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualTaggedRawWholeCenterContactLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

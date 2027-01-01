@@ -1,0 +1,14 @@
+# U13 original native X0 stationary ordered occurrence normalization — 2027-01-01
+
+Exact extension to root-registered rectangle manifest 83ab8e23dc14ed5826ae721914f985e4393542a13c1e39795704c8557cd2791c. These are genuine actual-history geometric labels, not a new numerical scalar producer. Ordered J draws retain repetitions and all 24 coordinate orders; centered first-minus-mean uses a positive triangle and does not replace the signed source.
+
+| Native module | Exact SHA256 | Replay evidence |
+|---|---|---|
+| ActualOrdinaryA0NativeStationaryMeanLiftMultiplicity432 | a842b2e93933214968cad13f75a03d880d3f8e10acabdb704d420e3cdf86f1bd | standalone strict EXIT0, 4 roots standard3; log 0ef8f626cc5f353ac5953ddb46a7a42f42a968603b69da1c32a7e0e87197406d |
+| ActualOrdinaryA0NativeX0FirstColumnCount432 | 93b6a0419e7742d72bb2fabead645a812ff61ee3fd2671b9a3d82e246db79a06 | standalone strict EXIT0, 3 roots standard3; log 5054453ecb6999d968005818f5076761e15ac0666a30bc0f59aa0a14d47d33f3 |
+| ActualOrdinaryA0NativeX0MeanColumnCount432 | 79a6971d829b41ebfa674a2465ad08a8f2c195efc28b684276452d773e5fefb1 | exact inline combined strict EXIT0, 3 roots standard3 |
+| ActualOrdinaryA0NativeX0NormalizedOccurrenceMass432 | f87686a8fb72d02a36ffb9d9f1fed853183fa37e97b7b64d12cd3f4f211cfaec | exact inline four-source combined strict EXIT0, 14 roots standard3; combined log 5e50a35943002dc73f42e5f08ab390906d1102169a668ca4707ac1c363c7f167 |
+
+All four exact source modules have now been independently replayed standalone; the source/object/log hashes of that replay are in NATIVE-RECEIPTS.tsv. Original combined replay evidence retained all bodies and stripped only redundant later imports. B1 narrow mathematical acceptance on all four sources; B7 accepted stationary mean lift (and earlier entire actual rectangle geometry), remaining exact X0 independent peer requested.
+
+For fixed original P=(J+3)L−1, n=2P+1, Q=(floor(2P/L)+1)^4, first derivative route occurrences at a fixed stored edge inject into actual coarse root-relative lift and the ordered actual lifted pair occurrence. Card ≤24Q n^5. Uniform complete target/order normalization 24n^4 gives Qn. In mean branch J>0, first digit determined by the exact unwrapped J-sum when J−1 tail fixed; for actual fine source centered parent fibre L^4, multiply by L^4 L^{4(J−1)}=L^{4J} and divide by the literal original complete ordered draw mass L^{4J}. Same Qn. The row count is n^4 ordered endpoints times 24 times ≤4(n−1) true signed-step occurrences; mean count includes L^{4J} cancelled by normalization. Thus centered first-minus-mean positive row ≤8(n−1), column ≤2n(2J+6)^4. No extra volume, no independent resampling, no replacement of original actual X0 coefficient, and no numerical bound for arbitrary protected frame. Physical numerical registration and other imported actual terms remain separate.
