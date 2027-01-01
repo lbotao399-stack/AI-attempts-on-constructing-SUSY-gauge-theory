@@ -1,0 +1,2 @@
+# Literal doubled target H: actual per-eigenspace paired basis
+Native Lean 4.32 trust0 strict EXIT0. The genuine doubled physical raw U, same AP cut d and real adjoint target H are used. The literal spinJ antiunitary (real skew square minus one) and exact original H transpose relation give the same HJ=J cc H. Previous native quaternionic induction is instantiated for every single real eigenspace, no Safe or rank-zero assumption. Full paired roster and packed heat identity are separate native clients.
