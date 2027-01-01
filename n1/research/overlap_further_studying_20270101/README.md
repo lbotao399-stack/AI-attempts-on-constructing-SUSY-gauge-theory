@@ -243,6 +243,12 @@ results below serve as inputs.
   moments. [Exact rows](test_np_rotation_rows.py) use unrestricted
   current indices and include the orbital sign checks.
 
+* [Filtered charge](filtered-charge.md) implements the four characters
+  on the full returning arrays and bounds their change of basis by
+  reflection. It constructs a compatible first cancellation for the
+  physical supercharge on every cut and proves the singular exponents
+  of its shell measurements. A rank still has to be measured or forced.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
