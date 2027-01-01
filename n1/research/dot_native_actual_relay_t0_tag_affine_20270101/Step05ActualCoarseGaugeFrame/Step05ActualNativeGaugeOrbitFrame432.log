@@ -1,0 +1,68 @@
+Step05ActualNativeGaugeOrbitFrame432.lean:51:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopNativeGaugeOrbitFrameExact432`:
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Step05ActualNativeGaugeOrbitFrame432.lean:52:38: warning: Variable name `hψ0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Step05ActualNativeGaugeOrbitFrame432.lean:52:54: warning: Variable name `hψ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Step05ActualNativeGaugeOrbitFrame432.lean:145:15: warning: This simp argument is unused:
+  Pi.smul_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵P̵i̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵←̵a̵c̵t̵u̵a̵l̵O̵l̵d̵F̵r̵a̵m̵e̵E̵x̵p̵G̵r̵o̵u̵p̵N̵e̵g̵I̵n̵v̵4̵3̵2̵]̵[̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲,̲ ̲←̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲F̲r̲a̲m̲e̲E̲x̲p̲G̲r̲o̲u̲p̲N̲e̲g̲I̲n̲v̲4̲3̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeGaugeOrbitFrame432.lean:145:29: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [̵P̵i̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵←̵a̵c̵t̵u̵a̵l̵O̵l̵d̵F̵r̵a̵m̵e̵E̵x̵p̵G̵r̵o̵u̵p̵N̵e̵g̵I̵n̵v̵4̵3̵2̵]̵[̲P̲i̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲←̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲F̲r̲a̲m̲e̲E̲x̲p̲G̲r̲o̲u̲p̲N̲e̲g̲I̲n̲v̲4̲3̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeGaugeOrbitFrame432.lean:195:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopNativeGaugeOrbitFrameZero432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Step05ActualNativeGaugeOrbitFrame432.lean:205:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopNativeGaugeOrbitFrameSmooth432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.rawTopNativeGaugeOrbitFrameExact432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeGaugeOrbitCenterLinearDifference432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeGaugeOrbitFrameReadDerivative432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeGaugeOrbitFrameZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeGaugeOrbitFrameSmooth432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeGaugeOrbitFrameLogDerivative432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeGaugeOrbitFrameLogExact432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

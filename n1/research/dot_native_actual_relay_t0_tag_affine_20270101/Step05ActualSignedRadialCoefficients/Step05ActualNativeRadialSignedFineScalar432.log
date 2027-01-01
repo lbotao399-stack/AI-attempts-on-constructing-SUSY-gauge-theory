@@ -1,0 +1,12 @@
+'Step17Source.Occupied.Marked.rawTopOriginalSignedStoredBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopOriginalPhysicalSignedFineScalarTaylor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopOriginalPhysicalSignedFineScalarP3_432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopOriginalPhysicalSignedFineScalarP4_432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
