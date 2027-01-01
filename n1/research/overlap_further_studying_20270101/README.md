@@ -36,6 +36,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Terminal estimate](terminal-four.md) uses the slot weight and four-column saturation to bypass the additional higher-slot decay hypothesis on the variable schedule. [Mass ratio](mass-ratio.md) transfers the fixed-schedule mark to the increasing schedule using one reflected mass sum on the same A lattices. Both routes retain the underlying integration estimates. [Finite checks](test_np_mass_ratio.py) exercise both normalizations.
 
+* [Homogeneous sectors](volume-law.md) bounds the omitted volume after the one local mass subtraction. Under separated transport this yields all fixed-order ratios and the distribution of collisions in terms of one scalar. The scalar and the transport estimate are open. [Checks](test_np_volume.py) include spatial polarization.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
