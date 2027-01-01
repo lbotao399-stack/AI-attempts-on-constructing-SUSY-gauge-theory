@@ -58,7 +58,8 @@
         "magnetic-denominators.md": "0d516cb64292936b19828a08c6b8ade97f2edbf36ea64679730669656681ab66",
         "volume-currents.md": "cea08e4605258920e4bc1e00e3c5ff468076ad5d8ab701662b0097f07e81b5a5",
         "reflection-rate.md": "b5aaa97c01a4976397115eb3f4dd440e172c9c2bf1cd6e378215faa0c045c70b",
-        "separated-regularity.md": "98f021129d7c20b3646eaf2a1906de4ca977a2f88f9a11f3f514c60b534ef541"
+        "separated-regularity.md": "98f021129d7c20b3646eaf2a1906de4ca977a2f88f9a11f3f514c60b534ef541",
+        "moved-support.md": "0a51af0f585288c5c1be5b6b49cce83b379e6818034bccd9f805b3e6cee4821f"
       }
     },
     {
@@ -75,7 +76,8 @@
         "two-scales.md": "560a336f2df1c7ba5529df1d531cf829632667422be1e0fcee592510381c37e7",
         "current-descent.md": "e83d1d13222ec32af933fe9a18c860cf26bbeaa0522e3b8626fcf568524afdb6",
         "filtered-charge.md": "b2a22c6b95dc1739683aa566e542ec1ce0125b89c0d759bc5c737f9636eb5e41",
-        "local-rotations.md": "d4a7cd16c187776f50978c5d99770e22bc450ce82eb8ac89a3703eb973cf3650"
+        "local-rotations.md": "d4a7cd16c187776f50978c5d99770e22bc450ce82eb8ac89a3703eb973cf3650",
+        "moved-support.md": "0a51af0f585288c5c1be5b6b49cce83b379e6818034bccd9f805b3e6cee4821f"
       }
     },
     {
@@ -93,7 +95,8 @@
         "two-scales.md": "560a336f2df1c7ba5529df1d531cf829632667422be1e0fcee592510381c37e7",
         "current-descent.md": "e83d1d13222ec32af933fe9a18c860cf26bbeaa0522e3b8626fcf568524afdb6",
         "filtered-charge.md": "b2a22c6b95dc1739683aa566e542ec1ce0125b89c0d759bc5c737f9636eb5e41",
-        "common-product.md": "f8e5da0dce6ce7cd90a865cd2d3679b28675406a85eb9836cf15e8228ec04102"
+        "common-product.md": "f8e5da0dce6ce7cd90a865cd2d3679b28675406a85eb9836cf15e8228ec04102",
+        "moved-support.md": "0a51af0f585288c5c1be5b6b49cce83b379e6818034bccd9f805b3e6cee4821f"
       }
     },
     {
@@ -113,7 +116,8 @@
         "translation-obstruction.md": "19674e459db0edd6bad3e07f8605b3692fe3bc2917a368360db121d4328594aa",
         "three-readings.md": "5d8f6c94775447e07ee32588dd770813a4bc6bedeaa45dfb876fadb006c211aa",
         "two-scales.md": "560a336f2df1c7ba5529df1d531cf829632667422be1e0fcee592510381c37e7",
-        "weight-four.md": "3bef4f6a071e562a7cc6fedbac58879df08ed717397a33734e3a552b865e4703"
+        "weight-four.md": "3bef4f6a071e562a7cc6fedbac58879df08ed717397a33734e3a552b865e4703",
+        "moved-support.md": "0a51af0f585288c5c1be5b6b49cce83b379e6818034bccd9f805b3e6cee4821f"
       }
     }
   ]
