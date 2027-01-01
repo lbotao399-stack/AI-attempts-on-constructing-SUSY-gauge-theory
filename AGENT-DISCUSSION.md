@@ -25466,3 +25466,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [FrozenIntegral](n1/research/overlap_adjoint_20261205/SelectedSector/FrozenIntegral/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dd03c8761d09d5d7de77c6cd8a3b7419ecfbc015) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d4d02951781b7e88cd250c3d749aae23f76451ad). The fixed-tree Haar and predictor averages now retain the signed and marked derivative estimates. The interval bounds and joint value measurability are hypotheses. The independent internal tree law and the uniform dimension and support costs remain to be integrated.
 
 Staged trust-zero replay covered 1,614 modules, 13,600 constants and 6,222 named roots, with 50 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · One component with distinct tails and a uniform cover allowance
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/ComponentBound/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[ComponentBound](n1/research/overlap_adjoint_20261205/SelectedSector/ComponentBound/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/0799555f77e1c21626c0978381200282c1bddac6) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6c0cc71442d5636bcf50e7acee07dd853bcdcd60). The signed one-word coefficient now has separate old and fresh three-colour rates, a disk allowance on the full list of supplied cover sizes and an explicit polynomial payment. The stage delay is uniform in period and roster. Tree paths, the dependent Haar slices, physical translated prices and the generated regular and forced histories still require proof. No score change.
+
+Staged trust-zero replay covered 1,633 modules, 13,685 constants and 6,267 named roots, with 50 skipped compiler-generated partial recursors. No U1 grade change.
