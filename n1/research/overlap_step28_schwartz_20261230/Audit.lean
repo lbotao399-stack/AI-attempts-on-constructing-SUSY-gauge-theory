@@ -2198,6 +2198,10 @@ open ChargeLimit.Physical
 #check ChargeLimit.FreeHessian.potential_flip
 #check ChargeLimit.FreeHessian.stationary
 #check ChargeLimit.FreeHessian.reduction
+#check ChargeLimit.FreeHessian.trace_bound
+#check ChargeLimit.FreeHessian.shell_bound
+#check ChargeLimit.FreeHessian.diagonal_bound
+#check ChargeLimit.FreeHessian.gauge_bound
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4379,6 +4383,10 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.FreeHessian.potential_flip
 #print axioms ChargeLimit.FreeHessian.stationary
 #print axioms ChargeLimit.FreeHessian.reduction
+#print axioms ChargeLimit.FreeHessian.trace_bound
+#print axioms ChargeLimit.FreeHessian.shell_bound
+#print axioms ChargeLimit.FreeHessian.diagonal_bound
+#print axioms ChargeLimit.FreeHessian.gauge_bound
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5357,5 +5365,6 @@ run_cmd do
   checkInput env `ChargeLimit.FreeHessian.ray true
   checkInput env `ChargeLimit.FreeHessian.stationary true
   checkInput env `ChargeLimit.FreeHessian.reduction true
+  checkInput env `ChargeLimit.FreeHessian.gauge_bound true
 
 end ChargeLimitAudit
