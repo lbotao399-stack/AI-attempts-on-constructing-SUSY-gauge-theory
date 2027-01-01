@@ -24,7 +24,9 @@ PINS = {
     "schedule_symmetry_dec26": "3d37f7dc1b91786a7556e9a66f32785911267f97",
     "stress_generators_dec26": "fab02bb6850cad013f7e8b148a10a9d72a59de5b",
     "supercharge_algebra_dec25": "5d6e73239bb2937d3225e85794f27910c7446791",
-    "vacuum_energy_zero_dec26": "d87fb1310b7d3b671f2ba9de82f79f0a4be96c0a",
+    # The selected e=0 theorem uses the cutoff-first correction in #2889.
+    "vacuum_energy_zero_dec26": "9add3260ec356234e2830f08dcce1a0f779e7396",
+    "vacuum_pressure_common_zeros": "10fcddb9b5d765c1300fd2f470cf86b93bdba150",
 }
 COUNT = Counter()
 
@@ -38,7 +40,8 @@ def check(group, claim):
 def pins():
     directory = Path(__file__).resolve().parent.parent / "overlap_adjoint_20261205"
     for name, expected in PINS.items():
-        data = (directory / f"overlap_{name}.md").read_bytes()
+        stem = name if name == "vacuum_pressure_common_zeros" else f"overlap_{name}"
+        data = (directory / f"{stem}.md").read_bytes()
         header = b"blob %d\0" % len(data)
         check("source blobs", sha1(header + data).hexdigest() == expected)
 

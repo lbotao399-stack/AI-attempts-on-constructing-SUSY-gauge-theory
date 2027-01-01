@@ -2,6 +2,19 @@
 
 > **Current route status (Map 1.40.0):** The **adjoint overlap** construction ledger is closed at **100.00 / 100** (103/103 atomic gates complete; see [milestone map](../../milestones/README.md) and [current construction scope](../../milestones/CONSTRUCTION_SCOPE_CURRENT.md)). Separately, the **H1** conditional continuum mass-gap composition ledger is closed at **100.00 / 100** (19/19 complete), while unconditional physical input discharge continues on the 100-point **U1** ledger ([live H1/U1 scorecards](../mass_gap_h1_u1_progress_20261228/SCORE.md)). The checkpoint sections below (`36.8`, `40.48`, etc.) are preserved chronological logs from earlier December 2026 stages.
 
+## Construction of mixed Ward products, 1 January 2027
+
+For the current E15.2 and E16.2 argument use [Simultaneous Ward normalization](overlap_ward_rapid_jan01.md). The earlier notes retain their original inputs and equation numbers for reproducibility.
+
+| Step in the construction | Input to use |
+| --- | --- |
+| Original sector products including diagonals | [Sector identities §1](overlap_diagonal_density_charges_dec26.md) before removing numbers |
+| Local soft estimate and all polynomial moments | [Enclosing stress test §§1–3](overlap_ward_rapid_jan01.md) replaces both the exponential estimate and the individual-sector threshold argument |
+| Single choice of equations and numbers | [Equations (11)–(16)](overlap_ward_rapid_jan01.md) replace the mean in [Lift (3)](overlap_gap_ward_lift_dec27.md) and supply its band (7) |
+| Mixed measured products | [Equation (17) and §5](overlap_ward_rapid_jan01.md) apply that same prescription to [Joint ordered](overlap_joint_currents_ordered_dec28.md) including its complementary lists |
+
+The condition on the same physical source family in §1 is essential. The proof derives the long-distance moments from a soft bound for one tensor. Generic positivity and simple vacuum alone would not give these moments.
+
 ## 12 December continuation: complete reference fluctuation and sources
 
 The [complete reference fluctuation theorem](claude_donor_transfer/all_level_reference_fluctuation_sources_exact.md)

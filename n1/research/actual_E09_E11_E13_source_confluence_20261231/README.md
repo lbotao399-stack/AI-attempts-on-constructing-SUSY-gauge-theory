@@ -10,3 +10,5 @@ This dossier collects the independently reviewed E09/E11 separated-current sourc
 - [independent-alternative-same-X-peer.md](independent-alternative-same-X-peer.md): Independent B1 narrow scientific review of alternative #2457 e9e756788 (science objects identical at merged 263ee2db), reference/assembly plus exact full-line endpoint normalization. Root exact finite tests pass.
 
 The [1 January stress correction](../overlap_adjoint_20261205/stress_pair_to_triple.md) supplies the lower scalar choices and proves the compatibility conditions through the pure three-stress block under the listed pre-gap inputs. The prior reviews above predate this extension.
+
+For arbitrary mixed lists with the allowed equation changes use [§13 of the contact analysis](gap-free-polynomial-contact-systems-and-actual-plateau-obstruction.md#13-simultaneous-solution-with-the-allowed-equation-changes-1-january-2027) and the [simultaneous construction](../overlap_adjoint_20261205/overlap_ward_rapid_jan01.md). The earlier reviews cover only the sections indicated above. The new argument retains the same-family assumptions listed in its §1.

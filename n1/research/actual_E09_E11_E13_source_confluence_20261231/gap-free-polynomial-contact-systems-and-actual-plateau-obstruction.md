@@ -108,3 +108,7 @@ At arity N, after b'_A is zero on lower spectator degrees for all four real curr
 
 
 Review scope: B1 and Cold2 accept mathematical low/all-current/mixed stress polynomial receiver, including §§10–11 graded Tor. §12 isolates actual higher rigid SUSY scalar cocycle and null compatibility; not assumed solved.
+
+## 13. Simultaneous solution with the allowed equation changes, 1 January 2027
+
+The [enclosing stress argument](../overlap_adjoint_20261205/overlap_ward_rapid_jan01.md) derives all finite relative moments on the same completed products, using the pre-normalization conditions in its §1. This resolves the coupled constraint of §12 within those conditions. In (14) there, a finite relation that combines different arities, either chirality, stress and the imposed singleton rows has zero numerical evaluation. The constant-profile equation is therefore imposed in the same system as every divergence. Equations (16)–(17) retain the individual null numbers and cancel their full commutator combination. This uses the independent columns of the original construction. The question with all equation terms suppressed on a fixed complement is different and remains outside this result. The extension uses no spectral threshold. It does not revalidate the corrected high-source inputs.
