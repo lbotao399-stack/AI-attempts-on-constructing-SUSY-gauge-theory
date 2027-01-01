@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "YM.CF.Cascade.Barns": "3c90470e150eed8862c89d512d793460f6d33c5319ea45ff36942ad417fa131c"
+  },
+  "exit": 0,
+  "logSHA256": "72af154ea738598764637fbac526ac4e45ab2474abbcfac3248eda1ddd46cd91",
+  "module": "YM.CF.Cascade.Pear",
+  "objectSHA256": "e60881758f6cccbd18ba48fd1a22fe5edaf89d1e809d6b9fff7166a5d419c2c5",
+  "source": "YM/CF/Cascade/Pear.lean",
+  "sourceSHA256": "ffcc725478e17c3227853276144a3e202e1f1fa2ebae3208e06cdd17883c14a8"
+}

@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "YM.Next.MULTISOURCE.Boxes": "0ffa657835fffeebd30cf98ddc934aee3ff71f764e583d591322f60c7509fc5e"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.Next.MULTISOURCE.Touch",
+  "objectSHA256": "d71ea4626ac7474748bb29e4c78450de97f581140b9d1940da05976621b88e5b",
+  "source": "YM/Next/MULTISOURCE/Touch.lean",
+  "sourceSHA256": "b33b66969fb49f850e418a5c8a47313c514addf4d96abe3ebe123f8d57334a9c"
+}

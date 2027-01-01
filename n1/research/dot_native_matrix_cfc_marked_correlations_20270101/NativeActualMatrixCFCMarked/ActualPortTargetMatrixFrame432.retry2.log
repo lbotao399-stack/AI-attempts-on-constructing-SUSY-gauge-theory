@@ -1,0 +1,3 @@
+'Paper.actualPortTargetMatrixAdjointLiteral432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetMatrixFrameTransport432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetMatrixFineFrame432' depends on axioms: [propext, Classical.choice, Quot.sound]

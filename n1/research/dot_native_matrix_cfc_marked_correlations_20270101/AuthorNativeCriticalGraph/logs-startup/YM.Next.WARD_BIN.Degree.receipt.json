@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "YM.PCalc.Band": "515121f0b1cafab066f42abfaca7ffb26a9513b949285bfb0bbfbcb77eba14ed",
+    "YM.Source.Drops": "2eb58203017b4461d3c96596492454145f6997ee8ae90598027eada661bac6e9",
+    "YM.Work.G05.Taylor": "32c149f1e4e82ef2091df4d06e8a029988a8fecd110a230b5bb35c6fca935c05"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.Next.WARD_BIN.Degree",
+  "objectSHA256": "06525d9c3313948bed35ef9276d75a064686f82a9990f9a44ec160c2e00a2ff4",
+  "source": "YM/Next/WARD_BIN/Degree.lean",
+  "sourceSHA256": "6ad2c233004e1caba0d17c53bfa617cac3839bbc31371af23875363eeabeae26"
+}

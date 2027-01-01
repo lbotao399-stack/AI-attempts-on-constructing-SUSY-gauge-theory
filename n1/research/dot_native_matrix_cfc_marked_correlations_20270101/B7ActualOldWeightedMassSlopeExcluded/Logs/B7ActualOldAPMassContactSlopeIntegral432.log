@@ -1,0 +1,2 @@
+'B7ActualOldOriginalObsGauge.oldAContactSlope_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.oldPContactSlope_integral' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "YM.Bid.Fuels": "673a8bd3103d4df2fa1a1ce6c620d0b2f49896db12097030bfff005be257b010",
+    "YM.Corona.Fill": "2e3933dd3d7b98bd0d370256248764513bd794ff3843b495d588b97335856a38"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.Next.MULTISOURCE.Spacing",
+  "objectSHA256": "ff9b55cb7a5e7e273f0013ae42f9b5d84072fa5e982b960e5cd8bca83266b2ea",
+  "source": "YM/Next/MULTISOURCE/Spacing.lean",
+  "sourceSHA256": "dcbf7ff64e7cad4f042f1d4e89749e7163f1bcee386fded12c23fc281ad5acf5"
+}

@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "YM.CF.Matter.Anomaly": "684a718812864e2f27e1ef56932bb36b00a42a4c8e3f5a91aefafe74303e4a51",
+    "YM.CF.Tap.Tub": "a3a8a903d386782b0f25f85dbe9e3de766f58d4192e46b7783a06076a8d5dee3",
+    "YM.Push.LOOP_COEFFICIENT.ReadJets": "64b1e2512238def31553979dfc9e5de8cac857bb0141b034243f040b68d20f88"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.CF.Tap.Pallet",
+  "objectSHA256": "4db17e36b06788016688cae36b7331cb24f9338dd38e28571b0811f13a8e0972",
+  "source": "YM/CF/Tap/Pallet.lean",
+  "sourceSHA256": "bb62149970fda2e976806309d9f0747da8d1e15cae8ff0f342310176edc8dac6"
+}

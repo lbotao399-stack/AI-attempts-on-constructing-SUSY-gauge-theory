@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "YM.CF.Tap.Havana": "883be0c9a7e6279c7989c9ddb9a8a9873732279d56bf6b1757c17bf9e7779389"
+  },
+  "exit": 0,
+  "logSHA256": "b8e7ce5a07bdc64d1aea1631d1e9a9c644074393aff5c04b32ba546582c214ee",
+  "module": "YM.CF.Tap.Tub",
+  "objectSHA256": "a3a8a903d386782b0f25f85dbe9e3de766f58d4192e46b7783a06076a8d5dee3",
+  "source": "YM/CF/Tap/Tub.lean",
+  "sourceSHA256": "6482b5c8b3a71aa9db6f9705b5774e6e4e822a488bb0eacda6420ba84313331a"
+}

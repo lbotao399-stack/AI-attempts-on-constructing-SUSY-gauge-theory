@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "YM.Bid.Fuels": "673a8bd3103d4df2fa1a1ce6c620d0b2f49896db12097030bfff005be257b010",
+    "YM.Next.MULTISOURCE.First": "7e71bbac32e2a2bc82f8ab6015726c6bde6d5a24ebf9bef8bdf260185cb917ff",
+    "YM.Next.MULTISOURCE.Measure": "fea1475f648ccad6c4ad1279a4cad0460e1a0ad3b91ea98155353b138436c229",
+    "YM.Next.MULTISOURCE.Shards": "a8a4c486171ffbb104432559965073ea13867c6cfdc19a86ceaa5d3d01b01364"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.Next.MULTISOURCE.Response",
+  "objectSHA256": "af3046271f0701a0c1eae1268cc22f57dec195391ac9351be42fc7449a1122f5",
+  "source": "YM/Next/MULTISOURCE/Response.lean",
+  "sourceSHA256": "917e8ac240377c643a25703297f622417cf69ea33ff1b98f7ed13b22418b0c67"
+}
