@@ -1149,6 +1149,11 @@ INPUTS = (
     "ChargeLimit.BoxLaw.Setup.normalized_ball",
     "ChargeLimit.BoxLaw.Setup.rate_control",
     "ChargeLimit.BoxLaw.Setup.slope",
+    "ChargeLimit.BoxLaw.Setup.increments",
+    "ChargeLimit.BoxLaw.Setup.finite_readings",
+    "ChargeLimit.BoxLaw.finite_logarithm",
+    "ChargeLimit.BoxLaw.amplitude_bounded",
+    "ChargeLimit.BoxLaw.FiniteReadings.joint",
 )
 
 

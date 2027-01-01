@@ -2588,6 +2588,11 @@ open ChargeLimit.Physical
 #check ChargeLimit.BoxLaw.Setup.normalized_ball
 #check ChargeLimit.BoxLaw.Setup.rate_control
 #check ChargeLimit.BoxLaw.Setup.slope
+#check ChargeLimit.BoxLaw.Setup.increments
+#check ChargeLimit.BoxLaw.Setup.finite_readings
+#check ChargeLimit.BoxLaw.finite_logarithm
+#check ChargeLimit.BoxLaw.amplitude_bounded
+#check ChargeLimit.BoxLaw.FiniteReadings.joint
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5159,6 +5164,11 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.BoxLaw.Setup.normalized_ball
 #print axioms ChargeLimit.BoxLaw.Setup.rate_control
 #print axioms ChargeLimit.BoxLaw.Setup.slope
+#print axioms ChargeLimit.BoxLaw.Setup.increments
+#print axioms ChargeLimit.BoxLaw.Setup.finite_readings
+#print axioms ChargeLimit.BoxLaw.finite_logarithm
+#print axioms ChargeLimit.BoxLaw.amplitude_bounded
+#print axioms ChargeLimit.BoxLaw.FiniteReadings.joint
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -6379,5 +6389,10 @@ run_cmd do
   checkInput env `ChargeLimit.BoxLaw.Setup.normalized_ball true
   checkInput env `ChargeLimit.BoxLaw.Setup.rate_control true
   checkInput env `ChargeLimit.BoxLaw.Setup.slope true
+  checkInput env `ChargeLimit.BoxLaw.Setup.increments true
+  checkInput env `ChargeLimit.BoxLaw.Setup.finite_readings true
+  checkInput env `ChargeLimit.BoxLaw.finite_logarithm true
+  checkInput env `ChargeLimit.BoxLaw.amplitude_bounded true
+  checkInput env `ChargeLimit.BoxLaw.FiniteReadings.joint true
 
 end ChargeLimitAudit

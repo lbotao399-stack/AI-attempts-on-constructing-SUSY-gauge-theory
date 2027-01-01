@@ -238,6 +238,7 @@ import ChargeLimit.LayerUniform
 import ChargeLimit.ParityPinch
 import ChargeLimit.ParityCompare
 import ChargeLimit.TraceSlope
+import ChargeLimit.FiniteLimit
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/
