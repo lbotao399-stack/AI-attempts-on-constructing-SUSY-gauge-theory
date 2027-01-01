@@ -8,6 +8,10 @@ observable. Here the retained variable is $V$ alone. Every fine
 mark, including an external forward plaquette and any clover inside
 the variation, is inserted **before** the conditional integral.
 
+[The tree formula](TREEHAAR.md) realizes the same law by independent
+free links and vertex matrices at every prescribed $V$. It removes
+the vertex integral for marks invariant under anchored gauge changes.
+
 ## Two coordinate systems, one conditional law
 
 On each disjoint pair of fine links write $V=U_1U_2$. Use either

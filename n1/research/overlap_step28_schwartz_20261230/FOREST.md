@@ -1,6 +1,6 @@
 # Uniform relative gauge fixing on the actual doubled torus
 
-[Verification](VERIFY.md) · [Actual extrema](OPTIMUM.md) · [Real quadratic action](WHITNEY.md) · [Group paths](TREE.md) · [Haar coordinates](REDUCTION.md) · [Construction](CONSTRUCTION.md)
+[Verification](VERIFY.md) · [Actual extrema](OPTIMUM.md) · [Real quadratic action](WHITNEY.md) · [Group paths](TREE.md) · [Tree measure](TREEHAAR.md) · [Haar coordinates](REDUCTION.md) · [Construction](CONSTRUCTION.md)
 
 This verifies the coercivity assertion of the
 [relative tree gauge note](../native_referee_source_packet130_20261230/PR1639-target-hard-two-relative-tree-gauge-flat-fiber-Hessian-gap-dec30.md)

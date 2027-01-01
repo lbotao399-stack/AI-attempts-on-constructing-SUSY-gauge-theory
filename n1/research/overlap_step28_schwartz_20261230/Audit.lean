@@ -1820,6 +1820,40 @@ open ChargeLimit.Physical
 #check ChargeLimit.Optimum.modes
 #check ChargeLimit.Optimum.signed
 #check ChargeLimit.Optimum.witnesses
+#check ChargeLimit.TreeHaar.card_child
+#check ChargeLimit.TreeHaar.card_free
+#check ChargeLimit.TreeHaar.read_law
+#check ChargeLimit.TreeHaar.joint
+#check ChargeLimit.TreeHaar.fixed
+#check ChargeLimit.TreeHaar.product
+#check ChargeLimit.TreeHaar.read_fill
+#check ChargeLimit.TreeHaar.fill_read
+#check ChargeLimit.TreeHaar.conditional
+#check ChargeLimit.TreeHaar.left
+#check ChargeLimit.TreeHaar.right
+#check ChargeLimit.TreeHaar.encode_law
+#check ChargeLimit.TreeHaar.decode_law
+#check ChargeLimit.TreeHaar.on_fiber
+#check ChargeLimit.TreeHaar.reduced_law
+#check ChargeLimit.TreeHaar.full_mean
+#check ChargeLimit.TreeHaar.fixed_mean
+#check ChargeLimit.TreeHaar.total
+#check ChargeLimit.TreeHaar.response
+#check ChargeLimit.TreeHaar.value
+#check ChargeLimit.TreeHaar.gaussian
+#check ChargeLimit.TreeHaar.load
+#check ChargeLimit.TreeHaar.numerator
+#check ChargeLimit.TreeHaar.continuous
+#check ChargeLimit.TreeHaar.upper
+#check ChargeLimit.TreeHaar.positive
+#check ChargeLimit.TreeHaar.exists_positive
+#check ChargeLimit.TreeHaar.regular
+#check ChargeLimit.TreeHaar.observable
+#check ChargeLimit.TreeHaar.vacuum
+#check ChargeLimit.TreeHaar.nonvanishing
+#check ChargeLimit.TreeHaar.commute
+#check ChargeLimit.TreeHaar.act_law
+#check ChargeLimit.TreeHaar.invariant
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -3623,6 +3657,40 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.Optimum.modes
 #print axioms ChargeLimit.Optimum.signed
 #print axioms ChargeLimit.Optimum.witnesses
+#print axioms ChargeLimit.TreeHaar.card_child
+#print axioms ChargeLimit.TreeHaar.card_free
+#print axioms ChargeLimit.TreeHaar.read_law
+#print axioms ChargeLimit.TreeHaar.joint
+#print axioms ChargeLimit.TreeHaar.fixed
+#print axioms ChargeLimit.TreeHaar.product
+#print axioms ChargeLimit.TreeHaar.read_fill
+#print axioms ChargeLimit.TreeHaar.fill_read
+#print axioms ChargeLimit.TreeHaar.conditional
+#print axioms ChargeLimit.TreeHaar.left
+#print axioms ChargeLimit.TreeHaar.right
+#print axioms ChargeLimit.TreeHaar.encode_law
+#print axioms ChargeLimit.TreeHaar.decode_law
+#print axioms ChargeLimit.TreeHaar.on_fiber
+#print axioms ChargeLimit.TreeHaar.reduced_law
+#print axioms ChargeLimit.TreeHaar.full_mean
+#print axioms ChargeLimit.TreeHaar.fixed_mean
+#print axioms ChargeLimit.TreeHaar.total
+#print axioms ChargeLimit.TreeHaar.response
+#print axioms ChargeLimit.TreeHaar.value
+#print axioms ChargeLimit.TreeHaar.gaussian
+#print axioms ChargeLimit.TreeHaar.load
+#print axioms ChargeLimit.TreeHaar.numerator
+#print axioms ChargeLimit.TreeHaar.continuous
+#print axioms ChargeLimit.TreeHaar.upper
+#print axioms ChargeLimit.TreeHaar.positive
+#print axioms ChargeLimit.TreeHaar.exists_positive
+#print axioms ChargeLimit.TreeHaar.regular
+#print axioms ChargeLimit.TreeHaar.observable
+#print axioms ChargeLimit.TreeHaar.vacuum
+#print axioms ChargeLimit.TreeHaar.nonvanishing
+#print axioms ChargeLimit.TreeHaar.commute
+#print axioms ChargeLimit.TreeHaar.act_law
+#print axioms ChargeLimit.TreeHaar.invariant
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -4352,5 +4420,22 @@ run_cmd do
   checkInput env `ChargeLimit.Optimum.profile true
   checkInput env `ChargeLimit.Optimum.rooted true
   checkInput env `ChargeLimit.Optimum.stripe true
+  checkInput env `ChargeLimit.TreeHaar.branch true
+  checkInput env `ChargeLimit.TreeHaar.reserved true
+  checkInput env `ChargeLimit.TreeHaar.slot true
+  checkInput env `ChargeLimit.TreeHaar.read true
+  checkInput env `ChargeLimit.TreeHaar.fill true
+  checkInput env `ChargeLimit.TreeHaar.extend true
+  checkInput env `ChargeLimit.TreeHaar.frame true
+  checkInput env `ChargeLimit.TreeHaar.undo true
+  checkInput env `ChargeLimit.TreeHaar.encode true
+  checkInput env `ChargeLimit.TreeHaar.decode true
+  checkInput env `ChargeLimit.TreeHaar.coordinates true
+  checkInput env `ChargeLimit.TreeHaar.rebuild true
+  checkInput env `ChargeLimit.TreeHaar.Invariant true
+  checkInput env `ChargeLimit.TreeHaar.density true
+  checkInput env `ChargeLimit.TreeHaar.functional true
+  checkInput env `ChargeLimit.TreeHaar.cell true
+  checkInput env `ChargeLimit.TreeHaar.act true
 
 end ChargeLimitAudit

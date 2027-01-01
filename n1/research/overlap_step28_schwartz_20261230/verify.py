@@ -689,6 +689,23 @@ INPUTS = (
     "ChargeLimit.Optimum.profile",
     "ChargeLimit.Optimum.rooted",
     "ChargeLimit.Optimum.stripe",
+    "ChargeLimit.TreeHaar.branch",
+    "ChargeLimit.TreeHaar.reserved",
+    "ChargeLimit.TreeHaar.slot",
+    "ChargeLimit.TreeHaar.read",
+    "ChargeLimit.TreeHaar.fill",
+    "ChargeLimit.TreeHaar.extend",
+    "ChargeLimit.TreeHaar.frame",
+    "ChargeLimit.TreeHaar.undo",
+    "ChargeLimit.TreeHaar.encode",
+    "ChargeLimit.TreeHaar.decode",
+    "ChargeLimit.TreeHaar.coordinates",
+    "ChargeLimit.TreeHaar.rebuild",
+    "ChargeLimit.TreeHaar.Invariant",
+    "ChargeLimit.TreeHaar.density",
+    "ChargeLimit.TreeHaar.functional",
+    "ChargeLimit.TreeHaar.cell",
+    "ChargeLimit.TreeHaar.act",
 )
 
 

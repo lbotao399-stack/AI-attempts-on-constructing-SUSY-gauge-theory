@@ -8,6 +8,11 @@ plaquette variables used by all the insertions can be exposed as
 one scalar marginal weight to compute. It still contains the full
 effect of the other fine links and couples the exposed variables.
 
+[Tree coordinates](TREEHAAR.md) give another exact formula
+when the conditional variable is the coarse gauge field alone.
+They remove 15 anchored gauge matrices per cell for invariant
+marks and retain the 45 free links.
+
 ## The retained variables
 
 Write $s_x=2x+1$ componentwise on the $2N$ lattice. Retain the

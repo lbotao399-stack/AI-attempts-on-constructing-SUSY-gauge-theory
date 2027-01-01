@@ -157,6 +157,8 @@ import ChargeLimit.ScoreStripe
 import ChargeLimit.ModeResponse
 import ChargeLimit.ForestColors
 import ChargeLimit.OptSign
+import ChargeLimit.TreeHaarGauge
+import ChargeLimit.TreeHaarCoarse
 
 /-! Entry point for the physical Schwartz domain, scalar reconstruction,
 vacuum decomposition, Ward tests and short-distance criteria. -/

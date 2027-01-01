@@ -78,6 +78,9 @@ error is bounded by the square of the lattice Laplacian.
 [Relative gauge fixing](FOREST.md) gives a nonlinear bound on all
 fine links, the uniform flat Hessian gap and the unique minimizing
 velocity in that gauge.
+[Its exact measure](TREEHAAR.md) splits the full fine integral into
+4 coarse links, 45 free links and 15 anchored vertex matrices per cell.
+The conditional identities hold at every prescribed coarse field.
 [The pointwise optimization theorem](OPTIMUM.md) takes the actual
 extremum first on the full nonlinear fiber. It proves the same
 quadratic limit and the rooted derivative of every global optimizer.
