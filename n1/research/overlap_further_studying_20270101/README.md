@@ -14,6 +14,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Centered equation row](centered-row.md) retains the overlap derivative in the current deletion. With bounded bare weights $u,v,q$ its normalized signed reading is $q(u-v)$ times the mass moment plus vanishing error under the marked estimates. [The field comparison](contact-field.md) tests the finite stencil against ordinary separated currents and pairs. [Deletion checks](test_np_row.py) use exact exterior arithmetic.
 
+* [Magnetic comparison](magnetic-comparison.md) bounds the error in transferring a positive magnetic pair to the physical chiral square by a finite list of movements, local expansions and flux readings at a chosen resolution. The common lower bound and error estimates remain conditional.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
