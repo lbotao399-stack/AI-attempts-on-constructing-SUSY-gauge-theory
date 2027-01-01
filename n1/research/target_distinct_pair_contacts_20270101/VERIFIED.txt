@@ -1,0 +1,50 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-01T23:29:36+08:00
+Source base 7a6a6c9e996247812cd6390890e7ea2318a0bc97
+One-list statement tree 4fec4146cc4a385c7ce7b3372f98642fab95ab4f
+478 upstream source pins, 478 verified object files
+25 new modules, 1 import and query file, two separate output directories
+79 public theorems and 17 public definitions
+96 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 9c73bf0ca99002da2511e495faa286043d8eeb39cafcdef6d3d272788fae970e
+6b06065d9022442774d8d6bb01fe1e3d3a86163db6512c776e8dd9c256c4da99 MODULES.sha256
+2b952985fc59235fc2761ddd75165c34d7c056130bb0f24be1303b0655029305 declarations.tsv
+3322be248ad1bc7b68b1a25a819b55792b597b0f9759d70f735905e77cfa18c3 upstream.tsv
+759548b1bc54eec26c1eaf06fa57b3966b18165c2b1eb55493cf3176e6639128 outputs.sha256
+5e34e41a0607711582e452f964429bf40e77549ba47ee4d35f6ee83699bd77bb upstream-objects.sha256
+8720c8b7e63a1092ac95c342b88c3454849b0e00001126723653bfc42795893b axioms.json
+dfc91ada9a5e0333316710a45bdaf9ee4d7a23d39cd34a62878fc3dfaea74e3d verify.py
+Source rebuild from empty local output, upstream reused
+ok TargetDistinctPairContacts/Product 2027-01-01T23:29:40+08:00
+ok TargetDistinctPairContacts/Projection 2027-01-01T23:29:44+08:00
+ok TargetDistinctPairContacts/Kernel 2027-01-01T23:29:48+08:00
+ok TargetDistinctPairContacts/Rigidity 2027-01-01T23:29:52+08:00
+ok TargetDistinctPairContacts/Factor 2027-01-01T23:29:56+08:00
+ok TargetDistinctPairContacts/Gaussian 2027-01-01T23:30:00+08:00
+ok TargetDistinctPairContacts/Real 2027-01-01T23:30:04+08:00
+ok TargetDistinctPairContacts/Square 2027-01-01T23:30:08+08:00
+ok TargetDistinctPairContacts/Distinct 2027-01-01T23:30:12+08:00
+ok TargetDistinctPairContacts/Physical 2027-01-01T23:30:16+08:00
+ok TargetDistinctPairContacts/Repeat 2027-01-01T23:30:19+08:00
+ok TargetDistinctPairContacts/Centre 2027-01-01T23:30:24+08:00
+ok TargetDistinctPairContacts/Sites 2027-01-01T23:30:28+08:00
+ok TargetDistinctPairContacts/Density 2027-01-01T23:30:32+08:00
+ok TargetDistinctPairContacts/Window 2027-01-01T23:30:35+08:00
+ok TargetDistinctPairContacts/ArrayNorm 2027-01-01T23:30:39+08:00
+ok TargetDistinctPairContacts/Adaptive 2027-01-01T23:30:43+08:00
+ok TargetDistinctPairContacts/Total 2027-01-01T23:30:47+08:00
+ok TargetDistinctPairContacts/Sharp 2027-01-01T23:30:51+08:00
+ok TargetDistinctPairContacts/Ball 2027-01-01T23:30:55+08:00
+ok TargetDistinctPairContacts/Compare 2027-01-01T23:30:59+08:00
+ok TargetDistinctPairContacts/Scale 2027-01-01T23:31:03+08:00
+ok TargetDistinctPairContacts/Array 2027-01-01T23:31:07+08:00
+ok TargetDistinctPairContacts/Panel 2027-01-01T23:31:12+08:00
+ok TargetDistinctPairContacts/Final 2027-01-01T23:31:16+08:00
+ok CheckDistinctPairContacts 2027-01-01T23:31:19+08:00
+byte-exact
+Cold verification finished 2027-01-01T23:31:20+08:00
+Independent process, leanchecker -v --fresh CheckDistinctPairContacts
+replaying CheckDistinctPairContacts with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 21:14.58
+Maximum resident set size (kbytes): 8491108
+Exit status: 0
+Replay and integrity verification finished 2027-01-01T23:50:39+08:00
