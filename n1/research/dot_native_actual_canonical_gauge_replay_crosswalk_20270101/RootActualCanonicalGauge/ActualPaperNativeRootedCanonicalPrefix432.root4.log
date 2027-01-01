@@ -1,0 +1,3 @@
+'Paper.actualPaperRootedScalarLineHessian432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeAllPingNearFlat432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeRootedGaugeDirectionalZero432' depends on axioms: [propext, Classical.choice, Quot.sound]

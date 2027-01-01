@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "YM.SectorNext.LARGE_FIELD_REMAINDERS.Geometry": "b6db0e5c2021cca8830564b1e1d02068352644e4e561be84392a3a47f36f6eaa",
+    "YM.Work.E02": "a310926bf62d988b1633f3d5bf4631abaac8961c4cf5828cde4fddd8c60be96d",
+    "YM.Work.E07.Scale": "238bf562e0e1f46694948bd635df9f44edb4d0e0ebc277826d8af9e5382f5828",
+    "YM.Work.E08": "0882220aff7df5859eaf8857c1b5dd8f585d6bb79cd10f6b625947b974702f64",
+    "YM.Work.E09.Scales": "237650c4f2e31431e4ec34043cd004a40088e7f1e8814028130cd306c7fcf615"
+  },
+  "exit": 0,
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "module": "YM.SectorNext.LARGE_FIELD_REMAINDERS.Exterior",
+  "objectSHA256": "d4880c971918ed31f3e03bc4c3b13042b935bc8975964632a247e58f7f57909f",
+  "source": "YM/SectorNext/LARGE_FIELD_REMAINDERS/Exterior.lean",
+  "sourceSHA256": "96c42eafdf32430a508e1d61c40ce847248860d49c58e2176b2f41724d825a26"
+}

@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "YM.Push.SECTOR_MEASURE.Cells": "5341403f855a80809b2d09cfa107453a892e8b9072dea79a0e1c9830a80481fe",
+    "YM.Work.B04": "6db34c5d569e4a56629850a364716832cc0ab8d58e8bdc5f10b957b8dad113cb",
+    "YM.Work.E01": "a7fa7266c49436309383813f6739f69c1a8631cba13bef596317de35fcdd6b14",
+    "YM.Work.F01": "67f8538854b0c65ae5f12aaddc73d0885b0e32e667343bfe05a267bd6fe98385"
+  },
+  "exit": 0,
+  "logSHA256": "1da54a425fae640fac791a1ef774d7e35bc5bc130c9876b1afd0f9e04e3ff4b6",
+  "module": "YM.SectorNext.LARGE_FIELD_REMAINDERS.Geometry",
+  "objectSHA256": "b6db0e5c2021cca8830564b1e1d02068352644e4e561be84392a3a47f36f6eaa",
+  "source": "YM/SectorNext/LARGE_FIELD_REMAINDERS/Geometry.lean",
+  "sourceSHA256": "fd74b93d73be190a096fc4cd384c57bcaa6ad5f356933c0aaab08a7db3b5c0b5"
+}

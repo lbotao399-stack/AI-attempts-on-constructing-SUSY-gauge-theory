@@ -1,0 +1,4 @@
+'Paper.NativeStartupPrefix432.actualPaperNativeLoanDown432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.NativeStartupPrefix432.actualPaperNativeRootedCharged432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
