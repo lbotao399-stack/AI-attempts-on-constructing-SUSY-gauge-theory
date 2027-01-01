@@ -1,0 +1,18 @@
+ActualOldOrdinaryPaperBandProjectionLaws432.lean:24:63: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldOrdinaryPaperBandProjectionLaws432.lean:24:63: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryPaperGraphReadEmbed432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryPaperGraphProjectionFactor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryPaperBandProjectionIdempotent432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryPaperBandProjectionHermitian432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

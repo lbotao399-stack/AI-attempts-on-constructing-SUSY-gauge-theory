@@ -1,0 +1,4 @@
+'Paper.actualPortTargetCutDecEq432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetPhysicalCutGradingOrdered432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetPhysicalCutCommuteOrdered432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetPhysicalCutSupportOrdered432' depends on axioms: [propext, Classical.choice, Quot.sound]

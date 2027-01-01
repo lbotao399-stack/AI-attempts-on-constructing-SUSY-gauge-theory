@@ -1,0 +1,1 @@
+Actual physical ordered Fock cut exactly same literal target finite cut: proof-irrelevant extensional equality of LinearOrder DecidableEq and product DecidableEq. Same grading, commutation and lower Fourier support rebind to exact ordered slot instance, not a different mask or phase. Strict EXIT0 four std3. Fixed reference Pf and kinetic/marked thermal identity remain separate.
