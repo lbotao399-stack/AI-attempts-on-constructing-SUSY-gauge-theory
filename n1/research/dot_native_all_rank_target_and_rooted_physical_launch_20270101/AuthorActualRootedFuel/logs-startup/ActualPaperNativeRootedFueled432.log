@@ -1,0 +1,5 @@
+'Paper.actualPaperNativeStrictGoodHealthy432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeRootedClampLift432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeRootedFueledEq432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeRootedComplexNorm432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPaperNativeRootedComplexCap432' depends on axioms: [propext, Classical.choice, Quot.sound]

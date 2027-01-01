@@ -1,0 +1,8 @@
+src/B7ActualPortNativeTickRank432.lean:27:76: warning: This simp argument is unused:
+  YM.CF.SU.slots
+
+Hint: Omit it from the simp argument list.
+  simp only [̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵p̵r̵o̵d̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵i̵n̵,̵N̵a̵t̵.̵c̵a̵s̵t̵_̵m̵u̵l̵,̵N̵a̵t̵.̵c̵a̵s̵t̵_̵o̵f̵N̵a̵t̵,̵Y̵M̵.̵C̵F̵.̵S̵U̵.̵s̵l̵o̵t̵s̵]̵[̲F̲i̲n̲t̲y̲p̲e̲.̲c̲a̲r̲d̲_̲p̲r̲o̲d̲,̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲c̲a̲r̲d̲_̲f̲i̲n̲,̲ ̲N̲a̲t̲.̲c̲a̲s̲t̲_̲m̲u̲l̲,̲ ̲N̲a̲t̲.̲c̲a̲s̲t̲_̲o̲f̲N̲a̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortTickRankTargetLight432' depends on axioms: [propext, Classical.choice, Quot.sound]

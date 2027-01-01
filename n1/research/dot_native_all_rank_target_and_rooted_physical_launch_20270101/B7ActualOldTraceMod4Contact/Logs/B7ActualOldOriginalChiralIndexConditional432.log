@@ -1,0 +1,12 @@
+'B7ActualOldOriginalObsGauge.actual_A_old_index_conditional_contact_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_old_index_conditional_contact_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_A_old_trace_mod4_contact_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_P_old_trace_mod4_contact_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

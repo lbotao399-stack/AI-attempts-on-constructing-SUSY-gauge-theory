@@ -1,0 +1,6 @@
+# Original old A/P undivided massless contact zero given actual trace index mod4
+Native Lean 4.32 trust0 standard3, exact independently B1 ACCEPT. Actual massless Γ-invariance follows directly from actual Hermitian involutions Q=−polarity, Γ: kernel(D) iff Qv=Γv, then QΓv=Q²v=v=Γ²v. True original charge invertible. Exact direct sum of ± chirality kernel; both even by accepted quaternionic source. Actual signed trace index divisible4 implies total nullity divisible4. Then nullity0 makes true original overlap invertible, and ≥4 gives exact original undivided bare contact zero by prior packet40. Both A/P actual own admission and explicit actual trace multiple4 remain; no actual mod4 theorem or measure comparison supplied, no division at massless endpoint.
+| Module | Source SHA256 | Object SHA256 | Log SHA256 |
+|---|---|---|---|
+| B7ActualOldOriginalChiralKernelSplit432 | 0148ea44a92d0446d3b32e8ac0577af9afbe1ae36e5c520c440fee6715e0cdae | 8b7730e0d2e9b7125042c3257171306ce7d4f1eaeba6fcd7b3e351f2f7e30453 | af4611488e2d8bef606a31eaaa21c2e974ff391081b03ca3bba36f8c2f071226 |
+| B7ActualOldOriginalChiralIndexConditional432 | f3530c37b0a7844bfe7978b9ac1f7db9c30a4be7a2edec53cd1118835c09df11 | c592677e825938edab7a65365f6dcd9dceb5e5f150ed3337a09e03f279d25f15 | c14ac3547f05257adb87072d7212fb7c3eb1d5d7e5c447c2c8f593cb358fbcc4 |
