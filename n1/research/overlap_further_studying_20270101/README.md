@@ -12,6 +12,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Localization](local-contact.md) removes the diagonal at fixed period. [The coefficient](contact-limit.md) and [higher contacts](higher-contacts.md) give additive convergence to the same signed mass marks on separated windows, under the original marked estimates. [Exact identities](test_np_comparison.py) include the noncommuting Wilson square and the local curvature bound.
 
+* [Centered equation row](centered-row.md) retains the overlap derivative in the current deletion. With bounded bare weights $u,v,q$ its normalized signed reading is $q(u-v)$ times the mass moment plus vanishing error under the marked estimates. [The field comparison](contact-field.md) tests the finite stencil against ordinary separated currents and pairs. [Deletion checks](test_np_row.py) use exact exterior arithmetic.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
