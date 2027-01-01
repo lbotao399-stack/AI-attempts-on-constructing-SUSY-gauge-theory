@@ -2202,6 +2202,12 @@ open ChargeLimit.Physical
 #check ChargeLimit.FreeHessian.shell_bound
 #check ChargeLimit.FreeHessian.diagonal_bound
 #check ChargeLimit.FreeHessian.gauge_bound
+#check ChargeLimit.FreeHessian.uniform_ball
+#check ChargeLimit.FreeHessian.inverse_ball
+#check ChargeLimit.FreeHessian.segment_bound
+#check ChargeLimit.FreeHessian.fine_bound
+#check ChargeLimit.FreeHessian.third_bound
+#check ChargeLimit.FreeHessian.log_cubic
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -4387,6 +4393,12 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.FreeHessian.shell_bound
 #print axioms ChargeLimit.FreeHessian.diagonal_bound
 #print axioms ChargeLimit.FreeHessian.gauge_bound
+#print axioms ChargeLimit.FreeHessian.uniform_ball
+#print axioms ChargeLimit.FreeHessian.inverse_ball
+#print axioms ChargeLimit.FreeHessian.segment_bound
+#print axioms ChargeLimit.FreeHessian.fine_bound
+#print axioms ChargeLimit.FreeHessian.third_bound
+#print axioms ChargeLimit.FreeHessian.log_cubic
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -5366,5 +5378,8 @@ run_cmd do
   checkInput env `ChargeLimit.FreeHessian.stationary true
   checkInput env `ChargeLimit.FreeHessian.reduction true
   checkInput env `ChargeLimit.FreeHessian.gauge_bound true
+  checkInput env `ChargeLimit.FreeHessian.inverse_ball true
+  checkInput env `ChargeLimit.FreeHessian.fine_bound true
+  checkInput env `ChargeLimit.FreeHessian.log_cubic true
 
 end ChargeLimitAudit

@@ -930,6 +930,9 @@ INPUTS = (
     "ChargeLimit.FreeHessian.stationary",
     "ChargeLimit.FreeHessian.reduction",
     "ChargeLimit.FreeHessian.gauge_bound",
+    "ChargeLimit.FreeHessian.inverse_ball",
+    "ChargeLimit.FreeHessian.fine_bound",
+    "ChargeLimit.FreeHessian.log_cubic",
 )
 
 
