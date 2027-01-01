@@ -130,6 +130,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [The complete insertion](complete-insertion.md) gives the centered operator on the entire ket, with a mixed contact for every earlier test. This fixes the input to the three lists at the marked return, including coincident slots. [Exact matrix tests](test_np_complete_insertion.py) at three widths detect both missing contacts.
 
+* [Bounded exterior tests](bounded-probes.md) limits each charge row to $10d$ words of the six bilinears and conserved currents, of length at most $4k+\lfloor k/2\rfloor+3$ for a target allowing $k$ letters. Selection uses unvaried readings. [Exact checks](test_np_bounded_probes.py) include the incidence ranks and color signs.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
