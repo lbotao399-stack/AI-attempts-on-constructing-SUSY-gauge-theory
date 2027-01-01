@@ -130,6 +130,8 @@ See [the initial question](PLAN.md), [mathematical guide](PROOF.md),
 [absolute bounds for every signed numerator](MINORS.md),
 [an exponential obstruction to pure Wilson comparison](PRESSURE.md),
 [the common pressure of the original Wilson and massless integrals](BULK.md),
+[the intensive comparison with the free Pfaffian](FLATPRESSURE.md),
+[the deterministic gauge and relative determinant bounds](GAUGECHOICE.md),
 [normalized action tails and a restricted construction criterion](ACTION.md),
 [the local thermal scale and variational bound](THERMALFIELD.md),
 [the six-face joint law](SIXFACES.md),
@@ -370,6 +372,12 @@ both sizes, if $\log\beta/N^4$ stays bounded. Even the best continuous
 Pauli error bounded below by this order. The resulting spectral bounds
 give [two nonsingular chiral contact coefficients](CHIRALSCALE.md)
 along a common subsequence with $Z=(\sqrt\beta/a^2)1$.
+
+[The intensive comparison](FLATPRESSURE.md) controls the log of the
+ratio to the pure Wilson partition per coarse cell by the free
+Pfaffian pressure, with error $O((1+|\log m|)(N^{-1}+\beta^{-1/3}))$
+for $0<m\le1$. At zero mass the upper bound still holds with error
+$O(N^{-1}+\beta^{-1/3})$.
 
 [Optimizing the comparison mass](MASS.md) keeps the massless
 numerator, denominator and field mixing unchanged. For any nonempty

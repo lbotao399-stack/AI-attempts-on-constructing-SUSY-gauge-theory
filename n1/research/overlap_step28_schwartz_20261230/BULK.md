@@ -37,8 +37,9 @@ growth condition on the two diverging parameters
 
 [`two_sided`](ChargeLimit/Bulk/Comparison.lean) combines the new upper
 bound with the fixed-field gap. For instance, $\log\beta=O(V)$ suffices
-for the logarithm of the ratio to be of order $V$. This leaves open
-the limit of the order-$V$ remainder and the optimal constants.
+for the logarithm of the ratio to be of order $V$. The [intensive comparison](FLATPRESSURE.md) sharpens the lower
+bound on the loss using the actual free Pfaffian. The matching upper
+bound on the massless loss remains open.
 
 ## A determinant bound that survives integration
 

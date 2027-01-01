@@ -2902,6 +2902,35 @@ open ChargeLimit.Physical
 #check ChargeLimit.JointLaw.Budget.chain
 #check ChargeLimit.JointLaw.zero
 #check ChargeLimit.JointLaw.variational
+#check ChargeLimit.FlatGauge.curvature
+#check ChargeLimit.FlatGauge.advance
+#check ChargeLimit.FlatGauge.transverse
+#check ChargeLimit.FlatGauge.axial_cost
+#check ChargeLimit.FlatGauge.partial_control
+#check ChargeLimit.FlatGauge.control
+#check ChargeLimit.FlatCost.Budget.change
+#check ChargeLimit.FlatCost.Cost.mul
+#check ChargeLimit.FlatCost.inverse_root
+#check ChargeLimit.FlatCost.difference
+#check ChargeLimit.FlatCost.physical
+#check ChargeLimit.FlatDet.spectrum
+#check ChargeLimit.FlatDet.displacement
+#check ChargeLimit.FlatDet.lower
+#check ChargeLimit.FlatDet.mass_inverse
+#check ChargeLimit.FlatDet.relative_square
+#check ChargeLimit.FlatDet.vacuum_upper
+#check ChargeLimit.FlatDet.vacuum_lower
+#check ChargeLimit.FlatDet.above
+#check ChargeLimit.FlatDet.below
+#check ChargeLimit.FlatPressure.partition_upper
+#check ChargeLimit.FlatPressure.partition_lower
+#check ChargeLimit.FlatPressure.rate
+#check ChargeLimit.FlatPressure.optimize
+#check ChargeLimit.FlatPressure.comparison
+#check ChargeLimit.FlatPressure.Comparison.bound
+#check ChargeLimit.FlatPressure.one_sided
+#check ChargeLimit.FlatPressure.fixed
+#check ChargeLimit.FlatPressure.moving
 #print axioms Cells.charge_criterion
 #print axioms spin_law
 #print axioms CoreDomain.core_iff
@@ -5787,6 +5816,35 @@ open ChargeLimit.Physical
 #print axioms ChargeLimit.JointLaw.Budget.chain
 #print axioms ChargeLimit.JointLaw.zero
 #print axioms ChargeLimit.JointLaw.variational
+#print axioms ChargeLimit.FlatGauge.curvature
+#print axioms ChargeLimit.FlatGauge.advance
+#print axioms ChargeLimit.FlatGauge.transverse
+#print axioms ChargeLimit.FlatGauge.axial_cost
+#print axioms ChargeLimit.FlatGauge.partial_control
+#print axioms ChargeLimit.FlatGauge.control
+#print axioms ChargeLimit.FlatCost.Budget.change
+#print axioms ChargeLimit.FlatCost.Cost.mul
+#print axioms ChargeLimit.FlatCost.inverse_root
+#print axioms ChargeLimit.FlatCost.difference
+#print axioms ChargeLimit.FlatCost.physical
+#print axioms ChargeLimit.FlatDet.spectrum
+#print axioms ChargeLimit.FlatDet.displacement
+#print axioms ChargeLimit.FlatDet.lower
+#print axioms ChargeLimit.FlatDet.mass_inverse
+#print axioms ChargeLimit.FlatDet.relative_square
+#print axioms ChargeLimit.FlatDet.vacuum_upper
+#print axioms ChargeLimit.FlatDet.vacuum_lower
+#print axioms ChargeLimit.FlatDet.above
+#print axioms ChargeLimit.FlatDet.below
+#print axioms ChargeLimit.FlatPressure.partition_upper
+#print axioms ChargeLimit.FlatPressure.partition_lower
+#print axioms ChargeLimit.FlatPressure.rate
+#print axioms ChargeLimit.FlatPressure.optimize
+#print axioms ChargeLimit.FlatPressure.comparison
+#print axioms ChargeLimit.FlatPressure.Comparison.bound
+#print axioms ChargeLimit.FlatPressure.one_sided
+#print axioms ChargeLimit.FlatPressure.fixed
+#print axioms ChargeLimit.FlatPressure.moving
 
 example : Paper.SuperYangMills ↔ CompactConstruction := construction_iff
 example (B : TestFamily) : Paper.SuperYangMills ↔ B.CountedConstruction :=
@@ -7330,5 +7388,37 @@ run_cmd do
   checkInput env `ChargeLimit.JointLaw.Budget.chain true
   checkInput env `ChargeLimit.JointLaw.zero true
   checkInput env `ChargeLimit.JointLaw.variational true
+  checkInput env `ChargeLimit.FlatGauge.curvature true
+  checkInput env `ChargeLimit.FlatGauge.advance true
+  checkInput env `ChargeLimit.FlatGauge.transverse true
+  checkInput env `ChargeLimit.FlatGauge.axial_cost true
+  checkInput env `ChargeLimit.FlatGauge.partial_control true
+
+run_cmd do
+  let env ← getEnv
+  checkInput env `ChargeLimit.FlatGauge.control true
+  checkInput env `ChargeLimit.FlatCost.Budget.change true
+  checkInput env `ChargeLimit.FlatCost.Cost.mul true
+  checkInput env `ChargeLimit.FlatCost.inverse_root true
+  checkInput env `ChargeLimit.FlatCost.difference true
+  checkInput env `ChargeLimit.FlatCost.physical true
+  checkInput env `ChargeLimit.FlatDet.spectrum true
+  checkInput env `ChargeLimit.FlatDet.displacement true
+  checkInput env `ChargeLimit.FlatDet.lower true
+  checkInput env `ChargeLimit.FlatDet.mass_inverse true
+  checkInput env `ChargeLimit.FlatDet.relative_square true
+  checkInput env `ChargeLimit.FlatDet.vacuum_upper true
+  checkInput env `ChargeLimit.FlatDet.vacuum_lower true
+  checkInput env `ChargeLimit.FlatDet.above true
+  checkInput env `ChargeLimit.FlatDet.below true
+  checkInput env `ChargeLimit.FlatPressure.partition_upper true
+  checkInput env `ChargeLimit.FlatPressure.partition_lower true
+  checkInput env `ChargeLimit.FlatPressure.rate true
+  checkInput env `ChargeLimit.FlatPressure.optimize true
+  checkInput env `ChargeLimit.FlatPressure.comparison true
+  checkInput env `ChargeLimit.FlatPressure.Comparison.bound true
+  checkInput env `ChargeLimit.FlatPressure.one_sided true
+  checkInput env `ChargeLimit.FlatPressure.fixed true
+  checkInput env `ChargeLimit.FlatPressure.moving true
 
 end ChargeLimitAudit
