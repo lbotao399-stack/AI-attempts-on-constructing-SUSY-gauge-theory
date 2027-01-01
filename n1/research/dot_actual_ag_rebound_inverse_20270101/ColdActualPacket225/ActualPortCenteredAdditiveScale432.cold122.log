@@ -1,0 +1,8 @@
+ActualPortCenteredAdditiveScale432.lean:32:47: warning: This simp argument is unused:
+  det_smul
+
+Hint: Omit it from the simp argument list.
+  simp [W,̵d̵e̵t̵_̵s̵m̵u̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortCenteredAdditiveScale432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'Paper.actualPortTargetPhysicalCutGrading432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetPhysicalCutCommute432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetPhysicalSpinJUnit432' depends on axioms: [propext, Classical.choice, Quot.sound]

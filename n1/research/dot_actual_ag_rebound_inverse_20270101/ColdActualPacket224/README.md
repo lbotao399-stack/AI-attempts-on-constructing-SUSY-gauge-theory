@@ -1,0 +1,1 @@
+True actual target heat operator on same doubled U and d, exact additive μ>−1: centered r=μ/(1+μ), (1+μ)[(1−r) C D0+r C]=C Dμ with literal CFC tanh and same H. Strict EXIT0 std3; no D inverse, independent mass fit, actual full marked density or fitted comparison.
