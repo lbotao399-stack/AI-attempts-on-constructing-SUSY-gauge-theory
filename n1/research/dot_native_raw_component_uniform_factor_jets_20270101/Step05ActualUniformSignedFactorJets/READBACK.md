@@ -1,0 +1,1 @@
+Actual same physical positive/inverse SU2 stored factor uniform degree≤4 derivative at flat 9fb70141/logf365bf3c strict std3 B1 ACCEPT. Fixed actual 3-color read CLM contraction, finite n=1 fixed color group smooth donor, D before all native periods from only two signs and degree0..4 fixed derivatives, k0 actual unitary norm. No uniform nonzero neighborhood or based bank yet.
