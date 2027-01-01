@@ -1,0 +1,34 @@
+ActualPortMarkedShiftWords432.lean:61:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortShiftUniqueMain432`:
+  [Fintype n]
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortMarkedShiftWords432.lean:79:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortShiftCount432`:
+  [Fintype n]
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype n] [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortMarkedShiftWords432.lean:96:97: warning: This simp argument is unused:
+  hm
+
+Hint: Omit it from the simp argument list.
+  simp [actualPortRetainedUpper432, ̲actualPortRetainedLower432, ̲actualPortRetainedLambda432, ̲hi,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲hm̵,̵h̵b, ̲ha]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortMarkedShiftWords432.lean:101:99: warning: This simp argument is unused:
+  hm
+
+Hint: Omit it from the simp argument list.
+  simp [actualPortRetainedUpper432, ̲actualPortRetainedLower432, ̲actualPortRetainedLambda432,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲hi, ̲hm̵,̵h̵b, ̲ha]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortShiftExpandSum432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortGrassWordSubsetDegree432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortShiftUniqueMain432' depends on axioms: [propext, Quot.sound]
+'Paper.actualPortShiftCount432' depends on axioms: [propext, Classical.choice, Quot.sound]
