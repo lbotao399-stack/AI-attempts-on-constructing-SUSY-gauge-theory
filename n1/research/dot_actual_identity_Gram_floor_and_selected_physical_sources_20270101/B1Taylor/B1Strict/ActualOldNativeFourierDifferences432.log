@@ -1,0 +1,6 @@
+'Step17Source.Occupied.Marked.actualOldNativeRealFourierOrderedDifference432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeFourierIntegrable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,15 @@
+src/XuGap/ActualU2JDet.lean:17:6: warning: This simp argument is unused:
+  Matrix.kronecker
+
+Hint: Omit it from the simp argument list.
+  simp [spinJ, ̲T, ̲M, ̲Matrix.reindex_apply, ̲Matrix.submatrix_apply,
+        Matrix.kronecker,̵Mat̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵M̵a̵p, ̲Matrix.one_apply, ̲finProdFinEquiv, ̲Fin.divNat, ̲Fin.modNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU2JDet.lean:25:19: warning: This simp argument is unused:
+  Matrix.kronecker
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵i̵f̵t̵S̵p̵i̵n̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵,̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵M̵a̵p̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵1̵,̵h̵2̵]̵[̲l̲i̲f̲t̲S̲p̲i̲n̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲k̲r̲o̲n̲e̲c̲k̲e̲r̲M̲a̲p̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲1̲,̲ ̲h̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

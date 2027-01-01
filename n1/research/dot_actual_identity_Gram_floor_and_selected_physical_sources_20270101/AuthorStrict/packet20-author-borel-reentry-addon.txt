@@ -1,0 +1,114 @@
+Additional same original Borel h/c bank / physical selected DQ native coimport receipts, after packet20 author freeze. Exact original bank source preserved; compact Borel core import rebind + equivalent raw zero path theorem name.
+---- ActualOldPhysicalCompactCostBorelCore432
+5480a7e658840afc11de4d76a5e2fae77f57bd8d34f5e1ea6ec2d3eee59f3c2d  ActualOldPhysicalCompactCostBorelCore432.lean
+d79acb64a1bf088aff8fd4b8fc27aa86437c3820a5e28243cf58ac5d544f2fac  logs/ActualOldPhysicalCompactCostBorelCore432.lean.log
+import ActualOldCompactBorelSelectorComplete432
+import ActualOldCompactGivenMinSameRaw432
+import ActualOldNativeRawDecodedConnector432
+import Mathlib.Topology.Metrizable.Uniformity
+import Mathlib.Topology.Metrizable.Urysohn
+'Step17Source.Occupied.HardTwo.actualOldCompactFullCostJointContinuous432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldCompactLogVectorBorel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldPhysicalBorelFrameBank432
+9a0d4106a5acd472b85c2d76fd1855f55b717f7df2c271b4006dea9bf5a5ccd0  ActualOldPhysicalBorelFrameBank432.lean
+a10c42b6615743159fdf3dd525a47bbb855467da7f0c0cc712863c8a0abfa376  logs/ActualOldPhysicalBorelFrameBank432.lean.log
+import ActualOldPhysicalCompactCostBorelCore432
+'Step17Source.Occupied.HardTwo.actualOldPhysicalBorelFrameBank432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeSameBorelSelectedDQReentry432
+64c65f2153e7af6989a08346285dd1b769e103313921cfac9bd2fa1867dfc4ad  ActualOldNativeSameBorelSelectedDQReentry432.lean
+c7d6b942afdd01039b6170f9b18bfdf94cebe209dc4ff879b65586e93ae30e46  logs/ActualOldNativeSameBorelSelectedDQReentry432.lean.log
+import ActualOldNativeRawDQSameLawEndpoints432
+import ActualOldPhysicalBorelFrameBank432
+import ActualOldNativeChosenLogBasedMin432
+import ActualOldPhysicalReferenceGermDerivativeRebind432
+import ActualOldNativeRawPhysicalPathEq432
+'Step17Source.Occupied.Marked.actualOldNativeSameBorelFrameLogReentry432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSameBorelChosenBondReentry432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSameBorelSelectedDQReentry432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeSameBorelFrameReadMeasurable432
+918c6b1913b5b5491f18ca48c18b24b856c63213364c602f086b901600399395  ActualOldNativeSameBorelFrameReadMeasurable432.lean
+71bd479a3c4a78fae8f81e1c8a76cc5ca7ab8d2659cd7fc822e54f3ec1ad4dd7  logs/ActualOldNativeSameBorelFrameReadMeasurable432.lean.log
+import ActualOldNativeSameBorelSelectedDQReentry432
+'Step17Source.Occupied.Marked.actualOldNativeSameBorelFrameReadMeasurable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeSameBorelPhysicalDQValue432
+f371ccb9ae536e7f9bf952567545fb633e8cef68bfc1113ad238c2ec24ca49d5  ActualOldNativeSameBorelPhysicalDQValue432.lean
+1464e21461b34720cdfc181ea06ca266106dd05a55c0e6e00c5c680a5c2eece2  logs/ActualOldNativeSameBorelPhysicalDQValue432.lean.log
+import ActualOldNativeSameBorelSelectedDQReentry432
+import ActualOldNativeRawSelectedDQBorel432
+import ActualOldPhysicalBorelFrameBank432
+import ActualOldNativeChosenLogBasedMin432
+import ActualOldPhysicalReferenceGermDerivativeRebind432
+import ActualOldNativeRawPhysicalPathEq432
+'Step17Source.Occupied.Marked.actualOldNativeSameBorelSelectedDQValue432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSameBorelSelectedPhysicalDQBorel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Direct cold final derivative/Borel source receipts in cold2-lane/imports, logs extension .log
+---- ActualOldNativeRawDQSameLawEndpoints432
+a11f7d4422e614fb299c60e671d66da27f5e82cff56b95a42287209f5da199b3  ../cold2-lane/imports/ActualOldNativeRawDQSameLawEndpoints432.lean
+cdb3522f76247df98e40f494ab323449f92158eafa23f3dbe9b7897b177da78c  ../cold2-lane/logs/ActualOldNativeRawDQSameLawEndpoints432.log
+import ActualOldNativeChosenLogDerivative432
+import ActualOldNativeChosenLogBasedMin432
+import ActualOldPhysicalReferenceGermDerivativeRebind432
+import ActualOldNativeRawPhysicalPathEq432
+'Step17Source.Occupied.Marked.actualOldNativeRawDQSameLawEndpoints432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeRawSelectedDQBorel432
+0902f438d42c5cd58200b9843228096a9f9ab7e251fc16c17cbbfce73651df3f  ../cold2-lane/imports/ActualOldNativeRawSelectedDQBorel432.lean
+8c5f63d0e3f865c49e978f56a52ae3edce5a6502ea4e3540dd7037303419fce5  ../cold2-lane/logs/ActualOldNativeRawSelectedDQBorel432.log
+import ActualOldNativeRawUniformSelectedMaskBorel432
+import ActualOldNativeRawSelectedDerivativeExists432
+import ActualOldSelectedMatrixDerivativeBorel432
+'Step17Source.Occupied.Marked.actualOldNativeRawSelectedDQBorel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeRawUniformSelectedMaskBorel432
+1c342830e5134661c6bf657c8bebd3d19705df535fa0b027853acf01035ec215  ../cold2-lane/imports/ActualOldNativeRawUniformSelectedMaskBorel432.lean
+b7b3ae8c64a2693ebdd4a0194fef735e6773097c61098e402d1d55f892df0758  ../cold2-lane/logs/ActualOldNativeRawUniformSelectedMaskBorel432.log
+import ActualOldNativeRawPredictorUniformBorel432
+'Step17Source.Occupied.Marked.actualOldNativeRawSelectedMaskUniformBorel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeRawSelectedDerivativeExists432
+7a17cd62a1b507ea77533fd04513e48edb665aeef86cc26e41bb37304a468210  ../cold2-lane/imports/ActualOldNativeRawSelectedDerivativeExists432.lean
+59d1da7756542404f98c5e36f6ffca3834dacaafb0687905e96d205075a2dbfa  ../cold2-lane/logs/ActualOldNativeRawSelectedDerivativeExists432.log
+import ActualOldNativeRawDQSameLawEndpoints432
+'Step17Source.Occupied.Marked.actualOldNativeRawSelectedDerivativeExists432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldSelectedMatrixDerivativeBorel432
+681771307565c1523336e036dcbb91831b1741363f3e26a93f1502f44da88aa9  ../cold2-lane/imports/ActualOldSelectedMatrixDerivativeBorel432.lean
+81236fd80a89d691df27df42a1c34f484dcf04a51c61292f9cfac2718359e737  ../cold2-lane/logs/ActualOldSelectedMatrixDerivativeBorel432.log
+import ActualOldSelectedBorelDerivative432
+import ActualOldMatrixBorelInstances432
+import ActualOldDirectReferenceDQCore432
+'Step17Source.Occupied.HardTwo.actualOldSelectedMatrixDerivativeBorel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldSelectedMatrixColorCoeffBorel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+---- ActualOldNativeRawDQValueSameLawEndpoints432
+2699f188ddbf3d1c3fa76e0b6af33ccc2f4870a6cb949d275f981e91d064675f  ../cold2-lane/imports/ActualOldNativeRawDQValueSameLawEndpoints432.lean
+778acf57edb4ab9b64f428150a394eafc7340f8b7ff54c5ffdceaee26c917b55  ../cold2-lane/logs/ActualOldNativeRawDQValueSameLawEndpoints432.log
+import ActualOldNativeRawDQSameLawEndpoints432
+'Step17Source.Occupied.Marked.actualOldNativeRawDQValueSameLawEndpoints432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

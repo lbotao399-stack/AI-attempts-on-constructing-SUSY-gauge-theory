@@ -1,0 +1,13 @@
+ActualOldNativeAxialSlideOccurrence432.lean:16:5: warning: Variable name `i` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldNativeAxialSlideOccurrence432.lean:26:42: warning: Variable name `o` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldAxialSlideFaceFiberCount432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

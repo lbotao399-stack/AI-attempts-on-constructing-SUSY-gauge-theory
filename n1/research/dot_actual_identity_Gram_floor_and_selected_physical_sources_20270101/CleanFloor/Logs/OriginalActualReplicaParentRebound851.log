@@ -1,0 +1,9 @@
+OriginalActualReplicaParentRebound851.lean:21:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualReplicaParent851.parentAdvance`:
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualReplicaParent851.quotientSeam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualReplicaParent851.parentAdvance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualReplicaParent851.crossesOther' depends on axioms: [propext, Classical.choice, Quot.sound]

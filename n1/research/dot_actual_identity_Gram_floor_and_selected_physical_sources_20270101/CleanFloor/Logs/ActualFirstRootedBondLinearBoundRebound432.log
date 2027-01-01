@@ -1,0 +1,30 @@
+ActualFirstRootedBondLinearBoundRebound432.lean:23:10: warning: Variable name `hD` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualFirstRootedBondLinearBoundRebound432.lean:38:35: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualFirstRootedBondLinearBoundRebound432.lean:43:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualNativeSignedRootedPredictor851.actualFrameResponse_sub432`:
+  [Nonempty S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty S] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualFirstRootedBondLinearBoundRebound432.lean:80:34: warning: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵n̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵m̵u̵l̵_̵c̵o̵m̵m̵,̵m̵u̵l̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲n̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'XuGap.ActualNativeSignedRootedPredictor851.actualSumSigned_readBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeSignedRootedPredictor851.actualRootedBond_sub432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativeSignedRootedPredictor851.actualRootedBondReadBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

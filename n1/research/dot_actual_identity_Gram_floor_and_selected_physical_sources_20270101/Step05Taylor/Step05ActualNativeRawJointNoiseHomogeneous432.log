@@ -1,0 +1,27 @@
+Step05ActualNativeRawJointNoiseHomogeneous432.lean:81:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopNativeJointNoiseFieldNonnegative432`:
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Step05ActualNativeRawJointNoiseHomogeneous432.lean:98:4: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [Prod.fst_zero, ̲Prod.snd_zero, ̲Pi.zero_apply, ̲actualOldPhysicalInsertedFieldZero432, ̲hc,
+      hExp,
+  ̲ ̲ ̲ ̲ ̲actualOldNativeRawPredictorFlatValue432 (hNM ̲:= ̲hNM) T axialDecode member decode δF δQ Cn a _ b
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲hδ hsmall hQpos hδQ,
+      o̵n̵e̵_̵mul,̵m̵u̵l̵_one, ̲inv_one, ̲fund_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopIteratedFDerivLineAtZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopActualJointNoiseCoeffMultilinear432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRawJointNoiseHomogeneous432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

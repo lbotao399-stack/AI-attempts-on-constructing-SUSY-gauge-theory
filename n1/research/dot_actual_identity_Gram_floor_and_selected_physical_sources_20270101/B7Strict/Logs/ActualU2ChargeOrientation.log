@@ -1,0 +1,27 @@
+src/XuGap/ActualU2ChargeOrientation.lean:47:6: warning: This simp argument is unused:
+  show (2 : Fin 3) = Fin.succ (Fin.succ 0) from rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [show (̵2̵:̵F̵i̵n̵ ̵4̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵(̲2̲ ̲:̲ ̲F̲i̲n̲ ̲4̲)̲ ̲=̲ ̲F̲i̲n̲.̲s̲u̲c̲c̲ (Fin.succ 0) from rfl,
+        show (̵3̵:̵F̵i̵n̵ ̵4̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵(̲3̲ ̲:̲ ̲F̲i̲n̲ ̲4̲)̲ ̲=̲ ̲F̲i̲n̲.̲s̲u̲c̲c̲ (Fin.succ (Fin.succ 0)) from rfl, s̵h̵o̵w̵ ̵(̵2̵:̵F̵i̵n̵ ̵3̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵ ̵(̵F̵i̵n̵.̵s̵u̵c̵c̵ ̵0̵)̵ ̵f̵r̵o̵m̵ ̵r̵f̵l̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵s̵u̵c̵c̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵z̵e̵r̵o̵]̵M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲s̲_̲v̲a̲l̲_̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲s̲_̲v̲a̲l̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU2ChargeOrientation.lean:92:43: warning: This simp argument is unused:
+  Equiv.permCongr_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵p̵a̵i̵r̵T̵o̵S̵l̵o̵t̵,̵s̵l̵o̵t̵O̵r̵d̵e̵r̵,̵l̵o̵c̵a̵l̵P̵a̵i̵r̵P̵e̵r̵m̵,̵E̵q̵u̵i̵v̵.̵p̵e̵r̵m̵C̵o̵n̵g̵r̵_̵a̵p̵p̵l̵y̵]̵[̲p̲a̲i̲r̲T̲o̲S̲l̲o̲t̲,̲ ̲s̲l̲o̲t̲O̲r̲d̲e̲r̲,̲ ̲l̲o̲c̲a̲l̲P̲a̲i̲r̲P̲e̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU2ChargeOrientation.lean:131:71: warning: This simp argument is unused:
+  Equiv.refl_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵M̵a̵t̵r̵i̵x̵.̵r̵e̵i̵n̵d̵e̵x̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵s̵u̵b̵m̵a̵t̵r̵i̵x̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵s̵y̵m̵m̵_̵s̵y̵m̵m̵,̵p̵a̵i̵r̵T̵o̵S̵l̵o̵t̵,̵E̵q̵u̵i̵v̵.̵t̵r̵a̵n̵s̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵E̵q̵u̵i̵v̵.̵p̵r̵o̵d̵C̵o̵n̵g̵r̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵s̵y̵m̵m̵_̵a̵p̵p̵l̵y̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵p̵r̵o̵d̵A̵s̵s̵o̵c̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵r̵e̵f̵l̵_̵a̵p̵p̵l̵y̵,̵c̵h̵a̵r̵g̵e̵,̵l̵i̵f̵t̵S̵p̵i̵n̵,̵
+  ̵ ̵ ̵ ̵ ̵p̵a̵i̵r̵M̵a̵t̵r̵i̵x̵,̵p̵a̵i̵r̵W̵e̵i̵g̵h̵t̵]̵[̲M̲a̲t̲r̲i̲x̲.̲r̲e̲i̲n̲d̲e̲x̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲u̲b̲m̲a̲t̲r̲i̲x̲_̲a̲p̲p̲l̲y̲,̲ ̲E̲q̲u̲i̲v̲.̲s̲y̲m̲m̲_̲s̲y̲m̲m̲,̲ ̲p̲a̲i̲r̲T̲o̲S̲l̲o̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲E̲q̲u̲i̲v̲.̲t̲r̲a̲n̲s̲_̲a̲p̲p̲l̲y̲,̲ ̲E̲q̲u̲i̲v̲.̲p̲r̲o̲d̲C̲o̲n̲g̲r̲_̲a̲p̲p̲l̲y̲,̲ ̲E̲q̲u̲i̲v̲.̲s̲y̲m̲m̲_̲a̲p̲p̲l̲y̲_̲a̲p̲p̲l̲y̲,̲ ̲E̲q̲u̲i̲v̲.̲p̲r̲o̲d̲A̲s̲s̲o̲c̲_̲a̲p̲p̲l̲y̲,̲ ̲c̲h̲a̲r̲g̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲l̲i̲f̲t̲S̲p̲i̲n̲,̲ ̲p̲a̲i̲r̲M̲a̲t̲r̲i̲x̲,̲ ̲p̲a̲i̲r̲W̲e̲i̲g̲h̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

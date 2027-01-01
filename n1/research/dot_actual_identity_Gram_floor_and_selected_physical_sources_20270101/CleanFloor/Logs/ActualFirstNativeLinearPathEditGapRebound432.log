@@ -1,0 +1,49 @@
+ActualFirstNativeLinearPathEditGapRebound432.lean:61:53: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵L̵i̵n̵e̵a̵r̵S̵i̵g̵n̵e̵d̵S̵q̵u̵a̵r̵e̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵L̵i̵n̵e̵a̵r̵S̵q̵u̵a̵r̵e̵B̵a̵s̵e̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵L̵i̵n̵e̵a̵r̵S̵q̵u̵a̵r̵e̵A̵x̵i̵s̵4̵3̵2̵,̵s̵t̵e̵p̵V̵a̵l̵,̵s̵t̵e̵p̵E̵n̵d̵,̵c̵u̵r̵l̵,̵h̵1̵,̵h̵2̵,̵[̲a̲c̲t̲u̲a̲l̲L̲i̲n̲e̲a̲r̲S̲i̲g̲n̲e̲d̲S̲q̲u̲a̲r̲e̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲L̲i̲n̲e̲a̲r̲S̲q̲u̲a̲r̲e̲B̲a̲s̲e̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲L̲i̲n̲e̲a̲r̲S̲q̲u̲a̲r̲e̲A̲x̲i̲s̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲t̲e̲p̲V̲a̲l̲,̲ ̲s̲t̲e̲p̲E̲n̲d̲,̲ ̲c̲u̲r̲l̲,̲ ̲h̲2̲,̲ retreat_comm x j i̵,̵a̵d̵v̵a̵n̵c̵e̵_̵r̵e̵t̵r̵e̵a̵t̵,̵s̵h̵o̵w̵i̲,̲ ̲a̲d̲v̲a̲n̲c̲e̲_̲r̲e̲t̲r̲e̲a̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲h̲o̲w̲ advance (retreat (retreat x i) j) i̵=̵r̵e̵t̵r̵e̵a̵t̵i̲ ̲=̲ ̲r̲e̲t̲r̲e̲a̲t̲ x j by
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲rw [retreat_comm x i j̵,̵a̵d̵v̵a̵n̵c̵e̵_̵r̵e̵t̵r̵e̵a̵t̵]̵]̵j̲,̲ ̲a̲d̲v̲a̲n̲c̲e̲_̲r̲e̲t̲r̲e̲a̲t̲]̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeLinearPathEditGapRebound432.lean:61:56: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵L̵i̵n̵e̵a̵r̵S̵i̵g̵n̵e̵d̵S̵q̵u̵a̵r̵e̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵L̵i̵n̵e̵a̵r̵S̵q̵u̵a̵r̵e̵B̵a̵s̵e̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵L̵i̵n̵e̵a̵r̵S̵q̵u̵a̵r̵e̵A̵x̵i̵s̵4̵3̵2̵,̵s̵t̵e̵p̵V̵a̵l̵,̵s̵t̵e̵p̵E̵n̵d̵,̵c̵u̵r̵l̵,̵h̵1̵,̵h̵2̵,̵[̲a̲c̲t̲u̲a̲l̲L̲i̲n̲e̲a̲r̲S̲i̲g̲n̲e̲d̲S̲q̲u̲a̲r̲e̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲L̲i̲n̲e̲a̲r̲S̲q̲u̲a̲r̲e̲B̲a̲s̲e̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲L̲i̲n̲e̲a̲r̲S̲q̲u̲a̲r̲e̲A̲x̲i̲s̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲t̲e̲p̲V̲a̲l̲,̲ ̲s̲t̲e̲p̲E̲n̲d̲,̲ ̲c̲u̲r̲l̲,̲ ̲h̲1̲,̲ retreat_comm x j i̵,̵a̵d̵v̵a̵n̵c̵e̵_̵r̵e̵t̵r̵e̵a̵t̵,̵s̵h̵o̵w̵i̲,̲ ̲a̲d̲v̲a̲n̲c̲e̲_̲r̲e̲t̲r̲e̲a̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲h̲o̲w̲ advance (retreat (retreat x i) j) i̵=̵r̵e̵t̵r̵e̵a̵t̵i̲ ̲=̲ ̲r̲e̲t̲r̲e̲a̲t̲ x j by
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲rw [retreat_comm x i j̵,̵a̵d̵v̵a̵n̵c̵e̵_̵r̵e̵t̵r̵e̵a̵t̵]̵]̵j̲,̲ ̲a̲d̲v̲a̲n̲c̲e̲_̲r̲e̲t̲r̲e̲a̲t̲]̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeLinearPathEditGapRebound432.lean:43:54: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualFirstNativeLinearPathEditGapRebound432.lean:47:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualFirstNativeLinearPathEditGapRebound432.lean:53:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualFirstNativeLinearPathEditGapRebound432.lean:62:138: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualFirstNativeLinearPathEditGapRebound432.lean:67:54: warning: This simp argument is unused:
+  advance_retreat
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵t̵e̵p̵V̵a̵l̵,̵s̵t̵e̵p̵E̵n̵d̵,̵r̵e̵v̵e̵r̵s̵e̵S̵t̵e̵p̵,̵r̵e̵t̵r̵e̵a̵t̵_̵a̵d̵v̵a̵n̵c̵e̵,̵a̵d̵v̵a̵n̵c̵e̵_̵r̵e̵t̵r̵e̵a̵t̵]̵[̲s̲t̲e̲p̲V̲a̲l̲,̲ ̲s̲t̲e̲p̲E̲n̲d̲,̲ ̲r̲e̲v̲e̲r̲s̲e̲S̲t̲e̲p̲,̲ ̲r̲e̲t̲r̲e̲a̲t̲_̲a̲d̲v̲a̲n̲c̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'XuGap.ActualNativePathEdit948.actualLinearCancelPath432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePathEdit948.actualLinearSwapPath432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePathEdit948.actualLinearChainLocalBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualNativePathEdit948.actualLinearSignedSquare_absCurl432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

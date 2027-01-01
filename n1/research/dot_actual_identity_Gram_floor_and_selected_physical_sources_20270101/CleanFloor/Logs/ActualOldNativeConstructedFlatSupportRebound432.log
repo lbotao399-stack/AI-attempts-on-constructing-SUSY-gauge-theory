@@ -1,0 +1,16 @@
+ActualOldNativeConstructedFlatSupportRebound432.lean:36:10: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵hh]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeActiveGaugeColorSingleInactive432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeCurlZeroOutsidePhysicalFace432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRecordRootedZeroOutsideReads432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

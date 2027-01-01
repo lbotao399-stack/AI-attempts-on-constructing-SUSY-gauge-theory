@@ -1,0 +1,8 @@
+'MagneticVacuum.flat_diff_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticVacuum.flat_lap_diff_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticVacuum.kinetic_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticVacuum.WilsonEven_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticVacuum.kinetic_pair_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticVacuum.kinetic_self_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticVacuum.kinetic_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticVacuum.kinetic_gram' depends on axioms: [propext, Classical.choice, Quot.sound]

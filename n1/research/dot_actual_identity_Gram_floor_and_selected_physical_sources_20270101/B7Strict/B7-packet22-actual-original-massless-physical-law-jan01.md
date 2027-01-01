@@ -1,0 +1,34 @@
+# Actual original massless A/P vacuum reference nonzero and normalized original physical law
+Native Lean4.32 --trust=0 sequential EXIT0. All five named final roots standard3. Exact A donors source byte-for-byte upstream. Magnetic donor source originals retained, only norm scope rename, heartbeat raise, Mathlib `Matrix.smul_mulVec_assoc`→`Matrix.smul_mulVec` and finite PSD `(pos i).2 v`→`(pos i).dotProduct_mulVec_nonneg v`, precise narrowed FluxNonneg import and explicit old FlatInvertibility import. Actual original magnetic two seam adjoint signs, common kinetic kernel, skew invertible factor and normal overlap; original endpoint congruence receives exact overlap unit. No replaced physical law.
+| Module | Source SHA256 | Object SHA256 | Log SHA256 |
+|---|---|---|---|
+| XuGap.ActualU2APShiftPower | 5b02a976898cbaac11e200c662f3b39588566f40061e27cc5f1a423e9a75f893 | 4653eba1f5078dfb599891ad7d5083abfb5d50d77fb15477131d200c9add2a4a | fcb542546393c767f874f8aec6aa184718f5e6bfe79584339f827817f9995856 |
+| XuGap.ActualU2FlatKinetic | 04d07a03795e4781caeb94cbea195fbce8f27cc1ca43e934daae967eb765395e | 1b8daa35bd8bb75709bf954b4e9a36573eaf23386ede6cdf75673cb68d467a68 | 79b1b517894e8b5852bc4429818777f4afc22df8b7283b3c1b8003f1b9735c01 |
+| XuGap.ActualU2FlatInvertibility | 550724d3cb45414f16a8171de0cbb0b111735fb2c7496099d6532d6566d440b7 | b099bdcbff0b44bab1a96ab8bacf83455280f320f2c5169410487dddda4f24c1 | 9635acd573830460e618904e431176787f04f8662f28b35e29ef7020074c6ab9 |
+| XuGap.ActualU2DenominatorBridge | 3f8183542f72bb44dc0db5aa9911ae3ba4bff863af4b5b26da1f42bdfc4130f1 | 0aa63611ce40ac1109ae5078ae217b199963b4e14245cb5d3c78c6be70a62d55 | e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 |
+| XuGap.ActualU2EndpointBridge | 5ee2124666525b60b468438b87a60f5e463980be898de2f3051c887596db0ebd | dd196a5ed30ba4485abe4bcf0cef1d211de032cdfac7e32f667bc94540f94912 | e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 |
+| MagneticVacuum.Seam | f1dc38935db3b4b980c024f50a3d7f4b0d39a0de88c02674ed23d24d5cf52f45 | 6a4bfedfe8f76527dde10fa2ff7dc9d21c941c48e6b22840ed78816bc6ed8aff | 075670243e8d9d6d438662af40dec82b839a6d81dcf5e4036b881eb83c31e7a2 |
+| MagneticVacuum.Power | ce1ae422d793e91d26f6dd91b293e0ad39573a019b6c1515a4f7aee28960cc37 | 028c8c193f50cd44e96c9497a831529820bb2fa41b6955fec13eeba212954d48 | 4381f43952ef85a3c4b8845c742088c04a1566a69f604df44d350b186fe3b6d7 |
+| MagneticVacuum.Commute | 676346c8cc757c2bdcd498623a345e650911295f874cb18fcc6c10bcd682d2ae | 677babe1da9a35a50022a6b3dba1566291a7e9465f0e040a721513d714218fce | 21fac65d59c3e21abe8a53b80ef80b3728097fa38346abe0378568064bf1e47a |
+| MagneticVacuum.Common | 6b4772af8c7cacd68275d3d89f4a2b784b9be3932cee266a8455a8a179dd55ee | 428823f9e674ea5977b4d6e6b4e0f41b40dcb4e7dd35c6426afd57feb0d102a0 | 66d293aad59e46d123ec11fcae0de3a4438b3bf47b3cf611c8dece22c1ce05a5 |
+| MagneticVacuum.Gram | 08434bdb29ac040a344e4c12c22de9c1399ef71cb04c7905f69305701b1b756f | 5a5e0a784dda55b5748c67f51d88a54696964371833ce1208744493d66ceb2ab | 1668e61b75258c06d2935826938e198fa51e8aca161f71d35161908414100606 |
+| MagneticVacuum.Kinetic | 9808c0b0d0de9b0b1f578c1ff3d06da5ce5dda377def2ad654d027668aa094ab | 405b544dece365a7fcd0c303212f7be96b53dec1f41ab2332f0a628f62e6b873 | c775f332e00b52c12d2f581d1b6de7fea0aaba796808b1636b518252757e668b |
+| MagneticVacuum.Gauge | fcd598f8e08a132769b53125d29bfe29f12f5629aefe71388442274e1f10f623 | f71e913c8fc5d63c3117af55a2c0c2440167ab8127e87ef96b52d541bc789fec | 34d5b1d7835424af36e30b362aff06b4bd3d835201988bd798517e666c73434b |
+| MagneticVacuum.Normal | baaaf0c55139001943134d54862b8f9ec1e188153bc19148daba45a5e80fcfa0 | 8414a7a03903a0785c3013ad7ad3f1b58589905f31863a7d25c4d04ab9f4568d | 381bb6ca6fcf9cb72bf28bf570146f0a84fb6b5ca79a6df0d37f4867a76ef28d |
+| MagneticVacuum.Inverse | b6faf678a66271d4d19bf7587bed97d76215b5cae5b27c3cfcd59dc1582426ce | cfd5effb3d4cc3a1fcca54a8941b212278fa7f34cebd838e97775c6760633e99 | 80a8125392bd1be820ccf239403b68a8ca9ac861e533bef7c9e7ce9bca9d3ffa |
+| MagneticVacuum.Endpoint | 365ecb283b85a5f56b41c30c91b807f568f466ba2921cd9aae355cb9238b951d | f80e91b2a33a2348e120f0fbe00396a341a9c86f8d1ea8f165d8df15c7691748 | ca8a2fb463bc711563517db71d10e0c7fc805299979bd807b7cc497e159721ea |
+| B7ActualOldOriginalAPMasslessPhysicalLaw432 | 0c5ae8f18fde2eb2d3d17ee0e7f7a5187a5cd94e21f19a5b138767c955b7926d | 0e438f0008240ea7f781e97e9869dac007f2d145e9d0024938c4972d34f99782 | 56366fa1b4be38cece36d66c9bc824b5a839901412cbec9c4a6274bea62e1d41 |
+
+Exact P upstream originals:
+d799caf1024da48cc36ddcd22fc563711bfde4628103e942b71801b3366a33ad  src/MagneticVacuum/Seam.original.txt
+ac936fbab99c7ec0003b938df9d15a513083cec32bd99a2fb45903fdf6734885  src/MagneticVacuum/Power.original.txt
+3c8fd3a8c449fccf0a21f9212ec42f701b7b664371a513707891551e5e0e4d33  src/MagneticVacuum/Commute.original.txt
+16bed6d9f2a412506db1da1ccd7a40fde1da20ebed708bd584c0b99e21554e6e  src/MagneticVacuum/Common.original.txt
+4f140576a20beb842d956de436e0214f08e23102602a46e32457dd2896609183  src/MagneticVacuum/Gram.original.txt
+4c384d56664da014bdc30a115d13e627e5c91a6329e074132d21606906c929c2  src/MagneticVacuum/Kinetic.original.txt
+e5bc5631fb908fa7f64154c928b6cab9e442a311a0fc476f3d971e8038ae6a3e  src/MagneticVacuum/Gauge.original.txt
+c3111daa975a7e91251b48ff316abd750f028960dad2b79ddb8188eb169549f3  src/MagneticVacuum/Normal.original.txt
+8b43a239acb21df17e1ec1076324d5faa9ea516b08e986a2751c61fd0161ddd1  src/MagneticVacuum/Inverse.original.txt
+3225d7b87b92d501a463d92326df853688c2a84f59d684ea9def60470e6b4c5c  src/MagneticVacuum/Endpoint.original.txt
+
+At actual original even finite Geometry g, all β, both actual A/P massless vacuum at true identity raw nonzero. At m=0 P true vacuum real and nonnegative by positive-mass continuation to the endpoint; A exact donor sign. Original complex physical weights equal absolute norms on own support (zero outside), so true normalized original same-law common support local Majorana bound ≤512 q^R holds under literal margin with no reference callback. Prior 0<m≤1 from dd935c6d14f2b6c1426fe21a73fa6eb6e87247d2fb25952718ff6c1827e06038. No comparison of distinct full A/P measures, no uniform discarded mass or continuum claim; no score.

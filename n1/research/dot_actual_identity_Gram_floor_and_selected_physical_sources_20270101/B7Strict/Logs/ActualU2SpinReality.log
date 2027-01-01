@@ -1,0 +1,34 @@
+src/XuGap/ActualU2SpinReality.lean:35:6: warning: This simp argument is unused:
+  show (2 : Fin 3) = Fin.succ (Fin.succ 0) from rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [show (̵2̵:̵F̵i̵n̵ ̵4̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵(̲2̲ ̲:̲ ̲F̲i̲n̲ ̲4̲)̲ ̲=̲ ̲F̲i̲n̲.̲s̲u̲c̲c̲ (Fin.succ 0) from rfl,
+        show (̵3̵:̵F̵i̵n̵ ̵4̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵(̲3̲ ̲:̲ ̲F̲i̲n̲ ̲4̲)̲ ̲=̲ ̲F̲i̲n̲.̲s̲u̲c̲c̲ (Fin.succ (Fin.succ 0)) from rfl, s̵h̵o̵w̵ ̵(̵2̵:̵F̵i̵n̵ ̵3̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵ ̵(̵F̵i̵n̵.̵s̵u̵c̵c̵ ̵0̵)̵ ̵f̵r̵o̵m̵ ̵r̵f̵l̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵s̵u̵c̵c̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵z̵e̵r̵o̵]̵M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲s̲_̲v̲a̲l̲_̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲s̲_̲v̲a̲l̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU2SpinReality.lean:46:6: warning: This simp argument is unused:
+  show (2 : Fin 3) = Fin.succ (Fin.succ 0) from rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [show (̵2̵:̵F̵i̵n̵ ̵4̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵(̲2̲ ̲:̲ ̲F̲i̲n̲ ̲4̲)̲ ̲=̲ ̲F̲i̲n̲.̲s̲u̲c̲c̲ (Fin.succ 0) from rfl,
+        show (̵3̵:̵F̵i̵n̵ ̵4̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵(̲3̲ ̲:̲ ̲F̲i̲n̲ ̲4̲)̲ ̲=̲ ̲F̲i̲n̲.̲s̲u̲c̲c̲ (Fin.succ (Fin.succ 0)) from rfl, s̵h̵o̵w̵ ̵(̵2̵:̵F̵i̵n̵ ̵3̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵ ̵(̵F̵i̵n̵.̵s̵u̵c̵c̵ ̵0̵)̵ ̵f̵r̵o̵m̵ ̵r̵f̵l̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵s̵u̵c̵c̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵z̵e̵r̵o̵]̵M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲s̲_̲v̲a̲l̲_̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲s̲_̲v̲a̲l̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU2SpinReality.lean:58:6: warning: This simp argument is unused:
+  show (2 : Fin 3) = Fin.succ (Fin.succ 0) from rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [show (̵2̵:̵F̵i̵n̵ ̵4̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵(̲2̲ ̲:̲ ̲F̲i̲n̲ ̲4̲)̲ ̲=̲ ̲F̲i̲n̲.̲s̲u̲c̲c̲ (Fin.succ 0) from rfl,
+        show (̵3̵:̵F̵i̵n̵ ̵4̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵(̲3̲ ̲:̲ ̲F̲i̲n̲ ̲4̲)̲ ̲=̲ ̲F̲i̲n̲.̲s̲u̲c̲c̲ (Fin.succ (Fin.succ 0)) from rfl, s̵h̵o̵w̵ ̵(̵2̵:̵F̵i̵n̵ ̵3̵)̵=̵F̵i̵n̵.̵s̵u̵c̵c̵ ̵(̵F̵i̵n̵.̵s̵u̵c̵c̵ ̵0̵)̵ ̵f̵r̵o̵m̵ ̵r̵f̵l̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵s̵u̵c̵c̵,̵M̵a̵t̵r̵i̵x̵.̵c̵o̵n̵s̵_̵v̵a̵l̵_̵z̵e̵r̵o̵]̵M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲s̲_̲v̲a̲l̲_̲s̲u̲c̲c̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲c̲o̲n̲s̲_̲v̲a̲l̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+src/XuGap/ActualU2SpinReality.lean:81:27: warning: This simp argument is unused:
+  Complex.conj_ofReal
+
+Hint: Omit it from the simp argument list.
+  simp [spinSeam,̵C̵o̵m̵p̵l̵e̵x̵.̵c̵o̵n̵j̵_̵o̵f̵R̵e̵a̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

@@ -1,0 +1,10 @@
+b1-resume/ActualOldNativeSignedMixedDifference432.lean:37:52: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.Marked.actualOldSignedPathPoint432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldSignedMixedDifference432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldSignedMixedAbsolute432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

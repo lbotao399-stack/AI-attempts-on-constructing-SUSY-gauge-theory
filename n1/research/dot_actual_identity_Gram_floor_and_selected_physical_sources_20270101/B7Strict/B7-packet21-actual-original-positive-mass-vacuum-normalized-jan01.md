@@ -1,0 +1,26 @@
+# Actual original A/P positive-mass physical vacuum normalization
+Native Lean4.32 --trust=0 EXIT0 sequential, all named final roots standard3. Actual original A donor sources copied byte-for-byte from HEAD target_ward_calibration_20261231/research/XuGap. The P matrix-only RealWords declaration prefix and FluxNonneg through vac_ne were extracted from corresponding original files, original text retained alongside. P ports remove unrelated import namespaces, update Matrix.L2OpNorm scope to Matrix.Norms.L2Operator, raise heartbeat limit, copy exact original binMatrix_selfadjoint declaration from FlatInvertibility and explicitly type the same complex scalar in transpose congruence (Lean4.32 defeq). No change to physical formulas. 
+| Module | Source SHA256 | Object SHA256 | Log SHA256 |
+|---|---|---|---|
+| XuGap.ActualU2GWAlgebra | cf8c4f13b5e3a76da719f7b360678a4571ae7cd874b44d589951e1bebf854987 | e7b5ea61c3798919b6a109c4be0e67436acfc60dbeb6b22303af4c3c85d03e62 | 87a3800edf9e5c4fe4f3669e85fc26b7224da476c97cf48623230fc0e1bb72f7 |
+| XuGap.ActualU2GaugeMass | d68dfdc1bac65618907cb7927c25246420746af07fe94e68663e417d70e1896e | 27afc0b00f76bfc0cf972c3970887447422ad5c2bc29b3bdf28f6477526573f3 | 49181925a38502c1a36acd944338c7404898631b1d1b588d26bb36f8f30d495f |
+| XuGap.ActualU2SpinReality | 27fd04add7773a7f0225c998858777092693f54a948c8c8d8018d21493b8decc | df8568012841b4e4d7df1cafb28aef01ec3e315d2f05feca8447800b822d45cb | cd85a0526cbf8755602ca8a0813e863ea4e1e9d4de1182438ca86fa14e4fc556 |
+| XuGap.ActualU2PfaffianCongruence | 4732bfdbeaef1a057ea18ae48ec1adaeceb06b41f88461238085beaf891cc97a | 5b7d3ce08780164bf1deeedbb992c2793546f2f9a9242230b1e13ca97278068a | 5d7042edc949868018e3a8bc78d01a62643db25dfdcdce89e8cdbd0a34e8cd3f |
+| XuGap.ActualU2PfaffianBinomial | fc88bbcdea1d22ad41a833ecf5bddcabfd2ba2f3573db297181a65c3e4ba29fa | 037b79a14f899df6ec5fceb5967bb8a1f093f73d77816ca1108b955f32264971 | e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 |
+| XuGap.ActualU2AdmittedSkew | ddcad42cb09d336e35812409459a165c463b2e4fcc52fbf74237624b5f73e3be | 4272dc3268b1fec25bc473340bd3b27eb9daeeb84fcec3ac556252d6c5d8bec1 | e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 |
+| XuGap.ActualU2JDet | f3d8fa24847115aa2efbe0d195bc93a35a4027ae5f69180b5dd44f04d74fdcf2 | 8fcb1275e10ebeb0c4e5ad594ad6618bf2416bb080882580c1a2afa50a7339f4 | 3380eacc12cb6f9821acbde99b7daa3d555992b15832fcbcc7c42d0044649749 |
+| XuGap.ActualU2PfaffianReal | a39fe3b5b3402b7cbf9164fbbe38914fdeefa5d04478df1728220e340a273005 | fb9f848a4d48e349f906ab88ae026dc35d2335ea4835323322f1af1a5744c2dd | e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 |
+| XuGap.ActualU2VacuumSign | 636f7e317ba8051ab9ebd41e1e861a14dcf91c4ff856296b6c2907744fae48f8 | 97539b80761d88be37dcbe246fdc8d4c6c465828f54b6415e1adc4545cda2af9 | b96c1de2d5c5ce7258f0014ea3e0694751956cb3fa3e8dfcbf66d88aa1a497e5 |
+| XuGap.ActualU2PairPfStandard | cf57a37ec759813f902ab974ec3856e2f5cc86516eccb715c63fd779147c653e | 872f356aa4f10ade2e1ae8dbf99a27b66e974f11ed66a28fbeae55b85a63ed18 | 7ed9477ca2710c865b7f9a0e4e8ca99f9efee645ba857b1f7d0e80cf8f4e85c5 |
+| XuGap.ActualU2ChargeOrientation | 72f88ccddaa77d6873a15dd0580700ff5e4c7a77f1e45b0c7ad7d18df534a7f9 | ab703eeb1520323346f524aa92d373e954463ea8496a48b12c58e80853945632 | 1744ca634f18d98d0740f42f5947484745ce359bc47bf2c8b8e7c71b1c4d465c |
+| B7ActualOriginalMagneticQuat432 | 25e8712991ede2479519c32af4f1d8801eb9ed8310e58c402c8275e11c695f47 | c460b42cfcec231d8d89bd1a622e9507c64cd4edba050d20ae2115b9f74aef3d | 823f2dae1eb082e5d7f8af6a285c961d7c3b7316aa98d6537cfe5a8dc60300fa |
+| B7ActualOriginalMagneticMassiveVac432 | 7961ff7687167f912ecd4dba868ac80fa61c3895d8da783bf718be310bb008dc | 434b209e8b42bb96800233ef41bdf522ccc608cdc24f60f3a3d4ca5bbfa821d6 | 8c8e68516bfd0938c0ca98695c595b05ea9e314e8fe7014a8a34ff46cb6e0b98 |
+| B7ActualOldOriginalAPMassiveVacuumNorm432 | 92083052cd48c6761eb69adde0d93363df994a26619684b655d06947c7220726 | f2627df11988323e265b28ce529c5f98487c2b8ba751eb95e39e258960940c8a | 9c648dadb6e48d49edd395ef70a4c1950e9716f1b795e46ad0baee481eed1b23 |
+
+Exact originals retained for magnetic extract/FlatInvertibility declaration:
+1a49e112289df6e5291299e25af2ab9fb28146e06f6da943042f21c21c78beb0  src/LatticeDag/RealWords.original.txt
+982dde3ab1201124f36b7a48feca43c47261ad04223ff4eced39a50ce66bd508  src/FluxNonneg.original.txt
+550724d3cb45414f16a8171de0cbb0b111735fb2c7496099d6532d6566d440b7  src/ActualU2FlatInvertibility.original.txt
+
+On actual original even Geometry g, all β and 0<m≤1, original A vacuum at identity raw and original magnetic P Berezin vacuum at identity raw are nonzero. The original charge orientation and binomial bilinear congruence prove this; P actual quaternionic and admitted unitary polarity included. This discharges the reference assumption in prior exact common-admission normalized local Majorana estimate under either original own absolute vacuum weight. Not a bound on difference of A/P laws; no massless reference yet, no score.
+Dependency prior manifest 24e214156f2467aa97c6a0247840ba0aa07783db72360777ab0f9e0a9462f50d.
