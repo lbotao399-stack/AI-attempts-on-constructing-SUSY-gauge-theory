@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+    "OriginalActualInverseWordWeighted432": "d98d93408189b6be1593753de83171fafa56c77e95516d7a19ff2d45d267eca9"
+  },
+  "exit": 0,
+  "logSHA256": "0ef0b6e721ae4bc3972088ff4483c4c730689cd2a0547292facfc68fe54a1f2f",
+  "module": "OriginalActualInverseWordResolventRate432",
+  "objectSHA256": "683a9da5e7ae24621b41b566ad05e8d4592d9de168c9defa2fd0aa3452c34f0c",
+  "sourceSHA256": "f9e781fee5ccc051ed2f1df97c26caca8151a18bfc2da9c612a7f96665ae6367",
+  "wallSeconds": 39.458594739000546
+}

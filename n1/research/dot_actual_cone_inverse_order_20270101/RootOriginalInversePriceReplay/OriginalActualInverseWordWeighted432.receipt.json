@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+    "OriginalActualOrderedInverseCounts432": "fdfbccb856ae0d58d8b5eebada080e9d73819e24b858f83a861fe5a518ffb669",
+    "OriginalActualSelectedMixedInverse432": "fa0fc7b4e665847d847c98b4043f25e5b7e835266158e968a6d34a89fd0f7ec2"
+  },
+  "exit": 0,
+  "logSHA256": "730809aaf355b156edef2ab22fd31bb518247cd2e21e077efd594b2124749c32",
+  "module": "OriginalActualInverseWordWeighted432",
+  "objectSHA256": "d98d93408189b6be1593753de83171fafa56c77e95516d7a19ff2d45d267eca9",
+  "sourceSHA256": "a46a819a7809974d15c6955d30b7b7babd8bf66abf136f22c482248c13b50622",
+  "wallSeconds": 82.8552729600051
+}

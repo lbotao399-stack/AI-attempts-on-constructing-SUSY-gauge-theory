@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeOrderedReadRestriction432": "0521c96cf09f8469970ad18334672b5d78f0b47c23ca0833453c56c5bee26fe0",
+    "ActualOldNativeWeakPhysicalGeometry432": "a6a2bbd980846b6d49182fc6d42a67776037a6e21b48f1ec4aa2765683235ab8"
+  },
+  "exit": 0,
+  "logSHA256": "fd79c4492137a22200d9a4cacf9b3bb62ef0707462bdbe5064d9353ad10792a4",
+  "module": "ActualOldNativeOrderedRootReadNorm432",
+  "objectSHA256": "6ea74fa64b8bef10bd33255478e9c1ebec41784a9b8cbff47e2ac7e08b2fd1d4",
+  "sourceSHA256": "f8a4c1eb8966780bed9c6b6826b1fa0d7ec0b5bf4376136b051374d3e4a32883",
+  "wallSeconds": 81.78061350200733
+}
