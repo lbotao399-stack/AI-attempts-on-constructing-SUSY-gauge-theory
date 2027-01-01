@@ -4,11 +4,14 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 ## Nonperturbative work
 
-[Physical target and fixed score](np_score.md) · [evidence](np_evidence.json) · [replay](np_score.py). The author assessment is **23/100**, through B2,
+[Physical target and fixed score](np_score.md) · [evidence](np_evidence.json) · [replay](np_score.py). The author assessment is **31/100**, A1–B2 and C2,
 pending independent review. The [domain theorem](common-domain.md)
 and [local brackets](physical-brackets.md) concern the selected
-physical trajectory. Matching the additional filtration and
-computing the lowering entries remain open. Existing perturbative
+physical trajectory. The [common product](common-product.md) and
+[local Ward identities](individual-contacts.md) use the same
+physical subtraction. C1 remains open beyond the diagonal
+comparison through $N=16$. The three lowering ranks affecting
+$n\le4$ have yet to be determined. Existing perturbative
 results below serve as inputs.
 
 * [Microscopic action](ward-density.md) gives an odd variation of the weighted lattice source polynomial, the contact terms for any number of shells, and an interior first-order representative on each signed sector.
@@ -275,6 +278,13 @@ results below serve as inputs.
   subtraction. The coarse scalar Taylor terms require the actual
   translation average. A total-diagonal residue gives a finite
   list of fields independent of all exterior words.
+
+* [Individual contacts](individual-contacts.md) gives the local
+  distributions for each current against any completed list.
+  Its subset formula includes derivatives of the current test,
+  a finite recovery of each contact and the iterated charge
+  identities. Section 4 matches the sphere product back to the
+  same prescription with overlapping spectators.
 
 ## The quantum supercharge
 

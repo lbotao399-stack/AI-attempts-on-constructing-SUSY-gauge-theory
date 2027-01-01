@@ -60,6 +60,23 @@
         "reflection-rate.md": "b5aaa97c01a4976397115eb3f4dd440e172c9c2bf1cd6e378215faa0c045c70b",
         "separated-regularity.md": "98f021129d7c20b3646eaf2a1906de4ca977a2f88f9a11f3f514c60b534ef541"
       }
+    },
+    {
+      "gate": "C2",
+      "result": "Local Ward jets for arbitrary completed insertions, common physical product on every cut, filtered associator and lowering derivation. Ordered limits.",
+      "proofs": {
+        "individual-contacts.md": "02f7eb24f3e27697fbc124f7aea411c7b033a0e975f969e27af501b5ece2f108",
+        "contact-dimension.md": "a0a217a323dc015ad9a44d3d617f85a43b8772ed4427c3810df576da40d3aeab",
+        "common-product.md": "f8e5da0dce6ce7cd90a865cd2d3679b28675406a85eb9836cf15e8228ec04102",
+        "nested-estimates.md": "2eb4406f2afef9f7a1587c474c5b68d6732cb6a580eaa3ebc01a4b1add4806d7",
+        "filtered.md": "5585bfd3fe6cd3f91ad7bb181e8267bdb611e7ff9e7bd94e79c2986fb550cd2d",
+        "translation-square.md": "b4de686ed15e888fac095c96ec11a17184d5c8b4ff12eb94cff63eab65495cdf",
+        "unequal-scales.md": "edb5b873a178dd21b2ee5d0a816a4967ac8d14d9a3175d7bfaafa10a4e263dd7",
+        "two-scales.md": "560a336f2df1c7ba5529df1d531cf829632667422be1e0fcee592510381c37e7",
+        "current-descent.md": "e83d1d13222ec32af933fe9a18c860cf26bbeaa0522e3b8626fcf568524afdb6",
+        "filtered-charge.md": "b2a22c6b95dc1739683aa566e542ec1ce0125b89c0d759bc5c737f9636eb5e41",
+        "local-rotations.md": "d4a7cd16c187776f50978c5d99770e22bc450ce82eb8ac89a3703eb973cf3650"
+      }
     }
   ]
 }
