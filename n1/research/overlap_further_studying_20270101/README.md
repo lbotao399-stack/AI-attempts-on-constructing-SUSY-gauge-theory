@@ -58,6 +58,8 @@ Exploratory research on the selected adjoint overlap route. Operator Li Botao (l
 
 * [Real action estimate](action-rate.md) gives the one-sided exponent $2\pi^2$ in the terminal mass units under the indicated integration hypotheses. [Charge scales](charge-scales.md) separates all nonzero lift orders by the exponential rates of singular values in the fitted coupling on one common trajectory. The rates alone do not give the multiplicities. See the [rational count](charge_scales.py) and [tests](test_np_scales.py).
 
+* [Bare normalization](bare-calibration.md) identifies a common ultraviolet mass mark on the original trajectory and computes the conversion at a moving reference. [Periodic vacuum](periodic-vacuum.md) bounds the cost of division on the auxiliary torus and gives a smaller-box ratio subject to the physical transmission estimates. See the [tail](test_np_calibration.py) and [periodic mode](test_np_periodic_vacuum.py) checks.
+
 ## The quantum supercharge
 
 Start with [the explicit chain formula](quantum-q.md) and [its implementation](quantum_q.py). It evaluates the full perturbative fan sum on an invariant polynomial. The optional term $k X\lambda$ gives an exact square-zero extension on the entire relative jet complex. It represents just the first possible lowering arrow through $N=10$. The physical value of $k$ and the other lowering terms are open.
