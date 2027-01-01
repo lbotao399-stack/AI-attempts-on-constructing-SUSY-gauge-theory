@@ -1,0 +1,41 @@
+ActualHistoryPositiveRowGram432.lean:57:20: warning: This simp argument is unused:
+  Sum.inl
+
+Hint: Omit it from the simp argument list.
+  simp only [Jmat, ̲Matrix.mul_apply, ̲Matrix.conjTranspose_apply, ̲Fintype.sum_sum_type,
+        actualJSymbol, ̲Sum.inl̵,̵S̵u̵m̵.̵i̵n̵r, ̲Matrix.add_apply, ̲E]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryPositiveRowGram432.lean:57:28: warning: This simp argument is unused:
+  Sum.inr
+
+Hint: Omit it from the simp argument list.
+  simp only [Jmat, ̲Matrix.mul_apply, ̲Matrix.conjTranspose_apply, ̲Fintype.sum_sum_type,
+        actualJSymbol, ̲Sum.inl,S̵u̵m̵.̵i̵n̵r̵,̵ ̲Matrix.add_apply, ̲E]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryPositiveRowGram432.lean:60:40: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵p̵p̵l̵y̵_̵i̵t̵e̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵R̵e̵a̵l̵.̵m̵u̵l̵_̵s̵e̵l̵f̵_̵s̵q̵r̵t̵[̲a̲p̲p̲l̲y̲_̲i̲t̲e̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲R̲e̲a̲l̲.̲m̲u̲l̲_̲s̲e̲l̲f̲_̲s̲q̲r̲t̲ hRow.cdPos.le]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryPositiveRowGram432.lean:60:57: warning: This simp argument is unused:
+  Real.mul_self_sqrt hRow.cdPos.le
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵[̵a̵p̵p̵l̵y̵_̵i̵t̵e̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵R̵e̵a̵l̵.̵m̵u̵l̵_̵s̵e̵l̵f̵_̵s̵q̵r̵t̵ ̵h̵R̵o̵w̵.̵c̵d̵P̵o̵s̵.̵l̵e̵]̵s̲i̲m̲p̲ ̲[̲a̲p̲p̲l̲y̲_̲i̲t̲e̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualHistoryPositiveRowGram432.lean:62:40: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵p̵p̵l̵y̵_̵i̵t̵e̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵,̵n̵e̵_̵c̵o̵m̵m̵.̵m̵p̵[̲a̲p̲p̲l̲y̲_̲i̲t̲e̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲h̲,̲ ̲n̲e̲_̲c̲o̲m̲m̲.̲m̲p̲ h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualDiagonalHistoryUniformJGram432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualHistoryModifiedH_d1_432' depends on axioms: [propext, Classical.choice, Quot.sound]
