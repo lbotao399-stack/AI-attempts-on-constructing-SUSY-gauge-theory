@@ -1,0 +1,1 @@
+Exact original prior C3/C4 radial coimport-safe rebind chain (same actual numbered routes, physical weighted lift exponential summability, literal signed bank radial coefficient) and ordered real-factor degree4 norm derivative generic receiver. Strict trust0 standard3, independent B1 ACCEPT. No full old weighted prior multivariate C4 or physical emitter price inferred.

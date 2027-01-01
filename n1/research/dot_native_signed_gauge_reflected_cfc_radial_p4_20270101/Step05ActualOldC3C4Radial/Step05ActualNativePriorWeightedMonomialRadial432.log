@@ -1,0 +1,12 @@
+'Step17Source.Occupied.Marked.rawTopWeightedMonomialAbsolute432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopWeightedMonomialSeries432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopWeightedMonomialTaylor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopWeightedMonomialAnalytic432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
