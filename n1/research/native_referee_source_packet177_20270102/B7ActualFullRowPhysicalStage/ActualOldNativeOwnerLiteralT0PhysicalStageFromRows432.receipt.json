@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeCanonicalInstalledOwnerPhysicalStage432": "0ba83a759a2dcb9ab8bf41bd2d3ec8747b41789b63b52d55c788c92dde459856",
+    "ActualOldNativeOwnerLiteralT0EnergySpecialized432": "caf8c119afb18fd8fadd2c36ee9b346d1996e19ce7daff06c72fd17528ab1d2f"
+  },
+  "exit": 0,
+  "logSHA256": "f1881b4b4884f1de2416e02458b2bfbda603f84073912c2f26bf4fafe00a3888",
+  "module": "ActualOldNativeOwnerLiteralT0PhysicalStageFromRows432",
+  "objectSHA256": "c58c79472d0a375d253a29126478ca17a66ceec7d21b0d7a448d9b89c57e4bec",
+  "sourceSHA256": "cde12e660d9a8133d529743d658a43d129191b77996233b7e6bd75edcfd4e8d2",
+  "wallSeconds": 79.04435833600292
+}

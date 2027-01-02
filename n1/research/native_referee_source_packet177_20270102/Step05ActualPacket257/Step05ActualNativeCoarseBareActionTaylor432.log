@@ -1,0 +1,14 @@
+Step05ActualNativeCoarseBareActionTaylor432.lean:74:83: warning: This simp argument is unused:
+  Prod.smul_snd
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵J̵o̵i̵n̵t̵C̵o̵a̵r̵s̵e̵E̵x̵t̵r̵a̵c̵t̵C̵L̵M̵4̵3̵2̵,̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵J̵o̵i̵n̵t̵C̵o̵a̵r̵s̵e̵E̵x̵t̵r̵a̵c̵t̵L̵M̵4̵3̵2̵,̵P̵r̵o̵d̵.̵s̵m̵u̵l̵_̵s̵n̵d̵,̵P̵i̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵[̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲J̲o̲i̲n̲t̲C̲o̲a̲r̲s̲e̲E̲x̲t̲r̲a̲c̲t̲C̲L̲M̲4̲3̲2̲,̲ ̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲J̲o̲i̲n̲t̲C̲o̲a̲r̲s̲e̲E̲x̲t̲r̲a̲c̲t̲L̲M̲4̲3̲2̲,̲ ̲P̲i̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeCoarseBareActionSmooth432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeCoarseBareActionQuadraticCubic432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

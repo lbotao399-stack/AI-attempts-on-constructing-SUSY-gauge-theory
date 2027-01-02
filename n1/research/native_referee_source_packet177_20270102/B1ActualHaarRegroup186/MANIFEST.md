@@ -1,0 +1,5 @@
+# Exact original owner/source Haar regroup and canonical held bare (B1 p186)
+Native Lean4.32 -j1 -t0 --trust=0; each named theorem standard3, exit0; B7 independent exact peer ACCEPT.
+* ActualOldNativeInstalledOwnerSourceHaarRegroup432: literal original typed complete background×all generated installed owners equals actual raw action+all original relative likelihood+pre-Haar profiles, selected current-minus-mean exponential, local determinant product, frozen sg^{-1}, and one active Pauli Haar sinc product. Definition of total is exact original typed roster, no separately chosen Key Fintype.
+* ActualOldNativeCanonicalRawBareHeldProfile432: same actual canonical original raw bare scalar at Uheld equals true same 384-channel moving raw action exp β, literal original full relative likelihood, and exact held pre-Haar profile product, on original open Pauli chart.
+No full scalar residual normalization yet (local determinant label readback/native in progress), no physical source price/owner dispersion/interacting law or U03/U04 score claim.

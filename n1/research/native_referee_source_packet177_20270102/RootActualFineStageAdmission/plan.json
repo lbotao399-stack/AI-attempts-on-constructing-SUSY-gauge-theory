@@ -1,0 +1,212 @@
+{
+  "baseline": "author-presum-lane/canonical-physical-native-runs/Jan01-1859-physical-priority10/objects",
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "externalObjectPins": {
+    "ActualOldNativeAnnularGaugeInsertion432": {
+      "object": "root-hbe-actual-sine-geometry-v5/ActualOldNativeAnnularGaugeInsertion432.olean",
+      "sha256": "ab0a1f7a09bd18ad7533e52d756b6d54aa3592c0b929b3a442b58bfe2b3321e1"
+    },
+    "ActualOldNativeAnnularNoiseActualGaugeFold432": {
+      "object": "root-hbe-actual-sine-geometry-v11/ActualOldNativeAnnularNoiseActualGaugeFold432.olean",
+      "sha256": "1cd607bd93595f7c02af452987d59d5f6cdbbc10472167cd66d50ce3c63dc7ae"
+    },
+    "ActualOldNativeAnnularNoiseDirectionRestriction432": {
+      "object": "root-hbe-actual-sine-geometry-v5/ActualOldNativeAnnularNoiseDirectionRestriction432.olean",
+      "sha256": "cb397e9504a1a5cdf0cfaa91323f1b552f6291660ce02051f49bcbeaa99a4443"
+    },
+    "ActualOldNativeAnnularProtectedReadsInRaw432": {
+      "object": "root-hbe-actual-sine-geometry-v9/ActualOldNativeAnnularProtectedReadsInRaw432.olean",
+      "sha256": "9c56ee9ad34b0ebcb8c11188fbcedb9dede36c7202406a0c0c44976f4f910004"
+    },
+    "ActualOldNativeAnnularRawSineEndpoint432": {
+      "object": "root-hbe-actual-sine-geometry/ActualOldNativeAnnularRawSineEndpoint432.olean",
+      "sha256": "29c8da0989d4fb7a8e97db5495b872392c6c21af1b2e0bb20fb8db8d4e7b0dd4"
+    },
+    "ActualOldNativeAnnularRootedNoiseSineFold432": {
+      "object": "root-hbe-actual-sine-geometry-v9/ActualOldNativeAnnularRootedNoiseSineFold432.olean",
+      "sha256": "f03ea2f8dcfc14d90856f663ef56d53dc644be8368d47f697ad6b5d99e7c6dbb"
+    },
+    "ActualOldNativeAnnularSameBorelSelectedDQLinear432": {
+      "object": "root-annular-dq-physical-v3/ActualOldNativeAnnularSameBorelSelectedDQLinear432.olean",
+      "sha256": "e0d3df36019b39f5b59e4ce07e9fe88579fd9c183834c6d5737d51829587d361"
+    },
+    "ActualOldNativeAnnularThreeColorRadius432": {
+      "object": "root-hbe-final-first7-v2/ActualOldNativeAnnularThreeColorRadius432.olean",
+      "sha256": "6621405a9f7edc4b06f956052adca206d60ca92123c4a0978670546a54bf3d4a"
+    },
+    "ActualOldNativeLiteralCenteredT0432": {
+      "object": "author-presum-lane/canonical-physical-native-runs/Jan01-1859-physical-priority10/objects/ActualOldNativeLiteralCenteredT0432.olean",
+      "sha256": "344a1b12bff34ea9cf9eb886ead1a031125956ccf87d34117e128312ade628f8"
+    },
+    "ActualOldNativeRawGoodBondReadRoster432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-literal-t0-weak-mismatch-priority10-runs/20270102-030929/ActualOldNativeRawGoodBondReadRoster432.olean",
+      "sha256": "95545b661f9bd15797cfb7991bac7a6180cbbf6ff59ace91b000cb304e1a5b5c"
+    },
+    "ActualOldNativeRawQLocalUniformThreshold432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-literal-t0-weak-mismatch-priority10-runs/20270102-030929/ActualOldNativeRawQLocalUniformThreshold432.olean",
+      "sha256": "406b7618b0bb7c5fc334b0ac7bbe6468cfbe33f0b04ecd78f0408699bedfe422"
+    },
+    "ActualOldNativeRawSuccessfulBondCompleteReadLocal432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-secondary-noise-independent-runs/20270102-040746/ActualOldNativeRawSuccessfulBondCompleteReadLocal432.olean",
+      "sha256": "82a8eaaf8084def7129555d38c7a0880ccbab5c5e32bb8f0435d2b96d85ebee1"
+    },
+    "ActualOldNativeRawWeakGaugeSelectedMask432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-literal-t0-weak-mismatch-priority10-runs/20270102-030929/ActualOldNativeRawWeakGaugeSelectedMask432.olean",
+      "sha256": "af6363d9cb02a2431434796807f85176b55bdc0a2cac9fe1bed27f5e7285b632"
+    },
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset": {
+      "object": "mathlib/.lake/build/lib/lean/Mathlib/Algebra/Order/BigOperators/Group/Finset.olean",
+      "sha256": "d9a3dc782f7ce4927980e3fefc658e5d789b0f2ffb431b8bfe690593ff2d7d5a"
+    },
+    "Mathlib.Data.Real.Basic": {
+      "object": "mathlib/.lake/build/lib/lean/Mathlib/Data/Real/Basic.olean",
+      "sha256": "8097d6032476af4520f0c0a08f69eb04c7adbdedb5fc0e719af580878d817d6e"
+    },
+    "Mathlib.Tactic.FinCases": {
+      "object": "mathlib/.lake/build/lib/lean/Mathlib/Tactic/FinCases.olean",
+      "sha256": "768410b204858d98ae3e571beb8c1c0ff12268fa4706d42a7b0b1ecc28a2d643"
+    },
+    "Mathlib.Tactic.Positivity": {
+      "object": "mathlib/.lake/build/lib/lean/Mathlib/Tactic/Positivity.olean",
+      "sha256": "2cc0157fed7329f829258ec4d02d8a507b75db2dbe35836992c0781ab860f91c"
+    },
+    "Mathlib.Tactic.Ring": {
+      "object": "mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring.olean",
+      "sha256": "cc12dfa66db7ef6ae4cd2d7a4e035ddffaca827168243f728812776b77836eb4"
+    },
+    "ActualOldNativeLiteralT0NoiseDQConstants432": {
+      "object": "root-hbe-final-first7-v3/ActualOldNativeLiteralT0NoiseDQConstants432.olean",
+      "sha256": "8377cff47dcb8deb46c6231679e21ee5d56858df44a942a6185208173896777c"
+    },
+    "ActualOldNativeAnnularTaylorLimits432": {
+      "object": "root-seed-owner-annular-taylor-limits-v3/ActualOldNativeAnnularTaylorLimits432.olean",
+      "sha256": "3e3d19d0baec9ded78f6d0dff30f1d5c5ff5977fb687f54db8a63627727fa3b2"
+    },
+    "ActualOldNativeCanonicalHeldLocalRelativeCopy432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-plateau-canonical-reentry-deps/ActualOldNativeCanonicalHeldLocalRelativeCopy432.olean",
+      "sha256": "f3506d526cd839f167f99832b41839f97f7a603f040dec2a285eb1c66d7dd0cc"
+    },
+    "ActualOldNativeLiteralT0NoiseStageAdmissions432": {
+      "object": "root-owner-noise-stage-admissions-v2/ActualOldNativeLiteralT0NoiseStageAdmissions432.olean",
+      "sha256": "42baee9b46f64a86f76b7190c722666d7d523ded4950d73f7b0592d638feafcf"
+    }
+  },
+  "missing": [],
+  "paths": [
+    "root-owner-noise-stage-admissions-v2",
+    "author-presum-lane/mixed-jets-native/owner-plateau-canonical-reentry-deps",
+    "root-hbe-final-first7-v3",
+    "root-seed-owner-annular-taylor-limits-v3",
+    "root-seed-owner-delayed-actual-stage",
+    "root-seed-owner-delayed-scale-v6",
+    "root-seed-owner-delayed-scale-v4",
+    "root-seed-owner-delayed-scale-v5",
+    "root-seed-owner-delayed-scale-v3",
+    "root-seed-owner-actual-original-threshold",
+    "root-seed-owner-actual-original-threshold-v2",
+    "root-seed-owner-inner-strong-fine",
+    "root-seed-owner-signed-incidence-v2",
+    "root-seed-owner-signed-incidence",
+    "mathlib/.lake/build/lib/lean",
+    "toolchain/lib/lean",
+    "root-hbe-final-first7-v2",
+    "root-hbe-actual-sine-geometry-v11",
+    "root-hbe-actual-sine-geometry-v10",
+    "root-hbe-actual-sine-geometry-v9",
+    "root-hbe-actual-sine-geometry-v6",
+    "root-hbe-actual-sine-geometry-v5",
+    "root-hbe-actual-sine-geometry-v3",
+    "root-hbe-actual-sine-geometry-v2",
+    "root-hbe-actual-sine-geometry",
+    "root-annular-dq-physical-v3",
+    "root-annular-dq-physical-v2",
+    "root-annular-dq-bank-v3",
+    "root-annular-dq-bank-v2",
+    "root-annular-normalized-dq-v2",
+    "root-annular-normalized-dq",
+    "root-annular-quantitative-dq-v2",
+    "root-annular-quantitative-dq",
+    "author-presum-lane/mixed-jets-native/owner-secondary-noise-independent-runs/20270102-040746",
+    "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040555",
+    "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040341",
+    "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040156",
+    "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040000",
+    "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-035830",
+    "root-annular-primary-priority10",
+    "author-presum-lane/mixed-jets-native/owner-annular-size-priority10-runs/20270102-034623",
+    "author-presum-lane/mixed-jets-native/owner-annular-size-priority10-runs/20270102-033600",
+    "author-presum-lane/canonical-physical-native-runs/Jan01-1859-physical-priority10/objects",
+    "root-seed-owner-actual-affected-joint-v6",
+    "root-seed-owner-signed-fine-closures-v5",
+    "root-seed-owner-actual-flag-cover-v3",
+    "root-seed-owner-box-stage-card",
+    "root-seed-owner-no-large-box-v4",
+    "root-seed-owner-scheduled-pre",
+    "root-seed-owner-original-pre-scalar",
+    "root-seed-owner-actual-delayed-v5",
+    "root-seed-owner-inner-coarse-count",
+    "root-seed-owner-inner-chosen-aggregate-v5",
+    "root-seed-owner-inner-chosen-fine",
+    "root-seed-owner-inner-chosen-noise",
+    "root-seed-owner-chosen-image-deceq",
+    "root-seed-owner-chosen-flag-same-sites-v8",
+    "root-seed-owner-generic-chosen-witness",
+    "root-seed-owner-flag-incidence-generic-v3",
+    "root-seed-owner-flag-caps-v3",
+    "root-seed-owner-count-budget",
+    "root-seed-owner-affected-count-v3",
+    "root-seed-owner-signed-affected-input-v5",
+    "root-seed-owner-local-box-provider-v3",
+    "root-seed-owner-local-box-v4",
+    "root-seed-owner-registered-geometry",
+    "root-seed-owner-local-elig-v6",
+    "root-seed-owner-local-likelihood",
+    "root-seed-owner-generic-local-elig-sites",
+    "root-seed-owner-generic-local-elig-v2",
+    "root-seed-owner-local-profile",
+    "root-seed-owner-signed-box-chord-v2",
+    "root-seed-owner-coarse-disjunctive-v3",
+    "root-seed-owner-coarse-box-closure-v2",
+    "root-seed-owner-direct-box-own",
+    "root-seed-owner-scheduled-affected-caps-v2",
+    "root-seed-owner-affected-joint-v4",
+    "root-seed-owner-signed-box-mass-v3",
+    "root-seed-owner-signed-mixed-rows-v3",
+    "root-seed-owner-output-bad",
+    "root-seed-owner-coherent-value-closure",
+    "root-seed-owner-noise-chord",
+    "root-seed-owner-h200-inner",
+    "root-seed-owner-box-distance-v4",
+    "root-seed-owner-inner-strong-noise",
+    "root-seed-owner-hflag",
+    "root-seed-owner-signed-box-split",
+    "mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "mathlib/.lake/packages/Qq/.lake/build/lib/lean",
+    "mathlib/.lake/packages/aesop/.lake/build/lib/lean",
+    "mathlib/.lake/packages/batteries/.lake/build/lib/lean",
+    "mathlib/.lake/packages/importGraph/.lake/build/lib/lean",
+    "mathlib/.lake/packages/plausible/.lake/build/lib/lean",
+    "mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean",
+    "root-seed-owner-plateau-arc-final-v3",
+    "root-seed-owner-eq106-local-reads",
+    "root-seed-owner-eq106-coarse-reads",
+    "root-seed-owner-h200-strong-fine-v6-wide",
+    "root-seed-owner-h200-noise-wide",
+    "root-seed-owner-selected-current-v2",
+    "author-presum-lane/mixed-jets-native/owner-literal-t0-weak-mismatch-priority10-runs/20270102-030929",
+    "author-presum-lane/mixed-jets-native/owner-literal-t0-weak-mismatch-priority10-extras/20270102-031604",
+    "root-seed-owner-h200-inner-wide"
+  ],
+  "sourceModules": [
+    {
+      "imports": [
+        "ActualOldNativeLiteralT0NoiseStageAdmissions432",
+        "ActualOldNativeCanonicalHeldLocalRelativeCopy432"
+      ],
+      "module": "ActualOldNativeLiteralT0FineStageAdmissions432",
+      "sha256": "f2c264adfb4a1a9c53625edee0eff5395b1655214e06f56dbd4d83163a25d2fb",
+      "source": "root-owner-fine-stage-admissions/ActualOldNativeLiteralT0FineStageAdmissions432.lean",
+      "sourceRoot": "rest"
+    }
+  ]
+}

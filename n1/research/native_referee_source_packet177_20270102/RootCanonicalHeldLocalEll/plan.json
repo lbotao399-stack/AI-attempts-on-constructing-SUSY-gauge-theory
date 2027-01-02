@@ -1,0 +1,129 @@
+{
+  "baseline": "author-presum-lane/canonical-physical-native-runs/Jan01-1859-physical-priority10/objects",
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "externalObjectPins": {
+    "ActualOldNativeAnnularRegisteredEllRelativeVariation432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-044518/ActualOldNativeAnnularRegisteredEllRelativeVariation432.olean",
+      "sha256": "37b4d956a9f5e1b68d2b0f31521b8e4d43e7f7b1d3a4f20c9d5d3e55089e3fbe"
+    },
+    "ActualOldNativeAnnularRegisteredFineReadLocal432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040341/ActualOldNativeAnnularRegisteredFineReadLocal432.olean",
+      "sha256": "419d05c86e1c7c65945c0bf87afb4887ea7dfa158740eeae630640c2fc7c9802"
+    },
+    "ActualOldNativeAnnularSignedReadRestriction432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-035830/ActualOldNativeAnnularSignedReadRestriction432.olean",
+      "sha256": "6282463fba873fc4dfa3cac7d9c45188c5c274f702bbbdb41600fc8d7204928b"
+    },
+    "ActualOldNativeCanonicalHeldAffineLocalDirection432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-043403/ActualOldNativeCanonicalHeldAffineLocalDirection432.olean",
+      "sha256": "0c087d0fdfbb50596665000ea09058c561c29acf917f51f9bf7f6e929581d269"
+    },
+    "ActualOldNativeSignedFrameInputNormCore432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040000/ActualOldNativeSignedFrameInputNormCore432.olean",
+      "sha256": "c336abaa61c2f0b41a171de5bb4fb5a68e56164c8c8e066526ae1be336aecb96"
+    },
+    "ActualOldNativeHeldLocalEllRelativeGeneric432": {
+      "object": "root-owner-local-ell-v3/ActualOldNativeHeldLocalEllRelativeGeneric432.olean",
+      "sha256": "1f7f890df4d5dae431ef2165d3492c56a42b5e794be808366c558d8131ea128c"
+    }
+  },
+  "missing": [],
+  "paths": [
+    "root-owner-local-ell-v3",
+    "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-044518",
+    "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-043403",
+    "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-042844",
+    "root-actual-affine-definitions-v5",
+    "root-actual-affine-definitions",
+    "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040555",
+    "author-presum-lane/mixed-jets-native/owner-secondary-noise-independent-runs/20270102-040746",
+    "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040341",
+    "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040156",
+    "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040000",
+    "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-035830",
+    "root-annular-primary-priority10",
+    "author-presum-lane/mixed-jets-native/owner-annular-size-priority10-runs/20270102-034623",
+    "author-presum-lane/mixed-jets-native/owner-annular-size-priority10-runs/20270102-033600",
+    "author-presum-lane/canonical-physical-native-runs/Jan01-1859-physical-priority10/objects",
+    "root-seed-owner-actual-affected-joint-v6",
+    "root-seed-owner-signed-fine-closures-v5",
+    "root-seed-owner-actual-flag-cover-v3",
+    "root-seed-owner-box-stage-card",
+    "root-seed-owner-no-large-box-v4",
+    "root-seed-owner-scheduled-pre",
+    "root-seed-owner-original-pre-scalar",
+    "root-seed-owner-actual-delayed-v5",
+    "root-seed-owner-inner-coarse-count",
+    "root-seed-owner-inner-chosen-aggregate-v5",
+    "root-seed-owner-inner-chosen-fine",
+    "root-seed-owner-inner-chosen-noise",
+    "root-seed-owner-chosen-image-deceq",
+    "root-seed-owner-chosen-flag-same-sites-v8",
+    "root-seed-owner-generic-chosen-witness",
+    "root-seed-owner-flag-incidence-generic-v3",
+    "root-seed-owner-flag-caps-v3",
+    "root-seed-owner-count-budget",
+    "root-seed-owner-affected-count-v3",
+    "root-seed-owner-signed-affected-input-v5",
+    "root-seed-owner-local-box-provider-v3",
+    "root-seed-owner-local-box-v4",
+    "root-seed-owner-registered-geometry",
+    "root-seed-owner-local-elig-v6",
+    "root-seed-owner-local-likelihood",
+    "root-seed-owner-generic-local-elig-sites",
+    "root-seed-owner-generic-local-elig-v2",
+    "root-seed-owner-local-profile",
+    "root-seed-owner-signed-box-chord-v2",
+    "root-seed-owner-coarse-disjunctive-v3",
+    "root-seed-owner-coarse-box-closure-v2",
+    "root-seed-owner-direct-box-own",
+    "root-seed-owner-scheduled-affected-caps-v2",
+    "root-seed-owner-affected-joint-v4",
+    "root-seed-owner-signed-box-mass-v3",
+    "root-seed-owner-signed-mixed-rows-v3",
+    "root-seed-owner-output-bad",
+    "root-seed-owner-coherent-value-closure",
+    "root-seed-owner-noise-chord",
+    "root-seed-owner-h200-inner",
+    "root-seed-owner-box-distance-v4",
+    "root-seed-owner-inner-strong-noise",
+    "root-seed-owner-hflag",
+    "root-seed-owner-signed-box-split",
+    "root-seed-owner-inner-strong-fine",
+    "root-seed-owner-signed-incidence-v2",
+    "root-seed-owner-signed-incidence",
+    "mathlib/.lake/build/lib/lean",
+    "toolchain/lib/lean",
+    "mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "mathlib/.lake/packages/Qq/.lake/build/lib/lean",
+    "mathlib/.lake/packages/aesop/.lake/build/lib/lean",
+    "mathlib/.lake/packages/batteries/.lake/build/lib/lean",
+    "mathlib/.lake/packages/importGraph/.lake/build/lib/lean",
+    "mathlib/.lake/packages/plausible/.lake/build/lib/lean",
+    "mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean",
+    "root-seed-owner-plateau-arc-final-v3",
+    "root-seed-owner-eq106-local-reads",
+    "root-seed-owner-eq106-coarse-reads",
+    "root-seed-owner-h200-strong-fine-v6-wide",
+    "root-seed-owner-h200-noise-wide",
+    "root-seed-owner-selected-current-v2",
+    "author-presum-lane/mixed-jets-native/owner-literal-t0-weak-mismatch-priority10-runs/20270102-030929",
+    "author-presum-lane/mixed-jets-native/owner-literal-t0-weak-mismatch-priority10-extras/20270102-031604"
+  ],
+  "sourceModules": [
+    {
+      "imports": [
+        "ActualOldNativeHeldLocalEllRelativeGeneric432",
+        "ActualOldNativeCanonicalHeldAffineLocalDirection432",
+        "ActualOldNativeAnnularRegisteredFineReadLocal432",
+        "ActualOldNativeAnnularRegisteredEllRelativeVariation432",
+        "ActualOldNativeAnnularSignedReadRestriction432",
+        "ActualOldNativeSignedFrameInputNormCore432"
+      ],
+      "module": "ActualOldNativeCanonicalHeldLocalEllRelativeVariation432",
+      "sha256": "2aae7436fc3d5be0054b09d12fbf52ed2d7873b69821522721cc975efa673814",
+      "source": "root-owner-local-ell-canonical-v2/ActualOldNativeCanonicalHeldLocalEllRelativeVariation432.lean",
+      "sourceRoot": "rest"
+    }
+  ]
+}

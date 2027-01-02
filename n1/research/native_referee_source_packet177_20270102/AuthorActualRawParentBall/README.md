@@ -1,0 +1,1 @@
+Actual original raw structural row support outside true geometry parent ball. Native trust0 one named standard3, exact B7 peer accepted object/source/log. Original potential radius and literal actual raw DF/DQ outside, no measured numerical zero or whole field equality. Same selected owner interface (indeed support stronger), no complete hFE/hBE.

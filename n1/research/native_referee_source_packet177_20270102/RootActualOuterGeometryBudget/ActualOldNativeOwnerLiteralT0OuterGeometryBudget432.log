@@ -1,0 +1,68 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-owner-outer-geometry-budget-v2/ActualOldNativeOwnerLiteralT0OuterGeometryBudget432.lean:143:38: warning: Variable name `hW` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-owner-outer-geometry-budget-v2/ActualOldNativeOwnerLiteralT0OuterGeometryBudget432.lean:147:15: warning: Variable name `hρ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-owner-outer-geometry-budget-v2/ActualOldNativeOwnerLiteralT0OuterGeometryBudget432.lean:147:25: warning: Variable name `hTF` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-owner-outer-geometry-budget-v2/ActualOldNativeOwnerLiteralT0OuterGeometryBudget432.lean:147:39: warning: Variable name `hTN` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-owner-outer-geometry-budget-v2/ActualOldNativeOwnerLiteralT0OuterGeometryBudget432.lean:156:17: warning: Variable name `htc2` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-owner-outer-geometry-budget-v2/ActualOldNativeOwnerLiteralT0OuterGeometryBudget432.lean:156:34: warning: Variable name `hReach` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-owner-outer-geometry-budget-v2/ActualOldNativeOwnerLiteralT0OuterGeometryBudget432.lean:157:5: warning: Variable name `hcd` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-owner-outer-geometry-budget-v2/ActualOldNativeOwnerLiteralT0OuterGeometryBudget432.lean:157:25: warning: Variable name `hcdc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-owner-outer-geometry-budget-v2/ActualOldNativeOwnerLiteralT0OuterGeometryBudget432.lean:158:21: warning: Variable name `hc0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-owner-outer-geometry-budget-v2/ActualOldNativeOwnerLiteralT0OuterGeometryBudget432.lean:158:31: warning: Variable name `hβ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-owner-outer-geometry-budget-v2/ActualOldNativeOwnerLiteralT0OuterGeometryBudget432.lean:158:43: warning: Variable name `hAcap` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-owner-outer-geometry-budget-v2/ActualOldNativeOwnerLiteralT0OuterGeometryBudget432.lean:158:57: warning: Variable name `hEtay` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-owner-outer-geometry-budget-v2/ActualOldNativeOwnerLiteralT0OuterGeometryBudget432.lean:158:71: warning: Variable name `hVC` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeOwnerLiteralT0OuterGeometryBudget432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

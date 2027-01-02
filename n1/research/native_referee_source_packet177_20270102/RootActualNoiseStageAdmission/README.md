@@ -1,0 +1,1 @@
+B7 independent ACCEPT exact source9b55eb7c/log7cceb62e/obj42baee9b. Before any periods select fixed original T0 same-Borel price/radius R,Cd, then original comparable upper t and actual tc≤2t pay all literal sine Taylor scalar smallness. Actual source rows not inferred.
