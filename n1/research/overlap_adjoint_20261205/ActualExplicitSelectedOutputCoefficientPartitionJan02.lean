@@ -97,4 +97,47 @@ theorem actualSelectedWordOutputUniqueAllocationJan02(a b:List O)(S T U:Finset O
   simp only [smul_eq_mul]
   ring
 
+/-- The same unique allocation for full actual exterior
+symbols (e.g. a CAR word after its internal contractions).
+Only actual canonical basis support is assumed: no assumption
+of a single monomial and no restriction on the numerical
+coefficient cancellations. -/
+theorem actualSelectedExteriorOutputUniqueAllocationJan02(a b:Ext)(S T U:Finset O)
+    (ha:∀A:Finset O,coef A a≠0→A⊆S)
+    (hb:∀B:Finset O,coef B b≠0→B⊆T)(hST:Disjoint S T):
+    coef U (a*b)=coef (U∩S) a*coef (U∩T) b*
+      coef U (basis (U∩S)*basis (U∩T)):=by
+  classical
+  have expand (v:Ext):v=∑ A:Finset O,coef A v • basis A:=by
+    exact (basis.sum_repr v).symm
+  have hA:∑ A:Finset O,coef A a*coef (U∩S) (basis A)=coef (U∩S) a:=by
+    calc
+      _=coef (U∩S) (∑ A:Finset O,coef A a • basis A):=by
+        simp only [map_sum,map_smul,smul_eq_mul]
+      _=_:=congrArg (coef (U∩S)) (expand a).symm
+  have hB:∑ B:Finset O,coef B b*coef (U∩T) (basis B)=coef (U∩T) b:=by
+    calc
+      _=coef (U∩T) (∑ B:Finset O,coef B b • basis B):=by
+        simp only [map_sum,map_smul,smul_eq_mul]
+      _=_:=congrArg (coef (U∩T)) (expand b).symm
+  calc
+    _=∑ A:Finset O,∑ B:Finset O,coef A a*coef B b*coef U (basis A*basis B):=by
+      conv_lhs => rw [expand a,expand b]
+      simp only [Finset.sum_mul,Finset.mul_sum,map_sum,smul_mul_assoc,mul_smul_comm,
+        smul_smul,map_smul,smul_eq_mul]
+    _=∑ A:Finset O,∑ B:Finset O,
+        (coef A a*coef (U∩S) (basis A))*(coef B b*coef (U∩T) (basis B))*
+          coef U (basis (U∩S)*basis (U∩T)):=by
+      apply Finset.sum_congr rfl
+      intro A _
+      apply Finset.sum_congr rfl
+      intro B _
+      by_cases h0:coef A a=0
+      · simp [h0]
+      by_cases h1:coef B b=0
+      · simp [h1]
+      rw [actualSelectedBasisProductUniqueAllocationJan02 A B S T U (ha A h0) (hb B h1) hST]
+      ring
+    _=_:=by rw [←hA,←hB]; simp only [Finset.sum_mul,Finset.mul_sum]
+
 end Step17Source.Occupied.Marked
