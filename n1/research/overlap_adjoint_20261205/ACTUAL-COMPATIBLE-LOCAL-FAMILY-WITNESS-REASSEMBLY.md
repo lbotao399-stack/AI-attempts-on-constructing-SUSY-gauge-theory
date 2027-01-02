@@ -99,3 +99,49 @@ generated matching fibers, and literal rare/guard replay. The actual
 all-Config local-presence source must not be defined as a global
 admission image. The all-depth actual normalized rooted bound and
 fit remain separate gates. No U03 score claimed.
+
+## Actual numbered row and coverage recovered from the selected family
+
+The new actualExplicitMasterTraceInputsFromWitnessJan02 constructs X
+from literal trace witnesses: each original numbered inherited role has
+one first basis/mark record even if its sets are empty; each original
+reverse regional index has one exact bounded ordinal, notwithstanding
+duplicate/empty numerical words. It does not test numerical values.
+
+The preassembly ActualExplicitMasterSelectedTraceFamilyJan02 requires
+actual admitted component-class witnesses, their exact canonical member
+partition and mutually disjoint complete physical component supports.
+The external marked subsets have the original cross-component
+disjointness and requested union; these are external observable
+compatibility, not a fictitious gauge read. Same-component first-basis
+disjointness follows from the original unique provenance owner and
+same-component marked disjointness from the actual valid mark chain.
+
+A local first basis input is an actual original canonical signed slot
+in the corresponding original witness, whose owner is its original
+numbered role. Conversely every incoming absolute trace label belongs
+to that unique numbered first role. Therefore union of the literal
+first-basis choices is exactly the union of selected absolute incoming
+labels. A first or assignment coordinate's physical site is in the
+actual witness's complete selected support; inter-component
+disjointness rules out duplicate signed inputs across components.
+Within one component equal absolute signed input identifies the same
+dependent path atom by the original canonical embedding.
+
+The original two-list canonical key range excludes naked raw slots.
+Each actual send target is a literal other canonical input of the
+same witness. Its registered physical fine-site incidence is present
+at both sender and target; the original selected-send graph join
+confines the target to this chosen actual component. The target's
+complete absolute input label is therefore retained locally, without
+a new index or a separate external completion.
+
+Consequently actualExplicitMasterLocalAssemblySourcesFromSelectedFamilyJan02
+derives all the former LS coverage checks, and
+actualExplicitMasterAssemblyCoverageFromSelectedFamilyJan02 constructs
+Y from the actual local family rather than asserting global coverage.
+The remaining actual Z rare ordinal reentry and H exact ordered
+matching/guard replay need the deterministically assembled branch and
+the real structural trace restrictions. These source candidates await
+native replay. No all-Config local-presence or all-depth root price
+closure is inferred from X/Y alone.

@@ -9416,6 +9416,80 @@ theorem actualExplicitMasterFullTraceInjectiveJan02(p p':GB)
   subst b'
   exact congrArg (Sigma.mk b) (actualExplicitMasterFullTraceChoiceEqJan02 b x y h)
 
+/-- Membership of the retained ordered key assignment is an
+actual original canonical input and owner, not an arbitrary
+finite path ticket. -/
+theorem actualExplicitMasterTraceLabelWitnessJan02(p:GB)(hp:(GlobalTable p).table.admissible)
+    (k:Key)(v:ActualExplicitAbsoluteSlotLabelJan02 (actualOldResolvedOpen432 N M WMaster).bank
+      (actualOldResolvedPair432 N M WMaster).bank):
+    v∈(actualExplicitGlobalOwnerTraceJan02 p k).assignment↔
+      ∃i,gown p hp (gkey p i)=some k∧glabel p i=v:=by
+  rw [actualExplicitMasterTraceAssignmentsExactJan02 p hp k]
+  simp only [List.mem_map,List.mem_filter,List.mem_finRange,true_and]
+
+/-- Two distinct original numbered first basis sets in one
+admitted witness are disjoint by the original unique owner
+receipt, independently of their numerical coefficients. -/
+theorem actualExplicitMasterActualFirstBasisDisjointJan02(p:GB)
+    (hp:(GlobalTable p).table.admissible)(i j:Fin GlobalRoles.length)(hij:i≠j):
+    Disjoint (p.1.2.1.2.2.2.2 i).1 (p.1.2.1.2.2.2.2 j).1:=by
+  let hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
+  apply Finset.disjoint_left.mpr
+  intro a ha hb
+  let ii:Fin (gbs p).length:=Fin.cast hv.2.1.symm i
+  let jj:Fin (gbs p).length:=Fin.cast hv.2.1.symm j
+  have hai:a∈((gbs p).get ii).1:=by simpa [ii] using ha
+  have haj:a∈((gbs p).get jj).1:=by simpa [jj] using hb
+  have hA:a∈ga p:=by
+    rw [←actualOldValidBasisProvenance_union432 (ga p) (gbs p) hv.1]
+    exact (ActualExplicitProvenanceChainFiberJan02.mem_basisUnion a _).mpr
+      ⟨((gbs p).get ii).1,List.mem_map.mpr ⟨(gbs p).get ii,List.get_mem _ _,rfl⟩,hai⟩
+  obtain ⟨o,ho,hu⟩:=actualOldValidBasisProvenance_uniqueOwner432 (ga p) (gbs p) hv.1 a hA
+  exact hij (Fin.ext (congrArg Fin.val ((hu ii hai).trans (hu jj haj).symm)))
+
+/-- The actual input slot owner is the unique original first
+basis supplying it at its numbered role. This uses the
+original tracked actualOldProvenanceOwner_mem432 and
+actualOldValidBasisProvenance_uniqueOwner432 receipts. -/
+theorem actualExplicitMasterIncomingOwnerFirstJan02(p:GB)(hp:(GlobalTable p).table.admissible)
+    (i:Fin GlobalRoles.length)(a:SignedSlot (Slot N.val))
+    (ha:a∈(p.1.2.1.2.2.2.2 i).1):
+    gown p hp (.inr (.inl a))=
+      some (actualOldPregraphIndexedRoleGasKey432 DMn.shape SLMn.shape mult Bset Kset O globalOrder i):=by
+  let hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
+  let j:Fin (gbs p).length:=Fin.cast hv.2.1.symm i
+  have hj:a∈((gbs p).get j).1:=by simpa [j] using ha
+  have hA:a∈ga p:=by
+    rw [←actualOldValidBasisProvenance_union432 (ga p) (gbs p) hv.1]
+    apply (ActualExplicitProvenanceChainFiberJan02.mem_basisUnion a _).mpr
+    exact ⟨((gbs p).get j).1,List.mem_map.mpr ⟨(gbs p).get j,List.get_mem _ _,rfl⟩,hj⟩
+  obtain ⟨o,ho,hu⟩:=actualOldValidBasisProvenance_uniqueOwner432 (ga p) (gbs p) hv.1 a hA
+  have hown:actualOldProvenanceOwner432 (ga p) (gbs p) hv.1 ⟨a,hA⟩=j:=
+    (hu _ (actualOldProvenanceOwner_mem432 (ga p) (gbs p) hv.1 ⟨a,hA⟩)).trans (hu j hj).symm
+  unfold actualExplicitMasterGlobalSlotOwnJan02 actualOldPregraphPhysicalSlotGasKey432
+  rw [actualOldLaterPhysicalKeyOwner_old432 _ _ _ _ _ _ ⟨a,hA⟩]
+  simp [hown,j,actualOldPregraphProvenanceOwnerGasKey432]
+
+
+theorem actualExplicitValidMarkFirstPairwiseJan02 {A:Finset Mark}
+    {bs:List (Finset Mark×Finset Mark)}
+    (h:ActualExplicitProvenanceChainFiberJan02.valid A bs):
+    (bs.map Prod.fst).Pairwise Disjoint:=by
+  induction bs generalizing A with
+  | nil=>simp
+  | cons bc bs ih=>
+    obtain ⟨b,c⟩:=bc
+    obtain ⟨hd,_,ht⟩:=h
+    simp only [List.map_cons,List.pairwise_cons]
+    refine ⟨?_,ih ht⟩
+    intro a ha
+    have haC:a⊆c:=by
+      intro x hx
+      rw [←ActualExplicitProvenanceChainFiberJan02.validFirstProjection ht,
+        ActualExplicitProvenanceChainFiberJan02.mem_basisUnion]
+      exact ⟨a,ha,hx⟩
+    exact hd.mono_right haC
+
 /-! Actual deterministic reverse source compiler. The input
 is complete member-key trace data on the actual fixed master,
 not a global branch witness. Unknown actual original structural
@@ -9437,6 +9511,103 @@ structure ActualExplicitMasterTraceInputsJan02 where
     ∧v<(regionsM.reverse.get i).2.length
   regionUnique:∀i:Fin Rcount,∀u v:ℕ,
     (i.val,u)∈(t (rOwner i)).regions→(i.val,v)∈(t (rOwner i)).regions→u=v
+/-- The original indexed role at its actual owning key has
+exactly one first-basis/mark occurrence, including empty roles.
+No hypothesis of a global valid basis is needed just to recover
+this literal structural numbered record. -/
+theorem actualExplicitMasterFirstAtWitnessJan02(p:GB)(i:Fin GlobalRoles.length)(u:Bs×Finset Mark):
+    (i.val,u.1,u.2)∈(actualExplicitGlobalOwnerTraceJan02 p (iRole i)).prior↔
+      u=((p.1.2.1.2.2.2.2 i).1,(p.1.2.2 i).1):=by
+  classical
+  change (i.val,u.1,u.2)∈(List.finRange GlobalRoles.length).filterMap _↔_
+  constructor
+  · intro h
+    obtain ⟨j,_,hj⟩:=List.mem_filterMap.mp h
+    split at hj
+    next =>
+      have he:=Option.some.inj hj
+      have hij:j=i:=Fin.ext (congrArg Prod.fst he)
+      subst j
+      exact Prod.ext (congrArg (fun t=>t.2.1) he).symm
+        (congrArg (fun t=>t.2.2) he).symm
+    next=>contradiction
+  · rintro rfl
+    apply List.mem_filterMap.mpr
+    refine ⟨i,List.mem_finRange i,?_⟩
+    rw [if_pos (actualOldPregraphIndexedRoleGasKey_decode432 DMn.shape SLMn.shape mult Bset Kset O globalOrder i)]
+
+/-- Original reverse ordinal for this numbered actual region
+is exactly the unique member of its local owner record. Repeated
+equal/empty words are not identified, only exact ordinal indices. -/
+theorem actualExplicitMasterRegionAtWitnessJan02(p:GB)(i:Fin Rcount)(n:ℕ):
+    (i.val,n)∈(actualExplicitGlobalOwnerTraceJan02 p (rOwner i)).regions↔
+      n=(actualExplicitOriginalOrdinalAtJan02 () regionsM (gj p)).1.get
+        (Fin.cast (actualExplicitOriginalOrdinalAtCountJan02 () regionsM (gj p)).symm i):=by
+  classical
+  let u:=(actualExplicitOriginalOrdinalAtJan02 () regionsM (gj p)).1
+  have hu:u.length=Rcount:=actualExplicitOriginalOrdinalAtCountJan02 () regionsM (gj p)
+  let j:Fin u.length:=Fin.cast hu.symm i
+  change (i.val,n)∈(List.finRange Rcount).filterMap _↔n=u.get j
+  constructor
+  · intro h
+    obtain ⟨l,_,hl⟩:=List.mem_filterMap.mp h
+    split at hl
+    next =>
+      have hsome:∃a,u[l.val]?=some a∧(l.val,a)=(i.val,n):=by
+        cases hu0:u[l.val]? with
+        | none=>simp [u,hu0] at hl
+        | some a=>exact ⟨a,hu0,by simpa [u,hu0] using hl⟩
+      obtain ⟨a,ha,he⟩:=hsome
+      have hi:l=i:=Fin.ext (congrArg Prod.fst he)
+      subst l
+      rw [List.getElem?_eq_getElem (by simpa [hu] using i.isLt)] at ha
+      exact (congrArg Prod.snd he).symm.trans (Option.some.inj ha).symm
+    next=>contradiction
+  · intro h
+    subst n
+    apply List.mem_filterMap.mpr
+    refine ⟨i,List.mem_finRange i,?_⟩
+    simp [rOwner,u,j,List.getElem?_eq_getElem]
+
+theorem actualExplicitMasterRegionAtWitnessBoundJan02(p:GB)(i:Fin Rcount):
+    (actualExplicitOriginalOrdinalAtJan02 () regionsM (gj p)).1.get
+      (Fin.cast (actualExplicitOriginalOrdinalAtCountJan02 () regionsM (gj p)).symm i)<
+      (regionsM.reverse.get i).2.length:=by
+  have h:=actualExplicitOriginalOrdinalAtValidJan02 () regionsM (gj p)
+  exact (List.forall₂_iff_get.mp h).2 i.val
+    (by simpa [actualExplicitOriginalOrdinalAtCountJan02] using i.isLt)
+    (by simpa using i.isLt)
+
+/-- Recover X directly from actual local key witnesses. The
+numbered role/basis/mark and region ordinal inputs are not
+additional assembly conditions or outside choices. -/
+def actualExplicitMasterTraceInputsFromWitnessJan02(witness:Key→GB)
+    (ht:∀k,t k=actualExplicitGlobalOwnerTraceJan02 (witness k) k):
+    ActualExplicitMasterTraceInputsJan02 t where
+  sourceKey:=by intro k; rw [ht k]; rfl
+  firstExists:=by
+    intro i
+    let p:=witness (iRole i)
+    let u:Bs×Finset Mark:=((p.1.2.1.2.2.2.2 i).1,(p.1.2.2 i).1)
+    exact ⟨u,by rw [ht (iRole i)]; exact (actualExplicitMasterFirstAtWitnessJan02 p i u).mpr rfl⟩
+  firstUnique:=by
+    intro i u v hu hv
+    rw [ht (iRole i)] at hu hv
+    exact ((actualExplicitMasterFirstAtWitnessJan02 _ i u).mp hu).trans
+      ((actualExplicitMasterFirstAtWitnessJan02 _ i v).mp hv).symm
+  regionExists:=by
+    intro i
+    let p:=witness (rOwner i)
+    refine ⟨(actualExplicitOriginalOrdinalAtJan02 () regionsM (gj p)).1.get
+      (Fin.cast (actualExplicitOriginalOrdinalAtCountJan02 () regionsM (gj p)).symm i),?_,?_⟩
+    · rw [ht (rOwner i)]; exact (actualExplicitMasterRegionAtWitnessJan02 p i _).mpr rfl
+    · exact actualExplicitMasterRegionAtWitnessBoundJan02 p i
+  regionUnique:=by
+    intro i u v hu hv
+    rw [ht (rOwner i)] at hu hv
+    exact ((actualExplicitMasterRegionAtWitnessJan02 _ i u).mp hu).trans
+      ((actualExplicitMasterRegionAtWitnessJan02 _ i v).mp hv).symm
+
 variable (X:ActualExplicitMasterTraceInputsJan02 t)
 
 def actualExplicitMasterAssembleSourceJan02:PhysicalSource:=fun k=>
@@ -9444,6 +9615,14 @@ def actualExplicitMasterAssembleSourceJan02:PhysicalSource:=fun k=>
 def actualExplicitMasterAssembleFirstJan02(i:Fin GlobalRoles.length):Bs×Finset Mark:=
   Classical.choose (X.firstExists i)
 local notation "firsts"=>actualExplicitMasterAssembleFirstJan02 t X
+theorem actualExplicitMasterAssembleFirstFromActualWitnessJan02(p:GB)(i:Fin GlobalRoles.length)
+    (h:t (iRole i)=actualExplicitGlobalOwnerTraceJan02 p (iRole i)):
+    firsts i=((p.1.2.1.2.2.2.2 i).1,(p.1.2.2 i).1):=by
+  have ht:=Classical.choose_spec (X.firstExists i)
+  change (i.val,(firsts i).1,(firsts i).2)∈(t (iRole i)).prior at ht
+  rw [h] at ht
+  exact (actualExplicitMasterFirstAtWitnessJan02 p i _).mp ht
+
 def actualExplicitMasterAssembleBasisChainJan02:List (Bs×Bs):=
   ActualExplicitProvenanceChainFiberJan02.fromFirst (List.ofFn (fun i=>(firsts i).1))
 def actualExplicitMasterAssembleMarkChainJan02:List (Finset Mark×Finset Mark):=
@@ -9554,6 +9733,293 @@ structure ActualExplicitMasterLocalAssemblySourcesJan02 where
   localTarget:∀k v,v∈(t k).assignment→∀j (p:ACP.Path v.1 j),
     v.2=.inr (.inl ⟨j,p⟩)→∃q,component q=component k∧
       ∃w∈(t q).assignment,w.1=j
+/-- Pre-assembly genuine selected family. These are actual
+original local component witnesses, with the canonical physical
+member partition and disjoint complete support. External marks
+are a fixed requested union and the inter-component mark
+disjointness is an explicit original observable compatibility
+condition, not an invented fine-link test. -/
+structure ActualExplicitMasterSelectedTraceFamilyJan02 where
+  component:Key→Key
+  anchors:Finset Key
+  sigs:Key→Signature
+  witness:Key→GB
+  componentAnchor:∀k,component k∈anchors
+  componentSelf:∀c∈anchors,component c=c
+  witnessClass:∀c∈anchors,witness c∈Group c (sigs c)
+  memberFiber:∀c∈anchors,(sigs c).members=Finset.univ.filter (fun q=>component q=c)
+  traceExact:∀k,t k=actualExplicitGlobalOwnerTraceJan02 (witness (component k)) k
+  supportSeparate:∀c∈anchors,∀c'∈anchors,c≠c'→Disjoint (sigs c).support (sigs c').support
+  markSeparate:∀i j:Fin GlobalRoles.length,component (iRole i)≠component (iRole j)→
+    Disjoint (firsts i).2 (firsts j).2
+  markUnion:ActualExplicitProvenanceChainFiberJan02.basisUnion
+    (List.ofFn (fun i=>(firsts i).2))=IGlobal
+variable (F:ActualExplicitMasterSelectedTraceFamilyJan02 t X)
+
+def actualExplicitMasterSelectedFamilySupportJan02(c:Key):Finset (NativeSite M.val):=
+  if c∈F.anchors then (F.sigs c).support else ∅
+
+theorem actualExplicitMasterSelectedFamilyAdmittedJan02(k:Key):
+    (GlobalTable (F.witness (F.component k))).table.admissible:=
+  (Finset.mem_filter.mp (F.witnessClass (F.component k) (F.componentAnchor k))).2.1
+
+theorem actualExplicitMasterSelectedFamilyMemberJan02(k:Key):
+    k∈(F.sigs (F.component k)).members:=by
+  rw [F.memberFiber _ (F.componentAnchor k)]
+  simp
+
+theorem actualExplicitMasterSelectedFamilyWitnessSignatureJan02(c:Key)(hc:c∈F.anchors):
+    actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable (F.witness c)) c=F.sigs c:=
+  (Finset.mem_filter.mp (F.witnessClass c hc)).2.2.2
+
+/-- Complete actual selected source support contains every
+local trace input coordinate's true physical site. -/
+theorem actualExplicitMasterSelectedFamilyInputSiteJan02(k:Key)
+    (v:ActualExplicitAbsoluteSlotLabelJan02 AOP ACP)(hv:v∈(t k).assignment):
+    nativeCenteredParent (m:=M.val) C.gaugeStep.L (actualExplicitInputPhysicalSiteJan02 v.1)∈
+      actualExplicitMasterSelectedFamilySupportJan02 t X F (F.component k):=by
+  classical
+  let c:=F.component k
+  let p:=F.witness c
+  have hc:=F.componentAnchor k
+  have hp:=actualExplicitMasterSelectedFamilyAdmittedJan02 t X F k
+  rw [F.traceExact k] at hv
+  obtain ⟨i,hi,rfl⟩:=(actualExplicitMasterTraceLabelWitnessJan02 p hp k v).mp hv
+  have hv0:=actualExplicitMasterGlobalBranchValidJan02 p hp
+  have hsite:=actualExplicitMasterTraceInputSiteMemOfOwnerJan02 p hv0 i k hi
+  rw [←actualExplicitMasterTraceSelectedIncidenceEqJan02 p k hv0] at hsite
+  have hproj:=actualExplicitMasterProjectedSelectedSiteMemJan02 p hp k _ hsite
+  have hmem:=actualExplicitMasterSelectedFamilyMemberJan02 t X F k
+  have hsig:=actualExplicitMasterSelectedFamilyWitnessSignatureJan02 t X F c hc
+  rw [←hsig] at hmem
+  unfold actualExplicitMasterSelectedFamilySupportJan02
+  rw [if_pos hc,←hsig]
+  unfold actualExplicitGlobalComponentSignatureJan02 actualSelectedGasComponentSupport
+  exact Finset.mem_biUnion.mpr ⟨k,hmem,hproj⟩
+
+/-- Local first disjointness and marks within a component come
+from its one actual original witness and exact numbered row,
+not from combining arbitrary different outside suffixes. -/
+theorem actualExplicitMasterSelectedFamilySameFirstJan02
+    (i j:Fin GlobalRoles.length)(hij:i≠j)(hc:F.component (iRole i)=F.component (iRole j)):
+    Disjoint (firsts i).1 (firsts j).1:=by
+  let p:=F.witness (F.component (iRole i))
+  have hp:=actualExplicitMasterSelectedFamilyAdmittedJan02 t X F (iRole i)
+  have hi:=actualExplicitMasterAssembleFirstFromActualWitnessJan02 t X p i (F.traceExact (iRole i))
+  have hj:=actualExplicitMasterAssembleFirstFromActualWitnessJan02 t X p j (by rw [F.traceExact (iRole j),←hc])
+  rw [hi,hj]
+  exact actualExplicitMasterActualFirstBasisDisjointJan02 p hp i j hij
+
+theorem actualExplicitMasterSelectedFamilyMarkDisjointJan02
+    (i j:Fin GlobalRoles.length)(hij:i≠j):
+    Disjoint (firsts i).2 (firsts j).2:=by
+  by_cases hc:F.component (iRole i)=F.component (iRole j)
+  · let c:=F.component (iRole i)
+    let p:=F.witness c
+    have hp:=F.witnessClass c (F.componentAnchor (iRole i))
+    have hi:=actualExplicitMasterAssembleFirstFromActualWitnessJan02 t X p i (F.traceExact (iRole i))
+    have hj:=actualExplicitMasterAssembleFirstFromActualWitnessJan02 t X p j (by rw [F.traceExact (iRole j),←hc])
+    rw [hi,hj]
+    have hall:p∈allGlobal:=(Finset.mem_filter.mp hp).1
+    have hvalid:ActualExplicitProvenanceChainFiberJan02.valid (Marks p) (gcs p):=
+      (Finset.mem_filter.mp hall).2
+    have h:=actualExplicitValidMarkFirstPairwiseJan02 hvalid
+    rw [List.map_ofFn,List.pairwise_ofFn] at h
+    rcases lt_or_gt_of_ne hij with h₁|h₂
+    · exact h h₁
+    · exact (h h₂).symm
+  · exact F.markSeparate i j hc
+
+/-- No hidden support callback: a local first-basis slot has
+the genuine incoming absolute assignment at its exact numbered
+owner in the source witness. -/
+theorem actualExplicitMasterSelectedFamilyFirstInputJan02(i:Fin GlobalRoles.length)(a:SignedSlot (Slot N.val))
+    (ha:a∈(firsts i).1):
+    ∃v∈(t (iRole i)).assignment,v.1=.inr (.inl a):=by
+  let k:=iRole i
+  let p:=F.witness (F.component k)
+  have hp:=actualExplicitMasterSelectedFamilyAdmittedJan02 t X F k
+  have hf:=actualExplicitMasterAssembleFirstFromActualWitnessJan02 t X p i (F.traceExact k)
+  rw [hf] at ha
+  have hA:a∈ga p:=by
+    let hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
+    rw [←actualOldValidBasisProvenance_union432 (ga p) (gbs p) hv.1]
+    let j:Fin (gbs p).length:=Fin.cast hv.2.1.symm i
+    exact (ActualExplicitProvenanceChainFiberJan02.mem_basisUnion a _).mpr
+      ⟨((gbs p).get j).1,List.mem_map.mpr ⟨(gbs p).get j,List.get_mem _ _,rfl⟩,by simpa [j] using ha⟩
+  obtain ⟨j,hj⟩:=(actualExplicitCanonicalOldKeyRangeJan02 (ga p) (gc p) _).mpr (Or.inl ⟨a,hA,rfl⟩)
+  have hown:=actualExplicitMasterIncomingOwnerFirstJan02 p hp i a ha
+  have ho:gown p hp (gkey p j)=some k:=hj ▸ hown
+  rw [F.traceExact k]
+  exact ⟨glabel p j,(actualExplicitMasterTraceLabelWitnessJan02 p hp k _).mpr ⟨j,ho,rfl⟩,hj⟩
+
+theorem actualExplicitMasterSelectedFamilyFirstSiteJan02(i:Fin GlobalRoles.length)(a:SignedSlot (Slot N.val))
+    (ha:a∈(firsts i).1):
+    nativeCenteredParent (m:=M.val) C.gaugeStep.L (actualOldComparisonUnderlyingCoord432 a).1∈
+      actualExplicitMasterSelectedFamilySupportJan02 t X F (F.component (iRole i)):=by
+  obtain ⟨v,hv,h⟩:=actualExplicitMasterSelectedFamilyFirstInputJan02 t X F i a ha
+  have hs:=actualExplicitMasterSelectedFamilyInputSiteJan02 t X F (iRole i) v hv
+  simpa [h,actualExplicitInputPhysicalSiteJan02] using hs
+
+/-- All actual incoming trace labels come from the unique
+original numbered first owner in their own witness. The
+witness's outside bases cannot be imported here. -/
+theorem actualExplicitMasterSelectedFamilyInputFirstJan02(k:Key)(v:ActualExplicitAbsoluteSlotLabelJan02 AOP ACP)
+    (hv:v∈(t k).assignment)(a:SignedSlot (Slot N.val))(h:v.1=.inr (.inl a)):
+    ∃i:Fin GlobalRoles.length,iRole i=k∧a∈(firsts i).1:=by
+  let p:=F.witness (F.component k)
+  have hp:=actualExplicitMasterSelectedFamilyAdmittedJan02 t X F k
+  rw [F.traceExact k] at hv
+  obtain ⟨j,hj,hv⟩:=(actualExplicitMasterTraceLabelWitnessJan02 p hp k v).mp hv
+  have hkey:gkey p j=.inr (.inl a):=(congrArg Sigma.fst hv).trans h
+  have hA:a∈ga p:=by
+    have h0:=(actualExplicitCanonicalOldKeyRangeJan02 (ga p) (gc p) _).mp ⟨j,hkey⟩
+    rcases h0 with ⟨b,hb,he⟩|⟨b,hb,he⟩
+    · have hab:a=b:=Sum.inl.inj (Sum.inr.inj he)
+      exact hab.symm ▸ hb
+    · cases he
+  let hv0:=actualExplicitMasterGlobalBranchValidJan02 p hp
+  let q:=actualOldProvenanceOwner432 (ga p) (gbs p) hv0.1 ⟨a,hA⟩
+  let i:Fin GlobalRoles.length:=Fin.cast hv0.2.1 q
+  have ha:a∈(p.1.2.1.2.2.2.2 i).1:=by
+    simpa [i,q] using actualOldProvenanceOwner_mem432 (ga p) (gbs p) hv0.1 ⟨a,hA⟩
+  have ho:=actualExplicitMasterIncomingOwnerFirstJan02 p hp i a ha
+  rw [hkey,ho] at hj
+  have hk:iRole i=k:=Option.some.inj hj
+  refine ⟨i,hk,?_⟩
+  rw [actualExplicitMasterAssembleFirstFromActualWitnessJan02 t X p i (by rw [hk,F.traceExact k])]
+  exact ha
+
+/-- Exact positive-list union of incoming physical slots. -/
+theorem actualExplicitMasterSelectedFamilyIncomingEqJan02:
+    AA=actualExplicitAbsoluteIncomingSetJan02 AOP ACP alabels:=by
+  classical
+  ext a
+  rw [ActualExplicitProvenanceChainFiberJan02.mem_basisUnion]
+  constructor
+  · rintro ⟨B,hB,ha⟩
+    obtain ⟨i,rfl⟩:=List.mem_ofFn.mp hB
+    obtain ⟨v,hv,h⟩:=actualExplicitMasterSelectedFamilyFirstInputJan02 t X F i a ha
+    have hmem:v∈alabels:=List.mem_flatMap.mpr ⟨iRole i,hAll _,hv⟩
+    exact List.mem_toFinset.mpr (List.mem_filterMap.mpr ⟨v,hmem,by simp [h]⟩)
+  · intro ha
+    obtain ⟨v,hv,h⟩:=List.mem_filterMap.mp (List.mem_toFinset.mp ha)
+    obtain ⟨k,_,hk⟩:=List.mem_flatMap.mp hv
+    have hv':v.1=.inr (.inl a):=by
+      rcases hv0:v.1 with u|⟨u|u⟩ <;> simp_all
+    obtain ⟨i,_,hi⟩:=actualExplicitMasterSelectedFamilyInputFirstJan02 t X F k v hk a hv'
+    exact ⟨(firsts i).1,List.mem_ofFn.mpr ⟨i,rfl⟩,hi⟩
+
+theorem actualExplicitMasterSelectedFamilyNoRawJan02
+    (v:ActualExplicitAbsoluteSlotLabelJan02 AOP ACP)(hv:v∈alabels):
+    ∃a,v.1=.inr (.inl a)∨v.1=.inr (.inr a):=by
+  obtain ⟨k,_,hk⟩:=List.mem_flatMap.mp hv
+  let p:=F.witness (F.component k)
+  have hp:=actualExplicitMasterSelectedFamilyAdmittedJan02 t X F k
+  rw [F.traceExact k] at hk
+  obtain ⟨i,_,hi⟩:=(actualExplicitMasterTraceLabelWitnessJan02 p hp k v).mp hk
+  have he:=(actualExplicitCanonicalOldKeyRangeJan02 (ga p) (gc p) (gkey p i)).mp ⟨i,rfl⟩
+  rcases he with ⟨a,_,ha⟩|⟨a,_,ha⟩
+  · exact ⟨a,Or.inl ((congrArg Sigma.fst hi).symm.trans ha)⟩
+  · exact ⟨a,Or.inr ((congrArg Sigma.fst hi).symm.trans ha)⟩
+
+/-- Same local component uses one actual original canonical
+input embedding; equal physical signed input labels identify
+the same dependent path/assignment, never just its value. -/
+theorem actualExplicitMasterSelectedFamilyLabelUniqueJan02(k q:Key)
+    (hcomp:F.component k=F.component q)
+    (v:ActualExplicitAbsoluteSlotLabelJan02 AOP ACP)(hv:v∈(t k).assignment)
+    (w:ActualExplicitAbsoluteSlotLabelJan02 AOP ACP)(hw:w∈(t q).assignment)
+    (he:v.1=w.1):v=w:=by
+  let p:=F.witness (F.component k)
+  have hp:=actualExplicitMasterSelectedFamilyAdmittedJan02 t X F k
+  rw [F.traceExact k] at hv
+  rw [F.traceExact q,←hcomp] at hw
+  obtain ⟨i,_,hi⟩:=(actualExplicitMasterTraceLabelWitnessJan02 p hp k v).mp hv
+  obtain ⟨j,_,hj⟩:=(actualExplicitMasterTraceLabelWitnessJan02 p hp q w).mp hw
+  have hij:i=j:=(gkey p).injective ((congrArg Sigma.fst hi).trans (he.trans (congrArg Sigma.fst hj).symm))
+  subst j
+  exact hi.symm.trans hj
+
+/-- Every one of the actual local original send paths has its
+literal acceptor input in the same true witness component.
+The same physical target is registered even for an identity
+or zero-valued path. This is structural, no numerical pruning. -/
+theorem actualExplicitMasterSelectedFamilyTargetJan02(k:Key)
+    (v:ActualExplicitAbsoluteSlotLabelJan02 AOP ACP)(hv:v∈(t k).assignment)
+    (j:ActualSlots (Slot N.val))(path:ACP.Path v.1 j)
+    (hs:v.2=.inr (.inl ⟨j,path⟩)):
+    ∃q,F.component q=F.component k∧∃w∈(t q).assignment,w.1=j:=by
+  let c:=F.component k
+  let p:=F.witness c
+  have hc:=F.componentAnchor k
+  have hp:=actualExplicitMasterSelectedFamilyAdmittedJan02 t X F k
+  rw [F.traceExact k] at hv
+  obtain ⟨i,hi,he⟩:=(actualExplicitMasterTraceLabelWitnessJan02 p hp k v).mp hv
+  subst v
+  rcases hd:gd p i with o|⟨⟨l,P⟩|unit⟩
+  · simp [actualExplicitAbsoluteSlotLabelJan02,actualExplicitAbsoluteChoiceJan02,hd] at hs
+  · have hj:gkey p l=j:=by
+      have hh:(⟨gkey p l,P⟩:Σq:ActualSlots (Slot N.val),ACP.Path (gkey p i) q)=⟨j,path⟩:=by
+        simpa [actualExplicitAbsoluteSlotLabelJan02,actualExplicitAbsoluteChoiceJan02,hd] using hs
+      exact congrArg Sigma.fst hh
+    obtain ⟨q,_,hq⟩:=actualExplicitMasterGlobalSlotCoverJan02 p hp l
+    have hinc:(GlobalTable p).selectedIncidence=
+      actualExplicitInputOwnerSiteReadsJan02 (gkey p) AOP ACP (gown p hp) (gd p):=by
+      unfold actualExplicitTrueGlobalMasterRecordJan02
+      apply actualExplicitCompleteGlobalIncidenceExactJan02
+      exact actualExplicitMasterGlobalBranchValidJan02 p hp
+    have hjoin:=actualExplicitGlobalSelectedSendJoinJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+      globalOrder (GlobalTable p) hp k q (actualExplicitInputPhysicalSiteJan02 (gkey p l))
+      (by rw [hinc]; exact actualExplicitSendOwnerTargetMemJan02 _ _ _ _ _ i l k hi P hd)
+      (by rw [hinc]; exact actualExplicitInputOwnerSiteMemJan02 _ _ _ _ _ l q hq)
+    have hsig:=actualExplicitMasterSelectedFamilyWitnessSignatureJan02 t X F c hc
+    have hk:=actualExplicitMasterSelectedFamilyMemberJan02 t X F k
+    have hkm:k∈actualExplicitGlobalComponentKeysJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+      globalOrder (GlobalTable p) c:=by
+      rw [←hsig] at hk
+      exact hk
+    have hqm:q∈(F.sigs c).members:=by
+      rw [←hsig]
+      exact (actualSelectedGasComponent_mem _ _ _ _ _ _ _ _).mpr
+        (((actualSelectedGasComponent_mem _ _ _ _ _ _ _ _).mp hkm).trans hjoin)
+    rw [F.memberFiber c hc] at hqm
+    have hqc:F.component q=c:=(Finset.mem_filter.mp hqm).2
+    refine ⟨q,hqc,glabel p l,?_,hj⟩
+    rw [F.traceExact q,hqc]
+    exact (actualExplicitMasterTraceLabelWitnessJan02 p hp q _).mpr ⟨l,hq,rfl⟩
+  · simp [actualExplicitAbsoluteSlotLabelJan02,actualExplicitAbsoluteChoiceJan02,hd] at hs
+
+/-- The former LS coverage checks are now derived from a
+selected local trace family with genuine original component
+witnesses and its two explicit compatibility constraints:
+complete physical support disjointness and external mark packing.
+This feeds the deterministic global assembly without searching
+for a full branch containing the family. -/
+def actualExplicitMasterLocalAssemblySourcesFromSelectedFamilyJan02:
+    ActualExplicitMasterLocalAssemblySourcesJan02 t X where
+  component:=F.component
+  support:=actualExplicitMasterSelectedFamilySupportJan02 t X F
+  sameFirst:=actualExplicitMasterSelectedFamilySameFirstJan02 t X F
+  firstSite:=actualExplicitMasterSelectedFamilyFirstSiteJan02 t X F
+  separate:=by
+    intro c c' hn
+    unfold actualExplicitMasterSelectedFamilySupportJan02
+    by_cases hc:c∈F.anchors <;> by_cases hc':c'∈F.anchors
+    · rw [if_pos hc,if_pos hc']
+      exact F.supportSeparate c hc c' hc' hn
+    · simp [hc,hc']
+    · simp [hc,hc']
+    · simp [hc,hc']
+  markFirstDisjoint:=actualExplicitMasterSelectedFamilyMarkDisjointJan02 t X F
+  markUnion:=F.markUnion
+  incoming:=actualExplicitMasterSelectedFamilyIncomingEqJan02 t X F
+  noRaw:=actualExplicitMasterSelectedFamilyNoRawJan02 t X F
+  inputSite:=actualExplicitMasterSelectedFamilyInputSiteJan02 t X F
+  localLabelUnique:=actualExplicitMasterSelectedFamilyLabelUniqueJan02 t X F
+  localTarget:=actualExplicitMasterSelectedFamilyTargetJan02 t X F
+
 variable (LS:ActualExplicitMasterLocalAssemblySourcesJan02 t X)
 
 theorem actualExplicitMasterAssembledLabelInRangeJan02(v:ActualExplicitAbsoluteSlotLabelJan02 AOP ACP)
@@ -9626,6 +10092,14 @@ def actualExplicitMasterAssemblyCoverageFromLocalJan02:
     have hwa:w∈alabels:=List.mem_flatMap.mpr ⟨q,hAll q,hw⟩
     rw [←hj]
     exact actualExplicitMasterAssembledLabelInRangeJan02 t X LS w hwa
+
+/-- Actual global first/basis/marked/input/target coverage is
+obtained by reassembling the genuinely selected family; no free
+coverage assertions when this constructor is used. -/
+def actualExplicitMasterAssemblyCoverageFromSelectedFamilyJan02:
+    ActualExplicitMasterAssemblyCoverageJan02 t X:=
+  actualExplicitMasterAssemblyCoverageFromLocalJan02 t X
+    (actualExplicitMasterLocalAssemblySourcesFromSelectedFamilyJan02 t X F)
 
 variable (Y:ActualExplicitMasterAssemblyCoverageJan02 t X)
 
@@ -15585,25 +16059,6 @@ def actualExplicitMasterResolvedFirstMarksJan02(anchor:Key)(σ:Signature)
 emission snippet). Source candidate. Eliminate the explicit pairwise
 markedInput premise using the actual original filtered branch. -/
 
-theorem actualExplicitValidMarkFirstPairwiseJan02 {A:Finset Mark}
-    {bs:List (Finset Mark×Finset Mark)}
-    (h:ActualExplicitProvenanceChainFiberJan02.valid A bs):
-    (bs.map Prod.fst).Pairwise Disjoint:=by
-  induction bs generalizing A with
-  | nil=>simp
-  | cons bc bs ih=>
-    obtain ⟨b,c⟩:=bc
-    obtain ⟨hd,_,ht⟩:=h
-    simp only [List.map_cons,List.pairwise_cons]
-    refine ⟨?_,ih ht⟩
-    intro a ha
-    have haC:a⊆c:=by
-      intro x hx
-      rw [←ActualExplicitProvenanceChainFiberJan02.validFirstProjection ht,
-        ActualExplicitProvenanceChainFiberJan02.mem_basisUnion]
-      exact ⟨a,ha,hx⟩
-    exact hd.mono_right haC
-
 theorem actualExplicitMasterActualGlobalMarksDistinctJan02(anchor:Key)(σ:Signature)
     (p:GB)(hp:p∈Group anchor σ)
     (i j:Fin GlobalRoles.length)(hij:i≠j):
@@ -15845,29 +16300,6 @@ ActualOldEmittedFinalFlagHistory432. For a restored owner, include F leaves
 and each of the m_r actual negative connected-tuple copies, each with its
 full test list. No second factor of a flag predicate.
 -/
-
-/-- The actual input slot owner is the unique original first
-basis supplying it at its numbered role. This uses the
-original tracked actualOldProvenanceOwner_mem432 and
-actualOldValidBasisProvenance_uniqueOwner432 receipts. -/
-theorem actualExplicitMasterIncomingOwnerFirstJan02(p:GB)(hp:(GlobalTable p).table.admissible)
-    (i:Fin GlobalRoles.length)(a:SignedSlot (Slot N.val))
-    (ha:a∈(p.1.2.1.2.2.2.2 i).1):
-    gown p hp (.inr (.inl a))=
-      some (actualOldPregraphIndexedRoleGasKey432 DMn.shape SLMn.shape mult Bset Kset O globalOrder i):=by
-  let hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
-  let j:Fin (gbs p).length:=Fin.cast hv.2.1.symm i
-  have hj:a∈((gbs p).get j).1:=by simpa [j] using ha
-  have hA:a∈ga p:=by
-    rw [←actualOldValidBasisProvenance_union432 (ga p) (gbs p) hv.1]
-    apply (ActualExplicitProvenanceChainFiberJan02.mem_basisUnion a _).mpr
-    exact ⟨((gbs p).get j).1,List.mem_map.mpr ⟨(gbs p).get j,List.get_mem _ _,rfl⟩,hj⟩
-  obtain ⟨o,ho,hu⟩:=actualOldValidBasisProvenance_uniqueOwner432 (ga p) (gbs p) hv.1 a hA
-  have hown:actualOldProvenanceOwner432 (ga p) (gbs p) hv.1 ⟨a,hA⟩=j:=
-    (hu _ (actualOldProvenanceOwner_mem432 (ga p) (gbs p) hv.1 ⟨a,hA⟩)).trans (hu j hj).symm
-  unfold actualExplicitMasterGlobalSlotOwnJan02 actualOldPregraphPhysicalSlotGasKey432
-  rw [actualOldLaterPhysicalKeyOwner_old432 _ _ _ _ _ _ ⟨a,hA⟩]
-  simp [hown,j,actualOldPregraphProvenanceOwnerGasKey432]
 
 /-- Local incoming physical basis equals union of the actual
 numbered first basis choices in this component. This is the
