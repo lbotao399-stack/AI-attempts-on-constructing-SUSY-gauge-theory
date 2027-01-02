@@ -1,0 +1,13 @@
+{
+  "module": "ActualFirstNativeScheduledHeldPairJointBorel432",
+  "sourceSHA256": "297cedc1782db389f2a52687b5c80306715797b9ced3f56bc0ca45c89df4e531",
+  "logSHA256": "c0ecb5028c5506f44675dc1845068b5d35c8b0c814cfc047f0879bc72d75006d",
+  "objectSHA256": "3ff05947e5c425d6fac6052f1291f142a731609d64fbe80be7b08c41c4e39dcc",
+  "exit": 0,
+  "wallSeconds": 458.86968199299736,
+  "directImports": {
+    "ActualFirstNativeScheduledHeldPair432": "92a5ab464c741475f29b2f402e5ea585d22e173a78151f9d732ad791c394071e",
+    "ActualFirstNativeGraphAlignedFineBorel432": "4d57270a31a5a980e8db9a1f4b6bfad022611a9cb55f257690ecd96f30501780",
+    "ActualFirstRawMIDFromNativeMeasurable432": "5222a2c7a82efa831e8ad92f69f261b5ee3cfb957150937f34ebf238a6f0ee6b"
+  }
+}

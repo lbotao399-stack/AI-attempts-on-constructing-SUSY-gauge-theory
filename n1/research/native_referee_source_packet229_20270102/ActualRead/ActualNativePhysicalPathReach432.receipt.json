@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativePhysicalPathReach432",
+  "sourceSHA256": "91eb408f6153d3621c8a3ab2a916c544699cd17431b22c51930f4ce2441ae18a",
+  "logSHA256": "35789fb40470bc3a41f9739c9355a558f4e510cbee19559706546cf88797470c",
+  "objectSHA256": "ae8976c9fc49b5b5e0bfcd4fb6e9fde53eb0966639147285bf7c4ddccf40b25e",
+  "directImportObjects": {
+    "ActualOldNativeBareCutHullLocalRecovered432": "0344f51fbcb1a5db2d2588945387de49d65fe1967d9fc874ddf1c5e84b74433c",
+    "ActualOldNativeFirstPathShapes432": "60462989621fdb1c432e019f79a6e241e7bcf11d655c15e4f4f685f89352fa05"
+  },
+  "exit": 0,
+  "wallSeconds": 5.762144920998253
+}

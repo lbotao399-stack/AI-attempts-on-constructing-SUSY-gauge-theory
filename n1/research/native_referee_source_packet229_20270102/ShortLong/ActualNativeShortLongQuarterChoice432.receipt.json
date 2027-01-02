@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativeShortLongQuarterChoice432",
+  "sourceSHA256": "6fdae0f352e7efcd644d30108b2814d739cdefb8224a785d6c2952611ca6c7e2",
+  "logSHA256": "b11a5d0eb71a9ef4621c5ba8d97b3975cbba8efbc6bf5029e10cc28c26839f67",
+  "objectSHA256": "19018748f6052f0f8aefacad112c4cb6b00a1dc4fb667dc01efc7f76431774bf",
+  "exit": 0,
+  "wallSeconds": 9.343827909000538,
+  "directImports": {
+    "ActualNativeWeightedShortLongBudget432": "da02ec1bf14dfab186a3380118a6c0b12e016595b5bca953ee00670905e6f201"
+  }
+}

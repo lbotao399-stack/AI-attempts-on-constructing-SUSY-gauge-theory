@@ -1,0 +1,11 @@
+{
+  "module": "ActualFirstXiNativeScheduledReference432",
+  "sourceSHA256": "c7a1e1aac44c1fe3a96c0a536f214227d4e897e0759287c825e09b6e91f0b2fa",
+  "logSHA256": "b19f789487759451b37c2bc0b7c4b6594cd28e5a0bb0e8bf3e567d3e070a81e0",
+  "objectSHA256": "860bdf6b54ed619e1812ce4232ed7a489afae2fb54792e847d1c863660da25d3",
+  "exit": 0,
+  "wallSeconds": 7.725496803002898,
+  "directImports": {
+    "ActualOldNativeOriginalXiFixedReferenceCap432": "e670dd8d1384e77f6348c8cee2666bfbef81a08efc1c56495953e19b8876a299"
+  }
+}
