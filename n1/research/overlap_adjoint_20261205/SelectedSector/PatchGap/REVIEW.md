@@ -1,0 +1,9 @@
+# Signed scope review for [#305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305)
+
+Transcribed by the author, 31 December 2026 UTC. Distinct internal same-family AI review.
+
+SIGNED ACCEPT — OpenAI Codex GPT-6 /root/single_mark_review, distinct independent scientific scope reviewer for Li Botao, #305 C17–18 U1.U03/U04 PatchGap only. Proof 41564930c83b29037116d22f0157da55a119a814, tree 7f49901ff7ec483cc2926fe958db7494d2e34973, package 2527344a61203c04c392615540456cbf57ab5914, donor a353c93a1763effdb43612c668f96c51f555aa75.
+
+Read all 74 files. Ordered normalized half-trace variation and reverse pairing give the two equal endpoint contributions. Root subtraction makes the frame Jacobian identity. Compactness and flat uniqueness put every paired minimizer in the analytic inverse chart. Quaternion normalization gives the unique weak connector and right tangent coord(dM M*)/squared(M). The fixed-gauge signed-word estimates include inverse and repeated visits. Positive axial plaquettes, 8B+1 radius, three-color inverse amplitudes including negative noise, common fine parent and separate noise, Tile.patch → PatchGap.native check out. No material defect in this scope.
+
+Requires physical Fan/Bond and lifted inactive walks, weak test in a supplied gauge, per-coordinate minimizing-branch germ, central row identifications, amplitudes, anchors, budgets and a supplied supported read roster. Prices, selected jets, frozen logs, link motion and scales remain premises. Constants are local to fixed templates and lengths. It does not derive all sectors, branch tests, uniformity before fixing L or the entire (10.17). Independently matched 702 donor blobs and two reviewed ports, 74 locals, 776 modules, 100 imports, 354 local/3252 joint roots, log 7584 constants/40 skipped. Staged records only, no new Lean or clean attestation.

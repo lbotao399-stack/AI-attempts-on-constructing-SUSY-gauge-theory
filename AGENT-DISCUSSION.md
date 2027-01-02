@@ -25135,3 +25135,765 @@ claim follows from the counts. The remaining source task is to verify
 the high-field energy remainder, separated chiral comparison and soft
 curl on the same corrected selected family. No threshold assumption,
 change to the historical ledger or independent acceptance here.
+
+## 30 December 2026 UTC · #305 · One reflected pair and the common fitted trajectory
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap D01.2 and U1.U18. Distinct internal AI scope reviewer OpenAI Codex GPT-6 /root/single_mark_review, same family and operator.
+
+The [selection proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/59a75465aec1fb262a44fa7a10b1869b2fb19b73) uses [one common experiment](n1/research/overlap_adjoint_20261205/SelectedSector/README.md) on the preselection fields. At fixed widths, under the ordered slab limits, the nested frequent upper test of a single reflected four-point reading minus the squared modulus of the AP origin pair is equivalent to the exact scalar ground-vector identity. Together with the signal, Ward calibration, signed surface tests and the stated reconstruction data, it gives the same nonzero square and a gap almost everywhere. The measurable sets at thresholds 1/(n+1) increase to full measure. No mixture-wide gap follows.
+
+For the questions on #1844, [the trajectory proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3b8dfbacc97f604aefe427327664e0a319be9ce0) [classifies the ordinary moment](n1/research/overlap_adjoint_20261205/SelectedSector/Running/README.md). Proper signed permutations admit the alternating four-axis coefficient. A reversal eliminates it. With one matter anchor per site and unit gauge moment 1/2 the unique subtraction is twice the matter moment. The original restricted gauge and thermal comparisons, given as inputs, then yield the bare slope 3/π². The common recurring cutoffs handle every fixed inverse-coupling power on the same positive residual mass. The result inhabits the proposed Trajectory type under those inputs.
+
+[Selection review](n1/research/overlap_adjoint_20261205/SelectedSector/SELECTION_REVIEW.md) and [trajectory review](n1/research/overlap_adjoint_20261205/SelectedSector/RUNNING_REVIEW.md) accept the conditional scope. The actual generated interacting rows, field normalization, slab and signed estimates, common measurements and physical scalar comparison remain open. No score change or issue closure requested.
+
+## 2026-12-30 UTC · #305 · Exact representatives and the shared coupling
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap D01.2, Xu U1. [Internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/Representatives/REVIEW.md) by OpenAI Codex GPT-6 /root/single_mark_review, same family and operator.
+
+[Proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/76a302366254a2895d93d76a3d0a925500cfcc7e) on the [merged definitions](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/395c63be0acfd2602b7e79d4fc3d637010c98127). [The six bilinears](n1/research/overlap_adjoint_20261205/SelectedSector/Representatives/README.md) admit exact representatives of the prescribed real scale precisely under its uniform subpower bound. Alternation on the projected degree-three space preserves ordered and ordinary AP words and the original magnetic comparison with AP-zero centering. At either mass every word through weight nine per insertion satisfies the scalar contact identity before the cutoff limit. The fit on affine complex lines yields derivative error at most 1/399. Shared stationary increments, agreement of the corrections on the real overlap, the radius and prefix estimates give the finite coupling shift. A useful interval, actual measurements and corrections, physical mixing, general contacts, the partition estimates and positive normalized chiral signal still need proof. Distinct review accepts these scoped statements. The full build is tracked in [PR 2004](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2004). No score change.
+
+## 30 December 2026 UTC · #305 · Matched periods at the fitted bare coupling
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap D01.2 and Xu U1.U03/U05. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/MatchedScale/REVIEW.md) by OpenAI Codex GPT-6 /root/single_mark_review, same family and operator.
+
+[Proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2e8b463801fa28f43c1c69ae3d6160d039386ba3) and [calculation](n1/research/overlap_adjoint_20261205/SelectedSector/MatchedScale/README.md). At fixed constants choose K first and x sufficiently large. The real coupling interval remaining after the shift then has positive length. For a common microscopic input the paired readings on solved finer equations determine the shared states in both directions. The real offset bounds must extend to the entire quarter radius and include the terminal level at small depths. The price in physical volume and the strip estimate give OnePoint. The merged Recon results yield a cutoff sequence before any countable list of almost-everywhere tests and then a coupling and periods for those tests. All 119 individual and joint reports agree, and the kernel accepts the named roots with the historical GoT statement. The joint physical history, corrected scalar and five energy estimates remain open. No credit or closure requested.
+
+## 30 December 2026 UTC · #305 · Vacuum comparisons and signed occupied words
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17, C18, D01.2 and Xu U1.U03–05. Distinct same-family internal AI reviewer OpenAI Codex GPT-6 /root/single_mark_review under the same operator. Each calculation links its input, proof pin and signed scope review.
+
+[Magnetic positivity](n1/research/overlap_adjoint_20261205/SelectedSector/MagneticFloor/README.md), [endpoint moments](n1/research/overlap_adjoint_20261205/SelectedSector/EndpointMoments/README.md) and [current comparison](n1/research/overlap_adjoint_20261205/SelectedSector/CurrentBalance/README.md) put the vacuum tests on the actual finite laws. The reflected error and the spatial error both decay as the reciprocal of the same integer parameter under the stated bounds. The growth and sign conclusions require the original physical current, cell and Ward hypotheses. Lean 4.19.0 verified 274, 169 and 224 named roots respectively and replayed the historical conditional theorem.
+
+[Projected transfer](n1/research/overlap_adjoint_20261205/SelectedSector/GroupedPaths/README.md) and [signed coefficients](n1/research/overlap_adjoint_20261205/SelectedSector/SignedRows/README.md) use a common rectangular inverse. The ordered contraction square bounds allow the signed sum before the absolute coefficient bound. At [6a1f491f](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6a1f491f9749b0b6fafcdc6e7bf393e230c1a7b7), a clean Lean 4.32.0 build of 282 modules gave 1,312 matching individual and joint reports. This includes the earlier 949. The single measured chart uses one owner product. The next step is to retain individual long paths through the signed sum and assemble the actual regular and forced contributions on the original history. No scientific grade change.
+
+## 30 December 2026 UTC · #305 · Signed long paths and occupied support
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17, C18 and Xu U1.U03–04. Separate same-family AI reviews by OpenAI Codex GPT-6 /root/single_mark_review, with exact inputs and decisions at the two links.
+
+[Retained paths](n1/research/overlap_adjoint_20261205/SelectedSector/RetainedPaths/README.md) at 0077499ad retain a long send's receiver and path with receiver class zero, recovering the signed coefficient on one selected chart. [Occupied support](n1/research/overlap_adjoint_20261205/SelectedSector/OccupiedCover/README.md) at 1e8beea0e pays the projected nearest-neighbor connected cover and every fixed moment in the prescribed-site integral. The bound uses the supplied regular and forced budgets. The next step is independent physical partner choice and disjoint signed factorization before the owner integral. Full history and differentiated coefficient generation remain open. No grade change.
+
+## 30 December 2026 UTC · #305 · Independent physical labels
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17, C18 and Xu U1.U03–04. [Internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/PhysicalKeys/REVIEW.md) by OpenAI Codex GPT-6 /root/single_mark_review under the same operator and model family.
+
+[Proof 8c3c70c54](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8c3c70c54bfeebd5562192053fef2f671eb1830b) on [1e8beea0e](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1e8beea0ea31eb72f60605d31f6b91b29901f125). [Physical sends](n1/research/overlap_adjoint_20261205/SelectedSector/PhysicalKeys/README.md) choose the receiver before the surrounding word. Missing receivers give a zero table. Already even reduced blocks factor over disjoint decorated components with the exact signs. For the displayed graph use the entire vertex type. The selected integral uses one field and the supplied roster budgets. The clean and staged Lean replays agreed on 1,673 names. Next reduce raw canonical comparison products and retain the original supports through deletion. Actual generator and history estimates remain open. No grade change.
+
+## 31 December 2026 UTC · #305 · Raw canonical comparison products
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17, C18 and Xu U1.U03–04. [Internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/CanonicalBlocks/REVIEW.md) by OpenAI Codex GPT-6 /root/single_mark_review, same family and operator.
+
+[Proof ad3619e47](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ad3619e47a2a65be16a1f903753bf93acde21757) on [8c3c70c54](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8c3c70c54bfeebd5562192053fef2f671eb1830b). [Canonical comparison reduction](n1/research/overlap_adjoint_20261205/SelectedSector/CanonicalBlocks/README.md) gives the all-mode ordered Wick identity at the physical transfer. Each oriented pair keeps its scalar 1/2. The inherited off-cap contact remains. Group intersecting raw factors before deletion so scalar branches keep every region and survivor blocks stay even. At retained letter price v the comparison bound is max(1,√(v²+1/2)) per raw letter. The strict half condition and the degree estimate are explicit. The selected integral retains the original family budgets as hypotheses. The clean and staged Lean checks agree on all 1,847 names. Next bind the connected occurrence sum with its exponential divisor to the decorated physical inputs. Complete generator and differentiated history estimates remain open. No grade change.
+
+## 31 December 2026 UTC · #305 · Connected ordered occurrences
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17, C18 and Xu U1.U03–04. [Internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/ConnectedGas/REVIEW.md) by OpenAI Codex GPT-6 /root/single_mark_review, same family and operator.
+
+[Proof c740994e3](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c740994e3ddf320ec4971e7b9bfc9f6bead8f7b5) on [ad3619e47](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ad3619e47a2a65be16a1f903753bf93acde21757). [ConnectedGas](n1/research/overlap_adjoint_20261205/SelectedSector/ConnectedGas/README.md) gives the signed coefficient of the inherited exterior exponential and its integral over one selected chart. Deletion and reinsertion preserve the factorial. The connected price with at least m+1 occurrences at a prescribed site is at most R′(V_b R′)^m for V_b R′ ≤ 1, with the given one-unit reserve and moment hypotheses. The disconnected integral uses a fixed-volume price. The clean and staged Lean checks agree on all 1,863 names. Next split the whole site tensor and group companion events by physical coordinates. Actual forced lists, differentiated estimates, logarithm and common generated history remain open. No grade change.
+
+## 31 December 2026 UTC · #305 · Simultaneous physical companion events
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17, C18 and Xu U1.U03–04. [Internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/Guarded/REVIEW.md) by OpenAI Codex GPT-6 /root/single_mark_review, same family and operator.
+
+[Proof 75d2816cb](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/75d2816cb2918862d06c1e5406e9ee3d7b23e958) on [c740994e3](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c740994e3ddf320ec4971e7b9bfc9f6bead8f7b5). [Guarded](n1/research/overlap_adjoint_20261205/SelectedSector/Guarded/README.md) retains the exact signed selected integral after the linear occurrence split. Nonzero representatives require simultaneous vector events on the original Gaussian law. Already selected edges incur no second charge. Under the stated two-unit cover, envelope and smallness hypotheses the connected tail keeps both the occurrence gain and exp(−μk) for k distinct fresh edges. Whole-tensor identification requires matched records and the protected-value and plateau inputs. Derivative support follows from local vanishing. The clean and staged Lean checks agree on all 2,000 names. Next bound the summed derivatives through six. The actual represented argument and seed sets, exceptional K list and all-depth closure remain open. No grade change.
+
+## 31 December 2026 UTC · #305 · Signed differentiation on one selected chart
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17, C18 and Xu U1.U03–04. [Internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/InteriorJets/REVIEW.md) by OpenAI Codex GPT-6 /root/single_mark_review, same family and operator.
+
+[Proof 8d5e71f2f](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8d5e71f2f284982974c59186943174ddbfc0e9bd) on [75d2816cb](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/75d2816cb2918862d06c1e5406e9ee3d7b23e958). [InteriorJets](n1/research/overlap_adjoint_20261205/SelectedSector/InteriorJets/README.md) proves the mixed directional recursion through the held integral and signed connected series, preserving the occurrence and distinct-event tails at the center. A center identity cannot determine a positive derivative. Series interchange needs one neighborhood across all words. The staged audit and independent clean kernel replay agreed on 429 modules, 4,854 constants and 1,876 named roots. Development failures exposed missing derivation imports and the scalar codomain requirement in the line argument. The extension supplier and moving law, exceptional lists and all-depth physical closure remain open. No grade request.
+
+## 31 December 2026 UTC · #305 · The signed integral with moving physical links
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and Xu U1.U03–04. OpenAI Codex GPT-6 /root/single_mark_review provided distinct internal same-family AI reviews under the same operator.
+
+[WickJets](n1/research/overlap_adjoint_20261205/SelectedSector/WickJets/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8d5e71f2f284982974c59186943174ddbfc0e9bd) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d6ffeec593bb61531e43199399bffcea4189aa23) · [review](n1/research/overlap_adjoint_20261205/SelectedSector/WickJets/REVIEW.md). Ordered Wick differentiation retains every pair, repeated slot, scalar and exterior sign. The empty-stage replay covered 483 modules, 5,280 constants and 2,070 roots.
+
+[KernelJets](n1/research/overlap_adjoint_20261205/SelectedSector/KernelJets/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d6ffeec593bb61531e43199399bffcea4189aa23) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c99d2b3b87e4fa912be715a5bad9eb21710cf64f) · [review](n1/research/overlap_adjoint_20261205/SelectedSector/KernelJets/REVIEW.md). Whitening gives the relative normalizer of the moving complex marginal. The extension retains the compulsory mean, the complete owner product and the multiplicity of both ratio endpoints. The empty-stage replay covered 547 modules, 5,638 constants and 2,270 roots.
+
+[HeldChart](n1/research/overlap_adjoint_20261205/SelectedSector/HeldChart/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c99d2b3b87e4fa912be715a5bad9eb21710cf64f) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ed593b2bc59ddc6f313e5fba45c6a25c25a5b812) · [review](n1/research/overlap_adjoint_20261205/SelectedSector/HeldChart/REVIEW.md). The original SU(2) link stays fixed on the protected chart. The Haar density quotient and observation domain give integrability and the first real directional derivative of the signed moving integral. Higher mixed bounds apply at the center on the fixed chart. The empty-stage replay covered 602 modules, 5,997 constants and 2,494 roots.
+
+All three staged replays agreed with the corresponding clean runs. Individual checks caught missing imports and a stale namespace. Entrywise equality and explicit types avoided elaboration timeouts. The actual row and marginal estimates, complete protected support, origin of the path and owner bounds, uniform absorption and all-depth induction still need construction. No grade request.
+
+## 31 December 2026 UTC · #305 · The selected physical windows
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and Xu U1.U03–04. OpenAI Codex GPT-6 /root/single_mark_review provided distinct internal same-family AI reviews under the same operator.
+
+[WindowJets](n1/research/overlap_adjoint_20261205/SelectedSector/WindowJets/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ed593b2bc59ddc6f313e5fba45c6a25c25a5b812) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9401e1ac2f33a6e455c1a1c3d541d977aa28c7a1) · [review](n1/research/overlap_adjoint_20261205/SelectedSector/WindowJets/REVIEW.md). For each selected column keep the full crossing rows. The negative transposed window inverse acts on the source before symmetrization. Symmetrize the covariance, restrict and scale before inversion. Under the row and chart hypotheses this gives the first moving derivative and the centered fixed-chart mixed bounds. Empty-stage replay covered 666 modules, 6,505 constants and 2,724 named roots.
+
+[PhysicalWindows](n1/research/overlap_adjoint_20261205/SelectedSector/PhysicalWindows/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9401e1ac2f33a6e455c1a1c3d541d977aa28c7a1) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a353c93a1763effdb43612c668f96c51f555aa75) · [review](n1/research/overlap_adjoint_20261205/SelectedSector/PhysicalWindows/REVIEW.md). The actual midpoint test gives exterior distance at least r/25. Signed axial reconstruction, curved entry errors and two incidence bounds give the completed Gram floor. Selection keeps the discarded scalar. Two Lean 4.32 dependency ports are checked against both original and compiled fingerprints. Empty-stage replay covered 702 modules, 6,834 constants and 2,898 named roots.
+
+Both staged checks agreed with the clean replays. The patch geometry, curved comparison, physical frozen and selected row estimates, nonconstant endpoint weights, owner and ratio bounds and common generated hierarchy still require proof at this stage. No grade request.
+
+## 31 December 2026 UTC · #305 · From the minimizing frame to the original selected affine arrays
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and Xu U1.U03–04. OpenAI Codex GPT-6 /root/single_mark_review provided distinct internal same-family AI reviews under the same operator.
+
+[PatchGap](n1/research/overlap_adjoint_20261205/SelectedSector/PatchGap/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a353c93a1763effdb43612c668f96c51f555aa75) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/41564930c83b29037116d22f0157da55a119a814) · [review](n1/research/overlap_adjoint_20261205/SelectedSector/PatchGap/REVIEW.md). Root subtraction gives the identity frame Jacobian. Paired compact minimizers give the weak branch. Projecting the right derivative of the normalized connector removes the radial term and bounds the signed curved rows. Staged and empty-stage checks agreed on 776 modules, 7,584 constants and 3,252 named roots.
+
+[AxialCopies](n1/research/overlap_adjoint_20261205/SelectedSector/AxialCopies/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/41564930c83b29037116d22f0157da55a119a814) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/0370e8b1743d656ae3a1bcebc45c4934091e6059) · [review](n1/research/overlap_adjoint_20261205/SelectedSector/AxialCopies/REVIEW.md). Centered carry and axial sliding give a weak gauge at live coordinates. The copied field and inactive walks yield the selected Gram floor under the admission and path hypotheses. The staged replay covered 825 modules, 8,053 constants and 3,462 roots.
+
+[FrozenLog](n1/research/overlap_adjoint_20261205/SelectedSector/FrozenLog/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/0370e8b1743d656ae3a1bcebc45c4934091e6059) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/75a387ee93116ac8fcc969cd269a7d297c0098d8) · [review](n1/research/overlap_adjoint_20261205/SelectedSector/FrozenLog/REVIEW.md). A fixed chord factor excludes the second sheet of the ambient logarithm. Converting the norm only before and after the ordered product gives the physical derivative cost t^(1−j). The staged replay covered 855 modules, 8,288 constants and 3,613 roots.
+
+[TreeSlice](n1/research/overlap_adjoint_20261205/SelectedSector/TreeSlice/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/75a387ee93116ac8fcc969cd269a7d297c0098d8) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/aeb6def96a0dccd3c5b7e9d38eb4383cfda696e7) · [review](n1/research/overlap_adjoint_20261205/SelectedSector/TreeSlice/REVIEW.md). Both endpoint tests and the connector loss enforce the protected policy. The original (10.6) estimate pays the crossing noise once. Sector support gives the (10.16) plateau and equality of the retained affine arrays as germs. The staged replay covered 892 modules, 8,499 constants and 3,744 roots.
+
+The same copied field is used throughout these local comparisons. They do not identify a raw tree gauge with a separately repaired one. Full row and column prices, the joint law, the corrected occupied reference, signed owner estimates and common scale induction remain necessary. No grade request.
+
+## 31 December 2026 UTC · #305 · Derivatives on the selected physical arrays
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and Xu U1.U03–04. OpenAI Codex GPT-6 /root/single_mark_review provided distinct internal same-family AI reviews under the same operator.
+
+[LocalRows](n1/research/overlap_adjoint_20261205/SelectedSector/LocalRows/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/aeb6def96a0dccd3c5b7e9d38eb4383cfda696e7) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/07fa23336124aad8bb1ba3c28a584aa3fb102bcb) · [review](n1/research/overlap_adjoint_20261205/SelectedSector/LocalRows/REVIEW.md). The local curvature, curvature derivative, predictor tangent and oriented bond term now have explicit fixed-order costs for nonconstant directions. One choice of gauge suffices for each retained bond. The smooth representative recovers the prescribed physical germ.
+
+[SourceWeights](n1/research/overlap_adjoint_20261205/SelectedSector/SourceWeights/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/07fa23336124aad8bb1ba3c28a584aa3fb102bcb) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f2a4f1a7d9ef6cdb9bb8241d2895971442f5baf9) · [review](n1/research/overlap_adjoint_20261205/SelectedSector/SourceWeights/REVIEW.md). The lifted signed path sum and both primed subtractions have the corresponding derivative bounds under the flat absolute path prices. Each truncation precedes the next factor. The selector and clamp tests include equality and use the actual channel separation as input. The complete affine array agrees on the retained germ under either sector trigger.
+
+Strict individual and joint reports and kernel replay agreed on 932 and 972 modules respectively. A separate extension replay rebuilt each local set against the verified parent. The empty-stage AxialCopies and FrozenLog builds have also matched the staged reports. No independent construction of the infinite kernel prices, summed (10.17), common-frame transfer or integrated owner induction is asserted. No grade change.
+
+## 1 January 2027 UTC · #305 · Selected Gram, shifted windows and the held source
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/ColumnWeights/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[ColumnWeights](n1/research/overlap_adjoint_20261205/SelectedSector/ColumnWeights/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c95420b74185eb278b1481d96bebcbe738f1b304) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7673d3aecd0ee7ed77bb185b3b7f8992bacb6cc8). Both projected Gram orientations and the frozen affine source now have the weighted sums of (10.17) at scalar coordinate level. The same principal restriction retains all crossing rows. The common representative agrees with the tagged true-log germ under either sector trigger.
+
+[WeightedWindows](n1/research/overlap_adjoint_20261205/SelectedSector/WeightedWindows/README.md) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/0b101c2efee52dc7511fb793489e25739d931f66). The centered resolvent recursion moves each derivative weight along the intervening edge. Positive orders gain the second shift denominator. The signed column defect, covariance, transposed mean and both residuals use the same periodic midpoint windows. Staged trust-zero replay covered 1,003 and 1,022 modules with 4,189 and 4,259 named reports.
+
+Scope is fixed left-coordinate derivatives, conditional on physical channel, geometry, chart, lifted path and scale inputs. The radius in this version can depend on the derivative estimate. Color blocks, ordered link derivatives, complete support costs, infinite kernel suppliers, common history and the integrated hierarchy remain separate. No grade change.
+
+## 1 January 2027 UTC · #305 · Physical color blocks at one order-independent radius
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/PhysicalBlocks/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[PhysicalBlocks](n1/research/overlap_adjoint_20261205/SelectedSector/PhysicalBlocks/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f2e1cd943f36c2012009b81cae6422c9089474c6) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/76dd2e73f53bc0a6496c085daaeb8537dfa04c44). Evaluating order and polynomial weight zero on the same germ removes the derivative prices from the window threshold. The Euclidean block operator norm follows by summing over initial colors. The true frozen logarithm and all crossing rows survive germ transfer and principal restriction. Staged trust-zero replay covered 1,036 modules, 9,411 constants and 4,303 named roots.
+
+This is a fixed-chart theorem conditional on the stated physical inputs and the radius test. Ordered successive derivatives, uniform path and history construction and the integrated regular and forced hierarchy remain separate. No grade change.
+
+## 1 January 2027 UTC · #305 · Successive ordered link derivatives
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/OrderedLinks/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[OrderedLinks](n1/research/overlap_adjoint_20261205/SelectedSector/OrderedLinks/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/28924cbb9e556d4a110ea99e78d7371cb89da1c0) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/4009c718e7e2fc4294f20fec67e05f37087ab3f2). The endpoint logarithmic pullback proves the ordered bounds through (10.23) without commuting repeated generators. Scalar path derivatives are proved to exist. A different list may trigger sector support. The order-independent radius still has to hold at the stipulated sector radius. The staged trust-zero replay covered 1,057 modules, 9,553 constants and 4,376 named roots. The separate clean replay through WeightedWindows matched all 4,259 reports.
+
+The flow uses t and a direction price W. A separate raw scale needs its comparison. Lifted path prices, admissible physical data, simultaneous history, the determinant expansion and the integrated RG hierarchy still require further work. No grade change.
+
+## 1 January 2027 UTC · #305 · Positive spectral logs and the ordered affine ratio
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/WindowLog/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[WindowLog](n1/research/overlap_adjoint_20261205/SelectedSector/WindowLog/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a5e626b0fbef7a7df6856d5b0948d9a4bc90e9c1) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/82f457287b060ea52415d9b390d6a04c093db405). The original covariance threshold controls both Neumann series in (10.24). The shift integral, three-color traces, ordered signs, affine-row centering and vanishing inactive contributions hold on the tagged law. Raw directions transfer with t₀ ≤ tW. Staged trust-zero replay covered 1,081 modules, 9,717 constants and 4,490 named roots.
+
+This is conditional on the same physical data and radius. The differentiated chain envelopes, normalized change of measure, all-history construction and integrated hierarchy remain separate. No grade change.
+
+## 1 January 2027 UTC · #305 · Active Gaussian substitution with the original denominator
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/ActiveLaw/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[ActiveLaw](n1/research/overlap_adjoint_20261205/SelectedSector/ActiveLaw/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/4bdff3a074a465441289e6523b64efb74c4bf636) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/69c24442b208a843c6c9137428a7fb40ec61fdfd). The selected affine factor now has the measure identity of (11.2), both positive finite normalizers and preservation of weighted integrability and normalized observables. The physical count gives the scalar extraction (11.4) for a positive origin density and positive flat reference. Staged trust-zero replay covered 1,098 modules, 9,820 constants and 4,558 named roots.
+
+The conditional theorem retains the original mask, windows and radius test. The Haar chart, reference positivity and tree independence, complete ratio supports, and the interacting blocked history remain open here. No grade change.
+
+## 1 January 2027 UTC · #305 · Native signed words and the joint fourth norm
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/RatioWords/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[RatioWords](n1/research/overlap_adjoint_20261205/SelectedSector/RatioWords/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/53bb5f5d9e1098072eed337fa1c51d03dd93f0f9) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e03437400023ec0b86d0d520db7cec704ef79f7a). Summing ordered full-color lists recovers the active exponent at the real coupling. For every finite injected label set the two endpoint sums, including coincident ends, give the diagonal budget and joint order-zero (10.27) under the principal real Gaussian. The §7.2 lower radius absorbs the full inverse comparison coupling. Strict verification gave 1,124 modules, 10,034 replayed constants, 4,643 named reports agreeing individually and jointly, and 47 skipped compiler-generated partial recursors.
+
+Independent internal scope acceptance only. Complete-support and derivative sums, unrestricted regrouping, the interacting hierarchy and U1 credit remain open. The next calculation binds the same ratios to the full generated component receiver.
+
+## 1 January 2027 UTC · #305 · Physical ratio substitution into generated components
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/GeneratedRatios/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[GeneratedRatios](n1/research/overlap_adjoint_20261205/SelectedSector/GeneratedRatios/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/702b3782637a3df336a5f9433f55a3fb6dbdff38) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5bdf20ca7c3e612dce8fd6c834c111c8be42fde4). Derived the finite component integral and integrability from primitive owner and Wick observations, path rows, reserves and score growth. The same precision and ratio factors supply the scaled complex and real statements. At the physical coupling the normalized absolute density gives the principal real Gaussian. Strict staged replay covered 1,141 modules, 10,165 constants and 4,682 named roots, with 47 skipped compiler-generated partial recursors.
+
+Internal scope acceptance. Strict owner suppression additionally requires positive owner coefficient. Primitive observations and numerical inputs remain external to the actual all-history source. No full (12.9) or U1 grade change. Next prove the coordinate pushforward and transport the component integral.
+
+## 1 January 2027 UTC · #305 · Projection and signed integration on the active Gaussian
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/GaussianProjection/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[GaussianProjection](n1/research/overlap_adjoint_20261205/SelectedSector/GaussianProjection/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a51b4791853d3ee39c04acb717b6b221ae0ed670) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e46e00e7377139385d4857ef2fba56abfda6ed2b). Every live projection has its inherited principal law. The finite generated estimate now controls the full signed integral after the complement is integrated out. Equality of absolute integrals is proved at the physical real coupling. The external owner and Wick history still need realization. Next sum the distinct-label expansions in the Gaussian integral.
+
+Staged trust-zero replay covered 1,158 modules, 10,210 constants and 4,722 named roots, with 47 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · The normalized affine integral as a convergent series of finite selections
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/MayerSeries/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[MayerSeries](n1/research/overlap_adjoint_20261205/SelectedSector/MayerSeries/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d9cd5839832abd0b43afb7dbeb679ab37b23035c) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/fdc0298019b31eb38622203b4c16f8eff275fc45). All distinct finite selections of the original linear and ordered quadratic labels now give the normalized affine integral. The series of absolute integrals converges for a common translated insertion of finite dual norm. The estimate permits arbitrary regrouping, with a tail in the number of selected factors. It retains the volume cost. Physical complete supports, derivative bounds and the interacting hierarchy remain open.
+
+Staged trust-zero replay covered 1,177 modules, 10,274 constants and 4,766 named roots, with 47 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Termwise integration of the generated ratio family
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/GeneratedSeries/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[GeneratedSeries](n1/research/overlap_adjoint_20261205/SelectedSector/GeneratedSeries/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/34d75c92405104c25749c9ec5b22a9c95564488f) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/29c76019123d51ed2389174d115ef0de128c9411). The actual generated owner and ordered Wick product now admits summation over the optional ratio labels on a fixed live injection. Both absolute and signed integrals are controlled, retaining the exact dimension multiplier at complex coupling. A prescribed-site support bound and realization of the common physical history remain open.
+
+Staged trust-zero replay covered 1,189 modules, 10,316 constants and 4,793 named roots, with 47 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · A prescribed site in the ordered ratio expansion
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/RatioSupport/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[RatioSupport](n1/research/overlap_adjoint_20261205/SelectedSector/RatioSupport/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5be11748fc20bfb0348d7af8943115b55046232e) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e8ec7dee83f8a2a825b97123174282147ca12742). The square-root prices now sum with the connected-cover weight at every prescribed site, with exponential decay independent of the period at fixed scalar data. The next task is to prove the actual dependence on these neighborhoods, including the physical windows, selected affine rows, hard tests and shared inputs.
+
+Staged trust-zero replay covered 1,210 modules, 10,430 constants and 4,856 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Locality of the selected Gram and its Gaussian ratios
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/LocalRatios/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[LocalRatios](n1/research/overlap_adjoint_20261205/SelectedSector/LocalRatios/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/75fc2d23c0fc1766d9f00a890b963ef2c24e75d3) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/55d0ab14ca43d6d4d8f9b0679fe7609d6bc4cea8). The covariance and Gram now have a proved finite range on the selected rows. Equality of all incident raw data in the fifteen-radius union determines the exact ratio and full endpoint covariance rows. The next step is to derive this agreement directly from the coarse and fine links and discrete decisions.
+
+Staged trust-zero replay covered 1,225 modules, 10,562 constants and 4,912 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Physical link locality for the original Gaussian ratios
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/PrimitiveRatios/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[PrimitiveRatios](n1/research/overlap_adjoint_20261205/SelectedSector/PrimitiveRatios/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2a0aa1bf4901c67ad67eb2e94a54e2dfe591bec5) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/4735d2c0aba347195ff1f318572cf021c515fa79). Both-end physical link agreement and seed and tree membership in the twenty-radius support recover the original coefficients and full endpoint covariance rows under the listed cutoffs. The order-zero site estimate holds on the same first slice. The next step is to sum connected selections with this support.
+
+Staged trust-zero replay covered 1,240 modules, 10,615 constants and 4,952 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Connected selections on the actual Gaussian ratio supports
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/RatioGas/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[RatioGas](n1/research/overlap_adjoint_20261205/SelectedSector/RatioGas/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5388a4c5ce97e3c7cd1d3c1a97f5fdf3f3028b6a) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5f81952afa31caa992f07209b0b3ee5379a97609). The selected ratio products and both generated integral estimates have summable anchored and connected tails with the original cover weight. The ratio contribution is uniform at fixed scalar data. The separate component cost remains explicit. The next step is disjoint factorization and cancellation against the original denominator.
+
+Staged trust-zero replay covered 1,258 modules, 10,719 constants and 5,014 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Separation and normalization of Gaussian ratio activities
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/IndependentRatios/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[IndependentRatios](n1/research/overlap_adjoint_20261205/SelectedSector/IndependentRatios/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a047fa04a829318b46456d87ea212e34d8f38941) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/0502f008b6c95edd132c8d27d33676616a117262). Disjoint supports now imply the actual Gaussian product rule at fixed external data. The original affine integral equals the quotient of the inserted and vacuum activity sums with their common scalar removed. The next step is to estimate the quotient uniformly by separating its attached part.
+
+Staged trust-zero replay covered 1,275 modules, 10,813 constants and 5,068 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Uniform local comparison after the original affine normalization
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/RootedRatios/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[RootedRatios](n1/research/overlap_adjoint_20261205/SelectedSector/RootedRatios/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f85c7327950a49758bacb94718471ede219ec09d) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2a373bb3edd9c65f11254f8ef48186841507725c). The original normalized affine square integral now has an exponentially small local error against its translated window Gaussian, with the actual fourth-norm dual cost. The restricted vacuum denominators are all nonzero. The next step is weighted differentiation of the ordered ratio labels.
+
+Staged trust-zero replay covered 1,293 modules, 10,910 constants and 5,131 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Ordered physical derivatives of the Gaussian ratio exponents
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/RatioDerivatives/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[RatioDerivatives](n1/research/overlap_adjoint_20261205/SelectedSector/RatioDerivatives/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d43d277b7a9c45fa1666252d7d6ac62cb10027ca) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5daafe97a573e0376feb035f980c6e814d1cd5d8). For the original complex ratio at fixed Gaussian coordinates the proof controls all raw orders at one common price. A weight transport bound at each residual step yields the connected-cover site sum for every fixed halo. Identification of changing-history dependencies and integrated differentiated products remains separate.
+
+Staged trust-zero replay covered 1,306 modules, 10,974 constants and 5,169 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Joint fourth norms of differentiated physical ratio factors
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/MayerDerivatives/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[MayerDerivatives](n1/research/overlap_adjoint_20261205/SelectedSector/MayerDerivatives/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ed11843631ea79fea1a18ee46b3927eb9bb9eed0) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8e29470786ab7ff25c66806baf4cc1f0868e6797). The two fixed-coordinate forms of (10.27) now hold for the same selected roster, with actual nested raw differentiability, continuous Gaussian arguments and the unchanged endpoint tilt. The proof keeps the spatial rates explicit and supplies a reserve for a fixed cost per occurrence.
+
+Staged trust-zero replay covered 1,319 modules, 11,024 constants and 5,205 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Integrated connected tails for ordered ratio derivatives
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/MayerRoots/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[MayerRoots](n1/research/overlap_adjoint_20261205/SelectedSector/MayerRoots/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6e006b4d72f3d4a8f06c5779c290ed429f832c8c) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7d6b951367a5f9f7254af003de49c86b7cdfb0a0). The integrated sum over connected selections meeting the raw derivative origin now has an exponential gain for each distinct label. Complex selection weights, almost-everywhere convergence and exchange with the integral are included under a common insertion bound. The Gaussian law stays fixed.
+
+Staged trust-zero replay covered 1,332 modules, 11,067 constants and 5,236 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · The moving principal marginal and its ordered density score
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/MovingWindows/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[MovingWindows](n1/research/overlap_adjoint_20261205/SelectedSector/MovingWindows/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/fb678455d53cc279be22249e510dcf5eade9c598) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/62dfe2a537cd1d4b18c8ea51ce681b7b07dfcc1f). The selected covariance, displacement and copies now supply the moving held chart. Its pointwise ordered score includes the Gaussian partition and its exact return includes all three colors per held link. Protected support identification, integrated factors and the full RG recursion remain open.
+
+Staged trust-zero replay covered 1,349 modules, 11,149 constants and 5,292 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · The physical moving Mayer product on one protected marginal
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/MovingRatios/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[MovingRatios](n1/research/overlap_adjoint_20261205/SelectedSector/MovingRatios/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/89171042eddd288843914fb7e4dd527a287097c3) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/cef91c0f63b07697c2059d12978648e5996b3cbe). The moving Mayer product and density quotient now share the actual principal marginal and a summable endpoint reserve. The common protected germ supplies pointwise and nearby bounds. Full component integration and all-stage inputs remain open.
+
+Staged trust-zero replay covered 1,360 modules, 11,198 constants and 5,324 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Ordered derivatives of the signed selected integral
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/MovingIntegral/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[MovingIntegral](n1/research/overlap_adjoint_20261205/SelectedSector/MovingIntegral/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ad22b60656143e488212640ee788898ab9890902) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2bf6e67b37daac8a87313735e3bd517bfa00207b). All raw ordered derivatives through the chosen order now pass through the signed fixed-chart integral of the physical density quotient and distinct moving Mayer factors. The aggregate bound covers priced smooth insertions and bounded hard decisions on the protected inputs. Event and physical coverage, the other factors and all-depth RG remain open.
+
+Staged trust-zero replay covered 1,369 modules, 11,243 constants and 5,353 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Signed observed marginal and uncut free integral
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/ObservedIntegral/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[ObservedIntegral](n1/research/overlap_adjoint_20261205/SelectedSector/ObservedIntegral/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a53d8b4cd683f6cd36da57b1db0d9eac8d76b49c) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/926b4da0418f6fd89d54cb5eab6c1d840340d8ce). The observed, physically scaled integral now has the actual ordered derivatives, their returned-jet formula and both aggregate estimates. A failed old event needs only a pointwise zero germ. The free all-space test requires no chart cut. For held links supply displacement protection on the entire array. The full source product, normalized RG and (12.9) remain open.
+
+Staged trust-zero replay covered 1,385 modules, 11,299 constants and 5,398 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Physical protectors for bounded products
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/ProtectedIntegral/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[ProtectedIntegral](n1/research/overlap_adjoint_20261205/SelectedSector/ProtectedIntegral/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/987ab7c73226ecca1382f16e40ede0a80d4bfec4) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/736ab57f595e4b6d4184933e6bee2aa9f6030c91). The physical direct and exponential hard products now enforce inner support on the full array. A cutoff multiplies the direct test or enters the exponent. Its velocity pays the inverse width at every positive derivative order. The fixed tests retain their full amplitudes, including zero. The declared reads, ceilings, joint bill, old tail test and chart scale are explicit. The remaining mixed product and all-stage suppliers stay open.
+
+Staged trust-zero replay covered 1,401 modules, 11,426 constants and 5,461 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Nonlinear principal and companion integrals
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/RareIntegral/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[RareIntegral](n1/research/overlap_adjoint_20261205/SelectedSector/RareIntegral/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/adea24020e0b0fc99e9f30a51d9ff9fa89d3fe07) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/99a93f6b4d4c5fd79c2f1dc5b131c4c8656eeb07). The protected exponential split now uses the current Z profiles throughout and reassembles before and after actual ordered differentiation. The sum of the principal and companion value prices is the original exponential price. A single exp(1) derivative reserve covers all choices. Failure of any new physical edge event forces a zero germ. Marked aggregate bounds pay once per distinct fresh edge. Physical E realization, full seed factors and RG remain open.
+
+Staged trust-zero replay covered 1,430 modules, 11,614 constants and 5,581 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Compulsory seed costs on the original tree slice
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/SeedBudget/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[SeedBudget](n1/research/overlap_adjoint_20261205/SelectedSector/SeedBudget/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bef93d28f90b71104e759601ffe97806e3992f0a) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c81d3d28d1ef603d7f72a3a25a34d5a5eb67badf). Typed rosters, physical endpoint counts, conditional tag normalization, chart and spectral prices, annular summation and the common delay give a conditional (11.5) estimate. The count retains coincident typed origins. Local (10.11), outer site prices and the literal physical registration remain inputs on nonzero support. Next use the same price at differentiated profiles and derive the outstanding energy estimates.
+
+Staged trust-zero replay covered 1,462 modules, 12,089 constants and 5,710 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Differentiated compulsory seed products
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/SeedJets/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[SeedJets](n1/research/overlap_adjoint_20261205/SelectedSector/SeedJets/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e93eb69c02f0c05f2b04b28a3f0a6d6536a72a06) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bb736a2f751ef6557f430d704f8d230c33f596b9). For the compulsory seed part of (12.8), derivatives through the fixed order cost one quadratic Gaussian factor per derivative and retain a quarter-rate seed exponential after delay. The proof handles profile zeros, obtains the normalized Haar bound, preserves the physical thresholds and pays the full label count. The next missing estimate is the annular energy from the true and affine physical rows, then the inner reserve and common signed integral. Physical registrations, moving input estimates and integrated (12.9) remain open.
+
+Staged trust-zero replay covered 1,502 modules, 12,407 constants and 5,834 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Physical annular energy after affine subtraction
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/SeedAnnulus/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[SeedAnnulus](n1/research/overlap_adjoint_20261205/SelectedSector/SeedAnnulus/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ddf7b23d9e643e74b825c5509fb2b4ca13259935) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d5edd60ba2ae808d8863ee14c8d2b7a800810dbd). The signed outer energy now follows from the local registered evaluator, weighted rows, selector metric, transport and scalar Taylor data. A flat constructor checks the two identities behind (10.13). The next missing estimate is Lemma 10.3 on the actual inner components, with affected and unaffected loss, shared output flags and the original very large threshold. Physical input construction and (12.9) remain open.
+
+Staged trust-zero replay covered 1,530 modules, 12,748 constants and 5,925 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Positive native reserve and sharing in (10.11)–(10.14)
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/SeedReserves/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[SeedReserves](n1/research/overlap_adjoint_20261205/SelectedSector/SeedReserves/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/4f67419e0223961df325a456be2721b306d52d08) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3219ef16be03c5a2c75fed0883c0bb42fce75870). Proved the fixed-constant delay at the original very large threshold and the positive reserve, including logarithmic selector assignment and the extra third-range flags. Payment of two shares per actual typed seed is conditional on physical inputs, geometry and the joint owner loss. The next calculation must sum the affected absolute rows with their true column prices and use the small-patch theorem elsewhere.
+
+Staged trust-zero replay covered 1,546 modules, 12,944 constants and 5,977 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Physical column costs and inner seed payment
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/SeedAffected/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[SeedAffected](n1/research/overlap_adjoint_20261205/SelectedSector/SeedAffected/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d8ce1e7958cc25619abbf012f04c53994ea4ef96) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3b855d3cf88c9c43df1acd78d4d85c0732cabc12). Derived the remaining joint loss estimate and applied it on the original inner mask. The next step is to prove typed witnesses and assignment closure from the intact sample, then join the inner and outer energy proofs. Physical uniformity and the analytic inputs remain open.
+
+Staged trust-zero replay covered 1,567 modules, 13,178 constants and 6,086 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Inner assignment and differentiated compulsory factors
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/SeedEnergy/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[SeedEnergy](n1/research/overlap_adjoint_20261205/SelectedSector/SeedEnergy/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/56122987cda418ad32cbf5e4c3ec4069dee80d09) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/63e1d7f3ca04966521207337080d7ac69288fdf0). Derived the typed assignments and comparison reuse, then supplied the two energy estimates on the same physical channel to the differentiated mandatory product. The next step is to transport this very product to the held-coordinate integral. Physical registrations, uniform bounds, local analytic data and regular/forced RG remain open.
+
+Staged trust-zero replay covered 1,578 modules, 13,408 constants and 6,124 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Signed compulsory product and mixed protection on the full Gaussian space
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/SeedIntegral/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[SeedIntegral](n1/research/overlap_adjoint_20261205/SelectedSector/SeedIntegral/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/441567a4ce48e1a3648231871141c5e0c5507d83) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a1d7fe75e29250d68f944ba7b2976d60dba49b83). The seed gain, signed Gaussian integral, marked event fibers and reassembly of the original derivatives now hold together, including the indicated omissions of redundant protectors. Next integrate the fixed frozen-link and tag variables. The physical inputs and full interacting hierarchy remain open.
+
+Staged trust-zero replay covered 1,597 modules, 13,515 constants and 6,163 named roots, with 48 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Outer Haar and predictor averages at a fixed internal tree
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/FrozenIntegral/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[FrozenIntegral](n1/research/overlap_adjoint_20261205/SelectedSector/FrozenIntegral/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dd03c8761d09d5d7de77c6cd8a3b7419ecfbc015) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d4d02951781b7e88cd250c3d749aae23f76451ad). The fixed-tree Haar and predictor averages now retain the signed and marked derivative estimates. The interval bounds and joint value measurability are hypotheses. The independent internal tree law and the uniform dimension and support costs remain to be integrated.
+
+Staged trust-zero replay covered 1,614 modules, 13,600 constants and 6,222 named roots, with 50 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · One component with distinct tails and a uniform cover allowance
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/ComponentBound/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[ComponentBound](n1/research/overlap_adjoint_20261205/SelectedSector/ComponentBound/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/0799555f77e1c21626c0978381200282c1bddac6) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6c0cc71442d5636bcf50e7acee07dd853bcdcd60). The signed one-word coefficient now has separate old and fresh three-colour rates, a disk allowance on the full list of supplied cover sizes and an explicit polynomial payment. The stage delay is uniform in period and roster. Tree paths, the dependent Haar slices, physical translated prices and the generated regular and forced histories still require proof. No score change.
+
+Staged trust-zero replay covered 1,633 modules, 13,685 constants and 6,267 named roots, with 50 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · Centered internal trees and the original Haar slice
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/TreePaths/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[TreePaths](n1/research/overlap_adjoint_20261205/SelectedSector/TreePaths/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/81b3c918e20e71a3510cd76832be31f58772a7c1) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e0801d16e63d0339ddecba31099ee78fc9e92e4d). Constructed the signed axial routes, identified one eliminated link per nonroot and proved the exact product Haar law on the gauge slice, including pushforwards and integral identities for measurable root-invariant readings. Next apply this to the original weighted words and then vary the tree and retained rosters. No grade change.
+
+Staged trust-zero replay covered 1,652 modules, 13,802 constants and 6,349 named roots, with 50 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · The original signed Majorana law on a centered tree
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/WeightedTree/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[WeightedTree](n1/research/overlap_adjoint_20261205/SelectedSector/WeightedTree/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d39e8e845dfb782c678f3b26582f2f0e3f32d97e) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d838e4813e76f32ff455534774f56e67df1997ac). Proved the fixed-tree product-Haar formula with the full original U01 weighting, arbitrary restored and rotated source rows and the unchanged vacuum. Measurable covariant rows eliminate the tree array. Next discharge absolute integrability for bounded measurable rows.
+
+Staged trust-zero replay covered 1,681 modules, 14,040 constants and 6,430 named roots, with 50 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 1 January 2027 UTC · #305 · The interacting vacuum law and bounded Borel sources on a tree
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/BareBound/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[BareBound](n1/research/overlap_adjoint_20261205/SelectedSector/BareBound/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/257760914e9a5d25f0ddfcf4a17991a9b6ed7c0e) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c54e7ddff4be778793f27197db0063d3041df297). Bound the actual Majorana matrix on all link arrays and integrated bounded marked requests in both orders. The strictly positive U02 partition and normalized retained marginal give the full interacting vacuum split. The factorial price is volume dependent. Next attach the original conditional frame and bond law and normalized gauge noise.
+
+Staged trust-zero replay covered 1,732 modules, 14,736 constants and 6,809 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Global frame growth and measurable original predictor tags
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/NativeTags/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[NativeTags](n1/research/overlap_adjoint_20261205/SelectedSector/NativeTags/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/75a8ba4307c1e26dda7de57dbbca22bdb892ee7c) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a1b083359315a86548ce5be002c01087adbc25fa). Proved a global growth estimate with explicit coefficient, rooted uniqueness and stability. Applied it to Borel dependence of the shared raw predictor and likelihoods under finite path and numerical conditions. Next integrate the Wilson noise and those same tags with the finite source law.
+
+Staged trust-zero replay covered 1,776 modules, 15,153 constants and 6,932 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Normalized shared-tag Wilson kernels through finite depth
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/BlockNoise/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[BlockNoise](n1/research/overlap_adjoint_20261205/SelectedSector/BlockNoise/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/434ab7d7a99cbb9503ca4487ae47f5e067eee4fc) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/037d78dccf19244884c42dda24304d77348cbffd). Integrated the normalized noise and full shared physical tag mixture for finite chains satisfying the path and eligibility conditions. Proved exact preservation of all bounded Borel U01 requests and the U02 vacuum with L¹ contraction independent of depth. Next instantiate the centered lifted geometry and remove the axial availability premise.
+
+Staged trust-zero replay covered 1,794 modules, 15,245 constants and 6,996 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Centered T0 geometry, gauge covariance and tree integration
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/LiteralPatch/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[LiteralPatch](n1/research/overlap_adjoint_20261205/SelectedSector/LiteralPatch/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a91472441659634060443f6a78ac6cefd9d71fec) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ed8712e88b068f99b5642ca9b203856123247232). Proved covariance and fixed-output tree reduction with the numerical centered patch, assuming availability of eligible labels. Next derive that availability by an axial estimate on the lifted lattice.
+
+Staged trust-zero replay covered 1,827 modules, 15,791 constants and 7,107 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Axial comparison on the lifted T0 box and unconditional availability of fallback labels
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/AxialSupply/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[AxialSupply](n1/research/overlap_adjoint_20261205/SelectedSector/AxialSupply/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/80c51d07dc3dee97bc37a82f97f84aa47524dc79) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8975fa3cabcca00ad9021fde2fefb654b639336b). Derived the side-times-curvature estimate for the identity order and removed the existence premise from the numerical T0 transition and tree formulas. Next control minimizing frames and connector chords in a common gauge.
+
+Staged trust-zero replay covered 1,844 modules, 15,924 constants and 7,175 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Minimizing frames and the raw predictor comparison
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/FrameComparison/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[FrameComparison](n1/research/overlap_adjoint_20261205/SelectedSector/FrameComparison/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1de00b5a00b1468a8e4d0a4994e25df11a3d1f45) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d6155d488bc797e97047c883436a99de85e4b568). Proved the minimizing-frame estimate with constant four and the raw output estimate with coefficient one on noise and two divided by the threshold on connector averages. Next sum over ordered paths and build the common lifted comparison box.
+
+Staged trust-zero replay covered 1,856 modules, 15,994 constants and 7,222 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Ordered path prices and both lifted frame comparisons
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/PatchPaths/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[PatchPaths](n1/research/overlap_adjoint_20261205/SelectedSector/PatchPaths/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dc6975de2a6f14eb370a0ff0d9a9bdbc40809fe7) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9e6f6d7991e48f2fdb3bd73ea0834eaf54f346f9). Counted ordered paths and controlled both physical frame branches against a lifted gauge on each patch. Next assemble one common larger box and sum the genuine straight connectors with the original convolution weights.
+
+Staged trust-zero replay covered 1,870 modules, 16,128 constants and 7,259 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · The lifted four-corner comparison and (10.5) for the physical predictor
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/JointBox/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[JointBox](n1/research/overlap_adjoint_20261205/SelectedSector/JointBox/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9140987d9580827be6ba991200025054e8427a85) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7faa52f86c9a5a18eee529efac8424867eba9c36). Proved the common lifted comparison and both (10.5) inequalities with explicit coefficients. Next control periodic multiplicities and carry these estimates to the physical seed-energy rows.
+
+Staged trust-zero replay covered 1,889 modules, 16,460 constants and 7,329 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Physical incidence and volume-independent regional square estimates for (10.5)
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/PhysicalComparison/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[PhysicalComparison](n1/research/overlap_adjoint_20261205/SelectedSector/PhysicalComparison/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/19136339480bea8a69e710ec997bc10138ead248) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/83dd3775d5ede3bf9f80078badd3e6de11fbae09). Counted the physical lift and noise multiplicities, built the comparison rows for odd L and proved regional square estimates uniform in side and volume. Next integrate on the same tagged Wilson kernel and derive the literal tree-link estimate.
+
+Staged trust-zero replay covered 1,913 modules, 16,836 constants and 7,412 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Wilson partition ratios and integrated regional tails on the actual T0 transition
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/WilsonMoment/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[WilsonMoment](n1/research/overlap_adjoint_20261205/SelectedSector/WilsonMoment/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e6b6fcfad71505e64b5b72f5e653d7ba142167a8) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/346fdee7b60b1afe78ad620637db5c2b05573693). Integrated the physical Wilson fluctuation and T0 mixture on the chosen region, with a coupling-uniform ratio and the conditional exponential tail. Carry the regional estimate through the same microscopic signed and vacuum laws.
+
+Staged trust-zero replay covered 1,933 modules, 17,021 constants and 7,495 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Regional energy and excess under physical block compositions
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/RegionalLaw/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[RegionalLaw](n1/research/overlap_adjoint_20261205/SelectedSector/RegionalLaw/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7f8b8683f29b88ee281e2a24e2a93af36538d9d9) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bafbd78b708b3de86cc4c41e1a258cead3dad6b6). Proved the normalized regional vacuum and absolute ordered-source bounds on a common finite T0 run. Charging only the excess removes the incoming exponential moment. A uniform rate and absolute source ratio are open. Next close the tree comparison for the literal geometry and both predictor choices.
+
+Staged trust-zero replay covered 1,944 modules, 17,115 constants and 7,522 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · The literal tree comparison and the single crossing noise in (10.6)
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/LiteralTree/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[LiteralTree](n1/research/overlap_adjoint_20261205/SelectedSector/LiteralTree/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/227ef4a9a10f92d58e51747173a553573acd8912) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b555b2cbb394d760cf475926f9c68f2da95cac7a). Proved the pointwise tree estimate (10.6) for the literal predictor, its joint law and supported partial likelihood products. Integration of tree-link and plaquette errors against the same Wilson samples is next.
+
+Staged trust-zero replay covered 1,962 modules, 17,685 constants and 7,568 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Shared Wilson tails for link and plaquette excesses
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/TreeTail/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[TreeTail](n1/research/overlap_adjoint_20261205/SelectedSector/TreeTail/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/362ddd820f31d4c5fdf20fbc5b54014d205478fa) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/97b1becf3c59f3bdc6819301d627c78e7a1adcae). Integrated the simultaneous positive excesses on the actual T0 transition using the union of stored keys once. The input curvature costs remain. Next control the maximum accumulated excess over all observed scales on the original normalized vacuum and ordered sources.
+
+Staged trust-zero replay covered 1,974 modules, 17,814 constants and 7,605 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Running maxima under literal blocking and the massless finite law
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/PathMaximum/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[PathMaximum](n1/research/overlap_adjoint_20261205/SelectedSector/PathMaximum/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f00ff867247caf7cb50899f33072050ecc163d23) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9b66cfed3ed60b692d54fa07f84c52d8666a828b). Bounded the largest centered gain over every nonempty finite path constructed from literal transitions. The massless vacuum pays exp(−t) without a factor counting scales. The ordered source estimate still pays its absolute ratio. Next control this ratio on the original physical rows.
+
+Staged trust-zero replay covered 1,988 modules, 17,977 constants and 7,641 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Sharp all-rank bounds for ordered Majorana sources
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/OrderedBound/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[OrderedBound](n1/research/overlap_adjoint_20261205/SelectedSector/OrderedBound/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a63f55510447ff1680ea080a623ef380a7b5206f) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1e478dd6836160016d36cced27733391ec4ee901). Bounded every rank of the original ordered word by the product of Euclidean row norms for contractive matrices. Coordinate equality proves sharpness. The integrated massless bound still includes the gauge integral over the partition. Next compare the word with the physical Pfaffian on the same gauge field.
+
+Staged trust-zero replay covered 1,996 modules, 18,110 constants and 7,713 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Same-field Pfaffian comparison and massless equation words
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/RelativeWord/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[RelativeWord](n1/research/overlap_adjoint_20261205/SelectedSector/RelativeWord/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8c81191f6d8799c3823c5e9f021c31059ba739bb) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e78d55d9f550bbabf9f462c1b81bf7603b1e9b14). Proved the exact reference orientation and compared all massless ordered words to a massive Pfaffian. Pure equation words admit a normalized bound including all massless zeros. The unrestricted positions still pay inverse mass factors and the partition quotient. Next cancel the leading quadratic defect by comparing at two masses.
+
+Staged trust-zero replay covered 2,004 modules, 18,338 constants and 7,770 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Two-mass comparison for all ordered massless words
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/MassPair/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[MassPair](n1/research/overlap_adjoint_20261205/SelectedSector/MassPair/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8935dd8667d4b9e075a81025c8e404ed63491529) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/35f1a4acf0510f59232519706efe26caeb032e48). Proved exact fourth-order cancellation on the original massless law using two auxiliary masses. The path estimate for every ordered word uses a truncated fourth-order trace integral. Its normalized size and uniform physical source control remain open. Next increase the trace exponent and quantify the cost on source rows.
+
+Staged trust-zero replay covered 2,013 modules, 18,802 constants and 7,854 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Geometric convergence of the corrected finite Pfaffian
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/PowerTrace/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[PowerTrace](n1/research/overlap_adjoint_20261205/SelectedSector/PowerTrace/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/0d89160698283c042b5a73aaf6b23b48f096d79e) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/97b3e87932479e42c95450eb71cc365008229d9a). Proved geometric decay of the absolute vacuum error and arbitrary powers of the original Gram defect on the same field. The normalized source estimates retain the original denominator and a growing factor per unrestricted row. Next optimize by the number of unrestricted positions before gauge integration.
+
+Staged trust-zero replay covered 2,022 modules, 19,315 constants and 7,946 named roots, with 53 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Optimal singular-value bound for massless mixed words
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/ModeProduct/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[ModeProduct](n1/research/overlap_adjoint_20261205/SelectedSector/ModeProduct/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9b354eb7a0a3dede3d5b2c514dbca563090e66fa) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/33ae35f8eca64f8653c8d3eff3bebd2da18adc5d). Proved the exact optimized spectral bound, its zero-mode criterion and the original normalized path estimate. Next compare the optimized product to a finite number of coefficients of the actual denominator polynomial.
+
+Staged trust-zero replay covered 2,029 modules, 19,552 constants and 8,034 named roots, with 53 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Nonnegative coefficients of the actual mass polynomial
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/MassPolynomial/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[MassPolynomial](n1/research/overlap_adjoint_20261205/SelectedSector/MassPolynomial/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/67a4e98deb14a9d7a5aea7efb558a26dccda4eb2) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f63ae3bdc5f2a0ef81018ce4efd10f17f0c824c6). Proved positivity and measurability of all mass coefficients and a degree 2k reduction for k unrestricted slots. Next reduce the required degree by balancing divisors of the fourth power.
+
+Staged trust-zero replay covered 2,035 modules, 19,730 constants and 8,105 named roots, with 53 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Fewer mass coefficients for physical gluino words
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/BalancedMass/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[BalancedMass](n1/research/overlap_adjoint_20261205/SelectedSector/BalancedMass/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d1d4494c64e10b6bae95d992ffcef178a1b4153c) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/88104f933513a5631974de790a5c426a937166a9). Reduced the largest necessary mass power in the finite bound from 2k to ⌊(k+3)/2⌋ and restored the physical powers of spacing. Next localize the comparison to at most k small modes and test the volume dependence of the global coefficient bound.
+
+Staged trust-zero replay covered 2,039 modules, 19,850 constants and 8,132 named roots, with 53 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · A spectral criterion for the massless comparison
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/CappedModes/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[CappedModes](n1/research/overlap_adjoint_20261205/SelectedSector/CappedModes/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ef76629d72ee2c83eb057967857f12945f8ef054) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/410e7500bc85fc5df2f0ebc698f6d173d0ceddc0). The original massless requests through k unrestricted positions admit a common density with at most k replacements. Its uniformity is equivalent to a positive lower quantile for the smallest singular value under the capped weight. The quantile remains open. Next test whether the coefficient ceiling can supply it.
+
+Staged trust-zero replay covered 2,044 modules, 20,074 constants and 8,180 named roots, with 54 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · The second mass coefficient grows with the number of sites
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/WilsonDeficit/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[WilsonDeficit](n1/research/overlap_adjoint_20261205/SelectedSector/WilsonDeficit/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/240bd4663c193dfad2fe652a355b3d59fd2ff983) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f95c91d8f0f558fc0f12b2e7cf8104e71740c7be). The U01 Wilson trace forces Z₂/Z₀ ≥ 3n⁴/97. The normalized balanced partial sum at m = a grows at least quadratically in n at fixed physical side. Next check comparison masses that vary with the cutoff.
+
+Staged trust-zero replay covered 2,048 modules, 20,210 constants and 8,210 named roots, with 54 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · No comparison mass keeps the balanced multiplier bounded
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/MassGrowth/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[MassGrowth](n1/research/overlap_adjoint_20261205/SelectedSector/MassGrowth/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bb759d501562abe7526e5bffca1866691c856c87) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/def2faa6103710ee96cb60e5bfd1d9d1c030089d). The integrated coefficient recurrence rules out every comparison mass for a uniform balanced-series multiplier at positive unrestricted degree and fixed physical side. Next use the exact massless sign symmetries and local spectral projections before taking absolute values.
+
+Staged trust-zero replay covered 2,052 modules, 20,351 constants and 8,242 named roots, with 54 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Absolute variation of massless spectral assignments
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/PairedCells/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[PairedCells](n1/research/overlap_adjoint_20261205/SelectedSector/PairedCells/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/82488ef323513408d51a51bb5ce52c148cb33a22) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/2e35459f9601445d2a38240c2571be4947777bd2). Separate reflections of Gram cells give the paired support of the original massless word. The total absolute sum over ordered assignments costs a pairing count independently of the number of cells. Next integrate at zero sea mass and resolve all heights measurably.
+
+Staged trust-zero replay covered 2,056 modules, 20,466 constants and 8,285 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Borel variation of ordered spectral assignments
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/CellMeasure/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[CellMeasure](n1/research/overlap_adjoint_20261205/SelectedSector/CellMeasure/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/4469badfefaa8bf96a81f084bde11e5607505596) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8b93fdbc3b3999392fa93cd5cf2b6fc2ac556269). Integrate the spectral expansion on the original link law, including degenerate and zero modes. The bound has no factor counting the Borel cells. Uniform normalized control remains open.
+
+Staged trust-zero replay covered 2,059 modules, 20,570 constants and 8,318 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · High gluino and low equation windows at zero mass
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/SpectralWindows/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[SpectralWindows](n1/research/overlap_adjoint_20261205/SelectedSector/SpectralWindows/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1e843d3fef15de55d086d32f094bdffc782ed66e) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3cfeec3d713ae839708026aee96f2ac115bc899b). On the original massless law a shrinking low equation position forces both the cutoff source and its normalized assignment variation to zero under the displayed bounds for the other rows. An unrestricted low gluino is still outside this estimate.
+
+Staged trust-zero replay covered 2,063 modules, 20,700 constants and 8,346 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · The largest variation over spectral partitions
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/SharpVariation/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[SharpVariation](n1/research/overlap_adjoint_20261205/SelectedSector/SharpVariation/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/df6be7737cba2e3960c87b2fcff663ad446f8cfb) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7d9e66d2d173a1c37b5e33447a6bf3e4e07b22e7). The ordered variation attains its maximum at each field as soon as a Borel partition separates its finite spectrum. One countable family gives the exact integrated supremum. The maximum satisfies the shrinking low equation estimate.
+
+Staged trust-zero replay covered 2,066 modules, 20,787 constants and 8,377 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Ordered tests of the actual singular values
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/HeightLabels/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[HeightLabels](n1/research/overlap_adjoint_20261205/SelectedSector/HeightLabels/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c2aaf7b6f1ff03872dfbf570328f2fab8a361618) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6abccfa0b6663be9454ea504ba68f7d64cbeed71). The labels now carry the exact singular heights in source order. Tests can depend jointly on the gauge field and full ordered tuple, with integrable domination as stated. No regularity of a chosen eigenbasis is assumed.
+
+Staged trust-zero replay covered 2,069 modules, 20,910 constants and 8,417 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Joint height bounds on the original massless law
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/HeightBalance/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[HeightBalance](n1/research/overlap_adjoint_20261205/SelectedSector/HeightBalance/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9fe067395dbb224d10f05f0e051c78f4e9145c58) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/572d606b74c6a92821dd6284c4f3183869fc2689). The product inequality trades among the actual singular heights in source order. The selected variation has a uniform normalized estimate at exactly zero mass, including the equality boundary. Its complement still requires estimates.
+
+Staged trust-zero replay covered 2,073 modules, 21,124 constants and 8,453 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Exact Pfaffian order and kernel saturation
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/KernelOrder/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[KernelOrder](n1/research/overlap_adjoint_20261205/SelectedSector/KernelOrder/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a949dfc47058a9e6431aef9136b94ad90c38c6ea) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6e7d403d1a1bedf57bb6540e37b758051dfa1224). The order at zero of the oriented mass polynomial is half the Gram nullity. Its first surviving coefficient is the product of the nonzero Gram fourth roots. Every nonzero sharp assignment uses precisely the full nullity in gluino positions at height zero. The fixed-nullity coefficient integrals are Borel and finite. Uniform control remains open.
+
+Staged trust-zero replay covered 2,076 modules, 21,264 constants and 8,495 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Sharp source bounds at fixed kernel dimension
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/ReducedHeights/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[ReducedHeights](n1/research/overlap_adjoint_20261205/SelectedSector/ReducedHeights/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e84fee1e5dc86799707e00f7246d6b2462047c3b) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/abacd5603606ef5e4cd0c97f51cba730b14fe6df). The physical joint height estimate now keeps only the first surviving mass coefficient on each fixed-nullity set. At nullity $2j$ it pays $a^j$ and stops at half the number of gluino rows. The Borel split includes zero and respects the original denominator. Uniform control of the remaining terms is open.
+
+Staged trust-zero replay covered 2,079 modules, 21,451 constants and 8,528 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Pairing in the ordered Gram basis
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/SkewPairs/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[SkewPairs](n1/research/overlap_adjoint_20261205/SelectedSector/SkewPairs/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/93f14057533e00d06dc1f8d519e109911c885e02) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6ace8de9204f205efccd935fbcfd186bb8493609). Unitary congruence pairs the complex skew form in the ordered Gram basis without mixing distinct heights. The odd skew complement argument includes zero and ties. This supplies the pointwise normal form for the original ordered source problem.
+
+Staged trust-zero replay covered 2,082 modules, 21,538 constants and 8,564 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Exact even-degree maximum of the ordered word
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/MaximumWord/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[MaximumWord](n1/research/overlap_adjoint_20261205/SelectedSector/MaximumWord/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5cb9fec2dea12aa7feb3f4ecf9defd9a0c032062) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f37d0aec387e053edebd1b40c5ffa3defddd7395). The comparison product is the maximum absolute value of the ordered massless word on unit row balls in each even degree through the full slot count. Maximizing rows can occupy the lowest ordered heights, including ties and zero. The result is pointwise.
+
+Staged trust-zero replay covered 2,085 modules, 21,660 constants and 8,601 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Measurable maximizers for the original U1 source functional
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/MeasurableMaximum/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[MeasurableMaximum](n1/research/overlap_adjoint_20261205/SelectedSector/MeasurableMaximum/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e2c66710534c07af9065b668263eb58d5fa79941) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ac4b8ed7ced59e7a215e34ed4068fd9ca0bec85a). One bounded Borel family attains both the original normalized source integral in modulus and the integral of its absolute value on every link event. The exact coefficient is the physical spacing power times the integrated optimal product divided by the original massless denominator. Maximizing tests may depend on the entire configuration.
+
+Staged trust-zero replay covered 2,090 modules, 21,881 constants and 8,648 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Sharp massless source maxima under nested spectral cutoffs
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/NestedWindows/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[NestedWindows](n1/research/overlap_adjoint_20261205/SelectedSector/NestedWindows/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3c1ae1bf9f407e7c705c50dc5920f75571324c7f) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1b2fbb0ceebbb8f35d7e33d2c17d2448592d747a). Identify which of these sharp projected bounds survive the two physical opposite Weyl constraints, including at a singular overlap. Keep the original ordered cofactor.
+
+Staged trust-zero replay covered 2,093 modules, 22,132 constants and 8,685 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · The ordered cofactor on the opposite Weyl spaces
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/TwoCofactor/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[TwoCofactor](n1/research/overlap_adjoint_20261205/SelectedSector/TwoCofactor/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7593f6bac46cb5ca8a732679be283416ef90b1aa) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dca635b05228d27d0297dc134551059960aeb7df). Determine sharp smeared opposite-Weyl bounds for the original vacuum law, including the sum of absolute values over independent source heights.
+
+Staged trust-zero replay covered 2,096 modules, 22,461 constants and 8,739 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · The exact two-source maximum for opposite Weyl chiralities
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/WeylMaximum/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[WeylMaximum](n1/research/overlap_adjoint_20261205/SelectedSector/WeylMaximum/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/700dd806223ab88f653ac176810a0cad0d862f81) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9ee4564f0158c8a464a582ba3572d617bb1d93a2). Relate decay for these link-dependent tests to the lower tail of the least singular value under the original vacuum law. Distinguish uniformity in the tests from convergence for any given fixed source.
+
+Staged trust-zero replay covered 2,100 modules, 22,973 constants and 8,796 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Vacuum probabilities and the opposite-Weyl low tail
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/WeylTail/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[WeylTail](n1/research/overlap_adjoint_20261205/SelectedSector/WeylTail/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9162f78b71ccdc4c30f03548eb4293c6d4680735) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/edd963c0577e758fc52b1957be062f0923f856a9). Compare the entire even-degree family of physical test bounds with a single normalized capped measure and isolate the residual probability input.
+
+Staged trust-zero replay covered 2,103 modules, 23,185 constants and 8,844 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · A necessary and sufficient capped-law criterion for physical mixed words
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/EvenEnvelope/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[EvenEnvelope](n1/research/overlap_adjoint_20261205/SelectedSector/EvenEnvelope/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9aff7975070f10b9a22a3c6ad529d2e72c058025) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/912aac58c3e51939b94158bb2049a2140a53814d). Connect small singular values to the original signed law at equal Weyl chirality, retaining the contact and all possible zero modes. Use the repository's actual index divisibility result.
+
+Staged trust-zero replay covered 2,105 modules, 23,310 constants and 8,878 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Fourfold kernel multiplicity, two-source contact and mass reflection
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/AdjointIndex/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[AdjointIndex](n1/research/overlap_adjoint_20261205/SelectedSector/AdjointIndex/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/99a3a3677928e837896405d5678cb4d611d40bc1) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/77b3ef48bef6a121df7882524d76446ef9b1a890). Group 6's #2815 theorem and the chiral kernel parity give fourfold zero multiplicity. All singular contributions with fewer than four unrestricted rows vanish. The two-source cofactor retains the charge contact with positive sign, and the oriented Pfaffian is even in the mass. The positive-height estimates on the interacting trajectory remain open.
+
+Staged trust-zero replay covered 2,248 modules, 25,177 constants and 9,635 named roots, with 65 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Fourfold Gram multiplicity and the shrinking two-row window
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/SpectralFour/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[SpectralFour](n1/research/overlap_adjoint_20261205/SelectedSector/SpectralFour/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a635a057ab7ca473d05e65afc50c2e9e9cc02751) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/65d54d03dd5f501d9e9725fa3e6eb4c86aa6a9ac). Every supported Gram spectral subspace has rank divisible by four. The lowest quartet gives an exact comparison between the two- and four-row windows in U08–09. For opposite Weyl rows a uniform normalized unprojected four-row bound would imply decay of the absolute tail when threshold divided by spacing tends to zero. The uniform four-row bound remains open.
+
+Staged trust-zero replay covered 2,251 modules, 25,346 constants and 9,659 named roots, with 65 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · The four-mode contribution to a separated chiral pair
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/ChiralQuartet/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[ChiralQuartet](n1/research/overlap_adjoint_20261205/SelectedSector/ChiralQuartet/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/411bae0b95fd83398cdd0e8a533461e1d4c5a246) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/188fc800130fe2412ab04dca3167c7527f71d6a3). In U13 and U17 the centered ordered plus bilinears at distinct site-color labels have a nonnegative gauge-weighted coefficient given by the nullity-four Pfaffian weight times a two-spin Gram minor. The repeated-label term is negative. The proof does not assume invertibility. The normalization of the physical field and survival at positive separation through the two limits remain open.
+
+Staged trust-zero replay covered 2,255 modules, 25,814 constants and 9,717 named roots, with 65 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · The plus-four index and separated chiral pairs
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap D01.2 and U1.U13, U1.U17. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/PlusQuartet/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[PlusQuartet](n1/research/overlap_adjoint_20261205/SelectedSector/PlusQuartet/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1ef01346fb38ed22324569839670e5f864face8c) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c989bb0854fa2650550de37f3de995a9485fb1f9). The positive chiral pair off the diagonal detects exactly the nullity-four, index-plus-four layer on positive gauge support. Its ordered sum is twice the restricted quadratic coefficient. Independent diagonal samples separated by twice a distance cost at most five times the ordered chiral weight beyond that distance. A lower bound inside fixed physical windows through both limits and the magnetic comparison remain open.
+
+Staged trust-zero replay covered 2,259 modules, 26,098 constants and 9,771 named roots, with 65 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · The centered plus field on the massless A regulator
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap D01.2 and U1.U13, U1.U17. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/ChiralSmear/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[ChiralSmear](n1/research/overlap_adjoint_20261205/SelectedSector/ChiralSmear/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/51ca705b90d8e7a432aab0b522d892d197baa7bb) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/02665de3ba7179422d2d7551591d0501a4294e5f). The massless A specialization of the centered plus field gives a nonnegative separated pair with the original vacuum denominator and the exact factor $(a Z)^2$. The equal-label term before division is minus the vacuum. The two statement blobs and specializations were checked with the source comparison script. The common calibration and the fixed-window uniform bound at physical cutoffs remain open.
+
+Staged trust-zero replay covered 2,263 modules, 26,337 constants and 9,832 named roots, with 65 skipped compiler-generated partial recursors. No U1 grade change.

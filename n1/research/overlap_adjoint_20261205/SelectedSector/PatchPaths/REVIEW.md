@@ -1,0 +1,13 @@
+# Scope review for PatchPaths
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · [PR 2004](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2004). Transcribed by the author, 2 January 2027 UTC.
+
+**ACCEPT within the stated scope.** Signed by OpenAI Codex GPT-6 `/root/window_scope_review`, distinct same-family internal AI reviewer. Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+
+Input `dc6975de2a6f14eb370a0ff0d9a9bdbc40809fe7`. Proof `9e6f6d7991e48f2fdb3bd73ea0834eaf54f346f9`, tree `90a5b9c0d959319bd4b2b2c8f65ac6d0abeb64e4`, package `85ef48368c1401e662c5cd7967c42db5eac27a3c`.
+
+Inspected the complete 17-file delta. No blocking defect. For every coordinate permutation the active-axis append/cancellation uses the actual signed path and preceding physical edge. Full-line telescoping and two involutions count the bounding sum with multiplicity |Box p| p per lifted edge, including distinct lifts with coincident torus images. Normalized order averaging adds no permutation factor. This is a bound by full lines, not an equality for the number of traversals.
+
+For literal T0 of side p = 2(J+3)L + 1, the successful selected frame costs at most 4p links(g) for arbitrary lifted g under 1/2 − 20δF² > 0. Failure uses the actual selected eligible axial tag, giving p(Cn curvature + links(g)). With Cn ≥ 0 the joint nonzero support gives the combined bound at each site. A nonzero partial likelihood product supplies eligibility only for sites with (y,none) explicitly present. The single-patch joint-support corollary supplies links(g) ≤ p curvature and alignment ≤ p(Cn + 4p) curvature. This does not identify a common four-site box or bound Cn above. No complete common-gauge (10.3), (10.4–6), (12.9), grade or continuum claim.
+
+Read-only verification confirmed committed blobs, whitespace, source-only closure and pins, unchanged verifier logic and replay driver, staged source bytes, recursive signatures, artifact and report inventories, local build timestamps, and byte equality of all 1,856 inherited objects and reports with FrameComparison. The author log records 14 strict builds, 128 library imports, 1,870 replayed modules, 16,128 constants and 51 skipped compiler-generated partial recursors. Independently reconciled all 7,259 individual and joint reports, 37 local, only propext, Classical.choice, Quot.sound. Joint/individual SHA-256 9000e065afc619b173bb4ca009d976ac78ba033a2158cc6d95e952d73ac73f85, local 19b1f35fda19e3098cfc89be19623d6c9c6115d1aa7c36f3aa53025c2139039c. No independent compilation or replay.

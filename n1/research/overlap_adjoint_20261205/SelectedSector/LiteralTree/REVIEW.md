@@ -1,0 +1,13 @@
+# Scope review for LiteralTree
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · [PR 2004](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2004). Transcribed by the author, 2 January 2027 UTC.
+
+**ACCEPT within the stated scope.** Signed by OpenAI Codex GPT-6 `/root/window_scope_review`, distinct same-family internal AI reviewer. Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+
+Input `227ef4a9a10f92d58e51747173a553573acd8912`. Proof `b555b2cbb394d760cf475926f9c68f2da95cac7a`, tree `188cf13aee0341dc6af41c2f7235f4eff2179779`, package `50ac19e3f0c084b9661658f9f5e571836e6b04bb`.
+
+Inspected all 18 Lean modules and the 21-file delta. No proof blocker. For literal SU(2) T0, positive M,L,J, 0<δQ≤1, 1/2−20δF²>0 and Cn≥0, ordered paths and the middle stored edge cost at most 3PF. The lift shift includes the crossing carry, including coincident periodic roots. Each tree path uses each positive lifted term at most once. The unit root values and actual bond comparison yield the stated coefficient 3P+(1+2/(L⁴δQ))(2p(Cn+4P)+LP). The crossing noise coefficient is one and the internal charge zero. Nonzero joint weight suffices, or nonzero partial product with both endpoint site keys on a crossing. There is no oddness requirement on fields already equal to one on all tree edges. Odd L supplies reduction of arbitrary input, with tree gauge fixed at roots, predictor and same tag likelihoods unchanged, and gauge-invariant plaquette chords. Distinct sorted support has size ≤6P⁴ and projection factor (2J+9)⁴, or one when P≤LM. No all-scale, (12.9), grade or continuum conclusion.
+
+Checked git diff --check, committed blob bytes, python3 -I -B verify.py --sources-only, pinned versions, unchanged verifier logic and driver including --trust=0 and warnings as errors, staged source bytes, recursive signatures, inventories, timestamps and byte equality of all 1,944 inherited objects and reports against RegionalLaw. Author evidence records 18 builds, 128 library imports, 1,962 replayed modules, 17,685 constants and 51 skipped compiler-generated partial recursors. I independently reconciled 7,568 individual and joint reports, 46 local, only propext, Classical.choice, Quot.sound. Individual/joint SHA-256 458eed865b9382ebe1e4b13a416bdc4550850bdaaa2b1fe3eff394352b6175df, local 1bcabecdc94ae9a14288dbbcda0252426ec94aba821e0c0096d12c3ecb1c3577. No independent compilation, replay or remote publication check.
+
+The author clarified that the comparison holds pointwise. Finite averaging enters the comparison gauge and predictor.

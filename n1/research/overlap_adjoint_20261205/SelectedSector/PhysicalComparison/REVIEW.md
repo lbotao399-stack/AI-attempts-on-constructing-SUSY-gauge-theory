@@ -1,0 +1,13 @@
+# Scope review for PhysicalComparison
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · [PR 2004](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2004). Transcribed by the author, 2 January 2027 UTC.
+
+**ACCEPT within the stated scope.** Signed by OpenAI Codex GPT-6 `/root/window_scope_review`, distinct same-family internal AI reviewer. Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+
+Input `19136339480bea8a69e710ec997bc10138ead248`. Proof `83dd3775d5ede3bf9f80078badd3e6de11fbae09`, tree `2eddd59bc29a58bc8595d0bbb0ce5a405761d263`, package `548c82bbf30b2cd33c56ca76195df12c5509a205`.
+
+I inspected the full 27-file delta. No blocking defect. For literal SU(2) T0 under the stated JointBox assumptions, the same physical tags, and nonzero joint weight or a nonzero reverse product listing all regional corner site keys, both square bounds hold for every positive period without oddness. The lifted quotient by L recovers both coarse base and lift with the physical face and output direction. Multiplicity ≤ 6W⁴, cardinalities ≤ 6P⁴|S| and 4|S|, and P ≤ WL give the predictor coefficient (6W⁴C)². Each positive bond occurs exactly six times over the full sorted output set. All four boundary occurrences survive localization, yielding noise factor 24 and the stated Young multipliers for ε > 0. Independent enumeration confirmed six occurrences at M = 1,2,3,4 and the quotient injection and overlap cap for ten small/large-period examples, including even L and boxes larger than the period.
+
+For odd L the original SeedReserves.Boxes input has slots 6L⁴, 4, 6, radius J+10, fine/noise entry caps CW⁴/L² and 4, and reverse count ≤ 6(2J+21)⁴. The template’s thresholds and operator matrices are retained. The uniform-in-L regional bound is distinct from the sum of the constructed row coefficients, which can grow with L. No literal tree-link, differentiated operator, integrated (12.9), score or continuum claim.
+
+Read-only checks confirmed committed blobs, whitespace, source-only pins, unchanged verifier logic and replay driver, staged bytes and recursive signatures, inventories, local timestamps, and byte equality of all 1,889 inherited objects and reports with JointBox. The author log records 24 strict builds, 128 library imports, 1,913 replayed modules, 16,836 constants and 51 skipped compiler-generated partial recursors. I independently reconciled 7,412 individual and joint reports, 83 local, only propext, Classical.choice, Quot.sound. Individual/joint SHA-256 20a2d2a1d4b03e8761a5a2dd5589b3a3968345f6c2f94cfdc6cdc72f84631c9a, local 1207872202fda1e78b49ebe836fbc1575a4d71c4869faeaf90ba0e2a2cde769e. No independent compilation or replay.
