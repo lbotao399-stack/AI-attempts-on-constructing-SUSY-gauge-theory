@@ -1,5 +1,6 @@
 import B7ActualOldOccupiedPostGeometricReadRegister432
 import ActualCProtectedOuterHeldJan02
+import ActualStationaryCenteredIncidenceCandidateJan02
 
 /-! Actual fresh protected numeric hull from DIRECT geometric
 kernel reads, not preexpanded repair or negative-test closure.
@@ -9,6 +10,7 @@ receipt must be bound on the literal corrected master. -/
 namespace Step17Source.Occupied.Marked
 open Step17Source.Occupied.HardTwo
 open Step17Source.Occupied.ExplicitRawC234Jan02
+open XuGap.ActualStationarySignedAxialIncidence432
 open XuGap XuGap.Sprint19 ActualFiniteSU2OverlapU01
  ActualNativeSignedRootedPredictor851 ActualReplicaParent851 ActualReplicaPlaquette851
 noncomputable section
@@ -52,6 +54,20 @@ def actualCorrectedPostExtraHeldJan02
   h.coarse∪actualCOuterCoarseFromFine (M:=M) L h.fine∪
     (actualCorrectedPostExtraAxialSitesJan02 L h exterior).biUnion
       (fun x=>(actualRouteReads h.anchor (h.route x)).toFinset)
+
+/-- The maximum, not sum, of the declared exact rooted route lengths.
+With endpoint-valid connected numeric path labels this is bounded by the
+original lifted path length after the genuine fine/coarse conversion. -/
+def actualCorrectedPostMaxRootLengthJan02
+    (L:ℕ)(h:ActualOldOccupiedShortAxialHull432 N M)
+    (exterior:Finset (Site M.val)):ℕ :=
+  (actualCorrectedPostExtraAxialSitesJan02 L h exterior).sup
+    (fun x=>(h.route x).length)
+
+def actualCorrectedPostEnlargedLengthJan02
+    (L D:ℕ)(h:ActualOldOccupiedShortAxialHull432 N M)
+    (exterior:Finset (Site M.val)):ℕ :=
+  D + L * actualCorrectedPostMaxRootLengthJan02 L h exterior
 
 /-- Actual extra geometric tokens registered BEFORE selection,
 including original inverse frame at each graph exterior site.
