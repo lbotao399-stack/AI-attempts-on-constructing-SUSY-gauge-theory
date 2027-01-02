@@ -2736,6 +2736,48 @@ theorem actualCrossPrimaryMasterKeyImageMemJan02(ticket:O↪GlobalTicket)
       exact Finset.mem_image.mpr ⟨a,Finset.mem_univ _,by
         simp [a,actualIncomingCopyKey,actualCrossPrimaryMasterKeyJan02,hu]⟩
 
+/-- Literal physical regional owner projection of a fixed
+reference exponent. Base SL/E/D do not depend on a chosen
+regional owner. -/
+def actualIntrinsicMasterExponentOwnerJan02
+    (e:ActualStageExponentKey DMn.shape SLintrinsic E):Option (Finset RawSeedKey):=
+  match e with
+  | .inr (.inr ⟨_,.inr (o,_)⟩)=>some o.val
+  | _=>none
+
+/-- Actual native exponent inverse for every selected fixed physical
+key whose regional owner is present in the genuine original full Bset.
+The actual original generated padded region roster is complete; no
+arbitrary rank surjection or outside GB witness is used. -/
+theorem actualIntrinsicMasterExponentPreimageJan02
+    (hPhysicalL:3≤C.gaugeStep.L)
+    (hrb:r=(bRegion:ℝ))(hNames:regionNames=generatedRegionNames)
+    (hSites:∀s:Seed,sites s=seedSitesActual (seedIso s))
+    (e:ActualStageExponentKey DMn.shape SLintrinsic E)
+    (hOwner:∀o,actualIntrinsicMasterExponentOwnerJan02 e=some o→
+      o∈Bset.image (actualIntrinsicRawOwnerJan02 seedIso)):
+    ∃a:ActualStageExponentKey DMn.shape SLMn.shape E,
+      actualIntrinsicMasterExponentJan02 seedIso regionNameIso a=e:=by
+  classical
+  rcases e with e|⟨d|⟨i,p⟩⟩
+  · exact ⟨.inl e,rfl⟩
+  · exact ⟨.inr (.inl d),rfl⟩
+  · rcases p with p|⟨o,p⟩
+    · exact ⟨.inr (.inr ⟨i,.inl p⟩),rfl⟩
+    · obtain ⟨u,hu,he⟩:=Finset.mem_image.mp (hOwner o.val rfl)
+      obtain ⟨j,hj⟩:=actualExplicitMasterEveryOwnerRegionFromLiteralPadJan02
+        seedIso regionNameIso hPhysicalL hrb hNames hSites u hu
+      have hCode:actualIntrinsicRegionalOwnerKeyJan02 seedIso regionNameIso j=o:=by
+        apply Subtype.ext
+        change actualIntrinsicRawOwnerOfRegionJan02 seedIso regionNameIso (regionNames j)=o.val
+        unfold actualIntrinsicRawOwnerOfRegionJan02
+        rw [actualExplicitMasterDeclaredRegionKeyOwnerJan02 regionNameIso (regionNames j)] at hj
+        have hs:=Sum.inl.inj hj
+        rw [hs]
+        exact he
+      exact ⟨.inr (.inr ⟨i,.inr ⟨j,p⟩⟩),by
+        simp [actualIntrinsicMasterExponentJan02,actualIntrinsicMasterScalarKeyJan02,hCode]⟩
+
 -- Choose ONE intrinsic physical key rank on the full original
 -- finite cutoff roster, before selecting mult/K/O or primary
 -- completion. The fresh actual ordering is its restriction.
@@ -6756,6 +6798,70 @@ theorem actualExplicitMasterPotentialReferenceFamilyKCompatibleJan02
     obtain ⟨w,hw⟩:=hLive l hl
     exact (hKReceipt l s c a g p w hw).2
   · exact hSep
+
+/-- Native multiplicity is pulled back from the mechanically
+reassembled fixed physical prefixes. No independently chosen
+native mult after sector/region reentry. -/
+def actualExplicitMasterPotentialReferenceFamilyNativeMultJan02(family:Finset LeafRef)
+    (a:ActualStageExponentKey DMn.shape SLMn.shape E):ℕ:=
+  Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicFamilyGlobalMultiplicityJan02 family
+    (fun l=>Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicPhysicalMultiplicityJan02
+      (actualExplicitMasterPotentialPhysicalKeysJan02 l.val))
+    (actualIntrinsicMasterExponentJan02 seedIso regionNameIso a)
+
+theorem actualExplicitMasterPotentialReferenceFamilyNativeMultExactJan02
+    (family:Finset LeafRef)(s:SampleRef)(c:Colours Len)(a:AuxRef→PhysicalSignedTagGroup)
+    (g:FrameRef→SU2)(p:FrameRef→ℝ)
+    (hLive:∀l∈family,∃w,compileRef l s c a g p=some w)
+    (hPrefix:∀l s c a g p w,compileRef l s c a g p=some w→
+      ∀e:ActualStageExponentKey DMn.shape SLintrinsic E,∃m:ℕ,
+        ∀i,(.inr (.inr (.inr (e,i))):ActualCrossPrimaryMasterKeyJan02)∈
+          actualExplicitMasterPotentialPhysicalKeysJan02 l.val↔i<m)
+    (hRegional:∀l s c a g p w,compileRef l s c a g p=some w→
+      ∀e i,(.inr (.inr (.inr (e,i))):ActualCrossPrimaryMasterKeyJan02)∈
+        actualExplicitMasterPotentialPhysicalKeysJan02 l.val→
+      ∀o,actualIntrinsicMasterExponentOwnerJan02 e=some o→
+        o∈actualExplicitMasterPotentialReferenceOwnerKeysJan02 l)
+    (hOwner:Bset.image (actualIntrinsicRawOwnerJan02 seedIso)=
+      family.biUnion actualExplicitMasterPotentialReferenceOwnerKeysJan02)
+    (hPhysicalL:3≤C.gaugeStep.L)(hrb:r=(bRegion:ℝ))
+    (hNames:regionNames=generatedRegionNames)
+    (hSites:∀s:Seed,sites s=seedSitesActual (seedIso s))
+    (e:ActualStageExponentKey DMn.shape SLintrinsic E)(i:ℕ):
+    (∃a:ActualStageExponentKey DMn.shape SLMn.shape E,
+      actualIntrinsicMasterExponentJan02 seedIso regionNameIso a=e∧
+        i<actualExplicitMasterPotentialReferenceFamilyNativeMultJan02 family a)↔
+      i<Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicFamilyGlobalMultiplicityJan02 family
+        (fun l=>Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicPhysicalMultiplicityJan02
+          (actualExplicitMasterPotentialPhysicalKeysJan02 l.val)) e:=by
+  classical
+  constructor
+  · rintro ⟨a,ha,hi⟩
+    unfold actualExplicitMasterPotentialReferenceFamilyNativeMultJan02 at hi
+    simpa only [ha] using hi
+  · intro hi
+    have hP:∀l∈family,∀e:ActualStageExponentKey DMn.shape SLintrinsic E,∃m:ℕ,
+        ∀i,(.inr (.inr (.inr (e,i))):ActualCrossPrimaryMasterKeyJan02)∈
+          actualExplicitMasterPotentialPhysicalKeysJan02 l.val↔i<m:=by
+      intro l hl e
+      obtain ⟨w,hw⟩:=hLive l hl
+      exact hPrefix l s c a g p w hw e
+    have hk: (.inr (.inr (.inr (e,i))):ActualCrossPrimaryMasterKeyJan02)∈
+        family.biUnion (fun l=>actualExplicitMasterPotentialPhysicalKeysJan02 l.val):=
+      (Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicFamilyGlobalCopyMemJan02 family
+        (fun l=>actualExplicitMasterPotentialPhysicalKeysJan02 l.val)
+        (fun l=>Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicPhysicalMultiplicityJan02
+          (actualExplicitMasterPotentialPhysicalKeysJan02 l.val))
+        (Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicFamilyLiteralPrefixJan02 family
+          (fun l=>actualExplicitMasterPotentialPhysicalKeysJan02 l.val) hP) e i).mpr hi
+    obtain ⟨l,hl,hkl⟩:=Finset.mem_biUnion.mp hk
+    obtain ⟨w,hw⟩:=hLive l hl
+    have ho:∀o,actualIntrinsicMasterExponentOwnerJan02 e=some o→o∈Bset.image (actualIntrinsicRawOwnerJan02 seedIso):=by
+      intro o ho
+      rw [hOwner]
+      exact Finset.mem_biUnion.mpr ⟨l,hl,hRegional l s c a g p w hw e i hkl o ho⟩
+    obtain ⟨u,hu⟩:=actualIntrinsicMasterExponentPreimageJan02 seedIso regionNameIso hPhysicalL hrb hNames hSites e ho
+    exact ⟨u,hu,by simpa only [actualExplicitMasterPotentialReferenceFamilyNativeMultJan02,hu] using hi⟩
 
 /-- Once the ORIGINAL global physical sector and regional decoder
 have been reassembled, its native selected gas bank matches the

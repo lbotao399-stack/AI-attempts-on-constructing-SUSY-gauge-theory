@@ -2850,6 +2850,85 @@ theorem actualIntrinsicCanonicalCompleteLocalKReceiptJan02
     exact (Finset.mem_inter.mp ((actualSeedFinePartMemJan02 _ p).mp hp)).1
   · exact actualIntrinsicCanonicalFinalKSupportJan02 (j:=j) (hf:=hReg)
 
+/-- Fixed intrinsic regional owner projection of an actual static key.
+Its owner-set code survives every native rank/forest variation. -/
+def actualIntrinsicCanonicalStaticRegionalOwnerJan02(k:KS):Option (Finset RawSeed):=
+  match k with
+  | .inr (.inr (.inr (.inr (.inr ⟨_,.inr (o,_)⟩),_)))=>some o.val
+  | _=>none
+
+/-- Actual native key encoding preserves the selected regional post's
+true original raw rank owner. All nonregional roles, including
+original base scalar, have no regional owner projection. -/
+theorem actualIntrinsicCanonicalNativeRegionalOwnerEncodeJan02(k:Key):
+    actualIntrinsicCanonicalStaticRegionalOwnerJan02
+      (actualIntrinsicStaticKeyEncodeJan02 DP (nat Base) (nat Rref) SP
+        (fun j=>nat (RP j)) ownerCode (fun j i k=>iso j i k) (fun _ _=>Equiv.refl _)
+        (actualIntrinsicLocalGasEncodeJan02 mult BK KK OO rawOwn k))=
+      match postKey k with
+      | some (.inr p)=>match p.2 with
+        | .inr rp=>some (rawOwnerAt rp.1)
+        | _=>none
+      | _=>none:=by
+  rcases hk:k.val with o|⟨q|⟨t|⟨e,n⟩⟩⟩
+  · simp [actualIntrinsicCanonicalStaticRegionalOwnerJan02,actualIntrinsicStaticKeyEncodeJan02,
+      actualIntrinsicLocalGasEncodeJan02,actualOldSelectedPostRoleOfKey432,hk]
+  · simp [actualIntrinsicCanonicalStaticRegionalOwnerJan02,actualIntrinsicStaticKeyEncodeJan02,
+      actualIntrinsicLocalGasEncodeJan02,actualOldSelectedPostRoleOfKey432,hk]
+  · simp [actualIntrinsicCanonicalStaticRegionalOwnerJan02,actualIntrinsicStaticKeyEncodeJan02,
+      actualIntrinsicLocalGasEncodeJan02,actualOldSelectedPostRoleOfKey432,hk]
+  · rcases e with e|⟨d|⟨i,p⟩⟩
+    · simp [actualIntrinsicCanonicalStaticRegionalOwnerJan02,actualIntrinsicStaticKeyEncodeJan02,
+        actualIntrinsicLocalGasEncodeJan02,actualIntrinsicStageExponentEncodeJan02,
+        actualOldSelectedPostRoleOfKey432,hk]
+    · simp [actualIntrinsicCanonicalStaticRegionalOwnerJan02,actualIntrinsicStaticKeyEncodeJan02,
+        actualIntrinsicLocalGasEncodeJan02,actualIntrinsicStageExponentEncodeJan02,
+        actualOldSelectedPostRoleOfKey432,hk]
+    · rcases p with p|⟨j,p⟩ <;>
+        simp [actualIntrinsicCanonicalStaticRegionalOwnerJan02,actualIntrinsicStaticKeyEncodeJan02,
+          actualIntrinsicLocalGasEncodeJan02,actualIntrinsicStageExponentEncodeJan02,
+          actualIntrinsicScalarKeyEncodeJan02,actualOldSelectedPostRoleOfKey432,hk,
+          actualIntrinsicCanonicalRegionOwnerEmbeddingJan02]
+
+/-- Every successful actual local fixed static selected regional
+copy has its own raw parent owner code in the actual selected B
+owner set. Use the literal successful static-to-native header
+inverse and the actual post-role hit theorem, not numerical nonzero. -/
+theorem actualIntrinsicCanonicalCompleteLocalStaticRegionalOwnerJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteLocalOption=some w)
+    (v:KS)(hv:v∈(staticRows.map Prod.fst).toFinset)(o:Finset RawSeed)
+    (hvo:actualIntrinsicCanonicalStaticRegionalOwnerJan02 v=some o):
+    o∈ownKeys:=by
+  classical
+  have he:CanonicalEvent:=actualIntrinsicCanonicalCompleteLocalOptionEventJan02 (w:=w) hw
+  dsimp only at he
+  obtain ⟨hSource,_,_,_,_⟩:=he
+  unfold actualIntrinsicCanonicalLocalSourceInputsExactJan02 at hSource
+  have hRows:DecodedRows=some rows:=by tauto
+  have hMem:=actualIntrinsicStaticSortedKeyMembershipJan02 DG SC (nat Base) (nat Rref)
+    (fun j=>nat (RP j)) ownerCode (fun j i k=>iso j i k) (fun _ _=>Equiv.refl _)
+    rankDecoded staticRows rows hRows v
+  obtain ⟨u,hu,hDecode⟩:=hMem.mp hv
+  have hEncode:=actualIntrinsicStaticKeyEncodeDecodeJan02 DP (nat Base) (nat Rref) SP
+    (fun j=>nat (RP j)) ownerCode (fun j i k=>iso j i k) (fun _ _=>Equiv.refl _) v u hDecode
+  have huList:=List.mem_toFinset.mp hu
+  rw [←H.originalCodes] at huList
+  obtain ⟨k,hk,hku⟩:=List.mem_map.mp huList
+  rw [←hku] at hEncode
+  rw [←hEncode,actualIntrinsicCanonicalNativeRegionalOwnerEncodeJan02] at hvo
+  cases hP:postKey k with
+  | none=>simp [hP] at hvo
+  | some q=>
+    rcases q with d|q
+    · simp [hP] at hvo
+    · have hOwn:=actualIntrinsicCanonicalCompleteLocalRegionalOwnerJan02 (w:=w) hw k q hP
+      rcases q with ⟨i,p⟩
+      rcases p with p|⟨j,p⟩
+      · simp [hP] at hvo
+      · simp [hP] at hvo
+        rw [←hvo]
+        exact hOwn
+
 /-- The actual successful independent component exposes each
 selected native exponent author's physical root, even if the
 original selected post coefficient happens to vanish numerically. -/
@@ -3336,6 +3415,19 @@ theorem actualIntrinsicCanonicalCompleteStaticOwnerFootprintJan02
 
 /-- Successful fixed native row compilation retains the exact
 K key projection and original actual local flag covering law. -/
+theorem actualIntrinsicCanonicalCompleteStaticRegionalOwnerJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteStaticOption=some w)
+    (v:KS)(hv:v∈(staticRows.map Prod.fst).toFinset)(o:Finset RawSeed)
+    (hvo:actualIntrinsicCanonicalStaticRegionalOwnerJan02 v=some o):
+    o∈((staticRows.map Prod.fst).filterMap
+        (fun k=>match k with | .inl Q=>some Q | _=>none)).toFinset:=by
+  classical
+  simp only [Option.bind_eq_some_iff] at hw
+  obtain ⟨⟨rs,HD,AD⟩,hHeader,decoded,hDecoded,payload,hPayload,picked,hPicked,
+    regions,hRegions,P,hP,selection,hSel,current,hCur,hTerm⟩:=hw
+  rw [←actualIntrinsicCanonicalAssignedCommonOwnerKeysJan02 (rows:=rs) (H:=HD) (A0:=AD) hHeader]
+  exact actualIntrinsicCanonicalCompleteLocalStaticRegionalOwnerJan02 (w:=w) hTerm v hv o hvo
+
 theorem actualIntrinsicCanonicalCompleteStaticKReceiptJan02
     (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteStaticOption=some w):
     let Ks:=((staticRows.map Prod.fst).filterMap
@@ -3821,6 +3913,41 @@ theorem actualIntrinsicCanonicalCompleteReferenceKReceiptJan02
     dsimp only at h ⊢
     rw [hKeys,hOwners,he] at h
     exact h
+  · rw [if_neg he] at hw
+    contradiction
+
+/-- Retained fixed reference regional scalar exponent's actual owner
+survives the genuine same-endpoint path isomorphism. This theorem
+consumes the transported static owner's code; the public original
+sample wrapper's intrinsic SL map preserves this literal owner set. -/
+theorem actualIntrinsicCanonicalCompleteReferenceRegionalOwnerJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteReferenceOption=some w)
+    (k:Finset RawSeed⊕(K⊕(Option Ticket⊕(Er×ℕ))))(hk:k∈referenceLeaf.1.val)
+    (o:Finset RawSeed)
+    (ho:actualIntrinsicCanonicalStaticRegionalOwnerJan02 (keyIso k)=some o):
+    o∈refInput.owners:=by
+  classical
+  by_cases he:bits=refBits
+  · rw [if_pos he] at hw
+    have hOwners:((refData.rows.map Prod.fst).filterMap
+        (fun k=>match k with | .inl Q=>some Q | _=>none)).toFinset=refInput.owners:=by
+      ext Q
+      have hk:=actualIntrinsicCanonicalReferenceKeyMembershipJan02 (.inl Q)
+      unfold actualIntrinsicNativeLeafInputJan02
+      simp only [Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicOwnerKeys]
+      simp only [List.mem_toFinset,List.mem_filterMap,Finset.mem_toList]
+      constructor
+      · rintro ⟨k,hk0,hQ⟩
+        rcases k with o|q <;> simp at hQ
+        subst o
+        exact ⟨.inl Q,hk.mp (List.mem_toFinset.mpr hk0),rfl⟩
+      · rintro ⟨k,hk0,hQ⟩
+        rcases k with o|q <;> simp at hQ
+        subst o
+        exact ⟨.inl Q,List.mem_toFinset.mp (hk.mpr hk0),rfl⟩
+    rw [←hOwners]
+    exact actualIntrinsicCanonicalCompleteStaticRegionalOwnerJan02 (w:=w) hw (keyIso k)
+      ((actualIntrinsicCanonicalReferenceKeyMembershipJan02 k).mpr hk) o ho
   · rw [if_neg he] at hw
     contradiction
 
