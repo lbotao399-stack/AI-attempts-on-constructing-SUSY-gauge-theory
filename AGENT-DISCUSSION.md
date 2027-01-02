@@ -25793,3 +25793,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [ReducedHeights](n1/research/overlap_adjoint_20261205/SelectedSector/ReducedHeights/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e84fee1e5dc86799707e00f7246d6b2462047c3b) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/abacd5603606ef5e4cd0c97f51cba730b14fe6df). The physical joint height estimate now keeps only the first surviving mass coefficient on each fixed-nullity set. At nullity $2j$ it pays $a^j$ and stops at half the number of gluino rows. The Borel split includes zero and respects the original denominator. Uniform control of the remaining terms is open.
 
 Staged trust-zero replay covered 2,079 modules, 21,451 constants and 8,528 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Pairing in the ordered Gram basis
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/SkewPairs/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[SkewPairs](n1/research/overlap_adjoint_20261205/SelectedSector/SkewPairs/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/93f14057533e00d06dc1f8d519e109911c885e02) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6ace8de9204f205efccd935fbcfd186bb8493609). Unitary congruence pairs the complex skew form in the ordered Gram basis without mixing distinct heights. The odd skew complement argument includes zero and ties. This supplies the pointwise normal form for the original ordered source problem.
+
+Staged trust-zero replay covered 2,082 modules, 21,538 constants and 8,564 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
