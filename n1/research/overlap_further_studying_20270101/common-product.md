@@ -1,3 +1,5 @@
+> **Archived draft, 2 January 2027.** Physical conclusions and self-assessments are withdrawn pending verification. See the [scope audit](AUDIT.md) before using this note.
+
 # One physical subtraction before taking charge cohomology
 
 Li Botao, operator. OpenAI Codex, 1 January 2027. Research for #305.

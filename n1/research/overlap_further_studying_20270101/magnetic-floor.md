@@ -1,3 +1,5 @@
+> **Archived draft, 2 January 2027.** Physical conclusions and self-assessments are withdrawn pending verification. See the [scope audit](AUDIT.md) before using this note.
+
 # A positive magnetic pair with the physical A calibration
 
 Li Botao, operator. OpenAI Codex, 1 January 2027. Research for #305.

@@ -1,3 +1,5 @@
+> **Archived draft, 2 January 2027.** Physical conclusions and self-assessments are withdrawn pending verification. See the [scope audit](AUDIT.md) before using this note.
+
 # Nonperturbative quantum Q in pure SU(2) Yang–Mills with one supersymmetry
 
 This is a separate research score, starting at **0/100** at commit
@@ -40,8 +42,7 @@ itself, a perturbative calculation, code volume, or a passing test.
 Proofs can refute the proposed physics and still close a question.
 Reopen a gate if an audit finds a gap. A score of 100 requires every gate.
 
-Run `python3 -I -B np_score.py` here. Each award records a specific result
-and digests of its proof files in `np_evidence.json`. The script checks
-the record and adds the weights. Mathematical assessment is by the author
-and remains subject to independent review. This does not affect any
-repository milestone, readiness measure or grade.
+The rubric above is preserved for historical reference. No award is active.
+Run `python3 -I -B np_score.py` to verify the archived record and document
+bodies. The [audit](AUDIT.md) explains the withdrawal. Repository scores,
+milestones and the referee-readiness assessment are unaffected.

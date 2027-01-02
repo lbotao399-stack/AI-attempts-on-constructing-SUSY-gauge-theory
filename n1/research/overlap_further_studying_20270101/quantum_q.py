@@ -242,6 +242,7 @@ def main():
     p = read_polynomial(json.loads(ns.input.read_text()))
     target = None
     if ns.first_arrow:
+        print('Formal rank-one model only. k is unspecified. See AUDIT.md.', file=sys.stderr)
         target = [read_polynomial(z) for z in json.loads((HERE/"x.json").read_text())]
     y = action(p,target)
     if ns.check_square and iterate(y,target):
