@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/u04_actual_generated_finite_wick_base_owner432_20261230/OriginalActualWickDecorationLists851.lean",
+  "tracked_source_git_blob": "69e6635779a0d7630e0ec97a5926c21d1deee88b",
+  "scope": "Exact tracked original selected decoration open/pair list and ordered record slot product. Sequential original native module replay, not full actual compiler.",
+  "source_sha256": "6c47d75965de9fe49edaadab009f12710408d3739879ab91e4178985a41803ec",
+  "log_sha256": "4f17cd955866e8fc7694cb9223ed2669bcfb5b826af6947b3d8f80f261be3715",
+  "axiom_reports": 7,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}

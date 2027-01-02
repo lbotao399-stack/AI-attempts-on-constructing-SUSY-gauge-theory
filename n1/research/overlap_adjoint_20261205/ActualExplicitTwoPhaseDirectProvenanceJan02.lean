@@ -1,3 +1,4 @@
+import ActualExplicitRemoteENoiseMarginJan02
 import ActualCorrectedUniformWickFiniteWitnessesJan02
 import ActualExplicitFiniteWickShapeTriangleJan02
 import ActualCorrectedCompactPriceAgreeJan02
@@ -9788,6 +9789,116 @@ theorem actualExplicitMasterPriorFaceRelativeCapJan02(U R:Config N.val)
   rw [he] at hp
   linarith
 
+/-- All actual incident positive face links belong to FullRaw
+before the whole-site decision, including negative flag tests. -/
+theorem actualExplicitRemoteEFaceFullRawJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)(ec:Copy)
+    (hr:(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).remote ec=true)
+    (f:RegisteredFace N.val)
+    (hface:∃x∈(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).ESupport ec,
+      x∈actualOldIncomingFaceVertices432 f):
+    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+    actualOldIncomingFaceLinks432 f⊆globalFullRaw p.1.1 (Marks p) (gcs p) (gj p)
+      (ga p) (gc p) (gd p) (gbs p) ec:=by
+  classical
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  have he:ec∈actualExplicitMasterSelectedEJan02 σ:=by
+    by_contra hn
+    simp [actualExplicitMasterCertifiedLocalGuardJan02,certifySelectedPriorGuardJan02,
+      actualLocalNumericRecipeJan02,hn] at hr
+  obtain ⟨k,hk,hrole⟩:=(Finset.mem_filter.mp he).2
+  have hO:k∈EownerKeys ec:=Finset.mem_filter.mpr
+    ⟨List.mem_toFinset.mpr (hAll k),hrole⟩
+  obtain ⟨x,hx,hv⟩:=hface
+  have hx':x∈originalESupport p.1.1 ec:=by
+    simpa [actualExplicitMasterCertifiedLocalGuardJan02,certifySelectedPriorGuardJan02,
+      explicitWholeSiteRecipeJan02,actualExplicitMasterPriorRecipeJan02,p] using hx
+  intro l hl
+  unfold actualExplicitGlobalPriorFullRawJan02
+  apply Finset.mem_biUnion.mpr
+  refine ⟨k,hO,?_⟩
+  apply actualExplicitPriorOwnerFullRawIntrinsicJan02
+  apply Finset.mem_union_right
+  unfold actualOldOccupiedIncomingGoodReads432 actualOldIncomingFlagCompleteReads432
+  exact Finset.mem_biUnion.mpr ⟨x,hx',Finset.mem_biUnion.mpr
+    ⟨f,Finset.mem_filter.mpr ⟨Finset.mem_univ _,hv⟩,hl⟩⟩
+
+/-- The COMPLETE physical remote test, not its center-only
+approximation, makes every E incident face link unfrozen.
+Every non-tree link is exactly in the same Eint raw roster. -/
+theorem actualExplicitRemoteEFaceNoFrozenJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)(ec:Copy)
+    (hr0:0≤r)
+    (hr:(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).remote ec=true)
+    (f:RegisteredFace N.val)
+    (hface:∃x∈(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).ESupport ec,
+      x∈actualOldIncomingFaceVertices432 f)
+    (l:Link N.val)(hl:l∈actualOldIncomingFaceLinks432 f):
+    (Aσ anchor σ).frozen l=false ∧
+      (l∈(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Eint ec∨Tree l=true):=by
+  classical
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let R:=explicitWholeSiteFullRemoteRosterJan02 (fun e:E=>mult (.inl e)) Tree
+    (globalRemote p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p))
+    (globalFullRaw p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p))
+  have he:ec∈actualExplicitMasterSelectedEJan02 σ:=by
+    by_contra hn
+    simp [actualExplicitMasterCertifiedLocalGuardJan02,certifySelectedPriorGuardJan02,
+      actualLocalNumericRecipeJan02,hn] at hr
+  have hRemote:actualOldWholeSiteCompleteRemote432 C.gaugeStep.L sites r Tree R ec=true:=by
+    simpa [R,p,actualExplicitMasterCertifiedLocalGuardJan02,certifySelectedPriorGuardJan02,
+      actualLocalNumericRecipeJan02,explicitWholeSiteRecipeJan02,he] using hr
+  have hFull: l∈globalFullRaw p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) ec:=
+    actualExplicitRemoteEFaceFullRawJan02 anchor σ ls ec hr f hface hl
+  cases ht:Tree l with
+  | true=>
+    constructor
+    · change actualFrozenLink sites C.gaugeStep.L r Tree l=false
+      simp [actualFrozenLink,ht]
+    · exact Or.inr ht
+  | false=>
+    have hn:l∈R.nonTree ec:=by
+      simpa [R,explicitWholeSiteFullRemoteRosterJan02,actualOldWholeSiteActualNonTreeInputs432] using
+        (Finset.mem_filter.mpr ⟨hFull,ht⟩)
+    have hf:=actualOldWholeSiteRemote_noFrozen432 C.gaugeStep.L sites r Tree R ec
+      (actualOldWholeSiteCompleteRemoteOldNecessary432 C.gaugeStep.L sites r Tree R ec hr0 hRemote) l hn
+    constructor
+    · exact hf
+    · left
+      simp [actualExplicitMasterCertifiedLocalGuardJan02,certifySelectedPriorGuardJan02,
+        actualLocalNumericRecipeJan02,explicitWholeSiteRecipeJan02,he,
+        actualOldWholeSiteActualRegularInputs432,hFull,actualActiveLink,ht,hf,p]
+
+/-- Tree coordinates are absent, including their three physical
+colors. Their noise radius on any actual Used is exactly zero. -/
+theorem actualExplicitRemoteETreeNoiseZeroJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ)(l:Link N.val)(ht:Tree l=true):
+    actualOldOccupiedUsedNoiseRadius432 (Aσ anchor σ) z l=0:=by
+  have hn:∀i:Act,(wMaster.loc i).1≠l:=by
+    intro i hi
+    have hA:actualActiveLink sites C.gaugeStep.L r Tree i.val.1=true:=by
+      exact (Finset.mem_filter.mp i.property).2
+    have hh:i.val.1=l:=hi
+    rw [hh,actualActiveLink,ht] at hA
+    simp at hA
+  unfold actualOldOccupiedUsedNoiseRadius432
+  simp [hn]
+
+/-- Direct Used receipt for active Eint; tree case has no
+possible color coordinate. -/
+theorem actualExplicitRemoteELinkUsedJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)(ec:Copy)
+    (l:Link N.val)(hl:l∈(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Eint ec∨Tree l=true):
+    ∀i:Act,((Aσ anchor σ).w.loc i).1=l→i∈(Aσ anchor σ).used:=by
+  intro i hi
+  rcases hl with hE|ht
+  · exact (actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).EintUsed ec l hE i hi
+  · have hA:actualActiveLink sites C.gaugeStep.L r Tree i.val.1=true:=
+      (Finset.mem_filter.mp i.property).2
+    change i.val.1=l at hi
+    rw [hi,actualActiveLink,ht] at hA
+    simp at hA
+
 -- Primitive strict same-stage stationary comparison inputs.
 -- They are fixed actual ideal fields at the given outer
 -- sample (one local lifted chart per true incident face is
@@ -9860,8 +9971,215 @@ theorem actualExplicitMasterLocalEGuardMarginJan02(anchor:Key)(σ:Signature)
     have hdiv0:0≤actualOldOccupiedHeldPhysicalRadius432 (Aσ anchor σ) z l/
       (2*(cchart*v.t)):=div_nonneg hnon (by linarith [hEStageProfile.2.1])
     exact hEProfileOne _ (sq_nonneg _) (by nlinarith)
-local notation "allClassMargins"=>actualExplicitMasterLocalEGuardMarginJan02 Eideal EidealFine
-  EmeanError hEStageProfile hEProfileZero hEProfileOne hEIdealFine hEActualMeanLink hEActualBroadMean
+-- Literal stationary relative ideal from the original actual
+-- physical scheduled linear response A_tr - replica(B).
+-- A separate local comparison is allowed for each true physical
+-- face and each hard argument, not a different normalized law.
+variable (Erelative:∀anchor σ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ),
+  Copy→RegisteredFace N.val→Link N.val→Fin 3→ℝ)
+variable (EbroadRelative:∀anchor σ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ),
+  Copy→Link N.val→Link N.val→Fin 3→ℝ)
+variable (EcoordinateError:ℝ)
+variable (hEPhysicalStage:0<v.t∧0<cchart∧0<δInt∧0≤EcoordinateError∧
+  δInt≤1/12∧δInt≤cchart/6∧EcoordinateError≤v.t/48∧EcoordinateError≤cchart*v.t/24)
+variable (hERadius:0≤r)
+variable (hEStationaryFace:∀anchor σ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (ec:Copy)(f:RegisteredFace N.val),
+    (actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).remote ec=true→
+    (∃x∈(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).ESupport ec,
+      x∈actualOldIncomingFaceVertices432 f)→
+    chord (plaquetteGroup (actualRemoteEIdealFieldJan02 (Aσ anchor σ) (Erelative anchor σ ls ec f))
+       f.1 (orderedFaceAxis f.2 0) (orderedFaceAxis f.2 1))≤v.t/4)
+variable (hEStationaryMean:∀anchor σ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (ec:Copy)(f:RegisteredFace N.val),
+    (actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).remote ec=true→
+    (∃x∈(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).ESupport ec,
+      x∈actualOldIncomingFaceVertices432 f)→
+    ∀l∈actualOldIncomingFaceLinks432 f,∀ca,
+      |actualCOuterHeldA (Aσ anchor σ) 0 (l,ca)-Erelative anchor σ ls ec f l ca|≤EcoordinateError)
+variable (hEStationaryBroad:∀anchor σ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (ec:Copy)(l:Link N.val),
+    (actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).remote ec=true→
+    l∈(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Ehard ec→
+    ∑c:Fin 3,|EbroadRelative anchor σ ls ec l l c|≤cchart*v.t)
+variable (hEStationaryBroadMean:∀anchor σ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (ec:Copy)(l:Link N.val),
+    (actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).remote ec=true→
+    l∈(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Ehard ec→∀ca,
+      |actualCOuterHeldA (Aσ anchor σ) 0 (l,ca)-EbroadRelative anchor σ ls ec l l ca|≤EcoordinateError)
+local notation "Eerror"=>3*(EcoordinateError+δInt*v.t/4)
+
+theorem actualExplicitMasterPhysicalEMarginsJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)(ec:Copy)
+    (z:(Aσ anchor σ).used→ℝ)
+    (hr:(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).remote ec=true)
+    (hi:actualOldOccupiedIntProduct432 (Aσ anchor σ) χInt
+      ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Eint ec) z≠0):
+    actualOldOccupiedIncomingGood432 ((Aσ anchor σ).rawNative z) v.t
+      ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).ESupport ec)=true∧
+    actualOldOccupiedHardProduct432 (Aσ anchor σ) χHard
+      ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Ehard ec) z=1:=by
+  obtain ⟨ht,hchart,hδ,hε,hδt,hδc,hεt,hεc⟩:=hEPhysicalStage
+  have hδt':δInt*v.t/4≤v.t/48:=by
+    nlinarith [mul_le_mul_of_nonneg_right hδt ht.le]
+  have hδc':δInt*v.t/4≤cchart*v.t/24:=by
+    nlinarith [mul_le_mul_of_nonneg_right hδc ht.le]
+  have herror0:0≤Eerror:=by positivity
+  have herrorT:Eerror≤v.t/8:=by linarith
+  have herrorC:Eerror≤cchart*v.t/4:=by linarith
+  let Ideal:=fun anchor σ ls ec f=>actualRemoteEIdealFieldJan02 (Aσ anchor σ)
+    (Erelative anchor σ ls ec f)
+  have hs:0<δInt*standardScale/8∧0<cchart*v.t∧0≤Eerror∧v.t/4+4*Eerror≤v.t:=by
+    exact ⟨by positivity,by positivity,herror0,by linarith⟩
+  apply actualExplicitMasterLocalEGuardMarginJan02 Ideal (v.t/4) Eerror hs hEProfileZero hEProfileOne
+    hEStationaryFace ?_ ?_ anchor σ ls ec z hr hi
+  · intro a s lsc e z0 f hr0 hN hface l hl
+    have hlink:=actualExplicitRemoteEFaceNoFrozenJan02 a s lsc e hERadius hr0 f hface l hl
+    have hU:=actualExplicitRemoteELinkUsedJan02 a s lsc e l hlink.2
+    have hnoise:actualOldOccupiedUsedNoiseRadius432 (Aσ a s) z0 l≤δInt*v.t*Real.sqrt y/4:=by
+      rcases hlink.2 with he|htree
+      · simpa [mul_assoc] using hN l he
+      · rw [actualExplicitRemoteETreeNoiseZeroJan02 a s z0 l htree]
+        positivity
+    exact actualRemoteEIdealChordJan02 (Aσ a s) z0 l (Erelative a s lsc e f)
+      EcoordinateError δInt v.t hy hlink.1 hU
+      (hEStationaryMean a s lsc e f hr0 hface l hl) hnoise
+  · intro a s lsc e z0 hr0 hN l hl
+    have hi:l∈(actualExplicitMasterCertifiedLocalGuardJan02 a s lsc).Eint e:=by
+      rwa [←actualExplicitMasterLocalEHardIntEqJan02 a s lsc e]
+    have hh:=actualRemoteEIdealBroadJan02 (Aσ a s) z0 l (EbroadRelative a s lsc e l)
+      EcoordinateError δInt v.t cchart hy
+      (actualExplicitRemoteELinkUsedJan02 a s lsc e l (Or.inl hi))
+      (hEStationaryBroadMean a s lsc e l hr0 hl)
+      (by simpa [mul_assoc] using hN l hi) (hEStationaryBroad a s lsc e l hr0 hl)
+    linarith
+local notation "allClassMargins"=>actualExplicitMasterPhysicalEMarginsJan02
+  hEProfileZero hEProfileOne Erelative EbroadRelative EcoordinateError hEPhysicalStage
+  hERadius hEStationaryFace hEStationaryMean hEStationaryBroad hEStationaryBroadMean
+
+/-- Literal nested rare width: nonzero rare profile implies
+original interior profile exactly one. No independent event
+or extra copy. This is the actual original selected E split. -/
+theorem actualExplicitMasterRareInsideInteriorJan02
+    (hRare:0<δRare*standardScale/2)(hInt:0<δInt*standardScale/8)
+    (hw:δRare*standardScale≤δInt*standardScale/8)
+    (e:Link N.val)(a:ℝ)(ha:0≤a)(hq:χRare e a≠0):χInt e a=1:=by
+  have h:=actualSmallProfileUpper χowner _ _ hRare hEProfileZero hq
+  exact actualCorrectedSmallProfileOneJan02 _ _ _ hInt ha (by linarith) hEProfileOne
+
+/-- The actual selected companion is identically zero on the
+strict original smaller rare product. The exact Eint list is
+the original global companion roster, not a new arbitrary list. -/
+theorem actualExplicitMasterCompanionRareZeroJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)(ec:Copy)
+    (J:Finset Mark)(z:(Aσ anchor σ).used→ℝ)
+    (hRare:0<δRare*standardScale/2)(hInt:0<δInt*standardScale/8)
+    (hw:δRare*standardScale≤δInt*standardScale/8)
+    (hr:(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).remote ec=true)
+    (hv:(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).variant ec=.companion)
+    (hJoint:actualExplicitRareJointJan02 (Aσ anchor σ) χRare
+      ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Eint ec).toList z≠0):
+    (actualOldOccupiedPhysicalGuardedPrior432 (Aσ anchor σ) (fun e:E=>mult (.inl e))
+      (actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls) v.t χHard χInt
+      (allClassMargins anchor σ ls) P z).oldE ec J=0:=by
+  classical
+  let R:=actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls
+  have hi:actualOldOccupiedIntProduct432 (Aσ anchor σ) χInt (R.Eint ec) z=1:=by
+    unfold actualOldOccupiedIntProduct432
+    apply Finset.prod_eq_one
+    intro l hl
+    apply actualExplicitMasterRareInsideInteriorJan02 hEProfileZero hEProfileOne hRare hInt hw l _
+      (Real.sqrt_nonneg _)
+    intro hz
+    apply hJoint
+    unfold actualExplicitRareJointJan02
+    rw [Finset.prod_map_toList]
+    exact Finset.prod_eq_zero hl hz
+  have hm:=(allClassMargins anchor σ ls) ec z hr (by rw [hi];exact one_ne_zero)
+  simp only [actualOldOccupiedPhysicalGuardedPrior432,actualOldOccupiedGuardedPrior432,
+    actualOldOccupiedPhysicalGuard432]
+  rw [hv]
+  exact actualOldOccupiedECompanionPlateau432 _ _ _ _ hm.1 hm.2 hi
+
+/-- Physical default plateau conditions on the exact original
+identity-channel moving raw input. H300/H304 no-hole and actual
+stationary mean/strict min-Q margins must provide these on the
+true complete rare raw/test argument list. No arbitrary numeric
+profile function, and Haar is not a default ticket. -/
+def actualExplicitMasterDefaultPhysicalPlateauJan02(anchor:Key)(σ:Signature)
+    (q:actualOldOptionalDefaultRoster432 OG)(z:(Aσ anchor σ).used→ℝ):Prop:=
+  let A:=Aσ anchor σ
+  let X:=actualExplicitFreshOwnerMovingInputJan02 A z actualFirstIdentityChannel432
+  match q.val with
+  | .inl p=>p∉Sf ∧ chord (X.fineGroup p)≤δ*X.t
+  | .inr (.inl b)=>b∉Sn ∧ chord (X.noiseGroup b)≤W*X.t
+  | .inr (.inr (.inl x))=>covered x=true ∨ actualOldIncomingFlagBad432 (A.rawNative z) v.t x=false
+  | .inr (.inr (.inr (.inl l)))=>activeMaster l=false ∨
+      actualOldOccupiedHeldPhysicalRadius432 A z l≤cchart*X.t
+  | .inr (.inr (.inr (.inr _)))=>False
+
+theorem actualExplicitMasterDefaultProfilePlateauJan02(anchor:Key)(σ:Signature)
+    (q:actualOldOptionalDefaultRoster432 OG)(z:(Aσ anchor σ).used→ℝ)
+    (hf:0<δ*v.t)(hn:0<W*v.t)(hb:0<cchart*v.t)
+    (h:actualExplicitMasterDefaultPhysicalPlateauJan02 anchor σ q z):
+    (actualExplicitMasterLocalOwnerValuesJan02 anchor σ).profile z q.val=1:=by
+  let A:=Aσ anchor σ
+  let X:=actualExplicitFreshOwnerMovingInputJan02 A z actualFirstIdentityChannel432
+  have ht:X.t=v.t:=rfl
+  unfold actualExplicitMasterDefaultPhysicalPlateauJan02 at h
+  unfold actualExplicitMasterLocalOwnerValuesJan02 actualExplicitFreshOwnerValuesJan02
+  rcases hq:q.val with p|⟨b|⟨x|⟨l|l⟩⟩⟩ <;>
+    simp only [hq,actualOldOwnerProfileValue432] at h ⊢
+  · rw [if_neg h.1]
+    exact_mod_cast actualCorrectedSmallProfileOneJan02 χowner _ _ (ht.symm ▸ hf)
+      (Real.sqrt_nonneg _) h.2 hEProfileOne
+  · rw [if_neg h.1]
+    exact_mod_cast actualCorrectedSmallProfileOneJan02 χowner _ _ (ht.symm ▸ hn)
+      (Real.sqrt_nonneg _) h.2 hEProfileOne
+  · rcases h with hc|hd
+    · simp [hc]
+    · simp [hd]
+  · rcases h with ha|ha
+    · simp [ha]
+    · split
+      next _=>exact_mod_cast actualCorrectedSmallProfileOneJan02 χowner _ _ (ht.symm ▸ hb)
+        (Real.sqrt_nonneg _) ha hEProfileOne
+      next _=>rfl
+  · exact False.elim h
+
+/-- Original actual default complement recovery. If the genuine
+physical stationary default plateau theorem gives its literal
+fine/noise/flag/displacement comparisons on the true rare list,
+there is no extra numerical factor or free zero callback. -/
+theorem actualExplicitMasterDefaultRareZeroJan02(anchor:Key)(σ:Signature)
+    (q:actualOldOptionalDefaultRoster432 OG)(z:(Aσ anchor σ).used→ℝ)
+    (hf:0<δ*v.t)(hn:0<W*v.t)(hb:0<cchart*v.t)
+    (hRare:0<δRare*standardScale/2)
+    (hPhysical: (∀l∈actualCorrectedDefaultRareArgsJan02 (m:=M.val) activeMaster
+        (fun _=>actualExplicitMasterDefaultHardRawJan02 q) q.val,
+      actualOldOccupiedUsedNoiseRadius432 (Aσ anchor σ) z l≤δRare*standardScale)→
+      actualExplicitMasterDefaultPhysicalPlateauJan02 anchor σ q z)
+    (hJoint:actualExplicitRareJointJan02 (Aσ anchor σ) χRare
+      (actualCorrectedDefaultRareArgsJan02 (m:=M.val) activeMaster
+        (fun _=>actualExplicitMasterDefaultHardRawJan02 q) q.val).toList z≠0):
+    actualCorrectedCurrentDefaultMayerJan02 S V T v Qcopy cut sites r (Aσ anchor σ)
+      anchorsTag covered (actualExplicitMasterLocalOwnerValuesJan02 anchor σ)
+      χowner cchart (fun _=>actualExplicitMasterDefaultHardRawJan02 q) q z=0:=by
+  classical
+  have hP:=actualExplicitMasterDefaultProfilePlateauJan02 hEProfileOne anchor σ q z hf hn hb
+    (hPhysical (by
+      intro l hl
+      have hneq:χRare l (actualOldOccupiedUsedNoiseRadius432 (Aσ anchor σ) z l)≠0:=by
+        intro hz
+        apply hJoint
+        unfold actualExplicitRareJointJan02
+        rw [Finset.prod_map_toList]
+        exact Finset.prod_eq_zero hl hz
+      have h:=actualSmallProfileUpper χowner _ _ hRare hEProfileZero hneq
+      linarith))
+  unfold actualCorrectedCurrentDefaultMayerJan02 actualOldOptionalDefaultValue432
+  rw [hP,sub_self,mul_zero]
+
 
 def actualExplicitMasterLocalWeightedSumJan02(anchor:Key)(σ:Signature)
     (odd:Mark→Bool)(out:Finset (SignedSlot NS))

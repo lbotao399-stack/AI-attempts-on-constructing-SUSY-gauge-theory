@@ -1,0 +1,11 @@
+'XuGap.ActualWickDecorationLists851.actualDecorationPairRead' depends on axioms: [propext]
+'XuGap.ActualWickDecorationLists851.actualDecorationOpenRead' depends on axioms: [propext]
+'XuGap.ActualWickDecorationLists851.actualRecordOpenFromDecoration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickDecorationLists851.actualDecoratedOpenList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickDecorationLists851.actualDecoratedPairList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickDecorationLists851.actualDecoratedProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickDecorationLists851.actualWickRecordSlotProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
