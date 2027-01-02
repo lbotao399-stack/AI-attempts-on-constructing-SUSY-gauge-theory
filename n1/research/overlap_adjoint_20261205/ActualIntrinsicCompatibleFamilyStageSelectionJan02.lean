@@ -19,11 +19,20 @@ variable (cut:Ex→ℕ)(Kall:Finset K)(Oall:Finset O)
 variable (family:Finset L)(keys:L→Finset Key)
 variable (localMult:L→Ex→ℕ)
 variable (hPrefix:∀l∈family,∀e i,copy e i∈keys l↔i<localMult l e)
-variable (hCut:∀l∈family,∀e,localMult l e≤cut e)
 variable (hRoster:∀l∈family,keys l⊆actualPhysicalCutoffRoster cut Kall Oall)
 
 def actualIntrinsicFamilyGlobalKeysJan02:Finset Key:=family.biUnion keys
 local notation "G"=>actualIntrinsicFamilyGlobalKeysJan02 family keys
+
+/-- The original fixed physical cutoff is already part of every
+static source's key roster. The true local prefix therefore gives
+the multiplicity cutoff without a separate source assumption. -/
+theorem actualIntrinsicFamilyLocalCutFromPrefixJan02(l:L)(hl:l∈family)(e:Ex):
+    localMult l e≤cut e:=by
+  by_contra h
+  have hp:cut e<localMult l e:=Nat.lt_of_not_ge h
+  have hk:=hRoster l hl ((hPrefix l hl e (cut e)).mpr hp)
+  simp [actualPhysicalCutoffRoster] at hk
 
 /-- Original selected multiplicity on the union of local numbered
 prefixes. This definition is independent of any outside witness. -/
@@ -38,7 +47,7 @@ theorem actualIntrinsicFamilyGlobalCopyMemJan02(e:Ex)(i:ℕ):
 
 theorem actualIntrinsicFamilyGlobalMultiplicityBoundJan02(e:Ex):
     actualIntrinsicFamilyGlobalMultiplicityJan02 family localMult e≤cut e:=
-  Finset.sup_le (fun l hl=>hCut l hl e)
+  Finset.sup_le (fun l hl=>actualIntrinsicFamilyLocalCutFromPrefixJan02 cut Kall Oall family keys localMult hPrefix hRoster l hl e)
 
 def actualIntrinsicFamilyGlobalKJan02:Finset K:=
   (G.toList.filterMap fun k=>match k with
@@ -100,7 +109,7 @@ All owner keys still require their actual H500 component replay. -/
 def actualIntrinsicFamilyStageChoiceJan02:ActualStageChoice cut Kall Oall:=
   actualStageChoiceMake cut Kall Oall
     (actualIntrinsicFamilyGlobalMultiplicityJan02 family localMult)
-    (actualIntrinsicFamilyGlobalMultiplicityBoundJan02 cut family localMult hCut)
+    (actualIntrinsicFamilyGlobalMultiplicityBoundJan02 cut Kall Oall family keys localMult hPrefix hRoster)
     (actualIntrinsicFamilyGlobalKJan02 family keys)
     (actualIntrinsicFamilyGlobalKSubsetJan02 cut Kall Oall family keys hRoster)
     (actualIntrinsicFamilyGlobalOptionalJan02 family keys)
