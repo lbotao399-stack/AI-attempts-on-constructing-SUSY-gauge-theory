@@ -23,6 +23,7 @@ import ActualIntrinsicOriginalLocalAuxReadJan02
 import ActualIntrinsicCanonicalOuterSampleReentryJan02
 import ActualIntrinsicCanonicalMeasuredMasterNativeJan02
 import ActualIntrinsicOptionReferenceRootMassJan02
+import ActualIntrinsicEmittedBadSupportJan02
 import ActualPresectorFiniteRealR0ProductCapJan02
 import ActualIntrinsicNativeSaturatedCoordinateReplayJan02
 import ActualIntrinsicCompatibleFamilySeedReplayJan02
@@ -6202,6 +6203,59 @@ def actualExplicitMasterPotentialReferenceCoefficientJan02
     (l:LeafRef)(out:Finset OutRef):ℂ:=
   actualIntrinsicOriginalLocalAuxOptionCoeffJan02
     (fun _ : Unit=>V) treeW treeUnit () Len compileRef l out
+
+/-- Exact immutable typed Bad tests of the actual potential
+leaf. The same literal static seed-query roster already checked
+by the canonical Option; this is NOT a new identity-hit query
+on the enlarged support. -/
+def actualExplicitMasterPotentialEmittedTestSitesJan02(l:LeafRef):Finset (NativeSite M.val):=
+  actualSeedBadPartJan02
+    (Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicSeedQueries
+      globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l.val)
+
+/-- Post-graph support; the original component X used by
+actualFullActivityShape/Ursell/restoration remains unchanged.
+The next emitted coefficient may be differentiated using the
+good domain of THIS enlarged immutable support, with its
+actual input directions and genuine uniform chart receipt. -/
+def actualExplicitMasterPotentialTrueEmittedSupportJan02(l:LeafRef):Finset (NativeSite M.val):=
+  (actualExplicitMasterPotentialEmittedLeafJan02 l).X∪actualExplicitMasterPotentialEmittedTestSitesJan02 l
+
+/-- The actual one original reference coefficient vector,
+reconstructed from the actual signed basis reads. -/
+def actualExplicitMasterPotentialReferenceVectorJan02(l:LeafRef):ExtRef:=
+  actualIntrinsicOptionReferenceVectorJan02
+    (fun _ : Unit=>V) treeW treeUnit () Len compileRef l
+
+/-- Actual original integrated local gas activity. **Use the
+OLD graph X** for the connected log and excluded tuple
+multiplicities. The emitted support above is metadata only
+until the final post-graph q regrouping. -/
+def actualExplicitMasterPotentialOriginalGasActivityJan02(l:LeafRef):
+    ActualIntegratedFullActivity (Site:=NativeSite M.val)(ExtLabel:=Mark)(Out:=OutRef) where
+  X:=(actualExplicitMasterPotentialEmittedLeafJan02 l).X
+  D:=(actualExplicitMasterPotentialEmittedLeafJan02 l).D
+  markedInput:=(actualExplicitMasterPotentialEmittedLeafJan02 l).markedInput
+  markedNonempty:=(actualExplicitMasterPotentialEmittedLeafJan02 l).markedNonempty
+  markedDisjoint:=(actualExplicitMasterPotentialEmittedLeafJan02 l).markedDisjoint
+  value:=actualExplicitMasterPotentialReferenceVectorJan02 treeW treeUnit compileRef l
+
+/-- Exact zero on enlarged outgoing flags, from the actual
+CompleteReferenceOption success theorem. This proof does not
+differentiate Option and cannot be replaced by a numeric
+nonzero observation. All raw Bad inputs on the true emitted
+support are read in the original retained held registry. -/
+theorem actualExplicitMasterPotentialReferenceEmittedMaskZeroJan02
+    (hPresent:∀l s c a g p w,compileRef l s c a g p=some w→
+      actualOutputBadSites Xseed∩actualExplicitMasterPotentialTrueEmittedSupportJan02 l=
+        (actualExplicitMasterPotentialEmittedLeafJan02 l).D)
+    (l:LeafRef)(h:actualOutputBadSites Xseed∩actualExplicitMasterPotentialTrueEmittedSupportJan02 l≠
+      (actualExplicitMasterPotentialEmittedLeafJan02 l).D):
+    actualExplicitMasterPotentialReferenceVectorJan02 treeW treeUnit compileRef l=0:=
+  actualIntrinsicOptionReferenceVectorMaskZeroJan02
+    (fun _ : Unit=>V) treeW treeUnit () Len compileRef
+    actualExplicitMasterPotentialTrueEmittedSupportJan02 (fun l=>(actualExplicitMasterPotentialEmittedLeafJan02 l).D)
+    (actualOutputBadSites Xseed) hPresent l h
 
 def actualExplicitMasterPotentialReferenceRootMassJan02
     (x0:ℝ)(ratio:ℕ→ℕ)(level:ℕ)(root:NativeSite M.val)(Acover ρ:ℝ):ℝ:=

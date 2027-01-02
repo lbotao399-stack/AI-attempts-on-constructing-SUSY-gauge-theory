@@ -2312,14 +2312,74 @@ The genuine prior margin and actual positive stage
 parameters remain analytic source hypotheses; the four
 regional compact primitive bounds are constructed directly. the dependent native
 coimport still requires replay. -/
-def actualIntrinsicCanonicalCompleteLocalOptionJan02:Option (CoeffExt (Out:=SignedSlot NS)):=
-  actualIntrinsicCompleteLocalTraceOptionJan02 S V T0 v cut Qcopy bits (b:ℝ)
+local notation "CompleteLocalOption" => (actualIntrinsicCompleteLocalTraceOptionJan02 S V T0 v cut Qcopy bits (b:ℝ)
     rawUF dchart cfrozen χfrozen rawFinal coloredFinal y hy
     nOwners KPacking nK axialDecode member decode δF δQ δQle
     (actualExplicitOuterSampleSiteTagJan02 sample) (actualExplicitOuterSampleBondTagJan02 sample)
     j0 β χowner rho δ Wscale cchart χout CLout dOut nOpt stages potential Cj Cdecl CExt CHull χhard χrare
     Dprotected SLprotected nRows nRare v.t χint priorP Wnum0 nLabels nWords 0
-    (fun z=>Wnum z) nAgree nOpen nPair odd CanonicalEvent hitQ guardMargin
+    (fun z=>Wnum z) nAgree nOpen nPair odd CanonicalEvent hitQ guardMargin)
+
+def actualIntrinsicCanonicalCompleteLocalOptionJan02:Option (CoeffExt (Out:=SignedSlot NS)):=
+  CompleteLocalOption
+
+/-- Numerical Option success implies the literal same original
+canonical event. The analytic guard margin uses its proof,
+not an assumed margin on failed branches. -/
+theorem actualIntrinsicCanonicalCompleteLocalOptionEventJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteLocalOption=some w):CanonicalEvent:=by
+  classical
+  by_contra he
+  unfold actualIntrinsicCompleteLocalTraceOptionJan02 at hw
+  rw [dif_neg he] at hw
+  contradiction
+
+/-- Exact POST-GRAPH emitted mask support of an actual local
+activity. Keep Xout unchanged for the old gas graph, its
+connected tuple/Ursell coefficient and exceptional restoration.
+Every queried raw Bad bit is already tested in the local Option;
+all positive owned flag IDs lie in the true old H500 footprint.
+Hence a successful coefficient has precisely Dout flags also
+on the enlarged emitted support, not only on its old graph X. -/
+theorem actualIntrinsicCanonicalCompleteLocalEmittedBadJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteLocalOption=some w):
+    actualOutputBadSites X∩(Xout∪bits.badRead)=Dout:=by
+  classical
+  have he:CanonicalEvent:=by
+    apply actualIntrinsicCanonicalCompleteLocalOptionEventJan02 (w:=w)
+    exact hw
+  dsimp only at he
+  obtain ⟨hSource,_,_,_,hEvent⟩:=he
+  unfold actualIntrinsicCanonicalLocalSourceInputsExactJan02 at hSource
+  have hBits:bits=actualIntrinsicSeedBitsFromOwnersJan02 seedQueries (ownKeys.biUnion id):=by tauto
+  have hBad:actualIntrinsicBadPresenceJan02 bits (actualOutputBadSites X):=by tauto
+  have hX:actualOutputBadSites X∩Xout=Dout:=by tauto
+  have hPick:actualIntrinsicCanonicalRegionPickedJan02 S V v cut Qcopy bits b priority ownKeys prior d0 χ
+    regionLength regionPower regionAd regionBareDegree regionTailDegree regionLabels=some picked:=by tauto
+  obtain ⟨hCount,hFinal⟩:=hEvent
+  let j:Fin Lw.count:=⟨0,by omega⟩
+  dsimp only at hFinal
+  unfold actualIntrinsicCanonicalFinalLocalEventJan02 at hFinal
+  have hReg:actualIntrinsicFinalLocalRegistryPresentJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+      (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal:=by
+    tauto
+  have hYes:bits.badYes⊆Xout:=by
+    intro x hx
+    rw [hBits] at hx
+    have hs:(.inr (.inr x):RawSeed)∈ownKeys.biUnion id:=
+      (Finset.mem_inter.mp ((actualSeedBadPartMemJan02 _ x).mp hx)).1
+    have hFoot:actualIntrinsicMandatorySeedIdentityFootprintJan02 X C.gaugeStep.L (b:ℝ)
+        (.inr (.inr x):RawSeed)⊆Xout:=by
+      apply actualIntrinsicCanonicalOwnSeedFootprintJan02 (j:=j) (hPick:=hPick) <;> assumption
+    apply hFoot
+    apply actualIntrinsicSeedIncidentInFootprintJan02 X C.gaugeStep.L (b:ℝ) (by positivity)
+    simp [actualCorrectedPossibleSeedSitesJan02]
+  unfold actualIntrinsicBadPresenceJan02 at hBad
+  rw [Finset.inter_union_distrib_left,hX,hBad]
+  apply Finset.union_eq_left.mpr
+  intro x hx
+  rw [←hX]
+  exact Finset.mem_inter.mpr ⟨(Finset.mem_inter.mp (hBad.symm ▸ hx)).1,hYes hx⟩
 
 /-- Exact analytic receipt type of the final producer, factored
 out solely to feed the dependent static decoder. Its domain is
@@ -2407,7 +2467,7 @@ one-Gaussian Option, never a passed-in evaluator. This
 stage entry expects the metadata projections of ONE static
 native leaf in its original fixed shape; the one-leaf
 adapter supplies them jointly. Source candidate. -/
-def actualIntrinsicCanonicalCompleteStaticResolutionJan02 : Option (CoeffExt (Out:=SignedSlot NS)) := do
+local notation "CompleteStaticOption" => (do
   let ⟨rows,H,A0⟩ ← actualIntrinsicCanonicalHeaderAndAssignedJan02 S V v cut Qcopy bits
     b priority d0 χ prior priorScalar lo hi ω commonKeep keepG keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep
     rankStatic staticRows labels
@@ -2478,7 +2538,24 @@ def actualIntrinsicCanonicalCompleteStaticResolutionJan02 : Option (CoeffExt (Ou
     (j0:=j0) (χowner:=χowner) (rho:=rho) (δ:=δ) (Wscale:=Wscale)
     (δInt:=δInt) (δRare:=δRare) (EcoordinateError:=EcoordinateError) (odd:=odd) (priorRaw:=priorRaw)
     (priorPrice:=priorPrice) (priorPriceBound:=priorPriceBound) (hCount:=(fun e=>actualIntrinsicCanonicalNumericECountJan02 (rows:=rows) e)) (hEStage:=hEStage) (hχZero:=hχZero)
-    (hχOne:=hχOne) (stationaryPrior:=(stationaryAll rows H A0 P decodedPayloads payloadReceipt selection picked current regions))
+    (hχOne:=hχOne) (stationaryPrior:=(stationaryAll rows H A0 P decodedPayloads payloadReceipt selection picked current regions)))
+
+def actualIntrinsicCanonicalCompleteStaticResolutionJan02 : Option (CoeffExt (Out:=SignedSlot NS)) :=
+  CompleteStaticOption
+
+/-- The same successful static parse retains its exact emitted
+Bad test, through all eight original Option source decoders.
+No additional filter on a numerical nonzero coefficient. -/
+theorem actualIntrinsicCanonicalCompleteStaticEmittedBadJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteStaticOption=some w):
+    actualOutputBadSites X∩(Xout∪bits.badRead)=Dout:=by
+  classical
+  simp only [Option.bind_eq_some_iff] at hw
+  obtain ⟨⟨rs,HD,AD⟩,hHeader,decoded,hDecoded,payload,hPayload,picked,hPicked,
+    regions,hRegions,P,hP,selection,hSel,current,hCur,hTerm⟩:=hw
+  apply actualIntrinsicCanonicalCompleteLocalEmittedBadJan02 (w:=w)
+  exact hTerm
+
 
 section OneNativeLeafResolution
 -- The static paths are the same immutable original keep
@@ -2620,9 +2697,7 @@ The outer stage obtains this sector from refBits before
 creating the literal physical banks; the complete metadata are then transported at the original endpoints. No global witness.
 The source-level adapter still needs dependent coimport
 and actual reference-shape transport replay. -/
-def actualIntrinsicCanonicalCompleteReferenceLeafJan02 : Option (CoeffExt (Out:=SignedSlot NS)) := by
-  classical
-  exact if bits=refBits then actualIntrinsicCanonicalCompleteStaticResolutionJan02
+local notation "CompleteReferenceOption" => ((by classical; exact if bits=refBits then actualIntrinsicCanonicalCompleteStaticResolutionJan02
     (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy)
     (bits:=bits) (b:=b) (priority:=priority) (d0:=d0) (χ:=χ)
     (prior:=prior) (priorScalar:=priorScalar) (lo:=lo) (hi:=hi) (ω:=ω)
@@ -2648,7 +2723,29 @@ def actualIntrinsicCanonicalCompleteReferenceLeafJan02 : Option (CoeffExt (Out:=
     (δInt:=δInt) (δRare:=δRare) (EcoordinateError:=EcoordinateError) (odd:=odd) (priorRaw:=priorRaw)
     (priorPrice:=priorPrice) (priorPriceBound:=priorPriceBound) (hEStage:=hEStage) (hχZero:=hχZero) (hχOne:=hχOne)
     (stationaryAll:=hReferenceStationary)
-  else none
+  else none):Option (CoeffExt (Out:=SignedSlot NS)))
+
+def actualIntrinsicCanonicalCompleteReferenceLeafJan02 : Option (CoeffExt (Out:=SignedSlot NS)) := by
+  classical
+  exact CompleteReferenceOption
+
+/-- At the actual fixed pre-sector leaf entry, success forces
+its exact POST-GRAPH emitted support including the immutable
+raw Bad query bits. Fixed reference transport does not choose
+a new bit or change the original finite source record. -/
+theorem actualIntrinsicCanonicalCompleteReferenceEmittedBadJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteReferenceOption=some w):
+    actualOutputBadSites X∩(refData.Xout∪refBits.badRead)=refData.Dout:=by
+  classical
+  by_cases he:bits=refBits
+  · rw [if_pos he] at hw
+    have h:actualOutputBadSites X∩(refData.Xout∪bits.badRead)=refData.Dout:=by
+      apply actualIntrinsicCanonicalCompleteStaticEmittedBadJan02 (w:=w)
+      exact hw
+    simpa only [he] using h
+  · rw [if_neg he] at hw
+    contradiction
+
 end FixedReferenceLeafResolution
 
 end DirectStaticResolution
