@@ -81,3 +81,20 @@ on the unnormalized sum of $n$ vectors. The
 [real stress calculation](../proofs/physical_momentum.md) supplies
 that input from the sixth-power spectral estimate and divides by
 $n^2$. Complex vectors use the real inner product.
+
+## Separating tests
+
+[Detection](Detection.lean) proves two estimates on arbitrary
+normed spaces. In [the microscopic projection](../proofs/microscopic.md),
+take the actual lower bound $m=c_\eta H_N^{1-2\eta}$.
+Then `reflected_coefficient` gives (5) from the bounds
+on the whole equation and on the discarded part. Complex arrays
+are viewed as real spaces, using a real coefficient in the
+reflection basis. For a complex coefficient the same estimate
+applies after rotating the whole row and its error by the
+opposite phase. In [the incidence proof](../proofs/reduction.md)
+take $d=1/(2\|P^{-1}\|)$ for a nonempty output system and
+$\epsilon=C_{D_0}H_N^{-1/20}$. Then `incident_absorption`
+bounds the unknown contact vector even with its norm in the
+error. The reflected lower bound, the detection matrix and
+the error estimates remain analytic inputs to the two lemmas.

@@ -13,6 +13,7 @@ PINS = {
 }
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 ROOTS = {
+    "Detection": ("reflected_coefficient", "incident_absorption"),
     "Averages": ("stress_sum",),
     "Adjoint": ("heat_adjoint",),
     "Selection": ("common_subsequence",),
