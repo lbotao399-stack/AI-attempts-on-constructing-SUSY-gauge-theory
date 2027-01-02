@@ -2447,6 +2447,61 @@ def actualExplicitMasterOptionalNearSitesJan02(q:Optional):Finset (NativeSite M.
 def actualExplicitMasterOptionalNearSeedsJan02(q:Optional):Finset RawSeedLabel:=
   actualCReverseSeedLabels Xseed C.gaugeStep.L id (actualExplicitMasterOptionalNearSitesJan02 q)
 
+/-- The actual optional near query is purely negative on its
+literal original eligible subtype. It cannot introduce an extra
+B owner or a new independent sampled sector choice. -/
+theorem actualExplicitMasterOptionalNearNegativeJan02(q:Optional)
+    (s:Seed)(hSites:∀s0:Seed,sites s0=seedSitesActual (seedIso s0)):
+    (seedIso s).val∉actualExplicitMasterOptionalNearSeedsJan02 q:=by
+  classical
+  intro hs
+  unfold actualExplicitMasterOptionalNearSeedsJan02 at hs
+  rw [actualCReverseSeedLabels_mem] at hs
+  obtain ⟨y,hy,hnear⟩:=hs
+  have hy0:y∈sites s:=by
+    simpa [hSites s,actualCorrectedPossibleSeedSitesJan02,generatedSeedSites] using hy
+  unfold actualExplicitMasterOptionalNearSitesJan02 at hnear
+  split at hnear
+  next hq=>
+    cases ht:globalTicket.val ⟨q,hq⟩ <;> simp only [ht] at hnear
+    case rawShort p=>
+      obtain ⟨x,hx,hxy⟩:=(Finset.mem_filter.mp hnear).2
+      have hd:actualOldAnalyticOutsideH200432 sites r
+          (rawAnchor (OG.fine p.val.1) (OG.noise p.val.1)
+            (OG.coarse p.val.1) (OG.compl p.val.1) p.val.2):=
+        (Finset.mem_filter.mp p.property).2
+      exact hd ⟨s,y,hy0,by simpa [Finset.mem_singleton.mp hx,OriginalShortMandatoryKind851.radius] using hxy⟩
+    case meanShort p=>
+      obtain ⟨x,hx,hxy⟩:=(Finset.mem_filter.mp hnear).2
+      have hd:actualOldAnalyticOutsideH200432 sites r
+          (physicalAffineAnchor (OG.fine p.val.1) (OG.noise p.val.1) p.val.2):=
+        (Finset.mem_filter.mp p.property).2.2
+      exact hd ⟨s,y,hy0,by simpa [Finset.mem_singleton.mp hx,OriginalShortMandatoryKind851.radius] using hxy⟩
+    case determinant p=>
+      cases hp:p.val <;> simp only [actualIntrinsicDetNearSitesJan02,hp] at hnear
+      case localPair e=>
+        have hd:=p.property
+        rw [hp] at hd
+        obtain ⟨x,hx,hxy⟩:=(Finset.mem_filter.mp hnear).2
+        exact hd ⟨s,x,hx,y,hy0,hxy⟩
+      all_goals simp at hnear
+    case haar p=>
+      have hd:¬∃s:Seed,originalFullMandatoryNear851 sites r
+          (fun _:Link N.val=>OriginalShortMandatoryKind851.regularHaarRatio)
+          (actualOldDetPhysicalAnchors432 (m:=M.val) C.gaugeStep.L) p.val s:=
+        (Finset.mem_filter.mp p.property).2.2
+      obtain ⟨x,hx,hxy⟩:=(Finset.mem_filter.mp hnear).2
+      exact hd ⟨s,x,hx,y,hy0,hxy⟩
+    case default p=>
+      have hd:=actualOldOptionalDefaultNotMandatory432 OG p
+      apply hd
+      apply Finset.mem_filter.mpr
+      refine ⟨Finset.mem_univ _,s,?_⟩
+      obtain ⟨x,hx,hxy⟩:=(Finset.mem_filter.mp hnear).2
+      exact ⟨x,hx,y,hy0,hxy⟩
+    all_goals simp at hnear
+  next=>simp at hnear
+
 def actualExplicitMasterOptionalNearHeldJan02(q:Optional):Finset (Link M.val):=
   (actualExplicitMasterOptionalNearSitesJan02 q).biUnion
     (fun y=>actualOldIncomingFlagCompleteReads432 (fromNativeSite y))
@@ -10495,7 +10550,6 @@ theorem actualExplicitMasterPriorMaskSeedJoinJan02(p:GB)(anchor:Key)
     unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02
     rw [dif_pos hv]
     apply actualExplicitGlobalPriorSupportInBaseJan02
-    apply Finset.mem_union_left
     rcases h:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k
       with _|⟨e|⟨q|q⟩⟩ <;> simp [h,hxQ']
   have hproj:x∈projectedDecoratedSupport N M C.gaugeStep.L C.cutF
@@ -10567,6 +10621,207 @@ theorem actualExplicitMasterCurrentPostSeedJoinJan02(p:GB)(anchor:Key)
       aesop
   exact actualExplicitMasterSelectedSeedSiteJoinJan02 p anchor ha hr s x hx0
     (actualExplicitMasterCoarseQueryInComponentJan02 p anchor ha k hk x hread)
+
+/-- The exact selected assignment and region shadow operand
+site support is part of the fresh pregraph key. A queried
+positive typed seed therefore joins its genuine B owner;
+there is no inversion of a final raw-read support or an
+independent seed choice. -/
+theorem actualExplicitMasterSelectedShadowSeedJoinJan02(p:GB)(anchor:Key)
+    (ha:(GlobalTable p).table.admissible)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hr:0≤r)(hSites:∀s:Seed,sites s=seedSitesActual (seedIso s))
+    (k:Key)(hk:k∈(actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor).members)
+    (s:Seed)(hs:(seedIso s).val∈
+      actualExplicitMasterAssignmentOperandSeedsJan02 k
+        (actualExplicitGlobalOwnerTraceJan02 p k).regions (actualExplicitGlobalOwnerTraceJan02 p k).assignment∪
+      actualExplicitMasterRegionOperandSeedsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k).regions)
+    (x:NativeSite M.val)(hx0:x∈sites s):
+    actualOldGlobalFullOwnerGasKey432 sites r mult Kset O
+      ⟨originalFullSeedOwner851 sites r s,Finset.mem_image.mpr ⟨s,Finset.mem_univ _,rfl⟩⟩∈
+      (actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor).members:=by
+  classical
+  let tr:=actualExplicitGlobalOwnerTraceJan02 p k
+  let Q:=actualExplicitMasterAssignmentOperandSeedsJan02 k tr.regions tr.assignment∪
+      actualExplicitMasterRegionOperandSeedsJan02 k tr.regions∪
+      actualExplicitMasterRegionOwnerBoundaryAtJan02 seedIso regionNameIso tr.regions
+  have hx1:x∈actualCorrectedPossibleSeedSitesJan02 Xseed C.gaugeStep.L id (seedIso s).val:=by
+    simpa [hSites s,actualCorrectedPossibleSeedSitesJan02,generatedSeedSites] using hx0
+  have hxQ:x∈actualRegionQuerySupportJan02 Xseed C.gaugeStep.L Q:=by
+    exact Finset.mem_biUnion.mpr ⟨_,Finset.mem_union_left _ hs,hx1⟩
+  have hbase:x∈((GlobalTable p).keyBase k).outputSupport:=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02
+    rw [dif_pos hv]
+    apply actualExplicitGlobalPriorSupportInBaseJan02
+    rcases h:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k
+      with _|⟨e|⟨q|q⟩⟩ <;> simp [h,hxQ]
+  have hproj:x∈projectedDecoratedSupport N M C.gaugeStep.L C.cutF
+      (actualOldOrdinaryProjectedGraphAdapter432 C.cutF ((GlobalTable p).table.decorated k)):=by
+    rw [actualOldOrdinaryProjectedGraphAdapter_support432,(GlobalTable p).decoratedExact ha k]
+    exact Finset.mem_union_right _ (Finset.mem_union_left _ hbase)
+  exact actualExplicitMasterSelectedSeedSiteJoinJan02 p anchor ha hr s x hx0
+    (Finset.mem_biUnion.mpr ⟨k,hk,hproj⟩)
+
+/-- Actual selected component owner raw union. A raw seed is
+included iff its true full B owner key occurs in the component.
+It is not the set of seeds inferred from a numerical factor. -/
+def actualExplicitMasterLocalOwnerSeedUnionJan02(σ:Signature):Finset RawSeedKey:=
+  σ.members.biUnion (fun k=>match k.val with
+    | .inl o=>actualIntrinsicRawOwnerJan02 seedIso o
+    | _=>∅)
+
+theorem actualExplicitMasterLocalOwnerSeedMemJan02(σ:Signature)(s:Seed):
+    (seedIso s).val∈actualExplicitMasterLocalOwnerSeedUnionJan02 σ↔
+    actualOldGlobalFullOwnerGasKey432 sites r mult Kset O
+      ⟨originalFullSeedOwner851 sites r s,Finset.mem_image.mpr ⟨s,Finset.mem_univ _,rfl⟩⟩∈σ.members:=by
+  classical
+  unfold actualExplicitMasterLocalOwnerSeedUnionJan02
+  constructor
+  · intro h
+    obtain ⟨k,hk,hq⟩:=Finset.mem_biUnion.mp h
+    rcases hval:k.val with o|rest
+    · simp only [hval] at hq
+      obtain ⟨t,ht,he⟩:=Finset.mem_image.mp hq
+      have heq:t=s:=seedIso.injective (Subtype.ext he)
+      have howner:originalFullSeedOwner851 sites r s=o:=heq ▸ (Finset.mem_filter.mp ht).2
+      have hkey:actualOldGlobalFullOwnerGasKey432 sites r mult Kset O
+          ⟨originalFullSeedOwner851 sites r s,Finset.mem_image.mpr ⟨s,Finset.mem_univ _,rfl⟩⟩=k:=by
+        apply Subtype.ext
+        simpa [actualOldGlobalFullOwnerGasKey432,howner] using hval.symm
+      exact hkey.symm ▸ hk
+    · simp [hval] at hq
+  · intro hk
+    refine Finset.mem_biUnion.mpr ⟨_,hk,?_⟩
+    change (seedIso s).val∈actualIntrinsicRawOwnerJan02 seedIso (originalFullSeedOwner851 sites r s)
+    exact Finset.mem_image.mpr ⟨s,Finset.mem_filter.mpr ⟨Finset.mem_univ _,rfl⟩,rfl⟩
+
+/-- Every actual selected raw seed in the complete joining
+query is owned locally. Here each genuine source family is
+dispatched by its own prior/region/window/owner theorem,
+rather than a reverse image of final numerical support. -/
+theorem actualExplicitMasterLocalJoinSelectedOwnedJan02(p:GB)(anchor:Key)
+    (ha:(GlobalTable p).table.admissible)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hNames:Function.Injective regionNames)(hr:0≤r)
+    (hSites:∀s:Seed,sites s=seedSitesActual (seedIso s))
+    (s:Seed)
+    (hs:(seedIso s).val∈actualExplicitMasterLocalJoinSeedQueriesJan02 p
+      (actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor)):
+    (seedIso s).val∈actualExplicitMasterLocalOwnerSeedUnionJan02
+      (actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor):=by
+  classical
+  let σ:=actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+    C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor
+  apply (actualExplicitMasterLocalOwnerSeedMemJan02 σ s).mpr
+  obtain ⟨k,hk,hq⟩:=Finset.mem_biUnion.mp hs
+  have hne:(sites s).Nonempty:=by
+    rw [hSites s]
+    exact ⟨generatedSeedAnchor Xseed C.gaugeStep.L id Sf Sn BadSelected (seedIso s),
+      actualGeneratedSeedAnchorMem Xseed C.gaugeStep.L id Sf Sn BadSelected (seedIso s)⟩
+  obtain ⟨x,hx⟩:=hne
+  rcases Finset.mem_union.mp hq with hn|hreg
+  · unfold actualExplicitMasterNonRegionJoinedSeedQueriesJan02 at hn
+    rcases Finset.mem_union.mp hn with hn|haq
+    · rcases Finset.mem_union.mp hn with hn|hw
+      · rcases Finset.mem_union.mp hn with hn|hp
+        · rcases Finset.mem_union.mp hn with ho|hpost
+          · rcases Finset.mem_union.mp ho with howner|hc
+            · rcases h:k.val with o|rest
+              · simp only [h] at howner
+                have hoeq:=actualExplicitMasterRawOwnerBoundarySelectedJan02 seedIso o s hSites howner
+                have hkey:actualOldGlobalFullOwnerGasKey432 sites r mult Kset O
+                    ⟨originalFullSeedOwner851 sites r s,Finset.mem_image.mpr ⟨s,Finset.mem_univ _,rfl⟩⟩=k:=by
+                  apply Subtype.ext
+                  simpa [actualOldGlobalFullOwnerGasKey432,hoeq] using h.symm
+                exact hkey.symm ▸ hk
+              · simp [h] at howner
+            · exact actualExplicitMasterCurrentPostSeedJoinJan02 p anchor ha hv hm hNames hr hSites k hk s
+                (Or.inl hc) x hx
+          · exact actualExplicitMasterCurrentPostSeedJoinJan02 p anchor ha hv hm hNames hr hSites k hk s
+              (Or.inr hpost) x hx
+        · exact actualExplicitMasterPriorMaskSeedJoinJan02 p anchor ha hv hr hSites k hk s hp x hx
+      · exact actualExplicitMasterWindowSeedJoinJan02 p anchor ha hv hm hNames hr hSites k hk s hw x hx
+    · exact actualExplicitMasterSelectedShadowSeedJoinJan02 p anchor ha hv hr hSites k hk s
+        (Finset.mem_union_left _ haq) x hx
+  · exact actualExplicitMasterSelectedShadowSeedJoinJan02 p anchor ha hv hr hSites k hk s
+      (Finset.mem_union_right _ hreg) x hx
+
+/-- Literal H200/H300/H304 optional metadata has no selected
+seed in the complete local query. This is a source eligibility
+fact, not an exterior coefficient cancellation. -/
+theorem actualExplicitMasterLocalNearSelectedAbsentJan02(σ:Signature)
+    (s:Seed)(hSites:∀s0:Seed,sites s0=seedSitesActual (seedIso s0)):
+    (seedIso s).val∉actualExplicitMasterLocalNearSeedQueriesJan02 σ:=by
+  classical
+  intro h
+  obtain ⟨k,hk,hq⟩:=Finset.mem_biUnion.mp h
+  unfold actualExplicitMasterOptionalNearQueryKeyJan02 at hq
+  rcases h:k.val with o|⟨e|⟨q|q⟩⟩ <;> simp only [h] at hq
+  · simp at hq
+  · simp at hq
+  · exact actualExplicitMasterOptionalNearNegativeJan02 q s hSites hq
+  · simp at hq
+
+/-- Every local owner raw seed is an actually chosen raw seed,
+not an independent free bit. This is the reverse inclusion
+needed for exact intersection, including all empty cases. -/
+theorem actualExplicitMasterLocalOwnerSeedChosenJan02(σ:Signature):
+    actualExplicitMasterLocalOwnerSeedUnionJan02 σ⊆actualChosenSeeds Sf Sn BadSelected:=by
+  classical
+  intro a ha
+  obtain ⟨k,hk,hq⟩:=Finset.mem_biUnion.mp ha
+  rcases h:k.val with o|rest
+  · simp only [h] at hq
+    obtain ⟨s,hs,he⟩:=Finset.mem_image.mp hq
+    exact he ▸ (seedIso s).property
+  · simp [h] at hq
+
+/-- Exact measured seed restriction on the complete joining
+query: BOTH inclusions are on the same original chosen
+sector and actual connected physical owner graph. -/
+theorem actualExplicitMasterGlobalJoinBitsExactJan02(p:GB)(anchor:Key)
+    (ha:(GlobalTable p).table.admissible)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hNames:Function.Injective regionNames)(hr:0≤r)
+    (hSites:∀s:Seed,sites s=seedSitesActual (seedIso s)):
+    let σ:=actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor
+    actualChosenSeeds Sf Sn BadSelected∩actualExplicitMasterLocalJoinSeedQueriesJan02 p σ=
+      actualExplicitMasterLocalOwnerSeedUnionJan02 σ∩actualExplicitMasterLocalJoinSeedQueriesJan02 p σ:=by
+  classical
+  dsimp only
+  ext a
+  simp only [Finset.mem_inter]
+  constructor
+  · rintro ⟨ha0,hq⟩
+    let s:=seedIso.symm ⟨a,ha0⟩
+    have hs:(seedIso s).val=a:=by simp [s]
+    refine ⟨?_,hq⟩
+    rw [←hs]
+    exact actualExplicitMasterLocalJoinSelectedOwnedJan02 p anchor ha hv hm hNames hr hSites s
+      (hs.symm ▸ hq)
+  · rintro ⟨ha0,hq⟩
+    exact ⟨actualExplicitMasterLocalOwnerSeedChosenJan02 _ ha0,hq⟩
+
+theorem actualExplicitMasterGlobalNearBitsEmptyJan02(σ:Signature)
+    (hSites:∀s:Seed,sites s=seedSitesActual (seedIso s)):
+    actualChosenSeeds Sf Sn BadSelected∩actualExplicitMasterLocalNearSeedQueriesJan02 σ=∅:=by
+  classical
+  apply Finset.eq_empty_iff_forall_notMem.mpr
+  intro a ha
+  obtain ⟨ha0,hq⟩:=Finset.mem_inter.mp ha
+  let s:=seedIso.symm ⟨a,ha0⟩
+  have hs:(seedIso s).val=a:=by simp [s]
+  exact actualExplicitMasterLocalNearSelectedAbsentJan02 σ s hSites (hs.symm ▸ hq)
 
 /-- Actual numerical guard/rare/explicit-coordinate packet is
 a literal function of its original local guard trace. The coarse
@@ -11390,11 +11645,15 @@ theorem actualExplicitMasterTracePriorSupportLocalEqJan02(p p':GB)(k:Key)
     have hh:=congrArg ActualExplicitOwnerSelectionTraceJan02.maskQuery ht
     exact congrArg (fun Q:Finset (NativeSite M.val)×Finset (Link N.val)=>
       actualIntrinsicPriorQuerySupportJan02 C.gaugeStep Xseed Q.1 Q.2) hh
+  have hShadow:=congrArg (fun tr:Trace=>actualRegionQuerySupportJan02 Xseed C.gaugeStep.L
+    (actualExplicitMasterAssignmentOperandSeedsJan02 k tr.regions tr.assignment∪
+      actualExplicitMasterRegionOperandSeedsJan02 k tr.regions∪
+      actualExplicitMasterRegionOwnerBoundaryAtJan02 seedIso regionNameIso tr.regions)) ht
   unfold actualExplicitGlobalPriorRemoteSupportJan02
   generalize h:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=role
   simp only [h] at hMask
   cases role with
-  | none=>simpa using hMask
+  | none=>simpa using congrArg₂ Finset.union hMask hShadow
   | some role=>
     cases role with
     | inl e=>
@@ -11403,10 +11662,12 @@ theorem actualExplicitMasterTracePriorSupportLocalEqJan02(p p':GB)(k:Key)
       have ⟨hS,hRaw,hOrbit⟩:=actualExplicitMasterTraceEGuardGeometryEqJan02 p p' e k h ht
       exact congrArg₂ Finset.union
         (congrArg₂ Finset.union
-          (actualExplicitMasterOwnRemoteQueryEqJan02 e _ _ _ _ hs hshort hrect hRaw) hMask)
+          (congrArg₂ Finset.union
+            (actualExplicitMasterOwnRemoteQueryEqJan02 e _ _ _ _ hs hshort hrect hRaw) hMask)
+          hShadow)
         (actualExplicitMasterOwnRemoteQueryEqJan02 e _ _ _ _ hs hshort hrect hOrbit)
     | inr other=>
-      cases other <;> exact congrArg (fun Q=>_∪Q) hMask
+      cases other <;> exact congrArg₂ Finset.union (congrArg (fun Q=>_∪Q) hMask) hShadow
 
 /-- Every original canonical input slot has its actual fine
 site token in the owning key's trace, even a delete/identity or

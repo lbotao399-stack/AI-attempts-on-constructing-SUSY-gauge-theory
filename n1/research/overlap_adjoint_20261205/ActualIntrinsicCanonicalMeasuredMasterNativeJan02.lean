@@ -1,6 +1,8 @@
 import ActualIntrinsicCanonicalRegionScalarNativeJan02
 import ActualIntrinsicTracePhysicalChartJan02
 import ActualIntrinsicCompleteTraceIntegralJan02
+import ActualIntrinsicCanonicalRegionPriceReentryJan02
+import ActualIntrinsicRegionCompactPrimitiveFactoryJan02
 import ActualIntrinsicHeaderAssignedReplayJan02
 import ActualIntrinsicAbsoluteLabelTransportJan02
 import ActualIntrinsicLocalOuterLegalJan02
@@ -1704,11 +1706,27 @@ local notation "Ractual" p z=>actualIntrinsicCanonicalPhysicalRegionWordJan02
   (RF:=RF) (RC:=RC)
   (priority:=priority) (regionLength:=regionLength) (regionPower:=regionPower)
   (regionAd:=regionAd) (regionBareDegree:=regionBareDegree) (regionTailDegree:=regionTailDegree) p z
--- Genuine actual selected word price, not an outside global
--- word supremum or a value-based selection. Only the fixed
--- picked list requires this quantitative original receipt.
-variable (wordPrice:↥picked.toFinset→ℝ)
-variable (wordCap:∀p:↥picked.toFinset,∀z:An.used→ℝ,‖(Ractual p.val z).term.1‖≤wordPrice p)
+-- SAME actual physical region endpoint fields as the numeric
+-- W/D/SL source, used for genuine per-path primitive price.
+local notation "nVs"=>fun z:An.used→ℝ=>actualOldRHSRepairRecordValue432 (An.rawNative z)
+  (actualOldRHSFineFrame432 N.val M.val auxFrames) ((C0F:ℝ)⁻¹) radF RF
+local notation "nUs"=>actualOldRHSRepairRecordValue432 V
+  (actualOldRHSCoarseFrame432 N.val M.val auxFrames) ((C0C:ℝ)⁻¹) radC RC
+local notation "nFc"=>fun z:An.used→ℝ=>centeredFineOfOriginal N C.gaugeStep.L C.cutF
+  (maskFrozenFine C.gaugeStep.L nUs (An.rawNative z) (nVs z) assigned F0 d0 χ)
+local notation "nVsc"=>fun z:An.used→ℝ=>centeredFineOfOriginal N C.gaugeStep.L C.cutF (nVs z)
+local notation "ChosenRanks"=>picked.toFinset.image (fun p=>p.1)
+-- Uniform compact original path envelope from actual sign
+-- and explicit preceding graph. No arbitrary price source
+-- for the finite numerical integral. The sharp rooted
+-- weighted price is a separate genuine multiscale proof.
+variable (hη:0<C.η)(hK:0<C.K)
+local notation "priceReceipt" p=>actualIntrinsicRegionCompactPrimitiveReceiptJan02 T prior
+  Fm Vm regionOf rF rVs query p.val.1 (sel p.val.1) nFc nVsc hη hK
+local notation "wordPrice" p=>actualIntrinsicCanonicalRegionPrimitiveWordPriceJan02 T prior
+  Fm Vm regionOf rF rVs query p.val.1 (sel p.val.1) (priceReceipt p) p.val.2
+local notation "wordCap" p=>actualIntrinsicCanonicalRegionPhysicalWordCapJan02 T prior
+  Fm Vm regionOf rF rVs query p.val.1 (sel p.val.1) (priceReceipt p) p.val.2
 local notation "nWords"=>(  picked.attach.map (fun p=>actualIntrinsicCanonicalPhysicalRegionPricedJan02
     (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy) (bits:=bits)
   (b:=b) (d0:=d0) (χ:=χ) (prior:=prior)
@@ -1762,8 +1780,9 @@ sample's UF/site/bond values, same selected physical bank,
 actual current C geometry, deterministic original guards,
 previous rooted q emitter and complete one-Gaussian
 coefficient. No arbitrary separate present/value callback.
-The genuine prior margin and selected regional source norm
-remain analytic source hypotheses; the dependent native
+The genuine prior margin and actual positive stage
+parameters remain analytic source hypotheses; the four
+regional compact primitive bounds are constructed directly. the dependent native
 coimport still requires replay. -/
 def actualIntrinsicCanonicalCompleteLocalOptionJan02:Option (CoeffExt (Out:=SignedSlot NS)):=
   actualIntrinsicCompleteLocalTraceOptionJan02 S V T0 v cut Qcopy bits (b:ℝ)
