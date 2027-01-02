@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldOrdinaryVariableBandAnalyticFromCone432": "1d1664be70bdc6b8e645a038b1f2391b0ec7501b92293e897a092c00183d98c7"
+  },
+  "exit": 0,
+  "logSHA256": "887f349cb760603e5db74010322511f3225f30bb73932a4e4675888a9e28ab88",
+  "module": "ActualOldOrdinaryProjectionAnalyticFromCone432",
+  "objectSHA256": "d58580084cd8bab256bc2930f5479635a70dfb180351d1aedfd71b2ecda06380",
+  "planSHA256": "15822f2e8f01bb00f144a3b28c06bc79ed63e146dc34da459283119af999cb74",
+  "sourceSHA256": "b02add96c591ddac768e60dd35fabf75bacc80401a41d627dc6ed9350083d42f",
+  "wallSeconds": 278.20438891800586
+}
