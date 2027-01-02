@@ -1,0 +1,21 @@
+'XuGap.ActualWickGeneratedBase851.actualExplicitSelectedBarePriceNonnegJan02' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickGeneratedBase851.actualExplicitSelectedWickOutputMassJan02' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickGeneratedBase851.actualExplicitCanonicalOpenWeightedMassJan02' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickGeneratedBase851.actualExplicitSelectedWickWeightedOutputMassJan02' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickGeneratedBase851.actualExplicitSelectedBasisWeightedProductJan02' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickGeneratedBase851.actualExplicitSelectedPositivePostWeightedMassJan02' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickGeneratedBase851.actualExplicitSelectedPostWickDirectWeightedMassJan02' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
