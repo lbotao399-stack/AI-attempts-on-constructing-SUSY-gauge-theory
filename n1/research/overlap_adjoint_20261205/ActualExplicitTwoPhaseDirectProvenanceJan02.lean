@@ -400,7 +400,10 @@ variable (meshes:ActualFlagshipBareRectangleMeshFamily432 C.gaugeStep)
 variable (SclX3:ActualClassicalC3CoverKey432 M×ActualStationaryHChannel→Finset (Paper.Lattice M))
 variable (SclX4:ActualClassicalC4CoverKey432 M×ActualStationaryHChannel→Finset (Paper.Lattice M))
 variable (SclKeep:Finset (ActualOldOutputSclKey432 M))
-variable (SclWeight:ActualOldOutputSclKey432 M→ℝ)(SclWeightNonneg:∀k,0≤SclWeight k)
+-- Fresh actual structural weight of the complete literal raw
+-- unit action numeric route list (no arbitrary caller function).
+local notation "SclWeight"=>actualCorrectedSclDirectWeightJan02 S meshes C.a
+local notation "SclWeightNonneg"=>actualCorrectedSclDirectWeight_nonnegJan02 S meshes C.a
 local notation "Scl0"=>actualExplicitOutputSclSelectedPathJan02 S meshes V v SclX3 SclX4
   SclKeep SclWeight SclWeightNonneg
 local notation "oldF" z=>centeredCoarseOfOriginal N C.cutF
@@ -2039,8 +2042,7 @@ def actualExplicitMasterPostDirectScalarReadsJan02(i j:PS)
     | .inl (.inl (.inl (.inl k)))=>
       explicitRReads Rout masterRfield postGeoRC keepRo C.cutC C.spinStep.L C.a i j k
     | .inl (.inl (.inl (.inr k)))=>
-      explicitJReads masterRfield postGeoRC keepJo C.cutC C.spinStep.L C.a
-        (C.gaugeHs++[C.gaugeStep]) C.row.σout i j k
+      actualOldScalarJHCompleteRead432 postGeoRC keepJo k.val
     | .inl (.inl (.inr k))=>
       let u:=k.val.val.1
       let q:=actualExplicitMasterPostGeoLogShapeJan02 u k.val.val.2
@@ -2048,7 +2050,9 @@ def actualExplicitMasterPostDirectScalarReadsJan02(i j:PS)
         (postGeoFlatCL.bank 0).reads u u (postGeoPair u u q)
     | .inl (.inr k)=>
       (actualCorrectedSclDirectNumericLinksJan02 S meshes k.val.val).map ActualOldPhysicalRead432.coarse
-    | .inr k=>postGeoIReads i j k
+    | .inr k=>match k.2 with
+      | .inl r=>averagedScalarPairReads postGeoIRead r.val.val.1 r.val.val.2
+      | .inr j=>actualOldScalarJHCompleteRead432 postGeoIRead keepJi j.val
 
 def actualExplicitMasterPostDirectTokensJan02(u:PostRole):List Read:=
   match u with
@@ -2134,7 +2138,7 @@ def actualExplicitMasterPostProtectedReadsRoleJan02(u:PostRole):List Read:=
     actualExplicitMasterPostProfileRowReadsRoleJan02 u
 
 def actualExplicitMasterPostOriginalReadsRoleJan02(u:PostRole):List Read:=
-  actualOldSelectedPostRoleReads432 DMn SLMn rGraphMaster rScalarMaster (u)
+  actualOldSelectedPostRoleReads432 DMn SLMn rGraphMaster rScalarMaster (u)++postDirectTokens u
 
 -- True old hard numerical raw-link roster BEFORE registering
 -- extra protected b/a arguments or short test metadata.

@@ -1,6 +1,7 @@
 import ActualExplicitStationaryPhysicalReadJan02
 import ActualCorrectedRegionalClosedScalarJan02
 import ActualOldStationaryScalarPairPhysicalRead432
+import ActualOldStationaryScalarAveragedRJRead432
 
 /-! Explicit centered ROOT and PARENT rebind of selected closed scalar exponent bank for the newly fitted
 same-law reference. Every actual root label is retained; old unit
@@ -75,12 +76,12 @@ def explicitJBank : PathMatrix (Slot N) (Slot N) where
     (1/((Fintype.card (Paper.Lattice N):ℂ)*(Fintype.card ActualStationaryHChannel:ℂ))) *
       actualOldStationaryHistoryUnitPairValue432 gaugeHs σ
         (actualStationaryHPullField k.2.1 k.1 U) k.2.2.val.1 k.2.2.val.2
-  weight _ _ p:=Real.exp (a*stride*(actualFirstStationaryUnitRootLength p.val.2.2.val))
+  weight _ _ p:=Real.exp (a*stride*(actualOldScalarJHCompleteRead432 (fun e=>[e]) keepJ p.val).length)
   weight_nonneg _ _ _:=le_of_lt (Real.exp_pos _)
 
 def explicitJReads (i j : Slot N)
     (p : (explicitJBank U keepJ cut stride a gaugeHs σ).Path i j) : List Read :=
-  actualStationaryUnitHRead keepJ r p.val
+  actualStationaryUnitHRead keepJ r p.val++actualOldScalarJHCompleteRead432 r keepJ p.val
 
 def explicitIBank : PathMatrix (Slot N) (Slot N) :=
   addPath (explicitRBank B U keepR cut stride a)
