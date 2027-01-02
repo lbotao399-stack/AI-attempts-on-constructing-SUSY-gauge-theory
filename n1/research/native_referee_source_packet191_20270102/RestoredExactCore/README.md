@@ -1,0 +1,1 @@
+After the executor reset, a fresh Lean 4.32.0 trust-zero replay restored 134 original structural and physical supplier modules with 0 failures, and 10 exact original fixed Wick path modules with 0 failures. Plan source hashes and actual run logs are preserved. This restores the same existing proof machinery; it is not a new physical estimate or a score increment.

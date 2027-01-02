@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeLocalOwnerClosureRawSeedMagnitude432",
+  "sourceSHA256": "2e0f8de9baf6d08f9585f57efe2c95ad2bb55800917b9fe845cc49101982d44b",
+  "objectSHA256": "628e12a752da2a3a2786a68a59dcebc971f7c9f66136c0ee60fb6c82805b8e8b",
+  "logSHA256": "a4f4f889657f4bc8401fc334001c8ee15147502109d9ba8b753b2fc42c6cd080",
+  "directImportObjects": {
+    "ActualOldNativeThirdMagnitudePriceLocal432": "12c0b785774ef7798d9088607a9dcf4250851fccc2499b5b6a1367a063ccd113",
+    "OriginalActualGeneratedOwnerClosure851": "ba56fca205fdcc3a3f4fb6bf511ef77e5fecbf709dea5c0261d5f047c389948b"
+  },
+  "exit": 0,
+  "wallSeconds": 21.255633905999957
+}

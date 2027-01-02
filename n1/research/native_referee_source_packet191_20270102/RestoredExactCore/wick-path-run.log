@@ -1,0 +1,11 @@
+PASS 1 OriginalActualCompletePathMatrix948 4.7s 23e1818b
+PASS 2 OriginalActualCompleteThreeListPrice948 5.6s 928e8d5f
+PASS 3 OriginalActualGeneratedComponentWickCore851 7.7s 1c2ea89d
+PASS 4 ActualOldNativeFixedPathWick432 7.5s e7a34fa8
+PASS 5 OriginalActualCompleteNeumannPath948 6.0s 61132711
+PASS 6 OriginalActualCompleteContinuedPath948 4.8s c74d256f
+PASS 7 OriginalActualThreeListPhysicalPaths851 7.8s 70d3ebc8
+PASS 8 OriginalActualThreeListOpenPairPaths851 5.2s 26bdb50b
+PASS 9 ActualOldNativeFixedThreeListWick432 58.0s 55b0a6df
+PASS 10 ActualOldNativeFixedPathObservable432 6.1s 8bc8e3c2
+COMPLETE 10 FAILED 0 BLOCKED 0

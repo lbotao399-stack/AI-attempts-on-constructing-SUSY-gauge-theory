@@ -1,0 +1,88 @@
+{
+  "targets": [
+    "ActualOldNativeFixedThreeListWick432",
+    "ActualOldNativeFixedPathObservable432"
+  ],
+  "graph": {
+    "OriginalActualCompletePathMatrix948": {
+      "path": "OriginalActualCompletePathMatrix948.lean",
+      "sha256": "a333d9eb9159f5befd300c649916b5eb2203cb2a6942589e1193d28a1a8b9039",
+      "origin": "index-view/n1/research/target_many_fields_20261231/research/OriginalActualCompletePathMatrix948.lean",
+      "deps": []
+    },
+    "OriginalActualCompleteThreeListPrice948": {
+      "path": "OriginalActualCompleteThreeListPrice948.lean",
+      "sha256": "50aa4114d9754016584e6dc1fa3c9b3ebdf6660a8682945538520de40f8f24a6",
+      "origin": "index-view/n1/research/target_many_fields_20261231/research/OriginalActualCompleteThreeListPrice948.lean",
+      "deps": [
+        "OriginalActualCompletePathMatrix948"
+      ]
+    },
+    "OriginalActualGeneratedComponentWickCore851": {
+      "path": "OriginalActualGeneratedComponentWickCore851.lean",
+      "sha256": "a0fea9bf3d6093a314728ecc84d01ebcf313f90ece9311f93ecbfb842b71f2e5",
+      "origin": "index-view/n1/research/native_referee_source_packet189_20270102/AuthorActualCanonicalAlignedW1Integral/OriginalActualGeneratedComponentWickCore851.lean",
+      "deps": []
+    },
+    "ActualOldNativeFixedPathWick432": {
+      "path": "ActualOldNativeFixedPathWick432.lean",
+      "sha256": "c703a1d16ca496b87be88957cac814357c19a8f0d5e57696ecde8354909c34bd",
+      "origin": "index-view/n1/research/native_referee_source_packet189_20270102/AuthorActualCanonicalAlignedW1Integral/ActualOldNativeFixedPathWick432.lean",
+      "deps": [
+        "OriginalActualCompletePathMatrix948",
+        "OriginalActualCompleteThreeListPrice948",
+        "OriginalActualGeneratedComponentWickCore851"
+      ]
+    },
+    "OriginalActualCompleteNeumannPath948": {
+      "path": "OriginalActualCompleteNeumannPath948.lean",
+      "sha256": "9fabc22b5ea7a9979ed82a022b59a0eaf20df2774902b3a0e7b8987eadc55d96",
+      "origin": "index-view/n1/research/target_many_fields_20261231/research/OriginalActualCompleteNeumannPath948.lean",
+      "deps": [
+        "OriginalActualCompleteThreeListPrice948"
+      ]
+    },
+    "OriginalActualCompleteContinuedPath948": {
+      "path": "OriginalActualCompleteContinuedPath948.lean",
+      "sha256": "fb846e95729545397a7ac44bbb66dd77590cebd0fbb89079d478da5535ff54f1",
+      "origin": "index-view/n1/research/target_many_fields_20261231/research/OriginalActualCompleteContinuedPath948.lean",
+      "deps": [
+        "OriginalActualCompleteThreeListPrice948"
+      ]
+    },
+    "OriginalActualThreeListPhysicalPaths851": {
+      "path": "OriginalActualThreeListPhysicalPaths851.lean",
+      "sha256": "d079281c790c7d0763f084ec925548372310b079bae65963448f3774a25006c7",
+      "origin": "index-view/n1/research/target_many_fields_20261231/research/OriginalActualThreeListPhysicalPaths851.lean",
+      "deps": [
+        "OriginalActualCompleteNeumannPath948",
+        "OriginalActualCompleteContinuedPath948"
+      ]
+    },
+    "OriginalActualThreeListOpenPairPaths851": {
+      "path": "OriginalActualThreeListOpenPairPaths851.lean",
+      "sha256": "315d7a200dac4fa11959f1807aa82eef57e5c0a517fe5b8cec835408a1bd985a",
+      "origin": "index-view/n1/research/target_many_fields_20261231/research/OriginalActualThreeListOpenPairPaths851.lean",
+      "deps": [
+        "OriginalActualThreeListPhysicalPaths851"
+      ]
+    },
+    "ActualOldNativeFixedThreeListWick432": {
+      "path": "ActualOldNativeFixedThreeListWick432.lean",
+      "sha256": "5b89070f4c90af83f92b87430c8d4fc8143143bb2b4ba091eeec16d2e8dc2a77",
+      "origin": "index-view/n1/research/native_referee_source_packet189_20270102/AuthorActualCanonicalAlignedW1Integral/ActualOldNativeFixedThreeListWick432.lean",
+      "deps": [
+        "ActualOldNativeFixedPathWick432",
+        "OriginalActualThreeListOpenPairPaths851"
+      ]
+    },
+    "ActualOldNativeFixedPathObservable432": {
+      "path": "ActualOldNativeFixedPathObservable432.lean",
+      "sha256": "d993fd31d366fc65110efc7f90310a12341905dabc2aabb2e608c7c56b2084d1",
+      "origin": "index-view/n1/research/native_referee_source_packet189_20270102/AuthorActualCanonicalAlignedW1Integral/ActualOldNativeFixedPathObservable432.lean",
+      "deps": [
+        "ActualOldNativeFixedPathWick432"
+      ]
+    }
+  }
+}
