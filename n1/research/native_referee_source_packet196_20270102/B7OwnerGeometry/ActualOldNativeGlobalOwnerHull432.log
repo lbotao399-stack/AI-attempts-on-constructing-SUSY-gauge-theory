@@ -1,0 +1,6 @@
+'Step17Source.Occupied.Marked.actualOldNativeGlobalFullOwnerRosterMem432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeGlobalOwnerHaloSubset432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

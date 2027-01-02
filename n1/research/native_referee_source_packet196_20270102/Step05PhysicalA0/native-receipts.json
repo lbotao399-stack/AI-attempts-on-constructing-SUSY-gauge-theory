@@ -1,0 +1,61 @@
+[
+  {
+    "module": "Step05ActualNativeDirectActualA0CellLimit432",
+    "sourceSHA256": "d8b266f0bafc878f68792f10c4060f8f9d08eb685de960b2240a4bbb293c1b2d",
+    "logSHA256": "7207b394c37acc5f3e7ccd7ee37b97b9f8a148ff792f626a779dc1489fdcb6d0",
+    "objectSHA256": "57e5dbbbeb760810b5ae965bd3d764318317d0d0bc5da1330d7486fb4f670fb3",
+    "axiomReports": 2,
+    "imports": [
+      "Step05ActualNativeDirectCoverPointLimit432",
+      "ActualOldBareRealHistoryCore432",
+      "ActualOrdinaryA0PhysicalScalarAbsCore432"
+    ]
+  },
+  {
+    "module": "Step05ActualNativeDirectActualA0CellWeighted432",
+    "sourceSHA256": "208ee42c0ba7c4107f0531b1c02cf1595f77bae8fa022b1a6b685e624bb136ca",
+    "logSHA256": "d80e9d45a8d90f309f7097a7c78614095ecd768e3b6a58906a805b3848e57d9e",
+    "objectSHA256": "172fd4301b1743fb11f652c6376a29ef9badf7a976610a9559636d2fcefef209",
+    "axiomReports": 2,
+    "imports": [
+      "Step05ActualNativeDirectActualA0CellLimit432",
+      "ActualOldNativeA0UniformContourDelta432",
+      "Step05ActualNativeDirectCoverWeighted432"
+    ]
+  },
+  {
+    "module": "Step05ActualNativeOriginalA0AllCellWeightedLimit432",
+    "sourceSHA256": "1e9e16a1ceb9111872d355228670dfb585404c0bd1a005c434bda1fc8c59e467",
+    "logSHA256": "8ea27c754f51512582f0f4af1a4290a50b2b62333ef7f88a18090ab14334b348",
+    "objectSHA256": "b94424621d8d25627eb8043d12232e3bb532027b79ddce5dd3cd5c4866bb5fa4",
+    "axiomReports": 2,
+    "imports": [
+      "Step05ActualNativeOriginalA0StoredMatrixCore432",
+      "Step05ActualNativeDirectActualA0CellWeighted432"
+    ]
+  },
+  {
+    "module": "Step05ActualNativeOriginalA0TensorSubstitutionLimit432",
+    "sourceSHA256": "e5d3529e985c77a4248cbc6d1873eca69dfa93ba7e15d2c20b61fc734baf0a24",
+    "logSHA256": "b7e1c884e45de70fc432b2ef3ab8fbb89e4aef2a3beeab01dc40f122150e9639",
+    "objectSHA256": "a72e9b80e53c025638d7bfad9ce6b51fcfb05b1c13474e300aa4a565ba7c5467",
+    "axiomReports": 1,
+    "imports": [
+      "Step05ActualNativeOriginalA0AllCellWeightedLimit432",
+      "Step05ActualNativePhysicalTensorSubstitutionCauchy432",
+      "ActualHistoryUniformAdmissionRoster432"
+    ]
+  },
+  {
+    "module": "Step05ActualNativeOriginalA0RootAggregateLimit432",
+    "sourceSHA256": "a7228c4aa8d825b8ea0c9123c570bbb7d4b15faefe65f9a11c8bd1d5f97e5a26",
+    "logSHA256": "a630a086b54a506e0a0d380c7ab5224b361c5ca46427fa211faa2cbc4377109d",
+    "objectSHA256": "c748078d06d430d179cfe65ebf21a33f2f1a3f085e7ae01e726e759d4dec12d5",
+    "axiomReports": 1,
+    "imports": [
+      "Step05ActualNativeOriginalA0TensorSubstitutionLimit432",
+      "Step05ActualNativeRootPinSubstitution432",
+      "Step05ActualNativePhysicalCubicForceExchangeLimit432"
+    ]
+  }
+]

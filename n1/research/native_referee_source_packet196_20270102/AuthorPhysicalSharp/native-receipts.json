@@ -1,0 +1,37 @@
+[
+  {
+    "module": "ActualOldNativeFirstPhysicalSharpCoeffMeasurable432",
+    "sourceSHA256": "64946aa8767185adf4032c72d97f5444a841c2d09829e3322977f5d0c734e87c",
+    "logSHA256": "7571698e94ed8bdaf05fbdafa432b1035404f2ce0933c446d80a250614531a44",
+    "objectSHA256": "70993a35e058d05d89617623108cac601bc52ba431233291edbaa3ff23fb8199",
+    "axiomReports": 24,
+    "imports": [
+      "ActualOldNativeFirstPathShapes432",
+      "ActualOldNativeFixedCountableCoeffMeasurable432",
+      "ActualOldNativePhysicalPrimitiveCoeffMeasurable432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstPhysicalFixedObserver432",
+    "sourceSHA256": "3b88777c31cf044dacfe77bd219ae3f8429125f7115fc5dbc3b4444a7317bf52",
+    "logSHA256": "e8daed481899be155be1330013ea4d46f8d011f30f6422abb268278eae1ac7e7",
+    "objectSHA256": "0d0716fc7e6b938d1dbb9acef946c416629bc996240d2e2d897f3ad6564b1200",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeFirstPhysicalSharpCoeffMeasurable432",
+      "ActualOldNativeFixedThreeListMeasurable432",
+      "ActualOldNativeFixedPathObservableMeasurable432"
+    ]
+  },
+  {
+    "module": "ActualOldNativePhysicalCompactClipBorel432",
+    "sourceSHA256": "f2a39bc78ce4ba7b93cdbd3ef16d458da21663ef5a4421304075d2076c07f5c0",
+    "logSHA256": "894f0a987cf8812840c01de31a9b87dc7d30a871bd4a4dab953bf627d615c576",
+    "objectSHA256": "6f212622a2a132cebeb9a9ce07509f38465e86382757a1da2d64f2357ed6298a",
+    "axiomReports": 1,
+    "imports": [
+      "OriginalActualRepairCompactAngle851",
+      "ActualOldNativePhysicalPrimitiveContinuous432"
+    ]
+  }
+]
