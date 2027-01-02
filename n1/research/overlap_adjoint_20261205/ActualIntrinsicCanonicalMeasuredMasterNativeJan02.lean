@@ -361,6 +361,32 @@ numerical values never enter the integral. -/
 def actualIntrinsicCanonicalPhysicalScalarJan02:ActualHeldPathFamily (Used→ℝ) NS NS:=
   actualOldNativeCoarseHeldPath432 M C.cutC SLauthor
 
+variable (regionLength regionPower regionAd regionBareDegree regionTailDegree:ℕ)
+local notation "Pick"=>ActualIntrinsicCanonicalRegionPickedJan02 S V v cut Qcopy bits b priority prior d0 χ
+  regionLength regionPower regionAd regionBareDegree regionTailDegree
+local notation "Rsel" j=>actualIntrinsicCanonicalRegionSelectionJan02 S V v cut Qcopy bits b priority prior d0 χ
+  regionLength regionPower regionAd regionBareDegree regionTailDegree j
+
+/-- Numerical selected original Duhamel comparison word, on
+the SAME physical repaired fine endpoints as W/D/SL. The
+original complete physical region rank is never renumbered
+by its position in the local trace. -/
+def actualIntrinsicCanonicalPhysicalRegionWordJan02(p:Pick)(z:Used→ℝ):ActualOldDuhamelReadWord432 FS Read:=
+  actualExplicitMasterRegionPhysicalWordJan02 T prior Fm Vm regionOf rF rVs query p.1
+    (Rsel p.1) Fc Vsc p.2 z
+
+def actualIntrinsicCanonicalPhysicalRegionPricedJan02(p:Pick)
+    (price:ℝ)
+    (hprice:∀z:Used→ℝ,‖(actualExplicitMasterRegionPhysicalWordJan02 T prior Fm Vm regionOf rF rVs query p.1
+      (Rsel p.1) Fc Vsc p.2 z).term.1‖≤price):
+    ActualOldPricedNumberedWord432 FS Read (Used→ℝ):=
+  ⟨fun z=>actualExplicitMasterRegionPhysicalWordJan02 T prior Fm Vm regionOf rF rVs query p.1
+      (Rsel p.1) Fc Vsc p.2 z,
+    actualExplicitMasterRegionRawJan02 T prior Fm Vm regionOf rF rVs query p.1 (Rsel p.1) p.2,
+    fun z=>actualExplicitMasterRegionPhysicalRawJan02 T prior Fm Vm regionOf rF rVs query p.1
+      (Rsel p.1) Fc Vsc p.2 z,
+    price,hprice⟩
+
 end ActualCanonicalNumeric
 
 section ActualLocalHeader
