@@ -1,0 +1,15 @@
+TargetBareCloverRadialActualWordUniform432.lean:34:22: warning: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  simp [no̵r̵m̵_̵m̵u̵l̵,̵n̵eg_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverRadialActualWordUniform432.lean:93:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+TargetBareCloverRadialActualWordUniform432.lean:100:53: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TargetBareClover.radialGaugeWordHasDeriv432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBareClover.radialActualFirstWordTsum432' depends on axioms: [propext, Classical.choice, Quot.sound]
