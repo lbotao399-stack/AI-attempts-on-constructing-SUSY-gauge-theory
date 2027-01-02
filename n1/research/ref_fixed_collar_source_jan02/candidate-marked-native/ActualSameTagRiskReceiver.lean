@@ -352,6 +352,103 @@ lemma receiver_measurable {F:InkD n} (hf:Measurable F)(b:Bool):
         ((continuous_apply (seenPair b i j)).comp continuous_subtype_val))
   exact Continuous.subtype_mk ((Pastry.twinC true false).comp h) _
 
+
+-- The direct physical gauge intertwiner, in the actual original
+-- Rock×Slot block order. No gauge averaging or arbitrary scalar source.
+def block (A:Op (Single n))(x y:Rock n):Op SU.Slot :=
+  Matrix.of fun i j=>A (x,i) (y,j)
+
+lemma block_converted (u:Ket SU.Aux)(b:Bool)(A:Cipher n)(x y:Rock n):
+    block (converted b A) x y =
+      if b then Oath.SameTag.turnTrue (SU.Pair.fullM u) (mileT x y true true A)
+      else Oath.SameTag.turnFalse (SU.Pair.fullM u) (mileT x y false false A) := by
+  ext i j
+  cases b
+  · change signC i * portB A.val (false,x,flipC i) (false,y,j)=
+      (SU.Pair.fullM u*mileT x y false false A) i j
+    rw [Matrix.mul_apply,sum_eq_single (flipC i)]
+    · rw [J_entry,if_pos (flipC_involutive i).symm,signC_flip]
+      rfl
+    · intro l _ hl
+      have hn:i≠flipC l := fun e=>hl ((flipC_involutive l).symm.trans (congrArg flipC e).symm)
+      simp [J_entry,hn]
+    · simp
+  · change signC j * portB A.val (true,x,i) (true,y,flipC j)=
+      (mileT x y true true A*star (SU.Pair.fullM u)) i j
+    rw [Matrix.mul_apply,sum_eq_single (flipC j)]
+    · rw [Matrix.star_apply,J_entry,if_pos (flipC_involutive j).symm,signC_flip]
+      simp [signC,mul_comm,mileT]
+    · intro l _ hl
+      have hn:j≠flipC l := fun e=>hl ((flipC_involutive l).symm.trans (congrArg flipC e).symm)
+      simp [Matrix.star_apply,J_entry,hn]
+    · simp
+
+lemma block_tradew (g:Seat n→SU.E)(A:Op (Single n))(x y:Rock n):
+    block ((tradew n g).val*A*star (tradew n g).val) x y =
+      (SU.matter (g (node x.1))).val * block A x y *
+      star (SU.matter (g (node y.1))).val := by
+  ext i j
+  simp only [block,Matrix.mul_apply,Matrix.of_apply]
+  rw [Fintype.sum_prod_type,sum_eq_single y]
+  · apply sum_congr rfl
+    intro l _
+    simp only [Matrix.star_apply,tradew,jump_apply,Equiv.refl_apply,if_pos rfl]
+    rw [Fintype.sum_prod_type,sum_eq_single x]
+    · congr 1
+      apply sum_congr rfl
+      intro k _
+      simp [tradew,jump_apply]
+    · intro z _ hz
+      apply sum_eq_zero
+      intro k _
+      simp [tradew,jump_apply,hz,Ne.symm hz]
+    · simp
+  · intro z _ hz
+    apply sum_eq_zero
+    intro l _
+    simp [Matrix.star_apply,tradew,jump_apply,hz,Ne.symm hz]
+  · simp
+
+lemma converted_gauge {u:Ket SU.Aux}(hu:‖u‖=1)(b:Bool)(g:Seat n→SU.E)(A:Cipher n):
+    converted b (paintR false false (tradew n g) A)=
+      (tradew n g).val*converted b A*star (tradew n g).val := by
+  have hJ:= (SU.Pair.full_laws u hu).2.2
+  obtain ⟨hJ1,hJ2⟩:=Unitary.mem_iff.mp hJ
+  have he (x y:Rock n):block (converted b (paintR false false (tradew n g) A)) x y =
+      block ((tradew n g).val*converted b A*star (tradew n g).val) x y := by
+    rw [block_tradew,block_converted u,block_converted u]
+    let U:=SU.matter (g (node x.1))
+    let V:=SU.matter (g (node y.1))
+    cases b
+    · simp only [if_false]
+      rw [iceB]
+      change Oath.SameTag.turnFalse (SU.Pair.fullM u)
+        (cc U.val * mileT x y false false A * (cc V.val)ᵀ) = _
+      change Oath.SameTag.turnFalse (SU.Pair.fullM u)
+        (U.val.map star * mileT x y false false A * (V.val.map star)ᵀ) = _
+      exact Oath.SameTag.false_to_mixed _ _ _ _
+        (Oath.SameTag.transposeUnitary U)
+        (Oath.SameTag.Jc_invariant u (g (node x.1)))
+    · simp only [if_true]
+      rw [iceB]
+      change Oath.SameTag.turnTrue (SU.Pair.fullM u)
+        (U.val * mileT x y true true A * V.valᵀ) = _
+      exact Oath.SameTag.true_to_mixed _ _ _ _ hJ1 hJ2
+        (Unitary.mem_iff.mp V.property).1
+        (Oath.SameTag.Jc_invariant u (g (node y.1)))
+  ext ⟨x,i⟩ ⟨y,j⟩
+  exact congrArg (fun M:Op SU.Slot=>M i j) (he x y)
+
+lemma receiver_gauge {u:Ket SU.Aux}(hu:‖u‖=1)
+    {F:InkD n}(h:∀ V g,F (gauge g V)=paintR false false (tradew n g) (F V))
+    (b:Bool)(V:Pane n)(g:Seat n→SU.E):
+    receiver b F (gauge g V) = paintR false false (tradew n g) (receiver b F V) := by
+  unfold receiver
+  rw [h,converted_gauge hu]
+  change Hest.boat _ = paintR false false (tradew n g) (Hest.boat _)
+  rw [Hest.sailR]
+  rfl
+
 /-- This theorem assembles the actual PressB fields from the original
 even producer. The only separate argument is the direct gauge
 intertwiner, whose finite-matrix proof is specified in the source note.
@@ -366,5 +463,12 @@ lemma receiver_press {P:BudgetPoint}{X:Hub n}{F:InkD n}{h v:ℝ}
   obtain ⟨k,hk,hbed,hprice⟩:=he.worth
   exact ⟨mixedPrice b k,mixedPrice_nonneg b k hk,receiver_bed hbed b,
     (price_double b k hk hh).trans (mul_le_mul_of_nonneg_left hprice (by norm_num))⟩
+
+
+lemma receiver_press_actual {u:Ket SU.Aux}(hu:‖u‖=1)
+    {P:BudgetPoint}{X:Hub n}{F:InkD n}{h v:ℝ}
+    (he:EvenSource.EvenPressB P X F h v)(hh:0≤h)(b:Bool):
+    PressB P X (receiver b F) h (2*v) :=
+  receiver_press he hh b (fun V g=>receiver_gauge hu he.gaugeV b V g)
 
 end YM.CF.Prism.SameTagRisk

@@ -71,3 +71,12 @@ separate argument (mathematical finite-matrix identity above).
 All Lean declarations remain source candidates; no compile claim.
 The independent checker exhausts ten mask/tariff domains and eighty
 arbitrary integer jet conversion tables, including diagonal collisions.
+
+The native gauge receipt is now implemented by `block_converted`,
+`block_tradew`, `converted_gauge`, and `receiver_gauge`: the actual
+tradew is a block-diagonal jump (not an arbitrary mixed colour kernel),
+and both same-type blocks transform under the genuine Prism.iceB.
+The previous separate gauge premise is discharged in
+`receiver_press_actual` with the actual constant pairing from Pair.
+This remains uncompiled, and the explicit proof script is subject to
+normal namespace/elaboration repairs once native objects are built.
