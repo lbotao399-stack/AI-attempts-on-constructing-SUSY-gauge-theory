@@ -292,6 +292,40 @@ theorem actualExplicitCompleteGlobalOptionalRawJan02
       actualOldCompleteRawReadUnion432,h0]
   · exact False.elim h
 
+/-- Every genuine raw token in the fixed original key read
+prefix is an actual fine raw input of the complete branch
+registry, BEFORE the original physical owner graph. -/
+theorem actualExplicitCompleteGlobalRawTokenJan02
+    (I0:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)
+    (A C:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 A C)(bs:List(Bs×Bs))
+    (k:Key)(e:Link N.val)
+    (he:ActualOldPhysicalRead432.raw e∈globalReads k)
+    (h:(actualExplicitCompleteGlobalBranchJan02 D SLog mult sites r Kset O L cutN read0 keys
+      W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w
+      rD rS globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+      admitted I0 cs j A C d bs).table.admissible):
+    e∈(actualExplicitCompleteGlobalBranchJan02 D SLog mult sites r Kset O L cutN read0 keys
+      W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w
+      rD rS globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+      admitted I0 cs j A C d bs).keyRaw k:=by
+  classical
+  unfold actualExplicitCompleteGlobalBranchJan02 at h ⊢
+  split at h ⊢
+  · unfold actualOldRHSCompleteFineRawRead432 ActualOldPhysicalRead432.fullRawSet actualOldCompleteRawReadUnion432
+    apply Finset.mem_union_left
+    apply Finset.mem_union_left
+    apply Finset.mem_union_left
+    unfold ActualOldPhysicalRead432.rawSet
+    apply List.mem_toFinset.mpr
+    apply List.mem_filterMap.mpr
+    refine ⟨.raw e,?_,rfl⟩
+    change _∈_++_
+    apply List.mem_append_left
+    apply List.mem_append_left
+    unfold actualExplicitGlobalBranchBaseReadsJan02
+    simp [List.mem_append,he]
+  · exact False.elim h
+
 theorem actualExplicitCompleteGlobalWindowJan02
     (I0:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)
     (A C:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 A C)(bs:List(Bs×Bs))

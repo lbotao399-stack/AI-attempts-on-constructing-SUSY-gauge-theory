@@ -88,6 +88,12 @@ import ActualExplicitPostPriceAtJan02
 import ActualExplicitSelectedWickScoreMassJan02
 import ActualExplicitFiniteColorPricePullJan02
 import ActualExplicitSharpNineMajorantsJan02
+import ActualCorrectedPostGeometricSourceJan02
+import ActualExplicitPostProtectedGradeLedgerJan02
+import ActualExplicitPostHeldLocalJan02
+import ActualExplicitFreshQcopyJan02
+import ActualCorrectedProtectedPostAnalyticJan02
+import ActualCorrectedOutputSclUnmaskedJan02
 import ActualOldOneUsedRatioHitFromActualGlobal432
 import ActualOldNativeAllChannelSupportRadius432
 import ActualOldNativeSharedLiftStageRadius432
@@ -157,7 +163,7 @@ local instance : NeZero M.val:=⟨M.ne_zero⟩
 local instance : PseudoMetricSpace (NativeSite M.val):=nativeCoarseMetric M.val
 
 local notation "Read" => OldPhysicalRead (N:=N)(M:=M)
-variable {TagA TagB Pad:Type}[Fintype TagA][Nonempty TagA][Fintype TagB][Nonempty TagB]
+variable {TagA TagB Pad:Type}[Fintype TagA][Nonempty TagA][Fintype TagB][Nonempty TagB][Fintype Pad]
 open XuGap.ActualCompleteRepairTreeLiftSeamSource
 variable (sample:ActualOldReverseWholeRawSample432 M.val TagA TagB FrameOrder (Link N.val) Pad)
 variable (S:ActualExplicitClassicalGaugeCarrierJan02 N M Read J)
@@ -1933,134 +1939,334 @@ variable (globalELocalGeometry:(k:Key)→IndependentSource k→List (ℕ×Bs×Fi
 local notation "PostRole" => ActualOldSelectedPostRole432 DMn SLMn
 local notation "postKey" k=>actualOldSelectedPostRoleOfKey432 DMn SLMn mult Bset Kset O k
 
-def actualExplicitMasterPostRegularCandidateJan02(k:Key):Bool:=
-  match postKey k with
+def actualExplicitMasterPostRegularCandidateRoleJan02(u:PostRole):Bool:=
+  match u with
   | none=>false
   | some (.inl _)=>true
   | some (.inr p)=>match p.2 with
     | .inl _=>true
     | .inr _=>false
 
-def actualExplicitMasterPostRootJan02(k:Key):NativeSite M.val:=
-  match postKey k with
+def actualExplicitMasterPostRootRoleJan02(u:PostRole):NativeSite M.val:=
+  match u with
   | none=>0
   | some (.inl p)=>toNativeSite p.1.1
   | some (.inr p)=>toNativeSite p.1.1
 
-def actualExplicitMasterPostPathWeightJan02(k:Key):ℝ:=
-  match postKey k with
+def actualExplicitMasterPostPathWeightRoleJan02(u:PostRole):ℝ:=
+  match u with
   | none=>1
   | some (.inl p)=>DMn.shape.weight p.1 p.2.1 p.2.2
   | some (.inr p)=>SLMn.shape.weight p.1 p.1 p.2
 
--- Original chosen connected-length cutoff c_L b, fixed prior
--- to every numerical value. Weight is the native geometric
--- path weight (including actual grouped direct transport).
--- To identify this test with the original integer length cut
--- the genuine original exp(a*length) path receipt is required.
+-- Direct original numerical geometry tokens, emitted by the
+-- SAME post path grammar with geometric callbacks before
+-- raw repair/assignment/negative-test expansion. This is
+-- a real immutable source registry, including repeated path
+-- occurrences. The caller must prove its decoder correspondence
+-- to the existing literal path labels; no arbitrary length
+-- callback and no inference from scalar path weights.
+-- Direct numerical geometry of the exact existing corrected master.
+-- Values are structural only. Read callbacks are changed BEFORE
+-- raw repair/reference and decision-read enlargement.
+local notation "postGeoX" => centeredFineOfOriginal N C.gaugeStep.L C.cutF
+  (rawColumn C.gaugeStep.L (fun _=>1) (fun _=>1) F0 d0 χ)
+local notation "postGeoF" => centeredFineOfOriginal N C.gaugeStep.L C.cutF masterFineField
+local notation "postGeoW" => centeredCoarseOfOriginal M C.cutC (fun _=>1)
+local notation "postGeoCutF" => actualCenteredFineCut N C.gaugeStep.L C.cutF
+local notation "postGeoCutC" => actualCenteredCoarseCut M C.cutC
+local notation "postGeoRX" => fineReadOfOriginal N C.gaugeStep.L C.cutF
+  (fun e:Link N.val=>[ActualOldPhysicalRead432.column e])
+local notation "postGeoRF" => fineReadOfOriginal N C.gaugeStep.L C.cutF repaired
+local notation "postGeoRC" => coarseReadOfOriginal M C.cutC coarse
+local notation "postGeoGin" => explicitIncomingBank prior C.spinStep postGeoF postGeoCutF postGeoRF C.a
+local notation "postGeoGout" => explicitGraphBank (generatedOut m prior) postGeoW postGeoCutC
+  postGeoRC C.gaugeStep.L C.a
+local notation "postGeoD" => actualCorrectedSymGraphExplicitJan02 C.spinHs C.spinStep
+  postGeoX postGeoF postGeoW postGeoCutF postGeoCutC C.η C.K C.a
+  postGeoRX postGeoRF postGeoRC postGeoGin postGeoGout ω
+local notation "postGeoCL" => actualCorrectedSymContourExplicitJan02 C.spinHs C.spinStep
+  postGeoX postGeoF postGeoW postGeoCutF postGeoCutC C.η C.K C.a
+  postGeoRX postGeoRF postGeoRC postGeoGin ω
+local notation "postGeoFlatCL" => actualCorrectedSymContourExplicitJan02 C.spinHs C.spinStep
+  (fun _=>1) (fun _=>1) (fun _=>1) postGeoCutF postGeoCutC C.η C.K C.a
+  postGeoRX postGeoRF postGeoRC (postGeoGin.scale 0) ω
+local notation "postGeoPair" =>(actualCorrectedSymCompressionResolventBetweenIsoJan02
+  C.spinHs C.spinStep postGeoX (fun _=>1) postGeoF (fun _=>1) postGeoW (fun _=>1)
+  postGeoCutF postGeoCutC C.η C.K C.a
+  postGeoRX postGeoRX postGeoRF postGeoRF postGeoRC postGeoRC
+  postGeoGin (postGeoGin.scale 0) ⟨fun _ _=>Equiv.refl _,fun _ _ _=>rfl⟩ ω ω 0 0).shape
+
+-- Literal structural independence of every full numbered path
+-- from read callbacks. The prior Option determines the actual
+-- shape before this definitional relabel; the fields are the
+-- SAME master fields. No assumption coefficient/read equality.
+def actualExplicitMasterPostGeoDShapeJan02(i j:SpinSite M):
+    BM.graph.Path i j≃postGeoD.Path i j:=by
+  cases prior <;> exact Equiv.refl _
+
+def actualExplicitMasterPostGeoLogShapeJan02(i:SpinCompression N M):
+    (BM.contour.bank 0).Path i i≃(postGeoCL.bank 0).Path i i:=by
+  cases prior <;> exact Equiv.refl _
+
+def actualExplicitMasterPostDirectGraphReadsJan02(i j:PS)
+    (p:DM0.bank.Path i j):List Read:=
+  let u:=(masterSlot i).1
+  let v:=(masterSlot j).1
+  postGeoD.reads u v (actualExplicitMasterPostGeoDShapeJan02 u v p.val)
+
+local notation "postGeoIRead" => coarseReadOfOriginal N C.cutF repaired
+local notation "postGeoIReads" => explicitScalarParentReads masterIfine C.spinStep C.cutF C.cutC
+  (explicitIReads Rin masterOldF postGeoIRead keepRi keepJi C.cutF 1 C.a C.gaugeHs priorScalar.σ)
+
+-- Exactly original SLbase disjoint path branches. Direct Scl
+-- list retains both ordered paths and all numerical face reads,
+-- not its raw selector/negative-test-only enlargement.
+def actualExplicitMasterPostDirectScalarReadsJan02(i j:PS)
+    (p:SLmaster.Path i j):List Read:=
+  match p with
+  | .inr _=>[]
+  | .inl q=>match q with
+    | .inl (.inl (.inl (.inl k)))=>
+      explicitRReads Rout masterRfield postGeoRC keepRo C.cutC C.spinStep.L C.a i j k
+    | .inl (.inl (.inl (.inr k)))=>
+      explicitJReads masterRfield postGeoRC keepJo C.cutC C.spinStep.L C.a
+        (C.gaugeHs++[C.gaugeStep]) C.row.σout i j k
+    | .inl (.inl (.inr k))=>
+      let u:=k.val.val.1
+      let q:=actualExplicitMasterPostGeoLogShapeJan02 u k.val.val.2
+      (postGeoCL.bank 0).reads u u q++
+        (postGeoFlatCL.bank 0).reads u u (postGeoPair u u q)
+    | .inl (.inr k)=>
+      (actualCorrectedSclDirectNumericLinksJan02 S meshes k.val.val).map ActualOldPhysicalRead432.coarse
+    | .inr k=>postGeoIReads i j k
+
+def actualExplicitMasterPostDirectTokensJan02(u:PostRole):List Read:=
+  match u with
+  | none=>[]
+  | some (.inl p)=>actualOldNativeCoarseHeldReads432 M C.cutC DM
+      actualExplicitMasterPostDirectGraphReadsJan02 p.1 p.2.1 p.2.2
+  | some (.inr p)=>actualOldNativeCoarseHeldReads432 M C.cutC SLM
+      actualExplicitMasterPostDirectScalarReadsJan02 p.1 p.1 p.2
+
+local notation "postDirectTokens"=>actualExplicitMasterPostDirectTokensJan02
+
 variable (postCut postRect:ℝ)
-def actualExplicitMasterPostLengthEligibleJan02(k:Key):Bool:=
-  actualExplicitMasterPostRegularCandidateJan02 k &&
-    decide (actualExplicitMasterPostPathWeightJan02 k≤Real.exp (C.a*postCut*r))
+def actualExplicitMasterPostConnectedLengthRoleJan02(u:PostRole):ℕ:=
+  ((postDirectTokens (u)).map fun t=>match t with
+    | .raw _=>1
+    | .column _=>1
+    | .incoming _=>1
+    | .coarse _=>C.gaugeStep.L
+    | .fineSite _=>0
+    | .coarseSite _=>0).sum
 
-def actualExplicitMasterPostRectangleJan02(k:Key):Finset (NativeSite M.val):=by
+def actualExplicitMasterPostLengthEligibleRoleJan02(u:PostRole):Bool:=
+  actualExplicitMasterPostRegularCandidateRoleJan02 u &&
+    decide ((actualExplicitMasterPostConnectedLengthRoleJan02 u:ℝ)≤postCut*r)
+
+def actualExplicitMasterPostRectangleRoleJan02(u:PostRole):Finset (NativeSite M.val):=by
   classical
-  exact Finset.univ.filter (fun y=>dist y (actualExplicitMasterPostRootJan02 k)≤postRect*r)
+  exact Finset.univ.filter (fun y=>dist y (actualExplicitMasterPostRootRoleJan02 u)≤postRect*r)
 
--- Complete actual extra b/a profile/axial route arguments of
--- the genuine short unmasked source, to be supplied from the
--- actual physical worker before the graph. It is an immutable
--- path-label read registry, not an arbitrary numerical guard.
-variable (postProtectedReads:PostRole→List Read)
-def actualExplicitMasterPostPhysicalReadsJan02(k:Key):List Read:=
-  actualOldSelectedPostRoleReads432 DMn SLMn rGraphMaster rScalarMaster (postKey k) ++
-    if actualExplicitMasterPostLengthEligibleJan02 k then postProtectedReads (postKey k) else []
+def actualExplicitMasterPostExteriorSitesRoleJan02(u:PostRole):Finset (Site M.val):=
+  match u with
+  | some (.inl p)=>{p.1.1,p.2.1.1}
+  | _=>∅
 
-def actualExplicitMasterPostFullFineJan02(k:Key):Finset (Link N.val):=
-  actualOldRHSCompleteFineRawRead432 RF C.forest (actualExplicitMasterPostPhysicalReadsJan02 k) ∅
+def actualExplicitMasterPostHullRoleJan02(u:PostRole):ActualOldOccupiedShortAxialHull432 N M:=
+  actualCorrectedPostFreshHullJan02 C.gaugeStep.L (fromNativeSite (actualExplicitMasterPostRootRoleJan02 u))
+    (postDirectTokens (u))
 
-def actualExplicitMasterPostFullCoarseJan02(k:Key):Finset (Link M.val):=
-  actualOldRHSCompleteCoarseRawRead432 RC C.gaugeStep.L (actualExplicitMasterPostPhysicalReadsJan02 k) ∅
+def actualExplicitMasterPostProtectedReadsRoleJan02(u:PostRole):List Read:=
+  actualCorrectedPostProtectedReadsJan02 C.gaugeStep.L (actualExplicitMasterPostHullRoleJan02 u)
+    (actualExplicitMasterPostExteriorSitesRoleJan02 u)
 
-def actualExplicitMasterPostStencilJan02(k:Key):Finset (NativeSite M.val):=
-  let rs:=actualExplicitMasterPostPhysicalReadsJan02 k
-  let rr:=actualExplicitMasterPostFullFineJan02 k
-  let cr:=actualExplicitMasterPostFullCoarseJan02 k
+def actualExplicitMasterPostOriginalReadsRoleJan02(u:PostRole):List Read:=
+  actualOldSelectedPostRoleReads432 DMn SLMn rGraphMaster rScalarMaster (u)
+
+-- True old hard numerical raw-link roster BEFORE registering
+-- extra protected b/a arguments or short test metadata.
+def actualExplicitMasterPostRawHardArgumentsRoleJan02(u:PostRole):Finset (Link N.val):=
+  (actualOldRHSCompleteFineRawRead432 RF C.forest (actualExplicitMasterPostOriginalReadsRoleJan02 u) ∅).filter
+    (actualActiveLink sites C.gaugeStep.L r Tree)
+
+def actualExplicitMasterPostPhysicalReadsRoleJan02(u:PostRole):List Read:=
+  actualExplicitMasterPostOriginalReadsRoleJan02 u ++
+    if actualExplicitMasterPostLengthEligibleRoleJan02 u then actualExplicitMasterPostProtectedReadsRoleJan02 u else []
+
+def actualExplicitMasterPostFullFineRoleJan02(u:PostRole):Finset (Link N.val):=
+  actualOldRHSCompleteFineRawRead432 RF C.forest (actualExplicitMasterPostPhysicalReadsRoleJan02 u) ∅
+
+def actualExplicitMasterPostFullCoarseRoleJan02(u:PostRole):Finset (Link M.val):=
+  actualOldRHSCompleteCoarseRawRead432 RC C.gaugeStep.L (actualExplicitMasterPostPhysicalReadsRoleJan02 u) ∅
+
+def actualExplicitMasterPostStencilRoleJan02(u:PostRole):Finset (NativeSite M.val):=
+  let rs:=actualExplicitMasterPostPhysicalReadsRoleJan02 u
+  let rr:=actualExplicitMasterPostFullFineRoleJan02 u
+  let cr:=actualExplicitMasterPostFullCoarseRoleJan02 u
   let B:ActualOrdinaryDecoratedRead N.val M.val:=
     {base:=∅,paths:=[],slots:=∅,comparisonDeletedSlots:=∅,
      positiveTests:=∅,negativeTests:=∅,priorityReads:=∅,repairReads:=∅,tagLawReads:=∅,
      windowReads:=((actualOldComponentCoordinates432 wMaster rr ∅).biUnion wMaster.patch).image
        (fun a=>a.1.1),frozenReads:=∅,
-     outputSupport:={actualExplicitMasterPostRootJan02 k}}
+     outputSupport:={actualExplicitMasterPostRootRoleJan02 u}}
   ordinaryOutputCompleteSupport C.gaugeStep.L
     (actualRHSDecorateOwnerWithMargin RF RC C.forest C.gaugeStep.L rs rr cr xiF xiC cF cC B)
 
 -- Original complete remote donor, one actual post label (not
 -- an extra multiplicity or numerical occurrence).
-local notation "postOne"=>fun (_:Key)=>1
-def actualExplicitMasterPostRemoteRecipeJan02:
+local notation "postOne"=>fun (_:PostRole)=>1
+def actualExplicitMasterPostRemoteRecipeRoleJan02:
     ActualOldWholeSiteRemoteRead432 (N:=N)(M:=M) postOne where
-  stencil c:=actualExplicitMasterPostStencilJan02 c.1
-  short c:=actualExplicitMasterPostLengthEligibleJan02 c.1
-  rectangle c:=actualExplicitMasterPostRectangleJan02 c.1
-  nonTree c:=(actualExplicitMasterPostFullFineJan02 c.1).filter (fun e=>Tree e=false)
+  stencil c:=actualExplicitMasterPostStencilRoleJan02 c.1
+  short c:=actualExplicitMasterPostLengthEligibleRoleJan02 c.1
+  rectangle c:=actualExplicitMasterPostRectangleRoleJan02 c.1
+  nonTree c:=(actualExplicitMasterPostFullFineRoleJan02 c.1).filter (fun e=>Tree e=false)
 
-def actualExplicitMasterPostShortJan02(k:Key):Bool:=
-  if actualExplicitMasterPostLengthEligibleJan02 k then
+def actualExplicitMasterPostShortRoleJan02(u:PostRole):Bool:=
+  if actualExplicitMasterPostLengthEligibleRoleJan02 u then
     actualOldWholeSiteCompleteRemote432 C.gaugeStep.L sites r Tree
-      actualExplicitMasterPostRemoteRecipeJan02 ⟨k,0⟩ else false
+      actualExplicitMasterPostRemoteRecipeRoleJan02 ⟨u,0⟩ else false
 
-def actualExplicitMasterPostSeedQueryJan02(k:Key):Finset (NativeSite M.val):=
-  if actualExplicitMasterPostLengthEligibleJan02 k then
+def actualExplicitMasterPostSeedQueryRoleJan02(u:PostRole):Finset (NativeSite M.val):=
+  if actualExplicitMasterPostLengthEligibleRoleJan02 u then
     actualOldWholeSiteCompleteRemoteQuery432 C.gaugeStep.L r
-      actualExplicitMasterPostRemoteRecipeJan02 ⟨k,0⟩ else ∅
+      actualExplicitMasterPostRemoteRecipeRoleJan02 ⟨u,0⟩ else ∅
 
-def actualExplicitMasterPostFreezeQueryJan02(k:Key):Finset (Link N.val):=
-  if actualExplicitMasterPostLengthEligibleJan02 k then
+def actualExplicitMasterPostFreezeQueryRoleJan02(u:PostRole):Finset (Link N.val):=
+  if actualExplicitMasterPostLengthEligibleRoleJan02 u then
     actualOldWholeSiteFreezeTestLinks432 C.gaugeStep.L r
-      actualExplicitMasterPostRemoteRecipeJan02 ⟨k,0⟩ else ∅
+      actualExplicitMasterPostRemoteRecipeRoleJan02 ⟨u,0⟩ else ∅
 
-def actualExplicitMasterPostClassificationQueryJan02(k:Key):Finset (NativeSite M.val):=by
+def actualExplicitMasterPostClassificationQueryRoleJan02(u:PostRole):Finset (NativeSite M.val):=by
   classical
-  exact if actualExplicitMasterPostLengthEligibleJan02 k then
-    Finset.univ.filter (fun x=>∃y∈actualExplicitMasterPostRectangleJan02 k,dist x y≤620*r)
+  exact if actualExplicitMasterPostLengthEligibleRoleJan02 u then
+    Finset.univ.filter (fun x=>∃y∈actualExplicitMasterPostRectangleRoleJan02 u,dist x y≤620*r)
     else ∅
 
 -- Complete original selected/negative seed queries, nested
 -- incident fine-link freeze and physical forest tag reads.
 -- A negative Sf/Sn bit is not converted to a numerical U read.
-def actualExplicitMasterPostQuerySupportJan02(k:Key):Finset (NativeSite M.val):=
-  let q:=actualExplicitMasterPostSeedQueryJan02 k∪actualExplicitMasterPostClassificationQueryJan02 k
+-- Long has no 600r remote test, but its actual projected
+-- output branch and all true V Bad tests must be registered.
+def actualExplicitMasterPostLongGoodQueryRoleJan02(u:PostRole):Finset (NativeSite M.val):=
+  if actualExplicitMasterPostRegularCandidateRoleJan02 u &&
+      !(actualExplicitMasterPostLengthEligibleRoleJan02 u) then
+    actualExplicitMasterPostStencilRoleJan02 u else ∅
+
+def actualExplicitMasterPostQuerySupportRoleJan02(u:PostRole):Finset (NativeSite M.val):=
+  let q:=actualExplicitMasterPostSeedQueryRoleJan02 u∪actualExplicitMasterPostClassificationQueryRoleJan02 u∪
+    actualExplicitMasterPostLongGoodQueryRoleJan02 u
   q∪(actualCReverseSeedLabels Xseed C.gaugeStep.L id q).biUnion
         (actualCorrectedPossibleSeedSitesJan02 Xseed C.gaugeStep.L id)∪
-    ((actualOldPhysicalLinkEndpoints432 (actualExplicitMasterPostFreezeQueryJan02 k)).image
+    ((actualOldPhysicalLinkEndpoints432 (actualExplicitMasterPostFreezeQueryRoleJan02 u)).image
         (nativeCenteredParent (m:=M.val) C.gaugeStep.L))∪
-    ((actualCPhysicalTreeTagReads C.gaugeStep (actualExplicitMasterPostFreezeQueryJan02 k)).image toNativeSite)
+    ((actualCPhysicalTreeTagReads C.gaugeStep (actualExplicitMasterPostFreezeQueryRoleJan02 u)).image toNativeSite)
 
-def actualExplicitMasterPostQueryReadsJan02(k:Key):List Read:=
-  let q:=actualExplicitMasterPostQuerySupportJan02 k
+def actualExplicitMasterPostQueryReadsRoleJan02(u:PostRole):List Read:=
+  let q:=actualExplicitMasterPostQuerySupportRoleJan02 u
   q.toList.map (fun y=>.coarseSite (fromNativeSite y)) ++
     -- Actual coarse Bad(V) decision tests, not new fine U.
-    ((actualExplicitMasterPostSeedQueryJan02 k∪actualExplicitMasterPostClassificationQueryJan02 k).biUnion
+    ((actualExplicitMasterPostSeedQueryRoleJan02 u∪actualExplicitMasterPostClassificationQueryRoleJan02 u∪
+      actualExplicitMasterPostLongGoodQueryRoleJan02 u).biUnion
       (fun y=>actualOldIncomingFlagCompleteReads432 (fromNativeSite y))).toList.map ActualOldPhysicalRead432.coarse
 
 -- The successful short rectangle receipt proves the entire
 -- actual short source, including new axial/profile words,
 -- fits its prescribed admissible lift. A malformed box is
 -- not reclassified as numerical seed failure.
+theorem actualExplicitMasterPostFailedOwnerRoleJan02(u:PostRole)
+    (h:actualExplicitMasterPostLengthEligibleRoleJan02 u=true)
+    (hfail:actualExplicitMasterPostShortRoleJan02 u=false):
+    ∃s:Seed,∃y∈sites s,y∈actualExplicitMasterPostSeedQueryRoleJan02 u:=by
+  have hf:actualOldWholeSiteCompleteRemote432 C.gaugeStep.L sites r Tree
+      actualExplicitMasterPostRemoteRecipeRoleJan02 ⟨u,0⟩=false:=by
+    simpa [actualExplicitMasterPostShortRoleJan02,h] using hfail
+  simpa [actualExplicitMasterPostSeedQueryRoleJan02,h] using
+    actualOldWholeSiteCompleteRemoteFailed432 C.gaugeStep.L sites r Tree
+      actualExplicitMasterPostRemoteRecipeRoleJan02 ⟨u,0⟩ hf
+
+def actualExplicitMasterPostBranchRoleJan02(u:PostRole):ActualExplicitPostBranchJan02:=
+  if actualExplicitMasterPostRegularCandidateRoleJan02 u=false then .regional
+  else if actualExplicitMasterPostLengthEligibleRoleJan02 u=false then .long
+  else if actualExplicitMasterPostShortRoleJan02 u then .protectedShort else .failedShort
+
+
+def actualExplicitMasterPostRegularCandidateJan02(k:Key):=
+  actualExplicitMasterPostRegularCandidateRoleJan02 (postKey k)
+
+def actualExplicitMasterPostRootJan02(k:Key):=
+  actualExplicitMasterPostRootRoleJan02 (postKey k)
+
+def actualExplicitMasterPostPathWeightJan02(k:Key):=
+  actualExplicitMasterPostPathWeightRoleJan02 (postKey k)
+
+def actualExplicitMasterPostConnectedLengthJan02(k:Key):=
+  actualExplicitMasterPostConnectedLengthRoleJan02 (postKey k)
+
+def actualExplicitMasterPostLengthEligibleJan02(k:Key):=
+  actualExplicitMasterPostLengthEligibleRoleJan02 (postKey k)
+
+def actualExplicitMasterPostRectangleJan02(k:Key):=
+  actualExplicitMasterPostRectangleRoleJan02 (postKey k)
+
+def actualExplicitMasterPostExteriorSitesJan02(k:Key):=
+  actualExplicitMasterPostExteriorSitesRoleJan02 (postKey k)
+
+def actualExplicitMasterPostHullJan02(k:Key):=
+  actualExplicitMasterPostHullRoleJan02 (postKey k)
+
+def actualExplicitMasterPostProtectedReadsJan02(k:Key):=
+  actualExplicitMasterPostProtectedReadsRoleJan02 (postKey k)
+
+def actualExplicitMasterPostOriginalReadsJan02(k:Key):=
+  actualExplicitMasterPostOriginalReadsRoleJan02 (postKey k)
+
+def actualExplicitMasterPostRawHardArgumentsJan02(k:Key):=
+  actualExplicitMasterPostRawHardArgumentsRoleJan02 (postKey k)
+
+def actualExplicitMasterPostPhysicalReadsJan02(k:Key):=
+  actualExplicitMasterPostPhysicalReadsRoleJan02 (postKey k)
+
+def actualExplicitMasterPostFullFineJan02(k:Key):=
+  actualExplicitMasterPostFullFineRoleJan02 (postKey k)
+
+def actualExplicitMasterPostFullCoarseJan02(k:Key):=
+  actualExplicitMasterPostFullCoarseRoleJan02 (postKey k)
+
+def actualExplicitMasterPostStencilJan02(k:Key):=
+  actualExplicitMasterPostStencilRoleJan02 (postKey k)
+
+def actualExplicitMasterPostShortJan02(k:Key):=
+  actualExplicitMasterPostShortRoleJan02 (postKey k)
+
+def actualExplicitMasterPostSeedQueryJan02(k:Key):=
+  actualExplicitMasterPostSeedQueryRoleJan02 (postKey k)
+
+def actualExplicitMasterPostFreezeQueryJan02(k:Key):=
+  actualExplicitMasterPostFreezeQueryRoleJan02 (postKey k)
+
+def actualExplicitMasterPostClassificationQueryJan02(k:Key):=
+  actualExplicitMasterPostClassificationQueryRoleJan02 (postKey k)
+
+def actualExplicitMasterPostQuerySupportJan02(k:Key):=
+  actualExplicitMasterPostQuerySupportRoleJan02 (postKey k)
+
+def actualExplicitMasterPostQueryReadsJan02(k:Key):=
+  actualExplicitMasterPostQueryReadsRoleJan02 (postKey k)
+
+def actualExplicitMasterPostBranchJan02(k:Key):=
+  actualExplicitMasterPostBranchRoleJan02 (postKey k)
+
 theorem actualExplicitMasterPostFailedOwnerJan02(k:Key)
     (h:actualExplicitMasterPostLengthEligibleJan02 k=true)
     (hfail:actualExplicitMasterPostShortJan02 k=false):
-    ∃s:Seed,∃y∈sites s,y∈actualExplicitMasterPostSeedQueryJan02 k:=by
-  have hf:actualOldWholeSiteCompleteRemote432 C.gaugeStep.L sites r Tree
-      actualExplicitMasterPostRemoteRecipeJan02 ⟨k,0⟩=false:=by
-    simpa [actualExplicitMasterPostShortJan02,h] using hfail
-  simpa [actualExplicitMasterPostSeedQueryJan02,h] using
-    actualOldWholeSiteCompleteRemoteFailed432 C.gaugeStep.L sites r Tree
-      actualExplicitMasterPostRemoteRecipeJan02 ⟨k,0⟩ hf
+    ∃s:Seed,∃y∈sites s,y∈actualExplicitMasterPostSeedQueryJan02 k:=
+  actualExplicitMasterPostFailedOwnerRoleJan02 (postKey k) h hfail
 
 local notation "MasterPostExtraReads" k=>
-  (if actualExplicitMasterPostLengthEligibleJan02 k then postProtectedReads (postKey k) else [])++
+  (if actualExplicitMasterPostLengthEligibleJan02 k then actualExplicitMasterPostProtectedReadsJan02 k else [])++
     actualExplicitMasterPostQueryReadsJan02 k
 
 -- Genuine pre-role master gauge/matter metadata; actual raw Scl
@@ -2204,8 +2410,20 @@ theorem actualExplicitMasterScheduledFinePlateauJan02:
   exact gaugePlan.hFinePlateau gaugePlanReceipt.J C.gaugeStep.J
     gaugePlanReceipt.J_le gaugePlanReceipt.hJK
 
+/-- Fresh chronological caller uses the actual literal native
+T0 label type. This generic source's same-type receipt is
+instantiated by rfl there, not an arbitrary label permutation.
+The same original sample decode is transported through it. -/
+def actualExplicitMasterFreshQcopyJan02
+    (hI:I=ActualOldNativeT0Label432 C.gaugeStep.L C.gaugeStep.J):Config M.val:=
+  actualExplicitFreshQcopyJan02 sample C.gaugeStep C.hNM V
+    (fun x t=>(cast hI (axialDecode x t).1,(axialDecode x t).2))
+    (fun e t=>cast hI (member e t)) decode δF δQ Cn hδ
+
 local notation "actualStageLegality"=>
   actualGaugeScheduleLegal ∧ 0<κmin ∧
+  (∃hI:I=ActualOldNativeT0Label432 C.gaugeStep.L C.gaugeStep.J,
+    Qcopy=actualExplicitMasterFreshQcopyJan02 hI) ∧
   (∀k,actualExplicitMasterPostLengthEligibleJan02 k=true→
     actualExplicitMasterPostStencilJan02 k⊆actualExplicitMasterPostRectangleJan02 k∧
     0≤postRect*r∧10*postRect*r<(M.val:ℝ)) ∧
@@ -2889,6 +3107,40 @@ theorem actualExplicitMasterCClassRawJan02(anchor:Key)(σ:Signature)
     · exact (Finset.mem_filter.mp hp).2.1
   exact h0.trans (h1.trans (actualExplicitComponentRawIncludedJan02 DMn SLMn mult sites r Kset O
     C.gaugeStep.L C.cutF globalOrder allGlobal GlobalTable anchor σ p k hp hk))
+
+/-- The actual protected D/SL whole physical fine arguments
+are in the same global selected key raw union, hence in the
+same principal class Used. This proof uses the NEW pregraph
+post read registration, not the earlier raw path support
+alone. -/
+theorem actualExplicitMasterPostClassFineRawJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ)(k:Key)(hk:k∈σ.members)
+    (hs:actualExplicitMasterPostLengthEligibleJan02 k=true)
+    (e:Link N.val)(he:e∈(actualExplicitMasterPostHullRoleJan02 (postKey k)).fine):
+    e∈actualExplicitGlobalMasterClassRawJan02 anchor σ:=by
+  classical
+  have hr:ActualOldPhysicalRead432.raw e∈actualExplicitMasterPostProtectedReadsJan02 k:=
+    actualCorrectedPostFineArgsReadJan02 C.gaugeStep.L
+      (actualExplicitMasterPostHullRoleJan02 (postKey k))
+      (actualExplicitMasterPostExteriorSitesRoleJan02 (postKey k)) e he
+  have h0:e∈(GlobalTable p).keyRaw k:=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02
+    apply actualExplicitCompleteGlobalRawTokenJan02
+    · simp only [List.mem_append]
+      simp [hs,hr,List.mem_append]
+    · exact (Finset.mem_filter.mp hp).2.1
+  exact actualExplicitComponentRawIncludedJan02 DMn SLMn mult sites r Kset O
+    C.gaugeStep.L C.cutF globalOrder allGlobal GlobalTable anchor σ p k hp hk h0
+
+theorem actualExplicitMasterPostClassFineUsedJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ)(k:Key)(hk:k∈σ.members)
+    (hs:actualExplicitMasterPostLengthEligibleJan02 k=true)
+    (i:Act)(hi:(wMaster.loc i).1∈(actualExplicitMasterPostHullRoleJan02 (postKey k)).fine):
+    i∈(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used:=by
+  change i∈actualOldComponentCoordinates432 wMaster (actualExplicitGlobalMasterClassRawJan02 anchor σ)
+    (actualExplicitGlobalMasterClassZJan02 anchor σ)
+  apply actualOldComponent_raw_mem432
+  exact actualExplicitMasterPostClassFineRawJan02 anchor σ p hp k hk hs _ hi
 
 def actualExplicitMasterCClassGuardJan02(anchor:Key)(σ:Signature)
     (p:GB)(hp:p∈Group anchor σ)(q:O)(c0:CKey)
@@ -4585,23 +4837,280 @@ theorem actualExplicitMasterLocalProducerArgsEqJan02(anchor:Key)(σ:Signature)(p
     actualExplicitMasterLocalComparisonBasisJan02,actualExplicitMasterLocalAbsPathLabelsJan02,h]
 
 
+variable (CLout:ℝ)(dOut:ℕ)
+
 -- Numeric D and SL at Aσ, but with the exact original structural
 -- master Path types for the original numbered gas keys. Only
 -- their physical coefficients are read by the old post role.
-def actualExplicitMasterClassPostGraphJan02(anchor:Key)(σ:Signature):
+def actualExplicitMasterClassPostGraphRawJan02(anchor:Key)(σ:Signature):
     ActualHeldPathFamily ((Aσ anchor σ).used→ℝ) NS NS:=
   ⟨DMn.shape,fun z i j p=>
     (actualExplicitMasterClassPhysicalGraphJan02 anchor σ).coeff z i j p⟩
-def actualExplicitMasterClassPostScalarJan02(anchor:Key)(σ:Signature):
+def actualExplicitMasterClassPostScalarRawJan02(anchor:Key)(σ:Signature):
     ActualHeldPathFamily ((Aσ anchor σ).used→ℝ) NS NS:=
   ⟨SLMn.shape,fun z i j p=>
     (actualExplicitMasterClassPhysicalScalarJan02 anchor σ).coeff z i j p⟩
+
+local notation "postMasterX"=>centeredFineOfOriginal N C.gaugeStep.L C.cutF
+  (rawColumn C.gaugeStep.L (fun _=>1) (fun _=>1) F0 d0 χ)
+local notation "postMasterF"=>centeredFineOfOriginal N C.gaugeStep.L C.cutF masterFineField
+local notation "postMasterW"=>centeredCoarseOfOriginal M C.cutC (fun _=>1)
+local notation "postRX"=>fineReadOfOriginal N C.gaugeStep.L C.cutF colRead
+local notation "postRF"=>fineReadOfOriginal N C.gaugeStep.L C.cutF
+  (correctedFineRead N M C.gaugeStep.L assigned F0 raw repaired assignment coarse)
+local notation "postRC"=>coarseReadOfOriginal M C.cutC coarse
+
+def actualExplicitMasterPostRadialFineJan02(anchor:Key)(σ:Signature)(u:PostRole)
+    (z:(Aσ anchor σ).used→ℝ)(s:ℝ):Config N.val:=
+  actualCorrectedPostRadialFineJan02 (Aσ anchor σ) (actualExplicitMasterPostHullRoleJan02 u)
+    C.gaugeStep.L V z s
+
+def actualExplicitMasterPostRadialCoarseJan02(u:PostRole)(s:ℝ):Config M.val:=
+  actualCorrectedPostRadialCoarseJan02 (actualExplicitMasterPostHullRoleJan02 u) V s
+
+/-- Actual full block original graph, at the one physical
+unmasked radial short fill. Transport the exact master path
+to the fill and undo physical endpoint frames BEFORE exposing
+its selected particle/hole color component. -/
+def actualExplicitMasterPostGraphRadialEntryJan02(anchor:Key)(σ:Signature)
+    (i j:NS)(p:DMn.shape.Path i j)(z:(Aσ anchor σ).used→ℝ)(s:ℝ)(wave:ℂ):ℂ:=
+  let u:PostRole:=some (.inl ⟨i,j,p⟩)
+  let U:=actualExplicitMasterPostRadialFineJan02 anchor σ u z s
+  let W:=actualExplicitMasterPostRadialCoarseJan02 u s
+  let G:=actualCorrectedPostUnmaskedGraphJan02 m prior postRX postRF postRC U W wave
+  let H:=actualCorrectedPostGraphRawToFilledIsoJan02 m prior postRX postRF postRC U W
+    postMasterX postMasterF postMasterW ω wave
+  let si:=masterSlot (actualOldNativeAuthorCoarseSlot432 M C.cutC i)
+  let sj:=masterSlot (actualOldNativeAuthorCoarseSlot432 M C.cutC j)
+  actualCorrectedPostUndoEntryJan02 (actualExplicitMasterPostHullRoleJan02 u) V C.cutC
+    si.1 sj.1 si.2 sj.2 (G.coeff si.1 sj.1 (H.shape si.1 sj.1 p.val))
+
+/-- Same finite original Log keep, mapped by the actual
+master→filled contour root shape. No new finite selection
+of analytic coefficients or numerical-zero criterion. -/
+def actualExplicitMasterPostFillLogIsoJan02(anchor:Key)(σ:Signature)(u:PostRole)
+    (z:(Aσ anchor σ).used→ℝ)(s:ℝ)(wave:ℂ):=
+  actualCorrectedPostContourRootIsoJan02 m prior postRX postRF postRC
+    (actualExplicitMasterPostRadialFineJan02 anchor σ u z s)
+    (actualExplicitMasterPostRadialCoarseJan02 u s)
+    postMasterX postMasterF postMasterW ω wave
+
+def actualExplicitMasterPostFillLogKeepJan02(anchor:Key)(σ:Signature)(u:PostRole)
+    (z:(Aσ anchor σ).used→ℝ)(s:ℝ)(wave:ℂ):=
+  keepLogMaster.map (actualExplicitMasterPostFillLogIsoJan02 anchor σ u z s wave).toEmbedding
+
+def actualExplicitMasterPostFillLogKeepEquivJan02(anchor:Key)(σ:Signature)(u:PostRole)
+    (z:(Aσ anchor σ).used→ℝ)(s:ℝ)(wave:ℂ):
+    keepLogMaster≃actualExplicitMasterPostFillLogKeepJan02 anchor σ u z s wave:=by
+  classical
+  let e:=actualExplicitMasterPostFillLogIsoJan02 anchor σ u z s wave
+  refine ⟨fun p=>⟨e p.val,Finset.mem_map.mpr ⟨p.val,p.property,rfl⟩⟩,
+    fun q=>⟨e.symm q.val,?_⟩,?_,?_⟩
+  · obtain ⟨p,hp,he⟩:=Finset.mem_map.mp q.property
+    simpa [←he] using hp
+  · intro p;apply Subtype.ext;simp
+  · intro q;apply Subtype.ext;simp
+
+/-- Same old-own and outgoing centered scalar path coefficients;
+the only nontrivial finite path shape is the contour root
+keep map. All original R/J/Scl/Iin shapes are fixed. -/
+def actualExplicitMasterPostFilledScalarJan02(anchor:Key)(σ:Signature)(u:PostRole)
+    (z:(Aσ anchor σ).used→ℝ)(s:ℝ)(wave:ℂ):PathMatrix PS PS:=
+  let U:=actualExplicitMasterPostRadialFineJan02 anchor σ u z s
+  let W:=actualExplicitMasterPostRadialCoarseJan02 u s
+  let Scl:=actualCorrectedSclUnmaskedSelectedJan02 S meshes W v SclX3 SclX4
+    SclKeep SclWeight SclWeightNonneg
+  actualCorrectedPostUnmaskedScalarJan02 m prior postRX postRF postRC U W
+    priorScalar keepRi keepJi keepRo keepJo wave lo hi
+    (actualExplicitMasterPostFillLogKeepJan02 anchor σ u z s wave) Scl
+
+def actualExplicitMasterPostFilledLogJan02(anchor:Key)(σ:Signature)(u:PostRole)
+    (z:(Aσ anchor σ).used→ℝ)(s:ℝ)(wave:ℂ):PathMatrix PS PS:=
+  let U:=actualExplicitMasterPostRadialFineJan02 anchor σ u z s
+  let W:=actualExplicitMasterPostRadialCoarseJan02 u s
+  let A:=actualCorrectedPostUnmaskedContourJan02 m prior postRX postRF postRC U W wave
+  let Af:=actualCorrectedPostUnmaskedFlatContourJan02 m prior postRX postRF postRC U W wave
+  actualPhysicalContourScalarFiniteBank A Af
+    (fun i=>actualCorrectedPostUnmaskedContourPairJan02 m prior postRX postRF postRC U W wave i i)
+    C.gaugeStep.L C.cutC lo hi
+    (actualExplicitMasterPostFillLogKeepJan02 anchor σ u z s wave)
+
+def actualExplicitMasterPostFilledLogShapeJan02(anchor:Key)(σ:Signature)(u:PostRole)
+    (z:(Aσ anchor σ).used→ℝ)(s:ℝ)(wave:ℂ)(i j:PS):
+    LogM.Path i j≃(actualExplicitMasterPostFilledLogJan02 anchor σ u z s wave).Path i j:=
+  (actualExplicitMasterPostFillLogKeepEquivJan02 anchor σ u z s wave).subtypeEquiv (fun p=>by
+    rfl)
+
+def actualExplicitMasterPostFilledScalarShapeJan02(anchor:Key)(σ:Signature)(u:PostRole)
+    (z:(Aσ anchor σ).used→ℝ)(s:ℝ)(wave:ℂ)(i j:PS):
+    SLbaseM.Path i j≃(actualExplicitMasterPostFilledScalarJan02 anchor σ u z s wave).Path i j:=
+  Equiv.sumCongr (Equiv.sumCongr (Equiv.sumCongr
+    (Equiv.sumCongr (Equiv.refl _) (Equiv.refl _))
+    (actualExplicitMasterPostFilledLogShapeJan02 anchor σ u z s wave i j))
+      (Equiv.refl _)) (Equiv.refl _)
+
+def actualExplicitMasterPostScalarRadialEntryJan02(anchor:Key)(σ:Signature)
+    (i:NS)(p:SLMn.shape.Path i i)(z:(Aσ anchor σ).used→ℝ)(s:ℝ)(wave:ℂ):ℂ:=
+  let u:PostRole:=some (.inr ⟨i,p⟩)
+  let si:=actualOldNativeAuthorCoarseSlot432 M C.cutC i
+  match p with
+  | .inl q=>(actualExplicitMasterPostFilledScalarJan02 anchor σ u z s wave).coef si si
+      ((actualExplicitMasterPostFilledScalarShapeJan02 anchor σ u z s wave si si) q)
+  | .inr _=>0 -- regional is never evaluated in the protected short worker.
+
+def actualExplicitMasterPostOuterProfileJan02(anchor:Key)(σ:Signature)(u:PostRole)
+    (z:(Aσ anchor σ).used→ℝ):ℝ:=
+  let h:=actualExplicitMasterPostHullRoleJan02 u
+  actualCOuterProductDirect (Aσ anchor σ) h C.gaugeStep.L V
+    (actualCorrectedPostFreshArgsJan02 h) χowner (actualCOuterRadius CLout dOut r v) z
+
+def actualExplicitMasterPostHardProfileJan02(anchor:Key)(σ:Signature)(u:PostRole)
+    (z:(Aσ anchor σ).used→ℝ):ℝ:=
+  actualOldOccupiedHardProduct432 (Aσ anchor σ)
+    (fun (_:Link N.val) a=>smallProfile χowner (2*(cchart*v.t)) a)
+    (actualExplicitMasterPostRawHardArgumentsRoleJan02 u) z
+
+-- Actual grade marker is INSIDE each original numbered label.
+-- The same one selected-copy divisor and literal physical
+-- two-letter D/closed SL source remain unchanged. Regional
+-- is the original assigned seed expression without a new hard
+-- factor. Long/failed raw is not falsely called degree-three.
+def actualExplicitMasterClassPostGraphGradedJan02(anchor:Key)(σ:Signature)(ζ:ℂ):
+    ActualHeldPathFamily ((Aσ anchor σ).used→ℝ) NS NS:=
+  ⟨DMn.shape,fun z i j p=>
+    let u:PostRole:=some (.inl ⟨i,j,p⟩)
+    let raw:=(actualExplicitMasterClassPostGraphRawJan02 anchor σ).coeff z i j p
+    if actualExplicitMasterPostShortRoleJan02 u then
+      actualCorrectedPostShortGradeJan02 (actualExplicitMasterPostGraphRadialEntryJan02 anchor σ i j p z)
+        (actualExplicitMasterPostOuterProfileJan02 anchor σ u z) ω ζ
+    else (actualExplicitMasterPostHardProfileJan02 anchor σ u z:ℂ)*raw⟩
+
+def actualExplicitMasterClassPostScalarGradedJan02(anchor:Key)(σ:Signature)(ζ:ℂ):
+    ActualHeldPathFamily ((Aσ anchor σ).used→ℝ) NS NS:=
+  ⟨SLMn.shape,fun z i j p=>
+    let raw:=(actualExplicitMasterClassPostScalarRawJan02 anchor σ).coeff z i j p
+    if h:i=j then
+      let p':SLMn.shape.Path i i:=cast (congrArg (SLMn.shape.Path i) h.symm) p
+      let u:PostRole:=some (.inr ⟨i,p'⟩)
+      if actualExplicitMasterPostRegularCandidateRoleJan02 u=false then raw
+      else if actualExplicitMasterPostShortRoleJan02 u then
+        actualCorrectedPostShortGradeJan02 (actualExplicitMasterPostScalarRadialEntryJan02 anchor σ i p' z)
+          (actualExplicitMasterPostOuterProfileJan02 anchor σ u z) ω ζ
+      else (actualExplicitMasterPostHardProfileJan02 anchor σ u z:ℂ)*raw
+    else raw⟩
+
+def actualExplicitMasterClassPostGraphJan02(anchor:Key)(σ:Signature):=
+  actualExplicitMasterClassPostGraphGradedJan02 anchor σ 1
+def actualExplicitMasterClassPostScalarJan02(anchor:Key)(σ:Signature):=
+  actualExplicitMasterClassPostScalarGradedJan02 anchor σ 1
 
 def actualExplicitMasterLocalPhysicalPostJan02(anchor:Key)(σ:Signature)
     (z:(Aσ anchor σ).used→ℝ):OldInheritedExt432 M.val:=
   actualExplicitProjectedPostProductJan02
     (actualExplicitMasterClassPostGraphJan02 anchor σ) (actualExplicitMasterClassPostScalarJan02 anchor σ)
     mult Bset Kset O globalOrder σ.members z
+
+/-- Actual physical sector intact receipts. The common
+nonzero factor must be the original sector/test product
+BEFORE optional defaults. It is not the later numerical
+local owner or ratio factor; the endpoint proofs use the
+actual complete protected rectangle and same given fields. -/
+structure ActualExplicitMasterPostIntactReceiptJan02(anchor:Key)(σ:Signature)
+    (intact:((Aσ anchor σ).used→ℝ)→ℂ) where
+  graphFlat:∀z i j p,actualExplicitMasterPostShortRoleJan02 (some (.inl ⟨i,j,p⟩))=true→
+    actualOldShortTaylor432
+      (fun s=>actualExplicitMasterPostGraphRadialEntryJan02 anchor σ i j p z s 0) 0=0
+  scalarFlat:∀z i p,actualExplicitMasterPostShortRoleJan02 (some (.inr ⟨i,p⟩))=true→
+    actualOldShortTaylor432
+      (fun s=>actualExplicitMasterPostScalarRadialEntryJan02 anchor σ i p z s 0) 0=0
+  graphEndpoint:∀z i j p,intact z≠0→
+    actualExplicitMasterPostShortRoleJan02 (some (.inl ⟨i,j,p⟩))=true→
+    actualExplicitMasterPostOuterProfileJan02 anchor σ (some (.inl ⟨i,j,p⟩)) z=1∧
+    actualExplicitMasterPostGraphRadialEntryJan02 anchor σ i j p z 1 ω=
+      (actualExplicitMasterClassPostGraphRawJan02 anchor σ).coeff z i j p
+  scalarEndpoint:∀z i p,intact z≠0→
+    actualExplicitMasterPostShortRoleJan02 (some (.inr ⟨i,p⟩))=true→
+    actualExplicitMasterPostOuterProfileJan02 anchor σ (some (.inr ⟨i,p⟩)) z=1∧
+    actualExplicitMasterPostScalarRadialEntryJan02 anchor σ i p z 1 ω=
+      (actualExplicitMasterClassPostScalarRawJan02 anchor σ).coeff z i i p
+  hardGraph:∀z i j p,intact z≠0→
+    actualExplicitMasterPostShortRoleJan02 (some (.inl ⟨i,j,p⟩))=false→
+    actualExplicitMasterPostHardProfileJan02 anchor σ (some (.inl ⟨i,j,p⟩)) z=1
+  hardScalar:∀z i p,intact z≠0→
+    actualExplicitMasterPostRegularCandidateRoleJan02 (some (.inr ⟨i,p⟩))=true→
+    actualExplicitMasterPostShortRoleJan02 (some (.inr ⟨i,p⟩))=false→
+    actualExplicitMasterPostHardProfileJan02 anchor σ (some (.inr ⟨i,p⟩)) z=1
+
+theorem actualExplicitMasterPostGraphIntactJan02(anchor:Key)(σ:Signature)
+    (intact:((Aσ anchor σ).used→ℝ)→ℂ)
+    (R:ActualExplicitMasterPostIntactReceiptJan02 anchor σ intact)
+    (z:(Aσ anchor σ).used→ℝ)(hz:intact z≠0)(i j:NS)(p:DMn.shape.Path i j):
+    (actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z i j p=
+      (actualExplicitMasterClassPostGraphRawJan02 anchor σ).coeff z i j p:=by
+  unfold actualExplicitMasterClassPostGraphJan02 actualExplicitMasterClassPostGraphGradedJan02
+  by_cases h:actualExplicitMasterPostShortRoleJan02 (some (.inl ⟨i,j,p⟩))=true
+  · simp only [h,if_true]
+    rw [actualCorrectedPostShortGradeAtOneJan02 _ _ _ (R.graphFlat z i j p h)]
+    obtain ⟨hp,he⟩:=R.graphEndpoint z i j p hz h
+    rw [hp,he]
+    simp
+  · have hf:actualExplicitMasterPostShortRoleJan02 (some (.inl ⟨i,j,p⟩))=false:=
+      Bool.eq_false_of_not_eq_true h
+    simp [hf,R.hardGraph z i j p hz hf]
+
+theorem actualExplicitMasterPostScalarIntactJan02(anchor:Key)(σ:Signature)
+    (intact:((Aσ anchor σ).used→ℝ)→ℂ)
+    (R:ActualExplicitMasterPostIntactReceiptJan02 anchor σ intact)
+    (z:(Aσ anchor σ).used→ℝ)(hz:intact z≠0)(i:NS)(p:SLMn.shape.Path i i):
+    (actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z i i p=
+      (actualExplicitMasterClassPostScalarRawJan02 anchor σ).coeff z i i p:=by
+  unfold actualExplicitMasterClassPostScalarJan02 actualExplicitMasterClassPostScalarGradedJan02
+  simp only [dif_pos rfl,cast_eq]
+  by_cases hg:actualExplicitMasterPostRegularCandidateRoleJan02 (some (.inr ⟨i,p⟩))=true
+  · simp only [hg,Bool.true_eq_false,if_false]
+    by_cases h:actualExplicitMasterPostShortRoleJan02 (some (.inr ⟨i,p⟩))=true
+    · simp only [h,if_true]
+      rw [actualCorrectedPostShortGradeAtOneJan02 _ _ _ (R.scalarFlat z i p h)]
+      obtain ⟨hp,he⟩:=R.scalarEndpoint z i p hz h
+      rw [hp,he]
+      simp
+    · have hf:actualExplicitMasterPostShortRoleJan02 (some (.inr ⟨i,p⟩))=false:=
+        Bool.eq_false_of_not_eq_true h
+      simp [hf,R.hardScalar z i p hz hg hf]
+  · simp [Bool.eq_false_of_not_eq_true hg]
+
+/-- Exact original finite ordered post product after numerical
+guard/profile replacement. The same complete numbered local
+member list and same literal D/SL endpoints, not a single
+aggregated signed matrix. Multiplication by the original
+intact sector factor permits the replacement before optional
+default expansion, without division by that factor. -/
+theorem actualExplicitMasterPostSectorProductJan02(anchor:Key)(σ:Signature)
+    (intact:((Aσ anchor σ).used→ℝ)→ℂ)
+    (R:ActualExplicitMasterPostIntactReceiptJan02 anchor σ intact)
+    (z:(Aσ anchor σ).used→ℝ):
+    intact z • actualExplicitMasterLocalPhysicalPostJan02 anchor σ z=
+      intact z • actualExplicitProjectedPostProductJan02
+        (actualExplicitMasterClassPostGraphRawJan02 anchor σ)
+        (actualExplicitMasterClassPostScalarRawJan02 anchor σ)
+        mult Bset Kset O globalOrder σ.members z:=by
+  classical
+  by_cases hz:intact z=0
+  · simp [hz]
+  · congr 1
+    unfold actualExplicitMasterLocalPhysicalPostJan02 actualExplicitProjectedPostProductJan02
+    simp only [List.map_map,Function.comp_def]
+    congr 1
+    apply List.map_congr_left
+    intro k _
+    change actualOldSelectedPostRoleValue432 _ _ 1 z (postKey k)=
+      actualOldSelectedPostRoleValue432 _ _ 1 z (postKey k)
+    rcases h:postKey k with _| (p|p)
+    · rfl
+    · simp only [actualOldSelectedPostRoleValue432,actualPostGraphWeightedOccurrence]
+      rw [actualExplicitMasterPostGraphIntactJan02 anchor σ intact R z hz]
+    · simp only [actualOldSelectedPostRoleValue432,actualClosedScalarOccurrence]
+      rw [actualExplicitMasterPostScalarIntactJan02 anchor σ intact R z hz]
 
 /-- Original actual selected D/SL exterior basis envelope.
 The selected member list and post branch are literally the
@@ -6958,7 +7467,7 @@ theorem actualExplicitMasterLocalBaseRareSupportJan02(anchor:Key)(σ:Signature)
 -- χowner is the original smooth shape on squared normalized
 -- radius. δRare≤δInt/16 and the actual delayed margins are
 -- required by the original source, not a new per-label fit.
-variable (δInt δRare CLout:ℝ)(dOut:ℕ)
+variable (δInt δRare:ℝ)
 local notation "standardScale"=>v.t*Real.sqrt y
 local notation "χHard"=>fun (_:Link N.val) a=>smallProfile χowner (2*(cchart*v.t)) a
 local notation "χInt"=>fun (_:Link N.val) a=>smallProfile χowner (δInt*standardScale/8) a
@@ -7173,7 +7682,10 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
     (hRoot:∀i:Act,(∑g:γGlobal,if i∈ratioEndpoints (globalLab g)
       then ratioGlobalPrice anchor σ g else 0)≤ratioRoot)
     (k:ℕ)(hSc:0≤Sc)
-    (hScore:∀z,
+    (hScoreLive:∀z,
+      actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls
+        (actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χHard χOut CLout dOut χRare)
+        (fun _=>1) z≠0→
       actualExplicitMasterLocalSelectedScalarPriceJan02 anchor σ ls χHard z*
       actualExplicitMasterPostTotalPriceJan02 anchor σ (dp z) (sp z)*
       actualExplicitMasterLocalSelectedWickBarePriceJan02 anchor σ ls (wp0 z)≤
@@ -7217,7 +7729,11 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
   let base:=actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χHard χOut CLout dOut χRare
   let assigned:=fun out=>actualExplicitMasterLocalAssignedAtJan02 anchor σ p hp χHard χInt
     (allClassMargins anchor σ ls) odd out ass
-  let score:=fun z:A.used→ℝ=>((∑out:Finset (SignedSlot NS),‖assigned out z‖):ℂ)
+  let factor:=actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls base (fun _=>1)
+  let rawScore:=fun z:A.used→ℝ=>((∑out:Finset (SignedSlot NS),‖assigned out z‖):ℂ)
+  -- Only proof score is zeroed when the exact entire common
+  -- physical scalar vanishes. No selected source is removed.
+  let score:=fun z:A.used→ℝ=>if factor z=0 then 0 else rawScore z
   let P0:=fun z:A.used→ℝ=>Sc*(1+∑i,(z i)^2)^k
   let B0:=actualExplicitMasterLocalBasePriceJan02 anchor σ ls vprice
   let erare:=actualExplicitMasterRareUsedColorJan02 anchor σ p hp
@@ -7230,10 +7746,12 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
   have hB0:0≤B0:=(norm_nonneg (base 0)).trans (hb 0)
   have hsc:∀z,‖score z‖≤P0 z:=by
     intro z
+    by_cases hzero:factor z=0
+    · simp [score,hzero,P0] <;> positivity
     have hsum0:0≤∑out:Finset (SignedSlot NS),‖assigned out z‖:=
       Finset.sum_nonneg fun _ _=>norm_nonneg _
     rw [show ‖score z‖=∑out:Finset (SignedSlot NS),‖assigned out z‖ by
-      simp [score,Real.norm_eq_abs,abs_of_nonneg hsum0]]
+      simp [score,rawScore,hzero,Real.norm_eq_abs,abs_of_nonneg hsum0]]
     calc
       _≤∑out:Finset (SignedSlot NS),actualExplicitMasterLocalAssignedPositiveEnvelopeJan02
         anchor σ ls wp0 dp sp χHard z out:=by
@@ -7244,7 +7762,7 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
       _≤_:= (actualExplicitMasterLocalAssignedOutputMassJan02 anchor σ ls wp0 dp sp χHard z
         (hDgraph z) (hSL z)
         (actualExplicitMasterLocalSelectedScalarPriceNonnegJan02 anchor σ ls χHard χInt
-          hHard hInt (allClassMargins anchor σ ls) hregion z)).trans (hScore z)
+          hHard hInt (allClassMargins anchor σ ls) hregion z)) .trans (hScoreLive z hzero)
   have hrare:∀z,¬(∀j:actualExplicitMasterRareLinkSetJan02 σ p,
       (δRare*standardScale/2)^2≤∑a:Fin 3,(z (erare (j,a)))^2)→base z=0:=by
     intro z hf
@@ -7259,7 +7777,6 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
       exact actualCorrectedSmallProfileOneJan02 _ _ _ hRareR (Real.sqrt_nonneg _) hle hχflat
     exact actualExplicitMasterLocalBaseRareSupportJan02 anchor σ ls χHard χRare χOut CLout dOut
       z e.val e.property hplateau
-  let factor:=actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls base (fun _=>1)
   have hfactor:∀z score,actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls base score z=
       factor z*score z:=by
     intro z score
@@ -7276,19 +7793,22 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
       rw [actualExplicitMasterLocalWeightedAsOwnerScoreJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
         (allClassMargins anchor σ ls) odd out z]
       exact hfactor z (assigned out)
+    by_cases hzero:factor z=0
+    · simp [hu,hfactor,score,hzero]
     simp_rw [hu,norm_mul]
-    rw [←Finset.mul_sum,hfactor]
-    rw [norm_mul]
+    rw [←Finset.mul_sum,hfactor,norm_mul]
     have h0:0≤∑out:Finset (SignedSlot NS),‖assigned out z‖:=
       Finset.sum_nonneg fun _ _=>norm_nonneg _
-    simp [score,Real.norm_eq_abs,abs_of_nonneg h0]
+    simp [score,rawScore,hzero,Real.norm_eq_abs,abs_of_nonneg h0]
   have hMeas:Measurable (actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls base score):=by
     rw [show actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls base score=
       fun z=>factor z*score z from funext (fun z=>hfactor z score)]
     apply Measurable.mul hFactorMeas
     have hA:∀out,Measurable (assigned out):=hAssignedMeas
     have hsum:Measurable (fun z=>∑out:Finset (SignedSlot NS),‖assigned out z‖):=by fun_prop
-    fun_prop
+    have hraw:Measurable rawScore:=by fun_prop
+    have hf:MeasurableSet {z|factor z=0}:=hFactorMeas (measurableSet_singleton 0)
+    exact Measurable.ite hf measurable_const hraw
   have hNoInner:∀owner∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,∀h p,
       actualInnerUnionMask OG.sites OG.r owner (OG.affine h p)=true→OG.selected h p=false:=by
     intro owner _ h p

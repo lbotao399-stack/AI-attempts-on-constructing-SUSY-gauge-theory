@@ -1,0 +1,7 @@
+# Preserve the exact actual scalar zero support in R0 score proof
+
+The direct complete output-mass receiver now only demands the physical bound of its true Q×post×valid-Wick product on the support of the entire original common scalar factor L(z)=actual owner×ratio×base (rare included), i.e. L(z)≠0. This is exact: set the proof score s(z)=0 when L(z)=0, and s(z)=sum_B|actual a_B(z)| otherwise. For every actual z, sum_B|actual weighted_B(z)|=|L(z)s(z)|, including all zero cases; no original coefficient or discrete trace is changed or deleted. This avoids requiring a protected bound on an arbitrary irrelevant rough point with literal zero original scalar weight. Same one original live-owner normalized complex density and original positive majorization theorem.
+
+The proof score is measurable from the actual finite assigned norm sum and measurable original scalar zero set, no numerical support filtering of the source graph. A genuine short protected coefficient can already vanish via its own actual χout, and the raw/forced terms still need their true compact/rare/seed support prices. If a short profile is not yet installed and L(z) can be nonzero there, no bound on that point follows from this change. In particular the new post D/SL registry still needs its actual intact-sector physical extension and guarded grade proof; this receiver is not a substitute.
+
+Source candidate only, no native full replay, no score change.

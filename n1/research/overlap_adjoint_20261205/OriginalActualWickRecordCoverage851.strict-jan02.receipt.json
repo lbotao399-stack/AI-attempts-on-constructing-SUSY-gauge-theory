@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/target_many_fields_20261231/research/OriginalActualWickRecordCoverage851.lean",
+  "tracked_source_git_blob": "bc42a5bc1dcf0a02038845d483897b6741e44463",
+  "original_U04_git_blob": "d627f83e4e5eb0835bb93a8528c1b3ff029f91e5",
+  "scope": "Exact tracked import-minimal variant; body identical to U04 original after imports. Original finite record coverage only; downstream actual full native chain not yet replayed.",
+  "source_sha256": "85dd1bf79eee094ea889c40b4e80e5a2f8cdfc8ea484dfe5ccb5b4f2942bbde3",
+  "log_sha256": "ea01f789204331b5953249ae3a23b8faf57d08adda177db5cba2cafef19a5be4",
+  "axiom_reports": 8,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}
