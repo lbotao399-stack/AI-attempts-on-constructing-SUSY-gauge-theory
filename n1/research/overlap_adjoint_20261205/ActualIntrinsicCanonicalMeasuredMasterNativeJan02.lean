@@ -1,0 +1,1391 @@
+import ActualIntrinsicCanonicalRegionScalarNativeJan02
+import ActualIntrinsicHeaderAssignedReplayJan02
+import ActualIntrinsicAbsoluteLabelTransportJan02
+import ActualIntrinsicLocalOuterLegalJan02
+import ActualIntrinsicLocalPriorReadSourceJan02
+import ActualIntrinsicCanonicalPayloadFromHeaderJan02
+import ActualIntrinsicCanonicalPriorGuardSelectionJan02
+import ActualExplicitOriginalPackingCompatibilityJan02
+import ActualCorrectedPostGeometricSourceJan02
+import ActualExplicitPostProtectedGradeLedgerJan02
+import ActualIntrinsicCorrectedAssignmentQueryJan02
+import ActualIntrinsicCurrentPregraphSourceJan02
+import ActualIntrinsicMeasuredSeedQueriesJan02
+import ActualIntrinsicLocalFinalPresenceJan02
+import ActualIntrinsicMandatoryIdentityFootprintJan02
+import ActualCorrectedOriginalGaugeScheduleJan02
+import ActualExplicitFreshQcopyJan02
+import ActualExplicitMasterNumericReentryJan02
+import ActualExplicitMeasuredWickExternalJan02
+import ActualCorrectedUniformWickFiniteWitnessesJan02
+import ActualCorrectedOutputSclUnmaskedJan02
+
+/-! Literal original complete structural W/D/SL local source
+on the canonical physical sector. The original master
+definitions are reused on its actual assigned padded field
+and native finite keeps, not a free local bank callback or
+selected globally admitted witness. Source-only. -/
+namespace Step17Source.Occupied.Marked
+open Step17Source.Occupied.HardTwo Step17Source.Occupied.Reindex
+open Step17Source.Occupied.OriginalMaskedOneSiteBanksJan02
+open Step17Source.Occupied.OriginalOneSiteGeneratedBanksJan02
+open Step17Source.Occupied.OriginalMeasuredSymmetricGraphJan02
+open Step17Source.Occupied.Marked.VariableHistory
+open Step17Source.Occupied.Marked.MeasuredOldOrdinaryHeld
+open Step17Source.Occupied.ExplicitCorrectedFixedSymmetricRegionJan02
+open Step17Source.Occupied.ExplicitStationaryMeasuredChronologyJan02
+open Step17Source.Occupied.ExplicitSelectedScalarRootRebindJan02
+open Step17Source.Occupied.IntrinsicRegionalScalarKeyJan02
+open XuGap XuGap.NativeSchwartz XuGap.ActualFiniteSU2OverlapU01
+  XuGap.ActualGeneratedSeedGeometry851 XuGap.ActualChosenSeedSector851
+  XuGap.ActualCommonTreeGauge851 XuGap.ActualOutputBadMagnitudeCoverage851
+open OriginalActualCompletePathMatrix948
+noncomputable section
+variable {N M:ℕ+}{J:Type}[Fintype J][Nonempty J][DecidableEq J]
+local instance : NeZero N.val:=⟨N.ne_zero⟩
+local instance : NeZero M.val:=⟨M.ne_zero⟩
+local instance : PseudoMetricSpace (NativeSite M.val):=nativeCoarseMetric M.val
+local notation "Read"=>ActualOldPhysicalRead432 N.val M.val
+local notation "FS"=>Slot N.val
+local notation "NS"=>Slot M.val
+local notation "PS"=>Paper.ActualAuthorGeneratedExteriorRead432.Slot M
+local notation "RawSeed"=>RegisteredFace N.val⊕(RegisteredBond M.val⊕NativeSite M.val)
+variable [LinearOrder RawSeed][LinearOrder FS][LinearOrder (NativeSite M.val)]
+variable (S:ActualExplicitClassicalGaugeCarrierJan02 N M Read J)
+local notation "T"=>S.template
+local notation "C"=>T.common
+variable (V:Config M.val)(v:ActualPhysicalRowScalars)(cut:ℕ)(Qcopy:Config M.val)
+variable (bits:ActualIntrinsicSeedBitQueryJan02
+  (F:=RegisteredFace N.val)(B:=RegisteredBond M.val)(Site:=NativeSite M.val))
+variable (b:ℕ)(priority:RawSeed→ℝ)
+variable (d0:ℝ)(χ:ℝ→ℝ)
+local notation "fcut"=>actualCenteredFineCut N C.gaugeStep.L C.cutF
+local notation "X"=>actualExplicitCopiedInputQJan02 T V v cut Qcopy actualFirstIdentityChannel432
+local notation "A"=>actualChosenSeeds bits.fineYes bits.noiseYes (actualOutputBadSites X)
+local notation "sites"=>generatedSeedSites X C.gaugeStep.L (id:NativeSite M.val→NativeSite M.val)
+  bits.fineYes bits.noiseYes (actualOutputBadSites X)
+local notation "stencil"=>actualIntrinsicCanonicalDeclaredStencilJan02 S V v cut Qcopy bits fcut b
+local notation "Regions"=>actualCorrectedOwnerRegionRosterJan02 sites b
+  (Finset.univ:Finset ↥A) stencil
+local notation "Rank"=>Fin Regions.card
+local notation "order"=>actualIntrinsicCanonicalRegionOrderJan02 S V v cut Qcopy bits fcut b priority
+local notation "regionOf"=>actualIntrinsicCanonicalRegionOfJan02 S V v cut Qcopy bits fcut b priority
+local notation "rawOwner"=>actualIntrinsicCanonicalRegionOwnerRawJan02 S V v cut Qcopy bits fcut b priority
+local notation "F0"=> (⟨C.forest.root,C.forest.route,C.forest.endpoint,C.forest.rootPath⟩:CommonForest N.val)
+local notation "assigned"=>actualIntrinsicAssignedFromPadJan02 X C.gaugeStep.L fcut b
+  bits.fineYes bits.noiseYes (actualOutputBadSites X)
+local notation "raw"=>fun e:Link N.val=>[ActualOldPhysicalRead432.raw e]
+local notation "repair"=>fun e:Link N.val=>[ActualOldPhysicalRead432.incoming e]
+local notation "coarse"=>fun e:Link M.val=>[ActualOldPhysicalRead432.coarse e]
+local notation "assignment"=>actualIntrinsicAssignmentSiteReadsJan02 X C.gaugeStep.L fcut b
+local notation "rF"=>fineReadOfOriginal N C.gaugeStep.L C.cutF
+  (correctedFineRead N M C.gaugeStep.L assigned F0 raw repair assignment coarse)
+local notation "rVs"=>fineReadOfOriginal N C.gaugeStep.L C.cutF repair
+local notation "query"=>actualCorrectedRegionStoredQueryJan02 fcut
+  (actualRegionStoredPadQuerySiteReadsJan02 X C.gaugeStep.L fcut b)
+local notation "Fm"=>centeredFineOfOriginal N C.gaugeStep.L C.cutF
+  (maskFrozenFine C.gaugeStep.L (fun _=>1) (fun _=>1) (fun _=>1) assigned F0 d0 χ)
+local notation "Vm"=>centeredFineOfOriginal N C.gaugeStep.L C.cutF (fun _=>1)
+
+variable (prior:ExplicitGraphState N)(priorScalar:ExplicitMeasuredScalarState N)(lo hi:ℝ)(ω:ℂ)
+local notation "incoming"=>repair
+local notation "colRead"=>fun e:Link N.val=>
+  ([ActualOldPhysicalRead432.column e]:List Read)++rawColumnRead N M C.gaugeStep.L F0 raw coarse e
+local notation "BM"=>actualExplicitMeasuredMaskedBank T prior
+  (fun _=>1) (fun _=>1) (fun _=>1) assigned F0 d0 χ
+  raw repair assignment colRead incoming coarse ω
+local notation "BMext"=>actualExplicitMeasuredMaskedWickExternalJan02 T prior
+  (fun _=>1) (fun _=>1) (fun _=>1) assigned F0 d0 χ
+  raw repair assignment colRead incoming coarse ω
+local notation "gM"=>explicitIncomingBank prior C.spinStep Fm
+  (actualCenteredFineCut N C.gaugeStep.L C.cutF) rF C.a
+local notation "gMout"=>explicitGraphBank (generatedOut T prior)
+  (centeredCoarseOfOriginal M C.cutC (fun _=>1)) (actualCenteredCoarseCut M C.cutC)
+  (coarseReadOfOriginal M C.cutC coarse) C.gaugeStep.L C.a
+local notation "flatM"=>ordinaryMaskedSymmetricTrialFlatContour N M C.gaugeStep
+  C.spinHs C.spinStep assigned F0 C.cutF C.cutC C.η C.K C.a
+  raw repair assignment colRead coarse gM ω
+local notation "pairM"=>ordinaryMaskedSymmetricTrialFlatShape N M C.gaugeStep
+  C.spinHs C.spinStep (fun _=>1) (fun _=>1) (fun _=>1) assigned F0 d0 χ
+  C.cutF C.cutC C.η C.K C.a raw repair assignment colRead incoming coarse gM gMout ω
+
+-- These are the ORIGINAL common immutable stage finite
+-- keeps in the true measured physical path labels. At this
+-- structural source, never choose by numerical coefficient.
+variable (commonKeep:ActualOldWickSiteCommonKeep432 BM.wick)
+variable (keepG:∀i j,Finset (BM.graph.Path i j))
+variable (keepLog:Finset (ActualPhysicalContourRootKey BM.contour))
+local notation "keepW"=>actualOldWickSiteCommonSelection432 BMext commonKeep
+local notation "masterSlot"=>actualExplicitMasterAuthorCoarseEquivJan02 M C.cutC
+local notation "DM0"=>actualOldResolvedColorPath432 BM.graph keepG masterSlot masterSlot
+
+/-- Canonical local actual W path source in the same native
+fine/coarse slot coordinates and literal common keep. -/
+def actualIntrinsicCanonicalWickMasterNativeJan02:ActualOldResolvedWick432 N M Read:=
+  actualOldResolveWick432 N M C.spinStep.L C.cutF C.cutC BM.wick keepW
+
+def actualIntrinsicCanonicalWickMasterExternalJan02:=
+  actualOldResolvedWickSiteCommonExternal432 BMext commonKeep C.spinStep.L C.cutF C.cutC
+
+/-- Canonical local same actual retained graph bank. Original
+D emits both physical coarse-site endpoints even for an
+identity or empty direct path. No extra exterior letter. -/
+local notation "DM"=>({shape:=DM0.bank,coeff:=fun (_:Unit) i j p=>DM0.bank.coef i j p}:
+  ActualHeldPathFamily Unit PS PS)
+def actualIntrinsicCanonicalGraphMasterNativeJan02:ActualHeldPathFamily Unit NS NS:=
+  actualOldNativeCoarseHeldPath432 M C.cutC DM
+
+def actualIntrinsicCanonicalGraphMasterReadsJan02:
+    ActualPathReadRegistry432 (actualOldNativeCoarseHeldPath432 M C.cutC DM).shape Read:=
+  fun i j p=>actualOldNativeCoarseHeldReads432 M C.cutC DM DM0.reads i j p++
+    [ActualOldPhysicalRead432.coarseSite i.1,ActualOldPhysicalRead432.coarseSite j.1]
+
+variable (keepRi:Finset (ScalarRootKey N))(keepJi:Finset (ActualFirstStationaryUnitRootKey N))
+variable (keepRo:Finset (ScalarRootKey M))(keepJo:Finset (ActualFirstStationaryUnitRootKey M))
+variable (meshes:ActualFlagshipBareRectangleMeshFamily432 C.gaugeStep)
+variable (X3:ActualClassicalC3CoverKey432 M×ActualStationaryHChannel→Finset (Paper.Lattice M))
+variable (X4:ActualClassicalC4CoverKey432 M×ActualStationaryHChannel→Finset (Paper.Lattice M))
+variable (SclKeep:Finset (ActualOldOutputSclKey432 M))
+local notation "SclWeight"=>actualCorrectedSclDirectWeightJan02 S meshes C.a
+local notation "SclWeightNonneg"=>actualCorrectedSclDirectWeight_nonnegJan02 S meshes C.a
+local notation "Scl0"=>actualExplicitOutputSclSelectedPathJan02 S meshes V v X3 X4
+  SclKeep SclWeight SclWeightNonneg
+local notation "oldF"=>centeredCoarseOfOriginal N C.cutF
+  (maskFrozenFine C.gaugeStep.L (fun _=>1) (fun _=>1) (fun _=>1) assigned F0 d0 χ)
+local notation "oldRead"=>coarseReadOfOriginal N C.cutF
+  (correctedFineRead N M C.gaugeStep.L assigned F0 raw repair assignment coarse)
+local notation "Rin"=>priorScalar.raw
+local notation "Rout"=>measuredScalarRout2 T prior (some priorScalar) lo hi
+local notation "Ifine"=>explicitIBank Rin oldF keepRi keepJi C.cutF 1 C.a C.gaugeHs priorScalar.σ
+local notation "Iin"=>explicitScalarParentBank Ifine C.spinStep C.cutF C.cutC
+local notation "rIin"=>explicitScalarParentReads Ifine C.spinStep C.cutF C.cutC
+  (explicitIReads Rin oldF oldRead keepRi keepJi C.cutF 1 C.a C.gaugeHs priorScalar.σ)
+local notation "Rfield"=>centeredCoarseOfOriginal M C.cutC (fun _=>1)
+
+/-- Original base SL on the actual canonical measured master:
+Rout/J, paired raw-minus-flat root Log, literal raw Scl at
+held V, and signed original incoming I. The master values
+serve only labelled structural/read source; actual physical
+local coefficients are evaluated on the same used chart. -/
+def actualIntrinsicCanonicalScalarBaseMasterJan02:PathMatrix PS PS:=
+  explicitPositiveScalarBank C.a C.spinStep C.cutC BM.contour flatM pairM
+    keepLog Scl0 Iin Rout Rfield keepRo keepJo
+    (C.gaugeHs++[C.gaugeStep]) C.row.σout lo hi
+local notation "Base"=>actualIntrinsicCanonicalScalarBaseMasterJan02 S V v cut Qcopy bits
+  b d0 χ prior priorScalar lo hi ω keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep
+
+def actualIntrinsicCanonicalScalarBaseMasterReadsJan02:ActualPathReadRegistry432 Base Read:=
+  explicitPositiveScalarReads C.a C.spinStep C.cutC BM.contour flatM pairM
+    keepLog Scl0 Iin Rout Rfield keepRo keepJo
+    (C.gaugeHs++[C.gaugeStep]) C.row.σout lo hi
+    (coarseReadOfOriginal M C.cutC coarse)
+    (actualExplicitOutputSclSelectedReadsJan02 S meshes V v X3 X4 SclKeep
+      SclWeight SclWeightNonneg (fun _=>[]))
+    rIin
+
+/-- Full actual canonical scalar source, with no free base
+bank. Native coarse slot reindex and intrinsic regional path
+inverse remain the original canonical holder's operations. -/
+def actualIntrinsicCanonicalCompleteScalarNativeJan02:ActualHeldPathFamily Unit NS NS:=
+  actualIntrinsicCanonicalScalarMasterNativeJan02 S V v cut Qcopy bits b priority d0 χ
+    Rin keepRi keepJi priorScalar.σ Base
+
+def actualIntrinsicCanonicalCompleteScalarReadsJan02:
+    ActualPathReadRegistry432
+      (actualIntrinsicCanonicalCompleteScalarNativeJan02 S V v cut Qcopy bits b priority d0 χ
+        prior priorScalar lo hi ω keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep).shape Read:=
+  actualIntrinsicCanonicalScalarMasterReadsJan02 S V v cut Qcopy bits b priority d0 χ
+    Rin keepRi keepJi priorScalar.σ Base
+    (actualIntrinsicCanonicalScalarBaseMasterReadsJan02 S V v cut Qcopy bits b d0 χ
+      prior priorScalar lo hi ω keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep)
+
+section ActualLocalHeader
+open ActualExplicitProvenanceChainFiberJan02
+variable {E K Ticket Mark:Type}[Fintype E][DecidableEq E][DecidableEq K][DecidableEq Ticket]
+  [Fintype Mark][LinearOrder Mark]
+variable [LinearOrder (SignedSlot FS)][LinearOrder NS][DecidableEq NS][LinearOrder (SignedSlot NS)]
+local notation "DG"=>actualIntrinsicCanonicalGraphMasterNativeJan02 S V v cut Qcopy bits
+  b d0 χ prior ω keepG
+local notation "SC"=>actualIntrinsicCanonicalCompleteScalarNativeJan02 S V v cut Qcopy bits
+  b priority d0 χ prior priorScalar lo hi ω keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep
+local notation "W0"=>actualIntrinsicCanonicalWickMasterNativeJan02 S V v cut Qcopy bits
+  b d0 χ prior ω commonKeep
+local notation "DP"=>DG.shape
+local notation "SP"=>SC.shape
+local notation "nat" F=>actualFinitePathReindex432 F
+  (actualOldNativeAuthorCoarseSlot432 M C.cutC) (actualOldNativeAuthorCoarseSlot432 M C.cutC)
+local notation "Rref"=>referenceParentShape Rin keepRi keepJi C.a C.gaugeHs priorScalar.σ
+  C.spinStep C.cutF C.cutC
+local notation "RP" j=>regionalParentDifference Rin keepRi keepJi C.a C.gaugeHs priorScalar.σ
+  C.spinStep C.cutF C.cutC Fm Vm regionOf j
+local notation "iso" j i k=>actualParentShapeIso Rin keepRi keepJi C.a C.gaugeHs priorScalar.σ
+  C.spinStep C.cutF C.cutC Fm Vm regionOf j
+  (actualOldNativeAuthorCoarseSlot432 M C.cutC i) (actualOldNativeAuthorCoarseSlot432 M C.cutC k)
+local notation "ownerCode"=>actualIntrinsicCanonicalRegionOwnerEmbeddingJan02 S V v cut Qcopy bits b priority
+local notation "SI"=>intrinsicScalarShape (Seed:=RawSeed) (nat Base) (nat Rref)
+local notation "ExpStatic"=>ActualStageExponentKey DP SI E
+local notation "ExpActual"=>ActualStageExponentKey DP SP E
+local notation "KS"=>Finset RawSeed⊕(K⊕(Option Ticket⊕(ExpStatic×ℕ)))
+local notation "KA"=>Finset RawSeed⊕(K⊕(Option Ticket⊕(ExpActual×ℕ)))
+local notation "Basis"=>Finset (SignedSlot FS)
+variable (stageCut:ExpStatic→ℕ)(Kall:Finset K)(Tall:Finset Ticket)
+variable (staticRows:List (KS×List (Option (KS×Basis×Finset Mark))))
+local notation "ActualRows"=>List (KA×List (Option (KA×Basis×Finset Mark)))
+
+/-- Exact local original stage rank decode of the immutable
+static first/key records onto THIS actual physical W/D/SL
+source. Actual base and regional scalar shape inverse,
+original pre-fit fixed physical key order, every first
+record (including genuinely zero legs) preserved. -/
+def actualIntrinsicCanonicalFirstRowsNativeDecodeJan02:Option ActualRows:=
+  actualIntrinsicStaticFirstRowsFixedRankDecodeJan02 DP (nat Base) (nat Rref) SP
+    (fun j=>nat (RP j)) ownerCode (fun j i k=>iso j i k)
+    (fun _ _=>Equiv.refl _) stageCut Kall Tall staticRows
+
+local notation "actualOwners"=>Finset.univ.image (originalFullSeedOwner851 sites (b:ℝ))
+local notation "rawOwn"=>actualIntrinsicCanonicalOwnerRawJan02 S V v cut Qcopy bits (b:ℝ)
+local notation "Header" rows=>ActualIntrinsicStaticLocalHeaderJan02 DG SC rows actualOwners rawOwn
+local notation "DecodedRows"=>actualIntrinsicCanonicalFirstRowsNativeDecodeJan02 S V v cut Qcopy bits
+  b priority d0 χ prior priorScalar lo hi ω keepG keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep
+  stageCut Kall Tall staticRows
+
+/-- Actual native finite local header constructed without a
+global coefficient branch or an outside witness. Complete
+actual mandatory owner image is computed physically; only
+requested raw owner keys, local K/O and true original
+numbered exponent copies enter the selected gas bank. -/
+def actualIntrinsicCanonicalHeaderFromStaticRowsJan02:
+    Option (Σ rows:ActualRows,Header rows):=do
+  let rows←DecodedRows
+  let H←actualIntrinsicStaticLocalHeaderBuildJan02 DG SC rows actualOwners rawOwn
+  pure ⟨rows,H⟩
+
+variable (labels:List (ActualExplicitAbsoluteSlotLabelJan02
+  (actualOldResolvedOpen432 N M W0).bank (actualOldResolvedPair432 N M W0).bank))
+local notation "Assigned" rows H=>ActualIntrinsicHeaderAssignedDataJan02
+  DG SC rows actualOwners rawOwn H W0 labels
+
+/-- Same actual canonical W native assignment source on the
+first decoded header. Exact local raw/send/input/matching
+gates from the original three-list source. All roles remain
+ordered physical original labels, not reconstructed from
+a global p:GB. -/
+def actualIntrinsicCanonicalHeaderAndAssignedJan02:
+    Option (Σ rows:ActualRows,Σ H:Header rows,Assigned rows H):=do
+  let rowsH←actualIntrinsicCanonicalHeaderFromStaticRowsJan02 S V v cut Qcopy bits
+    b priority d0 χ prior priorScalar lo hi ω keepG keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep
+    stageCut Kall Tall staticRows
+  let A0←actualIntrinsicHeaderAssignedBuildJan02 DG SC rowsH.1 actualOwners rawOwn rowsH.2 W0 labels
+  pure ⟨rowsH.1,rowsH.2,A0⟩
+
+section ReferenceTransport
+variable (Wref:ActualOldResolvedWick432 N M Read)
+local notation "Oref"=>(actualOldResolvedOpen432 N M Wref).bank
+local notation "Cref"=>(actualOldResolvedPair432 N M Wref).bank
+local notation "Oactual"=>(actualOldResolvedOpen432 N M W0).bank
+local notation "Cactual"=>(actualOldResolvedPair432 N M W0).bank
+-- The genuine fixed original finite keep shape agreement
+-- supplies these dependent path equivalences, not equality
+-- of numeric W values. For the unchanged actual master
+-- finite syntax the original primitive shape maps are refl.
+variable (openIso:∀i o,Oref.Path i o≃Oactual.Path i o)
+variable (pairIso:∀i j,Cref.Path i j≃Cactual.Path i j)
+variable (fixedLabels:List (ActualExplicitAbsoluteSlotLabelJan02 Oref Cref))
+local notation "Lactual"=>fixedLabels.map
+  (actualIntrinsicAbsoluteLabelTransportJan02 Oref Oactual Cref Cactual openIso pairIso)
+
+/-- Direct entry point from the immutable static finite W
+atoms. The caller must use the genuine original common keep
+shape maps, never a permutation inferred from coefficient
+values. Fixed native endpoints and O/C signs remain literal. -/
+def actualIntrinsicCanonicalHeaderAndAssignedFromReferenceJan02:
+    Option (Σ rows:ActualRows,Σ H:Header rows,
+      ActualIntrinsicHeaderAssignedDataJan02 DG SC rows actualOwners rawOwn H W0 Lactual):=
+  actualIntrinsicCanonicalHeaderAndAssignedJan02 S V v cut Qcopy bits b priority d0 χ prior priorScalar
+    lo hi ω commonKeep keepG keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep stageCut Kall Tall
+    staticRows Lactual
+
+end ReferenceTransport
+
+section ActualStaticPayload
+variable {Payload:Type}[DecidableEq Payload]
+variable (staticPayloads:List (KS×Payload))
+local notation "rankActual"=>actualIntrinsicStaticDecodedRankJan02 DP (nat Base) (nat Rref) SP
+  (fun j=>nat (RP j)) ownerCode (fun j i k=>iso j i k) (fun _ _=>Equiv.refl _)
+  stageCut Kall Tall
+
+/-- Same fixed physical dependent decoder for the immutable
+guard, rare ordinal, mask and stored metadata payloads.
+Each exact native key receives ONE static record, in the
+same actual local order as Header.keys. -/
+def actualIntrinsicCanonicalPayloadsNativeDecodeJan02:Option (List (KA×Payload)):=
+  actualIntrinsicStaticKeyedPayloadDecodeJan02 DP (nat Base) (nat Rref) SP
+    (fun j=>nat (RP j)) ownerCode (fun j i k=>iso j i k)
+    (fun _ _=>Equiv.refl _) rankActual staticPayloads
+
+variable (rows:ActualRows)(H:Header rows)
+
+def actualIntrinsicCanonicalPayloadFromStaticJan02:=
+  (actualIntrinsicCanonicalPayloadsNativeDecodeJan02 S V v cut Qcopy bits b priority d0 χ
+    prior priorScalar lo hi ω keepG keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep
+    stageCut Kall Tall staticPayloads).bind
+      (actualIntrinsicCanonicalPayloadBuildJan02 DG SC rows actualOwners rawOwn H)
+
+end ActualStaticPayload
+
+section ActualLocalGeometry
+open XuGap.ActualCompleteRepairTreeLiftSeamSource
+open XuGap.ActualRepairInstructionOrbit851 XuGap.ActualRepairInstructionJoint948
+variable {Nprev:ℕ+}{Q:Type}[DecidableEq Q]
+local instance : NeZero Nprev.val:=⟨Nprev.ne_zero⟩
+variable (oldShape:ActualExplicitPriorEmissionShapeJan02 Q E K Mark
+  (ActualOldPhysicalRead432 Nprev.val N.val))
+variable {I TagA TagB Pad:Type}
+ [Fintype I][Nonempty I][DecidableEq I][Fintype TagA][Nonempty TagA]
+ [Fintype TagB][Nonempty TagB][Fintype Pad][Fintype FrameOrder]
+variable (sample:ActualOldReverseWholeRawSample432 M.val TagA TagB FrameOrder (Link N.val) Pad)
+variable (T0:ActualOldOrdinarySharedReferenceTable432 (I:=I) C.gaugeStep C.hNM C.cutF V)
+variable (seam:actualCorrectedLiteralCopiedFieldSeamJan02 (step:=C.gaugeStep) C.cutF V)
+variable (y:ℝ)(β:ℂ)(HF HC C0F C0C:ℕ)
+variable (refF refC:(Fin 4→ℕ)→List (XuGap.ActualNativeFaceSelectorBall851.Index→SU2))
+variable (radF radC:ℕ→ℝ)
+variable (RF:ActualOldRHSRepairInstruction432 (n:=N.val))(RC:ActualOldRHSRepairInstruction432 (n:=M.val))
+variable (KF KC:ℕ→ℕ)(etaF etaC:ℝ)
+local notation "OuterLegal"=>actualIntrinsicLocalFixedOuterChartLegalJan02 S sample V T0 seam v b
+  y β HF HC C0F C0C refF refC radF radC RF RC KF KC etaF etaC d0 χ
+variable (regionLength regionPower regionAd regionBareDegree regionTailDegree:ℕ)
+local notation "Label"=>ActualIntrinsicRegionWordJan02 (S:=RawSeed)
+  (ActualIntrinsicRegionSignPathJan02 T) (ActualIntrinsicRegionGraphPathJan02 T prior)
+variable (regionLabels:List Label)
+variable (rows:ActualRows)(H:Header rows)(A0:Assigned rows H)
+local notation "BK"=>actualIntrinsicDecodedBsetJan02 DG SC rows actualOwners rawOwn
+local notation "KK"=>actualIntrinsicDecodedKsetJan02 DG SC rows
+local notation "OO"=>actualIntrinsicDecodedOsetJan02 DG SC rows
+local notation "mult"=>actualIntrinsicLocalMultiplicityJan02 DG SC (rows.map Prod.fst)
+local notation "ownKeys"=>actualIntrinsicDecodedOwnerKeysJan02 DG SC rows
+local notation "cs"=>fromFirst A0.value.firstMarks
+local notation "bs"=>fromFirst A0.value.firstBasis
+local notation "guardReads"=>actualIntrinsicLocalPriorReadAtJan02 DP SP mult BK KK OO oldShape H.keys cs bs
+local notation "sourceLegal"=>actualIntrinsicLocalGeneratedSourceLegalJan02 DP SP mult BK KK OO oldShape
+local notation "Wext"=>actualIntrinsicCanonicalWickMasterExternalJan02 S V v cut Qcopy bits
+  b d0 χ prior ω commonKeep
+
+/-- Direct original actual selected local region array and
+whole-site source taken from the already decoded actual
+native W/D/SL header. No external regionKey callback: its
+type is the actual requested Bset. Guard reads are the
+literal previous retained q emitter; per-key eligibility
+is the original present-label membership; the outer domain
+is the actual literal sample/T0/repair predicate. -/
+def actualIntrinsicCanonicalGeometryFromHeaderJan02:=by
+  classical
+  let decoded:=actualIntrinsicCanonicalOwnedRegionWordsJan02 S V v cut Qcopy bits b priority ownKeys prior d0 χ
+    regionLength regionPower regionAd regionBareDegree regionTailDegree regionLabels
+  exact decoded.bind (fun regions=>
+    if hC:actualIntrinsicHeaderComparisonPresentJan02 DG SC rows actualOwners rawOwn H W0 labels A0
+      regions () then
+      actualIntrinsicHeaderWholeSiteGeometryJan02 DG SC rows actualOwners rawOwn H W0 labels A0
+        regions () Wext guardReads
+        (OuterLegal∧actualIntrinsicPriorOutputOnlyJan02 oldShape)
+        sourceLegal hC
+    else none)
+
+section DirectPriorPackets
+local notation "BB"=>basisUnion A0.value.firstBasis
+local notation "CC"=>A0.value.comparison
+local notation "key"=>actualOldLaterInheritedThreeListKey432 BB CC
+local notation "OP"=>(actualOldResolvedOpen432 N M W0).bank
+local notation "CP"=>(actualOldResolvedPair432 N M W0).bank
+variable (P:ActualExplicitWholeSiteAdmissionPacketJan02 (Owner:=ActualSelectedGasKey
+    (actualOccupiedSelectedBank mult BK KK OO)) key OP CP
+  (actualOldResolvedOpen432 N M W0).reads (actualOldResolvedPair432 N M W0).reads A0.value.assignment)
+local notation "Key"=>ActualSelectedGasKey (actualOccupiedSelectedBank mult BK KK OO)
+local notation "Copy"=>Σe:E,Fin(mult (.inl e))
+local notation "Tree"=>S.tree
+local notation "Act"=>ActualOldOrdinaryActiveCol432 N M C.gaugeStep.L sites (b:ℝ) Tree
+local notation "wMaster"=>actualOldOrdinaryNativeWindows432 N M C.gaugeStep.L sites (b:ℝ) Tree
+local notation "Packet"=>ActualOldCurrentReadPacket432 N.val M.val Act
+variable (numF:(ActualOldRHSFiniteColorRecord432 (1000*HF)×ActualOldRHSFiniteMarkRecord432 (1000*HF))→ℕ)
+variable (numC:(ActualOldRHSFiniteColorRecord432 (1000*HC)×ActualOldRHSFiniteMarkRecord432 (1000*HC))→ℕ)
+local notation "xiF"=>actualSafeXiLinkCenters HF (actualMasterColorSet (1000*HF) numF)
+local notation "xiC"=>actualSafeXiLinkCenters HC (actualMasterColorSet (1000*HC) numC)
+local notation "cF"=>3*384*(1000*HF)
+local notation "cC"=>3*384*(1000*HC)
+variable (priorQSupport:Q→Finset (Site N.val))(priorEAnchor:E→Site N.val)
+variable (KPacking:ActualExplicitOriginalPackingJan02 N K)(CE:ℝ)
+local notation "priorE"=>actualIntrinsicLocalGroupedESupportJan02 oldShape priorQSupport
+local notation "ESupport"=>fun e:Copy=>priorE e.1
+local notation "intrinsicRaw"=>fun (_:Key)=> (∅:Finset (Link N.val))
+local notation "geomReads"=>actualIntrinsicLocalGeometryReadsJan02 DG SC mult BK KK OO W0 A0.value P
+local notation "orbitReads"=>actualIntrinsicLocalOrbitReadsJan02 DG SC mult BK KK OO W0 A0.value P
+local notation "physicalSupport"=>fun k:Key=>match actualOldComponentInheritedRole432 DP SP mult BK KK OO k with
+  | some (.inl e)=>ESupport e
+  | some (.inr (.inr q))=>KPacking.original q
+  | _=>∅
+local notation "FullRaw"=>actualIntrinsicEFullRawJan02 DP SP mult BK KK OO H.keys RF C.forest
+  guardReads geomReads physicalSupport intrinsicRaw
+local notation "OrbitRaw"=>actualIntrinsicEOrbitRawJan02 DP SP mult BK KK OO H.keys RF C.forest
+  guardReads geomReads orbitReads physicalSupport intrinsicRaw
+local notation "KRaw"=>actualIntrinsicKFullRawJan02 DP SP mult BK KK OO H.keys RF C.forest
+  guardReads geomReads physicalSupport intrinsicRaw
+local notation "geom"=>actualIntrinsicLocalELiftFromOriginalJan02 DP SP mult BK KK OO H.keys cs bs
+  C.gaugeStep.L (b:ℝ) y oldShape priorQSupport priorEAnchor geomReads
+local notation "Rbase"=>actualIntrinsicLocalBaseRecipeJan02 DP SP mult BK KK OO H.keys C.gaugeStep.L
+  sites (b:ℝ) Tree RF C.forest geomReads guardReads physicalSupport intrinsicRaw
+  ESupport KPacking.original KPacking.flags KPacking.flagsSub
+local notation "Rremote"=>actualIntrinsicLocalRemoteRosterJan02 DP SP mult BK KK OO H.keys C.gaugeStep.L
+  (b:ℝ) Tree wMaster RF RC C.forest xiF xiC cF cC geomReads guardReads physicalSupport intrinsicRaw
+  geom ESupport CE
+
+-- These payloads are the exact per-key decoded immutable
+-- records returned by CanonicalPayloadFromStatic (no
+-- independent role/choice enumerator).
+local notation "Guard"=>ActualExplicitLocalGuardTraceJan02 (Site N.val) (Link N.val)
+local notation "Payload"=>Guard×Option (Bool×Option ℕ)×Option ℕ×
+  (Finset (NativeSite M.val)×Finset (Link N.val))
+variable (decodedPayloads:List (KA×Payload))
+variable (payloadReceipt:ActualIntrinsicCanonicalPayloadReceiptJan02 DG SC rows actualOwners rawOwn H decodedPayloads)
+local notation "payload"=>payloadReceipt.at
+local notation "storedGuard"=>fun k=> (payload k).1
+local notation "storedVariant"=>fun k=> (payload k).2.1
+
+/-- Actual prior rare/guard resolution AFTER original
+whole-site physical geometry is resolved. The prior base
+and remote recipe are reconstructed from the original
+same actual local header, prior q support, actual per-key
+geometry/orbit source, selected active mask and original
+repair/windows. No second geometry/remote callback. -/
+def actualIntrinsicCanonicalPriorSelectionFromGeometryJan02:=
+  actualIntrinsicCanonicalPriorGuardSelectionBuildJan02 DP SP mult BK KK OO
+    C.gaugeStep.L sites (b:ℝ) Tree Rbase Rremote FullRaw OrbitRaw storedGuard storedVariant
+
+variable (selection:ActualIntrinsicCanonicalPriorGuardSelectionJan02 DP SP mult BK KK OO C.gaugeStep.L
+  sites (b:ℝ) Tree Rbase Rremote FullRaw OrbitRaw storedGuard storedVariant)
+local notation "R0"=>explicitWholeSiteFullRemoteRosterJan02 (fun e:E=>mult (.inl e)) Tree Rremote FullRaw
+local notation "remote" e=>actualOldWholeSiteCompleteRemote432 C.gaugeStep.L sites (b:ℝ) Tree R0 e
+local notation "args" e=>((FullRaw e).filter (fun a=>actualActiveLink sites C.gaugeStep.L (b:ℝ) Tree a=true)).toList
+local notation "companion"=>fun e:Copy=>actualExplicitEAlternativeCompanionJan02
+  (remote e) (args e).length (selection.choices e)
+
+/-- Exact original prior mask query registry, regenerated
+from the actual same FullRaw, OrbitRaw, KRaw and actual
+CompleteRemote source. Compare all stored per-key masks;
+do not add a free extra raw dependency. -/
+def actualIntrinsicCanonicalPriorMaskQueriesExactJan02:Prop:=
+  ∀k:Key,actualIntrinsicLocalPriorMaskQueryJan02 DP SP mult S sites (b:ℝ) BK KK OO
+    Rremote FullRaw OrbitRaw KRaw k=(payload k).2.2.2
+
+def actualIntrinsicCanonicalPriorPacketJan02(k:Key):Packet:=
+  actualIntrinsicLocalCompletePriorPacketJan02 DP SP mult S V T0 v cut sites (b:ℝ) BK KK OO
+    Rbase Rremote FullRaw OrbitRaw KRaw companion (fun _=>∅) k
+
+def actualIntrinsicCanonicalPriorSupportJan02(k:Key):Finset (NativeSite M.val):=
+  actualIntrinsicLocalCompletePriorSupportJan02 DP SP mult S sites (b:ℝ) BK KK OO X
+    Rbase Rremote FullRaw OrbitRaw KRaw k
+
+/-- Actual fixed local K compatibility is the original
+selected support-disjoint and each stored flag covered
+by a genuine originally sampled fine seed. No global
+outside packing completion required here. -/
+def actualIntrinsicCanonicalLocalKCompatibleJan02:Prop:=
+  actualExplicitOriginalKCompatibleJan02 KPacking KK bits.fineYes
+
+
+section ActualLocalPost
+local notation "r"=> (b:ℝ)
+local notation "Xseed"=>X
+local notation "DMn"=>DG
+local notation "SLMn"=>SC
+local notation "oldFine"=>maskFrozenFine C.gaugeStep.L (fun _=>1) (fun _=>1) (fun _=>1) assigned F0 d0 χ
+local notation "SLmaster"=>addPath Base (regionalClosedScalarBank Rin keepRi keepJi C.a C.gaugeHs priorScalar.σ
+  C.spinStep C.cutF C.cutC Fm Vm regionOf)
+local notation "SLM"=>({shape:=SLmaster,coeff:=fun (_:Unit) i j p=>SLmaster.coef i j p}:
+  ActualHeldPathFamily Unit PS PS)
+local notation "rGraphMaster"=>actualIntrinsicCanonicalGraphMasterReadsJan02 S V v cut Qcopy bits
+  b d0 χ prior ω keepG
+local notation "rScalarMaster"=>actualIntrinsicCanonicalCompleteScalarReadsJan02 S V v cut Qcopy bits
+  b priority d0 χ prior priorScalar lo hi ω keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep
+
+-- Literal original current master post-role source, now on
+-- the actual canonical local native header. All normative
+-- geometric callbacks and both old/new Log endpoints kept.
+local notation "PostRole" => ActualOldSelectedPostRole432 DMn SLMn
+local notation "postKey" k=>actualOldSelectedPostRoleOfKey432 DMn SLMn mult BK KK OO k
+
+def actualIntrinsicCanonicalPostRegularCandidateRoleJan02(u:PostRole):Bool:=
+  match u with
+  | none=>false
+  | some (.inl _)=>true
+  | some (.inr p)=>match p.2 with
+    | .inl _=>true
+    | .inr _=>false
+
+def actualIntrinsicCanonicalPostRootRoleJan02(u:PostRole):NativeSite M.val:=
+  match u with
+  | none=>0
+  | some (.inl p)=>toNativeSite p.1.1
+  | some (.inr p)=>toNativeSite p.1.1
+
+def actualIntrinsicCanonicalPostPathWeightRoleJan02(u:PostRole):ℝ:=
+  match u with
+  | none=>1
+  | some (.inl p)=>DMn.shape.weight p.1 p.2.1 p.2.2
+  | some (.inr p)=>SLMn.shape.weight p.1 p.1 p.2
+
+-- Direct original numerical geometry tokens, emitted by the
+-- SAME post path grammar with geometric callbacks before
+-- raw repair/assignment/negative-test expansion. This is
+-- a real immutable source registry, including repeated path
+-- occurrences. The caller must prove its decoder correspondence
+-- to the existing literal path labels; no arbitrary length
+-- callback and no inference from scalar path weights.
+-- Direct numerical geometry of the exact existing corrected master.
+-- Values are structural only. Read callbacks are changed BEFORE
+-- raw repair/reference and decision-read enlargement.
+local notation "postGeoX" => centeredFineOfOriginal N C.gaugeStep.L C.cutF
+  (rawColumn C.gaugeStep.L (fun _=>1) (fun _=>1) F0 d0 χ)
+local notation "postGeoF" => centeredFineOfOriginal N C.gaugeStep.L C.cutF oldFine
+local notation "postGeoW" => centeredCoarseOfOriginal M C.cutC (fun _=>1)
+local notation "postGeoCutF" => actualCenteredFineCut N C.gaugeStep.L C.cutF
+local notation "postGeoCutC" => actualCenteredCoarseCut M C.cutC
+local notation "postGeoRX" => fineReadOfOriginal N C.gaugeStep.L C.cutF
+  (fun e:Link N.val=>[ActualOldPhysicalRead432.column e])
+local notation "postGeoRF" => fineReadOfOriginal N C.gaugeStep.L C.cutF repair
+local notation "postGeoRC" => coarseReadOfOriginal M C.cutC coarse
+local notation "postGeoGin" => explicitIncomingBank prior C.spinStep postGeoF postGeoCutF postGeoRF C.a
+local notation "postGeoGout" => explicitGraphBank (generatedOut T prior) postGeoW postGeoCutC
+  postGeoRC C.gaugeStep.L C.a
+local notation "postGeoD" => actualCorrectedSymGraphExplicitJan02 C.spinHs C.spinStep
+  postGeoX postGeoF postGeoW postGeoCutF postGeoCutC C.η C.K C.a
+  postGeoRX postGeoRF postGeoRC postGeoGin postGeoGout ω
+local notation "postGeoCL" => actualCorrectedSymContourExplicitJan02 C.spinHs C.spinStep
+  postGeoX postGeoF postGeoW postGeoCutF postGeoCutC C.η C.K C.a
+  postGeoRX postGeoRF postGeoRC postGeoGin ω
+local notation "postGeoFlatCL" => actualCorrectedSymContourExplicitJan02 C.spinHs C.spinStep
+  (fun _=>1) (fun _=>1) (fun _=>1) postGeoCutF postGeoCutC C.η C.K C.a
+  postGeoRX postGeoRF postGeoRC (postGeoGin.scale 0) ω
+local notation "postGeoPair" =>(actualCorrectedSymCompressionResolventBetweenIsoJan02
+  C.spinHs C.spinStep postGeoX (fun _=>1) postGeoF (fun _=>1) postGeoW (fun _=>1)
+  postGeoCutF postGeoCutC C.η C.K C.a
+  postGeoRX postGeoRX postGeoRF postGeoRF postGeoRC postGeoRC
+  postGeoGin (postGeoGin.scale 0) ⟨fun _ _=>Equiv.refl _,fun _ _ _=>rfl⟩ ω ω 0 0).shape
+
+-- Literal structural independence of every full numbered path
+-- from read callbacks. The prior Option determines the actual
+-- shape before this definitional relabel; the fields are the
+-- SAME master fields. No assumption coefficient/read equality.
+def actualIntrinsicCanonicalPostGeoDShapeJan02(i j:SpinSite M):
+    BM.graph.Path i j≃postGeoD.Path i j:=by
+  cases prior <;> exact Equiv.refl _
+
+def actualIntrinsicCanonicalPostGeoLogShapeJan02(i:SpinCompression N M):
+    (BM.contour.bank 0).Path i i≃(postGeoCL.bank 0).Path i i:=by
+  cases prior <;> exact Equiv.refl _
+
+def actualIntrinsicCanonicalPostDirectGraphReadsJan02(i j:PS)
+    (p:DM0.bank.Path i j):List Read:=
+  let u:=(masterSlot i).1
+  let v:=(masterSlot j).1
+  postGeoD.reads u v (actualIntrinsicCanonicalPostGeoDShapeJan02 u v p.val)
+
+local notation "postGeoIRead" => coarseReadOfOriginal N C.cutF repair
+local notation "postGeoIReads" => explicitScalarParentReads Ifine C.spinStep C.cutF C.cutC
+  (explicitIReads Rin oldF postGeoIRead keepRi keepJi C.cutF 1 C.a C.gaugeHs priorScalar.σ)
+
+-- Exactly original SLbase disjoint path branches. Direct Scl
+-- list retains both ordered paths and all numerical face reads,
+-- not its raw selector/negative-test-only enlargement.
+def actualIntrinsicCanonicalPostDirectScalarReadsJan02(i j:PS)
+    (p:SLmaster.Path i j):List Read:=
+  match p with
+  | .inr _=>[]
+  | .inl q=>match q with
+    | .inl (.inl (.inl (.inl k)))=>
+      explicitRReads Rout Rfield postGeoRC keepRo C.cutC C.spinStep.L C.a i j k
+    | .inl (.inl (.inl (.inr k)))=>
+      actualOldScalarJHCompleteRead432 postGeoRC keepJo k.val
+    | .inl (.inl (.inr k))=>
+      let u:=k.val.val.1
+      let q:=actualIntrinsicCanonicalPostGeoLogShapeJan02 u k.val.val.2
+      (postGeoCL.bank 0).reads u u q++
+        (postGeoFlatCL.bank 0).reads u u (postGeoPair u u q)
+    | .inl (.inr k)=>
+      (actualCorrectedSclDirectNumericLinksJan02 S meshes k.val.val).map ActualOldPhysicalRead432.coarse
+    | .inr k=>match k.2 with
+      | .inl r=>averagedScalarPairReads postGeoIRead r.val.val.1 r.val.val.2
+      | .inr j=>actualOldScalarJHCompleteRead432 postGeoIRead keepJi j.val
+
+def actualIntrinsicCanonicalPostDirectTokensJan02(u:PostRole):List Read:=
+  match u with
+  | none=>[]
+  | some (.inl p)=>actualOldNativeCoarseHeldReads432 M C.cutC DM
+      actualIntrinsicCanonicalPostDirectGraphReadsJan02 p.1 p.2.1 p.2.2
+  | some (.inr p)=>actualOldNativeCoarseHeldReads432 M C.cutC SLM
+      actualIntrinsicCanonicalPostDirectScalarReadsJan02 p.1 p.1 p.2
+
+local notation "postDirectTokens"=>actualIntrinsicCanonicalPostDirectTokensJan02
+
+variable (postCut postRect:ℝ)(CLout:ℝ)(dOut:ℕ)
+def actualIntrinsicCanonicalPostDirectOccurrenceLengthRoleJan02(u:PostRole):ℕ:=
+  ((postDirectTokens (u)).map fun t=>match t with
+    | .raw _=>1
+    | .column _=>1
+    | .incoming _=>1
+    | .coarse _=>C.gaugeStep.L
+    | .fineSite _=>0
+    | .coarseSite _=>0).sum
+
+def actualIntrinsicCanonicalPostRectangleRoleJan02(u:PostRole):Finset (NativeSite M.val):=by
+  classical
+  exact Finset.univ.filter (fun y=>dist y (actualIntrinsicCanonicalPostRootRoleJan02 u)≤postRect*r)
+
+def actualIntrinsicCanonicalPostExteriorSitesRoleJan02(u:PostRole):Finset (Site M.val):=
+  match u with
+  | some (.inl p)=>{p.1.1,p.2.1.1}
+  | _=>∅
+
+def actualIntrinsicCanonicalPostHullRoleJan02(u:PostRole):ActualOldOccupiedShortAxialHull432 N M:=
+  actualCorrectedPostFreshHullJan02 C.gaugeStep.L (fromNativeSite (actualIntrinsicCanonicalPostRootRoleJan02 u))
+    (postDirectTokens (u))
+
+/-- Fresh protected length uses the maximum of the actual
+root-to-numerical-argument/endpoint route lengths, not their
+sum. Disconnected structural labels cannot obtain a spurious
+short rectangle from small read-token cardinality. The
+genuine live connected original path still has to supply
+the stated linear length comparison for its long price. -/
+def actualIntrinsicCanonicalPostConnectedLengthRoleJan02(u:PostRole):ℕ:=
+  actualCorrectedPostEnlargedLengthJan02 C.gaugeStep.L
+    (actualIntrinsicCanonicalPostDirectOccurrenceLengthRoleJan02 u)
+    (actualIntrinsicCanonicalPostHullRoleJan02 u)
+    (actualIntrinsicCanonicalPostExteriorSitesRoleJan02 u)
+
+def actualIntrinsicCanonicalPostLengthEligibleRoleJan02(u:PostRole):Bool:=
+  actualIntrinsicCanonicalPostRegularCandidateRoleJan02 u &&
+    decide ((actualIntrinsicCanonicalPostConnectedLengthRoleJan02 u:ℝ)≤postCut*r)
+
+theorem actualIntrinsicCanonicalPostRootRouteBoundJan02(u:PostRole)(x:Site M.val)
+    (hx:x∈actualCorrectedPostExtraAxialSitesJan02 C.gaugeStep.L
+      (actualIntrinsicCanonicalPostHullRoleJan02 u)
+      (actualIntrinsicCanonicalPostExteriorSitesRoleJan02 u)):
+    C.gaugeStep.L*((actualIntrinsicCanonicalPostHullRoleJan02 u).route x).length≤
+      actualIntrinsicCanonicalPostConnectedLengthRoleJan02 u:=by
+  unfold actualIntrinsicCanonicalPostConnectedLengthRoleJan02 actualCorrectedPostEnlargedLengthJan02
+  apply le_trans (Nat.mul_le_mul_left _ (Finset.le_sup hx))
+  exact Nat.le_add_left _ _
+
+/-- Actual native affine full-window row data at the same
+protected physical fine arguments. One original padded column
+source per real fine color coordinate, unioned once. These
+are data dependencies of the same held mean, not new
+independent profile vectors or independent Gaussian draws. -/
+def actualIntrinsicCanonicalPostProfileColumnsRoleJan02(u:PostRole):Finset (Link N.val×Fin 3):=
+  (actualIntrinsicCanonicalPostHullRoleJan02 u).fine.product Finset.univ
+def actualIntrinsicCanonicalPostProfileRowPacketRoleJan02(u:PostRole):Packet:=
+  (actualIntrinsicCanonicalPostProfileColumnsRoleJan02 u).toList.foldl
+    (fun acc c=>actualOldCurrentReadPacketUnion432 acc
+      {actualOldAffinePaddedColumnFullCurrent432 T0 cut sites r Tree C.cutC wMaster v.tc v.rsel c with z:=∅}) {}
+
+def actualIntrinsicCanonicalPostProfileRowReadsRoleJan02(u:PostRole):List Read:=
+  let P:=actualIntrinsicCanonicalPostProfileRowPacketRoleJan02 u
+  P.raw.toList.map ActualOldPhysicalRead432.raw++
+    P.held.toList.map ActualOldPhysicalRead432.coarse++
+    (P.columns.image (fun a=>a.1.1)).toList.map ActualOldPhysicalRead432.fineSite++
+    (P.siteTags∪actualOldPhysicalLinkEndpoints432 P.bondTags).toList.map ActualOldPhysicalRead432.coarseSite
+
+def actualIntrinsicCanonicalPostProtectedReadsRoleJan02(u:PostRole):List Read:=
+  actualCorrectedPostProtectedReadsJan02 C.gaugeStep.L (actualIntrinsicCanonicalPostHullRoleJan02 u)
+    (actualIntrinsicCanonicalPostExteriorSitesRoleJan02 u)++
+    actualIntrinsicCanonicalPostProfileRowReadsRoleJan02 u
+
+def actualIntrinsicCanonicalPostOriginalReadsRoleJan02(u:PostRole):List Read:=
+  actualOldSelectedPostRoleReads432 DMn SLMn rGraphMaster rScalarMaster (u)++postDirectTokens u
+
+-- True old hard numerical raw-link roster BEFORE registering
+-- extra protected b/a arguments or short test metadata.
+def actualIntrinsicCanonicalPostRawHardArgumentsRoleJan02(u:PostRole):Finset (Link N.val):=
+  (actualOldRHSCompleteFineRawRead432 RF C.forest (actualIntrinsicCanonicalPostOriginalReadsRoleJan02 u) ∅).filter
+    (actualActiveLink sites C.gaugeStep.L r Tree)
+
+def actualIntrinsicCanonicalPostPhysicalReadsRoleJan02(u:PostRole):List Read:=
+  actualIntrinsicCanonicalPostOriginalReadsRoleJan02 u ++
+    if actualIntrinsicCanonicalPostLengthEligibleRoleJan02 u then actualIntrinsicCanonicalPostProtectedReadsRoleJan02 u else []
+
+def actualIntrinsicCanonicalPostFullFineRoleJan02(u:PostRole):Finset (Link N.val):=
+  actualOldRHSCompleteFineRawRead432 RF C.forest (actualIntrinsicCanonicalPostPhysicalReadsRoleJan02 u) ∅
+
+def actualIntrinsicCanonicalPostFullCoarseRoleJan02(u:PostRole):Finset (Link M.val):=
+  actualOldRHSCompleteCoarseRawRead432 RC C.gaugeStep.L (actualIntrinsicCanonicalPostPhysicalReadsRoleJan02 u) ∅
+
+def actualIntrinsicCanonicalPostStencilRoleJan02(u:PostRole):Finset (NativeSite M.val):=
+  let rs:=actualIntrinsicCanonicalPostPhysicalReadsRoleJan02 u
+  let rr:=actualIntrinsicCanonicalPostFullFineRoleJan02 u
+  let cr:=actualIntrinsicCanonicalPostFullCoarseRoleJan02 u
+  let B:ActualOrdinaryDecoratedRead N.val M.val:=
+    {base:=∅,paths:=[],slots:=∅,comparisonDeletedSlots:=∅,
+     positiveTests:=∅,negativeTests:=∅,priorityReads:=∅,repairReads:=∅,tagLawReads:=∅,
+     windowReads:=((actualOldComponentCoordinates432 wMaster rr ∅).biUnion wMaster.patch).image
+       (fun a=>a.1.1),frozenReads:=∅,
+     outputSupport:={actualIntrinsicCanonicalPostRootRoleJan02 u}∪
+       (actualIntrinsicCanonicalPostExteriorSitesRoleJan02 u).image toNativeSite}
+  ordinaryOutputCompleteSupport C.gaugeStep.L
+    (actualRHSDecorateOwnerWithMargin RF RC C.forest C.gaugeStep.L rs rr cr xiF xiC cF cC B)
+
+-- Original complete remote donor, one actual post label (not
+-- an extra multiplicity or numerical occurrence).
+local notation "postOne"=>fun (_:PostRole)=>1
+def actualIntrinsicCanonicalPostRemoteRecipeRoleJan02:
+    ActualOldWholeSiteRemoteRead432 (N:=N)(M:=M) postOne where
+  stencil c:=actualIntrinsicCanonicalPostStencilRoleJan02 c.1
+  short c:=actualIntrinsicCanonicalPostLengthEligibleRoleJan02 c.1
+  rectangle c:=actualIntrinsicCanonicalPostRectangleRoleJan02 c.1
+  nonTree c:=(actualIntrinsicCanonicalPostFullFineRoleJan02 c.1).filter (fun e=>Tree e=false)
+
+def actualIntrinsicCanonicalPostShortRoleJan02(u:PostRole):Bool:=
+  if actualIntrinsicCanonicalPostLengthEligibleRoleJan02 u then
+    actualOldWholeSiteCompleteRemote432 C.gaugeStep.L sites r Tree
+      actualIntrinsicCanonicalPostRemoteRecipeRoleJan02 ⟨u,0⟩ else false
+
+def actualIntrinsicCanonicalPostSeedQueryRoleJan02(u:PostRole):Finset (NativeSite M.val):=
+  if actualIntrinsicCanonicalPostLengthEligibleRoleJan02 u then
+    actualOldWholeSiteCompleteRemoteQuery432 C.gaugeStep.L r
+      actualIntrinsicCanonicalPostRemoteRecipeRoleJan02 ⟨u,0⟩ else ∅
+
+def actualIntrinsicCanonicalPostFreezeQueryRoleJan02(u:PostRole):Finset (Link N.val):=
+  if actualIntrinsicCanonicalPostLengthEligibleRoleJan02 u then
+    actualOldWholeSiteFreezeTestLinks432 C.gaugeStep.L r
+      actualIntrinsicCanonicalPostRemoteRecipeRoleJan02 ⟨u,0⟩ else ∅
+
+def actualIntrinsicCanonicalPostClassificationQueryRoleJan02(u:PostRole):Finset (NativeSite M.val):=by
+  classical
+  exact if actualIntrinsicCanonicalPostLengthEligibleRoleJan02 u then
+    Finset.univ.filter (fun x=>∃y∈actualIntrinsicCanonicalPostRectangleRoleJan02 u,dist x y≤620*r)
+    else ∅
+
+def actualIntrinsicCanonicalPostLongGoodQueryRoleJan02(u:PostRole):Finset (NativeSite M.val):=
+  if actualIntrinsicCanonicalPostRegularCandidateRoleJan02 u &&
+      !(actualIntrinsicCanonicalPostLengthEligibleRoleJan02 u) then
+    actualIntrinsicCanonicalPostStencilRoleJan02 u else ∅
+
+def actualIntrinsicCanonicalPostQuerySupportRoleJan02(u:PostRole):Finset (NativeSite M.val):=
+  let q:=actualIntrinsicCanonicalPostSeedQueryRoleJan02 u∪actualIntrinsicCanonicalPostClassificationQueryRoleJan02 u∪
+    actualIntrinsicCanonicalPostLongGoodQueryRoleJan02 u
+  q∪(actualCReverseSeedLabels Xseed C.gaugeStep.L id q).biUnion
+        (actualCorrectedPossibleSeedSitesJan02 Xseed C.gaugeStep.L id)∪
+    ((actualOldPhysicalLinkEndpoints432 (actualIntrinsicCanonicalPostFreezeQueryRoleJan02 u)).image
+        (nativeCenteredParent (m:=M.val) C.gaugeStep.L))∪
+    ((actualCPhysicalTreeTagReads C.gaugeStep (actualIntrinsicCanonicalPostFreezeQueryRoleJan02 u)).image toNativeSite)∪
+    -- These are the true projected endpoints of the complete
+    -- numerical/read-closure fine links, also on a LONG label.
+    -- Register as site incidence only, not a new U or hard factor.
+    ((actualIntrinsicCanonicalPostFullFineRoleJan02 u).biUnion fun e=>
+      {nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1,
+       nativeCenteredParent (m:=M.val) C.gaugeStep.L (advance e.1 e.2)})∪
+    -- Both actual exterior D endpoints, even for a structurally
+    -- zero/pathless long label; this is site incidence only.
+    (actualIntrinsicCanonicalPostExteriorSitesRoleJan02 u).image toNativeSite
+
+def actualIntrinsicCanonicalPostQueryReadsRoleJan02(u:PostRole):List Read:=
+  let q:=actualIntrinsicCanonicalPostQuerySupportRoleJan02 u
+  q.toList.map (fun y=>.coarseSite (fromNativeSite y)) ++
+    -- Actual coarse Bad(V) decision tests, not new fine U.
+    ((actualIntrinsicCanonicalPostSeedQueryRoleJan02 u∪actualIntrinsicCanonicalPostClassificationQueryRoleJan02 u∪
+      actualIntrinsicCanonicalPostLongGoodQueryRoleJan02 u).biUnion
+      (fun y=>actualOldIncomingFlagCompleteReads432 (fromNativeSite y))).toList.map ActualOldPhysicalRead432.coarse
+
+
+/-- Exact local post extra read source and original hard
+numerical arguments before graph. No outside completion
+data or arbitrary post-role profile is used. -/
+def actualIntrinsicCanonicalPostExtraReadsJan02(k:Key):List Read:=
+  let u:=postKey k
+  postDirectTokens u++(if actualIntrinsicCanonicalPostLengthEligibleRoleJan02 u then
+    actualIntrinsicCanonicalPostProtectedReadsRoleJan02 u else [])++
+    actualIntrinsicCanonicalPostQueryReadsRoleJan02 u
+
+def actualIntrinsicCanonicalPostExtraRawJan02(k:Key):Finset (Link N.val):=
+  actualIntrinsicCanonicalPostRawHardArgumentsRoleJan02 (postKey k)
+
+def actualIntrinsicCanonicalPostExtraSupportJan02(k:Key):Finset (NativeSite M.val):=
+  actualIntrinsicCanonicalPostQuerySupportRoleJan02 (postKey k)
+
+/-- Original actual slot root structural token, independent
+of numerical coefficient or selected first leg count. -/
+def actualIntrinsicCanonicalExponentRootReadJan02(k:Key):List Read:=
+  match k.val with
+  | .inr (.inr (.inr ⟨.inl e,_⟩))=>[.fineSite (priorEAnchor e)]
+  | .inr (.inr (.inr ⟨.inr (.inl d),_⟩))=>[.coarseSite d.1.1]
+  | .inr (.inr (.inr ⟨.inr (.inr s),_⟩))=>[.coarseSite s.1.1]
+  | _=>[]
+
+/-- Raw held source of a literal selected gauge-only Scl
+path, not a free copied scalar value. -/
+def actualIntrinsicCanonicalSclHeldJan02(k:Key):Finset (Link M.val):=
+  match postKey k with
+  | some (.inr p)=>match p.2 with
+    | .inl (.inl (.inr q))=>actualExplicitOutputSclRawPhysicalReadJan02 S meshes V v X3 X4 q.val.val
+    | _=>∅
+  | _=>∅
+
+def actualIntrinsicCanonicalSclSupportJan02(k:Key):Finset (NativeSite M.val):=
+  (actualIntrinsicCanonicalSclHeldJan02 k).biUnion fun e=>
+    {toNativeSite e.1,toNativeSite (advance e.1 e.2)}
+
+section ExactLocalAssignmentQuery
+local notation "Picked"=>ActualIntrinsicCanonicalRegionPickedJan02 S V v cut Qcopy bits
+  b priority prior d0 χ regionLength regionPower regionAd regionBareDegree regionTailDegree
+variable (picked:List Picked)
+local notation "sel" j=>actualIntrinsicCanonicalRegionSelectionJan02 S V v cut Qcopy bits
+  b priority prior d0 χ regionLength regionPower regionAd regionBareDegree regionTailDegree j
+local notation "rawOwnerAt"=>actualIntrinsicCanonicalRegionOwnerRawJan02 S V v cut Qcopy bits fcut b priority
+local instance : Fintype P.Leg:=P.finiteLeg
+local instance : DecidableEq P.Leg:=P.decLeg
+
+/-- Exact original owner-specific O/C, region and post query
+metadata. Actual input labels are reconstructed from the
+same resolved whole-site physical leg owner. Actual region
+choices retain full original rank and exact selected ordinal.
+Both raw/flat contour and actual incoming I parent source
+are replayed on assignment-only shadow. No reverse raw
+numeric token interpretation. -/
+def actualIntrinsicCanonicalAssignmentRegionSeedQueriesJan02(k:Key):Finset RawSeed:=by
+  classical
+  let labs:List (ActualExplicitAbsoluteSlotLabelJan02 OP CP):=
+    ((List.finRange (actualOldThreeListWord ([]:List (OldRawIndex N.val))
+        (BB.sort (·≤·)) (CC.sort (·≤·))).length).filter
+      (fun i=>P.tensor.owner (P.resolution.leg i)=k)).map
+        (actualExplicitAbsoluteSlotLabelJan02 key OP CP A0.value.assignment)
+  let localPicks:=picked.filter (fun p=>match k.val with
+    | .inl o=>rawOwnerAt p.1=rawOwn o
+    | _=>False)
+  let wick:=labs.flatMap
+    (actualIntrinsicAssignmentShadowWickOperandsJan02 F0 assigned T prior
+      (fun _=>1) (fun _=>1) (fun _=>1) d0 χ ω raw repair assignment colRead incoming coarse keepW)
+  let wordAssignment:=localPicks.flatMap (fun p=>
+    actualIntrinsicRegionWordAssignmentOperandsJan02 C.gaugeStep.L F0 assigned C.cutF T prior Fm Vm
+      regionOf rF rVs query p.1 (sel p.1) p.2)
+  let wordRegion:=localPicks.flatMap (fun p=>
+    actualIntrinsicRegionWordStoredQueriesJan02 fcut T prior Fm Vm regionOf rF rVs query p.1 (sel p.1) p.2)
+  let postAssignment:List (Link N.val):=match postKey k with
+    | none=>[]
+    | some (.inl p)=>
+      let i:=actualOldNativeAuthorCoarseSlot432 M C.cutC p.1
+      let j:=actualOldNativeAuthorCoarseSlot432 M C.cutC p.2.1
+      actualIntrinsicAssignmentShadowGraphOperandsJan02 F0 assigned T prior
+        (fun _=>1) (fun _=>1) (fun _=>1) d0 χ ω raw repair assignment colRead incoming coarse
+        (masterSlot i).1 (masterSlot j).1 p.2.2.val
+    | some (.inr p)=>
+      let i:=actualOldNativeAuthorCoarseSlot432 M C.cutC p.1
+      match p.2 with
+      | .inr rp=>actualIntrinsicRegionalScalarAssignmentOperandsJan02 C.gaugeStep.L F0 assigned
+          C.cutF C.cutC Rin keepRi keepJi C.a C.gaugeHs priorScalar.σ C.spinStep
+          Fm Vm regionOf i i rp
+      | .inl bp=>match bp with
+        | .inl (.inl (.inr lp))=>
+          actualIntrinsicAssignmentShadowPairedContourOperandsJan02 F0 assigned T prior
+            (fun _=>1) (fun _=>1) (fun _=>1) d0 χ ω raw repair assignment colRead incoming coarse
+            lp.val.val.1 lp.val.val.2 pairM
+        | .inr ip=>
+          actualIntrinsicAssignmentShadowIncomingScalarOperandsJan02 F0 assigned T
+            (fun _=>1) (fun _=>1) (fun _=>1) d0 χ Rin keepRi keepJi priorScalar.σ i i ip
+        | _=>[]
+  let postRegion:List (ActualMidStoredLink432 N):=match postKey k with
+    | some (.inr p)=>match p.2 with
+      | .inr rp=>
+        let i:=actualOldNativeAuthorCoarseSlot432 M C.cutC p.1
+        actualIntrinsicRegionalScalarStoredQueriesJan02 fcut Rin keepRi keepJi C.a C.gaugeHs priorScalar.σ
+          C.spinStep C.cutF C.cutC Fm Vm regionOf i i rp
+      | _=>[]
+    | _=>[]
+  let ownBoundary:=localPicks.toFinset.biUnion (fun p=>
+    actualOwnerBoundaryQueryJan02 (actualPotentialFullOwnerAdjJan02
+      (actualCorrectedPossibleSeedSitesJan02 X C.gaugeStep.L id) (b:ℝ)) (rawOwnerAt p.1))
+  exact actualIntrinsicAssignmentOperandsSeedQueriesJan02 X C.gaugeStep.L fcut b
+      (wick++wordAssignment++postAssignment)∪
+    actualIntrinsicRegionStoredSeedQueriesJan02 fcut X C.gaugeStep.L b (wordRegion++postRegion)∪ownBoundary
+
+-- The raw Bad(V) face operands of this exact typed query
+-- are held directly before skeleton and final graph, not
+-- interpreted as repaired-coarse path tokens or new Z.
+section ActualLocalGraph
+open Step17Source.Occupied.ExplicitGaugeOwnerOptionalJan02
+open XuGap.ActualSelectedGramWindowBinding851 XuGap.ActualOldReverseRawTaggedPredictor432
+open XuGap.ActualCorrectedOwnerBoundaryReplayJan02
+local notation "PhysTicket"=>ActualIntrinsicCurrentPhysicalTicketTypeJan02 (N:=N)(M:=M)
+variable (ticketType:Ticket=PhysTicket)
+local notation "physical" t=>cast ticketType t
+variable (axialDecode:Site M.val→TagA→I×FrameOrder)
+variable (member:Link M.val→TagB→I)
+local notation "Box0"=>(Fin 4→Fin C.gaugeStep.L)
+variable (decode:Link M.val→(Fin C.gaugeStep.J→Box0)→TagB)
+variable (δF δQ:ℝ)
+variable (ratioKeep:Finset (RatioLabel (Link N.val×Fin 3) (Link N.val×Fin 3)))
+variable (stages:{ls:List ActualOldLoopStage432//ls.map ActualOldLoopStage432.classical=S.before})
+variable (Cj:ℝ)
+variable (hCStencil:ActualIntrinsicCurrentCStencilReceiptJan02 S V T0 v cut Qcopy bits (b:ℝ) KPacking KK
+  axialDecode member decode δF δQ ratioKeep stages Cj)
+variable (hCLift:ActualIntrinsicCurrentCLiftReceiptJan02 S V T0 v cut Qcopy bits (b:ℝ) KPacking KK
+  axialDecode member decode δF δQ ratioKeep stages Cj)
+local notation "CurrentData" p=>ActualIntrinsicCurrentSelectedPregraphDataJan02 S V T0 v cut Qcopy bits
+  (b:ℝ) KPacking KK axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift (physical p)
+local notation "CurrentDecode" p=>actualIntrinsicCurrentSelectedPregraphDecodeJan02 S V T0 v cut Qcopy bits
+  (b:ℝ) KPacking KK axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift (physical p)
+
+/-- All selected original current optional labels are
+decoded exactly on the actual canonical physical sector,
+including all ratio endpoints and raw/short C choices.
+Outside numerical optional roles are not enumerated. -/
+def actualIntrinsicCanonicalCurrentSelectionFromHeaderJan02:
+    Option (∀p:↥OO,CurrentData p.val):=by
+  classical
+  exact if h:∀p:↥OO,∃v:CurrentData p.val,CurrentDecode p.val=some v then
+    some (fun p=>Classical.choose (h p)) else none
+
+variable (current:∀p:↥OO,CurrentData p.val)
+local notation "mandatoryPacket" =>actualIntrinsicCurrentMandatoryPacketJan02
+  (S:=S)(V:=V)(T:=T0)(v:=v)(cut:=cut)(Qcopy:=Qcopy)(q:=bits)(r:=(b:ℝ))
+  (KPacking:=KPacking)(Klocal:=KK)(axialDecode:=axialDecode)(member:=member)
+  (decode:=decode)(δF:=δF)(δQ:=δQ)
+local notation "optionalPacket"=>fun p:Ticket=>if h:p∈OO then
+  actualIntrinsicCurrentSelectedPacketJan02 S V T0 v cut Qcopy bits (b:ℝ) KPacking KK
+    axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift (physical p) (current ⟨p,h⟩)
+  else {}
+local notation "optionalSupport" k=>match k.val with
+  | .inr (.inr (.inl p))=>if h:p∈OO then
+    actualIntrinsicCurrentSelectedQuerySupportJan02 S V T0 v cut Qcopy bits (b:ℝ) KPacking KK
+      axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift (physical p) (current ⟨p,h⟩)
+    else ∅
+  | _=>∅
+local notation "optionalRoot" k=>match k.val with
+  | .inr (.inr (.inl p))=>if h:p∈OO then
+    actualIntrinsicCurrentSelectedRootReadsJan02 S V T0 v cut Qcopy bits (b:ℝ) KPacking KK
+      axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift (physical p) (current ⟨p,h⟩)
+    else []
+  | _=>[]
+
+-- Exact direct local role queries are metadata, only their
+-- original raw held Bad links enter current pregraph packet
+-- for assignment/region and prior roles.
+local notation "ARquery" k=>actualIntrinsicCanonicalAssignmentRegionSeedQueriesJan02
+  (S:=S)(V:=V)(v:=v)(cut:=cut)(Qcopy:=Qcopy)(bits:=bits)(b:=b)(priority:=priority)
+  (d0:=d0)(χ:=χ)(prior:=prior)(priorScalar:=priorScalar)(lo:=lo)(hi:=hi)(ω:=ω)
+  (commonKeep:=commonKeep)(keepG:=keepG)(keepLog:=keepLog)(keepRi:=keepRi)(keepJi:=keepJi)
+  (keepRo:=keepRo)(keepJo:=keepJo)(meshes:=meshes)(X3:=X3)(X4:=X4)(SclKeep:=SclKeep)
+  (labels:=labels)(regionLength:=regionLength)(regionPower:=regionPower)(regionAd:=regionAd)
+  (regionBareDegree:=regionBareDegree)(regionTailDegree:=regionTailDegree)(rows:=rows)(H:=H)(A0:=A0)
+  (P:=P)(picked:=picked) k
+local notation "priorPacket" k=>actualOldCurrentReadPacketUnion432
+  (actualIntrinsicLocalCompletePriorPacketJan02 DP SP mult S V T0 v cut sites (b:ℝ) BK KK OO
+    Rbase Rremote FullRaw OrbitRaw KRaw companion (fun _=>∅) k)
+  {held:=actualRegionQueryHeldJan02 (ARquery k)}
+local notation "priorSupport"=>actualIntrinsicLocalCompletePriorSupportJan02 DP SP mult S sites
+  (b:ℝ) BK KK OO X Rbase Rremote FullRaw OrbitRaw KRaw
+local notation "expRead" k=>match k.val with
+  | .inr (.inr (.inr ⟨.inl e,_⟩))=>[ActualOldPhysicalRead432.fineSite (priorEAnchor e)]
+  | .inr (.inr (.inr ⟨.inr (.inl d),_⟩))=>[ActualOldPhysicalRead432.coarseSite d.1.1]
+  | .inr (.inr (.inr ⟨.inr (.inr s),_⟩))=>[ActualOldPhysicalRead432.coarseSite s.1.1]
+  | _=>[]
+local notation "Creads" k=>(optionalSupport k).toList.map (fun y=>ActualOldPhysicalRead432.coarseSite (fromNativeSite y))
+local notation "postExtra" k=>let u:=postKey k
+  postDirectTokens u++(if actualIntrinsicCanonicalPostLengthEligibleRoleJan02 u then
+    actualIntrinsicCanonicalPostProtectedReadsRoleJan02 u else [])++
+    actualIntrinsicCanonicalPostQueryReadsRoleJan02 u
+local notation "GRaw" k=>actualIntrinsicCanonicalPostRawHardArgumentsRoleJan02 (postKey k)
+local notation "GCoarse" k=>match postKey k with
+  | some (.inr p)=>match p.2 with
+    | .inl (.inl (.inr q))=>actualExplicitOutputSclRawPhysicalReadJan02 S meshes V v X3 X4 q.val.val
+    | _=>∅
+  | _=>∅
+local notation "preReads" k=>expRead k++Creads k++postExtra k++
+  actualOldSelectedPostRoleReads432 DMn SLMn rGraphMaster rScalarMaster (postKey k)
+local notation "preRaw" k=>actualOldRHSCompleteFineRawRead432 RF C.forest (preReads k) (GRaw k)
+local notation "preWin" k=>((actualOldComponentCoordinates432 wMaster (preRaw k) ∅).biUnion wMaster.patch).image
+  (fun a=>a.1.1)
+
+/-- Literal fresh residual base of the original local graph.
+Every real post, optional, prior, region, assignment and
+whole-site read enters at its actual key below. No additional
+arbitrary raw/coarse/base source. -/
+def actualIntrinsicCanonicalLocalReadBaseJan02(k:Key):ActualOrdinaryDecoratedRead N.val M.val:=
+  let d:ActualOrdinaryDecoratedRead N.val M.val:=
+    {base:=∅,paths:=[],slots:=∅,comparisonDeletedSlots:=∅,positiveTests:=∅,
+      negativeTests:=∅,priorityReads:=∅,repairReads:=∅,tagLawReads:=∅,frozenReads:=∅,
+      windowReads:=preWin k,
+      outputSupport:=((GCoarse k).biUnion fun e=>{toNativeSite e.1,toNativeSite (advance e.1 e.2)})∪
+        optionalSupport k∪actualIntrinsicCanonicalPostQuerySupportRoleJan02 (postKey k)}
+  actualRHSDecorateOwnerWithMargin RF RC C.forest C.gaugeStep.L (preReads k) (GRaw k) (GCoarse k)
+    xiF xiC cF cC d
+
+/-- Same original structural complete key reads used by the
+pregraph skeleton, including true E root and C base root and
+both original geometry/orbit read lists. -/
+def actualIntrinsicCanonicalLocalExtraReadsJan02(k:Key):List Read:=
+  expRead k++Creads k++postExtra k++optionalRoot k++geomReads k++orbitReads k
+
+/-- Original actual whole-site per-key guard legality, not
+a new arbitrary local admission predicate. -/
+def actualIntrinsicCanonicalLocalGuardLegalJan02(k:Key):Prop:=
+  match actualOldComponentInheritedRole432 DP SP mult BK KK OO k,storedGuard k with
+  | some (.inl e),.E X hard int remote variant raw orbit oi args=>
+      X=priorE e.1 ∧ hard=(raw.filter (fun l=>actualActiveLink sites C.gaugeStep.L (b:ℝ) Tree l=true))∧
+      int=hard∧oi=(orbit.filter (fun l=>actualActiveLink sites C.gaugeStep.L (b:ℝ) Tree l=true))∧
+      args=hard.toList∧actualOldOccupiedEVariantValid432 remote variant
+  | some (.inr (.inr q)),.K X D hard=>
+      X=KPacking.original q∧D=KPacking.flags q∧D⊆X∧
+        ∀l∈hard,actualActiveLink sites C.gaugeStep.L (b:ℝ) Tree l=true
+  | some (.inr (.inl q)),.none=>q∈OO
+  | none,.none=>True
+  | _,_=>False
+
+/-- Actual local one-word region list; these are the
+original selected singleton arrays in true chronological
+order. The final physical graph depends on their literal
+raw comparison and complete read lists, not region count
+or global coefficient witness. -/
+variable (regions:List ((↥BK)×List (ActualOldPricedNumberedWord432 FS Read Unit)))
+local notation "Lw"=>actualOldDressedCommonChartWords432 (N:=N)(M:=M) () (regions.map Prod.snd)
+local notation "regionKey"=>actualIntrinsicLocalRegionKeyJan02 mult BK KK OO
+local notation "comparisonRead"=>fun j o=>actualOldSelectedComparisonRegionReads432 () regions j o ()
+local notation "priorRead"=>actualIntrinsicLocalPriorRoleReadJan02 DP SP mult oldShape
+
+section FixedActualStage
+variable {Jincoming:ℕ}{κmin δfine Kt:ℝ}{extraSchedule:ℕ→ℕ}
+variable (variableGaugePlan:ActualCorrectedVariableGaugePlanJan02 κmin δfine Kt extraSchedule)
+variable (hOdd:variableGaugePlan.ratio Jincoming % 2=1)
+variable (hL:3≤variableGaugePlan.ratio Jincoming)
+local notation "gaugePlan"=>variableGaugePlan.local Jincoming hOdd hL
+variable (gaugePlanReceipt:ActualCorrectedScheduledCarrierReceiptJan02 gaugePlan S)
+variable (x0:ℝ)(ratio:ℕ→ℕ)(level:ℕ)(baseScalars:ℕ→ActualPhysicalRowScalars)
+variable (cchart:ℝ)(δQle:δQ≤1)
+variable (priorKAnchor:K→Site N.val)
+local notation "postLiftWidth"=>((2*⌈postRect*(b:ℝ)⌉₊+2:ℕ):ℝ)
+local notation "postLiftRadius"=>((⌈postRect*(b:ℝ)⌉₊+2:ℕ):ℝ)
+local notation "postOuterRadius"=>actualCOuterRadius CLout dOut (b:ℝ) v
+local notation "CtorQcopy" hI=>actualExplicitFreshQcopyJan02 sample C.gaugeStep C.hNM V
+  (fun x t=>(cast hI (axialDecode x t).1,(axialDecode x t).2))
+  (fun e t=>cast hI (member e t)) decode δF δQ (4*((2*(C.gaugeStep.J+3)*C.gaugeStep.L+1:ℕ):ℝ)) δQle
+
+/-- Actual finite local fixed-stage receipt: original
+schedule row, chronological reference (not fitted beta),
+actual sampled literal original tags and Qcopy, positive
+repair/profile delay, actual previous labels and complete
+source geometry. No unrelated globally admitted branch. -/
+def actualIntrinsicCanonicalLocalStageLegalJan02:Prop:=
+  gaugePlanReceipt.J=Jincoming∧ActualHistUniformAdmission432 gaugePlanReceipt.J C.gaugeHs∧
+  C.gaugeStep.L=gaugePlan.L∧
+  C.row=actualOldNativeC3CompleteScheduledRow432 gaugePlanReceipt.J C.gaugeStep.J κmin gaugePlan.D∧
+  0<κmin∧
+  (∀s,0<ratio (s+1))∧ratio (level+1)=C.gaugeStep.L∧
+  y=actualHistoricalReferenceXJan02 x0 ratio (level+1)∧
+  v=actualHistoricalOrdinaryScalarsJan02 x0 ratio baseScalars level∧
+  b=Nat.ceil ((Real.log (actualHistoricalReferenceXJan02 x0 ratio level))^2)∧
+  cut=Nat.floor ((b:ℝ)/100000)∧
+  0<C0F∧0<C0C∧0<v.t∧0<v.tc∧0<cchart∧0<d0∧d0<1∧
+  2*cchart*v.t+6*postLiftWidth*v.tc≤(C0F:ℝ)⁻¹∧
+  6*postLiftWidth*v.tc≤(C0C:ℝ)⁻¹∧2*cchart*v.t≤d0∧
+  2*cchart*v.t≤postOuterRadius∧12*postLiftRadius*v.tc≤postOuterRadius∧2*postOuterRadius<1/2∧
+  (∃hI:I=ActualOldNativeT0Label432 C.gaugeStep.L C.gaugeStep.J,
+    (∃hA:TagA=ActualOldNativeT0AxialTag432 C.gaugeStep.L C.gaugeStep.J,
+      ∃hB:TagB=ActualOldNativeT0BondTag432 C.gaugeStep.L C.gaugeStep.J,
+      (∀x t,(cast hI (axialDecode x t).1,(axialDecode x t).2)=cast hA t)∧
+      (∀e t,cast hI (member e t)=(cast hB t).val)∧
+      (∀e d,cast hB (decode e d)=actualOldNativeT0BondDecode432 C.gaugeStep.L C.gaugeStep.J d))∧
+    Qcopy=CtorQcopy hI)∧
+  (∀k:Key,actualIntrinsicCanonicalPostLengthEligibleRoleJan02 (postKey k)=true→
+    actualIntrinsicCanonicalPostStencilRoleJan02 (postKey k)⊆actualIntrinsicCanonicalPostRectangleRoleJan02 (postKey k)∧
+      0≤postRect*(b:ℝ)∧10*postRect*(b:ℝ)<(M.val:ℝ))∧
+  KK⊆actualIntrinsicLocalPriorPresentKJan02 oldShape∧
+  (∀e:E,0<mult (.inl e)→e∈actualIntrinsicLocalPriorPresentEJan02 oldShape∧
+    priorEAnchor e∈priorE e)∧
+  (∀k∈KK,priorKAnchor k∈KPacking.original k)
+
+-- The local combinatorial exact admission is instantiated
+-- on the actual generated source. The fixed original stage
+-- predicate has its concrete source above, separately from
+-- the local static leaf's structural consistency.
+
+def actualIntrinsicCanonicalDefaultOrdinalsLegalJan02:Prop:=
+  ∀k:Key,match k.val with
+  | .inr (.inr (.inl p))=>if h:p∈OO then
+      match actualIntrinsicCurrentSelectedDefaultArgsJan02 S V T0 v cut Qcopy bits (b:ℝ) KPacking KK
+        axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift
+        (physical p) (current ⟨p,h⟩),(payload k).2.2.1 with
+      | some args,some i=>i<args.length
+      | none,none=>True
+      | _,_=>False
+    else False
+  | _=>(payload k).2.2.1=none
+
+local notation "LocalGuardLegal" k=>
+  match actualOldComponentInheritedRole432 DP SP mult BK KK OO k,storedGuard k with
+  | some (.inl e),.E X hard int remote variant raw orbit oi args=>
+      X=priorE e.1 ∧ hard=(raw.filter (fun l=>actualActiveLink sites C.gaugeStep.L (b:ℝ) Tree l=true))∧
+      int=hard∧oi=(orbit.filter (fun l=>actualActiveLink sites C.gaugeStep.L (b:ℝ) Tree l=true))∧
+      args=hard.toList∧actualOldOccupiedEVariantValid432 remote variant
+  | some (.inr (.inr q)),.K X D hard=>
+      X=KPacking.original q∧D=KPacking.flags q∧D⊆X∧
+        ∀l∈hard,actualActiveLink sites C.gaugeStep.L (b:ℝ) Tree l=true
+  | some (.inr (.inl q)),.none=>q∈OO
+  | none,.none=>True
+  | _,_=>False
+local notation "LocalKLegal"=>actualExplicitOriginalKCompatibleJan02 KPacking KK bits.fineYes
+local notation "MaskLegal"=>∀k:Key,actualIntrinsicLocalPriorMaskQueryJan02 DP SP mult S sites (b:ℝ) BK KK OO
+  Rremote FullRaw OrbitRaw KRaw k=(payload k).2.2.2
+local notation "LocalLegal"=>actualExplicitWholeSiteAdmissionJan02 key OP CP
+  (actualOldResolvedOpen432 N M W0).reads (actualOldResolvedPair432 N M W0).reads A0.value.assignment
+  DP SP mult BK KK OO H.keys
+  (actualExplicitRebindGeometryEligibilityJan02 key OP CP
+    (actualOldResolvedOpen432 N M W0).reads (actualOldResolvedPair432 N M W0).reads A0.value.assignment
+    P (fun k=>LocalGuardLegal k) (P.other∧LocalKLegal∧MaskLegal))
+local notation "localMark"=>basisUnion A0.value.firstMarks
+
+/-- Actual local complete original skeleton then original
+final own-window/mask closure. Both use the SAME original
+decoded W/D/SL, actual guard/region/assignment, mandatory
+and current physical option, exact prior role and true
+source legal. There is no outside GB witness. The actual
+stage predicate and default/region/data decoder checks
+remain separate required local-presence conditions. -/
+def actualIntrinsicCanonicalLocalSkeletonJan02(j:Fin Lw.count):=
+  actualIntrinsicCompleteLocalBranchJan02
+    (D:=DG)(SLog:=SC)(mult:=mult)(sites:=sites)(r:=(b:ℝ))(Bset:=BK)(Kset:=KK)(O:=OO)
+    (L:=C.gaugeStep.L)(cutN:=C.cutF)
+    (read0:=actualIntrinsicCanonicalLocalReadBaseJan02 (S:=S) (V:=V) (v:=v)
+      (cut:=cut)(Qcopy:=Qcopy)(bits:=bits)(b:=b)(priority:=priority)
+      (d0:=d0)(χ:=χ)(prior:=prior)(priorScalar:=priorScalar)(lo:=lo)(hi:=hi)(ω:=ω)
+      (keepG:=keepG)(keepLog:=keepLog)(keepRi:=keepRi)(keepJi:=keepJi)(keepRo:=keepRo)(keepJo:=keepJo)
+      (meshes:=meshes)(X3:=X3)(X4:=X4)(SclKeep:=SclKeep)(rows:=rows)(T0:=T0)(RF:=RF)(RC:=RC)
+      (HF:=HF)(HC:=HC)(numF:=numF)(numC:=numC)(priorEAnchor:=priorEAnchor)
+      (postCut:=postCut)(postRect:=postRect)(ticketType:=ticketType)(KPacking:=KPacking)
+      (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(ratioKeep:=ratioKeep)
+      (stages:=stages)(Cj:=Cj)(hCStencil:=hCStencil)(hCLift:=hCLift)(current:=current))
+    (keys:=H.keys)(W0:=W0)(z0:=())(regions:=regions)(regionKey:=regionKey)
+    (mandatoryPacket:=mandatoryPacket)(optionalPacket:=optionalPacket)(priorPacket:=priorPacket)
+    (priorSupport:=priorSupport)(w:=wMaster)(rD:=rGraphMaster)(rS:=rScalarMaster)
+    (globalReads:=fun k=>expRead k++Creads k++postExtra k++optionalRoot k++geomReads k++orbitReads k)
+    (globalRaw:=fun k=>GRaw k)(globalCoarse:=fun k=>GCoarse k)
+    (priorRead:=priorRead)(comparisonRead:=comparisonRead)(RF:=RF)(RC:=RC)(forest:=C.forest)
+    (xiF:=xiF)(xiC:=xiC)(cF:=cF)(cC:=cC)
+    (admitted:=fun _ _ _ _ _ _ _=>LocalLegal) localMark cs j BB CC A0.value.assignment bs
+
+/-- Actual same exact original final augmented graph, no
+new seed/read iteration. The selected branch contains one
+local singleton original region word per requested actual
+region; the original common-chart reader reverses once. -/
+def actualIntrinsicCanonicalLocalFinalBranchJan02(j:Fin Lw.count):=
+  actualIntrinsicFinalLocalBranchJan02
+    (D:=DG)(SLog:=SC)(mult:=mult)(sites:=sites)(r:=(b:ℝ))(Bset:=BK)(Kset:=KK)(O:=OO)
+    (L:=C.gaugeStep.L)(cutN:=C.cutF)
+    (read0:=actualIntrinsicCanonicalLocalReadBaseJan02 (S:=S) (V:=V) (v:=v)
+      (cut:=cut)(Qcopy:=Qcopy)(bits:=bits)(b:=b)(priority:=priority)
+      (d0:=d0)(χ:=χ)(prior:=prior)(priorScalar:=priorScalar)(lo:=lo)(hi:=hi)(ω:=ω)
+      (keepG:=keepG)(keepLog:=keepLog)(keepRi:=keepRi)(keepJi:=keepJi)(keepRo:=keepRo)(keepJo:=keepJo)
+      (meshes:=meshes)(X3:=X3)(X4:=X4)(SclKeep:=SclKeep)(rows:=rows)(T0:=T0)(RF:=RF)(RC:=RC)
+      (HF:=HF)(HC:=HC)(numF:=numF)(numC:=numC)(priorEAnchor:=priorEAnchor)
+      (postCut:=postCut)(postRect:=postRect)(ticketType:=ticketType)(KPacking:=KPacking)
+      (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(ratioKeep:=ratioKeep)
+      (stages:=stages)(Cj:=Cj)(hCStencil:=hCStencil)(hCLift:=hCLift)(current:=current))
+    (keys:=H.keys)(W0:=W0)(z0:=())(regions:=regions)(regionKey:=regionKey)
+    (mandatoryPacket:=mandatoryPacket)(optionalPacket:=optionalPacket)(priorPacket:=priorPacket)
+    (priorSupport:=priorSupport)(w:=wMaster)(rD:=rGraphMaster)(rS:=rScalarMaster)
+    (globalReads:=fun k=>expRead k++Creads k++postExtra k++optionalRoot k++geomReads k++orbitReads k)
+    (globalRaw:=fun k=>GRaw k)(globalCoarse:=fun k=>GCoarse k)
+    (priorRead:=priorRead)(comparisonRead:=comparisonRead)(RF:=RF)(RC:=RC)(forest:=C.forest)
+    (xiF:=xiF)(xiC:=xiC)(cF:=cF)(cC:=cC)(T:=T0)(cutC:=C.cutC)(cut:=cut)
+    (tree:=Tree)(tc:=v.tc)(rsel:=v.rsel)(Xseed:=X)
+    (admitted:=fun _ _ _ _ _ _ _=>LocalLegal) localMark cs j BB CC A0.value.assignment bs
+
+section ActualAllConfigEvent
+variable (fixedPayloads:List (KS×Payload))
+variable (actualSf:Finset (RegisteredFace N.val))(actualSn:Finset (RegisteredBond M.val))
+variable (Xout Dout:Finset (NativeSite M.val))
+variable (completeReads:Finset Read)(rawFinal:Finset (Link N.val))
+variable (heldCurrent heldEmitted:Finset (Link M.val))(coloredFinal:Finset (Link N.val×Fin 3))
+variable (seedQueries:Finset RawSeed)
+local notation "MeasuredSeeds"=>actualChosenSeeds actualSf actualSn (actualOutputBadSites X)
+local notation "hitQ"=>actualIntrinsicMandatoryIdentityHitQueryJan02 X C.gaugeStep.L (b:ℝ) Xout
+
+/-- Structural and measured auxiliary data is fixed from
+the actual immutable local descriptor. All actual Bad(V)
+remain in the canonical completion; the original fine/noise
+sample is restricted only to the exact query IDs. No
+global numeric admissibility or coefficient nonzero test. -/
+def actualIntrinsicCanonicalLocalSourceInputsExactJan02:Prop:=
+  DecodedRows=some rows∧
+  actualIntrinsicStaticLocalHeaderBuildJan02 DG SC rows actualOwners rawOwn=some H∧
+  actualIntrinsicHeaderAssignedBuildJan02 DG SC rows actualOwners rawOwn H W0 labels=some A0∧
+  actualIntrinsicStaticKeyedPayloadDecodeJan02 DP (nat Base) (nat Rref) SP
+    (fun j=>nat (RP j)) ownerCode (fun j i k=>iso j i k) (fun _ _=>Equiv.refl _)
+    (actualIntrinsicStaticDecodedRankJan02 DP (nat Base) (nat Rref) SP
+      (fun j=>nat (RP j)) ownerCode (fun j i k=>iso j i k) (fun _ _=>Equiv.refl _)
+      stageCut Kall Tall) fixedPayloads=some decodedPayloads∧
+  actualIntrinsicCanonicalRegionPickedJan02 S V v cut Qcopy bits b priority ownKeys prior d0 χ
+    regionLength regionPower regionAd regionBareDegree regionTailDegree regionLabels=some picked∧
+  actualIntrinsicCanonicalOwnedRegionSingletonsJan02 S V v cut Qcopy bits b priority ownKeys prior d0 χ
+    regionLength regionPower regionAd regionBareDegree regionTailDegree regionLabels=some regions∧
+  bits=actualIntrinsicSeedBitsMeasuredJan02 seedQueries actualSf actualSn (actualOutputBadSites X)∧
+  (∀p:↥OO,CurrentDecode p.val=some (current p))∧
+  actualOutputBadSites X∩Xout=Dout
+
+local notation "optionalQuery" k=>match k.val with
+  | .inr (.inr (.inl p))=>if h:p∈OO then
+      actualIntrinsicCurrentSelectedTypedQueriesJan02 S V T0 v cut Qcopy bits (b:ℝ) KPacking KK
+        axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift (physical p) (current ⟨p,h⟩)
+      else ∅
+  | _=>∅
+local notation "ownerQuery" k=>match k.val with
+  | .inl o=>actualOwnerBoundaryQueryJan02
+      (actualPotentialFullOwnerAdjJan02 (actualCorrectedPossibleSeedSitesJan02 X C.gaugeStep.L id) (b:ℝ))
+      (rawOwn o)
+  | _=>∅
+local notation "postQuery" k=>let u:=postKey k
+  actualCReverseSeedLabels X C.gaugeStep.L id
+    (actualIntrinsicCanonicalPostSeedQueryRoleJan02 u∪actualIntrinsicCanonicalPostClassificationQueryRoleJan02 u∪
+      actualIntrinsicCanonicalPostLongGoodQueryRoleJan02 u)
+local notation "priorQuery" k=>actualIntrinsicPriorQuerySeedLabelsJan02 C.gaugeStep X
+  (actualIntrinsicLocalPriorMaskQueryJan02 DP SP mult S sites (b:ℝ) BK KK OO Rremote FullRaw OrbitRaw KRaw k).1
+local notation "Record"=>ActualIntrinsicLocalBranchRecordJan02 (I:=Act) DG SC mult sites (b:ℝ) BK KK OO H.keys
+
+/-- Exact actual seed query list, computed from every true
+original local key and the *skeleton* raw/explicit-Z
+roster. Include the exact per-seed mandatory identity
+footprint hit (not a larger geometric neighborhood)
+separately from original local numeric and mask queries.
+No fresh independent seed choice. -/
+def actualIntrinsicCanonicalLocalSeedQueryRegistryJan02(S0:Record):Finset RawSeed:=
+  H.keys.toFinset.biUnion (fun k=>ownerQuery k∪optionalQuery k∪postQuery k∪priorQuery k∪ARquery k∪
+    actualEmittedWindowMaskSeedsJan02 T0 cut wMaster X (b:ℝ) (S0.keyRaw k) (S0.keyZ k))∪hitQ
+
+/-- The exact physical local event once the actual original
+skeleton and FINAL locally recompiled table are given by
+the direct canonical source (not arbitrary callbacks).
+The final table must regenerate the exact complete physical
+registry and the genuine original connected component.
+Positive exact outside footprint hits are excluded only
+by their actual original physical support. Auxiliary
+observer positives outside this exact hit are not forced
+into the local owner union. -/
+def actualIntrinsicCanonicalFinalLocalEventJan02(S0 R:Record):Prop:=
+  actualIntrinsicCanonicalLocalSeedQueryRegistryJan02 S0=seedQueries∧
+  MeasuredSeeds∩hitQ=ownKeys.biUnion id∩hitQ∧
+  actualIntrinsicFinalLocalRegistryPresentJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys R
+    wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal∧
+  heldEmitted=heldCurrent∪actualOldFinalFlagOnlyReads432 X Xout∪
+    actualRegionQueryHeldJan02 seedQueries
+
+
+local notation "S0" j=>actualIntrinsicCanonicalLocalSkeletonJan02
+    (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy) (bits:=bits)
+    (b:=b) (priority:=priority) (d0:=d0) (χ:=χ) (prior:=prior) (priorScalar:=priorScalar)
+    (lo:=lo) (hi:=hi) (ω:=ω) (commonKeep:=commonKeep) (keepG:=keepG) (keepLog:=keepLog)
+    (keepRi:=keepRi) (keepJi:=keepJi) (keepRo:=keepRo) (keepJo:=keepJo) (meshes:=meshes) (X3:=X3)
+    (X4:=X4) (SclKeep:=SclKeep) (labels:=labels) (rows:=rows) (H:=H) (A0:=A0)
+    (oldShape:=oldShape) (T0:=T0) (y:=y) (HF:=HF) (HC:=HC) (RF:=RF)
+    (RC:=RC) (regionLength:=regionLength) (regionPower:=regionPower) (regionAd:=regionAd) (regionBareDegree:=regionBareDegree) (regionTailDegree:=regionTailDegree)
+    (P:=P) (numF:=numF) (numC:=numC) (priorQSupport:=priorQSupport) (priorEAnchor:=priorEAnchor) (KPacking:=KPacking)
+    (CE:=CE) (decodedPayloads:=decodedPayloads) (payloadReceipt:=payloadReceipt) (selection:=selection) (postCut:=postCut) (postRect:=postRect)
+    (picked:=picked) (ticketType:=ticketType) (axialDecode:=axialDecode) (member:=member) (decode:=decode) (δF:=δF)
+    (δQ:=δQ) (ratioKeep:=ratioKeep) (stages:=stages) (Cj:=Cj) (hCStencil:=hCStencil) (hCLift:=hCLift)
+    (current:=current) (regions:=regions) j
+local notation "Rfinal" j=>actualIntrinsicCanonicalLocalFinalBranchJan02
+    (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy) (bits:=bits)
+    (b:=b) (priority:=priority) (d0:=d0) (χ:=χ) (prior:=prior) (priorScalar:=priorScalar)
+    (lo:=lo) (hi:=hi) (ω:=ω) (commonKeep:=commonKeep) (keepG:=keepG) (keepLog:=keepLog)
+    (keepRi:=keepRi) (keepJi:=keepJi) (keepRo:=keepRo) (keepJo:=keepJo) (meshes:=meshes) (X3:=X3)
+    (X4:=X4) (SclKeep:=SclKeep) (labels:=labels) (rows:=rows) (H:=H) (A0:=A0)
+    (oldShape:=oldShape) (T0:=T0) (y:=y) (HF:=HF) (HC:=HC) (RF:=RF)
+    (RC:=RC) (regionLength:=regionLength) (regionPower:=regionPower) (regionAd:=regionAd) (regionBareDegree:=regionBareDegree) (regionTailDegree:=regionTailDegree)
+    (P:=P) (numF:=numF) (numC:=numC) (priorQSupport:=priorQSupport) (priorEAnchor:=priorEAnchor) (KPacking:=KPacking)
+    (CE:=CE) (decodedPayloads:=decodedPayloads) (payloadReceipt:=payloadReceipt) (selection:=selection) (postCut:=postCut) (postRect:=postRect)
+    (picked:=picked) (ticketType:=ticketType) (axialDecode:=axialDecode) (member:=member) (decode:=decode) (δF:=δF)
+    (δQ:=δQ) (ratioKeep:=ratioKeep) (stages:=stages) (Cj:=Cj) (hCStencil:=hCStencil) (hCLift:=hCLift)
+    (current:=current) (regions:=regions) j
+
+/-- Actual all-Config local selection on one fixed static
+trace and measured auxiliary sample. The exact native
+header, prior source, actual regional picks and whole-site
+geometry are regenerated; the original fixed stage and
+default-branch ranges are checked. Then run the true
+skeleton and final complete graph and the exact emitted
+physical data/seed-query/no-outside-hit test. This is the
+actual local event source, not an image of globally
+admitted coefficient records. -/
+def actualIntrinsicCanonicalLocalPresentJan02:Prop:=
+  let source:=actualIntrinsicCanonicalLocalSourceInputsExactJan02
+    (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy) (bits:=bits)
+    (b:=b) (priority:=priority) (d0:=d0) (χ:=χ) (prior:=prior) (priorScalar:=priorScalar)
+    (lo:=lo) (hi:=hi) (ω:=ω) (commonKeep:=commonKeep) (keepG:=keepG) (keepLog:=keepLog)
+    (keepRi:=keepRi) (keepJi:=keepJi) (keepRo:=keepRo) (keepJo:=keepJo) (meshes:=meshes) (X3:=X3)
+    (X4:=X4) (SclKeep:=SclKeep) (stageCut:=stageCut) (Kall:=Kall) (Tall:=Tall) (staticRows:=staticRows)
+    (labels:=labels) (oldShape:=oldShape) (T0:=T0) (regionLength:=regionLength) (regionPower:=regionPower) (regionAd:=regionAd)
+    (regionBareDegree:=regionBareDegree) (regionTailDegree:=regionTailDegree) (regionLabels:=regionLabels) (rows:=rows) (H:=H) (A0:=A0)
+    (decodedPayloads:=decodedPayloads) (picked:=picked) (ticketType:=ticketType) (axialDecode:=axialDecode) (member:=member) (decode:=decode)
+    (δF:=δF) (δQ:=δQ) (ratioKeep:=ratioKeep) (stages:=stages) (Cj:=Cj) (hCStencil:=hCStencil)
+    (hCLift:=hCLift) (current:=current) (regions:=regions) (fixedPayloads:=fixedPayloads) (actualSf:=actualSf) (actualSn:=actualSn)
+    (Xout:=Xout) (Dout:=Dout) (seedQueries:=seedQueries)
+  let geometry:=actualIntrinsicCanonicalGeometryFromHeaderJan02
+    (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy) (bits:=bits)
+    (b:=b) (priority:=priority) (d0:=d0) (χ:=χ) (prior:=prior) (priorScalar:=priorScalar)
+    (lo:=lo) (hi:=hi) (ω:=ω) (commonKeep:=commonKeep) (keepG:=keepG) (keepLog:=keepLog)
+    (keepRi:=keepRi) (keepJi:=keepJi) (keepRo:=keepRo) (keepJo:=keepJo) (meshes:=meshes) (X3:=X3)
+    (X4:=X4) (SclKeep:=SclKeep) (labels:=labels) (oldShape:=oldShape) (sample:=sample) (T0:=T0)
+    (seam:=seam) (y:=y) (β:=β) (HF:=HF) (HC:=HC) (C0F:=C0F)
+    (C0C:=C0C) (refF:=refF) (refC:=refC) (radF:=radF) (radC:=radC) (RF:=RF)
+    (RC:=RC) (KF:=KF) (KC:=KC) (etaF:=etaF) (etaC:=etaC) (regionLength:=regionLength)
+    (regionPower:=regionPower) (regionAd:=regionAd) (regionBareDegree:=regionBareDegree) (regionTailDegree:=regionTailDegree) (regionLabels:=regionLabels) (rows:=rows)
+    (H:=H) (A0:=A0)
+  let stage:=actualIntrinsicCanonicalLocalStageLegalJan02
+    (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy) (bits:=bits)
+    (b:=b) (priority:=priority) (d0:=d0) (χ:=χ) (prior:=prior) (priorScalar:=priorScalar)
+    (lo:=lo) (hi:=hi) (ω:=ω) (commonKeep:=commonKeep) (keepG:=keepG) (keepLog:=keepLog)
+    (keepRi:=keepRi) (keepJi:=keepJi) (keepRo:=keepRo) (keepJo:=keepJo) (meshes:=meshes) (X3:=X3)
+    (X4:=X4) (SclKeep:=SclKeep) (rows:=rows) (oldShape:=oldShape) (sample:=sample) (T0:=T0)
+    (seam:=seam) (y:=y) (HF:=HF) (HC:=HC) (C0F:=C0F) (C0C:=C0C)
+    (RF:=RF) (RC:=RC) (numF:=numF) (numC:=numC) (priorQSupport:=priorQSupport) (priorEAnchor:=priorEAnchor)
+    (KPacking:=KPacking) (postCut:=postCut) (postRect:=postRect) (CLout:=CLout) (dOut:=dOut) (axialDecode:=axialDecode)
+    (member:=member) (decode:=decode) (δF:=δF) (δQ:=δQ) (variableGaugePlan:=variableGaugePlan) (hOdd:=hOdd)
+    (hL:=hL) (gaugePlanReceipt:=gaugePlanReceipt) (x0:=x0) (ratio:=ratio) (level:=level) (baseScalars:=baseScalars)
+    (cchart:=cchart) (δQle:=δQle) (priorKAnchor:=priorKAnchor)
+  source∧geometry=some P∧stage∧
+  (∀k:Key,match k.val with
+    | .inr (.inr (.inl p))=>if h:p∈OO then
+      match actualIntrinsicCurrentSelectedDefaultArgsJan02 S V T0 v cut Qcopy bits (b:ℝ) KPacking KK
+        axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift
+        (physical p) (current ⟨p,h⟩),(payload k).2.2.1 with
+      | some args,some i=>i<args.length
+      | none,none=>True
+      | _,_=>False
+      else False
+    | _=>(payload k).2.2.1=none)∧
+  ∃h:Lw.count=1,
+    let j:Fin Lw.count:=⟨0,by omega⟩
+    let G0:=S0 j
+    let G1:=Rfinal j
+    actualIntrinsicCanonicalFinalLocalEventJan02
+      (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy) (bits:=bits)
+    (b:=b) (priority:=priority) (d0:=d0) (χ:=χ) (prior:=prior) (priorScalar:=priorScalar)
+    (lo:=lo) (hi:=hi) (ω:=ω) (commonKeep:=commonKeep) (keepG:=keepG) (keepLog:=keepLog)
+    (keepRi:=keepRi) (keepJi:=keepJi) (keepRo:=keepRo) (keepJo:=keepJo) (meshes:=meshes) (X3:=X3)
+    (X4:=X4) (SclKeep:=SclKeep) (labels:=labels) (rows:=rows) (H:=H) (A0:=A0)
+    (oldShape:=oldShape) (T0:=T0) (y:=y) (HF:=HF) (HC:=HC) (RF:=RF)
+    (RC:=RC) (regionLength:=regionLength) (regionPower:=regionPower) (regionAd:=regionAd) (regionBareDegree:=regionBareDegree) (regionTailDegree:=regionTailDegree)
+    (P:=P) (numF:=numF) (numC:=numC) (priorQSupport:=priorQSupport) (priorEAnchor:=priorEAnchor) (KPacking:=KPacking)
+    (CE:=CE) (decodedPayloads:=decodedPayloads) (payloadReceipt:=payloadReceipt) (selection:=selection) (postCut:=postCut) (postRect:=postRect)
+    (picked:=picked) (ticketType:=ticketType) (axialDecode:=axialDecode) (member:=member) (decode:=decode) (δF:=δF)
+    (δQ:=δQ) (ratioKeep:=ratioKeep) (stages:=stages) (Cj:=Cj) (hCStencil:=hCStencil) (hCLift:=hCLift)
+    (current:=current) (regions:=regions) (actualSf:=actualSf) (actualSn:=actualSn) (Xout:=Xout) (Dout:=Dout)
+    (completeReads:=completeReads) (rawFinal:=rawFinal) (heldCurrent:=heldCurrent) (heldEmitted:=heldEmitted) (coloredFinal:=coloredFinal) (seedQueries:=seedQueries)
+      G0 G1
+
+end ActualAllConfigEvent
+end FixedActualStage
+end ActualLocalGraph
+end ExactLocalAssignmentQuery
+
+end ActualLocalPost
+
+end DirectPriorPackets
+end ActualLocalGeometry
+end ActualLocalHeader
+end
+end Step17Source.Occupied.Marked

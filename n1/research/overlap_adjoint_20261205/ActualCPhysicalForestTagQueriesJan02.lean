@@ -32,8 +32,8 @@ theorem actualCPhysicalTreeTagLocal (tag tag' : Site M.val→FrameOrder)
       actualOldNativeRawLocalTreeMask432 step.L step.hL hn tag' e := by
   classical
   unfold actualOldNativeRawLocalTreeMask432
-  apply congrArg decide
-  apply propext
+  apply Bool.eq_iff_iff.mpr
+  simp only [decide_eq_true_eq]
   constructor
   · rintro ⟨x,hx⟩
     have hp:physicalParent (m:=M.val) step.L e.1=physicalParent step.L x :=

@@ -166,8 +166,9 @@ theorem actualCReverseFrozenAgreement (r : ℝ) (e : Link N.val)
     · rintro ⟨s,hs,hsel⟩
       exact ⟨s,hs,(h s hs).mpr hsel⟩
   unfold actualFrozenLink
-  apply congrArg decide
-  exact propext (and_congr (by rw [htree]) (hq.trans (he.trans hq'.symm)))
+  apply Bool.eq_iff_iff.mpr
+  simp only [decide_eq_true_eq]
+  exact and_congr (by rw [htree]) (hq.trans (he.trans hq'.symm))
 
 /-- Complete original remote query agreement includes every direct
 and nested seed selection and all queried actual forest bits. This
@@ -198,8 +199,8 @@ theorem actualCReverseCompleteRemoteAgreement {Q : Type} [DecidableEq Q]
     intro y hy
     exact Finset.mem_union_right _ (Finset.mem_biUnion.mpr ⟨e,he,hy⟩)
   unfold actualOldWholeSiteCompleteRemote432
-  apply congrArg decide
-  apply propext
+  apply Bool.eq_iff_iff.mpr
+  simp only [decide_eq_true_eq]
   refine and_congr hD ?_
   constructor
   · intro h e he
