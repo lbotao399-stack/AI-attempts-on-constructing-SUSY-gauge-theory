@@ -1,0 +1,15 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAllChannelHeldEnergyBank432": "7bbed1f4a09af3670e0a1fea348b65b9b367af08b18a713c731e81ab34ed9e37",
+    "ActualOldNativeSelectedNoiseSeedClearance432": "eb0a6094d511329c81d47e7311663fd25a432ae627bae33cb7da7a42f0d9948c",
+    "ActualPaperSelectedFineSeedClearance432": "41aefcfb102488bb79bd66f1c87e29aecbb9bb33dd51a80adf6f54951e582cd2",
+    "OriginalActualInnerUnionReserve851": "53846ad2527ecfae6277644fe3ae902ced3d9d0754d0c2b15fef957416058fd8"
+  },
+  "exit": 0,
+  "logSHA256": "2a5a46bd823da600c226181ab1e8fdd60d04631c3c400e0b3e3e6bfe3cf273ef",
+  "module": "ActualOldNativeCanonicalSelectedNoInner432",
+  "objectSHA256": "c5095beff084fd478759e885ab4d17781bbf8b368baaf4818842910f6a028288",
+  "sourceSHA256": "c845d80bf7219a62a4e65de4c6b056b8da60c7ae8db7657717d89f696e90e3ae",
+  "wallSeconds": 118.65337608198752
+}
