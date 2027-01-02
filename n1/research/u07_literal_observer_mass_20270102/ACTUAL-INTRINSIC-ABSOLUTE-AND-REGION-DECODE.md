@@ -115,3 +115,15 @@ with correct original one-time reversal. No global p/d
 or numeric fallback. The actual all-Config local structural
 source field, shape/owner/read registration, and numerical
 local chart replay still required, no strict native claim.
+
+ActualIntrinsicPhysicalRegionDecodeJan02 binds the finite
+unique occurrence receiver specifically to the actual
+actualExplicitMasterRegionSelectionsFromKeepJan02 source,
+with the same T/prior, actual local regionOf, complete
+read maps, genuine region-hit filter and fixed local keep.
+It regenerates the original finite choices, matches their
+complete absolute label, and calls the exact original
+actualExplicitMasterRegionPhysicalWordJan02 on the same
+physical Fc/Vsc. It does not add a free numeric word callback.
+The actual local structural keep/read and true uniform
+physical primitive price remain to be supplied. 
