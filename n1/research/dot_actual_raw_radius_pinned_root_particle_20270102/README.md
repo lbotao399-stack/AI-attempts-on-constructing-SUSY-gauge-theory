@@ -1,0 +1,3 @@
+# Actual raw radius, pinned root sum, physical particle read
+
+B1 strict literal all-state raw physical support radius for actual T and G, full pair/root/axial/edge/face/stored read roster, with explicit hLift input. The Step05 strict sum identifies exact original finite pinned root set using vanishing of absent slots and injectivity of the finite lifted candidate image, not full cover convergence. The Cold exact ordered complement equality rebinds the same physical cut's BooleanAlgebra/DecEq instance, not the carrier or marked transfer. U13 exact original reconstructed Ep alias adjoint Eq5 uses real conjugate covariance W and actual C/Y/t; no complex adjoint continuation, no new projected physical inverse. No score change.

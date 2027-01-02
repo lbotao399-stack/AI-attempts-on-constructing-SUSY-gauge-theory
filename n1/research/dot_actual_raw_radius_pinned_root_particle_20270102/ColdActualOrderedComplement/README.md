@@ -1,0 +1,1 @@
+Actual same physical lower-cut complement equality between LinearOrder and product DecidableEq Finset.BooleanAlgebra instances. Exact proof-irrelevant p229 equality rewrites actual complement itself, not just matrix cut entries. Strict EXIT0 one std3; no geometric cut change, phase or physical density claim.
