@@ -16,7 +16,8 @@ one-axis instances, and 7,299 literal paths; the four-axis model
 is the Cartesian product. The mass test uses exact rational
 polynomial arithmetic for 360 positive-mass evaluations across
 nullity 0,4,8,12, distinct positive heights and multiple
-multiplicities. These checks are not a replacement for the
+multiplicities. It also checks 90 exact third charged and second vacuum
+coefficients including all listed nullity strata. These checks are not a replacement for the
 analytic all-n, all-ratios and all-height proofs in README.md.
 No full native Lean replay or actual all-depth source estimate
 is claimed. The development of a new Lean literal first-box

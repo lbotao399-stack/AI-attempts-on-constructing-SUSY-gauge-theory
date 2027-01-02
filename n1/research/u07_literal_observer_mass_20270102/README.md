@@ -232,3 +232,69 @@ first-coefficient observation of
 [the existing prefix note](../post100_actual_physical_source59_20261230/D01/U08-actual-massless-ordinary-ultrasoft-inverse-pressure-density-by-first-coefficient-prefix-dec30.md)
 by giving the precise singular cofactor and the complete
 positive coefficient polynomial at every admitted field.
+
+### Next nonzero coefficient: the actual vacuum subtraction at degree three
+
+The same finite polynomial gives an explicit next mass coefficient on
+all strata, with the extensive vacuum contribution visible. Define
+for each fixed field the positive nonzero-height product
+p_* = ∏_{0<c<1} u_c^r_c (equal to p_0 on zero-nullity fields).
+Let
+
+    S1 = Σ_{0<c<1} r_c v_c/u_c,
+    Q1 = Σ_{0<c<1} a_c v_c/u_c,
+    Q2 = Σ_{0<c<1} a_c (v_c/u_c)².
+
+These are evaluated only on strictly positive heights. They remain
+well-defined on kernel strata without inverses on the kernel;
+the empty sums are zero. Write p2=[m²]p_m, P1=[m]P_m(f),
+P3=[m³]P_m(f). Expanding the literal polynomial gives
+
+    r0    p2          P1          P3
+    0     p_* S1      p_* Q1      p_* (S1 Q1 − Q2)
+    2     p_*         p_* a0      p_* (a0 S1 + Q1)
+    4     0           0           p_* a0
+    ≥6    0           0           0.
+
+Thus nullity eight first appears here, and the nullity-four
+cofactor and ordinary contribution both enter at this next order.
+The expression S1 Q1 − Q2 is nonnegative because for each c
+the coefficient r_c≥1, but its two terms must not be estimated
+independently when performing a common normalization. For a
+fixed mass-independent bare face roster B, use the actual raw
+finite gauge measure prior to p_m weighting, with the same
+normalized auxiliary history. Denote
+
+    Z0 = ∫ p0 > 0,
+    B2 = (∫ p2)/Z0,
+    A1 = (∫ Z_B P1)/Z0,
+    A3 = (∫ Z_B P3)/Z0.
+
+All integrands are literal polynomial coefficients at finite volume,
+so there is no division by p0 on its null set. Then the exact
+normalized tilted moment has Taylor expansion at m=0
+
+    E_m[Z_B ||f K_m||²] = A1 + m² (A3 − A1 B2) + O(m⁴).
+
+This follows by the positive-m identity, multiplying and dividing
+the two finite polynomials, and analyticity of the denominator
+in a neighborhood of 0 at fixed finite law since Z0>0. It does not
+assert a neighborhood of uniform radius in the cutoff or period.
+In the no-kernel sector the A3 contribution contains the covariance
+of the tilted local Q1 with the extensive S1 and a local negative
+Q2 term; on the actual full theory that formula MUST also retain
+the nullity-four contribution to B2 and to A3, and the nullity-eight
+contribution to A3. Dropping those while using divided p0 measures
+would miss the true first mass correction to the normalized moment.
+
+In physical z=m/a, A1 is unchanged and the degree-two normalized
+coefficient is a²(A3−A1 B2). For the compensated numerator and
+denominator the coefficient b_N''(0)/2 subtracts the same
+multiple of the first local coefficient A1 in the numerator and
+of the empty coefficient in the denominator; it therefore cancels
+from this particular normalized expression. This exact finite
+subtraction identifies what the actual Local/Analytic connected
+degree-three proof has to bound. It does not bound the covariance
+or the actual rare nullity cofactors uniformly, nor justify
+commuting the cutoff limit with the mass derivative. The first
+source estimate alone cannot pay this next coefficient.
