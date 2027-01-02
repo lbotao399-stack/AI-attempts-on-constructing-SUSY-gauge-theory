@@ -35,6 +35,20 @@ def actualIntrinsicCGuardGeometryJan02:ActualCRawGuardGeometry A (Q:=Q) where
   goodReadsIn q:=(declared q).flagIn
   completeUsed:=complete
 
+/-- Restrict only the actual selected C key to singleton
+Unit. The original full callback and selected local
+callback have literally equal good/hard values whenever a
+full roster receipt happens to be available. No new
+numerical formula or discarded raw guard. -/
+theorem actualIntrinsicCGuardSingletonReplayJan02
+    (q:Q)(t:ℝ)(χhard:Link N.val→ℝ→ℝ)(z:A.used→ℝ):
+    let G:=actualIntrinsicCGuardGeometryJan02 A record declared complete
+    let Gq:=actualIntrinsicCGuardGeometryJan02 A (fun _:Unit=>record q)
+      (fun _=>declared q) (fun _=>complete q)
+    actualCRawGood A G t q z=actualCRawGood A Gq t () z∧
+    actualCRawHard A G χhard q z=actualCRawHard A Gq χhard () z:=by
+  exact ⟨rfl,rfl⟩
+
 /-- True actual short/raw choice checked against the stored
 intrinsic ticket branch, not a new choice of numerical grade.
 Original C2 unscaled and C3/C4 beta are retained exactly. -/
