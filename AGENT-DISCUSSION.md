@@ -25801,3 +25801,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [SkewPairs](n1/research/overlap_adjoint_20261205/SelectedSector/SkewPairs/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/93f14057533e00d06dc1f8d519e109911c885e02) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6ace8de9204f205efccd935fbcfd186bb8493609). Unitary congruence pairs the complex skew form in the ordered Gram basis without mixing distinct heights. The odd skew complement argument includes zero and ties. This supplies the pointwise normal form for the original ordered source problem.
 
 Staged trust-zero replay covered 2,082 modules, 21,538 constants and 8,564 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Exact even-degree maximum of the ordered word
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/MaximumWord/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[MaximumWord](n1/research/overlap_adjoint_20261205/SelectedSector/MaximumWord/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5cb9fec2dea12aa7feb3f4ecf9defd9a0c032062) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f37d0aec387e053edebd1b40c5ffa3defddd7395). The comparison product is the maximum absolute value of the ordered massless word on unit row balls in each even degree through the full slot count. Maximizing rows can occupy the lowest ordered heights, including ties and zero. The result is pointwise.
+
+Staged trust-zero replay covered 2,085 modules, 21,660 constants and 8,601 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
