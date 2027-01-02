@@ -9,7 +9,7 @@ import subprocess
 import tempfile
 
 HERE = Path(__file__).resolve().parent
-FINITE_ROOTS = ["ShortWilson", "StripWordComparison", "StripCancel", "StripMassResponse", "StripFamily"]
+FINITE_ROOTS = ["StrengthSmear", "LatticeInvariant", "ChiralCoefficient", "ShortWilson", "StripWordComparison", "StripCancel", "StripMassResponse", "StripFamily"]
 ROOTS = FINITE_ROOTS + ["WindowTranslation", "GramAdmissible", "VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
          "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "BroadCriterion", "FlatCircle", "HiddenFlow", "MeshLocal", "HiddenCompare", "CoreMonth", "PriceMonth", "PriceSchedule", "PriceJoined", "SharpSites"]
 EXTRA = {
@@ -22,7 +22,41 @@ EXTRA = {
     "Target": "Topology.Algebra.Group.Matrix",
 }
 AUDIT = {
-    "Paper.Occupied": """mass_frame_polynomial subset_gram_geometric subset_gram_short quant_mass_geometric
+    "Paper.Occupied.Axis": """tile_smooth tile_strip tile_compact localize_apply localize_continuous localize_bound
+       average_translation average_preserves average_agrees
+       """,
+    "Paper.Occupied.Excision": """smooth_mask mask_error_bound mask_support mask_error_support restrict_support restrict_eq
+       restrict_error
+       """,
+    "Paper.Occupied": """gaussian_exchange gaussian_exchange_word gaussian_plucker fiber_plucker gaussian_word_conj
+       sigmaConstant_real fiber_word_conj subst_colourLeft subst_colourRight
+       colourChirality_mul subst_colourPair colourPair_prod_word fiber_colour_word_conj
+       fiber_pair_LL_word fiber_pair_LR_word fiber_pair_LL fiber_pair_LR fiber_word_squares
+       fiber_pair_squares fiber_pair_berezin physical_pair_contact physical_pair
+       fiber_vacuum_eq colour_product_le_signed colour_product_le_amplitude colour_single_le
+       colour_double_le single_chiral_sum double_chiral_sum physical_colour_squares
+       physical_chiral_squares double_chiral_nonneg single_chiral_zero
+       physical_index_squares spinColour_cases amplitude_pair_norms physical_spin_sum
+       physical_spin_sq physical_spin_bound fieldStrength_parseval fieldStrength_sq_sum
+       fieldStrength_contract physical_strength_product physical_strength_contract
+       physical_strength_bound same_chiral_vacuum_zero physical_spin_index_bound
+       physical_spin_same_zero physical_spin_vacuum_zero physical_strength_index_bound
+       physical_strength_same_zero physical_strength_vacuum_zero positive_norm_moment
+       chiral_moment_absolute collisionWindow_compact collisionWindow_subset
+       collisionWindow_mono jetSize_continuous jetSize_bound collision_seminorm
+       collision_extend collision_unique pairDifference_reach pairDifference_separated
+       pairDifference_window lattice_tempered_subsequence lattice_tempered_direct
+       lattice_collision_unique orbitTranslate_apply orbitTranslate_comp
+       orbitTranslate_continuous axis_extension separated_translate invariant_extension
+       separated_limit_axis lattice_tempered_invariant massPoly_leading_exp
+       massPoly_exp_of_leading massPoly_exp_of_vacuum massPoly_sector_exp
+       massPoly_leading_step massPoly_leading_factorial chiralPair_zero chiralPair_update
+       chiralMass_update chiralMass_cons chiral_source_induction chiralPair_nonneg
+       chiralMass_cast chiralMass_nonneg chiralMass_repeat chiralMass_move chiral_squares
+       chiralMass_pair_le chiralMass_subset chiralMass_higher chiralRaise_nodup
+       chiralMass_step chiralRaise_single chiralMass_growth chiralMass_uniform
+       chiralMass_axial massPoly_chiral_coeff massPoly_chiral_product massPoly_chiral_all
+       mass_frame_polynomial subset_gram_geometric subset_gram_short quant_mass_geometric
        quant_mass_short amplitude_odd_word amplitude_mass_geometric amplitude_mass_short
        minor_column_degree column_mass_geometric minorFactor_nonneg column_mass_short
        minorDegree_parity column_mass_geometric_mixed column_mass_geometric_parity
@@ -371,7 +405,10 @@ AUDIT = {
        projector_pairing norm_filled_of_pairing occP_filled_norm changeM_eq_filled
        cut_pairing changeM_vacuum""",
     "Paper.Reflection.GrassParity": """one zero scale mul sum berezin_zero cross_zero""",
-    "Paper.Reflection": """strip_mass_normalization strip_diagonal_sign original_mass_pos strip_mark_base_bound
+    "Paper.Reflection": """chiral_wilson_bound strength_expectation_bound strength_expectation_same strength_wilson
+       chiral_two_reading chiral_two_upper mixedField_expectation fermionic_rows_bound
+       strength_rows_bound strength_rows_chiral strength_column_bound strength_ordered_bound
+       strip_mass_normalization strip_diagonal_sign original_mass_pos strip_mark_base_bound
        strip_mark_heat_bound strip_mass_sign strip_mass_original spliceLaw_finite
        spliceLaw_regular spliceLaw_integral splice_thermal_nonneg splice_thermal_identity
        splice_heat_nonneg frozenPair_measurable frozenHalf_splice frozenPair_strip
@@ -685,7 +722,7 @@ if __name__ == "__main__":
     group.add_argument("--windows", action="store_true",
                        help="include joint compactness and continuous translations with the Gram audit")
     group.add_argument("--finite", action="store_true",
-                       help="replay mass prefixes and original-law strip estimates with their dependencies")
+                       help="replay mass prefixes, strip and strength bounds, and tempered extensions")
     args = parser.parse_args()
     with tempfile.TemporaryDirectory() as tmp:
         check(args.project.resolve(strict=True), Path(tmp), args.normal_imports, args.gram_only, args.windows, args.finite)

@@ -4,24 +4,14 @@ on:
     branches: [work/susy-retuned-rate-20270102]
     paths:
       - .github/workflows/gram-trace.yml
-      - paper/notes/connected-cutoff/Gram*.lean
+      - paper/notes/connected-cutoff/*.lean
       - paper/notes/connected-cutoff/check.py
-      - paper/notes/connected-cutoff/Window*.lean
-      - paper/notes/connected-cutoff/Translation*.lean
-      - paper/notes/connected-cutoff/ShiftReadings.lean
-      - paper/notes/connected-cutoff/OrderedMotion.lean
-      - paper/notes/connected-cutoff/FieldShift.lean
-      - paper/notes/connected-cutoff/MassPacket.lean
-      - paper/notes/connected-cutoff/MinorPrefix.lean
-      - paper/notes/connected-cutoff/MinorShort.lean
-      - paper/notes/connected-cutoff/ShortWilson.lean
-      - paper/notes/connected-cutoff/Strip*.lean
 permissions:
   contents: read
 jobs:
   trace:
     runs-on: ubuntu-24.04
-    timeout-minutes: 145
+    timeout-minutes: 180
     env:
       LEAN_NUM_THREADS: 3
     steps:

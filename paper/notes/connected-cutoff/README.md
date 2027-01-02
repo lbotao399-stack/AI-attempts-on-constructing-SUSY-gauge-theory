@@ -6,6 +6,13 @@ Operator Li Botao. Derivations and code by OpenAI Codex, internal AI work.
 The comparisons use the target two-link adjoint transport. No physical mass gap
 is assumed. Both steps remain open.
 
+[Strength bounds](StrengthBounds.md) relate the squared two-point
+reading of the fermionic fields to the bilinear reading at the same
+sites and to the second mass coefficient after smearing.
+[Tempered extensions](CollisionLimits.md) and [translation invariance](InvariantLimits.md)
+give an extension on the full Schwartz space from power bounds on
+separated windows.
+
 [Short mass prefixes](ShortPrefix.md) give a bound through order $k+1$
 for $k$ mixed columns. [Strip estimates](StripEstimates.md) give two
 comparisons on the original Wilson law for the graded reflection form.
@@ -361,7 +368,8 @@ export ELAN_HOME="$work/elan" PATH="$work/elan/bin:$PATH"
 Use `--windows` in place of `--gram-only` to include the compactness,
 diagonal selection and translation proofs with the same build prerequisites.
 
-For the short mass prefixes and strip estimates, run these two commands
+For the short mass prefixes, strip and strength bounds, and tempered
+extensions, run these two commands
 in the assembled project with the same environment.
 
 ~~~sh
