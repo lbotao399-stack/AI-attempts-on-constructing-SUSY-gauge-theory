@@ -147,6 +147,55 @@ theorem actualIntrinsicHybridRenumberReplayJan02
         omega
       by_cases ho:i.val<j.val <;> by_cases hnew:i.val<j.val+1 <;>
         simp [he,he',ho,hnew,hlt.symm,hle.symm,hf,hv]
+section Read
+variable {Read:Type}
+variable (rF rV q0 rF' rV' q0':ActualMidStoredLink432 N→List Read)
+
+/-- Actual original old/new complete hybrid ordered read
+list. Require equality only for the field decoder selected
+at that endpoint (unselected physical source not presumed
+registered). The true query is retained at both endpoints;
+changing a numerical priority ordinal adds no extra read. -/
+theorem actualIntrinsicHybridRenumberReadReplayJan02
+    (hn:r e=none↔r' e=none)
+    (hrel:∀i i',r e=some i→r' e=some i'→
+      (i.val<j.val↔i'.val<j'.val)∧(i=j↔i'=j'))
+    (hq:q0 e=q0' e)
+    (hFold:(r e).any (fun i=>decide (hOld i))=false→rF e=rF' e)
+    (hVold:(r e).any (fun i=>decide (hOld i))=true→rV e=rV' e)
+    (hFnew:(r e).any (fun i=>decide (hNew i))=false→rF e=rF' e)
+    (hVnew:(r e).any (fun i=>decide (hNew i))=true→rV e=rV' e):
+    actualOldHybridSignReadMap432 rF rV q0 r j.val e=
+      actualOldHybridSignReadMap432 rF' rV' q0' r' j'.val e∧
+    actualOldHybridSignReadMap432 rF rV q0 r (j.val+1) e=
+      actualOldHybridSignReadMap432 rF' rV' q0' r' (j'.val+1) e:=by
+  unfold actualOldHybridSignReadMap432
+  cases he:r e with
+  | none=>
+    have he':r' e=none:=hn.mp he
+    have hf:=hFold (by simp [he])
+    simp [he,he',hq,hf]
+  | some i=>
+    cases he':r' e with
+    | none=>have h:=hn.mpr he';rw [he] at h; contradiction
+    | some i'=>
+      obtain ⟨hlt,heq⟩:=hrel i i' he he'
+      have hle:i.val<j.val+1↔i'.val<j'.val+1:=by
+        have eq':i.val=j.val↔i'.val=j'.val:=by
+          simpa [Fin.ext_iff] using heq
+        omega
+      constructor
+      · by_cases ho:i.val<j.val
+        · have hv:=hVold (by simp [he,ho])
+          simp [he,he',ho,hlt.symm,hq,hv]
+        · have hf:=hFold (by simp [he,ho])
+          simp [he,he',ho,hlt.symm,hq,hf]
+      · by_cases ho:i.val<j.val+1
+        · have hv:=hVnew (by simp [he,ho])
+          simp [he,he',ho,hle.symm,hq,hv]
+        · have hf:=hFnew (by simp [he,ho])
+          simp [he,he',ho,hle.symm,hq,hf]
+end Read
 end Hybrid
 end
 end Step17Source.Occupied.Marked
