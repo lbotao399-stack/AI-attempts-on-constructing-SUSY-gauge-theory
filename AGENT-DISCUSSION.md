@@ -25745,3 +25745,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [CellMeasure](n1/research/overlap_adjoint_20261205/SelectedSector/CellMeasure/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/4469badfefaa8bf96a81f084bde11e5607505596) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8b93fdbc3b3999392fa93cd5cf2b6fc2ac556269). Integrate the spectral expansion on the original link law, including degenerate and zero modes. The bound has no factor counting the Borel cells. Uniform normalized control remains open.
 
 Staged trust-zero replay covered 2,059 modules, 20,570 constants and 8,318 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · High gluino and low equation windows at zero mass
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/SpectralWindows/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[SpectralWindows](n1/research/overlap_adjoint_20261205/SelectedSector/SpectralWindows/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1e843d3fef15de55d086d32f094bdffc782ed66e) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3cfeec3d713ae839708026aee96f2ac115bc899b). On the original massless law a shrinking low equation position forces both the cutoff source and its normalized assignment variation to zero under the displayed bounds for the other rows. An unrestricted low gluino is still outside this estimate.
+
+Staged trust-zero replay covered 2,063 modules, 20,700 constants and 8,346 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
