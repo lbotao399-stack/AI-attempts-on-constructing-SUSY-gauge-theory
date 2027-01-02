@@ -45,5 +45,39 @@ theorem fiber_plucker (v : List (Component N)) (i j k l : Component N) :
   dsimp only [f,LinearMap.comp_apply,LinearMap.mulLeft_apply] at hp
   exact congrArg (fun z : ℂ => z / (sigmaConstant N * sigmaConstant N)) hp
 
+private theorem deriv_first_exchange (x : Grassmann N) (p : Component N) :
+    deriv (Sum.inl p) (subst first x) = subst first (deriv p x) ∧
+    deriv (Sum.inr p) (subst first x) = 0 := by
+  induction x using grass_induction with
+  | one => simp [deriv_one]
+  | add x y a b => simp only [map_add,a.1,a.2,b.1,b.2,add_zero,and_self]
+  | smul c x a => simp only [map_smul,a.1,a.2,smul_zero,and_self]
+  | mul x q a =>
+    simp only [map_mul,first_exchange_gen,deriv_gen,a.1,a.2,Sum.inl.injEq,
+      reduceCtorEq,if_false,zero_mul,sub_zero,map_sub,apply_ite (subst first),map_zero,and_self]
+
+/-- The normalized doubled fiber satisfies the exchange identity on the
+first copy, including an arbitrary common spectator word. -/
+theorem fiber_word_exchange (v : List (Component N)) (x y : Grassmann N) :
+    let A := fun u => fiber cut U (word v * u) / sigmaConstant N
+    (∑ p, A (deriv p x) * A (y * gen p)) +
+      (∑ p, A (x * gen p) * A (deriv p y)) = 0 := by
+  let f : Grass (Component N ⊕ Component N) →ₗ[ℂ] ℂ :=
+    berezinOn.comp (LinearMap.mulLeft ℂ (gaussianOn (kernel cut U)))
+  have hf : ∀ p x, f (deriv p x + x * slopeForm (kernel cut U) p) = 0 := by
+    apply (gaussian_iff _ _).mpr
+    intro x
+    simp only [f,LinearMap.comp_apply,LinearMap.mulLeft_apply]
+    rw [gaussian_commute _ Paper.top,gaussian_top,berezin_top,one_mul]
+  have he := gaussian_exchange_word _ f hf (v.map Sum.inl) (subst first x) (subst first y)
+  simp only [Fintype.sum_sum_type,(deriv_first_exchange x _).1,(deriv_first_exchange y _).1,
+    (deriv_first_exchange x _).2,(deriv_first_exchange y _).2,mul_zero,map_zero,zero_mul,
+    Finset.sum_const_zero,add_zero] at he
+  dsimp only
+  simp only [fiber_apply,map_mul,first_exchange_word,first_exchange_gen,div_mul_div_comm,
+    ← Finset.sum_div,← add_div]
+  simp only [f,LinearMap.comp_apply,LinearMap.mulLeft_apply] at he
+  rw [he,zero_div]
+
 end
 end Paper.Occupied

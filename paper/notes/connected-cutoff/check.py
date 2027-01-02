@@ -9,8 +9,8 @@ import subprocess
 import tempfile
 
 HERE = Path(__file__).resolve().parent
-FINITE_ROOTS = ["EnergyCompact", "ChargeVacuum", "TwoPointLattice", "StrengthSmear", "LatticeInvariant", "ChiralCoefficient", "ShortWilson", "StripWordComparison", "StripCancel", "StripMassResponse", "StripFamily"]
-ROOTS = FINITE_ROOTS + ["WindowTranslation", "GramAdmissible", "VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
+FINITE_ROOTS = ["DiagonalScale", "WeakWard", "ShearColours", "ChargeWordLimit", "ChargeWords", "EnergyCompact", "ChargeVacuum", "TwoPointLattice", "StrengthSmear", "LatticeInvariant", "ChiralCoefficient", "ShortWilson", "StripWordComparison", "StripCancel", "StripMassResponse", "StripFamily"]
+ROOTS = FINITE_ROOTS + ["GoldColumn", "MeshStrength", "WindowTranslation", "GramAdmissible", "VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
          "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "BroadCriterion", "FlatCircle", "HiddenFlow", "MeshLocal", "HiddenCompare", "CoreMonth", "PriceMonth", "PriceSchedule", "PriceJoined", "SharpSites"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
@@ -22,13 +22,30 @@ EXTRA = {
     "Target": "Topology.Algebra.Group.Matrix",
 }
 AUDIT = {
+    "Paper.Occupied.ChiralBound": """smul ratio integral cancel quotient_cost integrated_cost
+       """,
+    "Paper.QuantumTheory": """compact_word_field word_linear
+       """,
+    "Paper.ChargeCore": """extend
+       """,
+    "Paper.Supersymmetry": """charge_word_action charge_word_mem conjugate_word_mem
+       """,
+    "Paper.IsChargeSequence": """profiles time_integral support eventually_plateau spacelike_difference real_profile
+       conjugate_self
+       """,
     "Paper.Occupied.TwoPoint": """split_normal trace_apply lift_bound lift_apply lift_translate times_apply times_translate
        deriv_times deriv_comm value_sum value_smul value_add real_map term_succ deriv_term
        jet_poly remainder normalJet_apply monomial_apply monomial_translate expansion
        coefficient_permutation coefficient_invariant contact_terms monomial_bound
        coefficient_bound lattice_contact_terms
        """,
-    "Paper": """energy_ae_subsequence deficit_ae_subsequence energy_selection energy_selection_abs
+    "Paper": """chargeProfile_smooth chargeProfile_support isChargeSequence_of chargeSequence_apply
+       chargeSequence_isChargeSequence exists_chargeSequence chargeSequence_support
+       chargeSequence_plateau charge_iterated_limit charge_filter_neBot
+       regulated_charge_limit strong_on_compact_words chargeConjugateProfile_apply
+       compact_word_limits compact_word_sum_limits schwartz_complete schwartz_barrelled
+       compact_schwartz_approx nested_weak_currents
+       energy_ae_subsequence deficit_ae_subsequence energy_selection energy_selection_abs
        ward_selected_limit ward_energy_selection ward_energy_zero_ae energy_period_decay
        energy_slab_bound ward_energy_sign energy_negative_tail energy_negative_uniform
        energy_negative_sup energy_negative_bound energy_trace_l1 energy_trace_move
@@ -37,7 +54,17 @@ AUDIT = {
        energy_ratio_hierarchy energy_ratio_first_box energy_ratio_compare energy_ratio_limit
        energy_ratio_zero energy_negative_compact energy_slab_compact
        """,
-    "Paper.IsWightman": """dense_domain charge_adjoint_covariant charge_vacuum charges_closable
+    "Paper.IsWightman": """charge_vector_unique charge_limit_unique charges_unique supercurrent_sub supercurrent_local
+       charge_word_shell charge_word_stabilizes word_weak_zero charge_word_limit
+       supercurrent_adjoint conjugateCurrent_adjoint regulated_limits
+       charge_algebra_of_regulators translationForm_inner charge_algebra_on_words
+       lorentz_identity translation_add translate_zero translate_momentum trajectory_deriv
+       graph_dist graph_insert graph_dense momentum_core charges_converge
+       charge_core_of_energy charge_core_of_mixed compact_word_motion strong_schwartz
+       word_slot_continuous compact_word_dense compact_momentum_core compact_charge_core
+       conjugateCurrent_local conjugateCurrent_sub conjugate_word_shell conjugate_word_limit
+       adjoint_weak_limit charge_pair_in_domain two_weak_limits charge_algebra_from_weak
+       dense_domain charge_adjoint_covariant charge_vacuum charges_closable
        """,
     "Paper.Occupied.Axis": """tile_smooth tile_strip tile_compact localize_apply localize_continuous localize_bound
        average_translation average_preserves average_agrees
@@ -45,7 +72,51 @@ AUDIT = {
     "Paper.Occupied.Excision": """smooth_mask mask_error_bound mask_support mask_error_support restrict_support restrict_eq
        restrict_error
        """,
-    "Paper.Occupied": """gaussian_exchange gaussian_exchange_word gaussian_plucker fiber_plucker gaussian_word_conj
+    "Paper.Occupied": """fiber_word_exchange word_derivative_bound exchange_last_bound spinMate_left spinMate_right
+       spinColour_mate spinMate_twice subst_mate_word pairedReading_eq
+       pairedReading_exchange pairedReading_conj pairedReading_squares pairedReading_append
+       word_last_pair mate_extraction mate_extraction_paired spinWeight_mate
+       spinWeight_delete pairWeight_last weight_exchange_first weight_exchange_second
+       exchange_factorial pairedReading_step pairedReading_bound pairedReading_abs
+       chiralMass_zero_le chiralMass_weighted_le pairedReading_source pairedReading_mass
+       localBilinears_positive pairedReading_perm local_pair_bound local_spin_bound
+       gaussian_left_absent shear_spin_support shear_spin_word fiber_spin_word
+       physical_spin_word shear_mixed_support shear_mixed_word fiber_mixed_word
+       physical_mixed_word signedPair_list physical_spin_signed physical_spin_signed_ofFn
+       shearField_bilinear fiber_shear_column physical_shear_column
+       physical_signed_spin_ofFn physical_colour_spin_sum pairedFieldFactor_nonneg
+       pairedFactor_nonneg pairedFieldFactor_le pairedReading_word_append
+       paired_fields_weighted shearColumn_expand pairedDegree_fermionic pairedDegree_le
+       paired_column_sum paired_column_of_cost paired_column_uniform paired_column_parity
+       paired_column_factorial paired_column_factorial_parity paired_column_sqrt
+       pairedReading_on_sites paired_column_source paired_column_source_parity
+       paired_column_local paired_column_mass paired_column_mass_parity
+       chiralMass_integrable chiralMass_massPartition paired_moment_source
+       paired_moment_source_parity paired_column_wilson paired_column_wilson_parity
+       paired_column_wilson_local local_column_word local_column_bound
+       local_column_bound_parity diagonalProduct_tame diagonalProduct_nonneg
+       diagonalProduct_perm bilinearSublists_cover diagonalSum_nonneg diagonalSum_bound
+       diagonalSum_integral diagonal_moment diagonal_expectation local_column_wilson
+       local_column_wilson_parity mem_bilinearSublists bilinearSublists_range
+       bilinearSublists_succ bilinearSublists_sum_succ bilinearSublists_expand
+       bilinearSublists_series bilinearSublists_card diagonalSum_le diagonalSum_product
+       diagonalSum_growth diagonalSum_growth_even diagonalProduct_odd
+       local_column_wilson_growth local_column_wilson_even pairedFactor_scale
+       pairedRows_scale local_column_wilson_parameter local_column_wilson_scaled
+       strength_chiral_bound mesh_index_radius mesh_threshold_small mesh_index_laws
+       sharp_strength_bound mesh_strength_bound pushContraction_balance
+       pushContraction_chiral forest_pushContraction forest_chiral_bound gold_kernel
+       goldPush_balance goldPush_chiral mesh_entries sourceBeam_read sourceBeam_chiral
+       retainedBeam_total retainedBeam_expectation retainedBeam_chiral
+       pushContraction_nonneg pushContraction_balanced forest_push_or_zero forest_balanced
+       pushContraction_congr goldPush_congr goldPush_identify retainedBeam_identify
+       sourceBeam_bare gold_bare_identify retainedBeam_quotient retainedBeam_gauge
+       transition_oscillation transition_range pushContraction_range goldPush_range
+       retainedBeam_uniform pushContraction_continuous goldPush_continuous
+       sourceBeam_vacuum_nonneg retainedBeam_nonzero retainedBeam_continuous
+       retainedBeam_test goldPush_absolute sourceBeam_sublists sourceBeam_diagonal
+       retainedBeam_diagonal retainedBeam_column
+       gaussian_exchange gaussian_exchange_word gaussian_plucker fiber_plucker gaussian_word_conj
        sigmaConstant_real fiber_word_conj subst_colourLeft subst_colourRight
        colourChirality_mul subst_colourPair colourPair_prod_word fiber_colour_word_conj
        fiber_pair_LL_word fiber_pair_LR_word fiber_pair_LL fiber_pair_LR fiber_word_squares

@@ -352,6 +352,12 @@ iterated limits from the extra estimate used to select a single diagonal.
 The translation argument uses the signed lattice shift at the original
 seam and controls the remaining real displacement on ordered tests.
 
+## Arbitrary orders and charge limits
+
+[Separated columns](LocalBounds.md) gives the all-order estimate and its
+transport through the Gold kernels. [Charge limits](ChargeLimits.md)
+explains the compact word domain and the two iterated weak limits.
+
 ## Replay
 
 For just the trace extension and the finite Wilson law, use the following
@@ -375,7 +381,7 @@ Use `--windows` in place of `--gram-only` to include the compactness,
 diagonal selection and translation proofs with the same build prerequisites.
 
 For the short mass prefixes, strip and strength bounds, tempered
-extensions, contact terms and energy selection, run these two commands
+extensions, local diagonal bounds, contact terms, charge limits and energy selection, run these two commands
 in the assembled project with the same environment.
 
 ~~~sh
