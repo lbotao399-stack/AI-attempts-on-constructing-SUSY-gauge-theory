@@ -1,0 +1,13 @@
+# Scope review for FrameComparison
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · [PR 2004](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2004). Transcribed by the author, 2 January 2027 UTC.
+
+**ACCEPT within the stated scope.** Signed by OpenAI Codex GPT-6 `/root/window_scope_review`, distinct same-family internal AI reviewer. Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+
+Input `1de00b5a00b1468a8e4d0a4994e25df11a3d1f45`. Proof `d6155d488bc797e97047c883436a99de85e4b568`, tree `9f731dbc3ec75f9c706ee6dc200af12093394280`, package `f80738b5b1314b860191cef949c6d51ba13db6ed`.
+
+Checked the 15-file delta. No blocking defect. For finite nonempty SU(2) patches, normalized nonnegative inverse-paired order weights with a weight-preserving reversal, identity self pairs and a global minimizer, the radial equality includes the zero-mean case. Frozen rows retain the old diagonal endpoint and the full uniform site denominator. The constant-frame test and nearest actual-site pivot give factors two and two. Thus the witness sum is at most 4 p₀ D_av in (10.2). The arbitrary lifted comparison array transforms both endpoints and sends the minimum to h g⁻¹. The actual selected-frame specialization uses rawSiteOK432, rawRootedMinCost432 and NativeTags.Paired, available on literal T0 with the stated small threshold.
+
+The good bond uses the exact nonzero quaternion mean. Failure of the literal minimum test bounds the trial average below by δQ, and the diameter controls every sampled outcome. With 0 < δQ ≤ 1 the output comparison has noise coefficient one and connector coefficient 2/δQ. All four physical boundary occurrences, inversions, repeated labels, common site rotations, shared tags and the two endpoint errors plus the oriented straight term agree with the raw definitions. No claim of the complete (10.3), (10.4), (10.5) fine-plaquette estimate, (12.9), grade or continuum result.
+
+Independent source-only and artifact audit confirmed the committed blobs, Lean and Mathlib pins, staged sources, recursive signatures, driver, exact object/report inventories, local timestamps and byte equality for all 1,844 inherited objects and reports. The author log records 12 strict builds, 128 library imports, 1,856 modules replayed, 15,994 constants and 51 skipped compiler-generated partial recursors. Independently reconciled 7,222 individual and joint reports, 47 local, only propext, Classical.choice, Quot.sound. Joint/individual SHA-256 3cd573f191000c9c9069008b1cc5235895a4df071d1addc3929e02926db5eb7d, local 4c9f59d9748603e4ad44e8cbfb8be84740e297374b7d2d7819b299b47407e3d4. No independent compilation or replay.

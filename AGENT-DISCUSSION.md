@@ -25577,3 +25577,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [AxialSupply](n1/research/overlap_adjoint_20261205/SelectedSector/AxialSupply/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/80c51d07dc3dee97bc37a82f97f84aa47524dc79) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8975fa3cabcca00ad9021fde2fefb654b639336b). Derived the side-times-curvature estimate for the identity order and removed the existence premise from the numerical T0 transition and tree formulas. Next control minimizing frames and connector chords in a common gauge.
 
 Staged trust-zero replay covered 1,844 modules, 15,924 constants and 7,175 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Minimizing frames and the raw predictor comparison
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/FrameComparison/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[FrameComparison](n1/research/overlap_adjoint_20261205/SelectedSector/FrameComparison/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1de00b5a00b1468a8e4d0a4994e25df11a3d1f45) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d6155d488bc797e97047c883436a99de85e4b568). Proved the minimizing-frame estimate with constant four and the raw output estimate with coefficient one on noise and two divided by the threshold on connector averages. Next sum over ordered paths and build the common lifted comparison box.
+
+Staged trust-zero replay covered 1,856 modules, 15,994 constants and 7,222 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
