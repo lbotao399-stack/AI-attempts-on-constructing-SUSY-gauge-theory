@@ -1,0 +1,15 @@
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryHistBoxDifferentiable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryFilterDifferentiable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryWilsonOmegaDifferentiableAt432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryNonprincipalDifferentiableAt432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryHdenDifferentiableAt432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

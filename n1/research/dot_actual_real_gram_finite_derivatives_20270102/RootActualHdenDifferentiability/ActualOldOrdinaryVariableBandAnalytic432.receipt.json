@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldOrdinaryVariableBandGraphBlocks432": "317713b59f5ed01f384d2ecf624f5db45c136d0afd5c484b6334d5432ce19aaa",
+    "Mathlib.Analysis.Complex.SqrtDeriv": "d4eef7341a45e2b49bf91a599553b4c7684ca88df166726c3e5610cf02e8f908"
+  },
+  "exit": 0,
+  "logSHA256": "dc340bee392c0299a669f621827d6cbe561800fac7586d35e0974f614ee231bd",
+  "module": "ActualOldOrdinaryVariableBandAnalytic432",
+  "objectSHA256": "484e24a134819f478144987321becdfa3eeff1d9cdeb5dd29b37149bc2f6cfb4",
+  "planSHA256": "bfeb24c0ecd20666c6238eb64d19dd895eddcb074bc9eb4176ea21625918afe8",
+  "sourceSHA256": "73cde765c52b6b7837fbd13d26035bc19786fa2d62158009ac39d017233bd7af",
+  "wallSeconds": 191.8012700570107
+}
