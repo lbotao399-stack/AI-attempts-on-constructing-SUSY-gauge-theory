@@ -1,6 +1,6 @@
 # Author score for SU(3)
 
-**62.7/100** · 66/103 obligations · 缺乏交叉检验
+**67.8/100** · 71/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. No independent credit is used. See [reopened claims](CHALLENGES.md).
 See [the evidence and reasons](su3.tsv) and [prerequisites](gates.tsv).
@@ -10,7 +10,7 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 | Part | Earned | Budget | Leaves accepted |
 |---|---:|---:|---:|
 | A | 12 | 12 | 9/9 |
-| B | 6.9 | 12 | 16/21 |
+| B | 12 | 12 | 21/21 |
 | C | 32 | 32 | 19/19 |
 | D | 2 | 16 | 8/20 |
 | E | 9.8 | 20 | 14/24 |
@@ -28,8 +28,8 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 | A08 | 1 | Accepted in [octet.md](proofs/octet.md), [finite.md](proofs/finite.md) | 缺乏交叉检验 |
 | A09 | 4 | Accepted in [octet.md](proofs/octet.md), [index.md](proofs/index.md) | 缺乏交叉检验 |
 | B01 | 1 | Accepted in [octet.md](proofs/octet.md), [finite.md](proofs/finite.md) | 缺乏交叉检验 |
-| B02 | 2 | Open | 缺乏交叉检验 |
-| B03 | 0.5 | Open | 缺乏交叉检验 |
+| B02 | 2 | Accepted in [octet.md](proofs/octet.md), [cut.md](proofs/cut.md), [isolation.md](proofs/isolation.md), [reflection.md](proofs/reflection.md) | 缺乏交叉检验 |
+| B03 | 0.5 | Accepted in [octet.md](proofs/octet.md), [temporal.md](proofs/temporal.md), [reflection.md](proofs/reflection.md) | 缺乏交叉检验 |
 | B04 | 0.5 | Accepted in [octet.md](proofs/octet.md), [block.md](proofs/block.md) | 缺乏交叉检验 |
 | B05 | 1 | Accepted in [octet.md](proofs/octet.md), [block.md](proofs/block.md) | 缺乏交叉检验 |
 | B06 | 1 | Accepted in [octet.md](proofs/octet.md), [block.md](proofs/block.md) | 缺乏交叉检验 |
@@ -45,9 +45,9 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 | B08.3.5 | 0.24 | Accepted in [octet.md](proofs/octet.md), [tuning.md](proofs/tuning.md), [fit.md](proofs/fit.md) | 缺乏交叉检验 |
 | B08.3.6 | 0.06 | Accepted in [octet.md](proofs/octet.md), [tuning.md](proofs/tuning.md), [separated.md](proofs/separated.md) | 缺乏交叉检验 |
 | B08.4 | 0.6 | Accepted in [octet.md](proofs/octet.md), [tuning.md](proofs/tuning.md), [frame.md](proofs/frame.md), [refit.md](proofs/refit.md) | 缺乏交叉检验 |
-| B08.5 | 0.6 | Open | 缺乏交叉检验 |
-| B09 | 1 | Open | 缺乏交叉检验 |
-| B10 | 1 | Open | 缺乏交叉检验 |
+| B08.5 | 0.6 | Accepted in [octet.md](proofs/octet.md), [compatible.md](proofs/compatible.md), [refit.md](proofs/refit.md), [sectors.md](proofs/sectors.md), [normalized.md](proofs/normalized.md) | 缺乏交叉检验 |
+| B09 | 1 | Accepted in [octet.md](proofs/octet.md), [compatible.md](proofs/compatible.md), [temporal.md](proofs/temporal.md), [reflection.md](proofs/reflection.md) | 缺乏交叉检验 |
+| B10 | 1 | Accepted in [octet.md](proofs/octet.md), [compatible.md](proofs/compatible.md), [reflection.md](proofs/reflection.md), [normalized.md](proofs/normalized.md) | 缺乏交叉检验 |
 | C01 | 1 | Accepted in [octet.md](proofs/octet.md), [lift.md](proofs/lift.md) | 缺乏交叉检验 |
 | C02 | 1 | Accepted in [octet.md](proofs/octet.md), [lift.md](proofs/lift.md) | 缺乏交叉检验 |
 | C03 | 1 | Accepted in [octet.md](proofs/octet.md), [lift.md](proofs/lift.md) | 缺乏交叉检验 |

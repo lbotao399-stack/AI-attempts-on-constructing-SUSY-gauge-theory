@@ -141,3 +141,18 @@ rechecks the extra migration clauses separately.
   corrected sectors can need two. See the exact
   [cut](checks/cut.py) and [saturation](checks/saturation.py)
   examples.
+* The [two measured halves](proofs/isolation.md) cannot
+  be declared independent just because the graph factor
+  has detached from the marked history. A centered short
+  loop still appears in that factor. The scalar comparison
+  stops first at $H_v\ge a^{-1/5}$ and uses reference
+  **physical vacuum** samples in randomly translated boxes.
+  The discarded boundary probability costs $C(1+k_0)a^{1/20}$.
+  The [positive sum](proofs/reflection.md) then keeps the
+  original toral gauges while projecting the full temporal
+  centralizer on the surviving components. See the
+  [nonsplit test](checks/reflection.py). The [common
+  polynomial](proofs/compatible.md) identifies the
+  signed mass zero and the exact charge action even
+  when the folded sum has less axial symmetry than
+  a local correction-free chart.
