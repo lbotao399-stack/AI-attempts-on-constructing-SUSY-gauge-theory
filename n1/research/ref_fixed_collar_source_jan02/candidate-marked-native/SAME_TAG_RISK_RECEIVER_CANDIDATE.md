@@ -357,3 +357,17 @@ heat price and complete residual, with original U2 PlanS receiver,
 same support and W0,W1. The memo bound is still the original
 difference of full vessel minus residual, not a new probabilistic
 source. Voice gauge proof frames are internal only.
+
+`ActualEvenInlet.lean`, `ActualEvenWave.lean`, and
+`ActualEvenPlate.lean` continue the actual ordinary selected source.
+Inlet.puff_E is a rent-only consumer of VoiceZ price fields, unchanged.
+Wave.duo_w consumes the two exact actual VoiceZEven
+duet/memo outputs, same good Cord, same physical LullT and actual
+coarse chart, while wrapping EvenShrine with exactly original Flour.
+Plate.sil_g uses that genuine marked residual and original Jade.warL
+and same normalized prior/source. The final fuelEven returns
+EvenPressB on the actual physical qX = I'(U,Tp) − complete even
+flat return. Every original term, fitted, measurable, gauge and
+worth/direct tariff receipt is retained. Only the old false
+Neutral proof (Salt.neutral_step and Shrine.calm) is removed.
+No charge-two term of the physical output is projected away.
