@@ -1,0 +1,21 @@
+# Direct actual branch history without the hard-launch record
+
+This is a source-only adapter for the literal author's Flow.lean, not a new independent history or theorem with an assumed final conclusion. It isolates the exact native record change from the newly constructed smooth scalar top. Original `History.steps : Parcel` cannot be reused unchanged: `Parcel.pull : Pull_P` has a hard boot equality even though every actual interior theorem and the original Branch fixed-point mechanism are generic in start. This is the correct place to separate a smooth physical top; otherwise one silently proves equivalence to the wrong density.
+
+## Actual fields and proof route
+Use exactly the original `Ladder P m k` (same Month, fits, loom, canonical frequencies), and define
+`branchFor H F := ⟨ActualSpine H.month H.fits.1 H.loom H.freq k, H.month, F⟩`.
+The old unchanged branch is the special case F=0; here F is the explicit smooth scalar Corr pair of the prior packet. This guarantees the actual original last/spine `W.arm`, not an arbitrary substitute. Store only the actual Bet, Bon and Solved receipts of the existing Branch at z=0, together with Ladder and F. Define effective density directly by `denZ (A.gram P b j) U (A.loom j)`. Every other desired field is a *theorem* of the actual solver:
+* exact transfer a.e. interior from `Bon.active_law`, `Bon.success`, `Bon.paysStep`, and `ae_fleet`; original `Scree.stove` exactly equals the literal Ladder.blockStep using actual address/forest/ratio and wave, since address is definitionally the original apt, lag, loom, and last.Q.
+* partition equality from `Bon.partition` induction in j, with original complex scalar and all physical flags retained.
+* small interaction is `Bon.charged` using the actual directly read `A.chargeLevel`. No need to reintroduce a zero-top assumption.
+* inverse coupling near follows `Bon.beta_ok` and `matched_of_enters`; prescribed coupling follows `Bon.anchor`. This is the fitted native b/4. The actual physical finest β is b−κ and tends to infinity. Do not change the definition of fitted intermediate b.
+* top exactly `Branch.gram_top`. The prior smooth startup theorem at actual F and fixed c identifies its density with physical scalar and raw changeM a.e.; no old capP equality is asserted.
+* actual canonical per-step source directly from `Bon.active_law.2.1` and `Bon.success`. The actual fee real bound follows original `a.posts H`. Original compensation and phase follow `active_law.2.2.2` and the same partition identity, not independent choices.
+
+The mathematical source supplier remains the explicit local regular/forced startup admission of c4e43052840d3603931385b8dea6a301b0b51923 and f0654aa6c066dd14ea6f3fe3da5232615307cc71. Its exact typed Bon.cap/Pairs/film instantiation is still required; `SmoothHistory` is not claimed without it. Once actual start has been installed as a `Bon`, call the original `Branch.existsSolve P.H bon` at z=0 with `abs_zero` and `Branch.Rx_pos` from Prices, exactly the original Flow.history_exists proof. No separate terminal fit or independent gauge law. The new history differs only by start and actual derived density; same cutoff fixed across the entire family. Existing `Branch.limsup` operates on genuine solved histories (prior comparison packet) and does not require constructing the hard Pull_P.
+
+## Actual native candidate
+The attached source defines this direct receipt and derives the literal core identities on Branch types. It avoids copying `Parcel.send` and changing its meaning. It does not yet build the actual F or prove all typed fields of Bon; it is not a strict replay and does not assert T13/score. Once imports and build available, this is the smaller integration surface than cloning entire old Pull_P, Brioche, or MeterQ histories. The old named Step13 remains its existing hard regulator theorem. A physical marked limit additionally requires the uniform marked continuation, not just this unmarked solver.
+
+Pinned author overlay: use the exact SHA256 provenance in the earlier smooth-top packet rather than an inferred remote blob. Actual files: YM/CF/Vp929/Stage/Branch.lean, Stage/Real.lean, Ladder/Bare.lean, Fixed/Delivery.lean, all directly inspected; no claim of native elaboration or remote source import.
