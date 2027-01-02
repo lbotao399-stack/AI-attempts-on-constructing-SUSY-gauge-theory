@@ -187,6 +187,8 @@ structure ActualExplicitGlobalBranchRecordJan02 where
     actualOldOrdinaryDecorateOwnerRead432 (keyBase k) (keyRead k) (keyRaw k) (keyCoarse k)
   selectedIncidenceRead:table.admissible→∀k v,v∈selectedIncidence k→v∈keyRead k
   rawComparisonIncidenceRead:table.admissible→∀k v,v∈rawComparisonIncidence k→v∈keyRead k
+  ownerHullRead:table.admissible→∀k o,k.val=.inl o→
+    actualOldGlobalFullOwnerHull432 sites r o⊆(table.decorated k).outputSupport
 
 def actualExplicitCompleteGlobalBranchJan02
     (I0:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)
@@ -215,7 +217,7 @@ def actualExplicitCompleteGlobalBranchJan02
       own base rb rr cr keys
       (admitted I0 cs j A C d bs∧actualOldProvenancePhysicalMatch432 W0 A C d),keyRead,
       (fun k=>rr k (keyRead k)),(fun k=>cr k (keyRead k)),(fun k=>(CPacket k).z),
-      base,inc,rawInc,rfl,fun _ _=>rfl,?_,?_⟩
+      base,inc,rawInc,rfl,fun _ _=>rfl,?_,?_,?_⟩
     · intro _ k e he
       change e∈rb k++_
       exact List.mem_append_left _ (List.mem_append_right _ he)
@@ -225,9 +227,42 @@ def actualExplicitCompleteGlobalBranchJan02
       apply List.mem_append_left
       unfold rb0 actualExplicitGlobalBranchBaseReadsJan02
       exact List.mem_append_right _ he
+    · intro _ k own' hk
+      change actualOldGlobalFullOwnerHull432 sites r own'⊆
+        (actualOldOrdinaryDecorateOwnerRead432 (base k) (keyRead k)
+          (rr k (keyRead k)) (cr k (keyRead k))).outputSupport
+      have hb:actualOldGlobalFullOwnerHull432 sites r own'⊆(base k).outputSupport:=by
+        unfold base actualExplicitGlobalBranchDecoratedBaseJan02
+        rw [hk]
+        exact Finset.subset_union_right
+      exact hb.trans Finset.subset_union_left
   · exact ⟨{decorated:=read0,completeRead:=[],admissible:=False},fun _=>[],fun _=>∅,
       fun _=>∅,fun _=>∅,read0,fun _=>[],fun _=>[],by simp,
-      fun h=>False.elim h,fun h=>False.elim h,fun h=>False.elim h⟩
+      fun h=>False.elim h,fun h=>False.elim h,fun h=>False.elim h,fun h=>False.elim h⟩
+
+/-- Complete actual global branch preserves all selected optional
+explicit coordinates through its prior/current packet union. -/
+theorem actualExplicitCompleteGlobalOptionalZJan02
+    (I0:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)
+    (A C:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 A C)(bs:List(Bs×Bs))
+    (k:Key)(q:O)
+    (hk:k.val=.inr (.inr (.inl q.val)))
+    (h:(actualExplicitCompleteGlobalBranchJan02 D SLog mult sites r Kset O L cutN read0 keys
+      W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w
+      rD rS globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+      admitted I0 cs j A C d bs).table.admissible):
+    (optionalPacket q.val).z⊆(actualExplicitCompleteGlobalBranchJan02 D SLog mult sites r Kset O L cutN read0 keys
+      W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w
+      rD rS globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+      admitted I0 cs j A C d bs).keyZ k:=by
+  classical
+  unfold actualExplicitCompleteGlobalBranchJan02 at h ⊢
+  split at h ⊢
+  · change (optionalPacket q.val).z⊆(CPacket k).z
+    unfold actualExplicitGlobalCurrentPacketJan02
+    rw [hk]
+    exact Finset.subset_union_right
+  · exact False.elim h
 
 end
 end Step17Source.Occupied.Marked

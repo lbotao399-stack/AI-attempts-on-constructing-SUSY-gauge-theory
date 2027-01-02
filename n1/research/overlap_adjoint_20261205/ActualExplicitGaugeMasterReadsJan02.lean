@@ -215,6 +215,28 @@ def actualExplicitMasterOptionalReadPacketJan02(p:Ticket):Packet:=
       {columns:=actualOldDetFlatStructuralColumns432 T cut r q.val}
   | _=>C0
 
+/-- Exact union closure preserves the original explicit Z endpoints,
+including a ratio endpoint not in any raw link read. -/
+theorem actualExplicitPacketFoldZContainsJan02
+    (P:Packet)(cs:List (Link N.val×Fin 3)):
+    P.z⊆(cs.foldl (fun acc c=>actualOldCurrentReadPacketUnion432 acc (columnSource c)) P).z:=by
+  induction cs generalizing P with
+  | nil=>exact Finset.Subset.rfl
+  | cons c cs ih=>
+    exact (show P.z⊆(actualOldCurrentReadPacketUnion432 P (columnSource c)).z from
+      Finset.subset_union_left).trans (ih _)
+
+theorem actualExplicitMasterRatioPacketEndsJan02(g:γ):
+    (ratioEndpoints (lab g)).toFinset⊆
+      (actualExplicitMasterOptionalReadPacketJan02 (S:=S)(V:=V)(T:=T)(v:=v)
+        (Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)(axialDecode:=axialDecode)
+        (member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+        (anchorsTag:=anchorsTag)(covered:=covered)(lab:=lab)(stages:=stages)(pot:=pot)
+        (extra:=extra) (.ratio g)).z:=by
+  unfold actualExplicitMasterOptionalReadPacketJan02
+  dsimp only
+  exact Finset.subset_union_right.trans (actualExplicitPacketFoldZContainsJan02 _ _)
+
 /-- Direct base metadata for one true selected current gauge
 key before pAllowed: raw and coarse raw guards are distinct;
 matrix/explicit-Z coordinates retain original physical window
@@ -270,6 +292,26 @@ def actualExplicitMasterGlobalOptionalPacketJan02(q:Optional):Packet:=by
         defaultArgs ⟨q,hq⟩)
     else P
   else {}
+theorem actualExplicitMasterGlobalRatioPacketEndsJan02
+    (q:O)(g:γ)(h:globalTicket q=.ratio g):
+    (ratioEndpoints (lab g)).toFinset⊆
+      (actualExplicitMasterGlobalOptionalPacketJan02
+        (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+        (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+        (anchorsTag:=anchorsTag)(covered:=covered)(lab:=lab)(stages:=stages)(pot:=pot)
+        (extra:=extra)(O:=O)(globalTicket:=globalTicket) defaultArgs q.val).z:=by
+  classical
+  have hp:=actualExplicitMasterRatioPacketEndsJan02
+    (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+    (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+    (anchorsTag:=anchorsTag)(covered:=covered)(lab:=lab)(stages:=stages)(pot:=pot)(extra:=extra) g
+  unfold actualExplicitMasterGlobalOptionalPacketJan02
+  rw [dif_pos q.property]
+  have hq:(⟨q.val,q.property⟩:O)=q:=Subtype.ext rfl
+  simp only [hq,h]
+  split
+  · exact hp.trans Finset.subset_union_left
+  · exact hp
 end GlobalOptional
 
 section Mandatory
