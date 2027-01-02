@@ -1,0 +1,18 @@
+ActualOldOrdinaryOriginalGroupedProductPathMass432.lean:148:12: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalGroupedProductPathMass432.lean:158:12: warning: `mul_le_mul_right'` has been deprecated: Use `mul_le_mul_left` instead
+ActualOldOrdinaryOriginalGroupedProductPathMass432.lean:158:31: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalGroupedProductPathMass432.lean:160:23: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalGroupedProductPathMass432.lean:29:49: warning: Variable name `siteK` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldOrdinaryOriginalGroupedProductPathMass432.lean:98:4: warning: 'change ‖G.coeff i k ⟨j, (p, q)⟩ c e‖ ≤ _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalReserveBlockWeight432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalGroupedProductPathMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

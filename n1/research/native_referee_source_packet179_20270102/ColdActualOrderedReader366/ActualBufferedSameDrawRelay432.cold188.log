@@ -1,0 +1,3 @@
+'Paper.actualBufferedNativeLetterReadContinuous432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualBufferedReadRelayIntegrable432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualBufferedSameDrawRelay432' depends on axioms: [propext, Classical.choice, Quot.sound]

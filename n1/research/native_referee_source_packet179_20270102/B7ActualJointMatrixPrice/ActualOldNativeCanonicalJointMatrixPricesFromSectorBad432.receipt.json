@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAllChannelCanonicalAffineSourceAndFloorFromSectorBadCoherent432": "bb11a929b09121e2871ce941515a45256a83e39aa88c541e12d2dd911579e172",
+    "ActualOldNativeSameTagEmptyFlatWeightedGram432": "6c41115f621dfb9730cb83d94a08cdf50080068db50d5b9ac60c64f2114148d7"
+  },
+  "exit": 0,
+  "logSHA256": "dce739fe82045be66ae36014e17f900c4f018483381272f0c32a0dab874cc0e3",
+  "module": "ActualOldNativeCanonicalJointMatrixPricesFromSectorBad432",
+  "objectSHA256": "a7402e467825bd92952aaae02702abd63e5100ac4b30f0341bf03d218aa5667b",
+  "sourceSHA256": "e8b1a9fc2aac9cf42d6baadcec54689cc49036515c1b24f90f2a9d32611b2ddf",
+  "wallSeconds": 227.41902102099266
+}

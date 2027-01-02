@@ -1,0 +1,497 @@
+{
+  "baseline": "author-presum-lane/canonical-physical-native-runs/Jan01-1859-physical-priority10/objects",
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "externalObjectPins": {
+    "ActualOldNativeAnnularNoiseSineActualScale432": {
+      "object": "root-hbe-actual-sine-geometry/ActualOldNativeAnnularNoiseSineActualScale432.olean",
+      "sha256": "60e22f8ad98824ab5969651fc4182cf89a590c003537edc12fc9080c437db73a"
+    },
+    "ActualOldNativeAnnularRawGoodReadCard432": {
+      "object": "root-hbe-final-first7/ActualOldNativeAnnularRawGoodReadCard432.olean",
+      "sha256": "f7a7bd579e7f82b1da973b3e0dcbabd679f0fe741fb53291bd648051af8714e3"
+    },
+    "ActualOldNativeAnnularRawMaskFromRoster432": {
+      "object": "root-hbe-actual-sine-geometry-v5/ActualOldNativeAnnularRawMaskFromRoster432.olean",
+      "sha256": "c9d20c681b994bc060b8c715dca265751fa18281f440be4054268e3e896f2e71"
+    },
+    "ActualOldNativeAnnularRawSineDQTaylorFromActualDQ432": {
+      "object": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeAnnularRawSineDQTaylorFromActualDQ432.olean",
+      "sha256": "f0a82de5688ae362bfb79b2e6c5a030027fe9292e5c4a71f81272b0d896b66e8"
+    },
+    "ActualOldNativeAnnularRowParentBallSupport432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-045902/ActualOldNativeAnnularRowParentBallSupport432.olean",
+      "sha256": "3d4a1d8b748f44bc635b29930f1a48fdd848d092fbf5bd5d4ae1212e44ec1bd1"
+    },
+    "ActualOldNativeAnnularT0SignedEndpointQ432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-secondary-noise-independent-runs/20270102-040746/ActualOldNativeAnnularT0SignedEndpointQ432.olean",
+      "sha256": "b634270056beeaf218379d97ed43d5bcb9833a5589ecdd0d1e06a80e1a861793"
+    },
+    "ActualOldNativeCanonicalHeldNoiseSineTaylor432": {
+      "object": "root-owner-canonical-noise-v7/ActualOldNativeCanonicalHeldNoiseSineTaylor432.olean",
+      "sha256": "234c090286bd0aa657db8021c44e48d00e015ab4bdd8b0abeb40704fec5e987a"
+    },
+    "ActualOldNativeLiteralT0NoiseDQConstants432": {
+      "object": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeLiteralT0NoiseDQConstants432.olean",
+      "sha256": "8377cff47dcb8deb46c6231679e21ee5d56858df44a942a6185208173896777c"
+    },
+    "ActualOldNativeLiteralT0OwnerWeakRouteBounds432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-literal-t0-weak-mismatch-priority10-extras/20270102-031604/ActualOldNativeLiteralT0OwnerWeakRouteBounds432.olean",
+      "sha256": "db37f311b238b7ec9b60f32d8037258d3e56228ffadcf98eda724999d4edb3a0"
+    },
+    "ActualOldNativeOwnerAnnularNoiseCopiedWeakSites432": {
+      "object": "root-owner-noise-copied-weak-sites/ActualOldNativeOwnerAnnularNoiseCopiedWeakSites432.olean",
+      "sha256": "a1215d6fa042a711ee824ef9db500b2a7f4f76e178e50cdaf49bc04617c99f20"
+    },
+    "ActualOldNativeOwnerLocalHeldPlateauArc432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-051313/ActualOldNativeOwnerLocalHeldPlateauArc432.olean",
+      "sha256": "ea5307b50d9fc6afd54c6779165c766d3926d14a5af15ded34d85e829bf4aaec"
+    },
+    "OriginalActualAnnularAffineReserve851": {
+      "object": "root-seed-owner-coherent-value-closure/OriginalActualAnnularAffineReserve851.olean",
+      "sha256": "b837af8628eee8738309f3369d2069881798314b991daf570d2194e565c6672a"
+    },
+    "ActualOldNativeOwnerLocalHeldCoordinate432": {
+      "object": "root-seed-owner-local-coordinate-v3/ActualOldNativeOwnerLocalHeldCoordinate432.olean",
+      "sha256": "776d518515fbdff8686fb81c98202bdf3fbc29c051a242aa22f2dcdba05bbd01"
+    },
+    "ActualOldNativeHeldFrozenPlateauLocalArc432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-051313/ActualOldNativeHeldFrozenPlateauLocalArc432.olean",
+      "sha256": "214247b701fac7b201fc0f8466538fea0ecf5f0e0f2a4b42bf47c95c5e9c90c0"
+    },
+    "ActualOldNativeHeldFrozenPlateauRead432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-plateau-canonical-reentry-deps/ActualOldNativeHeldFrozenPlateauRead432.olean",
+      "sha256": "3891086b1f758a3290ec2a392e717084b2a9704d9c8c882bc0a1a99d7221e654"
+    },
+    "ActualOldNativeCanonicalHeldLocalRelativeCopy432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-plateau-canonical-reentry-deps/ActualOldNativeCanonicalHeldLocalRelativeCopy432.olean",
+      "sha256": "f3506d526cd839f167f99832b41839f97f7a603f040dec2a285eb1c66d7dd0cc"
+    },
+    "ActualOldNativeFrozenPlateauComponentPrice432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-plateau-canonical-reentry-deps/ActualOldNativeFrozenPlateauComponentPrice432.olean",
+      "sha256": "770b3ee84752b25cba5d440a3452b449a6134bd62f4c1102d0fa73e864820bda"
+    },
+    "ActualOldNativeFrozenCompactLogReentry432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-plateau-canonical-reentry-deps/ActualOldNativeFrozenCompactLogReentry432.olean",
+      "sha256": "43800cab5c3a6228635980f5710deeb4a1026397075907b24c9b1dd8e3a5acdc"
+    },
+    "ActualOldNativeCanonicalHeldTreeAllReadsOne432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-plateau-canonical-reentry-deps/ActualOldNativeCanonicalHeldTreeAllReadsOne432.olean",
+      "sha256": "1eec60190c237a0a0b3f3d3be88095ca84b7e3dd0e1f9bb6b9eaa1ad47f95b15"
+    },
+    "ActualOldNativeLocalReadRestrictionCore432": {
+      "object": "root-annular-primary-priority10/ActualOldNativeLocalReadRestrictionCore432.olean",
+      "sha256": "7615a9870f4c8f191e2534d4cffa9330c0fda85b73bbae4d645f8fc004330788"
+    },
+    "ActualOldNativeFrozenPlateauPhysicalExp432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-plateau-canonical-reentry-deps/ActualOldNativeFrozenPlateauPhysicalExp432.olean",
+      "sha256": "fd445d526338639e556e148351b958ea210e8af1228bd8c5ca4e56ee31230bf9"
+    },
+    "ActualOldNativeH200NearSeedInnerWide432": {
+      "object": "root-seed-owner-h200-inner-wide/ActualOldNativeH200NearSeedInnerWide432.olean",
+      "sha256": "17a8673040b4987c41063f00c9357099162074e6b47ec278e6ee2aba016d83ad"
+    },
+    "ActualOldDirectDQColorGaugeFromPhysical432": {
+      "object": "root-owner-hbe-coherent-dq-reentry/ActualOldDirectDQColorGaugeFromPhysical432.olean",
+      "sha256": "3ab20e636f02ddfc8f81d521a2647c7b873eda21af549e5200af7fa1dc739709"
+    },
+    "ActualOldNativeSameBorelSelectedDQGauge432": {
+      "object": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeSameBorelSelectedDQGauge432.olean",
+      "sha256": "405ebc39ecdd05fff0d18f19e151b52cdb7941f6a130e86186f29a3b36937fad"
+    },
+    "ActualOldNativeAnnularNoiseActualGaugeFold432": {
+      "object": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeAnnularNoiseActualGaugeFold432.olean",
+      "sha256": "1cd607bd93595f7c02af452987d59d5f6cdbbc10472167cd66d50ce3c63dc7ae"
+    },
+    "ActualOldNativeAnnularDQFlatSupport432": {
+      "object": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeAnnularDQFlatSupport432.olean",
+      "sha256": "de9fe2ea95cdd4600c6e18adca7360051c502aff8ec1397afea6795565e8b9b8"
+    },
+    "ActualOldNativeAnnularNoiseDirectionRestriction432": {
+      "object": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeAnnularNoiseDirectionRestriction432.olean",
+      "sha256": "fa3388eb59afde47aa16678a9631a654de547b57e409e5576c95c0de1072df57"
+    },
+    "ActualOldNativeAnnularRawSineDQTaylor432": {
+      "object": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeAnnularRawSineDQTaylor432.olean",
+      "sha256": "ebf2067d6229495a059d0481ac263a508968481c718045141a766ed238397cbe"
+    },
+    "ActualOldFiniteConnectorDQPhysical432": {
+      "object": "root-owner-hbe-coherent-dq-reentry/ActualOldFiniteConnectorDQPhysical432.olean",
+      "sha256": "6006b8d4bb5157206b44d23d7ed400458ef483cebf4ac5546b829ff539403158"
+    },
+    "ActualOldFiniteConnectorDQFlatRead432": {
+      "object": "root-owner-hbe-coherent-dq-reentry/ActualOldFiniteConnectorDQFlatRead432.olean",
+      "sha256": "80528efdf681a88114baa2c2bd9963913fe1c9db073ddb288d9dd4861fb33609"
+    },
+    "ActualOldNativeAnnularFiniteDQPhysicalLinear432": {
+      "object": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeAnnularFiniteDQPhysicalLinear432.olean",
+      "sha256": "c1c95ed83a8a266551a5bf8bfdd98aba45d2c84a8d60594b9a6dae52768ee4e8"
+    },
+    "ActualOldNativeAnnularDQPhysicalRotatedColumnLinear432": {
+      "object": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeAnnularDQPhysicalRotatedColumnLinear432.olean",
+      "sha256": "c32feff59bf64056c9abe4af514645f0f177fe19352b9f502782905ca9b0c05a"
+    },
+    "ActualOldSameBorelSelectedDQTransformedMeanNonzero432": {
+      "object": "root-owner-hbe-coherent-dq-reentry/ActualOldSameBorelSelectedDQTransformedMeanNonzero432.olean",
+      "sha256": "edd278ec31be5f0feadd27bff4b9bd0f6ee9f24760d6976a46a1a9f0b6b0ab99"
+    },
+    "ActualOldSameBorelWeakLogCap432": {
+      "object": "root-owner-hbe-coherent-dq-reentry/ActualOldSameBorelWeakLogCap432.olean",
+      "sha256": "6e4ec46955743efe0ca6e042a52358bdb7adff5f097919917ee818760570ae64"
+    },
+    "ActualOldNativeAnnularSameBorelSelectedDQLinear432": {
+      "object": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeAnnularSameBorelSelectedDQLinear432.olean",
+      "sha256": "720861c21625462e206b5974d900b0ec5fc7be9d1273dcf98a2a628b4ba6457d"
+    },
+    "ActualOldNativeAnnularSameBorelDQAllColors432": {
+      "object": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeAnnularSameBorelDQAllColors432.olean",
+      "sha256": "4fb045a4752ec95f0938ecef5e5b50060ee594cf12eaf064746f599bcec11791"
+    },
+    "ActualOldNativeSignedInputInsertionCore432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040000/ActualOldNativeSignedInputInsertionCore432.olean",
+      "sha256": "04e8f32f07764ae5c287a584b17ea9f9bdf5d845746a6453e500fdc521cae19b"
+    },
+    "ActualOldNativeSignedFrameInputNormCore432": {
+      "object": "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040000/ActualOldNativeSignedFrameInputNormCore432.olean",
+      "sha256": "c336abaa61c2f0b41a171de5bb4fb5a68e56164c8c8e066526ae1be336aecb96"
+    },
+    "ActualOldNativeLiteralT0FineStageAdmissions432": {
+      "object": "root-owner-fine-stage-admissions/ActualOldNativeLiteralT0FineStageAdmissions432.olean",
+      "sha256": "e0c18f2fd7f08bbdb40abad01598abf471432a0c00a0b659da64584a8905c6ce"
+    },
+    "ActualOldNativeLiteralT0NoiseStageAdmissions432": {
+      "object": "root-owner-noise-stage-admissions-v2/ActualOldNativeLiteralT0NoiseStageAdmissions432.olean",
+      "sha256": "42baee9b46f64a86f76b7190c722666d7d523ded4950d73f7b0592d638feafcf"
+    },
+    "ActualOldNativeLiteralT0StageSupportBudget432": {
+      "object": "root-owner-stage-support-budget/ActualOldNativeLiteralT0StageSupportBudget432.olean",
+      "sha256": "c450d24f47bc4dd136259aea4373ebace373ca4d0b567a86ec6f804962b8ac6d"
+    },
+    "ActualOldNativeAnnularTaylorLimits432": {
+      "object": "root-seed-owner-annular-taylor-limits-v3/ActualOldNativeAnnularTaylorLimits432.olean",
+      "sha256": "3e3d19d0baec9ded78f6d0dff30f1d5c5ff5977fb687f54db8a63627727fa3b2"
+    }
+  },
+  "missing": [],
+  "paths": [
+    "root-seed-owner-annular-taylor-limits-v3",
+    "root-owner-local-ell-canonical-v2",
+    "root-owner-stage-support-budget",
+    "root-owner-noise-stage-admissions-v2",
+    "root-owner-fine-stage-admissions",
+    "root-owner-hbe-coherent-dq-reentry",
+    "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-051313",
+    "author-presum-lane/mixed-jets-native/owner-plateau-canonical-reentry-deps",
+    "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-050402",
+    "root-owner-canonical-noise-v7",
+    "root-owner-noise-copied-weak-sites",
+    "root-hbe-final-first7-v7",
+    "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-045902",
+    "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-045510",
+    "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-044518",
+    "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-043403",
+    "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-042844",
+    "root-actual-affine-definitions-v5",
+    "root-actual-affine-definitions",
+    "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040555",
+    "author-presum-lane/mixed-jets-native/owner-secondary-noise-independent-runs/20270102-040746",
+    "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040341",
+    "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040156",
+    "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040000",
+    "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-035830",
+    "root-annular-primary-priority10",
+    "author-presum-lane/mixed-jets-native/owner-annular-size-priority10-runs/20270102-034623",
+    "author-presum-lane/mixed-jets-native/owner-annular-size-priority10-runs/20270102-033600",
+    "author-presum-lane/canonical-physical-native-runs/Jan01-1859-physical-priority10/objects",
+    "root-seed-owner-actual-affected-joint-v6",
+    "root-seed-owner-signed-fine-closures-v5",
+    "root-seed-owner-actual-flag-cover-v3",
+    "root-seed-owner-box-stage-card",
+    "root-seed-owner-no-large-box-v4",
+    "root-seed-owner-scheduled-pre",
+    "root-seed-owner-original-pre-scalar",
+    "root-seed-owner-actual-delayed-v5",
+    "root-seed-owner-inner-coarse-count",
+    "root-seed-owner-inner-chosen-aggregate-v5",
+    "root-seed-owner-inner-chosen-fine",
+    "root-seed-owner-inner-chosen-noise",
+    "root-seed-owner-chosen-image-deceq",
+    "root-seed-owner-chosen-flag-same-sites-v8",
+    "root-seed-owner-generic-chosen-witness",
+    "root-seed-owner-flag-incidence-generic-v3",
+    "root-seed-owner-flag-caps-v3",
+    "root-seed-owner-count-budget",
+    "root-seed-owner-affected-count-v3",
+    "root-seed-owner-signed-affected-input-v5",
+    "root-seed-owner-local-box-provider-v3",
+    "root-seed-owner-local-box-v4",
+    "root-seed-owner-registered-geometry",
+    "root-seed-owner-local-elig-v6",
+    "root-seed-owner-local-likelihood",
+    "root-seed-owner-generic-local-elig-sites",
+    "root-seed-owner-generic-local-elig-v2",
+    "root-seed-owner-local-profile",
+    "root-seed-owner-signed-box-chord-v2",
+    "root-seed-owner-coarse-disjunctive-v3",
+    "root-seed-owner-coarse-box-closure-v2",
+    "root-seed-owner-direct-box-own",
+    "root-seed-owner-scheduled-affected-caps-v2",
+    "root-seed-owner-affected-joint-v4",
+    "root-seed-owner-signed-box-mass-v3",
+    "root-seed-owner-signed-mixed-rows-v3",
+    "root-seed-owner-output-bad",
+    "root-seed-owner-coherent-value-closure",
+    "root-seed-owner-noise-chord",
+    "root-seed-owner-h200-inner",
+    "root-seed-owner-box-distance-v4",
+    "root-seed-owner-inner-strong-noise",
+    "root-seed-owner-hflag",
+    "root-seed-owner-signed-box-split",
+    "root-seed-owner-inner-strong-fine",
+    "root-seed-owner-signed-incidence-v2",
+    "root-seed-owner-signed-incidence",
+    "mathlib/.lake/build/lib/lean",
+    "toolchain/lib/lean",
+    "mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "mathlib/.lake/packages/Qq/.lake/build/lib/lean",
+    "mathlib/.lake/packages/aesop/.lake/build/lib/lean",
+    "mathlib/.lake/packages/batteries/.lake/build/lib/lean",
+    "mathlib/.lake/packages/importGraph/.lake/build/lib/lean",
+    "mathlib/.lake/packages/plausible/.lake/build/lib/lean",
+    "mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean",
+    "root-seed-owner-eq106-local-reads",
+    "root-seed-owner-eq106-coarse-reads",
+    "root-seed-owner-h200-strong-fine-v6-wide",
+    "root-seed-owner-h200-noise-wide",
+    "root-seed-owner-selected-current-v2",
+    "author-presum-lane/mixed-jets-native/owner-literal-t0-weak-mismatch-priority10-runs/20270102-030929",
+    "author-presum-lane/mixed-jets-native/owner-literal-t0-weak-mismatch-priority10-extras/20270102-031604",
+    "root-hbe-final-first7-v4",
+    "root-hbe-final-first7-v3",
+    "root-hbe-final-first7-v2",
+    "root-hbe-final-first7",
+    "root-hbe-actual-sine-geometry-v11",
+    "root-hbe-actual-sine-geometry-v10",
+    "root-hbe-actual-sine-geometry-v9",
+    "root-hbe-actual-sine-geometry-v6",
+    "root-hbe-actual-sine-geometry-v5",
+    "root-hbe-actual-sine-geometry-v3",
+    "root-hbe-actual-sine-geometry-v2",
+    "root-hbe-actual-sine-geometry",
+    "root-annular-dq-physical-v3",
+    "root-annular-dq-physical-v2",
+    "root-annular-dq-bank-v3",
+    "root-annular-dq-bank-v2",
+    "root-annular-normalized-dq-v2",
+    "root-annular-normalized-dq",
+    "root-annular-quantitative-dq-v2",
+    "root-annular-quantitative-dq",
+    "root-seed-owner-h200-inner-wide",
+    "root-seed-owner-local-coordinate-v3",
+    "root-seed-owner-delayed-actual-stage",
+    "root-seed-owner-delayed-scale-v6",
+    "root-seed-owner-delayed-scale-v4",
+    "root-seed-owner-delayed-scale-v5",
+    "root-seed-owner-delayed-scale-v3",
+    "root-seed-owner-actual-original-threshold",
+    "root-seed-owner-actual-original-threshold-v2",
+    "root-seed-owner-plateau-arc-final-v3"
+  ],
+  "reusedReceipts": {
+    "ActualOldNativeAnnularRawGoodReadCard432": {
+      "path": "root-hbe-final-first7/ActualOldNativeAnnularRawGoodReadCard432.receipt.json",
+      "sha256": "8c19a576df21af05cbb006303c5e62162532338d678434d0f0e4dd90ee08249c"
+    },
+    "ActualOldNativeAnnularRawSineDQTaylor432": {
+      "path": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeAnnularRawSineDQTaylor432.receipt.json",
+      "sha256": "768ff56072011bb1ed75807a2cea87a5828e48e1971d54a294cf21fd2c2926b3"
+    },
+    "ActualOldNativeAnnularRawSineDQTaylorFromActualDQ432": {
+      "path": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeAnnularRawSineDQTaylorFromActualDQ432.receipt.json",
+      "sha256": "8c38be1687bf345e604afe63b7dc4ecbc1b6f9e30f6db9e63ec58ddfd42e024e"
+    },
+    "ActualOldNativeAnnularRawSineGaugeRead432": {
+      "path": "root-hbe-final-first7-v4/ActualOldNativeAnnularRawSineGaugeRead432.receipt.json",
+      "sha256": "794d7ec241f6d2139be33710211c467bdd0499c076c39c668a4d3a3e903419b9"
+    },
+    "ActualOldNativeAnnularRegisteredEllRelativeVariation432": {
+      "path": "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-044518/ActualOldNativeAnnularRegisteredEllRelativeVariation432.receipt.json",
+      "sha256": "d391a87c4e4846e58390312a08a8af48f8c83346d750bcdc21d7f503062b0a6d"
+    },
+    "ActualOldNativeAnnularRelativeContourVariation432": {
+      "path": "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-043403/ActualOldNativeAnnularRelativeContourVariation432.receipt.json",
+      "sha256": "f4ccf92ae131ebda73338385cbd515a1d00674808e3a50ef914f17f8e36a27ca"
+    },
+    "ActualOldNativeAnnularRowParentBallSupport432": {
+      "path": "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-045902/ActualOldNativeAnnularRowParentBallSupport432.receipt.json",
+      "sha256": "e89eb40adda32feb5295581e2f1e5d7a97a9854c11a75bc74afb3de117b145be"
+    },
+    "ActualOldNativeAnnularSameBorelDQAllColors432": {
+      "path": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeAnnularSameBorelDQAllColors432.receipt.json",
+      "sha256": "e727f7c59ae4a6407656ce6983b672ef6255051626b1bc3b7bc8815fcdc5e894"
+    },
+    "ActualOldNativeAnnularThreeColorRadius432": {
+      "path": "root-hbe-final-first7-v2/ActualOldNativeAnnularThreeColorRadius432.receipt.json",
+      "sha256": "2c1429dafffa811858f03360bace1f0cbc74e1c5366ed52d375071bb37c8a0c0"
+    },
+    "ActualOldNativeCanonicalHeldAffineLocalDirection432": {
+      "path": "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-043403/ActualOldNativeCanonicalHeldAffineLocalDirection432.receipt.json",
+      "sha256": "e077f7b37fc4b3a0846d69ad86f11dbfe2dea88ad4d666b2ac32c6d0dabe1fcc"
+    },
+    "ActualOldNativeCanonicalHeldAnnularRemainder432": {
+      "path": "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-045510/ActualOldNativeCanonicalHeldAnnularRemainder432.receipt.json",
+      "sha256": "9e0aee2cf44a2498ce300ed9e69d9f3d9fe52351b798acecdc002b4b2034b665"
+    },
+    "ActualOldNativeCanonicalHeldFineNoiseLocalAffine432": {
+      "path": "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-044518/ActualOldNativeCanonicalHeldFineNoiseLocalAffine432.receipt.json",
+      "sha256": "b7ee9d7b1d38fa115768ff6b13154e7dc89779c68d4c28d2343cd77ad90b3b02"
+    },
+    "ActualOldNativeCanonicalHeldFineSecondaryLocalAffine432": {
+      "path": "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-044518/ActualOldNativeCanonicalHeldFineSecondaryLocalAffine432.receipt.json",
+      "sha256": "98f1f4193871bd1b5b12c97c5bc1209a50d4cf6ed4b0a47dd080975dc4b77f7b"
+    },
+    "ActualOldNativeCanonicalHeldNoiseSineTaylor432": {
+      "path": "root-owner-canonical-noise-v7/ActualOldNativeCanonicalHeldNoiseSineTaylor432.receipt.json",
+      "sha256": "38edb0169917dd725377778020fa0ff273d12f7eaee3bb1da171c6d65b3395db"
+    },
+    "ActualOldNativeLiteralT0NoiseDQConstants432": {
+      "path": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeLiteralT0NoiseDQConstants432.receipt.json",
+      "sha256": "d59fa182f221748de6c5a87b3c56ebbd046ac66911493563fe54bf41b8a03511"
+    },
+    "ActualOldNativeOwnerAnnularNoiseCopiedWeakSites432": {
+      "path": "root-owner-noise-copied-weak-sites/ActualOldNativeOwnerAnnularNoiseCopiedWeakSites432.receipt.json",
+      "sha256": "d0bb273f97bce87ea46a1d6a3760ddb422e48a735804000ec8ad27e382f5b654"
+    },
+    "ActualOldNativeRegisteredAnnularSignedNoisePrice432": {
+      "path": "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-045510/ActualOldNativeRegisteredAnnularSignedNoisePrice432.receipt.json",
+      "sha256": "6cac7c00a6648fde673f0a4d266ad012e5d58fa75540b64b125d8546596fb844"
+    },
+    "ActualOldNativeOwnerLocalHeldCoordinate432": {
+      "path": "root-seed-owner-local-coordinate-v3/ActualOldNativeOwnerLocalHeldCoordinate432.receipt.json",
+      "sha256": "d8c61ddec4fd88892221e2e4c6b9e96a02288fa9826005af7fbd025deeb450ac"
+    },
+    "ActualOldNativeHeldFrozenPlateauLocalArc432": {
+      "path": "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-051313/ActualOldNativeHeldFrozenPlateauLocalArc432.receipt.json",
+      "sha256": "57c4a61760ee90ce644b902ff18f6f7fcfd06f4a97b84452f4c1d632aa953cef"
+    },
+    "ActualOldNativeHeldFrozenPlateauRead432": {
+      "path": "root-seed-owner-plateau-arc-coherent/ActualOldNativeHeldFrozenPlateauRead432.receipt.json",
+      "sha256": "4536596a269ca93ea3205fa97886525902bd8dbaf50fa8341fc541bb39ee88e7"
+    },
+    "ActualOldNativeCanonicalHeldLocalRelativeCopy432": {
+      "path": "root-seed-owner-plateau-arc-coherent/ActualOldNativeCanonicalHeldLocalRelativeCopy432.receipt.json",
+      "sha256": "7e1bf5ff549a7872b083914b5920327b1c6d9f4b1e0838001dfd013e62c78831"
+    },
+    "ActualOldNativeFrozenPlateauComponentPrice432": {
+      "path": "root-seed-owner-plateau-arc-coherent/ActualOldNativeFrozenPlateauComponentPrice432.receipt.json",
+      "sha256": "91647f1310db3fc7716f21c9cd80b29e3d15adc8215717fee711d46d839d3337"
+    },
+    "ActualOldNativeFrozenCompactLogReentry432": {
+      "path": "root-seed-owner-plateau-arc-coherent/ActualOldNativeFrozenCompactLogReentry432.receipt.json",
+      "sha256": "7ac73e54fc7531444fab62306f6bf4183a28c4c1a4831b79b2915023049bdd5c"
+    },
+    "ActualOldNativeCanonicalHeldTreeAllReadsOne432": {
+      "path": "root-seed-owner-plateau-arc-coherent/ActualOldNativeCanonicalHeldTreeAllReadsOne432.receipt.json",
+      "sha256": "cd815f51967936979f6edb7752a1bb1035df520917c3004bcde9da9902bc1886"
+    },
+    "ActualOldNativeLocalReadRestrictionCore432": {
+      "path": "root-annular-primary-priority10/ActualOldNativeLocalReadRestrictionCore432.receipt.json",
+      "sha256": "4216a8adfe7fd455af589cbb5939ed76a67b6df64a627de721f5f83b28a9d246"
+    },
+    "ActualOldNativeFrozenPlateauPhysicalExp432": {
+      "path": "root-seed-owner-plateau-arc-coherent/ActualOldNativeFrozenPlateauPhysicalExp432.receipt.json",
+      "sha256": "39a72f8fec235f22bd9977cc09716698a2762dcd6e8bd2c86a278a2321df3297"
+    },
+    "ActualOldNativeH200NearSeedInnerWide432": {
+      "path": "root-seed-owner-h200-inner-wide/ActualOldNativeH200NearSeedInnerWide432.receipt.json",
+      "sha256": "62b2ce4df7fca2802205a04ede92d45df0419e7dfa83a497b4e96362f6a59ac0"
+    },
+    "ActualOldNativeOwnerLocalHeldPlateauArc432": {
+      "path": "author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-051313/ActualOldNativeOwnerLocalHeldPlateauArc432.receipt.json",
+      "sha256": "944bad4c825b8fba17dba128c47ebefea2ba70179073a060742faee0406b8919"
+    },
+    "ActualOldDirectDQColorGaugeFromPhysical432": {
+      "path": "root-owner-hbe-coherent-dq-reentry/ActualOldDirectDQColorGaugeFromPhysical432.receipt.json",
+      "sha256": "8134d505de50b09689cf06703c3245681dddd79d6826600ebe26d5d188f1813e"
+    },
+    "ActualOldNativeSameBorelSelectedDQGauge432": {
+      "path": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeSameBorelSelectedDQGauge432.receipt.json",
+      "sha256": "5d58760797334d7e2774e2c120f10535ae2c00d4c22bbab7b03749b8089fbb7f"
+    },
+    "ActualOldNativeAnnularNoiseActualGaugeFold432": {
+      "path": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeAnnularNoiseActualGaugeFold432.receipt.json",
+      "sha256": "6e4a963167a63c4752359ecb5c437a3f22844e4372afa0d14808841f3c377a35"
+    },
+    "ActualOldNativeAnnularDQFlatSupport432": {
+      "path": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeAnnularDQFlatSupport432.receipt.json",
+      "sha256": "c0e014b1215e7fb9f1bbc1b2d2f97c4d6f8590f5193b65e924b28d5cd63e3ae0"
+    },
+    "ActualOldNativeAnnularNoiseDirectionRestriction432": {
+      "path": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeAnnularNoiseDirectionRestriction432.receipt.json",
+      "sha256": "7862e729a6b2e6550c9e37da02876e420770cda71f6a02227a5fd4b89fec3421"
+    },
+    "ActualOldFiniteConnectorDQPhysical432": {
+      "path": "root-owner-hbe-coherent-dq-reentry/ActualOldFiniteConnectorDQPhysical432.receipt.json",
+      "sha256": "fa93ab3aae5e8f488d488ebaa51eb50e92e74db5697b702c557800e204c9ca1c"
+    },
+    "ActualOldFiniteConnectorDQFlatRead432": {
+      "path": "root-owner-hbe-coherent-dq-reentry/ActualOldFiniteConnectorDQFlatRead432.receipt.json",
+      "sha256": "d13595eac18f03c551eb7e6989378887f7db4ee465580c5b6d83f448f14f2ba3"
+    },
+    "ActualOldNativeAnnularFiniteDQPhysicalLinear432": {
+      "path": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeAnnularFiniteDQPhysicalLinear432.receipt.json",
+      "sha256": "78d762411cf12f987ae2adbb8f591447fe0a9bcda3e3763a2a4d16c35d4342fa"
+    },
+    "ActualOldNativeAnnularDQPhysicalRotatedColumnLinear432": {
+      "path": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeAnnularDQPhysicalRotatedColumnLinear432.receipt.json",
+      "sha256": "00dc6c170e3961d9331f05af4e8beff075196f5f39766e04a6a72765327f64f5"
+    },
+    "ActualOldSameBorelSelectedDQTransformedMeanNonzero432": {
+      "path": "root-owner-hbe-coherent-dq-reentry/ActualOldSameBorelSelectedDQTransformedMeanNonzero432.receipt.json",
+      "sha256": "6090a27fe4f91d35fc7391e65eb216ca26980150d88504d6f1336732aa20ed06"
+    },
+    "ActualOldSameBorelWeakLogCap432": {
+      "path": "root-owner-hbe-coherent-dq-reentry/ActualOldSameBorelWeakLogCap432.receipt.json",
+      "sha256": "8b53ae935093720fab7dd8122ae16546a2bf800beec2dad5dea07d4a63c1d251"
+    },
+    "ActualOldNativeAnnularSameBorelSelectedDQLinear432": {
+      "path": "root-owner-hbe-coherent-dq-reentry/ActualOldNativeAnnularSameBorelSelectedDQLinear432.receipt.json",
+      "sha256": "2c7ea8d48c91fc11d899ab47641a8fa44078f14435ab821022166e18a8be6ea7"
+    },
+    "ActualOldNativeSignedInputInsertionCore432": {
+      "path": "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040000/ActualOldNativeSignedInputInsertionCore432.receipt.json",
+      "sha256": "30518151cd263bcebe0f31d0f3b200821b2c28c361a81208e4e27ae51e50a093"
+    },
+    "ActualOldNativeSignedFrameInputNormCore432": {
+      "path": "author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040000/ActualOldNativeSignedFrameInputNormCore432.receipt.json",
+      "sha256": "073d5b27f250a3d84ccaa93649e3bc95d5df1c245ab76718b54864bc55f3a082"
+    },
+    "ActualOldNativeLiteralT0FineStageAdmissions432": {
+      "path": "root-owner-fine-stage-admissions/ActualOldNativeLiteralT0FineStageAdmissions432.receipt.json",
+      "sha256": "b9933be28046f28d3ad405f8df18ba9a499c09ebf18ab89c00a4b20a3a91f17a"
+    },
+    "ActualOldNativeLiteralT0NoiseStageAdmissions432": {
+      "path": "root-owner-noise-stage-admissions-v2/ActualOldNativeLiteralT0NoiseStageAdmissions432.receipt.json",
+      "sha256": "40059473b74d1ee3ab246164493a94f7f8be2adc2a5ca0be064006b443fecd2e"
+    },
+    "ActualOldNativeLiteralT0StageSupportBudget432": {
+      "path": "root-owner-stage-support-budget/ActualOldNativeLiteralT0StageSupportBudget432.receipt.json",
+      "sha256": "755c0f5cd03870ac28b72f930110bd9067ccb42b9a36df670d2531a9aedc7058"
+    },
+    "ActualOldNativeAnnularTaylorLimits432": {
+      "path": "root-seed-owner-annular-taylor-limits-v3/ActualOldNativeAnnularTaylorLimits432.receipt.json",
+      "sha256": "219f4686e21a3fcbbb28447536309f57e46cd0958be9a67e71296dda2ced9ef5"
+    }
+  },
+  "sourceModules": [
+    {
+      "module": "ActualOldNativeLiteralT0JointStageAdmission432",
+      "source": "root-owner-before-period-admissions-v2/ActualOldNativeLiteralT0JointStageAdmission432.lean",
+      "sourceRoot": "rest",
+      "sha256": "04afd2bf722993017ba1c772335f2c320a5bf28fc7776f66a83f78a1d6b3febd",
+      "imports": [
+        "ActualOldNativeLiteralT0FineStageAdmissions432",
+        "ActualOldNativeLiteralT0StageSupportBudget432"
+      ]
+    }
+  ]
+}

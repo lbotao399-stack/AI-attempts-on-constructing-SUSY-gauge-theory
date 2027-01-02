@@ -1,0 +1,25 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAnnularNoiseSineActualScale432": "60e22f8ad98824ab5969651fc4182cf89a590c003537edc12fc9080c437db73a",
+    "ActualOldNativeAnnularRawGoodReadCard432": "f7a7bd579e7f82b1da973b3e0dcbabd679f0fe741fb53291bd648051af8714e3",
+    "ActualOldNativeAnnularRawMaskFromRoster432": "c9d20c681b994bc060b8c715dca265751fa18281f440be4054268e3e896f2e71",
+    "ActualOldNativeAnnularRawSineDQTaylorFromActualDQ432": "f0a82de5688ae362bfb79b2e6c5a030027fe9292e5c4a71f81272b0d896b66e8",
+    "ActualOldNativeAnnularRowParentBallSupport432": "3d4a1d8b748f44bc635b29930f1a48fdd848d092fbf5bd5d4ae1212e44ec1bd1",
+    "ActualOldNativeAnnularT0SignedEndpointQ432": "b634270056beeaf218379d97ed43d5bcb9833a5589ecdd0d1e06a80e1a861793",
+    "ActualOldNativeCanonicalHeldNoiseSineTaylor432": "234c090286bd0aa657db8021c44e48d00e015ab4bdd8b0abeb40704fec5e987a",
+    "ActualOldNativeLiteralT0NoiseDQConstants432": "8377cff47dcb8deb46c6231679e21ee5d56858df44a942a6185208173896777c",
+    "ActualOldNativeLiteralT0OwnerWeakRouteBounds432": "db37f311b238b7ec9b60f32d8037258d3e56228ffadcf98eda724999d4edb3a0",
+    "ActualOldNativeOwnerAnnularNoiseCopiedWeakSites432": "a1215d6fa042a711ee824ef9db500b2a7f4f76e178e50cdaf49bc04617c99f20",
+    "ActualOldNativeOwnerLocalHeldPlateauArc432": "ea5307b50d9fc6afd54c6779165c766d3926d14a5af15ded34d85e829bf4aaec",
+    "ActualOldNativeSignedFrameInputNormCore432": "c336abaa61c2f0b41a171de5bb4fb5a68e56164c8c8e066526ae1be336aecb96",
+    "OriginalActualAnnularAffineReserve851": "b837af8628eee8738309f3369d2069881798314b991daf570d2194e565c6672a"
+  },
+  "exit": 0,
+  "logSHA256": "f2fb547980351f37b3d68b77f470692c21ad4642eaef289b32e050ddad702297",
+  "module": "ActualOldNativeOwnerLiteralT0AnnularNoiseTaylor432",
+  "objectSHA256": "fd4586551cbe7f644968732ac3d4753e3f5d360619a24824e3f1c4c7235e1e31",
+  "planSHA256": "d2fe5a129ea65514aa9c15dbb08b0c0e62c9179954edad213cd7776f934f4662",
+  "sourceSHA256": "66d578ddf9c963ff8a8acbd224252fadfcbcacc88ea1a7effbeb06a8a9ec3e6c",
+  "wallSeconds": 280.65928389799956
+}

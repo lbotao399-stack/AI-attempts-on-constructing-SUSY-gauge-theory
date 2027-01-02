@@ -1,0 +1,1 @@
+Actual original physical finite whole-word read roster: every constituent actual signed plaquette visit stays at most 4 from original odd node by actual native visits_dist; nodes in original band radius w+4 imply entire literal read roster in band w. No arbitrary support choice or fitted comparison. Strict native Lean 4.32 trust0 EXIT0 standard3.

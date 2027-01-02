@@ -1,0 +1,25 @@
+ActualOldOrdinaryOriginalGroupedProductMass432.lean:79:11: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalGroupedProductMass432.lean:80:11: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalGroupedProductMass432.lean:81:11: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalGroupedProductMass432.lean:89:11: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalGroupedProductMass432.lean:90:11: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalGroupedProductMass432.lean:91:11: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalGroupedProductMass432.lean:97:10: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalGroupedProductMass432.lean:101:10: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalGroupedProductMass432.lean:96:58: warning: This simp argument is unused:
+  Fintype.card_fin
+
+Hint: Omit it from the simp argument list.
+  simp only [̵t̵s̵u̵m̵_̵f̵i̵n̵t̵y̵p̵e̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵c̵o̵n̵s̵t̵,̵n̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵i̵n̵,̵E̵N̵N̵R̵e̵a̵l̵.̵t̵s̵u̵m̵_̵m̵u̵l̵_̵l̵e̵f̵t̵]̵[̲t̲s̲u̲m̲_̲f̲i̲n̲t̲y̲p̲e̲,̲ ̲F̲i̲n̲s̲e̲t̲.̲s̲u̲m̲_̲c̲o̲n̲s̲t̲,̲ ̲n̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲,̲ ̲E̲N̲N̲R̲e̲a̲l̲.̲t̲s̲u̲m̲_̲m̲u̲l̲_̲l̲e̲f̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryOriginalGroupedProductMass432.lean:100:58: warning: This simp argument is unused:
+  Fintype.card_fin
+
+Hint: Omit it from the simp argument list.
+  simp only [̵t̵s̵u̵m̵_̵f̵i̵n̵t̵y̵p̵e̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵c̵o̵n̵s̵t̵,̵n̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵i̵n̵,̵E̵N̵N̵R̵e̵a̵l̵.̵t̵s̵u̵m̵_̵m̵u̵l̵_̵l̵e̵f̵t̵]̵[̲t̲s̲u̲m̲_̲f̲i̲n̲t̲y̲p̲e̲,̲ ̲F̲i̲n̲s̲e̲t̲.̲s̲u̲m̲_̲c̲o̲n̲s̲t̲,̲ ̲n̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲,̲ ̲E̲N̲N̲R̲e̲a̲l̲.̲t̲s̲u̲m̲_̲m̲u̲l̲_̲l̲e̲f̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalGroupedProductCompleteMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
