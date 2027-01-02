@@ -1,0 +1,12 @@
+'Step17Source.Occupied.Marked.rawTopNativeSignedRootCellEquiv432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeSignedRootCellAnchor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativePhysicalCubicRootCellAnchor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativePhysicalQuarticRootCellAnchor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
