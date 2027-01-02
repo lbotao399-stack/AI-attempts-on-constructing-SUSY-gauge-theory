@@ -1,0 +1,13 @@
+{
+  "module": "ActualNativeLocalPhysicalRawProductField432",
+  "sourceSHA256": "de603bee084a61193436b7d48baf1d2e3f34fe6568a123331e36a012b6e398c6",
+  "logSHA256": "823048251bcf89fc4e7916af5d893d38f0fc166e9b45dce4546f1bcf872234f2",
+  "objectSHA256": "3d27f697775d607f20b0e04f8f5e395266c9ad61e45e75239559800f1e29e2fe",
+  "directImportObjects": {
+    "ActualNativeLocalPrimitivePhysicalFieldsOnly432": "3499bc696056c785ac665bd6b996caadb3f983119039658f8e6801deb32dc3c3",
+    "ActualOldNativeLocalResidualLabelExtension432": "895f59f1ab33112f837aaeeb78bb8a7e6b22955fb842cb76e5911d4fc2acfef1",
+    "ActualNativePhysicalCompressionProductJet432": "8836b6a63a7aa9da1851ecd337d99824d7a1fc39104d52dfa077bc447aad8099"
+  },
+  "exit": 0,
+  "wallSeconds": 13.871144995995564
+}

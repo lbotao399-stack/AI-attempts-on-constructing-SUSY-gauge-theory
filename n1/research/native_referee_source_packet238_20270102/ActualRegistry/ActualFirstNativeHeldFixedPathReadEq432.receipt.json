@@ -1,0 +1,12 @@
+{
+  "module": "ActualFirstNativeHeldFixedPathReadEq432",
+  "sourceSHA256": "1b51e0cca8f053e600b0c9856630785b32aa7cc9cf0a20fa00ed2a3d199f753e",
+  "logSHA256": "f504a2eb3ef5e675a9c4316c77d16cf14fc3156d5bb04246bd885eb8a1835db5",
+  "objectSHA256": "420ac778946bb9d2455c2c6696ed5d596f0ad80b297cd4c3a1fd57438ba8c2a3",
+  "directImportObjects": {
+    "ActualOldNativeFixedHeldRoleReadRegistry432": "ff800b4ddf6e7f784b3630f539f8246cf092c433e092b71eeae7a5844c714dc6",
+    "ActualFirstNativePhysicalSharpReadShape432": "6a70a50dd8f071dde33dd3ccbd706c456bad73d5804e782c36d2b2066ef92f22"
+  },
+  "exit": 0,
+  "wallSeconds": 5.782846556001459
+}
