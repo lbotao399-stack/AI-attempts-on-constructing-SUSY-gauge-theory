@@ -1,4 +1,5 @@
 import ActualIntrinsicCanonicalRegionScalarNativeJan02
+import ActualIntrinsicStaticNativeLeafInputJan02
 import ActualIntrinsicTracePhysicalChartJan02
 import ActualIntrinsicCompleteTraceIntegralJan02
 import ActualIntrinsicCanonicalRegionPriceReentryJan02
@@ -1906,6 +1907,243 @@ def actualIntrinsicCanonicalCompleteLocalOptionJan02:Option (CoeffExt (Out:=Sign
     j0 β χowner rho δ Wscale cchart χout CLout dOut nOpt stages potential Cj Cdecl CExt CHull χhard χrare
     Dnum SLnum nRows nRare v.t χint priorP Wnum0 nLabels nWords 0
     (fun z=>Wnum z) nAgree nOpen nPair odd CanonicalEvent hitQ guardMargin
+
+/-- Exact analytic receipt type of the final producer, factored
+out solely to feed the dependent static decoder. Its domain is
+the actual local event, not all hypothetical guard tuples. -/
+def actualIntrinsicCanonicalStationaryNeedJan02 : Type :=
+  ∀h:CanonicalEvent,∀G0:NGuard,
+    ActualIntrinsicRemoteEStationaryReceiptJan02 An (fun e:E=>nMult (.inl e)) nK (nGuard G0)
+      v.t cchart EcoordinateError
+
+section DirectStaticResolution
+-- The selected Kset is computed from the decoded leaf. The
+-- two physical stencil/lift receipts are quantified over
+-- that exact decoder's Kset, not supplied post hoc.
+variable (hCStencilAll:∀ Kset:Finset K,
+  ActualIntrinsicCurrentCStencilReceiptJan02 S V T0 v cut Qcopy bits (b:ℝ) KPacking Kset
+    axialDecode member decode δF δQ ratioKeep stages Cj)
+variable (hCLiftAll:∀ Kset:Finset K,
+  ActualIntrinsicCurrentCLiftReceiptJan02 S V T0 v cut Qcopy bits (b:ℝ) KPacking Kset
+    axialDecode member decode δF δQ ratioKeep stages Cj)
+
+-- Exact stage source, only required on the ACTUAL event of
+-- the deterministic decoder. None branches require no face
+-- theorem. This is a physical proof/data premise, not a
+-- coefficient, presence, or global-completion callback.
+def actualIntrinsicCanonicalStaticStationarityNeedJan02 : Type :=
+  ∀(rows:ActualRows)(H:Header rows)(A0:Assigned rows H)
+    (P:_)(decodedPayloads:List (KA×Payload))
+    (payloadReceipt:ActualIntrinsicCanonicalPayloadReceiptJan02 DG SC rows actualOwners rawOwn H decodedPayloads)
+    (selection:_)(picked:List Picked)(current:_)(regions:_),
+    actualIntrinsicCanonicalStationaryNeedJan02
+    (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy)
+    (bits:=bits) (b:=b) (priority:=priority) (d0:=d0) (χ:=χ)
+    (prior:=prior) (priorScalar:=priorScalar) (lo:=lo) (hi:=hi) (ω:=ω)
+    (commonKeep:=commonKeep) (keepG:=keepG) (keepLog:=keepLog) (keepRi:=keepRi) (keepJi:=keepJi)
+    (keepRo:=keepRo) (keepJo:=keepJo) (meshes:=meshes) (X3:=X3) (X4:=X4)
+    (SclKeep:=SclKeep) (regionLength:=regionLength) (regionPower:=regionPower) (regionAd:=regionAd) (regionBareDegree:=regionBareDegree)
+    (regionTailDegree:=regionTailDegree) (regionLabels:=regionLabels) (oldShape:=oldShape) (sample:=sample) (T0:=T0)
+    (seam:=seam) (y:=y) (β:=β) (HF:=HF) (HC:=HC)
+    (C0F:=C0F) (C0C:=C0C) (refF:=refF) (refC:=refC) (radF:=radF)
+    (radC:=radC) (RF:=RF) (RC:=RC) (KF:=KF) (KC:=KC)
+    (etaF:=etaF) (etaC:=etaC) (numF:=numF) (numC:=numC) (priorQSupport:=priorQSupport)
+    (priorEAnchor:=priorEAnchor) (KPacking:=KPacking) (CE:=CE) (ticketType:=ticketType) (axialDecode:=axialDecode)
+    (member:=member) (decode:=decode) (δF:=δF) (δQ:=δQ) (ratioKeep:=ratioKeep)
+    (stages:=stages) (Cj:=Cj) (hCStencil:=(hCStencilAll (actualIntrinsicDecodedKsetJan02 DG SC rows))) (hCLift:=(hCLiftAll (actualIntrinsicDecodedKsetJan02 DG SC rows))) (stageCut:=stageCut)
+    (Kall:=Kall) (Tall:=Tall) (staticRows:=staticRows) (labels:=labels) (rows:=rows)
+    (H:=H) (A0:=A0) (P:=P) (decodedPayloads:=decodedPayloads) (payloadReceipt:=payloadReceipt)
+    (selection:=selection) (postCut:=postCut) (postRect:=postRect) (CLout:=CLout) (dOut:=dOut)
+    (picked:=picked) (current:=current) (regions:=regions) (variableGaugePlan:=variableGaugePlan) (hOdd:=hOdd)
+    (hL:=hL) (gaugePlanReceipt:=gaugePlanReceipt) (x0:=x0) (ratio:=ratio) (level:=level)
+    (baseScalars:=baseScalars) (cchart:=cchart) (δQle:=δQle) (priorKAnchor:=priorKAnchor) (fixedPayloads:=fixedPayloads)
+    (Xout:=Xout) (Dout:=Dout) (completeReads:=completeReads) (rawFinal:=rawFinal) (heldCurrent:=heldCurrent)
+    (heldEmitted:=heldEmitted) (coloredFinal:=coloredFinal) (seedQueries:=seedQueries) (dchart:=dchart) (cfrozen:=cfrozen)
+    (χfrozen:=χfrozen) (hy:=hy) (auxFrames:=auxFrames) (EcoordinateError:=EcoordinateError)
+
+variable (stationaryAll:actualIntrinsicCanonicalStaticStationarityNeedJan02
+    (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy) (bits:=bits) (b:=b) (priority:=priority)
+    (d0:=d0) (χ:=χ) (prior:=prior) (priorScalar:=priorScalar) (lo:=lo) (hi:=hi) (ω:=ω)
+    (commonKeep:=commonKeep) (keepG:=keepG) (keepLog:=keepLog) (keepRi:=keepRi) (keepJi:=keepJi)
+    (keepRo:=keepRo) (keepJo:=keepJo) (meshes:=meshes) (X3:=X3) (X4:=X4) (SclKeep:=SclKeep)
+    (regionLength:=regionLength) (regionPower:=regionPower) (regionAd:=regionAd)
+    (regionBareDegree:=regionBareDegree) (regionTailDegree:=regionTailDegree) (regionLabels:=regionLabels)
+    (oldShape:=oldShape) (sample:=sample) (T0:=T0) (seam:=seam) (y:=y) (β:=β)
+    (HF:=HF) (HC:=HC) (C0F:=C0F) (C0C:=C0C) (refF:=refF) (refC:=refC) (radF:=radF) (radC:=radC)
+    (RF:=RF) (RC:=RC) (KF:=KF) (KC:=KC) (etaF:=etaF) (etaC:=etaC)
+    (numF:=numF) (numC:=numC) (priorQSupport:=priorQSupport) (priorEAnchor:=priorEAnchor) (KPacking:=KPacking) (CE:=CE)
+    (ticketType:=ticketType) (axialDecode:=axialDecode) (member:=member) (decode:=decode)
+    (δF:=δF) (δQ:=δQ) (ratioKeep:=ratioKeep) (stages:=stages) (Cj:=Cj)
+    (hCStencilAll:=hCStencilAll) (hCLiftAll:=hCLiftAll)
+    (stageCut:=stageCut) (Kall:=Kall) (Tall:=Tall) (staticRows:=staticRows) (labels:=labels)
+    (postCut:=postCut) (postRect:=postRect) (CLout:=CLout) (dOut:=dOut)
+    (variableGaugePlan:=variableGaugePlan) (hOdd:=hOdd) (hL:=hL) (gaugePlanReceipt:=gaugePlanReceipt)
+    (x0:=x0) (ratio:=ratio) (level:=level) (baseScalars:=baseScalars) (cchart:=cchart) (δQle:=δQle)
+    (priorKAnchor:=priorKAnchor) (fixedPayloads:=fixedPayloads) (Xout:=Xout) (Dout:=Dout)
+    (completeReads:=completeReads) (rawFinal:=rawFinal) (heldCurrent:=heldCurrent)
+    (heldEmitted:=heldEmitted) (coloredFinal:=coloredFinal) (seedQueries:=seedQueries)
+    (dchart:=dchart) (cfrozen:=cfrozen) (χfrozen:=χfrozen) (hy:=hy) (auxFrames:=auxFrames) (EcoordinateError:=EcoordinateError))
+
+/-- Direct deterministic static input resolution: the
+header, assignment, keyed payload, physical ranked region
+choice, whole-site geometry, original prior mask/guard
+selection, and original current selection are produced by
+their actual decoders. The first failed literal test gives
+None. The terminal numerical call is the original complete
+one-Gaussian Option, never a passed-in evaluator. This
+stage entry expects the metadata projections of ONE static
+native leaf in its original fixed shape; the one-leaf
+adapter supplies them jointly. Source candidate. -/
+def actualIntrinsicCanonicalCompleteStaticResolutionJan02 : Option (CoeffExt (Out:=SignedSlot NS)) := do
+  let ⟨rows,H,A0⟩ ← actualIntrinsicCanonicalHeaderAndAssignedJan02 S V v cut Qcopy bits
+    b priority d0 χ prior priorScalar lo hi ω commonKeep keepG keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep
+    stageCut Kall Tall staticRows labels
+  let decodedPayloads ← actualIntrinsicCanonicalPayloadsNativeDecodeJan02 S V v cut Qcopy bits b priority d0 χ
+    prior priorScalar lo hi ω keepG keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep stageCut Kall Tall fixedPayloads
+  let payloadReceipt ← actualIntrinsicCanonicalPayloadBuildJan02 DG SC rows actualOwners rawOwn H decodedPayloads
+  let ownKeys := actualIntrinsicDecodedOwnerKeysJan02 DG SC rows
+  let picked ← actualIntrinsicCanonicalRegionPickedJan02 S V v cut Qcopy bits b priority ownKeys prior d0 χ
+    regionLength regionPower regionAd regionBareDegree regionTailDegree regionLabels
+  let regions ← actualIntrinsicCanonicalOwnedRegionSingletonsJan02 S V v cut Qcopy bits b priority ownKeys prior d0 χ
+    regionLength regionPower regionAd regionBareDegree regionTailDegree regionLabels
+  let P ← actualIntrinsicCanonicalGeometryFromHeaderJan02
+    (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy)
+    (bits:=bits) (b:=b) (priority:=priority) (d0:=d0) (χ:=χ)
+    (prior:=prior) (priorScalar:=priorScalar) (lo:=lo) (hi:=hi) (ω:=ω)
+    (commonKeep:=commonKeep) (keepG:=keepG) (keepLog:=keepLog) (keepRi:=keepRi) (keepJi:=keepJi)
+    (keepRo:=keepRo) (keepJo:=keepJo) (meshes:=meshes) (X3:=X3) (X4:=X4)
+    (SclKeep:=SclKeep) (labels:=labels) (oldShape:=oldShape) (sample:=sample) (T0:=T0)
+    (seam:=seam) (y:=y) (β:=β) (HF:=HF) (HC:=HC)
+    (C0F:=C0F) (C0C:=C0C) (refF:=refF) (refC:=refC) (radF:=radF)
+    (radC:=radC) (RF:=RF) (RC:=RC) (KF:=KF) (KC:=KC)
+    (etaF:=etaF) (etaC:=etaC) (regionLength:=regionLength) (regionPower:=regionPower) (regionAd:=regionAd)
+    (regionBareDegree:=regionBareDegree) (regionTailDegree:=regionTailDegree) (regionLabels:=regionLabels) (rows:=rows) (H:=H)
+    (A0:=A0)
+  let selection ← actualIntrinsicCanonicalPriorSelectionFromGeometryJan02
+    (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy)
+    (bits:=bits) (b:=b) (priority:=priority) (d0:=d0) (χ:=χ)
+    (prior:=prior) (priorScalar:=priorScalar) (lo:=lo) (hi:=hi) (ω:=ω)
+    (commonKeep:=commonKeep) (keepG:=keepG) (keepLog:=keepLog) (keepRi:=keepRi) (keepJi:=keepJi)
+    (keepRo:=keepRo) (keepJo:=keepJo) (meshes:=meshes) (X3:=X3) (X4:=X4)
+    (SclKeep:=SclKeep) (labels:=labels) (rows:=rows) (H:=H) (A0:=A0)
+    (oldShape:=oldShape) (P:=P) (y:=y) (HF:=HF) (HC:=HC)
+    (RF:=RF) (RC:=RC) (numF:=numF) (numC:=numC) (priorQSupport:=priorQSupport)
+    (priorEAnchor:=priorEAnchor) (KPacking:=KPacking) (CE:=CE) (decodedPayloads:=decodedPayloads) (payloadReceipt:=payloadReceipt)
+  let current ← actualIntrinsicCanonicalCurrentSelectionFromHeaderJan02
+    (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy)
+    (bits:=bits) (b:=b) (priority:=priority) (d0:=d0) (χ:=χ)
+    (prior:=prior) (priorScalar:=priorScalar) (lo:=lo) (hi:=hi) (ω:=ω)
+    (keepG:=keepG) (keepLog:=keepLog) (keepRi:=keepRi) (keepJi:=keepJi)
+    (keepRo:=keepRo) (keepJo:=keepJo) (meshes:=meshes) (X3:=X3) (X4:=X4)
+    (SclKeep:=SclKeep) (rows:=rows) (T0:=T0) (KPacking:=KPacking) (ticketType:=ticketType)
+    (axialDecode:=axialDecode) (member:=member) (decode:=decode) (δF:=δF) (δQ:=δQ)
+    (ratioKeep:=ratioKeep) (stages:=stages) (Cj:=Cj) (hCStencil:=(hCStencilAll (actualIntrinsicDecodedKsetJan02 DG SC rows))) (hCLift:=(hCLiftAll (actualIntrinsicDecodedKsetJan02 DG SC rows)))
+  actualIntrinsicCanonicalCompleteLocalOptionJan02
+    (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy)
+    (bits:=bits) (b:=b) (priority:=priority) (d0:=d0) (χ:=χ)
+    (prior:=prior) (priorScalar:=priorScalar) (lo:=lo) (hi:=hi) (ω:=ω)
+    (commonKeep:=commonKeep) (keepG:=keepG) (keepLog:=keepLog) (keepRi:=keepRi) (keepJi:=keepJi)
+    (keepRo:=keepRo) (keepJo:=keepJo) (meshes:=meshes) (X3:=X3) (X4:=X4)
+    (SclKeep:=SclKeep) (regionLength:=regionLength) (regionPower:=regionPower) (regionAd:=regionAd) (regionBareDegree:=regionBareDegree)
+    (regionTailDegree:=regionTailDegree) (regionLabels:=regionLabels) (oldShape:=oldShape) (sample:=sample) (T0:=T0)
+    (seam:=seam) (y:=y) (β:=β) (HF:=HF) (HC:=HC)
+    (C0F:=C0F) (C0C:=C0C) (refF:=refF) (refC:=refC) (radF:=radF)
+    (radC:=radC) (RF:=RF) (RC:=RC) (KF:=KF) (KC:=KC)
+    (etaF:=etaF) (etaC:=etaC) (numF:=numF) (numC:=numC) (priorQSupport:=priorQSupport)
+    (priorEAnchor:=priorEAnchor) (KPacking:=KPacking) (CE:=CE) (ticketType:=ticketType) (axialDecode:=axialDecode)
+    (member:=member) (decode:=decode) (δF:=δF) (δQ:=δQ) (ratioKeep:=ratioKeep)
+    (stages:=stages) (Cj:=Cj) (hCStencil:=(hCStencilAll (actualIntrinsicDecodedKsetJan02 DG SC rows))) (hCLift:=(hCLiftAll (actualIntrinsicDecodedKsetJan02 DG SC rows))) (stageCut:=stageCut)
+    (Kall:=Kall) (Tall:=Tall) (staticRows:=staticRows) (labels:=labels) (rows:=rows)
+    (H:=H) (A0:=A0) (P:=P) (decodedPayloads:=decodedPayloads) (payloadReceipt:=payloadReceipt)
+    (selection:=selection) (postCut:=postCut) (postRect:=postRect) (CLout:=CLout) (dOut:=dOut)
+    (picked:=picked) (current:=current) (regions:=regions) (variableGaugePlan:=variableGaugePlan) (hOdd:=hOdd)
+    (hL:=hL) (gaugePlanReceipt:=gaugePlanReceipt) (x0:=x0) (ratio:=ratio) (level:=level)
+    (baseScalars:=baseScalars) (cchart:=cchart) (δQle:=δQle) (priorKAnchor:=priorKAnchor) (fixedPayloads:=fixedPayloads)
+    (Xout:=Xout) (Dout:=Dout) (completeReads:=completeReads) (rawFinal:=rawFinal) (heldCurrent:=heldCurrent)
+    (heldEmitted:=heldEmitted) (coloredFinal:=coloredFinal) (seedQueries:=seedQueries) (auxFrames:=auxFrames) (dchart:=dchart)
+    (cfrozen:=cfrozen) (χfrozen:=χfrozen) (hy:=hy) (hη:=hη) (hK:=hK)
+    (j0:=j0) (χowner:=χowner) (rho:=rho) (δ:=δ) (Wscale:=Wscale)
+    (δInt:=δInt) (δRare:=δRare) (EcoordinateError:=EcoordinateError) (odd:=odd) (priorRaw:=priorRaw)
+    (priorPrice:=priorPrice) (priorPriceBound:=priorPriceBound) (hCount:=(fun e=>actualIntrinsicCanonicalNumericECountJan02 (rows:=rows) e)) (hEStage:=hEStage) (hχZero:=hχZero)
+    (hχOne:=hχOne) (stationaryPrior:=(stationaryAll rows H A0 P decodedPayloads payloadReceipt selection picked current regions))
+
+section OneNativeLeafResolution
+-- The static paths are the same immutable original keep
+-- shape after physical sector reentry. The outer reference
+-- compiler transports the fixed reference leaf by its
+-- literal syntax equivalence (not by numerical values).
+variable (leaf:ActualIntrinsicStaticNativeLeafJan02 (Mark:=Mark) T prior W0 DP SI stageCut Kall Tall
+  regionLength regionPower regionAd regionBareDegree regionTailDegree)
+local notation "leafData"=>actualIntrinsicNativeLeafInputJan02 T prior W0 DP SI stageCut Kall Tall
+  regionLength regionPower regionAd regionBareDegree regionTailDegree leaf
+local notation "leafBits"=>actualIntrinsicNativeLeafBitsJan02 T prior W0 DP SI stageCut Kall Tall
+  regionLength regionPower regionAd regionBareDegree regionTailDegree leaf
+variable (hLeafStationary:actualIntrinsicCanonicalStaticStationarityNeedJan02
+    (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy)
+    (bits:=bits) (b:=b) (priority:=priority) (d0:=d0) (χ:=χ)
+    (prior:=prior) (priorScalar:=priorScalar) (lo:=lo) (hi:=hi) (ω:=ω)
+    (commonKeep:=commonKeep) (keepG:=keepG) (keepLog:=keepLog) (keepRi:=keepRi) (keepJi:=keepJi)
+    (keepRo:=keepRo) (keepJo:=keepJo) (meshes:=meshes) (X3:=X3) (X4:=X4)
+    (SclKeep:=SclKeep) (regionLength:=regionLength) (regionPower:=regionPower) (regionAd:=regionAd) (regionBareDegree:=regionBareDegree)
+    (regionTailDegree:=regionTailDegree) (regionLabels:=leafData.regionLabels) (oldShape:=oldShape) (sample:=sample) (T0:=T0)
+    (seam:=seam) (y:=y) (β:=β) (HF:=HF) (HC:=HC)
+    (C0F:=C0F) (C0C:=C0C) (refF:=refF) (refC:=refC) (radF:=radF)
+    (radC:=radC) (RF:=RF) (RC:=RC) (KF:=KF) (KC:=KC)
+    (etaF:=etaF) (etaC:=etaC) (numF:=numF) (numC:=numC) (priorQSupport:=priorQSupport)
+    (priorEAnchor:=priorEAnchor) (KPacking:=KPacking) (CE:=CE) (ticketType:=ticketType) (axialDecode:=axialDecode)
+    (member:=member) (decode:=decode) (δF:=δF) (δQ:=δQ) (ratioKeep:=ratioKeep)
+    (stages:=stages) (Cj:=Cj) (hCStencilAll:=hCStencilAll) (hCLiftAll:=hCLiftAll) (stageCut:=stageCut)
+    (Kall:=Kall) (Tall:=Tall) (staticRows:=leafData.rows) (labels:=leafData.labels) (postCut:=postCut)
+    (postRect:=postRect) (CLout:=CLout) (dOut:=dOut) (variableGaugePlan:=variableGaugePlan) (hOdd:=hOdd)
+    (hL:=hL) (gaugePlanReceipt:=gaugePlanReceipt) (x0:=x0) (ratio:=ratio) (level:=level)
+    (baseScalars:=baseScalars) (cchart:=cchart) (δQle:=δQle) (priorKAnchor:=priorKAnchor) (fixedPayloads:=leafData.payloads)
+    (Xout:=leafData.Xout) (Dout:=leafData.Dout) (completeReads:=leafData.reads) (rawFinal:=leafData.raw) (heldCurrent:=leafData.heldCurrent)
+    (heldEmitted:=leafData.heldEmitted) (coloredFinal:=leafData.colored) (seedQueries:=leafData.seedQueries) (dchart:=dchart) (cfrozen:=cfrozen)
+    (χfrozen:=χfrozen) (hy:=hy) (auxFrames:=auxFrames) (EcoordinateError:=EcoordinateError))
+
+/-- Full actual Option from the ONE fixed native leaf and
+actual outer sample. All stored metadata, owner/seed
+registry, physical W/D/SL assignment and local trace
+choices are recomputed from the same leaf. The sole
+physical stationary receipt is exact-stage, event-indexed.
+The sector equation is checked against owner-union bits;
+the outside full Sf/Sn sample is not a numerical argument.
+The outer stage obtains this sector from leafBits before
+creating the literal physical banks. No global witness.
+The source-level adapter still needs dependent coimport
+and actual reference-shape transport replay. -/
+def actualIntrinsicCanonicalCompleteNativeLeafJan02 : Option (CoeffExt (Out:=SignedSlot NS)) := by
+  classical
+  exact if bits=leafBits then actualIntrinsicCanonicalCompleteStaticResolutionJan02
+    (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy)
+    (bits:=bits) (b:=b) (priority:=priority) (d0:=d0) (χ:=χ)
+    (prior:=prior) (priorScalar:=priorScalar) (lo:=lo) (hi:=hi) (ω:=ω)
+    (commonKeep:=commonKeep) (keepG:=keepG) (keepLog:=keepLog) (keepRi:=keepRi) (keepJi:=keepJi)
+    (keepRo:=keepRo) (keepJo:=keepJo) (meshes:=meshes) (X3:=X3) (X4:=X4)
+    (SclKeep:=SclKeep) (regionLength:=regionLength) (regionPower:=regionPower) (regionAd:=regionAd) (regionBareDegree:=regionBareDegree)
+    (regionTailDegree:=regionTailDegree) (regionLabels:=leafData.regionLabels) (oldShape:=oldShape) (sample:=sample) (T0:=T0)
+    (seam:=seam) (y:=y) (β:=β) (HF:=HF) (HC:=HC)
+    (C0F:=C0F) (C0C:=C0C) (refF:=refF) (refC:=refC) (radF:=radF)
+    (radC:=radC) (RF:=RF) (RC:=RC) (KF:=KF) (KC:=KC)
+    (etaF:=etaF) (etaC:=etaC) (numF:=numF) (numC:=numC) (priorQSupport:=priorQSupport)
+    (priorEAnchor:=priorEAnchor) (KPacking:=KPacking) (CE:=CE) (ticketType:=ticketType) (axialDecode:=axialDecode)
+    (member:=member) (decode:=decode) (δF:=δF) (δQ:=δQ) (ratioKeep:=ratioKeep)
+    (stages:=stages) (Cj:=Cj) (hCStencilAll:=hCStencilAll) (hCLiftAll:=hCLiftAll) (stageCut:=stageCut)
+    (Kall:=Kall) (Tall:=Tall) (staticRows:=leafData.rows) (labels:=leafData.labels) (postCut:=postCut)
+    (postRect:=postRect) (CLout:=CLout) (dOut:=dOut) (variableGaugePlan:=variableGaugePlan) (hOdd:=hOdd)
+    (hL:=hL) (gaugePlanReceipt:=gaugePlanReceipt) (x0:=x0) (ratio:=ratio) (level:=level)
+    (baseScalars:=baseScalars) (cchart:=cchart) (δQle:=δQle) (priorKAnchor:=priorKAnchor) (fixedPayloads:=leafData.payloads)
+    (Xout:=leafData.Xout) (Dout:=leafData.Dout) (completeReads:=leafData.reads) (rawFinal:=leafData.raw) (heldCurrent:=leafData.heldCurrent)
+    (heldEmitted:=leafData.heldEmitted) (coloredFinal:=leafData.colored) (seedQueries:=leafData.seedQueries) (auxFrames:=auxFrames) (dchart:=dchart)
+    (cfrozen:=cfrozen) (χfrozen:=χfrozen) (hy:=hy) (hη:=hη) (hK:=hK)
+    (j0:=j0) (χowner:=χowner) (rho:=rho) (δ:=δ) (Wscale:=Wscale)
+    (δInt:=δInt) (δRare:=δRare) (EcoordinateError:=EcoordinateError) (odd:=odd) (priorRaw:=priorRaw)
+    (priorPrice:=priorPrice) (priorPriceBound:=priorPriceBound) (hEStage:=hEStage) (hχZero:=hχZero) (hχOne:=hχOne)
+    (stationaryAll:=hLeafStationary)
+  else none
+end OneNativeLeafResolution
+
+end DirectStaticResolution
 
 end SameCanonicalActualNumerics
 

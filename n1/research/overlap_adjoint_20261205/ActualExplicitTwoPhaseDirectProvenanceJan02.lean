@@ -1,3 +1,5 @@
+import ActualDeclaredRawCGoodUnitPriceJan02
+import ActualSharpRadialMayerOnePriceJan02
 import ActualIntrinsicMeasuredSeedQueriesJan02
 import OriginalActualCenteredCellLabelCount851
 import ActualCanonicalR0NarrowTrialJan02
@@ -7226,6 +7228,34 @@ theorem actualExplicitMasterLocalCurrentStaticPriceBoundJan02(anchor:Key)(σ:Sig
   | ratio a=>
     simp [actualExplicitMasterLocalCurrentMayerJan02,actualExplicitMasterLocalCurrentStaticPriceJan02,ht]
 
+/-- Same literal actual long/raw C source. On its original
+complete good/hard support, every based curvature is at most
+t and the actual numbered coefficient/tint product gives
+the exact degree price. Bad raw source is zero. The
+Mayer inequality uses the genuine q≤1 physical delay;
+it is not the compact exp(q)+1 bound. -/
+theorem actualExplicitMasterCClassRawSharpPriceJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ)(q:O)(c0:CKey)
+    (hc:CkeyOfOptional q.val=some c0)
+    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈σ.members)
+    (χhard:Link N.val→ℝ→ℝ)(z:(Aσ anchor σ).used→ℝ)
+    (χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (hRaw:Cshort c0=false)(ht:0≤v.t)
+    (hHard:∀e x,0≤χhard e x∧χhard e x≤1)
+    (hSmall:‖(match c0 with | .inl _=>1 | .inr _=>β)‖*
+      actualDeclaredCRawGoodUnitPriceJan02 (Crecord c0) v.t≤1):
+    ‖actualExplicitMasterCClassMayerJan02 anchor σ p hp q c0 hc hk χhard z χout CL dout‖≤
+      2*(‖(match c0 with | .inl _=>1 | .inr _=>β)‖*
+      actualDeclaredCRawGoodUnitPriceJan02 (Crecord c0) v.t):=by
+  let A:=Aσ anchor σ
+  let G:=actualExplicitMasterCClassGuardJan02 anchor σ p hp q c0 hc hk
+  let hard:=actualCRawHard A G χhard () z
+  have hh:=actualCRawHardBounds A G χhard () z hHard
+  unfold actualExplicitMasterCClassMayerJan02
+  simp only [hRaw,Bool.false_eq_true,↓reduceIte]
+  exact actualDeclaredCRawGoodMayerBoundJan02 C.cutF (Crecord c0) (Cdeclared c0)
+    (A.rawNative z) v.t hard ht hh _ hSmall
+
 -- In actual joint output theorem set
 /-- Literal least all-real per-ticket price on the SAME selected
 class and actual original Mayer function. Unlike the compact
@@ -7263,6 +7293,52 @@ theorem actualExplicitMasterLocalCurrentUniformPriceUpperJan02
       ‖actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χhard χout CL dout q z‖≤sharp):
     actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χhard χout CL dout q≤sharp:=
   actualStaticRealLabelSupUpperJan02 _ 0 sharp hSharp
+
+/-- Root price of each actual long/raw C selected ticket is
+the SAME least uniform ticket price used in the absorbed R0
+product, bounded by the physical actual C-degree source.
+No numeric role changed and no renewed fit. -/
+theorem actualExplicitMasterLocalCurrentRawCUniformUpperJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (q:LocalOpt anchor σ ls)(c0:CKey)
+    (hc:CkeyOfOptional (actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls q).val=some c0)
+    (hRaw:Cshort c0=false)(ht:0≤v.t)
+    (hHard:∀e x,0≤χhard e x∧χhard e x≤1)
+    (hSmall:‖(match c0 with | .inl _=>1 | .inr _=>β)‖*
+      actualDeclaredCRawGoodUnitPriceJan02 (Crecord c0) v.t≤1):
+    actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χhard χout CL dout q≤
+      2*(‖(match c0 with | .inl _=>1 | .inr _=>β)‖*
+      actualDeclaredCRawGoodUnitPriceJan02 (Crecord c0) v.t):=by
+  apply actualExplicitMasterLocalCurrentUniformPriceUpperJan02
+  intro z
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  let qG:=actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls q
+  have hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qG∈σ.members:=by
+    rw [←actualExplicitMasterReboundMembersJan02 anchor σ ls]
+    exact (actualOldGammaCurrentOptionalMem432 sites r mult Kset O C.gaugeStep.L C.cutF _ _ qG).mp q.property
+  cases h:globalTicket.val qG <;>
+    simp [qG,actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,
+      qG.property,h] at hc
+  case loopC2 a short=>
+    subst c0
+    simp only [actualExplicitMasterLocalCurrentMayerJan02,qG,h]
+    exact actualExplicitMasterCClassRawSharpPriceJan02 anchor σ p hp qG (.inl a)
+      (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,h])
+      hk χhard z (fun u=>χout (u^2)) CL dout hRaw ht hHard hSmall
+  case classicalC3 a short=>
+    subst c0
+    simp only [actualExplicitMasterLocalCurrentMayerJan02,qG,h]
+    exact actualExplicitMasterCClassRawSharpPriceJan02 anchor σ p hp qG (.inr (.inl a))
+      (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,h])
+      hk χhard z (fun u=>χout (u^2)) CL dout hRaw ht hHard hSmall
+  case classicalC4 a short=>
+    subst c0
+    simp only [actualExplicitMasterLocalCurrentMayerJan02,qG,h]
+    exact actualExplicitMasterCClassRawSharpPriceJan02 anchor σ p hp qG (.inr (.inr a))
+      (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,h])
+      hk χhard z (fun u=>χout (u^2)) CL dout hRaw ht hHard hSmall
 
 -- vprice:=actualExplicitMasterLocalCurrentStaticPriceJan02 anchor σ ls CLout dOut E;
 -- hCurrent:=fun q z=>actualExplicitMasterLocalCurrentStaticPriceBoundJan02 ... q z ...
