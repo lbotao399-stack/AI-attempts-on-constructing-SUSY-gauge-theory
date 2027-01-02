@@ -115,3 +115,26 @@ in their own input coordinates. This is the joint-kernel hypothesis.
 The theorem derives the invertibility of their sum from the lower
 and upper test estimates. The three wave calculations and the
 variation bound on the two images remain analytic inputs.
+
+## Incident products and the zero digit
+
+[Incidence](Incidence.lean) checks three finite arguments.
+
+* `vacant_third` finds a common level for $b$ paths among
+  $b+1$ levels. Its input says a hit requires leaving the terminal
+  thirds at this digit after all preceding digits were terminal.
+  [The geometric proof](../proofs/corners.md) checks this for axes
+  1 and 4 and excludes the other two. [The route tests](../checks/intervals.py)
+  evaluate the actual directed runs on three finite grids.
+* `incident_inverse` cancels the added blocks of
+  [the physical exponent](../proofs/repetitions.md) over any
+  commutative ring with square-zero entries. The even combinations
+  of fields with their ordered sources have this property.
+* `mask_centering` proves restoration and the masked moment
+  identity (2) of [the measured prescription](../proofs/corners.md).
+  The input is nilpotence above the degree of the label set.
+  Every term of larger degree uses an index twice. After taking
+  scalar entries in the tensor slots, use subset convolution in
+  the commutative algebra of labeled coefficients. The mask fixes
+  the empty coefficient. The short-interval integral giving the
+  numerical moment remains an analytic input.
