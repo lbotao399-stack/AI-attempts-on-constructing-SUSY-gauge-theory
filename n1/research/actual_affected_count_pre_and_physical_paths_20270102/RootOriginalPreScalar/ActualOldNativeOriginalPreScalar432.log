@@ -1,0 +1,28 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-original-pre-scalar/ActualOldNativeOriginalPreScalar432.lean:9:13: warning: Variable name `hδ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-original-pre-scalar/ActualOldNativeOriginalPreScalar432.lean:9:31: warning: Variable name `hbf` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-original-pre-scalar/ActualOldNativeOriginalPreScalar432.lean:9:41: warning: Variable name `hκ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-original-pre-scalar/ActualOldNativeOriginalPreScalar432.lean:10:21: warning: Variable name `hC` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-original-pre-scalar/ActualOldNativeOriginalPreScalar432.lean:11:5: warning: Variable name `hCarry` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeOriginalPreScalar432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,20 @@
+b1-resume/ActualOldNativeGaussianDiagonalHalfReserve432.lean:28:22: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [v,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+b1-resume/ActualOldNativeGaussianDiagonalHalfReserve432.lean:29:14: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵v̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵i̵j̵]̵[̲v̲,̲ ̲h̲i̲j̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeGaussianDiagonalHalfReserve432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeGaussianDiagonalMomentRowCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

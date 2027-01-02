@@ -1,0 +1,1 @@
+Literal actual doubled physical ordered negative-spinJ relative initial ket, same true physical upper cut and actual unitary/skew/cut commute. Generic p250 applied in inferred proof-valued def; acts(exp(seedR)) same filled reference equals actual pairWave(-spinJ). Explicit onsite generator decomposition still separate. Strict EXIT0 std3.

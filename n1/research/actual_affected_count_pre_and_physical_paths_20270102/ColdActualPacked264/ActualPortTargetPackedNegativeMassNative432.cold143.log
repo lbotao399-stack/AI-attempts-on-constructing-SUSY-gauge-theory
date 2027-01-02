@@ -1,0 +1,16 @@
+ActualPortTargetPackedNegativeMassNative432.lean:16:0: warning: Definition `actualPortTargetPackedNegativeMassNative432` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+ActualPortTargetPackedNegativeMassNative432.lean:29:37: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPortTargetPackedNegativeMassNative432.lean:29:72: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualPortTargetPackedNegativeMassNative432.lean:29:37: warning: 'rw [actualPortTargetCutDecEq432 N]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualPortTargetPackedNegativeMassNative432.lean:29:72: warning: 'exact hD.2.2.2.2.1' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Paper.actualPortTargetPackedNegativeMassNative432' depends on axioms: [propext, Classical.choice, Quot.sound]

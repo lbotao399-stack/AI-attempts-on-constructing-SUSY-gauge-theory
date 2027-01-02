@@ -1,0 +1,16 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeInputCarryBoundedDefect432": "89d25bcdf9eb1ffc5cbdd6ec9001da6d8fd08c0da3e31402f77082c77b8eef4c",
+    "ActualOldNativeOriginalPreScalar432": "c5584a49ed00970ad2aed2a2e000fef0564c595a6667bab573d1df479b206387",
+    "ActualOldNativeSameCutWeightedRow432": "85370afa6331c802e393fc7998acd2e8bd46475a29b02602513e928d0efc747a",
+    "ActualOldNativeScheduledRegisteredStrongDefect432": "54028cf94d76d656fed9bccc962a9bc8f44523b97ef45b046aea17d7a9c9c244",
+    "OriginalActualOwnerFineFromCarry851": "21430a21387f49ded5661510b78627711aac75d3110cf3fd4f31bb6e1a3c529d"
+  },
+  "exit": 0,
+  "logSHA256": "c9ec02d7304d471f5165aabdd6c5fc29ff74a61579b2660390ed0df5dddff56b",
+  "module": "ActualOldNativeScheduledPreScalar432",
+  "objectSHA256": "d6bdc7b5493cffbb0bec87674d8e44111db1c722b9c9aa0e58aee60f9fb225c4",
+  "sourceSHA256": "307ca1caedab9626a372d4720f8becf383ae612185b8e6fb4b20ece605d76576",
+  "wallSeconds": 15.377734836001764
+}

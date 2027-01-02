@@ -1,0 +1,9 @@
+ActualPortPackedNegativeSigma432.lean:20:76: warning: This simp argument is unused:
+  Finset.sum_neg_distrib
+
+Hint: Omit it from the simp argument list.
+  simp only [̵t̵w̵i̵s̵t̵_̵s̵c̵a̵l̵a̵r̵,̵m̵a̵p̵_̵s̵u̵m̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵P̵a̵c̵k̵e̵d̵P̵h̵a̵s̵e̵X̵4̵3̵2̵,̵F̵i̵n̵s̵e̵t̵.̵s̵m̵u̵l̵_̵s̵u̵m̵,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵n̵e̵g̵_̵d̵i̵s̵t̵r̵i̵b̵]̵[̲t̲w̲i̲s̲t̲_̲s̲c̲a̲l̲a̲r̲,̲ ̲m̲a̲p̲_̲s̲u̲m̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲P̲a̲c̲k̲e̲d̲P̲h̲a̲s̲e̲X̲4̲3̲2̲,̲ ̲F̲i̲n̲s̲e̲t̲.̲s̲m̲u̲l̲_̲s̲u̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortPackedNegativeSigma432_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPackedNegativeSigmaWord432' depends on axioms: [propext, Classical.choice, Quot.sound]
