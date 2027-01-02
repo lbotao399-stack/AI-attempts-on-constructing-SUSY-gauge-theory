@@ -1,5 +1,6 @@
 import ActualExplicitChosenPriorRegroupJan02
 import ActualExplicitSelectedRecordExteriorSignJan02
+import ActualExplicitGlobalComparisonComponentFactorJan02
 
 /-! A literal selected output word has exactly one possible
 allocation on disjoint physical component slot sets, including
@@ -11,6 +12,7 @@ namespace Step17Source.Occupied.Marked
 open XuGap.ActualWickOrderedRecords851
 open XuGap.ActualCanonicalOpenWord851 XuGap.ActualExteriorCoefficientRead851
 open CliffordAlgebra
+open OriginalActualThreeListArgumentMatrices948
 variable {O:Type*}[LinearOrder O][Fintype O]
 local notation "Ext" => ExteriorAlgebra ℂ (O→₀ℂ)
 local notation "basis" => actualOutputBasis (O:=O)
@@ -139,5 +141,54 @@ theorem actualSelectedExteriorOutputUniqueAllocationJan02(a b:Ext)(S T U:Finset 
       rw [actualSelectedBasisProductUniqueAllocationJan02 A B S T U (ha A h0) (hb B h1) hST]
       ring
     _=_:=by rw [←hA,←hB]; simp only [Finset.sum_mul,Finset.mul_sum]
+
+/-- Exact support of the literal original comparison symbol:
+each actual Wick record deletes pairs and keeps only true raw
+slots. This is valid for repeated raw slots as well as empty
+words. Thus the previous full-symbol unique allocation applies
+to the actual raw component mode sets. -/
+theorem actualSelectedComparisonSymbolSupportJan02 {F:Type*}
+    [LinearOrder F][Fintype F][LinearOrder (SignedSlot F)]
+    (w:List (SignedSlot F))(T:Finset (SignedSlot F))
+    (hw:∀i∈w,i∈T)(A:Finset (SignedSlot F))
+    (hn:actualOutputCoefficient A (actualComparisonCanonicalSymbol w)≠0):
+    A⊆T:=by
+  classical
+  by_contra h
+  apply hn
+  rw [actualComparisonCanonicalSymbol_exact,←actualThreeListWickRecords]
+  unfold recordsValue
+  rw [map_list_sum]
+  simp only [List.map_map,Function.comp_apply]
+  have hzero:∀q∈actualWickRecords w,
+      actualOutputCoefficient A (evaluateRecord (signedBasis _) actualComparisonHalfCAR q)=0:=by
+    intro q hq
+    obtain ⟨B,c,hB,hq0⟩:=actualSelectedWordSupportedRayJan02 q.opens T
+      (fun i hi=>hw i (XuGap.ActualWickRecordCoverage851.actualOpenInInput w q hq i hi))
+    have hne:B≠A:=by intro hBA; exact h (hBA ▸ hB)
+    rw [evaluateRecord,hq0,map_smul,map_smul]
+    simp [actualOutputCoefficient,hne]
+  apply List.sum_eq_zero
+  intro a ha
+  obtain ⟨q,hq,rfl⟩:=List.mem_map.mp ha
+  exact hzero q hq
+
+/-- Actual comparison coefficient splits by the unique
+component basis allocation, AFTER the literal comparison CAR
+has been stably partitioned. The support hypothesis refers
+only to the original complete raw letters. -/
+theorem actualSelectedSeparatedComparisonCoefficientJan02 {F:Type*}
+    [LinearOrder F][Fintype F][LinearOrder (SignedSlot F)]
+    (a b:List (SignedSlot F))(S T U:Finset (SignedSlot F))
+    (ha:∀i∈a,i∈S)(hb:∀i∈b,i∈T)(hST:Disjoint S T)
+    (hRaw:∀i∈a,∀j∈b,actualOldComparisonUnderlyingCoord432 i≠actualOldComparisonUnderlyingCoord432 j):
+    actualOutputCoefficient U (actualComparisonCanonicalSymbol (a++b))=
+      actualOutputCoefficient (U∩S) (actualComparisonCanonicalSymbol a)*
+      actualOutputCoefficient (U∩T) (actualComparisonCanonicalSymbol b)*
+      actualOutputCoefficient U (actualOutputBasis (U∩S)*actualOutputBasis (U∩T)):=by
+  rw [actualExplicitComparisonSeparatedSymbolJan02 a b hRaw]
+  exact actualSelectedExteriorOutputUniqueAllocationJan02 _ _ S T U
+    (fun A h=>actualSelectedComparisonSymbolSupportJan02 a S ha A h)
+    (fun A h=>actualSelectedComparisonSymbolSupportJan02 b T hb A h) hST
 
 end Step17Source.Occupied.Marked
