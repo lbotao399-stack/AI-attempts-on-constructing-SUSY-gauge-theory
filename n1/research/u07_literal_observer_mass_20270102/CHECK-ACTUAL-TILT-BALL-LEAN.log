@@ -1,0 +1,8 @@
+Try this:
+  [apply] abel_nf
+'U07ActualTiltSource.actualEuclideanLiftSite_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualTiltSource.actualEuclideanLiftSite_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualTiltSource.actualEuclideanLiftBall_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualTiltSource.actualEuclideanLiftBall_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualTiltSource.actualEuclideanFaceRoster_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualTiltSource.actualEuclideanFaceRoster_card' depends on axioms: [propext, Classical.choice, Quot.sound]
