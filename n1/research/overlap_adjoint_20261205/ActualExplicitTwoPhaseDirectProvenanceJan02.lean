@@ -83,6 +83,8 @@ import B7ActualOldGammaFullOwnerRoster432
 import ActualOldReverseLocalOwnerScalarPrice432
 import ActualOldOccupiedPhysicalGuardedPrior432
 import ActualExplicitGuardedPriceSupportJan02
+import ActualExplicitPostPriceAtJan02
+import ActualExplicitFiniteColorPricePullJan02
 import B7ActualOldChronologicalOneUsedSymGraphContourRead432
 import B7ActualOldSymScalarSelectedFixedLabelIdentity432
 import ActualOldLaterSelectedProvenanceDirectRead432
@@ -3566,7 +3568,7 @@ by the actual protected/forced per-label analytic donor (not
 the numerical master identity field). Compose these SAME labels
 into O/C using the tracked actual original receiver. -/
 structure ActualExplicitMasterNinePriceReceiptJan02
-    (anchor:Key)(σ:Signature)(p:ActualOldWickPrimitivePrice432 WMaster) where
+    (anchor:Key)(σ:Signature)(z:(Aσ anchor σ).used→ℝ)(p:ActualOldWickPrimitivePrice432 WMaster) where
   plusNonneg:∀i j q,0≤p.Pplus i j q
   JNonneg:∀i j q,0≤p.J i j q
   minusNonneg:∀i j q,0≤p.Pminus i j q
@@ -3585,69 +3587,149 @@ structure ActualExplicitMasterNinePriceReceiptJan02
   McWeight:∀i j q,1≤WMaster.Mc.bank.weight i j q
   EpWeight:∀i j q,1≤WMaster.Ep.bank.weight i j q
   EhWeight:∀i j q,1≤WMaster.Eh.bank.weight i j q
-  plusCap:∀z i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).Pplus.bank.coef i j
+  plusCap:∀i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).Pplus.bank.coef i j
     ((actualExplicitMasterClassWickShapeJan02 anchor σ z).plus.shape i j q)‖*
       WMaster.Pplus.bank.weight i j q≤p.Pplus i j q
-  JCap:∀z i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).J.bank.coef i j
+  JCap:∀i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).J.bank.coef i j
     ((actualExplicitMasterClassWickShapeJan02 anchor σ z).J.shape i j q)‖*
       WMaster.J.bank.weight i j q≤p.J i j q
-  minusCap:∀z i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).Pminus.bank.coef i j
+  minusCap:∀i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).Pminus.bank.coef i j
     ((actualExplicitMasterClassWickShapeJan02 anchor σ z).minus.shape i j q)‖*
       WMaster.Pminus.bank.weight i j q≤p.Pminus i j q
-  PCap:∀z i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).P.bank.coef i j
+  PCap:∀i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).P.bank.coef i j
     ((actualExplicitMasterClassWickShapeJan02 anchor σ z).P.shape i j q)‖*
       WMaster.P.bank.weight i j q≤p.P i j q
-  PcCap:∀z i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).Pc.bank.coef i j
+  PcCap:∀i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).Pc.bank.coef i j
     ((actualExplicitMasterClassWickShapeJan02 anchor σ z).Pc.shape i j q)‖*
       WMaster.Pc.bank.weight i j q≤p.Pc i j q
-  MCap:∀z i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).M0.bank.coef i j
+  MCap:∀i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).M0.bank.coef i j
     ((actualExplicitMasterClassWickShapeJan02 anchor σ z).M0.shape i j q)‖*
       WMaster.M0.bank.weight i j q≤p.M0 i j q
-  McCap:∀z i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).Mc.bank.coef i j
+  McCap:∀i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).Mc.bank.coef i j
     ((actualExplicitMasterClassWickShapeJan02 anchor σ z).Mc.shape i j q)‖*
       WMaster.Mc.bank.weight i j q≤p.Mc i j q
-  EpCap:∀z i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).Ep.bank.coef i j
+  EpCap:∀i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).Ep.bank.coef i j
     ((actualExplicitMasterClassWickShapeJan02 anchor σ z).Ep.shape i j q)‖*
       WMaster.Ep.bank.weight i j q≤p.Ep i j q
-  EhCap:∀z i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).Eh.bank.coef i j
+  EhCap:∀i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).Eh.bank.coef i j
     ((actualExplicitMasterClassWickShapeJan02 anchor σ z).Eh.shape i j q)‖*
       WMaster.Eh.bank.weight i j q≤p.Eh i j q
 
+/-- Actual source-typed countable primitive majorants on the
+literal physical bank Bσ(z), BEFORE native color splitting.
+Their construction uses the original sign/graph/compression
+series and actual grouped residual source on this same point. -/
+structure ActualExplicitMasterColorNineMajorantJan02
+    (anchor:Key)(σ:Signature)(z:(Aσ anchor σ).used→ℝ) where
+  Pplus:ActualColorLabelMajorantJan02 (Bσ anchor σ z).wick.Pplus
+  J:ActualColorLabelMajorantJan02 (Bσ anchor σ z).wick.J
+  Pminus:ActualColorLabelMajorantJan02 (Bσ anchor σ z).wick.Pminus
+  P:ActualColorLabelMajorantJan02 (Bσ anchor σ z).wick.P
+  Pc:ActualColorLabelMajorantJan02 (Bσ anchor σ z).wick.Pc
+  M0:ActualColorLabelMajorantJan02 (Bσ anchor σ z).wick.M0
+  Mc:ActualColorLabelMajorantJan02 (Bσ anchor σ z).wick.Mc
+  Ep:ActualColorLabelMajorantJan02 (Bσ anchor σ z).wick.Ep
+  Eh:ActualColorLabelMajorantJan02 (Bσ anchor σ z).wick.Eh
+def actualExplicitMasterNinePriceFromColorJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ)(P:ActualExplicitMasterColorNineMajorantJan02 anchor σ z):
+    ActualOldWickPrimitivePrice432 WMaster:=
+  let H:=actualExplicitMasterWickComposedReadJan02 (Mwickσ anchor σ) (Hwickσ anchor σ z)
+  let f:=actualOldCenteredFineSlotEquiv432 N C.spinStep.L C.cutF
+  let g:=actualOldCenteredCoarseSlotEquiv432 M C.cutC
+  {
+    Pplus:=actualExplicitFiniteColorWeightedPriceJan02 BM.wick.Pplus (Bσ anchor σ z).wick.Pplus H.plus.shape keep.Pplus f f P.Pplus,
+    J:=actualExplicitFiniteColorWeightedPriceJan02 BM.wick.J (Bσ anchor σ z).wick.J H.J.shape keep.J f f P.J,
+    Pminus:=actualExplicitFiniteColorWeightedPriceJan02 BM.wick.Pminus (Bσ anchor σ z).wick.Pminus H.minus.shape keep.Pminus f f P.Pminus,
+    P:=actualExplicitFiniteColorWeightedPriceJan02 BM.wick.P (Bσ anchor σ z).wick.P H.P.shape keep.P f f P.P,
+    Pc:=actualExplicitFiniteColorWeightedPriceJan02 BM.wick.Pc (Bσ anchor σ z).wick.Pc H.Pc.shape keep.Pc f f P.Pc,
+    M0:=actualExplicitFiniteColorWeightedPriceJan02 BM.wick.M0 (Bσ anchor σ z).wick.M0 H.M0.shape keep.M0 f f P.M0,
+    Mc:=actualExplicitFiniteColorWeightedPriceJan02 BM.wick.Mc (Bσ anchor σ z).wick.Mc H.Mc.shape keep.Mc f f P.Mc,
+    Ep:=actualExplicitFiniteColorWeightedPriceJan02 BM.wick.Ep (Bσ anchor σ z).wick.Ep H.Ep.shape keep.Ep g f P.Ep,
+    Eh:=actualExplicitFiniteColorWeightedPriceJan02 BM.wick.Eh (Bσ anchor σ z).wick.Eh H.Eh.shape keep.Eh f g P.Eh }
+/-- Actual original master geometric weights only; their
+length/rate receipt is independent of every numerical chart. -/
+structure ActualExplicitMasterNineWeightReceiptJan02 where
+  plus:∀i j q,1≤WMaster.Pplus.bank.weight i j q
+  J:∀i j q,1≤WMaster.J.bank.weight i j q
+  minus:∀i j q,1≤WMaster.Pminus.bank.weight i j q
+  P:∀i j q,1≤WMaster.P.bank.weight i j q
+  Pc:∀i j q,1≤WMaster.Pc.bank.weight i j q
+  M:∀i j q,1≤WMaster.M0.bank.weight i j q
+  Mc:∀i j q,1≤WMaster.Mc.bank.weight i j q
+  Ep:∀i j q,1≤WMaster.Ep.bank.weight i j q
+  Eh:∀i j q,1≤WMaster.Eh.bank.weight i j q
+def actualExplicitMasterNinePriceReceiptFromColorJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ)(P:ActualExplicitMasterColorNineMajorantJan02 anchor σ z)
+    (hw:ActualExplicitMasterNineWeightReceiptJan02):
+    ActualExplicitMasterNinePriceReceiptJan02 anchor σ z
+      (actualExplicitMasterNinePriceFromColorJan02 anchor σ z P):=by
+  let H:=actualExplicitMasterWickComposedReadJan02 (Mwickσ anchor σ) (Hwickσ anchor σ z)
+  let f:=actualOldCenteredFineSlotEquiv432 N C.spinStep.L C.cutF
+  let g:=actualOldCenteredCoarseSlotEquiv432 M C.cutC
+  exact {
+    plusNonneg:=actualExplicitFiniteColorWeightedPriceNonnegJan02 BM.wick.Pplus (Bσ anchor σ z).wick.Pplus H.plus.shape keep.Pplus f f P.Pplus,
+    JNonneg:=actualExplicitFiniteColorWeightedPriceNonnegJan02 BM.wick.J (Bσ anchor σ z).wick.J H.J.shape keep.J f f P.J,
+    minusNonneg:=actualExplicitFiniteColorWeightedPriceNonnegJan02 BM.wick.Pminus (Bσ anchor σ z).wick.Pminus H.minus.shape keep.Pminus f f P.Pminus,
+    PNonneg:=actualExplicitFiniteColorWeightedPriceNonnegJan02 BM.wick.P (Bσ anchor σ z).wick.P H.P.shape keep.P f f P.P,
+    PcNonneg:=actualExplicitFiniteColorWeightedPriceNonnegJan02 BM.wick.Pc (Bσ anchor σ z).wick.Pc H.Pc.shape keep.Pc f f P.Pc,
+    MNonneg:=actualExplicitFiniteColorWeightedPriceNonnegJan02 BM.wick.M0 (Bσ anchor σ z).wick.M0 H.M0.shape keep.M0 f f P.M0,
+    McNonneg:=actualExplicitFiniteColorWeightedPriceNonnegJan02 BM.wick.Mc (Bσ anchor σ z).wick.Mc H.Mc.shape keep.Mc f f P.Mc,
+    EpNonneg:=actualExplicitFiniteColorWeightedPriceNonnegJan02 BM.wick.Ep (Bσ anchor σ z).wick.Ep H.Ep.shape keep.Ep g f P.Ep,
+    EhNonneg:=actualExplicitFiniteColorWeightedPriceNonnegJan02 BM.wick.Eh (Bσ anchor σ z).wick.Eh H.Eh.shape keep.Eh f g P.Eh,
+    plusWeight:=hw.plus,
+    JWeight:=hw.J,
+    minusWeight:=hw.minus,
+    PWeight:=hw.P,
+    PcWeight:=hw.Pc,
+    MWeight:=hw.M,
+    McWeight:=hw.Mc,
+    EpWeight:=hw.Ep,
+    EhWeight:=hw.Eh,
+    plusCap:=actualExplicitFiniteColorWeightedPriceBoundJan02 BM.wick.Pplus (Bσ anchor σ z).wick.Pplus H.plus.shape keep.Pplus f f P.Pplus,
+    JCap:=actualExplicitFiniteColorWeightedPriceBoundJan02 BM.wick.J (Bσ anchor σ z).wick.J H.J.shape keep.J f f P.J,
+    minusCap:=actualExplicitFiniteColorWeightedPriceBoundJan02 BM.wick.Pminus (Bσ anchor σ z).wick.Pminus H.minus.shape keep.Pminus f f P.Pminus,
+    PCap:=actualExplicitFiniteColorWeightedPriceBoundJan02 BM.wick.P (Bσ anchor σ z).wick.P H.P.shape keep.P f f P.P,
+    PcCap:=actualExplicitFiniteColorWeightedPriceBoundJan02 BM.wick.Pc (Bσ anchor σ z).wick.Pc H.Pc.shape keep.Pc f f P.Pc,
+    MCap:=actualExplicitFiniteColorWeightedPriceBoundJan02 BM.wick.M0 (Bσ anchor σ z).wick.M0 H.M0.shape keep.M0 f f P.M0,
+    McCap:=actualExplicitFiniteColorWeightedPriceBoundJan02 BM.wick.Mc (Bσ anchor σ z).wick.Mc H.Mc.shape keep.Mc f f P.Mc,
+    EpCap:=actualExplicitFiniteColorWeightedPriceBoundJan02 BM.wick.Ep (Bσ anchor σ z).wick.Ep H.Ep.shape keep.Ep g f P.Ep,
+    EhCap:=actualExplicitFiniteColorWeightedPriceBoundJan02 BM.wick.Eh (Bσ anchor σ z).wick.Eh H.Eh.shape keep.Eh f g P.Eh }
+
 def actualExplicitMasterNinePriceOnChartJan02(anchor:Key)(σ:Signature)
-    (p:ActualOldWickPrimitivePrice432 WMaster)(R:ActualExplicitMasterNinePriceReceiptJan02 anchor σ p)
-    (z:(Aσ anchor σ).used→ℝ):ActualOldWickPriceOnChart432
+    (z:(Aσ anchor σ).used→ℝ)
+    (p:ActualOldWickPrimitivePrice432 WMaster)(R:ActualExplicitMasterNinePriceReceiptJan02 anchor σ z p):ActualOldWickPriceOnChart432
       (W':=actualExplicitMasterClassWickJan02 anchor σ z) p:=
   let H:=actualExplicitMasterClassWickShapeJan02 anchor σ z
-  ⟨actualOldPrimitiveWeightedPriceBound432 H.plus p.Pplus R.plusNonneg R.plusWeight (R.plusCap z),
-    actualOldPrimitiveWeightedPriceBound432 H.J p.J R.JNonneg R.JWeight (R.JCap z),
-    actualOldPrimitiveWeightedPriceBound432 H.minus p.Pminus R.minusNonneg R.minusWeight (R.minusCap z),
-    actualOldPrimitiveWeightedPriceBound432 H.P p.P R.PNonneg R.PWeight (R.PCap z),
-    actualOldPrimitiveWeightedPriceBound432 H.Pc p.Pc R.PcNonneg R.PcWeight (R.PcCap z),
-    actualOldPrimitiveWeightedPriceBound432 H.M0 p.M0 R.MNonneg R.MWeight (R.MCap z),
-    actualOldPrimitiveWeightedPriceBound432 H.Mc p.Mc R.McNonneg R.McWeight (R.McCap z),
-    actualOldPrimitiveWeightedPriceBound432 H.Ep p.Ep R.EpNonneg R.EpWeight (R.EpCap z),
-    actualOldPrimitiveWeightedPriceBound432 H.Eh p.Eh R.EhNonneg R.EhWeight (R.EhCap z)⟩
+  ⟨actualOldPrimitiveWeightedPriceBound432 H.plus p.Pplus R.plusNonneg R.plusWeight R.plusCap,
+    actualOldPrimitiveWeightedPriceBound432 H.J p.J R.JNonneg R.JWeight R.JCap,
+    actualOldPrimitiveWeightedPriceBound432 H.minus p.Pminus R.minusNonneg R.minusWeight R.minusCap,
+    actualOldPrimitiveWeightedPriceBound432 H.P p.P R.PNonneg R.PWeight R.PCap,
+    actualOldPrimitiveWeightedPriceBound432 H.Pc p.Pc R.PcNonneg R.PcWeight R.PcCap,
+    actualOldPrimitiveWeightedPriceBound432 H.M0 p.M0 R.MNonneg R.MWeight R.MCap,
+    actualOldPrimitiveWeightedPriceBound432 H.Mc p.Mc R.McNonneg R.McWeight R.McCap,
+    actualOldPrimitiveWeightedPriceBound432 H.Ep p.Ep R.EpNonneg R.EpWeight R.EpCap,
+    actualOldPrimitiveWeightedPriceBound432 H.Eh p.Eh R.EhNonneg R.EhWeight R.EhCap⟩
 
 /-- No extra independent O/C envelope. Exact original composite
 shape is inherited recursively from the same primitive shape
 by the SAME multiplication, transpose, continuation and half
 orientation operations on each path. -/
 theorem actualExplicitMasterOpenPriceBoundJan02(anchor:Key)(σ:Signature)
-    (p:ActualOldWickPrimitivePrice432 WMaster)(R:ActualExplicitMasterNinePriceReceiptJan02 anchor σ p)
-    (z:(Aσ anchor σ).used→ℝ)(i j q):
+    (z:(Aσ anchor σ).used→ℝ)
+    (p:ActualOldWickPrimitivePrice432 WMaster)(R:ActualExplicitMasterNinePriceReceiptJan02 anchor σ z p)(i j q):
     ‖(actualOldResolvedOpen432 N M (actualExplicitMasterClassWickJan02 anchor σ z)).bank.coef i j
       ((actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalOpen.shape i j q)‖≤p.wo i j q:=by
-  apply (actualExplicitMasterNinePriceOnChartJan02 anchor σ p R z).wo_dominates
+  apply (actualExplicitMasterNinePriceOnChartJan02 anchor σ z p R).wo_dominates
     (actualExplicitMasterClassWickShapeJan02 anchor σ z)
   intro i j q
   rfl
 
 theorem actualExplicitMasterPairPriceBoundJan02(anchor:Key)(σ:Signature)
-    (p:ActualOldWickPrimitivePrice432 WMaster)(R:ActualExplicitMasterNinePriceReceiptJan02 anchor σ p)
-    (z:(Aσ anchor σ).used→ℝ)(i j q):
+    (z:(Aσ anchor σ).used→ℝ)
+    (p:ActualOldWickPrimitivePrice432 WMaster)(R:ActualExplicitMasterNinePriceReceiptJan02 anchor σ z p)(i j q):
     ‖(actualOldResolvedPair432 N M (actualExplicitMasterClassWickJan02 anchor σ z)).bank.coef i j
       ((actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalPair.shape i j q)‖≤p.wp i j q:=by
-  apply (actualExplicitMasterNinePriceOnChartJan02 anchor σ p R z).wp_dominates
+  apply (actualExplicitMasterNinePriceOnChartJan02 anchor σ z p R).wp_dominates
     (actualExplicitMasterClassWickShapeJan02 anchor σ z)
   intro i j q
   rfl
@@ -3918,6 +4000,34 @@ theorem actualExplicitMasterLocalPointLwCountJan02(anchor:Key)(σ:Signature)(p:G
   exact actualExplicitOriginalSingletonRowsJan02 ()
     (actualExplicitMasterLocalPointWordsTotalJan02 anchor σ p z).reverse
 
+/-- Fixed structural raw comparison word, before CAR. This
+retains every selected raw letter, including letters subsequently
+deleted by CAR. It depends on the chosen local ordinal only. -/
+def actualExplicitMasterLocalFixedComparisonRawJan02(σ:Signature)(p:GB):
+    List (SignedSlot (Slot N.val)):=
+  (((List.finRange regionsM.reverse.length).filter
+      (fun i=>globalRegionKey (regionsM.reverse.get i).1∈σ.members)).flatMap fun i=>
+    actualExplicitMasterRegionRawJan02 m prior FcM VscM regionOf rFc rVsc query
+      (revRegion i) (regionSelections (revRegion i))
+      (actualExplicitMasterRegionOrdinalTotalJan02 p i))
+
+theorem actualExplicitMasterLocalPointLwRawJan02(anchor:Key)(σ:Signature)(p:GB)
+    (z:(Aσ anchor σ).used→ℝ)
+    (j:Fin (actualExplicitMasterLocalPointLwTotalJan02 anchor σ p z).count):
+    (actualExplicitMasterLocalPointLwTotalJan02 anchor σ p z).raw j=
+      actualExplicitMasterLocalFixedComparisonRawJan02 σ p:=by
+  unfold actualExplicitMasterLocalPointLwTotalJan02 actualOldDressedCommonChartWords432
+    actualExplicitMasterLocalPointWordsTotalJan02 actualExplicitMasterLocalFixedComparisonRawJan02
+  rw [←List.map_reverse,List.reverse_reverse]
+  generalize (((List.finRange regionsM.reverse.length).filter
+      (fun i=>globalRegionKey (regionsM.reverse.get i).1∈σ.members)))=l at *
+  induction l with
+  | nil=>rfl
+  | cons i l ih=>
+    simp only [List.map_cons,actualOldPricedDuhamelExpansion432,List.singleton_flatMap,
+      List.get_map,actualOldPricedWordJoin432,List.flatMap_cons]
+    rw [actualExplicitMasterClassRegionRawJan02 anchor σ _ _ z,ih]
+
 /-- Uniform comparison price is the product of literal
 numbered regional primitive-derived prices, not the
 pointwise norm of the physical row. The actual one chosen
@@ -4069,14 +4179,15 @@ def actualExplicitMasterPostBasisPriceJan02(anchor:Key)(σ:Signature)
 
 theorem actualExplicitMasterPostBasisPriceBoundJan02(anchor:Key)(σ:Signature)
     (dp:ActualPostGraphKey DMn.shape→ℝ)(sp:ActualClosedScalarKey SLMn.shape→ℝ)
-    (hd:∀z r,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤dp r)
-    (hs:∀z r,‖(actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z r.1 r.1 r.2‖≤sp r)
-    (z:(Aσ anchor σ).used→ℝ)(B:Finset (SignedSlot NS)):
+    (z:(Aσ anchor σ).used→ℝ)
+    (hd:∀r,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤dp r)
+    (hs:∀r,‖(actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z r.1 r.1 r.2‖≤sp r)
+    (B:Finset (SignedSlot NS)):
     ‖actualOutputCoefficient B (actualExplicitMasterLocalPhysicalPostJan02 anchor σ z)‖≤
       actualExplicitMasterPostBasisPriceJan02 anchor σ dp sp B:=by
   unfold actualExplicitMasterLocalPhysicalPostJan02 actualExplicitProjectedPostProductJan02
     actualExplicitMasterPostBasisPriceJan02
-  exact actualOldSelectedPostBasisPrice_bound432 _ _ 1 dp sp hd hs z _ B
+  exact actualExplicitPostBasisPriceAtJan02 _ _ 1 dp sp z hd hs _ B
 
 local notation "LocalRoles" σ=>(globalOrder.filter (fun k=>k∈σ.members)).filterMap
   (actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O)
@@ -6075,8 +6186,9 @@ price functions are the actual same-class donor receipts.
 Nothing is priced by an aggregated signed coefficient. -/
 def actualExplicitMasterLocalAssignedPositiveEnvelopeJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
-    (wp0:ActualOldWickPrimitivePrice432 WMaster)
-    (dp:ActualPostGraphKey DMn.shape→ℝ)(sp:ActualClosedScalarKey SLMn.shape→ℝ)
+    (wp0:((Aσ anchor σ).used→ℝ)→ActualOldWickPrimitivePrice432 WMaster)
+    (dp:((Aσ anchor σ).used→ℝ)→ActualPostGraphKey DMn.shape→ℝ)
+    (sp:((Aσ anchor σ).used→ℝ)→ActualClosedScalarKey SLMn.shape→ℝ)
     (χhard:Link N.val→ℝ→ℝ)
     (z:(Aσ anchor σ).used→ℝ)(out:Finset (SignedSlot NS)):ℝ:=
   let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
@@ -6089,22 +6201,21 @@ def actualExplicitMasterLocalAssignedPositiveEnvelopeJan02(anchor:Key)(σ:Signat
   let cS:=actualExplicitMasterLocalMarkChainJan02 anchor σ p
   let bS:=actualExplicitMasterLocalBasisChainJan02 anchor σ p
   let prices:=(LocalRoles σ).map (actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ ls χhard z)
-  let Lw:=actualExplicitMasterLocalPointLwTotalJan02 anchor σ p z
-  let j:Fin Lw.count:=⟨0,by rw [actualExplicitMasterLocalPointLwCountJan02];decide⟩
   actualOldLaterNextBasisEnvelope432 WMaster A B 1
     (actualOldInheritedChosenProvenancePrice432 prices I cS A bS)
     (actualExplicitMasterLocalRegionPriceJan02 σ p*
-      ‖actualOutputCoefficient B (actualComparisonCanonicalSymbol (Lw.raw j))‖)
-    ‖LocalDiv anchor σ‖ (actualExplicitMasterPostBasisPriceJan02 anchor σ dp sp)
-    wp0.wo wp0.wp d out
+      ‖actualOutputCoefficient B (actualComparisonCanonicalSymbol (actualExplicitMasterLocalFixedComparisonRawJan02 σ p))‖)
+    ‖LocalDiv anchor σ‖ (actualExplicitMasterPostBasisPriceJan02 anchor σ (dp z) (sp z))
+    (wp0 z).wo (wp0 z).wp d out
 
 theorem actualExplicitMasterAssignedPriceBoundJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
-    (wp0:ActualOldWickPrimitivePrice432 WMaster)
-    (Wcap:ActualExplicitMasterNinePriceReceiptJan02 anchor σ wp0)
-    (dp:ActualPostGraphKey DMn.shape→ℝ)(sp:ActualClosedScalarKey SLMn.shape→ℝ)
-    (hd:∀z r,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤dp r)
-    (hs:∀z r,‖(actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z r.1 r.1 r.2‖≤sp r)
+    (wp0:((Aσ anchor σ).used→ℝ)→ActualOldWickPrimitivePrice432 WMaster)
+    (Wcap:∀z,ActualExplicitMasterNinePriceReceiptJan02 anchor σ z (wp0 z))
+    (dp:((Aσ anchor σ).used→ℝ)→ActualPostGraphKey DMn.shape→ℝ)
+    (sp:((Aσ anchor σ).used→ℝ)→ActualClosedScalarKey SLMn.shape→ℝ)
+    (hd:∀z r,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤dp z r)
+    (hs:∀z r,‖(actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z r.1 r.1 r.2‖≤sp z r)
     (hregion:∀j i z,‖(actualExplicitMasterClassRegionWordJan02 anchor σ j i z).term.1‖≤regionPrice j i)
     (χhard χint:Link N.val→ℝ→ℝ)
     (hχhard:∀e x,0≤χhard e x∧χhard e x≤1)
@@ -6140,10 +6251,10 @@ theorem actualExplicitMasterAssignedPriceBoundJan02(anchor:Key)(σ:Signature)
     (fun _=>H.physicalOpen) (fun _=>H.physicalPair) Lw (fun _ _ _ _ _=>pri) odd 1 one_pos
     (fun _=>LocalDiv anchor σ) (fun _=>actualExplicitMasterLocalPhysicalPostJan02 anchor σ z)
     prices (by simp [prices]) (fun _ _ _ _ _ _ i I B=>by simpa [prices,List.get_map] using hP ((LocalRoles σ).get i) I B)
-    ‖LocalDiv anchor σ‖ (actualExplicitMasterPostBasisPriceJan02 anchor σ dp sp)
-    (fun _=>le_rfl) (fun _ B=>actualExplicitMasterPostBasisPriceBoundJan02 anchor σ dp sp hd hs z B)
-    wp0.wo wp0.wp (fun _=>actualExplicitMasterOpenPriceBoundJan02 anchor σ wp0 Wcap z)
-    (fun _=>actualExplicitMasterPairPriceBoundJan02 anchor σ wp0 Wcap z)
+    ‖LocalDiv anchor σ‖ (actualExplicitMasterPostBasisPriceJan02 anchor σ (dp z) (sp z))
+    (fun _=>le_rfl) (fun _ B=>actualExplicitMasterPostBasisPriceBoundJan02 anchor σ (dp z) (sp z) z (hd z) (hs z) B)
+    (wp0 z).wo (wp0 z).wp (fun _=>actualExplicitMasterOpenPriceBoundJan02 anchor σ z (wp0 z) (Wcap z))
+    (fun _=>actualExplicitMasterPairPriceBoundJan02 anchor σ z (wp0 z) (Wcap z))
     (ActualExplicitProvenanceChainFiberJan02.basisUnion
       ((actualExplicitMasterLocalFirstTraceJan02 anchor σ p).map (fun t=>t.2.2)))
     (actualExplicitMasterLocalMarkChainJan02 anchor σ p) out () j
@@ -6157,7 +6268,14 @@ theorem actualExplicitMasterAssignedPriceBoundJan02(anchor:Key)(σ:Signature)
   unfold actualOldLaterProvenanceAssignedRead432 actualOldLaterProvenanceAssignedScalar432 at hcap ⊢
   rw [actualExplicitMasterLocalPricedWordEqJan02 anchor σ p hregion z] at hcap
   rw [actualExplicitMasterLocalPricedLwPriceJan02 anchor σ p hregion z j] at hcap
-  simp only [Lw.rawEq j ()] at hcap
+  -- Compare the actual whole raw word before its canonical CAR
+  -- conversion. Its coefficient can have more than one matching.
+  have hraw:(Lw.raw j)=actualExplicitMasterLocalFixedComparisonRawJan02 σ p:=by
+    rw [←Lw.rawEq j ()]
+    rw [actualExplicitMasterLocalPricedWordEqJan02 anchor σ p hregion z]
+    rw [(actualExplicitMasterLocalPointLwTotalJan02 anchor σ p z).rawEq]
+    exact actualExplicitMasterLocalPointLwRawJan02 anchor σ p z _
+  rw [hraw] at hcap
   exact hcap
 
 /-- The actual selected original class coefficient before its
@@ -6316,11 +6434,12 @@ All analytic inputs refer to the SAME class Aσ and true
 selected physical row/guard law. -/
 theorem actualExplicitMasterResolvedJointPriceJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
-    (wp0:ActualOldWickPrimitivePrice432 WMaster)
-    (Wcap:ActualExplicitMasterNinePriceReceiptJan02 anchor σ wp0)
-    (dp:ActualPostGraphKey DMn.shape→ℝ)(sp:ActualClosedScalarKey SLMn.shape→ℝ)
-    (hd:∀z r,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤dp r)
-    (hs:∀z r,‖(actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z r.1 r.1 r.2‖≤sp r)
+    (wp0:((Aσ anchor σ).used→ℝ)→ActualOldWickPrimitivePrice432 WMaster)
+    (Wcap:∀z,ActualExplicitMasterNinePriceReceiptJan02 anchor σ z (wp0 z))
+    (dp:((Aσ anchor σ).used→ℝ)→ActualPostGraphKey DMn.shape→ℝ)
+    (sp:((Aσ anchor σ).used→ℝ)→ActualClosedScalarKey SLMn.shape→ℝ)
+    (hd:∀z r,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤dp z r)
+    (hs:∀z r,‖(actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z r.1 r.1 r.2‖≤sp z r)
     (hregion:∀j i z,‖(actualExplicitMasterClassRegionWordJan02 anchor σ j i z).term.1‖≤regionPrice j i)
     (hHard:∀e x,0≤χHard e x∧χHard e x≤1)
     (hInt:∀e x,0≤χInt e x∧χInt e x≤1)
