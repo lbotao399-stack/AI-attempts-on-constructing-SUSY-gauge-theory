@@ -1,3 +1,4 @@
+import ActualEvenArc
 import ActualEvenScaleGold
 import ActualEvenPithPep
 import ActualEvenPithRime
@@ -66,7 +67,7 @@ variable(ve:∀ (F:Forest (ratio G)) (W: Pane (mid P B))(U:Orbit (mid N B)), Joi
 variable(blips:ℕ)
 variable (yb:∃ A0 B₀ V₀ F0, Yields V I Z F H Q U Y.J X.J q q' kL vS i j blips A0 B₀ V₀ F0)
 variable(hp:1≤h)(ph:1 < I.fine)(wK:5*Y.p.B+4≤10*radiusB x)(e':LocalRatio L)(jK:l ≤18)(βU:0< Y.beta)(rP:(j+110)*radiusB x+14≤r*radiusB x)(rQ: 2*((j+5)*radiusB x) ≤ r*radiusB x)
-variable(t0:Arc_r Y h v₀ v' hκ)
+variable(t0:ArcEven Y h v₀ v' hκ)
 variable (yr:∀ Vg Vx B₁ B_,Yields V I Z F H Q U Y.J X.J q q' kL vS i j blips Vg Vx B₁ B_ →∀ (T₁: Ids (mid P B))(Y₁:Hos S (r*radiusB x)→Support (Domain P B)→ℝ)(Z': Hos S (r*radiusB x) → Sweep (mid P B)),Palette V (M_:=M) P_ T₁ Z' Y₁→∀ Bη Wη, Rustic Y.p Bη Wη h (v₀+v'+hκ) →∀ Qx Qv,RoofT V (M_:=M) Qx Qv → ∃ Yp, WrayL (S:=S) (k:=i) (j:=j) (H:=H) F Z I Q P_ Y₁ Z' Vg Vx B₁ B_ blips Qx Qv Wη h Yp ((tolQ X.p).supportExponent+1) zv ∧ PayX Yp (stampY (rainX R 2 x) (rainX R 1 x)) x ((tolQ X.p).supportExponent+1) zv)
 open Lilt Plume Vow Bake
 local notation "mQ"=> (zv*(degreePrice (radiusB x) zv 1)^0*(1-degreePrice (radiusB x) zv 1)⁻¹)
@@ -80,7 +81,7 @@ local notation "Kz"=> (mid N B)
 local notation "rQv"=> r*radiusB x
 local notation "Θr"=> Y.p
 variable {Yφ:Troupe S (r*radiusB x) (Words S) → Palot.leaf (Site (Domain N B)) → Raid (LeanV (Single (mid N B)))} {Uφ:Troupe S (r*radiusB x) (Words S) → Palot.leaf (Site (Domain N B)) → Orbit (mid N B) → Cipher (mid N B)}
-variable (Mν:Jade.EvenSource.GroVEven V F Z M P_ ht τ K' Yφ Uφ h zv 1)(Wν:Angost V F Z M τ K' P_ T' ht)
+variable (Mν:Jade.EvenSource.GroVEven V F Z M P_ ht τ K' Yφ Uφ h zv 1)(Wν:AngostEven V F Z M τ K' P_ ht)
 local notation "Ψn"=> (tolQ X.p).supportExponent
 local notation "Ξo"=> (X.p.supportExponent+1+1)
 local notation "Q₀"=> grain_q X.p.B X.p.order X.p.power 1 zv 0

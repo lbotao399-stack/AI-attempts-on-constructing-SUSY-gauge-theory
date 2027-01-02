@@ -1,3 +1,4 @@
+import ActualEvenArc
 import ActualEvenScaleSteel
 import ActualEvenGroundedPrize
 import YM.CF.Pith.Gold
@@ -64,7 +65,7 @@ variable(ve:∀ (F:Forest (ratio G)) (W: Pane (mid P B))(U:Orbit (mid N B)), Joi
 variable(blips:ℕ)
 variable (yb:∃ A0 B₀ V₀ F0, Yields V I Z F H Q U Y.J X.J q q' kL vS i j blips A0 B₀ V₀ F0)
 variable(hp:1≤h)(ph:1 < I.fine)(wK:5*Y.p.B+4≤10*radiusB x)(e':LocalRatio L)(jK:l ≤18)(βU:0< Y.beta)(rP:(j+110)*radiusB x+14≤r*radiusB x)(rQ: 2*((j+5)*radiusB x) ≤ r*radiusB x)
-variable(t0:Arc_r Y h v₀ v' hκ)
+variable(t0:ArcEven Y h v₀ v' hκ)
 variable (yr:∀ Vg Vx B₁ B_,Yields V I Z F H Q U Y.J X.J q q' kL vS i j blips Vg Vx B₁ B_ →∀ (T₁: Ids (mid P B))(Y₁:Hos S (r*radiusB x)→Support (Domain P B)→ℝ)(Z': Hos S (r*radiusB x) → Sweep (mid P B)),Palette V (M_:=M) P_ T₁ Z' Y₁→∀ Bη Wη, Rustic Y.p Bη Wη h (v₀+v'+hκ) →∀ Qx Qv,RoofT V (M_:=M) Qx Qv → ∃ Yp, WrayL (S:=S) (k:=i) (j:=j) (H:=H) F Z I Q P_ Y₁ Z' Vg Vx B₁ B_ blips Qx Qv Wη h Yp ((tolQ X.p).supportExponent+1) zv ∧ PayX Yp (stampY (rainX R 2 x) (rainX R 1 x)) x ((tolQ X.p).supportExponent+1) zv)
 open Lilt Plume Vow Bake
 local notation "mQ"=> (zv*(degreePrice (radiusB x) zv 1)^0*(1-degreePrice (radiusB x) zv 1)⁻¹)
@@ -75,7 +76,7 @@ variable (hv_:1 ≤ rainX R 1 x)(uR:rainX R 1 x≤ rainX R 2 x)
 local notation "Kμ"=> stampY (S:=S) (r:=(r*radiusB x)) (rainX R 2 x) (rainX R 1 x)
 include H0 b e' τ s K' P_ ht t0 yb A₀ A₁ he hx hu w0 wv wq ve zP hp ph wK jK βU rP rQ yr hv_ uR
 lemma mintGroundedEven: (∃ θ Uq, Jade.EvenSource.GroVEven V F Z M P_ ht τ K' θ Uq h zv 1∧ ScaledV Kμ (tolQ X.p) h zv x 1 θ) ∧ AngostEven V F Z M τ K' P_ ht :=by -- ABI Tune
- have hv0:0 ≤ h:=zero_le_one.trans hp; obtain ⟨C,B',v,c⟩:= Wray.calendarL hv0 t0.v0 t0.v1 t0.v2
+ have hv0:0 ≤ h:=zero_le_one.trans hp; obtain ⟨C,B',v,c⟩:= Wray.EvenSource.calendarEven hv0 t0.v0 t0.v1 t0.v2
  obtain ⟨A,Bτ,Bu,E,Γ⟩:=yb; obtain ⟨Qx,Qv,Fq⟩:= Pig.sail_t V (M_:=M)
  let Y':= fun T₁ Y₁ Z₁ k=>yr _ _ _ _ Γ T₁ Y₁ Z₁ k _ _ v Qx Qv Fq; let M':Monk SU.group S:=⟨bareStores S,Classical.choice (Tree.select _ S.patch.odd_side), Classical.arbitrary _,1,1,0⟩
  refine ⟨palladiumEven V F Z I Q M P_ ht A Bτ Bu E blips Qx Qv C h M' τ s Γ v.cash K' H0 N0 N1 dS A₀ A₁ he ph wK jK wv wq w0 K'.legal.1 hu rP rQ hv0 b.year b.down.order b.fee.symm.le Fq hx (fun X A v=>ve _ _ _) _ (fun i=> zero_le_one.trans (shelfX i _ _ (hv_.trans uR) hv_)) (fun i=>⟨_,_,c i⟩) Y' zP rfl b.fee zero_lt_one,?_⟩
