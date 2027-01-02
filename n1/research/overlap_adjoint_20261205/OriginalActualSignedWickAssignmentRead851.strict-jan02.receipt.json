@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/target_many_fields_20261231/research/OriginalActualSignedWickAssignmentRead851.lean",
+  "tracked_source_git_blob": "a997c4543c26287067626793b90f8fe07e99523e",
+  "scope": "Exact original signed Wick assignment product and canonical/assigned coefficient absolute bound. Sequential actual native module replay, not full actual compiler.",
+  "source_sha256": "1034dd6d245ad8c5fea85024697a8380cb0c64c4194829975698a37a227fe693",
+  "log_sha256": "765468b83fbc8824114f1a17ba1b9b1df6af0ecc699ccb2b0d8ec4535c531c61",
+  "axiom_reports": 3,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}
