@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset": "d9a3dc782f7ce4927980e3fefc658e5d789b0f2ffb431b8bfe690593ff2d7d5a",
+    "Mathlib.Analysis.Calculus.Deriv.Add": "ae7c4feeeef181e87ce86414b11c701f91f03d634b3caf90828b91be75fef99d",
+    "Mathlib.Analysis.Calculus.MeanValue": "95dcb0d3b9771455903187704d4a2fe145277af13382ec260cf0c2c2f47937fd",
+    "Mathlib.Tactic.Linarith": "bbe0c9d1f3d5471ae115ccd10d9ef2f6dc5ec645bad49ee5a04830c178e42091",
+    "Mathlib.Tactic.Positivity": "2cc0157fed7329f829258ec4d02d8a507b75db2dbe35836992c0781ab860f91c"
+  },
+  "exit": 0,
+  "logSHA256": "97bc1b118e984dc77c2f80bebe45ccd1d33277a888ba7050ccdefa5c112a4d97",
+  "module": "ActualOldNativeAnnularRowVariation432",
+  "objectSHA256": "c10a90efaf495a641c7d0fe5e94ca363b088d4f46130ed02d32dc6e3d7dec57f",
+  "sourceSHA256": "cfe2a1e939aac77d95c77a93db0e300d42e407a086937dd92168030f3d64b7fb",
+  "wallSeconds": 5.471374333006679
+}

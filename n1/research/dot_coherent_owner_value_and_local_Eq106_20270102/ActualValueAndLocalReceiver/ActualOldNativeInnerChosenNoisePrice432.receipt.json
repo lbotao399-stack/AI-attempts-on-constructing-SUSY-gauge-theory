@@ -1,0 +1,16 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeCanonicalHeldInstalledOwnerComplex432": "5166854db6de7dc23aa45c53482556e662cd2974b1bb75b5836549c8e4878421",
+    "ActualOldNativeH200NearSeedInner432": "5c001b82e394e8bc4b2bd5c2060f67c4ae2f5bf878cb7cc52c92a90ea235271e",
+    "ActualOldNativeInstalledOwnerProfile432": "6e0d38d30499f5a709e7b04d8a5704609af33f7b6380ca9f9d38297d238adbf2",
+    "ActualOldNativeSignedNoiseRelativeChordCore432": "5c5a9de0c0bab45a166cc7a7e649723b582bd8efdd9131183f88028432848aef",
+    "ActualOldNativeSignedOwnerAnchorIncidence432": "6adeaeae36ed5c15412e075c4120e0bd1116a59e9dd1b4db0788020583bb7c13"
+  },
+  "exit": 0,
+  "logSHA256": "487f05155b8e6096dff51465478438d18082a80c5f257c89d22f00640a8357e7",
+  "module": "ActualOldNativeInnerChosenNoisePrice432",
+  "objectSHA256": "d684edccacdc507f485a1fd798c01354fa1a129785f69fb4c8c280a049946bba",
+  "sourceSHA256": "751270d2bbdc08062901ff716bc2dd292b2b0beb0ac4caf58dfb26f74bd9dad8",
+  "wallSeconds": 48.3528144560114
+}

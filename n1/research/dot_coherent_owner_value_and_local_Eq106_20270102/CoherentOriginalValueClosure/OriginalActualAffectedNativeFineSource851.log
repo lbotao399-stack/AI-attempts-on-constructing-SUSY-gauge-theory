@@ -1,0 +1,6 @@
+'XuGap.ActualAffectedNativeFineSource851.actualFineVectorIdentity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualAffectedNativeFineSource851.actualFineSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualAffectedNativeFineSource851.fineCoefRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualAffectedNativeFineSource851.fineCoefColumn' depends on axioms: [propext, Classical.choice, Quot.sound]

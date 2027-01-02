@@ -1,0 +1,5 @@
+'XuGap.ActualAffectedNativeNoiseBound851.actualNoiseValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualAffectedNativeNoiseBound851.actualNoiseSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualAffectedNativeNoiseBound851.actualAffectedMnPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,16 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "OriginalActualAffectedSeedLossAbsorption851": "ce3032e3b8299e2073d5f63a47132511d8216a3f370b29ab5576365ef47537cf",
+    "OriginalActualFlagWitnessShare851": "35d7aab5b71a3e3e7bdf9b2175982c50c36c96d5a65946734f21246742616f11",
+    "OriginalActualGeneratedOwnerClosure851": "392f7e8b8b3128e39d6b541b46b25bda9351a311f7db37447ac4294ccbc3bcb4",
+    "OriginalActualNativeOwnerSupport851": "3b06f4bdfacb771f76571d6f259772c3877be4868052b3e700570ed686d42ebc",
+    "OriginalActualOwnerRawFromNative851": "3256ac9e225ac98857257f1f829280a80285350da25ed747502f1081592ebc55"
+  },
+  "exit": 0,
+  "logSHA256": "3e9bc42c7ea32b842e948ac6ed3209ef8ddbcb5b0490be852cc4d4808deba674",
+  "module": "OriginalActualLocalOwnerClosureRawSeed851",
+  "objectSHA256": "dd39030ca16cce88e76bdd493987057fe98932969145ac905a1d08d67ffc1328",
+  "sourceSHA256": "8e80a28c12c3da53e4c4712c2272b26d395c7644ed51607e9ba11b759cfa7233",
+  "wallSeconds": 9.926356572002987
+}

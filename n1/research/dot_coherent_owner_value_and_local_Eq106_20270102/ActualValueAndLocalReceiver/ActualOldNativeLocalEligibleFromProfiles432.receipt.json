@@ -1,0 +1,17 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAffectedSectorProfile432": "813192f898dc270bdc83528d5fa75991d9049e3216b66a8c3d57f25bc784a60a",
+    "ActualOldNativeCoarseBoxOwnerSiteEligibility432": "97f4468bc3cb7af32302bf5f1833457fc02bfd6fd9f212017e93c09f4dabe41f",
+    "ActualOldNativeLocalH1OwnSite432": "9bb25255ce109813d36adb80992382625d266a296d56f098a75fd53f67fc903a",
+    "ActualOldNativeRawFailedSiteChosenNearFromLocalProfiles432": "bcb0cb49617269ab59a15613157d54cee508c14b59ddde87fb5f096d674594fd",
+    "ActualOldNativeRawReverseLikelihoodLaw432": "96d6c64e0e905148e5196c2f527bc619a3c5cc9d81e50f146600c8db601f0d9b",
+    "ActualOldNativeRectWeakRawSiteOK432": "d4fc5be2c3623c2f01013faf0ca3c9a9bd4c9f140f279b0ff487ab68984be4ba"
+  },
+  "exit": 0,
+  "logSHA256": "b123bbb88b6224508cf6ba35a31451dd74f8c7729e31f3d9d9c8ea32ce097838",
+  "module": "ActualOldNativeLocalEligibleFromProfiles432",
+  "objectSHA256": "90936e77937c851ab1379389a5853b880f01c2730824ff9ca40543ddd63e18c3",
+  "sourceSHA256": "cbf3b3dc3cafdd9f04370813204e0ccc9e1027a66aad67361f888f3e3710ddf4",
+  "wallSeconds": 14.385078695995617
+}

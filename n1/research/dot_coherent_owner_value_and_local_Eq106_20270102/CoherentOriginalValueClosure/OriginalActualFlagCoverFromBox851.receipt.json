@@ -1,0 +1,14 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+    "OriginalActualAffectedCoarseBoxPrice851": "7648460ce3563cb6faad87853d894aeb749c1db42ee119aba6960e2acc04b14a",
+    "OriginalActualFlagWitnessShare851": "35d7aab5b71a3e3e7bdf9b2175982c50c36c96d5a65946734f21246742616f11"
+  },
+  "exit": 0,
+  "logSHA256": "61f133a17762e95a0357a01fc172cd6755fccc19f7fef577e0dbdb7d74215b52",
+  "module": "OriginalActualFlagCoverFromBox851",
+  "objectSHA256": "9a76cd03c33e52ecc089f5a86a5849fbcbfac35b632878e1275b59b9b6b71082",
+  "sourceSHA256": "6f44e6038d5f6fcd425e238a69c8e91e50c109a281707e7068d04dc87c067bb8",
+  "wallSeconds": 7.072570074000396
+}

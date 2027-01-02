@@ -1,0 +1,6 @@
+'XuGap.ActualFlagCoverFromBox851.actualLargeCoarseInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFlagCoverFromBox851.actualFlagCoverFromPhysicalBox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFlagCoverFromBox851.actualFineFlagWitnessCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualFlagCoverFromBox851.actualNoiseFlagWitnessCard' depends on axioms: [propext, Classical.choice, Quot.sound]

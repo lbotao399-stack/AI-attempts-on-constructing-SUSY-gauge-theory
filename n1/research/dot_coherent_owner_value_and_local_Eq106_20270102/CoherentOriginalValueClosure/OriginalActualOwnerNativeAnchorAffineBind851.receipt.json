@@ -1,0 +1,15 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "Mathlib.Analysis.Real.Sqrt": "6eae01d1c7066dcc655056018715479c3fbb831d06307e7ba79d34388d7c041f",
+    "OriginalActualAnnularOwnerReserve851": "6b6fecc5c8a901de79b9517bada5a6ead99387c50196aa878d6b7476407afc69",
+    "OriginalActualCompulsoryOwnerFinal851": "0a0f00a528e151e6159372ac31cfa88b35d17af50cb956c9454483a47bfd4cf4",
+    "OriginalActualOwnerEnergyBinding851": "c0c8f4043318adcc1c0970719c8e9436e2b1262589d62909ec794bf843b86b42"
+  },
+  "exit": 0,
+  "logSHA256": "04246e1e73c192fe12753335dce20bebbaaebeb109dbd8f2956dc7780614da64",
+  "module": "OriginalActualOwnerNativeAnchorAffineBind851",
+  "objectSHA256": "64cde61038318967d7ad027609f729165bab048fc72683f8160edc7234c510bc",
+  "sourceSHA256": "40e59a2fa14b8bedd94b5f28865d0e6ec1ab1f0ab64b3a252c02e34167c98c2f",
+  "wallSeconds": 7.838412009994499
+}

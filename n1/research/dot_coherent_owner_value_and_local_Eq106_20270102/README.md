@@ -1,0 +1,7 @@
+# Coherent original value-only owner closure reentries and actual local Eq10.6
+
+Fourteen exact original source reentries checked under the same priority10 baseline; the source provenance, direct receipts and actual results JSON retain the original dependency graph. The only old source not reentered was duplicate GeneratedAffineMask (definitions already in scope); its failed source/log and the original blocked old EnergyReentry are retained separately under NonStrictIntake, not as accepted receipts. The adapted actual EnergyReentry removes only the unused import. Its theorem text is unchanged and its explicit strict imported axiom audit gives the standard three axioms. This closes the value-only receiver infrastructure, not the actual hLocal or annular numerical price inputs.
+
+The actual signed chosen fine/noise seed price clients bind one real typed seed to the same inner owner and its original large profile threshold; aggregate count not included here. The same actual nonzero installed owner now supplies actual Eq10.6 local fine/noise/active reads on the explicit finite E and its H200 radius budget. Generic local failed-site eligibility from the true local profiles and actual nonzero likelihood product is checked; the actual canonical binding is a separate step. Author same actual held/frozen plateau and row variation proofs retain true local support/χ/scalar hypotheses.
+
+All new strict receipts are scoped and score-neutral; no whole original normalized hierarchy closure or U1 score advancement.

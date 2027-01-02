@@ -1,0 +1,39 @@
+{
+  "commit": "12304d6b0767626a2990d9987f6110c250722189",
+  "source": {
+    "OriginalActualGeneratedOwnerClosure851": "n1/research/native_referee_trajectory_sector_packet105_20261230/OriginalActualGeneratedOwnerClosure851.lean",
+    "OriginalActualLocalOwnerClosureRawSeed851": "n1/research/native_referee_trajectory_sector_packet105_20261230/OriginalActualLocalOwnerClosureRawSeed851.lean",
+    "OriginalActualFlagCoverFromBox851": "n1/research/u04_actual_generated_finite_wick_base_owner432_20261230/OriginalActualFlagCoverFromBox851.lean",
+    "OriginalActualAffectedNativeFineSource851": "n1/research/post100_actual_physical_source95_20261230/B1/OriginalActualAffectedNativeFineSource851.lean",
+    "OriginalActualAffectedNativeFineBound851": "n1/research/post100_actual_physical_source95_20261230/B1/OriginalActualAffectedNativeFineBound851.lean",
+    "OriginalActualAffectedNativeNoiseBound851": "n1/research/post100_actual_physical_source95_20261230/B1/OriginalActualAffectedNativeNoiseBound851.lean",
+    "OriginalActualAffectedLossFromRows851": "n1/research/post100_actual_physical_source95_20261230/B1/OriginalActualAffectedLossFromRows851.lean",
+    "ActualOldLocalAffectedCoarseBoxTransport432": "n1/research/dot_actual_original_frame_hclose_sources_20261231/ActualOldLocalAffectedCoarseBoxTransport432.lean",
+    "ActualOldNativeScheduledRegisteredBoundedCarry432": "n1/research/dot_actual_uniform_used_held_sector_Gaussian_retained_pair_20270101/U13Strict/ActualOldNativeScheduledRegisteredBoundedCarry432.lean",
+    "OriginalActualAnnularAffineReserve851": "n1/research/post100_actual_physical_source94_20261230/B1/OriginalActualAnnularAffineReserve851.lean",
+    "OriginalActualAnnularOwnerReserve851": "n1/research/post100_actual_physical_source95_20261230/B1/OriginalActualAnnularOwnerReserve851.lean",
+    "OriginalActualOwnerNativeAnchorAffineBind851": "n1/research/target_many_fields_20261231/research/OriginalActualOwnerNativeAnchorAffineBind851.lean",
+    "OriginalActualWeightedAnnularNative851": "n1/research/u03_actual_native_owner_delta432_20261230/OriginalActualWeightedAnnularNative851.lean",
+    "OriginalActualGeneratedAffineMask851": "n1/research/target_many_fields_20261231/research/OriginalActualGeneratedAffineMask851.lean",
+    "ActualOldReverseOwnerEnergyReentry432": "n1/research/dot_actual_old_orientation_same_used_and_owner_sources_20261231/ActualOldReverseOwnerEnergyReentry432.lean",
+    "ActualInnerChosenSeedCount432": "restore-native/author-presum-lane/physical-owner-extension/ActualInnerChosenSeedCount432.lean"
+  },
+  "sha256": {
+    "OriginalActualGeneratedOwnerClosure851": "b3a16313af0a57f092fedbf3d52b951c206c108525999759be99eb39309b4ac9",
+    "OriginalActualLocalOwnerClosureRawSeed851": "8e80a28c12c3da53e4c4712c2272b26d395c7644ed51607e9ba11b759cfa7233",
+    "OriginalActualFlagCoverFromBox851": "6f44e6038d5f6fcd425e238a69c8e91e50c109a281707e7068d04dc87c067bb8",
+    "OriginalActualAffectedNativeFineSource851": "1bbde1a201517236ade69dadc8ee5b466fd2ab93484ba288dc821ec2e194f258",
+    "OriginalActualAffectedNativeFineBound851": "171192cc9d69cc636630c33e366fd0cb605212d913ec466ae5ab6bdd157f53fc",
+    "OriginalActualAffectedNativeNoiseBound851": "2f73047022ad4dc270be8fa744ba41eabf5ec979774e70caa9ec55365dc68470",
+    "OriginalActualAffectedLossFromRows851": "407ba30d01304156b3992a6f50d16fde5c761803e40ffb60b6059c4c71439ec7",
+    "ActualOldLocalAffectedCoarseBoxTransport432": "b3fc6b6eb839978212a2811be8689da1b651a37195655847e6af982c905cf9f2",
+    "ActualOldNativeScheduledRegisteredBoundedCarry432": "b734568a8877e7c187ca945a7ac076c44eee7ce584c31b951472ad48e106de49",
+    "OriginalActualAnnularAffineReserve851": "f6afe43629c9c0c032065b16760e41af87ed507b9f944f20f4cb0429fe5413ae",
+    "OriginalActualAnnularOwnerReserve851": "a9bddb8eb7b4aeda18568bf5a6c756a247139dafb1846ecf9d3dcd9b56d80847",
+    "OriginalActualOwnerNativeAnchorAffineBind851": "40e59a2fa14b8bedd94b5f28865d0e6ec1ab1f0ab64b3a252c02e34167c98c2f",
+    "OriginalActualWeightedAnnularNative851": "c8f99e19aa0d0af041cbd0ba91279924f6173c86308d2b8d911f993265044d30",
+    "OriginalActualGeneratedAffineMask851": "a6f0d76465e9bed1f4fa27d6ea9b29345228c3648d2f0798ae02a1246f1dadc0",
+    "ActualOldReverseOwnerEnergyReentry432": "8eb83d9f7bc0f1162873fb05ee7a4aec8ad757fa159514dfa737f154fe167cf2",
+    "ActualInnerChosenSeedCount432": "d07b3ef068d85d3863cc62fd110bf5b8fbf1512c4d2ac0a2cf1a8b29fbdd936f"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldReverseOwnerEnergyReentry432": "7f9bfd805de1d8fe32e2a12149f061d22ea5f99af10de47609c190b59de0d902"
+  },
+  "exit": 0,
+  "logSHA256": "c43e56ba54d1106f5011a65171b002c37bbd414a580a9e855d107ff55ab70c3a",
+  "module": "ActualOldReverseOwnerEnergyAxioms432",
+  "objectSHA256": "3d1c7444e2f1968afab2f2e2ff1eec6901afd7ba377b6a846b41310c3df9223b",
+  "sourceSHA256": "8aaa6afe7526ef2145fe32d45965895e687c241f07cedcdb68f5b12b05e5a4ce",
+  "wallSeconds": 7.079218466999009
+}

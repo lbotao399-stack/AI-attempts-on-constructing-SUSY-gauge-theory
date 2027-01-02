@@ -1,0 +1,12 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "OriginalActualPhysicalRowPriceBinding851": "51fb29994e545e99b43074a95e30f56f8fa2e755251d37e2a859f44a6606a31e"
+  },
+  "exit": 0,
+  "logSHA256": "8ea3ddc0243f1c3ada8f502bddfe25a6e397b12c3aa24e528abd1f53492b87a3",
+  "module": "OriginalActualAnnularAffineReserve851",
+  "objectSHA256": "b837af8628eee8738309f3369d2069881798314b991daf570d2194e565c6672a",
+  "sourceSHA256": "f6afe43629c9c0c032065b16760e41af87ed507b9f944f20f4cb0429fe5413ae",
+  "wallSeconds": 315.5518724959984
+}
