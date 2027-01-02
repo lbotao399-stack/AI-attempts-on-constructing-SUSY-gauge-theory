@@ -1,0 +1,23 @@
+Step05ActualNativeFirstSpinPrincipalPhysical432.lean:24:8: warning: This simp argument is unused:
+  actualFirstSpinSlot432
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵S̵p̵i̵n̵S̵l̵o̵t̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵S̵p̵i̵n̵C̵e̵l̵l̵I̵D̵F̵T̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵C̵e̵l̵l̵I̵D̵F̵T̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵S̵p̵i̵n̵P̵r̵i̵n̵c̵i̵p̵a̵l̵P̵h̵a̵s̵e̵4̵3̵2̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲S̲p̲i̲n̲C̲e̲l̲l̲I̲D̲F̲T̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲C̲e̲l̲l̲I̲D̲F̲T̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲S̲p̲i̲n̲P̲r̲i̲n̲c̲i̲p̲a̲l̲P̲h̲a̲s̲e̲4̲3̲2̲,̲ ̲e̲q̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeFirstSpinPrincipalPhysical432.lean:31:8: warning: This simp argument is unused:
+  actualFirstSpinSlot432
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵S̵p̵i̵n̵S̵l̵o̵t̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵S̵p̵i̵n̵C̵e̵l̵l̵D̵F̵T̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵C̵e̵l̵l̵D̵F̵T̵4̵3̵2̵,̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲S̲p̲i̲n̲C̲e̲l̲l̲D̲F̲T̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲C̲e̲l̲l̲D̲F̲T̲4̲3̲2̲,̲
+      actualFirstSpinPrincipalPhase432]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualFirstSpinPhysicalParticleOrigin432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstSpinPhysicalHoleOrigin432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
