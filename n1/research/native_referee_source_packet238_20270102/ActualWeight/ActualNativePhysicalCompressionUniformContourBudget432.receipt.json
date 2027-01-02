@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativePhysicalCompressionUniformContourBudget432",
+  "sourceSHA256": "25f187d946d45c67b483d3d3f2ab5f70031e58de2d6c284be7037b41648d5e55",
+  "logSHA256": "7ace55c85085c1e8bd11da5170f8029246bbd901bff2a324221d60cf13db8c0d",
+  "objectSHA256": "77406d4b73f246248ca8aa984e33411609c001d160ef5d20d9ffb0df45bea547",
+  "directImportObjects": {
+    "ActualNativePhysicalCompressionProductStrengthenedJet432": "1b31765071d7f7c947a0c387c221571fa7a709ddb0366db3690aad0ed25c6724",
+    "ActualOldOrdinaryGramContourInverse432": "a24064e7fd6f0dc8cd8423e6efe84673c442691849b9c5aaa516c018c25f6595"
+  },
+  "exit": 0,
+  "wallSeconds": 19.848921176999283
+}

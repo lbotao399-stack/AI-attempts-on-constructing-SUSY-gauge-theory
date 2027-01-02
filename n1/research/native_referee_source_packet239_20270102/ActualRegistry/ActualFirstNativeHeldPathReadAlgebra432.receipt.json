@@ -1,0 +1,12 @@
+{
+  "module": "ActualFirstNativeHeldPathReadAlgebra432",
+  "sourceSHA256": "0ec3672f919f7ffdd788b5a13b723af102045f8aa218e341f24b9451533d86e5",
+  "logSHA256": "dc7697098406a8d133a995bb17129c81bd0daeeaa44e5b04e1a95f76d4c6bb6a",
+  "objectSHA256": "4006e607330ef7a78dfe79ac38adf1cf8db48323a59a638e04c0b38b4f6e3f92",
+  "directImportObjects": {
+    "ActualFirstNativeHeldFixedPathReadEq432": "420ac778946bb9d2455c2c6696ed5d596f0ad80b297cd4c3a1fd57438ba8c2a3",
+    "ActualThreeListAssignmentReadRegistry432": "f0418cf8e50cb0f6a2cd78b69f7d2928a824ea94de12be6f78cc16b2cc9cd5ae"
+  },
+  "exit": 0,
+  "wallSeconds": 6.48568921599508
+}

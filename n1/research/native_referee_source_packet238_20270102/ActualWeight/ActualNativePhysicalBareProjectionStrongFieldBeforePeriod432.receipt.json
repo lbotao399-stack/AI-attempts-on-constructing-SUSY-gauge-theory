@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativePhysicalBareProjectionStrongFieldBeforePeriod432",
+  "sourceSHA256": "031eaf581f7a38f253957ec9af2c025a2056298984a76747faf44f5ad1a3c58c",
+  "logSHA256": "87c124515f3d582b0b2437b6124b4550983303defe61868994a427980f1ac2ce",
+  "objectSHA256": "3c9f4ff190b042cd76828442f0a302a38dfc058dd88b81a54c532eec4c0ed724",
+  "directImportObjects": {
+    "ActualNativePhysicalStrongBareProjection432": "4451d59137ab6a4107c7bf2dbc4f6fcdceec689bd158285fd1c6f18d50ad12f8",
+    "ActualNativeBareProjectionEvaluatedBudget432": "77dbd86c7f7ff17c73fb88a63902d172338160ab746a20cdbead90e610fb5aca"
+  },
+  "exit": 0,
+  "wallSeconds": 7.49825084299664
+}

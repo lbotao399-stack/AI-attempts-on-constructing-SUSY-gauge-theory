@@ -1,0 +1,15 @@
+{
+  "module": "ActualNativeResidualCompensatorExponentialPrice432",
+  "sourceSHA256": "653eeb3119271064287737b98c81c7f0d77e824f0f00ba98a3d1cefb222d2a8f",
+  "logSHA256": "77def5136bc7fc6e7db07fc081ec4897e5517f0c050e25cd8b9f071ef2aaaffd",
+  "objectSHA256": "6c5d19a8ccc30f5bfaa91d0bd7fc66b4319d7154f8a25cef3798631adcb2adc1",
+  "directImportObjects": {
+    "ActualNativeWeightedShortLongBudget432": "da02ec1bf14dfab186a3380118a6c0b12e016595b5bca953ee00670905e6f201",
+    "ActualNativeShapeWeightedPriceCompare432": "7cabf26155d44f81edf9e18fdaf42d579029a481164bac14e527de59053769b4",
+    "ActualOldNativeGroupedResidualCommonField432": "06f6017d9d3dd704cc4155b0efd09222aa3ecf8ea991dc4741ccfd0dcad58cfa",
+    "ActualNativePhysicalWeightDominatesLift432": "0835917138aeb5e1010512efc16fec3afe0ad7dd51f2912209766d66acb10fb9",
+    "ActualNativePhysicalResidualReach432": "ee2d1d944fce88c3d0384d0befcc3b7e55644de7cd2f66cd6373905d1a9fc836"
+  },
+  "exit": 0,
+  "wallSeconds": 230.87803648699628
+}

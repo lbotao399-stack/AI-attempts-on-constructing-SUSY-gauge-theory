@@ -1,0 +1,73 @@
+ActualFirstFlatRootFrameTangentCore432.lean:42:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldFlatRootFrameGermZero432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualFirstFlatRootFrameTangentCore432.lean:49:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldFlatRootInverseGermZero432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualFirstFlatRootFrameTangentCore432.lean:56:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldFlatRootFrameGermTangent432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualFirstFlatRootFrameTangentCore432.lean:63:28: warning: This simp argument is unused:
+  zero_smul
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵,̵z̵e̵r̵o̵_̵s̵m̵u̵l̵,̵s̵h̵o̵w̵[̲F̲,̲ ̲s̲h̲o̲w̲ (fun _̵:̵F̵i̵n̵ ̵3̵=̵>̵(̵0̵:̵ℝ̵)̵)̵=̵0̵_̲ ̲:̲ ̲F̲i̲n̲ ̲3̲ ̲=̲>̲ ̲(̲0̲ ̲:̲ ̲ℝ̲)̲)̲ ̲=̲ ̲0̲ from r̵f̵l̵,̵a̵c̵t̵u̵a̵l̵F̵r̵a̵m̵e̵E̵x̵p̵A̵t̵Z̵e̵r̵o̵4̵3̵2̵]̵r̲f̲l̲,̲ ̲a̲c̲t̲u̲a̲l̲F̲r̲a̲m̲e̲E̲x̲p̲A̲t̲Z̲e̲r̲o̲4̲3̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstFlatRootFrameTangentCore432.lean:64:28: warning: This simp argument is unused:
+  zero_smul
+
+Hint: Omit it from the simp argument list.
+  simp [̵G̵,̵z̵e̵r̵o̵_̵s̵m̵u̵l̵,̵s̵h̵o̵w̵[̲G̲,̲ ̲s̲h̲o̲w̲ (fun _̵:̵F̵i̵n̵ ̵3̵=̵>̵(̵0̵:̵ℝ̵)̵)̵=̵0̵_̲ ̲:̲ ̲F̲i̲n̲ ̲3̲ ̲=̲>̲ ̲(̲0̲ ̲:̲ ̲ℝ̲)̲)̲ ̲=̲ ̲0̲ from r̵f̵l̵,̵a̵c̵t̵u̵a̵l̵F̵r̵a̵m̵e̵E̵x̵p̵A̵t̵Z̵e̵r̵o̵4̵3̵2̵]̵r̲f̲l̲,̲ ̲a̲c̲t̲u̲a̲l̲F̲r̲a̲m̲e̲E̲x̲p̲A̲t̲Z̲e̲r̲o̲4̲3̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstFlatRootFrameTangentCore432.lean:84:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualFirstFlatRootFrameTangentCore432.lean:86:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldFlatRootInverseGermTangent432`:
+  [Fintype I]
+  [Nonempty I]
+  [DecidableEq I]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [Nonempty I] [DecidableEq I] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualFirstFlatRootFrameTangentCore432.lean:94:28: warning: This simp argument is unused:
+  zero_smul
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵,̵z̵e̵r̵o̵_̵s̵m̵u̵l̵,̵s̵h̵o̵w̵[̲F̲,̲ ̲s̲h̲o̲w̲ (fun _̵:̵F̵i̵n̵ ̵3̵=̵>̵(̵0̵:̵ℝ̵)̵)̵=̵0̵_̲ ̲:̲ ̲F̲i̲n̲ ̲3̲ ̲=̲>̲ ̲(̲0̲ ̲:̲ ̲ℝ̲)̲)̲ ̲=̲ ̲0̲ from r̵f̵l̵,̵a̵c̵t̵u̵a̵l̵F̵r̵a̵m̵e̵E̵x̵p̵A̵t̵Z̵e̵r̵o̵4̵3̵2̵]̵r̲f̲l̲,̲ ̲a̲c̲t̲u̲a̲l̲F̲r̲a̲m̲e̲E̲x̲p̲A̲t̲Z̲e̲r̲o̲4̲3̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstFlatRootFrameTangentCore432.lean:95:28: warning: This simp argument is unused:
+  zero_smul
+
+Hint: Omit it from the simp argument list.
+  simp [̵G̵,̵z̵e̵r̵o̵_̵s̵m̵u̵l̵,̵s̵h̵o̵w̵[̲G̲,̲ ̲s̲h̲o̲w̲ (fun _̵:̵F̵i̵n̵ ̵3̵=̵>̵(̵0̵:̵ℝ̵)̵)̵=̵0̵_̲ ̲:̲ ̲F̲i̲n̲ ̲3̲ ̲=̲>̲ ̲(̲0̲ ̲:̲ ̲ℝ̲)̲)̲ ̲=̲ ̲0̲ from r̵f̵l̵,̵a̵c̵t̵u̵a̵l̵F̵r̵a̵m̵e̵E̵x̵p̵A̵t̵Z̵e̵r̵o̵4̵3̵2̵]̵r̲f̲l̲,̲ ̲a̲c̲t̲u̲a̲l̲F̲r̲a̲m̲e̲E̲x̲p̲A̲t̲Z̲e̲r̲o̲4̲3̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualOldFlatRootFrameGermTangent432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldFlatRootInverseGermTangent432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

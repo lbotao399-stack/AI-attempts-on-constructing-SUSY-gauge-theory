@@ -1,0 +1,10 @@
+ActualFirstCompactLogLieTangent432.lean:24:26: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  simp [mul_ite,̵e̵q̵_̵c̵o̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualFirstCompactLogLieTangent432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

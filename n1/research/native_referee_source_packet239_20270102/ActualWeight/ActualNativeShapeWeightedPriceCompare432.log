@@ -1,0 +1,14 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualNativeShapeWeightedPriceCompare432.lean:38:11: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualNativeShapeWeightedPriceCompare432.lean:44:11: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualNativeShapeWeightedPriceCompare432.lean:53:52: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualNativeShapeWeightedPriceCompare432.lean:53:52: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualNativeShapeWeightedPriceCompare432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeSquaredLengthExponentialReserve432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

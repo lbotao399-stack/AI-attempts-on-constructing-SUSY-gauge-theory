@@ -1,0 +1,8 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualNativeLocalSmoothCorrectorContourSupplier432.lean:25:8: warning: Variable name `Read` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualNativeLocalSmoothCorrectorContourSupplier432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

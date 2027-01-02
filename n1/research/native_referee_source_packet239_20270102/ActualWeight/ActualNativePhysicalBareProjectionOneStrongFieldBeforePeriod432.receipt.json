@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativePhysicalBareProjectionOneStrongFieldBeforePeriod432",
+  "sourceSHA256": "2abf93dab8dd007c7ff3650e34277e310afeaead14e281d55f96dd4559dff3f6",
+  "logSHA256": "db5d7b293345bc8b476ec1b75963ec71df672ce0bfdda5a6ababaaa970c1ea1f",
+  "objectSHA256": "274f14da4e08291a636e4deadeffa7f6aadcb14dcb761cff9d668196d255658c",
+  "directImportObjects": {
+    "ActualNativePhysicalBareProjectionStrongFieldBeforePeriod432": "3c9f4ff190b042cd76828442f0a302a38dfc058dd88b81a54c532eec4c0ed724",
+    "ActualNativeLocalPrimitivePhysicalFieldsOnly432": "3499bc696056c785ac665bd6b996caadb3f983119039658f8e6801deb32dc3c3"
+  },
+  "exit": 0,
+  "wallSeconds": 6.265153165004449
+}

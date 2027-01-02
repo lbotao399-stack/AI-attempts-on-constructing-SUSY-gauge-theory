@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeFixedHeldRoleReadRegistry432",
+  "sourceSHA256": "35baec15c046a0f78a71697b8d121920b1c616bc83ade6cc5ccc2c0da9b6c405",
+  "logSHA256": "841661c70cafdc7495c444187b4c0408994ebff303356bafdb96473362e20f35",
+  "objectSHA256": "ff800b4ddf6e7f784b3630f539f8246cf092c433e092b71eeae7a5844c714dc6",
+  "directImportObjects": {
+    "ActualOldNativeFirstPhysicalFixedObserver432": "0d0716fc7e6b938d1dbb9acef946c416629bc996240d2e2d897f3ad6564b1200",
+    "ActualThreeListAssignmentReadRegistry432": "f0418cf8e50cb0f6a2cd78b69f7d2928a824ea94de12be6f78cc16b2cc9cd5ae"
+  },
+  "exit": 0,
+  "wallSeconds": 6.517557173996465
+}

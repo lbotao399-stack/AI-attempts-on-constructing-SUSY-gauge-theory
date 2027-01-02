@@ -1,0 +1,13 @@
+'Step17Source.Occupied.HardTwo.actualFirstNativeAffineRadiiGeometry432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstNativeAffineRadiiLinear432' depends on axioms: [propext]
+'Step17Source.Occupied.HardTwo.actualFirstNativeGeneratedHtreeRatePositive432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstNativeAffineE1RadiiLinear432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstNativeAffineRadiiPriceTendsto432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

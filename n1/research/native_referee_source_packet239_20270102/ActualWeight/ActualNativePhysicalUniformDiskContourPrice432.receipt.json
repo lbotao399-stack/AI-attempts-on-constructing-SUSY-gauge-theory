@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativePhysicalUniformDiskContourPrice432",
+  "sourceSHA256": "ca0cc7ef6539797eb815e16f5ea34c3d7b1e77a0798584792c0c0f599cf5593f",
+  "logSHA256": "9686d8c47deb4e9b92e91a965bcce64421ec49f36945ad4ea7fb502090af6223",
+  "objectSHA256": "da14333d39886cc990cd4e30b9a949d7434650218151fc4957263cc9d20f4bae",
+  "directImportObjects": {
+    "ActualNativePhysicalCompressionUniformContourBudget432": "77406d4b73f246248ca8aa984e33411609c001d160ef5d20d9ffb0df45bea547"
+  },
+  "exit": 0,
+  "wallSeconds": 6.364302932997816
+}
