@@ -1,0 +1,30 @@
+-- Insert immediately after actualExplicitMasterRawBadClearanceJan02, in
+-- its same parameters / namespace. Import ActualOldSignedPhysicalFaceIncident432.
+-- Source-only until direct master dependencies are replayed.
+theorem actualExplicitMasterRawBadExteriorJan02
+    (hBad:BadSelected=actualExplicitMasterRawBadSitesJan02)
+    (hSites:∀s0:Seed,sites s0=seedSitesActual (seedIso s0))
+    (hr:0≤r)(htc:0≤v.tc)(x:Site M.val)
+    (hFar:∀s:Seed,∀p∈sites s,2*r<dist (toNativeSite x) p):
+    ∀i j:Fin 4,chord (plaquetteGroup V x i j)≤v.tc:=by
+  classical
+  apply actualOldNativeOrderedPlaquetteChord432 V x v.tc htc
+  intro i j hij
+  let q:RegisteredFace M.val:=(x,⟨{i,j},Finset.card_pair (ne_of_lt hij)⟩)
+  have haxes:orderedFaceAxis q.2 0=i ∧ orderedFaceAxis q.2 1=j:=by
+    constructor
+    · simp [q,orderedFaceAxis,Finset.min'_pair,min_eq_left hij.le]
+    · simp [q,orderedFaceAxis,Finset.max'_pair,max_eq_right hij.le,
+        show (1:Fin 2)≠0 by decide]
+  have hq:chord (Xseed.coarseGroup q)≤v.tc:=by
+    by_contra! hb
+    obtain ⟨s,hs⟩:=actualExplicitMasterRawBadSeedJan02 hBad hSites q hb
+    change toNativeSite x∈sites s at hs
+    have hfar:=hFar s (toNativeSite x) hs
+    rw [dist_self] at hfar
+    linarith
+  change chord (plaquetteGroup
+    (actualOldOrdinarySignedNativeField432 M C.cutC V actualFirstIdentityChannel432)
+      x (orderedFaceAxis q.2 0) (orderedFaceAxis q.2 1))≤v.tc at hq
+  rw [actualOldOrdinarySignedNativeFieldIdentity432,haxes.1,haxes.2] at hq
+  exact hq
