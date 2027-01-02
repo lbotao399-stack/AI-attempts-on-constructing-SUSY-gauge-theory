@@ -186,3 +186,17 @@ the signed integrand still needs actual integrability and the genuine
 compatible local population and numeric product. No all-depth
 population, physical cap or native replay of the direct compiler
 is claimed here.
+
+The selected owner fiber is furthermore explicitly equivalent to the
+already-declared class Used subtype, preserving the underlying native
+coordinate exactly in both directions; the scaled principal covariance
+block is entrywise the same chart covariance under this equivalence.
+`actualExplicitMasterBranchDensityFiberIntegralJan02` specializes
+the tracked `ActualLemma11ReferenceComponentArrays432` product-measure
+Fubini donor (blob 0e97935cd5a813292e6ad00575d190e5c3969f73) to the
+actual branch owner sigma-fiber equivalence and previous density factor.
+It is a source-only integral receiver for a product of given local
+functions on the common branch coordinate law. The original physical
+signed coefficient factorization, same-chart numerical values,
+integrability estimates and population are separate actual source
+obligations; this receiver cannot discharge them.
