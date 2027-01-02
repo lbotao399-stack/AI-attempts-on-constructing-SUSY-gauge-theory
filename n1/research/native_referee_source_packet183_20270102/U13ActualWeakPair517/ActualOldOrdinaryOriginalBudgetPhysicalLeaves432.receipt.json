@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldOrdinaryOriginalBudgetPhysicalLeaves432",
+  "sourceSHA256": "f4a78695b980f170579bed5ea8e2cc2db0ebfdd40611bb8de6bd882e2c530f1a",
+  "logSHA256": "013de83c411ec75ea5eecd6103d50f03ef3f19dfb21fe097bbfddc832cc7ed7c",
+  "objectSHA256": "d7fef25e8b8cc4d070c87ea0f82e5e2da6d0e422891343e8553854d87da6d373",
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Exact original column/band finite constants and linear slopes; both incoming and outgoing use actual leaf formulas."
+}

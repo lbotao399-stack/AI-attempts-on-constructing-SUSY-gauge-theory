@@ -1,0 +1,1 @@
+Exact common one-particle unitary carries native Fourier CAR generators with distinct literal paired charges; full arbitrary exterior anti-reader transforms by entrywise conjugate of same matrix under cut block and charge-intertwining hypotheses. No independent source phase or actual donor equality yet.

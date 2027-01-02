@@ -1,0 +1,20 @@
+Step05ActualNativeP2RowLiftedRead432.lean:27:42: warning: This simp argument is unused:
+  rawTopNativeSignedLiftOrigin432
+
+Hint: Omit it from the simp argument list.
+  simp [hb,̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵S̵i̵g̵n̵e̵d̵L̵i̵f̵t̵O̵r̵i̵g̵i̵n̵4̵3̵2̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeP2RowLiftedRead432.lean:27:77: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Step05ActualNativeP2RowLiftedRead432.lean:27:77: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.rawTopNativeSignedLiftInverseSiteRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeP2RowLiftedFine432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeP2RowLiftedNoise432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

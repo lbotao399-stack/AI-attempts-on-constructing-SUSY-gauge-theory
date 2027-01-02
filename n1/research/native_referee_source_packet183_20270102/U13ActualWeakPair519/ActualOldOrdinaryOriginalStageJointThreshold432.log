@@ -1,0 +1,5 @@
+ActualOldOrdinaryOriginalStageJointThreshold432.lean:39:11: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalStageJointThreshold432.lean:43:11: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+'Step17Source.Occupied.Marked.ActualOldOrdinaryOriginalBudget432.actualStageJointThreshold432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

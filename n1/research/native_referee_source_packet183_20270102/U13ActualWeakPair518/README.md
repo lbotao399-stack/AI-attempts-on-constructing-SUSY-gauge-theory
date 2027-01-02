@@ -1,0 +1,1 @@
+Actual original complete product tree linear budget, same stationary B and Stokes price, finite positive threshold before field and period. Strict native and B7 peer. No physical actual envelope gate claim.
