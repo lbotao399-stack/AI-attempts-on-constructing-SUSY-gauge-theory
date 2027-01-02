@@ -1,0 +1,8 @@
+'XuGap.ActualWickGeneratedBase851.actualCanonicalAllTargets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickGeneratedBase851.actualAssignedAllTargets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualWickGeneratedBase851.actualGeneratedPayloadAllTargets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickGeneratedBase851.actualOriginalFiniteBaseAllTargetsBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

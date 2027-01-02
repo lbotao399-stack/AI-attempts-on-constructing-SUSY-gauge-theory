@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/native_referee_source_packet142_20261231/OriginalActualWickAllOutputBound851.lean",
+  "tracked_source_git_blob": "cf837f12cb62c4f8d6bdc04e9145a4278677daec",
+  "scope": "Exact tracked original all-target canonical open collision, assigned/generated fixed path, original finite total output bound, on compiled original20. Not the corrected whole actual master or sharp analytic path suppliers.",
+  "source_sha256": "723efa346a34e502de5cda71413488f11b1c94e4b689c581596869832171858b",
+  "log_sha256": "b8922e9afb647bae7295173ea411c74c5856001dae8ef812dc08f45d39aa51fe",
+  "axiom_reports": 4,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}
