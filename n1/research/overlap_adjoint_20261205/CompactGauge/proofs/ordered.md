@@ -338,7 +338,7 @@ strictly positive before its exterior sign. The third group
 adds no curvature. Thus a nonzero joint test exists in every
 positive Lie dimension.
 
-## Restriction, adjoint and exchange
+## Restriction and adjoint exchange
 
 Use separate labels also for equal profiles, commuting variables
 on even spectators, exterior variables on odd spectators and

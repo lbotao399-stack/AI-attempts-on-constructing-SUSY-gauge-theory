@@ -1,6 +1,6 @@
 # Author score for compact gauge groups
 
-**51.66/100** · 50/103 obligations · 缺乏交叉检验
+**52.26/100** · 53/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. Independent review is absent on every row.
 See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
@@ -11,7 +11,7 @@ See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 | B | 5.46 | 12 | 8/21 |
 | C | 23 | 32 | 14/19 |
 | D | 2 | 16 | 8/20 |
-| E | 9.2 | 20 | 11/24 |
+| E | 9.8 | 20 | 14/24 |
 | F | 0 | 8 | 0/10 |
 
 | Gate | Weight | Self-assessment | Cross-check |
@@ -103,11 +103,11 @@ See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 | E12.2 | 0.8 | Open | 缺乏交叉检验 |
 | E13.1 | 0.2 | Accepted in [products.md](proofs/products.md), [endpoints.md](proofs/endpoints.md) | 缺乏交叉检验 |
 | E13.2 | 0.8 | Open | 缺乏交叉检验 |
-| E14.1 | 0.2 | Open | 缺乏交叉检验 |
+| E14.1 | 0.2 | Accepted in [stress.md](proofs/stress.md) | 缺乏交叉检验 |
 | E14.2 | 0.8 | Open | 缺乏交叉检验 |
-| E15.1 | 0.2 | Open | 缺乏交叉检验 |
+| E15.1 | 0.2 | Accepted in [stress.md](proofs/stress.md) | 缺乏交叉检验 |
 | E15.2 | 0.8 | Open | 缺乏交叉检验 |
-| E16.1 | 0.2 | Open | 缺乏交叉检验 |
+| E16.1 | 0.2 | Accepted in [ordered.md](proofs/ordered.md) | 缺乏交叉检验 |
 | E16.2 | 0.8 | Open | 缺乏交叉检验 |
 | F01 | 0.5 | Open | 缺乏交叉检验 |
 | F02 | 1 | Open | 缺乏交叉检验 |
