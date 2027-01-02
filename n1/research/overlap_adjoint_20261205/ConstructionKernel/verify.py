@@ -17,7 +17,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 PROJECT = HERE.parents[1] / "mass_gap_formal_20261227"
-ENTRY = "Su2Construction.Schur"
+ENTRY = "Su2Construction.Quartic"
 APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Construction.Hits", "Su2Construction.CollarTerms", "Su2Construction.HaarStatement",
          "Su2Construction.Range", "Su2Construction.LocalStatement",
@@ -253,12 +253,40 @@ APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Schur.Transpose",
          "Su2Schur.Whole",
          "Su2Schur.Statement",
-         "Su2Construction.SchurStatement")
-LOCK = "07070e401cac1fd56567575a72efd07fdd5627c2a429ded907da50f5aa55cbdc"
-REPLAY = "46f8ddf3d605c1b934717af26a5348bbbdc9c90bf3291afe14602a164c81d7c3"
+         "Su2Construction.SchurStatement",
+         "Su2Joint.Reverse",
+         "Su2Weighted.Inverse",
+         "Su2Mass.VacuumProduct",
+         "Su2Scalar.Reality",
+         "Su2Scalar.Orientation",
+         "Su2Scalar.Subtraction",
+         "Su2Schur.Uniform",
+         "Su2Quartic.Read",
+         "Su2Quartic.Law",
+         "Su2Quartic.Pairing",
+         "Su2Quartic.Entries",
+         "Su2Quartic.Exterior",
+         "Su2Quartic.Partition",
+         "Su2Quartic.Expectation",
+         "Su2Quartic.Cumulant",
+         "Su2Quartic.Covariance",
+         "Su2Quartic.Decay",
+         "Su2Quartic.PairBound",
+         "Su2Quartic.Anchor",
+         "Su2Quartic.Hybrid",
+         "Su2Quartic.Difference",
+         "Su2Quartic.Inverse",
+         "Su2Quartic.SchurDifference",
+         "Su2Quartic.Endpoints",
+         "Su2Quartic.FiberChords",
+         "Su2Quartic.HybridExtension",
+         "Su2Quartic.Statement",
+         "Su2Construction.QuarticStatement")
+LOCK = "60f9d6822d81b765a56df1fc8d4ca750c57d019c769b60e5a5ef4a2129a774b5"
+REPLAY = "f23c857d8492e8b1ee5d12ed89a8ba53fbbd565507528397e17591ca9e6e4c96"
 MANIFEST = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
-TARGET = "XuGap.Su2Construction.schur_construction"
-GOAL = "XuGap.Su2Construction.SchurConstruction"
+TARGET = "XuGap.Su2Construction.quartic_construction"
+GOAL = "XuGap.Su2Construction.QuarticConstruction"
 PROHIBITED = re.compile(r"\b(sorry|admit|sorryAx|axiom|unsafe|partial|opaque|native_decide|ofReduceBool|"
                         r"ofReduceNat|reduceBool|reduceNat|extern|implemented_by|initialize|debug|run_tac|"
                         r"run_cmd|run_meta|elab|macro|macro_rules|elab_rules)\b")
@@ -316,7 +344,7 @@ def dependencies(directory, lean):
         require(command(["git", "rev-parse", "HEAD"], pkg) == p["rev"], f"wrong dependency {pkg}")
         lib = (pkg / ".lake/build/lib/lean").resolve()
         if lib.is_dir():
-            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "Su2Spatial", "Su2Mass", "Su2Block", "Su2Iteration", "Su2Joint", "Su2Fine", "Su2Weighted", "Su2Scalar", "Su2Network", "Su2Schur", "SeaRoots"):
+            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "Su2Spatial", "Su2Mass", "Su2Block", "Su2Iteration", "Su2Joint", "Su2Fine", "Su2Weighted", "Su2Scalar", "Su2Network", "Su2Schur", "Su2Quartic", "SeaRoots"):
                 require(not (lib / top).exists() and not (lib / (top + ".olean")).exists(),
                         f"project objects in {lib}")
             libs.append(lib)
@@ -366,7 +394,7 @@ def compile_graph(lean, libs, stage, texts, graph, jobs):
                     apart[name] = data
                 order.done(name)
                 count += 1
-                if count % 30 == 0 or name.startswith(("Su2Schur.", "Su2Network.", "Su2Scalar.", "Su2Weighted.", "Su2Fine.", "Su2Joint.", "Su2Iteration.", "Su2Block.", "Su2Mass.", "Su2Spatial.", "Su2Construction.", "Su2Thermal.")):
+                if count % 30 == 0 or name.startswith(("Su2Quartic.", "Su2Schur.", "Su2Network.", "Su2Scalar.", "Su2Weighted.", "Su2Fine.", "Su2Joint.", "Su2Iteration.", "Su2Block.", "Su2Mass.", "Su2Spatial.", "Su2Construction.", "Su2Thermal.")):
                     print(f"[{count}/{len(graph)}] {name}", flush=True)
     return apart
 

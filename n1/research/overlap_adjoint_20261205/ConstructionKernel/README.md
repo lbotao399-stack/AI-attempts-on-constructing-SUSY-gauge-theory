@@ -25,9 +25,10 @@ the [marked locality laws](Su2Weighted/Statement.lean),
 the [finite Pfaffian normalization](Su2Scalar/Statement.lean),
 the [rooted logarithm](Su2Network/Statement.lean),
 the [fine integral with sources](Su2Schur/Statement.lean),
-the [combined statement](Su2Construction/SchurStatement.lean), its [joint proof](Su2Construction/Schur.lean)
+the [conditional fourth coefficient](Su2Quartic/Statement.lean),
+the [combined statement](Su2Construction/QuarticStatement.lean), its [joint proof](Su2Construction/Quartic.lean)
 and the [clause mapping](scope.tsv) together. The conclusion
-`XuGap.Su2Construction.schur_construction : SchurConstruction` takes no inputs.
+`XuGap.Su2Construction.quartic_construction : QuarticConstruction` takes no inputs.
 Its original finite part applies at **every** fixed even equal-sided lattice,
 spacing $a>0$, $\beta\geq 0$ and real $m\geq 0$. Its massless and residual
 specializations have exactly the same definitions of the links, slots and sources.
@@ -627,6 +628,62 @@ and the reading of this same polynomial equals the original integral.
 The proof controls the first fine integration. Iterated uniform
 estimates on interacting normalized densities remain open.
 
+### The fourth Grassmann coefficient on a fixed coarse fiber
+
+Fix the coarse field $V$. The [real density](Su2Quartic/Law.lean) is the
+original gauge weight multiplied by $3^{-6n^4}$ and the ordered Pfaffian
+of the augmented fine matrix in C04. The [partition](Su2Quartic/Partition.lean)
+is its integral over the free Haar links. It is positive precisely when
+some reconstruction has nonzero gauge weight. Otherwise the entire
+unnormalized polynomial vanishes.
+
+For a positive partition take the normalized expectation with this density.
+For four ordered retained slots $i,j,k,r$, the
+[raw normalized coefficient](Su2Quartic/Coefficients.lean) is the expectation
+of the following expression in the Schur complement, called
+$\mathtt{responseMatrix}$ in the code.
+
+$$
+\mathtt{responseMatrix}_{ij}\mathtt{responseMatrix}_{kr}
+-\mathtt{responseMatrix}_{ik}\mathtt{responseMatrix}_{jr}
++\mathtt{responseMatrix}_{ir}\mathtt{responseMatrix}_{jk}.
+$$
+
+The [exact quadratic removal](Su2Quartic/Projection.lean) replaces these
+three products by their bilinear covariances. Its inverse restores the
+full exterior polynomial. Any of the [six slot coincidences](Su2Quartic/Coincidence.lean)
+annihilates all four readings. Integrating the retained variables gives
+the [unlifted physical Pfaffian](Su2Quartic/Marginal.lean) with the
+original gauge weight at every field, including a singular fine matrix.
+
+For two independent fields $U,W$ with this same lifted law,
+[twice each covariance](Su2Quartic/Replica.lean) equals the expectation
+of the product of the two entry differences between $U$ and $W$.
+Let $s$ be the rate from C03 and $d(i,j)$ the periodic fine distance
+between the two retained roots. Here $\mathtt{pairCov}_{ijkr}$ is the
+bilinear covariance of the $ij$ and $kr$ entries. The constant
+$\mathtt{reducedCost}(s)$ bounds the weighted row of the Schur complement.
+The [integrated row estimate](Su2Quartic/PairBound.lean)
+at fixed $i,k$ is
+
+$$
+\sum_{\substack{j,r\\\mathrm{retained\ slots}}}
+|\mathtt{pairCov}_{ijkr}|\,e^{s(d(i,j)+d(k,r))}
+\le 2\,\mathtt{reducedCost}(s)^2.
+$$
+
+The [two-ended estimate](Su2Quartic/Endpoints.lean) compares any two
+admitted endpoints directly. The weighted matrix sign estimate costs
+$41536$. Passing to the massive matrix contributes $20768|1-m|$
+times the Wilson variation. The [solved link](Su2Quartic/Solved.lean)
+costs at most two extra lattice steps. Each entry consequently has a
+[continuous extension](Su2Quartic/HybridExtension.lean) to the full
+product with at most twice the same weighted variation bound.
+
+C07.2 still requires control between $i$ and $k$ under the interacting
+measure. The [rooted estimate](Su2Quartic/Trees.lean) gives the explicit
+cost of summing all three pairings once that decay is available.
+
 ## Independent research metric
 
 [The 103 gates](../../overlap_construction_lean_coverage_20261230/GATES.md)
@@ -644,7 +701,7 @@ This diagnostic leaves all scientific assessments and grades unchanged.
 | 20 | All 103 leaves in one unconditional physical theorem with the same history and a fresh kernel replay. No partial award. |
 
 A route alternative fills the common obligation only once. In A05 the direct proof
-settles the choice in clause 1 through clause 2. The 97 covered clause slots include
+settles the choice in clause 1 through clause 2. The 99 covered clause slots include
 that alternative, not a separate proof about the native regulator. A06 proves both
 finite-matrix sufficiency and removal of the auxiliary polynomial.
 A09 has clause components only. Clause 2 already had a component in the
@@ -666,11 +723,11 @@ Their kernel closures have not all been rebuilt here.
 
 $$
 \frac{265}{12}\frac1{10}=\frac{53}{24},\qquad
-\frac{475}{120}+\frac{63}{10}+\frac{42}{5}+0=\frac{2239}{120}.
+\frac{483}{120}+\frac{63}{10}+\frac{42}{5}+0=\frac{2247}{120}=\frac{749}{40}.
 $$
 
 [Current table](score.tsv) · twenty gates A01–A08, B01, B04–B06, C01–C06, C08 and C10 of combined weight 21.
-The joint replay covers these twenty and the stated A09, B03 and B07 components. The full-theory award remains zero.
+The joint replay covers these twenty and the stated A09, B03, B07 and C07 components. The full-theory award remains zero.
 
 ## Reproduction
 
@@ -688,12 +745,12 @@ python3 -I -B -W error tests.py
 
 [Verification log](receipt.txt). The first run rebuilt 797 project modules
 at trust level zero in an empty directory. After checking the unchanged
-source and object digests, the extension compiled the 31 additional
+source and object digests, the extensions compiled 31 and then 38 additional
 modules at the same trust level. Every newly exposed statement dependency
 was also compiled independently. All independent objects matched byte for
 byte. The command above does a clean rebuild of the whole tree. [Replay](Replay.lean)
 read the objects as data, checked the root type and the use of each supplier, and
-sent 57,296 constants from 4,699 modules through an empty kernel environment.
+sent 57,525 constants from 4,737 modules through an empty kernel environment.
 Only `propext`, `Classical.choice` and `Quot.sound` occurred. This is a second run
 of the Lean kernel, using the method of the [existing verifier](../../gap_of_theory_20261227/Replay.lean).
 It is not a second kernel implementation. The short score command checks the

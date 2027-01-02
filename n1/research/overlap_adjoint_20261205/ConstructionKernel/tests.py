@@ -36,6 +36,10 @@ rejects(calculate, weights, clauses, {**baseline, "B06": {1, 3}}, complete, comp
 if "B07" in complete or reviewed["B07"] != {1, 3, 4}:
     raise RuntimeError("limit of the negative part gives no positivity")
 rejects(calculate, weights, clauses, baseline, complete, complete | {"B07"})
+if "C07" in complete or reviewed["C07"] != {1, 3}:
+    raise RuntimeError("the two-anchor estimate does not supply decay between anchors")
+rejects(calculate, weights, clauses, baseline, complete | {"C07"}, complete)
+rejects(calculate, weights, clauses, baseline, complete, complete | {"C07"})
 if "C04" not in complete or reviewed["C04"] != {1, 2, 3}:
     raise RuntimeError("source polynomial, zero modes and common domain")
 for missed in (1, 2, 3):
@@ -65,7 +69,7 @@ rejects(calculate, weights, clauses, {**baseline, "C08": {1, 3}}, complete, comp
 if "A09" in complete or "A09" not in score["COMPONENTS"]:
     raise RuntimeError("missing nonzero-flux comparison")
 rejects(calculate, weights, clauses, baseline, complete, complete | {"A09"})
-if calculate(weights, clauses, baseline, complete, complete)[1] != Fraction(2239, 120):
+if calculate(weights, clauses, baseline, complete, complete)[1] != Fraction(2247, 120):
     raise RuntimeError("finite scope")
 rejects(calculate, weights, clauses, baseline, empty, {"A01"})
 rejects(calculate, weights, clauses, baseline, complete, {"E15.2"})
@@ -79,4 +83,4 @@ with tempfile.TemporaryDirectory() as temp:
     rejects(verify["checked"], fake, verify["LOCK"])
     fake.write_bytes((HERE / "Replay.lean").read_bytes() + b" ")
     rejects(verify["checked"], fake, verify["REPLAY"])
-print("PASS baseline, connected scope, all-gates ceiling, twenty invalid scope cases and two modified inputs")
+print("PASS baseline, connected scope, all-gates ceiling, twenty-two invalid scope cases and two modified inputs")

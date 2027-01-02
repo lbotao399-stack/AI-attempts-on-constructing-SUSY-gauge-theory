@@ -20,9 +20,9 @@ PINS = {
     COVERAGE / "coverage.py": "ed17294952f33941f3defd613e2296071bca000aa7b8416ffecebe190e9a29b3",
     COVERAGE / "CLAUSES.tsv": "d5f865d2737236a3b11e0ef16d42338e9c84b3342eea2064428141246638dbff",
     COVERAGE / "witnesses.tsv": "44d85fd2a0b1f687221a118f7c388e7d747d7aeac2d69951fe9ba7c3a5c32c6a",
-    HERE / "scope.tsv": "c421aaa0d75ea5da8bb9a2d21cb49f1ce51933bfb37a0a6697d9cb91e1fa61c5",
-    HERE / "verify.py": "9c204717593deb01c4b23c7867f334c97e13a8719977c5caafc999c7a90712e4",
-    HERE / "receipt.txt": "c70093456f55fb539f6317032f11db97d8773d72fdf30d4fb7634360c9e92e22",
+    HERE / "scope.tsv": "345e473cf74482556204e0138dc67777e6e0d6d3ac5adb3a5817ed0021def1b3",
+    HERE / "verify.py": "f8a9725dd5387d30c1d63cf0905e26fe7eb13ae345edbbc299a90ebb8a62dfd9",
+    HERE / "receipt.txt": "e67496ebaeca0f783a667a0d09c6a65fbb443d36c55684f434a2682acc53872f",
 }
 # Only the following suppliers and scope assignments have been inspected.
 # No declaration discovery, file count or imported result can promote a gate.
@@ -52,6 +52,7 @@ CONNECTED = {
 
 # These suppliers carry clause-level results but no whole-gate credit.
 COMPONENTS = {
+    "C07": ("proveQuarticLaw",),
     "B07": ("proveInfiniteVolume",),
     "B03": ("proveTimeLaw", "proveSmearLaw"),
     "A09": ("proveCenterLaw", "provePhysicalAxialLaw", "proveAxialLaw"),
@@ -115,6 +116,7 @@ def scope(clauses):
     proof += "\n" + (HERE / "Su2Construction/Scalar.lean").read_text()
     proof += "\n" + (HERE / "Su2Construction/Network.lean").read_text()
     proof += "\n" + (HERE / "Su2Construction/Schur.lean").read_text()
+    proof += "\n" + (HERE / "Su2Construction/Quartic.lean").read_text()
     require(not (CONNECTED.keys() & COMPONENTS.keys()), "ambiguous scope")
     reviewed = {**CONNECTED, **COMPONENTS}
     replay = (HERE / "Replay.lean").read_text()
@@ -209,6 +211,14 @@ def scope(clauses):
                  "route_realized", "Budget.tail", "Budget.degree", "physical_blocks", "common_radius",
                  "chart_coefficients", "image_actual", "simultaneous"):
         require(f"`XuGap.Su2Construction.Schur.{name}," in replay, name)
+    for name in ("proveConditionalLaw", "proveConnectedLaw", "provePhysicalLaw", "proveRowLaw",
+                 "proveDifferenceLaw", "density_real", "density_pos", "partition_pos", "absent",
+                 "connected_read", "unnormalized_four", "raw_four", "centered_four", "raw_split",
+                 "connected_vertex", "repeated", "reconstruct", "physical_read", "field_identity",
+                 "marginal", "marginal_ratio", "original_replicas", "covariance_row", "finite_bound",
+                 "rooted_replica", "mixed_polarity", "change_massive", "entry_difference",
+                 "solved_color", "fiber_response", "any_hybrid"):
+        require(f"`XuGap.Su2Construction.Quartic.{name}," in replay, name)
     return mapped
 
 
@@ -243,8 +253,8 @@ def audit():
     receipt = (HERE / "receipt.txt").read_text()
     digest = hashlib.sha256((HERE / "sources.json").read_bytes()).hexdigest()
     require(receipt.rstrip().endswith("source lock " + digest), "wrong replayed sources")
-    require("the kernel accepts XuGap.Su2Construction.schur_construction : "
-            "XuGap.Su2Construction.SchurConstruction" in receipt, "no replay")
+    require("the kernel accepts XuGap.Su2Construction.quartic_construction : "
+            "XuGap.Su2Construction.QuarticConstruction" in receipt, "no replay")
     w, clauses, checked = population()
     _, baseline = calculate(w, clauses, checked, set(), set())
     require(baseline == Fraction(53, 24), "baseline")

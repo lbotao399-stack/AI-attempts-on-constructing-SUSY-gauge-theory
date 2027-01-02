@@ -154,9 +154,9 @@ def replay (newConstants : Std.HashMap Name ConstantInfo) (env : Kernel.Environm
 end Lean.KReplay
 open Lean System
 
-def theoremName := `XuGap.Su2Construction.schur_construction
-def entry := `Su2Construction.Schur
-def statement := `XuGap.Su2Construction.SchurConstruction
+def theoremName := `XuGap.Su2Construction.quartic_construction
+def entry := `Su2Construction.Quartic
+def statement := `XuGap.Su2Construction.QuarticConstruction
 def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statement,
   `Su2Construction.Hits, `Su2Construction.CollarTerms, `Su2Construction.HaarStatement,
   `Su2Construction.Range, `Su2Construction.LocalStatement,
@@ -392,7 +392,35 @@ def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statemen
   `Su2Schur.Transpose,
   `Su2Schur.Whole,
   `Su2Schur.Statement,
-  `Su2Construction.SchurStatement]
+  `Su2Construction.SchurStatement,
+  `Su2Joint.Reverse,
+  `Su2Weighted.Inverse,
+  `Su2Mass.VacuumProduct,
+  `Su2Scalar.Reality,
+  `Su2Scalar.Orientation,
+  `Su2Scalar.Subtraction,
+  `Su2Schur.Uniform,
+  `Su2Quartic.Read,
+  `Su2Quartic.Law,
+  `Su2Quartic.Pairing,
+  `Su2Quartic.Entries,
+  `Su2Quartic.Exterior,
+  `Su2Quartic.Partition,
+  `Su2Quartic.Expectation,
+  `Su2Quartic.Cumulant,
+  `Su2Quartic.Covariance,
+  `Su2Quartic.Decay,
+  `Su2Quartic.PairBound,
+  `Su2Quartic.Anchor,
+  `Su2Quartic.Hybrid,
+  `Su2Quartic.Difference,
+  `Su2Quartic.Inverse,
+  `Su2Quartic.SchurDifference,
+  `Su2Quartic.Endpoints,
+  `Su2Quartic.FiberChords,
+  `Su2Quartic.HybridExtension,
+  `Su2Quartic.Statement,
+  `Su2Construction.QuarticStatement]
 def suppliers := [
   (`XuGap.Su2Construction.provePrescription, `Su2Construction.Finite),
   (`XuGap.Su2Construction.proveCompactGauge, `Su2Construction.Finite),
@@ -779,7 +807,59 @@ def suppliers := [
   (`XuGap.Su2Construction.Schur.nullity, `Su2Schur.Uniform),
   (`XuGap.Su2Construction.Schur.image_actual, `Su2Schur.Whole),
   (`XuGap.Su2Construction.Schur.chart_coefficients, `Su2Schur.Whole),
-  (`XuGap.Su2Construction.proveSchurLaw, `Su2Construction.Schur)]
+  (`XuGap.Su2Construction.proveSchurLaw, `Su2Construction.Schur),
+  (`XuGap.Su2Construction.schur_construction, `Su2Construction.Schur),
+  (`XuGap.Su2Construction.Quartic.body, `Su2Quartic.Coefficients),
+  (`XuGap.Su2Construction.Quartic.second, `Su2Quartic.Coefficients),
+  (`XuGap.Su2Construction.Quartic.second_cancel, `Su2Quartic.Coefficients),
+  (`XuGap.Su2Construction.Quartic.raw_four, `Su2Quartic.Coefficients),
+  (`XuGap.Su2Construction.Quartic.centered_four, `Su2Quartic.Coefficients),
+  (`XuGap.Su2Construction.Quartic.unnormalized_four, `Su2Quartic.Coefficients),
+  (`XuGap.Su2Construction.Quartic.absent, `Su2Quartic.Coefficients),
+  (`XuGap.Su2Construction.Quartic.repeated, `Su2Quartic.Coincidence),
+  (`XuGap.Su2Construction.Quartic.covariance_identity, `Su2Quartic.Covariance),
+  (`XuGap.Su2Construction.Quartic.quadratic_skew, `Su2Quartic.Cumulant),
+  (`XuGap.Su2Construction.Quartic.connected_read, `Su2Quartic.Cumulant),
+  (`XuGap.Su2Construction.Quartic.connected_restore, `Su2Quartic.Cumulant),
+  (`XuGap.Su2Construction.Quartic.change_massive, `Su2Quartic.Difference),
+  (`XuGap.Su2Construction.Quartic.entry_difference, `Su2Quartic.Endpoints),
+  (`XuGap.Su2Construction.Quartic.response_difference, `Su2Quartic.Endpoints),
+  (`XuGap.Su2Construction.Quartic.response_skew, `Su2Quartic.Entries),
+  (`XuGap.Su2Construction.Quartic.polynomial_read, `Su2Quartic.Exterior),
+  (`XuGap.Su2Construction.Quartic.fiber_response, `Su2Quartic.FiberChords),
+  (`XuGap.Su2Construction.Quartic.any_hybrid, `Su2Quartic.HybridExtension),
+  (`XuGap.Su2Construction.Quartic.density_real, `Su2Quartic.Law),
+  (`XuGap.Su2Construction.Quartic.density_pos, `Su2Quartic.Law),
+  (`XuGap.Su2Construction.Quartic.density_continuous, `Su2Quartic.Law),
+  (`XuGap.Su2Construction.Quartic.field_identity, `Su2Quartic.Marginal),
+  (`XuGap.Su2Construction.Quartic.marginal, `Su2Quartic.Marginal),
+  (`XuGap.Su2Construction.Quartic.fiber_marginal, `Su2Quartic.Marginal),
+  (`XuGap.Su2Construction.Quartic.marginal_ratio, `Su2Quartic.Marginal),
+  (`XuGap.Su2Construction.Quartic.quadratic_row, `Su2Quartic.MeanBound),
+  (`XuGap.Su2Construction.Quartic.covariance_row, `Su2Quartic.PairBound),
+  (`XuGap.Su2Construction.Quartic.physical_image, `Su2Quartic.Partition),
+  (`XuGap.Su2Construction.Quartic.constant_term, `Su2Quartic.Partition),
+  (`XuGap.Su2Construction.Quartic.partition_continuous, `Su2Quartic.Partition),
+  (`XuGap.Su2Construction.Quartic.partition_pos, `Su2Quartic.Partition),
+  (`XuGap.Su2Construction.Quartic.connected_vertex, `Su2Quartic.Projection),
+  (`XuGap.Su2Construction.Quartic.raw_split, `Su2Quartic.Projection),
+  (`XuGap.Su2Construction.Quartic.reconstruct, `Su2Quartic.Projection),
+  (`XuGap.Su2Construction.Quartic.physical_read, `Su2Quartic.Projection),
+  (`XuGap.Su2Construction.Quartic.proveConditionalLaw, `Su2Quartic.Proof),
+  (`XuGap.Su2Construction.Quartic.proveConnectedLaw, `Su2Quartic.Proof),
+  (`XuGap.Su2Construction.Quartic.provePhysicalLaw, `Su2Quartic.Proof),
+  (`XuGap.Su2Construction.Quartic.proveRowLaw, `Su2Quartic.Proof),
+  (`XuGap.Su2Construction.Quartic.proveDifferenceLaw, `Su2Quartic.Proof),
+  (`XuGap.Su2Construction.Quartic.remove_quadratic, `Su2Quartic.Removal),
+  (`XuGap.Su2Construction.Quartic.original_replicas, `Su2Quartic.Replica),
+  (`XuGap.Su2Construction.Quartic.mixed_polarity, `Su2Quartic.Sign),
+  (`XuGap.Su2Construction.Quartic.solved_color, `Su2Quartic.Solved),
+  (`XuGap.Su2Construction.Quartic.piece_separation, `Su2Quartic.Solved),
+  (`XuGap.Su2Construction.Quartic.finite_bound, `Su2Quartic.Summation),
+  (`XuGap.Su2Construction.Quartic.rooted_of_decay, `Su2Quartic.Summation),
+  (`XuGap.Su2Construction.Quartic.rooted_of_point, `Su2Quartic.Trees),
+  (`XuGap.Su2Construction.Quartic.rooted_replica, `Su2Quartic.Trees),
+  (`XuGap.Su2Construction.proveQuarticLaw, `Su2Construction.Quartic)]
 def allowed := [``propext, ``Classical.choice, ``Quot.sound]
 def coreTops := [`Init, `Std, `Lean]
 def libraryTops := [`Mathlib, `Batteries, `Aesop, `Qq, `ProofWidgets, `ImportGraph, `LeanSearchClient, `Plausible, `Cli]
@@ -860,10 +940,10 @@ def main (args : List String) : IO UInt32 := do
   -- The original regulator and the other upstream modules are hash-pinned.
   for (n, _) in (← closure s.info [statement]).toList do
     let some m := s.origin[n]? | refuse s!"no origin of {n}"
-    if (m.getRoot == `Su2Schur || m.getRoot == `Su2Network || m.getRoot == `Su2Scalar || m.getRoot == `Su2Weighted || m.getRoot == `Su2Fine || m.getRoot == `Su2Joint || m.getRoot == `Su2Iteration || m.getRoot == `Su2Block || m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
+    if (m.getRoot == `Su2Quartic || m.getRoot == `Su2Schur || m.getRoot == `Su2Network || m.getRoot == `Su2Scalar || m.getRoot == `Su2Weighted || m.getRoot == `Su2Fine || m.getRoot == `Su2Joint || m.getRoot == `Su2Iteration || m.getRoot == `Su2Block || m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
       refuse s!"statement depends on proof module {m} through {n}"
   let some root := s.info[statement]? | refuse "no statement"
-  unless s.origin[statement]? == some `Su2Construction.SchurStatement &&
+  unless s.origin[statement]? == some `Su2Construction.QuarticStatement &&
       (root matches .defnInfo _) && root.levelParams.isEmpty && root.type == mkSort .zero do
     refuse s!"bad statement {statement}"
   unless s.origin[theoremName]? == some entry do refuse "wrong theorem module"

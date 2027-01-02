@@ -595,3 +595,77 @@ Independent statement compilation agrees byte for byte.
 replay: 828 project modules, 4699 in all; 57296 constants
 replay: the kernel accepts XuGap.Su2Construction.schur_construction : XuGap.Su2Construction.SchurConstruction; axioms #[propext, Classical.choice, Quot.sound]
 PASS 828 project modules, source lock 07070e401cac1fd56567575a72efd07fdd5627c2a429ded907da50f5aa55cbdc
+
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Continuing the same clean build. Rechecked 828 unchanged sources and object digests.
+[829/866] Su2Quartic.Read
+[830/866] Su2Quartic.Pairing
+[831/866] Su2Quartic.Removal
+[832/866] Su2Quartic.Law
+[833/866] Su2Quartic.Entries
+[834/866] Su2Quartic.Exterior
+[835/866] Su2Quartic.Partition
+[836/866] Su2Quartic.Expectation
+[837/866] Su2Quartic.Cumulant
+[838/866] Su2Quartic.Coefficients
+[839/866] Su2Quartic.Covariance
+[840/866] Su2Quartic.Projection
+[841/866] Su2Quartic.Coincidence
+[842/866] Su2Quartic.Marginal
+[843/866] Su2Quartic.Replica
+[844/866] Su2Quartic.Decay
+[845/866] Su2Quartic.MeanBound
+[846/866] Su2Quartic.PairBound
+[847/866] Su2Quartic.Anchor
+[848/866] Su2Quartic.Summation
+[849/866] Su2Quartic.Trees
+[850/866] Su2Quartic.Hybrid
+[851/866] Su2Quartic.Diagonal
+[852/866] Su2Quartic.Transport
+[853/866] Su2Quartic.Divided
+[854/866] Su2Quartic.Sign
+[855/866] Su2Quartic.Difference
+[856/866] Su2Quartic.Inverse
+[857/866] Su2Quartic.SchurDifference
+[858/866] Su2Quartic.Endpoints
+[859/866] Su2Quartic.Solved
+[860/866] Su2Quartic.FiberChords
+[861/866] Su2Quartic.Extension
+[862/866] Su2Quartic.HybridExtension
+[863/866] Su2Quartic.Statement
+[864/866] Su2Quartic.Proof
+[865/866] Su2Construction.QuarticStatement
+'XuGap.Su2Construction.quartic_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+[866/866] Su2Construction.Quartic
+Independent Su2Joint.Reverse
+Independent Su2Weighted.Inverse
+Independent Su2Mass.VacuumProduct
+Independent Su2Scalar.Reality
+Independent Su2Scalar.Orientation
+Independent Su2Scalar.Subtraction
+Independent Su2Schur.Uniform
+Independent Su2Quartic.Read
+Independent Su2Quartic.Pairing
+Independent Su2Quartic.Law
+Independent Su2Quartic.Entries
+Independent Su2Quartic.Exterior
+Independent Su2Quartic.Partition
+Independent Su2Quartic.Expectation
+Independent Su2Quartic.Cumulant
+Independent Su2Quartic.Covariance
+Independent Su2Quartic.Decay
+Independent Su2Quartic.PairBound
+Independent Su2Quartic.Anchor
+Independent Su2Quartic.Hybrid
+Independent Su2Quartic.Difference
+Independent Su2Quartic.Inverse
+Independent Su2Quartic.SchurDifference
+Independent Su2Quartic.Endpoints
+Independent Su2Quartic.FiberChords
+Independent Su2Quartic.HybridExtension
+Independent Su2Quartic.Statement
+Independent Su2Construction.QuarticStatement
+Independent statement compilation agrees byte for byte.
+replay: 866 project modules, 4737 in all; 57525 constants
+replay: the kernel accepts XuGap.Su2Construction.quartic_construction : XuGap.Su2Construction.QuarticConstruction; axioms #[propext, Classical.choice, Quot.sound]
+PASS 866 project modules, source lock 60f9d6822d81b765a56df1fc8d4ca750c57d019c769b60e5a5ef4a2129a774b5
