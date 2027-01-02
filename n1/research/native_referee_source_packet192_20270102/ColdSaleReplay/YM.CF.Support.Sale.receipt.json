@@ -1,0 +1,11 @@
+{
+  "module": "YM.CF.Support.Sale",
+  "sourceSHA256": "dd19845d9756764e0e3527e7b60fcbcbc0262262a31fba095f214bd2c596bdef",
+  "objectSHA256": "88cf97a5e12bee2d17f0ced00a4af6288c2eff1ed1f6f2d21c95f558659fa473",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "directImportObjects": {
+    "YM.CF.Support.Toll": "018aa7780158476cf2d39fd7400f4493ca39d23d1c67294365132fc25899951a"
+  },
+  "exit": 0,
+  "wallSeconds": 7.340184507000004
+}

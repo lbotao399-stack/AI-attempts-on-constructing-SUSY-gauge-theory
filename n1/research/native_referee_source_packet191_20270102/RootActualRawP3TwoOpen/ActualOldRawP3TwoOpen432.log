@@ -1,0 +1,6 @@
+'XuGap.ActualGeneratedComponentIntegrated851.rawP3TwoOpenBaseRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedComponentIntegrated851.actualOldNativeFixedPathP3TwoOpenRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
