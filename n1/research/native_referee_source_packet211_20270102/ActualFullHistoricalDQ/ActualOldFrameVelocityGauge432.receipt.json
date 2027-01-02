@@ -1,0 +1,9 @@
+{
+  "module": "ActualOldFrameVelocityGauge432",
+  "sourceSHA256": "c78658f7d4b9f56798425af769b4a80b4fdf2ac523194a1ae745c43d7d790511",
+  "logSHA256": "97e76ea4be2f8055e9b5570f10d60ed9b0aaee97235b9c4c9664af89e8ddf97f",
+  "objectSHA256": "786e5d797c8fd4696435d856cb6e16c88ef81c7e8d63dd9301113187bb37e9a5",
+  "exit": 0,
+  "wallSeconds": 6.972132392000276,
+  "directImports": {}
+}

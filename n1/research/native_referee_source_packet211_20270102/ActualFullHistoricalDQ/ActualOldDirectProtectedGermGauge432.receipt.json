@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldDirectProtectedGermGauge432",
+  "sourceSHA256": "76a36b26bfb88865b4ffd7f78c18e16d32c2e6ee8be40ff092f5b1cd3e65899c",
+  "logSHA256": "122c484d5d88527acee302d4949f290d651c79425d42a95a1b1384bd1f4d3271",
+  "objectSHA256": "8004ee6450ddbc76a369836f7b5299e7fcca0334ec0419c82ab8e4c87f29caca",
+  "exit": 0,
+  "wallSeconds": 30.410895265000363,
+  "directImports": {
+    "ActualOldProtectedConnectorMeanGauge432": "032a31c660bdc6d628b3000415693bbcf57420c0e03b30209b635ff1454e8649",
+    "ActualOldFrameVelocityGauge432": "786e5d797c8fd4696435d856cb6e16c88ef81c7e8d63dd9301113187bb37e9a5",
+    "ActualOldNormalizedConnectorRightTangentGauge432": "9337e53bccdc5147b6395c204f16c31504ccff5d8e0ef91a63c7ec01ae440cde"
+  }
+}

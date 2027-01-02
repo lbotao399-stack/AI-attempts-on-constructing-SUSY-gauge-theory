@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeOriginalXiAllFourMass432",
+  "sourceSHA256": "a6dd17d15e7a4eb5e9778b8f28e9d9c605d735477699c12b7db3df4978634e06",
+  "logSHA256": "19c32cea1744c0c185a62a22942c621d5fee3156c9a615b79354a756f8448718",
+  "objectSHA256": "335017c85d7fbc72e453f28232f7ab46b43f82bb6b5dc45ac16ab977e3d09563",
+  "exit": 0,
+  "wallSeconds": 8.622206469000957,
+  "directImports": {
+    "ActualOldNativeOriginalXiAllFourCaps432": "378908ef4c902c44d979f48c7b35c0dfb1926a043278c858e8469c84f8908a56"
+  }
+}

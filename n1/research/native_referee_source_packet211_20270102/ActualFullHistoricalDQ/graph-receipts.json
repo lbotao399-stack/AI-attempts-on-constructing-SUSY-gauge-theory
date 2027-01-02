@@ -1,0 +1,405 @@
+{
+  "graph": {
+    "ActualOldCompactGivenMinSameRaw432": {
+      "sourceSHA256": "0ff2653f16bcdd3c2421209e49200162c7bb99a0adc55e88bc910ed0e1507a83",
+      "source": "restore-native/index-view/n1/research/dot_actual_old_borel_marked_jet_and_original_history_rebind_20270101/AuthorStrict/ActualOldCompactGivenMinSameRaw432.lean",
+      "imports": [
+        "ActualFrameExpFirstTangent432",
+        "ActualFramePairChordSquare432",
+        "ActualOldFrameExpGroupCore432",
+        "ActualOldFrameYGauge432",
+        "ActualOldOrderedFrameRouteCertificate432",
+        "Mathlib.Analysis.Calculus.Deriv.Add",
+        "Mathlib.Analysis.CStarAlgebra.Classes",
+        "Mathlib.Analysis.Calculus.Deriv.Mul",
+        "Mathlib.Analysis.Calculus.Deriv.Pow",
+        "Mathlib.Analysis.Calculus.LocalExtr.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds",
+        "Mathlib.Analysis.SpecialFunctions.Trigonometric.InverseDeriv",
+        "Mathlib.Topology.Order.Basic",
+        "Mathlib.Topology.Order.Compact",
+        "OriginalActualFrameRowMinimizer851",
+        "OriginalActualRepairCompactAngle851"
+      ],
+      "originalSourceSHA256": "007d0a6ce1eeaa011320c9db82309f8d34d632657e5760136c0db9284e8910a2"
+    },
+    "ActualOldBasedFrameGauge432": {
+      "sourceSHA256": "3b85cf38f1ad7e479fe5cdcc00e856411c200641dfd4f57f245fcc0a0bb7a99e",
+      "source": "restore-native/index-view/n1/research/dot_actual_physical_DQ_T0_covariance_seam_20270101/AuthorStrict/ActualOldBasedFrameGauge432.lean",
+      "imports": [
+        "ActualOldCompactGivenMinSameRaw432"
+      ]
+    },
+    "ActualOldNormalizedConnectorGauge432": {
+      "sourceSHA256": "0f5296b800451d11d448a8899f72a52f13aaa6d60cd85e502822475335a8b654",
+      "source": "restore-native/index-view/n1/research/dot_actual_old_measured_gram_E1_physical_rows_and_same_fit_20270101/NativeE1/ActualOldNormalizedConnectorGauge432.lean",
+      "imports": [
+        "ActualOldNativeStepJetGauge432",
+        "ActualOldBasedFrameGauge432"
+      ]
+    },
+    "ActualOldProtectedRootedFrameGauge432": {
+      "sourceSHA256": "0004afb0b812fd52a45f2c5ebde13c480a5fb5f50943469619bb1cf6666d3ebf",
+      "source": "restore-native/index-view/n1/research/dot_actual_old_signed_row_frame_and_doubled_physical_sources_20270101/Cold2Strict/ActualOldProtectedRootedFrameGauge432.lean",
+      "imports": [
+        "ActualOldFramePairMatrixGauge432",
+        "ActualOldFrameObjectiveGauge432",
+        "ActualOldNormalizedConnectorGauge432"
+      ]
+    },
+    "ActualOldFlatRootFrameTangent432": {
+      "sourceSHA256": "b728bd5720d6de323a789ffb960d1fa27b92c10d8a62304be70b389b66b3f2f0",
+      "source": "restore-native/index-view/n1/research/actual_same_borel_dq_ratio_radius_and_fine_taylor_20270102/RootActualSameBorelDQPhysical/ActualOldFlatRootFrameTangent432.lean",
+      "imports": [
+        "ActualFrameFlatSignedPathTangent432",
+        "ActualOldProtectedRootedFrameGauge432",
+        "ActualOldFrameFlatReverseSum432"
+      ]
+    },
+    "ActualOldProtectedConnectorMeanGauge432": {
+      "sourceSHA256": "2a9e50cb168095d7266ee84b807d50b3d0376550099b565eb6bbde2ceee457d3",
+      "source": "restore-native/index-view/n1/research/dot_actual_old_signed_row_frame_and_doubled_physical_sources_20270101/Cold2Strict/ActualOldProtectedConnectorMeanGauge432.lean",
+      "imports": [
+        "ActualOldProtectedRootedFrameGauge432"
+      ]
+    },
+    "ActualOldFrameVelocityGauge432": {
+      "sourceSHA256": "c78658f7d4b9f56798425af769b4a80b4fdf2ac523194a1ae745c43d7d790511",
+      "source": "restore-native/index-view/n1/research/dot_actual_old_measured_gram_E1_physical_rows_and_same_fit_20270101/NativeE1/ActualOldFrameVelocityGauge432.lean",
+      "imports": [
+        "ActualOldFrameJacobianGauge432",
+        "Mathlib.LinearAlgebra.Matrix.NonsingularInverse"
+      ]
+    },
+    "ActualOldNormalizedConnectorRightTangentGauge432": {
+      "sourceSHA256": "e974547d95ae66104533cf0d6d3ad941aecfa479905e75f860c9a6be3222872b",
+      "source": "restore-native/index-view/n1/research/dot_actual_old_measured_gram_E1_physical_rows_and_same_fit_20270101/NativeE1/ActualOldNormalizedConnectorRightTangentGauge432.lean",
+      "imports": [
+        "ActualOldNormalizedConnectorGauge432",
+        "Mathlib.Analysis.Calculus.Deriv.Mul",
+        "Mathlib.Analysis.Calculus.FDeriv.Linear",
+        "Mathlib.Topology.Algebra.Module.FiniteDimension"
+      ]
+    },
+    "ActualOldDirectProtectedGermGauge432": {
+      "sourceSHA256": "76a36b26bfb88865b4ffd7f78c18e16d32c2e6ee8be40ff092f5b1cd3e65899c",
+      "source": "restore-native/index-view/n1/research/dot_actual_old_signed_row_frame_and_doubled_physical_sources_20270101/Cold2Strict/ActualOldDirectProtectedGermGauge432.lean",
+      "imports": [
+        "ActualOldProtectedConnectorMeanGauge432",
+        "ActualOldFrameVelocityGauge432",
+        "ActualOldNormalizedConnectorRightTangentGauge432"
+      ]
+    },
+    "ActualOldDirectReferenceDQCore432": {
+      "sourceSHA256": "313b174927eb7f13f2646072577de9dfd4b95e1b42b4afabb7637a5d59a8d7df",
+      "source": "restore-native/index-view/n1/research/dot_actual_old_signed_row_frame_and_doubled_physical_sources_20270101/Cold2Strict/ActualOldDirectReferenceDQCore432.lean",
+      "imports": [
+        "ActualOldDirectProtectedGermGauge432"
+      ]
+    },
+    "ActualOldFrameFlatVelocity432": {
+      "sourceSHA256": "fda57542b95504e9ea7408ff72ec8f460e84c0d096d5f09d4cbb2ee612a5ba8b",
+      "source": "restore-native/index-view/n1/research/actual_same_borel_dq_ratio_radius_and_fine_taylor_20270102/RootActualSameBorelDQPhysical/ActualOldFrameFlatVelocity432.lean",
+      "imports": [
+        "Mathlib.Analysis.Calculus.Deriv.Prod",
+        "ActualFrameFlatProjectedY432",
+        "ActualOldDirectReferenceDQCore432"
+      ]
+    },
+    "ActualOldFlatMeanNormalizationTangent432": {
+      "sourceSHA256": "0ee5c268fc209d363677b65a11bcb299857be214b02793bc795e5642e899e045",
+      "source": "restore-native/index-view/n1/research/actual_same_borel_dq_ratio_radius_and_fine_taylor_20270102/RootActualSameBorelDQPhysical/ActualOldFlatMeanNormalizationTangent432.lean",
+      "imports": [
+        "ActualFrameExpFirstTangent432",
+        "ActualOldNormalizedConnectorGauge432",
+        "Mathlib.Analysis.Calculus.Deriv.Pow",
+        "Mathlib.Analysis.SpecialFunctions.Sqrt"
+      ]
+    },
+    "ActualOldFlatProtectedConnectorTangent432": {
+      "sourceSHA256": "e138e0f7f55d1c71e041b2e798ff181b8dbb554295724fa23f153bb4d07d20a8",
+      "source": "restore-native/index-view/n1/research/actual_same_borel_dq_ratio_radius_and_fine_taylor_20270102/RootActualSameBorelDQPhysical/ActualOldFlatProtectedConnectorTangent432.lean",
+      "imports": [
+        "ActualOldFlatRootFrameTangent432",
+        "ActualOldFrameFlatVelocity432",
+        "ActualProtectedRecordRootedLinearCore432",
+        "ActualOldFlatMeanNormalizationTangent432"
+      ]
+    },
+    "ActualOldFlatProtectedMeanTangent432": {
+      "sourceSHA256": "0f416c041ada6e2d6c90e47fa431597bcc40e7e952c8dff07eb0f16f73c2e670",
+      "source": "restore-native/index-view/n1/research/actual_same_borel_dq_ratio_radius_and_fine_taylor_20270102/RootActualSameBorelDQPhysical/ActualOldFlatProtectedMeanTangent432.lean",
+      "imports": [
+        "ActualOldFlatProtectedConnectorTangent432",
+        "Mathlib.Analysis.Calculus.Deriv.Prod"
+      ]
+    },
+    "ActualOldNativeFineCenterCore432": {
+      "sourceSHA256": "a13052b0cd07daaa01a796358c447212a61f79a838abc759ad6e632ecc9d828d",
+      "source": "exact recovered full ABI",
+      "imports": [
+        "OriginalActualGeneratedSeedGeometry851"
+      ]
+    },
+    "ActualProtectedRecordRootedLinearCore432": {
+      "sourceSHA256": "8e577ba06453a9d6a87e08697b82d766ffe783720c0b72b3eb2e565bc8bbc7e5",
+      "source": "exact recovered full ABI",
+      "imports": [
+        "ActualProtectedRecordGeometryCore432"
+      ]
+    },
+    "ActualOldNativeFineCenterStraight432": {
+      "sourceSHA256": "51d9b90f613f76e59da721f35b1b75a2eb5112283612c7abbf59e4e3ff6237b0",
+      "source": "B1 exact full ABI strict source",
+      "imports": [
+        "ActualOldNativeFineCenterCore432",
+        "OriginalActualReplicaParent851",
+        "OriginalActualNativeSignedRootedPredictor851"
+      ]
+    },
+    "ActualOldNativeRecordParentGradient432": {
+      "sourceSHA256": "d20fb5ca280134613219617a5b41e3a90edd4802857e13ea47d8305fcb28a492",
+      "source": "B1 exact full ABI strict source",
+      "imports": [
+        "ActualProtectedRecordRootedLinearCore432",
+        "ActualOldNativeFineCenterStraight432"
+      ]
+    },
+    "ActualOldDirectFlatMeasuredDQFull432": {
+      "sourceSHA256": "163b3049e470752dd46a618fbf1f35324405a4b4f87f1568ce74193d64c69bab",
+      "source": "B1 exact full ABI strict source",
+      "imports": [
+        "ActualOldFlatProtectedMeanTangent432"
+      ]
+    },
+    "ActualOldDirectFlatMeasuredDQParentGradient432": {
+      "sourceSHA256": "ea7d257a5b9d9955cd6ac13394ffe026415803e92ffee9c7b42eca11f75b12e9",
+      "source": "B1 exact analytic full ABI measured parent row",
+      "imports": [
+        "ActualOldDirectFlatMeasuredDQFull432",
+        "ActualOldNativeRecordParentGradient432"
+      ]
+    }
+  },
+  "receipts": {
+    "ActualOldCompactGivenMinSameRaw432": {
+      "module": "ActualOldCompactGivenMinSameRaw432",
+      "sourceSHA256": "0ff2653f16bcdd3c2421209e49200162c7bb99a0adc55e88bc910ed0e1507a83",
+      "logSHA256": "f52daca8aec653a54278ee744de2241631d4cd5d8fdfdd6a4fae42fa39e0b33e",
+      "objectSHA256": "241e121e5218f1c4c237a5432e0c6d7a33119c5d17245da80bc1a7b540ed55e9",
+      "exit": 0,
+      "wallSeconds": 43.63929899000141,
+      "directImports": {}
+    },
+    "ActualOldBasedFrameGauge432": {
+      "module": "ActualOldBasedFrameGauge432",
+      "sourceSHA256": "3b85cf38f1ad7e479fe5cdcc00e856411c200641dfd4f57f245fcc0a0bb7a99e",
+      "logSHA256": "ac72cb5df7d406fcf0456848634965ef984c1121a5e16f95d6cc08a0142671a2",
+      "objectSHA256": "ad455900cd54cefc5b1ada8aadb552763cdfb834a02c8b4168ca17f95e946407",
+      "exit": 0,
+      "wallSeconds": 9.56268001999888,
+      "directImports": {
+        "ActualOldCompactGivenMinSameRaw432": "241e121e5218f1c4c237a5432e0c6d7a33119c5d17245da80bc1a7b540ed55e9"
+      }
+    },
+    "ActualOldNormalizedConnectorGauge432": {
+      "module": "ActualOldNormalizedConnectorGauge432",
+      "sourceSHA256": "0f5296b800451d11d448a8899f72a52f13aaa6d60cd85e502822475335a8b654",
+      "logSHA256": "cac6c970fbf95e8f5dfdcf7df05bbfd79c10e518090f3712a326bd71c3ce4259",
+      "objectSHA256": "117a74e39428663987eef8239a85292464b81d471bd0c51c396c0860188d708d",
+      "exit": 0,
+      "wallSeconds": 7.716000488999271,
+      "directImports": {
+        "ActualOldBasedFrameGauge432": "ad455900cd54cefc5b1ada8aadb552763cdfb834a02c8b4168ca17f95e946407"
+      }
+    },
+    "ActualOldProtectedRootedFrameGauge432": {
+      "module": "ActualOldProtectedRootedFrameGauge432",
+      "sourceSHA256": "0004afb0b812fd52a45f2c5ebde13c480a5fb5f50943469619bb1cf6666d3ebf",
+      "logSHA256": "3dd1bb48825a773e0deee2bb8ddac2c65c9b5fb3d3abe29436715dbb351afc46",
+      "objectSHA256": "96933fea2098f6d85c0b924a22cd42fd703851f84c1dc45eeb584c69ffcf5e2a",
+      "exit": 0,
+      "wallSeconds": 5.934004247999837,
+      "directImports": {
+        "ActualOldNormalizedConnectorGauge432": "117a74e39428663987eef8239a85292464b81d471bd0c51c396c0860188d708d"
+      }
+    },
+    "ActualOldFlatRootFrameTangent432": {
+      "module": "ActualOldFlatRootFrameTangent432",
+      "sourceSHA256": "b728bd5720d6de323a789ffb960d1fa27b92c10d8a62304be70b389b66b3f2f0",
+      "logSHA256": "65324cb203c2b64d26569ac27e59584d81920a7816b1e5597da561ccbb04efb0",
+      "objectSHA256": "ac9c0f22c89b275e0a0e356ac991ae91932c970cb009551f5b9bd5149fdabf34",
+      "exit": 0,
+      "wallSeconds": 10.982464839000386,
+      "directImports": {
+        "ActualOldProtectedRootedFrameGauge432": "96933fea2098f6d85c0b924a22cd42fd703851f84c1dc45eeb584c69ffcf5e2a"
+      }
+    },
+    "ActualOldProtectedConnectorMeanGauge432": {
+      "module": "ActualOldProtectedConnectorMeanGauge432",
+      "sourceSHA256": "2a9e50cb168095d7266ee84b807d50b3d0376550099b565eb6bbde2ceee457d3",
+      "logSHA256": "856dd86d4cc754b124d95d19f8fa0e27a4952cc0ccb692d91999e2534280b53f",
+      "objectSHA256": "032a31c660bdc6d628b3000415693bbcf57420c0e03b30209b635ff1454e8649",
+      "exit": 0,
+      "wallSeconds": 34.41629799800103,
+      "directImports": {
+        "ActualOldProtectedRootedFrameGauge432": "96933fea2098f6d85c0b924a22cd42fd703851f84c1dc45eeb584c69ffcf5e2a"
+      }
+    },
+    "ActualOldFrameVelocityGauge432": {
+      "module": "ActualOldFrameVelocityGauge432",
+      "sourceSHA256": "c78658f7d4b9f56798425af769b4a80b4fdf2ac523194a1ae745c43d7d790511",
+      "logSHA256": "97e76ea4be2f8055e9b5570f10d60ed9b0aaee97235b9c4c9664af89e8ddf97f",
+      "objectSHA256": "786e5d797c8fd4696435d856cb6e16c88ef81c7e8d63dd9301113187bb37e9a5",
+      "exit": 0,
+      "wallSeconds": 6.972132392000276,
+      "directImports": {}
+    },
+    "ActualOldNormalizedConnectorRightTangentGauge432": {
+      "module": "ActualOldNormalizedConnectorRightTangentGauge432",
+      "sourceSHA256": "e974547d95ae66104533cf0d6d3ad941aecfa479905e75f860c9a6be3222872b",
+      "logSHA256": "610faa5723235b4983ebaded6bbe702d25ea2e89d1061408dbc92d753266be14",
+      "objectSHA256": "9337e53bccdc5147b6395c204f16c31504ccff5d8e0ef91a63c7ec01ae440cde",
+      "exit": 0,
+      "wallSeconds": 26.534872848000305,
+      "directImports": {
+        "ActualOldNormalizedConnectorGauge432": "117a74e39428663987eef8239a85292464b81d471bd0c51c396c0860188d708d"
+      }
+    },
+    "ActualOldDirectProtectedGermGauge432": {
+      "module": "ActualOldDirectProtectedGermGauge432",
+      "sourceSHA256": "76a36b26bfb88865b4ffd7f78c18e16d32c2e6ee8be40ff092f5b1cd3e65899c",
+      "logSHA256": "122c484d5d88527acee302d4949f290d651c79425d42a95a1b1384bd1f4d3271",
+      "objectSHA256": "8004ee6450ddbc76a369836f7b5299e7fcca0334ec0419c82ab8e4c87f29caca",
+      "exit": 0,
+      "wallSeconds": 30.410895265000363,
+      "directImports": {
+        "ActualOldProtectedConnectorMeanGauge432": "032a31c660bdc6d628b3000415693bbcf57420c0e03b30209b635ff1454e8649",
+        "ActualOldFrameVelocityGauge432": "786e5d797c8fd4696435d856cb6e16c88ef81c7e8d63dd9301113187bb37e9a5",
+        "ActualOldNormalizedConnectorRightTangentGauge432": "9337e53bccdc5147b6395c204f16c31504ccff5d8e0ef91a63c7ec01ae440cde"
+      }
+    },
+    "ActualOldDirectReferenceDQCore432": {
+      "module": "ActualOldDirectReferenceDQCore432",
+      "sourceSHA256": "313b174927eb7f13f2646072577de9dfd4b95e1b42b4afabb7637a5d59a8d7df",
+      "logSHA256": "1e19dd23573874c31da145102b9fca52faad8344c05d31779b3737b25e19400e",
+      "objectSHA256": "1e76f2441047579eb82adba23eb13014f18124e4c005446fad94d4f6e3a6661b",
+      "exit": 0,
+      "wallSeconds": 19.11639860700052,
+      "directImports": {
+        "ActualOldDirectProtectedGermGauge432": "8004ee6450ddbc76a369836f7b5299e7fcca0334ec0419c82ab8e4c87f29caca"
+      }
+    },
+    "ActualOldFrameFlatVelocity432": {
+      "module": "ActualOldFrameFlatVelocity432",
+      "sourceSHA256": "fda57542b95504e9ea7408ff72ec8f460e84c0d096d5f09d4cbb2ee612a5ba8b",
+      "logSHA256": "5e57fa14e17e90f243b60af9f7124b5f78f3bb83a8a8422dd2856d39b2cb5682",
+      "objectSHA256": "e2eb3921bf7fe2cc2d8059e6873341c9860faad096bb80ff6e8b98a81288753c",
+      "exit": 0,
+      "wallSeconds": 16.409835091000787,
+      "directImports": {
+        "ActualOldDirectReferenceDQCore432": "1e76f2441047579eb82adba23eb13014f18124e4c005446fad94d4f6e3a6661b"
+      }
+    },
+    "ActualOldFlatMeanNormalizationTangent432": {
+      "module": "ActualOldFlatMeanNormalizationTangent432",
+      "sourceSHA256": "0ee5c268fc209d363677b65a11bcb299857be214b02793bc795e5642e899e045",
+      "logSHA256": "b7cb4b1d2dd6359e9d3e579bb0b3f82400cf22aa9eb48511d41098508de1499a",
+      "objectSHA256": "18b9741e5fe54e0e7aeef8808d32cf2d27a91e822dd5c2c359401be55949a980",
+      "exit": 0,
+      "wallSeconds": 16.733183647998885,
+      "directImports": {
+        "ActualOldNormalizedConnectorGauge432": "117a74e39428663987eef8239a85292464b81d471bd0c51c396c0860188d708d"
+      }
+    },
+    "ActualOldFlatProtectedConnectorTangent432": {
+      "module": "ActualOldFlatProtectedConnectorTangent432",
+      "sourceSHA256": "e138e0f7f55d1c71e041b2e798ff181b8dbb554295724fa23f153bb4d07d20a8",
+      "logSHA256": "d5e7db99b301ea84a3fb3fffb68f53baa5c9853bd08c9838502adaa5e7103994",
+      "objectSHA256": "dc25cc5d0a85566f152ddc2b9289538d0b1e3fb4d9420866307ea93852021f69",
+      "exit": 0,
+      "wallSeconds": 8.867139581001538,
+      "directImports": {
+        "ActualOldFlatRootFrameTangent432": "ac9c0f22c89b275e0a0e356ac991ae91932c970cb009551f5b9bd5149fdabf34",
+        "ActualOldFrameFlatVelocity432": "e2eb3921bf7fe2cc2d8059e6873341c9860faad096bb80ff6e8b98a81288753c",
+        "ActualProtectedRecordRootedLinearCore432": "26eecbe408542123ea2ac972c30b425bd39718833ec15030900522f015a49840",
+        "ActualOldFlatMeanNormalizationTangent432": "18b9741e5fe54e0e7aeef8808d32cf2d27a91e822dd5c2c359401be55949a980"
+      }
+    },
+    "ActualOldFlatProtectedMeanTangent432": {
+      "module": "ActualOldFlatProtectedMeanTangent432",
+      "sourceSHA256": "0f416c041ada6e2d6c90e47fa431597bcc40e7e952c8dff07eb0f16f73c2e670",
+      "logSHA256": "8536ef5a8234118a1dffe818d672743ae9221c6d0ddf9bf0a74d3500d382356b",
+      "objectSHA256": "89667a011701b1e3250de873cc6e065e152cc057fc17185f369033775723fa9b",
+      "exit": 0,
+      "wallSeconds": 15.113491697000427,
+      "directImports": {
+        "ActualOldFlatProtectedConnectorTangent432": "dc25cc5d0a85566f152ddc2b9289538d0b1e3fb4d9420866307ea93852021f69"
+      }
+    },
+    "ActualOldNativeFineCenterCore432": {
+      "module": "ActualOldNativeFineCenterCore432",
+      "sourceSHA256": "a13052b0cd07daaa01a796358c447212a61f79a838abc759ad6e632ecc9d828d",
+      "logSHA256": "29d22254e15b9f01b53f62ad128e49f29a69db2d70f46fc287a8c36655c60e65",
+      "objectSHA256": "83dc0500657e938599a24c705963b24c6319c79947bd882336462685745fe9db",
+      "exit": 0,
+      "wallSeconds": 8.94394067200119,
+      "directImports": {}
+    },
+    "ActualProtectedRecordRootedLinearCore432": {
+      "module": "ActualProtectedRecordRootedLinearCore432",
+      "sourceSHA256": "8e577ba06453a9d6a87e08697b82d766ffe783720c0b72b3eb2e565bc8bbc7e5",
+      "logSHA256": "b291c80eead5731243fca6d5841711bcf59a5616bc0566126797ba259ee43f4e",
+      "objectSHA256": "26eecbe408542123ea2ac972c30b425bd39718833ec15030900522f015a49840",
+      "exit": 0,
+      "wallSeconds": 10.947357486998953,
+      "directImports": {}
+    },
+    "ActualOldNativeFineCenterStraight432": {
+      "module": "ActualOldNativeFineCenterStraight432",
+      "sourceSHA256": "51d9b90f613f76e59da721f35b1b75a2eb5112283612c7abbf59e4e3ff6237b0",
+      "logSHA256": "74fc252ec4e2e5b0176b266767fabd009c0eadc1dd578342bc784c74ec7472db",
+      "objectSHA256": "5ba7b8ef067ed0e57e8a5b7fa41728c4267a07e81e86269e75c3c9d6aa524d80",
+      "exit": 0,
+      "wallSeconds": 8.726178408998749,
+      "directImports": {
+        "ActualOldNativeFineCenterCore432": "83dc0500657e938599a24c705963b24c6319c79947bd882336462685745fe9db"
+      }
+    },
+    "ActualOldNativeRecordParentGradient432": {
+      "module": "ActualOldNativeRecordParentGradient432",
+      "sourceSHA256": "d20fb5ca280134613219617a5b41e3a90edd4802857e13ea47d8305fcb28a492",
+      "logSHA256": "e871cf470c1f308d2d916a3f3120d0c9782870f4c7f5a3fc36a1ba875f8df752",
+      "objectSHA256": "05d10689775ccf3651dd415cd112f022944cdcc428b387ed2040bbd1521fdfea",
+      "exit": 0,
+      "wallSeconds": 10.147492189000332,
+      "directImports": {
+        "ActualProtectedRecordRootedLinearCore432": "26eecbe408542123ea2ac972c30b425bd39718833ec15030900522f015a49840",
+        "ActualOldNativeFineCenterStraight432": "5ba7b8ef067ed0e57e8a5b7fa41728c4267a07e81e86269e75c3c9d6aa524d80"
+      }
+    },
+    "ActualOldDirectFlatMeasuredDQFull432": {
+      "module": "ActualOldDirectFlatMeasuredDQFull432",
+      "sourceSHA256": "163b3049e470752dd46a618fbf1f35324405a4b4f87f1568ce74193d64c69bab",
+      "logSHA256": "62b4d7ac68a61b32a2a54940129561a5678e858b132605460b47bf50752211e0",
+      "objectSHA256": "63a60f71baf14529ef9201e74464ca4d5ef83e5238622b9cd77b84f9d0293572",
+      "exit": 0,
+      "wallSeconds": 9.708035596999252,
+      "directImports": {
+        "ActualOldFlatProtectedMeanTangent432": "89667a011701b1e3250de873cc6e065e152cc057fc17185f369033775723fa9b"
+      }
+    },
+    "ActualOldDirectFlatMeasuredDQParentGradient432": {
+      "module": "ActualOldDirectFlatMeasuredDQParentGradient432",
+      "sourceSHA256": "ea7d257a5b9d9955cd6ac13394ffe026415803e92ffee9c7b42eca11f75b12e9",
+      "logSHA256": "039117e080e9ad9612b3c48539be0bb713e87c4cc343c84f362d0ad776ecb4eb",
+      "objectSHA256": "6391e8d42ef84a88b15fa51508abe1ed7343b659b42ce4d93a8b91664d5dc4cd",
+      "exit": 0,
+      "wallSeconds": 8.531613591001587,
+      "directImports": {
+        "ActualOldDirectFlatMeasuredDQFull432": "63a60f71baf14529ef9201e74464ca4d5ef83e5238622b9cd77b84f9d0293572",
+        "ActualOldNativeRecordParentGradient432": "05d10689775ccf3651dd415cd112f022944cdcc428b387ed2040bbd1521fdfea"
+      }
+    }
+  }
+}

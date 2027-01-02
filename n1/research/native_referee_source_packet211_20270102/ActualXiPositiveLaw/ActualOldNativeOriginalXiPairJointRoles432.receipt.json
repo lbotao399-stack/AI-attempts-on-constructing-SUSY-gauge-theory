@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeOriginalXiPairJointRoles432",
+  "sourceSHA256": "74a3024a15e1b2813abc09aa44b4a61ad8938ac29f6cee946e0b55b29e6f39c0",
+  "logSHA256": "80a6ba641be6058b5873de81ecc6536b4a8cb3696e67bf3a3f185b04f1cfcf35",
+  "objectSHA256": "f6aa52e6e8fd4468692198ac1a64fabe2bfbbcdf8480d2d8f81f1b09bc0dabaf",
+  "exit": 0,
+  "wallSeconds": 14.523353823000434,
+  "directImports": {
+    "ActualOldNativeOriginalXiAlignedRepair432": "47b69f1469b3fbba7bd6a20bfd3749c9889969ab7606112997a1ceec9fe7d9cc",
+    "ActualOldNativeJointScheduledPairBorel432": "8259f7c40a3e85dee21f7d85ad6cb331a883ae5257ddd0ca47aae26a762d2877"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "module": "ActualOldFlatProtectedConnectorTangent432",
+  "sourceSHA256": "e138e0f7f55d1c71e041b2e798ff181b8dbb554295724fa23f153bb4d07d20a8",
+  "logSHA256": "d5e7db99b301ea84a3fb3fffb68f53baa5c9853bd08c9838502adaa5e7103994",
+  "objectSHA256": "dc25cc5d0a85566f152ddc2b9289538d0b1e3fb4d9420866307ea93852021f69",
+  "exit": 0,
+  "wallSeconds": 8.867139581001538,
+  "directImports": {
+    "ActualOldFlatRootFrameTangent432": "ac9c0f22c89b275e0a0e356ac991ae91932c970cb009551f5b9bd5149fdabf34",
+    "ActualOldFrameFlatVelocity432": "e2eb3921bf7fe2cc2d8059e6873341c9860faad096bb80ff6e8b98a81288753c",
+    "ActualProtectedRecordRootedLinearCore432": "26eecbe408542123ea2ac972c30b425bd39718833ec15030900522f015a49840",
+    "ActualOldFlatMeanNormalizationTangent432": "18b9741e5fe54e0e7aeef8808d32cf2d27a91e822dd5c2c359401be55949a980"
+  }
+}

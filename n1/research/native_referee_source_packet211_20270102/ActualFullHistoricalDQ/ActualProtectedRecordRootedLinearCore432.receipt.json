@@ -1,0 +1,9 @@
+{
+  "module": "ActualProtectedRecordRootedLinearCore432",
+  "sourceSHA256": "8e577ba06453a9d6a87e08697b82d766ffe783720c0b72b3eb2e565bc8bbc7e5",
+  "logSHA256": "b291c80eead5731243fca6d5841711bcf59a5616bc0566126797ba259ee43f4e",
+  "objectSHA256": "26eecbe408542123ea2ac972c30b425bd39718833ec15030900522f015a49840",
+  "exit": 0,
+  "wallSeconds": 10.947357486998953,
+  "directImports": {}
+}

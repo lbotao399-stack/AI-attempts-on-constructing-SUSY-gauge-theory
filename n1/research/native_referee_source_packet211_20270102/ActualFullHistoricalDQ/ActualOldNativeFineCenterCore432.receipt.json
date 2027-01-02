@@ -1,0 +1,9 @@
+{
+  "module": "ActualOldNativeFineCenterCore432",
+  "sourceSHA256": "a13052b0cd07daaa01a796358c447212a61f79a838abc759ad6e632ecc9d828d",
+  "logSHA256": "29d22254e15b9f01b53f62ad128e49f29a69db2d70f46fc287a8c36655c60e65",
+  "objectSHA256": "83dc0500657e938599a24c705963b24c6319c79947bd882336462685745fe9db",
+  "exit": 0,
+  "wallSeconds": 8.94394067200119,
+  "directImports": {}
+}

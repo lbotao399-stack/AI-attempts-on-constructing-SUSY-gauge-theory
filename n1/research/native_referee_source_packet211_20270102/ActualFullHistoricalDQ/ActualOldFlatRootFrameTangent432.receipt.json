@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldFlatRootFrameTangent432",
+  "sourceSHA256": "b728bd5720d6de323a789ffb960d1fa27b92c10d8a62304be70b389b66b3f2f0",
+  "logSHA256": "65324cb203c2b64d26569ac27e59584d81920a7816b1e5597da561ccbb04efb0",
+  "objectSHA256": "ac9c0f22c89b275e0a0e356ac991ae91932c970cb009551f5b9bd5149fdabf34",
+  "exit": 0,
+  "wallSeconds": 10.982464839000386,
+  "directImports": {
+    "ActualOldProtectedRootedFrameGauge432": "96933fea2098f6d85c0b924a22cd42fd703851f84c1dc45eeb584c69ffcf5e2a"
+  }
+}

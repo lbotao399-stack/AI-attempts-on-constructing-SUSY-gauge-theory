@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldDirectFlatMeasuredDQFull432",
+  "sourceSHA256": "163b3049e470752dd46a618fbf1f35324405a4b4f87f1568ce74193d64c69bab",
+  "logSHA256": "62b4d7ac68a61b32a2a54940129561a5678e858b132605460b47bf50752211e0",
+  "objectSHA256": "63a60f71baf14529ef9201e74464ca4d5ef83e5238622b9cd77b84f9d0293572",
+  "exit": 0,
+  "wallSeconds": 9.708035596999252,
+  "directImports": {
+    "ActualOldFlatProtectedMeanTangent432": "89667a011701b1e3250de873cc6e065e152cc057fc17185f369033775723fa9b"
+  }
+}
