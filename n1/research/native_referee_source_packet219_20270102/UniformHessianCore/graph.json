@@ -1,0 +1,209 @@
+{
+  "ActualOldNativeRawBasedHessianAmbientCore432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_old_unaffected_weak_threshold_and_direct_coupled_source_20270101/AuthorStrict/ActualOldNativeRawQLocalComplete432.lean",
+    "sourceSHA256": "5654abe8679c72f51b9800038930431029c233eceedcf85a52b5b92301436733",
+    "originalSourceSHA256": "716e644c4d58014a8a9baaa90d5e2d95c87eebd7ffe39352aa253b0ab7d1a011",
+    "imports": [
+      "ActualFrameFlatProjectedY432",
+      "ActualOldCompactGivenMinSameRaw432",
+      "ActualOldFramePathEntrySmooth432",
+      "ActualOldFrameYSmoothFromJoint432",
+      "ActualOldOrderedFrameRouteCertificate432"
+    ]
+  },
+  "ActualOldNativeRawFixedPairHessianCore432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_old_canonical_weak_six_row_A_cut_alias_20270101/AuthorStrict/ActualOldNativeRawFixedPairHessianCore432.lean",
+    "sourceSHA256": "1e82fe10bd258a8cd2d9f30075c5532a7a2d40bb0792501313e841f2fceb237b",
+    "originalSourceSHA256": "1cb960edddaffe4e9e21b769d17d755eaf16f127a0a9f00abb4395c138fecbfa",
+    "imports": [
+      "ActualOldNativeRawBasedHessianAmbientCore432"
+    ]
+  },
+  "ActualOldNativeRawFixedPairHessian432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_old_canonical_weak_six_row_A_cut_alias_20270101/AuthorStrict/ActualOldNativeRawFixedPairHessian432.lean",
+    "sourceSHA256": "033742af5a66ed96bd8b3578c64bd680f84fb485f38b5d769728547f914f1200",
+    "originalSourceSHA256": "033742af5a66ed96bd8b3578c64bd680f84fb485f38b5d769728547f914f1200",
+    "imports": [
+      "ActualOldNativeRawFixedPairHessianCore432"
+    ]
+  },
+  "ActualOldNativeRawFixedPairHessianEntryRadius432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_canonical_held_six_row_uniform_hessian_physical_AP_20270101/AuthorStrict/ActualOldNativeRawFixedPairHessianEntryRadius432.lean",
+    "sourceSHA256": "b1b725c03882031ba83e3b05bef9cd1a66a70cd4c9c9d6ec8b031ab41175ff0d",
+    "originalSourceSHA256": "b1b725c03882031ba83e3b05bef9cd1a66a70cd4c9c9d6ec8b031ab41175ff0d",
+    "imports": [
+      "ActualOldNativeRawFixedPairHessian432"
+    ]
+  },
+  "ActualOldNativeRawPairRowBudget432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_old_canonical_weak_six_row_A_cut_alias_20270101/AuthorStrict/ActualOldNativeRawPairRowBudget432.lean",
+    "sourceSHA256": "28c956893bc40889a0f22d911a2325d34cf51b7de495ca909a87b7bb991589a3",
+    "originalSourceSHA256": "28c956893bc40889a0f22d911a2325d34cf51b7de495ca909a87b7bb991589a3",
+    "imports": [
+      "ActualOldNativeRawFixedPairHessian432"
+    ]
+  },
+  "ActualOldNativeRawFrameProjectionBudget432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_canonical_held_six_row_uniform_hessian_physical_AP_20270101/AuthorStrict/ActualOldNativeRawFrameProjectionBudget432.lean",
+    "sourceSHA256": "3fbfe333eb7f159626ddf5063531c5f1fe21ba9283748f44dcd38d2d7d4a1920",
+    "originalSourceSHA256": "3fbfe333eb7f159626ddf5063531c5f1fe21ba9283748f44dcd38d2d7d4a1920",
+    "imports": [
+      "ActualOldNativeRawPairRowBudget432"
+    ]
+  },
+  "ActualOldNativeRawPairGradientRead432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_canonical_held_six_row_uniform_hessian_physical_AP_20270101/AuthorStrict/ActualOldNativeRawPairGradientRead432.lean",
+    "sourceSHA256": "e1d064f2541b07dadd32a0d2d2921fbf21fe28fe7309497c47b54e63bbc6251e",
+    "originalSourceSHA256": "e1d064f2541b07dadd32a0d2d2921fbf21fe28fe7309497c47b54e63bbc6251e",
+    "imports": [
+      "ActualOldNativeRawPairRowBudget432"
+    ]
+  },
+  "ActualOldNativeRawPairGradientRowRead432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_canonical_held_six_row_uniform_hessian_physical_AP_20270101/AuthorStrict/ActualOldNativeRawPairGradientRowRead432.lean",
+    "sourceSHA256": "19dc7fcf063efc88226b0a9e5ecd05a9792b4589793474e3ad2139de977c442f",
+    "originalSourceSHA256": "19dc7fcf063efc88226b0a9e5ecd05a9792b4589793474e3ad2139de977c442f",
+    "imports": [
+      "ActualOldNativeRawPairGradientRead432"
+    ]
+  },
+  "ActualOldNativeRawPairHessianRead432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_canonical_held_six_row_uniform_hessian_physical_AP_20270101/AuthorStrict/ActualOldNativeRawPairHessianRead432.lean",
+    "sourceSHA256": "91a29f2b3544a7af071a13cc136418e541be404fa6f281dcb23a182b79dc2c18",
+    "originalSourceSHA256": "91a29f2b3544a7af071a13cc136418e541be404fa6f281dcb23a182b79dc2c18",
+    "imports": [
+      "ActualOldNativeRawPairGradientRowRead432"
+    ]
+  },
+  "ActualOldNativeRawCompletedHessianRead432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_canonical_held_six_row_uniform_hessian_physical_AP_20270101/AuthorStrict/ActualOldNativeRawCompletedHessianRead432.lean",
+    "sourceSHA256": "f893929891832bbe78faecab22beaf2be34d15782123c21790267e79623a7ce8",
+    "originalSourceSHA256": "f893929891832bbe78faecab22beaf2be34d15782123c21790267e79623a7ce8",
+    "imports": [
+      "ActualOldNativeRawPairHessianRead432",
+      "ActualOldNativeRawFrameProjectionBudget432"
+    ]
+  },
+  "ActualOldNativeRawUniformHessian432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_canonical_held_six_row_uniform_hessian_physical_AP_20270101/AuthorStrict/ActualOldNativeRawUniformHessian432.lean",
+    "sourceSHA256": "6b6a46c25df25218ada1be484a5864e9ee1300bfa23f6400a44c092fa63bf57f",
+    "originalSourceSHA256": "6b6a46c25df25218ada1be484a5864e9ee1300bfa23f6400a44c092fa63bf57f",
+    "imports": [
+      "ActualOldNativeRawCompletedHessianRead432",
+      "ActualOldNativeRawFixedPairHessianEntryRadius432"
+    ]
+  },
+  "OriginalActualFrameClusterPrice851": {
+    "src": "restore-native/index-view/n1/research/dot_actual_scheduled_six_row_carry_correction_native_20270101/AuthorStrict/OriginalActualFrameClusterPrice851.lean",
+    "sourceSHA256": "56bc07304f63abc0937921a80892c1467475f2803ead60abf844192fc3e7fc59",
+    "originalSourceSHA256": "56bc07304f63abc0937921a80892c1467475f2803ead60abf844192fc3e7fc59",
+    "imports": [
+      "OriginalActualFrameRowMinimizer851",
+      "Mathlib.Algebra.Order.Chebyshev",
+      "Mathlib.Tactic"
+    ]
+  },
+  "OriginalActualFrameSupCluster851": {
+    "src": "restore-native/index-view/n1/research/dot_actual_scheduled_six_row_carry_correction_native_20270101/AuthorStrict/OriginalActualFrameSupCluster851.lean",
+    "sourceSHA256": "d567fdeb142e575f106864d47eb31d35488f6286a0e0ebe78b9ae55cdf9c8fd5",
+    "originalSourceSHA256": "d567fdeb142e575f106864d47eb31d35488f6286a0e0ebe78b9ae55cdf9c8fd5",
+    "imports": [
+      "OriginalActualFrameClusterPrice851",
+      "Mathlib.Tactic"
+    ]
+  },
+  "ActualOldNativeRawUniformAngleCap432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_old_canonical_weak_six_row_A_cut_alias_20270101/AuthorStrict/ActualOldNativeRawUniformAngleCap432.lean",
+    "sourceSHA256": "5bb48c49cca2d2fc2439ab54df9f0244a6b0bbaa5a660b6959a3dd593cd7c24b",
+    "originalSourceSHA256": "e0be6a5ffc72f15e7e6a388d9e9356391bac2edbd2e859a27650a9a9f8414712",
+    "imports": [
+      "ActualOldCompactGivenMinSameRaw432",
+      "OriginalActualFrameSupCluster851"
+    ]
+  },
+  "ActualOldNativeRawUniformStationary432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_canonical_held_six_row_uniform_hessian_physical_AP_20270101/AuthorStrict/ActualOldNativeRawUniformStationary432.lean",
+    "sourceSHA256": "7ce014efdf080597973ddd1c8f543a5fce83a29f8d050a5d85829b8d90d92823",
+    "originalSourceSHA256": "7ce014efdf080597973ddd1c8f543a5fce83a29f8d050a5d85829b8d90d92823",
+    "imports": [
+      "ActualOldNativeRawUniformAngleCap432",
+      "ActualOldNativeRawUniformHessian432"
+    ]
+  },
+  "ActualOldNativeRawUniformRootedUnique432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_uniform_used_held_sector_Gaussian_retained_pair_20270101/AuthorStrict/ActualOldNativeRawUniformRootedUnique432.lean",
+    "sourceSHA256": "02cc228e14165d2185334e96005081af484aac070139e614812cb7d4b9cc1ece",
+    "originalSourceSHA256": "b23753543ed0230c751b635701b6e78d64a2ee5e1ac79d763526d2f32318f55c",
+    "imports": [
+      "ActualOldNativeRawUniformStationary432",
+      "ActualOldFrameWeakStationaryUnique432"
+    ]
+  },
+  "ActualOldNativeRawUniformThresholdSpec432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_uniform_used_held_sector_Gaussian_retained_pair_20270101/AuthorStrict/ActualOldNativeRawUniformThresholdSpec432.lean",
+    "sourceSHA256": "9ba6d2d7529db3fa1526339cda3230b65ad5365c3a0a376f7abaa52a7148ec39",
+    "originalSourceSHA256": "9ba6d2d7529db3fa1526339cda3230b65ad5365c3a0a376f7abaa52a7148ec39",
+    "imports": [
+      "ActualOldNativeRawUniformRootedUnique432"
+    ]
+  },
+  "ActualOldNativeRawBasedPhysicalBankNorm432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_old_unaffected_weak_threshold_and_direct_coupled_source_20270101/AuthorStrict/ActualOldNativeRawQLocalComplete432.lean",
+    "sourceSHA256": "51aebb376c72edb382e9b4f056a84ede820561bbd93c314c22ff5f298ca297fa",
+    "originalSourceSHA256": "716e644c4d58014a8a9baaa90d5e2d95c87eebd7ffe39352aa253b0ab7d1a011",
+    "imports": [
+      "ActualOldNativeRawBasedHessianAmbientCore432"
+    ]
+  },
+  "ActualOldNativeRawPairReverse432": {
+    "sourceSHA256": "fc752c07f2a9d08ccc4bc5e109ec47ed7e658fa31e7d0c679b5dcd8eef58ebce",
+    "imports": [
+      "ActualOldNativeRawBasedMinUnique432",
+      "ActualOldOrderedFrameRouteCertificate432"
+    ]
+  },
+  "ActualOldNativeRawSiteOKUniformUnique432": {
+    "src": "restore-native/index-view/n1/research/dot_actual_uniform_used_held_sector_Gaussian_retained_pair_20270101/AuthorStrict/ActualOldNativeRawSiteOKUniformUnique432.lean",
+    "sourceSHA256": "aa92b782a74be2f71962116c6fc225f2f741169f66b09e400ee4f86992f71062",
+    "originalSourceSHA256": "e4609b14b1ff2d8dcc07732e51c9677c19bc907fcba9850c3e4a94fa9466a1f6",
+    "imports": [
+      "ActualOldNativeRawUniformRootedUnique432",
+      "ActualOldNativeRawBasedMinUnique432",
+      "ActualOldNativeRawPairReverse432",
+      "ActualOldNativeRawBasedPhysicalBankNorm432"
+    ]
+  },
+  "ActualOldNativeRawUniformMinCoherent432": {
+    "sourceSHA256": "4e838b0f24a0809c5242f0600db9767b2ded54bd4d5bd1b715db45611e14bc48",
+    "imports": [
+      "ActualOldNativeRawFixedPairHessian432",
+      "OriginalActualFrameRowMinimizer851",
+      "Mathlib.Algebra.Order.Chebyshev",
+      "Mathlib.Tactic",
+      "ActualOldCompactGivenMinSameRaw432",
+      "ActualOldFrameWeakStationaryUnique432",
+      "ActualOldNativeRawBasedHessianAmbientCore432",
+      "ActualOldNativeRawBasedMinUnique432",
+      "ActualOldOrderedFrameRouteCertificate432"
+    ],
+    "combinedSourceModules": {
+      "ActualOldNativeRawFixedPairHessianEntryRadius432": "b1b725c03882031ba83e3b05bef9cd1a66a70cd4c9c9d6ec8b031ab41175ff0d",
+      "ActualOldNativeRawPairRowBudget432": "28c956893bc40889a0f22d911a2325d34cf51b7de495ca909a87b7bb991589a3",
+      "ActualOldNativeRawFrameProjectionBudget432": "3fbfe333eb7f159626ddf5063531c5f1fe21ba9283748f44dcd38d2d7d4a1920",
+      "ActualOldNativeRawPairGradientRead432": "e1d064f2541b07dadd32a0d2d2921fbf21fe28fe7309497c47b54e63bbc6251e",
+      "ActualOldNativeRawPairGradientRowRead432": "19dc7fcf063efc88226b0a9e5ecd05a9792b4589793474e3ad2139de977c442f",
+      "ActualOldNativeRawPairHessianRead432": "91a29f2b3544a7af071a13cc136418e541be404fa6f281dcb23a182b79dc2c18",
+      "ActualOldNativeRawCompletedHessianRead432": "f893929891832bbe78faecab22beaf2be34d15782123c21790267e79623a7ce8",
+      "ActualOldNativeRawUniformHessian432": "6b6a46c25df25218ada1be484a5864e9ee1300bfa23f6400a44c092fa63bf57f",
+      "OriginalActualFrameClusterPrice851": "56bc07304f63abc0937921a80892c1467475f2803ead60abf844192fc3e7fc59",
+      "OriginalActualFrameSupCluster851": "d567fdeb142e575f106864d47eb31d35488f6286a0e0ebe78b9ae55cdf9c8fd5",
+      "ActualOldNativeRawUniformAngleCap432": "5bb48c49cca2d2fc2439ab54df9f0244a6b0bbaa5a660b6959a3dd593cd7c24b",
+      "ActualOldNativeRawUniformStationary432": "7ce014efdf080597973ddd1c8f543a5fce83a29f8d050a5d85829b8d90d92823",
+      "ActualOldNativeRawUniformRootedUnique432": "02cc228e14165d2185334e96005081af484aac070139e614812cb7d4b9cc1ece",
+      "ActualOldNativeRawUniformThresholdSpec432": "9ba6d2d7529db3fa1526339cda3230b65ad5365c3a0a376f7abaa52a7148ec39",
+      "ActualOldNativeRawBasedPhysicalBankNorm432": "51aebb376c72edb382e9b4f056a84ede820561bbd93c314c22ff5f298ca297fa",
+      "ActualOldNativeRawPairReverse432": "fc752c07f2a9d08ccc4bc5e109ec47ed7e658fa31e7d0c679b5dcd8eef58ebce",
+      "ActualOldNativeRawSiteOKUniformUnique432": "aa92b782a74be2f71962116c6fc225f2f741169f66b09e400ee4f86992f71062"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativePathCommonJetPower432.lean:37:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualNativePathZeroEnvelopeBudget432`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativePathCommonJetPower432.lean:134:46: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativePathCommonJetPower432.lean:134:72: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativePathCommonJetPower432.lean:141:34: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativePathCommonJetPower432.lean:141:60: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativePathCommonJetPower432.lean:141:78: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativePathCommonJetPower432.lean:142:13: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+'Step17Source.Occupied.Marked.actualNativePathCommonJetPowBudget432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeQuarterPathJetRecurrence432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

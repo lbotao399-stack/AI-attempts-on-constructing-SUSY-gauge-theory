@@ -1,0 +1,15 @@
+{
+  "module": "ActualNativeSameLabelPathLineJet432",
+  "sourceSHA256": "e368fcb8b2f0de053ba20ec3f7757b1ede10025acde5f51f6d28984500f55330",
+  "logSHA256": "972e2b097880e511e89f98ebc9d6b0b4c43c7c57e92b76320b22be62118a0651",
+  "objectSHA256": "be19eb8491338a8a146adc952cdec2f5fb892c984a985b4486cf9774389da5ad",
+  "exit": 0,
+  "wallSeconds": 267.1485768309976,
+  "directImports": {
+    "ActualOldNativeColorPathAddScalePrice432": "2f52d82804a07076cc43d1b069c5f2dc3b61773fc0b78fc33a288c3fcf56e309",
+    "ActualOldNativeColorPathPowSeriesPrice432": "ec5e5a4f35fa331790894d60df8f1df7a527c8d05ee8ef7278a46c0e9b1c21d0",
+    "Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas": "eff3b11f47067f3abe02b36030257977b8d7fea5aa29be0dccd0b6e9fc35281e",
+    "Mathlib.Analysis.Calculus.ContDiff.Deriv": "cd1d025b01aa196994630e98337945734ad61c946400f9d10731e08301ae56ec",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+  }
+}

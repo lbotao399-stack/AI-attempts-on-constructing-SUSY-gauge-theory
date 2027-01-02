@@ -1,0 +1,19 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeBandErrorCommonEnvelopeCompleteRows432.lean:80:23: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeBandErrorCommonEnvelopeCompleteRows432.lean:92:23: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeBandErrorCommonEnvelopeCompleteRows432.lean:41:36: warning: This simp argument is unused:
+  Fintype.card_fin
+
+Hint: Omit it from the simp argument list.
+  simp only [̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵c̵o̵n̵s̵t̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵i̵n̵,̵n̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵[̲F̲i̲n̲s̲e̲t̲.̲s̲u̲m̲_̲c̲o̲n̲s̲t̲,̲ ̲n̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeBandErrorCommonEnvelopeCompleteRows432.lean:55:36: warning: This simp argument is unused:
+  Fintype.card_fin
+
+Hint: Omit it from the simp argument list.
+  simp only [̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵c̵o̵n̵s̵t̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵i̵n̵,̵n̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵[̲F̲i̲n̲s̲e̲t̲.̲s̲u̲m̲_̲c̲o̲n̲s̲t̲,̲ ̲n̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeBandErrorCommonEnvelopeCompleteRows432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeFirstPhysicalSharpWeightOne432",
+  "sourceSHA256": "2f966158ec988df69880d24f3276ff6df94fdb07523ad1ff0929b84c3c569418",
+  "logSHA256": "06fb17a7114e7142178f0a2bf56ef482a19882cba5bee192e77785ee01940ed5",
+  "objectSHA256": "3c25bfcc1226e3e38a696bee963a016add575423158d5bde67ecccaddbadce51",
+  "exit": 0,
+  "wallSeconds": 244.29321968099975,
+  "directImports": {
+    "ActualOldNativeCountableThreeListWeightOne432": "227d4e27bd8d4dc0ed80442b089c31aeb16fb2d126f6f344def6a88516c41d35"
+  }
+}

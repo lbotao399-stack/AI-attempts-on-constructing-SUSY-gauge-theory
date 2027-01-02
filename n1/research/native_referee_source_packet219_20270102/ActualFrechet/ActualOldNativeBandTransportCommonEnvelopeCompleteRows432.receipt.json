@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeBandTransportCommonEnvelopeCompleteRows432",
+  "sourceSHA256": "727cc1296b5b357aa6132c016b9a74dacd81ce5ce1c0cc25f91b77d450498488",
+  "logSHA256": "81175467f434f42e3f9d4e6f4f2daef3666a972642156093b443c3dff227ef9f",
+  "objectSHA256": "be86184015c4b765ca78fa6336b4ceec2426f3a05f93d3fdddd40d341c117ab7",
+  "directImportObjects": {
+    "ActualOldNativeCoarseBandCommonEnvelopes432": "b5d39bb1946337c284ec7801c77a2d113848439cd067fa693da61ea6ba981d8f"
+  },
+  "exit": 0,
+  "wallSeconds": 70.97939435199805
+}
