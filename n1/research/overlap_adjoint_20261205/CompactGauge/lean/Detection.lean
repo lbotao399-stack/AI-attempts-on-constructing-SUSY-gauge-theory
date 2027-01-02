@@ -39,4 +39,22 @@ theorem incident_absorption (P : E →ₗ[ℝ] F) (v : E) (Y : F) (d ε : ℝ)
   linarith only [injectiveBound v, error, bound,
     mul_le_mul_of_nonneg_right small (norm_nonneg v)]
 
+/-- Eliminate the other current using one measured linear combination.
+Only the test on v needs a lower bound. The inverse multiplier r can be
+chosen as the coefficient difference divided by the gauge-corrected pivot. -/
+theorem trace_elimination (u v : E) (p q a b r m δ : ℝ)
+    (pivot : r * p = a) (lower : m ≤ ‖v‖)
+    (eqn : ‖p • u + q • v‖ ≤ δ) (compare : ‖a • u + b • v‖ ≤ δ) :
+    |b - r*q| * m ≤ (1 + |r|) * δ := by
+  have ident : (b - r*q) • v = a • u + b • v - r • (p • u + q • v) := by
+    rw [smul_add, smul_smul, pivot, smul_smul, sub_smul, add_sub_add_left_eq_sub]
+  calc
+    _ ≤ |b - r*q| * ‖v‖ := mul_le_mul_of_nonneg_left lower (abs_nonneg _)
+    _ = ‖(b - r*q) • v‖ := by rw [norm_smul, Real.norm_eq_abs]
+    _ = _ := congrArg norm ident
+    _ ≤ ‖a • u + b • v‖ + ‖r • (p • u + q • v)‖ := norm_sub_le _ _
+    _ = ‖a • u + b • v‖ + |r| * ‖p • u + q • v‖ := by rw [norm_smul, Real.norm_eq_abs]
+    _ ≤ δ + |r| * δ := add_le_add compare (mul_le_mul_of_nonneg_left eqn (abs_nonneg _))
+    _ = _ := by rw [add_mul, one_mul]
+
 end CompactGauge

@@ -84,7 +84,7 @@ $n^2$. Complex vectors use the real inner product.
 
 ## Separating tests
 
-[Detection](Detection.lean) proves two estimates on arbitrary
+[Detection](Detection.lean) proves three estimates on arbitrary
 normed spaces. In [the microscopic projection](../proofs/microscopic.md),
 take the actual lower bound $m=c_\eta H_N^{1-2\eta}$.
 Then `reflected_coefficient` gives (5) from the bounds
@@ -98,3 +98,9 @@ $\epsilon=C_{D_0}H_N^{-1/20}$. Then `incident_absorption`
 bounds the unknown contact vector even with its norm in the
 error. The reflected lower bound, the detection matrix and
 the error estimates remain analytic inputs to the two lemmas.
+In [the short torus calculation](../proofs/short_box.md),
+`trace_elimination` removes the divergence of $S$ on the whole
+vector of probes. It proves the bound after taking $u=D_S$,
+$v=D_T$, $p=p_1^1$, $q=p_2^1$ and $a,b$ the differences of
+the two coefficients. Its assumptions are (2) there and the
+two finite pairing estimates at the end of that calculation.
