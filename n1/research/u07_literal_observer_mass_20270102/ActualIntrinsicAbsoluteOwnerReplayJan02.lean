@@ -43,6 +43,7 @@ theorem actualIntrinsicAbsoluteAssignmentOriginReplayJan02
     actualExplicitAbsoluteSlotLabelJan02 LKey OP CP
       (actualIntrinsicAbsoluteAssignmentJan02 W labels hRaw hSend) i=p:=by
   classical
+  change (labels.map Sigma.fst).Nodup at hN
   rw [actualIntrinsicAbsoluteAssignment_labelJan02]
   let q:=actualIntrinsicAbsoluteLabelAtJan02 W labels hRaw i
   have hq:q∈labels:=(actualIntrinsicAbsoluteLabelAt_specJan02 W labels hRaw i).1
@@ -62,44 +63,44 @@ end Absolute
 section Comparison
 variable {F Read ChartG ChartL RegionG RegionL:Type}
  [DecidableEq F][DecidableEq RegionG][DecidableEq RegionL]
-variable (global:ActualOldOwnedPricedWord432 F Read ChartG RegionG)
-variable (local:ActualOldOwnedPricedWord432 F Read ChartL RegionL)
+variable (wG:ActualOldOwnedPricedWord432 F Read ChartG RegionG)
+variable (wL:ActualOldOwnedPricedWord432 F Read ChartL RegionL)
 variable (owner:RegionL→RegionG)
-variable (ι:Fin local.letters.length↪o Fin global.letters.length)
-variable (hLetter:∀i,(global.letters.get (ι i))=
-      (owner (local.letters.get i).1,(local.letters.get i).2))
-variable (a:SignedSlot F)(hG:a∈global.value.raw)(hL:a∈local.value.raw)
-variable (hAll:∀j:Fin global.letters.length,(global.letters.get j).2=a→j∈Set.range ι)
+variable (ι:Fin wL.letters.length↪o Fin wG.letters.length)
+variable (hLetter:∀i,(wG.letters.get (ι i))=
+      (owner (wL.letters.get i).1,(wL.letters.get i).2))
+variable (a:SignedSlot F)(hG:a∈wG.value.raw)(hL:a∈wL.value.raw)
+variable (hAll:∀j:Fin wG.letters.length,(wG.letters.get j).2=a→j∈Set.range ι)
 
-/-- On a genuinely restricted local word, every raw same-sign
+/-- On a genuinely restricted wL word, every raw same-sign
 occurrence remains in the selected component. Therefore the
 first original sign occurrence, not merely some surviving
-letter, is exactly the transported local first occurrence. -/
+letter, is exactly the transported wL first occurrence. -/
 theorem actualIntrinsicComparisonFirstReplayJan02:
-    ι (actualOldComparisonSurvivorFirst432 local a hL)=
-      actualOldComparisonSurvivorFirst432 global a hG:=by
-  let i:=actualOldComparisonSurvivorFirst432 local a hL
-  let j:=actualOldComparisonSurvivorFirst432 global a hG
-  have hi:(global.letters.get (ι i)).2=a:=by
+    ι (actualOldComparisonSurvivorFirst432 wL a hL)=
+      actualOldComparisonSurvivorFirst432 wG a hG:=by
+  let i:=actualOldComparisonSurvivorFirst432 wL a hL
+  let j:=actualOldComparisonSurvivorFirst432 wG a hG
+  have hi:(wG.letters.get (ι i)).2=a:=by
     rw [hLetter i]
-    exact actualOldComparisonSurvivorFirst_mem432 local a hL
-  have hj:(global.letters.get j).2=a:=actualOldComparisonSurvivorFirst_mem432 global a hG
-  have hle:j≤ι i:=actualOldComparisonSurvivorFirst_le432 global a hG (ι i) hi
+    exact actualOldComparisonSurvivorFirst_mem432 wL a hL
+  have hj:(wG.letters.get j).2=a:=actualOldComparisonSurvivorFirst_mem432 wG a hG
+  have hle:j≤ι i:=actualOldComparisonSurvivorFirst_le432 wG a hG (ι i) hi
   obtain ⟨k,hk⟩:=hAll j hj
-  have hl:(local.letters.get k).2=a:=by
+  have hl:(wL.letters.get k).2=a:=by
     have hh:=congrArg Prod.snd (hLetter k)
     rw [hk,hj] at hh
     exact hh.symm
-  have hmin:i≤k:=actualOldComparisonSurvivorFirst_le432 local a hL k hl
+  have hmin:i≤k:=actualOldComparisonSurvivorFirst_le432 wL a hL k hl
   have hge:ι i≤j:=hk ▸ ι.monotone hmin
   exact le_antisymm hge hle
 
 theorem actualIntrinsicComparisonOwnerReplayJan02:
-    owner (actualOldComparisonSurvivorRegion432 local a hL)=
-      actualOldComparisonSurvivorRegion432 global a hG:=by
+    owner (actualOldComparisonSurvivorRegion432 wL a hL)=
+      actualOldComparisonSurvivorRegion432 wG a hG:=by
   unfold actualOldComparisonSurvivorRegion432
-  have h:=congrArg Prod.fst (hLetter (actualOldComparisonSurvivorFirst432 local a hL))
-  rw [actualIntrinsicComparisonFirstReplayJan02 global local owner ι hLetter a hG hL hAll] at h
+  have h:=congrArg Prod.fst (hLetter (actualOldComparisonSurvivorFirst432 wL a hL))
+  rw [actualIntrinsicComparisonFirstReplayJan02 wG wL owner ι hLetter a hG hL hAll] at h
   exact h.symm
 end Comparison
 
