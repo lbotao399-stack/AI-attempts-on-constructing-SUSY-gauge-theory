@@ -1,3 +1,4 @@
+import ActualExplicitTraceNestedMarginalJan02
 import ActualExplicitRHSPhysicalRepairCapJan02
 import ActualNativeDirectGeneratedOwnerNumericsFromEnergyJan02
 import ActualNativeAnnularAffineExtensionJan02
@@ -9841,6 +9842,259 @@ def actualExplicitMasterLocalResolvedIntegralJan02(anchor:Key)(σ:Signature)
     actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
       (allClassMargins anchor σ ls) odd out z *
       actualComplexDensity (actualHeldLocalPrecision A.w A.rows A.used y) β z
+
+/-- Literal trace-specific complete raw and explicit Z
+population. Distinct classes may have different outside
+completions, but one selected trace never requires their
+unrelated numerical coordinates. Its own actual endpoint
+color blocks remain complete. -/
+def actualExplicitMasterTraceRawJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):Finset (Link N.val):=
+  σ.members.biUnion (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).keyRaw
+
+def actualExplicitMasterTraceZJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):Finset Act:=
+  σ.members.biUnion (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).keyZ
+
+def actualExplicitMasterTraceUsedJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):Finset Act:=
+  actualOldUsedColorSaturated432 wMaster
+    (actualExplicitMasterTraceRawJan02 anchor σ ls) (actualExplicitMasterTraceZJan02 anchor σ ls)
+
+theorem actualExplicitMasterTraceUsedSubsetJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):
+    actualExplicitMasterTraceUsedJan02 anchor σ ls⊆(Aσ anchor σ).used:=by
+  classical
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  intro i hi
+  unfold actualExplicitMasterTraceUsedJan02 at hi
+  rw [actualOldUsedColorSaturationMem432] at hi
+  rcases hi with hRaw|hZ
+  · obtain ⟨k,hk,hr⟩:=Finset.mem_biUnion.mp hRaw
+    apply actualOldComponent_raw_mem432
+    exact actualExplicitComponentRawIncludedJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder allGlobal GlobalTable anchor σ p k hp hk hr
+  · obtain ⟨q,hq,hlink⟩:=hZ
+    obtain ⟨k,hk,hz⟩:=Finset.mem_biUnion.mp hq
+    have hclass:=actualExplicitComponentZIncludedJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder allGlobal GlobalTable wMaster baseGlobalZ anchor σ p k hp hk hz
+    apply actualOldComponent_Z_mem432
+    change i∈actualExplicitGlobalMasterClassZJan02 anchor σ
+    unfold actualExplicitGlobalMasterClassZJan02 actualExplicitComponentZUnionJan02 at hclass ⊢
+    rw [actualOldUsedCoordinates_mem432] at hclass ⊢
+    simpa [←hlink] using hclass
+
+def actualExplicitMasterTraceNestedUsedJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):
+    Finset (Aσ anchor σ).used:=by
+  classical
+  exact Finset.univ.filter (fun i=>(i:Act)∈actualExplicitMasterTraceUsedJan02 anchor σ ls)
+
+theorem actualExplicitMasterTraceNestedUsedMemJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)(i:(Aσ anchor σ).used):
+    i∈actualExplicitMasterTraceNestedUsedJan02 anchor σ ls↔
+      i.val∈actualExplicitMasterTraceUsedJan02 anchor σ ls:=by
+  classical
+  simp [actualExplicitMasterTraceNestedUsedJan02]
+
+/-- The nested retained coordinates identify the EXACT
+trace-specific physical Act subtype. No outside root index. -/
+def actualExplicitMasterTraceNestedEquivJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):
+    actualExplicitMasterTraceNestedUsedJan02 anchor σ ls≃actualExplicitMasterTraceUsedJan02 anchor σ ls where
+  toFun i:=⟨i.val.val,(actualExplicitMasterTraceNestedUsedMemJan02 anchor σ ls i.val).mp i.property⟩
+  invFun i:=⟨⟨i.val,actualExplicitMasterTraceUsedSubsetJan02 anchor σ ls i.property⟩,
+    (actualExplicitMasterTraceNestedUsedMemJan02 anchor σ ls _).mpr i.property⟩
+  left_inv i:=by apply Subtype.ext;apply Subtype.ext;rfl
+  right_inv i:=by apply Subtype.ext;rfl
+
+/-- Same actual raw physical values on every literal
+trace-own registered raw link when two larger class samples
+agree on the true retained trace coordinates. This does not
+identify their values on unrelated outside-completion links. -/
+theorem actualExplicitMasterTraceRawLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (e:Link N.val)(he:e∈actualExplicitMasterTraceRawJan02 anchor σ ls):
+    (Aσ anchor σ).rawNative z e=(Aσ anchor σ).rawNative z' e:=by
+  unfold ActualOrdinaryHeldPhysicalCoordinates.rawNative
+  apply actualHeldNativeField_local
+  intro i hi
+  have ht:i∈actualExplicitMasterTraceUsedJan02 anchor σ ls:=by
+    unfold actualExplicitMasterTraceUsedJan02
+    apply (actualOldUsedColorSaturationMem432 _ _ _ i).mpr
+    left
+    simpa [hi] using he
+  have hu:=actualExplicitMasterTraceUsedSubsetJan02 anchor σ ls ht
+  have hn:⟨i,hu⟩∈actualExplicitMasterTraceNestedUsedJan02 anchor σ ls:=
+    (actualExplicitMasterTraceNestedUsedMemJan02 anchor σ ls _).mpr ht
+  simpa [actualHeldCompletion,hu] using h ⟨⟨i,hu⟩,hn⟩
+
+/-- Each actual explicit Z operand (ratio endpoint or rare
+profile) is among exactly the same retained trace coordinates. -/
+theorem actualExplicitMasterTraceExplicitLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (i:Act)(hi:i∈actualExplicitMasterTraceZJan02 anchor σ ls):
+    actualHeldCompletion (Aσ anchor σ).used z unused i=
+      actualHeldCompletion (Aσ anchor σ).used z' unused i:=by
+  have ht:i∈actualExplicitMasterTraceUsedJan02 anchor σ ls:=by
+    unfold actualExplicitMasterTraceUsedJan02
+    exact (actualOldUsedColorSaturationMem432 _ _ _ i).mpr (Or.inr ⟨i,hi,rfl⟩)
+  have hu:=actualExplicitMasterTraceUsedSubsetJan02 anchor σ ls ht
+  have hn:⟨i,hu⟩∈actualExplicitMasterTraceNestedUsedJan02 anchor σ ls:=
+    (actualExplicitMasterTraceNestedUsedMemJan02 anchor σ ls _).mpr ht
+  simpa [actualHeldCompletion,hu] using h ⟨⟨i,hu⟩,hn⟩
+
+/-- Actual selected ratio endpoints lie in this very trace's
+key Z roster, not merely somewhere in its larger class.
+Their original full ordered intermediate chain is unchanged. -/
+theorem actualExplicitMasterTraceRatioEndsJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (g:actualExplicitGlobalMasterLocalRatiosJan02 σ):
+    (ratioEndpoints (actualExplicitGlobalMasterLocalRatioLabJan02 σ g)).toFinset⊆
+      actualExplicitMasterTraceZJan02 anchor σ ls:=by
+  classical
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  have ha:=(Finset.mem_filter.mp hp).2.1
+  let q:O:=⟨globalRatioKey g.val,hGlobalR g.val⟩
+  let k:=actualOldCurrentOptionalGasKey432 sites r mult Kset O q
+  have hk:k∈σ.members:=actualExplicitGlobalMasterLocalRatioKeyMemJan02 σ g
+  have hticket:globalTicket.val q=.ratio g.val:=globalTicket.property g.val
+  have h1:(ratioEndpoints (globalLab g.val)).toFinset⊆(MasterOptional q.val).z:=
+    (actualExplicitMasterGlobalRatioPacketEndsJan02
+      (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+      (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+      (anchorsTag:=anchorsTag)(covered:=covered)(lab:=globalLab)(stages:=stages)(pot:=pot)(extra:=globalExtra)
+      (O:=O)(globalTicket:=globalTicket.val) globalDefaultArgs q g.val hticket).trans
+      (actualExplicitMasterOptionalBaseZSubJan02 q.val)
+  have h2:(MasterOptional q.val).z⊆(GlobalTable p).keyZ k:=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02
+    apply actualExplicitCompleteGlobalOptionalZJan02
+    · rfl
+    · exact ha
+  intro i hi
+  exact Finset.mem_biUnion.mpr ⟨k,hk,h2 (h1 hi)⟩
+
+/-- Exact ratio factor is constant on the outside trace
+coordinates. The original full Gram/j/window and every
+quadratic intermediate coordinate is kept fixed. -/
+theorem actualExplicitMasterTraceRatioLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (g:actualExplicitGlobalMasterLocalRatiosJan02 σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val):
+    actualExplicitMasterLocalRatioMayerJan02 anchor σ ls g z=
+      actualExplicitMasterLocalRatioMayerJan02 anchor σ ls g z':=by
+  let A:=Aσ anchor σ
+  let lab:=actualOldOneUsedRatioLabels432 A (actualExplicitGlobalMasterLocalRatioLabJan02 σ)
+    (actualExplicitMasterLocalRatioUsedJan02 anchor σ ls)
+  have he:∀i∈ratioEndpoints (lab g),z i=z' i:=by
+    intro i hi
+    have hv:i.val∈ratioEndpoints (actualExplicitGlobalMasterLocalRatioLabJan02 σ g):=by
+      rw [←actualOldRatioRestrictEndpoints432 A.used _ (actualExplicitMasterLocalRatioUsedJan02 anchor σ ls g)]
+      exact List.mem_map.mpr ⟨i,hi,rfl⟩
+    have hz:=actualExplicitMasterTraceRatioEndsJan02 anchor σ ls g (List.mem_toFinset.mpr hv)
+    have ht:i.val∈actualExplicitMasterTraceUsedJan02 anchor σ ls:=by
+      unfold actualExplicitMasterTraceUsedJan02
+      exact (actualOldUsedColorSaturationMem432 _ _ _ i.val).mpr (Or.inr ⟨i.val,hz,rfl⟩)
+    exact h ⟨i,(actualExplicitMasterTraceNestedUsedMemJan02 anchor σ ls i).mpr ht⟩
+  unfold actualExplicitMasterLocalRatioMayerJan02 actualOldOneUsedRatioMayer432 selectedRatioMayer ratioExponent
+  have hmap:((ratioEndpoints (lab g)).map fun i=>(z i:ℂ))=
+      ((ratioEndpoints (lab g)).map fun i=>(z' i:ℂ)):=by
+    apply List.map_congr_left
+    intro i hi
+    rw [he i hi]
+  rw [hmap]
+
+/-- Every physical link in the actual saturated trace has
+the same standardized whole-color radius under two agreeing
+class fills. Thus both the hard/int/rare scalar profiles
+can use the exact local coordinates without extra Gaussian
+draws. -/
+theorem actualExplicitMasterTraceNoiseRadiusLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (e:Link N.val)
+    (he:e∈actualExplicitMasterTraceRawJan02 anchor σ ls∨
+      ∃j∈actualExplicitMasterTraceZJan02 anchor σ ls,(wMaster.loc j).1=e):
+    actualOldOccupiedUsedNoiseRadius432 (Aσ anchor σ) z e=
+      actualOldOccupiedUsedNoiseRadius432 (Aσ anchor σ) z' e:=by
+  unfold actualOldOccupiedUsedNoiseRadius432
+  congr 1
+  apply Finset.sum_congr rfl
+  intro i _
+  by_cases hi:(wMaster.loc i.val).1=e
+  · have ht:i.val∈actualExplicitMasterTraceUsedJan02 anchor σ ls:=by
+      unfold actualExplicitMasterTraceUsedJan02
+      apply (actualOldUsedColorSaturationMem432 _ _ _ i.val).mpr
+      simpa [hi] using he
+    have hz:=h ⟨i,(actualExplicitMasterTraceNestedUsedMemJan02 anchor σ ls i).mpr ht⟩
+    simp [hi,hz]
+  · simp [hi]
+
+/-- Canonical trace observer using the same original class
+sample with arbitrary fixed numerical completion outside its
+own Used. Actual all-role local read replay proves that the
+completion is irrelevant; it is not a second physical draw. -/
+def actualExplicitMasterTraceLiftJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (u:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls→ℝ):
+    (Aσ anchor σ).used→ℝ:=
+  fun i=>if h:i∈actualExplicitMasterTraceNestedUsedJan02 anchor σ ls then u ⟨i,h⟩ else 0
+
+theorem actualExplicitMasterTraceLiftRestrictJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:(Aσ anchor σ).used→ℝ)(i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls):
+    actualExplicitMasterTraceLiftJan02 anchor σ ls (fun j=>z j.val) i.val=z i.val:=by
+  simp [actualExplicitMasterTraceLiftJan02,i.property]
+
+/-- Exact same original signed normalized marginal reentry of
+one local resolved activity. The remaining hReplay is the true
+complete numerical source locality (not assumed from mere
+support equality). Once proven for every physical role, no
+outside-completion class enlargement affects this integral. -/
+theorem actualExplicitMasterResolvedTraceMarginalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (odd:Mark→Bool)(out:Finset (SignedSlot NS))
+    (hβ:0<β.re)(hCov:((Aσ anchor σ).w.cov (Aσ anchor σ).rows).PosDef)
+    (hReplay:∀z z':(Aσ anchor σ).used→ℝ,
+      (∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)→
+      actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+        (allClassMargins anchor σ ls) odd out z=
+      actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+        (allClassMargins anchor σ ls) odd out z')
+    (hI:Integrable (fun z=>
+      actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+        (allClassMargins anchor σ ls) odd out z*
+      actualComplexDensity (actualHeldLocalPrecision (Aσ anchor σ).w (Aσ anchor σ).rows
+        (Aσ anchor σ).used y) β z)):
+    actualExplicitMasterLocalResolvedIntegralJan02 anchor σ ls odd out=
+      ∫u:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls→ℝ,
+        actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+          (allClassMargins anchor σ ls) odd out (actualExplicitMasterTraceLiftJan02 anchor σ ls u)*
+        actualComplexDensity (actualHeldLocalPrecision
+          (actualUsedCoordinateWindow (Aσ anchor σ).w (Aσ anchor σ).used)
+          (Aσ anchor σ).rows (actualExplicitMasterTraceNestedUsedJan02 anchor σ ls) y) β u:=by
+  let f:=fun u:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls→ℝ=>
+    actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+      (allClassMargins anchor σ ls) odd out (actualExplicitMasterTraceLiftJan02 anchor σ ls u)
+  have he:∀z:(Aσ anchor σ).used→ℝ,
+      f (fun i=>z i.val)=actualExplicitMasterLocalWeightedAtJan02 anchor σ ls
+        χHard χInt χRare χOut CLout dOut (allClassMargins anchor σ ls) odd out z:=by
+    intro z
+    exact hReplay _ _ (actualExplicitMasterTraceLiftRestrictJan02 anchor σ ls z)
+  unfold actualExplicitMasterLocalResolvedIntegralJan02
+  have hI':Integrable (fun z=>f (fun i=>z i.val)*
+      actualComplexDensity (actualHeldLocalPrecision (Aσ anchor σ).w (Aσ anchor σ).rows
+        (Aσ anchor σ).used y) β z):=by simpa only [he] using hI
+  simpa only [he,f] using actualExplicitTraceNestedIntegralJan02 (Aσ anchor σ).w (Aσ anchor σ).rows
+    (Aσ anchor σ).used (actualExplicitMasterTraceNestedUsedJan02 anchor σ ls) y hy β hβ hCov f hI'
 
 def actualExplicitMasterResolvedFirstMarksJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):List (Finset Mark):=
