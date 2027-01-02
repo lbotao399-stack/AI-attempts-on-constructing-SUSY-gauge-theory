@@ -1,3 +1,5 @@
+import ActualSharpHaarMayerJan02
+import ActualCorrectedFreshUnscaledGradesJan02
 import OriginalActualNativeQuaternionChord851
 import OriginalActualRepairPathCompatibility851
 import ActualCorrectedRadialFineNoFrozenEndpointJan02
@@ -5371,6 +5373,73 @@ def actualExplicitMasterDetClassGradedMayerJan02(anchor:Key)(σ:Signature)
   | _ =>actualCorrectedDetTailGradedMayerJan02 S.template r
       (fullSelectedGram Aσ.w Aσ.rows) AF p.val ζ
 
+/-- The genuine local determinant recomputes only its
+actual touching selected L rows, but at its literal radial
+endpoint both T and V are the original ones. All other rows
+are unchanged. Thus the actual full Gram source agrees,
+without a new determinant normalization. -/
+theorem actualExplicitMasterDetRadialRowsAtVJan02(anchor:Key)(σ:Signature)
+    (e:Link N.val):
+    actualCorrectedDetRadialRowsJan02 S.template (Aσ anchor σ) V T v cut r Qcopy
+      OG.selected e V T=(Aσ anchor σ).rows:=by
+  classical
+  apply XuGap.Sprint19.Rows.ext
+  · funext a q
+    unfold actualCorrectedDetRadialRowsJan02
+    split
+    · change (if OG.selected a.1 a.2 then actualExplicitRawLQJan02 S.template V T v cut Qcopy a q else 0)=_
+      unfold actualExplicitGlobalMasterPhysicalChartJan02 actualExplicitGaugeChartWithCopyQJan02
+        actualExplicitSelectedRowsQJan02 explicitOwnerGeometry
+      rfl
+    · rfl
+  · rfl
+
+/-- The actual localPair's unscaled proof radial energy and
+profile, literally the same ones from the original selected
+graded determinant source. -/
+def actualExplicitMasterDetLocalClassRadialEnergyJan02(anchor:Key)(σ:Signature)
+    (p:{d:ExplicitDetLabel N // explicitDetEligible S sites r d})(e:Link N.val)(s:ℝ):ℂ:=
+  let A:=Aσ anchor σ
+  let AF:=actualExplicitSameTableFlatGramJan02 S.template V T v cut r dchart cfrozen χfrozen
+  let P:=actualExplicitMasterLinkProfileBaseJan02 (.determinant p)
+  let g:=actualCorrectedProfileAxialFrameJan02 V (actualCorrectedCurrentLinkRootJan02 S e)
+  let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
+  let Vr:=actualCorrectedRadialCoarseJan02 V g Cargs s
+  let Tr:=actualExplicitMasterLiteralRadialTableJan02 literalI literalSeamAll Vr
+  actualCorrectedDetLocalRadialEnergyJan02 S.template A V T v cut r Qcopy
+    OG.selected e Vr Tr AF
+
+def actualExplicitMasterDetLocalClassOuterJan02(anchor:Key)(σ:Signature)
+    (p:{d:ExplicitDetLabel N // explicitDetEligible S sites r d})(e:Link N.val)
+    (χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)(z:(Aσ anchor σ).used→ℝ):ℝ:=
+  let A:=Aσ anchor σ
+  let P:=actualExplicitMasterLinkProfileBaseJan02 (.determinant p)
+  let g:=actualCorrectedProfileAxialFrameJan02 V (actualCorrectedCurrentLinkRootJan02 S e)
+  let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
+  actualCorrectedShortProfileJan02 A V g χout (actualCOuterRadius CL dout r v)
+    activeMaster Cargs.toList [] z
+
+theorem actualExplicitMasterDetClassRadialEndpointJan02(anchor:Key)(σ:Signature)
+    (p:{d:ExplicitDetLabel N // explicitDetEligible S sites r d})(e:Link N.val)
+    (hChart:∀b∈actualCorrectedProfileCoarseArgsJan02 C.gaugeStep
+      (actualExplicitMasterLinkProfileBaseJan02 (.determinant p)),
+      let g:=actualCorrectedProfileAxialFrameJan02 V (actualCorrectedCurrentLinkRootJan02 S e)
+      chord (g b.1*V b*(g (advance b.1 b.2))⁻¹)<2):
+    actualExplicitMasterDetLocalClassRadialEnergyJan02 literalI literalSeamAll anchor σ p e 1=
+      (actualFirstPhysicalDeterminantNegativeLog432
+        (fullSelectedGram (Aσ anchor σ).w (Aσ anchor σ).rows)
+        (actualExplicitSameTableFlatGramJan02 S.template V T v cut r dchart cfrozen χfrozen)
+        (actualOldReversePhysicalAllWindows432 (N:=N) C.gaugeStep.L r)
+        (actualOldReversePhysicalAllWindows432 (N:=N) C.gaugeStep.L r) (.localPair e):ℂ):=by
+  let P:=actualExplicitMasterLinkProfileBaseJan02 (.determinant p)
+  let g:=actualCorrectedProfileAxialFrameJan02 V (actualCorrectedCurrentLinkRootJan02 S e)
+  have hcoarse:actualCorrectedRadialCoarseJan02 V g (actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P) 1=V:=
+    actualCorrectedRadialCoarseOneJan02 V g (actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P) hChart
+  unfold actualExplicitMasterDetLocalClassRadialEnergyJan02 actualCorrectedDetLocalRadialEnergyJan02
+  dsimp only
+  rw [hcoarse,actualExplicitMasterLiteralRadialTableAtVJan02 literalI literalSeamAll,
+    actualExplicitMasterDetRadialRowsAtVJan02]
+
 /-- Actual regular Haar scalar negative log at s times its
 original endpoint physical three-color aAN radius, same profile. -/
 def actualExplicitMasterHaarClassGradedMayerJan02(anchor:Key)(σ:Signature)
@@ -7890,6 +7959,166 @@ theorem actualExplicitMasterLocalMeanShortUniformUpperJan02(anchor:Key)(σ:Signa
     (fun h=>(R.Taylor z h).1) (fun h=>(R.Taylor z h).2.1)
     (fun h=>(R.Taylor z h).2.2.1) (fun h=>(R.Taylor z h).2.2.2.1)
     (fun h=>(R.Taylor z h).2.2.2.2.1) (fun h=>(R.Taylor z h).2.2.2.2.2)
+
+/-- Actual local determinant Taylor source: true complete
+coarse chart and same original full Gram endpoint; leading
+zero and first zero from physical color-trace theorem,
+second/remainder from actual three-color resolvent jets.
+There is no independent fitted determinant or generic
+pointwise exp bound. -/
+structure ActualExplicitMasterLocalPairSharpReceiptJan02(anchor:Key)(σ:Signature)
+    (p:{d:ExplicitDetLabel N // explicitDetEligible S sites r d})(e:Link N.val)
+    (χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ) where
+  B2:ℝ
+  Br:ℝ
+  nonneg:0≤B2∧0≤Br
+  small:B2+Br≤1
+  outerRange:∀z:(Aσ anchor σ).used→ℝ,
+    let out:=actualExplicitMasterDetLocalClassOuterJan02 anchor σ p e χout CL dout z
+    0≤out∧out≤1
+  chart:∀z:(Aσ anchor σ).used→ℝ,
+    actualExplicitMasterDetLocalClassOuterJan02 anchor σ p e χout CL dout z≠0→
+    ∀b∈actualCorrectedProfileCoarseArgsJan02 C.gaugeStep
+      (actualExplicitMasterLinkProfileBaseJan02 (.determinant p)),
+      let g:=actualCorrectedProfileAxialFrameJan02 V (actualCorrectedCurrentLinkRootJan02 S e)
+      chord (g b.1*V b*(g (advance b.1 b.2))⁻¹)<2
+  Taylor:∀z:(Aσ anchor σ).used→ℝ,
+    actualExplicitMasterDetLocalClassOuterJan02 anchor σ p e χout CL dout z≠0→
+      let f:=actualExplicitMasterDetLocalClassRadialEnergyJan02 literalI literalSeamAll anchor σ p e
+      actualOldShortTaylor432 f 0=0∧actualOldShortTaylor432 f 1=0∧
+      ‖actualOldShortTaylor432 f 2‖≤B2∧‖actualOldShortRemainder432 f 2‖≤Br
+
+theorem actualExplicitMasterLocalPairUniformUpperJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (q:LocalOpt anchor σ ls)(p:{d:ExplicitDetLabel N // explicitDetEligible S sites r d})(e:Link N.val)
+    (hp:globalTicket.val (actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls q)=.determinant p)
+    (he:p.val=.localPair e)
+    (R:ActualExplicitMasterLocalPairSharpReceiptJan02 literalI literalSeamAll anchor σ p e χout CL dout):
+    actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χhard χout CL dout q≤
+      actualSharpUnscaledShortPriceJan02 R.B2 R.Br:=by
+  apply actualExplicitMasterLocalCurrentUniformPriceUpperJan02
+  intro z
+  let out:=actualExplicitMasterDetLocalClassOuterJan02 anchor σ p e χout CL dout z
+  let f:=actualExplicitMasterDetLocalClassRadialEnergyJan02 literalI literalSeamAll anchor σ p e
+  have hgrade:‖actualCorrectedRadialUnscaledMayerJan02 f out 1‖≤
+      actualSharpUnscaledShortPriceJan02 R.B2 R.Br:=
+    actualSharpUnscaledRadialMayerOnePriceJan02 f out R.B2 R.Br (R.outerRange z)
+      R.nonneg.1 R.nonneg.2 R.small (fun h=>(R.Taylor z h).1)
+      (fun h=>(R.Taylor z h).2.1) (fun h=>(R.Taylor z h).2.2.1)
+      (fun h=>(R.Taylor z h).2.2.2)
+  simp only [actualExplicitMasterLocalCurrentMayerJan02,hp,actualCorrectedCurrentDetMayerJan02,he]
+  by_cases hn:out=0
+  · simpa [out,actualCorrectedRadialUnscaledMayerJan02,hn] using hgrade
+  · rw [actualCorrectedRadialUnscaledMayerOneJan02 f out (R.Taylor z hn).1 (R.Taylor z hn).2.1,
+      actualExplicitMasterDetClassRadialEndpointJan02 literalI literalSeamAll anchor σ p e (R.chart z hn)] at hgrade
+    exact hgrade
+
+/-- Literal one unscaled determinant tail of the same actual
+full Gram and same-table flat reference, with actual path
+negative log bound (≤1 from original weighted resolvent
+tail). ζ=1 value is a single exp minus one. -/
+theorem actualExplicitMasterDetTailUniformUpperJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (q:LocalOpt anchor σ ls)(p:{d:ExplicitDetLabel N // explicitDetEligible S sites r d})
+    (hp:globalTicket.val (actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls q)=.determinant p)
+    (hTail:∀e:Link N.val,p.val≠.localPair e)
+    (B:ℝ)
+    (hLog:|actualFirstPhysicalDeterminantNegativeLog432
+      (fullSelectedGram (Aσ anchor σ).w (Aσ anchor σ).rows)
+      (actualExplicitSameTableFlatGramJan02 S.template V T v cut r dchart cfrozen χfrozen)
+      (actualOldReversePhysicalAllWindows432 (N:=N) C.gaugeStep.L r)
+      (actualOldReversePhysicalAllWindows432 (N:=N) C.gaugeStep.L r) p.val|≤B)
+    (hSmall:B≤1):
+    actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χhard χout CL dout q≤2*B:=by
+  apply actualExplicitMasterLocalCurrentUniformPriceUpperJan02
+  intro z
+  simp only [actualExplicitMasterLocalCurrentMayerJan02,hp,actualCorrectedCurrentDetMayerJan02]
+  cases h:p.val
+  case localPair e=>exact False.elim (hTail e h)
+  all_goals
+    apply actualSmallOneMayerBoundJan02 _ B _ hSmall
+    simpa [h,Complex.norm_real,Real.norm_eq_abs] using hLog
+
+/-- True regular Haar price on the actual same local f_an
+coordinate and true profile. Its original active subtype
+makes the physical link radius one actual profiled argument;
+on nonzero profile it is ≤2rout. The exact sinc² scalar
+bound therefore gives min(1,4rout²/3), not a crude unit
+root bound or a formal new Gaussian degree. -/
+theorem actualExplicitMasterLocalHaarUniformUpperJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (q:LocalOpt anchor σ ls)(p:actualOldOptionalHaarRoster432 (N:=N) (M:=M)
+      C.gaugeStep.L sites r Tree)
+    (hp:globalTicket.val (actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls q)=.haar p)
+    (hR:0<actualCOuterRadius CL dout r v)
+    (hSmall:2*actualCOuterRadius CL dout r v≤1)
+    (hOut:∀x,0≤χout x∧χout x≤1)(hZero:∀x,4≤x→χout x=0):
+    actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χhard χout CL dout q≤
+      min 1 (4*(actualCOuterRadius CL dout r v)^2/3):=by
+  apply actualExplicitMasterLocalCurrentUniformPriceUpperJan02
+  intro z
+  let A:=Aσ anchor σ
+  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+  let P:=actualExplicitMasterLinkProfileBaseJan02 (.haar p)
+  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree A.w ∅ {p.val}
+  let g:=actualCorrectedProfileAxialFrameJan02 V (actualCorrectedCurrentLinkRootJan02 S p.val)
+  let args:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
+  let R:=actualCOuterRadius CL dout r v
+  let out:=actualCorrectedShortAffineProfileJan02 A Dcopy OG.selected localRows V g χout
+      R activeMaster args.toList [p.val] z
+  let rad:=actualCorrectedShortAffineRadiusJan02 A Dcopy OG.selected localRows z p.val
+  have ho:=actualShortAffineOuterRangeJan02 A Dcopy OG.selected localRows V g χout
+      R activeMaster args.toList [p.val] z hOut
+  have hact:activeMaster p.val=true:=(Finset.mem_filter.mp p.property).2.1
+  have hrad:out≠0→rad≤2*R:=fun hn=>
+    actualShortAffineOuterRadiusBoundJan02 A Dcopy OG.selected localRows V g χout
+      R activeMaster args.toList [p.val] z hR hZero hn p.val (by simp) hact
+  simp only [actualExplicitMasterLocalCurrentMayerJan02,hp,actualCorrectedCurrentHaarMayerJan02]
+  change ‖(if out=0 then 0 else Complex.exp ((out:ℂ)*
+    (Real.log (actualOldOwnerHaarSincRatio432 rad):ℂ))-1)‖≤min 1 (4*R^2/3)
+  split
+  · simp; exact le_min (by norm_num) (by positivity)
+  · exact XuGap.actualSharpHaarMayerBoundJan02 rad out R hR.le hSmall ho
+      (Real.sqrt_nonneg _) hrad
+
+/-- The genuine default rare ticket has value price at most
+one on its actual original physical profile and hard range.
+Its required rare representative gain remains the separately
+counted exact distinct rare prefix of the common R0 law. -/
+theorem actualExplicitMasterLocalDefaultUniformUpperJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (q:LocalOpt anchor σ ls)(p:actualOldOptionalDefaultRoster432 OG)
+    (hp:globalTicket.val (actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls q)=.default p)
+    (hOwner:∀x,0≤χowner x∧χowner x≤1)
+    (hProfile:∀z:(Aσ anchor σ).used→ℝ,∃u:ℝ,0≤u∧u≤1∧
+      (actualExplicitMasterLocalOwnerValuesJan02 anchor σ).profile z p.val=(u:ℂ)):
+    actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χhard χout CL dout q≤1:=by
+  apply actualExplicitMasterLocalCurrentUniformPriceUpperJan02
+  intro z
+  simp only [actualExplicitMasterLocalCurrentMayerJan02,hp]
+  obtain ⟨u,h0,h1,he⟩:=hProfile z
+  exact actualOldOptionalDefaultValueBound432 OG (actualExplicitMasterLocalOwnerValuesJan02 anchor σ)
+      (fun q z=>actualCorrectedHardReadProfileJan02 (Aσ anchor σ) χowner cchart v.t activeMaster
+        (actualExplicitMasterDefaultHardRawJan02 p) z) p z
+      (actualCompactHardReadRangeJan02 (Aσ anchor σ) χowner cchart v.t activeMaster
+        (actualExplicitMasterDefaultHardRawJan02 p) z hOwner) u he ⟨h0,h1⟩
+
+/-- Ratio unit in the nonratio base (original full coefficient
+ratio product evaluated separately). It is never an
+additional unit vertex/root population. -/
+theorem actualExplicitMasterLocalRatioNonratioUniformUpperJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (q:LocalOpt anchor σ ls)(g:γGlobal)
+    (hg:globalTicket.val (actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls q)=.ratio g):
+    actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χhard χout CL dout q≤1:=by
+  apply actualExplicitMasterLocalCurrentUniformPriceUpperJan02
+  intro z
+  simp [actualExplicitMasterLocalCurrentMayerJan02,hg]
 
 -- vprice:=actualExplicitMasterLocalCurrentStaticPriceJan02 anchor σ ls CLout dOut E;
 -- hCurrent:=fun q z=>actualExplicitMasterLocalCurrentStaticPriceBoundJan02 ... q z ...
@@ -18347,6 +18576,31 @@ def actualExplicitMasterLocalBasePriceJan02(anchor:Key)(σ:Signature)
     (GlobalTable p).table.decorated (actualExplicitMasterReboundComponentJan02 anchor σ ls)
     (actualExplicitGlobalMasterLocalRatioKeyJan02 σ),
       if h:q∈LocalOpt anchor σ ls then vprice ⟨q,h⟩ else 0
+
+/-- Transfer the pointwise physical sharp current table to
+the exact original nonratio product. The input is one
+per-ticket bound on the already fixed least original
+uniform price, not a new per-component bound or extra
+ratio/rare multiplier. -/
+theorem actualExplicitMasterLocalBaseSharpProductJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (vSharp:LocalOpt anchor σ ls→ℝ)
+    (hSharp:∀q,actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χhard χout CL dout q≤vSharp q)
+    (hUniform0:∀q,0≤actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χhard χout CL dout q):
+    actualExplicitMasterLocalBasePriceJan02 anchor σ ls
+      (actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χhard χout CL dout)≤
+      actualExplicitMasterLocalBasePriceJan02 anchor σ ls vSharp:=by
+  unfold actualExplicitMasterLocalBasePriceJan02
+  apply Finset.prod_le_prod
+  · intro q hq
+    split
+    · exact hUniform0 _
+    · norm_num
+  · intro q hq
+    split
+    · exact hSharp _
+    · norm_num
 
 theorem actualExplicitMasterLocalBasePriceBoundJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
