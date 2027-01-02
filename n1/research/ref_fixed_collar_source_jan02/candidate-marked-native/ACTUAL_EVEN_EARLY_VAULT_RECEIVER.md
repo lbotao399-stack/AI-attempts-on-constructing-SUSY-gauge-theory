@@ -1,0 +1,9 @@
+# Actual sparse early Vault full even receiver
+
+This assembles the complete-shaped physical early Vault receiver from actual Ridge/Pen.lava_B and Ridge/Wheel.mat_Rx, with the genuine original finite scalar lower proof Ups/Shea.bulge_M extended to the full even source. The latter uses original exact norm/mass tariff and full even FeeD bound, no positivity of individual Pfaffians or physical mass gap. Same exact finite scalar exponent comparison and original same root normalization; no uniform-in-cutoff physical lower inferred.
+
+Ridge/Pen now takes the actual same MesaEven/LookEven grouped producer, same full physical signed Stand and Turf, original actual halo/flag support via Salt.EvenSource.permit/hostEvenB, full even price and actual root Fray, and exact same original linked wave selection at the trial i. The only old ordinary wave theorem used via projection is the precise mixed StackL proof, with exact equality and same original price; full charged terms remain in the actual output A0/R0/force. Source order and genuine same chart membership retained.
+
+Ridge/Wheel uses the original physical whole brol/truce/phase_v and exact same refined ionic tax (tax_E+1)x with the full even regular head, original scalar actual glow_W and finite denominator exponent proof. Actual toEvenTv joins exactly the selected native grouped even source and actual physical full wave through original spark_B. True continuous wave/map/force/delta and physical LuxEven are supplied on same trial path. New type LuxEven changes only regular/force price carriers to full even; all physical equalities remain original.
+
+Three source candidates, not elaborated or kernel checked. Complete selected analytic all-phase bank and actual finite-prefix interacting multiplier/real joint fit are still not proved; strict finite heat normalization now independently solved in ACTUAL_STRICT_HEAT_ALL_MASS_KRYLOV, but uniform physical comparison remains. No score.
