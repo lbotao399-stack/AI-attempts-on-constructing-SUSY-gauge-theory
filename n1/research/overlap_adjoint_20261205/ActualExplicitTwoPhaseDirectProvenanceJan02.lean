@@ -4966,6 +4966,49 @@ theorem actualExplicitMasterLocalRatioXExactJan02(anchor:Key)(σ:Signature)
     C.gaugeStep.L r (actualExplicitGlobalMasterLocalRatioLabJan02 σ)
     (actualExplicitMasterLocalRatioUsedJan02 anchor σ ls) β g
 
+/-- Full actual original ratio incidence sum with the precise
+R0 label cost. No extra coordinate multiplicity; each selected
+one/two endpoint label carries exp((2+8Kc)*x) once. The same
+true half-coefficient full Gram endpoint bound supplies every
+individual cap since the actual label has a physical endpoint. -/
+theorem actualExplicitMasterRatioR0EndpointMassJan02(anchor:Key)(σ:Signature)
+    (Kc R:ℝ)(hK:0≤Kc)(hR:0≤R)
+    (hr:∀i:Act,(∑g:γGlobal,if i∈ratioEndpoints (globalLab g)
+      then ratioGlobalPrice anchor σ g else 0)≤R):
+    ∀i:Act,(∑g:γGlobal,if i∈ratioEndpoints (globalLab g)
+      then ratioGlobalPrice anchor σ g*Real.exp ((2+8*Kc)*ratioGlobalPrice anchor σ g)
+      else 0)≤R*Real.exp ((2+8*Kc)*R):=by
+  classical
+  have hx:∀g:γGlobal,0≤ratioGlobalPrice anchor σ g:=fun g=>by
+    unfold ratioPrice
+    positivity
+  have hxR:∀g:γGlobal,ratioGlobalPrice anchor σ g≤R:=by
+    intro g
+    obtain ⟨i,hi⟩:∃i:Act,i∈ratioEndpoints (globalLab g):=by
+      cases h:globalLab g with
+      | linear i=>exact ⟨i,by simp [h,ratioEndpoints]⟩
+      | quadratic i j k l=>exact ⟨i,by simp [h,ratioEndpoints]⟩
+    calc
+      _≤∑q:γGlobal,if i∈ratioEndpoints (globalLab q) then ratioGlobalPrice anchor σ q else 0:=by
+        rw [←if_pos hi]
+        exact Finset.single_le_sum (fun q _=>by split <;> positivity) (Finset.mem_univ g)
+      _≤R:=hr i
+  intro i
+  calc
+    _≤∑g:γGlobal,(if i∈ratioEndpoints (globalLab g)
+      then ratioGlobalPrice anchor σ g else 0)*Real.exp ((2+8*Kc)*R):=by
+        apply Finset.sum_le_sum
+        intro g _
+        by_cases h:i∈ratioEndpoints (globalLab g)
+        · simp only [if_pos h]
+          apply mul_le_mul_of_nonneg_left (Real.exp_le_exp.mpr _)
+            (hx g)
+          exact mul_le_mul_of_nonneg_left (hxR g) (by positivity)
+        · simp [h]
+    _=(∑g:γGlobal,if i∈ratioEndpoints (globalLab g)
+      then ratioGlobalPrice anchor σ g else 0)*Real.exp ((2+8*Kc)*R):=by rw [Finset.sum_mul]
+    _≤_:=mul_le_mul_of_nonneg_right (hr i) (Real.exp_nonneg _)
+
 theorem actualExplicitMasterLocalRatioXSmallJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
     {R:ℝ}(hR:R≤1)
@@ -18667,6 +18710,25 @@ theorem actualExplicitMasterCanonicalRootRealProductJan02(anchor:Key)(σ:Signatu
     (Real.rpow_nonneg (div_nonneg (norm_nonneg _) hβ.le) _) hB hx hSc]
   have hExp:((8+16*Kc*(2:ℝ))*(∑g,x g))/4=(2+8*Kc)*(∑g,x g):=by ring
   simpa only [hExp]
+
+/-- Literal modified weight of the same selected full-coefficient
+ratio label. Its scalar exponential cost is attached to this
+label once, never as an independent endpoint factor. -/
+def actualExplicitMasterLocalRatioRootProductJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)(Kc:ℝ):ℝ:=
+  let x:=actualExplicitMasterLocalRatioXJan02 anchor σ ls
+  ∏g,x g*Real.exp ((2+8*Kc)*x g)
+
+theorem actualExplicitMasterLocalRatioRootProductExactJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)(Kc:ℝ):
+    let x:=actualExplicitMasterLocalRatioXJan02 anchor σ ls
+    actualExplicitMasterLocalRatioRootProductJan02 anchor σ ls Kc=
+      (∏g,x g)*Real.exp ((2+8*Kc)*(∑g,x g)):=by
+  classical
+  intro x
+  unfold actualExplicitMasterLocalRatioRootProductJan02
+  dsimp only
+  rw [Finset.prod_mul_distrib,←Real.exp_sum,Finset.mul_sum]
 
 /-- Actual same-law weighted R0 at its literal canonical price.
 The current-ticket price is the true one-label uniform supremum
