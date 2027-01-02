@@ -47,7 +47,19 @@ under the flow remain open. The two flat backgrounds in
 [FlatHolonomy.md](FlatHolonomy.md) exclude deleting the heat factor by
 pointwise scalar and plaquette retuning alone.
 
-## Comparison on ordered words
+## Gauge action and comparison on ordered words
+
+[GaugeAction.md](GaugeAction.md) derives the real trace polynomial for the actual
+SU(2) curvature residual. The port and target masks, link orientations and
+restricted Haar probabilities agree. The endpoint in the limit theorem now
+includes the sixth-order correction and the charge-conjugate average.
+[GramCutoff.lean](GramCutoff.lean) verifies the full complex Gram inequality
+for the positive-type plaquette factor. [GramWeight.lean](GramWeight.lean)
+proves oriented positivity and integrability for its doubled lattice law.
+The finite comparison accepts either this concrete factor or any IsCutoff.
+The smooth extension of its scalar trace profile across 2 remains analytic
+in [PositiveCutoff.md](PositiveCutoff.md), outside the Lean replay.
+
 
 [TargetCutoff.lean](TargetCutoff.lean) proves nonvanishing of the oriented
 vacuum integral restricted to any neighborhood of the trivial field.
@@ -76,7 +88,7 @@ permutation signs. [Paper/RetainedCumulants.lean](Paper/RetainedCumulants.lean)
 and [Paper/LatticeCumulants.lean](Paper/LatticeCumulants.lean) require
 Cauchy retained readings and explicit bounds for each connected subword.
 These hypotheses and the vanishing centered difference still need estimates
-on the actual fitted trajectory. The sharp Wilson endpoint uses the target
+on the actual fitted trajectory. The sharp gauge endpoint uses the target
 Berezin coefficients. Matching occupied-state coefficients, joint test
 bounds and the compensated vacuum limit are separate obligations.
 
@@ -91,6 +103,7 @@ sh formal/setup.sh "$work"
 export ELAN_HOME="$work/elan" PATH="$work/elan/bin:$PATH"
 cd "$work/project"
 lake build YM.CF.Lattice.Overlap YM.CF.Lattice.Local YM.CF.Index.Mod4 YM.CF.Matter.Rep
+lake build YM.Extra.WILSON_STARTUP.Design YM.CF.Reef.Pole YM.CF.Thera.Lawn
 lake env python3 -I -B "$note/check.py" "$PWD"
 python3 -I -B "$note/flat_spectrum.py"
 ~~~

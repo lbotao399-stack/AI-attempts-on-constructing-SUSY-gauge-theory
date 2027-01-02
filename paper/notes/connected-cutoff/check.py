@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Rebuild the comparison modules in a temporary project. Never writes a score."""
 import argparse
+import hashlib
 import os
 from pathlib import Path
 import re
@@ -8,7 +9,7 @@ import subprocess
 import tempfile
 
 HERE = Path(__file__).resolve().parent
-ROOTS = ["MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit"]
+ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -22,7 +23,23 @@ AUDIT = {
     "Paper.ConnectedCutoff": """remove_one telescope bound retuned finite vacuum_ne
        collar_closed collar_nhds restrict_weight restrict_mark compare plateau_exists
        no_flat_positive hard_finite compare_retuned column_tame compare_words
-       centered_test_iff smooth_of_hard retuned_limit""",
+       centered_test_iff smooth_of_hard retuned_limit
+       smooth_finite_law gram_finite_law
+       relative_surplus bare_sandwich hardWilson_weight density_sandwich
+       collar_regular vacuum_sandwich
+       scale_radius_bound scale_sixth_bound scale_radius_tendsto scale_delta_tendsto
+       scale_sixth_summable scale_error_summable scale_shift_bound scale_shift_tendsto
+       portLink_mat port_price port_chord port_face
+       port_face_chord faceMask_iff portLink_preserves portLinks_preserve
+       portLinks_restricted tilt_cutoff restrict_action_reading action_finite
+       compare_action compare_action_words curvature_sq su2_fourth
+       su2_surplus flowAction_smooth surplus_bound bare_conjugate
+       bare_sum bare_weight haarGram_translate haarGram_inv
+       haarGram_class haarGram_continuous haarGram_nonneg haarGram_one
+       haarGram_small haarGram_identity haarGram_positive_type haarGram_smooth_matrix
+       haarGram_wilson haarGram_eq_of_trace haarGram_trace_profile haarGram_trace_endpoint
+       physicalBump_cutoff unitBump_gram unitBump_cutoff haarGram_exists
+       gram_regular gram_lattice""",
     "Paper.Reflection": """sign_heat_bound heat_weight_bound marked_lipschitz
        heat_kernel_bound heat_marked_bound fine_kernel_bound fine_marked_bound
        fine_weight_bound fine_word_bound column_continuous fine_field_bound
@@ -36,6 +53,16 @@ AUDIT = {
        lattice_expand lattice_expansion_bound lattice_limit""",
 }
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
+
+
+def verify_flow_sources(project):
+    """Guard the two names whose short right hand sides FlowAction expands."""
+    for path, digest in {
+        "YM/CF/Vale/Bob.lean": "97b728d82f3bfd1d0bf33227eeae451536c2fe0c5a356fbd2a730f8927ee5b1d",
+        "Paper/Flow.lean": "4e295f9758b71dce2fdc487d5cd5164354cc53dec0bad136c77ffbe22d2d6d6c",
+    }.items():
+        if hashlib.sha256((project / path).read_bytes()).hexdigest() != digest:
+            raise SystemExit(f"Review the bare gauge definitions again in {path}")
 
 
 def source(module, project, normal):
@@ -56,6 +83,7 @@ def source(module, project, normal):
 
 
 def check(project, temp, normal):
+    verify_flow_sources(project)
     paths = [str(Path(p).resolve()) for p in os.environ["LEAN_PATH"].split(os.pathsep)]
     env = dict(os.environ, LEAN_PATH=os.pathsep.join([str(temp), *paths]))
     cli = ["lean", "--trust=0", "-DautoImplicit=false"]
@@ -80,6 +108,14 @@ def check(project, temp, normal):
     for root in ROOTS:
         build(root)
     names = [ns + "." + n for ns, members in AUDIT.items() for n in members.split()]
+    public = []
+    for path in HERE.rglob("*.lean"):
+        module = ".".join(path.relative_to(HERE).with_suffix("").parts)
+        if module not in visited:
+            raise SystemExit(f"Module not replayed: {module}")
+        public.extend(re.findall(r"^(?:@\[simp\] )?(?:theorem|lemma) (\w+)", path.read_text(), re.M))
+    if sorted(public) != sorted(n.rsplit(".", 1)[1] for n in names):
+        raise SystemExit("Public theorem list differs from the axiom audit")
     lines = [f"import {m}" for m in ROOTS] + [f"#print axioms {n}" for n in names]
     (temp / "Audit.lean").write_text("\n".join(lines) + "\n")
     out = subprocess.run([*cli, "Audit.lean"], cwd=temp, env=env,
