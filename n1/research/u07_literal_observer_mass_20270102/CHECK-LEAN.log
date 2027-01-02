@@ -1,0 +1,5 @@
+'U07LiteralObserver.zmodFin_value' depends on axioms: [propext, Quot.sound]
+'U07LiteralObserver.endpoint_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07LiteralObserver.unique_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07LiteralObserver.row_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07LiteralObserver.column_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
