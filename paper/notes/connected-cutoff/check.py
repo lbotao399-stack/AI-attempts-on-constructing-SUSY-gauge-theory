@@ -152,12 +152,13 @@ AUDIT = {
        planeWeight_nonneg sideWeight_nonneg planeWeight_splice sideWeight_splice
        wilsonWeight_splice halfWeight_splice reflectedWeight_splice
        reflectedWeight_continuous pairedReading_scale reflected_integrable
-       reflected_positive reflectionSign_star reflectionSign_sq reflectionMatrix_star
-       reflectionMatrix_apply reflectionUnit_apply reflectionUnit_wilson
-       reflectionUnit_diagonal reflectionUnit_reference reflectionUnit_pair mem_timeSide
-       mem_timeSide_mirror timeSide_mirror_iff cutM_time_commute timeSide_commute
-       wilson_trace_spin_compression wilson_trace_time_cut wilson_trace_timeSide seed_sector
-       seed_split seed_cloud seed_pair_cloud cloud_transfer_apply cloud_transfer_nonneg
+       reflected_positive seamOrientation_star seamOrientation_sq reflectionSign_star
+       reflectionSign_sq reflectionMatrix_star reflectionMatrix_apply reflectionUnit_apply
+       reflectionUnit_wilson reflectionUnit_diagonal reflectionUnit_reference
+       reflectionUnit_pair mem_timeSide mem_timeSide_mirror timeSide_mirror_iff
+       cutM_time_commute timeSide_commute wilson_trace_spin_compression
+       wilson_trace_time_cut wilson_trace_timeSide seed_sector seed_split seed_cloud
+       seed_pair_cloud cloud_transfer_apply cloud_transfer_nonneg
        cloud_transfer_tiles_nonneg reflectionUnit_side physical_seed_split
        physical_seed_cloud half_fermionLinks half_hopping half_wilson physical_wilson_self
        physical_generator
