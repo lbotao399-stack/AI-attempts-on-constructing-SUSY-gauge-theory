@@ -1,0 +1,1 @@
+Actual physical same packed heat and PRE arbitrary common scalar F(U), original normalized Haar and actual same physical CFC kernel/heat; exact partial auxiliary contact whole arbitrary polynomial and common fixed nonzero empty ratio cancellation. No claim F equals literal original clipped/cabin/physical fitted scalar; actual hfull still separate.
