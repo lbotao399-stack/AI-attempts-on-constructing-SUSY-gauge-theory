@@ -1,0 +1,16 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeGenericFilledPrices432": "798e184805bcca1df4b910cfd2353b7d0f21400cf68e8030d9fa6e903b1223ac",
+    "ActualOldNativeOwnerAnnularTrueResidualPrice432": "194a3623ca7a59b93c924bde09cf4171471a7a00ca3658c71651c97dda12e704",
+    "ActualOldNativeOwnerLiteralT0AllInnerValueReserve432": "10d7be1ecddf7bb556a84fbcb58da6ee4e59b3653f3364535f7c9683596e0768",
+    "ActualOldNativeOwnerLiteralT0AnnularMismatchDefect432": "41c27f7a63a2c5c8f7edcedd1fc49cc3615f73fe0dc9965a3a0c32df5bb347b7",
+    "ActualOldNativeOwnerLiteralT0OuterGeometryBudget432": "a068282fe15176d2dd48d55b8d1a8ce0f5b72ec4bd35a417b4b3ec0ca4fee6a1",
+    "ActualOldNativeOwnerLiteralT0PhysicalStageFromRows432": "c58c79472d0a375d253a29126478ca17a66ceec7d21b0d7a448d9b89c57e4bec"
+  },
+  "exit": 0,
+  "logSHA256": "7b6df489a9e9e441c34750fd1f4650953bf6a849ed845cd276adea9de41b23b7",
+  "module": "ActualOldNativeOwnerLiteralT0PhysicalStageFromActualPrices432",
+  "objectSHA256": "f837008114837e24fd3a897b674cca8150860d527e37c081bd18c7e25a86a67e",
+  "sourceSHA256": "2326ecebb9b39c8900a1de75bf4132f1f42f9d6cf0d87427f2ea97ad4a89b9cc",
+  "wallSeconds": 153.46631492700544
+}

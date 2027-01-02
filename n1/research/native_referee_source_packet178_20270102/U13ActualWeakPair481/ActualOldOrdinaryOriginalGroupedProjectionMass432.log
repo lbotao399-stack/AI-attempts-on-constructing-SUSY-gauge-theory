@@ -1,0 +1,5 @@
+ActualOldOrdinaryOriginalGroupedProjectionMass432.lean:44:22: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalGroupedProjectionMass432.lean:48:22: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalGroupedProjectionMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

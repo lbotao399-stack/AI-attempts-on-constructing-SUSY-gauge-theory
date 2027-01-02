@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeRawGaugeGeometry432": "377a03d56826e3e1a3b2082a23f17e47865daa95ee3d144e9299dbf438a0f3ec",
+    "ActualOldNativeSameBorelSelectedDQGauge432": "405ebc39ecdd05fff0d18f19e151b52cdb7941f6a130e86186f29a3b36937fad"
+  },
+  "exit": 0,
+  "logSHA256": "09193f68d233f1c37cecccc23c4b90ada4d297c030ecc4aa346ce94ce1d2ed52",
+  "module": "ActualOldSameBorelWeakLogCap432",
+  "objectSHA256": "6e4ec46955743efe0ca6e042a52358bdb7adff5f097919917ee818760570ae64",
+  "planSHA256": "1d282cc61a839fbc22c9088184a8b4c59a0d59e185bce920b640f9eb0ac88780",
+  "sourceSHA256": "9d3c84080678ab1ec2081eb8169e5ad315dc3e0d68fe9cd8f719413d327aa11d",
+  "status": "STRICT_PASS",
+  "wallSeconds": 17.077259685989702
+}
