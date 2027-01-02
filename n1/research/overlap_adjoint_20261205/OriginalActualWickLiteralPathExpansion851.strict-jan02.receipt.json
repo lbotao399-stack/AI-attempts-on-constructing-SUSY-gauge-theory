@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/target_many_fields_20261231/research/OriginalActualWickLiteralPathExpansion851.lean",
+  "tracked_source_git_blob": "ea7b4fd317301682faf9427534f89af825015605",
+  "scope": "Exact original actual record path expansion, open/pair path sums. Sequential original native module replay, not full actual compiler.",
+  "source_sha256": "574aed47a01a9b6bd9d27fb2293b861ed58178ad4f393af17e572e5a16e2a361",
+  "log_sha256": "2e3e644252ce3d746efb989a601bd58f63452a917dd5126280e0858096e1c970",
+  "axiom_reports": 4,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}
