@@ -25873,3 +25873,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [SpectralFour](n1/research/overlap_adjoint_20261205/SelectedSector/SpectralFour/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a635a057ab7ca473d05e65afc50c2e9e9cc02751) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/65d54d03dd5f501d9e9725fa3e6eb4c86aa6a9ac). Every supported Gram spectral subspace has rank divisible by four. The lowest quartet gives an exact comparison between the two- and four-row windows in U08–09. For opposite Weyl rows a uniform normalized unprojected four-row bound would imply decay of the absolute tail when threshold divided by spacing tends to zero. The uniform four-row bound remains open.
 
 Staged trust-zero replay covered 2,251 modules, 25,346 constants and 9,659 named roots, with 65 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · The four-mode contribution to a separated chiral pair
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/ChiralQuartet/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[ChiralQuartet](n1/research/overlap_adjoint_20261205/SelectedSector/ChiralQuartet/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/411bae0b95fd83398cdd0e8a533461e1d4c5a246) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/188fc800130fe2412ab04dca3167c7527f71d6a3). In U13 and U17 the centered ordered plus bilinears at distinct site-color labels have a nonnegative gauge-weighted coefficient given by the nullity-four Pfaffian weight times a two-spin Gram minor. The repeated-label term is negative. The proof does not assume invertibility. The normalization of the physical field and survival at positive separation through the two limits remain open.
+
+Staged trust-zero replay covered 2,255 modules, 25,814 constants and 9,717 named roots, with 65 skipped compiler-generated partial recursors. No U1 grade change.
