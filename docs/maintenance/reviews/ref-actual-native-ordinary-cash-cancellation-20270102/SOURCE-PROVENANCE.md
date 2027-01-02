@@ -1,0 +1,23 @@
+# Original native source provenance
+Local extracted #1639 source byte SHA-256, not GitHub blob IDs.
+```
+47b501284dcbe308c3cd1d34dfa3018fd8d0844fe66eaad02026388869d3bf8c YM/CF/Vow/Pole.lean
+3e4409c43b1cf8b92dd0d7242e86b6647343e315ec1778ff04259c9f28e563f5 YM/CF/Vow/Loge.lean
+24967242e24f60444a582638ecf2f625bc3282cb462cf78942d9f7e21ccde169 YM/CF/Vow/Jig.lean
+42465a3a0b02933087ef6da9deb4662c60d32c997121d7004738513cf58e05f4 YM/CF/Vow/Asset.lean
+5ffac6dca3c6f678be54fc7fe85a3274015b28a55e8f204b5080a802518fdbbd YM/CF/Pith/Pane.lean
+30532b4d4ede6b950e13d34f32d811fbb0e492760def8dae78b4c0b19b084d96 YM/CF/Pith/Class.lean
+c034fd0ccb48c22cc20eb84d63d02fe8d935447f5a7b2e1405284f64763a57c2 YM/CF/Pith/Seed.lean
+3c6982445a4c7b16631c9e46e76c821fedb36ec5bf6e395f4b8fc172ebf59faf YM/CF/Bake/Pep.lean
+653d6286e8c97dd5caa2771c814163ad56c520dba145af8b549fe58607a927e6 YM/CF/Palot/Afreet.lean
+fc0453d24236692f42826a15203b5d32e95481bef84f8e5eebbf75ef28b8453a YM/CF/Palot/Rill.lean
+f86aaaac54358d50839d392ffcaa083fa72af82deabf3a7c5585cdb0ed1e6245 YM/CF/Vp929/Pre/Fee.lean
+5d0c7f13a236f4ffa3dad03e663197efc8329849a6a453204bff6ebcded28290 YM/CF/Vp929/Pre/Benefit.lean
+76d6a51399059bc1c9bff51da6c6490f339b64ef4ae3b8def301c26e33dba7e0 YM/CF/Vp929/Pre/Pausing.lean
+a82924d2708e5f3a342b36dbf915a613ef3ff784f6c194c65ca4929d232c2efd YM/CF/Vp929/Pre/Azure.lean
+a0edbf403066125d52d2152217269cfb480476cba2ec9d76e3db1f0b397c6333 YM/CF/Vp929/Contour/Form.lean
+fe75eae182792ff9a4392b02cdc7f58761e528a4501fdbf6d6a73f4f7bca95c6 YM/Push/ABSOLUTE_SUMS/Clusters.lean
+dfe0a42906030d4a02de2b93b973884bd4d6d644cdc2e6181871a4161eb88118 YM/Push/ABSOLUTE_SUMS/Ursell.lean
+```
+Diagnostic verify.js: 177 exact finite root-slot normalization and guard identities;
+source-level proof only, no native elaboration.
