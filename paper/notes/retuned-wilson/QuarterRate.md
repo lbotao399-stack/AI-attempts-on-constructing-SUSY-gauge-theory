@@ -1,7 +1,8 @@
 # Coupling flow and division by the partition function
 
-This is a mathematical derivation for Step 14. The accompanying Lean
-files are uncompiled. The statements about weighted sums, the explicit
+This is a mathematical derivation for Step 14. The analytic estimates are isolated in [PriceRates](PriceRates.lean),
+including the unweighted path limit and the Wilson shift. The lattice
+application is still a draft. The weighted sums for $c>1$, the explicit
 rate on operator marks, and compactness below are paper arguments.
 The comparison uses the original definitions of [Stage.API](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Vp929/Stage/API.lean)
 and the solution identities in [Stage.Real](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Vp929/Stage/Real.lean).

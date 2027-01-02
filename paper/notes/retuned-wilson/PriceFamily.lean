@@ -2,6 +2,7 @@ import PriceRetune
 import PriceQuarter
 import PriceCourse
 import Paper.Flow
+import Paper.Step10
 
 /-! # One trajectory per cutoff for every fixed retained scale -/
 set_option autoImplicit false
@@ -18,7 +19,7 @@ open Cascade
 open YM.Push.SectorMeasure (Chi)
 open YM.CF.VolumeRate YM.CF.Fock YM.Tree
 open Filter MeasureTheory ConnectedCutoff YM.CF.Py.Rate.LocalLimit YM.CF.Cloak
-open scoped Matrix.Norms.L2Operator ContDiff
+open scoped Matrix.Norms.L2Operator ContDiff Topology
 attribute [local instance] opCStarAlgebra
 
 /-- The period threshold, month and cape are fixed before choosing
@@ -81,6 +82,12 @@ theorem price_family (P : Setting) {w : SU2 → ℝ}
         (∀ i, Branch.Solved P.P (A i) 0 (b i) ∧ Branch.Solved P.P (Y i) 0 (b' i) ∧
           (b i).read 0 = (x:ℂ) ∧ (b' i).read 0 = (x:ℂ)) ∧
         Tendsto (fun i => ((b' i).read (k i)).re - d) atTop atTop ∧
+        Tendsto (fun i => ∑ j ∈ Finset.range (k i+1), |((b i).read j).re -
+          ((b' i).read j).re|) atTop (𝓝 0) ∧
+        Tendsto (fun i => ((b i).read (k i)).re - (((b' i).read (k i)).re - d))
+          atTop (𝓝 d) ∧
+        Tendsto (fun i => ((b i).read (k i)).re/4 - (((b' i).read (k i)).re - d)/4)
+          atTop (𝓝 (d/4)) ∧
         (∀ i,
           let u := ((b' i).read (k i)).re
           let G := (Y i).gram P.P (b' i)
@@ -117,7 +124,26 @@ theorem price_family (P : Setting) {w : SU2 → ℝ}
   choose b' hb' using fun i : ℕ => (g i).2
   have h∞ : Tendsto k atTop atTop := tendsto_atTop_mono
     (show (fun i : ℕ => i) ≤ k from fun i => by dsimp [k]; omega) tendsto_id
-  refine ⟨ht,S,(fun i => ⟨hbon (k i),(g i).1⟩),b,b',?_,?_,?_,?_⟩
+  have hD : Tendsto (fun j => (3/20:ℝ) * P.δ (hat P.R.L x j)) atTop (𝓝 0) := by
+    have hd' := ((P.withCoupling x (h₀.trans hx)).error_zero).const_mul (3/20:ℝ)
+    rw [mul_zero] at hd'
+    exact hd'
+  let c := fun i j => ((b i).read j).re
+  let c' := fun i j => ((b' i).read j).re
+  have hpath : Tendsto (fun i => ∑ j ∈ Finset.range (k i+1), |c i j - c' i j|)
+      atTop (𝓝 0) := by
+    refine price_path_limit hD h∞ (fun i j => c i j - c' i j) ?_ ?_
+    · intro i
+      dsimp only [c,c']
+      rw [Branch.Bon.anchor (hb i),Branch.Bon.anchor (hb' i).1,sub_self]
+    · intro i j hj
+      have ht' := price_quarter_sharp_top (A:=A i) P.H (fun _ => rfl)
+        (g i).1 (b i) (hb' i).1
+      have hrate := (price_quarter_run P.H (hbon (k i)) (g i).1 (hb i) (hb' i).1
+        (by norm_num : 0 ≤ (1/1000:ℝ)) ht').2 j hj
+      exact hrate.trans_eq (by ring)
+  obtain ⟨hshift,hphysical⟩ := price_wilson_limit (k:=k) c c' d hpath
+  refine ⟨ht,S,(fun i => ⟨hbon (k i),(g i).1⟩),b,b',?_,?_,hpath,hshift,hphysical,?_,?_⟩
   · intro i
     exact ⟨hb i,(hb' i).1,by simpa using Branch.Bon.anchor (hb i),(hb' i).2.1⟩
   · have h := (price_depth_grows P.R hp).comp h∞

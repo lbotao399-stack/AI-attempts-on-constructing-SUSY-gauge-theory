@@ -1,4 +1,12 @@
-import Mathlib
+import Mathlib.Analysis.Normed.Group.Tannery
+import Mathlib.Analysis.SpecificLimits.Normed
+import Mathlib.Algebra.BigOperators.Intervals
+import Mathlib.Analysis.Complex.Basic
+import Mathlib.Tactic.Abel
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
 
 /-! # Comparison at ratio 1/4 for branches with a common anchor
 
@@ -97,7 +105,8 @@ theorem price_ratio_error {E : Type*} [NormedAddCommGroup E] [NormedSpace ℂ E]
     ‖z⁻¹ • u - z'⁻¹ • u'‖ ≤ ε * (1 + M) / a := by
   have hz' : z' ≠ 0 := norm_pos_iff.mp (ha.trans_le hs)
   have hv : z' • (z⁻¹ • u - z'⁻¹ • u') = (u-u') - (z-z') • (z⁻¹ • u) := by
-    simp only [smul_sub,sub_smul,smul_smul,mul_inv_cancel₀ hz,mul_inv_cancel₀ hz',one_smul]
+    rw [smul_sub,sub_smul]
+    simp only [smul_smul,mul_inv_cancel₀ hz,mul_inv_cancel₀ hz',one_smul]
     abel
   rw [le_div_iff₀ ha,mul_comm]
   refine (mul_le_mul_of_nonneg_right hs (norm_nonneg _)).trans ?_
@@ -202,5 +211,25 @@ theorem price_path_limit {D : ℕ → ℝ} (hD : Tendsto D atTop (𝓝 0))
     exact hd n i hi
   refine (price_triangle (δ n) _ (h0 n) (k n) h).trans ?_
   exact sum_le_sum fun i _ => le_of_eq (mul_assoc _ _ _).symm
+
+/-- With the original coefficient of the smooth Wilson functional, the
+limiting difference of inverse squared couplings is the shift divided by four. -/
+theorem price_wilson_limit {k : ℕ → ℕ} (b b' : ℕ → ℕ → ℝ) (d : ℝ)
+    (hs : Tendsto (fun n => ∑ i ∈ range (k n+1), |b n i - b' n i|) atTop (𝓝 0)) :
+    Tendsto (fun n => b n (k n) - (b' n (k n) - d)) atTop (𝓝 d) ∧
+    Tendsto (fun n => b n (k n)/4 - (b' n (k n) - d)/4) atTop (𝓝 (d/4)) := by
+  have h : Tendsto (fun n => b n (k n) - b' n (k n)) atTop (𝓝 0) := by
+    refine tendsto_zero_iff_norm_tendsto_zero.mpr ?_
+    refine squeeze_zero (fun n => norm_nonneg _) ?_ hs
+    intro n
+    rw [Real.norm_eq_abs]
+    exact single_le_sum (f := fun i => |b n i - b' n i|) (fun _ _ => abs_nonneg _)
+      (mem_range.mpr (Nat.lt_succ_self (k n)))
+  have hm : Tendsto (fun n => b n (k n) - (b' n (k n) - d)) atTop (𝓝 d) := by
+    have g := h.add_const d
+    rw [zero_add] at g
+    exact g.congr' (Eventually.of_forall fun n => by dsimp; ring)
+  refine ⟨hm,?_⟩
+  simpa only [sub_div] using hm.div_const 4
 
 end Paper.Occupied

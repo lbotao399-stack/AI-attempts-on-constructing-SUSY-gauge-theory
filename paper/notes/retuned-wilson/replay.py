@@ -17,16 +17,16 @@ import receipt
 EXPECTED = """
     price_quarter_sum priceTail_step priceTail_top priceTail_nonneg
     price_quarter_scale price_ratio_error price_triangle price_convolution
-    price_path_limit priceScalar_ofReal priceScalar_plus priceRail_exp
-    pricePhase_complex pricePhase_entire pricePhase_conjugate priceInk_affine
-    priceInk_complex priceInk_entire priceInk_conjugate price_mesh_ratio
-    price_charged price_charged_force priceInk_sub priceInk_im
-    price_matched_pair priceCorrPair_real price_step_charged priceForcePair_real
-    priceStart_real priceStart_im_zero priceBranch_real price_depth_grows
-    price_cap priceFilm_pair priceFilm price_bon
-    price_branch_top price_partition_top price_retuned price_quarter_run
-    price_quarter_native price_quarter_sharp_top price_course_solutions price_course_lower
-    price_sharp_family price_family
+    price_path_limit price_wilson_limit priceScalar_ofReal priceScalar_plus
+    priceRail_exp pricePhase_complex pricePhase_entire pricePhase_conjugate
+    priceInk_affine priceInk_complex priceInk_entire priceInk_conjugate
+    price_mesh_ratio price_charged price_charged_force priceInk_sub
+    priceInk_im price_matched_pair priceCorrPair_real price_step_charged
+    priceForcePair_real priceStart_real priceStart_im_zero priceBranch_real
+    price_depth_grows price_cap priceFilm_pair priceFilm
+    price_bon price_branch_top price_partition_top price_retuned
+    price_quarter_run price_quarter_native price_quarter_sharp_top price_course_solutions
+    price_course_lower price_sharp_family price_family
 """.split()
 
 
@@ -73,7 +73,7 @@ def main(work, rates_only=False):
     if sorted(public) != sorted(EXPECTED):
         raise SystemExit("The public theorem inventory changed")
     if rates_only:
-        if external != {"Mathlib"}:
+        if not external or not all(name.startswith("Mathlib.") for name in external):
             raise SystemExit("Unexpected import in the rate calculation")
         print("Checking only the analytic inequalities, not the lattice application.", flush=True)
     subprocess.run(["lake", "build", *sorted(external)], env=env, cwd=project, check=True)

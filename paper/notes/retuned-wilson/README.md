@@ -1,10 +1,10 @@
 # Paired Wilson cutoffs at fixed period
 
-**Uncompiled Lean draft for Step 14.** No theorem in this directory is
+**Lean draft for Step 14.** No theorem in this directory is
 counted in the formal receipt. The input from
 [the finite comparison](../connected-cutoff/Matched.md) is from commit
-`62c6d14a32668143f848538f35d23903666fc430`. The files here need a fresh
-kernel check, including all of their imports.
+`62c6d14a32668143f848538f35d23903666fc430`. The full lattice application and all of its imports still require a
+successful build and axiom audit.
 
 ## The quantifiers
 
@@ -98,7 +98,8 @@ python3 -I -B paper/notes/retuned-wilson/replay.py "$work"
 
 For a short check of [PriceRates](PriceRates.lean) alone, add
 `--rates-only` to the replay command. It covers the scalar recurrence,
-finite summation and the norm estimate for division. The full replay
+finite summation, vanishing total coupling error, the shift of the bare
+inverse coupling and the norm estimate for division. The full replay
 additionally requires the paired lattice trajectories and their application.
 
 The script checks the assembled tree against the port, builds the external
