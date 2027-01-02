@@ -1,0 +1,7 @@
+ActualOldRetainedTwoWordMassMark432.lean:61:8: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldRetainedTwoWordMassMark432.lean:61:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'B7ActualOldOriginalObsGauge.actual_ordered_two_mass_mark432' depends on axioms: [propext, Classical.choice, Quot.sound]

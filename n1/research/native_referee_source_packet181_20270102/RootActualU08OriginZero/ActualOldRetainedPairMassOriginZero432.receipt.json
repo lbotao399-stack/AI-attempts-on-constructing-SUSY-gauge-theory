@@ -1,0 +1,31 @@
+{
+  "module": "ActualOldRetainedPairMassOriginZero432",
+  "sourceSHA256": "d3ac65b1f2284bb0d904942643474eb4ae860718c349b757024269dcd572b37c",
+  "logSHA256": "c1f220e8ae52c2658a490ae93a9b0d4c2065d04a832851458d56b0139bb2fd17",
+  "objectSHA256": "09513bb28f521bcb4c6e324953406ea25c12d24b6e176c8aa721702a80073854",
+  "inputObjects": [
+    {
+      "name": "ActualOldRetainedPairCenteredMass432.olean",
+      "sha256": "0859b53e5916ad2bd2923e6f86fe78f694a406af1010047d18638082e9041628"
+    },
+    {
+      "name": "B7ActualOldOriginalAPMasslessContactZero432.olean",
+      "sha256": "6ec6a021dbc14fb85fb18576c486d92f2147844ad7f8eaea196c93767f42d3bf"
+    },
+    {
+      "name": "B7ActualOldOrderedWordSourceBasis432.olean",
+      "sha256": "477840568521baac6d68cf341195d847688a54ea306c24b791298ae45a3be641"
+    },
+    {
+      "name": "ActualOldRetainedPairMassOriginZero432.lean",
+      "sha256": "d3ac65b1f2284bb0d904942643474eb4ae860718c349b757024269dcd572b37c"
+    }
+  ],
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Original same-chirality finite ordered source, regular GW or at least four actual kernel vectors; sector explicit; no uniform source bound."
+}

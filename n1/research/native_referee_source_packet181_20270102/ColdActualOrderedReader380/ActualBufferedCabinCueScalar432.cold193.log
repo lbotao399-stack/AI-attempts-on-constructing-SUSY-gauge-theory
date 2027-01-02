@@ -1,0 +1,7 @@
+ActualBufferedCabinCueScalar432.lean:22:10: warning: Variable name `hε` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Paper.actualBufferedOriginalCueLawComplexMass432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualBufferedCabinCueScalarBound432' depends on axioms: [propext, Classical.choice, Quot.sound]

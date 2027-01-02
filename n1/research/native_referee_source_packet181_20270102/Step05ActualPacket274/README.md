@@ -1,0 +1,1 @@
+Native Lean4.32 trust0, two named standard3 independently B1 accepted. True actual physical expanding common-window gauge→joint product Cauchy with eventual weighted caps (component local Cauchy explicit). Complete fixed ordered original X0 pair descriptor lifts and marked slot finite coordinate radius before periods. No complete physical Q0/C4 limit or Compared.

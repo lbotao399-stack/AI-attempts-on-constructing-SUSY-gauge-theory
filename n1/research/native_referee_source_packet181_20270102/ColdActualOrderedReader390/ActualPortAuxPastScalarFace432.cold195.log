@@ -1,0 +1,24 @@
+ActualPortAuxPastScalarFace432.lean:16:13: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only ̵[̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortAuxPastScalarFace432.lean:33:15: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]̵ ̵at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortAuxPastScalarFace432.lean:57:74: warning: This simp argument is unused:
+  ha
+
+Hint: Omit it from the simp argument list.
+  simp [step,h̵a̵,̵ ̲Ne.symm ha]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortAuxPastRawTemporal432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxPastRawSpatial432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxPastRawSquareReads432' depends on axioms: [propext, Classical.choice, Quot.sound]

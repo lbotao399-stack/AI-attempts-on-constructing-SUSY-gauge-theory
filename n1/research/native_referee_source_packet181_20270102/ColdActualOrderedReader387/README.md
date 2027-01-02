@@ -1,0 +1,1 @@
+Actual canonical exterior supported basis algebra and true finite subset-basis ordered words. Actual overlap multiplication vanishes, disjoint basis product remains supported with actual sign; supported generator included. Fixed full contact polynomial is the original linear map on canonical basis. Four native Lean 4.32 trust0 EXIT0 standard3. No fitted comparison.

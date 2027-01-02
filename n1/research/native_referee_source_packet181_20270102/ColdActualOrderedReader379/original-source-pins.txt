@@ -1,0 +1,3 @@
+97b728d82f3bfd1d0bf33227eeae451536c2fe0c5a356fbd2a730f8927ee5b1d  project/YM/CF/Vale/Bob.lean
+608c36a7a7766cf047408ca50f8a6115c3df5ad31e9f3dcc8dd711f429cdfec6  project/YM/CF/Nova/Era.lean
+b99967e8a71de01bc91637aa5c9764c87bad54f39a519dac71e0b409d93dcb1d  project/YM/CF/Nova/Rune.lean

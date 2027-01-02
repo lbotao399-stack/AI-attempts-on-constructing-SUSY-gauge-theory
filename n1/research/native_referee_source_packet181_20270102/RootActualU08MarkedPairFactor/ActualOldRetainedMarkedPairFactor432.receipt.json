@@ -1,0 +1,23 @@
+{
+  "module": "ActualOldRetainedMarkedPairFactor432",
+  "sourceSHA256": "fce498ff8e21bb9fa259ab464bdcb732899e5539a58c17c720dd76f8cc8d0bf6",
+  "logSHA256": "8cbbaee326e50877b8eacc43938bac6667f603d7a3bd46902f5c9b0a7717a742",
+  "objectSHA256": "0887ed6aafba4b0a319071724db3c2eca83fb8d9ca2a5ed0ff36587ce142231b",
+  "inputObjects": [
+    {
+      "name": "B7ActualOldOriginalPfFirstPairSource432.olean",
+      "sha256": "bede1eebccc47bdb72cb2a4e42d0d91a2f3fddbe19c12cee7ab2cff0e917f413"
+    },
+    {
+      "name": "ActualOldRetainedMarkedPairFactor432.lean",
+      "sha256": "fce498ff8e21bb9fa259ab464bdcb732899e5539a58c17c720dd76f8cc8d0bf6"
+    }
+  ],
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Original even permutation of remaining ordered pairs with first source prefix untouched; exact factor r+1. No analytic estimate."
+}

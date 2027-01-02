@@ -1,0 +1,27 @@
+{
+  "module": "ActualOldRetainedIndexFourOrigin432",
+  "sourceSHA256": "1a323c0dcd7fb112f17d041dbc6ce1b0536783bfda2a16f19b2ad99cfce53dc3",
+  "logSHA256": "67af3a90b3c851c583c16dd2467a43de15f0f2f7e3d2652be8c8a410708d7cdd",
+  "objectSHA256": "9ea88672e9540cf6a3108317231f1e47fc71ae25fc4080fbef928c946eeca5a0",
+  "inputObjects": [
+    {
+      "name": "ActualOldRetainedPairMassOriginZero432.olean",
+      "sha256": "09513bb28f521bcb4c6e324953406ea25c12d24b6e176c8aa721702a80073854"
+    },
+    {
+      "name": "B7ActualOldAPContactIndexTwo432.olean",
+      "sha256": "ff3c0879b0a7194f597291e29a06a28afbc7f38b1bc36ab232e7321a907baf75"
+    },
+    {
+      "name": "ActualOldRetainedIndexFourOrigin432.lean",
+      "sha256": "1a323c0dcd7fb112f17d041dbc6ce1b0536783bfda2a16f19b2ad99cfce53dc3"
+    }
+  ],
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Original even chiral split and trace index formula; index multiple of four is explicit. No proof of topological sector admission."
+}

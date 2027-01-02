@@ -1,0 +1,23 @@
+{
+  "module": "ActualOldRetainedTwoWordMassMark432",
+  "sourceSHA256": "fcef23a4953600efa2cd54782d45fedee5f1bded66ee0012925b1148cde5bc45",
+  "logSHA256": "a0733cff0625c4086057db534dd06df4de2f434b327e0bf3684cfb2e5989317a",
+  "objectSHA256": "a28d44aa9795d80c0fd8fb7367ffe3696911d64e3023e16f6ce2c4c123d987d5",
+  "inputObjects": [
+    {
+      "name": "ActualOldRetainedMarkedPairFactor432.olean",
+      "sha256": "0887ed6aafba4b0a319071724db3c2eca83fb8d9ca2a5ed0ff36587ce142231b"
+    },
+    {
+      "name": "ActualOldRetainedTwoWordMassMark432.lean",
+      "sha256": "fcef23a4953600efa2cd54782d45fedee5f1bded66ee0012925b1148cde5bc45"
+    }
+  ],
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Actual ordered two-source mass derivative, exact 1/2 prefactor after marked-pair reindex. No uniform estimate."
+}

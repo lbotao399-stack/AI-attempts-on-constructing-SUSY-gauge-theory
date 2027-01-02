@@ -1,0 +1,6 @@
+'B7ActualOldOriginalObsGauge.actualOldRetainedSectorOfIndexNotTwo432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actualOldRetainedSectorOfIndexFour432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

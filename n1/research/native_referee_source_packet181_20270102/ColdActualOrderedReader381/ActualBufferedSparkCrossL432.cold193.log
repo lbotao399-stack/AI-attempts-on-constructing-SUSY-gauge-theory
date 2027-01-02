@@ -1,0 +1,4 @@
+'YM.CF.Spark.crossed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Spark.cx_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Spark.cx_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Spark.cCash' depends on axioms: [propext, Classical.choice, Quot.sound]
