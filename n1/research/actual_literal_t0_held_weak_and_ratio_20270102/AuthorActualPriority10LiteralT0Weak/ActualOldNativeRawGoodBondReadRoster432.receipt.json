@@ -1,0 +1,15 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeRawSuccessfulBondReadLocal432": "7191b88d3001db8a574e98eba22e32f39197c737e738f63c3794f78ecbac1784"
+  },
+  "exit": 0,
+  "logSHA256": "34be84ecc963c6d5b62cdfde050b41abbe73105a1e385769c30ca012f4e28a2d",
+  "module": "ActualOldNativeRawGoodBondReadRoster432",
+  "objectSHA256": "95545b661f9bd15797cfb7991bac7a6180cbbf6ff59ace91b000cb304e1a5b5c",
+  "source": "ActualOldNativeRawGoodBondReadRoster432.lean",
+  "sourcePlanSHA256": "ef4d3d1fb2acd84c411869fbc8b26f30919da280b620c140dfa6141a09591523",
+  "sourceRoot": "lane",
+  "sourceSHA256": "56d11b281c4bbb7c69ee63bbc3382a1456d39c165c9e5a6b4c6d93bc925b83b8",
+  "wallSeconds": 11.318873696000082
+}

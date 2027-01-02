@@ -1,0 +1,17 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAffineSignedT0Label432": "bcacea3121d5ee8566fa683aff95ccf085d5d4e03d991e2719116402f8dbfc9f",
+    "ActualOldNativeAffineSignedWeakGauge432": "9f04ed66ec47f43a6a12e5db009b7c9df22f63c932419ce81f6d6c7dee1166e9",
+    "OriginalActualNativeSignedPathStokes948": "d94083242358b4e925d60eb44d98ada0f2fe177054f29b72a0d453caa0514c01"
+  },
+  "exit": 0,
+  "logSHA256": "f1a7bb7f059211d36a3d4792c9a36e4154edda7f6f33006ba032baff9c9c1cad",
+  "module": "ActualOldNativeAffineSignedT0Path432",
+  "objectSHA256": "2a012ccde49193b549cc8a973c08c69f16cbd97b0e9c17e14a9e91066db169df",
+  "source": "coherent-actual-repairs-v16/ActualOldNativeAffineSignedT0Path432.lean",
+  "sourcePlanSHA256": "ef4d3d1fb2acd84c411869fbc8b26f30919da280b620c140dfa6141a09591523",
+  "sourceRoot": "lane",
+  "sourceSHA256": "66193f1f07985d6fdbc154c62537e163afd8cf605bbf3cdf7c9272359b52eb2f",
+  "wallSeconds": 10.766408026000136
+}

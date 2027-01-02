@@ -1,0 +1,1 @@
+Actual same proper AP selected physical shape W has determinant exactly one, using actual charge congruence p282, exact exterior Gaussian change-of-basis and fixed true physical reference Berezin nonzero, not arbitrary phase. Strict EXIT0 std3.

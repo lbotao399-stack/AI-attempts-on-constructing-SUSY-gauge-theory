@@ -1,0 +1,14 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAllChannelLiteralT0432": "8326592aa3c9e9ff382a7431210b9efefda6d2c832a81adb2d1d11a5705a9cd6",
+    "ActualOldNativeRectPairRoutePrice432": "b423f8225eab727371e429b7c30b76f7e286a04b19a78810ab68c70980723ab5"
+  },
+  "exit": 0,
+  "logSHA256": "bed0b75427d484902d3d9cdbcaa15d681a8b11d882348bafb07c1da4385720fa",
+  "module": "ActualOldNativeLiteralT0OwnerBoxRegistration432",
+  "objectSHA256": "978b6801b5aed8283a8e25be3ef83eb6e53b84cca9b9918cc4fc359c48c1888a",
+  "priorFinalReceiptSHA256": "0980bdd4f1b243473986484cb140de4a6ca9f2471d71989147c81470d6455d57",
+  "sourceSHA256": "24be042b138c46f6314ca3255390236066bab01cb4cec2ad4b798f9c82591ca5",
+  "wallSeconds": 8.37166857799457
+}

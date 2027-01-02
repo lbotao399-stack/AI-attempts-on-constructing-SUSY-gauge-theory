@@ -1,0 +1,8 @@
+ActualPortTargetNegativeNativeSeedMassRead432.lean:26:0: warning: Definition `actualPortTargetNegativeNativeSeedToPackedRead432` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+ActualPortTargetNegativeNativeSeedMassRead432.lean:33:0: warning: Definition `actualPortTargetNegativeNativeSeedMassRead432` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'Paper.actualPortTargetNegativeNativeSeedToPackedRead432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetNegativeNativeSeedMassRead432' depends on axioms: [propext, Classical.choice, Quot.sound]

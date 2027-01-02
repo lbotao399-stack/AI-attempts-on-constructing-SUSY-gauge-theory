@@ -1,0 +1,21 @@
+ActualOldOrdinaryGramBeforeLScalar432.lean:44:38: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldOrdinaryGramBeforeLScalar432.lean:48:38: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldOrdinaryGramBeforeLScalar432.lean:67:48: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldOrdinaryGramBeforeLScalar432.lean:44:38: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldOrdinaryGramBeforeLScalar432.lean:48:38: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldOrdinaryGramBeforeLScalar432.lean:67:48: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramBeforeLScalar432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

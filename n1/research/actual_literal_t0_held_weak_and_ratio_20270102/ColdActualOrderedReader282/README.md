@@ -1,0 +1,1 @@
+Actual proper AP spin/site shape charge congruence on whole physical doubled target. Literal jump transpose, Tofu site reindex and native payA square, actual spin charge, seam matrices real/sign-square, same actual global selected W; W C W^T=C. No per-word phase or independent source. Strict EXIT0 five std3.
