@@ -311,3 +311,69 @@ given by the sharp lattice functional at the fine coupling. The proofs
 take these data explicitly. They leave open the approximation of the
 propagated marked vectors by the retained test algebra, the bounds
 uniform in the depth, and the comparison at the physical regulator.
+
+## 11. Common ultraviolet limits for scalar gauge tests
+
+[MeshPath.lean](MeshPath.lean) packages the finite mesh data used in
+Section 10. The record includes the bare endpoint and each almost
+everywhere recursion, with the chosen fine gluino and the lag
+$k-1-j$ in the gauge operator. It has no positivity, integrability,
+partition lower bound or convergence field.
+
+At an observing level $i$ write $v_i$ for the unmarked trajectory and
+$z_i(u)=\langle\mathrm{mateK},v_i(u)\rangle$. Push the probability
+
+$$
+\frac{|z_i(u)|}{|\int z_i\,d\mathrm{city}|}\,d\mathrm{city}(u)
+$$
+
+to the physical gauge field via `readLinks`.
+[OrbitProbability.lean](OrbitProbability.lean) proves that the integral
+of any measurable complex test against this probability equals its
+original signed quotient. This uses almost everywhere positivity of
+$z_i$. Only the doubled link variables enter the compact space.
+[OrbitCompact.lean](OrbitCompact.lean) takes a subsequence in the
+countable product of these spaces of probabilities. A countable set of
+periods and all retained levels therefore share a subsequence for
+**all** continuous gauge tests. The finitely many missing values at a
+given level do not affect the limit.
+
+To see the microscopic observable, start with a continuous $f$ on the
+doubled links at level $i$. Set $f_i(u)=f(\mathrm{readLinks}(u))$.
+[OrbitScalar.lean](OrbitScalar.lean) and
+[ForestScalar.lean](ForestScalar.lean) apply the actual gauge kernels,
+
+$$
+f_{j+1}(u)=\int T_j(u,s) f_j(s)\,d\mathrm{city}_j(s),
+\qquad \|f_{j+1}\|_\infty\le\|f_j\|_\infty .
+$$
+
+The pullback at the fine level is independent of the auxiliary labels.
+[OrbitGauge.lean](OrbitGauge.lean) and [MeshBare.lean](MeshBare.lean)
+identify the two normalized readings exactly,
+
+$$
+\left\langle f_k\,1\right\rangle_{\rm sharp}
+=\frac{\int f_i z_i\,d\mathrm{city}_i}{\int z_i\,d\mathrm{city}_i}.
+$$
+
+[MeshLimit.lean](MeshLimit.lean) proves the uniform bound by $\|f\|_\infty$
+and convergence of the left side to the integral of $f$ against the
+subsequential probability. The quantifiers allow any sequence of
+finite mesh paths with depth tending to infinity. A pulled test depends
+on the fitted kernels and the cutoff depth.
+
+## 12. What a general field still needs
+
+[OrbitRetained.lean](OrbitRetained.lean) compares a microscopic mark
+descended to $w_i$ with a bounded measurable operator $F$ at level $i$.
+The numerator of the error bound is
+$D(w_i-\mathrm{acts}(F)v_i)$, divided by $|\int z_i|$.
+A compensated lower bound $|e^{-c}\int z_i|\ge e^{-\alpha}$
+gives the factor $e^{\alpha-\operatorname{Re}c}$ multiplying this
+numerator. A pointwise bound on the projected error by $\varepsilon
+|z_i|$ almost everywhere gives an error at most $\varepsilon$, including
+when $z_i=0$. These lemmas do not provide either approximation for
+renormalized local gluino and curvature products. Their convergence
+and the change from the sharp action to the target smooth law remain
+open. No Step 14 credit follows from the gauge limit alone.

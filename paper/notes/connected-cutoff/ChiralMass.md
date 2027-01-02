@@ -88,3 +88,33 @@ the adjoint plaquette deviations are at most $1/(120N^2)$, then
 $D^*D\ge I/(10816N^4)$. For $N\ge50000$ this suffices for the
 event with $d=3$. The probability of the region has not been
 bounded below by an inverse power on the physical family.
+
+## Signed site products
+
+[SigmaSites.lean](SigmaSites.lean) proves the complete ordered site
+expansion of the auxiliary mass source. With the existing spin order the
+two summands at $x$ are
+
+$$
+F_{x,+}=\sum_{a=0}^2\sigma_{x,0,a}\sigma_{x,1,a},\qquad
+F_{x,-}=-\sum_{a=0}^2\sigma_{x,2,a}\sigma_{x,3,a}.
+$$
+
+Each equals half of the corresponding plain bilinear. Expand the power
+inside the fiber integral. In every ordered tuple, repeated sites and
+coincident contacts are retained. Write $Z$ for the mass partition
+and use its massless value as denominator for the signed expectations.
+If the absolute value of each such normalized expectation of a product
+of $j$ pairs is at most $K(Aj)^j$ for $1\le j\le 6N^4$, then
+
+$$
+0\le\frac{[m^j] Z(m)}{Z(0)}
+\le K(2N^4 A)^j\frac{j^j}{j!}
+\le K(2N^4 A\exp(1))^j .
+$$
+
+[SharpSites.lean](SharpSites.lean) applies this to the massless sharp
+action and its massive comparisons. If $N\ge2$, $0<t\le1/2000$,
+$0\le K\le N$ and $0\le2 A\exp(1)\le N$, the site bound gives
+$Z(N^{-7})/Z(0)\le2$. Establishing the stated bound on the actual
+ordered products remains open.

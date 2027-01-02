@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshReading"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshLimit", "SharpSites"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -108,7 +108,21 @@ AUDIT = {
        forestTransfer_integrable forestIntegral_contraction forestStep_stove
        forestStep_preserves forestStep_base meshStep_preserves meshStep_descend meshStep_eq
        meshStep_congr meshStep_contracts meshStep_descend_norm mesh_positive
-       mesh_expectation mesh_correlation mesh_mass_ratio
+       mesh_expectation mesh_correlation mesh_mass_ratio projected_real
+       projected_probability projectedGauge_integral orbit_gauge_subsequence
+       retainedRatio_gram retained_integrable orbit_projected_error
+       orbit_projected_compensated orbit_projected_relative orbit_level_integrable
+       orbit_expectation_retained orbit_expectation_compensated orbit_expectation_relative
+       orbit_scalar_eq_retained orbit_scalar_le retained_scalar_le scalarPull_measurable
+       scalarPull_le scalarPull_read forest_scalar_retained orbitMark_scalar
+       initial_scalar_read mesh_path_probability mesh_common_subsequence meshKernel
+       meshPull_self meshPull_step meshPull_measurable meshPull_le meshPull_gauge
+       meshStep_scalar_retained meshPull_retained retainedRatio_congr bareGaugeTest_read
+       bareGaugeTest_measurable bareGaugeTest_le bareGaugeTest_expectation
+       sharpGaugeReading_bound sharpGaugeReading_limit signedPair_eq signedPair_sum
+       signedPair_pow sigma_fiber_integrable sigmaMoment_sites sigmaMoment_of_sites
+       sigmaMoment_site_growth massCoeff_of_sites mass_ratio_site_growth
+       sharpLaw_sigmaMoment_sites sharpLaw_mass_ratio_sites
        thermal_intertwining thermal_fock_data thermal_amplitude thermal_kernel
        thermal_reading_eq thermal_plane_restrict thermal_plane_compression
        thermal_plane_line thermal_plane_supported thermal_plane_square thermal_plane_root

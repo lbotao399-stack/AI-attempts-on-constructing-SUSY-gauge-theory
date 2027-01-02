@@ -12,6 +12,12 @@ products, the mass derivative and the connected boundary estimate.
 [The chiral source](ChiralMass.md) treats all mass orders, the axial
 selection rule, and the unresolved uniform bounds.
 
+[MeshLimit.lean](MeshLimit.lean) proves one common sharp cutoff
+subsequence for all countably indexed periods, each fixed observing
+level and every continuous gauge test pulled to the fine lattice. See
+[the scope of the limit](Occupied.md#11-common-ultraviolet-limits-for-scalar-gauge-tests)
+and the projected error for general insertions.
+
 ## A heat comparison with the local action retained
 
 For regular links the Hermitian Wilson kernel $H$ obeys $H^2\ge 1/2$.
@@ -150,6 +156,7 @@ lake build YM.CF.Fock.Salary YM.CF.Sedge.Craft YM.CF.Sedge.Pause YM.CF.Lattice.R
 lake build YM.CF.Spire.Elys YM.CF.Brace.Quartz YM.CF.Mir.Border
 lake build YM.CF.Spire.City YM.CF.Tap.Gamin YM.CF.Skye.Snap YM.RG.Block
 lake build YM.CF.Scree.Locus YM.CF.Skye.Pine YM.RG.Masks
+lake build Mathlib.MeasureTheory.Measure.Prokhorov Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
 lake build YM.CF.Girt.Bridge YM.CF.Girt.Quay YM.CF.Skye.Bent YM.Push.SECTOR_MEASURE.Decompose YM.CF.Vale.Spur
 lake env python3 -I -B "$note/check.py" "$PWD"
 python3 -I -B "$note/flat_spectrum.py"
