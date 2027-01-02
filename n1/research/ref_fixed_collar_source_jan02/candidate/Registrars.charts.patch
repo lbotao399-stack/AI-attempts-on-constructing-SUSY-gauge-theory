@@ -1,0 +1,45 @@
+--- a/YM/CF/Vp929/Retag/Registrars.lean
++++ b/YM/CF/Vp929/Retag/Registrars.lean
+@@ -74,6 +74,42 @@
+   have hu:(0:ℝ)<(tiles b X).card:= by exact_mod_cast card_pos.mpr (hv.1.mono (subset_region ..))
+   have he(f:Chart b X): entry c b p z A f.val V= (#(tiles b X):ℝ)⁻¹ • moldV n (minted c b p z A V.1 X):= by rw [entry,if_pos f.property.1,f.property.1.2,f.property.2,← smul_eq_mul, map_smul]
+   simp_rw [he,sum_const,card_univ,Fintype.card_congr (chart_equiv b X hv).some,Fintype.card_coe]; rw [← Nat.cast_smul_eq_nsmul ℝ, smul_smul,mul_inv_cancel₀ (ne_of_gt hu),one_smul]
++/-- Exact generic registry with the native compulsory widened packets.
++Only registered entries contribute. Their sum over all anchor choices is
++the packet amplitude; this theorem does not constrain the scalar law. -/
++lemma registry_of_charts (hv : Rue.FleetS b.threshold V.1)
++    (E : ForceBudget n) (F : Support (More n) → Cipher n)
++    (hzero : ∀ i, ¬Used b i → E i V=0)
++    (hcharts : ∀ X, Ac.Spark (pad (widen b)) X →
++      (∑ f : Chart b X, E f.val V) = F X) :
++    fueled b E V = ∏ D∈parts (widen b) (flags b.threshold V.1), F D := by
++  let D := flags b.threshold V.1
++  have he : (∏ i∈parts (widen b) D,F i) =
++      ∑ f:Charting b D, ∏ i : parts (widen b) D, E (f i).val V := by
++    rw [←prod_coe_sort]
++    simp_rw [show ∀ i : parts (widen b) D,F i.val=_ from fun i=>
++      (hcharts i.val (Ac.lives (pad (widen b)) D i.property).2).symm]
++    rw [Fintype.prod_sum]
++  rw [fueled]
++  change _ = ∏ i∈parts (widen b) D,F i
++  rw [he]
++  symm
++  refine Fintype.sum_of_injective (record b D) (inj_choice b D) _ _ (fun i hi=> ?_) fun i=>?_
++  · split_ifs with h; swap; · rfl
++    by_contra he
++    apply hi
++    refine represented b D h fun j hj=>?_
++    by_contra hj'
++    have hx : clamp b j (E j) V=0 := by
++      unfold clamp
++      split
++      · exact hzero j hj'
++      · rfl
++    exact he (prod_eq_zero hj hx)
++  rw [if_pos (show coverF b _ V.1 ∧ _ from ⟨(recorded b D i).1,(recorded b D i).2⟩),
++      record,prod_image (record_inj b D i).injOn]
++  exact prod_congr rfl fun j _=> (unclamp b V hv j (i j) E).symm
++
+ lemma registry (hv:Rue.FleetS b.threshold V.1) : fueled b (entry c b p z A) V= ∏ D∈parts (widen b) (flags b.threshold V.1), moldV n (minted c b p z A V.1 D):=by
+   let D:=flags b.threshold V.1; let F(Mx:Support (More n)) := moldV n (minted c b p z A V.1 Mx)
+   have he : (∏ i∈parts (widen b) D,F i) = ∑ f:Charting b D, ∏ i : parts (widen b) D, entry c b p z A (f i).val V:=by rw [←prod_coe_sort]; simp_rw [show ∀ i : parts (widen b) D,F i.val=_ from fun i=> (sum_chart c b p z A V i.val (Ac.lives (pad (widen b)) D i.property).2).symm]; rw [Fintype.prod_sum]

@@ -216,3 +216,31 @@ and mintv checks and the fixedStart_film using complex plus/minus.
 The draft fixedComponent_paid combines these with the hard scalar
 force proof at its existing TagRoom charge. Native compilation and
 the exact FleetS startup density identity are still open.
+
+## Actual scalar identity draft on FleetS
+
+Registrars.charts.patch extracts registry_of_charts in the original
+module, where its private represented/inj_choice lemmas remain
+available. It is generic only over the actual packet amplitudes and
+requires the exact native anchor sum; it cannot select a different
+registry. Energy.echo.patch exports the existing private exact
+CP-symmetrized channel identity, no change to its proof. Both passed
+git apply --check against the pinned native source.
+
+NativeSoftIdentity drafts the complete startup scalar chain:
+the old chart equivalence cancels each widened patch cardinality,
+the old halo-B charge is paid exactly once after widening the
+compulsory graph, every nonunit cutoff plaquette has a single
+compulsory widened component containing its entire touched set,
+and the scalar hard gas is the fixed cutoff product times the
+complete hard debt exponential. The regular signed-key terms have
+exactly the native negative Startup.weight, and the native shoreK
+identifies pingS with Healthy on FleetS only. Averaging both exact
+channel_split identities uses the true CP solvent channel and
+same-threshold tag debt; invariant signed residuals yield precisely
+beta times full Wilson energy. Finally map the scalar through
+moldV, its multiplication and exponential, the projected tank,
+and Vale.curtain. Raw Loom equality is used only where the cutoff
+product is nonzero; zero product fields vanish by linearity. This
+candidate is a full physical Fock density identity on FleetS,
+not a bare scalar normalized statement, and not yet native checked.

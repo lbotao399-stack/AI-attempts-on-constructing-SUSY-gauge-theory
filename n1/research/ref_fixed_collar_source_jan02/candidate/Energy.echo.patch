@@ -1,0 +1,17 @@
+--- a/YM/CF/Vp929/Retag/Energy.lean
++++ b/YM/CF/Vp929/Retag/Energy.lean
+@@ -32,6 +32,14 @@
+     unfold PathData.principal; rw [show (solvent T).baseTerm c b=T.baseTerm c b from rfl]; simp_rw [Beau.base_K b T hp,show (solvent T).cubic=_ from (rfl : _=pocket 3∘T.cubic),h₁, show (solvent T).quartic=pocket 4 ∘ T.quartic from rfl,h₂,show (solvent T).loop=T.loop from rfl, Beau.place_v b T.loop (fun i=>twoK _ (hp.invariant i).1),sum_add_distrib,←sum_div,sum_add_distrib]; ring
+   unfold inChannels; simp_rw [he,echo_p, ← sum_div,sum_add_distrib]; ring
+ 
++/-- Exact physical startup symmetrized channel identity, reusable without
++requiring a hard-empty reference launch. -/
++lemma solvent_channels_echo (hc : c.direct ≤ 1) :
++    let T := Design.top G c
++    (solvent T).inChannels c b β U =
++      (T.inChannels c b β U + T.inChannels c b β (echo U))/2 :=
++  channels_echo c b β U hc
++
+ def widen : BudgetPoint:={ b with B:=2*b.B, B_pos:=by have:=b.B_pos; positivity }
+ abbrev tiles:=region (n:=More n) (widen b) D
+ lemma tiles_spec : tiles b D= halo (4*b.B) D := by ext x; simp [tiles,region,mem_pad,widen,halo_spec,←mul_assoc,show 2*2=4 from rfl]
