@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativeFirstPhysicalProductWaveShape432",
+  "sourceSHA256": "f1d715cafd3938241955561c991797985e59d70c9e892ad68a2b2cd22071aa82",
+  "logSHA256": "cee7d3f172a269a2e236cd6ffee2b53bbc391b06f59725b7566dbd02f381a584",
+  "objectSHA256": "dd96a33a79d098d2c12e5f641d47c1d8d1115ec9d6875d40299ea909cb228a4a",
+  "directImportObjects": {
+    "ActualFirstNativePrimitiveReadFixedShapeBridge432": "86eec2fe8fa0c6ca0a305ef2e9f7c4970a21d256a451b8fd073f0ff511b0f521"
+  },
+  "exit": 0,
+  "wallSeconds": 9.748429191000469
+}

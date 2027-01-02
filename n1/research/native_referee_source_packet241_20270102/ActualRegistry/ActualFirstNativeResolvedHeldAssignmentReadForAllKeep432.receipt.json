@@ -1,0 +1,12 @@
+{
+  "module": "ActualFirstNativeResolvedHeldAssignmentReadForAllKeep432",
+  "sourceSHA256": "3d53667c3c8a52c3466a3cf901fa7c797620535e0401887350ec88315892efc5",
+  "logSHA256": "7d128c04bd2dfbb1bd1a7d82ef2d89e4256643ca933d865264a37ff4732b51d9",
+  "objectSHA256": "96a669f1f6b73f2d9251e835912de858b97c7e2576faf928090b248a2d902a9d",
+  "exit": 0,
+  "wallSeconds": 6.389762951002922,
+  "directImports": {
+    "ActualFirstNativeResolvedHeldOpenPairReadEq432": "8231173c1273a8ecc38ba8ff77cf3fe0998998a8fcded5f1f3e7cbc77bfc783d",
+    "ActualFirstNativeFixedWickAssignmentReadEq432": "8ee82ba0c4e9dabe4309654e943c8e8e01045fe0ac265980409c7a105a15eb28"
+  }
+}

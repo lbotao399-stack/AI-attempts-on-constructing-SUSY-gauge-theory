@@ -1,0 +1,13 @@
+{
+  "module": "ActualNativeFirstPhysicalProductWavePrice432",
+  "sourceSHA256": "d8f26992b4bef995ae0cab8bcef47abeccc693587c62e6355b95ca7ef2a0fc81",
+  "logSHA256": "ad7d1c682b0693e088dcebe3796b0f9a474211dc089a40277814ee29f58a87d9",
+  "objectSHA256": "c5b04cbb54fbcf2da3029ded73743411a4e7895ea14ab4bcf94644a1dabbcdfb",
+  "directImportObjects": {
+    "ActualNativeCompressionProductWaveDegree432": "50958b25bb809a80a84dcc1fc9058dd0cc866e284d51763e948d2b611ca204a0",
+    "ActualNativeWaveScalarPrice432": "9000339713b6401eada737529bc67023154db546689627b596cebe7666f4bae9",
+    "ActualNativeFirstPhysicalProductWaveShape432": "dd96a33a79d098d2c12e5f641d47c1d8d1115ec9d6875d40299ea909cb228a4a"
+  },
+  "exit": 0,
+  "wallSeconds": 60.62886768399767
+}

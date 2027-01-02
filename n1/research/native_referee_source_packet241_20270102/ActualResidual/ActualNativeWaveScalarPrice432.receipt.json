@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeWaveScalarPrice432",
+  "sourceSHA256": "13a7ad90f160491d1dff210fe7f5625e9de2f5faa64b51b248ff41c495809d1b",
+  "logSHA256": "47b587c1d114212035249c5fefa96d694ce9d5b7148ea6e38475f919467ae8f9",
+  "objectSHA256": "9000339713b6401eada737529bc67023154db546689627b596cebe7666f4bae9",
+  "directImportObjects": {
+    "Mathlib.Analysis.Complex.Exponential": "43155a7680c51e2e721cf6af791ed64315159df39369428bbaeee18be18a6058",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+  },
+  "exit": 0,
+  "wallSeconds": 5.509128368001257
+}

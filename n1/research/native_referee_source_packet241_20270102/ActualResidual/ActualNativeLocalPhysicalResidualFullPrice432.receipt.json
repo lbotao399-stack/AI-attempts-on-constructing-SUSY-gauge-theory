@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeLocalPhysicalResidualFullPrice432",
+  "sourceSHA256": "892d69794d136d7491a15487b489d42709f2407d5bd4a8e3e934b5b17aba3020",
+  "logSHA256": "b302d3ae638269e7530e29aad95d9f5324ae5a05f89e3cdb49eaf5b963e96745",
+  "objectSHA256": "6f4db1575f0f930ce2c72e7bab6a7be9b735f5e21f9b1d3aa99f78cf30e915a0",
+  "directImportObjects": {
+    "ActualNativeResidualFullMaskedCommonBudget432": "fa08b607a8382a7cd1f86c6bf4de3e28f0a55bb0ccfeac5dfecfbafc7846eed9",
+    "ActualNativeLocalPhysicalResidualMaskedField432": "80fcdf0a2ff196bdd4696131ea64b886d067f38315dfd4f8ea152bef2585a538"
+  },
+  "exit": 0,
+  "wallSeconds": 9.282742052993854
+}

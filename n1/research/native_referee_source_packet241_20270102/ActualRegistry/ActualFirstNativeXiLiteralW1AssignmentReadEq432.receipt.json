@@ -1,0 +1,13 @@
+{
+  "module": "ActualFirstNativeXiLiteralW1AssignmentReadEq432",
+  "sourceSHA256": "58e56ea54d5b684eb973572b6e7cf4c15c9877bf953035d5df8c3c6eb70ddf5b",
+  "logSHA256": "8b4da550b5294b1514236aef8264d62d79add75c3b4834f7b7ed2d325744a6c5",
+  "objectSHA256": "6a046524ee9c81573a85a3ce4b0d2a572933c1a3fa61b7dd47775b469caee734",
+  "exit": 0,
+  "wallSeconds": 29.553129104002437,
+  "directImports": {
+    "ActualFirstNativeXiLiteralW1ResolvedReadEq432": "06d9147a58b015f1e740c642d70a9ce82952355254cbfa686c8de0c9a6a8c245",
+    "ActualFirstNativeResolvedHeldAssignmentReadForAllKeep432": "96a669f1f6b73f2d9251e835912de858b97c7e2576faf928090b248a2d902a9d",
+    "ActualOldNativeXiLiteralW1Values432": "13f02cf9dea5cd972cc40220e00c982da35d17a4dab84b978a91af301bfc2527"
+  }
+}

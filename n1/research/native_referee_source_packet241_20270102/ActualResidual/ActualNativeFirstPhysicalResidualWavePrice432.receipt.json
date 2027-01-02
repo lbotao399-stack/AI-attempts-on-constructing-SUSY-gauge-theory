@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeFirstPhysicalResidualWavePrice432",
+  "sourceSHA256": "ec90b57d100ff31c3ad09a26b18d7216226beb76b935156d756062d81ecb36db",
+  "logSHA256": "e16c133ab32fd463a676d96ff270d6e8b4df981417392f6e895480951275b01b",
+  "objectSHA256": "f7f686221b6baeaeff61779c58957c378f8051bf774aca817214bd97bd3bcc83",
+  "directImportObjects": {
+    "ActualNativeFirstPhysicalProductWavePrice432": "c5b04cbb54fbcf2da3029ded73743411a4e7895ea14ab4bcf94644a1dabbcdfb",
+    "ActualNativeFirstPhysicalResidualWaveDifference432": "a2bfc44cb1ce3901cf34c9c0c25c3ee3d27162687358340f96735ea32009f36d"
+  },
+  "exit": 0,
+  "wallSeconds": 5.300327901997662
+}
