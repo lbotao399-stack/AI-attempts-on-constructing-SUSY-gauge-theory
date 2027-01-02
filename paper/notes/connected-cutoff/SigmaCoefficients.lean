@@ -23,7 +23,7 @@ theorem sigma_coeff (U : GaugeField N) (hu : Regular U)
     rw [eval_mul,eval_C,eval_map_apply]
     change _ = sigmaConstant N * Complex.ofReal ((massPoly cut U).eval m)
     rw [← sigma_mass cut U hu m hm,eval_finsetSum]
-    simp only [gaussianOn,chargeForm_smul,smul_pow,map_sum,map_smul,smul_eq_mul]
+    simp only [gaussianOn,chargeForm_smul,_root_.smul_pow,map_sum,map_smul,smul_eq_mul]
     refine Finset.sum_congr rfl fun i _ => ?_
     rw [eval_mul,eval_pow,eval_C,eval_X]
     change F i * (m:ℂ)^i = _

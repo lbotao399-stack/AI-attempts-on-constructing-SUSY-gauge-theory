@@ -71,7 +71,7 @@ theorem sigma_mass_complex (hu : Regular U) (z : ℂ) :
   have hP (w : ℂ) : P.eval w = fiber cut U (gaussianOn (w • onSpin chargeConj)) := by
     unfold P
     rw [eval_finsetSum]
-    simp only [gaussianOn, chargeForm_smul, smul_pow, map_sum, map_smul, smul_eq_mul]
+    simp only [gaussianOn, chargeForm_smul, _root_.smul_pow, map_sum, map_smul, smul_eq_mul]
     refine Finset.sum_congr rfl fun i _ => ?_
     rw [eval_mul, eval_pow, eval_C, eval_X]
     unfold F

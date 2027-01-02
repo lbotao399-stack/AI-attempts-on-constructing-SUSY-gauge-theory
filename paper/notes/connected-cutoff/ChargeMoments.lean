@@ -65,7 +65,7 @@ theorem physical_charge_moment (j : ℕ) (hj : j ≤ 6*N.val^4) :
         ∑ r ∈ B, (r.factorial:ℂ)⁻¹ • form ((t:ℂ) • H)^r from rfl]
       rw [Finset.mul_sum,map_sum]
       refine Finset.sum_congr rfl fun i _ => ?_
-      rw [eval_mul,eval_C,eval_pow,eval_X,chargeForm_smul,smul_pow,mul_smul_comm,
+      rw [eval_mul,eval_C,eval_pow,eval_X,chargeForm_smul,_root_.smul_pow,mul_smul_comm,
         mul_smul_comm,map_smul,map_smul,smul_eq_mul,smul_eq_mul]
       unfold F
       ring
