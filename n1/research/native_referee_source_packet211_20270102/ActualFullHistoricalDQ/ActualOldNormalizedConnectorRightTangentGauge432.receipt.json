@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNormalizedConnectorRightTangentGauge432",
+  "sourceSHA256": "e974547d95ae66104533cf0d6d3ad941aecfa479905e75f860c9a6be3222872b",
+  "logSHA256": "610faa5723235b4983ebaded6bbe702d25ea2e89d1061408dbc92d753266be14",
+  "objectSHA256": "9337e53bccdc5147b6395c204f16c31504ccff5d8e0ef91a63c7ec01ae440cde",
+  "exit": 0,
+  "wallSeconds": 26.534872848000305,
+  "directImports": {
+    "ActualOldNormalizedConnectorGauge432": "117a74e39428663987eef8239a85292464b81d471bd0c51c396c0860188d708d"
+  }
+}

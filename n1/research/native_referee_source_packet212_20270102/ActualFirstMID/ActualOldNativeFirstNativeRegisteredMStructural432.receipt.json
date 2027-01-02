@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeFirstNativeRegisteredMStructural432",
+  "sourceSHA256": "e97564d2e6a84ffd133fca6537f78eaf838c5fddd2cc8986a996f7c765753cb5",
+  "logSHA256": "027d51ae3f147fe0b678998c962c2923d15d0fecfbb76b0164fc88db70fcdd6c",
+  "objectSHA256": "bccc3d6b7f6dab7f7d2a00fea2cd3e49dbf59a0e359de7ab5c0a261dd537a76f",
+  "exit": 0,
+  "wallSeconds": 41.07457962599801,
+  "directImports": {
+    "ActualOldNativeFirstSignedRawMIDRead432": "152d6d7fac61ac548291b6da43e20a3e593411e462a345e235ecafd7433314a2"
+  }
+}

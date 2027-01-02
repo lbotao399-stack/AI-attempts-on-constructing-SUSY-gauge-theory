@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeGaugeShape432",
+  "sourceSHA256": "bba63b2ed355d1ca7e4367eee4f730e5516bceee4a960423112ec251b5e27f7f",
+  "logSHA256": "4935d370e373d2f2af084ecac0e78565f530107a70e7f636c20f916be4470705",
+  "objectSHA256": "c2861f92e8d27c7a708927576e17730791c3d698ec3748519ab76c8583f093db",
+  "directImportObjects": {
+    "ActualOldNativeFixedCountableShape432": null,
+    "XuGap.ActualU1AdjointAlgebraU01": null
+  },
+  "exit": 0,
+  "wallSeconds": 10.387693732000116
+}

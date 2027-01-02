@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldFlatProtectedMeanTangent432",
+  "sourceSHA256": "0f416c041ada6e2d6c90e47fa431597bcc40e7e952c8dff07eb0f16f73c2e670",
+  "logSHA256": "8536ef5a8234118a1dffe818d672743ae9221c6d0ddf9bf0a74d3500d382356b",
+  "objectSHA256": "89667a011701b1e3250de873cc6e065e152cc057fc17185f369033775723fa9b",
+  "exit": 0,
+  "wallSeconds": 15.113491697000427,
+  "directImports": {
+    "ActualOldFlatProtectedConnectorTangent432": "dc25cc5d0a85566f152ddc2b9289538d0b1e3fb4d9420866307ea93852021f69"
+  }
+}

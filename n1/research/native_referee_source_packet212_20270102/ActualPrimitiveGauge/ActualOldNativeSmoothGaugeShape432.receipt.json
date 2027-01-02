@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeSmoothGaugeShape432",
+  "sourceSHA256": "892e2bb80dd80e9bcdce9863404028264c1ec09b71e82244c0a91c0b50657fa3",
+  "logSHA256": "7cb7e20360d87fd757c568010554d3ea8f527497f3315bea4950cd4d24139f7f",
+  "objectSHA256": "5ee50c8ffea714ea9b2fdeb1118b0d4fbf66b9a6683a5dc554a16584398bc434",
+  "directImportObjects": {
+    "ActualOldNativeGaugeShape432": "c2861f92e8d27c7a708927576e17730791c3d698ec3748519ab76c8583f093db",
+    "ActualOldNativeGaugeBandCappedDifference432": "39f576c5fea25e0a5239235a69949ae94746d7b9f610a87257f5a55ccb3a5dd9",
+    "ActualOldNativeFirstPathShapes432": null
+  },
+  "exit": 0,
+  "wallSeconds": 11.442630015999384
+}

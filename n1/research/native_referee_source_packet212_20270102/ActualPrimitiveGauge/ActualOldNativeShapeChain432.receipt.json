@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeShapeChain432",
+  "sourceSHA256": "d4fb9fbce82ea4840149a3bbf82451c4b33a5ba2d467bb8c54bd7e1bd200c1d7",
+  "logSHA256": "7586a046bf5b807510a9003b578486432b409116fab5491a2a3c3534ece971cf",
+  "objectSHA256": "ad55aa1467eafc76421a96f7096ed270ae3a583128f30174f9a5e05d2441f3f0",
+  "directImportObjects": {
+    "ActualOldNativeFixedCountableShape432": null
+  },
+  "exit": 0,
+  "wallSeconds": 100.02700213299977
+}

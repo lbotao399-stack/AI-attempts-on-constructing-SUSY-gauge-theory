@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeCompressionProductGaugeShape432",
+  "sourceSHA256": "f72569d2f4bd798a3cbc5106fe88e8348ab2e21af3a3c251c180d5c699045ad7",
+  "logSHA256": "902c90ac531792feb8dae01eac510d3613e4d503cc9e5b2e6acbe2e6ba335d98",
+  "objectSHA256": "f8acfe8f872fe6f4181becdd1664ac7a795f5e51182f5cbcf58db3d767a16b48",
+  "directImportObjects": {
+    "ActualOldNativeGaugeShape432": "c2861f92e8d27c7a708927576e17730791c3d698ec3748519ab76c8583f093db",
+    "ActualOldNativeFirstPathShapes432": null
+  },
+  "exit": 0,
+  "wallSeconds": 125.22906090700053
+}

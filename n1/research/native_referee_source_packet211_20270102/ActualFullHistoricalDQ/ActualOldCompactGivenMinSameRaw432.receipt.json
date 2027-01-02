@@ -1,0 +1,9 @@
+{
+  "module": "ActualOldCompactGivenMinSameRaw432",
+  "sourceSHA256": "0ff2653f16bcdd3c2421209e49200162c7bb99a0adc55e88bc910ed0e1507a83",
+  "logSHA256": "f52daca8aec653a54278ee744de2241631d4cd5d8fdfdd6a4fae42fa39e0b33e",
+  "objectSHA256": "241e121e5218f1c4c237a5432e0c6d7a33119c5d17245da80bc1a7b540ed55e9",
+  "exit": 0,
+  "wallSeconds": 43.63929899000141,
+  "directImports": {}
+}

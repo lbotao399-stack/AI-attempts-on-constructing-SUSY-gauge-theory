@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldFrameFlatVelocity432",
+  "sourceSHA256": "fda57542b95504e9ea7408ff72ec8f460e84c0d096d5f09d4cbb2ee612a5ba8b",
+  "logSHA256": "5e57fa14e17e90f243b60af9f7124b5f78f3bb83a8a8422dd2856d39b2cb5682",
+  "objectSHA256": "e2eb3921bf7fe2cc2d8059e6873341c9860faad096bb80ff6e8b98a81288753c",
+  "exit": 0,
+  "wallSeconds": 16.409835091000787,
+  "directImports": {
+    "ActualOldDirectReferenceDQCore432": "1e76f2441047579eb82adba23eb13014f18124e4c005446fad94d4f6e3a6661b"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "module": "ActualOldNativeGaugeBandCappedDifference432",
+  "sourceSHA256": "f17de87bc812f43a7e480cb155635f6f481f784912ebf232b3088c8a5498cd8e",
+  "logSHA256": "ff8e4c2bc60b21f772a97d82c1a62f868378461ff29a908af4f4e2a545e1362d",
+  "objectSHA256": "39f576c5fea25e0a5239235a69949ae94746d7b9f610a87257f5a55ccb3a5dd9",
+  "directImportObjects": {
+    "ActualOldNativeFirstW1CorrectorCoarsePurePrice432": "cea9be82fe1cc57f0224df3f3d25d922dcb4db6160cfa6ad83dbb35632baf2a0",
+    "ActualOldNativeFirstW1CommonPureGaugeCap432": "5c84b8803426b5b76745752dcb2c3ba254cb4d4b04dce26d25b9a96f4338a618",
+    "ActualOldNativeBareCappedPowerGaugeBlock432": null,
+    "ActualOldNativeFiberPureColor432": null
+  },
+  "exit": 0,
+  "wallSeconds": 14.253379923000466
+}
