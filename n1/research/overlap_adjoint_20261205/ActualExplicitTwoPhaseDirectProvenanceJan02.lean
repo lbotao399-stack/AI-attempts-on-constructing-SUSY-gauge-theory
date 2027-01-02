@@ -5028,6 +5028,139 @@ structure ActualExplicitMasterShortRadialEndpointReceiptJan02
       (actualOldAnalyticMinQ432 G (centeredReplica (n:=N.val) C.gaugeStep.L V)) h b=
       actualOldOrdinarySignedNativeField432 M C.cutC Qcopy h b
 
+/-! INSERT after actualExplicitMasterShortRadialEndpointReceiptJan02
+in the actual master. Exact literal table seam and same historical
+identity tagged raw Qcopy on the selected stored weak bonds. The
+only weak antecedent is the genuine complete local physical frame
+ball, supplied by the original all-channel weak theorem, not by
+a numerical equality of or assumption about Q values. Source-only. -/
+
+theorem actualExplicitMasterLiteralRadialTableAtVJan02:
+    actualExplicitMasterLiteralRadialTableJan02 literalI literalSeamAll V=T:=by
+  cases literalI
+  exact (eq_of_heq literalT0Receipt).symm
+
+/-- The Paper G uses the chosen T.sites identity table. The native
+fresh Qcopy uses the literal Tn identity table before its chosen
+z is evaluated. Choosing same-Borel updates ONLY z; both G's
+physical geometric fields (lift,r0 and all path/patch/member/decoder
+fields) are literally unchanged. After the exact native tag cast
+and T seam, the actual raw predictor is the SAME expression. -/
+theorem actualExplicitMasterFreshQcopyRawPredictorJan02
+    (hQcopy:Qcopy=actualExplicitMasterFreshQcopyJan02 literalI):
+    Qcopy=rawPredictor432 G
+      (centeredReplica (n:=N.val) C.gaugeStep.L V)
+      (actualExplicitOuterSampleSiteTagJan02 sample)
+      (actualExplicitOuterSampleBondTagJan02 sample) hδ:=by
+  cases literalI
+  have hT:=eq_of_heq literalT0Receipt
+  rw [hQcopy]
+  cases hT
+  rfl
+
+/-- Exact unmasked min-Q equals the chosen raw Qcopy on each
+required physical STORED representative, provided the original
+strict endpoint/bond weak tests have passed on that same copied
+physical field and same sampled law. This never redefines Qcopy
+on other rough bonds. -/
+theorem actualExplicitMasterAnalyticMinQcopyAtWeakJan02
+    (hQcopy:Qcopy=actualExplicitMasterFreshQcopyJan02 literalI)
+    (e:Link M.val)
+    (hL:rawSiteOK432 G (centeredReplica (n:=N.val) C.gaugeStep.L V) e.1)
+    (hR:rawSiteOK432 G (centeredReplica (n:=N.val) C.gaugeStep.L V) (advance e.1 e.2))
+    (hB:rawBondOK432 G (centeredReplica (n:=N.val) C.gaugeStep.L V)
+      (actualExplicitOuterSampleSiteTagJan02 sample) e):
+    actualOldAnalyticMinQ432 G (centeredReplica (n:=N.val) C.gaugeStep.L V) e=Qcopy e:=by
+  rw [actualExplicitMasterFreshQcopyRawPredictorJan02 literalI hQcopy]
+  exact actualOldAnalyticMinQ_eq432 G _
+    (actualExplicitOuterSampleSiteTagJan02 sample)
+    (actualExplicitOuterSampleBondTagJan02 sample) hδ e hL hR hB
+
+/-- Physical signed stored representative is decoded before
+testing local weak guards. Negative orientation then applies
+the SAME inverse to the two identical stored values. -/
+theorem actualExplicitMasterAnalyticMinQcopySignedWeakJan02
+    (hQcopy:Qcopy=actualExplicitMasterFreshQcopyJan02 literalI)
+    (h:ActualFirstSignedChannel432)(b:RegisteredBond M.val)
+    (hW:let e:=actualOldNativeAffineSignedStored432 h b
+       let U:=centeredReplica (n:=N.val) C.gaugeStep.L V
+       rawSiteOK432 G U e.1∧rawSiteOK432 G U (advance e.1 e.2)∧
+         rawBondOK432 G U (actualExplicitOuterSampleSiteTagJan02 sample) e):
+    actualOldOrdinarySignedNativeField432 M C.cutC
+      (actualOldAnalyticMinQ432 G (centeredReplica (n:=N.val) C.gaugeStep.L V)) h b=
+      actualOldOrdinarySignedNativeField432 M C.cutC Qcopy h b:=by
+  rw [actualNativePaperSignedFieldJan02,actualNativePaperSignedFieldJan02]
+  unfold actualOldNativeAffineSignedField432
+  rw [actualExplicitMasterAnalyticMinQcopyAtWeakJan02 literalI hQcopy
+    (actualOldNativeAffineSignedStored432 h b) hW.1 hW.2.1 hW.2.2]
+
+/-! The remaining true hW is the strict original
+ActualOldNativeAllChannelCopiedWeakGaugeBall432 / same-reference
+protected source, specialized to identity channel and physical stored
+representative, with actual complete coarse ball, true chosen site
+and bond tag member decoder, and original weak thresholds.
+Do not infer hW merely from actualGeneratedSelectedRow: that test
+checks geometry/default no-hole, not all-order compact minimizer
+and bond nonzero. Full geometry receipt precedes choosing short. -/
+
+/-- A true original H200 outside-short anchor and the
+literal complete local physical read containment exclude
+both endpoints from every original 10r frozen band. This
+is not a numerical selector or an assumed frozen offset. -/
+theorem actualExplicitMasterH200ShortNoFrozenFromRadiusJan02(x:NativeSite M.val)
+    (hx:actualOldAnalyticOutsideH200432 sites r x)(hr:0≤r)
+    (e:Link N.val)
+    (he0:dist x (nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1)≤40*r)
+    (he1:dist x (nativeCenteredParent (m:=M.val) C.gaugeStep.L (advance e.1 e.2))≤40*r):
+    actualFrozenLink sites C.gaugeStep.L r Tree e=false:=by
+  classical
+  by_contra! hn
+  simp only [actualFrozenLink,decide_eq_true_eq] at hn
+  obtain ⟨_,s,y,hy,hnear⟩:=hn
+  apply hx
+  refine ⟨s,y,hy,?_⟩
+  rcases hnear with h|h
+  · have htri:=dist_triangle x (nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1) y
+    linarith [dist_comm y (nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1)]
+  · have htri:=dist_triangle x (nativeCenteredParent (m:=M.val) C.gaugeStep.L (advance e.1 e.2)) y
+    linarith [dist_comm y (nativeCenteredParent (m:=M.val) C.gaugeStep.L (advance e.1 e.2))]
+
+/-- The actual full endpoint receipt follows from the
+physical scheduled geometric radius (40r bound on every
+actual numerical/raw and actual selected possible-column
+endpoint), genuine weak tagged predictor tests on the SAME
+copied field and the original literal T0/Qcopy source. No
+arbitrary same-energy or same-coefficient assumption. -/
+def actualExplicitMasterShortEndpointFromPhysicalJan02
+    (P0:Packet)(localRows:Finset (ActualOldAllChannelInputRow432 N M))
+    (g:Site M.val→SU2)(x:NativeSite M.val)
+    (hx:actualOldAnalyticOutsideH200432 sites r x)(hr:0≤r)
+    (hQcopy:Qcopy=actualExplicitMasterFreshQcopyJan02 literalI)
+    (hCoarse:∀e∈actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P0,
+      chord (g e.1*V e*(g (advance e.1 e.2))⁻¹)<2)
+    (hRawRadius:∀e∈P0.raw,
+      dist x (nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1)≤40*r∧
+      dist x (nativeCenteredParent (m:=M.val) C.gaugeStep.L (advance e.1 e.2))≤40*r)
+    (hRowRadius:∀a∈localRows,OG.selected a.1 a.2=true→
+      ∀e∈actualOldAffinePotentialPhysical432 T cut a,
+       dist x (nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1)≤40*r∧
+       dist x (nativeCenteredParent (m:=M.val) C.gaugeStep.L (advance e.1 e.2))≤40*r)
+    (hWeak:∀h:ActualFirstSignedChannel432,∀b:RegisteredBond M.val,
+      (∃c:Fin 3,(h,.inr (b,c))∈localRows)→OG.selected h (.inr (b,0))=true→
+      let e:=actualOldNativeAffineSignedStored432 h b
+      let U:=centeredReplica (n:=N.val) C.gaugeStep.L V
+      rawSiteOK432 G U e.1∧rawSiteOK432 G U (advance e.1 e.2)∧
+        rawBondOK432 G U (actualExplicitOuterSampleSiteTagJan02 sample) e):
+    ActualExplicitMasterShortRadialEndpointReceiptJan02 literalI literalSeamAll P0 localRows g where
+  coarseChart:=hCoarse
+  literalTable:=actualExplicitMasterLiteralRadialTableAtVJan02 literalI literalSeamAll
+  numericalNoFrozen:=fun e he=>actualExplicitMasterH200ShortNoFrozenFromRadiusJan02 x hx hr e
+    (hRawRadius e he).1 (hRawRadius e he).2
+  selectedPotentialNoFrozen:=fun a ha hs e he=>actualExplicitMasterH200ShortNoFrozenFromRadiusJan02 x hx hr e
+    (hRowRadius a ha hs e he).1 (hRowRadius a ha hs e he).2
+  signedCopiedQ:=fun h b hb hs=>actualExplicitMasterAnalyticMinQcopySignedWeakJan02 literalI hQcopy h b
+    (hWeak h b hb hs)
+
 /-- Literal original direct unprofiled RawShort worker, exactly
 the Dan/current held in actualExplicitMasterRawShortClassMayerJan02. -/
 def actualExplicitMasterRawShortClassEndpointEnergyJan02(anchor:Key)(σ:Signature)
