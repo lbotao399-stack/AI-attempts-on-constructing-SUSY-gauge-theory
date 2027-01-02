@@ -270,3 +270,53 @@ stationary/marked source and first corrected seed price in
 FIRST-CHARGED-EMITTER provide the first instance on the
 admitted actual top; they do not validate its recursive
 hypotheses at every later physical fitted step.
+
+The right-coordinate multiplications used here are legal on the
+actual source bank: Inverse §1 fixes the covers, guards, masks,
+placements and assigned roots **independently of each input
+coefficient**, and collects complete like entries before any source
+differentiation. The corrected relative-frame support additions are
+attached to those same actual role/path records. Thus P3 is the
+same bounded linear two-slot read on both columns and commutes with
+right multiplication of the charged coordinate matrix. In particular
+P3ΔU=0 is a zero of the actual normalized input, not a difference of
+two separately fitted guard choices.
+
+Writing K for the actual uniform column bound and K_P for the
+fixed pre-L read norm, the ordered normalized difference gives
+the explicit estimate with no hidden inverse:
+
+    ||ΔU_new|| ≤ (1+K K_P) ||ΔB|| ||(M^c)^−1||.
+
+Inverse(3)'s w=3 zero-read source price is C_A L^-4 ||ΔU||;
+with the conservative original inverse upper L^(3+1/100) the
+homogeneous q can be taken as (1+K K_P) C_A L^(-99/100).
+It is <1/2 after the original choice of sufficiently large L.
+The additional seeded forcing carries the fixed multiplier
+(1+K K_P) K L^(1/100) ε_j. The same normed estimate can use
+the sharper normalized near-identity inverse at fixed L if
+available, but no such improvement is required for summability.
+The correction to L³ M is at most K_P(C_A L^-1||ΔU||+K ε_j).
+
+Both comparisons stay in the same physical charge-two modulo-four
+block, with the original neutral unmarked background. At linear
+mass order there is no emitted numerical scalar to erase by
+hand, because actual Γ, gauge and completed original masks
+preserve that modulo-four grading. All higher exterior slot
+coefficients of the **charged** normalized column remain present
+in the zero-read contraction. On the real common signed basis
+the simultaneous mass vector v is an eigenvector in both
+representations; the auxiliary principal comparison is built
+with the same signed averaging, not an additional physical
+trajectory. Once the actual near-identity inverse criterion
+is available at each stage, λ^c and λ^p are real ≥3/4 and
+
+    |λ^c−λ^p| ≤ ||L³ (M^c−M^p)||,
+    |log λ^c−log λ^p| ≤ (4/3)|λ^c−λ^p|.
+
+The latter is the real mean-value bound for log on [3/4,∞).
+There is then no amplification proportional to the number
+of RG stages from this correction. This normalization step
+does not prove the actual complete unmarked selected history
+used to define T^c or the original principal loop approximation;
+both retain the explicit source hypotheses above.
