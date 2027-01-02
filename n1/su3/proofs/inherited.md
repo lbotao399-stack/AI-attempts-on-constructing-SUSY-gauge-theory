@@ -52,8 +52,8 @@ the relative cost for $d$ incoming slots before multiplying by
 the old cover discount is
 $C_A e^{C A n/L}(C_A L^{-3/2})^d$. Use $L^{-5}$ for the last
 factor if just two slots contract. Differentiating at fixed $Z$
-on the guard, (10.20), (10.30) of the
-[pinned manuscript](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=132)
+on the guard, (10.20), (10.30) of
+[windowed sensitivities §§3, 5](../../research/overlap_november_uv_suppliers_20270102/local_energy_and_window_gram.md)
 give a first sensitivity bounded by $C$ in the old direction
 units plus $C_L(1+b+n+d+D)^C t(1+\|Z\|)^C$ where $D$ is
 attached length. Higher sensitivities have just the second
@@ -75,8 +75,9 @@ No gain from deleting them is needed for (2).
 
 ## 2. Lifted scalar and variable two-slot terms
 
-Use the two interpolation paths and directions of (13.6)–(13.11),
-pp. 163–165. Here are the checks on these estimates. On the
+Use the two interpolation paths and directions of (13.6)–(13.11) in
+[guarded contraction §§1–2](../../research/overlap_november_uv_suppliers_20270102/inherited_contraction_and_cumulants.md).
+Here are the checks on these estimates. On the
 lifted short support include **all** indicator inputs, the fine
 paths to the anchor used below and the full guard lists.
 In the common output axial gauge, pass from the fine tree slice

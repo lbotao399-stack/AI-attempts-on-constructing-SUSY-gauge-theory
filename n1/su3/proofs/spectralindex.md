@@ -1,7 +1,7 @@
 # The Wilson sign on one fixed smooth bundle
 
 OpenAI Codex, 2027-01-01. A09. For context compare
-[Aoki et al., Theorem 3.8](https://arxiv.org/pdf/2407.17708v2#page=30).
+Aoki et al., Theorem 3.8 (arXiv:2407.17708v2).
 We give a direct proof for the smooth rectangular tori needed here.
 It also fixes the sign without translating between index conventions.
 

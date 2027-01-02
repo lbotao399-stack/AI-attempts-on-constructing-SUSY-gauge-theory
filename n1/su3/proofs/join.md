@@ -78,20 +78,26 @@ relative partition for each background.
 
 ## 2. UV inputs
 
-Here are the scopes of the nonlocal imports from the pinned
-November manuscript. The page numbers refer to the revision
-in the register. All uses are at a fixed step before any
-increasing-order limit.
+Here are the scopes of the pure-gauge, cell-repair and running inputs,
+all reproduced and verified in repository under
+[the self-contained UV supplier dossier §§1–3](../../research/overlap_november_uv_suppliers_20270102/README.md)
+and pinned in [the source register](sources.md). All uses are at a
+fixed step before any increasing-order limit.
 
-* Use pp. 36–38, Theorems 8.1 and 9.1 and Lemma 9.5 on
-  the germ of [stationary §§1–2](stationary.md). The
+* Use [the block kernel and predictors §§1–4](../../research/overlap_november_uv_suppliers_20270102/block_kernel_and_predictors.md),
+  Theorem 8.1 of [linear blocking flow §§1–5](../../research/overlap_november_uv_suppliers_20270102/wilson_linear_flow.md),
+  and Theorem 9.1 and Lemma 9.5 of
+  [stationary recursion and symbol jets §§1–4](../../research/overlap_november_uv_suppliers_20270102/stationary_recursion_and_symbols.md)
+  on the germ of [stationary §§1–2](stationary.md). The
   metric is $-\operatorname{tr}(XY)/3$, the representation
   is faithful and the complexified adjoint is simple. The
   rooted tree slice has $3L^4+1$ independent links per
   coarse cell. The second-order stationary field and the
   fourth-order classical match use the penalized slice
   Hessian. The determinant includes the slice Haar factor.
-  In the endpoint comparison on pp. 991–994 only the vector
+  In the endpoint comparison of
+  [pure-gauge stationary running §§1–2](../../research/overlap_november_uv_suppliers_20270102/pure_gauge_running_and_positivity_descent.md)
+  only the vector
   and ghost response at fixed longitudinal cut is used.
   [Screening §§1–2](screening.md) removes the cut after
   the Fourier derivative. The spin response uses a separate
@@ -102,7 +108,8 @@ increasing-order limit.
   uses the joint variables of (9.17)–(9.45) at the same
   stationary lift in [pathlog §2](pathlog.md). The open
   octet Casimir there is 18 in this metric.
-* The geometry on pp. 943–947 supplies the local cells and
+* The geometry of [the four-color cell complex §§1–2](../../research/overlap_november_uv_suppliers_20270102/cell_complex_and_forest_fubini.md)
+  supplies the local cells and
   colour law. [Repair §§1–4](repair.md) supplies the
   three-colour filling, the actual hard reads and their
   deletion ranges. After changing variables by the raw
@@ -115,7 +122,10 @@ increasing-order limit.
   changing period, as required by common §2.
 * In [startup §2](startup.md) and
   [components §§2–5](components.md) use the pure estimates
-  of Lemma 16.1 and pp. 115–160. In particular Lemma 10.3
+  of Lemma 16.1 in [the Wilson startup §§1–2](../../research/overlap_november_uv_suppliers_20270102/wilson_startup_and_varying_schedule.md),
+  [local energy and windowed Gram §§1–5](../../research/overlap_november_uv_suppliers_20270102/local_energy_and_window_gram.md)
+  and [polymer regrouping §§1–4](../../research/overlap_november_uv_suppliers_20270102/polymer_regrouping_and_cluster_bounds.md).
+  In particular Lemma 10.3
   and Corollary 10.4 use the compulsory lists retained
   through the halo, including predictor failures. Lemmas
   10.5–10.6 and Proposition 10.7 are applied with the
@@ -130,11 +140,13 @@ increasing-order limit.
   pays the joint losses only with the real comparison
   and the band in components (1). The extra exterior
   factors enter after the choice of precision.
-* The Taylor comparison of Lemma 10.8 and pp. 163–165
+* The Taylor comparison of Lemma 10.8 and
+  [guarded contraction §§1–2](../../research/overlap_november_uv_suppliers_20270102/inherited_contraction_and_cumulants.md)
   on the centered lift applies to the scalar and variable
   rows of [inherited §2](inherited.md). The constant
-  two-slot row needs §3 there. For pp. 167–185 use
-  [cumulants §§1–3](cumulants.md) with the positive
+  two-slot row needs §3 of inherited.md. For
+  [bulk cumulants and curvature conversion §§3–5](../../research/overlap_november_uv_suppliers_20270102/inherited_contraction_and_cumulants.md)
+  use [cumulants §§1–3](cumulants.md) with the positive
   exponent convention and the same no-seed marginal
   as components (4). The signed mixed covariance is
   essential to match the displaced graph. The raw collar,
@@ -142,7 +154,8 @@ increasing-order limit.
   treated separately. The induced interactions are kept
   on reentry. The pure Wilson result at the smaller final
   regular norm would not give this inference.
-* For pp. 194–196 and 400–402 apply [protocol §§1–2](protocol.md)
+* For [varying trajectory and quantifier assembly §§3–4](../../research/overlap_november_uv_suppliers_20270102/wilson_startup_and_varying_schedule.md)
+  apply [protocol §§1–2](protocol.md)
   at the two permitted neighbouring orders, with the open
   moment $J_s-2$, link order $J_s+1$ and the separate
   reduced orders for ordinary marks. The derivative

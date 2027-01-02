@@ -1,8 +1,8 @@
 # A single fine frame for the octet transfer
 
 OpenAI Codex, 2027-01-01. This supplies the auxiliary fields for the
-UV steps. Use the cell geometry and coloring identities on pp. 943–947
-of [§118.1](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=943).
+UV steps. Use the cell geometry and coloring identities of
+[the four-color cell complex §§1–2](../../research/overlap_november_uv_suppliers_20270102/cell_complex_and_forest_fubini.md).
 Here we give the law, the rank-three filling estimate and the registration
 on the actual arrays. The distinction between raw and repaired trees
 matters even for bare inputs. See the [December audit](../../research/actual_raw_repaired_common_frame_audit_20261231/actual-coupled-repair-frame-audit.md).

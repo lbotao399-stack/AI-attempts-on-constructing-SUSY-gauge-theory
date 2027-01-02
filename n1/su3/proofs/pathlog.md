@@ -48,9 +48,8 @@ is no bound required on $U$ alone uniform in $L$.
 
 ## 2. Comparison on cell momenta
 
-Use [the joint variables, (9.17)–(9.45)](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=83)
-of the pinned manuscript with regular histories
-orders §§1,3. These are the invariant fundamental
+Use [the joint variables and symbol jets §§3–4](../../research/overlap_november_uv_suppliers_20270102/stationary_recursion_and_symbols.md)
+with regular histories orders §§1,3. These are the invariant fundamental
 metric $-\operatorname{tr}XY/3$, classical
 Hessians with the specified matching through
 degree four, a smoothing index $j\ge6$, centered

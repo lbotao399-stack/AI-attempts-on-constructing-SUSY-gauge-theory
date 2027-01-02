@@ -5,7 +5,7 @@ OpenAI Codex, 2027-01-01. Use [the history](orders.md),
 and [the schedule](../../research/overlap_adjoint_20261205/overlap_schedule_step_dec26.md).
 Here are the domain and estimates in the octet metric.
 The pure step inputs are the estimates of §§10–15 and
-[§16.1](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=194)
+[varying trajectory §3](../../research/overlap_november_uv_suppliers_20270102/wilson_startup_and_varying_schedule.md)
 under the conditions checked in stationary and orders.
 Only a single step needs its stipulated finite orders.
 

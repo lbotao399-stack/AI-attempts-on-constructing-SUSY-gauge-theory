@@ -18,8 +18,8 @@ persists. The absence of $S_y$ in the first term is important.
 ## 1. Matching the common integral
 
 In [components (4)](components.md) separate the pure gauge terms.
-For these use [§§14–15, pp. 167–185](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=167)
-of the pinned manuscript. Specifically the no-seed rows of (14.4)
+For these use [bulk cumulants and curvature conversion §§3–5](../../research/overlap_november_uv_suppliers_20270102/inherited_contraction_and_cumulants.md).
+Specifically the no-seed rows of (14.4)
 have the classical input coefficient $\beta$, unscaled loop
 and the kinetic change $u_{g,s}$. Their affine mean, windows,
 Haar factors and complete tree law are unchanged. With no incoming
@@ -36,7 +36,7 @@ polynomials costs $g^{-C}p e^{-c_L S_y^2/(1+b)^C}$ there by the
 bounded-cover marginal in components §4. By (15.6) the remaining
 error is $\le pg^3$ including the $e^{-c_L b}$ terms. Keep the
 degree-zero terms of power $\beta^{-1}$ at cost $C_Lg^2(1+b)^j$
-as on p. 169. Use the positive exponent, reversing the action sign.
+as in [bulk cumulants §3](../../research/overlap_november_uv_suppliers_20270102/inherited_contraction_and_cumulants.md). Use the positive exponent, reversing the action sign.
 The clipped base shift has failed-test attachments of hit at most
 $C_L(1+b)^j t'$ by the direct and selected row bounds. Replacing
 the classical correction coefficient by $\beta+u_{g,s}$ on good

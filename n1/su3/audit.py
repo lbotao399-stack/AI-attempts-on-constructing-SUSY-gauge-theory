@@ -14,11 +14,7 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 import score
 
-BASE = "3bb2a6dbb24a135afebacba0242efada119c80d9"
-MANUSCRIPT = "1b010c933d7fa42ac693b6f3fba27ff1a7b9e32564d811ba5f66e10c814fac24"
-NOVEMBER = ("https://github.com/yang-mills-group/OpenAI-informal-20261115/"
-            "blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=")
-AOKI = "https://arxiv.org/pdf/2407.17708v2#page=30"
+BASE = "d1e63084f971fce72d36a2dd15ac4a5352b6605c"
 PROOFS = ROOT / "proofs"
 SOURCE = "sources.md"
 LINK = re.compile(r"\[([^\]]+)\]\(([^\s)]+)\)")
@@ -31,11 +27,8 @@ def inventory():
         for label, dest in LINK.findall((PROOFS / key).read_text()):
             label = " ".join(label.split())
             if "://" in dest:
-                score.require(dest == AOKI or
-                              (dest.startswith(NOVEMBER) and dest[len(NOVEMBER):].isdigit()),
-                              f"{key} has an unregistered external version {dest}")
-                remote[dest].append((key, label))
-                continue
+                score.require(False,
+                              f"{key} has an external URL {dest}; all proof inputs must be in-repository")
             dest = dest.partition("#")[0]
             # Expressions such as the LaTeX operator [S](g) are not links.
             if dest.endswith(".py"):
@@ -88,9 +81,10 @@ def register(inputs, remote, blobs=None, folder=None, pins=None):
             "may identify a comparison, a domain or a borrowed estimate.",
             "See the argument at each use for its role and hypotheses.",
             "No grade follows from a matching digest.", "",
-            "## Manuscripts", "", f"November PDF SHA-256 `{MANUSCRIPT}`.", ""]
+            "## Manuscripts", "",
+            "None. All pure-gauge, cell-repair and running inputs are reproduced and pinned in repository below."]
     for url, uses in sorted(remote.items()):
-        rows.extend([f"- [{', '.join(k for k, _ in uses)}]({url})"])
+        rows.extend(["", f"- [{', '.join(k for k, _ in uses)}]({url})"])
     rows.extend(["", "## Local checks", "", "The following SHA-256 values record",
                  "the regression sources at assembly.", "", "```text"])
     for path in sorted((ROOT / "checks").glob("*.py")):
@@ -149,7 +143,6 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--tree", type=Path, help="directory containing the baseline n1")
     parser.add_argument("--git", action="store_true", help="check IDs against the baseline Git tree")
-    parser.add_argument("--pdf", type=Path, help="check the November PDF digest")
     parser.add_argument("--order", action="store_true", help="print a topological order")
     args = parser.parse_args()
     paths, local, inputs, remote = inventory()
@@ -167,9 +160,6 @@ def main():
         print("Baseline Git tree matches")
     if args.tree:
         print("Source bytes and cited numbered section headings match")
-    if args.pdf:
-        score.require(score.digest(args.pdf) == MANUSCRIPT, "manuscript digest")
-        print("Manuscript digest matches")
     print("These checks cover source identity and explicit links, not mathematical validity.")
 
 

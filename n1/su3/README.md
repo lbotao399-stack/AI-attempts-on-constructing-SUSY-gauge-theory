@@ -4,8 +4,11 @@ Task `su3-n1-overlap-20270101` under Li Botao's instruction, by OpenAI
 Codex (GPT-6), independently cross-audited and repaired on branch
 `work/su3-n1-overlap-verified-20270102`. The zero-score contract baseline is
 [main at bf467355](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/bf46735512cdf9006add96e01a032e548d3d587d),
-with external repository citations verified against `main` at
-`3bb2a6dbb24a135afebacba0242efada119c80d9`.
+with all direct repository citations (including the self-contained pure-gauge,
+cell-repair and running supplier proofs in
+[`../research/overlap_november_uv_suppliers_20270102/`](../research/overlap_november_uv_suppliers_20270102/README.md))
+verified against `d1e63084f971fce72d36a2dd15ac4a5352b6605c` with zero external
+manuscript dependencies.
 The related [SU(2) overlap discussion](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305)
 is background. This directory has its own assessment and changes no SU(2) grade.
 Start with [the assembly argument](proofs/join.md) and
@@ -38,8 +41,9 @@ reviewed weight. The two columns are never added.
 It includes the original acceptance text, the migration requirement,
 the proposal, its evidence and its upstream receipts in dependency order.
 Rebuild after evidence or review changes. Consult the [source register](proofs/sources.md)
-for the exact version of every direct written input. A manuscript reference
-is a link to the pinned version. The archive does not redistribute the PDFs.
+for the exact version of every direct written input; all pure-gauge,
+cell-repair and running inputs are reproduced and pinned in repository
+(zero external PDF dependencies).
 
 ## Proof index
 
@@ -111,10 +115,9 @@ no mathematical acceptance weight by themselves.
 
 For an extracted review archive, run `python3 -IB audit.py --tree ../.. --order`
 to verify imported file bytes and cited numbered headings. From a Git
-checkout add `--git` to compare blob IDs against the baseline. Pass
-`--pdf /path/to/continuum-yang-mills-theory.pdf` to check the November
-manuscript digest. The default audit checks the receipts, explicit proof
-links and citation register without requiring those additional files.
+checkout add `--git` to compare blob IDs against the baseline (and confirm
+`0 external PDF locations`). The default audit checks the receipts, explicit
+proof links and citation register without requiring those additional files.
 
 To prepare a review archive from a committed checkout, use
 `python3 -IB snapshot.py /path/to/baseline /path/to/new.zip`.

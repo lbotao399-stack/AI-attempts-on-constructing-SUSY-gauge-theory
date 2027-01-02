@@ -192,12 +192,13 @@ gradient from §8.7 adds $A_0-A_{\rm tr}$. Use the resulting
 $A_0$ of (8.15) for the differences. Its row with $i\le P$
 fine differences costs $C_j L^{-1-i}$, with nonprincipal
 zeros through $j-1$ and principal value $I/L$, by
-[Theorem 8.1, p. 48](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=48)
+[linear blocking flow §§2–4](../../research/overlap_november_uv_suppliers_20270102/wilson_linear_flow.md)
 under the history conditions of orders §3. The change in
 transports, nonlinear terms of the restored log and first
 variations, noise and higher variations cost
 $C'_j(1+b_{s+1})^{C'_j}(t_{s+1}+
- S_{y_{s+1}}^{-1}(1+|Z|)^{C'_j})$ by (13.7)–(13.10)
+ S_{y_{s+1}}^{-1}(1+|Z|)^{C'_j})$ by (13.7)–(13.10) of
+[guarded interpolation §1](../../research/overlap_november_uv_suppliers_20270102/inherited_contraction_and_cumulants.md)
 on the common ball. This fits $L^{-j-2}$ after moments
 and delay. Use the inner Gaussian range and guarded radial
 segment of inherited §2, bounding the complement by its

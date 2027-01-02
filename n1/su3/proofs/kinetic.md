@@ -192,8 +192,9 @@ Decrease the retained coupling $\beta_*=\beta+u_{g,s}+u_{f,s}$
 by $d_{\rm loc}$ and subtract $d_{\rm loc}\mathcal A'$ in
 the positive exponent. Combine this with the removed clovers
 by using the clover response at each direct or squared-row
-atom on the cover as in (15.8)–(15.10), pp. 187–188 of the
-pinned manuscript. Their summed response is the unit clover
+atom on the cover as in (15.8)–(15.10) of
+[curvature conversion §4](../../research/overlap_november_uv_suppliers_20270102/inherited_contraction_and_cumulants.md).
+Their summed response is the unit clover
 square by the zero-momentum metric, including winding atoms.
 On common good supports retain the clover response minus
 the atom, and the negatives of the two classical corrections.

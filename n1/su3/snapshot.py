@@ -48,7 +48,7 @@ def export(tree, destination):
         "The review status is in the index and can be recomputed offline.\n\n"
         "cd n1/su3\npython3 -IB score.py --baseline\npython3 -IB score.py\n"
         "python3 -IB audit.py --tree ../..\n\n"
-        "Only directly cited repository inputs are included. See the register for the manuscripts.\n"
+        "All directly cited repository inputs (including the self-contained UV supplier proofs) are bundled; zero external manuscripts are required.\n"
         f"Source snapshot  {audit.BASE}\nLocal submission  {head}\n"
     ).encode("utf-8")
     files["SHA256SUMS"] = "".join(f"{sha256(b).hexdigest()}  {p}\n"

@@ -44,7 +44,7 @@
 2. **【门禁脚本与数值回归修补】**
    - **[`score.py`](score.py) macOS 软链解析修复**：将 `file.resolve().parent == ROOT / directory` 修正为 `(ROOT / directory).resolve()`，修复 macOS `/var` $\to$ `/private/var` 导致的 [`checks/test_score.py`](checks/test_score.py) `2/10` 失败，恢复 `10/10` 全绿。
    - **[`checks/finite.py`](checks/finite.py) 与 [`checks/sea.py`](checks/sea.py) $512\times 512$ 浮点警告消除**：将触发 Apple Accelerate SIMD `divide by zero` 警告的两处 `np.linalg.det` 替换为 `np.linalg.eigvals(...).prod()`，确保 `PYTHONWARNINGS=error python3 -IB verify.py` 全部 `68` 个算例零警告通过。
-   - **外部引用寄存器基线同步（[`audit.py`](audit.py) 与 [`proofs/sources.md`](proofs/sources.md)）**：同步至 `main` `3bb2a6dbb24a135afebacba0242efada119c80d9`，核验 [`proofs/selection.md`](proofs/selection.md) §§1–4 已严格实现 `overlap_vacuum_energy_zero_dec26.md` 修正推论 2 的公共零点规避顺序，使 `audit.py --tree ../.. --git` 与 `snapshot.py` 在真实 Git 检出树上一致通过。
+   - **外部引用寄存器基线同步与外部底稿零依赖自包含化（[`audit.py`](audit.py)、[`proofs/sources.md`](proofs/sources.md) 与 [`../research/overlap_november_uv_suppliers_20270102/`](../research/overlap_november_uv_suppliers_20270102/README.md)）**：核验 [`proofs/selection.md`](proofs/selection.md) §§1–4 已严格实现 `overlap_vacuum_energy_zero_dec26.md` 修正推论 2 的公共零点规避顺序；并从第一性原理逐式复现、可执行算例检验且在仓库内永久归档了 $\mathrm{SU}(2)$ 与 $\mathrm{SU}(3)$ 共用的全部纯规范多尺度紫外、四色多面体胞腔修补与跑动输入（`9` 篇零外部链接自包含证明模块 + `4` 个纯 NumPy 回归检验脚本，快照 `d1e63084f971fce72d36a2dd15ac4a5352b6605c`，同时闭合 `SU(2)` 旗舰稿 `PR #2574` `proofs/SOURCES.md` 标注的下层经典四阶驻相递推与曲率转换接口 `(J)/(J')/(A)/(C')`），将 [`n1/su3/`](README.md) 全部外部 PDF 引用切换至仓内证明包，使 [`audit.py --tree ../.. --git`](audit.py) 与 [`snapshot.py`](snapshot.py) 在 **`0 external PDF locations`** 下 `100%` 离线自包含通过。
 
 ### 2.3 六大章节（`A01`–`F10`，`100.000 / 100.000`）关键数学闭合核验摘要
 
