@@ -444,3 +444,52 @@ along the actual sequences. The result controls absolute size. Equality
 of the two continuum limits would additionally require comparison of
 the spatial distributions of these positive weights. Mixed fermionic
 columns continue to use [the finite-prefix bound](MinorBounds.md).
+
+## A common subsequence on separated windows
+
+For a nonnegative integer $r$, retain positions $y$ satisfying
+
+$$
+\|y\|\le r+1,\qquad
+y_i^3-y_l^3\ge (r+1)^{-1}\quad(i<l).
+$$
+
+[OrderedWindow.lean](OrderedWindow.lean) proves that each time-ordered
+test in the target has its entire topological support inside one such
+window. Compactness bounds the norm of the positions and the finitely
+many reciprocal gaps. This also covers zero and one insertion.
+
+[WindowPrice.lean](WindowPrice.lean) restricts the positive sum of
+`sigmaSiteMoment` to the sites in this window, including every choice
+of input chirality. Denote the resulting `chiralVariation` by $V_{j,r}$.
+It is bounded by the normalized coefficient of order $j$ when $j\le6N^4$.
+The localized bound for the norm of the test functional is
+
+$$
+|a|^{4j}(2D_Z)^j V_{j,r}.
+$$
+
+The restriction excludes all contacts and also pairs whose physical
+time separation tends to zero. A bound on the full coefficient would
+be sufficient but can include contributions absent from this window.
+
+[WindowCompact.lean](WindowCompact.lean) realizes the restricted sum
+as a continuous linear functional on continuous functions on a fixed
+closed ball. [WindowLimit.lean](WindowLimit.lean) uses compactness of
+bounded dual balls in the weak-star topology and separability of the
+test spaces. The countable product runs over period labels, orders,
+chirality strings and integer windows. The test functions themselves
+are never enumerated.
+
+[WindowLaws.lean](WindowLaws.lean) proves that if the displayed
+quantity is eventually bounded for each fixed period label, order and
+window, for both the sharp and smooth laws, then a **single subsequence**
+gives convergent physical bilinear correlations for both regulators,
+every order and every time-ordered test. Their couplings and mixing
+matrices may differ. Each bilinear row must eventually vanish on the
+fermionic block. The bounds may depend on the period, order and window.
+
+The theorem leaves three distinct tasks for Step 14. The bounds need
+proof on the fitted families. The two resulting limits must agree.
+Products involving field strength and a gluino still require separate
+estimates.
