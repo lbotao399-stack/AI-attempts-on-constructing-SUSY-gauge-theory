@@ -1,0 +1,7 @@
+u,d 0 0 surviving block [-100, 0, 0, 0]
+u,d 0 1 surviving block [-100, 0, 0, 0]
+u,d 0 2 surviving block [-100, 0, 0, 0]
+u,d 1 0 surviving block [0, 0, 0, -584/49]
+u,d 1 1 surviving block [0, 0, 0, -584/49]
+u,d 1 2 surviving block [0, 0, 0, -584/49]
+six exact full mixed coefficient arrays agree; complementary-row identity passes
