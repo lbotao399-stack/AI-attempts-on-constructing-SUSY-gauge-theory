@@ -5258,7 +5258,7 @@ def actualExplicitMasterPostOuterProfileJan02(anchor:Key)(σ:Signature)(u:PostRo
     (z:(Aσ anchor σ).used→ℝ):ℝ:=
   let h:=actualExplicitMasterPostHullRoleJan02 u
   actualCOuterProductDirect (Aσ anchor σ) h C.gaugeStep.L V
-    (actualCorrectedPostFreshArgsJan02 h) χowner (actualCOuterRadius CLout dOut r v) z
+    (actualCorrectedPostFreshArgsJan02 h) (fun u=>χowner (u^2)) (actualCOuterRadius CLout dOut r v) z
 
 def actualExplicitMasterPostHardProfileJan02(anchor:Key)(σ:Signature)(u:PostRole)
     (z:(Aσ anchor σ).used→ℝ):ℝ:=
@@ -8016,7 +8016,10 @@ local notation "standardScale"=>v.t*Real.sqrt y
 local notation "χHard"=>fun (_:Link N.val) a=>smallProfile χowner (2*(cchart*v.t)) a
 local notation "χInt"=>fun (_:Link N.val) a=>smallProfile χowner (δInt*standardScale/8) a
 local notation "χRare"=>actualCorrectedDefaultRareProfileJan02 (n:=N.val) χowner δRare standardScale
-local notation "χOut"=>χowner
+-- Numerical short outer workers consume unsquared norm/rout;
+-- the recorded original scalar χowner consumes squared radius.
+-- Its zero for u²≥4 gives the exact 2*rout collar.
+local notation "χOut"=>fun u:ℝ=>χowner (u^2)
 variable (allClassMargins:∀anchor σ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ),
     ∀e z,(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).remote e=true→
       actualOldOccupiedIntProduct432 (Aσ anchor σ) χInt
