@@ -29,7 +29,9 @@ private theorem packing_projection {T : QuantumTheory} (h : IsWightman T)
     _ = ‖⟪T.vacuum,w⟫_ℂ‖^2 := by rw [he,norm_mul,Complex.norm_natCast,mul_pow]
     _ ≤ ‖w‖^2 := pow_le_pow_left₀ (norm_nonneg _) hc 2
     _ = (⟪w,w⟫_ℂ).re := (inner_self_eq_norm_sq (𝕜:=ℂ) w).symm
-    _ = _ := by simp only [w,sum_inner,inner_sum,Complex.re_sum]
+    _ = _ := by
+      simp only [w,sum_inner]
+      simp only [inner_sum,Complex.re_sum]
 
 variable {S : Type} [MeasurableSpace S] {P : Measure S}
     (T : S → QuantumTheory) (v : ∀ s, (T s).H) (hW : ∀ᵐ s ∂P, IsWightman (T s))
