@@ -71,3 +71,13 @@ the output. [The charge proof](../proofs/charge_graphs.md) supplies
 these hypotheses analytically and tests also on $ix$ for the full
 complex pairing. The theorem needs no norm bound on the generator
 and no spectral gap.
+
+## Real stress averages
+
+[Averages](Averages.lean) proves `stress_sum` on an arbitrary
+real inner product space. From the one-sided pair bound at scale
+separation $m$ of $C/8^m$ it gives a squared norm bound $9Cn/7$
+on the unnormalized sum of $n$ vectors. The
+[real stress calculation](../proofs/physical_momentum.md) supplies
+that input from the sixth-power spectral estimate and divides by
+$n^2$. Complex vectors use the real inner product.

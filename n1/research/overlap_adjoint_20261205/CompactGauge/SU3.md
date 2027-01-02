@@ -1,6 +1,6 @@
 # Author score for SU(3)
 
-**86.1/100** · 89/103 obligations · 缺乏交叉检验
+**87.4/100** · 91/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. No independent credit is used. See [reopened claims](CHALLENGES.md).
 See [the evidence and reasons](su3.tsv) and [prerequisites](gates.tsv).
@@ -13,8 +13,8 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 | B | 12 | 12 | 21/21 |
 | C | 32 | 32 | 19/19 |
 | D | 14.8 | 16 | 19/20 |
-| E | 11.8 | 20 | 16/24 |
-| F | 3.5 | 8 | 5/10 |
+| E | 12.6 | 20 | 17/24 |
+| F | 4 | 8 | 6/10 |
 
 | Gate | Weight | Self-assessment | Cross-check |
 |---|---:|---|---|
@@ -106,7 +106,7 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 | E13.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [products.md](proofs/products.md), [endpoints.md](proofs/endpoints.md) | 缺乏交叉检验 |
 | E13.2 | 0.8 | Open | 缺乏交叉检验 |
 | E14.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [stress.md](proofs/stress.md) | 缺乏交叉检验 |
-| E14.2 | 0.8 | Open | 缺乏交叉检验 |
+| E14.2 | 0.8 | Accepted in [octet.md](proofs/octet.md), [stress_contacts.md](proofs/stress_contacts.md), [physical_momentum.md](proofs/physical_momentum.md) | 缺乏交叉检验 |
 | E15.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [stress.md](proofs/stress.md) | 缺乏交叉检验 |
 | E15.2 | 0.8 | Open | 缺乏交叉检验 |
 | E16.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [ordered.md](proofs/ordered.md) | 缺乏交叉检验 |
@@ -117,7 +117,7 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 | F04 | 0.5 | Accepted in [octet.md](proofs/octet.md), [charge_graphs.md](proofs/charge_graphs.md), [local_charges.md](proofs/local_charges.md), [time_test.md](proofs/time_test.md) | 缺乏交叉检验 |
 | F05 | 1 | Accepted in [octet.md](proofs/octet.md), [charge_graphs.md](proofs/charge_graphs.md) | 缺乏交叉检验 |
 | F06 | 0.5 | Open | 缺乏交叉检验 |
-| F07 | 0.5 | Open | 缺乏交叉检验 |
+| F07 | 0.5 | Accepted in [octet.md](proofs/octet.md), [charge_graphs.md](proofs/charge_graphs.md), [boosts.md](proofs/boosts.md), [vacuum_fibres.md](proofs/vacuum_fibres.md) | 缺乏交叉检验 |
 | F08 | 1 | Open | 缺乏交叉检验 |
 | F09 | 1.5 | Open | 缺乏交叉检验 |
 | F10 | 1 | Open | 缺乏交叉检验 |
