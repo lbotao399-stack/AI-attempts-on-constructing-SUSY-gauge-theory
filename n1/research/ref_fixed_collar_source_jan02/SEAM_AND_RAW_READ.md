@@ -304,3 +304,31 @@ This proves the simultaneous product identity in any finite axis
 dimension. Native Border source already supplies the abstract
 operator transport; the explicit interval correspondence and full
 marked receiver source implementations remain native-pending.
+
+## Strict native adjoint receiver (verified)
+
+NativeAdjointExact.lean has now passed the direct strict Lean replay,
+exit 0, on the actual assembled native source:
+- OpenAI-chiral native source commit
+  986dd35e0c0c930b90b0cd5886fb066ff7126be0.
+- Mathlib revision 81a5d257c8e410db227a6665ed08f64fea08e997.
+- leanprover/lean4:v4.32.0; flags --trust=0 -DwarningAsError=true.
+- YM/CF/Lattice/Slow.lean SHA-256
+  a5be03a36afa4f817d173e16a957045f31154a60ac2618a0521e1bd13fa2d2f7.
+- YM/CF/Matter/Pair.lean SHA-256
+  5cf24fe1b61480d602ee633ae06fb8367e551d63a6adf55b28552f1c6e7b0ea3.
+- NativeAdjointExact.lean SHA-256
+  e8560df8ef5b490102b3715b6162febc93d666c7286ca378890bd1d8160dea57.
+
+The two checked theorems are actual native inter_hop_adj_exact
+and projector_pair_exact. The first is an exact equality on
+every link field and auxiliary argument because the adjoint color
+pairing does not depend on that argument. The second uses the
+actual band antiunitary estimate at error zero: only unit norms
+of the auxiliary vectors and the finite Wilson-kernel plaquette
+bound PlaqBound matter U (1/60). There is no residual slow-field
+hypothesis and no invertibility of the massless physical overlap
+or continuum mass gap. The replay log prints only propext,
+Classical.choice and Quot.sound as axioms. No claimed native
+startup/marked receiver gate follows merely from these two
+lemmas; the full actual source remains pending.
