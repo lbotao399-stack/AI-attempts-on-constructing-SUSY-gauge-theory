@@ -1,6 +1,6 @@
 # Author score for compact gauge groups
 
-**79.6/100** · 81/103 obligations · 缺乏交叉检验
+**80.6/100** · 82/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. No independent credit is used. See [reopened claims](CHALLENGES.md).
 See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
@@ -12,7 +12,7 @@ See also the [separate SU(3) assessment](SU3.md).
 | A | 12 | 12 | 9/9 |
 | B | 12 | 12 | 21/21 |
 | C | 32 | 32 | 19/19 |
-| D | 12.8 | 16 | 17/20 |
+| D | 13.8 | 16 | 18/20 |
 | E | 10.8 | 20 | 15/24 |
 | F | 0 | 8 | 0/10 |
 
@@ -82,7 +82,7 @@ See also the [separate SU(3) assessment](SU3.md).
 | D07.1 | 0.4 | Accepted in [spectral.md](proofs/spectral.md), [block.md](proofs/block.md) | 缺乏交叉检验 |
 | D07.2 | 1.6 | Accepted in [positive_limit.md](proofs/positive_limit.md), [translations.md](proofs/translations.md) | 缺乏交叉检验 |
 | D08 | 1 | Accepted in [full_cone.md](proofs/full_cone.md), [slabs.md](proofs/slabs.md), [boosts.md](proofs/boosts.md) | 缺乏交叉检验 |
-| D09 | 1 | Open | 缺乏交叉检验 |
+| D09 | 1 | Accepted in [point_inverse.md](proofs/point_inverse.md), [shrinking_group.md](proofs/shrinking_group.md), [density.md](proofs/density.md), [margins.md](proofs/margins.md), [operators.md](proofs/operators.md), [locality.md](proofs/locality.md) | 缺乏交叉检验 |
 | D10.1 | 0.3 | Accepted in [spectral.md](proofs/spectral.md), [planes.md](proofs/planes.md) | 缺乏交叉检验 |
 | D10.2 | 1.2 | Accepted in [tiled_jets.md](proofs/tiled_jets.md), [source_limit.md](proofs/source_limit.md), [positive_limit.md](proofs/positive_limit.md) | 缺乏交叉检验 |
 | D11 | 2 | Accepted in [preservation.md](proofs/preservation.md), [positive_limit.md](proofs/positive_limit.md), [cycle.md](proofs/cycle.md), [compatible.md](proofs/compatible.md), [source_limit.md](proofs/source_limit.md) | 缺乏交叉检验 |
