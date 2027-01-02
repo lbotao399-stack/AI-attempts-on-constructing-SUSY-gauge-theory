@@ -1,3 +1,4 @@
+import ActualRegionalScalarHitOwnerJan02
 import ActualRegionalScalarStructuralHitJan02
 import ActualIntrinsicCanonicalOwnerReachJan02
 import ActualRegularBadReadHaloJan02
@@ -1987,6 +1988,58 @@ theorem actualIntrinsicCanonicalFinalExponentRootJan02
         (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal hf k
           (toNativeSite t.1.1) (by simpa using h)
 
+/-- True original K support (not its enlarged queries) is
+inside the actual selected connected component because the
+original K role's complete priorSupport contains that exact
+centered physical support. -/
+theorem actualIntrinsicCanonicalFinalKSupportJan02
+    (j:Fin Lw.count)
+    (hf:actualIntrinsicFinalLocalRegistryPresentJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+      (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal)
+    (q:K)(hq:q∈KK)(x:Site N.val)(hx:x∈KPacking.original q):
+    nativeCenteredParent (m:=M.val) C.gaugeStep.L x∈Xout:=by
+  classical
+  let k:Key:=⟨.inr (.inl q),by simpa [actualGasSelectedBank,actualOccupiedSelectedBank] using hq⟩
+  have ha:(Rfinal j).table.admissible:=by
+    obtain ⟨_,_,_,_,_,_,anchor,_,hA⟩:=hf
+    exact hA.1
+  have hB:priorSupport k∪(actualOldPhysicalLinkEndpoints432 (priorPacket k).held).image toNativeSite⊆
+      ((Rfinal j).keyBase k).outputSupport:=by
+    unfold actualIntrinsicCanonicalLocalFinalBranchJan02
+    apply actualIntrinsicFinalLocalBranchPriorFootprintJan02
+    exact ha
+  have hX:=actualIntrinsicFinalLocalOutputSupportJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+    (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal hf k
+  rw [(Rfinal j).decoratedExact ha k] at hX
+  apply hX
+  apply Finset.mem_union_left
+  apply hB
+  apply Finset.mem_union_left
+  apply Finset.mem_union_left
+  unfold actualIntrinsicLocalCompletePriorSupportJan02
+  have hRole:actualOldComponentInheritedRole432 DP SP mult BK KK OO k=some (.inr (.inr q)):=by
+    simp [k,actualOldComponentInheritedRole432]
+  rw [hRole]
+  exact Finset.mem_union_right _ (Finset.mem_image.mpr ⟨x,hx,rfl⟩)
+
+/-- Successful actual original whole-site admission implies
+its genuine selected inherited K packing legality. -/
+theorem actualIntrinsicCanonicalFinalKLegalJan02
+    (j:Fin Lw.count)(ha:(Rfinal j).table.admissible):
+    actualExplicitOriginalKCompatibleJan02 KPacking KK bits.fineYes:=by
+  classical
+  unfold actualIntrinsicCanonicalLocalFinalBranchJan02 actualIntrinsicFinalLocalBranchJan02 at ha
+  dsimp only at ha
+  unfold actualIntrinsicCompleteLocalBranchJan02 at ha
+  split at ha
+  · rename_i hv
+    change LocalLegal ∧ actualOldProvenancePhysicalMatch432 W0 BB CC A0.value.assignment at ha
+    have hl:=ha.1
+    unfold actualExplicitWholeSiteAdmissionJan02 actualOldFixedWholeSiteBranchAdmitted432
+      actualExplicitRebindGeometryEligibilityJan02 at hl
+    exact hl.2.2.1
+  · contradiction
+
 /-- Every actually owned raw seed's FULL mandatory identity
 footprint is in this exact independently generated local X.
 The actual header owner image equality supplies its unique
@@ -2650,6 +2703,99 @@ theorem actualIntrinsicCanonicalCompleteLocalAssignedInputSupportJan02
     (actualExplicitInputPhysicalSiteJan02 (key i))
     (actualOldOrdinaryDecorateOwnerFineSite432 ((Rfinal j).keyBase k)
       ((Rfinal j).keyRead k) ((Rfinal j).keyRaw k) ((Rfinal j).keyCoarse k) _ hk)
+
+/-- Retained actual regional SL rank is an owner of THIS selected
+component, not a canonical outside Bad owner. A genuine changed
+stored link gives a true original pad seed; the literal AR query
+joins it into the selected component. The original owner fiber
+then identifies the entire raw owner key, not just that one seed. -/
+theorem actualIntrinsicCanonicalCompleteLocalRegionalOwnerJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteLocalOption=some w)(k:Key)
+    (p:ActualClosedScalarKey SC)(hp:postKey k=some (.inr p)):
+    match p.2 with
+    | .inl _=>True
+    | .inr rp=>rawOwnerAt rp.1∈ownKeys:=by
+  classical
+  have he:CanonicalEvent:=actualIntrinsicCanonicalCompleteLocalOptionEventJan02 (w:=w) hw
+  dsimp only at he
+  obtain ⟨hSource,_,hStage,_,hEvent⟩:=he
+  unfold actualIntrinsicCanonicalLocalStageLegalJan02 at hStage
+  have hHit:actualIntrinsicCanonicalRegionalPostHitJan02 k:=by tauto
+  unfold actualIntrinsicCanonicalRegionalPostHitJan02 at hHit
+  rw [hp] at hHit
+  cases hr:p.2 with
+  | inl bp=>trivial
+  | inr rp=>
+    simp only [hr] at hHit
+    unfold actualRegionalScalarStructuralHitJan02 at hHit
+    obtain ⟨e,he,heReg⟩:=hHit
+    obtain ⟨u,hu,hFiber⟩:=actualIntrinsicStoredRegionHitWitnessJan02
+      X C.gaugeStep.L fcut b A order e rp.1 heReg
+    obtain ⟨hCount,hFinal⟩:=hEvent
+    let j:Fin Lw.count:=⟨0,by omega⟩
+    dsimp only at hFinal
+    unfold actualIntrinsicCanonicalFinalLocalEventJan02 at hFinal
+    let Join:=H.keys.toFinset.biUnion (fun k=>ownerQuery k∪optionalJoin k∪postQuery k∪priorQuery k∪ARquery k∪
+      actualEmittedWindowMaskSeedsJan02 T0 cut wMaster X (b:ℝ) ((S0 j).keyRaw k) ((S0 j).keyZ k))
+    have hJ:A∩Join=ownKeys.biUnion id∩Join:=by tauto
+    have hAR:u.val∈ARquery k:=by
+      unfold actualIntrinsicCanonicalAssignmentRegionSeedQueriesJan02
+      dsimp only
+      apply Finset.mem_union_left
+      apply Finset.mem_union_right
+      apply (actualIntrinsicRegionStoredSeedQueriesMemJan02 fcut X C.gaugeStep.L b _ u.val).mpr
+      refine ⟨e,List.mem_append_right _ ?_,hu⟩
+      simp only [hp,hr]
+      exact he
+    have hKey:k∈H.keys.toFinset:=by rw [H.complete];exact Finset.mem_univ _
+    have huJ:u.val∈Join:=Finset.mem_biUnion.mpr ⟨k,hKey,by
+      simp only [Finset.mem_union]
+      aesop⟩
+    have huBoth:u.val∈A∩Join:=Finset.mem_inter.mpr ⟨u.property,huJ⟩
+    rw [hJ] at huBoth
+    obtain ⟨O,hO,huO⟩:=Finset.mem_biUnion.mp (Finset.mem_inter.mp huBoth).1
+    rw [←H.ownerKeysExact] at hO
+    obtain ⟨o,ho,hEq⟩:=Finset.mem_image.mp hO
+    have hOwn:=actualIntrinsicCanonicalOwnerReachOfMemberJan02 S V v cut Qcopy bits (b:ℝ) o u.val
+      (hEq.symm ▸ huO)
+    have hRaw:actualOwnerRawKeysJan02 (actualPotentialFullOwnerAdjJan02
+        (actualCorrectedPossibleSeedSitesJan02 X C.gaugeStep.L id) (b:ℝ)) A u.val=rawOwn o:=
+      ((actualIntrinsicOwnerPresenceIffJan02 _ _ _ _).mp hOwn).2
+    have hRegRaw:rawOwnerAt rp.1=rawOwn o:=by
+      change actualIntrinsicFullOwnerFiberRawJan02 X C.gaugeStep.L b A (order.symm rp.1).val=rawOwn o
+      rw [hFiber,actualIntrinsicFullOwnerFiberRawExactJan02,hRaw]
+    rw [hRegRaw,←H.ownerKeysExact]
+    exact Finset.mem_image.mpr ⟨o,ho,rfl⟩
+
+/-- Actual successful direct local source supplies both original
+K packing and the exact physical same-component containment used
+for full-family reverse packing reassembly. No outside K completion
+or coarse coverage Boolean is chosen independently. -/
+theorem actualIntrinsicCanonicalCompleteLocalKReceiptJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteLocalOption=some w):
+    actualExplicitOriginalKCompatibleJan02 KPacking KK bits.fineYes ∧
+      (∀p∈bits.fineYes,(.inl p:RawSeed)∈ownKeys.biUnion id) ∧
+      ∀q∈KK,∀x∈KPacking.original q,nativeCenteredParent (m:=M.val) C.gaugeStep.L x∈Xout:=by
+  classical
+  have he:CanonicalEvent:=actualIntrinsicCanonicalCompleteLocalOptionEventJan02 (w:=w) hw
+  dsimp only at he
+  obtain ⟨hSource,_,_,_,hEvent⟩:=he
+  unfold actualIntrinsicCanonicalLocalSourceInputsExactJan02 at hSource
+  have hBits:bits=actualIntrinsicSeedBitsFromOwnersJan02 seedQueries (ownKeys.biUnion id):=by tauto
+  obtain ⟨hCount,hFinal⟩:=hEvent
+  let j:Fin Lw.count:=⟨0,by omega⟩
+  dsimp only at hFinal
+  unfold actualIntrinsicCanonicalFinalLocalEventJan02 at hFinal
+  have hReg:actualIntrinsicFinalLocalRegistryPresentJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+      (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal:=by tauto
+  have ha:(Rfinal j).table.admissible:=by
+    obtain ⟨_,_,_,_,_,_,anchor,_,hA⟩:=hReg
+    exact hA.1
+  refine ⟨actualIntrinsicCanonicalFinalKLegalJan02 (j:=j) ha,?_,?_⟩
+  · intro p hp
+    rw [hBits] at hp
+    exact (Finset.mem_inter.mp ((actualSeedFinePartMemJan02 _ p).mp hp)).1
+  · exact actualIntrinsicCanonicalFinalKSupportJan02 (j:=j) (hf:=hReg)
 
 /-- The actual successful independent component exposes each
 selected native exponent author's physical root, even if the
