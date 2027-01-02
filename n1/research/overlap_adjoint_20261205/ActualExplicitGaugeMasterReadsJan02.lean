@@ -453,6 +453,12 @@ local notation "FullMandatory"=>fun l=>
       {columns:=actualOldDetFlatStructuralColumns432 T cut r (.localPair e)}
   | _=>C0
 
+/-- Export the actual literal original per-query metadata packet
+used by the owner fold. This is not a new factor or numerical
+evaluation. It enables the exact union of physical read supports
+over actual member seeds without multiplying a shared query. -/
+def actualExplicitMasterMandatorySingleQueryPacketJan02(l:Mand):Packet:=FullMandatory l
+
 /-- Exact owner-local mandatory set, not all global seed
 owners. Whole B ticket carries every current required query
 and the assigned frozen roster exactly once, matching the

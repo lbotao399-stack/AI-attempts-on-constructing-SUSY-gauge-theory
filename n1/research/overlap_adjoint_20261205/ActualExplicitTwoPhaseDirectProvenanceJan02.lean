@@ -8,6 +8,7 @@ import ActualIntrinsicStaticNativeCarrierJan02
 import ActualIntrinsicStaticLeafDecodeJan02
 import ActualIntrinsicTraceEncodeJan02
 import ActualIntrinsicRegionStoredQueryRosterJan02
+import ActualIntrinsicCorrectedAssignmentQueryJan02
 import ActualIntrinsicOptionalNearQueryJan02
 import ActualIntrinsicMandatoryHaloHitJan02
 import ActualExplicitFreshPredictorPotentialJan02
@@ -1791,6 +1792,13 @@ def actualExplicitMasterFreshRegionGuardJan02(j:Fin q):List Read:=
 def actualExplicitMasterFreshRegionQueryBaseJan02(e:ActualMidStoredLink432 N):List Read:=
   actualRegionStoredPadQuerySiteReadsJan02 Xseed C.gaugeStep.L regionCutF bRegion e
 
+/-- Original correctedFineRead assignment predicate: the
+same selected declared pad at the literal centered input link.
+Its support tokens are site-only; the raw Bad operands enter
+the held packet below, not the repaired coarse read. -/
+def actualExplicitMasterLiteralAssignmentReadsJan02(e:Link N.val):List Read:=
+  actualIntrinsicAssignmentSiteReadsJan02 Xseed C.gaugeStep.L regionCutF bRegion e
+
 -- Every current key already fixes its actual numerical source.
 -- In particular E/K here is the GROUPED prior coefficient P
 -- (the full sum of its original emitted Q labels). Selecting an
@@ -3335,6 +3343,7 @@ local notation "actualStageLegality"=>
   BadSelected=actualExplicitMasterRawBadSitesJan02 ∧
   (∀s0:Seed,sites s0=seedSitesActual (seedIso s0)) ∧
   assigned=actualExplicitMasterAssignedFromDeclaredJan02 seedIso ∧
+  assignment=actualExplicitMasterLiteralAssignmentReadsJan02 ∧
   regionOf=generatedRegionOf ∧ regionNames=generatedRegionNames ∧
   (∀a b:Seed,a<b↔(seedIso a).val<(seedIso b).val) ∧
   regionGuard=(actualExplicitMasterFreshRegionGuardJan02 seedIso regionNameIso) ∧
@@ -3689,13 +3698,80 @@ def actualExplicitMasterRegionRawHeldPacketJan02(k:Key)(ords:List (ℕ×ℕ)):Pa
     (actualExplicitMasterRegionOperandSeedsJan02 k ords∪
       actualExplicitMasterRegionOwnerBoundaryAtJan02 seedIso regionNameIso ords)}
 
+/-- Actual assignment-decision operands of the *selected*
+numbered paths. The shadow keeps precisely the original
+finite path labels and only records the assignment callback.
+No new role/weight, no inferred raw-to-predicate inverse. -/
+def actualExplicitMasterAssignmentOperandLinksJan02(k:Key)(ords:List (ℕ×ℕ))
+    (labels:List (ActualExplicitAbsoluteSlotLabelJan02
+      (actualOldResolvedOpen432 N M WMaster).bank
+      (actualOldResolvedPair432 N M WMaster).bank)):List (Link N.val):=by
+  classical
+  let wick:=labels.flatMap
+    (actualIntrinsicAssignmentShadowWickOperandsJan02 F0 assigned m prior
+      (fun _=>1) (fun _=>1) (fun _=>1) d0 χ ω
+      raw repaired assignment colRead incoming coarse keep)
+  let word:List (Link N.val):=
+    ords.flatMap (fun t=>
+      if h:t.1<regionsM.reverse.length then
+        let j:Fin q:=⟨q-1-t.1,by
+          have hh:t.1<q:=by simpa using h
+          omega⟩
+        if hi:t.2<(regionSelections j).choices.length then
+          actualIntrinsicRegionWordAssignmentOperandsJan02 C.gaugeStep.L F0 assigned C.cutF
+            m prior FcM VscM regionOf rFc rVsc query j (regionSelections j) ⟨t.2,hi⟩
+        else []
+      else [])
+  let post:List (Link N.val):=match postKey k with
+    | none=>[]
+    | some (.inl p)=>
+      let i:=actualOldNativeAuthorCoarseSlot432 M C.cutC p.1
+      let j:=actualOldNativeAuthorCoarseSlot432 M C.cutC p.2.1
+      actualIntrinsicAssignmentShadowGraphOperandsJan02 F0 assigned m prior
+        (fun _=>1) (fun _=>1) (fun _=>1) d0 χ ω raw repaired assignment colRead incoming coarse
+        (masterSlot i).1 (masterSlot j).1 p.2.2.val
+    | some (.inr p)=>
+      let i:=actualOldNativeAuthorCoarseSlot432 M C.cutC p.1
+      match p.2 with
+      | .inr rp=>actualIntrinsicRegionalScalarAssignmentOperandsJan02 C.gaugeStep.L F0 assigned
+          C.cutF C.cutC Rin keepRi keepJi C.a C.gaugeHs priorScalar.σ C.spinStep
+          FcM VscM regionOf i i rp
+      | .inl bp=>match bp with
+        | .inl (.inl (.inr lp))=>
+          actualIntrinsicAssignmentShadowPairedContourOperandsJan02 F0 assigned m prior
+            (fun _=>1) (fun _=>1) (fun _=>1) d0 χ ω raw repaired assignment colRead incoming coarse
+            lp.val.val.1 lp.val.val.2 pairM
+        | .inr ip=>
+          actualIntrinsicAssignmentShadowIncomingScalarOperandsJan02 F0 assigned m
+            (fun _=>1) (fun _=>1) (fun _=>1) d0 χ Rin keepRi keepJi priorScalar.σ i i ip
+        | _=>[]
+  exact wick++word++post
+
+def actualExplicitMasterAssignmentOperandSeedsJan02(k:Key)(ords:List (ℕ×ℕ))
+    (labels:List (ActualExplicitAbsoluteSlotLabelJan02
+      (actualOldResolvedOpen432 N M WMaster).bank
+      (actualOldResolvedPair432 N M WMaster).bank)):Finset RawSeedKey:=
+  actualIntrinsicAssignmentOperandsSeedQueriesJan02 Xseed C.gaugeStep.L regionCutF bRegion
+    (actualExplicitMasterAssignmentOperandLinksJan02 k ords labels)
+
+def actualExplicitMasterAssignmentRawHeldPacketJan02(k:Key)(ords:List (ℕ×ℕ))
+    (labels:List (ActualExplicitAbsoluteSlotLabelJan02
+      (actualOldResolvedOpen432 N M WMaster).bank
+      (actualOldResolvedPair432 N M WMaster).bank)):Packet:=
+  {held:=actualRegionQueryHeldJan02
+    (actualExplicitMasterAssignmentOperandSeedsJan02 k ords labels)}
+
 local notation "MasterPriorWithOrbit" l I cs j a b d bs choices=>fun k:Key=>
   let P0:=actualOldCurrentReadPacketUnion432 (MasterPrior l I cs j a b d bs choices k)
     {z:=globalBaseZSource k}
   let P1:=actualOldCurrentReadPacketUnion432 P0 (MasterPriorMaskPacket l I cs j a b d bs k)
-  let P:=actualOldCurrentReadPacketUnion432 P1
+  let P2:=actualOldCurrentReadPacketUnion432 P1
     (actualExplicitMasterRegionRawHeldPacketJan02 seedIso regionNameIso k
       (actualExplicitMasterRegionOrdinalsAtJan02 j k))
+  let P:=actualOldCurrentReadPacketUnion432 P2
+    (actualExplicitMasterAssignmentRawHeldPacketJan02 k
+      (actualExplicitMasterRegionOrdinalsAtJan02 j k)
+      (actualExplicitMasterOwnedAbsoluteLabelsJan02 j a b d bs k))
   match actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k with
   | some (.inl e)=>actualOldCurrentReadPacketUnion432 P
       (actualExplicitMasterGuardReadPacketJan02 S V T v cut sites r
@@ -5149,7 +5225,9 @@ def actualExplicitMasterNonRegionSeedQueriesJan02(p:GB)(k:Key):Finset RawSeedKey
   let near:=match k.val with
     | .inr (.inr (.inl q))=>actualExplicitMasterOptionalNearSeedsJan02 q
     | _=>∅
-  exact owner∪currentC∪post∪prior∪window∪near
+  let assignmentQueries:=actualExplicitMasterAssignmentOperandSeedsJan02 k
+    (actualExplicitGlobalOwnerTraceJan02 p k).regions (actualExplicitGlobalOwnerTraceJan02 p k).assignment
+  exact owner∪currentC∪post∪prior∪window∪near∪assignmentQueries
 
 /-- Exact original region-word and regional closed scalar query
 operands. This is a metadata-only re-read of the genuine picked
@@ -5312,6 +5390,47 @@ theorem actualOutsideFreeMasterTraceZExactJan02(p:GB)(σ:Signature):
   ext e
   unfold actualOutsideFreeMasterCurrentExplicitZJan02 actualOutsideFreeMasterTraceJan02
   simp [actualExplicitLocalSourceProjectionJan02,actualOutsideFreeMasterEntryJan02,hAll,exists_comm]
+
+/-- Minimal identity-word mandatory owner footprint, with all
+original mandatory physical source/own-window/negative region
+guard dependencies. This is not an assertion that H500 alone
+suffices. The actual region identity word contributes no bare
+or Wick letters but its true guard is retained. This direct
+formula does not use a GB or selected numerical coefficient. -/
+def actualExplicitMasterIdentityMandatoryFootprintJan02(o:Owner):Finset (NativeSite M.val):=by
+  classical
+  let P:=MasterMandatory o
+  let boundary:Finset RawSeedKey:=
+    if ∃j:Fin q,(globalRegionKey (regionNames j)).val=.inl o then
+      XuGap.ActualCorrectedOwnerBoundaryReplayJan02.actualOwnerBoundaryQueryJan02
+        (XuGap.ActualCorrectedOwnerBoundaryReplayJan02.actualPotentialFullOwnerAdjJan02
+          (actualCorrectedPossibleSeedSitesJan02 Xseed C.gaugeStep.L id) r)
+        (actualIntrinsicRawOwnerJan02 seedIso o)
+    else ∅
+  let P0:=actualOldCurrentReadPacketUnion432 P {held:=actualRegionQueryHeldJan02 boundary}
+  let window:=actualOldCurrentReadPacketUnion432
+    (actualEmittedKeyWindowClosureJan02 T C.cutC cut sites r Tree v.tc v.rsel wMaster P0.raw P0.z)
+    (actualEmittedWindowMaskPacketJan02 T cut wMaster r P0.raw P0.z)
+  let full:=actualOldCurrentReadPacketUnion432 P0 window
+  let fine:=actualOldPhysicalLinkEndpoints432 full.raw∪
+    full.columns.image (fun a=>a.1.1)∪
+    ((actualOldComponentCoordinates432 wMaster full.raw full.z).biUnion wMaster.patch).image
+      (fun a=>a.1.1)
+  let coarse:=(actualOldPhysicalLinkEndpoints432 full.held∪
+    full.siteTags∪actualOldPhysicalLinkEndpoints432 full.bondTags).image toNativeSite
+  exact actualOldGlobalFullOwnerHull432 sites r o∪
+    actualRegionQuerySupportJan02 Xseed C.gaugeStep.L boundary∪
+    actualEmittedWindowMaskSupportJan02 T cut wMaster Xseed r P0.raw P0.z∪
+    fine.image (nativeCenteredParent (m:=M.val) C.gaugeStep.L)∪coarse
+
+/-- True full outside mandatory identity-owner no-hit event in the
+actual current primary sector. This is stronger than H500 disjointness,
+and the event is not an intrinsic label or extra numerical factor.
+An all-Config local event implementation must restrict its inspection
+to the actual finite per-seed footprint-query data. -/
+def actualExplicitMasterIdentityOutsideNoHitJan02
+    (owners:Finset Owner)(X:Finset (NativeSite M.val)):Prop:=
+  ∀o∈Bset,o∉owners→Disjoint (actualExplicitMasterIdentityMandatoryFootprintJan02 o) X
 
 /-- The actual finite slice of the original direct compiler:
 all genuine admitted branches and their canonical selected
@@ -6487,6 +6606,43 @@ theorem actualExplicitMasterLocalCurrentStaticPriceBoundJan02(anchor:Key)(σ:Sig
     simp [actualExplicitMasterLocalCurrentMayerJan02,actualExplicitMasterLocalCurrentStaticPriceJan02,ht]
 
 -- In actual joint output theorem set
+/-- Literal least all-real per-ticket price on the SAME selected
+class and actual original Mayer function. Unlike the compact
+safe formula exp(B)+1, this is the price to be dominated by
+the genuine sharp per-ticket analytic source before the root
+sum. Never take the supremum of a signed aggregate. -/
+def actualExplicitMasterLocalCurrentUniformPriceJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (q:LocalOpt anchor σ ls):ℝ:=
+  actualStaticRealLabelSupJan02 (fun z:(Aσ anchor σ).used→ℝ=>
+    ‖actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χhard χout CL dout q z‖)
+
+theorem actualExplicitMasterLocalCurrentUniformPriceReceiptsJan02
+    (anchor:Key)(σ:Signature)(ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (q:LocalOpt anchor σ ls)
+    (hFinite:∃b:ℝ,∀z:(Aσ anchor σ).used→ℝ,
+      ‖actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χhard χout CL dout q z‖≤b):
+    0≤actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χhard χout CL dout q ∧
+    ∀z,‖actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χhard χout CL dout q z‖≤
+      actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χhard χout CL dout q:=by
+  constructor
+  · exact actualStaticRealLabelSupNonnegJan02 _ 0 hFinite (norm_nonneg _)
+  · exact actualStaticRealLabelSupDominatesJan02 _ hFinite
+
+/-- Analytic sharp price source for any one actual label passes
+directly to the same least uniform price, without exchanging
+suprema and the labelled root sum. -/
+theorem actualExplicitMasterLocalCurrentUniformPriceUpperJan02
+    (anchor:Key)(σ:Signature)(ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (q:LocalOpt anchor σ ls)(sharp:ℝ)
+    (hSharp:∀z:(Aσ anchor σ).used→ℝ,
+      ‖actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χhard χout CL dout q z‖≤sharp):
+    actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χhard χout CL dout q≤sharp:=
+  actualStaticRealLabelSupUpperJan02 _ 0 sharp hSharp
+
 -- vprice:=actualExplicitMasterLocalCurrentStaticPriceJan02 anchor σ ls CLout dOut E;
 -- hCurrent:=fun q z=>actualExplicitMasterLocalCurrentStaticPriceBoundJan02 ... q z ...
 -- Existing hOwnerProfile can be obtained from literal
@@ -9796,9 +9952,11 @@ def actualExplicitMasterTracePriorPacketJan02(k:Key)(tr:Trace):Packet:=
     | .none=>{}
   actualOldCurrentReadPacketUnion432
     (actualOldCurrentReadPacketUnion432
-      (actualOldCurrentReadPacketUnion432 P {z:=globalBaseZSource k})
-      (actualIntrinsicPriorQueryPacketJan02 (I:=Act) C.gaugeStep tr.maskQuery.1 tr.maskQuery.2))
-    (actualExplicitMasterRegionRawHeldPacketJan02 seedIso regionNameIso k tr.regions)
+      (actualOldCurrentReadPacketUnion432
+        (actualOldCurrentReadPacketUnion432 P {z:=globalBaseZSource k})
+        (actualIntrinsicPriorQueryPacketJan02 (I:=Act) C.gaugeStep tr.maskQuery.1 tr.maskQuery.2))
+      (actualExplicitMasterRegionRawHeldPacketJan02 seedIso regionNameIso k tr.regions))
+    (actualExplicitMasterAssignmentRawHeldPacketJan02 k tr.regions tr.assignment)
 
 /-- Reordered packet union is literal fieldwise Finset union.
 The own prior numerical guard is unchanged; orbit dependency
@@ -17917,6 +18075,36 @@ theorem actualExplicitMasterResolvedJointWeightedOutputMassSharpCurrentPriceJan0
   simpa [A,p,B0,erare,actualExplicitMasterLocalOwnerRatioBaseWeightJan02] using h
 
 
+/-- Exact k=0 one-Gaussian price on one physical resolved trace.
+All selected current price labels use the actual least uniform
+Mayer price (dominated by the genuine sharp analytic supplier),
+not an independent root-price callback. The original Sc is the
+literal static role/assignment/factorial product. This is the
+same ENNReal expression in the weighted selected R0 theorem,
+specialized to k=0, with no second normalization. -/
+def actualExplicitMasterCanonicalResolvedRootPriceJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (ρ c Kc ac:ℝ)(hBandη:0<C.η)(hBandK:0<C.K):ℝ:=
+  let A:=Aσ anchor σ
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let x:=actualExplicitMasterLocalRatioXJan02 anchor σ ls
+  let Sc:=(actualExplicitMasterLocalWeightedStaticScoreCapsJan02 anchor σ ls ρ
+    (actualExplicitMasterStaticPriorRolePriceJan02 actualExplicitMasterHistoricalGroupedCapJan02)
+    (actualExplicitMasterStaticNineCapJan02 anchor σ
+      (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor σ hBandη hBandK))
+    (actualExplicitMasterStaticPostGraphCapJan02 anchor σ)
+    (actualExplicitMasterStaticPostScalarCapJan02 anchor σ)).prod
+  let vprice:=actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χHard χOut CLout dOut
+  let B:=(∏owner∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,
+    Real.exp (-β.re*c*v.t^2*(nativeOwnerCount OG.sites OG.r owner:ℝ)/2))*
+      actualExplicitMasterLocalBasePriceJan02 anchor σ ls vprice
+  let price:=ENNReal.ofReal B*
+    (ENNReal.ofReal ((∏g,x g)^4*Real.exp ((8+16*Kc*(2:ℝ))*(∑g,x g))))^(1/4:ℝ)*
+    (ENNReal.ofReal (Real.exp ((2*ac*Kc*(3:ℝ)-ac*(δRare*standardScale/2)^2)*
+      ((actualExplicitMasterRareLinkSetJan02 σ p).card:ℝ))))^(1/4:ℝ)*
+    (ENNReal.ofReal (Sc^2*Real.exp (3/4)))^(1/2:ℝ)
+  (ENNReal.ofReal ((‖β‖/β.re)^((Fintype.card A.used:ℝ)/2))*price).toReal
+
 /-- Every retained first-basis/mark record is exactly one
 original numbered role in the same component. Role ordinal
 is preserved even when its two first sets are empty. -/
@@ -23867,6 +24055,28 @@ def actualOutsideFreeMasterSliceWeightedRootedMassJan02
       ∑B:Finset (SignedSlot NS),ρ^B.card*
         ‖actualOutsideFreeMasterSliceCoefficientJan02 l odd B‖ else 0
 
+/-- Canonical actual selected trace price for the realized
+intrinsic image only. The independent all-Config producer
+must give the corresponding direct local price on the full
+potential roster, not obtain it by selecting a global completion. -/
+def actualOutsideFreeMasterSliceCanonicalPriceJan02
+    (l:actualOutsideFreeMasterStageSliceJan02)(ρ c Kc ac:ℝ)
+    (hBandη:0<C.η)(hBandK:0<C.K):ℝ:=
+  actualExplicitMasterCanonicalResolvedRootPriceJan02
+    (actualOutsideFreeMasterSliceAnchorJan02 l)
+    (actualOutsideFreeMasterSliceSignatureJan02 l)
+    (actualOutsideFreeMasterSliceTraceJan02 l) ρ c Kc ac hBandη hBandK
+
+def actualOutsideFreeMasterSliceCanonicalRootSumJan02
+    (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))
+    (root:NativeSite M.val)(Acover ρ c Kc ac:ℝ)
+    (hBandη:0<C.η)(hBandK:0<C.K):ℝ:=
+  ∑l:actualOutsideFreeMasterStageSliceJan02,
+    if root∈l.val.support then Real.exp (Acover*
+      actualHistoricalCoverNumberJan02
+        (actualHistoricalOutputCoverJan02 H.x0 H.ratio H.level) l.val.support)*
+      actualOutsideFreeMasterSliceCanonicalPriceJan02 l ρ c Kc ac hBandη hBandK else 0
+
 theorem actualOutsideFreeMasterSliceWeightedRootedMassBoundJan02
     (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))
     (root:NativeSite M.val)(Acover ρ:ℝ)(odd:Mark→Bool)
@@ -23884,6 +24094,18 @@ theorem actualOutsideFreeMasterSliceWeightedRootedMassBoundJan02
   split
   · exact mul_le_mul_of_nonneg_left (hp l) (Real.exp_nonneg _)
   · rfl
+
+theorem actualOutsideFreeMasterSliceCanonicalRootBoundJan02
+    (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))
+    (root:NativeSite M.val)(Acover ρ c Kc ac:ℝ)(odd:Mark→Bool)
+    (hBandη:0<C.η)(hBandK:0<C.K)
+    (hLocal:∀l,(∑B:Finset (SignedSlot NS),ρ^B.card*
+      ‖actualOutsideFreeMasterSliceCoefficientJan02 l odd B‖)≤
+      actualOutsideFreeMasterSliceCanonicalPriceJan02 l ρ c Kc ac hBandη hBandK):
+    actualOutsideFreeMasterSliceWeightedRootedMassJan02 H root Acover ρ odd≤
+      actualOutsideFreeMasterSliceCanonicalRootSumJan02 H root Acover ρ c Kc ac hBandη hBandK:=by
+  exact actualOutsideFreeMasterSliceWeightedRootedMassBoundJan02 H root Acover ρ odd
+    (fun l=>actualOutsideFreeMasterSliceCanonicalPriceJan02 l ρ c Kc ac hBandη hBandK) hLocal
 
 /-- Actual finite stage rooted positive mass, over physical
 intrinsic trace labels ONCE. Positive physical cover weight is
