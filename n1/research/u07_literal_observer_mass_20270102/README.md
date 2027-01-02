@@ -38,8 +38,8 @@ the unique representative in {0,...,nL−1} in each coordinate,
 divide it by L and take its remainder; quotient r and remainder
 d are the unique preimage. This is just the actual finite-period
 mixed-radix identification, including wrap. Coordinate order
-does not change the endpoint. The original physical Site is the
-fourfold product of Fin n; the arrow Fin 4 → Fin n representation
+does not change the endpoint. The original physical [Site definition](../mass_gap_u01_finite_input_20261228/ActualFiniteSU2OverlapU01.lean) is the
+fourfold nested product of Fin n; the arrow Fin 4 → Fin n representation
 is its coordinate reindexing. The fine torus coordinates ZMod(nL)
 are the canonical ring-equivalent Fin(nL), not a new gauge lattice.
 
@@ -48,7 +48,9 @@ row mass is 1 and the column mass is L^-4. These conclusions
 are independent of the link field and do not require regular
 roots. The AP seam sign is a scalar ±1 determined by the lifted
 path. Adjoint SU(2) transport is orthogonal on real color and
-unitary on its complexification; multiplying by the seam sign
+unitary on its complexification, as in the literal native
+[adjoint algebra](../mass_gap_u01_admitted_spectral_20261228/ActualU1AdjointAlgebraU01.lean)
+(theorems adjoint_unitaryL and adjoint_unitaryR); multiplying by the seam sign
 still has norm one. Spin is transported trivially except for
 this sign. The path sign is not a probability weight and cannot
 be moved into a positive sum. All paths (including multiple

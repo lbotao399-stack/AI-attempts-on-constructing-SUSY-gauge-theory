@@ -1,0 +1,2 @@
+'U07ChargedPair.pair_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ChargedPair.signed_pair_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -51,3 +51,21 @@ c6a7f14370ac42ec117f216b01a8da260cdf9b6f6272298de7ce0ac59b13d52b.
 The geometric moment and mass degree source arguments in the packet
 are analytical and separately finite-test replayed, not asserted
 as additional Lean theorems.
+
+The literal local charge-two singlet rotation proof is separately
+checked on the same Lean 4.32 environment:
+
+```sh
+lean --trust=0 -j1 -DwarningAsError=true -o /tmp/U07ChargedPair.olean n1/research/u07_literal_observer_mass_20270102/ChargedPair.lean
+```
+
+Both declarations in CHECK-CHARGED-PAIR.log depend on only the three
+standard axioms. The actual object SHA256 is
+ec69598032140a24d66152c662afb57cb3e7d768556de70005cf054aab76b3b7;
+the log SHA256 is
+b1c8c2053e9a75703d91903a60cda5478070e58e4eb8073f5e3b3809ef1ae3cc.
+This proves the exact color-singlet rotation without changing
+the original two-spin-slot ordering in a noncommutative coefficient
+algebra. The historical native generator and relative-frame
+identifications are source-pinned in CHARGED-RUNNING-CROSSWALK.md;
+a new native physical selected hit proof is not claimed.
