@@ -19,8 +19,9 @@ from the original odd raw node. -/
 def smoothChildEdgeJan02 (x : Site n) (i : Axis) (b : Bool) : reach n :=
   ((if b then node x else node x+step i),i)
 
-/-- Exact ordered two-child telescoping split in the native matter basis:
-(A1-B1)A2 and B1(A2-B2). -/
+/-- Exact symmetric two-child telescoping split in the native matter basis:
+(A1-B1)(A2+B2)/2 and (A1+B1)(A2-B2)/2. This is per-child
+covariant under reversing the oriented hard path. -/
 def smoothChildDifferenceJan02 (U V : Pane n) (x : Site n) (i : Axis)
     (b : Bool) : Op Slot :=
   let e₁ := smoothChildEdgeJan02 x i true
@@ -29,7 +30,7 @@ def smoothChildDifferenceJan02 (U V : Pane n) (x : Site n) (i : Axis)
   let A₂ := (matter (U e₂)).val
   let B₁ := (matter (V e₁)).val
   let B₂ := (matter (V e₂)).val
-  if b then (A₁-B₁)*A₂ else B₁*(A₂-B₂)
+  if b then (1/2:ℝ) • ((A₁-B₁)*(A₂+B₂)) else (1/2:ℝ) • ((A₁+B₁)*(A₂-B₂))
 
 /-- Literal native forward hopping defect of one physical raw edge. Negative
 hopping is its adjoint, not a second independent child source. -/

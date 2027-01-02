@@ -26,8 +26,11 @@ def build(N,U,V):
   for i in range(4):
    y=step(x,i,N);e1=child(x,i,1,N);e2=child(x,i,0,N);sig=-1 if x[i]==N-1 else 1
    u1,u2=U[e1],U[e2];v1,v2=V[e1],V[e2]
-   localH(H,x,y,i,sig*(u1@u2-v1@v2))
-   for e,A in [(e1,(u1-v1)@u2),(e2,v1@(u2-v2))]:
+   localH(H,x,y,i,2*sig*(u1@u2-v1@v2))
+   C1=(u1-v1)@(u2+v2); C2=(u1+v1)@(u2-v2)
+   assert np.array_equal(C1.T,(u2.T+v2.T)@(u1.T-v1.T))
+   assert np.array_equal(C2.T,(u2.T-v2.T)@(u1.T+v1.T))
+   for e,A in [(e1,C1),(e2,C2)]:
     if e not in D:D[e]=np.zeros_like(H)
     localH(D[e],x,y,i,sig*A)
  assert np.array_equal(H,sum(D.values(),np.zeros_like(H)))
