@@ -1,3 +1,4 @@
+import ActualEvenDirectCoordinate
 import ActualSameTagLunar
 import YM.CF.Vp929.Pre.Extras
 import YM.CF.Vp929.Pre.Livery
@@ -85,6 +86,7 @@ local notation "F_"=> (Z.toLid.crew β Q).1
 local notation "A0"=> (Z.toLid.choice Q (gross_shape hF (le_refl f)))
 variable {Lz:Troupe (w.step V) (coming D.Z 105 5*radiusB x) (Words (w.step V))→ Aura (Scree.mid m B)→ Orbit (Scree.mid m B)→Cipher (Scree.mid m B)}{Cp:Troupe (w.step V) (coming D.Z 105 5*radiusB x) (Words (w.step V))→ Aura (Scree.mid m B)→ Raid (Scree.Dwell (Scree.mid m B))}
 namespace LunarSame
+open YM.CF.Py.SameTag
 open Prism Vow YM.CF.Py.Rate.Pitching.Focus.Lunar
 variable (Vq:Rill.Arch w.G d) (tag:Bool) (u0:Ket SU.Aux)
 local notation "A₂"=> Scree.Hub η → Cipher η
@@ -144,6 +146,167 @@ abbrev roseLinEven: A₂ →ₗ[ℝ] Cusp ι :=
   Lunar.roseLin (p:=p) (p':=p') (o:=o) Vq +
     roseLin (p:=p) (p':=p') (o:=o) Vq false u0 +
     roseLin (p:=p) (p':=p') (o:=o) Vq true u0
+
+/-- One exact same-tag deterministic coordinate, not just the globally
+compensated action. The two tags are subsequently added once each. -/
+lemma same_turnExact (Fv:LΛ)
+    (hFv:∀ t:Ξm,∀ V':Pane ι,(Fv t V').val=
+      carsSame u0 tag t.2.2.1 t.2.2.2 V'
+        (glaspSame (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+          V o.SheepR D.D Vq C' D.X D.jp tag t)):
+    writ_E (EdvSame (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+      V o.SheepR D.D Vq C' D.X D.jp tag Fv
+       - actualSolarSame (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+          V o.SheepR D.D Vq C' D.X D.jp (fun _=>Fv) tag)
+      = radixLin (p:=p) (p':=p') (o:=o) Vq tag u0 (Lunar.pennies F.1)
+    ∧ writ_K (soot_T (forgeSame (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+        V o.SheepR D.D Vq C' D.X D.jp tag)
+        ref_A (ref_B x) (ref_Q x) (oV ∘ Fv))
+      =roseLin (p:=p) (p':=p') (o:=o) Vq tag u0 (Lunar.pennies F.1):=by
+  let G:= S0 (Lunar.pennies F.1)
+  have hG:Fv=G:=by
+    funext i V'
+    apply Subtype.ext
+    rw [hFv,birthSame]
+  subst Fv
+  let L:=forgeSame (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+      V o.SheepR D.D Vq C' D.X D.jp tag
+  have hz(t:Ξm)(ht:t∉L):G t=0:=by
+    funext V'
+    apply Subtype.ext
+    rw [hFv]
+    exact anchorSame (H:=Up β) V o.SheepR D.D Vq C' D.X D.jp tag u0 t ht V'
+  have hm(e:Ξm→Prop)[DecidablePred e]:
+      (∑ i∈L with e i,G i)=∑ i with e i,G i:=
+    sum_subset (filter_subset_filter _ (subset_univ _))
+      (fun i v q=>hz i (fun t=>q (mem_filter.mpr ⟨t,(mem_filter.mp v).2⟩)))
+  constructor
+  · have h1:EdvSame (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+        V o.SheepR D.D Vq C' D.X D.jp tag G=sunrise (x:=x) G:=by
+      unfold EdvSame sunrise sunY traySame
+      simp_rw [hm]
+    have h2:actualSolarSame (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+        V o.SheepR D.D Vq C' D.X D.jp (fun _=>G) tag=solar (o:=o) G:=by
+      unfold actualSolarSame solar sunY carSame ropeEven rope_i
+      simp_rw [hm]
+    rw [h1,h2]
+    rfl
+  · change writ_K _=writ_K (gyre (x:=x) G)
+    congr 1
+    apply sum_subset (subset_univ _)
+    intro i h hi
+    simp_rw [Function.comp_apply,hz i hi]
+    have h0(X:Aura ι):Vow.flick X (oV (0:Pane ι→Cipher ι))=fun _=>0:=by
+      funext j
+      unfold Vow.flick
+      split <;> rfl
+    unfold stroke chasmR
+    rw [h0,h0]
+    simp
+
+
+/-- The mixed contribution uses exactly the original Lunar.turn_L.
+Only the one Placement is assigned here; both equal-side corrections
+are separate signed differences, not additional placements. -/
+lemma mixed_turnExact (Fm:LΛ)
+    (hm:∀ t:Ξm,∀ V':Pane ι,(Fm t V').val=
+      cars_P t.2.2.1 t.2.2.2 V'
+        (glasp (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+          V o.SheepR D.D Vq C' D.X D.jp t)):
+    writ_E (Placement o Ty Lz+
+      (EdvP (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+        V o.SheepR D.D Vq C' D.X D.jp Fm-
+        actualSolarMixed (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+          V o.SheepR D.D Vq C' D.X D.jp Fm))
+      = writ_E (Placement o Ty Lz)+
+        Lunar.radixLin (p:=p) (p':=p') (o:=o) Vq (Lunar.pennies F.1)
+    ∧ writ_K (soot_T (forge_P (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+        V o.SheepR D.D Vq C' D.X D.jp)
+        ref_A (ref_B x) (ref_Q x) (oV ∘ Fm))
+      =Lunar.roseLin (p:=p) (p':=p') (o:=o) Vq (Lunar.pennies F.1):=by
+  let E:RegBudget ι:=sunY (rope_i (H:=Up β)) (keep_A (H:=Up β))
+       (Eρ (H:=Up β) (Uφ:=Lz) V o.SheepR D.D Vq C' D.X D.jp Ty Fm)
+       +EdvP (H:=Up β) (X:=Xs β) (Y:=Ys β F) V o.SheepR D.D Vq C' D.X D.jp Fm
+  let K:Cusp ι:=soot_T (forge_P (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+      V o.SheepR D.D Vq C' D.X D.jp) ref_A (ref_B x) (ref_Q x) (oV ∘ Fm)
+  have h:E=Placement o Ty Lz+
+      (EdvP (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+        V o.SheepR D.D Vq C' D.X D.jp Fm-
+        actualSolarMixed (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+          V o.SheepR D.D Vq C' D.X D.jp Fm):=by
+    funext i W
+    unfold E Placement actualSolarMixed sunY Eρ ropeEven rope_i
+    simp only [Pi.sub_apply,Pi.add_apply,Finset.sum_apply,Finset.sum_sub_distrib]
+    abel
+  have hL:YM.CF.Py.Lunar (H:=Up β) (Uφ:=Lz) (Y:=Ys β F) (X:=Xs β)
+      V o.SheepR D.D Vq C' D.X D.jp Ty E K:=⟨⟨Fm,hm,rfl,rfl⟩⟩
+  rw [←h]
+  exact Lunar.turn_L Ty Vq E K hL
+
+
+/-- Complete coordinate equality on the same real native chart.
+hR is the actual full_regular_coordinate, with the definitional
+rope_i=ropeEven placement. hK comes from the exact owner fields,
+not their compensated fuelV equality. -/
+lemma turnEvenExact (E:RegBudget ι)(K:Cusp ι)
+    (Fm:LΛ)(Fs:Bool→LΛ)
+    (hm:∀ t:Ξm,∀ W:Pane ι,(Fm t W).val=
+      cars_P t.2.2.1 t.2.2.2 W (glasp (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+        V o.SheepR D.D Vq C' D.X D.jp t))
+    (hs:∀ b t W,(Fs b t W).val=carsSame u0 b t.2.2.1 t.2.2.2 W
+      (glaspSame (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+        V o.SheepR D.D Vq C' D.X D.jp b t))
+    (hR:E=Placement o Ty Lz+
+      (EdvP (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+        V o.SheepR D.D Vq C' D.X D.jp Fm-
+          actualSolarMixed (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+            V o.SheepR D.D Vq C' D.X D.jp Fm)+
+      (EdvSame (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+        V o.SheepR D.D Vq C' D.X D.jp true (Fs true)
+          -actualSolarSame (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+            V o.SheepR D.D Vq C' D.X D.jp Fs true)+
+      (EdvSame (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+        V o.SheepR D.D Vq C' D.X D.jp false (Fs false)
+          -actualSolarSame (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+            V o.SheepR D.D Vq C' D.X D.jp Fs false))
+    (hK:K=soot_T (forge_P (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+           V o.SheepR D.D Vq C' D.X D.jp) ref_A (ref_B x) (ref_Q x) (oV ∘ Fm)
+        +soot_T (forgeSame (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+           V o.SheepR D.D Vq C' D.X D.jp true) ref_A (ref_B x) (ref_Q x) (oV ∘ Fs true)
+        +soot_T (forgeSame (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+           V o.SheepR D.D Vq C' D.X D.jp false) ref_A (ref_B x) (ref_Q x) (oV ∘ Fs false)):
+    writ_E E=writ_E (Placement o Ty Lz)+
+      radixLinEven (p:=p) (p':=p') (o:=o) Vq u0 (Lunar.pennies F.1) ∧
+    writ_K K=roseLinEven (p:=p) (p':=p') (o:=o) Vq u0 (Lunar.pennies F.1):=by
+  obtain ⟨hmr,hmk⟩:=mixed_turnExact Ty Vq Fm hm
+  obtain ⟨hpr,hpk⟩:=same_turnExact (p:=p) (p':=p') (o:=o) Vq true u0 (Fs true) (hs true)
+  obtain ⟨hnr,hnk⟩:=same_turnExact (p:=p) (p':=p') (o:=o) Vq false u0 (Fs false) (hs false)
+  -- same_turnExact only uses the selected tag of the solar map;
+  -- fun _=>Fs b and Fs have identical b evaluation in carSame.
+  constructor
+  · rw [hR,writ_k,writ_k,hmr]
+    change writ_E (Placement o Ty Lz)+_+_+_=_
+    rw [show actualSolarSame (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+        V o.SheepR D.D Vq C' D.X D.jp Fs true =
+      actualSolarSame (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+        V o.SheepR D.D Vq C' D.X D.jp (fun _=>Fs true) true from rfl,
+      show actualSolarSame (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+        V o.SheepR D.D Vq C' D.X D.jp Fs false =
+      actualSolarSame (H:=Up β) (X:=Xs β) (Y:=Ys β F)
+        V o.SheepR D.D Vq C' D.X D.jp (fun _=>Fs false) false from rfl,
+      hpr,hnr]
+    unfold radixLinEven
+    simp only [LinearMap.add_apply]
+    abel
+  · rw [hK]
+    change writY (_+_+_)=_
+    rw [map_add,map_add]
+    change writ_K _+writ_K _+writ_K _=_
+    rw [hmk,hpk,hnk]
+    unfold roseLinEven
+    simp only [LinearMap.add_apply]
+    abel
+
 end LunarSame
 end Focus
 end Pitching

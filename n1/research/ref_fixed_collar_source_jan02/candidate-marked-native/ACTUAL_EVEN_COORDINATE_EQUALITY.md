@@ -75,3 +75,25 @@ on the regular bank, with all root costs and fitting at the same
 chosen history. The additional force factor-two is still the
 honestly priced bound, not erased by these equalities. The new Lean
 files are candidate-only; no score or complete auxiliary real fit.
+
+## Explicit source receiver
+
+ActualEvenDirectCoordinate.yearBank_coordinate now registers the
+literal pointwise fullCar_split through the original sunY finite
+sums before sweeping; full_regular_coordinate uses the exact
+E_b field equations to yield the complete placement plus all three
+solar/sunrise differences. These are actual regular-bank equalities,
+not integrated ones. ActualSameTagExtras.same_turnExact relates
+each true same-tag EdvSame/soot_T to its own original birthSame,
+zero-support extension and radix/rose maps at the same input.
+mixed_turnExact is the existing original Lunar.turn_L on the
+exact mixed-only regular branch, so the single Placement is assigned
+there, never copied into the equal-side corrections. Finally
+turnEvenExact combines the precise three field equalities via
+the original linear writ_E and writY, and returns the coefficientwise
+full analytic noncash coordinate identity on the same actual
+real chart. Its hR is supplied by the actual full_regular_coordinate
+and definition of Placement, hK by the precise strengthened owner
+formulas. No hidden inferential use of coldE/fuelV equality.
+These are source candidates; native compiler closure and joint
+real/complex common fitted source remain open.
