@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAllChannelHeldEnergyBank432": "7bbed1f4a09af3670e0a1fea348b65b9b367af08b18a713c731e81ab34ed9e37",
+    "ActualOldNativeAnnularCoarseGood432": "c89ef13e66742c0f121db107f843aa4b5265b0d6d33a953df666fcb2e4e2858c",
+    "ActualOldNativeH200NearSeedInner432": "5c001b82e394e8bc4b2bd5c2060f67c4ae2f5bf878cb7cc52c92a90ea235271e",
+    "ActualOldNativeSignedOwnerAnchorIncidence432": "6adeaeae36ed5c15412e075c4120e0bd1116a59e9dd1b4db0788020583bb7c13"
+  },
+  "exit": 0,
+  "logSHA256": "d3bde581e5252f0c461656f39fab4411fb6fac75fd3d6581f1550fdbec05ef03",
+  "module": "ActualOldNativeAnnularCoarseGoodSameSites432",
+  "objectSHA256": "321784dfef9113fd26dc24ed6179d2a8ebc97f3ded7a449a4833a0a1a4dcea71",
+  "sourceSHA256": "c0081cc7562b9129ba845fbd01bb9760b752e0b6990eee09457d2447642dea64",
+  "wallSeconds": 28.790263774004416
+}

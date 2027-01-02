@@ -1,0 +1,1 @@
+Exact normalized unequal coordinate-block auxiliary reference factorization, same fixed full nonzero aux denominator. Two std3. No interacting gauge measure factorization; actual physical half reindex separate.

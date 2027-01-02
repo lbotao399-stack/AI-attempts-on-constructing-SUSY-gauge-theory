@@ -1,0 +1,17 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAnnularFineFaceRouteCore432": "1090139a809ac378e7171187f21b7d026cdbc654e90daf150b696e245dc9878c",
+    "ActualOldNativeAnnularThinPathFirstJet432": "ca597d8b51f330abe828cbb7546b9598c7a615543772379f3082b8b1e9d409e2",
+    "ActualOldNativeFrameInsertionChordCore432": "805a1a13c9e85d77d52eea40f7940b608fbd31b6b1de4f81865b5bc6e392e248",
+    "ActualOldNativeSameDirectionInsertionAdd432": "41e0492a215d37519b772c4d64bdca41f9e26dfc6c42992106d0490a8af3a602",
+    "Mathlib.Analysis.Calculus.MeanValue": "95dcb0d3b9771455903187704d4a2fe145277af13382ec260cf0c2c2f47937fd"
+  },
+  "exit": 0,
+  "logSHA256": "7e81fd23d80582f3b2b7a857f14a27432f06647d3714529bc565f0dc80cbaf66",
+  "module": "ActualOldNativeAnnularThinFirstVariationTaylor432",
+  "objectSHA256": "99c0e591fce362949c928a88fcff56c7904a7dc90162265b4b148096e6cf4ca9",
+  "planSHA256": "268e566d8aaad81cfa37747174578806a3189de0090be74449fab9d27c24f2ae",
+  "sourceSHA256": "d7c1e680f2a99c87fd9ebb30e3b32fc61de79e36b5c9c7d688ada4f0590a3f51",
+  "wallSeconds": 10.349037086998578
+}

@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeLiteralT0OwnerWeakRouteBounds432": "db37f311b238b7ec9b60f32d8037258d3e56228ffadcf98eda724999d4edb3a0",
+    "ActualOldNativeOwnerAnnularUnaffectedAnchor432": "f6ae3c8a2cd55695124900e4ec6f90f80cd40cdd8d9e1e1480df01847ba64bf3",
+    "ActualOldNativeOwnerLiteralT0HeldWeakMismatchDefectBudget432": "56948abb949fe4220c24a25b0187db757c37371a4d73bfc369d99f04d6f87215"
+  },
+  "exit": 0,
+  "logSHA256": "90ba6202061ea0dff2ee96ccb4a4e8da312296db315d71967cb6c721ade13e8b",
+  "module": "ActualOldNativeOwnerLiteralT0AnnularMismatchDefect432",
+  "objectSHA256": "41c27f7a63a2c5c8f7edcedd1fc49cc3615f73fe0dc9965a3a0c32df5bb347b7",
+  "sourceSHA256": "ced312b199357981f3dc63f8bc2f4ae4f22b7452fe9d34b199b68521dd68975d",
+  "wallSeconds": 92.27624088499579
+}

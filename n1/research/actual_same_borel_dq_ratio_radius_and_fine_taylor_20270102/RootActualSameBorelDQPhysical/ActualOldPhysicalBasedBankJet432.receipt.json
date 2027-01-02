@@ -1,0 +1,15 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldBasedInputVelocityPhysicalTail432": "0a8cd55ad0929de4bfb92c2422c9c27ccf1c0fec7ccbf99da1a88c3847b99cbd",
+    "ActualOldOrderedFrameRouteCertificate432": "cc6dc607b4d3f228cf64ec2bc418323f190764c072ce335f321c3d1c998110f7",
+    "ActualOldPhysicalPathJetReentry432": "cc02b4b9a750621450559af8c34a2ca57df26a838c21b720354e57f0c6353d77",
+    "Mathlib.Analysis.Calculus.Deriv.Prod": "24e215ee25765c0ac9239c8a6eb0e4430eb976a00b234a6b8519c5bc3fb870c7"
+  },
+  "exit": 0,
+  "logSHA256": "fe0b2f7fa60fcc639fc7d2f80e69c8d55ff0ff3a2ba3a7ab2b6d8d82680ec6f6",
+  "module": "ActualOldPhysicalBasedBankJet432",
+  "objectSHA256": "0295ae11a2ddb5a8fe35deb10607e00d56ff9681d8558b0530fc9b09531fd6c1",
+  "sourceSHA256": "fea1c97a85e4468f10e93f1c2d97ae4edc45e9b22e7a963c2c1b3e5aad041054",
+  "wallSeconds": 13.255107931996463
+}

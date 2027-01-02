@@ -1,0 +1,14 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldDirectReferenceDQCore432": "d7aab6a53e794c77d8ecd8fe34a79815dae1f4b4bf4042936c7d73eaf11f5dd8",
+    "ActualOldMatrixBorelInstances432": "5801a4cce29da8dcc3ec6b7107b0502d309faf59af6344c9b4e27c30d1234517",
+    "ActualOldSelectedBorelDerivative432": "8d37a4cc138dff54960f74fbe049dd38d10ddd2a7c2a40fea2bccb8a3fbb6d0f"
+  },
+  "exit": 0,
+  "logSHA256": "81236fd80a89d691df27df42a1c34f484dcf04a51c61292f9cfac2718359e737",
+  "module": "ActualOldSelectedMatrixDerivativeBorel432",
+  "objectSHA256": "680961b0578204d48bed77bf06576a4cf6e8756b8bd8440485153ee5294faeb3",
+  "sourceSHA256": "b7d3642667bb510090902045f8efca7206c9bd2b62f40b157d17b4ff1d8f0000",
+  "wallSeconds": 8.32663120199868
+}

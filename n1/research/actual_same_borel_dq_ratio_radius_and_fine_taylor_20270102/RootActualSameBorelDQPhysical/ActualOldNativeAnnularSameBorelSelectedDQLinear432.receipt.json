@@ -1,0 +1,15 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAnnularDQPhysicalRotatedColumnLinear432": "c32feff59bf64056c9abe4af514645f0f177fe19352b9f502782905ca9b0c05a",
+    "ActualOldPhysicalBasedChordBound432": "efcc480aade5ee3e7655fdddb6f1567434021641bed34ff2e18aaaafca4fe46e",
+    "ActualOldSameBorelSelectedDQTransformedMeanNonzero432": "edd278ec31be5f0feadd27bff4b9bd0f6ee9f24760d6976a46a1a9f0b6b0ab99",
+    "ActualOldSameBorelWeakLogCap432": "63cc074d52054dec33d76092f54273a984683a3c7a3f6277162af82486afea9b"
+  },
+  "exit": 0,
+  "logSHA256": "3b1bdf7dc3d8e8d90408bd66c2fda3219c7946c06d7a6cc667be8c59f99ce638",
+  "module": "ActualOldNativeAnnularSameBorelSelectedDQLinear432",
+  "objectSHA256": "e0d3df36019b39f5b59e4ce07e9fe88579fd9c183834c6d5737d51829587d361",
+  "sourceSHA256": "cb9e08015226a79d45ca0e3b4db797405075d2b967bbebf371ea78713bdf9e09",
+  "wallSeconds": 12.828880611996283
+}

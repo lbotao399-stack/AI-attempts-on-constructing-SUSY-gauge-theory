@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalBandErrorFlat432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalBandBinomialAbs432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalBandProjectionFlat432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

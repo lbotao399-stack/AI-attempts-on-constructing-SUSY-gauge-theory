@@ -1,0 +1,17 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldFrameExpGroupCore432": "68cf7e80009ef7bd9274c2b5b092603a19ec4172e8ecd0e3a6e4d5f93d1cd941",
+    "Mathlib.Analysis.Normed.Algebra.Exponential": "f5bffdfa260983ebedab327dd13f791905693ff73e85d0f681b60d564e1a7934",
+    "Mathlib.Analysis.Normed.Ring.InfiniteSum": "a12ed5d33f898e0f25f2c716cb0e5a592f0570df734095ae52b54e3976fd1b28",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Series": "9516ce64f37a41aa8d97b3e42ca510c843d960887fee8f616a323cf6628fa752",
+    "Mathlib.Analysis.SpecificLimits.Normed": "9607178e33732c983c285722b59f78f4d165fe7110cb5df6477e90c78197fc16"
+  },
+  "exit": 0,
+  "logSHA256": "615004b176f4d4d1b2cdea1271aeba4cfc5adb18ccc890d4ecb14d2eedd5246e",
+  "module": "Step05ActualRawTopFrameExpMatrixSeries432Rebound",
+  "objectSHA256": "4eeb5359b1ff12c957f0eb1504f603ae683a88d729d7a2f4dee595cbadf6ab04",
+  "planSHA256": "02af6fba90fc938a1cd23ce7f6bdd5fc4d2f9a14822d2140c957abca5ccb0b14",
+  "sourceSHA256": "ab1106c49c8a5a40c7fb6d5b496970ba9560e3b43d4b94b12b1c2b3470e7fd39",
+  "wallSeconds": 16.091253979990142
+}

@@ -1,0 +1,15 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "Mathlib.Analysis.Calculus.Deriv.Slope": "7854e0d0e8c107987f708ba5438254b26da11fd48e6c9218614bbf530a7d4d7b",
+    "Mathlib.Analysis.SpecificLimits.Basic": "55228cbca781de5d79c04b4d59a4eed10d4a273475f96925d7760b05ee111a03",
+    "Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable": "6a6514eb24c2d92f432b3a56f968923cb19f631ff2ca1bc42a715ea60195d937",
+    "Mathlib.MeasureTheory.Group.Arithmetic": "20deb4a52afb232a4a82c743f31ef63d3fc4f9e770141845adc1a879f5f1f892"
+  },
+  "exit": 0,
+  "logSHA256": "cf40b377888012c8c5b5124bf7f614853d8617d4b577f2a34ddd89fc108de8c6",
+  "module": "ActualOldSelectedBorelDerivative432",
+  "objectSHA256": "8d37a4cc138dff54960f74fbe049dd38d10ddd2a7c2a40fea2bccb8a3fbb6d0f",
+  "sourceSHA256": "e47c4209905695c33117ccbf904c2341797631d3cab6391dc7b30ec990ffcfe6",
+  "wallSeconds": 7.478146733003086
+}

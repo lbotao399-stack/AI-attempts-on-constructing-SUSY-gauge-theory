@@ -1,0 +1,9 @@
+ActualPortAuxMixedBlockNormalized432.lean:51:21: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [̵m̵a̵p̵_̵o̵n̵e̵,̵o̵n̵e̵_̵m̵u̵l̵,̵m̵u̵l̵_̵o̵n̵e̵]̵[̲m̲a̲p̲_̲o̲n̲e̲,̲ ̲m̲u̲l̲_̲o̲n̲e̲]̲ at he
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortAuxMixedBlockMarked432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxMixedBlockNormalized432' depends on axioms: [propext, Classical.choice, Quot.sound]

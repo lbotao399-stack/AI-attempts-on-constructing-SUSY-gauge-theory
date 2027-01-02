@@ -1,0 +1,274 @@
+[
+  {
+    "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+    "directImportObjects": {
+      "ActualOldRegisteredOrdinaryInputCoreUnified432": "cef1b12c3dc100030de738296d5857b47b3346300f6db5fcff39b3a66de8fc4f"
+    },
+    "exit": 0,
+    "logSHA256": "097fc57e6bf4ccd2966740dbd71aa0109bae5456682cd50ff653b03fe72dc259",
+    "module": "ActualOldNativeRegisteredHeldPullFixedCore432",
+    "objectSHA256": "6c05dd069f528b69bccca18c001ec648ca094e7712204803eef801ec10a70a33",
+    "planSHA256": "02af6fba90fc938a1cd23ce7f6bdd5fc4d2f9a14822d2140c957abca5ccb0b14",
+    "run": "owner-primary-v3-runs/20270102-035830",
+    "sourceSHA256": "9f52f114af94da1440a21c47d13751eeea3435f6a82fe03c149cdb0f24516fb4",
+    "wallSeconds": 5.400123697007075
+  },
+  {
+    "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+    "directImportObjects": {
+      "ActualOldCompactGivenMinSameRaw432": "814b00e6f51ef90f90fd7eb93436512e89ef809180103a14b108c00cad966a2b",
+      "ActualOldNativeSinePathQuadraticCore432": "534120e946194c25308f0d8bfc857a412b35401651e5e842a701995f21607d76",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds": "682c06ea96436cb83c2bcf778c4eff240f4b920919b9c690cdfe7fe0625be450",
+      "OriginalActualNativeQuaternionChord851": "e35ac726037c6529e245a0fbaa7d65b36d4303a2dc0391e79f6ec62f024ff877",
+      "OriginalActualRepairPathCompatibility851": "d7655a84a035472534dd374a572bfa85e86b4409967c4dd7b12dcead1e43a5de"
+    },
+    "exit": 0,
+    "logSHA256": "bbeedb9cb771bdc03248e39b8c00d18abcc0b03f8665a8ea117dd9eb718d6879",
+    "module": "ActualOldNativeFrameInsertionChordCore432",
+    "objectSHA256": "805a1a13c9e85d77d52eea40f7940b608fbd31b6b1de4f81865b5bc6e392e248",
+    "planSHA256": "02af6fba90fc938a1cd23ce7f6bdd5fc4d2f9a14822d2140c957abca5ccb0b14",
+    "run": "owner-primary-v3-runs/20270102-035830",
+    "sourceSHA256": "25535b02eb00e9136a67425bf1e3250678799b57cdb7ebfece44e7b40c17258b",
+    "wallSeconds": 8.871384525002213
+  },
+  {
+    "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+    "directImportObjects": {
+      "ActualOldFrameExpGroupCore432": "68cf7e80009ef7bd9274c2b5b092603a19ec4172e8ecd0e3a6e4d5f93d1cd941",
+      "Mathlib.Analysis.Normed.Algebra.Exponential": "f5bffdfa260983ebedab327dd13f791905693ff73e85d0f681b60d564e1a7934",
+      "Mathlib.Analysis.Normed.Ring.InfiniteSum": "a12ed5d33f898e0f25f2c716cb0e5a592f0570df734095ae52b54e3976fd1b28",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.Series": "9516ce64f37a41aa8d97b3e42ca510c843d960887fee8f616a323cf6628fa752",
+      "Mathlib.Analysis.SpecificLimits.Normed": "9607178e33732c983c285722b59f78f4d165fe7110cb5df6477e90c78197fc16"
+    },
+    "exit": 0,
+    "logSHA256": "615004b176f4d4d1b2cdea1271aeba4cfc5adb18ccc890d4ecb14d2eedd5246e",
+    "module": "Step05ActualRawTopFrameExpMatrixSeries432Rebound",
+    "objectSHA256": "4eeb5359b1ff12c957f0eb1504f603ae683a88d729d7a2f4dee595cbadf6ab04",
+    "planSHA256": "02af6fba90fc938a1cd23ce7f6bdd5fc4d2f9a14822d2140c957abca5ccb0b14",
+    "run": "owner-primary-v3-runs/20270102-035830",
+    "sourceSHA256": "ab1106c49c8a5a40c7fb6d5b496970ba9560e3b43d4b94b12b1c2b3470e7fd39",
+    "wallSeconds": 16.091253979990142
+  },
+  {
+    "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+    "directImportObjects": {
+      "ActualOldNativePhysicalInputInsertion432": "a12656cb8b003689b615c2dc375d0f96daa88497e4f1150de025abed378f63c4",
+      "Mathlib.Analysis.Normed.Algebra.Exponential": "f5bffdfa260983ebedab327dd13f791905693ff73e85d0f681b60d564e1a7934",
+      "Step05ActualRawTopFrameExpMatrixSeries432Rebound": "4eeb5359b1ff12c957f0eb1504f603ae683a88d729d7a2f4dee595cbadf6ab04"
+    },
+    "exit": 0,
+    "logSHA256": "a706d352bc6074b61c801453758ee1e45597091f50ce57ab947e76a62f5d7919",
+    "module": "ActualOldNativeSameDirectionInsertionAdd432",
+    "objectSHA256": "41e0492a215d37519b772c4d64bdca41f9e26dfc6c42992106d0490a8af3a602",
+    "planSHA256": "02af6fba90fc938a1cd23ce7f6bdd5fc4d2f9a14822d2140c957abca5ccb0b14",
+    "run": "owner-primary-v3-runs/20270102-035830",
+    "sourceSHA256": "adcfffc4fd701484466e4489e451052bf7ebab784cd97742f684fab3d60b9ea2",
+    "wallSeconds": 7.46571226400556
+  },
+  {
+    "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+    "directImportObjects": {
+      "ActualOldNativeLocalReadRestrictionCore432": "7615a9870f4c8f191e2534d4cffa9330c0fda85b73bbae4d645f8fc004330788",
+      "ActualOldNativeSignedAffineCoordinateInverse432": "2a8611142bf573c6ad872db9b693ac05d1ad2fa2edbddbacc7dcfd6722725279"
+    },
+    "exit": 0,
+    "logSHA256": "1f6b35f424cdd0a54283b4a11d8bbe2e2bad423274e98a35eeb7b96051ab3c8f",
+    "module": "ActualOldNativeAnnularSignedReadRestriction432",
+    "objectSHA256": "6282463fba873fc4dfa3cac7d9c45188c5c274f702bbbdb41600fc8d7204928b",
+    "planSHA256": "02af6fba90fc938a1cd23ce7f6bdd5fc4d2f9a14822d2140c957abca5ccb0b14",
+    "run": "owner-primary-v3-runs/20270102-035830",
+    "sourceSHA256": "67e333ec92d0e4a28dd51096420cbbced5e38b4bc87ae77600c556842f253d1a",
+    "wallSeconds": 9.108764558986877
+  },
+  {
+    "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+    "directImportObjects": {
+      "ActualOldNativeDirectFaceReadCoreRebound432": "e4d9f7f24a8f411ca2864e2054f24d2d7d6ccd1917b14fc7555b96ea353b34a0",
+      "OriginalActualNativeFaceSelectorBall851": "4cd11e790f9cc6498b52651cb6bc417693afcf61edb49c7c1c9e7399e087a6f1",
+      "OriginalActualNativeSignedPathStokes948": "d94083242358b4e925d60eb44d98ada0f2fe177054f29b72a0d453caa0514c01",
+      "OriginalActualPhysicalRowsBuild851": "7c551d872b3ada721d93a592e27656432201a6caad95c4428e79cadc0f940abe"
+    },
+    "exit": 0,
+    "logSHA256": "a32f1300e21f50dc6cb01c2f542333d502ee9233d42b48d6b52a8da6421d83b2",
+    "module": "ActualOldNativeAnnularFineFaceRouteCore432",
+    "objectSHA256": "1090139a809ac378e7171187f21b7d026cdbc654e90daf150b696e245dc9878c",
+    "planSHA256": "8a6e2974b4ee1f229a9a9f3c6f39d3554cea88db52a828c4378ead6f4cb59375",
+    "run": "owner-primary-v3-runs/20270102-040000",
+    "sourceSHA256": "be2585051b09dda7cf5f9b193ae9227c08216c63e9c97ff008358202d65c52c3",
+    "wallSeconds": 7.945059398000012
+  },
+  {
+    "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+    "directImportObjects": {
+      "ActualFrameFlatSignedPathTangent432": "7b9080d54099453007652b7ae9f1628a48db205445e29e112d87091aac7e6ca5",
+      "ActualOldNativeLocalPathJetDeltaRebound432": "2209bc532c082115cc0ffbdc040273ff1a8740203d0d0f264c5ecafccd86b708",
+      "Mathlib.Analysis.CStarAlgebra.Classes": "e7a91e44370eeba50a4bddf41511781d69b9b014a09ac03e39576723c54a811c",
+      "Mathlib.Analysis.Calculus.Deriv.Add": "ae7c4feeeef181e87ce86414b11c701f91f03d634b3caf90828b91be75fef99d"
+    },
+    "exit": 0,
+    "logSHA256": "84fd4797e0cb3c0d0a9dfb859b72889a0dafd6902275b8c9e1de8c6a44680d4d",
+    "module": "ActualOldPhysicalPathJetReentry432",
+    "objectSHA256": "cc02b4b9a750621450559af8c34a2ca57df26a838c21b720354e57f0c6353d77",
+    "planSHA256": "8a6e2974b4ee1f229a9a9f3c6f39d3554cea88db52a828c4378ead6f4cb59375",
+    "run": "owner-primary-v3-runs/20270102-040000",
+    "sourceSHA256": "3f1520f1000e37d66061c16272cdde88c0dcb5b7e2dc93051ead41c1b3eaf0f1",
+    "wallSeconds": 8.01018950600701
+  },
+  {
+    "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+    "directImportObjects": {
+      "ActualOldNativeCurvatureJetDeltaRebound432": "a0c469e431715461c488ae11889d043109ba564fd0ba5ded9a0ae8b8ff1e3484"
+    },
+    "exit": 0,
+    "logSHA256": "4bb7305574a92f818c993d9530aafd86daa812ae8189ff6099efc369fa62b6e4",
+    "module": "ActualOldNativePathJetOneLinearCore432",
+    "objectSHA256": "7f7c45cee5ede26991f5d57b18cd2a094c86dec91167f6a62155bbe41880d70e",
+    "planSHA256": "8a6e2974b4ee1f229a9a9f3c6f39d3554cea88db52a828c4378ead6f4cb59375",
+    "run": "owner-primary-v3-runs/20270102-040000",
+    "sourceSHA256": "ca46e7c16028df2282b60e53737d225e8bc2b8a9e198afefb7b2ef079c870281",
+    "wallSeconds": 5.932674685987877
+  },
+  {
+    "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+    "directImportObjects": {
+      "ActualOldFrameExpGauge432": "779c1c2f54e218e3e04ce58ea4a14d61f94e31f05b417e3a499c3b25494283ed",
+      "ActualOldNativeAffineSignedWeakGauge432": "9f04ed66ec47f43a6a12e5db009b7c9df22f63c932419ce81f6d6c7dee1166e9",
+      "ActualOldNativePhysicalInputInsertion432": "a12656cb8b003689b615c2dc375d0f96daa88497e4f1150de025abed378f63c4",
+      "Mathlib.Topology.Algebra.Module.FiniteDimension": "f97f84756ad5c168b4d39dc43e74752a65cd0a2ec8d9ca22b7571fdbea29cab9"
+    },
+    "exit": 0,
+    "logSHA256": "ce19e83284541542e0540d613a90fe754e22dba1ac5f65150c00a2f3d18efb81",
+    "module": "ActualOldNativeSignedInputInsertionCore432",
+    "objectSHA256": "04e8f32f07764ae5c287a584b17ea9f9bdf5d845746a6453e500fdc521cae19b",
+    "planSHA256": "8a6e2974b4ee1f229a9a9f3c6f39d3554cea88db52a828c4378ead6f4cb59375",
+    "run": "owner-primary-v3-runs/20270102-040000",
+    "sourceSHA256": "d6d9ba785d2844aa1baf10b75f7e37389e476e2d3ee29f785a42d54f6c0947ea",
+    "wallSeconds": 7.265932837995933
+  },
+  {
+    "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+    "directImportObjects": {
+      "ActualOldNativeSignedAffineCoordinateInverse432": "2a8611142bf573c6ad872db9b693ac05d1ad2fa2edbddbacc7dcfd6722725279",
+      "ActualOldNativeSignedInputInsertionCore432": "04e8f32f07764ae5c287a584b17ea9f9bdf5d845746a6453e500fdc521cae19b"
+    },
+    "exit": 0,
+    "logSHA256": "a4083469fe78340f81f49d543d586971685b858e2fd26f1eacdf571bc7abee43",
+    "module": "ActualOldNativeSignedFullDirectionalDQ432",
+    "objectSHA256": "12983cddfb4c66453a386888671223678d07a7d4f79f03d1fdcb5dab876fdefd",
+    "planSHA256": "8a6e2974b4ee1f229a9a9f3c6f39d3554cea88db52a828c4378ead6f4cb59375",
+    "run": "owner-primary-v3-runs/20270102-040000",
+    "sourceSHA256": "e42d0ca5e66a07c27095c89cd0a508620b3c2d6e1c478c4231e1f2d995d6e40f",
+    "wallSeconds": 6.348433242994361
+  },
+  {
+    "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+    "directImportObjects": {
+      "ActualOldNativeSignedInputInsertionCore432": "04e8f32f07764ae5c287a584b17ea9f9bdf5d845746a6453e500fdc521cae19b"
+    },
+    "exit": 0,
+    "logSHA256": "15ca557ad43025b448952bd8d487094e1cef67fd63ec55e2acb86e35a648b239",
+    "module": "ActualOldNativeSignedFrameInputNormCore432",
+    "objectSHA256": "c336abaa61c2f0b41a171de5bb4fb5a68e56164c8c8e066526ae1be336aecb96",
+    "planSHA256": "8a6e2974b4ee1f229a9a9f3c6f39d3554cea88db52a828c4378ead6f4cb59375",
+    "run": "owner-primary-v3-runs/20270102-040000",
+    "sourceSHA256": "67d88524e9fd2ec5bd27b5a44f8bf8418168dc45469c9c677630eabd7521dc02",
+    "wallSeconds": 8.143485044987756
+  },
+  {
+    "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+    "directImportObjects": {
+      "ActualOldNativeAnnularFineFaceRouteCore432": "1090139a809ac378e7171187f21b7d026cdbc654e90daf150b696e245dc9878c",
+      "ActualOldNativeWeakPhysicalGeometry432": "a6a2bbd980846b6d49182fc6d42a67776037a6e21b48f1ec4aa2765683235ab8",
+      "OriginalActualPhysicalFlatSymbolEntry851": "0905a75c21a032d5c8306b6eafb8ecf7a748bd8e73c51dee8530f8b03663ffd2"
+    },
+    "exit": 0,
+    "logSHA256": "9e24c9b9f76e7cc70bd1b5d61d3f5f85df31d35ef9fe2d4d79eacc99ecaab385",
+    "module": "ActualOldNativeAnnularSecondaryReadSet432",
+    "objectSHA256": "f1ab458d89fd13b5f94585e81bbca032c78080e499af1140e243c1d1d374026f",
+    "planSHA256": "927838a166b5d6a4679346b12a5a96b68324a10d1458b2858fbc450d974c76b6",
+    "run": "owner-primary-v3-runs/20270102-040156",
+    "sourceSHA256": "57440f7cebc93e82570267743c8f47037ac7c95d35d379e8d865a7ccbca04686",
+    "wallSeconds": 5.533236554998439
+  },
+  {
+    "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+    "directImportObjects": {
+      "ActualOldNativeAnnularSecondaryReadSet432": "f1ab458d89fd13b5f94585e81bbca032c78080e499af1140e243c1d1d374026f",
+      "OriginalActualPhysicalRowsBuild851": "7c551d872b3ada721d93a592e27656432201a6caad95c4428e79cadc0f940abe"
+    },
+    "exit": 0,
+    "logSHA256": "fa8468c376437a160e3b0cf919476b19513c3003c19fcb8cd912da3f3ebf7a33",
+    "module": "ActualOldNativeAnnularSecondaryCoefficientReadLocal432",
+    "objectSHA256": "caf4026ea2e99c64751d71f84620df97cf21adc5e4cbcceb7d9b2ee9ab9f0f8c",
+    "planSHA256": "927838a166b5d6a4679346b12a5a96b68324a10d1458b2858fbc450d974c76b6",
+    "run": "owner-primary-v3-runs/20270102-040156",
+    "sourceSHA256": "f7638b79af040391ea3c9eb6bb3a708f03b6d06be80ff15c243c3fcc8a7f4788",
+    "wallSeconds": 6.390944219005178
+  },
+  {
+    "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+    "directImportObjects": {
+      "ActualOldNativeAnnularSecondaryReadSet432": "f1ab458d89fd13b5f94585e81bbca032c78080e499af1140e243c1d1d374026f"
+    },
+    "exit": 0,
+    "logSHA256": "227f2bbcfb82dce98feea7e974aa2f12e2da9b90216500df62be4aaf1da763bf",
+    "module": "ActualOldNativeAnnularPrimaryInSecondaryReads432",
+    "objectSHA256": "31df122e4483a778f93b0c8a125887151fb34418e664d26b7da3775a4911f911",
+    "planSHA256": "927838a166b5d6a4679346b12a5a96b68324a10d1458b2858fbc450d974c76b6",
+    "run": "owner-primary-v3-runs/20270102-040156",
+    "sourceSHA256": "925b7f8100b899e759d8de449d27b905b61d7dadd01f33ce3484bc4c392c344b",
+    "wallSeconds": 9.215050436992897
+  },
+  {
+    "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+    "directImportObjects": {
+      "ActualOldNativeAnnularSecondaryReadSet432": "f1ab458d89fd13b5f94585e81bbca032c78080e499af1140e243c1d1d374026f",
+      "OriginalActualPhysicalRowsBuild851": "7c551d872b3ada721d93a592e27656432201a6caad95c4428e79cadc0f940abe"
+    },
+    "exit": 0,
+    "logSHA256": "2400c4eb8670d62b154c67036ed634ce0945edaa224f822174e200179d4ac1ca",
+    "module": "ActualOldNativeAnnularSecondaryReadLocal432",
+    "objectSHA256": "76652df11e55a200494053e8f4e2506bef3be7f0775aba6424f3c102055fa408",
+    "planSHA256": "927838a166b5d6a4679346b12a5a96b68324a10d1458b2858fbc450d974c76b6",
+    "run": "owner-primary-v3-runs/20270102-040156",
+    "sourceSHA256": "5f85c27c806b33654298b7e46babccc9ebad843b23d096e4170e8f86088daca0",
+    "wallSeconds": 7.305586907998077
+  },
+  {
+    "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+    "directImportObjects": {
+      "ActualFramePairChordSquare432": "3011091e553dab7cea17aa548a9f62ff5d4c7acdabf6f44033c74218201ab7c6",
+      "ActualOldNativeCurvatureJetDeltaRebound432": "a0c469e431715461c488ae11889d043109ba564fd0ba5ded9a0ae8b8ff1e3484",
+      "ActualOldNativePathJetOneLinearCore432": "7f7c45cee5ede26991f5d57b18cd2a094c86dec91167f6a62155bbe41880d70e",
+      "ActualOldNativePhysicalInputInsertion432": "a12656cb8b003689b615c2dc375d0f96daa88497e4f1150de025abed378f63c4",
+      "ActualOldNativeRawBasedMinUnique432": "64672fbd58299acc077e42af57b385309a2e74c49e2f351491b15812790cad00",
+      "ActualOldPhysicalPathJetReentry432": "cc02b4b9a750621450559af8c34a2ca57df26a838c21b720354e57f0c6353d77"
+    },
+    "exit": 0,
+    "logSHA256": "c6366c818c0d80312b049fc9e0b307172a411ec6c96459b3cd3d34bd03566cde",
+    "module": "ActualOldNativeAnnularThinPathFirstJet432",
+    "objectSHA256": "ca597d8b51f330abe828cbb7546b9598c7a615543772379f3082b8b1e9d409e2",
+    "planSHA256": "927838a166b5d6a4679346b12a5a96b68324a10d1458b2858fbc450d974c76b6",
+    "run": "owner-primary-v3-runs/20270102-040156",
+    "sourceSHA256": "30fab1e53a9e3f112e34ccfd07f134227229cc4a795f08a3c4ca4accaa6f15ac",
+    "wallSeconds": 11.04741818200273
+  },
+  {
+    "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+    "directImportObjects": {
+      "ActualOldNativeAnnularPrimaryInSecondaryReads432": "31df122e4483a778f93b0c8a125887151fb34418e664d26b7da3775a4911f911",
+      "ActualOldNativeAnnularSecondaryCoefficientReadLocal432": "caf4026ea2e99c64751d71f84620df97cf21adc5e4cbcceb7d9b2ee9ab9f0f8c",
+      "ActualOldNativeAnnularSecondaryReadLocal432": "76652df11e55a200494053e8f4e2506bef3be7f0775aba6424f3c102055fa408",
+      "ActualOldNativeRegisteredHeldPullFixedCore432": "6c05dd069f528b69bccca18c001ec648ca094e7712204803eef801ec10a70a33",
+      "OriginalActualAnnularAffineReserve851": "b837af8628eee8738309f3369d2069881798314b991daf570d2194e565c6672a"
+    },
+    "exit": 0,
+    "logSHA256": "3ccbae416d5b86d765fefc9498f2464ddc67f2d32af3af473739d734b480058f",
+    "module": "ActualOldNativeAnnularRegisteredFineReadLocal432",
+    "objectSHA256": "419d05c86e1c7c65945c0bf87afb4887ea7dfa158740eeae630640c2fc7c9802",
+    "planSHA256": "b0bb64f4cc95d6b42b17a343d6c421a05e4f08c9ec680028911995b891d73cea",
+    "run": "owner-primary-v3-runs/20270102-040341",
+    "sourceSHA256": "3c304a2a253eb4925476a6ce89e3f840adbf467abdcfe425f95c47edef5a8152",
+    "wallSeconds": 14.765595769000356
+  }
+]

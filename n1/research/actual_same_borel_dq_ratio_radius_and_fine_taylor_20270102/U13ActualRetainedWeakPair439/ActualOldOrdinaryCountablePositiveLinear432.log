@@ -1,0 +1,33 @@
+'Step17Source.Occupied.Marked.ActualCountableColorPath.positiveEntryMass_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualCountableColorPath.positiveRowMass_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualCountableColorPath.positiveColumnMass_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualCountableColorPath.positiveEntryMass_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualCountableColorPath.positiveRowMass_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualCountableColorPath.positiveColumnMass_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualCountableColorPath.positiveEntryMass_adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualCountableColorPath.positiveRowMass_adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualCountableColorPath.positiveColumnMass_adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualCountableColorPath.positiveRowMass_powerSeries_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualCountableColorPath.positiveColumnMass_powerSeries_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

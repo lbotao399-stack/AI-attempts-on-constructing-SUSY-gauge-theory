@@ -1,0 +1,35 @@
+ActualOldOrdinaryCountablePositiveShape432.lean:132:64: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryCountablePositiveShape432.lean:168:64: warning: `mul_le_mul_right'` has been deprecated: Use `mul_le_mul_left` instead
+ActualOldOrdinaryCountablePositiveShape432.lean:208:23: warning: This simp argument is unused:
+  Ne.symm hi
+
+Hint: Omit it from the simp argument list.
+  simp [̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵i̵,̵h̵i̵]̵[̲h̲i̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryCountablePositiveShape432.lean:221:32: warning: `mul_le_mul_right'` has been deprecated: Use `mul_le_mul_left` instead
+ActualOldOrdinaryCountablePositiveShape432.lean:233:32: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+'Step17Source.Occupied.Marked.ActualCountableColorPath.pricedEntry_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualCountableColorPath.positiveEntryMass_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualCountableColorPath.positiveRowMass_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualCountableColorPath.positiveColumnMass_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualCountableColorPath.positiveRowMass_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualCountableColorPath.positiveColumnMass_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualCountableColorPath.positiveRowMass_series_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualCountableColorPath.positiveColumnMass_series_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

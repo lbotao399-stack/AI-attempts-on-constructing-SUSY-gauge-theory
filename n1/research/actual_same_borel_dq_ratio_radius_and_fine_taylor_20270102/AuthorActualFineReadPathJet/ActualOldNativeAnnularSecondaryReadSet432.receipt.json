@@ -1,0 +1,15 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAnnularFineFaceRouteCore432": "1090139a809ac378e7171187f21b7d026cdbc654e90daf150b696e245dc9878c",
+    "ActualOldNativeWeakPhysicalGeometry432": "a6a2bbd980846b6d49182fc6d42a67776037a6e21b48f1ec4aa2765683235ab8",
+    "OriginalActualPhysicalFlatSymbolEntry851": "0905a75c21a032d5c8306b6eafb8ecf7a748bd8e73c51dee8530f8b03663ffd2"
+  },
+  "exit": 0,
+  "logSHA256": "9e24c9b9f76e7cc70bd1b5d61d3f5f85df31d35ef9fe2d4d79eacc99ecaab385",
+  "module": "ActualOldNativeAnnularSecondaryReadSet432",
+  "objectSHA256": "f1ab458d89fd13b5f94585e81bbca032c78080e499af1140e243c1d1d374026f",
+  "planSHA256": "927838a166b5d6a4679346b12a5a96b68324a10d1458b2858fbc450d974c76b6",
+  "sourceSHA256": "57440f7cebc93e82570267743c8f47037ac7c95d35d379e8d865a7ccbca04686",
+  "wallSeconds": 5.533236554998439
+}

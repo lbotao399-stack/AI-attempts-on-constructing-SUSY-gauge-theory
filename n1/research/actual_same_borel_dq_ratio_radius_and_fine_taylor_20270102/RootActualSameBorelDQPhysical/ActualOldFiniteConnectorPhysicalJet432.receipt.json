@@ -1,0 +1,14 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldFiniteConnectorBank432": "cd7b9ada109bbef99f489b4c7678acecad49d07c83d1d82c0f2e527f3596b036",
+    "ActualOldPhysicalPathJetReentry432": "cc02b4b9a750621450559af8c34a2ca57df26a838c21b720354e57f0c6353d77",
+    "Mathlib.Analysis.Calculus.Deriv.Prod": "24e215ee25765c0ac9239c8a6eb0e4430eb976a00b234a6b8519c5bc3fb870c7"
+  },
+  "exit": 0,
+  "logSHA256": "c2e12bedeb316dffa9423b5fb42f69330f8e5df084a5d10a2d7a00387964fa04",
+  "module": "ActualOldFiniteConnectorPhysicalJet432",
+  "objectSHA256": "d6e660ccf96c902e298ed477487b9addd05c1a564c8f8e68016a3facf568d21b",
+  "sourceSHA256": "25c2981a071ec3984149392e9aed4a4fdd92cf80a540709bc94d1d2f67f899c3",
+  "wallSeconds": 9.310371878003934
+}

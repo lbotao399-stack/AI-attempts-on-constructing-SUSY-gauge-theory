@@ -1,0 +1,12 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeRawPredictorUniformBorel432": "0c4aa25a030879394a8c28a54f991d76f1398e8cef565dfe7d70be22222d3aa3"
+  },
+  "exit": 0,
+  "logSHA256": "b7b3ae8c64a2693ebdd4a0194fef735e6773097c61098e402d1d55f892df0758",
+  "module": "ActualOldNativeRawUniformSelectedMaskBorel432",
+  "objectSHA256": "d906933a1199fb8929866df3ed2050aa29f4624ff62f2d4ee2aec884ffc86009",
+  "sourceSHA256": "4daec49953dbffbe5f6f9e58b673357c21bbf7327e042f60cbe531d5bafa69fc",
+  "wallSeconds": 11.254009060008684
+}

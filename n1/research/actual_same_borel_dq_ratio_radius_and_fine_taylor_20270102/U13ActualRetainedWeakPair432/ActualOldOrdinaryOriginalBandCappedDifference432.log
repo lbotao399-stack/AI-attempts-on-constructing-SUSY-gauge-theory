@@ -1,0 +1,12 @@
+'Step17Source.Occupied.Marked.actualOldOrdinaryBandCappedDifferenceExact432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryBandHSsqEntry432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryBandCappedDifferencePrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryBandCappedDifferenceFlat432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

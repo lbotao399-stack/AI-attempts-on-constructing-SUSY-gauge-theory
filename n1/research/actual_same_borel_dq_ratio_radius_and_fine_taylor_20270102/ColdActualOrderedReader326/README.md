@@ -1,0 +1,1 @@
+Exact original actual local PRE reflected bilinear after actual selected AP relocation equals literal target reversing mirror of same PRE local on reflected links. Two per-gen -i phases square −1 and cancel exterior anti-reversal exactly. Two std3. No extra ordinary −6 contact.

@@ -1,0 +1,13 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldDQOutputColorGauge432": "61a9081c9ec37d50a815b969193e05aa1c25494aaf89b9b78bc2cb1889eb36c1",
+    "ActualOldDirectReferenceDQCore432": "d7aab6a53e794c77d8ecd8fe34a79815dae1f4b4bf4042936c7d73eaf11f5dd8"
+  },
+  "exit": 0,
+  "logSHA256": "0ebc9855afa850846d11b5d866c7102ce4dd04a2deb9eba4db7dce982111087e",
+  "module": "ActualOldDirectDQColorGauge432",
+  "objectSHA256": "7a336928fa1771de887debb6c8938a4f32a758a9617c529b16ec50137964a051",
+  "sourceSHA256": "ab3ef07ae1390d16ed7a30770d39768922cdeeb96356d21833c47e2688a29ecc",
+  "wallSeconds": 8.333873784999014
+}

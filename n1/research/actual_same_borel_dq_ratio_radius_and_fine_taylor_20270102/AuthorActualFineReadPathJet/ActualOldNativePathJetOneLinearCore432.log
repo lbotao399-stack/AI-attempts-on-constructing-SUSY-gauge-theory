@@ -1,0 +1,23 @@
+/workspace/scratch/8020d1d0ddba/restore-native/author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040000/ActualOldNativePathJetOneLinearCore432.lean:37:30: warning: This simp argument is unused:
+  smul_mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵t̵e̵p̵J̵e̵t̵,̵s̵m̵u̵l̵_̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵s̵m̵u̵l̵_̵a̵d̵d̵,̵s̵m̵u̵l̵_̵n̵e̵g̵]̵[̲s̲t̲e̲p̲J̲e̲t̲,̲ ̲m̲u̲l̲_̲s̲m̲u̲l̲_̲c̲o̲m̲m̲,̲ ̲s̲m̲u̲l̲_̲a̲d̲d̲,̲ ̲s̲m̲u̲l̲_̲n̲e̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/author-presum-lane/mixed-jets-native/owner-primary-v3-runs/20270102-040000/ActualOldNativePathJetOneLinearCore432.lean:37:45: warning: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵t̵e̵p̵J̵e̵t̵,̵s̵m̵u̵l̵_̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵s̵m̵u̵l̵_̵a̵d̵d̵,̵s̵m̵u̵l̵_̵n̵e̵g̵]̵[̲s̲t̲e̲p̲J̲e̲t̲,̲ ̲s̲m̲u̲l̲_̲m̲u̲l̲_̲a̲s̲s̲o̲c̲,̲ ̲s̲m̲u̲l̲_̲a̲d̲d̲,̲ ̲s̲m̲u̲l̲_̲n̲e̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativePathJetZeroInput432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativePathJetOneAdd432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativePathJetOneSmul432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

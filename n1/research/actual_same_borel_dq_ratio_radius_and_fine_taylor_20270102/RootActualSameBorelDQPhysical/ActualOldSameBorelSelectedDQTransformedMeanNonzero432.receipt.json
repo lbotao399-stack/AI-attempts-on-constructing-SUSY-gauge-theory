@@ -1,0 +1,18 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldDirectDQColorGaugeFromPhysical432": "bafb3250cde225ff383c1b7f41a2742dbbd3c907654868167376e5c989d63f52",
+    "ActualOldNativeChosenLogBasedMin432": "a6413eab6163148c4e24e05cb9563c9a0a309cdf4114c244cd4d413ff2f5f11b",
+    "ActualOldNativeRawPhysicalPathEq432": "a4ee5557bb70ec95ef70b0c3a5b233d1e54769b7efc1ebf09c2ad5ca8a3e2fe6",
+    "ActualOldNativeRawSelectedDQBorel432": "973aa787f936aa5172c60bbcc4da1d0a6a65dbcafaf4893fd1325a64984a6b9d",
+    "ActualOldNativeSameBorelSelectedDQReentry432": "86541937c833c80cc201b156e992ae80a0a238017a7694f8debac5cf94dc1c0e",
+    "ActualOldPhysicalBorelFrameBank432": "71b8dc6dd92a85ae818a83455c1c3f48f87ced0afc1231ac6be0e3af121f581d",
+    "ActualOldPhysicalReferenceGermDerivativeRebind432": "2bbd11f2b2057f96fde7a1f8d135617bfdbf340d88b04290f1fafba281d4eae3"
+  },
+  "exit": 0,
+  "logSHA256": "70f55a593fba0c8b0416751622b9e493a8a8d8144baa4c35f8dbd5428b2f83e4",
+  "module": "ActualOldSameBorelSelectedDQTransformedMeanNonzero432",
+  "objectSHA256": "edd278ec31be5f0feadd27bff4b9bd0f6ee9f24760d6976a46a1a9f0b6b0ab99",
+  "sourceSHA256": "0c558b9d9419420b92f9299de6cfbd8997f3df4cb263c1869d761424daacd80c",
+  "wallSeconds": 17.56156585100689
+}

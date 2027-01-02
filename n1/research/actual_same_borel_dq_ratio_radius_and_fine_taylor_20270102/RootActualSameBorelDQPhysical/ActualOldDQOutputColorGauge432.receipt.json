@@ -1,0 +1,13 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldDirectProtectedGermGauge432": "10fb15d1da2b16cb821f45de40e3d7324ebf2e6d5266b3062c088a2cf6a7344b",
+    "XuGap.ActualU1AdjointAlgebraU01": "0928430afae4ce7861f43da9160a289df21ef2fc61b600adf1e8dc87bbb6efdf"
+  },
+  "exit": 0,
+  "logSHA256": "81a3a1c204ad6bc0652b8fcb7a9ecb40f0c9594741d48b6f94839d879f5fe236",
+  "module": "ActualOldDQOutputColorGauge432",
+  "objectSHA256": "61a9081c9ec37d50a815b969193e05aa1c25494aaf89b9b78bc2cb1889eb36c1",
+  "sourceSHA256": "d9dd60b2d80caeaf682b67ae175e7df1fd1875f45fb79789ffe33ecee9b60fb6",
+  "wallSeconds": 9.910611211991636
+}

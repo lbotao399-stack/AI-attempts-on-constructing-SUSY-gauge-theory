@@ -1,0 +1,13 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeCurvatureJetDeltaRebound432": "a0c469e431715461c488ae11889d043109ba564fd0ba5ded9a0ae8b8ff1e3484"
+  },
+  "exit": 0,
+  "logSHA256": "4bb7305574a92f818c993d9530aafd86daa812ae8189ff6099efc369fa62b6e4",
+  "module": "ActualOldNativePathJetOneLinearCore432",
+  "objectSHA256": "7f7c45cee5ede26991f5d57b18cd2a094c86dec91167f6a62155bbe41880d70e",
+  "planSHA256": "8a6e2974b4ee1f229a9a9f3c6f39d3554cea88db52a828c4378ead6f4cb59375",
+  "sourceSHA256": "ca46e7c16028df2282b60e53737d225e8bc2b8a9e198afefb7b2ef079c870281",
+  "wallSeconds": 5.932674685987877
+}

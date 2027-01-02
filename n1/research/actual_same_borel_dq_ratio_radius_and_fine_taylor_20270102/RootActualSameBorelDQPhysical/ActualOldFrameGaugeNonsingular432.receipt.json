@@ -1,0 +1,12 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldFrameVelocityGaugeFromSmooth432": "e5953773b171ee26c729156bfdc91979990a6073de8747bd50984ac7fa3269dc"
+  },
+  "exit": 0,
+  "logSHA256": "52891b2dd26ea8dda3bac2e4b3d5cef4df264e0a8587ab173f7d32d39991d540",
+  "module": "ActualOldFrameGaugeNonsingular432",
+  "objectSHA256": "ccf6ccd903eaf0836ef95e9b58270da32c4549e5eb3d3d560819b539a08cf1f3",
+  "sourceSHA256": "16651712c94de3129fce040e80ee4b9d8428334791af5868e24107dfcb14b56b",
+  "wallSeconds": 6.062995966000017
+}

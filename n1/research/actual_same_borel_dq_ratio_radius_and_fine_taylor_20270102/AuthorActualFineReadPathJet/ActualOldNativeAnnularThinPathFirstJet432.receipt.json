@@ -1,0 +1,18 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualFramePairChordSquare432": "3011091e553dab7cea17aa548a9f62ff5d4c7acdabf6f44033c74218201ab7c6",
+    "ActualOldNativeCurvatureJetDeltaRebound432": "a0c469e431715461c488ae11889d043109ba564fd0ba5ded9a0ae8b8ff1e3484",
+    "ActualOldNativePathJetOneLinearCore432": "7f7c45cee5ede26991f5d57b18cd2a094c86dec91167f6a62155bbe41880d70e",
+    "ActualOldNativePhysicalInputInsertion432": "a12656cb8b003689b615c2dc375d0f96daa88497e4f1150de025abed378f63c4",
+    "ActualOldNativeRawBasedMinUnique432": "64672fbd58299acc077e42af57b385309a2e74c49e2f351491b15812790cad00",
+    "ActualOldPhysicalPathJetReentry432": "cc02b4b9a750621450559af8c34a2ca57df26a838c21b720354e57f0c6353d77"
+  },
+  "exit": 0,
+  "logSHA256": "c6366c818c0d80312b049fc9e0b307172a411ec6c96459b3cd3d34bd03566cde",
+  "module": "ActualOldNativeAnnularThinPathFirstJet432",
+  "objectSHA256": "ca597d8b51f330abe828cbb7546b9598c7a615543772379f3082b8b1e9d409e2",
+  "planSHA256": "927838a166b5d6a4679346b12a5a96b68324a10d1458b2858fbc450d974c76b6",
+  "sourceSHA256": "30fab1e53a9e3f112e34ccfd07f134227229cc4a795f08a3c4ca4accaa6f15ac",
+  "wallSeconds": 11.04741818200273
+}

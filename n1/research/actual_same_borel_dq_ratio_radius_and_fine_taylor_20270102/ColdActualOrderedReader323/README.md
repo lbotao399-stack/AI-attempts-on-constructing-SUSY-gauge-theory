@@ -1,0 +1,1 @@
+Exact two-block whole-word marked Gaussian partial auxiliary Berezin contact map, one fixed nonzero auxiliary reference and fixed scalar determinant line. Actual centered split roster. Three std3. No interacting normalization, no actual fit.

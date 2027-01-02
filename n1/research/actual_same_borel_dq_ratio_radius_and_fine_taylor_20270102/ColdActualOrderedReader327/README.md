@@ -1,0 +1,1 @@
+Actual physical site-local auxiliary negative charge block splits exactly on strict past versus genuine complement; same fixed full nonzero reference, true reindex orientation factor cancels in normalized product. Actual generator embeddings and reflected past lands in complement including half-cell seam. Six std3. No interacting measure/product or fitted W.

@@ -1,0 +1,12 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAllChannelHeldEnergyBank432": "7bbed1f4a09af3670e0a1fea348b65b9b367af08b18a713c731e81ab34ed9e37"
+  },
+  "exit": 0,
+  "logSHA256": "068cf681bc3699bdffa7c9065dc18ce5609794fda881a6613a08af0a3d2a8d9e",
+  "module": "ActualOldNativeCanonicalHeldAffineDefinition432",
+  "objectSHA256": "e2063ef72a901b7227a3657e9d56a571a6eb0a2ead077417e480d6f03b14e96c",
+  "sourceSHA256": "71c075c32f26e7d9db0f1171f696449a28ad535d2f1265bdc3bb0f4c55c5a879",
+  "wallSeconds": 25.03160501999082
+}

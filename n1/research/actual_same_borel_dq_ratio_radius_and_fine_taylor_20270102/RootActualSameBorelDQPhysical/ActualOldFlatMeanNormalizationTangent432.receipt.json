@@ -1,0 +1,15 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualFrameExpFirstTangent432": "5a5427c43cb36826ef25844837ef2970cf3bde69a95f753d4ebb6d811d4ec6db",
+    "ActualOldNormalizedConnectorGauge432": "875abe6d85f3e0204e1363b1d7188811e73c96506663dcaa00609d1e24016947",
+    "Mathlib.Analysis.Calculus.Deriv.Pow": "61c049f3821ade89d514ccf265a96cd871f36ff8c36878ec4829a716b011eb7f",
+    "Mathlib.Analysis.SpecialFunctions.Sqrt": "65f0d6fdb66f98002d9e8e9cb16b2545728018764f1acf20be4fbf72e8abca3b"
+  },
+  "exit": 0,
+  "logSHA256": "bff11d634cca5eb37c54bf98fc0778e52c35d7dca9afd974f3ad19723315340a",
+  "module": "ActualOldFlatMeanNormalizationTangent432",
+  "objectSHA256": "87948858540e385d1e6ed1ca40ed53a7cb443ae5ccbc4e9c2af43685ca75ce84",
+  "sourceSHA256": "0ee5c268fc209d363677b65a11bcb299857be214b02793bc795e5642e899e045",
+  "wallSeconds": 9.565194094990147
+}
