@@ -232,3 +232,25 @@ inter-owner joins, 4,286 collision-free and 714 repeated-signed-key
 words, with true two-letter D postoutputs before Wick opens and
 closed SLog/none scalar only. This is a finite structural check,
 not a completed native replay or a sample of the physical measure.
+
+### Exact registry adapter
+
+The source-only post helper now includes the direct actual read
+registry adapter. At a genuine indexed graph path (i,j,p), use
+
+    rD_withOutputs i j p
+        = rD i j p ++ [.coarseSite i.1, .coarseSite j.1].
+
+Its actualSelectedPostRoleReads_withOutput_eqJan02 theorem states
+the exact original actualOldSelectedPostRoleReads432 using this
+adapter is the old role read list appended with
+actualSelectedPostOutputSiteReadsJan02. None/closed scalar roles
+append nothing. The companion membership supplies the exact true
+graph output token for the selected original role. On master and
+held numerical charts whose path source identity preserves the
+same actual endpoint key, append these identical two tokens to
+each equal original read list. Their equality remains unchanged.
+Apply this adapter at both masterPreReads and the actual global
+branch's rD argument before projected graph; no further coefficient
+or query weight is introduced. The actual native integration is
+for the construction lane (source-only candidate here).

@@ -57,6 +57,42 @@ theorem actualSelectedPostOutputSiteRead_memJan02
       actualSelectedPostOutputSiteReadsJan02 (N:=N) DG SLog k :=
   List.mem_map.mpr ⟨a,ha,rfl⟩
 
+/-- Exact integration adapter for the genuine D read registry.
+The same indexed path retains its original read list, and both
+literal graph output endpoints are appended before graph. When
+used on each compared held/master chart the appended tokens
+are identical because the two physical endpoint labels are fixed. -/
+def actualDReadWithOutputSitesJan02
+    (rD : ∀ i j, DG.shape.Path i j → List Read)
+    (i j : Slot M.val) (p : DG.shape.Path i j) : List Read :=
+  rD i j p ++ [.coarseSite i.1,.coarseSite j.1]
+
+theorem actualSelectedPostRoleReads_withOutput_eqJan02
+    (rD : ∀ i j, DG.shape.Path i j → List Read)
+    (rS : ∀ i j, SLog.shape.Path i j → List Read)
+    (k : ActualOldSelectedPostRole432 DG SLog) :
+    actualOldSelectedPostRoleReads432 DG SLog
+      (actualDReadWithOutputSitesJan02 (N:=N) DG rD) rS k =
+      actualOldSelectedPostRoleReads432 DG SLog rD rS k ++
+        actualSelectedPostOutputSiteReadsJan02 (N:=N) DG SLog k := by
+  rcases k with _ | (p|p)
+  · rfl
+  · rfl
+  · simp [actualOldSelectedPostRoleReads432,actualSelectedPostOutputSiteReadsJan02,
+      actualSelectedPostOutputWordJan02]
+
+theorem actualSelectedPostRoleReads_has_outputJan02
+    (rD : ∀ i j, DG.shape.Path i j → List Read)
+    (rS : ∀ i j, SLog.shape.Path i j → List Read)
+    (k : ActualOldSelectedPostRole432 DG SLog) (a : Out)
+    (ha : a∈actualSelectedPostOutputWordJan02 DG SLog k) :
+    (.coarseSite (actualOldComparisonUnderlyingCoord432 a).1:Read)∈
+      actualOldSelectedPostRoleReads432 DG SLog
+        (actualDReadWithOutputSitesJan02 (N:=N) DG rD) rS k := by
+  rw [actualSelectedPostRoleReads_withOutput_eqJan02]
+  exact List.mem_append_right _
+    (actualSelectedPostOutputSiteRead_memJan02 (N:=N) DG SLog k a ha)
+
 def actualSelectedPostCoefficientJan02 (h : ℝ) (z : Chart) :
     ActualOldSelectedPostRole432 DG SLog → ℂ
   | none => 1
@@ -207,6 +243,8 @@ theorem actualSelectedFullPostWickOutputAllocation_existsUniqueJan02
       component hc A G hG.1 hG.2 c
 
 #print axioms Step17Source.Occupied.Marked.actualSelectedPostOutputSiteRead_memJan02
+#print axioms Step17Source.Occupied.Marked.actualSelectedPostRoleReads_withOutput_eqJan02
+#print axioms Step17Source.Occupied.Marked.actualSelectedPostRoleReads_has_outputJan02
 #print axioms Step17Source.Occupied.Marked.actualSelectedPostRoleValue_wordJan02
 #print axioms Step17Source.Occupied.Marked.actualSelectedPostProduct_wordJan02
 #print axioms Step17Source.Occupied.Marked.actualSelectedPostOutput_component_supportJan02
