@@ -140,3 +140,61 @@ Connecting the named history to these parameters, controlling the
 propagated insertions under successive block transformations, obtaining
 a common limit and controlling the change to the fixed smooth cutoff
 are still required for Step 14. No physical spectral gap is used.
+
+## 5. Bounds on unnormalized insertions
+
+[RawBound.lean](RawBound.lean) uses
+$A=L(e_i)$, $A^2=0$ and $A^*A+AA^*=2$.
+Thus $(A^*A)^2=2A^*A$ and $A\ne 0$. The $C^*$ identity gives
+$\|A\|=\sqrt{2}$. This bound is independent of the rank and volume.
+
+[FieldBound.lean](FieldBound.lean) counts two unit entries of
+$C(1\pm\gamma_5)/2$, three colours and the constant subtraction
+in the target bilinear. The plaquette coefficient in each strength
+component has modulus at most one. Hence
+
+$$
+\begin{aligned}
+\|L(\mathrm{bilinear})\|&\le 2\cdot 3\cdot 2+6=18,\\
+\|L(\mathrm{strength})\|&\le 3\sqrt{2},\\
+\left\|L\!\left(\prod_{j=1}^k\sum_m Z_{l_jm}
+ \mathrm{latticeField}(x_j,U,m)\right)\right\|
+ &\le \prod_{j=1}^k\left(18\sum_m|Z_{l_jm}|\right).
+\end{aligned}
+$$
+
+[UniformMarks.lean](UniformMarks.lean) includes arbitrary joint position
+tests and bounds the integral of the absolute insertion by its uniform
+bound times the integral of the nonnegative gauge density. A small
+fermion vacuum denominator can still amplify this estimate.
+
+## 6. One step with a marked input
+
+[MarkedKet.lean](MarkedKet.lean) takes the adjoint of the coordinate map
+back to the native Fock space after the insertion. The contraction against
+`mateK` is exactly `bareReading`. [Beam.lean](Beam.lean) applies
+`Spire.shuttle` to an arbitrary vector. The exponential of the scale
+generator preserves the reference line. Its eigenvalue there is nonzero
+because the opposite exponential gives an inverse. The normalization in
+the scale change cancels that eigenvalue.
+
+[GaugeBeam.lean](GaugeBeam.lean) averages over a finite nonempty family of
+joint backgrounds, each satisfying `JointB`, and uses the original
+`RG.StepData` transition density. At fixed fine configuration the integral
+over the coarse configuration and auxiliary labels preserves the input
+contraction. [ScalarStep.lean](ScalarStep.lean) proves the scalar Fubini
+identity from integrability of the fine contraction and the kernel bounds.
+The vector-valued Fubini statement separately requires joint integrability.
+
+[OrbitMark.lean](OrbitMark.lean) pushes the orbit measure back to
+the target gauge link measure. For a tame insertion and the size and
+cutoff hypotheses of Section 4, `first_marked_step` identifies the
+double integral of the transferred contraction with the sharp lattice
+integral divided by `massIntegral`. Only `JointB`, the prescribed scale
+and size bounds and the `StepData` kernel conditions are required of
+the transfer. The left side integrates the scalar contraction over the
+fine orbit first.
+
+This is an identity for a single transfer. Instantiating the joint
+backgrounds for a whole history, proving the estimates on the propagated
+vectors and taking the cutoff limit remain open.

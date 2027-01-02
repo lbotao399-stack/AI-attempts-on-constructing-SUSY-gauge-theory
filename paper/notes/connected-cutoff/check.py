@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "NativeDensity"]
+         "MarkedPolynomial", "OrbitMark", "UniformMarks"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -37,7 +37,14 @@ AUDIT = {
        transport_inner transport_filled transport_reference transport_spectral common_vacuum
        return_transport unseam_ref unseam_changeM guard_regular ad_links coordinates_ref
        coordinates_changeM native_vacuum native_reading coordinates_smul mask_guard bare_eq
-       bare_integral bare_finite bare_expectation bare_correlation""",
+       bare_integral bare_finite bare_expectation bare_correlation mark_inner
+       initial_mark_inner initial_mark_integral fixed_line scale_beam fire_beam step_beam
+       transfer_contraction transfer_mass transfer_integral contraction_integrable
+       contracted_integral read_links_preserve orbit_integral first_marked_step raw_car
+       raw_single_norm raw_word_bound fieldStrength_bound raw_bilinear_bound
+       raw_strength_bound raw_field_bound raw_mixed_field_bound raw_column_bound
+       amplitude_le_raw amplitude_column_bound generator_norm field_bound column_bound
+       tested_bound integral_bound""",
     "Paper.ConnectedCutoff": """remove_one telescope bound retuned finite vacuum_ne
        collar_closed collar_nhds restrict_weight restrict_mark compare plateau_exists
        no_flat_positive hard_finite compare_retuned column_tame compare_words
