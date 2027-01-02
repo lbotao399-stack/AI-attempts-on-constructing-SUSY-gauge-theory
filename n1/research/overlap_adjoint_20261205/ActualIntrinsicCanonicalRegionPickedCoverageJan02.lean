@@ -169,5 +169,128 @@ theorem actualIntrinsicCanonicalPickedEveryOwnerJan02
   obtain ⟨p,hp,hpj⟩:=List.mem_map.mp (List.mem_toFinset.mp hm)
   exact ⟨p,hp,hpj.symm ▸ hj⟩
 
+/-- True selected region rank decodes the exact raw physical owner of
+the original label, never its position in the local list. -/
+theorem actualIntrinsicCanonicalRegionRankOwnerJan02(l:Label)(j:Rank)
+    (h:actualIntrinsicCanonicalRegionRankDecodeJan02 S V v cut Qcopy bits
+      fcut b priority owners prior l=some j):
+    rawOwner j=l.owner:=by
+  classical
+  let js:=(actualIntrinsicCanonicalLocalRegionRanksJan02 S V v cut Qcopy bits
+    fcut b priority owners).filter (fun j=>rawOwner j=l.owner)
+  unfold actualIntrinsicCanonicalRegionRankDecodeJan02 at h
+  change (if hc:js.card=1 then some (Classical.choose (Finset.card_pos.mp
+    (by omega:js.card>0))) else none)=some j at h
+  split at h
+  next hc=>
+    have hj:=Option.some.inj h
+    have hm:=Classical.choose_spec (Finset.card_pos.mp (by omega:js.card>0))
+    rw [hj] at hm
+    exact (Finset.mem_filter.mp hm).2
+  next=>contradiction
+
+/-- Original local region label owner roster: it is the full
+list of precisely the selected physical owner ranks, decoded from
+the same successful all-or-nothing original word source, and sorted
+by the actual sample priorities. -/
+theorem actualIntrinsicCanonicalRegionLabelsOwnerRosterJan02
+    (ls:List Label)(rows:List (Rank×Label))
+    (h:actualIntrinsicCanonicalRegionLabelsJan02 S V v cut Qcopy bits
+      fcut b priority owners prior ls=some rows):
+    ((ls.map (fun l=>l.owner)).toFinset)=
+      (actualIntrinsicCanonicalLocalRegionRanksJan02 S V v cut Qcopy bits
+        fcut b priority owners).image rawOwner:=by
+  classical
+  have hc:=(actualIntrinsicCanonicalRegionLabelsCoverageJan02 S V v cut Qcopy bits
+    b priority owners prior ls rows h).2
+  unfold actualIntrinsicCanonicalRegionLabelsJan02 at h
+  let f:Label→Option (Rank×Label):=fun l=>do
+    let j←actualIntrinsicCanonicalRegionRankDecodeJan02 S V v cut Qcopy bits
+      fcut b priority owners prior l
+    pure (j,l)
+  cases hr:ls.mapM f with
+  | none=>simp [f,hr] at h
+  | some rs=>
+    have hm:(rs.map (fun p=>rawOwner p.1))=ls.map (fun l=>l.owner):=
+      mapM_preserves_rank f (fun l=>l.owner) (fun p=>rawOwner p.1)
+        (by intro l v hv
+            unfold f at hv
+            simp only [Option.bind_eq_some_iff] at hv
+            obtain ⟨j,hj,he⟩:=hv
+            cases he
+            exact actualIntrinsicCanonicalRegionRankOwnerJan02 S V v cut Qcopy bits
+              b priority owners prior l j hj) ls rs hr
+    change (do
+      let rs←ls.mapM f
+      let js:=rs.map Prod.fst
+      if js.Nodup ∧ js.toFinset=actualIntrinsicCanonicalLocalRegionRanksJan02 S V v cut Qcopy bits
+        fcut b priority owners then some (rs.mergeSort fun a b=>a.1.val≤b.1.val) else none)=some rows at h
+    rw [hr] at h
+    simp only [Option.bind_some] at h
+    split at h
+    next hCoverage=>
+      have hRows:=Option.some.inj h
+      rw [←hm]
+      have hPerm:((rs.mergeSort fun a b=>a.1.val≤b.1.val).map
+        (fun p=>rawOwner p.1)).Perm (rs.map fun p=>rawOwner p.1):=
+        (List.mergeSort_perm rs _).map _
+      rw [←hRows] at hc
+      ext o
+      constructor
+      · intro ho
+        have hIn: o∈(rs.mergeSort (fun a b=>a.1.val≤b.1.val)).map
+            (fun p=>rawOwner p.1):= hPerm.mem_iff.mpr (List.mem_toFinset.mp ho)
+        obtain ⟨p,hp,rfl⟩:=List.mem_map.mp hIn
+        apply Finset.mem_image.mpr
+        refine ⟨p.1,?_,rfl⟩
+        rw [←hc]
+        exact List.mem_toFinset.mpr (List.mem_map.mpr ⟨p,hp,rfl⟩)
+      · intro ho
+        obtain ⟨j,hj,rfl⟩:=Finset.mem_image.mp ho
+        rw [←hc] at hj
+        obtain ⟨p,hp,hj⟩:=List.mem_map.mp (List.mem_toFinset.mp hj)
+        apply List.mem_toFinset.mpr
+        apply hPerm.mem_iff.mp
+        exact List.mem_map.mpr ⟨p,hp,congrArg rawOwner hj⟩
+    next=>contradiction
+
+
+theorem actualIntrinsicCanonicalRegionLabelsOwnerNodupJan02
+    (ls:List Label)(rows:List (Rank×Label))
+    (h:actualIntrinsicCanonicalRegionLabelsJan02 S V v cut Qcopy bits
+      fcut b priority owners prior ls=some rows)
+    (hInj:Function.Injective rawOwner):
+    (ls.map (fun l=>l.owner)).Nodup:=by
+  classical
+  unfold actualIntrinsicCanonicalRegionLabelsJan02 at h
+  let f:Label→Option (Rank×Label):=fun l=>do
+    let j←actualIntrinsicCanonicalRegionRankDecodeJan02 S V v cut Qcopy bits
+      fcut b priority owners prior l
+    pure (j,l)
+  change (do
+      let rs←ls.mapM f
+      let js:=rs.map Prod.fst
+      if js.Nodup ∧ js.toFinset=actualIntrinsicCanonicalLocalRegionRanksJan02 S V v cut Qcopy bits
+        fcut b priority owners then some (rs.mergeSort fun a b=>a.1.val≤b.1.val) else none)=some rows at h
+  cases hr:ls.mapM f with
+  | none=>simp [hr] at h
+  | some rs=>
+    simp only [hr,Option.bind_some] at h
+    split at h
+    next hc=>
+      have hm:(rs.map (fun p=>rawOwner p.1))=ls.map (fun l=>l.owner):=
+        mapM_preserves_rank f (fun l=>l.owner) (fun p=>rawOwner p.1)
+          (by intro l v hv
+              unfold f at hv
+              simp only [Option.bind_eq_some_iff] at hv
+              obtain ⟨j,hj,he⟩:=hv
+              cases he
+              exact actualIntrinsicCanonicalRegionRankOwnerJan02 S V v cut Qcopy bits
+                b priority owners prior l j hj) ls rs hr
+      rw [←hm,←List.map_map]
+      exact hc.1.map hInj
+    next=>contradiction
+
+
 end
 end Step17Source.Occupied.Marked

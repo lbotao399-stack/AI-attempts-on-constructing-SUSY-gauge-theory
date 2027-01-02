@@ -33,6 +33,7 @@ import ActualIntrinsicNativeSaturatedCoordinateReplayJan02
 import ActualIntrinsicCompatibleFamilySeedReplayJan02
 import ActualIntrinsicFamilyLiteralMultiplicityJan02
 import ActualIntrinsicStaticFamilyCopyPrefixJan02
+import ActualIntrinsicCompatibleFamilyRegionWordsJan02
 import ActualIntrinsicCanonicalRegionPickedCoverageJan02
 import ActualCorrectedDeclaredPadNonemptyJan02
 import ActualIntrinsicEmittedBankReplayJan02
@@ -6271,6 +6272,50 @@ def actualExplicitMasterPotentialReferenceFamilyStageChoiceJan02
       obtain ⟨w,hw⟩:=hLive l hl
       exact hPrefix l s c a g p w hw e)
     (fun l _=>actualExplicitMasterPotentialPhysicalKeysSubsetJan02 l.val)
+
+/-- Exact original per-leaf owner/region labels from the same static
+physical source. The assembled family uses the literal word union;
+the global original FromKeep decoder reapplies full sampled region
+priority, not a synthetic concatenation order. -/
+def actualExplicitMasterPotentialReferenceOwnerKeysJan02(l:LeafRef):Finset (Finset RawSeedKey):=
+  Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicOwnerKeys
+    globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l.val
+
+def actualExplicitMasterPotentialReferenceRegionWordsJan02(l:LeafRef):List CrossRegionWord:=
+  Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicRegionWords
+    globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l.val
+
+def actualExplicitMasterPotentialReferenceFamilyRegionWordsJan02(family:Finset LeafRef):List CrossRegionWord:=
+  actualIntrinsicFamilyRegionWordsJan02 family actualExplicitMasterPotentialReferenceRegionWordsJan02
+
+theorem actualExplicitMasterPotentialReferenceFamilyRegionExactJan02
+    (family:Finset LeafRef)(s:SampleRef)(c:Colours Len)(a:AuxRef→PhysicalSignedTagGroup)
+    (g:FrameRef→SU2)(p:FrameRef→ℝ)
+    (hLive:∀l∈family,∃w,compileRef l s c a g p=some w)
+    (hRegions:∀l s c a g p w,compileRef l s c a g p=some w→
+      ((actualExplicitMasterPotentialReferenceRegionWordsJan02 l).map (fun w=>w.owner)).toFinset=
+        actualExplicitMasterPotentialReferenceOwnerKeysJan02 l∧
+      ((actualExplicitMasterPotentialReferenceRegionWordsJan02 l).map (fun w=>w.owner)).Nodup)
+    (hSep:∀l∈family,∀l'∈family,l≠l'→
+      Disjoint (actualExplicitMasterPotentialReferenceOwnerKeysJan02 l)
+        (actualExplicitMasterPotentialReferenceOwnerKeysJan02 l')):
+    ((actualExplicitMasterPotentialReferenceFamilyRegionWordsJan02 family).map
+      (fun w=>w.owner)).toFinset=family.biUnion actualExplicitMasterPotentialReferenceOwnerKeysJan02∧
+    ((actualExplicitMasterPotentialReferenceFamilyRegionWordsJan02 family).map
+      (fun w=>w.owner)).Nodup:=by
+  have hLocal:∀l∈family,
+      ((actualExplicitMasterPotentialReferenceRegionWordsJan02 l).map (fun w=>w.owner)).toFinset=
+        actualExplicitMasterPotentialReferenceOwnerKeysJan02 l∧
+      ((actualExplicitMasterPotentialReferenceRegionWordsJan02 l).map (fun w=>w.owner)).Nodup:=by
+    intro l hl
+    obtain ⟨w,hw⟩:=hLive l hl
+    exact hRegions l s c a g p w hw
+  exact ⟨actualIntrinsicFamilyRegionOwnerCoverJan02 family actualExplicitMasterPotentialReferenceOwnerKeysJan02
+      actualExplicitMasterPotentialReferenceRegionWordsJan02 (fun w=>w.owner)
+      (fun l hl=>(hLocal l hl).1),
+    actualIntrinsicFamilyRegionOwnerNodupJan02 family actualExplicitMasterPotentialReferenceOwnerKeysJan02
+      actualExplicitMasterPotentialReferenceRegionWordsJan02 (fun w=>w.owner)
+      (fun l hl=>(hLocal l hl).1) (fun l hl=>(hLocal l hl).2) hSep⟩
 
 /-- Literal complete original reference coefficient, retaining
 the actual same fixed held V; the physical moving-U likelihood

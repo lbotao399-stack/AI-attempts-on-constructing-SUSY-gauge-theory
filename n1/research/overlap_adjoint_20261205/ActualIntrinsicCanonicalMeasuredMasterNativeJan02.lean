@@ -495,6 +495,43 @@ theorem actualIntrinsicCanonicalHeaderCommonPrefixJan02
     rankDecoded staticRows rows hrs actualOwners rawOwn H e i
 
 
+/-- The complete physical owner key projection of a successful native
+header is exactly the stored outer mandatory keys. Its actual key
+decoder is literally identity on the raw owner-set summand. -/
+theorem actualIntrinsicCanonicalHeaderCommonOwnerKeysJan02
+    (rows:ActualRows)(H:Header rows)
+    (h:actualIntrinsicCanonicalHeaderFromStaticRowsJan02 S V v cut Qcopy bits
+      b priority d0 χ prior priorScalar lo hi ω keepG keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep
+      rankStatic staticRows=some ⟨rows,H⟩):
+    actualIntrinsicDecodedOwnerKeysJan02 DG SC rows=
+      ((staticRows.map Prod.fst).filterMap
+        (fun k=>match k with | .inl O=>some O | _=>none)).toFinset:=by
+  classical
+  unfold actualIntrinsicCanonicalHeaderFromStaticRowsJan02 at h
+  simp only [Option.bind_eq_some_iff] at h
+  obtain ⟨rs,hrs,HH,hHH,he⟩:=h
+  cases he
+  ext O
+  have hMem:=actualIntrinsicStaticSortedKeyMembershipJan02 DG SC (nat Base) (nat Rref)
+    (fun j=>nat (RP j)) ownerCode (fun j i k=>iso j i k) (fun _ _=>Equiv.refl _)
+    rankDecoded staticRows rows hrs (.inl O)
+  unfold actualIntrinsicDecodedOwnerKeysJan02
+  simp only [List.mem_toFinset,List.mem_filterMap]
+  constructor
+  · rintro ⟨k,hk,hO⟩
+    rcases k with o|q <;> simp at hO
+    subst o
+    have hs:=hMem.mpr ⟨.inl O,List.mem_toFinset.mpr hk,rfl⟩
+    exact ⟨.inl O,List.mem_toFinset.mp hs,rfl⟩
+  · rintro ⟨k,hk,hO⟩
+    rcases k with o|q <;> simp at hO
+    subst o
+    obtain ⟨u,hu,he⟩:=hMem.mp (List.mem_toFinset.mpr hk)
+    have hu':u=(.inl O:KA):=Option.some.inj (by simpa [actualIntrinsicStaticKeyDecodeJan02] using he.symm)
+    subst u
+    exact ⟨.inl O,List.mem_toFinset.mp hu,rfl⟩
+
+
 variable (labels:List (ActualExplicitAbsoluteSlotLabelJan02
   (actualOldResolvedOpen432 N M W0).bank (actualOldResolvedPair432 N M W0).bank))
 local notation "Assigned" rows H=>ActualIntrinsicHeaderAssignedDataJan02
@@ -525,6 +562,22 @@ theorem actualIntrinsicCanonicalAssignedCommonPrefixJan02
   obtain ⟨⟨rs,HH⟩,hH,AA,hA,he⟩:=h
   cases he
   exact actualIntrinsicCanonicalHeaderCommonPrefixJan02 (rows:=rows) (H:=H) hH e
+
+
+theorem actualIntrinsicCanonicalAssignedCommonOwnerKeysJan02
+    (rows:ActualRows)(H:Header rows)(A0:Assigned rows H)
+    (h:actualIntrinsicCanonicalHeaderAndAssignedJan02 S V v cut Qcopy bits b priority d0 χ prior priorScalar
+      lo hi ω commonKeep keepG keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep
+      rankStatic staticRows labels=some ⟨rows,H,A0⟩):
+    actualIntrinsicDecodedOwnerKeysJan02 DG SC rows=
+      ((staticRows.map Prod.fst).filterMap
+        (fun k=>match k with | .inl O=>some O | _=>none)).toFinset:=by
+  classical
+  unfold actualIntrinsicCanonicalHeaderAndAssignedJan02 at h
+  simp only [Option.bind_eq_some_iff] at h
+  obtain ⟨⟨rs,HH⟩,hH,AA,hA,he⟩:=h
+  cases he
+  exact actualIntrinsicCanonicalHeaderCommonOwnerKeysJan02 (rows:=rows) (H:=H) hH
 
 
 section ReferenceTransport
@@ -1648,6 +1701,45 @@ theorem actualIntrinsicCanonicalPickedForEveryKeyJan02
     prior d0 χ regionLength regionPower regionAd regionBareDegree regionTailDegree
     hPhysicalL o hh.1 hh.2 regionLabels picked hPick
 
+/-- The actual complete chosen local region labels have exactly one
+word for every genuine local mandatory owner, including identity.
+This supplies a structural family assembly input directly from the
+same independent native chosen header, not an independently supplied
+global region ordinal or outside completion. -/
+theorem actualIntrinsicCanonicalPickedRegionLabelsOwnerExactJan02
+    (hPick:actualIntrinsicCanonicalRegionPickedJan02 S V v cut Qcopy bits b priority ownKeys prior d0 χ
+      regionLength regionPower regionAd regionBareDegree regionTailDegree regionLabels=some picked):
+    ((regionLabels.map (fun w=>w.owner)).toFinset=ownKeys)∧
+      (regionLabels.map (fun w=>w.owner)).Nodup:=by
+  classical
+  have hPhysicalL:3≤C.gaugeStep.L:=by
+    rw [gaugePlanReceipt.hStepL];exact gaugePlan.hL
+  have hImg:(actualIntrinsicCanonicalLocalRegionRanksJan02 S V v cut Qcopy bits
+      fcut b priority ownKeys).image rawOwnerAt=ownKeys:=by
+    ext O
+    constructor
+    · intro hO
+      obtain ⟨j,hj,rfl⟩:=Finset.mem_image.mp hO
+      exact (Finset.mem_filter.mp hj).2
+    · intro hO
+      rw [←H.ownerKeysExact] at hO
+      obtain ⟨o,ho,rfl⟩:=Finset.mem_image.mp hO
+      obtain ⟨j,hj⟩:=actualIntrinsicCanonicalEveryOwnerRegionJan02 S V v cut Qcopy bits
+        fcut b priority hPhysicalL o (Finset.mem_filter.mp ho).1
+      exact Finset.mem_image.mpr ⟨j,Finset.mem_filter.mpr
+        ⟨Finset.mem_univ _,hj.symm ▸ (Finset.mem_filter.mp ho).2⟩,hj⟩
+  have hInj:Function.Injective rawOwnerAt:=by
+    intro i j h
+    exact ownerCode.injective (Subtype.ext h)
+  unfold actualIntrinsicCanonicalRegionPickedJan02 at hPick
+  cases he:actualIntrinsicCanonicalRegionLabelsJan02 S V v cut Qcopy bits fcut b priority ownKeys prior regionLabels with
+  | none=>simp [he] at hPick
+  | some ls=>
+    exact ⟨(actualIntrinsicCanonicalRegionLabelsOwnerRosterJan02 S V v cut Qcopy bits b priority ownKeys prior
+      regionLabels ls he).trans hImg,
+      actualIntrinsicCanonicalRegionLabelsOwnerNodupJan02 S V v cut Qcopy bits b priority ownKeys prior
+        regionLabels ls he hInj⟩
+
 /-- True full owner identity footprint survives the actual final
 local pregraph. It includes H500 AND the original picked
 region's boundary query support/held endpoints. All are in
@@ -2660,6 +2752,26 @@ theorem actualIntrinsicCanonicalCompleteStaticCommonPrefixJan02
   exact actualIntrinsicCanonicalAssignedCommonPrefixJan02 (rows:=rs) (H:=HD) (A0:=AD) hHeader e
 
 
+/-- Actual successful static compiler supplies one original chosen
+region word per literal physical mandatory owner key. This source
+feeds the full compatible family's region union without a separate
+global chosen ordinal. -/
+theorem actualIntrinsicCanonicalCompleteStaticRegionOwnerExactJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteStaticOption=some w):
+    (regionLabels.map (fun w=>w.owner)).toFinset=
+      ((staticRows.map Prod.fst).filterMap
+        (fun k=>match k with | .inl O=>some O | _=>none)).toFinset∧
+      (regionLabels.map (fun w=>w.owner)).Nodup:=by
+  classical
+  simp only [Option.bind_eq_some_iff] at hw
+  obtain ⟨⟨rs,HD,AD⟩,hHeader,decoded,hDecoded,payload,hPayload,picked,hPicked,
+    regions,hRegions,P,hP,selection,hSel,current,hCur,hTerm⟩:=hw
+  have h:=actualIntrinsicCanonicalPickedRegionLabelsOwnerExactJan02
+    (rows:=rs) (H:=HD) (picked:=picked) hPicked
+  rw [actualIntrinsicCanonicalAssignedCommonOwnerKeysJan02 (rows:=rs) (H:=HD) (A0:=AD) hHeader] at h
+  exact h
+
+
 
 section OneNativeLeafResolution
 -- The static paths are the same immutable original keep
@@ -2934,6 +3046,38 @@ theorem actualIntrinsicCanonicalCompleteReferenceCommonPrefixJan02
     rw [←actualIntrinsicCanonicalReferenceKeyMembershipJan02
       (.inr (.inr (.inr (e,i))))]
     exact hm i
+  · rw [if_neg he] at hw
+    contradiction
+
+
+/-- The same actual fixed-reference successful source supplies its
+literal complete owner-word roster. Exact common physical owner-key
+membership follows from the reference row transport, not an assumed
+equality of local and global regional Fin types. -/
+theorem actualIntrinsicCanonicalCompleteReferenceRegionOwnerExactJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteReferenceOption=some w):
+    (refData.regionLabels.map (fun w=>w.owner)).toFinset=refInput.owners∧
+      (refData.regionLabels.map (fun w=>w.owner)).Nodup:=by
+  classical
+  by_cases he:bits=refBits
+  · rw [if_pos he] at hw
+    have h:=actualIntrinsicCanonicalCompleteStaticRegionOwnerExactJan02 (w:=w) hw
+    refine ⟨h.1.trans ?_,h.2⟩
+    ext O
+    have hk:=actualIntrinsicCanonicalReferenceKeyMembershipJan02 (.inl O)
+    unfold actualIntrinsicNativeLeafInputJan02
+    simp only [Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicOwnerKeys]
+    simp only [List.mem_toFinset,List.mem_filterMap,Finset.mem_toList]
+    constructor
+    · rintro ⟨k,hk0,hO⟩
+      rcases k with o|q <;> simp at hO
+      subst o
+      have hm:=hk.mp (List.mem_toFinset.mpr hk0)
+      exact ⟨.inl O,hm,rfl⟩
+    · rintro ⟨k,hk0,hO⟩
+      rcases k with o|q <;> simp at hO
+      subst o
+      exact ⟨.inl O,List.mem_toFinset.mp (hk.mpr hk0),rfl⟩
   · rw [if_neg he] at hw
     contradiction
 
