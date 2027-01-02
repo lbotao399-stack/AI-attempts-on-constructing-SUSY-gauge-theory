@@ -1,0 +1,457 @@
+{
+  "AllSpinors": [
+    [
+      14,
+      16,
+      [
+        "theorem time_patch (F : Frame) : UniformGradient.axis 0 ∈ F.patch := by\n",
+        "  have h {x y : Z} (h : det x y ≠ 0) : ray y (UniformGradient.axis 0) ≠ 0 := by\n"
+      ]
+    ],
+    [
+      33,
+      35,
+      [
+        "  let b : ContDiffBump (UniformGradient.axis 0) := ⟨r/2,r,by linarith,by linarith⟩\n",
+        "  let c : Chart := ⟨F,UniformGradient.axis 0,b,b.tsupport_eq.subset.trans hs⟩\n"
+      ]
+    ]
+  ],
+  "BoostedTest": [
+    [
+      81,
+      82,
+      [
+        "    (SpatialInsertion.translated τ (A.block u) (fun _ => rfl) _ _ hb hw step) hf (smear R)\n"
+      ]
+    ]
+  ],
+  "ChargePower": [
+    [
+      29,
+      30,
+      [
+        "    {φ : Continuum.Grading s} {p : ℝ} {v : ℂ} {z : Z}\n"
+      ]
+    ]
+  ],
+  "ChiralEnergy": [
+    [
+      27,
+      28,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} (q : Charges g φ)\n"
+      ]
+    ]
+  ],
+  "ChiralKernel": [
+    [
+      29,
+      30,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} (q : Charges g φ)\n"
+      ]
+    ]
+  ],
+  "ChiralMeasure": [
+    [
+      30,
+      31,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} (q : Charges g φ)\n"
+      ]
+    ]
+  ],
+  "ChiralPair": [
+    [
+      28,
+      29,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} (q : Charges g φ)\n"
+      ]
+    ]
+  ],
+  "ChiralProjection": [
+    [
+      28,
+      29,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} (q : Charges g φ)\n"
+      ]
+    ]
+  ],
+  "ChiralSpectral": [
+    [
+      29,
+      30,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} (q : Charges g φ)\n"
+      ]
+    ]
+  ],
+  "ColorRead": [
+    [
+      0,
+      1,
+      [
+        "import MagneticSpinRead\n"
+      ]
+    ]
+  ],
+  "CoordinateTransfer": [
+    [
+      27,
+      28,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} {z : Z} {v : ℂ} {I : Finset UniformGradient.Chart}\n"
+      ]
+    ]
+  ],
+  "D4Bridge.NativeProjection": [
+    [
+      1,
+      2,
+      []
+    ]
+  ],
+  "GradedCut": [
+    [
+      29,
+      30,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} {z : Z} {v : ℂ} {I : Finset UniformGradient.Chart}\n"
+      ]
+    ]
+  ],
+  "JointPairing": [
+    [
+      28,
+      29,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} (q : Charges g φ)\n"
+      ]
+    ]
+  ],
+  "LocalBounds.Common": [
+    [
+      302,
+      303,
+      [
+        "private theorem grading_pair (G : Continuum.Grading s) : CoreAdjoint G.core G.core := by\n"
+      ]
+    ],
+    [
+      307,
+      308,
+      [
+        "theorem Compose.odd_bar (G : Continuum.Grading s) (A : Superalgebra D)\n"
+      ]
+    ],
+    [
+      320,
+      321,
+      [
+        "theorem Compose.parity (G : Continuum.Grading s) (A : Superalgebra D)\n"
+      ]
+    ],
+    [
+      341,
+      342,
+      [
+        "theorem Compose.units (g : Generators m) (A : Superalgebra D) (G : Continuum.Grading s)\n"
+      ]
+    ],
+    [
+      417,
+      418,
+      [
+        "private theorem translated_compact_test (t : Tests S) (f : t.compact) (y : X) :\n"
+      ]
+    ],
+    [
+      434,
+      435,
+      [
+        "  obtain ⟨g,hg,hs⟩ := translated_compact_test t f y\n"
+      ]
+    ]
+  ],
+  "LocalBounds.Domain": [
+    [
+      43,
+      44,
+      [
+        "      ∑ i : Fin N, Z (index i) (Hook.component f i)) :\n"
+      ]
+    ],
+    [
+      47,
+      48,
+      [
+        "    (f := Hook.component f i) (hf _ _ _)\n"
+      ]
+    ]
+  ],
+  "LocalBounds.GradeLine": [
+    [
+      31,
+      32,
+      [
+        "theorem Compose.parity_square (φ : Continuum.Grading s) : φ.parityOp * φ.parityOp = 1 := by\n"
+      ]
+    ]
+  ],
+  "LocalBounds.LocalPolynomial": [
+    [
+      128,
+      129,
+      [
+        "  have hu := Compose.charge_units q\n"
+      ]
+    ]
+  ],
+  "LocalBounds.Mollify": [
+    [
+      30,
+      31,
+      [
+        "private theorem shifted_integrand (V : D3.Vacuum H) (B : Op H) (n : ℕ) (x : Spacetime) :\n"
+      ]
+    ],
+    [
+      39,
+      40,
+      [
+        "    simp only [f,k,D3.integrand,shifted_integrand]\n"
+      ]
+    ],
+    [
+      66,
+      67,
+      [
+        "  have units := Compose.charge_units q\n"
+      ]
+    ],
+    [
+      109,
+      110,
+      [
+        "    rw [shifted_integrand]\n"
+      ]
+    ]
+  ],
+  "LocalBounds.PolynomialNet": [
+    [
+      100,
+      101,
+      [
+        "  D3.lift_measurement (Compose.charge_units q) (domain_of_sector s q.physical q.time.symm _)\n"
+      ]
+    ],
+    [
+      112,
+      113,
+      [
+        "  · have m := (polyNet φ q cyclic locality ward).probe_graph (Compose.charge_units q).parity.symm hr\n"
+      ]
+    ]
+  ],
+  "LocalBounds.Sector": [
+    [
+      82,
+      83,
+      [
+        "  · have m := (net φ q cyclic locality ward).probe_graph (Compose.charge_units q).parity.symm hr\n"
+      ]
+    ]
+  ],
+  "LocalBounds.SpectralLink": [
+    [
+      25,
+      26,
+      [
+        "    {g : Generators m} {e : Continuum.Grading s} {d : ℝ}\n"
+      ]
+    ]
+  ],
+  "LocalBounds.SpinEven": [
+    [
+      31,
+      32,
+      [
+        "    {g : Generators m} {φ : Continuum.Grading s} (q : Charges g φ)\n"
+      ]
+    ]
+  ],
+  "LocalBounds.WeylLaw": [
+    [
+      46,
+      47,
+      [
+        "def Compose.dottedLaw {φ : Continuum.Grading s} (q : Charges g φ) (T : SL2 → H ≃ₗᵢ[ℂ] H) : Prop :=\n"
+      ]
+    ]
+  ],
+  "Longitudinal": [
+    [
+      27,
+      28,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} {z : Z} {v : ℂ} {I : Finset UniformGradient.Chart}\n"
+      ]
+    ]
+  ],
+  "MixedDescent": [
+    [
+      26,
+      27,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} {z : Z} {v : ℂ} {I : Finset UniformGradient.Chart}\n"
+      ]
+    ]
+  ],
+  "MixedMomentum": [
+    [
+      27,
+      28,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} {z : Z} {v : ℂ} {I : Finset UniformGradient.Chart}\n"
+      ]
+    ]
+  ],
+  "NarrowOdd": [
+    [
+      103,
+      104,
+      [
+        "    (SpatialInsertion.translated (m.tr u) (A.block u) (fun _ => rfl) _ _ hb hw step) (smear R)\n"
+      ]
+    ]
+  ],
+  "NullPlateau": [
+    [
+      29,
+      30,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} {z : Z} {v : ℂ} {I : Finset UniformGradient.Chart}\n"
+      ]
+    ]
+  ],
+  "OffsetPower": [
+    [
+      26,
+      27,
+      [
+        "    {φ : Continuum.Grading s} {p : ℝ} {v : ℂ} {z : Z}\n"
+      ]
+    ]
+  ],
+  "RayCommutator": [
+    [
+      28,
+      29,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} {z : Z} {v : ℂ} {I : Finset UniformGradient.Chart}\n"
+      ]
+    ]
+  ],
+  "RayDivision": [
+    [
+      27,
+      28,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} {z : Z} {v : ℂ} {I : Finset UniformGradient.Chart}\n"
+      ]
+    ]
+  ],
+  "ScalarCut": [
+    [
+      27,
+      28,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} {z : Z} {v : ℂ} {I : Finset UniformGradient.Chart}\n"
+      ]
+    ]
+  ],
+  "ScaledBrackets": [
+    [
+      27,
+      28,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} {z : Z} {v : ℂ} {I : Finset UniformGradient.Chart}\n"
+      ]
+    ]
+  ],
+  "SecondCut": [
+    [
+      28,
+      29,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} {z : Z} {v : ℂ} {I : Finset UniformGradient.Chart}\n"
+      ]
+    ]
+  ],
+  "ShellCover": [
+    [
+      27,
+      28,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} {z : Z} {v : ℂ} {I : Finset UniformGradient.Chart}\n"
+      ]
+    ]
+  ],
+  "SmearPowers": [
+    [
+      30,
+      31,
+      [
+        "    {φ : Continuum.Grading s} {p : ℝ} {v : ℂ} {z : Z}\n"
+      ]
+    ]
+  ],
+  "SpatialBoxRead": [
+    [
+      0,
+      1,
+      [
+        "import MagneticPlateau\n"
+      ]
+    ]
+  ],
+  "SymmetricRows": [
+    [
+      32,
+      33,
+      [
+        "    {φ : Continuum.Grading s} {p : ℝ} {v : ℂ} {z : Z}\n"
+      ]
+    ]
+  ],
+  "TestProduct": [
+    [
+      27,
+      28,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} {z : Z} {v : ℂ} {I : Finset UniformGradient.Chart}\n"
+      ]
+    ]
+  ],
+  "TransversePatch": [
+    [
+      27,
+      28,
+      [
+        "variable {g : Generators m} {φ : Continuum.Grading s} {z : Z} {v : ℂ} {I : Finset UniformGradient.Chart}\n"
+      ]
+    ]
+  ],
+  "VacuumSquare": [
+    [
+      49,
+      50,
+      [
+        "def scalarReading {φ : Continuum.Grading s} {q : Charges g φ} (M : PointMultiplet q.physical V τ)\n"
+      ]
+    ]
+  ]
+}

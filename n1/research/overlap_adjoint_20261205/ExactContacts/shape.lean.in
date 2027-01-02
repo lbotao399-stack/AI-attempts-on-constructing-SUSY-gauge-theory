@@ -1,0 +1,27 @@
+import ExactContacts.All
+
+open Lean Elab Command
+
+run_cmd do
+  let env ← getEnv
+  for s in [`ExactContacts.Estimates, `ExactContacts.Prices, `ExactContacts.Requirements] do
+    IO.println s!"fields {s} {getStructureFields env s}"
+
+example : GoT.Stmt.Root := GoT.gapOfTheory
+example : LatticeGap.Xi.FourModes := ExactContacts.Marked.four_modes
+
+#print ExactContacts.Seed.asks
+#print ExactContacts.FromTests
+#print ExactContacts.FromTestsWithMass
+#print ExactContacts.Requirements
+#print ExactContacts.Marked.SpreadMargin
+#print LatticeGap.Xi.FourModes
+#print LatticeGap.Existence
+#print LatticeGap.FinalMassless
+#print LatticeGap.Final
+#print ExactContacts.Marked.MassiveMargin
+#print ExactContacts.Marked.MassiveBound
+#print ExactContacts.Marked.smallMass
+#print ExactContacts.Marked.strength
+#print ExactContacts.Marked.probeLaw
+#print ExactContacts.Marked.SingleMargin

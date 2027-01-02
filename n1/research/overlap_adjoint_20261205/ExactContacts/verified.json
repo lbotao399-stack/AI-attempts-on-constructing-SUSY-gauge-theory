@@ -1,0 +1,32 @@
+{
+  "all_modules": 15077,
+  "audited_names": 332,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "driver": "a58a748d5d8293e667a80b90dc38b5d519888ed263e4f27bfbc05e0677f4ac14",
+  "field_counts": {
+    "Estimates": 17,
+    "Prices": 16,
+    "Requirements": 16
+  },
+  "independent_statements": {
+    "GoT.Defs": "d2638ef024f250ff79caca7730c4ebfb537a1ebbeca669d30977ea5e45cb9465",
+    "GoT.Stmt.Root": "c81ffbce9e56bb094aaafa7ea72a625be9564cdaa58fa501eee2ad3e5ac5c079"
+  },
+  "kernel_output": "5982e257880f12c63fa959ec772ad43b62211847d9322e2a4734b6eb68bafeff",
+  "lean": "4.19.0+6caaee842e94",
+  "local_modules": 647,
+  "local_safe_declarations": 4824,
+  "local_theorem_constants": 3979,
+  "modules": 7133,
+  "replay": "5ec3d5dd018700f807f4aeef39a36f278da3ad6077d9b5b658dabf2192f65dfa",
+  "replayed_constants": 115033,
+  "reports": "3735d2d4bf559f38022bc5be29810dd534ff8a2d3c54ccd99b05e4278da80b2c",
+  "shape": "0271283707ed56bcbd30cc5de21567b0c235dd31c6a1c8f343ec39efe1d60dd3",
+  "shape_output": "22c3df2a7a7b7973442efd0400a0e6a7f5c65a8aef2a2b26621c6edd1e074490",
+  "sources": "4c281e77638d2928768f0f802c8b9333489a8a4c0ca56e4877c9156ed0ca35b4",
+  "unused_compiler_helpers": 1034
+}
