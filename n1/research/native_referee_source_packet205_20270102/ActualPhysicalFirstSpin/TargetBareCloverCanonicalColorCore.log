@@ -1,0 +1,2 @@
+'TargetBareClover.actualPaperPauliNativeColor432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBareClover.actualPaperCanonicalGeneratorNativeRead432' depends on axioms: [propext, Classical.choice, Quot.sound]

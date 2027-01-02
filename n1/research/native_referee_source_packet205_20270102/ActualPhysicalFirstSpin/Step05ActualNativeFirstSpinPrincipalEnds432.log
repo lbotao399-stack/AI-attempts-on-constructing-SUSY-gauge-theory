@@ -1,0 +1,18 @@
+Step05ActualNativeFirstSpinPrincipalEnds432.lean:55:28: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Step05ActualNativeFirstSpinPrincipalEnds432.lean:55:28: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Step05ActualNativeFirstSpinPrincipalEnds432.lean:103:28: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Step05ActualNativeFirstSpinPrincipalEnds432.lean:103:28: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualFirstSpinParticleAliasOrigin432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstSpinHoleAliasOrigin432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

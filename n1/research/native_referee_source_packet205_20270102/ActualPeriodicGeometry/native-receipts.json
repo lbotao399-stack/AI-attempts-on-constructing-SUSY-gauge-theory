@@ -1,0 +1,16 @@
+[
+  {
+    "module": "Step05ActualOriginalRepairShiftEquiv432",
+    "sourceSHA256": "3292c53944dca66f70df3c7f8bdff9a37a394d92a50fd8d97150e16a25232b4d",
+    "logSHA256": "317d3aa843f73e658b8b09ae01b1fd437d846f14b766d0ebc35443e6fe6dcc6e",
+    "objectSHA256": "0557847fb80926c903fe162ac7a9f996e25558044120bcfc2d35dc77101b60e5",
+    "toolchain": "Lean 4.32.0 trust0"
+  },
+  {
+    "module": "Step05ActualOriginalCenterRadius432",
+    "sourceSHA256": "2ac7d677b292e7d9bdcad54304b96b82cf4511d26c00dab18cf98c9c16375735",
+    "logSHA256": "c7da0cea7c95a499ab9ff2f0ad9c7e80d42a31165c74803692947a07319a0a13",
+    "objectSHA256": "6b5dfd69957aafb44ebf01a13be23a9086028db42d1c923dd23ff1e22f875986",
+    "toolchain": "Lean 4.32.0 trust0"
+  }
+]
