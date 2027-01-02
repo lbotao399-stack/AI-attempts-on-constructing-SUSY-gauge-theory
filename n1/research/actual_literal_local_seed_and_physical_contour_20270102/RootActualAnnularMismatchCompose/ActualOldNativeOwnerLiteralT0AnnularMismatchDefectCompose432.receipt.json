@@ -1,0 +1,15 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeLiteralT0OwnerWeakRouteBounds432": "db37f311b238b7ec9b60f32d8037258d3e56228ffadcf98eda724999d4edb3a0",
+    "ActualOldNativeOwnerAnnularUnaffectedAnchor432": "54bd73a44be02b097d5270e67e7d521a586d3dbc40b6ba5c42cdc7850b6f8f9b",
+    "ActualOldNativeOwnerLiteralT0HeldWeakMismatchDefectBudget432": "56948abb949fe4220c24a25b0187db757c37371a4d73bfc369d99f04d6f87215"
+  },
+  "exit": 0,
+  "logSHA256": "b43dd54eb8e9826b083cde41a0ebf4eb032ff13738fd0d6b33ef5a78f9b23dca",
+  "module": "ActualOldNativeOwnerLiteralT0AnnularMismatchDefectCompose432",
+  "objectSHA256": "b4e8bbf79f4dc9547e1ecb230125ca561da4d7fc5e16c32a7f49ac9d56056e00",
+  "priorFinalReceiptSHA256": "0980bdd4f1b243473986484cb140de4a6ca9f2471d71989147c81470d6455d57",
+  "sourceSHA256": "f1f1a2b8f13b528105b9a848c89689c36f9cb645e02bcd2c86122fd024868865",
+  "wallSeconds": 75.54702386399731
+}

@@ -1,0 +1,26 @@
+/workspace/scratch/8020d1d0ddba/restore-native/b7-owner-affine-weighted-rebind/ActualOldNativeOwnerActualWeightedAffineRebind432.lean:39:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeOwnerAffineAnchorSelected432`:
+  [Fintype Seed]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Seed] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/b7-owner-affine-weighted-rebind/ActualOldNativeOwnerActualWeightedAffineRebind432.lean:51:6: warning: Variable name `h` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/b7-owner-affine-weighted-rebind/ActualOldNativeOwnerActualWeightedAffineRebind432.lean:53:16: warning: 'norm_num' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/b7-owner-affine-weighted-rebind/ActualOldNativeOwnerActualWeightedAffineRebind432.lean:53:16: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualOldNativeOwnerAffineAnchorSelected432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeOwnerWeightSum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeOwnerActualWeightedAffineRebind432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

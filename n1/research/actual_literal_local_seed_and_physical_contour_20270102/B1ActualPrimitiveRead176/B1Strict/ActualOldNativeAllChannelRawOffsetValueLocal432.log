@@ -1,0 +1,21 @@
+b1-resume/ActualOldNativeAllChannelRawOffsetValueLocal432.lean:36:12: warning: Variable name `i` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+b1-resume/ActualOldNativeAllChannelRawOffsetValueLocal432.lean:36:14: warning: Variable name `c` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+b1-resume/ActualOldNativeAllChannelRawOffsetValueLocal432.lean:37:12: warning: Variable name `c` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeAllChannelRawOffsetEallValueLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAllChannelRawOffsetValueLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

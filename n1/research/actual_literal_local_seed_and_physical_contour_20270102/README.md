@@ -1,0 +1,7 @@
+# Literal T0 local seed reserve, actual annular rows, physical contour inverse
+
+Exact strict actual literal T0 local raw seed reserve from the same original canonical held row, direct physical weak mismatch/defect budget and raw chosen card. The source concludes c/4 times t² times the actual inner seed count, no separate raw defect/owner/count estimate. Exact actual outer unaffected-to-physical-budget composition and actual true fine/noise residual bound on the same installed nonzero owner. Actual selected-only affine rebind with 384 channels, true compulsory energy exponential given the stated physical local/annular inputs, and actual physical row read restriction. Selected affine remainder and ancillary closure are separate.
+
+Original reconstructed physical mixed-cell Gram complex contour inverse including zero real centered momentum via literal similarity and uniform fixed-width scaled strip, actual alias real floor and complex operator/analytic/Schwarz with original contour. B1 strict original full raw all-H L/f physical value local on true complete read roster, retained original selected support. Step05 strict full numbered basis polynomial and finite Tsum sum-algebra with original tensor support separate. Cold exact old reflected finite Fourier and actual target mirror/spin, parity anti-intertwining and arbitrary exterior shape; no fitted measured-retained comparison.
+
+All sources, native logs/receipts and nested exact manifests. No score change.

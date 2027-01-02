@@ -1,0 +1,8 @@
+ActualPortNativePiTurnMirrorPair432.lean:27:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortTargetPiTurnShapeMark432`:
+  [LinearOrder (Tx N (Fin 3))]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Tx N (Fin 3))] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortNativePiTurnMirrorPairWord432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetPiTurnShapeMark432' depends on axioms: [propext, Classical.choice, Quot.sound]

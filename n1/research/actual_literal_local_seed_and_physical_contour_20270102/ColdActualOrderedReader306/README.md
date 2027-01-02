@@ -1,0 +1,1 @@
+Full arbitrary actual native exterior polynomial proper turn/target mirror identity theta(P O)=P(theta(Parity O)), over all constants, mixed parity and products via exterior induction. Cancellation for R=theta(Parity O) exact. All3 std3. Literal old R identification separate.

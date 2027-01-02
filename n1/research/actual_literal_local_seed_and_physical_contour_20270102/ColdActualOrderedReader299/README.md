@@ -1,0 +1,1 @@
+Exact pi-turn of target reflected/direct ordered generator pair: actual P(theta(w)*O)=(-1)^length theta(P w)*P O, arbitrary O, same actual target marked gauge-map definition. Two std3. No independent phase, normalization or fitted bound.

@@ -1,0 +1,1 @@
+Exact actual proper pi-turn/target mirror anti-intertwining on arbitrary ordered physical Grassmann generator words, factor (-1)^length, repeats allowed. Strict one std3. No independent phase or fitted comparison.

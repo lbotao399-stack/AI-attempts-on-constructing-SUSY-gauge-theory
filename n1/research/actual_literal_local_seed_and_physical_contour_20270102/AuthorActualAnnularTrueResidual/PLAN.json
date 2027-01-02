@@ -1,0 +1,88 @@
+{
+  "records": [
+    {
+      "module": "ActualOldNativeScheduledRegisteredBoundedCarry432",
+      "source": "u13-weak-independent/ActualOldNativeScheduledRegisteredBoundedCarry432.lean",
+      "sha256": "b734568a8877e7c187ca945a7ac076c44eee7ce584c31b951472ad48e106de49",
+      "baselineDirectObjects": {
+        "ActualOldNativeScheduledRegisteredStrongDefect432": "54028cf94d76d656fed9bccc962a9bc8f44523b97ef45b046aea17d7a9c9c244",
+        "ActualOldNativeInputCarryBoundedDefect432": "89d25bcdf9eb1ffc5cbdd6ec9001da6d8fd08c0da3e31402f77082c77b8eef4c"
+      }
+    },
+    {
+      "module": "ActualOldNativeScheduledRegisteredPullBounds432",
+      "source": "u13-weak-independent/ActualOldNativeScheduledRegisteredPullBounds432.lean",
+      "sha256": "801abcfd6bee802c93169517056613e18a6963b132e2b69ad743ef7b7094fc4b",
+      "baselineDirectObjects": {
+        "ActualOldNativeInputSplitMismatch432": "4461f34ef5498e9435884a0f61ab1ee308b7bf7fe98352d002e806bab5eb834a",
+        "ActualOldNativeSelectedCutRowLiteral432": "982aff04b0349615e45b31640aec057c2aad64e0884e1c38d8342d2c859cf024"
+      }
+    },
+    {
+      "module": "ActualOldNativeCompactRawOffset432",
+      "source": "u13-weak-independent/ActualOldNativeCompactRawOffset432.lean",
+      "sha256": "5767758d16e68efedc449d1e42784ac2affcadcceed7c6371ffeb9c99b5954ba",
+      "baselineDirectObjects": {
+        "ActualOldNativeRawSelectedPredictorMeanL1432": "a3400c120e3c0f5e974abbb6e41b4ae45896988ed71e109d4adcc66a866fb393",
+        "ActualOldNativeInputCarryBoundedDefect432": "89d25bcdf9eb1ffc5cbdd6ec9001da6d8fd08c0da3e31402f77082c77b8eef4c"
+      }
+    },
+    {
+      "module": "ActualOldNativeLocalCompactOffsetPrice432",
+      "source": "b1-resume/ActualOldNativeLocalCompactOffsetPrice432.lean",
+      "sha256": "c94211fab1c9c0d34970cc43e86ed96ddc1c08e23e18f20c287fc098a570d30a",
+      "baselineDirectObjects": {}
+    },
+    {
+      "module": "ActualOldNativeAffineEllOutsideOnly432",
+      "source": "b1-resume/ActualOldNativeAffineEllOutsideOnly432.lean",
+      "sha256": "9d1c3881b52886db7711b454af050cd4296805eac88a7a203b142911d91503ff",
+      "baselineDirectObjects": {
+        "ActualOldNativeAllChannelCanonicalSelectedRows432": "3152211de8cfc4dfa703027eded8e86c72c5defa66a6896790c515abb70de790"
+      }
+    },
+    {
+      "module": "ActualOldNativeScheduledRegisteredSmallMismatch432",
+      "source": "u13-weak-independent/ActualOldNativeScheduledRegisteredSmallMismatch432.lean",
+      "sha256": "903ace9993d5a2c1422be8fbba9de5d7768b8b6c24607acaa8560ca81d40d9bd",
+      "baselineDirectObjects": {
+        "ActualOldNativeInputSplitMismatch432": "4461f34ef5498e9435884a0f61ab1ee308b7bf7fe98352d002e806bab5eb834a",
+        "ActualOldNativeRegisteredRoughMismatchContour432": "d58157539b9258cb241ce8bc11e0e50486b7df2ac507caf09e0c8bc12cef1ce0"
+      }
+    },
+    {
+      "module": "ActualOldNativeScheduledLocalRawOffsetCoherent432",
+      "source": "b1-resume/ActualOldNativeScheduledLocalRawOffsetCoherent432.lean",
+      "sha256": "c157240cb22fc73c2411b274243a785719880b3f8c78f3b79989f54b2b571a22",
+      "baselineDirectObjects": {
+        "ActualOldNativeInputSplitMismatch432": "4461f34ef5498e9435884a0f61ab1ee308b7bf7fe98352d002e806bab5eb834a",
+        "ActualOldNativeSelectedCutRowLiteral432": "982aff04b0349615e45b31640aec057c2aad64e0884e1c38d8342d2c859cf024"
+      }
+    },
+    {
+      "module": "ActualOldNativeCanonicalPhysicalRowOutsideCoherent432",
+      "source": "b1-resume/ActualOldNativeCanonicalPhysicalRowOutsideCoherent432.lean",
+      "sha256": "50e81a5528625a1a0e8949d7511ceb7698a8381d8c398d547d8664ccb91f703a",
+      "baselineDirectObjects": {
+        "ActualOldNativeAllChannelCanonicalSelectedRows432": "3152211de8cfc4dfa703027eded8e86c72c5defa66a6896790c515abb70de790",
+        "ActualOldNativeSignedAffineCoordinateInverse432": "2a8611142bf573c6ad872db9b693ac05d1ad2fa2edbddbacc7dcfd6722725279"
+      }
+    },
+    {
+      "module": "ActualOldNativeCanonicalRowSupportRadius432",
+      "source": "b1-resume/ActualOldNativeCanonicalRowSupportRadius432.lean",
+      "sha256": "31835d6e3b07cef9ffd5bcdbb1840d46be742a5adbd486629af46b8c34244c56",
+      "baselineDirectObjects": {
+        "ActualOldNativeAllChannelCanonicalSelectedRows432": "3152211de8cfc4dfa703027eded8e86c72c5defa66a6896790c515abb70de790",
+        "ActualOldNativeAllChannelDQCanonicalRadius432": "8027d811c7685d839a0e3de5b37fd4f61f60f30b4053029076f0ccf686caf7f0",
+        "ActualOldNativeSelectedPhysicalFloorFromGatedIdentityRows432": "bc7e17b2b23104aa665685cd93f1d8de858bec93717eb3f49113f74a33c97b9c",
+        "ActualOldNativeSameBorelSelectedDQReentry432": "86541937c833c80cc201b156e992ae80a0a238017a7694f8debac5cf94dc1c0e",
+        "ActualOldNativePhysicalRowReadSupport432": "0096aa9753eed2f98053bc3816ccfbe68fcce9b0c0f29b31e5503ac8e7b538c2",
+        "ActualOldBareHistoryDefinitionCore432": "0e957fcbff400e4ab21280f4c80c3804373a9c59c8ecffced0b0621f983f3520",
+        "ActualOldRegisteredOrdinaryInputCoreUnified432": "cef1b12c3dc100030de738296d5857b47b3346300f6db5fcff39b3a66de8fc4f"
+      }
+    }
+  ],
+  "unresolved": [],
+  "standard": []
+}

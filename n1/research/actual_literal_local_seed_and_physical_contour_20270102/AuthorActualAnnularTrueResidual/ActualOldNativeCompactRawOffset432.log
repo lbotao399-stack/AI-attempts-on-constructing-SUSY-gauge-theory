@@ -1,0 +1,27 @@
+/workspace/scratch/8020d1d0ddba/restore-native/author-presum-lane/mixed-jets-native/owner-annular-size-priority10-runs/20270102-033600/ActualOldNativeCompactRawOffset432.lean:17:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeCompactFineRowAbs432`:
+  [Fintype B]
+  [Fintype K]
+  [DecidableEq F]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] [Fintype K] [DecidableEq F] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/author-presum-lane/mixed-jets-native/owner-annular-size-priority10-runs/20270102-033600/ActualOldNativeCompactRawOffset432.lean:34:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeCompactNoiseRowAbs432`:
+  [Fintype B]
+  [Fintype K]
+  [DecidableEq F]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] [Fintype K] [DecidableEq F] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativeCompactFineRowAbs432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeCompactNoiseRowAbs432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeCompactRawOffsetAbs432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

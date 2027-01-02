@@ -1,0 +1,1 @@
+Actual proper pi-turn target mirror anti-intertwining extended to finite arbitrary complex weighted sums of ordered physical generator words with coefficient conjugated once and exact (-1)^length. One std3. No independent phase or fit.
