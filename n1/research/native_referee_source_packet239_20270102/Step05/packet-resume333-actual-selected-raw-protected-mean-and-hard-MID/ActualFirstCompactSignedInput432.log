@@ -1,0 +1,13 @@
+ActualFirstCompactSignedInput432.lean:47:18: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [hz,̵i̵f̵_̵f̵a̵l̵s̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualFirstCompactSignedInsertedField432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstCompactSignedInputTangent432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

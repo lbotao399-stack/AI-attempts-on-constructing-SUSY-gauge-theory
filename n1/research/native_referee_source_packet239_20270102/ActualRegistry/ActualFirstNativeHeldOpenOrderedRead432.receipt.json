@@ -1,0 +1,11 @@
+{
+  "module": "ActualFirstNativeHeldOpenOrderedRead432",
+  "sourceSHA256": "5f68c2d04ee54b7dda56c0f946cfec8d8c141ef211da3b43d6c0d55f1be56622",
+  "logSHA256": "db4433f7d04d344eacb8f696ec6ea7afd3ddd22cb94befd1662d04214e8843db",
+  "objectSHA256": "cd89f480658a72ccc15f9d253e3278270687ad204dd138f7de559cb06e48fdd4",
+  "directImportObjects": {
+    "ActualFirstNativeHeldPathReadAlgebra432": "4006e607330ef7a78dfe79ac38adf1cf8db48323a59a638e04c0b38b4f6e3f92"
+  },
+  "exit": 0,
+  "wallSeconds": 11.663951474998612
+}

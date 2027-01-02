@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeShapeWeightedPriceCompare432",
+  "sourceSHA256": "d5554980841fa2b14bc0af13dc985fa78d261e90be2242bca96d0a47d66c30cb",
+  "logSHA256": "ef86ffea79ecdf8d23cf41c1022eca8ad8c60b0b2dba9f00920f3fe58f7ece78",
+  "objectSHA256": "7cabf26155d44f81edf9e18fdaf42d579029a481164bac14e527de59053769b4",
+  "directImportObjects": {
+    "ActualNativeGaugeMassBudget432": "5fd3f93a856471fd5883b11e472d94d08ca40814d54b79253aac755c4f7860eb",
+    "ActualOldNativeFixedCountableShape432": "e5a714a1dd97d122d819da8e6501e1cf1f3e48afb1f025efe14567bf143e5857"
+  },
+  "exit": 0,
+  "wallSeconds": 10.099572154998896
+}
