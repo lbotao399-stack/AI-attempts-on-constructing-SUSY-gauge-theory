@@ -537,6 +537,43 @@ theorem actualIntrinsicCanonicalHeaderCommonOwnerKeysJan02
     exact ⟨.inl O,List.mem_toFinset.mp hu,rfl⟩
 
 
+/-- The complete physical K key projection of a successful native
+header is exactly the stored original selected K keys. Its actual key
+decoder is literally identity on the K summand. -/
+theorem actualIntrinsicCanonicalHeaderCommonKKeysJan02
+    (rows:ActualRows)(H:Header rows)
+    (h:actualIntrinsicCanonicalHeaderFromStaticRowsJan02 S V v cut Qcopy bits
+      b priority d0 χ prior priorScalar lo hi ω keepG keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep
+      rankStatic staticRows=some ⟨rows,H⟩):
+    actualIntrinsicDecodedKsetJan02 DG SC rows=
+      ((staticRows.map Prod.fst).filterMap
+        (fun k=>match k with | .inr (.inl Q)=>some Q | _=>none)).toFinset:=by
+  classical
+  unfold actualIntrinsicCanonicalHeaderFromStaticRowsJan02 at h
+  simp only [Option.bind_eq_some_iff] at h
+  obtain ⟨rs,hrs,HH,hHH,he⟩:=h
+  cases he
+  ext Q
+  have hMem:=actualIntrinsicStaticSortedKeyMembershipJan02 DG SC (nat Base) (nat Rref)
+    (fun j=>nat (RP j)) ownerCode (fun j i k=>iso j i k) (fun _ _=>Equiv.refl _)
+    rankDecoded staticRows rows hrs (.inr (.inl Q))
+  unfold actualIntrinsicDecodedKsetJan02
+  simp only [List.mem_toFinset,List.mem_filterMap]
+  constructor
+  · rintro ⟨k,hk,hQ⟩
+    rcases k with o|⟨q|t⟩ <;> simp at hQ
+    subst q
+    have hs:=hMem.mpr ⟨.inr (.inl Q),List.mem_toFinset.mpr hk,rfl⟩
+    exact ⟨.inr (.inl Q),List.mem_toFinset.mp hs,rfl⟩
+  · rintro ⟨k,hk,hQ⟩
+    rcases k with o|⟨q|t⟩ <;> simp at hQ
+    subst q
+    obtain ⟨u,hu,he⟩:=hMem.mp (List.mem_toFinset.mpr hk)
+    have hu':u=(.inr (.inl Q):KA):=Option.some.inj (by simpa [actualIntrinsicStaticKeyDecodeJan02] using he.symm)
+    subst u
+    exact ⟨.inr (.inl Q),List.mem_toFinset.mp hu,rfl⟩
+
+
 variable (labels:List (ActualExplicitAbsoluteSlotLabelJan02
   (actualOldResolvedOpen432 N M W0).bank (actualOldResolvedPair432 N M W0).bank))
 local notation "Assigned" rows H=>ActualIntrinsicHeaderAssignedDataJan02
@@ -583,6 +620,22 @@ theorem actualIntrinsicCanonicalAssignedCommonOwnerKeysJan02
   obtain ⟨⟨rs,HH⟩,hH,AA,hA,he⟩:=h
   cases he
   exact actualIntrinsicCanonicalHeaderCommonOwnerKeysJan02 (rows:=rows) (H:=H) hH
+
+
+theorem actualIntrinsicCanonicalAssignedCommonKKeysJan02
+    (rows:ActualRows)(H:Header rows)(A0:Assigned rows H)
+    (h:actualIntrinsicCanonicalHeaderAndAssignedJan02 S V v cut Qcopy bits b priority d0 χ prior priorScalar
+      lo hi ω commonKeep keepG keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep
+      rankStatic staticRows labels=some ⟨rows,H,A0⟩):
+    actualIntrinsicDecodedKsetJan02 DG SC rows=
+      ((staticRows.map Prod.fst).filterMap
+        (fun k=>match k with | .inr (.inl Q)=>some Q | _=>none)).toFinset:=by
+  classical
+  unfold actualIntrinsicCanonicalHeaderAndAssignedJan02 at h
+  simp only [Option.bind_eq_some_iff] at h
+  obtain ⟨⟨rs,HH⟩,hH,AA,hA,he⟩:=h
+  cases he
+  exact actualIntrinsicCanonicalHeaderCommonKKeysJan02 (rows:=rows) (H:=H) hH
 
 
 /-- Actual successful original assigned header yields its absolute
@@ -3281,6 +3334,26 @@ theorem actualIntrinsicCanonicalCompleteStaticOwnerFootprintJan02
   rw [←he] at hs
   exact actualIntrinsicCanonicalCompleteLocalOwnerFootprintJan02 (w:=w) hTerm s hs
 
+/-- Successful fixed native row compilation retains the exact
+K key projection and original actual local flag covering law. -/
+theorem actualIntrinsicCanonicalCompleteStaticKReceiptJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteStaticOption=some w):
+    let Ks:=((staticRows.map Prod.fst).filterMap
+        (fun k=>match k with | .inr (.inl Q)=>some Q | _=>none)).toFinset
+    let Os:=((staticRows.map Prod.fst).filterMap
+        (fun k=>match k with | .inl Q=>some Q | _=>none)).toFinset
+    actualExplicitOriginalKCompatibleJan02 KPacking Ks bits.fineYes ∧
+      (∀p∈bits.fineYes,(.inl p:RawSeed)∈Os.biUnion id) ∧
+      ∀q∈Ks,∀x∈KPacking.original q,nativeCenteredParent (m:=M.val) C.gaugeStep.L x∈Xout:=by
+  classical
+  simp only [Option.bind_eq_some_iff] at hw
+  obtain ⟨⟨rs,HD,AD⟩,hHeader,decoded,hDecoded,payload,hPayload,picked,hPicked,
+    regions,hRegions,P,hP,selection,hSel,current,hCur,hTerm⟩:=hw
+  have h:=actualIntrinsicCanonicalCompleteLocalKReceiptJan02 (w:=w) hTerm
+  rw [actualIntrinsicCanonicalAssignedCommonKKeysJan02 (rows:=rs) (H:=HD) (A0:=AD) hHeader,
+      actualIntrinsicCanonicalAssignedCommonOwnerKeysJan02 (rows:=rs) (H:=HD) (A0:=AD) hHeader] at h
+  exact h
+
 theorem actualIntrinsicCanonicalCompleteStaticOwnerBadExactJan02
     (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteStaticOption=some w):
     actualSeedBadPartJan02
@@ -3699,6 +3772,55 @@ theorem actualIntrinsicCanonicalCompleteReferenceOwnerFootprintJan02
         exact ⟨.inl Q,List.mem_toFinset.mp (hk.mpr hk0),rfl⟩
     rw [←hOwners] at hs
     exact actualIntrinsicCanonicalCompleteStaticOwnerFootprintJan02 (w:=w) hw s hs
+  · rw [if_neg he] at hw
+    contradiction
+
+theorem actualIntrinsicCanonicalCompleteReferenceKReceiptJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteReferenceOption=some w):
+    let Ks:=(referenceLeaf.1.val.toList.filterMap (fun k=>match k with
+          | .inr (.inl Q)=>some Q | _=>none)).toFinset
+    actualExplicitOriginalKCompatibleJan02 KPacking Ks refBits.fineYes ∧
+      (∀p∈refBits.fineYes,(.inl p:RawSeed)∈refInput.owners.biUnion id) ∧
+      ∀q∈Ks,∀x∈KPacking.original q,
+        nativeCenteredParent (m:=M.val) C.gaugeStep.L x∈refData.Xout:=by
+  classical
+  by_cases he:bits=refBits
+  · rw [if_pos he] at hw
+    have hOwners:((refData.rows.map Prod.fst).filterMap
+        (fun k=>match k with | .inl Q=>some Q | _=>none)).toFinset=refInput.owners:=by
+      ext Q
+      have hk:=actualIntrinsicCanonicalReferenceKeyMembershipJan02 (.inl Q)
+      unfold actualIntrinsicNativeLeafInputJan02
+      simp only [Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicOwnerKeys]
+      simp only [List.mem_toFinset,List.mem_filterMap,Finset.mem_toList]
+      constructor
+      · rintro ⟨k,hk0,hQ⟩
+        rcases k with o|q <;> simp at hQ
+        subst o
+        exact ⟨.inl Q,hk.mp (List.mem_toFinset.mpr hk0),rfl⟩
+      · rintro ⟨k,hk0,hQ⟩
+        rcases k with o|q <;> simp at hQ
+        subst o
+        exact ⟨.inl Q,List.mem_toFinset.mp (hk.mpr hk0),rfl⟩
+    have hKeys:((refData.rows.map Prod.fst).filterMap
+        (fun k=>match k with | .inr (.inl Q)=>some Q | _=>none)).toFinset=(referenceLeaf.1.val.toList.filterMap (fun k=>match k with
+          | .inr (.inl Q)=>some Q | _=>none)).toFinset:=by
+      ext Q
+      have hk:=actualIntrinsicCanonicalReferenceKeyMembershipJan02 (.inr (.inl Q))
+      simp only [List.mem_toFinset,List.mem_filterMap,Finset.mem_toList]
+      constructor
+      · rintro ⟨k,hk0,hQ⟩
+        rcases k with o|⟨u|q⟩ <;> simp at hQ
+        subst u
+        exact ⟨.inr (.inl Q),hk.mp (List.mem_toFinset.mpr hk0),rfl⟩
+      · rintro ⟨k,hk0,hQ⟩
+        rcases k with o|⟨u|q⟩ <;> simp at hQ
+        subst u
+        exact ⟨.inr (.inl Q),List.mem_toFinset.mp (hk.mpr hk0),rfl⟩
+    have h:=actualIntrinsicCanonicalCompleteStaticKReceiptJan02 (w:=w) hw
+    dsimp only at h ⊢
+    rw [hKeys,hOwners,he] at h
+    exact h
   · rw [if_neg he] at hw
     contradiction
 

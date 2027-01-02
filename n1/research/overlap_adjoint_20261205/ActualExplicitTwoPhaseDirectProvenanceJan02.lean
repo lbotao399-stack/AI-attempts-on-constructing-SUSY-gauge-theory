@@ -43,6 +43,7 @@ import ActualIntrinsicFamilyPrimarySectorJan02
 import ActualIntrinsicFamilyOwnerReassemblyJan02
 import ActualIntrinsicNativeGlobalOrderJan02
 import ActualIntrinsicFamilyStageKeyExactJan02
+import ActualIntrinsicFamilyKCompatibilityJan02
 import ActualIntrinsicCanonicalRegionPickedCoverageJan02
 import ActualCorrectedDeclaredPadNonemptyJan02
 import ActualIntrinsicEmittedBankReplayJan02
@@ -6676,6 +6677,84 @@ theorem actualExplicitMasterPotentialReferenceFamilyOwnerExactJan02
   · intro l hl v hv
     obtain ⟨w,hw⟩:=hLive l hl
     exact hFoot l s c a g p w hw v hv
+  · exact hSep
+
+/-- Exact original previous K role and local positive fine seed
+projection from the SAME potential immutable record used by the
+successful actual reference direct Option, never an extra sector
+or another selection. -/
+def actualExplicitMasterPotentialReferenceKKeysJan02(l:LeafRef):Finset K:=
+  Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicKKeys
+    globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l.val
+
+def actualExplicitMasterPotentialReferenceFineYesJan02(l:LeafRef):Finset (RegisteredFace N.val):=
+  actualSeedFinePartJan02 ((actualExplicitMasterPotentialReferenceOwnerKeysJan02 l).biUnion id∩
+    Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicSeedQueries
+      globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l.val)
+
+theorem actualExplicitMasterPotentialReferenceKKeyMemJan02(l:LeafRef)(q:K):
+    q∈actualExplicitMasterPotentialReferenceKKeysJan02 l↔
+      (.inr (.inl q):ActualCrossPrimaryMasterKeyJan02)∈actualExplicitMasterPotentialPhysicalKeysJan02 l.val:=by
+  classical
+  unfold actualExplicitMasterPotentialReferenceKKeysJan02
+    Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicKKeys
+    actualExplicitMasterPotentialPhysicalKeysJan02
+  simp only [List.mem_toFinset,List.mem_filterMap,Finset.mem_toList]
+  constructor
+  · rintro ⟨k,hk,he⟩
+    rcases k with o|⟨u|t⟩ <;> simp at he
+    subst u
+    exact hk
+  · intro h
+    exact ⟨_,h,rfl⟩
+
+theorem actualExplicitMasterPotentialReferenceFamilyKExactJan02(family:Finset LeafRef):
+    family.biUnion actualExplicitMasterPotentialReferenceKKeysJan02=
+      Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicFamilyGlobalKJan02 family
+        (fun l=>actualExplicitMasterPotentialPhysicalKeysJan02 l.val):=by
+  classical
+  ext q
+  rw [Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicFamilyGlobalKMemJan02]
+  simp only [Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicFamilyGlobalKeysJan02,Finset.mem_biUnion]
+  exact exists_congr fun l=>and_congr_right fun hl=>actualExplicitMasterPotentialReferenceKKeyMemJan02 l q
+
+/-- Genuine selected K packing of the reassembled full physical
+primary sector. The exact local source proves original K support
+in old X and actual flags covered by its original selected local
+fine faces. The full family union then enforces both original
+packing and complete flag-cover without a global witness. -/
+theorem actualExplicitMasterPotentialReferenceFamilyKCompatibleJan02
+    (family:Finset LeafRef)(s:SampleRef)(c:Colours Len)(a:AuxRef→PhysicalSignedTagGroup)
+    (g:FrameRef→SU2)(p:FrameRef→ℝ)
+    (hLive:∀l∈family,∃w,compileRef l s c a g p=some w)
+    (hKReceipt:∀l s c a g p w,compileRef l s c a g p=some w→
+      actualExplicitOriginalKCompatibleJan02 KPacking (actualExplicitMasterPotentialReferenceKKeysJan02 l)
+        (actualExplicitMasterPotentialReferenceFineYesJan02 l) ∧
+        ∀q∈actualExplicitMasterPotentialReferenceKKeysJan02 l,∀x∈KPacking.original q,
+          nativeCenteredParent (m:=M.val) C.gaugeStep.L x∈
+            (actualExplicitMasterPotentialEmittedLeafJan02 l).X)
+    (hSep:∀l∈family,∀l'∈family,l≠l'→
+      Disjoint (actualExplicitMasterPotentialEmittedLeafJan02 l).X
+        (actualExplicitMasterPotentialEmittedLeafJan02 l').X):
+    actualExplicitOriginalKCompatibleJan02 KPacking
+      (Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicFamilyGlobalKJan02 family
+        (fun l=>actualExplicitMasterPotentialPhysicalKeysJan02 l.val))
+      (actualSeedFinePartJan02 (actualExplicitMasterPotentialReferenceFamilyOwnerUnionJan02 family)):=by
+  rw [←actualExplicitMasterPotentialReferenceFamilyKExactJan02]
+  unfold actualExplicitMasterPotentialReferenceFamilyOwnerUnionJan02
+  apply actualIntrinsicFamilyKCompatibleJan02 KPacking C.gaugeStep.L family
+    actualExplicitMasterPotentialReferenceKKeysJan02 actualExplicitMasterPotentialReferenceFineYesJan02
+    (fun l=>(actualExplicitMasterPotentialReferenceOwnerKeysJan02 l).biUnion id)
+    (fun l=>(actualExplicitMasterPotentialEmittedLeafJan02 l).X)
+  · intro l hl
+    obtain ⟨w,hw⟩:=hLive l hl
+    exact (hKReceipt l s c a g p w hw).1
+  · intro l hl q hq
+    unfold actualExplicitMasterPotentialReferenceFineYesJan02 at hq
+    exact (Finset.mem_inter.mp ((actualSeedFinePartMemJan02 _ q).mp hq)).1
+  · intro l hl
+    obtain ⟨w,hw⟩:=hLive l hl
+    exact (hKReceipt l s c a g p w hw).2
   · exact hSep
 
 /-- Once the ORIGINAL global physical sector and regional decoder
