@@ -292,6 +292,29 @@ theorem actualExplicitCompleteGlobalOptionalRawJan02
       actualOldCompleteRawReadUnion432,h0]
   · exact False.elim h
 
+/-- A literal supplied intrinsic raw link (including the complete
+original post hard-argument decoder) is retained before the
+global graph, independently of any selected numeric zero. -/
+theorem actualExplicitCompleteGlobalSuppliedRawJan02
+    (I0:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)
+    (A C:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 A C)(bs:List(Bs×Bs))
+    (k:Key)(e:Link N.val)(he:e∈globalRaw k)
+    (h:(actualExplicitCompleteGlobalBranchJan02 D SLog mult sites r Kset O L cutN read0 keys
+      W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w
+      rD rS globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+      admitted I0 cs j A C d bs).table.admissible):
+    e∈(actualExplicitCompleteGlobalBranchJan02 D SLog mult sites r Kset O L cutN read0 keys
+      W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w
+      rD rS globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+      admitted I0 cs j A C d bs).keyRaw k:=by
+  classical
+  unfold actualExplicitCompleteGlobalBranchJan02 at h ⊢
+  split at h ⊢
+  · change e∈actualOldRHSCompleteFineRawRead432 RF forest _ (globalRaw k∪(CPacket k).raw)
+    simp [actualOldRHSCompleteFineRawRead432,ActualOldPhysicalRead432.fullRawSet,
+      actualOldCompleteRawReadUnion432,he]
+  · exact False.elim h
+
 /-- Every genuine raw token in the fixed original key read
 prefix is an actual fine raw input of the complete branch
 registry, BEFORE the original physical owner graph. -/
