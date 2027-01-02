@@ -1,0 +1,57 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldOriginalSixRowsFieldsBorel432.lean:53:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualSixPhysicalRows851.actualRowsCarryBorel432`:
+  [Fintype F]
+  [Fintype B]
+  [Fintype C]
+  [Fintype K]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [Fintype B] [Fintype C] [Fintype K] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldOriginalSixRowsFieldsBorel432.lean:69:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualSixPhysicalRows851.actualRowsFineBaseBorel432`:
+  [Fintype F]
+  [Fintype B]
+  [Fintype C]
+  [Fintype K]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [Fintype B] [Fintype C] [Fintype K] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldOriginalSixRowsFieldsBorel432.lean:76:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualSixPhysicalRows851.actualRowsCoarseBaseBorel432`:
+  [Fintype F]
+  [Fintype B]
+  [Fintype C]
+  [Fintype K]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [Fintype B] [Fintype C] [Fintype K] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldOriginalSixRowsFieldsBorel432.lean:83:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualSixPhysicalRows851.actualRowsNoiseBaseBorel432`:
+  [Fintype F]
+  [Fintype B]
+  [Fintype C]
+  [Fintype K]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [Fintype B] [Fintype C] [Fintype K] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldOriginalSixRowsFieldsBorel432.lean:86:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualSixPhysicalRows851.actualRowsEAllBorel432`:
+  [Fintype F]
+  [Fintype B]
+  [Fintype C]
+  [Fintype K]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [Fintype B] [Fintype C] [Fintype K] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldOriginalSixRowsFieldsBorel432.lean:91:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualSixPhysicalRows851.actualRowsDefectMatrixBorel432`:
+  [Fintype C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualSixPhysicalRows851.actualRowsRawValueBorel432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,22 @@
+--- /workspace/scratch/8020d1d0ddba/step05-recovery-source/packet-resume309-original-local-cover-gradient-and-rooted-price/ActualFirstRootedBondLinearBound432.lean.orig	2027-01-02 10:45:47.742727952 -0500
++++ /workspace/scratch/8020d1d0ddba/step05-recovery-source/packet-resume309-original-local-cover-gradient-and-rooted-price/ActualFirstRootedBondLinearBound432.lean	2027-01-02 10:45:47.673968579 -0500
+@@ -76,7 +76,9 @@
+       rw [abs_mul,abs_of_nonneg (hw o)]
+       exact mul_le_mul_of_nonneg_left (hb y o) (hw o)
+     _=_:=by
+-      simp_rw [←Finset.sum_mul,hwn,one_mul]
++      have he:(∑o:J,w o*((Klen:ℝ)*D))=(Klen:ℝ)*D:=by
++        rw [←Finset.sum_mul,hwn,one_mul]
++      simp_rw [he]
+       simp [nsmul_eq_mul,mul_comm,mul_left_comm,mul_assoc]
+ 
+ /-- Exact original normalized rooted predictor is real-linear in
+@@ -139,7 +141,7 @@
+       have hd:=abs_sub ((frameResponse site path w A (left i)-frameResponse site path w A root)+
+           sumSigned A (site (left i)) (conn i))
+         (frameResponse site' path' w' A (right i)-frameResponse site' path' w' A root')
+-      linarith [hL (left i),hL root,hR (right i),hR root,hC i]
++      linarith [hL (left i),hL root,hR (right i),hR root',hC i]
+     _=_:=by rw [←Finset.sum_mul,hweightN,one_mul]
+ 
+ end XuGap.ActualNativeSignedRootedPredictor851

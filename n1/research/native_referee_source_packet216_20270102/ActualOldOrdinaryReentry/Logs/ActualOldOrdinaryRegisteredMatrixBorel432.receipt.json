@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldOrdinaryRegisteredMatrixBorel432",
+  "sourceSHA256": "d398a0f3e2b0043f4a8ac5cc5ae61e4eaf3e945dcfd496bad5e577b51038c47c",
+  "logSHA256": "5f67dc2a4ff357809a0457bd98be47578e895cc09839bcdbad6cef7182db4b6f",
+  "objectSHA256": "4d6b93f3395fa576f667f1ebc7cecececdaa629d40c83663bd892589560e3750",
+  "exit": 0,
+  "wallSeconds": 178.99098194999897,
+  "directImports": {
+    "ActualOldRegisteredOrdinaryInputCoreUnified432": "5e5b792c3e54e77c353f5a939ef4e3f1d5f801f67fc8346b21d979c372d14483"
+  }
+}

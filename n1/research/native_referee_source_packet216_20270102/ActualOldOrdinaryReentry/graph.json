@@ -1,0 +1,38 @@
+{
+  "ActualOldRegisterPositivePhysicalRows432": {
+    "sourceSHA256": "60c27e00feb163c424a65a44c4fb98d42eada9b946b16d4cb6b57601c76e9a29",
+    "imports": [
+      "ActualOldRegisterPositiveRowsUnified432",
+      "ActualOldRegisteredMixedLiteralDefs432",
+      "OriginalActualSixPhysicalRows851"
+    ]
+  },
+  "ActualOldRegisteredOrdinaryInputCoreUnified432": {
+    "sourceSHA256": "9cebd3ed85f9ebc1ac4f7a56d4a6bcb3a99dcb61d9aea9b0c7a242bd2317a6b6",
+    "imports": [
+      "ActualOldRegisteredComplementUnified432",
+      "OriginalActualNativeFaceSelectorBall851",
+      "OriginalActualPhysicalRowPriceBinding851"
+    ]
+  },
+  "ActualOldOrdinaryRegisteredMatrixBorel432": {
+    "sourceSHA256": "d398a0f3e2b0043f4a8ac5cc5ae61e4eaf3e945dcfd496bad5e577b51038c47c",
+    "imports": [
+      "ActualOldRegisteredOrdinaryInputCoreUnified432",
+      "ActualOldNativePhysicalPrimitiveContinuous432"
+    ]
+  },
+  "ActualOldRegisteredMixedLiteralDefs432": {
+    "sourceSHA256": "ead90d42af8520e7154166a22f32e549a3b7c5847fc32824cf2edf1cf74633df",
+    "imports": [
+      "OriginalActualGeneratedSeedGeometry851",
+      "ActualOrdinaryPositiveRowsSymbol432"
+    ]
+  },
+  "ActualOldRegisteredComplementUnified432": {
+    "sourceSHA256": "4ffdb0e375b0d0243dd987b0b02d286d4e5bccd34c6ae9621ce53dbc7ad626d4",
+    "imports": [
+      "ActualOldRegisterPositivePhysicalRows432"
+    ]
+  }
+}

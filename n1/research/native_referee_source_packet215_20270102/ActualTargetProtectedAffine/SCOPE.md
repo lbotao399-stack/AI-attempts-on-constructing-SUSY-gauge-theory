@@ -1,0 +1,9 @@
+# Step05 p307 true actual physical affine frame and measured protected Q1
+
+Three fresh strict Lean4.32 trust=0 EXIT0 sources, five named standard3; all exact independent B1 narrow ACCEPT. Sources/logs and exact native object pins; no binaries. Prior p306 exact tied.
+
+* PhysicalFrameZero432 47d9a183: true original frameResponse through all actual signed local stored path reads, all original 24 ordered orientations. Skew radial centered contraction zero and exact translated unrooted frameResponse = sum_i lift(x)_i A_i(t) in one common chart, not assuming centered radial separately at both patches. Explicit true site, actual read and centered mean premises.
+* ProtectedRecord432 2826ad31: actual same original D rootSpacing/rootLift/memberLift, exact same physical left/right frame records and translated corrections through one common chart, true actual straight connector, exact J-fold draw offsets and original 1/L^(4J) weights. Literal existing actualFirstRecordRootedBondLinear432 = L A_i(t), not independently fitted predictor. hMean and physical local affine all-reads explicit; true centered rectangle receipt p306 separately supplies mean.
+* MeasuredDQ432 d1fffbe5: true actual flat direct protected compact normalized germ derivative zL=zR=0, same original strict analytic measured physical tangent (B1 donor) then exact actual D linear reproduction; true scale c=1/L² and t=Ly gives outgoing scalar A_i(y). This source is single-grid protected soft predictor and local affine read, not assumed full nonlinear or actual doubled stationary A1.
+
+B7 actual hard MID tangent separate strict source4e8f749c, direct hard radial read composition replay underway. First actual full Htree/gap/cubic signed Wilson match and originally generated active stationary field remain distinct. Actual corrected marked coefficient bank, physical denominator/contact/Compared large-n error still missing. No score closure.

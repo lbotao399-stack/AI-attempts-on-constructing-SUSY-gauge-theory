@@ -1,0 +1,74 @@
+{
+  "ActualFullSelectedAssignmentPreSum432": {
+    "sourceSHA256": "f82e32115d2fc11a3f1b6388dce0ccdc1f70b6cace72cfd6e74889b23a12ba8e",
+    "imports": [
+      "OriginalActualGeneratedComponentIntegrated851",
+      "OriginalActualFinitePayloadAllTargetsBound851",
+      "OriginalActualFullMandatoryMagnitudeReserve851"
+    ]
+  },
+  "ActualOldFullSelectedAssignmentPayloadMeasurable432": {
+    "sourceSHA256": "3f4cb14aa68aa2f9af86992e677ae98c5cb17d958cba0a8ab2b63941d5f04f4a",
+    "imports": [
+      "ActualOldLocalSelectedAssignmentPayloadMeasurable432"
+    ]
+  },
+  "ActualOldLocalSelectedAssignmentPayloadMeasurable432": {
+    "sourceSHA256": "b2a6a879b79984fcef5c8670f32cb2b64fd4316257d50f552b9fcfe30093b1ab",
+    "imports": [
+      "ActualOldLocalSelectedAssignmentPreSum432",
+      "ActualOldNativeOriginalWickBaseMeasurable432"
+    ]
+  },
+  "ActualOldLocalSelectedAssignmentPreSum432": {
+    "sourceSHA256": "6052f52f7efebb4f589f58b9cc277b1e8bb2715d194a1b44aaaa74af2781e2e1",
+    "imports": [
+      "ActualFullSelectedAssignmentPreSum432"
+    ]
+  },
+  "ActualOldOriginalMandatoryFrozenBorel432": {
+    "sourceSHA256": "8049332503d88594f839005833e7f3ce0d7fdbe37eabf93f75dd6f0e6aec3900",
+    "imports": [
+      "OriginalActualGeneratedComponentIntegrated851",
+      "Mathlib.MeasureTheory.Function.SpecialFunctions.Basic"
+    ]
+  },
+  "OriginalActualFullMandatoryMagnitudeReserve851": {
+    "sourceSHA256": "920cccdf3154e76f6869a15a95800ed47f52c1c0b1d28fea008597fcfae2d7c8",
+    "imports": [
+      "OriginalActualFullPhysicalMandatoryFlagReserve851",
+      "OriginalActualGeneratedOwnerMagnitude851"
+    ]
+  },
+  "OriginalActualFullPhysicalMandatoryFlagReserve851": {
+    "sourceSHA256": "2a7644baadb5dbe783a7055950b9dc09f765c6b9ab4290031ecf6175a794413e",
+    "imports": [
+      "OriginalActualGeneratedComponentIntegrated851",
+      "OriginalActualChosenRescaledMandatoryRootPrice851",
+      "Mathlib.Tactic"
+    ]
+  },
+  "OriginalActualFullSelectedFlagReserve851": {
+    "sourceSHA256": "5c7c7ec7cb62753d996c459bbba09fc055f6e7486d7101ffb6b2e821ea88aceb",
+    "imports": [
+      "OriginalActualFullPhysicalMandatoryFlagReserve851",
+      "Mathlib.Tactic"
+    ]
+  },
+  "OriginalActualFullSelectedFlagReserveIntegrated851": {
+    "sourceSHA256": "8e8609c9cb877a163c2f66fe4d11c66b77b0819439ebdd6fd439ecc3041403f4",
+    "imports": [
+      "OriginalActualFullSelectedFlagReserve851",
+      "Mathlib.Tactic"
+    ]
+  },
+  "OriginalActualGeneratedComponentIntegrated851": {
+    "sourceSHA256": "748276d5335b0cb8a7742db02d2f2633967dccdda91a20889b8ace5c9dee5d01",
+    "imports": [
+      "OriginalActualGeneratedOwnerData851",
+      "OriginalActualWickPhysicalKey851",
+      "OriginalActualGeneratedComponentWickCore851",
+      "Mathlib.Tactic"
+    ]
+  }
+}

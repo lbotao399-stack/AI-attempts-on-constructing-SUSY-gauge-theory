@@ -1,0 +1,11 @@
+--- /workspace/scratch/8020d1d0ddba/step05-recovery-source/packet-resume309-original-local-cover-gradient-and-rooted-price/ActualFirstLocalSameLiftLinearGap432.lean.orig	2027-01-02 10:45:47.706148847 -0500
++++ /workspace/scratch/8020d1d0ddba/step05-recovery-source/packet-resume309-original-local-cover-gradient-and-rooted-price/ActualFirstLocalSameLiftLinearGap432.lean	2027-01-02 10:45:47.546764900 -0500
+@@ -35,7 +35,7 @@
+     actualChainOnlySwaps432 (chainTrans t u):=by
+   induction t with
+   | nil=>exact hu
+-  | cons e t ih=>exact ⟨ht.1,ih ht.2⟩
++  | cons e t ih=>exact ⟨ht.1,ih u ht.2 hu⟩
+ 
+ theorem actualBubbleOnlySwaps432 (s:Step)(a b:List Step):
+     actualChainOnlySwaps432 (bubble s a b):=by

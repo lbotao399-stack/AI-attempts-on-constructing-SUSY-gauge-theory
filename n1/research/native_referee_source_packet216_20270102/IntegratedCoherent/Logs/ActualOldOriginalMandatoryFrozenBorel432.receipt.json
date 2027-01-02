@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldOriginalMandatoryFrozenBorel432",
+  "sourceSHA256": "8049332503d88594f839005833e7f3ce0d7fdbe37eabf93f75dd6f0e6aec3900",
+  "logSHA256": "6cc4399202317c67e38bf0e5953fc08f225a3732ab26c7b202db1c608e60ecf8",
+  "objectSHA256": "143dc0a31675c919276b07cadd2c6f4c89bc7f330c68b30b2a4e1b51141e905b",
+  "exit": 0,
+  "wallSeconds": 32.4407252930032,
+  "directImports": {
+    "OriginalActualGeneratedComponentIntegrated851": "dea352ae55d478ae0ecec5b512b45980d4596d0f8ec0e1ea6b881a3b34328777"
+  }
+}
