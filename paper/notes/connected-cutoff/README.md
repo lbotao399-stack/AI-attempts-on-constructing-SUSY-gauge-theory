@@ -57,6 +57,13 @@ absolute weight. The two flat backgrounds in
 [FlatHolonomy.md](FlatHolonomy.md) exclude deleting the heat factor by
 pointwise scalar and plaquette retuning alone.
 
+## Paired evolution and boundary support
+
+[Reflection.md](Reflection.md) proves the mixed generator positivity theorem
+with two exact exponential layers, a whole intervening insertion, and integration
+over half configurations. It also isolates the boundary strip in the local
+trace comparison and lists the remaining physical identifications.
+
 ## Gauge action and comparison on ordered words
 
 [GaugeAction.md](GaugeAction.md) derives the real trace polynomial for the actual

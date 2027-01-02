@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -110,7 +110,13 @@ AUDIT = {
        logarithmic_heat_bound logarithmic_heat_limit normalized_weight heat_ratio_comparison heat_ratio_limit
        squared_log_decay all_orders_heat_bound all_orders_heat_limit polynomial_tilt_bound polynomial_tilt_limit
        trace_ratio_continuous trace_ratio_measurable marked_comparison marked_limit
-       flat_holonomy_weight_lt""",
+       flat_holonomy_weight_lt
+       traceSite_local traceSum_univ mem_traceInterior mem_traceStrip traceInterior_ball
+       traceStrip_ball traceInterior_local traceStrip_local trace_split traceStrip_card
+       traceInterior_fine traceStrip_factor traceStrip_abs cone_exp cone_exp_shift
+       cone_exp_limit gramGenerator_apply gram_exp_nonneg pairGenerator_apply
+       sampleBlock_apply sampleBlock_left sampleBlock_right sampleBlock_generator
+       sampleBlock_exp paired_sample paired_integral gram_integral_nonneg""",
     "Paper.OrderedCumulants": """norm_sign connected_eq expand expansion_bound tendsto_iff
        scalar_sum retained_limit all_moments subword_univ subword_expand subword_bound
        lattice_expand lattice_expansion_bound lattice_limit""",
