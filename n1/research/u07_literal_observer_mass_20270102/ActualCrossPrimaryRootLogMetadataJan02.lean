@@ -82,5 +82,85 @@ theorem actualRootLogDifferenceMetadataJan02(z:ℂ)(lo hi:ℝ)
   rw [hS] at hf
   rw [hf]
 
+section Physical
+variable {NN MM:ℕ+}{RR:Type}{agree:RR→Prop}
+variable (hhs:List ActualSmoothOccupiedStep)(ss:ActualSmoothOccupiedStep)
+variable (XX XX' FF FF':Paper.GaugeField NN)(UU UU':Paper.GaugeField MM)
+variable (cF:Paper.Lattice NN)(cC:Paper.Lattice MM)(eta kappa a0:ℝ)
+variable (rx rx' RX rf rf' RF:(Paper.Lattice NN×Fin 4)→List RR)
+variable (rc rc' RC:(Paper.Lattice MM×Fin 4)→List RR)
+variable (G1 G2 G3 G4:ActualCountableColorPath (SpinSite NN) (SpinSite NN) RR)
+variable (g12:ActualOldColorPathLiftIso432 G1 G2)(g13:ActualOldColorPathLiftIso432 G1 G3)
+variable (g34:ActualOldColorPathLiftIso432 G3 G4)
+variable (h12:g12.SameNumerical)(h34:g34.SameNumerical)
+variable (h24:ActualCountablePathReadAgreement432 G2 G4 agree)
+variable (hG4:ActualOldPathShapeSquare432 g12 g13 h24.liftIso g34)
+variable (hX:∀e,(∀b∈RX e,agree b)→XX e=XX' e)
+variable (hF:∀e,(∀b∈RF e,agree b)→FF e=FF' e)
+variable (hU:∀e,(∀b∈RC e,agree b)→UU e=UU' e)
+local notation "A1" z=>actualCorrectedSymContourExplicitJan02 hhs ss XX FF UU
+  cF cC eta kappa a0 rx rf rc G1 z
+local notation "F1" z=>actualCorrectedSymContourExplicitJan02 hhs ss (fun _=>1) (fun _=>1) (fun _=>1)
+  cF cC eta kappa a0 rx rf rc (G1.scale 0) z
+local notation "pair1" z=>actualCorrectedSymCompressionResolventBetweenIsoJan02 hhs ss XX (fun _=>1)
+  FF (fun _=>1) UU (fun _=>1) cF cC eta kappa a0 rx rx rf rf rc rc
+  G1 (G1.scale 0) ⟨fun _ _=>Equiv.refl _,fun _ _ _=>rfl⟩ z z 0 0
+local notation "A2" z=>actualCorrectedSymContourExplicitJan02 hhs ss XX FF UU
+  cF cC eta kappa a0 RX RF RC G2 z
+local notation "F2" z=>actualCorrectedSymContourExplicitJan02 hhs ss (fun _=>1) (fun _=>1) (fun _=>1)
+  cF cC eta kappa a0 RX RF RC (G2.scale 0) z
+local notation "pair2" z=>actualCorrectedSymCompressionResolventBetweenIsoJan02 hhs ss XX (fun _=>1)
+  FF (fun _=>1) UU (fun _=>1) cF cC eta kappa a0 RX RX RF RF RC RC
+  G2 (G2.scale 0) ⟨fun _ _=>Equiv.refl _,fun _ _ _=>rfl⟩ z z 0 0
+local notation "A3" z=>actualCorrectedSymContourExplicitJan02 hhs ss XX' FF' UU'
+  cF cC eta kappa a0 rx' rf' rc' G3 z
+local notation "F3" z=>actualCorrectedSymContourExplicitJan02 hhs ss (fun _=>1) (fun _=>1) (fun _=>1)
+  cF cC eta kappa a0 rx' rf' rc' (G3.scale 0) z
+local notation "pair3" z=>actualCorrectedSymCompressionResolventBetweenIsoJan02 hhs ss XX' (fun _=>1)
+  FF' (fun _=>1) UU' (fun _=>1) cF cC eta kappa a0 rx' rx' rf' rf' rc' rc'
+  G3 (G3.scale 0) ⟨fun _ _=>Equiv.refl _,fun _ _ _=>rfl⟩ z z 0 0
+local notation "A4" z=>actualCorrectedSymContourExplicitJan02 hhs ss XX' FF' UU'
+  cF cC eta kappa a0 RX RF RC G4 z
+local notation "F4" z=>actualCorrectedSymContourExplicitJan02 hhs ss (fun _=>1) (fun _=>1) (fun _=>1)
+  cF cC eta kappa a0 RX RF RC (G4.scale 0) z
+local notation "pair4" z=>actualCorrectedSymCompressionResolventBetweenIsoJan02 hhs ss XX' (fun _=>1)
+  FF' (fun _=>1) UU' (fun _=>1) cF cC eta kappa a0 RX RX RF RF RC RC
+  G4 (G4.scale 0) ⟨fun _ _=>Equiv.refl _,fun _ _ _=>rfl⟩ z z 0 0
+
+local notation "I12" z=>actualCorrectedSymCompressionResolventBetweenIsoJan02 hhs ss XX XX FF FF UU UU
+  cF cC eta kappa a0 rx RX rf RF rc RC G1 G2 g12 z z 0 0
+local notation "I13" z=>actualCorrectedSymCompressionResolventBetweenIsoJan02 hhs ss XX XX' FF FF' UU UU'
+  cF cC eta kappa a0 rx rx' rf rf' rc rc' G1 G3 g13 z z 0 0
+local notation "I34" z=>actualCorrectedSymCompressionResolventBetweenIsoJan02 hhs ss XX' XX' FF' FF' UU' UU'
+  cF cC eta kappa a0 rx' RX rf' RF rc' RC G3 G4 g34 z z 0 0
+local notation "R24" z=>actualCorrectedSymActualContourReadJan02 hhs ss XX XX' FF FF' UU UU'
+  cF cC eta kappa a0 RX RF RC G2 G4 hX hF hU h24 z
+
+/-- Exact actual scalar Log before root/contour summation,
+across distinct original physical fields and metadata maps.
+Genuine common-map physical reads at spectral zero imply
+all required selected contour reads by original donor. -/
+theorem actualCrossPrimaryRootLogNumericJan02(z:ℂ)(lo hi:ℝ)(i:SpinCompression NN MM)
+    (p:((A1 z).bank 0).Path i i)
+    (hp:∀b∈((A2 z).bank 0).reads i i ((I12 z).shape i i p),agree b):
+    actualRootLogPathDifference (A1 z) (F1 z) (fun j=>(pair1 z).shape j j) lo hi i p=
+      actualRootLogPathDifference (A3 z) (F3 z) (fun j=>(pair3 z).shape j j) lo hi i
+        ((I13 z).shape i i p):=by
+  have hAB:=actualRootLogDifferenceMetadataJan02 hhs ss XX FF UU cF cC eta kappa a0
+    rx RX rf RF rc RC G1 G2 g12 h12 z lo hi i p
+  have hCD:=actualRootLogDifferenceMetadataJan02 hhs ss XX' FF' UU' cF cC eta kappa a0
+    rx' RX rf' RF rc' RC G3 G4 g34 h34 z lo hi i ((I13 z).shape i i p)
+  have hBD:=actualCorrectedSymTrialRootLogDifferenceReadEqJan02 hhs ss XX XX' FF FF' UU UU'
+    cF cC eta kappa a0 RX RF RC G2 G4 hX hF hU h24 z lo hi i ((I12 z).shape i i p) hp
+  have hShape:=actualCorrectedSymResolventReadLiftIsoJan02 hhs ss XX XX' FF FF' UU UU'
+    cF cC eta kappa a0 RX RF RC hX hF hU G2 G4 h24 z 0
+  have hSquare:=actualCrossPrimarySpectralResolventSquareJan02 hhs ss XX XX XX' XX' FF FF FF' FF'
+    UU UU UU' UU' cF cC eta kappa a0 rx RX rx' RX rf RF rf' RF rc RC rc' RC
+    G1 G2 G3 G4 g12 g13 h24.liftIso g34 hG4 z 0 0 0 0 i i p
+  rw [←hShape] at hSquare
+  rw [←hSquare] at hBD
+  exact hAB.trans (hBD.trans hCD.symm)
+end Physical
+
 end
 end Step17Source.Occupied.Marked

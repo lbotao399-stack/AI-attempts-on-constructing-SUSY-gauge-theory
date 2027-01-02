@@ -148,5 +148,86 @@ theorem actualCrossPrimaryRawGraphSquareJan02(z:ℂ):
   · exact scale (stationaryC ho4 hH) (-1) (-1) (-1) (-1)
 end FourCorners
 
+section Physical
+variable {NN MM:ℕ+}{RR:Type}{agree:RR→Prop}
+variable (hhs:List ActualSmoothOccupiedStep)(ss:ActualSmoothOccupiedStep)
+variable (XX XX' FF FF':Paper.GaugeField NN)(UU UU':Paper.GaugeField MM)
+variable (cF:Paper.Lattice NN)(cC:Paper.Lattice MM)(eta kappa a0:ℝ)
+variable (rx rx' RX rf rf' RF:(Paper.Lattice NN×Fin 4)→List RR)
+variable (rc rc' RC:(Paper.Lattice MM×Fin 4)→List RR)
+variable (G1 G2 G3 G4:ActualCountableColorPath (SpinSite NN) (SpinSite NN) RR)
+variable (O1 O2 O3 O4:ActualCountableColorPath (SpinSite MM) (SpinSite MM) RR)
+variable (g12:ActualOldColorPathLiftIso432 G1 G2)(g13:ActualOldColorPathLiftIso432 G1 G3)
+variable (g34:ActualOldColorPathLiftIso432 G3 G4)
+variable (o12:ActualOldColorPathLiftIso432 O1 O2)(o13:ActualOldColorPathLiftIso432 O1 O3)
+variable (o34:ActualOldColorPathLiftIso432 O3 O4)
+variable (hg12:g12.SameNumerical)(hg34:g34.SameNumerical)
+variable (ho12:o12.SameNumerical)(ho34:o34.SameNumerical)
+variable (hg24:ActualCountablePathReadAgreement432 G2 G4 agree)
+variable (ho24:ActualCountablePathReadAgreement432 O2 O4 agree)
+variable (hG4:ActualOldPathShapeSquare432 g12 g13 hg24.liftIso g34)
+variable (hO4:ActualOldPathShapeSquare432 o12 o13 ho24.liftIso o34)
+variable (hX:∀e,(∀b∈RX e,agree b)→XX e=XX' e)
+variable (hF:∀e,(∀b∈RF e,agree b)→FF e=FF' e)
+variable (hU:∀e,(∀b∈RC e,agree b)→UU e=UU' e)
+local notation "A1" z=>actualCorrectedSymGraphExplicitJan02 hhs ss XX FF UU
+  cF cC eta kappa a0 rx rf rc G1 O1 z
+local notation "A2" z=>actualCorrectedSymGraphExplicitJan02 hhs ss XX FF UU
+  cF cC eta kappa a0 RX RF RC G2 O2 z
+local notation "A3" z=>actualCorrectedSymGraphExplicitJan02 hhs ss XX' FF' UU'
+  cF cC eta kappa a0 rx' rf' rc' G3 O3 z
+local notation "A4" z=>actualCorrectedSymGraphExplicitJan02 hhs ss XX' FF' UU'
+  cF cC eta kappa a0 RX RF RC G4 O4 z
+local notation "Raw12" z=>actualCrossPrimaryRawGraphIsoJan02 hhs ss XX XX FF FF UU UU
+  cF cC eta kappa a0 rx RX rf RF rc RC G1 G2 O1 O2 (g12) (o12) z z
+local notation "Iso12" z=>(⟨(Raw12 z).shape,(Raw12 z).lift⟩:
+  ActualOldColorPathLiftIso432 (A1 z) (A2 z))
+local notation "Raw13" z=>actualCrossPrimaryRawGraphIsoJan02 hhs ss XX XX' FF FF' UU UU'
+  cF cC eta kappa a0 rx rx' rf rf' rc rc' G1 G3 O1 O3 (g13) (o13) z z
+local notation "Iso13" z=>(⟨(Raw13 z).shape,(Raw13 z).lift⟩:
+  ActualOldColorPathLiftIso432 (A1 z) (A3 z))
+local notation "Raw24" z=>actualCrossPrimaryRawGraphIsoJan02 hhs ss XX XX' FF FF' UU UU'
+  cF cC eta kappa a0 RX RX RF RF RC RC G2 G4 O2 O4 (hg24.liftIso) (ho24.liftIso) z z
+local notation "Iso24" z=>(⟨(Raw24 z).shape,(Raw24 z).lift⟩:
+  ActualOldColorPathLiftIso432 (A2 z) (A4 z))
+local notation "Raw34" z=>actualCrossPrimaryRawGraphIsoJan02 hhs ss XX' XX' FF' FF' UU' UU'
+  cF cC eta kappa a0 rx' RX rf' RF rc' RC G3 G4 O3 O4 (g34) (o34) z z
+local notation "Iso34" z=>(⟨(Raw34 z).shape,(Raw34 z).lift⟩:
+  ActualOldColorPathLiftIso432 (A3 z) (A4 z))
+
+local notation "H24" z=>actualCorrectedSymActualGraphReadJan02 hhs ss XX XX' FF FF' UU UU'
+  cF cC eta kappa a0 RX RF RC hX hF hU G2 G4 O2 O4 hg24 ho24 z
+
+theorem actualCrossPrimaryGraphCommonIsoJan02(z:ℂ):
+    (H24 z).liftIso=Iso24 z:=by
+  have h:=actualCorrectedSymGraphReadLiftIsoJan02 hhs ss XX XX' FF FF' UU UU'
+    cF cC eta kappa a0 RX RF RC hX hF hU G2 G4 O2 O4 hg24 ho24 z
+  -- Grouped graph Path and lift are the original raw Path and lift.
+  congr 1
+  exact congrArg (fun iso=>iso.shape) h
+
+/-- Exact output graph coefficient before selected D read.
+The actual outgoing measured graph source must be the same
+common fitted output bank under the indicated physical read
+and metadata comparisons; never infer it from the incoming
+bank alone. -/
+theorem actualCrossPrimaryGraphNumericJan02(z:ℂ)(i j)(p:(A1 z).Path i j)
+    (hp:∀b∈(A2 z).reads i j ((Iso12 z).shape i j p),agree b):
+    (A1 z).coeff i j p=(A3 z).coeff i j ((Iso13 z).shape i j p):=by
+  have h12:=actualGroupedGraphReadMetadataJan02 hhs ss XX FF UU cF cC eta kappa a0
+    rx RX rf RF rc RC G1 G2 O1 O2 g12 o12 hg12 ho12 z
+  have h34:=actualGroupedGraphReadMetadataJan02 hhs ss XX' FF' UU' cF cC eta kappa a0
+    rx' RX rf' RF rc' RC G3 G4 O3 O4 g34 o34 hg34 ho34 z
+  have hSq:=actualCrossPrimaryRawGraphSquareJan02 hhs ss XX XX XX' XX' FF FF FF' FF'
+    UU UU UU' UU' cF cC eta kappa a0 rx RX rx' RX rf RF rf' RF rc RC rc' RC
+    G1 G2 G3 G4 O1 O2 O3 O4 g12 g13 hg24.liftIso g34 o12 o13 ho24.liftIso o34 hG4 hO4 z
+  have hS:ActualOldPathShapeSquare432 (Iso12 z) (Iso13 z) (Iso24 z) (Iso34 z):=hSq
+  have hh:=actualCrossPrimaryGraphCommonIsoJan02 hhs ss XX XX' FF FF' UU UU' cF cC eta kappa a0
+    RX RF RC G2 G4 O2 O4 hg24 ho24 hX hF hU z
+  rw [←hh] at hS
+  exact actualCrossPrimaryPathNumericJan02 (Iso12 z) (Iso13 z) (Iso34 z) (H24 z)
+    h12 h34 hS i j p hp
+end Physical
+
 end
 end Step17Source.Occupied.Marked

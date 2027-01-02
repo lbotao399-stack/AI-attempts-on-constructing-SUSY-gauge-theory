@@ -112,3 +112,41 @@ population, cross-primary query/presence on arbitrary
 held Config, complete actual finite numerical source
 for all retained labels, and the rooted absolute
 source cap/fit still remain. No U1/U07 score increase.
+
+## Follow-up: actual distinct-field graph and scalar Log
+
+The final two same-map donor specializations are added to
+the respective source files. In the actual graph scalar
+source four-corner comparison, keep separate true incoming
+and outgoing graph shape squares and their SAME-field
+metadata numerical receipts. The genuine common-map
+incoming/outgoing numerical read agreements supply the
+old actualCorrectedSymActualGraphReadJan02, with the true
+common physical X,F,Ustar reads. Its grouped path/lift
+is the original raw path/lift, using actual historical
+graph raw read LiftIso. The four-corner raw graph square
+therefore aligns the same original grouped output path.
+Apply the prior same-field grouped metadata comparisons
+on both sides and original same-map grouped physical read
+comparison in between. No conclusion about outgoing
+generatedOut sameness from incoming state alone.
+
+For actual root Log use the same true trial-wave z at
+all four physical corners, the two original same-field
+raw-minus-flat metadata comparisons, and the actual
+same-map physical
+actualCorrectedSymTrialRootLogDifferenceReadEqJan02
+on the original selected root path at zero spectral
+parameter. The original donor atZero LiftIso is the
+actual corrected resolvent BetweenIso. The new spectral
+four-corner square (here all spectral values zero)
+identifies the original cross-primary root path. Thus
+the actual signed scalar root difference agrees before
+any sum over root or contour path. All actual C234/SL
+profiles and D post Taylor terms still require the real
+endpoint and germ physical dependencies. This closes the
+source-level per-path compare route for all corrected
+Wick/graph/root-log fields with exact actual donor
+premises; the direct selected finite and full q/local
+presence wiring remains separate, as does strict
+coimport and analytic all-depth source. No U grade.
