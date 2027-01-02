@@ -96,8 +96,73 @@ theorem actual_regular_gas_unit (X : I → Finset V) (cover : I → ℕ)
     hx hb hb hd
   exact ⟨e.1, fun D => (e.2.2 D).1⟩
 
+/-- The actual U01 site is literally this fourfold Fin product, not a
+new lattice. A periodic b-ball is the image of all signed offsets
+in [-b,b]^4. The added multiple of n only avoids natural subtraction
+underflow before taking the residue. -/
+abbrev PhysicalSite (n : ℕ) := Fin n × Fin n × Fin n × Fin n
+abbrev BallOffset (b : ℕ) := Fin (2*b+1) × Fin (2*b+1) × Fin (2*b+1) × Fin (2*b+1)
+
+def shiftCoordinate {n b : ℕ} [NeZero n] (x : Fin n) (d : Fin (2*b+1)) : Fin n :=
+  ⟨(x.val + d.val + n*(b+1) - b) % n, Nat.mod_lt _ (Nat.pos_of_ne_zero (NeZero.ne n))⟩
+
+def shiftedSite {n b : ℕ} [NeZero n] (x : PhysicalSite n) (d : BallOffset b) : PhysicalSite n :=
+  (shiftCoordinate (b := b) x.1 d.1, shiftCoordinate (b := b) x.2.1 d.2.1,
+   shiftCoordinate (b := b) x.2.2.1 d.2.2.1, shiftCoordinate (b := b) x.2.2.2 d.2.2.2)
+
+def nativeBall {n : ℕ} [NeZero n] (b : ℕ) (x : PhysicalSite n) : Finset (PhysicalSite n) :=
+  (Finset.univ : Finset (BallOffset b)).image (shiftedSite (b := b) x)
+
+theorem nativeBall_card {n : ℕ} [NeZero n] (b : ℕ) (x : PhysicalSite n) :
+    (nativeBall b x).card ≤ (2*b+1)^4 := by
+  calc
+    _ ≤ (Finset.univ : Finset (BallOffset b)).card := Finset.card_image_le
+    _ = (2*b+1)^4 := by
+      simp [BallOffset, pow_succ, Nat.mul_assoc]
+
+/-- True complete physical read footprint and chosen connected cover
+certificate. Corrected component generation must produce its own
+reads and actual centers; the cap is no longer an arbitrary cardinal
+inequality. Connectedness is not needed for the cardinal bound. -/
+structure PhysicalFootprint (n b : ℕ) [NeZero n] where
+  reads : Finset (PhysicalSite n)
+  centers : Finset (PhysicalSite n)
+  covers : reads ⊆ centers.biUnion (nativeBall b)
+
+theorem footprint_card {n b : ℕ} [NeZero n] (F : PhysicalFootprint n b) :
+    F.reads.card ≤ (2*b+1)^4 * F.centers.card := by
+  calc
+    _ ≤ (F.centers.biUnion (nativeBall b)).card := Finset.card_le_card F.covers
+    _ ≤ ∑ x ∈ F.centers, (nativeBall b x).card := Finset.card_biUnion_le
+    _ ≤ ∑ _ ∈ F.centers, (2*b+1)^4 := by
+      exact Finset.sum_le_sum fun x _ => nativeBall_card b x
+    _ = (2*b+1)^4 * F.centers.card := by
+      simp [Nat.mul_comm]
+
+/-- Actual footprint-specialized finite gas receiver, requiring only the
+actual rooted completed-component coefficient cap and the actual cover
+witness. No abstract support cardinal hypothesis remains. -/
+theorem physical_footprint_gas_unit {n b : ℕ} [NeZero n]
+    (stamps : I → PhysicalFootprint n b)
+    (a : I → ℂ) (A : Finset I)
+    (hx : ∀ i ∈ A, (stamps i).reads.Nonempty)
+    (hcap : ∀ x, (∑ i ∈ hits (fun i => (stamps i).reads) A x,
+      ‖a i‖ * Real.exp ((stamps i).centers.card:ℝ)) ≤ radius b / 8) :
+    IsUnit (gas (fun i => (stamps i).reads) a A) ∧
+      ∀ D : Finset (PhysicalSite n),
+        ‖avoid (fun i => (stamps i).reads) a A D‖ ≤ (1+radius b)^D.card := by
+  apply actual_regular_gas_unit (fun i => (stamps i).reads)
+    (fun i => (stamps i).centers.card) a A b hx _ hcap
+  intro i _
+  unfold capBall
+  exact_mod_cast footprint_card (stamps i)
+
 end XuGap.ActualU03PhysicalComponentGasJan02
 end
 #print axioms XuGap.ActualU03PhysicalComponentGasJan02.full_support_weight
 #print axioms XuGap.ActualU03PhysicalComponentGasJan02.actual_budget
 #print axioms XuGap.ActualU03PhysicalComponentGasJan02.actual_regular_gas_unit
+
+#print axioms XuGap.ActualU03PhysicalComponentGasJan02.nativeBall_card
+#print axioms XuGap.ActualU03PhysicalComponentGasJan02.footprint_card
+#print axioms XuGap.ActualU03PhysicalComponentGasJan02.physical_footprint_gas_unit
