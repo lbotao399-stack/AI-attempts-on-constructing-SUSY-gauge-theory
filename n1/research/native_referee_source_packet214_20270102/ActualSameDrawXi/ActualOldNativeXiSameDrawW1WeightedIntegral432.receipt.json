@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeXiSameDrawW1WeightedIntegral432",
+  "sourceSHA256": "1c15a44b0a43d5b25878bc50e87c81c549d5a433fbe2f32b3aca368a334eb1ce",
+  "logSHA256": "1cd096880e18c3cc82cf4e013a3c3719d16526e8f498c54516d09d9b6dbe28e7",
+  "objectSHA256": "5808a78f08dc81e0868c0f81352a90e4299912108801ee9c92fcb366f3ba1275",
+  "exit": 0,
+  "wallSeconds": 7.284565811001812,
+  "directImports": {
+    "ActualOldNativeXiPairMap432": "42e1268485a0bcf03b00d19a924adddd67920995a53a2c629ab2581619a7fcd8",
+    "ActualOldNativeOriginalXiFiniteAverage432": "412d1887b9073b6329ce436444103ae84687e1477e05887e96ea6a67a9db5dbc"
+  }
+}

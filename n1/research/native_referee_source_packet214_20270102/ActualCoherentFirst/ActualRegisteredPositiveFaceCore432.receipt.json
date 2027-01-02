@@ -1,0 +1,9 @@
+{
+  "module": "ActualRegisteredPositiveFaceCore432",
+  "sourceSHA256": "88f04ab54bef5a1a17678d0b43e909a8888869dc69a91aef9b84c35b34dfc852",
+  "logSHA256": "1680179fde2b3b6c84437524ab56ed86b1e4bc6f456df1225107e54900ba3585",
+  "objectSHA256": "323cc84420a3f73bee308fdb3f21333003b4c7737ac3d2062f34ae95dd06fe4f",
+  "exit": 0,
+  "wallSeconds": 83.381392968,
+  "directImports": {}
+}

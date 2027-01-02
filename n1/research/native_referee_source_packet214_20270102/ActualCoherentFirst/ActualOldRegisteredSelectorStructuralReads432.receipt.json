@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldRegisteredSelectorStructuralReads432",
+  "sourceSHA256": "9e888ae0239af6e675957e92a42352599531d9882fbc14e76ee3d47284b0d69f",
+  "logSHA256": "d6686ed13ad7ce4fd3c947465ebb355b76f06b0337b4ccf2ffdfa5469a9fb0ee",
+  "objectSHA256": "cde6ffaa197deea5f92b2744f17b335ca693824e9c00f67a74feac0045dbc634",
+  "exit": 0,
+  "wallSeconds": 9.476383962002728,
+  "directImports": {
+    "ActualRegisteredPositiveFaceCore432": "323cc84420a3f73bee308fdb3f21333003b4c7737ac3d2062f34ae95dd06fe4f"
+  }
+}

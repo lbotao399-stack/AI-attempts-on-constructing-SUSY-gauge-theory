@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeFirstRootContourGaugeTrace432",
+  "sourceSHA256": "fad6672107746090ce8b3a20960fafb63b9d1bec6f59e3dfdc68b706446d6d82",
+  "logSHA256": "bd2525240dcd16c8f4652d25f17ef3033e4732f04bb61ec0c028086f0808af89",
+  "objectSHA256": "9c4ba7ed14570edb74b2ff61801c7cf2e3cc0d1a0a247818c6d8bbe1dfaaabcf",
+  "directImportObjects": {
+    "ActualOldNativeFirstResidualResolventGaugeShape432": null,
+    "ActualOldNativeFirstResidualResolventShapeChain432": null,
+    "ActualOldNativeFirstPhysicalContourFiniteBank432": "335650b590633c57082b6d9546367daab82433698422125d1703fb5790503569"
+  },
+  "exit": 0,
+  "wallSeconds": 4.443266661997768
+}

@@ -1,0 +1,11 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldFullSelectedAssignmentPayloadMeasurable432.lean:23:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualGeneratedComponentIntegrated851.actualGeneratedSelectedAssignmentPayloadMeasurable432`:
+  [Fintype Y]
+  [Fintype Out]
+  [Fintype SK]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Y] [Fintype Out] [Fintype SK] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualGeneratedComponentIntegrated851.actualGeneratedSelectedAssignmentPayloadMeasurable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

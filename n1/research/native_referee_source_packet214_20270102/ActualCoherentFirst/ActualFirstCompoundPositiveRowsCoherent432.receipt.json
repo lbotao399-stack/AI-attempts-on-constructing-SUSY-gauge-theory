@@ -1,0 +1,9 @@
+{
+  "module": "ActualFirstCompoundPositiveRowsCoherent432",
+  "sourceSHA256": "a9eea86388447462e5fed81582b5b7d9ede017d5554256feb61d38ceb9c2f194",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "ebb1328df2d4e7405fa18822223f3ae889a972ac813657affe6d9e53a128cb1d",
+  "exit": 0,
+  "wallSeconds": 9.67105860599986,
+  "directImports": {}
+}

@@ -1,0 +1,21 @@
+{
+  "ActualOldNativeRootLogPathRead432": {
+    "sourceSHA256": "3895bc9ba08e6c696132c715a3e080ab6dfc695dd6c799268dc1294639ff0522",
+    "logSHA256": "c2a508db2573ed2a71b58762edeed7a31c21f57f031f502fa6f4b01fe5a34e74",
+    "objectSHA256": "461d5fd83aeb81a66f7335e06876f7f17b0f6589d6bf15d153d80d88093ac154",
+    "sourceOrigin": "restore-native/native-recovery-ordinary-graph/src/ActualOldNativeRootLogPathRead432.lean",
+    "imports": [
+      "ActualOldNativeFirstAlignedResolventShape432",
+      "Mathlib.Analysis.SpecialFunctions.Complex.Log"
+    ]
+  },
+  "ActualOldNativeFirstPhysicalContourFiniteBank432": {
+    "sourceSHA256": "12ff28dd03f7c22992ef9fa93ec98d72a31b07b71ba025b020cd1ad22f329729",
+    "logSHA256": "05a59a95d734ea235b980e4e96c271aed79bf1ee2acf4a1675f76aeeb28e9dfe",
+    "objectSHA256": "335650b590633c57082b6d9546367daab82433698422125d1703fb5790503569",
+    "sourceOrigin": "restore-native/native-recovery-ordinary-graph/src/ActualOldNativeFirstPhysicalContourFiniteBank432.lean",
+    "imports": [
+      "ActualOldNativeRootLogPathRead432"
+    ]
+  }
+}

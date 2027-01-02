@@ -1,0 +1,207 @@
+{
+  "graph": {
+    "ActualOldRegisteredSelectorStructuralReads432": {
+      "path": "restore-native/native-recovery-ordinary-graph/src/ActualOldRegisteredSelectorStructuralReads432.lean",
+      "sourceSHA256": "9e888ae0239af6e675957e92a42352599531d9882fbc14e76ee3d47284b0d69f",
+      "imports": [
+        "ActualRegisteredPositiveFaceCore432",
+        "OriginalActualNativeSelectorCut851"
+      ]
+    },
+    "ActualOldNativeRegisteredFineSecondaryRead432": {
+      "path": "restore-native/native-recovery-ordinary-graph/src/ActualOldNativeRegisteredFineSecondaryRead432.lean",
+      "sourceSHA256": "7e83f2aa9479f0cc38e4d2fd1121e11dd476c9d34902c1e6ccf7b05af2e82c6a",
+      "imports": [
+        "ActualOldNativeSameLevelStructuralEntryRead432",
+        "ActualOldRegisteredSelectorStructuralReads432"
+      ]
+    },
+    "ActualOldNativeHeldRegisteredInputWithQCore432": {
+      "path": "restore-native/native-recovery-ordinary-graph/src/ActualOldNativeHeldRegisteredInputWithQCore432.lean",
+      "sourceSHA256": "62d0b7587f3cc9f55800b6e785a782d55c6567dd7a3f97d6a2bd7d0190c63e74",
+      "imports": [
+        "ActualOldNativeInputRawReplacementCore432",
+        "ActualOldNativeRegisteredFineSecondaryRead432"
+      ]
+    },
+    "ActualOldNativeHeldRegisteredWithQRead432": {
+      "path": "restore-native/native-recovery-ordinary-graph/src/ActualOldNativeHeldRegisteredWithQRead432.lean",
+      "sourceSHA256": "d50001093af3d733ef2ec8d939200a0a4b0aeb80886d9689b4c066bdcc1f526e",
+      "imports": [
+        "ActualOldNativeHeldRegisteredInputWithQCore432"
+      ]
+    },
+    "ActualOldNativeRegisteredMStructuralCore432": {
+      "path": "restore-native/native-recovery-ordinary-graph/src/ActualOldNativeRegisteredMStructuralCore432.lean",
+      "sourceSHA256": "7d08941a725f68de25794f0f13f197bf1c68547fa2b5e3225b96162ae133a81e",
+      "imports": [
+        "ActualOldNativeRegisteredFineSecondaryRead432",
+        "ActualOldNativeRegisteredResidueCore432"
+      ]
+    },
+    "ActualOldNativeFirstNativeRegisteredMStructural432": {
+      "path": "restore-native/native-recovery-first-mid/src/ActualOldNativeFirstNativeRegisteredMStructural432.lean",
+      "sourceSHA256": "e97564d2e6a84ffd133fca6537f78eaf838c5fddd2cc8986a996f7c765753cb5",
+      "imports": [
+        "ActualOldNativeFirstSignedRawMIDRead432",
+        "ActualOldNativeRegisteredMStructuralCore432"
+      ]
+    },
+    "ActualRegisteredPositiveFaceCore432": {
+      "sourceSHA256": "88f04ab54bef5a1a17678d0b43e909a8888869dc69a91aef9b84c35b34dfc852",
+      "imports": [
+        "OriginalActualGeneratedSeedGeometry851",
+        "ActualOrdinaryPositiveRowsSymbol432"
+      ]
+    },
+    "ActualFirstCompoundPositiveRowsCoherent432": {
+      "sourceSHA256": "a9eea86388447462e5fed81582b5b7d9ede017d5554256feb61d38ceb9c2f194",
+      "imports": [
+        "ActualHardTwoPositiveRowsSymbol432",
+        "ActualOldNativeRegisteredResidueCore432"
+      ]
+    },
+    "ActualOldNativeSameLevelStructuralEntryRead432": {
+      "sourceSHA256": "6ccf385fd7110f80511a1d5d4c76e76f21f00dad8e097ac444b166789500dd0c",
+      "imports": [
+        "OriginalActualPhysicalFlatSymbolEntry851",
+        "OriginalActualNativeGroupedPathPrice851"
+      ]
+    },
+    "ActualFirstPhysicalRowMatrixRegistrationReentry432": {
+      "sourceSHA256": "f7bff728e9698fd13fc645d25e7ae71b3c2ce754b5edd251e1696ef4bb86afba",
+      "imports": [
+        "ActualFirstCompoundPositiveRowsCoherent432",
+        "ActualOldNativeFirstNativeRegisteredMStructural432",
+        "ActualOldNativeHeldRegisteredWithQRead432"
+      ]
+    },
+    "ActualFirstNativeRawTaggedAllChannelInput432": {
+      "sourceSHA256": "abbe29f37294345f8698171bc2d7b091822dd17d55715f20fc5b8903606f4c5a",
+      "imports": [
+        "ActualFirstPhysicalRowMatrixRegistrationReentry432",
+        "ActualFirstNativeRawTaggedNoiseRead432"
+      ]
+    }
+  },
+  "receipts": {
+    "ActualOldRegisteredSelectorStructuralReads432": {
+      "module": "ActualOldRegisteredSelectorStructuralReads432",
+      "sourceSHA256": "9e888ae0239af6e675957e92a42352599531d9882fbc14e76ee3d47284b0d69f",
+      "logSHA256": "d6686ed13ad7ce4fd3c947465ebb355b76f06b0337b4ccf2ffdfa5469a9fb0ee",
+      "objectSHA256": "cde6ffaa197deea5f92b2744f17b335ca693824e9c00f67a74feac0045dbc634",
+      "exit": 0,
+      "wallSeconds": 9.476383962002728,
+      "directImports": {
+        "ActualRegisteredPositiveFaceCore432": "323cc84420a3f73bee308fdb3f21333003b4c7737ac3d2062f34ae95dd06fe4f"
+      }
+    },
+    "ActualOldNativeRegisteredFineSecondaryRead432": {
+      "module": "ActualOldNativeRegisteredFineSecondaryRead432",
+      "sourceSHA256": "7e83f2aa9479f0cc38e4d2fd1121e11dd476c9d34902c1e6ccf7b05af2e82c6a",
+      "logSHA256": "98ca1bda9a10a844080e2d6d51f367c82cb0912388104302078a3b1f7301c2a0",
+      "objectSHA256": "50393718dd840299d3fad828eb18fdee03d22029eb6e6e850bf67aee78b39a59",
+      "exit": 0,
+      "wallSeconds": 6.604870367998956,
+      "directImports": {
+        "ActualOldNativeSameLevelStructuralEntryRead432": "52d73eb6e7fe5e8e42bd7c1ed9468430affed12f26ae9e0d70ec77d55eb9d934",
+        "ActualOldRegisteredSelectorStructuralReads432": "cde6ffaa197deea5f92b2744f17b335ca693824e9c00f67a74feac0045dbc634"
+      }
+    },
+    "ActualOldNativeHeldRegisteredInputWithQCore432": {
+      "module": "ActualOldNativeHeldRegisteredInputWithQCore432",
+      "sourceSHA256": "62d0b7587f3cc9f55800b6e785a782d55c6567dd7a3f97d6a2bd7d0190c63e74",
+      "logSHA256": "68c1b2abf9e48b64a6b19919f44aa69d00c5a501a2597e6f47dcf2210adf6488",
+      "objectSHA256": "beecd0d975403ab50810694d555b860d7583a8e0fa49e0d46a0dc562308b98cc",
+      "exit": 0,
+      "wallSeconds": 10.828042705998087,
+      "directImports": {
+        "ActualOldNativeRegisteredFineSecondaryRead432": "50393718dd840299d3fad828eb18fdee03d22029eb6e6e850bf67aee78b39a59"
+      }
+    },
+    "ActualOldNativeHeldRegisteredWithQRead432": {
+      "module": "ActualOldNativeHeldRegisteredWithQRead432",
+      "sourceSHA256": "d50001093af3d733ef2ec8d939200a0a4b0aeb80886d9689b4c066bdcc1f526e",
+      "logSHA256": "6f2a01c855819a9378e5c4c4ca8069f0ddf58a66c31d68c12e37355edf26bffa",
+      "objectSHA256": "6591f7d3d35694e5e88354f02d614c24ba601118123092546560a94e37f5f4ca",
+      "exit": 0,
+      "wallSeconds": 9.606244925002102,
+      "directImports": {
+        "ActualOldNativeHeldRegisteredInputWithQCore432": "beecd0d975403ab50810694d555b860d7583a8e0fa49e0d46a0dc562308b98cc"
+      }
+    },
+    "ActualOldNativeRegisteredMStructuralCore432": {
+      "module": "ActualOldNativeRegisteredMStructuralCore432",
+      "sourceSHA256": "7d08941a725f68de25794f0f13f197bf1c68547fa2b5e3225b96162ae133a81e",
+      "logSHA256": "54d64ac0ed1a04edec1e427984655d71d413a127b180b4446664eff34d2e6d3c",
+      "objectSHA256": "109f83434a130fb1bb44421d69c31daff4f8ad5f3ea172397485a8bc587fbf2f",
+      "exit": 0,
+      "wallSeconds": 8.628510456997901,
+      "directImports": {
+        "ActualOldNativeRegisteredFineSecondaryRead432": "50393718dd840299d3fad828eb18fdee03d22029eb6e6e850bf67aee78b39a59"
+      }
+    },
+    "ActualOldNativeFirstNativeRegisteredMStructural432": {
+      "module": "ActualOldNativeFirstNativeRegisteredMStructural432",
+      "sourceSHA256": "e97564d2e6a84ffd133fca6537f78eaf838c5fddd2cc8986a996f7c765753cb5",
+      "logSHA256": "027d51ae3f147fe0b678998c962c2923d15d0fecfbb76b0164fc88db70fcdd6c",
+      "objectSHA256": "0082b3dd27c8d41971600106c0baa4bea0d5f4d8d3429e613b29ee79f22bb9e6",
+      "exit": 0,
+      "wallSeconds": 12.281862976997218,
+      "directImports": {
+        "ActualOldNativeRegisteredMStructuralCore432": "109f83434a130fb1bb44421d69c31daff4f8ad5f3ea172397485a8bc587fbf2f"
+      }
+    },
+    "ActualRegisteredPositiveFaceCore432": {
+      "module": "ActualRegisteredPositiveFaceCore432",
+      "sourceSHA256": "88f04ab54bef5a1a17678d0b43e909a8888869dc69a91aef9b84c35b34dfc852",
+      "logSHA256": "1680179fde2b3b6c84437524ab56ed86b1e4bc6f456df1225107e54900ba3585",
+      "objectSHA256": "323cc84420a3f73bee308fdb3f21333003b4c7737ac3d2062f34ae95dd06fe4f",
+      "exit": 0,
+      "wallSeconds": 83.381392968,
+      "directImports": {}
+    },
+    "ActualFirstCompoundPositiveRowsCoherent432": {
+      "module": "ActualFirstCompoundPositiveRowsCoherent432",
+      "sourceSHA256": "a9eea86388447462e5fed81582b5b7d9ede017d5554256feb61d38ceb9c2f194",
+      "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "objectSHA256": "ebb1328df2d4e7405fa18822223f3ae889a972ac813657affe6d9e53a128cb1d",
+      "exit": 0,
+      "wallSeconds": 9.67105860599986,
+      "directImports": {}
+    },
+    "ActualOldNativeSameLevelStructuralEntryRead432": {
+      "module": "ActualOldNativeSameLevelStructuralEntryRead432",
+      "sourceSHA256": "6ccf385fd7110f80511a1d5d4c76e76f21f00dad8e097ac444b166789500dd0c",
+      "logSHA256": "799199dadb2fed7a6be648d467818464eab0ceb05bdba09fccc7f494fba16cde",
+      "objectSHA256": "52d73eb6e7fe5e8e42bd7c1ed9468430affed12f26ae9e0d70ec77d55eb9d934",
+      "exit": 0,
+      "wallSeconds": 4.930022893000569,
+      "directImports": {}
+    },
+    "ActualFirstPhysicalRowMatrixRegistrationReentry432": {
+      "module": "ActualFirstPhysicalRowMatrixRegistrationReentry432",
+      "sourceSHA256": "f7bff728e9698fd13fc645d25e7ae71b3c2ce754b5edd251e1696ef4bb86afba",
+      "logSHA256": "87573ba58453578db0d4cc81b8b371b7555b27b6e4e7e4c5d9c576e54ec7b927",
+      "objectSHA256": "3475ec6ba09277f908d88c422ab738b4357aa8cd6c285555a4c3aced0a8e34f9",
+      "exit": 0,
+      "wallSeconds": 12.981344161999004,
+      "directImports": {
+        "ActualFirstCompoundPositiveRowsCoherent432": "ebb1328df2d4e7405fa18822223f3ae889a972ac813657affe6d9e53a128cb1d",
+        "ActualOldNativeFirstNativeRegisteredMStructural432": "0082b3dd27c8d41971600106c0baa4bea0d5f4d8d3429e613b29ee79f22bb9e6",
+        "ActualOldNativeHeldRegisteredWithQRead432": "6591f7d3d35694e5e88354f02d614c24ba601118123092546560a94e37f5f4ca"
+      }
+    },
+    "ActualFirstNativeRawTaggedAllChannelInput432": {
+      "module": "ActualFirstNativeRawTaggedAllChannelInput432",
+      "sourceSHA256": "abbe29f37294345f8698171bc2d7b091822dd17d55715f20fc5b8903606f4c5a",
+      "logSHA256": "ddcba781aa9970a1df3dbf929a2fd1d42bc94f1c786e8be05c493d8bb6d031d4",
+      "objectSHA256": "9435bfbabe4a8db20171780853d1b60ced9fb3b1c160225ccaa328bec9f736ae",
+      "exit": 0,
+      "wallSeconds": 58.8746735800014,
+      "directImports": {
+        "ActualFirstPhysicalRowMatrixRegistrationReentry432": "3475ec6ba09277f908d88c422ab738b4357aa8cd6c285555a4c3aced0a8e34f9"
+      }
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "graph": {
+    "TargetThinPressure.Determinant": {
+      "originalSourceSHA256": "173989638c6c1f518f3c2f26bd01e58d4b6b73e075f1cd77a36cff13e72bc268",
+      "sourceSHA256": "59112872e0c88e3cd10d9d5c49e789b0894ace3ab9fa8283ceac07844174f9b8",
+      "imports": [
+        "Mathlib.Analysis.Matrix.Spectrum",
+        "Mathlib.Analysis.Matrix.Order",
+        "Mathlib.Tactic",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic"
+      ]
+    },
+    "TargetThinPressure.Rows": {
+      "originalSourceSHA256": "03cdf9d1047d5003b6d47b67404d62eb7e21b405c280b4b937c857907ef23a25",
+      "sourceSHA256": "f2a418a2207e68b7aaf35f15644c59441dc280f57a6cc789a9370974451bb80a",
+      "imports": [
+        "TargetThinPressure.Determinant"
+      ]
+    },
+    "TargetThinPressure.Contraction": {
+      "originalSourceSHA256": "7eb1b0ad2eb45f386d01ab8a8160e508929a5ab161f1e7678c95afde75d13f4a",
+      "sourceSHA256": "ae26501255a382641f495af1b3e8ba9ae59b7fefea397d824d9f15978a985209",
+      "imports": [
+        "TargetThinPressure.Rows"
+      ]
+    },
+    "TargetThinPressure.Resolvent": {
+      "originalSourceSHA256": "1af2b13dba3fab47e3d3cf36f678157e9fa9296858940c0d416d573c11ac5f31",
+      "sourceSHA256": "d3d701098c1b5494ba49c337afb7c49f9edee58005197f98438d63a5353fd153",
+      "imports": [
+        "TargetThinPressure.Contraction"
+      ]
+    },
+    "TargetThinPressure.Gram": {
+      "originalSourceSHA256": "232ec3d4ac5e60c9026c4486cc4727ec541a5061b4a74fdeb7201ea6e8d4f1e9",
+      "sourceSHA256": "26e60c165f83b55af87a535dc90320e51b29144b41b4bb0af7fc8fb7620461d4",
+      "imports": [
+        "TargetThinPressure.Resolvent"
+      ]
+    }
+  },
+  "receipts": {
+    "TargetThinPressure.Determinant": {
+      "module": "TargetThinPressure.Determinant",
+      "sourceSHA256": "59112872e0c88e3cd10d9d5c49e789b0894ace3ab9fa8283ceac07844174f9b8",
+      "logSHA256": "0333f23f1f234cdc7ae91f4e115aab6cd48f90bddf991a1ba270685009cff803",
+      "objectSHA256": "ba2eefd915bd0b704c3a5031e693e8de80951445c7891c165b34f8fc88c3b207",
+      "exit": 0,
+      "wallSeconds": 103.6755908769992
+    },
+    "TargetThinPressure.Rows": {
+      "module": "TargetThinPressure.Rows",
+      "sourceSHA256": "f2a418a2207e68b7aaf35f15644c59441dc280f57a6cc789a9370974451bb80a",
+      "logSHA256": "0f7d3e427626895606e47d21637e9832b6cbd86733f04ef09d8d4d98c75bb435",
+      "objectSHA256": "cd16fab255030a07f486ab79ef2a20a40ed9a02898e04b4b71b428b1a3820a31",
+      "exit": 0,
+      "wallSeconds": 7.0129441899989615
+    },
+    "TargetThinPressure.Contraction": {
+      "module": "TargetThinPressure.Contraction",
+      "sourceSHA256": "ae26501255a382641f495af1b3e8ba9ae59b7fefea397d824d9f15978a985209",
+      "logSHA256": "d5ee512f736e3cf9fb920d23ab72f64490ed0cff634980215c8e133282998bfe",
+      "objectSHA256": "2fb5d3b877d598e993b8e7c6db2fe3040ad4e92bb219b4689eaf19186232e503",
+      "exit": 0,
+      "wallSeconds": 8.554396072999225
+    },
+    "TargetThinPressure.Resolvent": {
+      "module": "TargetThinPressure.Resolvent",
+      "sourceSHA256": "d3d701098c1b5494ba49c337afb7c49f9edee58005197f98438d63a5353fd153",
+      "logSHA256": "9ee7c67d5cdf84074f26953b0272f03958430c15d4c980dc0b0fb0d9846be61c",
+      "objectSHA256": "526e1db55eab28dc49b51b150574bbddd1039d0f61c4c99b68205097c5b17672",
+      "exit": 0,
+      "wallSeconds": 9.303894895998383
+    },
+    "TargetThinPressure.Gram": {
+      "module": "TargetThinPressure.Gram",
+      "sourceSHA256": "26e60c165f83b55af87a535dc90320e51b29144b41b4bb0af7fc8fb7620461d4",
+      "logSHA256": "8c27377dbb56b8f18771cf64b08cb1a62efb6372d7d25e1e3e8290f073de15b2",
+      "objectSHA256": "5db90bc58851f6caffa3e194dbfcaf4165690079c8f151d8b40480a7c73a0a7e",
+      "exit": 0,
+      "wallSeconds": 8.545918497002276
+    }
+  }
+}

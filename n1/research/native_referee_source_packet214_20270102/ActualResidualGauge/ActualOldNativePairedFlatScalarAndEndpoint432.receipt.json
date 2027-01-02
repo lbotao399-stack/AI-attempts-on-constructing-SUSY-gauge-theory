@@ -1,0 +1,18 @@
+{
+  "module": "ActualOldNativePairedFlatScalarAndEndpoint432",
+  "sourceSHA256": "323b4ef9cc19cf8fb0458b45e8771a2179ef4f14cd4ea6dd664ddb737c5e9418",
+  "logSHA256": "457a1cc557e61948aa595f61ee54a3cb2595a72975506218ecddecea9b446412",
+  "objectSHA256": "3446c5ed481489fcd3f3c9c399d26679edcafb55d0dba16f71a1be3e770034d7",
+  "directImportObjects": {
+    "ActualOldNativeFirstAlignedResolventShape432": null,
+    "ActualOldNativePurePhysicalSmoothCorrector432": null,
+    "ActualOldNativeBareProjectionPureExactShape432": null,
+    "ActualOldNativeBandProjectionPureScalar432": null,
+    "ActualOldNativeProjectionEndpoints432": "28b716525010c058312f08ae9017f8d84e62c54bd69b358155a05c6b8a4804a5",
+    "ActualOldNativeCompressionProductEndpoint432": "5c1aff1ed6aae0020ac3eb82ccae2bc8c78bec27bfa4cd13c9d1685f5f18ba9d",
+    "ActualOldNativeCompressionPureResidualZero432": "34ef328fecb7b64ef6958f94b80fb2f2aba44c5b917b4ba15aca815433bc5744",
+    "ActualOldNativePureScalarShape432": null
+  },
+  "exit": 0,
+  "wallSeconds": 6.410353561001102
+}

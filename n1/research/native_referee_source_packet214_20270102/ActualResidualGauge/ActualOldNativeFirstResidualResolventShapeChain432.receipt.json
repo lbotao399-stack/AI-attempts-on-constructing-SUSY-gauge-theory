@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeFirstResidualResolventShapeChain432",
+  "sourceSHA256": "d614044745ddd94cd8417b1954b1d5920c2b1b56ca19def5ae75a91e9a553ed0",
+  "logSHA256": "6c764a0aa71c7b3840ee61594c78cd64814187fb6be0dd299f5d36c738a4950e",
+  "objectSHA256": "8deaa1bc52aa82eca56bba355d1225e42f02cd1486ba2c50d241f06bc97583d8",
+  "directImportObjects": {
+    "ActualOldNativeFirstRawProductShapeChain432": "12d075903fbb57cb0f1e8bceefceac014b9173f7e3eb5ad5d55b84068a999c31"
+  },
+  "exit": 0,
+  "wallSeconds": 5.0107865019999736
+}
