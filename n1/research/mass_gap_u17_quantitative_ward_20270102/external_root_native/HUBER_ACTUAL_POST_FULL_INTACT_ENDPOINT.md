@@ -246,3 +246,33 @@ original signed numerical path covariance and actual read/shape
 square is still required for the corresponding compiler field.
 No factor involving later L(z), no presumed positivity of the
 full signed integrated denominator, and no score claim.
+
+## Exact recovered native endpoint donors
+
+The actual protected log implementation uses the compact asin
+factor with reversed quaternion vector. The tracked
+Step05ReboundCompactLogCore432 has the exact old angle-log right
+inverse actualOldCompactLogExp432, squared radius
+actualOldCompactLogVectorSq432 and angle<=π chord/2.
+ActualClipAsinPhysicalRebind432 proves the exact asin multiplier
+equals θ/sin θ on Re U00>1/2 and nonzero chord. The tracked
+ActualCompatibleSmoothClip432 explicitly gives actualClipVector in
+order [Im U00, Re U01, Im U01], so reversing it is exactly the
+old actual compact angle-log vector. At chord=0 the physical
+unit norm forces all three coordinates zero. Consequently on
+chord<1 these two logs agree, and the actual exp right inverse
+and radius<=2 chord follow. The additional native source
+ActualCorrectedPostCompactLogEndpointJan02 records this direct
+bridge, rather than reusing only the other-direction inverse
+log(exp(a))=a.
+
+The literal old ell selector tests q where
+tc*exp(registeredFaceDistance(p,q)/rsel)<2. By tracked
+ActualOldRetainedRelevant_iff432 these are the exact relevant
+face tests; the compact bound takes care of all other q. On
+the true complete remote coarse good hull, each relevant chord
+is <=tc, and the selector threshold is >=tc since distance>=0
+and rsel>0. Thus the actual raw retained flag is true. Native
+source ActualCorrectedPostEllSelectorJan02 applies precisely
+that tracked theorem to the literal ell keep. No evaluation
+of the raw flag on the identity-filled analytic extension.
