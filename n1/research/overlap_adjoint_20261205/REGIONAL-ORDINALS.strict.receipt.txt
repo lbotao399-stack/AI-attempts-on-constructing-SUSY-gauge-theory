@@ -1,0 +1,5 @@
+Lean 4.32.0, original reversed flatMap ordinal-erasure recurrences only
+EXIT=0; three standard-axiom reports; one unused simp lint warning, not warningAsError
+b30852685b58a0b491ad072fa0e403d6a5df317ea7134c8ce75a25d28bc48f29  ActualExplicitStrictRegionalOrdinalsJan02.lean
+ff468ff708cb52edeab3a7c21976250a0804d5f54a6f7d7a552425795b6cb9c1  REGIONAL-ORDINALS.strict.log
+Original native consumer bridge remains source-only; no U03 credit.
