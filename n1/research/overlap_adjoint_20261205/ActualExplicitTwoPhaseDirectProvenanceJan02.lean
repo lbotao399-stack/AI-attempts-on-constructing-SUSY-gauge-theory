@@ -24437,12 +24437,13 @@ integral bound or independently chosen Gaussian is needed. -/
 theorem actualExplicitMasterResolvedWeightedRootPriceFromJointJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
     (ρ:ℝ)(hρ:0<ρ)(odd:Mark→Bool)(c Kc ac:ℝ)(hBandη:0<C.η)(hBandK:0<C.K)
-    (hMeas:∀out:Finset (SignedSlot NS),AEStronglyMeasurable
-      (fun z:(Aσ anchor σ).used→ℝ=>
-        actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
-          (allClassMargins anchor σ ls) odd out z*
-        actualComplexDensity (actualHeldLocalPrecision (Aσ anchor σ).w
-          (Aσ anchor σ).rows (Aσ anchor σ).used y) β z) volume)
+    (hFactorMeas:Measurable (actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls
+      (actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χHard χOut CLout dOut χRare) (fun _=>1)))
+    (hAssignedMeas:∀out,Measurable (let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+      let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+      let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp
+      actualExplicitMasterLocalAssignedAtJan02 anchor σ p hp χHard χInt
+        (allClassMargins anchor σ ls) odd out d))
     (hJ:let A:=Aσ anchor σ
       Integrable (fun z=>(∑out:Finset (SignedSlot NS),ρ^out.card*‖actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
         (allClassMargins anchor σ ls) odd out z‖)*‖actualComplexDensity
@@ -24454,6 +24455,21 @@ theorem actualExplicitMasterResolvedWeightedRootPriceFromJointJan02(anchor:Key)(
     (∑out:Finset (SignedSlot NS),ρ^out.card*
       ‖actualExplicitMasterLocalResolvedIntegralJan02 anchor σ ls odd out‖)≤
       actualExplicitMasterCanonicalResolvedRootPriceJan02 anchor σ ls ρ c Kc ac hBandη hBandK:=by
+  let A:=Aσ anchor σ
+  let Q:=actualHeldLocalPrecision A.w A.rows A.used y
+  have hDensity:Measurable (actualComplexDensity Q β):=by
+    unfold actualComplexDensity originalRealQuadratic944
+    simp only [dotProduct,Matrix.mulVec,Pi.star_apply,star_trivial]
+    fun_prop
+  have hMeas:∀out:Finset (SignedSlot NS),AEStronglyMeasurable
+      (fun z:A.used→ℝ=>
+        actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+          (allClassMargins anchor σ ls) odd out z*actualComplexDensity Q β z) volume:=by
+    intro out
+    apply Measurable.aestronglyMeasurable
+    unfold actualExplicitMasterLocalWeightedAtJan02
+    dsimp only
+    exact ((hAssignedMeas out).mul hFactorMeas).mul hDensity
   have hI:=actualFiniteWeightedJointIntegrableJan02 volume
     (fun out z=>actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
       (allClassMargins anchor σ ls) odd out z)
@@ -24531,6 +24547,51 @@ theorem actualOutsideFreeMasterSliceCanonicalRootBoundJan02
       actualOutsideFreeMasterSliceCanonicalRootSumJan02 H root Acover ρ c Kc ac hBandη hBandK:=by
   exact actualOutsideFreeMasterSliceWeightedRootedMassBoundJan02 H root Acover ρ odd
     (fun l=>actualOutsideFreeMasterSliceCanonicalPriceJan02 l ρ c Kc ac hBandη hBandK) hLocal
+
+/-- Actual realized root mass is controlled by the literal
+canonical one-Used joint score at every selected trace.
+The two measurability receipts are the original factor Borel
+and assigned Borel inputs, not an arbitrary integrability
+or coefficient-oracle premise. Every per-output coefficient
+bound is now derived from that ONE physical joint R0. -/
+theorem actualOutsideFreeMasterSliceCanonicalRootFromJointJan02
+    (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))
+    (root:NativeSite M.val)(Acover ρ c Kc ac:ℝ)(hρ:0<ρ)(odd:Mark→Bool)
+    (hBandη:0<C.η)(hBandK:0<C.K)
+    (hFactor:∀l:actualOutsideFreeMasterStageSliceJan02,
+      let anchor:=actualOutsideFreeMasterSliceAnchorJan02 l
+      let σ:=actualOutsideFreeMasterSliceSignatureJan02 l
+      let ls:=actualOutsideFreeMasterSliceTraceJan02 l
+      Measurable (actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls
+        (actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χHard χOut CLout dOut χRare) (fun _=>1)))
+    (hAssigned:∀l:actualOutsideFreeMasterStageSliceJan02,∀out,
+      let anchor:=actualOutsideFreeMasterSliceAnchorJan02 l
+      let σ:=actualOutsideFreeMasterSliceSignatureJan02 l
+      let ls:=actualOutsideFreeMasterSliceTraceJan02 l
+      Measurable (let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+        let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+        let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp
+        actualExplicitMasterLocalAssignedAtJan02 anchor σ p hp χHard χInt
+          (allClassMargins anchor σ ls) odd out d))
+    (hJ:∀l:actualOutsideFreeMasterStageSliceJan02,
+      let anchor:=actualOutsideFreeMasterSliceAnchorJan02 l
+      let σ:=actualOutsideFreeMasterSliceSignatureJan02 l
+      let ls:=actualOutsideFreeMasterSliceTraceJan02 l
+      let A:=Aσ anchor σ
+      let f:=fun z=>(∑out:Finset (SignedSlot NS),ρ^out.card*
+        ‖actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+          (allClassMargins anchor σ ls) odd out z‖)*‖actualComplexDensity
+            (actualHeldLocalPrecision A.w A.rows A.used y) β z‖
+      Integrable f ∧ (∫z,f z)≤
+        actualOutsideFreeMasterSliceCanonicalPriceJan02 l ρ c Kc ac hBandη hBandK):
+    actualOutsideFreeMasterSliceWeightedRootedMassJan02 H root Acover ρ odd≤
+      actualOutsideFreeMasterSliceCanonicalRootSumJan02 H root Acover ρ c Kc ac hBandη hBandK:=by
+  apply actualOutsideFreeMasterSliceCanonicalRootBoundJan02 H root Acover ρ c Kc ac odd hBandη hBandK
+  intro l
+  exact actualExplicitMasterResolvedWeightedRootPriceFromJointJan02
+    (actualOutsideFreeMasterSliceAnchorJan02 l) (actualOutsideFreeMasterSliceSignatureJan02 l)
+    (actualOutsideFreeMasterSliceTraceJan02 l) ρ hρ odd c Kc ac hBandη hBandK
+    (hFactor l) (hAssigned l) (hJ l)
 
 /-- Actual finite stage rooted positive mass, over physical
 intrinsic trace labels ONCE. Positive physical cover weight is
