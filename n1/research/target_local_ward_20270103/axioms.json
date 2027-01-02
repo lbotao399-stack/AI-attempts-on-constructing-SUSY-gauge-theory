@@ -1,0 +1,948 @@
+{
+  "TargetLocalWard.inverse_arc": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.cross": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.pole": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.pole_val": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.reflectAxis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.pass_arc": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.hess": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.pull_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.pull_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.pull_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Edge": [],
+  "TargetLocalWard.Line": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Frame": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.links": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.links_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.turn_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.turn_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.hess_pull": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.linear_jet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.norm_linear_jet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.through_six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.quarter": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.quarter_val": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.next_pauli": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.next_arc": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.form": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.form_det": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.det_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.traceless_det": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.axis_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.sum_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.turn_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.links_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.cosine_jet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.cosine_direction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.norm_increment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.descend": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.down_to_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.lie": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.skew": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.trace_lie": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.rotation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.exponentiate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.expo_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.scalar_exp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.exp_eigen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.paired": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.pass_lie": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.pass_exp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.turn_expo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.exp_arc": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.exp_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Chart": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.ordered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.exponential": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.agree_on_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.readField": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.PatchLaw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.of_invariant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.half_turn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.gradient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.gauge_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.BasedLaw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.based": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Matched": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.sweep": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.sweep_eval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.sliding": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.neg_fixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.first_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.first_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.off_diagonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.deficit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.class_function": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.deficit_arc": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.deficit_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.exchange": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.same_colour": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.sum_colour": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.path": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.path_gauge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.periodic": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.circle": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.circle_law": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.path_constant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.circle_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.first_matched": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.right_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.left_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Smooth.mul": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Smooth.inv": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Smooth.read": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.smooth_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.smooth_link": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.common_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.independent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Route": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Route.hol": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Route.period": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Route.gauge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Route.localizes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Route.smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.OnGradient": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.based_first": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.ward_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.ward_left": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.smooth_path": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.circle_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.circle_hessian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.circle_positive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Lifted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.misses": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.successor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.lifted_of_misses": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Route.telescopes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Route.evaluate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Route.probe": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Route.probe_law": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Route.probe_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Route.square": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.horizontal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.after_removal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.based_remove": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.component": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.root": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.root_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.spoke": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.circuit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.shift_period": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.move_start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.potential": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.circuit_eval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.exact_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.exact_iff_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.directional": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.on_lift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.directional_on": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.lift_small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.lift_from_start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.lift_box": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.lift_interval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.flatten": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.flatten_grad": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.flatten_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.local_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.local_based": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.tile": [
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.tileTrace": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.tile_law": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.tile_lift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.tile_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.ramp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.tile_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.affine_pair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.Oscillation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.at_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.quadratic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.zero_slope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.detector": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.detects_law": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.detects_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.detects_smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.detects_axis": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.detects_all": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.fromRows": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.fromRows_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.dot_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.fromRows_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.fromRows_osc": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.response": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.physical_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.detects_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.detects_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.detects_positive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.universal_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.short_scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.residue": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.residue_exact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.member_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.residue_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.dominated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.direction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.axis_matched": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.lift_exact": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.four_tests": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.lift_universal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalWard.pulled_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
