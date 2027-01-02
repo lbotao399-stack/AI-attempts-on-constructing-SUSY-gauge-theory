@@ -1,0 +1,47 @@
+# Literal current native owner: coherent energy to hNum
+
+This packet closes the aggregate receiver interface, not the current
+fully generated stationary analytic source. Native coimport is
+unresolved and no strict replay or score change is claimed.
+
+The original coherent EnergyReentry source at blob
+5586281629f0ac6eed3786d1403c273a351e045c (historical receipt attached
+in its original packet) uses exactly the six raw row families
+X(h).eval, the actual inner union masks, and the original H200
+annulus. Its proof discharges the three aggregate receipts. With
+s=nativeOwnerCount and c0 the original local price, these are
+E=c0 t² s, Loss=c0 t² s/4, c=c0/2. The per-channel hLocal
+is summed by the original inner union theorem; the weighted
+annular row theorem uses one complete original normalized sum
+over the same channels. Thus E-Loss≥c t² s, with no independent
+second seed budget.
+
+The attached source composes that exact donor with our direct native
+likelihood receiver at source blob 37a67145ef1cbcbab00d671daab50911ff7b16c2.
+The input current is the actual paper-weighted La+f and the original
+mean is untouched. Only a selected row must coincide with the
+sqrt(w)-weighted proof-only affine residual: in the original
+negativeAffine sum, an unselected occurrence vanishes identically.
+This fixes the previous too-strong full-vector equality, which
+would require a zero/inactive physical row to equal the true
+unselected nonlinear residual. Use actual true residual for the
+proof-only unselected extension; this does not change the numerical
+owner chart, determinant, normalizer, mean, or row roster.
+
+Apply the original hLocal, residual, carry, mismatch, defect and
+delay receipts on the SAME actual current held X and actual
+selected row geometry. The current native likelihood observes
+the raw physical field and selected tags through its literal
+tracked keys. Frozen scalar, profile, determinant, and query
+counts remain the actual original same-owner ancillary inputs.
+The proof pays their sum only at the final reduced c=c0/2, not
+the larger pre-annular c0. There is no independent normalization
+and no mass gap premise.
+
+Remaining: actual per-local physical source supplied in the live
+master by the exact signed current field/held window, original
+coherent weak/source receipts and all original valid branches;
+complete native coimport with original physical metadata; current
+joint positive-body/fit and full marked local source. This source
+is useful to remove free aggregate assumptions but does not supply
+these upstream inputs itself.
