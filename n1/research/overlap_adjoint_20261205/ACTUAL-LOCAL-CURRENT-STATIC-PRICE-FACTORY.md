@@ -216,3 +216,16 @@ The true current bound follows by absolute sum and no mean
 or Gaussian probabilistic estimate. This removes the previously
 explicit numerical support condition mathematically on the
 current actual source; native source replay remains pending.
+
+The direct compiler's original
+`actualExplicitMasterResolvedJointOutputMassPriceJan02` receiver now
+uses this explicit local current price in its statement and proof,
+rather than accepting an unconstrained vprice and a whole hCurrent
+pointwise assertion. It calls
+`actualExplicitMasterLocalCurrentStaticPriceBoundJan02` on the same
+A_sigma with genuine literal original ell-price, cutoff support,
+profile range, adjoint transport and based-value compact receipts.
+The refined weighted-grade source and actual physical stage proof of
+these original receipts remain part of all-depth closure. This is
+a source-only integration of the finite compact price, not a strict
+Lean pass or a claim of a small rooted mass.
