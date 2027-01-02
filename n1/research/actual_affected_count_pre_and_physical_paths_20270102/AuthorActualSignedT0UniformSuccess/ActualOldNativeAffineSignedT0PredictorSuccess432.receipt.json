@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAffineSignedT0BondCost432": "fe857c5a339d057199b22b3d0712fe62cfb1538070811867f022807b3b4a1bdd"
+  },
+  "exit": 0,
+  "logSHA256": "813c6c34622cc82a61af3f8679460c1987b76416286bcd145a6d48f9ee512911",
+  "module": "ActualOldNativeAffineSignedT0PredictorSuccess432",
+  "objectSHA256": "2b15744c7742a897c767f7c74b3380b4983e3a89162ea9cd5ae2359f9229c754",
+  "sourceSHA256": "578f1c2926b3f8e871c43cb6b4d46ab7e10c6a6c87a6c24247ec8434d7fd8aca",
+  "wallSeconds": 8.529183310005465
+}

@@ -1,0 +1,21 @@
+b1-resume/ActualOldNativeRatioAllLabelAbsolute432.lean:65:50: warning: This simp argument is unused:
+  Function.comp_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [tsum_fintype, ̲Fintype.sum_prod_type,F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵ ̲ap̵p̵l̵y̵,̵a̵ctualOldNativeRatioAllLabelDecode432,
+        actualOldNativeQuadraticRatioDecoder432, ̲f]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+b1-resume/ActualOldNativeRatioAllLabelAbsolute432.lean:66:46: warning: This simp argument is unused:
+  f
+
+Hint: Omit it from the simp argument list.
+  simp only [tsum_fintype, ̲Fintype.sum_prod_type, ̲Function.comp_apply,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲actualOldNativeRatioAllLabelDecode432,
+  ̵  ̵ ̵ ̵ ̵ ̵actualOldNativeQuadraticRatioDecoder432,̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeRatioAllLabelDecodeBijective432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRatioAllLabelAbsolute432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,17 @@
+b1-resume/ActualOldNativeMandatoryAffineEnergyBind432.lean:27:10: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵s̵,̵h̵f̵,̵h̵L̵]̵[̲h̲f̲,̲ ̲h̲L̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+b1-resume/ActualOldNativeMandatoryAffineEnergyBind432.lean:28:10: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵s̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeMandatoryAffineEnergyBind432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,6 @@
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalResidueAtLift432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalFineResidueShift432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

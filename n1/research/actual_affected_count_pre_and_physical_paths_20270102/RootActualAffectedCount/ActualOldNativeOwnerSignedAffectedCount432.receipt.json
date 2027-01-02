@@ -1,0 +1,27 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeCanonicalHeldInstalledOwnerComplex432": "5166854db6de7dc23aa45c53482556e662cd2974b1bb75b5836549c8e4878421",
+    "ActualOldNativeInstalledOwnerProfile432": "6e0d38d30499f5a709e7b04d8a5704609af33f7b6380ca9f9d38297d238adbf2",
+    "ActualOldNativeMandatoryProfileAnchorDiameter432": "83face4c2ac840cd3b8c996f571fd52c87e8f46cc94e6a2ccb48db13110aa716",
+    "ActualOldNativeSignedNoiseRelativeChordCore432": "5c5a9de0c0bab45a166cc7a7e649723b582bd8efdd9131183f88028432848aef",
+    "ActualOldNativeSignedOwnerAnchorIncidence432": "6adeaeae36ed5c15412e075c4120e0bd1116a59e9dd1b4db0788020583bb7c13",
+    "ActualOldNativeSignedParentMetric432": "096e1cfc7d61f3378df02ce69c896f9dd33425a8c07448dc0e1539ba020cc385",
+    "ActualOldNativeSignedPhysicalBoxDistance432": "fefa408e2c51b094f8d9cbfb8f5c9a978b9a19c2af3f54b2e2b452578925d651",
+    "ActualOldNativeStrongFineAtInner432": "1a2578b08a3a9ab51575ca6b769be2e17359071a2b6d867d62780d8054d69382",
+    "ActualOldNativeStrongNoiseAtInner432": "f2ba062e4cd9cf46eec2a239c41acd6513ce75dce16ab3859667b5a0b0625bcc",
+    "ActualOldNativeUnaffectedAnchor432": "45d9274dc03aecdb3b78e0df3110fe37f3b880023cb7ccfc9fc44cdf2703db82",
+    "ActualOldNativeWeakCutSupport432": "53837ca1ad28eadf4afed2135001c6be8ac7c8539b384b361ed37bcd7d3b425f",
+    "OriginalActualAffectedCoarseBoxPrice851": "7648460ce3563cb6faad87853d894aeb749c1db42ee119aba6960e2acc04b14a",
+    "OriginalActualAffectedNativeCoarseSource851": "024d97bd72c40fa135342730782de1c3fe804c3e9e0baead4906ffb3b6a0894c",
+    "OriginalActualCompleteFineReserve851": "b32a198b30435f72cb8825e1df21450bf801c8848368d8b951d1db59e3f467d4",
+    "OriginalActualNativeSelectorCut851": "d2562499fe096d3bca43bc340ac8a52c5d201c1bc43954685d4da82db215d63f",
+    "OriginalActualOwnerAnchorCount851": "4d00354ee2c03f4fca1c2c30802c71e8b46d123b9da8cbcdfe096f38d47c2069"
+  },
+  "exit": 0,
+  "logSHA256": "d1231e8e7865bb0df0671c29d8b8dcb2a78cb676eaf2436b77bae6831d97c636",
+  "module": "ActualOldNativeOwnerSignedAffectedCount432",
+  "objectSHA256": "7e4067f9236b10cbb7aafa770da1657b1f433c4db59c60004696ba2e8559c685",
+  "sourceSHA256": "c5a1b62a1fd04a6409340574bf3b087a9bed060992aa3f8d703223463704beb5",
+  "wallSeconds": 63.91909478099842
+}

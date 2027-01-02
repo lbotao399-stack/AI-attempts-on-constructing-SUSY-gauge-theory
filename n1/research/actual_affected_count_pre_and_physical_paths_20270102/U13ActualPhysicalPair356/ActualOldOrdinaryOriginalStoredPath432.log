@@ -1,0 +1,47 @@
+ActualOldOrdinaryOriginalStoredPath432.lean:81:72: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵O̵r̵i̵g̵i̵n̵a̵l̵S̵t̵e̵p̵E̵n̵d̵4̵3̵2̵,̵s̵i̵g̵n̵e̵d̵N̵e̵t̵,̵h̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲O̲r̲i̲g̲i̲n̲a̲l̲S̲t̲e̲p̲E̲n̲d̲4̲3̲2̲,̲ ̲s̲i̲g̲n̲e̲d̲N̲e̲t̲,̲ ̲h̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryOriginalStoredPath432.lean:85:72: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵O̵r̵i̵g̵i̵n̵a̵l̵S̵t̵e̵p̵E̵n̵d̵4̵3̵2̵,̵s̵i̵g̵n̵e̵d̵N̵e̵t̵,̵h̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲O̲r̲i̲g̲i̲n̲a̲l̲S̲t̲e̲p̲E̲n̲d̲4̲3̲2̲,̲ ̲s̲i̲g̲n̲e̲d̲N̲e̲t̲,̲ ̲h̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryOriginalStoredPath432.lean:81:93: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldOrdinaryOriginalStoredPath432.lean:85:93: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldOrdinaryOriginalStoredPath432.lean:81:93: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldOrdinaryOriginalStoredPath432.lean:85:93: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldOrdinaryOriginalStoredPath432.lean:80:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualOldOrdinaryOriginalStoredPath432.lean:84:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalPathAPNorm432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalRouteNet432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalCanonicalRouteEnd432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalAdjointEntry432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalTransportEntry432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

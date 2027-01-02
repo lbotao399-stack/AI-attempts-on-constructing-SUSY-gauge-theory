@@ -1,0 +1,1 @@
+Exact original physical centered mass analytic rebind: literal original Sheen/Single charge and actual physical sigma mass Gaussian equals one common i phase twist of analytic literal negative-J packed mass exponential. Combines p255 actual mass and p258 actual generator, no formal series or phase guessing. Strict EXIT0 two std3.
