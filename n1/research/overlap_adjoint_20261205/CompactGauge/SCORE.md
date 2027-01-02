@@ -1,6 +1,6 @@
 # Author score for compact gauge groups
 
-**72.2/100** · 75/103 obligations · 缺乏交叉检验
+**72.8/100** · 76/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. No independent credit is used. See [reopened claims](CHALLENGES.md).
 See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
@@ -12,7 +12,7 @@ See also the [separate SU(3) assessment](SU3.md).
 | A | 12 | 12 | 9/9 |
 | B | 12 | 12 | 21/21 |
 | C | 32 | 32 | 19/19 |
-| D | 6.4 | 16 | 12/20 |
+| D | 7 | 16 | 13/20 |
 | E | 9.8 | 20 | 14/24 |
 | F | 0 | 8 | 0/10 |
 
@@ -73,7 +73,7 @@ See also the [separate SU(3) assessment](SU3.md).
 | D02.2 | 0.8 | Accepted in [resolution.md](proofs/resolution.md), [central_graph.md](proofs/central_graph.md), [normalized.md](proofs/normalized.md) | 缺乏交叉检验 |
 | D03.1 | 0.2 | Accepted in [products.md](proofs/products.md), [endpoints.md](proofs/endpoints.md), [gluing.md](proofs/gluing.md), [neutral.md](proofs/neutral.md) | 缺乏交叉检验 |
 | D03.2.1 | 0.2 | Accepted in [products.md](proofs/products.md) | 缺乏交叉检验 |
-| D03.2.2 | 0.6 | Open | 缺乏交叉检验 |
+| D03.2.2 | 0.6 | Accepted in [physical_jets.md](proofs/physical_jets.md), [short.md](proofs/short.md), [wick.md](proofs/wick.md), [factors.md](proofs/factors.md), [rank.md](proofs/rank.md), [deletions.md](proofs/deletions.md), [equations.md](proofs/equations.md), [source_limit.md](proofs/source_limit.md) | 缺乏交叉检验 |
 | D04.1 | 0.2 | Accepted in [spectral.md](proofs/spectral.md), [paths.md](proofs/paths.md) | 缺乏交叉检验 |
 | D04.2 | 0.8 | Accepted in [joint_columns.md](proofs/joint_columns.md), [shells.md](proofs/shells.md), [mixed_jets.md](proofs/mixed_jets.md), [tiled_jets.md](proofs/tiled_jets.md), [source_limit.md](proofs/source_limit.md), [translations.md](proofs/translations.md), [positive_limit.md](proofs/positive_limit.md) | 缺乏交叉检验 |
 | D05 | 2 | Open | 缺乏交叉检验 |
