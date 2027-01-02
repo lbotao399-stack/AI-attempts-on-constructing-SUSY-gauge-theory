@@ -116,3 +116,19 @@ deterministic producer; the charged mass/zero-read rate for that
 complete emitted bank, and real coupled shooting on the original
 cut histories. The new source is candidate-only, and no proof
 of the interacting auxiliary fit follows from it.
+
+## 4. Actual direct-to-Gauss source registration
+
+ActualEvenDeterministicAssembly combines fullEvenDirectReceipt,
+completeEven_nondegree_sym (the actual residual and all three direct
+returns are handled; mint_p only uses degree two), completeEven_force_mono,
+muskEven, phantEven, and zealConeEven on the same Uphi, Tp and selected
+K'. Thus the required symmetry premises are sourced from actual native
+coefficient/degree equations and not a new Sym_P assumption of the
+combined bank. The actual Wisp/Arms outputs remain explicit at their
+native dewEven interface. The theorem type exhibits exact deterministic
+coordinates and tariff. The three actual direct receipts supply all
+listed fields, including their degree and Mono_W witnesses, in the
+same geometry. This new calling source is still a candidate. It does
+not by itself supply an existence theorem for the complete selected
+owner receipts, nor native compiler closure.
