@@ -1,6 +1,7 @@
 import ActualIntrinsicCanonicalRegionScalarNativeJan02
 import ActualIntrinsicStaticNativeLeafInputJan02
 import ActualIntrinsicNativeLeafReferenceTransportJan02
+import ActualCorrectedProtectedPostAnalyticJan02
 import ActualIntrinsicTracePhysicalChartJan02
 import ActualIntrinsicCompleteTraceIntegralJan02
 import ActualIntrinsicCanonicalRegionPriceReentryJan02
@@ -1775,6 +1776,145 @@ local notation "χout"=>χowner
 local notation "χhard"=>fun (_:Link N.val) u=>smallProfile χowner (2*(cchart*v.t)) u
 local notation "χint"=>fun (_:Link N.val) u=>smallProfile χowner (δInt*(v.t*Real.sqrt y)/8) u
 local notation "χrare"=>actualCorrectedDefaultRareProfileJan02 (n:=N.val) χowner δRare (v.t*Real.sqrt y)
+
+-- Actual short post worker uses the SAME original master
+-- physical path atoms and the SAME local chart. The raw
+-- bank alone is not the original physical D/SL value.
+local notation "postMasterX"=>centeredFineOfOriginal N C.gaugeStep.L C.cutF
+  (rawColumn C.gaugeStep.L (fun _=>1) (fun _=>1) F0 d0 χ)
+local notation "postMasterF"=>centeredFineOfOriginal N C.gaugeStep.L C.cutF oldFine
+local notation "postMasterW"=>centeredCoarseOfOriginal M C.cutC (fun _=>1)
+local notation "postRX"=>fineReadOfOriginal N C.gaugeStep.L C.cutF colRead
+local notation "postRF"=>fineReadOfOriginal N C.gaugeStep.L C.cutF
+  (correctedFineRead N M C.gaugeStep.L assigned F0 raw repair assignment coarse)
+local notation "postRC"=>coarseReadOfOriginal M C.cutC coarse
+local notation "postHull" u=>actualIntrinsicCanonicalPostHullRoleJan02 u
+local notation "postRadialFine" u z s=>actualCorrectedPostRadialFineJan02 An (postHull u) C.gaugeStep.L V z s
+local notation "postRadialCoarse" u s=>actualCorrectedPostRadialCoarseJan02 (postHull u) V s
+
+/-- Actual full unmasked short graph block on the filled
+physical root, path coordinate transport then original
+endpoint color undo. Same formula as original global master;
+all finite path keeps remain its literal physical source. -/
+def actualIntrinsicCanonicalPostGraphRadialEntryJan02
+    (i j:NS)(p:DP.Path i j)(z:An.used→ℝ)(s:ℝ)(wave:ℂ):ℂ:=
+  let u:PostRole:=some (.inl ⟨i,j,p⟩)
+  let U:=postRadialFine u z s
+  let W:=postRadialCoarse u s
+  let G:=actualCorrectedPostUnmaskedGraphJan02 T prior postRX postRF postRC U W wave
+  let H:=actualCorrectedPostGraphRawToFilledIsoJan02 T prior postRX postRF postRC U W
+    postMasterX postMasterF postMasterW ω wave
+  let si:=masterSlot (actualOldNativeAuthorCoarseSlot432 M C.cutC i)
+  let sj:=masterSlot (actualOldNativeAuthorCoarseSlot432 M C.cutC j)
+  actualCorrectedPostUndoEntryJan02 (postHull u) V C.cutC
+    si.1 sj.1 si.2 sj.2 (G.coeff si.1 sj.1 (H.shape si.1 sj.1 p.val))
+
+local notation "postFillLogIso" u z s wave=>actualCorrectedPostContourRootIsoJan02 T prior postRX postRF postRC
+    (postRadialFine u z s) (postRadialCoarse u s) postMasterX postMasterF postMasterW ω wave
+local notation "postFillLogKeep" u z s wave=>keepLog.map (postFillLogIso u z s wave).toEmbedding
+
+def actualIntrinsicCanonicalPostFillLogKeepEquivJan02(u:PostRole)
+    (z:An.used→ℝ)(s:ℝ)(wave:ℂ):
+    keepLog≃postFillLogKeep u z s wave:=by
+  classical
+  let e:=postFillLogIso u z s wave
+  refine ⟨fun p=>⟨e p.val,Finset.mem_map.mpr ⟨p.val,p.property,rfl⟩⟩,
+    fun q=>⟨e.symm q.val,?_⟩,?_,?_⟩
+  · obtain ⟨p,hp,he⟩:=Finset.mem_map.mp q.property
+    simpa [←he] using hp
+  · intro p;apply Subtype.ext;simp
+  · intro q;apply Subtype.ext;simp
+
+def actualIntrinsicCanonicalPostFilledScalarJan02(u:PostRole)
+    (z:An.used→ℝ)(s:ℝ)(wave:ℂ):PathMatrix PS PS:=
+  let U:=postRadialFine u z s
+  let W:=postRadialCoarse u s
+  let Scl:=actualCorrectedSclUnmaskedSelectedJan02 S meshes W v X3 X4
+    SclKeep SclWeight SclWeightNonneg
+  actualCorrectedPostUnmaskedScalarJan02 T prior postRX postRF postRC U W
+    priorScalar keepRi keepJi keepRo keepJo wave lo hi
+    (postFillLogKeep u z s wave) Scl
+
+def actualIntrinsicCanonicalPostFilledLogJan02(u:PostRole)
+    (z:An.used→ℝ)(s:ℝ)(wave:ℂ):PathMatrix PS PS:=
+  let U:=postRadialFine u z s
+  let W:=postRadialCoarse u s
+  let A:=actualCorrectedPostUnmaskedContourJan02 T prior postRX postRF postRC U W wave
+  let Af:=actualCorrectedPostUnmaskedFlatContourJan02 T prior postRX postRF postRC U W wave
+  actualPhysicalContourScalarFiniteBank A Af
+    (fun i=>actualCorrectedPostUnmaskedContourPairJan02 T prior postRX postRF postRC U W wave i i)
+    C.gaugeStep.L C.cutC lo hi (postFillLogKeep u z s wave)
+
+local notation "postBaseLog"=>actualPhysicalContourScalarFiniteBank BM.contour flatM pairM
+  C.gaugeStep.L C.cutC lo hi keepLog
+
+def actualIntrinsicCanonicalPostFilledLogShapeJan02(u:PostRole)
+    (z:An.used→ℝ)(s:ℝ)(wave:ℂ)(i j:PS):
+    postBaseLog.Path i j≃(actualIntrinsicCanonicalPostFilledLogJan02 u z s wave).Path i j:=
+  (actualIntrinsicCanonicalPostFillLogKeepEquivJan02 u z s wave).subtypeEquiv (fun p=>by rfl)
+
+def actualIntrinsicCanonicalPostFilledScalarShapeJan02(u:PostRole)
+    (z:An.used→ℝ)(s:ℝ)(wave:ℂ)(i j:PS):
+    Base.Path i j≃(actualIntrinsicCanonicalPostFilledScalarJan02 u z s wave).Path i j:=
+  Equiv.sumCongr (Equiv.sumCongr (Equiv.sumCongr
+    (Equiv.sumCongr (Equiv.refl _) (Equiv.refl _))
+    (actualIntrinsicCanonicalPostFilledLogShapeJan02 u z s wave i j))
+      (Equiv.refl _)) (Equiv.refl _)
+
+/-- Same actual original regular closed scalar radial
+worker, with true Scl on filled W (not the raw V selected
+value), old I on U, outgoing R/J on W and paired Log
+raw-minus-flat. Regional scalar is never protected here. -/
+def actualIntrinsicCanonicalPostScalarRadialEntryJan02
+    (i:NS)(p:SP.Path i i)(z:An.used→ℝ)(s:ℝ)(wave:ℂ):ℂ:=
+  let u:PostRole:=some (.inr ⟨i,p⟩)
+  let si:=actualOldNativeAuthorCoarseSlot432 M C.cutC i
+  match p with
+  | .inl q=>(actualIntrinsicCanonicalPostFilledScalarJan02 u z s wave).coef si si
+      ((actualIntrinsicCanonicalPostFilledScalarShapeJan02 u z s wave si si) q)
+  | .inr _=>0
+
+def actualIntrinsicCanonicalPostOuterProfileJan02(u:PostRole)(z:An.used→ℝ):ℝ:=
+  let h:=postHull u
+  actualCOuterProductDirect An h C.gaugeStep.L V
+    (actualCorrectedPostFreshArgsJan02 h) (fun u=>χowner (u^2)) (actualCOuterRadius CLout dOut (b:ℝ) v) z
+
+def actualIntrinsicCanonicalPostHardProfileJan02(u:PostRole)(z:An.used→ℝ):ℝ:=
+  actualOldOccupiedHardProduct432 An χhard
+    (actualIntrinsicCanonicalPostRawHardArgumentsRoleJan02 u) z
+
+/-- Actual original protected graph/scalar grade at ζ=1.
+DO NOT substitute raw numerical D/SL: on long/failed raw
+hard multiplies the same actual entry. Short evaluates the
+original unmasked radial fill and wave split with one
+outer squared profile. Regional scalar keeps raw exactly.
+This changes no numerical path label or finite cutoff. -/
+def actualIntrinsicCanonicalProtectedGraphJan02(ζ:ℂ):
+    ActualHeldPathFamily (An.used→ℝ) NS NS:=
+  ⟨DP,fun z i j p=>
+    let u:PostRole:=some (.inl ⟨i,j,p⟩)
+    let raw:=Dnum.coeff z i j p
+    if actualIntrinsicCanonicalPostShortRoleJan02 u then
+      actualCorrectedPostShortGradeJan02 (actualIntrinsicCanonicalPostGraphRadialEntryJan02 i j p z)
+        (actualIntrinsicCanonicalPostOuterProfileJan02 u z) ω ζ
+    else (actualIntrinsicCanonicalPostHardProfileJan02 u z:ℂ)*raw⟩
+
+def actualIntrinsicCanonicalProtectedScalarJan02(ζ:ℂ):
+    ActualHeldPathFamily (An.used→ℝ) NS NS:=
+  ⟨SP,fun z i j p=>
+    let raw:=SLnum.coeff z i j p
+    if h:i=j then
+      let p':SP.Path i i:=cast (congrArg (SP.Path i) h.symm) p
+      let u:PostRole:=some (.inr ⟨i,p'⟩)
+      if actualIntrinsicCanonicalPostRegularCandidateRoleJan02 u=false then raw
+      else if actualIntrinsicCanonicalPostShortRoleJan02 u then
+        actualCorrectedPostShortGradeJan02 (actualIntrinsicCanonicalPostScalarRadialEntryJan02 i p' z)
+          (actualIntrinsicCanonicalPostOuterProfileJan02 u z) ω ζ
+      else (actualIntrinsicCanonicalPostHardProfileJan02 u z:ℂ)*raw
+    else raw⟩
+
+local notation "Dprotected"=>actualIntrinsicCanonicalProtectedGraphJan02 1
+local notation "SLprotected"=>actualIntrinsicCanonicalProtectedScalarJan02 1
 variable (odd:Mark→Bool)
 variable (priorRaw:Config N.val→Q→Finset Mark→Basis→ℂ)
 variable (priorPrice:Config N.val→Q→Finset Mark→Basis→ℝ)
@@ -1910,7 +2050,7 @@ def actualIntrinsicCanonicalCompleteLocalOptionJan02:Option (CoeffExt (Out:=Sign
     nOwners KPacking nK axialDecode member decode δF δQ δQle
     (actualExplicitOuterSampleSiteTagJan02 sample) (actualExplicitOuterSampleBondTagJan02 sample)
     j0 β χowner rho δ Wscale cchart χout CLout dOut nOpt stages potential Cj Cdecl CExt CHull χhard χrare
-    Dnum SLnum nRows nRare v.t χint priorP Wnum0 nLabels nWords 0
+    Dprotected SLprotected nRows nRare v.t χint priorP Wnum0 nLabels nWords 0
     (fun z=>Wnum z) nAgree nOpen nPair odd CanonicalEvent hitQ guardMargin
 
 /-- Exact analytic receipt type of the final producer, factored
