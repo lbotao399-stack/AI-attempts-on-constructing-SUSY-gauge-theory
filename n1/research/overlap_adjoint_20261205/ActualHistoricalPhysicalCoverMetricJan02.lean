@@ -1,4 +1,5 @@
 import OriginalActualGeneratedSeedGeometry851
+import OriginalActualNativeFaceSelectorBall851
 import ActualComparisonCanonicalCAR432
 import ActualHistoricalChronologicalThresholdJan02
 
@@ -149,6 +150,27 @@ theorem actualHistoricalCoverAlwaysExistsJan02(b:ℕ)(X:Finset NS):
   unfold actualHistoricalCoverWitnessJan02
   rw [actualHistoricalFullCoverUnionJan02]
   exact ⟨Finset.subset_univ _,actualHistoricalTorusNNConnectedJan02⟩
+
+/-- Actual minimum connected cover pays the entire finite support
+cardinality. The modular ball cardinal bound is the original
+native displacement box injection (not an injective torus
+parametrization assumed globally). -/
+theorem actualHistoricalCoverSupportCardJan02(b:ℕ)(X:Finset NS):
+    X.card≤(2*b+1)^4*actualHistoricalCoverNumberJan02 b X:=by
+  classical
+  obtain ⟨K,hK,hW⟩:=actualHistoricalCoverNumberWitnessJan02 b X
+    (actualHistoricalCoverAlwaysExistsJan02 b X)
+  have hBall:∀x:NS,(actualHistoricalPhysicalBallJan02 b x).card≤(2*b+1)^4:=by
+    intro x
+    apply (Finset.card_le_card (show actualHistoricalPhysicalBallJan02 b x⊆
+      XuGap.ActualNativeFaceSelectorBall851.actualSiteBall b x from fun y hy=>
+        XuGap.ActualNativeFaceSelectorBall851.distInBall b x y (Finset.mem_filter.mp hy).2)).trans
+    exact XuGap.ActualNativeFaceSelectorBall851.ballCard b x
+  calc
+    _≤(actualHistoricalCoverUnionJan02 b K).card:=Finset.card_le_card hW.1
+    _≤∑x∈K,(actualHistoricalPhysicalBallJan02 b x).card:=Finset.card_biUnion_le
+    _≤∑x∈K,(2*b+1)^4:=Finset.sum_le_sum fun x _=>hBall x
+    _=_:=by simp [←hK,Nat.mul_comm]
 
 /-- On the physical previous/current fine lattice the label
 support is a set of actual Site values. Reindex by the exact

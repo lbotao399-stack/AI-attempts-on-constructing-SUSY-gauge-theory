@@ -1,3 +1,4 @@
+import OriginalActualCenteredCellLabelCount851
 import ActualCanonicalR0RealProductJan02
 import ActualFiniteWeightedJointIntegrabilityJan02
 import ActualLemma11UsedComponentGaussian432
@@ -246,6 +247,7 @@ open XuGap.ActualCommonTreeGauge851 XuGap.ActualOriginalMaskFrozenCommonFineJan0
 open Step17Source.Occupied.HardTwo Step17Source.Occupied.Reindex
 open Step17Source.Occupied.Marked.MeasuredOldOrdinaryHeld
 open Step17Source.Occupied.Marked.MeasuredOldOrdinaryFinite
+open XuGap.ActualCenteredCellLabelCount851
 open XuGap XuGap.Sprint19 XuGap.ActualGeneratedAffineMask851
   XuGap.ActualGeneratedSeedGeometry851 XuGap.ActualFiniteSU2OverlapU01
   XuGap.ActualPhysicalRowPriceBinding851 XuGap.ActualSelectedGramWindowBinding851
@@ -18399,6 +18401,76 @@ def actualExplicitMasterCanonicalResolvedRootPriceJan02(anchor:Key)(σ:Signature
       ((actualExplicitMasterRareLinkSetJan02 σ p).card:ℝ))))^(1/4:ℝ)*
     (ENNReal.ofReal (Sc^2*Real.exp (3/4)))^(1/2:ℝ)
   (ENNReal.ofReal ((‖β‖/β.re)^((Fintype.card A.used:ℝ)/2))*price).toReal
+
+/-- Actual selected Used dimension is counted from the true
+registered window center and literal original centered
+parent+child decomposition. There is no volume count and no
+new independent per-color ambient coordinate in the price. -/
+theorem actualExplicitMasterUsedDimensionFromSupportJan02(anchor:Key)(σ:Signature):
+    Fintype.card (Aσ anchor σ).used≤
+      (12*C.gaugeStep.L^4)*σ.support.card:=by
+  classical
+  let L:=C.gaugeStep.L
+  let f:(Aσ anchor σ).used→
+      {x:NativeSite M.val//x∈σ.support}×(Fin 4→Fin L)×Fin 4×Fin 3:=
+    fun i=>⟨⟨nativeCenteredParent (m:=M.val) L (wMaster.loc i.val).1.1,
+      actualExplicitMasterClassWindowSupportJan02 anchor σ i.val i.property
+        (wMaster.loc i.val) (wMaster.center i.val)⟩,
+      nativeChildOffset L C.gaugeStep.hL (wMaster.loc i.val).1.1,
+      (wMaster.loc i.val).1.2,(wMaster.loc i.val).2⟩
+  have hf:Function.Injective f:=by
+    intro i j h
+    apply Subtype.ext
+    apply wMaster.loc.injective
+    have hp:nativeCenteredParent (m:=M.val) L (wMaster.loc i.val).1.1=
+        nativeCenteredParent (m:=M.val) L (wMaster.loc j.val).1.1:=
+      congrArg (fun z=>(z.1:NativeSite M.val)) h
+    have hchild:nativeChildOffset L C.gaugeStep.hL (wMaster.loc i.val).1.1=
+        nativeChildOffset L C.gaugeStep.hL (wMaster.loc j.val).1.1:=
+      congrArg (fun z=>z.2.1) h
+    have hs:(wMaster.loc i.val).1.1=(wMaster.loc j.val).1.1:=
+      nativeCenteredDigitInjective L C.gaugeStep.hL C.hNM (Prod.ext hp hchild)
+    exact Prod.ext (Prod.ext hs (congrArg (fun z=>z.2.2.1) h))
+      (congrArg (fun z=>z.2.2.2) h)
+  have hCard:=Fintype.card_le_of_injective f hf
+  calc
+    _≤Fintype.card ({x:NativeSite M.val//x∈σ.support}×(Fin 4→Fin L)×Fin 4×Fin 3):=hCard
+    _=(12*C.gaugeStep.L^4)*σ.support.card:=by
+      simp [Fintype.card_pi,L] <;> ring
+
+/-- Genuine complex normalization loss is paid by the true
+component cover cardinality, not an independent per-role
+Gaussian. The actual narrow beta disk supplies the ratio cap. -/
+theorem actualExplicitMasterComplexLossFromSupportJan02(anchor:Key)(σ:Signature)
+    (ε:ℝ)(hε:0≤ε)(hβ:0<β.re)(hDisk:‖β‖/β.re≤Real.exp ε):
+    (‖β‖/β.re)^((Fintype.card (Aσ anchor σ).used:ℝ)/2)≤
+      Real.exp (6*(C.gaugeStep.L:ℝ)^4*(σ.support.card:ℝ)*ε):=by
+  have hCard:(Fintype.card (Aσ anchor σ).used:ℝ)≤
+      12*(C.gaugeStep.L:ℝ)^4*(σ.support.card:ℝ):=by
+    exact_mod_cast actualExplicitMasterUsedDimensionFromSupportJan02 anchor σ
+  calc
+    _≤(Real.exp ε)^((Fintype.card (Aσ anchor σ).used:ℝ)/2):=
+      Real.rpow_le_rpow (div_nonneg (norm_nonneg _) hβ.le) hDisk (by positivity)
+    _=Real.exp (ε*((Fintype.card (Aσ anchor σ).used:ℝ)/2)):=by rw [Real.exp_mul]
+    _≤_:=Real.exp_le_exp.mpr (by nlinarith [mul_le_mul_of_nonneg_left hCard hε])
+
+/-- The actual minimum connected coarse cover pays the complete
+complex trial normalization loss, in the same fixed class.
+The genuine small disk must make the displayed rate fit the
+original spare cover reserve before the common fit. -/
+theorem actualExplicitMasterComplexLossFromCoverJan02(anchor:Key)(σ:Signature)
+    (b:ℕ)(ε:ℝ)(hε:0≤ε)(hβ:0<β.re)(hDisk:‖β‖/β.re≤Real.exp ε):
+    (‖β‖/β.re)^((Fintype.card (Aσ anchor σ).used:ℝ)/2)≤
+      Real.exp (6*(C.gaugeStep.L:ℝ)^4*(2*(b:ℝ)+1)^4*
+        (actualHistoricalCoverNumberJan02 b σ.support:ℝ)*ε):=by
+  have hc:(σ.support.card:ℝ)≤(2*(b:ℝ)+1)^4*
+      (actualHistoricalCoverNumberJan02 b σ.support:ℝ):=by
+    exact_mod_cast actualHistoricalCoverSupportCardJan02 b σ.support
+  exact (actualExplicitMasterComplexLossFromSupportJan02 anchor σ ε hε hβ hDisk).trans
+    (Real.exp_le_exp.mpr (by
+      have h:=mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_left hc
+        (show 0≤6*(C.gaugeStep.L:ℝ)^4 by positivity)) hε
+      nlinarith))
 
 /-- Exact literal real factorization of the k=0 canonical
 physical R0. The original single Gaussian ratio fourth root
