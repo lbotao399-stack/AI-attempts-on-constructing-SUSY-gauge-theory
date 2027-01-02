@@ -1,0 +1,21 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativePostAttachRoleCore432.lean:25:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativePostAttachNumericTokenMemOfRole432`:
+  [NeZero n]
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativePostAttachRoleCore432.lean:49:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativePostAttachHeldScalarMemOfRole432`:
+  [NeZero n]
+  [NeZero m]
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] [NeZero m] [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativePostAttachNumericTokenMemOfRole432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativePostAttachHeldScalarMemOfRole432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

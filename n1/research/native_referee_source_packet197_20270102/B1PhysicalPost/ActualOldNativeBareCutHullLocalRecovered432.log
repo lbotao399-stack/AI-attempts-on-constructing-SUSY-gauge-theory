@@ -1,0 +1,68 @@
+'XuGap.ActualReplicaParent851.coordAdvance' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeBareCutHullLocalRecovered432.lean:30:22: warning: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵i̵n̵.̵v̵a̵l̵_̵a̵d̵d̵,̵F̵i̵n̵.̵v̵a̵l̵_̵o̵n̵e̵,̵Z̵M̵o̵d̵.̵n̵a̵t̵C̵a̵s̵t̵_̵m̵o̵d̵]̵[̲F̲i̲n̲.̲v̲a̲l̲_̲a̲d̲d̲,̲ ̲Z̲M̲o̲d̲.̲n̲a̲t̲C̲a̲s̲t̲_̲m̲o̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeBareCutHullLocalRecovered432.lean:51:43: warning: This simp argument is unused:
+  List.count_cons
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵i̵g̵n̵e̵d̵N̵e̵t̵,̵h̵,̵L̵i̵s̵t̵.̵c̵o̵u̵n̵t̵_̵c̵o̵n̵s̵]̵[̲s̲i̲g̲n̲e̲d̲N̲e̲t̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeBareCutHullLocalRecovered432.lean:54:43: warning: This simp argument is unused:
+  List.count_cons
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵i̵g̵n̵e̵d̵N̵e̵t̵,̵h̵,̵L̵i̵s̵t̵.̵c̵o̵u̵n̵t̵_̵c̵o̵n̵s̵]̵[̲s̲i̲g̲n̲e̲d̲N̲e̲t̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeBareCutHullLocalRecovered432.lean:51:64: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeBareCutHullLocalRecovered432.lean:54:64: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeBareCutHullLocalRecovered432.lean:51:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeBareCutHullLocalRecovered432.lean:51:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeBareCutHullLocalRecovered432.lean:54:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeBareCutHullLocalRecovered432.lean:54:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeBareCutHullLocalRecovered432.lean:151:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeBareSiteBlockMul432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeBareCutHullLocalRecovered432.lean:218:42: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵B̵a̵r̵e̵S̵i̵t̵e̵B̵l̵o̵c̵k̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵x̵y̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲B̲a̲r̲e̲S̲i̲t̲e̲B̲l̲o̲c̲k̲4̲3̲2̲,̲ ̲h̲x̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.ActualOldNativeBareBlockRange432.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldNativeBareBlockRange432.pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeBareCutHRange432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeBareCutSlackRange432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeBareCutCappedPowerBlockLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,124 @@
+[
+  {
+    "module": "ActualOldNativeColorOutputGraphRead432",
+    "sourceSHA256": "cbbe0128eafffd2c81d251a12bb292e7d2636d6b80049bb463743edec2765cd1",
+    "logSHA256": "582e835b1a1a06d71f1cb42aa380eee6643fd8fe3a2432de31c0972202edbd4a",
+    "objectSHA256": "f179ced73d5d938d552bdb7f8374ae4ed596269b6bfafa46f7ebc47670e7cbad",
+    "axiomReports": 3,
+    "imports": [
+      "ActualOldNativePhysicalWickPrimitiveAlgebra432",
+      "ActualCountablePathReadAgreement432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeColorGroupedOutputGraphRead432",
+    "sourceSHA256": "c2363db3c78e5c4ca34ab2bd1b48fc12c5f676285d5c5c52c6badabfb56d0e04",
+    "logSHA256": "387524cb56464c24479dfbf91e52f8b4a3f2123b41927d1da2d3eb655d788e04",
+    "objectSHA256": "90564580d2822d6c5e89cb381b9873ad82ee42d4e9f29d4d1e2b16bd11bfaee5",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeGroupedBandPaths432",
+      "ActualOldNativePhysicalWickPrimitiveAlgebra432",
+      "ActualCountablePathReadAgreement432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeHeldFiniteColorPathCoeffRead432",
+    "sourceSHA256": "4c9b87c92fdc50b7830ee66c0fb584c4ec07a59952ea5a73a0dcfe023243f8dd",
+    "logSHA256": "150e22a7d58712fd8042282e502093629f3d61922754f52bff6b4cdcd3f956f1",
+    "objectSHA256": "f204f2549a81762ab98077ec8286bf772d94fa40f9e3b2f5220ec97c9118bb25",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeHeldFiniteColorPath432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeSelectedPostOrderedProduct432",
+    "sourceSHA256": "a9c12bb69aec6ce178d65f131a1b4e1a5d00e7fe494b437c2c1d18c22039b8b2",
+    "logSHA256": "eb9f9af368b6329fb82ec482653afc51be52a4ecaa8153540f00b27df669ee18",
+    "objectSHA256": "5ede511142ea0df14d3d121777efba45e822f1fe580fc634d913aa24a48030b8",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeSelectedPostRoleCore432",
+      "ActualOldPostWordKernel432"
+    ]
+  },
+  {
+    "module": "ActualOldLocalSelectedPostFullIntegratedPrice432",
+    "sourceSHA256": "d94381962b130d77b1709d2620ba46ec3d5b3a72851f44f03b8502503d64711a",
+    "logSHA256": "42f3f682822dbc66ac79032bc469f881012830449eef340ed0d72f83a416d729",
+    "objectSHA256": "09da419d225e5a886ac66fe9dcf6108318184650748ffc5a7b78abc88b2c3c59",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldPostWordKernel432",
+      "ActualOldLocalSelectedAssignmentIntegratedFullSignedFromCovarianceOwners432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeRootLogPathRead432",
+    "sourceSHA256": "3895bc9ba08e6c696132c715a3e080ab6dfc695dd6c799268dc1294639ff0522",
+    "logSHA256": "c2a508db2573ed2a71b58762edeed7a31c21f57f031f502fa6f4b01fe5a34e74",
+    "objectSHA256": "461d5fd83aeb81a66f7335e06876f7f17b0f6589d6bf15d153d80d88093ac154",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeFirstAlignedResolventShape432",
+      "Mathlib.Analysis.SpecialFunctions.Complex.Log"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstPhysicalContourFiniteBank432",
+    "sourceSHA256": "12ff28dd03f7c22992ef9fa93ec98d72a31b07b71ba025b020cd1ad22f329729",
+    "logSHA256": "05a59a95d734ea235b980e4e96c271aed79bf1ee2acf4a1675f76aeeb28e9dfe",
+    "objectSHA256": "335650b590633c57082b6d9546367daab82433698422125d1703fb5790503569",
+    "axiomReports": 3,
+    "imports": [
+      "ActualOldNativeRootLogPathRead432"
+    ]
+  },
+  {
+    "module": "ActualOldNativePhysicalWickTransportAgreement432",
+    "sourceSHA256": "ce841219b50797d3bea36d168985deaece2fe7a6e21835a0fff16aa4c0e6b18b",
+    "logSHA256": "35c0128b06453c9a03bc1d32bf434366caec1da24f5df7bf14afc6247e788513",
+    "objectSHA256": "bbea025fb0413a813a78ace34d8328e82fc0dfe2e57376d84d0e66390f869afe",
+    "axiomReports": 3,
+    "imports": [
+      "ActualOldNativeFirstPathShapes432",
+      "ActualCountablePathReadAgreement432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeBandProjectionRead432",
+    "sourceSHA256": "8a5168b801e976f55760d3b520da9cf704dec83d2635db0d78a6bd03e5f637e7",
+    "logSHA256": "5ddb2ecad45a67e80caffc07d59f849eb0cac71468434c5e5d8d9070850f5701",
+    "objectSHA256": "0b8738904f4839423c3f8009cd16d04b5338965b5d33ef8761627f44929fc3a6",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativePhysicalWickTransportAgreement432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeBareCutHullLocalRecovered432",
+    "sourceSHA256": "7226767d530579608b63ebbc51db62c859656e364c6b9952a2dcf999a24c9f91",
+    "logSHA256": "4f42e0a8bda61c319cbe8c0878a924e9af34ec64babc6049327c21bf99ba3219",
+    "objectSHA256": "5e1756de9714d899aaabcca91fd673cb00a58539850f61fd1bd77fd7ce2cf12e",
+    "axiomReports": 6,
+    "imports": [
+      "ActualOldNativeBareCutProjectionPaths432",
+      "OriginalActualNativeGroupedPathPrice851",
+      "Mathlib.Data.ZMod.ValMinAbs"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstAlignedGroupedGraph432",
+    "sourceSHA256": "d17b516293c1850dc98698cbee2bc9739c6056dd50f1396a5b8c8a31ffaeaf70",
+    "logSHA256": "1180ad7d12694344f0b482803ec32bf97c3cf5a169f3791664a28a3945c3c6c2",
+    "objectSHA256": "97af63515c02e9d281aee39a38d124af5f66ea7240a57fc29300d5b13ea44b1a",
+    "axiomReports": 3,
+    "imports": [
+      "ActualOldNativeColorOutputGraphRead432",
+      "ActualOldNativeColorGroupedOutputGraphRead432",
+      "ActualOldNativeFirstPhysicalContourFiniteBank432",
+      "ActualOldNativeFirstAlignedKTShape432"
+    ]
+  }
+]

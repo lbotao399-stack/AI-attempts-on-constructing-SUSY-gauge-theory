@@ -1,0 +1,44 @@
+[
+  {
+    "module": "ActualOldNativeSelectedBankReadInsert432",
+    "sourceSHA256": "39105c24585dfab71c0a1831060805f9397e94b534d5f59d4da58d85f0e81171",
+    "logSHA256": "5e3a03c985aef0d41140ac94d7199575f482702724406cb8775f33c2253af801",
+    "objectSHA256": "0f02df422a496dca9cdb1aaf338e79496b1d6f624305a8b579c8139c94cf010b",
+    "axiomReports": 3,
+    "imports": [
+      "ActualOldNativeOwnerOutputInsert432"
+    ]
+  },
+  {
+    "module": "ActualOldNativePostAttachRoleCore432",
+    "sourceSHA256": "f02edc4322f3cde3177fcbc5d8203e1efe7ad84a876684b97934835d977fb3a6",
+    "logSHA256": "7697b1b0f6b9f76c188ac37309d021321a3e94444e820560196888ac47998f18",
+    "objectSHA256": "2464b30126720693b72b86aadf4856c5e075f3f905d07a7710783f1b94eac4a8",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldCurrentReadPacketWindowCore432",
+      "ActualOldNativeSelectedPostRoleCore432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeCompressionRootTokenAnchor432",
+    "sourceSHA256": "c8aecd839e5a5b66720edf35989b591a250f4568cd5f6197531609753546a4c8",
+    "logSHA256": "9d183c4e5a82a6d0937ce2a1179540824007f2979f4612428f44807071541b8a",
+    "objectSHA256": "5a01b035cfdc63a917043c9f0ed17c12787cc889d2b11f20ae85f791e83a5099",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldCurrentReadPacketWindowCore432",
+      "ActualOldNativeFirstPhysicalContourFiniteBank432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeCurrentPacketDistinctComponentsCovZero432",
+    "sourceSHA256": "9490c35d92dbc9ed97be17f7924bcd998e7f991afd33bd7c9c9aa76057230fd9",
+    "logSHA256": "3aa68afc17abfc58ec10aaa27e50879eebd74ae615821ab3b9b3d975ac4e9379",
+    "objectSHA256": "98692515808d3075608b1e218c2f8cdc72e2a34032a373c305ea2e75b28702cd",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeCurrentPacketUsedUnion432"
+    ]
+  }
+]
