@@ -171,3 +171,55 @@ vacuum to obtain the literal expectation for all marks. The
 common factor exp(-β*p) / massIntegral N is *not* removed from
 unnormalized estimates. The finite positivity supplied by this
 lemma is not a quantitative relative or thermodynamic lower bound.
+
+## Compatibility with the previously constructed centered-source chart
+
+The companion exact ActualBilinearBasis source chooses the old charge
+C_o=-C_lit and changes variables λ_lit=i λ_o. This convention is
+identical to the direct literal coefficient convention: each raw degree
+k picks i^k from variables and i^k from the old Berezin-to-Fock map,
+which cancel for even k. In particular C_lit P_± λ_lit² becomes
+C_o P_± λ_o², and the independent -6 contact is unchanged. The
+existing NativeCenteredPair contact value is B(p,q)=C_o(q,p),
+whose contraction with C_o P_± is exactly -6. Subtracting B via the
+existing centered changeForm adds +6, canceling -6. This agrees
+with the direct raw dictionary and requires neither a new fitted
+contact nor an extra source phase. It is separate from the iB
+unitary color-coordinate choice that changes the native donor
+from -J to the literal +J. Do not apply λ rephasing twice.
+The four-axis seam pullback remains necessary for every individual
+odd insertion in the centered coordinate chart, including separated
+mixed products. The native physical period CSide m B = More m * B
+is even by Cube.natM, so the centered chart has exactly the expected
+antiperiodic wrap placement.
+
+## Actual source-level receiver decomposition
+
+The low-level physical seam theorem is now split into the following
+source receivers, deliberately avoiding any of the unbuilt expensive
+Vp929 import closure:
+- LiteralSeamKernel uses the actual compiled Paper.Step02 hopping,
+  wilson, hermitianWilson, overlap and the existing
+  YM.CF.projector_twist. The seam is a diagonal UNI; it commutes with
+  spin, conjugates forward shifts by the literal matrix entries, and
+  conjugates backward shifts because it is self-adjoint. The same
+  literal U is Regular for either cut; both finite Wilson band
+  estimates concern the regularity of U, not a continuum mass gap.
+- ActualSeamConcrete chooses zed from the four-dimensional product
+  of the exact ZMod seam coboundary, with actual unitStep and both
+  original seam positions.
+- LiteralSeam uses the actual Paper.Grassmann Gaussian substitution
+  and Berezin determinant theorems, proving arbitrary polynomials
+  and ordered-word coefficients with site sign pullback. No
+  nonsingularity assumption on the quadratic matrix.
+- LiteralCharge similarly uses i times identity and det(i I)=1
+  in the full component count divisible by four, yielding the
+  exact independent convention change for arbitrary polynomials.
+- OrderedRawCAR and PaperMasslessRead handle the native exterior
+  unitary and the literal adjoint basis, once native Fock/Index
+  objects are available. The marked ratio receiver depends only
+  on the already-existing Step03 finite positivity and the actual
+  weighted AE equality on nonzero physical cutoff support.
+
+These source modules are staged independently; only strict successful
+native/standalone replay licenses a claim of a verified theorem.
