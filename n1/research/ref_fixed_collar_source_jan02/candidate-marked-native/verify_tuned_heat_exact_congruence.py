@@ -43,7 +43,7 @@ def mul(f,g):
    q=a|b;out[q]=out.get(q,0)+(-1)**inv*c*d
  return out
 def expquad(A):
- F={(1<<i)|(1<<j):-A[i,j] for i in range(8) for j in range(i+1,8)}
+ F={(1<<i)|(1<<j):A[i,j] for i in range(8) for j in range(i+1,8)}
  out={0:1.};term={0:1.}
  for k in range(1,5):
   term={i:v/k for i,v in mul(term,F).items()}
