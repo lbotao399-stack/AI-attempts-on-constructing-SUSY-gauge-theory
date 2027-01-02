@@ -1,0 +1,15 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-geometry-v4/src/ActualFirstXiNativeScheduledReference432.lean:27:8: warning: automatically included section variable(s) unused in theorem `_private.ActualFirstXiNativeScheduledReference432.0.Step17Source.Occupied.Marked.actualFirstXiPeriodLarge432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualFirstXiNativeScheduledReference432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstXiNativeScheduledReferenceReentry432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstXiNativeScheduledReferenceUniformCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

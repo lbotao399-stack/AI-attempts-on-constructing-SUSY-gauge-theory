@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeLocalResidualLabelExtension432",
+  "sourceSHA256": "0f460f626d001fa100df3b1eae25c1cb981f3617fd3640d66b81b58970dde9d2",
+  "logSHA256": "d4bbabba9c20aafed7e3da0d52caf952b1b7227179d687649e4bde38875c034b",
+  "objectSHA256": "895f59f1ab33112f837aaeeb78bb8a7e6b22955fb842cb76e5911d4fc2acfef1",
+  "directImportObjects": {
+    "ActualOldNativeLocalPrimitiveChart432": "1a02dbf55e893f1985b2252866935dbca7fd367e651e43ca67275e88b54d117d",
+    "ActualFirstNativePhysicalResolventKTRead432": "981e24d0534bb8716ff8df321caeb7fe5631082b49a4d96805fdf76e4bb1b6e2"
+  },
+  "exit": 0,
+  "wallSeconds": 63.76713402799942
+}

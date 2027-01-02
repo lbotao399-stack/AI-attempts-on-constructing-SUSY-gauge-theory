@@ -1,0 +1,9 @@
+'Step17Source.Occupied.HardTwo.actualFirstNativeUncutLtreeEntryLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstNativeUncutLtreeEntryCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstNativeUncutLtreeColLocalCount432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
