@@ -1,3 +1,5 @@
+import Mathlib.Data.List.Nodup
+import Mathlib.Data.List.FinRange
 import Mathlib.Data.List.OfFn
 import Mathlib.Data.List.Basic
 
@@ -44,7 +46,76 @@ theorem ordinalLength(rs:List (List X)):
   have h:=congrArg List.length (ordinalErase join unit rs)
   simpa using h
 
+theorem entriesNodup(xs:List X):(entries xs).Nodup:=by
+  unfold entries
+  apply List.nodup_ofFn_ofInjective
+  intro a b h
+  exact Fin.ext (congrArg Prod.fst h)
+
+/-- The exact numbered original product has distinct complete
+choice lists even when all original values coincide. -/
+theorem ordinalLabelsNodup(rs:List (List X)):
+    ((ordinalRows join unit rs).map Prod.fst).Nodup:=by
+  induction rs with
+  | nil=>simp [ordinalRows]
+  | cons xs rs ih=>
+    simp only [ordinalRows,List.map_flatMap,List.map_map,Function.comp_def]
+    have hrow:∀i:ℕ×X,
+      (ordinalRows join unit rs).map (fun q=>i.1::q.1)=
+      ((ordinalRows join unit rs).map Prod.fst).map (List.cons i.1):=by
+      intro i
+      simp [List.map_map,Function.comp_def]
+    simp_rw [hrow]
+    apply List.nodup_flatMap.mpr
+    refine ⟨fun i _=>ih.map (fun a b h=>List.cons.inj h |>.2),?_⟩
+    have hentries: (entries xs).Pairwise (fun a b=>a.1≠b.1):=by
+      unfold entries
+      rw [List.pairwise_ofFn]
+      intro i j hij
+      exact Nat.ne_of_lt hij
+    apply hentries.imp
+    intro a b hab v hva hvb
+    obtain ⟨x,_,hx⟩:=List.mem_map.mp hva
+    obtain ⟨y,_,hy⟩:=List.mem_map.mp hvb
+    exact hab (List.cons.inj (hx.trans hy.symm)).1
+
+theorem ordinalLabelIndexInjective(rs:List (List X)):
+    Function.Injective (fun i:Fin (ordinalRows join unit rs).length=>
+      ((ordinalRows join unit rs).get i).1):=by
+  have h:=ordinalLabelsNodup join unit rs
+  intro i j hij
+  apply Fin.ext
+  -- Use the original nodup finite index injection.
+  have hi:i.val<((ordinalRows join unit rs).map Prod.fst).length:=by simpa using i.isLt
+  have hj:j.val<((ordinalRows join unit rs).map Prod.fst).length:=by simpa using j.isLt
+  exact (h.getElem_inj_iff (hi:=hi) (hj:=hj)).mp (by simpa using hij)
+
+theorem ordinalLabelsValid(rs:List (List X))(v:List ℕ×X)
+    (hv:v∈ordinalRows join unit rs):
+    List.Forall₂ (fun (i:ℕ) (xs:List X)=>i<xs.length) v.1 rs:=by
+  induction rs generalizing v with
+  | nil=>
+    simp [ordinalRows] at hv
+    subst v
+    exact List.Forall₂.nil
+  | cons xs rs ih=>
+    simp only [ordinalRows,List.mem_flatMap,List.mem_map] at hv
+    obtain ⟨e,he,w,hw,rfl⟩:=hv
+    unfold entries at he
+    obtain ⟨i,rfl⟩:=List.mem_ofFn.mp he
+    exact List.Forall₂.cons i.isLt (ih w hw)
+
+theorem ordinalLabelsLength(rs:List (List X))(v:List ℕ×X)
+    (hv:v∈ordinalRows join unit rs):v.1.length=rs.length:=
+  (ordinalLabelsValid join unit rs v hv).length_eq
+
 end ActualExplicitStrictRegionalOrdinalsJan02
 #print axioms ActualExplicitStrictRegionalOrdinalsJan02.entriesErase
 #print axioms ActualExplicitStrictRegionalOrdinalsJan02.ordinalErase
 #print axioms ActualExplicitStrictRegionalOrdinalsJan02.ordinalLength
+
+#print axioms ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelsNodup
+#print axioms ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelIndexInjective
+
+#print axioms ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelsValid
+#print axioms ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelsLength

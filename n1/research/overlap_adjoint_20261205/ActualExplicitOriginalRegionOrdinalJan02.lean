@@ -59,5 +59,28 @@ theorem actualExplicitOriginalOrdinalAtValueJan02(j:Fin Lw.count)(z:Chart):
   unfold actualExplicitOriginalOrdinalAtJan02 actualOldDressedCommonChartWords432
   rw [←List.map_reverse,←actualExplicitOriginalOrdinalEraseJan02 z0
     (regions.reverse.map Prod.snd),List.get_map]
+/-- Original selected list index is determined by the complete
+regional ordinal list, irrespective of equal numerical words. -/
+theorem actualExplicitOriginalOrdinalAtInjectiveJan02:
+    Function.Injective (fun j:Fin Lw.count=>(actualExplicitOriginalOrdinalAtJan02 z0 regions j).1):=by
+  intro i j hij
+  have hh:=ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelIndexInjective
+    (fun t q=>actualOldPricedWordJoin432 t q z0) actualExplicitOrdinalUnitJan02
+    (regions.reverse.map Prod.snd)
+  have hi:Fin Rows.length:=⟨i.val,(actualExplicitOriginalOrdinalLengthJan02 z0 regions).symm ▸ i.isLt⟩
+  have hj:Fin Rows.length:=⟨j.val,(actualExplicitOriginalOrdinalLengthJan02 z0 regions).symm ▸ j.isLt⟩
+  exact Fin.ext (congrArg Fin.val (hh (a:=hi)(b:=hj) hij))
+
+theorem actualExplicitOriginalOrdinalAtValidJan02(j:Fin Lw.count):
+    List.Forall₂ (fun (i:ℕ) xs=>i<xs.length)
+      (actualExplicitOriginalOrdinalAtJan02 z0 regions j).1 (regions.reverse.map Prod.snd):=
+  ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelsValid
+    (fun t q=>actualOldPricedWordJoin432 t q z0) actualExplicitOrdinalUnitJan02
+    (regions.reverse.map Prod.snd) _ (List.get_mem _ _)
+
+theorem actualExplicitOriginalOrdinalAtCountJan02(j:Fin Lw.count):
+    (actualExplicitOriginalOrdinalAtJan02 z0 regions j).1.length=regions.reverse.length:=by
+  simpa using (actualExplicitOriginalOrdinalAtValidJan02 z0 regions j).length_eq
+
 end
 end Step17Source.Occupied.Marked

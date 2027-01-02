@@ -1,0 +1,20 @@
+ActualExplicitStrictRegionalOrdinalsJan02.lean:41:32: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [List.flatMap_map,̵ ̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualExplicitStrictRegionalOrdinalsJan02.lean:89:69: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+ActualExplicitStrictRegionalOrdinalsJan02.lean:90:69: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ActualExplicitStrictRegionalOrdinalsJan02.entriesErase' depends on axioms: [propext, Quot.sound]
+'ActualExplicitStrictRegionalOrdinalsJan02.ordinalErase' depends on axioms: [propext, Quot.sound]
+'ActualExplicitStrictRegionalOrdinalsJan02.ordinalLength' depends on axioms: [propext, Quot.sound]
+'ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelsNodup' depends on axioms: [propext, Quot.sound]
+'ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelIndexInjective' depends on axioms: [propext, Quot.sound]
+'ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelsValid' depends on axioms: [propext, Quot.sound]
+'ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelsLength' depends on axioms: [propext, Quot.sound]
