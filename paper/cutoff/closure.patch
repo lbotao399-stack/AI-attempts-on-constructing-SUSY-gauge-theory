@@ -1,0 +1,52 @@
+--- ReplayClosure.lean
++++ ReplayCutoff.lean
+@@ -6,5 +6,5 @@
+ in dependency order, and submitted to Lean4Lean.Replay.replay. There is no
+ elaboration of the project in this executable. This is verification tooling,
+-separate from the four proof modules.
++separate from the cutoff proof modules.
+ -/
+ open Lean hiding Environment Exception
+@@ -35,21 +35,19 @@
+       throw <| IO.userError s!"duplicate or mismatched constant: {m} {n}"
+     if let some old := s.env.find? n then
+-      -- Some incomparable imports generate the same theorem. Compare its
+-      -- proof too, and never count a theorem from the trusted base.
++      -- Independently generated equation lemmas can have different private
++      -- splitters. Require the same statement and check each proof again.
++      -- A name in the trusted base is eligible only for the three exact base matches.
+       if let (ConstantInfo.thmInfo a, ConstantInfo.thmInfo b) := (old, ci) then
+-        if a.levelParams == b.levelParams && a.all == b.all &&
+-            a.type == b.type && a.value == b.value then
+-          if s.proved.contains n then
+-            IO.println s!"repeated {m} {n}"
+-            continue
+-          -- Two generated lemmas occur in the full Mathlib import too.
+-          -- Submit a fresh copy of the project's proof to Lean4Lean.
+-          if n == `ZMod.castHom.congr_simp || n == `finProdFinEquiv.eq_1 then
+-            let fresh := Name.appendCore (Name.appendCore `WardReplay m) n
+-            if s.env.contains fresh || items.contains fresh || b.value.getUsedConstants.contains n then
+-              throw <| IO.userError s!"invalid replay copy: {m} {n}"
+-            items := items.insert fresh (.thmInfo {b with name := fresh, all := [fresh]})
+-            IO.println s!"copy {m} {n} {fresh}"
+-            continue
++        let baseCopy := (n == `ZMod.castHom.congr_simp || n == `finProdFinEquiv.eq_1 || n == `ContinuousLinearMap.det.eq_1) &&
++          a.value == b.value
++        if a.levelParams == b.levelParams && a.all == b.all && a.type == b.type &&
++            (s.proved.contains n || baseCopy) then
++          let fresh := Name.appendCore (Name.appendCore `CutoffReplay m) n
++          if s.env.contains fresh || data.constNames.contains fresh || items.contains fresh ||
++              b.value.getUsedConstants.contains n || b.type.getUsedConstants.contains n then
++            throw <| IO.userError s!"invalid replay copy: {m} {n}"
++          items := items.insert fresh (.thmInfo {b with name := fresh, all := [fresh]})
++          IO.println s!"copy {m} {n} {fresh}"
++          continue
+       throw <| IO.userError s!"conflicting constant: {m} {n}"
+     if let .axiomInfo _ := ci then
+@@ -81,5 +79,5 @@
+   let imports : Array Import := #[{module := `Mathlib}]
+   let (_, base) ← (importModulesCore imports).run
+-  let env ← match Kernel.Environment.finalizeImport base imports `WardReplay 0 with
++  let env ← match Kernel.Environment.finalizeImport base imports `CutoffReplay 0 with
+     | .ok e => pure e
+     | .error e => throw <| IO.userError (← (e.toMessageData {}).toString)
