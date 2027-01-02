@@ -284,3 +284,30 @@ microscopic partition ratio and renormalized rows as the mesh changes.
 The abstract iteration takes the one-step envelope and contraction bounds
 as inputs. A fixed-period cutoff limit also needs approximation by
 observables at retained levels and comparison with the smooth Wilson law.
+
+## 10. The mesh used by the native flow
+
+[ForestEnvelope.lean](ForestEnvelope.lean) discharges joint integrability.
+Measurability of the two smoothing maps and the radius inequalities give a
+measurable joint background via `Skye.brake`. The heat estimate
+`Girt.heat_k` treats the fine vector with the genuine fermionic operator.
+The gauge density is bounded and nonnegative. Finite summation over
+forests followed by marginalization preserves the envelope.
+
+[ForestStep.lean](ForestStep.lean) identifies the output on a Gram
+density with `stove`. [ForestMesh.lean](ForestMesh.lean) uses the mesh
+operator with lag $k-1-i$, the fine gluino and the prescribed smoothing
+maps. Its estimates take the roof, size and joint background bounds
+from the corresponding three projections of the smoothing data.
+[ForestVariation.lean](ForestVariation.lean) proves total variation
+contraction for this operator.
+
+[MeshReading.lean](MeshReading.lean) applies Sections 8 and 9 with those
+operators. It allows an arbitrary sequence of wave matrices and
+couplings, subject to the displayed recursion with the same sequence.
+In particular the partition is nonzero, the scalar vacuum projection
+is nonnegative almost everywhere, and every ordered correlation is
+given by the sharp lattice functional at the fine coupling. The proofs
+take these data explicitly. They leave open the approximation of the
+propagated marked vectors by the retained test algebra, the bounds
+uniform in the depth, and the comparison at the physical regulator.

@@ -142,6 +142,7 @@ note="$PWD/paper/notes/connected-cutoff"
 sh formal/setup.sh "$work"
 export ELAN_HOME="$work/elan" PATH="$work/elan/bin:$PATH"
 cd "$work/project"
+python3 -I -B "$note/mesh_imports.py" "$PWD" --apply
 lake build YM.CF.Lattice.Overlap YM.CF.Lattice.Local YM.CF.Index.Mod4 YM.CF.Matter.Rep
 lake build YM.Extra.WILSON_STARTUP.Design YM.CF.Reef.Pole YM.CF.Thera.Lawn
 lake build YM.CF.Fock.Volume YM.CF.Fock.PfMinor
@@ -149,9 +150,18 @@ lake build YM.CF.Fock.Salary YM.CF.Sedge.Craft YM.CF.Sedge.Pause YM.CF.Lattice.R
 lake build YM.CF.Spire.Elys YM.CF.Brace.Quartz YM.CF.Mir.Border
 lake build YM.CF.Spire.City YM.CF.Tap.Gamin YM.CF.Skye.Snap YM.RG.Block
 lake build YM.CF.Scree.Locus YM.CF.Skye.Pine YM.RG.Masks
+lake build YM.CF.Girt.Bridge YM.CF.Girt.Quay YM.CF.Skye.Bent YM.Push.SECTOR_MEASURE.Decompose YM.CF.Vale.Spur
 lake env python3 -I -B "$note/check.py" "$PWD"
 python3 -I -B "$note/flat_spectrum.py"
 ~~~
+
+The mesh replay above uses a separate scratch project.
+[mesh_imports.py](mesh_imports.py) checks the complete original and
+resulting digests for five headers, removes four umbrella Mathlib
+imports and narrows a fifth. No theorem body changes. Omit that command
+to use the original headers with the full Mathlib build. A formal
+receipt requires its own unmodified project from the corresponding
+repository revision.
 
 The spectrum check needs SymPy. The Lean replay uses the pins in
 [upstream.json](../../../formal/upstream.json), rebuilds the relevant Paper

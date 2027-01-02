@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "OrbitBudget"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshReading"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -103,6 +103,12 @@ AUDIT = {
        sharpLaw_vacuum_eq sharpLaw_vacuum orbitMark_norm_integral orbitMark_mass_bound
        orbitMark_vacuum_mass orbitMark_mass_ratio descend_norm orbit_variation
        orbit_initial_norm orbit_partition_mass orbit_partition_positive orbit_mass_ratio
+       forest_density_envelope forest_scale_continuous forest_background_measurable
+       forest_fire_envelope forestTransfer_envelope forestIntegral_envelope
+       forestTransfer_integrable forestIntegral_contraction forestStep_stove
+       forestStep_preserves forestStep_base meshStep_preserves meshStep_descend meshStep_eq
+       meshStep_congr meshStep_contracts meshStep_descend_norm mesh_positive
+       mesh_expectation mesh_correlation mesh_mass_ratio
        thermal_intertwining thermal_fock_data thermal_amplitude thermal_kernel
        thermal_reading_eq thermal_plane_restrict thermal_plane_compression
        thermal_plane_line thermal_plane_supported thermal_plane_square thermal_plane_root
