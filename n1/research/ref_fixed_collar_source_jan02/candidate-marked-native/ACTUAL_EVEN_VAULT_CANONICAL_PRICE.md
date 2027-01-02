@@ -1,0 +1,7 @@
+# Vault full even wave canonical price and scalar residual
+
+Actual source donors Milo/{Chart,Dove,Ice}, Song/{Pads,Cupo,Jags}. The even wave flow now feeds actual full charged Fray into worthEvenK and startEvenP, using the unchanged physical ODE integration into scaleZ. The charge-neutral explicit wave terms from the original coin_I remain exactly those original terms, promoted by EvenIncX.ofNeutral (no recalculation or altered coefficients). The full exterior remainder RΨ comes from the same actual wave pivot and exact native city/Imbu source identity. It is not neutralized in its difference.
+
+Nu is the original visibility-restricted FeeD(F)−FeeD(G)−orbV T, with literal physical regular wave term. The actual even past/tender/glen estimates give full residual price W+2α^-1 spanD(A,1)+2spanD(A,2), and original tallB estimate and cast distribution. Original support Turf and exact coldE reconstruction hold for this full residual. The original canonical wave choice uses the prior physical StackL and heroP, same real wave range and root hit; the physical full even bank is carried in its exact Picket, with scalar PreREven and actual ArmsK. This does not alter the physical wave basis, neutral wave or scalar factors. Same physical analytic root majorant is used, not a separately synthesized family.
+
+Six source candidates adapted to exact pinned #1639 reference source. No elaboration/kernel replay, no complete actual selected all-phase canonical fit and no score. Subsequent Pso/Spec/Nibs/Loft and actual Ridge/Pen/Wheel receiver still needed.
