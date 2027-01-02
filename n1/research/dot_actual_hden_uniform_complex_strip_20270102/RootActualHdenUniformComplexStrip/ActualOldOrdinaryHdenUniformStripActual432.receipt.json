@@ -1,0 +1,16 @@
+{
+  "directImportObjects": {
+    "ActualOldOrdinaryBandStripNonzero432": "07f8e8dc0ad2b0632714f50a1e12817e59b4840b3feaf7a25579dac2b13b5516",
+    "ActualOldOrdinaryVariableBandAnalyticFromCone432": "1d1664be70bdc6b8e645a038b1f2391b0ec7501b92293e897a092c00183d98c7",
+    "ActualOldOrdinaryVariableBandOrigin432": "7b24b2a2f55bd0435e3349ab720b33c46b7c2bd614924193c79c9b36fd64e1a6",
+    "ActualOldOrdinaryVariableBandRealCone432": "26762ffb31a6b6ff3f81e896aeb773f6ef80b70c19917ff177f0609b9e4f4320",
+    "ActualOldOrdinaryVariableHdenCapFromFilter432": "cb9ff1d4b4fccb05caa6dec06134e873b44d27c49dbbf51f1e71d58fcd90004a"
+  },
+  "exit": 0,
+  "logSHA256": "c3b629d6684b2a49211479db3a3f7f05e979f33ca9573e19b77895e1803b267b",
+  "module": "ActualOldOrdinaryHdenUniformStripActual432",
+  "objectSHA256": "ea504b9c7aeff2f5f627fedc85ed864f8a047419f27612745a74702f97136b66",
+  "planSHA256": "34bd471a9098dba62f5da4f6d4b90a49ceb0bb2c8204ea45f56c3417fdb9b5c2",
+  "sourceSHA256": "3b539bea8bf398aa6d92a9810c97ac63e55e2e420f033e6c4fd5944bc4701369",
+  "wallSeconds": 303.8640983959922
+}
