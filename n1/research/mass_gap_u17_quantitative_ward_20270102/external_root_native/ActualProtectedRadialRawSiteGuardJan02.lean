@@ -131,28 +131,34 @@ theorem actualAllOrderFrameGuardLocalChordJan02
   let W:=gaugeFrame g U
   have hP:(p.length:ℝ)≤4*(H:ℝ):=by
     have hh:p.length≤4*H:=by
-      rw [p,actualProtectedOrderedRouteLengthJan02]
+      change (actualOrderedLiftRoute σ (lift i)).length≤4*H
+      rw [actualProtectedOrderedRouteLengthJan02]
       calc
         _≤∑a:Fin 4,H:=Finset.sum_le_sum fun a _=>hLift i a
         _=_:=by simp
     exact_mod_cast hh
   have hR:(r.length:ℝ)≤4*(H:ℝ):=by
     have hh:r.length≤4*H:=by
-      rw [r,actualProtectedOrderedRouteLengthJan02]
+      change (actualOrderedLiftRoute σ (lift j)).length≤4*H
+      rw [actualProtectedOrderedRouteLengthJan02]
       calc
         _≤∑a:Fin 4,H:=Finset.sum_le_sum fun a _=>hLift j a
         _=_:=by simp
     exact_mod_cast hh
   have hQ:(q.length:ℝ)≤8*(H:ℝ):=by
     have hh:q.length≤8*H:=by
-      rw [q,actualProtectedOrderedRouteLengthJan02]
+      change (actualOrderedLiftRoute π (lift j-lift i)).length≤8*H
+      rw [actualProtectedOrderedRouteLengthJan02]
       calc
         _≤∑a:Fin 4,2*H:=Finset.sum_le_sum fun a _=>by
           change (lift j a-lift i a).natAbs≤2*H
-          have h:=Int.natAbs_add_le (lift j a) (-(lift i a))
-          rw [Int.natAbs_neg] at h
-          exact (by simpa [sub_eq_add_neg] using h).trans
-            (by omega : (lift j a).natAbs+(lift i a).natAbs≤2*H)
+          have hsub:(lift j a-lift i a).natAbs≤
+              (lift j a).natAbs+(lift i a).natAbs:=by
+            simpa [sub_eq_add_neg,Int.natAbs_neg] using
+              Int.natAbs_add_le (lift j a) (-(lift i a))
+          have hsum: (lift j a).natAbs+(lift i a).natAbs≤H+H:=
+            Nat.add_le_add (hLift j a) (hLift i a)
+          exact hsub.trans (by simpa [two_mul] using hsum)
         _=_:=by simp;ring
     exact_mod_cast hh
   have hp:XuGap.ActualNativeCurvatureChord851.chord (signedTransport W root p)≤
