@@ -1,0 +1,25 @@
+ActualFirstSignedPhysicalStoredPrefix432.lean:70:58: warning: This simp argument is unused:
+  Ne.symm hi
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵S̵i̵g̵n̵e̵d̵S̵i̵t̵e̵4̵3̵2̵,̵P̵a̵p̵e̵r̵.̵u̵n̵i̵t̵S̵t̵e̵p̵,̵h̵i̵,̵h̵j̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵i̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵j̵,̵h̵s̵,̵h̵t̵]̵[̲a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲S̲i̲g̲n̲e̲d̲S̲i̲t̲e̲4̲3̲2̲,̲ ̲P̲a̲p̲e̲r̲.̲u̲n̲i̲t̲S̲t̲e̲p̲,̲ ̲h̲i̲,̲ ̲h̲j̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲j̲,̲ ̲h̲s̲,̲ ̲h̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstSignedPhysicalStoredPrefix432.lean:70:69: warning: This simp argument is unused:
+  Ne.symm hj
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵S̵i̵g̵n̵e̵d̵S̵i̵t̵e̵4̵3̵2̵,̵P̵a̵p̵e̵r̵.̵u̵n̵i̵t̵S̵t̵e̵p̵,̵h̵i̵,̵h̵j̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵i̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵j̵,̵h̵s̵,̵h̵t̵]̵[̲a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲S̲i̲g̲n̲e̲d̲S̲i̲t̲e̲4̲3̲2̲,̲ ̲P̲a̲p̲e̲r̲.̲u̲n̲i̲t̲S̲t̲e̲p̲,̲ ̲h̲i̲,̲ ̲h̲j̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲i̲,̲ ̲h̲s̲,̲ ̲h̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstSignedPhysicalStoredPrefix432.lean:96:21: warning: This simp argument is unused:
+  Pi.neg_apply
+
+Hint: Omit it from the simp argument list.
+  simp [actualFirstSignedCenteredStoredCore432, ̲actualFirstInverseChannel432,
+          actualFirstSignedSite432, ̲Paper.unitStep, ̲hi, ̲hj, ̲hsj, ̲h.1.injective.eq_iff, ̲Pi.add_apply,
+          Pi.sub_apply,P̵i̵.̵n̵ ̲eg̵_̵a̵p̵p̵l̵y̵,̵e̵q_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualFirstSignedCenteredStoredInvLeft432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstSignedFineStoredEquivRead432' depends on axioms: [propext, Quot.sound]
