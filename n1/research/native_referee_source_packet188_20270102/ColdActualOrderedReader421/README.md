@@ -1,0 +1,1 @@
+Actual original full thermal vs hollow norm relative to retained literal scalar exp(pane V); genuine same full heat vector premise, unit Sea and small actual exp shot−1 δ≤1/2 imply residual≤4δ·|exp pane V|. Not whole-volume smallness or interacting normalization.

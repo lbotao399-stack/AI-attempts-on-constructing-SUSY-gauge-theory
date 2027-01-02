@@ -1,0 +1,13 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeCompressionReadAgreement432": "1b2cd7b0be91bfeaa71770d4e2918db5fbcbabfa349e2dfd34834de79fdde59f"
+  },
+  "exit": 0,
+  "logSHA256": "21dc84109a01e1a07152093ff89cf615afd155c972bf3465e324d416ca3071f2",
+  "module": "ActualOldNativeWickAlgebraReadAgreement432",
+  "objectSHA256": "bbb3fb65578bff8ab31a60651ddaf7bf840a11020667ac4d52f3ce30fe251de5",
+  "planSHA256": "7cfd646a1e3d90c7a6c3cbf11a619679461e6cd8aa95b9216e65fe71b5fe9b5a",
+  "sourceSHA256": "bb217f54b9c3b57f1c92597b89f8e07186dd2ac31f6c593b1defd24e3d31b331",
+  "wallSeconds": 13.79558590099623
+}

@@ -1,0 +1,2 @@
+B1 independent ACCEPT all strict native Lean4.32 trust0 named standard3.
+Actual six physical bond noise factors exact across expanding periods under true complete pair/line/frame/strike reads and actual successful predictor. Actual complete P2 weighted cap eventual registered physical branch, and true common-window inverse Cauchy with eventual actual two-sided inverse identities and weighted caps. No independent fitted source or finite-small-period admission.

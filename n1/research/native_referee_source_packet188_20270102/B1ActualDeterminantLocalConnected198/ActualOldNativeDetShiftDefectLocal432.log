@@ -1,0 +1,11 @@
+b1-resume/ActualOldNativeDetShiftDefectLocal432.lean:11:32: warning: Variable name `hS` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeDetShiftDefectFormulaLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeDetShiftDefectExterior432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

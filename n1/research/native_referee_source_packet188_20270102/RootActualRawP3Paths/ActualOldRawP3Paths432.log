@@ -1,0 +1,23 @@
+ActualOldRawP3Paths432.lean:10:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawP3OpenParticle432`:
+  [Fintype c]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype c] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldRawP3Paths432.lean:14:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawP3OpenHole432`:
+  [Fintype c]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype c] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldRawP3Paths432.lean:18:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawP3RemovalPrice432`:
+  [Fintype f]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype f] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.rawP3OpenParticle432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawP3OpenHole432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawP3RemovalPrice432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawP3CreationPrice432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawP3OrderedPairPriceZero432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,15 @@
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalRightShape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalCoarseOutputCoreShape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalStationaryResidualShape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalCompressionResidualShape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalCompressionInverseShape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

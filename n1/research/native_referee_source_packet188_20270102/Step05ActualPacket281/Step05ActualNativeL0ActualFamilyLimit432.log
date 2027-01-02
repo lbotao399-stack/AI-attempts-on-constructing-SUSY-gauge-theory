@@ -1,0 +1,19 @@
+Step05ActualNativeL0ActualFamilyLimit432.lean:80:71: warning: This simp argument is unused:
+  pow_two
+
+Hint: Omit it from the simp argument list.
+  simp only [Matrix.mul_assoc, ̲Matrix.add_mul, ̲Matrix.one_mul, ̲pow_succ, ̲pow_t̵w̵o,̵p̵o̵w̵_̵o̵ne,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲Matrix.add_apply, ̲Matrix.smul_apply, ̲smul_eq_mul, ̲m]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeL0ActualFamilyLimit432.lean:80:79: warning: This simp argument is unused:
+  pow_one
+
+Hint: Omit it from the simp argument list.
+  simp only [Matrix.mul_assoc, ̲Matrix.add_mul, ̲Matrix.one_mul, ̲pow_succ, ̲pow_two,p̵o̵w̵_̵o̵n̵e̵,̵
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲Matrix.add_apply, ̲Matrix.smul_apply, ̲smul_eq_mul, ̲m]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeActualL0ExpandingCauchy432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,1 @@
+True original Model/Single physical target upper complement cut registration and exact pair charge reindex, with literal proof-irrelevant DecEq. No independent cut/order. Whole packed donor read separate.

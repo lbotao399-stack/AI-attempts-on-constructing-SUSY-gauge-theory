@@ -1,0 +1,14 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeCorrectedAlignedRoleLocal432": "55fd2fef1ac282dd36afe0ce8cda1354685ff65096d8ecb1eb031225eae4c4f6",
+    "ActualOldNativeCorrectedRoleMembership432": "7772cc443be8540a1615069dca049a5ac78286c66e48b77cd767d715b4c16b56"
+  },
+  "exit": 0,
+  "logSHA256": "b8f0b4b6ef54bd40a165985f3adb6a876fbfa2f37f146e5e7e69faae1a77f4dd",
+  "module": "ActualOldNativeCorrectedRoleValueCore432",
+  "objectSHA256": "e4e1736653db74436aaa1a5542ec1d4d528bcd6677444a4602b2e73cf26f0968",
+  "planSHA256": "d21e470d34fc17f7bbe564045f544c3d0f7f44da09b23265c284c30157bbc6db",
+  "sourceSHA256": "810432b5bd0c8b9eda4d692beb5f511030ef316798d98e89eef42a7fcfa3baf6",
+  "wallSeconds": 14.254861642999458
+}

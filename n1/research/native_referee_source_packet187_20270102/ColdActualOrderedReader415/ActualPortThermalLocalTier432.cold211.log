@@ -1,0 +1,10 @@
+ActualPortThermalLocalTier432.lean:22:13: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵s̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵c̵r̵u̵m̵b̵]̵[̲h̲s̲,̲ ̲c̲r̲u̲m̲b̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortPastryResidualCrumb432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPastryResidualTierGrade432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPastryResidualTier432' depends on axioms: [propext, Classical.choice, Quot.sound]

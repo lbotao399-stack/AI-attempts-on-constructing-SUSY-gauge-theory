@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldOrdinaryOriginalStationaryRootLoop432",
+  "sourceSHA256": "0d9dfb3eebc79e8d7fe481e95b63fbeb32c26f4b4ce93c313c8b5a2871d57b70",
+  "logSHA256": "19a2d7940afa8af81a7598da1d600785a8328040559a40cc99f58a740b8b2c3c",
+  "objectSHA256": "ebe6a202c7492ddd89094baa5a1636682e858529a6743f1ab13757887086c689",
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Actual rooted loop cochain A-grad(path potential), exact closed endpoint and signed net. Endpoint map hP explicit."
+}

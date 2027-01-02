@@ -1,0 +1,1 @@
+Actual Fock reservoir on literal paired unitary charge and star projection, reserve=C†P/drift=0/weld=(1−P)C. True native CAR legs ≤1 and dyad norm polynomial in one-particle cardinal. Actual shot bound separate; global dimension not suitable fixed-t continuum.
