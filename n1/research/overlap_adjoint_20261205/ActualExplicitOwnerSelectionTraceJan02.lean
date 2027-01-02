@@ -26,7 +26,7 @@ inductive ActualExplicitLocalGuardTraceJan02 (Site Link:Type) where
 
 structure ActualExplicitOwnerSelectionTraceJan02
     (Key Basis Mark K0 Out Guard:Type)(OP:PathMatrix K0 Out)(CP:PathMatrix K0 K0)
-    (Independent:Key→Type) where
+    (Independent:Key→Type)(MaskQuery:Type) where
   independent:Σk:Key,Independent k
   prior:List (ℕ×Basis×Finset Mark)
   regions:List (ℕ×ℕ)
@@ -34,6 +34,7 @@ structure ActualExplicitOwnerSelectionTraceJan02
   Evariant:Option (Bool×Option ℕ)
   defaultRepresentative:Option ℕ
   guard:Guard
+  maskQuery:MaskQuery
 
 /-- Decode the exact original list-product index, first
 (regional reversed) row is outermost as in original flatMap.

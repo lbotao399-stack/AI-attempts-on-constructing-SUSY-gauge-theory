@@ -3482,7 +3482,7 @@ local notation "Trace"=>ActualExplicitOwnerSelectionTraceJan02 Key Bs Mark
   (ActualSlots (Slot N.val)) (SignedSlot (Slot M.val))
   (ActualExplicitLocalGuardTraceJan02 (Site N.val) (Link N.val))
   (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
-  IndependentSource
+  IndependentSource (Finset (NativeSite M.val)×Finset (Link N.val))
 /-- Full local original key source identity, expressed without
 the global word ordinal j or global numeric Fin indices as
 local identities. Actual region and inherited role ordinals
@@ -3516,7 +3516,8 @@ def actualExplicitGlobalOwnerTraceJan02(p:GB)(k:Key):Trace:=by
     | some (.inr (.inl q))=>if hq:q∈GlobalRareDefault then some (choices.2 ⟨q,hq⟩).val else none
     | _=>none
   let guard:=GuardOf l (Marks p) cs j a b d bs choices k
-  exact ⟨⟨k,l k⟩,prior,regions,assignment,Evariant,DefaultRep,guard⟩
+  let maskQuery:=MasterPriorMaskQuery l (Marks p) cs j a b d bs k
+  exact ⟨⟨k,l k⟩,prior,regions,assignment,Evariant,DefaultRep,guard,maskQuery⟩
 
 local notation "Signature"=>ActualExplicitComponentSignatureJan02 DMn SLMn mult sites r Kset O
 local notation "baseGlobalZ"=>(fun _ : Signature=>∅ : Signature→Finset Act)
@@ -4589,6 +4590,7 @@ structure ActualOutsideFreeMasterTraceJan02 where
   Evariant:Option (Bool×Option ℕ)
   defaultRepresentative:Option ℕ
   guard:ActualExplicitLocalGuardTraceJan02 (Site N.val) (Link N.val)
+  priorMaskQuery:Finset (NativeSite M.val)×Finset (Link N.val)
   read:List Read
   raw:Finset (Link N.val)
   coarse:Finset (Link M.val)
@@ -4607,6 +4609,7 @@ def actualOutsideFreeMasterEntryJan02(ticket:O↪GlobalTicket)(k:ActualExplicitL
   Evariant:=k.source.Evariant
   defaultRepresentative:=k.source.defaultRepresentative
   guard:=k.source.guard
+  priorMaskQuery:=k.source.maskQuery
   read:=k.read
   raw:=k.raw
   coarse:=k.coarse
@@ -9038,7 +9041,9 @@ def actualExplicitMasterTracePriorPacketJan02(k:Key)(tr:Trace):Packet:=
         (actualOldOccupiedIncomingGoodReads432 (support\flags)∪
           actualOldOccupiedIncomingGoodReads432 flags∪hard)
     | .none=>{}
-  actualOldCurrentReadPacketUnion432 P {z:=globalBaseZSource k}
+  actualOldCurrentReadPacketUnion432
+    (actualOldCurrentReadPacketUnion432 P {z:=globalBaseZSource k})
+    (actualIntrinsicPriorQueryPacketJan02 (I:=Act) C.gaugeStep tr.maskQuery.1 tr.maskQuery.2)
 
 /-- Reordered packet union is literal fieldwise Finset union.
 The own prior numerical guard is unchanged; orbit dependency
@@ -9832,10 +9837,16 @@ theorem actualExplicitMasterTracePriorSupportLocalEqJan02(p p':GB)(k:Key)
     MasterPriorWithOrbitSupport p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k=
       MasterPriorWithOrbitSupport p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') k:=by
   classical
+  have hMask:MasterPriorMaskSupport p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k=
+      MasterPriorMaskSupport p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') k:=by
+    have hh:=congrArg ActualExplicitOwnerSelectionTraceJan02.maskQuery ht
+    exact congrArg (fun Q:Finset (NativeSite M.val)×Finset (Link N.val)=>
+      actualIntrinsicPriorQuerySupportJan02 C.gaugeStep Xseed Q.1 Q.2) hh
   unfold actualExplicitGlobalPriorRemoteSupportJan02
   generalize h:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=role
+  simp only [h] at hMask
   cases role with
-  | none=>rfl
+  | none=>simpa using hMask
   | some role=>
     cases role with
     | inl e=>
@@ -9843,10 +9854,11 @@ theorem actualExplicitMasterTracePriorSupportLocalEqJan02(p p':GB)(k:Key)
         p p' e k h hv hv' hm hm' ht (hE e h)
       have ⟨hS,hRaw,hOrbit⟩:=actualExplicitMasterTraceEGuardGeometryEqJan02 p p' e k h ht
       exact congrArg₂ Finset.union
-        (actualExplicitMasterOwnRemoteQueryEqJan02 e _ _ _ _ hs hshort hrect hRaw)
+        (congrArg₂ Finset.union
+          (actualExplicitMasterOwnRemoteQueryEqJan02 e _ _ _ _ hs hshort hrect hRaw) hMask)
         (actualExplicitMasterOwnRemoteQueryEqJan02 e _ _ _ _ hs hshort hrect hOrbit)
     | inr other=>
-      cases other <;> rfl
+      cases other <;> exact congrArg (fun Q=>_∪Q) hMask
 
 /-- Every original canonical input slot has its actual fine
 site token in the owning key's trace, even a delete/identity or
@@ -14007,17 +14019,22 @@ from positive sum of individual emitted Q path prices: the
 latter can be strictly larger, even by arbitrary factor.
 Adopt the actual physical fitted grouped cap BEFORE current
 step, preserving the literal previous full signed P source. -/
-variable (priorGroupedPrice:Config N.val→E⊕K→Finset Mark→Bs→ℝ)
-variable (priorGroupedPriceBound:∀U e I B,
-  ‖actualOldEmittedRoleCoefficient432 (P U) e I B‖≤priorGroupedPrice U e I B)
+def actualExplicitMasterGroupedPriorPriceJan02(U:Config N.val)(e:E⊕K)(I:Finset Mark)(B:Bs):ℝ:=
+  ‖actualOldEmittedRoleCoefficient432 (P U) e I B‖
 
 def actualExplicitMasterEffectivePriorPriceJan02(U:Config N.val)(e:E⊕K)(I:Finset Mark)(B:Bs):ℝ:=
-  min (actualOldEmittedRolePrice432 (P U) e I B) (priorGroupedPrice U e I B)
+  min (actualOldEmittedRolePrice432 (P U) e I B)
+    (actualExplicitMasterGroupedPriorPriceJan02 U e I B)
+
+theorem actualExplicitMasterEffectivePriorPriceExactJan02(U:Config N.val)(e:E⊕K)(I:Finset Mark)(B:Bs):
+    actualExplicitMasterEffectivePriorPriceJan02 U e I B=
+      ‖actualOldEmittedRoleCoefficient432 (P U) e I B‖:=
+  min_eq_right (actualOldEmittedRoleCoefficient_price432 (P U) e I B)
 
 theorem actualExplicitMasterEffectivePriorPriceBoundJan02(U:Config N.val)(e:E⊕K)(I:Finset Mark)(B:Bs):
     ‖actualOldEmittedRoleCoefficient432 (P U) e I B‖≤
       actualExplicitMasterEffectivePriorPriceJan02 U e I B:=
-  le_min (actualOldEmittedRoleCoefficient_price432 (P U) e I B) (priorGroupedPriceBound U e I B)
+  le_of_eq (actualExplicitMasterEffectivePriorPriceExactJan02 U e I B).symm
 
 /-- Positive prior role envelope on the literal same class
 raw field. Actual prior emitted occurrence sums, not a new

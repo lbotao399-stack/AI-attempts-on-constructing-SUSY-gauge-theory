@@ -76,10 +76,10 @@ def actualIntrinsicPriorQueryPacketJan02:Packet:=
   {held:=Q.biUnion fun y=>actualOldIncomingFlagCompleteReads432 (fromNativeSite y),
     siteTags:=actualIntrinsicPriorQueryTreeTagsJan02 step test}
 
-theorem actualIntrinsicPriorQueryPacketNoZJan02:
+@[simp] theorem actualIntrinsicPriorQueryPacketNoZJan02:
     (actualIntrinsicPriorQueryPacketJan02 (I:=I) step Q test).z=∅:=rfl
 
-theorem actualIntrinsicPriorQueryPacketNoRawJan02:
+@[simp] theorem actualIntrinsicPriorQueryPacketNoRawJan02:
     (actualIntrinsicPriorQueryPacketJan02 (I:=I) step Q test).raw=∅:=rfl
 
 theorem actualIntrinsicPriorQueryHeldContainsJan02(y:Y)(hy:y∈Q)(e:Link M.val)

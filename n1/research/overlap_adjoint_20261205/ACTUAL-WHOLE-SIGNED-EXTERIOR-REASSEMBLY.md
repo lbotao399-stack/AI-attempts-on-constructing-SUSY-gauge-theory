@@ -127,3 +127,20 @@ from the chosen original dressed word construction and cross
 raw separation from the original key component partition.
 No arbitrary component factor or CAR overlap hypothesis at
 this invocation.
+
+The exact prior query block is now a deterministically derived field
+of the actual owner selection trace and outside-free trace, not a
+new free independent source label. Its exact packet/support replay
+uses the equality of this actual recorded field, with true local
+recompiler checking the field before the trace's local presence.
+The same finite static carrier must include its true query pair.
+
+The previous pointwise grouped coefficient price is now literally
+the norm of the actual signed grouped emitted coefficient (not an
+arbitrary callback or a sum over its uncancelled q labels). Original
+triangle inequality gives min(raw numbered price, grouped norm)
+exactly equal to that norm. The uniform historical cap still needs
+the genuine previous fitted weighted rooted norm on the original
+E-good / K-assigned-and-outside-good domain, with exact missing-flag
+zero and same chronological threshold; no cap is inferred on arbitrary
+U outside that actual domain.
