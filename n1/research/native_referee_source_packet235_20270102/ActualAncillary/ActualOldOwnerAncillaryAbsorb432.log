@@ -1,0 +1,32 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ancillary-coherent/src/ActualOldOwnerAncillaryAbsorb432.lean:22:45: warning: Variable name `hC` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ancillary-coherent/src/ActualOldOwnerAncillaryAbsorb432.lean:51:5: warning: Variable name `hG` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ancillary-coherent/src/ActualOldOwnerAncillaryAbsorb432.lean:52:15: warning: Variable name `hf0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ancillary-coherent/src/ActualOldOwnerAncillaryAbsorb432.lean:54:17: warning: Variable name `hdpos` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ancillary-coherent/src/ActualOldOwnerAncillaryAbsorb432.lean:54:29: warning: Variable name `htpos` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ancillary-coherent/src/ActualOldOwnerAncillaryAbsorb432.lean:73:22: warning: Variable name `hg` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'XuGap.actualOldOwnerActualScaleAbsorb432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOldOwnerAncillaryBetaAbsorb432' depends on axioms: [propext, Classical.choice, Quot.sound]

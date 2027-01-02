@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeCanonicalAncillaryProfilePhysical432",
+  "sourceSHA256": "5774da0f21ca3e9cc328a0f6ee35a008d96acc9f239924095876559c4240486d",
+  "logSHA256": "52ad5bc513ff9dc2c7f3181d5e80ce9ac7c742a2da3b2ca11172b915e1681ad0",
+  "objectSHA256": "e1dd262d2ca9ca8c475fd80774d5cc974634db44ac4a215dff3c77ee5d3b12fd",
+  "directImportObjects": {
+    "ActualOldNativeOwnerProfileValueCore432": "99dd8d92974c6ec1bcd7a3413aba2d7125132e3ce764ad779765c98c2bfe4f68",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds": "682c06ea96436cb83c2bcf778c4eff240f4b920919b9c690cdfe7fe0625be450"
+  },
+  "exit": 0,
+  "wallSeconds": 6.565230905001954
+}

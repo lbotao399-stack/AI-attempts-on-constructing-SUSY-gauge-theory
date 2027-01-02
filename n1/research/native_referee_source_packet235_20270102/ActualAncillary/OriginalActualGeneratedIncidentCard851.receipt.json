@@ -1,0 +1,12 @@
+{
+  "module": "OriginalActualGeneratedIncidentCard851",
+  "sourceSHA256": "967c42491621c5c21e9335d183b13d205d169ff84da3b1c5b26f7b1bfe03cd23",
+  "logSHA256": "feed6ff5a7502ee210cf0d8f463883410ae1ac4354d490ab1e3a598a5f91f0ec",
+  "objectSHA256": "fb4152b0f36147f3239393dd185a613b0295b5b316d528e9a4193978e07bc70d",
+  "directImportObjects": {
+    "OriginalActualGeneratedSeedGeometry851": "f76ff3275ea06bf282b59719529dcf33810bf0bee01bdeba7a41f6821d3eab4d",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+  },
+  "exit": 0,
+  "wallSeconds": 6.9940829900006065
+}

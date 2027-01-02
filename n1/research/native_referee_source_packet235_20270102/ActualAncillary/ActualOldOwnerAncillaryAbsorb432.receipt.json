@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldOwnerAncillaryAbsorb432",
+  "sourceSHA256": "f685d2ace7e9ecabdac9a6f629120499a80fceaa9c9cb7a696a02b5180438e03",
+  "logSHA256": "faabc4c9f319f96cefbb3c4eb82c3cd1c5b1d05c48601bfdbc8a24c751f34a2c",
+  "objectSHA256": "ffe8ebcfe274e7670da434e6ae629800d36bbd9de4c325cab6dec7af24607ca4",
+  "directImportObjects": {
+    "ActualOldNativeLiteralHaarGaussianScalar432": "ae2288add9c715f56272fdd0381a01c1cea777928e65f5ceb28c154f3d51b1db",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real": "a5d5ea7762c34422200b8549a96342c0b6a89b65e30f5daa8111a9c85026fab3"
+  },
+  "exit": 0,
+  "wallSeconds": 9.39165172599678
+}

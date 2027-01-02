@@ -1,0 +1,12 @@
+{
+  "module": "OriginalActualFineOwnerAncillaryCount851",
+  "sourceSHA256": "acaf5278ae114090e9bd0c2b2150080f6dd57bda0f7ac44c7aef8b2a8a1d33bf",
+  "logSHA256": "f71002bc08b505ea09c5434e4313302bd9f245c383be442fe8c6176bca08fc13",
+  "objectSHA256": "c924f45c45f323d7c22ba76c5a8f6d397c2c59d6a77c04f0460a6cf0e3115bbe",
+  "directImportObjects": {
+    "OriginalActualCenteredCellLabelCount851": "b38097e128d2b947e178feb8eae68a69fca30c354a8467bed479b8eb06ee3d67",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+  },
+  "exit": 0,
+  "wallSeconds": 7.479305483000644
+}

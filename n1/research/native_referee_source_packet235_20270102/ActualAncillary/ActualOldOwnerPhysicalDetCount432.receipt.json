@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldOwnerPhysicalDetCount432",
+  "sourceSHA256": "c7c303e7fbe9612a31a30d4cb779abd7c49420a37864021dfa30e032e8765d5e",
+  "logSHA256": "9105ce802da49aba149dac65a851053926f7cfe800510800debeb1d2c48b43b3",
+  "objectSHA256": "76de185aae27c6a65dd8d289d4f0a05b9d4ac01aad610ed3d2880513102dd61c",
+  "directImportObjects": {
+    "OriginalActualGeneratedAncillaryQueryCounts851": "042a2cea93335fb396ee683ec2a94cfb1978180b1732fefb3f769a45b2185ac7",
+    "OriginalActualTypedSeedGeometry851": "cb640a2d416fa6b515dcb0b60d697dbb746b413f80f23c7af21d4efcf80d7309"
+  },
+  "exit": 0,
+  "wallSeconds": 6.674635387000308
+}

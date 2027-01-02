@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldOwnerAncillaryCountDelay432",
+  "sourceSHA256": "04a9307fccd5768d6f8e4f470abdbb7a540a71d278ec14930bd2be3693d97288",
+  "logSHA256": "f4178106cbce4f98742593698a82dd306dd23b00d4848bb28b6d13f01ab5e7a6",
+  "objectSHA256": "543262967e19c54c48c742536381c4990cca2f4c14075bd284feeaa8bb182a68",
+  "directImportObjects": {
+    "ActualOldOwnerPhysicalDetCount432": "76de185aae27c6a65dd8d289d4f0a05b9d4ac01aad610ed3d2880513102dd61c",
+    "ActualOldOwnerAncillaryAbsorb432": "ffe8ebcfe274e7670da434e6ae629800d36bbd9de4c325cab6dec7af24607ca4"
+  },
+  "exit": 0,
+  "wallSeconds": 10.499288744998921
+}
