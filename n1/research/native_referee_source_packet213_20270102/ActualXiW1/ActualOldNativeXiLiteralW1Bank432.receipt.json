@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeXiLiteralW1Bank432",
+  "sourceSHA256": "79919d88ad3a0dcd2fb6239f17a081a6393e671351d196d692701230a04e88a2",
+  "logSHA256": "1d354b39ee4915327f025a659ec3ca5259845e52b8b7579a0e1e78525e6e0b0e",
+  "objectSHA256": "c6351ccb14b6ed94921b48e81ac321fec3f4b65004a39330bd6bb738c033993c",
+  "directImportObjects": {
+    "ActualOldNativeFirstPhysicalFixedObserver432": null,
+    "ActualOldNativeHeldPairCore432": null,
+    "ActualOldPhysicalReadTokenCore432": null
+  },
+  "exit": 0,
+  "wallSeconds": 177.36679530000038
+}
