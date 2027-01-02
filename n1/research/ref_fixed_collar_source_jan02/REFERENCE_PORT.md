@@ -94,3 +94,52 @@ Standalone lemmas in SoftCutoffPacket.lean independently replayed.
 All native integration files above are candidate drafts pending the
 shared native import closure and actual end-to-end compiler proof.
 No scored theorem, no alteration of any rubric or receipt.
+
+## Exact pivot reselection refinement
+
+ReferenceReach.lean ports the same induction in Ladder.Exponent using a
+ReferenceFactory that returns actual Bon and pointwise ReferenceStart
+for every requested structural Spine under the Month. It keeps the
+base in_window, propagation barrier and same numerical hop, but
+substitutes pay_next_same/commonTopReference for the hard retag.
+The auxiliary aperture can now be omitted from the factory: it is a
+fixed physical collar, not the old running cutoff.
+
+ReferenceMove.lean ports pay_switch_same to the fixed physical law and
+drafts exact_selected_reference. For each positive depth the original
+analytic positive-slit solution is already a solution at zero offset
+on the newly fitted actual reference branch. The compensate price
+bounds the new bottom denominator directly. At depth zero solve the
+new branch ordinarily. This avoids relying on uniqueness or on the
+old offset_removed_late comparison against a different hard launch.
+The next step is a concrete native ReferenceFactory and the rebuilt
+MeterQ/DActual ridge on these actual selected solutions.
+
+SoftFrameTransport.lean contains the algebraic frame support lemma used
+by this port. It was replayed in Lean 4.32.0 with trust=0 and
+warningAsError=true; the only axioms are propext, Classical.choice,
+Quot.sound. InterfaceDefault.log records the independent default-law
+syntax check. The native integration files remain uncompiled.
+
+### New-pivot admissibility check
+
+Write s_i = strip(hat(x,i)), R_x = s_0/8, δ = τ R_x and 0≤τ≤1/8.
+Then 0≤δ≤s_0/64. For the paid old slit solution, the native fixed-point
+kernel gives membership in BetaArea(1/4,0), hence at every i≤k the
+distance from the old pilot I_i is ≤s_i/4. The new pilot on the
+same structural Spine is I_i+δ exactly, while the new strip
+s'_i=strip(hat(x+δ,i)) satisfies s'_i≥s_i because δ≥0.
+As s_i≥s_0>0, the new distance is ≤s_i/4+δ≤17s_i/64<s_i≤s'_i.
+The bet's imaginary part is still zero, so this is actual RealQ on
+the NEW branch. Old existence is legitimate since |δ|≤R_x/8<R_x.
+At level zero the old anchor is x+δ, exactly the target zero-offset
+anchor. On the common top mesh the copied bet has the same real
+coupling on both sides, and both independent exact reference
+certificates identify the FULL pointwise Wilson-weighted Fock density,
+not just a scalar normalization. Their equality supplies Same,
+so service_same / same_descent / solved_descent yield the actual
+new fixed-point identity with its fresh native correction arrays.
+The existing compensate_cost then pays exactly the depth-independent
+bottom bound on the switched branch, not a comparison against a
+hard history. At k=0 we solve the new branch separately, as there
+is no positive-depth switching premise.
