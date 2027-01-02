@@ -1,0 +1,9 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativeFirstW1SmoothPureFullPrice432.lean:72:43: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativeFirstW1SmoothPureFullPrice432.lean:86:43: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.ActualOldNativeAlignedScheduledRepair432.rawColumnSmoothPureFullPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

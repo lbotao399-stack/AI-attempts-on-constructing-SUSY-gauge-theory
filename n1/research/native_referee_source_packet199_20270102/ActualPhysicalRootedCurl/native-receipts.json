@@ -1,0 +1,24 @@
+[
+  {
+    "module": "ActualOldNativeA0StoredRootedExterior432",
+    "sourceSHA256": "613409735c776e107b409d2e5f32b4171c2e5c9b8e249305478e623314dac090",
+    "logSHA256": "6224ecccbe663e149124d29e9d22a96af393d5a97e1c173379af60159c304a8b",
+    "objectSHA256": "a2e8029a4333c7561e5b4a4ff554462623a1beb515292df840a2cba47f0aea87",
+    "axiomReports": 3,
+    "imports": [
+      "ActualOldNativeA0StoredExteriorAction432",
+      "ActualOldNativeA0CurlRootedLeaf432",
+      "ActualOldOrdinaryStationaryRootedGeometry432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeA0PhysicalRootedCurl432",
+    "sourceSHA256": "7e17be8e8905d97133daa44b633772cb0eedfe2a232ace03986f599c6938ffae",
+    "logSHA256": "33752e462162b010f5e1c3329116d987d2d41a433f154a5f1456eb39a3cf5b0f",
+    "objectSHA256": "ed6b1359c12d8d196e402a736a489416f53aa932d28dcdb4fa29819ba3cc6ca3",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeA0StoredRootedExterior432"
+    ]
+  }
+]

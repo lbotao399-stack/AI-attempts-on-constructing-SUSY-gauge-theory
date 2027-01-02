@@ -1,0 +1,181 @@
+[
+  {
+    "module": "ActualOldNativeJoinedDensityFiberIntegral432",
+    "sourceSHA256": "5fce194cefffbfe7c26e822444b97860897729ad7f7edc45541a2e54f898cd4a",
+    "logSHA256": "d906ede5d024fe24f912a12f582b8593d715a2b03ed697e4fceeda617ec5b9a4",
+    "objectSHA256": "c3e11daf47fe9f8bfd521b1f70d6db3615f91983d686868e76ca7480056e49ab",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeJoinedDensityFiberProduct432",
+      "ActualOldNativeComponentUncurryMeasure432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeSelectedPacketIntegratedFactorProduct432",
+    "sourceSHA256": "5c059ae0d4d9890af72ccd0ed49ef60b1c4f51587b2f7509b1fc526057520778",
+    "logSHA256": "c7a30469f8bf1532ee5d8dcc83f9d0995acb2f31fd317fb88b732918f412d5b7",
+    "objectSHA256": "9db34e748b60cff036aadbfa43a199a5de90406ffe3ff9069c0efecfe432c4f7",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeSelectedPacketFactorProduct432",
+      "ActualOldNativeJoinedDensityFiberIntegral432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeOriginalOccupiedIntegratedFactorProduct432",
+    "sourceSHA256": "66f958348d32b8cb553e34af06900fffe86bb9cde2c2df153ca0746bcda76d6c",
+    "logSHA256": "cf6ad7b0ff1a21f2c77cd83344cae3cd577fa025c616c398bebe9dcf3b7856c2",
+    "objectSHA256": "c41423da07418c5721b73603b6ba081a1c3861842b25ad12f3da32de90501717",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeSelectedPacketIntegratedFactorProduct432",
+      "ActualOldNativeOriginalOccupiedAllUsedCovNoCross432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeWickAssignmentScalarProduct432",
+    "sourceSHA256": "8664f0fc9cd383a09f01474ad4fabc640375b0e9da47aeea535e12fbd8d02cde",
+    "logSHA256": "751da19419764394d11acaf3044f22020860efa5a0b72a23775cc6295c7793e2",
+    "objectSHA256": "a2fb2ef65f5b7d562fb2530be7f5a4cbb406c549ef0af9954ed8dedf5e333752",
+    "axiomReports": 2,
+    "imports": [
+      "ActualFullSelectedAssignmentPreSum432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeLocalAssignmentScalarFactors432",
+    "sourceSHA256": "835c01b5be157d6ea036928014dcd4e02f20306fdef32f833898746680ce1a7a",
+    "logSHA256": "7d17448403c4aaa0a1e1db77e08d0446aa5ed4ba19c6bf1a026c7c06ba6221d0",
+    "objectSHA256": "6f60652199578b3a88ab5f43087f71c84f84120c597779d2711b0fb8de109be9",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldLocalSelectedAssignmentPreSum432",
+      "ActualOldNativeWickAssignmentScalarProduct432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeAssignmentPrimitiveProduct432",
+    "sourceSHA256": "c8fb3e405825b13f138bf636380ee88be89942753e7691b39c4d350511b72e45",
+    "logSHA256": "5f2a9d2c6e9ecaa449531941e8ea54071674aae0d507d94f87abcab630499ae8",
+    "objectSHA256": "2c14e2d4bb146dfe8039b26b662f9aab034327678f4c2b13474ca8060c335410",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeLocalAssignmentScalarFactors432"
+    ]
+  },
+  {
+    "module": "ActualOldNativePrimitiveVertexFactor432",
+    "sourceSHA256": "aecef98039a4cb06f58bfa3b43f5694287bffaa1529602ad521fd9691997231f",
+    "logSHA256": "7024af291067ce227a38d50ac3ff8a7a81fa32a9090181deb7a7c56724e6a401",
+    "objectSHA256": "7665054d0a9e7da89007a742c115a538e89f2ef4bcfc22886f197cf378f64e14",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeSelectedPacketFactorProduct432"
+    ]
+  },
+  {
+    "module": "ActualOldNativePacketHeldRawAndExplicitZReadEq432",
+    "sourceSHA256": "f14708c813d724d6502d8e50d8b2664cab1279e2b34a539e96774c98ffdb6b7c",
+    "logSHA256": "7f1b90d1f545dbd804afa45171975c8c84cb2cde8519254970aa41fdecdbac35",
+    "objectSHA256": "bcd9592aa61adf2d4ad954f2f8fca3d0850695f4ab0475f1663fcea8f50599aa",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeSelectedPacketFactorProduct432",
+      "ActualOldComponentHeldRawAgreement432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeCurrentOptionalGasKey432",
+    "sourceSHA256": "85a00fa5ceff2f6ea90a1c77341b5b10c56e2f3a897087ed2a1edd71390b0929",
+    "logSHA256": "57e2aeeb4a20f9a136a8e8715723c04d3c5a9dd979a70bafb466966b84579373",
+    "objectSHA256": "72b146c99fec6b8f915b2b7ff9c97ecda96059ad55e72d9f541ceb9d53e90b28",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldOccupiedGasBankCore432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeInheritedRoleProjection432",
+    "sourceSHA256": "5238da50f9cb7dc3aa566292f04e11c4e77c9d1ebee184735d4be798b3e49678",
+    "logSHA256": "53b21f98de3473719bd18f8378b10fe1ba4e6b4f2501c16acc2c8aa017676703",
+    "objectSHA256": "6e6bd8fd201cb272d0846631ae508eb6a83052396fb13f05602978f0d57941c5",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeSelectedPostRoleCore432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeSelectedOptionalFiber432",
+    "sourceSHA256": "3cb5f693a373fd9c5e752061bcbbf4ccb8c7b9e3865b5cc3cbb25fee0b99c8e5",
+    "logSHA256": "f685671c6cd0877c488442ea122fff738e8bdf77d91c5cde08e19df035b78cd0",
+    "objectSHA256": "df8d473f85cc0ddc011fea5f23b425168ce2dc79a8db517c8f6d7e6690b8bc6e",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeCurrentOptionalGasKey432"
+    ]
+  },
+  {
+    "module": "ActualOldNativePacketRareRowReadEq432",
+    "sourceSHA256": "008de8ed38bf2e022a5ca2f33a736ffdb18193fbacae7e2f046a8e6f61eccaf4",
+    "logSHA256": "81af9905766d96f8358f107ddd4cab936e471b5b6eb97ab78cf74bfe47f5a425",
+    "objectSHA256": "fcc5535c1e9a83f06ea1870866ea02139c7a85e75f3d4f0b890c6f2fce5f6864",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativePacketHeldRawAndExplicitZReadEq432",
+      "ActualOldNativeLocalAssignmentScalarFactors432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeRepairScheduleCore432",
+    "sourceSHA256": "f43178409f416021a66327ff9ef671d700f4d3c38bcf8dd30e6a83e1d2e42a26",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "objectSHA256": "c24ea6da27441cd3edad9a152a50adbb435ac49118d523d30a558bfde03317e1",
+    "axiomReports": 0,
+    "imports": [
+      "ActualOldPhysicalReadClosureCore432",
+      "OriginalActualRepairCompactAngle851"
+    ]
+  },
+  {
+    "module": "OriginalActualRepairScheduleLocalReads851",
+    "sourceSHA256": "77357d76a046fd0a04e3c9acaaf62cb2f0e7d0b35ef7505f704e53b6d4ab5eb0",
+    "logSHA256": "3a5b0a930c50173ac7a7ffe61b7a32236b35ba6cc333c909d3d7dc40c9cd03f0",
+    "objectSHA256": "e0c8d33aba038e9df2a2b4959bfff68c7f453f40c82170959b398467f99f7b9d",
+    "axiomReports": 6,
+    "imports": [
+      "ActualOldNativeRepairScheduleCore432"
+    ]
+  },
+  {
+    "module": "ActualOldNativePhysicalTokenClosureMem432",
+    "sourceSHA256": "71a928f64d7f25811632421b60d746b19822fbbaccc6b053905951712e5938dd",
+    "logSHA256": "0a28188b64afe1c48f0d83d899ef6b7489344a904d97f5f9fbbf14ea9d08f449",
+    "objectSHA256": "d8d83f8ee7b9ee29b31a91430d8660fc30da5edb0d3222d60cd76adb671e138f",
+    "axiomReports": 7,
+    "imports": [
+      "ActualOldPhysicalReadClosureCore432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeGraphAlignedFineReadCore432",
+    "sourceSHA256": "956f33ae02d02e1c9a330276c32b7edff115eda9645272a9deec3bda088c1860",
+    "logSHA256": "34c34cdd9ece83d6e8f16279be6fbaa311e178ecd1e39105e9aa206464cd734d",
+    "objectSHA256": "aaaefacddec1793b9454d188abd011026aa8be334f5965eec042f1a0ec2a413f",
+    "axiomReports": 2,
+    "imports": [
+      "OriginalActualRepairScheduleLocalReads851",
+      "ActualOldNativePhysicalTokenClosureMem432",
+      "ActualOldNativeHeldPairCore432"
+    ]
+  },
+  {
+    "module": "ActualOldNativePhysicalTokenReadAgreement432",
+    "sourceSHA256": "30ac349e89d1f5a854cc088f99dc6f72604ac1788056e93bdf385dbfdc973c0f",
+    "logSHA256": "579cbd36104ec11d197096d129dea3a0316e3450e7734c0832f0266726bc18f4",
+    "objectSHA256": "c5d9f94a1fbdedfafa1a7677d9c0ede59dc42d8e9e3ff3dd8ac39eb4c288e156",
+    "axiomReports": 5,
+    "imports": [
+      "ActualOldNativeGraphAlignedFineReadCore432"
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeFirstW1GroupedHCompletePrice432.lean:59:10: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeFirstW1GroupedHCompletePrice432.lean:62:7: warning: `mul_le_mul_right'` has been deprecated: Use `mul_le_mul_left` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeFirstW1GroupedHCompletePrice432.lean:67:10: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeFirstW1GroupedHCompletePrice432.lean:70:7: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+'Step17Source.Occupied.Marked.actualOldNativeFirstW1GroupedHCompletePrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
