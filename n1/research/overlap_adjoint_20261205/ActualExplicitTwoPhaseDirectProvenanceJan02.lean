@@ -93,6 +93,9 @@ import ActualExplicitPostProtectedGradeLedgerJan02
 import ActualExplicitPostHeldLocalJan02
 import ActualExplicitFreshQcopyJan02
 import ActualCorrectedProtectedPostAnalyticJan02
+import ActualExplicitPostGroupedFlatZeroJan02
+import ActualCorrectedPostScalarFlatZeroJan02
+import ActualExplicitPostGradedPriceJan02
 import ActualCorrectedOutputSclUnmaskedJan02
 import ActualOldOneUsedRatioHitFromActualGlobal432
 import ActualOldNativeAllChannelSupportRadius432
@@ -146,6 +149,7 @@ open Step17Source.Occupied.OriginalMaskedVariableWickJan02
 open Step17Source.Occupied.OriginalMaskFrozenScalarLedgerJan02
 open Step17Source.Occupied.OriginalCorrectedFieldAgreementJan02
 open Step17Source.Occupied.OriginalOneSiteGeneratedBanksJan02
+open Step17Source.Occupied.OriginalOneSitePrimitiveBridgeJan02
 open XuGap.ActualCommonTreeGauge851 XuGap.ActualOriginalMaskFrozenCommonFineJan02
 open Step17Source.Occupied.HardTwo Step17Source.Occupied.Reindex
 open Step17Source.Occupied.Marked.MeasuredOldOrdinaryHeld
@@ -2078,9 +2082,29 @@ def actualExplicitMasterPostHullRoleJan02(u:PostRole):ActualOldOccupiedShortAxia
   actualCorrectedPostFreshHullJan02 C.gaugeStep.L (fromNativeSite (actualExplicitMasterPostRootRoleJan02 u))
     (postDirectTokens (u))
 
+/-- Actual native affine full-window row data at the same
+protected physical fine arguments. One original padded column
+source per real fine color coordinate, unioned once. These
+are data dependencies of the same held mean, not new
+independent profile vectors or independent Gaussian draws. -/
+def actualExplicitMasterPostProfileColumnsRoleJan02(u:PostRole):Finset (Link N.val×Fin 3):=
+  (actualExplicitMasterPostHullRoleJan02 u).fine.product Finset.univ
+def actualExplicitMasterPostProfileRowPacketRoleJan02(u:PostRole):Packet:=
+  (actualExplicitMasterPostProfileColumnsRoleJan02 u).toList.foldl
+    (fun acc c=>actualOldCurrentReadPacketUnion432 acc
+      {actualOldAffinePaddedColumnFullCurrent432 T cut sites r Tree C.cutC wMaster v.tc v.rsel c with z:=∅}) {}
+
+def actualExplicitMasterPostProfileRowReadsRoleJan02(u:PostRole):List Read:=
+  let P:=actualExplicitMasterPostProfileRowPacketRoleJan02 u
+  P.raw.toList.map ActualOldPhysicalRead432.raw++
+    P.held.toList.map ActualOldPhysicalRead432.coarse++
+    (P.columns.image (fun a=>a.1.1)).toList.map ActualOldPhysicalRead432.fineSite++
+    (P.siteTags∪actualOldPhysicalLinkEndpoints432 P.bondTags).toList.map ActualOldPhysicalRead432.coarseSite
+
 def actualExplicitMasterPostProtectedReadsRoleJan02(u:PostRole):List Read:=
   actualCorrectedPostProtectedReadsJan02 C.gaugeStep.L (actualExplicitMasterPostHullRoleJan02 u)
-    (actualExplicitMasterPostExteriorSitesRoleJan02 u)
+    (actualExplicitMasterPostExteriorSitesRoleJan02 u)++
+    actualExplicitMasterPostProfileRowReadsRoleJan02 u
 
 def actualExplicitMasterPostOriginalReadsRoleJan02(u:PostRole):List Read:=
   actualOldSelectedPostRoleReads432 DMn SLMn rGraphMaster rScalarMaster (u)
@@ -3120,9 +3144,9 @@ theorem actualExplicitMasterPostClassFineRawJan02(anchor:Key)(σ:Signature)
     e∈actualExplicitGlobalMasterClassRawJan02 anchor σ:=by
   classical
   have hr:ActualOldPhysicalRead432.raw e∈actualExplicitMasterPostProtectedReadsJan02 k:=
-    actualCorrectedPostFineArgsReadJan02 C.gaugeStep.L
+    List.mem_append_left _ (actualCorrectedPostFineArgsReadJan02 C.gaugeStep.L
       (actualExplicitMasterPostHullRoleJan02 (postKey k))
-      (actualExplicitMasterPostExteriorSitesRoleJan02 (postKey k)) e he
+      (actualExplicitMasterPostExteriorSitesRoleJan02 (postKey k)) e he)
   have h0:e∈(GlobalTable p).keyRaw k:=by
     unfold actualExplicitTrueGlobalMasterRecordJan02
     apply actualExplicitCompleteGlobalRawTokenJan02
@@ -4868,6 +4892,27 @@ def actualExplicitMasterPostRadialFineJan02(anchor:Key)(σ:Signature)(u:PostRole
 def actualExplicitMasterPostRadialCoarseJan02(u:PostRole)(s:ℝ):Config M.val:=
   actualCorrectedPostRadialCoarseJan02 (actualExplicitMasterPostHullRoleJan02 u) V s
 
+theorem actualExplicitMasterPostRadialCoarseZeroJan02(u:PostRole):
+    actualExplicitMasterPostRadialCoarseJan02 u 0=fun _=>1:=by
+  funext e
+  unfold actualExplicitMasterPostRadialCoarseJan02 actualCorrectedPostRadialCoarseJan02
+  split
+  · simp [actualOldFrameExpGroupZero432]
+  · rfl
+
+theorem actualExplicitMasterPostRadialFineZeroJan02(anchor:Key)(σ:Signature)(u:PostRole)
+    (z:(Aσ anchor σ).used→ℝ):
+    actualExplicitMasterPostRadialFineJan02 anchor σ u z 0=fun _=>1:=by
+  funext e
+  unfold actualExplicitMasterPostRadialFineJan02 actualCorrectedPostRadialFineJan02
+  rw [show actualCorrectedPostRadialCoarseJan02 (actualExplicitMasterPostHullRoleJan02 u) V 0=
+    (fun _=>1) from actualExplicitMasterPostRadialCoarseZeroJan02 u]
+  have h0:(fun c:Fin 3=>if e∈(actualExplicitMasterPostHullRoleJan02 u).fine then
+      (0:ℝ)*actualCOuterRotatedFineA (Aσ anchor σ) (actualExplicitMasterPostHullRoleJan02 u)
+        C.gaugeStep.L V z e c else 0)=0:=by funext c;split <;> simp
+  rw [h0,actualOldFrameExpGroupZero432]
+  simp [centeredReplica]
+
 /-- Actual full block original graph, at the one physical
 unmasked radial short fill. Transport the exact master path
 to the fill and undo physical endpoint frames BEFORE exposing
@@ -4884,6 +4929,41 @@ def actualExplicitMasterPostGraphRadialEntryJan02(anchor:Key)(σ:Signature)
   let sj:=masterSlot (actualOldNativeAuthorCoarseSlot432 M C.cutC j)
   actualCorrectedPostUndoEntryJan02 (actualExplicitMasterPostHullRoleJan02 u) V C.cutC
     si.1 sj.1 si.2 sj.2 (G.coeff si.1 sj.1 (H.shape si.1 sj.1 p.val))
+
+/-- Actual per-label graph hflat, reduced to the original
+finite imported channel-push zero-preserving rule at the two
+ACTUAL physical lattice sizes. No arbitrary fitted graph
+zero or complete signed-flat cancellation is assumed. -/
+theorem actualExplicitMasterPostGraphRadialFlatJan02(anchor:Key)(σ:Signature)
+    (pushN:actualCorrectedGraphChannelZeroRuleJan02 (N:=N)(Read:=Read))
+    (pushM:actualCorrectedGraphChannelZeroRuleJan02 (N:=M)(Read:=Read))
+    (i j:NS)(p:DMn.shape.Path i j)(z:(Aσ anchor σ).used→ℝ):
+    actualOldShortTaylor432
+      (fun s=>actualExplicitMasterPostGraphRadialEntryJan02 anchor σ i j p z s 0) 0=0:=by
+  simp only [actualOldShortTaylor432,iteratedDeriv_zero,Nat.factorial_zero,Nat.cast_one,div_one]
+  unfold actualExplicitMasterPostGraphRadialEntryJan02
+  rw [actualExplicitMasterPostRadialFineZeroJan02,actualExplicitMasterPostRadialCoarseZeroJan02]
+  have hX:centeredFineOfOriginal N C.gaugeStep.L C.cutF (fun _=>1)=fun _=>1:=by
+    funext e
+    change paperLink (1:XuGap.ActualFiniteSU2OverlapU01.SU2)=1
+    apply Subtype.ext
+    rfl
+  have hW:centeredCoarseOfOriginal M C.cutC (fun _=>1)=fun _=>1:=by
+    funext e
+    change paperLink (1:XuGap.ActualFiniteSU2OverlapU01.SU2)=1
+    apply Subtype.ext
+    rfl
+  have hG:actualCorrectedEveryLabelZeroJan02
+      (actualCorrectedPostUnmaskedGraphJan02 m prior postRX postRF postRC (fun _=>1) (fun _=>1) 0):=by
+    unfold actualCorrectedPostUnmaskedGraphJan02
+    rw [hX,hW]
+    exact actualExplicitGroupedGraphFlatZeroJan02 C.spinHs C.spinStep
+      (actualCenteredFineCut N C.gaugeStep.L C.cutF) (actualCenteredCoarseCut M C.cutC)
+      C.η C.K C.a postRX postRF postRC _ _
+      (actualExplicitIncomingFlatZeroJan02 prior C.spinStep _ postRF C.a pushN)
+      (actualCorrectedExplicitGraphFlatZeroJan02 (generatedOut m prior) _ postRC C.gaugeStep.L C.a pushM)
+  rw [hG]
+  simp [actualCorrectedPostUndoEntryJan02,actualOldOccupiedAxialUndoColor432]
 
 /-- Same finite original Log keep, mapped by the actual
 master→filled contour root shape. No new finite selection
@@ -4958,6 +5038,62 @@ def actualExplicitMasterPostScalarRadialEntryJan02(anchor:Key)(σ:Signature)
       ((actualExplicitMasterPostFilledScalarShapeJan02 anchor σ u z s wave si si) q)
   | .inr _=>0 -- regional is never evaluated in the protected short worker.
 
+/-- Literal six-leaf scalar flat reduction. The old-own centered
+input and outgoing centered field are separately identity, and
+the positive contour root uses its actual paired finite label.
+No assertion about equality of measured scalar tensors. -/
+theorem actualExplicitMasterPostScalarRadialFlatJan02(anchor:Key)(σ:Signature)
+    (pushN:actualCorrectedGraphChannelZeroRuleJan02 (N:=N)(Read:=Read))
+    (i:NS)(p:SLMn.shape.Path i i)(z:(Aσ anchor σ).used→ℝ):
+    actualOldShortTaylor432
+      (fun s=>actualExplicitMasterPostScalarRadialEntryJan02 anchor σ i p z s 0) 0=0:=by
+  simp only [actualOldShortTaylor432,iteratedDeriv_zero,Nat.factorial_zero,Nat.cast_one,div_one]
+  unfold actualExplicitMasterPostScalarRadialEntryJan02
+  rcases p with q|q
+  · unfold actualExplicitMasterPostFilledScalarJan02
+    rw [actualExplicitMasterPostRadialFineZeroJan02,actualExplicitMasterPostRadialCoarseZeroJan02]
+    have hX:centeredFineOfOriginal N C.gaugeStep.L C.cutF (fun _=>1)=fun _=>1:=by
+      funext e
+      change paperLink (1:XuGap.ActualFiniteSU2OverlapU01.SU2)=1
+      apply Subtype.ext
+      rfl
+    have hF:centeredCoarseOfOriginal N C.cutF (fun _=>1)=fun _=>1:=by
+      funext e
+      change paperLink (1:XuGap.ActualFiniteSU2OverlapU01.SU2)=1
+      apply Subtype.ext
+      rfl
+    have hW:centeredCoarseOfOriginal M C.cutC (fun _=>1)=fun _=>1:=by
+      funext e
+      change paperLink (1:XuGap.ActualFiniteSU2OverlapU01.SU2)=1
+      apply Subtype.ext
+      rfl
+    have hLog:=actualExplicitGroupedLogFlatZeroJan02 C.spinHs C.spinStep
+      (actualCenteredFineCut N C.gaugeStep.L C.cutF) (actualCenteredCoarseCut M C.cutC)
+      C.η C.K C.a postRX postRF postRC
+      (explicitIncomingBank prior C.spinStep (fun _=>1)
+        (actualCenteredFineCut N C.gaugeStep.L C.cutF) postRF C.a)
+      (actualExplicitIncomingFlatZeroJan02 prior C.spinStep _ postRF C.a pushN) lo hi
+    rcases q with (((r|j)|log)|scl)|iin
+    · simp [actualCorrectedPostUnmaskedScalarJan02,hW,explicitPositiveScalarBank,
+        actualStationaryPositiveScalarPath432,addPath,explicitRBank,actualExplicitAveragedScalarPairFlatZeroJan02]
+    · simp [actualCorrectedPostUnmaskedScalarJan02,hW,explicitPositiveScalarBank,
+        actualStationaryPositiveScalarPath432,addPath,scalePath,explicitJBank,
+        actualCorrectedPulledIdentityJan02,actualCorrectedUnitPairFlatZeroJan02]
+    · simpa [actualCorrectedPostUnmaskedScalarJan02,hX,hW,explicitPositiveScalarBank,
+        actualStationaryPositiveScalarPath432,addPath,actualPhysicalContourScalarFiniteBank,
+        actualCorrectedPostUnmaskedContourJan02,actualCorrectedPostUnmaskedFlatContourJan02,
+        actualCorrectedPostUnmaskedContourPairJan02] using hLog _ _
+    · simp [actualCorrectedPostUnmaskedScalarJan02,hW,explicitPositiveScalarBank,
+        actualStationaryPositiveScalarPath432,addPath,scalePath,actualCorrectedSclUnmaskedSelectedJan02,
+        actualCorrectedSclAllFlatZeroJan02]
+    · rcases iin.2 with rr|jj
+      · simp [actualCorrectedPostUnmaskedScalarJan02,hF,explicitPositiveScalarBank,addPath,scalePath,
+          explicitScalarParentBank,explicitIBank,explicitRBank,actualExplicitAveragedScalarPairFlatZeroJan02]
+      · simp [actualCorrectedPostUnmaskedScalarJan02,hF,explicitPositiveScalarBank,addPath,scalePath,
+          explicitScalarParentBank,explicitIBank,explicitJBank,actualCorrectedPulledIdentityJan02,
+          actualCorrectedUnitPairFlatZeroJan02]
+  · rfl
+
 def actualExplicitMasterPostOuterProfileJan02(anchor:Key)(σ:Signature)(u:PostRole)
     (z:(Aσ anchor σ).used→ℝ):ℝ:=
   let h:=actualExplicitMasterPostHullRoleJan02 u
@@ -5017,12 +5153,8 @@ local owner or ratio factor; the endpoint proofs use the
 actual complete protected rectangle and same given fields. -/
 structure ActualExplicitMasterPostIntactReceiptJan02(anchor:Key)(σ:Signature)
     (intact:((Aσ anchor σ).used→ℝ)→ℂ) where
-  graphFlat:∀z i j p,actualExplicitMasterPostShortRoleJan02 (some (.inl ⟨i,j,p⟩))=true→
-    actualOldShortTaylor432
-      (fun s=>actualExplicitMasterPostGraphRadialEntryJan02 anchor σ i j p z s 0) 0=0
-  scalarFlat:∀z i p,actualExplicitMasterPostShortRoleJan02 (some (.inr ⟨i,p⟩))=true→
-    actualOldShortTaylor432
-      (fun s=>actualExplicitMasterPostScalarRadialEntryJan02 anchor σ i p z s 0) 0=0
+  graphPushN:actualCorrectedGraphChannelZeroRuleJan02 (N:=N)(Read:=Read)
+  graphPushM:actualCorrectedGraphChannelZeroRuleJan02 (N:=M)(Read:=Read)
   graphEndpoint:∀z i j p,intact z≠0→
     actualExplicitMasterPostShortRoleJan02 (some (.inl ⟨i,j,p⟩))=true→
     actualExplicitMasterPostOuterProfileJan02 anchor σ (some (.inl ⟨i,j,p⟩)) z=1∧
@@ -5050,7 +5182,8 @@ theorem actualExplicitMasterPostGraphIntactJan02(anchor:Key)(σ:Signature)
   unfold actualExplicitMasterClassPostGraphJan02 actualExplicitMasterClassPostGraphGradedJan02
   by_cases h:actualExplicitMasterPostShortRoleJan02 (some (.inl ⟨i,j,p⟩))=true
   · simp only [h,if_true]
-    rw [actualCorrectedPostShortGradeAtOneJan02 _ _ _ (R.graphFlat z i j p h)]
+    rw [actualCorrectedPostShortGradeAtOneJan02 _ _ _
+      (actualExplicitMasterPostGraphRadialFlatJan02 anchor σ R.graphPushN R.graphPushM i j p z)]
     obtain ⟨hp,he⟩:=R.graphEndpoint z i j p hz h
     rw [hp,he]
     simp
@@ -5070,7 +5203,7 @@ theorem actualExplicitMasterPostScalarIntactJan02(anchor:Key)(σ:Signature)
   · simp only [hg,Bool.true_eq_false,if_false]
     by_cases h:actualExplicitMasterPostShortRoleJan02 (some (.inr ⟨i,p⟩))=true
     · simp only [h,if_true]
-      rw [actualCorrectedPostShortGradeAtOneJan02 _ _ _ (R.scalarFlat z i p h)]
+      rw [actualCorrectedPostShortGradeAtOneJan02 _ _ _ (actualExplicitMasterPostScalarRadialFlatJan02 anchor σ R.graphPushN i p z)]
       obtain ⟨hp,he⟩:=R.scalarEndpoint z i p hz h
       rw [hp,he]
       simp
@@ -5111,6 +5244,62 @@ theorem actualExplicitMasterPostSectorProductJan02(anchor:Key)(σ:Signature)
       rw [actualExplicitMasterPostGraphIntactJan02 anchor σ intact R z hz]
     · simp only [actualOldSelectedPostRoleValue432,actualClosedScalarOccurrence]
       rw [actualExplicitMasterPostScalarIntactJan02 anchor σ intact R z hz]
+
+/-- Literal selected current post grade price. Protected
+short parts are kept separate before absolute; nonprotected
+uses the genuine old raw path majorant times the true hard
+profile exactly once, and regional retains its original raw
+price. This is not a price on a signed collapsed matrix. -/
+def actualExplicitMasterPostGraphGradePriceJan02(anchor:Key)(σ:Signature)
+    (rawPrice:ActualPostGraphKey DMn.shape→ℝ)
+    (z:(Aσ anchor σ).used→ℝ)(p:ActualPostGraphKey DMn.shape)(ζ:ℂ):ℝ:=
+  let u:PostRole:=some (.inl p)
+  if actualExplicitMasterPostShortRoleJan02 u then
+    actualExplicitPostShortGradePriceJan02
+      (actualExplicitMasterPostGraphRadialEntryJan02 anchor σ p.1 p.2.1 p.2.2 z)
+      (actualExplicitMasterPostOuterProfileJan02 anchor σ u z) ω ζ
+  else |actualExplicitMasterPostHardProfileJan02 anchor σ u z|*rawPrice p
+
+def actualExplicitMasterPostScalarGradePriceJan02(anchor:Key)(σ:Signature)
+    (rawPrice:ActualClosedScalarKey SLMn.shape→ℝ)
+    (z:(Aσ anchor σ).used→ℝ)(p:ActualClosedScalarKey SLMn.shape)(ζ:ℂ):ℝ:=
+  let u:PostRole:=some (.inr p)
+  if actualExplicitMasterPostRegularCandidateRoleJan02 u=false then rawPrice p
+  else if actualExplicitMasterPostShortRoleJan02 u then
+    actualExplicitPostShortGradePriceJan02
+      (actualExplicitMasterPostScalarRadialEntryJan02 anchor σ p.1 p.2 z)
+      (actualExplicitMasterPostOuterProfileJan02 anchor σ u z) ω ζ
+  else |actualExplicitMasterPostHardProfileJan02 anchor σ u z|*rawPrice p
+
+local notation "postDP" anchor σ d=>fun z p=>actualExplicitMasterPostGraphGradePriceJan02 anchor σ (d z) z p 1
+local notation "postSP" anchor σ d=>fun z p=>actualExplicitMasterPostScalarGradePriceJan02 anchor σ (d z) z p 1
+
+theorem actualExplicitMasterPostGraphGradePriceBoundJan02(anchor:Key)(σ:Signature)
+    (rawPrice:ActualPostGraphKey DMn.shape→ℝ)
+    (z:(Aσ anchor σ).used→ℝ)(p:ActualPostGraphKey DMn.shape)(ζ:ℂ)
+    (hr:‖(actualExplicitMasterClassPostGraphRawJan02 anchor σ).coeff z p.1 p.2.1 p.2.2‖≤rawPrice p):
+    ‖(actualExplicitMasterClassPostGraphGradedJan02 anchor σ ζ).coeff z p.1 p.2.1 p.2.2‖≤
+      actualExplicitMasterPostGraphGradePriceJan02 anchor σ rawPrice z p ζ:=by
+  unfold actualExplicitMasterClassPostGraphGradedJan02 actualExplicitMasterPostGraphGradePriceJan02
+  split
+  · exact actualExplicitPostShortGradePriceBoundJan02 _ _ _ _
+  · rw [norm_mul,Complex.norm_real,Real.norm_eq_abs]
+    exact mul_le_mul_of_nonneg_left hr (abs_nonneg _)
+
+theorem actualExplicitMasterPostScalarGradePriceBoundJan02(anchor:Key)(σ:Signature)
+    (rawPrice:ActualClosedScalarKey SLMn.shape→ℝ)
+    (z:(Aσ anchor σ).used→ℝ)(p:ActualClosedScalarKey SLMn.shape)(ζ:ℂ)
+    (hr:‖(actualExplicitMasterClassPostScalarRawJan02 anchor σ).coeff z p.1 p.1 p.2‖≤rawPrice p):
+    ‖(actualExplicitMasterClassPostScalarGradedJan02 anchor σ ζ).coeff z p.1 p.1 p.2‖≤
+      actualExplicitMasterPostScalarGradePriceJan02 anchor σ rawPrice z p ζ:=by
+  unfold actualExplicitMasterClassPostScalarGradedJan02 actualExplicitMasterPostScalarGradePriceJan02
+  simp only [dif_pos rfl,cast_eq]
+  split
+  · exact hr
+  · split
+    · exact actualExplicitPostShortGradePriceBoundJan02 _ _ _ _
+    · rw [norm_mul,Complex.norm_real,Real.norm_eq_abs]
+      exact mul_le_mul_of_nonneg_left hr (abs_nonneg _)
 
 /-- Original actual selected D/SL exterior basis envelope.
 The selected member list and post branch are literally the
@@ -7516,10 +7705,10 @@ theorem actualExplicitMasterResolvedJointPriceJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
     (wp0:((Aσ anchor σ).used→ℝ)→ActualOldWickPrimitivePrice432 WMaster)
     (Wcap:∀z,ActualExplicitMasterNinePriceReceiptJan02 anchor σ z (wp0 z))
-    (dp:((Aσ anchor σ).used→ℝ)→ActualPostGraphKey DMn.shape→ℝ)
-    (sp:((Aσ anchor σ).used→ℝ)→ActualClosedScalarKey SLMn.shape→ℝ)
-    (hDgraph:∀z r,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤dp z r)
-    (hSL:∀z r,‖(actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z r.1 r.1 r.2‖≤sp z r)
+    (rawDP:((Aσ anchor σ).used→ℝ)→ActualPostGraphKey DMn.shape→ℝ)
+    (rawSP:((Aσ anchor σ).used→ℝ)→ActualClosedScalarKey SLMn.shape→ℝ)
+    (hDraw:∀z r,‖(actualExplicitMasterClassPostGraphRawJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤rawDP z r)
+    (hSLraw:∀z r,‖(actualExplicitMasterClassPostScalarRawJan02 anchor σ).coeff z r.1 r.1 r.2‖≤rawSP z r)
     (hregion:∀j i z,‖(actualExplicitMasterClassRegionWordJan02 anchor σ j i z).term.1‖≤regionPrice j i)
     (hHard:∀e x,0≤χHard e x∧χHard e x≤1)
     (hInt:∀e x,0≤χInt e x∧χInt e x≤1)
@@ -7552,7 +7741,7 @@ theorem actualExplicitMasterResolvedJointPriceJan02(anchor:Key)(σ:Signature)
     (hRoot:∀i:Act,(∑g:γGlobal,if i∈ratioEndpoints (globalLab g)
       then ratioGlobalPrice anchor σ g else 0)≤ratioRoot)
     (k:ℕ)(hSc:0≤Sc)
-    (hScore:∀z,actualExplicitMasterLocalAssignedPositiveEnvelopeJan02 anchor σ ls wp0 dp sp χHard z out≤
+    (hScore:∀z,actualExplicitMasterLocalAssignedPositiveEnvelopeJan02 anchor σ ls wp0 (postDP anchor σ rawDP) (postSP anchor σ rawSP) χHard z out≤
       Sc*(1+∑i,(z i)^2)^k)
     (hf:Measurable (fun z=>actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
       (allClassMargins anchor σ ls) odd out z)):
@@ -7576,6 +7765,12 @@ theorem actualExplicitMasterResolvedJointPriceJan02(anchor:Key)(σ:Signature)
       (allClassMargins anchor σ ls) odd out z‖*‖actualComplexDensity
         (actualHeldLocalPrecision A.w A.rows A.used y) β z‖)≤R0:=by
   classical
+  let dp:=postDP anchor σ rawDP
+  let sp:=postSP anchor σ rawSP
+  have hDgraph:∀z p,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z p.1 p.2.1 p.2.2‖≤dp z p:=
+    fun z p=>actualExplicitMasterPostGraphGradePriceBoundJan02 anchor σ (rawDP z) z p 1 (hDraw z p)
+  have hSL:∀z p,‖(actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z p.1 p.1 p.2‖≤sp z p:=
+    fun z p=>actualExplicitMasterPostScalarGradePriceBoundJan02 anchor σ (rawSP z) z p 1 (hSLraw z p)
   let F0:=actualExplicitMasterLocalRatioF0Jan02 anchor σ ls
   let x:=actualExplicitMasterLocalRatioXJan02 anchor σ ls
   let d:=actualExplicitMasterLocalRatioDJan02 anchor σ ls
@@ -7646,10 +7841,10 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
     (wp0:((Aσ anchor σ).used→ℝ)→ActualOldWickPrimitivePrice432 WMaster)
     (Wcap:∀z,ActualExplicitMasterNinePriceReceiptJan02 anchor σ z (wp0 z))
-    (dp:((Aσ anchor σ).used→ℝ)→ActualPostGraphKey DMn.shape→ℝ)
-    (sp:((Aσ anchor σ).used→ℝ)→ActualClosedScalarKey SLMn.shape→ℝ)
-    (hDgraph:∀z r,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤dp z r)
-    (hSL:∀z r,‖(actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z r.1 r.1 r.2‖≤sp z r)
+    (rawDP:((Aσ anchor σ).used→ℝ)→ActualPostGraphKey DMn.shape→ℝ)
+    (rawSP:((Aσ anchor σ).used→ℝ)→ActualClosedScalarKey SLMn.shape→ℝ)
+    (hDraw:∀z r,‖(actualExplicitMasterClassPostGraphRawJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤rawDP z r)
+    (hSLraw:∀z r,‖(actualExplicitMasterClassPostScalarRawJan02 anchor σ).coeff z r.1 r.1 r.2‖≤rawSP z r)
     (hregion:∀j i z,‖(actualExplicitMasterClassRegionWordJan02 anchor σ j i z).term.1‖≤regionPrice j i)
     (hHard:∀e x,0≤χHard e x∧χHard e x≤1)
     (hInt:∀e x,0≤χInt e x∧χInt e x≤1)
@@ -7687,7 +7882,7 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
         (actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χHard χOut CLout dOut χRare)
         (fun _=>1) z≠0→
       actualExplicitMasterLocalSelectedScalarPriceJan02 anchor σ ls χHard z*
-      actualExplicitMasterPostTotalPriceJan02 anchor σ (dp z) (sp z)*
+      actualExplicitMasterPostTotalPriceJan02 anchor σ ((postDP anchor σ rawDP) z) ((postSP anchor σ rawSP) z)*
       actualExplicitMasterLocalSelectedWickBarePriceJan02 anchor σ ls (wp0 z)≤
       Sc*(1+∑i,(z i)^2)^k)
     (hFactorMeas:Measurable (actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls
@@ -7717,6 +7912,12 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
       (allClassMargins anchor σ ls) odd out z‖)*‖actualComplexDensity
         (actualHeldLocalPrecision A.w A.rows A.used y) β z‖)≤R0:=by
   classical
+  let dp:=postDP anchor σ rawDP
+  let sp:=postSP anchor σ rawSP
+  have hDgraph:∀z p,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z p.1 p.2.1 p.2.2‖≤dp z p:=
+    fun z p=>actualExplicitMasterPostGraphGradePriceBoundJan02 anchor σ (rawDP z) z p 1 (hDraw z p)
+  have hSL:∀z p,‖(actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z p.1 p.1 p.2‖≤sp z p:=
+    fun z p=>actualExplicitMasterPostScalarGradePriceBoundJan02 anchor σ (rawSP z) z p 1 (hSLraw z p)
   let F0:=actualExplicitMasterLocalRatioF0Jan02 anchor σ ls
   let x:=actualExplicitMasterLocalRatioXJan02 anchor σ ls
   let d:=actualExplicitMasterLocalRatioDJan02 anchor σ ls
