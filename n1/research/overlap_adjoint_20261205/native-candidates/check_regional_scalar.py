@@ -15,8 +15,8 @@ d=(P/'ActualOriginalCorrectedDirectProvenanceJan02.lean').read_text()
 assert 'SLbank" z=>addPath (SLbase z) (SLregion z)' in d
 assert 'SLregion" z=>actualRegionalClosedScalarBank' in d
 assert d.index('SLregion"')<d.index('regionReads"')<d.index('read0"')<d.index('variable (c:ActualPhysicalComponent')
-assert 'actualOldRHSDecorateOwnerRead432 RF RC C.forest C.gaugeStep.L (regionReads k)' in d
-assert 'regionWin k' in d and 'actualOldNativeCoarseHeldReads432 M C.cutC SL (SLreads 0)' in d
+assert 'actualRHSDecorateOwnerWithMargin RF RC C.forest C.gaugeStep.L (preRoleReads k)' in d
+assert 'preWin k' in d and 'actualOldNativeCoarseHeldReads432 M C.cutC SL (SLreads 0)' in d
 assert '| .inl (.inl (.inr q))=>actualOldOutputSclRawPhysicalRead432' in d
 assert 'actualOldNativeCoarseSelectedFirstDivisor432' in d and 'actualOldNativeCoarseSelectedPostValue432' in d
 assert 'actualFixedSymmetricSelectedRegionWords m Fc Vsc' in d

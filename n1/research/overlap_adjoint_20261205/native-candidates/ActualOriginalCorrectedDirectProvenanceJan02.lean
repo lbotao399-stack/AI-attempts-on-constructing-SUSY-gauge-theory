@@ -1,3 +1,4 @@
+import ActualOriginalRHSBranchTableWithMarginJan02
 import ActualCorrectedRegionalClosedScalarJan02
 import ActualCorrectedFixedSymmetricRegionJan02
 import ActualOriginalFixedRHSReadJan02
@@ -52,6 +53,8 @@ open Step17Source.Occupied.OriginalMeasuredSymmetricReadJan02
 open Step17Source.Occupied.OriginalCorrectedSymScalarLabelJan02
 open Step17Source.Occupied.OriginalFixedRHSReadJan02
 open Step17Source.Occupied.OriginalCorrectedRegionalClosedScalarJan02
+open Step17Source.Occupied.OriginalRHSTagMarginJan02
+open Step17Source.Occupied.OriginalRHSNormalizedWindowReadJan02
 open Step17Source.Occupied.OriginalCorrectedSymmetricRegionJan02
 open Step17Source.Occupied.OriginalCorrectedFixedSymmetricRegionJan02
 open Step17Source.Occupied.OriginalMaskedVariableWickJan02
@@ -369,8 +372,10 @@ local notation "regionReads" k=>match actualOldSelectedPostRoleOfKey432 Dn SLn m
     | .inr _=>actualOldNativeCoarseHeldReads432 M C.cutC SL (SLreads 0) p.1 p.1 p.2
     | _=>[]
   | _=>[]
-variable (xiF:Link N.val→Finset (NativeSite N.val))
-variable (xiC:Link M.val→Finset (NativeSite M.val))
+local notation "xiF" => actualSafeXiLinkCenters HF (actualMasterColorSet rF numberingF)
+local notation "xiC" => actualSafeXiLinkCenters HC (actualMasterColorSet rC numberingC)
+local notation "cF" => 3*384*rF
+local notation "cC" => 3*384*rC
 variable (readBase:Key→ActualOrdinaryDecoratedRead N.val M.val)
 -- This is the literal extra corrected complete projected support,
 -- from the actual registered compatible/assignment and repaired
@@ -378,19 +383,31 @@ variable (readBase:Key→ActualOrdinaryDecoratedRead N.val M.val)
 variable (correctedSupport:Key→Finset (NativeSite M.val))
 local notation "regionFine" k=>actualOldRHSCompleteFineRawRead432 RF C.forest (regionReads k) ∅
 local notation "regionCoarse" k=>actualOldRHSCompleteCoarseRawRead432 RC C.gaugeStep.L (regionReads k) ∅
-local notation "regionWin" k=>((actualOldComponentCoordinates432 A.w (regionFine k) ∅).biUnion A.w.patch).image
+variable (globalReads:Key→List Read)
+variable (globalRaw:Key→Finset (Link N.val))(globalCoarseBase:Key→Finset (Link M.val))
+local notation "globalCoarse"=>fun k:Key=>globalCoarseBase k∪SclHeld k
+local notation "rGraph"=>actualOldNativeCoarseHeldReads432 M C.cutC D
+  (fun i j p=>(B 0).graph.reads _ _ p.val)
+local notation "rScalar"=>actualOldNativeCoarseHeldReads432 M C.cutC SL (SLreads 0)
+/-- The actual known fixed global read roles and the complete actual
+post graph/scalar source enter the preowner graph with the same
+original deterministic ξ windows and law margins as the branch
+table. Regional scalar endpoint reads enter here exactly as an
+ordinary actual post scalar key. Remaining branch-dependent
+O/C/old/comparison reads still require their true completeness
+receipt in the original selected support. -/
+local notation "preRoleReads" k=>globalReads k++
+  actualOldSelectedPostRoleReads432 Dn SLn rGraph rScalar
+    (actualOldSelectedPostRoleOfKey432 Dn SLn mult Bset Kset O k)
+local notation "preRaw" k=>actualOldRHSCompleteFineRawRead432 RF C.forest (preRoleReads k) (globalRaw k)
+local notation "preWin" k=>((actualOldComponentCoordinates432 A.w (preRaw k) ∅).biUnion A.w.patch).image
   (fun a=>a.1.1)
 local notation "read0" => fun k:Key=>
   let d:ActualOrdinaryDecoratedRead N.val M.val:={readBase k with
     outputSupport:=(readBase k).outputSupport∪SclSupport k∪correctedSupport k}
-  -- This is the exact original per-key raw/held/ξ/repair/window
-  -- attachment on the new typed regional scalar occurrence only.
-  match actualOldSelectedPostRoleOfKey432 Dn SLn mult Bset Kset O k with
-  | some (.inr p)=>match p.2 with
-    | .inr _=>actualOldRHSDecorateOwnerRead432 RF RC C.forest C.gaugeStep.L (regionReads k) ∅ ∅ xiF xiC
-        {d with windowReads:=d.windowReads∪regionWin k}
-    | _=>d
-  | _=>d
+  actualRHSDecorateOwnerWithMargin RF RC C.forest C.gaugeStep.L (preRoleReads k)
+    (globalRaw k) (globalCoarse k) xiF xiC cF cC
+      {d with windowReads:=d.windowReads∪preWin k}
 
 local notation "read" => actualOldGlobalOwnerDecoratedGraphRead432 sites r mult Kset O C.cutF read0
 variable (c:ActualPhysicalComponent N M C.gaugeStep.L C.cutF Bank read)
@@ -607,9 +624,7 @@ local notation "OPacket"=>fun q=>if h:q∈OptΓ then
     (actualOldRHSDefaultRareReadSymCompleteScl432 ⟨q,hq⟩)
   else P
   else otherOptionalPacket q
-variable (globalReads:Key→List Read)
-variable (globalRaw:Key→Finset (Link N.val))(globalCoarseBase:Key→Finset (Link M.val))
-local notation "globalCoarse"=>fun k:Key=>globalCoarseBase k∪SclHeld k
+
 /-- Actual previous complete emitter's original physical
 label/read roster is stable under evaluation at the different
 same-held raw completions. Do not infer this from numeric
@@ -643,9 +658,7 @@ basis owner, not by itself all original site-tensor geometry.
 This branch admission must come from that original source. -/
 variable (admitted:Finset Mark→List(Finset Mark×Finset Mark)→Fin Lw.count→
   ∀a b:Bs,ActualOldLaterInheritedWickAssignment432 W0 a b→List(Bs×Bs)→Prop)
-local notation "rGraph"=>actualOldNativeCoarseHeldReads432 M C.cutC D
-  (fun i j p=>(B 0).graph.reads _ _ p.val)
-local notation "rScalar"=>actualOldNativeCoarseHeldReads432 M C.cutC SL (SLreads 0)
+
 /-- The same actual emitted prior evaluated on current raw U.
 Every complete provenance term uses its registered physical
 guard geometry (including possible negative tests).
@@ -739,11 +752,11 @@ def actualOldRHSSymCompleteSclPriorSupport432(j:Fin Lw.count)(a b:Bs)
     | _=>∅
   else ∅
 local notation "table"=>fun I cs j a b d bs=>
-  actualOldRHSConcreteProvenanceBranchTableRemotePacket432 Dn SLn mult sites r
+  actualCorrectedRHSConcreteProvenanceBranchTableRemotePacketJan02 Dn SLn mult sites r
     Kset O C.gaugeStep.L C.cutF read0 c selected W0 0 regions regionKey
     mandatoryPacket OPacket (actualOldRHSInheritedSymCompleteScl432 j a b d bs)
     (actualOldRHSSymCompleteSclPriorSupport432 j a b d bs) A.w rGraph rScalar globalReads globalRaw globalCoarse
-    priorRead comparisonRead RF RC C.forest xiF xiC admitted I cs j a b d bs
+    priorRead comparisonRead RF RC C.forest xiF xiC cF cC admitted I cs j a b d bs
 variable (anchor:{i:Key//i∈c.val})(targetReads:Finset Read)
 /-- Include exactly the original mandatory owner hull in each full
 provenance branch before its graph, just as the fixed target c. -/

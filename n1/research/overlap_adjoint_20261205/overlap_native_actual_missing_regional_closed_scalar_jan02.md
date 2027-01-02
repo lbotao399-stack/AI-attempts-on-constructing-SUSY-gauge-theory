@@ -40,9 +40,9 @@ scalar key, per-owner decorated graph and component. Each new
 label is (region ordinal j, actual prior root path p routed once
 through the genuine original fine→parent scalar map). Its coefficient
 is
-[
+\[
   a_{j,p}(z)=I_{p}(U_j(z))-I_p(U_{j+1}(z)),
-]
+\]
 where U_0=Fσ, U_q=Vstar on the actual complete fixed-mask region
 roster. The old actual native donor receives current centered
 Fσ and Vstar, shifts to the prior old-own coordinate exactly once,
@@ -76,16 +76,16 @@ attachment by itself does not establish that margin.
 The original regional scalar factor is a *commuting zero-letter*
 exponential. For finite selected root labels p in region j write
 a_p=a_{j,p}. At original order n this exponential contributes
-[
- {1over n!}sum_{(p_1,dots,p_n)}
- a_{p_1}cdots a_{p_n}.
-]
+\[
+ \frac{1}{n!}\sum_{(p_1,\dots,p_n)}
+ a_{p_1}\cdots a_{p_n}.
+\]
 Fix one multiset, with actual multiplicities m_p and
 n=∑m_p. There are exactly n!/∏m_p! distinct ordered choices.
 Thus its exact coefficient is
-[
- prod_p {a_p^{m_p}over m_p!}.
-]
+\[
+ \prod_p \frac{a_p^{m_p}}{m_p!}.
+\]
 The actual current native consumer
 `B7ActualOldNativeCoarseSelectedPost432` has
 `actualOldNativeCoarseSelectedPostValue432` for the original
@@ -116,9 +116,9 @@ finite signed sum is the trace of I(Fσ)-I(Vstar); the same old-own
 coordinate is precisely the base negative I(Fσ) by the prior
 corrected chart theorem. Thus after adding the missing closed
 bank the total incoming scalar is exactly -I(Vstar), once:
-[
- -I(Fσ)+sum_j[I(U_j)-I(U_{j+1})]=-I(Vstar).
-]
+\[
+ -I(Fσ)+\sum_j[I(U_j)-I(U_{j+1})]=-I(Vstar).
+\]
 This final identity is for the complete signed scalar exponent,
 not a license to replace the local per-region rooted source with
 one extensive I(Vstar) activity before component expansion.
