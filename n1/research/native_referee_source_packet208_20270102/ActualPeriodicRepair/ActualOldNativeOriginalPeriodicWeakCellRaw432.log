@@ -1,0 +1,14 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-nondegenerate/src/ActualOldNativeOriginalPeriodicWeakCellRaw432.lean:75:64: warning: This simp argument is unused:
+  ZMod.natCast_zmod_val
+
+Hint: Omit it from the simp argument list.
+  simp [̵t̵o̵N̵a̵t̵i̵v̵e̵S̵i̵t̵e̵,̵f̵r̵o̵m̵N̵a̵t̵i̵v̵e̵S̵i̵t̵e̵,̵c̵o̵o̵r̵d̵,̵Z̵M̵o̵d̵.̵n̵a̵t̵C̵a̵s̵t̵_̵z̵m̵o̵d̵_̵v̵a̵l̵]̵[̲t̲o̲N̲a̲t̲i̲v̲e̲S̲i̲t̲e̲,̲ ̲f̲r̲o̲m̲N̲a̲t̲i̲v̲e̲S̲i̲t̲e̲,̲ ̲c̲o̲o̲r̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'XuGap.ActualRepairRectCuts432.actualRepairCellBoxEdge432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualRepairCellPassFromWeakBox432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualRepairWeakOwnerRawUnchanged432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

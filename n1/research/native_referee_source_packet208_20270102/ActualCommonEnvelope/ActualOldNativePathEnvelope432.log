@@ -1,0 +1,11 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativePathEnvelope432.lean:22:43: warning: Variable name `e` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.ActualOldNativePathEnvelope432.productBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldNativePathEnvelope432.deltaProductBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

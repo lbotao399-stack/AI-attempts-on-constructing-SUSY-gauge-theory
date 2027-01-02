@@ -1,0 +1,6 @@
+'XuGap.ActualRepairInstructionOrbit851.actualNearCentersPacking432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairInstructionOrbit851.actualEarlierCentersPacking432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
