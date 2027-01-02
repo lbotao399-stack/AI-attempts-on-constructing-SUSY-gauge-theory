@@ -1,5 +1,6 @@
 import ActualIntrinsicAbsoluteAssignmentDecodeJan02
 import ActualOldComparisonOwnedSurvivorFirst432
+import ActualOldProvenanceSlotOwner432
 
 /-! Exact native, source-only, ownership replay needed by the
 realized static leaf inverse. Original selected absolute
@@ -59,6 +60,34 @@ theorem actualIntrinsicAbsoluteAssignmentOriginReplayJan02
   subst b
   exact hqa.symm.trans hpb
 end Absolute
+
+section Inherited
+variable {N:ℕ+}
+local instance : NeZero N.val:=⟨N.ne_zero⟩
+variable [LinearOrder (SignedSlot (Slot N.val))]
+local notation "Basis"=>Finset (SignedSlot (Slot N.val))
+variable (Ag Al:Basis)(bg bl:List (Basis×Basis))
+variable (hg:actualOldValidBasisProvenance432 Ag bg)
+variable (hl:actualOldValidBasisProvenance432 Al bl)
+variable (ι:Fin bl.length↪o Fin bg.length)
+variable (hBasis:∀i,(bg.get (ι i)).1=(bl.get i).1)
+variable (a:↥Al)(ha:a.val∈Ag)
+
+/-- With the actual original first basis groups retained in
+their relative order, the original physical inherited
+owner is recovered even when the cumulative suffix sets
+outside this component have changed. Only the true first
+subset is used, as in original ratio unit insertion. -/
+theorem actualIntrinsicInheritedOwnerReplayJan02:
+    actualOldProvenanceOwner432 Ag bg hg ⟨a.val,ha⟩=
+      ι (actualOldProvenanceOwner432 Al bl hl a):=by
+  let i:=actualOldProvenanceOwner432 Al bl hl a
+  have hi:a.val∈(bl.get i).1:=actualOldProvenanceOwner_mem432 Al bl hl a
+  have hgmem:a.val∈(bg.get (ι i)).1:=by rw [hBasis];exact hi
+  obtain ⟨j,hj,hu⟩:=actualOldValidBasisProvenance_uniqueOwner432 Ag bg hg a.val ha
+  exact (hu _ (actualOldProvenanceOwner_mem432 Ag bg hg ⟨a.val,ha⟩)).trans
+    (hu _ hgmem).symm
+end Inherited
 
 section Comparison
 variable {F Read ChartG ChartL RegionG RegionL:Type}
