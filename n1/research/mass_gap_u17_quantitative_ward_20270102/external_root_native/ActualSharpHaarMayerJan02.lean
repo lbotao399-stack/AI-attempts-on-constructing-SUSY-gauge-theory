@@ -1,4 +1,5 @@
 import ActualOldOwnerProfileFactors432
+import ActualCorrectedFreshUnscaledGradesJan02
 import Mathlib.Analysis.Complex.Exponential
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Tactic.Nlinarith
@@ -65,3 +66,27 @@ theorem actualSharpHaarMayerBoundJan02(r p R:ℝ)
 
 end
 end XuGap
+
+namespace Step17Source.Occupied.Marked
+open XuGap
+noncomputable section
+/-- Exact original graded Haar endpoint, not a second profile
+or a second Mayer. The actual even analytic radial germ has the
+stated constant/linear zeros. The actual affine profile radius
+receipt supplies hr on the protected nonzero branch. -/
+theorem actualSharpHaarRadialMayerOnePriceJan02(rad outer R:ℝ)
+    (hR:0≤R)(hs:2*R≤1)(hp:0≤outer∧outer≤1)(hrad:0≤rad)
+    (hr:outer≠0→rad≤2*R)
+    (h0:actualOldShortTaylor432 (actualCorrectedHaarRadialEnergyJan02 rad) 0=0)
+    (h1:actualOldShortTaylor432 (actualCorrectedHaarRadialEnergyJan02 rad) 1=0):
+    ‖actualCorrectedRadialUnscaledMayerJan02
+      (actualCorrectedHaarRadialEnergyJan02 rad) outer 1‖≤min 1 (4*R^2/3):=by
+  rw [actualCorrectedRadialUnscaledMayerOneJan02 _ outer h0 h1]
+  split
+  · simp only [norm_zero]
+    exact le_min (by norm_num) (by positivity)
+  · simpa [actualCorrectedHaarRadialEnergyJan02,neg_mul,mul_neg] using
+      actualSharpHaarMayerBoundJan02 rad outer R hR hs hp hrad hr
+
+end
+end Step17Source.Occupied.Marked
