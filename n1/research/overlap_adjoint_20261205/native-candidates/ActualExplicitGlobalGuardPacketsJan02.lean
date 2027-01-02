@@ -87,9 +87,10 @@ def actualExplicitGlobalPriorGuardPacketJan02(k:Key):Packet:=by
 
 /-- Each original global E retains every positive/negative
 600r remoteness read at its own physical key. -/
-def actualExplicitGlobalPriorRemoteSupportJan02(k:Key):Finset (NativeSite M.val):=
+def actualExplicitGlobalPriorRemoteSupportJan02 (KOriginal:K→Finset (Site N.val))(k:Key):Finset (NativeSite M.val):=
   match actualOldComponentInheritedRole432 D SLog mult Bset Kset O k with
   | some (.inl e)=>explicitWholeSiteCompleteRemoteSupportJan02 (fun e:E=>mult (.inl e)) C.gaugeStep.L r Tree remoteRoster FullRaw e
+  | some (.inr (.inr q))=>(KOriginal q).image (nativeCenteredParent (m:=M.val) C.gaugeStep.L)
   | _=>∅
 
 /-- Structural rare default read closure before graph. Only the

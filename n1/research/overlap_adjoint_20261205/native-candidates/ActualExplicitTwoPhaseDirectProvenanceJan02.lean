@@ -14,7 +14,7 @@ import ActualExplicitMasterRegionProductJan02
 import ActualExplicitGlobalComponentSignatureJan02
 import ActualExplicitGaugeMasterReadsJan02
 import ActualExplicitGlobalGuardPacketsJan02
-import ActualExplicitPriorFullRawFromGeometryJan02
+import ActualExplicitOriginalPackingCompatibilityJan02
 import ActualExplicitNativeProvenanceFiberBridgeJan02
 import ActualExplicitMasterNumericReentryJan02
 import ActualOriginalRHSBranchTableWithMarginJan02
@@ -675,7 +675,12 @@ local notation "Moving" => actualOldReverseHeldTaggedMovingInput432 G A a b hδ 
   C.row v V C.cutC cut
 
 variable (anchorsTag:ActualOldReverseLikelihoodKey432 M.val→Finset (NativeSite M.val))
-variable (covered:Site N.val→Bool)
+-- Actual old immutable emitter K original support and assigned
+-- flag labels, not enlarged integration support. The q source is
+-- determined once from chosen Kset, never a caller value.
+variable (KPacking:ActualExplicitOriginalPackingJan02 N K)
+local notation "covered"=>actualExplicitOriginalCoveredJan02 KPacking Kset
+
 
 
 local notation "OG" => explicitOwnerGeometry S V T v Qcopy cut sites r anchorsTag covered
@@ -980,9 +985,12 @@ variable (remoteRoster:∀j:Fin Lw.count,∀a b:Bs,
 variable (chooseCompanion:∀j:Fin Lw.count,∀a b:Bs,
   ActualOldLaterInheritedWickAssignment432 W0 a b→List(Bs×Bs)→Copy→Bool)
 variable (priorFullRaw:∀j:Fin Lw.count,∀a b:Bs,ActualOldLaterInheritedWickAssignment432 W0 a b→List(Bs×Bs)→Copy→Finset (Link N.val))
+local notation "bindK" R=>({R with KSupport:=KPacking.original,
+    KFlags:=KPacking.flags,KFlagsSub:=KPacking.flagsSub}:ActualExplicitPriorGuardRecipeJan02
+      (N:=N)(K:=K)(fun e:E=>mult (.inl e)))
 local notation "Recipe" => fun j a b d bs =>
   explicitWholeSiteRecipeJan02 (fun e:E=>mult (.inl e))
-    (baseRecipe j a b d bs) C.gaugeStep.L sites r Tree
+    (bindK (baseRecipe j a b d bs)) C.gaugeStep.L sites r Tree
     (remoteRoster j a b d bs) (chooseCompanion j a b d bs) (priorFullRaw j a b d bs)
 variable (rareCopiesStructural:∀j:Fin Lw.count,∀a b:Bs,
   ActualOldLaterInheritedWickAssignment432 W0 a b→List(Bs×Bs)→Finset Copy)
@@ -1025,6 +1033,7 @@ def actualOldRHSSymCompleteSclPriorSupport432(j:Fin Lw.count)(a b:Bs)
   if k∈c.val then match actualOldComponentInheritedRole432 Dn.shape SLn.shape mult Bset Kset O k with
     | some (.inl e)=>explicitWholeSiteCompleteRemoteSupportJan02 (fun e:E=>mult (.inl e)) C.gaugeStep.L r Tree
       (remoteRoster j a b d bs) (priorFullRaw j a b d bs) e
+    | some (.inr (.inr q))=>(KPacking.original q).image (nativeCenteredParent (m:=M.val) C.gaugeStep.L)
     | _=>∅
   else ∅
 local notation "table"=>fun I cs j a b d bs=>
@@ -1033,9 +1042,10 @@ local notation "table"=>fun I cs j a b d bs=>
     mandatoryPacket OPacket (actualOldRHSInheritedSymCompleteScl432 j a b d bs)
     (actualOldRHSSymCompleteSclPriorSupport432 j a b d bs) A.w rGraph rScalar globalReads globalRaw globalCoarse
     priorRead comparisonRead RF RC C.forest xiF xiC cF cC
-    (fun I cs j a b d bs=>admitted I cs j a b d bs ∧
+    (fun I cs j a b d bs=>actualExplicitOriginalKCompatibleJan02 KPacking Kset Sf ∧
+      admitted I cs j a b d bs ∧
       ∀k∈c.val,∀e,actualOldComponentInheritedRole432 Dn.shape SLn.shape mult Bset Kset O k=some (.inl e)→
-        explicitWholeSiteChoiceAllowedJan02 (fun e:E=>mult (.inl e)) (baseRecipe j a b d bs)
+        explicitWholeSiteChoiceAllowedJan02 (fun e:E=>mult (.inl e)) (bindK (baseRecipe j a b d bs))
           C.gaugeStep.L sites r Tree (remoteRoster j a b d bs) (chooseCompanion j a b d bs)
           (priorFullRaw j a b d bs) e) I cs j a b d bs
 variable (anchor:{i:Key//i∈c.val})(targetReads:Finset Read)
@@ -1148,7 +1158,7 @@ def actualExplicitGlobalPriorFullRawJan02(l:PhysicalSource)
       (globalIntrinsicURaw l))
 local notation "globalFullRaw" l I cs j a b d bs=>actualExplicitGlobalPriorFullRawJan02 l I cs j a b d bs
 local notation "WholeRecipe" l I cs j a b d bs=>explicitWholeSiteRecipeJan02
-  (fun e:E=>mult (.inl e)) (globalRecipe l j a b d bs) C.gaugeStep.L sites r Tree
+  (fun e:E=>mult (.inl e)) (bindK (globalRecipe l j a b d bs)) C.gaugeStep.L sites r Tree
   (globalRemote l j a b d bs) (globalCompanion l j a b d bs) (globalFullRaw l I cs j a b d bs)
 local notation "globalWholeSite" l I cs j a b d bs=>
   (globalGeometry l I cs j a b d bs).map (fun P=>
@@ -1161,16 +1171,17 @@ local notation "globalWholeSite" l I cs j a b d bs=>
 -- not a request to invent a geometric resolution.
 local notation "MasterPrior" l I cs j a b d bs=>
   actualExplicitGlobalPriorGuardPacketJan02 DMn.shape SLMn.shape mult S V T v cut sites r Kset O
-    (globalRecipe l j a b d bs) (globalRemote l j a b d bs) (globalCompanion l j a b d bs)
+    (bindK (globalRecipe l j a b d bs)) (globalRemote l j a b d bs) (globalCompanion l j a b d bs)
     (globalFullRaw l I cs j a b d bs) (globalRareCopies l j a b d bs) (globalRareArgs l j a b d bs)
 local notation "MasterPriorSupport" l I cs j a b d bs=>
   actualExplicitGlobalPriorRemoteSupportJan02 DMn.shape SLMn.shape mult S sites r Kset O
-    (globalRemote l j a b d bs) (globalFullRaw l I cs j a b d bs)
+    (globalRemote l j a b d bs) (globalFullRaw l I cs j a b d bs) KPacking.original
 
 local notation "globalAdmitted" l=>fun I cs j a b d bs=>
   ActualExplicitProvenanceChainFiberJan02.valid I cs ∧
+  actualExplicitOriginalKCompatibleJan02 KPacking Kset Sf ∧
   (∀k∈globalOrder,∀e,actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e)→
-    explicitWholeSiteChoiceAllowedJan02 (fun e:E=>mult (.inl e)) (globalRecipe l j a b d bs)
+    explicitWholeSiteChoiceAllowedJan02 (fun e:E=>mult (.inl e)) (bindK (globalRecipe l j a b d bs))
       C.gaugeStep.L sites r Tree (globalRemote l j a b d bs) (globalCompanion l j a b d bs)
       (globalFullRaw l I cs j a b d bs) e) ∧
   match globalWholeSite l I cs j a b d bs with
