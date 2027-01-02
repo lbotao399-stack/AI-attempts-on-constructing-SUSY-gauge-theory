@@ -25857,3 +25857,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [EvenEnvelope](n1/research/overlap_adjoint_20261205/SelectedSector/EvenEnvelope/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9aff7975070f10b9a22a3c6ad529d2e72c058025) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/912aac58c3e51939b94158bb2049a2140a53814d). Connect small singular values to the original signed law at equal Weyl chirality, retaining the contact and all possible zero modes. Use the repository's actual index divisibility result.
 
 Staged trust-zero replay covered 2,105 modules, 23,310 constants and 8,878 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Fourfold kernel multiplicity, two-source contact and mass reflection
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/AdjointIndex/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[AdjointIndex](n1/research/overlap_adjoint_20261205/SelectedSector/AdjointIndex/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/99a3a3677928e837896405d5678cb4d611d40bc1) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/77b3ef48bef6a121df7882524d76446ef9b1a890). Group 6's #2815 theorem and the chiral kernel parity give fourfold zero multiplicity. All singular contributions with fewer than four unrestricted rows vanish. The two-source cofactor retains the charge contact with positive sign, and the oriented Pfaffian is even in the mass. The positive-height estimates on the interacting trajectory remain open.
+
+Staged trust-zero replay covered 2,248 modules, 25,177 constants and 9,635 named roots, with 65 skipped compiler-generated partial recursors. No U1 grade change.
