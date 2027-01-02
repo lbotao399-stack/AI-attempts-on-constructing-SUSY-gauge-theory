@@ -1,6 +1,6 @@
 # Author score for compact gauge groups
 
-**44.46/100** · 35/103 obligations · 缺乏交叉检验
+**46.06/100** · 41/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. Independent review is absent on every row.
 See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
@@ -10,7 +10,7 @@ See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 | A | 12 | 12 | 9/9 |
 | B | 4.46 | 12 | 7/21 |
 | C | 20 | 32 | 13/19 |
-| D | 0 | 16 | 0/20 |
+| D | 1.6 | 16 | 6/20 |
 | E | 8 | 20 | 6/24 |
 | F | 0 | 8 | 0/10 |
 
@@ -65,23 +65,23 @@ See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 | C16 | 3 | Open | 缺乏交叉检验 |
 | C17 | 3 | Open | 缺乏交叉检验 |
 | C18 | 1 | Open | 缺乏交叉检验 |
-| D01.1 | 0.3 | Open | 缺乏交叉检验 |
+| D01.1 | 0.3 | Accepted in [spectral.md](proofs/spectral.md), [planes.md](proofs/planes.md), [paths.md](proofs/paths.md) | 缺乏交叉检验 |
 | D01.2 | 1.2 | Open | 缺乏交叉检验 |
-| D02.1 | 0.2 | Open | 缺乏交叉检验 |
+| D02.1 | 0.2 | Accepted in [spectral.md](proofs/spectral.md), [paths.md](proofs/paths.md) | 缺乏交叉检验 |
 | D02.2 | 0.8 | Open | 缺乏交叉检验 |
 | D03.1 | 0.2 | Open | 缺乏交叉检验 |
 | D03.2.1 | 0.2 | Open | 缺乏交叉检验 |
 | D03.2.2 | 0.6 | Open | 缺乏交叉检验 |
-| D04.1 | 0.2 | Open | 缺乏交叉检验 |
+| D04.1 | 0.2 | Accepted in [spectral.md](proofs/spectral.md), [paths.md](proofs/paths.md) | 缺乏交叉检验 |
 | D04.2 | 0.8 | Open | 缺乏交叉检验 |
 | D05 | 2 | Open | 缺乏交叉检验 |
-| D06.1 | 0.2 | Open | 缺乏交叉检验 |
+| D06.1 | 0.2 | Accepted in [planes.md](proofs/planes.md), [spectral.md](proofs/spectral.md) | 缺乏交叉检验 |
 | D06.2 | 0.8 | Open | 缺乏交叉检验 |
-| D07.1 | 0.4 | Open | 缺乏交叉检验 |
+| D07.1 | 0.4 | Accepted in [spectral.md](proofs/spectral.md), [block.md](proofs/block.md) | 缺乏交叉检验 |
 | D07.2 | 1.6 | Open | 缺乏交叉检验 |
 | D08 | 1 | Open | 缺乏交叉检验 |
 | D09 | 1 | Open | 缺乏交叉检验 |
-| D10.1 | 0.3 | Open | 缺乏交叉检验 |
+| D10.1 | 0.3 | Accepted in [spectral.md](proofs/spectral.md), [planes.md](proofs/planes.md) | 缺乏交叉检验 |
 | D10.2 | 1.2 | Open | 缺乏交叉检验 |
 | D11 | 2 | Open | 缺乏交叉检验 |
 | D12 | 1 | Open | 缺乏交叉检验 |
