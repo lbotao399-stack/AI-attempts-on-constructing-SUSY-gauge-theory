@@ -1,0 +1,14 @@
+{
+  "module": "ActualOldNativeLocalPhysicalLog432",
+  "sourceSHA256": "c267f121f2a30c586df1504cc2d75f9d94f7a15437da8f93bfab9af5f16174b7",
+  "logSHA256": "44d618cd4910dcca63469f9e514291e99245111a7137e02b9d56a655d0c838f7",
+  "objectSHA256": "ad8fa712f5dbef7519fc47f3a24080adf8b60bce17e1b034c2afaf374cd8c75a",
+  "directImportObjects": {
+    "ActualOldFrameExpGroupCore432": "2bb0b7103d178315bd4a0e45f68c0201c240edc2b6712c35dc43f0c9a080892d",
+    "OriginalActualRepairCompactAngle851": "6d97400abab9f3e6f019f197f7a4e2a85bcb75c00bf897b7c60d6adc2112c4b0",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds": "682c06ea96436cb83c2bcf778c4eff240f4b920919b9c690cdfe7fe0625be450",
+    "ActualOldNativeDirectAPWeakSlackCap432": "49078b682b714cb5641a224409f97ed180f379ed3cf7f7a5b1eaac673053495d"
+  },
+  "exit": 0,
+  "wallSeconds": 80.39767338900128
+}

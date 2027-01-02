@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeBareDirectHTDData432",
+  "sourceSHA256": "a702fc43a29b578fc8976c6c3335082cceba33201be0dbc9f38e4138da88a72b",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "4f7368e55e252e1b72efbc0b1c9b67b819a0fad881d96d858874e936eaf4c0bc",
+  "directImportObjects": {
+    "ActualOldNativeBareFixedRadiusFieldJet432": "baeb8cbc68de7bc072798ff648494a2591e94a78bf190f33eb722066e5cab1b8",
+    "ActualOldNativeBareCappedFullLineJet432": "00b2079688a13f7885c9d9c55b1f853a780523d24a50486ef6481e663f33b8f6"
+  },
+  "exit": 0,
+  "wallSeconds": 61.4287112460006
+}

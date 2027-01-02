@@ -1,0 +1,12 @@
+{
+  "module": "ActualFirstNativeGraphAlignedFineBorel432",
+  "sourceSHA256": "5181486fe21a09bc1ef3708e5154c121e3054eb28e28074e91ac74d074bd90da",
+  "logSHA256": "40e336c8632f87b96571f971e9044e5f50f1d726b02414e7ba650dc20d4e4baf",
+  "objectSHA256": "0e1e33b0ddb716ea8bcdf4eabfc73b2d65fbec417e698e1602f926c751267bdf",
+  "exit": 0,
+  "wallSeconds": 103.55980012299915,
+  "directImports": {
+    "ActualFirstNativeGraphRepairFieldBorel432": "f7839a95f9dea2b3d91808f3f06d1a2567319f07dfc741e0bfc67faacbc1aa93",
+    "ActualFirstNativeGraphFiniteScheduleBorel432": "f29ee12d0aab3dd8af2ba81767d407b4b131ec044f40d1025c8f1e11fccef0b9"
+  }
+}

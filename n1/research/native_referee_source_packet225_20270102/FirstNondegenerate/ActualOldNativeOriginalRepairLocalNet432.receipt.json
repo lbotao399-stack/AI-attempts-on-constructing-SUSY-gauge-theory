@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeOriginalRepairLocalNet432",
+  "sourceSHA256": "164347a0c7291f09aac3c1e229536f26a3a426369e3934a05f84d8c03daaff0f",
+  "logSHA256": "35bbdce51324657ec81c14a538176f4bcefcbddc859a7e469ec76bd190cc2635",
+  "objectSHA256": "67030fe4619e808118f5962470c18cdffef44d4bc93eef54e6660a187483ff7c",
+  "exit": 0,
+  "wallSeconds": 130.0356597639984,
+  "directImports": {
+    "ActualOldNativeGraphAlignedFineReadCore432": "910e53475559185f9fe1207a9e96ff5664ce13121c6bb474dd275c1603054d6d"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativeJetBudgetTriple432",
+  "sourceSHA256": "07288a3bc4dfbf3aa1db61cc109cd4386ba27ac474971136e62c2dbc2e5b791c",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "74a5114ad404196b62f1a06422901518adeef8e26448984d487c48fa13819954",
+  "exit": 0,
+  "wallSeconds": 52.050693188997684,
+  "directImports": {
+    "ActualNativePhysicalAFAGEvaluated432": "fa06ab0dff971bf5996605d53810046c3616dff81467c5bc90a99dd92136a943"
+  }
+}
