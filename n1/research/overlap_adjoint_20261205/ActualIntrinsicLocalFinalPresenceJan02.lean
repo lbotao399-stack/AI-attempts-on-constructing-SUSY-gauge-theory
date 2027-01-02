@@ -77,6 +77,34 @@ def actualIntrinsicFinalLocalRegistryPresentJan02:Prop:=
   ∃anchor∈keys,actualOldLaterBranchAdmissible432 DP SP mult Bset Kset O L cutN
     anchor Finset.univ X reads R.table
 
+/-- Genuine all-Config local final graph source: both endpoints
+of each actually retained coarse held link belong to its exact
+local X, before the next-only final flag queries are appended.
+No globally admitted branch or representative is needed. -/
+theorem actualIntrinsicFinalLocalHeldEndpointsJan02
+    (h:actualIntrinsicFinalLocalRegistryPresentJan02 D SLog mult sites r Bset Kset O keys R w
+      L cutN X reads raw held colored)
+    (e:Link M.val)(he:e∈held):
+    toNativeSite e.1∈X∧toNativeSite (advance e.1 e.2)∈X:=by
+  classical
+  obtain ⟨hN,hFull,hReads,hRaw,hHeld,hZ,anchor,hAnchor,hA⟩:=h
+  rw [←hHeld] at he
+  obtain ⟨k,hk,hr⟩:=Finset.mem_biUnion.mp he
+  have hD:=actualOldOrdinaryDecorateOwnerCoarseEndpoint432 (R.keyBase k)
+    (R.keyRead k) (R.keyRaw k) (R.keyCoarse k) L e hr
+  have hLift:∀x:NativeSite M.val,
+      x∈ordinaryOutputCompleteSupport L (actualOldOrdinaryDecorateOwnerRead432
+        (R.keyBase k) (R.keyRead k) (R.keyRaw k) (R.keyCoarse k))→x∈X:=by
+    intro x hx
+    have hx':x∈projectedDecoratedSupport N M L cutN
+        (actualOldOrdinaryProjectedGraphAdapter432 cutN (R.table.decorated k)):=by
+      rw [actualOldOrdinaryProjectedGraphAdapter_support432,R.decoratedExact hA.1 k]
+      exact hx
+    rw [←hA.2.2.1]
+    unfold actualSelectedGasComponentSupport
+    exact Finset.mem_biUnion.mpr ⟨k,Finset.mem_univ k,hx'⟩
+  exact ⟨hLift _ hD.1,hLift _ hD.2⟩
+
 /-- Direct exact structural field equality suffices for the
 native final registry condition. Locality of these fields is
 the actual original physical read/role/guard replay upstream;

@@ -25036,6 +25036,63 @@ def actualOutsideFreeMasterSliceCanonicalRootSumJan02
         (actualHistoricalOutputCoverJan02 H.x0 H.ratio H.level) l.val.support)*
       actualOutsideFreeMasterSliceCanonicalPriceJan02 l ρ c Kc ac hBandη hBandK else 0
 
+/-- Same actual finite realized population, now with the
+literal absorbed original one-Used product on each selected
+trace. The original connected cover weight is attached once.
+The next positive primitive root expansion operates on this
+explicit product, not on a free per-component rate. -/
+def actualOutsideFreeMasterSliceAbsorbedRootSumJan02
+    (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))
+    (root:NativeSite M.val)(Acover ρ c Kc ac:ℝ)
+    (hBandη:0<C.η)(hBandK:0<C.K):ℝ:=
+  ∑l:actualOutsideFreeMasterStageSliceJan02,
+    if root∈l.val.support then Real.exp (Acover*
+      actualHistoricalCoverNumberJan02
+        (actualHistoricalOutputCoverJan02 H.x0 H.ratio H.level) l.val.support)*
+      actualExplicitMasterCanonicalRootAbsorbedPriceJan02 H
+        (actualOutsideFreeMasterSliceAnchorJan02 l) (actualOutsideFreeMasterSliceSignatureJan02 l)
+        (actualOutsideFreeMasterSliceTraceJan02 l) ρ c Kc ac hBandη hBandK else 0
+
+theorem actualOutsideFreeMasterSliceCanonicalAbsorbedRootBoundJan02
+    (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))
+    (root:NativeSite M.val)(Acover ρ c Kc ac:ℝ)
+    (hBandη:0<C.η)(hBandK:0<C.K)
+    (hLog:0<1+Real.log y)(hβ:0<β.re)(hScale:y≤2*β.re)
+    (hStrip:|β.im|≤3*y/(1+Real.log y)^30)(hc:0≤c)(ha:0≤ac)
+    (hRare:6*Kc≤(δRare*standardScale/2)^2/2)
+    (hCurrent:∀l:actualOutsideFreeMasterStageSliceJan02,
+      let anchor:=actualOutsideFreeMasterSliceAnchorJan02 l
+      let σ:=actualOutsideFreeMasterSliceSignatureJan02 l
+      let ls:=actualOutsideFreeMasterSliceTraceJan02 l
+      ∀q:LocalOpt anchor σ ls,∃b:ℝ,∀z,
+        ‖actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χHard χOut CLout dOut q z‖≤b)
+    (hSc:∀l:actualOutsideFreeMasterStageSliceJan02,
+      let anchor:=actualOutsideFreeMasterSliceAnchorJan02 l
+      let σ:=actualOutsideFreeMasterSliceSignatureJan02 l
+      let ls:=actualOutsideFreeMasterSliceTraceJan02 l
+      0≤(actualExplicitMasterLocalWeightedStaticScoreCapsJan02 anchor σ ls ρ
+        (actualExplicitMasterStaticPriorRolePriceJan02 actualExplicitMasterHistoricalGroupedCapJan02)
+        (actualExplicitMasterStaticNineCapJan02 anchor σ
+          (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor σ hBandη hBandK))
+        (actualExplicitMasterStaticPostGraphCapJan02 anchor σ)
+        (actualExplicitMasterStaticPostScalarCapJan02 anchor σ)).prod):
+    actualOutsideFreeMasterSliceCanonicalRootSumJan02 H root Acover ρ c Kc ac hBandη hBandK≤
+      actualOutsideFreeMasterSliceAbsorbedRootSumJan02 H root Acover ρ c Kc ac hBandη hBandK:=by
+  classical
+  unfold actualOutsideFreeMasterSliceCanonicalRootSumJan02 actualOutsideFreeMasterSliceAbsorbedRootSumJan02
+  apply Finset.sum_le_sum
+  intro l _
+  split
+  · apply mul_le_mul_of_nonneg_left _ (Real.exp_nonneg _)
+    exact actualExplicitMasterCanonicalRootAbsorbedPriceBoundJan02 H
+      (actualOutsideFreeMasterSliceAnchorJan02 l) (actualOutsideFreeMasterSliceSignatureJan02 l)
+      (actualOutsideFreeMasterSliceTraceJan02 l) ρ c Kc ac hBandη hBandK
+      hLog hβ hScale hStrip hc ha hRare
+      (fun q=>(actualExplicitMasterLocalCurrentUniformPriceReceiptsJan02 _ _ _
+        χHard χOut CLout dOut q (hCurrent l q)).1)
+      (hSc l)
+  · rfl
+
 theorem actualOutsideFreeMasterSliceWeightedRootedMassBoundJan02
     (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))
     (root:NativeSite M.val)(Acover ρ:ℝ)(odd:Mark→Bool)
