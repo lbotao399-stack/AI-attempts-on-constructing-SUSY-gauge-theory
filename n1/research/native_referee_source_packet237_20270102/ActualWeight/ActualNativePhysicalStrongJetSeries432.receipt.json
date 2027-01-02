@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativePhysicalStrongJetSeries432",
+  "sourceSHA256": "7b578e59b60a9b0e454836791fcaf49ee34a93db3a5e843cb9725e53395b8c82",
+  "logSHA256": "295196acdf4b50c9036200acb31d707995cc0e53e34147040c06fcd9e7d80588",
+  "objectSHA256": "73d15e8afc5e5126190f859a7f3c2c517912814f2b4cb78bb154c73a65e8465f",
+  "directImportObjects": {
+    "ActualNativePhysicalStrongJetBasic432": "f05ed92448711fe6777677c6dcb2d556597611d2de99092e6860d8e79131753b",
+    "ActualNativePathCommonJetSeries432": "11d5de4ea9d29aa3b3967e815c11a22e7de6aa0488ddee71f6ac6524d4958967"
+  },
+  "exit": 0,
+  "wallSeconds": 7.897820359001344
+}

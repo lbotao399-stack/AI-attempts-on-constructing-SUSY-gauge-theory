@@ -1,0 +1,9 @@
+# Native packet 237: actual complete coarse projection common field and literal Xi W1 corrected bank
+
+Base main 96047e0b955cf2afab3451190001240d34b123fe. Strict native Lean 4.32 trust=0 source/log/object receipts, independent narrow peer scope review. No assessment change.
+
+* The actual physical Reach.len common strengthened jet budget composes under complete finite powers and geometric countable series (73d15e8a) with original degree tags; the exact conditional and truncated series receiver (273bb910) preserves the literal zero branch and original remainder tags. Quarter-binomial positive price yields the exact full half-projection receiver (b94dec5a) on the literal same physical occurrence bank. The actual original coarse band projection full field, value and complete first/second common derivative budget (e1f6da39) uses original physical transport/error fields, real weak ball R=min(1,Kη/36), and true before-L cap 2(a+ν)L≤w/2. Exact field-at rebind, no fitted bank. The actual bare P0 grouped stronger budget is a distinct later receiver.
+* Literal first Xi W1 bank read d8f4e8f0 contains seven original corrected tokens, all nine original primitive roles with actual current site/unit markers, raw MID, column, incoming/coarse and P0 compatible sources. Its exact same-label shape does not require an independent fitted hRead callback. Three-draw reference shape composition and complete integral source are separate.
+* Step05 packet332 contains exact actual centered local stationary curvature and explicit before-period radii, exact original reference velocity and physical IFT/ambient selected bank ψ derivative, literal compact log and ordered two-hard product and full finite physical MID log input. Its ten scoped native receipts and definitions-only qualification accompany the packet.
+
+No complete all-stage interacting normalization, U03/U04 or Step05 Compared gate closure is asserted.
