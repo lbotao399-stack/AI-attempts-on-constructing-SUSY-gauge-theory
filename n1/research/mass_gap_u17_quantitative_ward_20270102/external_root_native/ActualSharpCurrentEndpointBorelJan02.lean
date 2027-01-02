@@ -104,5 +104,37 @@ theorem actualOldOneUsedRatioMayerBorelJan02(β:ℂ)(j:Γ):
   exact actualSelectedRatioMayerBorelJan02 _ _ _ _ _ _ _ _
 end UsedRatio
 
+section DirectBase
+open XuGap.NativeSchwartz XuGap.ActualGeneratedSeedGeometry851
+  XuGap.ActualOrdinaryProjectedComponentWindow851
+variable {N M:ℕ+}
+local instance : NeZero N.val:=⟨N.ne_zero⟩
+local instance : NeZero M.val:=⟨M.ne_zero⟩
+local instance : PseudoMetricSpace (NativeSite M.val):=nativeCoarseMetric M.val
+variable {Seed:Type}[Fintype Seed]
+variable (sites:Seed→Finset (NativeSite M.val))(r:ℝ)
+local notation "Owner"=>originalFullSeedComponent851 sites r
+local instance : DecidableEq Owner:=Classical.decEq _
+variable {E K Optional:Type}[Fintype E][DecidableEq E][DecidableEq K][DecidableEq Optional]
+variable (mult:E→ℕ)(Kset:Finset K)(O:Finset Optional)
+local notation "Bset"=>actualOldGlobalFullOwnerRoster432 sites r
+local notation "Bank"=>actualOccupiedSelectedBank mult Bset Kset O
+local notation "Key"=>ActualSelectedGasKey Bank
+variable (L:ℕ)(cutN:Paper.Lattice N)
+variable (read0:Key→ActualOrdinaryDecoratedRead N.val M.val)
+local notation "Read"=>actualOldGlobalOwnerDecoratedGraphRead432 sites r mult Kset O cutN read0
+local notation "Comp"=>ActualPhysicalComponent N M L cutN Bank Read
+variable (c:Comp){γ:Type}[Fintype γ](ratioKey:γ↪Optional)
+variable {Z:Type*}[MeasurableSpace Z]
+/-- No numerical zero filtering or extra Gaussian: literal
+nonratio selected finite product with its one true rare prefix. -/
+theorem actualOldGammaNonRatioBaseBorelJan02
+    (v:Optional→Z→ℂ)(extra:Z→ℂ)
+    (hv:∀q,Measurable (v q))(he:Measurable extra):
+    Measurable (actualOldGammaNonRatioBase432 sites r mult Kset O L cutN read0 c ratioKey v extra):=by
+  unfold actualOldGammaNonRatioBase432
+  exact (Finset.measurable_fun_prod _ (fun q _=>hv q)).mul he
+end DirectBase
+
 end
 end Step17Source.Occupied.Marked
