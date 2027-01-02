@@ -104,3 +104,14 @@ vector of probes. It proves the bound after taking $u=D_S$,
 $v=D_T$, $p=p_1^1$, $q=p_2^1$ and $a,b$ the differences of
 the two coefficients. Its assumptions are (2) there and the
 two finite pairing estimates at the end of that calculation.
+
+The fourth theorem in that file, `split_detected`, proves existence,
+uniqueness and the quantitative estimate (3) of
+[the three tests](../proofs/detector.md). Use the five-dimensional
+parameter space with its first three columns mapping to the fixed
+test subspace and the last two to the images of the summation
+identities. The two separate column systems must have full rank
+in their own input coordinates. This is the joint-kernel hypothesis.
+The theorem derives the invertibility of their sum from the lower
+and upper test estimates. The three wave calculations and the
+variation bound on the two images remain analytic inputs.

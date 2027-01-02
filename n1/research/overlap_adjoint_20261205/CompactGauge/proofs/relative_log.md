@@ -239,9 +239,10 @@ $(d'\cdot r)G_0(r)$ away from zero is $2I+O_j(1)$.
 Indeed subtract the telescoping difference of
 $\log|r|/(4\pi^2)$, leaving a summable $C(1+|r|)^{-2}$
 by monotonicity. The first coordinate length $m$
-has mean $\log(1+m)=\log L+O_j(1)$ in logarithmic
-units by the atom bound and
-$L^{-1}\sum_{k=1}^{L}\log(L/k)\le1$ for the length sum.
+satisfies $\mathbb E\log(1+m)=\log L+O_j(1)$
+by the atom bound, $m\le C_j L$ and
+$L^{-1}\sum_{\substack{1\le k\le L\\\mathrm{lengths}}}\log(L/k)\le1$
+by integration of the decreasing logarithm.
 That same bound makes the sum of $(1+|r|)^{-1}$
 after the first segment bounded on average.
 Thus the background between the endpoint and the
