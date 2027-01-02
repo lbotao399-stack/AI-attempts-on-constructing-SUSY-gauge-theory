@@ -1,0 +1,71 @@
+[
+  {
+    "module": "Step05ActualOriginalPeriodicBoundaryFrame432",
+    "sourceSHA256": "f366f424059967e9bf1c3f476ee88dc6084584fc2d900de86163788776f030d4",
+    "logSHA256": "dca34451740d61ceee3f4dcf5d3826f650507746932a4df265f4522034a0a3e5",
+    "objectSHA256": "d7f351b6d53a8b313861be32bdae57bf9d8b1e8d3d18927a3dca66b3ef968113",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "Step05ActualOriginalPeriodicCellComplexBinding432": "5b893ab956dafa13165369b4a5976c42f9c578e336d5ca50f37d9423bf6fe462",
+      "Step05ActualOriginalBoundaryRatioFit432": "fa50e73ba3f14d5268ebea002db42e9e3f80ebf8b4053ca764e9c63a2af815f2"
+    }
+  },
+  {
+    "module": "Step05ActualOriginalCenterPacking432",
+    "sourceSHA256": "a977b674762991417a2fd9a3bf27d69bd7ebbc94362ff3b82d34846ac1811303",
+    "logSHA256": "c3e9c3517f5a64a4fcce464aa26b7a2fb08c7db6e9c437724d035819d1246ead",
+    "objectSHA256": "bec46c27d86a057b4f357fd4a1993f0cf5d1c7e0423bac56c788778bc4fcdad4",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {}
+  },
+  {
+    "module": "Step05ActualOriginalPeriodicPatchMeeting432",
+    "sourceSHA256": "0f49ea1e1e17b0500739f23b9ad62ea90813239cd4c179d9e06f488222b7e14e",
+    "logSHA256": "cf5d4200c1c42030e2b86a1f4d739fa137b9052da0b3abffad53ddd36653b7a9",
+    "objectSHA256": "27f5dd5d963634633cb15438f9a73a978cfa9b715199543f4c0cfc55279f4ca0",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {}
+  },
+  {
+    "module": "ActualOldNativeOriginalPeriodicWeakCellRaw432",
+    "sourceSHA256": "20c86b60da6090e65c69e51dfde618eee79fb00b6473f155f3571614e2412c87",
+    "logSHA256": "3fcdb96426cfbab1d984a706621dab618ab4c2c39c0ebe855c2a446dddec2c9f",
+    "objectSHA256": "a4e3fca9463eec2ebf89c2404a71dac07a8d1201451485b0b6af8b90e7233912",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "Step05ActualOriginalPeriodicCellComplexBinding432": "5b893ab956dafa13165369b4a5976c42f9c578e336d5ca50f37d9423bf6fe462",
+      "ActualOldNativeCommonRectangleGauge432": "3bebe3a165c96068dcf435ebe730dd986ac0ac0292771f4c1ac240e9fc59e9f4"
+    }
+  },
+  {
+    "module": "ActualOldNativeOriginalCompactClipPlateau432",
+    "sourceSHA256": "8376a135df2473b749153af7b27e2423e5c6e3780f50d920cf307f4a4c1276ae",
+    "logSHA256": "8a46427288280b01190e9dc13f9378c6c76f4a12aae2ece29304afaec5b61777",
+    "objectSHA256": "d1266fb3c03bee5bc8456540c16627a9d66e173a7fec129469fd3902aecba02f",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "ActualOldNativeScheduledPairBorel432": "3effb972c0b65347b32967f8e3cee656e1c42cc666fa1db14364975dc75282f2"
+    }
+  },
+  {
+    "module": "ActualOldNativeOriginalRawColumnAlignedPlateau432",
+    "sourceSHA256": "0ed24a263243e0cb42688a119c6e424c7bcc9a3373e0ddeac2f789d6f5d4f2fa",
+    "logSHA256": "fbcd7261be1ced65f2cd2f6a041ec871b07770190b218d27a132cba5e06c8216",
+    "objectSHA256": "7a240e1c988ed08359e2ae7ea1651accc97683739651b302d4427474dad2501a",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "ActualOldNativeOriginalCompactClipPlateau432": "d1266fb3c03bee5bc8456540c16627a9d66e173a7fec129469fd3902aecba02f",
+      "ActualOldNativeScheduledPairBorel432": "3effb972c0b65347b32967f8e3cee656e1c42cc666fa1db14364975dc75282f2"
+    }
+  },
+  {
+    "module": "ActualOldNativeOriginalPeriodicChangedLinkWitness432",
+    "sourceSHA256": "e8486bb2c30f9c3205cb26e3250783dc5d112bbac239fa61df58ea811f4d24d8",
+    "logSHA256": "997600ad9f688f9ee1bc3bc087940d2af8da6c1dd4b4bb935f22edec1b9527f6",
+    "objectSHA256": "527a95e9d3e53795321010e1f1917d7f087a1e34de5dc64eb0238f8fd4c2b819",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "ActualOldNativeOriginalPeriodicWeakCellRaw432": "a4e3fca9463eec2ebf89c2404a71dac07a8d1201451485b0b6af8b90e7233912"
+    }
+  }
+]

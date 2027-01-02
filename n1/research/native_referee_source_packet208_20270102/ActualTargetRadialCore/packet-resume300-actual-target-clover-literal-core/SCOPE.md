@@ -1,0 +1,7 @@
+# Step05 actual target clover literal physical core, fresh native strict
+
+Isolated source declaration extraction, not an independent target definition. All 38 exact declarations copied from the recorded original source bytes; see extracted-ultra-declarations.json and LITERAL-SOURCE-AUDIT.log. Only import/header context narrowed to Lean 4.32 Mathlib declarations. Do not coimport this exact split with the complete original Paper.Functional / Paper.Target / TargetBareClover graph: the declaration names are intentionally identical. Full original graph native replay is separate.
+
+Fresh native Lean 4.32 `-j1 --trust=0` exit 0. Four named axiom reports in the log. No `.olean` distributed; its SHA-256 is recorded. B1 independent ACCEPT: literal true doubled Paper forward `fieldStrength = signal(face(seenLinks) true true)`, not identified with clover average; clover still has four actual signed orientation terms. The actual integer window [-1,2] injectivity uses fine period 2n with n>=2. Signal is real. No radial expansion, stationary affine reproduction, whole-word fit, marked measured-retained transfer, or denominator estimate proved here.
+
+Source core proof accepted exact by B1: 7c0815ce41fb9d6edd0a42f561d1a42f9eb1a42dec300f26cbf44899244633bb; log b55dd3f2f2bc1035a14c4909189f6eed376dcd1f36002bc01cca770418f2896c; native object d061759c27243d3a2cac933a9a4cd5d1ce8a3e1bfb126066d9208fb5b3c783d8.

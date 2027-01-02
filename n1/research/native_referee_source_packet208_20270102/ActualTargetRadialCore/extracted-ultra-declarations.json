@@ -1,0 +1,230 @@
+[
+  {
+    "source": "restore-native/author-project/Paper/Step01.lean",
+    "source_sha256": "89e41dbc755bf8aced07a146008ee4c9dadbb48b1e51eccc48197ded7dc06492",
+    "name": "SU2",
+    "decl_sha256": "248fce3966a1c9fa0f3c45301f27d56c1334b54653c6a49d63f77fe31f9a2b2a"
+  },
+  {
+    "source": "restore-native/author-project/Paper/Step01.lean",
+    "source_sha256": "89e41dbc755bf8aced07a146008ee4c9dadbb48b1e51eccc48197ded7dc06492",
+    "name": "pauli",
+    "decl_sha256": "d011067d53a9bc7dcf44e93f4a3e92c17ece1414c12268f908ba094950b86f71"
+  },
+  {
+    "source": "restore-native/author-project/Paper/Step02.lean",
+    "source_sha256": "e8d9f79e1cc56907f532994e799a9fbfd895d6a6e7991ef353282ebbf9d8ae66",
+    "name": "Lattice",
+    "decl_sha256": "dea40413d898700c6dd318ace2ee041ef5eb049a638b5c9d1628af3fdb0cd532"
+  },
+  {
+    "source": "restore-native/author-project/Paper/Step02.lean",
+    "source_sha256": "e8d9f79e1cc56907f532994e799a9fbfd895d6a6e7991ef353282ebbf9d8ae66",
+    "name": "unitStep",
+    "decl_sha256": "66099760ffa3ca66c245a60573620d351432c6c15f4f31b249b99c71333ba3a8"
+  },
+  {
+    "source": "restore-native/author-project/Paper/Step02.lean",
+    "source_sha256": "e8d9f79e1cc56907f532994e799a9fbfd895d6a6e7991ef353282ebbf9d8ae66",
+    "name": "GaugeField",
+    "decl_sha256": "54f4017e1cc2f51090cc13d2deb9c6e2407c0ff1b60d77ee1beb1c38322e6a8e"
+  },
+  {
+    "source": "restore-native/author-project/Paper/Step02.lean",
+    "source_sha256": "e8d9f79e1cc56907f532994e799a9fbfd895d6a6e7991ef353282ebbf9d8ae66",
+    "name": "plaquette",
+    "decl_sha256": "21eaa1d59f0c091ea56f0266d9989ca8abeed03abe1fd0ca2190f82cfcf9facf"
+  },
+  {
+    "source": "restore-native/author-project/Paper/Functional.lean",
+    "source_sha256": "56fb93f8f86fcdc1af08088fcce05e3eab4229b86750431ad59c0adbb76cf7b9",
+    "name": "fineSite",
+    "decl_sha256": "8aa5332bed4c28a454fad018edc8d2ac42200e93365c82576e37b255fe6e12ce"
+  },
+  {
+    "source": "restore-native/author-project/Paper/Target.lean",
+    "source_sha256": "8f8d61b905d8a7671355fa6671b92d49b22a892fbf3e8b328190b4be9c08483d",
+    "name": "fieldStrength",
+    "decl_sha256": "81b19cd8bb830bd89d710db25983df202be0b75eae810aefbedeced2fe6d336c"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_reconstruction_20261230/TargetReconstruction/Statements/BareLabels.lean",
+    "source_sha256": "08220afb743796ace69c2b69a1b8ccc02ed7150de23e7e4dd69680e8e4704eda",
+    "name": "Point",
+    "decl_sha256": "2ab6aa5fcda2015b8f84861eaed9fec9fe3bab10c32e6c58ce21ba9f83412c4d"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_reconstruction_20261230/TargetReconstruction/Statements/BareLabels.lean",
+    "source_sha256": "08220afb743796ace69c2b69a1b8ccc02ed7150de23e7e4dd69680e8e4704eda",
+    "name": "Links",
+    "decl_sha256": "2e40526302c159be0fa8bcf227d6ff6c4d75673365d81008aa16027ec8c3e94c"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_reconstruction_20261230/TargetReconstruction/Statements/BareLabels.lean",
+    "source_sha256": "08220afb743796ace69c2b69a1b8ccc02ed7150de23e7e4dd69680e8e4704eda",
+    "name": "seenLinks",
+    "decl_sha256": "7384c17b0c84ccccf674fb55e0bcfbcc0e7c78ec60019c89b75cc15e23e4758e"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_reconstruction_20261230/TargetReconstruction/Bare/Turned.lean",
+    "source_sha256": "7c0e5db8a4ec6e5452d5cda228401b4cf26306d97f30f8f7c0495ac173f3133a",
+    "name": "inv_link",
+    "decl_sha256": "f89574c92aaa7e8fd3416d48e5255cdd6e56d7fc56861238d7325c89026dca9f"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Edge.lean",
+    "source_sha256": "5a89489a3384af9106318d5e627794dd64a70b3fd46ba055388c9cf11143a4aa",
+    "name": "displacement",
+    "decl_sha256": "a365d19d478a4cafca06d819e9b15a41da794fb6b8748e5f12c6cea5b120253f"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Edge.lean",
+    "source_sha256": "5a89489a3384af9106318d5e627794dd64a70b3fd46ba055388c9cf11143a4aa",
+    "name": "edge",
+    "decl_sha256": "4cf8840ea98253a8372eda79eebed9dafa4469455a0861801dfb093290b08ec5"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Face.lean",
+    "source_sha256": "4a27f0204d7e097d9099123e61f56089a2d0bd90547fb909de46c8ccd88260bb",
+    "name": "path",
+    "decl_sha256": "6cb8c7c2b64c175f030663c503124f9edd1c6f7726e87390acee45090069365b"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Face.lean",
+    "source_sha256": "4a27f0204d7e097d9099123e61f56089a2d0bd90547fb909de46c8ccd88260bb",
+    "name": "face",
+    "decl_sha256": "f56fb68bb25dbf7e26781fb1a003f7774809010e929c556789fa8ad39b48c2bb"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Face.lean",
+    "source_sha256": "4a27f0204d7e097d9099123e61f56089a2d0bd90547fb909de46c8ccd88260bb",
+    "name": "face_swap",
+    "decl_sha256": "c5f74629b27efe7331ef0cc7a17da8026d24d2ba64a80bde187bb7ba28cdefc5"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Colour.lean",
+    "source_sha256": "cfe4ae59039a3ee1e658b0c21f907791a9895887a73bd7bfa526cd472f317c3b",
+    "name": "signal",
+    "decl_sha256": "6c91fdbfbd1d8ec164fb06c12ceb8c8c424da2a6efcecc4a2dd1550404a13333"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Colour.lean",
+    "source_sha256": "cfe4ae59039a3ee1e658b0c21f907791a9895887a73bd7bfa526cd472f317c3b",
+    "name": "trace_inv",
+    "decl_sha256": "2a5f08804c0fe34c023cb835bb5783d9fb7e6c5f06c431298e33e559febe5278"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Colour.lean",
+    "source_sha256": "cfe4ae59039a3ee1e658b0c21f907791a9895887a73bd7bfa526cd472f317c3b",
+    "name": "signal_inv",
+    "decl_sha256": "9c35cd7fdb52467533861c7ba0255e64d50c09a1b7770f8e04a5ef1d49a2285c"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Colour.lean",
+    "source_sha256": "cfe4ae59039a3ee1e658b0c21f907791a9895887a73bd7bfa526cd472f317c3b",
+    "name": "pauli_self",
+    "decl_sha256": "27e36ffc71d62c55ba9cbfb48996d6d3e8e8a7a961d94f6a3be95b6ca173c683"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Colour.lean",
+    "source_sha256": "cfe4ae59039a3ee1e658b0c21f907791a9895887a73bd7bfa526cd472f317c3b",
+    "name": "signal_real",
+    "decl_sha256": "a52d14814be6d06491b23670be00ae2acdcf72fe05586619e20273210f03cc1c"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Clover.lean",
+    "source_sha256": "3a52effd4b02ebf9561c54bbac363d36ec9bb1e44e4f4ec8f0b5f71ad3286678",
+    "name": "clover",
+    "decl_sha256": "7759875549d6208d8521b59b6347ab0aa8392cbc36f3d6fd4fa56e41eb56b380"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Clover.lean",
+    "source_sha256": "3a52effd4b02ebf9561c54bbac363d36ec9bb1e44e4f4ec8f0b5f71ad3286678",
+    "name": "sign",
+    "decl_sha256": "a23bba41817bb9aff6c613d2bf1d5e57e41b663962355492bce4e206facb5c8b"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Clover.lean",
+    "source_sha256": "3a52effd4b02ebf9561c54bbac363d36ec9bb1e44e4f4ec8f0b5f71ad3286678",
+    "name": "average",
+    "decl_sha256": "10800b91c0220070806c35b3071bf14559447de0976bba37bf37c39d37b125df"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Clover.lean",
+    "source_sha256": "3a52effd4b02ebf9561c54bbac363d36ec9bb1e44e4f4ec8f0b5f71ad3286678",
+    "name": "clover_real",
+    "decl_sha256": "0c6d57fb5e481c30836d222194492da746833fd4412f513e2afa7fccc2ef49a0"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Clover.lean",
+    "source_sha256": "3a52effd4b02ebf9561c54bbac363d36ec9bb1e44e4f4ec8f0b5f71ad3286678",
+    "name": "clover_swap",
+    "decl_sha256": "802272de358ed8613b98637893181ec1287b3624b03c49dfdeea9c868c522a6e"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Fine.lean",
+    "source_sha256": "3fcd0812402281dee0a128c6cd30bcd5ca5aeb10d7d03db16ed108c9dc4a69b7",
+    "name": "doubled",
+    "decl_sha256": "680de7a80583bd5a4a6de08105196aa5620fc8ba2c0377f31b21178b883662c9"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Fine.lean",
+    "source_sha256": "3fcd0812402281dee0a128c6cd30bcd5ca5aeb10d7d03db16ed108c9dc4a69b7",
+    "name": "seenPoint",
+    "decl_sha256": "b87010d7bc8613a9b3cc76ccffcc615d8b12596e455863276a8f7b718171149c"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Fine.lean",
+    "source_sha256": "3fcd0812402281dee0a128c6cd30bcd5ca5aeb10d7d03db16ed108c9dc4a69b7",
+    "name": "seen_center",
+    "decl_sha256": "15f2bff728ca81eebb9dae97d9c387bda0ef3a2604a089b7ee9dc78f9d6fba8d"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Fine.lean",
+    "source_sha256": "3fcd0812402281dee0a128c6cd30bcd5ca5aeb10d7d03db16ed108c9dc4a69b7",
+    "name": "seen_next",
+    "decl_sha256": "7be5a408e57d54db6fc17ec7475606149e7789be14153d36de50f53d1866edb4"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Fine.lean",
+    "source_sha256": "3fcd0812402281dee0a128c6cd30bcd5ca5aeb10d7d03db16ed108c9dc4a69b7",
+    "name": "literal_face",
+    "decl_sha256": "b7e22dbeeb05db2b26910f858e283b30e855a759d7b379f18c7cac5ddf637013"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Fine.lean",
+    "source_sha256": "3fcd0812402281dee0a128c6cd30bcd5ca5aeb10d7d03db16ed108c9dc4a69b7",
+    "name": "literal_colour",
+    "decl_sha256": "7c281ba93541114a3e8a6cbf66f30013ff277d5bfbd9ab791f27f70602dff725"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Window.lean",
+    "source_sha256": "2500b1c82086a1cbcf8d96b8cd9392b23845cec22a593e85c3a4b14f9946a0ec",
+    "name": "window",
+    "decl_sha256": "b3205045192bda546e5e04f6b7e3bfe15ca469534e6d7143e0b214164286f003"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Window.lean",
+    "source_sha256": "2500b1c82086a1cbcf8d96b8cd9392b23845cec22a593e85c3a4b14f9946a0ec",
+    "name": "first_step",
+    "decl_sha256": "1df7db4e4875b09aaf09992c6164d0199f5e0fafba043cd772e4a2a59035121b"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Window.lean",
+    "source_sha256": "2500b1c82086a1cbcf8d96b8cd9392b23845cec22a593e85c3a4b14f9946a0ec",
+    "name": "window_at",
+    "decl_sha256": "bce4e4947b79f7f31013298bf5723d486c29e3a0ba90f492bde14f3b58324793"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Window.lean",
+    "source_sha256": "2500b1c82086a1cbcf8d96b8cd9392b23845cec22a593e85c3a4b14f9946a0ec",
+    "name": "window_back",
+    "decl_sha256": "2cdd00f1241fdcca8ddf2b6fc5652038edc4ac4e098e08ac633952baf90617fe"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_bare_clover_20270101/TargetBareClover/Window.lean",
+    "source_sha256": "2500b1c82086a1cbcf8d96b8cd9392b23845cec22a593e85c3a4b14f9946a0ec",
+    "name": "window_injective",
+    "decl_sha256": "003f1d6adad24c001e7f6b043f212d9f5e120be4dd6c21883e8d745e8125b750"
+  }
+]
