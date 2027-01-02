@@ -92,6 +92,10 @@ def main (args : List String) : IO UInt32 := do
       (`ExactContacts.Curvature.physical_range, [`ExactContacts.Curvature.vacuum_tails, `ExactContacts.Curvature.vacuum_moment, `ExactContacts.Curvature.perSite_lower]),
       (`ExactContacts.Curvature.physical_energy, [`ExactContacts.Curvature.mass_derivative, `ExactContacts.Curvature.actual_ratio, `ExactContacts.Curvature.action_difference]),
       (`ExactContacts.Curvature.coupling_disk, [`ExactContacts.Curvature.phase_bound, `ExactContacts.Curvature.centered, `ExactContacts.Curvature.vacuum_moment, `ExactContacts.Curvature.positive]),
+      (`ExactContacts.Fluctuation.local_mean, [`ExactContacts.Fluctuation.trial_few, `ExactContacts.Fluctuation.block_avg, `ExactContacts.Fluctuation.packing, `ExactContacts.Fluctuation.single_test, `ExactContacts.Fluctuation.small_values]),
+      (`ExactContacts.Fluctuation.contact_small, [`ExactContacts.Fluctuation.defect_visible, `ExactContacts.Fluctuation.frame_close, `ExactContacts.Fluctuation.visible_small, `ExactContacts.Fluctuation.defect_control, `ExactContacts.Fluctuation.near_mean, `ExactContacts.Fluctuation.raw_section, `ExactContacts.Fluctuation.site_mean, `ExactContacts.Fluctuation.trial_few]),
+      (`ExactContacts.Fluctuation.scatter_lower, [`ExactContacts.Fluctuation.contact_lower, `ExactContacts.Fluctuation.scatter_read, `ExactContacts.Fluctuation.contact_small]),
+      (`ExactContacts.Fluctuation.scatter_upper, [`ExactContacts.Fluctuation.scatter_cost, `ExactContacts.Fluctuation.site_mean]),
       (`ExactContacts.Marked.outside_tubes, [`ExactContacts.Marked.tree_numerator,
         `ExactContacts.Marked.tree_empty, `ExactContacts.Marked.tube_volume])] do
     let used ← closure s.info [n]

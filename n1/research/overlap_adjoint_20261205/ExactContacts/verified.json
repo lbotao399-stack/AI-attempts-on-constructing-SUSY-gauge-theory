@@ -1,6 +1,6 @@
 {
-  "all_modules": 14879,
-  "audited_names": 158,
+  "all_modules": 14942,
+  "audited_names": 178,
   "axioms": [
     "Classical.choice",
     "Quot.sound",
@@ -16,17 +16,17 @@
     "GoT.Defs": "d2638ef024f250ff79caca7730c4ebfb537a1ebbeca669d30977ea5e45cb9465",
     "GoT.Stmt.Root": "c81ffbce9e56bb094aaafa7ea72a625be9564cdaa58fa501eee2ad3e5ac5c079"
   },
-  "kernel_output": "5c50198569d888ec303fff260467365c56bbfcb42650c24bc2b44a7157e8ea59",
+  "kernel_output": "b181319f23a15085b3687bed13e92c9117ba429cdc853661b5b6654c7c779e21",
   "lean": "4.19.0+6caaee842e94",
-  "local_modules": 449,
-  "local_safe_declarations": 3785,
-  "local_theorem_constants": 3102,
-  "modules": 6935,
-  "replay": "94b0ffecf87fdc76c84cce25d4958f3519144a582b8702a2eed0bc6cc97a11bb",
-  "replayed_constants": 113875,
-  "reports": "13ba4645e9e0a7530935e10547ebfc420507d1b22232e2cc0fd187119eec214e",
-  "shape": "60498b1ab68bf619c688dfcc4dd8fb4f76ed7d61d101c524563c3365d4aaf6dd",
-  "shape_output": "8b63877c68a9b4ce595f91d2be48c02e12fd06eb545a2c5e840813b1a1ea2953",
-  "sources": "6dea36e10635ed18ad2391cfd50a8d31ba7e9c6669fc45c8001637f6948e7b75",
-  "unused_compiler_helpers": 740
+  "local_modules": 512,
+  "local_safe_declarations": 4211,
+  "local_theorem_constants": 3460,
+  "modules": 6998,
+  "replay": "eaf414a4523067f0565cb577fa5c2d9b3140de601465a7acf8c99f8cac6a7ac0",
+  "replayed_constants": 114356,
+  "reports": "f01b1f2866768a263976bf4d872918f3f32a660602dfded7e718c5499ace6cbf",
+  "shape": "22d417ee62d9530996a462989ab84ea1620ced58b45febf0f4364968c6554ea9",
+  "shape_output": "975174b728a0c455af29e8303a98fc1481740c412430a2be4dcd13c39b76814d",
+  "sources": "fb2cd4e1775e0a1c7ad156d4c11695f8e635fc69106abe522a679b47643f7680",
+  "unused_compiler_helpers": 939
 }
