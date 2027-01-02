@@ -1,0 +1,2 @@
+'YM.CF.RP.Str.amplitudeF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.RP.Str.ratioRF' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'Step17Source.Occupied.Marked.actualOldNativeDetOrderedGuardAsRatio432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeDetReadCoverConnected432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
