@@ -1,0 +1,4 @@
+PASS 216 exact hard2 rectangle/ordered transported tile/seam identities; 36 strict weak mismatches invisible to all coarse links
+PASS 1024 exact axial near-flat path identities; six commutator tilings; 192 affected seam plaquette identities
+PASS 96 independent neutral,+,- AP flat mode grids; 64 literal gamma singular checks
+PASS 360 independent massive singular principal minor majorants
