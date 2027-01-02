@@ -2,7 +2,7 @@
 
 ## Local operators of weight at most four
 
-Use the logarithm on the good domain of [compact integration](integration.md),
+Use the logarithm on the good domain of [compact integration](compact.md),
 including its full scalar. Use real jets through at least order five.
 Keep the rooted coefficient norm with exponent $s$ and jet radius
 $\rho$, reducing both to at most one. The ordered paths need not
@@ -181,17 +181,33 @@ Hence the cubic directions span the whole block. More quantitatively,
 for each unit $Y$ take the unit vector representing
 $H_{pq}(\,\cdot\,,Y)$ divided by its norm if nonzero.
 The supremum of the fourth readings bounds that norm divided by
-$2l$. For finite tests, polarize the cubic by three unit-basis
-vectors, using their eight signed sums. Solve the resulting injective
-linear system by its Gram inverse. The largest possible cost is also
-bounded by the preceding supremum over unit vectors using the full
-Taylor tensor. No representation-specific choice of Cartan spectrum
+$2l$. For the actual fourth jet, which need not have this form, the
+following fixes a bounded linear extension. At each basis $Y$ use
+the whole cubic polynomial of $X$ in the mixed derivative. Obtain
+its coefficients by three-slot polarization with eight signed sums.
+On the range of the structured map each recovered **component**
+has functional norm at most $2l$ in supremum norm on the unit
+sphere, by the preceding argument. Extend to all cubics with
+the same norm, and among such extensions choose the unique one
+of least squared Euclidean coefficient norm in the monomial basis.
+Existence follows by extending one direction at a time. For a new
+vector $v$ and old functional $f$ of bound $B$, require its value
+at $v$ to be between
+$\sup_x(f(x)-B\|x-v\|)$ and $\inf_y(f(y)+B\|y-v\|)$
+over the old space. The interval is nonempty by the triangle
+inequality. Homogeneity gives the bound on the enlarged space.
+The final feasible set is closed and convex in finite dimension,
+so the strictly convex minimum exists and is unique.
+This is an actual left inverse on the representative subspace
+and a fixed prescription on the remaining data. The norm
+bound on that prescription does not follow from an arbitrary
+least-squares projection. No representation-specific choice of Cartan spectrum
 is required. In particular the orientation-odd fourth-order column is
 retained at period two.
 
 ## Bounds and restoration
 
-Denote the good logarithm bound in [integration](integration.md)
+Denote the good logarithm bound in [compact](compact.md)
 by $E$, with the radius reduced for the indicated kinetic frame.
 The vacuum costs $E$. Each spin entry costs at most $2E$, or $2E/s$
 with one derivative, since a displacement is at most the size of
@@ -208,9 +224,9 @@ $$
 
 with $l_{\max}$ the largest representation dimension. Use the
 unprojected entry count when applying a color projection.
-Here the fourth-order term bounds the structured reading
+Here the fourth-order term bounds each extended component of the reading
 $H_{pq}(\Pi(\mathrm dL(X)^3),Y)$ and its recovered two-color
-form by the preceding polarization estimate. It does not bound
+form by the bounded extension. It does not bound
 an arbitrary unstructured fourth-order vertex from those readings.
 A finite common norm bound $D_*$ for the representatives is obtained
 by taking their actual support sums on a single root neighborhood,

@@ -75,3 +75,16 @@ rechecks the extra migration clauses separately.
   a weighted pointwise and normalized total variation estimate,
   including the correlated class probabilities. The bare unweighted
   supremum on exceptional central fields is not used.
+* The compact chart [now used](proofs/exterior.md) includes
+  $1/240$ for SU(3) and the exact finite-group formula.
+  The extra width-nine lift term is canceled, not imposed on
+  the physical measure. The [subset center](proofs/reserve.md)
+  uses the same Gaussian determinant for all coarse flags.
+  It gives a [local rough estimate](proofs/compact.md) and a
+  [two-copy numerator](proofs/quartic.md) even at a zero
+  of the output. A fixed physical displacement has exponential
+  suppression where claimed. The separate unconditioned
+  history estimate charges all later exterior observations.
+  The first output and its second integral have the
+  [same conditional data](proofs/reentry.md). This is
+  separate from an induction to arbitrary depth.

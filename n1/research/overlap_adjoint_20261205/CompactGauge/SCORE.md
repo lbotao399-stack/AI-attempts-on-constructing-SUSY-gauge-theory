@@ -1,6 +1,6 @@
 # Author score for compact gauge groups
 
-**31.5/100** · 27/103 obligations · 缺乏交叉检验
+**43.5/100** · 32/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. No independent credit is used. See [reopened claims](CHALLENGES.md).
 See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
@@ -11,7 +11,7 @@ See also the [separate SU(3) assessment](SU3.md).
 |---|---:|---:|---:|
 | A | 12 | 12 | 9/9 |
 | B | 3.5 | 12 | 4/21 |
-| C | 8 | 32 | 8/19 |
+| C | 20 | 32 | 13/19 |
 | D | 0 | 16 | 0/20 |
 | E | 8 | 20 | 6/24 |
 | F | 0 | 8 | 0/10 |
@@ -54,13 +54,13 @@ See also the [separate SU(3) assessment](SU3.md).
 | C04 | 1 | Accepted in [lift.md](proofs/lift.md) | 缺乏交叉检验 |
 | C05 | 1 | Accepted in [block.md](proofs/block.md) | 缺乏交叉检验 |
 | C06 | 1 | Accepted in [block.md](proofs/block.md) | 缺乏交叉检验 |
-| C07 | 1 | Open | 缺乏交叉检验 |
+| C07 | 1 | Accepted in [quartic.md](proofs/quartic.md), [exterior.md](proofs/exterior.md), [reserve.md](proofs/reserve.md), [compact.md](proofs/compact.md), [fiber.md](proofs/fiber.md), [integration.md](proofs/integration.md), [two_steps.md](proofs/two_steps.md) | 缺乏交叉检验 |
 | C08 | 1 | Accepted in [regulator.md](proofs/regulator.md), [finite.md](proofs/finite.md) | 缺乏交叉检验 |
-| C09 | 3 | Open | 缺乏交叉检验 |
+| C09 | 3 | Accepted in [maxwell.md](proofs/maxwell.md), [running.md](proofs/running.md), [fiber.md](proofs/fiber.md), [exterior.md](proofs/exterior.md), [reserve.md](proofs/reserve.md), [extraction.md](proofs/extraction.md) | 缺乏交叉检验 |
 | C10 | 1 | Accepted in [block.md](proofs/block.md) | 缺乏交叉检验 |
-| C11 | 2 | Open | 缺乏交叉检验 |
-| C12 | 3 | Open | 缺乏交叉检验 |
-| C13 | 3 | Open | 缺乏交叉检验 |
+| C11 | 2 | Accepted in [exterior.md](proofs/exterior.md), [reserve.md](proofs/reserve.md), [compact.md](proofs/compact.md), [fiber.md](proofs/fiber.md), [integration.md](proofs/integration.md), [two_steps.md](proofs/two_steps.md) | 缺乏交叉检验 |
+| C12 | 3 | Accepted in [exterior.md](proofs/exterior.md), [compact.md](proofs/compact.md), [reserve.md](proofs/reserve.md) | 缺乏交叉检验 |
+| C13 | 3 | Accepted in [extraction.md](proofs/extraction.md), [compact.md](proofs/compact.md) | 缺乏交叉检验 |
 | C14.1 | 0.4 | Open | 缺乏交叉检验 |
 | C14.2 | 1.6 | Open | 缺乏交叉检验 |
 | C15 | 3 | Open | 缺乏交叉检验 |
