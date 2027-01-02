@@ -1,0 +1,2 @@
+'FirstSignedChannelCandidate432.channelCardinality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstSignedChannelCandidate432.channelWeightSum' depends on axioms: [propext, Classical.choice, Quot.sound]

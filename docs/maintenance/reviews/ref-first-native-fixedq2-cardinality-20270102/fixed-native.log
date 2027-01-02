@@ -1,0 +1,3 @@
+'ActualFirstExactQ2Core432.physicalFixedFrameWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualFirstExactQ2Core432.physicalActualFirstMemberLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualFirstExactQ2Core432.physicalActualFirstCard' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ActualFirstExactQ2Core432.patchMember_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualFirstExactQ2Core432.pairWeight_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
