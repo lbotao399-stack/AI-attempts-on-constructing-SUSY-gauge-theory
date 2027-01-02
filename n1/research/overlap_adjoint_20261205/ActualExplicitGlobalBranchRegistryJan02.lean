@@ -264,5 +264,23 @@ theorem actualExplicitCompleteGlobalOptionalZJan02
     exact Finset.subset_union_right
   · exact False.elim h
 
+theorem actualExplicitCompleteGlobalPriorZJan02
+    (I0:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)
+    (A C:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 A C)(bs:List(Bs×Bs))
+    (k:Key)
+    (h:(actualExplicitCompleteGlobalBranchJan02 D SLog mult sites r Kset O L cutN read0 keys
+      W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w
+      rD rS globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+      admitted I0 cs j A C d bs).table.admissible):
+    (priorPacket k).z⊆(actualExplicitCompleteGlobalBranchJan02 D SLog mult sites r Kset O L cutN read0 keys
+      W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w
+      rD rS globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+      admitted I0 cs j A C d bs).keyZ k:=by
+  classical
+  unfold actualExplicitCompleteGlobalBranchJan02 at h ⊢
+  split at h ⊢
+  · exact Finset.subset_union_left
+  · exact False.elim h
+
 end
 end Step17Source.Occupied.Marked

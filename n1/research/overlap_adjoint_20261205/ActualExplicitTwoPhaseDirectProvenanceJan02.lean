@@ -18,6 +18,9 @@ import ActualExplicitOwnerSelectionTraceJan02
 import ActualExplicitNativeProvenanceFiberBridgeJan02
 import ActualExplicitMasterNumericReentryJan02
 import ActualExplicitRepresentativeComponentRebindJan02
+import ActualDeterministicPostRoleSourceJan02
+import ActualExplicitLocalGuardNumericEqJan02
+import ActualExplicitUnmarkedMasterChoiceJan02
 import ActualOriginalRHSBranchTableWithMarginJan02
 import ActualCorrectedRegionalClosedScalarJan02
 import ActualCorrectedFixedSymmetricRegionJan02
@@ -1083,7 +1086,12 @@ local notation "GlobalAssign" a b=>ActualOldLaterInheritedWickAssignment432 WMas
 -- key label, with its actual finite source roster. Full source
 -- is the dependent product; no unrelated global ordinal can
 -- reproduce the same local occurrence multiple times.
-variable (IndependentSource:Key→Type)[∀k,Fintype (IndependentSource k)]
+variable (NonPostSource:Key→Type)[∀k,Fintype (NonPostSource k)]
+-- A numbered D/SL path key itself already fixes its original
+-- postgraph scalar/word. No arbitrary independent extra source
+-- label is available for either case.
+local notation "IndependentSource"=>ActualDeterministicPostSourceJan02
+  DMn.shape SLMn.shape mult Bset Kset O NonPostSource
 local notation "PhysicalSource"=>∀k:Key,IndependentSource k
 local notation "GlobalRecipe"=>ActualExplicitPriorGuardRecipeJan02 (N:=N)(K:=K) (fun e:E=>mult (.inl e))
 -- The FULL selected stage ratio bank is distinct from the local
@@ -1095,7 +1103,11 @@ variable (globalRatioKey:γGlobal↪Optional)(hGlobalR:∀g,globalRatioKey g∈O
 local notation "GlobalTicket"=>ExplicitGaugeOptionalTicket
   (actualOldOptionalDefaultRoster432 OG) Rraw Rmean Dkeep Rhaar
   (H×F×QF) (H×Cc×QC) K2 K3 K4 γGlobal
-variable (globalTicket:{f:O↪GlobalTicket//∀g,
+variable (globalBase:O↪GlobalTicket)
+variable (globalTicketChoice:{f:O→GlobalTicket//
+  (∀q,(f q).base=globalBase q)∧∀g,f ⟨globalRatioKey g,hGlobalR g⟩=.ratio g})
+local notation "globalTicket"=> (⟨explicitOptionalTicketFromBaseJan02 globalBase globalTicketChoice.val
+  globalTicketChoice.property.1,globalTicketChoice.property.2⟩:{f:O↪GlobalTicket//∀g,
   f ⟨globalRatioKey g,hGlobalR g⟩=.ratio g})
 local notation "GlobalRareDefault"=>actualExplicitMasterGlobalDefaultKeysJan02
   (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
@@ -1106,6 +1118,25 @@ local notation "MasterOptional"=>actualExplicitMasterGlobalOptionalPacketJan02
   (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
   (anchorsTag:=anchorsTag)(covered:=covered)(lab:=globalLab)(stages:=stages)(pot:=pot)(extra:=extra)
   (O:=O)(globalTicket:=globalTicket.val) globalDefaultArgs
+-- Explicit physical base root for each actual C scalar
+-- presentation (including a zero coefficient/empty path
+-- prefix). Short and raw of the same base have exactly this
+-- same true original transformed H-channel root token.
+def actualExplicitMasterScalarTicketRootReadJan02(q:Optional):List Read:=by
+  classical
+  exact if h:q∈O then
+    match globalTicket.val ⟨q,h⟩ with
+    | .loopC2 p _=>[.fineSite ((siteEquiv N C.cutF).symm (explicitLoopRecord S stages p).root)]
+    | .classicalC3 p _=>[.fineSite ((siteEquiv N C.cutF).symm (explicitC3Record S p).root)]
+    | .classicalC4 p _=>[.fineSite ((siteEquiv N C.cutF).symm (explicitC4Record S p).root)]
+    | _=>[]
+  else []
+
+local notation "MasterScalarRootRead"=>fun k:Key=>
+  match k.val with
+  | .inr (.inr (.inl q))=>actualExplicitMasterScalarTicketRootReadJan02 q
+  | _=>[]
+
 local notation "MasterMandatory"=>actualExplicitMasterMandatoryOwnerReadPacketJan02
   (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
   (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
@@ -1299,7 +1330,7 @@ def actualExplicitTrueGlobalMasterRecordJan02 (l:PhysicalSource)
   actualExplicitCompleteGlobalBranchJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
     masterRead0 globalOrder WMaster () regionsM regionKey MasterMandatory MasterOptional
     (MasterPriorWithOrbit l I cs j a b d bs choices) (MasterPriorWithOrbitSupport l I cs j a b d bs) wMaster
-    rGraphMaster rScalarMaster (fun k=>globalReads k++MasterWholeSiteReads l I cs j a b d bs k)
+    rGraphMaster rScalarMaster (fun k=>globalReads k++MasterScalarRootRead k++MasterWholeSiteReads l I cs j a b d bs k)
     globalRaw globalCoarse priorRead MasterComparisonRead
     RF RC C.forest xiF xiC cF cC (fun _ _ _ _ _ _ _=>globalAdmitted l I cs j a b d bs choices) I cs j a b d bs
 
@@ -1312,13 +1343,22 @@ local notation "GB"=>Σp:BaseGB,Choice p
 def actualExplicitGlobalMasterBranchesJan02:Finset GB:=by
   classical
   letI:=actualExplicitBranchFintypeJan02 WMaster LwM.count GlobalRoles.length
-  exact Finset.univ
+  -- Structural mark chain, never a coefficient nonzero filter.
+  -- When IGlobal is empty this leaves the SINGLE empty chain at
+  -- the whole numbered role length, including all zero-leg roles.
+  exact Finset.univ.filter (fun p=>ActualExplicitProvenanceChainFiberJan02.valid IGlobal (List.ofFn p.1.2.2))
 
 local notation "allGlobal"=>actualExplicitGlobalMasterBranchesJan02 IGlobal
 local notation "GlobalTable"=>fun p:GB=>
   actualExplicitTrueGlobalMasterRecordJan02 p.1.1 IGlobal (List.ofFn p.1.2.2)
     p.1.2.1.1 p.1.2.1.2.1 p.1.2.1.2.2.1 p.1.2.1.2.2.2.1
     (List.ofFn p.1.2.1.2.2.2.2) p.2
+local notation "MasterRecipeOf" p=>WholeRecipe p.1.1 IGlobal (List.ofFn p.1.2.2)
+  p.1.2.1.1 p.1.2.1.2.1 p.1.2.1.2.2.1 p.1.2.1.2.2.2.1 (List.ofFn p.1.2.1.2.2.2.2) p.2
+local notation "MasterPriorOf" p=>MasterPrior p.1.1 IGlobal (List.ofFn p.1.2.2)
+  p.1.2.1.1 p.1.2.1.2.1 p.1.2.1.2.2.1 p.1.2.1.2.2.2.1 (List.ofFn p.1.2.1.2.2.2.2) p.2
+local notation "MasterPriorOrbitOf" p=>MasterPriorWithOrbit p.1.1 IGlobal (List.ofFn p.1.2.2)
+  p.1.2.1.1 p.1.2.1.2.1 p.1.2.1.2.2.1 p.1.2.1.2.2.2.1 (List.ofFn p.1.2.1.2.2.2.2) p.2
 local notation "Trace"=>ActualExplicitOwnerSelectionTraceJan02 Key Bs Mark
   (ActualSlots (Slot N.val)) (SignedSlot (Slot M.val))
   (ActualExplicitLocalGuardTraceJan02 (Site N.val) (Link N.val))
@@ -1385,6 +1425,13 @@ def actualExplicitGlobalOwnerTraceJan02(p:GB)(k:Key):Trace:=by
 
 local notation "Signature"=>ActualExplicitComponentSignatureJan02 DMn SLMn mult sites r Kset O
 variable (baseGlobalZ:Signature→Finset Act)
+
+/-- The original selected optional stage subset is keyed by
+physical base, not by raw/short presentations. Both presentations
+of one original C ticket cannot appear in the actual stage. -/
+theorem actualExplicitGlobalTicketBaseUniqueJan02:
+    Function.Injective (fun q:O=>(globalTicket.val q).base):=
+  explicitOptionalTicketFromBaseUniqueJan02 globalBase globalTicketChoice.val globalTicketChoice.property.1
 
 /-- No additional occurrence can decode to the same global ratio
 label: the original ticket injection and its exact assigned key
@@ -1562,6 +1609,21 @@ theorem actualExplicitMasterLocalRatioTicketJan02(anchor:Key)(σ:Signature)
   rw [actualExplicitMasterLocalTicketForgetEqJan02]
   exact globalTicket.property g.val
 
+theorem actualExplicitMasterLocalTicketBaseForgetJan02(σ:Signature)(p:LocalTicket σ):
+    actualExplicitMasterLocalTicketForgetJan02 σ p.base=
+      (actualExplicitMasterLocalTicketForgetJan02 σ p).base:=by cases p <;> rfl
+
+theorem actualExplicitMasterLocalTicketBaseUniqueJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):
+    Function.Injective (fun q:LocalOpt anchor σ ls=>
+      (actualExplicitMasterLocalTicketInjectionJan02 anchor σ ls q).base):=by
+  intro q q' h
+  have hf:=congrArg (actualExplicitMasterLocalTicketForgetJan02 σ) h
+  simp only [actualExplicitMasterLocalTicketBaseForgetJan02,
+    actualExplicitMasterLocalTicketInjectionJan02,Function.Embedding.coeFn_mk,
+    actualExplicitMasterLocalTicketForgetEqJan02] at hf
+  exact Subtype.ext (congrArg Subtype.val (actualExplicitGlobalTicketBaseUniqueJan02 hf))
+
 /-- For each true local ratio occurrence, all original explicit
 endpoints are in the very same class population even when they
 are not raw links. No local copy of a global determinant or
@@ -1644,6 +1706,113 @@ def actualExplicitMasterLocalRatioMayerJan02(anchor:Key)(σ:Signature)
   actualOldOneUsedRatioMayer432 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ)
     C.gaugeStep.L r (actualExplicitGlobalMasterLocalRatioLabJan02 σ)
     (actualExplicitMasterLocalRatioUsedJan02 anchor σ ls) β
+
+
+/-- Exact selected numbered E and K roles after completing the
+true graph. Zero-leg owners are included by their original key,
+not a surviving exterior basis test. -/
+def actualExplicitMasterSelectedEJan02(σ:Signature):Finset Copy:=by
+  classical
+  exact GlobalE.filter (fun e=>∃k∈σ.members,
+    actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e))
+
+def actualExplicitMasterSelectedKJan02(σ:Signature):Finset K:=by
+  classical
+  exact Kset.filter (fun q=>∃k∈σ.members,
+    actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inr (.inr q)))
+
+theorem actualExplicitMasterOriginalPriorZJan02(p:GB)(k:Key):
+    (MasterPriorOf p k).z⊆(MasterPriorOrbitOf p k).z:=by
+  classical
+  split <;> first | exact Finset.subset_union_left | exact Finset.Subset.rfl
+
+theorem actualExplicitMasterGuardUsedOfMemberJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ):
+    let A:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
+    ∀i:Act,(A.w.loc i).1∈actualSelectedGuardLinksJan02 (fun e:E=>mult (.inl e))
+      (MasterRecipeOf p) (actualExplicitMasterSelectedEJan02 σ) (actualExplicitMasterSelectedKJan02 σ)→i∈A.used:=by
+  classical
+  dsimp only
+  have ha:=(Finset.mem_filter.mp hp).2.1
+  intro i hi
+  change i∈actualOldComponentCoordinates432 wMaster
+    (actualExplicitGlobalMasterClassRawJan02 anchor σ) (actualExplicitGlobalMasterClassZJan02 anchor σ)
+  apply actualOldComponent_Z_mem432
+  have hkey(k:Key)(hk:k∈σ.members)(hz:i∈(MasterPriorOf p k).z):
+      i∈actualExplicitGlobalMasterClassZJan02 anchor σ:=by
+    have h1:=actualExplicitMasterOriginalPriorZJan02 p k hz
+    have h2:(MasterPriorOrbitOf p k).z⊆(GlobalTable p).keyZ k:=by
+      unfold actualExplicitTrueGlobalMasterRecordJan02
+      apply actualExplicitCompleteGlobalPriorZJan02
+      exact ha
+    exact actualExplicitComponentZIncludedJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder allGlobal GlobalTable wMaster baseGlobalZ anchor σ p k hp hk (h2 h1)
+  rcases Finset.mem_union.mp hi with h|h
+  · obtain ⟨e,he,hei⟩:=Finset.mem_biUnion.mp h
+    obtain ⟨k,hk,hrole⟩:=(Finset.mem_filter.mp he).2
+    apply hkey k hk
+    apply actualExplicitGlobalPriorGuardEZJan02 <;> assumption
+  · obtain ⟨q,hq,hqi⟩:=Finset.mem_biUnion.mp h
+    obtain ⟨k,hk,hrole⟩:=(Finset.mem_filter.mp hq).2
+    apply hkey k hk
+    apply actualExplicitGlobalPriorGuardKZJan02 <;> assumption
+
+local notation "MasterProjection" p σ=>actualExplicitLocalSourceProjectionJan02 DMn SLMn
+  mult sites r Kset O globalOrder (GlobalTable p) (actualExplicitGlobalOwnerTraceJan02 p) σ
+
+/-- Extract the literal original E guard field equality from
+equality of complete local source projection of two outside
+completions. No support-only implication. -/
+theorem actualExplicitMasterGuardEFieldsEqJan02(σ:Signature)(p p':GB)
+    (h:MasterProjection p σ=MasterProjection p' σ)
+    (k:Key)(hk:k∈σ.members)(e:Copy)
+    (he:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e)):
+    (MasterRecipeOf p).ESupport e=(MasterRecipeOf p').ESupport e∧
+      (MasterRecipeOf p).Ehard e=(MasterRecipeOf p').Ehard e∧
+      (MasterRecipeOf p).Eint e=(MasterRecipeOf p').Eint e∧
+      (MasterRecipeOf p).remote e=(MasterRecipeOf p').remote e∧
+      (MasterRecipeOf p).variant e=(MasterRecipeOf p').variant e:=by
+  have hsrc:=actualExplicitLocalProjectionSourceEqJan02 DMn SLMn mult sites r Kset O globalOrder
+    (GlobalTable p) (GlobalTable p') (actualExplicitGlobalOwnerTraceJan02 p)
+    (actualExplicitGlobalOwnerTraceJan02 p') σ hAll h k hk
+  have hg:=congrArg (fun v:Trace=>v.guard) hsrc
+  simp only [actualExplicitGlobalOwnerTraceJan02,he] at hg
+  injection hg with hs hh hi hr hv hraw horaw hoi hargs
+  exact ⟨hs,hh,hi,hr,hv⟩
+
+theorem actualExplicitMasterGuardKFieldsEqJan02(σ:Signature)(p p':GB)
+    (h:MasterProjection p σ=MasterProjection p' σ)
+    (k:Key)(hk:k∈σ.members)(q:K)
+    (he:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inr (.inr q))):
+    (MasterRecipeOf p).KSupport q=(MasterRecipeOf p').KSupport q∧
+      (MasterRecipeOf p).KFlags q=(MasterRecipeOf p').KFlags q∧
+      (MasterRecipeOf p).Khard q=(MasterRecipeOf p').Khard q:=by
+  have hsrc:=actualExplicitLocalProjectionSourceEqJan02 DMn SLMn mult sites r Kset O globalOrder
+    (GlobalTable p) (GlobalTable p') (actualExplicitGlobalOwnerTraceJan02 p)
+    (actualExplicitGlobalOwnerTraceJan02 p') σ hAll h k hk
+  have hg:=congrArg (fun v:Trace=>v.guard) hsrc
+  simp only [actualExplicitGlobalOwnerTraceJan02,he] at hg
+  injection hg with hs hf hh
+  exact ⟨hs,hf,hh⟩
+
+def actualExplicitMasterCertifiedGuardOfMemberJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ):=
+  certifySelectedPriorGuardJan02 (fun e:E=>mult (.inl e)) (MasterRecipeOf p)
+    (actualExplicitMasterSelectedEJan02 σ) (actualExplicitMasterSelectedKJan02 σ)
+    (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ)
+    (actualExplicitMasterGuardUsedOfMemberJan02 anchor σ p hp)
+
+/-- The old proof-bearing PG receiver now uses the actual
+completed chart and same original chosen local roles. It is
+not a new unmasked prior or arbitrary proof of Used. -/
+def actualExplicitMasterCertifiedLocalGuardJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):=
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  certifySelectedPriorGuardJan02 (fun e:E=>mult (.inl e)) (MasterRecipeOf p)
+    (actualExplicitMasterSelectedEJan02 σ) (actualExplicitMasterSelectedKJan02 σ)
+    (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ)
+    (actualExplicitMasterGuardUsedOfMemberJan02 anchor σ p
+      (actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls))
 
 
 end ActualGlobalMaster

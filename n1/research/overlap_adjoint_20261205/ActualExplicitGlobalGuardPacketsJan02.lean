@@ -64,11 +64,30 @@ def actualExplicitMasterGuardReadPacketJan02
     (actualOldAffineColumnFullCurrent432 T C.cutC cut sites r Tree v.tc v.rsel w0 k))
     ({raw:=rs,columns:=cols,z:=zs}:Packet)
 
+theorem actualExplicitMasterGuardZContainsJan02
+    (es rs:Finset (Link N.val))(i:Act)(hi:(w0.loc i).1∈es):
+    i∈(actualExplicitMasterGuardReadPacketJan02 S V T v cut sites r es rs).z:=by
+  classical
+  unfold actualExplicitMasterGuardReadPacketJan02
+  let cols:=es.product (Finset.univ:Finset (Fin 3))
+  let P:Packet:={raw:=rs,columns:=cols,z:=actualOldCurrentPhysicalCoordinateUsed432 w0 es}
+  have hP:i∈P.z:=(actualOldUsedCoordinates_mem432 w0 es i).mpr hi
+  change i∈(cols.toList.foldl (fun acc k=>actualOldCurrentReadPacketUnion432 acc
+    (actualOldAffineColumnFullCurrent432 T C.cutC cut sites r Tree v.tc v.rsel w0 k)) P).z
+  have hfold:∀(Q:Packet)(l:List (Link N.val×Fin 3)),Q.z⊆
+      (l.foldl (fun acc k=>actualOldCurrentReadPacketUnion432 acc
+        (actualOldAffineColumnFullCurrent432 T C.cutC cut sites r Tree v.tc v.rsel w0 k)) Q).z:=by
+    intro Q l
+    induction l generalizing Q with
+    | nil=>exact Finset.Subset.rfl
+    | cons j l ih=>exact Finset.subset_union_left.trans (ih _)
+  exact hfold P _ hP
+
 variable (baseRecipe:ActualExplicitPriorGuardRecipeJan02 (N:=N)(K:=K) (fun e:E=>mult (.inl e)))
 variable (remoteRoster:ActualOldWholeSiteRemoteRead432 (N:=N)(M:=M) (fun e:E=>mult (.inl e)))
-variable (chooseCompanion:Copy→Bool)
+variable (chooseCompanion:Copy→Bool)(FullRaw:Copy→Finset (Link N.val))
 local notation "Recipe"=>explicitWholeSiteRecipeJan02 (fun e:E=>mult (.inl e))
-  baseRecipe C.gaugeStep.L sites r Tree remoteRoster chooseCompanion
+  baseRecipe C.gaugeStep.L sites r Tree remoteRoster chooseCompanion FullRaw
 variable (rareCopies:Finset Copy)(rareArgs:rareCopies→List (Link N.val))
 
 def actualExplicitGlobalPriorGuardPacketJan02(k:Key):Packet:=by
@@ -79,17 +98,39 @@ def actualExplicitGlobalPriorGuardPacketJan02(k:Key):Packet:=by
     let rare:=if h:e∈rareCopies then (rareArgs ⟨e,h⟩).toFinset else ∅
     actualExplicitMasterGuardReadPacketJan02 S V T v cut sites r
       (P.Ehard e∪P.Eint e∪rare)
-      (ActualExplicitPriorGuardRecipeJan02.EGateRaw (fun e:E=>mult (.inl e)) P e)
+      (ActualExplicitPriorGuardRecipeJan02.EGateRaw (fun e:E=>mult (.inl e)) P e ∪ FullRaw e)
   | some (.inr (.inr q))=>
     actualExplicitMasterGuardReadPacketJan02 S V T v cut sites r
       (P.Khard q) (ActualExplicitPriorGuardRecipeJan02.KGateRaw (fun e:E=>mult (.inl e)) P q)
   | _=>{}
 
+theorem actualExplicitGlobalPriorGuardEZJan02(k:Key)(e:Copy)
+    (hk:actualOldComponentInheritedRole432 D SLog mult Bset Kset O k=some (.inl e))
+    (i:Act)(hi:(w0.loc i).1∈Recipe.Ehard e∪Recipe.Eint e):
+    i∈(actualExplicitGlobalPriorGuardPacketJan02 D SLog mult S V T v cut sites r Kset O
+      baseRecipe remoteRoster chooseCompanion FullRaw rareCopies rareArgs k).z:=by
+  classical
+  unfold actualExplicitGlobalPriorGuardPacketJan02
+  rw [hk]
+  apply actualExplicitMasterGuardZContainsJan02
+  exact Finset.mem_union_left _ hi
+
+theorem actualExplicitGlobalPriorGuardKZJan02(k:Key)(q:K)
+    (hk:actualOldComponentInheritedRole432 D SLog mult Bset Kset O k=some (.inr (.inr q)))
+    (i:Act)(hi:(w0.loc i).1∈Recipe.Khard q):
+    i∈(actualExplicitGlobalPriorGuardPacketJan02 D SLog mult S V T v cut sites r Kset O
+      baseRecipe remoteRoster chooseCompanion FullRaw rareCopies rareArgs k).z:=by
+  classical
+  unfold actualExplicitGlobalPriorGuardPacketJan02
+  rw [hk]
+  exact actualExplicitMasterGuardZContainsJan02 S V T v cut sites r _ _ i hi
+
 /-- Each original global E retains every positive/negative
 600r remoteness read at its own physical key. -/
-def actualExplicitGlobalPriorRemoteSupportJan02(k:Key):Finset (NativeSite M.val):=
+def actualExplicitGlobalPriorRemoteSupportJan02 (KOriginal:K→Finset (Site N.val))(k:Key):Finset (NativeSite M.val):=
   match actualOldComponentInheritedRole432 D SLog mult Bset Kset O k with
-  | some (.inl e)=>actualOldWholeSiteRemote600Read432 C.gaugeStep.L r remoteRoster e
+  | some (.inl e)=>explicitWholeSiteCompleteRemoteSupportJan02 (fun e:E=>mult (.inl e)) C.gaugeStep.L r Tree remoteRoster FullRaw e
+  | some (.inr (.inr q))=>(KOriginal q).image (nativeCenteredParent (m:=M.val) C.gaugeStep.L)
   | _=>∅
 
 /-- Structural rare default read closure before graph. Only the

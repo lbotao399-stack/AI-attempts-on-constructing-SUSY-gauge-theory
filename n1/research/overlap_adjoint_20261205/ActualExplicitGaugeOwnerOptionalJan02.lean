@@ -186,6 +186,46 @@ inductive ExplicitGaugeOptionalTicket
   | classicalC4 : C4 → Bool → ExplicitGaugeOptionalTicket Default Raw Mean Det Haar Fine Coarse Loop C3 C4 Ratio
   | ratio : Ratio → ExplicitGaugeOptionalTicket Default Raw Mean Det Haar Fine Coarse Loop C3 C4 Ratio
 
+/-- The physical base Mayer factor precedes its short/raw
+presentation. Distinct boolean representations of a single C
+path are NOT distinct optional labels in product (1+h). -/
+def ExplicitGaugeOptionalTicket.base
+    {D R M H P F C L2 L3 L4 G:Type}:
+    ExplicitGaugeOptionalTicket D R M H P F C L2 L3 L4 G→
+    ExplicitGaugeOptionalTicket D R M H P F C L2 L3 L4 G
+  | .loopC2 p _=>.loopC2 p false
+  | .classicalC3 p _=>.classicalC3 p false
+  | .classicalC4 p _=>.classicalC4 p false
+  | p=>p
+
+theorem ExplicitGaugeOptionalTicket.base_idem
+    {D R M H P F C L2 L3 L4 G:Type}
+    (p:ExplicitGaugeOptionalTicket D R M H P F C L2 L3 L4 G):
+    p.base.base=p.base:=by cases p <;> rfl
+
+/-- Actual complete chosen optional roster is a subset of
+original distinct BASE labels; resolving a true short/raw
+presentation cannot duplicate a physical factor. Construct its
+ticket embedding from the actual selected base roster and the
+one original branch presentation on each base. -/
+def explicitOptionalTicketFromBaseJan02
+    {D R M H P F C L2 L3 L4 G:Type}
+    {Q:Type}(base:Q↪ExplicitGaugeOptionalTicket D R M H P F C L2 L3 L4 G)
+    (choose:Q→ExplicitGaugeOptionalTicket D R M H P F C L2 L3 L4 G)
+    (h:∀q,(choose q).base=base q):
+    Q↪ExplicitGaugeOptionalTicket D R M H P F C L2 L3 L4 G:=
+  ⟨choose,fun a b he=>base.injective ((h a).symm.trans
+    ((congrArg ExplicitGaugeOptionalTicket.base he).trans (h b)))⟩
+
+theorem explicitOptionalTicketFromBaseUniqueJan02
+    {D R M H P F C L2 L3 L4 G:Type}
+    {Q:Type}(base:Q↪ExplicitGaugeOptionalTicket D R M H P F C L2 L3 L4 G)
+    (choose:Q→ExplicitGaugeOptionalTicket D R M H P F C L2 L3 L4 G)
+    (h:∀q,(choose q).base=base q):
+    Function.Injective (fun q=>(explicitOptionalTicketFromBaseJan02 base choose h q).base):=by
+  intro a b he
+  exact base.injective ((h a).symm.trans (he.trans (h b)))
+
 local notation "Ticket" => ExplicitGaugeOptionalTicket
   (actualOldOptionalDefaultRoster432 OG) Rraw Rmean Dkeep Rhaar
   (H×F×QF) (H×Cc×QC) K2 K3 K4 γ
