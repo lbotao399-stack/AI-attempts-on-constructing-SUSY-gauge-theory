@@ -254,3 +254,11 @@ Apply this adapter at both masterPreReads and the actual global
 branch's rD argument before projected graph; no further coefficient
 or query weight is introduced. The actual native integration is
 for the construction lane (source-only candidate here).
+
+The even structure of each actual D post-role and of scalar/none
+also gives the precise termwise full post/Wick grouping sign:
+see equation (7) in ACTUAL-SELECTED-WICK-FIBER-RECONSTRUCTION.
+The exact source-only post helper has an even-role permutation
+theorem. This is a separate algebra proof, not an inference from
+support separation alone. The global signature condition and all
+genuine scalar/path factors and output sorting signs remain.

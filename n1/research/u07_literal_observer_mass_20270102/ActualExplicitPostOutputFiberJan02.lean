@@ -1,4 +1,5 @@
 import ActualExplicitOutputFiberJan02
+import OriginalActualWickSelectedFiberJan02
 import ActualOldSelectedGraphScalarBasisPrice432
 import ActualOldSelectedComponentPostReadRegistry432
 import Mathlib.Tactic
@@ -135,6 +136,60 @@ theorem actualSelectedPostProduct_wordJan02 (h : ℝ) (z : Chart)
       actualSelectedPostRoleValue_wordJan02 DG SLog h z,ih,actualOutputOpenProduct_appendJan02,
       smul_mul_assoc,mul_smul_comm,smul_smul]
 
+/-- Each original selected post role is EVEN: its D pair may
+cross any selected exterior open word, including an odd marked
+component, without an extra sign. A physical collision yields the
+same exterior zero, not a new sign assumption. -/
+theorem actualSelectedPostRole_commutesOpenJan02 (h : ℝ) (z : Chart)
+    (k : ActualOldSelectedPostRole432 DG SLog) (w : List Out) :
+    actualOldSelectedPostRoleValue432 DG SLog h z k *
+      openProduct (signedBasis Out) w =
+    openProduct (signedBasis Out) w *
+      actualOldSelectedPostRoleValue432 DG SLog h z k := by
+  rw [actualSelectedPostRoleValue_wordJan02 DG SLog h z k,
+    smul_mul_assoc,mul_smul_comm]
+  rcases k with _ | (p|p)
+  · simp [actualSelectedPostOutputWordJan02,openProduct]
+  · rw [actualSelectedPostOutputWordJan02,
+      XuGap.OriginalActualWickSelectedFiberJan02.actualFiberPairWordEvenJan02]
+  · simp [actualSelectedPostOutputWordJan02,openProduct]
+
+theorem actualSelectedPostRole_commutesJan02 (h : ℝ) (z : Chart)
+    (k l : ActualOldSelectedPostRole432 DG SLog) :
+    actualOldSelectedPostRoleValue432 DG SLog h z k *
+      actualOldSelectedPostRoleValue432 DG SLog h z l =
+    actualOldSelectedPostRoleValue432 DG SLog h z l *
+      actualOldSelectedPostRoleValue432 DG SLog h z k := by
+  rw [actualSelectedPostRoleValue_wordJan02 DG SLog h z l,
+    mul_smul_comm,smul_mul_assoc,actualSelectedPostRole_commutesOpenJan02]
+
+/-- Exact permutation of the original postrole roster requires no
+graded sign because all actual roles are even, not because their
+gauge variables were declared independent. -/
+theorem actualSelectedPostProduct_permJan02 (h : ℝ) (z : Chart)
+    {ks ls : List (ActualOldSelectedPostRole432 DG SLog)} (hp : ks.Perm ls) :
+    (ks.map (actualOldSelectedPostRoleValue432 DG SLog h z)).prod =
+      (ls.map (actualOldSelectedPostRoleValue432 DG SLog h z)).prod := by
+  induction hp with
+  | nil => rfl
+  | cons k h ih => simp only [List.map_cons,List.prod_cons,ih]
+  | swap k l rest =>
+    simp only [List.map_cons,List.prod_cons,← mul_assoc]
+    rw [actualSelectedPostRole_commutesJan02 DG SLog h z k l]
+  | trans h1 h2 ih1 ih2 => exact ih1.trans ih2
+
+theorem actualSelectedPostProduct_groupJan02 (h : ℝ) (z : Chart)
+    (ks : List (ActualOldSelectedPostRole432 DG SLog))
+    (groups : List (List (ActualOldSelectedPostRole432 DG SLog)))
+    (hp : ks.Perm groups.flatten) :
+    (ks.map (actualOldSelectedPostRoleValue432 DG SLog h z)).prod =
+      (groups.map (fun g => (g.map (actualOldSelectedPostRoleValue432 DG SLog h z)).prod)).prod := by
+  rw [actualSelectedPostProduct_permJan02 DG SLog h z hp]
+  induction groups with
+  | nil => rfl
+  | cons g gs ih => simp only [List.flatten_cons,List.map_append,List.prod_append,ih,
+      List.map_cons,List.prod_cons]
+
 /-! The complete selected original owner graph before graph
 construction, with BOTH Wick explicit slot sites and separately
 owned actual graph postoutput tokens in the base reads. -/
@@ -247,6 +302,9 @@ theorem actualSelectedFullPostWickOutputAllocation_existsUniqueJan02
 #print axioms Step17Source.Occupied.Marked.actualSelectedPostRoleReads_has_outputJan02
 #print axioms Step17Source.Occupied.Marked.actualSelectedPostRoleValue_wordJan02
 #print axioms Step17Source.Occupied.Marked.actualSelectedPostProduct_wordJan02
+#print axioms Step17Source.Occupied.Marked.actualSelectedPostRole_commutesOpenJan02
+#print axioms Step17Source.Occupied.Marked.actualSelectedPostProduct_permJan02
+#print axioms Step17Source.Occupied.Marked.actualSelectedPostProduct_groupJan02
 #print axioms Step17Source.Occupied.Marked.actualSelectedPostOutput_component_supportJan02
 #print axioms Step17Source.Occupied.Marked.actualSelectedFullPostWickOutputAllocation_existsUniqueJan02
 end

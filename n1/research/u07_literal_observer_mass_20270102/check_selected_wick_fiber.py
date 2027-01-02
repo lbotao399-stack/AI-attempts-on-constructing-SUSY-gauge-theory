@@ -133,6 +133,37 @@ def product_eval(terms):
         return (),Fraction(0)
     return tuple(sorted(ts)),scalar*sg(ts)
 
+def check_post_wick(ls, global_w, local_terms, sigma, seed):
+    """Actual selected post role words: each D emits two signed
+    output labels, SLog/none degree 0. They may collide physically,
+    but are even as exterior factors. No separate graph sample."""
+    # Preserve an arbitrary original post role order, including
+    # interleaving of distinct component owners.
+    roles=[]
+    for j,(fiber,loc) in enumerate(reversed(ls)):
+        c=len(ls)-1-j
+        for k in range(2):
+            if (seed+c+k)%3:
+                a=(seed+3*c+k)%13
+                b=(seed+5*c+k+1)%13
+                word=(a,b)
+                term=((),Fraction(0)) if a==b else (tuple(sorted(word)),Fraction(1+c+k,5)*sg(word))
+            else:
+                term=((),Fraction(2+c,3))  # closed scalar, no output
+            roles.append((c,term))
+    # Interleave each component's two original role occurrences.
+    roles=roles[::2]+roles[1::2]
+    post_global=product_eval([v for _,v in roles])
+    og,sglobal=product_eval([post_global,global_w])
+    local_full=[]
+    for c,w in enumerate(local_terms):
+        gc=product_eval([v for j,v in roles if j==c])
+        local_full.append(product_eval([gc,w]))
+    ol,slocal=product_eval(local_full)
+    if sglobal or slocal:
+        assert og==ol
+    assert sglobal==sigma*slocal
+
 def main():
     rng=Random(70201)
     all_rec=all_classes=all_pairs=all_replayed=0
@@ -173,6 +204,7 @@ def main():
                 if s0 or s1:
                     assert ot==ot1
                 assert s0==sigma*s1
+                check_post_wick(ls,(ot,s0),terms,sigma,all_pairs)
                 all_replayed+=1
     # Even total component parity is insufficient in the actual
     # inherited A-list then C-list order:
@@ -187,6 +219,7 @@ def main():
     print(f"PASS {all_rec} original numbered Wick records (n<=8), exact recursion permutation sign")
     print(f"PASS {all_classes} component partitions; {all_pairs} selected internal-match pairs of record/partition")
     print(f"PASS {all_replayed} exact path-label restriction/reassembly and exterior coefficient signed products")
+    print(f"PASS {all_replayed} full original even D-post/SLog × selected Wick terms, with actual collision zero")
     print("PASS explicit even-total-degree interleaved A/C counterexample: global sign -1, local signs +1,+1")
     print("PASS joint-support compatibility counterexample (partition-only product can merge components)")
     print("Scope: exact finite diagnostic; no full selected graph/analytic source or Lean credit.")

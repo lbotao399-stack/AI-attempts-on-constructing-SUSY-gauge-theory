@@ -437,3 +437,48 @@ targets do not identify numbered letters; a genuine repeated
 exterior target gives zero under the physical map, without changing
 the numbered sign formula. These exact native statements remain
 source candidates pending their original 851 dependency replay.
+
+### Full selected post-role product sign
+
+The original actualSelectedPostRoleValue432 has three cases:
+D graph, literal scalar times its two signed exterior endpoints;
+closed SLog, scalar; other role, unit. Every one is EVEN,
+including on a component containing odd marked Wick output.
+This is a fact of the original post-role monomial, independent of
+its numerical coefficient or output-site support. Moving its
+two-letter block across any surviving Wick letter involves two
+exterior swaps, so it costs +1. Collisions make both products zero,
+not an ambiguous sign.
+
+For a fixed original global selected branch, write G_all for the
+product of its genuinely ordered post-role occurrences and G_c
+for the ordered restriction to its component c. Because each
+post role is even, grouping these original role occurrences
+changes no sign. Moving each G_c to precede the corresponding
+local exterior Wick vector W_c similarly changes no sign, even
+if W_c has odd degree. Hence, in the same fixed component order
+and on the same actual selected occurrence labels, (4) implies
+
+    G_all · W_global = sigma_W · product_c (G_c · W_c).     (7)
+
+The full D-path coefficient h² and every SLog scalar are retained
+once with their original selected role; no new sum is inserted.
+Any other original shared scalar, such as the selected exponent
+divisor d0, remains in its original scope and is not copied into
+each factor by (7). The canonical output coefficient introduces
+the actual exterior sorting sign on the unique supported output
+allocation proved in ACTUAL-SELECTED-COARSE-OUTPUT-ALLOCATION.
+The input canonical-basis signs and odd role signs still follow
+(5)–(6) and are not dispensed with by this property of G.
+
+The joint global graph signature compatibility remains as in §2.
+Equation (7) is a termwise exact original selected algebra
+identity; it does not assert factorization of a graph-dependent
+signed SUM, a physical gauge law, or any cap. The native source-only
+post helper now also gives the even role/open-word commutation
+and actual ordered post-role permutation/grouping identities.
+The updated diagnostic evaluates every selected 18646 original
+internal-match case also with exact rational nontrivial even D
+post and closed scalar roles, interleaving the original post
+owner order and allowing physical exterior collisions. All
+18646 full post/Wick signed products agree with (7).
