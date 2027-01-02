@@ -26,11 +26,11 @@ private theorem sigma_blocks (C D : Matrix n n ℂ) (z : ℂ) (hz : z ≠ 0) :
 private theorem sigma_change (C D : Matrix n n ℂ) {m z : ℂ} (hz : z ≠ 0)
     (hs : z^2 = 1-m) :
     ∃ R : Matrix (n ⊕ n) (n ⊕ n) ℂ, det R = 1 ∧
-      Rᵀ * (fromBlocks (-C) C C (C*(D-1)) + (firstᵀ * (m • C) * first)) * R =
+      Rᵀ * (fromBlocks (-C) C C (C*(D-1)) + (((first (n:=n))ᵀ * (m • C) : Matrix (n ⊕ n) (n) ℂ) * (first (n:=n)))) * R =
       fromBlocks (-C) 0 0 (C*(m • 1 + (1-m) • D)) := by
   let T := fromBlocks (z⁻¹ • (1 : Matrix n n ℂ)) 0 0 (z • (1 : Matrix n n ℂ))
   let S := fromBlocks (1 : Matrix n n ℂ) 1 0 (1 : Matrix n n ℂ)
-  have ha : firstᵀ * (m • C) * first = fromBlocks (m • C) 0 0 (0 : Matrix n n ℂ) := by
+  have ha : ((first (n:=n))ᵀ * (m • C) : Matrix (n ⊕ n) (n) ℂ) * (first (n:=n)) = fromBlocks (m • C) 0 0 (0 : Matrix n n ℂ) := by
     ext i j
     rcases i with i|i <;> rcases j with j|j <;> simp [first,Matrix.mul_apply,fromCols,Matrix.one_apply]
   have h1 : T.det = 1 := by
@@ -76,9 +76,10 @@ theorem sigma_mass (hu : Regular U) (m : ℝ) (hm : m < 1) :
     ← Complex.ofReal_one,← Complex.ofReal_sub,Complex.coe_smul m (1:FieldOp N),Complex.coe_smul (1-m)] at hh
   rw [fiber_apply]
   have ha : subst (first (n:=Component N)) (gaussianOn ((m:ℂ) • onSpin chargeConj)) =
-      gaussianOn (firstᵀ * ((m:ℂ) • onSpin chargeConj) * first) := by
+      gaussianOn (((first (n:=Component N))ᵀ * ((m:ℂ) • onSpin chargeConj) : Matrix (Component N ⊕ Component N) (Component N) ℂ) * (first (n:=Component N))) := by
     change subst first (grassExp (form _)) = grassExp (form _)
-    rw [exp_subst _ (form_body _),subst_form]
+    rw [exp_subst _ (form_body _)]
+    exact congrArg grassExp (subst_form _ _)
   rw [ha,← gaussian_add]
   refine hh.trans ?_
   change _ * berezin (gaussian (onSpin chargeConj * massive cut U m)) = _

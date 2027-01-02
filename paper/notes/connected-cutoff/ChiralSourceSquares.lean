@@ -28,7 +28,7 @@ private theorem chiral_plucker (i j k l : Component N) :
       A (gen i * gen j) * A (gen k * gen l) -
       A (gen i * gen k) * A (gen j * gen l) +
       A (gen i * gen l) * A (gen j * gen k) := by
-  let M := kernel cut U + firstᵀ * chiralSource s * first
+  let M := kernel cut U + ((first (n:=Component N))ᵀ * chiralSource s : Matrix (Component N ⊕ Component N) (Component N) ℂ) * (first (n:=Component N))
   let f : Grass (Component N ⊕ Component N) →ₗ[ℂ] ℂ :=
     berezinOn.comp (LinearMap.mulLeft ℂ (gaussianOn M))
   have hf : ∀ p x, f (deriv p x + x * slopeForm M p) = 0 := by
@@ -49,9 +49,10 @@ private theorem chiral_plucker (i j k l : Component N) :
           word (p::l) = gen p * word l := by simp [word]
       rw [hc,map_mul,hgen,ih,List.map_cons,hc]
   have hg : subst first (gaussianOn (chiralSource s)) =
-      gaussianOn (firstᵀ * chiralSource s * first) := by
+      gaussianOn (((first (n:=Component N))ᵀ * chiralSource s : Matrix (Component N ⊕ Component N) (Component N) ℂ) * (first (n:=Component N))) := by
     change subst first (grassExp (form _)) = grassExp (form _)
-    rw [exp_subst _ (form_body _),subst_form]
+    rw [exp_subst _ (form_body _)]
+    exact congrArg grassExp (subst_form _ _)
   have ha (x : Grassmann N) :
       chiralPair cut U s v x = f (word (w.map Sum.inl) * subst first x) / sigmaConstant N := by
     rw [chiralPair,hw,fiber_apply,map_mul (subst first),map_mul (subst first),hword,hg,

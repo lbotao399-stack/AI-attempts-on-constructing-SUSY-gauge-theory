@@ -38,10 +38,11 @@ theorem pairGenerating_kernel (s : Lattice N × Fin 3 × Bool → ℂ) :
         sigmaConstant N := by
   let A := pairedSource (pairs N) s
   have ha : subst (first (n:=Component N)) (gaussianOn A) =
-      gaussianOn (firstᵀ * A * first) := by
+      gaussianOn (((first (n:=Component N))ᵀ * A : Matrix (Component N ⊕ Component N) (Component N) ℂ) * (first (n:=Component N))) := by
     change subst first (grassExp (form _)) = grassExp (form _)
-    rw [exp_subst _ (form_body _),subst_form]
-  have hb : firstᵀ * A * first = fromBlocks A 0 0 (0 : FieldOp N) := by
+    rw [exp_subst _ (form_body _)]
+    exact congrArg grassExp (subst_form _ _)
+  have hb : ((first (n:=Component N))ᵀ * A : Matrix (Component N ⊕ Component N) (Component N) ℂ) * (first (n:=Component N)) = fromBlocks A 0 0 (0 : FieldOp N) := by
     ext i j
     rcases i with i|i <;> rcases j with j|j <;> simp [first,Matrix.mul_apply,fromCols,Matrix.one_apply]
   have he : -onSpin chargeConj + A =
