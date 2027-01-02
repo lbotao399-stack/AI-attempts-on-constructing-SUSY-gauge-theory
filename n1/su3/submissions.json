@@ -1,0 +1,1851 @@
+{
+  "A01": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "finite.md": "8370172bf8986b005268931487c1ffce44fdc9c922829a6e854c9fd47883c8a6"
+    },
+    "requires": [],
+    "section": "\u00a7\u00a71\u20135, all-AP volume prescription and bare action"
+  },
+  "A02": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "finite.md": "8370172bf8986b005268931487c1ffce44fdc9c922829a6e854c9fd47883c8a6"
+    },
+    "requires": [
+      "A01"
+    ],
+    "section": "\u00a7\u00a71\u20133, support, kernel and gauge covariance"
+  },
+  "A03": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "finite.md": "8370172bf8986b005268931487c1ffce44fdc9c922829a6e854c9fd47883c8a6"
+    },
+    "requires": [
+      "A02"
+    ],
+    "section": "\u00a73, orientation and every component"
+  },
+  "A04": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "finite.md": "8370172bf8986b005268931487c1ffce44fdc9c922829a6e854c9fd47883c8a6"
+    },
+    "requires": [
+      "A03"
+    ],
+    "section": "\u00a74, full ordered polynomial and contacts"
+  },
+  "A05": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "finite.md": "8370172bf8986b005268931487c1ffce44fdc9c922829a6e854c9fd47883c8a6"
+    },
+    "requires": [
+      "A04"
+    ],
+    "section": "\u00a7\u00a71, 3 and 5, complete weight"
+  },
+  "A06": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "finite.md": "8370172bf8986b005268931487c1ffce44fdc9c922829a6e854c9fd47883c8a6"
+    },
+    "requires": [
+      "A05",
+      "A07"
+    ],
+    "section": "\u00a7\u00a72 and 5, uniform auxiliary removal"
+  },
+  "A07": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "finite.md": "8370172bf8986b005268931487c1ffce44fdc9c922829a6e854c9fd47883c8a6"
+    },
+    "requires": [
+      "A04"
+    ],
+    "section": "\u00a7\u00a72\u20135, strict physical normalization"
+  },
+  "A08": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "finite.md": "8370172bf8986b005268931487c1ffce44fdc9c922829a6e854c9fd47883c8a6"
+    },
+    "requires": [
+      "A04"
+    ],
+    "section": "\u00a7\u00a71\u20132 and 6, original-link derivatives and smooth extension"
+  },
+  "A09": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "flux.md": "437ae52f39c59da4ac0b050be7230b259a7519974ce6e654687887eb85585eab",
+      "spectralindex.md": "8816f5570f5fb5ea82d9e8d386a8184ddc549a536729945ef5a02a32a88ec182"
+    },
+    "requires": [
+      "A08",
+      "A07"
+    ],
+    "section": "Flux \u00a7\u00a71\u20136 and spectralindex \u00a7\u00a71\u20134, ternary cochain, full nonabelian comparison, oriented heat trace, mass variation and subtracted axial phase"
+  },
+  "B01": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "finite.md": "8370172bf8986b005268931487c1ffce44fdc9c922829a6e854c9fd47883c8a6"
+    },
+    "requires": [
+      "A06"
+    ],
+    "section": "\u00a7\u00a71\u20135, locality, residues and octet content"
+  },
+  "B02": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "comparison.md": "77dee66f9931d862b5e4f8b1df7d49e91adfdf0b506bce21d562a5c1353f614b",
+      "halves.md": "52942ad5b4022ceec10b9f6ed78e09579038852e83e56066b572a1848d856f7c",
+      "paired.md": "b427489225878c174b54e1aea368c58718989e7076a548bcf44584e6a2216b76",
+      "reflection.md": "9fcf5ca7bb0979c9d83866b982d9cfa16623a27ee66850bba7ea1e8dd1af61c1",
+      "spatial.md": "54016031c8c4ad92b754e5b59d72e5094dbaeecf27a1a2bbb854d49b68001e7c",
+      "torons.md": "1c3e485826209012fb229ef6d29f760a4f2a11a42b15ea7a74286745f5dd7934"
+    },
+    "requires": [
+      "B01",
+      "A04",
+      "A06",
+      "B04",
+      "C18",
+      "B07",
+      "C16"
+    ],
+    "section": "Reflection \u00a7\u00a71\u20135, both charged line orientations, all graded products at the moving birth, defect (2)."
+  },
+  "B03": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "reflection.md": "9fcf5ca7bb0979c9d83866b982d9cfa16623a27ee66850bba7ea1e8dd1af61c1",
+      "temporal.md": "368216a192a556a1fee645179db96c87f0b07dcd17f6d89d265f2fece960e6f4"
+    },
+    "requires": [
+      "B02",
+      "A07",
+      "B04",
+      "B05",
+      "C08"
+    ],
+    "section": "Temporal \u00a7\u00a71\u20134 and reflection \u00a7\u00a71\u20132,4. Signed time operations, prelimit form bounds and asymptotic lower bound."
+  },
+  "B04": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "temporal.md": "368216a192a556a1fee645179db96c87f0b07dcd17f6d89d265f2fece960e6f4"
+    },
+    "requires": [
+      "C08"
+    ],
+    "section": "\u00a7\u00a71\u20133, exact reflected words and transported contact product"
+  },
+  "B05": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "temporal.md": "368216a192a556a1fee645179db96c87f0b07dcd17f6d89d265f2fece960e6f4"
+    },
+    "requires": [
+      "B04"
+    ],
+    "section": "\u00a71\u20132, normalized m>=mu bound including products"
+  },
+  "B06": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "temporal.md": "368216a192a556a1fee645179db96c87f0b07dcd17f6d89d265f2fece960e6f4"
+    },
+    "requires": [
+      "B05",
+      "B01"
+    ],
+    "section": "\u00a74, agreement of local approximants and normalized errors"
+  },
+  "B07": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "lines.md": "aa2b96a72fe8a446814efff0303535257146cee7192b9a52ab5d02fa5c3f36d2",
+      "spatial.md": "54016031c8c4ad92b754e5b59d72e5094dbaeecf27a1a2bbb854d49b68001e7c",
+      "spectral.md": "b12308f49f6100eddc40c9e872dbb499df42ed9cef5da4986c9d968231c94c43",
+      "tiles.md": "bc20f0bd5f9aacdf5416be4e6ee5701636a94eb116b0ff36b0b7da888a36cd2d"
+    },
+    "requires": [
+      "B04",
+      "B05",
+      "B06",
+      "D01.1"
+    ],
+    "section": "\u00a7\u00a71\u20134, Borel coefficient subsequence at fixed positive mass and time extent with quantified weak-coupling reflection comparison."
+  },
+  "B08.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "calibration.md": "9fca114a4f19a4556527b5951e1edc596f854ed708b773df191db8d6c54e5b05",
+      "torons.md": "1c3e485826209012fb229ef6d29f760a4f2a11a42b15ea7a74286745f5dd7934"
+    },
+    "requires": [
+      "C04",
+      "C06",
+      "E03",
+      "E06"
+    ],
+    "section": "\u00a71\u20132, separated AP reading, full parameter response and physical mass convention"
+  },
+  "B08.2.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "calibration.md": "9fca114a4f19a4556527b5951e1edc596f854ed708b773df191db8d6c54e5b05",
+      "torons.md": "1c3e485826209012fb229ef6d29f760a4f2a11a42b15ea7a74286745f5dd7934"
+    },
+    "requires": [
+      "B08.1"
+    ],
+    "section": "\u00a73\u20134 with torons \u00a7\u00a71\u20134, one simultaneous analytic family and positive finite domains"
+  },
+  "B08.2.2.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "calibration.md": "9fca114a4f19a4556527b5951e1edc596f854ed708b773df191db8d6c54e5b05",
+      "torons.md": "1c3e485826209012fb229ef6d29f760a4f2a11a42b15ea7a74286745f5dd7934"
+    },
+    "requires": [
+      "B08.2.1"
+    ],
+    "section": "\u00a74, validated nested intervals and absolute normalized determinant lower bounds"
+  },
+  "B08.2.2.2": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "charged.md": "866348005f2852ab3592416bfd746a24f2fc8da5beddc2a7143de3615e31bc00",
+      "conditioning.md": "ac1c461d291d5dd53d90cb78891e242695f38692b68e3d178315a9d20bbc1d17"
+    },
+    "requires": [
+      "C16",
+      "B08.1",
+      "B08.2.1",
+      "B08.2.2.1"
+    ],
+    "section": "Conditioning \u00a7\u00a71\u20133 at the fitted point and charged \u00a7\u00a74\u20135 on the local two-kinetic-condition refit"
+  },
+  "B08.3.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "charged.md": "866348005f2852ab3592416bfd746a24f2fc8da5beddc2a7143de3615e31bc00",
+      "conditioning.md": "ac1c461d291d5dd53d90cb78891e242695f38692b68e3d178315a9d20bbc1d17",
+      "trajectory.md": "aea7fc91324d668ac7730d3ba4899dd644c118cc50d1cc77767f9ad0549f2d53"
+    },
+    "requires": [
+      "B08.2.2.2",
+      "C16"
+    ],
+    "section": "Charged \u00a76 row 1 and \u00a7\u00a71\u20135, direct alternative for the complete B08.3 with one common exact root for all three physical readings and fitted trajectory"
+  },
+  "B08.3.2": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "charged.md": "866348005f2852ab3592416bfd746a24f2fc8da5beddc2a7143de3615e31bc00",
+      "conditioning.md": "ac1c461d291d5dd53d90cb78891e242695f38692b68e3d178315a9d20bbc1d17",
+      "trajectory.md": "aea7fc91324d668ac7730d3ba4899dd644c118cc50d1cc77767f9ad0549f2d53"
+    },
+    "requires": [
+      "B08.2.2.2",
+      "C16"
+    ],
+    "section": "Charged \u00a76 row 2 and \u00a7\u00a71\u20135, direct alternative for the complete B08.3 with one common exact root for all three physical readings and fitted trajectory"
+  },
+  "B08.3.3": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "charged.md": "866348005f2852ab3592416bfd746a24f2fc8da5beddc2a7143de3615e31bc00",
+      "conditioning.md": "ac1c461d291d5dd53d90cb78891e242695f38692b68e3d178315a9d20bbc1d17",
+      "trajectory.md": "aea7fc91324d668ac7730d3ba4899dd644c118cc50d1cc77767f9ad0549f2d53"
+    },
+    "requires": [
+      "B08.2.2.2",
+      "C16"
+    ],
+    "section": "Charged \u00a76 row 3 and \u00a7\u00a71\u20135, direct alternative for the complete B08.3 with one common exact root for all three physical readings and fitted trajectory"
+  },
+  "B08.3.4": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "charged.md": "866348005f2852ab3592416bfd746a24f2fc8da5beddc2a7143de3615e31bc00",
+      "conditioning.md": "ac1c461d291d5dd53d90cb78891e242695f38692b68e3d178315a9d20bbc1d17",
+      "trajectory.md": "aea7fc91324d668ac7730d3ba4899dd644c118cc50d1cc77767f9ad0549f2d53"
+    },
+    "requires": [
+      "B08.2.2.2",
+      "C16"
+    ],
+    "section": "Charged \u00a76 row 4 and \u00a7\u00a71\u20135, direct alternative for the complete B08.3 with one common exact root for all three physical readings and fitted trajectory"
+  },
+  "B08.3.5": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "charged.md": "866348005f2852ab3592416bfd746a24f2fc8da5beddc2a7143de3615e31bc00",
+      "conditioning.md": "ac1c461d291d5dd53d90cb78891e242695f38692b68e3d178315a9d20bbc1d17",
+      "trajectory.md": "aea7fc91324d668ac7730d3ba4899dd644c118cc50d1cc77767f9ad0549f2d53"
+    },
+    "requires": [
+      "B08.2.2.2",
+      "C16"
+    ],
+    "section": "Charged \u00a76 row 5 and \u00a7\u00a71\u20135, direct alternative for the complete B08.3 with one common exact root for all three physical readings and fitted trajectory"
+  },
+  "B08.3.6": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "charged.md": "866348005f2852ab3592416bfd746a24f2fc8da5beddc2a7143de3615e31bc00",
+      "conditioning.md": "ac1c461d291d5dd53d90cb78891e242695f38692b68e3d178315a9d20bbc1d17",
+      "trajectory.md": "aea7fc91324d668ac7730d3ba4899dd644c118cc50d1cc77767f9ad0549f2d53"
+    },
+    "requires": [
+      "B08.2.2.2",
+      "C16"
+    ],
+    "section": "Charged \u00a76 row 6 and \u00a7\u00a71\u20135, direct alternative for the complete B08.3 with one common exact root for all three physical readings and fitted trajectory"
+  },
+  "B08.4": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "charged.md": "866348005f2852ab3592416bfd746a24f2fc8da5beddc2a7143de3615e31bc00",
+      "conditioning.md": "ac1c461d291d5dd53d90cb78891e242695f38692b68e3d178315a9d20bbc1d17",
+      "trajectory.md": "aea7fc91324d668ac7730d3ba4899dd644c118cc50d1cc77767f9ad0549f2d53"
+    },
+    "requires": [
+      "B08.3.1",
+      "B08.3.2",
+      "B08.3.3",
+      "B08.3.4",
+      "B08.3.5",
+      "B08.3.6",
+      "C16"
+    ],
+    "section": "Charged \u00a76 and trajectory \u00a7\u00a72\u20133 on the common target of conditioning \u00a72"
+  },
+  "B08.5": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "charged.md": "866348005f2852ab3592416bfd746a24f2fc8da5beddc2a7143de3615e31bc00",
+      "conditioning.md": "ac1c461d291d5dd53d90cb78891e242695f38692b68e3d178315a9d20bbc1d17",
+      "continuation.md": "b6c0b5da06ffe9b3ade48c8f6d7be116af6329500489136ed80e2014c59eb154",
+      "trajectory.md": "aea7fc91324d668ac7730d3ba4899dd644c118cc50d1cc77767f9ad0549f2d53"
+    },
+    "requires": [
+      "B08.4",
+      "C18",
+      "B01",
+      "C13",
+      "A09"
+    ],
+    "section": "Continuation \u00a7\u00a71\u20134 with charged (1)\u2013(4) and all three interacting Ward readings at the common target. Identification at zero and nonzero local slope at each cutoff"
+  },
+  "B09": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "charged.md": "866348005f2852ab3592416bfd746a24f2fc8da5beddc2a7143de3615e31bc00",
+      "conditioning.md": "ac1c461d291d5dd53d90cb78891e242695f38692b68e3d178315a9d20bbc1d17",
+      "joint.md": "830935ea20ea5af23e45ca137fa88c4eb679e3530b86a57f0463a5550228ab0f",
+      "reflection.md": "9fcf5ca7bb0979c9d83866b982d9cfa16623a27ee66850bba7ea1e8dd1af61c1",
+      "vacuum.md": "3ccc40b4c07604a2f44c139adcce2c2bf09beefead5af1eadb00907d1b1d13c7"
+    },
+    "requires": [
+      "B02",
+      "B03",
+      "B05",
+      "B08.5",
+      "C16",
+      "A09",
+      "C18"
+    ],
+    "section": "Joint \u00a7\u00a71,2,4. One common target, three exact zeros and both kinetic readings on the four AP seams."
+  },
+  "B10": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "births.md": "0e4e533a0181fc49bc30d584725d06746fd2d2fc86263d3b722896f3ba80fdcf",
+      "block.md": "fc1ce41b9b8e155d01a106baff334c80a813dc1cb303ad77bfd1d1361e596631",
+      "continuation.md": "b6c0b5da06ffe9b3ade48c8f6d7be116af6329500489136ed80e2014c59eb154",
+      "incident.md": "8fe6abe216edc14f7a0374b59cdcf25b04d802d25d27ab7b3feb54527fcd29d7",
+      "joint.md": "830935ea20ea5af23e45ca137fa88c4eb679e3530b86a57f0463a5550228ab0f",
+      "matching.md": "3ee739226dc42226185c7dd571052f7d1d0e0217729fa9f0db45a12e43bb4b32"
+    },
+    "requires": [
+      "B09",
+      "C15",
+      "C18",
+      "C06",
+      "A09"
+    ],
+    "section": "Joint \u00a7\u00a71\u20134 and continuation \u00a7\u00a71\u20134. Raw and centered coefficients, physical scalar and retained index components on the original law."
+  },
+  "C01": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "lift.md": "574ccbae292098a7a871a1e1da276b98271d45452e9a890dfc1e85a78f15aed2"
+    },
+    "requires": [
+      "C05",
+      "C10"
+    ],
+    "section": "\u00a71, full fine physical Gaussian and adjoint"
+  },
+  "C02": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "lift.md": "574ccbae292098a7a871a1e1da276b98271d45452e9a890dfc1e85a78f15aed2"
+    },
+    "requires": [
+      "C01"
+    ],
+    "section": "\u00a7\u00a72\u20133, separated trace ideals with marked octet path estimates"
+  },
+  "C03": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "lift.md": "574ccbae292098a7a871a1e1da276b98271d45452e9a890dfc1e85a78f15aed2"
+    },
+    "requires": [
+      "C02"
+    ],
+    "section": "\u00a74, scalar subtraction and first four degrees with all-order tail"
+  },
+  "C04": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "lift.md": "574ccbae292098a7a871a1e1da276b98271d45452e9a890dfc1e85a78f15aed2"
+    },
+    "requires": [
+      "C03",
+      "C10"
+    ],
+    "section": "\u00a75, common chart and full tagged Schur output"
+  },
+  "C05": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "block.md": "fc1ce41b9b8e155d01a106baff334c80a813dc1cb303ad77bfd1d1361e596631"
+    },
+    "requires": [
+      "A07",
+      "A09",
+      "B04"
+    ],
+    "section": "\u00a71, physical octet block and all fibres"
+  },
+  "C06": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "block.md": "fc1ce41b9b8e155d01a106baff334c80a813dc1cb303ad77bfd1d1361e596631"
+    },
+    "requires": [
+      "C05",
+      "A09"
+    ],
+    "section": "\u00a7\u00a72\u20133, multi-scale contacts and axial transport"
+  },
+  "C07": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "quartic.md": "779bc0f46a5164dd713d86f2680e98e9b17604f96191b0a288c3a411fbb59e57"
+    },
+    "requires": [
+      "C04",
+      "C05",
+      "C10"
+    ],
+    "section": "\u00a7\u00a71\u20136, actual lifted fibre, curved outputs near a flat field and all connected octet components."
+  },
+  "C08": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "mass.md": "c92a57d7a6a260d4722e750454a15a97c9314834ed7b40986e2612d80d59bc1a"
+    },
+    "requires": [
+      "A07"
+    ],
+    "section": "\u00a7\u00a71\u20133, cutoff comparison on one specified sequence"
+  },
+  "C09": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "running.md": "06e848fa65901d658ff38344cd5ca9531e40d5a2d5ea7187d8f62d78b2b6f3e2"
+    },
+    "requires": [
+      "C04",
+      "E01",
+      "E02"
+    ],
+    "section": "\u00a7\u00a71\u20134, actual perturbative Maxwell logarithm, compact stationary comparison and retained Schur split"
+  },
+  "C10": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "block.md": "fc1ce41b9b8e155d01a106baff334c80a813dc1cb303ad77bfd1d1361e596631"
+    },
+    "requires": [
+      "B04",
+      "C05"
+    ],
+    "section": "\u00a74, all-degree estimates for actual conditional integration"
+  },
+  "C11": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "compact.md": "a195d028a9c80e5858c5b83efd5683703cf7d9b0383d4d46c7a44175c2186f27"
+    },
+    "requires": [
+      "C07",
+      "C10"
+    ],
+    "section": "\u00a7\u00a71\u20135, intrinsic coarse plaquette cap, exact eight-dimensional Haar coordinates, finite jets and complete interacting input (4)."
+  },
+  "C12": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "compact.md": "a195d028a9c80e5858c5b83efd5683703cf7d9b0383d4d46c7a44175c2186f27"
+    },
+    "requires": [
+      "C11",
+      "C06"
+    ],
+    "section": "\u00a7\u00a75\u20136, connected full-to-GOOD difference, source-dependent tails, local scale sum and global unsuppressed EXTERIOR envelope."
+  },
+  "C13": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "extraction.md": "7388f4f1c9f71109ae63f0cd20f9b3973dd8070d6d38f46a77210baae5806f0e"
+    },
+    "requires": [
+      "C11",
+      "C06",
+      "E01",
+      "E02"
+    ],
+    "section": "\u00a7\u00a71\u20133, 68 readings on every even box, forward plaquette probes and the complete remainder. Exact matrix identities in checks/extraction.py."
+  },
+  "C14.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "buffers.md": "02c8a3441c7c95083b6fc8329e5ba1fe8c2d81073a8c82961dbeee5a5959718e",
+      "floor.md": "853c7d564007ee3f92cd5d0dfb7e65d8256fab55e213477d5b8be858bed08a2e",
+      "heat.md": "3fefccc2563b0d4e4aead7643c9f2b186d2ef7dd5e557b7e78ae364013b69519",
+      "lines.md": "aa2b96a72fe8a446814efff0303535257146cee7192b9a52ab5d02fa5c3f36d2",
+      "means.md": "9fd81535e66cc4d13f3d50509d8afb13a62b1c65169b41df1ef104895e9f666a",
+      "passages.md": "84778354d1bb558debfef6c8bc573493fcc1ff00a0305df76d0a03487edb3fb5",
+      "perimeter.md": "d2b6b072effcd7a5e3251e380a4209b25502567c176f58933127952ab028954d",
+      "pressure.md": "e2db50745dd11325b93ce63c06bceb0fd1e4668e5f2910ee6415e3d710da7d80",
+      "replacement.md": "bae55d75571f45a2a03ba767de12bda3ae5ef668f1699864b89c7b6b47d1bbea"
+    },
+    "requires": [
+      "C06",
+      "C08",
+      "C09",
+      "C10",
+      "D01.1"
+    ],
+    "section": "Means \u00a7\u00a71\u20134, full three-route mean series with digit-order mixed measures. Pressure \u00a7\u00a71\u20133 at two heights, buffers and passages on the same AP field, pure collar geometry from replacement and lines. No terminal noise or exact-zero ordinary surplus claim."
+  },
+  "C14.2": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "births.md": "0e4e533a0181fc49bc30d584725d06746fd2d2fc86263d3b722896f3ba80fdcf",
+      "bonds.md": "b1893bc97ae34754ef26534eac3b058060ddaed7c9cd4bc3c11b93ed272abfdb",
+      "connectors.md": "a1090ef3f5a8f80d6229b9648d007c3443fd7fa44bf03d51d4d09ded1cdabfdb",
+      "continuation.md": "b6c0b5da06ffe9b3ade48c8f6d7be116af6329500489136ed80e2014c59eb154",
+      "graph.md": "e26896727f5ade120ff8dbce88f202327b0199abf3af67630cf0ef787488eec3",
+      "hybrid.md": "3f2beb23e5e7cfc47b4dab70e11a206b867a73cc597d89f57bd60ec0407e4e24",
+      "incident.md": "8fe6abe216edc14f7a0374b59cdcf25b04d802d25d27ab7b3feb54527fcd29d7",
+      "smoothing.md": "ca994ce53e019737e83f5c30303cf37ae703a5fb860e580c412216a0521f8fa8",
+      "variation.md": "3fe83ed3d9c4c52ffef6772e404012e921e9e0fe4eed0b4d4d0176b7349d523a"
+    },
+    "requires": [
+      "C14.1",
+      "C17",
+      "C08",
+      "C10"
+    ],
+    "section": "Continuation \u00a7\u00a72\u20134. Weighted full coefficients at the critical equal-side fit, compulsory determinants including index six and common noise on every measured step"
+  },
+  "C15": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "gas.md": "fe61e6cfd29e695e7ff550943bebfb747b3cd48042490f291bf6c5c6cdbe4ce7",
+      "pins.md": "90dd4897bebdc79f46797d61203eaed4103ff7b44bb960ebb9056d04f41b06b6",
+      "reentry.md": "a6d81758a46c3ae2f5cf3d70d3439a2f4cf14c63715379eaa1509425c8b482eb",
+      "replacement.md": "bae55d75571f45a2a03ba767de12bda3ae5ef668f1699864b89c7b6b47d1bbea",
+      "reserve.md": "cb8231df830353493f9f1d9c360df0560397d37ef8a7df86b0c101eb0a1a848f"
+    },
+    "requires": [
+      "C11",
+      "C12",
+      "C13",
+      "D03.1"
+    ],
+    "section": "Reentry \u00a7\u00a71\u20134, reserve \u00a7\u00a71\u20133 and gas \u00a7\u00a71\u20135 for the full input through two finite integrations. Replacement \u00a7\u00a72\u20135 (geometry only) and pins \u00a7\u00a71\u20136 for the absolute marginal at m=0 and translated equations. The normalized surplus on a critical trajectory still needs C14."
+  },
+  "C16": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "bands.md": "d2149e498f8c44107f444d4afc4c52757c5d4905c59e7da831829447dbe57f5b",
+      "changes.md": "fc90cfeac4e627924e75386fc3f8bbc81148cea03cd1544911825f9eb7d16a42",
+      "charged.md": "866348005f2852ab3592416bfd746a24f2fc8da5beddc2a7143de3615e31bc00",
+      "columns.md": "a5551951b4e7f20e4af0063d3619813807ffa6ba639914098d8a263a75c77f60",
+      "components.md": "2de827059bd1e552b7c481e2c0b9ce4d16af1fc2e1f858522588112fa1548c2b",
+      "conditioning.md": "ac1c461d291d5dd53d90cb78891e242695f38692b68e3d178315a9d20bbc1d17",
+      "cumulants.md": "e6f3834c09cac8b2444eafab5232d7b6e03cd9090e17c9a1cf828434699f0de8",
+      "inherited.md": "6fa1f51dfcc7f249e23d3b15908c53ef7572dfb3094d0c4c0efdb3d903c6dbc5",
+      "kinetic.md": "1284cfca985c91f9e93e050fe5b3564fcf5323f4692779ab01e4ce7fa7607977",
+      "occupied.md": "d9a41d2f8bb3f4c4523211ad450db6160b0b08c9ccf4863918840a46dfb54fdb",
+      "repair.md": "dd850fc8f0174fc3e2ab9894d5c47c4655eac75736a17130aeb1e743d6c47ba4",
+      "screening.md": "2f1b8e95c877bc5024f7eeea5f44c853c7f2a2f4d22384cdedce84d207a83eda",
+      "startup.md": "7f98ad251edd8e6e9f1f0a27e75f188e758f5c32b81872baa77713c6363b7ba3",
+      "stationary.md": "cdc715bc33d6fe019ec9efa477a760bc94265434227117c19721e0efef8b8e09",
+      "trajectory.md": "aea7fc91324d668ac7730d3ba4899dd644c118cc50d1cc77767f9ad0549f2d53"
+    },
+    "requires": [
+      "C09",
+      "C13",
+      "C15",
+      "A09",
+      "B08.1",
+      "B08.2.1",
+      "B08.2.2.1",
+      "B01",
+      "E02",
+      "E03",
+      "E04",
+      "E06"
+    ],
+    "section": "Trajectory \u00a7\u00a71\u20133 and supporting estimates, complete common-frame step, both kinetic fits, coefficient nine and three calibrated mass readings with charged \u00a7\u00a71\u20135"
+  },
+  "C17": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "births.md": "0e4e533a0181fc49bc30d584725d06746fd2d2fc86263d3b722896f3ba80fdcf",
+      "bonds.md": "b1893bc97ae34754ef26534eac3b058060ddaed7c9cd4bc3c11b93ed272abfdb",
+      "collisions.md": "dec8f50141c157791bef2af36b2fb04fa90afbe3a359b7c6cbf0786e67dabf2c",
+      "comparison.md": "77dee66f9931d862b5e4f8b1df7d49e91adfdf0b506bce21d562a5c1353f614b",
+      "connectors.md": "a1090ef3f5a8f80d6229b9648d007c3443fd7fa44bf03d51d4d09ded1cdabfdb",
+      "continuation.md": "b6c0b5da06ffe9b3ade48c8f6d7be116af6329500489136ed80e2014c59eb154",
+      "graph.md": "e26896727f5ade120ff8dbce88f202327b0199abf3af67630cf0ef787488eec3",
+      "halves.md": "52942ad5b4022ceec10b9f6ed78e09579038852e83e56066b572a1848d856f7c",
+      "hybrid.md": "3f2beb23e5e7cfc47b4dab70e11a206b867a73cc597d89f57bd60ec0407e4e24",
+      "incident.md": "8fe6abe216edc14f7a0374b59cdcf25b04d802d25d27ab7b3feb54527fcd29d7",
+      "matching.md": "3ee739226dc42226185c7dd571052f7d1d0e0217729fa9f0db45a12e43bb4b32",
+      "moments.md": "77d0ff576d4ba2ef166ef19068fc75dca05bb8d67e08a73b3006cc330184c07e",
+      "paired.md": "b427489225878c174b54e1aea368c58718989e7076a548bcf44584e6a2216b76",
+      "profiles.md": "06af4fac6baacb5f7920b97d60c8f08f72c2f9ab268f1c5ae360ea1767946bd8",
+      "radius.md": "58fcea24a53bc40ad5d9150ab4581072f793fdf0d038a45d99c2a3f6cd8942d9",
+      "smoothing.md": "ca994ce53e019737e83f5c30303cf37ae703a5fb860e580c412216a0521f8fa8",
+      "vacuum.md": "3ccc40b4c07604a2f44c139adcce2c2bf09beefead5af1eadb00907d1b1d13c7",
+      "variation.md": "3fe83ed3d9c4c52ffef6772e404012e921e9e0fe4eed0b4d4d0176b7349d523a"
+    },
+    "requires": [
+      "C15",
+      "C16",
+      "C06",
+      "C10",
+      "C14.1",
+      "D01.1"
+    ],
+    "section": "Continuation \u00a7\u00a71\u20133 and all indicated estimates. Induction on actual auxiliary arrays and the full physically normed measured continuation with explicit geometric and cutoff tails"
+  },
+  "C18": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "comparison.md": "77dee66f9931d862b5e4f8b1df7d49e91adfdf0b506bce21d562a5c1353f614b",
+      "continuation.md": "b6c0b5da06ffe9b3ade48c8f6d7be116af6329500489136ed80e2014c59eb154",
+      "graph.md": "e26896727f5ade120ff8dbce88f202327b0199abf3af67630cf0ef787488eec3",
+      "halves.md": "52942ad5b4022ceec10b9f6ed78e09579038852e83e56066b572a1848d856f7c",
+      "matching.md": "3ee739226dc42226185c7dd571052f7d1d0e0217729fa9f0db45a12e43bb4b32",
+      "radius.md": "58fcea24a53bc40ad5d9150ab4581072f793fdf0d038a45d99c2a3f6cd8942d9",
+      "vacuum.md": "3ccc40b4c07604a2f44c139adcce2c2bf09beefead5af1eadb00907d1b1d13c7"
+    },
+    "requires": [
+      "C14.2",
+      "C17"
+    ],
+    "section": "Vacuum (1),(5), radius (1)\u2013(3), graph (2)\u2013(4) and continuation \u00a7\u00a71\u20133. Scalar at every stop and uniform normalized compact source bound after the actual integrations"
+  },
+  "D01.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "lines.md": "aa2b96a72fe8a446814efff0303535257146cee7192b9a52ab5d02fa5c3f36d2",
+      "spectral.md": "b12308f49f6100eddc40c9e872dbb499df42ed9cef5da4986c9d968231c94c43",
+      "tiles.md": "bc20f0bd5f9aacdf5416be4e6ee5701636a94eb116b0ff36b0b7da888a36cd2d"
+    },
+    "requires": [
+      "A04",
+      "A07",
+      "B01",
+      "C09",
+      "C11",
+      "E02"
+    ],
+    "section": "spectral \u00a7\u00a71\u20134 and the full comparison in tiles and lines. Variation before integration, both local types and ray contacts."
+  },
+  "D01.2": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "cellrow.md": "4248c7e6ed051b6bde7874d0f0b94dff4c99715c09b2747a41e7b38a6a28e240",
+      "currentbound.md": "c2f21057756eed182066b457d124af23ca3969eba9db726a5a82cb0799b3bf87",
+      "exchange.md": "965325e2363537d6c6c2d4ab7bd2dc586ade4d33a5be9608ed1c6ad9a2344801",
+      "massangle.md": "08140a3ebb5a554ca34b82b1daf75c3e32ed601c13621a6c27f2c142a2b60757",
+      "massdefect.md": "1bf010b464c0a60b5ede69ebc46b284cdaec4b5edb4ccc1ff96b7548d5996818",
+      "masshybrid.md": "09444b69562997f68c7efb67d6bc4f95d7eafe49d92c8d2d245c85ee04f0c70a",
+      "massproducts.md": "2dd06bafaec6f6e519411e2edb3c01de13edf0304c65040e8ffc756e0247ab43",
+      "massradius.md": "142288a59743dcdfdc3bec8342b886c86f4f80507f15956466f6ff16ad5ada5c",
+      "masswindows.md": "fa2ca3c83a6fa07a012e7c5a32ed3af6975154819a7ed9b9b2d2b35b8a2a8805",
+      "opposite.md": "ea423ce9994340f9cd3c67325c83cae6db50c2fb43f8300d024a3d016bb65bf2",
+      "reset.md": "8211fd28bdfe887b3728d60fa48de3b06615eed547922209ac933afe1594258e",
+      "residual.md": "016b310f7dd5146497171881feeae93083e18ffc46ce2b3975586b457e5fdf4c",
+      "sea.md": "bd8f05cc6ffe8e2ddc0281127d2e4ec26a63dd961989599f887f4a9fd572b3aa",
+      "seaprobes.md": "dc2490be9fd2e3d6400c28f95b6c23564e667932aee80c791f0fc6af884a52bb",
+      "seastop.md": "5b750279dd2b6b4bd74775e179b34cb5333f07824a05ddb3cb6d3c5e27c032d7",
+      "sharp.md": "09653e5d6f12914f04aa18b3ee7a59145bd8c1d3d64a24ba66a716aa14e32c6d",
+      "sixreadings.md": "60b563e8f13139c7dd35b5648e4edcdb17f7a0a2a40c1f88bd20127191161fcd",
+      "softrows.md": "919abe13b04f26827df3fbbbec476e3d3d515714275b4688041425caa46560e9",
+      "twoends.md": "e3dd6d26bfb2adc1cac04d63a8e23c5abd8ac354bdc78bcc251b35f9a41e8acb",
+      "uncut.md": "5ad22d399f8ec68cbbc437b85a487c706dc6ec5437d3692033055bdece0f9839",
+      "warddisk.md": "25494682065b52532227bea84d07ebde9d4d2a3a974e89cba76daae82ab6b1af",
+      "wardweight.md": "a96b6c38fb74c9bb3eab6fe7711f50f0920ddcd6f973227c9190fdfa523d45b0"
+    },
+    "requires": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "B01",
+      "B02",
+      "B03",
+      "B04",
+      "B05",
+      "B06",
+      "B07",
+      "B08.1",
+      "B08.2.1",
+      "B08.2.2.1",
+      "B08.2.2.2",
+      "B08.3.1",
+      "B08.3.2",
+      "B08.3.3",
+      "B08.3.4",
+      "B08.3.5",
+      "B08.3.6",
+      "B08.4",
+      "B08.5",
+      "B09",
+      "B10",
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14.1",
+      "C14.2",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "D01.1",
+      "D02.1",
+      "D02.2",
+      "D03.1",
+      "D03.2.1",
+      "D03.2.2",
+      "D04.1",
+      "D04.2",
+      "D05",
+      "D06.1",
+      "D06.2",
+      "D07.1",
+      "D07.2",
+      "D08",
+      "D09",
+      "D10.1",
+      "D10.2",
+      "D11",
+      "D12",
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07.1",
+      "E07.2",
+      "E08.1",
+      "E08.2",
+      "E09",
+      "E10.1",
+      "E10.2",
+      "E11",
+      "E12.1",
+      "E12.2",
+      "E13.1",
+      "E13.2",
+      "E14.1",
+      "E14.2",
+      "E15.1",
+      "E15.2",
+      "E16.1",
+      "E16.2",
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F07",
+      "F08",
+      "F09"
+    ],
+    "section": "residual \u00a7\u00a71\u20134, uncut \u00a7\u00a71\u20132, sharp \u00a7\u00a71\u20134 and all cited estimates in the attached proofs. The separate opposite-line estimate is confined to the elementary zero-mass test."
+  },
+  "D02.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "lines.md": "aa2b96a72fe8a446814efff0303535257146cee7192b9a52ab5d02fa5c3f36d2",
+      "spectral.md": "b12308f49f6100eddc40c9e872dbb499df42ed9cef5da4986c9d968231c94c43"
+    },
+    "requires": [
+      "D01.1",
+      "C06"
+    ],
+    "section": "spectral \u00a7\u00a71\u20134, elementary unmodified rows, nested physical block means, separated odd groups, shared graph and higher determinants."
+  },
+  "D02.2": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "connectors.md": "a1090ef3f5a8f80d6229b9648d007c3443fd7fa44bf03d51d4d09ded1cdabfdb",
+      "continuation.md": "b6c0b5da06ffe9b3ade48c8f6d7be116af6329500489136ed80e2014c59eb154",
+      "graph.md": "e26896727f5ade120ff8dbce88f202327b0199abf3af67630cf0ef787488eec3",
+      "incident.md": "8fe6abe216edc14f7a0374b59cdcf25b04d802d25d27ab7b3feb54527fcd29d7",
+      "joint.md": "830935ea20ea5af23e45ca137fa88c4eb679e3530b86a57f0463a5550228ab0f",
+      "matching.md": "3ee739226dc42226185c7dd571052f7d1d0e0217729fa9f0db45a12e43bb4b32",
+      "resolution.md": "7989c89ebc5b57efa8fa1059531f6cba8b8970fea6b64c8be4a470bc71e63b6c",
+      "surplus.md": "fafb95213842738bd79a4eefa8b8fc87476ef21411e22ecc4a1c472ccdcda976"
+    },
+    "requires": [
+      "B10",
+      "C17",
+      "C18",
+      "D02.1",
+      "D01.1"
+    ],
+    "section": "Resolution \u00a7\u00a71\u20133. Full fixed physical degree on the exact zero reference, 32 coordinates, all ordered contractions, independent d and f, four- and six-slot strata. Uses its own unfiltered compactness proof. D01.2 sharp cuts and the common residual transport are separate."
+  },
+  "D03.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "products.md": "798d2a5c98b1837654c3ca3f9dc70acdbbd8cf1a894d2722a6006d7133e68794",
+      "replacement.md": "bae55d75571f45a2a03ba767de12bda3ae5ef668f1699864b89c7b6b47d1bbea"
+    },
+    "requires": [
+      "D02.1",
+      "D04.1"
+    ],
+    "section": "Replacement \u00a7\u00a71\u20136 and products \u00a7\u00a71\u20135, joint local gluino polynomials and diagonal test"
+  },
+  "D03.2.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "differences.md": "2f93159f8a3d30d3753a28d328456108d8cead2ad34b8b24ac8614428eee2007"
+    },
+    "requires": [
+      "D03.1",
+      "E13.1"
+    ],
+    "section": "\u00a7\u00a71\u20134, ordered covariant derivatives and two joint colour witnesses"
+  },
+  "D03.2.2": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "deletions.md": "2f9601d1c9a2e0a322ffcaaeeeda5a1ab7589fc45a2ca4b878bcd56c67c34427",
+      "fixed.md": "6a1fe25a7bd3c91c74cc9f69483bc86f75d8476e5743f42f9d1a773635eaae54",
+      "freejets.md": "901a0063074369eff63ccda6a2a80040a7d343ae5399473001b7b7c4f41f4967",
+      "identification.md": "f8cd130dd84bdd322b51526bac4a3904346ce071801482916bb525462e3f4a95",
+      "nulls.md": "46f64ac04ec68afa1fd4b7b1e1dae533edc5bfdd821525b00ad26b191610c361",
+      "short.md": "f2ebc2b42c926047bca8a4869f286945ffc8946a92ab0f57d6d4479eeb5ffe43",
+      "short_rank.md": "af4443ecc83b791e9a1f3b093ff8c8fb4245fc7724a46cfe63619548e7712ce4",
+      "supercurrent.md": "796377e184d9cd49f8b2840aed9e314a5f9ca4b045809c1d74538d1adec804c9",
+      "wick.md": "be9b20b47da223d482f06f8fbd4382659568715b2b5c9996cf1517e0d4fcc014"
+    },
+    "requires": [
+      "D03.2.1",
+      "D04.2",
+      "D07.2",
+      "D10.2",
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E06"
+    ],
+    "section": "Identification \u00a7\u00a71\u20134, fixed \u00a7\u00a71\u20133, supercurrent \u00a7\u00a71\u20134, nulls \u00a7\u00a71\u20134, deletions \u00a7\u00a71\u20134, freejets \u00a7\u00a71\u20132 and short_rank \u00a7\u00a71\u20133 using short \u00a7\u00a71\u20133 and wick \u00a7\u00a71\u20134. Zero reference. Enlarged jet quotient, physical ranks, common lower comparison and the fixed physical coincidence scheme of D04.2 and D10.2. No equation-contact or charge credit."
+  },
+  "D04.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "spectral.md": "b12308f49f6100eddc40c9e872dbb499df42ed9cef5da4986c9d968231c94c43"
+    },
+    "requires": [
+      "D01.1",
+      "D02.1",
+      "D07.1"
+    ],
+    "section": "spectral \u00a7\u00a72\u20135, absolute convergence in joint spectral-list and graph variation, summable radii and full order identities."
+  },
+  "D04.2": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "common.md": "1336fef3d82d762d4f925f5e76c3de9a54ce5b6ceb9906360a3a78995fc5c590",
+      "descendants.md": "5c79d53529d620aef568fe0ce15f09682730c3036d216a728cbae45cac18d37b",
+      "extension.md": "280f3b749eae472600b705deb0dde5d9fecf1a788076629280059c310181c33e",
+      "jetlimits.md": "f450ebc626aa76ecdc83df3abcc24db2abc3dd499c63930df0eec95033c1a833",
+      "jetmaps.md": "a182ce12b0f8f26e594cc53eb1b1aac759999d13db94039d5c036510b85cae99",
+      "jetplanes.md": "bdaad09e47e8b1350583f8158e16c847b513d07fb969841ff6625a0b4eeeb23a",
+      "jets.md": "75e8b5d745fe66649d49fc17cad1e7cf07edde4d9c2b2c38b601574e7886ff71",
+      "orders.md": "9836527fd00579cab1bea11e4ee6055a51bb2c941da43f69a6918afb67a7604a",
+      "orderstep.md": "d0bb3237c206e6d2c773c4c776da16402b5a92d0d41137e0497c0b3c0fe63304",
+      "ordinary.md": "e9f5c02eb6cc1c188df2760f1d007cdb4ae76add7d3a4bcb087007cdae04bed6",
+      "planes.md": "366077e494740a6685f2885920acfe00909ab7436be0f10528ac0b1efd407592",
+      "protocol.md": "97d96baf6ea78960e15d0be1d384208da8cfb4ea6bf31b56357a5d9d1655fda5",
+      "ratio.md": "b5c3d19959d6872aa6b4f64254ed9a4fc36037d6e30f33c56b6fd92a417a2559",
+      "retained.md": "97ded8047716d275270c3e6847ad2d13852b053821fce29931cdd96c014b67ff",
+      "sewing.md": "2d13bb1f9fe425b0baa49f999685c082cab4d9cf90c069a3a646ac258ef1393d",
+      "tangent.md": "2f407ca231aac31bbc4e3c88d8f1048f47ca35d08d963274ba5d5f0c41ac57bc",
+      "whole.md": "f7e5dbccc80abcab6af78ec5d396c8042f1d21bfd4179b3f58ffa5d310fd58f4"
+    },
+    "requires": [
+      "C16",
+      "C17",
+      "C18",
+      "B08.5",
+      "B10",
+      "D02.2",
+      "D03.2.1",
+      "D04.1"
+    ],
+    "section": "protocol \u00a7\u00a71\u20133 and sewing \u00a7\u00a71\u20133, whole \u00a7\u00a71\u20133, planes \u00a7\u00a71\u20133. One prescription including adjoints at the massless reference."
+  },
+  "D05": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "bands.md": "d2149e498f8c44107f444d4afc4c52757c5d4905c59e7da831829447dbe57f5b",
+      "cycle.md": "dfe85d163e6fbe24fce9601f8b37f2331f5231b2a5ecf5cac135f36eddf05da9",
+      "kinetic.md": "1284cfca985c91f9e93e050fe5b3564fcf5323f4692779ab01e4ce7fa7607977",
+      "occupied.md": "d9a41d2f8bb3f4c4523211ad450db6160b0b08c9ccf4863918840a46dfb54fdb",
+      "resolution.md": "7989c89ebc5b57efa8fa1059531f6cba8b8970fea6b64c8be4a470bc71e63b6c",
+      "stationary.md": "cdc715bc33d6fe019ec9efa477a760bc94265434227117c19721e0efef8b8e09",
+      "surplus.md": "fafb95213842738bd79a4eefa8b8fc87476ef21411e22ecc4a1c472ccdcda976",
+      "vacuum.md": "3ccc40b4c07604a2f44c139adcce2c2bf09beefead5af1eadb00907d1b1d13c7",
+      "variation.md": "3fe83ed3d9c4c52ffef6772e404012e921e9e0fe4eed0b4d4d0176b7349d523a"
+    },
+    "requires": [
+      "A09",
+      "C16",
+      "B10",
+      "D02.2",
+      "D04.1",
+      "D03.2.2"
+    ],
+    "section": "Surplus \u00a7\u00a71\u20134 and resolution \u00a7\u00a71\u20133 for the charge-36 unit-period experiment. Cycle \u00a7\u00a71\u20134 gives the additional fixed pair of tests against every single-adjoint Wick comparison and direct Gaussian bilinear law through both limits. One weight only."
+  },
+  "D06.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "spectral.md": "b12308f49f6100eddc40c9e872dbb499df42ed9cef5da4986c9d968231c94c43",
+      "tiles.md": "bc20f0bd5f9aacdf5416be4e6ee5701636a94eb116b0ff36b0b7da888a36cd2d"
+    },
+    "requires": [
+      "D01.1"
+    ],
+    "section": "spectral \u00a75, tiles \u00a75, the two-type plane metric, strict nondegeneracy and continuous covariance."
+  },
+  "D06.2": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "contacts.md": "34105854a7b6497fb6aad0bd04ffa50a9050305ea461cf9e9a9880079a1b52a9",
+      "covariant.md": "82f9e352343c5f2910aaa3cf5ed88afcd6da0ca4bbc55145417227f2e116bbb5",
+      "exterior.md": "915a1655615f738a6358e68f7bc7e6e5420fbb59643dc9ab55ac090669bf10a5",
+      "grids.md": "9d3e4c4a3c0e6f3d294faf76dae00c4bc28cf521384182cb8ddf29b3e82e2440",
+      "inversion.md": "a39cd60acfd78c61c10d6e72a03541035ae2aef2c086d48c9505f2fd4b0e0e09",
+      "localmotion.md": "b37ac897a07334492e3d93f9d24f243739b5ebc8c13b4359751364a2d6232c34",
+      "low.md": "1776c50006107afb6c87300be672047193ea883d0e42e9db61076f26097c11bd",
+      "magnetic.md": "40163ba4ff9e6b18b1a5b7d0ef49c1a332bc8c9cd86edb4ff9215c2c83d1fc56",
+      "many.md": "bb3f25fe8a20bb3c2b137d482b77be78f8cdf65282a03c2af88d31c3d013915f",
+      "motion.md": "dd6940722ec8d325b39192ed02ddc034049ce43c53253c8904b52f2e0dd363f3",
+      "nested.md": "5866372d4b892ab2e90327c992426d62a660f7b77fbf92a8c98bb8010de9e301",
+      "onecontact.md": "98f8a135cd611aef650263359b372fbc883749b74667464ce4d504b830d9e439",
+      "periodic.md": "c6fe0d1f15d9721cca04541c360ea04badb7d295e5990163ddb6d906342b41be",
+      "quadrants.md": "57afe6dc195900edce1e03ba77709c973e496435f17f703db0837c5c7ca61a07",
+      "scale.md": "d8dbd14c8b5e67bc5d82c8878e5517d9ed75a1722c5c588ffae7aea2291d3e11",
+      "selection.md": "ff7bd3087e1472be0052a5c24f4939915fe33ec73794ed0eece728ad523fa821",
+      "shells.md": "d2457498bf39ade9948d06381dd35c47ccf805a1ab0b97fdbf88dd00a093fb24",
+      "sign.md": "43463df1495efbc28338ec8cce99a7295da9a16f4e08f08633f0668acf08e004",
+      "singleangles.md": "2c136aeec37cfd84d048aa4b10b511f5a3ee10accdc1f5981ccde6d23e4be94a",
+      "singlecone.md": "757b2c31f0fcfbeb751f19b738842d80bac1d21a9fdd3dacafbcb10fc06444f8",
+      "tails.md": "c79560424dbc32dd221d30840a222b8948f7a5906a006b659bbfe30581a1e6ce",
+      "tensor.md": "8d3afe4ef2298f29d70d7192412de490607bd8c91a6d0cd2c6a45b0e3ab353e6"
+    },
+    "requires": [
+      "C13",
+      "D03.2.2",
+      "D04.2",
+      "D05",
+      "D06.1",
+      "D07.2",
+      "D10.2",
+      "E01"
+    ],
+    "section": "motion \u00a7\u00a71\u20134 on the four-space limit at the selected zero reference. Includes the finite gauge and wave correction, full Spin(4) law on representatives and the inverse contact change on original variables. The 21 measured columns mix by localmotion (2). A rigid motion transports the common physical system including the seam conventions. Internal integration histories remain fixed auxiliary data."
+  },
+  "D07.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "spectral.md": "b12308f49f6100eddc40c9e872dbb499df42ed9cef5da4986c9d968231c94c43"
+    },
+    "requires": [
+      "D01.1",
+      "D06.1",
+      "B04",
+      "B06"
+    ],
+    "section": "spectral \u00a75, strict positive-time representatives, signs, separate corrections and exact vacuum quotient."
+  },
+  "D07.2": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "jetlimits.md": "f450ebc626aa76ecdc83df3abcc24db2abc3dd499c63930df0eec95033c1a833",
+      "jetplanes.md": "bdaad09e47e8b1350583f8158e16c847b513d07fb969841ff6625a0b4eeeb23a",
+      "planes.md": "366077e494740a6685f2885920acfe00909ab7436be0f10528ac0b1efd407592",
+      "protocol.md": "97d96baf6ea78960e15d0be1d384208da8cfb4ea6bf31b56357a5d9d1655fda5"
+    },
+    "requires": [
+      "B02",
+      "B03",
+      "D04.2",
+      "D07.1"
+    ],
+    "section": "planes \u00a7\u00a71\u20133 and jetplanes \u00a7\u00a71\u20134, jetlimits \u00a75, protocol \u00a7\u00a71\u20133. Both parities and the full joint source convention at zero mass."
+  },
+  "D08": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "fullcone.md": "0987c838069be0b9245cbae670827d4004138b5995715beca06bb57b56b9a94c",
+      "jointspace.md": "b504345616ee1a7ebf1c6bd374bf314e01c543c1edd88e98340ee23a78baf2c6",
+      "lorentz.md": "64ff475c6286c22cec731e6139afa6e9337ddfa3293e000b8ecd83dbb9c7ac68"
+    },
+    "requires": [
+      "D11",
+      "D03.2.2",
+      "D04.2",
+      "D06.2",
+      "D07.2",
+      "D10.2"
+    ],
+    "section": "jointspace \u00a7\u00a71\u20134 on the entire physical form, fullcone \u00a7\u00a71\u20133 and lorentz \u00a7\u00a71\u20133 for the positive translations and continued Lorentz action"
+  },
+  "D09": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "cluster.md": "2a657a0c42973af4b86d34b4f5bffc70f9b1a75cd2cbbb48a69fa595135fe2ff",
+      "density.md": "ae58f3082e10732af2403d0e6ee340134a5c6bedc46d8af36a213f2a79ad1b4e",
+      "energy.md": "dda7141a04ebb698025ffd5141cdb9523f5eba45bf7927b94a8d930ce5e1fbc8",
+      "locality.md": "de673f6ead2e3b2bc8a77d1e5b54ed28f1fba23e7172ba7477fa991cbe0c2cbd"
+    },
+    "requires": [
+      "D03.2.2",
+      "D08",
+      "E09"
+    ],
+    "section": "energy \u00a7\u00a71\u20134, cluster \u00a7\u00a71\u20133, density \u00a7\u00a71\u20133 and locality \u00a7\u00a71\u20134 for every finite top, including the graded exchange, domains and the separate status of electric generators"
+  },
+  "D10.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "spectral.md": "b12308f49f6100eddc40c9e872dbb499df42ed9cef5da4986c9d968231c94c43",
+      "tiles.md": "bc20f0bd5f9aacdf5416be4e6ee5701636a94eb116b0ff36b0b7da888a36cd2d"
+    },
+    "requires": [
+      "D01.1"
+    ],
+    "section": "spectral \u00a7\u00a73\u20135 with tiles \u00a7\u00a71\u20135, volume orders on unmarked local linear columns, through vanishing physical bare mass."
+  },
+  "D10.2": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "jetlimits.md": "f450ebc626aa76ecdc83df3abcc24db2abc3dd499c63930df0eec95033c1a833",
+      "protocol.md": "97d96baf6ea78960e15d0be1d384208da8cfb4ea6bf31b56357a5d9d1655fda5",
+      "sewing.md": "2d13bb1f9fe425b0baa49f999685c082cab4d9cf90c069a3a646ac258ef1393d",
+      "whole.md": "f7e5dbccc80abcab6af78ec5d396c8042f1d21bfd4179b3f58ffa5d310fd58f4"
+    },
+    "requires": [
+      "D04.2",
+      "D07.2",
+      "D10.1"
+    ],
+    "section": "whole \u00a7\u00a71\u20133 with sewing \u00a7\u00a71\u20133 and jetlimits \u00a7\u00a71\u20135. Cutoff first at fixed side, then selected periods, all integrated ranks at zero mass."
+  },
+  "D11": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "background.md": "c5fa81c93816b79acd5852b4a8f2e511f873f8b0f9a38bfd28011188f9ecbe7b",
+      "cycle.md": "dfe85d163e6fbe24fce9601f8b37f2331f5231b2a5ecf5cac135f36eddf05da9",
+      "data.md": "ce9745ca4f4f520e21bf501a272d698129e3b9bccea8a5654a9474267bd4c3df",
+      "sectorscalar.md": "ae9b587f52a586587f7d3b3ad10898ba82f624afd88db7438a9a22ac6f691ad5"
+    },
+    "requires": [
+      "D05",
+      "D06.2",
+      "D07.2",
+      "D10.2",
+      "B08.5",
+      "C14.1",
+      "A09",
+      "B08.4"
+    ],
+    "section": "data \u00a7\u00a71\u20134 with background \u00a7\u00a71\u20134 and sectorscalar \u00a7\u00a71\u20133 on the selected zero-angle joint law, including cycle \u00a7\u00a71\u20134 at fixed physical distances and the separate 729 external responses"
+  },
+  "D12": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "center.md": "f6e22cb8ce08324d070c691cee9d29d52451a512346b992e15095337e6778398",
+      "phase.md": "b83b438c0c6ba0ac47b4f621cb5d49703ff3271a1ec929ec4fd6dfe19e160059",
+      "prepare.md": "2c1932a660110b081ef8bc270c764482e874996155c3a947ccb22863c186a5cd",
+      "sector.md": "d474b114a275fb4041680ce5922b793ecdaa955af1fe37fdd5b78d3f632ff795"
+    },
+    "requires": [
+      "D08",
+      "D09",
+      "D11",
+      "D05",
+      "E09"
+    ],
+    "section": "Center \u00a7\u00a71\u20133, phase \u00a7\u00a71\u20134, sector \u00a7\u00a71\u20133 and prepare \u00a7\u00a71\u20132. Supported positive-energy sector for all singlets on the zero reference, infrared class and compact exterior preparation. Norm convergence of its spatial charges is a separate F condition."
+  },
+  "E01": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "mixing.md": "23b43310cd753acbe38e04d01ed670c6cd9de01a5581b087e3475a1d952d05d0"
+    },
+    "requires": [
+      "A09"
+    ],
+    "section": "\u00a7\u00a71\u20133, complete AP shape table, both cubic tensors and order-six selection"
+  },
+  "E02": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "ward.md": "9eecb9a35cdd4f6142b3ba5a0a4bb2e03fce7827e5120aa650c32b1487a1942b"
+    },
+    "requires": [
+      "A09",
+      "C04",
+      "E01"
+    ],
+    "section": "\u00a7\u00a71\u20132, actual separated force identity and two-source endpoint"
+  },
+  "E03": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "ward.md": "9eecb9a35cdd4f6142b3ba5a0a4bb2e03fce7827e5120aa650c32b1487a1942b"
+    },
+    "requires": [
+      "E02",
+      "E01"
+    ],
+    "section": "\u00a72, opposite AP momenta and quantitative vacuum subtraction"
+  },
+  "E04": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "ward.md": "9eecb9a35cdd4f6142b3ba5a0a4bb2e03fce7827e5120aa650c32b1487a1942b"
+    },
+    "requires": [
+      "E02",
+      "C03"
+    ],
+    "section": "\u00a73, full lifted derivative and actual single-link witness"
+  },
+  "E05": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "subtraction.md": "d1949c039aaa838dd9d28c47f177f199f11ec707b6f1e02a13bb49de586b7cdf"
+    },
+    "requires": [
+      "E03",
+      "C04"
+    ],
+    "section": "\u00a7\u00a71\u20133, local high current pair and unchanged retained term"
+  },
+  "E06": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "ward.md": "9eecb9a35cdd4f6142b3ba5a0a4bb2e03fce7827e5120aa650c32b1487a1942b"
+    },
+    "requires": [
+      "E02",
+      "E04"
+    ],
+    "section": "\u00a74, arbitrary AP spin parameter and finite defect"
+  },
+  "E07.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "breakings.md": "f039d2d5f8eee65d54a391b6cc6693f33af59820347dcc577c15bce5d8eb3fd1",
+      "first.md": "04d6af0ee41082f595c0e0cafda19d3762ef1657f73e41fa3f8c5428b6a46b7c",
+      "poles.md": "dd2cd96c3f861d3a46941573a999eb8e09d9e05024c713b01074935e0ed5e23d"
+    },
+    "requires": [
+      "E06",
+      "E10.1",
+      "D03.2.1"
+    ],
+    "section": "Breakings \u00a7\u00a71\u20135 for r=1, poles \u00a7\u00a71\u20132 and first \u00a72, full elementary variation with no extra operation at zero curvatures"
+  },
+  "E07.2": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "assignments.md": "0049165ae600c2bdf0a88b48a9c29c9ec6b314a5565873b7cc71c78bdfb39350",
+      "bareflux.md": "7913523129ad580bf854972f4ba8418017962a77182c550c127b6e26b91768fc",
+      "criticaldefect.md": "070965eae695bce7d9c78e010e577bd08b8cef1018e9a3e8b68aac84600b6f47",
+      "detector.md": "74c062d35ee799dd0b98b2c91432f313e6179eb71ff1cc86a78536900b2fa38d",
+      "edgejets.md": "298cb57ff6a05ece34a6e236e9d5f01588deed91faef855edd374720f8f6d608",
+      "hard.md": "3daf9e231680030df6816474e5d7c032fc8c0a32cdf8d10f85382ff508bcd8d7",
+      "incidences.md": "84f9f987a4c3362e931a0d3d2acb98c075ed9170d9a869510a5859e7f59686f2",
+      "incurl.md": "fccbfb716888e25b93be72e87a1207da60b4daf401514d0090f866e52476867e",
+      "inspection.md": "cc2f5e52ee5327c20525b55ab956ac59f88d4f137ecf7d7f6ba3e1fe23227270",
+      "isolated.md": "8e282345d3d0b446869f51787a36afc0b50b510b9b086da4f94d1e600e1b5f09",
+      "multiple.md": "f6ed66b23c744511cdd89549fabe53760921499e846508a36114fc74ab0b29a6",
+      "onesite.md": "838559022aa24de158d13c023e0c9207bdb6414c6bf08699c5997d9f66c57748",
+      "passive.md": "4e114a2f69da3783258c591a166a58c37b1e4352b75e535bc8c8b7667a03cf7a",
+      "passiveproduct.md": "b7ea678758974c38e32ca8db79d9fe1a7087e1cb90d6a1ddb0f07aff301e9008",
+      "pathlog.md": "bfad2522624ef1ea37b9736ff84505ebe33462467972e4b2ef3fb2a5181c7e67",
+      "raytensor.md": "a7aa7a3dfbfc233134e1928db7df734bb1794603137f9ea7e2783bee60d04cb8",
+      "release.md": "223fdab2ced3b3cb232fabb0488527df19cf410866a2e0ebf45a5b515600d2db",
+      "sixweights.md": "c01316d46c6633a1b604a32badbffe298fcd0c997118912c23c0000eb1d7fe92",
+      "walks.md": "f61249cebc21569691fff8856af137bd367a4b8eb26ae472b2d54e3c9994019f"
+    },
+    "requires": [
+      "B08.5",
+      "C14.2",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "D06.2",
+      "D10.2",
+      "D12",
+      "E07.1",
+      "E08.1",
+      "E09",
+      "E11",
+      "E14.2"
+    ],
+    "section": "criticaldefect \u00a7\u00a71\u20135 with assignments \u00a7\u00a71\u20135 and multiple \u00a7\u00a71\u20134 on each common subset, simultaneous defects and rough rows at m=0"
+  },
+  "E08.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "breakings.md": "f039d2d5f8eee65d54a391b6cc6693f33af59820347dcc577c15bce5d8eb3fd1",
+      "poles.md": "dd2cd96c3f861d3a46941573a999eb8e09d9e05024c713b01074935e0ed5e23d"
+    },
+    "requires": [
+      "E07.1"
+    ],
+    "section": "Breakings \u00a7\u00a71\u20135 at every fixed order, poles \u00a73 including all crossed contractions"
+  },
+  "E08.2": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "allocation.md": "48d39d23459915685f125e8c83982d38fe513f8d9dd25f35e0dd7bc4d95f8d07",
+      "criticaldefect.md": "070965eae695bce7d9c78e010e577bd08b8cef1018e9a3e8b68aac84600b6f47",
+      "edgejets.md": "298cb57ff6a05ece34a6e236e9d5f01588deed91faef855edd374720f8f6d608",
+      "elementary.md": "e55d76b882e8ea459f2b9a1ba429838bfc73ec18f7530d6219a86b494759bf4b",
+      "equations.md": "44bdef5e53e5164340a77fc8ea43acf52b6b87f6b7c835f18748bfbbcb032407",
+      "isolated.md": "8e282345d3d0b446869f51787a36afc0b50b510b9b086da4f94d1e600e1b5f09",
+      "marked.md": "408eb121768e16323856ff5093e0d8fde64fdb0a965886f0e06ead4e5a599792",
+      "multiple.md": "f6ed66b23c744511cdd89549fabe53760921499e846508a36114fc74ab0b29a6",
+      "twomarks.md": "f1a047d397db6e95ffe6bebfa772d25423edbed74e0b02e7a0919de82249b346"
+    },
+    "requires": [
+      "E08.1",
+      "E07.2",
+      "E01",
+      "E06",
+      "C13",
+      "C17",
+      "C18",
+      "E09",
+      "E11",
+      "E12.1",
+      "E14.2",
+      "D10.2"
+    ],
+    "section": "equations \u00a73, multiple \u00a7\u00a71\u20134, criticaldefect \u00a7\u00a71\u20135 with the two independent original row calculations, their simultaneous source convention and elementary finite parts in marked, allocation, elementary and twomarks. Includes the lifted incidence and conditional output at m=0."
+  },
+  "E09": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "identification.md": "f8cd130dd84bdd322b51526bac4a3904346ce071801482916bb525462e3f4a95",
+      "low.md": "1776c50006107afb6c87300be672047193ea883d0e42e9db61076f26097c11bd",
+      "normalization.md": "25580c4dc8f5b31de036ebb8be3f365f941e59fad7cf0dbffd21c6b3b3200407",
+      "supercurrent.md": "796377e184d9cd49f8b2840aed9e314a5f9ca4b045809c1d74538d1adec804c9"
+    },
+    "requires": [
+      "B08.5",
+      "D03.2.2",
+      "D04.2",
+      "D06.2",
+      "D08",
+      "E05",
+      "E08.1"
+    ],
+    "section": "normalization \u00a7\u00a71\u20133 using low \u00a72, supercurrent \u00a7\u00a71\u20134 and identification \u00a7\u00a73\u20134 at the calibrated reference. The conserved direction is constructed directly by the two raw projected equations"
+  },
+  "E10.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "forces.md": "332ceac08447cad4bfc411f31004f6127353c9c7b03f063b66c826977a40770f"
+    },
+    "requires": [
+      "D03.1",
+      "E03"
+    ],
+    "section": "\u00a7\u00a71\u20133, bare forces and ordered physical edge Hessian"
+  },
+  "E10.2": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "contacts.md": "34105854a7b6497fb6aad0bd04ffa50a9050305ea461cf9e9a9880079a1b52a9",
+      "deletions.md": "2f9601d1c9a2e0a322ffcaaeeeda5a1ab7589fc45a2ca4b878bcd56c67c34427",
+      "edgejets.md": "298cb57ff6a05ece34a6e236e9d5f01588deed91faef855edd374720f8f6d608",
+      "equations.md": "44bdef5e53e5164340a77fc8ea43acf52b6b87f6b7c835f18748bfbbcb032407",
+      "incidences.md": "84f9f987a4c3362e931a0d3d2acb98c075ed9170d9a869510a5859e7f59686f2",
+      "isolated.md": "8e282345d3d0b446869f51787a36afc0b50b510b9b086da4f94d1e600e1b5f09",
+      "many.md": "bb3f25fe8a20bb3c2b137d482b77be78f8cdf65282a03c2af88d31c3d013915f",
+      "marked.md": "408eb121768e16323856ff5093e0d8fde64fdb0a965886f0e06ead4e5a599792",
+      "twomarks.md": "f1a047d397db6e95ffe6bebfa772d25423edbed74e0b02e7a0919de82249b346"
+    },
+    "requires": [
+      "E10.1",
+      "E08.2",
+      "E06",
+      "D04.2",
+      "D03.2.2",
+      "E14.2"
+    ],
+    "section": "equations \u00a7\u00a71\u20132 with the complete incident sets of marked \u00a7\u00a71\u20134, separate site, bond and physical contacts in incidences, edgejets and isolated, and both allocations of twomarks on the current channel. Zero reference."
+  },
+  "E11": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "nulls.md": "46f64ac04ec68afa1fd4b7b1e1dae533edc5bfdd821525b00ad26b191610c361",
+      "separated.md": "6d06ec19e0d2500056a6b139d9c48939c6822e98689475f37190feea6ae6796c",
+      "sewing.md": "2d13bb1f9fe425b0baa49f999685c082cab4d9cf90c069a3a646ac258ef1393d",
+      "supercurrent.md": "796377e184d9cd49f8b2840aed9e314a5f9ca4b045809c1d74538d1adec804c9",
+      "whole.md": "f7e5dbccc80abcab6af78ec5d396c8042f1d21bfd4179b3f58ffa5d310fd58f4"
+    },
+    "requires": [
+      "D03.2.2",
+      "D06.2",
+      "D10.2",
+      "D12",
+      "E07.1",
+      "E09",
+      "E10.1",
+      "E15.1"
+    ],
+    "section": "Direct proof \u00a7\u00a71\u20132 on the common zero reference. Both chiralities beside arbitrary fixed lists with a positive margin, including measured and auxiliary probes and all saturations. The nonseparated defect and equation gates remain separate."
+  },
+  "E12.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "breakings.md": "f039d2d5f8eee65d54a391b6cc6693f33af59820347dcc577c15bce5d8eb3fd1",
+      "first.md": "04d6af0ee41082f595c0e0cafda19d3762ef1657f73e41fa3f8c5428b6a46b7c"
+    },
+    "requires": [
+      "E07.1",
+      "E13.1"
+    ],
+    "section": "First \u00a7\u00a71\u20132 with composite spectators, breakings \u00a7\u00a71\u20135 for one insertion"
+  },
+  "E12.2": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "allocation.md": "48d39d23459915685f125e8c83982d38fe513f8d9dd25f35e0dd7bc4d95f8d07",
+      "elementary.md": "e55d76b882e8ea459f2b9a1ba429838bfc73ec18f7530d6219a86b494759bf4b",
+      "equations.md": "44bdef5e53e5164340a77fc8ea43acf52b6b87f6b7c835f18748bfbbcb032407",
+      "marked.md": "408eb121768e16323856ff5093e0d8fde64fdb0a965886f0e06ead4e5a599792",
+      "twomarks.md": "f1a047d397db6e95ffe6bebfa772d25423edbed74e0b02e7a0919de82249b346"
+    },
+    "requires": [
+      "E12.1",
+      "E09",
+      "E10.2",
+      "E11",
+      "E14.2",
+      "D12"
+    ],
+    "section": "marked \u00a7\u00a71\u20134 and allocation \u00a7\u00a71\u20133 on the full physical labels, elementary \u00a7\u00a71\u20133 and twomarks \u00a7\u00a71\u20133 for every measured mark, including the separate contact compensation, unit and conditional classes at m=0."
+  },
+  "E13.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "products.md": "798d2a5c98b1837654c3ca3f9dc70acdbbd8cf1a894d2722a6006d7133e68794"
+    },
+    "requires": [
+      "D03.1",
+      "E02"
+    ],
+    "section": "\u00a7\u00a71\u20136, arbitrary ordered currents, raw projected lower bound and nonzero mixed contact"
+  },
+  "E13.2": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "contacts.md": "34105854a7b6497fb6aad0bd04ffa50a9050305ea461cf9e9a9880079a1b52a9",
+      "currentpair.md": "48a0d86304721c1d6eaf531e423bfe3c41bf8ba40cc3425c479e23919f79bba5",
+      "nested.md": "5866372d4b892ab2e90327c992426d62a660f7b77fbf92a8c98bb8010de9e301",
+      "normalization.md": "25580c4dc8f5b31de036ebb8be3f365f941e59fad7cf0dbffd21c6b3b3200407",
+      "normalproducts.md": "b93bba985de8f56dec71877b5243e89e1740d6aff99a9f6612569659f8094c56",
+      "surface.md": "0258e832a0c0fbd9214fdb06ce4791b747d2c02d43c134a4a3c107aad4955dea",
+      "tensor.md": "8d3afe4ef2298f29d70d7192412de490607bd8c91a6d0cd2c6a45b0e3ab353e6",
+      "transpose.md": "02683f968e78a276b7355d9f836c523a277e2a3d65c864b592d96e2b01b4076e"
+    },
+    "requires": [
+      "E13.1",
+      "E12.2",
+      "E14.2",
+      "E15.2",
+      "E09",
+      "E10.2",
+      "E11",
+      "D06.2",
+      "D09"
+    ],
+    "section": "currentpair \u00a7\u00a71\u20133, (1)\u2013(3) with tensor (4)\u2013(5) and physical pair factor two. On every incident subset use nested (1)\u2013(5), transpose (1)\u2013(3) and normalproducts (2)\u2013(7) after the invariant pair substitution."
+  },
+  "E14.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "stress.md": "5fada525cfc7f921dff61b34eafc4372b95e09ec5017db716e8c493bb4f1985c"
+    },
+    "requires": [
+      "D03.2.1",
+      "E12.1"
+    ],
+    "section": "\u00a7\u00a71\u20134, all four displacement contacts, finite Haar and ordering terms"
+  },
+  "E14.2": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "momentum.md": "d823b2882b2315b13b9058ebbedd0db6b8ba7c2012024469c2418c8c964c44b7",
+      "nested.md": "5866372d4b892ab2e90327c992426d62a660f7b77fbf92a8c98bb8010de9e301",
+      "real.md": "6cdf75741dd6a23f03dc74df1a13cb24648b31516c2b4e2ac527832c5b99b49b",
+      "selection.md": "ff7bd3087e1472be0052a5c24f4939915fe33ec73794ed0eece728ad523fa821",
+      "tensor.md": "8d3afe4ef2298f29d70d7192412de490607bd8c91a6d0cd2c6a45b0e3ab353e6",
+      "translations.md": "aa0c5a9affb230c39189a1c05efdb650152f1fdad80ff3535291cb127f2ad04a"
+    },
+    "requires": [
+      "E14.1",
+      "D08",
+      "D09",
+      "D12",
+      "E09",
+      "E11",
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05"
+    ],
+    "section": "Normalized symmetric tensor, both improvement directions and all polynomial and measured-frame translation contacts. Momentum \u00a7\u00a71\u20132, translations \u00a7\u00a71\u20133, real \u00a7\u00a71\u20133. Physical core and full-space heat realizations with strong resolvent convergence at zero mass."
+  },
+  "E15.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "stress.md": "5fada525cfc7f921dff61b34eafc4372b95e09ec5017db716e8c493bb4f1985c"
+    },
+    "requires": [
+      "E14.1",
+      "E06"
+    ],
+    "section": "\u00a7\u00a71\u20133,5, both odd orderings, full link response, symmetric and asymmetric lifts"
+  },
+  "E15.2": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "anomalies.md": "2d11665768dd213e73eaf008806864e1deaa7f6d02805ee29733c7222d08f875",
+      "auxiliaryjets.md": "8ffd83ea4ca6e95ec2f9bfe1222881e960ad1962892ac985bc1f86b03c1b54c4",
+      "compression.md": "12f6e33930fcf97002c2c08b9a5bc2daeb834970701a2710fb4867424a7de95f",
+      "consistency.md": "f46eaa01cfac6dd9ca595b4c951685a7a59df7127218ea9d5666bafc9c93b347",
+      "criticaldefect.md": "070965eae695bce7d9c78e010e577bd08b8cef1018e9a3e8b68aac84600b6f47",
+      "descent.md": "b79e744ab9a3bfad3b2b0831187a240d3fddc03f73504dd3b174e8cddec6a7b6",
+      "equations.md": "44bdef5e53e5164340a77fc8ea43acf52b6b87f6b7c835f18748bfbbcb032407",
+      "finiteparts.md": "425b66315dfd4cef96b2233a05b348fe83df9490572cf84306c6d3ac11af7f77",
+      "hook.md": "78cf79eb669e9f67d2987d794cc66f464c263f90cb96ef4547dfd2a81c320f44",
+      "marked.md": "408eb121768e16323856ff5093e0d8fde64fdb0a965886f0e06ead4e5a599792",
+      "momenta.md": "f6874c97694a3e939df4bdc0c6cb340581547f0c019ba747e2051ec071277061",
+      "nonzero.md": "5d3e958e2c97294e5e036b284f567cbc9fe871acc636e786425dfb2aa2ad3936",
+      "normalproducts.md": "b93bba985de8f56dec71877b5243e89e1740d6aff99a9f6612569659f8094c56",
+      "ordered.md": "ed70baa7cffa041f04992de03ccee7e5aeb8ba1e4fb5fc025da68404461d2c77",
+      "residues.md": "856d7d32b9c220a28b163543837cd54b622e1b83bcff86b0ee789eb1eb2dc7f6",
+      "rim.md": "c1bf258e4a351853a56d89b96fe23675ca003820ba54f6456be7ec715315d3ff",
+      "ring.md": "53ff285346879e5b75bfbb560426c838fd54ef544351d49861f68b3791d622b9",
+      "sixmodes.md": "d527369fe3c3b8af0736595ddfc17d18e384187f2b9577a09fea033380589d04",
+      "surface.md": "0258e832a0c0fbd9214fdb06ce4791b747d2c02d43c134a4a3c107aad4955dea",
+      "threshold.md": "f0ebd5ee9bffbab4cd89a097016140586a779b30b5deed8dc5a5049f0a43a1f7",
+      "transpose.md": "02683f968e78a276b7355d9f836c523a277e2a3d65c864b592d96e2b01b4076e",
+      "triple.md": "3e3c7c2d51732ff0e365d0e9aeddb72053944be64beeb6afec90c608682a0055"
+    },
+    "requires": [
+      "E15.1",
+      "E06",
+      "E07.2",
+      "E08.2",
+      "E09",
+      "E10.2",
+      "E11",
+      "E12.2",
+      "E14.2",
+      "E16.1",
+      "D03.2.2",
+      "D05",
+      "D08",
+      "D09",
+      "D11",
+      "D12",
+      "A09",
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "F07"
+    ],
+    "section": "consistency \u00a7\u00a71\u20133 and its full chain. Transpose \u00a7\u00a71\u20133 on original coefficients, compression through threshold for the common disk, momenta and normalproducts (1)\u2013(7) including the added physical equation columns of auxiliaryjets, residues and anomalies at all ranks. No independent threshold assumption."
+  },
+  "E16.1": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "ordered.md": "ed70baa7cffa041f04992de03ccee7e5aeb8ba1e4fb5fc025da68404461d2c77"
+    },
+    "requires": [
+      "E08.1",
+      "E12.1",
+      "E15.1"
+    ],
+    "section": "\u00a7\u00a71\u20135, ordered action blocks through the marked stress identity"
+  },
+  "E16.2": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "anomalies.md": "2d11665768dd213e73eaf008806864e1deaa7f6d02805ee29733c7222d08f875",
+      "assignments.md": "0049165ae600c2bdf0a88b48a9c29c9ec6b314a5565873b7cc71c78bdfb39350",
+      "consistency.md": "f46eaa01cfac6dd9ca595b4c951685a7a59df7127218ea9d5666bafc9c93b347",
+      "currentpair.md": "48a0d86304721c1d6eaf531e423bfe3c41bf8ba40cc3425c479e23919f79bba5",
+      "equations.md": "44bdef5e53e5164340a77fc8ea43acf52b6b87f6b7c835f18748bfbbcb032407",
+      "family.md": "ed5d570ec15ad4b064483041391a0483a84ed99fede2b4e503b9b509935c21fa",
+      "momenta.md": "f6874c97694a3e939df4bdc0c6cb340581547f0c019ba747e2051ec071277061",
+      "normalproducts.md": "b93bba985de8f56dec71877b5243e89e1740d6aff99a9f6612569659f8094c56",
+      "ordered.md": "ed70baa7cffa041f04992de03ccee7e5aeb8ba1e4fb5fc025da68404461d2c77",
+      "transpose.md": "02683f968e78a276b7355d9f836c523a277e2a3d65c864b592d96e2b01b4076e",
+      "triplehit.md": "e89d0d50110744e17bc22c3197fc87a5f0ddf6873fed5cf7f943c97bce62d175",
+      "twomarks.md": "f1a047d397db6e95ffe6bebfa772d25423edbed74e0b02e7a0919de82249b346"
+    },
+    "requires": [
+      "E16.1",
+      "E11",
+      "E12.2",
+      "E13.2",
+      "E14.2",
+      "E15.2",
+      "E08.2",
+      "E10.2",
+      "E09",
+      "D06.2",
+      "D08",
+      "D12"
+    ],
+    "section": "family \u00a7\u00a71\u20133 all polynomial, measured and marked inputs, original ordered changes in transpose and the mixed triple of triplehit (1)\u2013(3). Includes normalproducts (6), physical normalization, projection and phase preparation."
+  },
+  "F01": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "plateau.md": "df4221784c18093c36ed9a61316a485bd1f38d771f2618df9c7f2512e631652b"
+    },
+    "requires": [
+      "D09",
+      "D12",
+      "E09"
+    ],
+    "section": "Both localized chiral families with original normalization, graph estimates (2) and local action (3) in the selected phase."
+  },
+  "F02": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "filter.md": "2f4fbe3dc67b946c4549e0ed36c91d3a7fa2925d11e8cb989be8b395fdafa504"
+    },
+    "requires": [
+      "F01",
+      "D12",
+      "E11"
+    ],
+    "section": "\u00a7\u00a71\u20133 direct spectral domination by local commutators, explicit common complex compact time filter and strong estimates on the local core in all graph powers."
+  },
+  "F03": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "filter.md": "2f4fbe3dc67b946c4549e0ed36c91d3a7fa2925d11e8cb989be8b395fdafa504"
+    },
+    "requires": [
+      "F02",
+      "E11",
+      "D08"
+    ],
+    "section": "\u00a74 each individual spatial flux component, physical time independence and commutation."
+  },
+  "F04": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "domains.md": "6be139d62b2ff1e77eeb937aae8d4c3db2fc13990f33d931dd45f2d4c32b8f84"
+    },
+    "requires": [
+      "F02",
+      "D09"
+    ],
+    "section": "\u00a7\u00a71\u20132 actual adjoint pair and maximal heat domains, form intersections for arbitrary spinor combinations."
+  },
+  "F05": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "domains.md": "6be139d62b2ff1e77eeb937aae8d4c3db2fc13990f33d931dd45f2d4c32b8f84",
+      "filter.md": "2f4fbe3dc67b946c4549e0ed36c91d3a7fa2925d11e8cb989be8b395fdafa504"
+    },
+    "requires": [
+      "F03",
+      "F04",
+      "D09"
+    ],
+    "section": "\u00a72 invariant compact polynomial core with quantitative products at distinct separated radii, using the previously proved vacuum input."
+  },
+  "F06": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "action.md": "682d4368bad6e647d5d5b4287daf5c18a492eb61315cae7d5b76426c648d1275",
+      "domains.md": "6be139d62b2ff1e77eeb937aae8d4c3db2fc13990f33d931dd45f2d4c32b8f84",
+      "family.md": "ed5d570ec15ad4b064483041391a0483a84ed99fede2b4e503b9b509935c21fa",
+      "fullcone.md": "0987c838069be0b9245cbae670827d4004138b5995715beca06bb57b56b9a94c",
+      "locality.md": "de673f6ead2e3b2bc8a77d1e5b54ed28f1fba23e7172ba7477fa991cbe0c2cbd",
+      "phase.md": "b83b438c0c6ba0ac47b4f621cb5d49703ff3271a1ec929ec4fd6dfe19e160059",
+      "plateau.md": "df4221784c18093c36ed9a61316a485bd1f38d771f2618df9c7f2512e631652b"
+    },
+    "requires": [
+      "F05",
+      "E12.2",
+      "E16.2",
+      "E09",
+      "D08",
+      "D09",
+      "D12"
+    ],
+    "section": "action \u00a7\u00a71\u20133, locality (3), plateau (3), fullcone \u00a73 with family \u00a72. Both original marked rows, arbitrary local singlets and the whole generated algebra in the selected space."
+  },
+  "F07": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "domains.md": "6be139d62b2ff1e77eeb937aae8d4c3db2fc13990f33d931dd45f2d4c32b8f84",
+      "lorentz.md": "64ff475c6286c22cec731e6139afa6e9337ddfa3293e000b8ecd83dbb9c7ac68",
+      "phase.md": "b83b438c0c6ba0ac47b4f621cb5d49703ff3271a1ec929ec4fd6dfe19e160059"
+    },
+    "requires": [
+      "F05",
+      "D08",
+      "E14.2"
+    ],
+    "section": "Weyl and conjugate rows on their transported maximal domains in domains \u00a73, infinitesimal translations and the local graph core used for the stress."
+  },
+  "F08": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "action.md": "682d4368bad6e647d5d5b4287daf5c18a492eb61315cae7d5b76426c648d1275",
+      "brackets.md": "26d70d0976e7e2c0a4402685f9c8b8eabb4638236e63e25896cb6d25e41be723",
+      "currentpair.md": "48a0d86304721c1d6eaf531e423bfe3c41bf8ba40cc3425c479e23919f79bba5",
+      "domains.md": "6be139d62b2ff1e77eeb937aae8d4c3db2fc13990f33d931dd45f2d4c32b8f84",
+      "fullcone.md": "0987c838069be0b9245cbae670827d4004138b5995715beca06bb57b56b9a94c",
+      "momentum.md": "d823b2882b2315b13b9058ebbedd0db6b8ba7c2012024469c2418c8c964c44b7",
+      "real.md": "6cdf75741dd6a23f03dc74df1a13cb24648b31516c2b4e2ac527832c5b99b49b"
+    },
+    "requires": [
+      "F05",
+      "F06",
+      "F07",
+      "E13.2",
+      "E14.2",
+      "E16.2",
+      "E09",
+      "D08",
+      "D09",
+      "D12"
+    ],
+    "section": "brackets \u00a7\u00a71\u20132, currentpair (1), momentum (1)\u2013(4), real \u00a73, domains (1)\u2013(4), fullcone \u00a7\u00a71\u20132. The factor two, measured space, joint operator core and same generator group."
+  },
+  "F09": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "anomalies.md": "2d11665768dd213e73eaf008806864e1deaa7f6d02805ee29733c7222d08f875",
+      "brackets.md": "26d70d0976e7e2c0a4402685f9c8b8eabb4638236e63e25896cb6d25e41be723",
+      "currentpair.md": "48a0d86304721c1d6eaf531e423bfe3c41bf8ba40cc3425c479e23919f79bba5",
+      "domains.md": "6be139d62b2ff1e77eeb937aae8d4c3db2fc13990f33d931dd45f2d4c32b8f84",
+      "sector.md": "d474b114a275fb4041680ce5922b793ecdaa955af1fe37fdd5b78d3f632ff795",
+      "surface.md": "0258e832a0c0fbd9214fdb06ce4791b747d2c02d43c134a4a3c107aad4955dea"
+    },
+    "requires": [
+      "F05",
+      "F06",
+      "F07",
+      "F08",
+      "E13.2",
+      "E16.2",
+      "D11",
+      "D12"
+    ],
+    "section": "surface \u00a7\u00a71\u20132 and brackets \u00a72 with currentpair (2), both chiralities and adjoints, the nonzero charged derivatives and their graph limits only in the specified vacuum sector."
+  },
+  "F10": {
+    "author": "OpenAI Codex GPT-6 /root",
+    "files": {
+      "ground.md": "fc3b22cdbe1561325297ff97ed457554c46af6c35fef0f10a34334fef6b9a350",
+      "join.md": "19364b222488ba4d410b173d1490f8fca3533e5c2651086df07c3c57d43d3d86",
+      "sametime.md": "4e9ab519bbc957725389959fd6b1b96c8f93c133dbd5fc59e6c4fd43c43a16ba",
+      "sources.md": "a55c76099b53ddf72b95aefba8e21b51db896785e2220d9ddff07e52fc46e388"
+    },
+    "requires": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "B01",
+      "B02",
+      "B03",
+      "B04",
+      "B05",
+      "B06",
+      "B07",
+      "B08.1",
+      "B08.2.1",
+      "B08.2.2.1",
+      "B08.2.2.2",
+      "B08.3.1",
+      "B08.3.2",
+      "B08.3.3",
+      "B08.3.4",
+      "B08.3.5",
+      "B08.3.6",
+      "B08.4",
+      "B08.5",
+      "B09",
+      "B10",
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14.1",
+      "C14.2",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "D01.1",
+      "D01.2",
+      "D02.1",
+      "D02.2",
+      "D03.1",
+      "D03.2.1",
+      "D03.2.2",
+      "D04.1",
+      "D04.2",
+      "D05",
+      "D06.1",
+      "D06.2",
+      "D07.1",
+      "D07.2",
+      "D08",
+      "D09",
+      "D10.1",
+      "D10.2",
+      "D11",
+      "D12",
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07.1",
+      "E07.2",
+      "E08.1",
+      "E08.2",
+      "E09",
+      "E10.1",
+      "E10.2",
+      "E11",
+      "E12.1",
+      "E12.2",
+      "E13.1",
+      "E13.2",
+      "E14.1",
+      "E14.2",
+      "E15.1",
+      "E15.2",
+      "E16.1",
+      "E16.2",
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F07",
+      "F08",
+      "F09"
+    ],
+    "section": "Ground \u00a7\u00a71\u20133, join \u00a7\u00a71\u20135 and the cited input register. Vacuum on the physical generator domains and common AP witnesses under the indicated analytic inputs. Sametime \u00a7\u00a71\u20133 gives an additional joint limit after E15.2."
+  }
+}
