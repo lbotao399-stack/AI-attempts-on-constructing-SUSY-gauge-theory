@@ -51,6 +51,16 @@ theorem actualExplicitEAlternativeRepSomeJan02(remote:Bool)(m:ℕ)
     change Unit⊕Fin m at e
     cases e <;> simp [actualExplicitEAlternativeCompanionJan02,actualExplicitEAlternativeRepresentativeJan02]
 
+theorem actualExplicitEAlternativeCompanionFromOrdinalJan02(remote:Bool)(m:ℕ)
+    (e:ActualExplicitEAlternativeJan02 remote m):
+    actualExplicitEAlternativeCompanionJan02 remote m e=
+      ((actualExplicitEAlternativeRepresentativeJan02 remote m e).map Fin.val).isSome:=by
+  cases remote with
+  | false=>rfl
+  | true=>
+    change Unit⊕Fin m at e
+    cases e <;> rfl
+
 theorem actualExplicitEAlternativeOrdinalSomeValidJan02(remote:Bool)(m:ℕ)
     (e:ActualExplicitEAlternativeJan02 remote m)(i:ℕ)
     (h:(actualExplicitEAlternativeRepresentativeJan02 remote m e).map Fin.val=some i):

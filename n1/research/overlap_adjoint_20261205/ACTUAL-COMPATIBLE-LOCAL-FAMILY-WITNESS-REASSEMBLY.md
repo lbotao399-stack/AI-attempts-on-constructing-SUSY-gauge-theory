@@ -201,3 +201,54 @@ embedding. Thus actualExplicitMasterAssembledBasePhysicalMatchJan02
 produces the original generated matching on the newly assembled base.
 This is before rare variant selection, and still a source-only proof
 candidate (combined native replay is not claimed).
+
+## Rare geometry and final selected-family graph from the reconstructed base
+
+The direct base construction is now given a proof-only provisional
+presentation: E uses none (raw/principal according to the original
+remote geometry), while a selected default uses the actual witness's
+bounded ordinal. No coefficient or fitted local chart is evaluated
+from this provisional presentation. Source, numbered first basis and
+mark, exact regional ordinal and the entire ordered dependent absolute
+assignment are proved equal to each local trace before computing any
+rare/guard metadata.
+
+The pre-guard structural replay no longer assumes the full guard
+trace equal. Original E support, actual complete intrinsic raw list,
+and actual same-type orbit raw list follow from independent source,
+firsts and assignments; the original full remote stencil, length
+test, rectangle and non-tree set then give the same H600 and nested
+freeze decisions on the same fixed outer sample. The true ordered
+distinct active companion-argument list therefore agrees. The
+actual representative ordinal from the chosen witness constructs
+the dependent E alternative, including the sole none on nonremote
+and the bounded Fin alternative on true remote. Default choice
+comes directly from its original finite ordered argument witness.
+No arbitrary rare count or duplicated outside role is introduced.
+
+With these actual rare choices, the final assembled structural
+branch is unchanged. Evariant and default ordinal fields follow
+from the exact original dependent ordinal inverse. Actual E guard
+fields replay using the same literal support, original raw/orbit
+sets, computed remote decision and representative-is-some companion
+Boolean. The original K guard keeps immutable support/flags and
+its truly complete local raw set. Thus the former H.valid, matching,
+ordered prior/region/assignment, Evariant/default and guard checks
+are constructed by actualExplicitMasterAssemblyChecksFromSelectedFamilyJan02.
+
+The selected source's key-record function uses its own original
+witness record. Its complete key support is a subset of the actual
+selected component support; disjoint chosen component supports
+therefore prove disjoint key support. This constructs the prior W
+witness checks without guessing the reconstructed graph. Finally
+actualExplicitMasterSelectedFamilyAssembledJan02 computes Y/Z/H and
+the full HC replay from the selected local family. The only
+family compatibility conditions are its actual class-member
+witnesses, exact canonical partition and disjoint complete supports,
+external mark packing, and the original fixed stage/K/outer source
+legality. It does not assume a global branch admission or independent
+full record equality. X is obtained by the earlier direct literal
+witness constructor. This is a direct source candidate for the
+finite fixed-stage population reverse direction; combined strict
+native replay, forward family-image uniqueness, potential all-Config
+local presence and actual numerical rooted all-depth bounds remain.

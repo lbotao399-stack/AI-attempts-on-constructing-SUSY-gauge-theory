@@ -8855,6 +8855,72 @@ theorem actualExplicitMasterTraceIntrinsicRawEqJan02(p p':GB)(k:Key)
 complete local independent source, numbered first records,
 ordered genuine geometry arguments and absolute path labels.
 No outside global word index or coefficient enters ELocal. -/
+def actualExplicitMasterStructuralTraceEqJan02(a b:Trace):Prop:=
+  a.independent=b.independent∧a.prior=b.prior∧
+  a.regions=b.regions∧a.assignment=b.assignment
+
+
+/-- The pre-guard geometry depends only on the literal
+structural projection of a key. Rare/guard data are deliberately
+not assumed equal in deriving the source that computes them. -/
+theorem actualExplicitMasterTraceStructuralSourceEqJan02(p p':GB)(k:Key)
+    (h:actualExplicitMasterStructuralTraceEqJan02 (actualExplicitGlobalOwnerTraceJan02 p k)
+      (actualExplicitGlobalOwnerTraceJan02 p' k)):
+    p.1.1 k=p'.1.1 k:=by
+  have hh:=h.1
+  change (⟨k,p.1.1 k⟩:Σk:Key,IndependentSource k)=⟨k,p'.1.1 k⟩ at hh
+  exact eq_of_heq (Sigma.mk.inj_iff.mp hh).2
+
+theorem actualExplicitMasterTraceStructuralGeometryEqJan02(p p':GB)(k:Key)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')∧(gbs p').length=GlobalRoles.length∧
+      (gcs p').length=GlobalRoles.length∧(gc p')⊆(gword p').value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hm':actualOldProvenancePhysicalMatch432 WMaster (ga p') (gc p') (gd p'))
+    (h:actualExplicitMasterStructuralTraceEqJan02 (actualExplicitGlobalOwnerTraceJan02 p k)
+      (actualExplicitGlobalOwnerTraceJan02 p' k)):
+    MasterGeometryReads p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k=
+      MasterGeometryReads p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') k:=by
+  rw [actualExplicitMasterGeometryReadsOfValidJan02 p hv hm,
+    actualExplicitMasterGeometryReadsOfValidJan02 p' hv' hm']
+  unfold actualExplicitMasterTraceGeometryReadsJan02 actualExplicitMasterTracePriorReadsJan02
+    actualExplicitMasterTraceOwnReadsJan02
+  rw [h.2.1,h.2.2.2]
+
+theorem actualExplicitMasterTraceStructuralELocalEqJan02(p p':GB)(k:Key)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')∧(gbs p').length=GlobalRoles.length∧
+      (gcs p').length=GlobalRoles.length∧(gc p')⊆(gword p').value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hm':actualOldProvenancePhysicalMatch432 WMaster (ga p') (gc p') (gd p'))
+    (h:actualExplicitMasterStructuralTraceEqJan02 (actualExplicitGlobalOwnerTraceJan02 p k)
+      (actualExplicitGlobalOwnerTraceJan02 p' k)):
+    ELocal p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k=
+      ELocal p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') k:=by
+  have hsource:=actualExplicitMasterTraceStructuralSourceEqJan02 p p' k h
+  have hgeo:=actualExplicitMasterTraceStructuralGeometryEqJan02 p p' k hv hv' hm hm' h
+  rw [hsource,hgeo]
+  exact congrArg₂ (fun first labels=>globalELocalGeometry k (p'.1.1 k) first
+    (MasterGeometryReads p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') k) labels)
+    h.2.1 h.2.2.2
+
+theorem actualExplicitMasterTraceStructuralEProjectedStencilEqJan02(p p':GB)(k:Key)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')∧(gbs p').length=GlobalRoles.length∧
+      (gcs p').length=GlobalRoles.length∧(gc p')⊆(gword p').value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hm':actualOldProvenancePhysicalMatch432 WMaster (ga p') (gc p') (gd p'))
+    (h:actualExplicitMasterStructuralTraceEqJan02 (actualExplicitGlobalOwnerTraceJan02 p k)
+      (actualExplicitGlobalOwnerTraceJan02 p' k)):
+    actualExplicitMasterEProjectedStencilJan02 p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k=
+      actualExplicitMasterEProjectedStencilJan02 p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') k:=by
+  unfold actualExplicitMasterEProjectedStencilJan02
+  rw [actualExplicitMasterTraceStructuralSourceEqJan02 p p' k h,
+    actualExplicitMasterTraceStructuralGeometryEqJan02 p p' k hv hv' hm hm' h]
+
 theorem actualExplicitMasterTraceELocalEqJan02(p p':GB)(k:Key)
     (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
       (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
@@ -9188,6 +9254,140 @@ theorem actualExplicitMasterTraceRecordLocalEqJan02(p p':GB)(k:Key)(component:Ke
   have hD:=actualExplicitMasterTraceDecoratedLocalEqJan02 p p' k hp hp' hv hv' hm hm'
     (ht k rfl) hE hR hSR hSZ
   exact ⟨hR,hRaw,hCoarse,hZ,hD,actualExplicitMasterTraceIncidencesLocalEqJan02 p p' k hv hv' (ht k rfl)⟩
+
+/-- Structural pre-guard remote input replay. Unlike the later
+guard equality receiver, this proof uses no equality of the
+computed rare variant or guard trace. All physical inputs and
+the full physical orbit dependencies are obtained from the
+assembled source, numbered firsts and absolute path labels. -/
+theorem actualExplicitMasterStructuralPriorGeometryEqJan02(p p':GB)(e:Copy)(k:Key)(component:Key→Key)
+    (he:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e))
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')∧(gbs p').length=GlobalRoles.length∧
+      (gcs p').length=GlobalRoles.length∧(gc p')⊆(gword p').value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hm':actualOldProvenancePhysicalMatch432 WMaster (ga p') (gc p') (gd p'))
+    (hlocal:∀i j b,actualExplicitMasterSlotOwnOfValidJan02 p hv (gkey p i)=some k→
+      actualExplicitMasterSlotOwnOfValidJan02 p hv (gkey p j)=some b→
+      actualColorOrbitSlotClassJan02 (gkey p i)=actualColorOrbitSlotClassJan02 (gkey p j)→component k=component b)
+    (hlocal':∀i j b,actualExplicitMasterSlotOwnOfValidJan02 p' hv' (gkey p' i)=some k→
+      actualExplicitMasterSlotOwnOfValidJan02 p' hv' (gkey p' j)=some b→
+      actualColorOrbitSlotClassJan02 (gkey p' i)=actualColorOrbitSlotClassJan02 (gkey p' j)→component k=component b)
+    (ht:∀q,component q=component k→actualExplicitMasterStructuralTraceEqJan02
+      (actualExplicitGlobalOwnerTraceJan02 p q) (actualExplicitGlobalOwnerTraceJan02 p' q)):
+    originalESupport p.1.1 e=originalESupport p'.1.1 e∧
+    globalFullRaw p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e=
+      globalFullRaw p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') e∧
+    OrbitFullRaw p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e=
+      OrbitFullRaw p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') e:=by
+  classical
+  have hkey:∀q∈EownerKeys e,q=k:=by
+    intro q hq
+    exact actualOldComponentInheritedRole_injectiveSome432 DMn.shape SLMn.shape
+      mult Bset Kset O q k (.inl e) (Finset.mem_filter.mp hq).2 he
+  have hl:=actualExplicitMasterTraceStructuralSourceEqJan02 p p' k (ht k rfl)
+  have hgeo:=actualExplicitMasterTraceStructuralGeometryEqJan02 p p' k hv hv' hm hm' (ht k rfl)
+  have hprior:MasterPriorArguments (gcs p) (gbs p) k=MasterPriorArguments (gcs p') (gbs p') k:=by
+    rw [actualExplicitMasterPriorReadsOfValidJan02 p hv k,actualExplicitMasterPriorReadsOfValidJan02 p' hv' k]
+    unfold actualExplicitMasterTracePriorReadsJan02
+    rw [(ht k rfl).2.1]
+  have hS:originalESupport p.1.1 e=originalESupport p'.1.1 e:=by
+    unfold actualExplicitMasterESupportJan02
+    apply Finset.biUnion_congr rfl
+    intro q hq
+    rw [hkey q hq,hl]
+  have hOrbit:MasterOrbitGeometryReads p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k=
+      MasterOrbitGeometryReads p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') k:=by
+    rw [actualExplicitMasterTraceOrbitBlockEqJan02 p k component hv hm hlocal,
+      actualExplicitMasterTraceOrbitBlockEqJan02 p' k component hv' hm' hlocal']
+    unfold actualExplicitMasterTraceOrbitBlockJan02
+    congr 2
+    · unfold actualExplicitMasterTracePriorReadsJan02
+      rw [(ht k rfl).2.1]
+    · exact actualExplicitTraceOrbitLocalEqJan02 _ _ _ _ _ component
+        (fun q=>(actualExplicitGlobalOwnerTraceJan02 p' q).assignment) k
+        (fun q hq=>(ht q hq).2.2.2)
+  refine ⟨hS,?_,?_⟩
+  · unfold actualExplicitGlobalPriorFullRawJan02
+    apply Finset.biUnion_congr rfl
+    intro q hq
+    rw [hkey q hq]
+    unfold actualExplicitPriorOwnerFullRawJan02
+    rw [hprior,hgeo,hS,hl]
+  · unfold actualExplicitGlobalPriorOrbitFullRawJan02
+    apply Finset.biUnion_congr rfl
+    intro q hq
+    rw [hkey q hq]
+    unfold actualExplicitPriorOwnerFullRawJan02
+    rw [hprior,hgeo,hOrbit,hS,hl]
+
+theorem actualExplicitMasterStructuralRemoteDecisionEqJan02(p p':GB)(e:Copy)(k:Key)
+    (he:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e))
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')∧(gbs p').length=GlobalRoles.length∧
+      (gcs p').length=GlobalRoles.length∧(gc p')⊆(gword p').value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hm':actualOldProvenancePhysicalMatch432 WMaster (ga p') (gc p') (gd p'))
+    (ht:actualExplicitMasterStructuralTraceEqJan02 (actualExplicitGlobalOwnerTraceJan02 p k)
+      (actualExplicitGlobalOwnerTraceJan02 p' k))
+    (hS:originalESupport p.1.1 e=originalESupport p'.1.1 e)
+    (hRaw:globalFullRaw p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e=
+      globalFullRaw p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') e):
+    remoteComplete p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e=
+      remoteComplete p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') e ∧
+    globalCompanionArgs p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e=
+      globalCompanionArgs p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') e:=by
+  classical
+  have hkey:∀q∈EownerKeys e,q=k:=by
+    intro q hq
+    exact actualOldComponentInheritedRole_injectiveSome432 DMn.shape SLMn.shape mult Bset Kset O
+      q k (.inl e) (Finset.mem_filter.mp hq).2 he
+  have hlocal:=actualExplicitMasterTraceStructuralELocalEqJan02 p p' k hv hv' hm hm' ht
+  have hproj:=actualExplicitMasterTraceStructuralEProjectedStencilEqJan02 p p' k hv hv' hm hm' ht
+  let R:=explicitWholeSiteFullRemoteRosterJan02 (fun e:E=>mult (.inl e)) Tree
+    (globalRemote p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p))
+    (globalFullRaw p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p))
+  let R':=explicitWholeSiteFullRemoteRosterJan02 (fun e:E=>mult (.inl e)) Tree
+    (globalRemote p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p'))
+    (globalFullRaw p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p'))
+  have hs:R.stencil e=R'.stencil e:=by
+    dsimp only [R,R',explicitWholeSiteFullRemoteRosterJan02,actualExplicitMasterPriorRemoteJan02]
+    rw [hS]
+    congr 1
+    apply Finset.biUnion_congr rfl
+    intro q hq; rw [hkey q hq,hlocal,hproj]
+  have hb:R.short e=R'.short e:=by
+    dsimp only [R,R',explicitWholeSiteFullRemoteRosterJan02,actualExplicitMasterPriorRemoteJan02]
+    congr 1
+    constructor <;> intro h q hq
+    · rw [hkey q hq,←hlocal]
+      exact h q hq
+    · rw [hkey q hq,hlocal]
+      exact h q hq
+  have hr:R.rectangle e=R'.rectangle e:=by
+    dsimp only [R,R',explicitWholeSiteFullRemoteRosterJan02,actualExplicitMasterPriorRemoteJan02]
+    apply Finset.biUnion_congr rfl
+    intro q hq; rw [hkey q hq,hlocal]
+  have hn:R.nonTree e=R'.nonTree e:=by
+    dsimp only [R,R',explicitWholeSiteFullRemoteRosterJan02,actualOldWholeSiteActualNonTreeInputs432]
+    rw [hRaw]
+  have hcore:actualOldWholeSiteRemoteTestCore432 C.gaugeStep.L R e=
+      actualOldWholeSiteRemoteTestCore432 C.gaugeStep.L R' e:=by
+    unfold actualOldWholeSiteRemoteTestCore432
+    rw [hs,hb,hr,hn]
+  have h600:actualOldWholeSiteRemote600Read432 C.gaugeStep.L r R e=
+      actualOldWholeSiteRemote600Read432 C.gaugeStep.L r R' e:=by
+    unfold actualOldWholeSiteRemote600Read432
+    rw [hcore]
+  constructor
+  · change actualOldWholeSiteCompleteRemote432 C.gaugeStep.L sites r Tree R e=
+      actualOldWholeSiteCompleteRemote432 C.gaugeStep.L sites r Tree R' e
+    unfold actualOldWholeSiteCompleteRemote432 actualOldWholeSiteFreezeTestLinks432
+    rw [h600]
+  · unfold actualExplicitMasterCompanionArgsJan02
+    rw [hRaw]
 
 theorem actualExplicitMasterTraceGuardLocalEqJan02(p p':GB)(k:Key)
     (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
@@ -10942,12 +11142,234 @@ def actualExplicitMasterAssemblyRareFromWitnessJan02(witness:Key→GB)
       (globalCompanionArgs p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e.val).length
       (p.2.1 e) i hi
     rw [hRemote e]
-    unfold aRareLength
     rw [hArgs e]
     exact h
   · intro q
     let p:=witness (dKey q)
     exact ⟨p.2.2 q,actualExplicitMasterWitnessDefaultOrdinalJan02 t q p (ht (dKey q))⟩
+
+/-- A proof-only structural branch of the deterministically
+assembled base: the default ordinal is the actual source
+witness's, every E uses its sole raw/principal none alternative.
+No physical coefficient or graph is evaluated from this
+temporary rare presentation. The remote/argument geometry is
+independent of that presentation. -/
+def actualExplicitMasterAssembleProvisionalJan02:GB:=
+  ⟨baseA,(fun e=>actualExplicitEAlternativeFromOrdinalJan02 (aremote e) (aRareLength e) none
+      (by simp),
+    fun q=>(F.witness (F.component (dKey q))).2.2 q)⟩
+local notation "p0"=>actualExplicitMasterAssembleProvisionalJan02 t X F Y
+
+theorem actualExplicitMasterProvisionalBasisListJan02:gbs p0=ABs:=by
+  unfold actualExplicitMasterAssembleProvisionalJan02 actualExplicitMasterAssembleBaseJan02
+  dsimp only
+  apply List.ext_getElem
+  · simp [Y.basisLength]
+  · intro i hi hj
+    simp [List.getElem_ofFn]
+
+theorem actualExplicitMasterProvisionalMarkListJan02:gcs p0=ACs:=by
+  unfold actualExplicitMasterAssembleProvisionalJan02 actualExplicitMasterAssembleBaseJan02
+  dsimp only
+  apply List.ext_getElem
+  · simp [Y.markLength]
+  · intro i hi hj
+    simp [List.getElem_ofFn]
+
+theorem actualExplicitMasterProvisionalValidJan02:
+    actualOldValidBasisProvenance432 (ga p0) (gbs p0)∧(gbs p0).length=GlobalRoles.length∧
+      (gcs p0).length=GlobalRoles.length∧(gc p0)⊆(gword p0).value.raw.toFinset:=by
+  rw [actualExplicitMasterProvisionalBasisListJan02 t X F Y,
+    actualExplicitMasterProvisionalMarkListJan02 t X F Y]
+  exact ⟨Y.basisValid,Y.basisLength,Y.markLength,
+    actualExplicitMasterAssembledComparisonRawCoverJan02 t X F Y⟩
+
+theorem actualExplicitMasterProvisionalMatchedJan02:
+    actualOldProvenancePhysicalMatch432 WMaster (ga p0) (gc p0) (gd p0):=
+  actualExplicitMasterAssembledBasePhysicalMatchJan02 t X F Y
+
+/-- Original first role at the assembled base, explicitly
+transporting the suffix chain to the actual chosen first
+records. -/
+theorem actualExplicitMasterProvisionalFirstExactJan02(i:Fin GlobalRoles.length):
+    (p0.1.2.1.2.2.2.2 i).1=(firsts i).1∧(p0.1.2.2 i).1=(firsts i).2:=by
+  have hb:=congrArg (fun xs:List Bs=>xs[i.val]?)
+    (ActualExplicitProvenanceChainFiberJan02.fromFirst_projection
+      (List.ofFn (fun j=>(firsts j).1)))
+  have hm:=congrArg (fun xs:List (Finset Mark)=>xs[i.val]?)
+    (ActualExplicitProvenanceChainFiberJan02.fromFirst_projection
+      (List.ofFn (fun j=>(firsts j).2)))
+  have hbl:i.val<ABs.length:=by rw [Y.basisLength]; exact i.isLt
+  have hml:i.val<ACs.length:=by rw [Y.markLength]; exact i.isLt
+  constructor
+  · simpa [p0,actualExplicitMasterAssembleProvisionalJan02,actualExplicitMasterAssembleBaseJan02,
+      ABs,actualExplicitMasterAssembleBasisChainJan02,List.getElem?_map,
+      List.getElem?_eq_getElem,hbl] using hb
+  · simpa [p0,actualExplicitMasterAssembleProvisionalJan02,actualExplicitMasterAssembleBaseJan02,
+      ACs,actualExplicitMasterAssembleMarkChainJan02,List.getElem?_map,
+      List.getElem?_eq_getElem,hml] using hm
+
+/-- The structural projection of the proof-only base agrees
+with the chosen actual local records, BEFORE rare variant and
+guard construction. This exact comparison is only of source,
+first role, region and dependent assignment, never a numerical
+coefficient or fitted global admission. -/
+
+theorem actualExplicitMasterProvisionalTraceStructuralEqJan02(k:Key):
+    actualExplicitMasterStructuralTraceEqJan02 (actualExplicitGlobalOwnerTraceJan02 p0 k) (t k):=by
+  classical
+  let p:=F.witness (F.component k)
+  have hp:=actualExplicitMasterSelectedFamilyAdmittedJan02 t X F k
+  have h0:=actualExplicitMasterProvisionalValidJan02 t X F Y
+  have hind:(actualExplicitGlobalOwnerTraceJan02 p0 k).independent=(t k).independent:=by
+    change (⟨k,actualExplicitMasterAssembleSourceJan02 t X k⟩:Σk:Key,IndependentSource k)=(t k).independent
+    unfold actualExplicitMasterAssembleSourceJan02
+    exact Sigma.ext (X.sourceKey k).symm (heq_of_eq rfl)
+  refine ⟨hind,?_,?_,?_⟩
+  · rw [F.traceExact k]
+    change (List.finRange GlobalRoles.length).filterMap _=(List.finRange GlobalRoles.length).filterMap _
+    apply List.filterMap_congr
+    intro i hi
+    by_cases h:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (GlobalRoles.get i)
+    · have hkey:k=iRole i:=
+        actualOldPregraphIndexedRoleGasKey_unique432 DMn.shape SLMn.shape mult Bset Kset O globalOrder i k h
+      have hc:(firsts i)=((p.1.2.1.2.2.2.2 i).1,(p.1.2.2 i).1):=
+        actualExplicitMasterAssembleFirstFromActualWitnessJan02 t X p i (by rw [←hkey,F.traceExact k])
+      have hf:=actualExplicitMasterProvisionalFirstExactJan02 t X F Y i
+      simp [h,hf.1,hf.2,hc]
+    · simp [h]
+  · rw [F.traceExact k]
+    change (List.finRange Rcount).filterMap _=(List.finRange Rcount).filterMap _
+    apply List.filterMap_congr
+    intro i hi
+    by_cases h:rOwner i=k
+    · have he:=actualExplicitMasterAssembleRegionWitnessExactJan02 t X Y p i (by rw [h,F.traceExact k])
+      simp [h,List.getElem?_eq_getElem,actualExplicitOriginalOrdinalAtCountJan02,he]
+    · simp [h]
+  · rw [actualExplicitMasterTraceAssignmentsOfValidJan02 p0 h0 k]
+    have he:(actualExplicitMasterSlotOwnOfValidJan02 p0 h0)=ownBase:=by
+      unfold actualExplicitMasterSlotOwnOfValidJan02 actualExplicitMasterAssembledBaseOwnerJan02
+      rw [actualExplicitMasterProvisionalBasisListJan02 t X F Y]
+      rfl
+    rw [he]
+    exact (actualExplicitMasterAssembledBaseOrderedAssignmentJan02 t X F Y k).symm
+
+/-- Relative physical orbit containment for the proof-only
+assembled base follows from the true selected-family input
+site registry, not the provisional variant or admission. -/
+theorem actualExplicitMasterProvisionalOrbitLocalJan02(k:Key)
+    (i j:Fin idxLen)(b:Key)
+    (hi:actualExplicitMasterSlotOwnOfValidJan02 p0 (actualExplicitMasterProvisionalValidJan02 t X F Y)
+      (gkey p0 i)=some k)
+    (hj:actualExplicitMasterSlotOwnOfValidJan02 p0 (actualExplicitMasterProvisionalValidJan02 t X F Y)
+      (gkey p0 j)=some b)
+    (he:actualColorOrbitSlotClassJan02 (gkey p0 i)=actualColorOrbitSlotClassJan02 (gkey p0 j)):
+    F.component k=F.component b:=by
+  by_contra hn
+  let hv:=actualExplicitMasterProvisionalValidJan02 t X F Y
+  have h1:glabel p0 i∈(t k).assignment:=by
+    rw [←(actualExplicitMasterProvisionalTraceStructuralEqJan02 t X F Y k).2.2.2,
+      actualExplicitMasterTraceAssignmentsOfValidJan02 p0 hv k]
+    exact List.mem_map.mpr ⟨i,List.mem_filter.mpr ⟨List.mem_finRange i,hi⟩,rfl⟩
+  have h2:glabel p0 j∈(t b).assignment:=by
+    rw [←(actualExplicitMasterProvisionalTraceStructuralEqJan02 t X F Y b).2.2.2,
+      actualExplicitMasterTraceAssignmentsOfValidJan02 p0 hv b]
+    exact List.mem_map.mpr ⟨j,List.mem_filter.mpr ⟨List.mem_finRange j,hj⟩,rfl⟩
+  have hs:=actualExplicitColorOrbitSamePhysicalSiteJan02 _ _ he
+  have hs1:=actualExplicitMasterSelectedFamilyInputSiteJan02 t X F k _ h1
+  have hs2:=actualExplicitMasterSelectedFamilyInputSiteJan02 t X F b _ h2
+  change nativeCenteredParent (m:=M.val) C.gaugeStep.L (actualExplicitInputPhysicalSiteJan02 (gkey p0 i))∈_ at hs1
+  change nativeCenteredParent (m:=M.val) C.gaugeStep.L (actualExplicitInputPhysicalSiteJan02 (gkey p0 j))∈_ at hs2
+  rw [hs] at hs1
+  unfold actualExplicitMasterSelectedFamilySupportJan02 at hs1 hs2
+  rw [if_pos (F.componentAnchor k)] at hs1
+  rw [if_pos (F.componentAnchor b)] at hs2
+  exact Finset.disjoint_left.mp (F.supportSeparate _ (F.componentAnchor k) _ (F.componentAnchor b) hn) hs1 hs2
+
+/-- Same physical orbit in the actual source witness is confined
+to its chosen component by the original sender/target fine
+site registry. Only the first owner is restricted; the unrelated
+outside witness keys are not required to agree globally. -/
+theorem actualExplicitMasterSelectedFamilyWitnessOrbitLocalJan02(k:Key)
+    (hv:actualOldValidBasisProvenance432 (ga (F.witness (F.component k))) (gbs (F.witness (F.component k)))∧
+      (gbs (F.witness (F.component k))).length=GlobalRoles.length∧
+      (gcs (F.witness (F.component k))).length=GlobalRoles.length∧
+      (gc (F.witness (F.component k)))⊆(gword (F.witness (F.component k))).value.raw.toFinset)
+    (i j:Fin (actualOldThreeListWord ([]:List (OldRawIndex N.val))
+      ((ga (F.witness (F.component k))).sort (·≤·))
+      ((gc (F.witness (F.component k))).sort (·≤·))).length)(b:Key)
+    (hi:actualExplicitMasterSlotOwnOfValidJan02 (F.witness (F.component k)) hv
+      (gkey (F.witness (F.component k)) i)=some k)
+    (hj:actualExplicitMasterSlotOwnOfValidJan02 (F.witness (F.component k)) hv
+      (gkey (F.witness (F.component k)) j)=some b)
+    (he:actualColorOrbitSlotClassJan02 (gkey (F.witness (F.component k)) i)=
+      actualColorOrbitSlotClassJan02 (gkey (F.witness (F.component k)) j)):
+    F.component k=F.component b:=by
+  let c:=F.component k
+  let p:=F.witness c
+  have hc:=F.componentAnchor k
+  have hp:=actualExplicitMasterSelectedFamilyAdmittedJan02 t X F k
+  have h1:=actualExplicitMasterTraceInputSiteMemOfOwnerJan02 p hv i k hi
+  have h2:=actualExplicitMasterTraceInputSiteMemOfOwnerJan02 p hv j b hj
+  rw [←actualExplicitMasterTraceSelectedIncidenceEqJan02 p k hv] at h1
+  rw [←actualExplicitMasterTraceSelectedIncidenceEqJan02 p b hv] at h2
+  rw [actualExplicitColorOrbitSamePhysicalSiteJan02 _ _ he] at h1
+  have hjoin:=actualExplicitGlobalSelectedSendJoinJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+    globalOrder (GlobalTable p) hp k b _ h1 h2
+  have hs:=actualExplicitMasterSelectedFamilyWitnessSignatureJan02 t X F c hc
+  have hk:=actualExplicitMasterSelectedFamilyMemberJan02 t X F k
+  have hkm:k∈actualExplicitGlobalComponentKeysJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+    globalOrder (GlobalTable p) c:=by rw [←hs] at hk; exact hk
+  have hbm:b∈(F.sigs c).members:=by
+    rw [←hs]
+    exact (actualSelectedGasComponent_mem _ _ _ _ _ _ _ _).mpr
+      (((actualSelectedGasComponent_mem _ _ _ _ _ _ _ _).mp hkm).trans hjoin)
+  rw [F.memberFiber c hc] at hbm
+  exact ((Finset.mem_filter.mp hbm).2).symm
+
+/-- Exact assembled E decision and ordered rare list, computed
+before its rare choice. It follows from the genuinely
+reassembled structural local source, including the original
+complete pre-remote raw geometry and full original orbit. -/
+theorem actualExplicitMasterProvisionalRareGeometryEqJan02(e:GlobalE):
+    let k:=eKey e
+    let p:=F.witness (F.component k)
+    aremote e=remoteComplete p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e.val ∧
+    globalCompanionArgs baseA.1 (baseMarks baseA) (bC baseA) (bJ baseA)
+      (bA baseA) (bB baseA) (bD baseA) (bS baseA) e.val=
+      globalCompanionArgs p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e.val:=by
+  let k:=eKey e
+  let p:=F.witness (F.component k)
+  have he:=actualExplicitMasterAssembleEKeyDecodeJan02 e
+  have hv:=actualExplicitMasterProvisionalValidJan02 t X F Y
+  have hm:=actualExplicitMasterProvisionalMatchedJan02 t X F Y
+  have hp:=actualExplicitMasterSelectedFamilyAdmittedJan02 t X F k
+  have hv':=actualExplicitMasterGlobalBranchValidJan02 p hp
+  have hm':actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hp
+    split at hp
+    · exact hp.2
+    · exact False.elim hp
+  have ht:∀q,F.component q=F.component k→actualExplicitMasterStructuralTraceEqJan02
+      (actualExplicitGlobalOwnerTraceJan02 p0 q) (actualExplicitGlobalOwnerTraceJan02 p q):=by
+    intro q hq
+    rw [←hq,←F.traceExact q]
+    exact actualExplicitMasterProvisionalTraceStructuralEqJan02 t X F Y q
+  have ⟨hS,hRaw,hOrbit⟩:=actualExplicitMasterStructuralPriorGeometryEqJan02 p0 p e.val k F.component
+    he hv hv' hm hm' (actualExplicitMasterProvisionalOrbitLocalJan02 t X F Y k)
+    (actualExplicitMasterSelectedFamilyWitnessOrbitLocalJan02 t X F k hv') ht
+  exact actualExplicitMasterStructuralRemoteDecisionEqJan02 p0 p e.val k he hv hv' hm hm'
+    (ht k rfl) hS hRaw
+
+/-- The selected-family rare input Z is computed from the same
+actual ordinal traces and the proved pre-variant geometry,
+rather than an outside-completion or extra rare-choice check. -/
+def actualExplicitMasterAssemblyRareFromSelectedFamilyJan02:
+    ActualExplicitMasterAssemblyRareJan02 t X Y:=
+  actualExplicitMasterAssemblyRareFromWitnessJan02 t X Y
+    (fun k=>F.witness (F.component k)) F.traceExact
+    (fun e=>(actualExplicitMasterProvisionalRareGeometryEqJan02 t X F Y e).1)
+    (fun e=>(actualExplicitMasterProvisionalRareGeometryEqJan02 t X F Y e).2)
 
 variable (Z:ActualExplicitMasterAssemblyRareJan02 t X Y)
 
@@ -11012,6 +11434,166 @@ theorem actualExplicitMasterAssembleInGlobalJan02:pA∈allGlobal:=by
   rw [actualExplicitMasterAssembleMarksExactJan02 t X Y Z,actualExplicitMasterAssembleMarkListJan02 t X Y Z]
   exact Y.markValid
 
+/-- Every actual inherited E key is one of the original
+numbered E selection entries. Empty or zero-value coefficients
+are not omitted from this roster. -/
+theorem actualExplicitMasterInheritedEKeyMemJan02(k:Key)(e:Copy)
+    (h:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e)):
+    e∈GlobalE:=by
+  apply List.mem_toFinset.mpr
+  apply List.mem_filterMap.mpr
+  refine ⟨.inl e,?_,rfl⟩
+  exact List.mem_filterMap.mpr ⟨k,hAll k,h⟩
+
+/-- Exact rare representative field of the final assembled
+key, using the literal original dependent ordinal reconstruction.
+No separate EvariantExact hypothesis. -/
+theorem actualExplicitMasterAssembleEVariantExactFromWitnessJan02
+    (witness:Key→GB)(ht:∀k,t k=actualExplicitGlobalOwnerTraceJan02 (witness k) k)(k:Key):
+    (traceA k).Evariant=(t k).Evariant:=by
+  classical
+  cases h:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k with
+  | none=>rw [ht k]; simp [actualExplicitGlobalOwnerTraceJan02,h]
+  | some role=>
+    cases role with
+    | inl e=>
+      have he:=actualExplicitMasterInheritedEKeyMemJan02 k e h
+      let ee:GlobalE:=⟨e,he⟩
+      have hek:k=eKey ee:=actualOldComponentInheritedRole_injectiveSome432 DMn.shape SLMn.shape
+        mult Bset Kset O k (eKey ee) (.inl e) h (actualExplicitMasterAssembleEKeyDecodeJan02 ee)
+      rw [hek,Z.Etrace ee]
+      unfold actualExplicitGlobalOwnerTraceJan02 actualExplicitMasterAssembleBranchJan02
+        actualExplicitMasterAssembleRareJan02
+      simp [actualExplicitMasterAssembleEKeyDecodeJan02,ee,he,
+        actualExplicitEAlternativeFromOrdinalExactJan02]
+    | inr other=>rw [ht k]; simp [actualExplicitGlobalOwnerTraceJan02,h]
+
+/-- Every genuine selected default key has its unique bounded
+representative recovered from the exact prior trace; all other
+keys retain none. -/
+theorem actualExplicitMasterAssembleDefaultExactFromWitnessJan02
+    (witness:Key→GB)(ht:∀k,t k=actualExplicitGlobalOwnerTraceJan02 (witness k) k)(k:Key):
+    (traceA k).defaultRepresentative=(t k).defaultRepresentative:=by
+  classical
+  cases h:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k with
+  | none=>rw [ht k]; simp [actualExplicitGlobalOwnerTraceJan02,h]
+  | some role=>
+    cases role with
+    | inl e=>rw [ht k]; simp [actualExplicitGlobalOwnerTraceJan02,h]
+    | inr other=>
+      cases other with
+      | inr q=>rw [ht k]; simp [actualExplicitGlobalOwnerTraceJan02,h]
+      | inl q=>
+        by_cases hq:q∈GlobalRareDefault
+        · let qq:GlobalRareDefault:=⟨q,hq⟩
+          have hk:k=dKey qq:=actualOldComponentInheritedRole_injectiveSome432 DMn.shape SLMn.shape
+            mult Bset Kset O k (dKey qq) (.inr (.inl q)) h
+            (by simp [actualOldCurrentOptionalGasKey432,actualOldComponentInheritedRole432,qq])
+          rw [hk]
+          have hspec:=Classical.choose_spec (Z.defaultExists qq)
+          unfold actualExplicitGlobalOwnerTraceJan02 actualExplicitMasterAssembleBranchJan02
+            actualExplicitMasterAssembleRareJan02
+          simpa [actualOldCurrentOptionalGasKey432,actualOldComponentInheritedRole432,qq,hq] using hspec.symm
+        · rw [ht k]; simp [actualExplicitGlobalOwnerTraceJan02,h,hq]
+
+local notation "selectedZ"=>actualExplicitMasterAssemblyRareFromSelectedFamilyJan02 t X F Y
+local notation "pF"=>actualExplicitMasterAssembleBranchJan02 t X Y selectedZ
+
+/-- Final variant choice changes only the original rare ordinal
+field, not the complete assembled structural branch. -/
+theorem actualExplicitMasterFinalStructuralEqJan02(k:Key):
+    actualExplicitMasterStructuralTraceEqJan02 (actualExplicitGlobalOwnerTraceJan02 pF k) (t k):=
+  actualExplicitMasterProvisionalTraceStructuralEqJan02 t X F Y k
+
+theorem actualExplicitMasterFinalValidJan02:
+    actualOldValidBasisProvenance432 (ga pF) (gbs pF)∧(gbs pF).length=GlobalRoles.length∧
+      (gcs pF).length=GlobalRoles.length∧(gc pF)⊆(gword pF).value.raw.toFinset:=
+  actualExplicitMasterProvisionalValidJan02 t X F Y
+
+theorem actualExplicitMasterFinalMatchedJan02:
+    actualOldProvenancePhysicalMatch432 WMaster (ga pF) (gc pF) (gd pF):=
+  actualExplicitMasterProvisionalMatchedJan02 t X F Y
+
+/-- Actual E/K guard replay for the final selected family.
+The structural complete geometry was computed BEFORE choosing
+rare representatives. Now only the original representative
+ordinal determines the companion Boolean, and the actual
+original regular/rare/raw/flag argument lists are retained
+unchanged. No aggregate guard-equality hypothesis. -/
+theorem actualExplicitMasterFinalGuardExactJan02(k:Key):
+    (actualExplicitGlobalOwnerTraceJan02 pF k).guard=(t k).guard:=by
+  classical
+  let p:=F.witness (F.component k)
+  have hv:=actualExplicitMasterFinalValidJan02 t X F Y
+  have hm:=actualExplicitMasterFinalMatchedJan02 t X F Y
+  have hp:=actualExplicitMasterSelectedFamilyAdmittedJan02 t X F k
+  have hv':=actualExplicitMasterGlobalBranchValidJan02 p hp
+  have hm':actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hp
+    split at hp
+    · exact hp.2
+    · exact False.elim hp
+  have ht:∀q,F.component q=F.component k→actualExplicitMasterStructuralTraceEqJan02
+      (actualExplicitGlobalOwnerTraceJan02 pF q) (actualExplicitGlobalOwnerTraceJan02 p q):=by
+    intro q hq
+    rw [←hq,←F.traceExact q]
+    exact actualExplicitMasterFinalStructuralEqJan02 t X F Y q
+  have hbase:=ht k rfl
+  rw [F.traceExact k]
+  change GuardOf pF.1.1 (Marks pF) (gcs pF) (gj pF) (ga pF) (gc pF) (gd pF) (gbs pF) pF.2 k=
+    GuardOf p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2 k
+  unfold actualExplicitGlobalGuardTraceJan02
+  cases h:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k with
+  | none=>rfl
+  | some role=>
+    cases role with
+    | inl e=>
+      have he:=actualExplicitMasterInheritedEKeyMemJan02 k e h
+      have ⟨hS,hRaw,hOrbit⟩:=actualExplicitMasterStructuralPriorGeometryEqJan02 pF p e k F.component
+        h hv hv' hm hm'
+        (actualExplicitMasterProvisionalOrbitLocalJan02 t X F Y k)
+        (actualExplicitMasterSelectedFamilyWitnessOrbitLocalJan02 t X F k hv') ht
+      have ⟨hremote,hargs⟩:=actualExplicitMasterStructuralRemoteDecisionEqJan02 pF p e k h hv hv' hm hm'
+        hbase hS hRaw
+      have hvariant:=actualExplicitMasterAssembleEVariantExactFromWitnessJan02 t X Y selectedZ
+        (fun q=>F.witness (F.component q)) F.traceExact k
+      rw [F.traceExact k] at hvariant
+      unfold actualExplicitGlobalOwnerTraceJan02 at hvariant
+      simp [h,he] at hvariant
+      have hcomp:globalCompanion pF.1.1 (Marks pF) (gcs pF) (gj pF) (ga pF) (gc pF) (gd pF) (gbs pF) pF.2 e=
+          globalCompanion p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2 e:=by
+        rw [dif_pos he,dif_pos he,
+          actualExplicitEAlternativeCompanionFromOrdinalJan02,
+          actualExplicitEAlternativeCompanionFromOrdinalJan02]
+        rw [hvariant.2]
+      simp only [explicitWholeSiteRecipeJan02,actualExplicitMasterPriorRecipeJan02,
+        actualOldWholeSiteActualRegularInputs432]
+      rw [hS,hRaw,hOrbit,hargs,hremote,hcomp]
+    | inr other=>
+      cases other with
+      | inl a=>rfl
+      | inr q=>
+        have hl:=actualExplicitMasterTraceStructuralSourceEqJan02 pF p k hbase
+        have hgeo:=actualExplicitMasterTraceStructuralGeometryEqJan02 pF p k hv hv' hm hm' hbase
+        have hprior:MasterPriorArguments (gcs pF) (gbs pF) k=MasterPriorArguments (gcs p) (gbs p) k:=by
+          rw [actualExplicitMasterPriorReadsOfValidJan02 pF hv k,actualExplicitMasterPriorReadsOfValidJan02 p hv' k]
+          unfold actualExplicitMasterTracePriorReadsJan02
+          rw [hbase.2.1]
+        have hKraw:actualExplicitMasterKFullRawJan02 pF.1.1 (Marks pF) (gcs pF) (gj pF)
+          (ga pF) (gc pF) (gd pF) (gbs pF) q=
+          actualExplicitMasterKFullRawJan02 p.1.1 (Marks p) (gcs p) (gj p)
+            (ga p) (gc p) (gd p) (gbs p) q:=by
+          unfold actualExplicitMasterKFullRawJan02
+          apply Finset.biUnion_congr rfl
+          intro b hb
+          have hk:b=k:=actualOldComponentInheritedRole_injectiveSome432 DMn.shape SLMn.shape mult Bset Kset O
+            b k (.inr (.inr q)) (Finset.mem_filter.mp hb).2 h
+          rw [hk]
+          unfold actualExplicitPriorOwnerFullRawJan02
+          rw [hl,hgeo,hprior]
+        simp only [explicitWholeSiteRecipeJan02,actualExplicitMasterPriorRecipeJan02]
+        rw [hKraw]
+
 /-- Concrete checks of the actual deterministic assembled branch.
 The original whole-site legality (including genuine residual
 P.other), complete per-key owner/guard data and ordered selected
@@ -11021,20 +11603,12 @@ are not declared automatic for independent local records. -/
 structure ActualExplicitMasterAssemblyChecksJan02 where
   valid:actualOldValidBasisProvenance432 (ga pA) (gbs pA)∧(gbs pA).length=GlobalRoles.length∧
     (gcs pA).length=GlobalRoles.length∧(gc pA)⊆(gword pA).value.raw.toFinset
-  -- The physical component fiber must be the genuine complete
-  -- projected source partition, not an arbitrary sender grouping.
-  -- Each record is the original local selected record lifted by the
-  -- increasing absolute input map. It matches exactly the assembled
-  -- absolute-label choice on its own numbered fiber.
-  -- Full physical component label assigned to each member key
-  -- by the selected complete local record before reassembly.
+  -- The actual selected-family constructor proves original
+  -- matching already on the deterministic base from the
+  -- original chosen witness send/accept facts, without a
+  -- separate opaque fiber-record check.
   componentOf:Key→Key
-  fiberOwner:Fin idxLen→Key
-  fiberOwnerPhysical:∀i:Fin idxLen,∃k:Key,
-    actualExplicitMasterSlotOwnOfValidJan02 pA valid (gkey pA i)=some k ∧
-      fiberOwner i=componentOf k
-  fiberRecord:∀c:Key,XuGap.ActualOriginalWickReassemblyJan02.ActualGeneratedFiberJan02
-    (gd pA) fiberOwner c
+  matched:actualOldProvenancePhysicalMatch432 WMaster (ga pA) (gc pA) (gd pA)
   -- Exact ordered records are checked against raw original
   -- indexed roles, original region ordinals and the actual
   -- reconstructed input-owner restriction, not against an
@@ -11051,23 +11625,57 @@ structure ActualExplicitMasterAssemblyChecksJan02 where
   EvariantExact:∀k,(traceA k).Evariant=(t k).Evariant
   defaultExact:∀k,(traceA k).defaultRepresentative=(t k).defaultRepresentative
   guardExact:∀k,(traceA k).guard=(t k).guard
+/-- All former H ordered trace, original matching, rare and
+guard checks are now constructed from the selected actual
+source family. The actual full graph equality is supplied
+separately by the component witness receiver. -/
+def actualExplicitMasterAssemblyChecksFromSelectedFamilyJan02:
+    ActualExplicitMasterAssemblyChecksJan02 t X Y selectedZ where
+  valid:=actualExplicitMasterFinalValidJan02 t X F Y
+  componentOf:=F.component
+  matched:=actualExplicitMasterFinalMatchedJan02 t X F Y
+  priorOrdered:=by
+    intro k
+    rw [←(actualExplicitMasterFinalStructuralEqJan02 t X F Y k).2.1]
+    change (List.finRange GlobalRoles.length).filterMap _=_
+    apply List.filterMap_congr
+    intro i hi
+    have hrole:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=
+        some (GlobalRoles.get i)↔iRole i=k:=by
+      constructor
+      · intro h
+        exact (actualOldPregraphIndexedRoleGasKey_unique432 DMn.shape SLMn.shape mult Bset Kset O globalOrder i k h).symm
+      · intro h
+        rw [←h]
+        exact actualOldPregraphIndexedRoleGasKey_decode432 DMn.shape SLMn.shape mult Bset Kset O globalOrder i
+    have hf:=actualExplicitMasterProvisionalFirstExactJan02 t X F Y i
+    change (if _ then some (i.val,(p0.1.2.1.2.2.2.2 i).1,(p0.1.2.2 i).1) else none)=_
+    simp [hrole,hf.1,hf.2]
+  regionOrdered:=by
+    intro k
+    rw [←(actualExplicitMasterFinalStructuralEqJan02 t X F Y k).2.2.1]
+    change (List.finRange Rcount).filterMap _=_
+    apply List.filterMap_congr
+    intro i hi
+    by_cases h:rOwner i=k
+    · simp [h,actualExplicitMasterAssembleJ_specJan02 t X Y,ords,List.getElem?_eq_getElem]
+    · simp [h]
+  inputOwnerOrdered:=by
+    intro k
+    have hv:=actualExplicitMasterFinalValidJan02 t X F Y
+    rw [←(actualExplicitMasterFinalStructuralEqJan02 t X F Y k).2.2.2,
+      actualExplicitMasterTraceAssignmentsOfValidJan02 pF hv k]
+    rfl
+  EvariantExact:=actualExplicitMasterAssembleEVariantExactFromWitnessJan02 t X Y selectedZ
+    (fun k=>F.witness (F.component k)) F.traceExact
+  defaultExact:=actualExplicitMasterAssembleDefaultExactFromWitnessJan02 t X Y selectedZ
+    (fun k=>F.witness (F.component k)) F.traceExact
+  guardExact:=actualExplicitMasterFinalGuardExactJan02 t X F Y
+
 variable (H:ActualExplicitMasterAssemblyChecksJan02 t X Y Z)
 
-theorem actualExplicitMasterAssembledFiberOfOwnerJan02
-    (i:Fin idxLen)(k:Key)
-    (hk:actualExplicitMasterSlotOwnOfValidJan02 pA H.valid (gkey pA i)=some k):
-    H.fiberOwner i=H.componentOf k:=by
-  obtain ⟨k',hk',h⟩:=H.fiberOwnerPhysical i
-  rw [hk] at hk'
-  have he:k=k':=Option.some.inj hk'
-  simpa [←he] using h
-
 theorem actualExplicitMasterAssembledPhysicalMatchJan02:
-    actualOldProvenancePhysicalMatch432 WMaster (ga pA) (gc pA) (gd pA):=by
-  obtain ⟨u,hu,_⟩:=
-    XuGap.ActualOriginalWickReassemblyJan02.actualGeneratedMatchFromFibersJan02
-      (gd pA) H.fiberOwner H.fiberRecord
-  exact ⟨u,hu.1,hu.2⟩
+    actualOldProvenancePhysicalMatch432 WMaster (ga pA) (gc pA) (gd pA):=H.matched
 
 theorem actualExplicitMasterAssembleTraceExactJan02(k:Key):traceA k=t k:=by
   have h1:=actualExplicitMasterAssembleSourceExactJan02 t X Y Z k
@@ -11431,6 +12039,52 @@ def actualExplicitMasterComponentAssemblyChecksFromWitnessJan02
   · intro k; rw [W.keyRecord k]; exact (hr k).2.2.2.2.2.1.symm
   · intro k; rw [W.keyRecord k]; exact (hr k).2.2.2.2.2.2.symm
 
+/-- Actual complete member-key record of the selected original
+local witness. Its source and all read sets remain literal;
+this is not a synthesized record from the reconstructed branch. -/
+def actualExplicitMasterSelectedFamilyGivenRecordJan02(k:Key):LocalRecord:=
+  let p:=F.witness (F.component k)
+  ⟨k,actualExplicitGlobalOwnerTraceJan02 p k,(GlobalTable p).keyRead k,
+    (GlobalTable p).keyRaw k,(GlobalTable p).keyCoarse k,(GlobalTable p).keyZ k,
+    (GlobalTable p).table.decorated k,(GlobalTable p).selectedIncidence k,
+    (GlobalTable p).rawComparisonIncidence k⟩
+
+theorem actualExplicitMasterSelectedFamilyGivenSupportSubsetJan02(k:Key):
+    projectedDecoratedSupport N M C.gaugeStep.L C.cutF
+      (actualOldOrdinaryProjectedGraphAdapter432 C.cutF
+        (actualExplicitMasterSelectedFamilyGivenRecordJan02 t X F k).decorated)⊆
+      (F.sigs (F.component k)).support:=by
+  let c:=F.component k
+  let p:=F.witness c
+  have hc:=F.componentAnchor k
+  have hsig:=actualExplicitMasterSelectedFamilyWitnessSignatureJan02 t X F c hc
+  have hmem:=actualExplicitMasterSelectedFamilyMemberJan02 t X F k
+  rw [←hsig] at hmem
+  rw [←hsig]
+  unfold actualExplicitGlobalComponentSignatureJan02 actualSelectedGasComponentSupport
+  exact Finset.subset_biUnion_of_mem _ hmem
+
+/-- Construct the whole old witness-checks structure on the
+actual selected family. The member-record and trace equalities
+are definitional, and cross-key support disjointness follows
+from the true disjoint component supports. -/
+def actualExplicitMasterComponentWitnessChecksFromSelectedFamilyJan02:
+    ActualExplicitMasterComponentWitnessChecksJan02 t X Y selectedZ
+      (actualExplicitMasterAssemblyChecksFromSelectedFamilyJan02 t X F Y)
+      (actualExplicitMasterSelectedFamilyGivenRecordJan02 t X F) F.anchors F.sigs where
+  witness:=F.witness
+  componentAnchor:=F.componentAnchor
+  componentSelf:=F.componentSelf
+  witnessClass:=F.witnessClass
+  membersExact:=F.memberFiber
+  traceExact:=F.traceExact
+  keyRecord:=fun _=>rfl
+  componentSupportDisjoint:=by
+    intro i j hne
+    exact (F.supportSeparate _ (F.componentAnchor i) _ (F.componentAnchor j) hne).mono
+      (actualExplicitMasterSelectedFamilyGivenSupportSubsetJan02 t X F i)
+      (actualExplicitMasterSelectedFamilyGivenSupportSubsetJan02 t X F j)
+
 variable (HC:ActualExplicitMasterComponentAssemblyChecksJan02 t X Y Z H given anchors sigs)
 
 theorem actualExplicitMasterAssembledReachableJan02(i j:Key):
@@ -11534,6 +12188,32 @@ theorem actualExplicitMasterCompatibleWitnessFamilyAssembledJan02
     t X Y Z H given anchors sigs W hK hStage hOuter
   exact actualExplicitMasterCompatibleFamilyAssembledJan02
     t X Y Z H given anchors sigs HC ha
+
+
+/-- End-to-end selected-family global assembly receiver. Its
+coverage Y, rare ordinal Z, complete structural checks H and
+actual graph replay HC are constructed from the chosen local
+witness family. The remaining compatibility inputs are exactly
+the genuine chosen component partition/support and external
+mark packing, plus original fixed stage/K/outer source
+legality. There is no asserted global admission or guessed
+family-completion search. -/
+theorem actualExplicitMasterSelectedFamilyAssembledJan02
+    (hK:actualExplicitOriginalKCompatibleJan02 KPacking Kset Sf)
+    (hStage:actualStageLegality)(hOuter:globalFixedOuterChartLegal)
+    (hNames:Function.Injective regionNames):
+    ∃b:GB,b∈allGlobal ∧ (GlobalTable b).table.admissible ∧
+      ∀k∈F.anchors,b∈Group k (F.sigs k) ∧
+        MasterProjection b (F.sigs k)=
+          (globalOrder.filter (fun q=>q∈(F.sigs k).members)).map
+            (actualExplicitMasterSelectedFamilyGivenRecordJan02 t X F):=by
+  let Y:=actualExplicitMasterAssemblyCoverageFromSelectedFamilyJan02 t X F
+  let Z:=actualExplicitMasterAssemblyRareFromSelectedFamilyJan02 t X F Y
+  let H:=actualExplicitMasterAssemblyChecksFromSelectedFamilyJan02 t X F Y
+  let W:=actualExplicitMasterComponentWitnessChecksFromSelectedFamilyJan02 t X F Y
+  exact actualExplicitMasterCompatibleWitnessFamilyAssembledJan02
+    t X Y Z H (actualExplicitMasterSelectedFamilyGivenRecordJan02 t X F)
+    F.anchors F.sigs W hK hStage hOuter hNames
 
 
 end Assemble
