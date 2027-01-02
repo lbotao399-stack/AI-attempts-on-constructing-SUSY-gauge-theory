@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAnnularRawSineDQTaylor432": "ebf2067d6229495a059d0481ac263a508968481c718045141a766ed238397cbe",
+    "ActualOldNativeAnnularSameBorelDQAllColors432": "4fb045a4752ec95f0938ecef5e5b50060ee594cf12eaf064746f599bcec11791"
+  },
+  "exit": 0,
+  "logSHA256": "5baf09484c34f8664bc7c1568c5e0f1eba78f640deb4e304c1f75a8a6652465c",
+  "module": "ActualOldNativeAnnularRawSineDQTaylorFromActualDQ432",
+  "objectSHA256": "f0a82de5688ae362bfb79b2e6c5a030027fe9292e5c4a71f81272b0d896b66e8",
+  "planSHA256": "1d282cc61a839fbc22c9088184a8b4c59a0d59e185bce920b640f9eb0ac88780",
+  "sourceSHA256": "2ef7ed2ddcf759dc13c6d59c9c62ec00a6e6679f9027e09832c6ebf7cbf83679",
+  "status": "STRICT_PASS",
+  "wallSeconds": 153.08550333698804
+}

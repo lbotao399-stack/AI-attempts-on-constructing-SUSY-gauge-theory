@@ -1,0 +1,15 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualHistoryUniformAdmissionAppend432": "3a22bc3c2957f615d9d6746c55b6ec65b347ca6fb1ea1d88b06b3ca6c5b6f4f3",
+    "ActualOldBareHistoryDefinitionCore432": "0e957fcbff400e4ab21280f4c80c3804373a9c59c8ecffced0b0621f983f3520",
+    "ActualOldNativeC3ScheduledAdjacentRows432": "ec3d89e8e789d582efcf892a93f7c36640b7120b6a3a8e1445b81e8f8e1da259"
+  },
+  "exit": 0,
+  "logSHA256": "45b5e15cb24ebd481a79b5d1fdb72ea3e5dd92519a6172f9ffbf1dccfc9d6a8c",
+  "module": "ActualOldNativeScheduledLiteralHistoryPrefix432",
+  "objectSHA256": "147cab20b70118112f63fdcfb664f5f1d52052e49c76c3b1b38b1c1288934b10",
+  "planSHA256": "dbb66d59ad72fc6943d566f381df6c201888a87ee32e83f5ee847ab610f7bd10",
+  "sourceSHA256": "18aaf872f5f7f4a805c96d81a3c0f374785f620b3b23353ea2a4cb3210aa3693",
+  "wallSeconds": 9.35026063999976
+}

@@ -1,0 +1,3 @@
+'Paper.actualPortBufferedMirrorDegreeOneRange432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortBufferedMirrorLinearWordPhase432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortBufferedOppositeLinearWord432' depends on axioms: [propext, Classical.choice, Quot.sound]

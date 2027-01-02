@@ -1,0 +1,1 @@
+Thin exact actual literal T0 route population for the previously strict full-price caller: internally proves all five literal route length/step-bound arguments from actual route theorem, no new geometric or scalar fit. Actual selected Taylor and genuine stage/floor inputs remain explicit. Original same coefficient c0/4 retained.

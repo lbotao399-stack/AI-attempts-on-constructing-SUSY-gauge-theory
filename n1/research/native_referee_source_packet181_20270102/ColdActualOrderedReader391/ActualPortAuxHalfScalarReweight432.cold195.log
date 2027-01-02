@@ -1,0 +1,3 @@
+'Paper.actualPortAuxHalfScalarReweight432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxHalfScalarRealScale432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxHalfScalarNormalized432' depends on axioms: [propext, Classical.choice, Quot.sound]

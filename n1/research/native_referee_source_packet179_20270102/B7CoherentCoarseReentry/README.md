@@ -1,0 +1,1 @@
+Two exact native coherent reentries; coarse-good only local instance identifiers renamed, dependent same-sites source/object byte-identical. Higher outer and full-price/route exact direct-import pins unchanged (11+6+1 verified); no duplicate replay claimed. Other candidate replay stopped before result and excluded. Same mathematical declaration/scope.

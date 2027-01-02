@@ -1,0 +1,30 @@
+ActualPortAuxContactWholePoly432.lean:18:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortAuxCopySwapSquare432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortAuxContactWholePoly432.lean:29:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortAuxCopySwapKernel432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortAuxContactWholePoly432.lean:42:75: warning: This simp argument is unused:
+  Matrix.mulVec_single_one
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵A̵u̵x̵C̵o̵p̵y̵S̵w̵a̵p̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵t̵o̵L̵i̵n̵'̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵V̵e̵c̵_̵s̵i̵n̵g̵l̵e̵_̵o̵n̵e̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲A̲u̲x̲C̲o̲p̲y̲S̲w̲a̲p̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲o̲L̲i̲n̲'̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲s̲i̲n̲g̲l̲e̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲M̲a̲t̲r̲i̲x̲.̲o̲n̲e̲_̲a̲p̲p̲l̲y̲,̲ ̲e̲q̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortAuxContactWholePoly432.lean:81:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortContactBasisWordEq432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortAuxCopySwapDet432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxWholeContactWordIntegral432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortContactBasisWordEq432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxWholeContactPolyIntegral432' depends on axioms: [propext, Classical.choice, Quot.sound]

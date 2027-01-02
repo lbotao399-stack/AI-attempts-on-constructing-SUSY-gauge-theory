@@ -1,0 +1,2 @@
+'Paper.actualBufferedHeatCuePoint432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualBufferedHeatCueReduction432' depends on axioms: [propext, Classical.choice, Quot.sound]

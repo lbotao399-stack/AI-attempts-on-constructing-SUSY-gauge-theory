@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "ActualOldDirectDQColorGaugeRebound432": "d1680b36204ed46fbad59c89a2e25c1fcbc9261280affa26c9d57e195423c7bc",
+    "ActualOldDirectProtectedGermDerivative432": "32cea00040e27250908f106dcabb0accfa9ad464b1204b43982d246f8621fbb2",
+    "ActualOldFrameGaugeNonsingular432": "ccf6ccd903eaf0836ef95e9b58270da32c4549e5eb3d3d560819b539a08cf1f3"
+  },
+  "exit": 0,
+  "logSHA256": "04e070bb32e905801163b33fd0507987f3be8ae13c35c0338c48732c9c65e8ef",
+  "module": "ActualOldDirectDQColorGaugeFromPhysical432",
+  "objectSHA256": "3ab20e636f02ddfc8f81d521a2647c7b873eda21af549e5200af7fa1dc739709",
+  "planSHA256": "1d282cc61a839fbc22c9088184a8b4c59a0d59e185bce920b640f9eb0ac88780",
+  "sourceSHA256": "2abcce3d2adc54a319590e37dd58b66a8471b831ae9ea7214cd2cbdaa82e87c7",
+  "status": "STRICT_PASS",
+  "wallSeconds": 9.08808649799903
+}

@@ -1,0 +1,9 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-owner-final-hbe-v8/ActualOldNativeOwnerLiteralT0AnnularNoiseTaylor432.lean:215:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-owner-final-hbe-v8/ActualOldNativeOwnerLiteralT0AnnularNoiseTaylor432.lean:286:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldNativeOwnerLiteralT0AnnularNoiseTaylor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

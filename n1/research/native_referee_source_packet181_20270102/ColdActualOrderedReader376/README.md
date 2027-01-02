@@ -1,0 +1,1 @@
+Canonical actual original physical sigma extraction reenters the same true old anti-reader on every original Fine mark. Actual AP seam matrix exterior involution and actual original physical color inverse, same native flake/crumb reader, multiplicative and anti-linear complex scalars. No independent mark source. Strict native Lean 4.32 trust0 EXIT0 all four named roots standard3.

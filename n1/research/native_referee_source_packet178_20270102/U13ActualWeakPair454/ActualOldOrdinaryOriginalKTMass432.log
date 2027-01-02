@@ -1,0 +1,20 @@
+ActualOldOrdinaryOriginalKTMass432.lean:18:92: warning: `mul_le_mul_right'` has been deprecated: Use `mul_le_mul_left` instead
+ActualOldOrdinaryOriginalKTMass432.lean:19:95: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+'Step17Source.Occupied.Marked.actualOldOrdinaryPathMassCapMul432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryPathMassCapAdj432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryPathMassCapOneSub432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryPathMassCapRow432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalCompressionInverseMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalKTMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "ActualOldDirectDQColorGaugeRebound432": "d1680b36204ed46fbad59c89a2e25c1fcbc9261280affa26c9d57e195423c7bc",
+    "ActualOldFiniteConnectorPhysicalJet432": "d6e660ccf96c902e298ed477487b9addd05c1a564c8f8e68016a3facf568d21b",
+    "ActualOldPhysicalBasedBankJet432": "0295ae11a2ddb5a8fe35deb10607e00d56ff9681d8558b0530fc9b09531fd6c1"
+  },
+  "exit": 0,
+  "logSHA256": "ea23e993737842b645c995309e4eac87436e003d3f1aa29c1f667d0041e0cbda",
+  "module": "ActualOldFiniteConnectorDQPhysical432",
+  "objectSHA256": "6006b8d4bb5157206b44d23d7ed400458ef483cebf4ac5546b829ff539403158",
+  "planSHA256": "1d282cc61a839fbc22c9088184a8b4c59a0d59e185bce920b640f9eb0ac88780",
+  "sourceSHA256": "d451e9235b0dcd15110a060e86f2dbbc17df0e837de471c5d832be04a7d4c093",
+  "status": "STRICT_PASS",
+  "wallSeconds": 15.161545069000567
+}

@@ -1,0 +1,1 @@
+Actual centered physical coordinates a valMinAbs on original matter lattice in strict compact negative collar, true a(w+5)≤2ε gives actual doubled original odd node in the opposite band w+4. Exact integer casts and both-plane margin with no seam rounding. Strict Lean 4.32 trust0 EXIT0 standard3. This is physical input support only; no fitted discrepancy.

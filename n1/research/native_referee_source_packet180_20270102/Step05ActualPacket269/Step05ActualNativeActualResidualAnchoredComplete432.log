@@ -1,0 +1,21 @@
+Step05ActualNativeActualResidualAnchoredComplete432.lean:142:44: warning: 'apply Subsingleton.elim' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Step05ActualNativeActualResidualAnchoredComplete432.lean:145:44: warning: 'apply Subsingleton.elim' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Step05ActualNativeActualResidualAnchoredComplete432.lean:142:44: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Step05ActualNativeActualResidualAnchoredComplete432.lean:145:44: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Step05ActualNativeActualResidualAnchoredComplete432.lean:142:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Step05ActualNativeActualResidualAnchoredComplete432.lean:145:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.rawTopNativeActualResidualAnchoredComplete432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

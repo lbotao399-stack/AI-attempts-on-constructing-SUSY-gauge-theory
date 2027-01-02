@@ -1,0 +1,12 @@
+ActualOldOrdinaryOriginalGroupedLinear432.lean:38:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalGroupedAddMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalGroupedScaleMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalGroupedOneZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

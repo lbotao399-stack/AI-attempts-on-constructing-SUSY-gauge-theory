@@ -1,0 +1,23 @@
+/workspace/scratch/8020d1d0ddba/restore-native/author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-082352/ActualOldNativeOwnerLiteralT0AnnularFinePrimaryTaylor432.lean:138:5: warning: Variable name `hReach` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-082352/ActualOldNativeOwnerLiteralT0AnnularFinePrimaryTaylor432.lean:147:15: warning: Variable name `hη` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-082352/ActualOldNativeOwnerLiteralT0AnnularFinePrimaryTaylor432.lean:147:24: warning: Variable name `hKc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/author-presum-lane/mixed-jets-native/owner-held-fine-final-canonical-runs/20270102-082352/ActualOldNativeOwnerLiteralT0AnnularFinePrimaryTaylor432.lean:148:5: warning: Variable name `hFour` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeOwnerLiteralT0AnnularFinePrimaryTaylor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "ActualOldActualDQWeakPathReads432": "8221df6dc0ab0639ee04c67f5055eb828d9ffd431cb9fc5c0b036a8f46513eb0",
+    "ActualOldNativeAnnularFiniteDQPhysicalLinear432": "c1c95ed83a8a266551a5bf8bfdd98aba45d2c84a8d60594b9a6dae52768ee4e8",
+    "ActualOldPhysicalRotatedSingleLieBound432": "d1bd20766cb6563ecf0ad5c6ee35534e3aee877445406a54b8c371891db989f8"
+  },
+  "exit": 0,
+  "logSHA256": "11706fcfeb2bbb0e7b51135f3a3703eb0c920b393967ac6057c1bcb56464d759",
+  "module": "ActualOldNativeAnnularDQPhysicalRotatedColumnLinear432",
+  "objectSHA256": "c32feff59bf64056c9abe4af514645f0f177fe19352b9f502782905ca9b0c05a",
+  "planSHA256": "1d282cc61a839fbc22c9088184a8b4c59a0d59e185bce920b640f9eb0ac88780",
+  "sourceSHA256": "eede8f3416a7dc96e1fe9512a10c06ba8248357a2aa57d8a4ac909013c0325e5",
+  "status": "STRICT_PASS",
+  "wallSeconds": 14.115782562003005
+}

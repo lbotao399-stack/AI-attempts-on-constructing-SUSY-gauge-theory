@@ -1,0 +1,2 @@
+'YM.CF.Vale.basicP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Nova.primal' depends on axioms: [propext, Classical.choice, Quot.sound]

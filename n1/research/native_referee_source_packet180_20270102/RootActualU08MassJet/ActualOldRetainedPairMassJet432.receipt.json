@@ -1,0 +1,23 @@
+{
+  "module": "ActualOldRetainedPairMassJet432",
+  "sourceSHA256": "c4d149a04016c1237caa0bdc395752fbccb23266089264e99be708b4a8d62b1e",
+  "logSHA256": "62d684bea17fe1f5fb57b3bec5f6892d96f23db71994eb0f60191e2044754339",
+  "objectSHA256": "6b464b26e916a4655fc144e86cbd3a330e3664538622ce47f28cb03aba2df48c",
+  "inputObjects": [
+    {
+      "name": "B7ActualOldMassVacSlope432.olean",
+      "sha256": "18a9b16f4cd36ced69dc1cdf2fdeefb2ce12908f0512339fc347cfee3276a7e1"
+    },
+    {
+      "name": "ActualOldRetainedPairMassJet432.lean",
+      "sha256": "c4d149a04016c1237caa0bdc395752fbccb23266089264e99be708b4a8d62b1e"
+    }
+  ],
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Original one-grid finite retained ordered source, no analytic bound or score"
+}

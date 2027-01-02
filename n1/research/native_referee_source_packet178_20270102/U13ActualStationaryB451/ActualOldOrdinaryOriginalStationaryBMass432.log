@@ -1,0 +1,7 @@
+ActualOldOrdinaryOriginalStationaryBMass432.lean:37:7: warning: `mul_le_mul_right'` has been deprecated: Use `mul_le_mul_left` instead
+ActualOldOrdinaryOriginalStationaryBMass432.lean:37:100: warning: `mul_le_mul_right'` has been deprecated: Use `mul_le_mul_left` instead
+ActualOldOrdinaryOriginalStationaryBMass432.lean:41:88: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalStationaryBMass432.lean:43:7: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalStationaryMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

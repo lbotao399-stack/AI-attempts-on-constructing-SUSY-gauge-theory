@@ -1,0 +1,2 @@
+'B7ActualOldOriginalObsGauge.retainedMarkedTerm_swap432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.retainedMarked_factor432' depends on axioms: [propext, Classical.choice, Quot.sound]

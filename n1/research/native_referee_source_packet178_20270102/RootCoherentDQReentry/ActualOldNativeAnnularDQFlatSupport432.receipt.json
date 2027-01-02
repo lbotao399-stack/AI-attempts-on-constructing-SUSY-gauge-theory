@@ -1,0 +1,17 @@
+{
+  "directImportObjects": {
+    "ActualOldDirectDQColorGaugeRebound432": "d1680b36204ed46fbad59c89a2e25c1fcbc9261280affa26c9d57e195423c7bc",
+    "ActualOldFramePathMatrixGauge432": "0b9b8bf01aef8430249738848c3c86b872afafdf426575df7d00878ca3027622",
+    "ActualOldNativeRawRootedSineRecord432": "89db830fe8e1bc4a50c83f3911cf6aae3c50f9139c34e52701152776e54f10cb",
+    "ActualOldNativeRootedLinearMapsRebound432": "fd40c236e312791e010a81aa37f3bd398100c9269fb58ddd2a2a0460c975ff9b",
+    "ActualOldProtectedDQCompleteReadZeroRebound432": "292fd2822c9d131bdfb86edeedffe504ce78f6de4df4ef8f191f797d24a5b10f"
+  },
+  "exit": 0,
+  "logSHA256": "907d1dd1dc25e1dd543e6ab2a7d95af8b34cd0fd839d31bbb75dcdcbaf133887",
+  "module": "ActualOldNativeAnnularDQFlatSupport432",
+  "objectSHA256": "de9fe2ea95cdd4600c6e18adca7360051c502aff8ec1397afea6795565e8b9b8",
+  "planSHA256": "1d282cc61a839fbc22c9088184a8b4c59a0d59e185bce920b640f9eb0ac88780",
+  "sourceSHA256": "92de356dd72df528b39e9d8d26b1499fef1a649abc35437ab6e6c69178145194",
+  "status": "STRICT_PASS",
+  "wallSeconds": 9.024327981998795
+}

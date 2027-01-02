@@ -1,0 +1,2 @@
+'YM.CF.Buffered.heatTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Buffered.heatNum' depends on axioms: [propext, Classical.choice, Quot.sound]

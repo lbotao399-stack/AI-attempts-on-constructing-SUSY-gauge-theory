@@ -1,0 +1,21 @@
+Step05ActualNativeActualResidualPriceFromOutgoing432.lean:109:157: warning: 'apply Subsingleton.elim' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Step05ActualNativeActualResidualPriceFromOutgoing432.lean:111:157: warning: 'apply Subsingleton.elim' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Step05ActualNativeActualResidualPriceFromOutgoing432.lean:113:103: warning: 'apply Subsingleton.elim' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Step05ActualNativeActualResidualPriceFromOutgoing432.lean:109:157: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Step05ActualNativeActualResidualPriceFromOutgoing432.lean:111:157: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Step05ActualNativeActualResidualPriceFromOutgoing432.lean:113:103: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.rawTopNativeActualResidualPriceFromOutgoing432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
