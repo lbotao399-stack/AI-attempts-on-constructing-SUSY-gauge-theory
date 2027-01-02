@@ -156,3 +156,13 @@ rechecks the extra migration clauses separately.
   signed mass zero and the exact charge action even
   when the folded sum has less axial symmetry than
   a local correction-free chart.
+* In [the physical-resolution limit](proofs/resolution.md)
+  the equal-corner connector of two unequal centered widths
+  need not be one. Its normalized adjoint trace multiplies
+  the fourth power of the width ratio. With a nontrivial
+  component action on the center the [shared root](proofs/central_graph.md)
+  retains the covariance of the two finite rotations.
+  The central graph estimate is in variation against its
+  varying Gaussian comparison. On the original link variables
+  a flat limit for all Borel tests is impossible even for a
+  single torus square. See [the exact examples](checks/resolution.py).

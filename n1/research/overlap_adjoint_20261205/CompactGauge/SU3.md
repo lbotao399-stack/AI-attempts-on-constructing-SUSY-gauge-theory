@@ -1,6 +1,6 @@
 # Author score for SU(3)
 
-**67.8/100** · 71/103 obligations · 缺乏交叉检验
+**68.6/100** · 72/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. No independent credit is used. See [reopened claims](CHALLENGES.md).
 See [the evidence and reasons](su3.tsv) and [prerequisites](gates.tsv).
@@ -12,7 +12,7 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 | A | 12 | 12 | 9/9 |
 | B | 12 | 12 | 21/21 |
 | C | 32 | 32 | 19/19 |
-| D | 2 | 16 | 8/20 |
+| D | 2.8 | 16 | 9/20 |
 | E | 9.8 | 20 | 14/24 |
 | F | 0 | 8 | 0/10 |
 
@@ -70,7 +70,7 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 | D01.1 | 0.3 | Accepted in [octet.md](proofs/octet.md), [spectral.md](proofs/spectral.md), [planes.md](proofs/planes.md), [paths.md](proofs/paths.md) | 缺乏交叉检验 |
 | D01.2 | 1.2 | Open | 缺乏交叉检验 |
 | D02.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [spectral.md](proofs/spectral.md), [paths.md](proofs/paths.md) | 缺乏交叉检验 |
-| D02.2 | 0.8 | Open | 缺乏交叉检验 |
+| D02.2 | 0.8 | Accepted in [octet.md](proofs/octet.md), [resolution.md](proofs/resolution.md), [central_graph.md](proofs/central_graph.md), [normalized.md](proofs/normalized.md) | 缺乏交叉检验 |
 | D03.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [products.md](proofs/products.md), [endpoints.md](proofs/endpoints.md), [gluing.md](proofs/gluing.md), [neutral.md](proofs/neutral.md) | 缺乏交叉检验 |
 | D03.2.1 | 0.2 | Accepted in [octet.md](proofs/octet.md), [products.md](proofs/products.md) | 缺乏交叉检验 |
 | D03.2.2 | 0.6 | Open | 缺乏交叉检验 |
