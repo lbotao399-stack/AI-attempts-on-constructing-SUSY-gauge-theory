@@ -1,3 +1,4 @@
+import ActualRegionalScalarStructuralHitJan02
 import ActualIntrinsicCanonicalOwnerReachJan02
 import ActualRegularBadReadHaloJan02
 import ActualHistoricalCoverInflationJan02
@@ -1438,6 +1439,19 @@ schedule row, chronological reference (not fitted beta),
 actual sampled literal original tags and Qcopy, positive
 repair/profile delay, actual previous labels and complete
 source geometry. No unrelated globally admitted branch. -/
+/-- The same structural no-hit exclusion as the global actual
+regional post source. Use literal old/new stored query labels,
+not coefficient nonzero or any global completion. -/
+def actualIntrinsicCanonicalRegionalPostHitJan02(k:Key):Prop:=
+  match postKey k with
+  | some (.inr p)=>match p.2 with
+    | .inl _=>True
+    | .inr rp=>
+      let i:=actualOldNativeAuthorCoarseSlot432 M C.cutC p.1
+      actualRegionalScalarStructuralHitJan02 fcut Rin keepRi keepJi C.a C.gaugeHs priorScalar.σ
+        C.spinStep C.cutF C.cutC Fm Vm regionOf i i rp
+  | _=>True
+
 def actualIntrinsicCanonicalLocalStageLegalJan02:Prop:=
   gaugePlanReceipt.J=Jincoming∧ActualHistUniformAdmission432 gaugePlanReceipt.J C.gaugeHs∧
   C.gaugeStep.L=gaugePlan.L∧
@@ -1462,6 +1476,7 @@ def actualIntrinsicCanonicalLocalStageLegalJan02:Prop:=
   (∀k:Key,actualIntrinsicCanonicalPostLengthEligibleRoleJan02 (postKey k)=true→
     actualIntrinsicCanonicalPostStencilRoleJan02 (postKey k)⊆actualIntrinsicCanonicalPostRectangleRoleJan02 (postKey k)∧
       0≤postRect*(b:ℝ)∧10*postRect*(b:ℝ)<(M.val:ℝ))∧
+  (∀k:Key,actualIntrinsicCanonicalRegionalPostHitJan02 k)∧
   KK⊆actualIntrinsicLocalPriorPresentKJan02 oldShape∧
   (∀e:E,0<mult (.inl e)→e∈actualIntrinsicLocalPriorPresentEJan02 oldShape∧
     priorEAnchor e∈priorE e)∧

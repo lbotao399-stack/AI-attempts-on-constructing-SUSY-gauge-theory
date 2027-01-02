@@ -1,3 +1,4 @@
+import ActualRegionalScalarStructuralHitJan02
 import ActualMeasuredMarkedIncomingSharpJan02
 import ActualCorrectedShortAffineProfileSupportJan02
 import ActualSharpHaarMayerJan02
@@ -3731,6 +3732,21 @@ def globalFixedOuterChartLegal:Prop:=
   RepairStageReceipt ∧ 0<y ∧ 0<v.t ∧ 0<v.tc ∧ 0≤r ∧
   0<β.re ∧ y≤2*β.re
 
+/-- A regional closed scalar is an old-minus-new hybrid
+difference. The only structural zero exclusion is the actual
+stored query list having no link belonging to that region.
+This is a literal geometric source test independent of field
+values or numerical coefficient sizes. Base SL is unaffected. -/
+def actualExplicitMasterRegionalPostHitJan02(k:Key):Prop:=
+  match postKey k with
+  | some (.inr p)=>match p.2 with
+    | .inl _=>True
+    | .inr rp=>
+      let i:=actualOldNativeAuthorCoarseSlot432 M C.cutC p.1
+      actualRegionalScalarStructuralHitJan02 regionCutF Rin keepRi keepJi C.a C.gaugeHs
+        priorScalar.σ C.spinStep C.cutF C.cutC FcM VscM regionOf i i rp
+  | _=>True
+
 /-- The original physical choice type fixes all genuine path and
 ticket eligibility. A present E/K must come from the literal
 preceding grouped q roster. The read list has already been
@@ -3738,14 +3754,14 @@ constructed by the original selected prior and numbered path
 source, never accepted by a free callback or a coefficient
 nonzero test. -/
 def globalPerKeySourceLegal(k:Key)(_q:IndependentSource k)(_rs:List Read):Prop:=
-  match k.val with
+  (match k.val with
   | .inl o=>o∈Bset
   | .inr (.inl q)=>q∈Kset∧q∈actualExplicitMasterPriorPresentKJan02
   | .inr (.inr (.inl q))=>q∈O
   | .inr (.inr (.inr ⟨e,i⟩))=>i.val<mult e∧
     match e with
     | .inl e=>e∈actualExplicitMasterPriorPresentEJan02
-    | .inr _=>True
+    | .inr _=>True) ∧ actualExplicitMasterRegionalPostHitJan02 k
 local notation "MasterPriorArguments" cs bs=>fun k:Key=>
   if hc:cs.length=GlobalRoles.length then
     if hb:bs.length=GlobalRoles.length then
@@ -4022,6 +4038,7 @@ local notation "actualStageLegality"=>
   (∀k,actualExplicitMasterPostLengthEligibleJan02 k=true→
     actualExplicitMasterPostStencilJan02 k⊆actualExplicitMasterPostRectangleJan02 k∧
     0≤postRect*r∧10*postRect*r<(M.val:ℝ)) ∧
+  (∀k:Key,actualExplicitMasterRegionalPostHitJan02 k) ∧
   Kset⊆actualExplicitMasterPriorPresentKJan02 ∧
   (∀e:E,0<mult (.inl e)→e∈actualExplicitMasterPriorPresentEJan02) ∧
   (∀e:E,0<mult (.inl e)→priorEAnchor e∈actualExplicitMasterGroupedESupportJan02 priorQSupport e) ∧
@@ -6373,7 +6390,12 @@ local notation "SampleRef"=>ActualOldReverseWholeRawSample432 M.val TagA TagB Fr
 local notation "OutRef"=>SignedSlot (Slot M.val)
 local notation "Len"=>actualOldRHSCycleLenPair432 N.val M.val rF rC
 local notation "AuxRef"=>ActualOldRHSAuxPair432 N.val M.val
-local notation "FrameRef"=>ActualOldRHSFramePair432 N.val M.val
+-- Literal original two independent auxiliary coordinate families are
+-- embedded in the one reference X by disjoint sum, never reused
+-- as each other's physical random source. Unused coordinates have
+-- normalized unit measures; the actual compiler reads Haar on .inl
+-- and original sampled raw-seed priority on .inr only.
+local notation "FrameRef"=>(ActualOldRHSFramePair432 N.val M.val⊕RawSeedKey)
 local notation "ExtRef"=>CoeffExt (Out:=OutRef)
 local notation "LabelRef"=>LeafRef×Finset OutRef
 
@@ -14456,9 +14478,12 @@ No separate arbitrary per-key source predicate. -/
 theorem actualExplicitMasterGeneratedSourceLegalJan02
     (hK:Kset⊆actualExplicitMasterPriorPresentKJan02)
     (hE:∀e:E,0<mult (.inl e)→e∈actualExplicitMasterPriorPresentEJan02)
+    (hSL:∀k:Key,actualExplicitMasterRegionalPostHitJan02 k)
     (k:Key)(q:IndependentSource k)(rs:List Read):
     globalPerKeySourceLegal k q rs:=by
   classical
+  unfold globalPerKeySourceLegal
+  refine ⟨?_,hSL k⟩
   rcases k with ⟨k,hk⟩
   rcases k with o|⟨k|⟨u|⟨e,i⟩⟩⟩
   · simpa [globalPerKeySourceLegal,actualOccupiedSelectedBank,actualGasSelectedBank] using hk
@@ -14528,10 +14553,11 @@ theorem actualExplicitMasterAdmissionFromLiteralSourceJan02(p:GB)
   unfold actualStageLegality at hStage0
   have hKP:Kset⊆actualExplicitMasterPriorPresentKJan02:=by tauto
   have hEP:∀e:E,0<mult (.inl e)→e∈actualExplicitMasterPriorPresentEJan02:=by tauto
+  have hSL:∀k:Key,actualExplicitMasterRegionalPostHitJan02 k:=by tauto
   apply (actualExplicitMasterPreAdmissionIffJan02 p hv hm).mpr
   refine ⟨hMark,hK,hStage,actualExplicitMasterFixedOuterLegalFromStageJan02 hStage hβ hScale,?_,?_⟩
   · intro k
-    exact actualExplicitMasterGeneratedSourceLegalJan02 hKP hEP k _ _
+    exact actualExplicitMasterGeneratedSourceLegalJan02 hKP hEP hSL k _ _
   · intro k _
     exact actualExplicitMasterGeneratedGuardLegalJan02 p k
 
