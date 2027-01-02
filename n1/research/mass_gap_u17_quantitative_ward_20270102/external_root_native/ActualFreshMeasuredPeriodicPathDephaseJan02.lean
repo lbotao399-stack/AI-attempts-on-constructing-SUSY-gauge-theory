@@ -97,8 +97,57 @@ theorem actualFreshDephaseEntryNormJan02
   · simp [actualFreshDephasePathBankJan02,actualFreshPaperLiftPhaseJan02,h]
   · simp [actualFreshDephasePathBankJan02,actualFreshPaperLiftPhaseJan02,h]
 
+/-- Exact zero lift has no seam sign, independently of cut. -/
+theorem actualFreshPaperLiftPhaseZeroJan02(cut x:Paper.Lattice N):
+    actualFreshPaperLiftPhaseJan02 cut x 0=1:=by
+  unfold actualFreshPaperLiftPhaseJan02
+  have h:SameLift (canonicalRoute (0:LiftVector)) []:=by
+    intro j
+    simp [canonicalRoute_net,signedNet]
+  rw [actualFreshPaperAPSameLift432 cut x _ _ h]
+  rfl
+
+/-- A reversed physical endpoint has the same real sign.
+The endpoint identity is an actual path-geometry receipt. -/
+theorem actualFreshPaperLiftPhaseReverseJan02(cut x y:Paper.Lattice N)(d:LiftVector)
+    (hy:actualOccupiedPaperRouteEnd x (canonicalRoute d)=y):
+    actualFreshPaperLiftPhaseJan02 cut y (-d)=
+      actualFreshPaperLiftPhaseJan02 cut x d:=by
+  have hp:=actualFreshPaperLiftPhaseAddJan02 cut x y d (-d) hy
+  rw [add_neg_cancel,actualFreshPaperLiftPhaseZeroJan02] at hp
+  have hs:=actualFreshPaperLiftPhaseSquareJan02 cut x d
+  rcases actualFreshPaperAPUnitPhaseJan02 cut x (canonicalRoute d) with h|h
+  · change actualFreshPaperLiftPhaseJan02 cut x d=1 at h
+    rw [h,one_mul] at hp
+    exact hp.symm.trans h.symm
+  · change actualFreshPaperLiftPhaseJan02 cut x d= -1 at h
+    rw [h,neg_mul,one_mul] at hp
+    calc
+      _= -1:=by linear_combination -hp
+      _=_:=h.symm
+
+/-- Keep genuine structural zero labels, including the original
+off-diagonal identity Unit labels. Their geometry need not
+identify a nonzero path endpoint and no label is removed. -/
+theorem actualFreshDephaseMulCoeffZeroSafeJan02
+    (siteI:I→Paper.Lattice N)(siteJ:J→Paper.Lattice N)
+    (A:ActualCountableColorPath I J Read)(B:ActualCountableColorPath J K Read)
+    (i:I)(k:K)(p:(A.mul B).Path i k)
+    (hEndpoint:A.coeff i p.1 p.2.1=0∨B.coeff p.1 k p.2.2=0∨
+      actualOccupiedPaperRouteEnd (siteI i)
+        (canonicalRoute (A.lift i p.1 p.2.1))=siteJ p.1):
+    (actualFreshDephasePathBankJan02 cut siteI (A.mul B)).coeff i k p=
+      ((actualFreshDephasePathBankJan02 cut siteI A).mul
+        (actualFreshDephasePathBankJan02 cut siteJ B)).coeff i k p:=by
+  rcases hEndpoint with h|h|h
+  · simp [actualFreshDephasePathBankJan02,ActualCountableColorPath.mul,h]
+  · simp [actualFreshDephasePathBankJan02,ActualCountableColorPath.mul,h]
+  · exact actualFreshDephaseMulCoeffJan02 cut siteI siteJ A B i k p h
+
 end
 end Step17Source.Occupied.Marked
 #print axioms Step17Source.Occupied.Marked.actualFreshPaperLiftPhaseAddJan02
 #print axioms Step17Source.Occupied.Marked.actualFreshDephaseMulCoeffJan02
 #print axioms Step17Source.Occupied.Marked.actualFreshDephaseEntryNormJan02
+#print axioms Step17Source.Occupied.Marked.actualFreshPaperLiftPhaseReverseJan02
+#print axioms Step17Source.Occupied.Marked.actualFreshDephaseMulCoeffZeroSafeJan02
