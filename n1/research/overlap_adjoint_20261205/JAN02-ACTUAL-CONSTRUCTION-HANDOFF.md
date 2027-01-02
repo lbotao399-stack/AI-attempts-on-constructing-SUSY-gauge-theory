@@ -87,7 +87,9 @@ not copies of definitions or a replay of the direct candidate.
 
 | OriginalOffcapInheritedThreeListPair948 | `16d991d8a13876d9fd1040f2511ddb31155aaf94` | 7 |
 
-Total: 10 modules, 69 standard axiom reports. Each has the exact source,
+| OriginalActualRectangularThreeListContraction948 | `3179676e7d00cf19a4e6b7ac5694b2cfaa56b34d` | 8 |
+
+Total: 11 modules, 77 standard axiom reports. Each has the exact source,
 log and JSON receipt in this packet. Other copied finite
 Wick/ordinal/rare/read leaves have separate receipts and scope.
 No direct compiler native pass is implied.

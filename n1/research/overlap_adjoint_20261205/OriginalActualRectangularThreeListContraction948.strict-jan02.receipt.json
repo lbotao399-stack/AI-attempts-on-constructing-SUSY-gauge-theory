@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/target_many_fields_20261231/research/OriginalActualRectangularThreeListContraction948.lean",
+  "tracked_source_git_blob": "3179676e7d00cf19a4e6b7ac5694b2cfaa56b34d",
+  "scope": "Exact tracked original rectangular three-list contraction, mixed CAR, antisymmetry and row/column product price. Sequential original native module replay, not full actual compiler.",
+  "source_sha256": "c7cd42e26dde00fcef421ea021df96c1c88f76a8726cfe071ebc58aa386cce71",
+  "log_sha256": "856d9721a79a6583e93b6f3c19d88408ca18e3aa058374cf7637e96865bbc488",
+  "axiom_reports": 8,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}
