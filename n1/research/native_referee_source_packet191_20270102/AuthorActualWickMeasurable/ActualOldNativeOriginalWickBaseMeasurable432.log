@@ -1,0 +1,16 @@
+ActualOldNativeOriginalWickBaseMeasurable432.lean:19:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualWickGeneratedBase851.actualOldNativeAssignedCoeffMeasurable432`:
+  [(i : Fin n) → Fintype (O i)]
+  [(i j : Fin n) → Fintype (P i j)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(i : Fin n) → Fintype (O i)] [(i j : Fin n) → Fintype (P i j)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualWickGeneratedBase851.actualOldNativeAssignedCoeffMeasurable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickGeneratedBase851.actualOldNativeRecordPathReadMeasurable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickGeneratedBase851.actualOldNativeOriginalWickBaseMeasurable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

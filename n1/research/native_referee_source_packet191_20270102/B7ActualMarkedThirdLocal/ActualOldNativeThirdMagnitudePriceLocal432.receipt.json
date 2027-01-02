@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeThirdMagnitudePriceLocal432",
+  "sourceSHA256": "4f64c3f0ae0e2e71c0ceec2c552fb493b89fd4ddeee5c97f2b2ce335ff242ab5",
+  "objectSHA256": "12c0b785774ef7798d9088607a9dcf4250851fccc2499b5b6a1367a063ccd113",
+  "logSHA256": "b6bea6984857e8840f3845b897139e8672be59250599621ca1d23cb2c34b40fc",
+  "directImportObjects": {
+    "ActualOldNativeAffectedJointFromActualRows432": "e4759896bcfc5dda40f02a67d06e14081a8444ccd689615943d2c9216103091d"
+  },
+  "exit": 0,
+  "wallSeconds": 18.074169065999968
+}

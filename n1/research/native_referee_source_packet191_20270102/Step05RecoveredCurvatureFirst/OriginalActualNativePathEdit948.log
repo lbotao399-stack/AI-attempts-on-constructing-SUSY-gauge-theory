@@ -1,0 +1,5 @@
+'XuGap.ActualNativePathEdit948.signedTransport_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePathEdit948.cancel_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePathEdit948.swap_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePathEdit948.chainChord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualNativePathEdit948.chainChord_cap' depends on axioms: [propext, Classical.choice, Quot.sound]

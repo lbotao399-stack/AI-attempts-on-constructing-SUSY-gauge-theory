@@ -1,0 +1,1151 @@
+{
+  "targets": [
+    "ActualFullSelectedAssignmentIntegratedOwnerSubtype432",
+    "ActualGeneratedPhysicalStrongNumerics432",
+    "ActualGeneratedPhysicalPacketOwned432",
+    "ActualLocalOwnerRawSeedAndMagnitude432",
+    "ActualAssignmentLiveRegisteredFactors432"
+  ],
+  "graph": {
+    "OriginalActualSixPhysicalRows851": {
+      "path": "OriginalActualSixPhysicalRows851.lean",
+      "sha256": "c14787cccf1b43b85cbd811c9d49ad7bd794c4e66892c235c24ff50968141fe9",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualSixPhysicalRows851.lean",
+      "deps": []
+    },
+    "OriginalActualEnergyOccurrence851": {
+      "path": "OriginalActualEnergyOccurrence851.lean",
+      "sha256": "06f9658af696cdf7635e45c642b9a2f4cbda98d93a0387a465dd5f000d2c83ed",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualEnergyOccurrence851.lean",
+      "deps": [
+        "OriginalActualSixPhysicalRows851"
+      ]
+    },
+    "OriginalActualOwnerEnergyExponential851": {
+      "path": "OriginalActualOwnerEnergyExponential851.lean",
+      "sha256": "2199fd8533e7bde1fc3b4d995d118ac85fb0c66b19b1b7c59591bec65e7a5236",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualOwnerEnergyExponential851.lean",
+      "deps": [
+        "OriginalActualEnergyOccurrence851"
+      ]
+    },
+    "XuGap.ActualSU2HaarU01": {
+      "path": "XuGap/ActualSU2HaarU01.lean",
+      "sha256": "62450a417d9a2c7a658c69990a811a5b9ed77546f6e448b90306463274f098b0",
+      "origin": "index-view/n1/research/target_many_fields_20261231/research/XuGap/ActualSU2HaarU01.lean",
+      "deps": []
+    },
+    "XuGap.ActualFiniteSU2OverlapU01": {
+      "path": "XuGap/ActualFiniteSU2OverlapU01.lean",
+      "sha256": "545fee8f3c05e5e6afa24d576624ed92a92d0d57e4bc66e92ec02bee4ef10bb4",
+      "origin": "index-view/n1/research/target_many_fields_20261231/research/XuGap/ActualFiniteSU2OverlapU01.lean",
+      "deps": [
+        "XuGap.ActualSU2HaarU01"
+      ]
+    },
+    "XuGap.ActualU1GaugeAdmissionU01": {
+      "path": "XuGap/ActualU1GaugeAdmissionU01.lean",
+      "sha256": "de02ba1008c69f5e1f2ec493d205ff55e66cffe33f8d15f3aabd5d9ae602eb16",
+      "origin": "index-view/n1/research/target_many_fields_20261231/research/XuGap/ActualU1GaugeAdmissionU01.lean",
+      "deps": [
+        "XuGap.ActualFiniteSU2OverlapU01"
+      ]
+    },
+    "XuGap.ActualU1AdjointAlgebraU01": {
+      "path": "XuGap/ActualU1AdjointAlgebraU01.lean",
+      "sha256": "61e4e11b6b9d3c6862e9d7d5658d1db4d00aa17fec1da5b31679e6a66861e84e",
+      "origin": "index-view/n1/research/target_many_fields_20261231/research/XuGap/ActualU1AdjointAlgebraU01.lean",
+      "deps": [
+        "XuGap.ActualU1GaugeAdmissionU01"
+      ]
+    },
+    "OriginalActualNativeCurvatureChord851": {
+      "path": "OriginalActualNativeCurvatureChord851.lean",
+      "sha256": "dbf41b5334e7330a1c5766a3e209a876990d4e9e4b50fc59b86ccc4f3a201068",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualNativeCurvatureChord851.lean",
+      "deps": [
+        "XuGap.ActualU1AdjointAlgebraU01",
+        "XuGap.ActualU1GaugeAdmissionU01"
+      ]
+    },
+    "OriginalActualPhysicalRowsBuild851": {
+      "path": "OriginalActualPhysicalRowsBuild851.lean",
+      "sha256": "f32ef18b254c6d7b723d4ed41be25276e9e0f2b4bf272d24cea661ae12e57ad3",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualPhysicalRowsBuild851.lean",
+      "deps": [
+        "OriginalActualNativeCurvatureChord851",
+        "OriginalActualSixPhysicalRows851"
+      ]
+    },
+    "OriginalActualPhysicalRowPointwisePrice851": {
+      "path": "OriginalActualPhysicalRowPointwisePrice851.lean",
+      "sha256": "9b5e8b1e6881a88eef559ae35a68685c16e74b53f83333c63fd685393fea88ff",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualPhysicalRowPointwisePrice851.lean",
+      "deps": [
+        "OriginalActualPhysicalRowsBuild851"
+      ]
+    },
+    "OriginalActualPhysicalRowPriceBinding851": {
+      "path": "OriginalActualPhysicalRowPriceBinding851.lean",
+      "sha256": "d73ee0914c8d672e6c27ae5be471d734bcac32b053650aab4865921a8819d149",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualPhysicalRowPriceBinding851.lean",
+      "deps": [
+        "OriginalActualPhysicalRowPointwisePrice851"
+      ]
+    },
+    "OriginalActualPhysicalCarryPrice851": {
+      "path": "OriginalActualPhysicalCarryPrice851.lean",
+      "sha256": "4b75007b8c09a6253d2986523373860220b853f75052383a9c5eb02834855fde",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualPhysicalCarryPrice851.lean",
+      "deps": [
+        "OriginalActualPhysicalRowPriceBinding851"
+      ]
+    },
+    "OriginalActualFailedSelectorWitnessPrice851": {
+      "path": "OriginalActualFailedSelectorWitnessPrice851.lean",
+      "sha256": "3065447bffacc5f1278785c7eccccda3c849128b80e82899339adda1a8a0aee7",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualFailedSelectorWitnessPrice851.lean",
+      "deps": []
+    },
+    "OriginalActualNativeFaceSelectorBall851": {
+      "path": "OriginalActualNativeFaceSelectorBall851.lean",
+      "sha256": "78240e06ce2a05a08bf127a8a51876992ba5db3a8825d7d8b6cb13894f972067",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualNativeFaceSelectorBall851.lean",
+      "deps": [
+        "OriginalActualFailedSelectorWitnessPrice851"
+      ]
+    },
+    "OriginalActualOmittedSecondaryTransportPrice851": {
+      "path": "OriginalActualOmittedSecondaryTransportPrice851.lean",
+      "sha256": "e8d82c2cb0368e0e4484f7dcdb230c77c088b712e3b71df5a5c9cabdcbb27af3",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualOmittedSecondaryTransportPrice851.lean",
+      "deps": [
+        "OriginalActualPhysicalCarryPrice851",
+        "OriginalActualNativeFaceSelectorBall851"
+      ]
+    },
+    "OriginalActualFineSeedReserve851": {
+      "path": "OriginalActualFineSeedReserve851.lean",
+      "sha256": "28eace81668d5a485e20e8e731bbd132f32b5bd00671e6d7417082ebd2df0dc1",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualFineSeedReserve851.lean",
+      "deps": [
+        "OriginalActualOmittedSecondaryTransportPrice851"
+      ]
+    },
+    "OriginalActualNativeReserveFromCarry851": {
+      "path": "OriginalActualNativeReserveFromCarry851.lean",
+      "sha256": "8b952b0f7e98b072c62e6ade6e03a8e9c93ea72d58d8428e3707b2916215bfe7",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualNativeReserveFromCarry851.lean",
+      "deps": [
+        "OriginalActualFineSeedReserve851"
+      ]
+    },
+    "OriginalActualStoredFaceSelectorPrice851": {
+      "path": "OriginalActualStoredFaceSelectorPrice851.lean",
+      "sha256": "0b38c4996a794b79f2c513f8bf5654c1e804b7d18c2c6126da5045be9a7a500b",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualStoredFaceSelectorPrice851.lean",
+      "deps": [
+        "OriginalActualNativeFaceSelectorBall851",
+        "OriginalActualNativeCurvatureChord851"
+      ]
+    },
+    "OriginalActualCompleteFineReserve851": {
+      "path": "OriginalActualCompleteFineReserve851.lean",
+      "sha256": "ada6bd4a576f4bed0696c8e0da327918bfa197c274fc745b80a2ccd2e8e2e8da",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualCompleteFineReserve851.lean",
+      "deps": [
+        "OriginalActualNativeReserveFromCarry851",
+        "OriginalActualStoredFaceSelectorPrice851"
+      ]
+    },
+    "OriginalActualOwnerOmittedSecondary851": {
+      "path": "OriginalActualOwnerOmittedSecondary851.lean",
+      "sha256": "469524c56b01ac44c73e7ae6488574cab0664f6e653fa90ac16ec4ad05ecf388",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualOwnerOmittedSecondary851.lean",
+      "deps": [
+        "OriginalActualOmittedSecondaryTransportPrice851"
+      ]
+    },
+    "OriginalActualOwnerFailedSelector851": {
+      "path": "OriginalActualOwnerFailedSelector851.lean",
+      "sha256": "44ffe9e9a514b98bfac714a48d6fbf40681f43bfa1805095fe06de0d1cdc89a7",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualOwnerFailedSelector851.lean",
+      "deps": [
+        "OriginalActualStoredFaceSelectorPrice851"
+      ]
+    },
+    "OriginalActualOwnerFineReserve851": {
+      "path": "OriginalActualOwnerFineReserve851.lean",
+      "sha256": "0a19ca1b8100d46cac156a2757ebb36d1d79df734a31533d0b995ba01f79f03d",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualOwnerFineReserve851.lean",
+      "deps": [
+        "OriginalActualCompleteFineReserve851",
+        "OriginalActualOwnerOmittedSecondary851",
+        "OriginalActualOwnerFailedSelector851"
+      ]
+    },
+    "OriginalActualOwnerFineAbsorption851": {
+      "path": "OriginalActualOwnerFineAbsorption851.lean",
+      "sha256": "b158b4cf8300ef60654c236e664b76d999eb98d5cac58d47260880223edf46ef",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualOwnerFineAbsorption851.lean",
+      "deps": [
+        "OriginalActualOwnerFineReserve851"
+      ]
+    },
+    "OriginalActualNativeH2OwnerJoin851": {
+      "path": "OriginalActualNativeH2OwnerJoin851.lean",
+      "sha256": "bc816ad7ae3601d5ddfbe411d5ce571b0f0a92efb1bf0566c9768aeeff8d03dd",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualNativeH2OwnerJoin851.lean",
+      "deps": [
+        "OriginalActualNativeFaceSelectorBall851"
+      ]
+    },
+    "OriginalActualNativeOwnerFineCount851": {
+      "path": "OriginalActualNativeOwnerFineCount851.lean",
+      "sha256": "265ba7dbd5c7c3700f9818f0c460f13c9b8572ddf163436df5201dccbda39c97",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualNativeOwnerFineCount851.lean",
+      "deps": [
+        "OriginalActualOwnerFineAbsorption851",
+        "OriginalActualNativeH2OwnerJoin851"
+      ]
+    },
+    "OriginalActualNativeCoarseReserve851": {
+      "path": "OriginalActualNativeCoarseReserve851.lean",
+      "sha256": "927ebc071180114d4e1e9d978b7b66b4cc5f02b4a7fdeac6b9ac84c72915681e",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualNativeCoarseReserve851.lean",
+      "deps": [
+        "OriginalActualPhysicalRowPriceBinding851"
+      ]
+    },
+    "OriginalActualNativeNoiseReserve851": {
+      "path": "OriginalActualNativeNoiseReserve851.lean",
+      "sha256": "6305f0d46af74042eb489d704dd8aba9322bf5a8c6e5d332f99daa465c87f05d",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualNativeNoiseReserve851.lean",
+      "deps": [
+        "OriginalActualNativeReserveFromCarry851"
+      ]
+    },
+    "OriginalActualOwnerMismatchDefectPrice851": {
+      "path": "OriginalActualOwnerMismatchDefectPrice851.lean",
+      "sha256": "d3b41d907ef391051096aaab88d4ae178c112f3a1fa504f2e892adfe9d87d5e9",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualOwnerMismatchDefectPrice851.lean",
+      "deps": [
+        "OriginalActualSixPhysicalRows851"
+      ]
+    },
+    "OriginalActualNativeOwnerRawReserve851": {
+      "path": "OriginalActualNativeOwnerRawReserve851.lean",
+      "sha256": "43c95c6706aabae281f88339cb20324ba2eb98b2590aa18c6e688d6e46108537",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualNativeOwnerRawReserve851.lean",
+      "deps": [
+        "OriginalActualNativeOwnerFineCount851",
+        "OriginalActualNativeCoarseReserve851",
+        "OriginalActualNativeNoiseReserve851",
+        "OriginalActualOwnerMismatchDefectPrice851",
+        "OriginalActualEnergyOccurrence851"
+      ]
+    },
+    "OriginalActualOwnerFineFromCarry851": {
+      "path": "OriginalActualOwnerFineFromCarry851.lean",
+      "sha256": "dc1d21d7cc7939941485a6a2774abf454aad7f124f905dc777a56c9399a23fa8",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualOwnerFineFromCarry851.lean",
+      "deps": [
+        "OriginalActualNativeOwnerFineCount851"
+      ]
+    },
+    "OriginalActualOwnerRawFromNative851": {
+      "path": "OriginalActualOwnerRawFromNative851.lean",
+      "sha256": "55aaecc4b43b53bd55f284a551d367cac9ec3e7fdde72f312dcced6ace5d6af8",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualOwnerRawFromNative851.lean",
+      "deps": [
+        "OriginalActualNativeOwnerRawReserve851",
+        "OriginalActualOwnerFineFromCarry851"
+      ]
+    },
+    "OriginalActualOwnerEnergyBinding851": {
+      "path": "OriginalActualOwnerEnergyBinding851.lean",
+      "sha256": "893d8a82645658029da7ac2a36afab7fc6b3eb3441ba741a67e04b25bfc4a914",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualOwnerEnergyBinding851.lean",
+      "deps": [
+        "OriginalActualOwnerEnergyExponential851",
+        "OriginalActualOwnerRawFromNative851"
+      ]
+    },
+    "OriginalActualCompulsoryOwnerFinal851": {
+      "path": "OriginalActualCompulsoryOwnerFinal851.lean",
+      "sha256": "50a8b94ae58baa2f38429bd061c91ee63ac25e8b00f73b15cdadc1554aa0d2cc",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualCompulsoryOwnerFinal851.lean",
+      "deps": [
+        "OriginalActualOwnerEnergyBinding851",
+        "OriginalActualOwnerEnergyExponential851"
+      ]
+    },
+    "OriginalActualCompulsoryScalarProduct851": {
+      "path": "OriginalActualCompulsoryScalarProduct851.lean",
+      "sha256": "325498f62dfb8c967be26e1d5a445b355e0d7494475e0a43dd1e5c7821002198",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualCompulsoryScalarProduct851.lean",
+      "deps": [
+        "OriginalActualOwnerEnergyExponential851"
+      ]
+    },
+    "OriginalActualCompulsoryOwnerSource851": {
+      "path": "OriginalActualCompulsoryOwnerSource851.lean",
+      "sha256": "05ca839444df5a1e49f098fd6281080f539ae64475ab0c8b63f0b1b15287d11c",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualCompulsoryOwnerSource851.lean",
+      "deps": [
+        "OriginalActualCompulsoryOwnerFinal851",
+        "OriginalActualCompulsoryScalarProduct851"
+      ]
+    },
+    "OriginalActualCompulsoryOwnerReindex851": {
+      "path": "OriginalActualCompulsoryOwnerReindex851.lean",
+      "sha256": "f05f02de317b1c55cdc39cc24d7c0093ca24f6530b72a824baa87630d6d37adf",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualCompulsoryOwnerReindex851.lean",
+      "deps": [
+        "OriginalActualCompulsoryOwnerSource851"
+      ]
+    },
+    "OriginalActualCompulsoryOwnerPhysicalData851": {
+      "path": "OriginalActualCompulsoryOwnerPhysicalData851.lean",
+      "sha256": "6ba138566aba92addf52fb3dd7fc03894d445ea1ea8a47b05ffb6ef901abe029",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualCompulsoryOwnerPhysicalData851.lean",
+      "deps": [
+        "OriginalActualCompulsoryOwnerReindex851"
+      ]
+    },
+    "OriginalActualJoinedMatchingReproved432": {
+      "path": "OriginalActualJoinedMatchingReproved432.lean",
+      "sha256": "4027f50f43ad223438270a927a22de6dc13059dcfd1aa74e16d950734e88f9e3",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualJoinedMatchingReproved432.lean",
+      "deps": []
+    },
+    "OriginalOffcapInheritedThreeListPair948": {
+      "path": "OriginalOffcapInheritedThreeListPair948.lean",
+      "sha256": "8c198e290b079e6241a6e97d17c7a279a06a146fd68d2107f4df37db2142b9c9",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalOffcapInheritedThreeListPair948.lean",
+      "deps": []
+    },
+    "OriginalActualRectangularThreeListContraction948": {
+      "path": "OriginalActualRectangularThreeListContraction948.lean",
+      "sha256": "c7cd42e26dde00fcef421ea021df96c1c88f76a8726cfe071ebc58aa386cce71",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualRectangularThreeListContraction948.lean",
+      "deps": [
+        "OriginalOffcapInheritedThreeListPair948"
+      ]
+    },
+    "OriginalActualThreeListArgumentMatrices948": {
+      "path": "OriginalActualThreeListArgumentMatrices948.lean",
+      "sha256": "1135df83473ea8a81bd29de19f3c01d4e6bef201215a348ffbb3977433bee54c",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualThreeListArgumentMatrices948.lean",
+      "deps": [
+        "OriginalActualRectangularThreeListContraction948"
+      ]
+    },
+    "OriginalActualWholeMatchingAggregate851Port": {
+      "path": "OriginalActualWholeMatchingAggregate851Port.lean",
+      "sha256": "249ca4a1f7c4ee81344ffa73ff1604c4b50ebc83410532c6ad196469d81e5eb5",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualWholeMatchingAggregate851Port.lean",
+      "deps": [
+        "OriginalActualJoinedMatchingReproved432",
+        "OriginalActualThreeListArgumentMatrices948"
+      ]
+    },
+    "XuGap.OriginalMarkedTilt944": {
+      "path": "XuGap/OriginalMarkedTilt944.lean",
+      "sha256": "4c115e63b0ef561d03824e8c0608cf7520799a6d1ecba000440e51a36e952b32",
+      "origin": "index-view/n1/research/target_many_fields_20261231/research/XuGap/OriginalMarkedTilt944.lean",
+      "deps": []
+    },
+    "XuGap.OriginalMarkedGaussianDiagonal944": {
+      "path": "XuGap/OriginalMarkedGaussianDiagonal944.lean",
+      "sha256": "d4f9421cf11bcf818d07dfd21236e425dd0e079077fc81d64c8457e49770cd39",
+      "origin": "index-view/n1/research/target_many_fields_20261231/research/XuGap/OriginalMarkedGaussianDiagonal944.lean",
+      "deps": [
+        "XuGap.OriginalMarkedTilt944"
+      ]
+    },
+    "XuGap.OriginalMarkedGaussianChange944": {
+      "path": "XuGap/OriginalMarkedGaussianChange944.lean",
+      "sha256": "f2318a23a8dfc6f521d4e2808748895f330215778a2be669eb311d1e12e61a8d",
+      "origin": "index-view/n1/research/target_many_fields_20261231/research/XuGap/OriginalMarkedGaussianChange944.lean",
+      "deps": [
+        "XuGap.OriginalMarkedGaussianDiagonal944"
+      ]
+    },
+    "XuGap.OriginalMarkedGaussianWhiten944": {
+      "path": "XuGap/OriginalMarkedGaussianWhiten944.lean",
+      "sha256": "0a9a579473b6a2715f914e6e9f791eb5146efb1c0da6187fda837afd2422f9ed",
+      "origin": "index-view/n1/research/target_many_fields_20261231/research/XuGap/OriginalMarkedGaussianWhiten944.lean",
+      "deps": [
+        "XuGap.OriginalMarkedGaussianChange944"
+      ]
+    },
+    "XuGap.OriginalMixedPackingComponents944": {
+      "path": "XuGap/OriginalMixedPackingComponents944.lean",
+      "sha256": "db7af82fd4f8486581da18bf4508461238be9598689fa997e4328090bc539f32",
+      "origin": "index-view/n1/research/target_many_fields_20261231/research/XuGap/OriginalMixedPackingComponents944.lean",
+      "deps": []
+    },
+    "XuGap.OriginalSeedEnergyAllocation944": {
+      "path": "XuGap/OriginalSeedEnergyAllocation944.lean",
+      "sha256": "17936a9d48160791b74e04f26df4d93dcd3d507cbd9c686eaf2a0cc663204121",
+      "origin": "index-view/n1/research/target_many_fields_20261231/research/XuGap/OriginalSeedEnergyAllocation944.lean",
+      "deps": []
+    },
+    "XuGap.OriginalShortMandatoryHalo851": {
+      "path": "XuGap/OriginalShortMandatoryHalo851.lean",
+      "sha256": "5412dcc0673ea38afaa8465699d015768ab9ae8f8ec673b48770813fdae91da8",
+      "origin": "index-view/n1/research/target_many_fields_20261231/research/XuGap/OriginalShortMandatoryHalo851.lean",
+      "deps": [
+        "XuGap.OriginalMixedPackingComponents944"
+      ]
+    },
+    "OriginalActualFullIncidentNativeCombined432": {
+      "path": "OriginalActualFullIncidentNativeCombined432.lean",
+      "sha256": "b24971e27a08ceaacdf9f64cc03d63cb47a8cd6307f9a6980263aa707cdc88b6",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualFullIncidentNativeCombined432.lean",
+      "deps": [
+        "OriginalActualCompulsoryOwnerPhysicalData851",
+        "OriginalActualWholeMatchingAggregate851Port",
+        "XuGap.OriginalMarkedGaussianWhiten944",
+        "XuGap.OriginalMixedPackingComponents944",
+        "XuGap.OriginalSeedEnergyAllocation944",
+        "XuGap.OriginalShortMandatoryHalo851"
+      ]
+    },
+    "OriginalActualSeedOwnerCardinality851": {
+      "path": "OriginalActualSeedOwnerCardinality851.lean",
+      "sha256": "b34d278fd1d3e607f4eba3e1a355f862bef016128b3e0e148d5049b1e9120854",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualSeedOwnerCardinality851.lean",
+      "deps": [
+        "OriginalActualFullIncidentNativeCombined432"
+      ]
+    },
+    "OriginalActualInnerOwnerRefinement851": {
+      "path": "OriginalActualInnerOwnerRefinement851.lean",
+      "sha256": "590b70b47f10a9ee1c8dee14363e79848f5a39d8f28b8177848436d986df0ec6",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualInnerOwnerRefinement851.lean",
+      "deps": [
+        "OriginalActualSeedOwnerCardinality851"
+      ]
+    },
+    "OriginalActualInnerUnionReserve851": {
+      "path": "OriginalActualInnerUnionReserve851.lean",
+      "sha256": "d35481e57638fa27a18faffb5bacc6cfa7d23eb671268d4e0e8092d14fcb83eb",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualInnerUnionReserve851.lean",
+      "deps": [
+        "OriginalActualInnerOwnerRefinement851",
+        "OriginalActualOwnerEnergyBinding851"
+      ]
+    },
+    "OriginalActualSelectedEnergyRoster851": {
+      "path": "OriginalActualSelectedEnergyRoster851.lean",
+      "sha256": "ffd66a345db92eb59b04d5489d62d7644034a94df825a481451ea05ba5dc4478",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualSelectedEnergyRoster851.lean",
+      "deps": [
+        "OriginalActualFullIncidentNativeCombined432",
+        "OriginalActualInnerUnionReserve851"
+      ]
+    },
+    "OriginalActualAncillaryLikelihood851": {
+      "path": "OriginalActualAncillaryLikelihood851.lean",
+      "sha256": "bf167a5a46cec25f9615fa2ce29cb31ae7ad8d8e80474eaa235bad15b24763f5",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualAncillaryLikelihood851.lean",
+      "deps": [
+        "OriginalActualCompulsoryScalarProduct851"
+      ]
+    },
+    "OriginalActualGeneratedMandatorySplit851": {
+      "path": "OriginalActualGeneratedMandatorySplit851.lean",
+      "sha256": "f4fb6fcda52a715d229285af088a25e195d775357e2db04d95cef386174643b9",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualGeneratedMandatorySplit851.lean",
+      "deps": [
+        "OriginalActualSelectedEnergyRoster851",
+        "OriginalActualAncillaryLikelihood851"
+      ]
+    },
+    "OriginalActualGeneratedOwnerModulus851": {
+      "path": "OriginalActualGeneratedOwnerModulus851.lean",
+      "sha256": "d70f2c2a9eb942b528e436e3a833509d9266007f26d8a3fd283fe23d90e5afb0",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualGeneratedOwnerModulus851.lean",
+      "deps": [
+        "OriginalActualGeneratedMandatorySplit851",
+        "OriginalActualInnerUnionReserve851",
+        "OriginalActualSeedOwnerCardinality851"
+      ]
+    },
+    "OriginalActualGeneratedOwnerData851": {
+      "path": "OriginalActualGeneratedOwnerData851.lean",
+      "sha256": "3bd8b6ed142f3c88ba9c50b5f0aefeefd22786900295dce476083fe3f73f0fc4",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualGeneratedOwnerData851.lean",
+      "deps": [
+        "OriginalActualGeneratedOwnerModulus851"
+      ]
+    },
+    "OriginalActualWickOrderedRecords851": {
+      "path": "OriginalActualWickOrderedRecords851.lean",
+      "sha256": "082079f057b0ed0e1b5d0aa033b01791d82ccadcc21f37e9ec23beeec5abaab5",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualWickOrderedRecords851.lean",
+      "deps": []
+    },
+    "OriginalActualWickRecordCoverage851": {
+      "path": "OriginalActualWickRecordCoverage851.lean",
+      "sha256": "85dd1bf79eee094ea889c40b4e80e5a2f8cdfc8ea484dfe5ccb5b4f2942bbde3",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualWickRecordCoverage851.lean",
+      "deps": [
+        "OriginalActualWickOrderedRecords851"
+      ]
+    },
+    "OriginalActualWickRecordDecoration851": {
+      "path": "OriginalActualWickRecordDecoration851.lean",
+      "sha256": "f73527a4777d0a9350999615ea6a74c01148ba20c80445fb9dcc1fe05b2c222a",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualWickRecordDecoration851.lean",
+      "deps": [
+        "OriginalActualWickRecordCoverage851",
+        "OriginalActualJoinedMatchingReproved432"
+      ]
+    },
+    "OriginalActualCanonicalOpenWord851": {
+      "path": "OriginalActualCanonicalOpenWord851.lean",
+      "sha256": "ac2d3e89d5b83100f44d47022e0ab4298ab0edc69ceac347e7e4502c10a072ab",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualCanonicalOpenWord851.lean",
+      "deps": [
+        "OriginalActualWickOrderedRecords851"
+      ]
+    },
+    "OriginalActualWickUniqueness851": {
+      "path": "OriginalActualWickUniqueness851.lean",
+      "sha256": "c14d37682b4f7fd5ee445eb823b3602cf91b697c3bf87382f1ff51af75015163",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualWickUniqueness851.lean",
+      "deps": [
+        "OriginalActualWickRecordDecoration851",
+        "OriginalActualCanonicalOpenWord851"
+      ]
+    },
+    "OriginalActualOrderedPathProduct851": {
+      "path": "OriginalActualOrderedPathProduct851.lean",
+      "sha256": "36505917e4bc50a89a2b3610b99cd9c664194c5dd86f188b46a61105f393a020",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualOrderedPathProduct851.lean",
+      "deps": []
+    },
+    "OriginalActualWickDecorationLists851": {
+      "path": "OriginalActualWickDecorationLists851.lean",
+      "sha256": "6c47d75965de9fe49edaadab009f12710408d3739879ab91e4178985a41803ec",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualWickDecorationLists851.lean",
+      "deps": [
+        "OriginalActualWickUniqueness851",
+        "OriginalActualOrderedPathProduct851"
+      ]
+    },
+    "OriginalActualExteriorCoefficientRead851": {
+      "path": "OriginalActualExteriorCoefficientRead851.lean",
+      "sha256": "7ee250693dae1ee7c15aa9ab4f12171555c53d9db6c0e81326d8f28658c5a428",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualExteriorCoefficientRead851.lean",
+      "deps": [
+        "OriginalActualCanonicalOpenWord851"
+      ]
+    },
+    "OriginalActualWickPathPayload851": {
+      "path": "OriginalActualWickPathPayload851.lean",
+      "sha256": "fb5f077b7b98cdba0b4ba35862823756d468ee299ddb6de3decfbd89f4a33b10",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualWickPathPayload851.lean",
+      "deps": [
+        "OriginalActualWickRecordCoverage851",
+        "OriginalActualCanonicalOpenWord851",
+        "OriginalActualWholeMatchingAggregate851Port"
+      ]
+    },
+    "OriginalActualWickLiteralPathExpansion851": {
+      "path": "OriginalActualWickLiteralPathExpansion851.lean",
+      "sha256": "574aed47a01a9b6bd9d27fb2293b861ed58178ad4f393af17e572e5a16e2a361",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualWickLiteralPathExpansion851.lean",
+      "deps": [
+        "OriginalActualWickOrderedRecords851"
+      ]
+    },
+    "OriginalActualWickCoefficientRead851": {
+      "path": "OriginalActualWickCoefficientRead851.lean",
+      "sha256": "01c3fdb92c4405c30dc093e384e955e1b3ed88f2b0eec89c61940b75d6f8c0d3",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualWickCoefficientRead851.lean",
+      "deps": [
+        "OriginalActualExteriorCoefficientRead851",
+        "OriginalActualWickUniqueness851",
+        "OriginalActualWickPathPayload851",
+        "OriginalActualWickLiteralPathExpansion851"
+      ]
+    },
+    "OriginalActualGeneratedPathRow851": {
+      "path": "OriginalActualGeneratedPathRow851.lean",
+      "sha256": "bf4525ebe1ff95002fe533e6c887c5adf64783bea0f73d6f279c7a7f42e1f8c0",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualGeneratedPathRow851.lean",
+      "deps": [
+        "OriginalActualWholeMatchingAggregate851Port"
+      ]
+    },
+    "OriginalActualRecordPathAssignments851": {
+      "path": "OriginalActualRecordPathAssignments851.lean",
+      "sha256": "41a2cfad58d80716f566b94c2f174f43ff581101dc8823796ffac16111c2d4c7",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualRecordPathAssignments851.lean",
+      "deps": [
+        "OriginalActualWickDecorationLists851",
+        "OriginalActualWickCoefficientRead851",
+        "OriginalActualGeneratedPathRow851"
+      ]
+    },
+    "OriginalActualSignedWickAssignmentRead851": {
+      "path": "OriginalActualSignedWickAssignmentRead851.lean",
+      "sha256": "1034dd6d245ad8c5fea85024697a8380cb0c64c4194829975698a37a227fe693",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualSignedWickAssignmentRead851.lean",
+      "deps": [
+        "OriginalActualRecordPathAssignments851"
+      ]
+    },
+    "OriginalActualWickGeneratedBase851": {
+      "path": "OriginalActualWickGeneratedBase851.lean",
+      "sha256": "a8c176489abc12dc6e1e168fc4153a715d3665363fd21200a1a735f903bf074d",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualWickGeneratedBase851.lean",
+      "deps": [
+        "OriginalActualSignedWickAssignmentRead851"
+      ]
+    },
+    "OriginalActualWickPhysicalKey851": {
+      "path": "OriginalActualWickPhysicalKey851.lean",
+      "sha256": "2c77a6cd7811fecd81f2e82b4aae4a3c3cd59f126afa392e2ad5a2dd76faf8f2",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualWickPhysicalKey851.lean",
+      "deps": [
+        "OriginalActualWickGeneratedBase851"
+      ]
+    },
+    "OriginalActualGeneratedComponentIntegrated851": {
+      "path": "OriginalActualGeneratedComponentIntegrated851.lean",
+      "sha256": "6d1d65220224c9ad45198652139b69bfba85042512ba81c8d03661d4ac9b7cac",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualGeneratedComponentIntegrated851.lean",
+      "deps": [
+        "OriginalActualGeneratedOwnerData851",
+        "OriginalActualWickPhysicalKey851"
+      ]
+    },
+    "OriginalActualWickAllOutputBound851": {
+      "path": "OriginalActualWickAllOutputBound851.lean",
+      "sha256": "723efa346a34e502de5cda71413488f11b1c94e4b689c581596869832171858b",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualWickAllOutputBound851.lean",
+      "deps": [
+        "OriginalActualWickGeneratedBase851"
+      ]
+    },
+    "OriginalActualFinitePayloadAllTargetsBound851": {
+      "path": "OriginalActualFinitePayloadAllTargetsBound851.lean",
+      "sha256": "387ea12a4a0fafc87279ad138ca8db24dc65070fda55591058f943c4eb06e579",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualFinitePayloadAllTargetsBound851.lean",
+      "deps": [
+        "OriginalActualWickAllOutputBound851"
+      ]
+    },
+    "OriginalActualNativeSelectorCut851": {
+      "path": "OriginalActualNativeSelectorCut851.lean",
+      "sha256": "f1646b3fa5615d70f19404505eb1ffa55d83413f01d9a2bfb338778532c7b73d",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualNativeSelectorCut851.lean",
+      "deps": [
+        "OriginalActualNativeOwnerFineCount851"
+      ]
+    },
+    "OriginalActualNativeOwnerSupport851": {
+      "path": "OriginalActualNativeOwnerSupport851.lean",
+      "sha256": "9ac0cc332f3e3fc944d0509c67713d4bb9de197c67fea98519cdc674482690f6",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualNativeOwnerSupport851.lean",
+      "deps": [
+        "OriginalActualNativeSelectorCut851",
+        "OriginalActualOwnerRawFromNative851"
+      ]
+    },
+    "OriginalActualNativeOwnerSeedCount851": {
+      "path": "OriginalActualNativeOwnerSeedCount851.lean",
+      "sha256": "b4cac1174801a1cc23d406128bc21ef3fab3e677ab8738f5c6b40d17b63aaba2",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualNativeOwnerSeedCount851.lean",
+      "deps": [
+        "OriginalActualOwnerRawFromNative851"
+      ]
+    },
+    "OriginalActualVeryLargeSeedPrice851": {
+      "path": "OriginalActualVeryLargeSeedPrice851.lean",
+      "sha256": "0cd2062d1b89c2685d8b2d1768647170a73c9fc62c17a24cb6a3725abcbd65dd",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualVeryLargeSeedPrice851.lean",
+      "deps": [
+        "OriginalActualNativeOwnerSeedCount851"
+      ]
+    },
+    "OriginalActualFlatMismatchSource851": {
+      "path": "OriginalActualFlatMismatchSource851.lean",
+      "sha256": "965ab89070291e0505aa3727365db7ee9c92f7c329392237d6d12e5b41eb5fb6",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualFlatMismatchSource851.lean",
+      "deps": [
+        "OriginalActualSixPhysicalRows851"
+      ]
+    },
+    "OriginalActualUnaffectedMismatch851": {
+      "path": "OriginalActualUnaffectedMismatch851.lean",
+      "sha256": "c49dac6c9d44e693c3a9a16f9ff0c4fbe44e10b040a15686aabe217af5d71eab",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualUnaffectedMismatch851.lean",
+      "deps": [
+        "OriginalActualOwnerMismatchDefectPrice851",
+        "OriginalActualFlatMismatchSource851"
+      ]
+    },
+    "OriginalActualUnaffectedDefect851": {
+      "path": "OriginalActualUnaffectedDefect851.lean",
+      "sha256": "9adb2ef2dd2f70363122aaf55adbe22529d73a73af58c382f64a2285aaeba0bb",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualUnaffectedDefect851.lean",
+      "deps": [
+        "OriginalActualOwnerMismatchDefectPrice851"
+      ]
+    },
+    "OriginalActualOwnerLossPartition851": {
+      "path": "OriginalActualOwnerLossPartition851.lean",
+      "sha256": "e27ed7cee2849a5d45e3434ed1c6c25a61d8b784030b2d52239840970112e838",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualOwnerLossPartition851.lean",
+      "deps": [
+        "OriginalActualNativeOwnerRawReserve851",
+        "OriginalActualUnaffectedMismatch851",
+        "OriginalActualUnaffectedDefect851"
+      ]
+    },
+    "OriginalActualOwnerSeedAbsorption851": {
+      "path": "OriginalActualOwnerSeedAbsorption851.lean",
+      "sha256": "d4a16f15a2a1a156af2e85fcff750f67c99dbdc20c321f1f945b888fce57f485",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualOwnerSeedAbsorption851.lean",
+      "deps": [
+        "OriginalActualNativeOwnerSeedCount851",
+        "OriginalActualVeryLargeSeedPrice851"
+      ]
+    },
+    "OriginalActualAffectedSeedLossAbsorption851": {
+      "path": "OriginalActualAffectedSeedLossAbsorption851.lean",
+      "sha256": "8f297779dd64743e0d46d276100bf6ed0893167bbfea8c7efeded4d253c6267a",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualAffectedSeedLossAbsorption851.lean",
+      "deps": [
+        "OriginalActualVeryLargeSeedPrice851",
+        "OriginalActualOwnerLossPartition851",
+        "OriginalActualOwnerSeedAbsorption851"
+      ]
+    },
+    "OriginalActualFlagWitnessShare851": {
+      "path": "OriginalActualFlagWitnessShare851.lean",
+      "sha256": "3d9afd44d7be282a0e81f77c72bc78f643071cb33365a1dd523de50734997433",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualFlagWitnessShare851.lean",
+      "deps": [
+        "OriginalActualVeryLargeSeedPrice851",
+        "OriginalActualOwnerSeedAbsorption851"
+      ]
+    },
+    "OriginalActualLocalOwnerRawSeed851": {
+      "path": "OriginalActualLocalOwnerRawSeed851.lean",
+      "sha256": "4fee410527665910b52c290a3cd3da4c82c70513976d87b1ada662213befd584",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualLocalOwnerRawSeed851.lean",
+      "deps": [
+        "OriginalActualOwnerRawFromNative851",
+        "OriginalActualNativeOwnerSupport851",
+        "OriginalActualAffectedSeedLossAbsorption851",
+        "OriginalActualFlagWitnessShare851"
+      ]
+    },
+    "OriginalActualChosenSeedSector851": {
+      "path": "OriginalActualChosenSeedSector851.lean",
+      "sha256": "90e09fd8bcacd0eee7c5eb9d3af4237222a73e2da2258cc0a467654f73ad3e53",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualChosenSeedSector851.lean",
+      "deps": [
+        "OriginalActualLocalOwnerRawSeed851"
+      ]
+    },
+    "OriginalActualGeneratedSeedGeometry851": {
+      "path": "OriginalActualGeneratedSeedGeometry851.lean",
+      "sha256": "6fb551207b29982308e57e73a4ab02551efb7d6c94878f3f5299c53cbea3008f",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualGeneratedSeedGeometry851.lean",
+      "deps": [
+        "OriginalActualChosenSeedSector851",
+        "OriginalActualInnerOwnerRefinement851",
+        "OriginalActualNativeH2OwnerJoin851",
+        "OriginalActualNativeOwnerFineCount851"
+      ]
+    },
+    "OriginalActualOwnerAnchorCount851": {
+      "path": "OriginalActualOwnerAnchorCount851.lean",
+      "sha256": "85984fae8fb86f24d0b6412eb42350c05c9e253d107655703a6d71bc8f4802cc",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualOwnerAnchorCount851.lean",
+      "deps": [
+        "OriginalActualNativeFaceSelectorBall851"
+      ]
+    },
+    "OriginalActualCenteredCellLabelCount851": {
+      "path": "OriginalActualCenteredCellLabelCount851.lean",
+      "sha256": "5a159f7912fee065aa56371da3670cbbf24078424b3522460d5ba38f03db89de",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualCenteredCellLabelCount851.lean",
+      "deps": [
+        "OriginalActualGeneratedSeedGeometry851",
+        "OriginalActualOwnerAnchorCount851"
+      ]
+    },
+    "OriginalActualTypedSeedBall851": {
+      "path": "OriginalActualTypedSeedBall851.lean",
+      "sha256": "64ead6328f9e25074231c6bf83f6e567250f5f35474b3427416d480bd5a01512",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualTypedSeedBall851.lean",
+      "deps": [
+        "OriginalActualCenteredCellLabelCount851",
+        "OriginalActualStoredFaceSelectorPrice851"
+      ]
+    },
+    "OriginalActualReplicaParent851": {
+      "path": "OriginalActualReplicaParent851.lean",
+      "sha256": "4e96a8620e9c10ad3dff504565fa031fb53183b8a911a48a1a55712a6889992e",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualReplicaParent851.lean",
+      "deps": [
+        "OriginalActualCenteredCellLabelCount851"
+      ]
+    },
+    "OriginalActualTypedSeedGeometry851": {
+      "path": "OriginalActualTypedSeedGeometry851.lean",
+      "sha256": "decddc31438fcb3c6894450f203559d534370c12a6533c56e2de8e2ba813b3aa",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualTypedSeedGeometry851.lean",
+      "deps": [
+        "OriginalActualTypedSeedBall851",
+        "OriginalActualReplicaParent851",
+        "OriginalActualNativeH2OwnerJoin851"
+      ]
+    },
+    "OriginalActualSeedCoverWalk851": {
+      "path": "OriginalActualSeedCoverWalk851.lean",
+      "sha256": "b8f0e185731533c2adba01c4bc49b72c28615acd5c483d2546f24522a949b1b2",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualSeedCoverWalk851.lean",
+      "deps": [
+        "OriginalActualGeneratedSeedGeometry851"
+      ]
+    },
+    "OriginalActualSeedWalkLabel851": {
+      "path": "OriginalActualSeedWalkLabel851.lean",
+      "sha256": "63a37dba616f721ff1620f42f5d4b1353fcd7f19d9576ab84e1b9cf537e6fb35",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualSeedWalkLabel851.lean",
+      "deps": [
+        "OriginalActualSeedCoverWalk851"
+      ]
+    },
+    "OriginalActualSeedWalkCountGenerated851": {
+      "path": "OriginalActualSeedWalkCountGenerated851.lean",
+      "sha256": "4b345cd0ffad71190d429327c49091880e807b3149b8750a9944875916860880",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualSeedWalkCountGenerated851.lean",
+      "deps": [
+        "OriginalActualSeedWalkLabel851"
+      ]
+    },
+    "OriginalActualTypedSeedHitCount851": {
+      "path": "OriginalActualTypedSeedHitCount851.lean",
+      "sha256": "3a71721a67e13a0937eb96727d5d9d77f40e6b16b7a58599ed1261a0ebb31de6",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualTypedSeedHitCount851.lean",
+      "deps": [
+        "OriginalActualTypedSeedGeometry851",
+        "OriginalActualSeedWalkCountGenerated851"
+      ]
+    },
+    "OriginalActualTypedChosenOwnerCount851": {
+      "path": "OriginalActualTypedChosenOwnerCount851.lean",
+      "sha256": "bfb36420a4ba4f54efeba6eda94a4a3624d61871871688e4b4af64760a7f4439",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualTypedChosenOwnerCount851.lean",
+      "deps": [
+        "OriginalActualTypedSeedHitCount851",
+        "OriginalActualSeedOwnerCardinality851",
+        "OriginalActualChosenSeedSector851"
+      ]
+    },
+    "OriginalActualTypedSeedHitMass851": {
+      "path": "OriginalActualTypedSeedHitMass851.lean",
+      "sha256": "ba3f73377abe96d2dca62df6df4b08ebce467f460982b5a91f07aec7d8fa6d2d",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualTypedSeedHitMass851.lean",
+      "deps": [
+        "OriginalActualTypedSeedHitCount851"
+      ]
+    },
+    "OriginalActualChosenOwnerRootMass851": {
+      "path": "OriginalActualChosenOwnerRootMass851.lean",
+      "sha256": "6d70ab751138362b3fc37cc276f03d61ba2ebadcd245ea8de2118ecd9facc5d5",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualChosenOwnerRootMass851.lean",
+      "deps": [
+        "OriginalActualTypedChosenOwnerCount851",
+        "OriginalActualTypedSeedHitMass851"
+      ]
+    },
+    "OriginalActualChosenRareRootReserve851": {
+      "path": "OriginalActualChosenRareRootReserve851.lean",
+      "sha256": "f61c540264f16d44b153a5e206660e88fe84ce269c420b9db0c635a479336f64",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualChosenRareRootReserve851.lean",
+      "deps": [
+        "OriginalActualChosenOwnerRootMass851"
+      ]
+    },
+    "OriginalActualChosenRescaledMandatoryRootPrice851": {
+      "path": "OriginalActualChosenRescaledMandatoryRootPrice851.lean",
+      "sha256": "6611a23410f591e3031afc1c88fa55439dca2295e65826f1cf8b6e6013a0179a",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualChosenRescaledMandatoryRootPrice851.lean",
+      "deps": [
+        "OriginalActualChosenRareRootReserve851",
+        "OriginalActualGeneratedOwnerData851"
+      ]
+    },
+    "OriginalActualFullPhysicalMandatoryFlagReserve851": {
+      "path": "OriginalActualFullPhysicalMandatoryFlagReserve851.lean",
+      "sha256": "2a7644baadb5dbe783a7055950b9dc09f765c6b9ab4290031ecf6175a794413e",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualFullPhysicalMandatoryFlagReserve851.lean",
+      "deps": [
+        "OriginalActualGeneratedComponentIntegrated851",
+        "OriginalActualChosenRescaledMandatoryRootPrice851"
+      ]
+    },
+    "OriginalActualAffectedOwnerTransport851": {
+      "path": "OriginalActualAffectedOwnerTransport851.lean",
+      "sha256": "97c277fd37d8d7e797045952b44117e19ea441576dff60aee7ba7cb28ddffb7d",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualAffectedOwnerTransport851.lean",
+      "deps": [
+        "OriginalActualOwnerMismatchDefectPrice851"
+      ]
+    },
+    "OriginalActualAffectedComposedTransport851": {
+      "path": "OriginalActualAffectedComposedTransport851.lean",
+      "sha256": "4999669f052734800465ad28502d7c0d233d36b4f68946dfb3674e87261aaa4a",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualAffectedComposedTransport851.lean",
+      "deps": [
+        "OriginalActualAffectedOwnerTransport851"
+      ]
+    },
+    "OriginalActualAffectedOwnedPathPrice851": {
+      "path": "OriginalActualAffectedOwnedPathPrice851.lean",
+      "sha256": "60763d2b02acb9370434c1389c9f5de5662c574995e1f5eb17ccebee0644877b",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualAffectedOwnedPathPrice851.lean",
+      "deps": [
+        "OriginalActualAffectedComposedTransport851"
+      ]
+    },
+    "OriginalActualAffectedNativeCoarseSource851": {
+      "path": "OriginalActualAffectedNativeCoarseSource851.lean",
+      "sha256": "694e2ac2c0ffea657966d70784975a34884f1ca50b40c2a148c4c85ae0234925",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualAffectedNativeCoarseSource851.lean",
+      "deps": [
+        "OriginalActualPhysicalRowsBuild851",
+        "OriginalActualPhysicalRowPriceBinding851",
+        "OriginalActualAffectedComposedTransport851"
+      ]
+    },
+    "OriginalActualAffectedCoarseBoxPrice851": {
+      "path": "OriginalActualAffectedCoarseBoxPrice851.lean",
+      "sha256": "7fa39df4edcd46f4de99ae57787bad57895f61ce2d0232a52bfad5af95f9c05f",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualAffectedCoarseBoxPrice851.lean",
+      "deps": [
+        "OriginalActualAffectedOwnedPathPrice851",
+        "OriginalActualAffectedNativeCoarseSource851",
+        "OriginalActualVeryLargeSeedPrice851"
+      ]
+    },
+    "OriginalActualOwnerAllFlaggedMagnitude851": {
+      "path": "OriginalActualOwnerAllFlaggedMagnitude851.lean",
+      "sha256": "83f229e670079baccc503e5601517c91779a1c6f3fe272f98ca4eb109e8f4167",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualOwnerAllFlaggedMagnitude851.lean",
+      "deps": [
+        "OriginalActualAffectedCoarseBoxPrice851",
+        "OriginalActualAffectedSeedLossAbsorption851"
+      ]
+    },
+    "OriginalActualGeneratedOwnerMagnitude851": {
+      "path": "OriginalActualGeneratedOwnerMagnitude851.lean",
+      "sha256": "8360ce82e5065771402ee8d8346607962fff2ff76f10fd114a64b0dfa01df431",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualGeneratedOwnerMagnitude851.lean",
+      "deps": [
+        "OriginalActualGeneratedOwnerData851",
+        "OriginalActualOwnerAllFlaggedMagnitude851"
+      ]
+    },
+    "OriginalActualFullMandatoryMagnitudeReserve851": {
+      "path": "OriginalActualFullMandatoryMagnitudeReserve851.lean",
+      "sha256": "920cccdf3154e76f6869a15a95800ed47f52c1c0b1d28fea008597fcfae2d7c8",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualFullMandatoryMagnitudeReserve851.lean",
+      "deps": [
+        "OriginalActualFullPhysicalMandatoryFlagReserve851",
+        "OriginalActualGeneratedOwnerMagnitude851"
+      ]
+    },
+    "ActualFullSelectedAssignmentPreSum432": {
+      "path": "ActualFullSelectedAssignmentPreSum432.lean",
+      "sha256": "f82e32115d2fc11a3f1b6388dce0ccdc1f70b6cace72cfd6e74889b23a12ba8e",
+      "origin": "author-presum-lane/strict-core-packet/source/ActualFullSelectedAssignmentPreSum432.lean",
+      "deps": [
+        "OriginalActualGeneratedComponentIntegrated851",
+        "OriginalActualFinitePayloadAllTargetsBound851",
+        "OriginalActualFullMandatoryMagnitudeReserve851"
+      ]
+    },
+    "OriginalActualFullSelectedFlagReserve851": {
+      "path": "OriginalActualFullSelectedFlagReserve851.lean",
+      "sha256": "5c7c7ec7cb62753d996c459bbba09fc055f6e7486d7101ffb6b2e821ea88aceb",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualFullSelectedFlagReserve851.lean",
+      "deps": [
+        "OriginalActualFullPhysicalMandatoryFlagReserve851"
+      ]
+    },
+    "OriginalActualFullSelectedFlagReserveIntegrated851": {
+      "path": "OriginalActualFullSelectedFlagReserveIntegrated851.lean",
+      "sha256": "8e8609c9cb877a163c2f66fe4d11c66b77b0819439ebdd6fd439ecc3041403f4",
+      "origin": "author-presum-lane/strict-core-packet/source/OriginalActualFullSelectedFlagReserveIntegrated851.lean",
+      "deps": [
+        "OriginalActualFullSelectedFlagReserve851"
+      ]
+    },
+    "ActualFullSelectedAssignmentPreSumIntegrated432": {
+      "path": "ActualFullSelectedAssignmentPreSumIntegrated432.lean",
+      "sha256": "8ead141917d9829fa9350841a7e4dab81f426833e69786c8c5f5175701d6f670",
+      "origin": "author-presum-lane/strict-core-packet/source/ActualFullSelectedAssignmentPreSumIntegrated432.lean",
+      "deps": [
+        "ActualFullSelectedAssignmentPreSum432",
+        "OriginalActualFullSelectedFlagReserveIntegrated851"
+      ]
+    },
+    "ActualFullSelectedAssignmentIntegratedOwnerSubtype432": {
+      "path": "ActualFullSelectedAssignmentIntegratedOwnerSubtype432.lean",
+      "sha256": "1cfa783e8ef6aebccc4019e7f92f6eee8e8acac99f7b38c8b08dc696de604c81",
+      "origin": "author-presum-lane/strict-purephysical-packet/ActualFullSelectedAssignmentIntegratedOwnerSubtype432.lean",
+      "deps": [
+        "ActualFullSelectedAssignmentPreSumIntegrated432"
+      ]
+    },
+    "OriginalActualAnnularAffineReserve851": {
+      "path": "OriginalActualAnnularAffineReserve851.lean",
+      "sha256": "f6afe43629c9c0c032065b16760e41af87ed507b9f944f20f4cb0429fe5413ae",
+      "origin": "author-presum-lane/strict-purephysical-packet/OriginalActualAnnularAffineReserve851.lean",
+      "deps": [
+        "OriginalActualPhysicalRowPriceBinding851"
+      ]
+    },
+    "OriginalActualAnnularOwnerReserve851": {
+      "path": "OriginalActualAnnularOwnerReserve851.lean",
+      "sha256": "a9bddb8eb7b4aeda18568bf5a6c756a247139dafb1846ecf9d3dcd9b56d80847",
+      "origin": "author-presum-lane/strict-purephysical-packet/OriginalActualAnnularOwnerReserve851.lean",
+      "deps": [
+        "OriginalActualAnnularAffineReserve851",
+        "OriginalActualNativeOwnerRawReserve851",
+        "OriginalActualOwnerLossPartition851"
+      ]
+    },
+    "OriginalActualOwnerNativeAnchorAffineBind851": {
+      "path": "OriginalActualOwnerNativeAnchorAffineBind851.lean",
+      "sha256": "40e59a2fa14b8bedd94b5f28865d0e6ec1ab1f0ab64b3a252c02e34167c98c2f",
+      "origin": "author-presum-lane/strict-purephysical-packet/OriginalActualOwnerNativeAnchorAffineBind851.lean",
+      "deps": [
+        "OriginalActualAnnularOwnerReserve851",
+        "OriginalActualOwnerEnergyBinding851",
+        "OriginalActualCompulsoryOwnerFinal851"
+      ]
+    },
+    "OriginalActualWeightedAnnularNative851": {
+      "path": "OriginalActualWeightedAnnularNative851.lean",
+      "sha256": "c8f99e19aa0d0af041cbd0ba91279924f6173c86308d2b8d911f993265044d30",
+      "origin": "author-presum-lane/strict-purephysical-packet/OriginalActualWeightedAnnularNative851.lean",
+      "deps": [
+        "OriginalActualOwnerNativeAnchorAffineBind851",
+        "OriginalActualAnnularOwnerReserve851"
+      ]
+    },
+    "OriginalActualGeneratedAffineMask851": {
+      "path": "OriginalActualGeneratedAffineMask851.lean",
+      "sha256": "a6f0d76465e9bed1f4fa27d6ea9b29345228c3648d2f0798ae02a1246f1dadc0",
+      "origin": "author-presum-lane/strict-purephysical-packet/OriginalActualGeneratedAffineMask851.lean",
+      "deps": [
+        "OriginalActualGeneratedSeedGeometry851",
+        "OriginalActualInnerUnionReserve851"
+      ]
+    },
+    "ActualOldReverseOwnerEnergyReentry432": {
+      "path": "ActualOldReverseOwnerEnergyReentry432.lean",
+      "sha256": "8eb83d9f7bc0f1162873fb05ee7a4aec8ad757fa159514dfa737f154fe167cf2",
+      "origin": "author-presum-lane/strict-purephysical-packet/ActualOldReverseOwnerEnergyReentry432.lean",
+      "deps": [
+        "OriginalActualWeightedAnnularNative851",
+        "OriginalActualGeneratedOwnerData851",
+        "OriginalActualInnerUnionReserve851",
+        "OriginalActualGeneratedAffineMask851"
+      ]
+    },
+    "ActualFullInnerRawMagnitudeReserve432": {
+      "path": "ActualFullInnerRawMagnitudeReserve432.lean",
+      "sha256": "6d9568452fcc87521eb543c5718042c9b844d139fa38ef97692bbd37f4ac4e59",
+      "origin": "author-presum-lane/strict-purephysical-packet/ActualFullInnerRawMagnitudeReserve432.lean",
+      "deps": [
+        "OriginalActualInnerUnionReserve851",
+        "OriginalActualOwnerAllFlaggedMagnitude851"
+      ]
+    },
+    "ActualOldReverseOwnerMagnitudeEnergyReentry432": {
+      "path": "ActualOldReverseOwnerMagnitudeEnergyReentry432.lean",
+      "sha256": "88382177d8691dbf4a8f1795980a7a45c758fbdcd597e7907ff1168508d5865d",
+      "origin": "author-presum-lane/strict-purephysical-packet/ActualOldReverseOwnerMagnitudeEnergyReentry432.lean",
+      "deps": [
+        "ActualOldReverseOwnerEnergyReentry432",
+        "ActualFullInnerRawMagnitudeReserve432"
+      ]
+    },
+    "ActualGeneratedPhysicalStrongNumerics432": {
+      "path": "ActualGeneratedPhysicalStrongNumerics432.lean",
+      "sha256": "7b6b11ce9c8296dafb998736d74c738dcd64ef154e8b7251064c87c6fdcaa7e3",
+      "origin": "author-presum-lane/strict-purephysical-packet/ActualGeneratedPhysicalStrongNumerics432.lean",
+      "deps": [
+        "ActualOldReverseOwnerMagnitudeEnergyReentry432",
+        "OriginalActualGeneratedOwnerData851"
+      ]
+    },
+    "OriginalActualInnerUnionMagnitude851": {
+      "path": "OriginalActualInnerUnionMagnitude851.lean",
+      "sha256": "35501cd46905696e561b8e5379434bb7afa489ba031ad57e238733fd083c597f",
+      "origin": "author-presum-lane/strict-purephysical-packet/OriginalActualInnerUnionMagnitude851.lean",
+      "deps": [
+        "OriginalActualOwnerAllFlaggedMagnitude851",
+        "OriginalActualInnerUnionReserve851"
+      ]
+    },
+    "OriginalActualAllFlaggedOwnerCoverage851": {
+      "path": "OriginalActualAllFlaggedOwnerCoverage851.lean",
+      "sha256": "be390b2c666f193d7059d6d41beb3b865cc9a00fa5938da5b8e8e6d41f2156cb",
+      "origin": "author-presum-lane/strict-purephysical-packet/OriginalActualAllFlaggedOwnerCoverage851.lean",
+      "deps": [
+        "OriginalActualInnerUnionMagnitude851"
+      ]
+    },
+    "OriginalActualOutputBadMagnitudeCoverage851": {
+      "path": "OriginalActualOutputBadMagnitudeCoverage851.lean",
+      "sha256": "87c3a49fb900b2b240219c0883fbf60e3d0867e604fe68f5666c629ed3c530af",
+      "origin": "author-presum-lane/strict-purephysical-packet/OriginalActualOutputBadMagnitudeCoverage851.lean",
+      "deps": [
+        "OriginalActualAllFlaggedOwnerCoverage851",
+        "OriginalActualGeneratedSeedGeometry851"
+      ]
+    },
+    "ActualGeneratedPhysicalPacketOwned432": {
+      "path": "ActualGeneratedPhysicalPacketOwned432.lean",
+      "sha256": "6f0dd0194e149202a07ad55a61c885063874775a85ce8089ba80e723ab33015b",
+      "origin": "author-presum-lane/strict-purephysical-packet/ActualGeneratedPhysicalPacketOwned432.lean",
+      "deps": [
+        "OriginalActualOutputBadMagnitudeCoverage851",
+        "OriginalActualGeneratedAffineMask851"
+      ]
+    },
+    "ActualLocalOwnerRawSeedAndMagnitude432": {
+      "path": "ActualLocalOwnerRawSeedAndMagnitude432.lean",
+      "sha256": "2546eda41d1575d8c14f3baaa69b125033173b0c3fea4d022df608bd9c6d6da5",
+      "origin": "author-presum-lane/strict-purephysical-packet/ActualLocalOwnerRawSeedAndMagnitude432.lean",
+      "deps": [
+        "OriginalActualLocalOwnerRawSeed851",
+        "OriginalActualOwnerAllFlaggedMagnitude851"
+      ]
+    },
+    "ActualAssignmentLiveRegisteredFactors432": {
+      "path": "ActualAssignmentLiveRegisteredFactors432.lean",
+      "sha256": "3af5f4f08097bd6c52b2562cb2bbf67d87c94a6843a8f4ec0f2ac0c25a66af27",
+      "origin": "author-presum-lane/strict-purephysical-packet/ActualAssignmentLiveRegisteredFactors432.lean",
+      "deps": [
+        "ActualFullSelectedAssignmentPreSum432"
+      ]
+    }
+  }
+}

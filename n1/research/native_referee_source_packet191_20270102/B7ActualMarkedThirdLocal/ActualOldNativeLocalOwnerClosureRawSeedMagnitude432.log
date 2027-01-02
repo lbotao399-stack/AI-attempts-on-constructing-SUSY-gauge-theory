@@ -1,0 +1,3 @@
+'XuGap.ActualLocalOwnerClosureRawSeed851.actualLocalOwnerRawSeedMagnitude432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

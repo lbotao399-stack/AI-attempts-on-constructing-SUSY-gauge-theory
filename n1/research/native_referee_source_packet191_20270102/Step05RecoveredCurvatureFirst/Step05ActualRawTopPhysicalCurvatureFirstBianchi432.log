@@ -1,0 +1,20 @@
+Step05ActualRawTopPhysicalCurvatureFirstBianchi432.lean:17:115: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Step05ActualRawTopPhysicalCurvatureFirstBianchi432.lean:19:8: warning: automatically included section variable(s) unused in theorem `_private.Step05ActualRawTopPhysicalCurvatureFirstBianchi432.0.Step17Source.Occupied.Marked.rawTopPhysicalStoredColorReadRecovery432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Step05ActualRawTopPhysicalCurvatureFirstBianchi432.lean:23:8: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵e̵q̵_̵c̵o̵m̵m̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopPhysicalPathCoeffOneCons432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopPhysicalFaceCoeffOne432' depends on axioms: [propext, Classical.choice, Quot.sound]
