@@ -160,6 +160,74 @@ theorem actualStaticRepEncodeExact(u:Option ℕ)
     next hu=>simp at h;subst v;rfl
     next=>simp at h
 
+/-- The E alternative's dependent original representative
+retains its exact Boolean remote/principal branch and actual
+numbered position. Erasing Fin proof cannot lose a choice. -/
+theorem actualStaticERareEncodeExact
+    (u:Option (Bool×Option ℕ))
+    (v:Option (Bool×Option (Fin (Fintype.card FineLink))))
+    (h:actualStaticERareEncode u=some v):
+    v.map (fun p=>(p.1,p.2.map Fin.val))=u:=by
+  cases u with
+  | none=>simp [actualStaticERareEncode] at h;subst v;rfl
+  | some u=>
+    rcases u with ⟨b,j⟩
+    unfold actualStaticERareEncode at h
+    cases hj:actualStaticRepEncode (FineLink:=FineLink) j with
+    | none=>simp [hj] at h
+    | some k=>
+      simp [hj] at h
+      subst v
+      simp [actualStaticRepEncodeExact j k hj]
+
+/-- A literal accepted static role row retains EVERY original
+individual source field. This is the exact inverse required by
+the independent actual canonical local recompiler: first
+record, full chronological region word, E/K guard, both rare
+ordinals and physical prior mask queries. Ordered assignment
+ownership and complete raw/read geometry are replayed by their
+actual separate original source compiler, not inferred from
+this metadata equality alone. -/
+theorem actualStaticRoleRowEncodeExactJan02(k:Key)
+    (prior:List (Option (Key×Finset Basis×Finset Mark)))
+    (regions:List (Option Region))
+    (g:ActualExplicitLocalGuardTraceJan02 FineSite FineLink)
+    (e:Option (Bool×Option ℕ))(d:Option ℕ)
+    (mask:Finset CoarseSite×Finset FineLink)
+    (u:Row k)
+    (h:actualStaticRoleRowEncode regionWords k prior regions g e d mask=some u):
+    prior=(match u.1 with | none=>[] | some (b,I)=>[some (k,b,I)])∧
+    actualStaticGuardDecode u.2.1=g∧
+    u.2.2.1.map (fun p=>(p.1,p.2.map Fin.val))=e∧
+    u.2.2.2.1.map Fin.val=d∧
+    regions=(match actualStaticRegionChoice regionWords k u.2.2.2.2.1 with
+      | none=>[] | some w=>[some w])∧
+    u.2.2.2.2.2=mask:=by
+  classical
+  unfold actualStaticRoleRowEncode at h
+  cases hFirst:actualStaticFirstEncode k prior with
+  | none=>simp [hFirst] at h
+  | some f=>
+    cases hGuard:actualStaticGuardEncode g with
+    | none=>simp [hFirst,hGuard] at h
+    | some G=>
+      cases hE:actualStaticERareEncode (FineLink:=FineLink) e with
+      | none=>simp [hFirst,hGuard,hE] at h
+      | some E=>
+        cases hD:actualStaticRepEncode (FineLink:=FineLink) d with
+        | none=>simp [hFirst,hGuard,hE,hD] at h
+        | some D=>
+          cases hReg:actualStaticRegionEncode regionWords k regions with
+          | none=>simp [hFirst,hGuard,hE,hD,hReg] at h
+          | some W=>
+            simp [hFirst,hGuard,hE,hD,hReg] at h
+            subst u
+            exact ⟨actualStaticFirstEncodeExact k prior f hFirst,
+              actualStaticGuardEncodeDecode g G hGuard,
+              actualStaticERareEncodeExact e E hE,
+              actualStaticRepEncodeExact d D hD,
+              actualStaticRegionEncodeExact regionWords k regions W hReg,rfl⟩
+
 /-- Fixed finite intrinsic leaf construction, for a literal source
 with all row encodings known. No global witness in the type.
 All numerical legality and local-presence checks remain separate. -/
