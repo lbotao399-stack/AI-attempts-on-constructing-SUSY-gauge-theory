@@ -1,0 +1,18 @@
+'Step17Source.Occupied.Marked.actualNativeStrengthenedWeightMul432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeStrengthenedWeightAdd432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeStrengthenedWeightAdj432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeStrengthenedWeightScale432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeStrengthenedWeightSeries432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeStrengthenedWeightOne432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

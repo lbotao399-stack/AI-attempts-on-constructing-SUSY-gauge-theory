@@ -1,0 +1,11 @@
+{
+  "module": "ActualFirstXiNativeScheduledReferenceRead432",
+  "sourceSHA256": "e6836a41350303d12226a7c463a8bf82afd30fffb89182b4db84538cb69b5048",
+  "logSHA256": "e1d8b9e2559d36e1ed6837ad558591037ada21fe0acbe3a0c08248e3e2f099cb",
+  "objectSHA256": "31eec20f1cfeb128da024d9a4c73092bfad03b24cbeacbf17f69bd80b353575d",
+  "exit": 0,
+  "wallSeconds": 12.22953142699771,
+  "directImports": {
+    "ActualFirstXiNativeScheduledReference432": "860bdf6b54ed619e1812ce4232ed7a489afae2fb54792e847d1c863660da25d3"
+  }
+}

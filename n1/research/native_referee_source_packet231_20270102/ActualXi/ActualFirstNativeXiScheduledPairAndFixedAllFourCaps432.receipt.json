@@ -1,0 +1,15 @@
+{
+  "module": "ActualFirstNativeXiScheduledPairAndFixedAllFourCaps432",
+  "sourceSHA256": "796d477397763bd720ef34f68248e95a29b0dc20b755b719fb8d3c1d87d581cd",
+  "logSHA256": "593f282f6755855cc8701789574672e0fe447344abd1bad76fcce0e0bf2fba16",
+  "objectSHA256": "4e95475b7b7361c80de9efedbb8268a8e159d90165c012c43d5d36368789a7e7",
+  "exit": 0,
+  "wallSeconds": 334.52001877300063,
+  "directImports": {
+    "ActualFirstXiNativeScheduledReference432": "860bdf6b54ed619e1812ce4232ed7a489afae2fb54792e847d1c863660da25d3",
+    "ActualFirstNativeMIDCore432": "a2f13930e724e4044d3ed93881e547e9876b4585a039897960e180d6c992e71e",
+    "ActualFirstNativeMIDForestCoherent432": "c8d001a76a3c59f0bd27e8b4ba5ef9ec06fef6c9cd5e41f771076591ac96830d",
+    "ActualFirstRawMIDNativeFourTileBound432": "ea68c84afa1e67ebafd8319599afb83f75ea21fd0096f8557976545a1dbbb333",
+    "ActualFirstNativeAlignedPairCommonRawReferenceCap432": "13509d7304b037188e5155bd114313abf95e58dd9e6ea97f6fb22d32c57f1ae2"
+  }
+}

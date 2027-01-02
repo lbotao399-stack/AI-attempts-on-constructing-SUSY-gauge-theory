@@ -1,0 +1,16 @@
+{
+  "module": "ActualNativePhysicalLocalResidualReach432",
+  "sourceSHA256": "15ed97ad18ff69883dab1f6c13a9e31298d776b613b92073bf43f51e09685530",
+  "logSHA256": "e7753a9cecc74475ee38ae26caf7e075fa702b282ec32c26abd2c1c6152f2af8",
+  "objectSHA256": "8205dac47ac061dd0491dcef443b7811b4458b38be11164f0138505d8ad8d148",
+  "directImportObjects": {
+    "ActualNativePhysicalCompressionProductReach432": "456a92bbafc1354642ea1c8c296ee83995345f9e77faa9103c8357d6a6654c3e",
+    "ActualNativePhysicalResidualReach432": "ee2d1d944fce88c3d0384d0befcc3b7e55644de7cd2f66cd6373905d1a9fc836",
+    "ActualNativePhysicalBandReach432": "b16d5df32de436771e869cf0d9eac8656bf60bb083f3b75aaec0fe8f21011b5c",
+    "ActualNativePhysicalBareProjectionReach432": "5fcea1fff268ee22d24cc2210f7d645fb825e7b4c865e3996370d50bb68d07c8",
+    "ActualOldNativeProjectionEndpoints432": "28b716525010c058312f08ae9017f8d84e62c54bd69b358155a05c6b8a4804a5",
+    "ActualOldNativeLocalResidualLabelExtension432": "895f59f1ab33112f837aaeeb78bb8a7e6b22955fb842cb76e5911d4fc2acfef1"
+  },
+  "exit": 0,
+  "wallSeconds": 8.110691562000284
+}

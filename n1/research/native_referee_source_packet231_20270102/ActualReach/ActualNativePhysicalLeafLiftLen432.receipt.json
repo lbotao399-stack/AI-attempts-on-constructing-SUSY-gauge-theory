@@ -1,0 +1,14 @@
+{
+  "module": "ActualNativePhysicalLeafLiftLen432",
+  "sourceSHA256": "abb7414556e10301fec376da5910f272464cb360395a075e7068fbc7eb059ff1",
+  "logSHA256": "b0735ed1d2764346fef7d3e5549d2615594d1c129d28dfc10fc2886e069ec7c3",
+  "objectSHA256": "354424a30e1ac322b8401912c61bd44a9d301c7fad0c502ec9a3ea85dbfcdd3d",
+  "directImportObjects": {
+    "ActualNativePhysicalLiftLen432": "fae677832655764df7c0e0b9480695837462dde75c48fea44db379e1b465fe74",
+    "ActualNativePhysicalBareBlockReach432": "e1b32bbbefc836a78cb97c988744497092f11d1f17ac05760a536b55f4b7051f",
+    "ActualNativePhysicalFinePathReach432": "1518eadd033b0baec74a056cd6cee2e2e5c2f012258a15ccc79028ae15648cfc",
+    "ActualNativePhysicalBandReach432": "b16d5df32de436771e869cf0d9eac8656bf60bb083f3b75aaec0fe8f21011b5c"
+  },
+  "exit": 0,
+  "wallSeconds": 30.90097185900231
+}
