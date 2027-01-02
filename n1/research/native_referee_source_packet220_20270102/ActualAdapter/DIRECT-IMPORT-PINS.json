@@ -1,0 +1,17 @@
+{
+  "ActualOldNativeDirectSmoothCorrectorCoeffJet432": {
+    "ActualOldNativeDirectSignedWordExpSmooth432": "1d369829529e76790baf9900fb8b6bfeab542526c1ffd7f8a41a8e616701d08f",
+    "ActualOldNativeSmoothColumnPaths432": "15d6f1528020d3079b81dc9a09d535675b6bdfdf061e4e81f85355ea56bbf4ea",
+    "ActualOldNativeCompressionCorrectorPaths432": "e7a3a1cdce4f75855b65270a247622c66e35e07bf7c10df1d04d187d0a0d8331",
+    "ActualOldNativeAdjointWordTraceJet432": "eca07cfe2916c3b38d24aaf672a52ba6df156193d79b295df70b45d71fa10ca9",
+    "ActualOldNativeSmoothColumnFullPrice432": "8f829cc10cfb134892fef3ad057c1b07cef65f27e0b0200f174a82d56a8fd030",
+    "ActualOldNativeFirstW1CorrectorFullRow432": "962ffa4ce863f963e813ac4858217eddd5860840866b63aae1c09648a545d30b"
+  },
+  "ActualOldNativeBandCommonJetAdapter432": {
+    "ActualOldNativeCoarseBandCommonEnvelopes432": "b5d39bb1946337c284ec7801c77a2d113848439cd067fa693da61ea6ba981d8f",
+    "ActualOldNativeBandErrorCommonValueJet432": "e08c5a7f8d89ae3b84607d5f0e371fd2742d140f1bb1d2d33794e4012814359e",
+    "ActualOldNativeBandTransportCommonValueJet432": "7a5d445e574412cb03874c37f71a3d0e5b45ed91ec941dad67a0fa3e0b80c70d",
+    "ActualNativePathCommonJetEnvelope432": "1fa3ae13d4207f6d8ff8093d63f00b3c15dfb3d4b21b972b087dbc7da494cffa",
+    "ActualNativeLineHessianOperatorPrice432": "666ecfee3563df4ad9628d669988ea9549c9d763dec9033f7b49b7ff4f7abf0b"
+  }
+}
