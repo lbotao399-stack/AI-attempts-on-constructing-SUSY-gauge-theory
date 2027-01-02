@@ -16,6 +16,7 @@ open Step17Source.Occupied.HardTwo Step17Source.Occupied.Reindex
 open XuGap.ActualFiniteSU2OverlapU01 XuGap.ActualNativeSignedRootedPredictor851
   XuGap.ActualNativeCanonicalLiftPath851 XuGap.ActualRepairCompatiblePair851
   XuGap.ActualReplicaPlaquette851 XuGap.ActualFrameCompletedProjector851
+  XuGap.ActualNativeAdditiveAxialCurl851 XuGap.ActualU1AdjointAlgebraU01
 open scoped BigOperators
 variable {N M:ℕ+}
 local instance : NeZero N.val:=⟨N.ne_zero⟩
@@ -132,6 +133,21 @@ theorem actualLiteralStationaryTreeZeroJan02(h:H)(A:Cochain N.val)(e:Link N.val)
   simp only [Pi.add_apply,gradient,hp,hp']
   linarith
 
+section FreshLiteral
+variable (W:Config M.val)(order:Site M.val→FrameOrder)
+variable (hs:actualCorrectedLiteralCopiedFieldSeamJan02 (step:=step) cutF W)
+local notation "T0" => actualCorrectedLiteralT0ReferenceJan02 (hNM:=hNM) cutF W order hs
+
+/-- Instantiate directly on the current compiler's literal T0.
+The same chosen table's root, member, pair order and all weights
+are used in both sides, including the nonzero root correction. -/
+theorem actualFreshLiteralStationaryTreeQrJan02(h:H)(A:Cochain N.val)(b:Link M.val):
+    actualLiteralStationaryQrJan02 T0 h
+      (actualLiteralStationaryTreeColumnJan02 T0 h A) b=
+      actualLiteralStationaryQ1Jan02 T0 h A b:=
+  actualLiteralStationaryTreeQrJan02 T0 h A b
+end FreshLiteral
+
 end Step17Source.Occupied.Marked
 end
 #print axioms Step17Source.Occupied.Marked.actualLiteralStationaryQrPsiJan02
@@ -140,3 +156,4 @@ end
 #print axioms Step17Source.Occupied.Marked.actualLiteralStationaryTreePhiRootJan02
 #print axioms Step17Source.Occupied.Marked.actualLiteralStationaryTreeQrJan02
 #print axioms Step17Source.Occupied.Marked.actualLiteralStationaryTreeZeroJan02
+#print axioms Step17Source.Occupied.Marked.actualFreshLiteralStationaryTreeQrJan02
