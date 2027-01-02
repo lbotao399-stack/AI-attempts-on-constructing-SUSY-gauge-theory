@@ -1,0 +1,4 @@
+'Paper.Step25ActualReadingPivot.tailLeak_finest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step25ActualReadingPivot.actual_reading_leakage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step25ActualReadingPivot.physical_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Step25ActualReadingPivot.current_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

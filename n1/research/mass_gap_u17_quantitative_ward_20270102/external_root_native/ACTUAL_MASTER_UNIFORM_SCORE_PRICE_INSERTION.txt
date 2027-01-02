@@ -1,0 +1,70 @@
+-- Insert leaf isos after wS,wA,wE,wRaw,wFlat,wepIso,wehIso notation,
+-- before WickLeafPrices. Imports: ActualCorrectedUniformLabelMajorantJan02,
+-- ActualCorrectedStaticPriceIsoJan02. Source-only exact shape adapters.
+local notation "wGE0" anchor σ z=>
+  explicitIncomingLiftIso prior C.spinStep (wF anchor σ 0) (wF anchor σ z)
+    wCF wRF wRF C.a
+local notation "wEChartIso" anchor σ z=>
+  actualCorrectedSymCompressionResidualBetweenIsoJan02 C.spinHs C.spinStep
+    (wX anchor σ 0) (wX anchor σ z) (wF anchor σ 0) (wF anchor σ z)
+    wW wW wCF wCC C.η C.K C.a wRX wRX wRF wRF wRC wRC
+    (wGin anchor σ 0) (wGin anchor σ z) (wGE0 anchor σ z) ω ω 0 0
+local notation "wParticleChartIso" anchor σ z=>
+  actualCorrectedSymParticleBetweenIsoJan02 C.spinHs C.spinStep
+    (wX anchor σ 0) (wX anchor σ z) (wF anchor σ 0) (wF anchor σ z)
+    wW wW wCF wCC C.η C.K C.a wRX wRX wRF wRF wRC wRC
+    (wGin anchor σ 0) (wGin anchor σ z) (wGE0 anchor σ z) ω ω
+local notation "wHoleChartIso" anchor σ z=>
+  actualCorrectedSymHoleBetweenIsoJan02 C.spinHs C.spinStep
+    (wX anchor σ 0) (wX anchor σ z) (wF anchor σ 0) (wF anchor σ z)
+    wW wW wCF wCC C.η C.K C.a wRX wRX wRF wRF wRC wRC
+    (wGin anchor σ 0) (wGin anchor σ z) (wGE0 anchor σ z) ω ω
+-- For ep/eh grouped correction, Path and lift literally raw.Ep/Eh;
+-- wParticleChartIso/wHoleChartIso provide same actual shape and lift.
+-- For S,A,freeEp/freeEh original LiftVector/SmoothStep path shapes
+-- and actual lifts are field independent via refl.
+-- Define static actual leaf majorants by exact one-label supremum over
+-- true Aσ(z) source. Use actual common analytic c_(i,j,p) proofs to
+-- produce boundedness and weighted mass, NEVER infer them from sup.
+-- Examples:
+--   E := actualStaticBlockMajorantJan02 (fun z=>wE anchor σ z)
+--      0 (fun z=>wEChartIso anchor σ z) hBoundE z
+--   S := actualStaticBlockMajorantJan02 (fun z=>wS anchor σ z)
+--      0 (fun _=>⟨fun _ _=>Equiv.refl _,fun _ _ _=>rfl⟩) hBoundS z
+--   A analogous literal wA; freeEp/freeEh analogous exact Fourier banks.
+-- Existing p0/p1/h/gin entry proofs are the actual deterministic
+-- entrywise envelope receipt on the same original labels; their
+-- price functions are field independent (only read arguments depend
+-- on z). Use actual original complete spin/path push and shape iso.
+-- Then define leavesUniform(z)=ActualExplicitMasterWickLeafPricesJan02 ...
+-- with those uniform exact majorants and original entry proofs.
+-- Static cW is actualExplicitMasterNinePriceFromColorJan02 anchor σ 0
+--   (actualExplicitMasterWickNineFromLeavesJan02 anchor σ 0 (leavesUniform 0)).
+-- This is evaluation of PRICE on base labels, NOT raw coefficients at z=0.
+-- ActualCorrectedStaticPriceIsoJan02 propagates same-price equations
+-- through sum, product, scale, adjoint, numbered power/series, row,
+-- and true shape map. Finite color price pull uses exact same master
+-- label and original master weight once. This proves cap equality/≤
+-- for open/pair cW across original actual chart; no new summed norm.
+
+-- Insert after actualExplicitMasterPostGraphGradePriceJan02 and
+-- actualExplicitMasterPostScalarGradePriceJan02:
+def actualExplicitMasterStaticPostGraphCapJan02(anchor:Key)(σ:Signature)
+    (p:ActualPostGraphKey DMn.shape):ℝ:=
+  actualStaticRealLabelSupJan02 (fun z:(Aσ anchor σ).used→ℝ=>
+    actualExplicitMasterPostGraphGradePriceJan02 anchor σ
+      (actualExplicitMasterRawGraphLabelPriceJan02 anchor σ z) z p 1)
+
+def actualExplicitMasterStaticPostScalarCapJan02(anchor:Key)(σ:Signature)
+    (p:ActualClosedScalarKey SLMn.shape):ℝ:=
+  actualStaticRealLabelSupJan02 (fun z:(Aσ anchor σ).used→ℝ=>
+    actualExplicitMasterPostScalarGradePriceJan02 anchor σ
+      (actualExplicitMasterRawScalarLabelPriceJan02 anchor σ z) z p 1)
+
+-- cD/cSL are exactly these static functions. Use
+-- actualStaticRealLabelSupDominatesJan02 for score pointwise bound,
+-- actualStaticRealLabelSupUpperJan02 for same per-label analytic
+-- bound from actual short grade/compact source (HUBER_ACTUAL_FIXED_SHAPE_SCORE_CAPS),
+-- actualStaticRealLabelSupNonnegJan02 with the existing nonnegative
+-- grade/compact price and base 0. Rooted mass ≤ sum of actual per-label
+-- analytic bounds; no sup of the signed D/SL matrix/whole class.

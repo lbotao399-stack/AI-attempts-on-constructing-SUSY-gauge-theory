@@ -1,0 +1,165 @@
+-- Insert after all literal compact price definitions and their donor proofs.
+-- The actual stage hEll is derived from original native uniform row theorem
+-- at rate zero (selected gauge history, actual hA/hRow). hTransport/hBased
+-- are the genuine physical adjoint and based-curvature compact receipts.
+-- No independent vprice function or full hCurrent assumption.
+
+theorem actualExplicitMasterLocalCurrentStaticPriceBoundJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)(E:ℝ)
+    (q:LocalOpt anchor σ ls)(z:(Aσ anchor σ).used→ℝ)
+    (hHard:∀e x,0≤χhard e x∧χhard e x≤1)
+    (hOut:∀x,0≤χout x∧χout x≤1)(hCut:∀x,4≤x→χout x=0)
+    (hOwner:∀x,0≤χowner x∧χowner x≤1)
+    (hR:0<actualCOuterRadius CL dout r v)
+    (hOwnerProfile:∀z p,∃u:ℝ,0≤u∧u≤1∧
+      (actualExplicitMasterLocalOwnerValuesJan02 anchor σ).profile z p=(u:ℂ))
+    (hEll:∀(U:Config N.val)(Q:Config M.val)(h:ActualFirstSignedChannel432)
+      (j:RegisteredFace N.val×Fin 3),
+      ∑q,|(registeredOrdinaryInput (actualOldDiagonalHistory432 C.gaugeHs)
+        C.gaugeStep C.row v
+        (actualOldOrdinarySignedNativeField432 N C.cutF U h)
+        (actualOldOrdinarySignedNativeField432 N C.cutF (Aσ anchor σ).Ubar h)
+        (actualOldOrdinarySignedNativeField432 M C.cutC V h)
+        (actualOldOrdinarySignedNativeField432 M C.cutC Q h) cut).ell j q|≤E)
+    (hTF:∀(U:Config N.val) x p a c,|gaugeTransportEntry U x p a c|≤1)
+    (hTC:∀(U:Config M.val) x p a c,|gaugeTransportEntry U x p a c|≤1)
+    (hBased:∀(U:Paper.GaugeField N) x p c,‖actualStationaryBasedValue U x p c‖≤2):
+    ‖actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χhard χout CL dout q z‖≤
+      actualExplicitMasterLocalCurrentStaticPriceJan02 anchor σ ls CL dout E q:=by
+  let A:=Aσ anchor σ
+  let qG:=actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls q
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  have hp:p∈Group anchor σ:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  have hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qG∈σ.members:=by
+    rw [←actualExplicitMasterReboundMembersJan02 anchor σ ls]
+    exact (actualOldGammaCurrentOptionalMem432 sites r mult Kset O C.gaugeStep.L C.cutF _ _ qG).mp q.property
+  let AF:=actualExplicitSameTableFlatGramJan02 S.template V T v cut r dchart cfrozen χfrozen
+  let Win:=actualOldReversePhysicalAllWindows432 (N:=N) C.gaugeStep.L r
+  let Ff:=restrictActualRealMomentum
+    (actualEllSymbol (actualOldDiagonalHistory432 C.gaugeHs) C.row.σfine C.row.cdfine C.row.fineRoot)
+  let Fc:=restrictActualRealMomentum
+    (actualEllSymbol (actualOrdinaryPoleStep (actualOldDiagonalHistory432 C.gaugeHs) C.gaugeStep)
+      C.row.σout C.row.cdout C.row.outRoot)
+  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+  -- Structural case split on exact original ticket (not numeric zero).
+  cases ht:globalTicket.val qG with
+  | default a=>
+    simp only [actualExplicitMasterLocalCurrentMayerJan02,actualExplicitMasterLocalCurrentStaticPriceJan02,ht]
+    obtain ⟨u,h0,h1,he⟩:=hOwnerProfile z a.val
+    exact actualOldOptionalDefaultValueBound432 OG (actualExplicitMasterLocalOwnerValuesJan02 anchor σ)
+      (fun p z=>actualCorrectedHardReadProfileJan02 A χowner cchart v.t activeMaster
+        (actualExplicitMasterDefaultHardRawJan02 a) z) a z
+      (actualCompactHardReadRangeJan02 A χowner cchart v.t activeMaster
+        (actualExplicitMasterDefaultHardRawJan02 a) z hOwner) u he ⟨h0,h1⟩
+  | rawShort a=>
+    simp only [actualExplicitMasterLocalCurrentMayerJan02,actualExplicitMasterLocalCurrentStaticPriceJan02,ht]
+    exact actualExplicitMasterRawShortStaticPriceBoundJan02 anchor σ a χout CL dout E z hOut hCut hR hEll
+  | meanShort a=>
+    simp only [actualExplicitMasterLocalCurrentMayerJan02,actualExplicitMasterLocalCurrentStaticPriceJan02,ht]
+    exact actualExplicitMasterMeanShortStaticPriceBoundJan02 anchor σ a χout CL dout z hOut
+  | determinant a=>
+    simp only [actualExplicitMasterLocalCurrentMayerJan02,actualExplicitMasterLocalCurrentStaticPriceJan02,ht]
+    unfold actualCorrectedCurrentDetMayerJan02
+    cases ha:a.val with
+    | localPair e=>
+      let P:=actualExplicitMasterLinkProfileBaseJan02 (.determinant a)
+      let args:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
+      let g:=actualCorrectedProfileAxialFrameJan02 V
+        (actualCorrectedCurrentLinkRootJan02 S e)
+      let out:=actualCorrectedShortProfileJan02 A V g χout
+        (actualCOuterRadius CL dout r v) activeMaster args.toList [] z
+      let d:=actualFirstPhysicalDeterminantNegativeLog432 (fullSelectedGram A.w A.rows) AF Win Win a.val
+      have ho:=actualCompactShortProfileRangeJan02 A V g χout
+        (actualCOuterRadius CL dout r v) activeMaster args.toList [] z hOut
+      change ‖(if out=0 then 0 else Complex.exp (-(out:ℂ)*(d:ℂ))-1)‖≤actualCurrentCompactMayerPriceJan02 |d|
+      split
+      · simp [actualCurrentCompactMayerPriceJan02];positivity
+      · exact actualCompactDetMayerBoundJan02 d out ho
+    | windowTail ref i x k ww=>
+      let d:=actualFirstPhysicalDeterminantNegativeLog432 (fullSelectedGram A.w A.rows) AF Win Win a.val
+      simpa [ha,d] using actualCompactDetMayerBoundJan02 d 1 (by norm_num)
+    | covarianceTail i k ww=>
+      let d:=actualFirstPhysicalDeterminantNegativeLog432 (fullSelectedGram A.w A.rows) AF Win Win a.val
+      simpa [ha,d] using actualCompactDetMayerBoundJan02 d 1 (by norm_num)
+  | haar a=>
+    simp only [actualExplicitMasterLocalCurrentMayerJan02,actualExplicitMasterLocalCurrentStaticPriceJan02,ht]
+    unfold actualCorrectedCurrentHaarMayerJan02
+    let P:=actualExplicitMasterLinkProfileBaseJan02 (.haar a)
+    let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree A.w ∅ {a.val}
+    let g:=actualCorrectedProfileAxialFrameJan02 V (actualCorrectedCurrentLinkRootJan02 S a.val)
+    let args:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
+    let out:=actualCorrectedShortAffineProfileJan02 A Dcopy OG.selected localRows V g χout
+      (actualCOuterRadius CL dout r v) activeMaster args.toList [a.val] z
+    let rho:=actualCorrectedShortAffineRadiusJan02 A Dcopy OG.selected localRows z a.val
+    have ho:=actualShortAffineOuterRangeJan02 A Dcopy OG.selected localRows V g χout
+      (actualCOuterRadius CL dout r v) activeMaster args.toList [a.val] z hOut
+    change ‖(if out=0 then 0 else Complex.exp ((out:ℂ)*(Real.log (actualOldOwnerHaarSincRatio432 rho):ℂ))-1)‖≤1
+    split
+    · simp
+    · exact actualCompactHaarMayerBoundJan02 rho out ho.1
+  | fineTail a=>
+    simp only [actualExplicitMasterLocalCurrentMayerJan02,actualExplicitMasterLocalCurrentStaticPriceJan02,ht]
+    unfold actualCorrectedCurrentFineTailMayerJan02
+    let out:=actualCorrectedHardReadProfileJan02 A χowner cchart v.t activeMaster
+      (actualExplicitMasterFineTailHardRawJan02 a) z
+    let U:=actualOldOrdinarySignedNativeField432 N C.cutF (A.rawNative z) a.1
+    let val:=actualOldNativeEllPair432 Ff U v.t v.rsel a.2.1 a.2.2.val.1 a.2.2.val.2
+    let B:=actualCompactEllPairPriceJan02 Ff a.2.1 a.2.2.val.1 a.2.2.val.2
+    have ho:=actualCompactHardReadRangeJan02 A χowner cchart v.t activeMaster
+      (actualExplicitMasterFineTailHardRawJan02 a) z hOwner
+    have hv:=actualCompactEllPairBoundJan02 Ff U a.2.1 a.2.2.val.1 a.2.2.val.2 v.t v.rsel
+      (fun i j=>hTF U _ _ i j) (fun i j=>hTF U _ _ i j)
+    change ‖(if out=0 then 0 else Complex.exp (-β*(1/384:ℂ)*(out:ℂ)*(val:ℂ))-1)‖≤_
+    split
+    · simp [actualCurrentCompactMayerPriceJan02];positivity
+    · simpa [norm_div,Complex.norm_natCast,one_div,mul_assoc] using
+        actualCompactProfileExponentBoundJan02 (β/384) (val:ℂ) out B ho (by simpa [Complex.norm_real,Real.norm_eq_abs] using hv)
+  | coarseTail a=>
+    simp only [actualExplicitMasterLocalCurrentMayerJan02,actualExplicitMasterLocalCurrentStaticPriceJan02,ht]
+    unfold actualCorrectedCurrentCoarseTailMayerJan02
+    let U:=actualOldOrdinarySignedNativeField432 M C.cutC V a.1
+    let val:=actualOldNativeEllPair432 Fc U v.tc v.rsel a.2.1 a.2.2.val.1 a.2.2.val.2
+    let B:=actualCompactEllPairPriceJan02 Fc a.2.1 a.2.2.val.1 a.2.2.val.2
+    have hv:=actualCompactEllPairBoundJan02 Fc U a.2.1 a.2.2.val.1 a.2.2.val.2 v.tc v.rsel
+      (fun i j=>hTC U _ _ i j) (fun i j=>hTC U _ _ i j)
+    simpa [norm_div,norm_neg,Complex.norm_natCast,one_div,mul_assoc] using
+      actualCompactProfileExponentBoundJan02 (-β/384) (val:ℂ) 1 B (by norm_num)
+        (by simpa [Complex.norm_real,Real.norm_eq_abs] using hv)
+  | loopC2 a short=>
+    simp only [actualExplicitMasterLocalCurrentMayerJan02,actualExplicitMasterLocalCurrentStaticPriceJan02,ht]
+    simpa [Crecord,actualCompactCUnitPriceJan02,Complex.norm_real] using
+      actualExplicitMasterCClassStaticPriceBoundJan02 anchor σ p hp qG (.inl a)
+        (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,ht])
+        hk χhard z (fun u=>χout (u^2)) CL dout hHard (fun _=>hOut _) hBased
+  | classicalC3 a short=>
+    simp only [actualExplicitMasterLocalCurrentMayerJan02,actualExplicitMasterLocalCurrentStaticPriceJan02,ht]
+    simpa [Crecord,actualCompactCUnitPriceJan02] using
+      actualExplicitMasterCClassStaticPriceBoundJan02 anchor σ p hp qG (.inr (.inl a))
+        (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,ht])
+        hk χhard z (fun u=>χout (u^2)) CL dout hHard (fun _=>hOut _) hBased
+  | classicalC4 a short=>
+    simp only [actualExplicitMasterLocalCurrentMayerJan02,actualExplicitMasterLocalCurrentStaticPriceJan02,ht]
+    simpa [Crecord,actualCompactCUnitPriceJan02] using
+      actualExplicitMasterCClassStaticPriceBoundJan02 anchor σ p hp qG (.inr (.inr a))
+        (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,ht])
+        hk χhard z (fun u=>χout (u^2)) CL dout hHard (fun _=>hOut _) hBased
+  | ratio a=>
+    simp [actualExplicitMasterLocalCurrentMayerJan02,actualExplicitMasterLocalCurrentStaticPriceJan02,ht]
+
+-- In actual joint output theorem set
+-- vprice:=actualExplicitMasterLocalCurrentStaticPriceJan02 anchor σ ls CLout dOut E;
+-- hCurrent:=fun q z=>actualExplicitMasterLocalCurrentStaticPriceBoundJan02 ... q z ...
+-- Existing hOwnerProfile can be obtained from literal
+-- actualExplicitFreshOwnerValuesJan02.profile and actualOldOwnerProfileValue432
+-- by case analysis (fine/noise small/large, covered bit, active chart;
+-- Haar original rho*sinc already range). Do not infer real positivity
+-- merely from the existing norm <=1 theorem. hBased is a true external
+-- native decoder identity, not an arbitrary numerical vprice.
+
+-- Exact hOwnerProfile at this actual chart, with the original rho range:
+-- unfold actualExplicitMasterLocalOwnerValuesJan02 actualExplicitFreshOwnerValuesJan02
+-- and apply actualOwnerProfileRealRangeJan02 to its literal X z identity
+-- channel and original Sf/Sn, covered, incomingBad, active and held radius.
+-- Its proof performs true real range case split, including original Haar
+-- sinc product; it is stronger than existing norm-only <=1 bound.

@@ -1,0 +1,176 @@
+--- a/ActualExplicitTwoPhaseDirectProvenanceJan02.lean
++++ b/ActualExplicitTwoPhaseDirectProvenanceJan02.lean
+@@ -53,6 +53,7 @@
+ import ActualCorrectedShortAffineTouchingRowsJan02
+ import ActualCorrectedCurrentDirectRowsJan02
+ import ActualCorrectedCurrentNonratioJan02
++import ActualCorrectedFreshShortRadialEndpointJan02
+ import ActualCorrectedDefaultRareArgsJan02
+ import ActualCorrectedOriginalGaugeScheduleJan02
+ import ActualCorrectedVariableGaugeScheduleJan02
+@@ -2614,6 +2615,140 @@
+     (actualCorrectedShortAffineMeanJan02 Aσ Dcopy OG.selected localRows)
+     β out p.val.1 p.val.2)-1
+ 
++/-! Actual raw/mean radial marker reentry. Use the same literal
++all-H T0 for each radial held field. Generic I is instantiated to
++the literal native label type as in the fresh table receipt. -/
++variable (literalI : I = ActualOldNativeT0Label432 C.gaugeStep.L C.gaugeStep.J)
++variable (literalSeamAll : ∀ W:Config M.val,
++  actualCorrectedLiteralCopiedFieldSeamJan02 (step:=C.gaugeStep) C.cutF W)
++
++def actualExplicitMasterLiteralRadialTableJan02(W:Config M.val):
++    ActualOldOrdinarySharedReferenceTable432 (I:=I) C.gaugeStep C.hNM C.cutF W:=by
++  cases literalI
++  exact actualCorrectedLiteralT0ReferenceJan02 (hNM:=C.hNM)
++    C.cutF W actualSampleFrameOrder (literalSeamAll W)
++
++/-- The actual unprofiled RawShort radial energy of THIS numbered
++local primitive, with the original same complete protected P.raw,
++Fargs/Cargs and localRows. Original Aσ is untouched. -/
++def actualExplicitMasterRawShortClassRadialEnergyJan02(anchor:Key)(σ:Signature)
++    (p:Rraw)(z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)
++    (s:ℝ):ℂ:=
++  let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
++  let P:=actualExplicitMasterRawShortProfileBaseJan02 p
++  let direct:=actualExplicitMasterRawShortDirectRowsJan02 p
++  let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
++  let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
++  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree Aσ.w direct Fargs
++  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
++  let Uan:=actualCorrectedShortAffineNativeFieldJan02 Aσ Dcopy OG.selected localRows UF Aσ.frozen z
++  let ell:=actualCorrectedShortAffineCoordinateJan02 Aσ Dcopy OG.selected localRows z
++  let g:=actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterRawShortRootJan02 p)
++  let Vr:=actualCorrectedRadialCoarseJan02 V g Cargs s
++  let Tr:=actualExplicitMasterLiteralRadialTableJan02 literalI literalSeamAll Vr
++  let Ubar:=centeredReplica (n:=N.val) C.gaugeStep.L Vr
++  let Qr:=actualOldAnalyticMinQ432 G Ubar
++  let Rr:=actualCorrectedRadialShortRowsJan02 S.template Aσ v cut OG.selected localRows Vr Tr Qr
++  let Ur:=actualCorrectedRadialFineJan02 Uan Vr C.gaugeStep.L P.raw Fargs ell s
++  let Qmove:=actualOldAnalyticMinQ432 G Ur
++  let Dr:=fun h=>(registeredOrdinaryInput (actualOldDiagonalHistory432 C.gaugeHs)
++    C.gaugeStep C.row v
++    (actualOldOrdinarySignedNativeField432 N Aσ.cut Ur h)
++    (actualOldOrdinarySignedNativeField432 N Aσ.cut Ubar h)
++    (actualOldOrdinarySignedNativeField432 M C.cutC Vr h)
++    (actualOldOrdinarySignedNativeField432 M C.cutC Qmove h) cut).eval
++  (actualOldAnalyticPairedRawEnergy432 Dr OG.w OG.selected
++    (actualCorrectedRadialShortCurrentJan02 Rr ell s) p.val.1 p.val.2:ℂ)
++
++/-- The actual numbered MeanShort radial energy recomputes its same
++selected own-window mean on the varying local proof-only rows, not
++s times the fixed endpoint mean. -/
++def actualExplicitMasterMeanShortClassRadialEnergyJan02(anchor:Key)(σ:Signature)
++    (p:Rmean)(s:ℝ):ℂ:=
++  let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
++  let P:=actualExplicitMasterMeanProfileBaseJan02 p
++  let direct:=actualExplicitMasterMeanDirectRowsJan02 p
++  let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
++  let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
++  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree Aσ.w direct Fargs
++  let g:=actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterMeanRootJan02 p)
++  let Vr:=actualCorrectedRadialCoarseJan02 V g Cargs s
++  let Tr:=actualExplicitMasterLiteralRadialTableJan02 literalI literalSeamAll Vr
++  let Qr:=actualOldAnalyticMinQ432 G (centeredReplica (n:=N.val) C.gaugeStep.L Vr)
++  let Rr:=actualCorrectedRadialShortRowsJan02 S.template Aσ v cut OG.selected localRows Vr Tr Qr
++  (actualOldAnalyticMeanEnergy432 OG.selected
++    (actualCorrectedRadialShortMeanJan02 Aσ Rr) p.val.1 p.val.2:ℂ)
++
++/-- Exact original endpoint profile with one internal formal grade
++marker ζ; calculate radial Taylor only on its nonzero branch. -/
++def actualExplicitMasterRawShortClassGradedMayerJan02(anchor:Key)(σ:Signature)
++    (p:Rraw)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
++    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)(ζ:ℂ):ℂ:=
++  let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
++  let P:=actualExplicitMasterRawShortProfileBaseJan02 p
++  let direct:=actualExplicitMasterRawShortDirectRowsJan02 p
++  let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
++  let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
++  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree Aσ.w direct Fargs
++  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
++  let g:=actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterRawShortRootJan02 p)
++  let out:=actualCorrectedShortAffineProfileJan02 Aσ Dcopy OG.selected localRows
++    V g χout (actualCOuterRadius CL dout r v) activeMaster Cargs.toList Fargs.toList z
++  actualCorrectedRadialClassicalMayerJan02
++    (actualExplicitMasterRawShortClassRadialEnergyJan02 literalI literalSeamAll anchor σ p z)
++    β out ζ
++
++def actualExplicitMasterMeanShortClassGradedMayerJan02(anchor:Key)(σ:Signature)
++    (p:Rmean)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
++    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)(ζ:ℂ):ℂ:=
++  let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
++  let P:=actualExplicitMasterMeanProfileBaseJan02 p
++  let direct:=actualExplicitMasterMeanDirectRowsJan02 p
++  let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
++  let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
++  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree Aσ.w direct Fargs
++  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
++  let out:=actualCorrectedShortAffineProfileJan02 Aσ Dcopy OG.selected localRows
++    V (actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterMeanRootJan02 p))
++    χout (actualCOuterRadius CL dout r v) activeMaster Cargs.toList Fargs.toList z
++  actualCorrectedRadialClassicalMayerJan02
++    (actualExplicitMasterMeanShortClassRadialEnergyJan02 literalI literalSeamAll anchor σ p)
++    β out ζ
++
++
++/-- Exact direct class endpoint row bridge. The hypotheses are
++the actual local complete no-frozen support and local signed
++copy Q equality; not an arbitrary numeric endpoint value.
++The original OG.selected is the explicit native sf/sb split. -/
++theorem actualExplicitMasterRadialEndpointRowsJan02(anchor:Key)(σ:Signature)
++    (localRows:Finset (ActualOldAllChannelInputRow432 N M))
++    (Qone:Config M.val)
++    (hQ:∀ h:ActualFirstSignedChannel432,∀ b:RegisteredBond M.val,
++      (∃c:Fin 3,(h,.inr (b,c))∈localRows)→OG.selected h (.inr (b,0))=true→
++      actualOldOrdinarySignedNativeField432 M C.cutC Qone h b=
++        actualOldOrdinarySignedNativeField432 M C.cutC Qcopy h b)
++    (hRead:∀a∈localRows,OG.selected a.1 a.2=true→∀q:Link N.val×Fin 3,
++      actualExplicitRawLQJan02 S.template V T v cut Qcopy a q=0 ∨
++        actualOldOrdinaryFrozenVec432 N M C.gaugeStep.L sites r Tree
++          (actualOldRawFrozenLogVec432 (actualOldOrdinaryCopiedField432 N C.gaugeStep.L V)
++            UF dchart cfrozen v.t χfrozen) q=0):
++    let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
++    let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
++    actualCorrectedRadialShortRowsJan02 S.template Aσ v cut OG.selected localRows V T Qone=
++      actualCorrectedShortAffineRowsJan02 Aσ Dcopy OG.selected localRows:=by
++  classical
++  -- Aσ is the original explicit gauge chart with its actual master
++  -- raw and z sets. The exact owner selector unfolds to sf/sb.
++  dsimp only
++  exact actualCorrectedRadialEndpointRowsJan02
++    (P:=S.template)(V:=V)(T:=T)(v:=v)(cut:=cut)(sites:=sites)(r:=r)
++    (UF:=UF)(dchart:=dchart)(cfrozen:=cfrozen)(χfrozen:=χfrozen)
++    (Sraw:=actualExplicitGlobalMasterClassRawJan02 anchor σ)
++    (Zreads:=actualExplicitGlobalMasterClassZJan02 anchor σ)
++    (unused:=unused)(y:=y)(hy:=hy)
++    (Qcopy:=Qcopy)(Qone:=Qone)(localRows:=localRows)
++    hQ hRead
++
+ /-- The actual chart uses the same raw class support and explicit
+ coordinate population. The literal original Z membership lemma
+ binds the endpoint proof required by the original local ratio
+@@ -2969,6 +3104,24 @@
+         (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,h])
+         hk χhard z (fun u=>χout (u^2)) CL dout
+     | .ratio _=>1
++
++/-- Actual local class dispatch for the TWO newly graded families.
++Other ticket families retain their physical value; their own graded
++decorations require the corresponding separate proofs. This is
++not yet a complete graded all-role source. -/
++def actualExplicitMasterLocalRawMeanGradedMayerJan02(anchor:Key)(σ:Signature)
++    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
++    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
++    (q:LocalOpt anchor σ ls)
++    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)
++    (ζ:ℂ):ℂ:=
++  let qG:=actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls q
++  match globalTicket.val qG with
++  | .rawShort a=>actualExplicitMasterRawShortClassGradedMayerJan02 literalI literalSeamAll
++      anchor σ a χout CL dout z ζ
++  | .meanShort a=>actualExplicitMasterMeanShortClassGradedMayerJan02 literalI literalSeamAll
++      anchor σ a χout CL dout z ζ
++  | _=>actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χhard χout CL dout q z
+ 
+ /-- Exact original nonratio scalar product excludes local ratio
+ labels, and carries the one genuine rare product (all original

@@ -1,0 +1,22 @@
+# Literal filled short C2/C3/C4 radial first grades and path price
+
+Unlike RawShort/MeanShort and the local determinant, this source needs no local pure gauge inference at zero. The actual current master Cshort branch uses `actualCProtectedShortGradedMayerJan02`, whose `actualCOuterRadialFilledFineJan02` is identically the unit configuration at s=0 on the entire finite lattice: all fine and coarse filled exponent generators are multiplied by s, and nonargument generators are zero. The actual source `actualCOuterUnitValue` dispatches to the original literal C2/C3/C4 unit records, with no extra beta on C2.
+
+The exact original numerical formulas are:
+- B7ActualOldLoopC2PhysicalCoverRecord432.actualOldLoopC2Value432: coefficient times the sum of the product of two actual based curvature coordinates sharing one color;
+- B7ActualOldChronologicalOneUsedClassical432.actualOldPriorC3UnitValue432: sum of coeff*tint(c) times the ordered product of three actual based curvature coordinates;
+- same file actualOldPriorC4UnitValue432: identical form with four curvature coordinates.
+
+For each based argument, its curvature is the signed real projection of the actual based loop transport (prefix, oriented plaquette, inverse prefix), and hence exactly zero at identity. This is true also for a route winding around the finite lattice; no lift-length deletion is needed for this particular zero. The physical C2/C3/C4 source therefore has zero Taylor coefficients at every order 0<=k<q, q=2,3,4 respectively, by the ordinary product derivative formula for the exact analytic finite path expressions. In particular h0,h1 always vanish for this *filled* worker, before the endpoint protector is proved; C3 has zero T2, C4 has zero T2 and T3. This is not a statement about radial unfilled physical configurations on invalid short branches.
+
+An explicit per-record coefficient bound is available without a generic differentiability oracle. On the nonzero original profile, each actual independent Lie-algebra argument has size <=h=2*rout. A stored fine link of the filled worker is a product of at most two exponentials (relative a and copied coarse crossing b; one may be identity). Reversed physical links reverse the order and signs. For each actual complete signed based loop route of total counted length p, use its actual at-most-2p exponent factors. Product Leibniz and unitary real-s norm yield
+||d_s^k U_route(s)|| <= (C 2 p h)^k
+for k>=0, where C is the fixed physical exponential-generator representation norm (C=1 if the normalized Lie algebra map has norm <= Euclidean radius). At k=0 this uses composition of unitary transports, no factor 3^p. Based curvature is a fixed linear real component with norm bounded by a fixed B and value zero at s=0. Thus |K(s)|<= B C 2p h |s| by a first derivative bound, while |K^(k)(s)|<= B (C 2p h)^k for k>=1.
+
+For the exact q-curvature product and derivative order k, sum over nonnegative allocations k_j with sum k, with multinomial coefficient. Each term is bounded by
+B^q product_j (C 2p_j h)^{max(1,k_j)}
+on 0<=s<=1, with an additional |s| per undifferentiated factor if desired. Multiply by the exact coefficient sum (3|coeff| for C2; |coeff| sum_c |tint(c)| for C3/C4). This is a true per-numbered-record bound, including all actual relative/coarse copied exponents in its physical based paths. For h<=1 every term has at least h^{max(q,k)} and true polynomial path length. The original actual positive spare route rate absorbs that finite path polynomial on its own numbered record. No beta on C2; one beta on C3/C4.
+
+For C2 the unscaled short Taylor2 and Remainder2 have respective orders h² and h³. For C3 the classical T3 order h³, T4 order h⁴, and R4 order h⁵, with exact T2=0. C4 has T3=0, T4 order h⁴ and R4 order h⁵. These follow directly from the above k=2,3,4,5 derivative bounds and real one-variable Taylor (Remainder_k divided by (k+1)!). The original same outer is used once and the original one internal graded Mayer then gives its exact endpoint. The C3/C4 absence of a quadratic mismatch follows here from their exact three/four curvature product, not from eliminating the quadratic mismatch in the distinct classical RawShort parent energy.
+
+The actual stage coefficient and same-numbered geometric path weight are still needed for summing all these per-record prices, and original protected profile/filled endpoint equality is still needed for actual physical reentry. No grade/score or arbitrary full master claim.

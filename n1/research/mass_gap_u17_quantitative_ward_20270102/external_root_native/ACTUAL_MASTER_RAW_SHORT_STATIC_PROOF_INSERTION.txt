@@ -1,0 +1,119 @@
+-- Same section and exact actual source definitions as the prior insertions.
+-- Actual old uniformly bounded ell source (hEll) follows from the
+-- original actualOldNativeRegisteredOrdinaryEllWeightedBoth432 at
+-- lambda=0 using the selected literal hA/hRow. No arbitrary raw energy cap.
+theorem actualExplicitMasterRawShortStaticPriceBoundJan02(anchor:Key)(σ:Signature)
+    (p:Rraw)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)(E:ℝ)
+    (z:(Aσ anchor σ).used→ℝ)
+    (hχ:∀x,0≤χout x∧χout x≤1)(hcut:∀x,4≤x→χout x=0)
+    (hR:0<actualCOuterRadius CL dout r v)
+    (hEll:∀(U:Config N.val)(Q:Config M.val)(h:ActualFirstSignedChannel432)
+      (j:RegisteredFace N.val×Fin 3),
+      ∑q,|(registeredOrdinaryInput (actualOldDiagonalHistory432 C.gaugeHs)
+        C.gaugeStep C.row v
+        (actualOldOrdinarySignedNativeField432 N C.cutF U h)
+        (actualOldOrdinarySignedNativeField432 N C.cutF (Aσ anchor σ).Ubar h)
+        (actualOldOrdinarySignedNativeField432 M C.cutC V h)
+        (actualOldOrdinarySignedNativeField432 M C.cutC Q h) cut).ell j q|≤E):
+    ‖actualExplicitMasterRawShortClassMayerJan02 anchor σ p χout CL dout z‖≤
+      actualExplicitMasterRawShortStaticPriceJan02 anchor σ p CL dout E:=by
+  let A:=Aσ anchor σ
+  let P:=actualExplicitMasterRawShortProfileBaseJan02 p
+  let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
+  let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
+  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree A.w
+    (actualExplicitMasterRawShortDirectRowsJan02 p) Fargs
+  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+  let Ran:=actualCorrectedShortAffineRowsJan02 A Dcopy OG.selected localRows
+  let Uan:=actualCorrectedShortAffineNativeFieldJan02 A Dcopy OG.selected localRows UF A.frozen z
+  let Qan:=actualOldAnalyticMinQ432 G Uan
+  let Din:=fun h=>registeredOrdinaryInput (actualOldDiagonalHistory432 C.gaugeHs) C.gaugeStep C.row v
+    (actualOldOrdinarySignedNativeField432 N A.cut Uan h)
+    (actualOldOrdinarySignedNativeField432 N A.cut A.Ubar h)
+    (actualOldOrdinarySignedNativeField432 M C.cutC V h)
+    (actualOldOrdinarySignedNativeField432 M C.cutC Qan h) cut
+  let Dan:=fun h=>(Din h).eval
+  let cur:=actualCorrectedShortAffineCurrentJan02 A Dcopy OG.selected localRows z
+  let Ec:=fun (_:ActualFirstSignedChannel432)=>actualCompactRegisteredEAllPriceJan02
+    C.row.cdfine C.gaugeStep.κ E
+  let Ac:=fun h a=>|Ran.f (h,a)|+(2*actualCOuterRadius CL dout r v)*∑q,|Ran.L (h,a) q|
+  let out:=actualCorrectedShortAffineProfileJan02 A Dcopy OG.selected localRows V
+    (actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterRawShortRootJan02 p))
+    χout (actualCOuterRadius CL dout r v) activeMaster Cargs.toList Fargs.toList z
+  let B:=actualStaticGroupedRawPriceJan02 Dcopy OG.w OG.selected Ec Ac p.val.1 p.val.2
+  change ‖(if out=0 then 0 else Complex.exp
+    (actualOldShortAnalyticGroupedExponent432 Dan OG.w OG.selected cur β out p.val.1 p.val.2)-1)‖≤
+      actualCurrentCompactMayerPriceJan02 (‖β‖*B)
+  by_cases hout:out=0
+  · simp [hout,actualCurrentCompactMayerPriceJan02]
+    positivity
+  have ho:=actualShortAffineOuterRangeJan02 A Dcopy OG.selected localRows V
+    (actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterRawShortRootJan02 p))
+    χout (actualCOuterRadius CL dout r v) activeMaster Cargs.toList Fargs.toList z hχ
+  have he:∀i,|eAll (Dan p.val.1) i|≤Ec p.val.1 i:=
+    actualCompactRegisteredEAllBoundJan02 (Din p.val.1) E (hEll Uan Qan p.val.1)
+  have hr:∀q,|(Dan p.val.1).r q|≤2:=by
+    intro q
+    unfold Dan Din Input.eval physicalRows
+    rw [abs_of_nonneg (Real.sqrt_nonneg _)]
+    exact actualCompactChordLeTwoJan02 _
+  have hn:∀q,|(Dan p.val.1).n q|≤2:=by
+    intro q
+    unfold Dan Din Input.eval physicalRows
+    rw [abs_of_nonneg (Real.sqrt_nonneg _)]
+    exact actualCompactChordLeTwoJan02 _
+  have ha:∀i,(match p.val.2 with
+      | .inl f=>∃j c,i=.inl (f,j,c)
+      | .inr (.inl b)=>∃c,i=.inr (b,c)
+      | _=>False)→OG.selected p.val.1 i=true→|cur p.val.1 i|≤Ac p.val.1 i:=by
+    intro i hi hs
+    exact actualExplicitMasterRawShortCurrentStaticBoundJan02 anchor σ p χout CL dout z i hi hs hR hcut hout
+  have hraw:=actualStaticGroupedRawBoundJan02 Dan OG.w OG.selected Ec Ac cur p.val.1 p.val.2 he hr hn ha
+  -- The bound price depends only on held fields of the Input. In the
+  -- same exact class Dan and Dcopy have the same M,N because both use
+  -- copied Ubar and held V; Qan/Qcopy differ only in raw noise value,
+  -- which is excluded from the PRICE and replaced by Ec.
+  have hprice:actualStaticGroupedRawPriceJan02 Dan OG.w OG.selected Ec Ac p.val.1 p.val.2=B:=by
+    rfl
+  rw [hprice] at hraw
+  have hnonneg:0≤B:=(abs_nonneg _).trans hraw
+  rw [if_neg hout]
+  apply actualCurrentCompactMayerBoundJan02
+  unfold actualOldShortAnalyticGroupedExponent432
+  rw [norm_mul,norm_mul,norm_neg,Complex.norm_real,Real.norm_eq_abs,
+    abs_of_nonneg ho.1,Complex.norm_real,Real.norm_eq_abs]
+  exact (mul_le_mul_of_nonneg_left hraw (by positivity)).trans
+    (mul_le_mul_of_nonneg_right (by nlinarith [norm_nonneg β,ho.2]) hnonneg)
+
+theorem actualExplicitMasterMeanShortStaticPriceBoundJan02(anchor:Key)(σ:Signature)
+    (p:Rmean)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)(z:(Aσ anchor σ).used→ℝ)
+    (hχ:∀x,0≤χout x∧χout x≤1):
+    ‖actualExplicitMasterMeanShortClassMayerJan02 anchor σ p χout CL dout z‖≤
+      actualExplicitMasterMeanShortStaticPriceJan02 anchor σ p:=by
+  let A:=Aσ anchor σ
+  let P:=actualExplicitMasterMeanProfileBaseJan02 p
+  let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
+  let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
+  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree A.w
+    (actualExplicitMasterMeanDirectRowsJan02 p) Fargs
+  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+  let mean:=actualCorrectedShortAffineMeanJan02 A Dcopy OG.selected localRows
+  let out:=actualCorrectedShortAffineProfileJan02 A Dcopy OG.selected localRows V
+    (actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterMeanRootJan02 p))
+    χout (actualCOuterRadius CL dout r v) activeMaster Cargs.toList Fargs.toList z
+  have ho:=actualShortAffineOuterRangeJan02 A Dcopy OG.selected localRows V
+    (actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterMeanRootJan02 p))
+    χout (actualCOuterRadius CL dout r v) activeMaster Cargs.toList Fargs.toList z hχ
+  change ‖(if out=0 then 0 else Complex.exp
+    (actualOldShortAnalyticMeanExponent432 OG.selected mean β out p.val.1 p.val.2)-1)‖≤
+    actualCurrentCompactMayerPriceJan02 (‖β‖*(mean p.val.1 p.val.2)^2/2)
+  by_cases hout:out=0
+  · simp [hout,actualCurrentCompactMayerPriceJan02];positivity
+  rw [if_neg hout]
+  apply actualCurrentCompactMayerBoundJan02
+  unfold actualOldShortAnalyticMeanExponent432 actualOldAnalyticMeanEnergy432
+  split
+  · rw [norm_mul,norm_mul,norm_neg,Complex.norm_real,Real.norm_eq_abs,
+      abs_of_nonneg ho.1,Complex.norm_real,Real.norm_eq_abs,abs_of_nonneg (by positivity)]
+    nlinarith [mul_le_mul_of_nonneg_right ho.2 (mul_nonneg (norm_nonneg β) (sq_nonneg (mean p.val.1 p.val.2)))]
+  · simp;positivity

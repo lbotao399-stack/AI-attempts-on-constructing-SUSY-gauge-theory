@@ -1,0 +1,27 @@
+{
+  "status": "source staging only; no native coimport replay",
+  "source_blob_pins": {
+    "rawOld": "b1f4f2c654aeaef0ca187a122946cfe2ef17510d",
+    "rawNative": "89067bf98454a7b09f5f9944d943c0117d73f750",
+    "geomOld": "98add1c227a82850df270180420dd0055d23d4a9",
+    "geomNative": "614fa745499d0828c40c4155e62c0798280f0dfa",
+    "likeNative": "1815a18957658c4ab2fd8812fab70474ff107b8b",
+    "keyNative": "11ac2503d28fb22ac8ee2bf4ce9f0bf9385f2823",
+    "siteOld": "25b4f58dbafe784045377d96924b1926effda46b",
+    "siteNative": "f4cb6953516486b892bcdcf89dfcecc23116b6f4"
+  },
+  "normalized_identity_checks": {
+    "rawPredictorSharedBody": "24 declarations; equal character-for-character after removing whitespace; 5435 chars",
+    "sharedRawGeometryFields": "19 field assignments; equal character-for-character after removing whitespace; 591 chars",
+    "sharedSiteGeometryBody": "equal character-for-character after removing whitespace"
+  },
+  "primary_overlay": [
+    "ActualOldReverseRawTaggedPredictor432.lean",
+    "ActualOldNativeRawSharedSiteGeometry432.lean",
+    "ActualOldReverseRawPredictorSharedLiftGeometry432.lean",
+    "ActualOldNativeRawReverseLikelihood432.lean",
+    "ActualOldNativeRawReverseLikelihoodKeys432.lean"
+  ],
+  "new_adapter": "ActualRawSharedLiftLikelihoodBorelJan02.lean",
+  "alternative": "alternatives/native_only/ActualOldReverseRawTaggedPredictor432.lean (use instead of primary only, if legacy likelihood owner dependency still unavailable)"
+}

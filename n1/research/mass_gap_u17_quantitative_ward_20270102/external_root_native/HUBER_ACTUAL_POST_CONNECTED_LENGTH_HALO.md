@@ -1,0 +1,23 @@
+# Actual post-role connected length and touching-row halo
+
+The original corrected D/SL labels must be retained, including both endpoint-invalid zero labels and their structural decisions. For a contributing label, let D be the sum of its lifted segment lengths in **fine units**, counting a coarse segment with the actual L factor. Each direct physical path must have its literal source and destination matched to the adjacent path/row endpoints. A nonzero product then gives a connected lifted chain (for a trace, closed modulo the actual period) through all its numeric vertices. A fine endpoint associated to its coarse parent differs from the actual centered lift of that parent by at most L in each coordinate. The root is the original physical author anchor, not an extremal point selected from a field-dependent label.
+
+For every visited vertex the difference of each physical fine lift coordinate from the author lift has magnitude at most D+2L, allowing the endpoint conversion at both ends. Its parent therefore has a centered signed path from the root of length at most 4D/L+8. Reducing modulo the period does not increase that shortest coordinate length. In particular if H is the maximum of the lengths of the *declared* fresh centered axial routes to all numeric coarse vertices and all true exterior endpoints, then
+
+    Dplus = D + L H <= 5 D + 8 L.
+
+This uses the maximum, not a sum of root paths. A sum over all numeric vertices would in general be quadratic in D and cannot be charged to a fixed exponential path-length reserve. The fresh enlarged length is admissible only before selection/fit. A long label with Dplus > c r therefore satisfies D > (c r-8L)/5, so the existing exponential length margin suffices after reducing its constant. Field-independent structurally invalid endpoint labels must not be dropped from the original decision list; their numerical weight is identically zero only if the literal recursive raw and flat path workers both establish the same endpoint-selection zero. The present argument does not certify that property on the untracked complete native label grammar.
+
+## True field-data radius
+
+At fixed admitted stage the numerical hull for this source is the union of direct arguments, their actual declared axial paths to the author, and every full column own-window touching row packet requested by the actual fine-argument profile. The raw, held, columns, site tags, and bond tags of this packet are preserved before graph construction. The column sources contain no new Gaussian draw: the tracked B7ActualOldAffineCurrentWindowPhysicalRead432 defines actualOldAffineColumnFullCurrent432 using an explicitly empty z set, with theorem actualOldAffineColumnFullCurrent_noZ432. For a padded dependency packet not present in the tracked source, use the explicit same five-field read projection with z:=empty; the physical profile coordinates are read from their own genuine active-link argument, not from inverse/window queries.
+
+By the original full touching-row calculation (HUBER_ACTUAL_CURRENT_SHORT_ROOT_AND_PREDICTOR_MARGIN.md), the actual numerical row/column scope has coarse radius
+
+    Haff <= r/20 + 4 r/100000 + b_f + b_c + C_fixed.
+
+Here b_f,b_c are the original actual logarithmic window bounds in coarse units and C_fixed includes the fixed signed predictor and crossing geometry of this stage. Include the actual pregraph instruction dependency margin H_tag, not merely its selected positive tag. On the chosen delayed stage on which b_f+b_c+C_fixed+H_tag <= r/10, this gives total radius < r/5. With the declared short post threshold Dplus <= c r, c <= 1/100, the numerical hull and all its true touching rows fit in the original radius-r author rectangle. This does not undertake a new stronger cutoff for an already fitted source.
+
+The actual complete 600r remote/620r owner query still includes original nested freeze/negative tests and full raw guard. Those *queries* are retained, but are not recursively treated as numerical field reads required to satisfy a new enlarged remote predicate. Equality of the local fAN germ and the original actual endpoint requires genuine complete no-frozen/pass and analytic min-Q plateau on all these numerical reads, not merely the single post-role anchor. The original held/rough hypotheses and one common selected reference remain in force.
+
+Source-only status: the exact finite integer diagnostic checks the geometric inequality. Native actual label endpoint validity, original geometric path weight equivalence to D, the exact full padded roster and actual delayed margin remain required receipts for the integrated physical bound.
