@@ -165,4 +165,45 @@ lemma fullCar_split(i:Roc (mid P B))(j:Aura (mid N B))(w:Pane (mid N B)):
   change _=G (∑ b:Bool,carSame (H:=H) V M D_ Q_ C' Xp₀ Jp Fsame b i j w)
   rw [map_sum]
   exact sum_congr rfl fun b _=>(sameCar_read V M D_ Q_ C' Xp₀ Jp u0 Fsame hsame b i j w).symm
+
+lemma marchSame(b:Bool)(Vv:Orbit (mid N B)):
+    (∑ t∈Vb b,Vow.march X.p (ref_A t) (oV (Fsame b t)) Vv)=
+      ∑ i:Roc (mid P B),∑ j:Aura (mid N B),Vow.march X.p j
+        (oV (carSame (H:=H) V M D_ Q_ C' Xp₀ Jp Fsame b i j)) Vv:=by
+  let orbM(t:Youth N P B):Roc (mid P B)×Aura (mid N B):=(t.1,t.2.1)
+  rw [←sum_fiberwise_of_maps_to (s:=Vb b) (t:=univ) (g:=orbM) (fun i _=>mem_univ _),
+    Fintype.sum_prod_type]
+  refine sum_congr rfl fun i _=>sum_congr rfl fun j _=>?_
+  let L:=(Vb b).filter fun t=>orbM t=(i,j)
+  have hL:L=(Vb b).filter fun t=>t.1=i∧t.2.1=j:=by ext t; simp only [L,mem_filter,orbM,Prod.mk.injEq]
+  unfold carSame
+  rw [←hL,show oV (∑ t∈L,Fsame b t)=(∑ t∈L,oV (Fsame b t)) from
+      funext fun w=>by unfold oV; rw [Finset.sum_apply]; simp [oV,Finset.sum_apply],
+    Larch.len_T]
+  exact sum_congr rfl fun t h=>congrArg
+    (fun u=>Vow.march X.p u (oV (Fsame b t)) Vv)
+    (Prod.mk.inj ((mem_filter.mp h).2) |>.2)
+
+lemma wholeSed_split(Vv:Orbit (mid N B)):
+  wholeSed (H:=H) V M D_ Q_ C' Xp₀ Jp u0 Tp BB1 BB2 Vh Vv=
+    sed_B (H:=H) V M D_ Q_ C' Xp₀ Jp Fmix Vv+
+      ∑ b:Bool,sedSame (H:=H) V M D_ Q_ C' Xp₀ Jp b (Fsame b) Vv:=by
+  unfold wholeSed sed_B sedSame
+  rw [march_p (H:=H) V M D_ Q_ C' Xp₀ Jp Fmix Vv hmix]
+  simp_rw [marchSame V M D_ Q_ C' Xp₀ Jp Fsame]
+  simp_rw [Finset.sum_comm (s:Finset Bool)]
+  rw [←Finset.sum_add_distrib]
+  refine sum_congr rfl fun i _=>?_
+  rw [←Finset.sum_add_distrib]
+  refine sum_congr rfl fun j _=>?_
+  have he:fullCar (H:=H) V M D_ Q_ C' Xp₀ Jp u0 Tp BB1 BB2 Vh i j=
+      car_A (H:=H) V M D_ Q_ C' Xp₀ Jp Fmix i j+
+      ∑ b:Bool,carSame (H:=H) V M D_ Q_ C' Xp₀ Jp Fsame b i j:=by
+    funext w
+    exact fullCar_split V M D_ Q_ C' Xp₀ Jp u0 Tp BB1 BB2 Vh Fmix Fsame hmix hsame i j w
+  rw [he]
+  unfold Vow.march
+  by_cases hp:pingS X.p.threshold j.val Vv.1
+  · simp [hp,oV,Finset.sum_apply]
+  · simp [hp]
 end YM.CF.Py.SameTag

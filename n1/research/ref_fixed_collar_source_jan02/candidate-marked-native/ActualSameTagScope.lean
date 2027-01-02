@@ -214,6 +214,8 @@ lemma directSameReceipt (Kw:ℝ)
     (B:BlairSame (H:=H) V M D_ Q_ h C' Xp₀ Jp tag u0 Kw):
     ∃ (E:RegBudget (mid N B))(ψ:Cusp (mid N B))
       (c:Aura (mid N B)→ℝ)(Fv:Youth N P B→InkD (mid N B)),
+      (∀ t:Youth N P B,∀ w:Pane (mid N B),(Fv t w).val=
+        carsSame u0 tag t.2.2.1 t.2.2.2 w (glaspSame (H:=H) V M D_ Q_ C' Xp₀ Jp tag t)) ∧
       EvenIncX (fun _=>False) E X.p h (rise_K i p X.p.supportExponent*|ηz|) ∧
       AnukEven ψ c X.p h ∧
       (∀ o:Seat (mid N B),tallB c X.p.B (X.p.supportExponent+1+1) o≤Kw) ∧
@@ -222,7 +224,7 @@ lemma directSameReceipt (Kw:ℝ)
           sedSame (H:=H) V M D_ Q_ C' Xp₀ Jp tag Fv Vv:=by
   obtain ⟨Fv,ψ,c,hv,hψ,hc,hs⟩:=B.pay
   let E:=EdvSame (H:=H) V M D_ Q_ C' Xp₀ Jp tag Fv
-  refine ⟨E,ψ,c,Fv,?_ ,hψ,hc,fun Vv h=>?_⟩
+  refine ⟨E,ψ,c,Fv,hv,?_ ,hψ,hc,fun Vv h=>?_⟩
   · exact postSame V F Z b M τ D_ Q_ pX Qx Qv hk h C' Xp₀ Jp hp tag u0 hu0
       Xq Pp Fv hv GG ηz pP
   · change exponentL X.p (EdvSame (H:=H) V M D_ Q_ C' Xp₀ Jp tag Fv) Vv.1+fuelV X.p ψ Vv=_
