@@ -1,0 +1,6 @@
+30 literal spin matrix finite heat/inverse/opposite-charge checks PASS
+depth 12 time 10.0 finite/sign opposite block ratio 0.9981938009
+depth 30 time 14.0 finite/sign opposite block ratio 3.27186799264e-8
+depth 60 time 19.0 finite/sign opposite block ratio 3.74464060556e-28
+depth 120 time 24.0 finite/sign opposite block ratio 1.01099548023e-76
+depth 240 time 31.0 finite/sign opposite block ratio 4.5278660935e-179
