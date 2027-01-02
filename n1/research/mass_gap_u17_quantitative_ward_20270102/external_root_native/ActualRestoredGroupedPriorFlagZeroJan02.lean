@@ -64,7 +64,7 @@ theorem actualFullRestoredPackingZeroLeafJan02 {H:ℕ}
       (List.mem_append.mpr (Or.inl hmem))
   unfold actualFullRestoredPackingBank
   dsimp only
-  simp [←show ((actualSelectedFlaggedRoster (actualFullActivityShape Γ) F).toList.map
+  simp [show ((actualSelectedFlaggedRoster (actualFullActivityShape Γ) F).toList.map
     (fun l=>(Γ l).bank))=flagged from rfl,hAbs]
 
 /-- If one assigned site is missing, some original constituent
@@ -109,7 +109,9 @@ theorem actualOldGroupedKZeroJan02(k:K)(I:Finset Mark)(B:Basis)
   unfold actualOldEmittedRoleCoefficient432
   have hz:∀q∈actualOldEmittedRoleKeys432 P (.inr k),P.raw q I B=0:=by
     intro q hq
-    exact h q (List.mem_of_mem_filter hq) (of_decide_eq_true (List.mem_filter.mp hq).2)
+    have hh: q∈P.keys ∧ P.emission q=.inr k:=by
+      simpa [actualOldEmittedRoleKeys432] using hq
+    exact h q hh.1 hh.2
   generalize actualOldEmittedRoleKeys432 P (.inr k)=keys at *
   induction keys with
   | nil=>simp
