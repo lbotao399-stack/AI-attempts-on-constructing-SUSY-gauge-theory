@@ -36,9 +36,9 @@ parameter pattern. Neither arbitrary Prop defaults nor a law fitted to
 the particular elected solution are acceptable.
 
 CommonReference.lean defines startLaw **from A.start** and a ReferenceStart
-certificate requiring pointwise density equality for every real β.
+certificate requiring density equality on FleetS for every real β, and the native threshold-null condition.
 The proof of sameTop now uses the same physical mesh, real β equality,
-and two exact reference identities, with no hard capP/represents
+and two exact AE reference identities, with no hard capP/represents
 assumption. Hop.same.patch transports this Same witnesses to the existing
 same_descent and solved_descent. ReferenceDelivery.lean is the candidate
 native Parcel.send_reference: it retains all wear, charge, payment,
@@ -62,9 +62,8 @@ Charged.toCost.lot for its constructed GramM. The cape Roof is safe on
 every Orbit configuration; its paid guard shrinks by J.hr.le. Its
 measurable repaired read and compact guarded field give the full
 Envelope on every raw Orbit field, not just on cutoff support or
-almost everywhere. Rewrite via the exact ReferenceStart identity.
-CommonReference.referenceEnvelope is a native candidate for this
-proof. No extra envelope hypothesis or mass gap is introduced.
+almost everywhere. The exact AE ReferenceStart identity transfers integrability, not an unconditional pointwise envelope.
+CommonReference.nativeStartEnvelope and referenceIntegrable are native candidates for these two proofs. No extra envelope hypothesis or mass gap is introduced.
 
 NativeSoftFrame.lean drafts the actual zero-step covariance with the
 literal normalized scalar above. Wilson.energy_gauge and face_gauge /
@@ -82,7 +81,7 @@ No native compilation is claimed yet.
 There are further consumers: Paxos.Port.Brioche.hot currently exports
 hard pointwise capP; Buffered.Shooting.cap_density and Ups.Block
 also use that hard reference. A soft consumer must use the independent
-pointwise ReferenceStart identity plus the derived Envelope. In
+FleetS ReferenceStart identity plus the derived native Envelope. In
 particular Buffered.Shooting.topForm describes a donor based on hard
 Vale.launch; simply changing Brioche.boot does NOT construct the
 soft donor or yield the marked transfer. The latter requires separate
@@ -98,7 +97,7 @@ No scored theorem, no alteration of any rubric or receipt.
 ## Exact pivot reselection refinement
 
 ReferenceReach.lean ports the same induction in Ladder.Exponent using a
-ReferenceFactory that returns actual Bon and pointwise ReferenceStart
+ReferenceFactory that returns actual Bon and FleetS ReferenceStart
 for every requested structural Spine under the Month. It keeps the
 base in_window, propagation barrier and same numerical hop, but
 substitutes pay_next_same/commonTopReference for the hard retag.
@@ -135,7 +134,7 @@ the NEW branch. Old existence is legitimate since |δ|≤R_x/8<R_x.
 At level zero the old anchor is x+δ, exactly the target zero-offset
 anchor. On the common top mesh the copied bet has the same real
 coupling on both sides, and both independent exact reference
-certificates identify the FULL pointwise Wilson-weighted Fock density,
+certificates identify the FULL Wilson-weighted Fock density on their FleetS intersection,
 not just a scalar normalization. Their equality supplies Same,
 so service_same / same_descent / solved_descent yield the actual
 new fixed-point identity with its fresh native correction arrays.
@@ -143,3 +142,77 @@ The existing compensate_cost then pays exactly the depth-independent
 bottom bound on the switched branch, not a comparison against a
 hard history. At k=0 we solve the new branch separately, as there
 is no positive-depth switching premise.
+
+## Exact sweep and signed-key regular receiver
+
+The revised NativeSoftStart no longer accepts a caller-supplied Sweep
+covariance premise for forceEntry_budget. Face.send_price uses both
+inversion and conjugation invariance; H03.touched_send maps the FULL
+fine-link touched support. The bijective face reindex moves the unique
+whole-packet multiplier and never distributes it to anchors. Under
+polarT(true), Reef.echo_t and the exact chord symmetry Reef.cool retain
+the multiplier. The native Retag.Entry shape_turn argument retains
+Used, exact flags, tagEnergy and cardinality of the widened patch;
+replacing minted with the fixed collar payload therefore supplies the
+actual Dark face transport at the same quote (no additional factor).
+CollarSweep.lean verifies the generic complete-support reindex in Lean.
+
+For the regular residual, complex conjugation on SU(2) is a fixed inner
+automorphism, by the half-turn J=[[0,1],[-1,0]], det J=1. Native
+Toron.corner gives the exact general fundamental row form
+[[a,b],[-conj b,conj a]], then J U J^{-1}=conj U. SU2Echo.lean has the
+Lean-checked 2x2 matrix identity. Native echo_inner uses the existing
+SU.unitaryRow for J and group.mat injectivity. Thus accrual_echo is
+exact Reef.echo_t + surplus_conjugate, including the complete fourth
+Taylor diagonal in the sixth-order residual. Neither approximate
+small-field symmetry nor an unverified derivative of a cutoff is used.
+
+NativeRegularStart is the candidate grouping of the existing signed
+WilsonStartup.Start terms by their exact Scree.Hub: each signed Key has
+its native anchor and complete fine skin support. Use -Start.weight
+rather than +Start.weight because the native GramM.board inserts
++exponentL whereas WilsonStartup.Gas evaluates -additive. The
+candidate reuses Start.accrual_regular, accrual_fit and accrual_null,
+Taxi.OriK, the generalized exact scalar_press, and zero Hessian at
+identity via iteratedFDeriv_fun_sum_apply. The key permutation and
+its native sweep orientation supply the regular face covariance.
+All native code remains candidate until the shared native import
+closure completes.
+
+## Boundary correction: strict mask versus strict flags
+
+The native registry has an explicit FleetS premise, and the regular
+Scree.numbE uses pingS requiring chord < t whereas flags require chord
+> t. On chord=t the residual term can be omitted despite cutoff=1.
+Therefore the actual native density is identified with the full physical
+fixed-collar density pointwise on FleetS, and almost everywhere from
+Rue.IsleB/ae_fleet. The earlier all-field identity wording is superseded.
+This does not weaken the native Same comparison, which is AE by
+definition, and retains the full raw Fock state in that identity. The
+actual native density has a full-field Girt.sailW Envelope regardless of
+this boundary; referenceIntegrable transports only integrability. The
+physical reference defined on all raw field configurations has a separate
+compact-support guard proof for its own envelope and gauge frame.
+Gauge action preserves FleetS exactly by face_gauge/chord_conj, so the
+actual native zero-step frame follows AE from its exact physical frame,
+not from an assumed pointwise equality at the excluded boundary.
+
+The physical reference Envelope is drafted directly in NativeSoftFrame,
+not inferred from native AE equality: c0 product nonzero implies that
+the repair flags J.k are empty; the actual measurable Loom is then
+the raw link field and its guard follows from the native paid Roof.
+Thus w(U) changeM(raw U,babyM) equals w(U) relV(vanilla,Loom U) on
+every Orbit field, including zeros of w (both sides exactly zero).
+The all-field scalar is continuous on compact raw gauge configurations;
+the full ket envelope uses Girt.refill and house_k on the compact
+guarded repaired field. Girt.kitE then supplies the all-field product
+Envelope. This proof is independent of strict running thresholds.
+
+The grouped-anchor fee equality and SU(2) matrix inversion/echo identity
+were both independently replayed in Lean trust=0, warningAsError=true
+(standard axioms only); see RegularGrouping.lean and SU2Echo.lean/logs.
+NativeRegularStart now drafts the exact regular PressB, IncX, Ionic
+and mintv checks and the fixedStart_film using complex plus/minus.
+The draft fixedComponent_paid combines these with the hard scalar
+force proof at its existing TagRoom charge. Native compilation and
+the exact FleetS startup density identity are still open.

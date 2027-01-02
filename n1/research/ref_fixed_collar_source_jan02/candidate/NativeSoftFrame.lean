@@ -83,4 +83,57 @@ lemma physicalRef_frame (hr : 0 < r) (hk : r < J.k)
     (by have hv := V.L.lobby; have hw := R.order_cut; omega) hguard]
   exact (map_smul (acts _) ..).symm
 
+
+/-- The raw scalar is continuous; no running-threshold indicator appears. -/
+lemma fixedWeight_cont {n : Side} (ψ : ℝ → ℝ) (hψ : Continuous ψ) (r β : ℝ) :
+    Continuous (fixedWeight (n:=n) ψ r β) := by
+  unfold fixedWeight Wilson.bare fixedCutoff
+  refine Complex.continuous_ofReal.comp
+    ((Real.continuous_exp.comp (continuous_const.mul Wilson.energy_cont)).mul ?_)
+  apply continuous_finsetProd
+  intro p _
+  apply hψ.comp
+  have hh : Continuous fun U : Pane n => SU.group.chord (faceValue U p) := by
+    unfold faceValue
+    fun_prop
+  fun_prop
+
+/-- The full physical reference has its own compact finite-volume
+Envelope on every Orbit field, independent of its AE comparison with the
+native strict-mask density. Re-express the ket through the safe measurable
+Loom only on nonzero-weight support; zero-weight fields trivially agree. -/
+lemma physicalRef_envelope (hr : 0 < r) (hk : r < J.k)
+    (hψ : ∀ t ≥ 1, ψ t = 0) (hψc : Continuous ψ) :
+    RG.Envelope (physicalRef (U:=U) (m:=m) l ψ r β) := by
+  let C := mesh m R.L l
+  let I := vanilla (cell m B R.L l)
+  let roof := (H l).paid
+  let T : Roof _ J.k d J.n (S l) := {roof with paid:=fun i=>(roof.paid i).shrink J.hr.le}
+  letI : CompactSpace (CapX C B d) := isCompact_iff_compactSpace.mp
+    (show IsCompact {x : Pane (cell m B R.L l) | Guard x d} from
+      (CF.Phase.cover_closed ..).isCompact)
+  let Q : Orbit (cell m B R.L l) → CapX C B d := fun y=>⟨S l y,T.paid y⟩
+  have hQ : Measurable Q := T.bill.subtype_mk
+  have hj : 1 ≤ K.j := by have he:=V.L.lobby; have hv:=R.order_cut; omega
+  have hket : RG.Envelope (fun y : Orbit (cell m B R.L l) => relV U I (S l y)) :=
+    Girt.refill (fun x : CapX C B d=>relV U I x.val)
+      (Girt.house_k W.pearl V.note W.health hj I (J.gran.trans (H l).size)) Q hQ
+  have hw : RG.Envelope (fun y : Orbit (cell m B R.L l)=>fixedWeight ψ r β y.1) :=
+    Girt.refill (fixedWeight ψ r β) (fixedWeight_cont ψ hψc r β) Prod.fst measurable_fst
+  have henv := Girt.kitE _ _ (fun (z:ℂ) (v:Phys (cell m B R.L l))=>z • v)
+    (by exact continuous_fst.smul continuous_snd) hw hket
+  have he : physicalRef (U:=U) (m:=m) l ψ r β =
+      (fun y=>fixedWeight ψ r β y.1 • relV U I (S l y)) := by
+    funext y
+    unfold physicalRef
+    by_cases h : fixedWeight ψ r β y.1 = 0
+    · rw [h,zero_smul,zero_smul]
+    · have hf := fixedWeight_unflagged ψ hr hk hψ β y.1 h
+      have hread : S l y = y.1 := funext fun i=>T.lamp y.1 y.2 i (by simp [hf])
+      rw [show relV U I (S l y) = changeM U (S l y) babyM from
+        Vale.curtain U J.n (S l) T (J.gran.trans (H l).size) _]
+      rw [hread]
+  rw [he]
+  exact henv
+
 end YM.CF.Py.FixedCollar

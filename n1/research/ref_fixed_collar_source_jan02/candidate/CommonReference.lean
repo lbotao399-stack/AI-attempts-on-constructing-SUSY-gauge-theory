@@ -72,30 +72,31 @@ lemma gram_topLaw (A : Branch W m k x N0) {b : Bet k} (h : A.RealQ b) :
   unfold startLaw
   rw [h.coeRe k le_rfl]
 
-/-- A chosen top law must prove the concrete reference equality as a family
-in beta before it is used in the selection. This is not a free Prop in place
-of boot, nor a law fitted to one selected solution. -/
+/-- A chosen top law must prove the concrete full-density reference equality
+at every real beta on the native FleetS stratum. The strict regular mask
+and strict flag convention differ on threshold equality, so no identity
+there is asserted. The native threshold-null condition turns this into an
+AE equality, not a law fitted to the selected solution. -/
 structure ReferenceStart (A : Branch W m k x N0) (ref : Reference B) : Prop where
-  exactTop : ∀ β : ℝ, denZ (startLaw A β) U (A.loom k) =
-    ref (Vale.mesh m R.L k) β
+  isle : Rue.IsleB SU.group (A.T.a k).threshold
+  exactTop : ∀ (β : ℝ) (y : Orbit (cell m B R.L k)),
+    Rue.FleetS (A.T.a k).threshold y.1 →
+      denZ (startLaw A β) U (A.loom k) y = ref (Vale.mesh m R.L k) β y
 
 lemma represents_of_referenceStart (A : Branch W m k x N0) (ref : Reference B)
     (h : ReferenceStart A ref) : RepresentsReference P A ref := by
   intro b hb
   rw [gram_topLaw P A hb]
-  exact Filter.Eventually.of_forall (congrFun (h.exactTop _))
+  exact (ae_fleet h.isle).mono (fun y hy=>h.exactTop _ y hy)
 
-/-- Every admitted real beta has an envelope on **all** raw Orbit fields.
-This is the generic native Ward/envelope theorem applied to the actual
-start array via its Cost, not an envelope of the hard launch or an AE-only
-bound. ReferenceStart supplies only the physical pointwise equality. -/
-lemma referenceEnvelope {N : Side} {J : Robes N V W} {q : Chi}
+/-- Every admitted real beta has an envelope of the actual native density
+on ALL raw Orbit fields. This uses native Ward/Cost and Roof, independently
+of the FleetS comparison to the physical Wilson reference. -/
+lemma nativeStartEnvelope {N : Side} {J : Robes N V W} {q : Chi}
     {h delay : ℝ} {D : ℝ → ℝ} {A : Branch W m k x N0}
-    (a : Bon J q h D delay A) (ref : Reference B)
-    (H : ReferenceStart A ref) (β : ℝ)
+    (a : Bon J q h D delay A) (β : ℝ)
     (hb : enters (hat R.L x k) (β : ℂ)) :
-    RG.Envelope (ref (Vale.mesh m R.L k) β) := by
-  rw [← H.exactTop β]
+    RG.Envelope (denZ (startLaw A β) U (A.loom k)) := by
   unfold startLaw
   let roof := (a.can.cape k).paid
   exact denInt W
@@ -103,6 +104,21 @@ lemma referenceEnvelope {N : Side} {J : Robes N V W} {q : Chi}
       {roof with paid := fun j => (roof.paid j).shrink J.hr.le})
     0 (J.gran.trans (a.can.cape k).size) β 0
     ((a.cap (β : ℂ) hb).1.1.toCost.lot β 0)
+
+/-- Integrability transports to the physical reference by the exact AE
+identity. A full pointwise Envelope for the physical reference itself
+can alternatively be derived on the compact guarded cutoff support;
+we do not infer that stronger claim from AE equality. -/
+lemma referenceIntegrable {N : Side} {J : Robes N V W} {q : Chi}
+    {h delay : ℝ} {D : ℝ → ℝ} {A : Branch W m k x N0}
+    (a : Bon J q h D delay A) (ref : Reference B)
+    (H : ReferenceStart A ref) (β : ℝ)
+    (hb : enters (hat R.L x k) (β : ℂ)) :
+    Integrable (ref (Vale.mesh m R.L k) β) (city (cell m B R.L k)) := by
+  obtain ⟨hm,C,hC⟩ := nativeStartEnvelope a β hb
+  have hv : Integrable (denZ (startLaw A β) U (A.loom k)) (city (cell m B R.L k)) :=
+    Integrable.of_bound hm.aestronglyMeasurable C (Eventually.of_forall hC)
+  exact hv.congr ((ae_fleet H.isle).mono (fun y hy=>H.exactTop β y hy))
 
 end Branch
 end YM.CF.Py.Rate
