@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeObservedFieldValueBudget432",
+  "sourceSHA256": "339f368ee2689d7eeae314e32f217a1287889d8b2c7e383f93e184c6c0ad8a3a",
+  "logSHA256": "1c840507e50f13c472ede4373e547b281e545a344a737ce90f3d48934b602d27",
+  "objectSHA256": "1e63a367d0e66a5c86aa0537e17e85bbf8311b9db406cab23e0b6403954e9d05",
+  "directImportObjects": {
+    "ActualNativeResidualFullMaskedCommonBudget432": "fa08b607a8382a7cd1f86c6bf4de3e28f0a55bb0ccfeac5dfecfbafc7846eed9",
+    "ActualNativePathFieldEvaluation432": "bb04d1b61e35e3921a0fd95dbe10b2c5d8ddb80febd3dc1355fb917f9327393e"
+  },
+  "exit": 0,
+  "wallSeconds": 4.667724611994345
+}

@@ -1,0 +1,14 @@
+{
+  "module": "ActualNativeLocalPhysicalResidualMaskedField432",
+  "sourceSHA256": "b4643f61942ea7534e2def295209e1f54253853748ce8cdefde5fde2e145abfe",
+  "logSHA256": "bf769cf706713bbb29aeedacd489313e6dfda23d1d42a4c6bc0d96bbf78b5b6d",
+  "objectSHA256": "80fcdf0a2ff196bdd4696131ea64b886d067f38315dfd4f8ea152bef2585a538",
+  "directImportObjects": {
+    "ActualNativeLocalRawProductBeforePeriodSupplier432": "ae643b0f19fd204629bf6d9189557740099d43fcec13d7a0180ff8d7504820fc",
+    "ActualNativeResidualRawMaskFromPhysicalField432": "7c2290dadda6abbc20189d1b6081590056248e03a6cf0db589586b16115604e2",
+    "ActualOldNativePhysicalGroupedResidualField432": "27400a770e65957710fb1bf687b1ffdf68a885f67c8eaf1a7f786f5d420a60e8",
+    "ActualOldNativeDirectFrameJetCap432": "e33af275c8cca12b58b36039834ca8f3255530502fae8dec9219542072ff04e1"
+  },
+  "exit": 0,
+  "wallSeconds": 93.57587087999855
+}

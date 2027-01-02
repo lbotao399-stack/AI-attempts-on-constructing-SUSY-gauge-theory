@@ -1,0 +1,13 @@
+{
+  "module": "ActualNativeWaveStrongEntryBudget432",
+  "sourceSHA256": "c709bbc9f28acfc911a13180eb8d72e31c1b1204ac02602eaaff17e1da1c3000",
+  "logSHA256": "5fafdde6e450b606663042633d38d7aac7adc1ad219a5bb85e141e642cbe704b",
+  "objectSHA256": "9c56d7676e27de6b0b58192ebaf3dad63c15880fd80c09b4c82c4e6260f51fcc",
+  "directImportObjects": {
+    "ActualNativeFirstPhysicalProductWavePrice432": "c5b04cbb54fbcf2da3029ded73743411a4e7895ea14ab4bcf94644a1dabbcdfb",
+    "ActualNativeShapeWeightedPriceCompare432": "7cabf26155d44f81edf9e18fdaf42d579029a481164bac14e527de59053769b4",
+    "ActualNativePhysicalRateComposition432": "d9f4da6ba334c934512e3b357926ade182989444db89c46beb247e45c897b2ed"
+  },
+  "exit": 0,
+  "wallSeconds": 4.409629412999493
+}

@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativeFirstPhysicalResidualWaveDifference432",
+  "sourceSHA256": "f6bc0f13fec4e0f07b8fcef130f7719ea444262e562b235c5595cbd562cff30f",
+  "logSHA256": "0aa42bab29afad422afcb1ab0488630ae4c4ce4c4a1a13373fb6660d2442b7d6",
+  "objectSHA256": "a2bfc44cb1ce3901cf34c9c0c25c3ee3d27162687358340f96735ea32009f36d",
+  "directImportObjects": {
+    "ActualFirstNativePrimitiveReadFixedShapeBridge432": "86eec2fe8fa0c6ca0a305ef2e9f7c4970a21d256a451b8fd073f0ff511b0f521"
+  },
+  "exit": 0,
+  "wallSeconds": 8.789900879994093
+}

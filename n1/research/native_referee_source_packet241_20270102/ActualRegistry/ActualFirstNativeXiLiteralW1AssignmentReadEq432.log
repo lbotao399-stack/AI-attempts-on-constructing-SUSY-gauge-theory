@@ -1,0 +1,6 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-geometry-v4/src/ActualFirstNativeXiLiteralW1AssignmentReadEq432.lean:23:0: warning: Definition `actualFirstNativeXiLiteralW1AssignmentReadEq432` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'Step17Source.Occupied.Marked.actualFirstNativeXiLiteralW1AssignmentReadEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

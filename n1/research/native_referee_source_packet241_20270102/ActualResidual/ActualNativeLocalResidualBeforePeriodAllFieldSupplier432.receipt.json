@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeLocalResidualBeforePeriodAllFieldSupplier432",
+  "sourceSHA256": "b54c120bca0ee78149516da652f03768fd77f1a238253aadd0fb3873987386e0",
+  "logSHA256": "a8d109b1edce4738829ce5dbfe219b359ee180820542a674d47830bfa44a3393",
+  "objectSHA256": "cb6188c1ce24581ac61ffbfc765e1085b87481203b4e6cc722ee0a27968370dc",
+  "directImportObjects": {
+    "ActualNativeLocalFlatReferenceValueBudget432": "0fcf5973230ab0a34ffa3847ec22fa86eaf410f6baae36680644846b1d552378",
+    "ActualNativeLocalPhysicalResidualFullPrice432": "6f4db1575f0f930ce2c72e7bab6a7be9b735f5e21f9b1d3aa99f78cf30e915a0"
+  },
+  "exit": 0,
+  "wallSeconds": 10.417328240000643
+}

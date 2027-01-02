@@ -1,0 +1,9 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-final-coherent/src/ActualNativeLocalResidualBeforePeriodSupplier432.lean:59:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-final-coherent/src/ActualNativeLocalResidualBeforePeriodSupplier432.lean:59:65: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualNativeLocalResidualBeforePeriodSupplier432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

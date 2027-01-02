@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeCompressionProductWaveDegree432",
+  "sourceSHA256": "e09855cddfe60466eef488c7f65ce56f7e6098410bf73c47fb1ff8a0b5e21774",
+  "logSHA256": "bf3d42a38a8ae1f78ccff0e5fee9da403593379c69209094a8668c388746e997",
+  "objectSHA256": "50958b25bb809a80a84dcc1fc9058dd0cc866e284d51763e948d2b611ca204a0",
+  "directImportObjects": {
+    "ActualOldNativeFirstPathShapes432": "60462989621fdb1c432e019f79a6e241e7bcf11d655c15e4f4f685f89352fa05",
+    "Mathlib.Analysis.Complex.Exponential": "43155a7680c51e2e721cf6af791ed64315159df39369428bbaeee18be18a6058"
+  },
+  "exit": 0,
+  "wallSeconds": 8.668797410995467
+}

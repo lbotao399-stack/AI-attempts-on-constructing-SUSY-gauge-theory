@@ -1,0 +1,13 @@
+{
+  "module": "ActualFirstNativeXiLiteralW1ResolvedReadEq432",
+  "sourceSHA256": "99eb949f92fbfbff209c422756f9284e23d48aa57da41d499e8b17e573136135",
+  "logSHA256": "3700eb8c1ab5b935405f238954ee6ae3e95034802dd4f3364b3979c6bf01e6e7",
+  "objectSHA256": "06d9147a58b015f1e740c642d70a9ce82952355254cbfa686c8de0c9a6a8c245",
+  "exit": 0,
+  "wallSeconds": 4.702797495003324,
+  "directImports": {
+    "ActualFirstNativeResolvedHeldBankReadOfShapeForAllKeep432": "19e8bd9b3e32f2a61c62e594e4981fa9abf14833c7a42fe1f2880b9a944a6069",
+    "ActualFirstNativeXiLiteralW1ShapeComp432": "bb86bb4533b7110420971ef9501a509afa953355f3f761410f6a403182d924be",
+    "ActualFirstNativeXiLiteralW1BankRead432": "d8f4e8f0471105fb4081a33a3f887d5b2d6343bcb95f55544937f27f31c69cfd"
+  }
+}

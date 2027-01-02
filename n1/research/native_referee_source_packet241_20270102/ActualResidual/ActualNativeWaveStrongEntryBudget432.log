@@ -1,0 +1,3 @@
+'Step17Source.Occupied.Marked.actualNativeWaveStrongEntryBudget432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
