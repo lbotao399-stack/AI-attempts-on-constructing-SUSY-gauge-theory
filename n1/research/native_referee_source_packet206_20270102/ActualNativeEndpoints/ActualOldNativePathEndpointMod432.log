@@ -1,0 +1,33 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativePathEndpointMod432.lean:14:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.ActualOldNativePathEndpointMod432.one`:
+  [NeZero N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativePathEndpointMod432.lean:20:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.ActualOldNativePathEndpointMod432.mul`:
+  [NeZero N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativePathEndpointMod432.lean:29:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.ActualOldNativePathEndpointMod432.add`:
+  [NeZero N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativePathEndpointMod432.lean:36:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.ActualOldNativePathEndpointMod432.scale`:
+  [NeZero N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativePathEndpointMod432.lean:45:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.ActualOldNativePathEndpointMod432.adj`:
+  [NeZero N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativePathEndpointCanonical432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
