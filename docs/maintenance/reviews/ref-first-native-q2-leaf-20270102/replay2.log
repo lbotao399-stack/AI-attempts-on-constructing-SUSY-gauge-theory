@@ -1,0 +1,13 @@
+ActualFirstExactQ2Core432.lean:140:23: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [̵O̵f̵f̵s̵e̵t̵C̵h̵o̵i̵c̵e̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵p̵o̵w̵_̵m̵u̵l̵]̵[̲O̲f̲f̲s̲e̲t̲C̲h̲o̲i̲c̲e̲,̲ ̲p̲o̲w̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ActualFirstExactQ2Core432.pathOne_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualFirstExactQ2Core432.pathTwo_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualFirstExactQ2Core432.patchRoot_lift' depends on axioms: [propext, Quot.sound]
+'ActualFirstExactQ2Core432.patchLift_injective' depends on axioms: [propext, Quot.sound]
+'ActualFirstExactQ2Core432.boxWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualFirstExactQ2Core432.rootTwo_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
