@@ -1,0 +1,1 @@
+Exact integer-cover descriptor translation preserves actual stored signed predecessor, path endpoint, ordered concatenation and terminal four-face roster. Native trust0 EXIT0 propext+Quot.sound only, independent B1 ACCEPT 030c5e51/log52c116da/obj441319b6. No nearest-wrap replacement or source limit.

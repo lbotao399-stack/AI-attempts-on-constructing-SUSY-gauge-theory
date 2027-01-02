@@ -1,0 +1,12 @@
+'Step17Source.Occupied.Marked.actualOldOrdinaryAliasAFTransposePlus432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryAliasAFTransposeMinus432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryAliasAGTransposeMinus432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryAliasAGTransposePlus432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
