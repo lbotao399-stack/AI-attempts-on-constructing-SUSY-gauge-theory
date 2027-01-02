@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/target_many_fields_20261231/research/OriginalActualWickCoefficientRead851.lean",
+  "tracked_source_git_blob": "47de3abf3cf5b8eb8c009bd3cc7311cad0f6a787",
+  "scope": "Exact original selected record target coefficient and path scalar coefficient. Sequential actual native module replay, not full actual compiler.",
+  "source_sha256": "01c3fdb92c4405c30dc093e384e955e1b3ed88f2b0eec89c61940b75d6f8c0d3",
+  "log_sha256": "b04732ac91c3ca1d3c60768ca804db39fad273fe7905a6dfb29b3d4226b81376",
+  "axiom_reports": 2,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}
