@@ -1,6 +1,6 @@
 # Author score for compact gauge groups
 
-**29.5/100** · 24/103 obligations · 缺乏交叉检验
+**38.46/100** · 33/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. Independent review is absent on every row.
 See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
@@ -8,10 +8,10 @@ See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 | Part | Earned | Budget | Leaves accepted |
 |---|---:|---:|---:|
 | A | 12 | 12 | 9/9 |
-| B | 3.5 | 12 | 4/21 |
+| B | 4.46 | 12 | 7/21 |
 | C | 14 | 32 | 11/19 |
 | D | 0 | 16 | 0/20 |
-| E | 0 | 20 | 0/24 |
+| E | 8 | 20 | 6/24 |
 | F | 0 | 8 | 0/10 |
 
 | Gate | Weight | Self-assessment | Cross-check |
@@ -32,9 +32,9 @@ See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 | B05 | 1 | Accepted in [block.md](proofs/block.md) | 缺乏交叉检验 |
 | B06 | 1 | Accepted in [block.md](proofs/block.md) | 缺乏交叉检验 |
 | B07 | 1 | Open | 缺乏交叉检验 |
-| B08.1 | 0.6 | Open | 缺乏交叉检验 |
-| B08.2.1 | 0.3 | Open | 缺乏交叉检验 |
-| B08.2.2.1 | 0.06 | Open | 缺乏交叉检验 |
+| B08.1 | 0.6 | Accepted in [mass.md](proofs/mass.md) | 缺乏交叉检验 |
+| B08.2.1 | 0.3 | Accepted in [mass.md](proofs/mass.md) | 缺乏交叉检验 |
+| B08.2.2.1 | 0.06 | Accepted in [mass.md](proofs/mass.md) | 缺乏交叉检验 |
 | B08.2.2.2 | 0.24 | Open | 缺乏交叉检验 |
 | B08.3.1 | 0.03 | Open | 缺乏交叉检验 |
 | B08.3.2 | 0.03 | Open | 缺乏交叉检验 |
@@ -85,12 +85,12 @@ See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 | D10.2 | 1.2 | Open | 缺乏交叉检验 |
 | D11 | 2 | Open | 缺乏交叉检验 |
 | D12 | 1 | Open | 缺乏交叉检验 |
-| E01 | 3 | Open | 缺乏交叉检验 |
-| E02 | 1 | Open | 缺乏交叉检验 |
-| E03 | 1 | Open | 缺乏交叉检验 |
-| E04 | 1 | Open | 缺乏交叉检验 |
-| E05 | 1 | Open | 缺乏交叉检验 |
-| E06 | 1 | Open | 缺乏交叉检验 |
+| E01 | 3 | Accepted in [channels.md](proofs/channels.md), [index.md](proofs/index.md) | 缺乏交叉检验 |
+| E02 | 1 | Accepted in [ward.md](proofs/ward.md), [index.md](proofs/index.md) | 缺乏交叉检验 |
+| E03 | 1 | Accepted in [ward.md](proofs/ward.md) | 缺乏交叉检验 |
+| E04 | 1 | Accepted in [ward.md](proofs/ward.md) | 缺乏交叉检验 |
+| E05 | 1 | Accepted in [subtraction.md](proofs/subtraction.md) | 缺乏交叉检验 |
+| E06 | 1 | Accepted in [ward.md](proofs/ward.md) | 缺乏交叉检验 |
 | E07.1 | 0.2 | Open | 缺乏交叉检验 |
 | E07.2 | 1.8 | Open | 缺乏交叉检验 |
 | E08.1 | 0.4 | Open | 缺乏交叉检验 |

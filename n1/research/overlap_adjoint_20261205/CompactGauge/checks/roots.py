@@ -72,6 +72,9 @@ def test_type(t,r):
     dim,dual,gens = data(t,r)
     rs = list(roots(a))
     assert len(rs)+r == dim
+    highest=max(rs,key=lambda pair:sum(pair[0]))[1]
+    assert min(highest)>=0
+    assert sum(v!=0 for v in highest)==(2 if t=='A' and r>1 else 1)
     for i in range(r):
         for j in range(r):
             assert s[i]*a[i][j] == s[j]*a[j][i]
