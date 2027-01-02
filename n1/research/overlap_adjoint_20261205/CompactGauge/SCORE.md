@@ -1,6 +1,6 @@
 # Author score for compact gauge groups
 
-**46.06/100** · 41/103 obligations · 缺乏交叉检验
+**47.06/100** · 42/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. Independent review is absent on every row.
 See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
@@ -8,7 +8,7 @@ See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 | Part | Earned | Budget | Leaves accepted |
 |---|---:|---:|---:|
 | A | 12 | 12 | 9/9 |
-| B | 4.46 | 12 | 7/21 |
+| B | 5.46 | 12 | 8/21 |
 | C | 20 | 32 | 13/19 |
 | D | 1.6 | 16 | 6/20 |
 | E | 8 | 20 | 6/24 |
@@ -31,7 +31,7 @@ See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 | B04 | 0.5 | Accepted in [block.md](proofs/block.md) | 缺乏交叉检验 |
 | B05 | 1 | Accepted in [block.md](proofs/block.md) | 缺乏交叉检验 |
 | B06 | 1 | Accepted in [block.md](proofs/block.md) | 缺乏交叉检验 |
-| B07 | 1 | Open | 缺乏交叉检验 |
+| B07 | 1 | Accepted in [spatial.md](proofs/spatial.md) | 缺乏交叉检验 |
 | B08.1 | 0.6 | Accepted in [mass.md](proofs/mass.md) | 缺乏交叉检验 |
 | B08.2.1 | 0.3 | Accepted in [mass.md](proofs/mass.md) | 缺乏交叉检验 |
 | B08.2.2.1 | 0.06 | Accepted in [mass.md](proofs/mass.md) | 缺乏交叉检验 |
