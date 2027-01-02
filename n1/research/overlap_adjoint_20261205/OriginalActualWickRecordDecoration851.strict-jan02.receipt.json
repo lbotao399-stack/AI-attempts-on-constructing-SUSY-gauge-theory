@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/u04_actual_generated_finite_wick_base_owner432_20261230/OriginalActualWickRecordDecoration851.lean",
+  "tracked_source_git_blob": "152634061e0a441a3103b6f2fed7adfac97c2cb5",
+  "scope": "Exact tracked original record decoration including pair endpoint membership/uniqueness, actual send/accept iff and actual Wick generated valid decoration; original native module on sequential 4.32 replay, not entire actual compiler.",
+  "source_sha256": "f73527a4777d0a9350999615ea6a74c01148ba20c80445fb9dcc1fe05b2c222a",
+  "log_sha256": "fa186443d5a11d80fe77adbeadfe30cb8600a0f040198c9e073d7324281e9bc9",
+  "axiom_reports": 9,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}
