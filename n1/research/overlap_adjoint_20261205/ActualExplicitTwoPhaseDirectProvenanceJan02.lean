@@ -1,3 +1,4 @@
+import ActualIntrinsicMeasuredSeedQueriesJan02
 import OriginalActualCenteredCellLabelCount851
 import ActualCanonicalR0NarrowTrialJan02
 import ActualCanonicalR0RealProductJan02
@@ -12607,6 +12608,52 @@ theorem actualExplicitMasterCanonicalKeyAnchorJan02(p:GB)(k:Key):
   exact actualExplicitGlobalComponentAnchorMemJan02 DMn SLMn mult sites r Kset O
     C.gaugeStep.L C.cutF globalOrder (GlobalTable p) k
 
+/-- The full canonical component family has each true selected
+typed seed exactly in its original B owner. The union of its
+raw owner sets recovers the literal original finite sector;
+there is no additional outside seed variable when summing
+compatible complete families. -/
+theorem actualExplicitMasterBranchSectorUnionExactJan02(p:GB):
+    (actualExplicitMasterAnchorRosterJan02 p).biUnion
+      (fun a=>actualExplicitMasterLocalOwnerSeedUnionJan02
+        (actualExplicitMasterAnchorSignatureJan02 p a))=
+      actualChosenSeeds Sf Sn BadSelected:=by
+  classical
+  ext a
+  constructor
+  · intro h
+    obtain ⟨k,hk,ha⟩:=Finset.mem_biUnion.mp h
+    exact actualExplicitMasterLocalOwnerSeedChosenJan02 _ ha
+  · intro h
+    let s:=seedIso.symm ⟨a,h⟩
+    let k:=actualOldGlobalFullOwnerGasKey432 sites r mult Kset O
+      ⟨originalFullSeedOwner851 sites r s,Finset.mem_image.mpr ⟨s,Finset.mem_univ _,rfl⟩⟩
+    obtain ⟨anchor,ha,hk⟩:=actualExplicitMasterCanonicalKeyAnchorJan02 p k
+    refine Finset.mem_biUnion.mpr ⟨anchor,ha,?_⟩
+    have hs:(seedIso s).val=a:=by simp [s]
+    rw [←hs]
+    exact (actualExplicitMasterLocalOwnerSeedMemJan02
+      (actualExplicitMasterAnchorSignatureJan02 p anchor) s).mpr hk
+
+/-- The literal raw sector projections of the complete
+original canonical physical family, including full output
+Bad(V). They recover exactly the original sector labels,
+not proportions, independent tag probabilities, or a
+chosen representative outside branch. -/
+theorem actualExplicitMasterBranchSectorPartsExactJan02(p:GB):
+    let Q:=(actualExplicitMasterAnchorRosterJan02 p).biUnion
+      (fun a=>actualExplicitMasterLocalOwnerSeedUnionJan02
+        (actualExplicitMasterAnchorSignatureJan02 p a))
+    actualSeedFinePartJan02 Q=Sf∧actualSeedNoisePartJan02 Q=Sn∧
+      actualSeedBadPartJan02 Q=BadSelected:=by
+  dsimp only
+  rw [actualExplicitMasterBranchSectorUnionExactJan02 p]
+  constructor
+  · ext e; simp [actualSeedFinePartMemJan02,actualChosenSeeds]
+  · constructor
+    · ext e; simp [actualSeedNoisePartMemJan02,actualChosenSeeds]
+    · ext e; simp [actualSeedBadPartMemJan02,actualChosenSeeds]
+
 /-- The actual selected component key fibers are a partition
 of the original whole numbered key roster. This is independent
 of any coefficient or auxiliary marginal. -/
@@ -13238,6 +13285,50 @@ theorem actualExplicitMasterGlobalOutsideHitBitsExactJan02(p:GB)(anchor:Key)
     exact actualExplicitMasterOutsideHitSelectedOwnedJan02 p anchor ha hv hSites hCore hRegion s (hs.symm ▸ hq)
   · rintro ⟨ha0,hq⟩
     exact ⟨actualExplicitMasterLocalOwnerSeedChosenJan02 _ ha0,hq⟩
+
+/-- Canonical local membership answer data is the actual
+restriction of the original full chosen sector on precisely
+the registered joining, negative near and exact identity-hit
+queries. These data determine the local canonical sector
+without independent outside membership averaging. -/
+theorem actualExplicitMasterSelectedBitsCanonicalJan02(p:GB)(anchor:Key)
+    (ha:(GlobalTable p).table.admissible)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hNames:Function.Injective regionNames)(hr:0≤r)
+    (hSites:∀s:Seed,sites s=seedSitesActual (seedIso s))
+    (hCore:∀o∈Bset,actualExplicitMasterIdentityMandatoryCoreSupportJan02 o⊆
+      actualOldGlobalFullOwnerHull432 sites r o)
+    (hRegion:∀o∈Bset,∃j:Fin q,(globalRegionKey (regionNames j)).val=.inl o):
+    let σ:=actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor
+    actualIntrinsicSeedBitsMeasuredJan02 (actualExplicitMasterLocalSeedQueriesJan02 p σ)
+      Sf Sn BadSelected=
+      actualIntrinsicSeedBitsFromOwnersJan02 (actualExplicitMasterLocalSeedQueriesJan02 p σ)
+        (actualExplicitMasterLocalOwnerSeedUnionJan02 σ):=by
+  classical
+  dsimp only
+  let σ:=actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+    C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor
+  let near:=actualExplicitMasterLocalNearSeedQueriesJan02 σ
+  have hn:actualChosenSeeds Sf Sn BadSelected∩near=∅:=
+    actualExplicitMasterGlobalNearBitsEmptyJan02 σ hSites
+  have hno:actualExplicitMasterLocalOwnerSeedUnionJan02 σ∩near=∅:=by
+    apply Finset.eq_empty_iff_forall_notMem.mpr
+    intro a ha0
+    obtain ⟨ho,hnear⟩:=Finset.mem_inter.mp ha0
+    have hbad:a∈actualChosenSeeds Sf Sn BadSelected∩near:=
+      Finset.mem_inter.mpr ⟨actualExplicitMasterLocalOwnerSeedChosenJan02 σ ho,hnear⟩
+    rw [hn] at hbad
+    exact Finset.notMem_empty _ hbad
+  exact actualIntrinsicCanonicalMeasuredJoinNearHitEqJan02 Sf Sn BadSelected
+    (actualExplicitMasterLocalJoinSeedQueriesJan02 p σ) near
+    (actualExplicitMasterLocalOutsideObserverQueriesJan02 σ)
+    (actualExplicitMasterLocalOwnerSeedUnionJan02 σ)
+    (actualExplicitMasterGlobalJoinBitsExactJan02 p anchor ha hv hm hNames hr hSites)
+    hn hno
+    (actualExplicitMasterGlobalOutsideHitBitsExactJan02 p anchor ha hv hSites hCore hRegion)
 
 /-- Recover X directly from actual local key witnesses. The
 numbered role/basis/mark and region ordinal inputs are not
@@ -22750,6 +22841,338 @@ theorem actualExplicitMasterTracePriorRecordsAtJan02(p:GB)(k:Key):
   | cons i l ih=>
     by_cases hh:RoleKeyAt i=k <;>
       simp [hh,ih,actualExplicitMasterFirstAtJan02]
+
+/-- Every actual numbered local first record encodes as the
+sole first record of its own immutable physical key (or an
+empty record list on a noninherited key). Empty mark/basis
+subsets remain SOME; no ordinal is discarded. -/
+theorem actualExplicitMasterStaticFirstEncodeSomeJan02(p:GB)(k:Key):
+    (Step17Source.Occupied.IntrinsicStageJan02.actualStaticFirstEncode
+      (actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso globalTicket.val k)
+      ((actualExplicitGlobalOwnerTraceJan02 p k).prior.map
+        (actualIntrinsicMasterPriorAtJan02 seedIso regionNameIso globalTicket.val))).isSome:=by
+  classical
+  let l:=(actualExplicitGlobalOwnerTraceJan02 p k).prior
+  have h:=actualExplicitMasterPriorFirstAtMostOneJan02 (gcs p) (gbs p) k
+  change l=[]∨∃v,l=[v] at h
+  rcases h with he|⟨v,he⟩
+  · simp [l,he,Step17Source.Occupied.IntrinsicStageJan02.actualStaticFirstEncode]
+  · have hv:v∈l:=by simp [he]
+    rw [actualExplicitMasterTracePriorRecordsAtJan02 p k] at hv
+    obtain ⟨i,hi,hi0⟩:=List.mem_map.mp hv
+    have hk:RoleKeyAt i=k:=(List.mem_filter.mp hi).2
+    rw [←hi0] at he
+    unfold actualIntrinsicMasterPriorAtJan02
+    simp [l,he,actualExplicitMasterFirstAtJan02,i.isLt,hk,
+      Step17Source.Occupied.IntrinsicStageJan02.actualStaticFirstEncode]
+
+/-- The genuine original E companion list is the ordered
+Finset of actual full active arguments. Its static guard
+encoder therefore does not lose or reorder a used argument.
+Other actual original guard constructors are total directly. -/
+theorem actualExplicitMasterStaticGuardEncodeSomeJan02(p:GB)(k:Key):
+    (Step17Source.Occupied.IntrinsicStageJan02.actualStaticGuardEncode
+      (actualExplicitGlobalOwnerTraceJan02 p k).guard).isSome:=by
+  classical
+  unfold actualExplicitGlobalOwnerTraceJan02 actualExplicitGlobalGuardTraceJan02
+  rcases h:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k
+    with _|⟨e|⟨q|q⟩⟩ <;>
+    simp [h,Step17Source.Occupied.IntrinsicStageJan02.actualStaticGuardEncode,
+      actualExplicitMasterCompanionArgsJan02]
+
+/-- Actual dependent E and default rare ordinal bounds come
+from the physical finite full argument list itself, not a
+new global bound on an independently selected representative. -/
+theorem actualExplicitMasterTraceERareBoundJan02(p:GB)(k:Key)(b:Bool)(i:ℕ)
+    (hi:(actualExplicitGlobalOwnerTraceJan02 p k).Evariant=some (b,some i)):
+    i<Fintype.card (Link N.val):=by
+  classical
+  unfold actualExplicitGlobalOwnerTraceJan02 at hi
+  rcases h:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k
+    with _|⟨e|⟨q|q⟩⟩ <;> simp only [h] at hi
+  · contradiction
+  · split at hi
+    next he=>
+      have hj:=congrArg Prod.snd (Option.some.inj hi)
+      have hlt: i<(globalCompanionArgs p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e).length:=
+        (actualExplicitEAlternativeOrdinalSomeValidJan02 _ _ _ i hj).2
+      exact hlt.trans_le (by
+        simp only [actualExplicitMasterCompanionArgsJan02,Finset.length_toList]
+        exact Finset.card_le_univ _)
+    next=>contradiction
+  · contradiction
+  · contradiction
+
+theorem actualExplicitMasterTraceDefaultRareBoundJan02(p:GB)(k:Key)(i:ℕ)
+    (hi:(actualExplicitGlobalOwnerTraceJan02 p k).defaultRepresentative=some i):
+    i<Fintype.card (Link N.val):=by
+  classical
+  unfold actualExplicitGlobalOwnerTraceJan02 at hi
+  rcases h:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k
+    with _|⟨e|⟨q|q⟩⟩ <;> simp only [h] at hi
+  · contradiction
+  · contradiction
+  · split at hi
+    next hq=>
+      have he:=Option.some.inj hi
+      have hlt:i<(globalDefaultArgs ⟨q,hq⟩).length:=he ▸ (p.2.2 ⟨q,hq⟩).isLt
+      apply hlt.trans_le
+      unfold actualExplicitMasterDefaultArgsJan02
+      split
+      · simpa only [Finset.length_toList] using Finset.card_le_univ _
+      · simp
+    next=>contradiction
+  · contradiction
+
+/-- Literal actual selected reverse-region ordinal belongs to
+the full fixed finite grammar. The generated physical keep
+and actual original finite degree proof, rather than an
+ambient list of arbitrary region labels, supply this fact. -/
+theorem actualExplicitMasterRegionIntrinsicStaticMemJan02(j:Fin q)
+    (i:Fin (regionSelections j).choices.length):
+    actualExplicitMasterRegionAbsoluteChoiceJan02 m prior FcM VscM regionOf rFc rVsc query
+      j (regionSelections j) (actualIntrinsicRawOwnerOfRegionJan02 seedIso regionNameIso (regionNames j)) i∈
+      PotentialRegionWords (actualIntrinsicRawOwnerOfRegionJan02 seedIso regionNameIso (regionNames j)) :=
+  actualIntrinsicOriginalRegionStaticMemJan02 m prior FcM VscM regionOf rFc rVsc query j
+    regionLength regionPower regionAd regionBareDegree regionTailDegree (regionGuard j)
+    (actualCorrectedRegionPhysicalHitJan02 (N:=N)(M:=M) regionCutF regionOf j)
+    (actualIntrinsicRawOwnerOfRegionJan02 seedIso regionNameIso (regionNames j)) i
+
+/-- Restricted full original region roster: two reverse
+region ranks with the same actual global B key coincide. -/
+theorem actualExplicitMasterRegionOwnerReverseInjJan02
+    (hNames:Function.Injective regionNames)(hr:r=(bRegion:ℝ)):
+    Function.Injective (fun i:Fin regionsM.reverse.length=>globalRegionKey (regionsM.reverse.get i).1):=by
+  intro i j h
+  have hij:actualIntrinsicRegionalOwnerKeyJan02 seedIso regionNameIso (revRegion i)=
+      actualIntrinsicRegionalOwnerKeyJan02 seedIso regionNameIso (revRegion j):=by
+    apply Subtype.ext
+    have h0:=congrArg Subtype.val h
+    rw [actualExplicitMasterReverseRegionRowJan02,actualExplicitMasterReverseRegionRowJan02,
+      actualExplicitMasterDeclaredRegionKeyOwnerJan02,actualExplicitMasterDeclaredRegionKeyOwnerJan02] at h0
+    exact congrArg (actualIntrinsicRawOwnerJan02 seedIso) (Sum.inl.inj h0)
+  have he:=actualIntrinsicRegionalOwnerKeyInjJan02 seedIso regionNameIso hNames hr hij
+  apply Fin.ext
+  have hh:=congrArg Fin.val he
+  simp only [actualExplicitMasterReverseRegionIndexJan02] at hh
+  have hi:i.val<q:=by simpa using i.isLt
+  have hj:j.val<q:=by simpa using j.isLt
+  omega
+
+/-- Every actual selected region ordinal is encoded from its
+exact original owner and finite structural word. In particular
+its complete literal actual region source exists in the static
+full fixed carrier; no outside-selected roster or numerical
+value filters the source. -/
+theorem actualExplicitMasterStaticRegionEncodeSomeJan02(p:GB)(k:Key)
+    (hNames:Function.Injective regionNames)(hr:r=(bRegion:ℝ)):
+    (Step17Source.Occupied.IntrinsicStageJan02.actualStaticRegionEncode PotentialRegionWords
+      (actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso globalTicket.val k)
+      ((actualExplicitGlobalOwnerTraceJan02 p k).regions.map
+        (actualIntrinsicMasterRegionAtJan02 seedIso regionNameIso))).isSome:=by
+  classical
+  let l:=(actualExplicitGlobalOwnerTraceJan02 p k).regions
+  let ords:=(actualExplicitOriginalOrdinalAtJan02 () regionsM (gj p)).1
+  let f:=fun i:Fin regionsM.reverse.length=>
+    if globalRegionKey (regionsM.reverse.get i).1=k then
+      (ords[i.val]?).map (fun n=>(i.val,n)) else none
+  have hl:l=(List.finRange regionsM.reverse.length).filterMap f:=rfl
+  have hinj:=actualExplicitMasterRegionOwnerReverseInjJan02 seedIso regionNameIso hNames hr
+  have hex:∀v∈l,∃i:Fin regionsM.reverse.length,
+      globalRegionKey (regionsM.reverse.get i).1=k∧
+      v.1=i.val∧v.2=ords.get
+       (Fin.cast (actualExplicitOriginalOrdinalAtCountJan02 () regionsM (gj p)).symm i):=by
+    intro v hv
+    rw [hl] at hv
+    obtain ⟨i,_,hi⟩:=List.mem_filterMap.mp hv
+    unfold f at hi
+    split at hi
+    next h=>
+      have hv0: i.val<ords.length:=by
+        simpa [ords,actualExplicitOriginalOrdinalAtCountJan02] using i.isLt
+      rw [List.getElem?_eq_getElem hv0] at hi
+      refine ⟨i,h,?_,?_⟩
+      · exact congrArg Prod.fst (Option.some.inj hi).symm
+      · simpa using congrArg Prod.snd (Option.some.inj hi).symm
+    next=>contradiction
+  have hn:l.Nodup:=by
+    rw [hl]
+    apply (List.nodup_finRange regionsM.reverse.length).filterMap
+    intro i j hij v hi w hj he
+    subst w
+    unfold f at hi hj
+    split at hi <;> split at hj
+    next hi0 hj0=>exact hij (hinj (hi0.trans hj0.symm))
+    all_goals contradiction
+  have hone:∀v∈l,∀w∈l,v=w:=by
+    intro v hv w hw
+    obtain ⟨i,hi,hi1,hi2⟩:=hex v hv
+    obtain ⟨j,hj,hj1,hj2⟩:=hex w hw
+    have he:=hinj (hi.trans hj.symm)
+    subst j
+    exact Prod.ext (hi1.trans hj1.symm) (hi2.trans hj2.symm)
+  cases hl0:l with
+  | nil=>
+    cases hk:k.val <;> simp [l,hl0,hk,actualCrossPrimaryMasterKeyJan02,
+      Step17Source.Occupied.IntrinsicStageJan02.actualStaticRegionEncode]
+  | cons v vs=>
+    have hvs:vs=[]:=by
+      cases vs with
+      | nil=>rfl
+      | cons w ws=>
+        have h:=hone v (by simp [hl0]) w (by simp [hl0])
+        have hn0:=hn
+        rw [hl0,h] at hn0
+        simp at hn0
+    subst vs
+    obtain ⟨i,hi,hi1,hi2⟩:=hex v (by simp [hl0])
+    let j:=revRegion i
+    have hkey:k=globalRegionKey (regionNames j):=by
+      rw [actualExplicitMasterReverseRegionRowJan02] at hi
+      exact hi.symm
+    have hv2:v.2<(regionSelections j).choices.length:=by
+      rw [hi2]
+      have hBound:=actualExplicitOriginalOrdinalAtValidJan02 () regionsM (gj p)
+      have hb: i.val<ords.length:=by simpa [ords,actualExplicitOriginalOrdinalAtCountJan02] using i.isLt
+      have hh: i.val<(regionsM.reverse.map Prod.snd).length:=by simpa using i.isLt
+      have h:= (List.forall₂_iff_get.mp hBound).2 i.val hb hh
+      simpa [ords,j,actualExplicitMasterReverseRegionRowJan02 i,
+        actualExplicitMasterRegionStructuralWordsJan02] using h
+    let u:=actualExplicitMasterRegionAbsoluteChoiceJan02 m prior FcM VscM regionOf rFc rVsc query
+      j (regionSelections j) (actualIntrinsicRawOwnerOfRegionJan02 seedIso regionNameIso (regionNames j)) ⟨v.2,hv2⟩
+    have henc:actualIntrinsicMasterRegionAtJan02 seedIso regionNameIso v=some u:=by
+      unfold actualIntrinsicMasterRegionAtJan02
+      simp [hi1,i.isLt,j,actualExplicitMasterReverseRegionIndexJan02,hv2,u]
+    have hu:=actualExplicitMasterRegionIntrinsicStaticMemJan02 seedIso regionNameIso j ⟨v.2,hv2⟩
+    have hphys:actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso globalTicket.val k=
+        .inl (actualIntrinsicRawOwnerOfRegionJan02 seedIso regionNameIso (regionNames j)):=by
+      rw [hkey]
+      rfl
+    simp [l,hl0,henc,hphys,Step17Source.Occupied.IntrinsicStageJan02.actualStaticRegionEncode,hu,u]
+
+/-- The complete row encoder succeeds on every actual
+realized native key. All first/region/guard/rare data have
+the literal original finite source just proved. -/
+theorem actualExplicitMasterStaticRoleEncodeSomeJan02(p:GB)(k:Key)
+    (hNames:Function.Injective regionNames)(hr:r=(bRegion:ℝ)):
+    (Step17Source.Occupied.IntrinsicStageJan02.actualStaticRoleRowEncode PotentialRegionWords
+      (actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso globalTicket.val k)
+      ((actualExplicitGlobalOwnerTraceJan02 p k).prior.map
+        (actualIntrinsicMasterPriorAtJan02 seedIso regionNameIso globalTicket.val))
+      ((actualExplicitGlobalOwnerTraceJan02 p k).regions.map
+        (actualIntrinsicMasterRegionAtJan02 seedIso regionNameIso))
+      (actualExplicitGlobalOwnerTraceJan02 p k).guard
+      (actualExplicitGlobalOwnerTraceJan02 p k).Evariant
+      (actualExplicitGlobalOwnerTraceJan02 p k).defaultRepresentative
+      (actualExplicitGlobalOwnerTraceJan02 p k).maskQuery).isSome:=by
+  have hf:=actualExplicitMasterStaticFirstEncodeSomeJan02 p k
+  have hg:=actualExplicitMasterStaticGuardEncodeSomeJan02 p k
+  have hw:=actualExplicitMasterStaticRegionEncodeSomeJan02 p k hNames hr
+  have he:(Step17Source.Occupied.IntrinsicStageJan02.actualStaticERareEncode (FineLink:=Link N.val)
+      (actualExplicitGlobalOwnerTraceJan02 p k).Evariant).isSome:=by
+    cases h:(actualExplicitGlobalOwnerTraceJan02 p k).Evariant with
+    | none=>simp [h,Step17Source.Occupied.IntrinsicStageJan02.actualStaticERareEncode]
+    | some u=>
+      rcases u with ⟨b,i⟩
+      cases i with
+      | none=>simp [h,Step17Source.Occupied.IntrinsicStageJan02.actualStaticERareEncode,
+          Step17Source.Occupied.IntrinsicStageJan02.actualStaticRepEncode]
+      | some i=>
+        simp [h,Step17Source.Occupied.IntrinsicStageJan02.actualStaticERareEncode,
+          Step17Source.Occupied.IntrinsicStageJan02.actualStaticRepEncode,
+          actualExplicitMasterTraceERareBoundJan02 p k b i h]
+  have hd:(Step17Source.Occupied.IntrinsicStageJan02.actualStaticRepEncode (FineLink:=Link N.val)
+      (actualExplicitGlobalOwnerTraceJan02 p k).defaultRepresentative).isSome:=by
+    cases h:(actualExplicitGlobalOwnerTraceJan02 p k).defaultRepresentative with
+    | none=>simp [h,Step17Source.Occupied.IntrinsicStageJan02.actualStaticRepEncode]
+    | some i=>simp [h,Step17Source.Occupied.IntrinsicStageJan02.actualStaticRepEncode,
+        actualExplicitMasterTraceDefaultRareBoundJan02 p k i h]
+  unfold Step17Source.Occupied.IntrinsicStageJan02.actualStaticRoleRowEncode
+  repeat first | rw [Option.isSome_iff_exists] at hf | rw [Option.isSome_iff_exists] at hg |
+    rw [Option.isSome_iff_exists] at hw | rw [Option.isSome_iff_exists] at he |
+    rw [Option.isSome_iff_exists] at hd
+  obtain ⟨f,hf⟩:=hf
+  obtain ⟨g,hg⟩:=hg
+  obtain ⟨w,hw⟩:=hw
+  obtain ⟨e,he⟩:=he
+  obtain ⟨d,hd⟩:=hd
+  simp [hf,hg,hw,he,hd]
+
+/-- Actual complete realized trace records all encode into the
+immutable finite static row type. This is a direct source
+image theorem, not an assumption that all possible rows
+occur in some globally admitted branch. -/
+theorem actualExplicitMasterRealizedTraceRowsSomeJan02(p:GB)(σ:Signature)
+    (hNames:Function.Injective regionNames)(hr:r=(bRegion:ℝ))
+    (t:ActualOutsideFreeMasterTraceJan02)
+    (ht:t∈actualOutsideFreeMasterTraceJan02 seedIso regionNameIso globalTicket.val p σ):
+    (actualOutsideFreeMasterPotentialRowEncodeJan02 t).isSome:=by
+  classical
+  unfold actualOutsideFreeMasterTraceJan02 at ht
+  obtain ⟨u,hu,rfl⟩:=List.mem_map.mp ht
+  unfold actualExplicitLocalSourceProjectionJan02 at hu
+  obtain ⟨k,hk,rfl⟩:=List.mem_map.mp hu
+  exact actualExplicitMasterStaticRoleEncodeSomeJan02 p k hNames hr
+
+/-- The actual original canonical selected component has a
+successful intrinsic static encoding; its key set is nonempty,
+literal physical rank is injective, every actual typed source
+row encodes and the exact complete read/assignment registry
+is retained. No structural realized label is lost as NONE
+or assigned a numerical zero. -/
+theorem actualExplicitMasterRealizedPotentialEncodeSomeJan02(p:GB)(anchor:Key)
+    (hRank:∀k:Key,actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso globalTicket.val k∈globalPhysicalKeyRoster)
+    (hOrder:globalOrder.Pairwise (fun a b=>globalPhysicalKeyRank
+      (actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso globalTicket.val a)<
+      globalPhysicalKeyRank (actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso globalTicket.val b)))
+    (hNames:Function.Injective regionNames)(hr:r=(bRegion:ℝ)):
+    (actualExplicitMasterRealizedPotentialEncodeJan02 p anchor).isSome:=by
+  classical
+  let σ:=actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+    C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor
+  let l:=actualOutsideFreeMasterComponentJan02 p anchor
+  let ks:Finset ActualCrossPrimaryMasterKeyJan02:=(l.trace.map (fun t=>t.key)).toFinset
+  have hksub:ks⊆globalPhysicalKeyRoster:=by
+    intro a ha
+    obtain ⟨t,ht,he⟩:=List.mem_map.mp (List.mem_toFinset.mp ha)
+    exact he ▸ actualOutsideFreeMasterTracePotentialKeysJan02 p σ hRank t ht
+  have hkne:ks.Nonempty:=by
+    have hm:anchor∈σ.members:=actualExplicitGlobalComponentAnchorMemJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor
+    refine ⟨actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso globalTicket.val anchor,?_⟩
+    unfold ks l actualOutsideFreeMasterComponentJan02 actualOutsideFreeMasterTraceJan02
+      actualExplicitLocalSourceProjectionJan02
+    simp [actualOutsideFreeMasterEntryJan02,hm,hAll anchor]
+  have hnod:(l.trace.map (fun t=>t.key)).Nodup:=
+    actualOutsideFreeMasterTraceKeyNodupJan02 p σ hOrder
+  have hrs:∀k:ks,(actualOutsideFreeMasterPotentialRowAtJan02 l k.val).isSome:=by
+    intro k
+    obtain ⟨t,ht,he⟩:=List.mem_map.mp (List.mem_toFinset.mp k.property)
+    let rows:=l.trace.filter (fun t=>t.key=k.val)
+    have htm:t∈rows:=List.mem_filter.mpr ⟨ht,he⟩
+    have hn:(rows.map (fun t=>t.key)).Nodup:=
+      hnod.sublist ((List.filter_sublist _).map _)
+    have heach:∀u∈rows,u.key=k.val:=fun u hu=>(List.mem_filter.mp hu).2
+    have hsingle:rows=[t]:=by
+      cases h:rows with
+      | nil=>simp [h] at htm
+      | cons u us=>
+        cases us with
+        | nil=>
+          have hu:u=t:=by simpa [h,eq_comm] using htm
+          simp [hu]
+        | cons v vs=>
+          have hu:=heach u (by simp [h])
+          have hv:=heach v (by simp [h])
+          rw [h] at hn
+          simp [hu,hv] at hn
+    unfold actualOutsideFreeMasterPotentialRowAtJan02
+    change (match rows with | [u]=>if hh:u.key=k.val then hh ▸
+      actualOutsideFreeMasterPotentialRowEncodeJan02 u else none | _=>none).isSome
+    rw [hsingle,dif_pos he]
+    exact actualExplicitMasterRealizedTraceRowsSomeJan02 p σ hNames hr t ht
+  unfold actualExplicitMasterRealizedPotentialEncodeJan02 actualOutsideFreeMasterPotentialEncodeJan02
+  simp [l,ks,hksub,hkne,hrs]
 
 theorem actualExplicitMasterTraceFirstOrderedJan02(anchor:Key)(σ:Signature)(p:GB):
     actualExplicitMasterLocalFirstTraceJan02 anchor σ p=

@@ -3,6 +3,7 @@ import ActualIntrinsicTracePhysicalChartJan02
 import ActualIntrinsicCompleteTraceIntegralJan02
 import ActualIntrinsicCanonicalRegionPriceReentryJan02
 import ActualIntrinsicRegionCompactPrimitiveFactoryJan02
+import ActualIntrinsicRemoteEMarginJan02
 import ActualIntrinsicHeaderAssignedReplayJan02
 import ActualIntrinsicAbsoluteLabelTransportJan02
 import ActualIntrinsicLocalOuterLegalJan02
@@ -1684,10 +1685,19 @@ def actualIntrinsicCanonicalNumericKeyJan02(k:KA):NumericKey:=numericKey k
 local notation "nRows"=>(rows.map (fun row=>(numericKey row.1,row.2.map
     (fun a=>a.map (fun p=>(numericKey p.1,p.2))))):NumericRows)
 def actualIntrinsicCanonicalNumericRowsJan02:NumericRows:=nRows
-local notation "nRare"=>(H.keys.map (fun k=>⟨numericKey k.val,(payload k).1,(payload k).2.1,
+local notation "nRare"=>(H.keys.map (fun k=>⟨numericKey (actualIntrinsicLocalGasEncodeJan02 mult BK KK OO rawOwn k),(payload k).1,(payload k).2.1,
   (payload k).2.2.1⟩):List (ActualIntrinsicCompleteRareRowJan02 (K:=K) Dnum SLnum))
 def actualIntrinsicCanonicalNumericRareRowsJan02:
     List (ActualIntrinsicCompleteRareRowJan02 (K:=K) Dnum SLnum):=nRare
+/-- Actual native gas key must be encoded back into its
+intrinsic raw owner / numbered physical key BEFORE numerical
+type reentry. Header.originalCodes proves exact ordered
+row identity, not zip alignment by independent indices. -/
+theorem actualIntrinsicCanonicalNumericRareKeysExactJan02:
+    nRare.map ActualIntrinsicCompleteRareRowJan02.key=nRows.map Prod.fst:=by
+  simp only [List.map_map,Function.comp_def]
+  exact congrArg (List.map (fun k=>numericKey k)) H.originalCodes
+
 local notation "O0master"=>(actualOldResolvedOpen432 N M W0).bank
 local notation "C0master"=>(actualOldResolvedPair432 N M W0).bank
 local notation "O0physical"=>(actualOldResolvedOpen432 N M Wnum0).bank
@@ -1754,7 +1764,11 @@ local notation "Kguards"=>nRare.filterMap (fun p=>match p.key with
   | .inr (.inl k)=>some (k,p.guard)
   | _=>none)
 variable (j0:ℝ)(χowner rho:ℝ→ℝ)(δ Wscale:ℝ)
-variable (χout:ℝ→ℝ)(χhard χrare χint:Link N.val→ℝ→ℝ)
+variable (δInt δRare EcoordinateError:ℝ)
+local notation "χout"=>χowner
+local notation "χhard"=>fun (_:Link N.val) u=>smallProfile χowner (2*(cchart*v.t)) u
+local notation "χint"=>fun (_:Link N.val) u=>smallProfile χowner (δInt*(v.t*Real.sqrt y)/8) u
+local notation "χrare"=>actualCorrectedDefaultRareProfileJan02 (n:=N.val) χowner δRare (v.t*Real.sqrt y)
 variable (odd:Mark→Bool)
 variable (priorRaw:Config N.val→Q→Finset Mark→Basis→ℂ)
 variable (priorPrice:Config N.val→Q→Finset Mark→Basis→ℝ)
@@ -1766,13 +1780,113 @@ local notation "CExt"=>actualIntrinsicCurrentCExtraJan02 S V T0 v cut Qcopy bits
   KPacking KK axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift
 local notation "CHull"=>actualIntrinsicCurrentCOuterHullJan02 S stages
 local notation "potential"=>fun _ q=>actualExplicitFreshPredictorPotentialJan02 C.gaugeStep cut q
-variable (guardMargin:∀G0:ActualIntrinsicGuardDecodeReceiptJan02 An (fun e:E=>nMult (.inl e))
-      nK Eguards Kguards,
-      let Q0:=actualIntrinsicPriorGuardGeometryJan02 An (fun e:E=>nMult (.inl e)) nK
-        (actualIntrinsicPriorGuardFromTraceJan02 An (fun e:E=>nMult (.inl e)) nK Eguards Kguards G0)
-      ∀c z,Q0.remote c=true→actualOldOccupiedIntProduct432 An χint (Q0.Eint c) z≠0→
-        actualOldOccupiedIncomingGood432 (An.rawNative z) v.t (Q0.ESupport c)=true∧
-        actualOldOccupiedHardProduct432 An χhard (Q0.Ehard c) z=1)
+local notation "NGuard"=>ActualIntrinsicGuardDecodeReceiptJan02 An (fun e:E=>nMult (.inl e)) nK Eguards Kguards
+local notation "nGuard" G0=>actualIntrinsicPriorGuardFromTraceJan02 An (fun e:E=>nMult (.inl e)) nK Eguards Kguards G0
+local notation "ng" G0=>actualIntrinsicPriorGuardGeometryJan02 An (fun e:E=>nMult (.inl e)) nK (nGuard G0)
+local notation "NCopy"=>Σe:E,Fin(nMult (.inl e))
+
+/-- The immutable native exponent row changes no E label or
+copy ordinal at physical-chart reentry. This is the exact
+multiplicity count, not a new independent E choice. -/
+theorem actualIntrinsicCanonicalNumericECountJan02(e:E):
+    nMult (.inl e)=mult (.inl e):=by
+  classical
+  unfold actualIntrinsicLocalMultiplicityJan02
+  simp only [List.map_map,Function.comp_def]
+  induction rows with
+  | nil=>rfl
+  | cons a as ih=>
+    rcases a.1 with x|⟨x|⟨p|⟨u,i⟩⟩⟩ <;>
+      simp [actualIntrinsicFirstExponentJan02,ih]
+-- Use explicit equality parameter in the next structural
+-- bridge only where the actual type of the copy is needed.
+variable (hCount:∀e:E,nMult (.inl e)=mult (.inl e))
+local notation "oldC" c=>(⟨c.1,Fin.cast (hCount c.1) c.2⟩:Copy)
+local notation "oldKey" c=>actualIncomingCopyKey mult BK KK OO (.inl (oldC c).1) (oldC c).2
+local notation "R0old"=>explicitWholeSiteFullRemoteRosterJan02 (fun e:E=>mult (.inl e)) Tree Rremote FullRaw
+
+/-- The exact checked original E guard code is the source
+for the numeric parsed guard. No arbitrary support map. -/
+theorem actualIntrinsicCanonicalNumericGuardFieldsJan02(G0:NGuard)(c:NCopy):
+    (ng G0).ESupport c=priorE c.1∧
+    (ng G0).Ehard c=(FullRaw (oldC c)).filter (fun l=>actualActiveLink sites C.gaugeStep.L (b:ℝ) Tree l=true)∧
+    (ng G0).Eint c=(FullRaw (oldC c)).filter (fun l=>actualActiveLink sites C.gaugeStep.L (b:ℝ) Tree l=true)∧
+    (ng G0).remote c=actualOldWholeSiteCompleteRemote432 C.gaugeStep.L sites (b:ℝ) Tree R0old (oldC c):=by
+  classical
+  have hk:(oldKey c)∈H.keys:=by
+    apply List.mem_toFinset.mp
+    rw [H.complete];exact Finset.mem_univ _
+  have hrow:((c.1,c.2.val),storedGuard (oldKey c))∈Eguards:=by
+    apply List.mem_filterMap.mpr
+    refine ⟨⟨numericKey (actualIntrinsicLocalGasEncodeJan02 mult BK KK OO rawOwn (oldKey c)),
+      (payload (oldKey c)).1,(payload (oldKey c)).2.1,(payload (oldKey c)).2.2.1⟩,?_,?_⟩
+    · exact List.mem_map.mpr ⟨oldKey c,hk,rfl⟩
+    · simp [actualIntrinsicLocalGasEncodeJan02,actualIncomingCopyKey]
+  have hfind:=actualIntrinsicGuardFindUniqueJan02 Eguards _ G0.eUnique hrow
+  have hg:=selection.guardExact (oldKey c)
+  have hrole:actualOldComponentInheritedRole432 DP SP mult BK KK OO (oldKey c)=some (.inl (oldC c)):=by
+    rfl
+  -- Exact same actual guard constructor recomputed from
+  -- whole-site physical remote and complete raw registry.
+  simp only [actualIntrinsicCanonicalPriorGuardRecomputedJan02,hrole] at hg
+  unfold actualIntrinsicPriorGuardGeometryJan02 actualIntrinsicPriorGuardFromTraceJan02
+  simp [actualIntrinsicLookupEGuardJan02,hfind,←hg,actualIntrinsicParseEGuardJan02,
+    explicitWholeSiteRecipeJan02,actualOldWholeSiteActualRegularInputs432,
+    actualIntrinsicLocalBaseRecipeJan02,actualIntrinsicLocalRemoteRosterJan02]
+
+/-- Every original incident good-test argument is in the
+actual FullRaw roster of its E copy, including negative
+tests. The actual first exponent key itself is a reader. -/
+theorem actualIntrinsicCanonicalNumericFaceRawJan02(c:NCopy):
+    actualOldOccupiedIncomingGoodReads432 (priorE c.1)⊆FullRaw (oldC c):=by
+  classical
+  intro l hl
+  have hk:(oldKey c)∈H.keys:=by
+    apply List.mem_toFinset.mp;rw [H.complete];exact Finset.mem_univ _
+  have hrole:actualOldComponentInheritedRole432 DP SP mult BK KK OO (oldKey c)=some (.inl (oldC c)):=rfl
+  unfold actualIntrinsicEFullRawJan02 actualIntrinsicEKeysJan02
+  apply Finset.mem_biUnion.mpr
+  refine ⟨oldKey c,Finset.mem_filter.mpr ⟨List.mem_toFinset.mpr hk,hrole⟩,?_⟩
+  unfold actualIntrinsicPriorRawAtJan02
+  apply actualExplicitPriorOwnerFullRawIntrinsicJan02
+  exact Finset.mem_union_right _ (by simpa [hrole] using hl)
+
+local notation "R0new"=>({stencil:=fun c=>Rremote.stencil (oldC c),
+  short:=fun c=>Rremote.short (oldC c),rectangle:=fun c=>Rremote.rectangle (oldC c),
+  nonTree:=fun c=>Rremote.nonTree (oldC c)}:
+    ActualOldWholeSiteRemoteRead432 (N:=N)(M:=M) (fun e:E=>nMult (.inl e)))
+
+/-- Same actual original complete remote recipe under the
+physical E-copy type transport. No global class witness. -/
+def actualIntrinsicCanonicalNumericRemoteGeometryJan02(G0:NGuard):
+    ActualIntrinsicRemoteEGeometryReceiptJan02 An (fun e:E=>nMult (.inl e)) nK (nGuard G0):=
+  actualIntrinsicRemoteEGeometryFromCompleteRemoteJan02 An (fun e:E=>nMult (.inl e)) nK (nGuard G0)
+    C.gaugeStep.L sites (b:ℝ) Tree R0new (fun c=>FullRaw (oldC c))
+    (by positivity)
+    (fun c=>(actualIntrinsicCanonicalNumericGuardFieldsJan02 G0 c).2.1.trans
+      (actualIntrinsicCanonicalNumericGuardFieldsJan02 G0 c).2.2.1.symm)
+    (fun c=>(actualIntrinsicCanonicalNumericGuardFieldsJan02 G0 c).2.2.1)
+    (fun c=>(actualIntrinsicCanonicalNumericGuardFieldsJan02 G0 c).2.2.2)
+    (fun c=>by
+      rw [(actualIntrinsicCanonicalNumericGuardFieldsJan02 G0 c).1]
+      exact actualIntrinsicCanonicalNumericFaceRawJan02 c)
+    (fun _=>rfl)
+    (fun i=>(Finset.mem_filter.mp i.property).2)
+
+variable (hEStage:0<v.t∧0<cchart∧0<δInt∧0≤EcoordinateError∧δInt≤1/12∧
+  δInt≤cchart/6∧EcoordinateError≤v.t/48∧EcoordinateError≤cchart*v.t/24)
+variable (hχZero:∀x:ℝ,4≤x→χowner x=0)(hχOne:∀x:ℝ,0≤x→x≤1→χowner x=1)
+-- Only the genuine actual stationary relative mean/face
+-- source remains: its data are the original fixed chart
+-- linear response, not a good/hard aggregate callback.
+variable (stationaryPrior:∀h:CanonicalEvent,∀G0:NGuard,
+  ActualIntrinsicRemoteEStationaryReceiptJan02 An (fun e:E=>nMult (.inl e)) nK (nGuard G0)
+    v.t cchart EcoordinateError)
+local notation "guardMargin"=>fun h G0=>
+  actualIntrinsicRemoteEGuardMarginJan02 An (fun e:E=>nMult (.inl e)) nK (nGuard G0)
+    v.t cchart δInt EcoordinateError χowner
+    (actualIntrinsicCanonicalNumericRemoteGeometryJan02 G0) (stationaryPrior h G0)
+    hy hEStage hχZero hχOne
 
 /-- SINGLE Option numerical producer on the original intrinsic
 local event. Same exact event as LocalPresent above, actual
