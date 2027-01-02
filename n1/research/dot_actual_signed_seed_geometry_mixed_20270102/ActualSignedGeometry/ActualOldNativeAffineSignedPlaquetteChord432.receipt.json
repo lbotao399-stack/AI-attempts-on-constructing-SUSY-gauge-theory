@@ -1,0 +1,13 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAffineSignedWeakGauge432": "9f04ed66ec47f43a6a12e5db009b7c9df22f63c932419ce81f6d6c7dee1166e9",
+    "OriginalActualRepairPathCompatibility851": "d7655a84a035472534dd374a572bfa85e86b4409967c4dd7b12dcead1e43a5de"
+  },
+  "exit": 0,
+  "logSHA256": "4d88e6653f92d2cc55b40e9f8c3a05ef063855f3fc5eff11454d61d2349ee028",
+  "module": "ActualOldNativeAffineSignedPlaquetteChord432",
+  "objectSHA256": "aac96b1328a457d5b793a220e73a0bd5dba385e7404e3969dd767a6ab0074267",
+  "sourceSHA256": "0855fdae729590d01008a248b433f5f71004d0799e3eafae1d40cba64ce7a0f5",
+  "wallSeconds": 85.91402244899655
+}

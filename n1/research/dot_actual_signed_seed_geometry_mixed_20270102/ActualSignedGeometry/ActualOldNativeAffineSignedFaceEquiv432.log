@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.actualOldNativeAffineRegisteredFaceEquiv432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAffineFaceLabelAxes432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAffineRegisteredFaceChord432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
