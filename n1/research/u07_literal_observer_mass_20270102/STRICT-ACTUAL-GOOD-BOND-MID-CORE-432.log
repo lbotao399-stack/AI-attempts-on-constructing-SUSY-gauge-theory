@@ -1,0 +1,5 @@
+'U07ActualGoodBondMIDCore.actualAllOrderPairLinkMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualGoodBondMIDCore.rawRootSiteEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualGoodBondMIDCore.rawGoodSiteEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualGoodBondMIDCore.rawGoodBondEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualGoodBondMIDCore.axialFallbackReads' depends on axioms: [propext, Classical.choice, Quot.sound]
