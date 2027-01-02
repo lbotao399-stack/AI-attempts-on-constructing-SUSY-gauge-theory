@@ -29,8 +29,6 @@ variable (component:Owner→Γ)
 
 /-- The full same physical type closure is an actual physical
 component relation, certified by original equal-site incidence. -/
-variable (hlocal:∀i j k q,own (key i)=some k→own (key j)=some q→
-  cls (key i)=cls (key j)→component k=component q)
 
 def actualExplicitTraceOrbitReadsJan02(k:Owner):Finset Read:=by
   classical
@@ -51,7 +49,9 @@ theorem actualExplicitTraceOrbitLocalEqJan02
   intro q hq
   rw [h q (Finset.mem_filter.mp hq).2,h k rfl]
 
-theorem actualExplicitTraceOrbitReplayJan02(k:Owner):
+theorem actualExplicitTraceOrbitReplayJan02(k:Owner)
+    (hlocal:∀i j q,own (key i)=some k→own (key j)=some q→
+      cls (key i)=cls (key j)→component k=component q):
     actualColorOrbitOwnerReadSetJan02 key own legRead k=
       actualExplicitTraceOrbitReadsJan02 OP CP trace rO rC component k:=by
   classical
@@ -63,7 +63,7 @@ theorem actualExplicitTraceOrbitReplayJan02(k:Owner):
   constructor
   · rintro ⟨i,j,hi,hij,hv⟩
     obtain ⟨q,hq⟩:=owned j
-    refine ⟨q,(hlocal i j k q hi hq hij).symm,
+    refine ⟨q,(hlocal i j q hi hq hij).symm,
       actualExplicitAbsoluteSlotLabelJan02 key OP CP d j,⟨?_,?_⟩,?_⟩
     · rw [traceExact q]
       exact List.mem_map.mpr ⟨j,List.mem_filter.mpr ⟨List.mem_finRange j,by simpa using hq⟩,rfl⟩

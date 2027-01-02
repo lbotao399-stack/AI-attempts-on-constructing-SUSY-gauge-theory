@@ -60,6 +60,30 @@ theorem actualPhysicalFiberExactJan02
   exact actualPhysicalFiberRestrictedReachableJan02 S owner (owner a)
     ⟨a,rfl⟩ ⟨b,hab.symm⟩ (hconn (owner a) ⟨a,rfl⟩ ⟨b,hab.symm⟩)
 
+/-- Restrict a genuine original support-graph walk to a closed
+component predicate. Every intermediate vertex stays in that
+component by adjacency closure, so no outside-completion vertex
+is introduced in the local graph. -/
+theorem actualPhysicalClosedRestrictedWalkJan02(P:V→Prop)
+    (hclosed:∀a b,G.Adj a b→P a→P b)
+    {a b:V}(w:G.Walk a b)(ha:P a):
+    ∃hb:P b,Nonempty ((XuGap.mixedPackingGraph944 (fun v:{v:V//P v}=>S v.val)).Walk
+      ⟨a,ha⟩ ⟨b,hb⟩):=by
+  induction w with
+  | nil=>exact ⟨ha,⟨.nil⟩⟩
+  | @cons a b c h w ih=>
+    have hb:=hclosed a b h ha
+    obtain ⟨hc,⟨v⟩⟩:=ih hb
+    exact ⟨hc,⟨.cons ⟨fun he=>h.1 (congrArg Subtype.val he),h.2⟩ v⟩⟩
+
+theorem actualPhysicalClosedRestrictedReachableJan02(P:V→Prop)
+    (hclosed:∀a b,G.Adj a b→P a→P b)
+    (a b:{v:V//P v})(h:G.Reachable a.val b.val):
+    (XuGap.mixedPackingGraph944 (fun v:{v:V//P v}=>S v.val)).Reachable a b:=by
+  obtain ⟨w⟩:=h
+  obtain ⟨hb,v⟩:=actualPhysicalClosedRestrictedWalkJan02 S P hclosed w a.property
+  exact v
+
 /-- The projected support adapter is the actual donor. Thus
 the theorem uses every raw, held, window, deleted raw letter,
 output-site and owner-support token already present in the

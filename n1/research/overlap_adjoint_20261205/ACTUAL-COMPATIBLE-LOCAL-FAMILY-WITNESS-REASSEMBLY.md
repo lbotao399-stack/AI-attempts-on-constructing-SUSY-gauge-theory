@@ -1,0 +1,101 @@
+# Actual compatible local family reverse compiler: physical witness replay
+
+The original selected-family reverse compiler already reconstructed the
+numbered bases, marks, regional choice and absolute matching labels.
+However its older HC check still assumed that the freshly assembled branch
+had exactly the proposed local reads, physical Raw/coarse/Z sets,
+decorated support and selected/deleted comparison incidences. This is
+not a valid independent population proof. The following source-only
+correction derives these equalities from the actual chosen local records.
+
+## Local physical geometry and full original remote query
+
+For a fixed actual numbered E copy, the guard trace contains literal
+original inherited support, intrinsic full raw and common-orbit full
+raw. Equality of the actual guard constructors gives these equalities,
+not merely equality of their numerical values. The original ELocal
+geometry reads the actual independent source at its physical key,
+numbered first records, complete ordered geometry arguments and
+absolute dependent path labels. The existing trace replay supplies
+these four equalities. Its complete projected stencil includes actual
+registered raw/held repair source and all original windows.
+
+The original ActualOldWholeSiteRemoteRead432 stencil, length test,
+rectangle and non-tree set of this numbered copy are therefore equal.
+The original actualOldWholeSiteRemoteTestCore432 uses these fields
+and true raw-nonTree endpoints. The actual H600 and all nested 10r
+negative/positive freeze tests then agree exactly, in both the original
+raw list and the full common-orbit raw list. No extra finite-volume
+dependency is guessed. The exact original inherited-role
+actualOldComponentInheritedRole_injectiveSome432 guarantees that
+the owner key of one numbered E role is unique; no independent
+outside key is needed to replay that copy. Other numbered copies of
+the same exponent are already joined by the actual physical root.
+
+## Replay only the actual target orbit
+
+The earlier color-orbit closure congruence requested preservation of
+all orbit matches of both global witnesses under the proposed local
+partition. This was too strong: unrelated outside completions may
+contain different orbit matches. The new theorem requires only pairs
+whose first canonical physical slot is owned by the chosen target
+key. The proof uses that condition only in its forward membership
+direction. The reverse direction follows from the stored absolute
+labels, original path reads and actual owner. This removes a hidden
+global-completion requirement.
+
+## Actual chosen local witness and no separate HC equality
+
+A chosen local family consists of the genuinely realized local trace
+records from the original class image. For each proposed component
+one original admitted witness proves membership at its canonical
+anchor. Its local key records are copied exactly, and the selected
+member sets form the proposed partition. Different chosen components
+must have disjoint complete projected physical supports.
+
+The actual deterministic assembled branch is first admitted by the
+existing basis/marked-chain, generated matching and per-key legality
+replay on these same original witnesses. This step does not need its
+reconstructed graph equality. For any canonical input in the
+assembled branch, its absolute input label is literally in the
+owning trace. Its physical fine-site incidence is already present
+in the corresponding chosen original witness record. Two inputs in
+the same physical color orbit have the same actual fine site; hence
+disjoint proposed supports forbid cross-component orbit pairing.
+The witness-side containment is proved by the original selected
+sender-site join and original component reachability. It only invokes
+the witness's own selected component, never its absent outside choices.
+
+The skeleton complete ordered read and physical closure are then
+equal by original trace replay. The final window/mask packet depends
+on the skeleton Raw and explicit Z sets, hence agrees. Original E
+remote support equality above gives the final decorated base
+equality. The actual original decoration constructor preserves the
+same complete Raw/coarse/read registry, and both selected and raw-
+deleted comparison incidences follow from the literal trace. Therefore
+all nine former HC key-record equality fields are now conclusions.
+
+The selected witness's actual member set and first-key anchor give
+the proposed first key. Its original graph walks remain in the
+actual witness component by its adjacency closure; restricting those
+walks to the selected subtype proves internal connectivity, with no
+outside vertex. The actual signature support and ordered read word
+are reconstructed from these same member keys.
+
+The new receiver actualExplicitMasterCompatibleWitnessFamilyAssembledJan02
+uses the actual local class-membership witnesses and deterministic
+structural assembly hypotheses, not a guessed global admitted
+premise or nine assumed complete-record equalities. It returns the
+single reconstructed original branch with the actual local projections.
+
+## Scope and remaining population
+
+This is a source-only actual physical compiler candidate, not a strict
+native pass of the combined original master. The remaining structural
+assembly inputs (X, Y, Z, H) still need to be generated from
+the actual chosen local trace family: including cross-component
+basis/mark uniqueness, ordered choice reconstruction, exact local
+generated matching fibers, and literal rare/guard replay. The actual
+all-Config local-presence source must not be defined as a global
+admission image. The all-depth actual normalized rooted bound and
+fit remain separate gates. No U03 score claimed.
