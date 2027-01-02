@@ -14,7 +14,7 @@ The independent assessment is computed below. In particular, the proposed
 threshold argument in E15.2 is a substantive part of the construction.
 It still requires an independent check on the selected trajectory.
 
-[中文复核指南](REVIEW.zh.md) · [Contract](CONTRACT.md) · [Migration tests and budgets](migration.tsv) ·
+[中文复核指南](REVIEW.zh.md) · [独立交叉审核报告](INDEPENDENT_CROSS_AUDIT.zh.md) · [Contract](CONTRACT.md) · [Migration tests and budgets](migration.tsv) ·
 [Proof submissions](submissions.json) · [Independent decisions](decisions.json)
 
 Run from this directory with Python 3.10 or later.

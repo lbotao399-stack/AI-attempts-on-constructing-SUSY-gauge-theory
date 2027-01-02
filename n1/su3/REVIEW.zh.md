@@ -2,7 +2,7 @@
 
 本次提交有 103 项候选论证。正式分只计算独立复核通过、且所需上游已通过的项目。初次打包时通过 0 项。请在解压后打开 [复核索引](review.html)，或运行下方命令查询当前状态。
 
-[构造的目标和适用范围](proofs/ground.md) · [装配与取极限的顺序](proofs/join.md) · [计分约定](CONTRACT.md) · [迁移增量](migration.tsv) · [文献和版本](proofs/sources.md)
+[独立跨模型交叉审核与修补报告](INDEPENDENT_CROSS_AUDIT.zh.md) · [构造的目标和适用范围](proofs/ground.md) · [装配与取极限的顺序](proofs/join.md) · [计分约定](CONTRACT.md) · [迁移增量](migration.tsv) · [文献和版本](proofs/sources.md)
 
 ## 读分数
 

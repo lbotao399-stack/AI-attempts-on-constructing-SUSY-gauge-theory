@@ -28,8 +28,8 @@ def export(tree, destination):
     files = {p: (tree / p).read_bytes() for p in inputs}
     baseline = "n1/milestones/ledger.json"
     files[baseline] = (ROOT.parents[1] / baseline).read_bytes()
-    own = ("README.md", "REVIEW.zh.md", "CONTRACT.md", "migration.tsv", "decisions.json", "submissions.json",
-           "audit.py", "review.py", "score.py", "snapshot.py", "verify.py")
+    own = ("README.md", "REVIEW.zh.md", "INDEPENDENT_CROSS_AUDIT.zh.md", "CONTRACT.md", "migration.tsv",
+           "decisions.json", "submissions.json", "audit.py", "review.py", "score.py", "snapshot.py", "verify.py")
     members = list(own) + ["proofs/" + key for key in paths | {audit.SOURCE}]
     members += ["checks/" + p.name for p in (ROOT / "checks").glob("*.py")]
     members += ["reviews/" + entry["file"] for entry in score.load("decisions.json").values()]
