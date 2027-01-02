@@ -25753,3 +25753,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [SpectralWindows](n1/research/overlap_adjoint_20261205/SelectedSector/SpectralWindows/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1e843d3fef15de55d086d32f094bdffc782ed66e) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3cfeec3d713ae839708026aee96f2ac115bc899b). On the original massless law a shrinking low equation position forces both the cutoff source and its normalized assignment variation to zero under the displayed bounds for the other rows. An unrestricted low gluino is still outside this estimate.
 
 Staged trust-zero replay covered 2,063 modules, 20,700 constants and 8,346 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · The largest variation over spectral partitions
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/SharpVariation/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[SharpVariation](n1/research/overlap_adjoint_20261205/SelectedSector/SharpVariation/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/df6be7737cba2e3960c87b2fcff663ad446f8cfb) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7d9e66d2d173a1c37b5e33447a6bf3e4e07b22e7). The ordered variation attains its maximum at each field as soon as a Borel partition separates its finite spectrum. One countable family gives the exact integrated supremum. The maximum satisfies the shrinking low equation estimate.
+
+Staged trust-zero replay covered 2,066 modules, 20,787 constants and 8,377 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
