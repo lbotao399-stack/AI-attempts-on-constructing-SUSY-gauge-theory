@@ -1,0 +1,10 @@
+'Step17Source.Occupied.Marked.actualNativeColorGramFieldBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeColorGramFieldAt432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeColorKTFieldBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeColorKTFieldAt432' depends on axioms: [propext, Classical.choice, Quot.sound]

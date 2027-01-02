@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativePhysicalGramKTBudget432",
+  "sourceSHA256": "fb85e6a9a6df7a58b7f652275bb119419dc3fd125599e0fa05690e03007c8c86",
+  "logSHA256": "d5fab7c6c710e92ba1d8c835374b5b5e941ab7d71fe8aed228ad38069785bbf2",
+  "objectSHA256": "6b3955f46576057ba414fc3f43423a4aca2be098f022f99ae7d41c63a46b0e37",
+  "exit": 0,
+  "wallSeconds": 6.078900344000431,
+  "directImports": {
+    "ActualNativePhysicalGramKTField432": "e1d4471e5b972fcb3dcccb0f1c485f16d91d5258131248c86af62d92c77f225f"
+  }
+}

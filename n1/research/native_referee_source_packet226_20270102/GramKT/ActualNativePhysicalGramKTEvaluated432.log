@@ -1,0 +1,11 @@
+'Step17Source.Occupied.Marked.actualNativePathJetTripleEvaluated432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeColorGramWeight432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeColorKTWeight432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeColorGramJetFinite432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeColorKTJetFinite432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativePhysicalGramKTReceiver432",
+  "sourceSHA256": "882b84f7c22aa4c007b5a346b2ee602c6df08c5d49d7bde6457d9c1aa1471016",
+  "logSHA256": "5b4fab380ded6e4a60c2ae34717e96b6525d6eaebf9131432008d105afe0b000",
+  "objectSHA256": "faf4bdf5f309edc8117e78ea5fbb97ab3d6e178a6a2f7722a0186f2c18261d83",
+  "exit": 0,
+  "wallSeconds": 5.20525424600055,
+  "directImports": {
+    "ActualNativePhysicalGramKTEvaluated432": "89fd6ddca08e5ea12e28a29a07aa22325d4392a8080173696063daed77813750"
+  }
+}
