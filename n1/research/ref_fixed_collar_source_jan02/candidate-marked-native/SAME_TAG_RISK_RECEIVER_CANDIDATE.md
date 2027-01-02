@@ -384,3 +384,40 @@ per root, same mass/tariff aggregate and true rare field price).
 The existing actual GramM, BaseL, selected measure and denominator
 are untouched. These are candidate Lean declarations, not a
 strict replay or a closure of the reference-read mathematical gate.
+
+The forced output chain has a real neutrality choke-point:
+Vow.ThemeR.numberX, Vow.Medal extends ThemeR, and
+Vow.Medal.preserves/ArmsK.hardy output old ForceB. The exact
+protected geometry is independent of this false neutral premise.
+ActualEvenMedal.lean retains every original ThemeR locality,
+Flour, measurability, gauge field and Medal.pays/WorthB, including
+the actual pressQ protected tangent chart and D ⊆ Y quantifier.
+Native ordinary/forced even algebra receipts for addition,
+real scale, product (skirt), locality extension, exp−1 (saber)
+and norm cap preserve the original full coefficients and bound.
+The old neutral source embeds; no phase projection is made on actual
+forced fields. Next exact rimP/preserves/ArmsK output conversion.
+
+ActualEvenMedalMove.lean extends the original exact Vow.rimP/rimR
+and conversion back preserves/preservesE, retaining the genuine
+protected Firm readV/litK and original local chart bounds pins,
+debt_m, tokenT and Nor.rate_i. The only removed field is numberX.
+ActualEvenArms.lean carries the original ArmsK claim intact and
+substitutes full EvenMedal in its price. Actual hardyEven returns
+EvenForceB after the original bassH normalization, and scalesEven
+uses the exact original countV cardinal of forces per physical
+root and original fareX budget. No new forced guard or scalar
+normalization is introduced.
+
+ActualSameTagFlatAggregation.lean is the exact source-level
+Hype/Face.heat_K/turnB/wavy/Peak.cars_P analogue on the actual
+physical source and original joined owners. Same-tag cars use the
+literal taxiSame path and half ordered line. thawSame is the exact
+native born sum reassembled into coarse rock matrices and transported
+once. The key skew proof is only after summing the complete original
+input rock pairs and original symmetric gamma_l support pairs:
+reverse r,s and both support labels, owner join unchanged, input
+portB flips sign, scalar arm weights commute, giving transpose−.
+Individual path contributions are **not** assumed skew. This is the
+correct charged flat seed to transport to Lunar, then the actual
+noncash pawn_Q return; the physical source remains fixed.
