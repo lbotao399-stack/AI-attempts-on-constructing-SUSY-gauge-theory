@@ -112,5 +112,34 @@ theorem actualMandatoryAffineCurrentReplayJan02
     · simp [actualHeldCoordinate,hi]
   · rw [hzero q hq,zero_mul,zero_mul]
 
+
+/-- The same physical full row and window map on two principal
+Used carriers. Only the selected active completion values are
+compared; no off-row numerical coordinates are demanded. -/
+theorem actualMandatoryAffineCurrentCrossReplayJan02
+    (A0 A1:ActualOrdinaryHeldPhysicalCoordinates N J0 Row)
+    (z:A0.used→ℝ)(z':A1.used→ℝ)(h:H)(p:InputRow F (RegisteredBond M.val))
+    (hw:A0.w=A1.w)(hr:A0.rows=A1.rows)(hy:A0.y=A1.y)
+    (hzero:∀q:Col,q.1∉actualOldAffinePotentialPhysical432 T cut (h,p)→
+      A0.rows.L (h,p) q=0)
+    (hheld:∀i:J0,(A0.w.loc i).1∈actualOldAffinePotentialPhysical432 T cut (h,p)→
+      actualHeldCompletion A0.used z A0.unused i=
+        actualHeldCompletion A1.used z' A1.unused i):
+    actualOldReverseHeldWeightedAffineCurrent432 A0 z h p=
+      actualOldReverseHeldWeightedAffineCurrent432 A1 z' h p:=by
+  classical
+  unfold actualOldReverseHeldWeightedAffineCurrent432
+  rw [←hw,←hr,←hy]
+  congr 1
+  apply Finset.sum_congr rfl
+  intro q _
+  by_cases hq:q.1∈actualOldAffinePotentialPhysical432 T cut (h,p)
+  · congr 1
+    by_cases hi:∃i:J0,A0.w.loc i=q
+    · obtain ⟨i,hi⟩:=hi
+      rw [←hi,actualHeldCoordinate_at,actualHeldCoordinate_at,hheld i (by simpa [hi] using hq)]
+    · simp [actualHeldCoordinate,hi]
+  · rw [hzero q hq,zero_mul,zero_mul]
+
 end
 end Step17Source.Occupied.Marked

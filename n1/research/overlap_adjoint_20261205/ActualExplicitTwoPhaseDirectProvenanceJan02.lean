@@ -19073,6 +19073,229 @@ theorem actualExplicitMasterTraceOwnerFactorLocalJan02(anchor:Key)(σ:Signature)
         (Or.inr ⟨i,hi,rfl⟩)
   · rfl
 
+theorem actualExplicitMasterTraceOwnerFactorFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)
+    (o:Owner)(ho:o∈actualExplicitMasterLocalOwnersJan02 anchor σ ls):
+    actualOldReverseSelectedOwnerFactor432 OG
+      (actualExplicitMasterLocalOwnerValuesJan02 anchor σ) β o (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+    actualOldReverseSelectedOwnerFactor432 OG actualExplicitFullIntactOwnerValuesJan02 β o z:=by
+  classical
+  let A:=Aσ anchor σ
+  let zc:=actualExplicitFullIntactRestrictJan02 anchor σ z
+  let Xf:=actualExplicitFreshOwnerMovingInputJan02 Aintact
+  let OV:=actualExplicitMasterLocalOwnerValuesJan02 anchor σ
+  let X:=actualExplicitFreshOwnerMovingInputJan02 A
+  have hRaw:∀ e∈actualExplicitMasterTraceRawJan02 anchor σ ls,
+      A.rawNative zc e=Aintact.rawNative z e:=
+    fun e he=>actualExplicitFullIntactRawLocalJan02 anchor σ z e
+      (actualExplicitMasterTraceRawInClassJan02 anchor σ ls he)
+  have hZ:∀ i∈actualExplicitMasterTraceZJan02 anchor σ ls,
+      actualHeldCompletion A.used zc unused i=actualHeldCompletion Aintact.used z unused i:=
+    fun i hi=>by
+      have hu:i∈A.used:=actualExplicitMasterTraceUsedSubsetJan02 anchor σ ls
+        ((actualOldUsedColorSaturationMem432 _ _ _ i).mpr (Or.inr ⟨i,hi,rfl⟩))
+      simp [actualHeldCompletion,hu,zc,actualExplicitFullIntactRestrictJan02,actualExplicitFullIntactUsedJan02]
+  apply XuGap.ActualGeneratedComponentIntegrated851.actualMandatoryOwnerCrossReplayJan02
+  · intro e he p hp
+    have hr:=(actualExplicitMasterTraceMandatoryQueryRawZJan02 anchor σ ls o ho (.inl e) he).1
+    change rawValue (X zc e.val.1).eval p=rawValue (Xf z e.val.1).eval p
+    apply actualMandatoryRawSixReplayJan02 (I:=Act) G a b hδ
+      (actualOldDiagonalHistory432 C.gaugeHs) C.gaugeStep C.row v cut C.cutF C.cutC
+      (A.rawNative zc) (Aintact.rawNative z) A.Ubar V e.val.1 p
+    intro l hl
+    apply hRaw l (hr _ ?_)
+    -- Core .raw for a raw energy is RawEnergyCore union the
+    -- additional complete mandatory predictor query packet.
+    unfold actualExplicitMasterMandatoryQueryCoreJan02
+    simp only [hp,actualOldCurrentReadPacketUnion432]
+    exact Finset.mem_union_left _ hl
+  · intro e he a0 ha0
+    have hz:=(actualExplicitMasterTraceMandatoryQueryRawZJan02 anchor σ ls o ho (.inl e) he).2
+    change actualOldReverseHeldWeightedAffineCurrent432 A zc e.val.1 a0=
+      actualOldReverseHeldWeightedAffineCurrent432 Aintact z e.val.1 a0
+    apply actualMandatoryAffineCurrentCrossReplayJan02 (T:=T)(cut:=cut) A Aintact zc z _ _ rfl rfl rfl
+    · intro q hq
+      exact actualExplicitSelectedLQOutsideJan02 S.template V T v cut Qcopy
+        sites r UF dchart cfrozen χfrozen (e.val.1,a0) q hq
+    · intro i hi
+      apply hZ i (hz _ ?_)
+      -- Genuine active col loc i and actual possible row:
+      -- exactly P=active potential, all colors retained.
+      have hact:actualActiveLink sites C.gaugeStep.L r Tree (wMaster.loc i).1=true:=by
+        simpa [actualOldOrdinaryNativeWindows432,actualOldOrdinaryActiveCols432] using i.property
+      have hp:(wMaster.loc i)∈actualOldAffineActivePotential432 T cut sites r Tree (e.val.1,a0):=
+        Finset.mem_product.mpr ⟨Finset.mem_filter.mpr ⟨hi,hact⟩,Finset.mem_univ _⟩
+      unfold actualExplicitMasterMandatoryQueryCoreJan02
+      simp only [ha0,actualOldAffinePacketCurrent432,actualOldAffineCurrentRowRead432,
+        actualOldAffinePacketUnion432,Finset.mem_filter,Finset.mem_univ,true_and]
+      exact Finset.mem_union_right _ hp
+  · intro e he a0 ha0
+    rfl
+  · intro d hd
+    rfl
+  · intro t ht
+    have hr:=(actualExplicitMasterTraceMandatoryQueryRawZJan02 anchor σ ls o ho
+      (.inr (.inr (.inl t))) ht).1
+    change actualOldNativeRawReverseLikelihoodKey432 G (A.rawNative zc) a b t=
+      actualOldNativeRawReverseLikelihoodKey432 G (Aintact.rawNative z) a b t
+    apply actualMandatoryLikelihoodRawReplayJan02 G
+    intro l hl
+    apply hRaw l (hr _ ?_)
+    rcases t with ⟨y,ot⟩
+    cases ot <;> exact hl
+  · intro pr hp
+    have hq:=actualExplicitMasterTraceMandatoryQueryRawZJan02 anchor σ ls o ho
+      (.inr (.inr (.inr pr))) hp
+    change actualOldOwnerProfileValue432 (X zc actualFirstIdentityChannel432)
+      χowner rho δ W cchart Sf Sn covered (actualOldIncomingFlagBad432 (A.rawNative zc) v.t)
+      (actualActiveLink sites C.gaugeStep.L r Tree) (actualOldOccupiedHeldPhysicalRadius432 A zc) pr =
+      actualOldOwnerProfileValue432 (Xf z actualFirstIdentityChannel432)
+      χowner rho δ W cchart Sf Sn covered (actualOldIncomingFlagBad432 (Aintact.rawNative z) v.t)
+      (actualActiveLink sites C.gaugeStep.L r Tree) (actualOldOccupiedHeldPhysicalRadius432 Aintact z) pr
+    apply actualMandatoryProfileReplayJan02
+    · rfl
+    · intro f hf
+      subst pr
+      -- X identity-channel physical raw group, literal registered face.
+      change plaquetteGroup (actualOldOrdinarySignedNativeField432 N C.cutF (A.rawNative zc)
+        actualFirstIdentityChannel432) f.1 (orderedFaceAxis f.2 0) (orderedFaceAxis f.2 1)=
+        plaquetteGroup (actualOldOrdinarySignedNativeField432 N C.cutF (Aintact.rawNative z)
+        actualFirstIdentityChannel432) f.1 (orderedFaceAxis f.2 0) (orderedFaceAxis f.2 1)
+      rw [actualOldOrdinarySignedNativeFieldIdentity432,actualOldOrdinarySignedNativeFieldIdentity432]
+      have hr:∀l∈rawFacePhysicalReads432 (f.1,orderedFaceAxis f.2 0,orderedFaceAxis f.2 1),
+          A.rawNative zc l=Aintact.rawNative z l:=fun l hl=>hRaw l (hq.1 hl)
+      unfold plaquetteGroup
+      rw [hr _ (by simp [rawFacePhysicalReads432]),hr _ (by simp [rawFacePhysicalReads432]),
+        hr _ (by simp [rawFacePhysicalReads432]),hr _ (by simp [rawFacePhysicalReads432])]
+    · intro b0 hb0
+      subst pr
+      have hr:∀l∈rawBondCompleteReads432 G b0,A.rawNative zc l=Aintact.rawNative z l:=
+        fun l hl=>hRaw l (hq.1 hl)
+      have hQ:rawPredictor432 G (A.rawNative zc) a b hδ b0=
+          rawPredictor432 G (Aintact.rawNative z) a b hδ b0:=
+        (rawBondAndLikelihoodReadEq432 G (A.rawNative zc) (Aintact.rawNative z) a b hδ b0 hr).1
+      change actualOldOrdinarySignedNativeField432 M C.cutC V actualFirstIdentityChannel432 b0 *
+        (actualOldOrdinarySignedNativeField432 M C.cutC (rawPredictor432 G (A.rawNative zc) a b hδ)
+          actualFirstIdentityChannel432 b0)⁻¹=
+        actualOldOrdinarySignedNativeField432 M C.cutC V actualFirstIdentityChannel432 b0 *
+        (actualOldOrdinarySignedNativeField432 M C.cutC (rawPredictor432 G (Aintact.rawNative z) a b hδ)
+          actualFirstIdentityChannel432 b0)⁻¹
+      simp only [actualOldOrdinarySignedNativeFieldIdentity432,hQ]
+    · intro x hx hcovered
+      subst pr
+      exact actualOldIncomingFlagCompleteReadEq432 (A.rawNative zc) (Aintact.rawNative z) v.t x
+        (fun l hl=>hRaw l (hq.1 hl))
+    · intro e he hact
+      subst pr
+      let q:Link N.val×Fin 3:=(e,0)
+      have hqA:q∈actualOldOrdinaryActiveCols432 N M C.gaugeStep.L sites r Tree:=by
+        simp [actualOldOrdinaryActiveCols432,q,hact]
+      let i:Act:=⟨q,hqA⟩
+      have hi:i∈actualExplicitMasterTraceZJan02 anchor σ ls:=by
+        apply hq.2
+        -- Default coordinate link is {e}; exact physical used
+        -- preimage includes every genuine active color.
+        simp [actualExplicitMasterMandatoryQueryCoreJan02,actualOldCurrentDefaultCoordinateLink432,
+          actualOldCurrentPhysicalCoordinateUsed432,actualOldUsedCoordinates_mem432,i,q]
+      apply actualExplicitMasterFullHeldRadiusEqJan02 anchor σ z e
+      intro j hj
+      exact actualExplicitMasterTraceUsedSubsetJan02 anchor σ ls
+        ((actualOldUsedColorSaturationMem432 _ _ _ j).mpr (Or.inr ⟨i,hi,by simpa [hj]⟩))
+    · intro e he hact
+      subst pr
+      let q:Link N.val×Fin 3:=(e,0)
+      have hqA:q∈actualOldOrdinaryActiveCols432 N M C.gaugeStep.L sites r Tree:=by
+        simp [actualOldOrdinaryActiveCols432,q,hact]
+      let i:Act:=⟨q,hqA⟩
+      have hi:i∈actualExplicitMasterTraceZJan02 anchor σ ls:=by
+        apply hq.2
+        simp [actualExplicitMasterMandatoryQueryCoreJan02,actualOldCurrentDefaultCoordinateLink432,
+          actualOldCurrentPhysicalCoordinateUsed432,actualOldUsedCoordinates_mem432,i,q]
+      apply actualExplicitMasterFullHeldRadiusEqJan02 anchor σ z e
+      intro j hj
+      exact actualExplicitMasterTraceUsedSubsetJan02 anchor σ ls
+        ((actualOldUsedColorSaturationMem432 _ _ _ j).mpr (Or.inr ⟨i,hi,by simpa [hj]⟩))
+  · rfl
+
+/-- Each original mandatory B owner occurs in exactly one
+true selected component. This uses the actual B gas key's
+component membership, not an arbitrary anchor of an owner
+profile or split region. -/
+theorem actualExplicitMasterBranchOwnerRosterJan02(p:GB)
+    (hp:p∈allGlobal)(ha:(GlobalTable p).table.admissible)
+    (a:actualExplicitMasterAnchorRosterJan02 p)(o:Bset):
+    o.val∈actualExplicitMasterLocalOwnersJan02 a.val
+      (actualExplicitMasterAnchorSignatureJan02 p a.val)
+      (actualExplicitMasterBranchLocalRecordJan02 p hp ha a)↔
+    actualOldGlobalFullOwnerGasKey432 sites r mult Kset O o∈
+      (actualExplicitMasterAnchorSignatureJan02 p a.val).members:=by
+  unfold actualExplicitMasterLocalOwnersJan02
+  rw [actualOldGammaFullOwnerMem432 sites r mult Kset O C.gaugeStep.L C.cutF _ _ o,
+    actualExplicitMasterReboundMembersJan02]
+
+/-- Actual whole owner product on the full physical draw is
+exactly the product over the true local owners on their local
+draw restrictions. A split region never duplicates a B factor. -/
+theorem actualExplicitMasterBranchOwnerProductFullJan02(p:GB)
+    (hp:p∈allGlobal)(ha:(GlobalTable p).table.admissible)(z:Aintact.used→ℝ):
+    (∏o∈Bset,actualOldReverseSelectedOwnerFactor432 OG actualExplicitFullIntactOwnerValuesJan02 β o z)=
+    ∏a:actualExplicitMasterAnchorRosterJan02 p,
+      ∏o∈actualExplicitMasterLocalOwnersJan02 a.val
+        (actualExplicitMasterAnchorSignatureJan02 p a.val)
+        (actualExplicitMasterBranchLocalRecordJan02 p hp ha a),
+        actualOldReverseSelectedOwnerFactor432 OG
+          (actualExplicitMasterLocalOwnerValuesJan02 a.val (actualExplicitMasterAnchorSignatureJan02 p a.val))
+          β o (actualExplicitFullIntactRestrictJan02 a.val (actualExplicitMasterAnchorSignatureJan02 p a.val) z):=by
+  classical
+  let S:=fun a:actualExplicitMasterAnchorRosterJan02 p=>
+    actualExplicitMasterLocalOwnersJan02 a.val (actualExplicitMasterAnchorSignatureJan02 p a.val)
+      (actualExplicitMasterBranchLocalRecordJan02 p hp ha a)
+  let f:=fun o=>actualOldReverseSelectedOwnerFactor432 OG actualExplicitFullIntactOwnerValuesJan02 β o z
+  have hsub:∀a,S a⊆Bset:=by
+    intro a
+    exact actualOldGammaFullOwners_subset432 sites r mult Kset O C.gaugeStep.L C.cutF _ _
+  have hcover:Finset.univ.biUnion S=Bset:=by
+    ext o
+    constructor
+    · intro ho
+      obtain ⟨a,_,hm⟩:=Finset.mem_biUnion.mp ho
+      exact hsub a hm
+    · intro ho
+      let o0:Bset:=⟨o,ho⟩
+      obtain ⟨a,ha',hk⟩:=actualExplicitMasterCanonicalKeyAnchorJan02 p
+        (actualOldGlobalFullOwnerGasKey432 sites r mult Kset O o0)
+      exact Finset.mem_biUnion.mpr ⟨⟨a,ha'⟩,Finset.mem_univ _,
+        (actualExplicitMasterBranchOwnerRosterJan02 p hp ha ⟨a,ha'⟩ o0).mpr hk⟩
+  have hd:∀a∈(Finset.univ:Finset (actualExplicitMasterAnchorRosterJan02 p)),
+      ∀b∈(Finset.univ:Finset (actualExplicitMasterAnchorRosterJan02 p)),a≠b→Disjoint (S a) (S b):=by
+    intro a _ b _ hab
+    apply Finset.disjoint_left.mpr
+    intro o hoa hob
+    let o0:Bset:=⟨o,hsub a hoa⟩
+    let k:=actualOldGlobalFullOwnerGasKey432 sites r mult Kset O o0
+    have hka: k∈(actualExplicitMasterAnchorSignatureJan02 p a.val).members:=
+      (actualExplicitMasterBranchOwnerRosterJan02 p hp ha a o0).mp hoa
+    have hkb: k∈(actualExplicitMasterAnchorSignatureJan02 p b.val).members:=
+      (actualExplicitMasterBranchOwnerRosterJan02 p hp ha b o0).mp hob
+    have heA:=actualExplicitGlobalComponentAnchorEqOfMemJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) a.val k hka
+    have heB:=actualExplicitGlobalComponentAnchorEqOfMemJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) b.val k hkb
+    apply hab
+    apply Subtype.ext
+    exact Option.some.inj ((Finset.mem_filter.mp a.property).2.symm.trans
+      (heA.trans (heB.symm.trans (Finset.mem_filter.mp b.property).2)))
+  change (∏o∈Bset,f o)=_
+  rw [←hcover,Finset.prod_biUnion hd]
+  apply Finset.prod_congr rfl
+  intro a _
+  apply Finset.prod_congr rfl
+  intro o ho
+  exact (actualExplicitMasterTraceOwnerFactorFullJan02 a.val
+    (actualExplicitMasterAnchorSignatureJan02 p a.val)
+    (actualExplicitMasterBranchLocalRecordJan02 p hp ha a) z o ho).symm
+
 theorem actualExplicitMasterTraceOwnerBaseLocalJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
     (z z':(Aσ anchor σ).used→ℝ)

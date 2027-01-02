@@ -83,5 +83,65 @@ theorem actualMandatoryOwnerReplayJan02(o:Own)
       (fun t ht=>htag t (ht ▸ hl))
       (fun p hp=>hpr p (hp ▸ hl))
   · simp only [actualFrozenValue,hsg]
+section Cross
+variable {ι':Type}[Fintype ι'][DecidableEq ι']
+variable (V':ActualOwnerValues (Z:=ι'→ℝ)(F:=F)(B:=B)(C:=C)(K:=K)
+  (A:=A)(H:=H)(De:=De)(Tag:=Tag)(Pr:=Pr))(z':ι'→ℝ)
+theorem actualMandatoryKeyCrossReplayJan02(l:Mand)
+    (hraw:∀e, l=.inl e → ∀ p,e.val.2=.inl p →
+      rawValue (V.rows z e.val.1) p=rawValue (V'.rows z' e.val.1) p)
+    (hcur:∀e,l=.inl e → ∀ a,e.val.2=.inr (.inl a) →
+      V.cur z e.val.1 a=V'.cur z' e.val.1 a)
+    (hmean:∀e,l=.inl e → ∀ a,e.val.2=.inr (.inr a) →
+      V.mean z e.val.1 a=V'.mean z' e.val.1 a)
+    (hdet:∀d,l=.inr (.inl d)→V.detLog z d=V'.detLog z' d)
+    (htag:∀t,l=.inr (.inr (.inl t))→V.likelihood z t=V'.likelihood z' t)
+    (hpr:∀p,l=.inr (.inr (.inr p))→V.profile z p=V'.profile z' p):
+    actualMandatoryValue G V β l z=actualMandatoryValue G V' β l z':=by
+  classical
+  rcases l with e|d|t|p
+  · unfold actualMandatoryValue physicalMandatoryValue
+    simp only [Sum.elim_inl]
+    rcases hq:e.val.2 with p|a|a
+    · simp only [energyValue,hq]
+      rw [hraw e rfl p hq]
+    · simp only [energyValue,hq]
+      rw [hcur e rfl a hq]
+    · simp only [energyValue,hq]
+      rw [hmean e rfl a hq]
+  · simp only [actualMandatoryValue,physicalMandatoryValue,Sum.elim_inr,Sum.elim_inl]
+    rw [hdet d rfl]
+  · simp only [actualMandatoryValue,physicalMandatoryValue,Sum.elim_inr,Sum.elim_inl]
+    rw [htag t rfl]
+  · simp only [actualMandatoryValue,physicalMandatoryValue,Sum.elim_inr]
+    exact hpr p rfl
+
+theorem actualMandatoryOwnerCrossReplayJan02(o:Own)
+    (hraw:∀e, (.inl e:Mand)∈Keys o→∀p,e.val.2=.inl p→
+      rawValue (V.rows z e.val.1) p=rawValue (V'.rows z' e.val.1) p)
+    (hcur:∀e, (.inl e:Mand)∈Keys o→∀a,e.val.2=.inr (.inl a)→
+      V.cur z e.val.1 a=V'.cur z' e.val.1 a)
+    (hmean:∀e, (.inl e:Mand)∈Keys o→∀a,e.val.2=.inr (.inr a)→
+      V.mean z e.val.1 a=V'.mean z' e.val.1 a)
+    (hdet:∀d, (.inr (.inl d):Mand)∈Keys o→V.detLog z d=V'.detLog z' d)
+    (htag:∀t, (.inr (.inr (.inl t)):Mand)∈Keys o→V.likelihood z t=V'.likelihood z' t)
+    (hpr:∀p, (.inr (.inr (.inr p)):Mand)∈Keys o→V.profile z p=V'.profile z' p)
+    (hsg:V.sg z=V'.sg z'):
+    actualOldReverseSelectedOwnerFactor432 G V β o z=
+      actualOldReverseSelectedOwnerFactor432 G V' β o z':=by
+  classical
+  unfold actualOldReverseSelectedOwnerFactor432
+  congr 1
+  · apply Finset.prod_congr rfl
+    intro l hl
+    exact actualMandatoryKeyCrossReplayJan02 G V β z V' z' l
+      (fun e he p hp=>hraw e (he ▸ hl) p hp)
+      (fun e he a ha=>hcur e (he ▸ hl) a ha)
+      (fun e he a ha=>hmean e (he ▸ hl) a ha)
+      (fun d hd=>hdet d (hd ▸ hl))
+      (fun t ht=>htag t (ht ▸ hl))
+      (fun p hp=>hpr p (hp ▸ hl))
+  · simp only [actualFrozenValue,hsg]
+end Cross
 end
 end XuGap.ActualGeneratedComponentIntegrated851
