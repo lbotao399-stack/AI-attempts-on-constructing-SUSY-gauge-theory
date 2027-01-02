@@ -1,0 +1,2 @@
+# Actual same canonical held installed owner support (B1 p188)
+ActualOldNativeCanonicalOwnerChartSupport432 source4075b606/log89e559ec, native Lean4.32 trust0 standard3 exit0; independent B7 peer ACCEPT. Same literal installed canonical ownerTotal with A0/Win, actual Uheld and true fixed physical tag/tree/sector inputs; nonzero total forces all actual active broad profiles and true held Pauli hemisphere under original cchart*t>0 and chart width bound. No independent fitted chart support, measure or energy price; exact full normalized integral separate.

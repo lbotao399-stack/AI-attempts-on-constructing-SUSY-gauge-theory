@@ -1,0 +1,15 @@
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalBlockEntryLe432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalBlockNormNonneg432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalPricedBlockSum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalBlockRowMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalBlockColumnMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
