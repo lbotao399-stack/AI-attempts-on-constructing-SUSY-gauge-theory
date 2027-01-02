@@ -1,0 +1,53 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-03T00:38:29+08:00
+Input main c7cbd1ba41303955bf30ea06197840919330f2d8 plus the 322 preceding thin modules at b8d5c113db176721a5c5cafc27b22a138b2b6ec9
+Formal assembly 42f7a7c53f36b457914ee117de7a1a465633b998
+2201 upstream sources and verified object files, all direct dependency lists checked
+28 new modules, 1 import and query file, two separate output directories
+100 theorems, 26 definitions and three abbreviations
+129 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 d08350b25b86904646bef6fcb15216d6c4315c45dec53a982c8a1c68711d4866
+c0bf4a129a784bacd2af72dbc9cf907275f745e43b275909a28a77c447fe3227 MODULES.sha256
+dfa72c8174bc9f091a638e4ed99ef02c116415ddf0e577d3cd1506fd9a081f75 declarations.tsv
+70a9cba344d65d0fb84920458ce48e117790c8f7fa3032bc3a99bc1a7bd8d3ce upstream.tsv
+34d995bcf0dc844fd853622de6ab74170e1695c25291ef9327b03d086f5ede77 outputs.sha256
+4f60b9b8916f270c761184a801b6e535f2aca5ef21d8ae56821287ec084eca1b upstream-objects.sha256
+aff89757449f4693fcb6dcb93e9496b8d218f1ee589b0bda6f5dbe04a56c6a5d axioms.json
+96bfbcd93ffd847b119ac5a9725f455150c33517152aba4baf488c4e3f489a55 verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetThinColours/Root 2027-01-03T00:38:34+08:00
+ok TargetThinColours/Chirality 2027-01-03T00:38:39+08:00
+ok TargetThinColours/Singlet 2027-01-03T00:38:42+08:00
+ok TargetThinColours/Algebra 2027-01-03T00:38:46+08:00
+ok TargetThinColours/Tagged 2027-01-03T00:38:50+08:00
+ok TargetThinColours/Radius 2027-01-03T00:38:53+08:00
+ok TargetThinColours/Uniform 2027-01-03T00:38:57+08:00
+ok TargetThinColours/Local 2027-01-03T00:39:00+08:00
+ok TargetThinColours/Physical 2027-01-03T00:39:04+08:00
+ok TargetThinColours/Source 2027-01-03T00:39:07+08:00
+ok TargetThinColours/Three 2027-01-03T00:39:11+08:00
+ok TargetThinColours/Power 2027-01-03T00:39:16+08:00
+ok TargetThinColours/Fibres 2027-01-03T00:39:20+08:00
+ok TargetThinColours/Index 2027-01-03T00:39:24+08:00
+ok TargetThinColours/Concatenate 2027-01-03T00:39:27+08:00
+ok TargetThinColours/Packing 2027-01-03T00:39:31+08:00
+ok TargetThinColours/Evaluation 2027-01-03T00:39:35+08:00
+ok TargetThinColours/Ordered 2027-01-03T00:39:39+08:00
+ok TargetThinColours/Original 2027-01-03T00:39:42+08:00
+ok TargetThinColours/Gain 2027-01-03T00:39:46+08:00
+ok TargetThinColours/Inflate 2027-01-03T00:39:50+08:00
+ok TargetThinColours/Absolute 2027-01-03T00:39:53+08:00
+ok TargetThinColours/Live 2027-01-03T00:39:57+08:00
+ok TargetThinColours/Envelope 2027-01-03T00:40:01+08:00
+ok TargetThinColours/Masks 2027-01-03T00:40:05+08:00
+ok TargetThinColours/Optimal 2027-01-03T00:40:08+08:00
+ok TargetThinColours/Witness 2027-01-03T00:40:12+08:00
+ok TargetThinColours/Array 2027-01-03T00:40:16+08:00
+ok CheckThinColours 2027-01-03T00:40:19+08:00
+byte-exact
+Cold verification finished 2027-01-03T00:40:21+08:00
+Independent process, leanchecker -v --fresh CheckThinColours
+replaying CheckThinColours with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 22:54.47
+Maximum resident set size (kbytes): 9001672
+Exit status: 0
+Replay and integrity verification finished 2027-01-03T01:01:05+08:00
