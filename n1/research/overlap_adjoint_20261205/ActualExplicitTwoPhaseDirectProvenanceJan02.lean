@@ -1,3 +1,9 @@
+import ActualCorrectedPostSignedAxialChordJan02
+import ActualOldSignedPhysicalFaceIncident432
+import ActualExplicitPostCommonFineIntactJan02
+import ActualExplicitPostRadialEndpointJan02
+import ActualCorrectedPostCompactLogEndpointJan02
+import ActualCorrectedPostGroupedCovarianceJan02
 import ActualOldNativeLiteralT0Tags432
 import ActualCorrectedPostIntactRepairJan02
 import ActualExplicitSelectedScoreFactorsJan02
@@ -2210,6 +2216,105 @@ def actualExplicitMasterPostClassificationQueryRoleJan02(u:PostRole):Finset (Nat
     Finset.univ.filter (fun x=>∃y∈actualExplicitMasterPostRectangleRoleJan02 u,dist x y≤620*r)
     else ∅
 
+/-- Actual complete remote donor controls every true full
+physical fine read on the selected short role. Non-tree
+links appear in the literal required roster, while tree
+links are never frozen in the original definition. -/
+theorem actualExplicitMasterPostFullFineNoFrozenJan02(u:PostRole)(hr:0≤r)
+    (h:actualExplicitMasterPostShortRoleJan02 u=true)
+    (e:Link N.val)(he:e∈actualExplicitMasterPostFullFineRoleJan02 u):
+    actualFrozenLink sites C.gaugeStep.L r Tree e=false:=by
+  have hremote:actualOldWholeSiteCompleteRemote432 C.gaugeStep.L sites r Tree
+      actualExplicitMasterPostRemoteRecipeRoleJan02 ⟨u,0⟩=true:=by
+    unfold actualExplicitMasterPostShortRoleJan02 at h
+    split at h
+    · exact h
+    · simp at h
+  by_cases ht:Tree e=false
+  · have hquery:=actualOldWholeSiteRequiredNonTreeFreezeQueried432 C.gaugeStep.L r
+      actualExplicitMasterPostRemoteRecipeRoleJan02 ⟨u,0⟩ e
+      (by exact Finset.mem_filter.mpr ⟨he,ht⟩) hr
+    have hh:=of_decide_eq_true hremote
+    exact hh.2 e hquery
+  · have ht1:Tree e=true:=Bool.eq_true_of_not_eq_false ht
+    simp [actualFrozenLink,ht1]
+
+theorem actualExplicitMasterPostRemoteNoSeedJan02(u:PostRole)
+    (h:actualExplicitMasterPostShortRoleJan02 u=true):
+    Disjoint (actualOldWholeSiteRemote600Read432 C.gaugeStep.L r
+      actualExplicitMasterPostRemoteRecipeRoleJan02 ⟨u,0⟩)
+      (actualOldWholeSiteActualSeedSites432 sites):=by
+  unfold actualExplicitMasterPostShortRoleJan02 at h
+  split at h
+  · exact (of_decide_eq_true h).1
+  · simp at h
+
+/-- A real successful complete-remote short rectangle is free
+of every actual coarse Bad(V) seed. Reuse original identity
+physical face declaration, not a separate smooth gauge field. -/
+theorem actualExplicitMasterPostCoarseGoodRectangleJan02(u:PostRole)
+    (hr:0≤r)(htc:0≤v.tc)(hs:actualExplicitMasterPostShortRoleJan02 u=true)
+    (hBad:BadSelected=actualExplicitMasterRawBadSitesJan02)
+    (hSites:∀s0:Seed,sites s0=seedSitesActual (seedIso s0))
+    (x:Site M.val)(hx:toNativeSite x∈actualExplicitMasterPostRectangleRoleJan02 u):
+    ∀i j:Fin 4,chord (plaquetteGroup V x i j)≤v.tc:=by
+  classical
+  have hlen:actualExplicitMasterPostLengthEligibleRoleJan02 u=true:=by
+    unfold actualExplicitMasterPostShortRoleJan02 at hs
+    split at hs
+    · assumption
+    · simp at hs
+  let H:=actualOldWholeSiteRemote600Read432 C.gaugeStep.L r
+    actualExplicitMasterPostRemoteRecipeRoleJan02 ⟨u,0⟩
+  have hH:toNativeSite x∈H:=by
+    unfold H actualOldWholeSiteRemote600Read432
+    apply Finset.mem_filter.mpr
+    refine ⟨Finset.mem_univ _,toNativeSite x,?_,?_⟩
+    · unfold actualOldWholeSiteRemoteTestCore432
+      exact Finset.mem_union_left _ (Finset.mem_union_left _
+        (Finset.mem_union_right _ (by simpa [actualExplicitMasterPostRemoteRecipeRoleJan02,hlen] using hx)))
+    · rw [dist_self];linarith
+  apply actualOldNativeOrderedPlaquetteChord432 V x v.tc htc
+  intro i j hij
+  let q:RegisteredFace M.val:=(x,⟨{i,j},Finset.card_pair (ne_of_lt hij)⟩)
+  have haxes:orderedFaceAxis q.2 0=i ∧ orderedFaceAxis q.2 1=j:=by
+    constructor
+    · simp [q,orderedFaceAxis,Finset.min'_pair,min_eq_left hij.le]
+    · simp [q,orderedFaceAxis,Finset.max'_pair,max_eq_right hij.le,
+        show (1:Fin 2)≠0 by decide]
+  have hq:=actualExplicitMasterRawBadClearanceJan02 hBad hSites H
+    (actualExplicitMasterPostRemoteNoSeedJan02 u hs) q hH
+  change chord (plaquetteGroup
+    (actualOldOrdinarySignedNativeField432 M C.cutC V actualFirstIdentityChannel432)
+      x (orderedFaceAxis q.2 0) (orderedFaceAxis q.2 1))≤v.tc at hq
+  rw [actualOldOrdinarySignedNativeFieldIdentity432,haxes.1,haxes.2] at hq
+  exact hq
+
+/-- The actual centered signed suffix geometry, with explicit
+lower face bases and actual prefix/adjacent transport identity,
+directly reads the genuine successful no-Bad rectangle.
+The remaining route arithmetic receipt is geometric only. -/
+theorem actualExplicitMasterPostSignedAxialChordJan02(u:PostRole)
+    (hr:0≤r)(htc:0≤v.tc)(hs:actualExplicitMasterPostShortRoleJan02 u=true)
+    (hBad:BadSelected=actualExplicitMasterRawBadSitesJan02)
+    (hSites:∀s0:Seed,sites s0=seedSitesActual (seedIso s0))
+    (e:Link M.val)(prefix tail:List Step)
+    (hx:endSigned (actualExplicitMasterPostHullRoleJan02 u).anchor (prefix++tail)=e.1)
+    (hOld:(actualExplicitMasterPostHullRoleJan02 u).route e.1=prefix++tail)
+    (hNew:actualCOuterFrame (actualExplicitMasterPostHullRoleJan02 u) V (advance e.1 e.2)=
+      signedTransport V (actualExplicitMasterPostHullRoleJan02 u).anchor (prefix++(.inl e.2)::tail))
+    (hFaces:∀q∈actualCorrectedSignedSuffixFacesJan02
+      (endSigned (actualExplicitMasterPostHullRoleJan02 u).anchor prefix) tail,
+      toNativeSite q.1∈actualExplicitMasterPostRectangleRoleJan02 u):
+    chord (actualCOuterCoarseGroup (actualExplicitMasterPostHullRoleJan02 u) V e)≤
+      2*v.tc*tail.length:=by
+  exact actualCorrectedSignedAxialEdgeChordJan02 V
+    (actualCOuterFrame (actualExplicitMasterPostHullRoleJan02 u) V)
+    (actualExplicitMasterPostHullRoleJan02 u).anchor e.1 e.2 prefix tail hx
+    (by simp [actualCOuterFrame,hOld]) hNew v.tc htc
+    (fun q hq=>actualExplicitMasterPostCoarseGoodRectangleJan02 u hr htc hs hBad hSites
+      q.1 (hFaces q hq) e.2 q.2)
+
 -- Complete original selected/negative seed queries, nested
 -- incident fine-link freeze and physical forest tag reads.
 -- A negative Sf/Sn bit is not converted to a numerical U read.
@@ -2525,7 +2630,7 @@ local notation "postLiftWidth"=>((2*⌈postRect*r⌉₊+2:ℕ):ℝ)
 local notation "postLiftRadius"=>((⌈postRect*r⌉₊+2:ℕ):ℝ)
 local notation "postOuterRadius"=>actualCOuterRadius CLout dOut r v
 local notation "actualPostDelayLegal"=>
-  0<C0F ∧ 0<C0C ∧ 0<v.t ∧ 0<v.tc ∧ 0<cchart ∧ 0<d0 ∧
+  0<C0F ∧ 0<C0C ∧ 0<v.t ∧ 0<v.tc ∧ 0<cchart ∧ 0<d0 ∧ d0<1 ∧
   2*cchart*v.t+6*postLiftWidth*v.tc≤capF ∧
   6*postLiftWidth*v.tc≤capC ∧
   2*cchart*v.t≤d0 ∧
@@ -3313,6 +3418,18 @@ theorem actualExplicitMasterPostDirectTokenClosureJan02(anchor:Key)(σ:Signature
     · exact (Finset.mem_filter.mp hp).2.1
   exact h0.trans (actualExplicitComponentRawIncludedJan02 DMn SLMn mult sites r Kset O
     C.gaugeStep.L C.cutF globalOrder allGlobal GlobalTable anchor σ p k hp hk)
+
+/-- The same true direct physical token is also in the
+original full fine input set used by CompleteRemote. Thus
+the repair owner/column closure uses the actual nofrozen
+test, not an independent hypothesized local regular field. -/
+theorem actualExplicitMasterPostDirectTokenFullFineJan02(u:PostRole)
+    (t:Read)(ht:t∈postDirectTokens u):
+    fixedRoleRawReads RF C.forest t⊆actualExplicitMasterPostFullFineRoleJan02 u:=by
+  unfold actualExplicitMasterPostFullFineRoleJan02
+  apply fixedRoleRaw_subset_original
+  unfold actualExplicitMasterPostPhysicalReadsRoleJan02 actualExplicitMasterPostOriginalReadsRoleJan02
+  simp [ht,List.mem_append]
 
 theorem actualExplicitFullIntactRawLocalJan02(anchor:Key)(σ:Signature)
     (z:Aintact.used→ℝ)(e:Link N.val)(he:e∈actualExplicitGlobalMasterClassRawJan02 anchor σ):
@@ -5155,6 +5272,32 @@ theorem actualExplicitMasterPostRadialFineZeroJan02(anchor:Key)(σ:Signature)(u:
   rw [h0,actualOldFrameExpGroupZero432]
   simp [centeredReplica]
 
+/-- Same literal declared numerical hull at radial endpoint 1.
+Coarse link equality is the actual protected log RIGHT inverse.
+Fine equality uses actual common replica and the actual real
+adjoint exponential, on the actual nonfrozen held input. -/
+theorem actualExplicitMasterPostCoarseEndpointAtJan02(u:PostRole)(e:Link M.val)
+    (he:e∈(actualExplicitMasterPostHullRoleJan02 u).coarse)
+    (hc:chord (actualCOuterCoarseGroup (actualExplicitMasterPostHullRoleJan02 u) V e)<1):
+    actualExplicitMasterPostRadialCoarseJan02 u 1 e=
+      actualCOuterCoarseGroup (actualExplicitMasterPostHullRoleJan02 u) V e:=
+  actualExplicitPostCoarseEndpointAtJan02 _ V e he hc
+
+theorem actualExplicitMasterPostFineEndpointAtJan02(anchor:Key)(σ:Signature)
+    (u:PostRole)(z:(Aσ anchor σ).used→ℝ)(e:Link N.val)
+    (he:e∈(actualExplicitMasterPostHullRoleJan02 u).fine)
+    (hnofrozen:(Aσ anchor σ).frozen e=false)
+    (hc:∀q∈(actualExplicitMasterPostHullRoleJan02 u).coarse,
+      chord (actualCOuterCoarseGroup (actualExplicitMasterPostHullRoleJan02 u) V q)<1):
+    actualExplicitMasterPostRadialFineJan02 anchor σ u z 1 e=
+      gaugeFrame (fun x=>actualCOuterFrame (actualExplicitMasterPostHullRoleJan02 u) V
+        (physicalParent C.gaugeStep.L x)) ((Aσ anchor σ).rawNative z) e:=by
+  apply actualExplicitPostFineEndpointAtJan02 _ _ _ _ z C.hNM e he hnofrozen rfl hc
+  intro q hq hcross
+  change _∈actualCorrectedPostDirectCoarseJan02 C.gaugeStep.L (postDirectTokens u)
+  unfold actualCorrectedPostDirectCoarseJan02
+  exact Finset.mem_union_right _ (actualCOuterCoarseFromFine_mem C.gaugeStep.L _ q hq hcross)
+
 /-- Actual full block original graph, at the one physical
 unmasked radial short fill. Transport the exact master path
 to the fill and undo physical endpoint frames BEFORE exposing
@@ -5408,6 +5551,14 @@ theorem actualExplicitMasterPostHardIntactActualJan02(anchor:Key)(σ:Signature)
     div_nonneg hnon (by positivity)
   exact hplateau _ (sq_nonneg _) (by nlinarith)
 
+/-- The original actual finite adjoint orthogonality already
+proved in the protected frame-exp covariance donor. -/
+theorem actualExplicitAdjColorRadiusJan02(g:SU2)(v0:Fin 3→ℝ):
+    Real.sqrt (∑c:Fin 3,(∑d:Fin 3,adjColor g c d*v0 d)^2)=
+      Real.sqrt (∑c:Fin 3,(v0 c)^2):=by
+  rw [show (∑c:Fin 3,(∑d:Fin 3,adjColor g c d*v0 d)^2)=
+      ∑c:Fin 3,(v0 c)^2 from actualOldAdjColorNorm432 g v0]
+
 /-- Exact Euclidean radius chord, extracted from the original
 proved actualFrameExpDisplacement calculation before its final
 looser l1 bound. -/
@@ -5448,6 +5599,58 @@ theorem actualExplicitFullIntactHeldRadiusJan02(z:Aintact.used→ℝ)
     simp [actualHeldCoordinate,hn]
     positivity
 
+/-- Literal protected relative log on the actual quaternion
+chart. Its radius is the true compact angle, bounded by twice
+the chord. This is the correct positive chart, not a zero
+extension evaluated offcap. -/
+theorem actualExplicitPostProtectedLogRadiusJan02(u:SU2)(h:chord u<1):
+    Real.sqrt (∑c:Fin 3,(actualProtectedRelativeLog3 u c)^2)≤2*chord u:=
+  actualCorrectedProtectedLogRadiusJan02 u h
+
+/-- Original selected short fine argument plateau on the same
+full sample. All colors retained by actual pregraph fine hull;
+orthogonal root-frame rotation leaves its radius exactly fixed. -/
+theorem actualExplicitMasterPostOuterIntactSelectedJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ)(k:Key)(hk:k∈σ.members)(z:Aintact.used→ℝ)
+    (hz:actualExplicitFullIntactProfileProductJan02 z≠0)
+    (hs:actualExplicitMasterPostLengthEligibleJan02 k=true)
+    (ht:0<cchart*v.t)(hr:0<postOuterRadius)
+    (hzero:∀a:ℝ,4≤a→χowner a=0)
+    (hplateau:∀a:ℝ,0≤a→a≤1→χowner a=1)
+    (hrFine:2*cchart*v.t≤postOuterRadius)
+    (hChart:actualCOuterCoarseChartOK (actualExplicitMasterPostHullRoleJan02 (postKey k)) V=true)
+    (hCoarse:∀e∈(actualExplicitMasterPostHullRoleJan02 (postKey k)).coarse,
+      Real.sqrt (∑c:Fin 3,(actualCOuterCoarseLog
+        (actualExplicitMasterPostHullRoleJan02 (postKey k)) V e c)^2)≤postOuterRadius):
+    actualExplicitMasterPostOuterProfileJan02 anchor σ (postKey k)
+      (actualExplicitFullIntactRestrictJan02 anchor σ z)=1:=by
+  unfold actualExplicitMasterPostOuterProfileJan02
+  apply actualCOuterProductDirectOne
+  · exact hr
+  · exact hChart
+  · intro u hu
+    exact hplateau _ (sq_nonneg _) (by have h0:=hu.1;have h1:=hu.2;nlinarith)
+  · intro a ha
+    cases a with
+    | coarse e=>
+      exact hCoarse e (by simpa [actualCorrectedPostFreshArgsJan02,actualCFreshOuterArguments] using ha)
+    | fine e=>
+      have he:e∈(actualExplicitMasterPostHullRoleJan02 (postKey k)).fine:=by
+        simpa [actualCorrectedPostFreshArgsJan02,actualCFreshOuterArguments] using ha
+      unfold actualCOuterArgumentNorm actualCOuterArgumentValue actualCOuterRotatedFineA
+      rw [actualExplicitAdjColorRadiusJan02]
+      have hA:∀c,actualCOuterHeldA (Aσ anchor σ)
+          (actualExplicitFullIntactRestrictJan02 anchor σ z) (e,c)=actualCOuterHeldA Aintact z (e,c):=by
+        intro c
+        apply actualExplicitPostHeldAReadEqJan02 (Aσ anchor σ) Aintact
+          (actualExplicitMasterPostHullRoleJan02 (postKey k)) _ _
+          rfl rfl rfl _ e he c
+        intro i hi
+        have h:=actualExplicitMasterPostClassFineUsedJan02 anchor σ p hp k hk hs i hi
+        simp [actualHeldCompletion,h,actualExplicitFullIntactRestrictJan02,actualExplicitFullIntactUsedJan02]
+      simp_rw [hA]
+      exact (actualExplicitFullIntactHeldRadiusJan02 z hz e ht hzero).trans hrFine
+
 /-- Actual local repair numerical U is the original physical
 full sample on the true complete owner closure; its weak
 gauge comes from the successful original nohole coarse lift.
@@ -5458,13 +5661,17 @@ theorem actualExplicitMasterPostIncomingRepairIntactJan02(anchor:Key)(σ:Signatu
     (hz:actualExplicitFullIntactProfileProductJan02 z≠0)(e:Link N.val)
     (he:ActualOldPhysicalRead432.incoming e∈postDirectTokens (postKey k))
     (g:Site M.val→SU2)(Tweak:ℝ)
-    (hnofrozen:∀l∈fixedRepairRawReads RF e,Aintact.frozen l=false)
+    (hr:0≤r)(hs:actualExplicitMasterPostShortRoleJan02 (postKey k)=true)
     (hCoarse:∀l∈fixedRepairRawReads RF e,
       chord (centeredReplica (n:=N.val) C.gaugeStep.L (gaugeFrame g V) l)≤Tweak)
     (ht:0<cchart*v.t)(hzero:∀a:ℝ,4≤a→χowner a=0)
     (hcap:2*cchart*v.t+Tweak≤capF):
     Vsσ anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z) e=
       Aintact.rawNative z e:=by
+  have hNoFrozen:∀l∈fixedRepairRawReads RF e,Aintact.frozen l=false:=by
+    intro l hl
+    exact actualExplicitMasterPostFullFineNoFrozenJan02 (postKey k) hr hs l
+      (actualExplicitMasterPostDirectTokenFullFineJan02 (postKey k) (.incoming e) he hl)
   have hRead:=actualExplicitMasterPostDirectTokenClosureJan02 anchor σ p hp k hk
     (.incoming e) he
   have hf:fixedRoleAgree (m:=M.val) RF C.forest
@@ -5483,8 +5690,81 @@ theorem actualExplicitMasterPostIncomingRepairIntactJan02(anchor:Key)(σ:Signatu
   exact (actualCorrectedPostFineGaugeChordJan02 C.gaugeStep.L C.hNM V g
     (Aintact.rawNative z) (actualFrameExpGroup (fun c=>actualCOuterHeldA Aintact z (l,c))) l
     (2*cchart*v.t) Tweak
-    (actualCOuterRaw_link Aintact C.gaugeStep.L V z l (hnofrozen l hm) rfl)
+    (actualCOuterRaw_link Aintact C.gaugeStep.L V z l (hNoFrozen l hm) rfl)
     hE (hCoarse l hm)).trans hcap
+
+/-- Actual inactive nonfrozen internal tree link on the one
+fixed copied physical chart is exactly identity: no active
+color is present and the literal centered replica is identity
+on noncrossing links. -/
+theorem actualExplicitMasterActualTreeOneJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ)(e:Link N.val)
+    (ha:actualActiveLink sites C.gaugeStep.L r Tree e=false)
+    (hf:(Aσ anchor σ).frozen e=false)(hc:crosses C.gaugeStep.L e.1 e.2=false):
+    (Aσ anchor σ).rawNative z e=1:=by
+  have hn:¬∃i:Act,(wMaster.loc i).1=e:=by
+    rintro ⟨i,hi⟩
+    obtain ⟨_,h⟩:=Finset.mem_filter.mp i.property
+    change actualActiveLink sites C.gaugeStep.L r Tree i.val.1=true at h
+    rw [hi,ha] at h
+    contradiction
+  rw [actualCOuterRaw_link (Aσ anchor σ) C.gaugeStep.L V z e hf rfl]
+  have hv:(fun c=>actualCOuterHeldA (Aσ anchor σ) z (e,c))=0:=by
+    funext c
+    exact actualCOuterHeldAbsentZero _ z e hn c
+  rw [hv,actualOldFrameExpGroupZero432,one_mul]
+  simp [centeredReplica,hc]
+
+/-- True original local commonFine and rawColumn links agree
+with the unaltered original physical U before applying the
+same local gauge used by the analytic radial worker. This
+uses actual forest stored-path identities, only the original
+selected hybrid repair values, and actual unchanged copy. -/
+theorem actualExplicitMasterPostCommonFineIntactAtJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ)(e:Link N.val)
+    (hTree:∀l∈storedPathRead (F0.root e.1) (F0.route e.1)∪
+      storedPathRead (F0.root (advance e.1 e.2)) (F0.route (advance e.1 e.2)),
+      actualActiveLink sites C.gaugeStep.L r Tree l=false ∧
+      (Aσ anchor σ).frozen l=false ∧ crosses C.gaugeStep.L l.1 l.2=false)
+    (hRepair:∀l∈completeFineRead F0 e,l∈assigned→Vsσ anchor σ z l=(Aσ anchor σ).rawNative z l)
+    (hcopy:∀l∈replicaRead (m:=M.val) C.gaugeStep.L e,Us l=V l)
+    (hnofrozen:(Aσ anchor σ).frozen e=false)
+    (hRad:actualOldOccupiedHeldPhysicalRadius432 (Aσ anchor σ) z e≤d0)
+    (hd:0<d0)(hd1:d0<1)(hχ:∀s:ℝ,s≤1→χ s=1):
+    rawColumn C.gaugeStep.L Us ((Aσ anchor σ).rawNative z) F0 d0 χ e=
+        (Aσ anchor σ).rawNative z e∧
+      maskFrozenFine C.gaugeStep.L Us ((Aσ anchor σ).rawNative z)
+        (Vsσ anchor σ z) assigned F0 d0 χ e=(Aσ anchor σ).rawNative z e:=by
+  let U:=(Aσ anchor σ).rawNative z
+  let H:=frozenHybrid assigned U (Vsσ anchor σ z)
+  have hT:∀l∈storedPathRead (F0.root e.1) (F0.route e.1)∪
+      storedPathRead (F0.root (advance e.1 e.2)) (F0.route (advance e.1 e.2)),U l=1:=by
+    intro l hl
+    obtain ⟨h0,h1,h2⟩:=hTree l hl
+    exact actualExplicitMasterActualTreeOneJan02 anchor σ z l h0 h1 h2
+  have hH:∀l∈storedPathRead (F0.root e.1) (F0.route e.1)∪
+      storedPathRead (F0.root (advance e.1 e.2)) (F0.route (advance e.1 e.2)),H l=1:=by
+    intro l hl
+    have hc:l∈completeFineRead F0 e:=by unfold completeFineRead;exact Finset.mem_insert_of_mem hl
+    by_cases ha:l∈assigned
+    · simp [H,frozenHybrid,ha,hRepair l hc ha,hT l hl]
+    · simp [H,frozenHybrid,ha,hT l hl]
+  have hU1:=actualExplicitUndoTreeIdentityJan02 U F0 e.1
+    (fun l hl=>hT l (Finset.mem_union_left _ hl))
+  have hU2:=actualExplicitUndoTreeIdentityJan02 U F0 (advance e.1 e.2)
+    (fun l hl=>hT l (Finset.mem_union_right _ hl))
+  have hH1:=actualExplicitUndoTreeIdentityJan02 H F0 e.1
+    (fun l hl=>hH l (Finset.mem_union_left _ hl))
+  have hH2:=actualExplicitUndoTreeIdentityJan02 H F0 (advance e.1 e.2)
+    (fun l hl=>hH l (Finset.mem_union_right _ hl))
+  have hclose:chord (U e*(centeredReplica C.gaugeStep.L Us e)⁻¹)≤d0:=by
+    rw [replica_read_eq C.gaugeStep.L Us V e hcopy,
+      actualCOuterRaw_link (Aσ anchor σ) C.gaugeStep.L V z e hnofrozen rfl]
+    simp only [mul_assoc,mul_inv_cancel,mul_one]
+    exact (actualExplicitPostExpChordLeRadiusJan02 _).trans hRad
+  exact ⟨actualExplicitRawColumnIntactLinkJan02 _ _ U F0 _ _ e hd hd1 hχ hU1 hU2 hclose,
+    actualExplicitMaskFrozenIntactLinkJan02 _ _ U _ assigned F0 _ _ e hd hd1 hχ
+      hU1 hU2 hH1 hH2 (hRepair e (by simp [completeFineRead])) hclose⟩
 
 -- Actual grade marker is INSIDE each original numbered label.
 -- The same one selected-copy divisor and literal physical
@@ -5653,18 +5933,22 @@ def actualExplicitMasterPostFullReceiptJan02(anchor:Key)(σ:Signature)
     (pushM:actualCorrectedGraphChannelZeroRuleJan02 (N:=M)(Read:=Read))
     (ht:0<cchart*v.t)(hzero:∀a:ℝ,4≤a→χowner a=0)
     (hplateau:∀a:ℝ,0≤a→a≤1→χowner a=1)
+    (hr:0<postOuterRadius)(hrFine:2*cchart*v.t≤postOuterRadius)
+    (hSmall:postOuterRadius<1)
+    (hShortCoarse:∀k∈σ.members,actualExplicitFullIntactProfileProductJan02 z≠0→
+      actualExplicitMasterPostShortRoleJan02 (postKey k)=true→
+      ∀e∈(actualExplicitMasterPostHullRoleJan02 (postKey k)).coarse,
+        2*chord (actualCOuterCoarseGroup (actualExplicitMasterPostHullRoleJan02 (postKey k)) V e)≤postOuterRadius)
     (graphEndpoint:∀i j q k,k∈σ.members→postKey k=some (.inl ⟨i,j,q⟩)→
       actualExplicitFullIntactProfileProductJan02 z≠0→
       actualExplicitMasterPostShortRoleJan02 (postKey k)=true→
       let x:=actualExplicitFullIntactRestrictJan02 anchor σ z
-      actualExplicitMasterPostOuterProfileJan02 anchor σ (postKey k) x=1∧
       actualExplicitMasterPostGraphRadialEntryJan02 anchor σ i j q x 1 ω=
         (actualExplicitMasterClassPostGraphRawJan02 anchor σ).coeff x i j q)
     (scalarEndpoint:∀i q k,k∈σ.members→postKey k=some (.inr ⟨i,q⟩)→
       actualExplicitFullIntactProfileProductJan02 z≠0→
       actualExplicitMasterPostShortRoleJan02 (postKey k)=true→
       let x:=actualExplicitFullIntactRestrictJan02 anchor σ z
-      actualExplicitMasterPostOuterProfileJan02 anchor σ (postKey k) x=1∧
       actualExplicitMasterPostScalarRadialEntryJan02 anchor σ i q x 1 ω=
         (actualExplicitMasterClassPostScalarRawJan02 anchor σ).coeff x i i q):
     ActualExplicitMasterPostIntactReceiptJan02 anchor σ
@@ -5677,14 +5961,47 @@ def actualExplicitMasterPostFullReceiptJan02(anchor:Key)(σ:Signature)
     split at hx
     · exact ⟨‹_›,hx⟩
     · exact False.elim (hx rfl)
+  have houter:∀k∈σ.members,actualExplicitFullIntactProfileProductJan02 z≠0→
+      actualExplicitMasterPostShortRoleJan02 (postKey k)=true→
+      actualExplicitMasterPostOuterProfileJan02 anchor σ (postKey k)
+        (actualExplicitFullIntactRestrictJan02 anchor σ z)=1:=by
+    intro k hk hz hs
+    have hlen:actualExplicitMasterPostLengthEligibleJan02 k=true:=by
+      unfold actualExplicitMasterPostShortRoleJan02 at hs
+      split at hs
+      · assumption
+      · simp at hs
+    have hc:=hShortCoarse k hk hz hs
+    have hChart:actualCOuterCoarseChartOK (actualExplicitMasterPostHullRoleJan02 (postKey k)) V=true:=by
+      unfold actualCOuterCoarseChartOK
+      apply decide_eq_true
+      intro e he
+      have hc2:=chord_sq (actualCOuterCoarseGroup (actualExplicitMasterPostHullRoleJan02 (postKey k)) V e)
+      have hn:0≤chord (actualCOuterCoarseGroup (actualExplicitMasterPostHullRoleJan02 (postKey k)) V e):=Real.sqrt_nonneg _
+      have hle:=hc e he
+      nlinarith
+    have hCoarse:∀e∈(actualExplicitMasterPostHullRoleJan02 (postKey k)).coarse,
+        Real.sqrt (∑c:Fin 3,(actualCOuterCoarseLog
+          (actualExplicitMasterPostHullRoleJan02 (postKey k)) V e c)^2)≤postOuterRadius:=by
+      intro e he
+      let u:=actualCOuterCoarseGroup (actualExplicitMasterPostHullRoleJan02 (postKey k)) V e
+      have hle:=hc e he
+      have hs':chord u<1:=by dsimp [u];linarith
+      exact (actualExplicitPostProtectedLogRadiusJan02 u hs').trans hle
+    exact actualExplicitMasterPostOuterIntactSelectedJan02 anchor σ p hp k hk z hz hlen
+      ht hr hzero hplateau hrFine hChart hCoarse
   refine {graphPushN:=pushN,graphPushM:=pushM,graphEndpoint:=?_,scalarEndpoint:=?_ ,
     hardGraph:=?_,hardScalar:=?_}
   · intro x i j q k hk hkey hx hs
     obtain ⟨rfl,hz⟩:=hpoint x hx
-    simpa [hkey] using graphEndpoint i j q k hk hkey hz (by simpa [hkey] using hs)
+    have hshort:actualExplicitMasterPostShortRoleJan02 (postKey k)=true:=by simpa [hkey] using hs
+    exact ⟨by simpa [hkey] using houter k hk hz hshort,
+      graphEndpoint i j q k hk hkey hz hshort⟩
   · intro x i q k hk hkey hx hs
     obtain ⟨rfl,hz⟩:=hpoint x hx
-    simpa [hkey] using scalarEndpoint i q k hk hkey hz (by simpa [hkey] using hs)
+    have hshort:actualExplicitMasterPostShortRoleJan02 (postKey k)=true:=by simpa [hkey] using hs
+    exact ⟨by simpa [hkey] using houter k hk hz hshort,
+      scalarEndpoint i q k hk hkey hz hshort⟩
   · intro x i j q k hk hkey hx _
     obtain ⟨rfl,hz⟩:=hpoint x hx
     simpa [hkey] using actualExplicitMasterPostHardIntactActualJan02 anchor σ p hp k hk z hz ht hzero hplateau
