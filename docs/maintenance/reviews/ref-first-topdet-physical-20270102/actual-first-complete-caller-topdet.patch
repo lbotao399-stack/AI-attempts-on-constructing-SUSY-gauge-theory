@@ -1,0 +1,54 @@
+--- ActualFirstSelectedMeasuredChartFromRaw432.lean
++++ ActualFirstSelectedMeasuredChartFromRaw432.lean
+@@ -1,3 +1,4 @@
++import ActualFirstTopDetPhysicalSelectedRole432
+ import ActualFirstGroupedEnergyRead432
+ import Step05ActualFirstRegularEnergySelectedScalarReentry432
+ import ActualFirstHeldDeterminantPhysicalBank432
+@@ -323,6 +324,46 @@
+     (z0:Z)(k:ActualFirstTrueRegularEnergyKey432 (N:=N) (M:=M)):ℂ:=
+   actualFirstRegularEnergyMayer432 G V0 sf sb β eligible z0 k
+ 
++/-- Original exact determinant required localPair query; the
++ordered determinant tails remain optional even on H200. -/
++def actualFirstTrueRequiredDetLocal432(e:FineLink N):Bool:=by
++  classical exact decide (∃s,originalFullMandatoryNear851 G.sites G.r
++    (fun _=>OriginalShortMandatoryKind851.pairedWindowLog) G.anchorsDe e s)
++
++/-- Literal structural finite top/det keep before actual selected
++variant choices. Original cover length/shape and tail reserve
++remain actual source receipts, not numerical-zero filtering. -/
++def actualFirstTrueTopDetKeep432 (coverDepth detDepth:ℕ):
++    Finset (ActualFirstTopDetScalarKey432 N):=
++  (actualTopC3StructuralKeep432 (N*2) coverDepth).disjSum
++    ((actualTopC4StructuralKeep432 (N*2) coverDepth).disjSum
++      (actualFirstDeterminantFiniteKeep432 N detDepth))
++
++/-- Actual physical first RAW top C and held determinant on same
++constructed A,D,G, raw row chosen directly from actual hard
++constants. The topMID period family is doubled by exact raw
++initializer; both Xzero supports are ORIGINAL zero-pivot-H
++transformed own supports, moved with the true affine root.
++No optional extra beta in determinant, no C charge on E again. -/
++def actualFirstTrueTopDetPhysicalScalar432
++    (topMID:ActualFlagshipWilsonTopFamily432)
++    (X3zero:ActualClassicalC3CoverKey432(N*2)×ActualStationaryHChannel→Finset(Paper.Lattice(N*2)))
++    (X4zero:ActualClassicalC4CoverKey432(N*2)×ActualStationaryHChannel→Finset(Paper.Lattice(N*2)))
++    (βunit:ℂ)
++    (eligible:Z→ActualFirstTopDetScalarKey432 N→Bool)
++    (guardHard:ActualFirstTopDetScalarKey432 N→Finset(FineLink N))
++    (hold:Z→FineLink N→ℝ)
++    (z0:Z)(k:ActualFirstTopDetScalarKey432 N):ℂ:=
++  actualFirstTopDetPhysicalSelectedScalar432 N M step.L cutN D
++    (actualFirstRawTopRow432 hard soft.γ3) topMID
++    (fun z=>actualNativeFieldToPaper (N*2) cutF (A.rawNative z))
++    βunit v.t X3zero X4zero eligible guardHard
++    ((actualFirstHeldRegularPhysicalRoster432 A).image
++      (fun e=>(siteEquiv (N*2) cutF e.1,e.2))) hold
++    (actualFirstTrueRequiredDetLocal432 step hNM cutF cutN cutOut W T
++      axialDecode member decode δF δQ Cn hard soft v a b hδ rad Sf Sn Bad r tree
++      ε hε hsmall hWeak UF aCap χ used unused y hy) z0 k
++
+ local notation "af" => actualFirstHeldUnweightedFine432 A z
+ local notation "ab" => actualFirstHeldUnweightedNoise432 A z
+ local notation "mf" => actualFirstHeldUnweightedMeanFine432 A

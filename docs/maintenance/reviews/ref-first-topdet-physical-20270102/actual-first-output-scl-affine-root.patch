@@ -1,0 +1,54 @@
+--- ActualFirstOutputSclSelectedPath432.lean
++++ ActualFirstOutputSclSelectedPath432.lean
+@@ -1,4 +1,5 @@
+ import ActualFirstChildCoverProducer432
++import ActualFirstTopPhysicalCRead432
+ import B7ActualOldOutputRawUnitSclSelectedPath432
+ import B7ActualFirstCorrectedMeasuredStationaryHeldScalar432
+ 
+@@ -34,9 +35,9 @@
+   (actualDiagonalHistory [step])
+   row.σout row.cdout row.outRoot)
+ def actualFirstOutputSclC3Record432(k:K3):ActualOrdinaryClassicalC3Record M:=
+-  actualFirstChildPrior3FromMesh432 step mesh row k
++  actualFirstPhysicalChildC3Record432 step mesh row cutC k
+ def actualFirstOutputSclC4Record432(k:K4):ActualOrdinaryClassicalC4Record M:=
+-  actualFirstChildPrior4FromMesh432 step mesh row k
++  actualFirstPhysicalChildC4Record432 step mesh row cutC k
+ variable (X3:K3→Finset (Paper.Lattice M))(X4:K4→Finset (Paper.Lattice M))
+ 
+ def actualFirstOutputSclDirect432(h:H)(p:F):ℝ:=
+@@ -49,9 +50,9 @@
+   | .inl (.inr (h,p,q,r))=>(1/384:ℂ)*
+     (actualOldNativeEllPair432 Fc (actualOldOrdinarySignedNativeField432 M cutC U h)
+       v.tc v.rsel p q r:ℂ)
+-  | .inr (.inl k)=>(actualOrdinarySclC3Kept432 (actualFirstOutputSclC3Record432 step mesh row k)
++  | .inr (.inl k)=>(actualOrdinarySclC3Kept432 (actualFirstOutputSclC3Record432 step mesh row cutC k)
+       Uphys v.tc (X3 k):ℂ)
+-  | .inr (.inr k)=>(actualOrdinarySclC4Kept432 (actualFirstOutputSclC4Record432 step mesh row k)
++  | .inr (.inr k)=>(actualOrdinarySclC4Kept432 (actualFirstOutputSclC4Record432 step mesh row cutC k)
+       Uphys v.tc (X4 k):ℂ)
+ 
+ def actualFirstOutputSclRoot432:K→Slot M
+@@ -59,17 +60,17 @@
+     (siteEquiv M cutC (actualOldSignedNativeOrientedStart432 cutC h p.1),0,0)
+   | .inl (.inr (h,p,_,_))=>slotEquiv M
+     (siteEquiv M cutC (actualOldSignedNativeOrientedStart432 cutC h p.1),0,0)
+-  | .inr (.inl k)=>slotEquiv M ((actualFirstOutputSclC3Record432 step mesh row k).root,0,0)
+-  | .inr (.inr k)=>slotEquiv M ((actualFirstOutputSclC4Record432 step mesh row k).root,0,0)
++  | .inr (.inl k)=>slotEquiv M ((actualFirstOutputSclC3Record432 step mesh row cutC k).root,0,0)
++  | .inr (.inr k)=>slotEquiv M ((actualFirstOutputSclC4Record432 step mesh row cutC k).root,0,0)
+ 
+ def actualFirstOutputSclPhysicalRead432:K→Finset (Link M.val)
+   | .inl (.inl (h,p))=>(actualOldNativeEllFaceRead432 p).image
+       (actualOldOrdinarySignedNativeStored432 cutC h)
+   | .inl (.inr (h,p,q,r))=>(actualOldNativeEllPairRead432 v.tc v.rsel p q r).image
+       (actualOldOrdinarySignedNativeStored432 cutC h)
+-  | .inr (.inl k)=>((actualClassicalC3ReadList (actualFirstOutputSclC3Record432 step mesh row k)).toFinset∪
++  | .inr (.inl k)=>((actualClassicalC3ReadList (actualFirstOutputSclC3Record432 step mesh row cutC k)).toFinset∪
+       actualTopFlagQueryReads432 (X3 k)).image (fun e=>((siteEquiv M cutC).symm e.1,e.2))
+-  | .inr (.inr k)=>((actualClassicalC4ReadList (actualFirstOutputSclC4Record432 step mesh row k)).toFinset∪
++  | .inr (.inr k)=>((actualClassicalC4ReadList (actualFirstOutputSclC4Record432 step mesh row cutC k)).toFinset∪
+       actualTopFlagQueryReads432 (X4 k)).image (fun e=>((siteEquiv M cutC).symm e.1,e.2))
+ 
+ variable (keep:Finset K)(weight:K→ℝ)(hw:∀k,0≤weight k)
