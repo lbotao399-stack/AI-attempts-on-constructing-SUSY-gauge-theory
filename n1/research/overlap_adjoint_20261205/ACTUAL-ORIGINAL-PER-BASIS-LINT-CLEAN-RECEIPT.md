@@ -1,0 +1,5 @@
+# Original actual selected Wick per-basis envelope dependency: strict lint-clean replay
+
+Native session84089, exact Lean4.32.0, singleton CPU6, `-j1 --trust=0 -DwarningAsError=true`, genuine EXIT0. Source530ec044531d968dc85aef84bbf47ebf38ac11c6. All three audits only [propext, Classical.choice, Quot.sound]; no warnings/sorryAx.
+
+The exact unchanged historical original donor receipt remains at ed1884063b9ac2072c049e86117efffb6d0bdeb9 (PASS-with-two original unused-section-variable warnings). This distinct port adds only the two corresponding omit annotations to the original direct-import body. It leaves all mathematical statements and selected original per-basis envelope/absolute mass unchanged. The weighted physical Wick strict proof source c0e6d0527ce7d829d0561e9eb136c254faa374bf previously imported the historical dependency; its exact body is now replaying after replacing only that import by this lint-clean dependency (sole native42779, source d127899cd805cc8582435cb084ac32fb460d4999). No full-master or score claim.

@@ -1,0 +1,9 @@
+'XuGap.ActualWickGeneratedBase851.actualGeneratedPerBasisEnvelope_bound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickGeneratedBase851.actualGeneratedPerBasisEnvelope_nonneg432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualWickGeneratedBase851.actualGeneratedPerBasisEnvelope_mass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
