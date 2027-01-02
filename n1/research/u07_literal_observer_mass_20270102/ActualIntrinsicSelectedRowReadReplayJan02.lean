@@ -1,5 +1,6 @@
 import ActualMandatoryAffineReplayJan02
 import ActualOldActualAffineOffsetReadAgreement432
+import B7ActualOldCrossCompletionAffineReadAgreement432
 import ActualIntrinsicNativeUsedCoordinateReplayJan02
 
 /-! Exact local numerical original selected affine L and offset
@@ -261,6 +262,108 @@ theorem actualIntrinsicSelectedFReadReplayJan02(a:Row)
           (by rw [←hpot];exact hq),zero_mul,zero_mul]
   unfold actualExplicitSelectedRowsQJan02
   rw [hsel,hoff,hsum]
+
+/-- Exact original selected-row Boolean from the full
+actual physical possible argument mask, even across
+different selected seed subtypes. -/
+theorem actualIntrinsicSelectedRowMaskReplayJan02(a:Row)
+    (hD:∀b c,a.2=.inr (b,c)→T.bond a.1 b=T'.bond a.1 b)
+    (hA:∀e∈actualOldAffinePotentialPhysical432 T cut a,
+      actualActiveLink sites C.gaugeStep.L r Tree e=
+        actualActiveLink sites' C.gaugeStep.L r Tree e):
+    sel a=sel' a:=
+  actualOldCrossAffineRowSelectionEq432 T T' cut sites sites' r Tree Tree a hD hA
+
+variable (patch:Finset Col)
+/-- Per original *possible touching* row, the actual full
+mask and protected root/coarse/frozen read registry is
+required. No requirement to compare any outside row's
+numeric offset or an inactive column's raw L. -/
+structure ActualIntrinsicWindowRowSourceReplayJan02 where
+  potentialLocal:∀a:Row,∀x∈patch,
+    x.1∈actualOldAffinePotentialPhysical432 T cut a↔
+      x.1∈actualOldAffinePotentialPhysical432 T' cut a
+  bond:∀a:Row,(∃x∈patch,actualActiveLink sites C.gaugeStep.L r Tree x.1=true∧
+    x.1∈actualOldAffinePotentialPhysical432 T cut a)→
+    ∀b c,a.2=.inr (b,c)→T.bond a.1 b=T'.bond a.1 b
+  mask:∀a:Row,(∃x∈patch,actualActiveLink sites C.gaugeStep.L r Tree x.1=true∧
+    x.1∈actualOldAffinePotentialPhysical432 T cut a)→
+    ∀e∈actualOldAffinePotentialPhysical432 T cut a,
+      actualActiveLink sites C.gaugeStep.L r Tree e=
+        actualActiveLink sites' C.gaugeStep.L r Tree e
+  frozen:∀a:Row,(∃x∈patch,actualActiveLink sites C.gaugeStep.L r Tree x.1=true∧
+    x.1∈actualOldAffinePotentialPhysical432 T cut a)→
+    ∀e∈actualOldAffinePotentialPhysical432 T cut a,
+      actualFrozenLink sites C.gaugeStep.L r Tree e=
+        actualFrozenLink sites' C.gaugeStep.L r Tree e
+  Lcopy:∀a:Row,∀x∈patch,actualActiveLink sites C.gaugeStep.L r Tree x.1=true→
+    x.1∈actualOldAffinePotentialPhysical432 T cut a→sel a=true→
+    ∀e∈(actualOldAffineLRead432 T cut a x).copied,U e=U' e
+  Fcopy:∀a:Row,(∃x∈patch,actualActiveLink sites C.gaugeStep.L r Tree x.1=true∧
+    x.1∈actualOldAffinePotentialPhysical432 T cut a)→sel a=true→
+    ∀e∈(actualOldAffineFRead432 T C.cutC cut sites r Tree v.tc v.rsel a).copied,U e=U' e
+  Fheld:∀a:Row,(∃x∈patch,actualActiveLink sites C.gaugeStep.L r Tree x.1=true∧
+    x.1∈actualOldAffinePotentialPhysical432 T cut a)→sel a=true→
+    ∀e∈(actualOldAffineFRead432 T C.cutC cut sites r Tree v.tc v.rsel a).held,V e=V' e
+  Ffrozen:∀a:Row,(∃x∈patch,actualActiveLink sites C.gaugeStep.L r Tree x.1=true∧
+    x.1∈actualOldAffinePotentialPhysical432 T cut a)→sel a=true→
+    ∀e∈(actualOldAffineFRead432 T C.cutC cut sites r Tree v.tc v.rsel a).frozen,UF e=UF' e
+  Fqbar:∀a:Row,(∃x∈patch,actualActiveLink sites C.gaugeStep.L r Tree x.1=true∧
+    x.1∈actualOldAffinePotentialPhysical432 T cut a)→sel a=true→
+    ∀e∈(actualOldAffineFRead432 T C.cutC cut sites r Tree v.tc v.rsel a).qbar,Qcopy e=Qcopy' e
+
+variable (Hsrc:ActualIntrinsicWindowRowSourceReplayJan02 P V V' T T' v cut Qcopy Qcopy'
+  sites sites' r UF UF' patch)
+
+/-- Exactly the active-patch L antecedent needed by the
+original masked Gram, discharged from actual potential and
+real local physical source reads. -/
+theorem actualIntrinsicWindowActiveLReplayJan02(x:Col)(hx:x∈patch)
+    (ha:actualActiveLink sites C.gaugeStep.L r Tree x.1=true)(a:Row):
+    A.L a x=A'.L a x:=by
+  by_cases hp:x.1∈actualOldAffinePotentialPhysical432 T cut a
+  · have htouch:∃u∈patch,actualActiveLink sites C.gaugeStep.L r Tree u.1=true∧
+      u.1∈actualOldAffinePotentialPhysical432 T cut a:=⟨x,hx,ha,hp⟩
+    have hd:=Hsrc.bond a htouch
+    have hs:=actualIntrinsicSelectedRowMaskReplayJan02 P V V' T T' cut sites sites' r a hd
+      (Hsrc.mask a htouch)
+    by_cases hsel:sel a=true
+    · have hL:=actualIntrinsicRawLQReadReplayJan02 P V V' T T' v cut Qcopy Qcopy' a x hd
+        (Hsrc.Lcopy a x hx ha hp hsel)
+      unfold actualExplicitSelectedRowsQJan02
+      rw [hs,hL]
+    · have hsel':¬sel' a=true:=by rw [←hs];exact hsel
+      unfold actualExplicitSelectedRowsQJan02
+      simp [hsel,hsel']
+  · rw [actualExplicitSelectedLQOutsideJan02 P V T v cut Qcopy sites r UF dchart cfrozen χfrozen a x hp,
+      actualExplicitSelectedLQOutsideJan02 P V' T' v cut Qcopy' sites' r UF' dchart cfrozen χfrozen a x
+        (fun h=>hp ((Hsrc.potentialLocal a x hx).mpr h))]
+
+/-- The original actual selected f antecedent is needed
+only if the row contributes nonzero on an active column.
+Such a witness forces actual selected row and true
+physical potential; its *complete* original F read packet
+was registered before observing any numeric cancellation. -/
+theorem actualIntrinsicWindowOffsetReplayJan02(a:Row)
+    (h:∃x∈patch,actualActiveLink sites C.gaugeStep.L r Tree x.1=true∧A.L a x≠0):
+    A.f a=A'.f a:=by
+  obtain ⟨x,hx,ha,hn⟩:=h
+  have hp:x.1∈actualOldAffinePotentialPhysical432 T cut a:=by
+    by_contra hn'
+    exact hn (actualExplicitSelectedLQOutsideJan02 P V T v cut Qcopy sites r UF dchart cfrozen χfrozen a x hn')
+  have hs:sel a=true:=by
+    by_contra h'
+    apply hn
+    unfold actualExplicitSelectedRowsQJan02
+    simp [h']
+  have ht:∃x∈patch,actualActiveLink sites C.gaugeStep.L r Tree x.1=true∧
+      x.1∈actualOldAffinePotentialPhysical432 T cut a:=⟨x,hx,ha,hp⟩
+  have hd:=Hsrc.bond a ht
+  exact actualIntrinsicSelectedFReadReplayJan02 P V V' T T' v cut Qcopy Qcopy'
+    sites sites' r UF UF' dchart cfrozen χfrozen a hd
+    (actualIntrinsicSelectedRowMaskReplayJan02 P V V' T T' cut sites sites' r a hd (Hsrc.mask a ht))
+    (Hsrc.frozen a ht) (Hsrc.Fcopy a ht hs) (Hsrc.Fheld a ht hs)
+    (Hsrc.Ffrozen a ht hs) (Hsrc.Fqbar a ht hs)
 
 end
 end Step17Source.Occupied.Marked
