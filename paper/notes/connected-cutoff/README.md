@@ -33,6 +33,8 @@ both bilinear sectors under [localized bounds](ChiralMass.md#a-common-subsequenc
 
 [WilsonSector.lean](WilsonSector.lean) proves an explicit [lower bound on the zero-index probability](ZeroSector.md) for the massive, strip-weighted Wilson law.
 [SectorSlope.lean](SectorSlope.lean) isolates the remaining estimate on paired small singular values.
+[SectorWilson.lean](SectorWilson.lean) bounds each signed sector by the neutral one times $1+28/N$.
+[NeutralPower.lean](NeutralPower.lean) gives a [larger conditional disk](ZeroSector.md#improved-conditional-radius).
 
 [WindowRows.lean](WindowRows.lean) and [WindowComparison.lean](WindowComparison.lean)
 reduce this comparison to [one probe per window and countably many tests](ChiralMass.md#recovering-the-variation-with-one-test).

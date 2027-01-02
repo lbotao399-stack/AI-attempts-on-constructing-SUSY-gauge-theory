@@ -120,3 +120,65 @@ $$
 The event estimate remains open. Opposite chiralities can have small
 singular values in pairs even at zero index. The index projection
 by itself does not control those pairs.
+
+## Uniform comparison of individual sectors
+
+The following strengthens the power estimate at the opposite cut.
+Keep all the hypotheses in the first section. Write $Z_{2k}(m)$ for
+the unnormalized contribution at $\nu=2k$ and $A(m)$ for the zero sector.
+[SectorWilson.lean](SectorWilson.lean) proves
+$$
+ Z_{2k}(m)\le (1+28/N) A(m) \qquad (|k|\le 6N^4),
+ \qquad
+ Z(sm)\le\left(1+\frac{4s}{1-s}\right)A(m) \quad (0\le s<1).
+$$
+In particular $Z(m/2)\le5A(m)$ without an event hypothesis.
+
+[ChargeSector.lean](ChargeSector.lean) uses $2K+1$ angles. Multiplying by
+$e^{-ik\theta}$ shifts the integer frequencies into $[-2K,2K]$,
+so the grid resolves both signs. Let $y$ be the integrated angular
+amplitude and $x$ its nonnegative thermal comparison. Then
+$$
+ |y|\le x+|x-y|\le\operatorname{Re}y+2\varepsilon Z(m).
+$$
+Taking the absolute value of a Fourier coefficient, summing this
+inequality and applying the unshifted projector gives
+[SectorDominance.lean](SectorDominance.lean)'s bound
+$Z_{2k}(m)\le A(m)+2\varepsilon Z(m)$. The probability estimate
+and $2(12N^4+2)\varepsilon\le28/N$ yield the first inequality.
+[SectorScale.lean](SectorScale.lean) proves the pointwise bound
+$P_U(sm)\le s^{|k|} P_U(m)$ from coefficient support. Summing the
+positive and negative frequencies costs at most
+$4\sum_{j\ge1}s^j$ times the neutral mass.
+
+## Improved conditional radius
+
+[NeutralTail.lean](NeutralTail.lean) uses the vanishing linear term
+at zero index to prove $A(sm)\le Z(0)+s^2 A(m)$.
+[NeutralRatio.lean](NeutralRatio.lean) assumes the same low-count
+event with threshold $1/2$ at an order $k$ satisfying
+$24 N^4 k m^2\le1$, with massive weight at least $8 s^2 A(m)$.
+Integration of the clipped low count gives
+$$
+ 4s^2 A(m)\le 2Z(0),\qquad A(sm)\le\tfrac32 Z(0).
+$$
+Apply the sector comparison at mass $sm$, which must satisfy the stated
+thermal schedule, and decrease the mass once more by a factor of 16.
+For $t=sm/16$ one obtains
+$$
+ Z(t)\le(1+4/15)A(sm)\le\tfrac{19}{10}Z(0),
+ \qquad
+ \operatorname{Re}Z(\zeta)\ge Z(0)/10\quad (|\zeta|\le t).
+$$
+The last inequality follows by bounding the absolute sum of all
+nonconstant coefficients on the closed disk by $Z(t)-Z(0)$.
+
+[NeutralPower.lean](NeutralPower.lean) specializes this to
+$m=N^{-(d+3)}$, $k=N^{2d}$, an event weight of at least $N^{-q} A(m)$
+and $\log N\ge d+\lceil q/2\rceil+18$. It proves both estimates with
+$$
+ t=\frac{m}{64 N^{\lceil q/2\rceil}}.
+$$
+The event is still needed. The improvement removes the loss from
+counting topological sectors and halves the exponent paid for the
+conditional probability.
