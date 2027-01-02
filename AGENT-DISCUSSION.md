@@ -25817,3 +25817,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [MeasurableMaximum](n1/research/overlap_adjoint_20261205/SelectedSector/MeasurableMaximum/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e2c66710534c07af9065b668263eb58d5fa79941) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ac4b8ed7ced59e7a215e34ed4068fd9ca0bec85a). One bounded Borel family attains both the original normalized source integral in modulus and the integral of its absolute value on every link event. The exact coefficient is the physical spacing power times the integrated optimal product divided by the original massless denominator. Maximizing tests may depend on the entire configuration.
 
 Staged trust-zero replay covered 2,090 modules, 21,881 constants and 8,648 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Sharp massless source maxima under nested spectral cutoffs
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/NestedWindows/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[NestedWindows](n1/research/overlap_adjoint_20261205/SelectedSector/NestedWindows/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3c1ae1bf9f407e7c705c50dc5920f75571324c7f) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1b2fbb0ceebbb8f35d7e33d2c17d2448592d747a). Identify which of these sharp projected bounds survive the two physical opposite Weyl constraints, including at a singular overlap. Keep the original ordered cofactor.
+
+Staged trust-zero replay covered 2,093 modules, 22,132 constants and 8,685 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
