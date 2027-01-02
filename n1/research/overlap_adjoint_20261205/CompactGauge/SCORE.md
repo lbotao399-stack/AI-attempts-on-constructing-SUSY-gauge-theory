@@ -1,31 +1,31 @@
 # Author score for compact gauge groups
 
-**0/100** · 0/103 obligations · 缺乏交叉检验
+**14/100** · 11/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. Independent review is absent on every row.
 See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 
 | Part | Earned | Budget | Leaves accepted |
 |---|---:|---:|---:|
-| A | 0 | 12 | 0/9 |
-| B | 0 | 12 | 0/21 |
-| C | 0 | 32 | 0/19 |
+| A | 12 | 12 | 9/9 |
+| B | 1 | 12 | 1/21 |
+| C | 1 | 32 | 1/19 |
 | D | 0 | 16 | 0/20 |
 | E | 0 | 20 | 0/24 |
 | F | 0 | 8 | 0/10 |
 
 | Gate | Weight | Self-assessment | Cross-check |
 |---|---:|---|---|
-| A01 | 1/2 | Open | 缺乏交叉检验 |
-| A02 | 1 | Open | 缺乏交叉检验 |
-| A03 | 3/2 | Open | 缺乏交叉检验 |
-| A04 | 3/2 | Open | 缺乏交叉检验 |
-| A05 | 1/2 | Open | 缺乏交叉检验 |
-| A06 | 1/2 | Open | 缺乏交叉检验 |
-| A07 | 3/2 | Open | 缺乏交叉检验 |
-| A08 | 1 | Open | 缺乏交叉检验 |
-| A09 | 4 | Open | 缺乏交叉检验 |
-| B01 | 1 | Open | 缺乏交叉检验 |
+| A01 | 1/2 | Accepted in [finite.md](proofs/finite.md) | 缺乏交叉检验 |
+| A02 | 1 | Accepted in [finite.md](proofs/finite.md) | 缺乏交叉检验 |
+| A03 | 3/2 | Accepted in [finite.md](proofs/finite.md) | 缺乏交叉检验 |
+| A04 | 3/2 | Accepted in [finite.md](proofs/finite.md) | 缺乏交叉检验 |
+| A05 | 1/2 | Accepted in [finite.md](proofs/finite.md) | 缺乏交叉检验 |
+| A06 | 1/2 | Accepted in [finite.md](proofs/finite.md) | 缺乏交叉检验 |
+| A07 | 3/2 | Accepted in [finite.md](proofs/finite.md) | 缺乏交叉检验 |
+| A08 | 1 | Accepted in [finite.md](proofs/finite.md) | 缺乏交叉检验 |
+| A09 | 4 | Accepted in [index.md](proofs/index.md) | 缺乏交叉检验 |
+| B01 | 1 | Accepted in [finite.md](proofs/finite.md) | 缺乏交叉检验 |
 | B02 | 2 | Open | 缺乏交叉检验 |
 | B03 | 1/2 | Open | 缺乏交叉检验 |
 | B04 | 1/2 | Open | 缺乏交叉检验 |
@@ -53,7 +53,7 @@ See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 | C05 | 1 | Open | 缺乏交叉检验 |
 | C06 | 1 | Open | 缺乏交叉检验 |
 | C07 | 1 | Open | 缺乏交叉检验 |
-| C08 | 1 | Open | 缺乏交叉检验 |
+| C08 | 1 | Accepted in [finite.md](proofs/finite.md) | 缺乏交叉检验 |
 | C09 | 3 | Open | 缺乏交叉检验 |
 | C10 | 1 | Open | 缺乏交叉检验 |
 | C11 | 2 | Open | 缺乏交叉检验 |
