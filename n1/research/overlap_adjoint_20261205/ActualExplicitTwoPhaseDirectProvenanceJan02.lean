@@ -6,9 +6,12 @@ import ActualExplicitOutputRawUnitSclJan02
 import ActualExplicitGaugeOwnerOptionalJan02
 import ActualExplicitGaugeSixNestedReadsJan02
 import ActualExplicitMeasuredSymmetricReadJan02
-import ActualExplicitSelectedScalarBankJan02
+import ActualExplicitSelectedScalarRootRebindJan02
 import ActualExplicitFixedSymmetricRegionJan02
 import ActualExplicitRegionalFiniteReadsJan02
+import ActualExplicitMasterRegionChoicesJan02
+import ActualExplicitMasterRegionProductJan02
+import ActualExplicitMasterNumericReentryJan02
 import ActualOriginalRHSBranchTableWithMarginJan02
 import ActualCorrectedRegionalClosedScalarJan02
 import ActualCorrectedFixedSymmetricRegionJan02
@@ -63,7 +66,7 @@ open Step17Source.Occupied.OriginalMeasuredVariableGraphJan02
 open Step17Source.Occupied.OriginalMeasuredSymmetricGraphJan02
 open Step17Source.Occupied.ExplicitStationaryMeasuredChronologyJan02
 open Step17Source.Occupied.ExplicitMeasuredSymmetricReadJan02
-open Step17Source.Occupied.ExplicitSelectedScalarBankJan02
+open Step17Source.Occupied.ExplicitSelectedScalarRootRebindJan02
 open Step17Source.Occupied.ExplicitCorrectedFixedSymmetricRegionJan02
 open Step17Source.Occupied.ExplicitGaugeOwnerOptionalJan02
 open Step17Source.Occupied.OriginalMeasuredSymmetricReadJan02
@@ -213,19 +216,32 @@ local notation "hG" z => actualExplicitMeasuredSymmetricGraphRead m prior (A.raw
 local notation "hCL" z => actualExplicitMeasuredSymmetricContourRead m prior (A.rawNative 0) (A.rawNative z) (Vs 0) (Vs z) Us Us assigned F0 d0 χ
   raw repaired assignment colRead incoming coarse
   (fun e b hb=>List.mem_append_right _ hb) (hRaw z) (hRepair z) (hRepair z) (fun _ _=>rfl) ω
-variable (keepG:∀i j,Finset ((B 0).graph.Path i j))
-local notation "idG" => ({shape:=fun z=>(hG z).shape,
-  lift:=fun z i j p=>((hG z).sameLift i j p).symm,
-  reads:=fun z i j p=>((hG z).sameReads i j p).symm,
-  weight:=fun z i j p=>((hG z).sameWeight i j p).symm}:
-  ActualHeldPhysicalPathIdentity (fun z=>(B z).graph) 0)
-local notation "D" => actualPhysicalHeldFamily (fun z=>(B z).graph) 0 idG
-  (actualCoarseCenteredSlot C.cutC) (actualCoarseCenteredSlot C.cutC) keepG
+/-- Immutable actual full sharp/symmetric master at filled identity
+fields, same trial wave; only its structural labels are used.
+The physical base coefficient remains that of B 0. -/
+local notation "BM"=>actualExplicitMeasuredMaskedBank m prior
+  (fun _=>1) (fun _=>1) (fun _=>1) assigned F0 d0 χ
+  raw repaired assignment colRead incoming coarse ω
+local notation "masterW"=>actualExplicitMasterWickJan02 m prior (fun _=>1) (A.rawNative 0)
+  (fun _=>1) (Vs 0) (fun _=>1) Us assigned F0 d0 χ assignment ω
+local notation "masterG"=>actualExplicitMasterGraphJan02 m prior (fun _=>1) (A.rawNative 0)
+  (fun _=>1) (Vs 0) (fun _=>1) Us assigned F0 d0 χ assignment ω
+local notation "masterCL"=>actualExplicitMasterContourJan02 m prior (fun _=>1) (A.rawNative 0)
+  (fun _=>1) (Vs 0) (fun _=>1) Us assigned F0 d0 χ assignment ω
+local notation "masterSlot"=>actualExplicitMasterAuthorCoarseEquivJan02 M C.cutC
+variable (keepG:∀i j,Finset (BM.graph.Path i j))
+local notation "D"=>actualExplicitMasterHeldFamilyJan02 BM.graph (fun z=>(B z).graph)
+  (0:Used→ℝ) agree masterG (fun z=>hG z) keepG masterSlot masterSlot
+local notation "Dreads"=>actualExplicitMasterHeldReadsJan02 BM.graph (fun z=>(B z).graph)
+  (0:Used→ℝ) agree masterG (fun z=>hG z) keepG masterSlot masterSlot
 variable (keepRi:Finset (ScalarRootKey N))
 variable (keepJi:Finset (ActualFirstStationaryUnitRootKey N))
 variable (keepRo:Finset (ScalarRootKey M))
 variable (keepJo:Finset (ActualFirstStationaryUnitRootKey M))
-variable (keepLogBase:Finset (ActualPhysicalContourRootKey (B 0).contour))
+variable (keepLogMaster:Finset (ActualPhysicalContourRootKey BM.contour))
+local notation "masterRootMap" => (Equiv.sigmaCongrRight (fun i=>masterCL.atZero.shape i i):
+  ActualPhysicalContourRootKey BM.contour≃ActualPhysicalContourRootKey (B 0).contour)
+local notation "keepLogBase"=>keepLogMaster.map masterRootMap.toEmbedding
 local notation "keepLog" z=>selectedRootKeep (fun t=>(B t).contour) (0:Used→ℝ)
     agree (fun t=>hCL t) keepLogBase z
 local notation "g0" z=>explicitIncomingBank prior C.spinStep
@@ -251,6 +267,52 @@ local notation "hPairCL" z=>actualExplicitMeasuredSymmetricTrialPairSquare m pri
     raw repaired assignment colRead incoming coarse (fun e b hb=>List.mem_append_right _ hb)
     (hRaw z) (hRepair z) (hRepair z) (fun _ _=>rfl) ω
 
+/-- The selected scalar contour master uses the same physical
+trial wave and exact raw/flat pair as the actual chart. Only
+path shape/read/weight information enters the master. -/
+local notation "masterFineField"=>maskFrozenFine C.gaugeStep.L (fun _=>1) (fun _=>1) (fun _=>1)
+  assigned F0 d0 χ
+local notation "gM"=>explicitIncomingBank prior C.spinStep
+  (centeredFineOfOriginal N C.gaugeStep.L C.cutF masterFineField)
+  (actualCenteredFineCut N C.gaugeStep.L C.cutF)
+  (fineReadOfOriginal N C.gaugeStep.L C.cutF
+    (correctedFineRead N M C.gaugeStep.L assigned F0 raw repaired assignment coarse)) C.a
+local notation "gMout"=>explicitGraphBank (generatedOut m prior)
+  (centeredCoarseOfOriginal M C.cutC (fun _=>1)) (actualCenteredCoarseCut M C.cutC)
+  (coarseReadOfOriginal M C.cutC coarse) C.gaugeStep.L C.a
+local notation "flatM"=>ordinaryMaskedSymmetricTrialFlatContour N M C.gaugeStep
+  C.spinHs C.spinStep assigned F0 C.cutF C.cutC C.η C.K C.a
+  raw repaired assignment colRead coarse gM ω
+local notation "pairM"=>ordinaryMaskedSymmetricTrialFlatShape N M C.gaugeStep
+  C.spinHs C.spinStep (fun _=>1) (fun _=>1) (fun _=>1) assigned F0 d0 χ
+  C.cutF C.cutC C.η C.K C.a raw repaired assignment colRead incoming coarse gM gMout ω
+local notation "masterFlatCL"=>actualExplicitMasterTrialFlatJan02 m prior (fun _=>1) (A.rawNative 0)
+  (fun _=>1) (Vs 0) (fun _=>1) Us assigned F0 d0 χ assignment ω
+local notation "masterPairCL" i p=>actualExplicitMasterTrialPairJan02 m prior (fun _=>1) (A.rawNative 0)
+  (fun _=>1) (Vs 0) (fun _=>1) Us assigned F0 d0 χ assignment ω i p
+
+/-- Exactly the original physical root label map, restricted
+to the original master keep and then to the anchored physical
+base keep (selectedRootKeep_atBase). -/
+def actualMasterContourKeepEquivJan02:
+    keepLogMaster≃keepLog 0:=by
+  classical
+  have hb:=selectedRootKeep_atBase (fun t=>(B t).contour) (0:Used→ℝ)
+    agree (fun t=>hCL t) keepLogBase
+  exact
+    {toFun:=fun p=>⟨masterRootMap p.val,by rw [hb];exact Finset.mem_map.mpr ⟨p.val,p.property,rfl⟩⟩
+     invFun:=fun q=>⟨masterRootMap.symm q.val,by
+       have hq:q.val∈keepLogBase:=hb ▸ q.property
+       obtain ⟨p,hp,he⟩:=Finset.mem_map.mp hq
+       simpa [←he] using hp⟩
+     left_inv:=fun p=>Subtype.ext (masterRootMap.symm_apply_apply p.val)
+     right_inv:=fun q=>Subtype.ext (masterRootMap.apply_symm_apply q.val)}
+
+theorem actualMasterContourKeepRootJan02(p:keepLogMaster):
+    (actualMasterContourKeepEquivJan02 p).val.1=p.val.1:=by
+  unfold actualMasterContourKeepEquivJan02
+  rfl
+
 /-- Keep original raw coarse unit action and all physical raw
 support labels at the corrected component selection below. -/
 variable (meshes:ActualFlagshipBareRectangleMeshFamily432 C.gaugeStep)
@@ -266,9 +328,9 @@ local notation "oldRead"=>coarseReadOfOriginal N C.cutF
   (correctedFineRead N M C.gaugeStep.L assigned F0 raw repaired assignment coarse)
 local notation "Ifine" z=>explicitIBank Rin (oldF z) keepRi keepJi C.cutF 1 C.a
   C.gaugeHs priorScalar.σ
-local notation "Iin" z=>actualOrdinaryScalarToParent (Ifine z) C.gaugeStep.L C.cutF C.cutC
-local notation "rIin" z=>fun i j p=>explicitIReads Rin (oldF z) oldRead keepRi keepJi C.cutF
-  1 C.a C.gaugeHs priorScalar.σ p.val.1 p.val.1 p.val.2
+local notation "Iin" z=>explicitScalarParentBank (Ifine z) C.spinStep C.cutF C.cutC
+local notation "rIin" z=>explicitScalarParentReads (Ifine z) C.spinStep C.cutF C.cutC
+  (explicitIReads Rin (oldF z) oldRead keepRi keepJi C.cutF 1 C.a C.gaugeHs priorScalar.σ)
 local notation "Rfield"=>centeredCoarseOfOriginal M C.cutC Us
 local notation "SLbase" z=>explicitPositiveScalarBank C.a C.spinStep C.cutC
   (B z).contour (flatCL z) (pairCL z) (keepLog z) Scl0 (Iin z)
@@ -279,6 +341,56 @@ local notation "SLbaseReads" z=>explicitPositiveScalarReads C.a C.spinStep C.cut
   (coarseReadOfOriginal M C.cutC coarse)
   (actualExplicitOutputSclSelectedReadsJan02 S meshes V v SclX3 SclX4 SclKeep SclWeight SclWeightNonneg (fun _=>[]))
   (rIin z)
+
+local notation "masterOldF"=>centeredCoarseOfOriginal N C.cutF masterFineField
+local notation "masterIfine"=>explicitIBank Rin masterOldF keepRi keepJi C.cutF 1 C.a
+  C.gaugeHs priorScalar.σ
+local notation "masterIin"=>explicitScalarParentBank masterIfine C.spinStep C.cutF C.cutC
+local notation "masterRIin"=>explicitScalarParentReads masterIfine C.spinStep C.cutF C.cutC
+  (explicitIReads Rin masterOldF oldRead keepRi keepJi C.cutF 1 C.a C.gaugeHs priorScalar.σ)
+local notation "masterRfield"=>centeredCoarseOfOriginal M C.cutC (fun _=>1)
+local notation "SLbaseM"=>explicitPositiveScalarBank C.a C.spinStep C.cutC BM.contour flatM pairM
+  keepLogMaster Scl0 masterIin Rout masterRfield keepRo keepJo
+  (C.gaugeHs++[C.gaugeStep]) C.row.σout lo hi
+local notation "SLbaseReadsM"=>explicitPositiveScalarReads C.a C.spinStep C.cutC BM.contour flatM pairM
+  keepLogMaster Scl0 masterIin Rout masterRfield keepRo keepJo
+  (C.gaugeHs++[C.gaugeStep]) C.row.σout lo hi
+  (coarseReadOfOriginal M C.cutC coarse)
+  (actualExplicitOutputSclSelectedReadsJan02 S meshes V v SclX3 SclX4 SclKeep SclWeight SclWeightNonneg (fun _=>[]))
+  masterRIin
+local notation "LogM"=>actualPhysicalContourScalarFiniteBank BM.contour flatM pairM
+  C.gaugeStep.L C.cutC lo hi keepLogMaster
+local notation "Log0"=>actualPhysicalContourScalarFiniteBank (B 0).contour (flatCL 0) (pairCL 0)
+  C.gaugeStep.L C.cutC lo hi (keepLog 0)
+
+def actualMasterLogAtBaseShapeJan02 (i j:PS):(LogM).Path i j≃(Log0).Path i j:=
+  (actualMasterContourKeepEquivJan02).subtypeEquiv (fun p=>by
+    rw [actualMasterContourKeepRootJan02])
+
+local notation "sBaseMaster" i j=>(Equiv.sumCongr (Equiv.sumCongr
+  (Equiv.sumCongr (Equiv.sumCongr (Equiv.refl _) (Equiv.refl _))
+    (actualMasterLogAtBaseShapeJan02 i j)) (Equiv.refl _)) (Equiv.refl _):
+  (SLbaseM).Path i j≃(SLbase 0).Path i j)
+
+theorem actualMasterLogReadEqJan02 (i j:PS)(p:(LogM).Path i j):
+    let q:=actualMasterLogAtBaseShapeJan02 i j p
+    ((B 0).contour.bank 0).reads q.val.val.1 q.val.val.1 q.val.val.2 ++
+      ((flatCL 0).bank 0).reads q.val.val.1 q.val.val.1 (pairCL 0 q.val.val.1 q.val.val.2)=
+    (BM.contour.bank 0).reads p.val.val.1 p.val.val.1 p.val.val.2 ++
+      (flatM.bank 0).reads p.val.val.1 p.val.val.1 (pairM p.val.val.1 p.val.val.2):=by
+  dsimp [actualMasterLogAtBaseShapeJan02,actualMasterContourKeepEquivJan02]
+  rw [←masterPairCL p.val.val.1 p.val.val.2]
+  rw [←masterCL.atZero.sameReads p.val.val.1 p.val.val.1 p.val.val.2,
+      ←masterFlatCL.atZero.sameReads p.val.val.1 p.val.val.1 (pairM p.val.val.1 p.val.val.2)]
+
+theorem actualMasterScalarBaseReadEqJan02(i j:PS)(p:(SLbaseM).Path i j):
+    SLbaseReads 0 i j (sBaseMaster i j p)=SLbaseReadsM i j p:=by
+  rcases p with (((p|p)|p)|p)|p
+  · rfl
+  · rfl
+  · exact actualMasterLogReadEqJan02 i j p
+  · rfl
+  · rfl
 
 local notation "LShape" z i j => selectedLogShape (fun t=>(B t).contour) (fun t=>flatCL t) (0:Used→ℝ)
   agree (fun t=>hCL t) (fun t=>pairCL t) keepLogBase C.gaugeStep.L C.cutC lo hi z i j
@@ -322,14 +434,26 @@ local notation "Vsc" => fun z:Used→ℝ=>centeredFineOfOriginal N C.gaugeStep.L
 local notation "rFc" => fineReadOfOriginal N C.gaugeStep.L C.cutF
   (correctedFineRead N M C.gaugeStep.L assigned F0 raw repaired assignment coarse)
 local notation "rVsc" => fineReadOfOriginal N C.gaugeStep.L C.cutF repaired
-local notation "SLregion" z=>regionalClosedScalarBank Rin keepRi keepJi C.a C.gaugeHs
+local notation "SLregion" z=>ExplicitSelectedScalarRootRebindJan02.regionalClosedScalarBank Rin keepRi keepJi C.a C.gaugeHs
   priorScalar.σ C.spinStep C.cutF C.cutC (Fc z) (Vsc z) regionOf
-local notation "SLregionReads" z=>regionalClosedScalarReads Rin keepRi keepJi C.a C.gaugeHs
+local notation "SLregionReads" z=>ExplicitSelectedScalarRootRebindJan02.regionalClosedScalarReads Rin keepRi keepJi C.a C.gaugeHs
   priorScalar.σ C.spinStep C.cutF C.cutC (Fc z) (Vsc z) regionOf rFc rVsc query
 local notation "SLbank" z=>addPath (SLbase z) (SLregion z)
 local notation "SLreads" z=>fun i j p=>match p with
   | .inl k=>SLbaseReads z i j k
   | .inr k=>SLregionReads z i j k
+local notation "FcM"=>centeredFineOfOriginal N C.gaugeStep.L C.cutF masterFineField
+local notation "VscM"=>centeredFineOfOriginal N C.gaugeStep.L C.cutF (fun _=>1)
+local notation "SLregionM"=>ExplicitSelectedScalarRootRebindJan02.regionalClosedScalarBank Rin keepRi keepJi C.a C.gaugeHs
+  priorScalar.σ C.spinStep C.cutF C.cutC FcM VscM regionOf
+local notation "SLregionReadsM"=>ExplicitSelectedScalarRootRebindJan02.regionalClosedScalarReads Rin keepRi keepJi C.a C.gaugeHs
+  priorScalar.σ C.spinStep C.cutF C.cutC FcM VscM regionOf rFc rVsc query
+local notation "SLmaster"=>addPath SLbaseM SLregionM
+local notation "SLmasterReads"=>fun i j p=>match p with
+  | .inl k=>SLbaseReadsM i j k
+  | .inr k=>SLregionReadsM i j k
+local notation "sMaster0" i j=>(Equiv.sumCongr (sBaseMaster i j) (Equiv.refl _):
+  SLmaster.Path i j≃(SLbank 0).Path i j)
 local notation "sShape" z i j=>(Equiv.sumCongr (sBaseShape z i j) (Equiv.refl _):
   (SLbank 0).Path i j≃(SLbank z).Path i j)
 
@@ -351,15 +475,33 @@ def actualCorrectedCompleteScalarReadsEq (z:Used→ℝ)(i j:PS)
   | inr p=>rfl
 
 
-local notation "SL" => ({shape:=SLbank 0,coeff:=fun z i j p=>(SLbank z).coef i j (sShape z i j p)}:
+local notation "sMaster" z i j=>(sMaster0 i j).trans (sShape z i j)
+/-- Master shape bank has the actual physical zero coefficient
+from the original scalar consumer; the immutable master numeric
+value is never used. Keep scalar log's original raw−flat sign. -/
+def actualExplicitMasterScalarShapeJan02:PathMatrix PS PS where
+  Path:=SLmaster.Path
+  finite:=SLmaster.finite
+  coef i j p:=(SLbank 0).coef i j (sMaster0 i j p)
+  weight:=SLmaster.weight
+  weight_nonneg:=SLmaster.weight_nonneg
+local notation "SL" => ({shape:=actualExplicitMasterScalarShapeJan02,
+  coeff:=fun z i j p=>(SLbank z).coef i j (sMaster z i j p)}:
   ActualHeldPathFamily (Used→ℝ) PS PS)
+theorem actualExplicitMasterScalarReadsJan02(z:Used→ℝ)(i j:PS)(p:SLmaster.Path i j):
+    SLreads z i j (sMaster z i j p)=SLmasterReads i j p:=by
+  rw [actualCorrectedCompleteScalarReadsEq]
+  cases p with
+  | inl p=>exact actualMasterScalarBaseReadEqJan02 i j p
+  | inr p=>rfl
 local notation "Dn" => actualOldNativeCoarseHeldPath432 M C.cutC D
 local notation "SLn" => actualOldNativeCoarseHeldPath432 M C.cutC SL
-variable (keep:ActualOldPrimitiveFiniteSelection432 N M (B 0).wick)
-local notation "W0" => actualOldResolveWick432 N M C.spinStep.L C.cutF C.cutC (B 0).wick keep
-local notation "Wz" => fun z=>actualOldResolveWickOnChart432 C.spinStep.L C.cutF C.cutC (hW z) keep
-local notation "RW" => fun z=>actualOldResolveWickOnChartReadAgreement432
-  C.spinStep.L C.cutF C.cutC (hW z) keep
+variable (keep:ActualOldPrimitiveFiniteSelection432 N M BM.wick)
+local notation "W0"=>actualOldResolveWickOnChart432 C.spinStep.L C.cutF C.cutC masterW keep
+local notation "Wz"=>fun z=>actualOldResolveWickOnChart432 C.spinStep.L C.cutF C.cutC
+  (actualExplicitMasterWickComposedReadJan02 masterW (hW z)) keep
+local notation "RW"=>fun z=>actualExplicitMasterResolvedWickAgreementJan02
+  masterW (hW z) C.spinStep.L C.cutF C.cutC keep
 
 variable {Q E K Optional Mark PriorRead:Type}
   [Fintype E][DecidableEq E][DecidableEq K][DecidableEq Optional][DecidableEq Seed]
@@ -413,7 +555,7 @@ scalar path reindex. Each chosen root's two endpoint lists are
 registered before owner-component formation, not after CAR. -/
 local notation "regionReads" k=>match actualOldSelectedPostRoleOfKey432 Dn SLn mult Bset Kset O k with
   | some (.inr p)=>match p.2 with
-    | .inr _=>actualOldNativeCoarseHeldReads432 M C.cutC SL (SLreads 0) p.1 p.1 p.2
+    | .inr _=>actualOldNativeCoarseHeldReads432 M C.cutC SL SLmasterReads p.1 p.1 p.2
     | _=>[]
   | _=>[]
 local notation "xiF" => actualSafeXiLinkCenters HF (actualMasterColorSet rF numberingF)
@@ -430,9 +572,8 @@ local notation "regionCoarse" k=>actualOldRHSCompleteCoarseRawRead432 RC C.gauge
 variable (globalReads:Key→List Read)
 variable (globalRaw:Key→Finset (Link N.val))(globalCoarseBase:Key→Finset (Link M.val))
 local notation "globalCoarse"=>fun k:Key=>globalCoarseBase k∪SclHeld k
-local notation "rGraph"=>actualOldNativeCoarseHeldReads432 M C.cutC D
-  (fun i j p=>(B 0).graph.reads _ _ p.val)
-local notation "rScalar"=>actualOldNativeCoarseHeldReads432 M C.cutC SL (SLreads 0)
+local notation "rGraph"=>actualOldNativeCoarseHeldReads432 M C.cutC D Dreads
+local notation "rScalar"=>actualOldNativeCoarseHeldReads432 M C.cutC SL SLmasterReads
 /-- The actual known fixed global read roles and the complete actual
 post graph/scalar source enter the preowner graph with the same
 original deterministic ξ windows and law margins as the branch
@@ -469,12 +610,24 @@ local notation "Div" => actualOldNativeCoarseSelectedFirstDivisor432 M C.cutC D 
   C.cutF Bset Kset O read c
 variable {Region:Type}[DecidableEq Region]
 variable (regionNames:Fin q→Region)
-variable (regionSelections:∀j:Fin q,ActualExplicitFixedSymRegionSelectionsJan02
-  m prior Fc Vsc (0:Used→ℝ) regionOf rFc rVsc query j)
+variable (regionSelections:∀j:Fin q,ActualExplicitMasterRegionSelectionsJan02
+  m prior FcM VscM regionOf rFc rVsc query j)
 variable (hRegionComplete:∀z e,regionOf e=none→Fc z e=Vsc z e)
+local notation "regionWord" j i z=>actualExplicitMasterRegionPhysicalWordJan02
+  m prior FcM VscM regionOf rFc rVsc query j (regionSelections j) Fc Vsc i z
+local notation "regionRaw" j i=>actualExplicitMasterRegionRawJan02
+  m prior FcM VscM regionOf rFc rVsc query j (regionSelections j) i
+variable (regionPrice:∀j:Fin q,Fin (regionSelections j).choices.length→ℝ)
+variable (regionRawEq:∀j i z,(regionWord j i z).term.2=regionRaw j i)
+variable (regionPriceBound:∀j i z,‖(regionWord j i z).term.1‖≤regionPrice j i)
 local notation "regions" => List.ofFn (fun j:Fin q=>(regionNames j,
-  actualExplicitFixedSymmetricSelectedRegionWords m prior Fc Vsc (0:Used→ℝ) regionOf rFc rVsc query j (regionSelections j)))
+  actualExplicitMasterRegionPricedWordsJan02 m prior FcM VscM regionOf rFc rVsc query j
+    (regionSelections j) Fc Vsc (regionPrice j) (regionRawEq j) (regionPriceBound j)))
 local notation "Lw"=>actualOldDressedCommonChartWords432 (N:=N)(M:=M) (0:Used→ℝ) (regions.map Prod.snd)
+local notation "regionsM"=>List.ofFn (fun j:Fin q=>(regionNames j,
+  actualExplicitMasterRegionStructuralWordsJan02 m prior FcM VscM regionOf rFc rVsc query j
+    (regionSelections j)))
+local notation "LwM"=>actualOldDressedCommonChartWords432 (N:=N)(M:=M) () (regionsM.map Prod.snd)
 variable (regionKey:Region→Key)
 variable (hRegion:∀a:Region,regionKey a∈selected.keys)
 
@@ -735,12 +888,43 @@ theorem actualExplicitComparisonReadJan02 (z:Used→ℝ)(j:Fin Lw.count)(r:Regio
   intro R hR t hT w
   obtain ⟨i,hi⟩:=List.mem_ofFn.mp hR
   subst R
-  exact actualFixedSelectedRegionWordReadsJan02 m prior Fc Vsc 0 regionOf rFc rVsc query i
-    actualExplicitRegionalFineReadNonemptyJan02 actualExplicitRegionalRepairReadNonemptyJan02
-    (regionSelections i) t hT w
+  obtain ⟨k,hk⟩:=List.mem_ofFn.mp hT
+  subst t
+  exact (actualExplicitMasterRegionPhysicalReadJan02 m prior FcM VscM regionOf rFc rVsc query i
+    (regionSelections i) Fc Vsc actualExplicitRegionalFineReadNonemptyJan02
+    actualExplicitRegionalRepairReadNonemptyJan02 k w).trans
+    (actualExplicitMasterRegionPhysicalReadJan02 m prior FcM VscM regionOf rFc rVsc query i
+    (regionSelections i) Fc Vsc actualExplicitRegionalFineReadNonemptyJan02
+    actualExplicitRegionalRepairReadNonemptyJan02 k 0).symm
+theorem actualExplicitMasterRegionsErasedJan02(z:Used→ℝ):
+    actualExplicitRegionListEraseJan02 () regionsM=
+      actualExplicitRegionListEraseJan02 z regions:=by
+  simp only [actualExplicitRegionListEraseJan02,List.map_ofFn,
+    actualExplicitMasterRegionStructuralWordsJan02,actualExplicitMasterRegionPricedWordsJan02,
+    actualExplicitRegionWordEraseJan02]
+  congr 1
+  funext j
+  congr 1
+  funext i
+  exact (actualExplicitMasterRegionErasedWordEqJan02 m prior FcM VscM regionOf rFc rVsc query j
+    (regionSelections j) Fc Vsc actualExplicitRegionalFineReadNonemptyJan02
+    actualExplicitRegionalRepairReadNonemptyJan02 i z).symm
+
+local notation "masterRegionIndex" j=>actualExplicitMasterRegionIndexJan02 regionsM regions
+  (0:Used→ℝ) (0:Used→ℝ) (actualExplicitMasterRegionsErasedJan02 0) j
+theorem actualExplicitMasterComparisonReadAtJan02(j:Fin Lw.count)(r:Region):
+    actualOldSelectedComparisonRegionReads432 () regionsM (masterRegionIndex j) r ()=
+      actualOldSelectedComparisonRegionReads432 (0:Used→ℝ) regions j r 0:=
+  actualExplicitMasterComparisonReadsJan02 regionsM regions (0:Used→ℝ) (0:Used→ℝ)
+    (actualExplicitMasterRegionsErasedJan02 0) j r
+theorem actualExplicitMasterComparisonOwnedAtJan02(j:Fin Lw.count):
+    (actualOldComparisonOwnedRosterAt432 () regionsM (masterRegionIndex j)).letters=
+    (actualOldComparisonOwnedRosterAt432 (0:Used→ℝ) regions j).letters:=
+  actualExplicitMasterRegionOwnedAtJan02 regionsM regions (0:Used→ℝ) (0:Used→ℝ)
+    (actualExplicitMasterRegionsErasedJan02 0) j
 local notation "hComparisonRead"=>actualExplicitComparisonReadJan02
 local notation "comparisonRead"=>fun (j:Fin Lw.count)(r:Region)=>
-  actualOldSelectedComparisonRegionReads432 (0:Used→ℝ) regions j r 0
+  actualOldSelectedComparisonRegionReads432 () regionsM (masterRegionIndex j) r ()
 
 /-- Actual original unaggregated whole-site tensor/leg and
 physical admissibility receipt. bs captures numbered old
