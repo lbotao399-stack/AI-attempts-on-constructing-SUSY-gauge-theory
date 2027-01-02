@@ -1,0 +1,5 @@
+Lean 4.32.0 strict copy of literal original numbered Wick recurrence (same complex sign, same firstContract / extendFirst / suffix recursion)
+EXIT=0; both firstContractRealizes and actualWickRealizes report [propext, Classical.choice, Quot.sound]; no emitted warnings/errors; no sorryAx.
+e897011954c7e4b123645aa3ba649841c967bcb6719496889eb6149457e7cb29  ActualStrictWickRealizesJan02.lean
+eac1571d9cf975f7b5a41fab8c07637fc4840263e467cbc0261ba47ab0ef9e06  WICK-REASSEMBLY.strict.log
+Original native imports and generatedMatch adapter separate; no full native gate.

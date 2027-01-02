@@ -3349,6 +3349,37 @@ def actualExplicitMasterRareUsedColorJan02(anchor:Key)(σ:Signature)(p:GB)
     · exact Subtype.ext (congrArg Prod.fst h)
     · exact congrArg Prod.snd h
 
+/-- Exact standardized whole-color squared noise radius at
+a selected actual physical rare link. The original used
+sum contains precisely the three active color labels from
+the same physical link, not a separately sampled Gaussian. -/
+theorem actualExplicitMasterRareColorSquareJan02(anchor:Key)(σ:Signature)(p:GB)
+    (hp:p∈Group anchor σ)(e:actualExplicitMasterRareLinkSetJan02 σ p)
+    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ):
+    (actualOldOccupiedUsedNoiseRadius432 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ)
+      z e.val)^2=
+      ∑c:Fin 3,(z (actualExplicitMasterRareUsedColorJan02 anchor σ p hp (e,c)))^2:=by
+  classical
+  unfold actualOldOccupiedUsedNoiseRadius432
+  rw [Real.sq_sqrt (Finset.sum_nonneg (fun i _=>by split <;> positivity))]
+  rw [←Finset.sum_filter]
+  apply Finset.sum_bij (fun i _=>i.val.val.2)
+  · intro i hi
+    exact Finset.mem_univ _
+  · intro i hi j hj he
+    apply Subtype.ext
+    apply Subtype.ext
+    exact Prod.ext ((Finset.mem_filter.mp hi).2 |>.trans (Finset.mem_filter.mp hj).2.symm) he
+  · intro c hc
+    refine ⟨actualExplicitMasterRareUsedColorJan02 anchor σ p hp (e,c),?_,rfl⟩
+    exact Finset.mem_filter.mpr ⟨Finset.mem_univ _,rfl⟩
+  · intro i hi
+    have he:actualExplicitMasterRareUsedColorJan02 anchor σ p hp (e,i.val.val.2)=i:=by
+      apply Subtype.ext
+      apply Subtype.ext
+      exact Prod.ext (Finset.mem_filter.mp hi).2.symm rfl
+    rw [he]
+
 /-- Full local rare weight is pointwise the same for identical
 complete local projection, not for equal support signatures.
 It depends only on exact retained source and original prefix. -/
@@ -5926,6 +5957,24 @@ for every member of the actual type of exponent copies of e.
 Do not import a second factorial or outer embedding multiplicity.
 -/
 
+/-- Genuine previous complete grouped E/K cap after the
+original chronological cancellation/fit. This is distinct
+from positive sum of individual emitted Q path prices: the
+latter can be strictly larger, even by arbitrary factor.
+Adopt the actual physical fitted grouped cap BEFORE current
+step, preserving the literal previous full signed P source. -/
+variable (priorGroupedPrice:Config N.val→E⊕K→Finset Mark→Bs→ℝ)
+variable (priorGroupedPriceBound:∀U e I B,
+  ‖actualOldEmittedRoleCoefficient432 (P U) e I B‖≤priorGroupedPrice U e I B)
+
+def actualExplicitMasterEffectivePriorPriceJan02(U:Config N.val)(e:E⊕K)(I:Finset Mark)(B:Bs):ℝ:=
+  min (actualOldEmittedRolePrice432 (P U) e I B) (priorGroupedPrice U e I B)
+
+theorem actualExplicitMasterEffectivePriorPriceBoundJan02(U:Config N.val)(e:E⊕K)(I:Finset Mark)(B:Bs):
+    ‖actualOldEmittedRoleCoefficient432 (P U) e I B‖≤
+      actualExplicitMasterEffectivePriorPriceJan02 U e I B:=
+  le_min (actualOldEmittedRoleCoefficient_price432 (P U) e I B) (priorGroupedPriceBound U e I B)
+
 /-- Positive prior role envelope on the literal same class
 raw field. Actual prior emitted occurrence sums, not a new
 coefficient oracle or a norm evaluated at some unrelated U. -/
@@ -5933,8 +5982,8 @@ def actualExplicitMasterGuardedPriorRolePriceAtJan02(anchor:Key)(σ:Signature)
     (z:(Aσ anchor σ).used→ℝ):ActualOldComponentInheritedRole432 DMn.shape SLMn.shape mult→
     Finset Mark→Bs→ℝ:=
   actualOldGuardedRoleCommonPrice432 DMn.shape SLMn.shape mult
-    (fun e=>actualOldEmittedRolePrice432 (P ((Aσ anchor σ).rawNative z)) (.inl e.val))
-    (fun q=>actualOldEmittedRolePrice432 (P ((Aσ anchor σ).rawNative z)) (.inr q))
+    (fun e=>actualExplicitMasterEffectivePriorPriceJan02 ((Aσ anchor σ).rawNative z) (.inl e.val))
+    (fun q=>actualExplicitMasterEffectivePriorPriceJan02 ((Aσ anchor σ).rawNative z) (.inr q))
 
 /-- Actual literal old pointwise guarded prior coefficient
 cap. The original hard/int profiles lie in [0,1]; all requested
@@ -5962,9 +6011,15 @@ theorem actualExplicitMasterGuardedPriorRolePriceBoundJan02(anchor:Key)(σ:Signa
   unfold actualOldOccupiedPhysicalGuardedPrior432 actualExplicitMasterGuardedPriorRolePriceAtJan02
   apply actualOldGuardedRoleCommonPriceBound432
   · intro e I B
-    exact actualOldEmittedNextPriorE_price432 _ _ _ e I B
+    change ‖actualOutputCoefficient B (actualOldEmittedRoleExterior432
+      (P ((Aσ anchor σ).rawNative z)) (.inl e.val) I)‖≤_
+    rw [actualOldEmittedRoleExterior_coeff432]
+    exact actualExplicitMasterEffectivePriorPriceBoundJan02 _ _ _ _
   · intro q I B
-    exact actualOldEmittedNextPriorK_price432 _ _ _ q I B
+    change ‖actualOutputCoefficient B (actualOldEmittedRoleExterior432
+      (P ((Aσ anchor σ).rawNative z)) (.inr q) I)‖≤_
+    rw [actualOldEmittedRoleExterior_coeff432]
+    exact actualExplicitMasterEffectivePriorPriceBoundJan02 _ _ _ _
   all_goals
     intro e
     constructor
@@ -6210,6 +6265,134 @@ def actualExplicitMasterLocalIntegratedJan02(anchor:Key)(σ:Signature)
   ∫ z:A.used→ℝ,
     actualExplicitMasterLocalWeightedSumJan02 anchor σ odd out z*
       actualComplexDensity (actualHeldLocalPrecision A.w A.rows A.used y) β z
+
+open XuGap.ActualGeneratedOwnerData851 XuGap.ActualGeneratedOwnerModulus851
+  XuGap.ActualSelectedEnergyRoster851 XuGap.ActualSeedOwnerCardinality851
+  XuGap.ActualInnerUnionReserve851 MeasureTheory
+open scoped ENNReal
+
+/-- Actual one-normalizer receiver for a DISTINCT complete
+local source record. The exact selected owner/ratio/base
+products are unchanged; the assigned exterior coefficient
+is only reassociated into the old positive-score slot.
+All analytic inputs refer to the SAME class Aσ and true
+selected physical row/guard law. -/
+theorem actualExplicitMasterResolvedJointPriceJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (wp0:ActualOldWickPrimitivePrice432 WMaster)
+    (Wcap:ActualExplicitMasterNinePriceReceiptJan02 anchor σ wp0)
+    (dp:ActualPostGraphKey DMn.shape→ℝ)(sp:ActualClosedScalarKey SLMn.shape→ℝ)
+    (hd:∀z r,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤dp r)
+    (hs:∀z r,‖(actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z r.1 r.1 r.2‖≤sp r)
+    (hregion:∀j i z,‖(actualExplicitMasterClassRegionWordJan02 anchor σ j i z).term.1‖≤regionPrice j i)
+    (hHard:∀e x,0≤χHard e x∧χHard e x≤1)
+    (hInt:∀e x,0≤χInt e x∧χInt e x≤1)
+    (hRareRange:∀e x,0≤χRare e x∧χRare e x≤1)
+    (hχflat:∀x,0≤x→x≤1→χowner x=1)
+    (hRareR:0<δRare*standardScale/2)
+    (vprice:LocalOpt anchor σ ls→ℝ)
+    (hCurrent:∀q z,‖actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χHard χOut CLout dOut q z‖≤vprice q)
+    (odd:Mark→Bool)(out:Finset (SignedSlot NS))
+    (hr:0≤r)(hβ:0<β.re)(c:ℝ)
+    (hw:∀h,0≤OG.w h)(hsum:∑h,OG.w h=1)
+    (hNoInner:∀owner∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,∀h p,
+      actualInnerUnionMask OG.sites OG.r owner (OG.affine h p)=true→OG.selected h p=false)
+    (hNum:∀owner∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,∀z,
+      let OV:=actualExplicitMasterLocalOwnerValuesJan02 anchor σ
+      GeneratedOwnerNumerics OG.sites OG.r owner OG.fine OG.noise OG.coarse OG.compl OG.affine
+        (OV.rows z) OG.w OG.selected (OV.cur z) (OV.mean z) β OG.frozen OG.fsite
+        (OV.sg z) OG.anchorsDe OG.anchorsTag OG.anchorsPr OG.kindPr
+        (OV.detLog z) (OV.likelihood z) (OV.profile z) c v.t)
+    (F0:actualExplicitGlobalMasterLocalRatiosJan02 σ→((Aσ anchor σ).used→ℝ)→ℝ)
+    (hF0:∀g z,0≤F0 g z)
+    (hRatio:∀g z,‖actualExplicitMasterLocalRatioMayerJan02 anchor σ ls g z‖≤F0 g z)
+    (C0:Matrix (Aσ anchor σ).used (Aσ anchor σ).used ℝ)
+    (hQ:(actualHeldLocalPrecision (Aσ anchor σ).w (Aσ anchor σ).rows (Aσ anchor σ).used y).PosDef)
+    {Kc Dc ac Sc:ℝ}(hK:0<Kc)
+    (hC:(β.re • actualHeldLocalPrecision (Aσ anchor σ).w (Aσ anchor σ).rows (Aσ anchor σ).used y)*C0=1)
+    (hcap:(Kc • (1:Matrix (Aσ anchor σ).used (Aσ anchor σ).used ℝ)-C0).PosSemidef)
+    (ha:0≤ac)(has:2*ac≤1/(2*Kc))
+    (d:actualExplicitGlobalMasterLocalRatiosJan02 σ→(Aσ anchor σ).used→ℝ)
+    (x:actualExplicitGlobalMasterLocalRatiosJan02 σ→ℝ)
+    (hd:∀g i,0≤d g i)(hx:∀g,0≤x g)
+    (hD:∀g,∑i,d g i≤Dc)(hsmall:∀i,16*(∑g,d g i*x g)≤1/(2*Kc))
+    (hmF:∀g,Measurable (F0 g))
+    (hFbound:∀g z,F0 g z≤x g*Real.exp (2*x g*(1+∑i,d g i*(z i)^2)))
+    (k:ℕ)(hSc:0≤Sc)
+    (hScore:∀z,actualExplicitMasterLocalAssignedPositiveEnvelopeJan02 anchor σ ls wp0 dp sp z out≤
+      Sc*(1+∑i,(z i)^2)^k)
+    (hf:Measurable (fun z=>actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+      (allClassMargins anchor σ ls) odd out z)):
+    let A:=Aσ anchor σ
+    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+    let B:=(∏owner∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,
+      Real.exp (-β.re*c*v.t^2*(nativeOwnerCount OG.sites OG.r owner:ℝ)/2))*
+        actualExplicitMasterLocalBasePriceJan02 anchor σ ls vprice
+    let price:=ENNReal.ofReal B*
+      (ENNReal.ofReal ((∏g,x g)^4*Real.exp ((8+16*Kc*Dc)*(∑g,x g))))^(1/4:ℝ)*
+      (ENNReal.ofReal (Real.exp ((2*ac*Kc*(3:ℝ)-ac*(δRare*standardScale/2)^2)*
+        ((actualExplicitMasterRareLinkSetJan02 σ p).card:ℝ))))^(1/4:ℝ)*
+      (ENNReal.ofReal (Sc^2*((2*k).factorial:ℝ)*
+        (4*(1+Kc)*((Fintype.card A.used:ℝ)+1))^(2*k)*Real.exp (3/4)))^(1/2:ℝ)
+    let R0:ℝ:=(ENNReal.ofReal ((‖β‖/β.re)^((Fintype.card A.used:ℝ)/2))*price).toReal
+    Integrable (fun z=>‖actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+      (allClassMargins anchor σ ls) odd out z‖*‖actualComplexDensity
+        (actualHeldLocalPrecision A.w A.rows A.used y) β z‖) ∧
+    (∫z,‖actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+      (allClassMargins anchor σ ls) odd out z‖*‖actualComplexDensity
+        (actualHeldLocalPrecision A.w A.rows A.used y) β z‖)≤R0:=by
+  classical
+  let A:=Aσ anchor σ
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  let ass:=actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp
+  let base:=actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χHard χOut CLout dOut χRare
+  let score:=actualExplicitMasterLocalAssignedAtJan02 anchor σ p hp χHard χInt
+    (allClassMargins anchor σ ls) odd out ass
+  let P0:=fun z:A.used→ℝ=>Sc*(1+∑i,(z i)^2)^k
+  let B0:=actualExplicitMasterLocalBasePriceJan02 anchor σ ls vprice
+  let erare:=actualExplicitMasterRareUsedColorJan02 anchor σ p hp
+  have hprofile:∀z e,0≤actualExplicitPhysicalRareProfileJan02 A χRare z e∧
+      actualExplicitPhysicalRareProfileJan02 A χRare z e≤1:=
+    fun z e=>hRareRange e _
+  have hb:∀z,‖base z‖≤B0:=fun z=>
+    actualExplicitMasterLocalBasePriceBoundJan02 anchor σ ls χHard χRare χOut CLout dOut
+      vprice hCurrent hprofile z
+  have hB0:0≤B0:=(norm_nonneg (base 0)).trans (hb 0)
+  have hsc:∀z,‖score z‖≤P0 z:=fun z=>
+    (actualExplicitMasterAssignedPriceBoundJan02 anchor σ ls wp0 Wcap dp sp hd hs hregion
+      χHard χInt hHard hInt (allClassMargins anchor σ ls) odd out z).trans (hScore z)
+  have hrare:∀z,¬(∀j:actualExplicitMasterRareLinkSetJan02 σ p,
+      (δRare*standardScale/2)^2≤∑a:Fin 3,(z (erare (j,a)))^2)→base z=0:=by
+    intro z hf
+    push_neg at hf
+    obtain ⟨e,he⟩:=hf
+    have hsq:=actualExplicitMasterRareColorSquareJan02 anchor σ p hp e z
+    have hle:actualOldOccupiedUsedNoiseRadius432 A z e.val≤δRare*standardScale/2:=by
+      have hn:0≤actualOldOccupiedUsedNoiseRadius432 A z e.val:=Real.sqrt_nonneg _
+      nlinarith
+    have hplateau:actualExplicitPhysicalRareProfileJan02 A χRare z e.val=1:=by
+      unfold actualExplicitPhysicalRareProfileJan02 actualCorrectedDefaultRareProfileJan02
+      exact actualCorrectedSmallProfileOneJan02 _ _ _ hRareR (Real.sqrt_nonneg _) hle hχflat
+    exact actualExplicitMasterLocalBaseRareSupportJan02 anchor σ ls χHard χRare χOut CLout dOut
+      z e.val e.property hplateau
+  have hsame:∀z,actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+      (allClassMargins anchor σ ls) odd out z=
+      actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls base score z:=
+    actualExplicitMasterLocalWeightedAsOwnerScoreJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+      (allClassMargins anchor σ ls) odd out
+  have hMeas:Measurable (actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls base score):=by
+    rw [←funext hsame]
+    exact hf
+  have h:=XuGap.ActualGeneratedComponentIntegrated851.actualOldReverseLocalOwnerScalarPrice432
+    OG (actualExplicitMasterLocalOwnerValuesJan02 anchor σ)
+    (actualExplicitMasterLocalOwnersJan02 anchor σ ls) hr β hβ c v.t hw hsum hNoInner hNum
+    (actualExplicitMasterLocalRatioMayerJan02 anchor σ ls) base score F0 P0 B0 hF0 hB0 hRatio hb hsc
+    erare (δRare*standardScale/2) hrare
+    (actualHeldLocalPrecision A.w A.rows A.used y) C0 hQ hK hC hcap ha has d x hd hx hD hsmall hmF hFbound
+    k hSc (by fun_prop) (fun z=>⟨by positivity,le_rfl⟩) hMeas
+  simp only [hsame]
+  simpa [A,p,B0,erare,actualExplicitMasterLocalOwnerRatioBaseWeightJan02] using h
 
 /-- Every retained first-basis/mark record is exactly one
 original numbered role in the same component. Role ordinal
