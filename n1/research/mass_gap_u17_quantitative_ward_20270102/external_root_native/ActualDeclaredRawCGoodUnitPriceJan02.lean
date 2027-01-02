@@ -92,8 +92,8 @@ theorem actualDeclaredCRawGoodUnitBoundJan02
     intro cs _
     rw [norm_mul,norm_mul,Complex.norm_real,Complex.norm_real,Real.norm_eq_abs,Real.norm_eq_abs,
       abs_mul,norm_prod]
-    rw [mul_assoc]
-    apply mul_le_mul_of_nonneg_left _ (abs_nonneg _)
+    rw [←mul_assoc]
+    apply mul_le_mul_of_nonneg_left _ (mul_nonneg (abs_nonneg _) (abs_nonneg _))
     calc
       _ ≤ ∏j : Fin 3, t := Finset.prod_le_prod (fun _ _ => norm_nonneg _) (fun j _ => h j (cs j))
       _ = _ := by simp
@@ -106,8 +106,8 @@ theorem actualDeclaredCRawGoodUnitBoundJan02
     intro cs _
     rw [norm_mul,norm_mul,Complex.norm_real,Complex.norm_real,Real.norm_eq_abs,Real.norm_eq_abs,
       abs_mul,norm_prod]
-    rw [mul_assoc]
-    apply mul_le_mul_of_nonneg_left _ (abs_nonneg _)
+    rw [←mul_assoc]
+    apply mul_le_mul_of_nonneg_left _ (mul_nonneg (abs_nonneg _) (abs_nonneg _))
     calc
       _ ≤ ∏j : Fin 4, t := Finset.prod_le_prod (fun _ _ => norm_nonneg _) (fun j _ => h j (cs j))
       _ = _ := by simp
