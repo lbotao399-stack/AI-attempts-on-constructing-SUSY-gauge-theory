@@ -1,3 +1,4 @@
+import ActualCorrectedShortAffineProfileSupportJan02
 import ActualSharpHaarMayerJan02
 import ActualCorrectedFreshUnscaledGradesJan02
 import OriginalActualNativeQuaternionChord851
@@ -5163,6 +5164,47 @@ def actualExplicitMasterShortEndpointFromPhysicalJan02
   signedCopiedQ:=fun h b hb hs=>actualExplicitMasterAnalyticMinQcopySignedWeakJan02 literalI hQcopy h b
     (hWeak h b hb hs)
 
+/-- The actual nonzero scalar squared-argument profile itself
+supplies the coarse no-cut-locus seam. The remaining complete
+40r source/read radius and original weak copied predictor
+tests are purely physical scheduled source obligations. -/
+def actualExplicitMasterShortEndpointFromProfileJan02(anchor:Key)(σ:Signature)
+    (P0:Packet)(localRows:Finset (ActualOldAllChannelInputRow432 N M))
+    (g:Site M.val→SU2)(x:NativeSite M.val)
+    (χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)(z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)
+    (hx:actualOldAnalyticOutsideH200432 sites r x)(hr:0≤r)
+    (hQcopy:Qcopy=actualExplicitMasterFreshQcopyJan02 literalI)
+    (hR:0<actualCOuterRadius CL dout r v)(hSmall:2*actualCOuterRadius CL dout r v<Real.pi)
+    (hZero:∀u:ℝ,4≤u→χout u=0)
+    (hProfile:actualCorrectedShortAffineProfileJan02 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ)
+      (fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval)
+      OG.selected localRows V g χout (actualCOuterRadius CL dout r v) activeMaster
+      (actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P0).toList
+      (actualCorrectedProfileFineArgsJan02 wMaster activeMaster P0).toList z≠0)
+    (hRawRadius:∀e∈P0.raw,
+      dist x (nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1)≤40*r∧
+      dist x (nativeCenteredParent (m:=M.val) C.gaugeStep.L (advance e.1 e.2))≤40*r)
+    (hRowRadius:∀a∈localRows,OG.selected a.1 a.2=true→
+      ∀e∈actualOldAffinePotentialPhysical432 T cut a,
+       dist x (nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1)≤40*r∧
+       dist x (nativeCenteredParent (m:=M.val) C.gaugeStep.L (advance e.1 e.2))≤40*r)
+    (hWeak:∀h:ActualFirstSignedChannel432,∀b:RegisteredBond M.val,
+      (∃c:Fin 3,(h,.inr (b,c))∈localRows)→OG.selected h (.inr (b,0))=true→
+      let e:=actualOldNativeAffineSignedStored432 h b
+      let U:=centeredReplica (n:=N.val) C.gaugeStep.L V
+      rawSiteOK432 G U e.1∧rawSiteOK432 G U (advance e.1 e.2)∧
+        rawBondOK432 G U (actualExplicitOuterSampleSiteTagJan02 sample) e):
+    ActualExplicitMasterShortRadialEndpointReceiptJan02 literalI literalSeamAll P0 localRows g:=
+  actualExplicitMasterShortEndpointFromPhysicalJan02 literalI literalSeamAll P0 localRows g x
+    hx hr hQcopy
+    (fun e he=>actualCorrectedShortAffineProfileCoarseChartJan02
+      (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ) (fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval)
+      OG.selected localRows V g χout (actualCOuterRadius CL dout r v) activeMaster
+      (actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P0).toList
+      (actualCorrectedProfileFineArgsJan02 wMaster activeMaster P0).toList z hR hSmall hZero
+      hProfile e (Finset.mem_toList.mpr he))
+    hRawRadius hRowRadius hWeak
+
 /-- Literal original direct unprofiled RawShort worker, exactly
 the Dan/current held in actualExplicitMasterRawShortClassMayerJan02. -/
 def actualExplicitMasterRawShortClassEndpointEnergyJan02(anchor:Key)(σ:Signature)
@@ -5380,8 +5422,8 @@ are unchanged. Thus the actual full Gram source agrees,
 without a new determinant normalization. -/
 theorem actualExplicitMasterDetRadialRowsAtVJan02(anchor:Key)(σ:Signature)
     (e:Link N.val):
-    actualCorrectedDetRadialRowsJan02 S.template (Aσ anchor σ) V T v cut r Qcopy
-      OG.selected e V T=(Aσ anchor σ).rows:=by
+    actualCorrectedDetRadialRowsJan02 S.template (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ) V T v cut r Qcopy
+      OG.selected e V T=(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).rows:=by
   classical
   apply XuGap.Sprint19.Rows.ext
   · funext a q
@@ -5399,7 +5441,7 @@ profile, literally the same ones from the original selected
 graded determinant source. -/
 def actualExplicitMasterDetLocalClassRadialEnergyJan02(anchor:Key)(σ:Signature)
     (p:{d:ExplicitDetLabel N // explicitDetEligible S sites r d})(e:Link N.val)(s:ℝ):ℂ:=
-  let A:=Aσ anchor σ
+  let A:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
   let AF:=actualExplicitSameTableFlatGramJan02 S.template V T v cut r dchart cfrozen χfrozen
   let P:=actualExplicitMasterLinkProfileBaseJan02 (.determinant p)
   let g:=actualCorrectedProfileAxialFrameJan02 V (actualCorrectedCurrentLinkRootJan02 S e)
@@ -5411,8 +5453,8 @@ def actualExplicitMasterDetLocalClassRadialEnergyJan02(anchor:Key)(σ:Signature)
 
 def actualExplicitMasterDetLocalClassOuterJan02(anchor:Key)(σ:Signature)
     (p:{d:ExplicitDetLabel N // explicitDetEligible S sites r d})(e:Link N.val)
-    (χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)(z:(Aσ anchor σ).used→ℝ):ℝ:=
-  let A:=Aσ anchor σ
+    (χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)(z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ):ℝ:=
+  let A:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
   let P:=actualExplicitMasterLinkProfileBaseJan02 (.determinant p)
   let g:=actualCorrectedProfileAxialFrameJan02 V (actualCorrectedCurrentLinkRootJan02 S e)
   let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
@@ -5427,7 +5469,7 @@ theorem actualExplicitMasterDetClassRadialEndpointJan02(anchor:Key)(σ:Signature
       chord (g b.1*V b*(g (advance b.1 b.2))⁻¹)<2):
     actualExplicitMasterDetLocalClassRadialEnergyJan02 literalI literalSeamAll anchor σ p e 1=
       (actualFirstPhysicalDeterminantNegativeLog432
-        (fullSelectedGram (Aσ anchor σ).w (Aσ anchor σ).rows)
+        (fullSelectedGram (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).w (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).rows)
         (actualExplicitSameTableFlatGramJan02 S.template V T v cut r dchart cfrozen χfrozen)
         (actualOldReversePhysicalAllWindows432 (N:=N) C.gaugeStep.L r)
         (actualOldReversePhysicalAllWindows432 (N:=N) C.gaugeStep.L r) (.localPair e):ℂ):=by

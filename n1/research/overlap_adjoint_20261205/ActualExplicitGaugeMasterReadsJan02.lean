@@ -1,3 +1,4 @@
+import ActualFreshCCanonicalSupportJan02
 import ActualRatioPhysicalColorSaturationJan02
 import ActualExplicitGaugeOwnerOptionalJan02
 import ActualExplicitGaugeChartWithCopyQJan02
@@ -19,11 +20,14 @@ of the registered copied row's geometry: registeredOrdinaryInput
 has fx=Prod.fst, axes=orderedFaceAxis, bond=id independently of
 any numerical U,Ubar,W,Q. No held chart, Used, raw coordinate
 zero evaluation, or density appears in this structural source.
-Source-only native. -/
+Fresh C3/C4 raw numerical support is the literal complete based record
+geometry before fit; unavailable historical ReadList aliases are not
+identified or used. Source-only native. -/
 noncomputable section
 namespace Step17Source.Occupied.Marked
 open Step17Source.Occupied.HardTwo
 open Step17Source.Occupied.ExplicitGaugeOwnerOptionalJan02
+open Step17Source.Occupied.ExplicitRawC234Jan02
 open Step17Source.Occupied.Marked.MeasuredOldOrdinaryHeld
 open Step17Source.Occupied.Marked.MeasuredOldOrdinaryFinite
 open XuGap XuGap.Sprint19 XuGap.ActualGeneratedAffineMask851
@@ -192,10 +196,8 @@ local notation "CoreReads"=>fun (p:Ticket)=>match p with
       (actualOldOrdinarySignedNativeStored432 C.cutC p.1)}
   | .loopC2 p _=>{raw:=((actualOldLoopC2Reads432 (explicitLoopRecord S stages p)).map
       (fun e=>((siteEquiv N C.cutF).symm e.1,e.2))).toFinset}
-  | .classicalC3 p _=>{raw:=((actualClassicalC3ReadList (explicitC3Record S p)).map
-      (fun e=>((siteEquiv N C.cutF).symm e.1,e.2))).toFinset}
-  | .classicalC4 p _=>{raw:=((actualClassicalC4ReadList (explicitC4Record S p)).map
-      (fun e=>((siteEquiv N C.cutF).symm e.1,e.2))).toFinset}
+  | .classicalC3 p _=>{raw:=actualFreshCNumerical C.cutF (actualFreshC3Geometry (explicitC3Record S p))}
+  | .classicalC4 p _=>{raw:=actualFreshCNumerical C.cutF (actualFreshC4Geometry (explicitC4Record S p))}
   | .ratio p=>{columns:=actualOldRatioFullNestedColumns432 T cut sites r Tree w0.loc (lab p),
       z:=(ratioEndpoints (lab p)).toFinset}
 
