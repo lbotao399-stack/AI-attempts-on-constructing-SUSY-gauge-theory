@@ -116,3 +116,14 @@ needed for local-only all-Config prior emission replay rather
 than an arbitrary outside-completion source. The final trace
 packet equality proof needs this actual query block replay,
 which is being derived from the same intrinsic FullRaw/OrbitRaw/KRaw.
+A direct original picked ordinal/raw receiver now identifies the
+actual full/local fixed comparison raw list with the original picked
+reverse-order list filtered by the selected component key set.
+Thus the stable partition is applied to the literal original word
+rather than a separately ordered regional roster.
+The direct actual selected symbol split now uses the literal
+picked list and actual raw projection, deriving even length
+from the chosen original dressed word construction and cross
+raw separation from the original key component partition.
+No arbitrary component factor or CAR overlap hypothesis at
+this invocation.

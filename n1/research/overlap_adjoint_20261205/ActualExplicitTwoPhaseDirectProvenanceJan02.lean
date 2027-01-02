@@ -8751,6 +8751,66 @@ theorem actualExplicitMasterTracePickedAtJan02(p:GB)(i:Fin regionsM.reverse.leng
   unfold actualExplicitMasterTraceRegionWordJan02
   simpa [List.getElem?_eq_getElem] using h
 
+/-- The true original picked word at each reverse ordinal is
+the literal structural word from the unique chosen finite
+region roster position. Its raw list is exactly the actual
+full/class evaluator's declared original raw word. -/
+theorem actualExplicitMasterPickedLiteralAtJan02(p:GB)(i:Fin regionsM.reverse.length):
+    let picked:=(actualOldPickedRegionReadWordAt432 () regionsM (gj p)).picked
+    let hlen:picked.length=regionsM.reverse.length:=by
+      simpa only [List.length_map] using congrArg List.length
+        (actualExplicitPickedNamesJan02 (actualExplicitOriginalOrdinalPickedValidJan02 () regionsM (gj p)))
+    let u:=picked.get (Fin.cast hlen.symm i)
+    u.1=(regionsM.reverse.get i).1 ∧
+    u.2.raw=actualExplicitMasterRegionRawJan02 m prior FcM VscM regionOf rFc rVsc query
+      (revRegion i) (regionSelections (revRegion i)) (actualExplicitMasterRegionOrdinalTotalJan02 p i):=by
+  intro picked hlen u
+  have h:=actualExplicitMasterTracePickedAtJan02 p i
+  unfold actualExplicitMasterTraceRegionWordJan02 at h
+  rw [List.getElem?_eq_getElem i.isLt] at h
+  rw [actualExplicitMasterReverseRegionRowJan02 i] at h
+  have ho:(actualExplicitMasterRegionOrdinalTotalJan02 p i).val=
+      ((actualExplicitOriginalOrdinalAtJan02 () regionsM (gj p)).1)[i.val]'(
+        by rw [actualExplicitOriginalOrdinalAtCountJan02]; exact i.isLt):=rfl
+  rw [←ho] at h
+  simp only [Option.bind_some,actualExplicitMasterRegionStructuralWordsJan02,List.getElem?_ofFn,
+    (actualExplicitMasterRegionOrdinalTotalJan02 p i).isLt,↓reduceDIte,
+    List.getElem?_eq_getElem (show i.val<picked.length by simpa [hlen] using i.isLt)] at h
+  have he:=Option.some.inj h
+  rw [←he]
+  simp [actualExplicitMasterReverseRegionRowJan02]
+
+/-- The fixed local raw comparison word is exactly the
+original picked reverse ordered words filtered by its actual
+component keys. This binds stable CAR regrouping to the very
+same raw list evaluated by the whole and full-local source. -/
+theorem actualExplicitMasterFixedComparisonRawPickedJan02(σ:Signature)(p:GB):
+    actualExplicitMasterLocalFixedComparisonRawJan02 σ p=
+      ((actualOldPickedRegionReadWordAt432 () regionsM (gj p)).picked.filter
+        (fun j=>globalRegionKey j.1∈σ.members)).flatMap (fun j=>j.2.raw):=by
+  classical
+  let picked:=(actualOldPickedRegionReadWordAt432 () regionsM (gj p)).picked
+  have hlen:picked.length=regionsM.reverse.length:=by
+    simpa only [List.length_map] using congrArg List.length
+      (actualExplicitPickedNamesJan02 (actualExplicitOriginalOrdinalPickedValidJan02 () regionsM (gj p)))
+  have hpicked:picked=List.ofFn (fun i:Fin regionsM.reverse.length=>
+      picked.get (Fin.cast hlen.symm i)):=by
+    apply List.ext_get
+    · simp [hlen]
+    · intro i h1 h2
+      simp [List.get_ofFn]
+  rw [hpicked,List.ofFn_eq_map,List.filter_map,List.flatMap_map]
+  unfold actualExplicitMasterLocalFixedComparisonRawJan02
+  have he:∀i:Fin regionsM.reverse.length,
+      (picked.get (Fin.cast hlen.symm i)).1=(regionsM.reverse.get i).1 :=
+    fun i=>(actualExplicitMasterPickedLiteralAtJan02 p i).1
+  have hr:∀i:Fin regionsM.reverse.length,
+      (picked.get (Fin.cast hlen.symm i)).2.raw=
+      actualExplicitMasterRegionRawJan02 m prior FcM VscM regionOf rFc rVsc query
+        (revRegion i) (regionSelections (revRegion i)) (actualExplicitMasterRegionOrdinalTotalJan02 p i):=
+    fun i=>(actualExplicitMasterPickedLiteralAtJan02 p i).2
+  simp only [Function.comp_def,he,hr]
+
 /-- Complete originally picked list, filtered by real physical
 owner, is recovered by decoding its local numbered trace.
 Both ordered blocks are functions of this single list. -/
@@ -13602,6 +13662,60 @@ theorem actualExplicitMasterComparisonCrossRawJan02(p:GB)
     (actualExplicitMasterComparisonRawProjectedJan02 p hp hNames v0 hv y0 hy0)
   rw [he] at h1
   exact Finset.disjoint_left.mp (actualExplicitMasterAnchorSupportDisjointJan02 p a b hab) h1 h2
+
+/-- The number of actual raw slots of every picked dressed
+regional word is even, by the true original rotation pair,
+one-conjugation-per-slot, and number-tail-pair construction. -/
+theorem actualExplicitMasterPickedRawEvenJan02(p:GB)
+    (u:Region×ActualOldPricedNumberedWord432 (Slot N.val) Read Unit)
+    (hu:u∈(actualOldPickedRegionReadWordAt432 () regionsM (gj p)).picked):
+    Even u.2.raw.length:=by
+  let picked:=(actualOldPickedRegionReadWordAt432 () regionsM (gj p)).picked
+  have hlen:picked.length=regionsM.reverse.length:=by
+    simpa only [List.length_map] using congrArg List.length
+      (actualExplicitPickedNamesJan02 (actualExplicitOriginalOrdinalPickedValidJan02 () regionsM (gj p)))
+  obtain ⟨i,hi⟩:=List.mem_iff_get.mp hu
+  let j:=Fin.cast hlen i
+  have h:= (actualExplicitMasterPickedLiteralAtJan02 p j).2
+  rw [←hi]
+  change Even (picked.get i).2.raw.length
+  rw [show i=Fin.cast hlen.symm j from by simp [j],h]
+  unfold actualExplicitMasterRegionRawJan02 actualExplicitMasterRegionWordJan02 fixedDressedWord
+  exact actualExplicitDressedRegionWordEvenJan02 _ _ _ _ _ _
+
+/-- Stable split of the actual full selected comparison CAR
+symbol by one true connected-component owner versus its
+complement. The actual picked raw list is retained in order,
+and the word-even and cross-raw facts above discharge the
+source conditions. Iterate on the real ordered component
+list for the whole signed product. -/
+theorem actualExplicitMasterActualComparisonComponentSplitJan02(p:GB)
+    (hp:(GlobalTable p).table.admissible)(hNames:Function.Injective regionNames)
+    (a:actualExplicitMasterAnchorRosterJan02 p):
+    let picked:=(actualOldPickedRegionReadWordAt432 () regionsM (gj p)).picked
+    let P:=fun j:Region×ActualOldPricedNumberedWord432 (Slot N.val) Read Unit=>
+      decide (globalRegionKey j.1∈(actualExplicitMasterAnchorSignatureJan02 p a.val).members)
+    actualComparisonCanonicalSymbol (picked.flatMap (fun j=>j.2.raw))=
+      actualComparisonCanonicalSymbol ((picked.filter P).flatMap (fun j=>j.2.raw))*
+      actualComparisonCanonicalSymbol ((picked.filter (fun j=>!P j)).flatMap (fun j=>j.2.raw)):=by
+  classical
+  intro picked P
+  apply actualSelectedComparisonPartitionJan02
+  · exact fun u hu=>actualExplicitMasterPickedRawEvenJan02 p u hu
+  · intro u hu v0 hv hpu hpv x hx y0 hy
+    let k:=globalRegionKey u.1
+    obtain ⟨b,hb,hk⟩:=actualExplicitMasterCanonicalKeyAnchorJan02 p k
+    let b0:actualExplicitMasterAnchorRosterJan02 p:=⟨b,hb⟩
+    have hka:globalRegionKey v0.1∈
+        (actualExplicitMasterAnchorSignatureJan02 p a.val).members:=by simpa [P] using hpv
+    have hne:b0≠a:=by
+      intro he
+      have hmem:globalRegionKey u.1∈
+          (actualExplicitMasterAnchorSignatureJan02 p a.val).members:=by
+        simpa [←he,b0,k] using hk
+      simp [P,hmem] at hpu
+    exact actualExplicitMasterComparisonCrossRawJan02 p hp hNames b0 a hne
+      u v0 hu hv hk hka x y0 hx hy
 
 /-- Original selected OPEN output target is a literal coarse
 site read of that input's actual owner. No nonzero coefficient
