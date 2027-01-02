@@ -84,3 +84,9 @@ actual original record coverage: every output basis of a comparison
 symbol consists only of original raw letters, so disjoint component
 support implies the unique coefficient allocation even when the
 regional symbol is a sum of many monomials.
+The direct master cross-raw theorem now invokes the actual projected
+component key membership and disjoint support, so every pair of
+complete raw slots in distinct selected region owners has different
+underlying physical coordinate. This discharges the genuine cross-CAR
+condition on the original picked words, without a covariance or
+numerical-nonzero assumption.

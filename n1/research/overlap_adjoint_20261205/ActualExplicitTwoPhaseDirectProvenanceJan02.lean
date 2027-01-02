@@ -13438,6 +13438,45 @@ theorem actualExplicitMasterComparisonRawProjectedJan02(p:GB)
       ((GlobalTable p).keyBase k) ((GlobalTable p).keyRead k) ((GlobalTable p).keyRaw k)
       ((GlobalTable p).keyCoarse k) (actualOldComparisonUnderlyingCoord432 x).1 hread)
 
+/-- True projected per-key read is contained in the actual
+connected component signature, not an independent hull. -/
+theorem actualExplicitMasterProjectedKeyInAnchorSupportJan02(p:GB)
+    (hp:(GlobalTable p).table.admissible)
+    (a:actualExplicitMasterAnchorRosterJan02 p)(k:Key)
+    (hk:k∈(actualExplicitMasterAnchorSignatureJan02 p a.val).members)
+    (x:NativeSite M.val)
+    (hx:x∈projectedDecoratedSupport N M C.gaugeStep.L C.cutF
+      (actualOldGlobalOwnerDecoratedGraphRead432 sites r mult Kset O C.cutF
+        (GlobalTable p).table.decorated k)):
+    x∈(actualExplicitMasterAnchorSignatureJan02 p a.val).support:=by
+  rw [actualExplicitReboundReadExactJan02 DMn SLMn mult sites r Kset O C.cutF globalOrder
+    (GlobalTable p) hp] at hx
+  unfold actualExplicitMasterAnchorSignatureJan02 actualExplicitGlobalComponentSignatureJan02
+    actualSelectedGasComponentSupport
+  exact Finset.mem_biUnion.mpr ⟨k,hk,hx⟩
+
+/-- No contraction of the literal original complete region
+CAR word can cross two actual distinct component records.
+This proves the raw cross condition used by stable even
+comparison regrouping on exactly the picked words. -/
+theorem actualExplicitMasterComparisonCrossRawJan02(p:GB)
+    (hp:(GlobalTable p).table.admissible)(hNames:Function.Injective regionNames)
+    (a b:actualExplicitMasterAnchorRosterJan02 p)(hab:a≠b)
+    (u v0:Region×ActualOldPricedNumberedWord432 (Slot N.val) Read Unit)
+    (hu:u∈(actualOldPickedRegionReadWordAt432 () regionsM (gj p)).picked)
+    (hv:v0∈(actualOldPickedRegionReadWordAt432 () regionsM (gj p)).picked)
+    (hku:globalRegionKey u.1∈(actualExplicitMasterAnchorSignatureJan02 p a.val).members)
+    (hkv:globalRegionKey v0.1∈(actualExplicitMasterAnchorSignatureJan02 p b.val).members)
+    (x y0:SignedSlot (Slot N.val))(hx:x∈u.2.raw)(hy0:y0∈v0.2.raw):
+    actualOldComparisonUnderlyingCoord432 x≠actualOldComparisonUnderlyingCoord432 y0:=by
+  intro he
+  have h1:=actualExplicitMasterProjectedKeyInAnchorSupportJan02 p hp a _ hku _
+    (actualExplicitMasterComparisonRawProjectedJan02 p hp hNames u hu x hx)
+  have h2:=actualExplicitMasterProjectedKeyInAnchorSupportJan02 p hp b _ hkv _
+    (actualExplicitMasterComparisonRawProjectedJan02 p hp hNames v0 hv y0 hy0)
+  rw [he] at h1
+  exact Finset.disjoint_left.mp (actualExplicitMasterAnchorSupportDisjointJan02 p a b hab) h1 h2
+
 /-- Original selected OPEN output target is a literal coarse
 site read of that input's actual owner. No nonzero coefficient
 assumption, including a path of zero link length. -/
