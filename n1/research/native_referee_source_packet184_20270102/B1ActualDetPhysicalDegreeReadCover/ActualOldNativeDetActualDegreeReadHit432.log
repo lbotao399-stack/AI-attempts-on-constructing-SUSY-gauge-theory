@@ -1,0 +1,12 @@
+'Step17Source.Occupied.Marked.actualOldNativeDetWindowReadDistance432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeDetCovReadDistance432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeDetWindowDegreeReadHit432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeDetCovDegreeReadHit432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
