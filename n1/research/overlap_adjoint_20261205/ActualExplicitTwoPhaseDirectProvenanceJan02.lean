@@ -2608,7 +2608,7 @@ def actualExplicitMasterEShortDecorationJan02
       (actualOldResolvedOpen432 N M WMaster).bank
       (actualOldResolvedPair432 N M WMaster).bank)):Prop:=
   ∀l∈labels,actualExplicitMasterAbsoluteDecorationWeightJan02 l≤
-    Real.exp (C.a*r)
+    Real.exp (C.a*(C.gaugeStep.L:ℝ)*r)
 
 /-- On the literal actual chosen weight, the long branch carries
 one exponential reserve, without changing, removing or
@@ -2618,7 +2618,7 @@ theorem actualExplicitMasterELongDecorationWeightJan02
       (actualOldResolvedOpen432 N M WMaster).bank
       (actualOldResolvedPair432 N M WMaster).bank))
     (h:¬actualExplicitMasterEShortDecorationJan02 labels):
-    ∃l∈labels,Real.exp (C.a*r)<actualExplicitMasterAbsoluteDecorationWeightJan02 l:=by
+    ∃l∈labels,Real.exp (C.a*(C.gaugeStep.L:ℝ)*r)<actualExplicitMasterAbsoluteDecorationWeightJan02 l:=by
   classical
   unfold actualExplicitMasterEShortDecorationJan02 at h
   push_neg at h
@@ -11452,6 +11452,129 @@ theorem actualExplicitMasterPreAdmissionIffJan02(p:GB)
   simp only [or_imp,forall_and]
   tauto
 
+/-- Historical grouped E and K support used by the CURRENT
+original guard. The E support is the actual previous physical
+emitted group, not the full remote query halo. K is the
+original restored owner support and exact assigned flags. -/
+def actualExplicitMasterHistoricalPriorSupportJan02:E⊕K→Finset (Site N.val)
+  | .inl e=>actualExplicitMasterGroupedESupportJan02 priorQSupport e
+  | .inr q=>KPacking.original q
+
+theorem actualExplicitMasterESupportGroupedExactJan02(l:PhysicalSource)(e:Copy):
+    originalESupport l e=
+      actualExplicitMasterHistoricalPriorSupportJan02 (.inl e.1):=by
+  classical
+  unfold actualExplicitMasterESupportJan02
+  ext x
+  constructor
+  · intro hx
+    obtain ⟨k,hk,hx⟩:=Finset.mem_biUnion.mp hx
+    have hrole:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e):=
+      (Finset.mem_filter.mp hk).2
+    rcases k with ⟨k,hk0⟩
+    rcases k with k|⟨k|⟨k|k⟩⟩
+    · simp [actualOldComponentInheritedRole432] at hrole
+    · simp [actualOldComponentInheritedRole432] at hrole
+    · simp [actualOldComponentInheritedRole432] at hrole
+    · rcases k with ⟨ek,i⟩
+      cases ek with
+      | inl f=>
+        have he:(⟨f,i⟩:Copy)=e:=by simpa [actualOldComponentInheritedRole432] using hrole
+        rw [←he]
+        simpa [actualExplicitMasterOriginalESupportJan02,actualExplicitMasterHistoricalPriorSupportJan02] using hx
+      | inr p=>simp [actualOldComponentInheritedRole432] at hrole
+  · intro hx
+    refine Finset.mem_biUnion.mpr ⟨actualIncomingCopyKey mult Bset Kset O (.inl e.1) e.2,?_,?_⟩
+    · exact Finset.mem_filter.mpr ⟨List.mem_toFinset.mpr (hAll _),by
+        cases e; simp [actualIncomingCopyKey,actualOldComponentInheritedRole432]⟩
+    · simpa [actualExplicitMasterOriginalESupportJan02,actualIncomingCopyKey,
+        actualExplicitMasterHistoricalPriorSupportJan02] using hx
+
+/-- Original selected key membership gives the concrete
+source legality on the literal previous present-label image.
+No separate arbitrary per-key source predicate. -/
+theorem actualExplicitMasterGeneratedSourceLegalJan02
+    (hK:Kset⊆actualExplicitMasterPriorPresentKJan02)
+    (hE:∀e:E,0<mult (.inl e)→e∈actualExplicitMasterPriorPresentEJan02)
+    (k:Key)(q:IndependentSource k)(rs:List Read):
+    globalPerKeySourceLegal k q rs:=by
+  classical
+  rcases k with ⟨k,hk⟩
+  rcases k with o|⟨k|⟨u|⟨e,i⟩⟩⟩
+  · simpa [globalPerKeySourceLegal,actualOccupiedSelectedBank,actualGasSelectedBank] using hk
+  · have h:k∈Kset:=by simpa [actualOccupiedSelectedBank,actualGasSelectedBank] using hk
+    exact ⟨h,hK h⟩
+  · simpa [globalPerKeySourceLegal,actualOccupiedSelectedBank,actualGasSelectedBank] using hk
+  · cases e with
+    | inl e=>exact ⟨i.isLt,hE e (Nat.zero_lt_of_lt i.isLt)⟩
+    | inr d=>exact ⟨i.isLt,trivial⟩
+
+/-- Actual reconstructed role guard is by construction the
+original whole-site E/K variant on its exact full U list.
+The remote small-hull geometry remains a genuine original
+physical source receipt; the following consistency proof is
+not a replacement estimate or an extra numerical gate. -/
+theorem actualExplicitMasterGeneratedGuardLegalJan02(p:GB)(k:Key):
+    globalPerKeyGuardLegal k (p.1.1 k)
+      (MasterGeometryReads p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k)
+      (actualExplicitGlobalOwnerTraceJan02 p k).guard:=by
+  classical
+  unfold globalPerKeyGuardLegal actualExplicitGlobalOwnerTraceJan02
+    actualExplicitGlobalGuardTraceJan02
+  rcases h:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k with _|⟨e|⟨u|q⟩⟩
+  · simp [h]
+  · simp only [h]
+    refine ⟨actualExplicitMasterESupportGroupedExactJan02 _ e,rfl,rfl,rfl,rfl,?_⟩
+    exact (WholeRecipe p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2).valid e
+  · rcases k with ⟨k,hk⟩
+    rcases k with k|⟨k|⟨k|k⟩⟩
+    all_goals simp [actualOldComponentInheritedRole432] at h
+    subst u
+    simpa [actualOccupiedSelectedBank,actualGasSelectedBank] using hk
+  · simp only [h]
+    refine ⟨rfl,rfl,KPacking.flagsSub q,?_⟩
+    intro l hl
+    exact (Finset.mem_filter.mp hl).2
+
+/-- The common outer legality is now the literal sampled
+physical source. The positive actual beta scale is the same
+trial receipt as the one-Used normalized R0 receiver. -/
+theorem actualExplicitMasterFixedOuterLegalFromStageJan02
+    (hStage:actualStageLegality)(hβ:0<β.re)(hScale:y≤2*β.re):
+    globalFixedOuterChartLegal:=by
+  have hStage0:=hStage
+  unfold actualStageLegality at hStage0
+  have hRepair:RepairStageReceipt:=by tauto
+  have ht:0<v.t:=by tauto
+  have htc:0<v.tc:=by tauto
+  have hReg:r=(bRegion:ℝ):=by tauto
+  exact ⟨hForest,literalT0Receipt,hRepair,hy,ht,htc,by rw [hReg]; positivity,hβ,hScale⟩
+
+/-- ORIGINAL global selected admission directly from the actual
+fixed stage/outer source and literal role/guard construction.
+No outside globally admitted witness is required to prove
+source legality of an assembled branch. The true joint matching,
+basis chain, marks and original K packing are still actual
+separate structural inputs, never inferred from a nonzero coefficient. -/
+theorem actualExplicitMasterAdmissionFromLiteralSourceJan02(p:GB)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hMark:ActualExplicitProvenanceChainFiberJan02.valid (Marks p) (gcs p))
+    (hK:actualExplicitOriginalKCompatibleJan02 KPacking Kset Sf)
+    (hStage:actualStageLegality)(hβ:0<β.re)(hScale:y≤2*β.re):
+    (GlobalTable p).table.admissible:=by
+  have hStage0:=hStage
+  unfold actualStageLegality at hStage0
+  have hKP:Kset⊆actualExplicitMasterPriorPresentKJan02:=by tauto
+  have hEP:∀e:E,0<mult (.inl e)→e∈actualExplicitMasterPriorPresentEJan02:=by tauto
+  apply (actualExplicitMasterPreAdmissionIffJan02 p hv hm).mpr
+  refine ⟨hMark,hK,hStage,actualExplicitMasterFixedOuterLegalFromStageJan02 hStage hβ hScale,?_,?_⟩
+  · intro k
+    exact actualExplicitMasterGeneratedSourceLegalJan02 hKP hEP k _ _
+  · intro k _
+    exact actualExplicitMasterGeneratedGuardLegalJan02 p k
+
 /-- Genuine per-key local witness transfer. After deterministic
 structural reconstruction the remaining original fresh
 compiler admission is inherited from the actual local
@@ -14070,27 +14193,25 @@ theorem actualExplicitMasterAssembleTraceExactJan02(k:Key):traceA k=t k:=by
   cases t k
   simp_all
 
-/-- The original actual reconstructed branch's admission now
-follows from its structurally valid complete assignment and
-actual local witness records. No assumption H.admitted is
-used to establish the trace equality first. -/
-theorem actualExplicitMasterAssembleAdmittedFromWitnessesJan02
+/-- Direct deterministic branch admission. The actual original
+mark/basis and physical matching proofs and stage legality
+suffice; no globally admitted outside representative supplies
+source legality. The still separate graph equivalence is not
+asserted by this theorem. -/
+theorem actualExplicitMasterAssembleAdmittedFromLiteralSourceJan02
     (hK:actualExplicitOriginalKCompatibleJan02 KPacking Kset Sf)
-    (hStage:actualStageLegality)(hOuter:globalFixedOuterChartLegal)
-    (witness:Key→GB)(hw:∀k,(GlobalTable (witness k)).table.admissible)
-    (ht:∀k,t k=actualExplicitGlobalOwnerTraceJan02 (witness k) k):
+    (hStage:actualStageLegality)(hOuter:globalFixedOuterChartLegal):
     (GlobalTable pA).table.admissible:=by
-  apply actualExplicitMasterAdmissionFromLocalWitnessesJan02 pA H.valid
+  have hβ:0<β.re:=by unfold globalFixedOuterChartLegal at hOuter; tauto
+  have hScale:y≤2*β.re:=by unfold globalFixedOuterChartLegal at hOuter; tauto
+  apply actualExplicitMasterAdmissionFromLiteralSourceJan02 pA H.valid
     (actualExplicitMasterAssembledPhysicalMatchJan02 t X Y Z H)
   · rw [actualExplicitMasterAssembleMarksExactJan02 t X Y Z,actualExplicitMasterAssembleMarkListJan02 t X Y Z]
     exact Y.markValid
   · exact hK
   · exact hStage
-  · exact hOuter
-  · exact witness
-  · exact hw
-  · intro k
-    exact (actualExplicitMasterAssembleTraceExactJan02 t X Y Z H k).trans (ht k)
+  · exact hβ
+  · exact hScale
 
 local notation "LocalRecord"=>ActualExplicitLocalSourceKeyJan02 (I:=Act)(Source:=Trace)
   DMn SLMn mult sites r Kset O
@@ -14337,10 +14458,7 @@ theorem actualExplicitMasterAssembledAdmittedFromComponentWitnessJan02
     (hK:actualExplicitOriginalKCompatibleJan02 KPacking Kset Sf)
     (hStage:actualStageLegality)(hOuter:globalFixedOuterChartLegal):
     (GlobalTable pA).table.admissible:=by
-  exact actualExplicitMasterAssembleAdmittedFromWitnessesJan02 t X Y Z H hK hStage hOuter
-    (fun k=>W.witness (H.componentOf k))
-    (fun k=>actualExplicitMasterWitnessAdmittedJan02 t X Y Z H given anchors sigs W _ (W.componentAnchor k))
-    W.traceExact
+  exact actualExplicitMasterAssembleAdmittedFromLiteralSourceJan02 t X Y Z H hK hStage hOuter
 
 /-- All nine local key-record equalities of the older HC check
 are now conclusions of true same-component replay, not premises.
@@ -15384,125 +15502,6 @@ because globalOrder.Nodup and hAll give exactly one selected key
 for every member of the actual type of exponent copies of e.
 Do not import a second factorial or outer embedding multiplicity.
 -/
-
-/-- Historical grouped E and K support used by the CURRENT
-original guard. The E support is the actual previous physical
-emitted group, not the full remote query halo. K is the
-original restored owner support and exact assigned flags. -/
-def actualExplicitMasterHistoricalPriorSupportJan02:E⊕K→Finset (Site N.val)
-  | .inl e=>actualExplicitMasterGroupedESupportJan02 priorQSupport e
-  | .inr q=>KPacking.original q
-
-theorem actualExplicitMasterESupportGroupedExactJan02(l:PhysicalSource)(e:Copy):
-    originalESupport l e=
-      actualExplicitMasterHistoricalPriorSupportJan02 (.inl e.1):=by
-  classical
-  unfold actualExplicitMasterESupportJan02
-  ext x
-  constructor
-  · intro hx
-    obtain ⟨k,hk,hx⟩:=Finset.mem_biUnion.mp hx
-    have hrole:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e):=
-      (Finset.mem_filter.mp hk).2
-    rcases k with ⟨k,hk0⟩
-    rcases k with k|⟨k|⟨k|k⟩⟩
-    · simp [actualOldComponentInheritedRole432] at hrole
-    · simp [actualOldComponentInheritedRole432] at hrole
-    · simp [actualOldComponentInheritedRole432] at hrole
-    · rcases k with ⟨ek,i⟩
-      cases ek with
-      | inl f=>
-        have he:(⟨f,i⟩:Copy)=e:=by simpa [actualOldComponentInheritedRole432] using hrole
-        rw [←he]
-        simpa [actualExplicitMasterOriginalESupportJan02,actualExplicitMasterHistoricalPriorSupportJan02] using hx
-      | inr p=>simp [actualOldComponentInheritedRole432] at hrole
-  · intro hx
-    refine Finset.mem_biUnion.mpr ⟨copyKey (.inl e.1) e.2,?_,?_⟩
-    · exact Finset.mem_filter.mpr ⟨List.mem_toFinset.mpr (hAll _),by
-        cases e; simp [actualIncomingCopyKey,actualOldComponentInheritedRole432]⟩
-    · simpa [actualExplicitMasterOriginalESupportJan02,actualIncomingCopyKey,
-        actualExplicitMasterHistoricalPriorSupportJan02] using hx
-
-/-- Original selected key membership gives the concrete
-source legality on the literal previous present-label image.
-No separate arbitrary per-key source predicate. -/
-theorem actualExplicitMasterGeneratedSourceLegalJan02
-    (hK:Kset⊆actualExplicitMasterPriorPresentKJan02)
-    (hE:∀e:E,0<mult (.inl e)→e∈actualExplicitMasterPriorPresentEJan02)
-    (k:Key)(q:IndependentSource k)(rs:List Read):
-    globalPerKeySourceLegal k q rs:=by
-  classical
-  rcases k with ⟨k,hk⟩
-  rcases k with o|⟨k|⟨u|⟨e,i⟩⟩⟩
-  · simpa [globalPerKeySourceLegal,actualOccupiedSelectedBank,actualGasSelectedBank] using hk
-  · have h:k∈Kset:=by simpa [actualOccupiedSelectedBank,actualGasSelectedBank] using hk
-    exact ⟨h,hK h⟩
-  · simpa [globalPerKeySourceLegal,actualOccupiedSelectedBank,actualGasSelectedBank] using hk
-  · cases e with
-    | inl e=>exact ⟨i.isLt,hE e (Nat.zero_lt_of_lt i.isLt)⟩
-    | inr d=>exact ⟨i.isLt,trivial⟩
-
-/-- Actual reconstructed role guard is by construction the
-original whole-site E/K variant on its exact full U list.
-The remote small-hull geometry remains a genuine original
-physical source receipt; the following consistency proof is
-not a replacement estimate or an extra numerical gate. -/
-theorem actualExplicitMasterGeneratedGuardLegalJan02(p:GB)(k:Key):
-    globalPerKeyGuardLegal k (p.1.1 k)
-      (MasterGeometryReads p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k)
-      (actualExplicitGlobalOwnerTraceJan02 p k).guard:=by
-  classical
-  unfold globalPerKeyGuardLegal actualExplicitGlobalOwnerTraceJan02
-    actualExplicitGlobalGuardTraceJan02
-  rcases h:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k with _|⟨e|⟨u|q⟩⟩
-  · simp [h]
-  · simp only [h]
-    refine ⟨actualExplicitMasterESupportGroupedExactJan02 _ e,rfl,rfl,rfl,rfl,?_⟩
-    exact (WholeRecipe p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2).valid e
-  · rcases k with ⟨k,hk⟩
-    rcases k with k|⟨k|⟨k|k⟩⟩
-    all_goals simp [actualOldComponentInheritedRole432] at h
-    subst u
-    simpa [actualOccupiedSelectedBank,actualGasSelectedBank] using hk
-  · simp only [h]
-    refine ⟨rfl,rfl,KPacking.flagsSub q,?_⟩
-    intro l hl
-    exact (Finset.mem_filter.mp hl).2
-
-/-- The common outer legality is now the literal sampled
-physical source. The positive actual beta scale is the same
-trial receipt as the one-Used normalized R0 receiver. -/
-theorem actualExplicitMasterFixedOuterLegalFromStageJan02
-    (hStage:actualStageLegality)(hβ:0<β.re)(hScale:y≤2*β.re):
-    globalFixedOuterChartLegal:=by
-  have hRepair:RepairStageReceipt:=by tauto
-  have ht:0<v.t:=by tauto
-  have htc:0<v.tc:=by tauto
-  have hReg:r=(bRegion:ℝ):=by tauto
-  exact ⟨hForest,literalT0Receipt,hRepair,hy,ht,htc,by rw [hReg]; positivity,hβ,hScale⟩
-
-/-- ORIGINAL global selected admission directly from the actual
-fixed stage/outer source and literal role/guard construction.
-No outside globally admitted witness is required to prove
-source legality of an assembled branch. The true joint matching,
-basis chain, marks and original K packing are still actual
-separate structural inputs, never inferred from a nonzero coefficient. -/
-theorem actualExplicitMasterAdmissionFromLiteralSourceJan02(p:GB)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
-      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
-    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
-    (hMark:ActualExplicitProvenanceChainFiberJan02.valid (Marks p) (gcs p))
-    (hK:actualExplicitOriginalKCompatibleJan02 KPacking Kset Sf)
-    (hStage:actualStageLegality)(hβ:0<β.re)(hScale:y≤2*β.re):
-    (GlobalTable p).table.admissible:=by
-  have hKP:Kset⊆actualExplicitMasterPriorPresentKJan02:=by tauto
-  have hEP:∀e:E,0<mult (.inl e)→e∈actualExplicitMasterPriorPresentEJan02:=by tauto
-  apply (actualExplicitMasterPreAdmissionIffJan02 p hv hm).mpr
-  refine ⟨hMark,hK,hStage,actualExplicitMasterFixedOuterLegalFromStageJan02 hStage hβ hScale,?_,?_⟩
-  · intro k
-    exact actualExplicitMasterGeneratedSourceLegalJan02 hKP hEP k _ _
-  · intro k _
-    exact actualExplicitMasterGeneratedGuardLegalJan02 p k
 
 theorem actualExplicitMasterLocalHistoricalESupportJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)(e:Copy):
