@@ -1,0 +1,6 @@
+PASS 1116 original numbered Wick records (n<=8), exact recursion permutation sign
+PASS 1336 component partitions; 18646 selected internal-match pairs of record/partition
+PASS 18646 exact path-label restriction/reassembly and exterior coefficient signed products
+PASS explicit even-total-degree interleaved A/C counterexample: global sign -1, local signs +1,+1
+PASS joint-support compatibility counterexample (partition-only product can merge components)
+Scope: exact finite diagnostic; no full selected graph/analytic source or Lean credit.
