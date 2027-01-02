@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldOrdinaryRegularPrincipalProjectedX432": "36254fc34d06cf5bb88820d7dc85138f902bb0fc454a733cf1c8885d3949acba",
+    "ActualOldOrdinaryVariableProjectedParticlePrincipal432": "ca1384f6aa974ecf2831618ea9ed5e234f24919ea75a3ba9bc28425a85e4a2d6"
+  },
+  "exit": 0,
+  "logSHA256": "a64f99752966bbd9b6768b7b05b244a2be522aa2f140a6e2381f6802f8cb4684",
+  "module": "ActualOldOrdinaryRegularPrincipalProjectedY432",
+  "objectSHA256": "52cbb9f36a8eb40a0c26abdee2f030363ebab99b836676d9f98a8ea78c42b901",
+  "planSHA256": "8ec44b99aaf337bd6d7c9d96b70b742d3cb6560c4310489216981d548e948f87",
+  "sourceSHA256": "546e829a4adc99777c89257c7c3fe2596c8fac284616d26cb358c76626c2072f",
+  "wallSeconds": 211.777192930007
+}

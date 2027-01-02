@@ -1,0 +1,1 @@
+Exact actual literal doubled physical ordered cut charge. Same physical spinJ and grading give C=J(B−(1−B)); proof-irrelevant ordered/product DecidableEq rebind supplies actual cut idempotence and native generic base, C(1−B)=(C−J)/2. Strict EXIT0 std3. No physical H, phase or fitted comparison inferred; actual C D0/time kernel next.
