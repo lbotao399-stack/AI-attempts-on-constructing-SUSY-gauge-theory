@@ -9,7 +9,7 @@ import subprocess
 import tempfile
 
 HERE = Path(__file__).resolve().parent
-FINITE_ROOTS = ["StrengthSmear", "LatticeInvariant", "ChiralCoefficient", "ShortWilson", "StripWordComparison", "StripCancel", "StripMassResponse", "StripFamily"]
+FINITE_ROOTS = ["EnergyCompact", "ChargeVacuum", "TwoPointLattice", "StrengthSmear", "LatticeInvariant", "ChiralCoefficient", "ShortWilson", "StripWordComparison", "StripCancel", "StripMassResponse", "StripFamily"]
 ROOTS = FINITE_ROOTS + ["WindowTranslation", "GramAdmissible", "VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
          "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "BroadCriterion", "FlatCircle", "HiddenFlow", "MeshLocal", "HiddenCompare", "CoreMonth", "PriceMonth", "PriceSchedule", "PriceJoined", "SharpSites"]
 EXTRA = {
@@ -22,6 +22,23 @@ EXTRA = {
     "Target": "Topology.Algebra.Group.Matrix",
 }
 AUDIT = {
+    "Paper.Occupied.TwoPoint": """split_normal trace_apply lift_bound lift_apply lift_translate times_apply times_translate
+       deriv_times deriv_comm value_sum value_smul value_add real_map term_succ deriv_term
+       jet_poly remainder normalJet_apply monomial_apply monomial_translate expansion
+       coefficient_permutation coefficient_invariant contact_terms monomial_bound
+       coefficient_bound lattice_contact_terms
+       """,
+    "Paper": """energy_ae_subsequence deficit_ae_subsequence energy_selection energy_selection_abs
+       ward_selected_limit ward_energy_selection ward_energy_zero_ae energy_period_decay
+       energy_slab_bound ward_energy_sign energy_negative_tail energy_negative_uniform
+       energy_negative_sup energy_negative_bound energy_trace_l1 energy_trace_move
+       energy_hierarchy_bound energy_hierarchy_decay energy_trace_limit
+       energy_ratio_positive energy_ratio_endpoint energy_ratio_integral
+       energy_ratio_hierarchy energy_ratio_first_box energy_ratio_compare energy_ratio_limit
+       energy_ratio_zero energy_negative_compact energy_slab_compact
+       """,
+    "Paper.IsWightman": """dense_domain charge_adjoint_covariant charge_vacuum charges_closable
+       """,
     "Paper.Occupied.Axis": """tile_smooth tile_strip tile_compact localize_apply localize_continuous localize_bound
        average_translation average_preserves average_agrees
        """,
@@ -722,7 +739,7 @@ if __name__ == "__main__":
     group.add_argument("--windows", action="store_true",
                        help="include joint compactness and continuous translations with the Gram audit")
     group.add_argument("--finite", action="store_true",
-                       help="replay mass prefixes, strip and strength bounds, and tempered extensions")
+                       help="replay finite comparisons, tempered extensions and energy selection")
     args = parser.parse_args()
     with tempfile.TemporaryDirectory() as tmp:
         check(args.project.resolve(strict=True), Path(tmp), args.normal_imports, args.gram_only, args.windows, args.finite)

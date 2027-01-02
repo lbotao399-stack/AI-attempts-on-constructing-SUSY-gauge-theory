@@ -6,6 +6,12 @@ Operator Li Botao. Derivations and code by OpenAI Codex, internal AI work.
 The comparisons use the target two-link adjoint transport. No physical mass gap
 is assumed. Both steps remain open.
 
+[Two-point contact terms](TwoPointTerms.md) express the ambiguity
+as a finite sum of normal derivatives on the diagonal.
+[Energy selection](EnergyLimits.md) proves the sign estimate and the
+period argument under their stated analytic inputs, and derives the
+vacuum condition for covariant adjoint charges.
+
 [Strength bounds](StrengthBounds.md) relate the squared two-point
 reading of the fermionic fields to the bilinear reading at the same
 sites and to the second mass coefficient after smearing.
@@ -368,8 +374,8 @@ export ELAN_HOME="$work/elan" PATH="$work/elan/bin:$PATH"
 Use `--windows` in place of `--gram-only` to include the compactness,
 diagonal selection and translation proofs with the same build prerequisites.
 
-For the short mass prefixes, strip and strength bounds, and tempered
-extensions, run these two commands
+For the short mass prefixes, strip and strength bounds, tempered
+extensions, contact terms and energy selection, run these two commands
 in the assembled project with the same environment.
 
 ~~~sh
