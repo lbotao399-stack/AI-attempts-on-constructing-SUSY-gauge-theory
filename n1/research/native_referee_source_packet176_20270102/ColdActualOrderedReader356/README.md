@@ -1,0 +1,1 @@
+Canonical actual Fine physical sigma extraction is independent of the reference Sheen exactly, through the already strict literal SU2 postC charge independence. No arbitrary source reference changes W; actual same AP and real color map. Two standard3. No fitted comparison.

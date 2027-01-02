@@ -1,0 +1,23 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAnnularCoarseGoodSameSites432": "321784dfef9113fd26dc24ed6179d2a8ebc97f3ded7a449a4833a0a1a4dcea71",
+    "ActualOldNativeAnnularFineGood432": "30a2dbe022bc387262f37f638f5365e8e39f927f1fddb0c91dfabd11196fa1b3",
+    "ActualOldNativeAnnularPhysicalLossFromBudget432": "578757ef7496bb946350bb2fdda20851235eaa9612deda450b27a50a6f6cc618",
+    "ActualOldNativeCanonicalHeldAffineDefinition432": "e2063ef72a901b7227a3657e9d56a571a6eb0a2ead077417e480d6f03b14e96c",
+    "ActualOldNativeLiteralT0OwnerWeakRouteBounds432": "db37f311b238b7ec9b60f32d8037258d3e56228ffadcf98eda724999d4edb3a0",
+    "ActualOldNativeOwnerAnnularTrueResidualPrice432": "194a3623ca7a59b93c924bde09cf4171471a7a00ca3658c71651c97dda12e704",
+    "ActualOldNativeOwnerAnnularUnaffectedAnchor432": "f6ae3c8a2cd55695124900e4ec6f90f80cd40cdd8d9e1e1480df01847ba64bf3",
+    "ActualOldNativeOwnerFullEnergyFromRows432": "40fc7f33f673f1ab35a2252fde65025e41332470babeb7caaa29088820e24bec",
+    "ActualOldNativeOwnerLiteralT0AnnularMismatchDefect432": "41c27f7a63a2c5c8f7edcedd1fc49cc3615f73fe0dc9965a3a0c32df5bb347b7",
+    "ActualOldNativeOwnerLiteralT0HeldWeakMismatchDefectBudget432": "56948abb949fe4220c24a25b0187db757c37371a4d73bfc369d99f04d6f87215",
+    "ActualOldNativeOwnerSignedOuterCardPrice432": "e3603019929c1d6010b6ea39dc308d1c51af2b3e5bf2c47da635be009bf59448",
+    "ActualOldNativeScheduledAffectedRowCaps432": "b32695bb84995a47d5a9aaf0b36118a0e5e0783b786af0c4aca857a94717eae2"
+  },
+  "exit": 0,
+  "logSHA256": "ec63a1a616525fabcbbec3cab17e9b9c3276015e81f80e5b264c2460441e2d68",
+  "module": "ActualOldNativeOwnerLiteralT0EnergySpecialized432",
+  "objectSHA256": "caf8c119afb18fd8fadd2c36ee9b346d1996e19ce7daff06c72fd17528ab1d2f",
+  "sourceSHA256": "20875f565ae8badd693a530861bd342cd6d5ad862cdd8e86e4c1d3ee55937f28",
+  "status": "STRICT_PASS",
+  "wallSeconds": 149.59133194699825
+}

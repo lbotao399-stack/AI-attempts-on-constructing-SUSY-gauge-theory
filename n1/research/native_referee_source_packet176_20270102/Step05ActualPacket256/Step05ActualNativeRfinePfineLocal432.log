@@ -1,0 +1,11 @@
+Step05ActualNativeRfinePfineLocal432.lean:29:33: warning: This simp argument is unused:
+  Finset.sum_ite_eq'
+
+Hint: Omit it from the simp argument list.
+  simp [Matrix.transpose_apply,̵F̵i̵n̵s̵e̵t̵.̵s̵u̵m̵_̵i̵t̵e̵_̵e̵q̵'̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeRfinePfineEntry432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeRfineLiftedEntry432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

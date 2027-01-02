@@ -1,0 +1,1 @@
+Author peer accepted. Actual physical secondary signed read set and exact Uloc/Uheld equality yields complete registered row variation with norm factor two; raw direction remains explicit. Strict Lean 4.32 trust0, standard axioms only. No score change.

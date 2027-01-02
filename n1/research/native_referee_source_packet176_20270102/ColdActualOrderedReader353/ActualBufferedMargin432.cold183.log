@@ -1,0 +1,2 @@
+'YM.CF.Buffered.margin_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Buffered.margin_separate' depends on axioms: [propext, Classical.choice, Quot.sound]

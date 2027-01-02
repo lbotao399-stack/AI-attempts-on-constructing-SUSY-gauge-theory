@@ -1,0 +1,17 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeCanonicalAncillaryAbsorption432": "371279d908e0a71649cf87fb2dc1f0055b4de9359c35cc75476f514e94e40e06",
+    "ActualOldNativeCanonicalAncillaryCounts432": "dae9add3e8eead92fd9aed74db0c380e2c486bbbd1d6b96e97a5959cbd3f3892",
+    "ActualOldNativeCanonicalAncillaryScalarReserve432": "3c04acdb12605ed159642cbd97c2f1d76974bcad27f359b88cad4423c9334668",
+    "ActualOldNativeCanonicalHeldInstalledOwnerComplex432": "5166854db6de7dc23aa45c53482556e662cd2974b1bb75b5836549c8e4878421",
+    "ActualOldNativeInstalledOwnerFromPaidScalar432": "99b0809b671458ae6c8338390401f26cf870482880f7079dcc917fa68e27b878",
+    "OriginalActualGeneratedOwnerData851": "9dbcf4ebefeeaa580167cb7b521b9d981a09a1f28cc28282dc4da0cf8431297f"
+  },
+  "exit": 0,
+  "logSHA256": "e188e21477756db68c62e9105b5381266e55f3dd3305dd48b263b266175a52d0",
+  "module": "ActualOldNativeCanonicalInstalledOwnerAncillaryReserve432",
+  "objectSHA256": "9849b8dc1d74ea669018342a596698d05659cf96014a29e539123fb32f7b58c3",
+  "sourceSHA256": "71acf1cd70830779100e6f9b511777e196b77123bd8da4f881c4a171ea73bf43",
+  "wallSeconds": 132.60124375499436
+}

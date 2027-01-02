@@ -1,0 +1,28 @@
+ActualOldOrdinaryOriginalBandTransportGroupedWeakCore432.lean:21:76: warning: Variable name `steps` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldOrdinaryOriginalBandTransportGroupedWeakCore432.lean:22:26: warning: Variable name `cut` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldOrdinaryOriginalBandTransportGroupedWeakCore432.lean:22:44: warning: Variable name `readF` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldOrdinaryOriginalBandTransportGroupedWeakCore432.lean:22:84: warning: Variable name `a` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldOrdinaryOriginalBandTransportGroupedWeakCore432.lean:23:23: warning: Variable name `y` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalBandTransportGroupedPathWeak432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

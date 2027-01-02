@@ -1,0 +1,25 @@
+Step05ActualNativeCoarseResidualOrbit432.lean:137:73: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵C̵o̵a̵r̵s̵e̵J̵o̵i̵n̵t̵O̵r̵b̵i̵t̵4̵3̵2̵,̵P̵r̵o̵d̵.̵s̵m̵u̵l̵_̵f̵s̵t̵,̵P̵r̵o̵d̵.̵s̵m̵u̵l̵_̵s̵n̵d̵,̵P̵r̵o̵d̵.̵f̵s̵t̵,̵P̵r̵o̵d̵.̵s̵n̵d̵,̵P̵i̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵[̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲C̲o̲a̲r̲s̲e̲J̲o̲i̲n̲t̲O̲r̲b̲i̲t̲4̲3̲2̲,̲ ̲P̲r̲o̲d̲.̲s̲m̲u̲l̲_̲f̲s̲t̲,̲ ̲P̲r̲o̲d̲.̲s̲m̲u̲l̲_̲s̲n̲d̲,̲ ̲P̲r̲o̲d̲.̲s̲n̲d̲,̲ ̲P̲i̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeCoarseResidualOrbit432.lean:137:82: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  simp only [rawTopNativeCoarseJointOrbit432, ̲Prod.smul_fst, ̲Prod.smul_snd, ̲Prod.fst, ̲Pr̵o̵d̵.̵s̵n̵d̵,̵P̵i.smul_apply,
+  ̲ ̲ ̲ ̲ ̲smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeCoarseJointOrbitSmooth432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeCoarseJointOrbitDerivative432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeCoarseResidualOrbitExact432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,1 @@
+Literal original Pinning structure and exact term/bill/target/cabin definitions from Buffered.Pinning, actual Scroll.value, actual Gloss.workQ. Light declarations only, standard3 root. No assumption this gauge/cue-dependent scalar equals one; no actual fitted simple Wilson law. This makes the actual terminal missing scalar a concrete physical expression, not a callback.

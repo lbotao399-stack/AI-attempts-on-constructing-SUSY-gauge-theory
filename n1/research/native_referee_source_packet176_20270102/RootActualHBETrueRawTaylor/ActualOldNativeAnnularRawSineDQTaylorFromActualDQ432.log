@@ -1,0 +1,8 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-hbe-final-first7-v7/ActualOldNativeAnnularRawSineDQTaylorFromActualDQ432.lean:46:8: warning: Variable name `gF` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeAnnularRawSineDQTaylorFromActualDQ432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

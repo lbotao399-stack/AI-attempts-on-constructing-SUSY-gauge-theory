@@ -1,0 +1,1 @@
+Step05 peer ACCEPT: literal C3/C4 original link coefficient roster reindexed through actual coordinate equivalence; original coupled lifted prior weighted summability uses finite color minimum and literal route+4/+6 length. Exact coefficient decay hK explicit, no fitted prior and no period/Compared gate claim. Native trust0, standard axioms only.

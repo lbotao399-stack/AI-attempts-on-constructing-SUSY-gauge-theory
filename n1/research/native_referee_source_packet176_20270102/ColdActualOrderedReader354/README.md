@@ -1,0 +1,1 @@
+Exact literal original Vale.Inca mesh, cell, grows, apt and kint declaration prefix, actual doubled CSide and one-grid Ratio with same period powers; original source pinned. This is the original physical geometry of the actual mark tape, not generic arbitrary trajectory. Both named roots std3. No fitted history or numerical bound.
