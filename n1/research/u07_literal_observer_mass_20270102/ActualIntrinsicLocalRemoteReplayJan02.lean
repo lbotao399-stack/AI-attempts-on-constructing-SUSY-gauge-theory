@@ -59,8 +59,8 @@ theorem actualIntrinsicLocalRemoteFrozenJan02(e:Link N.val)(he:e∈Test):
   classical
   unfold actualFrozenLink
   rw [hTree e he]
-  apply congrArg decide
-  apply propext
+  apply Bool.eq_iff_iff.mpr
+  simp only [decide_eq_true_eq]
   constructor
   · rintro ⟨ht,s,y,hy,hd⟩
     have hq:y∈Q:=Finset.mem_union_right _ (Finset.mem_biUnion.mpr
@@ -78,8 +78,8 @@ theorem actualIntrinsicLocalCompleteRemoteReplayJan02:
     actualOldWholeSiteCompleteRemote432 L sites' r tree' R c:=by
   classical
   unfold actualOldWholeSiteCompleteRemote432
-  apply congrArg decide
-  apply propext
+  apply Bool.eq_iff_iff.mpr
+  simp only [decide_eq_true_eq]
   constructor
   · rintro ⟨h1,h2⟩
     exact ⟨(actualIntrinsicLocalRemoteSeedDisjointJan02 mult L r R sites sites' c hSite).mp h1,

@@ -34,8 +34,8 @@ theorem actualIntrinsicFrozenSeedQueryReplayJan02(e:Link n)
       actualFrozenLink (fun s:↥B=>sites s.val) L r tree e:=by
   classical
   unfold actualFrozenLink
-  apply congrArg decide
-  apply propext
+  apply Bool.eq_iff_iff.mpr
+  simp only [decide_eq_true_eq]
   constructor
   · rintro ⟨ht,s,y,hy,hd⟩
     have hs:s.val∈actualIntrinsicFrozenSeedQueryJan02 sites L r e:=
@@ -63,8 +63,8 @@ theorem actualIntrinsicSelectedRowQueryReplayJan02(p:Row)
       actualGeneratedSelectedRow (fun s:↥B=>sites s.val) L r tree potential p:=by
   classical
   unfold actualGeneratedSelectedRow
-  apply congrArg decide
-  apply propext
+  apply Bool.eq_iff_iff.mpr
+  simp only [decide_eq_true_eq]
   have he:∀e∈potential p,
       actualActiveLink (fun s:↥A=>sites s.val) L r tree e=
         actualActiveLink (fun s:↥B=>sites s.val) L r tree e:=by

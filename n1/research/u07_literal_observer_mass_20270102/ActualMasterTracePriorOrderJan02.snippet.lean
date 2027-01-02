@@ -60,8 +60,9 @@ theorem actualExplicitMasterTraceRoleOrderJan02(σ:Signature):
   let q:=fun r=>decide (∃k∈σ.members,D k=some r)
   have hd:∀k r,D k=some r→decide(k∈σ.members)=q r:=by
     intro k r h
-    apply congrArg decide
-    apply propext
+    dsimp only [q]
+    apply Bool.eq_iff_iff.mpr
+    simp only [decide_eq_true_eq]
     constructor
     · intro hk
       exact ⟨k,hk,h⟩

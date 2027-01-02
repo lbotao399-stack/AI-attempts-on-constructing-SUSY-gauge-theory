@@ -32,8 +32,8 @@ theorem actualIntrinsicLocalCoveredEqJan02(x:Site N.val)
       actualExplicitOriginalCoveredJan02 P Ks x:=by
   classical
   unfold actualExplicitOriginalCoveredJan02
-  apply congrArg decide
-  apply propext
+  apply Bool.eq_iff_iff.mpr
+  simp only [decide_eq_true_eq]
   constructor
   · rintro ⟨k,hk,ha⟩
     exact ⟨k,(Finset.mem_filter.mp hk).1,ha⟩

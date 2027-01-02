@@ -66,6 +66,7 @@ def actualPresentIntrinsicShapeJan02:
 
 def actualPresentPriorQSupportJan02(q:PQ):Finset Site:=G.X q.val
 def actualPresentPriorEAnchorJan02(e:PE):Site:=e.val.anchor
+def actualPresentPriorKAnchorJan02(k:PK):Site:=k.val.anchor
 def actualPresentPriorKSupportJan02(k:PK):Finset Site:=k.val.X
 def actualPresentPriorKFlagsJan02(k:PK):Finset Site:=k.val.D
 
@@ -77,6 +78,13 @@ theorem actualPresentPriorKFlagsDataJan02(k:PK):
     k.val.anchor∈k.val.X∧k.val.D.Nonempty∧k.val.D⊆k.val.X:=
   actualIntrinsicFlaggedDataJan02 S G k.val
     ((actualPresentKMemJan02 S G k.val).mp k.property)
+
+/-- The literal historical exceptional coefficient anchor
+for the original (119.5) farthest-slot weight. The current
+rooted hit site z∈X is NOT a new coefficient anchor. -/
+theorem actualPresentPriorKAnchorMemJan02(k:PK):
+    actualPresentPriorKAnchorJan02 S G k∈actualPresentPriorKSupportJan02 S G k:=
+  (actualPresentPriorKFlagsDataJan02 S G k).1
 
 theorem actualPresentPriorGroupedESupportJan02(e:PE):
     (((actualPresentIntrinsicShapeJan02 S G).keys.filter
@@ -115,6 +123,9 @@ and actualPresentPriorEAnchorMemJan02, independent of positive mult.
 The actual KPacking original and assigned flag fields are respectively
 actualPresentPriorKSupportJan02 and actualPresentPriorKFlagsJan02,
 with true chosen packing and actual Bad coverage from preceding source.
+priorKAnchor := actualPresentPriorKAnchorJan02 S G.
+The exact historical K anchor membership receipt is
+actualPresentPriorKAnchorMemJan02. No choice of the current hit site z.
 The original q support, raw/price/reads and occurrence order are unchanged.
 -/
 end
