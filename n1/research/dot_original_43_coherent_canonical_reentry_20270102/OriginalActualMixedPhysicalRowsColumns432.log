@@ -1,0 +1,9 @@
+'XuGap.OriginalActualMixedPhysicalRowsColumns432.splitSum_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedPhysicalRowsColumns432.actual_mixed_gram_symmetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedPhysicalRowsColumns432.actual_mixed_columns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

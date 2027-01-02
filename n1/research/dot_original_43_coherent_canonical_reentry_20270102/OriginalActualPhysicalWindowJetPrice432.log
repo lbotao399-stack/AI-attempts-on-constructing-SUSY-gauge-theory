@@ -1,0 +1,12 @@
+'XuGap.OriginalActualPhysicalWindowJetPrice432.mul_entry_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualPhysicalWindowJetPrice432.actual_local_jet_entry_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualPhysicalWindowJetPrice432.actual_window_column_jet_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualPhysicalWindowJetPrice432.actual_selected_covariance_jet_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

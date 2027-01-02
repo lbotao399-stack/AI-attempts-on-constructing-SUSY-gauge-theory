@@ -1,0 +1,11 @@
+'XuGap.OriginalActualOrderedInverseCounts432.strikeWord_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualOrderedInverseCounts432.strikeWord_good' depends on axioms: [propext, Quot.sound]
+'XuGap.OriginalActualOrderedInverseCounts432.goodWord_countA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualOrderedInverseCounts432.actual_inverse_word_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualOrderedInverseCounts432.actual_positive_inverse_word_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

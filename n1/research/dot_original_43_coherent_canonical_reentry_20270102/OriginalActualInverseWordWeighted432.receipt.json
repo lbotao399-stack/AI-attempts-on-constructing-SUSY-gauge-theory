@@ -1,0 +1,17 @@
+{
+  "coherentPlanSHA256": "160aa2356809e208fe97d27799d707a83776ddc4af0a5f7acf91ef36c3361872",
+  "directImportObjects": {
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+    "OriginalActualOrderedInverseCounts432": "fdfbccb856ae0d58d8b5eebada080e9d73819e24b858f83a861fe5a518ffb669",
+    "OriginalActualSelectedMixedInverse432": "a10e1e2332cfde16b4971fa923bfcdfc0067790a37d345fbb5104e2f965c7d99"
+  },
+  "exit": 0,
+  "externalAncestrySHA256": "9b9eba449bc636a4dbf0283101fca8793198cb8aef02f5c77e8a6e845568911f",
+  "externalPinManifestSHA256": "7cae65efaea9f98ff7e4eb968c9eec30a606f2deac021f6770a4e4f7b29e418a",
+  "logSHA256": "730809aaf355b156edef2ab22fd31bb518247cd2e21e077efd594b2124749c32",
+  "module": "OriginalActualInverseWordWeighted432",
+  "objectSHA256": "6cfe04f8603834299eee09be8df4ffc969b9c9e47af6b8b18a8fecd3d0a66993",
+  "reusePinManifestSHA256": "4f73be99b91ea1bf40da5f69eb45e28a531823c4182eeb1116cbc3bbdaa5a367",
+  "sourceSHA256": "a46a819a7809974d15c6955d30b7b7babd8bf66abf136f22c482248c13b50622",
+  "wallSeconds": 17.831542493993766
+}

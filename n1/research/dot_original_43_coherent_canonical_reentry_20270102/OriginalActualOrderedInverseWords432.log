@@ -1,0 +1,9 @@
+'XuGap.OriginalActualOrderedInverseWords432.evalWord_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualOrderedInverseWords432.wordSum_strike' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualOrderedInverseWords432.evalPiece_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualOrderedInverseWords432.evalWord_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualOrderedInverseWords432.wordSum_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualOrderedInverseWords432.wordSum_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualOrderedInverseWords432.actual_repeated_inverse_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
