@@ -244,3 +244,30 @@ This is not yet a compiled actual producer: native prerequisites
 are absent and all candidate Lean scripts need normal replay.
 The next step is source-level binding of this new degree-two price
 to the original rateT/Strung output and full primitive bank.
+
+**Exact same-tag rate price.** In `ActualSameTagRatePrice.lean`,
+the genuine native owner price is pointwise rateT-dominated by
+one half the original mixed mapK on the duplicated toll bank.
+Every nonzero unordered output mask has two different slots and
+the original tariff is identical to a mixed tray at the same two
+endpoints; repeated output slot is zero. The original native
+titleP, joinVsum, stampQ and Strung support/pay monotonicity give
+the complete owner rate bound. The duplicateMeter and duplicateToll
+are purely price witnesses; original Suite and inclines hold by
+reindexing tag (a,b') to (a,b), never changing the physical Grassmann
+contractions. Thus the actual Knight.spendL can be consumed after
+duplication, with the half factor in strungSameMap.
+
+`ActualEvenInputPrice.lean` gives the combined physical charge
+input bound, not three independent crude price estimates. The mixed
+tray image and the two charged increasing-pair images are mutually
+disjoint subsets of all masks. Every mixed physical mask contributes
+once; each charged mask has two ordered orientations and the caller's
+half factor. The original sameRope tariff is exactly the usual
+Haro.amt times h² on distinct input endpoints. Therefore
+(sum_{r,s} amt,h^2 (crack+	frac12sum_b rawCrack_b))
+is bounded by the **single** original full input mask budget.
+Since same-tag scalar crown is zero and charged levy ≤ original
+mixed levy, these same-tag extensions introduce no unavoidable
+overall factor into the original degree-two Φt price. Actual
+wageD/currencyP wrapper is the next binding.
