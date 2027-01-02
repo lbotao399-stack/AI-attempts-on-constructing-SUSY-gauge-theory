@@ -208,6 +208,35 @@ def actualIntrinsicStaticKeyedPayloadDecodeJan02{Payload:Type}
     pure (k,r.2))
   pure (ls.mergeSort (fun a b=>rank a.1≤rank b.1))
 
+section FixedRank
+open Step17Source.Occupied.IntrinsicStageJan02
+local instance : Fintype (ActualPostGraphKey D):=by
+  letI:∀i j:G,Fintype (D.Path i j):=D.finite i j
+  infer_instance
+local instance : Fintype (ActualClosedScalarKey SI):=by
+  letI:∀i:G,Fintype (SI.Path i i):=fun i=>SI.finite i i
+  infer_instance
+local instance : DecidableEq (ActualPostGraphKey D):=Classical.decEq _
+local instance : DecidableEq (ActualClosedScalarKey SI):=Classical.decEq _
+variable (cut:ES→ℕ)(Kall:Finset K)(Tall:Finset Ticket)
+local notation "R0"=>actualPhysicalCutoffRoster cut Kall Tall (Seed:=Seed)
+
+/-- Actual original physical full-stage rank is fixed on
+the immutable owner-coded roster before primary selection.
+A current native key is ordered by its exact encoded
+physical source identity, not current Fin q rank and not
+an outside original global witness. -/
+def actualIntrinsicStaticDecodedRankJan02(k:KA):ℕ:=
+  actualPhysicalRank R0 (actualIntrinsicStaticKeyEncodeJan02 D B R S P owner iso split k)
+
+def actualIntrinsicStaticFirstRowsFixedRankDecodeJan02
+    (rows:List (KS×List (Option (KS×Basis×Finset Mark)))):
+    Option (List (KA×List (Option (KA×Basis×Finset Mark)))):=
+  actualIntrinsicStaticFirstRowsLocalDecodeJan02 D B R S P owner iso split
+    (actualIntrinsicStaticDecodedRankJan02 D B R S P owner iso split cut Kall Tall) rows
+
+end FixedRank
+
 section NativeStatic
 open Step17Source.Occupied.Reindex
 open Step17Source.Occupied.IntrinsicStageJan02

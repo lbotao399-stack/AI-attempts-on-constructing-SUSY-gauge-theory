@@ -64,3 +64,38 @@ numeric tests. The H500 hit exclusion is necessary; full
 mandatory+identity-region boundary and own-window footprint
 may extend farther, so no global completion proof is inferred.
 These are source-only native candidates with no U1 score.
+
+## Actual Fsigma assignment predicate
+
+One further typed query source is essential: the original
+correctedFineRead queries assigned membership at each complete
+forest/path fine link, not only the outer regionOf stored operand.
+The assigned mask is the original physical chosen pad union; its
+literal assignment callback is the site-only actual stored pad
+query at the same centered region-cut native link. Its physical
+Bad face reads are RAW held dependencies and must not become
+repaired coarse .coarse tokens. The new assignment-only shadow
+emits a marker at every actual completeFineRead operand (and no
+other field read); the actual correctedFineRead traversal gives
+exactly this list, including conditional repaired branch metadata.
+Separate original shadow receivers for selected absolute Wick O/C,
+graph D, raw/flat paired contour Log, incoming R/J scalar Iin,
+comparison region word, and regional SL use their exact original
+path labels and real hybrid Fsigma vs Vstar branch. Raw-column X
+and repaired Vstar are not Fsigma and emit no assignment marker.
+The base Iin shadow uses the original older coarseReadOfOriginal,
+not the centered fine hybrid coordinate shift.
+
+The overall typed query aggregate now includes these exact
+assignment operands separately from the outer regionOf queries.
+Only the actual source paths contribute, never reverse-mapping
+every raw repair token. No numeric coefficient recomputed from
+the shadow. Native shape transport and full metadata naturality
+remain separate.
+
+Additional outside-footprint admission observer query bits are a
+separate class from these original numerical/local-owner queries.
+Such auxiliary bits may contain genuinely selected outside
+owners with disjoint complete graph footprints. Their actual
+sampled values are tested only in admission, never encoded as a
+new intrinsic trace choice or assumed equal the local owner union.

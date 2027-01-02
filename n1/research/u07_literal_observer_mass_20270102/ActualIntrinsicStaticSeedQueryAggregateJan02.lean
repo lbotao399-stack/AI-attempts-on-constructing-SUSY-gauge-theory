@@ -3,6 +3,7 @@ import ActualIntrinsicLocalPriorCompleteQueryJan02
 import ActualEmittedWindowMaskQueriesJan02
 import ActualIntrinsicLocalOwnerPresenceReplayJan02
 import ActualIntrinsicOptionalNearQueryJan02
+import ActualIntrinsicCorrectedAssignmentQueryJan02
 
 /-! Exact deterministic typed seed-query UNION for a distinct
 intrinsic local source. Take one-layer original queries BEFORE
@@ -52,6 +53,7 @@ structure ActualIntrinsicSeedQueryOperandsJan02 where
   skeletonRaw:Finset (Link N.val)
   skeletonZ:Finset J
   regionStored:List Stored
+  assignmentOperands:List (Link N.val)
   regionOwner:Option (Finset RawSeed)
 
 variable (op:ActualIntrinsicSeedQueryOperandsJan02 (N:=N)(M:=M)(J:=J))
@@ -70,6 +72,7 @@ def actualIntrinsicRoleSeedQueryJan02:Finset RawSeed:=
   actualIntrinsicPriorQuerySeedLabelsJan02 step Xseed op.priorSites∪
   actualEmittedWindowMaskSeedsJan02 T R w Xseed r op.skeletonRaw op.skeletonZ∪
   actualIntrinsicRegionStoredSeedQueriesJan02 regionCutF Xseed step.L bRegion op.regionStored∪
+  actualIntrinsicAssignmentOperandsSeedQueriesJan02 Xseed step.L regionCutF bRegion op.assignmentOperands∪
   actualIntrinsicOwnerBoundaryOptionJan02 Xseed r op.regionOwner
 
 variable (ops:Key→ActualIntrinsicSeedQueryOperandsJan02 (N:=N)(M:=M)(J:=J))
