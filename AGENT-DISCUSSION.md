@@ -25809,3 +25809,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [MaximumWord](n1/research/overlap_adjoint_20261205/SelectedSector/MaximumWord/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/5cb9fec2dea12aa7feb3f4ecf9defd9a0c032062) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f37d0aec387e053edebd1b40c5ffa3defddd7395). The comparison product is the maximum absolute value of the ordered massless word on unit row balls in each even degree through the full slot count. Maximizing rows can occupy the lowest ordered heights, including ties and zero. The result is pointwise.
 
 Staged trust-zero replay covered 2,085 modules, 21,660 constants and 8,601 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Measurable maximizers for the original U1 source functional
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/MeasurableMaximum/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[MeasurableMaximum](n1/research/overlap_adjoint_20261205/SelectedSector/MeasurableMaximum/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e2c66710534c07af9065b668263eb58d5fa79941) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ac4b8ed7ced59e7a215e34ed4068fd9ca0bec85a). One bounded Borel family attains both the original normalized source integral in modulus and the integral of its absolute value on every link event. The exact coefficient is the physical spacing power times the integrated optimal product divided by the original massless denominator. Maximizing tests may depend on the entire configuration.
+
+Staged trust-zero replay covered 2,090 modules, 21,881 constants and 8,648 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
