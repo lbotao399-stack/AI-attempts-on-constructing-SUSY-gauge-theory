@@ -33,3 +33,13 @@ a separate combinatorial accounting, not an extra physical Wick weight.
 The direct weighted bound is source-only, not a native replay or all-depth
 root cap. Finite sharp input current price remains a genuine physical
 receipt in the separate sharp R0 receiver.
+
+The direct master now also contains
+actualExplicitMasterResolvedJointWeightedOutputMassSharpCurrentPriceJan02.
+Its same actual static factor list changes the post role totals to radius ρ
+and appends exactly the fixed selected open-word radius power. This is
+equivalent to one ρ per open path, even for invalid/colliding words where
+the bound is zero-safe. The original R0 proof uses the weighted score
+before the one Gaussian and retains the original physical common factor.
+All original sharp per-ticket and actual finite path envelope receipts
+remain explicit; no compact bound is asserted to be small.
