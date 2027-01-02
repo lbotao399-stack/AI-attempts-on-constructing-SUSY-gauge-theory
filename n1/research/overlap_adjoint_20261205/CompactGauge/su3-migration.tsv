@@ -1,0 +1,76 @@
+milestone	weight	additional SU(3) acceptance
+A01	0.5	Specify the all-AP SU(3) regulator, normalized coupling, order of limits, zero background and angle.
+A02	1	Use a real positive-type smooth weight for complex fundamental traces and prove the correct cap and full covariance.
+A03	1.5	Fix the real octet basis and global orientation of the 32V-component skew form, including disconnected components.
+A04	1.5	Derive all ordered octet minors, saturated strata and invertible source-contact conversion.
+A05	0.5	Account for the full SU(3) density, all constants and auxiliary normalizations.
+A06	0.5	Control the actual sign approximation on the closed support through each coefficient and gauge integral.
+A07	1.5	Prove a positive finite all-AP denominator through zero mass for every allowed box, with one orientation.
+A08	1	Include derivatives of the SU(3) bump convolution, Wilson weight, sign and sources with zero boundary remainder.
+A09	4	Prove the mod-six index and oriented mixed phase for all supported noncommuting Z3 fluxes, plus source selection and flux realization.
+B01	1	Prove full octet locality with explicit volume-independent constants and physical poles and residues.
+B02	2	Compare normalized graded reflected words including charged lines and octet spin signs with a vanishing defect on the actual trajectory.
+B03	0.5	Construct the octet temporal forms and involution on all AP seams with test norms.
+B04	0.5	Realize full coincident ordered insertions including adjoints in those forms.
+B05	1	Bound their full ratios uniformly in spatial volume with colour multiplicities and stated mass domain.
+B06	1	Approximate physical octet and gauge words uniformly in those normalized forms across boxes.
+B07	1	Select one fixed-spacing limit with the actual graded SU(3) reflection defect.
+B08	3	Calibrate the SU(3) mass and coupling on one family, prove physical nondegeneracy, selection and local identification including induced interactions.
+B09	1	Exhibit one family satisfying all octet locality, chirality, positivity and source hypotheses.
+B10	1	Identify exactly that family across blocking, contacts, positivity and axial source conventions.
+C01	1	Prove the blocked fine gap with actual octet kernels, fluctuation spaces, gauge fixing and exceptional sets.
+C02	1	Propagate decay and trace estimates including 32 spin-colour states and all marked paths.
+C03	1	Control the octet fine normalization, Pfaffian phase and counterterms in the actual local norm.
+C04	1	Give rooted full-source bounds for the complete 32-component coarse algebra.
+C05	1	Disintegrate SU(3) products and prove the normalized Majorana block identity on every fibre including rough images.
+C06	1	Compose the physical block, contacts and Z6 action on the untruncated pushed densities.
+C07	1	Bound the induced four-gluino vertex in every octet channel, including symmetric invariants.
+C08	1	Prove a quantitative octet mass removal with the same denominator, all polynomial rows and saturation.
+C09	3	Derive b0=9 in standard coupling from the actual SU(3) regulator with one Majorana half and collar contributions.
+C10	1	Price all colour, source, product, conditional integration and rescaling operations for the full density.
+C11	2	Prove the interacting small-field step in SU(3) charts with both Cartan directions and tree gauge fixing.
+C12	3	Bound the complete rough contribution with SU(3) center, nonabelian stabilizers, marked sources and entropy.
+C13	3	Classify and bound all invariant extractions including d, charge conjugation and axial breaking on the running output.
+C14	2	Control near-zero octet sectors at physical resolution on the actual law with common-frame occupied transfer.
+C15	3	Prove quantitative next-input membership for the full SU(3) output with all domains and remainders.
+C16	3	Construct one calibrated SU(3) running trajectory with common-frame transport and measured remainders.
+C17	3	Close a uniform induction from the original bare SU(3) density for all depths and every fixed source order.
+C18	1	Control the extensive vacuum and normalized octet ratios on that induction.
+D01	1.5	Prove both sharp spectral windows for the actual octet two-point functions on one calibrated residual sequence.
+D02	1	Control all higher octet and gauge sources including independent symmetric colour tensors.
+D03	1	Extend those distributions through collisions in one scheme including all SU(3) singlets.
+D04	1	Choose a single compatible sequence and retain the SU(3) source identities.
+D05	2	Prove a non-Gaussian witness with SU(3) colour factors outside the matched Wick hierarchy.
+D06	1	Recover rotations and translations for the full octet-derived hierarchy including seams.
+D07	2	Pass the joint graded positivity estimate on that same family through both limits.
+D08	1	Verify each reconstruction hypothesis for those SU(3) forms and construct the physical space.
+D09	1	Control domains, graded locality and energy bounds for its complete physical operator family.
+D10	1.5	Remove the physical box with the same calibration, counterterms, AP seams and fixed compact probes.
+D11	2	Retain SU(3) global form, center response, theta, normalization and interaction in that limit.
+D12	1	Select a vacuum sector compatible with the SU(3) symmetry data and prove the required extremality.
+E01	3	Classify all spinor mixing through dimension 9/2 including d, f, outer automorphism, Z6, EOM and Fierz reductions.
+E02	1	Derive the separated identity with the SU(3) force coefficient and complete octet spectator.
+E03	1	Evaluate the coincident contact with octet normalization and its actual vacuum subtraction.
+E04	1	Differentiate the physical octet current minors and averages across singular strata and the collar.
+E05	1	Prove local high-energy subtraction for every new colour channel with bounded gauge spectators.
+E06	1	Derive the complete finite SU(3) SUSY defect for both chiralities with every source and seam.
+E07	2	Control the normalized defects including collar and rough octet weights on the common trajectory.
+E08	2	Prove that the SU(3) quantum defect expands in the full allowed basis with controlled remainder.
+E09	1	Construct and calibrate the SU(3) current in the same generating hierarchy.
+E10	1	Pass the full octet and gauge equations including every source derivative and collision.
+E11	1	Prove both separated Ward laws in all SU(3) singlet channels.
+E12	1	Fix transformation contacts for every physical generator including new composites.
+E13	1	Construct compatible ordered and nested current products including all new invariant tensors.
+E14	1	Normalize the same stress tensor and its translation contacts including improvements.
+E15	1	Resolve the SU(3) anomaly and consistency problem and justify thresholds or give a gap-free prescription.
+E16	1	Assemble the common Ward hierarchy with all contacts and no undisclosed threshold.
+F01	0.5	Realize the localized charges on that reconstructed SU(3) sector.
+F02	1	Prove convergence and profile independence with its actual infrared estimates.
+F03	0.5	Exclude leakage in the selected sector and prove time independence.
+F04	0.5	Verify the Majorana adjoints, closures and domains of those charges.
+F05	1	Exhibit one invariant dense product domain for the reconstructed fields and generators.
+F06	0.5	Identify the action on all observables including the new SU(3) composites.
+F07	0.5	Prove covariance on that domain with the reconstructed translations.
+F08	1	Fix the mixed algebra to twice the physical momentum from the same stress normalization.
+F09	1.5	Control same-chirality and surface terms in that vacuum sector with the SU(3) center and discrete axial data.
+F10	1	Prove vacuum membership and annihilation by all four real charges and join the entire dependency chain.
