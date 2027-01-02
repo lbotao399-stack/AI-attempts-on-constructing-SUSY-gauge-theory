@@ -7,7 +7,7 @@ i=(p/'ActualExplicitGlobalSlotIncidenceJan02.lean').read_text()
 c=(p/'ActualExplicitGlobalComponentSignatureJan02.lean').read_text()
 scope=s[s.index('section ActualGlobalMaster'):s.index('end ActualGlobalMaster')]
 assert 'WMaster' in scope and '(actualOldComponentInheritedRole432 DMn.shape SLMn.shape' in scope
-assert 'MasterMandatory MasterOptional' in scope and 'MasterPrior j a b d bs' in scope
+assert 'MasterMandatory MasterOptional' in scope and 'MasterPrior l j a b d bs' in scope
 assert 'actualExplicitCompleteGlobalBranchJan02 DMn SLMn' in scope
 assert 'actualExplicitGlobalMasterPhysicalChartJan02' in scope
 assert 'hPopulation' not in scope.replace('no hPopulation assumption','')
