@@ -11,6 +11,7 @@ import ActualIntrinsicRegionStoredQueryRosterJan02
 import ActualIntrinsicOptionalNearQueryJan02
 import ActualIntrinsicMandatoryHaloHitJan02
 import ActualExplicitFreshPredictorPotentialJan02
+import ActualEmittedRetainedCoarseJan02
 import ActualIntrinsicOriginalRegionStaticInclusionJan02
 import ActualAssignedFixedRegionWordReplayJan02
 import ActualAssignedMeasuredGraphTriangleJan02
@@ -1411,6 +1412,24 @@ If a previous emitted label contains distinct tensor eligibility
 sources, retain those unaggregated sources before grouping
 (or prove the original same-source invariance). -/
 variable (priorDecode:PriorRead→List Read)
+/-- Fresh receiver of the actual previous output-held physical
+dependency list. Never promote previous integrated raw/column/
+incoming roles to the current U. The chronological emitted
+q record itself supplies its true retained held set and X. -/
+def actualExplicitFreshPriorReadDecodeJan02(prevN:ℕ+)
+    (h:PriorRead=ActualOldPhysicalRead432 prevN.val N.val)(a:PriorRead):List Read:=by
+  letI:NeZero prevN.val:=⟨prevN.ne_zero⟩
+  exact actualEmittedPriorDecodeJan02 (k:=M.val) (cast h a)
+
+structure ActualExplicitMasterRetainedPriorReadReceiptJan02 where
+  prevN:ℕ+
+  readType:PriorRead=ActualOldPhysicalRead432 prevN.val N.val
+  decodeExact:priorDecode=actualExplicitFreshPriorReadDecodeJan02 prevN readType
+  outputOnly:∀q∈priorShape.keys,∀I:Finset Mark,∀a∈priorShape.reads q I,
+    match cast readType a with
+    | .coarse _ | .coarseSite _=>True
+    | _=>False
+
 local notation "hPriorRead"=>fun z q I=>
   actualExplicitPriorEmissionReadsJan02 priorShape priorRaw priorPrice priorPriceBound
     (A.rawNative z) (A.rawNative 0) q I
@@ -2501,14 +2520,13 @@ def actualExplicitMasterESupportJan02(l:PhysicalSource)(e:Copy):Finset (Site N.v
       (fun k=>globalOriginalESupport k (l k))
 local notation "originalESupport"=>actualExplicitMasterESupportJan02
 
--- True original geometric source at one owner: selected
--- lifted connected length, actual root and complete
+-- True original geometric source at one owner: actual
+-- measured input support cover, projected anchor and complete
 -- additional declared stencil. Its source reads precisely
 -- the owner's immutable label, numbered firsts/marks and
 -- actual absolute path labels, not any outside completion.
 structure ActualExplicitELocalGeometryJan02 where
   root:NativeSite M.val
-  liftedLength:ℕ
   fineCoverDiameter:ℝ
   fineCoverDiameterNonneg:0≤fineCoverDiameter
   extraStencil:Finset (NativeSite M.val)
@@ -2517,11 +2535,43 @@ structure ActualExplicitELocalGeometryJan02 where
 -- fixed numerical hull constant chosen before L. The actual
 -- physical source must supply dMf of the complete original X.
 variable (CE:ℝ)
-variable (globalELocalGeometry:(k:Key)→IndependentSource k→List (ℕ×Bs×Finset Mark)→List Read→
-  List (ActualExplicitAbsoluteSlotLabelJan02 (actualOldResolvedOpen432 N M WMaster).bank
-    (actualOldResolvedPair432 N M WMaster).bank)→ActualExplicitELocalGeometryJan02)
--- Exact original prior lifted source geometry/length supplier
--- is still required. Short/raw decision is computed below.
+/-- Actual original stored read anchors, before any new seed
+queries. The ordered path record itself is retained separately.
+A negative traversal has already been decoded to its true stored
+predecessor by the original physical read map. -/
+def actualExplicitMasterReadAnchorsJan02(e:Read):Finset (NativeSite M.val):=
+  match e with
+  | .raw l | .column l | .incoming l=>
+    (actualOldPhysicalLinkEndpoints432 ({l}:Finset (Link N.val))).image
+      (nativeCenteredParent (m:=M.val) C.gaugeStep.L)
+  | .coarse l=>(actualOldPhysicalLinkEndpoints432 ({l}:Finset (Link M.val))).image toNativeSite
+  | .fineSite x=>{nativeCenteredParent (m:=M.val) C.gaugeStep.L x}
+  | .coarseSite x=>{toNativeSite x}
+
+/-- Literal original (11.6) d_Mf(X_i), projected anchor and
+Components permitted radius-r Wick/stencil margin, on the
+actual immutable regular label and its true selected paths.
+No fitted or arbitrary local geometry callback. Distinct
+connected-lift/winding and rectangular containment receipts
+remain genuine; a cover count alone does not prove these. -/
+def globalELocalGeometry(k:Key)(_q:IndependentSource k)
+    (first:List (ℕ×Bs×Finset Mark))(reads:List Read)
+    (_labels:List (ActualExplicitAbsoluteSlotLabelJan02 (actualOldResolvedOpen432 N M WMaster).bank
+      (actualOldResolvedPair432 N M WMaster).bank)):ActualExplicitELocalGeometryJan02:=by
+  classical
+  exact match k.val with
+  | .inr (.inr (.inr ⟨.inl e,_⟩))=>
+    let X:=actualExplicitMasterGroupedESupportJan02 priorQSupport e
+    let bFine:=Nat.ceil ((Real.log y)^2)
+    let d:ℕ:=actualHistoricalPhysicalCoverNumberJan02 bFine X
+    let root:=nativeCenteredParent (m:=M.val) C.gaugeStep.L (priorEAnchor e)
+    let slots:Finset (Site N.val):=(first.flatMap
+      (fun a=>a.2.1.toList.map (fun b=>(actualOldComparisonUnderlyingCoord432 b).1))).toFinset
+    let anchors:=((X∪slots).image (nativeCenteredParent (m:=M.val) C.gaugeStep.L))∪
+      reads.toFinset.biUnion actualExplicitMasterReadAnchorsJan02
+    {root:=root,fineCoverDiameter:=d,fineCoverDiameterNonneg:=by positivity,
+      extraStencil:=anchors.biUnion (fun x=>Finset.univ.filter (fun z=>dist x z≤r))}
+  | _=>{root:=0,fineCoverDiameter:=0,fineCoverDiameterNonneg:=le_rfl,extraStencil:=∅}
 
 -- Literal actual post key leaf, fixed before optional defaults.
 -- SL final .inr is the existing regional closed scalar bank.
@@ -3293,13 +3343,17 @@ local notation "actualStageLegality"=>
     actualMIDOwnerAdjacencyProjection432 (M:=M) C.gaugeStep.L regionCutF e⊆
       originalFullSeedHalo851 sites (bRegion:ℝ) s) ∧
   Nonempty (ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y)) ∧
-  FreshResidualBaseExact
+  FreshResidualBaseExact ∧
+  Nonempty (ActualExplicitMasterRetainedPriorReadReceiptJan02 (priorShape:=priorShape) (priorDecode:=priorDecode))
 -- The original physical U raw arguments (not additional graph/outer
 -- measure metadata); complete prior emitted reads and chosen tensor
 -- geometric Wick argument lists are decoded below.
 -- A true intrinsic raw source is determined by the immutable
 -- source at its own physical key, not outside completions.
-variable (globalIntrinsicURaw:(k:Key)→IndependentSource k→Finset (Link N.val))
+-- The literal previous emitted dependency list and actual prior
+-- indicator/geometry replay below already contain every original U
+-- argument. No second per-key arbitrary intrinsic raw source.
+def globalIntrinsicURaw(_k:Key)(_q:IndependentSource _k):Finset (Link N.val):=∅
 local notation "intrinsicAt" l=>fun k:Key=>globalIntrinsicURaw k (l k)
 local notation "MasterGeometryReads" l I cs j a b d bs=>fun k:Key=>
   match globalGeometry l I cs j a b d bs with
@@ -3429,8 +3483,8 @@ def actualExplicitMasterEProjectedStencilJan02(l:PhysicalSource)(I:Finset Mark)
 
 /-- Complete original E remote core is built from true local
 geometry and its actual complete U inputs. Structural short
-comes from the actual original lifted-length cutoff, not an
-additional Boolean callback or coordinate-test survivor. -/
+comes from the original measured d_Mf(X_i) cubed cutoff, not
+a lifted path-length proxy or a coordinate-test survivor. -/
 def actualExplicitMasterPriorRemoteJan02(l:PhysicalSource)(I:Finset Mark)
     (cs:List (Finset Mark×Finset Mark))(j:Fin LwM.count)(a b:Bs)(d:GlobalAssign a b)
     (bs:List (Bs×Bs)):ActualOldWholeSiteRemoteRead432 (N:=N)(M:=M) (fun e:E=>mult (.inl e)) where
@@ -3553,7 +3607,11 @@ local notation "MasterPriorSupport" l I cs j a b d bs=>
 -- to its actual physical source key BEFORE the component
 -- graph. There is no free class-dependent addition after
 -- the support/Used population has been calculated.
-variable (globalBaseZSource:Key→Finset Act)
+-- All genuine explicit coordinate occurrences are registered by
+-- actual mandatory/current/ratio/prior profile packets. Active
+-- post/region/Wick U operands are decoded from physical raw
+-- arguments before color saturation. No independent baseline Z.
+def globalBaseZSource(_k:Key):Finset Act:=∅
 -- Complete actual prior remote and active-mask queries: the
 -- original full physical E argument list and separate orbit
 -- registration (or K's full argument list) determine the
@@ -15495,6 +15553,28 @@ theorem actualExplicitMasterPriorCoverAdjacentJan02
         (actualHistoricalOutputCoverJan02 H.x0 H.ratio (H.level+1))
         (actualExplicitMasterHistoricalPriorSupportJan02 e):ℝ):=by
   rw [actualHistoricalCoverAdjacentJan02]; rfl
+
+/-- The actual E guard's d_Mf is exactly the previous
+measured support cover at the shared chronological fine b(y),
+not the selected path length or a new diameter. -/
+theorem actualExplicitMasterELocalCoverExactJan02
+    (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))
+    (k:Key)(e:E)(j:Fin (mult (.inl e)))
+    (hk:k.val=.inr (.inr (.inr ⟨.inl e,j⟩)))
+    (q:IndependentSource k)(first:List (ℕ×Bs×Finset Mark))(rs:List Read)
+    (labels:List (ActualExplicitAbsoluteSlotLabelJan02
+      (actualOldResolvedOpen432 N M WMaster).bank
+      (actualOldResolvedPair432 N M WMaster).bank)):
+    (globalELocalGeometry k q first rs labels).fineCoverDiameter=
+      actualExplicitMasterPriorCoverAtJan02 H (.inl e)∧
+    (globalELocalGeometry k q first rs labels).root=
+      nativeCenteredParent (m:=M.val) C.gaugeStep.L (priorEAnchor e):=by
+  unfold globalELocalGeometry
+  rw [hk]
+  constructor
+  · simp [actualExplicitMasterPriorCoverAtJan02,actualExplicitMasterHistoricalPriorSupportJan02,
+      actualHistoricalFineCoverJan02,actualHistoricalLevelCoverJan02,H.actualY]
+  · rfl
 
 /-- Distinguish the original regular anchor norm from the
 exceptional K physical support hit norm. Actual present
