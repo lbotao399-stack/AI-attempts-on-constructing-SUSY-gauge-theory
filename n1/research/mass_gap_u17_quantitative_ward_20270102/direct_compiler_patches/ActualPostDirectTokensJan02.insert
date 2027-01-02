@@ -1,0 +1,84 @@
+-- Direct numerical geometry of the exact existing corrected master.
+-- Values are structural only. Read callbacks are changed BEFORE
+-- raw repair/reference and decision-read enlargement.
+local notation "postGeoX" => centeredFineOfOriginal N C.gaugeStep.L C.cutF
+  (rawColumn C.gaugeStep.L (fun _=>1) (fun _=>1) F0 d0 χ)
+local notation "postGeoF" => centeredFineOfOriginal N C.gaugeStep.L C.cutF masterFineField
+local notation "postGeoW" => centeredCoarseOfOriginal M C.cutC (fun _=>1)
+local notation "postGeoCutF" => actualCenteredFineCut N C.gaugeStep.L C.cutF
+local notation "postGeoCutC" => actualCenteredCoarseCut M C.cutC
+local notation "postGeoRX" => fineReadOfOriginal N C.gaugeStep.L C.cutF
+  (fun e:Link N.val=>[ActualOldPhysicalRead432.column e])
+local notation "postGeoRF" => fineReadOfOriginal N C.gaugeStep.L C.cutF repaired
+local notation "postGeoRC" => coarseReadOfOriginal M C.cutC coarse
+local notation "postGeoGin" => explicitIncomingBank prior C.spinStep postGeoF postGeoCutF postGeoRF C.a
+local notation "postGeoGout" => explicitGraphBank (generatedOut m prior) postGeoW postGeoCutC
+  postGeoRC C.gaugeStep.L C.a
+local notation "postGeoD" => actualCorrectedSymGraphExplicitJan02 C.spinHs C.spinStep
+  postGeoX postGeoF postGeoW postGeoCutF postGeoCutC C.η C.K C.a
+  postGeoRX postGeoRF postGeoRC postGeoGin postGeoGout ω
+local notation "postGeoCL" => actualCorrectedSymContourExplicitJan02 C.spinHs C.spinStep
+  postGeoX postGeoF postGeoW postGeoCutF postGeoCutC C.η C.K C.a
+  postGeoRX postGeoRF postGeoRC postGeoGin ω
+local notation "postGeoFlatCL" => actualCorrectedSymContourExplicitJan02 C.spinHs C.spinStep
+  (fun _=>1) (fun _=>1) (fun _=>1) postGeoCutF postGeoCutC C.η C.K C.a
+  postGeoRX postGeoRF postGeoRC (postGeoGin.scale 0) ω
+local notation "postGeoPair" =>(actualCorrectedSymCompressionResolventBetweenIsoJan02
+  C.spinHs C.spinStep postGeoX (fun _=>1) postGeoF (fun _=>1) postGeoW (fun _=>1)
+  postGeoCutF postGeoCutC C.η C.K C.a
+  postGeoRX postGeoRX postGeoRF postGeoRF postGeoRC postGeoRC
+  postGeoGin (postGeoGin.scale 0) ⟨fun _ _=>Equiv.refl _,fun _ _ _=>rfl⟩ ω ω 0 0).shape
+
+-- Literal structural independence of every full numbered path
+-- from read callbacks. The prior Option determines the actual
+-- shape before this definitional relabel; the fields are the
+-- SAME master fields. No assumption coefficient/read equality.
+def actualExplicitMasterPostGeoDShapeJan02(i j:SpinSite M):
+    BM.graph.Path i j≃postGeoD.Path i j:=by
+  cases prior <;> exact Equiv.refl _
+
+def actualExplicitMasterPostGeoLogShapeJan02(i:SpinCompression N M):
+    (BM.contour.bank 0).Path i i≃(postGeoCL.bank 0).Path i i:=by
+  cases prior <;> exact Equiv.refl _
+
+def actualExplicitMasterPostDirectGraphReadsJan02(i j:PS)
+    (p:DM0.bank.Path i j):List Read:=
+  let u:=(masterSlot i).1
+  let v:=(masterSlot j).1
+  postGeoD.reads u v (actualExplicitMasterPostGeoDShapeJan02 u v p.val)
+
+local notation "postGeoIRead" => coarseReadOfOriginal N C.cutF repaired
+local notation "postGeoIReads" => explicitScalarParentReads masterIfine C.spinStep C.cutF C.cutC
+  (explicitIReads Rin masterOldF postGeoIRead keepRi keepJi C.cutF 1 C.a C.gaugeHs priorScalar.σ)
+
+-- Exactly original SLbase disjoint path branches. Direct Scl
+-- list retains both ordered paths and all numerical face reads,
+-- not its raw selector/negative-test-only enlargement.
+def actualExplicitMasterPostDirectScalarReadsJan02(i j:PS)
+    (p:SLmaster.Path i j):List Read:=
+  match p with
+  | .inr _=>[]
+  | .inl q=>match q with
+    | .inl (.inl (.inl (.inl k)))=>
+      explicitRReads Rout masterRfield postGeoRC keepRo C.cutC C.spinStep.L C.a i j k
+    | .inl (.inl (.inl (.inr k)))=>
+      explicitJReads masterRfield postGeoRC keepJo C.cutC C.spinStep.L C.a
+        (C.gaugeHs++[C.gaugeStep]) C.row.σout i j k
+    | .inl (.inl (.inr k))=>
+      let u:=k.val.val.1
+      let q:=actualExplicitMasterPostGeoLogShapeJan02 u k.val.val.2
+      (postGeoCL.bank 0).reads u u q++
+        (postGeoFlatCL.bank 0).reads u u (postGeoPair u u q)
+    | .inl (.inr k)=>
+      (actualCorrectedSclDirectNumericLinksJan02 S meshes k.val.val).map ActualOldPhysicalRead432.coarse
+    | .inr k=>postGeoIReads i j k
+
+def actualExplicitMasterPostDirectTokensJan02(u:PostRole):List Read:=
+  match u with
+  | none=>[]
+  | some (.inl p)=>actualOldNativeCoarseHeldReads432 M C.cutC DM
+      actualExplicitMasterPostDirectGraphReadsJan02 p.1 p.2.1 p.2.2
+  | some (.inr p)=>actualOldNativeCoarseHeldReads432 M C.cutC SLM
+      actualExplicitMasterPostDirectScalarReadsJan02 p.1 p.1 p.2
+
+local notation "postDirectTokens"=>actualExplicitMasterPostDirectTokensJan02

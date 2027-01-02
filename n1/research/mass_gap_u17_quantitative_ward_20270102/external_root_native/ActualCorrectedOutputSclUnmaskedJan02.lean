@@ -44,6 +44,24 @@ def actualCorrectedSclUnmaskedValueJan02:K→ℂ
   | .inr (.inl k)=>actualOldPriorC3UnitValue432 (actualExplicitOutputSclC3RecordJan02 S meshes k) U
   | .inr (.inr k)=>actualOldPriorC4UnitValue432 (actualExplicitOutputSclC4RecordJan02 S meshes k) U
 
+/-- Direct numerical based geometry of the SAME selected Scl
+key, before its raw selector/flag tests. Keep repeated route
+positions in the length list. Its raw physical read closure
+is retained separately by the original source. -/
+def actualCorrectedSclDirectNumericLinksJan02:K→List (Link M.val)
+  | .inl (.inl (h,p))=>(actualOldNativeEllFaceRead432 p).toList.map
+      (actualOldOrdinarySignedNativeStored432 C.cutC h)
+  | .inl (.inr (h,p,q,q'))=>
+      ((actualRouteReads p.1 (actualOldNativeEllColumnPath432 q))++
+        (actualOldNativeEllFaceRead432 (actualOldNativeEllColumnTarget432 p q)).toList++
+        (actualRouteReads p.1 (actualOldNativeEllColumnPath432 q'))++
+        (actualOldNativeEllFaceRead432 (actualOldNativeEllColumnTarget432 p q')).toList).map
+          (actualOldOrdinarySignedNativeStored432 C.cutC h)
+  | .inr (.inl k)=>(actualClassicalC3ReadList (actualExplicitOutputSclC3RecordJan02 S meshes k)).map
+      (fun e=>((siteEquiv M C.cutC).symm e.1,e.2))
+  | .inr (.inr k)=>(actualClassicalC4ReadList (actualExplicitOutputSclC4RecordJan02 S meshes k)).map
+      (fun e=>((siteEquiv M C.cutC).symm e.1,e.2))
+
 variable (X3:(ActualClassicalC3CoverKey432 M×ActualStationaryHChannel)→Finset (Paper.Lattice M))
 variable (X4:(ActualClassicalC4CoverKey432 M×ActualStationaryHChannel)→Finset (Paper.Lattice M))
 variable (keep:Finset K)(weight:K→ℝ)(hw:∀k,0≤weight k)
