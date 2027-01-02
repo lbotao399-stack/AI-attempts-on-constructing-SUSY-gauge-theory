@@ -1,3 +1,5 @@
+import ActualCorrectedSymScalarLabelJan02
+import ActualOriginalMeasuredSymmetricReadJan02
 import ActualCorrectedSymmetricRegionJan02
 import ActualOriginalMeasuredSymmetricGraphJan02
 import ActualOriginalCorrectedUsedNumericJan02
@@ -43,6 +45,8 @@ namespace Step17Source.Occupied.OriginalCorrectedDirectProvenanceJan02
 open Step17Source.Occupied.Marked
 open Step17Source.Occupied.OriginalMeasuredVariableGraphJan02
 open Step17Source.Occupied.OriginalMeasuredSymmetricGraphJan02
+open Step17Source.Occupied.OriginalMeasuredSymmetricReadJan02
+open Step17Source.Occupied.OriginalCorrectedSymScalarLabelJan02
 open Step17Source.Occupied.OriginalCorrectedSymmetricRegionJan02
 open Step17Source.Occupied.OriginalMaskedVariableWickJan02
 open Step17Source.Occupied.OriginalMaskFrozenScalarLedgerJan02
@@ -158,9 +162,20 @@ open MeasureTheory
 local notation "NS" => XuGap.ActualFiniteSU2OverlapU01.Slot M.val
 local notation "PS" => Paper.ActualAuthorGeneratedExteriorRead432.Slot M
 variable (agree:(Used→ℝ)→Read→Prop)
-variable (hW:∀z,ActualPhysicalWickReadAgreement432 (B 0).wick (B z).wick (agree z))
-variable (hG:∀z,ActualCountablePathReadAgreement432 (B 0).graph (B z).graph (agree z))
-variable (hCL:∀z,ActualRootContourReadAgreement432 (B 0).contour (B z).contour (agree z))
+/-- Literal physical registered raw/repair decoder equality inputs.
+All symmetric path read transports are generated from these; the
+coarse repaired field Us is fixed here on this actual one-Used chart. -/
+variable (hRaw:∀z l,(∀b∈raw l,agree z b)→A.rawNative 0 l=A.rawNative z l)
+variable (hRepair:∀z l,(∀b∈repaired l,agree z b)→Vs 0 l=Vs z l)
+local notation "hW" z => actualMeasuredSymmetricWickRead m (A.rawNative 0) (A.rawNative z) (Vs 0) (Vs z) Us Us assigned F0 d0 χ
+  raw repaired assignment colRead incoming coarse
+  (fun e b hb=>List.mem_append_right _ hb) (hRaw z) (hRepair z) (hRepair z) (fun _ _=>rfl) ω
+local notation "hG" z => actualMeasuredSymmetricGraphRead m (A.rawNative 0) (A.rawNative z) (Vs 0) (Vs z) Us Us assigned F0 d0 χ
+  raw repaired assignment colRead incoming coarse
+  (fun e b hb=>List.mem_append_right _ hb) (hRaw z) (hRepair z) (hRepair z) (fun _ _=>rfl) ω
+local notation "hCL" z => actualMeasuredSymmetricContourRead m (A.rawNative 0) (A.rawNative z) (Vs 0) (Vs z) Us Us assigned F0 d0 χ
+  raw repaired assignment colRead incoming coarse
+  (fun e b hb=>List.mem_append_right _ hb) (hRaw z) (hRepair z) (hRepair z) (fun _ _=>rfl) ω
 variable (keepG:∀i j,Finset ((B 0).graph.Path i j))
 local notation "idG" => ({shape:=fun z=>(hG z).shape,
   lift:=fun z i j p=>((hG z).sameLift i j p).symm,
@@ -174,8 +189,8 @@ variable (keepJi:Finset (ActualFirstStationaryUnitRootKey N))
 variable (keepRo:Finset (ActualFirstStationaryScalarRootKey m.incOut))
 variable (keepJo:Finset (ActualFirstStationaryUnitRootKey M))
 variable (keepLogBase:Finset (ActualPhysicalContourRootKey (B 0).contour))
-local notation "keepLog" z=>keepLogBase.map
-  (Equiv.sigmaCongrRight (fun i=>(hCL z).atZero.shape i i)).toEmbedding
+local notation "keepLog" z=>selectedRootKeep (fun t=>(B t).contour) (0:Used→ℝ)
+    agree (fun t=>hCL t) keepLogBase z
 local notation "g0" z=>priorActualMeasuredStationary m
   (maskFrozenFine C.gaugeStep.L Us (A.rawNative z) (Vs z) assigned F0 d0 χ)
   (correctedFineRead N M C.gaugeStep.L assigned F0 raw repaired assignment coarse)
@@ -186,6 +201,12 @@ local notation "pairCL" z => ordinaryMaskedSymmetricTrialFlatShape N M C.gaugeSt
   C.spinHs C.spinStep (A.rawNative z) (Vs z) Us assigned F0 d0 χ C.cutF C.cutC C.η C.K C.a
   raw repaired assignment colRead incoming coarse (g0 z)
   (outgoingActualMeasuredStationary m Us coarse) ω
+
+local notation "hFlatCL" z=>actualMeasuredSymmetricTrialFlatRead m (A.rawNative 0) (A.rawNative z) (Vs 0) (Vs z) Us Us assigned F0 d0 χ
+    raw repaired assignment colRead coarse (hRaw z) (hRepair z) (fun _ _=>rfl) ω
+local notation "hPairCL" z=>actualMeasuredSymmetricTrialPairSquare m (A.rawNative 0) (A.rawNative z) (Vs 0) (Vs z) Us Us assigned F0 d0 χ
+    raw repaired assignment colRead incoming coarse (fun e b hb=>List.mem_append_right _ hb)
+    (hRaw z) (hRepair z) (hRepair z) (fun _ _=>rfl) ω
 
 /-- Keep original raw coarse unit action and all physical raw
 support labels at the corrected component selection below. -/
@@ -209,9 +230,35 @@ local notation "SLreads" z=>correctedPositiveScalarReads C.gaugeStep.L Us C.cutC
     C.cutF C.cutC C.gaugeHs m.σin m.incIn m.Rin C.a keepRi keepJi raw repaired assignment coarse)
   (actualOldOutputSclSelectedReads432 S meshes V v SclX3 SclX4 SclKeep SclWeight SclWeightNonneg (fun _=>[]))
 
-variable (sShape:∀z i j,(SLbank 0).Path i j≃(SLbank z).Path i j)
-variable (sWeight:∀z i j p,(SLbank z).weight i j (sShape z i j p)=(SLbank 0).weight i j p)
-variable (sRead:∀z i j p,SLreads z i j (sShape z i j p)=SLreads 0 i j p)
+local notation "LShape" z i j => selectedLogShape (fun t=>(B t).contour) (fun t=>flatCL t) (0:Used→ℝ)
+  agree (fun t=>hCL t) (fun t=>pairCL t) keepLogBase C.gaugeStep.L C.cutC m.lo m.hi z i j
+local notation "sShape" z i j => (Equiv.sumCongr (Equiv.sumCongr
+  (Equiv.sumCongr (Equiv.sumCongr (Equiv.refl _) (Equiv.refl _)) (LShape z i j))
+    (Equiv.refl _)) (Equiv.refl _):(SLbank 0).Path i j≃(SLbank z).Path i j)
+def actualCorrectedScalarWeight (z:Used→ℝ)(i j:PS)
+    (p:(SLbank 0).Path i j):
+    (SLbank z).weight i j (sShape z i j p)=(SLbank 0).weight i j p := by
+  rcases p with (((p|p)|p)|p)|p
+  · rfl
+  · rfl
+  · exact selectedLogWeight (fun t=>(B t).contour) (fun t=>flatCL t) (0:Used→ℝ)
+      agree (fun t=>hCL t) (fun t=>pairCL t) keepLogBase C.gaugeStep.L C.cutC m.lo m.hi z i j p
+  · rfl
+  · rfl
+
+def actualCorrectedScalarReadsEq (z:Used→ℝ)(i j:PS)
+    (p:(SLbank 0).Path i j):
+    SLreads z i j (sShape z i j p)=SLreads 0 i j p := by
+  rcases p with (((p|p)|p)|p)|p
+  · rfl
+  · rfl
+  · exact selectedLogReads_eq (fun t=>(B t).contour) (fun t=>flatCL t) (0:Used→ℝ)
+      agree (fun t=>hCL t) (fun t=>hFlatCL t) (fun t=>pairCL t) (fun t=>hPairCL t)
+      keepLogBase C.gaugeStep.L C.cutC m.lo m.hi z i j p
+  · rfl
+  · rfl
+
+
 local notation "SL" => ({shape:=SLbank 0,coeff:=fun z i j p=>(SLbank z).coef i j (sShape z i j p)}:
   ActualHeldPathFamily (Used→ℝ) PS PS)
 local notation "Dn" => actualOldNativeCoarseHeldPath432 M C.cutC D
@@ -677,7 +724,7 @@ variable (hPriorPacket:∀j a b d bs,pAllowed I0 cs0 j a b d bs=true→∀k∈c.
 variable (hOwnerPacket:∀o∈OwnersΓ,(mandatoryPacket o).raw⊆Sraw∧(mandatoryPacket o).z⊆Zreads)
 variable (hOptPacket:∀q∈OptΓ,(OPacket q).raw⊆Sraw∧(OPacket q).z⊆Zreads)
 include hForest hRegion hRegionComplete hDefaultZero hCompanion hCompanionZero hPriorRead hComparisonRead
-  sWeight sRead hBranchRaw hPriorPacket hOwnerPacket hOptPacket in
+  hRaw hRepair hBranchRaw hPriorPacket hOwnerPacket hOptPacket in
 def actualOriginalCorrectedChronologicalOneUsedRawGroupJan02
     (out:Finset (SignedSlot NS)):ℂ:=
   actualOldLaterProvenanceConditional432 Dn.shape SLn.shape mult Roles W0 Wz agree
