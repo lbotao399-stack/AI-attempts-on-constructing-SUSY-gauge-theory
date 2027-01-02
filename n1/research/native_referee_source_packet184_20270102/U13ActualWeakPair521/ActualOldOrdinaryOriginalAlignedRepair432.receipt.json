@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldOrdinaryOriginalAlignedRepair432",
+  "sourceSHA256": "3772056b4afc4fa2f7ccbda787b84bf74307b02fe1c7e476b58542029a6f54cc",
+  "logSHA256": "e49fbb1fdada7e36828f21264011307e69700c62d1e39ca75c864969343e6ede",
+  "objectSHA256": "ff33e5c9885830fa53e0c8699ac1873d73cc04383abc01d46e8c7a50a05b63a2",
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Exact corrected same raw-frame aligned reference F, relative tree root identity, common clipped replica actual links <=4d and same shifted links. No unaligned equality."
+}

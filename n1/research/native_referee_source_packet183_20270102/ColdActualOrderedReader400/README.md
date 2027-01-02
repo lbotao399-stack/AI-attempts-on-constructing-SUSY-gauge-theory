@@ -1,0 +1,1 @@
+Actual complete arbitrary whole negative-J native packed marked/empty ratio to additive physical heat using literal two scalar source maps and fixed full auxiliary contact. Actual same mass parameter and raw Wilson/Haar weight; only fixed nonzero swap/reference/dimension constants cancel. All std3; no positivity or fitted law.

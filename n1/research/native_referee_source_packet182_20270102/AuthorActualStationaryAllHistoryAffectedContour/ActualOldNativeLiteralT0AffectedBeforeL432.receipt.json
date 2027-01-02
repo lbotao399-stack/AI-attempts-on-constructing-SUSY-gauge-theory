@@ -1,0 +1,16 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeBoxLinearThreshold432": "0657c36b8f263fe9f0e3f4fed057fb5bcde48d9be992bbe021bf5576ca0f0001",
+    "ActualOldNativeLiteralT0RectAdmission432": "f646cae8035c8bbd6fea58937089026d58411b88716371aa1592ccd18e6fcc86",
+    "ActualOldNativeOwnerStageChoice432": "efa8bac9e8c58ec6f792b6386aefebd3cdcb56f266786d70e3624942acfb4c2d",
+    "ActualOldNativeScheduledBeforeLScalarPrices432": "1ebd8ce421a20a6a63e7387fc5e04bb83121ab289e7c5d8ccd0b4c59580b3bae"
+  },
+  "exit": 0,
+  "logSHA256": "0062a03462f5d70711c2343846fd012a20307cc0b5c345886ada6e5628c007fb",
+  "module": "ActualOldNativeLiteralT0AffectedBeforeL432",
+  "objectSHA256": "f6b289343414abccfbe3262ab9ac63e56865d6c58deae30c5e0e288912f394e7",
+  "planSHA256": "1acb476497bb9ff63313e9eb586b007b8993bb89999a7a9adb0788d7ef90fb40",
+  "sourceSHA256": "c1635dfa32eb82091677d7654d5332ff9484e704be42efb0d0422e24343c39b8",
+  "wallSeconds": 10.831910469001741
+}

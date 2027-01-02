@@ -1,0 +1,1 @@
+Actual closed-past plaquette values and full half-local product of arbitrary face scalar factors depend only on true target PastLink on the same raw doubled native lattice. Genuine shifted temporal four-link path and periodic wrap, using p390 exact geometry. Native Lean 4.32 trust0 EXIT0 two standard3. No actual full scalar split or fitted heat equivalence.

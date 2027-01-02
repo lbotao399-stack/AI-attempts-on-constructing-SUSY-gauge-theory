@@ -1,0 +1,40 @@
+{
+  "modules": {
+    "ActualOldCompleteUsedReadMarginal432": {
+      "blob": "45e89286daedb995aa926f653fda77ced9788289",
+      "path": "n1/research/dot_real_hidden_connected_forest_registered_AP_sources_20261231/ActualOldCompleteUsedReadMarginal432.lean",
+      "sha256": "7aea5755150a2a8658aff28ce5b2bb717d0875c10cacab570f3f3de6740fd79f"
+    },
+    "ActualOldHeldPairReadSupport432": {
+      "blob": "31753317a463086ce23bf0d01ecc0cd8b2cd8ecb",
+      "path": "n1/research/dot_real_hidden_connected_forest_registered_AP_sources_20261231/ActualOldHeldPairReadSupport432.lean",
+      "sha256": "0ffec8c14364559ea980aa929feb6afd9c552b1a0142dd64464686e52c468e39"
+    },
+    "ActualOldPhysicalReadToken432": {
+      "blob": "5ef027b6c5cc443a64792b5492842e4df8652434",
+      "path": "n1/research/dot_actual_old_complete_path_read_compression_registry_sources_20261231/ActualOldPhysicalReadToken432.lean",
+      "sha256": "be958eff528918c49836dde9a990889f3526634144866582f96737fe64f236d5"
+    },
+    "ActualThreeListAssignmentReadRegistry432": {
+      "blob": "6c1bf688d1776358e71ad0dbc0b622b2af7772a2",
+      "path": "n1/research/dot_actual_old_complete_path_read_compression_registry_sources_20261231/ActualThreeListAssignmentReadRegistry432.lean",
+      "sha256": "b479e34740c4b9d57e667c24d386b83fd67886bad3ee924d95489e0205bb435e"
+    },
+    "OriginalActualRepairReferenceGenerated851": {
+      "blob": "93215e4594d4ed45acbeb58b7ac6a1001692d281",
+      "path": "n1/research/u04_actual_repair_reference_generator432_20261230/OriginalActualRepairReferenceGenerated851.lean",
+      "sha256": "3f8361164953d5df241d36e6b628d3d987854eb7542755b63d8e03e96d9fadbd"
+    },
+    "OriginalActualRepairReferenceSchedule851": {
+      "blob": "c61282b4dc6a51a094f707d9c09439f6454e5fb0",
+      "path": "n1/research/u04_actual_repair_reference_generator432_20261230/OriginalActualRepairReferenceSchedule851.lean",
+      "sha256": "8cf10afbd005ebda05e6013192675737c0db6e94838de11a903d0b7c8b2e23a5"
+    },
+    "OriginalActualRepairScheduleLocalReads851": {
+      "blob": "283585269fdfd609c5f545c06a68a5c68e2fa941",
+      "path": "n1/research/native_referee_source_packet151_20261231/portable-actual-repair-schedule-locality432/OriginalActualRepairScheduleLocalReads851.lean",
+      "sha256": "bd0fc49e3a41f5e79f0a5abbd4b5cb5445d3005dedb29ab84ddae503d86cfa4d"
+    }
+  },
+  "ref": "12304d6b"
+}

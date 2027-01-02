@@ -1,0 +1,1 @@
+Exact numerical at-s scalar rebind, proof-only beta/zeta normalized before rewriting literal row and radius to actual input v/r and original floor cut. Same chosen numerical cutoff; no physical closure. Strict trust0 receipts. Supersedes prior v4 proof where rewrite was unused.

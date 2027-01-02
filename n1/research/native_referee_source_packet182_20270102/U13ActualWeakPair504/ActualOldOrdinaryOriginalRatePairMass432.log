@@ -1,0 +1,14 @@
+ActualOldOrdinaryOriginalRatePairMass432.lean:117:10: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalRatePairMass432.lean:121:10: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+'Step17Source.Occupied.Marked.ActualOldOrdinaryOriginalRatePair432.groupedMulMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldOrdinaryOriginalRatePair432.groupedAdjMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldOrdinaryOriginalRatePair432.groupedAddMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldOrdinaryOriginalRatePair432.groupedScaleMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

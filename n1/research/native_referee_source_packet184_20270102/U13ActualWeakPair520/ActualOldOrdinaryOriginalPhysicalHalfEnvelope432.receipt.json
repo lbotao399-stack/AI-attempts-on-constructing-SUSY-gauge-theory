@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldOrdinaryOriginalPhysicalHalfEnvelope432",
+  "sourceSHA256": "556a90db49691db6bbff864c91f041fa972c7d347486cc5267f0f296799c7373",
+  "logSHA256": "e3b16f159306f0a5211c5896ec18f2b4cd4059eda8dc894284cd98660c2f7812",
+  "objectSHA256": "7d32faccbad859698828780538c8194c2e1b95b3c007b533250ed640f415c63c",
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Actual original conditional same-field S/P/H/G/A envelope at same rates, numeric product half, exact own residual. Explicit read/weak/Gin/corrector admissions."
+}

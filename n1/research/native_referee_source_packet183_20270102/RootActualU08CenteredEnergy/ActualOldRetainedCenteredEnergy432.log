@@ -1,0 +1,20 @@
+ActualOldRetainedCenteredEnergy432.lean:29:41: warning: This simp argument is unused:
+  Complex.conj_ofReal
+
+Hint: Omit it from the simp argument list.
+  simp only [̵s̵t̵a̵r̵_̵a̵d̵d̵,̵s̵t̵a̵r̵_̵o̵n̵e̵,̵s̵t̵a̵r̵_̵s̵m̵u̵l̵,̵C̵o̵m̵p̵l̵e̵x̵.̵c̵o̵n̵j̵_̵o̵f̵R̵e̵a̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵d̵d̵_̵m̵u̵l̵,̵m̵u̵l̵_̵a̵d̵d̵,̵o̵n̵e̵_̵m̵u̵l̵,̵m̵u̵l̵_̵o̵n̵e̵,̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵s̵m̵u̵l̵_̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵]̵[̲s̲t̲a̲r̲_̲a̲d̲d̲,̲ ̲s̲t̲a̲r̲_̲o̲n̲e̲,̲ ̲s̲t̲a̲r̲_̲s̲m̲u̲l̲,̲ ̲a̲d̲d̲_̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲a̲d̲d̲,̲ ̲o̲n̲e̲_̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲o̲n̲e̲,̲ ̲m̲u̲l̲_̲s̲m̲u̲l̲_̲c̲o̲m̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲s̲m̲u̲l̲_̲m̲u̲l̲_̲a̲s̲s̲o̲c̲,̲ ̲s̲m̲u̲l̲_̲s̲m̲u̲l̲]̲ at hC
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldRetainedCenteredEnergy432.lean:30:65: warning: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  simp only [̵s̵t̵a̵r̵_̵a̵d̵d̵,̵s̵t̵a̵r̵_̵o̵n̵e̵,̵s̵t̵a̵r̵_̵s̵m̵u̵l̵,̵C̵o̵m̵p̵l̵e̵x̵.̵c̵o̵n̵j̵_̵o̵f̵R̵e̵a̵l̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵d̵d̵_̵m̵u̵l̵,̵m̵u̵l̵_̵a̵d̵d̵,̵o̵n̵e̵_̵m̵u̵l̵,̵m̵u̵l̵_̵o̵n̵e̵,̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵s̵m̵u̵l̵_̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵]̵[̲s̲t̲a̲r̲_̲a̲d̲d̲,̲ ̲s̲t̲a̲r̲_̲o̲n̲e̲,̲ ̲s̲t̲a̲r̲_̲s̲m̲u̲l̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲c̲o̲n̲j̲_̲o̲f̲R̲e̲a̲l̲,̲ ̲a̲d̲d̲_̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲a̲d̲d̲,̲ ̲o̲n̲e̲_̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲o̲n̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲m̲u̲l̲_̲s̲m̲u̲l̲_̲c̲o̲m̲m̲,̲ ̲s̲m̲u̲l̲_̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲ at hC
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'B7ActualOldOriginalObsGauge.actualOldKMassDecomp432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actualOldKMassCircle432' depends on axioms: [propext, Classical.choice, Quot.sound]

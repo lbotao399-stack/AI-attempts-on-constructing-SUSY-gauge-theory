@@ -1,0 +1,23 @@
+{
+  "module": "ActualOldRetainedFourWordMassInsertion432",
+  "sourceSHA256": "238f236ecca7931e8173426a23b002cfc08bd6e8a4b440cddb9b80edff038893",
+  "logSHA256": "e154cd5713a91854b388aa353aa959b1b9942ae594484160bf2867b2562a6f55",
+  "objectSHA256": "06dd7f43e31b68bbae02cbdff8a39fe6e00628a5f0ee0acf4a0022617f1f4815",
+  "inputObjects": [
+    {
+      "name": "ActualOldRetainedTwoWordMassMark432.olean",
+      "sha256": "a28d44aa9795d80c0fd8fb7367ffe3696911d64e3023e16f6ce2c4c123d987d5"
+    },
+    {
+      "name": "ActualOldRetainedFourWordMassInsertion432.lean",
+      "sha256": "238f236ecca7931e8173426a23b002cfc08bd6e8a4b440cddb9b80edff038893"
+    }
+  ],
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Original even ordered four-source word first two pairs and remaining original permutation; no uniform estimate."
+}
