@@ -1,0 +1,43 @@
+ActualOldNativeAffineSignedT0Label432.lean:37:29: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵h̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeAffineSignedT0Label432.lean:43:40: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵h̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeAffineSignedT0Label432.lean:59:15: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  simp only [h̵h̵,̵Bool.false_eq_true, ̲if_false, ̲actualOldNativeFinComplement432]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeAffineSignedT0Label432.lean:62:10: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵h̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeAffineSignedT0Label432.lean:78:15: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  simp only [h̵h̵,̵Bool.false_eq_true, ̲if_false, ̲← ̲Finset.sum_neg_distrib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeAffineSignedT0LabelLift432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAffineSignedT0DrawOffset432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAffineSignedT0Member432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAffineSignedT0Root432' depends on axioms: [propext, Quot.sound]

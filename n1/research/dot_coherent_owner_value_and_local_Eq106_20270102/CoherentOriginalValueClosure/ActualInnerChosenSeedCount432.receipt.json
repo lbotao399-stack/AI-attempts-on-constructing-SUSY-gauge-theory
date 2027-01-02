@@ -1,0 +1,14 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "Mathlib.Data.Finset.Sum": "798985c6cc5e4eb9a77bad51c8a65c41af2613cfb77afd663918ce69047f3765",
+    "OriginalActualChosenSeedSector851": "ff27ccbff5416f9caa9ad7e95ae5495481368233c1d247d336d9ac0d4e59754d",
+    "OriginalActualInnerOwnerRefinement851": "70735d9452a05ece5b85b7ce801ca817779521076a379fff3000067bddb8f858"
+  },
+  "exit": 0,
+  "logSHA256": "4db2145ef4a5e85dc852a0181b8ebb29126517dc53f401a065764b7c102f86eb",
+  "module": "ActualInnerChosenSeedCount432",
+  "objectSHA256": "70b089222224434641a6c5b6e808dba8c5d5cfaba1e8800444465bd84780ddd5",
+  "sourceSHA256": "d07b3ef068d85d3863cc62fd110bf5b8fbf1512c4d2ac0a2cf1a8b29fbdd936f",
+  "wallSeconds": 9.41382475499995
+}

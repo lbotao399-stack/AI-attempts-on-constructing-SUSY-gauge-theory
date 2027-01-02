@@ -1,0 +1,6 @@
+'XuGap.ActualOwnerNativeAnchorAffineBind851.actualRawOwnedNative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOwnerNativeAnchorAffineBind851.actualWeightedAffineSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

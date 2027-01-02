@@ -1,0 +1,9 @@
+'XuGap.ActualGeneratedOwnerClosure851.actualNearbyChosenFineInOwner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedOwnerClosure851.actualGeneratedOwnerBothClosures' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedOwnerClosure851.actualStrongChosenFromNonzeroDefault' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,21 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeCanonicalHeldInstalledOwnerComplex432": "5166854db6de7dc23aa45c53482556e662cd2974b1bb75b5836549c8e4878421",
+    "ActualOldNativeH200NearSeedInner432": "5c001b82e394e8bc4b2bd5c2060f67c4ae2f5bf878cb7cc52c92a90ea235271e",
+    "ActualOldNativeH200NearSeedInnerWide432": "17a8673040b4987c41063f00c9357099162074e6b47ec278e6ee2aba016d83ad",
+    "ActualOldNativeH200StrongFineWide432": "9b1881b7236dffcaeef3e1f1c448a3bcfe464327c7f9e06768bc1d17206ee36e",
+    "ActualOldNativeH200StrongNoiseWide432": "854608563572c133f768a2ea5c83edbe53eff1125cf7a34d0d88482bd2e25df8",
+    "ActualOldNativeInstalledOwnerProfile432": "6e0d38d30499f5a709e7b04d8a5704609af33f7b6380ca9f9d38297d238adbf2",
+    "ActualOldNativeOrderedPlaquetteChord432": "e53f36c8dba594082c26c569a00866cee22644f41b236dde295171150f10e585",
+    "ActualOldNativeOwnerLocalHeldCoordinate432": "776d518515fbdff8686fb81c98202bdf3fbc29c051a242aa22f2dcdba05bbd01",
+    "ActualOldNativeSignedOwnerAnchorIncidence432": "6adeaeae36ed5c15412e075c4120e0bd1116a59e9dd1b4db0788020583bb7c13",
+    "ActualOldNativeWeakPhysicalGeometry432": "a6a2bbd980846b6d49182fc6d42a67776037a6e21b48f1ec4aa2765683235ab8"
+  },
+  "exit": 0,
+  "logSHA256": "397af5ba4a3c62f731f3075902a225e1fa88a151bd93708e3467764166f9de5a",
+  "module": "ActualOldNativeOwnerLocalEq106Reads432",
+  "objectSHA256": "0bd4353ffda443f1098c888ab6683d57505493cdf37473ea484cf8a0bdae5a86",
+  "sourceSHA256": "211fd7a54c6c5b597d6e61f45da441cb3900734a9b99c37cd447ccdea498b144",
+  "wallSeconds": 385.4020784509921
+}

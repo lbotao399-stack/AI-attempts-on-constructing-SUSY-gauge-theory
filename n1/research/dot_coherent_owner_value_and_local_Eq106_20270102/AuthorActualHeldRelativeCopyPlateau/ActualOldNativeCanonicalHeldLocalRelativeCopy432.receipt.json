@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeCanonicalHeldTreeAllReadsOne432": "1eec60190c237a0a0b3f3d3be88095ca84b7e3dd0e1f9bb6b9eaa1ad47f95b15",
+    "ActualOldNativeHeldTreeOneUnified432": "7fb37423ec85eb0d34e6ea565569ea292442e868ce33dcbdcf399778d65998c3",
+    "ActualOldNativeTreeRelativeFinePlaquettesComplete432": "a6ae2b89abf3b68c5a25587753167e67cc4089515075a7b25cdc345246f7da87"
+  },
+  "exit": 0,
+  "logSHA256": "5431205e0b13cadf1501afa9c62f992478b912acc43b85507928e4867aeebba4",
+  "module": "ActualOldNativeCanonicalHeldLocalRelativeCopy432",
+  "objectSHA256": "48edab175489d8e285b465d72545a990c15a1a4b5e43bfc1f3b589054c202dbc",
+  "sourceSHA256": "eaa606c34fb4a3ddbfbb5b032f0fda0ba53f1a1cd53ae0d8cd3e7ab4e2f09e82",
+  "wallSeconds": 12.37728883199452
+}
