@@ -4,6 +4,7 @@ import ActualOldNativeMfUniformFourierReceipt432
 import ActualOldNativeMnUniformFourierReceipt432
 import ActualOldNativeScheduledNFourierReceipt432
 import ActualOldNativeCanonicalScheduledContourCoverRates432
+import ActualOldNativeEllFourierReceipt432
 
 /-! Actual original scheduled physical uncut M/N and linear
 transfer receipts from the admitted fresh carrier. No supplied
@@ -78,6 +79,38 @@ def actualCorrectedScheduledNFourierJan02 :
     (actualCorrectedScheduleLengthJan02 plan P R) R.hK R.hJK R.hKJ
     κmin hmin R.hκ R.hκs plan.D plan.Dpos.le plan.hDen
     (actualCorrectedScheduleBlockJan02 plan P R)
+
+/-- The true incoming and appended outgoing ell Fourier
+receipts, on the same named current row, not a different
+stored symbol. The appended history is literally steps++[step]. -/
+def actualCorrectedScheduledFineEllFourierJan02 :
+    ActualOldFourierSymbolReceipt432 (restrictActualRealMomentum
+      (actualEllSymbol S row.σfine row.cdfine row.fineRoot)) := by
+  rw [R.hRow]
+  exact actualOldNativeEllFourierReceipt432 R.J steps R.hAdmission R.hJ κmin hmin R.hκ
+    (actualOldNativeC3CompleteScheduledRow432 R.J step.J κmin plan.D)
+    (actualOldHistAdjacentRowFineChoice432 R.J step.J κmin σ σ' γ B0 hmin
+      (actualOldNativeC3StageSigmaPositive432 R.J κmin plan.D).le)
+
+def actualCorrectedScheduledCoarseEllFourierJan02 :
+    ActualOldFourierSymbolReceipt432 (restrictActualRealMomentum
+      (actualEllSymbol (actualOrdinaryPoleStep S step) row.σout row.cdout row.outRoot)) := by
+  have hAO := actualCorrectedScheduledHistorySnocJan02 plan P R
+  have hκO : ∀ s∈steps++[step],κmin≤s.κ := by
+    intro s hs
+    rw [List.mem_append,List.mem_singleton] at hs
+    rcases hs with h|rfl
+    · exact R.hκ s h
+    · exact R.hκs
+  have hK1 : 1≤step.J := by have h:=R.hK; omega
+  rw [R.hRow]
+  let next := actualOldNativeScheduledOutEllRow432 R.J step.J κmin plan.D
+  change ActualOldFourierSymbolReceipt432 (restrictActualRealMomentum
+    (actualEllSymbol (actualOrdinaryPoleStep S step) next.σfine next.cdfine next.fineRoot))
+  rw [←actualOldNativeHistorySnoc432]
+  exact actualOldNativeEllFourierReceipt432 step.J (steps++[step]) hAO hK1 κmin hmin hκO
+    next (actualOldHistAdjacentRowFineChoice432 step.J step.J κmin σ' σ' γ B0 hmin
+      (actualOldNativeC3StageSigmaPositive432 step.J κmin plan.D).le)
 
 /-- The actual finite periodic mesh is the original physical
 centered mesh, no external real-symbol bank. C3 spectral/factor
