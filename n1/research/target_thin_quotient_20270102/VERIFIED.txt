@@ -1,0 +1,58 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T07:46:47+08:00
+Input commit 3f9c71c7d51c1fd97bb024d07a1f44d6ec70ef7b
+Formal assembly 42f7a7c53f36b457914ee117de7a1a465633b998
+1443 upstream sources and verified object files, all direct dependency lists checked
+33 new modules, 1 import and query file, two separate output directories
+56 theorems, 32 definitions and 2 abbreviations
+90 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 14140db5692b3bf54ba94e53862badb4d7c6b976f1ceee5415baa800d9681a5c
+816ce3ad18cdcc7eb7fbed704a2ffa177c54f1871afa7be26e4fca8c4702a409 MODULES.sha256
+822b1f79308ae8212025c1e56e468c03863d49b9d4753cf549318da8d92cee41 declarations.tsv
+d08fdbd404e7f5446777e1d1eaa4a562a835a4d9342cb7aea48c4bda3215171a upstream.tsv
+6891c993a5c0cc02d40079e3327086aa9577a39f00ad80ea3cecf3e69de4e881 outputs.sha256
+062d67c368b8c3a7d2f0b1bb562cce990da1282b890ea8a7ced435c91e4f32d8 upstream-objects.sha256
+8a153f2be5bfd821c467ed82500fdf348c77aeb308a5f3f83e1e71d1bdbefecf axioms.json
+e2a103a193f67b98bb9111a3dc10dbcb67d947b1b96d99bbf6e86f8ff1e83b48 verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetThinQuotient/Realize 2027-01-02T07:46:52+08:00
+ok TargetThinQuotient/Norm 2027-01-02T07:46:56+08:00
+ok TargetThinQuotient/Batch 2027-01-02T07:46:59+08:00
+ok TargetThinQuotient/Combine 2027-01-02T07:47:03+08:00
+ok TargetThinQuotient/Lift 2027-01-02T07:47:06+08:00
+ok TargetThinQuotient/Residual 2027-01-02T07:47:10+08:00
+ok TargetThinQuotient/Infimum 2027-01-02T07:47:14+08:00
+ok TargetThinQuotient/Lower 2027-01-02T07:47:17+08:00
+ok TargetThinQuotient/Slack 2027-01-02T07:47:21+08:00
+ok TargetThinQuotient/Characterization 2027-01-02T07:47:25+08:00
+ok TargetThinQuotient/Coefficients 2027-01-02T07:47:28+08:00
+ok TargetThinQuotient/Recover 2027-01-02T07:47:32+08:00
+ok TargetThinQuotient/Profiles 2027-01-02T07:47:36+08:00
+ok TargetThinQuotient/Cells 2027-01-02T07:47:39+08:00
+ok TargetThinQuotient/Rates 2027-01-02T07:47:43+08:00
+ok TargetThinQuotient/Scale 2027-01-02T07:47:47+08:00
+ok TargetThinQuotient/Schedule 2027-01-02T07:47:50+08:00
+ok TargetThinQuotient/Spanning 2027-01-02T07:47:54+08:00
+ok TargetThinQuotient/Local 2027-01-02T07:47:58+08:00
+ok TargetThinQuotient/Collect 2027-01-02T07:48:02+08:00
+ok TargetThinQuotient/Level 2027-01-02T07:48:06+08:00
+ok TargetThinQuotient/Uniform 2027-01-02T07:48:09+08:00
+ok TargetThinQuotient/Application 2027-01-02T07:48:13+08:00
+ok TargetThinQuotient/Exterior 2027-01-02T07:48:17+08:00
+ok TargetThinQuotient/Tested 2027-01-02T07:48:20+08:00
+ok TargetThinQuotient/Thin 2027-01-02T07:48:24+08:00
+ok TargetThinQuotient/Compare 2027-01-02T07:48:27+08:00
+ok TargetThinQuotient/Assemble 2027-01-02T07:48:31+08:00
+ok TargetThinQuotient/Grid 2027-01-02T07:48:35+08:00
+ok TargetThinQuotient/Quantitative 2027-01-02T07:48:38+08:00
+ok TargetThinQuotient/WordData 2027-01-02T07:48:42+08:00
+ok TargetThinQuotient/Selected 2027-01-02T07:48:46+08:00
+ok TargetThinQuotient/Root 2027-01-02T07:48:50+08:00
+ok CheckThinQuotient 2027-01-02T07:48:54+08:00
+byte-exact
+Cold verification finished 2027-01-02T07:48:55+08:00
+Independent process, leanchecker -v --fresh CheckThinQuotient
+replaying CheckThinQuotient with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 23:03.95
+Maximum resident set size (kbytes): 8918972
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T08:08:44+08:00
