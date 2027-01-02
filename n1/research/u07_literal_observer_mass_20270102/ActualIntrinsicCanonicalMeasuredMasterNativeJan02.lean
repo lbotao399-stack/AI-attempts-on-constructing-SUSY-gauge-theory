@@ -1,5 +1,6 @@
 import ActualIntrinsicCanonicalRegionScalarNativeJan02
 import ActualIntrinsicStaticNativeLeafInputJan02
+import ActualIntrinsicNativeLeafReferenceTransportJan02
 import ActualIntrinsicTracePhysicalChartJan02
 import ActualIntrinsicCompleteTraceIntegralJan02
 import ActualIntrinsicCanonicalRegionPriceReentryJan02
@@ -2142,6 +2143,94 @@ def actualIntrinsicCanonicalCompleteNativeLeafJan02 : Option (CoeffExt (Out:=Sig
     (stationaryAll:=hLeafStationary)
   else none
 end OneNativeLeafResolution
+
+section FixedReferenceLeafResolution
+variable (Wr:ActualOldResolvedWick432 N M Read)(Dr Sr:PathMatrix NS NS)
+local notation "Er"=>ActualStageExponentKey Dr Sr E
+local notation "Or"=>(actualOldResolvedOpen432 N M Wr).bank
+local notation "Cr"=>(actualOldResolvedPair432 N M Wr).bank
+local notation "Oa"=>(actualOldResolvedOpen432 N M W0).bank
+local notation "Ca"=>(actualOldResolvedPair432 N M W0).bank
+-- Genuine literal common keep path equivalences, fixed physical endpoints.
+variable (graphIso:∀i j,Dr.Path i j≃DP.Path i j)
+variable (scalarIso:∀i j,Sr.Path i j≃SI.Path i j)
+variable (openIso:∀i o,Or.Path i o≃Oa.Path i o)
+variable (pairIso:∀i j,Cr.Path i j≃Ca.Path i j)
+variable (cutRef:Er→ℕ)
+variable (referenceLeaf:ActualIntrinsicStaticNativeLeafJan02 (Mark:=Mark) T prior Wr Dr Sr cutRef Kall Tall
+  regionLength regionPower regionAd regionBareDegree regionTailDegree)
+local notation "refInput"=>actualIntrinsicNativeLeafInputJan02 T prior Wr Dr Sr cutRef Kall Tall
+  regionLength regionPower regionAd regionBareDegree regionTailDegree referenceLeaf
+local notation "refBits"=>actualIntrinsicNativeLeafBitsJan02 T prior Wr Dr Sr cutRef Kall Tall
+  regionLength regionPower regionAd regionBareDegree regionTailDegree referenceLeaf
+local notation "refData"=>actualIntrinsicNativeLeafReferenceInputJan02 T prior Wr W0 Dr DP Sr SI
+  graphIso scalarIso openIso pairIso refInput
+local notation "expIso"=>actualIntrinsicNativeReferenceExponentIsoJan02 (E:=E) Dr DP Sr SI graphIso scalarIso
+local notation "reboundCut"=>fun e=>cutRef (expIso.symm e)
+variable (hReferenceStationary:actualIntrinsicCanonicalStaticStationarityNeedJan02
+    (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy)
+    (bits:=bits) (b:=b) (priority:=priority) (d0:=d0) (χ:=χ)
+    (prior:=prior) (priorScalar:=priorScalar) (lo:=lo) (hi:=hi) (ω:=ω)
+    (commonKeep:=commonKeep) (keepG:=keepG) (keepLog:=keepLog) (keepRi:=keepRi) (keepJi:=keepJi)
+    (keepRo:=keepRo) (keepJo:=keepJo) (meshes:=meshes) (X3:=X3) (X4:=X4)
+    (SclKeep:=SclKeep) (regionLength:=regionLength) (regionPower:=regionPower) (regionAd:=regionAd) (regionBareDegree:=regionBareDegree)
+    (regionTailDegree:=regionTailDegree) (regionLabels:=refData.regionLabels) (oldShape:=oldShape) (sample:=sample) (T0:=T0)
+    (seam:=seam) (y:=y) (β:=β) (HF:=HF) (HC:=HC)
+    (C0F:=C0F) (C0C:=C0C) (refF:=refF) (refC:=refC) (radF:=radF)
+    (radC:=radC) (RF:=RF) (RC:=RC) (KF:=KF) (KC:=KC)
+    (etaF:=etaF) (etaC:=etaC) (numF:=numF) (numC:=numC) (priorQSupport:=priorQSupport)
+    (priorEAnchor:=priorEAnchor) (KPacking:=KPacking) (CE:=CE) (ticketType:=ticketType) (axialDecode:=axialDecode)
+    (member:=member) (decode:=decode) (δF:=δF) (δQ:=δQ) (ratioKeep:=ratioKeep)
+    (stages:=stages) (Cj:=Cj) (hCStencilAll:=hCStencilAll) (hCLiftAll:=hCLiftAll) (stageCut:=reboundCut)
+    (Kall:=Kall) (Tall:=Tall) (staticRows:=refData.rows) (labels:=refData.labels) (postCut:=postCut)
+    (postRect:=postRect) (CLout:=CLout) (dOut:=dOut) (variableGaugePlan:=variableGaugePlan) (hOdd:=hOdd)
+    (hL:=hL) (gaugePlanReceipt:=gaugePlanReceipt) (x0:=x0) (ratio:=ratio) (level:=level)
+    (baseScalars:=baseScalars) (cchart:=cchart) (δQle:=δQle) (priorKAnchor:=priorKAnchor) (fixedPayloads:=refData.payloads)
+    (Xout:=refData.Xout) (Dout:=refData.Dout) (completeReads:=refData.reads) (rawFinal:=refData.raw) (heldCurrent:=refData.heldCurrent)
+    (heldEmitted:=refData.heldEmitted) (coloredFinal:=refData.colored) (seedQueries:=refData.seedQueries) (dchart:=dchart) (cfrozen:=cfrozen)
+    (χfrozen:=χfrozen) (hy:=hy) (auxFrames:=auxFrames) (EcoordinateError:=EcoordinateError))
+
+/-- Full actual Option from the ONE pre-sector fixed reference leaf and
+actual outer sample. All stored metadata, owner/seed
+registry, physical W/D/SL assignment and local trace
+choices are recomputed from the same leaf. The sole
+physical stationary receipt is exact-stage, event-indexed.
+The sector equation is checked against owner-union bits;
+the outside full Sf/Sn sample is not a numerical argument.
+The outer stage obtains this sector from refBits before
+creating the literal physical banks; the complete metadata are then transported at the original endpoints. No global witness.
+The source-level adapter still needs dependent coimport
+and actual reference-shape transport replay. -/
+def actualIntrinsicCanonicalCompleteReferenceLeafJan02 : Option (CoeffExt (Out:=SignedSlot NS)) := by
+  classical
+  exact if bits=refBits then actualIntrinsicCanonicalCompleteStaticResolutionJan02
+    (S:=S) (V:=V) (v:=v) (cut:=cut) (Qcopy:=Qcopy)
+    (bits:=bits) (b:=b) (priority:=priority) (d0:=d0) (χ:=χ)
+    (prior:=prior) (priorScalar:=priorScalar) (lo:=lo) (hi:=hi) (ω:=ω)
+    (commonKeep:=commonKeep) (keepG:=keepG) (keepLog:=keepLog) (keepRi:=keepRi) (keepJi:=keepJi)
+    (keepRo:=keepRo) (keepJo:=keepJo) (meshes:=meshes) (X3:=X3) (X4:=X4)
+    (SclKeep:=SclKeep) (regionLength:=regionLength) (regionPower:=regionPower) (regionAd:=regionAd) (regionBareDegree:=regionBareDegree)
+    (regionTailDegree:=regionTailDegree) (regionLabels:=refData.regionLabels) (oldShape:=oldShape) (sample:=sample) (T0:=T0)
+    (seam:=seam) (y:=y) (β:=β) (HF:=HF) (HC:=HC)
+    (C0F:=C0F) (C0C:=C0C) (refF:=refF) (refC:=refC) (radF:=radF)
+    (radC:=radC) (RF:=RF) (RC:=RC) (KF:=KF) (KC:=KC)
+    (etaF:=etaF) (etaC:=etaC) (numF:=numF) (numC:=numC) (priorQSupport:=priorQSupport)
+    (priorEAnchor:=priorEAnchor) (KPacking:=KPacking) (CE:=CE) (ticketType:=ticketType) (axialDecode:=axialDecode)
+    (member:=member) (decode:=decode) (δF:=δF) (δQ:=δQ) (ratioKeep:=ratioKeep)
+    (stages:=stages) (Cj:=Cj) (hCStencilAll:=hCStencilAll) (hCLiftAll:=hCLiftAll) (stageCut:=reboundCut)
+    (Kall:=Kall) (Tall:=Tall) (staticRows:=refData.rows) (labels:=refData.labels) (postCut:=postCut)
+    (postRect:=postRect) (CLout:=CLout) (dOut:=dOut) (variableGaugePlan:=variableGaugePlan) (hOdd:=hOdd)
+    (hL:=hL) (gaugePlanReceipt:=gaugePlanReceipt) (x0:=x0) (ratio:=ratio) (level:=level)
+    (baseScalars:=baseScalars) (cchart:=cchart) (δQle:=δQle) (priorKAnchor:=priorKAnchor) (fixedPayloads:=refData.payloads)
+    (Xout:=refData.Xout) (Dout:=refData.Dout) (completeReads:=refData.reads) (rawFinal:=refData.raw) (heldCurrent:=refData.heldCurrent)
+    (heldEmitted:=refData.heldEmitted) (coloredFinal:=refData.colored) (seedQueries:=refData.seedQueries) (auxFrames:=auxFrames) (dchart:=dchart)
+    (cfrozen:=cfrozen) (χfrozen:=χfrozen) (hy:=hy) (hη:=hη) (hK:=hK)
+    (j0:=j0) (χowner:=χowner) (rho:=rho) (δ:=δ) (Wscale:=Wscale)
+    (δInt:=δInt) (δRare:=δRare) (EcoordinateError:=EcoordinateError) (odd:=odd) (priorRaw:=priorRaw)
+    (priorPrice:=priorPrice) (priorPriceBound:=priorPriceBound) (hEStage:=hEStage) (hχZero:=hχZero) (hχOne:=hχOne)
+    (stationaryAll:=hReferenceStationary)
+  else none
+end FixedReferenceLeafResolution
 
 end DirectStaticResolution
 
