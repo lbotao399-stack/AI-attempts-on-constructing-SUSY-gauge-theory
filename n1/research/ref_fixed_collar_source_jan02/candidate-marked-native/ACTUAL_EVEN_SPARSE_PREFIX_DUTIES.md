@@ -1,0 +1,5 @@
+# Actual finite sparse prefix duties
+
+The original Tar/Yell.move_Q and vault_U select eventual actual Move/Vault sizeK/Litt receipts, preserve same fcap_v and original physical beta shift allowances, and supply exact same-law Duty per rank. Their even source versions use MoveEvenX/VaultEvenXU and actual ProvidesEven.arc/scene_U with original ply_U subgroup. Move returns exact zero wave and beta correction and sparse next rank; Vault returns the actual fitted wave, gauge Δ, original physical all marked board and positive finite auxiliary scalar (same original lower). No extra condition on physical mass sign. This is the real initial fixed-length prefix duty rather than a proposed alternate RG model.
+
+Source candidate, no elaboration or kernel replay. No Hold/full all-depth contraction is claimed: relevant charged h must be split there explicitly. The new strict finite all-real-m heat denominator removes the old exact root restriction but not normalized limiting estimate or actual complete joint fit. No score.
