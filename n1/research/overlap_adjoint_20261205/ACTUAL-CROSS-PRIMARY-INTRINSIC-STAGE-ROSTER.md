@@ -86,3 +86,19 @@ cut. No free numeric rank or altered proof-relevant region
 order. The full finite-universe typed receiver is
 ActualExplicitIntrinsicStageRosterJan02; native proof replay
 pending.
+
+The direct slice now supplies an actual witness branch, its genuine
+canonical component anchor, the actual complete signature, and
+the literal existing resolved local trace subtype. It reads the
+original actual normalized integral at each requested output basis
+through this one witness (not a sum over witness branches). The
+actual local integrated output l1 mass is bounded by the same joint
+positive integral by norm_integral_le_integral_norm and finite
+integral interchange; this uses the actual same normalized density
+and each term's integrability. The direct slice rooted mass is
+therefore the sum over its intrinsic labels of the physical cover
+weight times that one local output mass, gated by actual projected
+support hit. Any supplied actual R0 price for each trace bounds
+this literal rooted sum. The still needed primitive all-role rooted
+estimate must bound that canonical positive sum (and its same-law
+replayed stage union), not duplicate outside completion prices.
