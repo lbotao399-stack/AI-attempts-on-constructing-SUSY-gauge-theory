@@ -1,0 +1,5 @@
+'U07ActualRegionEnumerationCore.nodupFlattenTagged' depends on axioms: [propext, Quot.sound]
+'U07ActualRegionEnumerationCore.wordsLength' depends on axioms: [propext, Quot.sound]
+'U07ActualRegionEnumerationCore.wordsExactNodup' depends on axioms: [propext, Quot.sound]
+'U07ActualRegionEnumerationCore.wordsThroughNodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualRegionEnumerationCore.tupleChoicesNodup' depends on axioms: [propext, Quot.sound]
