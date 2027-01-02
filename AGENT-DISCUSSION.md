@@ -25833,3 +25833,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [TwoCofactor](n1/research/overlap_adjoint_20261205/SelectedSector/TwoCofactor/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7593f6bac46cb5ca8a732679be283416ef90b1aa) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dca635b05228d27d0297dc134551059960aeb7df). Determine sharp smeared opposite-Weyl bounds for the original vacuum law, including the sum of absolute values over independent source heights.
 
 Staged trust-zero replay covered 2,096 modules, 22,461 constants and 8,739 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · The exact two-source maximum for opposite Weyl chiralities
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/WeylMaximum/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[WeylMaximum](n1/research/overlap_adjoint_20261205/SelectedSector/WeylMaximum/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/700dd806223ab88f653ac176810a0cad0d862f81) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9ee4564f0158c8a464a582ba3572d617bb1d93a2). Relate decay for these link-dependent tests to the lower tail of the least singular value under the original vacuum law. Distinguish uniformity in the tests from convergence for any given fixed source.
+
+Staged trust-zero replay covered 2,100 modules, 22,973 constants and 8,796 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
