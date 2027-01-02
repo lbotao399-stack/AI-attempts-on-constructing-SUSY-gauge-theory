@@ -1,0 +1,2 @@
+'YM.CF.Buffered.band_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Buffered.band_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

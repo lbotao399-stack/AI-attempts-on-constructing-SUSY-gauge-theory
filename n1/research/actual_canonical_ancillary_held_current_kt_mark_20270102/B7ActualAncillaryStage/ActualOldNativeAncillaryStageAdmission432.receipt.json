@@ -1,0 +1,14 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeCanonicalAncillaryAbsorption432": "371279d908e0a71649cf87fb2dc1f0055b4de9359c35cc75476f514e94e40e06",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real": "a5d5ea7762c34422200b8549a96342c0b6a89b65e30f5daa8111a9c85026fab3",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+  },
+  "exit": 0,
+  "logSHA256": "4acd77cb32c6e46deeb88f3ec37c95d90ac0ad615c9ea715ba5983d9d898a683",
+  "module": "ActualOldNativeAncillaryStageAdmission432",
+  "objectSHA256": "177fbae419492d4cc4aba3160a16456e8bb314e192f2e280d245b30c6880f411",
+  "sourceSHA256": "9ec3e847e2330cc7f43892982b47c25bb57037e3eb4ba730c2482399cf3b4e6a",
+  "wallSeconds": 36.87087468900427
+}

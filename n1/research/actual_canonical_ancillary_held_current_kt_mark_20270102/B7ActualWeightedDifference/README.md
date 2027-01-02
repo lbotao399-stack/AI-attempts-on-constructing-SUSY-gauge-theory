@@ -1,0 +1,2 @@
+# Two-sided weighted Gram absolute difference
+For native nonempty finite column roster, nonnegative distance and weight rate, actual two absolute exponential weighted row/column prices give the unweighted difference bound B0+Bflat on both sides, and nonnegative summed budget. Intended exact A0 and same-tag empty-flat Gram instantiation from the existing two actual spectral/weighted source receipts. Not itself a physical matrix/floor or normalization proof.

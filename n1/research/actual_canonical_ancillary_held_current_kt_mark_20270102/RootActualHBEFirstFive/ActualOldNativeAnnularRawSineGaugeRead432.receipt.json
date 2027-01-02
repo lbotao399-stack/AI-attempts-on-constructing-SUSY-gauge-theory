@@ -1,0 +1,16 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAnnularRawSineEndpoint432": "29c8da0989d4fb7a8e97db5495b872392c6c21af1b2e0bb20fb8db8d4e7b0dd4",
+    "ActualOldNativeRawGoodBondReadRoster432": "95545b661f9bd15797cfb7991bac7a6180cbbf6ff59ace91b000cb304e1a5b5c",
+    "ActualOldNativeRawQLocalUniformThreshold432": "406b7618b0bb7c5fc334b0ac7bbe6468cfbe33f0b04ecd78f0408699bedfe422",
+    "ActualOldNativeRawWeakGaugeSelectedMask432": "af6363d9cb02a2431434796807f85176b55bdc0a2cac9fe1bed27f5e7285b632"
+  },
+  "exit": 0,
+  "logSHA256": "52506410c6941db724c97c38c96e71057c53e8194238c74b4af702de98eba701",
+  "module": "ActualOldNativeAnnularRawSineGaugeRead432",
+  "objectSHA256": "2cb5da3e154980de028f056d160ca7f7bf6bb9830b5a93e6dd12cd98f3e5c3d3",
+  "planSHA256": "07e7c6a38e45b4de8c5222c70e571d0497149a18c9e72af6db66a6501e37e408",
+  "sourceSHA256": "f1d03a0868bf531788eec9f1552f337ef2acb5b81419edb56bfcc147f3ed4f34",
+  "wallSeconds": 23.99322122099693
+}

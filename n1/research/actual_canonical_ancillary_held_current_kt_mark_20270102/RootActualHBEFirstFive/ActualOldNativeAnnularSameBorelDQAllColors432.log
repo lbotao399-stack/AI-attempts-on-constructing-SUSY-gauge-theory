@@ -1,0 +1,10 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-hbe-final-first7-v3/ActualOldNativeAnnularSameBorelDQAllColors432.lean:35:26: warning: Variable name `β` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-hbe-final-first7-v3/ActualOldNativeAnnularSameBorelDQAllColors432.lean:64:4: warning: Try this: intro c r C r' C' h hpos hrr hCC N M ninst minst hNM T hr0 hm TagA TagB ia na ib nb axialDecode member decode
+  δF δQ Cn U q g a β e α hF hFsmall hQ hα h1 hsmall hLK hmask hmem hPair hRoot hP hR hLine
+'Step17Source.Occupied.Marked.actualOldNativeAnnularSameBorelDQAllColors432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

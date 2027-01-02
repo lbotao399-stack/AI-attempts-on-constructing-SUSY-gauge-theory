@@ -1,0 +1,1 @@
+Exact original Buffered.Band body, light imports and named axiom roots. True finite-period band uses coordinate measured from literal gauge plane and buffer to both ends, exact actual signed shape translation step. No replacing wrapped coordinate or omitting opposite plane; no fitted comparison. Both roots std3.

@@ -1,0 +1,2 @@
+'YM.CF.Buffered.modes_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YM.CF.Buffered.AtSupport.fromEval' depends on axioms: [propext, Classical.choice, Quot.sound]

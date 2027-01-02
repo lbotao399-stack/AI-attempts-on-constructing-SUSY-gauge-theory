@@ -1,0 +1,53 @@
+--- historical/ActualOldNativeCanonicalAncillaryValues432.lean
++++ strict/ActualOldNativeCanonicalAncillaryValues432.lean
+@@ -1,4 +1,4 @@
+-import ActualOldNativeCanonicalCoreOwnerBank432
++import ActualOldNativeCanonicalCoreOwnerBankDefinitions432
+ import ActualOldNativeCanonicalAncillaryScalarProfile432
+ import ActualOldNativeInstalledDetUniformAncillaryPrice432
+ namespace Step17Source.Occupied.Marked
+@@ -47,11 +47,9 @@
+   δF δQ Cn a β hδQ steps row v cut sites0 r tag UF dchart cfrozen χfrozen
+ local notation "Win"=>actualOldOrdinaryNativeWindows432 N M step.L sites0 r tree
+ local instance b1OwnerHeldAct34_88be5b72 : DecidableEq (ActualOldOrdinaryActiveCol432 N M step.L sites0 r tree):=Classical.decEq _
+-local notation "Act" => ActualOldOrdinaryActiveCol432 N M step.L sites0 r tree
+-variable (y:ℝ)(used:Finset Act)(unused:Act→ℝ)
+-local notation "comp" => fun u:used→ℝ=>actualHeldCompletion used u unused
+-variable (z:used→ℝ)
+-local notation "Uheld"=>actualOldNativeCanonicalHeldRaw432 N M step hNM tag sites0 r A0 V UF (Real.sqrt y)⁻¹ (comp z)
++variable (y:ℝ)(z:ActualOldOrdinaryActiveCol432 N M step.L sites0 r
++  (actualOldNativeRawLocalTreeMask432 step.L step.hL hNM tag)→ℝ)
++local notation "Uheld"=>actualOldNativeCanonicalHeldRaw432 N M step hNM tag sites0 r A0 V UF (Real.sqrt y)⁻¹ z
+ 
+ 
+ local notation "Qheld"=>rawPredictor432 G Uheld a β hδQ
+@@ -66,7 +64,7 @@
+ local notation "w"=>fun (_:H)=>(1/384:ℝ)
+ local notation "selected"=>actualOldNativeCanonicalSelectedParent432 (hNM:=hNM) T V cut sites0 r tag
+ local notation "current"=>actualOldNativeCanonicalHeldAffine432 (hNM:=hNM) T V axialDecode member decode δF δQ Cn
+-  a β hδQ steps row v cut sites0 r tag UF dchart cfrozen χfrozen (Real.sqrt y)⁻¹ (comp z)
++  a β hδQ steps row v cut sites0 r tag UF dchart cfrozen χfrozen (Real.sqrt y)⁻¹ z
+ local notation "mean"=>actualOldNativeCanonicalMeanAffine432 (hNM:=hNM) T V axialDecode member decode δF δQ Cn
+   a β hδQ steps row v cut sites0 r tag UF dchart cfrozen χfrozen
+ local notation "frozen"=>(Finset.univ:Finset (Link N.val)).filter fun e=>actualFrozenLink sites0 step.L r tree e=true
+@@ -81,7 +79,7 @@
+ local notation "covered"=>actualOldNativeInputCovered432 selectedK Xsupport
+ local notation "bad"=>actualOldNativeFineBad432 Uheld v.t
+ local notation "active"=>actualActiveLink sites0 step.L r tree
+-local notation "rlink"=>actualOldNativeCanonicalHeldProfileRadius432 step hNM tag sites0 r A0 (Real.sqrt y)⁻¹ (comp z)
++local notation "rlink"=>actualOldNativeCanonicalHeldProfileRadius432 step hNM tag sites0 r A0 (Real.sqrt y)⁻¹ z
+ 
+ 
+ 
+@@ -110,9 +108,9 @@
+   · intro e
+     exact actualOldNativeInstalledDetUniformAncillaryPrice432 step.L sites0 r tree A0 Aflat m C hm hC hA hF hr hc e
+   · intro l
+-    exact actualOldNativeOwnerFullProfileBound432 X χ rho δ Wth cchart Sf Sn covered bad active rlink hχ hρ l
++    apply actualOldNativeOwnerFullProfileBound432 <;> assumption
+   · intro l
+-    exact actualOldNativeRawReverseLikelihoodKeyBoundUnconditional432 G Uheld a β l
++    apply actualOldNativeRawReverseLikelihoodKeyBoundUnconditional432
+ end
+ end Step17Source.Occupied.Marked
+ #print axioms Step17Source.Occupied.Marked.actualOldNativeCanonicalAncillaryValues432

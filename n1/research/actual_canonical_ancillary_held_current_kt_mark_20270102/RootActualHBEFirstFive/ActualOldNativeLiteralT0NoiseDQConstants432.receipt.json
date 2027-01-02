@@ -1,0 +1,14 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAnnularSameBorelDQAllColors432": "58139653894921acfe522ebb5a73ba8722ab45455bf68bddac748786ef9f005c",
+    "ActualOldNativeLiteralCenteredT0432": "344a1b12bff34ea9cf9eb886ead1a031125956ccf87d34117e128312ade628f8"
+  },
+  "exit": 0,
+  "logSHA256": "585f60423aa5704e7f64af52179b37d29cd87a6c0695de55c2b43519fef55c5a",
+  "module": "ActualOldNativeLiteralT0NoiseDQConstants432",
+  "objectSHA256": "8377cff47dcb8deb46c6231679e21ee5d56858df44a942a6185208173896777c",
+  "planSHA256": "e7536294d704adbe217494073646cb4ad84617178850d93369e222ddd2cc3900",
+  "sourceSHA256": "bc2b907fd1104353b5360875e2fe2fdfb0235e86a5c2b712cc85015841cb17b4",
+  "wallSeconds": 15.363371250001364
+}
