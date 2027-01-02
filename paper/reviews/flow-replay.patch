@@ -1,0 +1,72 @@
+diff --git a/formal/edits/YM/AnalyticBridge/RESET_INCOME_PORT/BulkFare.lean.json b/formal/edits/YM/AnalyticBridge/RESET_INCOME_PORT/BulkFare.lean.json
+new file mode 100644
+--- /dev/null
++++ b/formal/edits/YM/AnalyticBridge/RESET_INCOME_PORT/BulkFare.lean.json
+@@ -0,0 +1 @@
++{"upstream": "5793f8d561c731e00837fa8475b65aeabc2e1f1e9ad8d947ba4ae6d2dd54f997", "result": "0b5b8f045e4d61bcbb783973f426ccabe525114f6f1737876ecdf3e8fbecddf6", "edits": [[1, 0, 15, ""]]}
+diff --git a/formal/edits/YM/AnalyticBridge/SELECTED_ORDERED_KERNELS/Confirmed.lean.json b/formal/edits/YM/AnalyticBridge/SELECTED_ORDERED_KERNELS/Confirmed.lean.json
+new file mode 100644
+--- /dev/null
++++ b/formal/edits/YM/AnalyticBridge/SELECTED_ORDERED_KERNELS/Confirmed.lean.json
+@@ -0,0 +1 @@
++{"upstream": "2a054d0cc2444e810059fb0a93a5e8579cea4338a01bf7d41ea1f15da8a0fb37", "result": "3ac69a919a6341a469a2fa7c525c8eb8dc3ccdf5ba92a590cb35f617668a995b", "edits": [[1, 0, 15, ""]]}
+diff --git a/formal/edits/YM/AnalyticBridge/SELECTED_ORDERED_KERNELS/Currency.lean.json b/formal/edits/YM/AnalyticBridge/SELECTED_ORDERED_KERNELS/Currency.lean.json
+new file mode 100644
+--- /dev/null
++++ b/formal/edits/YM/AnalyticBridge/SELECTED_ORDERED_KERNELS/Currency.lean.json
+@@ -0,0 +1 @@
++{"upstream": "9736d5e76f1852e1d237615cb256964ffea3927b3fcfb26557bfb9fca4408e34", "result": "355ca6595a9b54e96687317f454fc4f842dbee950f9bd28a5b26f146cb494473", "edits": [[1, 98, 113, ""]]}
+diff --git a/formal/edits/YM/PhysicalNext/ORDERED_AFFINE_2B/Charts.lean.json b/formal/edits/YM/PhysicalNext/ORDERED_AFFINE_2B/Charts.lean.json
+new file mode 100644
+--- /dev/null
++++ b/formal/edits/YM/PhysicalNext/ORDERED_AFFINE_2B/Charts.lean.json
+@@ -0,0 +1 @@
++{"upstream": "022ca9a1ad38a95c3ee84b34bc3bc00560cb0b946b21a3d109e8401fb177e15d", "result": "748effeaf02006aeacceedd81fbd82e5f89e01932257ee0f9a7879c07e306542", "edits": [[1, 98, 113, ""]]}
+diff --git a/formal/edits/YM/CF/Moen/Tees.lean.json b/formal/edits/YM/CF/Moen/Tees.lean.json
+new file mode 100644
+--- /dev/null
++++ b/formal/edits/YM/CF/Moen/Tees.lean.json
+@@ -0,0 +1 @@
++{"upstream": "301d95f87d6a48b8b9c76a1adc7f246cbea67cd83d0040aa1e9786b06a945823", "result": "1daea9fa276195dab43f68a4350eeb29841dd55fe2096965d48c8a4e82f52ade", "edits": [[1, 0, 15, "import Mathlib.Analysis.Convex.StdSimplex\nimport Mathlib.Analysis.Normed.Module.FiniteDimension\nimport Mathlib.Data.Fintype.Powerset\nimport Mathlib.Data.Finset.Max\nimport Mathlib.Data.Prod.Lex\nimport Mathlib.Tactic.Choose\nimport Mathlib.Tactic.FieldSimp\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.Positivity\nimport Mathlib.Tactic.Tauto\n"]]}
+diff --git a/formal/edits/YM/UVNext/COUPLING_RESET/Root.lean.json b/formal/edits/YM/UVNext/COUPLING_RESET/Root.lean.json
+new file mode 100644
+--- /dev/null
++++ b/formal/edits/YM/UVNext/COUPLING_RESET/Root.lean.json
+@@ -0,0 +1 @@
++{"upstream": "d0f7851e66527c73180f67b3abae631c915845bb7b39cc2b3b0d6e2a9b60b3d4", "result": "2cb3de41ad4d916bf6dda46377dd708561b35745be42ec9026c6c6f7dafdf4d6", "edits": [[1, 0, 15, "import Mathlib.Analysis.Normed.Field.Basic\nimport Mathlib.Analysis.Normed.Group.Continuity\nimport Mathlib.Topology.Instances.Real.Lemmas\nimport Mathlib.Topology.Order.IntermediateValue\nimport Mathlib.Topology.MetricSpace.Pseudo.Lemmas\nimport Mathlib.Tactic.Choose\nimport Mathlib.Tactic.Linarith\nimport Mathlib.Tactic.WLOG\n"]]}
+diff --git a/formal/edits/YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Beam/Docket.lean.json b/formal/edits/YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Beam/Docket.lean.json
+new file mode 100644
+--- /dev/null
++++ b/formal/edits/YM/PhysicalNext/RG_NEXT_COMPLETE_REPEATABLE_NONLINEAR_STEP/Beam/Docket.lean.json
+@@ -0,0 +1 @@
++{"upstream": "0be6356fc627b53b74cff423afd1ec3b407f0791736628eaa7efb56f12f1afe3", "result": "9f54478aaedfa81b68e1b4eb57d08dff04d2cb0c82babb35cfafa3bf320286b2", "edits": [[20, 58, 65, ""]]}
+diff --git a/formal/edits/YM/CF/Corne/Hol.lean.json b/formal/edits/YM/CF/Corne/Hol.lean.json
+new file mode 100644
+--- /dev/null
++++ b/formal/edits/YM/CF/Corne/Hol.lean.json
+@@ -0,0 +1 @@
++{"upstream": "2867699cfc96c3fc25caa166a6304f3ca19f8020310bd62debdd741af5d577b6", "result": "dfb2f8f295e06984e572e8cc04dbee89ed0e9f2f1fc749991fc9ef6963af8e39", "edits": [[34, 17, 22, "Rill.slope"]]}
+diff --git a/formal/edits/YM/CF/Mew/Pot.lean.json b/formal/edits/YM/CF/Mew/Pot.lean.json
+--- a/formal/edits/YM/CF/Mew/Pot.lean.json
++++ b/formal/edits/YM/CF/Mew/Pot.lean.json
+@@ -1 +1 @@
+-{"upstream": "60d19a832d1fc9072041efdf677f177c901ae879d8adb4a57dade6d3bde21540", "result": "3be77db806ef2431dcf5dd9fddf788e19c1aba962f2177d97c2a06551b24fc0f", "edits": [[43, 0, 0, "lemma _root_.YM.CF.Scree.Neutral.smul (z:ℂ){Y:Cipher n}(h:Neutral Y): Neutral (z • Y):=fun c=>(map_smul (hueV (Fock.phaseU _ c)) z Y).trans (congrArg (z • ·) (h c))\n"]]}
+\ No newline at end of file
++{"upstream": "60d19a832d1fc9072041efdf677f177c901ae879d8adb4a57dade6d3bde21540", "result": "19b274ccbe792427ebb4fb02397b4ee99ff956bed04c3be9ac5cf3990d8cb5a0", "edits": [[43, 0, 0, "lemma _root_.YM.CF.Scree.Neutral.smul (z:ℂ){Y:Cipher n}(h:Neutral Y): Neutral (z • Y):=fun c=>(map_smul (hueV (Scree.phaseU _ c)) z Y).trans (congrArg (z • ·) (h c))\n"]]}
+\ No newline at end of file
+diff --git a/formal/edits/YM/CF/Mew/Char.lean.json b/formal/edits/YM/CF/Mew/Char.lean.json
+--- a/formal/edits/YM/CF/Mew/Char.lean.json
++++ b/formal/edits/YM/CF/Mew/Char.lean.json
+@@ -1 +1 @@
+-{"upstream": "4f6731ce6e15611d7568a9f07fc63c2567f946d2deb4bfb7b6f63bb7a7918596", "result": "6088b457a55e636b9e81671ff0d467ceb08157afaba1aceb02f85884f5fdd815", "edits": [[37, 296, 296, "fun U c=>((lace_C l (fun x hx=>(((hp x hx i).numberV U) c).symm) roots).trans (sim_H (w i U) (hueV (phaseU _ c)) l roots)).symm , "]]}
+\ No newline at end of file
++{"upstream": "4f6731ce6e15611d7568a9f07fc63c2567f946d2deb4bfb7b6f63bb7a7918596", "result": "5c1249e2a23ef84049fcc09029bcf1ac55eb955b77690945968e6ecbb20eaeb8", "edits": [[37, 296, 296, "fun U c=>((lace_C l (fun x hx=>(((hp x hx i).numberV U) c).symm) roots).trans (sim_H (w i U) (hueV (Scree.phaseU _ c)) l roots)).symm , "]]}
+\ No newline at end of file
+diff --git a/formal/edits/YM/CF/Mew/Firth.lean.json b/formal/edits/YM/CF/Mew/Firth.lean.json
+--- a/formal/edits/YM/CF/Mew/Firth.lean.json
++++ b/formal/edits/YM/CF/Mew/Firth.lean.json
+@@ -1 +1 @@
+-{"upstream": "af176ff55fde5875cf7b72755dd4b9fabbe57177360c42efe957cd77914d4888", "result": "d6545e3306063d334f672ccefb96ba91e9c9f78e0c662a840c098c9aaa89246e", "edits": [[37, 335, 335, "fun U c=>((lace_C l (fun x hx=>(((hp x hx i).numberV U) c).symm) roots).trans (sim_H (w i U) (hueV (phaseU _ c)) l roots)).symm , "]]}
+\ No newline at end of file
++{"upstream": "af176ff55fde5875cf7b72755dd4b9fabbe57177360c42efe957cd77914d4888", "result": "ae4320ef24ddad4916d6f3df1fec786c447801ab30eaeb7c4634a126fde9b18b", "edits": [[37, 335, 335, "fun U c=>((lace_C l (fun x hx=>(((hp x hx i).numberV U) c).symm) roots).trans (sim_H (w i U) (hueV (Scree.phaseU _ c)) l roots)).symm , "]]}
+\ No newline at end of file
