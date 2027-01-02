@@ -1,3 +1,4 @@
+import ActualMeasuredMarkedIncomingSharpJan02
 import ActualCorrectedShortAffineProfileSupportJan02
 import ActualSharpHaarMayerJan02
 import ActualCorrectedFreshUnscaledGradesJan02
@@ -262,6 +263,7 @@ open Step17Source.Occupied.Marked
 open Step17Source.Occupied.OriginalMeasuredVariableGraphJan02
 open Step17Source.Occupied.OriginalMeasuredSymmetricGraphJan02
 open Step17Source.Occupied.ExplicitStationaryMeasuredChronologyJan02
+open Step17Source.Occupied.ActualExplicitCanonicalStationaryBankJan02
 open Step17Source.Occupied.ExplicitMeasuredSymmetricReadJan02
 open Step17Source.Occupied.ExplicitSelectedScalarRootRebindJan02
 open Step17Source.Occupied.ExplicitCorrectedFixedSymmetricRegionJan02
@@ -9602,6 +9604,27 @@ def actualExplicitMasterGinPriceShapeJan02(anchor:Key)(σ:Signature)
     (wGin anchor σ z).Path i j≃(wGinEnvelope anchor σ z).Path i j:=
   (actualExplicitIncomingEnvelopeIsoJan02 prior C.spinStep (wF anchor σ z) wRF wCF C.a).shape i j
 
+/-- True curvature-marked envelope on the ACTUAL selected class
+fine field, not the old compact envelope that discards every
+curvature factor. The original shifted and physical pulled
+fields are kept literally. Winding is treated by the actual
+marked-path price (not by a false flat holonomy assumption). -/
+def actualExplicitMasterGinMarkedSharpMajorantJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ)(δ:ℝ)(hδ:0≤δ)
+    (hBubble:let sh:Paper.Lattice N:=fun _=>(((C.spinStep.L-1)/2:ℕ):ZMod N.val)
+      ∀t g,actualSharpBubbleBoundJan02
+        (actualStationaryHPullField g t (fun e=>wF anchor σ z (e.1+sh,e.2))) 1 δ ∧
+        actualSharpBubbleBoundJan02
+        (actualStationaryHPullField g t (fun e=>wF anchor σ z (e.1+sh,e.2))) 2 δ):
+    ActualColorLabelMajorantJan02 (wGin anchor σ z):=
+  actualColorEnvelopeEntryMajorantJan02 (wGin anchor σ z)
+    (explicitIncomingGraphSharpEntryEnvelopeJan02 prior C.spinStep
+      (wF anchor σ z) wCF wRF C.a δ)
+    (actualExplicitIncomingSharpEnvelopeIsoJan02 prior C.spinStep
+      (wF anchor σ z) wRF wCF C.a δ).shape
+    (actualExplicitIncomingSharpEnvelopeDomJan02 prior C.spinStep
+      (wF anchor σ z) wRF wCF C.a δ hδ hBubble)
+
 local notation "wGE0" anchor σ z=>
   explicitIncomingLiftIso prior C.spinStep (wF anchor σ 0) (wF anchor σ z)
     wCF wRF wRF C.a
@@ -9854,6 +9877,34 @@ def actualExplicitMasterWickNineFromLeavesJan02(anchor:Key)(σ:Signature)
   let h:=actualColorEnvelopeEntryMajorantJan02 wH wHEnvelope wHPriceIso.shape P.h
   let gin:=actualColorEnvelopeEntryMajorantJan02 (wGin anchor σ z)
     (wGinEnvelope anchor σ z) (actualExplicitMasterGinPriceShapeJan02 anchor σ z) P.gin
+  let b:=ActualColorLabelMajorantJan02.one.add
+    (actualColorStationaryCMajorantJan02 (wGin anchor σ z) (wP0 anchor σ z) gin p0)
+  let Z:=actualCompressionCountableInverseMajorantJan02 (wA anchor σ z) (wE anchor σ z) P.A P.E
+  exact actualExplicitMasterColorNineFromActualJan02 anchor σ z
+    (actualCorrectedSymSharpNineMajorantsJan02 C.spinHs C.spinStep (wX anchor σ z) (wF anchor σ z)
+      (wV anchor σ z) wW wCF wCC C.η C.K C.a wRX wRF wRV wRC (wGin anchor σ z)
+      ω P.S b p0 h Z p1 P.freeEp P.freeEh P.ep P.eh)
+
+/-- Same original nine-bank price composition with the selected
+true marked Gin majorant. The other primitive/paired grouped
+suprema and contour residual are unchanged. This is useful for
+the genuine stronger-rate smallness proof, not an assertion
+that the compact historical Gin envelope already has it. -/
+def actualExplicitMasterWickNineMarkedGinJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ)(P:ActualExplicitMasterWickLeafPricesJan02 anchor σ z)
+    (δ:ℝ)(hδ:0≤δ)
+    (hBubble:let sh:Paper.Lattice N:=fun _=>(((C.spinStep.L-1)/2:ℕ):ZMod N.val)
+      ∀t g,actualSharpBubbleBoundJan02
+        (actualStationaryHPullField g t (fun e=>wF anchor σ z (e.1+sh,e.2))) 1 δ ∧
+        actualSharpBubbleBoundJan02
+        (actualStationaryHPullField g t (fun e=>wF anchor σ z (e.1+sh,e.2))) 2 δ):
+    ActualExplicitMasterColorNineMajorantJan02 anchor σ z:=by
+  let p0:=actualColorEnvelopeEntryMajorantJan02 (wP0 anchor σ z)
+    (wP0Envelope anchor σ z) (wP0PriceIso anchor σ z).shape P.p0
+  let p1:=actualColorEnvelopeEntryMajorantJan02 (wP1 anchor σ z)
+    (wP1Envelope anchor σ z) (wP1PriceIso anchor σ z).shape P.p1
+  let h:=actualColorEnvelopeEntryMajorantJan02 wH wHEnvelope wHPriceIso.shape P.h
+  let gin:=actualExplicitMasterGinMarkedSharpMajorantJan02 anchor σ z δ hδ hBubble
   let b:=ActualColorLabelMajorantJan02.one.add
     (actualColorStationaryCMajorantJan02 (wGin anchor σ z) (wP0 anchor σ z) gin p0)
   let Z:=actualCompressionCountableInverseMajorantJan02 (wA anchor σ z) (wE anchor σ z) P.A P.E
