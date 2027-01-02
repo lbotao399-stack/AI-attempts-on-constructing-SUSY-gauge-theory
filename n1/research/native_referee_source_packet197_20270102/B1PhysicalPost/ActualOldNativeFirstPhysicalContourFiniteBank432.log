@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.actualOldNativeFirstRootContourFamily432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeFirstRootContourFlatMatch432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeFirstPhysicalContourFiniteBank432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

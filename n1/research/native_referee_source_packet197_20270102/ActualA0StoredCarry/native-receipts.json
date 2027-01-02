@@ -1,0 +1,45 @@
+[
+  {
+    "module": "ActualOldNativeA0StoredDigitAdvance432",
+    "sourceSHA256": "a667b858a9d6b4eec5460c03f4b87d5fc03bd0453daf1ae49e7dfc1aff9b0b0b",
+    "logSHA256": "6681a7e3ea08628a61d5d5aee4b687d9904ee25bbff21618aade67e01c2d7878",
+    "objectSHA256": "489fd0a4d0867aacb1efac596f8bc1c70518a762af7471ec8a2d9afafb1e8246",
+    "axiomReports": 3,
+    "imports": [
+      "Step05ActualNativeOriginalA0StoredMatrixCore432",
+      "OriginalActualReplicaParent851"
+    ]
+  },
+  {
+    "module": "ActualOldNativeA0StoredCarrySeam432",
+    "sourceSHA256": "aaf0f3525f503098c41b307e708c840bdc60d73681b74e726b1e7b074cbbf69c",
+    "logSHA256": "45b4909f1c15bf8864b2ca71392cf9bfce6b9bafeac7e118a02306c7a533cd3d",
+    "objectSHA256": "aa4f5e500e0f2c57dc12a54fa2ec62d570481281500fd1274c74b0e108d8e4e6",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeA0StoredDigitAdvance432",
+      "ActualOldNativeA0OrderedFineDifferenceCap432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeA0StoredPhaseRead432",
+    "sourceSHA256": "e6ed0d946f708843a6406a3c9d0aca9a2f258634856c034b4f3201f33629d885",
+    "logSHA256": "0ed71faf324fb102bee2d668411a224a94597797853af734fd633b6185eb28d2",
+    "objectSHA256": "a58d114665735d8d1e196a3d45de0314877a0d765d5381fbdf96c7bc1e860447",
+    "axiomReports": 3,
+    "imports": [
+      "ActualOldNativeA0StoredCarrySeam432",
+      "ActualOldNativeA0CurlLiftPrice432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeA0StoredAdvanceAction432",
+    "sourceSHA256": "ac1da713c7c696cd7f1b6101d19daa864e15f638d76b88bc7434c33c139c2281",
+    "logSHA256": "3a98253a7c042b7ac847fbe001b375ad70502de8be3f82aa47e531f49e16045c",
+    "objectSHA256": "ef1710b8ea435c0d12e3487d21b4c2fb8ea0fb0da8cf6b42b1db791d766ca44a",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeA0StoredPhaseRead432"
+    ]
+  }
+]
