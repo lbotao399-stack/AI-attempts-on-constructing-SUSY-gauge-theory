@@ -10,6 +10,7 @@ namespace Step17Source.Occupied.Marked
 open Step17Source.Occupied.HardTwo
 open XuGap.ActualFiniteSU2OverlapU01 XuGap.ActualNativeCanonicalLiftPath851
   XuGap.ActualNativeSignedRootedPredictor851 XuGap.ActualNativeSignedPathSeam948
+  XuGap.ActualNativePathSeam948
 open scoped BigOperators
 noncomputable section
 
@@ -61,6 +62,26 @@ local instance (x y:Site n):Fintype (ActualOldShortTieChoice432 x y):=by
 local instance (x y:Site n):Nonempty (ActualOldShortTieChoice432 x y):=
   ⟨⟨fun _=>false,by simp⟩⟩
 
+/-- Original stored seam sign is its own inverse (actual spinSeam_sq
+from e63c800a8747450cfba2a12fb6cb27f450ea23d3). Its signed path
+uses the exact negative predecessor before multiplication. -/
+theorem actualHistoricalStoredSeamNormJan02(x:Site n)(j:Fin 4):
+    ‖spinSeam x j‖=1:=by
+  have hs:=congrArg (fun z:ℂ=>‖z‖) (spinSeam_sq x j)
+  rw [norm_mul,norm_one] at hs
+  nlinarith [norm_nonneg (spinSeam x j)]
+
+theorem actualHistoricalSignedSeamNormJan02(x:Site n)(s:Step):
+    ‖signedSeam x s‖=1:=by
+  cases s <;> simp only [signedSeam,actualHistoricalStoredSeamNormJan02]
+
+theorem actualHistoricalSignedPathSeamNormJan02(x:Site n)(p:List Step):
+    ‖signedPathSeam x p‖=1:=by
+  induction p generalizing x with
+  | nil=>simp [signedPathSeam]
+  | cons s p ih=>
+    simp [signedPathSeam,norm_mul,actualHistoricalSignedSeamNormJan02,ih]
+
 /-- The original equal positive tie fractions have unit total
 absolute weight; the two tied signs remain distinct labels. -/
 theorem actualHistoricalShortTieWeightNormSumJan02(x y:Site n):
@@ -83,8 +104,7 @@ theorem actualHistoricalShortPairLiftMassLeJan02(rho B:ℝ)(x y:Site n)(v:ℂ)
     (hB:0≤B)
     (hWeight:∀c:ActualOldShortTieChoice432 x y,
       actualHistoricalLiftWeightJan02 rho (actualOldShortCenteredLift432 x y c)≤B)
-    (hSeam:∀c:ActualOldShortTieChoice432 x y,
-      ‖(signedPathSeam x (canonicalRoute (actualOldShortCenteredLift432 x y c)):ℂ)‖=1):
+    :
     actualHistoricalShortPairLiftMassJan02 rho x y v≤B*‖v‖:=by
   unfold actualHistoricalShortPairLiftMassJan02
   calc
@@ -92,7 +112,7 @@ theorem actualHistoricalShortPairLiftMassLeJan02(rho B:ℝ)(x y:Site n)(v:ℂ)
         (B*‖v‖)*‖actualOldShortTieWeight432 x y‖:=by
       apply Finset.sum_le_sum
       intro c _
-      rw [norm_mul,norm_mul,hSeam c,mul_one]
+      rw [norm_mul,norm_mul,actualHistoricalSignedPathSeamNormJan02,mul_one]
       have h:=mul_le_mul_of_nonneg_right (hWeight c)
         (mul_nonneg (norm_nonneg _) (norm_nonneg _))
       exact h.trans_eq (by ring)
