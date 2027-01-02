@@ -1,0 +1,372 @@
+{
+  "TargetThinOrders.mixture": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.mixture_eval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.mixture_ratio": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.fixed_slow": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.Shape": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.push": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.single": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.Shape.next": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.Shape.three": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.Balance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.choose_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.Shape.balance_union": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.Shape.balance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.Shape.cross": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.Shape.off": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.no_probe": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.Shape.fall": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.right_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.left_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.Shape.factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.Shape.tilt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.Head": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.Shape.edge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.Shape.head_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.limit_head": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.Shape.tilt_edge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.Shape.low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.Shape.high": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.quadratic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.factor_shape": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.polynomial_shape": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.point_shape": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.budget_ge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.Shape.dominate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.coeval": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.degree_free": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.native_head": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.normalize_jet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.density_head": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.price_integral": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.variation_head": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.native_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.cost_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.cost_mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.bounded_mixed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.bound_nn": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.centered_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.slots": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.slots_length": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.outside": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.slot_charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.slot_partner": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.slot_flip": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.front": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.complete_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.packed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.one_line": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.occupation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.roster_size": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.count": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.reverse_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.slow_head": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.from_orders": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.from_centered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.centered_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.scalar_of_witness": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.finite_compare": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinOrders.scalar_array": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
