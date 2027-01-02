@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.actualOldNativeLiteralT0FullReadRadius432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeLiteralT0FullReadCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeLiteralT0FullReadLocal432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

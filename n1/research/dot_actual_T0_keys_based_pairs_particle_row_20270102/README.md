@@ -1,0 +1,3 @@
+# Actual full T0 raw key locality, physical based pair geometry and real particle row
+
+The original literal T0 geometry supplies its own intrinsic finite key-support bound D before L; complete all-branch native key locality and cardinality, including changing physical field and actual tags. No arbitrary success or frozen branch exclusion. The actual selected based pair descriptor bank and lifted relative metric retain no-alias hypotheses. The actual real particle alias row is reconstructed from true same original real Ep adjoint and X†=Y, C†=C, real t; no holomorphic star or physical continuum transfer assumed. No score credit.
