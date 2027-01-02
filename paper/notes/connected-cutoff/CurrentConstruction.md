@@ -14,18 +14,19 @@ In each sector fix a vacuum representative and three complex numbers
 \(z,y,w\). [WardInputs](WardAssembly.lean) requires the following.
 
 1. The four-component divergence vanishes against every Schwartz test.
-2. For each admissible cutoff profile and each Weyl index, eventually
-   \(\operatorname{Re}\mathrm{mixedRegulated}_{\alpha\alpha}
-   (\Omega,\Omega;R,R)\le C(R+1)\) for some profile-dependent \(C\).
-3. On two individual compact words \(v,u\) applied to the vacuum, the
+2. On two individual compact words \(v,u\) applied to the vacuum, the
    ordered limit of the mixed regulated product equals
    \(2\sum_\mu\sigma^\mu_{\alpha\beta}\langle v,P_\mu u\rangle\).
    The second radius goes to infinity first.
-4. The same ordered limit for the equal-chirality pair is zero.
+3. The same ordered limit for the equal-chirality pair is zero.
    Both tests use only the fixed sequence in [ChargeSequence](ChargeSequence.lean).
-5. On every single compact word, the squared norm of the finite bilinear
+4. On every single compact word, the squared norm of the finite bilinear
    action defect is at most zero. Here the probe has support in the
    closed unit ball. The cutoff is exactly `chargeSequence 4`.
+
+The [diagonal vacuum estimate](VacuumRate.md) follows from conservation
+and the empty-word case of the mixed test for each Weyl component.
+It is used internally for every admissible profile.
 
 The input theory need only satisfy the nonzero connected two-point
 test of interaction for the sector theorem. The full interaction
@@ -34,7 +35,7 @@ conditions are retained in the result for the measure of sectors.
 ## Construction and domains
 
 * [ChargeCoreAll](ChargeCoreAll.lean) constructs both compact-word
-  operators from the first two tests. Local graded commutators stabilize.
+  operators from conservation and this derived vacuum estimate. Local graded commutators stabilize.
   The vacuum estimates use odd locality, packing of separated translates
   and the conserved-current comparison of time profiles.
 * [CoreConstruction](CoreConstruction.lean) takes the ordered limits

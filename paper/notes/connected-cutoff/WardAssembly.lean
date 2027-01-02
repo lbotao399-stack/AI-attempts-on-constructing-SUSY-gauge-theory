@@ -1,3 +1,4 @@
+import VacuumRate
 import SchwartzConstruction
 import LocalSupersymmetry
 import ActionCriterion
@@ -30,8 +31,6 @@ structure WardInputs (T : QuantumTheory) (Ω : T.domain) (z y w : ℂ) : Prop wh
   conserved : ∀ α (f : 𝓢(Space,ℂ)) (df : Fin 4 → 𝓢(Space,ℂ)),
     (∀ μ x, df μ x = fderiv ℝ f x (EuclideanSpace.single μ 1)) →
       ∑ μ, T.supercurrent z y μ α (df μ) = 0
-  vacuum : ∀ α h, IsChargeSequence h → ∃ C : ℝ, 0 ≤ C ∧ ∀ᶠ R in atTop,
-    (T.mixedRegulated z y h h α α Ω Ω (R,R)).re ≤ C*((R:ℝ)+1)
   mixed : ∀ α β (v s : List (Field × 𝓢(Space,ℂ))),
     (∀ p ∈ v, HasCompactSupport p.2) → (∀ p ∈ s, HasCompactSupport p.2) →
     Tendsto (T.mixedRegulated z y chargeSequence chargeSequence α β (T.word v Ω) (T.word s Ω))
@@ -55,9 +54,15 @@ theorem supersymmetry_on_word_domain (hw : IsWightman T)
     (hspan : ∀ x : T.domain, x ∈ Submodule.span ℂ {v : T.domain | ∃ w, v = T.word w Ω})
     (hne : ∃ f g, T.twoPoint Ω f g ≠ 0)
     {z y w : ℂ} (H : WardInputs T Ω z y w) : Nonempty (Supersymmetry T) := by
+  have hb (α : Fin 2) (h : ℕ → 𝓢(Space,ℂ)) (hh : IsChargeSequence h) :
+      ∃ C : ℝ, 0 ≤ C ∧ ∀ᶠ R in atTop,
+        (T.mixedRegulated z y h h α α Ω Ω (R,R)).re ≤ C*((R:ℝ)+1) := by
+    obtain ⟨C,hC,hall⟩ := hw.vacuum_bound_from_ward Ω hΩ z y α
+      (H.conserved (Fin.castAdd 2 α)) (H.mixed α α [] [] (by simp) (by simp)) hh
+    exact ⟨C,hC,Eventually.of_forall hall⟩
   obtain ⟨Q,Qstar,ha,hv,hl,_⟩ :=
     hw.schwartz_charges_of_local_ward Ω hΩ z y hspan
-      (fun α => H.conserved (Fin.castAdd 2 α)) H.vacuum chargeSequence_isChargeSequence
+      (fun α => H.conserved (Fin.castAdd 2 α)) hb chargeSequence_isChargeSequence
       H.mixed H.same
   have hc := cov hw z y Q Qstar H.conserved
     (fun α ψ χ => (hl α chargeSequence chargeSequence_isChargeSequence ψ χ).1) ha hv

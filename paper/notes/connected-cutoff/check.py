@@ -22,6 +22,13 @@ EXTRA = {
     "Target": "Topology.Algebra.Group.Matrix",
 }
 AUDIT = {
+    "Paper.VacuumForm": """shift_pair tile_range product_bound cell_probe translated_cell cell_row_pair cell_row_symm
+       cell_row_zero diagonal_of_curry
+       """,
+    "Paper.TileExpansion": """bound_fixed bound_diag linear_bound fixed_error_sum inner_sum_cells vacuum_cell_zero
+       """,
+    "Paper.TilePartition": """compact
+       """,
     "Paper.Occupied.JointReading": """joint_unique replacement
        """,
     "Paper.WardInputs": """restrict
@@ -59,7 +66,13 @@ AUDIT = {
        coefficient_permutation coefficient_invariant contact_terms monomial_bound
        coefficient_bound lattice_contact_terms
        """,
-    "Paper": """chargeShift_support chargeShift_sign chargeSign_cases charge_lorentz_one chargeGrid_time
+    "Paper": """spatial_profile_smooth tileBox_card mem_tileBox mem_tileBox_norm tileSite_time
+       tileSite_space tilePoint_add tilePoint_sub tileSite_add tileSite_sub tile_quadratic
+       tile_padded_zero tile_bound_sum tileWeight_lipschitz tileBox_card_le_cubic
+       origin_tile_time extensive_constant_zero vacuum_iterated_small charge_weight_count
+       spatial_tile tile_error_bound spatialBase_data spatial_partition tileLocalError_apply
+       tileLocalError_real tileLocalError_support tile_expansion
+       chargeShift_support chargeShift_sign chargeSign_cases charge_lorentz_one chargeGrid_time
        chargeGrid_space chargeGrid_norm compact_word_radius charge_variation
        charge_increment_bound compact_test_ext chargeTimeTest_smooth charge_time_primitive
        temporalCut_apply temporalCut_isChargeSequence temporalCut_test chargeAugment_test
@@ -90,7 +103,11 @@ AUDIT = {
        energy_ratio_hierarchy energy_ratio_first_box energy_ratio_compare energy_ratio_limit
        energy_ratio_zero energy_negative_compact energy_slab_compact
        """,
-    "Paper.IsWightman": """field_shift word_shift field_center word_center supercurrent_center even_supercurrent_zero
+    "Paper.IsWightman": """current_conjugate_local vacuumForm_apply vacuumForm_symm vacuumForm_shift
+       vacuumForm_continuous vacuumForm_contact vacuumForm_local vacuumForm_nonneg
+       vacuumForm_spec vacuumForm_mixed vacuumForm_stable vacuumForm_curry
+       vacuumForm_tendsto vacuumForm_conserved vacuum_bound_from_ward
+       field_shift word_shift field_center word_center supercurrent_center even_supercurrent_zero
        charge_adj_field charge_adj_word charge_adj_shift charge_adj_word_swap
        charge_odd_pair charge_odd_packing charge_grid_packing charge_average_bound
        charge_odd_weak supercurrent_weak_vacuum currentVacuumMap_apply

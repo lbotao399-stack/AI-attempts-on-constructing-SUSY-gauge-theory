@@ -1,7 +1,7 @@
 import WardAssembly
 import WordReadings
 
-/-! The two ordered limits, vacuum estimate and fixed-radius unit-ball
+/-! The two ordered limits and fixed-radius unit-ball
 test are pulled back from the original theory, without new estimates. -/
 namespace Paper
 open Filter
@@ -15,10 +15,6 @@ theorem restrict {Ω : T.restrictToWords.domain} {z y w : ℂ}
     (H : WardInputs T (T.wordInclusion Ω) z y w) :
     WardInputs T.restrictToWords Ω z y w where
   conserved := T.restrict_conserved H.conserved
-  vacuum := by
-    intro α h hh
-    simp_rw [T.restrict_mixedRegulated]
-    exact H.vacuum α h hh
   mixed := by
     intro α β v s hv hs
     rw [funext (T.restrict_mixedRegulated z y chargeSequence chargeSequence α β

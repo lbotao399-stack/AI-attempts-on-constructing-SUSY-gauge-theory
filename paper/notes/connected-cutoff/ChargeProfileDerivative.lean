@@ -10,7 +10,7 @@ open scoped SchwartzMap ContDiff Topology
 noncomputable section
 variable {h : ℕ → 𝓢(Space,ℂ)}
 
-private theorem spatial_profile_smooth {t : ℝ → ℝ} {b : (Fin 3 → ℝ) → ℝ}
+theorem spatial_profile_smooth {t : ℝ → ℝ} {b : (Fin 3 → ℝ) → ℝ}
     (hi : ∫ τ, t τ = 1) (he : ⇑(h 0) = chargeProfile t b 0) :
     ContDiff ℝ ∞ b := by
   obtain ⟨τ,hτ⟩ : ∃ τ, t τ ≠ 0 := by
