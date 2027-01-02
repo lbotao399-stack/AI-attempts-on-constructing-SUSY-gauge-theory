@@ -1,3 +1,4 @@
+import ActualCorrectedStaticMasterPriceTransportJan02
 import ActualEmittedWindowMaskQueriesJan02
 import ActualCorrectedUniformLabelMajorantJan02
 import ActualCorrectedStaticPriceIsoJan02
@@ -9992,10 +9993,98 @@ structure ActualExplicitMasterStaticNineTransportJan02(anchor:Key)(σ:Signature)
     (wpNative anchor σ (actualExplicitMasterUniformWickLeavesJan02 anchor σ U) z).wp i j q=
       (actualExplicitMasterStaticNineCapJan02 anchor σ U).wp i j q
 
+/-- Actual primitive positive price transport, before the
+original finite O/C price carrier. A countable shape equation
+is not an arbitrary finite O/C cap. -/
+local notation "uniformNine" a σ U z=>actualExplicitMasterWickNineFromLeavesJan02 a σ z
+  (actualExplicitMasterUniformWickLeavesJan02 a σ U z)
+local notation "Cshape" a σ z=>actualExplicitMasterWickComposedReadJan02 (Mwickσ a σ) (Hwickσ a σ z)
+structure ActualExplicitMasterStaticPrimitiveTransportJan02(anchor:Key)(σ:Signature)
+    (U:ActualExplicitMasterUniformWickBoundsJan02 anchor σ) where
+  Pplus:∀z,ActualColorLabelMajorantJan02.PriceAgree
+    ((Hwickσ anchor σ z).plus).liftIso (uniformNine anchor σ U 0).Pplus (uniformNine anchor σ U z).Pplus
+  Ppluszero:∀i j p,(Hwickσ anchor σ 0).plus.shape i j p=p
+  J:∀z,ActualColorLabelMajorantJan02.PriceAgree
+    ((Hwickσ anchor σ z).J).liftIso (uniformNine anchor σ U 0).J (uniformNine anchor σ U z).J
+  Jzero:∀i j p,(Hwickσ anchor σ 0).J.shape i j p=p
+  Pminus:∀z,ActualColorLabelMajorantJan02.PriceAgree
+    ((Hwickσ anchor σ z).minus).liftIso (uniformNine anchor σ U 0).Pminus (uniformNine anchor σ U z).Pminus
+  Pminuszero:∀i j p,(Hwickσ anchor σ 0).minus.shape i j p=p
+  P:∀z,ActualColorLabelMajorantJan02.PriceAgree
+    ((Hwickσ anchor σ z).P).liftIso (uniformNine anchor σ U 0).P (uniformNine anchor σ U z).P
+  Pzero:∀i j p,(Hwickσ anchor σ 0).P.shape i j p=p
+  Pc:∀z,ActualColorLabelMajorantJan02.PriceAgree
+    ((Hwickσ anchor σ z).Pc).liftIso (uniformNine anchor σ U 0).Pc (uniformNine anchor σ U z).Pc
+  Pczero:∀i j p,(Hwickσ anchor σ 0).Pc.shape i j p=p
+  M0:∀z,ActualColorLabelMajorantJan02.PriceAgree
+    ((Hwickσ anchor σ z).M0).liftIso (uniformNine anchor σ U 0).M0 (uniformNine anchor σ U z).M0
+  M0zero:∀i j p,(Hwickσ anchor σ 0).M0.shape i j p=p
+  Mc:∀z,ActualColorLabelMajorantJan02.PriceAgree
+    ((Hwickσ anchor σ z).Mc).liftIso (uniformNine anchor σ U 0).Mc (uniformNine anchor σ U z).Mc
+  Mczero:∀i j p,(Hwickσ anchor σ 0).Mc.shape i j p=p
+  Ep:∀z,ActualColorLabelMajorantJan02.PriceAgree
+    ((Hwickσ anchor σ z).Ep).liftIso (uniformNine anchor σ U 0).Ep (uniformNine anchor σ U z).Ep
+  Epzero:∀i j p,(Hwickσ anchor σ 0).Ep.shape i j p=p
+  Eh:∀z,ActualColorLabelMajorantJan02.PriceAgree
+    ((Hwickσ anchor σ z).Eh).liftIso (uniformNine anchor σ U 0).Eh (uniformNine anchor σ U z).Eh
+  Ehzero:∀i j p,(Hwickσ anchor σ 0).Eh.shape i j p=p
+
+/-- Literal master path carries its original weight once.
+Apply the countable price transport to the base chart image
+of that exact retained label, then use H(0)=id. -/
+def actualExplicitMasterStaticNineTransportFromPrimitiveJan02(anchor:Key)(σ:Signature)
+    (U:ActualExplicitMasterUniformWickBoundsJan02 anchor σ)
+    (P:ActualExplicitMasterStaticPrimitiveTransportJan02 anchor σ U):
+    ActualExplicitMasterStaticNineTransportJan02 anchor σ U:=by
+  have hEq:∀z,wpNative anchor σ (actualExplicitMasterUniformWickLeavesJan02 anchor σ U) z=
+      actualExplicitMasterStaticNineCapJan02 anchor σ U:=by
+    intro z
+    unfold actualExplicitMasterStaticNineCapJan02
+    apply ActualOldWickPrimitivePrice432.ext
+    · funext i j q
+      unfold actualExplicitMasterNinePriceFromColorJan02 actualExplicitFiniteColorWeightedPriceJan02
+      rw [actualMasterComposedShapeApplyJan02,actualMasterComposedShapeApplyJan02,P.Ppluszero]
+      rw [←P.Pplus z]
+    · funext i j q
+      unfold actualExplicitMasterNinePriceFromColorJan02 actualExplicitFiniteColorWeightedPriceJan02
+      rw [actualMasterComposedShapeApplyJan02,actualMasterComposedShapeApplyJan02,P.Jzero]
+      rw [←P.J z]
+    · funext i j q
+      unfold actualExplicitMasterNinePriceFromColorJan02 actualExplicitFiniteColorWeightedPriceJan02
+      rw [actualMasterComposedShapeApplyJan02,actualMasterComposedShapeApplyJan02,P.Pminuszero]
+      rw [←P.Pminus z]
+    · funext i j q
+      unfold actualExplicitMasterNinePriceFromColorJan02 actualExplicitFiniteColorWeightedPriceJan02
+      rw [actualMasterComposedShapeApplyJan02,actualMasterComposedShapeApplyJan02,P.Pzero]
+      rw [←P.P z]
+    · funext i j q
+      unfold actualExplicitMasterNinePriceFromColorJan02 actualExplicitFiniteColorWeightedPriceJan02
+      rw [actualMasterComposedShapeApplyJan02,actualMasterComposedShapeApplyJan02,P.Pczero]
+      rw [←P.Pc z]
+    · funext i j q
+      unfold actualExplicitMasterNinePriceFromColorJan02 actualExplicitFiniteColorWeightedPriceJan02
+      rw [actualMasterComposedShapeApplyJan02,actualMasterComposedShapeApplyJan02,P.M0zero]
+      rw [←P.M0 z]
+    · funext i j q
+      unfold actualExplicitMasterNinePriceFromColorJan02 actualExplicitFiniteColorWeightedPriceJan02
+      rw [actualMasterComposedShapeApplyJan02,actualMasterComposedShapeApplyJan02,P.Mczero]
+      rw [←P.Mc z]
+    · funext i j q
+      unfold actualExplicitMasterNinePriceFromColorJan02 actualExplicitFiniteColorWeightedPriceJan02
+      rw [actualMasterComposedShapeApplyJan02,actualMasterComposedShapeApplyJan02,P.Epzero]
+      rw [←P.Ep z]
+    · funext i j q
+      unfold actualExplicitMasterNinePriceFromColorJan02 actualExplicitFiniteColorWeightedPriceJan02
+      rw [actualMasterComposedShapeApplyJan02,actualMasterComposedShapeApplyJan02,P.Ehzero]
+      rw [←P.Eh z]
+
+  exact ⟨fun i j q z=>congrArg (fun p=>p.wo i j q) (hEq z),
+    fun i j q z=>congrArg (fun p=>p.wp i j q) (hEq z)⟩
+
 theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
     (uniform:ActualExplicitMasterUniformWickBoundsJan02 anchor σ)
-    (transport:ActualExplicitMasterStaticNineTransportJan02 anchor σ uniform)
+    (primitiveTransport:ActualExplicitMasterStaticPrimitiveTransportJan02 anchor σ uniform)
     (hwNine:ActualExplicitMasterNineWeightReceiptJan02)
     (hregion:∀j i z,‖(actualExplicitMasterClassRegionWordJan02 anchor σ j i z).term.1‖≤regionPrice j i)
     (hHard:∀e x,0≤χHard e x∧χHard e x≤1)
@@ -10082,6 +10171,7 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
       (allClassMargins anchor σ ls) odd out z‖)*‖actualComplexDensity
         (actualHeldLocalPrecision A.w A.rows A.used y) β z‖)≤R0:=by
   classical
+  let transport:=actualExplicitMasterStaticNineTransportFromPrimitiveJan02 anchor σ uniform primitiveTransport
   let leaves:=actualExplicitMasterUniformWickLeavesJan02 anchor σ uniform
   let cW:=actualExplicitMasterStaticNineCapJan02 anchor σ uniform
   let cD:=actualExplicitMasterStaticPostGraphCapJan02 anchor σ
@@ -10950,6 +11040,68 @@ theorem actualExplicitMasterTraceFixedRoleAgreeJan02(anchor:Key)(σ:Signature)
   exact actualExplicitMasterTraceRawLocalJan02 anchor σ ls z z' h e
     (actualExplicitMasterTraceTokenClosureJan02 anchor σ ls k hk t ht he)
 
+/-- Actual numbered local absolute sender/open label carries
+every original O/C read in its same ordered owner read. This
+uses the retained assignment value, not a support guess. -/
+theorem actualExplicitMasterTraceSelectedOpenReadJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (k:Key)(hk:k∈σ.members)
+    (hNames:Function.Injective regionNames)
+    (i j)(q:(actualOldResolvedOpen432 N M WMaster).bank.Path i j)
+    (hLabel:(⟨i,.inl ⟨j,q⟩⟩:
+      ActualExplicitAbsoluteSlotLabelJan02 (actualOldResolvedOpen432 N M WMaster).bank
+        (actualOldResolvedPair432 N M WMaster).bank)∈
+      (actualExplicitGlobalOwnerTraceJan02 (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls) k).assignment)
+    (t:Read)(ht:t∈(actualOldResolvedOpen432 N M WMaster).reads i j q):
+    t∈(GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).keyRead k:=by
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  have hp:=(Finset.mem_filter.mp (actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls)).2.1
+  have hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
+  have hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hp
+    split at hp
+    · exact hp.2
+    · exact False.elim hp
+  rw [actualExplicitMasterTraceCompleteReadEqJan02 p k hv hm hNames]
+  have hOwn:t∈actualExplicitMasterTraceOwnReadsJan02 (actualExplicitGlobalOwnerTraceJan02 p k):=by
+    unfold actualExplicitMasterTraceOwnReadsJan02
+    apply List.mem_flatMap.mpr
+    exact ⟨_,hLabel,by simp [actualExplicitAbsoluteSourceReadsJan02,ht]⟩
+  have hGeom:t∈actualExplicitMasterTraceGeometryReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k):=
+    List.mem_append_right _ hOwn
+  simp [actualExplicitMasterTraceCompleteReadJan02,hGeom]
+
+/-- Actual numbered local absolute sender/open label carries
+every original O/C read in its same ordered owner read. This
+uses the retained assignment value, not a support guess. -/
+theorem actualExplicitMasterTraceSelectedPairReadJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (k:Key)(hk:k∈σ.members)
+    (hNames:Function.Injective regionNames)
+    (i j)(q:(actualOldResolvedPair432 N M WMaster).bank.Path i j)
+    (hLabel:(⟨i,.inr (.inl ⟨j,q⟩)⟩:
+      ActualExplicitAbsoluteSlotLabelJan02 (actualOldResolvedOpen432 N M WMaster).bank
+        (actualOldResolvedPair432 N M WMaster).bank)∈
+      (actualExplicitGlobalOwnerTraceJan02 (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls) k).assignment)
+    (t:Read)(ht:t∈(actualOldResolvedPair432 N M WMaster).reads i j q):
+    t∈(GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).keyRead k:=by
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  have hp:=(Finset.mem_filter.mp (actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls)).2.1
+  have hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
+  have hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hp
+    split at hp
+    · exact hp.2
+    · exact False.elim hp
+  rw [actualExplicitMasterTraceCompleteReadEqJan02 p k hv hm hNames]
+  have hOwn:t∈actualExplicitMasterTraceOwnReadsJan02 (actualExplicitGlobalOwnerTraceJan02 p k):=by
+    unfold actualExplicitMasterTraceOwnReadsJan02
+    apply List.mem_flatMap.mpr
+    exact ⟨_,hLabel,by simp [actualExplicitAbsoluteSourceReadsJan02,ht]⟩
+  have hGeom:t∈actualExplicitMasterTraceGeometryReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k):=
+    List.mem_append_right _ hOwn
+  simp [actualExplicitMasterTraceCompleteReadJan02,hGeom]
+
 /-- Same true finite original Wick selected primitive on two physical
 fills. The actual between-read supplies coefficient equality, not
 the numerical master identity field. Its remaining hypothesis is
@@ -10962,8 +11114,11 @@ theorem actualExplicitMasterTraceOpenPathLocalJan02(anchor:Key)(σ:Signature)
     (triangle:ActualExplicitMasterWickTriangleJan02 (Hwickσ anchor σ z)
       (Hwickσ anchor σ z') (HwickBetweenσ anchor σ z z'))
     (i j)(p:(actualOldResolvedOpen432 N M WMaster).bank.Path i j)
-    (hRead:∀t∈(actualOldResolvedOpen432 N M WMaster).reads i j p,
-      t∈(GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).keyRead k)
+    (hNames:Function.Injective regionNames)
+    (hLabel:(⟨i,.inl ⟨j,p⟩⟩:
+      ActualExplicitAbsoluteSlotLabelJan02 (actualOldResolvedOpen432 N M WMaster).bank
+        (actualOldResolvedPair432 N M WMaster).bank)∈
+      (actualExplicitGlobalOwnerTraceJan02 (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls) k).assignment)
     (hShape:
       (actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z' triangle).physicalOpen.shape i j
         ((actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalOpen.shape i j p)=
@@ -10977,7 +11132,7 @@ theorem actualExplicitMasterTraceOpenPathLocalJan02(anchor:Key)(σ:Signature)
   apply H.coeff
   intro t ht
   apply actualExplicitMasterTraceFixedRoleAgreeJan02 anchor σ ls z z' h k hk
-  apply hRead
+  apply actualExplicitMasterTraceSelectedOpenReadJan02 anchor σ ls k hk hNames i j p hLabel
   rw [(actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalOpen.reads i j p]
   exact ht
 
@@ -10993,8 +11148,11 @@ theorem actualExplicitMasterTracePairPathLocalJan02(anchor:Key)(σ:Signature)
     (triangle:ActualExplicitMasterWickTriangleJan02 (Hwickσ anchor σ z)
       (Hwickσ anchor σ z') (HwickBetweenσ anchor σ z z'))
     (i j)(p:(actualOldResolvedPair432 N M WMaster).bank.Path i j)
-    (hRead:∀t∈(actualOldResolvedPair432 N M WMaster).reads i j p,
-      t∈(GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).keyRead k)
+    (hNames:Function.Injective regionNames)
+    (hLabel:(⟨i,.inr (.inl ⟨j,p⟩)⟩:
+      ActualExplicitAbsoluteSlotLabelJan02 (actualOldResolvedOpen432 N M WMaster).bank
+        (actualOldResolvedPair432 N M WMaster).bank)∈
+      (actualExplicitGlobalOwnerTraceJan02 (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls) k).assignment)
     (hShape:
       (actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z' triangle).physicalPair.shape i j
         ((actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalPair.shape i j p)=
@@ -11008,7 +11166,7 @@ theorem actualExplicitMasterTracePairPathLocalJan02(anchor:Key)(σ:Signature)
   apply H.coeff
   intro t ht
   apply actualExplicitMasterTraceFixedRoleAgreeJan02 anchor σ ls z z' h k hk
-  apply hRead
+  apply actualExplicitMasterTraceSelectedPairReadJan02 anchor σ ls k hk hNames i j p hLabel
   rw [(actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalPair.reads i j p]
   exact ht
 
