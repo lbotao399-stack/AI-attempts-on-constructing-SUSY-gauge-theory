@@ -1,0 +1,18 @@
+Local author overlay source file SHA-256 receipts (not public GitHub blob identifiers):
+
+f61e8565a5cf5ff91983db8b83a1f4c83a3cc9bb093d0698db809aae7286c424  YM/CF/Cadre/Pawn.lean
+fd7ce4c10f217c894b270381db165b205a251e6ccc5cb3ee8e52c71dc7660e5a  YM/CF/Cadre/Lope.lean
+7879484ea7dade68cd2bc82d4a90ba5c36e826793a9d63abc87b8409f025df52  YM/CF/Cadre/Motte.lean
+56d47f3f42cad7b3d4b75c69bb889dc38be6ad869767ad936958201551e4bf22  YM/CF/Cadre/Coral.lean
+a199ff664c3cc22991156f1e00f1045519c66bbf392a21fbd507f8b82a45fd6e  YM/CF/Cadre/Bezel.lean
+0feecef975f073a2adda94b92bdee1afa21e7a6e7f912afc02633617169edf2d  YM/CF/Cadre/Rival.lean
+2ee561231e3c526f4ac696e13b5cc2d136dae0adcc323163fa3d01fdbad93dc5  YM/CF/Cadre/Vast.lean
+03c7c6776eeaf60b8d61d756849da4e1bed2b1d6a1511a82c5e1a36d238f6b3a  YM/CF/Cadre/Byte.lean
+d13c6ba955fd7338070c994bb06f6920c0d2d29cda29e47d5b6dbbbbfc41f815  YM/CF/Cadre/Gear.lean
+28aef494e0e3f4bf7d5b7c7c5ae92c1eaf11bf18f77c35ef28c6793cd4707cae  YM/CF/Stax/Flow.lean
+aa178287052503d216e92954553d472a331ac78bde152dc25129f38a8234d824  YM/CF/Stax/Sil.lean
+ebe70f8fcd311c6971491a62a0028b7ea34ce26347ef4bde9b4c318a4c2b549c  YM/CF/Stax/Cast.lean
+f985b901eadf45ecea1d431101d585248cfc13d7972e637e81646e2e80f7a362  YM/CF/Sour/Park.lean
+885287b4f2aa9246a4e251a76c8af603bf019488e0dc394a2f66791832cf78fb  YM/CF/Vp929/Match/Page.lean
+81ab98787c2ba4d13ff2941811836d514eb5621227deacb1144f196f76e825a0  YM/CF/Vp929/Match/Pickup.lean
+88957bad7b79f698419868cea30401d3d42804f05e4abb3ec0ec8337eb0e3b80  YM/CF/Vp929/Match/Outcrop.lean
