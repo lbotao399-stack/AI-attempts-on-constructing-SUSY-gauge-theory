@@ -1,0 +1,14 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativePhysicalInputInsertion432": "a12656cb8b003689b615c2dc375d0f96daa88497e4f1150de025abed378f63c4",
+    "Mathlib.Topology.Algebra.Module.FiniteDimension": "f97f84756ad5c168b4d39dc43e74752a65cd0a2ec8d9ca22b7571fdbea29cab9"
+  },
+  "exit": 0,
+  "logSHA256": "e63279fbd9d6e5022f1d8fececd49b7f81361738046458dd09a1d1ad24e997fe",
+  "module": "ActualOldNativeLocalReadRestrictionCore432",
+  "objectSHA256": "7615a9870f4c8f191e2534d4cffa9330c0fda85b73bbae4d645f8fc004330788",
+  "planSHA256": "1b9d23db431b6da39afc241a15d56b3cb4cdb5e67aadf85a1d5cd85f2a5851f2",
+  "sourceSHA256": "7c7fe222cd6a56279a5d6939b507894944a5b2c225098cd26dad30a428545d13",
+  "wallSeconds": 5.844978131994139
+}

@@ -1,0 +1,1 @@
+Exact literal target IsMirror on ordered physical generator words: reversing exterior product, actual reflected linear vector, old post-seam scalar degree chord times product of -i theta equals (-1)^degree theta of original word. Repeats allowed. Four std3; old source coefficient rebind separate.

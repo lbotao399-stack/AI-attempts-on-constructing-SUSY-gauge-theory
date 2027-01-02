@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "Mathlib.Analysis.Normed.Ring.InfiniteSum": "a12ed5d33f898e0f25f2c716cb0e5a592f0570df734095ae52b54e3976fd1b28",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+  },
+  "exit": 0,
+  "logSHA256": "6c47a2cb088c7fa5784d9f5c7a8e76e21cebad4c75a178fa341d35cd84380826",
+  "module": "Step05ActualNativeRealTsumFiniteAction432",
+  "objectSHA256": "2f932ab74d8c64338b7460bd9fdf33a6b5cb8a80f3401265f960b7fe949bfe05",
+  "sourceSHA256": "a81f2198bdf7f67fc89afecb37eb07881f14231c6d70328a8616071dd8cf8276",
+  "wallSeconds": 9.823716666011023
+}

@@ -1,0 +1,1 @@
+Exact original native reflected Fourier generator coefficient at actual reflected partner: -i times literal target mirror spin times actual native color pairing. Derived from actual postC lower cut, actual reflectP including AP wind, exact site and color contractions and literal spinJ/pin. One std3. Physical real-color inverse and selected target cut rephase separate.

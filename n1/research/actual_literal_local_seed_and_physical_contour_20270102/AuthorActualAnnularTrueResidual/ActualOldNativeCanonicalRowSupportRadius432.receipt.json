@@ -1,0 +1,20 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldBareHistoryDefinitionCore432": "0e957fcbff400e4ab21280f4c80c3804373a9c59c8ecffced0b0621f983f3520",
+    "ActualOldNativeAllChannelCanonicalSelectedRows432": "3152211de8cfc4dfa703027eded8e86c72c5defa66a6896790c515abb70de790",
+    "ActualOldNativeAllChannelDQCanonicalRadius432": "8027d811c7685d839a0e3de5b37fd4f61f60f30b4053029076f0ccf686caf7f0",
+    "ActualOldNativeCanonicalPhysicalRowOutsideCoherent432": "4d132d988a23f6894ba7617659135b0b950c8fcfd30f35b382684a916f0bfe37",
+    "ActualOldNativePhysicalRowReadSupport432": "0096aa9753eed2f98053bc3816ccfbe68fcce9b0c0f29b31e5503ac8e7b538c2",
+    "ActualOldNativeSameBorelSelectedDQReentry432": "86541937c833c80cc201b156e992ae80a0a238017a7694f8debac5cf94dc1c0e",
+    "ActualOldNativeSelectedPhysicalFloorFromGatedIdentityRows432": "bc7e17b2b23104aa665685cd93f1d8de858bec93717eb3f49113f74a33c97b9c",
+    "ActualOldRegisteredOrdinaryInputCoreUnified432": "cef1b12c3dc100030de738296d5857b47b3346300f6db5fcff39b3a66de8fc4f"
+  },
+  "exit": 0,
+  "logSHA256": "9fc4d25436baa7ce83824f7013e3fbf8dd9cbcfb0ce2ae9a4803fef822aff1c3",
+  "module": "ActualOldNativeCanonicalRowSupportRadius432",
+  "objectSHA256": "7286222c9a9316256375c315d655fd275a07663e62528fa8122cf98795138688",
+  "priorFinalReceiptSHA256": "0980bdd4f1b243473986484cb140de4a6ca9f2471d71989147c81470d6455d57",
+  "sourceSHA256": "31835d6e3b07cef9ffd5bcdbb1840d46be742a5adbd486629af46b8c34244c56",
+  "wallSeconds": 21.229317963006906
+}

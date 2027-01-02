@@ -1,0 +1,13 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeCompactRawOffset432": "4099262f3932d7bf9e18a12b1ae0c4e401727b5389f90202573cd48614a9955f"
+  },
+  "exit": 0,
+  "logSHA256": "86ff405cb24f8292efe4f65a7ede1a554450d2fda37a654882fd7973b8ef58ec",
+  "module": "ActualOldNativeLocalCompactOffsetPrice432",
+  "objectSHA256": "999a57b2e3767bd773ad08802edda10173997bb3a341100c9d4cc8e63319b198",
+  "priorFinalReceiptSHA256": "0980bdd4f1b243473986484cb140de4a6ca9f2471d71989147c81470d6455d57",
+  "sourceSHA256": "c94211fab1c9c0d34970cc43e86ed96ddc1c08e23e18f20c287fc098a570d30a",
+  "wallSeconds": 12.036171685002046
+}

@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeCanonicalSelectedNoInnerStage432": "b7a0d47bbe16d2ca572d700431657252747ac3964fa13f5d8dbb97ebf2482b85",
+    "ActualOldNativeOwnerActualWeightedAffineRebind432": "ed0b3355fd43f7d67165cd252073de548100b807c58a79926d27cb38296819cc",
+    "OriginalActualSelectedEnergyRoster851": "5cbc8319f1b99f17050bf402166ec3256e477cd853582bbe76de57dc5def4832"
+  },
+  "exit": 0,
+  "logSHA256": "72565bf116702676faf317bf9326fbe91f158e385baa9d0ffa76742e4caf94e2",
+  "module": "ActualOldNativeOwnerCompulsoryEnergyExponent432",
+  "objectSHA256": "a2df652bad4b50c1bef517bd329432ec1b186153ce5e01fd4d70667fec84cf7b",
+  "sourceSHA256": "327e044f9c08c1e2b7418b84723383f990d861d997aa45aaa0a1e2bbeb833e2b",
+  "wallSeconds": 18.89590509000118
+}

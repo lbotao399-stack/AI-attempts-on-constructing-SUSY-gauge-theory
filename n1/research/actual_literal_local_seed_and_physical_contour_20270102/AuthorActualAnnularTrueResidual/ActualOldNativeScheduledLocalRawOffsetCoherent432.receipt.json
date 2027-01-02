@@ -1,0 +1,17 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAffineEllOutsideOnly432": "26352dbcbd41681c66444130f0b58708a2970a11c48273ac5b87774ea3458503",
+    "ActualOldNativeInputSplitMismatch432": "4461f34ef5498e9435884a0f61ab1ee308b7bf7fe98352d002e806bab5eb834a",
+    "ActualOldNativeLocalCompactOffsetPrice432": "999a57b2e3767bd773ad08802edda10173997bb3a341100c9d4cc8e63319b198",
+    "ActualOldNativeScheduledRegisteredSmallMismatch432": "aad0c663e2ad05626bb5dae5fe613b4c81fbd371442439d0c2c1f06ea86ccbdb",
+    "ActualOldNativeSelectedCutRowLiteral432": "982aff04b0349615e45b31640aec057c2aad64e0884e1c38d8342d2c859cf024"
+  },
+  "exit": 0,
+  "logSHA256": "a3c6b79822002abcfd70ddbb15575896cb6cd30109b60522584cc8a5c7f87ac9",
+  "module": "ActualOldNativeScheduledLocalRawOffsetCoherent432",
+  "objectSHA256": "59cb3c509b0174c1f2635f4905fb6ea07fe966e3c5ecf63e835aa9fe2f0eea1d",
+  "priorFinalReceiptSHA256": "0980bdd4f1b243473986484cb140de4a6ca9f2471d71989147c81470d6455d57",
+  "sourceSHA256": "c157240cb22fc73c2411b274243a785719880b3f8c78f3b79989f54b2b571a22",
+  "wallSeconds": 62.09939465401112
+}

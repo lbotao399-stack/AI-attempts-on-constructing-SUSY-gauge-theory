@@ -1,0 +1,1 @@
+Literal original postC times lower projection cut J entry: site-local spinJ times actual Sym2 color pairing on lower spin columns, zero otherwise. Exact Fin1 spectator and actual cut source. One std3.

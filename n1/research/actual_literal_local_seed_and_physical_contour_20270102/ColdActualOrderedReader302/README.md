@@ -1,0 +1,1 @@
+Exact cancellation of the old post-seam per-generator phase and degree chord by actual one physical proper pi-turn, resulting literal target reversing mirror of the turned word. One std3; old source coefficient rebind and actual retained fit separate.

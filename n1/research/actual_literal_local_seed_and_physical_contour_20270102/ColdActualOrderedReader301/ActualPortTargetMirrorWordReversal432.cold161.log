@@ -1,0 +1,11 @@
+ActualPortTargetMirrorWordReversal432.lean:31:61: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵hp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortTargetMirrorVectorGen432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetMirrorWordReverse432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetMirrorOrderedPhase432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetMirrorOldPhase432' depends on axioms: [propext, Classical.choice, Quot.sound]
