@@ -1,0 +1,1 @@
+Exact actual same doubled physical U,d target heat kernel/time: literal ordered cut gives C=J(B−(1−B)); actual affine C(1−B)+J/2*(I+tanh((u/2)H)) equals literal target C D0(U,d,u), and same heat scalar exp(Re tr logcosh((u/2)H)/2) equals actual target weight. Strict EXIT0 two std3. No arbitrary time/charge/eigentable fit. Combined physical packed reader still pending.

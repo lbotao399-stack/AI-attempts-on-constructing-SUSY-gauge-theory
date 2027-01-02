@@ -1,0 +1,13 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "OriginalActualCompulsoryOwnerFinal851": "0a0f00a528e151e6159372ac31cfa88b35d17af50cb956c9454483a47bfd4cf4",
+    "OriginalActualSelectedEnergyRoster851": "5cbc8319f1b99f17050bf402166ec3256e477cd853582bbe76de57dc5def4832"
+  },
+  "exit": 0,
+  "logSHA256": "b260f9405de8bcfc2c722da6f8f764eff146b46c4697caba756456508a8d16cf",
+  "module": "ActualOldNativeH200NearSeedInner432",
+  "objectSHA256": "5c001b82e394e8bc4b2bd5c2060f67c4ae2f5bf878cb7cc52c92a90ea235271e",
+  "sourceSHA256": "5d94c1b0ca32f9a60d4b9c9ae234f2dc4f2f613dabca382d3598af13410ec7da",
+  "wallSeconds": 261.76426846800314
+}

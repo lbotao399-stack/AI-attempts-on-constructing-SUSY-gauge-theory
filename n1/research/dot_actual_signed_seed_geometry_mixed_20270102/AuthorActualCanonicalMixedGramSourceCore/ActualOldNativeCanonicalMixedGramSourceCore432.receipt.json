@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeCanonicalAGOrderedRows432": "e5918392c4e879d3305dcce04bbe34199d549aca9b94db59810c772dba0a98de",
+    "ActualOldNativeMixedFiniteRowsNormalizedPrice432": "36864744d5f4e45dfdcd5b9db40920b9877ed2fc2ceda1fc9dc9ce5dfed497cf",
+    "ActualOldNativeOrderedGramAnchorRegistration432": "0986e03c434255aeb959646d69b82e11628069e91620894ce423b59b157da38c"
+  },
+  "exit": 0,
+  "logSHA256": "164364975504bc46d782d55e891395345e68d2fb94f592c0da02b82dcf33b919",
+  "module": "ActualOldNativeCanonicalMixedGramSourceCore432",
+  "objectSHA256": "ddc06555f04da9d5cd74febbbe826b070a1ec00382c2cd7ddbb10c775c5414f5",
+  "sourceSHA256": "2523ce6f62d12acd5191b1e7558a2617b11a339ec352aacd1d4b4e27c7564dc3",
+  "wallSeconds": 247.42273171799025
+}
