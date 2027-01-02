@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -60,25 +60,26 @@ AUDIT = {
        form_pow_word_bound gaussian_perturb_word_bound minor_heat_error_norm
        minor_schedule_bound minor_schedule_exp_bound perturbed_kernel perturbed_diff
        perturbed_column heat_pair_continuous heat_perturbed_integrable heat_integrable
-       weighted_factor_nonneg heat_column_bound minor_quotient_bound base_vacuum
-       heat_moment_error heat_vacuum_error heat_quotient heat_rate heat_uniform
-       heat_joint_limit mass_spectrum_norm mass_spectrum mass_norm_mono mass_re_mono
-       mass_polynomial_spectrum mass_degree mass_factor_eq mass_factor mass_polynomial
-       mass_polynomial_regular mass_coeff_nonneg mass_coeff_integrable massPoly_eval
-       massPoly_nonneg massPoly_norm massCoeff_nonneg massCoeff_integrable
-       mass_partition_expansion mass_partition_zero massCoeff_sum pfaffian_real_scale
-       mass_additive_source mass_additive additive_mass additive_mass_pos
-       additive_mass_nonneg additive_mass_compare mass_coeff_of_sum mass_sum_of_coeff
-       mass_coeff_of_ratio mass_ratio_of_coeff inverse_power_mass mass_growth_iff
-       massVacuum_degree massVacuum_nonneg massVacuum_eval massVacuum_integral
-       mass_tail_bound mass_real_part_lower mass_real_part_pos mass_zero_free_closed
-       mass_zero_free mass_disk_norm mass_disk_abs mass_disk_bound mass_ratio_of_disk
-       mass_ratio_of_power_disk mass_disk_of_ratio mass_disk_iff massPoly_eval_complex
-       gluino_source_complex massVacuum_complex additive_vacuum massVacuum_source
-       massVacuum_disk_of_residual heat_limit_of_residual boundary_gaussian top_on_wave
-       oriented_boundary erasers_pair thermal_boundary thermal_gaussian
-       thermal_normalization thermal_scalar_square grow_cfc grow_thermal thermal_det
-       graded_trace_zero wilson_trace_zero
+       heat_simultaneous weighted_factor_nonneg heat_column_bound minor_quotient_bound
+       base_vacuum heat_moment_error heat_vacuum_error heat_quotient rate_arithmetic
+       heat_rate error_times_power heat_uniform heat_joint_limit mass_spectrum_norm
+       mass_spectrum mass_norm_mono mass_re_mono mass_polynomial_spectrum mass_degree
+       mass_factor_eq mass_factor mass_polynomial mass_polynomial_regular mass_coeff_nonneg
+       mass_coeff_integrable massPoly_eval massPoly_nonneg massPoly_norm massCoeff_nonneg
+       massCoeff_integrable mass_partition_expansion mass_partition_zero massCoeff_sum
+       pfaffian_real_scale mass_additive_source mass_additive additive_mass
+       additive_mass_pos additive_mass_nonneg additive_mass_compare mass_coeff_of_sum
+       mass_sum_of_coeff mass_coeff_of_ratio mass_ratio_of_coeff inverse_power_mass
+       mass_growth_iff massVacuum_degree massVacuum_nonneg massVacuum_eval
+       massVacuum_integral mass_tail_bound mass_real_part_lower mass_real_part_pos
+       mass_zero_free_closed mass_zero_free mass_disk_norm mass_disk_abs mass_disk_bound
+       mass_ratio_of_disk mass_ratio_of_power_disk mass_disk_of_ratio mass_disk_iff
+       massPoly_eval_complex gluino_source_complex massVacuum_complex additive_vacuum
+       massVacuum_source massVacuum_disk_of_residual heat_limit_of_residual
+       boundary_gaussian top_on_wave oriented_boundary erasers_pair thermal_boundary
+       thermal_gaussian thermal_normalization thermal_scalar_square grow_cfc grow_thermal
+       thermal_det graded_trace_zero wilson_trace_zero mark_base_bound mark_heat_bound
+       mark_heat_quotient
        thermal_intertwining thermal_fock_data thermal_amplitude thermal_kernel
        thermal_reading_eq thermal_plane_restrict thermal_plane_compression
        thermal_plane_line thermal_plane_supported thermal_plane_square thermal_plane_root
@@ -179,6 +180,10 @@ AUDIT = {
        wordCoefficient_local_iff wordPair_splice thermal_word_pair_nonneg
        lowerBlock_identity upperBlock_identity physical_crossing physical_crossing_faced
        physical_thermal_nonneg physical_transfer_nonneg physical_heat_nonneg
+       reflectionSign_norm reflected_word_phase reflected_word_bound wordPair_bound
+       wordPair_tame wordPair_cost wordPair_rate stripCorrection_eq
+       centered_reflection_bound centered_reflection_uniform centered_amplitude_zero
+       stripCorrection_sub_const
        weightLaw_regular weightLaw_integral weightLaw_vacuum strip_weightLaw_vacuum
        weightLaw_lattice weightLaw_expectation thermal_integral transferMoment_vacuum
        transferMoment_quotient""",

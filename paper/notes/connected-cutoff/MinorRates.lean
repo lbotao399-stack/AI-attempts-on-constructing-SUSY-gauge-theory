@@ -7,7 +7,7 @@ open MeasureTheory ConnectedCutoff Filter
 open scoped Topology
 noncomputable section
 
-private theorem rate_arithmetic {N : ℕ+} {a d s : ℕ} {B M D K C : ℝ}
+theorem rate_arithmetic {N : ℕ+} {a d s : ℕ} {B M D K C : ℝ}
     (hM : 0 ≤ M) (hD : 0 < D) (hK : 0 ≤ K) (hC : 0 ≤ C)
     (hw : B ≤ K * (N.val:ℝ)^a) (hv : M / D ≤ C * (N.val:ℝ)^d)
     (hs : heatError N (a+d+d+s) * (2*C*(N.val:ℝ)^(a+d+d+s)) ≤ 1) :

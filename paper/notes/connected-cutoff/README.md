@@ -69,7 +69,10 @@ pair seed splits exactly in this same time reflection frame.
 [CrossPhysical.lean](CrossPhysical.lean) factors both crossings, including
 the cut signs, and proves nonnegativity of the full normalized **strip-tilted
 heat** form on [positive-time test words](WordPair.lean) of either fixed
-parity. The removal of this tilt from the normalized functional is open.
+parity. [The centered comparison](Reflection.md#quantitative-error-on-the-target-at-the-original-seam)
+isolates the exact boundary correction to the original expectation and
+bounds the remaining error under a zero-free disk on the tilted law.
+The removal of this tilt from the normalized functional is open.
 
 [Thermal.md](Thermal.md) identifies the complete finite-time transfer matrix
 element with the oriented heat Gaussian in Paper.Target, including the scalar

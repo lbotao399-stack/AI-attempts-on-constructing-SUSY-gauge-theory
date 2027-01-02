@@ -290,3 +290,49 @@ One must bound the change of the normalized marked observables on
 removing the strip and match the continuum tests, including the
 field renormalizations. The shrinking volume fraction of the strip
 leaves an extensive bound in the three tangential directions.
+
+## Quantitative error on the target at the original seam
+
+Write $\mu$ for the original Wilson measure, $R=e^S$ for the strip
+density, $M_O$ for the oriented massless amplitude with the paired
+insertion $O$, and $V=M_1$. At the target seam let $q$ be
+`Paper.expectation` of $O$. [StripCorrection](StripCorrection.lean)
+and [StripCenter](StripCenter.lean) give, for **every** complex number $z_0$,
+
+$$
+\Delta=\frac{\int (R-z_0)(M_O-qV)\,d\mu}{\int R V\,d\mu},
+\qquad
+q+\Delta=\frac{\int R M_O\,d\mu}{\int R V\,d\mu}.
+$$
+
+No inverse vacuum at a single configuration enters this formula.
+Constant parts of the strip density cancel exactly. Its fluctuations
+can still correlate with the marked insertion.
+
+For words of length at most $k$ and continuous positive-half
+coefficients satisfying $\sum_i |c_i(X)|\le A N^a$ uniformly, assume
+the integrated mass polynomial for **$R\mu$** has no zeros in
+$|z|<N^{-d}$. Choose any nonnegative integer $r$ and write
+
+$$
+p=2(a+(d+5)k)+r,\qquad
+\varepsilon_p=\exp(196686/N^{p+1})-1.
+$$
+
+For $N$ even, $N\ge6$, $\log N\ge p+d+14$ and
+$2eN^p\varepsilon_p\le 1$, there is a real $z\ge0$ with
+
+$$
+N^r |z-(q+\Delta)|\le
+2A^2 e(1+e) N^p\varepsilon_p .
+$$
+
+[WordMass](WordMass.lean) bounds the two coefficient sums on the two
+reflected arguments, preserving the unit norm of the spin and seam
+phase. [WordComparison](WordComparison.lean) estimates a general
+test with the Gaussian perturbation inserted. [WordRate](WordRate.lean)
+uses the disk to choose the comparison mass $N^{-(d+5)}$.
+[StripUniform](StripUniform.lean) proves the right side tends to zero
+uniformly for the stated class along any sequence of growing lattices.
+This leaves the disk estimate itself and control of the connected
+quantity $\Delta$ on the physical trajectory.

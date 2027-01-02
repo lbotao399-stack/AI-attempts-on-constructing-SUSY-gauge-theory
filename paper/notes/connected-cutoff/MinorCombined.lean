@@ -7,7 +7,7 @@ namespace Paper.Occupied
 open ConnectedCutoff Reflection
 noncomputable section
 
-private theorem simultaneous {a t d B V : ℝ} {u v : ℂ} (ha : |a| ≤ d)
+theorem heat_simultaneous {a t d B V : ℝ} {u v : ℂ} (ha : |a| ≤ d)
     (h : ‖u‖ ≤ B * V) (hg : ‖v-u‖ ≤ B * ((Real.exp t - 1) * V)) :
     ‖(Real.exp a : ℂ) * v - u‖ ≤ B * ((Real.exp (d+t) - 1) * V) := by
   have hp : Real.exp a ≤ Real.exp d := Real.exp_le_exp.mpr (le_trans (le_abs_self _) ha)
@@ -50,7 +50,7 @@ theorem heat_column_bound (cut : Lattice N) (U : GaugeField (N*2)) (h : Regular 
   have he : insertionCost (Real.sqrt m)⁻¹ E ≤ 72 / (N.val:ℝ)^(p+1) :=
     minor_schedule_bound cut U h p b hm hb hp
   have hc := weighted_factor_nonneg l Z m
-  refine (simultaneous hd (mass_column cut U h hm hm1 x l Z)
+  refine (heat_simultaneous hd (mass_column cut U h hm hm1 x l Z)
     (perturbed_column cut U h hm hm1 E x l Z)).trans ?_
   apply mul_le_mul_of_nonneg_left _ hc
   apply mul_le_mul_of_nonneg_right _ (norm_nonneg _)

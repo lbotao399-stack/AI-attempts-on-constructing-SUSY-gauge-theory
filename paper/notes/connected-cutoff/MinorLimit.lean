@@ -12,7 +12,7 @@ noncomputable section
 variable {k : ℕ} (n : ℕ → ℕ+) (hn : Tendsto (fun j => (n j).val) atTop atTop)
 
 include hn in
-private theorem error_times_power (p : ℕ) (K : ℝ) (hk : 0 ≤ K) :
+theorem error_times_power (p : ℕ) (K : ℝ) (hk : 0 ≤ K) :
     Tendsto (fun j => heatError (n j) p * (K * ((n j).val:ℝ)^p)) atTop (𝓝 0) := by
   refine squeeze_zero' ?_ ?_ (polynomial_tilt_limit n hn p K)
   · exact Eventually.of_forall fun j => mul_nonneg (sub_nonneg.mpr
