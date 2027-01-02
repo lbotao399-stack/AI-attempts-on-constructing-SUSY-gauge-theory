@@ -26,7 +26,14 @@ Here K_j is the literal actualStationaryBasedValue of its
 stored based curvature (root, forward route, positive loop,
 reverse route). The raw/short exponent definitions in
 B7ActualOldChronologicalOneUsedLoopC2432.lean use prefactor
-one, **not beta**. No new H or color averaging occurs.
+one, **not beta**. No new H or color averaging occurs. The original analytic
+C-source uses based k(U_p). The named native imported
+actualStationaryBasedValue definition is not present in
+the inspected main source; numerical identification of
+that fixed color read with the original physical curvature
+is retained as an explicit native-source prerequisite (see
+ACTUAL-C234-RAW-GOOD-HELD-PRICE). The value/product and
+path-read structure is pinned, not a new strict import.
 The actual C3/C4 records in ActualOrdinaryClassicalChildRecord432
 fix the rooted relative lifts and planes, original real invariant
 epsilon or one selected rank-four pair tensor, and their actual
@@ -223,6 +230,16 @@ C4       beta        -beta chiout P4                    p g²
                     -beta chiout R>=5                  p g³
 ```
 
+The displayed prices are relative to the actual coefficient
+norm. Original §7 fixed-plaquette path norm is C_J for C3/C4
+and Upsilon=g^(-o(1)) for C2, not automatically a polynomial.
+Thus after the actual summed C2 coefficient cap its two prices
+are Upsilon p g² and Upsilon p g³, respectively, while the
+physical-log degree remains exactly two and at least three.
+The nominal weak grade is still two/three, but the magnitude
+may be g^(2-o(1)) or g^(3-o(1)). A genuinely sharper actual
+running cap would be needed to replace Upsilon by a polynomial.
+
 The P's are homogeneous in the actual chart variables,
 not independently selected redefined records. In particular
 the exact C2 record's nonlinear remainder does **not**
@@ -279,8 +296,14 @@ jet/product and chain bound just proved therefore gives
 J_k(R_Mayer)<=p' g³ after the original fixed moment price for
 this one protected short factor,
 with the actual finite input path/cover polynomial and
-genuine admitted coefficient cap. For C2 and C4 E1=0.
-For C3 its grade-two Mayer term contains
+genuine admitted coefficient cap. For C2 with its actual Upsilon cap the direct remainder
+price is p Upsilon g³ + p Upsilon² g^4; the latter is
+bounded by p' Upsilon g³ at late scale since p Upsilon g
+tends to zero. The same estimate applies after summing
+the absolute coefficient squares at a root, by the original
+coefficient supremum times its original absolute sum. This
+retains Upsilon, not a new polynomial claim. For C2 and
+C4 E1=0. For C3 its grade-two Mayer term contains
 (1/2) beta² chiout² P3²; the **square of the actual full
 outer profile** remains. In particular replacing
 chiout² by chiout is false on a smooth transition,
