@@ -252,3 +252,35 @@ witness constructor. This is a direct source candidate for the
 finite fixed-stage population reverse direction; combined strict
 native replay, forward family-image uniqueness, potential all-Config
 local presence and actual numerical rooted all-depth bounds remain.
+
+## Realized canonical family, forward uniqueness, and raw selected API
+
+The genuine original branch has an exact canonical family image:
+each actual first component key appears once, with its full original
+signature and ordered complete local trace projection. Every physical
+key is in the member set of one such first anchor, and equality of
+two canonical family images therefore gives equality of every actual
+key trace. The original full dependent branch injectivity then
+recovers the same numbered basis/mark/region, matching and rare choice.
+The realized family image is finite and has an explicit equivalence
+to the actual admitted global branch roster, so its finite sum counts
+each global physical source once.
+
+The raw selected-family receiver constructs X from the exact selected
+witnesses, then the checked family rebind derives first marks from
+the actual witness. The remaining raw inputs are the real canonical
+member partition, complete physical support disjointness, actual
+component-class witness membership and original external mark
+packing. X/Y/Z/H/HC are all constructed. This proves the source-level
+reverse compiler for this genuine fixed-stage family input; the
+potential all-Config local roster must still be defined without a
+global-admission presence predicate, and its extension/restriction
+must reproduce the original actual physical source.
+
+The compact current R0 theorem is preserved for finite integrability.
+A separate source receiver actualExplicitMasterResolvedJointOutputMassSharpCurrentPriceJan02
+uses the SAME one-normalizer R0 proof with genuine actual per-ticket
+sharp current prices. It does not mistake compact large exponential
+bounds for weak graded/rooted smallness; the physical receipts for
+those sharper prices remain required. No original current factor
+or Gaussian is duplicated.

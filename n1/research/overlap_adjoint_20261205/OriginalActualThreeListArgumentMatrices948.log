@@ -1,0 +1,26 @@
+'OriginalActualThreeListArgumentMatrices948.fromCols_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualThreeListArgumentMatrices948.fromRows_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OriginalActualThreeListArgumentMatrices948.raw_centered_cross_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualThreeListArgumentMatrices948.raw_centered_contract_skew' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualThreeListArgumentMatrices948.actual_argument_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualThreeListArgumentMatrices948.inherited_creation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualThreeListArgumentMatrices948.inherited_removal_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualThreeListArgumentMatrices948.comparison_creation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualThreeListArgumentMatrices948.comparison_removal_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OriginalActualThreeListArgumentMatrices948.actual_full_three_list_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

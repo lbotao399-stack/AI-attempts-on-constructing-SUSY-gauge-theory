@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/target_many_fields_20261231/research/OriginalActualThreeListArgumentMatrices948.lean",
+  "tracked_source_git_blob": "bea7b8104edfca554ddd3551b614544a94445170",
+  "scope": "Exact tracked original three-list argument matrices and actual inherited/comparison creation/removal/complete physical path price. Sequential original native module replay, not full actual compiler.",
+  "source_sha256": "1135df83473ea8a81bd29de19f3c01d4e6bef201215a348ffbb3977433bee54c",
+  "log_sha256": "4ce13f38f5ee56cb7bccc960b93280533091f904925f556b66d86c2e91e378bb",
+  "axiom_reports": 10,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}

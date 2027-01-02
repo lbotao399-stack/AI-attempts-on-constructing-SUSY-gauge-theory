@@ -89,7 +89,9 @@ not copies of definitions or a replay of the direct candidate.
 
 | OriginalActualRectangularThreeListContraction948 | `3179676e7d00cf19a4e6b7ac5694b2cfaa56b34d` | 8 |
 
-Total: 11 modules, 77 standard axiom reports. Each has the exact source,
+| OriginalActualThreeListArgumentMatrices948 | `bea7b8104edfca554ddd3551b614544a94445170` | 10 |
+
+Total: 12 modules, 87 standard axiom reports. Each has the exact source,
 log and JSON receipt in this packet. Other copied finite
 Wick/ordinal/rare/read leaves have separate receipts and scope.
 No direct compiler native pass is implied.
