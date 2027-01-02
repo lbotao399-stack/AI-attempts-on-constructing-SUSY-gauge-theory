@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeBareFixedRadiusFieldJet432",
+  "sourceSHA256": "6c60edaf9db64d9f3a9e64ce7e7444dd539056171de98e6cd3d08fb19de6e04e",
+  "logSHA256": "c563e75378466d8ac2d6071f0875c84f3f32e5eaab1a85b39f739730b0903269",
+  "objectSHA256": "baeb8cbc68de7bc072798ff648494a2591e94a78bf190f33eb722066e5cab1b8",
+  "directImportObjects": {
+    "ActualOldNativeBareFixedRadiusBudget432": "eeef7e0e5be5ae5be09fe3f2298caeb978f6e498395db44e654412d76fc46550",
+    "ActualOldNativeDirectBareHTDSmooth432": "43f862968125f48a5798c4f1c7d3e1ed3ec8fdd486fd96878c7040a943cc77d1"
+  },
+  "exit": 0,
+  "wallSeconds": 6.3525772920002055
+}

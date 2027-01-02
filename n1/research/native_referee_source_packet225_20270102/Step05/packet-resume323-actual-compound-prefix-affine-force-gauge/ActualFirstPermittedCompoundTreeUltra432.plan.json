@@ -1,0 +1,27 @@
+{
+  "sourceOrder": [
+    {
+      "path": "step05-recovery-source/first-hard-native-thin/ActualPermittedCompoundTreePath432.lean",
+      "module": "ActualPermittedCompoundTreePath432",
+      "sourceSHA256": "b7fb1e252b0e8831ea6d365bacb88f7b361e5cf7b4136eb9838fc297568c45c2",
+      "originalImports": [
+        "import ActualPermittedHardAxisTree432",
+        "import ActualFirstNativeOddHardSiteTwice432",
+        "import ActualPermittedMIDAxisRoutePrefix432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-native-thin/ActualPermittedCompoundForestCore432.lean",
+      "module": "ActualPermittedCompoundForestCore432",
+      "sourceSHA256": "2b2c8ac73e98341a5d64742e144a58313592c42bf3d6157d51790ecbfa657fc5",
+      "originalImports": [
+        "import ActualPermittedCompoundTreePath432",
+        "import ActualFirstPaperRouteLiteralCore432"
+      ]
+    }
+  ],
+  "imports": [
+    "import ActualFirstPermittedHardTreeUltra432"
+  ],
+  "bundleSHA256": "c2144f8092a6d202f2869361090b4ecf17b59914e83453244b36d1ac7a81e529"
+}

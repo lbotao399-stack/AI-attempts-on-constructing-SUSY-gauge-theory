@@ -1,0 +1,14 @@
+{
+  "module": "ActualOldNativeBareHTDCommonPhysicalFields432",
+  "sourceSHA256": "bc0d6379c769cc1f20844cffdb39a4b3441fc2f77f3fc1581373adcbb572a137",
+  "logSHA256": "465a5b05963e7fe6cf5f19278d3db99888ea184f12f949e28775426e4daaf14c",
+  "objectSHA256": "85d34c751af7a76af01cbe762466ad45d3f6a177ce7c927c51776771281f8310",
+  "directImportObjects": {
+    "ActualOldNativeBareFixedRadiusFieldJet432": "baeb8cbc68de7bc072798ff648494a2591e94a78bf190f33eb722066e5cab1b8",
+    "ActualOldNativeBareHTLineFullJet432": "836536662cc3a023c2671f262aa44dbd18b2b4cc149626604f4d30634c4f1192",
+    "ActualOldNativeBareCappedFullLineJet432": "00b2079688a13f7885c9d9c55b1f853a780523d24a50486ef6481e663f33b8f6",
+    "ActualOldNativeDirectFrameJetCap432": "e33af275c8cca12b58b36039834ca8f3255530502fae8dec9219542072ff04e1"
+  },
+  "exit": 0,
+  "wallSeconds": 59.888836824000464
+}

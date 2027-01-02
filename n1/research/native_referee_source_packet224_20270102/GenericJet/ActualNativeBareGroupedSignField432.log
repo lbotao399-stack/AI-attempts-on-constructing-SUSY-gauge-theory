@@ -1,0 +1,44 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativeBareGroupedSignField432.lean:14:12: warning: Variable name `hp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativeBareGroupedSignField432.lean:15:13: warning: Variable name `hp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativeBareGroupedSignField432.lean:22:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.ActualNativeCommonFieldJetBound432.zero`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativeBareGroupedSignField432.lean:26:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.ActualNativeCommonFieldJetBound432.conditional`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativeBareGroupedSignField432.lean:36:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualNativePathFieldAtIf432`:
+  [DecidableEq I]
+  [NormedAddCommGroup X]
+  [NormedSpace ℝ X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [NormedAddCommGroup X] [NormedSpace ℝ X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativeBareGroupedSignField432.lean:42:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualNativePathFieldAtZero432`:
+  [DecidableEq I]
+  [NormedAddCommGroup X]
+  [NormedSpace ℝ X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [NormedAddCommGroup X] [NormedSpace ℝ X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualNativeBareGroupedSignFieldBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeBareGroupedSignFieldAt432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

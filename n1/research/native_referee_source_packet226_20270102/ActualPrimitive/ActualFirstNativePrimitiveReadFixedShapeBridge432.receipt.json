@@ -1,0 +1,17 @@
+{
+  "module": "ActualFirstNativePrimitiveReadFixedShapeBridge432",
+  "sourceSHA256": "92b7abdaedf63d409c25bc61a8ddf0767413c6148dba49c34ba9cb7107007b7e",
+  "logSHA256": "8a865921a187c24ab59c235b894656cab75aae846b0ea53f8fdc3e8f7d264521",
+  "objectSHA256": "86eec2fe8fa0c6ca0a305ef2e9f7c4970a21d256a451b8fd073f0ff511b0f521",
+  "directImportObjects": {
+    "ActualOldNativeFirstPathShapes432": "60462989621fdb1c432e019f79a6e241e7bcf11d655c15e4f4f685f89352fa05",
+    "ActualOldNativePhysicalWickTransportAgreement432": "bbea025fb0413a813a78ace34d8328e82fc0dfe2e57376d84d0e66390f869afe",
+    "ActualOldNativeBandProjectionRead432": "0b8738904f4839423c3f8009cd16d04b5338965b5d33ef8761627f44929fc3a6",
+    "ActualOldNativeBareInitialCutColorProjectionRead432": "5bed961fd5ba3b38685c57ab87aef316366b80f8ba24355ced0e98dddcbf9d75",
+    "ActualOldNativeCompressionGramCorrectorRead432": "4410d0ac8498fc01fb75f7a3928e644899c48c0fd3a5d8990ec536a15e64b697",
+    "ActualOldNativeCompressionGroupedResidualRead432": "d88ce811cfa8c1d1fa78482a248b4f45f0a4de7cb7394dbdbafd523f0ce8988b",
+    "ActualOldNativeFirstPhysicalSharpCoeffMeasurable432": "70993a35e058d05d89617623108cac601bc52ba431233291edbaa3ff23fb8199"
+  },
+  "exit": 0,
+  "wallSeconds": 6.925662509998801
+}

@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeBareFixedRadiusBudget432",
+  "sourceSHA256": "fadcd9eeed5a5f1d9278f24960de1c14d3c13ad3441277dcf2963b607d926b78",
+  "logSHA256": "258d955ed017b6cf03c316e2b2f98cacd81d853d4c29869d05bd3dd1b2d6bb3d",
+  "objectSHA256": "eeef7e0e5be5ae5be09fe3f2298caeb978f6e498395db44e654412d76fc46550",
+  "directImportObjects": {
+    "ActualNativeCommonFieldJetClosure432": null,
+    "ActualOldNativeBareCappedBlockQuarter432": null
+  },
+  "exit": 0,
+  "wallSeconds": 58.57335062600032
+}

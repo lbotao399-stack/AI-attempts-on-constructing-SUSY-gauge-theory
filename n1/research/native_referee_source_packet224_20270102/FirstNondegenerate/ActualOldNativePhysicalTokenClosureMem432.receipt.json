@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativePhysicalTokenClosureMem432",
+  "sourceSHA256": "71a928f64d7f25811632421b60d746b19822fbbaccc6b053905951712e5938dd",
+  "logSHA256": "83ba9a8995b904eea756ee0b56b8c2f15c02c663981ff7f2e7b30b0dd5dc39a4",
+  "objectSHA256": "78afe54eea4bf3b37acca6b774a13657e461491343cb46f94a414fb2d5534858",
+  "exit": 0,
+  "wallSeconds": 6.981571131000237,
+  "directImports": {
+    "ActualOldPhysicalReadClosureCore432": "6ecd4d1b596e45281e6fe0f5be0c7d8678b4a75a19c5280c3814cb98c258dd63"
+  }
+}

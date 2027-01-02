@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeTruncatedSeriesBudget432",
+  "sourceSHA256": "5d042776e083eec68403c92e1de08ad92d5e9f250e8643fb8e8fd13b7d1c341e",
+  "logSHA256": "ca48f7b9feda2c586602be54030efd5cd796020fe3bdf1330f72303f180cc9d1",
+  "objectSHA256": "92323a9d603276b81e202ef43f065c287d26533862d66d7cb9d10b23791d4605",
+  "exit": 0,
+  "wallSeconds": 7.197365159001492,
+  "directImports": {
+    "ActualNativePathCommonJetSeries432": "11d5de4ea9d29aa3b3967e815c11a22e7de6aa0488ddee71f6ac6524d4958967",
+    "ActualOldNativeBareSignGroupedSeriesRows432": "e94755478e0d869c6dc62e2f14fbc5421b0e21c815424d3d9858c712ae78e30e"
+  }
+}

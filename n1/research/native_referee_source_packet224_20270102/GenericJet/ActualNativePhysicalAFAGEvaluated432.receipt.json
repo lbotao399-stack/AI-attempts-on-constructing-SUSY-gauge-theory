@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativePhysicalAFAGEvaluated432",
+  "sourceSHA256": "3e1679f96b9212c3a7208642ce56a8f5dd82caecd1f8983e1267b0a741596753",
+  "logSHA256": "3810641fe49c17c2feb50b97d3fbe446c5d1617a5e9d2b170d0449fb14af6b64",
+  "objectSHA256": "fa06ab0dff971bf5996605d53810046c3616dff81467c5bc90a99dd92136a943",
+  "exit": 0,
+  "wallSeconds": 35.002318545997696,
+  "directImports": {
+    "ActualNativePhysicalAFAGBudget432": "bee2b299b8cb02076e47c459fc707e29cc517047e8333977eaf7a0f399d69798",
+    "ActualNativeCommonPathEvaluatedDerivativeBudget432": "7aeefba3bd8388399b5d7570c475e0d9be935ec21566c2294c37892fd03258fb"
+  }
+}

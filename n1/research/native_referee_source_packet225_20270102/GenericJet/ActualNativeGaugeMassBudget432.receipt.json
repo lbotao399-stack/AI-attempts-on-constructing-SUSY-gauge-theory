@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeGaugeMassBudget432",
+  "sourceSHA256": "4455629339ff4ed6ff9408e9d2c0305d2ce6ee995ace984a70b4b66d13d1002a",
+  "logSHA256": "a3c8049508fb030711ab2acf48717d1cdf8ef9221c2c457c074c60a7561ff9a7",
+  "objectSHA256": "5fd3f93a856471fd5883b11e472d94d08ca40814d54b79253aac755c4f7860eb",
+  "exit": 0,
+  "wallSeconds": 74.11324580299697,
+  "directImports": {
+    "ActualNativeCommonLabelDifferenceBudget432": "8fb8a45d1f810e08bbddf1efc042e387ffd584cd01559e3df37e310bd233654d",
+    "ActualNativeFlatScalarWordJetEnvelope432": "10d7d5532c51f28bee0bd013ca6991b1c92064ab4a3f06f94450e3bdcb03ebff"
+  }
+}

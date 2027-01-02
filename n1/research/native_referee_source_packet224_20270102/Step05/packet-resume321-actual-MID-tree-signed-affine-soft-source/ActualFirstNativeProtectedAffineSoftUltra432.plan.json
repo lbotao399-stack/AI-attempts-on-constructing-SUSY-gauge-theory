@@ -1,0 +1,109 @@
+{
+  "sourceOrder": [
+    {
+      "path": "step05-recovery-source/first-hard-native-ultra/ActualFirstNativeAffineDescriptorThin432.lean",
+      "module": "ActualFirstNativeAffineDescriptorThin432",
+      "sourceSHA256": "3785751cd64f2c0663448ccaf63a3b7302c9b123615de77509b7b8ddb80e4d94",
+      "originalImports": [
+        "import ActualFirstNativeHardQ1Ultra432",
+        "import Step05ActualNativeFirstLiftedAffineMean432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-low-actual-native/Step05ActualNativeAffineLiftedAxis432.lean",
+      "module": "Step05ActualNativeAffineLiftedAxis432",
+      "sourceSHA256": "8244ecc3994e83a141ab4f7aff9c46db2993dd94e9132cccc2ecacc5eb42c8bc",
+      "originalImports": [
+        "import Step05ActualNativeLiftedDescriptorPeriodization432",
+        "import Step05ActualNativeFirstLiftedAffineMean432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-low-actual-native/Step05ActualNativeAffineLiftedAppend432.lean",
+      "module": "Step05ActualNativeAffineLiftedAppend432",
+      "sourceSHA256": "cdaf16068cef21a4278027ffa26e8184ee33cbb5d96be76fcd3f63b1374d0a5c",
+      "originalImports": [
+        "import Step05ActualNativeAffineLiftedAxis432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-low-actual-native/Step05ActualNativeAffineWordPhysical432.lean",
+      "module": "Step05ActualNativeAffineWordPhysical432",
+      "sourceSHA256": "dd892524c6baf4a38d5583141d4f05b52f0e112bc4849cec9cefdd2c4f002651",
+      "originalImports": [
+        "import Step05ActualNativeAffineLiftedAxis432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-low-actual-native/Step05ActualNativeAffinePeriodizedPathEnd432.lean",
+      "module": "Step05ActualNativeAffinePeriodizedPathEnd432",
+      "sourceSHA256": "4085d0c2dd1f41398176b2c98b53da4a59877e96404f047721f47a452f0c0030",
+      "originalImports": [
+        "import Step05ActualNativeLiftedDescriptorPeriodization432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-low-actual-native/Step05ActualNativeAffineOrderedFrame432.lean",
+      "module": "Step05ActualNativeAffineOrderedFrame432",
+      "sourceSHA256": "de67c7b583352a297768f53e51b18adf7fdf7925d772bd02cc1ab2cc7f10e984",
+      "originalImports": [
+        "import Step05ActualNativeAffineLiftedAppend432",
+        "import ActualOldOrderedFrameRouteCertificate432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-low-actual-native/Step05ActualNativeAffinePhysicalFrameZero432.lean",
+      "module": "Step05ActualNativeAffinePhysicalFrameZero432",
+      "sourceSHA256": "47d9a183f1865e36bd89a59ce9e4e00898ed313427df349deeaf06dd5afd910e",
+      "originalImports": [
+        "import Step05ActualNativeAffineOrderedFrame432",
+        "import Step05ActualNativeAffineWordPhysical432",
+        "import ActualFrameOrderedPairMixedIncidence432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-low-actual-native/Step05ActualNativeAffineProtectedRecord432.lean",
+      "module": "Step05ActualNativeAffineProtectedRecord432",
+      "sourceSHA256": "2826ad310af0286afebf1d2b9adefca63a1d63b404c031980d3af53a0444b24f",
+      "originalImports": [
+        "import Step05ActualNativeAffinePhysicalFrameZero432",
+        "import Step05ActualNativeAffinePeriodizedPathEnd432",
+        "import ActualProtectedRecordRootedLinearCore432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-low-actual-native/Step05ActualNativeAffineRectMean432.lean",
+      "module": "Step05ActualNativeAffineRectMean432",
+      "sourceSHA256": "0190b29b9747099e0b4d49b08ecb689f74dbbcd1042b18aa4a8525a29f11914c",
+      "originalImports": [
+        "import Mathlib.Data.Fin.Rev",
+        "import Mathlib.Data.Fintype.Pi",
+        "import Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+        "import Lean.Elab.Tactic.Omega"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-low-actual-native/Step05ActualNativeAffineRecordRectMean432.lean",
+      "module": "Step05ActualNativeAffineRecordRectMean432",
+      "sourceSHA256": "d15c744d62926c7eb51d7b15981f3336ed36ed77fce658a7fe90f8471788b904",
+      "originalImports": [
+        "import Step05ActualNativeAffineRectMean432",
+        "import ActualProtectedRecordRootedLinearCore432"
+      ]
+    }
+  ],
+  "imports": [
+    "import ActualFirstNativeHardQ1Ultra432",
+    "import Step05ActualNativeFirstLiftedAffineMean432",
+    "import ActualFirstNativeLocalAffineCoverUltra432",
+    "import Mathlib.Data.Fin.Rev",
+    "import Mathlib.Data.Fintype.Pi",
+    "import Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+  ],
+  "literalDescriptorSplit": {
+    "step05-recovery-source/physical-curvature-rebuild/Step05ActualNativePhysicalDescriptorCore432.lean": "6e213cedc226652dd6a3bd7658d11240b8f15406e8ae754abc3fe9b2b7f7873a",
+    "step05-recovery-source/physical-curvature-rebuild/Step05ActualNativeLiftedDescriptorPeriodization432.lean": "6b911b91a6b84e712fbf628e754e22c985fbe2db005ad25e230387c1f734c16c"
+  },
+  "scope": "exact previous strict p306/p307 affine physical proof bodies, narrow import rebind only; no duplicate original coordinates",
+  "bundleSHA256": "1ca55131bdc5084af3f2540782980955453efac3e2caa385f7a3ef533e00a54f"
+}

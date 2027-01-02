@@ -1,0 +1,11 @@
+{
+  "module": "Step05ActualOriginalPeriodicCellComplexBinding432",
+  "sourceSHA256": "da695355ce3142944adfd3811a40cc18692ba1f376508a9caef1139ab1f4b98f",
+  "logSHA256": "5c64f5f826ffd16779b10e5df9332a66b02d5a50239282806050e2b92ef0ded2",
+  "objectSHA256": "456dfd1b8f5d8d5062178926804b5fba80c5488f008b52a943e6366d22f6e4df",
+  "exit": 0,
+  "wallSeconds": 18.145204485997965,
+  "directImports": {
+    "ActualOldPhysicalReadClosureCore432": "6ecd4d1b596e45281e6fe0f5be0c7d8678b4a75a19c5280c3814cb98c258dd63"
+  }
+}

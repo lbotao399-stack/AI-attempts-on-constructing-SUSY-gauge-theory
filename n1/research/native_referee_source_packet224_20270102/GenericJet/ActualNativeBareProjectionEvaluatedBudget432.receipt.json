@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativeBareProjectionEvaluatedBudget432",
+  "sourceSHA256": "f76aca94d674309eee9b52dfe5cc559aee5a3595ab80579668369800b028d49e",
+  "logSHA256": "4164f46793219f117ef322ede11e88226e644ec92c332c57f4edcf0dd5510619",
+  "objectSHA256": "77dbd86c7f7ff17c73fb88a63902d172338160ab746a20cdbead90e610fb5aca",
+  "exit": 0,
+  "wallSeconds": 22.026120728001843,
+  "directImports": {
+    "ActualNativeBareProjectionFieldBudget432": "8b4c9b31cda070be4f0154b5fd4fd16e4ccc868cd8918a083b437e66be2ffda2"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativeCommonFieldPullback432",
+  "sourceSHA256": "8a198d29f20a92dff0cea4bcfd1a567eb68d3df2f632e25e8f7bf687993e3cf2",
+  "logSHA256": "9f94bfa8f0efc34c4856b97dba1e99f0223bb32c7aeb24bc059a1073659c13d2",
+  "objectSHA256": "33519cc4661bef370f62e4dcc323060e1554706104d5c7a309d763d638a86a8b",
+  "exit": 0,
+  "wallSeconds": 100.36775466700055,
+  "directImports": {
+    "ActualNativeCommonLabelDifferenceBudget432": "8fb8a45d1f810e08bbddf1efc042e387ffd584cd01559e3df37e310bd233654d"
+  }
+}

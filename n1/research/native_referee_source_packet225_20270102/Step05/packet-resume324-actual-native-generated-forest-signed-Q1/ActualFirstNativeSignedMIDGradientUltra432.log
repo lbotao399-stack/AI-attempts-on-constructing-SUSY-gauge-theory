@@ -1,0 +1,49 @@
+ActualFirstNativeSignedMIDGradientUltra432.lean:34:15: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  simp only [h̵e̵,̵Bool.false_eq_true, ̲if_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeSignedMIDGradientUltra432.lean:46:15: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  simp only [h̵e̵,̵if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeSignedMIDGradientUltra432.lean:51:52: warning: This simp argument is unused:
+  z
+
+Hint: Omit it from the simp argument list.
+  simp [actualFirstAffineSignedLift432,z̵,̵ ̲actualFirstAffineSign432, ̲he,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲firstLiftedAxis432]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeSignedMIDGradientUltra432.lean:53:43: warning: This simp argument is unused:
+  z
+
+Hint: Omit it from the simp argument list.
+  simp [actualFirstAffineSignedLift432,z̵,̵ ̲firstLiftedAxis432, ̲Pi.single_eq_of_ne h̵j̵,̵h̲j̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Pi.single_eq_of_ne hj']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeSignedMIDGradientUltra432.lean:38:104: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualFirstNativeSignedMIDGradientUltra432.lean:63:27: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  simp [h̵e̵,̵advance_retreat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeSignedMIDGradientUltra432.lean:63:51: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualFirstNativeSignedMIDGradientUltra432.lean:63:51: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualFirstNativeSignedGradient432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

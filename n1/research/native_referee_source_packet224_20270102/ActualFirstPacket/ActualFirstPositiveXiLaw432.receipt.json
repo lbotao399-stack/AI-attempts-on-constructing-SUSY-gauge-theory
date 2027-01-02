@@ -1,0 +1,9 @@
+{
+  "module": "ActualFirstPositiveXiLaw432",
+  "sourceSHA256": "1523d91db0a926d11dd212b287383ec138eeba95dc103cdef31ff069bf39f57d",
+  "logSHA256": "6290e47bc38684a46a0891aeec8da9e735db4e38a2953209f2e3406b18c4462d",
+  "objectSHA256": "b18e730e73d38ac62a5d0c3f712975b51f6f8b0bdc6265ed7f753f3ea5bed73e",
+  "exit": 0,
+  "wallSeconds": 6.978941966001003,
+  "directImports": {}
+}

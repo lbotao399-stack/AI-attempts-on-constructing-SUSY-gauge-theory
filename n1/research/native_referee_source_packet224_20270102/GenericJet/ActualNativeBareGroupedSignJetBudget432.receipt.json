@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativeBareGroupedSignJetBudget432",
+  "sourceSHA256": "208fcd9dc023b8b5f016053bb0d53d51b10b811dc7fcb3e77c0198a0787f8df6",
+  "logSHA256": "3d777c1e9e0b0acd9e79b33532c40624347e9f64ec7f3cc9fd343ecc52a149a0",
+  "objectSHA256": "0d805db11549c6f7c24be1aa3edcefa2e3c2929a4fc05f176bcf0b294cfd61b1",
+  "exit": 0,
+  "wallSeconds": 43.46677095600171,
+  "directImports": {
+    "ActualNativeTruncatedSeriesBudget432": "92323a9d603276b81e202ef43f065c287d26533862d66d7cb9d10b23791d4605"
+  }
+}

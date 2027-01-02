@@ -1,0 +1,47 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualFirstNativePrimitiveReadFixedShapeBridge432.lean:79:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualFirstFromReadAF432`:
+  [NeZero n]
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualFirstNativePrimitiveReadFixedShapeBridge432.lean:85:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualFirstFromReadAG432`:
+  [NeZero n]
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualFirstNativePrimitiveReadFixedShapeBridge432.lean:92:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualFirstNativeSmoothReadFixedShape432`:
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualFirstNativePrimitiveReadFixedShapeBridge432.lean:108:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualFirstNativeCorrectorReadFixedShape432`:
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualFirstNativePrimitiveReadFixedShapeBridge432.lean:124:59: warning: This simp argument is unused:
+  actualFirstFromReadPow432
+
+Hint: Omit it from the simp argument list.
+  simp only [̵i̵d̵_̵e̵q̵,̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵F̵r̵o̵m̵R̵e̵a̵d̵S̵c̵a̵l̵e̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵F̵r̵o̵m̵R̵e̵a̵d̵A̵d̵d̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵F̵r̵o̵m̵R̵e̵a̵d̵R̵e̵f̵l̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵F̵r̵o̵m̵R̵e̵a̵d̵M̵u̵l̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵F̵r̵o̵m̵R̵e̵a̵d̵S̵e̵r̵i̵e̵s̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵F̵r̵o̵m̵R̵e̵a̵d̵P̵o̵w̵4̵3̵2̵]̵[̲i̲d̲_̲e̲q̲,̲ ̲a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲F̲r̲o̲m̲R̲e̲a̲d̲S̲c̲a̲l̲e̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲F̲r̲o̲m̲R̲e̲a̲d̲A̲d̲d̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲F̲r̲o̲m̲R̲e̲a̲d̲R̲e̲f̲l̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲F̲r̲o̲m̲R̲e̲a̲d̲M̲u̲l̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲F̲r̲o̲m̲R̲e̲a̲d̲S̲e̲r̲i̲e̲s̲4̲3̲2̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualFirstNativeSmoothReadFixedShape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstNativeBandReadFixedShape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstNativeCorrectorReadFixedShape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstNativeBareProjectionReadFixedShape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

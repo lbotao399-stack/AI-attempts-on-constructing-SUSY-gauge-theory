@@ -1,0 +1,6 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativeGaugeMassBudget432.lean:63:25: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativeGaugeMassBudget432.lean:69:25: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+'Step17Source.Occupied.Marked.actualNativeGaugeMassBudget432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeEndpointGaugeMassEntry432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

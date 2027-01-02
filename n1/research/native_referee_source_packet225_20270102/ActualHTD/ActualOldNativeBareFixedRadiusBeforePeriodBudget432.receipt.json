@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeBareFixedRadiusBeforePeriodBudget432",
+  "sourceSHA256": "243c4f5b7a7d94bb95c1b976a08fac0ff42ef5a0dca17f3eecfd1386fb8db30e",
+  "logSHA256": "8576cc7b351569a9b618699edf3b7a5f002c365e73f8824411ead52e85790792",
+  "objectSHA256": "af415a888ed712f72834f68a7f4980791ac18087c9a79b15130d662d00cdceae",
+  "directImportObjects": {
+    "ActualOldNativeBareCommonCappedQuarter432": "149e1b0c790428ac56cc387dec65831e18b121bb9b4e412590341d8e67808eb5"
+  },
+  "exit": 0,
+  "wallSeconds": 92.02357005500016
+}

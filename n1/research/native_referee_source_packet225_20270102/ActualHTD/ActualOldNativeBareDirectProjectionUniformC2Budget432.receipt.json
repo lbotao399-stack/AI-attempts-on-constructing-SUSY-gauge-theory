@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeBareDirectProjectionUniformC2Budget432",
+  "sourceSHA256": "918c9a716dba88bf2d45f57046642215429307ba67d1545c86b85dc224ea8523",
+  "logSHA256": "994dc16e0c829015df4fd779e432ed2bb92379267a299d5bac5b26af138e4a71",
+  "objectSHA256": "3b8d380e2c900b3a326f63fff1cc3fb44344874a2abd93f6de8fe358269c0a00",
+  "directImportObjects": {
+    "ActualOldNativeBareDirectHTDUniform432": "33d7210577ab20b17026733e934bab812ca35cf6913af7d9b28cd144dbf2e987",
+    "ActualNativeBareProjectionEvaluatedBudget432": "77dbd86c7f7ff17c73fb88a63902d172338160ab746a20cdbead90e610fb5aca"
+  },
+  "exit": 0,
+  "wallSeconds": 96.82155981100004
+}

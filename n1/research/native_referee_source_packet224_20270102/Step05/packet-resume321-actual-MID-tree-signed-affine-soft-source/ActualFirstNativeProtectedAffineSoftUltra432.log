@@ -1,0 +1,92 @@
+'Step17Source.Occupied.Marked.rawTopNativePeriodizedStepEnd432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativePeriodizedPathDescriptors432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ActualFirstNativeProtectedAffineSoftUltra432.lean:115:68: warning: This simp argument is unused:
+  List.count_cons
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵L̵i̵f̵t̵e̵d̵S̵t̵e̵p̵E̵n̵d̵4̵3̵2̵,̵s̵i̵g̵n̵e̵d̵N̵e̵t̵,̵L̵i̵s̵t̵.̵c̵o̵u̵n̵t̵_̵c̵o̵n̵s̵,̵b̵e̵q̵_̵i̵f̵f̵_̵e̵q̵,̵h̵]̵[̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲L̲i̲f̲t̲e̲d̲S̲t̲e̲p̲E̲n̲d̲4̲3̲2̲,̲ ̲s̲i̲g̲n̲e̲d̲N̲e̲t̲,̲ ̲b̲e̲q̲_̲i̲f̲f̲_̲e̲q̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeProtectedAffineSoftUltra432.lean:115:84: warning: This simp argument is unused:
+  beq_iff_eq
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵L̵i̵f̵t̵e̵d̵S̵t̵e̵p̵E̵n̵d̵4̵3̵2̵,̵s̵i̵g̵n̵e̵d̵N̵e̵t̵,̵L̵i̵s̵t̵.̵c̵o̵u̵n̵t̵_̵c̵o̵n̵s̵,̵b̵e̵q̵_̵i̵f̵f̵_̵e̵q̵,̵h̵]̵[̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲L̲i̲f̲t̲e̲d̲S̲t̲e̲p̲E̲n̲d̲4̲3̲2̲,̲ ̲s̲i̲g̲n̲e̲d̲N̲e̲t̲,̲ ̲L̲i̲s̲t̲.̲c̲o̲u̲n̲t̲_̲c̲o̲n̲s̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeProtectedAffineSoftUltra432.lean:118:68: warning: This simp argument is unused:
+  List.count_cons
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵L̵i̵f̵t̵e̵d̵S̵t̵e̵p̵E̵n̵d̵4̵3̵2̵,̵s̵i̵g̵n̵e̵d̵N̵e̵t̵,̵L̵i̵s̵t̵.̵c̵o̵u̵n̵t̵_̵c̵o̵n̵s̵,̵b̵e̵q̵_̵i̵f̵f̵_̵e̵q̵,̵h̵]̵[̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲L̲i̲f̲t̲e̲d̲S̲t̲e̲p̲E̲n̲d̲4̲3̲2̲,̲ ̲s̲i̲g̲n̲e̲d̲N̲e̲t̲,̲ ̲b̲e̲q̲_̲i̲f̲f̲_̲e̲q̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeProtectedAffineSoftUltra432.lean:118:84: warning: This simp argument is unused:
+  beq_iff_eq
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵a̵w̵T̵o̵p̵N̵a̵t̵i̵v̵e̵L̵i̵f̵t̵e̵d̵S̵t̵e̵p̵E̵n̵d̵4̵3̵2̵,̵s̵i̵g̵n̵e̵d̵N̵e̵t̵,̵L̵i̵s̵t̵.̵c̵o̵u̵n̵t̵_̵c̵o̵n̵s̵,̵b̵e̵q̵_̵i̵f̵f̵_̵e̵q̵,̵h̵]̵[̲r̲a̲w̲T̲o̲p̲N̲a̲t̲i̲v̲e̲L̲i̲f̲t̲e̲d̲S̲t̲e̲p̲E̲n̲d̲4̲3̲2̲,̲ ̲s̲i̲g̲n̲e̲d̲N̲e̲t̲,̲ ̲L̲i̲s̲t̲.̲c̲o̲u̲n̲t̲_̲c̲o̲n̲s̲,̲ ̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstNativeProtectedAffineSoftUltra432.lean:138:6: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualFirstNativeProtectedAffineSoftUltra432.lean:141:6: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.Marked.actualLiftedAffineAxisRoute432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualLiftedAffineWordAppend432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualLiftedAffineShift432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualLiftedAffinePhysicalWord432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualAffinePeriodizedCanonicalEnd432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOrderedFrameAffineMean432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ActualFirstNativeProtectedAffineSoftUltra432.lean:401:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualAffineCenteredPairMeanZero432`:
+  [Nonempty I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualFirstNativeProtectedAffineSoftUltra432.lean:499:22: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualFirstNativeProtectedAffineSoftUltra432.lean:499:22: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualAffinePhysicalTranslatedFrameResponse432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualAffinePhysicalFrameResponseZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ActualFirstNativeProtectedAffineSoftUltra432.lean:521:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualAffineProtectedRecordLinear432`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualAffineProtectedRecordLinear432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualAffinePatchOffsetMean432' depends on axioms: [propext, Classical.choice, Quot.sound]
+ActualFirstNativeProtectedAffineSoftUltra432.lean:648:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualAffineProtectedRectMean432`:
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualAffineProtectedRectMean432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
