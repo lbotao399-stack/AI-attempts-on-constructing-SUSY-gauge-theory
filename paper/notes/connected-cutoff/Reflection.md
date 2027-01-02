@@ -166,10 +166,10 @@ No condition on the values at excluded links is required.
 
 ## Physical identifications still needed
 
-Derive the mixed channels and endcaps of the paired evolution with the
-physical spin frame, seam and ordered gluino insertions. For
-$\mu=W_\beta dU$ the half factors can enter the corresponding two
-endcaps. The [vacuum estimate](MassBounds.md) must hold for the
+[The single Fock matrix element](Thermal.md) and its physical vacuum
+are fixed. Derive the mixed channels and the two half-space operators of
+this same element with the physical spin frame, seam and ordered gluino
+insertions. The [vacuum estimate](MassBounds.md) must hold for the
 specific common law $e^S W_\beta dU$. The physical law uses
 $W_\beta dU$. A further estimate of the effect of the strip on
 normalized marked observables is essential. Its shrinking fraction

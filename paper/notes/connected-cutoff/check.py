@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -75,7 +75,16 @@ AUDIT = {
        mass_zero_free mass_disk_norm mass_disk_abs mass_disk_bound mass_ratio_of_disk
        mass_ratio_of_power_disk mass_disk_of_ratio mass_disk_iff massPoly_eval_complex
        gluino_source_complex massVacuum_complex additive_vacuum massVacuum_source
-       massVacuum_disk_of_residual heat_limit_of_residual""",
+       massVacuum_disk_of_residual heat_limit_of_residual boundary_gaussian top_on_wave
+       oriented_boundary erasers_pair thermal_boundary thermal_gaussian
+       thermal_normalization thermal_scalar_square grow_cfc grow_thermal thermal_det
+       wilson_trace_zero
+       thermal_intertwining thermal_fock_data thermal_amplitude thermal_kernel
+       thermal_reading_eq thermal_plane_restrict thermal_plane_compression
+       thermal_plane_line thermal_plane_supported thermal_plane_square thermal_plane_root
+       thermal_plane_norm thermal_plane_nonneg thermal_plane_pos physicalQ_diagonal
+       physicalJ_commutes thermal_seat thermal_vacuum_pos heatReading_vacuum_pos
+       heatMoment_vacuum_pos""",
     "Paper.ConnectedCutoff": """remove_one telescope bound retuned finite vacuum_ne
        collar_closed collar_nhds restrict_weight restrict_mark compare plateau_exists
        no_flat_positive hard_finite compare_retuned column_tame compare_words
@@ -143,7 +152,10 @@ AUDIT = {
        planeWeight_nonneg sideWeight_nonneg planeWeight_splice sideWeight_splice
        wilsonWeight_splice halfWeight_splice reflectedWeight_splice
        reflectedWeight_continuous pairedReading_scale reflected_integrable
-       reflected_positive""",
+       reflected_positive
+       weightLaw_regular weightLaw_integral weightLaw_vacuum strip_weightLaw_vacuum
+       weightLaw_lattice weightLaw_expectation thermal_integral transferMoment_vacuum
+       transferMoment_quotient""",
     "Paper.OrderedCumulants": """norm_sign connected_eq expand expansion_bound tendsto_iff
        scalar_sum retained_limit all_moments subword_univ subword_expand subword_bound
        lattice_expand lattice_expansion_bound lattice_limit""",

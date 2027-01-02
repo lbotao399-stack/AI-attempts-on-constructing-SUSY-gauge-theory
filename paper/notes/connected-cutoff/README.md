@@ -62,7 +62,13 @@ pointwise scalar and plaquette retuning alone.
 [Reflection.md](Reflection.md) proves the mixed generator positivity theorem
 with two exact exponential layers, a whole intervening insertion, and integration
 over half configurations. It also isolates the boundary strip in the local
-trace comparison and lists the remaining physical identifications.
+trace comparison and proves the exact Wilson disintegration on the doubled links.
+
+[Thermal.md](Thermal.md) identifies the complete finite-time transfer matrix
+element with the oriented heat Gaussian in Paper.Target, including the scalar
+and the actual positive vacuum. The normalized transfer integral equals the
+heat ratio under the strip-tilted Wilson measure. The proof allows massless
+zero modes and arbitrary ordered insertions.
 
 ## Gauge action and comparison on ordered words
 
