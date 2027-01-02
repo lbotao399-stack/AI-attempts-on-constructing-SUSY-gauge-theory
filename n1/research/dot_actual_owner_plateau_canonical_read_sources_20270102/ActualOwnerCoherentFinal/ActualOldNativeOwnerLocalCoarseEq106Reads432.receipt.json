@@ -1,0 +1,16 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAllChannelHeldEnergyBank432": "7bbed1f4a09af3670e0a1fea348b65b9b367af08b18a713c731e81ab34ed9e37",
+    "ActualOldNativeH200NearSeedInnerWide432": "17a8673040b4987c41063f00c9357099162074e6b47ec278e6ee2aba016d83ad",
+    "ActualOldNativeOrderedPlaquetteChord432": "e53f36c8dba594082c26c569a00866cee22644f41b236dde295171150f10e585",
+    "ActualOldNativeOutputBadClearance432": "c4755ae273d47d3f29fae5543e51faed8da0f49f343e3f8ae1faf31b2ddca9e8",
+    "ActualOldNativeSignedOwnerAnchorIncidence432": "6adeaeae36ed5c15412e075c4120e0bd1116a59e9dd1b4db0788020583bb7c13"
+  },
+  "exit": 0,
+  "logSHA256": "d550f320183ead5e8a77ba81164b51b3e788f382c5b70f838fc39a3a325a4f57",
+  "module": "ActualOldNativeOwnerLocalCoarseEq106Reads432",
+  "objectSHA256": "65a3acdb23acbb11c5d7ead3402531d8fcfe9a5a9564d6f1abd676f57c17e0e9",
+  "sourceSHA256": "e0663f845c50ae05419618edc8ad7333412566d5db0b6887aeeadbcf4263ee07",
+  "wallSeconds": 11.657603470986942
+}

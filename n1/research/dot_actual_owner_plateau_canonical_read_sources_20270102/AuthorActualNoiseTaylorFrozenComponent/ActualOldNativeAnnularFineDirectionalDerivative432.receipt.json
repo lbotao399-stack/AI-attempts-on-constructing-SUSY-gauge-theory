@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeCurvatureJetTwoStageReentry432": "1eadd2d3b2822967dacdeac68f6a32cc7ee56d0d435a5764c40346c8c09dd449",
+    "Step05ActualNativeTwoStageGermSlices432": "4fd57c7528ba7d5abd38a9b80b88ab5a66acd28efbd75fa7b3b31fcf36c53685"
+  },
+  "exit": 0,
+  "logSHA256": "db40b9e23caed94f5fc53fd6ccf97f7ad56bc70f203b01dea4e461bfa8752b3e",
+  "module": "ActualOldNativeAnnularFineDirectionalDerivative432",
+  "objectSHA256": "3f05c5068afa7b2eb9a2e937a151124174bbaf02f73ce8d568df8ae8d38c6569",
+  "sourceSHA256": "4ef7897120503cf6aa784c303c71f1641406d5c7c59f0d1696ecce10851e5448",
+  "wallSeconds": 10.693651091991342
+}

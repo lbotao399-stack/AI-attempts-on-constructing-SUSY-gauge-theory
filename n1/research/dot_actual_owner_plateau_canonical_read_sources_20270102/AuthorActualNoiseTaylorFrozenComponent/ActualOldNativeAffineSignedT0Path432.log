@@ -1,0 +1,29 @@
+ActualOldNativeAffineSignedT0Path432.lean:87:65: warning: This simp argument is unused:
+  not_lt.mpr hp.le
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵x̵i̵s̵R̵o̵u̵t̵e̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵A̵f̵f̵i̵n̵e̵S̵i̵g̵n̵e̵d̵S̵t̵e̵p̵4̵3̵2̵,̵h̵s̵,̵h̵n̵,̵n̵o̵t̵_̵l̵t̵.̵m̵p̵r̵ ̵h̵p̵.̵l̵e̵,̵I̵n̵t̵.̵n̵a̵t̵A̵b̵s̵_̵n̵e̵g̵]̵[̲a̲x̲i̲s̲R̲o̲u̲t̲e̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲A̲f̲f̲i̲n̲e̲S̲i̲g̲n̲e̲d̲S̲t̲e̲p̲4̲3̲2̲,̲ ̲h̲s̲,̲ ̲h̲n̲,̲ ̲I̲n̲t̲.̲n̲a̲t̲A̲b̲s̲_̲n̲e̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeAffineSignedT0Path432.lean:89:65: warning: This simp argument is unused:
+  show -z < 0 by omega
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵x̵i̵s̵R̵o̵u̵t̵e̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵A̵f̵f̵i̵n̵e̵S̵i̵g̵n̵e̵d̵S̵t̵e̵p̵4̵3̵2̵,̵h̵s̵,̵h̵n̵,̵s̵h̵o̵w̵ ̵-̵z̵<̵0̵ ̵b̵y̵ ̵o̵m̵e̵g̵a̵,̵I̵n̵t̵.̵n̵a̵t̵A̵b̵s̵_̵n̵e̵g̵]̵[̲a̲x̲i̲s̲R̲o̲u̲t̲e̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲A̲f̲f̲i̲n̲e̲S̲i̲g̲n̲e̲d̲S̲t̲e̲p̲4̲3̲2̲,̲ ̲h̲s̲,̲ ̲h̲n̲,̲ ̲I̲n̲t̲.̲n̲a̲t̲A̲b̲s̲_̲n̲e̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldNativeAffineSignedT0Path432.lean:87:98: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualOldNativeAffineSignedT0Path432.lean:89:100: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldNativeAffineSignedEndPath432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAffineSignedTransportPath432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeAffineSignedOrderedRoute432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

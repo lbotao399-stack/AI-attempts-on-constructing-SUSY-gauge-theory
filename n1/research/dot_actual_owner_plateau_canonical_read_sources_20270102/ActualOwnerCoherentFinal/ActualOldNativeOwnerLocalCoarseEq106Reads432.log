@@ -1,0 +1,21 @@
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-eq106-coarse-reads/ActualOldNativeOwnerLocalCoarseEq106Reads432.lean:80:55: warning: This simp argument is unused:
+  Finset.min'_pair
+
+Hint: Omit it from the simp argument list.
+  simp [̵o̵r̵d̵e̵r̵e̵d̵F̵a̵c̵e̵A̵x̵i̵s̵,̵a̵c̵t̵u̵a̵l̵O̵w̵n̵e̵r̵C̵o̵a̵r̵s̵e̵N̵e̵a̵r̵P̵a̵i̵r̵4̵3̵2̵,̵F̵i̵n̵s̵e̵t̵.̵m̵i̵n̵'̵_̵p̵a̵i̵r̵,̵m̵i̵n̵_̵e̵q̵_̵l̵e̵f̵t̵[̲o̲r̲d̲e̲r̲e̲d̲F̲a̲c̲e̲A̲x̲i̲s̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲w̲n̲e̲r̲C̲o̲a̲r̲s̲e̲N̲e̲a̲r̲P̲a̲i̲r̲4̲3̲2̲,̲ ̲m̲i̲n̲_̲e̲q̲_̲l̲e̲f̲t̲ hij.le]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/root-seed-owner-eq106-coarse-reads/ActualOldNativeOwnerLocalCoarseEq106Reads432.lean:82:55: warning: This simp argument is unused:
+  Finset.max'_pair
+
+Hint: Omit it from the simp argument list.
+  simp [̵o̵r̵d̵e̵r̵e̵d̵F̵a̵c̵e̵A̵x̵i̵s̵,̵a̵c̵t̵u̵a̵l̵O̵w̵n̵e̵r̵C̵o̵a̵r̵s̵e̵N̵e̵a̵r̵P̵a̵i̵r̵4̵3̵2̵,̵F̵i̵n̵s̵e̵t̵.̵m̵a̵x̵'̵_̵p̵a̵i̵r̵,̵m̵a̵x̵_̵e̵q̵_̵r̵i̵g̵h̵t̵ ̵h̵i̵j̵.̵l̵e̵,̵s̵h̵o̵w̵ ̵(̵1̵:̵F̵i̵n̵ ̵2̵)̵≠̵0̵[̲o̲r̲d̲e̲r̲e̲d̲F̲a̲c̲e̲A̲x̲i̲s̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲w̲n̲e̲r̲C̲o̲a̲r̲s̲e̲N̲e̲a̲r̲P̲a̲i̲r̲4̲3̲2̲,̲ ̲m̲a̲x̲_̲e̲q̲_̲r̲i̲g̲h̲t̲ ̲h̲i̲j̲.̲l̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲h̲o̲w̲ ̲(̲1̲ ̲:̲ ̲F̲i̲n̲ ̲2̲)̲ ̲≠̲ ̲0̲ by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeAnnularCoarseNearGood432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeOwnerLocalCoarseEq106Reads432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

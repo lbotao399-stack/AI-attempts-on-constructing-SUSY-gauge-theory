@@ -1,0 +1,7 @@
+# Actual same-owner held physical plateau and canonical finite read source
+
+Eight exact coherent original plateau prerequisites are reentered under the original priority10 object graph. The plan and results preserve the original failed final v1 as non-strict: the final accepted source is the separate corrected v3, with exact local true owner/H200 read and scalar assumptions. It proves equality of the restricted inserted real held direction and actual unmodified held physical field on the true supplied finite E, with norm bounded by (2 cchart+cfrozen)t. The actual near-coarse wide Eq10.6 read supplies all ordered coarse plaquette chord caps ≤tc for H200 outside inner and distance≤2r, through actual literal Bad; no global frozen-field clamp.
+
+The actual signed inner chosen-seed count is exact: inverse signed mapped physical selected seeds, all original typed seed cardinal counted once, no extra magnitude or signed multiplicity. This is one input to the actual six-row reserve, not its full proof.
+
+Author exact actual noise scalar Taylor, same original carry and right-trivialized DQ, frozen component and path price with actual successful arc assumptions. B1 actual canonical formula locality for both physical selected row fields, fixed complete Win/O, every potential ordered vertex; actual held affine and fixed active principal inverse/mean/zero-extension under original assumptions. No numerical nonzero support substitution or fitted whole-word comparison, no score credit.

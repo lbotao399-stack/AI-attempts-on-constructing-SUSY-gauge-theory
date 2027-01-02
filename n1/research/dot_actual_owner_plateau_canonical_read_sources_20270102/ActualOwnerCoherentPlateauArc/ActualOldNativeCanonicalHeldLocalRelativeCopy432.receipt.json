@@ -1,0 +1,14 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeCanonicalHeldTreeAllReadsOne432": "1eec60190c237a0a0b3f3d3be88095ca84b7e3dd0e1f9bb6b9eaa1ad47f95b15",
+    "ActualOldNativeHeldTreeOneUnified432": "7fb37423ec85eb0d34e6ea565569ea292442e868ce33dcbdcf399778d65998c3",
+    "ActualOldNativeTreeRelativeFinePlaquettesComplete432": "a6ae2b89abf3b68c5a25587753167e67cc4089515075a7b25cdc345246f7da87"
+  },
+  "exit": 0,
+  "logSHA256": "ca6a65bfe708024e75f762cf526d4bc9ebcaaa798958b5e23fac20fbe7e5e54d",
+  "module": "ActualOldNativeCanonicalHeldLocalRelativeCopy432",
+  "objectSHA256": "f3506d526cd839f167f99832b41839f97f7a603f040dec2a285eb1c66d7dd0cc",
+  "sourceSHA256": "eaa606c34fb4a3ddbfbb5b032f0fda0ba53f1a1cd53ae0d8cd3e7ab4e2f09e82",
+  "wallSeconds": 5.764198401986505
+}

@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeOffFlatNoiseDerivativeError432": "d78927caf8e24c47fe58fc01d8a9208adeb02fc7c30ed38ea953cac89c5e37dd",
+    "ActualOldRegisteredOrdinaryInputCoreUnified432": "cef1b12c3dc100030de738296d5857b47b3346300f6db5fcff39b3a66de8fc4f",
+    "Mathlib.Analysis.Calculus.MeanValue": "95dcb0d3b9771455903187704d4a2fe145277af13382ec260cf0c2c2f47937fd"
+  },
+  "exit": 0,
+  "logSHA256": "0cbc5da0edfd989c442849c458593afb772687a08ee43fbf8e402d703f54e456",
+  "module": "ActualOldNativeAnnularNoiseTaylorPrice432",
+  "objectSHA256": "4f0ca75d8bfd0072c2be56207f1e562e0e9c993e2cf557fc28f68e5e458ada89",
+  "sourceSHA256": "d038349ca7fa31fb06a87dfb8266c28eae8b6bc5cc1005c8e5a1f76a23e4b012",
+  "wallSeconds": 12.005987323005684
+}

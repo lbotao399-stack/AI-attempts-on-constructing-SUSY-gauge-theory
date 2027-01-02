@@ -1,0 +1,76 @@
+[
+  {
+    "module": "ActualOldNativeCanonicalHeldTreeAllReadsOne432",
+    "source": "ActualOldNativeCanonicalHeldTreeAllReadsOne432.lean",
+    "sha256": "fc9125f01c96ae0d9952d525c965eeb19e40ef18f22656a09026125be26822c2",
+    "baselineDirectObjects": {
+      "ActualOldNativeHeldTreeOneUnified432": "7fb37423ec85eb0d34e6ea565569ea292442e868ce33dcbdcf399778d65998c3",
+      "ActualOldNativeTreeRelativeFinePlaquettesComplete432": "a6ae2b89abf3b68c5a25587753167e67cc4089515075a7b25cdc345246f7da87"
+    }
+  },
+  {
+    "module": "ActualOldNativeCanonicalHeldLocalRelativeCopy432",
+    "source": "coherent-actual-repairs-v15/ActualOldNativeCanonicalHeldLocalRelativeCopy432.lean",
+    "sha256": "eaa606c34fb4a3ddbfbb5b032f0fda0ba53f1a1cd53ae0d8cd3e7ab4e2f09e82",
+    "baselineDirectObjects": {
+      "ActualOldNativeHeldTreeOneUnified432": "7fb37423ec85eb0d34e6ea565569ea292442e868ce33dcbdcf399778d65998c3",
+      "ActualOldNativeTreeRelativeFinePlaquettesComplete432": "a6ae2b89abf3b68c5a25587753167e67cc4089515075a7b25cdc345246f7da87"
+    }
+  },
+  {
+    "module": "ActualOldNativeFrozenCompactLogReentry432",
+    "source": "ActualOldNativeFrozenCompactLogReentry432.lean",
+    "sha256": "2d0b5b3a1d736405b475219335a3b7d1decd401d28f1cc57390cb505f7b3d1db",
+    "baselineDirectObjects": {
+      "ActualOldNativeAllChannelFrozenProfile432": "bbb40d34c3378badda9fadec4d7bdc2fa1280d7e320ed017ab4491b8b7b4dcbb",
+      "ActualOldCompactGivenMinSameRaw432": "814b00e6f51ef90f90fd7eb93436512e89ef809180103a14b108c00cad966a2b"
+    }
+  },
+  {
+    "module": "ActualOldNativeFrozenPlateauPhysicalExp432",
+    "source": "coherent-actual-repairs-v15/ActualOldNativeFrozenPlateauPhysicalExp432.lean",
+    "sha256": "47b6ec0be759f8bd2013577e9ba75d338dd201b180f75869648cd76681a8a5db",
+    "baselineDirectObjects": {
+      "ActualOldCompactGivenMinSameRaw432": "814b00e6f51ef90f90fd7eb93436512e89ef809180103a14b108c00cad966a2b"
+    }
+  },
+  {
+    "module": "ActualOldNativeFrozenPlateauComponentPrice432",
+    "source": "coherent-actual-repairs-v16/ActualOldNativeFrozenPlateauComponentPrice432.lean",
+    "sha256": "4dbeb0f4f375cfaaa324bad554db8bd16c1b51a7b32101e4e377de41d964a586",
+    "baselineDirectObjects": {
+      "ActualOldCompactGivenMinSameRaw432": "814b00e6f51ef90f90fd7eb93436512e89ef809180103a14b108c00cad966a2b"
+    }
+  },
+  {
+    "module": "ActualOldNativeHeldFrozenPlateauRead432",
+    "source": "owner-priority10-geometry-drafts/ActualOldNativeHeldFrozenPlateauRead432.lean",
+    "sha256": "175652ae3dd41f50f252ae9a57d01b565d0712d0cd04eec0683cf64c1fdec8bd",
+    "baselineDirectObjects": {
+      "ActualOldNativeHeldTreeOneUnified432": "7fb37423ec85eb0d34e6ea565569ea292442e868ce33dcbdcf399778d65998c3",
+      "ActualOldNativePhysicalInputInsertion432": "a12656cb8b003689b615c2dc375d0f96daa88497e4f1150de025abed378f63c4"
+    }
+  },
+  {
+    "module": "ActualOldNativeLocalReadRestrictionCore432",
+    "source": "owner-priority10-geometry-drafts/ActualOldNativeLocalReadRestrictionCore432.lean",
+    "sha256": "7c7fe222cd6a56279a5d6939b507894944a5b2c225098cd26dad30a428545d13",
+    "baselineDirectObjects": {
+      "ActualOldNativePhysicalInputInsertion432": "a12656cb8b003689b615c2dc375d0f96daa88497e4f1150de025abed378f63c4"
+    }
+  },
+  {
+    "module": "ActualOldNativeHeldFrozenPlateauLocalArc432",
+    "source": "owner-priority10-geometry-drafts/ActualOldNativeHeldFrozenPlateauLocalArc432.lean",
+    "sha256": "5c88e25284a2646c8f0aafacf6aec22cb022fd109d0f6ddbb63132f1b8138c57",
+    "baselineDirectObjects": {
+      "ActualOldNativeHeldTreeOneUnified432": "7fb37423ec85eb0d34e6ea565569ea292442e868ce33dcbdcf399778d65998c3"
+    }
+  },
+  {
+    "module": "ActualOldNativeOwnerLocalHeldPlateauArc432",
+    "source": "owner-priority10-geometry-drafts/ActualOldNativeOwnerLocalHeldPlateauArc432.lean",
+    "sha256": "7d8a8a1990058a2ad607c8a831bd0d41cb2ec6013d6f0041085d3a1de91be826",
+    "baselineDirectObjects": {}
+  }
+]
