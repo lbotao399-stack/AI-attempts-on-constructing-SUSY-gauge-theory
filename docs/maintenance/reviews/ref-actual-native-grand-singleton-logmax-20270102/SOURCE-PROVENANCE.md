@@ -1,0 +1,24 @@
+# Source provenance
+Actual local extracted #1639 original source byte SHA-256, not GitHub blob IDs.
+```
+53121890bc2399c36851ab738b7f105ea6498d0036b8224cf8adbf52142997ec YM/CF/Appel/Move.lean
+0e9a7fa6cd0316f4772b12360f5409a7d6dde7876aaeb2c01e0527212f81130c YM/CF/Appel/Patch.lean
+14970f0b2cc7ac273214c1776cc8ad93450ad3dc83479cfe87c5398e41110741 YM/CF/Appel/Test.lean
+768639df691b143fcf60cd57528c0d061f42d84bb4c298bc65578e7b94d414ff YM/CF/Appel/Cube.lean
+3dd4c37e4195d373600fe1564160d3ca7cfef232114f57f6e21a9d9c6a9ec407 YM/CF/Corne/Falls.lean
+d7d7f289531ddb0d8556d0d05cfc3681f0e928e6263f8e50454dec9db3ebb576 YM/CF/Scree/Brief.lean
+672ece618dc0b63dc5aeed173fca75f9b5447f3093da200be284c11767942604 YM/CF/Eire/Wilt.lean
+3fd2faef44435e8327c977b559b09f06906a0b6644a98f0381280c4d287679a3 YM/CF/Pso/Pick.lean
+10529b23948f908c1346558bd7ac5a192ed55b1598afd9fac91d33bf4d759353 YM/RG/Masks.lean
+ac93d1b5bfb48b696700dd199cbf525c6a25b3db2ae806a19d6ade203b1c69c3 YM/Pressure/Seeds.lean
+4142fc146a2849c0ca1f8e460ef373dec1730bb6acfc905cee51d5d86eac1d34 YM/Lattice/Path.lean
+f83f9467fad9862b5f9dd59dc524f3f9f99816f2a6babfa0f5aab3c7d64496f4 YM/Corona/Fill.lean
+a801392b3bb1200b8c9b4525749f044541deab8cf37e7171361f69bac41aa5b8 YM/CF/Vp929/Pre/Conveyor.lean
+d2580649fb30ee3af349080aea7d363318f69b2ece4b01ce18cbc5364faca10d YM/CF/Vp929/Pre/Seeds.lean
+5ffac6dca3c6f678be54fc7fe85a3274015b28a55e8f204b5080a802518fdbbd YM/CF/Pith/Pane.lean
+```
+Preceding independently developed audit donor ACTUAL_FIXED_L_FLAT_SINGLETON_LIMIT.md
+and the source proof on branch 23229bd... full-projected-flat-read are used
+with their original fixed-coarse-one and same-law scope. Diagnostic verify.js
+passed 36664 exact polynomial Jensen and correlated union checks; analytic
+integration in prose. No new native replay.
