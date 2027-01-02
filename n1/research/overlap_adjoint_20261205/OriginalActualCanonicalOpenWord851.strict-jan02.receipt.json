@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/u04_actual_generated_finite_wick_base_owner432_20261230/OriginalActualCanonicalOpenWord851.lean",
+  "tracked_source_git_blob": "39b0ba8f9453e2313e31abbcc16d893910fa1482",
+  "scope": "Exact tracked original canonical exterior insertion and open word sign, sorted insertion and canonical output data; sequential original native module replay, not full actual compiler.",
+  "source_sha256": "ac2d3e89d5b83100f44d47022e0ab4298ab0edc69ceac347e7e4502c10a072ab",
+  "log_sha256": "bc28062211f5eb9a7865e91b35350f42ac6a366262ddfee2e1555fe79ba7da1c",
+  "axiom_reports": 6,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}

@@ -1,3 +1,5 @@
+import ActualNativeDirectGeneratedOwnerNumericsFromEnergyJan02
+import ActualNativeAnnularAffineExtensionJan02
 import ActualCorrectedPostBadOwnerJoinJan02
 import ActualExplicitColorEntryEnvelopeMajorantJan02
 import ActualOldNativeRawReverseLikelihoodKeys432
@@ -820,6 +822,18 @@ local notation "Moving" => actualOldReverseHeldTaggedMovingInput432 G A a b hδ 
 -- Fresh original full registered reverse-likelihood anchors;
 -- the older permitted subset convention is not asserted equal.
 local notation "anchorsTag"=>actualOldReverseLikelihoodAnchors432 (m:=M.val)
+theorem actualExplicitMasterLikelihoodAnchorsNativeJan02:
+    anchorsTag=actualOldNativeReverseLikelihoodAnchors432 (m:=M.val):=by
+  funext l
+  rcases l with ⟨u,i⟩
+  cases i with
+  | none=>rfl
+  | some a=>
+    unfold actualOldReverseLikelihoodAnchors432 actualOldNativeReverseLikelihoodAnchors432
+    have h:=actualOldNativeLikelihoodPhysicalSiteFromNative432 (actualOldLikelihoodStoredSite432 u)
+    rw [actualOldLikelihoodStoredSite_toNative432] at h
+    rw [h.symm]
+
 -- Actual old immutable emitter K original support and assigned
 -- flag labels, not enlarged integration support. The q source is
 -- determined once from chosen Kset, never a caller value.
@@ -4095,13 +4109,17 @@ module; the tracked strict native raw key formula is used
 directly with the same actual G, Uheld, a,b. No arbitrary
 likelihood callback or fresh tag is introduced. Other fields
 are literally the original old weighted owner record. -/
+def actualExplicitFreshOwnerMovingInputJan02
+    (A0:ActualOrdinaryHeldPhysicalCoordinates N Act (ActualOldAllChannelInputRow432 N M)):=
+  actualOldReverseHeldTaggedMovingInput432 G A0 a b hδ C.gaugeHs C.gaugeStep
+    C.row v V C.cutC cut
+
 def actualExplicitFreshOwnerValuesJan02
     (A0:ActualOrdinaryHeldPhysicalCoordinates N Act (ActualOldAllChannelInputRow432 N M)):
     ActualOwnerValues (Z:=A0.used→ℝ)(F:=F)(B:=B)(C:=Cc)(K:=RegisteredComplement M.val)
       (A:=InputRow F B)(H:=H)(De:=Link N.val)(Tag:=ActualOldReverseLikelihoodKey432 M.val)
       (Pr:=ActualOldOwnerProfileKey432 F B N.val):=
-  let X:=actualOldReverseHeldTaggedMovingInput432 G A0 a b hδ C.gaugeHs C.gaugeStep
-    C.row v V C.cutC cut
+  let X:=actualExplicitFreshOwnerMovingInputJan02 A0
   let Aflat:=actualExplicitSameTableFlatGramJan02 S.template V T v cut r dchart cfrozen χfrozen
   { rows:=fun z h=>(X z h).eval,
     cur:=actualOldReverseHeldWeightedAffineCurrent432 A0,
@@ -8274,6 +8292,55 @@ theorem actualExplicitMasterPostOwnerFreeOutsideAssignedJan02(anchor:Key)(σ:Sig
   exact actualExplicitMasterPostQueryProjectedJan02 anchor σ ls hNames k _
     (actualExplicitMasterPostFineEndpointsInQueryJan02 k e he).1
 
+/-- On the actual complete owner-free fine footprint the
+masked hybrid has the original raw-column value, even outside
+the clipping plateau. One must not replace it by U on an
+arbitrary Gaussian sample: the actual clip remains. -/
+theorem actualExplicitMasterPostOwnerFreeMaskedRawColumnJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (hNames:Function.Injective regionNames)(hr:r=(bRegion:ℝ))
+    (hSites:∀s0:Seed,sites s0=seedSitesActual (seedIso s0))
+    (hAssigned:assigned=actualExplicitMasterAssignedFromDeclaredJan02 seedIso)
+    (hfree:actualExplicitMasterLocalOwnersJan02 anchor σ ls=∅)
+    (k:Key)(hk:k∈σ.members)(e:Link N.val)
+    (hComplete:completeFineRead F0 e⊆actualExplicitMasterPostFullFineRoleJan02 (postKey k))
+    (hEnd:∀l∈completeFineRead F0 e,(siteEquiv N regionCutF l.1)∈
+      actualMidLinkEndSites432 (siteEquiv N regionCutF l.1,l.2))
+    (z:(Aσ anchor σ).used→ℝ):
+    maskFrozenFine C.gaugeStep.L Us ((Aσ anchor σ).rawNative z)
+      (Vsσ anchor σ z) assigned F0 d0 χ e=
+    rawColumn C.gaugeStep.L Us ((Aσ anchor σ).rawNative z) F0 d0 χ e:=by
+  let U:=(Aσ anchor σ).rawNative z
+  have h:=maskFrozen_link_read_eq C.gaugeStep.L Us Us U U (Vsσ anchor σ z) U
+    assigned F0 d0 χ e (fun _ _=>rfl)
+    (fun l hl ha=>False.elim (actualExplicitMasterPostOwnerFreeOutsideAssignedJan02
+      anchor σ ls hNames hr hSites hAssigned hfree k hk l (hComplete hl) (hEnd l hl) ha)) rfl
+  rw [h]
+  have hu:frozenHybrid assigned U U=U:=by
+    funext l
+    by_cases hh:l∈assigned <;> simp [frozenHybrid,hh]
+  rw [maskFrozenFine,hu,commonFine_exact]
+  rfl
+
+/-- In the same genuine source the corresponding centered
+link has no regional ordinal; no repair field or region hit
+can be chosen independently of the actual native mask. -/
+theorem actualExplicitMasterOutsideAssignedNoRegionJan02(e:Link N.val)
+    (hAssigned:assigned=actualExplicitMasterAssignedFromDeclaredJan02 seedIso)
+    (hRegion:regionOf=generatedRegionOf)(he:e∉assigned):
+    regionOf (siteEquiv N regionCutF e.1,e.2)=none:=by
+  have hDecl:(siteEquiv N regionCutF e.1,e.2)∉Declared:=by
+    intro h
+    apply he
+    rw [hAssigned,actualExplicitMasterAssignedFromDeclaredMemJan02 seedIso]
+    exact h
+  rw [hRegion]
+  have hnone:actualCorrectedOwnerRegionOfJan02 sites bRegion (Finset.univ:Finset Seed)
+    declaredStencil regionOrder (siteEquiv N regionCutF e.1,e.2)=none:=
+      (actualCorrectedOwnerRegionOfNoneJan02 sites bRegion (Finset.univ:Finset Seed)
+        declaredStencil regionOrder _).mpr hDecl
+  simp [hnone]
+
 local notation "Ex" => ActualStageExponentKey DMn.shape SLMn.shape E
 local notation "copyKey" e i => actualIncomingCopyKey mult Bset Kset O e i
 theorem actualExplicitMasterPriorRootActualSupportJan02(e:E)(i:Fin(mult (.inl e))):
@@ -8854,6 +8921,134 @@ open XuGap.ActualGeneratedOwnerData851 XuGap.ActualGeneratedOwnerModulus851
   XuGap.ActualSelectedEnergyRoster851 XuGap.ActualSeedOwnerCardinality851
   XuGap.ActualInnerUnionReserve851 MeasureTheory
 open scoped ENNReal
+open U07ActualNativeOwnerNumerics
+open XuGap.ActualSixPhysicalRows851 XuGap.ActualEnergyOccurrence851
+  XuGap.ActualOwnerEnergyBinding851 XuGap.ActualOwnerNativeAnchorAffineBind851
+  XuGap.ActualAnnularAffineReserve851 XuGap.ActualAnnularOwnerReserve851
+  XuGap.ActualNativeOwnerRawReserve851 XuGap.ActualWeightedAnnularNative851
+  XuGap.ActualInnerOwnerRefinement851
+
+-- These are the literal selected-row masks of the same OG;
+-- no external affF/affB or separate fitted numerical row.
+local notation "ownerSelF"=>fun h:H=>actualGeneratedSelectedRow sites C.gaugeStep.L r Tree
+  (actualOldOrdinaryPhysicalFinePotential432 C.cutF h cut)
+local notation "ownerSelB"=>fun h:H=>actualGeneratedSelectedRow sites C.gaugeStep.L r Tree
+  (T.physicalDQReads h)
+local notation "ownerX" anchor σ z=>actualExplicitFreshOwnerMovingInputJan02 (Aσ anchor σ) z
+local notation "ownerOV" anchor σ=>actualExplicitMasterLocalOwnerValuesJan02 anchor σ
+local notation "ownerAffF" anchor σ z=>actualLiveAnnularFineAffineJan02
+  (ownerX anchor σ z) ownerSelF OG.w ((ownerOV anchor σ).cur z)
+local notation "ownerAffB" anchor σ z=>actualLiveAnnularNoiseAffineJan02
+  (ownerX anchor σ z) ownerSelB OG.w ((ownerOV anchor σ).cur z)
+local notation "ownerOut" o=>outerOwner (actualInnerUnionMask sites r o) (nativeFullH200Mask sites r o)
+
+/-- Same-point original owner energy producer, not an assumed
+aggregate owner certificate. Physical local raw/annular and
+finite delayed ancillary inequalities are explicit actual
+source premises of this numerical constructor. -/
+def actualExplicitMasterOwnerNumericsFromEnergyJan02(anchor:Key)(σ:Signature)
+    (owner:Owner)(z:(Aσ anchor σ).used→ℝ)
+    (hr:0≤r)(hrOne:1≤r)(hw:∀h,0<OG.w h)(hsum:∑h,OG.w h=1)
+    (c0 A0 E0 V0 Dm Dg:ℝ)(hc:0≤c0)(hA:0≤A0)(hE:0≤E0)(hV:0≤V0)
+    (hLocal:∀h Cinner,Cinner∈actualInnerOwnersOfFull sites r owner→
+      c0*v.t^2*((actualInnerSeeds sites r Cinner).card:ℝ)≤
+        rawOwner (ownerX anchor σ z h)
+          (rawOwned (actualInnerMask sites r Cinner) (OG.fine h))
+          (rawOwned (actualInnerMask sites r Cinner) (OG.noise h))
+          (rawOwned (actualInnerMask sites r Cinner) (OG.coarse h))
+          (rawOwned (actualInnerMask sites r Cinner) (OG.compl h)))
+    (hcd:∀h,0≤(ownerX anchor σ z h).cd)
+    (hκ:∀h,0≤(ownerX anchor σ z h).κ)
+    (hcdc:∀h,0≤(ownerX anchor σ z h).cdc)
+    (hFine:∀h p,ownerOut owner (OG.fine h p)=true→
+      chord ((ownerX anchor σ z h).fineGroup p)≤(ownerX anchor σ z h).t∧
+      (ownerX anchor σ z h).eval.mask p=true)
+    (hFT:∀h p,ownerOut owner (OG.fine h p)=true→
+      ∀i ca,|trueFineResidual (ownerX anchor σ z h) p i ca|≤A0)
+    (hFC:∀h p,ownerOut owner (OG.fine h p)=true→ownerSelF h p=true→∀i ca,
+      |(ownerOV anchor σ).cur z h (.inl (p,i,ca))|≤Real.sqrt (OG.w h)*A0)
+    (hFD:∀h p,ownerOut owner (OG.fine h p)=true→ownerSelF h p=true→∀i ca,
+      |Real.sqrt (OG.w h)*trueFineResidual (ownerX anchor σ z h) p i ca-
+        (ownerOV anchor σ).cur z h (.inl (p,i,ca))|≤Real.sqrt (OG.w h)*E0)
+    (hBT:∀h p,ownerOut owner (OG.noise h p)=true→
+      ∀ca,|trueNoiseResidual (ownerX anchor σ z h) p ca|≤A0)
+    (hBC:∀h p,ownerOut owner (OG.noise h p)=true→ownerSelB h p=true→∀ca,
+      |(ownerOV anchor σ).cur z h (.inr (p,ca))|≤Real.sqrt (OG.w h)*A0)
+    (hBD:∀h p,ownerOut owner (OG.noise h p)=true→ownerSelB h p=true→∀ca,
+      |Real.sqrt (OG.w h)*trueNoiseResidual (ownerX anchor σ z h) p ca-
+        (ownerOV anchor σ).cur z h (.inr (p,ca))|≤Real.sqrt (OG.w h)*E0)
+    (hCoarse:∀h q,ownerOut owner (OG.coarse h q)=true→
+      chord ((ownerX anchor σ z h).coarseGroup q)≤(ownerX anchor σ z h).tc)
+    (hCarry:∀h (q0:CC Cc),|carry (ownerX anchor σ z h).eval q0|≤V0)
+    (hMismatch:∀h q0,ownerOut owner (OG.coarse h q0)=true→
+      ∀i:Fin 2,∀ca:Fin 3,
+      |((ownerX anchor σ z h).eval.Mᵀ *ᵥ eAll (ownerX anchor σ z h).eval) (q0,i,ca)-
+        (ownerX anchor σ z h).eval.coarse (q0,i,ca)|≤Dm)
+    (hDefect:∀h q0,ownerOut owner (OG.coarse h q0)=true→
+      ∀i:Fin 2,∀ca:Fin 3,
+        ∑p:CC Cc,|defectMatrix (ownerX anchor σ z h).eval (q0,i,ca) p|≤Dg)
+    (hDelay:∀h,annularPhysicalLoss (ownerX anchor σ z) (ownerOut owner)
+      OG.fine OG.noise OG.coarse A0 E0 V0 Dm Dg h≤c0*v.t^2*(nativeOwnerCount sites r owner:ℝ)/4)
+    (bRad Ninc:ℕ)(hb:500*r≤(bRad:ℝ))(hi:∀s,(sites s).card≤Ninc)
+    (G0 P0 Bf0 Bd0:ℝ)(hG:0≤G0)(hP:0≤P0)
+    (hsg:‖((ownerOV anchor σ).sg z)⁻¹‖≤Real.exp G0)
+    (hdet:∀d∈generatedDetRows sites r owner OG.anchorsDe,((ownerOV anchor σ).detLog z d).re≤P0)
+    (hfactor:∀l∈generatedProfileRows sites r owner OG.kindPr OG.anchorsPr,
+      ‖(ownerOV anchor σ).profile z l‖≤1)
+    (hF:((generatedFrozenRows sites r owner OG.frozen OG.fsite).card:ℝ)≤
+      Bf0*(nativeOwnerCount sites r owner:ℝ))
+    (hD:((generatedDetRows sites r owner OG.anchorsDe).card:ℝ)≤
+      Bd0*(nativeOwnerCount sites r owner:ℝ))
+    (hAbsorb:G0*Bf0+P0*Bd0+((Fintype.card TagA:ℝ)+(Fintype.card TagB:ℝ))*
+      ((5*(Ninc*(2*bRad+1)^4):ℕ):ℝ)≤β.re*(c0/2)*v.t^2/2):
+    GeneratedOwnerNumerics OG.sites OG.r owner OG.fine OG.noise OG.coarse OG.compl OG.affine
+      ((ownerOV anchor σ).rows z) OG.w OG.selected
+      ((ownerOV anchor σ).cur z) ((ownerOV anchor σ).mean z) β
+      OG.frozen OG.fsite ((ownerOV anchor σ).sg z)
+      OG.anchorsDe OG.anchorsTag OG.anchorsPr OG.kindPr
+      ((ownerOV anchor σ).detLog z) ((ownerOV anchor σ).likelihood z)
+      ((ownerOV anchor σ).profile z) (c0/2) v.t:=by
+  have hFA:∀h p,ownerOut owner (OG.fine h p)=true→∀i ca,
+      |ownerAffF anchor σ z h p i ca|≤A0:=by
+    intro h p hp i ca
+    exact (actualLiveAnnularFineBoundsJan02 (ownerX anchor σ z) ownerSelF OG.w
+      ((ownerOV anchor σ).cur z) hw h p i ca A0 E0 hE (hFT h p hp i ca)
+      (fun hs=>hFC h p hp hs i ca) (fun hs=>hFD h p hp hs i ca)).1
+  have hFE:∀h p,ownerOut owner (OG.fine h p)=true→∀i ca,
+      |trueFineResidual (ownerX anchor σ z h) p i ca-ownerAffF anchor σ z h p i ca|≤E0:=by
+    intro h p hp i ca
+    exact (actualLiveAnnularFineBoundsJan02 (ownerX anchor σ z) ownerSelF OG.w
+      ((ownerOV anchor σ).cur z) hw h p i ca A0 E0 hE (hFT h p hp i ca)
+      (fun hs=>hFC h p hp hs i ca) (fun hs=>hFD h p hp hs i ca)).2
+  have hBA:∀h p,ownerOut owner (OG.noise h p)=true→∀ca,
+      |ownerAffB anchor σ z h p ca|≤A0:=by
+    intro h p hp ca
+    exact (actualLiveAnnularNoiseBoundsJan02 (ownerX anchor σ z) ownerSelB OG.w
+      ((ownerOV anchor σ).cur z) hw h p ca A0 E0 hE (hBT h p hp ca)
+      (fun hs=>hBC h p hp hs ca) (fun hs=>hBD h p hp hs ca)).1
+  have hBE:∀h p,ownerOut owner (OG.noise h p)=true→∀ca,
+      |trueNoiseResidual (ownerX anchor σ z h) p ca-ownerAffB anchor σ z h p ca|≤E0:=by
+    intro h p hp ca
+    exact (actualLiveAnnularNoiseBoundsJan02 (ownerX anchor σ z) ownerSelB OG.w
+      ((ownerOV anchor σ).cur z) hw h p ca A0 E0 hE (hBT h p hp ca)
+      (fun hs=>hBC h p hp hs ca) (fun hs=>hBD h p hp hs ca)).2
+  have h:=actualNativeDirectGeneratedOwnerNumericsFromEnergyJan02
+    G ((Aσ anchor σ).rawNative z) a b sites r hr hrOne owner
+    (ownerX anchor σ z) OG.fine OG.noise OG.coarse OG.compl
+    (ownerAffF anchor σ z) (ownerAffB anchor σ z) ownerSelF ownerSelB OG.w
+    (fun h=>le_of_lt (hw h)) hsum c0 v.t A0 E0 V0 Dm Dg hc hLocal hA hE hV hcd hκ hcdc
+    hFine hFT hFA hFE hBT hBA hBE hCoarse hCarry hMismatch hDefect hDelay
+    ((ownerOV anchor σ).cur z) ((ownerOV anchor σ).mean z)
+    (actualLiveAnnularCurrentSelectedJan02 (ownerX anchor σ z) ownerSelF ownerSelB OG.w
+      ((ownerOV anchor σ).cur z) hw)
+    OG.frozen OG.fsite ((ownerOV anchor σ).sg z) OG.anchorsDe OG.anchorsPr OG.kindPr
+    ((ownerOV anchor σ).detLog z) ((ownerOV anchor σ).profile z) bRad Ninc hb hi β G0 P0 Bf0 Bd0
+    hG hP hsg hdet hfactor hF hD hAbsorb
+  rw [show OG.anchorsTag=actualOldNativeReverseLikelihoodAnchors432 (m:=M.val) from
+    actualExplicitMasterLikelihoodAnchorsNativeJan02]
+  exact h
+
+
 
 /-- Actual one-normalizer receiver for a DISTINCT complete
 local source record. The exact selected owner/ratio/base
