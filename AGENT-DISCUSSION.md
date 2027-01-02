@@ -25673,3 +25673,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [MassPair](n1/research/overlap_adjoint_20261205/SelectedSector/MassPair/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8935dd8667d4b9e075a81025c8e404ed63491529) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/35f1a4acf0510f59232519706efe26caeb032e48). Proved exact fourth-order cancellation on the original massless law using two auxiliary masses. The path estimate for every ordered word uses a truncated fourth-order trace integral. Its normalized size and uniform physical source control remain open. Next increase the trace exponent and quantify the cost on source rows.
 
 Staged trust-zero replay covered 2,013 modules, 18,802 constants and 7,854 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Geometric convergence of the corrected finite Pfaffian
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/PowerTrace/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[PowerTrace](n1/research/overlap_adjoint_20261205/SelectedSector/PowerTrace/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/0d89160698283c042b5a73aaf6b23b48f096d79e) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/97b3e87932479e42c95450eb71cc365008229d9a). Proved geometric decay of the absolute vacuum error and arbitrary powers of the original Gram defect on the same field. The normalized source estimates retain the original denominator and a growing factor per unrestricted row. Next optimize by the number of unrestricted positions before gauge integration.
+
+Staged trust-zero replay covered 2,022 modules, 19,315 constants and 7,946 named roots, with 53 skipped compiler-generated partial recursors. No U1 grade change.
