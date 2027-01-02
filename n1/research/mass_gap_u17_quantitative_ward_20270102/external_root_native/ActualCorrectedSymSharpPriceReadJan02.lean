@@ -127,7 +127,7 @@ theorem actualCorrectedSymSharpNinePriceReadJan02
     PriceAgree hSharp.Mc.liftIso PN.Mc QN.Mc ∧
     PriceAgree hSharp.Ep.liftIso PN.Ep QN.Ep ∧
     PriceAgree hSharp.Eh.liftIso PN.Eh QN.Eh:=by
-  have hb:PriceAgree uB pB qB:=priceAgree_add _ _ (priceAgree_refl _) (priceAgree_stationaryC _ _ hG hP)
+  have hb:PriceAgree uB pB qB:=priceAgree_add _ _ (priceAgree_refl _) (priceAgree_stationaryC uP g.liftIso hP hG)
   have hz:PriceAgree uZ pZ qZ:=priceAgree_compressionInverse uA uE hA hE
   have hk:PriceAgree uKT
       (actualColorKTMajorantJan02 S0 H0 P0 B0 pS pP pB pH Z0 pZ ω)
