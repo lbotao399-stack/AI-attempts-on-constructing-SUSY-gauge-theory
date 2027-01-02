@@ -14,3 +14,14 @@ The original Hype.Mulse year construction subtracts the regular flat return once
 ## Remaining exact composition
 
 The full direct return must still be decomposed into the mixed emitter and the two same-tag owner emitters, with their actual support and one common root budget. The corresponding forced terms and the output addition have to be registered on the same FleetS law. Strict Lean compilation of these candidates and the full extended canonical mass/gauge/wave fit remain outstanding. The source chain does not by itself establish a physical continuum or reflection-positivity comparison.
+
+### Exact direct-term group sum
+
+For a Youth t=(i,j,p,q), let the mixed emitted polynomial be M_t and the same-tag emitted polynomial be S_{b,t}, in the actual Pane callback. Their values are prescribed by spryMixedEven and sprySame, respectively. By anchor_P/anchorSame the emitted polynomial is zero outside its own forge set, so all three sums can be extended to the same full Youth type without adding terms. No combined forge assumption is needed.
+
+For fixed (i,j), the insertion (p,q)→(i,j,p,q) is a bijection onto the (i,j)-fiber. ActualSameTagBeam.gaspEven gives
+
+    fullCar(i,j) = Σ_{t in fiber(i,j)} M_t
+                 + Σ_b Σ_{t in fiber(i,j)} S_{b,t}.
+
+This is equality in the actual Cipher subtype: apply the underlying polynomial map (an additive hom) and use the source equations pointwise in Pane. The common gauge predicate pingS for the receiver j is independent of tag and of p,q. Hence Vow.march X.p j is additive on all three sums (original Migrate.len_T). Summing over i,j and undoing the product-type fiber grouping gives wholeSed = sed_B(M)+Σ_b sedSame(b,S_b), with each term on its original forge support. There is no cross-term: these are *log/source* coefficients, not exponentiated partition factors. Combined with year_rejoin_actual, the single residual plus the three original direct owner sums is the original coldE(old_Q Uφ) on the actual native input. This establishes the source identity before reanchoring and without assuming a new scalar denominator. The direct owner budget and signed forced postprocessing still need to be integrated with a common ordinary/forced output.
