@@ -1,6 +1,6 @@
 # Author score for SU(3)
 
-**52.66/100** · 54/103 obligations · 缺乏交叉检验
+**55.66/100** · 55/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. No independent credit is used. See [reopened claims](CHALLENGES.md).
 See [the evidence and reasons](su3.tsv) and [prerequisites](gates.tsv).
@@ -11,7 +11,7 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 |---|---:|---:|---:|
 | A | 12 | 12 | 9/9 |
 | B | 5.46 | 12 | 8/21 |
-| C | 23.4 | 32 | 15/19 |
+| C | 26.4 | 32 | 16/19 |
 | D | 2 | 16 | 8/20 |
 | E | 9.8 | 20 | 14/24 |
 | F | 0 | 8 | 0/10 |
@@ -64,7 +64,7 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 | C14.1 | 0.4 | Accepted in [octet.md](proofs/octet.md), [means.md](proofs/means.md), [passages.md](proofs/passages.md), [pressure.md](proofs/pressure.md), [heat.md](proofs/heat.md) | 缺乏交叉检验 |
 | C14.2 | 1.6 | Open | 缺乏交叉检验 |
 | C15 | 3 | Accepted in [octet.md](proofs/octet.md), [reentry.md](proofs/reentry.md), [two_steps.md](proofs/two_steps.md), [compact.md](proofs/compact.md), [exterior.md](proofs/exterior.md) | 缺乏交叉检验 |
-| C16 | 3 | Open | 缺乏交叉检验 |
+| C16 | 3 | Accepted in [octet.md](proofs/octet.md), [frame.md](proofs/frame.md), [history.md](proofs/history.md), [step.md](proofs/step.md), [fit.md](proofs/fit.md), [refit.md](proofs/refit.md) | 缺乏交叉检验 |
 | C17 | 3 | Open | 缺乏交叉检验 |
 | C18 | 1 | Open | 缺乏交叉检验 |
 | D01.1 | 0.3 | Accepted in [octet.md](proofs/octet.md), [spectral.md](proofs/spectral.md), [planes.md](proofs/planes.md), [paths.md](proofs/paths.md) | 缺乏交叉检验 |

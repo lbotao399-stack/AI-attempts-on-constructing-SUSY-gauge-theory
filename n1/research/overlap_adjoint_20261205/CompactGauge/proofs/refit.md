@@ -24,11 +24,34 @@ $$
 Here the two $X$ pairs are the chiral components of $X_{\rm op}$.
 For example moving the contact through the two derivatives of
 the mass insertion in the physical polynomial produces the
-dilation on each unpaired slot. Equivalently the two-line and
-unmatched-line calculation in
+dilation on each unpaired slot. In a principal-angle block
+of [the paired states](frame.md), write $c,s$ for the cosine
+and sine. The signed operator $D_X$ maps the filled minus
+pair to the sum of empty and fully occupied states, and
+maps each of these two states to the filled plus pair.
+It kills the filled plus pair and the mixed terms. Indeed
+$X_1 X_2=a_1^\dagger a_2^\dagger$, $-X_3 X_4=-a_3a_4$
+in the local order. Consequently the transformed wedge has
+coefficients
+$$
+ (c^2+m^2s^2)|12\rangle+cs(|14\rangle-|23\rangle)
+   +s^2|34\rangle+m s^2(|\emptyset\rangle+|1234\rangle).
+$$
+The same computation on an unmatched empty or full state
+adds $m|12\rangle$. In the four-slot Berezin algebra the
+empty coefficient of a principal block is
+$-(c^2+m^2s^2)$, the top coefficient is one. For the two
+intermediate principal pairs the upper entries of $CD_m$
+are $-(c^2+ms^2)$ and $c^2+ms^2$ and the off-diagonal
+block is $-(1-m)cs\,i\sigma_2$. Taking the negative signed
+complement for each pair gives precisely the expansion
+above with the contact and the factor $\sqrt{1-m}$ on
+each remaining source and the fragment sign $-1$.
+The product sign is one. This proves the two-line and
+unmatched-line calculation of
 [the local action (1)–(3)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ff2cee93356a0647a1d9b3fce122dde99ac5a916/n1/research/overlap_adjoint_20261205/overlap_charged_action_dec25.md)
-applies pairwise because the scalar mass commutes with the
-paired frame. Undo the auxiliary dilation before restoring a
+on the whole paired frame since the scalar commutes
+with its changes. Undo the auxiliary dilation before restoring a
 contact. In particular the mixed term with $\zeta$ is present.
 
 Integrate over all finer arguments with their likelihoods and
@@ -68,7 +91,14 @@ $$
 
 The scalar derivative cancels against the line derivative.
 In particular dropping the fourth degree would give a different
-prescription. On the paired waves below the leading term has
+prescription. For example if
+$W_4=7 e_1\wedge e_2\wedge e_3\wedge e_4$ in four exterior
+slots with $\iota_i$ the corresponding left derivatives,
+$\iota_1\iota_2 W_4=-7e_3\wedge e_4$. The
+[mixed-source tests](../checks/charged.py) keep an extra
+unobserved unit block to retain the even orientation and
+compute this term by differentiating the normalized coefficient.
+On the paired waves below the leading term has
 error at most $C_j q_f$ from one. The others cost
 $C'_j(\|E_s\|+\|E_s\|^2)$ by the two projector sums, using
 the second contraction in supremum and the translation sum
@@ -330,7 +360,8 @@ the opposite mass coordinate.
 
 ## The physical response on this family
 
-Apply [the two original trace rows](mass.md) to every invariant
+Apply [the separated Ward determination](separated.md) and
+[the two original trace rows](mass.md) to every invariant
 block in the **sum**, with all real positive masses first and
 then with zeros by continuity. They are measured independently
 of the auxiliary reference-line pairing. In the local variable
@@ -357,11 +388,12 @@ $$
  \le 3\,\frac{b_N^{\,c}(0)}{a_N} .
 $$
 
-The real physical denominator is at least $1/144$ on the positive
+The real physical trace denominator is at least $1/144$ on the positive
 side including zero, without any restriction on the other real
 couplings. For common **signed** perturbations use the smaller
 finite neighborhood of [the same rows](mass.md). For example
-let $\delta_{\rm phys}$ be its stated radius at the fitted point,
+let $\delta_{\rm phys}$ be the smaller of its radius and
+the radius in separated at the fitted point,
 and choose $u$ so $2(400/399)K^2 |u|^2\le\delta_{\rm phys}/2$ and
 $a_N(4/3)^N |u|\le\delta_{\rm phys}/2$ as well. Both the physical
 vacuum and the undivided measured denominator then have preserved

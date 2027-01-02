@@ -39,10 +39,31 @@ every occurrence. The root endpoint transformations cancel a change
 of primitive. Fine edge relift by $a$ changes the coarse link by
 $T^*a$ with the compensating inverse coboundary on the two-cochain.
 The correction and tree translations have Haar Jacobian one on all
-free links conditional on the trees. These are
-[the integer chain identities (2)–(6)](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a77ff35846616ae7c7b52d796c7dac6aab4981ad/n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/flux_blocks.md)
-applied before any change of reference. They require no flat simple
-connection in the given class.
+free links conditional on the trees. There is no global primitive in this argument. Indeed $P$ and $T$
+are tensor products of the interval chain maps and $PT=1$. On
+a lifted plaquette the oriented sum of the four chosen fillings
+minus $p-TPp$ is a cycle. Its evaluation is one by $db=1$.
+For a tree edge the filling itself is a cycle, and on a subdivided
+edge the sum of fillings is a cycle since the intervening tree
+paths cancel. This proves all three identities on the universal
+lattice. Deck changes apply the same diagram automorphism to
+both sides. In particular the induced coarse two-cochain is
+closed with the same periods in the local system. A relift by
+$a$ multiplies $c_e$ by
+$a(TPe)a(l_y)a(e)^{-1}a(l_x)^{-1}$. Thus both $v_e$ and
+the replicated coarse link below gain the single factor $a(TPe)$.
+The predictor gains $a(TE)$ by taking the new primitive
+$za^{-1}$. With two primitives on overlapping stencils use
+one rectangle containing both. Their ratios there are vertex
+gradients. The minimizing frame by uniqueness, and each sampled
+axial frame by endpoint cancellation, transform by that same
+vertex gauge. The shared site instruction and the discrepancy
+are unchanged. Thus the tag probabilities and the translated
+Haar likelihood still have total mass one. This also treats
+a nonsplit component law. Only the flat identifications of
+the component system, transported along $T$ and the block
+trees, were used to obtain the closed correction. No simple
+flat connection in this class was assumed.
 
 ## Repair with bounded determination
 
@@ -107,9 +128,55 @@ required cap. On a determination window of width $H$ with chords
 at most $t_{\rm rep}$, sorting to axial paths costs at most
 $C H^2t_{\rm rep}$. Require this to be at most $1/C_0$. There
 is no three-sphere filling assumption. All tests are Borel by
-compactness and finite selection. Compare
-[Start §3](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a77ff35846616ae7c7b52d796c7dac6aab4981ad/n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/simple_start.md) and
-[the cover law §§2–4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a77ff35846616ae7c7b52d796c7dac6aab4981ad/n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/component_blocks.md).
+compactness and finite selection. More explicitly, in one higher cell trivialize its entire
+boundary in the same primitive. The earlier fits on boundary
+cells remain fits there, after multiplying by the vertex
+ratio. Begin with the vertex frames and process the boundary
+faces in increasing dimension. On each face compare the
+already fixed boundary against its stored fit, extend that
+ratio by the preceding construction and left multiply the fit
+by the extension. On a new edge the correction costs at most
+its Lipschitz constant divided by $C_0$. Previously assigned
+values are unchanged. There are at most three passes, with
+bounded aspect ratios even on the subdivided faces. This
+constructs one fit on the **whole** processed boundary. Pick
+arbitrary interior frames, round each entry by at most $1/C_0$
+in the group net and test the boundary edges with the stated
+slack. On the newly assigned edges the pure-gauge differences
+then have zero fit error. This gives the claimed constant for
+any incident plaquette, whether its edges were assigned on
+one or several passes. The proof selects Borel net points,
+so no measurable choice of a continuous filling is required.
+
+For clarity about the period lattice, put $h=384$ and take
+the separation radius $r=1000H$ in this paragraph. Store the
+cyclic words for every displacement of maximum norm between
+one and $hr$ on $\mathbb Z^4/(n_s\Lambda_{\mathcal O})$.
+Store the independent orientation marks on the lattice with
+periods multiplied by $h$. A color reads the first array
+within $hr$ at $x$, the other within $h^2r$ at $hx$.
+Signed permutations act by simultaneous relabeling and left
+action on the marks. If the quotient records agree at distinct
+lifts within $r$, an affine identification $T$ maps the first
+site to the second. Its first $h$ iterates move by at most
+$hr$. A nonzero $T^h x-x$ would force two equal neighboring
+letters for that displacement by iteration of the identification.
+Otherwise the orbit closes on the lift. Its sum is within
+$r h(h-1)/2$ of $hx$ and is fixed in the second array.
+The free action on its mark forces the linear and bit actions
+to be identity. A translation of finite order on the lift
+is zero. This proves properness. Impose a side threshold
+above twice all determining diameters including one maximal
+displacement. On a short union the runs on every cycle are
+then exactly the lifted runs. Cutting at the missing letters
+in November (118.3) gives the same restrictions as on the
+infinite lattice. For two sets at distance greater than $3hr$
+their windows have no adjacent pair across the two sets and
+the auxiliary windows are disjoint. Enlarge by twice the
+full subsequent read radius for the actual outputs. This
+proves the needed product assertion including absence tests.
+The count of sites in any radius-$b$ ball is at most $(2b+1)^4$,
+also in a winding region.
 
 ## Direct use of the actual column field
 
@@ -238,7 +305,8 @@ $P_+\Pi P_+$ of eigenvalue $c^2\in(0,1)$ use $s=\sqrt{1-c^2}$
 and the matching minus vectors $P_-\Pi u/(cs)$. The block of
 $D$ is $\left(\begin{smallmatrix}c^2&cs\\-cs&c^2\end{smallmatrix}\right)$
 on these two pairs. The empty, mixed and top coefficients with
-the contact removed are $c^2,cs\,i\sigma_2,-s^2$, by the two-pair
+the contact removed, in units of that fragment's
+$\operatorname{Pf} C=-1$, are $c^2,cs\,i\sigma_2,-s^2$, by the two-pair
 Pfaffian. This is the expansion of the wedge
 $c^2|12\rangle+cs(|14\rangle-|23\rangle)+s^2|34\rangle$
 against the filled plus bra. On unmatched lines the two-source

@@ -102,3 +102,14 @@ rechecks the extra migration clauses separately.
   $SU(3)$ involution fixes four adjoint directions and gives
   normalized squared hopping norm two. See the
   [exact tests](checks/separated.py).
+* C16 uses the [integer chains, actual cyclic words and repair
+  proof](proofs/frame.md) on the full period lattice. The
+  [two Gram gaps](proofs/history.md) apply to the same fine
+  argument, with the incoming projection kept separate.
+  The [integrated estimates](proofs/step.md) include the color
+  sums on every slot and forbid repeated payment for a flag.
+  These three files no longer require an unmerged lemma for those
+  estimates. The [charged response](proofs/refit.md) includes the
+  full mixed source, the fourth exterior degree and the two kinetic
+  constraints. Its use of the local analytic contracts is listed
+  separately in history. See [the mixed-source check](checks/charged.py).

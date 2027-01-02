@@ -185,7 +185,7 @@ then acts by a signed permutation. Thus the two inverse errors
 are bounded by $C_j\delta R^{82}$ and the open error with $P$
 distance moments by $C_j\delta R^{180+3P}$. Take
 $P=j-2$ and $\delta\le c_j R^{-(200+3P+j)}$.
-Decrease the cap further for fixed-ratio graph displacements.
+Decrease only the auxiliary cap further for fixed-ratio graph displacements.
 Each Gram change is linear plus quadratic in that displacement.
 Its product with the corresponding resolvent has norm below
 $1/2$ and the extra end cost can be made below $R^{-20-j}$.
@@ -194,7 +194,18 @@ injectivity, including nontrivial global ranks. A fixed total
 number of derivatives through $j+3$ gives only path powers at a
 smaller rate. The single-lattice $P_1$ factors have bounded sums
 before $R$ by the free strip and smaller rank caps, or by the
-bare block expansion. They do not change the leading open powers.
+bare block expansion. In particular at the first elimination
+the full physical face may have adjoint chord $1/60$.
+The $P_0$ and $S$ expansions both use $F$. The $P_1$ expansion
+at the bare end uses the physical $97/98$ series, with no graph
+or inherited scalar there. Each intermediate change on that
+lattice has the original face or the comparison face at every
+plaquette. Thus the single-lattice gap and the bare rank test
+continue to apply even if a mixed two-lattice tolerance is far
+smaller than $1/60$. On later eliminations both references are
+auxiliary. Choose the repair at level $s$ to satisfy the minimum
+of the caps on its two incident joints. At no point is the
+physical integration restricted by an auxiliary cap. They do not change the leading open powers.
 
 ## Stationary bounds at a change of order
 

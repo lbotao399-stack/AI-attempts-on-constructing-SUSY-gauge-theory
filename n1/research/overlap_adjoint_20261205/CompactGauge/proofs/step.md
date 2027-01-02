@@ -88,7 +88,6 @@ Keep the real scale tests fixed throughout these variations.
 In addition to the [Wilson inputs](history.md) use
 [the complex Gaussian proof §§2–4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/ff2cee93356a0647a1d9b3fce122dde99ac5a916/n1/research/overlap_adjoint_20261205/overlap_spin_gaussian_dec25.md),
 [the integrated derivatives §§2–4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/bf46735512cdf9006add96e01a032e548d3d587d/n1/research/overlap_adjoint_20261205/overlap_order_integration_dec26.md)
-and [the color estimates §4](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/a77ff35846616ae7c7b52d796c7dac6aab4981ad/n1/research/overlap_adjoint_20261205/compact_bv_sqcd_20261228/simple_flow.md)
 with the following substitutions and checks.
 
 At the bare end the constant is $u_N=6n_N^4(\beta_{\rm bare}+
@@ -203,6 +202,35 @@ open-end weights at their displacements. The directed count in
 choices. No new factor from a permutation of the partners occurs.
 The graph and path calculations use the actual reduced signed
 coordinates before these absolute bounds.
+
+In detail, take an absolute coefficient sum on $k$ input slots
+in the $4d$-component basis of the simple ideal. For each fixed
+tuple of input coordinates the sum on the tensor of open
+outputs is at most the product of its $k$ column sums. Projecting
+onto distinct slots and antisymmetrizing by ordering the slots
+does not increase this estimate. A fixed sender offers a sum
+bounded by $b_R$ over the **entire** target coordinate, list
+and orientation, with multiplicity at most three per signed
+coordinate. A receiver has no remaining free color label.
+The expansion in which $k'$ labels are open and $2p$ contract
+is bounded by the corresponding term in
+$(s_R+b_R/(u h^2)+u)^k$, $u=\sqrt{b_R}/h$,
+$k'+2p=k$, with $h=h_{s+1}$. Each legal ordered matching
+occurs in that expansion before dropping the target tests.
+Hence no $k!$ or extra trace of the identity is paid.
+If a path crosses a diagram seam its signed permutation in the
+chosen root basis has absolute column sum one. For the two
+weighted matrix sums the same sum over **all lifted paths**
+dominates the periodized one, including repeated endpoints.
+A derivative of order $m\le J_s+1$ on a product of $k$ factors
+makes at most $(1+k)^m$ assignments. If an altered derivative
+constant costs more than its unaltered one, charge the larger
+constant only on the at most $m$ affected factors. Extra path
+powers use the spare length rate, and any polynomial in $k$
+uses a fixed fraction of the gain per label. This calculation
+also applies at $J_s=J_{s+1}-1$. Results per site on a cover
+are summed over $|\mathcal O|n_s^4$ sites only when computing
+a total scalar.
 
 For a one-site sum $B$ of majorants with a spare cover exponent,
 the connected sum meeting one site with at least $m+1$ vertices
