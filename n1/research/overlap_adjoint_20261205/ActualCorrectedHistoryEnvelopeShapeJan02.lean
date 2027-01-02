@@ -102,5 +102,13 @@ def actualHistoryRegionSignEnvelopeIsoJan02 :
       (actualHistoryRegionSignEntryEnvelopeJan02 hs U cut η K r stride a) :=
   (actualHistorySymmetricSignEnvelopeIsoJan02 hs U cut η K r stride a).scale (1/2) (1/2)
 
+/-- Original half-sign price uses the true typed recursive map.
+No definitional equality of distinct numbered-power path types. -/
+def actualHistoryRegionSignMasterPriceJan02(i j:SpinSite N)
+    (p:(actualOldHistorySymLiteralCumulativeSignPart432 hs U cut η K r stride a).Path i j)
+    (c d:Fin 3):ℝ :=
+  ‖(actualHistoryRegionSignEntryEnvelopeJan02 hs U cut η K r stride a).coeff i j
+    ((actualHistoryRegionSignEnvelopeIsoJan02 hs U cut η K r stride a).shape i j p) c d‖
+
 end
 end Step17Source.Occupied.Marked

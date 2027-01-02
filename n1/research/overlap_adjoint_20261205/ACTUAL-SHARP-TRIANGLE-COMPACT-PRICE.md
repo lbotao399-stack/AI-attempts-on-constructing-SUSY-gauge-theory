@@ -26,3 +26,14 @@ protected graded/small row norm, the all-depth fixed source fit, or
 the rooted positive integrated population bound. Native coimport of
 these candidates has not been replayed. The original strict finite
 Wick modules are audited separately.
+
+The selected O/C finite shape triangles are now also supplied: each
+primitive path subtype is the exact original kept master subtype,
+and its shape is refl at all three fills. The original finite
+creation/removal and physicalOpen/physicalPair constructors preserve
+three-way composition by dependent sum and product, transpose,
+adjoint, block row/column and continuation. The continuation chooses
+the same literal list-side predicate in all three banks, and the
+same direct/reversed half-sum tag. This discharges the two selected
+open and pair path shape premises, while the actual selected read
+agreement supplies numerical coefficients. Native coimport pending.

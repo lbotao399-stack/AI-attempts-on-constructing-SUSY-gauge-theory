@@ -110,21 +110,4 @@ def actualHistoryProjectionEntryEnvelopeJan02 :
   (ActualCountableColorPath.one.add
     (actualHistorySymmetricFullSignEntryEnvelopeJan02 hs U cut η K r stride a)).scale (1/2)
 
-theorem actualHistoryRegionSignEnvelopeShapeJan02 (i j:SpinSite N):
-    (actualHistoryRegionSignEntryEnvelopeJan02 hs U cut η K r stride a).Path i j =
-    (actualOldHistorySymLiteralCumulativeSignPart432 hs U cut η K r stride a).Path i j := rfl
-
-theorem actualHistoryProjectionEnvelopeShapeJan02 (i j:SpinSite N):
-    (actualHistoryProjectionEntryEnvelopeJan02 hs U cut η K r stride a).Path i j =
-    (actualOldHistorySymmetricProjectionBank432 hs U cut η K r stride a).Path i j := rfl
-
-/-- Exact finite kept master label price for the actual half
-sign, with the same centered slot/color map and keep as the
-physical resolved bank. Its path type is literally the old
-one, via the shape theorem above. -/
-def actualHistoryRegionSignMasterPriceJan02(i j:SpinSite N)
-    (p:(actualOldHistorySymLiteralCumulativeSignPart432 hs U cut η K r stride a).Path i j)
-    (c d:Fin 3):ℝ :=
-  ‖(actualHistoryRegionSignEntryEnvelopeJan02 hs U cut η K r stride a).coeff i j p c d‖
-
 end Step17Source.Occupied.Marked

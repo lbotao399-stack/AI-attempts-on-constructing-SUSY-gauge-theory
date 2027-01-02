@@ -1,3 +1,4 @@
+import ActualExplicitFiniteWickShapeTriangleJan02
 import ActualCorrectedCompactPriceAgreeJan02
 import ActualExplicitMeasuredSymmetricWickThreeJan02
 import ActualExplicitAnalyticRawSixReplayJan02
@@ -5134,8 +5135,8 @@ theorem actualExplicitMasterClassWickTriangleJan02(anchor:Key)(σ:Signature)
     (hRawσ anchor σ z') (hRepairσ anchor σ z') (hRepairσ anchor σ z') (fun _ _=>rfl) ω
 
 /-- Exact original master-retained Wick paths on two actual
-fills. The sole remaining shape receipt is the purely structural
-nine-lift triangle, with fixed same-wave raw/flat comparisons. -/
+fills. The nine-lift triangle is derived from the actual three physical
+fills, with fixed same-wave raw/flat comparisons. -/
 def actualExplicitMasterClassWickBetweenReadJan02(anchor:Key)(σ:Signature)
     (z z':(Aσ anchor σ).used→ℝ):
     ActualOldResolvedWickReadAgreement432
@@ -5144,6 +5145,31 @@ def actualExplicitMasterClassWickBetweenReadJan02(anchor:Key)(σ:Signature)
   actualExplicitMasterBetweenResolvedWickJan02 (Mwickσ anchor σ) (Hwickσ anchor σ z)
     C.spinStep.L C.cutF C.cutC keep (Hwickσ anchor σ z') (HwickBetweenσ anchor σ z z')
     (actualExplicitMasterClassWickTriangleJan02 anchor σ z z')
+
+/-- The finite original physical O/C composition is on master
+retained path subtypes; the shape on each of the nine primitives
+is exactly refl. Continuation keeps the original same-side tag. -/
+theorem actualExplicitMasterClassOpenTriangleJan02(anchor:Key)(σ:Signature)
+    (z z':(Aσ anchor σ).used→ℝ):
+    ActualFiniteShapeTriangleJan02
+      (actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalOpen
+      (actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z').physicalOpen
+      (actualExplicitMasterClassWickShapeJan02 anchor σ z').physicalOpen:=
+  actualFinitePhysicalOpenTriangleJan02 _ _ _
+    (fun _ _ _=>rfl) (fun _ _ _=>rfl) (fun _ _ _=>rfl)
+    (fun _ _ _=>rfl) (fun _ _ _=>rfl)
+    (fun _ _ _=>rfl) (fun _ _ _=>rfl)
+
+theorem actualExplicitMasterClassPairTriangleJan02(anchor:Key)(σ:Signature)
+    (z z':(Aσ anchor σ).used→ℝ):
+    ActualFiniteShapeTriangleJan02
+      (actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalPair
+      (actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z').physicalPair
+      (actualExplicitMasterClassWickShapeJan02 anchor σ z').physicalPair:=
+  actualFinitePhysicalPairTriangleJan02 _ _ _
+    (fun _ _ _=>rfl) (fun _ _ _=>rfl) (fun _ _ _=>rfl)
+    (fun _ _ _=>rfl) (fun _ _ _=>rfl)
+    (fun _ _ _=>rfl) (fun _ _ _=>rfl)
 
 /-- Exact nine labelled physical primitive weighted prices
 from the original symmetric source. The price must be supplied
@@ -12158,8 +12184,8 @@ theorem actualExplicitMasterTraceSelectedPairReadJan02(anchor:Key)(σ:Signature)
 
 /-- Same true finite original Wick selected primitive on two physical
 fills. The actual between-read supplies coefficient equality, not
-the numerical master identity field. Its remaining hypothesis is
-only the structural dependent shape triangle. -/
+the numerical master identity field. The structural dependent shape triangle is supplied by
+the actual finite original creation/removal grammar. -/
 theorem actualExplicitMasterTraceOpenPathLocalJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
     (z z':(Aσ anchor σ).used→ℝ)
@@ -12170,17 +12196,13 @@ theorem actualExplicitMasterTraceOpenPathLocalJan02(anchor:Key)(σ:Signature)
     (hLabel:(⟨i,.inl ⟨j,p⟩⟩:
       ActualExplicitAbsoluteSlotLabelJan02 (actualOldResolvedOpen432 N M WMaster).bank
         (actualOldResolvedPair432 N M WMaster).bank)∈
-      (actualExplicitGlobalOwnerTraceJan02 (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls) k).assignment)
-    (hShape:
-      (actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z').physicalOpen.shape i j
-        ((actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalOpen.shape i j p)=
-        (actualExplicitMasterClassWickShapeJan02 anchor σ z').physicalOpen.shape i j p):
+      (actualExplicitGlobalOwnerTraceJan02 (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls) k).assignment):
     (actualOldResolvedOpen432 N M (actualExplicitMasterClassWickJan02 anchor σ z)).bank.coef i j
       ((actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalOpen.shape i j p)=
     (actualOldResolvedOpen432 N M (actualExplicitMasterClassWickJan02 anchor σ z')).bank.coef i j
       ((actualExplicitMasterClassWickShapeJan02 anchor σ z').physicalOpen.shape i j p):=by
   let H:=(actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z').physicalOpen
-  rw [←hShape]
+  rw [←actualExplicitMasterClassOpenTriangleJan02 anchor σ z z' i j p]
   apply H.coeff
   intro t ht
   apply actualExplicitMasterTraceFixedRoleAgreeJan02 anchor σ ls z z' h k hk
@@ -12190,8 +12212,8 @@ theorem actualExplicitMasterTraceOpenPathLocalJan02(anchor:Key)(σ:Signature)
 
 /-- Same true finite original Wick selected primitive on two physical
 fills. The actual between-read supplies coefficient equality, not
-the numerical master identity field. Its remaining hypothesis is
-only the structural dependent shape triangle. -/
+the numerical master identity field. The structural dependent shape triangle is supplied by
+the actual finite original creation/removal grammar. -/
 theorem actualExplicitMasterTracePairPathLocalJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
     (z z':(Aσ anchor σ).used→ℝ)
@@ -12202,17 +12224,13 @@ theorem actualExplicitMasterTracePairPathLocalJan02(anchor:Key)(σ:Signature)
     (hLabel:(⟨i,.inr (.inl ⟨j,p⟩)⟩:
       ActualExplicitAbsoluteSlotLabelJan02 (actualOldResolvedOpen432 N M WMaster).bank
         (actualOldResolvedPair432 N M WMaster).bank)∈
-      (actualExplicitGlobalOwnerTraceJan02 (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls) k).assignment)
-    (hShape:
-      (actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z').physicalPair.shape i j
-        ((actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalPair.shape i j p)=
-        (actualExplicitMasterClassWickShapeJan02 anchor σ z').physicalPair.shape i j p):
+      (actualExplicitGlobalOwnerTraceJan02 (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls) k).assignment):
     (actualOldResolvedPair432 N M (actualExplicitMasterClassWickJan02 anchor σ z)).bank.coef i j
       ((actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalPair.shape i j p)=
     (actualOldResolvedPair432 N M (actualExplicitMasterClassWickJan02 anchor σ z')).bank.coef i j
       ((actualExplicitMasterClassWickShapeJan02 anchor σ z').physicalPair.shape i j p):=by
   let H:=(actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z').physicalPair
-  rw [←hShape]
+  rw [←actualExplicitMasterClassPairTriangleJan02 anchor σ z z' i j p]
   apply H.coeff
   intro t ht
   apply actualExplicitMasterTraceFixedRoleAgreeJan02 anchor σ ls z z' h k hk
@@ -12268,7 +12286,7 @@ theorem actualExplicitMasterTracePriorGroupedLocalJan02(anchor:Key)(σ:Signature
       (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls) k).prior)
     (hRange:v0.1<GlobalRoles.length)(e0:E⊕K)
     (hRole:match GlobalRoles.get ⟨v0.1,hRange⟩ with
-      | .inl e=>e0=.inl e.val
+      | .inl e=>e0=.inl e.1
       | .inr (.inr q)=>e0=.inr q
       | _=>False)
     (hPrevLocal:∀U U' q,q∈priorShape.keys→∀I B,
