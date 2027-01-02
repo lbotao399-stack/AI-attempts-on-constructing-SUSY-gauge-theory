@@ -1,0 +1,2 @@
+strength-compatible flat raw test (((0, 0, 0, 0), 0, 0), ((0, 0, 0, 0), 2, 1), ((0, 0, 0, 1), 3, 2)) L(O X)= I*(1 - I)*(39 - 11*sqrt(13))/208
+PASS exact nonzero flat Wick triple with 3 distinct colors
