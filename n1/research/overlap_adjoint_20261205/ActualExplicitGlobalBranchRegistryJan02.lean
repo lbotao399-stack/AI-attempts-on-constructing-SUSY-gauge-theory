@@ -282,5 +282,41 @@ theorem actualExplicitCompleteGlobalPriorZJan02
   · exact Finset.subset_union_left
   · exact False.elim h
 
+/-- The actual admitted global constructor never hides a
+malformed basis/marker list or a comparison coordinate absent
+from the literal original picked raw word. -/
+theorem actualExplicitCompleteGlobalBranchValidJan02
+    (I0:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)
+    (A C:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 A C)(bs:List(Bs×Bs))
+    (h:(actualExplicitCompleteGlobalBranchJan02 D SLog mult sites r Kset O L cutN read0 keys
+      W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w
+      rD rS globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+      admitted I0 cs j A C d bs).table.admissible):
+    actualOldValidBasisProvenance432 A bs∧bs.length=Roles.length∧cs.length=Roles.length∧
+      C⊆(actualOldComparisonOwnedRosterAt432 z0 regions j).value.raw.toFinset:=by
+  classical
+  unfold actualExplicitCompleteGlobalBranchJan02 at h
+  split at h
+  · assumption
+  · exact False.elim h
+
+theorem actualExplicitCompleteGlobalIncidenceExactJan02
+    (I0:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)
+    (A C:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 A C)(bs:List(Bs×Bs))
+    (hv:actualOldValidBasisProvenance432 A bs∧bs.length=Roles.length∧
+      cs.length=Roles.length∧C⊆(actualOldComparisonOwnedRosterAt432 z0 regions j).value.raw.toFinset):
+    (actualExplicitCompleteGlobalBranchJan02 D SLog mult sites r Kset O L cutN read0 keys
+      W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w
+      rD rS globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+      admitted I0 cs j A C d bs).selectedIncidence=
+      actualExplicitInputOwnerSiteReadsJan02 (actualOldLaterInheritedThreeListKey432 A C)
+      (actualOldResolvedOpen432 N M W0).bank (actualOldResolvedPair432 N M W0).bank
+      (actualOldPregraphPhysicalSlotGasKey432 DP SP mult Bset Kset O keys regionKey A C bs
+        hv.1 hv.2.1 (actualOldComparisonOwnedRosterAt432 z0 regions j) hv.2.2.2) d:=by
+  classical
+  unfold actualExplicitCompleteGlobalBranchJan02
+  rw [dif_pos hv]
+
+
 end
 end Step17Source.Occupied.Marked

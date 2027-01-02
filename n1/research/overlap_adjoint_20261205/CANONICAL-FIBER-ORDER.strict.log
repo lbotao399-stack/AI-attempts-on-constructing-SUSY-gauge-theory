@@ -1,0 +1,9 @@
+'ActualStrictCanonicalFiberOrderJan02.sortFilter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualStrictCanonicalFiberOrderJan02.wordFilter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualStrictCanonicalFiberOrderJan02.wordNodup' depends on axioms: [propext, Quot.sound]
+'ActualStrictCanonicalFiberOrderJan02.localWordOrderEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ActualStrictCanonicalFiberOrderJan02.localPhysicalInverseStrictMono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

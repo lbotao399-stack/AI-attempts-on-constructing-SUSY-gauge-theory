@@ -1,0 +1,5 @@
+Lean 4.32.0 strict sorted canonical two-list filter, sublist and original inverse StrictMono
+EXIT=0; five standard reports; no emitted warnings/errors
+e09d6993051ea5da53ebdd548350bc3e9faff75d174b76d6478a7fe2b9c57324  ActualStrictCanonicalFiberOrderJan02.lean
+3fbd2786cac97a533f0a7faa9ec90d5a354130ce4741506899c3a484137b8cad  CANONICAL-FIBER-ORDER.strict.log
+Original native key/source bridge still source-only; no hPopulation or score.

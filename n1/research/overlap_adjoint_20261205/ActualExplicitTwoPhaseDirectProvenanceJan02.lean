@@ -18,10 +18,12 @@ import ActualExplicitOwnerSelectionTraceJan02
 import ActualExplicitNativeProvenanceFiberBridgeJan02
 import ActualExplicitMasterNumericReentryJan02
 import ActualExplicitRepresentativeComponentRebindJan02
-import ActualDeterministicPostRoleSourceJan02
+import ActualDeterministicCurrentRoleSourceJan02
 import ActualExplicitLocalGuardNumericEqJan02
 import ActualExplicitUnmarkedMasterChoiceJan02
 import ActualExplicitSameTableFlatScalarJan02
+import ActualExplicitProjectedNumericLocalTermJan02
+import ActualExplicitCanonicalLocalFiberJan02
 import ActualOriginalRHSBranchTableWithMarginJan02
 import ActualCorrectedRegionalClosedScalarJan02
 import ActualCorrectedFixedSymmetricRegionJan02
@@ -1088,10 +1090,11 @@ local notation "GlobalAssign" a b=>ActualOldLaterInheritedWickAssignment432 WMas
 -- is the dependent product; no unrelated global ordinal can
 -- reproduce the same local occurrence multiple times.
 variable (NonPostSource:Key→Type)[∀k,Fintype (NonPostSource k)]
--- A numbered D/SL path key itself already fixes its original
--- postgraph scalar/word. No arbitrary independent extra source
--- label is available for either case.
-local notation "IndependentSource"=>ActualDeterministicPostSourceJan02
+-- A numbered D/SL path key and every original mandatory/current
+-- optional key fix their original numeric source on this chart.
+-- The true default's selected rare ordinal is separately retained.
+-- No arbitrary independent extra labels for these actual fixed roles.
+local notation "IndependentSource"=>ActualDeterministicCurrentPostSourceJan02
   DMn.shape SLMn.shape mult Bset Kset O NonPostSource
 local notation "PhysicalSource"=>∀k:Key,IndependentSource k
 local notation "GlobalRecipe"=>ActualExplicitPriorGuardRecipeJan02 (N:=N)(K:=K) (fun e:E=>mult (.inl e))
@@ -1395,7 +1398,7 @@ def actualExplicitGlobalOwnerTraceJan02(p:GB)(k:Key):Trace:=by
       let own:=actualOldPregraphPhysicalSlotGasKey432 DMn.shape SLMn.shape mult Bset Kset O globalOrder
         regionKey a b bs hv.1 hv.2.1 word hv.2.2
       let key:=actualOldLaterInheritedThreeListKey432 a b
-      ((List.finRange (a.card+b.card)).filter (fun i=>own (key i)=some k)).map
+      ((List.finRange (actualOldThreeListWord ([]:List (OldRawIndex N.val)) (a.sort (·≤·)) (b.sort (·≤·))).length).filter (fun i=>own (key i)=some k)).map
         (actualExplicitAbsoluteSlotLabelJan02 key
           (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank d)
     else []
@@ -2295,6 +2298,220 @@ theorem actualExplicitMasterLocalProducerArgsEqJan02(anchor:Key)(σ:Signature)(p
     actualExplicitMasterLocalFirstTraceJan02,actualExplicitMasterLocalRegionRowsJan02,
     actualExplicitMasterLocalRegionTraceJan02,actualExplicitMasterLocalIncomingBasisJan02,
     actualExplicitMasterLocalComparisonBasisJan02,actualExplicitMasterLocalAbsPathLabelsJan02,h]
+
+
+-- Numeric D and SL at Aσ, but with the exact original structural
+-- master Path types for the original numbered gas keys. Only
+-- their physical coefficients are read by the old post role.
+def actualExplicitMasterClassPostGraphJan02(anchor:Key)(σ:Signature):
+    ActualHeldPathFamily ((Aσ anchor σ).used→ℝ) NS NS:=
+  ⟨DMn.shape,fun z i j p=>
+    (actualExplicitMasterClassPhysicalGraphJan02 anchor σ).coeff z i j p⟩
+def actualExplicitMasterClassPostScalarJan02(anchor:Key)(σ:Signature):
+    ActualHeldPathFamily ((Aσ anchor σ).used→ℝ) NS NS:=
+  ⟨SLMn.shape,fun z i j p=>
+    (actualExplicitMasterClassPhysicalScalarJan02 anchor σ).coeff z i j p⟩
+
+def actualExplicitMasterLocalPhysicalPostJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ):OldInheritedExt432 M.val:=
+  actualExplicitProjectedPostProductJan02
+    (actualExplicitMasterClassPostGraphJan02 anchor σ) (actualExplicitMasterClassPostScalarJan02 anchor σ)
+    mult Bset Kset O globalOrder σ.members z
+
+local notation "LocalRoles" σ=>(globalOrder.filter (fun k=>k∈σ.members)).filterMap
+  (actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O)
+local notation "LocalDiv" anchor σ=>actualExplicitProjectedFirstDivisorJan02
+  (actualExplicitMasterClassPostGraphJan02 anchor σ) (actualExplicitMasterClassPostScalarJan02 anchor σ)
+  mult Bset Kset O globalOrder σ.members
+
+/-- Direct pointwise actual selected raw coefficient on the
+true local class. The complete local fiber receipt supplies
+the genuinely restricted dependent assignment d of exactly
+these two canonical local physical bases, not a new numerical
+matching or a guessed path label. The region Option rejects a
+malformed ordinal; actual admitted source must supply its true
+single chosen word product, proven separately. -/
+def actualExplicitMasterLocalAssignedAtJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ)
+    (χhard χint:Link N.val→ℝ→ℝ)
+    (margin:∀e z,(actualExplicitMasterCertifiedGuardOfMemberJan02 anchor σ p hp).remote e=true→
+      actualOldOccupiedIntProduct432 (Aσ anchor σ) χint
+        ((actualExplicitMasterCertifiedGuardOfMemberJan02 anchor σ p hp).Eint e) z≠0→
+      actualOldOccupiedIncomingGood432 ((Aσ anchor σ).rawNative z) v.t
+        ((actualExplicitMasterCertifiedGuardOfMemberJan02 anchor σ p hp).ESupport e)=true∧
+      actualOldOccupiedHardProduct432 (Aσ anchor σ) χhard
+        ((actualExplicitMasterCertifiedGuardOfMemberJan02 anchor σ p hp).Ehard e) z=1)
+    (odd:Mark→Bool)(out:Finset (SignedSlot NS))
+    (d:ActualOldLaterInheritedWickAssignment432 WMaster
+      (actualExplicitMasterLocalIncomingBasisJan02 anchor σ p)
+      (actualExplicitMasterLocalComparisonBasisJan02 anchor σ p))
+    (z:(Aσ anchor σ).used→ℝ):Option ℂ:=do
+  let rows←actualExplicitMasterLocalPointRegionRowsJan02 anchor σ p z
+  let Lw:=actualOldDressedCommonChartWords432 (N:=N)(M:=M) () rows
+  if hj:0<Lw.count then
+    let Wz:=actualExplicitMasterClassWickJan02 anchor σ z
+    let sh:=actualExplicitMasterClassWickShapeJan02 anchor σ z
+    let pg:=actualExplicitMasterCertifiedGuardOfMemberJan02 anchor σ p hp
+    let T:=actualOldOccupiedPhysicalGuardedPrior432 (Aσ anchor σ) (fun e:E=>mult (.inl e))
+      pg v.t χhard χint margin P z
+    let I:=ActualExplicitProvenanceChainFiberJan02.basisUnion
+      ((actualExplicitMasterLocalFirstTraceJan02 anchor σ p).map (fun t=>t.2.2))
+    some (actualOldLaterProvenanceAssignedRead432 DMn.shape SLMn.shape mult (LocalRoles σ)
+      WMaster (fun _:Unit=>Wz) (fun _ _=>False) (fun _=>sh.physicalOpen) (fun _=>sh.physicalPair)
+      Lw (fun _ _ _ _ _=>T) odd 1 (fun _=>LocalDiv anchor σ)
+      (fun _=>actualExplicitMasterLocalPhysicalPostJan02 anchor σ z)
+      I (actualExplicitMasterLocalMarkChainJan02 anchor σ p) out
+      ⟨0,hj⟩ (actualExplicitMasterLocalIncomingBasisJan02 anchor σ p)
+      (actualExplicitMasterLocalComparisonBasisJan02 anchor σ p) d
+      (actualExplicitMasterLocalBasisChainJan02 anchor σ p) ())
+  else none
+
+
+-- Exact admitted global physical sender/input owner and local
+-- absolute-labeled fiber. Every numerical witness comes from
+-- the original complete branch, not a new matching search.
+local notation "ga" p=>p.1.2.1.2.1
+local notation "gc" p=>p.1.2.1.2.2.1
+local notation "gd" p=>p.1.2.1.2.2.2.1
+local notation "gbs" p=>List.ofFn p.1.2.1.2.2.2.2
+local notation "gcs" p=>List.ofFn p.1.2.2
+local notation "gj" p=>p.1.2.1.1
+local notation "gword" p=>actualOldComparisonOwnedRosterAt432 () regionsM (gj p)
+local notation "gkey" p=>actualOldLaterInheritedThreeListKey432 (ga p) (gc p)
+
+theorem actualExplicitMasterGlobalBranchValidJan02(p:GB)(hp:(GlobalTable p).table.admissible):
+    actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset:=by
+  unfold actualExplicitTrueGlobalMasterRecordJan02 at hp
+  exact actualExplicitCompleteGlobalBranchValidJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+    masterRead0 globalOrder WMaster () regionsM regionKey MasterMandatory MasterOptional
+    (MasterPriorOrbitOf p) (MasterPriorWithOrbitSupport p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p)) wMaster
+    rGraphMaster rScalarMaster (fun k=>globalReads k++MasterScalarRootRead k++
+      MasterWholeSiteReads p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k)
+    globalRaw globalCoarse priorRead MasterComparisonRead RF RC C.forest xiF xiC cF cC
+    (fun _ _ _ _ _ _ _=>globalAdmitted p.1.1 IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2)
+    IGlobal (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) hp
+
+def actualExplicitMasterGlobalSlotOwnJan02(p:GB)(hp:(GlobalTable p).table.admissible):=
+  let hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
+  actualOldPregraphPhysicalSlotGasKey432 DMn.shape SLMn.shape mult Bset Kset O
+    globalOrder regionKey (ga p) (gc p) (gbs p) hv.1 hv.2.1 (gword p) hv.2.2.2
+local notation "gown" p hp=>actualExplicitMasterGlobalSlotOwnJan02 p hp
+local notation "glabel" p i=>actualExplicitAbsoluteSlotLabelJan02 (gkey p)
+  (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank (gd p) i
+
+theorem actualExplicitMasterGlobalSlotCoverJan02(p:GB)(hp:(GlobalTable p).table.admissible)
+    (i:Fin (actualOldThreeListWord ([]:List (OldRawIndex N.val))
+      ((ga p).sort (·≤·)) ((gc p).sort (·≤·))).length):
+    ∃k∈globalOrder,gown p hp (gkey p i)=some k:=by
+  let hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
+  apply actualOldPregraphPhysicalSlotGasKey_cover432 DMn.shape SLMn.shape mult Bset Kset O
+    globalOrder regionKey (ga p) (gc p) (gbs p) hv.1 hv.2.1 (gword p) hv.2.2.2
+    (fun r=>hAll _) i
+  have h:= (actualExplicitCanonicalOldKeyRangeJan02 (ga p) (gc p) (gkey p i)).mp ⟨i,rfl⟩
+  rcases h with ⟨a,ha,he⟩|⟨b,hb,he⟩
+  · exact Or.inl ⟨⟨a,ha⟩,he⟩
+  · exact Or.inr ⟨⟨b,hb⟩,he⟩
+
+theorem actualExplicitMasterTraceAssignmentsExactJan02(p:GB)(hp:(GlobalTable p).table.admissible)
+    (k:Key):
+    (actualExplicitGlobalOwnerTraceJan02 p k).assignment=
+      ((List.finRange (actualOldThreeListWord ([]:List (OldRawIndex N.val))
+        ((ga p).sort (·≤·)) ((gc p).sort (·≤·))).length).filter
+          (fun i=>gown p hp (gkey p i)=some k)).map (fun i=>glabel p i):=by
+  have hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
+  unfold actualExplicitGlobalOwnerTraceJan02 actualExplicitMasterGlobalSlotOwnJan02
+  dsimp only
+  rw [dif_pos ⟨hv.1,hv.2.1,hv.2.2.2⟩]
+
+/-- Exact absolute label membership from the complete actual
+member-key projection. This removes all outside ordinals but
+keeps original physical key/path and true owning key. -/
+theorem actualExplicitMasterLocalAbsMemJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ)
+    (v:ActualExplicitAbsoluteSlotLabelJan02
+      (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank):
+    v∈actualExplicitMasterLocalAbsPathLabelsJan02 anchor σ p↔
+      ∃i k,k∈σ.members∧
+        gown p (Finset.mem_filter.mp hp).2.1 (gkey p i)=some k∧glabel p i=v:=by
+  classical
+  unfold actualExplicitMasterLocalAbsPathLabelsJan02 actualExplicitLocalSourceProjectionJan02
+  simp only [List.flatMap_map,Function.comp_def,List.mem_flatMap,List.mem_filter]
+  simp_rw [actualExplicitMasterTraceAssignmentsExactJan02 p (Finset.mem_filter.mp hp).2.1]
+  simp only [List.mem_map,List.mem_filter,List.mem_finRange,true_and]
+  constructor
+  · rintro ⟨k,⟨_,hk⟩,i,ho,he⟩
+    exact ⟨i,k,by simpa using hk,by simpa using ho,he⟩
+  · rintro ⟨i,k,hk,ho,he⟩
+    exact ⟨k,⟨hAll k,by simpa using hk⟩,i,by simpa using ho,he⟩
+
+theorem actualExplicitMasterLocalAbsRestrictJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ)(v)
+    (hv:v∈actualExplicitMasterLocalAbsPathLabelsJan02 anchor σ p):
+    ∃i,glabel p i=v:=by
+  obtain ⟨i,k,hk,ho,he⟩:=(actualExplicitMasterLocalAbsMemJan02 anchor σ p hp v).mp hv
+  exact ⟨i,he⟩
+
+theorem actualExplicitMasterLocalAbsNoRawJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ)(v)
+    (hv:v∈actualExplicitMasterLocalAbsPathLabelsJan02 anchor σ p):
+    ∃s,v.1=.inr (.inl s)∨v.1=.inr (.inr s):=by
+  obtain ⟨i,hi⟩:=actualExplicitMasterLocalAbsRestrictJan02 anchor σ p hp v hv
+  have he:= (actualExplicitCanonicalOldKeyRangeJan02 (ga p) (gc p) (gkey p i)).mp ⟨i,rfl⟩
+  rcases he with ⟨a,ha,hk⟩|⟨b,hb,hk⟩
+  · exact ⟨a,Or.inl ((congrArg Sigma.fst hi).symm.trans hk)⟩
+  · exact ⟨b,Or.inr ((congrArg Sigma.fst hi).symm.trans hk)⟩
+
+/-- A true physical send cannot leave its actual completed
+component. The same original target-site token is present
+at both the sender's and acceptor's original owner. -/
+theorem actualExplicitMasterGlobalSendClosureJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ)(i j)(path)
+    (hi:glabel p i∈actualExplicitMasterLocalAbsPathLabelsJan02 anchor σ p)
+    (hd:gd p i=.inr (.inl ⟨j,path⟩)):
+    glabel p j∈actualExplicitMasterLocalAbsPathLabelsJan02 anchor σ p:=by
+  let ha:=(Finset.mem_filter.mp hp).2.1
+  obtain ⟨u,k,hk,hok,he⟩:=(actualExplicitMasterLocalAbsMemJan02 anchor σ p hp _).mp hi
+  have hui:=actualExplicitAbsoluteSlotLabelInputInjJan02 (gkey p)
+    (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
+    (gd p) u i he
+  subst u
+  obtain ⟨s,hs,hos⟩:=actualExplicitMasterGlobalSlotCoverJan02 p ha j
+  have hinc:(GlobalTable p).selectedIncidence=
+      actualExplicitInputOwnerSiteReadsJan02 (gkey p)
+        (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
+        (gown p ha) (gd p):=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02
+    apply actualExplicitCompleteGlobalIncidenceExactJan02
+    exact actualExplicitMasterGlobalBranchValidJan02 p ha
+  have hr:=actualExplicitGlobalSelectedSendJoinJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+    globalOrder (GlobalTable p) ha k s (actualExplicitInputPhysicalSiteJan02 (gkey p j))
+    (by rw [hinc]; exact actualExplicitSendOwnerTargetMemJan02 _ _ _ _ _ i j k hok path hd)
+    (by rw [hinc]; exact actualExplicitInputOwnerSiteMemJan02 _ _ _ _ _ j s hos)
+  have hsig:=(Finset.mem_filter.mp hp).2.2.2
+  have hk':k∈actualExplicitGlobalComponentKeysJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+    globalOrder (GlobalTable p) anchor:=by
+    simpa [actualExplicitGlobalComponentSignatureJan02] using
+      (show k∈(actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor).members from hsig.symm ▸ hk)
+  have hs':s∈σ.members:=by
+    rw [←hsig]
+    apply (actualSelectedGasComponent_mem _ _ _ _ _ _ _ _).mpr
+    exact ((actualSelectedGasComponent_mem _ _ _ _ _ _ _ _).mp hk').trans hr
+  exact (actualExplicitMasterLocalAbsMemJan02 anchor σ p hp _).mpr ⟨j,s,hs',hos,rfl⟩
+
+/-- The original actual local path assignment now comes from
+the admitted completed graph and its unique canonical fiber;
+no externally supplied numerical d. -/
+def actualExplicitMasterActualLocalAssignmentJan02(anchor:Key)(σ:Signature)(p:GB)(hp:p∈Group anchor σ):
+    ActualOldLaterInheritedWickAssignment432 WMaster
+      (actualExplicitMasterLocalIncomingBasisJan02 anchor σ p)
+      (actualExplicitMasterLocalComparisonBasisJan02 anchor σ p):=
+  actualExplicitCanonicalLocalAssignmentJan02 WMaster (ga p) (gc p) (gd p)
+    (actualExplicitMasterLocalAbsPathLabelsJan02 anchor σ p)
+    (actualExplicitMasterLocalAbsRestrictJan02 anchor σ p hp)
+    (actualExplicitMasterLocalAbsNoRawJan02 anchor σ p hp)
+    (actualExplicitMasterGlobalSendClosureJan02 anchor σ p hp)
 
 
 end ActualGlobalMaster
