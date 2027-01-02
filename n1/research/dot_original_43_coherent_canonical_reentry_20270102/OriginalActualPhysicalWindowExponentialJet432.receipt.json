@@ -1,0 +1,17 @@
+{
+  "coherentPlanSHA256": "160aa2356809e208fe97d27799d707a83776ddc4af0a5f7acf91ef36c3361872",
+  "directImportObjects": {
+    "ActualOldNativeInverseShellUnified432": "febe0b7567e9737c38ec0a0837bc5f7521cfff2b36e0456b78ae72a0d22f2ac7",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+    "OriginalActualPhysicalWindowJet432": "bb5de325848192f44777473b409be60893357ab64c23e3906b2855d4bcc3af4e"
+  },
+  "exit": 0,
+  "externalAncestrySHA256": "9b9eba449bc636a4dbf0283101fca8793198cb8aef02f5c77e8a6e845568911f",
+  "externalPinManifestSHA256": "7cae65efaea9f98ff7e4eb968c9eec30a606f2deac021f6770a4e4f7b29e418a",
+  "logSHA256": "181f32d5ff8e3996b0a05dbc43b3275e0a97fb94270e71b791eed5ced7e8094e",
+  "module": "OriginalActualPhysicalWindowExponentialJet432",
+  "objectSHA256": "e2789870d0b6fe68310e6e191385031c530e6ed5786d306e3911dc071e08f68c",
+  "reusePinManifestSHA256": "4f73be99b91ea1bf40da5f69eb45e28a531823c4182eeb1116cbc3bbdaa5a367",
+  "sourceSHA256": "3cf2b82a2f4a5cfad0870dcaf1bb61f1be3f2a3a0dd912a34c0ce6e07eda9a6e",
+  "wallSeconds": 21.177053154999157
+}

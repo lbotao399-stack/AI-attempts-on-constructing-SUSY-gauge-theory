@@ -1,0 +1,10 @@
+'XuGap.OriginalActualInverseOrderConstant432.erase_markCount' depends on axioms: [propext]
+'XuGap.OriginalActualInverseOrderConstant432.erase_strikeWord' depends on axioms: [propext]
+'XuGap.OriginalActualInverseOrderConstant432.erase_signedStrike' depends on axioms: [propext]
+'XuGap.OriginalActualInverseOrderConstant432.erase_inverseWords' depends on axioms: [propext, Quot.sound]
+'XuGap.OriginalActualInverseOrderConstant432.erase_chainPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualInverseOrderConstant432.actual_inverse_constant_order_only' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,10 @@
+'XuGap.ActualSelectedWindowMean851.actualMeanResidualIdentity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOriginalSelectedMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualRowVectorBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualSelectedWindowMean851.actualOriginalMeanResidualBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

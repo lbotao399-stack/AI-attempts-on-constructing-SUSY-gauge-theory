@@ -1,0 +1,18 @@
+'XuGap.OriginalActualMixedWindowExterior432.fullPrecisionJet_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedWindowExterior432.fullPrecisionJet_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedWindowExterior432.mixedWindowColumn_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedWindowExterior432.mixedWindowColumn_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedWindowExterior432.mixedExteriorDefect_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedWindowExterior432.mixedExteriorDefect_curve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

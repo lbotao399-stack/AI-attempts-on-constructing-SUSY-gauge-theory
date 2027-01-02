@@ -1,0 +1,16 @@
+{
+  "coherentPlanSHA256": "160aa2356809e208fe97d27799d707a83776ddc4af0a5f7acf91ef36c3361872",
+  "directImportObjects": {
+    "ActualOldNativeSelectedCovarianceUnified432": "2863d53ec4839f39ad59860c01985f673c685676e089f83feaf1f6173204f615",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+  },
+  "exit": 0,
+  "externalAncestrySHA256": "9b9eba449bc636a4dbf0283101fca8793198cb8aef02f5c77e8a6e845568911f",
+  "externalPinManifestSHA256": "7cae65efaea9f98ff7e4eb968c9eec30a606f2deac021f6770a4e4f7b29e418a",
+  "logSHA256": "afb3374cf812683a218d48657ba2a8b653c3588dad5bd3ae6f8a01a6167ace21",
+  "module": "OriginalActualSelectedWindowMean851",
+  "objectSHA256": "317fa4133781002cf7c60de3c4ee7946f2d8f743878bc3d807ec9b1df2ba06cc",
+  "reusePinManifestSHA256": "4f73be99b91ea1bf40da5f69eb45e28a531823c4182eeb1116cbc3bbdaa5a367",
+  "sourceSHA256": "5c572b4d3b9ba51a40b1653d0aa8eea174f38a7e6f13750059fd5852a367bc99",
+  "wallSeconds": 34.99044971600233
+}

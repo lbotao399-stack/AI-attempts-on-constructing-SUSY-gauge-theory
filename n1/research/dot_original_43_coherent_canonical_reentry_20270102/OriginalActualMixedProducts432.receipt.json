@@ -1,0 +1,16 @@
+{
+  "coherentPlanSHA256": "160aa2356809e208fe97d27799d707a83776ddc4af0a5f7acf91ef36c3361872",
+  "directImportObjects": {
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+    "OriginalActualMixedPhysicalRowsBudget432": "7fecb9ca1cd90312d7b0e25414dbd9fd61e0ffa332394befe7eded9ad03cacc0"
+  },
+  "exit": 0,
+  "externalAncestrySHA256": "9b9eba449bc636a4dbf0283101fca8793198cb8aef02f5c77e8a6e845568911f",
+  "externalPinManifestSHA256": "7cae65efaea9f98ff7e4eb968c9eec30a606f2deac021f6770a4e4f7b29e418a",
+  "logSHA256": "33af3e67cff7df1aa4d2608af9b21435ee74cb94dc5f1cbf8927159496d2201e",
+  "module": "OriginalActualMixedProducts432",
+  "objectSHA256": "df1b2f8358ab5dbf92ae659b4030ba099a7666d1d0e1a3fa65417932c457be44",
+  "reusePinManifestSHA256": "4f73be99b91ea1bf40da5f69eb45e28a531823c4182eeb1116cbc3bbdaa5a367",
+  "sourceSHA256": "8aca7276e90392630ca992d6866fc5552e218c3038454a777e254f108497ad91",
+  "wallSeconds": 40.52304442500463
+}

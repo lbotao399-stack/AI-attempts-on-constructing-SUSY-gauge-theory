@@ -1,0 +1,4 @@
+'XuGap.OriginalActualMeanResidualDerivative432.mulVec_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.OriginalActualMeanResidualDerivative432.actual_mean_residual_derivative_rare_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

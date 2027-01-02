@@ -1,0 +1,3 @@
+'XuGap.OriginalActualMixedCovDefectPrice432.actual_mixed_cov_defect_rare_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,6 @@
+'XuGap.OriginalActualMixedProductsPositive432.physicalCap_split_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.OriginalActualMixedProductsPositive432.actual_mixed_positive_matrix_product_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
