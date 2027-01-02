@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/target_many_fields_20261231/research/OriginalOffcapInheritedThreeListPair948.lean",
+  "tracked_source_git_blob": "16d991d8a13876d9fd1040f2511ddb31155aaf94",
+  "scope": "Exact tracked original offcap inherited pair price, CAR, orientation and continued send/accept price. Sequential original native module replay, not full actual compiler.",
+  "source_sha256": "8c198e290b079e6241a6e97d17c7a279a06a146fd68d2107f4df37db2142b9c9",
+  "log_sha256": "96766cfcf77c74169fb6a1a73a0f084ae0bbfa92bbc784fa95259bc22e8c00dd",
+  "axiom_reports": 7,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}
