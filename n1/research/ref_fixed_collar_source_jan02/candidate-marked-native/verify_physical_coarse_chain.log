@@ -1,0 +1,5 @@
+path length 1 cumulative orientation cases 16
+path length 2 cumulative orientation cases 80
+path length 3 cumulative orientation cases 336
+all exact path orientations, raw-field color contractions, flat involution jets passed
+additional independent triple raw word check passed
