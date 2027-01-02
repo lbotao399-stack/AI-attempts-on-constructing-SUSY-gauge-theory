@@ -74,10 +74,10 @@ local notation "Wit"=>taxV X.p KcV V_
 local notation "PW"=> grain_q X.p.B X.p.order X.p.power γ' c
 variable {Hh Kk:ℝ}(h_:Kk ≤Hh)(kK:1 ≤Kk)(Z_ : ScaledV (stampY Hh Kk) (tolQ X.p) V_ c x γ' KcV)
 include uQ Z_ kK h_
-lemma frost_Q (o:Seat (mid N B))(i:Finset Ωq)(m:ℕ)(p:ℝ)(h:∀ j∈i,Palot.outC m j ∧ p≤ stampY Hh Kk j) : p*tallB (fun j:Aura (mid N B)=>∑ t∈i,Wit j t) X.p.B (tolQ X.p).supportExponent o ≤ PW m:=by
+lemma frostEven (o:Seat (mid N B))(i:Finset Ωq)(m:ℕ)(p:ℝ)(h:∀ j∈i,Palot.outC m j ∧ p≤ stampY Hh Kk j) : p*tallB (fun j:Aura (mid N B)=>∑ t∈i,Wit j t) X.p.B (tolQ X.p).supportExponent o ≤ PW m:=by
  let U:= Xm; let H:= Wit
  have hx(v):0≤ stampY (S:=S) (r:=r) Hh Kk v:= zero_le_one.trans (shelfX v _ _ (kK.trans h_) kK)
- have hv:= tax_v V F Z M P_ w' V_ ε' D_ ht KcV F' Pinc
+ have hv:= taxEven V F Z M P_ w' V_ ε' D_ ht KcV F' Pinc
  unfold tallB; let f':=univ.filter fun q:Aura (mid N B)=>o∈ q.val; let P':=U.supportExponent
  let L:=univ.filter fun i:Ωq=> Palot.outC m i; let Wv(q:Ωq):= stampY Hh Kk q
  let Tx(v:Ωq):=Wv v*(∑ j∈f',H j v * Trees.currency X.p.B P' j.val)
@@ -106,11 +106,11 @@ private lemma split_T : fallow S r ⊆ cold_a S r 0 Hh Kk Hh ∪ cold_a S r 1 Hh
 include Pinc ht
 include uQ Z_ kK h_
 set_option maxHeartbeats 1350000 in
-lemma wintry_q (o:Seat (mid N B)): tallB (fun j:Aura (mid N B)=>∑ t∈ fallow S r,Wit j t) X.p.B (tolQ X.p).supportExponent o ≤ tilt_Q X.p.B X.p.order X.p.power γ' c Hh Kk:=by
+lemma wintryEven (o:Seat (mid N B)): tallB (fun j:Aura (mid N B)=>∑ t∈ fallow S r,Wit j t) X.p.B (tolQ X.p).supportExponent o ≤ tilt_Q X.p.B X.p.order X.p.power γ' c Hh Kk:=by
  let u:=PW; let T:=fallow S r; let A(m:ℕ)(p:ℝ):=cold_a S r m Hh Kk p; let W:= Wit
  let F_(m:ℕ)(p:ℝ)(j:Aura (mid N B)):=∑ i∈ A m p,W j i
- have hP:=tax_v V F Z M P_ w' V_ ε' D_ ht KcV F' Pinc
- have hT (m p): p*tallB (F_ m p) X.p.B (tolQ X.p).supportExponent o ≤ u m:=frost_Q V F Z M P_ w' V_ ε' D_ ht uQ KcV F' Pinc h_ kK Z_ _ (A m p) _ p (fun i v=>(mem_filter.mp v).2)
+ have hP:=taxEven V F Z M P_ w' V_ ε' D_ ht KcV F' Pinc
+ have hT (m p): p*tallB (F_ m p) X.p.B (tolQ X.p).supportExponent o ≤ u m:=frostEven V F Z M P_ w' V_ ε' D_ ht uQ KcV F' Pinc h_ kK Z_ _ (A m p) _ p (fun i v=>(mem_filter.mp v).2)
  let rayP (p:Aura (mid N B)→ℝ):=tallB p X.p.B (tolQ X.p).supportExponent o -- replace
  have he(m)(p:ℝ)(h:0<p): rayP (F_ m p) ≤ p⁻¹*u m:=by rw [inv_mul_eq_div]; exact (le_div_iff₀ h).mpr ((mul_comm ..).trans_le (hT m p))
  have hz:= hT 2 1; rw [one_mul] at hz
