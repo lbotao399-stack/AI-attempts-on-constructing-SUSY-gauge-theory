@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/u04_actual_generated_finite_wick_base_owner432_20261230/OriginalActualWickUniqueness851.lean",
+  "tracked_source_git_blob": "8e71329bad7f5b2aac8862a9609155d5436314ea",
+  "scope": "Exact tracked original Wick recurrence uniqueness, pair order, decoration injectivity. Sequential original native module replay, not full actual compiler.",
+  "source_sha256": "c14d37682b4f7fd5ee445eb823b3602cf91b697c3bf87382f1ff51af75015163",
+  "log_sha256": "dbd21e8681a693b1cddfb8d8a035d505d57a922aba47d0462b693ae70d445ae0",
+  "axiom_reports": 13,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}
