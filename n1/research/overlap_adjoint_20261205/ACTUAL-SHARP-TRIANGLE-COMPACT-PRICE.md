@@ -55,3 +55,15 @@ squaring. Otherwise every current role would read the fourth
 power and change the original transition, even with the same
 plateau and zero support. This is a source correction before a
 fresh fit, not a silent replacement of a fitted physical law.
+
+The actual static original nine-price transport factory of the
+physical lane (2f54cfd206...) now enters the direct joint-output
+mass receiver. This supplies the previous primitiveTransport
+field from the already generated uniform block prices:
+positive entrywise replay for history P0/P1/H and projected Gin,
+actual grouped raw/flat E and ends, original B/Z/KT/M0 typed
+path grammar, and the genuine same-fill identity from the
+three-way triangle at zero. All nine transport maps are the
+same actual Hwick path maps. This remains native source-only,
+and no sharp small weighted row/root estimate is inferred from
+merely finite compact block prices.
