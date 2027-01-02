@@ -20,13 +20,14 @@ PINS = {
     COVERAGE / "coverage.py": "ed17294952f33941f3defd613e2296071bca000aa7b8416ffecebe190e9a29b3",
     COVERAGE / "CLAUSES.tsv": "d5f865d2737236a3b11e0ef16d42338e9c84b3342eea2064428141246638dbff",
     COVERAGE / "witnesses.tsv": "44d85fd2a0b1f687221a118f7c388e7d747d7aeac2d69951fe9ba7c3a5c32c6a",
-    HERE / "scope.tsv": "719d02ecb8caab5db709bbcd7c88660935ddd4c794daa0e11e7a810ae4cccb20",
-    HERE / "verify.py": "8bc7b88430f87612c1706de18fe80dc8c4d8e940b10cced09216aee21924090b",
-    HERE / "receipt.txt": "c29d33a5f42ecdd86b0441ceb69ee8151bdbba65e23d6c7b6a107bb0629a7348",
+    HERE / "scope.tsv": "b69d33ab20c9916b7896055cb8454e66b01e21e316acd3af36fc24d8388a72f2",
+    HERE / "verify.py": "9afc07439672c76796370d8d3ac78ee01ae55da8129c03d18bec7fa1fb446904",
+    HERE / "receipt.txt": "27f37bfef05f2c617f37a7f7bb20789e3921695ffb372e9ecec532ac6d991e2b",
 }
 # Only the following suppliers and scope assignments have been inspected.
 # No declaration discovery, file count or imported result can promote a gate.
 CONNECTED = {
+    "C10": ("proveJointLaw",),
     "C06": ("proveIterationLaw",),
     "C05": ("proveBlockingLaw",),
     "C08": ("proveMassEndpoint",),
@@ -104,6 +105,7 @@ def scope(clauses):
     proof += "\n" + (HERE / "Su2Mass/Proof.lean").read_text()
     proof += "\n" + (HERE / "Su2Construction/Blocking.lean").read_text()
     proof += "\n" + (HERE / "Su2Construction/Iteration.lean").read_text()
+    proof += "\n" + (HERE / "Su2Construction/Joint.lean").read_text()
     require(not (CONNECTED.keys() & COMPONENTS.keys()), "ambiguous scope")
     reviewed = {**CONNECTED, **COMPONENTS}
     replay = (HERE / "Replay.lean").read_text()
@@ -156,6 +158,14 @@ def scope(clauses):
                  "conditional_change", "current_read", "divergence", "marked_change", "marked_ward",
                  "final_ward"):
         require(f"`XuGap.Su2Construction.Block.{name}," in replay, name)
+    for name in ("proveExteriorLaw", "proveGaussianLaw", "proveDensityLaw", "proveSourceLaw",
+                 "proveRescalingLaw", "exterior_separates", "exterior_mul", "uniform_separates",
+                 "uniform_mul", "uniform_haar", "gaussian_contraction", "reference_ordered",
+                 "transfer", "strict_radius", "conditional_bound", "tagged_bound", "push_physical",
+                 "push_cost", "original", "actual_physical", "gauge_bound", "sharp_cost",
+                 "loaded_physical", "recorded_physical", "complete_fiber", "complete_tower",
+                 "back_chart", "degree_loss", "pair_matrix"):
+        require(f"`XuGap.Su2Construction.Joint.{name}," in replay, name)
     return mapped
 
 
@@ -190,8 +200,8 @@ def audit():
     receipt = (HERE / "receipt.txt").read_text()
     digest = hashlib.sha256((HERE / "sources.json").read_bytes()).hexdigest()
     require(receipt.rstrip().endswith("source lock " + digest), "wrong replayed sources")
-    require("the kernel accepts XuGap.Su2Construction.iteration_construction : "
-            "XuGap.Su2Construction.IterationConstruction" in receipt, "no replay")
+    require("the kernel accepts XuGap.Su2Construction.joint_construction : "
+            "XuGap.Su2Construction.JointConstruction" in receipt, "no replay")
     w, clauses, checked = population()
     _, baseline = calculate(w, clauses, checked, set(), set())
     require(baseline == Fraction(53, 24), "baseline")

@@ -154,9 +154,9 @@ def replay (newConstants : Std.HashMap Name ConstantInfo) (env : Kernel.Environm
 end Lean.KReplay
 open Lean System
 
-def theoremName := `XuGap.Su2Construction.iteration_construction
-def entry := `Su2Construction.Iteration
-def statement := `XuGap.Su2Construction.IterationConstruction
+def theoremName := `XuGap.Su2Construction.joint_construction
+def entry := `Su2Construction.Joint
+def statement := `XuGap.Su2Construction.JointConstruction
 def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statement,
   `Su2Construction.Hits, `Su2Construction.CollarTerms, `Su2Construction.HaarStatement,
   `Su2Construction.Range, `Su2Construction.LocalStatement,
@@ -250,7 +250,31 @@ def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statemen
   `Su2Iteration.Remainder,
   `Su2Iteration.Transported,
   `Su2Iteration.Statement,
-  `Su2Construction.IterationStatement]
+  `Su2Construction.IterationStatement,
+  `Su2Construction.DressOperator,
+  `Su2Joint.Factors,
+  `Su2Joint.Atomic,
+  `Su2Joint.Haar,
+  `Su2Joint.Uniform,
+  `Su2Joint.Noise,
+  `Su2Joint.Contraction,
+  `Su2Joint.Tags,
+  `Su2Joint.SquareRoot,
+  `Su2Joint.Conditional,
+  `Su2Joint.Reference,
+  `Su2Joint.RelativeKet,
+  `Su2Joint.Borel,
+  `Su2Joint.Image,
+  `Su2Joint.Initial,
+  `Su2Joint.Embedding,
+  `Su2Joint.Extraction,
+  `Su2Joint.TaggedFiber,
+  `Su2Joint.Sources,
+  `Su2Joint.SourceHit,
+  `Su2Joint.SourceDensity,
+  `Su2Joint.ReverseChain,
+  `Su2Joint.Statement,
+  `Su2Construction.JointStatement]
 def suppliers := [
   (`XuGap.Su2Construction.provePrescription, `Su2Construction.Finite),
   (`XuGap.Su2Construction.proveCompactGauge, `Su2Construction.Finite),
@@ -399,7 +423,83 @@ def suppliers := [
   (`XuGap.Su2Construction.Block.marked_change, `Su2Iteration.Transported),
   (`XuGap.Su2Construction.Block.marked_ward, `Su2Iteration.Transported),
   (`XuGap.Su2Construction.Block.final_ward, `Su2Iteration.Transported),
-  (`XuGap.Su2Construction.proveIterationLaw, `Su2Construction.Iteration)]
+  (`XuGap.Su2Construction.proveIterationLaw, `Su2Construction.Iteration),
+  (`XuGap.Su2Construction.iteration_construction, `Su2Construction.Iteration),
+  (`XuGap.Su2Construction.Joint.complete_fiber, `Su2Joint.AllSources),
+  (`XuGap.Su2Construction.Joint.complete_tower, `Su2Joint.AllSources),
+  (`XuGap.Su2Construction.Joint.decomposable, `Su2Joint.Atomic),
+  (`XuGap.Su2Construction.Joint.nonnegative, `Su2Joint.Atomic),
+  (`XuGap.Su2Construction.Joint.center_word, `Su2Joint.Centered),
+  (`XuGap.Su2Construction.Joint.center_cost, `Su2Joint.Centered),
+  (`XuGap.Su2Construction.Joint.bump_bound, `Su2Joint.Collar),
+  (`XuGap.Su2Construction.Joint.collar_bound, `Su2Joint.Collar),
+  (`XuGap.Su2Construction.Joint.gauge_bound, `Su2Joint.Collar),
+  (`XuGap.Su2Construction.Joint.loaded_physical, `Su2Joint.Complete),
+  (`XuGap.Su2Construction.Joint.complete_cost, `Su2Joint.Complete),
+  (`XuGap.Su2Construction.Joint.conditional_bound, `Su2Joint.Conditional),
+  (`XuGap.Su2Construction.Joint.tagged_bound, `Su2Joint.Conditional),
+  (`XuGap.Su2Construction.Joint.gaussian_contraction, `Su2Joint.Contraction),
+  (`XuGap.Su2Construction.Joint.supporting, `Su2Joint.Dual),
+  (`XuGap.Su2Construction.Joint.tag_embedding, `Su2Joint.Embedding),
+  (`XuGap.Su2Construction.Joint.tagged_coefficient, `Su2Joint.Extraction),
+  (`XuGap.Su2Construction.Joint.push_physical, `Su2Joint.Image),
+  (`XuGap.Su2Construction.Joint.push_cost, `Su2Joint.Image),
+  (`XuGap.Su2Construction.Joint.tagged_cost, `Su2Joint.Image),
+  (`XuGap.Su2Construction.Joint.tower_cost, `Su2Joint.Image),
+  (`XuGap.Su2Construction.Joint.tower_physical, `Su2Joint.Image),
+  (`XuGap.Su2Construction.Joint.extensive, `Su2Joint.Image),
+  (`XuGap.Su2Construction.Joint.exact_read, `Su2Joint.Initial),
+  (`XuGap.Su2Construction.Joint.actual_physical, `Su2Joint.Initial),
+  (`XuGap.Su2Construction.Joint.multiply_physical, `Su2Joint.Initial),
+  (`XuGap.Su2Construction.Joint.multiply_cost, `Su2Joint.Initial),
+  (`XuGap.Su2Construction.Joint.exterior_one, `Su2Joint.Norm),
+  (`XuGap.Su2Construction.Joint.exterior_gen, `Su2Joint.Norm),
+  (`XuGap.Su2Construction.Joint.exterior_add, `Su2Joint.Norm),
+  (`XuGap.Su2Construction.Joint.exterior_mul, `Su2Joint.Norm),
+  (`XuGap.Su2Construction.Joint.exterior_scale, `Su2Joint.Norm),
+  (`XuGap.Su2Construction.Joint.exterior_separates, `Su2Joint.Norm),
+  (`XuGap.Su2Construction.Joint.difference_norm, `Su2Joint.Pencil),
+  (`XuGap.Su2Construction.Joint.difference_small, `Su2Joint.Pencil),
+  (`XuGap.Su2Construction.Joint.all_mass, `Su2Joint.Price),
+  (`XuGap.Su2Construction.Joint.sharp_cost, `Su2Joint.Price),
+  (`XuGap.Su2Construction.Joint.tower_actual_cost, `Su2Joint.Price),
+  (`XuGap.Su2Construction.Joint.proveExteriorLaw, `Su2Joint.Proof),
+  (`XuGap.Su2Construction.Joint.proveGaussianLaw, `Su2Joint.Proof),
+  (`XuGap.Su2Construction.Joint.proveDensityLaw, `Su2Joint.Proof),
+  (`XuGap.Su2Construction.Joint.proveSourceLaw, `Su2Joint.Proof),
+  (`XuGap.Su2Construction.Joint.proveRescalingLaw, `Su2Joint.Proof),
+  (`XuGap.Su2Construction.Joint.spread_energy, `Su2Joint.Radius),
+  (`XuGap.Su2Construction.Joint.strict_radius, `Su2Joint.Radius),
+  (`XuGap.Su2Construction.Joint.radius_two, `Su2Joint.Radius),
+  (`XuGap.Su2Construction.Joint.reference_ordered, `Su2Joint.Reference),
+  (`XuGap.Su2Construction.Joint.reference_unit, `Su2Joint.Reference),
+  (`XuGap.Su2Construction.Joint.reference_pair, `Su2Joint.Reference),
+  (`XuGap.Su2Construction.Joint.stationary, `Su2Joint.Reference),
+  (`XuGap.Su2Construction.Joint.original, `Su2Joint.RelativeKet),
+  (`XuGap.Su2Construction.Joint.row_loss, `Su2Joint.Rescale),
+  (`XuGap.Su2Construction.Joint.degree_loss, `Su2Joint.Rescale),
+  (`XuGap.Su2Construction.Joint.pair_matrix, `Su2Joint.Rescale),
+  (`XuGap.Su2Construction.Joint.reverse_matrix, `Su2Joint.Reverse),
+  (`XuGap.Su2Construction.Joint.back_transfer, `Su2Joint.ReverseChain),
+  (`XuGap.Su2Construction.Joint.back_bound, `Su2Joint.ReverseChain),
+  (`XuGap.Su2Construction.Joint.back_chart, `Su2Joint.ReverseChain),
+  (`XuGap.Su2Construction.Joint.back_row, `Su2Joint.ReverseChain),
+  (`XuGap.Su2Construction.Joint.supplied_order, `Su2Joint.SourceOrder),
+  (`XuGap.Su2Construction.Joint.projection_square, `Su2Joint.SquareRoot),
+  (`XuGap.Su2Construction.Joint.projection_real, `Su2Joint.SquareRoot),
+  (`XuGap.Su2Construction.Joint.spread_square, `Su2Joint.SquareRoot),
+  (`XuGap.Su2Construction.Joint.recorded_extract, `Su2Joint.TaggedFiber),
+  (`XuGap.Su2Construction.Joint.recorded_physical, `Su2Joint.TaggedFiber),
+  (`XuGap.Su2Construction.Joint.transfer, `Su2Joint.Transfer),
+  (`XuGap.Su2Construction.Joint.uniform_finite, `Su2Joint.Uniform),
+  (`XuGap.Su2Construction.Joint.uniform_nonneg, `Su2Joint.Uniform),
+  (`XuGap.Su2Construction.Joint.uniform_add, `Su2Joint.Uniform),
+  (`XuGap.Su2Construction.Joint.uniform_mul, `Su2Joint.Uniform),
+  (`XuGap.Su2Construction.Joint.uniform_scale, `Su2Joint.Uniform),
+  (`XuGap.Su2Construction.Joint.uniform_separates, `Su2Joint.Uniform),
+  (`XuGap.Su2Construction.Joint.uniform_haar, `Su2Joint.Uniform),
+  (`XuGap.Su2Construction.Joint.weight_cost, `Su2Joint.Volume),
+  (`XuGap.Su2Construction.proveJointLaw, `Su2Construction.Joint)]
 def allowed := [``propext, ``Classical.choice, ``Quot.sound]
 def coreTops := [`Init, `Std, `Lean]
 def libraryTops := [`Mathlib, `Batteries, `Aesop, `Qq, `ProofWidgets, `ImportGraph, `LeanSearchClient, `Plausible, `Cli]
@@ -480,10 +580,10 @@ def main (args : List String) : IO UInt32 := do
   -- The original regulator and the other upstream modules are hash-pinned.
   for (n, _) in (← closure s.info [statement]).toList do
     let some m := s.origin[n]? | refuse s!"no origin of {n}"
-    if (m.getRoot == `Su2Iteration || m.getRoot == `Su2Block || m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
+    if (m.getRoot == `Su2Joint || m.getRoot == `Su2Iteration || m.getRoot == `Su2Block || m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
       refuse s!"statement depends on proof module {m} through {n}"
   let some root := s.info[statement]? | refuse "no statement"
-  unless s.origin[statement]? == some `Su2Construction.IterationStatement &&
+  unless s.origin[statement]? == some `Su2Construction.JointStatement &&
       (root matches .defnInfo _) && root.levelParams.isEmpty && root.type == mkSort .zero do
     refuse s!"bad statement {statement}"
   unless s.origin[theoremName]? == some entry do refuse "wrong theorem module"

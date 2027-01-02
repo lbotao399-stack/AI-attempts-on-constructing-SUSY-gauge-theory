@@ -17,7 +17,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 PROJECT = HERE.parents[1] / "mass_gap_formal_20261227"
-ENTRY = "Su2Construction.Iteration"
+ENTRY = "Su2Construction.Joint"
 APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Construction.Hits", "Su2Construction.CollarTerms", "Su2Construction.HaarStatement",
          "Su2Construction.Range", "Su2Construction.LocalStatement",
@@ -111,12 +111,36 @@ APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Iteration.Remainder",
          "Su2Iteration.Transported",
          "Su2Iteration.Statement",
-         "Su2Construction.IterationStatement")
-LOCK = "cbbe8156313398480555645c93de5fdc7029f1290b5bb650700cf50e47d74be8"
-REPLAY = "b4d6c68abd2203e460edae7bf739d22919dd0c602422c6ba85dde9eb40bc08e9"
+         "Su2Construction.IterationStatement",
+         "Su2Construction.DressOperator",
+         "Su2Joint.Factors",
+         "Su2Joint.Atomic",
+         "Su2Joint.Haar",
+         "Su2Joint.Uniform",
+         "Su2Joint.Noise",
+         "Su2Joint.Contraction",
+         "Su2Joint.Tags",
+         "Su2Joint.SquareRoot",
+         "Su2Joint.Conditional",
+         "Su2Joint.Reference",
+         "Su2Joint.RelativeKet",
+         "Su2Joint.Borel",
+         "Su2Joint.Image",
+         "Su2Joint.Initial",
+         "Su2Joint.Embedding",
+         "Su2Joint.Extraction",
+         "Su2Joint.TaggedFiber",
+         "Su2Joint.Sources",
+         "Su2Joint.SourceHit",
+         "Su2Joint.SourceDensity",
+         "Su2Joint.ReverseChain",
+         "Su2Joint.Statement",
+         "Su2Construction.JointStatement")
+LOCK = "3e5cb3724e1bb99b08f6fd2ca78e4eb90969d5ecb26f75f4e7be27d97a61e481"
+REPLAY = "68a3c5597882c9a9b2f57a284e509d9a0840748ab5d79586b3d7b727f39816d3"
 MANIFEST = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
-TARGET = "XuGap.Su2Construction.iteration_construction"
-GOAL = "XuGap.Su2Construction.IterationConstruction"
+TARGET = "XuGap.Su2Construction.joint_construction"
+GOAL = "XuGap.Su2Construction.JointConstruction"
 PROHIBITED = re.compile(r"\b(sorry|admit|sorryAx|axiom|unsafe|partial|opaque|native_decide|ofReduceBool|"
                         r"ofReduceNat|reduceBool|reduceNat|extern|implemented_by|initialize|debug|run_tac|"
                         r"run_cmd|run_meta|elab|macro|macro_rules|elab_rules)\b")
@@ -174,7 +198,7 @@ def dependencies(directory, lean):
         require(command(["git", "rev-parse", "HEAD"], pkg) == p["rev"], f"wrong dependency {pkg}")
         lib = (pkg / ".lake/build/lib/lean").resolve()
         if lib.is_dir():
-            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "Su2Spatial", "Su2Mass", "Su2Block", "Su2Iteration", "SeaRoots"):
+            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "Su2Spatial", "Su2Mass", "Su2Block", "Su2Iteration", "Su2Joint", "SeaRoots"):
                 require(not (lib / top).exists() and not (lib / (top + ".olean")).exists(),
                         f"project objects in {lib}")
             libs.append(lib)
@@ -224,7 +248,7 @@ def compile_graph(lean, libs, stage, texts, graph, jobs):
                     apart[name] = data
                 order.done(name)
                 count += 1
-                if count % 30 == 0 or name.startswith(("Su2Iteration.", "Su2Block.", "Su2Mass.", "Su2Spatial.", "Su2Construction.", "Su2Thermal.")):
+                if count % 30 == 0 or name.startswith(("Su2Joint.", "Su2Iteration.", "Su2Block.", "Su2Mass.", "Su2Spatial.", "Su2Construction.", "Su2Thermal.")):
                     print(f"[{count}/{len(graph)}] {name}", flush=True)
     return apart
 

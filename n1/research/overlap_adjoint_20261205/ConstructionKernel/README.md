@@ -2,7 +2,7 @@
 
 [Issue #305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) ·
 `overlap-adjoint-20261205` · [input 7b56eecdf](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/7b56eecdfacc9c327b71d1d26bb0ee3ee80b19ae).
-Li Botao, operator. OpenAI Codex GPT-6, proof and verification work, 1 January 2027 UTC.
+Li Botao, operator. OpenAI Codex GPT-6, proof and verification work, 1–2 January 2027 UTC.
 Research branch. Independent physical-scope review remains pending.
 
 ## What the kernel checks
@@ -19,9 +19,10 @@ the [rectangular theorem](Su2Construction/ThermalStatement.lean), the [limiting 
 the [iterated limit](Su2Construction/ThermodynamicStatement.lean), the [mass endpoint](Su2Mass/Statement.lean),
 the [exact block](Su2Block/Statement.lean),
 the [repeated block](Su2Iteration/Statement.lean),
-the [combined statement](Su2Construction/IterationStatement.lean), its [joint proof](Su2Construction/Iteration.lean)
+the [joint density norm](Su2Joint/Statement.lean),
+the [combined statement](Su2Construction/JointStatement.lean), its [joint proof](Su2Construction/Joint.lean)
 and the [clause mapping](scope.tsv) together. The conclusion
-`XuGap.Su2Construction.iteration_construction : IterationConstruction` takes no inputs.
+`XuGap.Su2Construction.joint_construction : JointConstruction` takes no inputs.
 Its original finite part applies at **every** fixed even equal-sided lattice,
 spacing $a>0$, $\beta\geq 0$ and real $m\geq 0$. Its massless and residual
 specializations have exactly the same definitions of the links, slots and sources.
@@ -338,6 +339,47 @@ has precision $C/c_b$ and prefactor $c_b^{6N^4}$ at final period $N$.
   integral. No bare coarse Dirac operator or gain uniform in the
   physical cutoff follows from these equalities.
 
+### Full relative density and its norm
+
+[C10](../uv20_joint_density_norm.md) uses the same block. A [finite decomposition](Su2Joint/Atomic.lean)
+uses all degrees of the exterior algebra. Its [cost](Su2Joint/Norm.lean)
+is the sum of the absolute coefficients times the products of row
+sizes. The infimum separates polynomials. Taking the [supremum](Su2Joint/Uniform.lean)
+over all links preserves submultiplicativity. The row size is
+$2\|f\|_2+\sum_j\rho_j|c_j|$ with positive tag weights.
+
+* The [centered moment](Su2Joint/Centered.lean) and [expansion](Su2Joint/Contraction.lean)
+  give a factorial-free estimate. The [precision-two reference](Su2Joint/Reference.lean)
+  is stationary. The [conditional mean and noise](Su2Joint/Conditional.lean)
+  cost at most $2/\sqrt3+1/\sqrt2 < 39/20 < 2$ per unit spin row.
+  The [bilinear identity](Su2Joint/Transfer.lean) and [Haar conditioning](Su2Joint/Image.lean)
+  give the original physical block at every coarse configuration.
+* The quadratic exponential is the [finite product](Su2Joint/Factors.lean)
+  of one plus each nilpotent row term. Its [left derivative](Su2Joint/Logarithm.lean)
+  has the original plus sign. [Descending recursion](Su2Joint/Euler.lean)
+  divides by the number of unoccupied slots. This proves [equality of kets](Su2Joint/RelativeKet.lean)
+  for all polynomials, even when the original Pfaffian vanishes.
+* Each bounded Borel row is paired with an odd tag.
+  [Ordered extraction](Su2Joint/SourceOrder.lean) gives the sign
+  $(-1)^{k(k-1)/2}$ for $k$ left derivatives. It [commutes with blocking](Su2Joint/TaggedFiber.lean).
+  The [full image](Su2Joint/AllSources.lean) retains every coefficient,
+  including all contacts. For $j$ steps, $b=3^j$, the [conditional covariance](Su2Joint/Rescale.lean)
+  is $-(1-Q_b^\dagger Q_b/b)C^{-1}/2$ and each retained degree $k$
+  costs at most $b^{-k/2}$ in mean row lengths.
+
+On a fine lattice of volume $V$, the [fermion cost](Su2Joint/Volume.lean),
+[convolved gauge weight](Su2Joint/Collar.lean) and [all tags](Su2Joint/Complete.lean)
+give the following bound both initially and after each of the prescribed
+steps, for $0\le m\le 1$.
+
+$$
+\exp\left[(6\log 2+6\beta-12+24(2-m))V+
+  2\sum_j\rho_j\sup_U\|F_j(U)\|_2\right].
+$$
+
+At depth $j$, $V=81^j V_c$. This extensive bound on an unnormalized
+density gives no uniform estimate on normalized continuum correlations.
+
 ## Independent research metric
 
 [The 103 gates](../../overlap_construction_lean_coverage_20261230/GATES.md)
@@ -355,7 +397,7 @@ This diagnostic leaves all scientific assessments and grades unchanged.
 | 20 | All 103 leaves in one unconditional physical theorem with the same history and a fresh kernel replay. No partial award. |
 
 A route alternative fills the common obligation only once. In A05 the direct proof
-settles the choice in clause 1 through clause 2. The 83 covered clause slots include
+settles the choice in clause 1 through clause 2. The 86 covered clause slots include
 that alternative, not a separate proof about the native regulator. A06 proves both
 finite-matrix sufficiency and removal of the auxiliary polynomial.
 A09 has clause components only. Clause 2 already had a component in the
@@ -377,11 +419,11 @@ Their kernel closures have not all been rebuilt here.
 
 $$
 \frac{265}{12}\frac1{10}=\frac{53}{24},\qquad
-\frac{415}{120}+\frac{24}{5}+\frac{32}{5}+0=\frac{1759}{120}.
+\frac{427}{120}+\frac{51}{10}+\frac{34}{5}+0=\frac{371}{24}.
 $$
 
-[Current table](score.tsv) · fifteen gates A01–A08, B01, B04–B06, C05–C06 and C08 of combined weight 16.
-The joint replay covers these fifteen and the stated A09, B03 and B07 components. The full-theory award remains zero.
+[Current table](score.tsv) · sixteen gates A01–A08, B01, B04–B06, C05–C06, C08 and C10 of combined weight 17.
+The joint replay covers these sixteen and the stated A09, B03 and B07 components. The full-theory award remains zero.
 
 ## Reproduction
 
@@ -397,11 +439,11 @@ python3 -I -B -W error score.py --check
 python3 -I -B -W error tests.py
 ```
 
-[Verification log](receipt.txt). The full command rebuilt 625 project modules
+[Verification log](receipt.txt). The full command rebuilt 672 project modules
 with `--trust=0` in an empty directory. It rebuilt the local definitions and
 statement separately and matched their objects byte for byte. [Replay](Replay.lean)
 read the objects as data, checked the root type and the use of each supplier, and
-sent 54,860 constants from 4,491 modules through an empty kernel environment.
+sent 55,301 constants from 4,538 modules through an empty kernel environment.
 Only `propext`, `Classical.choice` and `Quot.sound` occurred. This is a second run
 of the Lean kernel, using the method of the [existing verifier](../../gap_of_theory_20261227/Replay.lean).
 It is not a second kernel implementation. The short score command checks the

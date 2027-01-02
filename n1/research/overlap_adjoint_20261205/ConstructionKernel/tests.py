@@ -42,13 +42,16 @@ rejects(calculate, weights, clauses, {**baseline, "C05": {1, 2}}, complete, comp
 if "C06" not in complete or reviewed["C06"] != {1, 2, 3}:
     raise RuntimeError("repeated blocking")
 rejects(calculate, weights, clauses, {**baseline, "C06": {1, 2}}, complete, complete)
+if "C10" not in complete or reviewed["C10"] != {1, 2, 3}:
+    raise RuntimeError("complete joint density")
+rejects(calculate, weights, clauses, {**baseline, "C10": {1, 2}}, complete, complete)
 if "C08" not in complete or reviewed["C08"] != {1, 2, 3}:
     raise RuntimeError("auxiliary mass endpoint")
 rejects(calculate, weights, clauses, {**baseline, "C08": {1, 3}}, complete, complete)
 if "A09" in complete or "A09" not in score["COMPONENTS"]:
     raise RuntimeError("missing nonzero-flux comparison")
 rejects(calculate, weights, clauses, baseline, complete, complete | {"A09"})
-if calculate(weights, clauses, baseline, complete, complete)[1] != Fraction(1759, 120):
+if calculate(weights, clauses, baseline, complete, complete)[1] != Fraction(371, 24):
     raise RuntimeError("finite scope")
 rejects(calculate, weights, clauses, baseline, empty, {"A01"})
 rejects(calculate, weights, clauses, baseline, complete, {"E15.2"})
@@ -62,4 +65,4 @@ with tempfile.TemporaryDirectory() as temp:
     rejects(verify["checked"], fake, verify["LOCK"])
     fake.write_bytes((HERE / "Replay.lean").read_bytes() + b" ")
     rejects(verify["checked"], fake, verify["REPLAY"])
-print("PASS baseline, connected scope, all-gates ceiling, twelve invalid scope cases and two modified inputs")
+print("PASS baseline, connected scope, all-gates ceiling, thirteen invalid scope cases and two modified inputs")
