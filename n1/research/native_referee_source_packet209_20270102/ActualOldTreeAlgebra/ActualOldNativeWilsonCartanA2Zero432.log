@@ -1,0 +1,13 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-old-tree-algebra/src/ActualOldNativeWilsonCartanA2Zero432.lean:18:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeWilsonCartanForceZero432`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativeWilsonCartanForceZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeWilsonCartanA2Zero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

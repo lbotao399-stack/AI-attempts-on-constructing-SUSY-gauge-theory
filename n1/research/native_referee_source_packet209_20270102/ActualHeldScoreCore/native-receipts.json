@@ -1,0 +1,10 @@
+[
+  {
+    "module": "ActualOldNativeFirstHeldPhysicalScoreCore432",
+    "sourceSHA256": "322cab839e55087a2ada2eecd7ac39e3024bc2ab9084f2f7be682ba898f3aae3",
+    "logSHA256": "a6a40535386a1f02acf4d6f74fdca3df6010cb2e43d479f263dcf0f64dcfd307",
+    "objectSHA256": "a9fa49514061c03504242c41877cf8f9fad29779374d50cf0cd1cac5a38083de",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": null
+  }
+]

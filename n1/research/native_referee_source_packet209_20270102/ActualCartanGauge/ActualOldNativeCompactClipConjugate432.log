@@ -1,0 +1,18 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativeCompactClipConjugate432.lean:43:15: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵q̵u̵a̵t̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵C̵o̵m̵p̵l̵e̵x̵.̵a̵d̵d̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵a̵d̵d̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵i̵m̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵C̵o̵m̵p̵l̵e̵x̵.̵s̵u̵b̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵s̵u̵b̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵e̵g̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵e̵g̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵c̵o̵n̵j̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵c̵o̵n̵j̵_̵i̵m̵]̵[̲q̲u̲a̲t̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲a̲d̲d̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲a̲d̲d̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲s̲u̲b̲_̲r̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲s̲u̲b̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲e̲g̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲e̲g̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲c̲o̲n̲j̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲c̲o̲n̲j̲_̲i̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativeCompactClipConjugate432.lean:44:103: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativeCompactClipConjugate432.lean:44:103: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualOldNativeCompactClipConjugate432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

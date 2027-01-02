@@ -1,0 +1,15 @@
+TargetBareCloverNativeRadialFundamental432.lean:35:27: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵q̵u̵a̵t̵,̵r̵a̵d̵i̵a̵l̵P̵h̵a̵s̵e̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵s̵i̵n̵,̵C̵o̵m̵p̵l̵e̵x̵.̵e̵x̵p̵_̵m̵u̵l̵_̵I̵,̵←̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵s̵i̵n̵,̵←̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵c̵o̵s̵,̵h̵n̵e̵g̵]̵[̲q̲u̲a̲t̲,̲ ̲r̲a̲d̲i̲a̲l̲P̲h̲a̲s̲e̲,̲ ̲h̲s̲i̲n̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲e̲x̲p̲_̲m̲u̲l̲_̲I̲,̲ ̲←̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲s̲i̲n̲,̲ ̲←̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲c̲o̲s̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲h̲n̲e̲g̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverNativeRadialFundamental432.lean:36:4: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TargetBareCloverNativeRadialFundamental432.lean:36:4: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'TargetBareClover.actualNativeRadialPhaseFundamental432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'XuGap.ActualRepairRectCuts432.actualOriginalGlobalRationalCover432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,21 @@
+'Step17Source.Occupied.Marked.actualOldNativeHeldRegisteredInputWithQ432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRegisteredFixedRowsWithQ432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRegisteredInputWithQFine432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRegisteredInputWithQNoise432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRegisteredInputWithQChord432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRegisteredInputWithQNoiseChord432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeRegisteredInputWithQMask432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

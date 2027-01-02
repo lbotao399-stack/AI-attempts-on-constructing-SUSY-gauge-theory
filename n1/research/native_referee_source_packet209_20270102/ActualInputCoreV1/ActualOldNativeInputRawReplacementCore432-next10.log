@@ -1,0 +1,15 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeInputRawReplacementCore432.lean:44:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualPhysicalRowPriceBinding851.actualOldNativeInputRawReplacementFixedRows432`:
+  [Fintype B]
+  [Fintype K]
+  [DecidableEq F]
+  [DecidableEq C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype B] [Fintype K] [DecidableEq F] [DecidableEq C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualPhysicalRowPriceBinding851.actualOldNativeInputRawReplacement432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualPhysicalRowPriceBinding851.actualOldNativeInputRawReplacementFixedRows432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
