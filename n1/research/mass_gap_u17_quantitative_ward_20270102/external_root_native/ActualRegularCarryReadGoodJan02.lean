@@ -80,8 +80,23 @@ theorem actualRegularRegisteredFaceBoundaryJan02(p:C):
     actualOldRegisteredFaceReads432 p=actualOldCoarseBoundarySet432 p:=by
   classical
   ext e
-  simp [actualOldRegisteredFaceReads432,rawFaceReads,actualOldCoarseBoundarySet432,
-    actualOldCoarseBoundaryRead432,Fin.exists_fin_succ]
+  constructor
+  · intro he
+    simp only [actualOldRegisteredFaceReads432,rawFaceReads,Finset.mem_insert,
+      Finset.mem_singleton] at he
+    rcases he with he|he|he|he
+    · subst e
+      exact Finset.mem_image.mpr ⟨0,Finset.mem_univ _,rfl⟩
+    · subst e
+      exact Finset.mem_image.mpr ⟨1,Finset.mem_univ _,rfl⟩
+    · subst e
+      exact Finset.mem_image.mpr ⟨2,Finset.mem_univ _,rfl⟩
+    · subst e
+      exact Finset.mem_image.mpr ⟨3,Finset.mem_univ _,rfl⟩
+  · intro he
+    obtain ⟨k,_,rfl⟩:=Finset.mem_image.mp he
+    fin_cases k <;> simp [actualOldRegisteredFaceReads432,rawFaceReads,
+      actualOldCoarseBoundaryRead432]
 
 /-- Each queried signed registered face has its physical lower
 corner represented by an actual signed stored boundary edge. -/
