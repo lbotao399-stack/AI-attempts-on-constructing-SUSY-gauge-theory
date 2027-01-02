@@ -1,0 +1,12 @@
+{
+  "module": "ActualFirstNativeThreeGridTokenValue432",
+  "sourceSHA256": "daf1702b03bf6518f54c570cec1dd22b22ce9a90802d00b5f219c5c312a49a83",
+  "logSHA256": "5073b0f5f512c8864d4cf8fd6e0cf3c9249d9e9f27fe81cef260ed2a9129eb21",
+  "objectSHA256": "15e5ee190266e4e82d52a55c046560974ecd3f840aee17e3b3c99a71e085a407",
+  "exit": 0,
+  "wallSeconds": 37.8690488200009,
+  "directImports": {
+    "ActualFirstNativeThreeGridTokenCore432": "8c4e06753186fe42f279c6c575084ad7f7ee23f304ec53da95b2be162893f1d6",
+    "ActualFirstNativeXiLiteralW1BankRead432": "d8f4e8f0471105fb4081a33a3f887d5b2d6343bcb95f55544937f27f31c69cfd"
+  }
+}

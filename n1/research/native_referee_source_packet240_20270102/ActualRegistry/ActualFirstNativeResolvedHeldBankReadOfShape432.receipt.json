@@ -1,0 +1,11 @@
+{
+  "module": "ActualFirstNativeResolvedHeldBankReadOfShape432",
+  "sourceSHA256": "e2c4594367a21ecb935c8b35d4a390a639283b7b7dab57bd02a1d59463a22636",
+  "logSHA256": "368b34823f068044c0efa7d2ee384acf90661d6f81a58104e918ef0631b89768",
+  "objectSHA256": "cb93a97173371b8f5a642bcc27b48d842d004821425b17c90d14c67d6f1170e1",
+  "directImportObjects": {
+    "ActualFirstNativeResolvedHeldBankReadEq432": "83858346bc141a08baf35e65eeeba76bd311a0fe2b87362e9c6bf38f6b1d405c"
+  },
+  "exit": 0,
+  "wallSeconds": 38.70841096100048
+}
