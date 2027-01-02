@@ -1,10 +1,12 @@
+import ActualEvenBase
+import ActualEvenGroup
 import YM.CF.Haro.Keeps
 import ActualEvenPhaseReceipts
 import ActualSameTagRiskReceiver
 
 /-! Mixed proof receivers on a full even physical source. The phase
 projection is applied only to the coefficient callback F, never to
-the physical GramM, BaseL, StageP, board, or selected measure. -/
+the physical GramM, Girt.EvenSource.BaseEven, StageP, board, or selected measure. -/
 set_option autoImplicit false
 noncomputable section
 namespace YM.CF.Haro.EvenSource

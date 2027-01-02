@@ -1,3 +1,8 @@
+import ActualEvenLoam
+import ActualEvenLull
+import ActualEvenSaltStorm
+import ActualEvenBase
+import ActualEvenGroup
 import ActualEvenRocket
 import ActualEvenCelt
 import ActualEvenWageD
@@ -13,6 +18,7 @@ set_option linter.unusedSectionVars false
 set_option quotPrecheck false
 noncomputable section
 namespace YM.CF.Oath.SameTag
+open YM.CF.Feu.EvenSpell.Corset
 open YM.CF.Oath YM.CF.Prism.SameTagRisk
 open Nor
 open Function NormedSpace Filter Metric Lattice Wilson Laurent Finset MeasureTheory RG Precision Tree Push.SectorMeasure AnalyticBridge.LocalGaussianLaws
@@ -67,17 +73,17 @@ variable {q'' q0 : ℝ}(w':Hive.Vista U Y.J.M Y.J.P P_ (k+2) M.q ((Fintype.card 
 open Jet Plume Eire.Dress
 
 variable (Fκ:FerryP H F K R D) (φ: Xs.p.power=k')
-variable{G₀:Scree.Loom (mid N B)}{G₁:Scree.Loom (mid P B)}(D_: Girt.BaseL U G Y G₀ G₁ q' u)(L0: StageP V H Y Xs U)
+variable{G₀:Scree.Loom (mid N B)}{G₁:Scree.Loom (mid P B)}(D_: Girt.EvenSource.BaseEven U G Y G₀ G₁ q' u)(L0: StageP V H Y Xs U)
 local notation "Φ"=> F.hat R x
 local notation "tV"=> (temp x)
 variable (Cp: Plume.Cord S)(K_:Fairy S (F.hat R x) Cp)(Tp:Ids (mid N B))(U':Pane (mid N B))(i:Roc (mid P B))(O:Ride S)(y:pingS (temp x) (Stilo.bay O) U')
 local notation "N_"=> mid N B
 local notation "vT"=> (Vmove x U')
 local notation "W'"=> (Stilo.bay O)
-local notation "sX"=> ArchL D_ uF.head.scaleP H
+local notation "sX"=> Stake.EvenSource.ArchEven D_ uF.head.scaleP H
 local notation "I_"=> lineP Xs.p (S.ratio.parent i.1.val.1) (Stilo.bay O) (radiusB x)
 local notation "pp"=> subtK (r:=r) S i
-local notation "G'"=> (fun U:Pane (mid N B)=> Stake.Grit D_ uF P_ w' (U,Tp) Cp)
+local notation "G'"=> (fun U:Pane (mid N B)=> Stake.EvenSource.GritEven D_ uF P_ w' (U,Tp) Cp)
 local notation "Yx"=> (fun U' : Pane (mid N B)=> (G' U').heatT pp)
 local notation "Ω"=> (fun i:Directions SU.group (Domain N B)=> (G' (vT (I_ i))).coats pp) -- notation `i` captures!? hygiene danger. test
 local notation "MK" U:max=> (Plume.cort (S:=S) U Cp)
@@ -162,9 +168,9 @@ local notation "chargedGate" v:max=> (∑ tag:Bool,
   ∑ r∈hue_I x0,∑ s∈hue_I x0,∑ a∈Jq,
     bornSame (S:=S) W_X M.X Jp.ink LQ tag r s Φr Ψ_ a.1 a.2 u0 v)
 -- use WZ≤ Z.Schedule issued direct.
-lemma heatEven (Zκ:ℝ)(hpZ':WZ≤ Zκ)(hZ:0 ≤ Zκ) : ∃ S0 S1:TQ,0≤ S0 ∧ 0≤S1 ∧ Strung Ω₀ (Zq S0) (radiusB x) SC Xo0 ∧ Strung Ω₀ (Zq S1) (radiusB x) SC (Xo4+ Zκ*(Bill*graI*B'_)) ∧∀ (Cp:Cord S), Fairy S (F.hat R x) Cp→∀ (Tp:Ids (mid N B))(U':Pane (mid N B))(O:Ride S),pingS (temp x) (Stilo.bay O) U' → Palot.fits (BranchX S (vast (k:=(Z.N1*radiusB x)) H) ((H.post+90)*radiusB x)) (subtK (r:=r) S i) O → PlanS k Xs.p Y.p i O (cort U' Cp) (school (cort U' Cp) r H) T R M₀ a0 C C' v w r l x → Woody k (vessel V F Z U W P_ H uF w' D_ Tp Cp U' O i) 0 (S0 O) ∧ (Short S Y.p i.1.val.2→ Woody k (fun z:n₀=>vessel V F Z U W P_ H uF w' D_ Tp Cp U' O i z- (gateQ (M:=M) V D U W H i Jp W_X (Vmove x U' (lineP Xs.p (S.ratio.parent i.1.val.1) (Stilo.bay O) (radiusB x) z)) O) - chargedGate (Vmove x U' (lineP Xs.p (S.ratio.parent i.1.val.1) (Stilo.bay O) (radiusB x) z)) O) 0 (S1 O)):=by
+lemma heatEven (Zκ:ℝ)(hpZ':WZ≤ Zκ)(hZ:0 ≤ Zκ) : ∃ S0 S1:TQ,0≤ S0 ∧ 0≤S1 ∧ Strung Ω₀ (Zq S0) (radiusB x) SC Xo0 ∧ Strung Ω₀ (Zq S1) (radiusB x) SC (Xo4+ Zκ*(Bill*graI*B'_)) ∧∀ (Cp:Cord S), Fairy S (F.hat R x) Cp→∀ (Tp:Ids (mid N B))(U':Pane (mid N B))(O:Ride S),pingS (temp x) (Stilo.bay O) U' → Palot.fits (BranchX S (vast (k:=(Z.N1*radiusB x)) H) ((H.post+90)*radiusB x)) (subtK (r:=r) S i) O → PlanS k Xs.p Y.p i O (cort U' Cp) (school (cort U' Cp) r H) T R M₀ a0 C C' v w r l x → Woody k (Feu.EvenSpell.Corset.vessel V F Z U W P_ H uF w' D_ Tp Cp U' O i) 0 (S0 O) ∧ (Short S Y.p i.1.val.2→ Woody k (fun z:n₀=>Feu.EvenSpell.Corset.vessel V F Z U W P_ H uF w' D_ Tp Cp U' O i z- (gateQ (M:=M) V D U W H i Jp W_X (Vmove x U' (lineP Xs.p (S.ratio.parent i.1.val.1) (Stilo.bay O) (radiusB x) z)) O) - chargedGate (Vmove x U' (lineP Xs.p (S.ratio.parent i.1.val.1) (Stilo.bay O) (radiusB x) z)) O) 0 (S1 O)):=by
  have hP': (radiusB x)*(M.r0/2:ℝ) ≤ radiusB x*M.r0:=mul_le_mul_of_nonneg_left (half_le_self M.ramp.le) (Nat.cast_nonneg _) -- tune
- obtain ⟨S0,S1,hS0,hS1,fR,fS,Fκ₁⟩:=Feu.EvenSpell.rocketEven V F D Z U W P_ H uF w' Fκ φ D_ L0 i hx hu hu' k₀ k₁ A_ A₁ heV η' hU hpZ hv M₀ a0 C C' v w Q CC F' Xf fF fP T_ oθ Xc hM ha Qx Qv v0 SC SC' vt po (hpre_b.trans hP') hx'.le b' hh hb vY hp Bv ε' δ hr₀ hP 0 -- tune
+ obtain ⟨S0,S1,hS0,hS1,fR,fS,Fκ₁⟩:=Feu.EvenSpell.Corset.rocketEven V F D Z U W P_ H uF w' Fκ φ D_ L0 i hx hu hu' k₀ k₁ A_ A₁ heV η' hU hpZ hv M₀ a0 C C' v w Q CC F' Xf fF fP T_ oθ Xc hM ha Qx Qv v0 SC SC' vt po (hpre_b.trans hP') hx'.le b' hh hb vY hp Bv ε' δ hr₀ hP 0 -- tune
  obtain ⟨hV,pR⟩:=wageDEven V F Z U W H uF i M₀ a0 C oθ F' Q CC fP Qx Xc hM ha Qv v0 hpre_b po pe' vt hx' T_ ε' hr₀ -- tune
  have hp:0≤CC:=(sum_nonneg (fun i _=>mul_nonneg ((verge_l _ Q hx'.le Y.p).fee i) (fP i))).trans T_; have hh:= musk V F Z U W H uF i M₀ a0 C CC oθ Xc hM ha SC ε' hr₀ hp; have he:= (themeB V F Z U W H uF i M₀ a0 C CC oθ Xc hM ha SC ε' hr₀ hp)
  refine ⟨S0,S1 + (PU+chargedLedger),hS0,add_nonneg hS1 hV,fR,?_,fun Cp K_ Tp U' O y vP' R0=>?_⟩
@@ -175,7 +181,7 @@ lemma heatEven (Zκ:ℝ)(hpZ':WZ≤ Zκ)(hZ:0 ≤ Zκ) : ∃ S0 S1:TQ,0≤ S0 �
  filter_upwards with z
  -- Same actual complete degree-two lump appears once positive and
  -- once negative in the unchanged physical vessel decomposition.
- unfold Feu.EvenSpell.residual
+ unfold Feu.EvenSpell.Corset.residual
  abel
 end
 #check heatEven

@@ -1,3 +1,8 @@
+import ActualEvenLoam
+import ActualEvenLull
+import ActualEvenSaltStorm
+import ActualEvenBase
+import ActualEvenGroup
 import ActualEvenWave
 import ActualEvenVoice
 import YM.CF.Muse.Wave
@@ -63,17 +68,17 @@ variable {q'' q0 : ℝ}(w':Hive.Vista U Y.J.M Y.J.P P_ (k+2) M.q ((Fintype.card 
 open Jet Plume Eire.Dress
 
 variable (Fκ:FerryP H F K R D) (φ: Xs.p.power=k')
-variable{G₀:Scree.Loom (mid N B)}{G₁:Scree.Loom (mid P B)}(D_: Girt.BaseL U G Y G₀ G₁ q' u)(L0: StageP V H Y Xs U)
+variable{G₀:Scree.Loom (mid N B)}{G₁:Scree.Loom (mid P B)}(D_: Girt.EvenSource.BaseEven U G Y G₀ G₁ q' u)(L0: StageP V H Y Xs U)
 local notation "Φ"=> F.hat R x
 local notation "tV"=> (temp x)
 variable (Cp: Plume.Cord S)(K_:Fairy S (F.hat R x) Cp)(Tp:Ids (mid N B))(U':Pane (mid N B))(i:Roc (mid P B))(O:Ride S)(y:pingS (temp x) (Stilo.bay O) U')
 local notation "N_"=> mid N B
 local notation "vT"=> (Vmove x U')
 local notation "WΗ"=> (Stilo.bay O)
-local notation "sX"=> ArchL D_ uF.head.scaleP H
+local notation "sX"=> Stake.EvenSource.ArchEven D_ uF.head.scaleP H
 local notation "I_"=> lineP Xs.p (S.ratio.parent i.1.val.1) (Stilo.bay O) (radiusB x)
 local notation "pp"=> subtK (r:=r) S i
-local notation "G'"=> (fun U:Pane (mid N B)=> Stake.Grit D_ uF P_ w' (U,Tp) Cp)
+local notation "G'"=> (fun U:Pane (mid N B)=> Stake.EvenSource.GritEven D_ uF P_ w' (U,Tp) Cp)
 local notation "Yx"=> (fun U' : Pane (mid N B)=> (G' U').heatT pp)
 local notation "Ω"=> (fun i:Directions SU.group (Domain N B)=> (G' (vT (I_ i))).coats pp) -- notation `i` captures!? hygiene danger. test
 local notation "MK" U:max=> (Plume.cort (S:=S) U Cp)
@@ -167,10 +172,10 @@ local instance textW_P4 :Finite ↥(Sil S r):=Set.Finite.to_subtype Jade.sill_p
 local notation "WQ"=> ((H.loft+H.post+200)*radiusB x)
 local notation "Hc"=> (J_) -- collision
 local notation "Z₂"=> (luceL R J_ x)
-local notation "ΨK"=> (Jade.loam V F Z M P_ w' uF D_ (subtK (r:=r) S i) OΦ)
+local notation "ΨK"=> (Jade.EvenSource.loamEven V F Z M P_ w' uF D_ (subtK (r:=r) S i) OΦ)
 variable (KΩ:EvenShrine (mid N B) (Stilo.bay (Stilo.beamH oκ.val)) (fun v=>vanEven (M:=M) V D U W H i Jp W_X u0 v (Stilo.beamH oκ.val)))
 local notation "WT"=> wrapEven (fun z=> (W_ z OΦ)) (Stilo.bay OΦ) KΩ
-variable (I':Orbit (mid N B)→Cipher (mid N B))(vtB: LullT V F Z M P_ w' uF D_ (subtK (r:=r) S i) (Stilo.beamH oκ.val) I')
+variable (I':Orbit (mid N B)→Cipher (mid N B))(vtB: Jade.EvenSource.LullEven V F Z M P_ w' uF D_ (subtK (r:=r) S i) (Stilo.beamH oκ.val) I')
 local notation "Hi"=> (pulseZ) -- dummy
 variable (Y'Φ:(hostX (l:=((H.post+90)*radiusB x)) S i).val ⊆ oκ.val) -- tune required
 variable (Ky:Stake.PondP V F x s u j l (k+2))(hT:0 < s)(pT:0<u)
@@ -227,8 +232,8 @@ lemma fuelEven : Scree.EvenSource.EvenPressB Xs.p (tonK (H:=H) i oκ Y'Φ) qX SC
  · exact congrArg₂ (·-·) (H1.levy _ _ ((bay_beam oκ.val).symm ▸ t) (fun _ _=>rfl)) (Subtype.ext (KΩ.warm x y ((bay_beam oκ.val).symm ▸ t)))
  · have hV:= KΩ.tax v; have Ft:= Flour.add (H1.titan (v,Tp)) ((hV).smul (-1)); have hz:Flour (camp (Stilo.bay OΦ)) ((I' (v,Tp)).val-(W_ v OΦ)):=by simpa only [neg_smul,one_smul, ←sub_eq_add_neg] using Ft
    rw [bay_beam] at hz; exact hz
- · let T':=threadG g Tp; have hp (G:YΦ): I' (G,Tp)=I' (G,T'):= Salt.civ Tp D_ uF L0 P_ w' A_ A₁ (by omega) (ss.trans tK.le) hx hu hu' (fun Q p t=>hv Q t p) (subtK (r:=r) S i) _ G _ vtB he T' -- tune binder h. hu shadow
-   change I' (_,Tp) - WT _=paintR false false (tradew _ g) (I' (U,Tp)-Wv U); rw [hp (Lattice.gauge g U), Salt.summitG Tp D_ uF L0 P_ w' A_ A₁ (by omega) (ss.trans tK.le) hx hu hu' (fun Q p t=>hv Q t p) g _ _ U I' vtB,readerG]; exact Eq.symm (show ((paintR false false (tradew _ g)) (I' (U,Tp)-Wv U))= _ from map_sub _ _ _) -- tune readerG
+ · let T':=threadG g Tp; have hp (G:YΦ): I' (G,Tp)=I' (G,T'):= Salt.EvenSource.civ Tp D_ uF L0 P_ w' A_ A₁ (by omega) (ss.trans tK.le) hx hu hu' (fun Q p t=>hv Q t p) (subtK (r:=r) S i) _ G _ vtB he T' -- tune binder h. hu shadow
+   change I' (_,Tp) - WT _=paintR false false (tradew _ g) (I' (U,Tp)-Wv U); rw [hp (Lattice.gauge g U), Salt.EvenSource.summitG Tp D_ uF L0 P_ w' A_ A₁ (by omega) (ss.trans tK.le) hx hu hu' (fun Q p t=>hv Q t p) g _ _ U I' vtB,readerG]; exact Eq.symm (show ((paintR false false (tradew _ g)) (I' (U,Tp)-Wv U))= _ from map_sub _ _ _) -- tune readerG
  unfold birth_v; rw [if_pos Y'Φ]; exact sil_g V F D Z U W P_ H uF w' D_ L0 Tp i k₀ k₁ A_ A₁ heV η' ss tK M₀ a0 C oθ Jp CC W_X Xc b' ε' SC SC' δ hRs u0 S0 S1 Q0 oκ D0 d0 J_ Bq Gq Ag pρ KΩ I' vtB Y'Φ Ky hT pT Q0r Ut v i'
 #check fuel_W
 end

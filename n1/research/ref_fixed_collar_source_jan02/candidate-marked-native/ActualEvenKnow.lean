@@ -1,3 +1,8 @@
+import ActualEvenLoam
+import ActualEvenLull
+import ActualEvenSaltStorm
+import ActualEvenBase
+import ActualEvenGroup
 import ActualEvenPack
 import ActualEvenPost
 import YM.CF.Muse.Pack
@@ -63,17 +68,17 @@ variable {q'' q0 : ℝ}(w':Hive.Vista U Y.J.M Y.J.P P_ (k+2) M.q ((Fintype.card 
 open Jet Plume Eire.Dress
 
 variable (Fκ:FerryP H F K R D) (φ: Xs.p.power=k')
-variable{G₀:Scree.Loom (mid N B)}{G₁:Scree.Loom (mid P B)}(D_: Girt.BaseL U G Y G₀ G₁ q' u)(L0: StageP V H Y Xs U)
+variable{G₀:Scree.Loom (mid N B)}{G₁:Scree.Loom (mid P B)}(D_: Girt.EvenSource.BaseEven U G Y G₀ G₁ q' u)(L0: StageP V H Y Xs U)
 local notation "Φ"=> F.hat R x
 local notation "tV"=> (temp x)
 variable (Cp: Plume.Cord S)(K_:Fairy S (F.hat R x) Cp)(Tp:Ids (mid N B))(U':Pane (mid N B))(i:Roc (mid P B))(O:Ride S)(y:pingS (temp x) (Stilo.bay O) U')
 local notation "N_"=> mid N B
 local notation "vT"=> (Vmove x U')
 local notation "WΗ"=> (Stilo.bay O)
-local notation "sX"=> ArchL D_ uF.head.scaleP H
+local notation "sX"=> Stake.EvenSource.ArchEven D_ uF.head.scaleP H
 local notation "I_"=> lineP Xs.p (S.ratio.parent i.1.val.1) (Stilo.bay O) (radiusB x)
 local notation "pp"=> subtK (r:=r) S i
-local notation "G'"=> (fun U:Pane (mid N B)=> Stake.Grit D_ uF P_ w' (U,Tp) Cp)
+local notation "G'"=> (fun U:Pane (mid N B)=> Stake.EvenSource.GritEven D_ uF P_ w' (U,Tp) Cp)
 local notation "Yx"=> (fun U' : Pane (mid N B)=> (G' U').heatT pp)
 local notation "Ω"=> (fun i:Directions SU.group (Domain N B)=> (G' (vT (I_ i))).coats pp) -- notation `i` captures!? hygiene danger. test
 local notation "MK" U:max=> (Plume.cort (S:=S) U Cp)
@@ -167,10 +172,10 @@ local instance textX_W4 :Finite ↥(Sil S r):=Set.Finite.to_subtype Jade.sill_p
 local notation "WQ"=> ((H.loft+H.post+200)*radiusB x)
 local notation "Hc"=> (J_) -- collision
 local notation "Z₂"=> (luceL R J_ x)
-local notation "ΨK"=> (Jade.loam V F Z M P_ w' uF D_ (subtK (r:=r) S i) OΦ)
+local notation "ΨK"=> (Jade.EvenSource.loamEven V F Z M P_ w' uF D_ (subtK (r:=r) S i) OΦ)
 variable (KΩ:EvenShrine (mid N B) (Stilo.bay (Stilo.beamH oκ.val)) (fun v=>vanEven (M:=M) V D U W H i Jp W_X u0 v (Stilo.beamH oκ.val)))
 local notation "WT"=> wrapEven (fun z=> (W_ z OΦ)) (Stilo.bay OΦ) KΩ
-variable (I':Orbit (mid N B)→Cipher (mid N B))(vtB: LullT V F Z M P_ w' uF D_ (subtK (r:=r) S i) (Stilo.beamH oκ.val) I')
+variable (I':Orbit (mid N B)→Cipher (mid N B))(vtB: Jade.EvenSource.LullEven V F Z M P_ w' uF D_ (subtK (r:=r) S i) (Stilo.beamH oκ.val) I')
 local notation "Hi"=> (pulseZ) -- dummy
 variable (Y'Φ:(hostX (l:=((H.post+90)*radiusB x)) S i).val ⊆ oκ.val) -- tune required
 variable (Ky:Stake.PondP V F x s u j l (k+2))(hT:0 < s)(pT:0<u)
@@ -209,7 +214,7 @@ structure ReconEven (B₁ B₂: PΦ → ℝ) (P':Pane (mid N B)→Ride S →FC (
  tumor : ∑ j:Palot.leaf (Site (Domain N B)) with (hostX (l:=((H.post+90)*radiusB x)) S i).val⊆ j.val,Xs.p.mass j.val (B₁ j) ≤ Z
 #check ReconEven
 variable (hu0:‖u0‖=1)
-variable (vtW:∀ j:Palot.leaf (Site (Domain N B)), LullT V F Z M P_ w' uF D_ (subtK (r:=r) S i) (Stilo.beamH j.val) (Wel j))
+variable (vtW:∀ j:Palot.leaf (Site (Domain N B)), Jade.EvenSource.LullEven V F Z M P_ w' uF D_ (subtK (r:=r) S i) (Stilo.beamH j.val) (Wel j))
 include hu0 A_ A₁ hT pT L0 Ky Q0 oθ Ag Q0r hRs uF ss tK η' pρ heV Tp vtW hx hu hu' hv vt pX hkQ h₃ hhq ht0 hbQ pZ' pδ hB_ wG hp0 he₁ h₁ hQ0 sP Xf tW kR v0
 lemma trustsEven: ReconEven (Xs:=Xs) H Tp i SC' Wel ΡΦ Vκ (W_) (Pδ*Vs*B'_):=by -- likely r invalid. tune
  refine ⟨fun iκ=>?_ ,earnsBEven V F D Z U W P_ H uF w' D_ i M₀ a0 C Jp CC W_X Xc b' ε' SC SC' δ vt u0 S0 S1 Q0 hkQ pX h₃ hhq ht0 hbQ pZ' pδ hB_ wG hp0 he₁ h₁ hQ0 sP⟩

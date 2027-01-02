@@ -1,3 +1,8 @@
+import ActualEvenLoam
+import ActualEvenLull
+import ActualEvenSaltStorm
+import ActualEvenBase
+import ActualEvenGroup
 import ActualEvenHeight
 import ActualEvenKiln
 import ActualEvenReadyT
@@ -65,17 +70,17 @@ variable {q'' q0 : ℝ}(w':Hive.Vista U Y.J.M Y.J.P P_ (k+2) M.q ((Fintype.card 
 open Jet Plume Eire.Dress
 namespace Corset
 variable (Fκ:FerryP H F K R D) (φ: Xs.p.power=k')
-variable{G₀:Scree.Loom (mid N B)}{G₁:Scree.Loom (mid P B)}(D_: Girt.BaseL U G Y G₀ G₁ q' u)(L0: StageP V H Y Xs U)
+variable{G₀:Scree.Loom (mid N B)}{G₁:Scree.Loom (mid P B)}(D_: Girt.EvenSource.BaseEven U G Y G₀ G₁ q' u)(L0: StageP V H Y Xs U)
 local notation "Φ"=> F.hat R x
 local notation "tV"=> (temp x)
 variable (Cp: Plume.Cord S)(K_:Fairy S (F.hat R x) Cp)(Tp:Ids (mid N B))(U':Pane (mid N B))(i:Roc (mid P B))(O:Ride S)(y:pingS (temp x) (Stilo.bay O) U')
 local notation "N_"=> mid N B
 local notation "vT"=> (Vmove x U')
 local notation "W'"=> (Stilo.bay O)
-local notation "sX"=> ArchL D_ uF.head.scaleP H
+local notation "sX"=> Stake.EvenSource.ArchEven D_ uF.head.scaleP H
 local notation "I_"=> lineP Xs.p (S.ratio.parent i.1.val.1) (Stilo.bay O) (radiusB x)
 local notation "pp"=> subtK (r:=r) S i
-local notation "G'"=> (fun U:Pane (mid N B)=> Stake.Grit D_ uF P_ w' (U,Tp) Cp)
+local notation "G'"=> (fun U:Pane (mid N B)=> Stake.EvenSource.GritEven D_ uF P_ w' (U,Tp) Cp)
 local notation "Yx"=> (fun U' : Pane (mid N B)=> (G' U').heatT pp)
 local notation "Ω"=> (fun i:Directions SU.group (Domain N B)=> (G' (vT (I_ i))).coats pp) -- notation `i` captures!? hygiene danger. test
 local notation "MK" U:max=> (Plume.cort (S:=S) U Cp)
@@ -107,7 +112,7 @@ variable (Qx:TailB→Support (Domain P B)→Toll (Iota G))(Qv: Grave→Support (
 local notation "θ"=> (Wheat (camp i.1.val.2))
 local notation "K_X"=> (Finset (Dwell (mid P B)))
 local notation "αL"=> (actionZ Y i ∘ Hv)
-local notation "Ξo"=> Jade.loam V F Z M P_ w' uF D_ Ξ O
+local notation "Ξo"=> Jade.EvenSource.loamEven V F Z M P_ w' uF D_ Ξ O
 local notation "Yo"=> (hostX (l:=LQ) S i).val
 local notation "£"=> (vT ∘ I_)
 local notation "pR"=> (Xf)
@@ -169,18 +174,18 @@ omit RS
 include Φp AAp
 lemma keeperEven(k':Short S Y.p i.1.val.2): Woody k L0X 0 (X0K O):=by
  refine Φp O _ _ (monet V F D Z U W P_ H uF w' Fκ φ D_ Cp K_ Tp U' i O y hx hu hu' Qp k₀ k₁ A_ A₁ heV η' hU hpZ hv Qx Qv v0) ?_
- rintro iZ vZ; rw [mem_singleton.mp vZ]; exact Feu.EvenJetKiln.strength_even V F D Z U W P_ H uF w' Fκ φ D_ L0 Cp K_ U' i O y Qp M₀ a0 C C' v w R0 h C1 F' Xf oθ Xc hM ha g' k' (AAp k') -- tune vE shadow
+ rintro iZ vZ; rw [mem_singleton.mp vZ]; exact Feu.EvenJetKiln.Corset.strength_even V F D Z U W P_ H uF w' Fκ φ D_ L0 Cp K_ U' i O y Qp M₀ a0 C C' v w R0 h C1 F' Xf oθ Xc hM ha g' k' (AAp k') -- tune vE shadow
 include R1 RS
 lemma jetPayEven(k':Short S Y.p i.1.val.2): Woody k (£T) 0 ((X1K O+X3K O)+X0K O):=by
  let hp:= Feu.EvenSource.ready_t_even V F D Z U W P_ H uF w' Fκ φ D_ L0 Cp K_ U' i O y Qp M₀ a0 C C' v w R0 h C1 F' Xf fF oθ Xc hM ha; have hu₃: Woody k L1 0 (X1K O):= R1 O _ _ (monet V F D Z U W P_ H uF w' Fκ φ D_ Cp K_ Tp U' i O y hx hu hu' Qp k₀ k₁ A_ A₁ heV η' hU hpZ hv Qx Qv v0) (fun i v=> hp.haveP i)
  have he:= keeperEven V F D Z U W P_ H uF w' Fκ φ D_ L0 Cp K_ Tp U' i O y hx hu hu' Qp k₀ k₁ A_ A₁ heV η' hU hpZ hv M₀ a0 C C' v w R0 h C1 F' Xf fF fP oθ Xc hM ha Qx Qv v0 g' X0K Φp AAp k'
  have hz:= lampTEven V F D Z U W P_ H uF w' Fκ φ D_ L0 Cp K_ Tp U' i O y hx hu hu' Qp k₀ k₁ A_ A₁ heV η' hU hpZ hv M₀ a0 C C' v w R0 h C1 F' Xf fF fP oθ Xc hM ha Qx Qv v0 g' X3K RS
  refine ((hu₃.addP hz).addP he).germ ?_
- filter_upwards [Feu.EvenJetHeight.beam_v_even V F D Z U W P_ H uF w' Fκ φ D_ L0 Cp K_ Tp U' i O y Qp M₀ a0 C C' v w R0 h C1 Xf] with t k; change ((L1 t + LD t)+L0X t)= £T t; rw [show £T t=LA t + LD t - LX t from congrArg (fun x=> x - LX t) k, show LA t=L0X t+(LX t+L1 t) from warm_p V F Z U W P_ H uF w' D_ Cp Tp U' i O t]; abel -- tune
+ filter_upwards [Feu.EvenJetHeight.Corset.beam_v_even V F D Z U W P_ H uF w' Fκ φ D_ L0 Cp K_ Tp U' i O y Qp M₀ a0 C C' v w R0 h C1 Xf] with t k; change ((L1 t + LD t)+L0X t)= £T t; rw [show £T t=LA t + LD t - LX t from congrArg (fun x=> x - LX t) k, show LA t=L0X t+(LX t+L1 t) from warm_p V F Z U W P_ H uF w' D_ Cp Tp U' i O t]; abel -- tune
 omit R1 Φp AAp
 include R2
 lemma jetQtyEven: Woody k LF 0 (X2K O+X3K O):=by
  let hp:= Feu.EvenSource.ready_t_even V F D Z U W P_ H uF w' Fκ φ D_ L0 Cp K_ U' i O y Qp M₀ a0 C C' v w R0 h C1 F' Xf fF oθ Xc hM ha; have he: Woody k LA 0 (X2K O):= R2 O _ _ (monet V F D Z U W P_ H uF w' Fκ φ D_ Cp K_ Tp U' i O y hx hu hu' Qp k₀ k₁ A_ A₁ heV η' hU hpZ hv Qx Qv v0) (fun i v=> hp.haveP i)
- have hz:= lampTEven V F D Z U W P_ H uF w' Fκ φ D_ L0 Cp K_ Tp U' i O y hx hu hu' Qp k₀ k₁ A_ A₁ heV η' hU hpZ hv M₀ a0 C C' v w R0 h C1 F' Xf fF fP oθ Xc hM ha Qx Qv v0 g' X3K RS; refine (he.addP hz).germ ?_; filter_upwards [Feu.EvenJetHeight.beam_v_even V F D Z U W P_ H uF w' Fκ φ D_ L0 Cp K_ Tp U' i O y Qp M₀ a0 C C' v w R0 h C1 Xf] with x p using p.symm
+ have hz:= lampTEven V F D Z U W P_ H uF w' Fκ φ D_ L0 Cp K_ Tp U' i O y hx hu hu' Qp k₀ k₁ A_ A₁ heV η' hU hpZ hv M₀ a0 C C' v w R0 h C1 F' Xf fF fP oθ Xc hM ha Qx Qv v0 g' X3K RS; refine (he.addP hz).germ ?_; filter_upwards [Feu.EvenJetHeight.Corset.beam_v_even V F D Z U W P_ H uF w' Fκ φ D_ L0 Cp K_ Tp U' i O y Qp M₀ a0 C C' v w R0 h C1 Xf] with x p using p.symm
 end Corset
 end YM.CF.Feu.EvenJet
