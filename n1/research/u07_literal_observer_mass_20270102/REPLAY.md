@@ -69,3 +69,23 @@ the original two-spin-slot ordering in a noncommutative coefficient
 algebra. The historical native generator and relative-frame
 identifications are source-pinned in CHARGED-RUNNING-CROSSWALK.md;
 a new native physical selected hit proof is not claimed.
+
+The signed real adjoint color × spin transport and any ordered
+product are also separately checked:
+
+```sh
+lean --trust=0 -j1 -DwarningAsError=true -o /tmp/U07NativeTransport.olean n1/research/u07_literal_observer_mass_20270102/NativeTransport.lean
+```
+
+The clean run exited zero with four declarations in
+CHECK-TRANSPORT.log, standard axioms only. Object SHA256
+4f4b6cc6d10653df5ed02ac1df109698d00602e5de90e898cafcb7992e3bfc4d;
+log SHA256
+19aa0b4eb37436fcd8e52c23ddf4560167cac38010f94419fef78c633ccc2e03.
+This checks the complexification of real orthogonal color,
+the AP seam scalar of square one, trivial four-dimensional
+spin lift and ordered list product; no probability
+or gauge-independent chosen transport is assumed by this
+algebra. The additional direct binding to the historical
+actual U01 definitions is being built and is not included
+in this receipt.

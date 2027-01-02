@@ -1,0 +1,4 @@
+'U07NativeTransport.color_orthogonal_to_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07NativeTransport.seam_color_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07NativeTransport.signed_spin_color_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07NativeTransport.path_product_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
