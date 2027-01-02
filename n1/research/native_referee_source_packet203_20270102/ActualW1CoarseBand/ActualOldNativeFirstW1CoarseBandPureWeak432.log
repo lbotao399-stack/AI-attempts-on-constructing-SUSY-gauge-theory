@@ -1,0 +1,20 @@
+'Step17Source.Occupied.Marked.actualOldNativePureBandErrorZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldNativeAlignedScheduledRepair432.coarseBandTransportPureOnePrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+native-recovery-w1/src/ActualOldNativeFirstW1CoarseBandPureWeak432.lean:121:73: warning: Variable name `hδ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+native-recovery-w1/src/ActualOldNativeFirstW1CoarseBandPureWeak432.lean:195:12: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.Marked.actualOldNativePureBandTransportFactor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldNativeAlignedScheduledRepair432.coarseBandErrorPureOnePrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

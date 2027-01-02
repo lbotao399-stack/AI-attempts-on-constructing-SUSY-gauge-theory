@@ -1,0 +1,62 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeRawReverseLikelihood432.lean:50:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawSiteLikelihoodFallback432`:
+  [Nonempty Order]
+  [Nonempty TagA]
+  [Nonempty TagB]
+  [Nonempty Box]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty Order] [Nonempty TagA] [Nonempty TagB] [Nonempty Box] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeRawReverseLikelihood432.lean:63:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawSiteLikelihoodMin432`:
+  [Nonempty Order]
+  [Nonempty TagB]
+  [Nonempty Box]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty Order] [Nonempty TagB] [Nonempty Box] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeRawReverseLikelihood432.lean:69:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawBondLikelihoodMin432`:
+  [Nonempty Order]
+  [Nonempty TagA]
+  [Nonempty Box]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty Order] [Nonempty TagA] [Nonempty Box] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeRawReverseLikelihood432.lean:75:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawSiteLikelihoodWeight432`:
+  [Nonempty Order]
+  [Nonempty TagB]
+  [Nonempty Box]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty Order] [Nonempty TagB] [Nonempty Box] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeRawReverseLikelihood432.lean:82:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawBondLikelihoodWeight432`:
+  [Nonempty Order]
+  [Nonempty TagA]
+  [Nonempty Box]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty Order] [Nonempty TagA] [Nonempty Box] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawSiteLikelihoodNonzeroEligible432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawSiteLikelihoodMin432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawBondLikelihoodMin432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawSiteLikelihoodWeight432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawBondLikelihoodWeight432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawLikelihoodProductEligible432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualOldReverseRawTaggedPredictor432.actualOldNativeRawLikelihoodFullProductEligible432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
