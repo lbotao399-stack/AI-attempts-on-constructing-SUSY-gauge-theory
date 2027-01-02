@@ -156,3 +156,13 @@ weighted R0 once and the original physical cover directly, not
 an arbitrary coverWeight callback. The complete potential
 all-Config local compiler and genuine primitive root sum remain
 needed before claiming the actual all-depth norm.
+Actual local selected open target support is now obtained directly
+by its canonical local dependent absolute label membership and
+the exact original global owner's selected open-target read.
+Thus local recasting does not create a new outside output slot.
+Together with actual D endpoints and the literal original post
+word/assigned Wick output word, every surviving output basis
+at nonzero coefficient is supported on its own component. Its
+farthest-slot position weight is therefore paid by the genuine
+connected-cover diameter with a spare exponent, not by the
+cardinality of the ambient output basis.

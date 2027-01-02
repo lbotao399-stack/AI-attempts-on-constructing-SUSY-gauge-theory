@@ -13840,6 +13840,69 @@ def actualExplicitMasterActualLocalAssignmentJan02(anchor:Key)(σ:Signature)(p:G
     (actualExplicitMasterGlobalSendClosureJan02 anchor σ p hp)
 
 
+/-- Forget only the path parameter in an absolute physical
+open label, retaining its actual output target. In particular
+this projection is unchanged under the exact local/global
+dependent Path recast. -/
+def actualExplicitMasterAbsoluteOpenTargetJan02
+    (l:ActualExplicitAbsoluteSlotLabelJan02
+      (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank):
+    Option (SignedSlot NS):=
+  match l.2 with
+  | .inl u=>some u.1
+  | _=>none
+
+/-- Every actual selected LOCAL open target has its physical
+output site in the original complete selected component.
+The exact local absolute label is an occurrence of the
+same original global input owner's assigned Path, not a
+new independently selected exterior coordinate. -/
+theorem actualExplicitMasterLocalOpenTargetSupportJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ)(hNames:Function.Injective regionNames)
+    (i:Fin (actualOldThreeListWord ([]:List (OldRawIndex N.val))
+      ((actualExplicitMasterLocalIncomingBasisJan02 anchor σ p).sort (·≤·))
+      ((actualExplicitMasterLocalComparisonBasisJan02 anchor σ p).sort (·≤·))).length)
+    (u:OpenOccurrence (actualOldLaterInheritedThreeListKey432
+      (actualExplicitMasterLocalIncomingBasisJan02 anchor σ p)
+      (actualExplicitMasterLocalComparisonBasisJan02 anchor σ p))
+      (actualOldResolvedOpen432 N M WMaster).bank i)
+    (hu:actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp i=.inl u):
+    toNativeSite (actualOldComparisonUnderlyingCoord432 u.1).1∈σ.support:=by
+  let key:=actualOldLaterInheritedThreeListKey432
+    (actualExplicitMasterLocalIncomingBasisJan02 anchor σ p)
+    (actualExplicitMasterLocalComparisonBasisJan02 anchor σ p)
+  let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp
+  let label:=actualExplicitAbsoluteSlotLabelJan02 key
+    (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank d i
+  have hlabel:label∈actualExplicitMasterLocalAbsPathLabelsJan02 anchor σ p:=by
+    exact actualExplicitCanonicalLocalAbsoluteMemJan02 WMaster (ga p) (gc p) (gd p)
+      (actualExplicitMasterLocalAbsPathLabelsJan02 anchor σ p)
+      (actualExplicitMasterLocalAbsRestrictJan02 anchor σ p hp)
+      (actualExplicitMasterLocalAbsNoRawJan02 anchor σ p hp)
+      (actualExplicitMasterGlobalSendClosureJan02 anchor σ p hp) i
+  obtain ⟨j,k,hk,ho,he⟩:=(actualExplicitMasterLocalAbsMemJan02 anchor σ p hp label).mp hlabel
+  have htarget:=congrArg actualExplicitMasterAbsoluteOpenTargetJan02 he
+  have ht:actualExplicitMasterAbsoluteOpenTargetJan02 label=some u.1:=by
+    simp [label,actualExplicitMasterAbsoluteOpenTargetJan02,actualExplicitAbsoluteSlotLabelJan02,
+      actualExplicitAbsoluteChoiceJan02,d,hu]
+  rw [ht] at htarget
+  rcases hd:gd p j with op|⟨send|acc⟩
+  · have heq:op.1=u.1:=by
+      simpa [actualExplicitMasterAbsoluteOpenTargetJan02,actualExplicitAbsoluteSlotLabelJan02,
+        actualExplicitAbsoluteChoiceJan02,hd] using htarget
+    let ha:=(Finset.mem_filter.mp hp).2.1
+    have hproj:=actualExplicitMasterOpenOutputProjectedJan02 p ha hNames j k ho op hd
+    rw [heq,actualExplicitReboundReadExactJan02 DMn SLMn mult sites r Kset O C.cutF globalOrder
+      (GlobalTable p) ha] at hproj
+    have hsig:=(Finset.mem_filter.mp hp).2.2.2
+    rw [←hsig] at hk ⊢
+    unfold actualExplicitGlobalComponentSignatureJan02 actualSelectedGasComponentSupport
+    exact Finset.mem_biUnion.mpr ⟨k,hk,hproj⟩
+  · simp [actualExplicitMasterAbsoluteOpenTargetJan02,actualExplicitAbsoluteSlotLabelJan02,
+      actualExplicitAbsoluteChoiceJan02,hd] at htarget
+  · simp [actualExplicitMasterAbsoluteOpenTargetJan02,actualExplicitAbsoluteSlotLabelJan02,
+      actualExplicitAbsoluteChoiceJan02,hd] at htarget
+
 /-- Complete selected E guard uses EXACTLY the distinct
 regular physical raw inputs of this original occurrence.
 The rare argument order selected in the new compiler is
