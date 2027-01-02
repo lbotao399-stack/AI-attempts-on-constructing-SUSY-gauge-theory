@@ -11,6 +11,9 @@ import ActualExplicitFixedSymmetricRegionJan02
 import ActualExplicitRegionalFiniteReadsJan02
 import ActualExplicitMasterRegionChoicesJan02
 import ActualExplicitMasterRegionProductJan02
+import ActualExplicitGlobalComponentSignatureJan02
+import ActualExplicitGaugeMasterReadsJan02
+import ActualExplicitGlobalGuardPacketsJan02
 import ActualExplicitMasterNumericReentryJan02
 import ActualOriginalRHSBranchTableWithMarginJan02
 import ActualCorrectedRegionalClosedScalarJan02
@@ -502,6 +505,21 @@ local notation "Wz"=>fun z=>actualOldResolveWickOnChart432 C.spinStep.L C.cutF C
   (actualExplicitMasterWickComposedReadJan02 masterW (hW z)) keep
 local notation "RW"=>fun z=>actualExplicitMasterResolvedWickAgreementJan02
   masterW (hW z) C.spinStep.L C.cutF C.cutC keep
+
+/-- Pure structural master banks used only by the complete
+global pregraph registry. Their dependent path labels are the
+same master subtypes as the physical W0/D/SL; coefficients on
+Unit are not integrated or copied into the physical banks. -/
+local notation "DM0"=>actualOldResolvedColorPath432 BM.graph keepG masterSlot masterSlot
+local notation "DM"=>({shape:=DM0.bank,coeff:=fun (_:Unit) i j p=>DM0.bank.coef i j p}:
+  ActualHeldPathFamily Unit PS PS)
+local notation "SLM"=>({shape:=SLmaster,coeff:=fun (_:Unit) i j p=>SLmaster.coef i j p}:
+  ActualHeldPathFamily Unit PS PS)
+local notation "DMn"=>actualOldNativeCoarseHeldPath432 M C.cutC DM
+local notation "SLMn"=>actualOldNativeCoarseHeldPath432 M C.cutC SLM
+local notation "WMaster"=>actualOldResolveWick432 N M C.spinStep.L C.cutF C.cutC BM.wick keep
+local notation "rGraphMaster"=>actualOldNativeCoarseHeldReads432 M C.cutC DM DM0.reads
+local notation "rScalarMaster"=>actualOldNativeCoarseHeldReads432 M C.cutC SLM SLmasterReads
 
 variable {Q E K Optional Mark PriorRead:Type}
   [Fintype E][DecidableEq E][DecidableEq K][DecidableEq Optional][DecidableEq Seed]
@@ -1015,6 +1033,106 @@ def actualOldProvenanceOwnerTableRHSDirectSymCompleteSclRead432 (t:BranchTable):
        | .inl o=>{d' with outputSupport:=d'.outputSupport∪actualOldGlobalFullOwnerHull432 sites r o}
        | .inr _=>d' }
 local notation "BT"=>fun I cs j a b d bs=>actualOldProvenanceOwnerTableRHSDirectSymCompleteSclRead432 sites r correctedSupport (table I cs j a b d bs)
+
+section ActualGlobalMaster
+/-- The original full global role list and selected branch roster.
+Unlike the older local target compiler, no prior role or
+owner read is suppressed outside an initial component. -/
+local notation "GlobalRoles"=>globalOrder.filterMap
+  (actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O)
+local notation "GlobalAssign" a b=>ActualOldLaterInheritedWickAssignment432 WMaster a b
+local notation "GlobalRecipe"=>ActualExplicitPriorGuardRecipeJan02 (N:=N)(K:=K) (fun e:E=>mult (.inl e))
+variable (globalTicket:O→Ticket)
+local notation "GlobalRareDefault"=>actualExplicitMasterGlobalDefaultKeysJan02
+  (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+  (anchorsTag:=anchorsTag)(covered:=covered)(O:=O) globalTicket
+variable (globalDefaultArgs:GlobalRareDefault→List (Link N.val))
+local notation "MasterOptional"=>actualExplicitMasterGlobalOptionalPacketJan02
+  (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+  (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+  (anchorsTag:=anchorsTag)(covered:=covered)(lab:=lab)(stages:=stages)(pot:=pot)(extra:=extra)
+  (O:=O)(globalTicket:=globalTicket) globalDefaultArgs
+local notation "MasterMandatory"=>actualExplicitMasterMandatoryOwnerReadPacketJan02
+  (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+  (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+  (anchorsTag:=anchorsTag)(covered:=covered)(pot:=pot)(mandatoryExtra:=mandatoryExtra)
+local notation "wMaster"=>actualOldOrdinaryNativeWindows432 N M C.gaugeStep.L sites r Tree
+variable (globalRecipe:∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→GlobalRecipe)
+variable (globalRemote:∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→
+  ActualOldWholeSiteRemoteRead432 (N:=N)(M:=M) (fun e:E=>mult (.inl e)))
+variable (globalCompanion:∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→Copy→Bool)
+variable (globalRareCopies:∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→Finset Copy)
+variable (globalRareArgs:∀j a b d bs,globalRareCopies j a b d bs→List (Link N.val))
+local notation "MasterPrior" j a b d bs=>
+  actualExplicitGlobalPriorGuardPacketJan02 DMn.shape SLMn.shape mult S V T v cut sites r Kset O
+    (globalRecipe j a b d bs) (globalRemote j a b d bs) (globalCompanion j a b d bs)
+    (globalRareCopies j a b d bs) (globalRareArgs j a b d bs)
+local notation "MasterPriorSupport" j a b d bs=>
+  actualExplicitGlobalPriorRemoteSupportJan02 DMn.shape SLMn.shape mult S sites r Kset O
+    (globalRemote j a b d bs)
+
+-- Genuine pre-role master gauge/matter metadata; actual raw Scl
+-- and both regional scalar root endpoints retained as before.
+local notation "masterPreReads" k=>globalReads k++
+  actualOldSelectedPostRoleReads432 DMn SLMn rGraphMaster rScalarMaster
+    (actualOldSelectedPostRoleOfKey432 DMn SLMn mult Bset Kset O k)
+local notation "masterPreRaw" k=>actualOldRHSCompleteFineRawRead432 RF C.forest (masterPreReads k) (globalRaw k)
+local notation "masterPreWin" k=>((actualOldComponentCoordinates432 wMaster (masterPreRaw k) ∅).biUnion wMaster.patch).image
+  (fun a=>a.1.1)
+local notation "masterRead0"=>fun k:Key=>
+  let d:ActualOrdinaryDecoratedRead N.val M.val:={readBase k with
+    outputSupport:=(readBase k).outputSupport∪SclSupport k∪correctedSupport k}
+  actualRHSDecorateOwnerWithMargin RF RC C.forest C.gaugeStep.L (masterPreReads k)
+    (globalRaw k) (globalCoarse k) xiF xiC cF cC
+      {d with windowReads:=d.windowReads∪masterPreWin k}
+
+variable (globalAdmitted:Finset Mark→List(Finset Mark×Finset Mark)→Fin LwM.count→
+  ∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→Prop)
+local notation "MasterComparisonRead"=>fun (j:Fin LwM.count)(r:Region)=>
+  actualOldSelectedComparisonRegionReads432 () regionsM j r ()
+
+def actualExplicitTrueGlobalMasterRecordJan02
+    (I:Finset Mark)(cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)
+    (a b:Bs)(d:GlobalAssign a b)(bs:List(Bs×Bs)):=
+  actualExplicitCompleteGlobalBranchJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+    masterRead0 globalOrder WMaster () regionsM regionKey MasterMandatory MasterOptional
+    (MasterPrior j a b d bs) (MasterPriorSupport j a b d bs) wMaster
+    rGraphMaster rScalarMaster globalReads globalRaw globalCoarse priorRead MasterComparisonRead
+    RF RC C.forest xiF xiC cF cC globalAdmitted I cs j a b d bs
+
+local notation "GB"=>ActualExplicitBranchKeyJan02 WMaster LwM.count GlobalRoles.length ×
+  (Fin GlobalRoles.length→Finset Mark×Finset Mark)
+def actualExplicitGlobalMasterBranchesJan02:Finset GB:=by
+  classical
+  letI:=actualExplicitBranchFintypeJan02 WMaster LwM.count GlobalRoles.length
+  exact Finset.univ
+
+variable (IGlobal:Finset Mark)
+local notation "allGlobal"=>actualExplicitGlobalMasterBranchesJan02
+local notation "GlobalTable"=>fun p:GB=>
+  actualExplicitTrueGlobalMasterRecordJan02 IGlobal (List.ofFn p.2)
+    p.1.1 p.1.2.1 p.1.2.2.1 p.1.2.2.2.1 (List.ofFn p.1.2.2.2.2)
+local notation "Signature"=>ActualExplicitComponentSignatureJan02 DMn SLMn mult sites r Kset O
+variable (baseGlobalZ:Signature→Finset Act)
+
+def actualExplicitGlobalMasterClassRawJan02(anchor:Key)(σ:Signature):Finset (Link N.val):=
+  actualExplicitComponentRawUnionJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF globalOrder
+    allGlobal GlobalTable anchor σ
+def actualExplicitGlobalMasterClassZJan02(anchor:Key)(σ:Signature):Finset Act:=
+  actualExplicitComponentZUnionJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF globalOrder
+    allGlobal GlobalTable wMaster baseGlobalZ anchor σ
+
+/-- Actual physical selected gauge chart on the exact immutable
+global master class population. Its W/graph/scalar numerical
+families are reentered on the true displayed raw/Z sets;
+no hPopulation assumption in this constructor. The old local
+coefficient projection must still be bound once to its class. -/
+def actualExplicitGlobalMasterPhysicalChartJan02(anchor:Key)(σ:Signature):=
+  actualExplicitGaugeChartWithCopyQJan02 S.template V T v cut sites r UF dchart cfrozen χfrozen
+    (actualExplicitGlobalMasterClassRawJan02 anchor σ)
+    (actualExplicitGlobalMasterClassZJan02 anchor σ) unused y hy Qcopy
+
+end ActualGlobalMaster
 /-- Explicit original outer guard and tracked actual complete
 component predicate. The historical full-mask file is absent;
 the tracked ratio transport proof unfolds it using these exact

@@ -46,6 +46,56 @@ variable (L:ℕ)(cutN:Paper.Lattice N)
 variable (keys:List Key)
 local notation "Record"=>ActualExplicitGlobalBranchRecordJan02 (I:=I) D SLog mult sites r Kset O keys
 
+/-- Any actual complete physical fine-site token shared by
+two original keys joins them in the REAL graph of the complete
+branch. The actual decorated table remains unchanged. -/
+theorem actualExplicitGlobalSharedFineSiteJan02(B:Record)(h:B.table.admissible)(a b:Key)(x:Site N.val)
+    (ha:(.fineSite x:Read)∈B.keyRead a)(hb:(.fineSite x:Read)∈B.keyRead b):
+    (actualProjectedDecoratedComponents N M L cutN
+      (fun k=>actualOldOrdinaryProjectedGraphAdapter432 cutN (B.table.decorated k))).Reachable a b:=by
+  have hD:B.table.decorated=fun k=>actualOldOrdinaryDecorateOwnerRead432
+      (B.keyBase k) (B.keyRead k) (B.keyRaw k) (B.keyCoarse k):=
+    funext (B.decoratedExact h)
+  rw [hD,actualOldOrdinaryProjectedGraphAdapter_graph432]
+  exact actualOldOrdinaryOwnerSharedFineSiteJoin432 B.keyBase B.keyRead B.keyRaw B.keyCoarse L a b x ha hb
+
+theorem actualExplicitGlobalSharedCoarseSiteJan02(B:Record)(h:B.table.admissible)(a b:Key)(x:Site M.val)
+    (ha:(.coarseSite x:Read)∈B.keyRead a)(hb:(.coarseSite x:Read)∈B.keyRead b):
+    (actualProjectedDecoratedComponents N M L cutN
+      (fun k=>actualOldOrdinaryProjectedGraphAdapter432 cutN (B.table.decorated k))).Reachable a b:=by
+  apply actualProjectedSharedRead_join N M L cutN _ a b (toNativeSite x)
+  · rw [actualOldOrdinaryProjectedGraphAdapter_support432,B.decoratedExact h a]
+    exact actualOldOrdinaryDecorateOwnerCoarseSite432 (B.keyBase a) (B.keyRead a) (B.keyRaw a) (B.keyCoarse a) L x ha
+  · rw [actualOldOrdinaryProjectedGraphAdapter_support432,B.decoratedExact h b]
+    exact actualOldOrdinaryDecorateOwnerCoarseSite432 (B.keyBase b) (B.keyRead b) (B.keyRaw b) (B.keyCoarse b) L x hb
+
+/-- Literal input/send/accept incidence on the true global
+branch. Every pair sharing its target read is necessarily
+inside one actual component, even if its numerical kernel
+coefficient is zero. -/
+theorem actualExplicitGlobalSelectedSendJoinJan02(B:Record)(h:B.table.admissible)(a b:Key)(x:Site N.val)
+    (ha:(.fineSite x:Read)∈B.selectedIncidence a)(hb:(.fineSite x:Read)∈B.selectedIncidence b):
+    (actualProjectedDecoratedComponents N M L cutN
+      (fun k=>actualOldOrdinaryProjectedGraphAdapter432 cutN (B.table.decorated k))).Reachable a b:=
+  actualExplicitGlobalSharedFineSiteJan02 D SLog mult sites r Kset O L cutN keys B h a b x
+    (B.selectedIncidenceRead h a _ ha) (B.selectedIncidenceRead h b _ hb)
+
+/-- Even deleted raw comparison letters force the actual
+region join at coincident physical sites. -/
+theorem actualExplicitGlobalRawComparisonJoinJan02(B:Record)(h:B.table.admissible)(a b:Key)(x:Site N.val)
+    (ha:(.fineSite x:Read)∈B.rawComparisonIncidence a)(hb:(.fineSite x:Read)∈B.rawComparisonIncidence b):
+    (actualProjectedDecoratedComponents N M L cutN
+      (fun k=>actualOldOrdinaryProjectedGraphAdapter432 cutN (B.table.decorated k))).Reachable a b:=
+  actualExplicitGlobalSharedFineSiteJan02 D SLog mult sites r Kset O L cutN keys B h a b x
+    (B.rawComparisonIncidenceRead h a _ ha) (B.rawComparisonIncidenceRead h b _ hb)
+
+theorem actualExplicitGlobalOpenTargetJoinJan02(B:Record)(h:B.table.admissible)(a b:Key)(x:Site M.val)
+    (ha:(.coarseSite x:Read)∈B.selectedIncidence a)(hb:(.coarseSite x:Read)∈B.selectedIncidence b):
+    (actualProjectedDecoratedComponents N M L cutN
+      (fun k=>actualOldOrdinaryProjectedGraphAdapter432 cutN (B.table.decorated k))).Reachable a b:=
+  actualExplicitGlobalSharedCoarseSiteJan02 D SLog mult sites r Kset O L cutN keys B h a b x
+    (B.selectedIncidenceRead h a _ ha) (B.selectedIncidenceRead h b _ hb)
+
 /-- Recompute the actual original component from the full global
 branch table, not from the pre-role skeleton. -/
 def actualExplicitGlobalComponentKeysJan02 (B:Record)(anchor:Key):Finset Key:=

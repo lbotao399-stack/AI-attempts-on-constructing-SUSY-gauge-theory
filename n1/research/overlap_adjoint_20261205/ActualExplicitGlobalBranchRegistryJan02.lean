@@ -4,6 +4,7 @@ import ActualOldComparisonOwnedOriginalRoster432
 import B7ActualOldOptionalCurrentPhysicalReadDispatcher432
 import B7ActualOldRHSXiPhysicalReadAttachment432
 import ActualOldSelectedComponentPostReadRegistry432
+import ActualExplicitGlobalSlotIncidenceJan02
 
 /-! Complete original GLOBAL pregraph branch record before
 any target component or Used is selected. Clone the actual corrected
@@ -100,6 +101,17 @@ def actualExplicitGlobalPriorKeyReadsJan02
       (cs.get ⟨i.val,hcs.symm ▸ i.isLt⟩).1 (bs.get ⟨i.val,hbs.symm ▸ i.isLt⟩).1
     else []).flatten
 
+/-- Original Regions: every raw comparison letter remains at its
+actual region owner BEFORE whole CAR. Even if its sign partner
+deletes it, the physical site joins both relevant regions. -/
+def actualExplicitGlobalComparisonRawReadsJan02(j:Fin Lw.count)(k:Key):List Read:=
+  (((actualOldComparisonOwnedRosterAt432 z0 regions j).letters.filter
+      (fun a=>regionKey a.1=k)).map
+      (fun a=>ActualOldPhysicalRead432.fineSite
+        (actualOldComparisonUnderlyingCoord432 a.2).1))
+
+/-- Actual raw-coordinate support read, not an extra
+numerical gauge evaluation or a new CAR slot. -/
 def actualExplicitGlobalBranchBaseReadsJan02
     (cs:List (Finset Mark×Finset Mark))(hcs:cs.length=Roles.length)
     (j:Fin Lw.count)(bs:List(Bs×Bs))(hbs:bs.length=Roles.length)(k:Key):List Read:=
@@ -110,7 +122,8 @@ def actualExplicitGlobalBranchBaseReadsJan02
     (actualOldSelectedPostRoleOfKey432 D SLog mult Bset Kset O k)++
   actualExplicitGlobalPriorKeyReadsJan02 D SLog mult sites r Kset O keys
     priorRead cs hcs bs hbs k++
-  ((regions.map Prod.fst).filter fun a=>regionKey a=k).flatMap (comparisonRead j)
+  ((regions.map Prod.fst).filter fun a=>regionKey a=k).flatMap (comparisonRead j)++
+  actualExplicitGlobalComparisonRawReadsJan02 D SLog mult sites r Kset O z0 regions regionKey j k
 
 variable (RF:ActualOldRHSRepairInstruction432 (n:=N.val))
 variable (RC:ActualOldRHSRepairInstruction432 (n:=M.val))
@@ -166,7 +179,14 @@ structure ActualExplicitGlobalBranchRecordJan02 where
   keyRaw:Key→Finset (Link N.val)
   keyCoarse:Key→Finset (Link M.val)
   keyZ:Key→Finset I
+  keyBase:Key→ActualOrdinaryDecoratedRead N.val M.val
+  selectedIncidence:Key→List Read
+  rawComparisonIncidence:Key→List Read
   complete:table.completeRead=keys.flatMap keyRead
+  decoratedExact:table.admissible→∀k,table.decorated k=
+    actualOldOrdinaryDecorateOwnerRead432 (keyBase k) (keyRead k) (keyRaw k) (keyCoarse k)
+  selectedIncidenceRead:table.admissible→∀k v,v∈selectedIncidence k→v∈keyRead k
+  rawComparisonIncidenceRead:table.admissible→∀k v,v∈rawComparisonIncidence k→v∈keyRead k
 
 def actualExplicitCompleteGlobalBranchJan02
     (I0:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)
@@ -178,9 +198,15 @@ def actualExplicitCompleteGlobalBranchJan02
       cs.length=Roles.length∧C⊆word.value.raw.toFinset
   · let own:=actualOldPregraphPhysicalSlotGasKey432 DP SP mult Bset Kset O keys
       regionKey A C bs hvalid.1 hvalid.2.1 word hvalid.2.2.2
-    let rb:=actualExplicitGlobalBranchBaseReadsJan02 D SLog rD rS mult sites r Kset O keys
+    let rb0:=actualExplicitGlobalBranchBaseReadsJan02 D SLog rD rS mult sites r Kset O keys
       z0 regions regionKey globalReads priorRead comparisonRead mandatoryPacket optionalPacket priorPacket
       cs hvalid.2.2.1 j bs hvalid.2.1
+    let inc:=actualExplicitInputOwnerSiteReadsJan02
+      (actualOldLaterInheritedThreeListKey432 A C)
+      (actualOldResolvedOpen432 N M W0).bank
+      (actualOldResolvedPair432 N M W0).bank own d
+    let rawInc:=actualExplicitGlobalComparisonRawReadsJan02 D SLog mult sites r Kset O z0 regions regionKey j
+    let rb:=fun k=>rb0 k++inc k
     let base:=fun k=>actualExplicitGlobalBranchDecoratedBaseJan02 D SLog mult sites r Kset O L cutN read0
       mandatoryPacket optionalPacket priorPacket priorSupport w globalRaw globalCoarse RF RC forest xiF xiC cF cC k
       (actualOldProvenanceKeyCompleteRead432 W0 A C d own rb k)
@@ -188,9 +214,20 @@ def actualExplicitCompleteGlobalBranchJan02
     exact ⟨actualOldProvenanceRegisteredBranchFromReads432 DP SP mult W0 Bset Kset O A C d
       own base rb rr cr keys
       (admitted I0 cs j A C d bs∧actualOldProvenancePhysicalMatch432 W0 A C d),keyRead,
-      (fun k=>rr k (keyRead k)),(fun k=>cr k (keyRead k)),(fun k=>(CPacket k).z),rfl⟩
+      (fun k=>rr k (keyRead k)),(fun k=>cr k (keyRead k)),(fun k=>(CPacket k).z),
+      base,inc,rawInc,rfl,fun _ _=>rfl,?_,?_⟩
+    · intro _ k e he
+      change e∈rb k++_
+      exact List.mem_append_left _ (List.mem_append_right _ he)
+    · intro _ k e he
+      change e∈rb k++_
+      apply List.mem_append_left
+      apply List.mem_append_left
+      unfold rb0 actualExplicitGlobalBranchBaseReadsJan02
+      exact List.mem_append_right _ he
   · exact ⟨{decorated:=read0,completeRead:=[],admissible:=False},fun _=>[],fun _=>∅,
-      fun _=>∅,fun _=>∅,by simp⟩
+      fun _=>∅,fun _=>∅,read0,fun _=>[],fun _=>[],by simp,
+      fun h=>False.elim h,fun h=>False.elim h,fun h=>False.elim h⟩
 
 end
 end Step17Source.Occupied.Marked
