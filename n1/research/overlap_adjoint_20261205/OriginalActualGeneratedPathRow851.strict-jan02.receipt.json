@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/target_many_fields_20261231/research/OriginalActualGeneratedPathRow851.lean",
+  "tracked_source_git_blob": "feb7df1860b1068168fefe7afbc2946f14208bc4",
+  "scope": "Exact original generated path-row absolute price domination and row formula. Sequential actual native module replay, not full actual compiler.",
+  "source_sha256": "bf4525ebe1ff95002fe533e6c887c5adf64783bea0f73d6f279c7a7f42e1f8c0",
+  "log_sha256": "6e38406f8d79fd814c2b79e9b186929deba03a3e03f8d432980431fa37b648ea",
+  "axiom_reports": 4,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}
