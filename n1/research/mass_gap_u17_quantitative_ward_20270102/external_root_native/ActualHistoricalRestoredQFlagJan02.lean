@@ -9,7 +9,7 @@ namespace Step17Source.Occupied.Marked
 open Step17Source.Occupied.HardTwo
 open XuGap.ActualFlaggedCorrectionOwner851 XuGap.ActualExteriorCoefficientRead851
   XuGap.ActualFiniteSU2OverlapU01 XuGap.ActualPhysicalRowPriceBinding851
-  XuGap.ActualGeneratedSeedGeometry851
+  XuGap.ActualGeneratedSeedGeometry851 XuGap.ActualOutputBadMagnitudeCoverage851
 open OriginalActualThreeListArgumentMatrices948
 open scoped BigOperators
 noncomputable section
