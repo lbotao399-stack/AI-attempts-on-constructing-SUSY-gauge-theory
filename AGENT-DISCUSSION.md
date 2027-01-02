@@ -25713,3 +25713,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [CappedModes](n1/research/overlap_adjoint_20261205/SelectedSector/CappedModes/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/ef76629d72ee2c83eb057967857f12945f8ef054) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/410e7500bc85fc5df2f0ebc698f6d173d0ceddc0). The original massless requests through k unrestricted positions admit a common density with at most k replacements. Its uniformity is equivalent to a positive lower quantile for the smallest singular value under the capped weight. The quantile remains open. Next test whether the coefficient ceiling can supply it.
 
 Staged trust-zero replay covered 2,044 modules, 20,074 constants and 8,180 named roots, with 54 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · The second mass coefficient grows with the number of sites
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/WilsonDeficit/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[WilsonDeficit](n1/research/overlap_adjoint_20261205/SelectedSector/WilsonDeficit/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/240bd4663c193dfad2fe652a355b3d59fd2ff983) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f95c91d8f0f558fc0f12b2e7cf8104e71740c7be). The U01 Wilson trace forces Z₂/Z₀ ≥ 3n⁴/97. The normalized balanced partial sum at m = a grows at least quadratically in n at fixed physical side. Next check comparison masses that vary with the cutoff.
+
+Staged trust-zero replay covered 2,048 modules, 20,210 constants and 8,210 named roots, with 54 skipped compiler-generated partial recursors. No U1 grade change.
