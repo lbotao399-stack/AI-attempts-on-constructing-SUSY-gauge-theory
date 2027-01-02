@@ -1,0 +1,5 @@
+exact same-type wire mass covariance checks PASS
+mesh q=pi/ 32 massTest(template)= 0.9999999999999996
+mesh q=pi/ 128 massTest(template)= 0.9999999999999999
+mesh q=pi/ 512 massTest(template)= 1.0
+actual paired projected color-spin norm and sign grid PASS; finite numerical diagnostic only
