@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeOriginalGeneratedReferenceCap432",
+  "sourceSHA256": "96d3d8067ef0e5f2b1cf9de47899ba1367890cb8e8f4a04e777d2452f1f1471f",
+  "logSHA256": "f64abbd7688e74f956579292450c4b523f4e934a19abc86e55a568622209323c",
+  "objectSHA256": "ee70a24c343b435369ed64db69198f885db2c25fcbec793c3b5ccce9977b0346",
+  "exit": 0,
+  "wallSeconds": 14.809477904000232,
+  "directImports": {
+    "ActualOldNativeGraphAlignedFineReadCore432": "910e53475559185f9fe1207a9e96ff5664ce13121c6bb474dd275c1603054d6d",
+    "OriginalActualRepairPathCompatibility851": "d7655a84a035472534dd374a572bfa85e86b4409967c4dd7b12dcead1e43a5de",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeOriginalOwnerRankInduction432",
+  "sourceSHA256": "f1f429ec2dcdb11fac96e85e09b12b744be57a480ce9b9c7711743594af74894",
+  "logSHA256": "c9f65ad9ec6a9fbd6dbde8d06cda8af7e56e25da745eaa17456a128e17aa131e",
+  "objectSHA256": "ef4be57dd56861ebb36bf001b6665e401b3a1d0b1213fcc188ca9beb5f2becdb",
+  "exit": 0,
+  "wallSeconds": 41.888837484999385,
+  "directImports": {
+    "ActualOldNativeGraphAlignedFineReadCore432": "910e53475559185f9fe1207a9e96ff5664ce13121c6bb474dd275c1603054d6d",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8"
+  }
+}

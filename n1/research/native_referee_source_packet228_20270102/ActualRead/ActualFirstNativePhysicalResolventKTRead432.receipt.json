@@ -1,0 +1,11 @@
+{
+  "module": "ActualFirstNativePhysicalResolventKTRead432",
+  "sourceSHA256": "d3f6b90ad04c200db8ccf658fb95e2b3de537b13d23343fc5db1b2ad5d8ce2f2",
+  "logSHA256": "eb32c844d40e764ecbfd323f651df0d77b3b26324f8707947048949c3f43ce5d",
+  "objectSHA256": "981e24d0534bb8716ff8df321caeb7fe5631082b49a4d96805fdf76e4bb1b6e2",
+  "directImportObjects": {
+    "ActualFirstNativePhysicalProductRead432": "ca7c45d4ed53891af688209cacf5b380b0f307425c62db4f76301f2c0f84a975"
+  },
+  "exit": 0,
+  "wallSeconds": 134.97082120499908
+}

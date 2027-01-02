@@ -1,0 +1,5 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativeWeightedShortLongBudget432.lean:86:23: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativeWeightedShortLongBudget432.lean:86:53: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativeWeightedShortLongBudget432.lean:93:23: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativeWeightedShortLongBudget432.lean:93:53: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+'Step17Source.Occupied.Marked.actualNativeShortLongBudget432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+{
+  "module": "ActualFirstNativePhysicalProductRead432",
+  "sourceSHA256": "c756a67a46b45f766b3d99b938d6f919d0787b378240d4b6b7ba7a9949c4deae",
+  "logSHA256": "ef23c8ed4e7f8c9fa68bd1971ee5cf9bba2bceaf30b69c043ddde63d3efc9c35",
+  "objectSHA256": "ca7c45d4ed53891af688209cacf5b380b0f307425c62db4f76301f2c0f84a975",
+  "directImportObjects": {
+    "ActualFirstNativePrimitiveReadFixedShapeBridge432": "86eec2fe8fa0c6ca0a305ef2e9f7c4970a21d256a451b8fd073f0ff511b0f521"
+  },
+  "exit": 0,
+  "wallSeconds": 139.36930890000076
+}

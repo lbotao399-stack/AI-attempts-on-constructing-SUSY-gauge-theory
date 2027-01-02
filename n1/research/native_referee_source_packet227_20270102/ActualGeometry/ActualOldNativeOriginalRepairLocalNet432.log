@@ -1,0 +1,5 @@
+'XuGap.ActualRepairLocalNet851.actualCompactGroupNet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairLocalNet851.localNetCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairLocalNet851.localNetApprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairLocalNet851.approxGaugeFrameEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairLocalNet851.boundaryNetExist' depends on axioms: [propext, Classical.choice, Quot.sound]

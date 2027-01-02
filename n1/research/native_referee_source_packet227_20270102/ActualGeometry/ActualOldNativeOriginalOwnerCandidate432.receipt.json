@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeOriginalOwnerCandidate432",
+  "sourceSHA256": "3f7512ea1da502e662144ac82a269a85cf9c6e8a22c251d55db2d9a544342e7e",
+  "logSHA256": "2d48501df415dadb4ce04b0ecfd1c69e58be8d88254428e653c4595e2faf5c6d",
+  "objectSHA256": "079065149df1a2354dbc6c4a97e2f18966f46b03190819eac76666f2be1885d0",
+  "exit": 0,
+  "wallSeconds": 14.113751126998977,
+  "directImports": {
+    "ActualOldNativeOriginalOwnerRankInduction432": "ef4be57dd56861ebb36bf001b6665e401b3a1d0b1213fcc188ca9beb5f2becdb",
+    "ActualOldNativeOriginalRepairLocalNet432": "5b67318cd53ba1f585474b2fde351921caf41b6f9f0a225611af1812d15e978a"
+  }
+}

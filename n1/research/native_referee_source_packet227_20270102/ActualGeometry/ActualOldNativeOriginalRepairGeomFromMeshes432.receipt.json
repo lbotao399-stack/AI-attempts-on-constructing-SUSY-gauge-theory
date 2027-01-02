@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeOriginalRepairGeomFromMeshes432",
+  "sourceSHA256": "2da51908fccd9b898e2382c69a64f90d4870694de9dbcce60c142b5d7c8de12d",
+  "logSHA256": "cff6c1b5a7d83b539242222319d8dc3b0c2a0392ad1a1229db0b4a7bc0b9fb7a",
+  "objectSHA256": "3620f8a41e510956aa35bb69e903d2ec4225223e1679c4e77ac97cc6ef59b6a3",
+  "exit": 0,
+  "wallSeconds": 11.765380606997496,
+  "directImports": {
+    "ActualOldNativeOriginalRepairRankPrice432": "506d692fecc8d6b56a2f0dde28f3a1bf2850ccf30d45dd78fc8a73a62690c111",
+    "ActualOldNativeOriginalOwnerCandidate432": "079065149df1a2354dbc6c4a97e2f18966f46b03190819eac76666f2be1885d0"
+  }
+}

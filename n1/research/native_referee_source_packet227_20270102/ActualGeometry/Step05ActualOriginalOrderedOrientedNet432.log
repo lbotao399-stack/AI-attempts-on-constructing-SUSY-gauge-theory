@@ -1,0 +1,21 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-geometry-v4/src/Step05ActualOriginalOrderedOrientedNet432.lean:29:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualRepairRectCuts432.actualPeriodicCellSitesNonempty432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-geometry-v4/src/Step05ActualOriginalOrderedOrientedNet432.lean:271:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualRepairRectCuts432.actualIntegerPointInCellSites432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualRepairRectCuts432.actualChargeJFundamental432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualOriginalOrderedCellNetCandidate432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualCellMinColorUnique432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualChargeTransportChord432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualOriginalOrientedNetApprox432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

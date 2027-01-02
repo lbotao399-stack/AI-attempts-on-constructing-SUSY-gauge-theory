@@ -1,0 +1,10 @@
+ActualFirstNativeSignedCoarseLift432.lean:35:38: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵s̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualFirstNativeSignedCoarseLift432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

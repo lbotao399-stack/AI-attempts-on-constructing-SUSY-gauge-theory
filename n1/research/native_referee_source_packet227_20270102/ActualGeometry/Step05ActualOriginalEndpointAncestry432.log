@@ -1,0 +1,35 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-geometry-v4/src/Step05ActualOriginalEndpointAncestry432.lean:138:71: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Try this:
+  [apply] abel_nf
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-geometry-v4/src/Step05ActualOriginalEndpointAncestry432.lean:305:67: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-geometry-v4/src/Step05ActualOriginalEndpointAncestry432.lean:306:67: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-geometry-v4/src/Step05ActualOriginalEndpointAncestry432.lean:318:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-geometry-v4/src/Step05ActualOriginalEndpointAncestry432.lean:318:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-geometry-v4/src/Step05ActualOriginalEndpointAncestry432.lean:318:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-geometry-v4/src/Step05ActualOriginalEndpointAncestry432.lean:322:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-geometry-v4/src/Step05ActualOriginalEndpointAncestry432.lean:322:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-geometry-v4/src/Step05ActualOriginalEndpointAncestry432.lean:322:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'XuGap.ActualRepairRectCuts432.actualPeriodicPositiveWidthFromLocalEndpoints432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualOriginalRetainedPositiveWidth432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeOriginalPeriodicMeshAdapter432",
+  "sourceSHA256": "6e07caa88d0c94dbff141221ad48d4efa12aedb155d061521babf43eee98090c",
+  "logSHA256": "f0c7a8e67ad11ef2b983fca8635386b2e6ee091922d3fe14303c342cc7ef937e",
+  "objectSHA256": "ebdd4414b4b03246f3222fbb172ca64b8b2b9f11522ba2af7b95b009b4373214",
+  "exit": 0,
+  "wallSeconds": 11.606187378001778,
+  "directImports": {
+    "Step05ActualOriginalPhysicalBoundaryMesh432": "43d76533d0ba86d969dc6b70b3d385bf2256899866b9b548da279a2b0094c3d0",
+    "ActualOldNativeOriginalMeshFromLifted432": "f27ce06be0824512366a10da00fc3bc20d0d2f6e7340fd6cf5a14fef4e38b1f2",
+    "ActualOldNativeOriginalRepairGeomFromMeshes432": "3620f8a41e510956aa35bb69e903d2ec4225223e1679c4e77ac97cc6ef59b6a3"
+  }
+}
