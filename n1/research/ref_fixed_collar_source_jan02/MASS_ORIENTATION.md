@@ -69,3 +69,17 @@ If the objective is only normalized expectation equality, the
 common orientationSign cancels directly via the existing
 ActualLinkedIntegral.literal_raw_normalized; absolute weighted
 identity additionally needs the exact scalar proved here.
+
+Independent exact replay: verify_mass_orientation.py passed 91,430
+signed Pf summands, including full permutations for up to four pairs,
+all matched 2^p p! permutations for up to six pairs with varying
+signed weights, and the actual 12-component spin/color local order.
+The local pair order is [0,3,1,4,2,5,6,9,7,10,8,11], even; old
+block weights are [-1,-1,-1,+1,+1,+1], literal reversal also
+has product -1. Every tested even period gives +1 total.
+
+A source candidate MatchedPfCount is staged separately against
+Paper.Pfaffian, with exact equivalence between matched permutations
+and a pair permutation times a function to Bool, including the
+unnormalized 2^p p! factor. This proof is not yet native-compiled;
+the replay above is only a finite independent verification.
