@@ -1,0 +1,73 @@
+# Actual same-tag synthetic mixed receiver (local proof tool only)
+
+The new source candidate is `ActualSameTagRiskReceiver.lean`. The actual
+constant pairing in the port has a stronger property than an arbitrary
+unitary: `Matter/Pair.pairing` is the signed antidiagonal
+(1,-1,1), and `fullM` is its Kronecker product with the one-dimensional
+identity. It permutes colour (0↔2,1 fixed), preserves site and spin,
+is its own inverse and has unit-modulus entries on exactly one sitewise
+row/column. No sqrt(3) conversion estimate is needed here.
+
+For a native even input F, read K_b(i,j)=portB(F,(b,i),(b,j)).
+Define a synthetic native mixed degree-two ribbon
+
+    H_T(i,j)=s(j) K_T(i,flip(j)),
+    H_F(i,j)=s(i) K_F(flip(i),j);
+    W_b=faceD true false H_b.
+
+The physical F is untouched. This is precisely K_T J* or J K_F,
+not an identification of charges. `sourcePair`, `mixedRibbon`,
+`mixed_port` and `receiver_crib` implement that literal source,
+with port sign retained. `mixedPrice` transfers the original
+unordered-mask price to the unique native mixed tray. Zero input
+diagonal has zero price; no repeated exterior slot survives.
+The signed permutation preserves every endpoint and the cardinality
+on nonzero masks, hence the exact original Scree.tariff is unchanged.
+
+The native `BedP` receiver is now explicit: each output crumb is either
+identically zero, or is one original input crumb times a fixed sign of
+unit modulus (source parity, J sign and mixed output parity).
+The original `Signs` includes actual ContDiffAt and all permitted
+iterated derivatives; composing with the constant continuous linear
+complex multiplication changes neither derivative bound nor order.
+No Cauchy or product-rule penalty. Further, each unordered original
+two-element same-tag mask appears in exactly two output ordered trays,
+since flip is an involution on one endpoint; summing over all output
+trays therefore costs at most 2 times the original tariff budget.
+
+The remaining `PressB` constructor requires the explicit source gauge
+law for the synthetic ribbon, measurability, complete camp support and
+formal tariff sum receipt. They are mathematically straightforward
+but not claimed compiled here. Gauge law is the actual
+`Prism.iceB` with same Bool; the constant pairing identity
+(UJU^t=J) yields (K_TJ^*\mapsto U_x(K_TJ^*)U_y^*)
+and (JK_F\mapsto U_x(JK_F)U_y^*).
+Native `Hest.sailR` now transports exactly the synthetic
+`faceD true false` coefficient; no extra phase.
+Camp support follows from the input Flour and preservation of sites;
+measurability from the finite port reads, coefficient linear maps,
+and `Pastry.twinC`.
+Quarter-neutrality is exact for the synthetic mixed ribbon, not F.
+
+The actual returnP theorem selects the Canvas before its universally
+quantified PressB F. With these exact receipts it returns the desired
+same-type derivative estimate, converting back with the same
+signed permutation; no multiplicity factor appears in the per-rock
+crack apart from the original ordered-mask count (at most 2 in the
+full root tariff). The downstream same-tag primitive remains the
+one in ActualSameTagOathAssembly. The auxiliary W is never inserted
+into the physical action, and no source law, admissible region,
+gauge weight or marked denominator is changed.
+
+Scope: uncompiled candidate, no strict native receipt or score claim.
+
+Further implementation: `price_double` reindexes the complete finite
+sum by `flipEndpoint`, then applies the actual unordered-label
+injection from the same-tag primitive. `receiver_fitted` uses the
+original Flour.door and unchanged camp; `receiver_measurable` uses
+actual crumb entries and Pastry.twinC. `receiver_press` assembles all
+these fields, with the direct gauge intertwiner as the only remaining
+separate argument (mathematical finite-matrix identity above).
+All Lean declarations remain source candidates; no compile claim.
+The independent checker exhausts ten mask/tariff domains and eighty
+arbitrary integer jet conversion tables, including diagonal collisions.
