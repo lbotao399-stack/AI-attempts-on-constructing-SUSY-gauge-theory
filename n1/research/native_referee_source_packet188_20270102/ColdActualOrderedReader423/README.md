@@ -1,0 +1,1 @@
+Actual native nextX/shot operator norm ≤card(one-particle n)^2 exp(−u) from literal reserve/weld and CAR legs, true Safe and paired unitary. Does not tend zero on actual fixed-t terminal mesh (global cardinal grows exponentially n, u~log²n); no fitted comparison.

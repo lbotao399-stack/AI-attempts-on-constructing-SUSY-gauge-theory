@@ -1,0 +1,1 @@
+Literal original Gloss.Year amplitudeF and ratioRF definition prefix under original names. Same unpinned cabinQ, net and actual native paired heat; no full Gloss.Year import, no actual full marked vector or fit.

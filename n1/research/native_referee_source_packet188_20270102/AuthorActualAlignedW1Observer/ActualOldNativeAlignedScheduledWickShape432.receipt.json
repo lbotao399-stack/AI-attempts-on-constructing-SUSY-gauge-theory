@@ -1,0 +1,13 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAlignedScheduledWickPaths432": "48d165c3146b6e430480cd00aab78d44f39bac4eae7d54ead4137b54628c9ba7"
+  },
+  "exit": 0,
+  "logSHA256": "f073d2a825bd3044bfcf86db37ec3261faf3b1edec02532d24c93c999d61329c",
+  "module": "ActualOldNativeAlignedScheduledWickShape432",
+  "objectSHA256": "20b39bc5caf26d8248cbf28364f10dbe849d91ac485550703fbbbf29cd7e8e87",
+  "planSHA256": "6df592fa7744e430752ff0a110aa0448b93d74e2d8a19087720ec8abd9921e6b",
+  "sourceSHA256": "789eb3c4aba1730268a084a3cc8dc5055a4192d394f9425f77933f9ff3764772",
+  "wallSeconds": 11.285124208006891
+}
