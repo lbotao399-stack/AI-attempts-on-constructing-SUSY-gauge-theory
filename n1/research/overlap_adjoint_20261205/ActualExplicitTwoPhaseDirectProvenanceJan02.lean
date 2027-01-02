@@ -1,3 +1,5 @@
+import ActualExplicitCUnitReadJan02
+import ActualCorrectedIntrinsicRegionFiniteKeepJan02
 import ActualCorrectedOwnerBoundaryReplayJan02
 import ActualCorrectedIntrinsicRegionReplayJan02
 import ActualCorrectedStaticMasterPriceTransportJan02
@@ -891,8 +893,16 @@ local notation "Div" => actualOldNativeCoarseSelectedFirstDivisor432 M C.cutC D 
   C.cutF Bset Kset O read c
 variable {Region:Type}[DecidableEq Region]
 variable (regionNames:Fin q→Region)
-variable (regionKeep:∀j:Fin q,ActualExplicitMasterRegionKeepJan02
-  m prior FcM VscM regionOf rFc rVsc query j)
+-- One actual common structural full-label cutoff, chosen at the
+-- stage before physical fit. The independent Fourier/Neumann
+-- degree cut is essential even at zero geometric path length.
+variable (regionLength regionPower regionAd regionBareDegree regionTailDegree:ℕ)
+-- The true original owner/region guard read registry remains
+-- a source receipt, not a numerical or cutoff selection.
+variable (regionGuard:Fin q→List Read)
+local notation "regionKeep"=>fun j:Fin q=>actualIntrinsicMasterRegionKeepJan02
+  m prior FcM VscM regionOf rFc rVsc query j
+  regionLength regionPower regionAd regionBareDegree regionTailDegree (regionGuard j)
 local notation "regionSelections"=>fun j:Fin q=>actualExplicitMasterRegionSelectionsFromKeepJan02
   m prior FcM VscM regionOf rFc rVsc query j (regionKeep j)
   (actualCorrectedRegionPhysicalHitJan02 (N:=N)(M:=M) regionCutF regionOf j)
@@ -10794,6 +10804,46 @@ theorem actualExplicitMasterTraceHeldVectorLocalJan02(anchor:Key)(σ:Signature)
     simp [actualHeldCompletion,hu,h ⟨⟨i,hu⟩,hn⟩]
   · simp [actualHeldCoordinate,hi]
 
+theorem actualExplicitMasterTraceHeldVectorRawOrZLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (e:Link N.val)(he:e∈actualExplicitMasterTraceRawJan02 anchor σ ls∨
+      ∃j∈actualExplicitMasterTraceZJan02 anchor σ ls,(wMaster.loc j).1=e)(ca:Fin 3):
+    actualCOuterHeldA (Aσ anchor σ) z (e,ca)=actualCOuterHeldA (Aσ anchor σ) z' (e,ca):=by
+  unfold actualCOuterHeldA
+  by_cases hi:∃i:Act,wMaster.loc i=(e,ca)
+  · obtain ⟨i,hi⟩:=hi
+    have ht:i∈actualExplicitMasterTraceUsedJan02 anchor σ ls:=by
+      unfold actualExplicitMasterTraceUsedJan02
+      apply (actualOldUsedColorSaturationMem432 _ _ _ i).mpr
+      rcases he with he|⟨j,hj,hjE⟩
+      · left
+        simpa [hi] using he
+      · right
+        exact ⟨j,hj,by simpa [hi] using hjE⟩
+    have hu:=actualExplicitMasterTraceUsedSubsetJan02 anchor σ ls ht
+    have hn:⟨i,hu⟩∈actualExplicitMasterTraceNestedUsedJan02 anchor σ ls:=
+      (actualExplicitMasterTraceNestedUsedMemJan02 anchor σ ls _).mpr ht
+    rw [←hi,actualHeldCoordinate_at,actualHeldCoordinate_at]
+    simp [actualHeldCompletion,hu,h ⟨⟨i,hu⟩,hn⟩]
+  · simp [actualHeldCoordinate,hi]
+
+theorem actualExplicitMasterTraceHeldRadiusRawOrZLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (e:Link N.val)(he:e∈actualExplicitMasterTraceRawJan02 anchor σ ls∨
+      ∃j∈actualExplicitMasterTraceZJan02 anchor σ ls,(wMaster.loc j).1=e):
+    actualOldOccupiedHeldPhysicalRadius432 (Aσ anchor σ) z e=
+      actualOldOccupiedHeldPhysicalRadius432 (Aσ anchor σ) z' e:=by
+  unfold actualOldOccupiedHeldPhysicalRadius432
+  congr 1
+  apply Finset.sum_congr rfl
+  intro ca _
+  congr 1
+  exact actualExplicitMasterTraceHeldVectorRawOrZLocalJan02 anchor σ ls z z' h e he ca
+
 /-- On a length-eligible selected actual post role, original
 axial coarse profile arguments are fixed by V; the rotated
 fine vectors depend only on this trace's true active coordinates.
@@ -10833,6 +10883,154 @@ theorem actualExplicitMasterTracePostOuterLocalJan02(anchor:Key)(σ:Signature)
       simp only [hA]
     rw [hn]
   · rfl
+
+/-- Actual optional key raw packet is contained in the exact
+resolved representative's own physical trace, not merely its
+larger class. -/
+theorem actualExplicitMasterTraceOptionalRawJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)(q:O)
+    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈σ.members):
+    (MasterOptional q.val).raw⊆actualExplicitMasterTraceRawJan02 anchor σ ls:=by
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  let k:=actualOldCurrentOptionalGasKey432 sites r mult Kset O q
+  have h0:(MasterOptional q.val).raw⊆(GlobalTable p).keyRaw k:=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02
+    apply actualExplicitCompleteGlobalOptionalRawJan02
+    · rfl
+    · exact (Finset.mem_filter.mp hp).2.1
+  intro e he
+  exact Finset.mem_biUnion.mpr ⟨k,hk,h0 he⟩
+
+theorem actualExplicitMasterTraceOptionalZJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)(q:O)
+    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈σ.members):
+    (MasterOptional q.val).z⊆actualExplicitMasterTraceZJan02 anchor σ ls:=by
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  let k:=actualOldCurrentOptionalGasKey432 sites r mult Kset O q
+  have h0:(MasterOptional q.val).z⊆(GlobalTable p).keyZ k:=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02
+    apply actualExplicitCompleteGlobalOptionalZJan02
+    · rfl
+    · exact (Finset.mem_filter.mp hp).2.1
+  intro i hi
+  exact Finset.mem_biUnion.mpr ⟨k,hk,h0 hi⟩
+
+theorem actualExplicitMasterTraceCRawJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (q:O)(c0:CKey)(hc:CkeyOfOptional q.val=some c0)
+    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈σ.members):
+    (Cdeclared c0).rawReads⊆actualExplicitMasterTraceRawJan02 anchor σ ls:=by
+  have h0:(Cdeclared c0).rawReads⊆(MasterOptional q.val).raw:=by
+    unfold actualExplicitMasterOptionalWithCJan02
+    rw [hc]
+    exact (Finset.subset_union_right: (Cdeclared c0).rawReads⊆
+      (Cpre c0).raw∪(Cdeclared c0).rawReads).trans Finset.subset_union_right
+  exact h0.trans (actualExplicitMasterTraceOptionalRawJan02 anchor σ ls q hk)
+
+theorem actualExplicitMasterTraceCProtectedFineJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (q:O)(c0:CKey)(hc:CkeyOfOptional q.val=some c0)
+    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈σ.members):
+    (Chull c0).fine⊆actualExplicitMasterTraceRawJan02 anchor σ ls:=
+  ((Cdeclared c0).canonicalIn.trans (Cdeclared c0).numericalIn).trans
+    (actualExplicitMasterTraceCRawJan02 anchor σ ls q c0 hc hk)
+
+/-- Protected C worker is total on all links: the only z-dependent
+fine vectors belong to its exact literal numerical hull. The common
+axial coarse field, frame and positive gate depend on fixed V alone. -/
+theorem actualExplicitMasterTraceCProtectedLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (q:O)(c0:CKey)(hc:CkeyOfOptional q.val=some c0)
+    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈σ.members)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val):
+    actualCProtectedShortExponent (Aσ anchor σ) (Chull c0) C.gaugeStep.L V
+      (Crecord c0) β (actualCFreshProtectedProfileArgs (Aσ anchor σ) (Chull c0))
+      (fun u=>χOut (u^2)) (actualCOuterRadius CLout dOut r v) z=
+    actualCProtectedShortExponent (Aσ anchor σ) (Chull c0) C.gaugeStep.L V
+      (Crecord c0) β (actualCFreshProtectedProfileArgs (Aσ anchor σ) (Chull c0))
+      (fun u=>χOut (u^2)) (actualCOuterRadius CLout dOut r v) z':=by
+  let A:=Aσ anchor σ
+  let C0:=Chull c0
+  have hF:∀e∈C0.fine,∀c,actualCOuterRotatedFineA A C0 C.gaugeStep.L V z e c=
+      actualCOuterRotatedFineA A C0 C.gaugeStep.L V z' e c:=by
+    intro e he c
+    unfold actualCOuterRotatedFineA
+    apply Finset.sum_congr rfl
+    intro d _
+    rw [actualExplicitMasterTraceHeldVectorLocalJan02 anchor σ ls z z' h e
+      (actualExplicitMasterTraceCProtectedFineJan02 anchor σ ls q c0 hc hk he) d]
+  have hNative:actualCOuterFilledFine A C0 C.gaugeStep.L V z=
+      actualCOuterFilledFine A C0 C.gaugeStep.L V z':=by
+    funext e
+    unfold actualCOuterFilledFine
+    by_cases he:e∈C0.fine
+    · simp [he,hF e he]
+    · simp [he]
+  have hOut:actualCOuterProductDirect A C0 C.gaugeStep.L V
+      (actualCFreshProtectedProfileArgs A C0).args (fun u=>χOut (u^2)) (actualCOuterRadius CLout dOut r v) z=
+    actualCOuterProductDirect A C0 C.gaugeStep.L V
+      (actualCFreshProtectedProfileArgs A C0).args (fun u=>χOut (u^2)) (actualCOuterRadius CLout dOut r v) z':=by
+    unfold actualCOuterProductDirect
+    split
+    · congr 1
+      apply List.map_congr_left
+      intro b hb
+      have hbEq:∀c,actualCOuterArgumentValue A C0 C.gaugeStep.L V z b c=
+        actualCOuterArgumentValue A C0 C.gaugeStep.L V z' b c:=by
+        intro c
+        cases b with
+        | coarse e=>rfl
+        | fine e=>exact hF e ((actualCFreshProtectedProfileArgs A C0).fineIn e hb) c
+      simp [actualCOuterArgumentNorm,hbEq]
+    · rfl
+  unfold actualCProtectedShortExponent
+  rw [hOut,hNative]
+
+/-- Same literal C raw guard and same complete hard argument
+roster. Numerical curvature read equality uses only its true
+declared direct based links in the original unit. -/
+theorem actualExplicitMasterTraceCClassLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (q:O)(c0:CKey)(hc:CkeyOfOptional q.val=some c0)
+    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈σ.members)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (h3:∀r:ActualOrdinaryClassicalC3Record N,∀W,
+      actualOldPriorC3UnitValue432 r W=actualFreshC3RecordUnitJan02 r W)
+    (h4:∀r:ActualOrdinaryClassicalC4Record N,∀W,
+      actualOldPriorC4UnitValue432 r W=actualFreshC4RecordUnitJan02 r W):
+    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+    let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+    actualExplicitMasterCClassMayerJan02 anchor σ p hp q c0 hc hk χHard z
+      (fun u=>χOut (u^2)) CLout dOut=
+    actualExplicitMasterCClassMayerJan02 anchor σ p hp q c0 hc hk χHard z'
+      (fun u=>χOut (u^2)) CLout dOut:=by
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  let A:=Aσ anchor σ
+  let R:=actualExplicitMasterCClassGuardJan02 anchor σ p hp q c0 hc hk
+  have hlinks:=actualExplicitMasterTraceCRawJan02 anchor σ ls q c0 hc hk
+  have hg:actualCRawGood A R v.t () z=actualCRawGood A R v.t () z':=by
+    apply actualCRawGoodReadEq
+    intro e he
+    exact actualExplicitMasterTraceRawLocalJan02 anchor σ ls z z' h e (hlinks he)
+  have hh:actualCRawHard A R χHard () z=actualCRawHard A R χHard () z':=by
+    unfold actualCRawHard actualOldOccupiedHardProduct432
+    apply Finset.prod_congr rfl
+    intro e he
+    exact congrArg (χHard e) (actualExplicitMasterTraceHeldRadiusLocalJan02 anchor σ ls z z' h e
+      (hlinks (Finset.mem_filter.mp he).1))
+  have hu:=actualFreshCRecordUnitReadEqJan02 C.cutF (Crecord c0) (A.rawNative z) (A.rawNative z')
+    (fun e he=>actualExplicitMasterTraceRawLocalJan02 anchor σ ls z z' h e
+      (hlinks ((Cdeclared c0).numericalIn ((Cdeclared c0).canonicalIn he)))) h3 h4
+  dsimp only
+  unfold actualExplicitMasterCClassMayerJan02
+  split
+  · rw [actualExplicitMasterTraceCProtectedLocalJan02 anchor σ ls q c0 hc hk z z' h]
+  · rw [hg,hh,hu]
 
 /-- Literal actual E good/hard/interior guards all replay
 exactly on the same trace, before applying the original
