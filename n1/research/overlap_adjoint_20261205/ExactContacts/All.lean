@@ -17,6 +17,7 @@ import ExactContacts.ShellSignal
 import ExactContacts.ScatterBound
 import ExactContacts.ContactLog
 import ExactContacts.ShiftedChoice
+import ExactContacts.ComplexTests
 import GapOfTheory
 
 /-! # Combined import for the contact, field and original magnetic calculations -/
