@@ -1,0 +1,77 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T12:24:53+08:00
+Input commit 4bdfc2e66e84f2767eaf084ee90b821a5eedc810
+Formal assembly 42f7a7c53f36b457914ee117de7a1a465633b998
+1571 upstream sources and verified object files, all direct dependency lists checked
+52 new modules, 1 import and query file, two separate output directories
+81 theorems, 37 definitions and 2 structures
+120 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 dd63733653fe6928a5d830726ece2035f17a0dd9f74d79ed89ef4ba724a6241e
+1f5e2fb97904c8cc577a1780a9dd0d3ecf480a6e235b6bc85cb102aeacf42ec0 MODULES.sha256
+90f5aa6b6618fe774527eb9e6ade80ffa02e44c53b45de5b479b260647582328 declarations.tsv
+816a5133f917f22dc93d5e1bd7694f4f31ca8dd48ad155ca5fbcd646215174b7 upstream.tsv
+36922b77f1d8cefbb0e2f60ffa44b0aaaead204490276b82b005ba19d47dae6e outputs.sha256
+fb936bcf7040d6ed6a9cba6a01f41e5777eebffaf7cb3e6d8442b69647e149c0 upstream-objects.sha256
+d98a9e86b7f7172f1908d103946dcfde0e554325aa24ab131a36b49aad5a87db axioms.json
+2c4162c456d619127b92b0f94def72007858c5a5e2167a3898461c9804f4d28e verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetThinRank/Kernel 2027-01-02T12:24:58+08:00
+ok TargetThinRank/Frame 2027-01-02T12:25:01+08:00
+ok TargetThinRank/Triangular 2027-01-02T12:25:04+08:00
+ok TargetThinRank/Extract 2027-01-02T12:25:08+08:00
+ok TargetThinRank/Plane 2027-01-02T12:25:11+08:00
+ok TargetThinRank/Effective 2027-01-02T12:25:14+08:00
+ok TargetThinRank/Detect 2027-01-02T12:25:17+08:00
+ok TargetThinRank/Decode 2027-01-02T12:25:21+08:00
+ok TargetThinRank/Constant 2027-01-02T12:25:24+08:00
+ok TargetThinRank/Compare 2027-01-02T12:25:27+08:00
+ok TargetThinRank/Width 2027-01-02T12:25:30+08:00
+ok TargetThinRank/Rank 2027-01-02T12:25:33+08:00
+ok TargetThinRank/Reverse 2027-01-02T12:25:37+08:00
+ok TargetThinRank/Fit 2027-01-02T12:25:40+08:00
+ok TargetThinRank/Sample 2027-01-02T12:25:43+08:00
+ok TargetThinRank/Experiment 2027-01-02T12:25:47+08:00
+ok TargetThinRank/Convergence 2027-01-02T12:25:50+08:00
+ok TargetThinRank/Scale 2027-01-02T12:25:53+08:00
+ok TargetThinRank/Raw 2027-01-02T12:25:56+08:00
+ok TargetThinRank/Joint 2027-01-02T12:26:00+08:00
+ok TargetThinRank/Unit 2027-01-02T12:26:03+08:00
+ok TargetThinRank/Canonical 2027-01-02T12:26:06+08:00
+ok TargetThinRank/Residual 2027-01-02T12:26:09+08:00
+ok TargetThinRank/Local 2027-01-02T12:26:13+08:00
+ok TargetThinRank/Orthogonal 2027-01-02T12:26:16+08:00
+ok TargetThinRank/Adapted 2027-01-02T12:26:19+08:00
+ok TargetThinRank/Directions 2027-01-02T12:26:23+08:00
+ok TargetThinRank/Source 2027-01-02T12:26:26+08:00
+ok TargetThinRank/Rescale 2027-01-02T12:26:29+08:00
+ok TargetThinRank/Homogeneous 2027-01-02T12:26:33+08:00
+ok TargetThinRank/Ball 2027-01-02T12:26:36+08:00
+ok TargetThinRank/Lattice 2027-01-02T12:26:39+08:00
+ok TargetThinRank/Control 2027-01-02T12:26:42+08:00
+ok TargetThinRank/Components 2027-01-02T12:26:46+08:00
+ok TargetThinRank/Transport 2027-01-02T12:26:50+08:00
+ok TargetThinRank/Block 2027-01-02T12:26:53+08:00
+ok TargetThinRank/Pair 2027-01-02T12:26:56+08:00
+ok TargetThinRank/Upper 2027-01-02T12:27:00+08:00
+ok TargetThinRank/Equality 2027-01-02T12:27:03+08:00
+ok TargetThinRank/Nearby 2027-01-02T12:27:07+08:00
+ok TargetThinRank/Selection 2027-01-02T12:27:10+08:00
+ok TargetThinRank/Profile 2027-01-02T12:27:14+08:00
+ok TargetThinRank/Registry 2027-01-02T12:27:18+08:00
+ok TargetThinRank/Inputs 2027-01-02T12:27:21+08:00
+ok TargetThinRank/Bridge 2027-01-02T12:27:29+08:00
+ok TargetThinRank/OneMore 2027-01-02T12:27:32+08:00
+ok TargetThinRank/Observable 2027-01-02T12:27:36+08:00
+ok TargetThinRank/Unpack 2027-01-02T12:27:39+08:00
+ok TargetThinRank/Centered 2027-01-02T12:27:42+08:00
+ok TargetThinRank/Attached 2027-01-02T12:27:46+08:00
+ok TargetThinRank/Companion 2027-01-02T12:27:49+08:00
+ok TargetThinRank/Root 2027-01-02T12:27:53+08:00
+ok CheckThinRank 2027-01-02T12:27:56+08:00
+byte-exact
+Cold verification finished 2027-01-02T12:27:58+08:00
+Independent process, leanchecker -v --fresh CheckThinRank
+replaying CheckThinRank with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 22:03.08
+Maximum resident set size (kbytes): 8939296
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T12:46:40+08:00
