@@ -111,7 +111,7 @@ theorem actualAffineRelaxedBallInFullColumnJan02
       (actualOldAffineColumnFullCurrent432 T cutC R sites r tree tc rsel w u).held:=by
   apply actualAffineOffsetReadInFullColumnJan02 T cutC R sites r tree tc rsel w a j u hj ha hjA
   apply actualAffineCarryReadInOffsetJan02 cutC R tc rsel a q hq
-  exact actualAffineCarryPotentialFaceReadJan02 R tc rsel q hmode p hp e he
+  exact actualAffineCarryPotentialFaceReadJan02 (N:=N) (step:=step) R tc rsel q hmode p hp e he
 
 end
 end Step17Source.Occupied.Marked
