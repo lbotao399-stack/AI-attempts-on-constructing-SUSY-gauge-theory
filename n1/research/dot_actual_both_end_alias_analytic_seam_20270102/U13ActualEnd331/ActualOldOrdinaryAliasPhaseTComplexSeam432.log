@@ -1,0 +1,9 @@
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryFineResiduePhasePeriod432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryAliasPhaseComplexSeam432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryAliasTComplexSeam432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

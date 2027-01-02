@@ -1,0 +1,9 @@
+ActualOldOrdinaryHistoryRegularParticleRowAliasCap432.lean:94:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualOldOrdinaryHistoryRegularParticleRowAliasCap432.lean:107:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryRegularParticleRowAliasCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

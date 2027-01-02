@@ -1,0 +1,20 @@
+ActualOldOrdinaryWeightedPrincipalBracketCap432.lean:16:43: warning: Variable name `hB` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualOldOrdinaryWeightedPrincipalBracketCap432.lean:41:65: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldOrdinaryWeightedPrincipalBracketCap432.lean:54:76: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldOrdinaryWeightedPrincipalBracketCap432.lean:41:65: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ActualOldOrdinaryWeightedPrincipalBracketCap432.lean:54:76: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryWeightedPrincipalBracketCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

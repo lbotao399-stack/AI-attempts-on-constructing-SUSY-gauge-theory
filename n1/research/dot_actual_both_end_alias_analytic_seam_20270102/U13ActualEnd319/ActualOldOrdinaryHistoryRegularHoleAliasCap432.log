@@ -1,0 +1,9 @@
+ActualOldOrdinaryHistoryRegularHoleAliasCap432.lean:87:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualOldOrdinaryHistoryRegularHoleAliasCap432.lean:108:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryRegularHoleAliasCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
