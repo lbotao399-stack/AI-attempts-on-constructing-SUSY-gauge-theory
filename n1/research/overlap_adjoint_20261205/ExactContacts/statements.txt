@@ -2635,3 +2635,468 @@ ExactContacts.Curvature.TiltLaw.complex_tests :
           ExactContacts.Radial.PhysicalTests X fun i N f g =>
             (ExactContacts.Curvature.TiltLaw.magneticPair X i N f g (↑(Q.tr.β i N) + z i N)).re
 'ExactContacts.Curvature.TiltLaw.complex_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.turn_step {n : ℕ} [NeZero n] (d : Fin 4 → ℤ) (x : XuGap.ActualFiniteSU2OverlapU01.Site n)
+  (i j : Fin 4) :
+  ExactContacts.FluxShift.turns d (XuGap.ActualFiniteSU2OverlapU01.advance x i) j =
+    ExactContacts.FluxShift.turns d x j + XuGap.MagneticGrid.wind ((LatticeMove.shiftSite d) x) i j -
+      XuGap.MagneticGrid.wind x i j
+'ExactContacts.FluxShift.turn_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.sheet_curl {n : ℕ} [NeZero n] (d : Fin 4 → ℤ) (x : XuGap.ActualFiniteSU2OverlapU01.Site n)
+  {i j : Fin 4} (h : i ≠ j) :
+  ExactContacts.FluxShift.sheet d x i +
+          ExactContacts.FluxShift.sheet d (XuGap.ActualFiniteSU2OverlapU01.advance x i) j -
+        ExactContacts.FluxShift.sheet d (XuGap.ActualFiniteSU2OverlapU01.advance x j) i -
+      ExactContacts.FluxShift.sheet d x j =
+    ExactContacts.FluxShift.corner x i j - ExactContacts.FluxShift.corner ((LatticeMove.shiftSite d) x) i j
+'ExactContacts.FluxShift.sheet_curl' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.signed_sheet {n : ℕ} [NeZero n] (d : Fin 4 → ℤ) (x : XuGap.ActualFiniteSU2OverlapU01.Site n)
+  {i j : Fin 4} (h : i ≠ j) :
+  XuGap.NativePTransitions947.centralMinus ^
+        (ExactContacts.FluxShift.sheet d x i +
+              ExactContacts.FluxShift.sheet d (XuGap.ActualFiniteSU2OverlapU01.advance x i) j -
+            ExactContacts.FluxShift.sheet d (XuGap.ActualFiniteSU2OverlapU01.advance x j) i -
+          ExactContacts.FluxShift.sheet d x j) *
+      XuGap.MagneticGrid.crossing (XuGap.MagneticGrid.wind ((LatticeMove.shiftSite d) x) i)
+        (XuGap.MagneticGrid.wind ((LatticeMove.shiftSite d) x) j) =
+    XuGap.MagneticGrid.crossing (XuGap.MagneticGrid.wind x i) (XuGap.MagneticGrid.wind x j)
+'ExactContacts.FluxShift.signed_sheet' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.adjoint_sign (k : ℤ) (g : ↥XuGap.ActualFiniteSU2OverlapU01.SU2) (a b : Fin 3) :
+  XuGap.ActualFiniteSU2OverlapU01.adjColor (ExactContacts.FluxShift.signLink k * g) a b =
+    XuGap.ActualFiniteSU2OverlapU01.adjColor g a b
+'ExactContacts.FluxShift.adjoint_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.adjust_haar {n : ℕ} [NeZero n] (d : Fin 4 → ℤ) :
+  MeasureTheory.MeasurePreserving (⇑(ExactContacts.FluxShift.adjust d)) (XuGap.ActualFiniteSU2OverlapU01.linkMeasure n)
+    (XuGap.ActualFiniteSU2OverlapU01.linkMeasure n)
+'ExactContacts.FluxShift.adjust_haar' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.integral_move {n : ℕ} [NeZero n] (d : Fin 4 → ℤ)
+  (F : XuGap.ActualFiniteSU2OverlapU01.Config n → ℂ) :
+  ∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config n),
+      F (ExactContacts.FluxShift.move d A) ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n =
+    ∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config n), F A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n
+'ExactContacts.FluxShift.integral_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.move_seam {n : ℕ} [NeZero n] (d : Fin 4 → ℤ) (A : XuGap.ActualFiniteSU2OverlapU01.Config n)
+  (x : XuGap.ActualFiniteSU2OverlapU01.Site n) (i : Fin 4) :
+  LatticeGap.Magnetic.seamLink (ExactContacts.FluxShift.move d A) x i =
+    ExactContacts.FluxShift.signLink (ExactContacts.FluxShift.sheet d x i) *
+      LatticeGap.Magnetic.seamLink A ((LatticeMove.shiftSite d) x) i
+'ExactContacts.FluxShift.move_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.move_cover {n : ℕ} [NeZero n] (d : Fin 4 → ℤ) (A : XuGap.ActualFiniteSU2OverlapU01.Config n)
+  (x : XuGap.ActualFiniteSU2OverlapU01.Site n) {i j : Fin 4} (h : i ≠ j) :
+  XuGap.MagneticGrid.coverSquare (ExactContacts.FluxShift.move d A) x i j =
+    XuGap.MagneticGrid.coverSquare A ((LatticeMove.shiftSite d) x) i j
+'ExactContacts.FluxShift.move_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.move_square {n : ℕ} [NeZero n] (d : Fin 4 → ℤ) (A : XuGap.ActualFiniteSU2OverlapU01.Config n)
+  (x : XuGap.ActualFiniteSU2OverlapU01.Site n) {i j : Fin 4} (h : i ≠ j) :
+  XuGap.ActualFiniteSU2OverlapU01.plaquette (LatticeGap.Magnetic.lift (ExactContacts.FluxShift.move d A))
+      (LatticeGap.Magnetic.embed x) i j =
+    XuGap.ActualFiniteSU2OverlapU01.plaquette (LatticeGap.Magnetic.lift A)
+      (LatticeGap.Magnetic.embed ((LatticeMove.shiftSite d) x)) i j
+'ExactContacts.FluxShift.move_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.move_density {n : ℕ} [NeZero n] (d : Fin 4 → ℤ) (β : ℝ)
+  (A : XuGap.ActualFiniteSU2OverlapU01.Config n) :
+  LatticeGap.Magnetic.gaugeDensity β (ExactContacts.FluxShift.move d A) = LatticeGap.Magnetic.gaugeDensity β A
+'ExactContacts.FluxShift.move_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.permute_overlap {n : ℕ} [NeZero n] (d : Fin 4 → ℤ)
+  (A : XuGap.ActualFiniteSU2OverlapU01.Config n) :
+  (ExactContacts.FluxShift.permute d) (LatticeGap.Magnetic.overlap A) =
+    LatticeGap.Magnetic.overlap (ExactContacts.FluxShift.move d A)
+'ExactContacts.FluxShift.permute_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.permute_majorana {n : ℕ} [NeZero n] (d : Fin 4 → ℤ)
+  (A : XuGap.ActualFiniteSU2OverlapU01.Config n) (m : ℝ) :
+  (ExactContacts.FluxShift.permute d) (LatticeGap.Magnetic.majorana A m) =
+    LatticeGap.Magnetic.majorana (ExactContacts.FluxShift.move d A) m
+'ExactContacts.FluxShift.permute_majorana' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.oriented {n : ℕ} [NeZero n] (e : Even n) (d : Fin 4 → ℤ) :
+  (LatticeMove.jac (LatticeMove.translate d).slot fun x => 1) = 1
+'ExactContacts.FluxShift.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.move_berezin {n : ℕ} [NeZero n] (e : Even n) (d : Fin 4 → ℤ)
+  (A : XuGap.ActualFiniteSU2OverlapU01.Config n) (m : ℝ) (w : LatticeGap.Obs n) :
+  (LatticeGap.Magnetic.berezin (ExactContacts.FluxShift.move d A) m) w =
+    (LatticeGap.Magnetic.berezin A m) ((ExactContacts.FluxShift.moveWord d) w)
+'ExactContacts.FluxShift.move_berezin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.move_full {n : ℕ} [NeZero n] (e : Even n) (d : Fin 4 → ℤ) (β m : ℝ)
+  (O : XuGap.ActualFiniteSU2OverlapU01.Config n → LatticeGap.Obs n) :
+  (LatticeGap.Magnetic.integral β m fun A =>
+      (ExactContacts.FluxShift.moveWord d) (O (ExactContacts.FluxShift.move d A))) =
+    LatticeGap.Magnetic.integral β m O
+'ExactContacts.FluxShift.move_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.marks_move {n : ℕ} [NeZero n] (e : Even n) (d : Fin 4 → ℤ)
+  (A : XuGap.ActualFiniteSU2OverlapU01.Config n) (x y : XuGap.ActualFiniteSU2OverlapU01.Site n) (a c : Fin 3) :
+  (XuGap.OriginalMeasure.Occupied.gaussian
+        (XuGap.ActualFiniteSU2OverlapU01.charge * LatticeGap.Magnetic.overlap (ExactContacts.FluxShift.move d A)))
+      (ExactContacts.Marked.mark (x, a) * ExactContacts.Marked.mark (y, c)) =
+    (XuGap.OriginalMeasure.Occupied.gaussian (XuGap.ActualFiniteSU2OverlapU01.charge * LatticeGap.Magnetic.overlap A))
+      (ExactContacts.Marked.mark ((LatticeMove.shiftSite d) x, a) *
+        ExactContacts.Marked.mark ((LatticeMove.shiftSite d) y, c))
+'ExactContacts.FluxShift.marks_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.edge_move {n : ℕ} [NeZero n] (e : Even n) (d : Fin 4 → ℤ) (β : ℝ)
+  (A : XuGap.ActualFiniteSU2OverlapU01.Config n) (x y : XuGap.ActualFiniteSU2OverlapU01.Site n) :
+  ExactContacts.Marked.edgeDensity β x y (ExactContacts.FluxShift.move d A) =
+    ExactContacts.Marked.edgeDensity β ((LatticeMove.shiftSite d) x) ((LatticeMove.shiftSite d) y) A
+'ExactContacts.FluxShift.edge_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.edge_translation {n : ℕ} [NeZero n] (e : Even n) (d : Fin 4 → ℤ) (β : ℝ)
+  (x y : XuGap.ActualFiniteSU2OverlapU01.Site n) :
+  ExactContacts.Marked.edge β ((LatticeMove.shiftSite d) x) ((LatticeMove.shiftSite d) y) =
+    ExactContacts.Marked.edge β x y
+'ExactContacts.FluxShift.edge_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.radius_translation {n : ℕ} [NeZero n] (d : Fin 4 → ℤ)
+  (x y : XuGap.ActualFiniteSU2OverlapU01.Site n) :
+  ExactContacts.Marked.radius ((LatticeMove.shiftSite d) x) ((LatticeMove.shiftSite d) y) =
+    ExactContacts.Marked.radius x y
+'ExactContacts.FluxShift.radius_translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.edge_displacement {n : ℕ} [NeZero n] (e : Even n) (β : ℝ)
+  (x y : XuGap.ActualFiniteSU2OverlapU01.Site n) :
+  ExactContacts.Marked.edge β x y = ExactContacts.Marked.edge β 0 (y - x)
+'ExactContacts.FluxShift.edge_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.fixed_tail {n : ℕ} [NeZero n] (e : Even n) (β r : ℝ) :
+  ExactContacts.Marked.undividedTail β r =
+    ↑n ^ 4 * ∑ z, if r ≤ ExactContacts.Marked.radius 0 z then ExactContacts.Marked.edge β 0 z else 0
+'ExactContacts.FluxShift.fixed_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.fixed_signal {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) :
+  MagneticVacuum.Signal X ↔
+    ∃ r,
+      0 < r ∧
+        ∃ b,
+          0 < b ∧
+            MagneticVacuum.Rectangles fun i N =>
+              b * (LatticeGap.Magnetic.vacuum (X.size N) (P.tr.β i N) 0).re ≤
+                (X.Z i N * P.tr.a N) ^ 2 *
+                  (↑(X.size N) ^ 4 *
+                    ∑ z, if r ≤ ExactContacts.Marked.radius 0 z then ExactContacts.Marked.edge (P.tr.β i N) 0 z else 0)
+'ExactContacts.FluxShift.fixed_signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.fixed_bound {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) :
+  (∀ (f g : GoT.Test), LatticeGap.Xi.SepP X.d [f, g] → ∃ C, ∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop, ‖X.pair i N f g‖ ≤ C) ↔
+    ∀ (r : ℝ),
+      0 < r →
+        ∃ C,
+          ∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop,
+            (X.Z i N * P.tr.a N) ^ 2 *
+                (↑(X.size N) ^ 4 *
+                  ∑ z, if r ≤ ExactContacts.Marked.radius 0 z then ExactContacts.Marked.edge (P.tr.β i N) 0 z else 0) ≤
+              C * (LatticeGap.Magnetic.vacuum (X.size N) (P.tr.β i N) 0).re
+'ExactContacts.FluxShift.fixed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.period_pair {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) (i N : ℕ)
+  {f g : GoT.Test} (h : 2 * X.d ≤ P.tr.side i) (s : LatticeGap.Xi.SepP X.d [f, g]) :
+  X.pair i N f g =
+    ∑ x,
+      ∑ y,
+        ExactContacts.FluxShift.periodize X N f x * ExactContacts.FluxShift.periodize X N g y *
+          ↑(ExactContacts.Marked.siteWeight X i N x y)
+'ExactContacts.FluxShift.period_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.convolution {P : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary P) (i N : ℕ)
+  {f g : GoT.Test} (h : 2 * X.d ≤ P.tr.side i) (s : LatticeGap.Xi.SepP X.d [f, g]) :
+  X.pair i N f g =
+    ∑ z,
+      (∑ x, ExactContacts.FluxShift.periodize X N f x * ExactContacts.FluxShift.periodize X N g (z + x)) *
+        ↑(ExactContacts.Marked.siteWeight X i N 0 z)
+'ExactContacts.FluxShift.convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.move_vacuum (b : XuGap.ActualFiniteSU2OverlapU01.Geometry) (d : Fin 4 → ℤ) (β : ℝ)
+  (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n) :
+  ExactContacts.Curvature.weight true β (ExactContacts.FluxShift.move d A) = ExactContacts.Curvature.weight true β A
+'ExactContacts.FluxShift.move_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.local_integral (b : XuGap.ActualFiniteSU2OverlapU01.Geometry) (P : Bool) (β : ℝ)
+  (x : XuGap.ActualFiniteSU2OverlapU01.Site b.n) :
+  ↑b.n ^ 4 *
+      ∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n),
+        ExactContacts.FluxShift.localDeficit P x A *
+          ExactContacts.Curvature.weight P β A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure b.n =
+    ∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n),
+      ExactContacts.Curvature.deficit P A *
+        ExactContacts.Curvature.weight P β A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure b.n
+'ExactContacts.FluxShift.local_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.window_average (b : XuGap.ActualFiniteSU2OverlapU01.Geometry) (P : Bool) (β : ℝ)
+  (s : Finset (XuGap.ActualFiniteSU2OverlapU01.Site b.n)) :
+  ↑b.n ^ 4 *
+      ∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n),
+        ExactContacts.FluxShift.window P s A *
+          ExactContacts.Curvature.weight P β A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure b.n =
+    ↑s.card *
+      ∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n),
+        ExactContacts.Curvature.deficit P A *
+          ExactContacts.Curvature.weight P β A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure b.n
+'ExactContacts.FluxShift.window_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.window_range :
+  ∃ c C,
+    0 < c ∧
+      0 < C ∧
+        ∃ N,
+          ∀ (b : XuGap.ActualFiniteSU2OverlapU01.Geometry),
+            N ≤ b.n →
+              ∀ (β : ℝ),
+                1 ≤ β →
+                  β ≤ ↑b.n ^ 2 →
+                    ∀ (P : Bool) (s : Finset (XuGap.ActualFiniteSU2OverlapU01.Site b.n)),
+                      let I :=
+                        ∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n),
+                          ExactContacts.FluxShift.window P s A *
+                            ExactContacts.Curvature.weight P β A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure b.n;
+                      c * ↑s.card * ExactContacts.Curvature.mass P b.n β ≤ β * I ∧
+                        β * I ≤ C * ↑s.card * ExactContacts.Curvature.mass P b.n β
+'ExactContacts.FluxShift.window_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.rough_bound :
+  ∃ C,
+    0 < C ∧
+      ∃ N,
+        ∀ (b : XuGap.ActualFiniteSU2OverlapU01.Geometry),
+          N ≤ b.n →
+            ∀ (β : ℝ),
+              1 ≤ β →
+                β ≤ ↑b.n ^ 2 →
+                  ∀ (P : Bool) (s : Finset (XuGap.ActualFiniteSU2OverlapU01.Site b.n)) (t : ℝ),
+                    0 < t →
+                      (∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n) in ExactContacts.FluxShift.rough P s t,
+                            ExactContacts.Curvature.weight P β A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure b.n) /
+                          ExactContacts.Curvature.mass P b.n β ≤
+                        C * (↑s.card / (β * t ^ 2))
+'ExactContacts.FluxShift.rough_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.vanishing (b : ℕ → XuGap.ActualFiniteSU2OverlapU01.Geometry) (P : ℕ → Bool) (β t : ℕ → ℝ)
+  (s : (m : ℕ) → Finset (XuGap.ActualFiniteSU2OverlapU01.Site (b m).n))
+  (h : Filter.Tendsto (fun m => (b m).n) Filter.atTop Filter.atTop) (l : ∀ᶠ (m : ℕ) in Filter.atTop, 1 ≤ β m)
+  (u : ∀ᶠ (m : ℕ) in Filter.atTop, β m ≤ ↑(b m).n ^ 2) (p : ∀ᶠ (m : ℕ) in Filter.atTop, 0 < t m)
+  (e : Filter.Tendsto (fun m => ↑(s m).card / (β m * t m ^ 2)) Filter.atTop (nhds 0)) :
+  Filter.Tendsto
+    (fun m =>
+      (∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config (b m).n) in ExactContacts.FluxShift.rough (P m) (s m) (t m),
+          ExactContacts.Curvature.weight (P m) (β m) A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure (b m).n) /
+        ExactContacts.Curvature.mass (P m) (b m).n (β m))
+    Filter.atTop (nhds 0)
+'ExactContacts.FluxShift.vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.cutoff {Q : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary Q) (i : ℕ) (P : ℕ → Bool)
+  (s : (N : ℕ) → Finset (XuGap.ActualFiniteSU2OverlapU01.Site (X.size N))) (t : ℕ → ℝ)
+  (p : ∀ᶠ (N : ℕ) in Filter.atTop, 0 < t N)
+  (e : Filter.Tendsto (fun N => ↑(s N).card / (Q.tr.β i N * t N ^ 2)) Filter.atTop (nhds 0)) :
+  Filter.Tendsto
+    (fun N =>
+      (∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config (X.size N)) in ExactContacts.FluxShift.rough (P N) (s N) (t N),
+          ExactContacts.Curvature.weight (P N) (Q.tr.β i N) A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure (X.size N)) /
+        ExactContacts.Curvature.mass (P N) (X.size N) (Q.tr.β i N))
+    Filter.atTop (nhds 0)
+'ExactContacts.FluxShift.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.finite_window {Q : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary Q) (i : ℕ) (P : ℕ → Bool)
+  (s : (N : ℕ) → Finset (XuGap.ActualFiniteSU2OverlapU01.Site (X.size N))) {K : ℕ}
+  (r : ∀ᶠ (N : ℕ) in Filter.atTop, (s N).card ≤ K) {t : ℝ} (p : 0 < t) :
+  Filter.Tendsto
+    (fun N =>
+      (∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config (X.size N)) in ExactContacts.FluxShift.rough (P N) (s N) t,
+          ExactContacts.Curvature.weight (P N) (Q.tr.β i N) A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure (X.size N)) /
+        ExactContacts.Curvature.mass (P N) (X.size N) (Q.tr.β i N))
+    Filter.atTop (nhds 0)
+'ExactContacts.FluxShift.finite_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.at_period (tr : LatticeGap.Trajectory) (i : ℕ) (P : ℕ → Bool)
+  (s : (N : ℕ) → Finset (XuGap.ActualFiniteSU2OverlapU01.Site (tr.size i N))) (t : ℕ → ℝ)
+  (p : ∀ᶠ (N : ℕ) in Filter.atTop, 0 < t N)
+  (e : Filter.Tendsto (fun N => ↑(s N).card / (tr.β i N * t N ^ 2)) Filter.atTop (nhds 0)) :
+  Filter.Tendsto
+    (fun N =>
+      (∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config (tr.size i N)) in ExactContacts.FluxShift.rough (P N) (s N) (t N),
+          ExactContacts.Curvature.weight (P N) (tr.β i N)
+            A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure (tr.size i N)) /
+        ExactContacts.Curvature.mass (P N) (tr.size i N) (tr.β i N))
+    Filter.atTop (nhds 0)
+'ExactContacts.FluxShift.at_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.entry_move (b : XuGap.ActualFiniteSU2OverlapU01.Geometry) (d : Fin 4 → ℤ) (β : ℝ)
+  (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n) (x y : XuGap.ActualFiniteSU2OverlapU01.Site b.n) (a c : Fin 3) :
+  ExactContacts.Marked.linkEntry β (x, a) (y, c) (ExactContacts.FluxShift.move d A) =
+    ExactContacts.Marked.linkEntry β ((LatticeMove.shiftSite d) x, a) ((LatticeMove.shiftSite d) y, c) A
+'ExactContacts.FluxShift.entry_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.trace_move (b : XuGap.ActualFiniteSU2OverlapU01.Geometry) (d : Fin 4 → ℤ) (β : ℝ)
+  (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n) (x : XuGap.ActualFiniteSU2OverlapU01.Site b.n) :
+  ExactContacts.Marked.traceDensity β x (ExactContacts.FluxShift.move d A) =
+    ExactContacts.Marked.traceDensity β ((LatticeMove.shiftSite d) x) A
+'ExactContacts.FluxShift.trace_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.sector_move (b : XuGap.ActualFiniteSU2OverlapU01.Geometry) (d : Fin 4 → ℤ) (β : ℝ)
+  (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n) :
+  ExactContacts.Marked.sectorDensity β (ExactContacts.FluxShift.move d A) = ExactContacts.Marked.sectorDensity β A
+'ExactContacts.FluxShift.sector_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.spread_move (b : XuGap.ActualFiniteSU2OverlapU01.Geometry) (d : Fin 4 → ℤ) (β r : ℝ)
+  (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n) :
+  ExactContacts.Marked.spreadDensity β r (ExactContacts.FluxShift.move d A) = ExactContacts.Marked.spreadDensity β r A
+'ExactContacts.FluxShift.spread_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.tail_move (b : XuGap.ActualFiniteSU2OverlapU01.Geometry) (d : Fin 4 → ℤ) (β r : ℝ)
+  (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n) :
+  ExactContacts.Marked.tailDensity β r (ExactContacts.FluxShift.move d A) = ExactContacts.Marked.tailDensity β r A
+'ExactContacts.FluxShift.tail_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.window_source (b : XuGap.ActualFiniteSU2OverlapU01.Geometry)
+  (F : XuGap.ActualFiniteSU2OverlapU01.Config b.n → ℝ)
+  (h : ∀ (d : Fin 4 → ℤ) (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n), F (ExactContacts.FluxShift.move d A) = F A)
+  (u : Continuous F) (s : Finset (XuGap.ActualFiniteSU2OverlapU01.Site b.n)) :
+  ↑b.n ^ 4 *
+      ∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n),
+        ExactContacts.FluxShift.window true s A * F A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure b.n =
+    ↑s.card *
+      ∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n),
+        ExactContacts.Curvature.deficit true A * F A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure b.n
+'ExactContacts.FluxShift.window_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.source_cost (b : XuGap.ActualFiniteSU2OverlapU01.Geometry)
+  (F : XuGap.ActualFiniteSU2OverlapU01.Config b.n → ℝ)
+  (h : ∀ (d : Fin 4 → ℤ) (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n), F (ExactContacts.FluxShift.move d A) = F A)
+  (u : Continuous F) (w : ∀ (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n), 0 ≤ F A)
+  (s : Finset (XuGap.ActualFiniteSU2OverlapU01.Site b.n)) {t β : ℝ} (ht : 0 ≤ t) (g : 0 ≤ β) :
+  β * t ^ 2 *
+      ∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n) in ExactContacts.FluxShift.rough true s t,
+        F A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure b.n ≤
+    4 * ↑s.card *
+      ∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n),
+        ExactContacts.Curvature.perSite true β A * F A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure b.n
+'ExactContacts.FluxShift.source_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.spread_floor :
+  ∃ c,
+    0 < c ∧
+      ∀ {Q : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary Q),
+        ∃ r,
+          0 < r ∧
+            ∀ᶠ (N : ℕ) in Filter.atTop,
+              ∀ (i : ℕ),
+                2 * X.d ≤ Q.tr.side i →
+                  Q.tr.β i N ≤ ↑(X.size N) ^ 2 →
+                    ∀ R ≤ r,
+                      ExactContacts.Curvature.scale (X.size N) (Q.tr.β i N) * c ^ X.size N ^ 4 ≤
+                        ExactContacts.Marked.spread (X.size N) (Q.tr.β i N) R
+'ExactContacts.FluxShift.spread_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.spread_rough (b : XuGap.ActualFiniteSU2OverlapU01.Geometry) {β c : ℝ} (r : ℝ) (p : 0 < c)
+  (k : β ≤ ↑b.n ^ 2) (l : ExactContacts.Curvature.scale b.n β * c ^ b.n ^ 4 ≤ ExactContacts.Marked.spread b.n β r)
+  (s : Finset (XuGap.ActualFiniteSU2OverlapU01.Site b.n)) {t : ℝ} (v : 0 < t) (a : 0 < β) :
+  ∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n) in ExactContacts.FluxShift.rough true s t,
+      ExactContacts.Marked.spreadDensity β r A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure b.n ≤
+    8 * max 1 (2 * ExactContacts.Curvature.upperCost / c) * (↑s.card / (β * t ^ 2)) *
+      ExactContacts.Marked.spread b.n β r
+'ExactContacts.FluxShift.spread_rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.projection_bound :
+  ∃ C,
+    0 < C ∧
+      ∀ {Q : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary Q),
+        ∃ r,
+          0 < r ∧
+            ∀ᶠ (N : ℕ) in Filter.atTop,
+              ∀ (i : ℕ),
+                2 * X.d ≤ Q.tr.side i →
+                  0 < Q.tr.β i N →
+                    Q.tr.β i N ≤ ↑(X.size N) ^ 2 →
+                      ∀ R ≤ r,
+                        ∀ (s : Finset (XuGap.ActualFiniteSU2OverlapU01.Site (X.size N))) (t : ℝ),
+                          0 < t →
+                            ∫ (A : XuGap.ActualFiniteSU2OverlapU01.Config (X.size N)) in
+                                ExactContacts.FluxShift.rough true s t,
+                                ExactContacts.Marked.spreadDensity (Q.tr.β i N) R
+                                  A ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure (X.size N) ≤
+                              C * (↑s.card / (Q.tr.β i N * t ^ 2)) *
+                                ExactContacts.Marked.spread (X.size N) (Q.tr.β i N) R
+'ExactContacts.FluxShift.projection_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.preserved_windows :
+  ∃ δ,
+    0 < δ ∧
+      ∀ {Q : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary Q)
+        (s : ℕ → (N : ℕ) → Finset (XuGap.ActualFiniteSU2OverlapU01.Site (X.size N))) (t : ℕ → ℕ → ℝ),
+        (∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop, 0 < t i N ∧ ↑(s i N).card / (Q.tr.β i N * t i N ^ 2) ≤ δ) →
+          ExactContacts.Marked.Preserved X fun i N => ExactContacts.FluxShift.rough true (s i N) (t i N)
+'ExactContacts.FluxShift.preserved_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.fixed_windows {Q : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary Q)
+  (s : ℕ → (N : ℕ) → Finset (XuGap.ActualFiniteSU2OverlapU01.Site (X.size N))) (t : ℕ → ℝ)
+  (h : ∀ᶠ (i : ℕ) in Filter.atTop, 0 < t i ∧ ∃ K, ∀ᶠ (N : ℕ) in Filter.atTop, (s i N).card ≤ K) :
+  ExactContacts.Marked.Preserved X fun i N => ExactContacts.FluxShift.rough true (s i N) (t i)
+'ExactContacts.FluxShift.fixed_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.edge_abs (b : XuGap.ActualFiniteSU2OverlapU01.Geometry) (β : ℝ)
+  (x y : XuGap.ActualFiniteSU2OverlapU01.Site b.n) (A : XuGap.ActualFiniteSU2OverlapU01.Config b.n) :
+  ‖ExactContacts.Marked.edgeDensity β x y A‖ = (ExactContacts.Marked.edgeDensity β x y A).re
+'ExactContacts.FluxShift.edge_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.separated_abs {Q : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary Q) (i N : ℕ)
+  {f g : GoT.Test} (s : LatticeGap.Xi.SepP X.d [f, g]) {r : ℝ}
+  (q : ∀ z ∈ tsupport ⇑f ×ˢ tsupport ⇑g, r ≤ ExactContacts.Marked.separation X.d z)
+  (A : XuGap.ActualFiniteSU2OverlapU01.Config (X.size N)) :
+  ‖ExactContacts.Marked.density X i N f g A‖ ≤
+    256 * ((SchwartzMap.seminorm ℂ 0 0) f * (SchwartzMap.seminorm ℂ 0 0) g) *
+      ExactContacts.Marked.tailDensity (Q.tr.β i N) r A
+'ExactContacts.FluxShift.separated_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.dominated {Q : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary Q) {f g : GoT.Test}
+  (s : LatticeGap.Xi.SepP X.d [f, g]) :
+  ∃ d B,
+    0 < d ∧
+      0 < B ∧
+        ∀ (i N : ℕ),
+          ∀ R ≤ d,
+            ∀ (A : XuGap.ActualFiniteSU2OverlapU01.Config (X.size N)),
+              ‖ExactContacts.Marked.density X i N f g A‖ ≤ B * ExactContacts.Marked.spreadDensity (Q.tr.β i N) R A
+'ExactContacts.FluxShift.dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.variation_nonneg {Q : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary Q) (i N : ℕ)
+  (f g : GoT.Test) (S : Set (XuGap.ActualFiniteSU2OverlapU01.Config (X.size N))) :
+  0 ≤ ExactContacts.FluxShift.variation X i N f g S
+'ExactContacts.FluxShift.variation_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.window_variation {Q : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary Q) {f g : GoT.Test}
+  (s : LatticeGap.Xi.SepP X.d [f, g]) (h : ExactContacts.Marked.SpreadBound X) :
+  ∃ K,
+    0 < K ∧
+      ∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop,
+        ∀ (w : Finset (XuGap.ActualFiniteSU2OverlapU01.Site (X.size N))) (t : ℝ),
+          0 < t →
+            ExactContacts.FluxShift.variation X i N f g (ExactContacts.FluxShift.rough true w t) ≤
+              K * (↑w.card / (Q.tr.β i N * t ^ 2))
+'ExactContacts.FluxShift.window_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.part_le {Q : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary Q) (i N : ℕ) (f g : GoT.Test)
+  (S : Set (XuGap.ActualFiniteSU2OverlapU01.Config (X.size N))) :
+  ‖ExactContacts.FluxShift.part X i N f g S‖ ≤ ExactContacts.FluxShift.variation X i N f g S
+'ExactContacts.FluxShift.part_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.part_original {Q : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary Q) (i N : ℕ)
+  (f g : GoT.Test) (d : 2 * X.d ≤ Q.tr.side i) (s : LatticeGap.Xi.SepP X.d [f, g]) :
+  ExactContacts.FluxShift.part X i N f g Set.univ = X.pair i N f g
+'ExactContacts.FluxShift.part_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.part_split {Q : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary Q) (i N : ℕ) (f g : GoT.Test)
+  {S : Set (XuGap.ActualFiniteSU2OverlapU01.Config (X.size N))} (m : MeasurableSet S) :
+  ExactContacts.FluxShift.part X i N f g S + ExactContacts.FluxShift.part X i N f g Sᶜ =
+    ExactContacts.FluxShift.part X i N f g Set.univ
+'ExactContacts.FluxShift.part_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.variation_bound {Q : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary Q) (f g : GoT.Test)
+  (s : LatticeGap.Xi.SepP X.d [f, g]) (h : ExactContacts.Marked.SpreadBound X) :
+  ∃ C, ∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop, ExactContacts.FluxShift.variation X i N f g Set.univ ≤ C
+'ExactContacts.FluxShift.variation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.total_variation_iff {Q : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary Q) :
+  (∀ (f g : GoT.Test), LatticeGap.Xi.SepP X.d [f, g] → ∃ C, ∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop, ‖X.pair i N f g‖ ≤ C) ↔
+    ∀ (f g : GoT.Test),
+      LatticeGap.Xi.SepP X.d [f, g] →
+        ∃ C, ∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop, ExactContacts.FluxShift.variation X i N f g Set.univ ≤ C
+'ExactContacts.FluxShift.total_variation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.left_mass {Q : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary Q)
+  (s : ℕ → (N : ℕ) → Finset (XuGap.ActualFiniteSU2OverlapU01.Site (X.size N))) (t : ℕ → ℕ → ℝ) (i N : ℕ) :
+  1 - ExactContacts.FluxShift.lost X s t i N =
+    ExactContacts.Marked.remaining X (ExactContacts.FluxShift.bad X s t) i N /
+      (LatticeGap.Magnetic.vacuum (X.size N) (Q.tr.β i N) 0).re
+'ExactContacts.FluxShift.left_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.left_quotient {Q : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary Q)
+  (s : ℕ → (N : ℕ) → Finset (XuGap.ActualFiniteSU2OverlapU01.Site (X.size N))) (t : ℕ → ℕ → ℝ) (i N : ℕ)
+  (f g : GoT.Test) (d : 2 * X.d ≤ Q.tr.side i) (u : LatticeGap.Xi.SepP X.d [f, g]) :
+  ExactContacts.FluxShift.restrictedPair X s t i N f g =
+    (X.pair i N f g - ExactContacts.FluxShift.part X i N f g (ExactContacts.FluxShift.bad X s t i N)) /
+      ↑(1 - ExactContacts.FluxShift.lost X s t i N)
+'ExactContacts.FluxShift.left_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.lost_zero {Q : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary Q)
+  (s : ℕ → (N : ℕ) → Finset (XuGap.ActualFiniteSU2OverlapU01.Site (X.size N))) (t : ℕ → ℕ → ℝ) {i : ℕ}
+  (p : ∀ᶠ (N : ℕ) in Filter.atTop, 0 < t i N)
+  (e : Filter.Tendsto (fun N => ↑(s i N).card / (Q.tr.β i N * t i N ^ 2)) Filter.atTop (nhds 0)) :
+  Filter.Tendsto (ExactContacts.FluxShift.lost X s t i) Filter.atTop (nhds 0)
+'ExactContacts.FluxShift.lost_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.bad_variation {Q : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary Q)
+  (s : ℕ → (N : ℕ) → Finset (XuGap.ActualFiniteSU2OverlapU01.Site (X.size N))) (t : ℕ → ℕ → ℝ) {f g : GoT.Test}
+  (u : LatticeGap.Xi.SepP X.d [f, g]) (h : ExactContacts.Marked.SpreadBound X)
+  (p : ∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop, 0 < t i N)
+  (e :
+    ∀ᶠ (i : ℕ) in Filter.atTop,
+      Filter.Tendsto (fun N => ↑(s i N).card / (Q.tr.β i N * t i N ^ 2)) Filter.atTop (nhds 0)) :
+  ∀ᶠ (i : ℕ) in Filter.atTop,
+    Filter.Tendsto (fun N => ExactContacts.FluxShift.variation X i N f g (ExactContacts.FluxShift.bad X s t i N))
+      Filter.atTop (nhds 0)
+'ExactContacts.FluxShift.bad_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.FluxShift.same_limits {Q : LatticeGap.Programme} (X : LatticeGap.Xi.Auxiliary Q)
+  (s : ℕ → (N : ℕ) → Finset (XuGap.ActualFiniteSU2OverlapU01.Site (X.size N))) (t : ℕ → ℕ → ℝ) {f g : GoT.Test}
+  (u : LatticeGap.Xi.SepP X.d [f, g])
+  (h :
+    ∀ (f g : GoT.Test), LatticeGap.Xi.SepP X.d [f, g] → ∃ C, ∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop, ‖X.pair i N f g‖ ≤ C)
+  (p : ∀ᶠ (i : ℕ) (N : ℕ) in Filter.atTop, 0 < t i N)
+  (e :
+    ∀ᶠ (i : ℕ) in Filter.atTop,
+      Filter.Tendsto (fun N => ↑(s i N).card / (Q.tr.β i N * t i N ^ 2)) Filter.atTop (nhds 0)) :
+  ∀ᶠ (i : ℕ) in Filter.atTop,
+    ∀ (n : ℕ → ℕ),
+      Filter.Tendsto n Filter.atTop Filter.atTop →
+        ∀ (z : ℂ),
+          Filter.Tendsto (fun j => ExactContacts.FluxShift.restrictedPair X s t i (n j) f g) Filter.atTop (nhds z) ↔
+            Filter.Tendsto (fun j => X.pair i (n j) f g) Filter.atTop (nhds z)
+'ExactContacts.FluxShift.same_limits' depends on axioms: [propext, Classical.choice, Quot.sound]

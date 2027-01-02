@@ -1,3 +1,3 @@
-local declarations 4653, theorem constants 3827, audited names 271, compiler helpers 962
-replay: 7101 project modules, 15045 in all; 114853 constants
+local declarations 4824, theorem constants 3979, audited names 332, compiler helpers 1034
+replay: 7133 project modules, 15077 in all; 115033 constants
 kernel accepts all local safe declarations and GoT.gapOfTheory : GoT.Stmt.Root, axioms #[propext, Classical.choice, Quot.sound]

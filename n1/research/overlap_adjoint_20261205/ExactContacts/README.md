@@ -71,7 +71,11 @@ The normalized pair now has a linear variation bound $2D^{n^4}m$ times its massl
 
 [The magnetic pair](MAGNETIC.md) retains all three physical tests under any real displacement with $|t|n^4\le K\beta$ for fixed $K$. A universal $c>0$ works for complex displacements with $|z|n^4\le c\beta$. The numerator and denominator are both zero-free there on sufficiently fine lattices for nonzero positive separated profiles. If $|z|n^4/\beta$ tends to zero, each fixed-period limit is unchanged. The scalar of A and both spacing factors are held fixed.
 
-## 10. Conditional endpoint and reproduction
+## 10. Magnetic translations and local exclusions
+
+[Magnetic translations](TRANSLATION.md) reduce both magnetic tests to a single displacement row. The seam signs preserve the original crossing and the Berezin orientation. On both vacua, deleting rough plaquettes based in a window of $|s|$ sites loses at most $C |s|/(\beta t^2)$ of the mass for threshold $t>0$ in the stated coupling range. For the magnetic pair the same ratio controls the absolute discarded contribution under the separated upper test. A ratio tending to zero preserves every fixed-profile complex cutoff limit with both integrals restricted.
+
+## 11. Conditional endpoint and reproduction
 
 `derived_massless` concludes `LatticeGap.Existence ∧ LatticeGap.FinalMassless` from the declared lattice family, disk, `PressureFive`, almost-everywhere condition and `AfterSelection ... FromTests`. The open-mass result also needs the comparison in `FromTestsWithMass`. [The interface](DerivedRoot.lean) quantifies over actual seed data and choices. Its sixteen fields are printed in [the recorded statements](statements.txt). They include field bounds, reflection positivity, rotations, flux, sector and frame limits, charge, expansion, the two Ward conditions, measured law, magnetic signal, periodic estimates, null comparison and common expansion. Field counts describe the interface only.
 
