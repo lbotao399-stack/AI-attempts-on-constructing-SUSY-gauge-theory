@@ -1,0 +1,86 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T18:50:00+08:00
+Input commit 102299a46c5f9229da0bd727ad5167659c4b3aea plus the 45 thin row modules at cd9db23d5b442737bf3d4d87a3f27c06e31dbe25
+Formal assembly 42f7a7c53f36b457914ee117de7a1a465633b998
+1668 upstream sources and verified object files, all direct dependency lists checked
+61 new modules, 1 import and query file, two separate output directories
+176 theorems, 55 definitions and 7 abbreviations
+238 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 e606c593ac7f943813b85033486bc28efac43d3caa6455fea35eeb8da329a6d9
+dc357ec0555633196dc1aa2e453f71c52ed72f1abd3958826954714e8e8e5d0b MODULES.sha256
+243222f6bbb3cc503760427d2a20e1883914dd2fc184cdade182df6cc34d0d74 declarations.tsv
+a3e2024d384b6de7d5ef2198af0a9ed6ad4ea48e9b00b4a49f21862200ee2288 upstream.tsv
+d4cea09bb0b9aa500bab4567ec09e5595c06744e973dddf39d69e946278831ae outputs.sha256
+b36301d519f20f78f1519b7c7cbbbb0dee228f9be7ed66d83bc292b32e33724c upstream-objects.sha256
+25851dcaf5213eefdf2abc240efb792d966267e3a8f8978c71478acb0b4bac5a axioms.json
+24c1fcb39a412de8229c341100d0d6884945d2fb1b702e740061e27e93c3a0b7 verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetThinGluino/Doubled 2027-01-02T18:50:06+08:00
+ok TargetThinGluino/Rows 2027-01-02T18:50:09+08:00
+ok TargetThinGluino/Response 2027-01-02T18:50:13+08:00
+ok TargetThinGluino/Letter 2027-01-02T18:50:17+08:00
+ok TargetThinGluino/Word 2027-01-02T18:50:21+08:00
+ok TargetThinGluino/Slice 2027-01-02T18:50:26+08:00
+ok TargetThinGluino/Move 2027-01-02T18:50:30+08:00
+ok TargetThinGluino/Prefix 2027-01-02T18:50:33+08:00
+ok TargetThinGluino/Equation 2027-01-02T18:50:37+08:00
+ok TargetThinGluino/External 2027-01-02T18:50:41+08:00
+ok TargetThinGluino/Stencil 2027-01-02T18:50:45+08:00
+ok TargetThinGluino/Unequal 2027-01-02T18:50:49+08:00
+ok TargetThinGluino/Remove 2027-01-02T18:50:53+08:00
+ok TargetThinGluino/Order 2027-01-02T18:50:57+08:00
+ok TargetThinGluino/Physical 2027-01-02T18:51:00+08:00
+ok TargetThinGluino/Clipping 2027-01-02T18:51:04+08:00
+ok TargetThinGluino/Lattice 2027-01-02T18:51:08+08:00
+ok TargetThinGluino/MainTerm 2027-01-02T18:51:12+08:00
+ok TargetThinGluino/Contraction 2027-01-02T18:51:16+08:00
+ok TargetThinGluino/Functional 2027-01-02T18:51:20+08:00
+ok TargetThinGluino/LocalContact 2027-01-02T18:51:24+08:00
+ok TargetThinGluino/Partner 2027-01-02T18:51:27+08:00
+ok TargetThinGluino/Separate 2027-01-02T18:51:31+08:00
+ok TargetThinGluino/BareProduct 2027-01-02T18:51:34+08:00
+ok TargetThinGluino/Decay 2027-01-02T18:51:38+08:00
+ok TargetThinGluino/Absent 2027-01-02T18:51:42+08:00
+ok TargetThinGluino/Torus 2027-01-02T18:51:46+08:00
+ok TargetThinGluino/AbsentOps 2027-01-02T18:51:50+08:00
+ok TargetThinGluino/Metric 2027-01-02T18:51:54+08:00
+ok TargetThinGluino/Moving 2027-01-02T18:51:58+08:00
+ok TargetThinGluino/Offsets 2027-01-02T18:52:02+08:00
+ok TargetThinGluino/Finite 2027-01-02T18:52:05+08:00
+ok TargetThinGluino/Parity 2027-01-02T18:52:10+08:00
+ok TargetThinGluino/PhysicalRows 2027-01-02T18:52:14+08:00
+ok TargetThinGluino/TameInsertion 2027-01-02T18:52:18+08:00
+ok TargetThinGluino/JointSlot 2027-01-02T18:52:22+08:00
+ok TargetThinGluino/Reach 2027-01-02T18:52:26+08:00
+ok TargetThinGluino/Rotate 2027-01-02T18:52:30+08:00
+ok TargetThinGluino/Wrapped 2027-01-02T18:52:33+08:00
+ok TargetThinGluino/Frame 2027-01-02T18:52:37+08:00
+ok TargetThinGluino/LocalDensity 2027-01-02T18:52:41+08:00
+ok TargetThinGluino/Period 2027-01-02T18:52:45+08:00
+ok TargetThinGluino/Subspace 2027-01-02T18:52:50+08:00
+ok TargetThinGluino/Supported 2027-01-02T18:52:54+08:00
+ok TargetThinGluino/Clearance 2027-01-02T18:52:58+08:00
+ok TargetThinGluino/Deletion 2027-01-02T18:53:02+08:00
+ok TargetThinGluino/JointBudget 2027-01-02T18:53:05+08:00
+ok TargetThinGluino/Orbit 2027-01-02T18:53:09+08:00
+ok TargetThinGluino/Paths 2027-01-02T18:53:13+08:00
+ok TargetThinGluino/Rate 2027-01-02T18:53:17+08:00
+ok TargetThinGluino/WordReach 2027-01-02T18:53:21+08:00
+ok TargetThinGluino/Array 2027-01-02T18:53:25+08:00
+ok TargetThinGluino/BothSides 2027-01-02T18:53:29+08:00
+ok TargetThinGluino/Smearing 2027-01-02T18:53:33+08:00
+ok TargetThinGluino/Annihilate 2027-01-02T18:53:36+08:00
+ok TargetThinGluino/Replace 2027-01-02T18:53:41+08:00
+ok TargetThinGluino/RowSlot 2027-01-02T18:53:45+08:00
+ok TargetThinGluino/Shrinking 2027-01-02T18:53:49+08:00
+ok TargetThinGluino/Price 2027-01-02T18:53:52+08:00
+ok TargetThinGluino/Residual 2027-01-02T18:53:56+08:00
+ok TargetThinGluino/Reference 2027-01-02T18:54:00+08:00
+ok CheckThinGluino 2027-01-02T18:54:04+08:00
+byte-exact
+Cold verification finished 2027-01-02T18:54:05+08:00
+Independent process, leanchecker -v --fresh CheckThinGluino
+replaying CheckThinGluino with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 22:15.36
+Maximum resident set size (kbytes): 8943956
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T18:50:00+08:00
