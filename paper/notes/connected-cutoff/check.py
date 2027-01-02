@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "NeutralPower", "FlatGram", "SharpSites"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "NeutralPower", "FlatCircle", "SharpSites"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -392,7 +392,11 @@ AUDIT = {
        twisted_thermal_nonneg twisted_heat_nonneg wilson_zero_sector strip_zero_sector
        strip_zero_sector_power strip_zero_sector_ratio sector_error_small
        strip_sector_dominance strip_sector_scale strip_neutral_ratio strip_neutral_power
-       flat_gram_gap flat_gram_direction flat_vacuum_negative""",
+       flat_gram_gap flat_gram_direction flat_vacuum_negative flat_edge_interval
+       flat_edge_minimum flat_edge_attained flat_box_pairs flat_radicand_lower
+       flat_radicand_plus flat_radicand_minus flat_radicand flat_phase_diag flat_phase_norm
+       flat_phase_nonneg flat_quadratic_error flat_phase_perturb flat_alias_bound
+       flat_alias_error flat_alias_limit flat_circle_bound""",
     "Paper.OrderedCumulants": """norm_sign connected_eq expand expansion_bound tendsto_iff
        scalar_sum retained_limit all_moments subword_univ subword_expand subword_bound
        lattice_expand lattice_expansion_bound lattice_limit""",

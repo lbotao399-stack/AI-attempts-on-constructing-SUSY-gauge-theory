@@ -119,7 +119,11 @@ pointwise scalar and plaquette retuning alone.
 on the original Wilson law for a continuous gauge-invariant coefficient
 using both shared planes at side two. Its [exact matrix check](flat_gram.py)
 and [Lean sign proof](FlatGram.lean) concern different steps of the argument.
-The example leaves the separated continuum tests in Step 05 open.
+[FlatCircle.md](FlatCircle.md) extends the strict failure to every even side
+and bounds the negative part on the normalized flat holonomy circle.
+[FlatCircle.lean](FlatCircle.lean) proves the quadratic bound given the
+Fourier representation and harmonic estimates. The separated continuum
+tests in Step 05 remain open.
 
 ## Paired evolution and boundary support
 
