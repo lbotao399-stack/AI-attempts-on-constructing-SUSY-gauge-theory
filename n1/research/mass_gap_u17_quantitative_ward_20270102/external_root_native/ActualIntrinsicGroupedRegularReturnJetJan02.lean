@@ -17,8 +17,8 @@ open Step17Source.Occupied.HardTwo
 open XuGap.ActualFiniteSU2OverlapU01 XuGap.ActualFlaggedCorrectionOwner851
   XuGap.ActualExteriorCoefficientRead851 XuGap.ActualGeneratedSeedGeometry851
 open scoped BigOperators
-variable {N:ℕ+}{Site Label Mark Out E:Type*}
- [DecidableEq Site][Fintype Label][DecidableEq Label]
+variable {N:ℕ+}{Site0 Label Mark Out E:Type*}
+ [DecidableEq Site0][Fintype Label][DecidableEq Label]
  [Fintype Mark][LinearOrder Mark][Fintype Out][LinearOrder Out]
  [DecidableEq E]
 local instance : NeZero N.val:=⟨N.ne_zero⟩
@@ -26,9 +26,9 @@ local notation "Field"=>Config N.val
 local notation "Ext"=>CoeffExt (Out:=Out)
 local notation "Bank"=>ExternalBank (ExtLabel:=Mark)(Out:=Out)
 local notation "Dir"=>Link N.val→Fin 3→ℝ
-variable (S:Label→ActualIntrinsicEmittedLeafJan02 (N:=N)(Site:=Site)(Mark:=Mark))
-variable (v:Field→Label→Ext)(test:Label→Finset Site)
-variable (flags:Field→Finset Site)(identity:Field)(odd:Mark→Bool){H:ℕ}
+variable (S:Label→ActualIntrinsicEmittedLeafJan02 (N:=N)(Site:=Site0)(Mark:=Mark))
+variable (v:Field→Label→Ext)(test:Label→Finset Site0)
+variable (flags:Field→Finset Site0)(identity:Field)(odd:Mark→Bool){H:ℕ}
 local notation "Γ"=>actualIntrinsicPhysicalActivityJan02 S v
 local notation "Tuple"=>ActualFullRegularTuple (Γ identity) H
 
@@ -113,7 +113,7 @@ evaluated on each actual constituent activity BEFORE the true
 connected tuple computation and scalar extraction, not by
 assigning an arbitrary q derivative price. -/
 variable (qs:List Tuple)(emission:Tuple→E)(short:Tuple→Bool)
-variable (support:E→Finset Site)
+variable (support:E→Finset Site0)
 def actualIntrinsicFixedGroupedRegularCoefficientJan02
     (U W:Field)(e:E)(I:Finset Mark)(B:Finset Out):ℂ:=
   ((qs.filter (fun a=>decide (emission a=e))).map (fun a=>
