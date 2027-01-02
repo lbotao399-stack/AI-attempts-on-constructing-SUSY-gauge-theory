@@ -1,0 +1,51 @@
+--- ActualFirstSelectedMeasuredChartFromRaw432.lean
++++ ActualFirstSelectedMeasuredChartFromRaw432.lean
+@@ -1,3 +1,5 @@
++import ActualFirstPhysicalShortOptional432
++import ActualFirstPrLiteralRareRead432
+ import ActualFirstLikelihoodProjectedPatch432
+ import ActualFirstNativeEllOptionalRegistry432
+ import ActualFirstPhysicalPrExactOptional432
+@@ -480,6 +482,42 @@
+       ε hε hsmall hWeak UF aCap χ used unused y hy sg selectedK originalSupport δ W0 chart haarExtension z0 p hp)
+     (actualFirstLikelihoodPatchOutside432 G Sf inc R0 hR hSeed) hActualMin
+ 
++/-- Original short-versus-raw mode comes from the exact
++structural physical key/shape (not numeric zero). The
++short worker evaluates full source protected outer profile
++at physical coupling-grade parameter one, on actual chart. -/
++def actualFirstTrueOptionalBaseValue432
++    (topMID:ActualFlagshipWilsonTopFamily432)
++    (X3zero:ActualClassicalC3CoverKey432 (N*2)×ActualStationaryHChannel→Finset (Paper.Lattice (N*2)))
++    (X4zero:ActualClassicalC4CoverKey432 (N*2)×ActualStationaryHChannel→Finset (Paper.Lattice (N*2)))
++    (βunit:ℂ)(Rcut:ℕ)
++    (eligible:Z→Skey Rcut→Bool)
++    (guardHard:(Skey Rcut)→Finset (FineLink N))
++    (χhard:Link (N*2).val→(Fin 3→ℝ)→ℝ)
++    (haarOuter:Link (N*2).val→(Fin 3→ℝ)→ℝ)
++    (prHard:Z→ActualFirstOriginalPhysicalPr432 N F B Reg→ℂ)
++    (shortMode:Skey Rcut→Bool)(outer:Z→Skey Rcut→ℝ)
++    (z0:Z)(k:Skey Rcut):ℂ:=
++  let raw:=fun (_:Unit)=>actualFirstTrueOptionalRawValue432 step hNM cutF cutN cutOut W T
++    axialDecode member decode δF δQ Cn hard soft v a b hδ rad Sf Sn Bad r tree
++    ε hε hsmall hWeak UF aCap χ used unused y hy sg selectedK originalSupport δ W0 chart haarExtension
++    topMID X3zero X4zero βunit Rcut eligible guardHard χhard haarOuter prHard z0 k
++  if shortMode k then
++    match k with
++    | .inl (.inr (.inr (.windowTail ..)))=>raw ()
++    | .inl (.inr (.inr (.covarianceTail ..)))=>raw ()
++    | .inl p=>actualFirstTopDetShortOptional432 N M step.L cutN D
++      (actualFirstRawTopRow432 hard soft.γ3) topMID
++      (fun z=>actualNativeFieldToPaper (N*2) cutF (A.rawNative z)) βunit
++      (fun z p=>eligible z (.inl p)) (fun z p=>outer z (.inl p))
++      (actualFirstTrueRequiredDetLocal432 step hNM cutF cutN cutOut W T
++        axialDecode member decode δF δQ Cn hard soft v a b hδ rad Sf Sn Bad r tree
++        ε hε hsmall hWeak UF aCap χ used unused y hy) z0 p
++    | .inr (.inl p)=>actualFirstEnergyShortOptional432 G V0 sf sb βunit
++      (fun z p=>eligible z (.inr (.inl p))) (fun z p=>outer z (.inr (.inl p))) z0 p
++    | _=>raw ()
++  else raw ()
++
+ local notation "af" => actualFirstHeldUnweightedFine432 A z
+ local notation "ab" => actualFirstHeldUnweightedNoise432 A z
+ local notation "mf" => actualFirstHeldUnweightedMeanFine432 A
