@@ -1,0 +1,4 @@
+'Paper.actualPortPackedArbitraryAffineIntegralEq432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPackedArbitraryAffineRatio432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPackedArbitraryNamedIntegralEq432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPackedArbitraryRatio432' depends on axioms: [propext, Classical.choice, Quot.sound]

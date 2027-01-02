@@ -1,0 +1,1 @@
+Exact same actual S/P/H/A/E corrected inverse and right KT row, literal Y graph and separate uncollapsed once-projected residual core, no coefficient/derivative equality. Strict native and B7 independent peer.

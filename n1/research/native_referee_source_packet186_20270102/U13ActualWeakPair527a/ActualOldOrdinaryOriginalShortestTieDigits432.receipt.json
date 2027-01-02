@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldOrdinaryOriginalShortestTieDigits432",
+  "sourceSHA256": "5790de4cc27057233c90f42d7e98c157efba25b81d19b74aca3035c169355fd5",
+  "logSHA256": "f8c7e7c3509f2b02f56eb88499104c58877516a7e3b179f688139d3f567e3e76",
+  "objectSHA256": "84a3ce569a41d8ebf24bf91e4aede38029c058030e7be3d099c8a5533efe81b3",
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Exact true residue signed half interval, finite one/two tie digits and equal Bool marginal explicit reconstructed convention. No claim recovered historical original tie weight."
+}

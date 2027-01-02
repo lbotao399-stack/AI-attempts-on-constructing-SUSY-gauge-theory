@@ -1,0 +1,54 @@
+Step05ActualNativeCrossPeriodChosenRootAndCenter432.lean:17:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopNativeCrossPeriodChosenRoot432`:
+  [NeZero m]
+  [NeZero m']
+  [Nonempty Order]
+  [Fintype TagA]
+  [Nonempty TagA]
+  [Fintype TagB]
+  [Nonempty TagB]
+  [Fintype Box]
+  [Nonempty Box]
+  [Fintype Edge]
+  [Fintype Face]
+  [Fintype Edge']
+  [Fintype Face']
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero
+  m] [NeZero
+  m'] [Nonempty
+  Order] [Fintype
+  TagA] [Nonempty
+  TagA] [Fintype
+  TagB] [Nonempty
+  TagB] [Fintype Box] [Nonempty Box] [Fintype Edge] [Fintype Face] [Fintype Edge'] [Fintype Face'] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Step05ActualNativeCrossPeriodChosenRootAndCenter432.lean:22:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.rawTopNativeCrossPeriodChosenCenter432`:
+  [NeZero m]
+  [NeZero m']
+  [Nonempty Order]
+  [Fintype TagA]
+  [Nonempty TagA]
+  [Fintype TagB]
+  [Nonempty TagB]
+  [Nonempty Box]
+  [Fintype Edge]
+  [Fintype Face]
+  [Fintype Edge']
+  [Fintype Face']
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero
+  m] [NeZero
+  m'] [Nonempty
+  Order] [Fintype
+  TagA] [Nonempty
+  TagA] [Fintype
+  TagB] [Nonempty TagB] [Nonempty Box] [Fintype Edge] [Fintype Face] [Fintype Edge'] [Fintype Face'] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.rawTopNativeCrossPeriodChosenRoot432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeCrossPeriodChosenCenter432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

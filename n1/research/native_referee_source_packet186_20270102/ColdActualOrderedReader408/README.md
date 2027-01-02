@@ -1,0 +1,1 @@
+Actual canonical partial auxiliary whole contact agrees with literal signed word evaluation using strict native Berezin perfect pairing. Whole opposite-half supported factorization and surviving parity via actual negative auxiliary reference and contact algebra. No interacting gauge independence or fitted comparison.

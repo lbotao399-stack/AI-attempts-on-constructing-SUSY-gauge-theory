@@ -1,0 +1,1 @@
+Literal original expanded paired raw mark: actual prepU, opposite-plane reflection, chord parity and original canonical extracted polynomial. Does not assume reflected tape propagation or fitted comparison.
