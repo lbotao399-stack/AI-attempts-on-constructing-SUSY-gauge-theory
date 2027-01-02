@@ -1,6 +1,7 @@
 import ActualIntrinsicTracePhysicalChartJan02
 import ActualIntrinsicTraceCoefficientIntegralJan02
 import ActualIntrinsicLocalCoveredJan02
+import ActualIntrinsicPhysicalRareDecodeJan02
 import ActualIntrinsicLocalOwnerScalarJan02
 import ActualExplicitGaugeOwnerOptionalJan02
 import ActualOldNativeRawReverseLikelihoodKeys432
@@ -153,6 +154,19 @@ def actualIntrinsicMandatoryOwnerFactorJan02
       (actualIntrinsicCanonicalOwnerValuesJan02 S V T v cut Qcopy q r UF dchart cfrozen χfrozen
         raw colored y hy KPacking Klocal axialDecode member decode δF δQ hδ a b j0 β χowner rho δ W cchart)
       β o z
+
+
+/-- Canonical actual physical default raw source and rare
+ordinal decoder, reusing the actual same copied input and
+same sampled raw predictor G. No external hardRaw callback. -/
+def actualIntrinsicCanonicalDefaultRareJan02
+    (guard:ActualExplicitLocalGuardTraceJan02 (Site N.val) (Link N.val))
+    (variant:Option (Bool×Option ℕ))
+    (default:Option (ActualOldOwnerProfileKey432 F B N.val))(rep:Option ℕ):=
+  actualIntrinsicPhysicalRareDecodeJan02 (M:=M)
+    (C:=Cc)(K:=Ccpl) (actualActiveLink sites C.gaugeStep.L r Tree)
+    (fun p=>actualOldCurrentDefaultRawReads432 G X p)
+    guard variant default rep
 
 variable {Ticket γ Out:Type}[DecidableEq Ticket][Fintype γ][Fintype Out][LinearOrder Out]
 variable (opt:Finset Ticket)(ratioKey:γ↪Ticket)
