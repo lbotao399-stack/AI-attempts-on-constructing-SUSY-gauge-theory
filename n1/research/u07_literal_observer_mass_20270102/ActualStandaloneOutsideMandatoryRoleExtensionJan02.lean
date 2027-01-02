@@ -95,5 +95,30 @@ theorem actualStandaloneCompletionRoleListJan02(ks:List KG)(ls:List KL)
   apply congrArg (fun f=>ls.filterMap f)
   funext k
   exact actualStandaloneCompletionRoleJan02 D SLog mult B B' Kset O hB k
+
+/-- If the actual selected key orders are built by restriction of
+one fixed pre-sector physical reference rank, inserting only
+outside B cannot change order of any surviving actual local key.
+Do NOT recompute a fresh arbitrary Fintype.equivFin rank. -/
+theorem actualStandaloneCompletionFixedRankOrderJan02
+    (rank:KG→ℕ)(kg:List KG)(kl:List KL)
+    (hg:∀k:KG,k∈kg)(hl:∀k:KL,k∈kl)
+    (hgs:kg.Pairwise (fun a b=>rank a<rank b))
+    (hls:kl.Pairwise (fun a b=>rank (e a)<rank (e b))):
+    kg.filter (fun k=>decide (k∈Set.range e))=kl.map e:=by
+  classical
+  let R:KG→KG→Prop:=fun a b=>rank a<rank b
+  letI:Std.Antisymm R:=⟨fun _ _ h h'=>False.elim (Nat.lt_asymm h h')⟩
+  letI:Std.Irrefl R:=⟨fun a=>Nat.lt_irrefl (rank a)⟩
+  apply List.Pairwise.eq_of_mem_iff (r:=R)
+  · exact hgs.filter _
+  · exact hls.map e (fun _ _ h=>h)
+  · intro k
+    simp only [List.mem_filter,decide_eq_true_eq,List.mem_map,hg,true_and]
+    constructor
+    · rintro ⟨i,rfl⟩
+      exact ⟨i,hl i,rfl⟩
+    · rintro ⟨i,_,rfl⟩
+      exact ⟨i,rfl⟩
 end
 end Step17Source.Occupied.Marked
