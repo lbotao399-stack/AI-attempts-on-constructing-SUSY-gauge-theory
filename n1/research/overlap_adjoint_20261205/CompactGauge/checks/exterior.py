@@ -65,10 +65,10 @@ def split():
 
 
 def lifted():
-    ratio=Q(97,98)/Q(199,200)
-    assert ratio==Q(9700,9751) and ratio**4097/(1-ratio)<Q(1,1000)
-    assert 30*Q(1,10**6)+Q(1,2)*Q(102,1000)**2<Q(6,1000)
-    assert Q(1,2)*(Q(98,300)-Q(1,100))**2 > Q(6,1000)+Q(14,400)
+    assert Q(98,100)**2 < 1-Q(5,300)
+    assert Q(1,2)*(Q(98,300)-Q(1,100))**2 > Q(14,300)+Q(30,10**6)+Q(1,600)
+    alpha=Q(1,10**6)
+    assert 840*alpha/(1-alpha)+64*alpha/(1-64*alpha) < Q(1,600)
     # Bound arcsin(9/10) by a rational sine lower polynomial at 9/8.
     x=Q(9,8)
     assert x-x**3/6+x**5/120-x**7/5040>Q(9,10)

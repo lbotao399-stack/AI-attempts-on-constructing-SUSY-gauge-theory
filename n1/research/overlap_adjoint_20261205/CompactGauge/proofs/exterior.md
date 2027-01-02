@@ -173,65 +173,63 @@ adjoint chord equal to one from $10^{-12}$ and zero
 through $10^{-12}/4$, between zero and one. On every
 nine-cell put $H$ equal to one minus the product of one
 minus these functions for faces within graph distance
-$8300$ of that cell. This is the same scalar on all its
+four of that cell. This is the same scalar on all its
 sites. In particular $H=1$ on each cell with an internal
 large face. All radii are finite, and repeated incidences
 on small tori may be counted in the lifted ball.
 
-Let $Z$ consist of sites within four steps of a large face,
-$S=|H_W|$ and $W$ be the Wilson increment of
-[the gap estimate](lift.md). For every column $w$,
+Use the sharper local comparison based on both polar
+squares. Let $Z$ be the diagonal equal to thirty times
+the largest adjoint face chord within four steps of a
+site. Put $S=|H_W|$, $S'=|X^*|$, and let $W$ be the
+Wilson increment in [the gap estimate](lift.md).
+One has $0\le Z\le1/2$ and
 
 $$
- (w,(1-S^2)w)\le 30\cdot10^{-6}\|w\|^2+\tfrac12\|1_Zw\|^2 .
+ X^*X\ge1-Z,\qquad XX^*\ge1-Z .
 $$
 
-Indeed discard the positive square in each ordered
-$A_\mu A_\nu$ as in [the sign bound](finite.md). Expand
-the twelve remaining errors, twelve mixed terms and six
-Clifford commutators into translated single-face defects.
-The absolute coefficient sum is at most one in each of the
-30 terms, since $(1-T_\mu)^*/2$ costs one. Each defect
-is evaluated between translated copies of $w$. The bound
-by half the sum of their squared lengths uses the physical
-$1/60$ on large faces, and their endpoints lie in $Z$.
-
-On the circle $|z|=199/200$ the analytic function
-$(1+7\sqrt{1-z})^{-1/2}$ has modulus at most one. Its
-degree-4096 Taylor polynomial $p$ at $1-S^2/49$ has
-operator error at most
-
-$$
- (9700/9751)^{4097}/(1-9700/9751)<1/1000
-$$
-
-for $(1+S)^{-1/2}$. Its range is at most 8192.
-Suppose $\|v\|=1$, $(v,Hv)\le1/100$ and $\|Q_9v\|^2\le1/100$.
-For $w=(1+S)^{-1/2}v$ it follows that
-$\|1_Zw\|\le1.001/10+0.001<0.102$. Thus
+Discard the positive square in each ordered $A_\mu A_\nu$
+as in [the sign bound](finite.md). Expand the twelve
+remaining errors, twelve mixed terms and six Clifford
+commutators into translated single-face defects. The
+absolute coefficient sum is at most one in each of
+the 30 terms, since $(1-T_\mu)^*/2$ costs one.
+Each defect is evaluated between translated copies
+of the column. Bound the product by half the sum of
+squared endpoint lengths times the local maximum.
+The second inequality follows by chirality. The
+positive square root preserves order, by integrating
+$A(A+t)^{-1}=1-t(A+t)^{-1}$ against $dt/(\pi\sqrt t)$
+on the positive half-axis. Therefore $S,S'\ge1-Z$.
+Writing $X=(2D-1)S$ gives exactly
 
 $$
- \begin{aligned}
- (v,(1-S)v)&=(w,(1-S^2)w)<0.006,\\
- (v,Wv)&\le0.006+14\|Dv\| .
- \end{aligned}
+ 4DSD^*=S+S'+X+X^*,\qquad
+ W=2DSD^*+1-(S+S')/2\le14D^*D+Z .
 $$
 
-On the cells without an internal large face use the cosine
-estimate of [the direct width-nine comparison](fiber.md).
-The squared nonconstant part on these cells is at least
-$1-1/100-1/100$. Dropping the other edges gives
+This removes the need to approximate a square root by a
+large spatial stencil in the local compensation.
+Suppose $\|v\|=1$, $(v,Hv)\le1/300$ and
+$\|Q_9v\|^2\le4/300$. Then
+$(v,Zv)\le30\cdot10^{-6}+1/600$.
+On cells without any internal large face use the
+cosine estimate of [the direct width-nine comparison](fiber.md).
+The squared nonconstant part on those cells is at least
+$1-5/300$. Dropping other edges gives
 
 $$
- (v,Wv)\ge\tfrac12(0.98/3-1/100)^2>0.006+14/400 .
+ (v,Wv)\ge\tfrac12(0.98/3-1/100)^2
+     >14/300+30\cdot10^{-6}+1/600 .
 $$
 
-Consequently $\|Dv\|>1/400$. In the two excluded cases
-one of $H,t_9P_9$ already contributes at least $1/400$.
+Hence $\|Dv\|^2>1/300$. In the two excluded cases
+one of $H,t_9P_9$ already contributes at least $1/300$.
 Together with the first lift this proves for both widths
 
 $$
- \operatorname{Re}L_b\ge1/160000,\qquad
+ \operatorname{Re}L_b\ge1/300,\qquad
  L_b=D_m+t_bP_b+H,\qquad \|L_b\|\le3 .
 $$
 
@@ -276,19 +274,19 @@ the endpoint sums for the rest. There is an exponential
 tail also in total degree of the powers. The fixed
 fields $Q_b,H$ have finite smooth dependence.
 
-For $Y=1-L_b/t$ take $t>18\cdot160000$. Its norm
-is at most $\sqrt{1-1/(160000t)}<1$ on support.
+For $Y=1-L_b/t$ take $t>18\cdot300$. Its norm
+is at most $\sqrt{1-1/(300t)}<1$ on support.
 Truncate the sign series in $Y$ at degree $T$, writing
 $Y=Y_0+E$, with $\|Y_0\|\le q<1$ uniformly on support
 for all large $T$ by the geometric tail. Guard finite
 powers of $Y_0$ as above with $u=q^j$ and range
-$j(2T+17000)$. The sum $R_0$ of the powers, concatenated
+$j(2T+128)$. The sum $R_0$ of the powers, concatenated
 in a new fixed block length and residues, has row and
 column costs at radius zero bounded by
 
 $$
  4\sqrt{4d}\sum_{\substack{j\ge0\\\mathrm{powers}}}
-       (2j(2T+17000)+3)^4 q^j .
+       (2j(2T+128)+3)^4 q^j .
 $$
 
 Indeed make the long block cost below $1/32$ first and

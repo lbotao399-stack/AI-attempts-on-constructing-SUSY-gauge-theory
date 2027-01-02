@@ -106,12 +106,12 @@ from the higher tagged remainder by that argument.
 At fixed links apply the lifted square of exterior
 with the compensator still present. One may take the
 block inverse bound
-$U=320000[(1+e^{-10^{-9}})/(1-e^{-10^{-9}})]^4$
+$U=600[(1+e^{-10^{-6}})/(1-e^{-10^{-6}})]^4$
 in row and column sums. Indeed the diagonal commutes
 with every site weight, and the change of the lifted
 matrix under that conjugation is bounded by
 $840\alpha/(1-\alpha)+64\alpha/(1-64\alpha)$ at
-$\alpha=10^{-9}$, less than $1/320000$.
+$\alpha=10^{-6}$, less than $1/600$.
 Thus for **all** coordinate tags including tags for
 original slots of the compensator take the quadratic
 bound $B_0=(1+4d)10^6(1+81)^{12}(1+U)$ of
