@@ -1,5 +1,6 @@
 import ActualIntrinsicStaticLeafCarrierJan02
 import ActualOldPhysicalReadToken432
+import ActualIntrinsicReferencePotentialRegionGrammarJan02
 
 /-! Bind static finite potential leaf carrier to actual
 native physical read tokens, actual W master finite path
@@ -72,7 +73,12 @@ local notation "Exp"=>ActualStageExponentKey D SLog E
 local instance : DecidableEq Exp:=Classical.decEq _
 variable (cut:Exp→ℕ)(Kall:Finset K)(Tall:Finset Ticket)
 variable (R d ad bare tail:ℕ)
-local notation "Regions"=>actualIntrinsicStaticRegionWordsJan02 T prior R d ad bare tail
+local notation "slotRef"=>actualOldCenteredFineSlotEquiv432 N T.common.spinStep.L T.common.cutF
+local notation "Regions"=>actualIntrinsicReferencePotentialRegionWordsJan02
+  (ActualIntrinsicRegionSignPathJan02 T) (ActualIntrinsicRegionGraphPathJan02 T prior)
+  (fun i j=>actualIntrinsicReferenceSignKeepJan02 T R d (slotRef i).1 (slotRef j).1)
+  (fun i j=>actualIntrinsicReferenceGraphKeepJan02 T prior R d (slotRef i).1 (slotRef j).1)
+  ad bare tail
 
 /-- ACTUAL native finite potential leaf type. All labels
 come from literal original stage cut/physical key, finite
