@@ -1,3 +1,4 @@
+import ActualExplicitIntrinsicRegionWordJan02
 import ActualExplicitRegionalFiniteReadsJan02
 import ActualCorrectedFiniteRegionWordsJan02
 import ActualCorrectedRegionWordPriceJan02
@@ -92,6 +93,82 @@ local notation "SD0"=>fixedOlderSign T FS0 VS0 () regionOf readF readVs query j 
 local notation "GD1"=>fixedNewestGraph T prior FS0 VS0 () regionOf readF readVs query j d.gKeep ()
 local notation "GD0"=>fixedOlderGraph T prior FS0 VS0 () regionOf readF readVs query j d.gKeep ()
 local notation "RD"=>fixedSignRegion T FS0 VS0 () regionOf readF readVs query j d.sKeep d.terms d.guard ()
+
+/-- Original selected ordinal is decoded immediately to its actual
+full structural rotation/ad/tail record. The maps forget only
+finite keep membership and relabel the very same original path
+to a fixed full geometric reference grammar. -/
+def actualExplicitMasterRegionIntrinsicChoiceJan02 {S:Type}[DecidableEq S]
+    (PS PG:FS→FS→Type)
+    (smap:∀i l,SD1.bank.Path i l→PS i l)
+    (gmap:∀i l,GD1.bank.Path i l→PG i l)
+    (owner:Finset S)(i:Fin d.choices.length):
+    ActualIntrinsicRegionWordJan02 (S:=S) PS PG:=
+  actualIntrinsicDressedRegionWordJan02 PS PG RD (liftSpin spinJ) smap gmap owner (d.choices.get i)
+
+-- SAME full stage geometric label banks across every outer
+-- region list, rank and finite keep. Identity fields and empty
+-- read metadata in these references are shape-only, never
+-- substituted in the actual numerical comparison.
+def actualIntrinsicRegionSignReferenceJan02:ActualCountableColorPath (SpinSite N) (SpinSite N) Read:=
+  actualOldHistorySymLiteralCumulativeSignPart432 C.spinHs (fun _=>1)
+    (actualCenteredFineCut N C.spinStep.L C.cutF) C.η C.K (fun _=>[]) 1 C.a
+def actualIntrinsicRegionGraphReferenceJan02:ActualCountableColorPath (SpinSite N) (SpinSite N) Read:=
+  actualColorStationaryC
+    (explicitIncomingBank prior C.spinStep (fun _=>1)
+      (actualCenteredFineCut N C.spinStep.L C.cutF) (fun _=>[]) C.a)
+    (actualOldHistorySymmetricProjectionBank432 C.spinHs (fun _=>1)
+      (actualCenteredFineCut N C.spinStep.L C.cutF) C.η C.K (fun _=>[]) 1 C.a)
+local notation "sRef"=>actualIntrinsicRegionSignReferenceJan02 T
+local notation "gRef"=>actualIntrinsicRegionGraphReferenceJan02 T prior
+local notation "slotRef"=>actualOldCenteredFineSlotEquiv432 N C.spinStep.L C.cutF
+local notation "fRef"=>actualCenteredFineCut N C.spinStep.L C.cutF
+local notation "Ureg"=>actualHybridMidField432 Fmaster Vmaster regionOf k
+local notation "Rreg"=>actualOldHybridSignReadMap432 readF readVs query regionOf k
+def actualIntrinsicRegionSignReferenceIsoJan02:ActualOldColorPathLiftIso432 SIGNM sRef:=
+  actualOldHistorySymLiteralCumulativeSignIso432 C.spinHs Ureg (fun _=>1)
+    fRef C.η C.K C.a Rreg (fun _=>[]) 1
+def actualIntrinsicRegionGraphReferenceIsoJan02:ActualOldColorPathLiftIso432 GRAPHM gRef:=
+  (explicitIncomingLiftIso prior C.spinStep Ureg (fun _=>1) fRef Rreg (fun _=>[]) C.a).stationaryC
+    (actualOldHistorySymmetricProjectionIso432 C.spinHs Ureg (fun _=>1)
+      fRef C.η C.K C.a Rreg (fun _=>[]) 1)
+
+abbrev ActualIntrinsicRegionSignPathJan02 (i l:FS):Type:=
+  sRef.Path (slotRef i).1 (slotRef l).1
+abbrev ActualIntrinsicRegionGraphPathJan02 (i l:FS):Type:=
+  gRef.Path (slotRef i).1 (slotRef l).1
+
+/-- Actual chosen structural path is its original full countable
+label, transported once by the true fixed stage shape iso.
+Only finite keep membership proof is erased; no path equality
+between independently selected finite subsets is assumed. -/
+def actualIntrinsicRegionSignPathEmbedJan02(i l:FS)(p:SD1.bank.Path i l):
+    ActualIntrinsicRegionSignPathJan02 T i l:=
+  (actualIntrinsicRegionSignReferenceIsoJan02 T Fmaster Vmaster regionOf readF readVs query j).shape _ _ p.val
+def actualIntrinsicRegionGraphPathEmbedJan02(i l:FS)(p:GD1.bank.Path i l):
+    ActualIntrinsicRegionGraphPathJan02 T prior i l:=
+  (actualIntrinsicRegionGraphReferenceIsoJan02 T prior Fmaster Vmaster regionOf readF readVs query j).shape _ _ p.val
+
+theorem actualIntrinsicRegionSignPathEmbedInjJan02(i l:FS):
+    Function.Injective (actualIntrinsicRegionSignPathEmbedJan02 T prior Fmaster Vmaster regionOf readF readVs query j d i l):=by
+  intro p p' h
+  apply Subtype.ext
+  exact ((actualIntrinsicRegionSignReferenceIsoJan02 T Fmaster Vmaster regionOf readF readVs query j).shape _ _).injective h
+theorem actualIntrinsicRegionGraphPathEmbedInjJan02(i l:FS):
+    Function.Injective (actualIntrinsicRegionGraphPathEmbedJan02 T prior Fmaster Vmaster regionOf readF readVs query j d i l):=by
+  intro p p' h
+  apply Subtype.ext
+  exact ((actualIntrinsicRegionGraphReferenceIsoJan02 T prior Fmaster Vmaster regionOf readF readVs query j).shape _ _).injective h
+
+def actualExplicitMasterRegionAbsoluteChoiceJan02 {S:Type}[DecidableEq S]
+    (owner:Finset S)(i:Fin d.choices.length):
+    ActualIntrinsicRegionWordJan02 (S:=S)
+      (ActualIntrinsicRegionSignPathJan02 T) (ActualIntrinsicRegionGraphPathJan02 T prior):=
+  actualExplicitMasterRegionIntrinsicChoiceJan02 T prior Fmaster Vmaster regionOf readF readVs query j d
+    (ActualIntrinsicRegionSignPathJan02 T) (ActualIntrinsicRegionGraphPathJan02 T prior)
+    (actualIntrinsicRegionSignPathEmbedJan02 T prior Fmaster Vmaster regionOf readF readVs query j d)
+    (actualIntrinsicRegionGraphPathEmbedJan02 T prior Fmaster Vmaster regionOf readF readVs query j d)
+    owner i
 
 structure ActualExplicitMasterRegionPrimitivePricesJan02 where
   signNew:ActualOriginalPathPriceJan02 RD.newest

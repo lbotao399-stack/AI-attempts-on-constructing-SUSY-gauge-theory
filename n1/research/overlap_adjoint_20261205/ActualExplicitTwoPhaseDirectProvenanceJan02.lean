@@ -1,3 +1,5 @@
+import ActualCorrectedOwnerBoundaryReplayJan02
+import ActualCorrectedIntrinsicRegionReplayJan02
 import ActualCorrectedStaticMasterPriceTransportJan02
 import ActualEmittedWindowMaskQueriesJan02
 import ActualCorrectedUniformLabelMajorantJan02
@@ -4224,21 +4226,53 @@ theorem actualExplicitMasterGuardUsedOfMemberJan02(anchor:Key)(σ:Signature)
 local notation "MasterProjection" p σ=>actualExplicitLocalSourceProjectionJan02 DMn SLMn
   mult sites r Kset O globalOrder (GlobalTable p) (actualExplicitGlobalOwnerTraceJan02 p) σ
 
+/-- Cross-primary physical raw owner key in the FIXED full
+seed universe, not a selected quotient type. The same component
+under a different outer seed completion has exactly this raw set
+when its actual boundary membership query agrees. -/
+local notation "RawSeedKey"=>RegisteredFace N.val⊕(RegisteredBond M.val⊕NativeSite M.val)
+def actualIntrinsicRawOwnerJan02(o:Owner):Finset RawSeedKey:=by
+  classical
+  exact (Finset.univ.filter (fun s:Seed=>originalFullSeedOwner851 sites r s=o)).image
+    (fun s=>(seedIso s).val)
+
+def actualIntrinsicRawOwnerOfRegionJan02(r0:Region):Finset RawSeedKey:=
+  actualIntrinsicRawOwnerJan02 seedIso
+    (originalFullSeedOwner851 sites r
+      (actualCorrectedDeclaredSeedJan02 (Finset.univ:Finset Seed) declaredStencil (regionRepresentative r0)))
+
+abbrev ActualCrossPrimaryMasterKeyJan02:Type:=
+  Finset RawSeedKey⊕(K⊕(Optional⊕(ActualStageExponentKey DMn.shape SLMn.shape E×ℕ)))
+def actualCrossPrimaryMasterKeyJan02(k:Key):ActualCrossPrimaryMasterKeyJan02:=
+  match k.val with
+  | .inl o=>.inl (actualIntrinsicRawOwnerJan02 seedIso o)
+  | .inr (.inl q)=>.inr (.inl q)
+  | .inr (.inr (.inl q))=>.inr (.inr (.inl q))
+  | .inr (.inr (.inr ⟨e,i⟩))=>.inr (.inr (.inr (e,i.val)))
+
+local notation "CrossRegionWord"=>ActualIntrinsicRegionWordJan02 (S:=RawSeedKey)
+  (ActualIntrinsicRegionSignPathJan02 m) (ActualIntrinsicRegionGraphPathJan02 m prior)
 /-- Decode the original absolute global role number to the
 actual physical numbered member key. Preserve malformed
 indices as none (never silently filter them out). Actual
 admitted first traces contain only real original roles. -/
 def actualIntrinsicMasterPriorAtJan02(t:ℕ×Bs×Finset Mark):
-    Option (IntrinsicKey×Bs×Finset Mark):=
+    Option (ActualCrossPrimaryMasterKeyJan02×Bs×Finset Mark):=
   if h:t.1<GlobalRoles.length then
-    some (actualIntrinsicMasterKeyJan02
+    some (actualCrossPrimaryMasterKeyJan02 seedIso
       (actualOldPregraphIndexedRoleGasKey432 DMn.shape SLMn.shape mult Bset Kset O
         globalOrder ⟨t.1,h⟩),t.2)
   else none
 
-def actualIntrinsicMasterRegionAtJan02(t:ℕ×ℕ):Option (Region×ℕ):=
+def actualIntrinsicMasterRegionAtJan02(t:ℕ×ℕ):Option CrossRegionWord:=
   if h:t.1<regionsM.reverse.length then
-    some ((regionsM.reverse.get ⟨t.1,h⟩).1,t.2)
+    let j:Fin q:=⟨q-1-t.1,by
+      have hh:t.1<q:=by simpa using h
+      omega⟩
+    if hi:t.2<(regionSelections j).choices.length then
+      some (actualExplicitMasterRegionAbsoluteChoiceJan02 m prior FcM VscM regionOf rFc rVsc query
+        j (regionSelections j) (actualIntrinsicRawOwnerOfRegionJan02 seedIso regionNameIso (regionNames j)) ⟨t.2,hi⟩)
+    else none
   else none
 
 /-- Intrinsic local numerical source label on one actual
@@ -4247,9 +4281,9 @@ genuine raw/coarse/Z and ordered assignment/guard/region
 source fields are retained. No equality of different primary
 physical fields or of coefficients is asserted. -/
 structure ActualOutsideFreeMasterTraceJan02 where
-  key:IntrinsicKey
-  prior:List (Option (IntrinsicKey×Bs×Finset Mark))
-  regions:List (Option (Region×ℕ))
+  key:ActualCrossPrimaryMasterKeyJan02
+  prior:List (Option (ActualCrossPrimaryMasterKeyJan02×Bs×Finset Mark))
+  regions:List (Option CrossRegionWord)
   assignment:List (ActualExplicitAbsoluteSlotLabelJan02
     (actualOldResolvedOpen432 N M WMaster).bank
     (actualOldResolvedPair432 N M WMaster).bank)
@@ -4267,9 +4301,9 @@ structure ActualOutsideFreeMasterTraceJan02 where
 def actualOutsideFreeMasterEntryJan02(k:ActualExplicitLocalSourceKeyJan02
     (I:=Act)(Source:=Trace) DMn SLMn mult sites r Kset O):
     ActualOutsideFreeMasterTraceJan02 where
-  key:=actualIntrinsicMasterKeyJan02 k.key
-  prior:=k.source.prior.map actualIntrinsicMasterPriorAtJan02
-  regions:=k.source.regions.map actualIntrinsicMasterRegionAtJan02
+  key:=actualCrossPrimaryMasterKeyJan02 seedIso k.key
+  prior:=k.source.prior.map (actualIntrinsicMasterPriorAtJan02 seedIso)
+  regions:=k.source.regions.map (actualIntrinsicMasterRegionAtJan02 seedIso regionNameIso)
   assignment:=k.source.assignment
   Evariant:=k.source.Evariant
   defaultRepresentative:=k.source.defaultRepresentative
@@ -4284,7 +4318,7 @@ def actualOutsideFreeMasterEntryJan02(k:ActualExplicitLocalSourceKeyJan02
 
 def actualOutsideFreeMasterTraceJan02(p:GB)(σ:Signature):
     List ActualOutsideFreeMasterTraceJan02:=
-  (MasterProjection p σ).map actualOutsideFreeMasterEntryJan02
+  (MasterProjection p σ).map (actualOutsideFreeMasterEntryJan02 seedIso regionNameIso)
 
 /-- Every global ordinal retained in a genuine numbered first
 trace is in range. Thus the Option decoder above retains
@@ -4336,7 +4370,7 @@ counted once only after actual numerical replay equality. -/
 def actualOutsideFreeMasterClassRosterJan02(anchor:Key)(σ:Signature):
     Finset (List ActualOutsideFreeMasterTraceJan02):=by
   classical
-  exact (Group anchor σ).image (fun p=>actualOutsideFreeMasterTraceJan02 p σ)
+  exact (Group anchor σ).image (fun p=>actualOutsideFreeMasterTraceJan02 seedIso regionNameIso p σ)
 
 
 /-- Extract the literal original E guard field equality from

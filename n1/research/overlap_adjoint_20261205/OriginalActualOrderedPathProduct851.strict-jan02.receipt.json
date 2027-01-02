@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/u04_actual_generated_finite_wick_base_owner432_20261230/OriginalActualOrderedPathProduct851.lean",
+  "tracked_source_git_blob": "f135718ade0cdbb7f7b9345cf009dca86da5200f",
+  "scope": "Exact tracked original ordered path product, zero, and masked product. Sequential original native module replay, not full actual compiler.",
+  "source_sha256": "36505917e4bc50a89a2b3610b99cd9c664194c5dd86f188b46a61105f393a020",
+  "log_sha256": "b7ef872cdb6e458689f2c1f02c763b4fa3d1580e87bab21670cce934a6c3b867",
+  "axiom_reports": 3,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}
