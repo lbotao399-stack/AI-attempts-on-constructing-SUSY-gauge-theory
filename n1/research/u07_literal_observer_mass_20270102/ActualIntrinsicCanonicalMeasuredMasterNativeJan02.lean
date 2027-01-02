@@ -1,4 +1,5 @@
 import ActualIntrinsicCanonicalRegionScalarNativeJan02
+import ActualIntrinsicTracePhysicalChartJan02
 import ActualIntrinsicHeaderAssignedReplayJan02
 import ActualIntrinsicAbsoluteLabelTransportJan02
 import ActualIntrinsicLocalOuterLegalJan02
@@ -198,6 +199,169 @@ def actualIntrinsicCanonicalCompleteScalarReadsJan02:
     Rin keepRi keepJi priorScalar.σ Base
     (actualIntrinsicCanonicalScalarBaseMasterReadsJan02 S V v cut Qcopy bits b d0 χ
       prior priorScalar lo hi ω keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep)
+
+section ActualCanonicalNumeric
+open XuGap.ActualCompleteRepairTreeLiftSeamSource
+open XuGap.ActualRepairInstructionOrbit851 XuGap.ActualRepairInstructionJoint948
+variable {I:Type}[Fintype I][Nonempty I][DecidableEq I]
+variable (T0:ActualOldOrdinarySharedReferenceTable432 (I:=I) C.gaugeStep C.hNM C.cutF V)
+variable (UF:Config N.val)(dchart cfrozen:ℝ)(χfrozen:ℝ→ℝ)
+variable (rawFinal:Finset (Link N.val))(coloredFinal:Finset (Link N.val×Fin 3))
+variable (y:ℝ)(hy:0<y)
+local notation "Ac"=>actualIntrinsicTraceChartJan02 T V T0 v cut Qcopy bits (b:ℝ)
+  UF dchart cfrozen χfrozen rawFinal coloredFinal y hy
+local notation "Used"=>Ac.used
+variable (auxFrames:ActualOldRHSFramePair432 N.val M.val→SU2)
+variable (C0F C0C:ℕ)(radiusF radiusC:ℕ→ℝ)
+variable (RF:ActualOldRHSRepairInstruction432 (n:=N.val))(RC:ActualOldRHSRepairInstruction432 (n:=M.val))
+local notation "capF"=>((C0F:ℝ)⁻¹)
+local notation "capC"=>((C0C:ℝ)⁻¹)
+local notation "Vs"=>fun z:Used→ℝ=>actualOldRHSRepairRecordValue432 (Ac.rawNative z)
+  (actualOldRHSFineFrame432 N.val M.val auxFrames) capF radiusF RF
+local notation "Us"=>actualOldRHSRepairRecordValue432 V
+  (actualOldRHSCoarseFrame432 N.val M.val auxFrames) capC radiusC RC
+local notation "Bphys"=>fun z:Used→ℝ=>actualExplicitMeasuredMaskedBank T prior
+  (Ac.rawNative z) (Vs z) Us assigned F0 d0 χ
+  raw repair assignment colRead incoming coarse ω
+local notation "agree" => fun z:Used→ℝ=>fixedRoleAgree (m:=M.val) RF C.forest
+  (Ac.rawNative 0) (Ac.rawNative z)
+local notation "hRaw" z=>fun l h=>fixedRoleRawEq (m:=M.val) RF C.forest
+  (Ac.rawNative 0) (Ac.rawNative z) l (h (.raw l) (by simp))
+local notation "hRepair" z=>fun l h=>fixedRoleIncomingEq (m:=M.val) RF C.forest
+  (Ac.rawNative 0) (Ac.rawNative z) (actualOldRHSFineFrame432 N.val M.val auxFrames) capF radiusF l
+  (h (.incoming l) (by simp))
+local notation "hW" z=>actualExplicitMeasuredSymmetricWickRead T prior
+  (Ac.rawNative 0) (Ac.rawNative z) (Vs 0) (Vs z) Us Us assigned F0 d0 χ
+  raw repair assignment colRead incoming coarse
+  (fun e b hb=>List.mem_append_right _ hb) (hRaw z) (hRepair z) (hRepair z) (fun _ _=>rfl) ω
+local notation "hG" z=>actualExplicitMeasuredSymmetricGraphRead T prior
+  (Ac.rawNative 0) (Ac.rawNative z) (Vs 0) (Vs z) Us Us assigned F0 d0 χ
+  raw repair assignment colRead incoming coarse
+  (fun e b hb=>List.mem_append_right _ hb) (hRaw z) (hRepair z) (hRepair z) (fun _ _=>rfl) ω
+local notation "masterW"=>actualExplicitMasterWickJan02 T prior (fun _=>1) (Ac.rawNative 0)
+  (fun _=>1) (Vs 0) (fun _=>1) Us assigned F0 d0 χ assignment ω
+local notation "masterG"=>actualExplicitMasterGraphJan02 T prior (fun _=>1) (Ac.rawNative 0)
+  (fun _=>1) (Vs 0) (fun _=>1) Us assigned F0 d0 χ assignment ω
+
+/-- This is the actual local canonical physical fill, not an
+evaluation of the identity-valued master coefficients. Its
+raw/repair/assigned routes are exactly the structural compiler
+above, and both actual comparison fields use the same repair. -/
+def actualIntrinsicCanonicalPhysicalWickJan02(z:Used→ℝ):ActualOldResolvedWick432 N M Read:=
+  actualOldResolveWickOnChart432 C.spinStep.L C.cutF C.cutC
+    (actualExplicitMasterWickComposedReadJan02 masterW (hW z)) keepW
+def actualIntrinsicCanonicalPhysicalWickAtZeroJan02:ActualOldResolvedWick432 N M Read:=
+  actualOldResolveWickOnChart432 C.spinStep.L C.cutF C.cutC masterW keepW
+
+/-- Original resolved nine-bank physical transport on the
+same canonical Used chart. No choice of an independent W. -/
+def actualIntrinsicCanonicalPhysicalWickAgreementJan02(z:Used→ℝ):=
+  actualExplicitMasterResolvedWickAgreementJan02 masterW (hW z)
+    C.spinStep.L C.cutF C.cutC keepW
+
+local notation "DphysAuthor"=>actualExplicitMasterHeldFamilyJan02 BM.graph (fun z=>(Bphys z).graph)
+  (0:Used→ℝ) agree masterG (fun z=>hG z) keepG masterSlot masterSlot
+def actualIntrinsicCanonicalPhysicalGraphJan02:ActualHeldPathFamily (Used→ℝ) NS NS:=
+  actualOldNativeCoarseHeldPath432 M C.cutC DphysAuthor
+
+local notation "Fc"=>fun z:Used→ℝ=>centeredFineOfOriginal N C.gaugeStep.L C.cutF
+  (maskFrozenFine C.gaugeStep.L Us (Ac.rawNative z) (Vs z) assigned F0 d0 χ)
+local notation "Vsc"=>fun z:Used→ℝ=>centeredFineOfOriginal N C.gaugeStep.L C.cutF (Vs z)
+local notation "g0" z=>explicitIncomingBank prior C.spinStep (Fc z) fcut rF C.a
+local notation "g1"=>explicitGraphBank (generatedOut T prior)
+  (centeredCoarseOfOriginal M C.cutC Us) (actualCenteredCoarseCut M C.cutC)
+  (coarseReadOfOriginal M C.cutC coarse) C.gaugeStep.L C.a
+local notation "flatCL" z=>ordinaryMaskedSymmetricTrialFlatContour N M C.gaugeStep
+  C.spinHs C.spinStep assigned F0 C.cutF C.cutC C.η C.K C.a
+  raw repair assignment colRead coarse (g0 z) ω
+local notation "pairCL" z=>ordinaryMaskedSymmetricTrialFlatShape N M C.gaugeStep
+  C.spinHs C.spinStep (Ac.rawNative z) (Vs z) Us assigned F0 d0 χ C.cutF C.cutC C.η C.K C.a
+  raw repair assignment colRead incoming coarse (g0 z) g1 ω
+local notation "masterCL"=>actualExplicitMasterContourJan02 T prior (fun _=>1) (Ac.rawNative 0)
+  (fun _=>1) (Vs 0) (fun _=>1) Us assigned F0 d0 χ assignment ω
+local notation "hCL" z=>actualExplicitMeasuredSymmetricContourRead T prior
+  (Ac.rawNative 0) (Ac.rawNative z) (Vs 0) (Vs z) Us Us assigned F0 d0 χ
+  raw repair assignment colRead incoming coarse
+  (fun e b hb=>List.mem_append_right _ hb) (hRaw z) (hRepair z) (hRepair z) (fun _ _=>rfl) ω
+local notation "rootMap"=>(Equiv.sigmaCongrRight (fun i=>masterCL.atZero.shape i i):
+  ActualPhysicalContourRootKey BM.contour≃ActualPhysicalContourRootKey (Bphys 0).contour)
+local notation "keepBase"=>keepLog.map rootMap.toEmbedding
+local notation "keepPhys" z=>selectedRootKeep (fun t=>(Bphys t).contour)
+  (0:Used→ℝ) agree (fun t=>hCL t) keepBase z
+local notation "IfinePhys" z=>explicitIBank Rin
+  (centeredCoarseOfOriginal N C.cutF
+    (maskFrozenFine C.gaugeStep.L Us (Ac.rawNative z) (Vs z) assigned F0 d0 χ))
+  keepRi keepJi C.cutF 1 C.a C.gaugeHs priorScalar.σ
+local notation "IinPhys" z=>explicitScalarParentBank (IfinePhys z) C.spinStep C.cutF C.cutC
+local notation "RfieldPhys"=>centeredCoarseOfOriginal M C.cutC Us
+local notation "BasePhys" z=>explicitPositiveScalarBank C.a C.spinStep C.cutC
+  (Bphys z).contour (flatCL z) (pairCL z) (keepPhys z) Scl0 (IinPhys z)
+  Rout RfieldPhys keepRo keepJo (C.gaugeHs++[C.gaugeStep]) C.row.σout lo hi
+local notation "RegionalPhys" z=>regionalClosedScalarBank Rin keepRi keepJi C.a C.gaugeHs
+  priorScalar.σ C.spinStep C.cutF C.cutC (Fc z) (Vsc z) regionOf
+local notation "SLphys" z=>addPath (BasePhys z) (RegionalPhys z)
+local notation "SLmaster"=>addPath Base (regionalClosedScalarBank Rin keepRi keepJi C.a C.gaugeHs
+  priorScalar.σ C.spinStep C.cutF C.cutC Fm Vm regionOf)
+
+/-- The original selected root keep bijection on actual master
+contour paths. Its root anchor is unchanged. -/
+def actualIntrinsicCanonicalContourKeepEquivJan02:keepLog≃keepPhys 0:=by
+  classical
+  have hb:=selectedRootKeep_atBase (fun t=>(Bphys t).contour) (0:Used→ℝ)
+    agree (fun t=>hCL t) keepBase
+  exact
+    {toFun:=fun p=>⟨rootMap p.val,by rw [hb];exact Finset.mem_map.mpr ⟨p.val,p.property,rfl⟩⟩
+     invFun:=fun q=>⟨rootMap.symm q.val,by
+       have hq:q.val∈keepBase:=hb ▸ q.property
+       obtain ⟨p,hp,he⟩:=Finset.mem_map.mp hq
+       simpa [←he] using hp⟩
+     left_inv:=fun p=>Subtype.ext (rootMap.symm_apply_apply p.val)
+     right_inv:=fun q=>Subtype.ext (rootMap.apply_symm_apply q.val)}
+
+theorem actualIntrinsicCanonicalContourKeepRootJan02(p:keepLog):
+    (actualIntrinsicCanonicalContourKeepEquivJan02 (S:=S) (V:=V) (v:=v) (cut:=cut)
+      (Qcopy:=Qcopy) (bits:=bits) (b:=b) (d0:=d0) (χ:=χ) (prior:=prior) (ω:=ω)
+      (T0:=T0) (UF:=UF) (dchart:=dchart) (cfrozen:=cfrozen) (χfrozen:=χfrozen)
+      (rawFinal:=rawFinal) (coloredFinal:=coloredFinal) (y:=y) (hy:=hy) (auxFrames:=auxFrames)
+      (C0F:=C0F) (C0C:=C0C) (radiusF:=radiusF) (radiusC:=radiusC) (RF:=RF) (RC:=RC)
+      (keepLog:=keepLog) p).val.1=p.val.1:=by
+  unfold actualIntrinsicCanonicalContourKeepEquivJan02
+  rfl
+local notation "keepIso"=>actualIntrinsicCanonicalContourKeepEquivJan02 (S:=S) (V:=V) (v:=v) (cut:=cut)
+      (Qcopy:=Qcopy) (bits:=bits) (b:=b) (d0:=d0) (χ:=χ) (prior:=prior) (ω:=ω)
+      (T0:=T0) (UF:=UF) (dchart:=dchart) (cfrozen:=cfrozen) (χfrozen:=χfrozen)
+      (rawFinal:=rawFinal) (coloredFinal:=coloredFinal) (y:=y) (hy:=hy) (auxFrames:=auxFrames)
+      (C0F:=C0F) (C0C:=C0C) (radiusF:=radiusF) (radiusC:=radiusC) (RF:=RF) (RC:=RC)
+      (keepLog:=keepLog)
+local notation "LogM"=>actualPhysicalContourScalarFiniteBank BM.contour flatM pairM
+  C.gaugeStep.L C.cutC lo hi keepLog
+local notation "Log0"=>actualPhysicalContourScalarFiniteBank (Bphys 0).contour (flatCL 0) (pairCL 0)
+  C.gaugeStep.L C.cutC lo hi (keepPhys 0)
+def actualIntrinsicCanonicalLogAtZeroShapeJan02(i j:PS):(LogM).Path i j≃(Log0).Path i j:=
+  keepIso.subtypeEquiv (fun p=>by
+    rw [actualIntrinsicCanonicalContourKeepRootJan02])
+local notation "L0" i j=>actualIntrinsicCanonicalLogAtZeroShapeJan02 i j
+local notation "Base0" i j=>(Equiv.sumCongr (Equiv.sumCongr
+  (Equiv.sumCongr (Equiv.sumCongr (Equiv.refl _) (Equiv.refl _)) (L0 i j)) (Equiv.refl _))
+    (Equiv.refl _):Base.Path i j≃(BasePhys 0).Path i j)
+local notation "Lz" z i j=>selectedLogShape (fun t=>(Bphys t).contour) (fun t=>flatCL t)
+  (0:Used→ℝ) agree (fun t=>hCL t) (fun t=>pairCL t) keepBase C.gaugeStep.L C.cutC lo hi z i j
+local notation "Basez" z i j=>(Equiv.sumCongr (Equiv.sumCongr
+  (Equiv.sumCongr (Equiv.sumCongr (Equiv.refl _) (Equiv.refl _)) (Lz z i j)) (Equiv.refl _))
+    (Equiv.refl _):(BasePhys 0).Path i j≃(BasePhys z).Path i j)
+local notation "SLshape" z i j=>((Equiv.sumCongr (Base0 i j) (Equiv.refl _):
+  SLmaster.Path i j≃(SLphys 0).Path i j).trans
+  (Equiv.sumCongr (Basez z i j) (Equiv.refl _)))
+local notation "SLauthor"=>({shape:=SLmaster,coeff:=fun z i j p=>
+  (SLphys z).coef i j (SLshape z i j p)}:ActualHeldPathFamily (Used→ℝ) PS PS)
+/-- Complete local physical scalar bank with actual signed
+raw-minus-flat log and actual region old-minus-new parent
+scalar. Same original master labels; the identity bank's
+numerical values never enter the integral. -/
+def actualIntrinsicCanonicalPhysicalScalarJan02:ActualHeldPathFamily (Used→ℝ) NS NS:=
+  actualOldNativeCoarseHeldPath432 M C.cutC SLauthor
+
+end ActualCanonicalNumeric
 
 section ActualLocalHeader
 open ActualExplicitProvenanceChainFiberJan02

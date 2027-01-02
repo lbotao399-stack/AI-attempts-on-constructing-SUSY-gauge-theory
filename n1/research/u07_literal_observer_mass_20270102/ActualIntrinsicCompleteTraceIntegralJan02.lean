@@ -271,7 +271,8 @@ def actualIntrinsicCompleteLocalTraceIntegralJan02
     (_hRareRows:rareRows.map ActualIntrinsicCompleteRareRowJan02.key=rows.map Prod.fst)
     (_hBad:actualIntrinsicBadPresenceJan02 q Bad)
     (_hOwnerPresence:actualIntrinsicCanonicalOwnerPresenceJan02 S V v cut Qcopy q r ownerKeys)
-    (_hSeedBits:actualIntrinsicSeedYesJan02 q=(ownerKeys.biUnion id)∩actualIntrinsicSeedReadJan02 q)
+    (joinQuery:Finset RawSeed)
+    (_hSeedBits:actualIntrinsicSeedYesJan02 q∩joinQuery=(ownerKeys.biUnion id)∩joinQuery)
     (_hKcompatible:actualExplicitOriginalKCompatibleJan02 KPacking Klocal q.fineYes):CoeffExt (Out:=Out):=
   actualIntrinsicTraceIntegralJan02 A y β (fun z out=>
     actualIntrinsicMandatoryOwnerFactorJan02 S V T v cut Qcopy q r UF dchart cfrozen χfrozen
