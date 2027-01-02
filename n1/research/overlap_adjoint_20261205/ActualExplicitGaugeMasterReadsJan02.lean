@@ -1,3 +1,4 @@
+import ActualRatioPhysicalColorSaturationJan02
 import ActualExplicitGaugeOwnerOptionalJan02
 import ActualExplicitGaugeChartWithCopyQJan02
 import ActualExplicitGaugeSixNestedReadsJan02
@@ -290,7 +291,9 @@ def actualExplicitMasterGlobalOptionalPacketJan02(q:Optional):Packet:=by
         (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
         (anchorsTag:=anchorsTag)(covered:=covered)(O:=O)(globalTicket:=globalTicket)
         defaultArgs ⟨q,hq⟩)
-    else P
+    else match globalTicket ⟨q,h⟩ with
+      | .ratio _=>{P with z:=actualRatioEndpointColorClosureJan02 w0.loc P.z}
+      | _=>P
   else {}
 /-- Actual selected default prefix reads the complete original
 ordered argument list's physical coordinates before any
@@ -342,7 +345,9 @@ theorem actualExplicitMasterGlobalRatioPacketEndsJan02
   simp only [hq,h]
   split
   · exact hp.trans Finset.subset_union_left
-  · exact hp
+  · intro i hi
+    apply (actualRatioEndpointClosureMemJan02 w0.loc _ i).mpr
+    exact ⟨i,hp hi,rfl⟩
 end GlobalOptional
 
 section Mandatory

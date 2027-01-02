@@ -26,6 +26,8 @@ import ActualExplicitProjectedNumericLocalTermJan02
 import ActualExplicitCanonicalLocalFiberJan02
 import ActualCorrectedRegionMandatoryOwnerJan02
 import ActualExplicitOriginalRegionOrdinalJan02
+import ActualRatioPhysicalColorSaturationJan02
+import ActualOrdinaryMeanDetColorJan02
 import ActualOriginalRHSBranchTableWithMarginJan02
 import ActualCorrectedRegionalClosedScalarJan02
 import ActualCorrectedFixedSymmetricRegionJan02
@@ -1133,9 +1135,47 @@ local notation "GlobalRecipe"=>ActualExplicitPriorGuardRecipeJan02 (N:=N)(K:=K) 
 -- The FULL selected stage ratio bank is distinct from the local
 -- ratio type γ above (whose hR covers only the eventual component).
 -- No global master key may be forced to reuse a local ratio label.
-variable {γGlobal:Type}[Fintype γGlobal]
-variable (globalLab:γGlobal↪RatioLabel (Link N.val×Fin 3) Act)
+local notation "wMaster"=>actualOldOrdinaryNativeWindows432 N M C.gaugeStep.L sites r Tree
+local notation "RatioGlobalLabel"=>RatioLabel (Link N.val×Fin 3) Act
+local instance : DecidableEq RatioGlobalLabel := Classical.decEq _
+
+/-- The original active coordinate roster is physically color complete:
+activity is a predicate on the link, never its adjoint color. -/
+theorem actualExplicitMasterActiveColorJan02(i:Act)(c:Fin 3):
+    ∃j:Act,wMaster.loc j=((wMaster.loc i).1,c):=by
+  classical
+  have hi:=i.property
+  change i.val∈(actualOldOrdinaryActiveCols432 N M C.gaugeStep.L sites r Tree) at hi
+  have hlink:actualActiveLink sites C.gaugeStep.L r Tree i.val.1=true:=by
+    simpa [actualOldOrdinaryActiveCols432] using hi
+  let j:Act:=⟨(i.val.1,c),by simpa [actualOldOrdinaryActiveCols432] using hlink⟩
+  exact ⟨j,rfl⟩
+
+-- Complete the finite geometric path cut in all actual color labels
+-- before choosing a Mayer-stage subset. No arbitrary chosen subset
+-- is asserted to be equal to the entire saturated truncation.
+variable (ratioGeomKeep ratioSelected:Finset RatioGlobalLabel)
+local notation "ratioKeep"=>actualRatioPhysicalColorSaturationJan02 wMaster.loc
+  actualExplicitMasterActiveColorJan02 ratioGeomKeep
+local notation "γGlobal"=>↥ratioSelected
+local notation "globalLab"=> (⟨Subtype.val,Subtype.val_injective⟩:γGlobal↪RatioGlobalLabel)
 variable (globalRatioKey:γGlobal↪Optional)(hGlobalR:∀g,globalRatioKey g∈O)
+-- The actual determinant geometric tail cut is color-completed
+-- at the keep stage; selected original O ticket remains a subtype
+-- with the same localPair mandatory exclusion and true label.
+variable (detGeomKeep:Finset Dlabel)
+local notation "detMasterKeep"=>actualDetPhysicalSaturationJan02 detGeomKeep
+
+theorem actualExplicitMasterMeanColorJan02(h:H)
+    (q:ActualMeanPhysicalKeyJan02 F Bf)(c d:Fin 3):
+    (h,actualMeanPhysicalColorJan02 q c)∈Rmean↔
+      (h,actualMeanPhysicalColorJan02 q d)∈Rmean:=by
+  exact actualMeanOptionalColorRosterJan02 sites r OG.fine OG.noise
+    (fun h=>actualGeneratedSelectedRow sites C.gaugeStep.L r Tree
+      (actualOldOrdinaryPhysicalFinePotential432 C.cutF h cut))
+    (fun h=>actualGeneratedSelectedRow sites C.gaugeStep.L r Tree (T.physicalDQReads h))
+    h q c d
+
 local notation "GlobalTicket"=>ExplicitGaugeOptionalTicket
   (actualOldOptionalDefaultRoster432 OG) Rraw Rmean Dkeep Rhaar
   (H×F×QF) (H×Cc×QC) K2 K3 K4 γGlobal
@@ -1177,7 +1217,6 @@ local notation "MasterMandatory"=>actualExplicitMasterMandatoryOwnerReadPacketJa
   (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
   (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
   (anchorsTag:=anchorsTag)(covered:=covered)(pot:=pot)(mandatoryExtra:=mandatoryExtra)
-local notation "wMaster"=>actualOldOrdinaryNativeWindows432 N M C.gaugeStep.L sites r Tree
 variable (globalRecipe:PhysicalSource→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→GlobalRecipe)
 variable (globalRemote:PhysicalSource→∀j:Fin LwM.count,∀a b:Bs,GlobalAssign a b→List(Bs×Bs)→
   ActualOldWholeSiteRemoteRead432 (N:=N)(M:=M) (fun e:E=>mult (.inl e)))
@@ -1342,6 +1381,10 @@ local notation "MasterPriorWithOrbitSupport" l I cs j a b d bs=>fun k:Key=>
   | _=>B
 
 local notation "globalAdmitted" l I cs j a b d bs choices=>
+  ratioSelected⊆ratioKeep ∧
+  (∀q:O,match globalTicket.val q with
+    | .determinant p=>p.val∈detMasterKeep
+    | _=>True) ∧
   r=(bRegion:ℝ) ∧
   (∀j:Fin q,regionOf (regionRepresentative (regionNames j)).val=some j) ∧
   (∀s∈(Finset.univ:Finset Seed),∀e∈declaredStencil s,
