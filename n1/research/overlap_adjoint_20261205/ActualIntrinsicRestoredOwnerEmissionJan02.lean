@@ -1,5 +1,5 @@
 import ActualIntrinsicEmittedBadSupportJan02
-import OriginalActualFlaggedCorrectionOwner851
+import OriginalActualFlaggedCorrectionRegroup851
 import ActualIntrinsicEmittedGeometryJan02
 
 /-! Original restored owner, not whole packing. The owner graph and
@@ -98,8 +98,7 @@ def actualIntrinsicOwnerOmittedRosterJan02(A:Owner):Finset Reg:=by
     restoredOwner B C mult (.inr ⟨r,i⟩)=A
 
 def actualIntrinsicOwnerOriginalDivisorJan02(A:Owner):ℂ:=
-  ∏r∈actualIntrinsicOwnerOmittedRosterJan02 Γ F mult A,
-    ((mult r).factorial:ℂ)⁻¹
+  ((restoredFactorial B C mult A:ℕ):ℂ)⁻¹
 
 theorem actualIntrinsicOwnerOmittedUniqueJan02(A A':Owner)(r:Reg)
     (ha:r∈actualIntrinsicOwnerOmittedRosterJan02 Γ F mult A)

@@ -205,29 +205,22 @@ theorem actualIntrinsicOwnerDivisorProductJan02 [Fintype Owner]:
     (∏A:Owner,actualIntrinsicOwnerOriginalDivisorJan02 Γ F mult A)=
       ∏r:Reg,((mult r).factorial:ℂ)⁻¹:=by
   classical
-  let R:Finset Reg:=Finset.univ.filter (fun r=>mult r≠0)
-  -- Avoid needing an owner in the empty flagged packing: the
-  -- absent-owner case has no omitted r, so no factors.
-  by_cases hn:Nonempty Owner
-  · let key:Reg→Owner:=fun r=>if h:mult r≠0 then
-      actualIntrinsicPositiveOmittedOwnerJan02 Γ F mult ⟨r,h⟩ else
-        Classical.choice hn
-    have hr:∀A:Owner,actualIntrinsicOwnerOmittedRosterJan02 Γ F mult A=
-        R.filter (fun r=>key r=A):=by
-      intro A
-      ext r
-      rw [actualIntrinsicOwnerOmittedRosterPositiveJan02]
-      by_cases h:mult r≠0 <;> simp [R,key,h]
-    simp only [actualIntrinsicOwnerOriginalDivisorJan02,hr]
-    rw [Finset.prod_fiberwise R key]
-    symm
-    exact actualCorrectionActiveFactorialJan02 mult
-  · have hz:∀r:Reg,mult r=0:=by
-      intro r
-      by_contra h
-      exact hn ⟨actualIntrinsicPositiveOmittedOwnerJan02 Γ F mult ⟨r,h⟩⟩
-    haveI:IsEmpty Owner:=not_nonempty_iff.mp hn
-    simp [hz]
+  have hRoster:restoredOwnerRoster B C mult=(Finset.univ:Finset Owner):=by
+    ext A
+    constructor
+    · exact fun _=>Finset.mem_univ _
+    · intro _
+      obtain ⟨f,hf⟩:=actualRestoredOwnerHasFlag B C mult A
+      exact Finset.mem_image.mpr ⟨.inl f,Finset.mem_univ _,hf⟩
+  have h:=actualRestoredFactorialRegroup B C mult
+  rw [hRoster] at h
+  simp only [actualIntrinsicOwnerOriginalDivisorJan02,←Finset.prod_inv_distrib]
+  have hC:(∏A:Owner,(restoredFactorial B C mult A:ℂ))=
+      ∏r:Reg,((mult r).factorial:ℂ):=by
+    exact_mod_cast (by
+      simpa only [actualIntrinsicOmittedMultiplicityJan02 Γ F mult] using h :
+      (∏A:Owner,restoredFactorial B C mult A)=∏r:Reg,(mult r).factorial)
+  rw [hC]
 
 /-- Already outer-completed total-even bank permission is the original
 one; neither raw CAR letters nor pre-Wick factors are permuted. -/
