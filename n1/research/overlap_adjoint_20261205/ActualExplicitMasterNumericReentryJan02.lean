@@ -100,6 +100,35 @@ def actualExplicitMasterBetweenFiniteReadJan02
       D.coeff (f i).1 (g j).1 (HD.shape _ _ (M.shape _ _ p.val)) (f i).2 (g j).2
     rw [←triangle]
     exact congrArg (fun X=>X (f i).2 (g j).2) (HCD.coefficient _ _ _ hp)
+
+/-- Both banks now use direct, possibly differently based
+master→physical shape maps. The actual three-field triangle
+alone identifies the SAME retained master path label. -/
+def actualExplicitMasterDirectFiniteReadJan02
+    (MC:ActualCountablePathReadAgreement432 A C (fun _=>False))
+    (MD:ActualCountablePathReadAgreement432 A D (fun _=>False))
+    (keep:∀i j,Finset (A.Path i j))(f:K≃I×Fin 3)(g:L≃J×Fin 3)
+    (triangle:∀i j (p:A.Path i j),HCD.shape i j (MC.shape i j p)=MD.shape i j p):
+    ActualFinitePathReadAgreement432
+      (actualOldResolvedColorChartPath432 A C MC.shape keep f g).reads
+      (actualOldResolvedColorChartPath432 A D MD.shape keep f g).reads agreeCD where
+  shape _ _:=Equiv.refl _
+  reads i j p:=by
+    change C.reads (f i).1 (g j).1 (MC.shape _ _ p.val)=
+      D.reads (f i).1 (g j).1 (MD.shape _ _ p.val)
+    rw [←triangle]
+    exact HCD.sameReads _ _ _
+  weight i j p:=by
+    change C.weight (f i).1 (g j).1 (MC.shape _ _ p.val)=
+      D.weight (f i).1 (g j).1 (MD.shape _ _ p.val)
+    rw [←triangle]
+    exact HCD.sameWeight _ _ _
+  coeff i j p hp:=by
+    change C.coeff (f i).1 (g j).1 (MC.shape _ _ p.val) (f i).2 (g j).2=
+      D.coeff (f i).1 (g j).1 (MD.shape _ _ p.val) (f i).2 (g j).2
+    rw [←triangle]
+    exact congrArg (fun X=>X (f i).2 (g j).2) (HCD.coefficient _ _ _ hp)
+
 end BetweenPhysicalCharts
 
 section HeldFamily
@@ -224,6 +253,33 @@ def actualExplicitMasterBetweenResolvedWickJan02
     actualExplicitMasterBetweenFiniteReadJan02 m.Mc h.Mc hd.Mc hcd.Mc keep.Mc f f triangle.Mc,
     actualExplicitMasterBetweenFiniteReadJan02 m.Ep h.Ep hd.Ep hcd.Ep keep.Ep g f triangle.Ep,
     actualExplicitMasterBetweenFiniteReadJan02 m.Eh h.Eh hd.Eh hcd.Eh keep.Eh f g triangle.Eh⟩
+
+
+/-- Full actual same-master read between two physical fills
+with different numerical base anchoring. All nine original
+keeps remain literally the same subtype. -/
+def actualExplicitMasterDirectResolvedWickJan02
+    {D:ActualPhysicalWickPrimitiveBank N M Read}{agreeCD:Read→Prop}
+    (MC:ActualPhysicalWickReadAgreement432 A C (fun _=>False))
+    (MD:ActualPhysicalWickReadAgreement432 A D (fun _=>False))
+    (L:ℕ)(cutF:Paper.Lattice N)(cutC:Paper.Lattice M)
+    (keep:ActualOldPrimitiveFiniteSelection432 N M A)
+    (HCD:ActualPhysicalWickReadAgreement432 C D agreeCD)
+    (triangle:ActualExplicitMasterWickTriangleJan02 MC MD HCD):
+    ActualOldResolvedWickReadAgreement432
+      (actualOldResolveWickOnChart432 L cutF cutC MC keep)
+      (actualOldResolveWickOnChart432 L cutF cutC MD keep) agreeCD:=
+  let f:=actualOldCenteredFineSlotEquiv432 N L cutF
+  let g:=actualOldCenteredCoarseSlotEquiv432 M cutC
+  ⟨actualExplicitMasterDirectFiniteReadJan02 HCD.plus MC.plus MD.plus keep.Pplus f f triangle.plus,
+    actualExplicitMasterDirectFiniteReadJan02 HCD.J MC.J MD.J keep.J f f triangle.J,
+    actualExplicitMasterDirectFiniteReadJan02 HCD.minus MC.minus MD.minus keep.Pminus f f triangle.minus,
+    actualExplicitMasterDirectFiniteReadJan02 HCD.P MC.P MD.P keep.P f f triangle.P,
+    actualExplicitMasterDirectFiniteReadJan02 HCD.Pc MC.Pc MD.Pc keep.Pc f f triangle.Pc,
+    actualExplicitMasterDirectFiniteReadJan02 HCD.M0 MC.M0 MD.M0 keep.M0 f f triangle.M0,
+    actualExplicitMasterDirectFiniteReadJan02 HCD.Mc MC.Mc MD.Mc keep.Mc f f triangle.Mc,
+    actualExplicitMasterDirectFiniteReadJan02 HCD.Ep MC.Ep MD.Ep keep.Ep g f triangle.Ep,
+    actualExplicitMasterDirectFiniteReadJan02 HCD.Eh MC.Eh MD.Eh keep.Eh f g triangle.Eh⟩
 
 end Wick
 end Step17Source.Occupied.Marked

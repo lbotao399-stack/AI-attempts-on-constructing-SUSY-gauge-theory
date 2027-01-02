@@ -5808,6 +5808,157 @@ def actualExplicitMasterClassWickBetweenReadJan02(anchor:Key)(σ:Signature)
     C.spinStep.L C.cutF C.cutC keep (Hwickσ anchor σ z') (HwickBetweenσ anchor σ z z')
     (actualExplicitMasterClassWickTriangleJan02 anchor σ z z')
 
+/-- Full original physical repair and Wick bank on the SAME
+pre-default sector chart. The retained master shape is exact;
+the numerical physical values are those of the full draw,
+NOT separately completed local fields. -/
+local notation "FullVs" z=>actualOldRHSRepairRecordValue432 (Aintact.rawNative z)
+    (actualOldRHSFineFrame432 N.val M.val auxFrames) capF radiusF RF
+local notation "FullDirectWick" z=>actualExplicitMasterWickJan02 m prior (fun _=>1)
+    (Aintact.rawNative z) (fun _=>1) (FullVs z) (fun _=>1) Us
+    assigned F0 d0 χ assignment ω
+local notation "ClassDirectWick" anchor σ z=>actualExplicitMasterWickJan02 m prior (fun _=>1)
+    ((Aσ anchor σ).rawNative z) (fun _=>1) (Vsσ anchor σ z) (fun _=>1) Us
+    assigned F0 d0 χ assignment ω
+local notation "agreeClassFull" anchor σ z=>fixedRoleAgree (m:=M.val) RF C.forest
+    ((Aσ anchor σ).rawNative (actualExplicitFullIntactRestrictJan02 anchor σ z)) (Aintact.rawNative z)
+local notation "hRawClassFull" anchor σ z=>fun l h=>fixedRoleRawEq (m:=M.val) RF C.forest
+    ((Aσ anchor σ).rawNative (actualExplicitFullIntactRestrictJan02 anchor σ z)) (Aintact.rawNative z)
+    l (h (.raw l) (by simp))
+local notation "hRepairClassFull" anchor σ z=>fun l h=>fixedRoleIncomingEq (m:=M.val) RF C.forest
+    ((Aσ anchor σ).rawNative (actualExplicitFullIntactRestrictJan02 anchor σ z)) (Aintact.rawNative z)
+    (actualOldRHSFineFrame432 N.val M.val auxFrames) capF radiusF l (h (.incoming l) (by simp))
+local notation "HClassFull" anchor σ z=>actualExplicitMeasuredSymmetricWickRead m prior
+    ((Aσ anchor σ).rawNative (actualExplicitFullIntactRestrictJan02 anchor σ z)) (Aintact.rawNative z)
+    (Vsσ anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z)) (FullVs z) Us Us
+    assigned F0 d0 χ raw repaired assignment colRead incoming coarse
+    (fun e b hb=>List.mem_append_right _ hb)
+    (hRawClassFull anchor σ z) (hRepairClassFull anchor σ z) (hRepairClassFull anchor σ z)
+    (fun _ _=>rfl) ω
+
+def actualExplicitMasterFullPhysicalWickJan02(z:Aintact.used→ℝ):ActualOldResolvedWick432 N M Read:=
+  actualOldResolveWickOnChart432 C.spinStep.L C.cutF C.cutC (FullDirectWick z) keep
+
+def actualExplicitMasterFullPhysicalWickShapeJan02(z:Aintact.used→ℝ):=
+  actualOldResolveWickOnChartReadAgreement432 C.spinStep.L C.cutF C.cutC
+    (FullDirectWick z) keep
+
+/-- Actual identity→class base→class draw triangle. The
+structural shape map does not depend on whether the base and
+draw numerical fields agree. -/
+theorem actualExplicitMasterClassDirectWickTriangleJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ):
+    ActualExplicitMasterWickTriangleJan02 (Mwickσ anchor σ)
+      (ClassDirectWick anchor σ z) (Hwickσ anchor σ z):=
+  actualExplicitMeasuredSymmetricWickTriangleJan02 m prior
+    (fun _=>1) ((Aσ anchor σ).rawNative 0) ((Aσ anchor σ).rawNative z)
+    (fun _=>1) (Vsσ anchor σ 0) (Vsσ anchor σ z)
+    (fun _=>1) Us Us assigned F0 d0 χ raw repaired assignment colRead incoming coarse
+    (fun e b hb=>List.mem_append_right _ hb)
+    (a12:=fun _=>False) (a13:=fun _=>False)
+    (fun l h=>False.elim (h (.raw l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.coarse l) (by simp)))
+    (hRawσ anchor σ z) (hRepairσ anchor σ z) (hRepairσ anchor σ z) (fun _ _=>rfl)
+    (fun l h=>False.elim (h (.raw l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.coarse l) (by simp))) ω
+
+theorem actualExplicitMasterClassFullDirectWickTriangleJan02(anchor:Key)(σ:Signature)
+    (z:Aintact.used→ℝ):
+    ActualExplicitMasterWickTriangleJan02
+      (ClassDirectWick anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z))
+      (FullDirectWick z) (HClassFull anchor σ z):=
+  actualExplicitMeasuredSymmetricWickTriangleJan02 m prior
+    (fun _=>1) ((Aσ anchor σ).rawNative (actualExplicitFullIntactRestrictJan02 anchor σ z))
+    (Aintact.rawNative z)
+    (fun _=>1) (Vsσ anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z)) (FullVs z)
+    (fun _=>1) Us Us assigned F0 d0 χ raw repaired assignment colRead incoming coarse
+    (fun e b hb=>List.mem_append_right _ hb)
+    (a12:=fun _=>False) (a13:=fun _=>False)
+    (fun l h=>False.elim (h (.raw l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.coarse l) (by simp)))
+    (hRawClassFull anchor σ z) (hRepairClassFull anchor σ z) (hRepairClassFull anchor σ z) (fun _ _=>rfl)
+    (fun l h=>False.elim (h (.raw l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.incoming l) (by simp)))
+    (fun l h=>False.elim (h (.coarse l) (by simp))) ω
+
+/-- Actual full original W and class W refer to the identical
+finite original master-path labels, even though their numerical
+base fills may differ. Compose the TWO actual shape triangles;
+no base numerical read is required. -/
+def actualExplicitMasterFullClassWickReadJan02(anchor:Key)(σ:Signature)
+    (z:Aintact.used→ℝ):
+    ActualOldResolvedWickReadAgreement432
+      (actualExplicitMasterClassWickJan02 anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z))
+      (actualExplicitMasterFullPhysicalWickJan02 z) (agreeClassFull anchor σ z):=by
+  let zc:=actualExplicitFullIntactRestrictJan02 anchor σ z
+  let tr1:=actualExplicitMasterClassDirectWickTriangleJan02 anchor σ zc
+  let tr2:=actualExplicitMasterClassFullDirectWickTriangleJan02 anchor σ z
+  apply actualExplicitMasterDirectResolvedWickJan02
+    (actualExplicitMasterWickComposedReadJan02 (Mwickσ anchor σ) (Hwickσ anchor σ zc))
+    (FullDirectWick z) C.spinStep.L C.cutF C.cutC keep (HClassFull anchor σ z)
+  constructor
+  · intro i j p
+    change (HClassFull anchor σ z).plus.shape i j
+      ((Hwickσ anchor σ zc).plus.shape i j ((Mwickσ anchor σ).plus.shape i j p))=
+      (FullDirectWick z).plus.shape i j p
+    rw [tr1.plus]
+    exact tr2.plus i j p
+  · intro i j p
+    change (HClassFull anchor σ z).J.shape i j
+      ((Hwickσ anchor σ zc).J.shape i j ((Mwickσ anchor σ).J.shape i j p))=
+      (FullDirectWick z).J.shape i j p
+    rw [tr1.J]
+    exact tr2.J i j p
+  · intro i j p
+    change (HClassFull anchor σ z).minus.shape i j
+      ((Hwickσ anchor σ zc).minus.shape i j ((Mwickσ anchor σ).minus.shape i j p))=
+      (FullDirectWick z).minus.shape i j p
+    rw [tr1.minus]
+    exact tr2.minus i j p
+  · intro i j p
+    change (HClassFull anchor σ z).P.shape i j
+      ((Hwickσ anchor σ zc).P.shape i j ((Mwickσ anchor σ).P.shape i j p))=
+      (FullDirectWick z).P.shape i j p
+    rw [tr1.P]
+    exact tr2.P i j p
+  · intro i j p
+    change (HClassFull anchor σ z).Pc.shape i j
+      ((Hwickσ anchor σ zc).Pc.shape i j ((Mwickσ anchor σ).Pc.shape i j p))=
+      (FullDirectWick z).Pc.shape i j p
+    rw [tr1.Pc]
+    exact tr2.Pc i j p
+  · intro i j p
+    change (HClassFull anchor σ z).M0.shape i j
+      ((Hwickσ anchor σ zc).M0.shape i j ((Mwickσ anchor σ).M0.shape i j p))=
+      (FullDirectWick z).M0.shape i j p
+    rw [tr1.M0]
+    exact tr2.M0 i j p
+  · intro i j p
+    change (HClassFull anchor σ z).Mc.shape i j
+      ((Hwickσ anchor σ zc).Mc.shape i j ((Mwickσ anchor σ).Mc.shape i j p))=
+      (FullDirectWick z).Mc.shape i j p
+    rw [tr1.Mc]
+    exact tr2.Mc i j p
+  · intro i j p
+    change (HClassFull anchor σ z).Ep.shape i j
+      ((Hwickσ anchor σ zc).Ep.shape i j ((Mwickσ anchor σ).Ep.shape i j p))=
+      (FullDirectWick z).Ep.shape i j p
+    rw [tr1.Ep]
+    exact tr2.Ep i j p
+  · intro i j p
+    change (HClassFull anchor σ z).Eh.shape i j
+      ((Hwickσ anchor σ zc).Eh.shape i j ((Mwickσ anchor σ).Eh.shape i j p))=
+      (FullDirectWick z).Eh.shape i j p
+    rw [tr1.Eh]
+    exact tr2.Eh i j p
+
 /-- The finite original physical O/C composition is on master
 retained path subtypes; the shape on each of the nine primitives
 is exactly refl. Continuation keeps the original same-side tag. -/
@@ -5828,6 +5979,27 @@ theorem actualExplicitMasterClassPairTriangleJan02(anchor:Key)(σ:Signature)
       (actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalPair
       (actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z').physicalPair
       (actualExplicitMasterClassWickShapeJan02 anchor σ z').physicalPair:=
+  actualFinitePhysicalPairTriangleJan02 _ _ _
+    (fun _ _ _=>rfl) (fun _ _ _=>rfl) (fun _ _ _=>rfl)
+    (fun _ _ _=>rfl) (fun _ _ _=>rfl)
+    (fun _ _ _=>rfl) (fun _ _ _=>rfl)
+
+theorem actualExplicitMasterClassFullOpenTriangleJan02(anchor:Key)(σ:Signature)
+    (z:Aintact.used→ℝ):
+    ActualFiniteShapeTriangleJan02
+      (actualExplicitMasterClassWickShapeJan02 anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z)).physicalOpen
+      (actualExplicitMasterFullClassWickReadJan02 anchor σ z).physicalOpen
+      (actualExplicitMasterFullPhysicalWickShapeJan02 z).physicalOpen:=
+  actualFinitePhysicalOpenTriangleJan02 _ _ _
+    (fun _ _ _=>rfl) (fun _ _ _=>rfl) (fun _ _ _=>rfl)
+    (fun _ _ _=>rfl) (fun _ _ _=>rfl)
+    (fun _ _ _=>rfl) (fun _ _ _=>rfl)
+theorem actualExplicitMasterClassFullPairTriangleJan02(anchor:Key)(σ:Signature)
+    (z:Aintact.used→ℝ):
+    ActualFiniteShapeTriangleJan02
+      (actualExplicitMasterClassWickShapeJan02 anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z)).physicalPair
+      (actualExplicitMasterFullClassWickReadJan02 anchor σ z).physicalPair
+      (actualExplicitMasterFullPhysicalWickShapeJan02 z).physicalPair:=
   actualFinitePhysicalPairTriangleJan02 _ _ _
     (fun _ _ _=>rfl) (fun _ _ _=>rfl) (fun _ _ _=>rfl)
     (fun _ _ _=>rfl) (fun _ _ _=>rfl)
@@ -17831,6 +18003,119 @@ theorem actualExplicitMasterTraceAssignedPathVectorLocalJan02(anchor:Key)(σ:Sig
       (actualExplicitGlobalOwnerTraceJan02 p k).assignment:=by
       simpa [actualExplicitAbsoluteSlotLabelJan02,hd] using hv
     exact actualExplicitMasterTracePairPathLocalJan02 anchor σ ls z z' h k hk
+      (ky i) (ky j) q hNames hLabel
+
+/-- The actual full draw and its class restriction agree on
+every actual trace token, including the complete registered
+raw/repair/query closure, not just the path endpoints. -/
+theorem actualExplicitMasterTraceFullRoleAgreeJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)(k:Key)(hk:k∈σ.members)(t:Read)
+    (ht:t∈(GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).keyRead k):
+    agreeClassFull anchor σ z t:=by
+  intro e he
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  have h0:e∈actualExplicitMasterTraceRawJan02 anchor σ ls:=
+    actualExplicitMasterTraceTokenClosureJan02 anchor σ ls k hk t ht he
+  obtain ⟨j,hj,he⟩:=Finset.mem_biUnion.mp h0
+  exact actualExplicitFullIntactRawLocalJan02 anchor σ z e
+    (actualExplicitComponentRawIncludedJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder allGlobal GlobalTable anchor σ p j hp hj he)
+
+theorem actualExplicitMasterTraceOpenPathFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)
+    (k:Key)(hk:k∈σ.members)
+    (i j)(p:(actualOldResolvedOpen432 N M WMaster).bank.Path i j)
+    (hNames:Function.Injective regionNames)
+    (hLabel:(⟨i,.inl ⟨j,p⟩⟩:
+      ActualExplicitAbsoluteSlotLabelJan02 (actualOldResolvedOpen432 N M WMaster).bank
+        (actualOldResolvedPair432 N M WMaster).bank)∈
+      (actualExplicitGlobalOwnerTraceJan02 (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls) k).assignment):
+    (actualOldResolvedOpen432 N M (actualExplicitMasterClassWickJan02 anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z))).bank.coef i j
+      ((actualExplicitMasterClassWickShapeJan02 anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z)).physicalOpen.shape i j p)=
+    (actualOldResolvedOpen432 N M (actualExplicitMasterFullPhysicalWickJan02 z)).bank.coef i j
+      ((actualExplicitMasterFullPhysicalWickShapeJan02 z).physicalOpen.shape i j p):=by
+  let H:=(actualExplicitMasterFullClassWickReadJan02 anchor σ z).physicalOpen
+  rw [←actualExplicitMasterClassFullOpenTriangleJan02 anchor σ z i j p]
+  apply H.coeff
+  intro t ht
+  apply actualExplicitMasterTraceFullRoleAgreeJan02 anchor σ ls z k hk
+  apply actualExplicitMasterTraceSelectedOpenReadJan02 anchor σ ls k hk hNames i j p hLabel
+  rw [(actualExplicitMasterClassWickShapeJan02 anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z)).physicalOpen.reads i j p]
+  exact ht
+
+/-- Same true finite original Wick selected primitive on two physical
+fills. The actual between-read supplies coefficient equality, not
+the numerical master identity field. The structural dependent shape triangle is supplied by
+the actual finite original creation/removal grammar. -/
+theorem actualExplicitMasterTracePairPathFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)
+    (k:Key)(hk:k∈σ.members)
+    (i j)(p:(actualOldResolvedPair432 N M WMaster).bank.Path i j)
+    (hNames:Function.Injective regionNames)
+    (hLabel:(⟨i,.inr (.inl ⟨j,p⟩)⟩:
+      ActualExplicitAbsoluteSlotLabelJan02 (actualOldResolvedOpen432 N M WMaster).bank
+        (actualOldResolvedPair432 N M WMaster).bank)∈
+      (actualExplicitGlobalOwnerTraceJan02 (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls) k).assignment):
+    (actualOldResolvedPair432 N M (actualExplicitMasterClassWickJan02 anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z))).bank.coef i j
+      ((actualExplicitMasterClassWickShapeJan02 anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z)).physicalPair.shape i j p)=
+    (actualOldResolvedPair432 N M (actualExplicitMasterFullPhysicalWickJan02 z)).bank.coef i j
+      ((actualExplicitMasterFullPhysicalWickShapeJan02 z).physicalPair.shape i j p):=by
+  let H:=(actualExplicitMasterFullClassWickReadJan02 anchor σ z).physicalPair
+  rw [←actualExplicitMasterClassFullPairTriangleJan02 anchor σ z i j p]
+  apply H.coeff
+  intro t ht
+  apply actualExplicitMasterTraceFullRoleAgreeJan02 anchor σ ls z k hk
+  apply actualExplicitMasterTraceSelectedPairReadJan02 anchor σ ls k hk hNames i j p hLabel
+  rw [(actualExplicitMasterClassWickShapeJan02 anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z)).physicalPair.reads i j p]
+  exact ht
+
+theorem actualExplicitMasterTraceAssignedPathVectorFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)
+    (hNames:Function.Injective regionNames):
+    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+    let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+    let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp
+    let ky:=actualOldLaterInheritedThreeListKey432
+      (actualExplicitMasterLocalIncomingBasisJan02 anchor σ p)
+      (actualExplicitMasterLocalComparisonBasisJan02 anchor σ p)
+    actualPathAssignmentVector ky
+      (actualOldResolvedOpen432 N M (actualExplicitMasterClassWickJan02 anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z))).bank
+      (actualOldResolvedPair432 N M (actualExplicitMasterClassWickJan02 anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z))).bank 1
+      (actualPhysicalAssignmentTransport432 ky (actualExplicitMasterClassWickShapeJan02 anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z)).physicalOpen
+        (actualExplicitMasterClassWickShapeJan02 anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z)).physicalPair d)=
+    actualPathAssignmentVector ky
+      (actualOldResolvedOpen432 N M (actualExplicitMasterFullPhysicalWickJan02 z)).bank
+      (actualOldResolvedPair432 N M (actualExplicitMasterFullPhysicalWickJan02 z)).bank 1
+      (actualPhysicalAssignmentTransport432 ky (actualExplicitMasterFullPhysicalWickShapeJan02 z).physicalOpen
+        (actualExplicitMasterFullPhysicalWickShapeJan02 z).physicalPair d):=by
+  dsimp only
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp
+  let ky:=actualOldLaterInheritedThreeListKey432
+      (actualExplicitMasterLocalIncomingBasisJan02 anchor σ p)
+      (actualExplicitMasterLocalComparisonBasisJan02 anchor σ p)
+  apply actualSelectedTransportedPathVectorReplayJan02
+  · intro i q hd
+    obtain ⟨k,hk,hv⟩:=actualExplicitMasterTraceLocalAssignmentAbsJan02 anchor σ ls i
+    have hLabel:(⟨ky i,.inl ⟨q.1,q.2⟩⟩:ActualExplicitAbsoluteSlotLabelJan02
+      (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank)∈
+      (actualExplicitGlobalOwnerTraceJan02 p k).assignment:=by
+      simpa [actualExplicitAbsoluteSlotLabelJan02,hd] using hv
+    exact actualExplicitMasterTraceOpenPathFullJan02 anchor σ ls z k hk
+      (ky i) q.1 q.2 hNames hLabel
+  · intro i j q hd
+    obtain ⟨k,hk,hv⟩:=actualExplicitMasterTraceLocalAssignmentAbsJan02 anchor σ ls i
+    have hLabel:(⟨ky i,.inr (.inl ⟨ky j,q⟩)⟩:ActualExplicitAbsoluteSlotLabelJan02
+      (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank)∈
+      (actualExplicitGlobalOwnerTraceJan02 p k).assignment:=by
+      simpa [actualExplicitAbsoluteSlotLabelJan02,hd] using hv
+    exact actualExplicitMasterTracePairPathFullJan02 anchor σ ls z k hk
       (ky i) (ky j) q hNames hLabel
 
 /-- Complete old retained q read at the actual selected
