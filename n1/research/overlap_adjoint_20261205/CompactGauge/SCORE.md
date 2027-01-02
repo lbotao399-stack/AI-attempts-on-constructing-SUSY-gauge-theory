@@ -1,6 +1,6 @@
 # Author score for compact gauge groups
 
-**82.6/100** · 84/103 obligations · 缺乏交叉检验
+**86.1/100** · 89/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. No independent credit is used. See [reopened claims](CHALLENGES.md).
 See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
@@ -14,7 +14,7 @@ See also the [separate SU(3) assessment](SU3.md).
 | C | 32 | 32 | 19/19 |
 | D | 14.8 | 16 | 19/20 |
 | E | 11.8 | 20 | 16/24 |
-| F | 0 | 8 | 0/10 |
+| F | 3.5 | 8 | 5/10 |
 
 | Gate | Weight | Self-assessment | Cross-check |
 |---|---:|---|---|
@@ -111,11 +111,11 @@ See also the [separate SU(3) assessment](SU3.md).
 | E15.2 | 0.8 | Open | 缺乏交叉检验 |
 | E16.1 | 0.2 | Accepted in [ordered.md](proofs/ordered.md) | 缺乏交叉检验 |
 | E16.2 | 0.8 | Open | 缺乏交叉检验 |
-| F01 | 0.5 | Open | 缺乏交叉检验 |
-| F02 | 1 | Open | 缺乏交叉检验 |
-| F03 | 0.5 | Open | 缺乏交叉检验 |
-| F04 | 0.5 | Open | 缺乏交叉检验 |
-| F05 | 1 | Open | 缺乏交叉检验 |
+| F01 | 0.5 | Accepted in [local_charges.md](proofs/local_charges.md), [time_test.md](proofs/time_test.md) | 缺乏交叉检验 |
+| F02 | 1 | Accepted in [time_test.md](proofs/time_test.md) | 缺乏交叉检验 |
+| F03 | 0.5 | Accepted in [local_charges.md](proofs/local_charges.md), [time_test.md](proofs/time_test.md) | 缺乏交叉检验 |
+| F04 | 0.5 | Accepted in [charge_graphs.md](proofs/charge_graphs.md), [local_charges.md](proofs/local_charges.md), [time_test.md](proofs/time_test.md) | 缺乏交叉检验 |
+| F05 | 1 | Accepted in [charge_graphs.md](proofs/charge_graphs.md) | 缺乏交叉检验 |
 | F06 | 0.5 | Open | 缺乏交叉检验 |
 | F07 | 0.5 | Open | 缺乏交叉检验 |
 | F08 | 1 | Open | 缺乏交叉检验 |

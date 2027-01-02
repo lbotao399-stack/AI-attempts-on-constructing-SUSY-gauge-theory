@@ -59,3 +59,15 @@ quantifier and one common set of full measure for all tests. In
 concentration follows from the reflected square by taking the scale
 limit before the large time limit. The Lean proof covers the
 countable extraction from that input.
+
+## Adjoint graphs
+
+[Adjoint](Adjoint.lean) proves `heat_adjoint`. For smoothing operators
+with range in the common domain, tending strongly to the identity,
+it uses symmetry of the smoothers, commutation with one row and
+the form pairing on the common domain. It proves equality of the
+closed partner graph with the adjoint relation and uniqueness of
+the output. [The charge proof](../proofs/charge_graphs.md) supplies
+these hypotheses analytically and tests also on $ix$ for the full
+complex pairing. The theorem needs no norm bound on the generator
+and no spectral gap.
