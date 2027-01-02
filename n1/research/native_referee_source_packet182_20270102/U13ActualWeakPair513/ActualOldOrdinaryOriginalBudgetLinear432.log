@@ -1,0 +1,38 @@
+ActualOldOrdinaryOriginalBudgetLinear432.lean:32:10: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:33:9: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:42:12: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:43:22: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:43:40: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:43:69: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:44:22: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:44:40: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:44:69: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:45:38: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:45:65: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:56:65: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:56:89: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:62:29: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:65:18: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:65:66: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:65:90: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:66:22: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:66:46: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:72:29: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:75:18: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:75:57: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBudgetLinear432.lean:75:81: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+'Step17Source.Occupied.Marked.ActualOldOrdinaryOriginalBudget432.Linear.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldOrdinaryOriginalBudget432.Linear.adj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldOrdinaryOriginalBudget432.Linear.AF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldOrdinaryOriginalBudget432.Linear.AG' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldOrdinaryOriginalBudget432.linearProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

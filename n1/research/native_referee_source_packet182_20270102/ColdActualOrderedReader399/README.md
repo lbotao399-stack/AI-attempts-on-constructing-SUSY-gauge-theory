@@ -1,0 +1,1 @@
+Exact literal same full arbitrary whole PRE mark linear contact to actual additive heat integral, with fixed auxiliary Berezin reference and copy swap determinant, same raw gauge and cutoff. Native strict standard3; no ratio positivity or fitted transfer.

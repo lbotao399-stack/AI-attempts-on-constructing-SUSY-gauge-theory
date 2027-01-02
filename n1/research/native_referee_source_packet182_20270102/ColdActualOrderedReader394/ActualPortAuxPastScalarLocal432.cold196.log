@@ -1,0 +1,2 @@
+'Paper.actualPortAuxPastFaceValueLocal432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxPastFaceFactorLocal432' depends on axioms: [propext, Classical.choice, Quot.sound]

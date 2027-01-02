@@ -1,0 +1,27 @@
+{
+  "module": "ActualOldCenteredPhysicalRetainedMassJet432",
+  "sourceSHA256": "02a5d8752fa4d94dc951457dbe0dcc4a74282d159e8328ed9c226971a800eea8",
+  "logSHA256": "971b4452e0a4983bb862f6ce0e0f30f4b317de6e186080590bc48b7de5791ee7",
+  "objectSHA256": "e6378a3841e1441a72199f25ca1d25ef4dd9566dc6adcc8b90af47ca944c495a",
+  "inputObjects": [
+    {
+      "name": "ActualOldPhysicalRetainedMassInsertion432.olean",
+      "sha256": "8a3385b8fa87bcb5dcbe613737c9944b5871c1b4ce03b174742f70720880caee"
+    },
+    {
+      "name": "ActualOldRetainedIndexFourOrigin432.olean",
+      "sha256": "9ea88672e9540cf6a3108317231f1e47fc71ae25fc4080fbef928c946eeca5a0"
+    },
+    {
+      "name": "ActualOldCenteredPhysicalRetainedMassJet432.lean",
+      "sha256": "02a5d8752fa4d94dc951457dbe0dcc4a74282d159e8328ed9c226971a800eea8"
+    }
+  ],
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Actual index-four and same chirality explicit, zero contact-subtracted coefficient, exact scaled pointwise derivative with numerical exponential. No uniform source bound."
+}

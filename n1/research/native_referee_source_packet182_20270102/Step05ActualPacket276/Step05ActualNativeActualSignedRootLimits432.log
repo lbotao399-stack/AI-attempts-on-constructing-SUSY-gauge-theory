@@ -1,0 +1,15 @@
+'Step17Source.Occupied.Marked.rawTopNativeActualSignedFineP3FixedRootCauchy432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeActualSignedFineP4FixedRootCauchy432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeActualSignedC3PriorLeadingFixedRootCauchy432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeActualSignedC4PriorLeadingFixedRootCauchy432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeActualSignedC3PriorQuarticFixedRootCauchy432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

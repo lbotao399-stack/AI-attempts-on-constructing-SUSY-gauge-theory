@@ -1,0 +1,1 @@
+Exact full canonical exterior contact and ordered scalar map preserve actual physical target past subalgebra. Explicit native ordered DecidableEq matches same scalar exterior map. No whole interacting law/fit.
