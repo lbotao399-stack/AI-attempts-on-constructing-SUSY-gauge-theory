@@ -25889,3 +25889,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [PlusQuartet](n1/research/overlap_adjoint_20261205/SelectedSector/PlusQuartet/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1ef01346fb38ed22324569839670e5f864face8c) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c989bb0854fa2650550de37f3de995a9485fb1f9). The positive chiral pair off the diagonal detects exactly the nullity-four, index-plus-four layer on positive gauge support. Its ordered sum is twice the restricted quadratic coefficient. Independent diagonal samples separated by twice a distance cost at most five times the ordered chiral weight beyond that distance. A lower bound inside fixed physical windows through both limits and the magnetic comparison remain open.
 
 Staged trust-zero replay covered 2,259 modules, 26,098 constants and 9,771 named roots, with 65 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · The centered plus field on the massless A regulator
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap D01.2 and U1.U13, U1.U17. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/ChiralSmear/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[ChiralSmear](n1/research/overlap_adjoint_20261205/SelectedSector/ChiralSmear/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/51ca705b90d8e7a432aab0b522d892d197baa7bb) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/02665de3ba7179422d2d7551591d0501a4294e5f). The massless A specialization of the centered plus field gives a nonnegative separated pair with the original vacuum denominator and the exact factor $(a Z)^2$. The equal-label term before division is minus the vacuum. The two statement blobs and specializations were checked with the source comparison script. The common calibration and the fixed-window uniform bound at physical cutoffs remain open.
+
+Staged trust-zero replay covered 2,263 modules, 26,337 constants and 9,832 named roots, with 65 skipped compiler-generated partial recursors. No U1 grade change.
