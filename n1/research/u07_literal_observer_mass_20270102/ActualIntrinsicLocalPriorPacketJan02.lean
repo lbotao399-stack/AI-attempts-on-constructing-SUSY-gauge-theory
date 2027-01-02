@@ -106,8 +106,8 @@ def actualIntrinsicLocalCompletePriorSupportJan02(k:Key):Finset (NativeSite M.va
     remoteRoster FullRaw OrbitRaw KRaw k
   let H:=actualIntrinsicPriorQuerySupportJan02 C.gaugeStep Xseed Q.1 Q.2
   match actualOldComponentInheritedRole432 D SLog mult Bset Kset O k with
-  | some (.inl e)=>H∪(baseRecipe.ESupport e).image
-    (nativeCenteredParent (m:=M.val) C.gaugeStep.L)
+  | some (.inl e)=>H∪explicitWholeSiteCompleteRemoteSupportJan02
+      (fun a:E=>mult (.inl a)) C.gaugeStep.L r Tree remoteRoster FullRaw e
   | some (.inr (.inr q))=>H∪(baseRecipe.KSupport q).image
     (nativeCenteredParent (m:=M.val) C.gaugeStep.L)
   | _=>H

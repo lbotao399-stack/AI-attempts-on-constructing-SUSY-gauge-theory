@@ -1,4 +1,6 @@
 import ActualIntrinsicCanonicalRegionScalarNativeJan02
+import ActualIntrinsicHeaderAssignedReplayJan02
+import ActualIntrinsicAbsoluteLabelTransportJan02
 import ActualExplicitMasterNumericReentryJan02
 import ActualExplicitMeasuredWickExternalJan02
 import ActualCorrectedUniformWickFiniteWitnessesJan02
@@ -183,5 +185,113 @@ def actualIntrinsicCanonicalCompleteScalarReadsJan02:
     (actualIntrinsicCanonicalScalarBaseMasterReadsJan02 S V v cut Qcopy bits b d0 χ
       prior priorScalar lo hi ω keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep)
 
+section ActualLocalHeader
+open ActualExplicitProvenanceChainFiberJan02
+variable {E K Ticket Mark:Type}[Fintype E][DecidableEq E][DecidableEq K][DecidableEq Ticket]
+  [Fintype Mark][LinearOrder Mark]
+variable [LinearOrder (SignedSlot FS)][LinearOrder NS][DecidableEq NS][LinearOrder (SignedSlot NS)]
+local notation "DG"=>actualIntrinsicCanonicalGraphMasterNativeJan02 S V v cut Qcopy bits
+  b d0 χ prior ω keepG
+local notation "SC"=>actualIntrinsicCanonicalCompleteScalarNativeJan02 S V v cut Qcopy bits
+  b priority d0 χ prior priorScalar lo hi ω keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep
+local notation "W0"=>actualIntrinsicCanonicalWickMasterNativeJan02 S V v cut Qcopy bits
+  b d0 χ prior ω commonKeep
+local notation "DP"=>DG.shape
+local notation "SP"=>SC.shape
+local notation "nat" F=>actualFinitePathReindex432 F
+  (actualOldNativeAuthorCoarseSlot432 M C.cutC) (actualOldNativeAuthorCoarseSlot432 M C.cutC)
+local notation "Rref"=>referenceParentShape Rin keepRi keepJi C.a C.gaugeHs priorScalar.σ
+  C.spinStep C.cutF C.cutC
+local notation "RP" j=>regionalParentDifference Rin keepRi keepJi C.a C.gaugeHs priorScalar.σ
+  C.spinStep C.cutF C.cutC Fm Vm regionOf j
+local notation "iso" j i k=>actualParentShapeIso Rin keepRi keepJi C.a C.gaugeHs priorScalar.σ
+  C.spinStep C.cutF C.cutC Fm Vm regionOf j
+  (actualOldNativeAuthorCoarseSlot432 M C.cutC i) (actualOldNativeAuthorCoarseSlot432 M C.cutC k)
+local notation "ownerCode"=>actualIntrinsicCanonicalRegionOwnerEmbeddingJan02 S V v cut Qcopy bits b priority
+local notation "SI"=>intrinsicScalarShape (Seed:=RawSeed) (nat Base) (nat Rref)
+local notation "ExpStatic"=>ActualStageExponentKey DP SI E
+local notation "ExpActual"=>ActualStageExponentKey DP SP E
+local notation "KS"=>Finset RawSeed⊕(K⊕(Option Ticket⊕(ExpStatic×ℕ)))
+local notation "KA"=>Finset RawSeed⊕(K⊕(Option Ticket⊕(ExpActual×ℕ)))
+local notation "Basis"=>Finset (SignedSlot FS)
+variable (stageCut:ExpStatic→ℕ)(Kall:Finset K)(Tall:Finset Ticket)
+variable (staticRows:List (KS×List (Option (KS×Basis×Finset Mark))))
+local notation "ActualRows"=>List (KA×List (Option (KA×Basis×Finset Mark)))
+
+/-- Exact local original stage rank decode of the immutable
+static first/key records onto THIS actual physical W/D/SL
+source. Actual base and regional scalar shape inverse,
+original pre-fit fixed physical key order, every first
+record (including genuinely zero legs) preserved. -/
+def actualIntrinsicCanonicalFirstRowsNativeDecodeJan02:Option ActualRows:=
+  actualIntrinsicStaticFirstRowsFixedRankDecodeJan02 DP (nat Base) (nat Rref) SP
+    (fun j=>nat (RP j)) ownerCode (fun j i k=>iso j i k)
+    (fun _ _=>Equiv.refl _) stageCut Kall Tall staticRows
+
+local notation "actualOwners"=>Finset.univ.image (originalFullSeedOwner851 sites (b:ℝ))
+local notation "rawOwn"=>actualIntrinsicCanonicalOwnerRawJan02 S V v cut Qcopy bits (b:ℝ)
+local notation "Header" rows=>ActualIntrinsicStaticLocalHeaderJan02 DG SC rows actualOwners rawOwn
+local notation "DecodedRows"=>actualIntrinsicCanonicalFirstRowsNativeDecodeJan02 S V v cut Qcopy bits
+  b priority d0 χ prior priorScalar lo hi ω keepG keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep
+  stageCut Kall Tall staticRows
+
+/-- Actual native finite local header constructed without a
+global coefficient branch or an outside witness. Complete
+actual mandatory owner image is computed physically; only
+requested raw owner keys, local K/O and true original
+numbered exponent copies enter the selected gas bank. -/
+def actualIntrinsicCanonicalHeaderFromStaticRowsJan02:
+    Option (Σ rows:ActualRows,Header rows):=do
+  let rows←DecodedRows
+  let H←actualIntrinsicStaticLocalHeaderBuildJan02 DG SC rows actualOwners rawOwn
+  pure ⟨rows,H⟩
+
+variable (labels:List (ActualExplicitAbsoluteSlotLabelJan02
+  (actualOldResolvedOpen432 N M W0).bank (actualOldResolvedPair432 N M W0).bank))
+local notation "Assigned" rows H=>ActualIntrinsicHeaderAssignedDataJan02
+  DG SC rows actualOwners rawOwn H W0 labels
+
+/-- Same actual canonical W native assignment source on the
+first decoded header. Exact local raw/send/input/matching
+gates from the original three-list source. All roles remain
+ordered physical original labels, not reconstructed from
+a global p:GB. -/
+def actualIntrinsicCanonicalHeaderAndAssignedJan02:
+    Option (Σ rows:ActualRows,Σ H:Header rows,Assigned rows H):=do
+  let rowsH←actualIntrinsicCanonicalHeaderFromStaticRowsJan02 S V v cut Qcopy bits
+    b priority d0 χ prior priorScalar lo hi ω keepG keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep
+    stageCut Kall Tall staticRows
+  let A0←actualIntrinsicHeaderAssignedBuildJan02 DG SC rowsH.1 actualOwners rawOwn rowsH.2 W0 labels
+  pure ⟨rowsH.1,rowsH.2,A0⟩
+
+section ReferenceTransport
+variable (Wref:ActualOldResolvedWick432 N M Read)
+local notation "Oref"=>(actualOldResolvedOpen432 N M Wref).bank
+local notation "Cref"=>(actualOldResolvedPair432 N M Wref).bank
+local notation "Oactual"=>(actualOldResolvedOpen432 N M W0).bank
+local notation "Cactual"=>(actualOldResolvedPair432 N M W0).bank
+-- The genuine fixed original finite keep shape agreement
+-- supplies these dependent path equivalences, not equality
+-- of numeric W values. For the unchanged actual master
+-- finite syntax the original primitive shape maps are refl.
+variable (openIso:∀i o,Oref.Path i o≃Oactual.Path i o)
+variable (pairIso:∀i j,Cref.Path i j≃Cactual.Path i j)
+variable (fixedLabels:List (ActualExplicitAbsoluteSlotLabelJan02 Oref Cref))
+local notation "Lactual"=>fixedLabels.map
+  (actualIntrinsicAbsoluteLabelTransportJan02 Oref Oactual Cref Cactual openIso pairIso)
+
+/-- Direct entry point from the immutable static finite W
+atoms. The caller must use the genuine original common keep
+shape maps, never a permutation inferred from coefficient
+values. Fixed native endpoints and O/C signs remain literal. -/
+def actualIntrinsicCanonicalHeaderAndAssignedFromReferenceJan02:
+    Option (Σ rows:ActualRows,Σ H:Header rows,
+      ActualIntrinsicHeaderAssignedDataJan02 DG SC rows actualOwners rawOwn H W0 Lactual):=
+  actualIntrinsicCanonicalHeaderAndAssignedJan02 S V v cut Qcopy bits b priority d0 χ prior priorScalar
+    lo hi ω commonKeep keepG keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep stageCut Kall Tall
+    staticRows Lactual
+
+end ReferenceTransport
+end ActualLocalHeader
 end
 end Step17Source.Occupied.Marked
