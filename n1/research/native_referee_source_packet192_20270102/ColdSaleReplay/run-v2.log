@@ -1,0 +1,43 @@
+PASS 1 YM.CF.Operator.SignScalar reuse
+PASS 2 YM.CF.Operator.Basic reuse
+PASS 3 YM.CF.Operator.Blocks reuse
+PASS 4 YM.CF.Operator.Gap reuse
+PASS 5 YM.CF.Operator.Spectral reuse
+PASS 6 YM.CF.Operator.Series reuse
+PASS 7 YM.CF.Operator.Commute reuse
+PASS 8 YM.CF.Fock.Ket reuse
+PASS 9 YM.CF.Fock.Coord reuse
+PASS 10 YM.CF.Fock.CAR reuse
+PASS 11 YM.CF.Fock.Quant reuse
+PASS 12 YM.CF.Fock.Grade reuse
+PASS 13 YM.CF.Fock.Line reuse
+PASS 14 YM.CF.Fock.Rows reuse
+PASS 15 YM.CF.Fock.Pairs reuse
+PASS 16 YM.CF.Fock.InjectC reuse
+PASS 17 YM.CF.Fock.Compressed reuse
+PASS 18 YM.CF.Fock.Volume reuse
+PASS 19 YM.CF.Fock.Laplace reuse
+PASS 20 YM.CF.Fock.PfMinor reuse
+PASS 21 YM.CF.Fock.Switchboard reuse
+PASS 22 YM.CF.Lattice.Cliff reuse
+PASS 23 YM.CF.Fock.Snow reuse
+PASS 24 YM.CF.Fock.Ratio reuse
+PASS 25 YM.CF.Fock.Affine reuse
+PASS 26 YM.CF.Fock.Dyad reuse
+PASS 27 YM.CF.Fock.Glacier reuse
+PASS 28 YM.CF.Fock.Invoice reuse
+PASS 29 YM.CF.Fock.Track reuse
+PASS 30 YM.CF.Fock.Complement reuse
+PASS 31 YM.CF.Fock.Salary reuse
+PASS 32 YM.Space.Index 4.6s e6ae803d
+PASS 33 YM.Lattice.Site 4.0s f8acbba5
+PASS 34 YM.Lattice.Path 6.5s e97c4b8a
+PASS 35 YM.Lattice.Faces 4.4s 43b1dafd
+PASS 36 YM.Lattice.Box 5.9s 492dd0a4
+PASS 37 YM.CF.Lattice.Frame 13.8s 3010d03e
+PASS 38 YM.Lattice.Support 5.5s 57e9e2b9
+PASS 39 YM.CF.Lattice.Local 7.7s d5f69efa
+PASS 40 YM.CF.Support.Grove 4.9s 9a8ee4fd
+PASS 41 YM.CF.Support.Toll 6.7s 018aa778
+PASS 42 YM.CF.Support.Sale 7.3s 88cf97a5
+COMPLETE 42 FAILED 0 BLOCKED 0

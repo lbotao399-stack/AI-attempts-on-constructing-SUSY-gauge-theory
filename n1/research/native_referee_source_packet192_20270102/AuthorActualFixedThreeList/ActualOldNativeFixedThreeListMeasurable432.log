@@ -1,0 +1,31 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-wick-path/src/ActualOldNativeFixedThreeListMeasurable432.lean:81:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualGeneratedComponentIntegrated851.actualOldNativeFixedRemovalMeasurable432`:
+  [Fintype f]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype f] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-wick-path/src/ActualOldNativeFixedThreeListMeasurable432.lean:89:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualGeneratedComponentIntegrated851.actualOldNativeFixedOpenPathMeasurable432`:
+  [Fintype c]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype c] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualGeneratedComponentIntegrated851.ActualOldNativeHeldPathFamily432.product_meas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedComponentIntegrated851.actualOldNativeFixedOpenPathMeasurable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualGeneratedComponentIntegrated851.actualOldNativeFixedOrderedMeasurable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-wick-path/src/ActualOldNativeFixedThreeListMeasurable432.lean:128:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualGeneratedComponentIntegrated851.actualOldNativePathCoefCast432`:
+  [Fintype f]
+  [DecidableEq f]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype f] [DecidableEq f] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualGeneratedComponentIntegrated851.actualOldNativeFixedPairPathMeasurable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
