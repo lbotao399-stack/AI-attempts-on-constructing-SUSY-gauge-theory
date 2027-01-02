@@ -1,0 +1,51 @@
+native-recovery-w1/src/ActualOldNativeOriginalBoundaryRectBins432.lean:140:18: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+native-recovery-w1/src/ActualOldNativeOriginalBoundaryRectBins432.lean:120:71: warning: Variable name `hA` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+native-recovery-w1/src/ActualOldNativeOriginalBoundaryRectBins432.lean:161:10: warning: Variable name `hK` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'XuGap.ActualRepairRectCuts432.actualSameFaceRatioLipschitz432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualBoundaryRatioLipschitz432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+native-recovery-w1/src/ActualOldNativeOriginalBoundaryRectBins432.lean:259:27: warning: This simp argument is unused:
+  Nat.mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [dim, Nat.mul_comm,̵ ̵N̵a̵t̵.̵m̵u̵l̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+native-recovery-w1/src/ActualOldNativeOriginalBoundaryRectBins432.lean:289:59: warning: Variable name `hJ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+native-recovery-w1/src/ActualOldNativeOriginalBoundaryRectBins432.lean:471:29: warning: Variable name `hA` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+native-recovery-w1/src/ActualOldNativeOriginalBoundaryRectBins432.lean:471:38: warning: Variable name `hκ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+native-recovery-w1/src/ActualOldNativeOriginalBoundaryRectBins432.lean:482:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'XuGap.ActualRepairRectCuts432.actualBoundaryRectangleHole432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

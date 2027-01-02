@@ -1,0 +1,25 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/B7ActualOldPhysicalGaugeSpinCommute432.lean:23:4: warning: This simp argument is unused:
+  Matrix.kronecker
+
+Hint: Omit it from the simp argument list.
+  simp [groupMatrix_apply, ̲Matrix.reindex_apply, ̲Matrix.blockDiagonal_apply, ̲siteSlotReindex,
+      Matrix.kronecker,̵Mat̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵M̵a̵p, ̲Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/B7ActualOldPhysicalGaugeSpinCommute432.lean:23:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/B7ActualOldPhysicalGaugeSpinCommute432.lean:30:4: warning: This simp argument is unused:
+  Matrix.kronecker
+
+Hint: Omit it from the simp argument list.
+  simp [liftSpin, ̲Matrix.reindex_apply, ̲Matrix.blockDiagonal_apply, ̲siteSlotReindex,
+      Matrix.kronecker,̵Mat̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵M̵a̵p, ̲Matrix.one_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/B7ActualOldPhysicalGaugeSpinCommute432.lean:30:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'B7ActualOldPhysicalColorGauge.actual_groupMatrix_liftSpin_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

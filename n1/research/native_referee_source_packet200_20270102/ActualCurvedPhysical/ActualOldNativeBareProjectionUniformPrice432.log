@@ -1,0 +1,9 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/ActualOldNativeBareProjectionUniformPrice432.lean:72:10: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/ActualOldNativeBareProjectionUniformPrice432.lean:74:10: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/ActualOldNativeBareProjectionUniformPrice432.lean:75:71: warning: `mul_le_mul_right'` has been deprecated: Use `mul_le_mul_left` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/ActualOldNativeBareProjectionUniformPrice432.lean:80:10: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/ActualOldNativeBareProjectionUniformPrice432.lean:82:10: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/ActualOldNativeBareProjectionUniformPrice432.lean:83:70: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+'Step17Source.Occupied.Marked.actualOldNativeBareProjectionUniformPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

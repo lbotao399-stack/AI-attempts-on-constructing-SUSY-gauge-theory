@@ -1,0 +1,65 @@
+[
+  {
+    "module": "ActualOldNativeRootLogPathRead432",
+    "sourceSHA256": "df189a1939b3b323c75b0f6a9e5298f6615589228aff933695f682ceb32388c0",
+    "logSHA256": "c2a508db2573ed2a71b58762edeed7a31c21f57f031f502fa6f4b01fe5a34e74",
+    "objectSHA256": "f13955e96fa4063ee4cad71c5a0af0a11fefe3c471aca0f447d4d4aa01e8b33e",
+    "sourceOrigin": "native-recovery-w1/src/ActualOldNativeRootLogPathRead432.lean",
+    "logOrigin": "native-recovery-w1/logs/ActualOldNativeRootLogPathRead432.log",
+    "toolchain": "Lean 4.32.0 trust=0"
+  },
+  {
+    "module": "ActualOldNativeFirstPhysicalContourFiniteBank432",
+    "sourceSHA256": "12ff28dd03f7c22992ef9fa93ec98d72a31b07b71ba025b020cd1ad22f329729",
+    "logSHA256": "05a59a95d734ea235b980e4e96c271aed79bf1ee2acf4a1675f76aeeb28e9dfe",
+    "objectSHA256": "335650b590633c57082b6d9546367daab82433698422125d1703fb5790503569",
+    "sourceOrigin": "native-recovery-w1/src/ActualOldNativeFirstPhysicalContourFiniteBank432.lean",
+    "logOrigin": "native-recovery-w1/logs/ActualOldNativeFirstPhysicalContourFiniteBank432.log",
+    "toolchain": "Lean 4.32.0 trust=0"
+  },
+  {
+    "module": "ActualOldNativeRootLogContourBounds432",
+    "sourceSHA256": "f0f02eaa1bed45d884557471b5a0511ee6b5a4371f1612ee674e85f16cb79c92",
+    "logSHA256": "eaa4bc123e449bd3cdc633f13e91fad49073b01b2d2f3248868e8cc5e21fc3e8",
+    "objectSHA256": "7f499abb7c8aca027a8f2b015ed72350e7b6e0a3b2a0811b8c2c3073769ed082",
+    "sourceOrigin": "native-recovery-w1/src/ActualOldNativeRootLogContourBounds432.lean",
+    "logOrigin": "native-recovery-w1/logs/ActualOldNativeRootLogContourBounds432.log",
+    "toolchain": "Lean 4.32.0 trust=0"
+  },
+  {
+    "module": "ActualOldNativeRootLogFiniteGroupedPrice432",
+    "sourceSHA256": "797924895604064623302cac88c55a8a1d50b99cb403c6be4129b28fef70b261",
+    "logSHA256": "9d3573cc145e6deb8cf47fb9e0c0e378ad53a3ea1ea352fed1a7f2a6acd72b2a",
+    "objectSHA256": "3fafa1190e28a2c5502e1076f151b06c30bfc7d901bd4e425d868e254f77ea0e",
+    "sourceOrigin": "native-recovery-w1/src/ActualOldNativeRootLogFiniteGroupedPrice432.lean",
+    "logOrigin": "native-recovery-w1/logs/ActualOldNativeRootLogFiniteGroupedPrice432.log",
+    "toolchain": "Lean 4.32.0 trust=0"
+  },
+  {
+    "module": "ActualOldNativeRootLogTracePrice432",
+    "sourceSHA256": "59e8a95a23898cda8994a7b702731a694845b0672beadbdf83ec5aadfd2ba291",
+    "logSHA256": "11cf16f22f150f21004d7e782b70c54ab9e7ada6f228d93fa419952a0e8044fe",
+    "objectSHA256": "1d4fa5e414c65d4b7b768a1ac2fbbef02772fa7c5ef106cdfb2ee5a31faa569e",
+    "sourceOrigin": "native-recovery-w1/src/ActualOldNativeRootLogTracePrice432.lean",
+    "logOrigin": "native-recovery-w1/logs/ActualOldNativeRootLogTracePrice432.log",
+    "toolchain": "Lean 4.32.0 trust=0"
+  },
+  {
+    "module": "ActualOldNativeRootLogPhysicalFiberPrice432",
+    "sourceSHA256": "6c57f09bde28ab1ae14aa71ae8a5be17ae58d3096251db5455a9be7488fb313d",
+    "logSHA256": "a6ed88a9f19157e199442294d36a1bce512549aea0bfa28b5b74e726b19d81f2",
+    "objectSHA256": "94e398fe162ddf285b0e360a3e950728b6a31a33f6c78f80ef792661c63cad91",
+    "sourceOrigin": "native-recovery-w1/src/ActualOldNativeRootLogPhysicalFiberPrice432.lean",
+    "logOrigin": "native-recovery-w1/logs/ActualOldNativeRootLogPhysicalFiberPrice432.log",
+    "toolchain": "Lean 4.32.0 trust=0"
+  },
+  {
+    "module": "ActualOldNativeRootLogCompletePhysicalPrice432",
+    "sourceSHA256": "1d73dcf4ec0e1404d1c886e54907aa24f162ef1857d719996e732ca2423b22ef",
+    "logSHA256": "fdeb90ad9feb84777e5e67dd07e2dc6917a9c2da601ed34ffe4396c68cbb48f6",
+    "objectSHA256": "d4b293005e725e3d755dd4814c231db26074610e2e8bb48f7edf200d1b9301d5",
+    "sourceOrigin": "native-recovery-w1/src/ActualOldNativeRootLogCompletePhysicalPrice432.lean",
+    "logOrigin": "native-recovery-w1/logs/ActualOldNativeRootLogCompletePhysicalPrice432.log",
+    "toolchain": "Lean 4.32.0 trust=0"
+  }
+]

@@ -1,0 +1,10 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/ActualOldNativeMatchedDeltaProductPrice432.lean:105:69: warning: `mul_le_mul_right'` has been deprecated: Use `mul_le_mul_left` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/ActualOldNativeMatchedDeltaProductPrice432.lean:107:7: warning: `mul_le_mul_right'` has been deprecated: Use `mul_le_mul_left` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/ActualOldNativeMatchedDeltaProductPrice432.lean:127:71: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/ActualOldNativeMatchedDeltaProductPrice432.lean:129:7: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+'Step17Source.Occupied.Marked.actualOldNativeMatchedDeltaProductRows432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeMatchedDeltaProductCols432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
