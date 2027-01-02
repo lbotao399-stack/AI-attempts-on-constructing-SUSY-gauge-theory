@@ -13,6 +13,7 @@ PINS = {
 }
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 ROOTS = {
+    "Corner": ("walk_rotation", "open_end"),
     "Incidence": ("vacant_third", "incident_inverse", "mask_centering"),
     "Detection": ("reflected_coefficient", "incident_absorption", "trace_elimination", "split_detected"),
     "Averages": ("stress_sum",),

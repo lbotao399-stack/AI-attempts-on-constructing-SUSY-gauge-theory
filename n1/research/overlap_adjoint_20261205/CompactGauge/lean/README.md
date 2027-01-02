@@ -138,3 +138,24 @@ variation bound on the two images remain analytic inputs.
   the commutative algebra of labeled coefficients. The mask fixes
   the empty coefficient. The short-interval integral giving the
   numerical moment remains an analytic input.
+
+## Joint rotation at a corner
+
+[Corner](Corner.lean) gives two theorems for a graph with arbitrary
+vertex and edge types. Edges can repeat in either direction.
+The group product uses the last edge on the left.
+
+* `walk_rotation` proves cancellation of every intermediate vertex
+  action, by induction on the directed path including backward steps.
+* `open_end` proves zero average for one open path ending at the
+  chosen vertex. The spectator paths can share edges with it,
+  go through that vertex and be tested jointly by any function.
+  Their ends must be elsewhere. The inputs are invariance of the
+  average under that vertex rotation, compatibility with the group
+  action, and absence of fixed vectors except zero. In the
+  [terminal test](../proofs/junctions.md) these come from the
+  joint Haar comparison and simplicity. With the low links fixed
+  one can first take the remaining entries as the input vector,
+  then apply the fixed linear functionals. The theorem makes no
+  assumption of independence between path products and does not
+  check the analytic error of the Haar comparison.
