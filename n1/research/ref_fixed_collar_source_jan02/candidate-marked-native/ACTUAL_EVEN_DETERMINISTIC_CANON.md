@@ -59,3 +59,28 @@ canonical transition receiver, not a claim that all even states
 already satisfy the old charge-zero canonical tests.
 
 Source candidates only, no complete native build or score.
+
+## Native measured functional exact linearity and neutral exclusion
+
+ActualCanonicalMassLinear now states the exact actual samePair neutral
+exclusion: if slots coincide, original Prism.port_eq is zero; otherwise
+the two equal-tag letters have quarter phase (-i)^2 or i^2 = -1.
+An original neutral ribbon satisfies phasePlus(A)=A, hence its
+same-type portB coefficient is zero by the actual phasePlus_removed
+lemma. For the actual S0 of thorn_A, the original IncX weight carries
+PressB.numberV for every field point, so this is NOT an assumed
+symmetry of arbitrary real or complex canonical output. The original
+full neutral IncX supplier yields the exact zero sameStackC on the
+actual top treeTheta, then zero measured mass.
+
+The actual bank-to-symbol map is additive and real-linear because
+portB is linear in its second, variable field (the reference first
+ket is fixed), all owner sums and exact centered AP mode, wrap and
+multiplicity factors are fixed at the chosen j,M,q, and the trace
+against pairTemplate is a fixed linear functional followed by Re.
+Therefore the actual real canonicalMassRead is a real-linear map
+and the projected residual identity holds exactly with the genuine
+massBank template unit. Its real pair complexification, not a
+holomorphic Re taken on a single varying field, is used in the
+complex trial market. This closes the algebraic projection source
+without assuming the physical selected mass fit or rates.
