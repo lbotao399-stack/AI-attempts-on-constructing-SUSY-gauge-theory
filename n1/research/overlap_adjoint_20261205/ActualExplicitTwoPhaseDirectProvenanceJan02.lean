@@ -1,3 +1,5 @@
+import ActualCorrectedCompactPriceAgreeJan02
+import ActualExplicitMeasuredSymmetricWickThreeJan02
 import ActualExplicitAnalyticRawSixReplayJan02
 import ActualMandatoryOwnerReplayJan02
 import ActualMandatoryRawSixReplayJan02
@@ -5115,18 +5117,33 @@ def actualExplicitMasterClassWickShapeJan02(anchor:Key)(σ:Signature)
   actualOldResolveWickOnChartReadAgreement432 C.spinStep.L C.cutF C.cutC
     (actualExplicitMasterWickComposedReadJan02 (Mwickσ anchor σ) (Hwickσ anchor σ z)) keep
 
+/-- Exact three physical fields after the same actual corrected
+mask/repair source: base 0, fill z, fill z'. No independent
+master label triangles are assumed. -/
+theorem actualExplicitMasterClassWickTriangleJan02(anchor:Key)(σ:Signature)
+    (z z':(Aσ anchor σ).used→ℝ):
+    ActualExplicitMasterWickTriangleJan02 (Hwickσ anchor σ z)
+      (Hwickσ anchor σ z') (HwickBetweenσ anchor σ z z'):=
+  actualExplicitMeasuredSymmetricWickTriangleJan02 m prior
+    ((Aσ anchor σ).rawNative 0) ((Aσ anchor σ).rawNative z) ((Aσ anchor σ).rawNative z')
+    (Vsσ anchor σ 0) (Vsσ anchor σ z) (Vsσ anchor σ z') Us Us Us
+    assigned F0 d0 χ raw repaired assignment colRead incoming coarse
+    (fun e b hb=>List.mem_append_right _ hb)
+    (hRawσ anchor σ z) (hRepairσ anchor σ z) (hRepairσ anchor σ z) (fun _ _=>rfl)
+    (hRawBetweenσ anchor σ z z') (hRepairBetweenσ anchor σ z z') (hRepairBetweenσ anchor σ z z') (fun _ _=>rfl)
+    (hRawσ anchor σ z') (hRepairσ anchor σ z') (hRepairσ anchor σ z') (fun _ _=>rfl) ω
+
 /-- Exact original master-retained Wick paths on two actual
 fills. The sole remaining shape receipt is the purely structural
 nine-lift triangle, with fixed same-wave raw/flat comparisons. -/
 def actualExplicitMasterClassWickBetweenReadJan02(anchor:Key)(σ:Signature)
-    (z z':(Aσ anchor σ).used→ℝ)
-    (triangle:ActualExplicitMasterWickTriangleJan02 (Hwickσ anchor σ z)
-      (Hwickσ anchor σ z') (HwickBetweenσ anchor σ z z')):
+    (z z':(Aσ anchor σ).used→ℝ):
     ActualOldResolvedWickReadAgreement432
       (actualExplicitMasterClassWickJan02 anchor σ z)
       (actualExplicitMasterClassWickJan02 anchor σ z') (agreeBetweenσ anchor σ z z'):=
   actualExplicitMasterBetweenResolvedWickJan02 (Mwickσ anchor σ) (Hwickσ anchor σ z)
-    C.spinStep.L C.cutF C.cutC keep (Hwickσ anchor σ z') (HwickBetweenσ anchor σ z z') triangle
+    C.spinStep.L C.cutF C.cutC keep (Hwickσ anchor σ z') (HwickBetweenσ anchor σ z z')
+    (actualExplicitMasterClassWickTriangleJan02 anchor σ z z')
 
 /-- Exact nine labelled physical primitive weighted prices
 from the original symmetric source. The price must be supplied
@@ -5247,10 +5264,17 @@ local notation "wHEnvelope"=>actualHistoryProjectionEntryEnvelopeJan02 (C.spinHs
 local notation "wGinEnvelope" anchor σ z=>explicitIncomingGraphEntryEnvelopeJan02 prior
   C.spinStep (wF anchor σ z) wCF wRF C.a
 
+local notation "wP0PriceIso" anchor σ z=>actualHistoryProjectionEnvelopeIsoJan02 C.spinHs
+  (wF anchor σ z) wCF C.η C.K wRF 1 C.a
+local notation "wP1PriceIso" anchor σ z=>actualHistoryProjectionEnvelopeIsoJan02 C.spinHs
+  (wV anchor σ z) wCF C.η C.K wRV 1 C.a
+local notation "wHPriceIso"=>actualHistoryProjectionEnvelopeIsoJan02 (C.spinHs++[C.spinStep])
+  wW wCC C.η C.K wRC C.spinStep.L C.a
+
 def actualExplicitMasterGinPriceShapeJan02(anchor:Key)(σ:Signature)
     (z:(Aσ anchor σ).used→ℝ)(i j:SpinSite N):
-    (wGin anchor σ z).Path i j≃(wGinEnvelope anchor σ z).Path i j:=by
-  cases prior <;> exact Equiv.refl _
+    (wGin anchor σ z).Path i j≃(wGinEnvelope anchor σ z).Path i j:=
+  (actualExplicitIncomingEnvelopeIsoJan02 prior C.spinStep (wF anchor σ z) wRF wCF C.a).shape i j
 
 local notation "wGE0" anchor σ z=>
   explicitIncomingLiftIso prior C.spinStep (wF anchor σ 0) (wF anchor σ z)
@@ -5281,10 +5305,10 @@ structure ActualExplicitMasterWickLeafPricesJan02(anchor:Key)(σ:Signature)
     (z:(Aσ anchor σ).used→ℝ) where
   S:ActualColorLabelMajorantJan02 (wS anchor σ z)
   p0:∀i j p c d,‖(wP0 anchor σ z).coeff i j p c d‖≤
-    ‖(wP0Envelope anchor σ z).coeff i j p c d‖
+    ‖(wP0Envelope anchor σ z).coeff i j ((wP0PriceIso anchor σ z).shape i j p) c d‖
   p1:∀i j p c d,‖(wP1 anchor σ z).coeff i j p c d‖≤
-    ‖(wP1Envelope anchor σ z).coeff i j p c d‖
-  h:∀i j p c d,‖wH.coeff i j p c d‖≤‖wHEnvelope.coeff i j p c d‖
+    ‖(wP1Envelope anchor σ z).coeff i j ((wP1PriceIso anchor σ z).shape i j p) c d‖
+  h:∀i j p c d,‖wH.coeff i j p c d‖≤‖wHEnvelope.coeff i j (wHPriceIso.shape i j p) c d‖
   gin:∀i j p c d,‖(wGin anchor σ z).coeff i j p c d‖≤
     ‖(wGinEnvelope anchor σ z).coeff i j (actualExplicitMasterGinPriceShapeJan02 anchor σ z i j p) c d‖
   A:ActualColorLabelMajorantJan02 (wA anchor σ z)
@@ -5300,6 +5324,27 @@ structure ActualExplicitMasterWickLeafPricesJan02(anchor:Key)(σ:Signature)
     (wFlat anchor σ z).Eh (wehIso anchor σ z).shape
     Prod.fst (wX anchor σ z) wRX C.a)
 
+
+/-- All compact actual coefficient upper prices on the literal
+same Aσ fill. Protected smallness, rooted summability and a
+uniform transported price are separate stronger receipts. -/
+def actualExplicitMasterCompactLeafPricesJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ)(hη:0<C.η)(hK:0<C.K):
+    ActualExplicitMasterWickLeafPricesJan02 anchor σ z:=by
+  let P:=actualCorrectedCompactLeavesJan02 C.spinHs C.spinStep
+    (wX anchor σ z) (wF anchor σ z) (wV anchor σ z) wW wCF wCC C.η C.K C.a
+    wRX wRF wRV wRC prior ω hη hK
+  exact {
+    S:=P.Sprice,A:=P.Aprice,E:=P.Eprice,
+    freeEp:=P.freeEp,freeEh:=P.freeEh,ep:=P.EpDiff,eh:=P.EhDiff,
+    p0:=actualHistoryProjectionEntryDomJan02 C.spinHs (wF anchor σ z)
+      wCF C.η C.K wRF 1 C.a hη hK,
+    p1:=actualHistoryProjectionEntryDomJan02 C.spinHs (wV anchor σ z)
+      wCF C.η C.K wRV 1 C.a hη hK,
+    h:=actualHistoryProjectionEntryDomJan02 (C.spinHs++[C.spinStep])
+      wW wCC C.η C.K wRC C.spinStep.L C.a hη hK,
+    gin:=actualExplicitIncomingEnvelopeDomJan02 prior C.spinStep
+      (wF anchor σ z) wRF wCF C.a }
 
 local notation "wFreeEp" anchor σ z=>actualOldHistoryFreeParticleEndBank432
     C.spinHs C.spinStep (wX anchor σ z) wCF wRX C.a
@@ -5324,10 +5369,10 @@ structure ActualExplicitMasterUniformWickBoundsJan02(anchor:Key)(σ:Signature) w
   ep:∀i j (p:(wEpDiff anchor σ 0).Path i j),∃b:ℝ,∀z,‖(wEpDiff anchor σ z).coeff i j ((wParticleChartIso anchor σ z).shape i j p)‖≤b
   eh:∀i j (p:(wEhDiff anchor σ 0).Path i j),∃b:ℝ,∀z,‖(wEhDiff anchor σ z).coeff i j ((wHoleChartIso anchor σ z).shape i j p)‖≤b
   p0:∀z:(Aσ anchor σ).used→ℝ,∀i j p c d,‖(wP0 anchor σ z).coeff i j p c d‖≤
-    ‖(wP0Envelope anchor σ z).coeff i j p c d‖
+    ‖(wP0Envelope anchor σ z).coeff i j ((wP0PriceIso anchor σ z).shape i j p) c d‖
   p1:∀z:(Aσ anchor σ).used→ℝ,∀i j p c d,‖(wP1 anchor σ z).coeff i j p c d‖≤
-    ‖(wP1Envelope anchor σ z).coeff i j p c d‖
-  h:∀z:(Aσ anchor σ).used→ℝ,∀i j p c d,‖wH.coeff i j p c d‖≤‖wHEnvelope.coeff i j p c d‖
+    ‖(wP1Envelope anchor σ z).coeff i j ((wP1PriceIso anchor σ z).shape i j p) c d‖
+  h:∀z:(Aσ anchor σ).used→ℝ,∀i j p c d,‖wH.coeff i j p c d‖≤‖wHEnvelope.coeff i j (wHPriceIso.shape i j p) c d‖
   gin:∀z:(Aσ anchor σ).used→ℝ,∀i j p c d,‖(wGin anchor σ z).coeff i j p c d‖≤
     ‖(wGinEnvelope anchor σ z).coeff i j (actualExplicitMasterGinPriceShapeJan02 anchor σ z i j p) c d‖
 
@@ -5360,10 +5405,10 @@ def actualExplicitMasterWickNineFromLeavesJan02(anchor:Key)(σ:Signature)
     (z:(Aσ anchor σ).used→ℝ)(P:ActualExplicitMasterWickLeafPricesJan02 anchor σ z):
     ActualExplicitMasterColorNineMajorantJan02 anchor σ z:=by
   let p0:=actualColorEnvelopeEntryMajorantJan02 (wP0 anchor σ z)
-    (wP0Envelope anchor σ z) (fun _ _=>Equiv.refl _) P.p0
+    (wP0Envelope anchor σ z) (wP0PriceIso anchor σ z).shape P.p0
   let p1:=actualColorEnvelopeEntryMajorantJan02 (wP1 anchor σ z)
-    (wP1Envelope anchor σ z) (fun _ _=>Equiv.refl _) P.p1
-  let h:=actualColorEnvelopeEntryMajorantJan02 wH wHEnvelope (fun _ _=>Equiv.refl _) P.h
+    (wP1Envelope anchor σ z) (wP1PriceIso anchor σ z).shape P.p1
+  let h:=actualColorEnvelopeEntryMajorantJan02 wH wHEnvelope wHPriceIso.shape P.h
   let gin:=actualColorEnvelopeEntryMajorantJan02 (wGin anchor σ z)
     (wGinEnvelope anchor σ z) (actualExplicitMasterGinPriceShapeJan02 anchor σ z) P.gin
   let b:=ActualColorLabelMajorantJan02.one.add
@@ -12120,8 +12165,6 @@ theorem actualExplicitMasterTraceOpenPathLocalJan02(anchor:Key)(σ:Signature)
     (z z':(Aσ anchor σ).used→ℝ)
     (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
     (k:Key)(hk:k∈σ.members)
-    (triangle:ActualExplicitMasterWickTriangleJan02 (Hwickσ anchor σ z)
-      (Hwickσ anchor σ z') (HwickBetweenσ anchor σ z z'))
     (i j)(p:(actualOldResolvedOpen432 N M WMaster).bank.Path i j)
     (hNames:Function.Injective regionNames)
     (hLabel:(⟨i,.inl ⟨j,p⟩⟩:
@@ -12129,14 +12172,14 @@ theorem actualExplicitMasterTraceOpenPathLocalJan02(anchor:Key)(σ:Signature)
         (actualOldResolvedPair432 N M WMaster).bank)∈
       (actualExplicitGlobalOwnerTraceJan02 (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls) k).assignment)
     (hShape:
-      (actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z' triangle).physicalOpen.shape i j
+      (actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z').physicalOpen.shape i j
         ((actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalOpen.shape i j p)=
         (actualExplicitMasterClassWickShapeJan02 anchor σ z').physicalOpen.shape i j p):
     (actualOldResolvedOpen432 N M (actualExplicitMasterClassWickJan02 anchor σ z)).bank.coef i j
       ((actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalOpen.shape i j p)=
     (actualOldResolvedOpen432 N M (actualExplicitMasterClassWickJan02 anchor σ z')).bank.coef i j
       ((actualExplicitMasterClassWickShapeJan02 anchor σ z').physicalOpen.shape i j p):=by
-  let H:=(actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z' triangle).physicalOpen
+  let H:=(actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z').physicalOpen
   rw [←hShape]
   apply H.coeff
   intro t ht
@@ -12154,8 +12197,6 @@ theorem actualExplicitMasterTracePairPathLocalJan02(anchor:Key)(σ:Signature)
     (z z':(Aσ anchor σ).used→ℝ)
     (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
     (k:Key)(hk:k∈σ.members)
-    (triangle:ActualExplicitMasterWickTriangleJan02 (Hwickσ anchor σ z)
-      (Hwickσ anchor σ z') (HwickBetweenσ anchor σ z z'))
     (i j)(p:(actualOldResolvedPair432 N M WMaster).bank.Path i j)
     (hNames:Function.Injective regionNames)
     (hLabel:(⟨i,.inr (.inl ⟨j,p⟩)⟩:
@@ -12163,14 +12204,14 @@ theorem actualExplicitMasterTracePairPathLocalJan02(anchor:Key)(σ:Signature)
         (actualOldResolvedPair432 N M WMaster).bank)∈
       (actualExplicitGlobalOwnerTraceJan02 (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls) k).assignment)
     (hShape:
-      (actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z' triangle).physicalPair.shape i j
+      (actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z').physicalPair.shape i j
         ((actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalPair.shape i j p)=
         (actualExplicitMasterClassWickShapeJan02 anchor σ z').physicalPair.shape i j p):
     (actualOldResolvedPair432 N M (actualExplicitMasterClassWickJan02 anchor σ z)).bank.coef i j
       ((actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalPair.shape i j p)=
     (actualOldResolvedPair432 N M (actualExplicitMasterClassWickJan02 anchor σ z')).bank.coef i j
       ((actualExplicitMasterClassWickShapeJan02 anchor σ z').physicalPair.shape i j p):=by
-  let H:=(actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z' triangle).physicalPair
+  let H:=(actualExplicitMasterClassWickBetweenReadJan02 anchor σ z z').physicalPair
   rw [←hShape]
   apply H.coeff
   intro t ht

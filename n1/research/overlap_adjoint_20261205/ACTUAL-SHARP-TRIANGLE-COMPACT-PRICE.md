@@ -1,0 +1,28 @@
+# Actual sharp three-fill shape and compact source price (January 2)
+ 
+The actual corrected same-stage Wick bank is not a free path shape.
+The three-fill source now transports the actual projected incoming
+graph on the same chronological labels, the true S,P0,H,corrector,
+compressed residual and inverse, both KT blocks and both grouped raw
+and flat end banks. P and Pc use Vstar, not P0. The two free end
+families are literal identities on their labels. Each triangle is
+lifted through the original dependent numbered sum/product/power
+positions. The new master derives its nine-shape triangle at
+(0,z,z') from the same actual A_sigma raw field and corrected repair.
+The final two finite O/C composition triangles remain explicit.
+ 
+For compact (not smallness) numerical bounds, replace the old
+reflexivity assertion between distinct variable-power path types by
+the recursive original signed history projection envelope lift iso.
+The projected incoming graph has its own exact typed recursive iso.
+The original positive entry statements are applied after these
+maps, including each signed spin/Hermitian/reality channel. A direct
+compact leaf factory now instantiates the true fields X,F_sigma,
+Vstar,W, the same previous projected prior, fixed wave, and actual
+read callbacks. It uses the supplied positive scalar transport and
+grouped raw-versus-flat residual/end source, with eta,K positive.
+This does not establish a uniform transported compact price, the
+protected graded/small row norm, the all-depth fixed source fit, or
+the rooted positive integrated population bound. Native coimport of
+these candidates has not been replayed. The original strict finite
+Wick modules are audited separately.
