@@ -164,12 +164,43 @@ by $W_0(G)\ge 0$ and integrate over the shared links. Compactness
 of the regular set gives integrability also for the diagonal sample.
 No condition on the values at excluded links is required.
 
+## Time reflection on the physical Fock space
+
+[TimeFrame](TimeFrame.lean) combines $\gamma_3\gamma_5$ with the
+site reflection and the sign moving the reflected antiperiodic seam
+back to the original cut. The resulting real unitary $U$ satisfies
+$U H(RX)U^*=-H(X)$ and $UJU^T=J$. It swaps the two chiral reference
+spaces and the two time halves. Its overall sign drops out of all
+four identities. We use an additional minus sign for a cut in the
+second half to orient the odd channels.
+
+Let $P$ project onto coarse times $0\le t<N/2$, $Q=1-P$, and
+$H$ be the Wilson operator of the spliced field of the preceding section.
+[PlaneSpin](PlaneSpin.lean) proves that the trace of $PHP$ vanishes
+for every gauge field. This removes the scalar in the particle-hole
+transformation. [PlaneTransfer](PlaneTransfer.lean) proves
+
+$$
+d\Gamma(H)=
+\theta_U\big(d\Gamma(PH(Y)P)\big)+d\Gamma(PH(X)P)
++d\Gamma(QHP)+d\Gamma((QHP)^*).
+$$
+
+Both fine links of every retained forward hop lie in the same
+open half. The proof includes the reverse hops and uses no regularity
+restriction. [SeedSplit](SeedSplit.lean) gives the corresponding
+exact sum $\theta_U(R)+R$ for the pair seed, where $R$ uses $PJP$ and
+the original filled reference. [CloudTransfer](CloudTransfer.lean)
+proves nonnegativity of the integrated reference matrix element
+when the crossing terms are a sum of matched odd pairs and the
+insertion is a reflected pair of fixed parity. It keeps the complex
+phase of each pair and the order of the two exponentials.
+
 ## Physical identifications still needed
 
 [The single Fock matrix element](Thermal.md) and its physical vacuum
-are fixed. Derive the mixed channels and the two half-space operators of
-this same element with the physical spin frame, seam and ordered gluino
-insertions. The [vacuum estimate](MassBounds.md) must hold for the
+are fixed. Factor the remaining crossing block and identify the ordered
+gluino insertions with reflected pairs for the same seam and spin frame. The [vacuum estimate](MassBounds.md) must hold for the
 specific common law $e^S W_\beta dU$. The physical law uses
 $W_\beta dU$. A further estimate of the effect of the strip on
 normalized marked observables is essential. Its shrinking fraction

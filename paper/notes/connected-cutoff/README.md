@@ -63,6 +63,9 @@ pointwise scalar and plaquette retuning alone.
 with two exact exponential layers, a whole intervening insertion, and integration
 over half configurations. It also isolates the boundary strip in the local
 trace comparison and proves the exact Wilson disintegration on the doubled links.
+[PlaneTransfer.lean](PlaneTransfer.lean) splits the actual Wilson generator
+into the two reflected diagonal blocks and the two crossing terms. The
+pair seed splits exactly in this same time reflection frame.
 
 [Thermal.md](Thermal.md) identifies the complete finite-time transfer matrix
 element with the oriented heat Gaussian in Paper.Target, including the scalar

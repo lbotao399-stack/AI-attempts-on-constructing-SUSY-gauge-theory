@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -78,7 +78,7 @@ AUDIT = {
        massVacuum_disk_of_residual heat_limit_of_residual boundary_gaussian top_on_wave
        oriented_boundary erasers_pair thermal_boundary thermal_gaussian
        thermal_normalization thermal_scalar_square grow_cfc grow_thermal thermal_det
-       wilson_trace_zero
+       graded_trace_zero wilson_trace_zero
        thermal_intertwining thermal_fock_data thermal_amplitude thermal_kernel
        thermal_reading_eq thermal_plane_restrict thermal_plane_compression
        thermal_plane_line thermal_plane_supported thermal_plane_square thermal_plane_root
@@ -152,7 +152,15 @@ AUDIT = {
        planeWeight_nonneg sideWeight_nonneg planeWeight_splice sideWeight_splice
        wilsonWeight_splice halfWeight_splice reflectedWeight_splice
        reflectedWeight_continuous pairedReading_scale reflected_integrable
-       reflected_positive
+       reflected_positive reflectionSign_star reflectionSign_sq reflectionMatrix_star
+       reflectionMatrix_apply reflectionUnit_apply reflectionUnit_wilson
+       reflectionUnit_diagonal reflectionUnit_reference reflectionUnit_pair mem_timeSide
+       mem_timeSide_mirror timeSide_mirror_iff cutM_time_commute timeSide_commute
+       wilson_trace_spin_compression wilson_trace_time_cut wilson_trace_timeSide seed_sector
+       seed_split seed_cloud seed_pair_cloud cloud_transfer_apply cloud_transfer_nonneg
+       cloud_transfer_tiles_nonneg reflectionUnit_side physical_seed_split
+       physical_seed_cloud half_fermionLinks half_hopping half_wilson physical_wilson_self
+       physical_generator
        weightLaw_regular weightLaw_integral weightLaw_vacuum strip_weightLaw_vacuum
        weightLaw_lattice weightLaw_expectation thermal_integral transferMoment_vacuum
        transferMoment_quotient""",

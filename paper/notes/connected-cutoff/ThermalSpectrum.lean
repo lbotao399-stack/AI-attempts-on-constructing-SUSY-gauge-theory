@@ -111,7 +111,7 @@ namespace Paper.Occupied
 open Matrix
 variable {N : ℕ+}
 
-private theorem graded_trace_zero (i : Fin 4) (W : FieldOp N)
+theorem graded_trace_zero (i : Fin 4) (W : FieldOp N)
     (h : Commute (onSpin (gamma i)) W) :
     trace (onSpin gammaFive * W) = 0 := by
   have hsq : onSpin (N:=N) (gamma i) * onSpin (gamma i) = 1 := by
