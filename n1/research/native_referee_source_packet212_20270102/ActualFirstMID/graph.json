@@ -1,0 +1,17 @@
+{
+  "ActualOldNativeFirstSignedRawMIDRead432": {
+    "sourceSHA256": "4a96401fdeae98398235f4bb3eb07dd3b46c447e1e1bba340929e7996eb35fb6",
+    "imports": [
+      "Paper.Step02",
+      "ActualOldNativeRawFullBondLikelihoodReadLocal432",
+      "ActualOldNativeSignedPhysicalFieldRead432"
+    ]
+  },
+  "ActualOldNativeFirstNativeRegisteredMStructural432": {
+    "sourceSHA256": "e97564d2e6a84ffd133fca6537f78eaf838c5fddd2cc8986a996f7c765753cb5",
+    "imports": [
+      "ActualOldNativeFirstSignedRawMIDRead432",
+      "ActualOldNativeRegisteredMStructuralCore432"
+    ]
+  }
+}

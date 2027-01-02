@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeCorrectorGaugeShape432",
+  "sourceSHA256": "0cad514bb1193d1c1961055ad917a61ca50870d111b3ceec0671ebedaad3ba1a",
+  "logSHA256": "0cbb80d0b8029e3905897c08f1c5afa9f76863e70a2195eea4055b9aa847a589",
+  "objectSHA256": "29deef508196a551c5600c99bf71c54e25fa5314dacfa5f0df047004cb763250",
+  "directImportObjects": {
+    "ActualOldNativeGaugeShape432": "c2861f92e8d27c7a708927576e17730791c3d698ec3748519ab76c8583f093db",
+    "ActualOldNativeGaugeBandCappedDifference432": "39f576c5fea25e0a5239235a69949ae94746d7b9f610a87257f5a55ccb3a5dd9",
+    "ActualOldNativeFirstPathShapes432": null
+  },
+  "exit": 0,
+  "wallSeconds": 7.67009749099816
+}

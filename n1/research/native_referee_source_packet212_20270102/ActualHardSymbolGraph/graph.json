@@ -1,0 +1,28 @@
+{
+  "ActualHardTwoPositiveRowsSymbol432": {
+    "sourceSHA256": "464e151a4ffda299226dc12060557673815874609a7c5fffdf29ea7da5f18382",
+    "imports": [
+      "ActualHardTwoParityCellSymbol432",
+      "ActualOrdinaryPositiveRowsSymbol432"
+    ]
+  },
+  "ActualHardTwoParityCellSymbol432": {
+    "sourceSHA256": "c69d54d6b86060bc6e7d6a7660258a8b8fd2733f3c5e7c2c93701458bdd019ff",
+    "imports": [
+      "ActualOrdinaryRegularDualColumnSymbol432",
+      "Mathlib.Tactic"
+    ]
+  },
+  "ActualFirstCompoundPositiveRowsSymbol432": {
+    "sourceSHA256": "a38bfd986f77347073e9ae80b3c3ea682ae8d674fe66de3a06a99cf29055f5bc",
+    "imports": [
+      "ActualHardTwoPositiveRowsSymbol432"
+    ]
+  },
+  "ActualFirstCompoundOriginalSymbolsAudit432": {
+    "sourceSHA256": "95973e9fdad5348101e0f237c55527384a21852e4ed54d2d99dee2c41b143fb7",
+    "imports": [
+      "ActualFirstCompoundPositiveRowsSymbol432"
+    ]
+  }
+}

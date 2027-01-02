@@ -1,0 +1,69 @@
+TargetBareCloverLowPairStrengthFunctionalThin432.lean:85:15: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵m̵a̵p̵_̵s̵m̵u̵l̵,̵u̵n̵i̵t̵,̵r̵e̵f̵e̵r̵e̵n̵c̵e̵_̵s̵i̵n̵g̵l̵e̵,̵c̵e̵n̵t̵e̵r̵e̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵P̵a̵i̵r̵R̵e̵a̵d̵e̵r̵B̵i̵l̵i̵n̵e̵a̵r̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵[̲m̲a̲p̲_̲s̲m̲u̲l̲,̲ ̲u̲n̲i̲t̲,̲ ̲r̲e̲f̲e̲r̲e̲n̲c̲e̲_̲s̲i̲n̲g̲l̲e̲,̲ ̲c̲e̲n̲t̲e̲r̲e̲d̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲a̲i̲r̲R̲e̲a̲d̲e̲r̲B̲i̲l̲i̲n̲e̲a̲r̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverLowPairStrengthFunctionalThin432.lean:85:26: warning: This simp argument is unused:
+  map_smul
+
+Hint: Omit it from the simp argument list.
+  simp only [if_pos rfl,m̵a̵p̵_̵s̵m̵ ̲ul̵,̵u̵nit, ̲reference_single, ̲centered,
+  ̵  ̵ ̵ ̵ ̵ ̵actualPairReaderBilinear, ̲smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverLowPairStrengthFunctionalThin432.lean:86:6: warning: This simp argument is unused:
+  actualPairReaderBilinear
+
+Hint: Omit it from the simp argument list.
+  simp only [if_pos r̵f̵l̵,̵m̵a̵p̵_̵s̵m̵u̵l̵,̵u̵n̵i̵t̵,̵r̵e̵f̵e̵r̵e̵n̵c̵e̵_̵s̵i̵n̵g̵l̵e̵,̵c̵e̵n̵t̵e̵r̵e̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵P̵a̵i̵r̵R̵e̵a̵d̵e̵r̵B̵i̵l̵i̵n̵e̵a̵r̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵r̲f̲l̲,̲ ̲m̲a̲p̲_̲s̲m̲u̲l̲,̲ ̲u̲n̲i̲t̲,̲ ̲r̲e̲f̲e̲r̲e̲n̲c̲e̲_̲s̲i̲n̲g̲l̲e̲,̲ ̲c̲e̲n̲t̲e̲r̲e̲d̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverLowPairStrengthFunctionalThin432.lean:86:31: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [if_pos r̵f̵l̵,̵m̵a̵p̵_̵s̵m̵u̵l̵,̵u̵n̵i̵t̵,̵r̵e̵f̵e̵r̵e̵n̵c̵e̵_̵s̵i̵n̵g̵l̵e̵,̵c̵e̵n̵t̵e̵r̵e̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵P̵a̵i̵r̵R̵e̵a̵d̵e̵r̵B̵i̵l̵i̵n̵e̵a̵r̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵r̲f̲l̲,̲ ̲m̲a̲p̲_̲s̲m̲u̲l̲,̲ ̲u̲n̲i̲t̲,̲ ̲r̲e̲f̲e̲r̲e̲n̲c̲e̲_̲s̲i̲n̲g̲l̲e̲,̲ ̲c̲e̲n̲t̲e̲r̲e̲d̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲a̲i̲r̲R̲e̲a̲d̲e̲r̲B̲i̲l̲i̲n̲e̲a̲r̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverLowPairStrengthFunctionalThin432.lean:90:26: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [if_neg h̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵m̵a̵p̵_̵s̵m̵u̵l̵,̵u̵n̵i̵t̵,̵r̵e̵f̵e̵r̵e̵n̵c̵e̵_̵s̵i̵n̵g̵l̵e̵,̵c̵e̵n̵t̵e̵r̵e̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵P̵a̵i̵r̵R̵e̵a̵d̵e̵r̵B̵i̵l̵i̵n̵e̵a̵r̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵h̲,̲ ̲m̲a̲p̲_̲s̲m̲u̲l̲,̲ ̲u̲n̲i̲t̲,̲ ̲r̲e̲f̲e̲r̲e̲n̲c̲e̲_̲s̲i̲n̲g̲l̲e̲,̲ ̲c̲e̲n̲t̲e̲r̲e̲d̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲a̲i̲r̲R̲e̲a̲d̲e̲r̲B̲i̲l̲i̲n̲e̲a̲r̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverLowPairStrengthFunctionalThin432.lean:90:37: warning: This simp argument is unused:
+  map_smul
+
+Hint: Omit it from the simp argument list.
+  simp only [if_neg h̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵m̵a̵p̵_̵s̵m̵u̵l̵,̵u̵n̵i̵t̵,̵r̵e̵f̵e̵r̵e̵n̵c̵e̵_̵s̵i̵n̵g̵l̵e̵,̵c̵e̵n̵t̵e̵r̵e̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵P̵a̵i̵r̵R̵e̵a̵d̵e̵r̵B̵i̵l̵i̵n̵e̵a̵r̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵h̲,̲ ̲i̲f̲_̲p̲o̲s̲ ̲r̲f̲l̲,̲ ̲u̲n̲i̲t̲,̲ ̲r̲e̲f̲e̲r̲e̲n̲c̲e̲_̲s̲i̲n̲g̲l̲e̲,̲ ̲c̲e̲n̲t̲e̲r̲e̲d̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲a̲i̲r̲R̲e̲a̲d̲e̲r̲B̲i̲l̲i̲n̲e̲a̲r̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverLowPairStrengthFunctionalThin432.lean:91:8: warning: This simp argument is unused:
+  actualPairReaderBilinear
+
+Hint: Omit it from the simp argument list.
+  simp only [if_neg h̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵m̵a̵p̵_̵s̵m̵u̵l̵,̵u̵n̵i̵t̵,̵r̵e̵f̵e̵r̵e̵n̵c̵e̵_̵s̵i̵n̵g̵l̵e̵,̵c̵e̵n̵t̵e̵r̵e̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵P̵a̵i̵r̵R̵e̵a̵d̵e̵r̵B̵i̵l̵i̵n̵e̵a̵r̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵h̲,̲ ̲i̲f̲_̲p̲o̲s̲ ̲r̲f̲l̲,̲ ̲m̲a̲p̲_̲s̲m̲u̲l̲,̲ ̲u̲n̲i̲t̲,̲ ̲r̲e̲f̲e̲r̲e̲n̲c̲e̲_̲s̲i̲n̲g̲l̲e̲,̲ ̲c̲e̲n̲t̲e̲r̲e̲d̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverLowPairStrengthFunctionalThin432.lean:91:33: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [if_neg h̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵m̵a̵p̵_̵s̵m̵u̵l̵,̵u̵n̵i̵t̵,̵r̵e̵f̵e̵r̵e̵n̵c̵e̵_̵s̵i̵n̵g̵l̵e̵,̵c̵e̵n̵t̵e̵r̵e̵d̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵P̵a̵i̵r̵R̵e̵a̵d̵e̵r̵B̵i̵l̵i̵n̵e̵a̵r̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵h̲,̲ ̲i̲f̲_̲p̲o̲s̲ ̲r̲f̲l̲,̲ ̲m̲a̲p̲_̲s̲m̲u̲l̲,̲ ̲u̲n̲i̲t̲,̲ ̲r̲e̲f̲e̲r̲e̲n̲c̲e̲_̲s̲i̲n̲g̲l̲e̲,̲ ̲c̲e̲n̲t̲e̲r̲e̲d̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲P̲a̲i̲r̲R̲e̲a̲d̲e̲r̲B̲i̲l̲i̲n̲e̲a̲r̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'TargetBareClover.actualPairReaderSpinPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBareClover.actualLowColumnRead' depends on axioms: [propext, Classical.choice, Quot.sound]

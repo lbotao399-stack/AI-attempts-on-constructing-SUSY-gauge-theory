@@ -1,0 +1,22 @@
+TargetBareCloverRadialGaugeWordThin432.lean:48:31: warning: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵a̵d̵i̵a̵l̵E̵n̵t̵r̵y̵P̵r̵i̵c̵e̵,̵c̵,̵n̵o̵r̵m̵_̵m̵u̵l̵]̵[̲r̲a̲d̲i̲a̲l̲E̲n̲t̲r̲y̲P̲r̲i̲c̲e̲,̲ ̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverRadialGaugeWordThin432.lean:61:31: warning: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵a̵d̵i̵a̵l̵E̵n̵t̵r̵y̵P̵r̵i̵c̵e̵,̵c̵,̵n̵o̵r̵m̵_̵m̵u̵l̵]̵[̲r̲a̲d̲i̲a̲l̲E̲n̲t̲r̲y̲P̲r̲i̲c̲e̲,̲ ̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverRadialGaugeWordThin432.lean:90:6: warning: 'change ‖d * radialGaugeWord i j w 0 + radialEntry i j e 0 * d'‖ ≤ _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TargetBareCloverRadialGaugeWordThin432.lean:121:55: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TargetBareClover.radialGaugeWordDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBareClover.radialGaugeWordFirstExteriorDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]

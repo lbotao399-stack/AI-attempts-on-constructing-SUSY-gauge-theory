@@ -1,0 +1,9 @@
+{
+  "module": "ActualOldNativeFirstSignedRawMIDRead432",
+  "sourceSHA256": "4a96401fdeae98398235f4bb3eb07dd3b46c447e1e1bba340929e7996eb35fb6",
+  "logSHA256": "e02ca8317d63e66552ecd3d9ec2d5c7b9a6af3d8aee71103e951137fa55314aa",
+  "objectSHA256": "152d6d7fac61ac548291b6da43e20a3e593411e462a345e235ecafd7433314a2",
+  "exit": 0,
+  "wallSeconds": 228.00675856599992,
+  "directImports": {}
+}

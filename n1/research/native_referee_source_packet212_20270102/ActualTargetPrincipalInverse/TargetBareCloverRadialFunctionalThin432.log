@@ -1,0 +1,6 @@
+TargetBareCloverRadialFunctionalThin432.lean:50:52: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TargetBareClover.radialBareLinearDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBareClover.radialStrengthFunctional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBareClover.actualRadialFunctional_reference' depends on axioms: [propext, Classical.choice, Quot.sound]

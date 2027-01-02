@@ -1,0 +1,20 @@
+[
+  {
+    "source": "restore-native/index-view/n1/research/target_label_free_20270101/TargetFree/Planes.lean",
+    "source_sha256": "32eb3c53de43f93ff2241306d3a9d17176929a4f325bcb1d9714b46aecf24693",
+    "name": "Odd",
+    "decl_sha256": "7bf37ae53ed028ef56b6b63eb04f8d991082870246ecb4c8a027480f1f037295"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_label_free_20270101/TargetFree/Planes.lean",
+    "source_sha256": "32eb3c53de43f93ff2241306d3a9d17176929a4f325bcb1d9714b46aecf24693",
+    "name": "Labels",
+    "decl_sha256": "28248088990e51c025ef6f5a62eb58716b02e6e664201488d67a16bffa96dbfd"
+  },
+  {
+    "source": "restore-native/index-view/n1/research/target_label_free_20270101/TargetFree/Embedding.lean",
+    "source_sha256": "0b2a78ccbdbf68e2e528ef21bc2f79d818e6e982991c4970a64d50d12504ca74",
+    "name": "columns",
+    "decl_sha256": "b3a57bdf7f699ae013735b779b9600dd6a78954fb71f0eb968594a31c5f88d6a"
+  }
+]
