@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "ActualOldOrdinaryNonprincipalTailGraphAnalytic432": "1bc7d0fb9b676c1fa3cd92a945973f136266aa33988e843c212a5e5ab55a1a81",
+    "ActualOldOrdinaryProjectionAnalyticFromCone432": "d58580084cd8bab256bc2930f5479635a70dfb180351d1aedfd71b2ecda06380",
+    "ActualOldOrdinaryVariableAliasTransferBounds432": "57ebe3df01f1617ca530076005b91f71130af0ac7ac6142fc45bb3474754c904",
+    "ActualOldOrdinaryVariableProjectedEndPrincipal432": "caf87e75518f3b87ecb2ff40f9fe684dbc29f1d2c29829d8b87a547a75efccd2"
+  },
+  "exit": 0,
+  "logSHA256": "803acd857e24778195cd189888b2df0b3ac00a8d45e7523c8c325e0ddc484e16",
+  "module": "ActualOldOrdinaryRegularPrincipalProjectedX432",
+  "objectSHA256": "36254fc34d06cf5bb88820d7dc85138f902bb0fc454a733cf1c8885d3949acba",
+  "planSHA256": "898c528d49c609779c9dc59a8db1bca2e52a9bf4284a709fce62907c6d0e2614",
+  "sourceSHA256": "5284b9b6d6caaea65f666dc1805c59d6686339c4472faba71e665fc58fc3bd4f",
+  "wallSeconds": 224.30647920499905
+}
