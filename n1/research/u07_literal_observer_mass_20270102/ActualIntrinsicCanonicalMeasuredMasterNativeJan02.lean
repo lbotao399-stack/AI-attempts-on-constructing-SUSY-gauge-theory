@@ -1423,6 +1423,18 @@ local notation "optionalQuery" k=>match k.val with
         axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift (physical p) (current ⟨p,h⟩)
       else ∅
   | _=>∅
+local notation "optionalNear" k=>match k.val with
+  | .inr (.inr (.inl p))=>if h:p∈OO then
+      actualIntrinsicCurrentSelectedNearQueriesJan02 S V T0 v cut Qcopy bits (b:ℝ) KPacking KK
+        axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift (physical p) (current ⟨p,h⟩)
+      else ∅
+  | _=>∅
+local notation "optionalJoin" k=>match k.val with
+  | .inr (.inr (.inl p))=>if h:p∈OO then
+      actualIntrinsicCurrentSelectedCJoinQueriesJan02 S V T0 v cut Qcopy bits (b:ℝ) KPacking KK
+        axialDecode member decode δF δQ ratioKeep stages Cj hCStencil hCLift (physical p) (current ⟨p,h⟩)
+      else ∅
+  | _=>∅
 local notation "ownerQuery" k=>match k.val with
   | .inl o=>actualOwnerBoundaryQueryJan02
       (actualPotentialFullOwnerAdjJan02 (actualCorrectedPossibleSeedSitesJan02 X C.gaugeStep.L id) (b:ℝ))
@@ -1442,9 +1454,15 @@ roster. Include the exact per-seed mandatory identity
 footprint hit (not a larger geometric neighborhood)
 separately from original local numeric and mask queries.
 No fresh independent seed choice. -/
+def actualIntrinsicCanonicalLocalJoinSeedQueryRegistryJan02(S0:Record):Finset RawSeed:=
+  H.keys.toFinset.biUnion (fun k=>ownerQuery k∪optionalJoin k∪postQuery k∪priorQuery k∪ARquery k∪
+    actualEmittedWindowMaskSeedsJan02 T0 cut wMaster X (b:ℝ) (S0.keyRaw k) (S0.keyZ k))
+def actualIntrinsicCanonicalLocalNearSeedQueryRegistryJan02:Finset RawSeed:=
+  H.keys.toFinset.biUnion (fun k=>optionalNear k)
 def actualIntrinsicCanonicalLocalSeedQueryRegistryJan02(S0:Record):Finset RawSeed:=
-  H.keys.toFinset.biUnion (fun k=>ownerQuery k∪optionalQuery k∪postQuery k∪priorQuery k∪ARquery k∪
-    actualEmittedWindowMaskSeedsJan02 T0 cut wMaster X (b:ℝ) (S0.keyRaw k) (S0.keyZ k))∪hitQ
+  (H.keys.toFinset.biUnion (fun k=>ownerQuery k∪optionalJoin k∪postQuery k∪priorQuery k∪ARquery k∪
+    actualEmittedWindowMaskSeedsJan02 T0 cut wMaster X (b:ℝ) (S0.keyRaw k) (S0.keyZ k)))∪
+  (H.keys.toFinset.biUnion (fun k=>optionalNear k))∪hitQ
 
 /-- The exact physical local event once the actual original
 skeleton and FINAL locally recompiled table are given by
