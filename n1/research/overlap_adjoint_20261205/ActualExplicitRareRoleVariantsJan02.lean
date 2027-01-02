@@ -1,5 +1,5 @@
 import ActualExplicitOriginalPackingCompatibilityJan02
-import B7ActualOldRareSeparateProfileOriginalIdentity432
+import ActualOldOccupiedPhysicalGuardedPrior432
 
 /-! Original §11.1(5) finite dependent role variants. Exactly one
 representative of each vanishing factor is selected; repeated link
@@ -98,12 +98,20 @@ variable {N:ℕ+}{I RR:Type}[Fintype I][DecidableEq I][Fintype RR]
 local instance : NeZero N.val:=⟨N.ne_zero⟩
 variable (A:ActualOrdinaryHeldPhysicalCoordinates N I RR)
 variable (χrare:Link N.val→ℝ→ℝ)
+/-- The original small-noise profile is on the true standardized
+whole-color noise of the same Used field. Define the direct
+original §11.1(5) expression here rather than importing the
+missing historical alias. No equality to an unavailable alias
+is asserted. -/
+def actualExplicitPhysicalRareProfileJan02(z:A.used→ℝ)(e:Link N.val):ℝ:=
+  χrare e (actualOldOccupiedUsedNoiseRadius432 A z e)
+
 def actualExplicitRareValueJan02 (args:List (Link N.val))(i:Fin args.length)(z:A.used→ℝ):ℝ:=
-  (1-actualOldRareProfile432 A χrare z (args.get i))*
-    ((args.take i.val).map (actualOldRareProfile432 A χrare z)).prod
+  (1-actualExplicitPhysicalRareProfileJan02 A χrare z (args.get i))*
+    ((args.take i.val).map (actualExplicitPhysicalRareProfileJan02 A χrare z)).prod
 
 def actualExplicitRareJointJan02(args:List (Link N.val))(z:A.used→ℝ):ℝ:=
-  (args.map (actualOldRareProfile432 A χrare z)).prod
+  (args.map (actualExplicitPhysicalRareProfileJan02 A χrare z)).prod
 
 /-- Numerical receiver for the exact original ordered argument
 list and its stored ordinal. A genuine selected representative
@@ -140,14 +148,12 @@ variable (P:Config N.val→ActualOldEmittedPhysicalRoleSource432
   (N:=N)(Q:=Q)(E:=E)(K:=K)(Mark:=Mark)(Read:=PriorRead))
 
 /-- Exact original E companion zero on the strictly smaller
-rare-profile support. The rare decoder is the same physical
-noise radius (explicit receipt for the untracked alias), and
+rare-profile support. The direct rare decoder is the same physical
+noise radius by its literal definition, and
 the true complete Eint set determines the one ordered list.
 No positivity of E or of the complex Gaussian is required. -/
 theorem actualExplicitActualCompanionPlateauJan02(c:Copy)(J:Finset Mark)(z:A.used→ℝ)
     (hr:R.remote c=true)(hv:R.variant c=.companion)
-    (hSameRadius:∀e,actualOldRareProfile432 A χrare z e=
-      χrare e (actualOldOccupiedUsedNoiseRadius432 A z e))
     (hSmall:∀e a,χrare e a≠0→χint e a=1)
     (hJoint:actualExplicitRareJointJan02 A χrare (R.Eint c).toList z≠0):
     (actualOldOccupiedPhysicalGuardedPrior432 A mult R tIn χhard χint margin P z).oldE c J=0:=by
@@ -162,7 +168,7 @@ theorem actualExplicitActualCompanionPlateauJan02(c:Copy)(J:Finset Mark)(z:A.use
     unfold actualExplicitRareJointJan02
     rw [Finset.prod_map_toList]
     apply Finset.prod_eq_zero he
-    exact (hSameRadius e).trans hz
+    exact hz
   have hm:=margin c z hr (by rw [hi];exact one_ne_zero)
   simp only [actualOldOccupiedPhysicalGuardedPrior432,actualOldOccupiedGuardedPrior432,
     actualOldOccupiedPhysicalGuard432]

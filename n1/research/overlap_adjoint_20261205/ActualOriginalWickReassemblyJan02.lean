@@ -62,7 +62,9 @@ theorem actualWickRealizes (w : List S) (hw : w.Pairwise (· < ·))
       intro p hp he
       have hp' := hP.forward p hp
       rcases List.mem_cons.mp hp'.1 with hf|hf
-      · exact (lt_irrefl i) (hf ▸ he ▸ hp'.2.2)
+      · have hlt:=hp'.2.2
+        rw [hf,he] at hlt
+        exact (lt_irrefl i) hlt
       · exact (not_lt_of_ge (hhead p.1 hf).le) (he ▸ hp'.2.2)
     by_cases hs : ∃ j, (i,j) ∈ P
     · obtain ⟨j,hij⟩ := hs
@@ -91,8 +93,14 @@ theorem actualWickRealizes (w : List S) (hw : w.Pairwise (· < ·))
       refine ⟨⟨q.opens,q.pairs++t.pairs,q.sign*t.sign⟩,?_,?_,hqo,?_⟩
       · apply List.mem_flatMap.mpr
         exact ⟨t,ht,List.mem_cons_of_mem _ (List.mem_map.mpr ⟨q,hq,rfl⟩)⟩
-      · rw [List.toFinset_append,hqp,htp]
-        simpa [Q,Finset.singleton_union] using Finset.insert_erase hij
+      · have hU:insert (i,j) Q=P:=Finset.insert_erase hij
+        rw [←hU]
+        ext p
+        simp only [List.mem_toFinset,List.mem_append,Finset.mem_insert,hqp,List.mem_singleton]
+        have hmem:p∈t.pairs↔p∈Q:=by
+          rw [←htp]
+          exact List.mem_toFinset.symm
+        rw [hmem]
       · intro k
         rw [hqm,hom]
         have he : P = insert (i,j) Q := (Finset.insert_erase hij).symm

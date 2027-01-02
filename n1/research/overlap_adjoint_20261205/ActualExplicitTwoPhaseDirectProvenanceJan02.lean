@@ -27,6 +27,8 @@ import ActualExplicitProjectedNumericLocalTermJan02
 import ActualExplicitCanonicalLocalFiberJan02
 import ActualExplicitAbsoluteAssignmentAssembleJan02
 import ActualExplicitMeasuredWickExternalJan02
+import ActualOldWickTwoListCommonPrice432
+import ActualOldSelectedGraphScalarBasisPrice432
 import ActualExplicitDecodedWholeSitePacketJan02
 import ActualExplicitAbsoluteSourceReadsJan02
 import ActualCorrectedRegionMandatoryOwnerJan02
@@ -40,6 +42,7 @@ import ActualExplicitGlobalMatchingFromFibersJan02
 import ActualExplicitProjectedFiberGraphJan02
 import ActualExplicitTraceOrbitReplayJan02
 import ActualExplicitBasisFamilyReplayJan02
+import ActualOccupiedIncomingRegularCopies432
 import ActualChronologicalConnectedFullBank432
 import ActualOldFinalOutputFlagPredicateRead432
 import ActualRatioPhysicalColorSaturationJan02
@@ -53,6 +56,8 @@ import ActualCorrectedCurrentProfileReadsJan02
 import ActualCorrectedShortAffineTouchingRowsJan02
 import ActualCorrectedCurrentDirectRowsJan02
 import ActualCorrectedCurrentNonratioJan02
+import ActualCorrectedFreshShortRadialEndpointJan02
+import ActualCorrectedFreshLoopRadialGradeJan02
 import ActualCorrectedDefaultRareArgsJan02
 import ActualCorrectedOriginalGaugeScheduleJan02
 import ActualCorrectedVariableGaugeScheduleJan02
@@ -81,7 +86,6 @@ import B7ActualOldChronologicalOneUsedSymGraphContourRead432
 import B7ActualOldSymScalarSelectedFixedLabelIdentity432
 import ActualOldLaterSelectedProvenanceDirectRead432
 import ActualOldLaterStructuralComponentMask432
-import B7ActualOldRareSeparateProfileOriginalIdentity432
 import B7ActualOldRHSXiPhysicalSample432
 import ActualOldRHSRepairReferenceBorel432
 import B7ActualOldRHSXiDecodedInstruction432
@@ -1269,14 +1273,24 @@ theorem actualExplicitMasterDeclaredRegionKeyOwnerJan02(r0:Region):
       (originalFullSeedOwner851 sites r
         (actualCorrectedDeclaredSeedJan02 (Finset.univ:Finset Seed) declaredStencil (regionRepresentative r0))):=rfl
 
-variable (NonPostSource:Key→Type)[∀k,Fintype (NonPostSource k)]
--- A numbered D/SL path key and every original mandatory/current
--- optional key fix their original numeric source on this chart.
--- The true default's selected rare ordinal is separately retained.
--- No arbitrary independent extra labels for these actual fixed roles.
-local notation "IndependentSource"=>ActualDeterministicCurrentPostSourceJan02
-  DMn.shape SLMn.shape mult Bset Kset O NonPostSource
+-- Every current key already fixes its actual numerical source.
+-- In particular E/K here is the GROUPED prior coefficient P
+-- (the full sum of its original emitted Q labels). Selecting an
+-- extra freely chosen Q while still evaluating P would duplicate
+-- the same coefficient. All emitted Q paths remain in P's actual
+-- immutable read roster and its positive price sum.
+-- A numbered D/SL path, mandatory/current ticket or numbered
+-- E/K role therefore has exactly one independent source slot.
+-- The genuine rare ordinal remains separately selected.
+local notation "IndependentSource"=>fun (_:Key)=>Unit
 local notation "PhysicalSource"=>∀k:Key,IndependentSource k
+
+theorem actualExplicitGroupedPhysicalSourceUniqueJan02
+    (a b:PhysicalSource):a=b:=by
+  funext k
+  exact Subsingleton.elim (a k) (b k)
+def actualExplicitGroupedPhysicalSourceJan02:PhysicalSource:=fun _=>()
+
 local notation "GlobalRecipe"=>ActualExplicitPriorGuardRecipeJan02 (N:=N)(K:=K) (fun e:E=>mult (.inl e))
 -- The FULL selected stage ratio bank is distinct from the local
 -- ratio type γ above (whose hR covers only the eventual component).
@@ -1668,7 +1682,37 @@ local notation "MasterMandatory"=>actualExplicitMasterMandatoryOwnerReadPacketJa
   (anchorsTag:=anchorsTag)(covered:=covered)(pot:=pot)(mandatoryExtra:=mandatoryExtra)
 -- Immutable original emitted E support is a per-key source
 -- parameter, not a callback on an entire current assignment.
-variable (globalOriginalESupport:(k:Key)→IndependentSource k→Finset (Site N.val))
+-- Previous complete emitted q support on the SAME current fine
+-- native sites, supplied by the actual previous connected/restore
+-- emitter. Do not include previous final flag-only halos here.
+-- Those enter priorShape.reads as the next raw queries.
+variable (priorQSupport:Q→Finset (Site N.val))
+def actualExplicitMasterGroupedESupportJan02(e:E):Finset (Site N.val):=by
+  classical
+  exact ((priorShape.keys.filter (fun q=>decide (priorShape.emission q=.inl e))).toFinset).biUnion priorQSupport
+-- Every actual selected positive E exponent has genuine rooted
+-- emitted support. This is the required source receipt for the
+-- actual previous physical emitter, not a numerical survival test.
+variable (priorEAnchor:E→Site N.val)
+variable (priorEAnchorMem:∀e:E,0<mult (.inl e)→
+  priorEAnchor e∈actualExplicitMasterGroupedESupportJan02 priorQSupport e)
+def actualExplicitMasterOriginalESupportJan02(k:Key)(_q:IndependentSource k):Finset (Site N.val):=
+  match k.val with
+  | .inr (.inr (.inr ⟨.inl e,_⟩))=>actualExplicitMasterGroupedESupportJan02 priorQSupport e
+  | _=>∅
+local notation "globalOriginalESupport"=>actualExplicitMasterOriginalESupportJan02 priorQSupport
+
+-- Explicit STRUCTURAL root at every numbered exponent copy,
+-- regardless of first basis, first mark, path coefficient or guard.
+-- The native post key carries the actual first author-reindexed slot.
+def actualExplicitMasterExponentRootJan02(k:Key):List Read:=
+  match k.val with
+  | .inr (.inr (.inr ⟨.inl e,_⟩))=>[.fineSite (priorEAnchor e)]
+  | .inr (.inr (.inr ⟨.inr (.inl d),_⟩))=>[.coarseSite d.1.1]
+  | .inr (.inr (.inr ⟨.inr (.inr s),_⟩))=>[.coarseSite s.1.1]
+  | _=>[]
+local notation "MasterExponentRootRead"=>actualExplicitMasterExponentRootJan02 priorEAnchor
+
 def actualExplicitMasterESupportJan02(l:PhysicalSource)(e:Copy):Finset (Site N.val):=by
   classical
   exact (globalOrder.toFinset.filter (fun k=>
@@ -1700,7 +1744,7 @@ variable (globalELocalGeometry:(k:Key)→IndependentSource k→List (ℕ×Bs×Fi
 
 -- Genuine pre-role master gauge/matter metadata; actual raw Scl
 -- and both regional scalar root endpoints retained as before.
-local notation "masterPreReads" k=>globalReads k++actualExplicitMasterCQueryReadsJan02 k++
+local notation "masterPreReads" k=>globalReads k++MasterExponentRootRead k++actualExplicitMasterCQueryReadsJan02 k++
   actualOldSelectedPostRoleReads432 DMn SLMn rGraphMaster rScalarMaster
     (actualOldSelectedPostRoleOfKey432 DMn SLMn mult Bset Kset O k)
 local notation "masterPreRaw" k=>actualOldRHSCompleteFineRawRead432 RF C.forest (masterPreReads k) (globalRaw k)
@@ -1841,6 +1885,7 @@ theorem actualExplicitMasterScheduledFinePlateauJan02:
 
 local notation "actualStageLegality"=>
   actualGaugeScheduleLegal ∧ 0<κmin ∧
+  (∀e:E,0<mult (.inl e)→priorEAnchor e∈actualExplicitMasterGroupedESupportJan02 priorQSupport e) ∧
   HEq T (actualCorrectedLiteralT0ReferenceJan02 (hNM:=C.hNM) C.cutF V
     actualSampleFrameOrder literalT0Seam) ∧
   ratioSelected⊆ratioKeep ∧
@@ -2156,7 +2201,7 @@ def actualExplicitTrueGlobalMasterRecordJan02 (l:PhysicalSource)
   actualExplicitCompleteGlobalBranchJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
     masterRead0 globalOrder WMaster () regionsM globalRegionKey MasterMandatory MasterOptional
     (MasterPriorWithOrbit l I cs j a b d bs choices) (MasterPriorWithOrbitSupport l I cs j a b d bs) wMaster
-    rGraphMaster rScalarMaster (fun k=>globalReads k++actualExplicitMasterCQueryReadsJan02 k++MasterScalarRootRead k++MasterWholeSiteReads l I cs j a b d bs k)
+    rGraphMaster rScalarMaster (fun k=>globalReads k++MasterExponentRootRead k++actualExplicitMasterCQueryReadsJan02 k++MasterScalarRootRead k++MasterWholeSiteReads l I cs j a b d bs k)
     globalRaw globalCoarse priorRead MasterComparisonRead
     RF RC C.forest xiF xiC cF cC (fun _ _ _ _ _ _ _=>globalAdmitted l I cs j a b d bs choices) I cs j a b d bs
 
@@ -2621,6 +2666,204 @@ def actualExplicitMasterMeanShortClassMayerJan02(anchor:Key)(σ:Signature)
     (actualCorrectedShortAffineMeanJan02 Aσ Dcopy OG.selected localRows)
     β out p.val.1 p.val.2)-1
 
+/-! Actual raw/mean radial marker reentry. Use the same literal
+all-H T0 for each radial held field. Generic I is instantiated to
+the literal native label type as in the fresh table receipt. -/
+variable (literalI : I = ActualOldNativeT0Label432 C.gaugeStep.L C.gaugeStep.J)
+variable (literalSeamAll : ∀ W:Config M.val,
+  actualCorrectedLiteralCopiedFieldSeamJan02 (step:=C.gaugeStep) C.cutF W)
+
+def actualExplicitMasterLiteralRadialTableJan02(W:Config M.val):
+    ActualOldOrdinarySharedReferenceTable432 (I:=I) C.gaugeStep C.hNM C.cutF W:=by
+  cases literalI
+  exact actualCorrectedLiteralT0ReferenceJan02 (hNM:=C.hNM)
+    C.cutF W actualSampleFrameOrder (literalSeamAll W)
+
+/-- The actual unprofiled RawShort radial energy of THIS numbered
+local primitive, with the original same complete protected P.raw,
+Fargs/Cargs and localRows. Original Aσ is untouched. -/
+def actualExplicitMasterRawShortClassRadialEnergyJan02(anchor:Key)(σ:Signature)
+    (p:Rraw)(z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)
+    (s:ℝ):ℂ:=
+  let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
+  let P:=actualExplicitMasterRawShortProfileBaseJan02 p
+  let direct:=actualExplicitMasterRawShortDirectRowsJan02 p
+  let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
+  let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
+  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree Aσ.w direct Fargs
+  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+  let Uan:=actualCorrectedShortAffineNativeFieldJan02 Aσ Dcopy OG.selected localRows UF Aσ.frozen z
+  let ell:=actualCorrectedShortAffineCoordinateJan02 Aσ Dcopy OG.selected localRows z
+  let g:=actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterRawShortRootJan02 p)
+  let Vr:=actualCorrectedRadialCoarseJan02 V g Cargs s
+  let Tr:=actualExplicitMasterLiteralRadialTableJan02 literalI literalSeamAll Vr
+  let Ubar:=centeredReplica (n:=N.val) C.gaugeStep.L Vr
+  let Qr:=actualOldAnalyticMinQ432 G Ubar
+  let Rr:=actualCorrectedRadialShortRowsJan02 S.template Aσ v cut OG.selected localRows Vr Tr Qr
+  let Ur:=actualCorrectedRadialFineJan02 Uan Vr C.gaugeStep.L P.raw Fargs ell s
+  let Qmove:=actualOldAnalyticMinQ432 G Ur
+  let Dr:=fun h=>(registeredOrdinaryInput (actualOldDiagonalHistory432 C.gaugeHs)
+    C.gaugeStep C.row v
+    (actualOldOrdinarySignedNativeField432 N Aσ.cut Ur h)
+    (actualOldOrdinarySignedNativeField432 N Aσ.cut Ubar h)
+    (actualOldOrdinarySignedNativeField432 M C.cutC Vr h)
+    (actualOldOrdinarySignedNativeField432 M C.cutC Qmove h) cut).eval
+  (actualOldAnalyticPairedRawEnergy432 Dr OG.w OG.selected
+    (actualCorrectedRadialShortCurrentJan02 Rr ell s) p.val.1 p.val.2:ℂ)
+
+/-- The actual numbered MeanShort radial energy recomputes its same
+selected own-window mean on the varying local proof-only rows, not
+s times the fixed endpoint mean. -/
+def actualExplicitMasterMeanShortClassRadialEnergyJan02(anchor:Key)(σ:Signature)
+    (p:Rmean)(s:ℝ):ℂ:=
+  let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
+  let P:=actualExplicitMasterMeanProfileBaseJan02 p
+  let direct:=actualExplicitMasterMeanDirectRowsJan02 p
+  let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
+  let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
+  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree Aσ.w direct Fargs
+  let g:=actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterMeanRootJan02 p)
+  let Vr:=actualCorrectedRadialCoarseJan02 V g Cargs s
+  let Tr:=actualExplicitMasterLiteralRadialTableJan02 literalI literalSeamAll Vr
+  let Qr:=actualOldAnalyticMinQ432 G (centeredReplica (n:=N.val) C.gaugeStep.L Vr)
+  let Rr:=actualCorrectedRadialShortRowsJan02 S.template Aσ v cut OG.selected localRows Vr Tr Qr
+  (actualOldAnalyticMeanEnergy432 OG.selected
+    (actualCorrectedRadialShortMeanJan02 Aσ Rr) p.val.1 p.val.2:ℂ)
+
+/-- Exact original endpoint profile with one internal formal grade
+marker ζ; calculate radial Taylor only on its nonzero branch. -/
+def actualExplicitMasterRawShortClassGradedMayerJan02(anchor:Key)(σ:Signature)
+    (p:Rraw)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)(ζ:ℂ):ℂ:=
+  let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
+  let P:=actualExplicitMasterRawShortProfileBaseJan02 p
+  let direct:=actualExplicitMasterRawShortDirectRowsJan02 p
+  let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
+  let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
+  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree Aσ.w direct Fargs
+  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+  let g:=actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterRawShortRootJan02 p)
+  let out:=actualCorrectedShortAffineProfileJan02 Aσ Dcopy OG.selected localRows
+    V g χout (actualCOuterRadius CL dout r v) activeMaster Cargs.toList Fargs.toList z
+  actualCorrectedRadialClassicalMayerJan02
+    (actualExplicitMasterRawShortClassRadialEnergyJan02 literalI literalSeamAll anchor σ p z)
+    β out ζ
+
+def actualExplicitMasterMeanShortClassGradedMayerJan02(anchor:Key)(σ:Signature)
+    (p:Rmean)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)(ζ:ℂ):ℂ:=
+  let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
+  let P:=actualExplicitMasterMeanProfileBaseJan02 p
+  let direct:=actualExplicitMasterMeanDirectRowsJan02 p
+  let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
+  let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
+  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree Aσ.w direct Fargs
+  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+  let out:=actualCorrectedShortAffineProfileJan02 Aσ Dcopy OG.selected localRows
+    V (actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterMeanRootJan02 p))
+    χout (actualCOuterRadius CL dout r v) activeMaster Cargs.toList Fargs.toList z
+  actualCorrectedRadialClassicalMayerJan02
+    (actualExplicitMasterMeanShortClassRadialEnergyJan02 literalI literalSeamAll anchor σ p)
+    β out ζ
+
+
+/-- Exact direct class endpoint row bridge. The hypotheses are
+the actual local complete no-frozen support and local signed
+copy Q equality; not an arbitrary numeric endpoint value.
+The original OG.selected is the explicit native sf/sb split. -/
+theorem actualExplicitMasterRadialEndpointRowsJan02(anchor:Key)(σ:Signature)
+    (localRows:Finset (ActualOldAllChannelInputRow432 N M))
+    (Qone:Config M.val)
+    (hQ:∀ h:ActualFirstSignedChannel432,∀ b:RegisteredBond M.val,
+      (∃c:Fin 3,(h,.inr (b,c))∈localRows)→OG.selected h (.inr (b,0))=true→
+      actualOldOrdinarySignedNativeField432 M C.cutC Qone h b=
+        actualOldOrdinarySignedNativeField432 M C.cutC Qcopy h b)
+    (hRead:∀a∈localRows,OG.selected a.1 a.2=true→∀q:Link N.val×Fin 3,
+      actualExplicitRawLQJan02 S.template V T v cut Qcopy a q=0 ∨
+        actualOldOrdinaryFrozenVec432 N M C.gaugeStep.L sites r Tree
+          (actualOldRawFrozenLogVec432 (actualOldOrdinaryCopiedField432 N C.gaugeStep.L V)
+            UF dchart cfrozen v.t χfrozen) q=0):
+    let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
+    let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+    actualCorrectedRadialShortRowsJan02 S.template Aσ v cut OG.selected localRows V T Qone=
+      actualCorrectedShortAffineRowsJan02 Aσ Dcopy OG.selected localRows:=by
+  classical
+  -- Aσ is the original explicit gauge chart with its actual master
+  -- raw and z sets. The exact owner selector unfolds to sf/sb.
+  dsimp only
+  exact actualCorrectedRadialEndpointRowsJan02
+    (P:=S.template)(V:=V)(T:=T)(v:=v)(cut:=cut)(sites:=sites)(r:=r)
+    (UF:=UF)(dchart:=dchart)(cfrozen:=cfrozen)(χfrozen:=χfrozen)
+    (Sraw:=actualExplicitGlobalMasterClassRawJan02 anchor σ)
+    (Zreads:=actualExplicitGlobalMasterClassZJan02 anchor σ)
+    (unused:=unused)(y:=y)(hy:=hy)
+    (Qcopy:=Qcopy)(Qone:=Qone)(localRows:=localRows)
+    hQ hRead
+
+/-- Actual direct local determinant radial marker. Uses its true
+all-physical own windows, actual fixed selected L and same Aflat.
+No new standardized coordinates or independent determinant. -/
+def actualExplicitMasterDetClassGradedMayerJan02(anchor:Key)(σ:Signature)
+    (p:{d:ExplicitDetLabel N // explicitDetEligible S sites r d})
+    (χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)(ζ:ℂ):ℂ:=
+  let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
+  let AF:=actualExplicitSameTableFlatGramJan02 S.template V T v cut r dchart cfrozen χfrozen
+  let P:=actualExplicitMasterLinkProfileBaseJan02 (.determinant p)
+  let width:=actualCOuterRadius CL dout r v
+  match p.val with
+  | .localPair e=>
+    let root:=actualCorrectedCurrentLinkRootJan02 S e
+    let g:=actualCorrectedProfileAxialFrameJan02 V root
+    let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
+    let out:=actualCorrectedShortProfileJan02 Aσ V g χout width activeMaster Cargs.toList [] z
+    let f:=fun s:ℝ=>
+      let Vr:=actualCorrectedRadialCoarseJan02 V g Cargs s
+      let Tr:=actualExplicitMasterLiteralRadialTableJan02 literalI literalSeamAll Vr
+      actualCorrectedDetLocalRadialEnergyJan02 S.template Aσ V T v cut r Qcopy
+        OG.selected e Vr Tr AF
+    actualCorrectedRadialUnscaledMayerJan02 f out ζ
+  | _ =>actualCorrectedDetTailGradedMayerJan02 S.template r
+      (fullSelectedGram Aσ.w Aσ.rows) AF p.val ζ
+
+/-- Actual regular Haar scalar negative log at s times its
+original endpoint physical three-color aAN radius, same profile. -/
+def actualExplicitMasterHaarClassGradedMayerJan02(anchor:Key)(σ:Signature)
+    (p:actualOldOptionalHaarRoster432 (N:=N) (M:=M) C.gaugeStep.L sites r Tree)
+    (χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)(ζ:ℂ):ℂ:=
+  let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
+  let P:=actualExplicitMasterLinkProfileBaseJan02 (.haar p)
+  let e:=p.val
+  let locRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree Aσ.w ∅ {e}
+  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+  let root:=actualCorrectedCurrentLinkRootJan02 S e
+  let Cargs:=(actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P).toList
+  let out:=actualCorrectedShortAffineProfileJan02 Aσ Dcopy OG.selected locRows V
+      (actualCorrectedProfileAxialFrameJan02 V root) χout (actualCOuterRadius CL dout r v)
+      activeMaster Cargs [e] z
+  let rad:=actualCorrectedShortAffineRadiusJan02 Aσ Dcopy OG.selected locRows z e
+  actualCorrectedRadialUnscaledMayerJan02
+      (actualCorrectedHaarRadialEnergyJan02 rad) out ζ
+
+/-- Protected C branch uses the exact existing actual filled
+physical coordinates and profile. The raw/failed/long branch
+retains its physical value until its own original tail/seed grade
+is registered. Never mark a failed short predicate as long. -/
+def actualExplicitMasterCClassGradedMayerJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ)(q:O)(c0:CKey)
+    (hc:CkeyOfOptional q.val=some c0)
+    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈σ.members)
+    (χhard:Link N.val→ℝ→ℝ)
+    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)
+    (χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)(ζ:ℂ):ℂ:=
+  let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
+  if Cshort c0 then
+    actualCProtectedShortGradedMayerJan02 Aσ (Chull c0) C.gaugeStep.L V
+      (Crecord c0) β (actualCFreshProtectedProfileArgs Aσ (Chull c0))
+      χout (actualCOuterRadius CL dout r v) z ζ
+  else actualExplicitMasterCClassMayerJan02 anchor σ p hp q c0 hc hk χhard z χout CL dout
+
 /-- The actual chart uses the same raw class support and explicit
 coordinate population. The literal original Z membership lemma
 binds the endpoint proof required by the original local ratio
@@ -2834,6 +3077,72 @@ def actualExplicitMasterTraceRareValueJan02(anchor:Key)(σ:Signature)
         (globalDefaultArgs ⟨q,h⟩) i z else 0
     | _,_=>1
 
+/-- True selected rare representative, with its actual stored
+original ordinal (malformed is no witness). Multiple occurrences
+may select the same physical link: the DISTINCT set enters the
+single joint Gaussian event; no independent copies. -/
+def actualExplicitMasterTraceRareLinkJan02(k:Key)(t:Trace):Option (Link N.val):=
+  match t.guard,t.Evariant with
+  | .E _ _ _ _ _ _ _ _ args,some (true,some i)=>args[i]?
+  | _,_=>match actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k,
+      t.defaultRepresentative with
+    | some (.inr (.inl q)),some i=>
+      if h:q∈GlobalRareDefault then (globalDefaultArgs ⟨q,h⟩)[i]? else none
+    | _,_=>none
+
+def actualExplicitMasterRareLinkSetJan02(σ:Signature)(p:GB):Finset (Link N.val):=
+  ((MasterProjection p σ).filterMap (fun t=>actualExplicitMasterTraceRareLinkJan02
+    t.key t.source)).toFinset
+
+private theorem actualExplicitMasterRarePrefixBoundJan02(anchor:Key)(σ:Signature)
+    (χrare:Link N.val→ℝ→ℝ)(z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)
+    (args:List (Link N.val))(i:Fin args.length)
+    (h:∀e,0≤actualExplicitPhysicalRareProfileJan02 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ) χrare z e∧
+      actualExplicitPhysicalRareProfileJan02 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ) χrare z e≤1):
+    0≤actualExplicitRareValueJan02 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ) χrare args i z∧
+      actualExplicitRareValueJan02 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ) χrare args i z≤1:=by
+  unfold actualExplicitRareValueJan02
+  have hn:0≤((args.take i.val).map (actualExplicitPhysicalRareProfileJan02 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ) χrare z)).prod:=by
+    apply List.prod_nonneg
+    intro v hv
+    obtain ⟨e,_,rfl⟩:=List.mem_map.mp hv
+    exact (h e).1
+  have hu:((args.take i.val).map (actualExplicitPhysicalRareProfileJan02 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ) χrare z)).prod≤1:=by
+    apply List.prod_le_one
+    · intro v hv
+      obtain ⟨e,_,rfl⟩:=List.mem_map.mp hv
+      exact (h e).1
+    · intro v hv
+      obtain ⟨e,_,rfl⟩:=List.mem_map.mp hv
+      exact (h e).2
+  exact ⟨mul_nonneg (sub_nonneg.mpr (h _).2) hn,
+    (mul_le_mul (sub_le_self 1 (h _).1) hu hn zero_le_one).trans_eq (one_mul 1)⟩
+
+theorem actualExplicitMasterTraceRareLinkPlateauZeroJan02(anchor:Key)(σ:Signature)
+    (k:Key)(tr:Trace)(χrare:Link N.val→ℝ→ℝ)
+    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)(e:Link N.val)
+    (he:actualExplicitMasterTraceRareLinkJan02 k tr=some e)
+    (h:actualExplicitPhysicalRareProfileJan02 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ) χrare z e=1):
+    actualExplicitMasterTraceRareValueJan02 anchor σ k tr χrare z=0:=by
+  unfold actualExplicitMasterTraceRareLinkJan02 at he
+  unfold actualExplicitMasterTraceRareValueJan02
+  split at he ⊢
+  · next args i =>
+    have hi:i<args.length:=List.getElem?_eq_some_iff.mp he |>.1
+    have he':args.get ⟨i,hi⟩=e:=by simpa [List.getElem?_eq_getElem hi] using he
+    rw [actualExplicitRareValueOrdinalExactJan02 _ _ args ⟨i,hi⟩]
+    simp [actualExplicitRareValueJan02,he',h]
+  · split at he ⊢
+    · next q i =>
+      split at he ⊢
+      · next hq =>
+        have hi:i<(globalDefaultArgs ⟨q,hq⟩).length:=List.getElem?_eq_some_iff.mp he |>.1
+        have he':(globalDefaultArgs ⟨q,hq⟩).get ⟨i,hi⟩=e:=by simpa [List.getElem?_eq_getElem hi] using he
+        rw [actualExplicitRareValueOrdinalExactJan02 _ _ _ ⟨i,hi⟩]
+        simp [actualExplicitRareValueJan02,he',h]
+      · contradiction
+    · contradiction
+
 /-- Literal selected prior companion at its original numbered
 role on the same class chart. The trace carries the exact
 ordered list, and the ordinal comes from original Fin choice. -/
@@ -2920,6 +3229,126 @@ def actualExplicitMasterLocalRareMassJan02(anchor:Key)(σ:Signature)
   ((MasterProjection p σ).map (fun t=>actualExplicitMasterTraceRareValueJan02 anchor σ
     t.key t.source χrare z)).prod
 
+/-- Each actual prefix factor is bounded by one on its true
+same-class standardized noise profile. The grouped product
+vanishes when any ACTUAL distinct selected link is on plateau. -/
+theorem actualExplicitMasterTraceRareCapJan02(anchor:Key)(σ:Signature)(k:Key)(tr:Trace)
+    (χrare:Link N.val→ℝ→ℝ)(z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)
+    (h:∀e,0≤actualExplicitPhysicalRareProfileJan02 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ) χrare z e∧
+      actualExplicitPhysicalRareProfileJan02 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ) χrare z e≤1):
+    0≤actualExplicitMasterTraceRareValueJan02 anchor σ k tr χrare z∧
+      actualExplicitMasterTraceRareValueJan02 anchor σ k tr χrare z≤1:=by
+  unfold actualExplicitMasterTraceRareValueJan02
+  split
+  · unfold actualExplicitRareValueOrdinalJan02
+    split <;> first | exact actualExplicitMasterRarePrefixBoundJan02 _ _ _ _ _ _ h | simp
+  · split
+    · split
+      · unfold actualExplicitRareValueOrdinalJan02
+        split <;> first | exact actualExplicitMasterRarePrefixBoundJan02 _ _ _ _ _ _ h | simp
+      · simp
+    · simp
+
+theorem actualExplicitMasterLocalRareCapJan02(anchor:Key)(σ:Signature)(p:GB)
+    (χrare:Link N.val→ℝ→ℝ)(z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)
+    (h:∀e,0≤actualExplicitPhysicalRareProfileJan02 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ) χrare z e∧
+      actualExplicitPhysicalRareProfileJan02 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ) χrare z e≤1):
+    0≤actualExplicitMasterLocalRareMassJan02 anchor σ p χrare z∧
+      actualExplicitMasterLocalRareMassJan02 anchor σ p χrare z≤1:=by
+  unfold actualExplicitMasterLocalRareMassJan02
+  constructor
+  · apply List.prod_nonneg
+    intro a ha
+    obtain ⟨t,_,rfl⟩:=List.mem_map.mp ha
+    exact (actualExplicitMasterTraceRareCapJan02 anchor σ t.key t.source χrare z h).1
+  · apply List.prod_le_one
+    · intro a ha
+      obtain ⟨t,_,rfl⟩:=List.mem_map.mp ha
+      exact (actualExplicitMasterTraceRareCapJan02 anchor σ t.key t.source χrare z h).1
+    · intro a ha
+      obtain ⟨t,_,rfl⟩:=List.mem_map.mp ha
+      exact (actualExplicitMasterTraceRareCapJan02 anchor σ t.key t.source χrare z h).2
+
+theorem actualExplicitMasterLocalRarePlateauZeroJan02(anchor:Key)(σ:Signature)(p:GB)
+    (χrare:Link N.val→ℝ→ℝ)(z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)
+    (e:Link N.val)(he:e∈actualExplicitMasterRareLinkSetJan02 σ p)
+    (h:actualExplicitPhysicalRareProfileJan02 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ) χrare z e=1):
+    actualExplicitMasterLocalRareMassJan02 anchor σ p χrare z=0:=by
+  unfold actualExplicitMasterRareLinkSetJan02 at he
+  obtain ⟨t,ht,hte⟩:=List.mem_filterMap.mp (List.mem_toFinset.mp he)
+  have hz:=actualExplicitMasterTraceRareLinkPlateauZeroJan02 anchor σ t.key t.source χrare z e hte h
+  unfold actualExplicitMasterLocalRareMassJan02
+  exact List.prod_eq_zero (List.mem_map.mpr ⟨t,ht,hz⟩)
+
+/-- Every actual selected physical rare link is an active
+original color-complete link, and ALL three existing coordinates
+belong to the one actual class Used. The two branches invoke
+the already registered exact companion or default receipt. -/
+theorem actualExplicitMasterRareLinkCompleteJan02(anchor:Key)(σ:Signature)(p:GB)
+    (hp:p∈Group anchor σ)(e:Link N.val)(he:e∈actualExplicitMasterRareLinkSetJan02 σ p):
+    actualActiveLink sites C.gaugeStep.L r Tree e=true ∧
+      ∀i:Act,(wMaster.loc i).1=e→i∈(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used:=by
+  classical
+  obtain ⟨t,ht,htE⟩:=List.mem_filterMap.mp (List.mem_toFinset.mp he)
+  unfold actualExplicitLocalSourceProjectionJan02 at ht
+  obtain ⟨k,hk,rfl⟩:=List.mem_map.mp ht
+  have hm:k∈σ.members:=by simpa using (List.mem_filter.mp hk).2
+  unfold actualExplicitMasterTraceRareLinkJan02 actualExplicitGlobalOwnerTraceJan02 at htE
+  split at htE
+  · next args i =>
+    -- GuardOf is exactly the original E guard; its ordered
+    -- argument list is the active filtered original FullRaw.
+    unfold actualExplicitGlobalGuardTraceJan02 at htE
+    split at htE <;> try contradiction
+    next ecopy hrole =>
+      have hmem:e∈globalCompanionArgs p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) ecopy:=
+        List.mem_of_getElem? htE
+      have hact:actualActiveLink sites C.gaugeStep.L r Tree e=true:=by
+        simpa [actualExplicitMasterCompanionArgsJan02] using (Finset.mem_filter.mp (List.mem_toFinset.mp hmem)).2
+      have hrare:ecopy∈globalRareCopies p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2:=by
+        -- A nonempty stored representative is exactly the
+        -- actual original companion choice, not a new bit.
+        unfold actualExplicitEAlternativeRepresentativeJan02 at htE
+        split at htE <;> simp_all [actualExplicitEAlternativeCompanionJan02]
+      refine ⟨hact,?_⟩
+      intro i hi
+      exact actualExplicitMasterCompanionRareUsedJan02 anchor σ p hp k hm ecopy
+        hrole hrare i (hi ▸ hmem)
+  · split at htE
+    · next q i =>
+      split at htE
+      · next hq =>
+        have hmem:e∈globalDefaultArgs ⟨q,hq⟩:=List.mem_of_getElem? htE
+        have hact:actualActiveLink sites C.gaugeStep.L r Tree e=true:=by
+          unfold actualExplicitMasterDefaultArgsJan02 at hmem
+          split at hmem <;> try contradiction
+          unfold actualCorrectedDefaultRareArgsJan02 at hmem
+          split at hmem <;> simp_all [activeMaster]
+        refine ⟨hact,?_⟩
+        intro i hi
+        have hkey:actualOldCurrentOptionalGasKey432 sites r mult Kset O
+          ⟨q,(Finset.mem_filter.mp hq).1⟩=k:=by
+          apply Subtype.ext
+          simp [actualOldCurrentOptionalGasKey432,actualOldComponentInheritedRole432]
+        exact actualExplicitMasterDefaultRareUsedJan02 anchor σ p hp ⟨q,hq⟩
+          (hkey.symm ▸ hm) i (hi ▸ hmem)
+      · contradiction
+    · contradiction
+
+def actualExplicitMasterRareUsedColorJan02(anchor:Key)(σ:Signature)(p:GB)
+    (hp:p∈Group anchor σ):
+    (actualExplicitMasterRareLinkSetJan02 σ p)×Fin 3↪
+      (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used where
+  toFun u:=
+    let h:=actualExplicitMasterRareLinkCompleteJan02 anchor σ p hp u.1.val u.1.property
+    let a:Act:=⟨(u.1.val,u.2),by simp [actualOldOrdinaryActiveCols432,h.1]⟩
+    ⟨a,h.2 a rfl⟩
+  inj' a b he:=by
+    have h:=congrArg (fun q=>q.val.val) he
+    apply Prod.ext
+    · exact Subtype.ext (congrArg Prod.fst h)
+    · exact congrArg Prod.snd h
+
 /-- Full local rare weight is pointwise the same for identical
 complete local projection, not for equal support signatures.
 It depends only on exact retained source and original prefix. -/
@@ -2976,6 +3405,56 @@ def actualExplicitMasterLocalCurrentMayerJan02(anchor:Key)(σ:Signature)
         (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,h])
         hk χhard z (fun u=>χout (u^2)) CL dout
     | .ratio _=>1
+
+/-- Actual local class dispatch for the TWO newly graded families.
+Other ticket families retain their physical value; their own graded
+decorations require the corresponding separate proofs. This is
+not yet a complete graded all-role source. -/
+def actualExplicitMasterLocalRawMeanGradedMayerJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (q:LocalOpt anchor σ ls)
+    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)
+    (ζ:ℂ):ℂ:=
+  let qG:=actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls q
+  match globalTicket.val qG with
+  | .rawShort a=>actualExplicitMasterRawShortClassGradedMayerJan02 literalI literalSeamAll
+      anchor σ a χout CL dout z ζ
+  | .meanShort a=>actualExplicitMasterMeanShortClassGradedMayerJan02 literalI literalSeamAll
+      anchor σ a χout CL dout z ζ
+  | _=>actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χhard χout CL dout q z
+
+/-- Direct class dispatch of the actual generated protected short grades
+and true determinant tails. Default and other long/raw exceptional
+families retain their old values until their own true group/long
+price and decoration are supplied. No complete all-role claim. -/
+def actualExplicitMasterLocalGeneratedGradedMayerJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (q:LocalOpt anchor σ ls)
+    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)
+    (ζ:ℂ):ℂ:=by
+  classical
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  have hp:p∈Group anchor σ:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  let qG:=actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls q
+  have hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qG∈σ.members:=by
+    rw [←actualExplicitMasterReboundMembersJan02 anchor σ ls]
+    exact (actualOldGammaCurrentOptionalMem432 sites r mult Kset O C.gaugeStep.L C.cutF _ _ qG).mp q.property
+  exact match h:globalTicket.val qG with
+    | .determinant a=>actualExplicitMasterDetClassGradedMayerJan02 literalI literalSeamAll anchor σ a χout CL dout z ζ
+    | .haar a=>actualExplicitMasterHaarClassGradedMayerJan02 anchor σ a χout CL dout z ζ
+    | .loopC2 a _=>actualExplicitMasterCClassGradedMayerJan02 anchor σ p hp qG (.inl a)
+        (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,h])
+        hk χhard z (fun u=>χout (u^2)) CL dout ζ
+    | .classicalC3 a _=>actualExplicitMasterCClassGradedMayerJan02 anchor σ p hp qG (.inr (.inl a))
+        (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,h])
+        hk χhard z (fun u=>χout (u^2)) CL dout ζ
+    | .classicalC4 a _=>actualExplicitMasterCClassGradedMayerJan02 anchor σ p hp qG (.inr (.inr a))
+        (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,h])
+        hk χhard z (fun u=>χout (u^2)) CL dout ζ
+    | _=>actualExplicitMasterLocalRawMeanGradedMayerJan02 literalI literalSeamAll
+        anchor σ ls χhard χout CL dout q z ζ
 
 /-- Exact original nonratio scalar product excludes local ratio
 labels, and carries the one genuine rare product (all original
@@ -3048,6 +3527,98 @@ def actualExplicitMasterClassWickShapeJan02(anchor:Key)(σ:Signature)
     (z:(Aσ anchor σ).used→ℝ):=
   actualOldResolveWickOnChartReadAgreement432 C.spinStep.L C.cutF C.cutC
     (actualExplicitMasterWickComposedReadJan02 (Mwickσ anchor σ) (Hwickσ anchor σ z)) keep
+
+/-- Exact nine labelled physical primitive weighted prices
+from the original symmetric source. The price must be supplied
+by the actual protected/forced per-label analytic donor (not
+the numerical master identity field). Compose these SAME labels
+into O/C using the tracked actual original receiver. -/
+structure ActualExplicitMasterNinePriceReceiptJan02
+    (anchor:Key)(σ:Signature)(p:ActualOldWickPrimitivePrice432 WMaster) where
+  plusNonneg:∀i j q,0≤p.Pplus i j q
+  JNonneg:∀i j q,0≤p.J i j q
+  minusNonneg:∀i j q,0≤p.Pminus i j q
+  PNonneg:∀i j q,0≤p.P i j q
+  PcNonneg:∀i j q,0≤p.Pc i j q
+  MNonneg:∀i j q,0≤p.M0 i j q
+  McNonneg:∀i j q,0≤p.Mc i j q
+  EpNonneg:∀i j q,0≤p.Ep i j q
+  EhNonneg:∀i j q,0≤p.Eh i j q
+  plusWeight:∀i j q,1≤WMaster.Pplus.bank.weight i j q
+  JWeight:∀i j q,1≤WMaster.J.bank.weight i j q
+  minusWeight:∀i j q,1≤WMaster.Pminus.bank.weight i j q
+  PWeight:∀i j q,1≤WMaster.P.bank.weight i j q
+  PcWeight:∀i j q,1≤WMaster.Pc.bank.weight i j q
+  MWeight:∀i j q,1≤WMaster.M0.bank.weight i j q
+  McWeight:∀i j q,1≤WMaster.Mc.bank.weight i j q
+  EpWeight:∀i j q,1≤WMaster.Ep.bank.weight i j q
+  EhWeight:∀i j q,1≤WMaster.Eh.bank.weight i j q
+  plusCap:∀z i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).Pplus.bank.coef i j
+    ((actualExplicitMasterClassWickShapeJan02 anchor σ z).plus.shape i j q)‖*
+      WMaster.Pplus.bank.weight i j q≤p.Pplus i j q
+  JCap:∀z i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).J.bank.coef i j
+    ((actualExplicitMasterClassWickShapeJan02 anchor σ z).J.shape i j q)‖*
+      WMaster.J.bank.weight i j q≤p.J i j q
+  minusCap:∀z i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).Pminus.bank.coef i j
+    ((actualExplicitMasterClassWickShapeJan02 anchor σ z).minus.shape i j q)‖*
+      WMaster.Pminus.bank.weight i j q≤p.Pminus i j q
+  PCap:∀z i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).P.bank.coef i j
+    ((actualExplicitMasterClassWickShapeJan02 anchor σ z).P.shape i j q)‖*
+      WMaster.P.bank.weight i j q≤p.P i j q
+  PcCap:∀z i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).Pc.bank.coef i j
+    ((actualExplicitMasterClassWickShapeJan02 anchor σ z).Pc.shape i j q)‖*
+      WMaster.Pc.bank.weight i j q≤p.Pc i j q
+  MCap:∀z i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).M0.bank.coef i j
+    ((actualExplicitMasterClassWickShapeJan02 anchor σ z).M0.shape i j q)‖*
+      WMaster.M0.bank.weight i j q≤p.M0 i j q
+  McCap:∀z i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).Mc.bank.coef i j
+    ((actualExplicitMasterClassWickShapeJan02 anchor σ z).Mc.shape i j q)‖*
+      WMaster.Mc.bank.weight i j q≤p.Mc i j q
+  EpCap:∀z i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).Ep.bank.coef i j
+    ((actualExplicitMasterClassWickShapeJan02 anchor σ z).Ep.shape i j q)‖*
+      WMaster.Ep.bank.weight i j q≤p.Ep i j q
+  EhCap:∀z i j q,‖(actualExplicitMasterClassWickJan02 anchor σ z).Eh.bank.coef i j
+    ((actualExplicitMasterClassWickShapeJan02 anchor σ z).Eh.shape i j q)‖*
+      WMaster.Eh.bank.weight i j q≤p.Eh i j q
+
+def actualExplicitMasterNinePriceOnChartJan02(anchor:Key)(σ:Signature)
+    (p:ActualOldWickPrimitivePrice432 WMaster)(R:ActualExplicitMasterNinePriceReceiptJan02 anchor σ p)
+    (z:(Aσ anchor σ).used→ℝ):ActualOldWickPriceOnChart432
+      (W':=actualExplicitMasterClassWickJan02 anchor σ z) p:=
+  let H:=actualExplicitMasterClassWickShapeJan02 anchor σ z
+  ⟨actualOldPrimitiveWeightedPriceBound432 H.plus p.Pplus R.plusNonneg R.plusWeight (R.plusCap z),
+    actualOldPrimitiveWeightedPriceBound432 H.J p.J R.JNonneg R.JWeight (R.JCap z),
+    actualOldPrimitiveWeightedPriceBound432 H.minus p.Pminus R.minusNonneg R.minusWeight (R.minusCap z),
+    actualOldPrimitiveWeightedPriceBound432 H.P p.P R.PNonneg R.PWeight (R.PCap z),
+    actualOldPrimitiveWeightedPriceBound432 H.Pc p.Pc R.PcNonneg R.PcWeight (R.PcCap z),
+    actualOldPrimitiveWeightedPriceBound432 H.M0 p.M0 R.MNonneg R.MWeight (R.MCap z),
+    actualOldPrimitiveWeightedPriceBound432 H.Mc p.Mc R.McNonneg R.McWeight (R.McCap z),
+    actualOldPrimitiveWeightedPriceBound432 H.Ep p.Ep R.EpNonneg R.EpWeight (R.EpCap z),
+    actualOldPrimitiveWeightedPriceBound432 H.Eh p.Eh R.EhNonneg R.EhWeight (R.EhCap z)⟩
+
+/-- No extra independent O/C envelope. Exact original composite
+shape is inherited recursively from the same primitive shape
+by the SAME multiplication, transpose, continuation and half
+orientation operations on each path. -/
+theorem actualExplicitMasterOpenPriceBoundJan02(anchor:Key)(σ:Signature)
+    (p:ActualOldWickPrimitivePrice432 WMaster)(R:ActualExplicitMasterNinePriceReceiptJan02 anchor σ p)
+    (z:(Aσ anchor σ).used→ℝ)(i j q):
+    ‖(actualOldResolvedOpen432 N M (actualExplicitMasterClassWickJan02 anchor σ z)).bank.coef i j
+      ((actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalOpen.shape i j q)‖≤p.wo i j q:=by
+  apply (actualExplicitMasterNinePriceOnChartJan02 anchor σ p R z).wo_dominates
+    (actualExplicitMasterClassWickShapeJan02 anchor σ z)
+  intro i j q
+  rfl
+
+theorem actualExplicitMasterPairPriceBoundJan02(anchor:Key)(σ:Signature)
+    (p:ActualOldWickPrimitivePrice432 WMaster)(R:ActualExplicitMasterNinePriceReceiptJan02 anchor σ p)
+    (z:(Aσ anchor σ).used→ℝ)(i j q):
+    ‖(actualOldResolvedPair432 N M (actualExplicitMasterClassWickJan02 anchor σ z)).bank.coef i j
+      ((actualExplicitMasterClassWickShapeJan02 anchor σ z).physicalPair.shape i j q)‖≤p.wp i j q:=by
+  apply (actualExplicitMasterNinePriceOnChartJan02 anchor σ p R z).wp_dominates
+    (actualExplicitMasterClassWickShapeJan02 anchor σ z)
+  intro i j q
+  rfl
 
 def actualExplicitMasterClassPhysicalGraphJan02(anchor:Key)(σ:Signature):=
   actualOldNativeCoarseHeldPath432 M C.cutC
@@ -3315,6 +3886,89 @@ theorem actualExplicitMasterLocalPointLwCountJan02(anchor:Key)(σ:Signature)(p:G
   exact actualExplicitOriginalSingletonRowsJan02 ()
     (actualExplicitMasterLocalPointWordsTotalJan02 anchor σ p z).reverse
 
+/-- Uniform comparison price is the product of literal
+numbered regional primitive-derived prices, not the
+pointwise norm of the physical row. The actual one chosen
+word and its raw/CAR order stay unchanged. -/
+def actualExplicitMasterLocalRegionPriceJan02(σ:Signature)(p:GB):ℝ:=
+  (((List.finRange regionsM.reverse.length).filter
+      (fun i=>globalRegionKey (regionsM.reverse.get i).1∈σ.members)).map fun i=>
+    regionPrice (revRegion i) (actualExplicitMasterRegionOrdinalTotalJan02 p i)).prod
+
+def actualExplicitMasterClassPricedPointWordsJan02(anchor:Key)(σ:Signature)(p:GB)
+    (hprice:∀j i z,‖(actualExplicitMasterClassRegionWordJan02 anchor σ j i z).term.1‖≤regionPrice j i)
+    (z:(Aσ anchor σ).used→ℝ):
+    List (ActualOldPricedNumberedWord432 (Slot N.val) Read Unit):=
+  (((List.finRange regionsM.reverse.length).filter
+      (fun i=>globalRegionKey (regionsM.reverse.get i).1∈σ.members)).map fun i=>
+    let w:=actualExplicitMasterClassRegionWordJan02 anchor σ (revRegion i)
+      (actualExplicitMasterRegionOrdinalTotalJan02 p i) z
+    ⟨fun _=>w,w.term.2,fun _=>rfl,
+      regionPrice (revRegion i) (actualExplicitMasterRegionOrdinalTotalJan02 p i),
+      fun _=>hprice (revRegion i) (actualExplicitMasterRegionOrdinalTotalJan02 p i) z⟩).reverse
+
+theorem actualExplicitMasterClassPricedWordSameJan02(anchor:Key)(σ:Signature)(p:GB)
+    (hprice:∀j i z,‖(actualExplicitMasterClassRegionWordJan02 anchor σ j i z).term.1‖≤regionPrice j i)
+    (z:(Aσ anchor σ).used→ℝ):
+    (actualExplicitMasterClassPricedPointWordsJan02 anchor σ p hprice z).map (fun w=>w.word ())=
+      (actualExplicitMasterLocalPointWordsTotalJan02 anchor σ p z).map (fun w=>w.word ()):=by
+  simp [actualExplicitMasterClassPricedPointWordsJan02,
+    actualExplicitMasterLocalPointWordsTotalJan02,List.map_reverse,List.map_map,Function.comp_def]
+
+def actualExplicitMasterLocalPricedLwJan02(anchor:Key)(σ:Signature)(p:GB)
+    (hprice:∀j i z,‖(actualExplicitMasterClassRegionWordJan02 anchor σ j i z).term.1‖≤regionPrice j i)
+    (z:(Aσ anchor σ).used→ℝ):=
+  actualOldDressedCommonChartWords432 (N:=N)(M:=M) ()
+    ((actualExplicitMasterClassPricedPointWordsJan02 anchor σ p hprice z).map (fun w=>[w]))
+
+theorem actualExplicitMasterLocalPricedCountJan02(anchor:Key)(σ:Signature)(p:GB)
+    (hprice:∀j i z,‖(actualExplicitMasterClassRegionWordJan02 anchor σ j i z).term.1‖≤regionPrice j i)
+    (z:(Aσ anchor σ).used→ℝ):
+    (actualExplicitMasterLocalPricedLwJan02 anchor σ p hprice z).count=1:=by
+  unfold actualExplicitMasterLocalPricedLwJan02 actualOldDressedCommonChartWords432
+  rw [←List.map_reverse]
+  exact actualExplicitOriginalSingletonRowsJan02 ()
+    (actualExplicitMasterClassPricedPointWordsJan02 anchor σ p hprice z).reverse
+
+/-- Price on a singleton chronological original word roster is
+the exact product of its selected original region prices. -/
+theorem actualExplicitMasterLocalPricedLwPriceJan02(anchor:Key)(σ:Signature)(p:GB)
+    (hprice:∀j i z,‖(actualExplicitMasterClassRegionWordJan02 anchor σ j i z).term.1‖≤regionPrice j i)
+    (z:(Aσ anchor σ).used→ℝ)(j:Fin (actualExplicitMasterLocalPricedLwJan02 anchor σ p hprice z).count):
+    (actualExplicitMasterLocalPricedLwJan02 anchor σ p hprice z).price j=
+      actualExplicitMasterLocalRegionPriceJan02 σ p:=by
+  unfold actualExplicitMasterLocalPricedLwJan02 actualOldDressedCommonChartWords432
+    actualExplicitMasterClassPricedPointWordsJan02 actualExplicitMasterLocalRegionPriceJan02
+  rw [←List.map_reverse,List.reverse_reverse]
+  generalize (((List.finRange regionsM.reverse.length).filter
+      (fun i=>globalRegionKey (regionsM.reverse.get i).1∈σ.members)))=l at *
+  induction l with
+  | nil=>rfl
+  | cons i l ih=>
+    simp only [List.map_cons,actualOldPricedDuhamelExpansion432,List.singleton_flatMap,
+      List.get_map,actualOldPricedWordJoin432,List.prod_cons]
+    rw [ih]
+
+/-- Selected numerical word unchanged by replacing the
+artificial pointwise price field with the derived region price. -/
+theorem actualExplicitMasterLocalPricedWordEqJan02(anchor:Key)(σ:Signature)(p:GB)
+    (hprice:∀j i z,‖(actualExplicitMasterClassRegionWordJan02 anchor σ j i z).term.1‖≤regionPrice j i)
+    (z:(Aσ anchor σ).used→ℝ):
+    let A:=actualExplicitMasterLocalPricedLwJan02 anchor σ p hprice z
+    let B:=actualExplicitMasterLocalPointLwTotalJan02 anchor σ p z
+    A.word ⟨0,by rw [actualExplicitMasterLocalPricedCountJan02];decide⟩ ()=
+      B.word ⟨0,by rw [actualExplicitMasterLocalPointLwCountJan02];decide⟩ ():=by
+  have ha:=actualOldDressedCommonChartWords_read432 (N:=N)(M:=M) () ()
+    ((actualExplicitMasterClassPricedPointWordsJan02 anchor σ p hprice z).map (fun w=>[w]))
+  have hb:=actualOldDressedCommonChartWords_read432 (N:=N)(M:=M) () ()
+    ((actualExplicitMasterLocalPointWordsTotalJan02 anchor σ p z).map (fun w=>[w]))
+  have he:=actualExplicitMasterClassPricedWordSameJan02 anchor σ p hprice z
+  simp only [List.map_map,Function.comp_def,List.map_singleton] at ha hb
+  have h:=ha.trans (by rw [he]; exact hb.symm)
+  have h0:=congrArg (fun l=>l[0]?) h
+  simpa [actualExplicitMasterLocalPricedLwJan02,actualExplicitMasterLocalPointLwTotalJan02,
+    List.getElem?_ofFn] using h0
+
 def actualExplicitMasterLocalAbsPathLabelsJan02(anchor:Key)(σ:Signature)(p:GB):=
   (MasterProjection p σ).flatMap (fun t=>t.source.assignment)
 
@@ -3365,6 +4019,32 @@ def actualExplicitMasterLocalPhysicalPostJan02(anchor:Key)(σ:Signature)
   actualExplicitProjectedPostProductJan02
     (actualExplicitMasterClassPostGraphJan02 anchor σ) (actualExplicitMasterClassPostScalarJan02 anchor σ)
     mult Bset Kset O globalOrder σ.members z
+
+/-- Original actual selected D/SL exterior basis envelope.
+The selected member list and post branch are literally the
+same ones as the numeric physical product. Price excludes
+the original factorial and current owner/ratio/base. -/
+def actualExplicitMasterPostBasisPriceJan02(anchor:Key)(σ:Signature)
+    (dp:ActualPostGraphKey DMn.shape→ℝ)(sp:ActualClosedScalarKey SLMn.shape→ℝ):
+    Finset (SignedSlot NS)→ℝ:=
+  actualOldSelectedPostBasisPrice432
+    (actualExplicitMasterClassPostGraphJan02 anchor σ)
+    (actualExplicitMasterClassPostScalarJan02 anchor σ) 1 dp sp
+    ((globalOrder.filter (fun k=>k∈σ.members)).map
+      (actualOldSelectedPostRoleOfKey432
+        (actualExplicitMasterClassPostGraphJan02 anchor σ)
+        (actualExplicitMasterClassPostScalarJan02 anchor σ) mult Bset Kset O))
+
+theorem actualExplicitMasterPostBasisPriceBoundJan02(anchor:Key)(σ:Signature)
+    (dp:ActualPostGraphKey DMn.shape→ℝ)(sp:ActualClosedScalarKey SLMn.shape→ℝ)
+    (hd:∀z r,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤dp r)
+    (hs:∀z r,‖(actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z r.1 r.1 r.2‖≤sp r)
+    (z:(Aσ anchor σ).used→ℝ)(B:Finset (SignedSlot NS)):
+    ‖actualOutputCoefficient B (actualExplicitMasterLocalPhysicalPostJan02 anchor σ z)‖≤
+      actualExplicitMasterPostBasisPriceJan02 anchor σ dp sp B:=by
+  unfold actualExplicitMasterLocalPhysicalPostJan02 actualExplicitProjectedPostProductJan02
+    actualExplicitMasterPostBasisPriceJan02
+  exact actualOldSelectedPostBasisPrice_bound432 _ _ 1 dp sp hd hs z _ B
 
 local notation "LocalRoles" σ=>(globalOrder.filter (fun k=>k∈σ.members)).filterMap
   (actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O)
@@ -3434,7 +4114,7 @@ theorem actualExplicitMasterGlobalBranchValidJan02(p:GB)(hp:(GlobalTable p).tabl
   exact actualExplicitCompleteGlobalBranchValidJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
     masterRead0 globalOrder WMaster () regionsM globalRegionKey MasterMandatory MasterOptional
     (MasterPriorOrbitOf p) (MasterPriorWithOrbitSupport p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p)) wMaster
-    rGraphMaster rScalarMaster (fun k=>globalReads k++actualExplicitMasterCQueryReadsJan02 k++MasterScalarRootRead k++
+    rGraphMaster rScalarMaster (fun k=>globalReads k++MasterExponentRootRead k++actualExplicitMasterCQueryReadsJan02 k++MasterScalarRootRead k++
       MasterWholeSiteReads p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k)
     globalRaw globalCoarse priorRead MasterComparisonRead RF RC C.forest xiF xiC cF cC
     (fun _ _ _ _ _ _ _=>globalAdmitted p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2)
@@ -3971,7 +4651,7 @@ same-site physical-type dependencies from its own component,
 never an independent numerical callback. -/
 def actualExplicitMasterTraceCompleteReadJan02(k:Key)(tr:Trace)(orbit:List Read)
     (P:Packet):List Read:=
-  globalReads k++actualExplicitMasterCQueryReadsJan02 k++MasterScalarRootRead k++
+  globalReads k++MasterExponentRootRead k++actualExplicitMasterCQueryReadsJan02 k++MasterScalarRootRead k++
   actualExplicitMasterTraceGeometryReadsJan02 k tr++orbit++
   (P.raw.toList.map ActualOldPhysicalRead432.raw)++
   actualOldSelectedPostRoleReads432 DMn SLMn rGraphMaster rScalarMaster
@@ -5165,6 +5845,87 @@ theorem actualExplicitMasterCompanionArgsExactJan02(anchor:Key)(σ:Signature)
     certifySelectedPriorGuardJan02,actualLocalNumericRecipeJan02,he,
     explicitWholeSiteRecipeJan02,actualOldWholeSiteActualRegularInputs432]
 
+/- Insert after actualExplicitMasterTraceCompleteReadEqJan02 in
+fresh master with patch_actual_exponent_roots.py applied.
+Source-only direct tokens, exact original actual key graph.
+Actual physical priorQSupport and anchor are original emitter data. -/
+
+theorem actualExplicitMasterExponentReadInCompleteJan02(p:GB)(k:Key)(v:Read)
+    (hp:(GlobalTable p).table.admissible)(hv:v∈MasterExponentRootRead k)
+    (hNames:Function.Injective regionNames):
+    v∈(GlobalTable p).keyRead k:=by
+  have h0:=actualExplicitMasterGlobalBranchValidJan02 p hp
+  have hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hp
+    split at hp
+    · exact hp.2
+    · exact False.elim hp
+  rw [actualExplicitMasterTraceCompleteReadEqJan02 p k h0 hm hNames]
+  unfold actualExplicitMasterTraceCompleteReadJan02
+  simp [hv]
+
+local notation "Ex" => ActualStageExponentKey DMn.shape SLMn.shape E
+local notation "copyKey" e i => actualIncomingCopyKey mult Bset Kset O e i
+theorem actualExplicitMasterPriorRootActualSupportJan02(e:E)(i:Fin(mult (.inl e))):
+    priorEAnchor e∈globalOriginalESupport (copyKey (.inl e) i) ():=by
+  simpa [actualExplicitMasterOriginalESupportJan02,actualIncomingCopyKey] using
+    priorEAnchorMem e (Nat.zero_lt_of_lt i.isLt)
+
+local notation "rootCompGraph" p =>
+  actualProjectedDecoratedComponents N M C.gaugeStep.L C.cutF
+    (fun k=>actualOldOrdinaryProjectedGraphAdapter432 C.cutF ((GlobalTable p).table.decorated k))
+
+theorem actualExplicitMasterSameExponentCopyJoinJan02(p:GB)
+    (hp:(GlobalTable p).table.admissible)(hNames:Function.Injective regionNames)
+    (e:Ex)(i j:Fin(mult e)):
+    (rootCompGraph p).Reachable (copyKey e i) (copyKey e j):=by
+  classical
+  cases e with
+  | inl e=>
+    apply actualExplicitGlobalSharedFineSiteJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) hp _ _ (priorEAnchor e)
+    · exact actualExplicitMasterExponentReadInCompleteJan02 p _ _ hp
+        (by simp [actualExplicitMasterExponentRootJan02,actualIncomingCopyKey]) hNames
+    · exact actualExplicitMasterExponentReadInCompleteJan02 p _ _ hp
+        (by simp [actualExplicitMasterExponentRootJan02,actualIncomingCopyKey]) hNames
+  | inr e=>
+    cases e with
+    | inl d=>
+      apply actualExplicitGlobalSharedCoarseSiteJan02 DMn SLMn mult sites r Kset O
+        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) hp _ _ d.1.1
+      · exact actualExplicitMasterExponentReadInCompleteJan02 p _ _ hp
+          (by simp [actualExplicitMasterExponentRootJan02,actualIncomingCopyKey]) hNames
+      · exact actualExplicitMasterExponentReadInCompleteJan02 p _ _ hp
+          (by simp [actualExplicitMasterExponentRootJan02,actualIncomingCopyKey]) hNames
+    | inr s=>
+      apply actualExplicitGlobalSharedCoarseSiteJan02 DMn SLMn mult sites r Kset O
+        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) hp _ _ s.1.1
+      · exact actualExplicitMasterExponentReadInCompleteJan02 p _ _ hp
+          (by simp [actualExplicitMasterExponentRootJan02,actualIncomingCopyKey]) hNames
+      · exact actualExplicitMasterExponentReadInCompleteJan02 p _ _ hp
+          (by simp [actualExplicitMasterExponentRootJan02,actualIncomingCopyKey]) hNames
+
+theorem actualExplicitMasterExponentAllOrZeroJan02(p:GB)
+    (hp:(GlobalTable p).table.admissible)(hNames:Function.Injective regionNames)
+    (anchor:Key)(e:Ex)(i j:Fin(mult e)):
+    copyKey e i∈actualExplicitGlobalComponentKeysJan02 DMn SLMn mult sites r Kset O
+        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor ↔
+      copyKey e j∈actualExplicitGlobalComponentKeysJan02 DMn SLMn mult sites r Kset O
+        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor:=by
+  have h:=actualExplicitMasterSameExponentCopyJoinJan02 p hp hNames e i j
+  unfold actualExplicitGlobalComponentKeysJan02 actualOldLaterBranchComponent432 actualPhysicalComponentOf
+  rw [actualSelectedGasComponent_mem,actualSelectedGasComponent_mem]
+  exact ⟨fun hi=>hi.trans h,fun hj=>hj.trans h.symm⟩
+
+/- Consequently the existing actualIncomingCountAt has all-or-zero
+value and the actual complete first exponent divisor product is
+exactly the global factorial. In the projected term LocalDiv,
+the local ordered-key count agrees with actualIncomingCountAt
+because globalOrder.Nodup and hAll give exactly one selected key
+for every member of the actual type of exponent copies of e.
+Do not import a second factorial or outer embedding multiplicity.
+-/
+
 /-- Positive prior role envelope on the literal same class
 raw field. Actual prior emitted occurrence sums, not a new
 coefficient oracle or a norm evaluated at some unrelated U. -/
@@ -5216,6 +5977,97 @@ theorem actualExplicitMasterGuardedPriorRolePriceBoundJan02(anchor:Key)(σ:Signa
       · intro a ha
         exact (by first | exact (hχhard _ _).2 | exact (hχint _ _).2)
 
+/-- Literal assigned positive price from original selected
+Wick path grammar, true previous role prices, actual region
+product and original post D/SL basis envelope. Its primitive
+price functions are the actual same-class donor receipts.
+Nothing is priced by an aggregated signed coefficient. -/
+def actualExplicitMasterLocalAssignedPositiveEnvelopeJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (wp0:ActualOldWickPrimitivePrice432 WMaster)
+    (dp:ActualPostGraphKey DMn.shape→ℝ)(sp:ActualClosedScalarKey SLMn.shape→ℝ)
+    (z:(Aσ anchor σ).used→ℝ)(out:Finset (SignedSlot NS)):ℝ:=
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  let A:=actualExplicitMasterLocalIncomingBasisJan02 anchor σ p
+  let B:=actualExplicitMasterLocalComparisonBasisJan02 anchor σ p
+  let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp
+  let I:=ActualExplicitProvenanceChainFiberJan02.basisUnion
+    ((actualExplicitMasterLocalFirstTraceJan02 anchor σ p).map (fun t=>t.2.2))
+  let cS:=actualExplicitMasterLocalMarkChainJan02 anchor σ p
+  let bS:=actualExplicitMasterLocalBasisChainJan02 anchor σ p
+  let prices:=(LocalRoles σ).map (actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ z)
+  let Lw:=actualExplicitMasterLocalPointLwTotalJan02 anchor σ p z
+  let j:Fin Lw.count:=⟨0,by rw [actualExplicitMasterLocalPointLwCountJan02];decide⟩
+  actualOldLaterNextBasisEnvelope432 WMaster A B 1
+    (actualOldInheritedChosenProvenancePrice432 prices I cS A bS)
+    (actualExplicitMasterLocalRegionPriceJan02 σ p*
+      ‖actualOutputCoefficient B (actualComparisonCanonicalSymbol (Lw.raw j))‖)
+    ‖LocalDiv anchor σ‖ (actualExplicitMasterPostBasisPriceJan02 anchor σ dp sp)
+    wp0.wo wp0.wp d out
+
+theorem actualExplicitMasterAssignedPriceBoundJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (wp0:ActualOldWickPrimitivePrice432 WMaster)
+    (Wcap:ActualExplicitMasterNinePriceReceiptJan02 anchor σ wp0)
+    (dp:ActualPostGraphKey DMn.shape→ℝ)(sp:ActualClosedScalarKey SLMn.shape→ℝ)
+    (hd:∀z r,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤dp r)
+    (hs:∀z r,‖(actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z r.1 r.1 r.2‖≤sp r)
+    (hregion:∀j i z,‖(actualExplicitMasterClassRegionWordJan02 anchor σ j i z).term.1‖≤regionPrice j i)
+    (χhard χint:Link N.val→ℝ→ℝ)
+    (hχhard:∀e x,0≤χhard e x∧χhard e x≤1)
+    (hχint:∀e x,0≤χint e x∧χint e x≤1)
+    (margin:∀e z,(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).remote e=true→
+      actualOldOccupiedIntProduct432 (Aσ anchor σ) χint
+        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Eint e) z≠0→
+      actualOldOccupiedIncomingGood432 ((Aσ anchor σ).rawNative z) v.t
+        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).ESupport e)=true∧
+      actualOldOccupiedHardProduct432 (Aσ anchor σ) χhard
+        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Ehard e) z=1)
+    (odd:Mark→Bool)(out:Finset (SignedSlot NS))(z:(Aσ anchor σ).used→ℝ):
+    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+    let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+    let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp
+    ‖actualExplicitMasterLocalAssignedAtJan02 anchor σ p hp χhard χint margin odd out d z‖≤
+      actualExplicitMasterLocalAssignedPositiveEnvelopeJan02 anchor σ ls wp0 dp sp z out:=by
+  classical
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  let Wz:=actualExplicitMasterClassWickJan02 anchor σ z
+  let H:=actualExplicitMasterClassWickShapeJan02 anchor σ z
+  let Lw:=actualExplicitMasterLocalPricedLwJan02 anchor σ p hregion z
+  let j:Fin Lw.count:=⟨0,by rw [actualExplicitMasterLocalPricedCountJan02];decide⟩
+  let pri:=actualOldOccupiedPhysicalGuardedPrior432 (Aσ anchor σ) (fun e:E=>mult (.inl e))
+    (actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls) v.t χhard χint margin P z
+  let prices:=(LocalRoles σ).map (actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ z)
+  have hP:∀role I B,‖actualOutputCoefficient B (actualOldLaterPhysicalRoleEntry432
+    DMn.shape SLMn.shape mult pri role I)‖≤actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ z role I B:=
+    actualExplicitMasterGuardedPriorRolePriceBoundJan02 anchor σ ls χhard χint hχhard hχint margin z
+  have hcap:=actualOldLaterProvenanceAssignedRead_bound432 DMn.shape SLMn.shape mult
+    (LocalRoles σ) WMaster (fun _:Unit=>Wz) (fun _ _=>False)
+    (fun _=>H.physicalOpen) (fun _=>H.physicalPair) Lw (fun _ _ _ _ _=>pri) odd 1 one_pos
+    (fun _=>LocalDiv anchor σ) (fun _=>actualExplicitMasterLocalPhysicalPostJan02 anchor σ z)
+    prices (by simp [prices]) (fun _ _ _ _ _ _ i I B=>by simpa [prices,List.get_map] using hP ((LocalRoles σ).get i) I B)
+    ‖LocalDiv anchor σ‖ (actualExplicitMasterPostBasisPriceJan02 anchor σ dp sp)
+    (fun _=>le_rfl) (fun _ B=>actualExplicitMasterPostBasisPriceBoundJan02 anchor σ dp sp hd hs z B)
+    wp0.wo wp0.wp (fun _=>actualExplicitMasterOpenPriceBoundJan02 anchor σ wp0 Wcap z)
+    (fun _=>actualExplicitMasterPairPriceBoundJan02 anchor σ wp0 Wcap z)
+    (ActualExplicitProvenanceChainFiberJan02.basisUnion
+      ((actualExplicitMasterLocalFirstTraceJan02 anchor σ p).map (fun t=>t.2.2)))
+    (actualExplicitMasterLocalMarkChainJan02 anchor σ p) out () j
+    (actualExplicitMasterLocalIncomingBasisJan02 anchor σ p)
+    (actualExplicitMasterLocalComparisonBasisJan02 anchor σ p)
+    (actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp)
+    (actualExplicitMasterLocalBasisChainJan02 anchor σ p)
+  -- The genuine selected word is unchanged, with a better
+  -- proof-only price. The actual coefficient does not read price.
+  unfold actualExplicitMasterLocalAssignedAtJan02 actualExplicitMasterLocalAssignedPositiveEnvelopeJan02
+  unfold actualOldLaterProvenanceAssignedRead432 actualOldLaterProvenanceAssignedScalar432 at hcap ⊢
+  rw [actualExplicitMasterLocalPricedWordEqJan02 anchor σ p hregion z] at hcap
+  rw [actualExplicitMasterLocalPricedLwPriceJan02 anchor σ p hregion z j] at hcap
+  simp only [Lw.rawEq j ()] at hcap
+  exact hcap
+
 /-- The actual selected original class coefficient before its
 one Gaussian marginal. The margin is exactly original Lemma
 10.8's complete remote guard implication on the same Aσ;
@@ -5241,6 +6093,83 @@ def actualExplicitMasterLocalWeightedAtJan02(anchor:Key)(σ:Signature)
   actualExplicitMasterLocalAssignedAtJan02 anchor σ p hp χhard χint margin odd out d z*
     actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls
       (actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χhard χout CL dout χrare) (fun _=>1) z
+
+/-- Put the actual assigned source into the existing scalar
+receiver's score slot by commutative reassociation only.
+This is not a new physical score, density or normalization.
+The local prior factor and rare prefix are still each once. -/
+theorem actualExplicitMasterLocalWeightedAsOwnerScoreJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard χint χrare:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (margin:∀e z,(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).remote e=true→
+      actualOldOccupiedIntProduct432 (Aσ anchor σ) χint
+        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Eint e) z≠0→
+      actualOldOccupiedIncomingGood432 ((Aσ anchor σ).rawNative z) v.t
+        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).ESupport e)=true∧
+      actualOldOccupiedHardProduct432 (Aσ anchor σ) χhard
+        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Ehard e) z=1)
+    (odd:Mark→Bool)(out:Finset (SignedSlot NS))(z:(Aσ anchor σ).used→ℝ):
+    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+    let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+    let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp
+    actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χhard χint χrare χout CL dout margin odd out z=
+      actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls
+        (actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χhard χout CL dout χrare)
+        (actualExplicitMasterLocalAssignedAtJan02 anchor σ p hp χhard χint margin odd out d) z:=by
+  unfold actualExplicitMasterLocalWeightedAtJan02 actualExplicitMasterLocalOwnerRatioBaseWeightJan02
+    actualOldReverseLocalOwnerScalarWeight432
+  simp only [mul_one]
+  exact mul_comm _ _
+
+/-- The actual local nonratio base price is a product over
+the actual selected nonratio optional labels, with rare
+factor ≤1. Ratio labels are NOT multiplied again. -/
+def actualExplicitMasterLocalBasePriceJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (vprice:LocalOpt anchor σ ls→ℝ):ℝ:=
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  ∏q∈actualOldGammaNonRatioOptional432 sites r mult Kset O C.gaugeStep.L C.cutF
+    (GlobalTable p).table.decorated (actualExplicitMasterReboundComponentJan02 anchor σ ls)
+    (actualExplicitGlobalMasterLocalRatioKeyJan02 σ),
+      if h:q∈LocalOpt anchor σ ls then vprice ⟨q,h⟩ else 0
+
+theorem actualExplicitMasterLocalBasePriceBoundJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard χrare:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (vprice:LocalOpt anchor σ ls→ℝ)
+    (hcurrent:∀q z,‖actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χhard χout CL dout q z‖≤vprice q)
+    (hrare:∀z e,0≤actualExplicitPhysicalRareProfileJan02 (Aσ anchor σ) χrare z e∧
+      actualExplicitPhysicalRareProfileJan02 (Aσ anchor σ) χrare z e≤1)
+    (z:(Aσ anchor σ).used→ℝ):
+    ‖actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χhard χout CL dout χrare z‖≤
+      actualExplicitMasterLocalBasePriceJan02 anchor σ ls vprice:=by
+  classical
+  unfold actualExplicitMasterLocalDirectBaseJan02 actualOldGammaNonRatioBase432
+    actualExplicitMasterLocalBasePriceJan02
+  rw [norm_mul]
+  have hR:=actualExplicitMasterLocalRareCapJan02 anchor σ
+    (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls) χrare z (hrare z)
+  rw [Complex.norm_real,Real.norm_eq_abs,abs_of_nonneg hR.1]
+  apply (mul_le_of_le_one_right (norm_nonneg _) hR.2).trans
+  rw [norm_prod]
+  apply Finset.prod_le_prod
+  · intro q hq
+    exact norm_nonneg _
+  · intro q hq
+    split <;> simp_all [hcurrent]
+
+theorem actualExplicitMasterLocalBaseRareSupportJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard χrare:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (z:(Aσ anchor σ).used→ℝ)(e:Link N.val)
+    (he:e∈actualExplicitMasterRareLinkSetJan02 σ
+      (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls))
+    (h:actualExplicitPhysicalRareProfileJan02 (Aσ anchor σ) χrare z e=1):
+    actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χhard χout CL dout χrare z=0:=by
+  unfold actualExplicitMasterLocalDirectBaseJan02 actualOldGammaNonRatioBase432
+  rw [actualExplicitMasterLocalRarePlateauZeroJan02 anchor σ
+    (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls) χrare z e he h]
+  simp
 
 -- Choose actual original smooth shape and fixed small-noise
 -- margins before the stage fit. The actual standardized scale
