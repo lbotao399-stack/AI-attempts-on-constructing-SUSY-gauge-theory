@@ -1,0 +1,107 @@
+/- Current actual master context, after all-I and actual shared
+exponent-root patch and exact local source projection. Source-only.
+This canonical record type does NOT depend on mult, Kset or O
+except via the fixed actual primitive path/source types. The actual
+primary seed/repair/sample sector is fixed during this construction.
+Do not merge different physical primary sectors merely by equality
+of a numerical value. -/
+
+abbrev ActualIntrinsicMasterKeyJan02:Type:=
+  Owner⊕(K⊕(Optional⊕(ActualStageExponentKey DMn.shape SLMn.shape E×ℕ)))
+local notation "IntrinsicKey"=>ActualIntrinsicMasterKeyJan02
+def actualIntrinsicMasterKeyJan02(k:Key):IntrinsicKey:=
+  match k.val with
+  | .inl b=>.inl b
+  | .inr (.inl q)=>.inr (.inl q)
+  | .inr (.inr (.inl q))=>.inr (.inr (.inl q))
+  | .inr (.inr (.inr ⟨e,i⟩))=>.inr (.inr (.inr (e,i.val)))
+
+/- For a fixed original selected stage, this map is injective:
+   nested sum constructors retain their branch and exact physical
+   label; the exponent branch equality gives e=e' and i.val=i'.val,
+   hence i=i' by Fin.ext after transporting e. The subtype membership
+   proof is irrelevant. Across stages it intentionally forgets only
+   the outside multiplicity and original selected-subtype membership. -/
+
+def actualIntrinsicMasterPriorAtJan02(t:ℕ×Bs×Finset Mark):
+    Option (IntrinsicKey×Bs×Finset Mark):=
+  if h:t.1<GlobalRoles.length then
+    some (actualIntrinsicMasterKeyJan02
+      (actualOldPregraphIndexedRoleGasKey432 DMn.shape SLMn.shape mult Bset Kset O
+        globalOrder ⟨t.1,h⟩),t.2)
+  else none
+
+def actualIntrinsicMasterRegionAtJan02(t:ℕ×ℕ):Option (Region×ℕ):=
+  if h:t.1<regionsM.reverse.length then
+    some ((regionsM.reverse.get ⟨t.1,h⟩).1,t.2)
+  else none
+
+structure ActualOutsideFreeMasterTraceJan02 where
+  key:IntrinsicKey
+  prior:List (IntrinsicKey×Bs×Finset Mark)
+  regions:List (Region×ℕ)
+  assignment:List (ActualExplicitAbsoluteSlotLabelJan02
+    (actualOldResolvedOpen432 N M WMaster).bank
+    (actualOldResolvedPair432 N M WMaster).bank)
+  Evariant:Option (Bool×Option ℕ)
+  defaultRepresentative:Option ℕ
+  guard:ActualExplicitLocalGuardTraceJan02 (Site N.val) (Link N.val)
+  read:List Read
+  raw:Finset (Link N.val)
+  coarse:Finset (Link M.val)
+  z:Finset Act
+  decorated:ActualOrdinaryDecoratedRead N.val M.val
+  selectedIncidence:List Read
+  rawComparisonIncidence:List Read
+
+/-- Literal actual source projection, with true original numbered
+roles decoded to physical key descriptors. First mark/basis groups
+and selected regions remain in their original local order. The
+actual admissible trace ensures filterMap drops NO real role or
+region; malformed ordinals are never treated as valid source. -/
+def actualOutsideFreeMasterEntryJan02(k:ActualExplicitLocalSourceKeyJan02
+    (I:=Act)(Source:=Trace) DMn SLMn mult sites r Kset O):
+    ActualOutsideFreeMasterTraceJan02 where
+  key:=actualIntrinsicMasterKeyJan02 k.key
+  prior:=k.source.prior.filterMap actualIntrinsicMasterPriorAtJan02
+  regions:=k.source.regions.filterMap actualIntrinsicMasterRegionAtJan02
+  assignment:=k.source.assignment
+  Evariant:=k.source.Evariant
+  defaultRepresentative:=k.source.defaultRepresentative
+  guard:=k.source.guard
+  read:=k.read
+  raw:=k.raw
+  coarse:=k.coarse
+  z:=k.z
+  decorated:=k.decorated
+  selectedIncidence:=k.selectedIncidence
+  rawComparisonIncidence:=k.rawComparisonIncidence
+
+def actualOutsideFreeMasterTraceJan02(p:GB)(σ:Signature):
+    List ActualOutsideFreeMasterTraceJan02:=
+  (MasterProjection p σ).map actualOutsideFreeMasterEntryJan02
+
+/- The correct canonical local activity additionally retains the
+complete actual projected support σ.support, exact final assigned
+D, and literal physical class read set. Its canonical label omits
+global anchor name: first real intrinsic local key (in one fixed
+fresh physical ordering) is its local enumeration ticket.
+For an actual exponent key present, all its copies are in this
+component (previous source proof); the local number of this
+exponent is its complete global n_e and its intrinsic i values are
+unchanged. For O/K use actual selected physical labels. No global
+complement is retained.
+
+Use one fixed total order on IntrinsicKey before the fresh stage
+construction, then order the actual finite selected Key roster by
+that pullback. Its restriction to a component depends only on
+the intrinsic local keys; arbitrary changes of absolute global
+ordinals no longer affect the relative local order. This is a
+fresh choice, not a retroactive permutation of an already fitted
+physical family.
+
+The absolute physical matching assignment and external shuffle
+receive the actual transported complete ordering. No reordering
+of individual raw Wick slots is allowed; the original complete
+even bank is the reason whole exponent block ordering can be
+changed before the fit. -/
