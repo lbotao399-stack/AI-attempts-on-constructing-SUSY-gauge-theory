@@ -8,6 +8,9 @@ is assumed. Both steps remain open.
 
 [Reflection](Reflection.md) covers the physical crossing, mixed field
 products, the mass derivative and the connected boundary estimate.
+[BroadCriterion.lean](BroadCriterion.lean) gives a
+[conditional result for fixed or increasing periods](Reflection.md#fixed-periods-and-overlapping-time-projections)
+on separated insertions, allowing overlapping time projections.
 
 [The chiral source](ChiralMass.md) treats all mass orders, the axial
 selection rule, and the unresolved uniform bounds.

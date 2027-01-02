@@ -477,3 +477,67 @@ bound on both parity blocks throughout the interpolation. The ordered
 family itself supplies the uniform absolute weight estimate. The
 averaged Schwinger conclusion additionally uses fixed-test convergence,
 a diverging period and a vanishing orientation error.
+
+## Fixed periods and overlapping time projections
+
+[BroadCriterion.lean](BroadCriterion.lean) proves a second implication,
+`broad_separated_nonneg`, with different inputs. Each positive-half word
+can have arbitrary rank, including zero. Its compact smooth profile is
+supported on tuples of distinct four-dimensional positions with time
+coordinates in $(0,R]$. There is no strict time ordering. The aperture
+condition is $N a\ge 2R+\delta$ eventually, for some $\delta>0$.
+This permits a fixed physical period as well as a diverging one.
+
+Take positive spacings converging to zero, eventually even sides, the
+opposite cut and a fixed allowed cutoff. The hypotheses on the trajectory
+are as follows.
+
+* The renormalization rows preserve fermion parity and their absolute sums
+  grow at most as $A N^p$.
+* On the law with the strip included, at mass $m=N^{-(d+3)}$ an event
+  carries at least $N^{-q}$ times the massive weight of the zero-index
+  sector and satisfies $\operatorname{Tr}(1-D^*D)^{N^{2d}}\le1/2$ almost
+  everywhere. [NeutralSlope.lean](NeutralSlope.lean) converts the
+  [neutral comparison](ZeroSector.md#improved-conditional-radius) to
+  $2t Z'(t)\le Z(t)$ at $t=N^{-(d+\lceil q/2\rceil+4)}$. Indeed
+  $4t\le m/(64 N^{\lceil q/2\rceil})$ for $N\ge256$, so the positive
+  coefficients and the ratio bound $19/10$ give this derivative bound.
+  No divisibility-by-four hypothesis on the index is used here.
+* For both parity blocks the absolute connected response at each strip
+  site is at most $C(\log N)^b/N^4$ throughout the interpolation.
+* The original lattice correlations converge on each fixed compact
+  smooth test supported on distinct points with $|x^3|\le R+\delta/4$.
+  Their limiting functional is denoted by $W$.
+* The signed orientation difference tends to zero. For rows intertwining
+  the reflected adjoint and mixing only into spatial labels, the exact
+  finite identity discharges this last condition.
+
+Under these hypotheses, for any finite family of such words,
+$$
+ 0\le \sum_{i,j}
+ \left(\prod_s \operatorname{adjointFactor}(m_{is})\right)
+ W\left(\operatorname{pairedLabels}(m_i,m_j),
+        \operatorname{pairedTest}(0,f_i,f_j)\right).
+$$
+The inequality in the complex order includes vanishing imaginary part.
+Complex coefficients can be included in the profiles themselves.
+
+[BroadWindow.lean](BroadWindow.lean) gives eventual half support and a
+common sampled weight bound. [BroadReflection.lean](BroadReflection.lean)
+controls the original finite expectation. For the moving reflection
+translate all reflected arguments by the same amount in $[0,\delta/4]$.
+[BroadPair.lean](BroadPair.lean) constructs the compact set swept out
+by these tests. [BroadSeparated.lean](BroadSeparated.lean) proves
+that the whole set avoids coincidences. The positive and negative
+halves have opposite time signs, and the transformations inside each
+half are injective. [BroadShift.lean](BroadShift.lean) restricts the
+sequence to a tail that stays in this compact set. The Banach argument
+for the normalized differences now uses boundedness on fixed tests there.
+[BroadLimit.lean](BroadLimit.lean) takes the finite sum of these estimates
+and removes the moving reflection from the limiting tensor.
+
+The fixed-test input includes simultaneous times at distinct spatial
+positions. The strictly ordered convergence in the target alone does
+not supply this input. The proof concerns the time direction. Bounds
+on the actual trajectory, the other directions and the general temporal
+plaquette orientation error remain open.
