@@ -25657,3 +25657,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [OrderedBound](n1/research/overlap_adjoint_20261205/SelectedSector/OrderedBound/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/a63f55510447ff1680ea080a623ef380a7b5206f) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1e478dd6836160016d36cced27733391ec4ee901). Bounded every rank of the original ordered word by the product of Euclidean row norms for contractive matrices. Coordinate equality proves sharpness. The integrated massless bound still includes the gauge integral over the partition. Next compare the word with the physical Pfaffian on the same gauge field.
 
 Staged trust-zero replay covered 1,996 modules, 18,110 constants and 7,713 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Same-field Pfaffian comparison and massless equation words
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/RelativeWord/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[RelativeWord](n1/research/overlap_adjoint_20261205/SelectedSector/RelativeWord/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/8c81191f6d8799c3823c5e9f021c31059ba739bb) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/e78d55d9f550bbabf9f462c1b81bf7603b1e9b14). Proved the exact reference orientation and compared all massless ordered words to a massive Pfaffian. Pure equation words admit a normalized bound including all massless zeros. The unrestricted positions still pay inverse mass factors and the partition quotient. Next cancel the leading quadratic defect by comparing at two masses.
+
+Staged trust-zero replay covered 2,004 modules, 18,338 constants and 7,770 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
