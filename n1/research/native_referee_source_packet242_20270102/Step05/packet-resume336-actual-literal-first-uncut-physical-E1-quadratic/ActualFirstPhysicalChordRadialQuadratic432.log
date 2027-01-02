@@ -1,0 +1,14 @@
+ActualFirstPhysicalChordRadialQuadratic432.lean:29:28: warning: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+ActualFirstPhysicalChordRadialQuadratic432.lean:29:59: warning: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+ActualFirstPhysicalChordRadialQuadratic432.lean:43:24: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  simp only [̵C̵o̵m̵p̵l̵e̵x̵.̵r̵e̵a̵l̵_̵s̵m̵u̵l̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵o̵f̵R̵e̵a̵l̵_̵i̵m̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵z̵e̵r̵o̵_̵m̵u̵l̵,̵s̵u̵b̵_̵z̵e̵r̵o̵,̵z̵e̵r̵o̵_̵a̵d̵d̵]̵[̲C̲o̲m̲p̲l̲e̲x̲.̲r̲e̲a̲l̲_̲s̲m̲u̲l̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲r̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲o̲f̲R̲e̲a̲l̲_̲i̲m̲,̲ ̲z̲e̲r̲o̲_̲m̲u̲l̲,̲ ̲s̲u̲b̲_̲z̲e̲r̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualFirstPhysicalChordRadialQuadratic432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

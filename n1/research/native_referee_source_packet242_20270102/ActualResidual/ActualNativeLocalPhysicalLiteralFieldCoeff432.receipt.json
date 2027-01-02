@@ -1,0 +1,13 @@
+{
+  "module": "ActualNativeLocalPhysicalLiteralFieldCoeff432",
+  "sourceSHA256": "031d08d8468ad619afdc11ddea750eb99401f858654961a0d96359ec41f3b912",
+  "logSHA256": "deb2e465ae447ecbadef11861de298aea24850389dbd696b91784c055213b37c",
+  "objectSHA256": "04a35d9711df315575b9edf888ce18e1230d3d24b863f77826e25c02d0838d66",
+  "directImportObjects": {
+    "ActualNativeFirstPhysicalLiteralOccurrenceShape432": "8ce43f7ffb1d0ea745e975f6f9f6b01bb9e6064932cc2c166bf29eba3c47cb92",
+    "ActualNativeLocalFlatReferenceValueBudget432": "0fcf5973230ab0a34ffa3847ec22fa86eaf410f6baae36680644846b1d552378",
+    "ActualOldNativeFirstPhysicalFlatResidualZero432": "86093a7d4db44a93020735bdb6147e3c999fc8046595d8372b50c4befd7bd020"
+  },
+  "exit": 0,
+  "wallSeconds": 11.226197241005138
+}

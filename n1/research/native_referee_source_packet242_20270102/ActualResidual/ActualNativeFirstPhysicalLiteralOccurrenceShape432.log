@@ -1,0 +1,41 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-final-coherent/src/ActualNativeFirstPhysicalLiteralOccurrenceShape432.lean:31:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualNativeBareBlockLiteralShape432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-final-coherent/src/ActualNativeFirstPhysicalLiteralOccurrenceShape432.lean:53:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualNativeSmoothColumnLiteralShape432`:
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-final-coherent/src/ActualNativeFirstPhysicalLiteralOccurrenceShape432.lean:70:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualNativeCorrectorLiteralShape432`:
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-final-coherent/src/ActualNativeFirstPhysicalLiteralOccurrenceShape432.lean:75:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualNativeAFLiteralShape432`:
+  [NeZero n]
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-raw-final-coherent/src/ActualNativeFirstPhysicalLiteralOccurrenceShape432.lean:86:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualNativeAGLiteralShape432`:
+  [NeZero n]
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualNativeBareProjectionLiteralShape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeFirstPhysicalProductLiteralShape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeFirstPhysicalResidualLiteralShape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

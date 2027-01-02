@@ -1,0 +1,12 @@
+{
+  "module": "ActualFirstNativeMIDForestRead432",
+  "sourceSHA256": "d380c227d499d5113e8857bbcb8ee34673592296a340669d45ade1fd850d38ce",
+  "logSHA256": "ac7a3d04e08c6ef3273b6a926ce5f9cda296ce6469a5c3a2babe9dd892447e4f",
+  "objectSHA256": "e15555dbffd986dc744ed9e03671a854e8b14e3702f47d0de7d630988c6bbe4d",
+  "exit": 0,
+  "wallSeconds": 12.417553899998893,
+  "directImports": {
+    "ActualFirstNativeMIDReadEqOfClosure432": "50fbee0832de05b33d5908408afd60cdf84d4b6dc7422e2bfb5441fb8d410c24",
+    "ActualOldNativeGraphAlignedFineReadCore432": "910e53475559185f9fe1207a9e96ff5664ce13121c6bb474dd275c1603054d6d"
+  }
+}

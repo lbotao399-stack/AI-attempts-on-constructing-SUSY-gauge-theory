@@ -1,0 +1,12 @@
+ActualFirstLiteralUncutPhysicalQuadratic432.lean:83:12: warning: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+ActualFirstLiteralUncutPhysicalQuadratic432.lean:84:12: warning: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+ActualFirstLiteralUncutPhysicalQuadratic432.lean:84:53: warning: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+'Step17Source.Occupied.Marked.actualFirstLiteralSignedChannelCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstLiteralUncutPhysicalQuadratic432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstLiteralUncutPhysicalS2Squares432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

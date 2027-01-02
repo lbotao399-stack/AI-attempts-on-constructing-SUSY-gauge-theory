@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeBareGlobalHTDValue432",
+  "sourceSHA256": "22844d7dcb7534a19fcb9070140cfd2f3232fdbe5acbcbe6701a679d45a182a4",
+  "logSHA256": "ac9ca7658da95c6c035f8bf1e81e2d5116870f704c58926c8012a8dd90d76c70",
+  "objectSHA256": "ce16f1d8fcf155a6a2f1e18cf8b7282266f9e8da7377c60b0a9b79d266412c48",
+  "directImportObjects": {
+    "ActualOldNativeBareHTDCommonPhysicalFields432": "85d34c751af7a76af01cbe762466ad45d3f6a177ce7c927c51776771281f8310",
+    "ActualNativePhysicalBareBlockReach432": "e1b32bbbefc836a78cb97c988744497092f11d1f17ac05760a536b55f4b7051f"
+  },
+  "exit": 0,
+  "wallSeconds": 5.585189871999319
+}

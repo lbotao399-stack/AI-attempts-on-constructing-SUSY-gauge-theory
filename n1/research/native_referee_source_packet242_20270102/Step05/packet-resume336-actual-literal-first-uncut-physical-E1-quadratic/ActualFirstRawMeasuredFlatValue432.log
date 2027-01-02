@@ -1,0 +1,13 @@
+ActualFirstRawMeasuredFlatValue432.lean:61:61: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵P̵r̵o̵t̵e̵c̵t̵e̵d̵N̵o̵r̵m̵a̵l̵i̵z̵e̵d̵M̵e̵a̵n̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵t̵r̵a̵c̵e̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵t̵w̵o̵]̵[̲a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲P̲r̲o̲t̲e̲c̲t̲e̲d̲N̲o̲r̲m̲a̲l̲i̲z̲e̲d̲M̲e̲a̲n̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲t̲r̲a̲c̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualFirstRawMeasuredFlatValue432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstRawMeasuredFlatGroupValue432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

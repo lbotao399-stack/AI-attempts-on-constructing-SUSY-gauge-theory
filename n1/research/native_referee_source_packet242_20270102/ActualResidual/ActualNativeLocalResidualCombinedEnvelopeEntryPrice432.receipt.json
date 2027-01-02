@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativeLocalResidualCombinedEnvelopeEntryPrice432",
+  "sourceSHA256": "a8042818ad7c490fa47398dce10ecf36a76401ea89b4a95d8e6519bc87d82998",
+  "logSHA256": "402cbc809eec332011365a2ed188fa0f222d385d8e04059fb0d7c48cbec5e0e5",
+  "objectSHA256": "24cc83ab1f2cd8c1e338ad493711a538228c8ddd36491b02c8d28faf00db047f",
+  "directImportObjects": {
+    "ActualNativeLocalResidualCombinedShortEntryPrice432": "54845302e72fabdf4f19743c602a6ad917d08362adb20479d74d8e9c16e5a9fd"
+  },
+  "exit": 0,
+  "wallSeconds": 159.53644415899907
+}
