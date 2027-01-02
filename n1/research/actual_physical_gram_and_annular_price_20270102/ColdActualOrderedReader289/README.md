@@ -1,0 +1,1 @@
+Exact shape covariance of actual local PRE and ordinary Grassmann coefficients, preserving ordered products and actual local contact with explicit scalar correction. Literal separated roster maps through actual Tofu site without losing Nodup. Strict EXIT0 four std3. Contact correction vanishes only when separately proved by actual charge covariance; no fitted or continuum claim.

@@ -1,0 +1,13 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeScheduledAffectedRowCaps432": "b32695bb84995a47d5a9aaf0b36118a0e5e0783b786af0c4aca857a94717eae2",
+    "OriginalActualLocalOwnerClosureRawSeed851": "dd39030ca16cce88e76bdd493987057fe98932969145ac905a1d08d67ffc1328"
+  },
+  "exit": 0,
+  "logSHA256": "2ba3c665a35f8e24c3dc72eacaa2258994ed87465978281d1590f37b2dc2e05b",
+  "module": "ActualOldNativeInputCarryMaxAbs432",
+  "objectSHA256": "dca3f5be3efa95e24584eae2b4511a24ae0f2e0f9aa6e38a6a21ede0b8796431",
+  "sourceSHA256": "bdaf1c02428b1cf66883e62501baa8fce6340e3bfad63c042b28b56afce6acf1",
+  "wallSeconds": 13.001411192002706
+}

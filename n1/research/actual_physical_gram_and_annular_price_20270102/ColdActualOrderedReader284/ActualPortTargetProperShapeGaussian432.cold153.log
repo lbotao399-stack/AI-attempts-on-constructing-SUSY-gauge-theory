@@ -1,0 +1,17 @@
+ActualPortTargetProperShapeGaussian432.lean:18:113: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵p̵i̵n̵,̵j̵u̵m̵p̵_̵a̵p̵p̵l̵y̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵T̵a̵r̵g̵e̵t̵C̵h̵a̵r̵g̵e̵L̵i̵g̵h̵t̵4̵3̵2̵,̵c̵c̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵c̵e̵]̵[̲s̲p̲i̲n̲,̲ ̲j̲u̲m̲p̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲T̲a̲r̲g̲e̲t̲C̲h̲a̲r̲g̲e̲L̲i̲g̲h̲t̲4̲3̲2̲,̲ ̲c̲c̲,̲ ̲h̲c̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualPortTargetProperShapeGaussian432.lean:21:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortTargetShapeChargeTranspose432`:
+  [LinearOrder (Tx N (Fin 3))]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Tx N (Fin 3))] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortTargetChargeReal432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetShapeChargeTranspose432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortTargetShapeGaussianMarked432' depends on axioms: [propext, Classical.choice, Quot.sound]
