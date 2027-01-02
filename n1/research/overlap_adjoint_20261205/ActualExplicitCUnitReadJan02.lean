@@ -61,18 +61,42 @@ def actualFreshC4RecordUnitJan02(R:ActualOrdinaryClassicalC4Record N)(U:Paper.Ga
   (R.coeff:ℂ)*∑cs:Fin 4→Fin 3,(R.tint cs:ℂ)*
     ∏j:Fin 4,actualFreshCBasedNumericalValueJan02 (actualFreshC4Geometry R) U j (cs j)
 
+/-- Exact ORIGINAL chronological unit definitions are tracked in
+B7ActualOldChronologicalOneUsedClassical432 (not a numeric alias
+chosen by fitting). Move the recorded coefficient outside its
+finite color sum; the actual based record uses the same numbered
+route, ordered physical plane and positive orientation. The
+native underlying based constructor unfolds on coimport. -/
+theorem actualFreshC3OriginalUnitJan02(r:ActualOrdinaryClassicalC3Record N)
+    (U:Paper.GaugeField N):
+    actualOldPriorC3UnitValue432 r U=actualFreshC3RecordUnitJan02 r U:=by
+  unfold actualOldPriorC3UnitValue432 actualFreshC3RecordUnitJan02
+  rw [Finset.mul_sum]
+  apply Finset.sum_congr rfl
+  intro c _
+  push_cast
+  simp [actualFreshCBasedNumericalValueJan02,actualFreshC3Geometry,actualClassicalC3Based,mul_assoc]
+
+theorem actualFreshC4OriginalUnitJan02(r:ActualOrdinaryClassicalC4Record N)
+    (U:Paper.GaugeField N):
+    actualOldPriorC4UnitValue432 r U=actualFreshC4RecordUnitJan02 r U:=by
+  unfold actualOldPriorC4UnitValue432 actualFreshC4RecordUnitJan02
+  rw [Finset.mul_sum]
+  apply Finset.sum_congr rfl
+  intro c _
+  push_cast
+  simp [actualFreshCBasedNumericalValueJan02,actualFreshC4Geometry,actualClassicalC4Based,mul_assoc]
+
 theorem actualFreshCRecordUnitReadEqJan02
     (cut:Paper.Lattice N)(R:ActualCScalarRecord N)
     (U U':Config N.val)
-    (h:∀e∈actualFreshCNumerical cut (actualCScalarFreshGeometry R),U e=U' e)
-    (h3:∀r:ActualOrdinaryClassicalC3Record N,∀W,actualOldPriorC3UnitValue432 r W=actualFreshC3RecordUnitJan02 r W)
-    (h4:∀r:ActualOrdinaryClassicalC4Record N,∀W,actualOldPriorC4UnitValue432 r W=actualFreshC4RecordUnitJan02 r W):
+    (h:∀e∈actualFreshCNumerical cut (actualCScalarFreshGeometry R),U e=U' e):
     actualCOuterUnitValue R (actualNativeFieldToPaper N cut U)=
       actualCOuterUnitValue R (actualNativeFieldToPaper N cut U'):=by
   rcases R with r|⟨r|r⟩
   · exact actualFreshC2OriginalUnitReadEqJan02 cut r U U' h
   · unfold actualCOuterUnitValue
-    rw [h3,h3]
+    rw [actualFreshC3OriginalUnitJan02,actualFreshC3OriginalUnitJan02]
     unfold actualFreshC3RecordUnitJan02
     congr 1
     apply Finset.sum_congr rfl
@@ -82,7 +106,7 @@ theorem actualFreshCRecordUnitReadEqJan02
     intro j _
     exact actualFreshCBasedNumericalReadEqJan02 cut (actualFreshC3Geometry r) U U' h j (cs j)
   · unfold actualCOuterUnitValue
-    rw [h4,h4]
+    rw [actualFreshC4OriginalUnitJan02,actualFreshC4OriginalUnitJan02]
     unfold actualFreshC4RecordUnitJan02
     congr 1
     apply Finset.sum_congr rfl

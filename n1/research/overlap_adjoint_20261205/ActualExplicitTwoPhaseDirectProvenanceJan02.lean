@@ -1,3 +1,11 @@
+import ActualAssignedFixedRegionWordReplayJan02
+import ActualAssignedMeasuredGraphTriangleJan02
+import ActualAssignedScalarPairReplayJan02
+import ActualAssignedRegionalBetweenReplayJan02
+import ActualAssignedRegionPolynomialReplayJan02
+import ActualAssignedChosenReadsReplayJan02
+import ActualAssignedOrdinalOrderJan02
+import ActualAssignedPathVectorReplayJan02
 import ActualExplicitRemoteENoiseMarginJan02
 import ActualCorrectedUniformWickFiniteWitnessesJan02
 import ActualExplicitFiniteWickShapeTriangleJan02
@@ -6780,6416 +6788,313 @@ def actualExplicitMasterPostFullReceiptJan02(anchor:Key)(Ïƒ:Signature)
       ht hr hzero hplateau hrFine hChart hCoarse
   refine {graphPushN:=pushN,graphPushM:=pushM,graphEndpoint:=?_,scalarEndpoint:=?_ ,
     hardGraph:=?_,hardScalar:=?_}
-  Â· intro x i j q k hk hkey hx hs
-    obtain âŸ¨rfl,hzâŸ©:=hpoint x hx
-    have hshort:actualExplicitMasterPostShortRoleJan02 (postKey k)=true:=by simpa [hkey] using hs
-    exact âŸ¨by simpa [hkey] using houter k hk hz hshort,
-      graphEndpoint i j q k hk hkey hz hshortâŸ©
-  Â· intro x i q k hk hkey hx hs
-    obtain âŸ¨rfl,hzâŸ©:=hpoint x hx
-    have hshort:actualExplicitMasterPostShortRoleJan02 (postKey k)=true:=by simpa [hkey] using hs
-    exact âŸ¨by simpa [hkey] using houter k hk hz hshort,
-      scalarEndpoint i q k hk hkey hz hshortâŸ©
-  Â· intro x i j q k hk hkey hx _
-    obtain âŸ¨rfl,hzâŸ©:=hpoint x hx
-    simpa [hkey] using actualExplicitMasterPostHardIntactActualJan02 anchor Ïƒ p hp k hk z hz ht hzero hplateau
-  Â· intro x i q k hk hkey hx _ _
-    obtain âŸ¨rfl,hzâŸ©:=hpoint x hx
-    simpa [hkey] using actualExplicitMasterPostHardIntactActualJan02 anchor Ïƒ p hp k hk z hz ht hzero hplateau
-
-theorem actualExplicitMasterPostFullSectorProductJan02(anchor:Key)(Ïƒ:Signature)
-    (z:Aintact.usedâ†’â„)
-    (R:ActualExplicitMasterPostIntactReceiptJan02 anchor Ïƒ
-      (actualExplicitFullIntactAtClassJan02 anchor Ïƒ z)):
-    let x:=actualExplicitFullIntactRestrictJan02 anchor Ïƒ z
-    actualExplicitFullIntactProfileProductJan02 z â€¢ actualExplicitMasterLocalPhysicalPostJan02 anchor Ïƒ x=
-      actualExplicitFullIntactProfileProductJan02 z â€¢ actualExplicitProjectedPostProductJan02
-        (actualExplicitMasterClassPostGraphRawJan02 anchor Ïƒ)
-        (actualExplicitMasterClassPostScalarRawJan02 anchor Ïƒ)
-        mult Bset Kset O globalOrder Ïƒ.members x:=by
-  simpa [actualExplicitFullIntactAtClassJan02] using
-    actualExplicitMasterPostSectorProductJan02 anchor Ïƒ
-      (actualExplicitFullIntactAtClassJan02 anchor Ïƒ z) R
-      (actualExplicitFullIntactRestrictJan02 anchor Ïƒ z)
-
-/-- Literal selected current post grade price. Protected
-short parts are kept separate before absolute; nonprotected
-uses the genuine old raw path majorant times the true hard
-profile exactly once, and regional retains its original raw
-price. This is not a price on a signed collapsed matrix. -/
-def actualExplicitMasterPostGraphGradePriceJan02(anchor:Key)(Ïƒ:Signature)
-    (rawPrice:ActualPostGraphKey DMn.shapeâ†’â„)
-    (z:(AÏƒ anchor Ïƒ).usedâ†’â„)(p:ActualPostGraphKey DMn.shape)(Î¶:â„‚):â„:=
-  let u:PostRole:=some (.inl p)
-  if actualExplicitMasterPostShortRoleJan02 u then
-    actualExplicitPostShortGradePriceJan02
-      (actualExplicitMasterPostGraphRadialEntryJan02 anchor Ïƒ p.1 p.2.1 p.2.2 z)
-      (actualExplicitMasterPostOuterProfileJan02 anchor Ïƒ u z) Ï‰ Î¶
-  else |actualExplicitMasterPostHardProfileJan02 anchor Ïƒ u z|*rawPrice p
-
-def actualExplicitMasterPostScalarGradePriceJan02(anchor:Key)(Ïƒ:Signature)
-    (rawPrice:ActualClosedScalarKey SLMn.shapeâ†’â„)
-    (z:(AÏƒ anchor Ïƒ).usedâ†’â„)(p:ActualClosedScalarKey SLMn.shape)(Î¶:â„‚):â„:=
-  let u:PostRole:=some (.inr p)
-  if actualExplicitMasterPostRegularCandidateRoleJan02 u=false then rawPrice p
-  else if actualExplicitMasterPostShortRoleJan02 u then
-    actualExplicitPostShortGradePriceJan02
-      (actualExplicitMasterPostScalarRadialEntryJan02 anchor Ïƒ p.1 p.2 z)
-      (actualExplicitMasterPostOuterProfileJan02 anchor Ïƒ u z) Ï‰ Î¶
-  else |actualExplicitMasterPostHardProfileJan02 anchor Ïƒ u z|*rawPrice p
-
-def actualExplicitMasterStaticPostGraphCapJan02(anchor:Key)(Ïƒ:Signature)
-    (p:ActualPostGraphKey DMn.shape):â„:=
-  actualStaticRealLabelSupJan02 (fun z:(AÏƒ anchor Ïƒ).usedâ†’â„=>
-    actualExplicitMasterPostGraphGradePriceJan02 anchor Ïƒ
-      (actualExplicitMasterRawGraphLabelPriceJan02 anchor Ïƒ z) z p 1)
-
-def actualExplicitMasterStaticPostScalarCapJan02(anchor:Key)(Ïƒ:Signature)
-    (p:ActualClosedScalarKey SLMn.shape):â„:=
-  actualStaticRealLabelSupJan02 (fun z:(AÏƒ anchor Ïƒ).usedâ†’â„=>
-    actualExplicitMasterPostScalarGradePriceJan02 anchor Ïƒ
-      (actualExplicitMasterRawScalarLabelPriceJan02 anchor Ïƒ z) z p 1)
-
-
-local notation "postDP" anchor Ïƒ d=>fun z p=>actualExplicitMasterPostGraphGradePriceJan02 anchor Ïƒ (d z) z p 1
-local notation "postSP" anchor Ïƒ d=>fun z p=>actualExplicitMasterPostScalarGradePriceJan02 anchor Ïƒ (d z) z p 1
-
-theorem actualExplicitMasterPostGraphGradePriceBoundJan02(anchor:Key)(Ïƒ:Signature)
-    (rawPrice:ActualPostGraphKey DMn.shapeâ†’â„)
-    (z:(AÏƒ anchor Ïƒ).usedâ†’â„)(p:ActualPostGraphKey DMn.shape)(Î¶:â„‚)
-    (hr:â€–(actualExplicitMasterClassPostGraphRawJan02 anchor Ïƒ).coeff z p.1 p.2.1 p.2.2â€–â‰¤rawPrice p):
-    â€–(actualExplicitMasterClassPostGraphGradedJan02 anchor Ïƒ Î¶).coeff z p.1 p.2.1 p.2.2â€–â‰¤
-      actualExplicitMasterPostGraphGradePriceJan02 anchor Ïƒ rawPrice z p Î¶:=by
-  unfold actualExplicitMasterClassPostGraphGradedJan02 actualExplicitMasterPostGraphGradePriceJan02
-  split
-  Â· exact actualExplicitPostShortGradePriceBoundJan02 _ _ _ _
-  Â· rw [norm_mul,Complex.norm_real,Real.norm_eq_abs]
-    exact mul_le_mul_of_nonneg_left hr (abs_nonneg _)
-
-theorem actualExplicitMasterPostScalarGradePriceBoundJan02(anchor:Key)(Ïƒ:Signature)
-    (rawPrice:ActualClosedScalarKey SLMn.shapeâ†’â„)
-    (z:(AÏƒ anchor Ïƒ).usedâ†’â„)(p:ActualClosedScalarKey SLMn.shape)(Î¶:â„‚)
-    (hr:â€–(actualExplicitMasterClassPostScalarRawJan02 anchor Ïƒ).coeff z p.1 p.1 p.2â€–â‰¤rawPrice p):
-    â€–(actualExplicitMasterClassPostScalarGradedJan02 anchor Ïƒ Î¶).coeff z p.1 p.1 p.2â€–â‰¤
-      actualExplicitMasterPostScalarGradePriceJan02 anchor Ïƒ rawPrice z p Î¶:=by
-  unfold actualExplicitMasterClassPostScalarGradedJan02 actualExplicitMasterPostScalarGradePriceJan02
-  simp only [dif_pos rfl,cast_eq]
-  split
-  Â· exact hr
-  Â· split
-    Â· exact actualExplicitPostShortGradePriceBoundJan02 _ _ _ _
-    Â· rw [norm_mul,Complex.norm_real,Real.norm_eq_abs]
-      exact mul_le_mul_of_nonneg_left hr (abs_nonneg _)
-
-/-- Original actual selected D/SL exterior basis envelope.
-The selected member list and post branch are literally the
-same ones as the numeric physical product. Price excludes
-the original factorial and current owner/ratio/base. -/
-def actualExplicitMasterPostBasisPriceJan02(anchor:Key)(Ïƒ:Signature)
-    (dp:ActualPostGraphKey DMn.shapeâ†’â„)(sp:ActualClosedScalarKey SLMn.shapeâ†’â„):
-    Finset (SignedSlot NS)â†’â„:=
-  actualOldSelectedPostBasisPrice432
-    (actualExplicitMasterClassPostGraphJan02 anchor Ïƒ)
-    (actualExplicitMasterClassPostScalarJan02 anchor Ïƒ) 1 dp sp
-    ((globalOrder.filter (fun k=>kâˆˆÏƒ.members)).map
-      (actualOldSelectedPostRoleOfKey432
-        (actualExplicitMasterClassPostGraphJan02 anchor Ïƒ)
-        (actualExplicitMasterClassPostScalarJan02 anchor Ïƒ) mult Bset Kset O))
-
-/-- The whole actual selected post-key mass, before taking
-one output basis. Ordered exponent copies retained, actual D
-and SL scalar prices once, identity on all other roles. -/
-def actualExplicitMasterPostTotalPriceJan02(anchor:Key)(Ïƒ:Signature)
-    (dp:ActualPostGraphKey DMn.shapeâ†’â„)(sp:ActualClosedScalarKey SLMn.shapeâ†’â„):â„:=
-  ((globalOrder.filter (fun k=>kâˆˆÏƒ.members)).map fun k=>
-    actualOldSelectedPostRoleTotalPrice432
-      (actualExplicitMasterClassPostGraphJan02 anchor Ïƒ)
-      (actualExplicitMasterClassPostScalarJan02 anchor Ïƒ) 1 dp sp
-      (actualOldSelectedPostRoleOfKey432
-        (actualExplicitMasterClassPostGraphJan02 anchor Ïƒ)
-        (actualExplicitMasterClassPostScalarJan02 anchor Ïƒ) mult Bset Kset O k)).prod
-
-theorem actualExplicitMasterPostBasisMassBoundJan02(anchor:Key)(Ïƒ:Signature)
-    (dp:ActualPostGraphKey DMn.shapeâ†’â„)(sp:ActualClosedScalarKey SLMn.shapeâ†’â„)
-    (z:(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (hd:âˆ€r,â€–(actualExplicitMasterClassPostGraphJan02 anchor Ïƒ).coeff z r.1 r.2.1 r.2.2â€–â‰¤dp r)
-    (hs:âˆ€r,â€–(actualExplicitMasterClassPostScalarJan02 anchor Ïƒ).coeff z r.1 r.1 r.2â€–â‰¤sp r):
-    (âˆ‘B:Finset (SignedSlot NS),actualExplicitMasterPostBasisPriceJan02 anchor Ïƒ dp sp B)â‰¤
-      actualExplicitMasterPostTotalPriceJan02 anchor Ïƒ dp sp:=by
-  unfold actualExplicitMasterPostBasisPriceJan02 actualExplicitMasterPostTotalPriceJan02
-  rw [List.map_map]
-  exact actualExplicitPostBasisPriceAtMassJan02 _ _ 1 dp sp z hd hs _
-
-theorem actualExplicitMasterPostBasisPriceBoundJan02(anchor:Key)(Ïƒ:Signature)
-    (dp:ActualPostGraphKey DMn.shapeâ†’â„)(sp:ActualClosedScalarKey SLMn.shapeâ†’â„)
-    (z:(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (hd:âˆ€r,â€–(actualExplicitMasterClassPostGraphJan02 anchor Ïƒ).coeff z r.1 r.2.1 r.2.2â€–â‰¤dp r)
-    (hs:âˆ€r,â€–(actualExplicitMasterClassPostScalarJan02 anchor Ïƒ).coeff z r.1 r.1 r.2â€–â‰¤sp r)
-    (B:Finset (SignedSlot NS)):
-    â€–actualOutputCoefficient B (actualExplicitMasterLocalPhysicalPostJan02 anchor Ïƒ z)â€–â‰¤
-      actualExplicitMasterPostBasisPriceJan02 anchor Ïƒ dp sp B:=by
-  unfold actualExplicitMasterLocalPhysicalPostJan02 actualExplicitProjectedPostProductJan02
-    actualExplicitMasterPostBasisPriceJan02
-  exact actualExplicitPostBasisPriceAtJan02 _ _ 1 dp sp z hd hs _ B
-
-local notation "LocalRoles" Ïƒ=>(globalOrder.filter (fun k=>kâˆˆÏƒ.members)).filterMap
-  (actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O)
-local notation "LocalDiv" anchor Ïƒ=>actualExplicitProjectedFirstDivisorJan02
-  (actualExplicitMasterClassPostGraphJan02 anchor Ïƒ) (actualExplicitMasterClassPostScalarJan02 anchor Ïƒ)
-  mult Bset Kset O globalOrder Ïƒ.members
-
-/-- Direct pointwise actual selected raw coefficient on the
-true local class. The complete local fiber receipt supplies
-the genuinely restricted dependent assignment d of exactly
-these two canonical local physical bases, not a new numerical
-matching or a guessed path label. The region Option rejects a
-malformed ordinal; actual admitted source must supply its true
-single chosen word product, proven separately. -/
-def actualExplicitMasterLocalAssignedAtJan02(anchor:Key)(Ïƒ:Signature)
-    (p:GB)(hp:pâˆˆGroup anchor Ïƒ)
-    (Ï‡hard Ï‡int:Link N.valâ†’â„â†’â„)
-    (margin:âˆ€e z,(actualExplicitMasterCertifiedGuardOfMemberJan02 anchor Ïƒ p hp).remote e=trueâ†’
-      actualOldOccupiedIntProduct432 (AÏƒ anchor Ïƒ) Ï‡int
-        ((actualExplicitMasterCertifiedGuardOfMemberJan02 anchor Ïƒ p hp).Eint e) zâ‰ 0â†’
-      actualOldOccupiedIncomingGood432 ((AÏƒ anchor Ïƒ).rawNative z) v.t
-        ((actualExplicitMasterCertifiedGuardOfMemberJan02 anchor Ïƒ p hp).ESupport e)=trueâˆ§
-      actualOldOccupiedHardProduct432 (AÏƒ anchor Ïƒ) Ï‡hard
-        ((actualExplicitMasterCertifiedGuardOfMemberJan02 anchor Ïƒ p hp).Ehard e) z=1)
-    (odd:Markâ†’Bool)(out:Finset (SignedSlot NS))
-    (d:ActualOldLaterInheritedWickAssignment432 WMaster
-      (actualExplicitMasterLocalIncomingBasisJan02 anchor Ïƒ p)
-      (actualExplicitMasterLocalComparisonBasisJan02 anchor Ïƒ p))
-    (z:(AÏƒ anchor Ïƒ).usedâ†’â„):â„‚:=
-  let Lw:=actualExplicitMasterLocalPointLwTotalJan02 anchor Ïƒ p z
-  have hj:0<Lw.count:=by
-    rw [actualExplicitMasterLocalPointLwCountJan02 anchor Ïƒ p z]
-    decide
-  let Wz:=actualExplicitMasterClassWickJan02 anchor Ïƒ z
-  let sh:=actualExplicitMasterClassWickShapeJan02 anchor Ïƒ z
-  let pg:=actualExplicitMasterCertifiedGuardOfMemberJan02 anchor Ïƒ p hp
-  let T:=actualOldOccupiedPhysicalGuardedPrior432 (AÏƒ anchor Ïƒ) (fun e:E=>mult (.inl e))
-      pg v.t Ï‡hard Ï‡int margin P z
-  let I:=ActualExplicitProvenanceChainFiberJan02.basisUnion
-      ((actualExplicitMasterLocalFirstTraceJan02 anchor Ïƒ p).map (fun t=>t.2.2))
-  actualOldLaterProvenanceAssignedRead432 DMn.shape SLMn.shape mult (LocalRoles Ïƒ)
-      WMaster (fun _:Unit=>Wz) (fun _ _=>False) (fun _=>sh.physicalOpen) (fun _=>sh.physicalPair)
-      Lw (fun _ _ _ _ _=>T) odd 1 (fun _=>LocalDiv anchor Ïƒ)
-      (fun _=>actualExplicitMasterLocalPhysicalPostJan02 anchor Ïƒ z)
-      I (actualExplicitMasterLocalMarkChainJan02 anchor Ïƒ p) out
-      âŸ¨0,hjâŸ© (actualExplicitMasterLocalIncomingBasisJan02 anchor Ïƒ p)
-      (actualExplicitMasterLocalComparisonBasisJan02 anchor Ïƒ p) d
-      (actualExplicitMasterLocalBasisChainJan02 anchor Ïƒ p) ()
-
-
--- Exact admitted global physical sender/input owner and local
--- absolute-labeled fiber. Every numerical witness comes from
--- the original complete branch, not a new matching search.
-local notation "ga" p=>p.1.2.1.2.1
-local notation "gc" p=>p.1.2.1.2.2.1
-local notation "gd" p=>p.1.2.1.2.2.2.1
-local notation "gbs" p=>List.ofFn p.1.2.1.2.2.2.2
-local notation "gcs" p=>List.ofFn p.1.2.2
-local notation "gj" p=>p.1.2.1.1
-local notation "gword" p=>actualOldComparisonOwnedRosterAt432 () regionsM (gj p)
-local notation "gkey" p=>actualOldLaterInheritedThreeListKey432 (ga p) (gc p)
-
-theorem actualExplicitMasterGlobalBranchValidJan02(p:GB)(hp:(GlobalTable p).table.admissible):
-    actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset:=by
-  unfold actualExplicitTrueGlobalMasterRecordJan02 at hp
-  exact actualExplicitCompleteGlobalBranchValidJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
-    masterRead0 globalOrder WMaster () regionsM globalRegionKey MasterMandatory MasterOptional
-    (FinalPriorOf p) (fun k=>MasterPriorWithOrbitSupport p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k âˆª MaskOf p k) wMaster
-    rGraphMaster rScalarMaster (fun k=>globalReads k++MasterExponentRootRead k++actualExplicitMasterCQueryReadsJan02 k++MasterPostExtraReads k++MasterScalarRootRead k++
-      MasterWholeSiteReads p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k++(MaskOf p k).toList.map (fun y=>ActualOldPhysicalRead432.coarseSite (fromNativeSite y)))
-    MasterGlobalRaw globalCoarse priorRead MasterComparisonRead RF RC C.forest xiF xiC cF cC
-    (fun _ _ _ _ _ _ _=>globalAdmitted p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2)
-    (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) hp
-
-def actualExplicitMasterSlotOwnOfValidJan02(p:GB)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset):=
-  actualOldPregraphPhysicalSlotGasKey432 DMn.shape SLMn.shape mult Bset Kset O
-    globalOrder globalRegionKey (ga p) (gc p) (gbs p) hv.1 hv.2.1 (gword p) hv.2.2.2
-def actualExplicitMasterGlobalSlotOwnJan02(p:GB)(hp:(GlobalTable p).table.admissible):=
-  actualExplicitMasterSlotOwnOfValidJan02 p (actualExplicitMasterGlobalBranchValidJan02 p hp)
-local notation "gown" p hp=>actualExplicitMasterGlobalSlotOwnJan02 p hp
-local notation "glabel" p i=>actualExplicitAbsoluteSlotLabelJan02 (gkey p)
-  (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank (gd p) i
-
-theorem actualExplicitMasterGlobalSlotCoverJan02(p:GB)(hp:(GlobalTable p).table.admissible)
-    (i:Fin (actualOldThreeListWord ([]:List (OldRawIndex N.val))
-      ((ga p).sort (Â·â‰¤Â·)) ((gc p).sort (Â·â‰¤Â·))).length):
-    âˆƒkâˆˆglobalOrder,gown p hp (gkey p i)=some k:=by
-  let hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
-  apply actualOldPregraphPhysicalSlotGasKey_cover432 DMn.shape SLMn.shape mult Bset Kset O
-    globalOrder globalRegionKey (ga p) (gc p) (gbs p) hv.1 hv.2.1 (gword p) hv.2.2.2
-    (fun r=>hAll _) i
-  have h:= (actualExplicitCanonicalOldKeyRangeJan02 (ga p) (gc p) (gkey p i)).mp âŸ¨i,rflâŸ©
-  rcases h with âŸ¨a,ha,heâŸ©|âŸ¨b,hb,heâŸ©
-  Â· exact Or.inl âŸ¨âŸ¨a,haâŸ©,heâŸ©
-  Â· exact Or.inr âŸ¨âŸ¨b,hbâŸ©,heâŸ©
-
-theorem actualExplicitMasterTraceAssignmentsOfValidJan02(p:GB)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset)
-    (k:Key):
-    (actualExplicitGlobalOwnerTraceJan02 p k).assignment=
-      ((List.finRange (actualOldThreeListWord ([]:List (OldRawIndex N.val))
-        ((ga p).sort (Â·â‰¤Â·)) ((gc p).sort (Â·â‰¤Â·))).length).filter
-          (fun i=>(actualOldPregraphPhysicalSlotGasKey432 DMn.shape SLMn.shape mult Bset Kset O
-            globalOrder globalRegionKey (ga p) (gc p) (gbs p) hv.1 hv.2.1 (gword p) hv.2.2.2) (gkey p i)=some k)).map (fun i=>glabel p i):=by
-  unfold actualExplicitGlobalOwnerTraceJan02 actualExplicitMasterOwnedAbsoluteLabelsJan02
-  dsimp only
-  rw [dif_pos âŸ¨hv.1,hv.2.1,hv.2.2.2âŸ©]
-
-/-- Admitted specialization; the underlying ordered owner
-projection is available before the actual numerical/guard
-eligibility is checked. -/
-theorem actualExplicitMasterTraceAssignmentsExactJan02(p:GB)(hp:(GlobalTable p).table.admissible)
-    (k:Key):
-    (actualExplicitGlobalOwnerTraceJan02 p k).assignment=
-      ((List.finRange (actualOldThreeListWord ([]:List (OldRawIndex N.val))
-        ((ga p).sort (Â·â‰¤Â·)) ((gc p).sort (Â·â‰¤Â·))).length).filter
-          (fun i=>gown p hp (gkey p i)=some k)).map (fun i=>glabel p i):=
-  actualExplicitMasterTraceAssignmentsOfValidJan02 p (actualExplicitMasterGlobalBranchValidJan02 p hp)
-
-/-- Full retained member-key trace determines the independent
-actual source at every key, even a zero-letter/zero-value role. -/
-theorem actualExplicitMasterFullTraceSourceEqJan02(p p':GB)
-    (h:âˆ€k,actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k):
-    p.1.1=p'.1.1:=by
-  funext k
-  have hh:=congrArg ActualExplicitOwnerSelectionTraceJan02.independent (h k)
-  change (âŸ¨k,p.1.1 kâŸ©:Î£k:Key,IndependentSource k)=âŸ¨k,p'.1.1 kâŸ© at hh
-  exact eq_of_heq (Sigma.mk.inj_iff.mp hh).2
-
-/-- Recover all original numbered first basis and mark choices
-from complete member-key traces (never from outside suffixes).
-The original indexed role owner supplies a single witness even
-if both sets are empty. -/
-theorem actualExplicitMasterFullTraceFirstsEqJan02(p p':GB)
-    (h:âˆ€k,actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k)
-    (i:Fin GlobalRoles.length):
-    (p.1.2.1.2.2.2.2 i).1=(p'.1.2.1.2.2.2.2 i).1 âˆ§
-      (p.1.2.2 i).1=(p'.1.2.2 i).1:=by
-  classical
-  let k:=actualOldPregraphIndexedRoleGasKey432 DMn.shape SLMn.shape mult Bset Kset O globalOrder i
-  let a:â„•Ã—BsÃ—Finset Mark:=(i.val,(p.1.2.1.2.2.2.2 i).1,(p.1.2.2 i).1)
-  have ha:aâˆˆ(actualExplicitGlobalOwnerTraceJan02 p k).prior:=by
-    change aâˆˆ(List.finRange GlobalRoles.length).filterMap _
-    apply List.mem_filterMap.mpr
-    refine âŸ¨i,List.mem_finRange i,?_âŸ©
-    rw [if_pos (actualOldPregraphIndexedRoleGasKey_decode432 DMn.shape SLMn.shape mult Bset Kset O globalOrder i)]
-  rw [h k] at ha
-  change aâˆˆ(List.finRange GlobalRoles.length).filterMap _ at ha
-  obtain âŸ¨j,_,hjâŸ©:=List.mem_filterMap.mp ha
-  split at hj
-  next =>
-    have he:=Option.some.inj hj
-    have hij:i=j:=Fin.ext ((congrArg Prod.fst he).symm)
-    subst j
-    exact âŸ¨(congrArg (fun t=>t.2.1) he).symm,
-      (congrArg (fun t=>t.2.2) he).symmâŸ©
-  next=>contradiction
-
-/-- Reconstitute the full original first/suffix chains from
-the numbered first choices. Validity is on the genuine admitted
-basis and actual structural mark roster, not coefficients. -/
-theorem actualExplicitMasterFullTraceChainsEqJan02(p p':GB)
-    (hp:(GlobalTable p).table.admissible)(hp':(GlobalTable p').table.admissible)
-    (hmp:ActualExplicitProvenanceChainFiberJan02.valid (Marks p) (gcs p))
-    (hmp':ActualExplicitProvenanceChainFiberJan02.valid (Marks p') (gcs p'))
-    (h:âˆ€k,actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k):
-    gbs p=gbs p' âˆ§ gcs p=gcs p':=by
-  classical
-  have hfirst:âˆ€i:Fin GlobalRoles.length,
-      (p.1.2.1.2.2.2.2 i).1=(p'.1.2.1.2.2.2.2 i).1 âˆ§
-      (p.1.2.2 i).1=(p'.1.2.2 i).1:=
-    actualExplicitMasterFullTraceFirstsEqJan02 p p' h
-  have hbmap:(gbs p).map Prod.fst=(gbs p').map Prod.fst:=by
-    simp only [List.map_ofFn]
-    congr 1
-    funext i
-    exact (hfirst i).1
-  have hcmap:(gcs p).map Prod.fst=(gcs p').map Prod.fst:=by
-    simp only [List.map_ofFn]
-    congr 1
-    funext i
-    exact (hfirst i).2
-  constructor
-  Â· rw [â†actualExplicitNativeChainUniqueJan02 (ga p) (gbs p)
-      (actualExplicitMasterGlobalBranchValidJan02 p hp).1,
-      â†actualExplicitNativeChainUniqueJan02 (ga p') (gbs p')
-      (actualExplicitMasterGlobalBranchValidJan02 p' hp').1,hbmap]
-  Â· rw [â†ActualExplicitProvenanceChainFiberJan02.validChainUnique hmp,
-      â†ActualExplicitProvenanceChainFiberJan02.validChainUnique hmp',hcmap]
-
-/-- Full trace contains exactly original absolute input labels
-of the actual global assignment. Actual global owner cover is
-essential: a missing or unowned input is not silently accepted. -/
-theorem actualExplicitMasterFullTraceAbsMemJan02(p:GB)(hp:(GlobalTable p).table.admissible)
-    (v:ActualExplicitAbsoluteSlotLabelJan02 (actualOldResolvedOpen432 N M WMaster).bank
-      (actualOldResolvedPair432 N M WMaster).bank):
-    (âˆƒk,vâˆˆ(actualExplicitGlobalOwnerTraceJan02 p k).assignment)â†”
-    âˆƒi,glabel p i=v:=by
-  classical
-  constructor
-  Â· rintro âŸ¨k,hkâŸ©
-    rw [actualExplicitMasterTraceAssignmentsExactJan02 p hp k] at hk
-    obtain âŸ¨i,_,hiâŸ©:=List.mem_map.mp hk
-    exact âŸ¨i,hiâŸ©
-  Â· rintro âŸ¨i,rflâŸ©
-    obtain âŸ¨k,_,hkâŸ©:=actualExplicitMasterGlobalSlotCoverJan02 p hp i
-    refine âŸ¨k,?_âŸ©
-    rw [actualExplicitMasterTraceAssignmentsExactJan02 p hp k]
-    exact List.mem_map.mpr âŸ¨i,List.mem_filter.mpr âŸ¨List.mem_finRange i,by simpa using hkâŸ©,rflâŸ©
-
-/-- In particular, complete absolute input labels determine
-both original sorted source bases, with signed list tags. -/
-theorem actualExplicitMasterFullTraceBasesEqJan02(p p':GB)
-    (hp:(GlobalTable p).table.admissible)(hp':(GlobalTable p').table.admissible)
-    (h:âˆ€k,actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k):
-    ga p=ga p' âˆ§ gc p=gc p':=by
-  classical
-  have hr:âˆ€s:ActualSlots (Slot N.val),sâˆˆSet.range (gkey p)â†”sâˆˆSet.range (gkey p'):=by
-    intro s
-    constructor
-    Â· rintro âŸ¨i,rflâŸ©
-      obtain âŸ¨k,hkâŸ©:=(actualExplicitMasterFullTraceAbsMemJan02 p hp (glabel p i)).mpr âŸ¨i,rflâŸ©
-      rw [h k] at hk
-      obtain âŸ¨j,hjâŸ©:=(actualExplicitMasterFullTraceAbsMemJan02 p' hp' (glabel p i)).mp âŸ¨k,hkâŸ©
-      exact âŸ¨j,congrArg Sigma.fst hjâŸ©
-    Â· rintro âŸ¨i,rflâŸ©
-      obtain âŸ¨k,hkâŸ©:=(actualExplicitMasterFullTraceAbsMemJan02 p' hp' (glabel p' i)).mpr âŸ¨i,rflâŸ©
-      rw [â†h k] at hk
-      obtain âŸ¨j,hjâŸ©:=(actualExplicitMasterFullTraceAbsMemJan02 p hp (glabel p' i)).mp âŸ¨k,hkâŸ©
-      exact âŸ¨j,congrArg Sigma.fst hjâŸ©
-  constructor
-  Â· ext a
-    have hh:=hr (.inr (.inl a))
-    simpa [actualExplicitCanonicalOldKeyRangeJan02] using hh
-  Â· ext b
-    have hh:=hr (.inr (.inr b))
-    simpa [actualExplicitCanonicalOldKeyRangeJan02] using hh
-
-/-- Whole original ordinal row reassembled from all true
-region-owner local traces. The strict literal ordinal injection
-pays the original j even for identical/empty source words. -/
-theorem actualExplicitMasterFullTraceRegionIndexEqJan02(p p':GB)
-    (h:âˆ€k,actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k):
-    gj p=gj p':=by
-  classical
-  apply actualExplicitOriginalOrdinalAtInjectiveJan02 () regionsM
-  let u:=(actualExplicitOriginalOrdinalAtJan02 () regionsM (gj p)).1
-  let v:=(actualExplicitOriginalOrdinalAtJan02 () regionsM (gj p')).1
-  have hu:u.length=regionsM.reverse.length:=actualExplicitOriginalOrdinalAtCountJan02 () regionsM (gj p)
-  have hv:v.length=regionsM.reverse.length:=actualExplicitOriginalOrdinalAtCountJan02 () regionsM (gj p')
-  change u=v
-  apply List.ext_getElem (hu.trans hv.symm)
-  intro i hi hj
-  let l:Fin regionsM.reverse.length:=âŸ¨i,hu â–¸ hiâŸ©
-  let k:=globalRegionKey (regionsM.reverse.get l).1
-  let a:â„•Ã—â„•:=(i,u[i])
-  have ha:aâˆˆ(actualExplicitGlobalOwnerTraceJan02 p k).regions:=by
-    change aâˆˆ(List.finRange regionsM.reverse.length).filterMap _
-    apply List.mem_filterMap.mpr
-    refine âŸ¨l,List.mem_finRange l,?_âŸ©
-    simp [k,l,a,u,List.getElem?_eq_getElem hi]
-  rw [h k] at ha
-  change aâˆˆ(List.finRange regionsM.reverse.length).filterMap _ at ha
-  obtain âŸ¨l',_,hl'âŸ©:=List.mem_filterMap.mp ha
-  split at hl'
-  next he=>
-    have hsome: âˆƒn,v[l'.val]?=some nâˆ§(l'.val,n)=a:=by
-      cases hv0:v[l'.val]? with
-      | none=>simp [v,hv0] at hl'
-      | some n=>exact âŸ¨n,hv0,by simpa [v,hv0] using hl'âŸ©
-    obtain âŸ¨n,hn,hnaâŸ©:=hsome
-    have hh:l'.val=i:=congrArg Prod.fst hna
-    have hn':v[i]?=some n:=hh â–¸ hn
-    rw [List.getElem?_eq_getElem hj] at hn'
-    exact (congrArg Prod.snd hna).symm.trans (Option.some.inj hn').symm
-  next=>contradiction
-
-/-- With equal original bases the actual full dependent assignment
-is also exactly recovered from absolute signed input and path
-labels. Explicit transport, never comparison of numeric weights. -/
-theorem actualExplicitMasterFullTraceAssignmentEqJan02(p p':GB)
-    (hp:(GlobalTable p).table.admissible)(hp':(GlobalTable p').table.admissible)
-    (h:âˆ€k,actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k)
-    (ha:ga p=ga p')(hb:gc p=gc p'):
-    HEq (gd p) (gd p'):=by
-  classical
-  let dp':GlobalAssign (ga p) (gc p):=cast (by rw [ha,hb]) (gd p')
-  have hcast:HEq dp' (gd p'):=cast_heq _ _
-  suffices he:gd p=dp' from (heq_of_eq he).trans hcast
-  apply actualExplicitAbsoluteChoicesInjectiveJan02
-  intro i
-  obtain âŸ¨k,hkâŸ©:=(actualExplicitMasterFullTraceAbsMemJan02 p hp (glabel p i)).mpr âŸ¨i,rflâŸ©
-  rw [h k] at hk
-  obtain âŸ¨i',hi'âŸ©:=(actualExplicitMasterFullTraceAbsMemJan02 p' hp' (glabel p i)).mp âŸ¨k,hkâŸ©
-  let j:Fin (actualOldThreeListWord ([]:List (OldRawIndex N.val))
-      ((ga p).sort (Â·â‰¤Â·)) ((gc p).sort (Â·â‰¤Â·))).length:=
-    Fin.cast (by rw [ha,hb]) i'
-  have hj:actualExplicitAbsoluteSlotLabelJan02 (gkey p)
-      (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank dp' j=
-      glabel p i:=by
-    -- Native dependent cast square; both source bases explicitly equal.
-    simpa [dp',j,ha,hb] using hi'
-  have hji:j=i:=(gkey p).injective (congrArg Sigma.fst hj)
-  subst j
-  exact eq_of_heq (Sigma.mk.inj_iff.mp hj).2.symm
-
-/-- Read the original numbered per-role first subset/basis from
-just the exact local trace. An invalid ordinal is rejected by
-the original producer; the actual trace always uses Fin. -/
-def actualExplicitMasterTracePriorReadsJan02(k:Key)(v:Trace):List Read:=
-  v.prior.flatMap (fun t=>
-    if hi:t.1<GlobalRoles.length then
-      priorRead (GlobalRoles.get âŸ¨t.1,hiâŸ©) t.2.2 t.2.1
-    else [])
-def actualExplicitMasterTraceOwnReadsJan02(v:Trace):List Read:=
-  v.assignment.flatMap (actualExplicitAbsoluteSourceReadsJan02
-    (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
-    (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads
-    (fun _=>[]) (fun _=>[]))
-def actualExplicitMasterTraceGeometryReadsJan02(k:Key)(v:Trace):List Read:=
-  actualExplicitMasterTracePriorReadsJan02 k v++actualExplicitMasterTraceOwnReadsJan02 v
-
-theorem actualExplicitMasterPriorReadsOfValidJan02(p:GB)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset)(k:Key):
-    MasterPriorArguments (gcs p) (gbs p) k=
-      actualExplicitMasterTracePriorReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k):=by
-  classical
-  rw [dif_pos hv.2.2.1,dif_pos hv.2.1]
-  unfold actualExplicitGlobalPriorKeyReadsJan02 actualExplicitMasterTracePriorReadsJan02
-  change _=(List.finRange GlobalRoles.length).filterMap _ |>.flatMap _
-  -- The original map/flatten of a selected numbered role and
-  -- the retained ordinal filterMap have exactly the same order.
-  simp only [List.flatMap_filterMap,Function.comp_def]
-  apply List.flatMap_congr_left
-  intro i hi
-  split <;> simp [List.get_ofFn,i.isLt]
-
-theorem actualExplicitMasterPriorReadsFromTraceJan02(p:GB)(hp:(GlobalTable p).table.admissible)(k:Key):
-    MasterPriorArguments (gcs p) (gbs p) k=
-      actualExplicitMasterTracePriorReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k):=
-  actualExplicitMasterPriorReadsOfValidJan02 p (actualExplicitMasterGlobalBranchValidJan02 p hp) k
-
-/-- Original generated geometry argument order is exactly the
-prior numbered first reads followed by actual input/path reads
-in the original canonical signed slot order. Outside source
-ordinals and acceptance partners are not numerical read inputs. -/
-theorem actualExplicitMasterGeometryReadsOfValidJan02(p:GB)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset)
-    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))(k:Key):
-    MasterGeometryReads p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k=
-      actualExplicitMasterTraceGeometryReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k):=by
-  classical
-  unfold actualExplicitMasterDecodedGeometryJan02
-  rw [dif_pos hv,dif_pos hm]
-  unfold actualExplicitGeometryOnlyOwnerArgumentReadsJan02 actualExplicitMasterTraceGeometryReadsJan02
-    actualExplicitMasterTraceOwnReadsJan02
-  rw [actualExplicitMasterPriorReadsOfValidJan02 p hv k,
-    actualExplicitMasterTraceAssignmentsOfValidJan02 p hv k]
-  congr 1
-  rw [List.flatMap_map]
-  apply List.flatMap_congr_left
-  intro i hi
-  exact (actualExplicitAbsoluteSourceReads_eqJan02 _ _ _ _ _ _ _ _ i).symm
-
-theorem actualExplicitMasterGeometryReadsFromTraceJan02(p:GB)(hp:(GlobalTable p).table.admissible)(k:Key):
-    MasterGeometryReads p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k=
-      actualExplicitMasterTraceGeometryReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k):=by
-  have hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
-  have hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
-    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hp
-    split at hp
-    Â· exact hp.2
-    Â· exact False.elim hp
-  exact actualExplicitMasterGeometryReadsOfValidJan02 p hv hm k
-
-/-- Full actual original selected reads at the owner, from
-the absolute local assignment (including send-target token
-and open-target coarse site). The input-site incidence is
-a separate literal original list; both preserve order. -/
-def actualExplicitMasterTraceOwnedReadsJan02(v:Trace):List Read:=
-  v.assignment.flatMap (actualExplicitAbsoluteOwnerFullReadsJan02
-    (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
-    (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads
-    actualOldPhysicalInputSiteRead432 actualOldPhysicalOutputSiteRead432)
-def actualExplicitMasterTraceInputSitesJan02(v:Trace):List Read:=
-  v.assignment.flatMap (actualExplicitAbsoluteSlotSitesJan02
-    (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank)
-
-theorem actualExplicitMasterTraceOwnedReadsOfValidJan02(p:GB)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset)(k:Key):
-    actualOldOwnedDecorationReads432 (gkey p)
-      (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
-      (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads
-      actualOldPhysicalInputSiteRead432 actualOldPhysicalOutputSiteRead432
-      (actualExplicitMasterSlotOwnOfValidJan02 p hv) (gd p) k=
-      actualExplicitMasterTraceOwnedReadsJan02 (actualExplicitGlobalOwnerTraceJan02 p k):=by
-  unfold actualOldOwnedDecorationReads432 actualExplicitMasterTraceOwnedReadsJan02
-  rw [actualExplicitMasterTraceAssignmentsOfValidJan02 p hv k,List.flatMap_map]
-  simp_rw [actualExplicitAbsoluteOwnerFullReads_eqJan02]
-  simp [actualExplicitMasterSlotOwnOfValidJan02]
-
-theorem actualExplicitMasterTraceInputSitesOfValidJan02(p:GB)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset)(k:Key):
-    actualExplicitInputOwnerSiteReadsJan02 (gkey p)
-      (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
-      (actualExplicitMasterSlotOwnOfValidJan02 p hv) (gd p) k=
-      actualExplicitMasterTraceInputSitesJan02 (actualExplicitGlobalOwnerTraceJan02 p k):=by
-  unfold actualExplicitInputOwnerSiteReadsJan02 actualExplicitMasterTraceInputSitesJan02
-  rw [actualExplicitMasterTraceAssignmentsOfValidJan02 p hv k,List.flatMap_map]
-  simp_rw [actualExplicitAbsoluteSlotSites_eqJan02]
-  simp [actualExplicitMasterSlotOwnOfValidJan02]
-
-/-- Actual original region name and word at the stored bounded
-reverse ordinal. This exact list decodes every chosen local
-word including empty words; it is not an all-possible list. -/
-def actualExplicitMasterTraceRegionWordJan02(t:â„•Ã—â„•):Option
-    (RegionÃ—ActualOldPricedNumberedWord432 (Slot N.val) Read Unit):=do
-  let rowâ†regionsM.reverse[t.1]?
-  let wordâ†row.2[t.2]?
-  pure (row.1,word)
-
-/-- Original base comparison read order is chronological
-(the original region loop); each selected raw word is the
-actual chosen occurrence. The raw sign-incidence order is
-the original reversed full Duhamel product. -/
-def actualExplicitMasterTraceComparisonReadsJan02(t:Trace):List Read:=
-  (t.regions.reverse.filterMap actualExplicitMasterTraceRegionWordJan02).flatMap
-    (fun p=>(p.2.word ()).reads)
-def actualExplicitMasterTraceComparisonRawReadsJan02(t:Trace):List Read:=
-  (t.regions.filterMap actualExplicitMasterTraceRegionWordJan02).flatMap
-    (fun p=>p.2.raw.map (fun a=>ActualOldPhysicalRead432.fineSite
-      (actualOldComparisonUnderlyingCoord432 a).1))
-
-/-- The actual original selected reverse ordinal decodes to
-the same physical picked-row occurrence. Repeated values and
-empty words are distinguished by the index. -/
-theorem actualExplicitMasterTracePickedAtJan02(p:GB)(i:Fin regionsM.reverse.length):
-    actualExplicitMasterTraceRegionWordJan02
-      (i.val,((actualExplicitOriginalOrdinalAtJan02 () regionsM (gj p)).1)[i.val]'(
-        by rw [actualExplicitOriginalOrdinalAtCountJan02]; exact i.isLt))=
-      (actualOldPickedRegionReadWordAt432 () regionsM (gj p)).picked[i.val]? :=by
-  have hv:=actualExplicitOriginalOrdinalPickedValidJan02 () regionsM (gj p)
-  have h:=actualExplicitPickedAtOrdinalJan02 hv i.val
-  unfold actualExplicitMasterTraceRegionWordJan02
-  simpa [List.getElem?_eq_getElem] using h
-
-/-- Complete originally picked list, filtered by real physical
-owner, is recovered by decoding its local numbered trace.
-Both ordered blocks are functions of this single list. -/
-theorem actualExplicitMasterTracePickedListJan02(p:GB)(k:Key):
-    ((actualExplicitGlobalOwnerTraceJan02 p k).regions.filterMap
-      actualExplicitMasterTraceRegionWordJan02)=
-    (actualOldPickedRegionReadWordAt432 () regionsM (gj p)).picked.filter
-      (fun a=>globalRegionKey a.1=k):=by
-  classical
-  let picked:=(actualOldPickedRegionReadWordAt432 () regionsM (gj p)).picked
-  have hv:=actualExplicitOriginalOrdinalPickedValidJan02 () regionsM (gj p)
-  have hnames:=actualExplicitPickedNamesJan02 hv
-  have hlen:picked.length=regionsM.reverse.length:=by
-    simpa [picked] using congrArg List.length hnames
-  have hpicked:picked=List.ofFn (fun i:Fin regionsM.reverse.length=>
-      picked.get (Fin.cast hlen.symm i)):=by
-    apply List.ext_get
-    Â· simp [hlen]
-    Â· intro i h1 h2
-      simp [List.get_ofFn]
-  have hname:âˆ€i:Fin regionsM.reverse.length,
-      (picked.get (Fin.cast hlen.symm i)).1=(regionsM.reverse.get i).1:=by
-    intro i
-    have he:=congrArg (fun l:List Region=>l[i.val]?) hnames
-    simpa [picked,List.getElem?_map,List.getElem?_eq_getElem i.isLt,hlen] using he
-  unfold actualExplicitGlobalOwnerTraceJan02
-  change ((List.finRange regionsM.reverse.length).filterMap _).filterMap _=_
-  rw [List.filterMap_filterMap,hpicked,List.ofFn_eq_map]
-  simp only [List.filter_map,Function.comp_def]
-  apply List.congr
-  intro i
-  have hi:=actualExplicitMasterTracePickedAtJan02 p i
-  have hlenO:=actualExplicitOriginalOrdinalAtCountJan02 () regionsM (gj p)
-  by_cases h:globalRegionKey (regionsM.reverse.get i).1=k
-  Â· simp [h,â†hname i,List.getElem?_eq_getElem,hlenO,hi,picked,hlen]
-  Â· simp [h,â†hname i]
-
-/-- Original raw comparison incidence is the original owned
-all-raw-letter expansion, transposed to the same selected
-picked words at this key. In contrast the numerical base read
-is in chronological region order. -/
-theorem actualExplicitMasterTraceRawComparisonEqJan02(p:GB)(k:Key):
-    actualExplicitGlobalComparisonRawReadsJan02 DMn SLMn mult sites r Kset O () regionsM
-      globalRegionKey (gj p) k=
-      actualExplicitMasterTraceComparisonRawReadsJan02 (actualExplicitGlobalOwnerTraceJan02 p k):=by
-  unfold actualExplicitGlobalComparisonRawReadsJan02 actualExplicitMasterTraceComparisonRawReadsJan02
-  rw [actualExplicitOriginalOwnedLettersFromPickedJan02,
-    actualExplicitMasterTracePickedListJan02]
-  simp [List.filter_flatMap,List.flatMap_filter,Function.comp_def,List.map_flatMap,List.map_map]
-
-/-- The actual fresh declared region names are distinct; the
-same picked list contains exactly one actual word for each
-name. Reverse its selected physical owner trace to recover
-the chronological original base read order, not a sorted
-value list. -/
-theorem actualExplicitMasterTraceComparisonEqJan02(p:GB)(k:Key)
-    (hNames:Function.Injective regionNames):
-    ((regionsM.map Prod.fst).filter fun a=>globalRegionKey a=k).flatMap
-      (MasterComparisonRead (gj p))=
-      actualExplicitMasterTraceComparisonReadsJan02 (actualExplicitGlobalOwnerTraceJan02 p k):=by
-  classical
-  let picked:=(actualOldPickedRegionReadWordAt432 () regionsM (gj p)).picked
-  have hp:=actualExplicitPickedNamesJan02 (actualExplicitOriginalOrdinalPickedValidJan02 () regionsM (gj p))
-  have hn:(picked.map Prod.fst).Nodup:=by
-    rw [hp,List.map_reverse]
-    simp [regionsM,List.nodup_ofFn,hNames]
-  unfold actualExplicitMasterTraceComparisonReadsJan02
-  rw [List.filterMap_reverse,actualExplicitMasterTracePickedListJan02,List.filter_reverse]
-  rw [â†List.map_reverse] at hp
-  rw [â†List.reverse_inj.mp hp]
-  simp only [List.filter_map,List.flatMap_map,Function.comp_def]
-  apply List.flatMap_congr
-  intro a ha
-  have hpa:aâˆˆpicked:=by simpa [picked] using (List.mem_filter.mp ha).1
-  unfold actualOldSelectedComparisonRegionReads432
-  rw [actualExplicitPickedRegionSingletonJan02 picked hn a hpa]
-  simp
-
-/-- True saturated geometry block, using the exact original
-absolute input-owner relation on a candidate complete family.
-The same-site physical type relation is certified before
-graph by the complete local support disjointness. -/
-def actualExplicitMasterTraceOrbitBlockJan02(t:Keyâ†’Trace)(component:Keyâ†’Key)(k:Key):List Read:=
-  ((actualExplicitMasterTracePriorReadsJan02 k (t k)).toFinsetâˆª
-    actualExplicitTraceOrbitReadsJan02
-      (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
-      (fun q=>(t q).assignment)
-      (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads
-      component k).toList
-
-theorem actualExplicitMasterTraceOrbitBlockEqJan02(p:GB)(k:Key)(component:Keyâ†’Key)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset)
-    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
-    (hlocal:âˆ€i j a b,actualExplicitMasterSlotOwnOfValidJan02 p hv (gkey p i)=some aâ†’
-      actualExplicitMasterSlotOwnOfValidJan02 p hv (gkey p j)=some bâ†’
-      actualColorOrbitSlotClassJan02 (gkey p i)=actualColorOrbitSlotClassJan02 (gkey p j)â†’
-      component a=component b):
-    MasterOrbitGeometryReads p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k=
-      actualExplicitMasterTraceOrbitBlockJan02 (actualExplicitGlobalOwnerTraceJan02 p) component k:=by
-  classical
-  let own:=actualExplicitMasterSlotOwnOfValidJan02 p hv
-  have ho:âˆ€i,âˆƒq,own (gkey p i)=some q:=by
-    intro i
-    obtain âŸ¨q,_,hqâŸ©:=
-      actualOldPregraphPhysicalSlotGasKey_cover432 DMn.shape SLMn.shape mult Bset Kset O
-        globalOrder globalRegionKey (ga p) (gc p) (gbs p) hv.1 hv.2.1 (gword p) hv.2.2.2
-        (fun r=>hAll _) i
-        (by
-          have hh:=(actualExplicitCanonicalOldKeyRangeJan02 (ga p) (gc p) (gkey p i)).mp âŸ¨i,rflâŸ©
-          rcases hh with âŸ¨x,hx,rflâŸ©|âŸ¨x,hx,rflâŸ©
-          Â· exact Or.inl âŸ¨âŸ¨x,hxâŸ©,rflâŸ©
-          Â· exact Or.inr âŸ¨âŸ¨x,hxâŸ©,rflâŸ©)
-    exact âŸ¨q,hqâŸ©
-  unfold actualExplicitMasterDecodedGeometryJan02
-  rw [dif_pos hv,dif_pos hm]
-  unfold actualExplicitGeometryOrbitArgumentReadsJan02 actualExplicitMasterTraceOrbitBlockJan02
-  rw [actualExplicitMasterPriorReadsOfValidJan02 p hv k]
-  have he:=actualExplicitTraceOrbitReplayJan02 (gkey p)
-    (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
-    (gd p) own (fun q=>(actualExplicitGlobalOwnerTraceJan02 p q).assignment) ho
-    (actualExplicitMasterTraceAssignmentsOfValidJan02 p hv)
-    (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads
-    component hlocal k
-  congr 2
-  -- The decoded geometric owner is the unique original owner,
-  -- and its own path arguments are the original assigned reads.
-  convert he using 1
-  funext x
-  by_cases hx:xâˆˆSet.range (gkey p)
-  Â· obtain âŸ¨i,rflâŸ©:=hx
-    simp [own,actualExplicitDecodedWholeSiteGeometryJan02,actualExplicitMasterSlotOwnOfValidJan02]
-  Â· simp [hx]
-
-theorem actualExplicitMasterTraceOrbitBlockLocalEqJan02
-    (t t':Keyâ†’Trace)(component:Keyâ†’Key)(k:Key)
-    (h:âˆ€q,component q=component kâ†’t q=t' q):
-    actualExplicitMasterTraceOrbitBlockJan02 t component k=
-      actualExplicitMasterTraceOrbitBlockJan02 t' component k:=by
-  unfold actualExplicitMasterTraceOrbitBlockJan02
-  rw [h k rfl]
-  congr 2
-  exact actualExplicitTraceOrbitLocalEqJan02 _ _ _ _ _ component
-    (fun q=>(t' q).assignment) k (fun q hq=>congrArg ActualExplicitOwnerSelectionTraceJan02.assignment (h q hq))
-
-/-- Exact ordered original complete key read. All blocks except
-the saturated orbit geometry are directly replayed by this
-key's trace; the orbit block is the finite union of actual
-same-site physical-type dependencies from its own component,
-never an independent numerical callback. -/
-def actualExplicitMasterTraceCompleteReadJan02(k:Key)(tr:Trace)(orbit:List Read)
-    (P:Packet)(mask:List Read:=[]):List Read:=
-  globalReads k++MasterExponentRootRead k++actualExplicitMasterCQueryReadsJan02 k++MasterPostExtraReads k++MasterScalarRootRead k++
-  actualExplicitMasterTraceGeometryReadsJan02 k tr++orbit++mask++
-  (P.raw.toList.map ActualOldPhysicalRead432.raw)++
-  actualOldSelectedPostRoleReads432 DMn SLMn rGraphMaster rScalarMaster
-    (actualOldSelectedPostRoleOfKey432 DMn SLMn mult Bset Kset O k)++
-  actualExplicitMasterTracePriorReadsJan02 k tr++
-  actualExplicitMasterTraceComparisonReadsJan02 tr++
-  actualExplicitMasterTraceComparisonRawReadsJan02 tr++
-  actualExplicitMasterTraceInputSitesJan02 tr++
-  actualExplicitMasterTraceOwnedReadsJan02 tr
-
-theorem actualExplicitMasterSkeletonCompleteReadEqJan02(p:GB)(k:Key)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset)
-    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
-    (hNames:Function.Injective regionNames):
-    (SkeletonOf p).keyRead k=actualExplicitMasterTraceCompleteReadJan02 k
-      (actualExplicitGlobalOwnerTraceJan02 p k)
-      (MasterOrbitGeometryReads p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k)
-      (actualExplicitGlobalCurrentPacketJan02 DMn.shape SLMn.shape mult sites r Kset O
-        MasterMandatory MasterOptional (MasterPriorOrbitOf p) k):=by
-  classical
-  unfold actualExplicitMasterWindowSkeletonJan02 actualExplicitCompleteGlobalBranchJan02
-  rw [dif_pos hv]
-  unfold actualOldProvenanceKeyCompleteRead432 actualExplicitGlobalBranchBaseReadsJan02
-    actualExplicitMasterTraceCompleteReadJan02
-  rw [actualExplicitMasterGeometryReadsOfValidJan02 p hv hm,
-    actualExplicitMasterPriorReadsOfValidJan02 p hv k,
-    actualExplicitMasterTraceComparisonEqJan02 p k hNames,
-    actualExplicitMasterTraceRawComparisonEqJan02 p k,
-    actualExplicitMasterTraceInputSitesOfValidJan02 p hv k,
-    actualExplicitMasterTraceOwnedReadsOfValidJan02 p hv k]
-  simp only [List.append_assoc]
-
-theorem actualExplicitMasterTraceCompleteReadEqJan02(p:GB)(k:Key)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset)
-    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
-    (hNames:Function.Injective regionNames):
-    (GlobalTable p).keyRead k=actualExplicitMasterTraceCompleteReadJan02 k
-      (actualExplicitGlobalOwnerTraceJan02 p k)
-      (MasterOrbitGeometryReads p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k)
-      (actualExplicitGlobalCurrentPacketJan02 DMn.shape SLMn.shape mult sites r Kset O
-        MasterMandatory MasterOptional (FinalPriorOf p) k)
-      ((MaskOf p k).toList.map (fun y=>ActualOldPhysicalRead432.coarseSite (fromNativeSite y))):=by
-  classical
-  unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02
-  rw [dif_pos hv]
-  unfold actualOldProvenanceKeyCompleteRead432 actualExplicitGlobalBranchBaseReadsJan02
-    actualExplicitMasterTraceCompleteReadJan02
-  rw [actualExplicitMasterGeometryReadsOfValidJan02 p hv hm,
-    actualExplicitMasterPriorReadsOfValidJan02 p hv k,
-    actualExplicitMasterTraceComparisonEqJan02 p k hNames,
-    actualExplicitMasterTraceRawComparisonEqJan02 p k,
-    actualExplicitMasterTraceInputSitesOfValidJan02 p hv k,
-    actualExplicitMasterTraceOwnedReadsOfValidJan02 p hv k]
-  simp only [List.append_assoc]
-
-/-- Actual numerical guard/rare/explicit-coordinate packet is
-a literal function of its original local guard trace. The coarse
-remote support is separate (test-only metadata) and must not be
-fed back as extra numerical U or extra hard factors. -/
-def actualExplicitMasterTracePriorPacketJan02(k:Key)(tr:Trace):Packet:=
-  let P:=match tr.guard with
-    | .E support hard int remote variant raw orbitRaw orbitInt rareArgs=>
-      actualOldCurrentReadPacketUnion432
-        (actualExplicitMasterGuardReadPacketJan02 S V T v cut sites r
-          (hardâˆªintâˆª(if variant=.companion then rareArgs.toFinset else âˆ…))
-          (actualOldOccupiedIncomingGoodReads432 supportâˆªhardâˆªraw))
-        (actualExplicitMasterGuardReadPacketJan02 S V T v cut sites r orbitInt orbitRaw)
-    | .K support flags hard=>
-      actualExplicitMasterGuardReadPacketJan02 S V T v cut sites r hard
-        (actualOldOccupiedIncomingGoodReads432 (support\flags)âˆª
-          actualOldOccupiedIncomingGoodReads432 flagsâˆªhard)
-    | .none=>{}
-  actualOldCurrentReadPacketUnion432 P {z:=globalBaseZSource k}
-
-/-- Reordered packet union is literal fieldwise Finset union.
-The own prior numerical guard is unchanged; orbit dependency
-support and per-key explicit Z are attached once before graph. -/
-theorem actualExplicitMasterTracePriorPacketEqJan02(p:GB)(k:Key):
-    MasterPriorOrbitOf p k=
-      actualExplicitMasterTracePriorPacketJan02 k (actualExplicitGlobalOwnerTraceJan02 p k):=by
-  classical
-  unfold actualExplicitMasterTracePriorPacketJan02 actualExplicitGlobalOwnerTraceJan02
-    actualExplicitGlobalGuardTraceJan02 actualExplicitGlobalPriorGuardPacketJan02
-  split
-  next e he=>
-    have hcomp:globalCompanion p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2 e=trueâ†’
-        remoteComplete p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e=true:=by
-      intro h
-      by_cases hE:eâˆˆGlobalE
-      Â· simp only [dif_pos hE] at h
-        by_cases hr:remoteComplete p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e=true
-        Â· exact hr
-        Â· have hf:remoteComplete p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e=false:=
-            Bool.eq_false_of_not_eq_true hr
-          simp [hf,actualExplicitEAlternativeCompanionJan02] at h
-      Â· simp [hE] at h
-    by_cases hc:globalCompanion p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2 e=true
-    Â· have hr:=hcomp hc
-      simp [he,hc,hr,actualExplicitPriorGuardRecipeJan02.EGateRaw,
-        explicitWholeSiteRecipeJan02,actualOldCurrentReadPacketUnion432,
-        Finset.union_assoc,Finset.union_comm,Finset.union_left_comm]
-    Â· simp [he,hc,actualExplicitPriorGuardRecipeJan02.EGateRaw,
-        explicitWholeSiteRecipeJan02,actualOldCurrentReadPacketUnion432,
-        Finset.union_assoc,Finset.union_comm,Finset.union_left_comm]
-  all_goals simp [actualExplicitPriorGuardRecipeJan02.KGateRaw,
-    actualOldCurrentReadPacketUnion432,Finset.union_assoc,Finset.union_comm,Finset.union_left_comm]
-
-theorem actualExplicitMasterTracePriorPacketLocalEqJan02(p p':GB)(k:Key)
-    (h:actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k):
-    MasterPriorOrbitOf p k=MasterPriorOrbitOf p' k:=by
-  rw [actualExplicitMasterTracePriorPacketEqJan02 p k,
-    actualExplicitMasterTracePriorPacketEqJan02 p' k,h]
-
-/-- Two literal original branches with the same complete
-local source trace give precisely the same ordered registered
-key read, once the actual physical component closure is
-certified for both original input words. -/
-theorem actualExplicitMasterSkeletonCompleteReadLocalEqJan02(p p':GB)(k:Key)(component:Keyâ†’Key)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset)
-    (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')âˆ§(gbs p').length=GlobalRoles.lengthâˆ§
-      (gcs p').length=GlobalRoles.lengthâˆ§(gc p')âŠ†(gword p').value.raw.toFinset)
-    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
-    (hm':actualOldProvenancePhysicalMatch432 WMaster (ga p') (gc p') (gd p'))
-    (hNames:Function.Injective regionNames)
-    (hlocal:âˆ€i j a b,actualExplicitMasterSlotOwnOfValidJan02 p hv (gkey p i)=some aâ†’
-      actualExplicitMasterSlotOwnOfValidJan02 p hv (gkey p j)=some bâ†’
-      actualColorOrbitSlotClassJan02 (gkey p i)=actualColorOrbitSlotClassJan02 (gkey p j)â†’
-      component a=component b)
-    (hlocal':âˆ€i j a b,actualExplicitMasterSlotOwnOfValidJan02 p' hv' (gkey p' i)=some aâ†’
-      actualExplicitMasterSlotOwnOfValidJan02 p' hv' (gkey p' j)=some bâ†’
-      actualColorOrbitSlotClassJan02 (gkey p' i)=actualColorOrbitSlotClassJan02 (gkey p' j)â†’
-      component a=component b)
-    (ht:âˆ€q,component q=component kâ†’actualExplicitGlobalOwnerTraceJan02 p q=actualExplicitGlobalOwnerTraceJan02 p' q):
-    (SkeletonOf p).keyRead k=(SkeletonOf p').keyRead k:=by
-  rw [actualExplicitMasterSkeletonCompleteReadEqJan02 p k hv hm hNames,
-      actualExplicitMasterSkeletonCompleteReadEqJan02 p' k hv' hm' hNames,
-      actualExplicitMasterTraceOrbitBlockEqJan02 p k component hv hm hlocal,
-      actualExplicitMasterTraceOrbitBlockEqJan02 p' k component hv' hm' hlocal',
-      actualExplicitMasterTraceOrbitBlockLocalEqJan02 _ _ component k ht,ht k rfl]
-  have h:=actualExplicitMasterTracePriorPacketLocalEqJan02 p p' k (ht k rfl)
-  congr 1
-  unfold actualExplicitGlobalCurrentPacketJan02
-  rw [h]
-
-/-- Physical raw/coarse/explicit coordinate closures have no
-outside dependence once the exact ordered key read and original
-per-key guard trace agree. This is the actual stamped physical
-RHS/current packet, not equality of a generic map. -/
-theorem actualExplicitMasterSkeletonPhysicalClosuresLocalEqJan02(p p':GB)(k:Key)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset)
-    (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')âˆ§(gbs p').length=GlobalRoles.lengthâˆ§
-      (gcs p').length=GlobalRoles.lengthâˆ§(gc p')âŠ†(gword p').value.raw.toFinset)
-    (ht:actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k)
-    (hr:(SkeletonOf p).keyRead k=(SkeletonOf p').keyRead k):
-    (SkeletonOf p).keyRaw k=(SkeletonOf p').keyRaw kâˆ§
-    (SkeletonOf p).keyCoarse k=(SkeletonOf p').keyCoarse kâˆ§
-    (SkeletonOf p).keyZ k=(SkeletonOf p').keyZ k:=by
-  have hP:=actualExplicitMasterTracePriorPacketLocalEqJan02 p p' k ht
-  have hQ:actualExplicitGlobalCurrentPacketJan02 DMn.shape SLMn.shape mult sites r Kset O
-      MasterMandatory MasterOptional (MasterPriorOrbitOf p) k=
-    actualExplicitGlobalCurrentPacketJan02 DMn.shape SLMn.shape mult sites r Kset O
-      MasterMandatory MasterOptional (MasterPriorOrbitOf p') k:=by
-    unfold actualExplicitGlobalCurrentPacketJan02
-    rw [hP]
-  unfold actualExplicitMasterWindowSkeletonJan02 actualExplicitCompleteGlobalBranchJan02 at hr âŠ¢
-  rw [dif_pos hv,dif_pos hv'] at hr âŠ¢
-  rw [hQ,hr]
-  exact âŸ¨rfl,rfl,rflâŸ©
-
-theorem actualExplicitMasterCompleteReadLocalEqJan02(p p':GB)(k:Key)(component:Keyâ†’Key)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset)
-    (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')âˆ§(gbs p').length=GlobalRoles.lengthâˆ§
-      (gcs p').length=GlobalRoles.lengthâˆ§(gc p')âŠ†(gword p').value.raw.toFinset)
-    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
-    (hm':actualOldProvenancePhysicalMatch432 WMaster (ga p') (gc p') (gd p'))
-    (hNames:Function.Injective regionNames)
-    (hlocal:âˆ€i j a b,actualExplicitMasterSlotOwnOfValidJan02 p hv (gkey p i)=some aâ†’
-      actualExplicitMasterSlotOwnOfValidJan02 p hv (gkey p j)=some bâ†’
-      actualColorOrbitSlotClassJan02 (gkey p i)=actualColorOrbitSlotClassJan02 (gkey p j)â†’
-      component a=component b)
-    (hlocal':âˆ€i j a b,actualExplicitMasterSlotOwnOfValidJan02 p' hv' (gkey p' i)=some aâ†’
-      actualExplicitMasterSlotOwnOfValidJan02 p' hv' (gkey p' j)=some bâ†’
-      actualColorOrbitSlotClassJan02 (gkey p' i)=actualColorOrbitSlotClassJan02 (gkey p' j)â†’
-      component a=component b)
-    (ht:âˆ€q,component q=component kâ†’actualExplicitGlobalOwnerTraceJan02 p q=actualExplicitGlobalOwnerTraceJan02 p' q)
-    (hRaw:(SkeletonOf p).keyRaw k=(SkeletonOf p').keyRaw k)
-    (hZ:(SkeletonOf p).keyZ k=(SkeletonOf p').keyZ k):
-    (GlobalTable p).keyRead k=(GlobalTable p').keyRead k:=by
-  rw [actualExplicitMasterTraceCompleteReadEqJan02 p k hv hm hNames,
-      actualExplicitMasterTraceCompleteReadEqJan02 p' k hv' hm' hNames,
-      actualExplicitMasterTraceOrbitBlockEqJan02 p k component hv hm hlocal,
-      actualExplicitMasterTraceOrbitBlockEqJan02 p' k component hv' hm' hlocal',
-      actualExplicitMasterTraceOrbitBlockLocalEqJan02 _ _ component k ht,ht k rfl]
-  have h:=actualExplicitMasterTracePriorPacketLocalEqJan02 p p' k (ht k rfl)
-  have hW:WindowOf p k=WindowOf p' k:=by
-    unfold actualExplicitMasterKeyWindowClosureJan02
-    rw [hRaw,hZ]
-  have hM:MaskOf p k=MaskOf p' k:=by
-    unfold actualExplicitMasterKeyWindowMaskSupportJan02
-    rw [hRaw,hZ]
-  rw [hM]
-  congr 1
-  unfold actualExplicitGlobalCurrentPacketJan02
-  rw [h,hW]
-
-/-- Physical raw/coarse/explicit coordinate closures have no
-outside dependence once the exact ordered key read and original
-per-key guard trace agree. This is the actual stamped physical
-RHS/current packet, not equality of a generic map. -/
-theorem actualExplicitMasterPhysicalClosuresLocalEqJan02(p p':GB)(k:Key)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset)
-    (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')âˆ§(gbs p').length=GlobalRoles.lengthâˆ§
-      (gcs p').length=GlobalRoles.lengthâˆ§(gc p')âŠ†(gword p').value.raw.toFinset)
-    (ht:actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k)
-    (hr:(GlobalTable p).keyRead k=(GlobalTable p').keyRead k)
-    (hRaw:(SkeletonOf p).keyRaw k=(SkeletonOf p').keyRaw k)
-    (hZ:(SkeletonOf p).keyZ k=(SkeletonOf p').keyZ k):
-    (GlobalTable p).keyRaw k=(GlobalTable p').keyRaw kâˆ§
-    (GlobalTable p).keyCoarse k=(GlobalTable p').keyCoarse kâˆ§
-    (GlobalTable p).keyZ k=(GlobalTable p').keyZ k:=by
-  have hP:=actualExplicitMasterTracePriorPacketLocalEqJan02 p p' k ht
-  have hW:WindowOf p k=WindowOf p' k:=by
-    unfold actualExplicitMasterKeyWindowClosureJan02
-    rw [hRaw,hZ]
-  have hQ:actualExplicitGlobalCurrentPacketJan02 DMn.shape SLMn.shape mult sites r Kset O
-      MasterMandatory MasterOptional (FinalPriorOf p) k=
-    actualExplicitGlobalCurrentPacketJan02 DMn.shape SLMn.shape mult sites r Kset O
-      MasterMandatory MasterOptional (FinalPriorOf p') k:=by
-    unfold actualExplicitGlobalCurrentPacketJan02
-    rw [hP,hW]
-  unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hr âŠ¢
-  rw [dif_pos hv,dif_pos hv'] at hr âŠ¢
-  rw [hQ,hr]
-  exact âŸ¨rfl,rfl,rflâŸ©
-
-/-- Therefore per-key original source and guard legality in
-the fresh direct compiler is a true function of its retained
-local source/guard trace on the fixed original stage. This
-does not prove the emitter's actual legalities, but removes
-outside-completion dependence from the conditions themselves. -/
-def actualExplicitMasterTraceSourceLegalJan02(k:Key)(v:Trace)
-    (hkey:v.independent.1=k):Prop:=
-  globalPerKeySourceLegal k (hkey â–¸ v.independent.2)
-    (actualExplicitMasterTraceGeometryReadsJan02 k v) âˆ§
-  globalPerKeyGuardLegal k (hkey â–¸ v.independent.2)
-    (actualExplicitMasterTraceGeometryReadsJan02 k v) v.guard
-
-/-- The reconstructed geometry other-condition really uses
-the original local source records BEFORE admission. The valid
-basis and matching receipts are structural and do not presuppose
-the actual eligibility or other-condition. -/
-theorem actualExplicitMasterDecodedOtherLocalJan02(p:GB)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset)
-    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p)):
-    (match globalGeometry p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) with
-      | none=>False | some P=>P.other) â†”
-      globalFixedOuterChartLegal âˆ§ âˆ€k:Key,globalPerKeySourceLegal k (p.1.1 k)
-        (actualExplicitMasterTraceGeometryReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k)):=by
-  have hr:âˆ€k,MasterGeometryReads p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k=
-      actualExplicitMasterTraceGeometryReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k):=
-    actualExplicitMasterGeometryReadsOfValidJan02 p hv hm
-  simp_rw [â†hr]
-  unfold actualExplicitMasterDecodedGeometryJan02
-  rw [dif_pos hv,dif_pos hm]
-  rfl
-
-/-- A true guard test is required for every actual prior E/K
-owner, including zero-leg roles, and every actual leg owner
-(including a comparison-owned mandatory key). A current
-fixed O or post key with no leg is not an extra E/K guard. -/
-def actualExplicitMasterTraceNeedsGuardJan02(k:Key)(t:Trace):Prop:=
-  t.assignmentâ‰ [] âˆ¨ kâˆˆactualOldPregraphPriorGuardOwnerRoster432
-    DMn.shape SLMn.shape mult Bset Kset O globalOrder
-
-/-- Source legality itself is pointwise under actual complete
-trace equality; it is not an additional condition on the
-outside suffixes of a globally reconstructed branch. -/
-theorem actualExplicitMasterTraceIntrinsicRawEqJan02(p p':GB)(k:Key)
-    (h:actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k):
-    globalIntrinsicURaw k (p.1.1 k)=globalIntrinsicURaw k (p'.1.1 k):=by
-  have hh:=congrArg ActualExplicitOwnerSelectionTraceJan02.independent h
-  change (âŸ¨k,p.1.1 kâŸ©:Î£k:Key,IndependentSource k)=âŸ¨k,p'.1.1 kâŸ© at hh
-  exact congrArg (globalIntrinsicURaw k) (eq_of_heq (Sigma.mk.inj_iff.mp hh).2)
-
-/-- Original remote stencil geometry depends on exactly the
-complete local independent source, numbered first records,
-ordered genuine geometry arguments and absolute path labels.
-No outside global word index or coefficient enters ELocal. -/
-theorem actualExplicitMasterTraceELocalEqJan02(p p':GB)(k:Key)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset)
-    (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')âˆ§(gbs p').length=GlobalRoles.lengthâˆ§
-      (gcs p').length=GlobalRoles.lengthâˆ§(gc p')âŠ†(gword p').value.raw.toFinset)
-    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
-    (hm':actualOldProvenancePhysicalMatch432 WMaster (ga p') (gc p') (gd p'))
-    (h:actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k):
-    ELocal p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k=
-      ELocal p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') k:=by
-  have hh:=congrArg ActualExplicitOwnerSelectionTraceJan02.independent h
-  change (âŸ¨k,p.1.1 kâŸ©:Î£k:Key,IndependentSource k)=âŸ¨k,p'.1.1 kâŸ© at hh
-  have hl:p.1.1 k=p'.1.1 k:=eq_of_heq (Sigma.mk.inj_iff.mp hh).2
-  have hfirst:=congrArg ActualExplicitOwnerSelectionTraceJan02.prior h
-  have hlabels:=congrArg ActualExplicitOwnerSelectionTraceJan02.assignment h
-  rw [actualExplicitMasterGeometryReadsOfValidJan02 p hv hm,
-    actualExplicitMasterGeometryReadsOfValidJan02 p' hv' hm',h,hl]
-  exact congrArgâ‚‚ (fun first labels=>globalELocalGeometry k (p'.1.1 k) first
-    (actualExplicitMasterTraceGeometryReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p' k)) labels)
-    hfirst hlabels
-
-/-- Same original complete projected stencil before 600r, not
-an arbitrary copied remote test. This includes exact physical
-RHS and window closures on both actual prior witnesses. -/
-theorem actualExplicitMasterTraceEProjectedStencilEqJan02(p p':GB)(k:Key)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset)
-    (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')âˆ§(gbs p').length=GlobalRoles.lengthâˆ§
-      (gcs p').length=GlobalRoles.lengthâˆ§(gc p')âŠ†(gword p').value.raw.toFinset)
-    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
-    (hm':actualOldProvenancePhysicalMatch432 WMaster (ga p') (gc p') (gd p'))
-    (h:actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k):
-    actualExplicitMasterEProjectedStencilJan02 p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k=
-      actualExplicitMasterEProjectedStencilJan02 p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') k:=by
-  have hh:=congrArg ActualExplicitOwnerSelectionTraceJan02.independent h
-  change (âŸ¨k,p.1.1 kâŸ©:Î£k:Key,IndependentSource k)=âŸ¨k,p'.1.1 kâŸ© at hh
-  have hl:p.1.1 k=p'.1.1 k:=eq_of_heq (Sigma.mk.inj_iff.mp hh).2
-  unfold actualExplicitMasterEProjectedStencilJan02
-  rw [actualExplicitMasterGeometryReadsOfValidJan02 p hv hm,
-    actualExplicitMasterGeometryReadsOfValidJan02 p' hv' hm',h,hl]
-
-theorem actualExplicitMasterTraceGuardLocalEqJan02(p p':GB)(k:Key)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset)
-    (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')âˆ§(gbs p').length=GlobalRoles.lengthâˆ§
-      (gcs p').length=GlobalRoles.lengthâˆ§(gc p')âŠ†(gword p').value.raw.toFinset)
-    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
-    (hm':actualOldProvenancePhysicalMatch432 WMaster (ga p') (gc p') (gd p'))
-    (h:actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k):
-    ownerEligible p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2 kâ†”
-      ownerEligible p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') p'.2 k:=by
-  have hh:=congrArg ActualExplicitOwnerSelectionTraceJan02.independent h
-  change (âŸ¨k,p.1.1 kâŸ©:Î£k:Key,IndependentSource k)=âŸ¨k,p'.1.1 kâŸ© at hh
-  have hl:p.1.1 k=p'.1.1 k:=eq_of_heq (Sigma.mk.inj_iff.mp hh).2
-  rw [actualExplicitMasterGeometryReadsOfValidJan02 p hv hm,
-      actualExplicitMasterGeometryReadsOfValidJan02 p' hv' hm',hl]
-  have hg:=congrArg ActualExplicitOwnerSelectionTraceJan02.guard h
-  change GuardOf p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2 k=
-    GuardOf p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') p'.2 k at hg
-  rw [h,hg]
-
-/-- The valid complete structural original assignment already
-determines a decoded whole-site record and its actual owner map.
-Neither guard eligibility nor the original other conditions are
-assumed in constructing this receipt. -/
-theorem actualExplicitMasterDecodedGeometryReceiptJan02(p:GB)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset)
-    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p)):
-    âˆƒP,globalGeometry p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p)=some Pâˆ§
-      P.tensor.jointMatchingâˆ§
-      âˆ€i,P.resolution.own (gkey p i)=actualExplicitMasterSlotOwnOfValidJan02 p hv (gkey p i):=by
-  classical
-  unfold actualExplicitMasterDecodedGeometryJan02
-  rw [dif_pos hv,dif_pos hm]
-  refine âŸ¨_,rfl,?_,?_âŸ©
-  Â· exact actualExplicitDecodedWholeSiteJointJan02 _ _ _ _ _ _ _ _ _ _ _ _
-  Â· intro i
-    rfl
-
-/-- Exact original whole-branch admission factorization for
-the fresh actual local-source compiler. The global structure
-(valid bases and generatedMatch) is supplied before admission;
-fixed original stage/K/outer constraints are kept once. The
-only remaining physical tests read the original per-key trace,
-including every zero-leg inherited guard. -/
-theorem actualExplicitMasterPreAdmissionIffJan02(p:GB)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset)
-    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p)):
-    (GlobalTable p).table.admissibleâ†”
-      ActualExplicitProvenanceChainFiberJan02.valid (Marks p) (gcs p) âˆ§
-      actualExplicitOriginalKCompatibleJan02 KPacking Kset Sfâˆ§actualStageLegalityâˆ§
-      globalFixedOuterChartLegalâˆ§
-      (âˆ€k:Key,globalPerKeySourceLegal k (p.1.1 k)
-        (actualExplicitMasterTraceGeometryReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k)))âˆ§
-      âˆ€k:Key,actualExplicitMasterTraceNeedsGuardJan02 k (actualExplicitGlobalOwnerTraceJan02 p k)â†’
-        ownerEligible p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2 k:=by
-  classical
-  obtain âŸ¨P,hG,hJ,hOwnâŸ©:=actualExplicitMasterDecodedGeometryReceiptJan02 p hv hm
-  let E:=ownerEligible p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2
-  have ho:âˆ€i,actualExplicitMasterSlotOwnOfValidJan02 p hv (gkey p i)=
-      some (P.tensor.owner (P.resolution.leg i)):=
-    fun i=>(hOwn i).symm.trans (P.resolution.owner_eq i)
-  have hLeg:(âˆ€i,E (P.tensor.owner (P.resolution.leg i)))â†”
-      âˆ€k:Key,(actualExplicitGlobalOwnerTraceJan02 p k).assignmentâ‰ []â†’E k:=by
-    constructor
-    Â· intro h k hk
-      obtain âŸ¨u,huâŸ©:âˆƒu,uâˆˆ(actualExplicitGlobalOwnerTraceJan02 p k).assignment:=by
-        cases he:(actualExplicitGlobalOwnerTraceJan02 p k).assignment with
-        | nil=>exact False.elim (hk he)
-        | cons u us=>exact âŸ¨u,by simp [he]âŸ©
-      rw [actualExplicitMasterTraceAssignmentsOfValidJan02 p hv k] at hu
-      obtain âŸ¨i,hi,heâŸ©:=List.mem_map.mp hu
-      have hp:actualExplicitMasterSlotOwnOfValidJan02 p hv (gkey p i)=some k:=
-        (List.mem_filter.mp hi).2
-      rw [ho i] at hp
-      exact (Option.some.inj hp) â–¸ h i
-    Â· intro h i
-      apply h
-      intro hn
-      have he:glabel p iâˆˆ(actualExplicitGlobalOwnerTraceJan02 p
-          (P.tensor.owner (P.resolution.leg i))).assignment:=by
-        rw [actualExplicitMasterTraceAssignmentsOfValidJan02 p hv]
-        exact List.mem_map.mpr âŸ¨i,List.mem_filter.mpr âŸ¨List.mem_finRange i,ho iâŸ©,rflâŸ©
-      rw [hn] at he
-      simp at he
-  have hOther:P.otherâ†”globalFixedOuterChartLegalâˆ§âˆ€k:Key,
-      globalPerKeySourceLegal k (p.1.1 k)
-        (actualExplicitMasterTraceGeometryReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k)):=by
-    have h:=actualExplicitMasterDecodedOtherLocalJan02 p hv hm
-    simpa [hG] using h
-  unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02
-  rw [dif_pos hv]
-  change (globalAdmitted p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2âˆ§
-    actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))â†”_
-  simp only [hG,Option.map_some,hm,and_true]
-  rw [actualExplicitReboundAdmissionIffJan02 DMn.shape SLMn.shape mult Bset Kset O globalOrder
-    (gkey p) (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
-    (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads (gd p) P E]
-  rw [hLeg,hOther]
-  simp only [hJ,true_and]
-  unfold actualExplicitMasterTraceNeedsGuardJan02
-  simp only [or_imp,forall_and]
-  tauto
-
-/-- Genuine per-key local witness transfer. After deterministic
-structural reconstruction the remaining original fresh
-compiler admission is inherited from the actual local
-representatives, not an assumption of assembled admission.
-The mark-chain union is checked by original assembly; K and
-fixed-stage legality remain the genuine common original state. -/
-theorem actualExplicitMasterAdmissionFromLocalWitnessesJan02(p:GB)
-    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)âˆ§(gbs p).length=GlobalRoles.lengthâˆ§
-      (gcs p).length=GlobalRoles.lengthâˆ§(gc p)âŠ†(gword p).value.raw.toFinset)
-    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
-    (hMark:ActualExplicitProvenanceChainFiberJan02.valid (Marks p) (gcs p))
-    (hK:actualExplicitOriginalKCompatibleJan02 KPacking Kset Sf)
-    (hStage:actualStageLegality)(hOuter:globalFixedOuterChartLegal)
-    (witness:Keyâ†’GB)(hWitness:âˆ€k,(GlobalTable (witness k)).table.admissible)
-    (hTrace:âˆ€k,actualExplicitGlobalOwnerTraceJan02 p k=
-      actualExplicitGlobalOwnerTraceJan02 (witness k) k):
-    (GlobalTable p).table.admissible:=by
-  have hw:âˆ€k,actualOldValidBasisProvenance432 (ga (witness k)) (gbs (witness k))âˆ§
-      (gbs (witness k)).length=GlobalRoles.lengthâˆ§(gcs (witness k)).length=GlobalRoles.lengthâˆ§
-      (gc (witness k))âŠ†(gword (witness k)).value.raw.toFinset:=
-    fun k=>actualExplicitMasterGlobalBranchValidJan02 (witness k) (hWitness k)
-  have hwm:âˆ€k,actualOldProvenancePhysicalMatch432 WMaster (ga (witness k)) (gc (witness k)) (gd (witness k)):=by
-    intro k
-    have h:=hWitness k
-    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at h
-    split at h
-    Â· exact h.2
-    Â· exact False.elim h
-  apply (actualExplicitMasterPreAdmissionIffJan02 p hv hm).mpr
-  refine âŸ¨hMark,hK,hStage,hOuter,?_,?_âŸ©
-  Â· intro k
-    have h:=(actualExplicitMasterPreAdmissionIffJan02 (witness k) (hw k) (hwm k)).mp (hWitness k)
-    have hs:=congrArg ActualExplicitOwnerSelectionTraceJan02.independent (hTrace k)
-    change (âŸ¨k,p.1.1 kâŸ©:Î£k:Key,IndependentSource k)=âŸ¨k,(witness k).1.1 kâŸ© at hs
-    have he:p.1.1 k=(witness k).1.1 k:=eq_of_heq (Sigma.mk.inj_iff.mp hs).2
-    rw [he,hTrace k]
-    exact h.2.2.2.2.1 k
-  Â· intro k hk
-    have h:=(actualExplicitMasterPreAdmissionIffJan02 (witness k) (hw k) (hwm k)).mp (hWitness k)
-    apply (actualExplicitMasterTraceGuardLocalEqJan02 p (witness k) k hv (hw k) hm (hwm k) (hTrace k)).mpr
-    exact h.2.2.2.2.2 k (by simpa only [â†hTrace k] using hk)
-
-/-- Recover the entire original dependent base branch (source,
-Lw ordinal, both bases, dependent assignment, complete input and
-mark chains) from the full union of actual member-key traces. -/
-theorem actualExplicitMasterFullTraceBaseEqJan02(p p':GB)
-    (hp:(GlobalTable p).table.admissible)(hp':(GlobalTable p').table.admissible)
-    (hmp:ActualExplicitProvenanceChainFiberJan02.valid (Marks p) (gcs p))
-    (hmp':ActualExplicitProvenanceChainFiberJan02.valid (Marks p') (gcs p'))
-    (h:âˆ€k,actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k):
-    p.1=p'.1:=by
-  have hl:=actualExplicitMasterFullTraceSourceEqJan02 p p' h
-  have hj:=actualExplicitMasterFullTraceRegionIndexEqJan02 p p' h
-  obtain âŸ¨ha,hbâŸ©:=actualExplicitMasterFullTraceBasesEqJan02 p p' hp hp' h
-  have hd:=actualExplicitMasterFullTraceAssignmentEqJan02 p p' hp hp' h ha hb
-  obtain âŸ¨hbs,hcsâŸ©:=actualExplicitMasterFullTraceChainsEqJan02 p p' hp hp' hmp hmp' h
-  have hbs':p.1.2.1.2.2.2.2=p'.1.2.1.2.2.2.2:=List.ofFn_injective hbs
-  have hcs':p.1.2.2=p'.1.2.2:=List.ofFn_injective hcs
-  rcases p with âŸ¨âŸ¨l,âŸ¨âŸ¨j,âŸ¨a,âŸ¨b,âŸ¨d,bsâŸ©âŸ©âŸ©âŸ©,csâŸ©âŸ©,xâŸ©
-  rcases p' with âŸ¨âŸ¨l',âŸ¨âŸ¨j',âŸ¨a',âŸ¨b',âŸ¨d',bs'âŸ©âŸ©âŸ©âŸ©,cs'âŸ©âŸ©,x'âŸ©
-  dsimp at hl hj ha hb hd hbs' hcs' âŠ¢
-  subst l'
-  subst j'
-  subst a'
-  subst b'
-  have he:=eq_of_heq hd
-  subst d'
-  subst bs'
-  subst cs'
-  rfl
-
-/-- The dependent rare choice at every genuine original E or
-default key is recovered from that key's exact stored ordinal.
-After base equality, each list length and complete remote test
-is the same original value, not re-evaluated on a local subset. -/
-theorem actualExplicitMasterFullTraceChoiceEqJan02(p:BaseGB)
-    (x y:Choice p)
-    (h:âˆ€k,actualExplicitGlobalOwnerTraceJan02 (âŸ¨p,xâŸ©:GB) k=
-      actualExplicitGlobalOwnerTraceJan02 (âŸ¨p,yâŸ©:GB) k):x=y:=by
-  classical
-  apply Prod.ext
-  Â· funext e
-    have he:e.valâˆˆGlobalRoles.filterMap (fun role=>match role with
-      | .inl e=>some e | _=>none):=List.mem_toFinset.mp e.property
-    obtain âŸ¨role,hr,he'âŸ©:=List.mem_filterMap.mp he
-    cases role with
-    | inr q=>simp at he'
-    | inl f=>
-      have hf:f=e.val:=Option.some.inj he'
-      subst f
-      obtain âŸ¨i,hiâŸ©:=List.mem_iff_get.mp hr
-      let k:=actualOldPregraphIndexedRoleGasKey432 DMn.shape SLMn.shape mult Bset Kset O globalOrder i
-      have hrole:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e.val):=
-        (actualOldPregraphIndexedRoleGasKey_decode432 DMn.shape SLMn.shape mult Bset Kset O globalOrder i).trans
-          (congrArg some hi)
-      have hh:=congrArg ActualExplicitOwnerSelectionTraceJan02.Evariant (h k)
-      simp only [actualExplicitGlobalOwnerTraceJan02,hrole,dif_pos e.property] at hh
-      apply actualExplicitEAlternativeOrdinalInjectiveJan02
-      exact congrArg Prod.snd (Option.some.inj hh)
-  Â· funext q
-    let q0:O:=âŸ¨q.val,(Finset.mem_filter.mp q.property).1âŸ©
-    let k:=actualOldCurrentOptionalGasKey432 sites r mult Kset O q0
-    have hrole:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=
-      some (.inr (.inl q.val)):=rfl
-    have hh:=congrArg ActualExplicitOwnerSelectionTraceJan02.defaultRepresentative (h k)
-    simp only [actualExplicitGlobalOwnerTraceJan02,hrole,dif_pos q.property] at hh
-    exact Fin.ext (Option.some.inj hh)
-
-/-- Injectivity on genuine admitted original branches. This is
-NOT independent local validity: all actual local records used
-for signed factorization still require the joint component
-packing/owner and full original physical admission. -/
-theorem actualExplicitMasterFullTraceInjectiveJan02(p p':GB)
-    (hp:(GlobalTable p).table.admissible)(hp':(GlobalTable p').table.admissible)
-    (hmp:ActualExplicitProvenanceChainFiberJan02.valid (Marks p) (gcs p))
-    (hmp':ActualExplicitProvenanceChainFiberJan02.valid (Marks p') (gcs p'))
-    (h:âˆ€k,actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k):p=p':=by
-  have he:=actualExplicitMasterFullTraceBaseEqJan02 p p' hp hp' hmp hmp' h
-  rcases p with âŸ¨b,xâŸ©
-  rcases p' with âŸ¨b',yâŸ©
-  change b=b' at he
-  subst b'
-  exact congrArg (Sigma.mk b) (actualExplicitMasterFullTraceChoiceEqJan02 b x y h)
-
-/-! Actual deterministic reverse source compiler. The input
-is complete member-key trace data on the actual fixed master,
-not a global branch witness. Unknown actual original structural
-guards remain explicit as checks of the constructed branch. -/
-section Assemble
-variable (t:Keyâ†’Trace)
-local notation "iRole" i=>actualOldPregraphIndexedRoleGasKey432 DMn.shape SLMn.shape mult Bset Kset O globalOrder i
-local notation "Rcount"=>regionsM.reverse.length
-local notation "rOwner" i=>globalRegionKey (regionsM.reverse.get i).1
-
-structure ActualExplicitMasterTraceInputsJan02 where
-  sourceKey:âˆ€k,(t k).independent.1=k
-  firstExists:âˆ€i:Fin GlobalRoles.length,âˆƒu:BsÃ—Finset Mark,
-    (i.val,u.1,u.2)âˆˆ(t (iRole i)).prior
-  firstUnique:âˆ€i:Fin GlobalRoles.length,âˆ€u v:BsÃ—Finset Mark,
-    (i.val,u.1,u.2)âˆˆ(t (iRole i)).priorâ†’
-    (i.val,v.1,v.2)âˆˆ(t (iRole i)).priorâ†’u=v
-  regionExists:âˆ€i:Fin Rcount,âˆƒv:â„•,(i.val,v)âˆˆ(t (rOwner i)).regions
-    âˆ§v<(regionsM.reverse.get i).2.length
-  regionUnique:âˆ€i:Fin Rcount,âˆ€u v:â„•,
-    (i.val,u)âˆˆ(t (rOwner i)).regionsâ†’(i.val,v)âˆˆ(t (rOwner i)).regionsâ†’u=v
-variable (X:ActualExplicitMasterTraceInputsJan02 t)
-
-def actualExplicitMasterAssembleSourceJan02:PhysicalSource:=fun k=>
-  X.sourceKey k â–¸ (t k).independent.2
-def actualExplicitMasterAssembleFirstJan02(i:Fin GlobalRoles.length):BsÃ—Finset Mark:=
-  Classical.choose (X.firstExists i)
-local notation "firsts"=>actualExplicitMasterAssembleFirstJan02 t X
-def actualExplicitMasterAssembleBasisChainJan02:List (BsÃ—Bs):=
-  ActualExplicitProvenanceChainFiberJan02.fromFirst (List.ofFn (fun i=>(firsts i).1))
-def actualExplicitMasterAssembleMarkChainJan02:List (Finset MarkÃ—Finset Mark):=
-  ActualExplicitProvenanceChainFiberJan02.fromFirst (List.ofFn (fun i=>(firsts i).2))
-def actualExplicitMasterAssembleRegionOrdinalJan02(i:Fin Rcount):â„•:=
-  Classical.choose (X.regionExists i)
-local notation "ords"=>List.ofFn (actualExplicitMasterAssembleRegionOrdinalJan02 t X)
-def actualExplicitMasterAssembleLabelsJan02:List (ActualExplicitAbsoluteSlotLabelJan02
-    (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank):=
-  globalOrder.flatMap (fun k=>(t k).assignment)
-local notation "alabels"=>actualExplicitMasterAssembleLabelsJan02 t
-def actualExplicitMasterAssembleIncomingJan02:Bs:=
-  ActualExplicitProvenanceChainFiberJan02.basisUnion (List.ofFn (fun i=>(firsts i).1))
-def actualExplicitMasterAssembleComparisonJan02:Bs:=
-  actualExplicitAbsoluteComparisonSetJan02 alabels
-local notation "AA"=>actualExplicitMasterAssembleIncomingJan02 t X
-local notation "CC"=>actualExplicitMasterAssembleComparisonJan02 t
-local notation "ABs"=>actualExplicitMasterAssembleBasisChainJan02 t X
-local notation "ACs"=>actualExplicitMasterAssembleMarkChainJan02 t X
-local notation "Akey"=>actualOldLaterInheritedThreeListKey432 AA CC
-local notation "AOP"=>(actualOldResolvedOpen432 N M WMaster).bank
-local notation "ACP"=>(actualOldResolvedPair432 N M WMaster).bank
-local notation "idxLen"=>(actualOldThreeListWord ([]:List (OldRawIndex N.val))
-  (AA.sort (Â·â‰¤Â·)) (CC.sort (Â·â‰¤Â·))).length
-/-- Original complete local incoming first sets are disjoint
-within their actual numbered source component. Across different
-components, a repeated signed physical input would have the same
-projected site token, violating disjoint complete support. -/
-theorem actualExplicitMasterAssembledBasisValidFromLocalJan02
-    (component:Keyâ†’Key)(support:Keyâ†’Finset (NativeSite M.val))
-    (hSame:âˆ€i j:Fin GlobalRoles.length,iâ‰ jâ†’component (iRole i)=component (iRole j)â†’
-      Disjoint (firsts i).1 (firsts j).1)
-    (hPhysical:âˆ€i:Fin GlobalRoles.length,âˆ€aâˆˆ(firsts i).1,
-      nativeCenteredParent C.gaugeStep.L (actualOldComparisonUnderlyingCoord432 a).1âˆˆsupport (component (iRole i)))
-    (hSep:âˆ€i j,iâ‰ jâ†’Disjoint (support i) (support j)):
-    actualOldValidBasisProvenance432 AA ABs:=by
-  apply (actualExplicitNativeChainValidIffJan02 AA ABs).mpr
-  exact ActualExplicitBasisFamilyReplayJan02.actualFirstsChainJan02
-    (fun i=>component (iRole i)) (fun i=>(firsts i).1)
-    (fun a=>nativeCenteredParent C.gaugeStep.L (actualOldComparisonUnderlyingCoord432 a).1)
-    support hSame hPhysical hSep
-
-/-- External labels are disjoint across marked physical owners;
-ordinary unmarked has the unique all-empty first chain. -/
-theorem actualExplicitMasterAssembledMarkValidFromLocalJan02
-    (hdis:âˆ€i j:Fin GlobalRoles.length,iâ‰ jâ†’Disjoint (firsts i).2 (firsts j).2)
-    (hUnion:ActualExplicitProvenanceChainFiberJan02.basisUnion
-      (List.ofFn (fun i=>(firsts i).2))=IGlobal):
-    ActualExplicitProvenanceChainFiberJan02.valid IGlobal ACs:=by
-  rw [â†hUnion]
-  apply ActualExplicitProvenanceChainFiberJan02.fromFirst_valid
-  rw [List.pairwise_ofFn]
-  intro i j hij
-  exact hdis i j (ne_of_lt hij)
-
-theorem actualExplicitMasterAssembledUnmarkedChainValidJan02
-    (hI:IGlobal=âˆ…)(hFirst:âˆ€i:Fin GlobalRoles.length,(firsts i).2=âˆ…):
-    ActualExplicitProvenanceChainFiberJan02.valid IGlobal ACs:=by
-  apply actualExplicitMasterAssembledMarkValidFromLocalJan02
-  Â· intro i j h
-    rw [hFirst i,hFirst j]
-    simp
-  Â· rw [hI]
-    ext a
-    rw [ActualExplicitProvenanceChainFiberJan02.mem_basisUnion]
-    simp only [List.mem_ofFn,Finset.notMem_empty,iff_false]
-    rintro âŸ¨b,âŸ¨i,rflâŸ©,haâŸ©
-    simpa [hFirst i] using ha
-
-structure ActualExplicitMasterAssemblyCoverageJan02 where
-  ordValid:List.Forallâ‚‚ (fun (i:â„•) rs=>i<rs.length) ords (regionsM.reverse.map Prod.snd)
-  basisValid:actualOldValidBasisProvenance432 AA ABs
-  markValid:ActualExplicitProvenanceChainFiberJan02.valid IGlobal ACs
-  basisLength:ABs.length=GlobalRoles.length
-  markLength:ACs.length=GlobalRoles.length
-  inputCover:âˆ€i:Fin idxLen,âˆƒvâˆˆalabels,v.1=Akey i
-  inputNoExtra:âˆ€vâˆˆalabels,v.1âˆˆSet.range Akey
-  inputUnique:âˆ€vâˆˆalabels,âˆ€wâˆˆalabels,v.1=w.1â†’v=w
-  sendTarget:âˆ€i j (p:ACP.Path (Akey i) j),
-    actualExplicitAssembledAbsoluteChoiceJan02 Akey AOP ACP alabels inputCover i=
-      .inr (.inl âŸ¨j,pâŸ©)â†’jâˆˆSet.range Akey
-/-- Exact structural global absolute-label coverage from
-genuine local original two-list source unions. The incoming
-set is the union of actual first-basis fibers, comparison
-set is the union of actual comparison input labels. No raw
-naked input exists in the ordinary later two-list law. -/
-structure ActualExplicitMasterLocalAssemblySourcesJan02 where
-  component:Keyâ†’Key
-  support:Keyâ†’Finset (NativeSite M.val)
-  sameFirst:âˆ€i j:Fin GlobalRoles.length,iâ‰ jâ†’component (iRole i)=component (iRole j)â†’
-    Disjoint (firsts i).1 (firsts j).1
-  firstSite:âˆ€i:Fin GlobalRoles.length,âˆ€aâˆˆ(firsts i).1,
-    nativeCenteredParent C.gaugeStep.L (actualOldComparisonUnderlyingCoord432 a).1âˆˆsupport (component (iRole i))
-  separate:âˆ€i j,iâ‰ jâ†’Disjoint (support i) (support j)
-  markFirstDisjoint:âˆ€i j:Fin GlobalRoles.length,iâ‰ jâ†’Disjoint (firsts i).2 (firsts j).2
-  markUnion:ActualExplicitProvenanceChainFiberJan02.basisUnion
-    (List.ofFn (fun i=>(firsts i).2))=IGlobal
-  -- This is the exact local incoming owner/first-chain
-  -- identity transported and unioned from the local records.
-  incoming:AA=actualExplicitAbsoluteIncomingSetJan02 AOP ACP alabels
-  noRaw:âˆ€vâˆˆalabels,âˆƒa,v.1=.inr (.inl a)âˆ¨v.1=.inr (.inr a)
-  inputSite:âˆ€k v,vâˆˆ(t k).assignmentâ†’
-    nativeCenteredParent C.gaugeStep.L (actualExplicitInputPhysicalSiteJan02 v.1)âˆˆsupport (component k)
-  localLabelUnique:âˆ€k q,component k=component qâ†’âˆ€vâˆˆ(t k).assignment,
-    âˆ€wâˆˆ(t q).assignment,v.1=w.1â†’v=w
-  -- Every literal selected local sender has its own fixed
-  -- actual target in that same complete local population.
-  localTarget:âˆ€k v,vâˆˆ(t k).assignmentâ†’âˆ€j (p:ACP.Path v.1 j),
-    v.2=.inr (.inl âŸ¨j,pâŸ©)â†’âˆƒq,component q=component kâˆ§
-      âˆƒwâˆˆ(t q).assignment,w.1=j
-variable (LS:ActualExplicitMasterLocalAssemblySourcesJan02 t X)
-
-theorem actualExplicitMasterAssembledLabelInRangeJan02(v:ActualExplicitAbsoluteSlotLabelJan02 AOP ACP)
-    (hv:vâˆˆalabels):v.1âˆˆSet.range Akey:=by
-  rcases LS.noRaw v hv with âŸ¨a,he|heâŸ©
-  Â· apply (actualExplicitCanonicalOldKeyRangeJan02 AA CC v.1).mpr
-    refine Or.inl âŸ¨a,?_,he.symmâŸ©
-    rw [LS.incoming]
-    unfold actualExplicitAbsoluteIncomingSetJan02
-    exact List.mem_toFinset.mpr (List.mem_filterMap.mpr âŸ¨v,hv,by simp [he]âŸ©)
-  Â· apply (actualExplicitCanonicalOldKeyRangeJan02 AA CC v.1).mpr
-    refine Or.inr âŸ¨a,?_,he.symmâŸ©
-    unfold actualExplicitMasterAssembleComparisonJan02 actualExplicitAbsoluteComparisonSetJan02
-    exact List.mem_toFinset.mpr (List.mem_filterMap.mpr âŸ¨v,hv,by simp [he]âŸ©)
-
-theorem actualExplicitMasterAssembledLabelCoverJan02(i:Fin idxLen):
-    âˆƒvâˆˆalabels,v.1=Akey i:=by
-  have h:=(actualExplicitCanonicalOldKeyRangeJan02 AA CC (Akey i)).mp âŸ¨i,rflâŸ©
-  rcases h with âŸ¨a,ha,heâŸ©|âŸ¨a,ha,heâŸ©
-  Â· rw [LS.incoming] at ha
-    obtain âŸ¨v,hv,hvalâŸ©:=List.mem_filterMap.mp (List.mem_toFinset.mp ha)
-    refine âŸ¨v,hv,?_âŸ©
-    rcases hv':v.1 with x|âŸ¨x|xâŸ© <;> simp_all
-  Â· obtain âŸ¨v,hv,hvalâŸ©:=List.mem_filterMap.mp (List.mem_toFinset.mp ha)
-    refine âŸ¨v,hv,?_âŸ©
-    rcases hv':v.1 with x|âŸ¨x|xâŸ© <;> simp_all
-
-theorem actualExplicitMasterAssembledLabelUniqueFromLocalJan02
-    (v w:ActualExplicitAbsoluteSlotLabelJan02 AOP ACP)(hv:vâˆˆalabels)(hw:wâˆˆalabels)
-    (he:v.1=w.1):v=w:=by
-  obtain âŸ¨k,_,hkâŸ©:=List.mem_flatMap.mp hv
-  obtain âŸ¨q,_,hqâŸ©:=List.mem_flatMap.mp hw
-  have hSame:LS.component k=LS.component q:=by
-    by_contra hn
-    have a:=LS.inputSite k v hk
-    have b:=LS.inputSite q w hq
-    rw [he] at a
-    exact (Finset.disjoint_left.mp (LS.separate _ _ hn)) a b
-  exact LS.localLabelUnique k q hSame v hk w hq he
-
-def actualExplicitMasterAssemblyCoverageFromLocalJan02:
-    ActualExplicitMasterAssemblyCoverageJan02 t X where
-  ordValid:=by
-    apply List.forallâ‚‚_of_get
-    Â· simp [ords]
-    Â· intro i hi hj
-      have h:= (Classical.choose_spec (X.regionExists âŸ¨i,by simpa using hjâŸ©)).2
-      simpa [ords,List.get_ofFn] using h
-  basisValid:=actualExplicitMasterAssembledBasisValidFromLocalJan02 t X
-    LS.component LS.support LS.sameFirst LS.firstSite LS.separate
-  markValid:=actualExplicitMasterAssembledMarkValidFromLocalJan02 t X LS.markFirstDisjoint LS.markUnion
-  basisLength:=by simp [ABs,actualExplicitMasterAssembleBasisChainJan02,ActualExplicitProvenanceChainFiberJan02.fromFirst]
-  markLength:=by simp [ACs,actualExplicitMasterAssembleMarkChainJan02,ActualExplicitProvenanceChainFiberJan02.fromFirst]
-  inputCover:=actualExplicitMasterAssembledLabelCoverJan02 t X LS
-  inputNoExtra:=actualExplicitMasterAssembledLabelInRangeJan02 t X LS
-  inputUnique:=actualExplicitMasterAssembledLabelUniqueFromLocalJan02 t X LS
-  sendTarget:=by
-    intro i j path h
-    let cov:=actualExplicitMasterAssembledLabelCoverJan02 t X LS
-    let v:=actualExplicitAssembledAbsoluteLabelJan02 Akey AOP ACP alabels cov i
-    have hv:= (actualExplicitAssembledAbsoluteLabelMemJan02 Akey AOP ACP alabels cov i).1
-    have he:=actualExplicitAssembledAbsoluteChoiceLabelJan02 Akey AOP ACP alabels cov i
-    rw [h] at he
-    obtain âŸ¨k,_,hkâŸ©:=List.mem_flatMap.mp hv
-    -- Same dependent target Path in absolute label v.
-    have hvEq:(âŸ¨Akey i,Sum.inr (Sum.inl âŸ¨j,pathâŸ©)âŸ©:ActualExplicitAbsoluteSlotLabelJan02 AOP ACP)=v:=he
-    have htarget:=LS.localTarget k (âŸ¨Akey i,Sum.inr (Sum.inl âŸ¨j,pathâŸ©)âŸ©)
-      (hvEq.symm â–¸ hk) j path rfl
-    obtain âŸ¨q,_,w,hw,hjâŸ©:=htarget
-    have hwa:wâˆˆalabels:=List.mem_flatMap.mpr âŸ¨q,hAll q,hwâŸ©
-    rw [â†hj]
-    exact actualExplicitMasterAssembledLabelInRangeJan02 t X LS w hwa
-
-variable (Y:ActualExplicitMasterAssemblyCoverageJan02 t X)
-
-def actualExplicitMasterAssembleJJan02:Fin LwM.count:=
-  Classical.choose (actualExplicitOriginalOrdinalAtExistsJan02 () regionsM ords Y.ordValid)
-
-def actualExplicitMasterAssembleDJan02:GlobalAssign AA CC:=
-  actualExplicitAssembleFromAbsoluteLabelsJan02 Akey AOP ACP alabels Y.inputCover Y.sendTarget
-
-def actualExplicitMasterAssembleBaseJan02:BaseGB:=
-  (actualExplicitMasterAssembleSourceJan02 t X,
-   âŸ¨actualExplicitMasterAssembleJJan02 t X Y,AA,CC,
-     actualExplicitMasterAssembleDJan02 t X Y,
-     fun i=>ABs.get (Fin.cast Y.basisLength.symm i)âŸ©,
-   fun i=>ACs.get (Fin.cast Y.markLength.symm i))
-
-theorem actualExplicitMasterAssembleJ_specJan02:
-    (actualExplicitOriginalOrdinalAtJan02 () regionsM (actualExplicitMasterAssembleJJan02 t X Y)).1=ords:=
-  Classical.choose_spec (actualExplicitOriginalOrdinalAtExistsJan02 () regionsM ords Y.ordValid)
-
-theorem actualExplicitMasterAssembleD_specJan02(v:ActualExplicitAbsoluteSlotLabelJan02 AOP ACP):
-    vâˆˆalabelsâ†”âˆƒi,actualExplicitAbsoluteSlotLabelJan02 Akey AOP ACP
-      (actualExplicitMasterAssembleDJan02 t X Y) i=v:=
-  actualExplicitAssemblyAbsoluteMemIffJan02 Akey AOP ACP alabels Y.inputCover Y.sendTarget v
-    Y.inputNoExtra Y.inputUnique
-
-/-- The genuine selected E owner key is recovered by the actual
-original indexed role decode, not a separate local name. -/
-def actualExplicitMasterAssembleEKeyJan02(e:GlobalE):Key:=by
-  classical
-  have he:e.valâˆˆGlobalRoles.filterMap (fun role=>match role with
-    | .inl e=>some e | _=>none):=List.mem_toFinset.mp e.property
-  obtain âŸ¨role,hr,he'âŸ©:=List.mem_filterMap.mp he
-  cases role with
-  | inr q=>simp at he'
-  | inl f=>
-    have hf:f=e.val:=Option.some.inj he'
-    subst f
-    exact iRole (Classical.choose (List.mem_iff_get.mp hr))
-local notation "eKey"=>actualExplicitMasterAssembleEKeyJan02
-local notation "baseA"=>actualExplicitMasterAssembleBaseJan02 t X Y
-local notation "bC" p=>List.ofFn p.2.2
-local notation "bJ" p=>p.2.1.1
-local notation "bA" p=>p.2.1.2.1
-local notation "bB" p=>p.2.1.2.2.1
-local notation "bD" p=>p.2.1.2.2.2.1
-local notation "bS" p=>List.ofFn p.2.1.2.2.2.2
-local notation "aremote" e=>remoteComplete baseA.1 (baseMarks baseA) (bC baseA)
-  (bJ baseA) (bA baseA) (bB baseA) (bD baseA) (bS baseA) e.val
-local notation "aRareLength" e=>(globalCompanionArgs baseA.1 (baseMarks baseA) (bC baseA) (bJ baseA)
-  (bA baseA) (bB baseA) (bD baseA) (bS baseA) e.val).length
-local notation "dKey" q=>actualOldCurrentOptionalGasKey432 sites r mult Kset O
-  âŸ¨q.val,(Finset.mem_filter.mp q.property).1âŸ©
-
-structure ActualExplicitMasterAssemblyRareJan02 where
-  Eordinal:GlobalEâ†’Option â„•
-  Etrace:âˆ€e,(t (eKey e)).Evariant=some (aremote e,Eordinal e)
-  Evalid:âˆ€e i,Eordinal e=some iâ†’aremote e=true âˆ§ i<aRareLength e
-  defaultExists:âˆ€q:GlobalRareDefault,âˆƒi:Fin (globalDefaultArgs q).length,
-    (t (dKey q)).defaultRepresentative=some i.val
-variable (Z:ActualExplicitMasterAssemblyRareJan02 t X Y)
-
-def actualExplicitMasterAssembleRareJan02:Choice baseA:=
-  (fun e=>actualExplicitEAlternativeFromOrdinalJan02 (aremote e) (aRareLength e)
-    (Z.Eordinal e) (Z.Evalid e),
-   fun q=>Classical.choose (Z.defaultExists q))
-
-def actualExplicitMasterAssembleBranchJan02:GB:=
-  âŸ¨baseA,actualExplicitMasterAssembleRareJan02 t X Y ZâŸ©
-local notation "pA"=>actualExplicitMasterAssembleBranchJan02 t X Y Z
-local notation "traceA" k=>actualExplicitGlobalOwnerTraceJan02 pA k
-
-theorem actualExplicitMasterAssembleMarkListJan02:gcs pA=ACs:=by
-  unfold actualExplicitMasterAssembleBranchJan02 actualExplicitMasterAssembleBaseJan02
-  dsimp only
-  apply List.ext_getElem
-  Â· simp [Y.markLength]
-  Â· intro i hi hj
-    simp [List.getElem_ofFn]
-/-- The constructed complete branch's external coefficient is
-exactly the requested set, by the original first/remainder chain.
-The global source roster itself does not depend on that request. -/
-theorem actualExplicitMasterAssembleMarksExactJan02:Marks pA=IGlobal:=by
-  unfold actualExplicitMasterGlobalMarksJan02
-  rw [show List.ofFn pA.1.2.2=ACs from actualExplicitMasterAssembleMarkListJan02 t X Y Z]
-  exact ActualExplicitProvenanceChainFiberJan02.validFirstProjection Y.markValid
-
-theorem actualExplicitMasterAssembleBasisListJan02:gbs pA=ABs:=by
-  unfold actualExplicitMasterAssembleBranchJan02 actualExplicitMasterAssembleBaseJan02
-  dsimp only
-  apply List.ext_getElem
-  Â· simp [Y.basisLength]
-  Â· intro i hi hj
-    simp [List.getElem_ofFn]
-theorem actualExplicitMasterAssembleFirstsExactJan02(i:Fin GlobalRoles.length):
-    (pA.1.2.1.2.2.2.2 i).1=(firsts i).1 âˆ§ (pA.1.2.2 i).1=(firsts i).2:=by
-  have hb:(gbs pA).map Prod.fst=List.ofFn (fun i=>(firsts i).1):=by
-    rw [actualExplicitMasterAssembleBasisListJan02 t X Y Z]
-    exact ActualExplicitProvenanceChainFiberJan02.fromFirst_projection _
-  have hc:(gcs pA).map Prod.fst=List.ofFn (fun i=>(firsts i).2):=by
-    rw [actualExplicitMasterAssembleMarkListJan02 t X Y Z]
-    exact ActualExplicitProvenanceChainFiberJan02.fromFirst_projection _
-  simp only [List.map_ofFn] at hb hc
-  exact âŸ¨congrFun (List.ofFn_injective hb) i,congrFun (List.ofFn_injective hc) iâŸ©
-
-theorem actualExplicitMasterAssembleSourceExactJan02(k:Key):
-    (traceA k).independent=(t k).independent:=by
-  change (âŸ¨k,actualExplicitMasterAssembleSourceJan02 t X kâŸ©:Î£k:Key,IndependentSource k)=
-    (t k).independent
-  symm
-  apply Sigma.ext
-  Â· exact X.sourceKey k
-  Â· unfold actualExplicitMasterAssembleSourceJan02
-    exact (cast_heq _ _).symm
-
-theorem actualExplicitMasterAssembleInGlobalJan02:pAâˆˆallGlobal:=by
-  classical
-  unfold actualExplicitGlobalMasterBranchesJan02
-  apply Finset.mem_filter.mpr
-  refine âŸ¨Finset.mem_univ _,?_âŸ©
-  rw [actualExplicitMasterAssembleMarksExactJan02 t X Y Z,actualExplicitMasterAssembleMarkListJan02 t X Y Z]
-  exact Y.markValid
-
-/-- Concrete checks of the actual deterministic assembled branch.
-The original whole-site legality (including genuine residual
-P.other), complete per-key owner/guard data and ordered selected
-source checks are performed on pA, never on an unknown global
-completion. No coefficient/nonzero test. These remaining checks
-are not declared automatic for independent local records. -/
-structure ActualExplicitMasterAssemblyChecksJan02 where
-  valid:actualOldValidBasisProvenance432 (ga pA) (gbs pA)âˆ§(gbs pA).length=GlobalRoles.lengthâˆ§
-    (gcs pA).length=GlobalRoles.lengthâˆ§(gc pA)âŠ†(gword pA).value.raw.toFinset
-  -- The physical component fiber must be the genuine complete
-  -- projected source partition, not an arbitrary sender grouping.
-  -- Each record is the original local selected record lifted by the
-  -- increasing absolute input map. It matches exactly the assembled
-  -- absolute-label choice on its own numbered fiber.
-  -- Full physical component label assigned to each member key
-  -- by the selected complete local record before reassembly.
-  componentOf:Keyâ†’Key
-  fiberOwner:Fin idxLenâ†’Key
-  fiberOwnerPhysical:âˆ€i:Fin idxLen,âˆƒk:Key,
-    actualExplicitMasterSlotOwnOfValidJan02 pA valid (gkey pA i)=some k âˆ§
-      fiberOwner i=componentOf k
-  fiberRecord:âˆ€c:Key,XuGap.ActualOriginalWickReassemblyJan02.ActualGeneratedFiberJan02
-    (gd pA) fiberOwner c
-  -- Exact ordered records are checked against raw original
-  -- indexed roles, original region ordinals and the actual
-  -- reconstructed input-owner restriction, not against an
-  -- unknown global branch coefficient.
-  priorOrdered:âˆ€k,(t k).prior=
-    (List.finRange GlobalRoles.length).filterMap (fun i=>
-      if iRole i=k then some (i.val,(firsts i).1,(firsts i).2) else none)
-  regionOrdered:âˆ€k,(t k).regions=
-    (List.finRange Rcount).filterMap (fun i=>
-      if rOwner i=k then some (i.val,actualExplicitMasterAssembleRegionOrdinalJan02 t X i) else none)
-  inputOwnerOrdered:âˆ€k,(t k).assignment=
-    ((List.finRange idxLen).filter
-      (fun i=>actualExplicitMasterSlotOwnOfValidJan02 pA valid (gkey pA i)=some k)).map (fun i=>glabel pA i)
-  EvariantExact:âˆ€k,(traceA k).Evariant=(t k).Evariant
-  defaultExact:âˆ€k,(traceA k).defaultRepresentative=(t k).defaultRepresentative
-  guardExact:âˆ€k,(traceA k).guard=(t k).guard
-variable (H:ActualExplicitMasterAssemblyChecksJan02 t X Y Z)
-
-theorem actualExplicitMasterAssembledFiberOfOwnerJan02
-    (i:Fin idxLen)(k:Key)
-    (hk:actualExplicitMasterSlotOwnOfValidJan02 pA H.valid (gkey pA i)=some k):
-    H.fiberOwner i=H.componentOf k:=by
-  obtain âŸ¨k',hk',hâŸ©:=H.fiberOwnerPhysical i
-  rw [hk] at hk'
-  have he:k=k':=Option.some.inj hk'
-  simpa [â†he] using h
-
-theorem actualExplicitMasterAssembledPhysicalMatchJan02:
-    actualOldProvenancePhysicalMatch432 WMaster (ga pA) (gc pA) (gd pA):=by
-  obtain âŸ¨u,hu,_âŸ©:=
-    XuGap.ActualOriginalWickReassemblyJan02.actualGeneratedMatchFromFibersJan02
-      (gd pA) H.fiberOwner H.fiberRecord
-  exact âŸ¨u,hu.1,hu.2âŸ©
-
-theorem actualExplicitMasterAssembleTraceExactJan02(k:Key):traceA k=t k:=by
-  have h1:=actualExplicitMasterAssembleSourceExactJan02 t X Y Z k
-  have h2:(traceA k).prior=(t k).prior:=by
-    rw [H.priorOrdered k]
-    change (List.finRange GlobalRoles.length).filterMap _=_
-    apply List.filterMap_congr
-    intro i hi
-    have hrole:=actualOldPregraphIndexedRoleGasKey_decode432 DMn.shape SLMn.shape mult Bset Kset O globalOrder i
-    have heq:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=
-        some (GlobalRoles.get i)â†”iRole i=k:=by
-      constructor
-      Â· intro h
-        exact actualOldPregraphIndexedRoleGasKey_unique432 DMn.shape SLMn.shape mult Bset Kset O globalOrder i k h
-      Â· intro h
-        rw [â†h]
-        exact hrole
-    rcases actualExplicitMasterAssembleFirstsExactJan02 t X Y Z i with âŸ¨hb,hmâŸ©
-    simp [heq,hb,hm]
-  have h3:(traceA k).regions=(t k).regions:=by
-    rw [H.regionOrdered k]
-    change (List.finRange Rcount).filterMap _=_
-    apply List.filterMap_congr
-    intro i hi
-    have hj:=actualExplicitMasterAssembleJ_specJan02 t X Y
-    by_cases h:rOwner i=k
-    Â· simp [h,hj,ords,List.getElem?_eq_getElem (by simpa using i.isLt)]
-    Â· simp [h]
-  have h4:(traceA k).assignment=(t k).assignment:=by
-    rw [actualExplicitMasterTraceAssignmentsOfValidJan02 pA H.valid k,H.inputOwnerOrdered k]
-  have h5:=H.EvariantExact k
-  have h6:=H.defaultExact k
-  have h7:=H.guardExact k
-  cases traceA k
-  cases t k
-  simp_all
-
-/-- The original actual reconstructed branch's admission now
-follows from its structurally valid complete assignment and
-actual local witness records. No assumption H.admitted is
-used to establish the trace equality first. -/
-theorem actualExplicitMasterAssembleAdmittedFromWitnessesJan02
-    (hK:actualExplicitOriginalKCompatibleJan02 KPacking Kset Sf)
-    (hStage:actualStageLegality)(hOuter:globalFixedOuterChartLegal)
-    (witness:Keyâ†’GB)(hw:âˆ€k,(GlobalTable (witness k)).table.admissible)
-    (ht:âˆ€k,t k=actualExplicitGlobalOwnerTraceJan02 (witness k) k):
-    (GlobalTable pA).table.admissible:=by
-  apply actualExplicitMasterAdmissionFromLocalWitnessesJan02 pA H.valid
-    (actualExplicitMasterAssembledPhysicalMatchJan02 t X Y Z H)
-  Â· rw [actualExplicitMasterAssembleMarksExactJan02 t X Y Z,actualExplicitMasterAssembleMarkListJan02 t X Y Z]
-    exact Y.markValid
-  Â· exact hK
-  Â· exact hStage
-  Â· exact hOuter
-  Â· exact witness
-  Â· exact hw
-  Â· intro k
-    exact (actualExplicitMasterAssembleTraceExactJan02 t X Y Z H k).trans (ht k)
-
-local notation "LocalRecord"=>ActualExplicitLocalSourceKeyJan02 (I:=Act)(Source:=Trace)
-  DMn SLMn mult sites r Kset O
-variable (given:Keyâ†’LocalRecord)(anchors:Finset Key)(sigs:Keyâ†’Signature)
-
-/-- The proposed complete component family retains original
-per-key physical read data and actual signature/anchor; compare
-these to the freshly reconstructed actual decorated graph. A
-member-key projection, not an independent component value, is
-the record being reconstructed. -/
-structure ActualExplicitMasterComponentAssemblyChecksJan02 where
-  keyExact:âˆ€k,(given k).key=k
-  sourceExact:âˆ€k,(given k).source=t k
-  readExact:âˆ€k,(given k).read=(GlobalTable pA).keyRead k
-  rawExact:âˆ€k,(given k).raw=(GlobalTable pA).keyRaw k
-  coarseExact:âˆ€k,(given k).coarse=(GlobalTable pA).keyCoarse k
-  zExact:âˆ€k,(given k).z=(GlobalTable pA).keyZ k
-  decoratedExact:âˆ€k,(given k).decorated=(GlobalTable pA).table.decorated k
-  selectedIncidenceExact:âˆ€k,(given k).selectedIncidence=(GlobalTable pA).selectedIncidence k
-  rawComparisonIncidenceExact:âˆ€k,
-    (given k).rawComparisonIncidence=(GlobalTable pA).rawComparisonIncidence k
-  -- The genuine local source supplies its own complete
-  -- restricted projected support graph and its first-key anchor.
-  -- Distinct local supports are disjoint BEFORE numeric evaluation.
-  componentAnchor:âˆ€k,H.componentOf kâˆˆanchors
-  componentSelf:âˆ€kâˆˆanchors,H.componentOf k=k
-  componentFirst:âˆ€kâˆˆanchors,
-    (globalOrder.filter (fun q=>H.componentOf q=k)).head?=some k
-  componentSupportDisjoint:âˆ€i j,H.componentOf iâ‰ H.componentOf jâ†’
-    Disjoint
-      (projectedDecoratedSupport N M C.gaugeStep.L C.cutF
-        (actualOldOrdinaryProjectedGraphAdapter432 C.cutF (given i).decorated))
-      (projectedDecoratedSupport N M C.gaugeStep.L C.cutF
-        (actualOldOrdinaryProjectedGraphAdapter432 C.cutF (given j).decorated))
-  componentConnected:âˆ€c (i j:{q:Key//H.componentOf q=c}),
-    (XuGap.mixedPackingGraph944 (fun q:{q:Key//H.componentOf q=c}=>
-      projectedDecoratedSupport N M C.gaugeStep.L C.cutF
-        (actualOldOrdinaryProjectedGraphAdapter432 C.cutF (given q.val).decorated))).Reachable i j
-  componentSignature:âˆ€kâˆˆanchors,sigs k=âŸ¨
-    Finset.univ.filter (fun q=>H.componentOf q=k),
-    actualSelectedGasComponentSupport N M C.gaugeStep.L C.cutF Bank
-      (fun q=>actualOldOrdinaryProjectedGraphAdapter432 C.cutF (given q).decorated)
-      (Finset.univ.filter (fun q=>H.componentOf q=k)),
-    ((globalOrder.filter (fun q=>H.componentOf q=k)).flatMap (fun q=>(given q).read)).toFinsetâŸ©
-variable (HC:ActualExplicitMasterComponentAssemblyChecksJan02 t X Y Z H given anchors sigs)
-
-theorem actualExplicitMasterAssembledReachableJan02(i j:Key):
-    (actualProjectedDecoratedComponents N M C.gaugeStep.L C.cutF
-      (fun q=>actualOldOrdinaryProjectedGraphAdapter432 C.cutF (GlobalTable pA).table.decorated q)).Reachable i j
-      â†”H.componentOf i=H.componentOf j:=by
-  have he:(GlobalTable pA).table.decorated=fun k=>(given k).decorated:=
-    funext (fun k=>(HC.decoratedExact k).symm)
-  rw [he]
-  exact actualProjectedPhysicalFiberReachableIffJan02 H.componentOf C.gaugeStep.L C.cutF
-    (fun k=>(given k).decorated) HC.componentSupportDisjoint HC.componentConnected i j
-
-theorem actualExplicitMasterAssembledComponentMembersJan02(k:Key):
-    actualExplicitGlobalComponentKeysJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
-      globalOrder (GlobalTable pA) k=Finset.univ.filter (fun q=>H.componentOf q=H.componentOf k):=by
-  ext q
-  unfold actualExplicitGlobalComponentKeysJan02 actualOldLaterBranchComponent432 actualPhysicalComponentOf
-  rw [actualSelectedGasComponent_mem,Finset.mem_filter]
-  simp [actualExplicitMasterAssembledReachableJan02 t X Y Z H given anchors sigs HC,eq_comm]
-
-theorem actualExplicitMasterAssembledAnchorJan02(k:Key):
-    actualExplicitGlobalComponentAnchorJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
-      globalOrder (GlobalTable pA) k=some (H.componentOf k):=by
-  unfold actualExplicitGlobalComponentAnchorJan02
-  rw [actualExplicitMasterAssembledComponentMembersJan02 t X Y Z H given anchors sigs HC]
-  simpa using HC.componentFirst (H.componentOf k) (HC.componentAnchor k)
-
-theorem actualExplicitMasterAssembledSignatureJan02(k:Key)(hk:kâˆˆanchors):
-    actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
-      globalOrder (GlobalTable pA) k=sigs k:=by
-  rw [HC.componentSignature k hk]
-  unfold actualExplicitGlobalComponentSignatureJan02 actualExplicitGlobalComponentReadListJan02
-  rw [actualExplicitMasterAssembledComponentMembersJan02 t X Y Z H given anchors sigs HC,HC.componentSelf k hk]
-  have hD:(GlobalTable pA).table.decorated=fun q=>(given q).decorated:=
-    funext (fun q=>(HC.decoratedExact q).symm)
-  have hR:(GlobalTable pA).keyRead=fun q=>(given q).read:=
-    funext (fun q=>(HC.readExact q).symm)
-  rw [hD,hR]
-  simp
-
-theorem actualExplicitMasterAssembleClassJan02(hAdmitted:(GlobalTable pA).table.admissible)
-    (k:Key)(hk:kâˆˆanchors):pAâˆˆGroup k (sigs k):=by
-  classical
-  apply Finset.mem_filter.mpr
-  refine âŸ¨actualExplicitMasterAssembleInGlobalJan02 t X Y Z,hAdmitted,?_,?_âŸ©
-  Â· rw [actualExplicitMasterAssembledAnchorJan02 t X Y Z H given anchors sigs HC,
-      HC.componentSelf k hk]
-  Â· exact actualExplicitMasterAssembledSignatureJan02 t X Y Z H given anchors sigs HC k hk
-
-theorem actualExplicitMasterAssembleProjectionJan02(k:Key):
-    MasterProjection pA (sigs k)=
-      (globalOrder.filter (fun q=>qâˆˆ(sigs k).members)).map given:=by
-  classical
-  unfold actualExplicitLocalSourceProjectionJan02
-  apply List.map_congr_left
-  intro q hq
-  have ht:=actualExplicitMasterAssembleTraceExactJan02 t X Y Z H q
-  have h1:=HC.keyExact q
-  have h2:=HC.sourceExact q
-  have h3:=HC.readExact q
-  have h4:=HC.rawExact q
-  have h5:=HC.coarseExact q
-  have h6:=HC.zExact q
-  have h7:=HC.decoratedExact q
-  have h8:=HC.selectedIncidenceExact q
-  have h9:=HC.rawComparisonIncidenceExact q
-  cases given q
-  simp_all
-
-/-- Surjectivity on the genuine deterministic compatibility
-checks. Every proposed anchored local projection is the one
-computed from ONE actual admitted original branch. No search
-over global completions or independent local product claimed. -/
-theorem actualExplicitMasterCompatibleFamilyAssembledJan02
-    (hAdmitted:(GlobalTable pA).table.admissible):
-    âˆƒb:GB,bâˆˆallGlobal âˆ§ (GlobalTable b).table.admissible âˆ§
-      âˆ€kâˆˆanchors,bâˆˆGroup k (sigs k) âˆ§
-        MasterProjection b (sigs k)=
-          (globalOrder.filter (fun q=>qâˆˆ(sigs k).members)).map given:=by
-  exact âŸ¨pA,actualExplicitMasterAssembleInGlobalJan02 t X Y Z,hAdmitted,
-    fun k hk=>âŸ¨actualExplicitMasterAssembleClassJan02 t X Y Z H given anchors sigs HC hAdmitted k hk,
-      actualExplicitMasterAssembleProjectionJan02 t X Y Z H given anchors sigs HC kâŸ©âŸ©
-
-end Assemble
-
-/-- Exact absolute label membership from the complete actual
-member-key projection. This removes all outside ordinals but
-keeps original physical key/path and true owning key. -/
-theorem actualExplicitMasterLocalAbsMemJan02(anchor:Key)(Ïƒ:Signature)
-    (p:GB)(hp:pâˆˆGroup anchor Ïƒ)
-    (v:ActualExplicitAbsoluteSlotLabelJan02
-      (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank):
-    vâˆˆactualExplicitMasterLocalAbsPathLabelsJan02 anchor Ïƒ pâ†”
-      âˆƒi k,kâˆˆÏƒ.membersâˆ§
-        gown p (Finset.mem_filter.mp hp).2.1 (gkey p i)=some kâˆ§glabel p i=v:=by
-  classical
-  unfold actualExplicitMasterLocalAbsPathLabelsJan02 actualExplicitLocalSourceProjectionJan02
-  simp only [List.flatMap_map,Function.comp_def,List.mem_flatMap,List.mem_filter]
-  simp_rw [actualExplicitMasterTraceAssignmentsExactJan02 p (Finset.mem_filter.mp hp).2.1]
-  simp only [List.mem_map,List.mem_filter,List.mem_finRange,true_and]
-  constructor
-  Â· rintro âŸ¨k,âŸ¨_,hkâŸ©,i,ho,heâŸ©
-    exact âŸ¨i,k,by simpa using hk,by simpa using ho,heâŸ©
-  Â· rintro âŸ¨i,k,hk,ho,heâŸ©
-    exact âŸ¨k,âŸ¨hAll k,by simpa using hkâŸ©,i,by simpa using ho,heâŸ©
-
-theorem actualExplicitMasterLocalAbsRestrictJan02(anchor:Key)(Ïƒ:Signature)
-    (p:GB)(hp:pâˆˆGroup anchor Ïƒ)(v)
-    (hv:vâˆˆactualExplicitMasterLocalAbsPathLabelsJan02 anchor Ïƒ p):
-    âˆƒi,glabel p i=v:=by
-  obtain âŸ¨i,k,hk,ho,heâŸ©:=(actualExplicitMasterLocalAbsMemJan02 anchor Ïƒ p hp v).mp hv
-  exact âŸ¨i,heâŸ©
-
-theorem actualExplicitMasterLocalAbsNoRawJan02(anchor:Key)(Ïƒ:Signature)
-    (p:GB)(hp:pâˆˆGroup anchor Ïƒ)(v)
-    (hv:vâˆˆactualExplicitMasterLocalAbsPathLabelsJan02 anchor Ïƒ p):
-    âˆƒs,v.1=.inr (.inl s)âˆ¨v.1=.inr (.inr s):=by
-  obtain âŸ¨i,hiâŸ©:=actualExplicitMasterLocalAbsRestrictJan02 anchor Ïƒ p hp v hv
-  have he:= (actualExplicitCanonicalOldKeyRangeJan02 (ga p) (gc p) (gkey p i)).mp âŸ¨i,rflâŸ©
-  rcases he with âŸ¨a,ha,hkâŸ©|âŸ¨b,hb,hkâŸ©
-  Â· exact âŸ¨a,Or.inl ((congrArg Sigma.fst hi).symm.trans hk)âŸ©
-  Â· exact âŸ¨b,Or.inr ((congrArg Sigma.fst hi).symm.trans hk)âŸ©
-
-/-- A true physical send cannot leave its actual completed
-component. The same original target-site token is present
-at both the sender's and acceptor's original owner. -/
-theorem actualExplicitMasterGlobalSendClosureJan02(anchor:Key)(Ïƒ:Signature)
-    (p:GB)(hp:pâˆˆGroup anchor Ïƒ)(i j)(path)
-    (hi:glabel p iâˆˆactualExplicitMasterLocalAbsPathLabelsJan02 anchor Ïƒ p)
-    (hd:gd p i=.inr (.inl âŸ¨j,pathâŸ©)):
-    glabel p jâˆˆactualExplicitMasterLocalAbsPathLabelsJan02 anchor Ïƒ p:=by
-  let ha:=(Finset.mem_filter.mp hp).2.1
-  obtain âŸ¨u,k,hk,hok,heâŸ©:=(actualExplicitMasterLocalAbsMemJan02 anchor Ïƒ p hp _).mp hi
-  have hui:=actualExplicitAbsoluteSlotLabelInputInjJan02 (gkey p)
-    (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
-    (gd p) u i he
-  subst u
-  obtain âŸ¨s,hs,hosâŸ©:=actualExplicitMasterGlobalSlotCoverJan02 p ha j
-  have hinc:(GlobalTable p).selectedIncidence=
-      actualExplicitInputOwnerSiteReadsJan02 (gkey p)
-        (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
-        (gown p ha) (gd p):=by
-    unfold actualExplicitTrueGlobalMasterRecordJan02
-    apply actualExplicitCompleteGlobalIncidenceExactJan02
-    exact actualExplicitMasterGlobalBranchValidJan02 p ha
-  have hr:=actualExplicitGlobalSelectedSendJoinJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
-    globalOrder (GlobalTable p) ha k s (actualExplicitInputPhysicalSiteJan02 (gkey p j))
-    (by rw [hinc]; exact actualExplicitSendOwnerTargetMemJan02 _ _ _ _ _ i j k hok path hd)
-    (by rw [hinc]; exact actualExplicitInputOwnerSiteMemJan02 _ _ _ _ _ j s hos)
-  have hsig:=(Finset.mem_filter.mp hp).2.2.2
-  have hk':kâˆˆactualExplicitGlobalComponentKeysJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
-    globalOrder (GlobalTable p) anchor:=by
-    simpa [actualExplicitGlobalComponentSignatureJan02] using
-      (show kâˆˆ(actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
-        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor).members from hsig.symm â–¸ hk)
-  have hs':sâˆˆÏƒ.members:=by
-    rw [â†hsig]
-    apply (actualSelectedGasComponent_mem _ _ _ _ _ _ _ _).mpr
-    exact ((actualSelectedGasComponent_mem _ _ _ _ _ _ _ _).mp hk').trans hr
-  exact (actualExplicitMasterLocalAbsMemJan02 anchor Ïƒ p hp _).mpr âŸ¨j,s,hs',hos,rflâŸ©
-
-/-- Complete color orbit support is confined to the same
-actual projected component. Equal physical type implies equal
-input site token, independently of color/path value. -/
-theorem actualExplicitMasterGlobalColorOrbitClosureJan02(anchor:Key)(Ïƒ:Signature)
-    (p:GB)(hp:pâˆˆGroup anchor Ïƒ)(i j)
-    (hi:glabel p iâˆˆactualExplicitMasterLocalAbsPathLabelsJan02 anchor Ïƒ p)
-    (hd:actualColorOrbitSlotClassJan02 (gkey p i)=actualColorOrbitSlotClassJan02 (gkey p j)):
-    glabel p jâˆˆactualExplicitMasterLocalAbsPathLabelsJan02 anchor Ïƒ p:=by
-  let ha:=(Finset.mem_filter.mp hp).2.1
-  obtain âŸ¨u,k,hk,hok,heâŸ©:=(actualExplicitMasterLocalAbsMemJan02 anchor Ïƒ p hp _).mp hi
-  have hui:=actualExplicitAbsoluteSlotLabelInputInjJan02 (gkey p)
-    (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
-    (gd p) u i he
-  subst u
-  obtain âŸ¨s,hs,hosâŸ©:=actualExplicitMasterGlobalSlotCoverJan02 p ha j
-  have hinc:(GlobalTable p).selectedIncidence=
-      actualExplicitInputOwnerSiteReadsJan02 (gkey p)
-        (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
-        (gown p ha) (gd p):=by
-    unfold actualExplicitTrueGlobalMasterRecordJan02
-    apply actualExplicitCompleteGlobalIncidenceExactJan02
-    exact actualExplicitMasterGlobalBranchValidJan02 p ha
-  have hr:=actualExplicitGlobalSelectedSendJoinJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
-    globalOrder (GlobalTable p) ha k s (actualExplicitInputPhysicalSiteJan02 (gkey p j))
-    (by
-      rw [â†actualExplicitColorOrbitSamePhysicalSiteJan02 (gkey p i) (gkey p j) hd,hinc]
-      exact actualExplicitInputOwnerSiteMemJan02 _ _ _ _ _ i k hok)
-    (by rw [hinc]; exact actualExplicitInputOwnerSiteMemJan02 _ _ _ _ _ j s hos)
-  have hsig:=(Finset.mem_filter.mp hp).2.2.2
-  have hk':kâˆˆactualExplicitGlobalComponentKeysJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
-    globalOrder (GlobalTable p) anchor:=by
-    simpa [actualExplicitGlobalComponentSignatureJan02] using
-      (show kâˆˆ(actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
-        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor).members from hsig.symm â–¸ hk)
-  have hs':sâˆˆÏƒ.members:=by
-    rw [â†hsig]
-    apply (actualSelectedGasComponent_mem _ _ _ _ _ _ _ _).mpr
-    exact ((actualSelectedGasComponent_mem _ _ _ _ _ _ _ _).mp hk').trans hr
-  exact (actualExplicitMasterLocalAbsMemJan02 anchor Ïƒ p hp _).mpr âŸ¨j,s,hs',hos,rflâŸ©
-
-/-- The original actual local path assignment now comes from
-the admitted completed graph and its unique canonical fiber;
-no externally supplied numerical d. -/
-def actualExplicitMasterActualLocalAssignmentJan02(anchor:Key)(Ïƒ:Signature)(p:GB)(hp:pâˆˆGroup anchor Ïƒ):
-    ActualOldLaterInheritedWickAssignment432 WMaster
-      (actualExplicitMasterLocalIncomingBasisJan02 anchor Ïƒ p)
-      (actualExplicitMasterLocalComparisonBasisJan02 anchor Ïƒ p):=
-  actualExplicitCanonicalLocalAssignmentJan02 WMaster (ga p) (gc p) (gd p)
-    (actualExplicitMasterLocalAbsPathLabelsJan02 anchor Ïƒ p)
-    (actualExplicitMasterLocalAbsRestrictJan02 anchor Ïƒ p hp)
-    (actualExplicitMasterLocalAbsNoRawJan02 anchor Ïƒ p hp)
-    (actualExplicitMasterGlobalSendClosureJan02 anchor Ïƒ p hp)
-
-
-/-- Complete selected E guard uses EXACTLY the distinct
-regular physical raw inputs of this original occurrence.
-The rare argument order selected in the new compiler is
-the toList order of that set. The original same ordered list
-is retained in the trace before any representative is chosen. -/
-theorem actualExplicitMasterCompanionArgsExactJan02(anchor:Key)(Ïƒ:Signature)
-    (p:GB)(hp:pâˆˆGroup anchor Ïƒ)(e:Copy)
-    (he:eâˆˆactualExplicitMasterSelectedEJan02 Ïƒ):
-    globalCompanionArgs p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e=
-      ((actualExplicitMasterCertifiedGuardOfMemberJan02 anchor Ïƒ p hp).Eint e).toList:=by
-  simp [actualExplicitMasterCompanionArgsJan02,actualExplicitMasterCertifiedGuardOfMemberJan02,
-    certifySelectedPriorGuardJan02,actualLocalNumericRecipeJan02,he,
-    explicitWholeSiteRecipeJan02,actualOldWholeSiteActualRegularInputs432]
-
-/- Insert after actualExplicitMasterTraceCompleteReadEqJan02 in
-fresh master with patch_actual_exponent_roots.py applied.
-Source-only direct tokens, exact original actual key graph.
-Actual physical priorQSupport and anchor are original emitter data. -/
-
-theorem actualExplicitMasterExponentReadInCompleteJan02(p:GB)(k:Key)(v:Read)
-    (hp:(GlobalTable p).table.admissible)(hv:vâˆˆMasterExponentRootRead k)
-    (hNames:Function.Injective regionNames):
-    vâˆˆ(GlobalTable p).keyRead k:=by
-  have h0:=actualExplicitMasterGlobalBranchValidJan02 p hp
-  have hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
-    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hp
-    split at hp
-    Â· exact hp.2
-    Â· exact False.elim hp
-  rw [actualExplicitMasterTraceCompleteReadEqJan02 p k h0 hm hNames]
-  unfold actualExplicitMasterTraceCompleteReadJan02
-  simp [hv]
-
-/-- The actual failed/long query token was registered in the
-literal completed original key read BEFORE the owner graph. -/
-theorem actualExplicitMasterPostQueryReadInCompleteJan02(p:GB)(k:Key)
-    (hp:(GlobalTable p).table.admissible)(hNames:Function.Injective regionNames)
-    (x:NativeSite M.val)(hx:xâˆˆactualExplicitMasterPostQuerySupportJan02 k):
-    (.coarseSite (fromNativeSite x):Read)âˆˆ(GlobalTable p).keyRead k:=by
-  have h0:=actualExplicitMasterGlobalBranchValidJan02 p hp
-  have hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
-    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hp
-    split at hp
-    Â· exact hp.2
-    Â· exact False.elim hp
-  rw [actualExplicitMasterTraceCompleteReadEqJan02 p k h0 hm hNames]
-  have hq:(.coarseSite (fromNativeSite x):Read)âˆˆactualExplicitMasterPostQueryReadsJan02 k:=by
-    unfold actualExplicitMasterPostQueryReadsJan02 actualExplicitMasterPostQueryReadsRoleJan02
-    apply List.mem_append_left
-    apply List.mem_map.mpr
-    exact âŸ¨x,by simpa [actualExplicitMasterPostQuerySupportJan02] using hx,rflâŸ©
-  unfold actualExplicitMasterTraceCompleteReadJan02
-  simp [hq]
-
-/-- Actual local rebound projected graph contains the true
-registered coarse query token. No extra owner inferred from
-an unregistered field or from the representative value. -/
-theorem actualExplicitMasterPostQueryProjectedJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (hNames:Function.Injective regionNames)(k:Key)(x:NativeSite M.val)
-    (hx:xâˆˆactualExplicitMasterPostQuerySupportJan02 k):
-    xâˆˆprojectedDecoratedSupport N M C.gaugeStep.L C.cutF
-      (actualOldGlobalOwnerDecoratedGraphRead432 sites r mult Kset O C.cutF
-        (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls)).table.decorated k):=by
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  have hp:=(Finset.mem_filter.mp
-    (actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls)).2.1
-  rw [actualExplicitReboundReadExactJan02 DMn SLMn mult sites r Kset O C.cutF globalOrder
-    (GlobalTable p) hp,actualOldOrdinaryProjectedGraphAdapter_support432,
-    (GlobalTable p).decoratedExact hp k]
-  have h:=actualOldOrdinaryDecorateOwnerCoarseSite432
-    ((GlobalTable p).keyBase k) ((GlobalTable p).keyRead k) ((GlobalTable p).keyRaw k)
-    ((GlobalTable p).keyCoarse k) C.gaugeStep.L (fromNativeSite x)
-    (actualExplicitMasterPostQueryReadInCompleteJan02 p k hp hNames x hx)
-  simpa using h
-
-/-- The original complete remote failure carries a real
-mandatory owner in precisely this selected local component.
-It is not an independent small-activity bad event. -/
-theorem actualExplicitMasterPostFailedLocalOwnerJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (hNames:Function.Injective regionNames)(hr:0â‰¤r)
-    (k:Key)(hk:kâˆˆÏƒ.members)
-    (hl:actualExplicitMasterPostLengthEligibleJan02 k=true)
-    (hf:actualExplicitMasterPostShortJan02 k=false):
-    âˆƒoâˆˆactualExplicitMasterLocalOwnersJan02 anchor Ïƒ ls,True:=by
-  obtain âŸ¨s,x,hs,hxâŸ©:=actualExplicitMasterPostFailedOwnerJan02 k hl hf
-  refine âŸ¨(actualCorrectedSeedFullOwnerJan02 sites r s).val,?_,trivialâŸ©
-  unfold actualExplicitMasterLocalOwnersJan02
-  apply actualCorrectedPostSeedTouchOwnerJan02
-    sites r mult Kset O C.gaugeStep.L C.cutF _ _ k
-    (by rw [actualExplicitMasterReboundMembersJan02 anchor Ïƒ ls]; exact hk)
-    s x hs _ hr
-  apply actualExplicitMasterPostQueryProjectedJan02 anchor Ïƒ ls hNames k x
-  unfold actualExplicitMasterPostQuerySupportJan02 actualExplicitMasterPostQuerySupportRoleJan02
-  exact Finset.mem_union_left _ (Finset.mem_union_left _ (Finset.mem_union_left _
-    (Finset.mem_union_left _ (Finset.mem_union_left _ (Finset.mem_union_left _ hx)))))
-
-/-- For an ordinary long member of an owner-free component,
-the true registered output Bad(V) query is necessarily clear.
-No extra multiplicative numerical good factor is introduced. -/
-theorem actualExplicitMasterLongPostRawGoodJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (hNames:Function.Injective regionNames)(hr:0â‰¤r)
-    (hfree:actualExplicitMasterLocalOwnersJan02 anchor Ïƒ ls=âˆ…)
-    (hBad:BadSelected=actualExplicitMasterRawBadSitesJan02)
-    (hSites:âˆ€s0:Seed,sites s0=seedSitesActual (seedIso s0))
-    (k:Key)(hk:kâˆˆÏƒ.members)(q0:RegisteredFace M.val)
-    (hq:toNativeSite (Xseed.cx q0)âˆˆactualExplicitMasterPostLongGoodQueryRoleJan02 (postKey k)):
-    chord (Xseed.coarseGroup q0)â‰¤v.tc:=by
-  by_contra! hb
-  obtain âŸ¨s,hsâŸ©:=actualExplicitMasterRawBadSeedJan02 hBad hSites q0 hb
-  let x:=toNativeSite (Xseed.cx q0)
-  have hx:xâˆˆactualExplicitMasterPostQuerySupportJan02 k:=by
-    unfold actualExplicitMasterPostQuerySupportJan02 actualExplicitMasterPostQuerySupportRoleJan02
-    exact Finset.mem_union_left _ (Finset.mem_union_left _ (Finset.mem_union_left _
-      (Finset.mem_union_left _ (Finset.mem_union_right _ hq))))
-  have hj:=actualCorrectedPostSeedTouchOwnerJan02 sites r mult Kset O C.gaugeStep.L C.cutF
-    (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls)).table.decorated
-    (actualExplicitMasterReboundComponentJan02 anchor Ïƒ ls) k
-    (by rw [actualExplicitMasterReboundMembersJan02 anchor Ïƒ ls]; exact hk)
-    s x hs (actualExplicitMasterPostQueryProjectedJan02 anchor Ïƒ ls hNames k x hx) hr
-  change (actualCorrectedSeedFullOwnerJan02 sites r s).valâˆˆ
-    actualExplicitMasterLocalOwnersJan02 anchor Ïƒ ls at hj
-  simpa [hfree] using hj
-
-/-- Both endpoint parents of each true complete fine role
-read have been included in the same selected key query. -/
-theorem actualExplicitMasterPostFineEndpointsInQueryJan02(k:Key)(e:Link N.val)
-    (he:eâˆˆactualExplicitMasterPostFullFineRoleJan02 (postKey k)):
-    nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1âˆˆactualExplicitMasterPostQuerySupportJan02 kâˆ§
-    nativeCenteredParent (m:=M.val) C.gaugeStep.L (advance e.1 e.2)âˆˆ
-      actualExplicitMasterPostQuerySupportJan02 k:=by
-  unfold actualExplicitMasterPostQuerySupportJan02 actualExplicitMasterPostQuerySupportRoleJan02
-  exact âŸ¨Finset.mem_union_right _ (Finset.mem_biUnion.mpr âŸ¨e,he,by simpâŸ©),
-    Finset.mem_union_right _ (Finset.mem_biUnion.mpr âŸ¨e,he,by simpâŸ©)âŸ©
-
-/-- This is the exact original frozen bit, evaluated on every
-actual required fine link of an owner-free post member. -/
-theorem actualExplicitMasterPostOwnerFreeNoFrozenJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (hNames:Function.Injective regionNames)(hr:0â‰¤r)
-    (hfree:actualExplicitMasterLocalOwnersJan02 anchor Ïƒ ls=âˆ…)
-    (k:Key)(hk:kâˆˆÏƒ.members)(e:Link N.val)
-    (he:eâˆˆactualExplicitMasterPostFullFineRoleJan02 (postKey k)):
-    actualFrozenLink sites C.gaugeStep.L r Tree e=false:=by
-  have hq:=actualExplicitMasterPostFineEndpointsInQueryJan02 k e he
-  exact actualCorrectedPostOwnerFreeNoFrozenJan02 sites r mult Kset O C.gaugeStep.L C.cutF
-    (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls)).table.decorated
-    (actualExplicitMasterReboundComponentJan02 anchor Ïƒ ls) hfree k
-    (by rw [actualExplicitMasterReboundMembersJan02 anchor Ïƒ ls]; exact hk) e Tree hr
-    (actualExplicitMasterPostQueryProjectedJan02 anchor Ïƒ ls hNames k _ hq.1)
-    (actualExplicitMasterPostQueryProjectedJan02 anchor Ïƒ ls hNames k _ hq.2)
-
-/-- The assigned centered link belongs to its true projected
-native parent anchor, not the displaced uncentered cut. -/
-theorem actualExplicitMasterCenteredAssignedAnchorJan02(e:Link N.val)
-    (hEnd:(siteEquiv N regionCutF e.1)âˆˆactualMidLinkEndSites432
-      (siteEquiv N regionCutF e.1,e.2)):
-    nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1âˆˆ
-      actualMIDOwnerAdjacencyProjection432 (M:=M) C.gaugeStep.L regionCutF
-        (siteEquiv N regionCutF e.1,e.2):=by
-  classical
-  unfold actualMIDOwnerAdjacencyProjection432 actualMIDOwnerAdjacencySite432
-  apply Finset.mem_image.mpr
-  exact âŸ¨siteEquiv N regionCutF e.1,Finset.mem_filter.mpr âŸ¨Finset.mem_univ _,Or.inl hEndâŸ©,
-    by rw [Equiv.symm_apply_apply]âŸ©
-
-/-- Owner-free complete post link lies outside the actual
-declared repair mask. The one original link-start membership
-receipt is geometric (from actualMidLinkEndSites432), not a
-numerical field or a choice of another owner. -/
-theorem actualExplicitMasterPostOwnerFreeOutsideAssignedJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (hNames:Function.Injective regionNames)(hr:r=(bRegion:â„))
-    (hSites:âˆ€s0:Seed,sites s0=seedSitesActual (seedIso s0))
-    (hAssigned:assigned=actualExplicitMasterAssignedFromDeclaredJan02 seedIso)
-    (hfree:actualExplicitMasterLocalOwnersJan02 anchor Ïƒ ls=âˆ…)
-    (k:Key)(hk:kâˆˆÏƒ.members)(e:Link N.val)
-    (he:eâˆˆactualExplicitMasterPostFullFineRoleJan02 (postKey k))
-    (hEnd:(siteEquiv N regionCutF e.1)âˆˆactualMidLinkEndSites432
-      (siteEquiv N regionCutF e.1,e.2)):
-    eâˆ‰assigned:=by
-  rw [hAssigned,actualExplicitMasterAssignedFromDeclaredMemJan02 seedIso]
-  apply actualCorrectedPostOwnerFreeOutsideDeclaredJan02 sites r mult Kset O C.gaugeStep.L C.cutF
-    (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls)).table.decorated
-    (actualExplicitMasterReboundComponentJan02 anchor Ïƒ ls) declaredStencil
-    (actualMIDOwnerAdjacencyProjection432 (M:=M) C.gaugeStep.L regionCutF)
-    (fun s f hf=>by rw [hr]; exact actualExplicitMasterDeclaredPadCoverJan02 hSites s f hf)
-    hfree k (by rw [actualExplicitMasterReboundMembersJan02 anchor Ïƒ ls]; exact hk)
-    _ (nativeCenteredParent (m:=M.val) C.gaugeStep.L e.1)
-    (actualExplicitMasterCenteredAssignedAnchorJan02 e hEnd)
-  exact actualExplicitMasterPostQueryProjectedJan02 anchor Ïƒ ls hNames k _
-    (actualExplicitMasterPostFineEndpointsInQueryJan02 k e he).1
-
-/-- On the actual complete owner-free fine footprint the
-masked hybrid has the original raw-column value, even outside
-the clipping plateau. One must not replace it by U on an
-arbitrary Gaussian sample: the actual clip remains. -/
-theorem actualExplicitMasterPostOwnerFreeMaskedRawColumnJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (hNames:Function.Injective regionNames)(hr:r=(bRegion:â„))
-    (hSites:âˆ€s0:Seed,sites s0=seedSitesActual (seedIso s0))
-    (hAssigned:assigned=actualExplicitMasterAssignedFromDeclaredJan02 seedIso)
-    (hfree:actualExplicitMasterLocalOwnersJan02 anchor Ïƒ ls=âˆ…)
-    (k:Key)(hk:kâˆˆÏƒ.members)(e:Link N.val)
-    (hComplete:completeFineRead F0 eâŠ†actualExplicitMasterPostFullFineRoleJan02 (postKey k))
-    (hEnd:âˆ€lâˆˆcompleteFineRead F0 e,(siteEquiv N regionCutF l.1)âˆˆ
-      actualMidLinkEndSites432 (siteEquiv N regionCutF l.1,l.2))
-    (z:(AÏƒ anchor Ïƒ).usedâ†’â„):
-    maskFrozenFine C.gaugeStep.L Us ((AÏƒ anchor Ïƒ).rawNative z)
-      (VsÏƒ anchor Ïƒ z) assigned F0 d0 Ï‡ e=
-    rawColumn C.gaugeStep.L Us ((AÏƒ anchor Ïƒ).rawNative z) F0 d0 Ï‡ e:=by
-  let U:=(AÏƒ anchor Ïƒ).rawNative z
-  have h:=maskFrozen_link_read_eq C.gaugeStep.L Us Us U U (VsÏƒ anchor Ïƒ z) U
-    assigned F0 d0 Ï‡ e (fun _ _=>rfl)
-    (fun l hl ha=>False.elim (actualExplicitMasterPostOwnerFreeOutsideAssignedJan02
-      anchor Ïƒ ls hNames hr hSites hAssigned hfree k hk l (hComplete hl) (hEnd l hl) ha)) rfl
-  rw [h]
-  have hu:frozenHybrid assigned U U=U:=by
-    funext l
-    by_cases hh:lâˆˆassigned <;> simp [frozenHybrid,hh]
-  rw [maskFrozenFine,hu,commonFine_exact]
-  rfl
-
-/-- In the same genuine source the corresponding centered
-link has no regional ordinal; no repair field or region hit
-can be chosen independently of the actual native mask. -/
-theorem actualExplicitMasterOutsideAssignedNoRegionJan02(e:Link N.val)
-    (hAssigned:assigned=actualExplicitMasterAssignedFromDeclaredJan02 seedIso)
-    (hRegion:regionOf=generatedRegionOf)(he:eâˆ‰assigned):
-    regionOf (siteEquiv N regionCutF e.1,e.2)=none:=by
-  have hDecl:(siteEquiv N regionCutF e.1,e.2)âˆ‰Declared:=by
-    intro h
-    apply he
-    rw [hAssigned,actualExplicitMasterAssignedFromDeclaredMemJan02 seedIso]
-    exact h
-  rw [hRegion]
-  have hnone:actualCorrectedOwnerRegionOfJan02 sites bRegion (Finset.univ:Finset Seed)
-    declaredStencil regionOrder (siteEquiv N regionCutF e.1,e.2)=none:=
-      (actualCorrectedOwnerRegionOfNoneJan02 sites bRegion (Finset.univ:Finset Seed)
-        declaredStencil regionOrder _).mpr hDecl
-  simp [hnone]
-
-local notation "Ex" => ActualStageExponentKey DMn.shape SLMn.shape E
-local notation "copyKey" e i => actualIncomingCopyKey mult Bset Kset O e i
-theorem actualExplicitMasterPriorRootActualSupportJan02(e:E)(i:Fin(mult (.inl e))):
-    priorEAnchor eâˆˆglobalOriginalESupport (copyKey (.inl e) i) ():=by
-  simpa [actualExplicitMasterOriginalESupportJan02,actualIncomingCopyKey] using
-    priorEAnchorMem e (Nat.zero_lt_of_lt i.isLt)
-
-local notation "rootCompGraph" p =>
-  actualProjectedDecoratedComponents N M C.gaugeStep.L C.cutF
-    (fun k=>actualOldOrdinaryProjectedGraphAdapter432 C.cutF ((GlobalTable p).table.decorated k))
-
-theorem actualExplicitMasterSameExponentCopyJoinJan02(p:GB)
-    (hp:(GlobalTable p).table.admissible)(hNames:Function.Injective regionNames)
-    (e:Ex)(i j:Fin(mult e)):
-    (rootCompGraph p).Reachable (copyKey e i) (copyKey e j):=by
-  classical
-  cases e with
-  | inl e=>
-    apply actualExplicitGlobalSharedFineSiteJan02 DMn SLMn mult sites r Kset O
-      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) hp _ _ (priorEAnchor e)
-    Â· exact actualExplicitMasterExponentReadInCompleteJan02 p _ _ hp
-        (by simp [actualExplicitMasterExponentRootJan02,actualIncomingCopyKey]) hNames
-    Â· exact actualExplicitMasterExponentReadInCompleteJan02 p _ _ hp
-        (by simp [actualExplicitMasterExponentRootJan02,actualIncomingCopyKey]) hNames
-  | inr e=>
-    cases e with
-    | inl d=>
-      apply actualExplicitGlobalSharedCoarseSiteJan02 DMn SLMn mult sites r Kset O
-        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) hp _ _ d.1.1
-      Â· exact actualExplicitMasterExponentReadInCompleteJan02 p _ _ hp
-          (by simp [actualExplicitMasterExponentRootJan02,actualIncomingCopyKey]) hNames
-      Â· exact actualExplicitMasterExponentReadInCompleteJan02 p _ _ hp
-          (by simp [actualExplicitMasterExponentRootJan02,actualIncomingCopyKey]) hNames
-    | inr s=>
-      apply actualExplicitGlobalSharedCoarseSiteJan02 DMn SLMn mult sites r Kset O
-        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) hp _ _ s.1.1
-      Â· exact actualExplicitMasterExponentReadInCompleteJan02 p _ _ hp
-          (by simp [actualExplicitMasterExponentRootJan02,actualIncomingCopyKey]) hNames
-      Â· exact actualExplicitMasterExponentReadInCompleteJan02 p _ _ hp
-          (by simp [actualExplicitMasterExponentRootJan02,actualIncomingCopyKey]) hNames
-
-theorem actualExplicitMasterExponentAllOrZeroJan02(p:GB)
-    (hp:(GlobalTable p).table.admissible)(hNames:Function.Injective regionNames)
-    (anchor:Key)(e:Ex)(i j:Fin(mult e)):
-    copyKey e iâˆˆactualExplicitGlobalComponentKeysJan02 DMn SLMn mult sites r Kset O
-        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor â†”
-      copyKey e jâˆˆactualExplicitGlobalComponentKeysJan02 DMn SLMn mult sites r Kset O
-        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor:=by
-  have h:=actualExplicitMasterSameExponentCopyJoinJan02 p hp hNames e i j
-  unfold actualExplicitGlobalComponentKeysJan02 actualOldLaterBranchComponent432 actualPhysicalComponentOf
-  rw [actualSelectedGasComponent_mem,actualSelectedGasComponent_mem]
-  exact âŸ¨fun hi=>hi.trans h,fun hj=>hj.trans h.symmâŸ©
-
-/- Consequently the existing actualIncomingCountAt has all-or-zero
-value and the actual complete first exponent divisor product is
-exactly the global factorial. In the projected term LocalDiv,
-the local ordered-key count agrees with actualIncomingCountAt
-because globalOrder.Nodup and hAll give exactly one selected key
-for every member of the actual type of exponent copies of e.
-Do not import a second factorial or outer embedding multiplicity.
--/
-
-/-- Genuine previous complete grouped E/K cap after the
-original chronological cancellation/fit. This is distinct
-from positive sum of individual emitted Q path prices: the
-latter can be strictly larger, even by arbitrary factor.
-Adopt the actual physical fitted grouped cap BEFORE current
-step, preserving the literal previous full signed P source. -/
-variable (priorGroupedPrice:Config N.valâ†’EâŠ•Kâ†’Finset Markâ†’Bsâ†’â„)
-variable (priorGroupedPriceBound:âˆ€U e I B,
-  â€–actualOldEmittedRoleCoefficient432 (P U) e I Bâ€–â‰¤priorGroupedPrice U e I B)
-
-def actualExplicitMasterEffectivePriorPriceJan02(U:Config N.val)(e:EâŠ•K)(I:Finset Mark)(B:Bs):â„:=
-  min (actualOldEmittedRolePrice432 (P U) e I B) (priorGroupedPrice U e I B)
-
-theorem actualExplicitMasterEffectivePriorPriceBoundJan02(U:Config N.val)(e:EâŠ•K)(I:Finset Mark)(B:Bs):
-    â€–actualOldEmittedRoleCoefficient432 (P U) e I Bâ€–â‰¤
-      actualExplicitMasterEffectivePriorPriceJan02 U e I B:=
-  le_min (actualOldEmittedRoleCoefficient_price432 (P U) e I B) (priorGroupedPriceBound U e I B)
-
-/-- Positive prior role envelope on the literal same class
-raw field. Actual prior emitted occurrence sums, not a new
-coefficient oracle or a norm evaluated at some unrelated U. -/
-def actualExplicitMasterGuardedPriorRolePriceAtJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (Ï‡hard:Link N.valâ†’â„â†’â„)(z:(AÏƒ anchor Ïƒ).usedâ†’â„):
-    ActualOldComponentInheritedRole432 DMn.shape SLMn.shape multâ†’Finset Markâ†’Bsâ†’â„ :=
-  let A:=AÏƒ anchor Ïƒ
-  let R:=actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls
-  fun role I B=>match role with
-    | .inl e=>if actualOldOccupiedIncomingGood432 (A.rawNative z) v.t (R.ESupport e)=trueâˆ§
-        actualOldOccupiedHardProduct432 A Ï‡hard (R.Ehard e) zâ‰ 0 then
-          actualExplicitMasterEffectivePriorPriceJan02 (A.rawNative z) (.inl e.val) I B
-        else 0
-    | .inr (.inl _)=>if I=âˆ… âˆ§ B=âˆ… then 1 else 0
-    | .inr (.inr q)=>if actualOldOccupiedIncomingGood432 (A.rawNative z) v.t (R.KSupport q\R.KFlags q)=trueâˆ§
-        actualOldOccupiedHardProduct432 A Ï‡hard (R.Khard q) zâ‰ 0 then
-          actualExplicitMasterEffectivePriorPriceJan02 (A.rawNative z) (.inr q) I B
-        else 0
-
-/-- Actual literal old pointwise guarded prior coefficient cap.
-A vanishing genuine original guard gets price zero but is not
-deleted from the structural source. The grouped fitted price is
-only consumed on the original E good/hard or K outside/hard support.
-Thus no uniform rough-field price is claimed outside the guard. -/
-theorem actualExplicitMasterGuardedPriorRolePriceBoundJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (Ï‡hard Ï‡int:Link N.valâ†’â„â†’â„)
-    (hÏ‡hard:âˆ€e x,0â‰¤Ï‡hard e xâˆ§Ï‡hard e xâ‰¤1)
-    (hÏ‡int:âˆ€e x,0â‰¤Ï‡int e xâˆ§Ï‡int e xâ‰¤1)
-    (margin:âˆ€e z,(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).remote e=trueâ†’
-      actualOldOccupiedIntProduct432 (AÏƒ anchor Ïƒ) Ï‡int
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Eint e) zâ‰ 0â†’
-      actualOldOccupiedIncomingGood432 ((AÏƒ anchor Ïƒ).rawNative z) v.t
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).ESupport e)=trueâˆ§
-      actualOldOccupiedHardProduct432 (AÏƒ anchor Ïƒ) Ï‡hard
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Ehard e) z=1)
-    (z:(AÏƒ anchor Ïƒ).usedâ†’â„)(role:ActualOldComponentInheritedRole432 DMn.shape SLMn.shape mult)
-    (I:Finset Mark)(B:Bs):
-    â€–actualOutputCoefficient B (actualOldLaterPhysicalRoleEntry432 DMn.shape SLMn.shape mult
-      (actualOldOccupiedPhysicalGuardedPrior432 (AÏƒ anchor Ïƒ) (fun e:E=>mult (.inl e))
-        (actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls) v.t Ï‡hard Ï‡int margin P z) role I)â€–â‰¤
-      actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor Ïƒ ls Ï‡hard z role I B:=by
-  classical
-  let A:=AÏƒ anchor Ïƒ
-  let T:=actualOldEmittedNextPriorBank432 (P (A.rawNative z)) (fun e:E=>mult (.inl e)) (fun _:Optional=>1)
-  let R:=actualOldOccupiedPhysicalGuard432 A (fun e:E=>mult (.inl e))
-    (actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls) v.t Ï‡hard Ï‡int margin z
-  have hard:âˆ€L:Finset (Link N.val),0â‰¤actualOldOccupiedHardProduct432 A Ï‡hard L zâˆ§
-      actualOldOccupiedHardProduct432 A Ï‡hard L zâ‰¤1:=by
-    intro L
-    unfold actualOldOccupiedHardProduct432
-    exact âŸ¨Finset.prod_nonneg (fun e _=>(hÏ‡hard _ _).1),
-      Finset.prod_le_one (fun e _=>(hÏ‡hard _ _).1) (fun e _=>(hÏ‡hard _ _).2)âŸ©
-  have int:âˆ€L:Finset (Link N.val),0â‰¤actualOldOccupiedIntProduct432 A Ï‡int L zâˆ§
-      actualOldOccupiedIntProduct432 A Ï‡int L zâ‰¤1:=by
-    intro L
-    unfold actualOldOccupiedIntProduct432
-    exact âŸ¨Finset.prod_nonneg (fun e _=>(hÏ‡int _ _).1),
-      Finset.prod_le_one (fun e _=>(hÏ‡int _ _).1) (fun e _=>(hÏ‡int _ _).2)âŸ©
-  rcases role with e|âŸ¨o|qâŸ©
-  Â· change â€–actualOutputCoefficient B ((actualOldOccupiedGuardedPrior432 T R).oldE e I)â€–â‰¤_
-    change _â‰¤if R.good e=trueâˆ§R.hardE eâ‰ 0 then
-      actualExplicitMasterEffectivePriorPriceJan02 (A.rawNative z) (.inl e.val) I B else 0
-    split
-    Â· apply actualOldOccupiedGuardedEReadPrice432 T R e I B
-      Â· unfold T
-        rw [actualOldEmittedRoleExterior_coeff432]
-        exact actualExplicitMasterEffectivePriorPriceBoundJan02 _ _ _ _
-      Â· exact hard _
-      Â· exact int _
-    Â· next hn=>
-      have he:R.good e=falseâˆ¨R.hardE e=0:=by
-        by_cases hg:R.good e=true
-        Â· exact Or.inr (not_not.mp (fun h=>hn âŸ¨hg,hâŸ©))
-        Â· exact Or.inl (Bool.eq_false_of_not_eq_true hg)
-      rw [actualExplicitVariantBadZeroJan02 T R e I he,map_zero,norm_zero]
-  Â· by_cases hi:I=âˆ… <;> by_cases hb:B=âˆ… <;>
-      simp [actualExplicitMasterGuardedPriorRolePriceAtJan02,actualOldLaterPhysicalRoleEntry432,
-        actualOldOccupiedPhysicalGuardedPrior432,actualOldOccupiedGuardedPrior432,
-        actualOldOccupiedUnitExteriorCoeff432,hi,hb]
-  Â· change â€–actualOutputCoefficient B ((actualOldOccupiedGuardedPrior432 T R).oldK q I)â€–â‰¤_
-    change _â‰¤if R.outsideK q=trueâˆ§R.hardK qâ‰ 0 then
-      actualExplicitMasterEffectivePriorPriceJan02 (A.rawNative z) (.inr q) I B else 0
-    split
-    Â· apply actualOldOccupiedGuardedKReadPrice432 T R q I B
-      Â· unfold T
-        rw [actualOldEmittedRoleExterior_coeff432]
-        exact actualExplicitMasterEffectivePriorPriceBoundJan02 _ _ _ _
-      Â· exact hard _
-    Â· next hn=>simp [actualOldOccupiedGuardedPrior432,hn]
-
-/-- Literal assigned positive price from original selected
-Wick path grammar, true previous role prices, actual region
-product and original post D/SL basis envelope. Its primitive
-price functions are the actual same-class donor receipts.
-Nothing is priced by an aggregated signed coefficient. -/
-def actualExplicitMasterLocalAssignedPositiveEnvelopeJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (wp0:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualOldWickPrimitivePrice432 WMaster)
-    (dp:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualPostGraphKey DMn.shapeâ†’â„)
-    (sp:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualClosedScalarKey SLMn.shapeâ†’â„)
-    (Ï‡hard:Link N.valâ†’â„â†’â„)
-    (z:(AÏƒ anchor Ïƒ).usedâ†’â„)(out:Finset (SignedSlot NS)):â„:=
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-  let A:=actualExplicitMasterLocalIncomingBasisJan02 anchor Ïƒ p
-  let B:=actualExplicitMasterLocalComparisonBasisJan02 anchor Ïƒ p
-  let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor Ïƒ p hp
-  let I:=ActualExplicitProvenanceChainFiberJan02.basisUnion
-    ((actualExplicitMasterLocalFirstTraceJan02 anchor Ïƒ p).map (fun t=>t.2.2))
-  let cS:=actualExplicitMasterLocalMarkChainJan02 anchor Ïƒ p
-  let bS:=actualExplicitMasterLocalBasisChainJan02 anchor Ïƒ p
-  let prices:=(LocalRoles Ïƒ).map (actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor Ïƒ ls Ï‡hard z)
-  actualOldLaterNextBasisEnvelope432 WMaster A B 1
-    (actualOldInheritedChosenProvenancePrice432 prices I cS A bS)
-    (actualExplicitMasterLocalRegionPriceJan02 Ïƒ p*
-      â€–actualOutputCoefficient B (actualComparisonCanonicalSymbol (actualExplicitMasterLocalFixedComparisonRawJan02 Ïƒ p))â€–)
-    â€–LocalDiv anchor Ïƒâ€– (actualExplicitMasterPostBasisPriceJan02 anchor Ïƒ (dp z) (sp z))
-    (wp0 z).wo (wp0 z).wp d out
-
-theorem actualExplicitMasterAssignedPriceBoundJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (wp0:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualOldWickPrimitivePrice432 WMaster)
-    (Wcap:âˆ€z,ActualExplicitMasterNinePriceReceiptJan02 anchor Ïƒ z (wp0 z))
-    (dp:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualPostGraphKey DMn.shapeâ†’â„)
-    (sp:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualClosedScalarKey SLMn.shapeâ†’â„)
-    (hd:âˆ€z r,â€–(actualExplicitMasterClassPostGraphJan02 anchor Ïƒ).coeff z r.1 r.2.1 r.2.2â€–â‰¤dp z r)
-    (hs:âˆ€z r,â€–(actualExplicitMasterClassPostScalarJan02 anchor Ïƒ).coeff z r.1 r.1 r.2â€–â‰¤sp z r)
-    (hregion:âˆ€j i z,â€–(actualExplicitMasterClassRegionWordJan02 anchor Ïƒ j i z).term.1â€–â‰¤regionPrice j i)
-    (Ï‡hard Ï‡int:Link N.valâ†’â„â†’â„)
-    (hÏ‡hard:âˆ€e x,0â‰¤Ï‡hard e xâˆ§Ï‡hard e xâ‰¤1)
-    (hÏ‡int:âˆ€e x,0â‰¤Ï‡int e xâˆ§Ï‡int e xâ‰¤1)
-    (margin:âˆ€e z,(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).remote e=trueâ†’
-      actualOldOccupiedIntProduct432 (AÏƒ anchor Ïƒ) Ï‡int
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Eint e) zâ‰ 0â†’
-      actualOldOccupiedIncomingGood432 ((AÏƒ anchor Ïƒ).rawNative z) v.t
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).ESupport e)=trueâˆ§
-      actualOldOccupiedHardProduct432 (AÏƒ anchor Ïƒ) Ï‡hard
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Ehard e) z=1)
-    (odd:Markâ†’Bool)(out:Finset (SignedSlot NS))(z:(AÏƒ anchor Ïƒ).usedâ†’â„):
-    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-    let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-    let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor Ïƒ p hp
-    â€–actualExplicitMasterLocalAssignedAtJan02 anchor Ïƒ p hp Ï‡hard Ï‡int margin odd out d zâ€–â‰¤
-      actualExplicitMasterLocalAssignedPositiveEnvelopeJan02 anchor Ïƒ ls wp0 dp sp Ï‡hard z out:=by
-  classical
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-  let Wz:=actualExplicitMasterClassWickJan02 anchor Ïƒ z
-  let H:=actualExplicitMasterClassWickShapeJan02 anchor Ïƒ z
-  let Lw:=actualExplicitMasterLocalPricedLwJan02 anchor Ïƒ p hregion z
-  let j:Fin Lw.count:=âŸ¨0,by rw [actualExplicitMasterLocalPricedCountJan02];decideâŸ©
-  let pri:=actualOldOccupiedPhysicalGuardedPrior432 (AÏƒ anchor Ïƒ) (fun e:E=>mult (.inl e))
-    (actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls) v.t Ï‡hard Ï‡int margin P z
-  let prices:=(LocalRoles Ïƒ).map (actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor Ïƒ ls Ï‡hard z)
-  have hP:âˆ€role I B,â€–actualOutputCoefficient B (actualOldLaterPhysicalRoleEntry432
-    DMn.shape SLMn.shape mult pri role I)â€–â‰¤actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor Ïƒ ls Ï‡hard z role I B:=
-    actualExplicitMasterGuardedPriorRolePriceBoundJan02 anchor Ïƒ ls Ï‡hard Ï‡int hÏ‡hard hÏ‡int margin z
-  have hcap:=actualOldLaterProvenanceAssignedRead_bound432 DMn.shape SLMn.shape mult
-    (LocalRoles Ïƒ) WMaster (fun _:Unit=>Wz) (fun _ _=>False)
-    (fun _=>H.physicalOpen) (fun _=>H.physicalPair) Lw (fun _ _ _ _ _=>pri) odd 1 one_pos
-    (fun _=>LocalDiv anchor Ïƒ) (fun _=>actualExplicitMasterLocalPhysicalPostJan02 anchor Ïƒ z)
-    prices (by simp [prices]) (fun _ _ _ _ _ _ i I B=>by simpa [prices,List.get_map] using hP ((LocalRoles Ïƒ).get i) I B)
-    â€–LocalDiv anchor Ïƒâ€– (actualExplicitMasterPostBasisPriceJan02 anchor Ïƒ (dp z) (sp z))
-    (fun _=>le_rfl) (fun _ B=>actualExplicitMasterPostBasisPriceBoundJan02 anchor Ïƒ (dp z) (sp z) z (hd z) (hs z) B)
-    (wp0 z).wo (wp0 z).wp (fun _=>actualExplicitMasterOpenPriceBoundJan02 anchor Ïƒ z (wp0 z) (Wcap z))
-    (fun _=>actualExplicitMasterPairPriceBoundJan02 anchor Ïƒ z (wp0 z) (Wcap z))
-    (ActualExplicitProvenanceChainFiberJan02.basisUnion
-      ((actualExplicitMasterLocalFirstTraceJan02 anchor Ïƒ p).map (fun t=>t.2.2)))
-    (actualExplicitMasterLocalMarkChainJan02 anchor Ïƒ p) out () j
-    (actualExplicitMasterLocalIncomingBasisJan02 anchor Ïƒ p)
-    (actualExplicitMasterLocalComparisonBasisJan02 anchor Ïƒ p)
-    (actualExplicitMasterActualLocalAssignmentJan02 anchor Ïƒ p hp)
-    (actualExplicitMasterLocalBasisChainJan02 anchor Ïƒ p)
-  -- The genuine selected word is unchanged, with a better
-  -- proof-only price. The actual coefficient does not read price.
-  unfold actualExplicitMasterLocalAssignedAtJan02 actualExplicitMasterLocalAssignedPositiveEnvelopeJan02
-  unfold actualOldLaterProvenanceAssignedRead432 actualOldLaterProvenanceAssignedScalar432 at hcap âŠ¢
-  rw [actualExplicitMasterLocalPricedWordEqJan02 anchor Ïƒ p hregion z] at hcap
-  rw [actualExplicitMasterLocalPricedLwPriceJan02 anchor Ïƒ p hregion z j] at hcap
-  -- Compare the actual whole raw word before its canonical CAR
-  -- conversion. Its coefficient can have more than one matching.
-  have hraw:(Lw.raw j)=actualExplicitMasterLocalFixedComparisonRawJan02 Ïƒ p:=by
-    rw [â†Lw.rawEq j ()]
-    rw [actualExplicitMasterLocalPricedWordEqJan02 anchor Ïƒ p hregion z]
-    rw [(actualExplicitMasterLocalPointLwTotalJan02 anchor Ïƒ p z).rawEq]
-    exact actualExplicitMasterLocalPointLwRawJan02 anchor Ïƒ p z _
-  rw [hraw] at hcap
-  exact hcap
-
-/-- Full output basis sum for one distinct actual local
-source trace is bounded by its fixed selected path product.
-No factor of the number of coarse exterior output bases. -/
-def actualExplicitMasterLocalSelectedScalarPriceJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (Ï‡hard:Link N.valâ†’â„â†’â„)(z:(AÏƒ anchor Ïƒ).usedâ†’â„):â„:=
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  let A:=actualExplicitMasterLocalIncomingBasisJan02 anchor Ïƒ p
-  let B:=actualExplicitMasterLocalComparisonBasisJan02 anchor Ïƒ p
-  let I:=ActualExplicitProvenanceChainFiberJan02.basisUnion
-    ((actualExplicitMasterLocalFirstTraceJan02 anchor Ïƒ p).map (fun t=>t.2.2))
-  let cS:=actualExplicitMasterLocalMarkChainJan02 anchor Ïƒ p
-  let bS:=actualExplicitMasterLocalBasisChainJan02 anchor Ïƒ p
-  let prices:=(LocalRoles Ïƒ).map (actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor Ïƒ ls Ï‡hard z)
-  actualOldInheritedChosenProvenancePrice432 prices I cS A bS*
-    (actualExplicitMasterLocalRegionPriceJan02 Ïƒ p*
-       â€–actualOutputCoefficient B (actualComparisonCanonicalSymbol (actualExplicitMasterLocalFixedComparisonRawJan02 Ïƒ p))â€–)*
-    â€–LocalDiv anchor Ïƒâ€–
-
-theorem actualExplicitMasterLocalSelectedScalarPriceNonnegJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (Ï‡hard Ï‡int:Link N.valâ†’â„â†’â„)
-    (hÏ‡hard:âˆ€e x,0â‰¤Ï‡hard e xâˆ§Ï‡hard e xâ‰¤1)
-    (hÏ‡int:âˆ€e x,0â‰¤Ï‡int e xâˆ§Ï‡int e xâ‰¤1)
-    (margin:âˆ€e z,(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).remote e=trueâ†’
-      actualOldOccupiedIntProduct432 (AÏƒ anchor Ïƒ) Ï‡int
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Eint e) zâ‰ 0â†’
-      actualOldOccupiedIncomingGood432 ((AÏƒ anchor Ïƒ).rawNative z) v.t
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).ESupport e)=trueâˆ§
-      actualOldOccupiedHardProduct432 (AÏƒ anchor Ïƒ) Ï‡hard
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Ehard e) z=1)
-    (hregion:âˆ€j i z,â€–(actualExplicitMasterClassRegionWordJan02 anchor Ïƒ j i z).term.1â€–â‰¤regionPrice j i)
-    (z:(AÏƒ anchor Ïƒ).usedâ†’â„):
-    0â‰¤actualExplicitMasterLocalSelectedScalarPriceJan02 anchor Ïƒ ls Ï‡hard z:=by
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  let prices:=(LocalRoles Ïƒ).map (actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor Ïƒ ls Ï‡hard z)
-  have hp:âˆ€Fâˆˆprices,âˆ€I B,0â‰¤F I B:=by
-    intro F h I B
-    obtain âŸ¨role,_,heâŸ©:=List.mem_map.mp h
-    rw [â†he]
-    exact (norm_nonneg _).trans (actualExplicitMasterGuardedPriorRolePriceBoundJan02 anchor Ïƒ ls
-      Ï‡hard Ï‡int hÏ‡hard hÏ‡int margin z role I B)
-  have hr:0â‰¤actualExplicitMasterLocalRegionPriceJan02 Ïƒ p:=by
-    unfold actualExplicitMasterLocalRegionPriceJan02
-    apply List.prod_nonneg
-    intro x hx
-    obtain âŸ¨i,_,rflâŸ©:=List.mem_map.mp hx
-    exact (norm_nonneg _).trans (hregion _ _ z)
-  unfold actualExplicitMasterLocalSelectedScalarPriceJan02
-  exact mul_nonneg (mul_nonneg
-    (actualOldInheritedChosenProvenancePrice_nonneg432 prices hp _ _ _ _)
-    (mul_nonneg hr (norm_nonneg _))) (norm_nonneg _)
-
-def actualExplicitMasterLocalSelectedWickBarePriceJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (wp0:ActualOldWickPrimitivePrice432 WMaster):â„:=
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-  let A:=actualExplicitMasterLocalIncomingBasisJan02 anchor Ïƒ p
-  let B:=actualExplicitMasterLocalComparisonBasisJan02 anchor Ïƒ p
-  let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor Ïƒ p hp
-  let key:=actualOldLaterInheritedThreeListKey432 A B
-  actualExplicitSelectedBarePriceJan02 (fun i p=>wp0.wo (key i) p.1 p.2)
-    (fun i j p=>wp0.wp (key i) (key j) p) 1 d
-
-/-- Exact fixed selected score list, before taking any sum over
-component occurrences. Every positive chosen-provenance factor,
-actual paired region/CAR norm, one first divisor, original
-numbered D/SL and actual selected Wick slot appear once. -/
-def actualExplicitMasterLocalScoreFactorsJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (wp0:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualOldWickPrimitivePrice432 WMaster)
-    (dp:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualPostGraphKey DMn.shapeâ†’â„)
-    (sp:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualClosedScalarKey SLMn.shapeâ†’â„)
-    (Ï‡hard:Link N.valâ†’â„â†’â„):List (((AÏƒ anchor Ïƒ).usedâ†’â„)â†’â„):=
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-  let A:=actualExplicitMasterLocalIncomingBasisJan02 anchor Ïƒ p
-  let B:=actualExplicitMasterLocalComparisonBasisJan02 anchor Ïƒ p
-  let I:=ActualExplicitProvenanceChainFiberJan02.basisUnion
-    ((actualExplicitMasterLocalFirstTraceJan02 anchor Ïƒ p).map (fun t=>t.2.2))
-  let cS:=actualExplicitMasterLocalMarkChainJan02 anchor Ïƒ p
-  let bS:=actualExplicitMasterLocalBasisChainJan02 anchor Ïƒ p
-  let pri:=(LocalRoles Ïƒ).map (fun role z=>
-    actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor Ïƒ ls Ï‡hard z role)
-  let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor Ïƒ p hp
-  let key:=actualOldLaterInheritedThreeListKey432 A B
-  actualExplicitChosenPriorFactorsJan02 pri I cS A bS++
-    [fun _=>actualExplicitMasterLocalRegionPriceJan02 Ïƒ p,
-      fun _=>â€–actualOutputCoefficient B (actualComparisonCanonicalSymbol
-        (actualExplicitMasterLocalFixedComparisonRawJan02 Ïƒ p))â€–,
-      fun _=>â€–LocalDiv anchor Ïƒâ€–]++
-    (globalOrder.filter (fun k=>kâˆˆÏƒ.members)).map (fun k z=>
-      actualOldSelectedPostRoleTotalPrice432 (actualExplicitMasterClassPostGraphJan02 anchor Ïƒ)
-        (actualExplicitMasterClassPostScalarJan02 anchor Ïƒ) 1 (dp z) (sp z)
-        (actualOldSelectedPostRoleOfKey432 (actualExplicitMasterClassPostGraphJan02 anchor Ïƒ)
-          (actualExplicitMasterClassPostScalarJan02 anchor Ïƒ) mult Bset Kset O k))++
-    actualExplicitSelectedWickFactorsJan02 (fun z i q=>(wp0 z).wo (key i) q.1 q.2)
-      (fun z i j q=>(wp0 z).wp (key i) (key j) q) d
-
-def actualExplicitMasterLocalStaticScoreCapsJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (cPrior:ActualOldComponentInheritedRole432 DMn.shape SLMn.shape multâ†’Finset Markâ†’Bsâ†’â„)
-    (cW:ActualOldWickPrimitivePrice432 WMaster)
-    (cD:ActualPostGraphKey DMn.shapeâ†’â„)(cSL:ActualClosedScalarKey SLMn.shapeâ†’â„):List â„:=
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-  let A:=actualExplicitMasterLocalIncomingBasisJan02 anchor Ïƒ p
-  let B:=actualExplicitMasterLocalComparisonBasisJan02 anchor Ïƒ p
-  let I:=ActualExplicitProvenanceChainFiberJan02.basisUnion
-    ((actualExplicitMasterLocalFirstTraceJan02 anchor Ïƒ p).map (fun t=>t.2.2))
-  let cS:=actualExplicitMasterLocalMarkChainJan02 anchor Ïƒ p
-  let bS:=actualExplicitMasterLocalBasisChainJan02 anchor Ïƒ p
-  let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor Ïƒ p hp
-  let key:=actualOldLaterInheritedThreeListKey432 A B
-  actualCorrectedChosenPriorStaticCapsJan02 ((LocalRoles Ïƒ).map cPrior) I cS A bS++
-    [actualExplicitMasterLocalRegionPriceJan02 Ïƒ p,
-      â€–actualOutputCoefficient B (actualComparisonCanonicalSymbol
-        (actualExplicitMasterLocalFixedComparisonRawJan02 Ïƒ p))â€–,
-      â€–LocalDiv anchor Ïƒâ€–]++
-    (globalOrder.filter (fun k=>kâˆˆÏƒ.members)).map (fun k=>
-      actualOldSelectedPostRoleTotalPrice432 (actualExplicitMasterClassPostGraphJan02 anchor Ïƒ)
-        (actualExplicitMasterClassPostScalarJan02 anchor Ïƒ) 1 cD cSL
-        (actualOldSelectedPostRoleOfKey432 (actualExplicitMasterClassPostGraphJan02 anchor Ïƒ)
-          (actualExplicitMasterClassPostScalarJan02 anchor Ïƒ) mult Bset Kset O k))++
-    actualCorrectedSelectedWickStaticCapsJan02 (fun i q=>cW.wo (key i) q.1 q.2)
-      (fun i j q=>cW.wp (key i) (key j) q) d
-
-/-- Static previous price is the actual grouped E/K physical
-norm, NOT the sum of absolute pre-cancellation q emissions.
-The comparison role contributes exactly the original unit. -/
-def actualExplicitMasterStaticPriorRolePriceJan02(groupCap:EâŠ•Kâ†’Finset Markâ†’Bsâ†’â„):
-    ActualOldComponentInheritedRole432 DMn.shape SLMn.shape multâ†’Finset Markâ†’Bsâ†’â„
-  | .inl e,I,B=>groupCap (.inl e.val) I B
-  | .inr (.inl _),I,B=>if I=âˆ…âˆ§B=âˆ… then 1 else 0
-  | .inr (.inr q),I,B=>groupCap (.inr q) I B
-
-theorem actualExplicitMasterGuardedStaticPriorBoundJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (Ï‡hard:Link N.valâ†’â„â†’â„)(live:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’Prop)
-    (groupCap:EâŠ•Kâ†’Finset Markâ†’Bsâ†’â„)(hG:âˆ€e I B,0â‰¤groupCap e I B)
-    (hE:âˆ€e:Copy,âˆ€I B z,live zâ†’
-      actualOldOccupiedIncomingGood432 ((AÏƒ anchor Ïƒ).rawNative z) v.t
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).ESupport e)=trueâ†’
-      actualOldOccupiedHardProduct432 (AÏƒ anchor Ïƒ) Ï‡hard
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Ehard e) zâ‰ 0â†’
-      actualExplicitMasterEffectivePriorPriceJan02 ((AÏƒ anchor Ïƒ).rawNative z) (.inl e.val) I Bâ‰¤
-        groupCap (.inl e.val) I B)
-    (hK:âˆ€q:K,âˆ€I B z,live zâ†’
-      actualOldOccupiedIncomingGood432 ((AÏƒ anchor Ïƒ).rawNative z) v.t
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).KSupport q\
-          (actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).KFlags q)=trueâ†’
-      actualOldOccupiedHardProduct432 (AÏƒ anchor Ïƒ) Ï‡hard
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Khard q) zâ‰ 0â†’
-      actualExplicitMasterEffectivePriorPriceJan02 ((AÏƒ anchor Ïƒ).rawNative z) (.inr q) I Bâ‰¤
-        groupCap (.inr q) I B):
-    âˆ€role I B,0â‰¤actualExplicitMasterStaticPriorRolePriceJan02 groupCap role I Bâˆ§
-      âˆ€z,live zâ†’0â‰¤actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor Ïƒ ls Ï‡hard z role I Bâˆ§
-        actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor Ïƒ ls Ï‡hard z role I Bâ‰¤
-          actualExplicitMasterStaticPriorRolePriceJan02 groupCap role I B:=by
-  intro role I B
-  rcases role with e|âŸ¨q|qâŸ©
-  Â· refine âŸ¨hG (.inl e.val) I B,?_âŸ©
-    intro z hz
-    unfold actualExplicitMasterGuardedPriorRolePriceAtJan02 actualExplicitMasterStaticPriorRolePriceJan02
-    split
-    next hh=>exact âŸ¨(norm_nonneg _).trans (actualExplicitMasterEffectivePriorPriceBoundJan02 _ _ _ _),
-      hE e I B z hz hh.1 hh.2âŸ©
-    next hh=>exact âŸ¨le_rfl,hG _ _ _âŸ©
-  Â· simp only [actualExplicitMasterStaticPriorRolePriceJan02,actualExplicitMasterGuardedPriorRolePriceAtJan02]
-    split <;> norm_num
-  Â· refine âŸ¨hG (.inr q) I B,?_âŸ©
-    intro z hz
-    unfold actualExplicitMasterGuardedPriorRolePriceAtJan02 actualExplicitMasterStaticPriorRolePriceJan02
-    split
-    next hh=>exact âŸ¨(norm_nonneg _).trans (actualExplicitMasterEffectivePriorPriceBoundJan02 _ _ _ _),
-      hK q I B z hz hh.1 hh.2âŸ©
-    next hh=>exact âŸ¨le_rfl,hG _ _ _âŸ©
-
-/-- Exact static cap list bound on every actual selected
-score factor. There is no free per-factor polynomial exponent.
-The two positive post prices and two Wick path prices are
-the genuine original static primitive envelope suppliers. -/
-theorem actualExplicitMasterLocalStaticScoreCapsBoundJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (wp0:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualOldWickPrimitivePrice432 WMaster)
-    (dp:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualPostGraphKey DMn.shapeâ†’â„)
-    (sp:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualClosedScalarKey SLMn.shapeâ†’â„)
-    (Ï‡hard:Link N.valâ†’â„â†’â„)(live:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’Prop)
-    (cPrior:ActualOldComponentInheritedRole432 DMn.shape SLMn.shape multâ†’Finset Markâ†’Bsâ†’â„)
-    (cW:ActualOldWickPrimitivePrice432 WMaster)
-    (cD:ActualPostGraphKey DMn.shapeâ†’â„)(cSL:ActualClosedScalarKey SLMn.shapeâ†’â„)
-    (hPrior:âˆ€role I B,0â‰¤cPrior role I Bâˆ§âˆ€z,live zâ†’
-      0â‰¤actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor Ïƒ ls Ï‡hard z role I Bâˆ§
-      actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor Ïƒ ls Ï‡hard z role I Bâ‰¤cPrior role I B)
-    (hRegion:0â‰¤actualExplicitMasterLocalRegionPriceJan02 Ïƒ
-      (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls))
-    (hD:âˆ€r,0â‰¤cD râˆ§âˆ€z,live zâ†’0â‰¤dp z râˆ§dp z râ‰¤cD r)
-    (hSL:âˆ€r,0â‰¤cSL râˆ§âˆ€z,live zâ†’0â‰¤sp z râˆ§sp z râ‰¤cSL r)
-    (hO:âˆ€i j p,âˆ€z,live zâ†’(wp0 z).wo i j pâ‰¤cW.wo i j p)
-    (hP:âˆ€i j p,âˆ€z,live zâ†’(wp0 z).wp i j pâ‰¤cW.wp i j p):
-    actualExplicitScoreFactorPricesJan02 live (fun z=>1+âˆ‘i,(z i)^2)
-      (actualExplicitMasterLocalScoreFactorsJan02 anchor Ïƒ ls wp0 dp sp Ï‡hard)
-      ((actualExplicitMasterLocalStaticScoreCapsJan02 anchor Ïƒ ls cPrior cW cD cSL).map
-        (fun c=>(c,0))) :=by
-  classical
-  apply actualCorrectedFixedScoreCapsJan02
-  unfold actualExplicitMasterLocalScoreFactorsJan02 actualExplicitMasterLocalStaticScoreCapsJan02
-  dsimp only
-  apply actualCorrectedFixedScoreBoundAppendJan02
-  Â· apply actualCorrectedFixedScoreBoundAppendJan02
-    Â· apply actualCorrectedFixedScoreBoundAppendJan02
-      Â· apply actualCorrectedChosenPriorStaticCapsBoundJan02
-        rw [List.forallâ‚‚_map_left_iff,List.forallâ‚‚_map_right_iff,List.forallâ‚‚_same]
-        intro role _
-        exact hPrior role
-      Â· exact .cons âŸ¨hRegion,fun _ _=>âŸ¨hRegion,le_rflâŸ©âŸ©
-          (.cons âŸ¨norm_nonneg _,fun _ _=>âŸ¨norm_nonneg _,le_rflâŸ©âŸ©
-            (.cons âŸ¨norm_nonneg _,fun _ _=>âŸ¨norm_nonneg _,le_rflâŸ©âŸ© .nil))
-    Â· apply actualCorrectedFixedScoreBoundMapJan02
-      intro k
-      rcases h:actualOldSelectedPostRoleOfKey432 (actualExplicitMasterClassPostGraphJan02 anchor Ïƒ)
-        (actualExplicitMasterClassPostScalarJan02 anchor Ïƒ) mult Bset Kset O k with _|âŸ¨d|qâŸ©
-      Â· simp [actualOldSelectedPostRoleTotalPrice432,h]
-      Â· simpa [actualOldSelectedPostRoleTotalPrice432,h] using hD d
-      Â· simpa [actualOldSelectedPostRoleTotalPrice432,h] using hSL q
-  Â· apply actualCorrectedSelectedWickStaticCapsBoundJan02
-    Â· intro i q
-      exact âŸ¨cW.wo_nonneg _ _ _,fun z hz=>âŸ¨(wp0 z).wo_nonneg _ _ _,hO _ _ _ z hzâŸ©âŸ©
-    Â· intro i j q
-      exact âŸ¨cW.wp_nonneg _ _ _,fun z hz=>âŸ¨(wp0 z).wp_nonneg _ _ _,hP _ _ _ z hzâŸ©âŸ©
-
-theorem actualExplicitMasterLocalScoreFactors_prodJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (wp0:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualOldWickPrimitivePrice432 WMaster)
-    (dp:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualPostGraphKey DMn.shapeâ†’â„)
-    (sp:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualClosedScalarKey SLMn.shapeâ†’â„)
-    (Ï‡hard:Link N.valâ†’â„â†’â„)(z:(AÏƒ anchor Ïƒ).usedâ†’â„):
-    ((actualExplicitMasterLocalScoreFactorsJan02 anchor Ïƒ ls wp0 dp sp Ï‡hard).map
-        (fun f=>f z)).prod=
-    actualExplicitMasterLocalSelectedScalarPriceJan02 anchor Ïƒ ls Ï‡hard z*
-      actualExplicitMasterPostTotalPriceJan02 anchor Ïƒ (dp z) (sp z)*
-      actualExplicitMasterLocalSelectedWickBarePriceJan02 anchor Ïƒ ls (wp0 z):=by
-  unfold actualExplicitMasterLocalScoreFactorsJan02 actualExplicitMasterLocalSelectedScalarPriceJan02
-    actualExplicitMasterPostTotalPriceJan02 actualExplicitMasterLocalSelectedWickBarePriceJan02
-  simp only [List.map_append,List.prod_append,List.map_map,Function.comp_def,List.map_cons,
-    List.prod_cons,List.map_nil,List.prod_nil,actualExplicitChosenPriorFactors_prodJan02,
-    actualExplicitSelectedWickFactors_prodJan02]
-  ring
-
-theorem actualExplicitMasterLocalAssignedOutputMassJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (wp0:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualOldWickPrimitivePrice432 WMaster)
-    (dp:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualPostGraphKey DMn.shapeâ†’â„)
-    (sp:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualClosedScalarKey SLMn.shapeâ†’â„)
-    (Ï‡hard:Link N.valâ†’â„â†’â„)(z:(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (hd:âˆ€r,â€–(actualExplicitMasterClassPostGraphJan02 anchor Ïƒ).coeff z r.1 r.2.1 r.2.2â€–â‰¤dp z r)
-    (hs:âˆ€r,â€–(actualExplicitMasterClassPostScalarJan02 anchor Ïƒ).coeff z r.1 r.1 r.2â€–â‰¤sp z r)
-    (hQ:0â‰¤actualExplicitMasterLocalSelectedScalarPriceJan02 anchor Ïƒ ls Ï‡hard z):
-    (âˆ‘out:Finset (SignedSlot NS),
-      actualExplicitMasterLocalAssignedPositiveEnvelopeJan02 anchor Ïƒ ls wp0 dp sp Ï‡hard z out)â‰¤
-    actualExplicitMasterLocalSelectedScalarPriceJan02 anchor Ïƒ ls Ï‡hard z*
-      actualExplicitMasterPostTotalPriceJan02 anchor Ïƒ (dp z) (sp z)*
-      actualExplicitMasterLocalSelectedWickBarePriceJan02 anchor Ïƒ ls (wp0 z):=by
-  classical
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-  let A:=actualExplicitMasterLocalIncomingBasisJan02 anchor Ïƒ p
-  let B:=actualExplicitMasterLocalComparisonBasisJan02 anchor Ïƒ p
-  let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor Ïƒ p hp
-  let key:=actualOldLaterInheritedThreeListKey432 A B
-  let Q:=actualExplicitMasterLocalSelectedScalarPriceJan02 anchor Ïƒ ls Ï‡hard z
-  let G:=actualExplicitMasterPostBasisPriceJan02 anchor Ïƒ (dp z) (sp z)
-  have hG:âˆ€B,0â‰¤G B:=fun B=>(norm_nonneg _).trans
-    (actualExplicitMasterPostBasisPriceBoundJan02 anchor Ïƒ (dp z) (sp z) z hd hs B)
-  have hW:=actualExplicitSelectedPostWickMassJan02 (fun i p=>p.1)
-    (fun i p=> (wp0 z).wo (key i) p.1 p.2) (fun i j p=>(wp0 z).wp (key i) (key j) p) 1
-    (fun i p=>(wp0 z).wo_nonneg _ _ _) (fun i j p=>(wp0 z).wp_nonneg _ _ _)
-    Q G hQ hG d
-  have hpost:=actualExplicitMasterPostBasisMassBoundJan02 anchor Ïƒ (dp z) (sp z) z hd hs
-  have hbare:0â‰¤actualExplicitMasterLocalSelectedWickBarePriceJan02 anchor Ïƒ ls (wp0 z):=
-    actualExplicitSelectedBarePriceNonnegJan02 _ _ 1
-      (fun i p=>(wp0 z).wo_nonneg _ _ _) (fun i j p=>(wp0 z).wp_nonneg _ _ _) d
-  calc
-    _â‰¤ Q*(âˆ‘B:Finset (SignedSlot NS),G B)*
-        actualExplicitMasterLocalSelectedWickBarePriceJan02 anchor Ïƒ ls (wp0 z):=by
-      simpa [Q,G,key,A,B,p,hp,d,actualExplicitMasterLocalSelectedScalarPriceJan02,
-        actualExplicitMasterLocalAssignedPositiveEnvelopeJan02,actualOldLaterNextBasisEnvelope432,
-        actualExplicitMasterLocalSelectedWickBarePriceJan02,one_pow,one_mul] using hW
-    _â‰¤_:=mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_left hpost hQ) hbare
-
-/-- The actual selected original class coefficient before its
-one Gaussian marginal. The margin is exactly original Lemma
-10.8's complete remote guard implication on the same AÏƒ;
-it is a genuine physical source receipt, not another scalar
-or arbitrary weight. Original Q=1 for unmarked ordinary (and
-explicit external-marker coefficient fixed in the assigned
-bank). The rare prefix product is in the direct base ONCE. -/
-def actualExplicitMasterLocalWeightedAtJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (Ï‡hard Ï‡int Ï‡rare:Link N.valâ†’â„â†’â„)(Ï‡out:â„â†’â„)(CL:â„)(dout:â„•)
-    (margin:âˆ€e z,(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).remote e=trueâ†’
-      actualOldOccupiedIntProduct432 (AÏƒ anchor Ïƒ) Ï‡int
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Eint e) zâ‰ 0â†’
-      actualOldOccupiedIncomingGood432 ((AÏƒ anchor Ïƒ).rawNative z) v.t
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).ESupport e)=trueâˆ§
-      actualOldOccupiedHardProduct432 (AÏƒ anchor Ïƒ) Ï‡hard
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Ehard e) z=1)
-    (odd:Markâ†’Bool)(out:Finset (SignedSlot NS))
-    (z:(AÏƒ anchor Ïƒ).usedâ†’â„):â„‚:=
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-  let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor Ïƒ p hp
-  actualExplicitMasterLocalAssignedAtJan02 anchor Ïƒ p hp Ï‡hard Ï‡int margin odd out d z*
-    actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor Ïƒ ls
-      (actualExplicitMasterLocalDirectBaseJan02 anchor Ïƒ ls Ï‡hard Ï‡out CL dout Ï‡rare) (fun _=>1) z
-
-/-- Put the actual assigned source into the existing scalar
-receiver's score slot by commutative reassociation only.
-This is not a new physical score, density or normalization.
-The local prior factor and rare prefix are still each once. -/
-theorem actualExplicitMasterLocalWeightedAsOwnerScoreJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (Ï‡hard Ï‡int Ï‡rare:Link N.valâ†’â„â†’â„)(Ï‡out:â„â†’â„)(CL:â„)(dout:â„•)
-    (margin:âˆ€e z,(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).remote e=trueâ†’
-      actualOldOccupiedIntProduct432 (AÏƒ anchor Ïƒ) Ï‡int
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Eint e) zâ‰ 0â†’
-      actualOldOccupiedIncomingGood432 ((AÏƒ anchor Ïƒ).rawNative z) v.t
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).ESupport e)=trueâˆ§
-      actualOldOccupiedHardProduct432 (AÏƒ anchor Ïƒ) Ï‡hard
-        ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Ehard e) z=1)
-    (odd:Markâ†’Bool)(out:Finset (SignedSlot NS))(z:(AÏƒ anchor Ïƒ).usedâ†’â„):
-    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-    let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-    let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor Ïƒ p hp
-    actualExplicitMasterLocalWeightedAtJan02 anchor Ïƒ ls Ï‡hard Ï‡int Ï‡rare Ï‡out CL dout margin odd out z=
-      actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor Ïƒ ls
-        (actualExplicitMasterLocalDirectBaseJan02 anchor Ïƒ ls Ï‡hard Ï‡out CL dout Ï‡rare)
-        (actualExplicitMasterLocalAssignedAtJan02 anchor Ïƒ p hp Ï‡hard Ï‡int margin odd out d) z:=by
-  unfold actualExplicitMasterLocalWeightedAtJan02 actualExplicitMasterLocalOwnerRatioBaseWeightJan02
-    actualOldReverseLocalOwnerScalarWeight432
-  simp only [mul_one]
-  exact mul_comm _ _
-
-/-- The actual local nonratio base price is a product over
-the actual selected nonratio optional labels, with rare
-factor â‰¤1. Ratio labels are NOT multiplied again. -/
-def actualExplicitMasterLocalBasePriceJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (vprice:LocalOpt anchor Ïƒ lsâ†’â„):â„:=
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  âˆqâˆˆactualOldGammaNonRatioOptional432 sites r mult Kset O C.gaugeStep.L C.cutF
-    (GlobalTable p).table.decorated (actualExplicitMasterReboundComponentJan02 anchor Ïƒ ls)
-    (actualExplicitGlobalMasterLocalRatioKeyJan02 Ïƒ),
-      if h:qâˆˆLocalOpt anchor Ïƒ ls then vprice âŸ¨q,hâŸ© else 0
-
-theorem actualExplicitMasterLocalBasePriceBoundJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (Ï‡hard Ï‡rare:Link N.valâ†’â„â†’â„)(Ï‡out:â„â†’â„)(CL:â„)(dout:â„•)
-    (vprice:LocalOpt anchor Ïƒ lsâ†’â„)
-    (hcurrent:âˆ€q z,â€–actualExplicitMasterLocalCurrentMayerJan02 anchor Ïƒ ls Ï‡hard Ï‡out CL dout q zâ€–â‰¤vprice q)
-    (hrare:âˆ€z e,0â‰¤actualExplicitPhysicalRareProfileJan02 (AÏƒ anchor Ïƒ) Ï‡rare z eâˆ§
-      actualExplicitPhysicalRareProfileJan02 (AÏƒ anchor Ïƒ) Ï‡rare z eâ‰¤1)
-    (z:(AÏƒ anchor Ïƒ).usedâ†’â„):
-    â€–actualExplicitMasterLocalDirectBaseJan02 anchor Ïƒ ls Ï‡hard Ï‡out CL dout Ï‡rare zâ€–â‰¤
-      actualExplicitMasterLocalBasePriceJan02 anchor Ïƒ ls vprice:=by
-  classical
-  unfold actualExplicitMasterLocalDirectBaseJan02 actualOldGammaNonRatioBase432
-    actualExplicitMasterLocalBasePriceJan02
-  rw [norm_mul]
-  have hR:=actualExplicitMasterLocalRareCapJan02 anchor Ïƒ
-    (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls) Ï‡rare z (hrare z)
-  rw [Complex.norm_real,Real.norm_eq_abs,abs_of_nonneg hR.1]
-  apply (mul_le_of_le_one_right (norm_nonneg _) hR.2).trans
-  rw [norm_prod]
-  apply Finset.prod_le_prod
-  Â· intro q hq
-    exact norm_nonneg _
-  Â· intro q hq
-    split <;> simp_all [hcurrent]
-
-theorem actualExplicitMasterLocalBaseRareSupportJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (Ï‡hard Ï‡rare:Link N.valâ†’â„â†’â„)(Ï‡out:â„â†’â„)(CL:â„)(dout:â„•)
-    (z:(AÏƒ anchor Ïƒ).usedâ†’â„)(e:Link N.val)
-    (he:eâˆˆactualExplicitMasterRareLinkSetJan02 Ïƒ
-      (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls))
-    (h:actualExplicitPhysicalRareProfileJan02 (AÏƒ anchor Ïƒ) Ï‡rare z e=1):
-    actualExplicitMasterLocalDirectBaseJan02 anchor Ïƒ ls Ï‡hard Ï‡out CL dout Ï‡rare z=0:=by
-  unfold actualExplicitMasterLocalDirectBaseJan02 actualOldGammaNonRatioBase432
-  rw [actualExplicitMasterLocalRarePlateauZeroJan02 anchor Ïƒ
-    (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls) Ï‡rare z e he h]
-  simp
-
--- Choose actual original smooth shape and fixed small-noise
--- margins before the stage fit. The actual standardized scale
--- is t/g=v.t*sqrt(y), not an independently fitted variable.
--- Ï‡owner is the original smooth shape on squared normalized
--- radius. Î´Rareâ‰¤Î´Int/16 and the actual delayed margins are
--- required by the original source, not a new per-label fit.
-variable (Î´Int Î´Rare:â„)
-local notation "standardScale"=>v.t*Real.sqrt y
-local notation "Ï‡Hard"=>fun (_:Link N.val) a=>smallProfile Ï‡owner (2*(cchart*v.t)) a
-local notation "Ï‡Int"=>fun (_:Link N.val) a=>smallProfile Ï‡owner (Î´Int*standardScale/8) a
-local notation "Ï‡Rare"=>actualCorrectedDefaultRareProfileJan02 (n:=N.val) Ï‡owner Î´Rare standardScale
--- Current raw/mean/determinant/Haar workers already call the
--- original smallProfile, which squares the normalized radius.
--- Their dispatcher therefore receives Ï‡owner UNSQUARED.
--- C and post workers consume unsquared norm/rout and square
--- exactly at their direct adapter. Do not square both layers.
-local notation "Ï‡Out"=>Ï‡owner
-/-- Every regular complete raw/test input of the numbered E
-has the same original hard and interior argument set. -/
-theorem actualExplicitMasterLocalEHardIntEqJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)(e:Copy):
-    (actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Ehard e=
-      (actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Eint e:=by
-  simp [actualExplicitMasterCertifiedLocalGuardJan02,certifySelectedPriorGuardJan02,
-    actualLocalNumericRecipeJan02,explicitWholeSiteRecipeJan02]
-
-/-- Exact nonzero interior product gives each original
-physical standardized color radius bound, not a bound on all
-unused or purely geometric U/mean dependencies. -/
-theorem actualExplicitMasterLocalENoiseRadiusJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)(e:Copy)
-    (z:(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (hIntScale:0<Î´Int*standardScale/8)(hzero:âˆ€x:â„,4â‰¤xâ†’Ï‡owner x=0)
-    (h:actualOldOccupiedIntProduct432 (AÏƒ anchor Ïƒ) Ï‡Int
-      ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Eint e) zâ‰ 0)
-    (l:Link N.val)(hl:lâˆˆ(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Eint e):
-    actualOldOccupiedUsedNoiseRadius432 (AÏƒ anchor Ïƒ) z lâ‰¤Î´Int*standardScale/4:=by
-  have hh:smallProfile Ï‡owner (Î´Int*standardScale/8)
-      (actualOldOccupiedUsedNoiseRadius432 (AÏƒ anchor Ïƒ) z l)â‰ 0:=by
-    intro hz
-    apply h
-    unfold actualOldOccupiedIntProduct432
-    exact Finset.prod_eq_zero hl hz
-  have hr:=actualSmallProfileUpper Ï‡owner _ _ hIntScale hzero hh
-  linarith
-
-/-- Existing exact four-letter group comparison, restricted to
-the actual positive stored links (including inverse uses).
-No assumption about the raw field outside this physical face. -/
-theorem actualExplicitMasterPriorFaceRelativeCapJan02(U R:Config N.val)
-    (p:RegisteredFace N.val)(d Îµ:â„)(hÎµ:0â‰¤Îµ)
-    (hR:chord (plaquetteGroup R p.1 (orderedFaceAxis p.2 0) (orderedFaceAxis p.2 1))â‰¤d)
-    (hU:âˆ€lâˆˆactualOldIncomingFaceLinks432 p,chord (U l*(R l)â»Â¹)â‰¤Îµ):
-    chord (plaquetteGroup U p.1 (orderedFaceAxis p.2 0) (orderedFaceAxis p.2 1))â‰¤d+4*Îµ:=by
-  let W:Config N.val:=fun l=>if lâˆˆactualOldIncomingFaceLinks432 p then U l else R l
-  have hw:âˆ€l,chord (W l*(R l)â»Â¹)â‰¤2*(Îµ/2):=by
-    intro l
-    by_cases hl:lâˆˆactualOldIncomingFaceLinks432 p
-    Â· simpa [W,hl] using hU l hl
-    Â· have hz:chord (1:SU2)=0:=by rw [â†chordEuclidean,sub_self,norm_zero]
-      simp only [W,if_neg hl,mul_inv_cancel,hz]
-      linarith
-  have hp:=actualRepairedPlaquetteCap W R p.1 (orderedFaceAxis p.2 0)
-    (orderedFaceAxis p.2 1) (Îµ/2) d hw hR
-  have he:plaquetteGroup W p.1 (orderedFaceAxis p.2 0) (orderedFaceAxis p.2 1)=
-      plaquetteGroup U p.1 (orderedFaceAxis p.2 0) (orderedFaceAxis p.2 1):=by
-    unfold plaquetteGroup
-    simp [W,actualOldIncomingFaceLinks432]
-  rw [he] at hp
-  linarith
-
-/-- All actual incident positive face links belong to FullRaw
-before the whole-site decision, including negative flag tests. -/
-theorem actualExplicitRemoteEFaceFullRawJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)(ec:Copy)
-    (hr:(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).remote ec=true)
-    (f:RegisteredFace N.val)
-    (hface:âˆƒxâˆˆ(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).ESupport ec,
-      xâˆˆactualOldIncomingFaceVertices432 f):
-    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-    actualOldIncomingFaceLinks432 fâŠ†globalFullRaw p.1.1 (Marks p) (gcs p) (gj p)
-      (ga p) (gc p) (gd p) (gbs p) ec:=by
-  classical
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  have he:ecâˆˆactualExplicitMasterSelectedEJan02 Ïƒ:=by
-    by_contra hn
-    simp [actualExplicitMasterCertifiedLocalGuardJan02,certifySelectedPriorGuardJan02,
-      actualLocalNumericRecipeJan02,hn] at hr
-  obtain âŸ¨k,hk,hroleâŸ©:=(Finset.mem_filter.mp he).2
-  have hO:kâˆˆEownerKeys ec:=Finset.mem_filter.mpr
-    âŸ¨List.mem_toFinset.mpr (hAll k),hroleâŸ©
-  obtain âŸ¨x,hx,hvâŸ©:=hface
-  have hx':xâˆˆoriginalESupport p.1.1 ec:=by
-    simpa [actualExplicitMasterCertifiedLocalGuardJan02,certifySelectedPriorGuardJan02,
-      explicitWholeSiteRecipeJan02,actualExplicitMasterPriorRecipeJan02,p] using hx
-  intro l hl
-  unfold actualExplicitGlobalPriorFullRawJan02
-  apply Finset.mem_biUnion.mpr
-  refine âŸ¨k,hO,?_âŸ©
-  apply actualExplicitPriorOwnerFullRawIntrinsicJan02
-  apply Finset.mem_union_right
-  unfold actualOldOccupiedIncomingGoodReads432 actualOldIncomingFlagCompleteReads432
-  exact Finset.mem_biUnion.mpr âŸ¨x,hx',Finset.mem_biUnion.mpr
-    âŸ¨f,Finset.mem_filter.mpr âŸ¨Finset.mem_univ _,hvâŸ©,hlâŸ©âŸ©
-
-/-- The COMPLETE physical remote test, not its center-only
-approximation, makes every E incident face link unfrozen.
-Every non-tree link is exactly in the same Eint raw roster. -/
-theorem actualExplicitRemoteEFaceNoFrozenJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)(ec:Copy)
-    (hr0:0â‰¤r)
-    (hr:(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).remote ec=true)
-    (f:RegisteredFace N.val)
-    (hface:âˆƒxâˆˆ(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).ESupport ec,
-      xâˆˆactualOldIncomingFaceVertices432 f)
-    (l:Link N.val)(hl:lâˆˆactualOldIncomingFaceLinks432 f):
-    (AÏƒ anchor Ïƒ).frozen l=false âˆ§
-      (lâˆˆ(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Eint ecâˆ¨Tree l=true):=by
-  classical
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  let R:=explicitWholeSiteFullRemoteRosterJan02 (fun e:E=>mult (.inl e)) Tree
-    (globalRemote p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p))
-    (globalFullRaw p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p))
-  have he:ecâˆˆactualExplicitMasterSelectedEJan02 Ïƒ:=by
-    by_contra hn
-    simp [actualExplicitMasterCertifiedLocalGuardJan02,certifySelectedPriorGuardJan02,
-      actualLocalNumericRecipeJan02,hn] at hr
-  have hRemote:actualOldWholeSiteCompleteRemote432 C.gaugeStep.L sites r Tree R ec=true:=by
-    simpa [R,p,actualExplicitMasterCertifiedLocalGuardJan02,certifySelectedPriorGuardJan02,
-      actualLocalNumericRecipeJan02,explicitWholeSiteRecipeJan02,he] using hr
-  have hFull: lâˆˆglobalFullRaw p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) ec:=
-    actualExplicitRemoteEFaceFullRawJan02 anchor Ïƒ ls ec hr f hface hl
-  cases ht:Tree l with
-  | true=>
-    constructor
-    Â· change actualFrozenLink sites C.gaugeStep.L r Tree l=false
-      simp [actualFrozenLink,ht]
-    Â· exact Or.inr ht
-  | false=>
-    have hn:lâˆˆR.nonTree ec:=by
-      simpa [R,explicitWholeSiteFullRemoteRosterJan02,actualOldWholeSiteActualNonTreeInputs432] using
-        (Finset.mem_filter.mpr âŸ¨hFull,htâŸ©)
-    have hf:=actualOldWholeSiteRemote_noFrozen432 C.gaugeStep.L sites r Tree R ec
-      (actualOldWholeSiteCompleteRemoteOldNecessary432 C.gaugeStep.L sites r Tree R ec hr0 hRemote) l hn
-    constructor
-    Â· exact hf
-    Â· left
-      simp [actualExplicitMasterCertifiedLocalGuardJan02,certifySelectedPriorGuardJan02,
-        actualLocalNumericRecipeJan02,explicitWholeSiteRecipeJan02,he,
-        actualOldWholeSiteActualRegularInputs432,hFull,actualActiveLink,ht,hf,p]
-
-/-- Tree coordinates are absent, including their three physical
-colors. Their noise radius on any actual Used is exactly zero. -/
-theorem actualExplicitRemoteETreeNoiseZeroJan02(anchor:Key)(Ïƒ:Signature)
-    (z:(AÏƒ anchor Ïƒ).usedâ†’â„)(l:Link N.val)(ht:Tree l=true):
-    actualOldOccupiedUsedNoiseRadius432 (AÏƒ anchor Ïƒ) z l=0:=by
-  have hn:âˆ€i:Act,(wMaster.loc i).1â‰ l:=by
-    intro i hi
-    have hA:actualActiveLink sites C.gaugeStep.L r Tree i.val.1=true:=by
-      exact (Finset.mem_filter.mp i.property).2
-    have hh:i.val.1=l:=hi
-    rw [hh,actualActiveLink,ht] at hA
-    simp at hA
-  unfold actualOldOccupiedUsedNoiseRadius432
-  simp [hn]
-
-/-- Direct Used receipt for active Eint; tree case has no
-possible color coordinate. -/
-theorem actualExplicitRemoteELinkUsedJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)(ec:Copy)
-    (l:Link N.val)(hl:lâˆˆ(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Eint ecâˆ¨Tree l=true):
-    âˆ€i:Act,((AÏƒ anchor Ïƒ).w.loc i).1=lâ†’iâˆˆ(AÏƒ anchor Ïƒ).used:=by
-  intro i hi
-  rcases hl with hE|ht
-  Â· exact (actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).EintUsed ec l hE i hi
-  Â· have hA:actualActiveLink sites C.gaugeStep.L r Tree i.val.1=true:=
-      (Finset.mem_filter.mp i.property).2
-    change i.val.1=l at hi
-    rw [hi,actualActiveLink,ht] at hA
-    simp at hA
-
--- Primitive strict same-stage stationary comparison inputs.
--- They are fixed actual ideal fields at the given outer
--- sample (one local lifted chart per true incident face is
--- permitted); no chosen Gaussian representative is averaged.
-variable (Eideal:âˆ€anchor Ïƒ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ),
-  Copyâ†’RegisteredFace N.valâ†’Config N.val)
-variable (EidealFine EmeanError:â„)
-variable (hEStageProfile:0<Î´Int*standardScale/8âˆ§0<cchart*v.tâˆ§
-  0â‰¤EmeanErrorâˆ§EidealFine+4*EmeanErrorâ‰¤v.t)
-variable (hEProfileZero:âˆ€a:â„,4â‰¤aâ†’Ï‡owner a=0)
-variable (hEProfileOne:âˆ€a:â„,0â‰¤aâ†’aâ‰¤1â†’Ï‡owner a=1)
-variable (hEIdealFine:âˆ€anchor Ïƒ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (e:Copy)(f:RegisteredFace N.val),
-    (actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).remote e=trueâ†’
-    (âˆƒxâˆˆ(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).ESupport e,
-      xâˆˆactualOldIncomingFaceVertices432 f)â†’
-    chord (plaquetteGroup (Eideal anchor Ïƒ ls e f) f.1
-      (orderedFaceAxis f.2 0) (orderedFaceAxis f.2 1))â‰¤EidealFine)
-variable (hEActualMeanLink:âˆ€anchor Ïƒ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (e:Copy)(z:(AÏƒ anchor Ïƒ).usedâ†’â„)(f:RegisteredFace N.val),
-    (actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).remote e=trueâ†’
-    (âˆ€lâˆˆ(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Eint e,
-      actualOldOccupiedUsedNoiseRadius432 (AÏƒ anchor Ïƒ) z lâ‰¤Î´Int*standardScale/4)â†’
-    (âˆƒxâˆˆ(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).ESupport e,
-      xâˆˆactualOldIncomingFaceVertices432 f)â†’
-    âˆ€lâˆˆactualOldIncomingFaceLinks432 f,
-      chord ((AÏƒ anchor Ïƒ).rawNative z l*((Eideal anchor Ïƒ ls e f) l)â»Â¹)â‰¤EmeanError)
-variable (hEActualBroadMean:âˆ€anchor Ïƒ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (e:Copy)(z:(AÏƒ anchor Ïƒ).usedâ†’â„),
-    (actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).remote e=trueâ†’
-    (âˆ€lâˆˆ(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Eint e,
-      actualOldOccupiedUsedNoiseRadius432 (AÏƒ anchor Ïƒ) z lâ‰¤Î´Int*standardScale/4)â†’
-    âˆ€lâˆˆ(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Ehard e,
-      actualOldOccupiedHeldPhysicalRadius432 (AÏƒ anchor Ïƒ) z lâ‰¤2*(cchart*v.t))
-
-/-- The actual E margin is derived from those concrete
-physical fine/mean bounds and the exact original complete
-finite profile/test lists. No aggregate good/hard callback. -/
-theorem actualExplicitMasterLocalEGuardMarginJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)(e:Copy)
-    (z:(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (hr:(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).remote e=true)
-    (hi:actualOldOccupiedIntProduct432 (AÏƒ anchor Ïƒ) Ï‡Int
-      ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Eint e) zâ‰ 0):
-    actualOldOccupiedIncomingGood432 ((AÏƒ anchor Ïƒ).rawNative z) v.t
-      ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).ESupport e)=trueâˆ§
-    actualOldOccupiedHardProduct432 (AÏƒ anchor Ïƒ) Ï‡Hard
-      ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Ehard e) z=1:=by
-  have hN:=fun l hl=>actualExplicitMasterLocalENoiseRadiusJan02 anchor Ïƒ ls e z
-    hEStageProfile.1 hEProfileZero hi l hl
-  constructor
-  Â· unfold actualOldOccupiedIncomingGood432
-    apply decide_eq_true
-    intro x hx
-    unfold actualOldIncomingFlagBad432
-    apply decide_eq_false
-    rintro âŸ¨f,hf,hbadâŸ©
-    have hface:=actualExplicitMasterPriorFaceRelativeCapJan02 ((AÏƒ anchor Ïƒ).rawNative z)
-      (Eideal anchor Ïƒ ls e f) f EidealFine EmeanError hEStageProfile.2.2.1
-      (hEIdealFine anchor Ïƒ ls e f hr âŸ¨x,hx,hfâŸ©)
-      (hEActualMeanLink anchor Ïƒ ls e z f hr hN âŸ¨x,hx,hfâŸ©)
-    exact (not_lt_of_ge (hface.trans hEStageProfile.2.2.2)) hbad
-  Â· unfold actualOldOccupiedHardProduct432
-    apply Finset.prod_eq_one
-    intro l hl
-    have hR:=hEActualBroadMean anchor Ïƒ ls e z hr hN l hl
-    have hnon:0â‰¤actualOldOccupiedHeldPhysicalRadius432 (AÏƒ anchor Ïƒ) z l:=Real.sqrt_nonneg _
-    have hdiv:actualOldOccupiedHeldPhysicalRadius432 (AÏƒ anchor Ïƒ) z l/
-      (2*(cchart*v.t))â‰¤1:=(div_le_iffâ‚€ (by linarith [hEStageProfile.2.1])).2 (by simpa using hR)
-    have hdiv0:0â‰¤actualOldOccupiedHeldPhysicalRadius432 (AÏƒ anchor Ïƒ) z l/
-      (2*(cchart*v.t)):=div_nonneg hnon (by linarith [hEStageProfile.2.1])
-    exact hEProfileOne _ (sq_nonneg _) (by nlinarith)
--- Literal stationary relative ideal from the original actual
--- physical scheduled linear response A_tr - replica(B).
--- A separate local comparison is allowed for each true physical
--- face and each hard argument, not a different normalized law.
-variable (Erelative:âˆ€anchor Ïƒ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ),
-  Copyâ†’RegisteredFace N.valâ†’Link N.valâ†’Fin 3â†’â„)
-variable (EbroadRelative:âˆ€anchor Ïƒ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ),
-  Copyâ†’Link N.valâ†’Link N.valâ†’Fin 3â†’â„)
-variable (EcoordinateError:â„)
-variable (hEPhysicalStage:0<v.tâˆ§0<cchartâˆ§0<Î´Intâˆ§0â‰¤EcoordinateErrorâˆ§
-  Î´Intâ‰¤1/12âˆ§Î´Intâ‰¤cchart/6âˆ§EcoordinateErrorâ‰¤v.t/48âˆ§EcoordinateErrorâ‰¤cchart*v.t/24)
-variable (hERadius:0â‰¤r)
-variable (hEStationaryFace:âˆ€anchor Ïƒ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (ec:Copy)(f:RegisteredFace N.val),
-    (actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).remote ec=trueâ†’
-    (âˆƒxâˆˆ(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).ESupport ec,
-      xâˆˆactualOldIncomingFaceVertices432 f)â†’
-    chord (plaquetteGroup (actualRemoteEIdealFieldJan02 (AÏƒ anchor Ïƒ) (Erelative anchor Ïƒ ls ec f))
-       f.1 (orderedFaceAxis f.2 0) (orderedFaceAxis f.2 1))â‰¤v.t/4)
-variable (hEStationaryMean:âˆ€anchor Ïƒ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (ec:Copy)(f:RegisteredFace N.val),
-    (actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).remote ec=trueâ†’
-    (âˆƒxâˆˆ(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).ESupport ec,
-      xâˆˆactualOldIncomingFaceVertices432 f)â†’
-    âˆ€lâˆˆactualOldIncomingFaceLinks432 f,âˆ€ca,
-      |actualCOuterHeldA (AÏƒ anchor Ïƒ) 0 (l,ca)-Erelative anchor Ïƒ ls ec f l ca|â‰¤EcoordinateError)
-variable (hEStationaryBroad:âˆ€anchor Ïƒ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (ec:Copy)(l:Link N.val),
-    (actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).remote ec=trueâ†’
-    lâˆˆ(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Ehard ecâ†’
-    âˆ‘c:Fin 3,|EbroadRelative anchor Ïƒ ls ec l l c|â‰¤cchart*v.t)
-variable (hEStationaryBroadMean:âˆ€anchor Ïƒ (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (ec:Copy)(l:Link N.val),
-    (actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).remote ec=trueâ†’
-    lâˆˆ(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Ehard ecâ†’âˆ€ca,
-      |actualCOuterHeldA (AÏƒ anchor Ïƒ) 0 (l,ca)-EbroadRelative anchor Ïƒ ls ec l l ca|â‰¤EcoordinateError)
-local notation "Eerror"=>3*(EcoordinateError+Î´Int*v.t/4)
-
-theorem actualExplicitMasterPhysicalEMarginsJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)(ec:Copy)
-    (z:(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (hr:(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).remote ec=true)
-    (hi:actualOldOccupiedIntProduct432 (AÏƒ anchor Ïƒ) Ï‡Int
-      ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Eint ec) zâ‰ 0):
-    actualOldOccupiedIncomingGood432 ((AÏƒ anchor Ïƒ).rawNative z) v.t
-      ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).ESupport ec)=trueâˆ§
-    actualOldOccupiedHardProduct432 (AÏƒ anchor Ïƒ) Ï‡Hard
-      ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Ehard ec) z=1:=by
-  obtain âŸ¨ht,hchart,hÎ´,hÎµ,hÎ´t,hÎ´c,hÎµt,hÎµcâŸ©:=hEPhysicalStage
-  have hÎ´t':Î´Int*v.t/4â‰¤v.t/48:=by
-    nlinarith [mul_le_mul_of_nonneg_right hÎ´t ht.le]
-  have hÎ´c':Î´Int*v.t/4â‰¤cchart*v.t/24:=by
-    nlinarith [mul_le_mul_of_nonneg_right hÎ´c ht.le]
-  have herror0:0â‰¤Eerror:=by positivity
-  have herrorT:Eerrorâ‰¤v.t/8:=by linarith
-  have herrorC:Eerrorâ‰¤cchart*v.t/4:=by linarith
-  let Ideal:=fun anchor Ïƒ ls ec f=>actualRemoteEIdealFieldJan02 (AÏƒ anchor Ïƒ)
-    (Erelative anchor Ïƒ ls ec f)
-  have hs:0<Î´Int*standardScale/8âˆ§0<cchart*v.tâˆ§0â‰¤Eerrorâˆ§v.t/4+4*Eerrorâ‰¤v.t:=by
-    exact âŸ¨by positivity,by positivity,herror0,by linarithâŸ©
-  apply actualExplicitMasterLocalEGuardMarginJan02 Ideal (v.t/4) Eerror hs hEProfileZero hEProfileOne
-    hEStationaryFace ?_ ?_ anchor Ïƒ ls ec z hr hi
-  Â· intro a s lsc e z0 f hr0 hN hface l hl
-    have hlink:=actualExplicitRemoteEFaceNoFrozenJan02 a s lsc e hERadius hr0 f hface l hl
-    have hU:=actualExplicitRemoteELinkUsedJan02 a s lsc e l hlink.2
-    have hnoise:actualOldOccupiedUsedNoiseRadius432 (AÏƒ a s) z0 lâ‰¤Î´Int*v.t*Real.sqrt y/4:=by
-      rcases hlink.2 with he|htree
-      Â· simpa [mul_assoc] using hN l he
-      Â· rw [actualExplicitRemoteETreeNoiseZeroJan02 a s z0 l htree]
-        positivity
-    exact actualRemoteEIdealChordJan02 (AÏƒ a s) z0 l (Erelative a s lsc e f)
-      EcoordinateError Î´Int v.t hy hlink.1 hU
-      (hEStationaryMean a s lsc e f hr0 hface l hl) hnoise
-  Â· intro a s lsc e z0 hr0 hN l hl
-    have hi:lâˆˆ(actualExplicitMasterCertifiedLocalGuardJan02 a s lsc).Eint e:=by
-      rwa [â†actualExplicitMasterLocalEHardIntEqJan02 a s lsc e]
-    have hh:=actualRemoteEIdealBroadJan02 (AÏƒ a s) z0 l (EbroadRelative a s lsc e l)
-      EcoordinateError Î´Int v.t cchart hy
-      (actualExplicitRemoteELinkUsedJan02 a s lsc e l (Or.inl hi))
-      (hEStationaryBroadMean a s lsc e l hr0 hl)
-      (by simpa [mul_assoc] using hN l hi) (hEStationaryBroad a s lsc e l hr0 hl)
-    linarith
-local notation "allClassMargins"=>actualExplicitMasterPhysicalEMarginsJan02
-  hEProfileZero hEProfileOne Erelative EbroadRelative EcoordinateError hEPhysicalStage
-  hERadius hEStationaryFace hEStationaryMean hEStationaryBroad hEStationaryBroadMean
-
-/-- Literal nested rare width: nonzero rare profile implies
-original interior profile exactly one. No independent event
-or extra copy. This is the actual original selected E split. -/
-theorem actualExplicitMasterRareInsideInteriorJan02
-    (hRare:0<Î´Rare*standardScale/2)(hInt:0<Î´Int*standardScale/8)
-    (hw:Î´Rare*standardScaleâ‰¤Î´Int*standardScale/8)
-    (e:Link N.val)(a:â„)(ha:0â‰¤a)(hq:Ï‡Rare e aâ‰ 0):Ï‡Int e a=1:=by
-  have h:=actualSmallProfileUpper Ï‡owner _ _ hRare hEProfileZero hq
-  exact actualCorrectedSmallProfileOneJan02 _ _ _ hInt ha (by linarith) hEProfileOne
-
-/-- The actual selected companion is identically zero on the
-strict original smaller rare product. The exact Eint list is
-the original global companion roster, not a new arbitrary list. -/
-theorem actualExplicitMasterCompanionRareZeroJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)(ec:Copy)
-    (J:Finset Mark)(z:(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (hRare:0<Î´Rare*standardScale/2)(hInt:0<Î´Int*standardScale/8)
-    (hw:Î´Rare*standardScaleâ‰¤Î´Int*standardScale/8)
-    (hr:(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).remote ec=true)
-    (hv:(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).variant ec=.companion)
-    (hJoint:actualExplicitRareJointJan02 (AÏƒ anchor Ïƒ) Ï‡Rare
-      ((actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Eint ec).toList zâ‰ 0):
-    (actualOldOccupiedPhysicalGuardedPrior432 (AÏƒ anchor Ïƒ) (fun e:E=>mult (.inl e))
-      (actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls) v.t Ï‡Hard Ï‡Int
-      (allClassMargins anchor Ïƒ ls) P z).oldE ec J=0:=by
-  classical
-  let R:=actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls
-  have hi:actualOldOccupiedIntProduct432 (AÏƒ anchor Ïƒ) Ï‡Int (R.Eint ec) z=1:=by
-    unfold actualOldOccupiedIntProduct432
-    apply Finset.prod_eq_one
-    intro l hl
-    apply actualExplicitMasterRareInsideInteriorJan02 hEProfileZero hEProfileOne hRare hInt hw l _
-      (Real.sqrt_nonneg _)
-    intro hz
-    apply hJoint
-    unfold actualExplicitRareJointJan02
-    rw [Finset.prod_map_toList]
-    exact Finset.prod_eq_zero hl hz
-  have hm:=(allClassMargins anchor Ïƒ ls) ec z hr (by rw [hi];exact one_ne_zero)
-  simp only [actualOldOccupiedPhysicalGuardedPrior432,actualOldOccupiedGuardedPrior432,
-    actualOldOccupiedPhysicalGuard432]
-  rw [hv]
-  exact actualOldOccupiedECompanionPlateau432 _ _ _ _ hm.1 hm.2 hi
-
-/-- Physical default plateau conditions on the exact original
-identity-channel moving raw input. H300/H304 no-hole and actual
-stationary mean/strict min-Q margins must provide these on the
-true complete rare raw/test argument list. No arbitrary numeric
-profile function, and Haar is not a default ticket. -/
-def actualExplicitMasterDefaultPhysicalPlateauJan02(anchor:Key)(Ïƒ:Signature)
-    (q:actualOldOptionalDefaultRoster432 OG)(z:(AÏƒ anchor Ïƒ).usedâ†’â„):Prop:=
-  let A:=AÏƒ anchor Ïƒ
-  let X:=actualExplicitFreshOwnerMovingInputJan02 A z actualFirstIdentityChannel432
-  match q.val with
-  | .inl p=>pâˆ‰Sf âˆ§ chord (X.fineGroup p)â‰¤Î´*X.t
-  | .inr (.inl b)=>bâˆ‰Sn âˆ§ chord (X.noiseGroup b)â‰¤W*X.t
-  | .inr (.inr (.inl x))=>covered x=true âˆ¨ actualOldIncomingFlagBad432 (A.rawNative z) v.t x=false
-  | .inr (.inr (.inr (.inl l)))=>activeMaster l=false âˆ¨
-      actualOldOccupiedHeldPhysicalRadius432 A z lâ‰¤cchart*X.t
-  | .inr (.inr (.inr (.inr _)))=>False
-
-theorem actualExplicitMasterDefaultProfilePlateauJan02(anchor:Key)(Ïƒ:Signature)
-    (q:actualOldOptionalDefaultRoster432 OG)(z:(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (hf:0<Î´*v.t)(hn:0<W*v.t)(hb:0<cchart*v.t)
-    (h:actualExplicitMasterDefaultPhysicalPlateauJan02 anchor Ïƒ q z):
-    (actualExplicitMasterLocalOwnerValuesJan02 anchor Ïƒ).profile z q.val=1:=by
-  let A:=AÏƒ anchor Ïƒ
-  let X:=actualExplicitFreshOwnerMovingInputJan02 A z actualFirstIdentityChannel432
-  have ht:X.t=v.t:=rfl
-  unfold actualExplicitMasterDefaultPhysicalPlateauJan02 at h
-  unfold actualExplicitMasterLocalOwnerValuesJan02 actualExplicitFreshOwnerValuesJan02
-  rcases hq:q.val with p|âŸ¨b|âŸ¨x|âŸ¨l|lâŸ©âŸ©âŸ© <;>
-    simp only [hq,actualOldOwnerProfileValue432] at h âŠ¢
-  Â· rw [if_neg h.1]
-    exact_mod_cast actualCorrectedSmallProfileOneJan02 Ï‡owner _ _ (ht.symm â–¸ hf)
-      (Real.sqrt_nonneg _) h.2 hEProfileOne
-  Â· rw [if_neg h.1]
-    exact_mod_cast actualCorrectedSmallProfileOneJan02 Ï‡owner _ _ (ht.symm â–¸ hn)
-      (Real.sqrt_nonneg _) h.2 hEProfileOne
-  Â· rcases h with hc|hd
-    Â· simp [hc]
-    Â· simp [hd]
-  Â· rcases h with ha|ha
-    Â· simp [ha]
-    Â· split
-      next _=>exact_mod_cast actualCorrectedSmallProfileOneJan02 Ï‡owner _ _ (ht.symm â–¸ hb)
-        (Real.sqrt_nonneg _) ha hEProfileOne
-      next _=>rfl
-  Â· exact False.elim h
-
-/-- Original actual default complement recovery. If the genuine
-physical stationary default plateau theorem gives its literal
-fine/noise/flag/displacement comparisons on the true rare list,
-there is no extra numerical factor or free zero callback. -/
-theorem actualExplicitMasterDefaultRareZeroJan02(anchor:Key)(Ïƒ:Signature)
-    (q:actualOldOptionalDefaultRoster432 OG)(z:(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (hf:0<Î´*v.t)(hn:0<W*v.t)(hb:0<cchart*v.t)
-    (hRare:0<Î´Rare*standardScale/2)
-    (hPhysical: (âˆ€lâˆˆactualCorrectedDefaultRareArgsJan02 (m:=M.val) activeMaster
-        (fun _=>actualExplicitMasterDefaultHardRawJan02 q) q.val,
-      actualOldOccupiedUsedNoiseRadius432 (AÏƒ anchor Ïƒ) z lâ‰¤Î´Rare*standardScale)â†’
-      actualExplicitMasterDefaultPhysicalPlateauJan02 anchor Ïƒ q z)
-    (hJoint:actualExplicitRareJointJan02 (AÏƒ anchor Ïƒ) Ï‡Rare
-      (actualCorrectedDefaultRareArgsJan02 (m:=M.val) activeMaster
-        (fun _=>actualExplicitMasterDefaultHardRawJan02 q) q.val).toList zâ‰ 0):
-    actualCorrectedCurrentDefaultMayerJan02 S V T v Qcopy cut sites r (AÏƒ anchor Ïƒ)
-      anchorsTag covered (actualExplicitMasterLocalOwnerValuesJan02 anchor Ïƒ)
-      Ï‡owner cchart (fun _=>actualExplicitMasterDefaultHardRawJan02 q) q z=0:=by
-  classical
-  have hP:=actualExplicitMasterDefaultProfilePlateauJan02 hEProfileOne anchor Ïƒ q z hf hn hb
-    (hPhysical (by
-      intro l hl
-      have hneq:Ï‡Rare l (actualOldOccupiedUsedNoiseRadius432 (AÏƒ anchor Ïƒ) z l)â‰ 0:=by
-        intro hz
-        apply hJoint
-        unfold actualExplicitRareJointJan02
-        rw [Finset.prod_map_toList]
-        exact Finset.prod_eq_zero hl hz
-      have h:=actualSmallProfileUpper Ï‡owner _ _ hRare hEProfileZero hneq
-      linarith))
-  unfold actualCorrectedCurrentDefaultMayerJan02 actualOldOptionalDefaultValue432
-  rw [hP,sub_self,mul_zero]
-
-
-def actualExplicitMasterLocalWeightedSumJan02(anchor:Key)(Ïƒ:Signature)
-    (odd:Markâ†’Bool)(out:Finset (SignedSlot NS))
-    (z:(AÏƒ anchor Ïƒ).usedâ†’â„):â„‚:=
-  âˆ‘ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ,
-    actualExplicitMasterLocalWeightedAtJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut
-      (allClassMargins anchor Ïƒ ls) odd out z
-
-/-- One actual principal marginal for the class union Raw and
-explicit colored Z, on the EXACT old physical row/window
-precision. Integrability and actual positive rooted cap are
-separate source theorems (not inferred from this expression).
-The one Gaussian is already normalized and is multiplied
-with each selected signed local term only once. -/
-def actualExplicitMasterLocalIntegratedJan02(anchor:Key)(Ïƒ:Signature)
-    (odd:Markâ†’Bool)(out:Finset (SignedSlot NS)):â„‚:=
-  let A:=AÏƒ anchor Ïƒ
-  âˆ« z:A.usedâ†’â„,
-    actualExplicitMasterLocalWeightedSumJan02 anchor Ïƒ odd out z*
-      actualComplexDensity (actualHeldLocalPrecision A.w A.rows A.used y) Î² z
-
-open XuGap.ActualGeneratedOwnerData851 XuGap.ActualGeneratedOwnerModulus851
-  XuGap.ActualSelectedEnergyRoster851 XuGap.ActualSeedOwnerCardinality851
-  XuGap.ActualInnerUnionReserve851 MeasureTheory
-open scoped ENNReal
-open U07ActualNativeOwnerNumerics
-open XuGap.ActualSixPhysicalRows851 XuGap.ActualEnergyOccurrence851
-  XuGap.ActualOwnerEnergyBinding851 XuGap.ActualOwnerNativeAnchorAffineBind851
-  XuGap.ActualAnnularAffineReserve851 XuGap.ActualAnnularOwnerReserve851
-  XuGap.ActualNativeOwnerRawReserve851 XuGap.ActualWeightedAnnularNative851
-  XuGap.ActualInnerOwnerRefinement851
-
--- These are the literal selected-row masks of the same OG;
--- no external affF/affB or separate fitted numerical row.
-local notation "ownerSelF"=>fun h:H=>actualGeneratedSelectedRow sites C.gaugeStep.L r Tree
-  (actualOldOrdinaryPhysicalFinePotential432 C.cutF h cut)
-local notation "ownerSelB"=>fun h:H=>actualGeneratedSelectedRow sites C.gaugeStep.L r Tree
-  (T.physicalDQReads h)
-local notation "ownerX" anchor Ïƒ z=>actualExplicitFreshOwnerMovingInputJan02 (AÏƒ anchor Ïƒ) z
-local notation "ownerOV" anchor Ïƒ=>actualExplicitMasterLocalOwnerValuesJan02 anchor Ïƒ
-local notation "ownerAffF" anchor Ïƒ z=>actualLiveAnnularFineAffineJan02
-  (ownerX anchor Ïƒ z) ownerSelF OG.w ((ownerOV anchor Ïƒ).cur z)
-local notation "ownerAffB" anchor Ïƒ z=>actualLiveAnnularNoiseAffineJan02
-  (ownerX anchor Ïƒ z) ownerSelB OG.w ((ownerOV anchor Ïƒ).cur z)
-local notation "ownerOut" o=>outerOwner (actualInnerUnionMask sites r o) (nativeFullH200Mask sites r o)
-
-/-- Same-point original owner energy producer, not an assumed
-aggregate owner certificate. Physical local raw/annular and
-finite delayed ancillary inequalities are explicit actual
-source premises of this numerical constructor. -/
-def actualExplicitMasterOwnerNumericsFromEnergyJan02(anchor:Key)(Ïƒ:Signature)
-    (owner:Owner)(z:(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (hr:0â‰¤r)(hrOne:1â‰¤r)(hw:âˆ€h,0<OG.w h)(hsum:âˆ‘h,OG.w h=1)
-    (c0 A0 E0 V0 Dm Dg:â„)(hc:0â‰¤c0)(hA:0â‰¤A0)(hE:0â‰¤E0)(hV:0â‰¤V0)
-    (hLocal:âˆ€h Cinner,CinnerâˆˆactualInnerOwnersOfFull sites r ownerâ†’
-      c0*v.t^2*((actualInnerSeeds sites r Cinner).card:â„)â‰¤
-        rawOwner (ownerX anchor Ïƒ z h)
-          (rawOwned (actualInnerMask sites r Cinner) (OG.fine h))
-          (rawOwned (actualInnerMask sites r Cinner) (OG.noise h))
-          (rawOwned (actualInnerMask sites r Cinner) (OG.coarse h))
-          (rawOwned (actualInnerMask sites r Cinner) (OG.compl h)))
-    (hcd:âˆ€h,0â‰¤(ownerX anchor Ïƒ z h).cd)
-    (hÎº:âˆ€h,0â‰¤(ownerX anchor Ïƒ z h).Îº)
-    (hcdc:âˆ€h,0â‰¤(ownerX anchor Ïƒ z h).cdc)
-    (hFine:âˆ€h p,ownerOut owner (OG.fine h p)=trueâ†’
-      chord ((ownerX anchor Ïƒ z h).fineGroup p)â‰¤(ownerX anchor Ïƒ z h).tâˆ§
-      (ownerX anchor Ïƒ z h).eval.mask p=true)
-    (hFT:âˆ€h p,ownerOut owner (OG.fine h p)=trueâ†’
-      âˆ€i ca,|trueFineResidual (ownerX anchor Ïƒ z h) p i ca|â‰¤A0)
-    (hFC:âˆ€h p,ownerOut owner (OG.fine h p)=trueâ†’ownerSelF h p=trueâ†’âˆ€i ca,
-      |(ownerOV anchor Ïƒ).cur z h (.inl (p,i,ca))|â‰¤Real.sqrt (OG.w h)*A0)
-    (hFD:âˆ€h p,ownerOut owner (OG.fine h p)=trueâ†’ownerSelF h p=trueâ†’âˆ€i ca,
-      |Real.sqrt (OG.w h)*trueFineResidual (ownerX anchor Ïƒ z h) p i ca-
-        (ownerOV anchor Ïƒ).cur z h (.inl (p,i,ca))|â‰¤Real.sqrt (OG.w h)*E0)
-    (hBT:âˆ€h p,ownerOut owner (OG.noise h p)=trueâ†’
-      âˆ€ca,|trueNoiseResidual (ownerX anchor Ïƒ z h) p ca|â‰¤A0)
-    (hBC:âˆ€h p,ownerOut owner (OG.noise h p)=trueâ†’ownerSelB h p=trueâ†’âˆ€ca,
-      |(ownerOV anchor Ïƒ).cur z h (.inr (p,ca))|â‰¤Real.sqrt (OG.w h)*A0)
-    (hBD:âˆ€h p,ownerOut owner (OG.noise h p)=trueâ†’ownerSelB h p=trueâ†’âˆ€ca,
-      |Real.sqrt (OG.w h)*trueNoiseResidual (ownerX anchor Ïƒ z h) p ca-
-        (ownerOV anchor Ïƒ).cur z h (.inr (p,ca))|â‰¤Real.sqrt (OG.w h)*E0)
-    (hCoarse:âˆ€h q,ownerOut owner (OG.coarse h q)=trueâ†’
-      chord ((ownerX anchor Ïƒ z h).coarseGroup q)â‰¤(ownerX anchor Ïƒ z h).tc)
-    (hCarry:âˆ€h (q0:CC Cc),|carry (ownerX anchor Ïƒ z h).eval q0|â‰¤V0)
-    (hMismatch:âˆ€h q0,ownerOut owner (OG.coarse h q0)=trueâ†’
-      âˆ€i:Fin 2,âˆ€ca:Fin 3,
-      |((ownerX anchor Ïƒ z h).eval.Máµ€ *áµ¥ eAll (ownerX anchor Ïƒ z h).eval) (q0,i,ca)-
-        (ownerX anchor Ïƒ z h).eval.coarse (q0,i,ca)|â‰¤Dm)
-    (hDefect:âˆ€h q0,ownerOut owner (OG.coarse h q0)=trueâ†’
-      âˆ€i:Fin 2,âˆ€ca:Fin 3,
-        âˆ‘p:CC Cc,|defectMatrix (ownerX anchor Ïƒ z h).eval (q0,i,ca) p|â‰¤Dg)
-    (hDelay:âˆ€h,annularPhysicalLoss (ownerX anchor Ïƒ z) (ownerOut owner)
-      OG.fine OG.noise OG.coarse A0 E0 V0 Dm Dg hâ‰¤c0*v.t^2*(nativeOwnerCount sites r owner:â„)/4)
-    (bRad Ninc:â„•)(hb:500*râ‰¤(bRad:â„))(hi:âˆ€s,(sites s).cardâ‰¤Ninc)
-    (G0 P0 Bf0 Bd0:â„)(hG:0â‰¤G0)(hP:0â‰¤P0)
-    (hsg:â€–((ownerOV anchor Ïƒ).sg z)â»Â¹â€–â‰¤Real.exp G0)
-    (hdet:âˆ€dâˆˆgeneratedDetRows sites r owner OG.anchorsDe,((ownerOV anchor Ïƒ).detLog z d).reâ‰¤P0)
-    (hfactor:âˆ€lâˆˆgeneratedProfileRows sites r owner OG.kindPr OG.anchorsPr,
-      â€–(ownerOV anchor Ïƒ).profile z lâ€–â‰¤1)
-    (hF:((generatedFrozenRows sites r owner OG.frozen OG.fsite).card:â„)â‰¤
-      Bf0*(nativeOwnerCount sites r owner:â„))
-    (hD:((generatedDetRows sites r owner OG.anchorsDe).card:â„)â‰¤
-      Bd0*(nativeOwnerCount sites r owner:â„))
-    (hAbsorb:G0*Bf0+P0*Bd0+((Fintype.card TagA:â„)+(Fintype.card TagB:â„))*
-      ((5*(Ninc*(2*bRad+1)^4):â„•):â„)â‰¤Î².re*(c0/2)*v.t^2/2):
-    GeneratedOwnerNumerics OG.sites OG.r owner OG.fine OG.noise OG.coarse OG.compl OG.affine
-      ((ownerOV anchor Ïƒ).rows z) OG.w OG.selected
-      ((ownerOV anchor Ïƒ).cur z) ((ownerOV anchor Ïƒ).mean z) Î²
-      OG.frozen OG.fsite ((ownerOV anchor Ïƒ).sg z)
-      OG.anchorsDe OG.anchorsTag OG.anchorsPr OG.kindPr
-      ((ownerOV anchor Ïƒ).detLog z) ((ownerOV anchor Ïƒ).likelihood z)
-      ((ownerOV anchor Ïƒ).profile z) (c0/2) v.t:=by
-  have hFA:âˆ€h p,ownerOut owner (OG.fine h p)=trueâ†’âˆ€i ca,
-      |ownerAffF anchor Ïƒ z h p i ca|â‰¤A0:=by
-    intro h p hp i ca
-    exact (actualLiveAnnularFineBoundsJan02 (ownerX anchor Ïƒ z) ownerSelF OG.w
-      ((ownerOV anchor Ïƒ).cur z) hw h p i ca A0 E0 hE (hFT h p hp i ca)
-      (fun hs=>hFC h p hp hs i ca) (fun hs=>hFD h p hp hs i ca)).1
-  have hFE:âˆ€h p,ownerOut owner (OG.fine h p)=trueâ†’âˆ€i ca,
-      |trueFineResidual (ownerX anchor Ïƒ z h) p i ca-ownerAffF anchor Ïƒ z h p i ca|â‰¤E0:=by
-    intro h p hp i ca
-    exact (actualLiveAnnularFineBoundsJan02 (ownerX anchor Ïƒ z) ownerSelF OG.w
-      ((ownerOV anchor Ïƒ).cur z) hw h p i ca A0 E0 hE (hFT h p hp i ca)
-      (fun hs=>hFC h p hp hs i ca) (fun hs=>hFD h p hp hs i ca)).2
-  have hBA:âˆ€h p,ownerOut owner (OG.noise h p)=trueâ†’âˆ€ca,
-      |ownerAffB anchor Ïƒ z h p ca|â‰¤A0:=by
-    intro h p hp ca
-    exact (actualLiveAnnularNoiseBoundsJan02 (ownerX anchor Ïƒ z) ownerSelB OG.w
-      ((ownerOV anchor Ïƒ).cur z) hw h p ca A0 E0 hE (hBT h p hp ca)
-      (fun hs=>hBC h p hp hs ca) (fun hs=>hBD h p hp hs ca)).1
-  have hBE:âˆ€h p,ownerOut owner (OG.noise h p)=trueâ†’âˆ€ca,
-      |trueNoiseResidual (ownerX anchor Ïƒ z h) p ca-ownerAffB anchor Ïƒ z h p ca|â‰¤E0:=by
-    intro h p hp ca
-    exact (actualLiveAnnularNoiseBoundsJan02 (ownerX anchor Ïƒ z) ownerSelB OG.w
-      ((ownerOV anchor Ïƒ).cur z) hw h p ca A0 E0 hE (hBT h p hp ca)
-      (fun hs=>hBC h p hp hs ca) (fun hs=>hBD h p hp hs ca)).2
-  have h:=actualNativeDirectGeneratedOwnerNumericsFromEnergyJan02
-    G ((AÏƒ anchor Ïƒ).rawNative z) a b sites r hr hrOne owner
-    (ownerX anchor Ïƒ z) OG.fine OG.noise OG.coarse OG.compl
-    (ownerAffF anchor Ïƒ z) (ownerAffB anchor Ïƒ z) ownerSelF ownerSelB OG.w
-    (fun h=>le_of_lt (hw h)) hsum c0 v.t A0 E0 V0 Dm Dg hc hLocal hA hE hV hcd hÎº hcdc
-    hFine hFT hFA hFE hBT hBA hBE hCoarse hCarry hMismatch hDefect hDelay
-    ((ownerOV anchor Ïƒ).cur z) ((ownerOV anchor Ïƒ).mean z)
-    (actualLiveAnnularCurrentSelectedJan02 (ownerX anchor Ïƒ z) ownerSelF ownerSelB OG.w
-      ((ownerOV anchor Ïƒ).cur z) hw)
-    OG.frozen OG.fsite ((ownerOV anchor Ïƒ).sg z) OG.anchorsDe OG.anchorsPr OG.kindPr
-    ((ownerOV anchor Ïƒ).detLog z) ((ownerOV anchor Ïƒ).profile z) bRad Ninc hb hi Î² G0 P0 Bf0 Bd0
-    hG hP hsg hdet hfactor hF hD hAbsorb
-  rw [show OG.anchorsTag=actualOldNativeReverseLikelihoodAnchors432 (m:=M.val) from
-    actualExplicitMasterLikelihoodAnchorsNativeJan02]
-  exact h
-
-
-
-/-- Actual one-normalizer receiver for a DISTINCT complete
-local source record. The exact selected owner/ratio/base
-products are unchanged; the assigned exterior coefficient
-is only reassociated into the old positive-score slot.
-All analytic inputs refer to the SAME class AÏƒ and true
-selected physical row/guard law. -/
-theorem actualExplicitMasterResolvedJointPriceJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (wp0:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualOldWickPrimitivePrice432 WMaster)
-    (Wcap:âˆ€z,ActualExplicitMasterNinePriceReceiptJan02 anchor Ïƒ z (wp0 z))
-    (rawDP:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualPostGraphKey DMn.shapeâ†’â„)
-    (rawSP:((AÏƒ anchor Ïƒ).usedâ†’â„)â†’ActualClosedScalarKey SLMn.shapeâ†’â„)
-    (hDraw:âˆ€z r,â€–(actualExplicitMasterClassPostGraphRawJan02 anchor Ïƒ).coeff z r.1 r.2.1 r.2.2â€–â‰¤rawDP z r)
-    (hSLraw:âˆ€z r,â€–(actualExplicitMasterClassPostScalarRawJan02 anchor Ïƒ).coeff z r.1 r.1 r.2â€–â‰¤rawSP z r)
-    (hregion:âˆ€j i z,â€–(actualExplicitMasterClassRegionWordJan02 anchor Ïƒ j i z).term.1â€–â‰¤regionPrice j i)
-    (hHard:âˆ€e x,0â‰¤Ï‡Hard e xâˆ§Ï‡Hard e xâ‰¤1)
-    (hInt:âˆ€e x,0â‰¤Ï‡Int e xâˆ§Ï‡Int e xâ‰¤1)
-    (hRareRange:âˆ€e x,0â‰¤Ï‡Rare e xâˆ§Ï‡Rare e xâ‰¤1)
-    (hÏ‡flat:âˆ€x,0â‰¤xâ†’xâ‰¤1â†’Ï‡owner x=1)
-    (hRareR:0<Î´Rare*standardScale/2)
-    (vprice:LocalOpt anchor Ïƒ lsâ†’â„)
-    (hCurrent:âˆ€q z,â€–actualExplicitMasterLocalCurrentMayerJan02 anchor Ïƒ ls Ï‡Hard Ï‡Out CLout dOut q zâ€–â‰¤vprice q)
-    (odd:Markâ†’Bool)(out:Finset (SignedSlot NS))
-    (hr:0â‰¤r)(hÎ²:0<Î².re)(c:â„)
-    (hw:âˆ€h,0â‰¤OG.w h)(hsum:âˆ‘h,OG.w h=1)
-    (ownerLift:â„•)(hLift:âˆ€h i k,|(T.sites h).lift i k|â‰¤(ownerLift:â„¤))
-    (hOwnerLift:ownerLiftâ‰¤(C.gaugeStep.J+3)*C.gaugeStep.L)
-    (hOwnerCut:(cut:â„)â‰¤C.gaugeStep.L*r)
-    (hOwnerStage:200+12*((C.gaugeStep.J:â„)+3)â‰¤r)
-    (hNumLive:âˆ€ownerâˆˆactualExplicitMasterLocalOwnersJan02 anchor Ïƒ ls,âˆ€z,
-      let OV:=actualExplicitMasterLocalOwnerValuesJan02 anchor Ïƒ
-      actualOldReverseSelectedOwnerFactor432 OG OV Î² owner zâ‰ 0â†’
-      GeneratedOwnerNumerics OG.sites OG.r owner OG.fine OG.noise OG.coarse OG.compl OG.affine
-        (OV.rows z) OG.w OG.selected (OV.cur z) (OV.mean z) Î² OG.frozen OG.fsite
-        (OV.sg z) OG.anchorsDe OG.anchorsTag OG.anchorsPr OG.kindPr
-        (OV.detLog z) (OV.likelihood z) (OV.profile z) c v.t)
-    (hCov:((AÏƒ anchor Ïƒ).w.cov (AÏƒ anchor Ïƒ).rows).PosDef)
-    (dPhys:(Link N.valÃ—Fin 3)â†’(Link N.valÃ—Fin 3)â†’â„)(slope Kphys:â„)
-    (hslope:0â‰¤slope)(hKphys:0â‰¤Kphys)(hdPhys:âˆ€i j,0â‰¤dPhys i j)
-    (hsymPhys:âˆ€i j,dPhys i j=dPhys j i)
-    (hRphys:actualOldNativeWeightBoth432 dPhys slope (actualRtilde (ratioGram anchor Ïƒ) ratioWin 0) Kphys)
-    (hScale:yâ‰¤2*Î².re)
-    {Kc ac Sc:â„}(hKc:Kc=2*(Kphys+1))
-    (ha:0â‰¤ac)(has:2*acâ‰¤1/(2*Kc))
-    (pRatio qRatio linRatio:â„)(hpRatio:0â‰¤pRatio)(hpRatio1:pRatio<1)(hqRatio:0â‰¤qRatio)
-    (hEr:rowCap (actualMasterSqrtAbsMatrixJan02
-      (ratioGram anchor Ïƒ*actualSymCovariance (ratioGram anchor Ïƒ) ratioWin-1)) pRatio)
-    (hEc:colCap (actualMasterSqrtAbsMatrixJan02
-      (ratioGram anchor Ïƒ*actualSymCovariance (ratioGram anchor Ïƒ) ratioWin-1)) pRatio)
-    (hAr:rowCap (actualMasterSqrtAbsMatrixJan02 (ratioGram anchor Ïƒ)) qRatio)
-    (hAc:colCap (actualMasterSqrtAbsMatrixJan02 (ratioGram anchor Ïƒ)) qRatio)
-    (hlin:âˆ€i:Act,ratioPrice (ratioGram anchor Ïƒ) ratioWin (ratioSource anchor Ïƒ)
-      Î² (Real.sqrt y)â»Â¹ (ratioA anchor Ïƒ).w.loc (.linear i)â‰¤linRatio)
-    {ratioRoot:â„}
-    (hRootExact:ratioRoot=linRatio+2*Real.sqrt â€–Î²*((Real.sqrt y)â»Â¹:â„‚)^2/2â€–*qRatio*pRatio/(1-pRatio))
-    (hRootSmall:ratioRootâ‰¤1)(hRatioReserve:32*ratioRootâ‰¤1/(2*Kc))
-    (k:â„•)(hSc:0â‰¤Sc)
-    (hScore:âˆ€z,actualExplicitMasterLocalAssignedPositiveEnvelopeJan02 anchor Ïƒ ls wp0 (postDP anchor Ïƒ rawDP) (postSP anchor Ïƒ rawSP) Ï‡Hard z outâ‰¤
-      Sc*(1+âˆ‘i,(z i)^2)^k)
-    (hf:Measurable (fun z=>actualExplicitMasterLocalWeightedAtJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut
-      (allClassMargins anchor Ïƒ ls) odd out z)):
-    let x:=actualExplicitMasterLocalRatioXJan02 anchor Ïƒ ls
-    let A:=AÏƒ anchor Ïƒ
-    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-    let B:=(âˆownerâˆˆactualExplicitMasterLocalOwnersJan02 anchor Ïƒ ls,
-      Real.exp (-Î².re*c*v.t^2*(nativeOwnerCount OG.sites OG.r owner:â„)/2))*
-        actualExplicitMasterLocalBasePriceJan02 anchor Ïƒ ls vprice
-    let price:=ENNReal.ofReal B*
-      (ENNReal.ofReal ((âˆg,x g)^4*Real.exp ((8+16*Kc*(2:â„))*(âˆ‘g,x g))))^(1/4:â„)*
-      (ENNReal.ofReal (Real.exp ((2*ac*Kc*(3:â„)-ac*(Î´Rare*standardScale/2)^2)*
-        ((actualExplicitMasterRareLinkSetJan02 Ïƒ p).card:â„))))^(1/4:â„)*
-      (ENNReal.ofReal (Sc^2*((2*k).factorial:â„)*
-        (4*(1+Kc)*((Fintype.card A.used:â„)+1))^(2*k)*Real.exp (3/4)))^(1/2:â„)
-    let R0:â„:=(ENNReal.ofReal ((â€–Î²â€–/Î².re)^((Fintype.card A.used:â„)/2))*price).toReal
-    Integrable (fun z=>â€–actualExplicitMasterLocalWeightedAtJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut
-      (allClassMargins anchor Ïƒ ls) odd out zâ€–*â€–actualComplexDensity
-        (actualHeldLocalPrecision A.w A.rows A.used y) Î² zâ€–) âˆ§
-    (âˆ«z,â€–actualExplicitMasterLocalWeightedAtJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut
-      (allClassMargins anchor Ïƒ ls) odd out zâ€–*â€–actualComplexDensity
-        (actualHeldLocalPrecision A.w A.rows A.used y) Î² zâ€–)â‰¤R0:=by
-  classical
-  let C0:Matrix (AÏƒ anchor Ïƒ).used (AÏƒ anchor Ïƒ).used â„ :=
-    (y/Î².re)â€¢((AÏƒ anchor Ïƒ).w.cov (AÏƒ anchor Ïƒ).rows).submatrix
-      (fun i:(AÏƒ anchor Ïƒ).used=>i.val) (fun i:(AÏƒ anchor Ïƒ).used=>i.val)
-  obtain âŸ¨hQ,hK0,hC,hcap0âŸ©:=actualExplicitMasterSameUsedGaussianJan02 anchor Ïƒ
-    hCov dPhys slope Kphys hslope hKphys hdPhys hsymPhys hRphys hÎ² hScale
-  have hK:0<Kc:=by simpa [hKc] using hK0
-  have hcap:(Kc â€¢ (1:Matrix (AÏƒ anchor Ïƒ).used (AÏƒ anchor Ïƒ).used â„)-C0).PosSemidef:=by
-    simpa [hKc,C0] using hcap0
-  have hRoot:=actualExplicitMasterRatioEndpointMassJan02 anchor Ïƒ pRatio qRatio linRatio
-    hpRatio hpRatio1 hqRatio hEr hEc hAr hAc hlin
-  rw [â†hRootExact] at hRoot
-  let dp:=postDP anchor Ïƒ rawDP
-  let sp:=postSP anchor Ïƒ rawSP
-  have hDgraph:âˆ€z p,â€–(actualExplicitMasterClassPostGraphJan02 anchor Ïƒ).coeff z p.1 p.2.1 p.2.2â€–â‰¤dp z p:=
-    fun z p=>actualExplicitMasterPostGraphGradePriceBoundJan02 anchor Ïƒ (rawDP z) z p 1 (hDraw z p)
-  have hSL:âˆ€z p,â€–(actualExplicitMasterClassPostScalarJan02 anchor Ïƒ).coeff z p.1 p.1 p.2â€–â‰¤sp z p:=
-    fun z p=>actualExplicitMasterPostScalarGradePriceBoundJan02 anchor Ïƒ (rawSP z) z p 1 (hSLraw z p)
-  let F0:=actualExplicitMasterLocalRatioF0Jan02 anchor Ïƒ ls
-  let x:=actualExplicitMasterLocalRatioXJan02 anchor Ïƒ ls
-  let d:=actualExplicitMasterLocalRatioDJan02 anchor Ïƒ ls
-  obtain âŸ¨hF0,hRatio,hd,hx,hD,hsmall,hmF,hFboundâŸ©:=
-    actualExplicitMasterLocalRatioF0DataJan02 anchor Ïƒ ls hK hRootSmall hRatioReserve hRoot
-  let A:=AÏƒ anchor Ïƒ
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-  let ass:=actualExplicitMasterActualLocalAssignmentJan02 anchor Ïƒ p hp
-  let base:=actualExplicitMasterLocalDirectBaseJan02 anchor Ïƒ ls Ï‡Hard Ï‡Out CLout dOut Ï‡Rare
-  let score:=actualExplicitMasterLocalAssignedAtJan02 anchor Ïƒ p hp Ï‡Hard Ï‡Int
-    (allClassMargins anchor Ïƒ ls) odd out ass
-  let P0:=fun z:A.usedâ†’â„=>Sc*(1+âˆ‘i,(z i)^2)^k
-  let B0:=actualExplicitMasterLocalBasePriceJan02 anchor Ïƒ ls vprice
-  let erare:=actualExplicitMasterRareUsedColorJan02 anchor Ïƒ p hp
-  have hprofile:âˆ€z e,0â‰¤actualExplicitPhysicalRareProfileJan02 A Ï‡Rare z eâˆ§
-      actualExplicitPhysicalRareProfileJan02 A Ï‡Rare z eâ‰¤1:=
-    fun z e=>hRareRange e _
-  have hb:âˆ€z,â€–base zâ€–â‰¤B0:=fun z=>
-    actualExplicitMasterLocalBasePriceBoundJan02 anchor Ïƒ ls Ï‡Hard Ï‡Rare Ï‡Out CLout dOut
-      vprice hCurrent hprofile z
-  have hB0:0â‰¤B0:=(norm_nonneg (base 0)).trans (hb 0)
-  have hsc:âˆ€z,â€–score zâ€–â‰¤P0 z:=fun z=>
-    (actualExplicitMasterAssignedPriceBoundJan02 anchor Ïƒ ls wp0 Wcap dp sp hDgraph hSL hregion
-      Ï‡Hard Ï‡Int hHard hInt (allClassMargins anchor Ïƒ ls) odd out z).trans (hScore z)
-  have hrare:âˆ€z,Â¬(âˆ€j:actualExplicitMasterRareLinkSetJan02 Ïƒ p,
-      (Î´Rare*standardScale/2)^2â‰¤âˆ‘a:Fin 3,(z (erare (j,a)))^2)â†’base z=0:=by
-    intro z hf
-    push_neg at hf
-    obtain âŸ¨e,heâŸ©:=hf
-    have hsq:=actualExplicitMasterRareColorSquareJan02 anchor Ïƒ p hp e z
-    have hle:actualOldOccupiedUsedNoiseRadius432 A z e.valâ‰¤Î´Rare*standardScale/2:=by
-      have hn:0â‰¤actualOldOccupiedUsedNoiseRadius432 A z e.val:=Real.sqrt_nonneg _
-      nlinarith
-    have hplateau:actualExplicitPhysicalRareProfileJan02 A Ï‡Rare z e.val=1:=by
-      unfold actualExplicitPhysicalRareProfileJan02 actualCorrectedDefaultRareProfileJan02
-      exact actualCorrectedSmallProfileOneJan02 _ _ _ hRareR (Real.sqrt_nonneg _) hle hÏ‡flat
-    exact actualExplicitMasterLocalBaseRareSupportJan02 anchor Ïƒ ls Ï‡Hard Ï‡Rare Ï‡Out CLout dOut
-      z e.val e.property hplateau
-  have hsame:âˆ€z,actualExplicitMasterLocalWeightedAtJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut
-      (allClassMargins anchor Ïƒ ls) odd out z=
-      actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor Ïƒ ls base score z:=
-    actualExplicitMasterLocalWeightedAsOwnerScoreJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut
-      (allClassMargins anchor Ïƒ ls) odd out
-  have hMeas:Measurable (actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor Ïƒ ls base score):=by
-    rw [â†funext hsame]
-    exact hf
-  have hNoInner:âˆ€ownerâˆˆactualExplicitMasterLocalOwnersJan02 anchor Ïƒ ls,âˆ€h p,
-      actualInnerUnionMask OG.sites OG.r owner (OG.affine h p)=trueâ†’OG.selected h p=false:=by
-    intro owner _ h p
-    exact actualExplicitMasterNoInnerJan02 ownerLift hLift
-      (actualExplicitMasterOwnerDelayJan02 ownerLift hOwnerLift hOwnerCut hOwnerStage) owner h p
-  have h:=XuGap.ActualGeneratedComponentIntegrated851.actualOldReverseLocalOwnerLiveScalarPrice432
-    OG (actualExplicitMasterLocalOwnerValuesJan02 anchor Ïƒ)
-    (actualExplicitMasterLocalOwnersJan02 anchor Ïƒ ls) hr Î² hÎ² c v.t hw hsum hNoInner hNumLive
-    (actualExplicitMasterLocalRatioMayerJan02 anchor Ïƒ ls) base score F0 P0 B0 hF0 hB0 hRatio hb hsc
-    erare (Î´Rare*standardScale/2) hrare
-    (actualHeldLocalPrecision A.w A.rows A.used y) C0 hQ hK hC hcap ha has d x hd hx hD hsmall hmF hFbound
-    k hSc (by fun_prop) (fun z=>âŸ¨by positivity,le_rflâŸ©) hMeas
-  simp only [hsame]
-  simpa [A,p,B0,erare,actualExplicitMasterLocalOwnerRatioBaseWeightJan02] using h
-
-/-- Actual ONE R0 for the SUM of the absolute selected
-output coefficients. The post-Wick output mass is priced as
-one genuine positive score on the same original Used density,
-never by summing independent per-output R0 upper bounds. -/
-local notation "wpNative" anchor Ïƒ leaves=>fun z=>
-  actualExplicitMasterNinePriceFromColorJan02 anchor Ïƒ z
-    (actualExplicitMasterWickNineFromLeavesJan02 anchor Ïƒ z (leaves z))
-local notation "ScoreLive" anchor Ïƒ ls=>fun z=>
-  actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor Ïƒ ls
-    (actualExplicitMasterLocalDirectBaseJan02 anchor Ïƒ ls Ï‡Hard Ï‡Out CLout dOut Ï‡Rare)
-    (fun _=>1) zâ‰ 0
-
-/-- Static price is the same positive composed master label price at
-chart zero, not the coefficient of the field at zero. -/
-def actualExplicitMasterStaticNineCapJan02(anchor:Key)(Ïƒ:Signature)
-    (U:ActualExplicitMasterUniformWickBoundsJan02 anchor Ïƒ):
-    ActualOldWickPrimitivePrice432 WMaster:=
-  wpNative anchor Ïƒ (actualExplicitMasterUniformWickLeavesJan02 anchor Ïƒ U) 0
-
-/-- Exact positive path-price transport on the already fixed original
-master labels. The genuine dependent shape square remains explicit
-until the complete original native adapter is replayed. -/
-structure ActualExplicitMasterStaticNineTransportJan02(anchor:Key)(Ïƒ:Signature)
-    (U:ActualExplicitMasterUniformWickBoundsJan02 anchor Ïƒ) where
-  openEq:âˆ€i j q z,
-    (wpNative anchor Ïƒ (actualExplicitMasterUniformWickLeavesJan02 anchor Ïƒ U) z).wo i j q=
-      (actualExplicitMasterStaticNineCapJan02 anchor Ïƒ U).wo i j q
-  pairEq:âˆ€i j q z,
-    (wpNative anchor Ïƒ (actualExplicitMasterUniformWickLeavesJan02 anchor Ïƒ U) z).wp i j q=
-      (actualExplicitMasterStaticNineCapJan02 anchor Ïƒ U).wp i j q
-
-/-- Actual primitive positive price transport, before the
-original finite O/C price carrier. A countable shape equation
-is not an arbitrary finite O/C cap. -/
-local notation "uniformNine" a Ïƒ U z=>actualExplicitMasterWickNineFromLeavesJan02 a Ïƒ z
-  (actualExplicitMasterUniformWickLeavesJan02 a Ïƒ U z)
-local notation "Cshape" a Ïƒ z=>actualExplicitMasterWickComposedReadJan02 (MwickÏƒ a Ïƒ) (HwickÏƒ a Ïƒ z)
-structure ActualExplicitMasterStaticPrimitiveTransportJan02(anchor:Key)(Ïƒ:Signature)
-    (U:ActualExplicitMasterUniformWickBoundsJan02 anchor Ïƒ) where
-  Pplus:âˆ€z,ActualColorLabelMajorantJan02.PriceAgree
-    ((HwickÏƒ anchor Ïƒ z).plus).liftIso (uniformNine anchor Ïƒ U 0).Pplus (uniformNine anchor Ïƒ U z).Pplus
-  Ppluszero:âˆ€i j p,(HwickÏƒ anchor Ïƒ 0).plus.shape i j p=p
-  J:âˆ€z,ActualColorLabelMajorantJan02.PriceAgree
-    ((HwickÏƒ anchor Ïƒ z).J).liftIso (uniformNine anchor Ïƒ U 0).J (uniformNine anchor Ïƒ U z).J
-  Jzero:âˆ€i j p,(HwickÏƒ anchor Ïƒ 0).J.shape i j p=p
-  Pminus:âˆ€z,ActualColorLabelMajorantJan02.PriceAgree
-    ((HwickÏƒ anchor Ïƒ z).minus).liftIso (uniformNine anchor Ïƒ U 0).Pminus (uniformNine anchor Ïƒ U z).Pminus
-  Pminuszero:âˆ€i j p,(HwickÏƒ anchor Ïƒ 0).minus.shape i j p=p
-  P:âˆ€z,ActualColorLabelMajorantJan02.PriceAgree
-    ((HwickÏƒ anchor Ïƒ z).P).liftIso (uniformNine anchor Ïƒ U 0).P (uniformNine anchor Ïƒ U z).P
-  Pzero:âˆ€i j p,(HwickÏƒ anchor Ïƒ 0).P.shape i j p=p
-  Pc:âˆ€z,ActualColorLabelMajorantJan02.PriceAgree
-    ((HwickÏƒ anchor Ïƒ z).Pc).liftIso (uniformNine anchor Ïƒ U 0).Pc (uniformNine anchor Ïƒ U z).Pc
-  Pczero:âˆ€i j p,(HwickÏƒ anchor Ïƒ 0).Pc.shape i j p=p
-  M0:âˆ€z,ActualColorLabelMajorantJan02.PriceAgree
-    ((HwickÏƒ anchor Ïƒ z).M0).liftIso (uniformNine anchor Ïƒ U 0).M0 (uniformNine anchor Ïƒ U z).M0
-  M0zero:âˆ€i j p,(HwickÏƒ anchor Ïƒ 0).M0.shape i j p=p
-  Mc:âˆ€z,ActualColorLabelMajorantJan02.PriceAgree
-    ((HwickÏƒ anchor Ïƒ z).Mc).liftIso (uniformNine anchor Ïƒ U 0).Mc (uniformNine anchor Ïƒ U z).Mc
-  Mczero:âˆ€i j p,(HwickÏƒ anchor Ïƒ 0).Mc.shape i j p=p
-  Ep:âˆ€z,ActualColorLabelMajorantJan02.PriceAgree
-    ((HwickÏƒ anchor Ïƒ z).Ep).liftIso (uniformNine anchor Ïƒ U 0).Ep (uniformNine anchor Ïƒ U z).Ep
-  Epzero:âˆ€i j p,(HwickÏƒ anchor Ïƒ 0).Ep.shape i j p=p
-  Eh:âˆ€z,ActualColorLabelMajorantJan02.PriceAgree
-    ((HwickÏƒ anchor Ïƒ z).Eh).liftIso (uniformNine anchor Ïƒ U 0).Eh (uniformNine anchor Ïƒ U z).Eh
-  Ehzero:âˆ€i j p,(HwickÏƒ anchor Ïƒ 0).Eh.shape i j p=p
-
-/-- Literal master path carries its original weight once.
-Apply the countable price transport to the base chart image
-of that exact retained label, then use H(0)=id. -/
-def actualExplicitMasterStaticNineTransportFromPrimitiveJan02(anchor:Key)(Ïƒ:Signature)
-    (U:ActualExplicitMasterUniformWickBoundsJan02 anchor Ïƒ)
-    (P:ActualExplicitMasterStaticPrimitiveTransportJan02 anchor Ïƒ U):
-    ActualExplicitMasterStaticNineTransportJan02 anchor Ïƒ U:=by
-  have hEq:âˆ€z,wpNative anchor Ïƒ (actualExplicitMasterUniformWickLeavesJan02 anchor Ïƒ U) z=
-      actualExplicitMasterStaticNineCapJan02 anchor Ïƒ U:=by
-    intro z
-    unfold actualExplicitMasterStaticNineCapJan02
-    apply ActualOldWickPrimitivePrice432.ext
-    Â· funext i j q
-      unfold actualExplicitMasterNinePriceFromColorJan02 actualExplicitFiniteColorWeightedPriceJan02
-      rw [actualMasterComposedShapeApplyJan02,actualMasterComposedShapeApplyJan02,P.Ppluszero]
-      rw [â†P.Pplus z]
-    Â· funext i j q
-      unfold actualExplicitMasterNinePriceFromColorJan02 actualExplicitFiniteColorWeightedPriceJan02
-      rw [actualMasterComposedShapeApplyJan02,actualMasterComposedShapeApplyJan02,P.Jzero]
-      rw [â†P.J z]
-    Â· funext i j q
-      unfold actualExplicitMasterNinePriceFromColorJan02 actualExplicitFiniteColorWeightedPriceJan02
-      rw [actualMasterComposedShapeApplyJan02,actualMasterComposedShapeApplyJan02,P.Pminuszero]
-      rw [â†P.Pminus z]
-    Â· funext i j q
-      unfold actualExplicitMasterNinePriceFromColorJan02 actualExplicitFiniteColorWeightedPriceJan02
-      rw [actualMasterComposedShapeApplyJan02,actualMasterComposedShapeApplyJan02,P.Pzero]
-      rw [â†P.P z]
-    Â· funext i j q
-      unfold actualExplicitMasterNinePriceFromColorJan02 actualExplicitFiniteColorWeightedPriceJan02
-      rw [actualMasterComposedShapeApplyJan02,actualMasterComposedShapeApplyJan02,P.Pczero]
-      rw [â†P.Pc z]
-    Â· funext i j q
-      unfold actualExplicitMasterNinePriceFromColorJan02 actualExplicitFiniteColorWeightedPriceJan02
-      rw [actualMasterComposedShapeApplyJan02,actualMasterComposedShapeApplyJan02,P.M0zero]
-      rw [â†P.M0 z]
-    Â· funext i j q
-      unfold actualExplicitMasterNinePriceFromColorJan02 actualExplicitFiniteColorWeightedPriceJan02
-      rw [actualMasterComposedShapeApplyJan02,actualMasterComposedShapeApplyJan02,P.Mczero]
-      rw [â†P.Mc z]
-    Â· funext i j q
-      unfold actualExplicitMasterNinePriceFromColorJan02 actualExplicitFiniteColorWeightedPriceJan02
-      rw [actualMasterComposedShapeApplyJan02,actualMasterComposedShapeApplyJan02,P.Epzero]
-      rw [â†P.Ep z]
-    Â· funext i j q
-      unfold actualExplicitMasterNinePriceFromColorJan02 actualExplicitFiniteColorWeightedPriceJan02
-      rw [actualMasterComposedShapeApplyJan02,actualMasterComposedShapeApplyJan02,P.Ehzero]
-      rw [â†P.Eh z]
-
-  exact âŸ¨fun i j q z=>congrArg (fun p=>p.wo i j q) (hEq z),
-    fun i j q z=>congrArg (fun p=>p.wp i j q) (hEq z)âŸ©
-
-theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (hBandÎ·:0<C.Î·)(hBandK:0<C.K)
-    (primitiveTransport:ActualExplicitMasterStaticPrimitiveTransportJan02 anchor Ïƒ
-      (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor Ïƒ hBandÎ· hBandK))
-    (hwNine:ActualExplicitMasterNineWeightReceiptJan02)
-    (hregion:âˆ€j i z,â€–(actualExplicitMasterClassRegionWordJan02 anchor Ïƒ j i z).term.1â€–â‰¤regionPrice j i)
-    (hHard:âˆ€e x,0â‰¤Ï‡Hard e xâˆ§Ï‡Hard e xâ‰¤1)
-    (hInt:âˆ€e x,0â‰¤Ï‡Int e xâˆ§Ï‡Int e xâ‰¤1)
-    (hRareRange:âˆ€e x,0â‰¤Ï‡Rare e xâˆ§Ï‡Rare e xâ‰¤1)
-    (hÏ‡flat:âˆ€x,0â‰¤xâ†’xâ‰¤1â†’Ï‡owner x=1)
-    (hRareR:0<Î´Rare*standardScale/2)
-    (vprice:LocalOpt anchor Ïƒ lsâ†’â„)
-    (hCurrent:âˆ€q z,â€–actualExplicitMasterLocalCurrentMayerJan02 anchor Ïƒ ls Ï‡Hard Ï‡Out CLout dOut q zâ€–â‰¤vprice q)
-    (odd:Markâ†’Bool)
-    (hr:0â‰¤r)(hÎ²:0<Î².re)(c:â„)
-    (hw:âˆ€h,0â‰¤OG.w h)(hsum:âˆ‘h,OG.w h=1)
-    (ownerLift:â„•)(hLift:âˆ€h i k,|(T.sites h).lift i k|â‰¤(ownerLift:â„¤))
-    (hOwnerLift:ownerLiftâ‰¤(C.gaugeStep.J+3)*C.gaugeStep.L)
-    (hOwnerCut:(cut:â„)â‰¤C.gaugeStep.L*r)
-    (hOwnerStage:200+12*((C.gaugeStep.J:â„)+3)â‰¤r)
-    (hNumLive:âˆ€ownerâˆˆactualExplicitMasterLocalOwnersJan02 anchor Ïƒ ls,âˆ€z,
-      let OV:=actualExplicitMasterLocalOwnerValuesJan02 anchor Ïƒ
-      actualOldReverseSelectedOwnerFactor432 OG OV Î² owner zâ‰ 0â†’
-      GeneratedOwnerNumerics OG.sites OG.r owner OG.fine OG.noise OG.coarse OG.compl OG.affine
-        (OV.rows z) OG.w OG.selected (OV.cur z) (OV.mean z) Î² OG.frozen OG.fsite
-        (OV.sg z) OG.anchorsDe OG.anchorsTag OG.anchorsPr OG.kindPr
-        (OV.detLog z) (OV.likelihood z) (OV.profile z) c v.t)
-    (hCov:((AÏƒ anchor Ïƒ).w.cov (AÏƒ anchor Ïƒ).rows).PosDef)
-    (dPhys:(Link N.valÃ—Fin 3)â†’(Link N.valÃ—Fin 3)â†’â„)(slope Kphys:â„)
-    (hslope:0â‰¤slope)(hKphys:0â‰¤Kphys)(hdPhys:âˆ€i j,0â‰¤dPhys i j)
-    (hsymPhys:âˆ€i j,dPhys i j=dPhys j i)
-    (hRphys:actualOldNativeWeightBoth432 dPhys slope (actualRtilde (ratioGram anchor Ïƒ) ratioWin 0) Kphys)
-    (hScale:yâ‰¤2*Î².re)
-    {Kc ac Sc:â„}(hKc:Kc=2*(Kphys+1))
-    (ha:0â‰¤ac)(has:2*acâ‰¤1/(2*Kc))
-    (pRatio qRatio linRatio:â„)(hpRatio:0â‰¤pRatio)(hpRatio1:pRatio<1)(hqRatio:0â‰¤qRatio)
-    (hEr:rowCap (actualMasterSqrtAbsMatrixJan02
-      (ratioGram anchor Ïƒ*actualSymCovariance (ratioGram anchor Ïƒ) ratioWin-1)) pRatio)
-    (hEc:colCap (actualMasterSqrtAbsMatrixJan02
-      (ratioGram anchor Ïƒ*actualSymCovariance (ratioGram anchor Ïƒ) ratioWin-1)) pRatio)
-    (hAr:rowCap (actualMasterSqrtAbsMatrixJan02 (ratioGram anchor Ïƒ)) qRatio)
-    (hAc:colCap (actualMasterSqrtAbsMatrixJan02 (ratioGram anchor Ïƒ)) qRatio)
-    (hlin:âˆ€i:Act,ratioPrice (ratioGram anchor Ïƒ) ratioWin (ratioSource anchor Ïƒ)
-      Î² (Real.sqrt y)â»Â¹ (ratioA anchor Ïƒ).w.loc (.linear i)â‰¤linRatio)
-    {ratioRoot:â„}
-    (hRootExact:ratioRoot=linRatio+2*Real.sqrt â€–Î²*((Real.sqrt y)â»Â¹:â„‚)^2/2â€–*qRatio*pRatio/(1-pRatio))
-    (hRootSmall:ratioRootâ‰¤1)(hRatioReserve:32*ratioRootâ‰¤1/(2*Kc))
-    (k:â„•)(hSc:0â‰¤Sc)
-    (groupCap:EâŠ•Kâ†’Finset Markâ†’Bsâ†’â„)
-    (hScExact:Sc=(actualExplicitMasterLocalStaticScoreCapsJan02 anchor Ïƒ ls
-      (actualExplicitMasterStaticPriorRolePriceJan02 groupCap) (actualExplicitMasterStaticNineCapJan02 anchor Ïƒ (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor Ïƒ hBandÎ· hBandK))
-      (actualExplicitMasterStaticPostGraphCapJan02 anchor Ïƒ)
-      (actualExplicitMasterStaticPostScalarCapJan02 anchor Ïƒ)).prod)
-    (hkExact:k=0)
-    (hPriorCap:âˆ€role I B,0â‰¤actualExplicitMasterStaticPriorRolePriceJan02 groupCap role I Bâˆ§
-      âˆ€z,ScoreLive anchor Ïƒ ls zâ†’
-      0â‰¤actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor Ïƒ ls Ï‡Hard z role I Bâˆ§
-      actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor Ïƒ ls Ï‡Hard z role I Bâ‰¤
-        actualExplicitMasterStaticPriorRolePriceJan02 groupCap role I B)
-    (hDBdd:âˆ€p,âˆƒb:â„,âˆ€z,postDP anchor Ïƒ (actualExplicitMasterRawGraphLabelPriceJan02 anchor Ïƒ) z pâ‰¤b)
-    (hSLBdd:âˆ€p,âˆƒb:â„,âˆ€z,postSP anchor Ïƒ (actualExplicitMasterRawScalarLabelPriceJan02 anchor Ïƒ) z pâ‰¤b)
-    (hDNonneg:âˆ€z p,0â‰¤postDP anchor Ïƒ (actualExplicitMasterRawGraphLabelPriceJan02 anchor Ïƒ) z p)
-    (hSLNonneg:âˆ€z p,0â‰¤postSP anchor Ïƒ (actualExplicitMasterRawScalarLabelPriceJan02 anchor Ïƒ) z p)
-    (hFactorMeas:Measurable (actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor Ïƒ ls
-      (actualExplicitMasterLocalDirectBaseJan02 anchor Ïƒ ls Ï‡Hard Ï‡Out CLout dOut Ï‡Rare) (fun _=>1)))
-    (hAssignedMeas:âˆ€out,Measurable (let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-      let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-      let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor Ïƒ p hp
-      actualExplicitMasterLocalAssignedAtJan02 anchor Ïƒ p hp Ï‡Hard Ï‡Int
-        (allClassMargins anchor Ïƒ ls) odd out d)):
-    let x:=actualExplicitMasterLocalRatioXJan02 anchor Ïƒ ls
-    let A:=AÏƒ anchor Ïƒ
-    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-    let B:=(âˆownerâˆˆactualExplicitMasterLocalOwnersJan02 anchor Ïƒ ls,
-      Real.exp (-Î².re*c*v.t^2*(nativeOwnerCount OG.sites OG.r owner:â„)/2))*
-        actualExplicitMasterLocalBasePriceJan02 anchor Ïƒ ls vprice
-    let price:=ENNReal.ofReal B*
-      (ENNReal.ofReal ((âˆg,x g)^4*Real.exp ((8+16*Kc*(2:â„))*(âˆ‘g,x g))))^(1/4:â„)*
-      (ENNReal.ofReal (Real.exp ((2*ac*Kc*(3:â„)-ac*(Î´Rare*standardScale/2)^2)*
-        ((actualExplicitMasterRareLinkSetJan02 Ïƒ p).card:â„))))^(1/4:â„)*
-      (ENNReal.ofReal (Sc^2*((2*k).factorial:â„)*
-        (4*(1+Kc)*((Fintype.card A.used:â„)+1))^(2*k)*Real.exp (3/4)))^(1/2:â„)
-    let R0:â„:=(ENNReal.ofReal ((â€–Î²â€–/Î².re)^((Fintype.card A.used:â„)/2))*price).toReal
-    Integrable (fun z=>(âˆ‘out:Finset (SignedSlot NS),â€–actualExplicitMasterLocalWeightedAtJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut
-      (allClassMargins anchor Ïƒ ls) odd out zâ€–)*â€–actualComplexDensity
-        (actualHeldLocalPrecision A.w A.rows A.used y) Î² zâ€–) âˆ§
-    (âˆ«z,(âˆ‘out:Finset (SignedSlot NS),â€–actualExplicitMasterLocalWeightedAtJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut
-      (allClassMargins anchor Ïƒ ls) odd out zâ€–)*â€–actualComplexDensity
-        (actualHeldLocalPrecision A.w A.rows A.used y) Î² zâ€–)â‰¤R0:=by
-  classical
-  let transport:=actualExplicitMasterStaticNineTransportFromPrimitiveJan02 anchor Ïƒ (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor Ïƒ hBandÎ· hBandK) primitiveTransport
-  let leaves:=actualExplicitMasterUniformWickLeavesJan02 anchor Ïƒ (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor Ïƒ hBandÎ· hBandK)
-  let cW:=actualExplicitMasterStaticNineCapJan02 anchor Ïƒ (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor Ïƒ hBandÎ· hBandK)
-  let cD:=actualExplicitMasterStaticPostGraphCapJan02 anchor Ïƒ
-  let cSL:=actualExplicitMasterStaticPostScalarCapJan02 anchor Ïƒ
-  have hCWOpen:âˆ€i j q z,ScoreLive anchor Ïƒ ls zâ†’(wpNative anchor Ïƒ leaves z).wo i j qâ‰¤cW.wo i j q:=
-    fun i j q z _=>(transport.openEq i j q z).le
-  have hCWPair:âˆ€i j q z,ScoreLive anchor Ïƒ ls zâ†’(wpNative anchor Ïƒ leaves z).wp i j qâ‰¤cW.wp i j q:=
-    fun i j q z _=>(transport.pairEq i j q z).le
-  have hDStatic:âˆ€p,0â‰¤cD pâˆ§âˆ€z,ScoreLive anchor Ïƒ ls zâ†’
-    0â‰¤postDP anchor Ïƒ (actualExplicitMasterRawGraphLabelPriceJan02 anchor Ïƒ) z pâˆ§
-      postDP anchor Ïƒ (actualExplicitMasterRawGraphLabelPriceJan02 anchor Ïƒ) z pâ‰¤cD p:=
-    fun p=>âŸ¨actualStaticRealLabelSupNonnegJan02 _ 0 (hDBdd p) (hDNonneg 0 p),
-      fun z _=>âŸ¨hDNonneg z p,actualStaticRealLabelSupDominatesJan02 _ (hDBdd p) zâŸ©âŸ©
-  have hSLStatic:âˆ€p,0â‰¤cSL pâˆ§âˆ€z,ScoreLive anchor Ïƒ ls zâ†’
-    0â‰¤postSP anchor Ïƒ (actualExplicitMasterRawScalarLabelPriceJan02 anchor Ïƒ) z pâˆ§
-      postSP anchor Ïƒ (actualExplicitMasterRawScalarLabelPriceJan02 anchor Ïƒ) z pâ‰¤cSL p:=
-    fun p=>âŸ¨actualStaticRealLabelSupNonnegJan02 _ 0 (hSLBdd p) (hSLNonneg 0 p),
-      fun z _=>âŸ¨hSLNonneg z p,actualStaticRealLabelSupDominatesJan02 _ (hSLBdd p) zâŸ©âŸ©
-  let wp0:=wpNative anchor Ïƒ leaves
-  have Wcap:âˆ€z,ActualExplicitMasterNinePriceReceiptJan02 anchor Ïƒ z (wp0 z):=
-    fun z=>actualExplicitMasterNinePriceReceiptFromColorJan02 anchor Ïƒ z
-      (actualExplicitMasterWickNineFromLeavesJan02 anchor Ïƒ z (leaves z)) hwNine
-  let C0:Matrix (AÏƒ anchor Ïƒ).used (AÏƒ anchor Ïƒ).used â„ :=
-    (y/Î².re)â€¢((AÏƒ anchor Ïƒ).w.cov (AÏƒ anchor Ïƒ).rows).submatrix
-      (fun i:(AÏƒ anchor Ïƒ).used=>i.val) (fun i:(AÏƒ anchor Ïƒ).used=>i.val)
-  obtain âŸ¨hQ,hK0,hC,hcap0âŸ©:=actualExplicitMasterSameUsedGaussianJan02 anchor Ïƒ
-    hCov dPhys slope Kphys hslope hKphys hdPhys hsymPhys hRphys hÎ² hScale
-  have hK:0<Kc:=by simpa [hKc] using hK0
-  have hcap:(Kc â€¢ (1:Matrix (AÏƒ anchor Ïƒ).used (AÏƒ anchor Ïƒ).used â„)-C0).PosSemidef:=by
-    simpa [hKc,C0] using hcap0
-  have hRoot:=actualExplicitMasterRatioEndpointMassJan02 anchor Ïƒ pRatio qRatio linRatio
-    hpRatio hpRatio1 hqRatio hEr hEc hAr hAc hlin
-  rw [â†hRootExact] at hRoot
-  let rawDP:=actualExplicitMasterRawGraphLabelPriceJan02 anchor Ïƒ
-  let rawSP:=actualExplicitMasterRawScalarLabelPriceJan02 anchor Ïƒ
-  have hDraw:âˆ€z r,â€–(actualExplicitMasterClassPostGraphRawJan02 anchor Ïƒ).coeff z r.1 r.2.1 r.2.2â€–â‰¤rawDP z r:=
-    fun _ _=>le_rfl
-  have hSLraw:âˆ€z r,â€–(actualExplicitMasterClassPostScalarRawJan02 anchor Ïƒ).coeff z r.1 r.1 r.2â€–â‰¤rawSP z r:=
-    fun _ _=>le_rfl
-  let dp:=postDP anchor Ïƒ rawDP
-  let sp:=postSP anchor Ïƒ rawSP
-  have hDgraph:âˆ€z p,â€–(actualExplicitMasterClassPostGraphJan02 anchor Ïƒ).coeff z p.1 p.2.1 p.2.2â€–â‰¤dp z p:=
-    fun z p=>actualExplicitMasterPostGraphGradePriceBoundJan02 anchor Ïƒ (rawDP z) z p 1 (hDraw z p)
-  have hSL:âˆ€z p,â€–(actualExplicitMasterClassPostScalarJan02 anchor Ïƒ).coeff z p.1 p.1 p.2â€–â‰¤sp z p:=
-    fun z p=>actualExplicitMasterPostScalarGradePriceBoundJan02 anchor Ïƒ (rawSP z) z p 1 (hSLraw z p)
-  let F0:=actualExplicitMasterLocalRatioF0Jan02 anchor Ïƒ ls
-  let x:=actualExplicitMasterLocalRatioXJan02 anchor Ïƒ ls
-  let d:=actualExplicitMasterLocalRatioDJan02 anchor Ïƒ ls
-  obtain âŸ¨hF0,hRatio,hd,hx,hD,hsmall,hmF,hFboundâŸ©:=
-    actualExplicitMasterLocalRatioF0DataJan02 anchor Ïƒ ls hK hRootSmall hRatioReserve hRoot
-  let A:=AÏƒ anchor Ïƒ
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-  let ass:=actualExplicitMasterActualLocalAssignmentJan02 anchor Ïƒ p hp
-  let base:=actualExplicitMasterLocalDirectBaseJan02 anchor Ïƒ ls Ï‡Hard Ï‡Out CLout dOut Ï‡Rare
-  let assigned:=fun out=>actualExplicitMasterLocalAssignedAtJan02 anchor Ïƒ p hp Ï‡Hard Ï‡Int
-    (allClassMargins anchor Ïƒ ls) odd out ass
-  let factor:=actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor Ïƒ ls base (fun _=>1)
-  let rawScore:=fun z:A.usedâ†’â„=>((âˆ‘out:Finset (SignedSlot NS),â€–assigned out zâ€–):â„‚)
-  -- Only proof score is zeroed when the exact entire common
-  -- physical scalar vanishes. No selected source is removed.
-  let score:=fun z:A.usedâ†’â„=>if factor z=0 then 0 else rawScore z
-  let P0:=fun z:A.usedâ†’â„=>Sc*(1+âˆ‘i,(z i)^2)^k
-  let B0:=actualExplicitMasterLocalBasePriceJan02 anchor Ïƒ ls vprice
-  let erare:=actualExplicitMasterRareUsedColorJan02 anchor Ïƒ p hp
-  have hprofile:âˆ€z e,0â‰¤actualExplicitPhysicalRareProfileJan02 A Ï‡Rare z eâˆ§
-      actualExplicitPhysicalRareProfileJan02 A Ï‡Rare z eâ‰¤1:=
-    fun z e=>hRareRange e _
-  have hb:âˆ€z,â€–base zâ€–â‰¤B0:=fun z=>
-    actualExplicitMasterLocalBasePriceBoundJan02 anchor Ïƒ ls Ï‡Hard Ï‡Rare Ï‡Out CLout dOut
-      vprice hCurrent hprofile z
-  have hB0:0â‰¤B0:=(norm_nonneg (base 0)).trans (hb 0)
-  have hRegionStatic:0â‰¤actualExplicitMasterLocalRegionPriceJan02 Ïƒ p:=by
-    unfold actualExplicitMasterLocalRegionPriceJan02
-    apply List.prod_nonneg
-    intro t ht
-    obtain âŸ¨i,_,rflâŸ©:=List.mem_map.mp ht
-    exact (norm_nonneg _).trans (hregion _ _ 0)
-  let staticCaps:=actualExplicitMasterLocalStaticScoreCapsJan02 anchor Ïƒ ls
-    (actualExplicitMasterStaticPriorRolePriceJan02 groupCap) cW cD cSL
-  let scoreCaps:=staticCaps.map (fun c=>(c,0))
-  have hScoreCaps:=actualExplicitMasterLocalStaticScoreCapsBoundJan02 anchor Ïƒ ls
-    (wpNative anchor Ïƒ leaves) dp sp Ï‡Hard (ScoreLive anchor Ïƒ ls)
-    (actualExplicitMasterStaticPriorRolePriceJan02 groupCap) cW cD cSL
-    hPriorCap hRegionStatic hDStatic hSLStatic hCWOpen hCWPair
-  have hScoreLive:âˆ€z,factor zâ‰ 0â†’
-      actualExplicitMasterLocalSelectedScalarPriceJan02 anchor Ïƒ ls Ï‡Hard z*
-        actualExplicitMasterPostTotalPriceJan02 anchor Ïƒ (dp z) (sp z)*
-        actualExplicitMasterLocalSelectedWickBarePriceJan02 anchor Ïƒ ls (wp0 z)â‰¤P0 z:=by
-    intro z hz
-    have hh:=actualExplicitScoreFactors_polyJan02 _ _ _ _ hScoreCaps z hz (by positivity)
-    rw [actualExplicitMasterLocalScoreFactors_prodJan02] at hh
-    simpa [P0,hScExact,hkExact,dp,sp,scoreCaps,staticCaps,List.map_map,Function.comp_def] using hh.2
-  have hsc:âˆ€z,â€–score zâ€–â‰¤P0 z:=by
-    intro z
-    by_cases hzero:factor z=0
-    Â· simp [score,hzero,P0] <;> positivity
-    have hsum0:0â‰¤âˆ‘out:Finset (SignedSlot NS),â€–assigned out zâ€–:=
-      Finset.sum_nonneg fun _ _=>norm_nonneg _
-    rw [show â€–score zâ€–=âˆ‘out:Finset (SignedSlot NS),â€–assigned out zâ€– by
-      simp [score,rawScore,hzero,Real.norm_eq_abs,abs_of_nonneg hsum0]]
-    calc
-      _â‰¤âˆ‘out:Finset (SignedSlot NS),actualExplicitMasterLocalAssignedPositiveEnvelopeJan02
-        anchor Ïƒ ls wp0 dp sp Ï‡Hard z out:=by
-          apply Finset.sum_le_sum
-          intro out _
-          exact actualExplicitMasterAssignedPriceBoundJan02 anchor Ïƒ ls wp0 Wcap dp sp hDgraph hSL hregion
-            Ï‡Hard Ï‡Int hHard hInt (allClassMargins anchor Ïƒ ls) odd out z
-      _â‰¤_:= (actualExplicitMasterLocalAssignedOutputMassJan02 anchor Ïƒ ls wp0 dp sp Ï‡Hard z
-        (hDgraph z) (hSL z)
-        (actualExplicitMasterLocalSelectedScalarPriceNonnegJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int
-          hHard hInt (allClassMargins anchor Ïƒ ls) hregion z)) .trans (hScoreLive z hzero)
-  have hrare:âˆ€z,Â¬(âˆ€j:actualExplicitMasterRareLinkSetJan02 Ïƒ p,
-      (Î´Rare*standardScale/2)^2â‰¤âˆ‘a:Fin 3,(z (erare (j,a)))^2)â†’base z=0:=by
-    intro z hf
-    push_neg at hf
-    obtain âŸ¨e,heâŸ©:=hf
-    have hsq:=actualExplicitMasterRareColorSquareJan02 anchor Ïƒ p hp e z
-    have hle:actualOldOccupiedUsedNoiseRadius432 A z e.valâ‰¤Î´Rare*standardScale/2:=by
-      have hn:0â‰¤actualOldOccupiedUsedNoiseRadius432 A z e.val:=Real.sqrt_nonneg _
-      nlinarith
-    have hplateau:actualExplicitPhysicalRareProfileJan02 A Ï‡Rare z e.val=1:=by
-      unfold actualExplicitPhysicalRareProfileJan02 actualCorrectedDefaultRareProfileJan02
-      exact actualCorrectedSmallProfileOneJan02 _ _ _ hRareR (Real.sqrt_nonneg _) hle hÏ‡flat
-    exact actualExplicitMasterLocalBaseRareSupportJan02 anchor Ïƒ ls Ï‡Hard Ï‡Rare Ï‡Out CLout dOut
-      z e.val e.property hplateau
-  have hfactor:âˆ€z score,actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor Ïƒ ls base score z=
-      factor z*score z:=by
-    intro z score
-    unfold factor actualExplicitMasterLocalOwnerRatioBaseWeightJan02 actualOldReverseLocalOwnerScalarWeight432
-    simp
-  have hsame:âˆ€z,(âˆ‘out:Finset (SignedSlot NS),
-      â€–actualExplicitMasterLocalWeightedAtJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut
-        (allClassMargins anchor Ïƒ ls) odd out zâ€–)=
-      â€–actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor Ïƒ ls base score zâ€–:=by
-    intro z
-    have hu:âˆ€out,actualExplicitMasterLocalWeightedAtJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut
-        (allClassMargins anchor Ïƒ ls) odd out z=factor z*assigned out z:=by
-      intro out
-      rw [actualExplicitMasterLocalWeightedAsOwnerScoreJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut
-        (allClassMargins anchor Ïƒ ls) odd out z]
-      exact hfactor z (assigned out)
-    by_cases hzero:factor z=0
-    Â· simp [hu,hfactor,score,hzero]
-    simp_rw [hu,norm_mul]
-    rw [â†Finset.mul_sum,hfactor,norm_mul]
-    have h0:0â‰¤âˆ‘out:Finset (SignedSlot NS),â€–assigned out zâ€–:=
-      Finset.sum_nonneg fun _ _=>norm_nonneg _
-    simp [score,rawScore,hzero,Real.norm_eq_abs,abs_of_nonneg h0]
-  have hMeas:Measurable (actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor Ïƒ ls base score):=by
-    rw [show actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor Ïƒ ls base score=
-      fun z=>factor z*score z from funext (fun z=>hfactor z score)]
-    apply Measurable.mul hFactorMeas
-    have hA:âˆ€out,Measurable (assigned out):=hAssignedMeas
-    have hsum:Measurable (fun z=>âˆ‘out:Finset (SignedSlot NS),â€–assigned out zâ€–):=by fun_prop
-    have hraw:Measurable rawScore:=by fun_prop
-    have hf:MeasurableSet {z|factor z=0}:=hFactorMeas (measurableSet_singleton 0)
-    exact Measurable.ite hf measurable_const hraw
-  have hNoInner:âˆ€ownerâˆˆactualExplicitMasterLocalOwnersJan02 anchor Ïƒ ls,âˆ€h p,
-      actualInnerUnionMask OG.sites OG.r owner (OG.affine h p)=trueâ†’OG.selected h p=false:=by
-    intro owner _ h p
-    exact actualExplicitMasterNoInnerJan02 ownerLift hLift
-      (actualExplicitMasterOwnerDelayJan02 ownerLift hOwnerLift hOwnerCut hOwnerStage) owner h p
-  have h:=XuGap.ActualGeneratedComponentIntegrated851.actualOldReverseLocalOwnerLiveScalarPrice432
-    OG (actualExplicitMasterLocalOwnerValuesJan02 anchor Ïƒ)
-    (actualExplicitMasterLocalOwnersJan02 anchor Ïƒ ls) hr Î² hÎ² c v.t hw hsum hNoInner hNumLive
-    (actualExplicitMasterLocalRatioMayerJan02 anchor Ïƒ ls) base score F0 P0 B0 hF0 hB0 hRatio hb hsc
-    erare (Î´Rare*standardScale/2) hrare
-    (actualHeldLocalPrecision A.w A.rows A.used y) C0 hQ hK hC hcap ha has d x hd hx hD hsmall hmF hFbound
-    k hSc (by fun_prop) (fun z=>âŸ¨by positivity,le_rflâŸ©) hMeas
-  simp only [hsame]
-  simpa [A,p,B0,erare,actualExplicitMasterLocalOwnerRatioBaseWeightJan02] using h
-
-
-/-- Every retained first-basis/mark record is exactly one
-original numbered role in the same component. Role ordinal
-is preserved even when its two first sets are empty. -/
-theorem actualExplicitMasterFirstTraceMemJan02(anchor:Key)(Ïƒ:Signature)(p:GB)
-    (t:â„•Ã—BsÃ—Finset Mark):
-    tâˆˆactualExplicitMasterLocalFirstTraceJan02 anchor Ïƒ pâ†”
-      âˆƒi:Fin GlobalRoles.length,
-        actualOldPregraphIndexedRoleGasKey432 DMn.shape SLMn.shape mult Bset Kset O globalOrder iâˆˆÏƒ.membersâˆ§
-        t=(i.val,(p.1.2.1.2.2.2.2 i).1,(p.1.2.2 i).1):=by
-  classical
-  unfold actualExplicitMasterLocalFirstTraceJan02 actualExplicitLocalSourceProjectionJan02
-  simp only [List.mem_mergeSort,List.flatMap_map,Function.comp_def,List.mem_flatMap,List.mem_filter]
-  constructor
-  Â· rintro âŸ¨k,âŸ¨_,hkâŸ©,htâŸ©
-    have hi: tâˆˆ((List.finRange GlobalRoles.length).filterMap (fun i=>
-      if actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (GlobalRoles.get i)
-      then some (i.val,(p.1.2.1.2.2.2.2 i).1,(p.1.2.2 i).1) else none)):=ht
-    obtain âŸ¨i,_,hiâŸ©:=List.mem_filterMap.mp hi
-    split at hi
-    next h=>exact âŸ¨i,(actualOldPregraphIndexedRoleGasKey_unique432 DMn.shape SLMn.shape
-      mult Bset Kset O globalOrder i k h) â–¸ (by simpa using hk),Option.some.inj hi |>.symmâŸ©
-    next=>contradiction
-  Â· rintro âŸ¨i,hi,rflâŸ©
-    let k:=actualOldPregraphIndexedRoleGasKey432 DMn.shape SLMn.shape mult Bset Kset O globalOrder i
-    refine âŸ¨k,âŸ¨hAll k,by simpa using hiâŸ©,?_âŸ©
-    change _âˆˆ(List.finRange GlobalRoles.length).filterMap _
-    apply List.mem_filterMap.mpr
-    refine âŸ¨i,List.mem_finRange i,?_âŸ©
-    rw [if_pos (actualOldPregraphIndexedRoleGasKey_decode432 DMn.shape SLMn.shape mult Bset Kset O globalOrder i)]
-
-/- Insert in the exact original master namespace/context AFTER
-actualExplicitMasterFirstTraceMemJan02 (c56a357f534667ff041d03ffdd3becbdcb708e59).
-Imports ActualChronologicalConnectedFullBank432 and
-ActualOldFinalOutputFlagPredicateRead432 are required. SOURCE ONLY.
-
-The label still contains the actual component signature and local distinct
-trace; it is not quotiented by its coefficient or the union of marks.
-Integrability, pairwise disjoint first subsets and complete local population
-are the actual original receipts, not arbitrary assignments. -/
-
-def actualExplicitMasterLocalResolvedIntegralJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (odd:Markâ†’Bool)(out:Finset (SignedSlot NS)):â„‚:=
-  let A:=AÏƒ anchor Ïƒ
-  âˆ« z:A.usedâ†’â„,
-    actualExplicitMasterLocalWeightedAtJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut
-      (allClassMargins anchor Ïƒ ls) odd out z *
-      actualComplexDensity (actualHeldLocalPrecision A.w A.rows A.used y) Î² z
-
-/-- Literal trace-specific complete raw and explicit Z
-population. Distinct classes may have different outside
-completions, but one selected trace never requires their
-unrelated numerical coordinates. Its own actual endpoint
-color blocks remain complete. -/
-def actualExplicitMasterTraceRawJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ):Finset (Link N.val):=
-  Ïƒ.members.biUnion (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls)).keyRaw
-
-def actualExplicitMasterTraceZJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ):Finset Act:=
-  Ïƒ.members.biUnion (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls)).keyZ
-
-/-- Exact retained previous output-held numerical links for
-this actual resolved trace, from the FINAL pregraph window
-closure above. Theseâ€”not eliminated fine source readsâ€”become
-the next raw arguments. -/
-def actualExplicitMasterTraceHeldRegistryJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ):Finset (Link M.val):=
-  Ïƒ.members.biUnion (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls)).keyCoarse
-
-def actualExplicitMasterTraceUsedJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ):Finset Act:=
-  actualOldUsedColorSaturated432 wMaster
-    (actualExplicitMasterTraceRawJan02 anchor Ïƒ ls) (actualExplicitMasterTraceZJan02 anchor Ïƒ ls)
-
-theorem actualExplicitMasterTraceUsedSubsetJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ):
-    actualExplicitMasterTraceUsedJan02 anchor Ïƒ lsâŠ†(AÏƒ anchor Ïƒ).used:=by
-  classical
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-  intro i hi
-  unfold actualExplicitMasterTraceUsedJan02 at hi
-  rw [actualOldUsedColorSaturationMem432] at hi
-  rcases hi with hRaw|hZ
-  Â· obtain âŸ¨k,hk,hrâŸ©:=Finset.mem_biUnion.mp hRaw
-    apply actualOldComponent_raw_mem432
-    exact actualExplicitComponentRawIncludedJan02 DMn SLMn mult sites r Kset O
-      C.gaugeStep.L C.cutF globalOrder allGlobal GlobalTable anchor Ïƒ p k hp hk hr
-  Â· obtain âŸ¨q,hq,hlinkâŸ©:=hZ
-    obtain âŸ¨k,hk,hzâŸ©:=Finset.mem_biUnion.mp hq
-    have hclass:=actualExplicitComponentZIncludedJan02 DMn SLMn mult sites r Kset O
-      C.gaugeStep.L C.cutF globalOrder allGlobal GlobalTable wMaster baseGlobalZ anchor Ïƒ p k hp hk hz
-    apply actualOldComponent_Z_mem432
-    change iâˆˆactualExplicitGlobalMasterClassZJan02 anchor Ïƒ
-    unfold actualExplicitGlobalMasterClassZJan02 actualExplicitComponentZUnionJan02 at hclass âŠ¢
-    rw [actualOldUsedCoordinates_mem432] at hclass âŠ¢
-    simpa [â†hlink] using hclass
-
-def actualExplicitMasterTraceNestedUsedJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ):
-    Finset (AÏƒ anchor Ïƒ).used:=by
-  classical
-  exact Finset.univ.filter (fun i=>(i:Act)âˆˆactualExplicitMasterTraceUsedJan02 anchor Ïƒ ls)
-
-theorem actualExplicitMasterTraceNestedUsedMemJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)(i:(AÏƒ anchor Ïƒ).used):
-    iâˆˆactualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ lsâ†”
-      i.valâˆˆactualExplicitMasterTraceUsedJan02 anchor Ïƒ ls:=by
-  classical
-  simp [actualExplicitMasterTraceNestedUsedJan02]
-
-/-- The nested retained coordinates identify the EXACT
-trace-specific physical Act subtype. No outside root index. -/
-def actualExplicitMasterTraceNestedEquivJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ):
-    actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ lsâ‰ƒactualExplicitMasterTraceUsedJan02 anchor Ïƒ ls where
-  toFun i:=âŸ¨i.val.val,(actualExplicitMasterTraceNestedUsedMemJan02 anchor Ïƒ ls i.val).mp i.propertyâŸ©
-  invFun i:=âŸ¨âŸ¨i.val,actualExplicitMasterTraceUsedSubsetJan02 anchor Ïƒ ls i.propertyâŸ©,
-    (actualExplicitMasterTraceNestedUsedMemJan02 anchor Ïƒ ls _).mpr i.propertyâŸ©
-  left_inv i:=by apply Subtype.ext;apply Subtype.ext;rfl
-  right_inv i:=by apply Subtype.ext;rfl
-
-/-- Same actual raw physical values on every literal
-trace-own registered raw link when two larger class samples
-agree on the true retained trace coordinates. This does not
-identify their values on unrelated outside-completion links. -/
-theorem actualExplicitMasterTraceRawLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (e:Link N.val)(he:eâˆˆactualExplicitMasterTraceRawJan02 anchor Ïƒ ls):
-    (AÏƒ anchor Ïƒ).rawNative z e=(AÏƒ anchor Ïƒ).rawNative z' e:=by
-  unfold ActualOrdinaryHeldPhysicalCoordinates.rawNative
-  apply actualHeldNativeField_local
-  intro i hi
-  have ht:iâˆˆactualExplicitMasterTraceUsedJan02 anchor Ïƒ ls:=by
-    unfold actualExplicitMasterTraceUsedJan02
-    apply (actualOldUsedColorSaturationMem432 _ _ _ i).mpr
-    left
-    simpa [hi] using he
-  have hu:=actualExplicitMasterTraceUsedSubsetJan02 anchor Ïƒ ls ht
-  have hn:âŸ¨i,huâŸ©âˆˆactualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls:=
-    (actualExplicitMasterTraceNestedUsedMemJan02 anchor Ïƒ ls _).mpr ht
-  simpa [actualHeldCompletion,hu] using h âŸ¨âŸ¨i,huâŸ©,hnâŸ©
-
-/-- Each actual explicit Z operand (ratio endpoint or rare
-profile) is among exactly the same retained trace coordinates. -/
-theorem actualExplicitMasterTraceExplicitLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (i:Act)(hi:iâˆˆactualExplicitMasterTraceZJan02 anchor Ïƒ ls):
-    actualHeldCompletion (AÏƒ anchor Ïƒ).used z unused i=
-      actualHeldCompletion (AÏƒ anchor Ïƒ).used z' unused i:=by
-  have ht:iâˆˆactualExplicitMasterTraceUsedJan02 anchor Ïƒ ls:=by
-    unfold actualExplicitMasterTraceUsedJan02
-    exact (actualOldUsedColorSaturationMem432 _ _ _ i).mpr (Or.inr âŸ¨i,hi,rflâŸ©)
-  have hu:=actualExplicitMasterTraceUsedSubsetJan02 anchor Ïƒ ls ht
-  have hn:âŸ¨i,huâŸ©âˆˆactualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls:=
-    (actualExplicitMasterTraceNestedUsedMemJan02 anchor Ïƒ ls _).mpr ht
-  simpa [actualHeldCompletion,hu] using h âŸ¨âŸ¨i,huâŸ©,hnâŸ©
-
-/-- Actual selected ratio endpoints lie in this very trace's
-key Z roster, not merely somewhere in its larger class.
-Their original full ordered intermediate chain is unchanged. -/
-/- Insert in ActualExplicitTwoPhaseDirectProvenanceJan02 after
-actualExplicitMasterTraceExplicitLocalJan02, with existing
-MasterMandatory/global trace notations. Requires additional two
-mandatory packet inclusion snippets. Source-only. -/
-local notation "MasterMandCore"=>actualExplicitMasterMandatoryQueryCoreJan02
-  (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
-  (axialDecode:=axialDecode)(member:=member)(decode:=decode)(Î´F:=Î´F)(Î´Q:=Î´Q)(Cn:=Cn)
-  (anchorsTag:=anchorsTag)(covered:=covered)(pot:=pot)
-
-theorem actualExplicitMasterTraceOwnerKeyJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (o:Owner)(ho:oâˆˆactualExplicitMasterLocalOwnersJan02 anchor Ïƒ ls):
-    âˆƒ kâˆˆÏƒ.members,k.val=.inl o:=by
-  have hb:oâˆˆBset:=actualOldGammaFullOwners_subset432 sites r mult Kset O
-    C.gaugeStep.L C.cutF
-    (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls)).table.decorated
-    (actualExplicitMasterReboundComponentJan02 anchor Ïƒ ls) ho
-  let p:Bset:=âŸ¨o,hbâŸ©
-  let k:=actualOldGlobalFullOwnerGasKey432 sites r mult Kset O p
-  have hk:kâˆˆ(actualExplicitMasterReboundComponentJan02 anchor Ïƒ ls).val:=
-    (actualOldGammaFullOwnerMem432 sites r mult Kset O C.gaugeStep.L C.cutF
-      (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls)).table.decorated
-      (actualExplicitMasterReboundComponentJan02 anchor Ïƒ ls) p).mp ho
-  rw [actualExplicitMasterReboundMembersJan02 anchor Ïƒ ls] at hk
-  exact âŸ¨k,hk,rflâŸ©
-
-theorem actualExplicitMasterTraceOwnerRawZJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (o:Owner)(ho:oâˆˆactualExplicitMasterLocalOwnersJan02 anchor Ïƒ ls):
-    (MasterMandatory o).rawâŠ†actualExplicitMasterTraceRawJan02 anchor Ïƒ ls âˆ§
-    (MasterMandatory o).zâŠ†actualExplicitMasterTraceZJan02 anchor Ïƒ ls:=by
-  classical
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-  have ha:=(Finset.mem_filter.mp hp).2.1
-  obtain âŸ¨k,hk,hkoâŸ©:=actualExplicitMasterTraceOwnerKeyJan02 anchor Ïƒ ls o ho
-  have hr:(MasterMandatory o).rawâŠ†(GlobalTable p).keyRaw k:=by
-    unfold actualExplicitTrueGlobalMasterRecordJan02
-    apply actualExplicitCompleteGlobalMandatoryRawJan02
-    Â· exact hko
-    Â· exact ha
-  have hz:(MasterMandatory o).zâŠ†(GlobalTable p).keyZ k:=by
-    unfold actualExplicitTrueGlobalMasterRecordJan02
-    apply actualExplicitCompleteGlobalMandatoryZJan02
-    Â· exact hko
-    Â· exact ha
-  exact âŸ¨fun e he=>Finset.mem_biUnion.mpr âŸ¨k,hk,hr heâŸ©,
-    fun i hi=>Finset.mem_biUnion.mpr âŸ¨k,hk,hz hiâŸ©âŸ©
-
-/-- Each actual mandatory raw-energy structural packet, affine
-current standardized endpoints, or profile/likelihood test is
-in the SAME trace's own retained Used. This is not class-wide. -/
-theorem actualExplicitMasterTraceMandatoryQueryRawZJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (o:Owner)(ho:oâˆˆactualExplicitMasterLocalOwnersJan02 anchor Ïƒ ls)
-    (q:PhysicalMandatory (F:=F)(B:=Bf)(C:=Cc)(K0:=RegisteredComplement M.val)
-      (De:=Link N.val)(Tag:=ActualOldReverseLikelihoodKey432 M.val)
-      (Pr:=ActualOldOwnerProfileKey432 F Bf N.val) OG.selected)
-    (hq:qâˆˆoriginalFullMandatoryQueries851 OG.sites OG.r OG.kind OG.anchors o):
-    (MasterMandCore q).rawâŠ†actualExplicitMasterTraceRawJan02 anchor Ïƒ ls âˆ§
-    (MasterMandCore q).zâŠ†actualExplicitMasterTraceZJan02 anchor Ïƒ ls:=by
-  have hO:=actualExplicitMasterTraceOwnerRawZJan02 anchor Ïƒ ls o ho
-  have hQ:=actualExplicitMasterMandatoryQueryInOwnerJan02
-    (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
-    (axialDecode:=axialDecode)(member:=member)(decode:=decode)(Î´F:=Î´F)(Î´Q:=Î´Q)(Cn:=Cn)
-    (anchorsTag:=anchorsTag)(covered:=covered)(pot:=pot)(mandatoryExtra:=mandatoryExtra) o q hq
-  exact âŸ¨hQ.1.trans hO.1,hQ.2.1.trans hO.2âŸ©
-
-theorem actualExplicitMasterTraceRatioEndsJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (g:actualExplicitGlobalMasterLocalRatiosJan02 Ïƒ):
-    (ratioEndpoints (actualExplicitGlobalMasterLocalRatioLabJan02 Ïƒ g)).toFinsetâŠ†
-      actualExplicitMasterTraceZJan02 anchor Ïƒ ls:=by
-  classical
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-  have ha:=(Finset.mem_filter.mp hp).2.1
-  let q:O:=âŸ¨globalRatioKey g.val,hGlobalR g.valâŸ©
-  let k:=actualOldCurrentOptionalGasKey432 sites r mult Kset O q
-  have hk:kâˆˆÏƒ.members:=actualExplicitGlobalMasterLocalRatioKeyMemJan02 Ïƒ g
-  have hticket:globalTicket.val q=.ratio g.val:=globalTicket.property g.val
-  have h1:(ratioEndpoints (globalLab g.val)).toFinsetâŠ†(MasterOptional q.val).z:=
-    (actualExplicitMasterGlobalRatioPacketEndsJan02
-      (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
-      (axialDecode:=axialDecode)(member:=member)(decode:=decode)(Î´F:=Î´F)(Î´Q:=Î´Q)(Cn:=Cn)
-      (anchorsTag:=anchorsTag)(covered:=covered)(lab:=globalLab)(stages:=stages)(pot:=pot)(extra:=globalExtra)
-      (O:=O)(globalTicket:=globalTicket.val) globalDefaultArgs q g.val hticket).trans
-      (actualExplicitMasterOptionalBaseZSubJan02 q.val)
-  have h2:(MasterOptional q.val).zâŠ†(GlobalTable p).keyZ k:=by
-    unfold actualExplicitTrueGlobalMasterRecordJan02
-    apply actualExplicitCompleteGlobalOptionalZJan02
-    Â· rfl
-    Â· exact ha
-  intro i hi
-  exact Finset.mem_biUnion.mpr âŸ¨k,hk,h2 (h1 hi)âŸ©
-
-/-- Exact ratio factor is constant on the outside trace
-coordinates. The original full Gram/j/window and every
-quadratic intermediate coordinate is kept fixed. -/
-theorem actualExplicitMasterTraceRatioLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (g:actualExplicitGlobalMasterLocalRatiosJan02 Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val):
-    actualExplicitMasterLocalRatioMayerJan02 anchor Ïƒ ls g z=
-      actualExplicitMasterLocalRatioMayerJan02 anchor Ïƒ ls g z':=by
-  let A:=AÏƒ anchor Ïƒ
-  let lab:=actualOldOneUsedRatioLabels432 A (actualExplicitGlobalMasterLocalRatioLabJan02 Ïƒ)
-    (actualExplicitMasterLocalRatioUsedJan02 anchor Ïƒ ls)
-  have he:âˆ€iâˆˆratioEndpoints (lab g),z i=z' i:=by
-    intro i hi
-    have hv:i.valâˆˆratioEndpoints (actualExplicitGlobalMasterLocalRatioLabJan02 Ïƒ g):=by
-      rw [â†actualOldRatioRestrictEndpoints432 A.used _ (actualExplicitMasterLocalRatioUsedJan02 anchor Ïƒ ls g)]
-      exact List.mem_map.mpr âŸ¨i,hi,rflâŸ©
-    have hz:=actualExplicitMasterTraceRatioEndsJan02 anchor Ïƒ ls g (List.mem_toFinset.mpr hv)
-    have ht:i.valâˆˆactualExplicitMasterTraceUsedJan02 anchor Ïƒ ls:=by
-      unfold actualExplicitMasterTraceUsedJan02
-      exact (actualOldUsedColorSaturationMem432 _ _ _ i.val).mpr (Or.inr âŸ¨i.val,hz,rflâŸ©)
-    exact h âŸ¨i,(actualExplicitMasterTraceNestedUsedMemJan02 anchor Ïƒ ls i).mpr htâŸ©
-  unfold actualExplicitMasterLocalRatioMayerJan02 actualOldOneUsedRatioMayer432 selectedRatioMayer ratioExponent
-  have hmap:((ratioEndpoints (lab g)).map fun i=>(z i:â„‚))=
-      ((ratioEndpoints (lab g)).map fun i=>(z' i:â„‚)):=by
-    apply List.map_congr_left
-    intro i hi
-    rw [he i hi]
-  rw [hmap]
-
-/-- Every physical link in the actual saturated trace has
-the same standardized whole-color radius under two agreeing
-class fills. Thus both the hard/int/rare scalar profiles
-can use the exact local coordinates without extra Gaussian
-draws. -/
-theorem actualExplicitMasterTraceNoiseRadiusLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (e:Link N.val)
-    (he:eâˆˆactualExplicitMasterTraceRawJan02 anchor Ïƒ lsâˆ¨
-      âˆƒjâˆˆactualExplicitMasterTraceZJan02 anchor Ïƒ ls,(wMaster.loc j).1=e):
-    actualOldOccupiedUsedNoiseRadius432 (AÏƒ anchor Ïƒ) z e=
-      actualOldOccupiedUsedNoiseRadius432 (AÏƒ anchor Ïƒ) z' e:=by
-  unfold actualOldOccupiedUsedNoiseRadius432
-  congr 1
-  apply Finset.sum_congr rfl
-  intro i _
-  by_cases hi:(wMaster.loc i.val).1=e
-  Â· have ht:i.valâˆˆactualExplicitMasterTraceUsedJan02 anchor Ïƒ ls:=by
-      unfold actualExplicitMasterTraceUsedJan02
-      apply (actualOldUsedColorSaturationMem432 _ _ _ i.val).mpr
-      simpa [hi] using he
-    have hz:=h âŸ¨i,(actualExplicitMasterTraceNestedUsedMemJan02 anchor Ïƒ ls i).mpr htâŸ©
-    simp [hi,hz]
-  Â· simp [hi]
-
-/-- The original selected trace's prior packet raw read
-survives the color-orbit union in the same actual key. -/
-theorem actualExplicitMasterOriginalPriorRawJan02(p:GB)(k:Key):
-    (MasterPriorOf p k).rawâŠ†(MasterPriorOrbitOf p k).raw:=by
-  classical
-  split
-  Â· exact Finset.subset_union_left.trans Finset.subset_union_left
-  Â· exact Finset.subset_union_left
-
-theorem actualExplicitMasterTracePriorPacketRawJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (k:Key)(hk:kâˆˆÏƒ.members):
-    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-    (MasterPriorOf p k).rawâŠ†actualExplicitMasterTraceRawJan02 anchor Ïƒ ls:=by
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-  have hs:(MasterPriorOrbitOf p k).rawâŠ†(GlobalTable p).keyRaw k:=by
-    unfold actualExplicitTrueGlobalMasterRecordJan02
-    apply Finset.Subset.trans Finset.subset_union_left
-    apply actualExplicitCompleteGlobalPriorRawJan02
-    exact (Finset.mem_filter.mp hp).2.1
-  intro l hl
-  exact Finset.mem_biUnion.mpr âŸ¨k,hk,hs (actualExplicitMasterOriginalPriorRawJan02 p k hl)âŸ©
-
-theorem actualExplicitMasterTraceEGuardRawJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (e:Copy)(he:eâˆˆactualExplicitMasterSelectedEJan02 Ïƒ):
-    let R:=actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls
-    actualOldOccupiedIncomingGoodReads432 (R.ESupport e)âˆªR.Ehard eâŠ†
-      actualExplicitMasterTraceRawJan02 anchor Ïƒ ls:=by
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  obtain âŸ¨k,hk,hroleâŸ©:=(Finset.mem_filter.mp he).2
-  have h0:ActualExplicitPriorGuardRecipeJan02.EGateRaw (fun e:E=>mult (.inl e))
-      (MasterRecipeOf p) eâŠ†(MasterPriorOf p k).raw:=by
-    apply actualExplicitGlobalPriorGuardERawJan02
-    exact hrole
-  have hh:=h0.trans (actualExplicitMasterTracePriorPacketRawJan02 anchor Ïƒ ls k hk)
-  simpa [p,actualExplicitMasterCertifiedLocalGuardJan02,certifySelectedPriorGuardJan02,
-    actualLocalNumericRecipeJan02,he,ActualExplicitPriorGuardRecipeJan02.EGateRaw] using hh
-
-theorem actualExplicitMasterTraceKGuardRawJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (q:K)(hq:qâˆˆactualExplicitMasterSelectedKJan02 Ïƒ):
-    let R:=actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls
-    actualOldOccupiedIncomingGoodReads432 (R.KSupport q\R.KFlags q)âˆª
-      actualOldOccupiedIncomingGoodReads432 (R.KFlags q)âˆªR.Khard qâŠ†
-      actualExplicitMasterTraceRawJan02 anchor Ïƒ ls:=by
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  obtain âŸ¨k,hk,hroleâŸ©:=(Finset.mem_filter.mp hq).2
-  have h0:ActualExplicitPriorGuardRecipeJan02.KGateRaw (fun e:E=>mult (.inl e))
-      (MasterRecipeOf p) qâŠ†(MasterPriorOf p k).raw:=by
-    apply actualExplicitGlobalPriorGuardKRawJan02
-    exact hrole
-  have hh:=h0.trans (actualExplicitMasterTracePriorPacketRawJan02 anchor Ïƒ ls k hk)
-  simpa [p,actualExplicitMasterCertifiedLocalGuardJan02,certifySelectedPriorGuardJan02,
-    actualLocalNumericRecipeJan02,hq,ActualExplicitPriorGuardRecipeJan02.KGateRaw] using hh
-
-/-- Same trace, same actual physical held radius on a true
-registered raw link. This is a statement about the original
-selected mean+gZ field, not merely its raw plaquette. -/
-theorem actualExplicitMasterTraceHeldRadiusLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (e:Link N.val)(he:eâˆˆactualExplicitMasterTraceRawJan02 anchor Ïƒ ls):
-    actualOldOccupiedHeldPhysicalRadius432 (AÏƒ anchor Ïƒ) z e=
-      actualOldOccupiedHeldPhysicalRadius432 (AÏƒ anchor Ïƒ) z' e:=by
-  unfold actualOldOccupiedHeldPhysicalRadius432
-  congr 1
-  apply Finset.sum_congr rfl
-  intro ca _
-  congr 1
-  by_cases hi:âˆƒi:Act,wMaster.loc i=(e,ca)
-  Â· obtain âŸ¨i,hiâŸ©:=hi
-    have ht:iâˆˆactualExplicitMasterTraceUsedJan02 anchor Ïƒ ls:=by
-      unfold actualExplicitMasterTraceUsedJan02
-      apply (actualOldUsedColorSaturationMem432 _ _ _ i).mpr
-      left
-      simpa [hi] using he
-    have hu:=actualExplicitMasterTraceUsedSubsetJan02 anchor Ïƒ ls ht
-    have hn:âŸ¨i,huâŸ©âˆˆactualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls:=
-      (actualExplicitMasterTraceNestedUsedMemJan02 anchor Ïƒ ls _).mpr ht
-    rw [â†hi,actualHeldCoordinate_at,actualHeldCoordinate_at]
-    simp [actualHeldCompletion,hu,h âŸ¨âŸ¨i,huâŸ©,hnâŸ©]
-  Â· simp [actualHeldCoordinate,hi]
-
-/-- The true selected post hard source is not inferred from
-class-wide Used. Each original long/failed role contributes its
-literal raw arguments to this resolved trace itself. -/
-theorem actualExplicitMasterTracePostHardRawJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (k:Key)(hk:kâˆˆÏƒ.members):
-    actualExplicitMasterPostRawHardArgumentsJan02 kâŠ†actualExplicitMasterTraceRawJan02 anchor Ïƒ ls:=by
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-  intro e he
-  have h0:eâˆˆ(GlobalTable p).keyRaw k:=by
-    unfold actualExplicitTrueGlobalMasterRecordJan02
-    apply actualExplicitCompleteGlobalSuppliedRawJan02
-    Â· exact Finset.mem_union_right _ he
-    Â· exact (Finset.mem_filter.mp hp).2.1
-  exact Finset.mem_biUnion.mpr âŸ¨k,hk,h0âŸ©
-
-theorem actualExplicitMasterTracePostHardLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (k:Key)(hk:kâˆˆÏƒ.members):
-    actualExplicitMasterPostHardProfileJan02 anchor Ïƒ (postKey k) z=
-      actualExplicitMasterPostHardProfileJan02 anchor Ïƒ (postKey k) z':=by
-  unfold actualExplicitMasterPostHardProfileJan02 actualOldOccupiedHardProduct432
-  apply Finset.prod_congr rfl
-  intro e he
-  rw [actualExplicitMasterTraceHeldRadiusLocalJan02 anchor Ïƒ ls z z' h e
-    (actualExplicitMasterTracePostHardRawJan02 anchor Ïƒ ls k hk he)]
-
-/-- The same resolved trace, not an arbitrary enlarged chart,
-contains every fine coordinate of a genuine protected post
-role's physical radial argument. -/
-theorem actualExplicitMasterTracePostProtectedFineJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (k:Key)(hk:kâˆˆÏƒ.members)(hs:actualExplicitMasterPostLengthEligibleJan02 k=true):
-    (actualExplicitMasterPostHullRoleJan02 (postKey k)).fineâŠ†
-      actualExplicitMasterTraceRawJan02 anchor Ïƒ ls:=by
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-  intro e he
-  have hr:ActualOldPhysicalRead432.raw eâˆˆactualExplicitMasterPostProtectedReadsJan02 k:=
-    List.mem_append_left _ (actualCorrectedPostFineArgsReadJan02 C.gaugeStep.L
-      (actualExplicitMasterPostHullRoleJan02 (postKey k))
-      (actualExplicitMasterPostExteriorSitesRoleJan02 (postKey k)) e he)
-  have h0:eâˆˆ(GlobalTable p).keyRaw k:=by
-    unfold actualExplicitTrueGlobalMasterRecordJan02
-    apply actualExplicitCompleteGlobalRawTokenJan02
-    Â· simp only [List.mem_append]
-      simp [hs,hr,List.mem_append]
-    Â· exact (Finset.mem_filter.mp hp).2.1
-  exact Finset.mem_biUnion.mpr âŸ¨k,hk,h0âŸ©
-
-/-- The actual held vector, not just its norm, is identical
-under same resolved-trace coordinates on a registered raw link. -/
-theorem actualExplicitMasterTraceHeldVectorLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (e:Link N.val)(he:eâˆˆactualExplicitMasterTraceRawJan02 anchor Ïƒ ls)(ca:Fin 3):
-    actualCOuterHeldA (AÏƒ anchor Ïƒ) z (e,ca)=actualCOuterHeldA (AÏƒ anchor Ïƒ) z' (e,ca):=by
-  unfold actualCOuterHeldA
-  by_cases hi:âˆƒi:Act,wMaster.loc i=(e,ca)
-  Â· obtain âŸ¨i,hiâŸ©:=hi
-    have ht:iâˆˆactualExplicitMasterTraceUsedJan02 anchor Ïƒ ls:=by
-      unfold actualExplicitMasterTraceUsedJan02
-      apply (actualOldUsedColorSaturationMem432 _ _ _ i).mpr
-      left
-      simpa [hi] using he
-    have hu:=actualExplicitMasterTraceUsedSubsetJan02 anchor Ïƒ ls ht
-    have hn:âŸ¨i,huâŸ©âˆˆactualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls:=
-      (actualExplicitMasterTraceNestedUsedMemJan02 anchor Ïƒ ls _).mpr ht
-    rw [â†hi,actualHeldCoordinate_at,actualHeldCoordinate_at]
-    simp [actualHeldCompletion,hu,h âŸ¨âŸ¨i,huâŸ©,hnâŸ©]
-  Â· simp [actualHeldCoordinate,hi]
-
-theorem actualExplicitMasterTraceHeldVectorRawOrZLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (e:Link N.val)(he:eâˆˆactualExplicitMasterTraceRawJan02 anchor Ïƒ lsâˆ¨
-      âˆƒjâˆˆactualExplicitMasterTraceZJan02 anchor Ïƒ ls,(wMaster.loc j).1=e)(ca:Fin 3):
-    actualCOuterHeldA (AÏƒ anchor Ïƒ) z (e,ca)=actualCOuterHeldA (AÏƒ anchor Ïƒ) z' (e,ca):=by
-  unfold actualCOuterHeldA
-  by_cases hi:âˆƒi:Act,wMaster.loc i=(e,ca)
-  Â· obtain âŸ¨i,hiâŸ©:=hi
-    have ht:iâˆˆactualExplicitMasterTraceUsedJan02 anchor Ïƒ ls:=by
-      unfold actualExplicitMasterTraceUsedJan02
-      apply (actualOldUsedColorSaturationMem432 _ _ _ i).mpr
-      rcases he with he|âŸ¨j,hj,hjEâŸ©
-      Â· left
-        simpa [hi] using he
-      Â· right
-        exact âŸ¨j,hj,by simpa [hi] using hjEâŸ©
-    have hu:=actualExplicitMasterTraceUsedSubsetJan02 anchor Ïƒ ls ht
-    have hn:âŸ¨i,huâŸ©âˆˆactualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls:=
-      (actualExplicitMasterTraceNestedUsedMemJan02 anchor Ïƒ ls _).mpr ht
-    rw [â†hi,actualHeldCoordinate_at,actualHeldCoordinate_at]
-    simp [actualHeldCompletion,hu,h âŸ¨âŸ¨i,huâŸ©,hnâŸ©]
-  Â· simp [actualHeldCoordinate,hi]
-
-theorem actualExplicitMasterTraceHeldRadiusRawOrZLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (e:Link N.val)(he:eâˆˆactualExplicitMasterTraceRawJan02 anchor Ïƒ lsâˆ¨
-      âˆƒjâˆˆactualExplicitMasterTraceZJan02 anchor Ïƒ ls,(wMaster.loc j).1=e):
-    actualOldOccupiedHeldPhysicalRadius432 (AÏƒ anchor Ïƒ) z e=
-      actualOldOccupiedHeldPhysicalRadius432 (AÏƒ anchor Ïƒ) z' e:=by
-  unfold actualOldOccupiedHeldPhysicalRadius432
-  congr 1
-  apply Finset.sum_congr rfl
-  intro ca _
-  congr 1
-  exact actualExplicitMasterTraceHeldVectorRawOrZLocalJan02 anchor Ïƒ ls z z' h e he ca
-
-theorem actualExplicitMasterTraceShortCoordinateLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (localRows:Finset (ActualOldAllChannelInputRow432 N M))
-    (e:Link N.val)(he:eâˆˆactualExplicitMasterTraceRawJan02 anchor Ïƒ lsâˆ¨
-      âˆƒjâˆˆactualExplicitMasterTraceZJan02 anchor Ïƒ ls,(wMaster.loc j).1=e)(ca:Fin 3):
-    let A:=AÏƒ anchor Ïƒ
-    let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
-    actualCorrectedShortAffineCoordinateJan02 A Dcopy OG.selected localRows z (e,ca)=
-      actualCorrectedShortAffineCoordinateJan02 A Dcopy OG.selected localRows z' (e,ca):=by
-  dsimp only
-  unfold actualCorrectedShortAffineCoordinateJan02
-  by_cases hi:âˆƒi:Act,wMaster.loc i=(e,ca)
-  Â· obtain âŸ¨i,hiâŸ©:=hi
-    have ht:iâˆˆactualExplicitMasterTraceUsedJan02 anchor Ïƒ ls:=by
-      unfold actualExplicitMasterTraceUsedJan02
-      apply (actualOldUsedColorSaturationMem432 _ _ _ i).mpr
-      rcases he with he|âŸ¨j,hj,hjEâŸ©
-      Â· left
-        simpa [hi] using he
-      Â· right
-        exact âŸ¨j,hj,by simpa [hi] using hjEâŸ©
-    have hu:=actualExplicitMasterTraceUsedSubsetJan02 anchor Ïƒ ls ht
-    have hn:âŸ¨i,huâŸ©âˆˆactualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls:=
-      (actualExplicitMasterTraceNestedUsedMemJan02 anchor Ïƒ ls _).mpr ht
-    rw [â†hi,actualHeldCoordinate_at,actualHeldCoordinate_at]
-    simp [actualHeldCompletion,hu,h âŸ¨âŸ¨i,huâŸ©,hnâŸ©]
-  Â· simp [actualHeldCoordinate,hi]
-
-theorem actualExplicitMasterTraceShortNativeFieldLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (localRows:Finset (ActualOldAllChannelInputRow432 N M))
-    (e:Link N.val)(he:eâˆˆactualExplicitMasterTraceRawJan02 anchor Ïƒ ls):
-    let A:=AÏƒ anchor Ïƒ
-    let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
-    actualCorrectedShortAffineNativeFieldJan02 A Dcopy OG.selected localRows UF A.frozen z e=
-      actualCorrectedShortAffineNativeFieldJan02 A Dcopy OG.selected localRows UF A.frozen z' e:=by
-  dsimp only
-  unfold actualCorrectedShortAffineNativeFieldJan02
-  apply actualHeldNativeField_local
-  intro i hi
-  have ht:iâˆˆactualExplicitMasterTraceUsedJan02 anchor Ïƒ ls:=by
-    unfold actualExplicitMasterTraceUsedJan02
-    apply (actualOldUsedColorSaturationMem432 _ _ _ i).mpr
-    left
-    simpa [hi] using he
-  have hu:=actualExplicitMasterTraceUsedSubsetJan02 anchor Ïƒ ls ht
-  have hn:âŸ¨i,huâŸ©âˆˆactualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls:=
-    (actualExplicitMasterTraceNestedUsedMemJan02 anchor Ïƒ ls _).mpr ht
-  simpa [actualHeldCompletion,hu] using h âŸ¨âŸ¨i,huâŸ©,hnâŸ©
-
-/-- Analytic short radius is computed with the actual same
-fixed corrected fAN, not the masked physical f or a second z.
-Complete trace coordinate equality works on that exact row
-bank as well. -/
-theorem actualExplicitMasterTraceShortRadiusLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (localRows:Finset (ActualOldAllChannelInputRow432 N M))
-    (e:Link N.val)(he:eâˆˆactualExplicitMasterTraceRawJan02 anchor Ïƒ lsâˆ¨
-      âˆƒjâˆˆactualExplicitMasterTraceZJan02 anchor Ïƒ ls,(wMaster.loc j).1=e):
-    let A:=AÏƒ anchor Ïƒ
-    let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
-    actualCorrectedShortAffineRadiusJan02 A Dcopy OG.selected localRows z e=
-      actualCorrectedShortAffineRadiusJan02 A Dcopy OG.selected localRows z' e:=by
-  dsimp only
-  unfold actualCorrectedShortAffineRadiusJan02
-  congr 1
-  apply Finset.sum_congr rfl
-  intro c _
-  rw [actualExplicitMasterTraceShortCoordinateLocalJan02 anchor Ïƒ ls z z' h localRows e he c]
-
-theorem actualExplicitMasterTraceShortProfileLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (localRows:Finset (ActualOldAllChannelInputRow432 N M))
-    (g:Site M.valâ†’SU2)(ces:List (Link M.val))(fes:List (Link N.val))
-    (hargs:âˆ€eâˆˆfes,activeMaster e=trueâ†’eâˆˆactualExplicitMasterTraceRawJan02 anchor Ïƒ lsâˆ¨
-      âˆƒjâˆˆactualExplicitMasterTraceZJan02 anchor Ïƒ ls,(wMaster.loc j).1=e):
-    let A:=AÏƒ anchor Ïƒ
-    let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
-    actualCorrectedShortAffineProfileJan02 A Dcopy OG.selected localRows V g Ï‡Out
-      (actualCOuterRadius CLout dOut r v) activeMaster ces fes z=
-    actualCorrectedShortAffineProfileJan02 A Dcopy OG.selected localRows V g Ï‡Out
-      (actualCOuterRadius CLout dOut r v) activeMaster ces fes z':=by
-  dsimp only
-  unfold actualCorrectedShortAffineProfileJan02
-  congr 1
-  congr 1
-  apply List.map_congr_left
-  intro e he
-  by_cases ha:activeMaster e=true
-  Â· simp only [ha,if_true]
-    rw [actualExplicitMasterTraceShortRadiusLocalJan02 anchor Ïƒ ls z z' h localRows e (hargs e he ha)]
-  Â· simp [ha]
-
-/-- On a length-eligible selected actual post role, original
-axial coarse profile arguments are fixed by V; the rotated
-fine vectors depend only on this trace's true active coordinates.
-The positive coarse chart gate is unchanged. -/
-theorem actualExplicitMasterTracePostOuterLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (k:Key)(hk:kâˆˆÏƒ.members)(hs:actualExplicitMasterPostLengthEligibleJan02 k=true):
-    actualExplicitMasterPostOuterProfileJan02 anchor Ïƒ (postKey k) z=
-      actualExplicitMasterPostOuterProfileJan02 anchor Ïƒ (postKey k) z':=by
-  unfold actualExplicitMasterPostOuterProfileJan02 actualCOuterProductDirect
-  split
-  Â· congr 1
-    apply List.map_congr_left
-    intro a ha
-    have hA:âˆ€c,actualCOuterArgumentValue (AÏƒ anchor Ïƒ)
-        (actualExplicitMasterPostHullRoleJan02 (postKey k)) C.gaugeStep.L V z a c=
-      actualCOuterArgumentValue (AÏƒ anchor Ïƒ)
-        (actualExplicitMasterPostHullRoleJan02 (postKey k)) C.gaugeStep.L V z' a c:=by
-      intro c
-      cases a with
-      | coarse e=>rfl
-      | fine e=>
-        have he:eâˆˆ(actualExplicitMasterPostHullRoleJan02 (postKey k)).fine:=by
-          simpa [actualCorrectedPostFreshArgsJan02,actualCFreshOuterArguments] using ha
-        unfold actualCOuterArgumentValue actualCOuterRotatedFineA
-        apply Finset.sum_congr rfl
-        intro d _
-        rw [actualExplicitMasterTraceHeldVectorLocalJan02 anchor Ïƒ ls z z' h e
-          (actualExplicitMasterTracePostProtectedFineJan02 anchor Ïƒ ls k hk hs he) d]
-    have hn:actualCOuterArgumentNorm (AÏƒ anchor Ïƒ)
-        (actualExplicitMasterPostHullRoleJan02 (postKey k)) C.gaugeStep.L V z a=
-      actualCOuterArgumentNorm (AÏƒ anchor Ïƒ)
-        (actualExplicitMasterPostHullRoleJan02 (postKey k)) C.gaugeStep.L V z' a:=by
-      unfold actualCOuterArgumentNorm
-      simp only [hA]
-    rw [hn]
-  Â· rfl
-
-/-- Actual optional key raw packet is contained in the exact
-resolved representative's own physical trace, not merely its
-larger class. -/
-theorem actualExplicitMasterTraceOptionalRawJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)(q:O)
-    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qâˆˆÏƒ.members):
-    (MasterOptional q.val).rawâŠ†actualExplicitMasterTraceRawJan02 anchor Ïƒ ls:=by
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-  let k:=actualOldCurrentOptionalGasKey432 sites r mult Kset O q
-  have h0:(MasterOptional q.val).rawâŠ†(GlobalTable p).keyRaw k:=by
-    unfold actualExplicitTrueGlobalMasterRecordJan02
-    apply actualExplicitCompleteGlobalOptionalRawJan02
-    Â· rfl
-    Â· exact (Finset.mem_filter.mp hp).2.1
-  intro e he
-  exact Finset.mem_biUnion.mpr âŸ¨k,hk,h0 heâŸ©
-
-theorem actualExplicitMasterTraceOptionalZJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)(q:O)
-    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qâˆˆÏƒ.members):
-    (MasterOptional q.val).zâŠ†actualExplicitMasterTraceZJan02 anchor Ïƒ ls:=by
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-  let k:=actualOldCurrentOptionalGasKey432 sites r mult Kset O q
-  have h0:(MasterOptional q.val).zâŠ†(GlobalTable p).keyZ k:=by
-    unfold actualExplicitTrueGlobalMasterRecordJan02
-    apply actualExplicitCompleteGlobalOptionalZJan02
-    Â· rfl
-    Â· exact (Finset.mem_filter.mp hp).2.1
-  intro i hi
-  exact Finset.mem_biUnion.mpr âŸ¨k,hk,h0 hiâŸ©
-
-theorem actualExplicitMasterTracePacketFineArgsJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)(q:O)
-    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qâˆˆÏƒ.members)
-    (P:Packet)(hr:P.rawâŠ†(MasterOptional q.val).raw)(hz:P.zâŠ†(MasterOptional q.val).z)
-    (e:Link N.val)(he:eâˆˆactualCorrectedProfileFineArgsJan02 wMaster activeMaster P):
-    eâˆˆactualExplicitMasterTraceRawJan02 anchor Ïƒ lsâˆ¨
-      âˆƒjâˆˆactualExplicitMasterTraceZJan02 anchor Ïƒ ls,(wMaster.loc j).1=e:=by
-  unfold actualCorrectedProfileFineArgsJan02 at he
-  rcases Finset.mem_union.mp he with he|he
-  Â· exact Or.inl (actualExplicitMasterTraceOptionalRawJan02 anchor Ïƒ ls q hk (hr (Finset.mem_filter.mp he).1))
-  Â· obtain âŸ¨j,hj,hjeâŸ©:=Finset.mem_image.mp he
-    exact Or.inr âŸ¨j,actualExplicitMasterTraceOptionalZJan02 anchor Ïƒ ls q hk (hz hj),hjeâŸ©
-
-theorem actualExplicitMasterTraceCRawJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (q:O)(c0:CKey)(hc:CkeyOfOptional q.val=some c0)
-    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qâˆˆÏƒ.members):
-    (Cdeclared c0).rawReadsâŠ†actualExplicitMasterTraceRawJan02 anchor Ïƒ ls:=by
-  have h0:(Cdeclared c0).rawReadsâŠ†(MasterOptional q.val).raw:=by
-    unfold actualExplicitMasterOptionalWithCJan02
-    rw [hc]
-    exact (Finset.subset_union_right: (Cdeclared c0).rawReadsâŠ†
-      (Cpre c0).rawâˆª(Cdeclared c0).rawReads).trans Finset.subset_union_right
-  exact h0.trans (actualExplicitMasterTraceOptionalRawJan02 anchor Ïƒ ls q hk)
-
-theorem actualExplicitMasterTraceCProtectedFineJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (q:O)(c0:CKey)(hc:CkeyOfOptional q.val=some c0)
-    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qâˆˆÏƒ.members):
-    (Chull c0).fineâŠ†actualExplicitMasterTraceRawJan02 anchor Ïƒ ls:=
-  ((Cdeclared c0).canonicalIn.trans (Cdeclared c0).numericalIn).trans
-    (actualExplicitMasterTraceCRawJan02 anchor Ïƒ ls q c0 hc hk)
-
-/-- Protected C worker is total on all links: the only z-dependent
-fine vectors belong to its exact literal numerical hull. The common
-axial coarse field, frame and positive gate depend on fixed V alone. -/
-theorem actualExplicitMasterTraceCProtectedLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (q:O)(c0:CKey)(hc:CkeyOfOptional q.val=some c0)
-    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qâˆˆÏƒ.members)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val):
-    actualCProtectedShortExponent (AÏƒ anchor Ïƒ) (Chull c0) C.gaugeStep.L V
-      (Crecord c0) Î² (actualCFreshProtectedProfileArgs (AÏƒ anchor Ïƒ) (Chull c0))
-      (fun u=>Ï‡Out (u^2)) (actualCOuterRadius CLout dOut r v) z=
-    actualCProtectedShortExponent (AÏƒ anchor Ïƒ) (Chull c0) C.gaugeStep.L V
-      (Crecord c0) Î² (actualCFreshProtectedProfileArgs (AÏƒ anchor Ïƒ) (Chull c0))
-      (fun u=>Ï‡Out (u^2)) (actualCOuterRadius CLout dOut r v) z':=by
-  let A:=AÏƒ anchor Ïƒ
-  let C0:=Chull c0
-  have hF:âˆ€eâˆˆC0.fine,âˆ€c,actualCOuterRotatedFineA A C0 C.gaugeStep.L V z e c=
-      actualCOuterRotatedFineA A C0 C.gaugeStep.L V z' e c:=by
-    intro e he c
-    unfold actualCOuterRotatedFineA
-    apply Finset.sum_congr rfl
-    intro d _
-    rw [actualExplicitMasterTraceHeldVectorLocalJan02 anchor Ïƒ ls z z' h e
-      (actualExplicitMasterTraceCProtectedFineJan02 anchor Ïƒ ls q c0 hc hk he) d]
-  have hNative:actualCOuterFilledFine A C0 C.gaugeStep.L V z=
-      actualCOuterFilledFine A C0 C.gaugeStep.L V z':=by
-    funext e
-    unfold actualCOuterFilledFine
-    by_cases he:eâˆˆC0.fine
-    Â· simp [he,hF e he]
-    Â· simp [he]
-  have hOut:actualCOuterProductDirect A C0 C.gaugeStep.L V
-      (actualCFreshProtectedProfileArgs A C0).args (fun u=>Ï‡Out (u^2)) (actualCOuterRadius CLout dOut r v) z=
-    actualCOuterProductDirect A C0 C.gaugeStep.L V
-      (actualCFreshProtectedProfileArgs A C0).args (fun u=>Ï‡Out (u^2)) (actualCOuterRadius CLout dOut r v) z':=by
-    unfold actualCOuterProductDirect
-    split
-    Â· congr 1
-      apply List.map_congr_left
-      intro b hb
-      have hbEq:âˆ€c,actualCOuterArgumentValue A C0 C.gaugeStep.L V z b c=
-        actualCOuterArgumentValue A C0 C.gaugeStep.L V z' b c:=by
-        intro c
-        cases b with
-        | coarse e=>rfl
-        | fine e=>exact hF e ((actualCFreshProtectedProfileArgs A C0).fineIn e hb) c
-      simp [actualCOuterArgumentNorm,hbEq]
-    Â· rfl
-  unfold actualCProtectedShortExponent
-  rw [hOut,hNative]
-
-/-- Same literal C raw guard and same complete hard argument
-roster. Numerical curvature read equality uses only its true
-declared direct based links in the original unit. -/
-theorem actualExplicitMasterTraceCClassLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (q:O)(c0:CKey)(hc:CkeyOfOptional q.val=some c0)
-    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qâˆˆÏƒ.members)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (h3:âˆ€r:ActualOrdinaryClassicalC3Record N,âˆ€W,
-      actualOldPriorC3UnitValue432 r W=actualFreshC3RecordUnitJan02 r W)
-    (h4:âˆ€r:ActualOrdinaryClassicalC4Record N,âˆ€W,
-      actualOldPriorC4UnitValue432 r W=actualFreshC4RecordUnitJan02 r W):
-    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-    let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-    actualExplicitMasterCClassMayerJan02 anchor Ïƒ p hp q c0 hc hk Ï‡Hard z
-      (fun u=>Ï‡Out (u^2)) CLout dOut=
-    actualExplicitMasterCClassMayerJan02 anchor Ïƒ p hp q c0 hc hk Ï‡Hard z'
-      (fun u=>Ï‡Out (u^2)) CLout dOut:=by
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-  let A:=AÏƒ anchor Ïƒ
-  let R:=actualExplicitMasterCClassGuardJan02 anchor Ïƒ p hp q c0 hc hk
-  have hlinks:=actualExplicitMasterTraceCRawJan02 anchor Ïƒ ls q c0 hc hk
-  have hg:actualCRawGood A R v.t () z=actualCRawGood A R v.t () z':=by
-    apply actualCRawGoodReadEq
-    intro e he
-    exact actualExplicitMasterTraceRawLocalJan02 anchor Ïƒ ls z z' h e (hlinks he)
-  have hh:actualCRawHard A R Ï‡Hard () z=actualCRawHard A R Ï‡Hard () z':=by
-    unfold actualCRawHard actualOldOccupiedHardProduct432
-    apply Finset.prod_congr rfl
-    intro e he
-    exact congrArg (Ï‡Hard e) (actualExplicitMasterTraceHeldRadiusLocalJan02 anchor Ïƒ ls z z' h e
-      (hlinks (Finset.mem_filter.mp he).1))
-  have hu:=actualFreshCRecordUnitReadEqJan02 C.cutF (Crecord c0) (A.rawNative z) (A.rawNative z')
-    (fun e he=>actualExplicitMasterTraceRawLocalJan02 anchor Ïƒ ls z z' h e
-      (hlinks ((Cdeclared c0).numericalIn ((Cdeclared c0).canonicalIn he)))) h3 h4
-  dsimp only
-  unfold actualExplicitMasterCClassMayerJan02
-  split
-  Â· rw [actualExplicitMasterTraceCProtectedLocalJan02 anchor Ïƒ ls q c0 hc hk z z' h]
-  Â· rw [hg,hh,hu]
-
-theorem actualExplicitMasterTraceMeanProfileArgsJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (q:O)(p:Rmean)(ht:globalTicket.val q=.meanShort p)
-    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qâˆˆÏƒ.members)
-    (e:Link N.val)(he:eâˆˆactualCorrectedProfileFineArgsJan02 wMaster activeMaster
-      (actualExplicitMasterMeanProfileBaseJan02 p)):
-    eâˆˆactualExplicitMasterTraceRawJan02 anchor Ïƒ lsâˆ¨
-      âˆƒjâˆˆactualExplicitMasterTraceZJan02 anchor Ïƒ ls,(wMaster.loc j).1=e:=by
-  let P:=actualExplicitMasterMeanProfileBaseJan02 p
-  have hr:P.rawâŠ†(MasterOptional q.val).raw:=by
-    unfold actualExplicitMasterOptionalWithCJan02 actualExplicitMasterCKeyOfOptionalJan02
-    rw [dif_pos q.property,ht]
-    simp only [actualExplicitMasterCKeyOfTicketJan02]
-    rw [dif_pos q.property,ht]
-    exact Finset.subset_union_left.trans Finset.subset_union_right
-  have hz:P.zâŠ†(MasterOptional q.val).z:=by
-    unfold actualExplicitMasterOptionalWithCJan02 actualExplicitMasterCKeyOfOptionalJan02
-    rw [dif_pos q.property,ht]
-    simp only [actualExplicitMasterCKeyOfTicketJan02]
-    rw [dif_pos q.property,ht]
-    exact Finset.subset_union_left.trans Finset.subset_union_right
-  exact actualExplicitMasterTracePacketFineArgsJan02 anchor Ïƒ ls q hk P hr hz e he
-
-/-- Positive mean term is independent of the standardized z
-in its exact local corrected fAN/L bank. Its original whole
-outer profile may depend on z, but every fine argument joined
-the actual optional key before the final graph. -/
-theorem actualExplicitMasterTraceMeanShortLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (q:O)(p:Rmean)(ht:globalTicket.val q=.meanShort p)
-    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qâˆˆÏƒ.members)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val):
-    actualExplicitMasterMeanShortClassMayerJan02 anchor Ïƒ p Ï‡Out CLout dOut z=
-    actualExplicitMasterMeanShortClassMayerJan02 anchor Ïƒ p Ï‡Out CLout dOut z':=by
-  let A:=AÏƒ anchor Ïƒ
-  let P:=actualExplicitMasterMeanProfileBaseJan02 p
-  let direct:=actualExplicitMasterMeanDirectRowsJan02 p
-  let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
-  let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
-  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree A.w direct Fargs
-  have hOut:=actualExplicitMasterTraceShortProfileLocalJan02 anchor Ïƒ ls z z' h localRows
-    (actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterMeanRootJan02 p))
-    Cargs.toList Fargs.toList
-    (fun e he _=>actualExplicitMasterTraceMeanProfileArgsJan02 anchor Ïƒ ls q p ht hk e
-      (by simpa using he))
-  unfold actualExplicitMasterMeanShortClassMayerJan02
-  rw [hOut]
-
-theorem actualExplicitMasterTraceRawShortProfileArgsJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (q:O)(p:Rraw)(ht:globalTicket.val q=.rawShort p)
-    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qâˆˆÏƒ.members)
-    (e:Link N.val)(he:eâˆˆactualCorrectedProfileFineArgsJan02 wMaster activeMaster
-      (actualExplicitMasterRawShortProfileBaseJan02 p)):
-    eâˆˆactualExplicitMasterTraceRawJan02 anchor Ïƒ lsâˆ¨
-      âˆƒjâˆˆactualExplicitMasterTraceZJan02 anchor Ïƒ ls,(wMaster.loc j).1=e:=by
-  let P:=actualExplicitMasterRawShortProfileBaseJan02 p
-  have hr:P.rawâŠ†(MasterOptional q.val).raw:=by
-    unfold actualExplicitMasterOptionalWithCJan02 actualExplicitMasterCKeyOfOptionalJan02
-    rw [dif_pos q.property,ht]
-    simp only [actualExplicitMasterCKeyOfTicketJan02]
-    rw [dif_pos q.property,ht]
-    exact Finset.subset_union_left.trans Finset.subset_union_right
-  have hz:P.zâŠ†(MasterOptional q.val).z:=by
-    unfold actualExplicitMasterOptionalWithCJan02 actualExplicitMasterCKeyOfOptionalJan02
-    rw [dif_pos q.property,ht]
-    simp only [actualExplicitMasterCKeyOfTicketJan02]
-    rw [dif_pos q.property,ht]
-    exact Finset.subset_union_left.trans Finset.subset_union_right
-  exact actualExplicitMasterTracePacketFineArgsJan02 anchor Ïƒ ls q hk P hr hz e he
-
-local notation "RawShortCoreAt"=>actualExplicitMasterRawShortCoreJan02
-  (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
-  (axialDecode:=axialDecode)(member:=member)(decode:=decode)(Î´F:=Î´F)(Î´Q:=Î´Q)(Cn:=Cn)
-  (anchorsTag:=anchorsTag)(covered:=covered)(pot:=pot)
-theorem actualExplicitMasterTraceRawShortCoreJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (q:O)(p:Rraw)(ht:globalTicket.val q=.rawShort p)
-    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qâˆˆÏƒ.members):
-    (RawShortCoreAt p).rawâŠ†actualExplicitMasterTraceRawJan02 anchor Ïƒ lsâˆ§
-    (RawShortCoreAt p).zâŠ†actualExplicitMasterTraceZJan02 anchor Ïƒ ls:=by
-  have hp:=actualExplicitMasterRawShortCoreReadIncludesJan02
-    (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
-    (axialDecode:=axialDecode)(member:=member)(decode:=decode)(Î´F:=Î´F)(Î´Q:=Î´Q)(Cn:=Cn)
-    (anchorsTag:=anchorsTag)(covered:=covered)(lab:=globalLab)(stages:=stages)(pot:=pot)(extra:=globalExtra) p
-  have hr:(RawShortCoreAt p).rawâŠ†(MasterOptionalBase q.val).raw:=by
-    unfold actualExplicitMasterGlobalOptionalPacketJan02
-    rw [dif_pos q.property,ht]
-    split
-    Â· exact hp.1.trans Finset.subset_union_left
-    Â· exact hp.1
-  have hz:(RawShortCoreAt p).zâŠ†(MasterOptionalBase q.val).z:=by
-    unfold actualExplicitMasterGlobalOptionalPacketJan02
-    rw [dif_pos q.property,ht]
-    split
-    Â· exact hp.2.trans Finset.subset_union_left
-    Â· exact hp.2
-  have hRaw:(MasterOptionalBase q.val).rawâŠ†(MasterOptional q.val).raw:=by
-    unfold actualExplicitMasterOptionalWithCJan02 actualExplicitMasterCKeyOfOptionalJan02
-    rw [dif_pos q.property,ht]
-    simp only [actualExplicitMasterCKeyOfTicketJan02]
-    rw [dif_pos q.property,ht]
-    exact Finset.subset_union_left
-  exact âŸ¨hr.trans (hRaw.trans (actualExplicitMasterTraceOptionalRawJan02 anchor Ïƒ ls q hk)),
-    hz.trans ((actualExplicitMasterOptionalBaseZSubJan02 q.val).trans
-      (actualExplicitMasterTraceOptionalZJan02 anchor Ïƒ ls q hk))âŸ©
-
-/-- True analytic selected affine row has the old exact L support;
-fAN is fixed on the same outer chart and same chosen localRows. -/
-theorem actualExplicitMasterTraceShortCurrentLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)(q:O)(p:Rraw)
-    (ht:globalTicket.val q=.rawShort p)
-    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qâˆˆÏƒ.members)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (localRows:Finset (ActualOldAllChannelInputRow432 N M))(a0:InputRow F B)
-    (ha:match p.val.2 with
-       | .inl f=>âˆƒi c,a0=.inl (f,i,c)
-       | .inr (.inl b)=>âˆƒc,a0=.inr (b,c)
-       | _=>False)
-    (hs:OG.selected p.val.1 a0=true):
-    let A:=AÏƒ anchor Ïƒ
-    let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
-    actualCorrectedShortAffineCurrentJan02 A Dcopy OG.selected localRows z p.val.1 a0=
-      actualCorrectedShortAffineCurrentJan02 A Dcopy OG.selected localRows z' p.val.1 a0:=by
-  let A:=AÏƒ anchor Ïƒ
-  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
-  let Ran:=actualCorrectedShortAffineRowsJan02 A Dcopy OG.selected localRows
-  let a:ActualOldAllChannelInputRow432 N M:=(p.val.1,a0)
-  have hz:âˆ€i:Act,(wMaster.loc i).1âˆˆactualOldAffinePotentialPhysical432 T cut aâ†’
-      iâˆˆactualExplicitMasterTraceZJan02 anchor Ïƒ ls:=by
-    intro i hi
-    apply (actualExplicitMasterTraceRawShortCoreJan02 anchor Ïƒ ls q p ht hk).2
-    exact actualExplicitMasterRawShortCoreActiveColsJan02
-      (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
-      (axialDecode:=axialDecode)(member:=member)(decode:=decode)(Î´F:=Î´F)(Î´Q:=Î´Q)(Cn:=Cn)
-      (anchorsTag:=anchorsTag)(covered:=covered)(pot:=pot) p a0 ha hs i hi
-  dsimp only
-  unfold actualCorrectedShortAffineCurrentJan02
-  congr 1
-  apply Finset.sum_congr rfl
-  intro c _
-  by_cases hc:c.1âˆˆactualOldAffinePotentialPhysical432 T cut a
-  Â· congr 1
-    by_cases hi:âˆƒi:Act,wMaster.loc i=c
-    Â· obtain âŸ¨i,hiâŸ©:=hi
-      unfold actualCorrectedShortAffineCoordinateJan02
-      rw [â†hi,actualHeldCoordinate_at,actualHeldCoordinate_at]
-      rw [actualExplicitMasterTraceExplicitLocalJan02 anchor Ïƒ ls z z' h i (hz i (by simpa [hi] using hc))]
-    Â· unfold actualCorrectedShortAffineCoordinateJan02
-      simp [actualHeldCoordinate,hi]
-  Â· have hzero:Ran.L a c=0:=
-      actualExplicitSelectedLQOutsideJan02 S.template V T v cut Qcopy sites r UF dchart cfrozen Ï‡frozen a c hc
-    change Ran.L a c*_=Ran.L a c*_
-    rw [hzero,zero_mul,zero_mul]
-
-theorem actualExplicitMasterTraceRawShortLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (q:O)(p:Rraw)(ht:globalTicket.val q=.rawShort p)
-    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qâˆˆÏƒ.members)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val):
-    actualExplicitMasterRawShortClassMayerJan02 anchor Ïƒ p Ï‡Out CLout dOut z=
-    actualExplicitMasterRawShortClassMayerJan02 anchor Ïƒ p Ï‡Out CLout dOut z':=by
-  let A:=AÏƒ anchor Ïƒ
-  let P:=actualExplicitMasterRawShortProfileBaseJan02 p
-  let direct:=actualExplicitMasterRawShortDirectRowsJan02 p
-  let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
-  let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
-  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree A.w direct Fargs
-  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
-  let U:=actualCorrectedShortAffineNativeFieldJan02 A Dcopy OG.selected localRows UF A.frozen z
-  let U':=actualCorrectedShortAffineNativeFieldJan02 A Dcopy OG.selected localRows UF A.frozen z'
-  have hOut:=actualExplicitMasterTraceShortProfileLocalJan02 anchor Ïƒ ls z z' h localRows
-    (actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterRawShortRootJan02 p))
-    Cargs.toList Fargs.toList
-    (fun e he _=>actualExplicitMasterTraceRawShortProfileArgsJan02 anchor Ïƒ ls q p ht hk e
-      (by simpa using he))
-  have hread:âˆ€eâˆˆ(actualOldCurrentRawEnergyStructuralPacket432 (I:=Act) C.gaugeStep C.cutF C.cutC G
-        cut v.t v.tc v.rsel p.val.1 true p.val.2).raw,U e=U' e:=by
-    intro e he
-    apply actualExplicitMasterTraceShortNativeFieldLocalJan02 anchor Ïƒ ls z z' h localRows
-    apply (actualExplicitMasterTraceRawShortCoreJan02 anchor Ïƒ ls q p ht hk).1
-    apply (actualExplicitMasterRawShortCoreIncludesJan02
-      (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
-      (axialDecode:=axialDecode)(member:=member)(decode:=decode)(Î´F:=Î´F)(Î´Q:=Î´Q)(Cn:=Cn)
-      (anchorsTag:=anchorsTag)(covered:=covered)(pot:=pot) p).1 he
-  have hraw:=actualExplicitAnalyticRawSixReplayJan02 (I:=Act) G
-    (actualOldDiagonalHistory432 C.gaugeHs) C.gaugeStep C.row v cut C.cutF C.cutC
-    U U' A.Ubar V p.val.1 p.val.2 hread
-  have hcur:âˆ€a0:InputRow F B,
-    (match p.val.2 with
-       | .inl f=>âˆƒi c,a0=.inl (f,i,c)
-       | .inr (.inl b)=>âˆƒc,a0=.inr (b,c)
-       | _=>False)â†’
-    actualOldAffineNegValue432 OG.selected
-      (actualCorrectedShortAffineCurrentJan02 A Dcopy OG.selected localRows z) p.val.1 a0=
-    actualOldAffineNegValue432 OG.selected
-      (actualCorrectedShortAffineCurrentJan02 A Dcopy OG.selected localRows z') p.val.1 a0:=by
-    intro a0 ha
-    unfold actualOldAffineNegValue432
-    split
-    next hs=>rw [actualExplicitMasterTraceShortCurrentLocalJan02 anchor Ïƒ ls q p ht hk z z' h localRows a0 ha hs]
-    next hs=>rfl
-  unfold actualExplicitMasterRawShortClassMayerJan02
-  rw [hOut]
-  split
-  Â· rfl
-  Â· congr 2
-    unfold actualOldShortAnalyticGroupedExponent432
-    congr 1
-    cases hp:p.val.2 with
-    | inl f=>simp [actualOldAnalyticPairedRawEnergy432,hraw,hcur, hp]
-    | inr u=>cases u <;> simp [actualOldAnalyticPairedRawEnergy432,hraw,hcur,hp]
-
-/-- The Haar ticket has its explicit whole-color coordinate
-source even when its raw-U packet is empty. -/
-theorem actualExplicitMasterTraceHaarLinkJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (q:O)(p:Rhaar)(ht:globalTicket.val q=.haar p)
-    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qâˆˆÏƒ.members):
-    âˆƒiâˆˆactualExplicitMasterTraceZJan02 anchor Ïƒ ls,(wMaster.loc i).1=p.val:=by
-  have ha:activeMaster p.val=true:=
-    (Finset.mem_filter.mp p.property).2.1
-  let i:Act:=âŸ¨(p.val,0),by simp [actualOldOrdinaryActiveCols432,ha]âŸ©
-  have hi:iâˆˆactualOldCurrentPhysicalCoordinateUsed432 wMaster {p.val}:=by
-    simp [actualOldCurrentPhysicalCoordinateUsed432,i]
-  have hbase:iâˆˆ(MasterOptionalBase q.val).z:=by
-    unfold actualExplicitMasterGlobalOptionalPacketJan02
-    rw [dif_pos q.property,ht]
-    split
-    Â· exact Finset.mem_union_left _ ((actualExplicitMasterHaarCoreZContainsJan02
-        (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
-        (axialDecode:=axialDecode)(member:=member)(decode:=decode)(Î´F:=Î´F)(Î´Q:=Î´Q)(Cn:=Cn)
-        (anchorsTag:=anchorsTag)(covered:=covered)(lab:=globalLab)(stages:=stages)(pot:=pot)(extra:=globalExtra) p) hi)
-    Â· exact (actualExplicitMasterHaarCoreZContainsJan02
-        (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
-        (axialDecode:=axialDecode)(member:=member)(decode:=decode)(Î´F:=Î´F)(Î´Q:=Î´Q)(Cn:=Cn)
-        (anchorsTag:=anchorsTag)(covered:=covered)(lab:=globalLab)(stages:=stages)(pot:=pot)(extra:=globalExtra) p) hi
-  exact âŸ¨i,actualExplicitMasterTraceOptionalZJan02 anchor Ïƒ ls q hk
-    (actualExplicitMasterOptionalBaseZSubJan02 q.val hbase),rflâŸ©
-
-theorem actualExplicitMasterTraceHaarLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (q:O)(p:Rhaar)(ht:globalTicket.val q=.haar p)
-    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qâˆˆÏƒ.members)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val):
-    actualCorrectedCurrentHaarMayerJan02 S V T v Qcopy cut sites r (AÏƒ anchor Ïƒ)
-      anchorsTag covered Ï‡Out (actualExplicitMasterLinkProfileBaseJan02 (.haar p))
-      (actualCOuterRadius CLout dOut r v) p z=
-    actualCorrectedCurrentHaarMayerJan02 S V T v Qcopy cut sites r (AÏƒ anchor Ïƒ)
-      anchorsTag covered Ï‡Out (actualExplicitMasterLinkProfileBaseJan02 (.haar p))
-      (actualCOuterRadius CLout dOut r v) p z':=by
-  let A:=AÏƒ anchor Ïƒ
-  let P:=actualExplicitMasterLinkProfileBaseJan02 (.haar p)
-  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree A.w âˆ… {p.val}
-  have he:=actualExplicitMasterTraceHaarLinkJan02 anchor Ïƒ ls q p ht hk
-  have hR:=actualExplicitMasterTraceShortRadiusLocalJan02 anchor Ïƒ ls z z' h localRows p.val (Or.inr he)
-  have hOut:=actualExplicitMasterTraceShortProfileLocalJan02 anchor Ïƒ ls z z' h localRows
-    (actualCorrectedProfileAxialFrameJan02 V (actualCorrectedCurrentLinkRootJan02 S p.val))
-    (actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P).toList [p.val]
-    (fun e he0 _=>by
-      have hE:e=p.val:=by simpa using he0
-      subst e
-      exact Or.inr he)
-  unfold actualCorrectedCurrentHaarMayerJan02
-  dsimp only
-  rw [hOut,hR]
-
-/-- LocalPair detector is b-only (empty numerical fine profile
-list); the same Gram, reference flat Gram and V are fixed.
-All long determinant records are also exactly z-independent. -/
-theorem actualExplicitMasterTraceDetLocalJan02(anchor:Key)(Ïƒ:Signature)(p:Dkeep)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„):
-    let AF:=actualExplicitSameTableFlatGramJan02 S.template V T v cut r dchart cfrozen Ï‡frozen
-    actualCorrectedCurrentDetMayerJan02 S V sites r (AÏƒ anchor Ïƒ) Ï‡Out AF
-      (actualExplicitMasterLinkProfileBaseJan02 (.determinant p)) (actualCOuterRadius CLout dOut r v) p z=
-    actualCorrectedCurrentDetMayerJan02 S V sites r (AÏƒ anchor Ïƒ) Ï‡Out AF
-      (actualExplicitMasterLinkProfileBaseJan02 (.determinant p)) (actualCOuterRadius CLout dOut r v) p z':=by
-  cases p with
-  | mk p hp=>
-    cases p <;> simp [actualCorrectedCurrentDetMayerJan02,actualCorrectedShortProfileJan02]
-
-local notation "MasterDefaultCore"=>actualExplicitMasterDefaultCoreJan02
-  (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
-  (axialDecode:=axialDecode)(member:=member)(decode:=decode)(Î´F:=Î´F)(Î´Q:=Î´Q)(Cn:=Cn)
-  (anchorsTag:=anchorsTag)(covered:=covered)
-
-theorem actualExplicitMasterTraceDefaultCoreJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (q:O)(p:actualOldOptionalDefaultRoster432 OG)(ht:globalTicket.val q=.default p)
-    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qâˆˆÏƒ.members):
-    (MasterDefaultCore p.val).rawâŠ†actualExplicitMasterTraceRawJan02 anchor Ïƒ ls âˆ§
-    (MasterDefaultCore p.val).zâŠ†actualExplicitMasterTraceZJan02 anchor Ïƒ ls:=by
-  have hp:=actualExplicitMasterDefaultCoreContainsJan02
-    (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
-    (axialDecode:=axialDecode)(member:=member)(decode:=decode)(Î´F:=Î´F)(Î´Q:=Î´Q)(Cn:=Cn)
-    (anchorsTag:=anchorsTag)(covered:=covered)(lab:=globalLab)(stages:=stages)(pot:=pot)(extra:=globalExtra) p
-  have hr:(MasterDefaultCore p.val).rawâŠ†(MasterOptionalBase q.val).raw:=by
-    unfold actualExplicitMasterGlobalOptionalPacketJan02
-    rw [dif_pos q.property,ht]
-    split
-    Â· exact hp.1.trans Finset.subset_union_left
-    Â· exact hp.1
-  have hz:(MasterDefaultCore p.val).zâŠ†(MasterOptionalBase q.val).z:=by
-    unfold actualExplicitMasterGlobalOptionalPacketJan02
-    rw [dif_pos q.property,ht]
-    split
-    Â· exact hp.2.trans Finset.subset_union_left
-    Â· exact hp.2
-  have hraw:(MasterOptionalBase q.val).rawâŠ†(MasterOptional q.val).raw:=by
-    unfold actualExplicitMasterOptionalWithCJan02 actualExplicitMasterCKeyOfOptionalJan02
-    rw [dif_pos q.property,ht]
-    simp only [actualExplicitMasterCKeyOfTicketJan02]
-    rw [dif_pos q.property,ht]
-    exact Finset.subset_union_left
-  exact âŸ¨hr.trans (hraw.trans (actualExplicitMasterTraceOptionalRawJan02 anchor Ïƒ ls q hk)),
-    hz.trans ((actualExplicitMasterOptionalBaseZSubJan02 q.val).trans
-      (actualExplicitMasterTraceOptionalZJan02 anchor Ïƒ ls q hk))âŸ©
-
-theorem actualExplicitMasterTraceDefaultProfileLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (q:O)(p:actualOldOptionalDefaultRoster432 OG)(ht:globalTicket.val q=.default p)
-    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qâˆˆÏƒ.members)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val):
-    (actualExplicitMasterLocalOwnerValuesJan02 anchor Ïƒ).profile z p.val=
-      (actualExplicitMasterLocalOwnerValuesJan02 anchor Ïƒ).profile z' p.val:=by
-  let A:=AÏƒ anchor Ïƒ
-  let X:=actualExplicitFreshOwnerMovingInputJan02 A
-  let pr:=p.val
-  have hq:=actualExplicitMasterTraceDefaultCoreJan02 anchor Ïƒ ls q p ht hk
-  have hRaw:âˆ€ eâˆˆactualExplicitMasterTraceRawJan02 anchor Ïƒ ls,
-      A.rawNative z e=A.rawNative z' e:=
-    fun e he=>actualExplicitMasterTraceRawLocalJan02 anchor Ïƒ ls z z' h e he
-  change actualOldOwnerProfileValue432 (X z actualFirstIdentityChannel432)
-      Ï‡owner rho Î´ W cchart Sf Sn covered (actualOldIncomingFlagBad432 (A.rawNative z) v.t)
-      (actualActiveLink sites C.gaugeStep.L r Tree) (actualOldOccupiedHeldPhysicalRadius432 A z) pr =
-      actualOldOwnerProfileValue432 (X z' actualFirstIdentityChannel432)
-      Ï‡owner rho Î´ W cchart Sf Sn covered (actualOldIncomingFlagBad432 (A.rawNative z') v.t)
-      (actualActiveLink sites C.gaugeStep.L r Tree) (actualOldOccupiedHeldPhysicalRadius432 A z') pr
-  apply actualMandatoryProfileReplayJan02
-  Â· rfl
-  Â· intro f hf
-    have hpr:p.val= _:=by simpa [pr] using hf
-    rw [hpr] at hq
-    -- X identity-channel physical raw group, literal registered face.
-    change plaquetteGroup (actualOldOrdinarySignedNativeField432 N C.cutF (A.rawNative z)
-      actualFirstIdentityChannel432) f.1 (orderedFaceAxis f.2 0) (orderedFaceAxis f.2 1)=
-      plaquetteGroup (actualOldOrdinarySignedNativeField432 N C.cutF (A.rawNative z')
-      actualFirstIdentityChannel432) f.1 (orderedFaceAxis f.2 0) (orderedFaceAxis f.2 1)
-    rw [actualOldOrdinarySignedNativeFieldIdentity432,actualOldOrdinarySignedNativeFieldIdentity432]
-    have hr:âˆ€lâˆˆrawFacePhysicalReads432 (f.1,orderedFaceAxis f.2 0,orderedFaceAxis f.2 1),
-        A.rawNative z l=A.rawNative z' l:=fun l hl=>hRaw l (hq.1 hl)
-    unfold plaquetteGroup
-    rw [hr _ (by simp [rawFacePhysicalReads432]),hr _ (by simp [rawFacePhysicalReads432]),
-      hr _ (by simp [rawFacePhysicalReads432]),hr _ (by simp [rawFacePhysicalReads432])]
-  Â· intro b0 hb0
-    have hpr:p.val= _:=by simpa [pr] using hb0
-    rw [hpr] at hq
-    have hr:âˆ€lâˆˆrawBondCompleteReads432 G b0,A.rawNative z l=A.rawNative z' l:=
-      fun l hl=>hRaw l (hq.1 hl)
-    have hQ:rawPredictor432 G (A.rawNative z) a b hÎ´ b0=
-        rawPredictor432 G (A.rawNative z') a b hÎ´ b0:=
-      (rawBondAndLikelihoodReadEq432 G (A.rawNative z) (A.rawNative z') a b hÎ´ b0 hr).1
-    change actualOldOrdinarySignedNativeField432 M C.cutC V actualFirstIdentityChannel432 b0 *
-      (actualOldOrdinarySignedNativeField432 M C.cutC (rawPredictor432 G (A.rawNative z) a b hÎ´)
-        actualFirstIdentityChannel432 b0)â»Â¹=
-      actualOldOrdinarySignedNativeField432 M C.cutC V actualFirstIdentityChannel432 b0 *
-      (actualOldOrdinarySignedNativeField432 M C.cutC (rawPredictor432 G (A.rawNative z') a b hÎ´)
-        actualFirstIdentityChannel432 b0)â»Â¹
-    simp only [actualOldOrdinarySignedNativeFieldIdentity432,hQ]
-  Â· intro x hx hcovered
-    have hpr:p.val= _:=by simpa [pr] using hx
-    rw [hpr] at hq
-    exact actualOldIncomingFlagCompleteReadEq432 (A.rawNative z) (A.rawNative z') v.t x
-      (fun l hl=>hRaw l (hq.1 hl))
-  Â· intro e he hact
-    have hpr:p.val= _:=by simpa [pr] using he
-    rw [hpr] at hq
-    let q:Link N.valÃ—Fin 3:=(e,0)
-    have hqA:qâˆˆactualOldOrdinaryActiveCols432 N M C.gaugeStep.L sites r Tree:=by
-      simp [actualOldOrdinaryActiveCols432,q,hact]
-    let i:Act:=âŸ¨q,hqAâŸ©
-    have hi:iâˆˆactualExplicitMasterTraceZJan02 anchor Ïƒ ls:=by
-      apply hq.2
-      -- Default coordinate link is {e}; exact physical used
-      -- preimage includes every genuine active color.
-      simp [actualExplicitMasterDefaultCoreJan02,actualOldCurrentDefaultCoordinateLink432,
-        actualOldCurrentPhysicalCoordinateUsed432,actualOldUsedCoordinates_mem432,i,q]
-    exact actualExplicitMasterTraceHeldRadiusRawOrZLocalJan02 anchor Ïƒ ls z z' h e
-      (Or.inr âŸ¨i,hi,rflâŸ©)
-  Â· intro e he hact
-    have hpr:p.val= _:=by simpa [pr] using he
-    rw [hpr] at hq
-    let q:Link N.valÃ—Fin 3:=(e,0)
-    have hqA:qâˆˆactualOldOrdinaryActiveCols432 N M C.gaugeStep.L sites r Tree:=by
-      simp [actualOldOrdinaryActiveCols432,q,hact]
-    let i:Act:=âŸ¨q,hqAâŸ©
-    have hi:iâˆˆactualExplicitMasterTraceZJan02 anchor Ïƒ ls:=by
-      apply hq.2
-      simp [actualExplicitMasterDefaultCoreJan02,actualOldCurrentDefaultCoordinateLink432,
-        actualOldCurrentPhysicalCoordinateUsed432,actualOldUsedCoordinates_mem432,i,q]
-    exact actualExplicitMasterTraceHeldRadiusRawOrZLocalJan02 anchor Ïƒ ls z z' h e
-      (Or.inr âŸ¨i,hi,rflâŸ©)
-
-theorem actualExplicitMasterTraceDefaultLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (q:O)(p:actualOldOptionalDefaultRoster432 OG)(ht:globalTicket.val q=.default p)
-    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qâˆˆÏƒ.members)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val):
-    actualCorrectedCurrentDefaultMayerJan02 S V T v Qcopy cut sites r (AÏƒ anchor Ïƒ)
-      anchorsTag covered (actualExplicitMasterLocalOwnerValuesJan02 anchor Ïƒ)
-      Ï‡owner cchart (fun _=>actualExplicitMasterDefaultHardRawJan02 p) p z=
-    actualCorrectedCurrentDefaultMayerJan02 S V T v Qcopy cut sites r (AÏƒ anchor Ïƒ)
-      anchorsTag covered (actualExplicitMasterLocalOwnerValuesJan02 anchor Ïƒ)
-      Ï‡owner cchart (fun _=>actualExplicitMasterDefaultHardRawJan02 p) p z':=by
-  let A:=AÏƒ anchor Ïƒ
-  let R:=actualExplicitMasterDefaultHardRawJan02 p
-  have hq:=actualExplicitMasterTraceDefaultCoreJan02 anchor Ïƒ ls q p ht hk
-  have hR:RâŠ†actualExplicitMasterTraceRawJan02 anchor Ïƒ ls:=hq.1
-  have hh:actualCorrectedHardReadProfileJan02 A Ï‡owner cchart v.t activeMaster R z=
-      actualCorrectedHardReadProfileJan02 A Ï‡owner cchart v.t activeMaster R z':=by
-    unfold actualCorrectedHardReadProfileJan02 actualCorrectedHardLinkProfileJan02
-    apply Finset.prod_congr rfl
-    intro e he
-    exact congrArg (smallProfile Ï‡owner (2*(cchart*v.t)))
-      (actualExplicitMasterTraceHeldRadiusLocalJan02 anchor Ïƒ ls z z' h e
-        (hR (Finset.mem_filter.mp he).1))
-  unfold actualCorrectedCurrentDefaultMayerJan02 actualOldOptionalDefaultValue432
-  rw [hh,actualExplicitMasterTraceDefaultProfileLocalJan02 anchor Ïƒ ls q p ht hk z z' h]
-
-theorem actualExplicitMasterTraceFineTailRawJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (q:O)(p:HÃ—FÃ—QF)(ht:globalTicket.val q=.fineTail p)
-    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qâˆˆÏƒ.members):
-    actualExplicitMasterFineTailHardRawJan02 pâŠ†actualExplicitMasterTraceRawJan02 anchor Ïƒ ls:=by
-  have h0:actualExplicitMasterFineTailHardRawJan02 pâŠ†(MasterOptional q.val).raw:=by
-    unfold actualExplicitMasterOptionalWithCJan02 actualExplicitMasterCKeyOfOptionalJan02
-    rw [dif_pos q.property,ht]
-    simp only [actualExplicitMasterCKeyOfTicketJan02]
-    rw [dif_pos q.property,ht]
-    apply Finset.Subset.trans _ Finset.subset_union_right
-    simpa [actualExplicitMasterHardPacketJan02] using
-      actualExplicitMasterShortProfileBaseRawMonoJan02
-        ({raw:=actualExplicitMasterFineTailHardRawJan02 p,
-          columns:=(actualExplicitMasterFineTailHardRawJan02 p).product Finset.univ,
-          z:=actualOldCurrentPhysicalCoordinateUsed432 wMaster (actualExplicitMasterFineTailHardRawJan02 p)}:Packet)
-  exact h0.trans (actualExplicitMasterTraceOptionalRawJan02 anchor Ïƒ ls q hk)
-
-/-- Literal signed ell-pair read includes all original selector
-queries and both target paths. No new long-path coefficient. -/
-theorem actualExplicitMasterTraceFineTailLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (q:O)(p:HÃ—FÃ—QF)(ht:globalTicket.val q=.fineTail p)
-    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qâˆˆÏƒ.members)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val):
-    actualCorrectedCurrentFineTailMayerJan02 S v cut sites r (AÏƒ anchor Ïƒ)
-      Ï‡owner cchart Î² (actualExplicitMasterFineTailHardRawJan02 p) p z=
-    actualCorrectedCurrentFineTailMayerJan02 S v cut sites r (AÏƒ anchor Ïƒ)
-      Ï‡owner cchart Î² (actualExplicitMasterFineTailHardRawJan02 p) p z':=by
-  let A:=AÏƒ anchor Ïƒ
-  let R:=actualExplicitMasterFineTailHardRawJan02 p
-  have hraw:=actualExplicitMasterTraceFineTailRawJan02 anchor Ïƒ ls q p ht hk
-  have hh:actualCorrectedHardReadProfileJan02 A Ï‡owner cchart v.t activeMaster R z=
-      actualCorrectedHardReadProfileJan02 A Ï‡owner cchart v.t activeMaster R z':=by
-    unfold actualCorrectedHardReadProfileJan02 actualCorrectedHardLinkProfileJan02 actualOldOneUsedLinkRadius432
-    apply Finset.prod_congr rfl
-    intro e he
-    exact congrArg (smallProfile Ï‡owner (2*(cchart*v.t)))
-      (actualExplicitMasterTraceHeldRadiusLocalJan02 anchor Ïƒ ls z z' h e
-        (hraw (Finset.mem_filter.mp he).1))
-  let Ff:=restrictActualRealMomentum
-    (actualEllSymbol (actualOldDiagonalHistory432 C.gaugeHs) C.row.Ïƒfine C.row.cdfine C.row.fineRoot)
-  have he:actualOldNativeEllPair432 Ff (actualOldOrdinarySignedNativeField432 N C.cutF (A.rawNative z) p.1)
-      v.t v.rsel p.2.1 p.2.2.val.1 p.2.2.val.2=
-    actualOldNativeEllPair432 Ff (actualOldOrdinarySignedNativeField432 N C.cutF (A.rawNative z') p.1)
-      v.t v.rsel p.2.1 p.2.2.val.1 p.2.2.val.2:=by
-    apply actualOldNativeEllPairReadEq432
-    intro e he
-    rw [actualOldNativeSignedStoredValue432,actualOldNativeSignedStoredValue432]
-    rw [actualExplicitMasterTraceRawLocalJan02 anchor Ïƒ ls z z' h _
-      (hraw (Finset.mem_image.mpr âŸ¨e,he,rflâŸ©))]
-  unfold actualCorrectedCurrentFineTailMayerJan02
-  rw [hh,he]
-
-/-- All TEN original nonratio current families on the very
-same true resolved trace. The ratio role is unit here (its
-original one separate ratio product was already replayed).
-Only the old C3/C4 unit alias expansions remain as explicit
-source receipts; all physical optional families use their
-own actual read/type, no arbitrary current replay callback. -/
-theorem actualExplicitMasterTraceCurrentMayerLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (q:LocalOpt anchor Ïƒ ls)(z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (h3:âˆ€r:ActualOrdinaryClassicalC3Record N,âˆ€W,
-      actualOldPriorC3UnitValue432 r W=actualFreshC3RecordUnitJan02 r W)
-    (h4:âˆ€r:ActualOrdinaryClassicalC4Record N,âˆ€W,
-      actualOldPriorC4UnitValue432 r W=actualFreshC4RecordUnitJan02 r W):
-    actualExplicitMasterLocalCurrentMayerJan02 anchor Ïƒ ls Ï‡Hard Ï‡Out CLout dOut q z=
-      actualExplicitMasterLocalCurrentMayerJan02 anchor Ïƒ ls Ï‡Hard Ï‡Out CLout dOut q z':=by
-  classical
-  let qG:=actualExplicitMasterLocalOptionalKeyJan02 anchor Ïƒ ls q
-  have hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qGâˆˆÏƒ.members:=by
-    rw [â†actualExplicitMasterReboundMembersJan02 anchor Ïƒ ls]
-    exact (actualOldGammaCurrentOptionalMem432 sites r mult Kset O C.gaugeStep.L C.cutF _ _ qG).mp q.property
-  unfold actualExplicitMasterLocalCurrentMayerJan02
-  dsimp only
-  cases ht:globalTicket.val qG with
-  | default p=>exact actualExplicitMasterTraceDefaultLocalJan02 anchor Ïƒ ls qG p ht hk z z' h
-  | rawShort p=>exact actualExplicitMasterTraceRawShortLocalJan02 anchor Ïƒ ls qG p ht hk z z' h
-  | meanShort p=>exact actualExplicitMasterTraceMeanShortLocalJan02 anchor Ïƒ ls qG p ht hk z z' h
-  | determinant p=>exact actualExplicitMasterTraceDetLocalJan02 anchor Ïƒ p z z'
-  | haar p=>exact actualExplicitMasterTraceHaarLocalJan02 anchor Ïƒ ls qG p ht hk z z' h
-  | fineTail p=>exact actualExplicitMasterTraceFineTailLocalJan02 anchor Ïƒ ls qG p ht hk z z' h
-  | coarseTail p=>rfl
-  | loopC2 p short=>
-    exact actualExplicitMasterTraceCClassLocalJan02 anchor Ïƒ ls qG (.inl p)
-      (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,ht])
-      hk z z' h h3 h4
-  | classicalC3 p short=>
-    exact actualExplicitMasterTraceCClassLocalJan02 anchor Ïƒ ls qG (.inr (.inl p))
-      (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,ht])
-      hk z z' h h3 h4
-  | classicalC4 p short=>
-    exact actualExplicitMasterTraceCClassLocalJan02 anchor Ïƒ ls qG (.inr (.inr p))
-      (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,ht])
-      hk z z' h h3 h4
-  | ratio p=>rfl
-
-/-- Literal actual E good/hard/interior guards all replay
-exactly on the same trace, before applying the original
-principal/raw/companion scalar coefficients. -/
-theorem actualExplicitMasterTraceEGuardsLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (e:Copy)(he:eâˆˆactualExplicitMasterSelectedEJan02 Ïƒ):
-    let R:=actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls
-    actualOldOccupiedIncomingGood432 ((AÏƒ anchor Ïƒ).rawNative z) v.t (R.ESupport e)=
-      actualOldOccupiedIncomingGood432 ((AÏƒ anchor Ïƒ).rawNative z') v.t (R.ESupport e)âˆ§
-    actualOldOccupiedHardProduct432 (AÏƒ anchor Ïƒ) Ï‡Hard (R.Ehard e) z=
-      actualOldOccupiedHardProduct432 (AÏƒ anchor Ïƒ) Ï‡Hard (R.Ehard e) z'âˆ§
-    actualOldOccupiedIntProduct432 (AÏƒ anchor Ïƒ) Ï‡Int (R.Eint e) z=
-      actualOldOccupiedIntProduct432 (AÏƒ anchor Ïƒ) Ï‡Int (R.Eint e) z':=by
-  dsimp only
-  have hs:=actualExplicitMasterTraceEGuardRawJan02 anchor Ïƒ ls e he
-  constructor
-  Â· apply actualOldOccupiedIncomingGoodReadEq432
-    intro l hl
-    exact actualExplicitMasterTraceRawLocalJan02 anchor Ïƒ ls z z' h l
-      (hs (Finset.mem_union_left _ hl))
-  Â· constructor
-    Â· unfold actualOldOccupiedHardProduct432
-      apply Finset.prod_congr rfl
-      intro l hl
-      rw [actualExplicitMasterTraceHeldRadiusLocalJan02 anchor Ïƒ ls z z' h l
-        (hs (Finset.mem_union_right _ hl))]
-    Â· unfold actualOldOccupiedIntProduct432
-      apply Finset.prod_congr rfl
-      intro l hl
-      have hh:lâˆˆ(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Ehard e:=by
-        rw [actualExplicitMasterLocalEHardIntEqJan02 anchor Ïƒ ls e]
-        exact hl
-      rw [actualExplicitMasterTraceNoiseRadiusLocalJan02 anchor Ïƒ ls z z' h l
-        (Or.inl (hs (Finset.mem_union_right _ hh)))]
-
-/-- Literal K outside-good and own hard factor replay on
-its actual true full retained raw list; the assigned Bad
-flags remain the original selected K packing. -/
-theorem actualExplicitMasterTraceKGuardsLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (q:K)(hq:qâˆˆactualExplicitMasterSelectedKJan02 Ïƒ):
-    let R:=actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls
-    actualOldOccupiedIncomingGood432 ((AÏƒ anchor Ïƒ).rawNative z) v.t (R.KSupport q\R.KFlags q)=
-      actualOldOccupiedIncomingGood432 ((AÏƒ anchor Ïƒ).rawNative z') v.t (R.KSupport q\R.KFlags q)âˆ§
-    actualOldOccupiedHardProduct432 (AÏƒ anchor Ïƒ) Ï‡Hard (R.Khard q) z=
-      actualOldOccupiedHardProduct432 (AÏƒ anchor Ïƒ) Ï‡Hard (R.Khard q) z':=by
-  dsimp only
-  have hs:=actualExplicitMasterTraceKGuardRawJan02 anchor Ïƒ ls q hq
-  constructor
-  Â· apply actualOldOccupiedIncomingGoodReadEq432
-    intro l hl
-    exact actualExplicitMasterTraceRawLocalJan02 anchor Ïƒ ls z z' h l
-      (hs (Finset.mem_union_left _ (Finset.mem_union_left _ hl)))
-  Â· unfold actualOldOccupiedHardProduct432
-    apply Finset.prod_congr rfl
-    intro l hl
-    rw [actualExplicitMasterTraceHeldRadiusLocalJan02 anchor Ïƒ ls z z' h l
-      (hs (Finset.mem_union_right _ hl))]
-
-/-- Exact original ordered rare prefix is unchanged if all
-its true physical-link noise radii are in the retained trace.
-Earlier prefix positions, the selected ordinal, and repeated
-physical links retain their original multiplicities. -/
-theorem actualExplicitMasterTraceRareOrdinalLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (args:List (Link N.val))(a:â„•)
-    (hargs:âˆ€eâˆˆargs,eâˆˆactualExplicitMasterTraceRawJan02 anchor Ïƒ lsâˆ¨
-      âˆƒiâˆˆactualExplicitMasterTraceZJan02 anchor Ïƒ ls,(wMaster.loc i).1=e):
-    actualExplicitRareValueOrdinalJan02 (AÏƒ anchor Ïƒ) Ï‡Rare args a z=
-      actualExplicitRareValueOrdinalJan02 (AÏƒ anchor Ïƒ) Ï‡Rare args a z':=by
-  by_cases ha:a<args.length
-  Â· rw [actualExplicitRareValueOrdinalExactJan02 _ _ args âŸ¨a,haâŸ©,
-      actualExplicitRareValueOrdinalExactJan02 _ _ args âŸ¨a,haâŸ©]
-    have hr:âˆ€lâˆˆargs,actualExplicitPhysicalRareProfileJan02 (AÏƒ anchor Ïƒ) Ï‡Rare z l=
-        actualExplicitPhysicalRareProfileJan02 (AÏƒ anchor Ïƒ) Ï‡Rare z' l:=by
-      intro l hl
-      unfold actualExplicitPhysicalRareProfileJan02
-      rw [actualExplicitMasterTraceNoiseRadiusLocalJan02 anchor Ïƒ ls z z' h l (hargs l hl)]
-    unfold actualExplicitRareValueJan02
-    rw [hr _ (List.get_mem _ _)]
-    have hm:(args.take a).map (actualExplicitPhysicalRareProfileJan02 (AÏƒ anchor Ïƒ) Ï‡Rare z)=
-        (args.take a).map (actualExplicitPhysicalRareProfileJan02 (AÏƒ anchor Ïƒ) Ï‡Rare z'):=by
-      apply List.map_congr_left
-      intro l hl
-      exact hr l (List.mem_of_mem_take hl)
-    rw [hm]
-  Â· simp [actualExplicitRareValueOrdinalJan02,ha]
-
-/-- Every actual default rare prefix argument was in the
-same key's explicit Z packet, not just its one rare witness
-or the union of unrelated outside completions. -/
-theorem actualExplicitMasterTraceDefaultArgsJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)(q:GlobalRareDefault)
-    (hq:actualOldCurrentOptionalGasKey432 sites r mult Kset O
-      âŸ¨q.val,(Finset.mem_filter.mp q.property).1âŸ©âˆˆÏƒ.members)
-    (e:Link N.val)(he:eâˆˆglobalDefaultArgs q):
-    âˆƒiâˆˆactualExplicitMasterTraceZJan02 anchor Ïƒ ls,(wMaster.loc i).1=e:=by
-  classical
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  let q0:O:=âŸ¨q.val,(Finset.mem_filter.mp q.property).1âŸ©
-  let k:=actualOldCurrentOptionalGasKey432 sites r mult Kset O q0
-  have ha:=(Finset.mem_filter.mp
-    (actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls)).2.1
-  have hact:actualActiveLink sites C.gaugeStep.L r Tree e=true:=by
-    unfold actualExplicitMasterDefaultArgsJan02 at he
-    split at he <;> try contradiction
-    unfold actualCorrectedDefaultRareArgsJan02 at he
-    split at he <;> simp_all [activeMaster]
-  let i:Act:=âŸ¨(e,0),by simp [actualOldOrdinaryActiveCols432,hact]âŸ©
-  have h1:iâˆˆ(MasterOptional q.val).z:=
-    actualExplicitMasterOptionalBaseZSubJan02 q.val
-      (actualExplicitMasterGlobalDefaultZContainsJan02
-      (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
-      (axialDecode:=axialDecode)(member:=member)(decode:=decode)(Î´F:=Î´F)(Î´Q:=Î´Q)(Cn:=Cn)
-      (anchorsTag:=anchorsTag)(covered:=covered)(lab:=globalLab)(stages:=stages)(pot:=pot)(extra:=globalExtra)
-      (O:=O)(globalTicket:=globalTicket.val) globalDefaultArgs q i he)
-  have h2:(MasterOptional q.val).zâŠ†(GlobalTable p).keyZ k:=by
-    unfold actualExplicitTrueGlobalMasterRecordJan02
-    apply actualExplicitCompleteGlobalOptionalZJan02
-    Â· rfl
-    Â· exact ha
-  exact âŸ¨i,Finset.mem_biUnion.mpr âŸ¨k,hq,h2 h1âŸ©,rflâŸ©
-
-theorem actualExplicitMasterTraceCompanionArgsLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (e:Copy)(he:eâˆˆactualExplicitMasterSelectedEJan02 Ïƒ):
-    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-    âˆ€lâˆˆglobalCompanionArgs p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e,
-      lâˆˆactualExplicitMasterTraceRawJan02 anchor Ïƒ ls:=by
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-  intro l hl
-  have hh:=actualExplicitMasterCompanionArgsExactJan02 anchor Ïƒ p hp e he
-  rw [hh] at hl
-  have hi:lâˆˆ(actualExplicitMasterCertifiedLocalGuardJan02 anchor Ïƒ ls).Eint e:=by
-    simpa [actualExplicitMasterCertifiedLocalGuardJan02,actualExplicitMasterCertifiedGuardOfMemberJan02,p]
-      using (Finset.mem_toList.mp hl)
-  rw [â†actualExplicitMasterLocalEHardIntEqJan02 anchor Ïƒ ls e] at hi
-  exact actualExplicitMasterTraceEGuardRawJan02 anchor Ïƒ ls e he (Finset.mem_union_right _ hi)
-
-/-- Per actual local key the whole original rare prefix
-replays, not only the representative link event. -/
-theorem actualExplicitMasterTraceRareKeyLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (k:Key)(hk:kâˆˆÏƒ.members):
-    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-    actualExplicitMasterTraceRareValueJan02 anchor Ïƒ k (actualExplicitGlobalOwnerTraceJan02 p k) Ï‡Rare z=
-      actualExplicitMasterTraceRareValueJan02 anchor Ïƒ k (actualExplicitGlobalOwnerTraceJan02 p k) Ï‡Rare z':=by
-  classical
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  dsimp only
-  unfold actualExplicitMasterTraceRareValueJan02
-  split
-  Â· next args a hguard hvariant=>
-    have hr:âˆƒe:Copy,
-        actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e)âˆ§
-        args=globalCompanionArgs p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e:=by
-      unfold actualExplicitGlobalOwnerTraceJan02 actualExplicitGlobalGuardTraceJan02 at hguard
-      split at hguard <;> simp_all
-    obtain âŸ¨e,hrole,haâŸ©:=hr
-    have he:eâˆˆactualExplicitMasterSelectedEJan02 Ïƒ:=by
-      apply Finset.mem_filter.mpr
-      refine âŸ¨?_,k,hk,hroleâŸ©
-      apply List.mem_toFinset.mpr
-      apply List.mem_filterMap.mpr
-      exact âŸ¨.inl e,List.mem_filterMap.mpr âŸ¨k,hAll k,hroleâŸ©,rflâŸ©
-    apply actualExplicitMasterTraceRareOrdinalLocalJan02 anchor Ïƒ ls z z' h
-    intro l hl
-    exact Or.inl (actualExplicitMasterTraceCompanionArgsLocalJan02 anchor Ïƒ ls e he l (ha â–¸ hl))
-  Â· split
-    Â· next q a hrole hrep=>
-      split
-      Â· next hq=>
-        have hkey:actualOldCurrentOptionalGasKey432 sites r mult Kset O
-            âŸ¨q,(Finset.mem_filter.mp hq).1âŸ©=k:=by
-          apply Subtype.ext
-          simp [actualOldCurrentOptionalGasKey432,actualOldComponentInheritedRole432,hrole]
-        apply actualExplicitMasterTraceRareOrdinalLocalJan02 anchor Ïƒ ls z z' h
-        intro l hl
-        exact Or.inr (actualExplicitMasterTraceDefaultArgsJan02 anchor Ïƒ ls âŸ¨q,hqâŸ©
-          (hkey.symm â–¸ hk) l hl)
-      Â· rfl
-    Â· rfl
-
-theorem actualExplicitMasterTraceRareProductLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val):
-    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-    actualExplicitMasterLocalRareMassJan02 anchor Ïƒ p Ï‡Rare z=
-      actualExplicitMasterLocalRareMassJan02 anchor Ïƒ p Ï‡Rare z':=by
-  dsimp only
-  unfold actualExplicitMasterLocalRareMassJan02 actualExplicitLocalSourceProjectionJan02
-  rw [List.map_map,List.map_map]
-  congr 1
-  apply List.map_congr_left
-  intro k hk
-  exact actualExplicitMasterTraceRareKeyLocalJan02 anchor Ïƒ ls z z' h k
-    (by simpa using (List.mem_filter.mp hk).2)
-
-/-- Entire genuine complete trace raw closure is available
-to each literal ordered key read (prior/region/Wick/post/
-original owner etc.), not only the initial global prefix. -/
-theorem actualExplicitMasterTraceTokenClosureJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (k:Key)(hk:kâˆˆÏƒ.members)(t:Read)
-    (ht:tâˆˆ(GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls)).keyRead k):
-    fixedRoleRawReads RF C.forest tâŠ†actualExplicitMasterTraceRawJan02 anchor Ïƒ ls:=by
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-  have hh:fixedRoleRawReads RF C.forest tâŠ†(GlobalTable p).keyRaw k:=by
-    unfold actualExplicitTrueGlobalMasterRecordJan02 at ht âŠ¢
-    apply actualExplicitCompleteGlobalAnyTokenClosureJan02
-    Â· exact ht
-    Â· exact (Finset.mem_filter.mp hp).2.1
-  intro e he
-  exact Finset.mem_biUnion.mpr âŸ¨k,hk,hh heâŸ©
-
-/-- Every registered physical read of this actual selected
-trace supplies the original fixed-outer role agreement for
-two fills, with complete repair/column closures. -/
-theorem actualExplicitMasterTraceFixedRoleAgreeJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (k:Key)(hk:kâˆˆÏƒ.members)(t:Read)
-    (ht:tâˆˆ(GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls)).keyRead k):
-    agreeBetweenÏƒ anchor Ïƒ z z' t:=by
-  intro e he
-  exact actualExplicitMasterTraceRawLocalJan02 anchor Ïƒ ls z z' h e
-    (actualExplicitMasterTraceTokenClosureJan02 anchor Ïƒ ls k hk t ht he)
-
-/-- Actual numbered local absolute sender/open label carries
-every original O/C read in its same ordered owner read. This
-uses the retained assignment value, not a support guess. -/
-theorem actualExplicitMasterTraceSelectedOpenReadJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (k:Key)(hk:kâˆˆÏƒ.members)
-    (hNames:Function.Injective regionNames)
-    (i j)(q:(actualOldResolvedOpen432 N M WMaster).bank.Path i j)
-    (hLabel:(âŸ¨i,.inl âŸ¨j,qâŸ©âŸ©:
-      ActualExplicitAbsoluteSlotLabelJan02 (actualOldResolvedOpen432 N M WMaster).bank
-        (actualOldResolvedPair432 N M WMaster).bank)âˆˆ
-      (actualExplicitGlobalOwnerTraceJan02 (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls) k).assignment)
-    (t:Read)(ht:tâˆˆ(actualOldResolvedOpen432 N M WMaster).reads i j q):
-    tâˆˆ(GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls)).keyRead k:=by
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  have hp:=(Finset.mem_filter.mp (actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls)).2.1
-  have hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
-  have hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
-    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hp
-    split at hp
-    Â· exact hp.2
-    Â· exact False.elim hp
-  rw [actualExplicitMasterTraceCompleteReadEqJan02 p k hv hm hNames]
-  have hOwn:tâˆˆactualExplicitMasterTraceOwnReadsJan02 (actualExplicitGlobalOwnerTraceJan02 p k):=by
-    unfold actualExplicitMasterTraceOwnReadsJan02
-    apply List.mem_flatMap.mpr
-    exact âŸ¨_,hLabel,by simp [actualExplicitAbsoluteSourceReadsJan02,ht]âŸ©
-  have hGeom:tâˆˆactualExplicitMasterTraceGeometryReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k):=
-    List.mem_append_right _ hOwn
-  simp [actualExplicitMasterTraceCompleteReadJan02,hGeom]
-
-/-- Actual numbered local absolute sender/open label carries
-every original O/C read in its same ordered owner read. This
-uses the retained assignment value, not a support guess. -/
-theorem actualExplicitMasterTraceSelectedPairReadJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (k:Key)(hk:kâˆˆÏƒ.members)
-    (hNames:Function.Injective regionNames)
-    (i j)(q:(actualOldResolvedPair432 N M WMaster).bank.Path i j)
-    (hLabel:(âŸ¨i,.inr (.inl âŸ¨j,qâŸ©)âŸ©:
-      ActualExplicitAbsoluteSlotLabelJan02 (actualOldResolvedOpen432 N M WMaster).bank
-        (actualOldResolvedPair432 N M WMaster).bank)âˆˆ
-      (actualExplicitGlobalOwnerTraceJan02 (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls) k).assignment)
-    (t:Read)(ht:tâˆˆ(actualOldResolvedPair432 N M WMaster).reads i j q):
-    tâˆˆ(GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls)).keyRead k:=by
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  have hp:=(Finset.mem_filter.mp (actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls)).2.1
-  have hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
-  have hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
-    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hp
-    split at hp
-    Â· exact hp.2
-    Â· exact False.elim hp
-  rw [actualExplicitMasterTraceCompleteReadEqJan02 p k hv hm hNames]
-  have hOwn:tâˆˆactualExplicitMasterTraceOwnReadsJan02 (actualExplicitGlobalOwnerTraceJan02 p k):=by
-    unfold actualExplicitMasterTraceOwnReadsJan02
-    apply List.mem_flatMap.mpr
-    exact âŸ¨_,hLabel,by simp [actualExplicitAbsoluteSourceReadsJan02,ht]âŸ©
-  have hGeom:tâˆˆactualExplicitMasterTraceGeometryReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k):=
-    List.mem_append_right _ hOwn
-  simp [actualExplicitMasterTraceCompleteReadJan02,hGeom]
-
-/-- Same true finite original Wick selected primitive on two physical
-fills. The actual between-read supplies coefficient equality, not
-the numerical master identity field. The structural dependent shape triangle is supplied by
-the actual finite original creation/removal grammar. -/
-theorem actualExplicitMasterTraceOpenPathLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (k:Key)(hk:kâˆˆÏƒ.members)
-    (i j)(p:(actualOldResolvedOpen432 N M WMaster).bank.Path i j)
-    (hNames:Function.Injective regionNames)
-    (hLabel:(âŸ¨i,.inl âŸ¨j,pâŸ©âŸ©:
-      ActualExplicitAbsoluteSlotLabelJan02 (actualOldResolvedOpen432 N M WMaster).bank
-        (actualOldResolvedPair432 N M WMaster).bank)âˆˆ
-      (actualExplicitGlobalOwnerTraceJan02 (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls) k).assignment):
-    (actualOldResolvedOpen432 N M (actualExplicitMasterClassWickJan02 anchor Ïƒ z)).bank.coef i j
-      ((actualExplicitMasterClassWickShapeJan02 anchor Ïƒ z).physicalOpen.shape i j p)=
-    (actualOldResolvedOpen432 N M (actualExplicitMasterClassWickJan02 anchor Ïƒ z')).bank.coef i j
-      ((actualExplicitMasterClassWickShapeJan02 anchor Ïƒ z').physicalOpen.shape i j p):=by
-  let H:=(actualExplicitMasterClassWickBetweenReadJan02 anchor Ïƒ z z').physicalOpen
-  rw [â†actualExplicitMasterClassOpenTriangleJan02 anchor Ïƒ z z' i j p]
-  apply H.coeff
-  intro t ht
-  apply actualExplicitMasterTraceFixedRoleAgreeJan02 anchor Ïƒ ls z z' h k hk
-  apply actualExplicitMasterTraceSelectedOpenReadJan02 anchor Ïƒ ls k hk hNames i j p hLabel
-  rw [(actualExplicitMasterClassWickShapeJan02 anchor Ïƒ z).physicalOpen.reads i j p]
-  exact ht
-
-/-- Same true finite original Wick selected primitive on two physical
-fills. The actual between-read supplies coefficient equality, not
-the numerical master identity field. The structural dependent shape triangle is supplied by
-the actual finite original creation/removal grammar. -/
-theorem actualExplicitMasterTracePairPathLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (k:Key)(hk:kâˆˆÏƒ.members)
-    (i j)(p:(actualOldResolvedPair432 N M WMaster).bank.Path i j)
-    (hNames:Function.Injective regionNames)
-    (hLabel:(âŸ¨i,.inr (.inl âŸ¨j,pâŸ©)âŸ©:
-      ActualExplicitAbsoluteSlotLabelJan02 (actualOldResolvedOpen432 N M WMaster).bank
-        (actualOldResolvedPair432 N M WMaster).bank)âˆˆ
-      (actualExplicitGlobalOwnerTraceJan02 (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls) k).assignment):
-    (actualOldResolvedPair432 N M (actualExplicitMasterClassWickJan02 anchor Ïƒ z)).bank.coef i j
-      ((actualExplicitMasterClassWickShapeJan02 anchor Ïƒ z).physicalPair.shape i j p)=
-    (actualOldResolvedPair432 N M (actualExplicitMasterClassWickJan02 anchor Ïƒ z')).bank.coef i j
-      ((actualExplicitMasterClassWickShapeJan02 anchor Ïƒ z').physicalPair.shape i j p):=by
-  let H:=(actualExplicitMasterClassWickBetweenReadJan02 anchor Ïƒ z z').physicalPair
-  rw [â†actualExplicitMasterClassPairTriangleJan02 anchor Ïƒ z z' i j p]
-  apply H.coeff
-  intro t ht
-  apply actualExplicitMasterTraceFixedRoleAgreeJan02 anchor Ïƒ ls z z' h k hk
-  apply actualExplicitMasterTraceSelectedPairReadJan02 anchor Ïƒ ls k hk hNames i j p hLabel
-  rw [(actualExplicitMasterClassWickShapeJan02 anchor Ïƒ z).physicalPair.reads i j p]
-  exact ht
-
-/-- Complete old retained q read at the actual selected
-first-mark/basis ordinal is part of this exact local key read.
-No surviving exterior basis or numerical zero is used. -/
-theorem actualExplicitMasterTracePriorReadLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (hNames:Function.Injective regionNames)(k:Key)(hk:kâˆˆÏƒ.members)
-    (v0:â„•Ã—BsÃ—Finset Mark)
-    (hv:v0âˆˆ(actualExplicitGlobalOwnerTraceJan02
-      (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls) k).prior)
-    (hRange:v0.1<GlobalRoles.length)(t:Read)
-    (ht:tâˆˆpriorRead (GlobalRoles.get âŸ¨v0.1,hRangeâŸ©) v0.2.2 v0.2.1)
-    (e:Link N.val)(he:eâˆˆfixedRoleRawReads RF C.forest t):
-    (AÏƒ anchor Ïƒ).rawNative z e=(AÏƒ anchor Ïƒ).rawNative z' e:=by
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  have hp:=(Finset.mem_filter.mp (actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls)).2.1
-  have h0:=actualExplicitMasterGlobalBranchValidJan02 p hp
-  have hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
-    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hp
-    split at hp
-    Â· exact hp.2
-    Â· exact False.elim hp
-  have hRead:tâˆˆ(GlobalTable p).keyRead k:=by
-    rw [actualExplicitMasterTraceCompleteReadEqJan02 p k h0 hm hNames]
-    have hprior:tâˆˆactualExplicitMasterTracePriorReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k):=by
-      unfold actualExplicitMasterTracePriorReadsJan02
-      apply List.mem_flatMap.mpr
-      exact âŸ¨v0,hv,by simpa [hRange] using htâŸ©
-    unfold actualExplicitMasterTraceCompleteReadJan02
-    simp [hprior]
-  exact actualExplicitMasterTraceRawLocalJan02 anchor Ïƒ ls z z' h e
-    (actualExplicitMasterTraceTokenClosureJan02 anchor Ïƒ ls k hk t hRead he)
-
-/-- Genuine previous output local coefficient theorem
-(restricted to actual retained old physical raw read tokens).
-This is the induction receipt of the previous same-law
-emitter. It is not a second numeric coefficient callback. -/
-theorem actualExplicitMasterTracePriorGroupedLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (hNames:Function.Injective regionNames)(k:Key)(hk:kâˆˆÏƒ.members)
-    (v0:â„•Ã—BsÃ—Finset Mark)
-    (hv:v0âˆˆ(actualExplicitGlobalOwnerTraceJan02
-      (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls) k).prior)
-    (hRange:v0.1<GlobalRoles.length)(e0:EâŠ•K)
-    (hRole:match GlobalRoles.get âŸ¨v0.1,hRangeâŸ© with
-      | .inl e=>e0=.inl e.1
-      | .inr (.inr q)=>e0=.inr q
-      | _=>False)
-    (hPrevLocal:âˆ€U U' q,qâˆˆpriorShape.keysâ†’âˆ€I B,
-      (âˆ€r0âˆˆpriorShape.reads q I,âˆ€l:Link N.val,
-        (.raw l:Read)âˆˆpriorDecode r0â†’U l=U' l)â†’
-      priorRaw U q I B=priorRaw U' q I B):
-    actualOldEmittedRoleCoefficient432 (P ((AÏƒ anchor Ïƒ).rawNative z)) e0 v0.2.2 v0.2.1=
-      actualOldEmittedRoleCoefficient432 (P ((AÏƒ anchor Ïƒ).rawNative z')) e0 v0.2.2 v0.2.1:=by
-  rw [actualExplicitPriorEmissionCoefficientJan02,actualExplicitPriorEmissionCoefficientJan02]
-  congr 1
-  apply List.map_congr_left
-  intro q hq
-  have hEm:=of_decide_eq_true (List.mem_filter.mp hq).2
-  apply hPrevLocal _ _ q (List.mem_filter.mp hq).1
-  intro r0 hr l hl
-  have ht:(.raw l:Read)âˆˆpriorRead (GlobalRoles.get âŸ¨v0.1,hRangeâŸ©) v0.2.2 v0.2.1:=by
-    cases hre:GlobalRoles.get âŸ¨v0.1,hRangeâŸ© with
-    | inl e=>
-      simp only [hre] at hRole
-      apply List.mem_flatMap.mpr
-      refine âŸ¨r0,?_,hlâŸ©
-      apply List.mem_flatMap.mpr
-      exact âŸ¨q,List.mem_filter.mpr âŸ¨(List.mem_filter.mp hq).1,by simp [hEm,hRole]âŸ©,hrâŸ©
-    | inr r1=>
-      cases r1 with
-      | inl o=>simp [hre] at hRole
-      | inr k0=>
-        simp only [hre] at hRole
-        apply List.mem_flatMap.mpr
-        refine âŸ¨r0,?_,hlâŸ©
-        apply List.mem_flatMap.mpr
-        exact âŸ¨q,List.mem_filter.mpr âŸ¨(List.mem_filter.mp hq).1,by simp [hEm,hRole]âŸ©,hrâŸ©
-  exact actualExplicitMasterTracePriorReadLocalJan02 anchor Ïƒ ls z z' h hNames k hk v0 hv hRange
-    (.raw l) ht l (by simp [fixedRoleRawReads])
-
-/-- Canonical trace observer using the same original class
-sample with arbitrary fixed numerical completion outside its
-own Used. Actual all-role local read replay proves that the
-completion is irrelevant; it is not a second physical draw. -/
-def actualExplicitMasterTraceLiftJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (u:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ lsâ†’â„):
-    (AÏƒ anchor Ïƒ).usedâ†’â„:=
-  fun i=>if h:iâˆˆactualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls then u âŸ¨i,hâŸ© else 0
-
-theorem actualExplicitMasterTraceLiftRestrictJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z:(AÏƒ anchor Ïƒ).usedâ†’â„)(i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls):
-    actualExplicitMasterTraceLiftJan02 anchor Ïƒ ls (fun j=>z j.val) i.val=z i.val:=by
-  simp [actualExplicitMasterTraceLiftJan02,i.property]
-
-/-- Local current Mayer and rare product replay on the same
-original nonratio key roster, keeping the malformed-key zero
-branch total. No local ratio is inserted here. -/
-theorem actualExplicitMasterTraceBaseLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (h3:âˆ€r:ActualOrdinaryClassicalC3Record N,âˆ€W,
-      actualOldPriorC3UnitValue432 r W=actualFreshC3RecordUnitJan02 r W)
-    (h4:âˆ€r:ActualOrdinaryClassicalC4Record N,âˆ€W,
-      actualOldPriorC4UnitValue432 r W=actualFreshC4RecordUnitJan02 r W):
-    actualExplicitMasterLocalDirectBaseJan02 anchor Ïƒ ls Ï‡Hard Ï‡Out CLout dOut Ï‡Rare z=
-      actualExplicitMasterLocalDirectBaseJan02 anchor Ïƒ ls Ï‡Hard Ï‡Out CLout dOut Ï‡Rare z':=by
-  unfold actualExplicitMasterLocalDirectBaseJan02 actualOldGammaNonRatioBase432
-  rw [actualExplicitMasterTraceRareProductLocalJan02 anchor Ïƒ ls z z' h]
-  congr 1
-  apply Finset.prod_congr rfl
-  intro q _
-  split
-  Â· exact actualExplicitMasterTraceCurrentMayerLocalJan02 anchor Ïƒ ls _ z z' h h3 h4
-  Â· rfl
-
-/- Insert in direct master after trace raw/explicit-Z and
-HeldRadiusRawOrZLocal, and before TraceOwnerBaseLocal. Imports:
-ActualMandatoryOwnerReplayJan02, ActualMandatoryRawSixReplayJan02,
-ActualMandatoryAffineReplayJan02, ActualMandatoryProfileReplayJan02,
-ActualMandatoryLikelihoodReadCrosswalkJan02. Original actual owner
-values and Used unchanged. Source candidate; no full strict coimport. -/
-
-theorem actualExplicitMasterTraceOwnerFactorLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (o:Owner)(ho:oâˆˆactualExplicitMasterLocalOwnersJan02 anchor Ïƒ ls):
-    actualOldReverseSelectedOwnerFactor432 OG
-      (actualExplicitMasterLocalOwnerValuesJan02 anchor Ïƒ) Î² o z=
-    actualOldReverseSelectedOwnerFactor432 OG
-      (actualExplicitMasterLocalOwnerValuesJan02 anchor Ïƒ) Î² o z':=by
-  classical
-  let A:=AÏƒ anchor Ïƒ
-  let OV:=actualExplicitMasterLocalOwnerValuesJan02 anchor Ïƒ
-  let X:=actualExplicitFreshOwnerMovingInputJan02 A
-  have hRaw:âˆ€ eâˆˆactualExplicitMasterTraceRawJan02 anchor Ïƒ ls,
-      A.rawNative z e=A.rawNative z' e:=
-    fun e he=>actualExplicitMasterTraceRawLocalJan02 anchor Ïƒ ls z z' h e he
-  have hZ:âˆ€ iâˆˆactualExplicitMasterTraceZJan02 anchor Ïƒ ls,
-      actualHeldCompletion A.used z unused i=actualHeldCompletion A.used z' unused i:=
-    fun i hi=>actualExplicitMasterTraceExplicitLocalJan02 anchor Ïƒ ls z z' h i hi
-  apply XuGap.ActualGeneratedComponentIntegrated851.actualMandatoryOwnerReplayJan02
-  Â· intro e he p hp
-    have hr:=(actualExplicitMasterTraceMandatoryQueryRawZJan02 anchor Ïƒ ls o ho (.inl e) he).1
-    change rawValue (X z e.val.1).eval p=rawValue (X z' e.val.1).eval p
-    apply actualMandatoryRawSixReplayJan02 (I:=Act) G a b hÎ´
-      (actualOldDiagonalHistory432 C.gaugeHs) C.gaugeStep C.row v cut C.cutF C.cutC
-      (A.rawNative z) (A.rawNative z') A.Ubar V e.val.1 p
-    intro l hl
-    apply hRaw l (hr _ ?_)
-    -- Core .raw for a raw energy is RawEnergyCore union the
-    -- additional complete mandatory predictor query packet.
-    unfold actualExplicitMasterMandatoryQueryCoreJan02
-    simp only [hp,actualOldCurrentReadPacketUnion432]
-    exact Finset.mem_union_left _ hl
-  Â· intro e he a0 ha0
-    have hz:=(actualExplicitMasterTraceMandatoryQueryRawZJan02 anchor Ïƒ ls o ho (.inl e) he).2
-    change actualOldReverseHeldWeightedAffineCurrent432 A z e.val.1 a0=
-      actualOldReverseHeldWeightedAffineCurrent432 A z' e.val.1 a0
-    apply actualMandatoryAffineCurrentReplayJan02 (T:=T)(cut:=cut)
-    Â· intro q hq
-      exact actualExplicitSelectedLQOutsideJan02 S.template V T v cut Qcopy
-        sites r UF dchart cfrozen Ï‡frozen (e.val.1,a0) q hq
-    Â· intro i hi
-      apply hZ i (hz _ ?_)
-      -- Genuine active col loc i and actual possible row:
-      -- exactly P=active potential, all colors retained.
-      have hact:actualActiveLink sites C.gaugeStep.L r Tree (wMaster.loc i).1=true:=by
-        simpa [actualOldOrdinaryNativeWindows432,actualOldOrdinaryActiveCols432] using i.property
-      have hp:(wMaster.loc i)âˆˆactualOldAffineActivePotential432 T cut sites r Tree (e.val.1,a0):=
-        Finset.mem_product.mpr âŸ¨Finset.mem_filter.mpr âŸ¨hi,hactâŸ©,Finset.mem_univ _âŸ©
-      unfold actualExplicitMasterMandatoryQueryCoreJan02
-      simp only [ha0,actualOldAffinePacketCurrent432,actualOldAffineCurrentRowRead432,
-        actualOldAffinePacketUnion432,Finset.mem_filter,Finset.mem_univ,true_and]
-      exact Finset.mem_union_right _ hp
-  Â· intro e he a0 ha0
-    rfl
-  Â· intro d hd
-    rfl
-  Â· intro t ht
-    have hr:=(actualExplicitMasterTraceMandatoryQueryRawZJan02 anchor Ïƒ ls o ho
-      (.inr (.inr (.inl t))) ht).1
-    change actualOldNativeRawReverseLikelihoodKey432 G (A.rawNative z) a b t=
-      actualOldNativeRawReverseLikelihoodKey432 G (A.rawNative z') a b t
-    apply actualMandatoryLikelihoodRawReplayJan02 G
-    intro l hl
-    apply hRaw l (hr _ ?_)
-    rcases t with âŸ¨y,otâŸ©
-    cases ot <;> exact hl
-  Â· intro pr hp
-    have hq:=actualExplicitMasterTraceMandatoryQueryRawZJan02 anchor Ïƒ ls o ho
-      (.inr (.inr (.inr pr))) hp
-    change actualOldOwnerProfileValue432 (X z actualFirstIdentityChannel432)
-      Ï‡owner rho Î´ W cchart Sf Sn covered (actualOldIncomingFlagBad432 (A.rawNative z) v.t)
-      (actualActiveLink sites C.gaugeStep.L r Tree) (actualOldOccupiedHeldPhysicalRadius432 A z) pr =
-      actualOldOwnerProfileValue432 (X z' actualFirstIdentityChannel432)
-      Ï‡owner rho Î´ W cchart Sf Sn covered (actualOldIncomingFlagBad432 (A.rawNative z') v.t)
-      (actualActiveLink sites C.gaugeStep.L r Tree) (actualOldOccupiedHeldPhysicalRadius432 A z') pr
-    apply actualMandatoryProfileReplayJan02
-    Â· rfl
-    Â· intro f hf
-      subst pr
-      -- X identity-channel physical raw group, literal registered face.
-      change plaquetteGroup (actualOldOrdinarySignedNativeField432 N C.cutF (A.rawNative z)
-        actualFirstIdentityChannel432) f.1 (orderedFaceAxis f.2 0) (orderedFaceAxis f.2 1)=
-        plaquetteGroup (actualOldOrdinarySignedNativeField432 N C.cutF (A.rawNative z')
-        actualFirstIdentityChannel432) f.1 (orderedFaceAxis f.2 0) (orderedFaceAxis f.2 1)
-      rw [actualOldOrdinarySignedNativeFieldIdentity432,actualOldOrdinarySignedNativeFieldIdentity432]
-      have hr:âˆ€lâˆˆrawFacePhysicalReads432 (f.1,orderedFaceAxis f.2 0,orderedFaceAxis f.2 1),
-          A.rawNative z l=A.rawNative z' l:=fun l hl=>hRaw l (hq.1 hl)
-      unfold plaquetteGroup
-      rw [hr _ (by simp [rawFacePhysicalReads432]),hr _ (by simp [rawFacePhysicalReads432]),
-        hr _ (by simp [rawFacePhysicalReads432]),hr _ (by simp [rawFacePhysicalReads432])]
-    Â· intro b0 hb0
-      subst pr
-      have hr:âˆ€lâˆˆrawBondCompleteReads432 G b0,A.rawNative z l=A.rawNative z' l:=
-        fun l hl=>hRaw l (hq.1 hl)
-      have hQ:rawPredictor432 G (A.rawNative z) a b hÎ´ b0=
-          rawPredictor432 G (A.rawNative z') a b hÎ´ b0:=
-        (rawBondAndLikelihoodReadEq432 G (A.rawNative z) (A.rawNative z') a b hÎ´ b0 hr).1
-      change actualOldOrdinarySignedNativeField432 M C.cutC V actualFirstIdentityChannel432 b0 *
-        (actualOldOrdinarySignedNativeField432 M C.cutC (rawPredictor432 G (A.rawNative z) a b hÎ´)
-          actualFirstIdentityChannel432 b0)â»Â¹=
-        actualOldOrdinarySignedNativeField432 M C.cutC V actualFirstIdentityChannel432 b0 *
-        (actualOldOrdinarySignedNativeField432 M C.cutC (rawPredictor432 G (A.rawNative z') a b hÎ´)
-          actualFirstIdentityChannel432 b0)â»Â¹
-      simp only [actualOldOrdinarySignedNativeFieldIdentity432,hQ]
-    Â· intro x hx hcovered
-      subst pr
-      exact actualOldIncomingFlagCompleteReadEq432 (A.rawNative z) (A.rawNative z') v.t x
-        (fun l hl=>hRaw l (hq.1 hl))
-    Â· intro e he hact
-      subst pr
-      let q:Link N.valÃ—Fin 3:=(e,0)
-      have hqA:qâˆˆactualOldOrdinaryActiveCols432 N M C.gaugeStep.L sites r Tree:=by
-        simp [actualOldOrdinaryActiveCols432,q,hact]
-      let i:Act:=âŸ¨q,hqAâŸ©
-      have hi:iâˆˆactualExplicitMasterTraceZJan02 anchor Ïƒ ls:=by
-        apply hq.2
-        -- Default coordinate link is {e}; exact physical used
-        -- preimage includes every genuine active color.
-        simp [actualExplicitMasterMandatoryQueryCoreJan02,actualOldCurrentDefaultCoordinateLink432,
-          actualOldCurrentPhysicalCoordinateUsed432,actualOldUsedCoordinates_mem432,i,q]
-      exact actualExplicitMasterTraceHeldRadiusRawOrZLocalJan02 anchor Ïƒ ls z z' h e
-        (Or.inr âŸ¨i,hi,rflâŸ©)
-    Â· intro e he hact
-      subst pr
-      let q:Link N.valÃ—Fin 3:=(e,0)
-      have hqA:qâˆˆactualOldOrdinaryActiveCols432 N M C.gaugeStep.L sites r Tree:=by
-        simp [actualOldOrdinaryActiveCols432,q,hact]
-      let i:Act:=âŸ¨q,hqAâŸ©
-      have hi:iâˆˆactualExplicitMasterTraceZJan02 anchor Ïƒ ls:=by
-        apply hq.2
-        simp [actualExplicitMasterMandatoryQueryCoreJan02,actualOldCurrentDefaultCoordinateLink432,
-          actualOldCurrentPhysicalCoordinateUsed432,actualOldUsedCoordinates_mem432,i,q]
-      exact actualExplicitMasterTraceHeldRadiusRawOrZLocalJan02 anchor Ïƒ ls z z' h e
-        (Or.inr âŸ¨i,hi,rflâŸ©)
-  Â· rfl
-
-theorem actualExplicitMasterTraceOwnerBaseLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (h3:âˆ€r:ActualOrdinaryClassicalC3Record N,âˆ€W,
-      actualOldPriorC3UnitValue432 r W=actualFreshC3RecordUnitJan02 r W)
-    (h4:âˆ€r:ActualOrdinaryClassicalC4Record N,âˆ€W,
-      actualOldPriorC4UnitValue432 r W=actualFreshC4RecordUnitJan02 r W):
-    actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor Ïƒ ls
-      (actualExplicitMasterLocalDirectBaseJan02 anchor Ïƒ ls Ï‡Hard Ï‡Out CLout dOut Ï‡Rare) (fun _=>1) z=
-    actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor Ïƒ ls
-      (actualExplicitMasterLocalDirectBaseJan02 anchor Ïƒ ls Ï‡Hard Ï‡Out CLout dOut Ï‡Rare) (fun _=>1) z':=by
-  unfold actualExplicitMasterLocalOwnerRatioBaseWeightJan02 actualOldReverseLocalOwnerScalarWeight432
-  rw [actualExplicitMasterTraceBaseLocalJan02 anchor Ïƒ ls z z' h h3 h4]
-  have hO:(âˆoâˆˆactualExplicitMasterLocalOwnersJan02 anchor Ïƒ ls,
-      actualOldReverseSelectedOwnerFactor432 OG (actualExplicitMasterLocalOwnerValuesJan02 anchor Ïƒ) Î² o z)=
-    (âˆoâˆˆactualExplicitMasterLocalOwnersJan02 anchor Ïƒ ls,
-      actualOldReverseSelectedOwnerFactor432 OG (actualExplicitMasterLocalOwnerValuesJan02 anchor Ïƒ) Î² o z') :=
-    Finset.prod_congr rfl (fun o ho=>actualExplicitMasterTraceOwnerFactorLocalJan02 anchor Ïƒ ls z z' h o ho)
-  have hR:(âˆg:actualExplicitGlobalMasterLocalRatiosJan02 Ïƒ,
-      actualExplicitMasterLocalRatioMayerJan02 anchor Ïƒ ls g z)=
-    (âˆg:actualExplicitGlobalMasterLocalRatiosJan02 Ïƒ,
-      actualExplicitMasterLocalRatioMayerJan02 anchor Ïƒ ls g z') :=
-    Finset.prod_congr rfl (fun g _=>actualExplicitMasterTraceRatioLocalJan02 anchor Ïƒ ls g z z' h)
-  rw [hO,hR]
-
-/-- Exact one numerator replay reduces to the actual owner,
-current nonratio, and original assigned exterior source.
-Existing ratio and rare replay are already derived. -/
-theorem actualExplicitMasterTraceWeightedLocalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (odd:Markâ†’Bool)(out:Finset (SignedSlot NS))
-    (z z':(AÏƒ anchor Ïƒ).usedâ†’â„)
-    (h:âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)
-    (h3:âˆ€r:ActualOrdinaryClassicalC3Record N,âˆ€W,
-      actualOldPriorC3UnitValue432 r W=actualFreshC3RecordUnitJan02 r W)
-    (h4:âˆ€r:ActualOrdinaryClassicalC4Record N,âˆ€W,
-      actualOldPriorC4UnitValue432 r W=actualFreshC4RecordUnitJan02 r W)
-    (hAssigned:let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-      let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls
-      let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor Ïƒ p hp
-      actualExplicitMasterLocalAssignedAtJan02 anchor Ïƒ p hp Ï‡Hard Ï‡Int
-        (allClassMargins anchor Ïƒ ls) odd out d z=
-      actualExplicitMasterLocalAssignedAtJan02 anchor Ïƒ p hp Ï‡Hard Ï‡Int
-        (allClassMargins anchor Ïƒ ls) odd out d z'):
-    actualExplicitMasterLocalWeightedAtJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut
-      (allClassMargins anchor Ïƒ ls) odd out z=
-    actualExplicitMasterLocalWeightedAtJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut
-      (allClassMargins anchor Ïƒ ls) odd out z':=by
-  unfold actualExplicitMasterLocalWeightedAtJan02
-  rw [hAssigned,actualExplicitMasterTraceOwnerBaseLocalJan02 anchor Ïƒ ls z z' h h3 h4]
-
-/-- Exact same original signed normalized marginal reentry of
-one local resolved activity. The remaining hReplay is the true
-complete numerical source locality (not assumed from mere
-support equality). Once proven for every physical role, no
-outside-completion class enlargement affects this integral. -/
-theorem actualExplicitMasterResolvedTraceMarginalJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (odd:Markâ†’Bool)(out:Finset (SignedSlot NS))
-    (hÎ²:0<Î².re)(hCov:((AÏƒ anchor Ïƒ).w.cov (AÏƒ anchor Ïƒ).rows).PosDef)
-    (hReplay:âˆ€z z':(AÏƒ anchor Ïƒ).usedâ†’â„,
-      (âˆ€i:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls,z i.val=z' i.val)â†’
-      actualExplicitMasterLocalWeightedAtJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut
-        (allClassMargins anchor Ïƒ ls) odd out z=
-      actualExplicitMasterLocalWeightedAtJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut
-        (allClassMargins anchor Ïƒ ls) odd out z')
-    (hI:Integrable (fun z=>
-      actualExplicitMasterLocalWeightedAtJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut
-        (allClassMargins anchor Ïƒ ls) odd out z*
-      actualComplexDensity (actualHeldLocalPrecision (AÏƒ anchor Ïƒ).w (AÏƒ anchor Ïƒ).rows
-        (AÏƒ anchor Ïƒ).used y) Î² z)):
-    actualExplicitMasterLocalResolvedIntegralJan02 anchor Ïƒ ls odd out=
-      âˆ«u:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ lsâ†’â„,
-        actualExplicitMasterLocalWeightedAtJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut
-          (allClassMargins anchor Ïƒ ls) odd out (actualExplicitMasterTraceLiftJan02 anchor Ïƒ ls u)*
-        actualComplexDensity (actualHeldLocalPrecision
-          (actualUsedCoordinateWindow (AÏƒ anchor Ïƒ).w (AÏƒ anchor Ïƒ).used)
-          (AÏƒ anchor Ïƒ).rows (actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls) y) Î² u:=by
-  let f:=fun u:actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ lsâ†’â„=>
-    actualExplicitMasterLocalWeightedAtJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut
-      (allClassMargins anchor Ïƒ ls) odd out (actualExplicitMasterTraceLiftJan02 anchor Ïƒ ls u)
-  have he:âˆ€z:(AÏƒ anchor Ïƒ).usedâ†’â„,
-      f (fun i=>z i.val)=actualExplicitMasterLocalWeightedAtJan02 anchor Ïƒ ls
-        Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut (allClassMargins anchor Ïƒ ls) odd out z:=by
-    intro z
-    exact hReplay _ _ (actualExplicitMasterTraceLiftRestrictJan02 anchor Ïƒ ls z)
-  unfold actualExplicitMasterLocalResolvedIntegralJan02
-  have hI':Integrable (fun z=>f (fun i=>z i.val)*
-      actualComplexDensity (actualHeldLocalPrecision (AÏƒ anchor Ïƒ).w (AÏƒ anchor Ïƒ).rows
-        (AÏƒ anchor Ïƒ).used y) Î² z):=by simpa only [he] using hI
-  simpa only [he,f] using actualExplicitTraceNestedIntegralJan02 (AÏƒ anchor Ïƒ).w (AÏƒ anchor Ïƒ).rows
-    (AÏƒ anchor Ïƒ).used (actualExplicitMasterTraceNestedUsedJan02 anchor Ïƒ ls) y hy Î² hÎ² hCov f hI'
-
-def actualExplicitMasterResolvedFirstMarksJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ):List (Finset Mark):=
-  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls
-  ((actualExplicitMasterLocalFirstTraceJan02 anchor Ïƒ p).map (fun t=>t.2.2)).filter
-    (fun I=>decide I.Nonempty)
-
-/- Actual master context (c56a357f..., after the direct resolved
-emission snippet). Source candidate. Eliminate the explicit pairwise
-markedInput premise using the actual original filtered branch. -/
-
-theorem actualExplicitValidMarkFirstPairwiseJan02 {A:Finset Mark}
-    {bs:List (Finset MarkÃ—Finset Mark)}
-    (h:ActualExplicitProvenanceChainFiberJan02.valid A bs):
-    (bs.map Prod.fst).Pairwise Disjoint:=by
-  induction bs generalizing A with
-  | nil=>simp
-  | cons bc bs ih=>
-    obtain âŸ¨b,câŸ©:=bc
-    obtain âŸ¨hd,_,htâŸ©:=h
-    simp only [List.map_cons,List.pairwise_cons]
-    refine âŸ¨?_,ih htâŸ©
-    intro a ha
-    have haC:aâŠ†c:=by
-      intro x hx
-      rw [â†ActualExplicitProvenanceChainFiberJan02.validFirstProjection ht,
-        ActualExplicitProvenanceChainFiberJan02.mem_basisUnion]
-      exact âŸ¨a,ha,hxâŸ©
-    exact hd.mono_right haC
-
-theorem actualExplicitMasterActualGlobalMarksDistinctJan02(anchor:Key)(Ïƒ:Signature)
-    (p:GB)(hp:pâˆˆGroup anchor Ïƒ)
-    (i j:Fin GlobalRoles.length)(hij:iâ‰ j):
-    Disjoint (p.1.2.2 i).1 (p.1.2.2 j).1:=by
-  classical
-  have hall:pâˆˆallGlobal:=(Finset.mem_filter.mp hp).1
-  have hvalid:ActualExplicitProvenanceChainFiberJan02.valid (Marks p) (gcs p):=
-    (Finset.mem_filter.mp hall).2
-  have h:=actualExplicitValidMarkFirstPairwiseJan02 hvalid
-  rw [List.map_ofFn,List.pairwise_ofFn] at h
-  rcases lt_or_gt_of_ne hij with hij|hji
-  Â· exact h hij
-  Â· exact (h hji).symm
-
-theorem actualExplicitMasterLocalMarksPairwiseJan02(anchor:Key)(Ïƒ:Signature)
-    (p:GB)(hp:pâˆˆGroup anchor Ïƒ):
-    ((actualExplicitMasterLocalFirstTraceJan02 anchor Ïƒ p).map
-      (fun t=>t.2.2)).Pairwise Disjoint:=by
-  classical
-  let f (k:Key):= (List.finRange GlobalRoles.length).filterMap (fun i=>
-    if actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=
-        some (GlobalRoles.get i)
-    then some (i.val,(p.1.2.1.2.2.2.2 i).1,(p.1.2.2 i).1) else none)
-  let L:=globalOrder.filter (fun k=>kâˆˆÏƒ.members)
-  have hL:L.Nodup:=hOrder.filter _
-  have hflat:(L.flatMap f).Pairwise (fun t u=>Disjoint t.2.2 u.2.2):=by
-    rw [List.pairwise_flatMap]
-    constructor
-    Â· intro k _
-      apply (List.nodup_finRange GlobalRoles.length).filterMap
-      intro i j hij a ha b hb
-      unfold f at ha hb
-      split at ha <;> split at hb
-      next _ _=> exact (Option.some.inj ha) â–¸ (Option.some.inj hb) â–¸
-        actualExplicitMasterActualGlobalMarksDistinctJan02 anchor Ïƒ p hp i j hij
-      all_goals contradiction
-    Â· apply hL.imp
-      intro k l hkl a ha b hb
-      obtain âŸ¨i,_,hiâŸ©:=List.mem_filterMap.mp ha
-      obtain âŸ¨j,_,hjâŸ©:=List.mem_filterMap.mp hb
-      split at hi <;> split at hj
-      next hki hlj=>
-        have hij:iâ‰ j:=by
-          intro h
-          subst j
-          exact hkl ((actualOldPregraphIndexedRoleGasKey_unique432 DMn.shape SLMn.shape
-            mult Bset Kset O globalOrder i k hki).symm.trans
-            (actualOldPregraphIndexedRoleGasKey_unique432 DMn.shape SLMn.shape
-              mult Bset Kset O globalOrder i l hlj))
-        exact (Option.some.inj hi) â–¸ (Option.some.inj hj) â–¸
-          actualExplicitMasterActualGlobalMarksDistinctJan02 anchor Ïƒ p hp i j hij
-      all_goals contradiction
-  have hs:= (List.mergeSort_perm (L.flatMap f) (fun a b=>a.1â‰¤b.1)).symm.pairwise
-    hflat (fun h=>h.symm)
-  have htrace:actualExplicitMasterLocalFirstTraceJan02 anchor Ïƒ p=
-      (L.flatMap f).mergeSort (fun a b=>a.1â‰¤b.1):=by
-    unfold actualExplicitMasterLocalFirstTraceJan02 actualExplicitLocalSourceProjectionJan02
-    simp only [List.flatMap_map,Function.comp_def]
-    congr 1
-    apply List.flatMap_congr_left
-    intro k hk
-    simp [f,actualExplicitGlobalOwnerTraceJan02,actualExplicitMasterPriorFirstRecordsJan02,List.get_ofFn]
-  rw [htrace]
-  exact hs.map (fun t=>t.2.2) (fun _ _ h=>h)
-
-theorem actualExplicitMasterResolvedFirstMarksDisjointJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ):
-    (actualExplicitMasterResolvedFirstMarksJan02 anchor Ïƒ ls).Pairwise Disjoint:=by
-  unfold actualExplicitMasterResolvedFirstMarksJan02
-  exact (actualExplicitMasterLocalMarksPairwiseJan02 anchor Ïƒ
-    (actualExplicitMasterLocalRepresentativeJan02 anchor Ïƒ ls)
-    (actualExplicitMasterLocalRepresentativeMemJan02 anchor Ïƒ ls)).filter _
-
-
-def actualExplicitMasterResolvedActivityJan02(anchor:Key)(Ïƒ:Signature)
-    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ)
-    (odd:Markâ†’Bool):
-    ActualIntegratedFullActivity (Site:=NativeSite M.val)(ExtLabel:=Mark)(Out:=SignedSlot NS):=by
-  classical
-  refine âŸ¨Ïƒ.support,BadSelectedâˆ©Ïƒ.support,
-    actualExplicitMasterResolvedFirstMarksJan02 anchor Ïƒ ls,?_,actualExplicitMasterResolvedFirstMarksDisjointJan02 anchor Ïƒ ls,?_âŸ©
-  Â· intro I hi
-    have h:= (List.mem_filter.mp hi).2
-    exact of_decide_eq_true h
-  Â· exact âˆ‘ out:Finset (SignedSlot NS),
-      actualExplicitMasterLocalResolvedIntegralJan02 anchor Ïƒ ls odd out â€¢ actualOutputBasis out
-
-/-- For each fixed output basis this is the previous grouped sum.
-Use the actual per-trace integrability (joint marginal), not a
-new density or probability. -/
-theorem actualExplicitMasterResolvedIntegral_sumJan02(anchor:Key)(Ïƒ:Signature)
-    (odd:Markâ†’Bool)(out:Finset (SignedSlot NS))
-    (hint:âˆ€ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ,
-      Integrable (fun z:(AÏƒ anchor Ïƒ).usedâ†’â„=>
-        actualExplicitMasterLocalWeightedAtJan02 anchor Ïƒ ls Ï‡Hard Ï‡Int Ï‡Rare Ï‡Out CLout dOut
-          (allClassMargins anchor Ïƒ ls) odd out z *
-          actualComplexDensity (actualHeldLocalPrecision (AÏƒ anchor Ïƒ).w
-            (AÏƒ anchor Ïƒ).rows (AÏƒ anchor Ïƒ).used y) Î² z)):
-    (âˆ‘ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor Ïƒ,
-      actualExplicitMasterLocalResolvedIntegralJan02 anchor Ïƒ ls odd out)=
-      actualExplicitMasterLocalIntegratedJan02 anchor Ïƒ odd out:=by
-  classical
-  unfold actualExplicitMasterLocalIntegratedJan02 actualExplicitMasterLocalResolvedIntegralJan02
-    actualExplicitMasterLocalWeightedSumJan02
-  simp only [Finset.sum_mul]
-  rw [integral_finset_sum Finset.univ (fun ls _=>hint ls)]
-
-/- The exact next step at the ORIGINAL fixed output field R (same native
-output side, true complete face roster):
-  Î“ l := actualOldFinalOutputFlagGuard432 R
-    (actualExplicitMasterResolvedActivityJan02 l.anchor l.signature l.trace odd l.markDisjoint)
-Do NOT enlarge l.signature.support by actualOldFinalFlagOnlyReads432.
-Build original regular tuples from Î“; their value already includes each
-final predicate. Carry the chronological list of tests (X,D) into
-ActualOldEmittedFinalFlagHistory432. For a restored owner, include F leaves
-and each of the m_r actual negative connected-tuple copies, each with its
-full test list. No second factor of a flag predicate.
--/
-
-/-- The actual input slot owner is the unique original first
-basis supplying it at its numbered role. This uses the
-original tracked actualOldProvenanceOwner_mem432 and
-actualOldValidBasisProvenance_uniqueOwner432 receipts. -/
-theorem actualExplicitMasterIncomingOwnerFirstJan02(p:GB)(hp:(GlobalTable p).table.admissible)
-    (i:Fin GlobalRoles.length)(a:SignedSlot (Slot N.val))
-    (ha:aâˆˆ(p.1.2.1.2.2.2.2 i).1):
-    gown p hp (.inr (.inl a))=
-      some (actualOldPregraphIndexedRoleGasKey432 DMn.shape SLMn.shape mult Bset Kset O globalOrder i):=by
-  let hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
-  let j:Fin (gbs p).length:=Fin.cast hv.2.1.symm i
-  have hj:aâˆˆ((gbs p).get j).1:=by simpa [j] using ha
-  have hA:aâˆˆga p:=by
-    rw [â†actualOldValidBasisProvenance_union432 (ga p) (gbs p) hv.1]
-    apply (ActualExplicitProvenanceChainFiberJan02.mem_basisUnion a _).mpr
-    exact âŸ¨((gbs p).get j).1,List.mem_map.mpr âŸ¨(gbs p).get j,List.get_mem _ _,rflâŸ©,hjâŸ©
-  obtain âŸ¨o,ho,huâŸ©:=actualOldValidBasisProvenance_uniqueOwner432 (ga p) (gbs p) hv.1 a hA
-  have hown:actualOldProvenanceOwner432 (ga p) (gbs p) hv.1 âŸ¨a,hAâŸ©=j:=
-    (hu _ (actualOldProvenanceOwner_mem432 (ga p) (gbs p) hv.1 âŸ¨a,hAâŸ©)).trans (hu j hj).symm
-  unfold actualExplicitMasterGlobalSlotOwnJan02 actualOldPregraphPhysicalSlotGasKey432
-  rw [actualOldLaterPhysicalKeyOwner_old432 _ _ _ _ _ _ âŸ¨a,hAâŸ©]
-  simp [hown,j,actualOldPregraphProvenanceOwnerGasKey432]
-
-/-- Local incoming physical basis equals union of the actual
-numbered first basis choices in this component. This is the
-old exterior provenance restriction, with exact role/key owner
-rather than numerical equality or surviving-output choice. -/
-theorem actualExplicitMasterLocalIncomingFromFirstJan02(anchor:Key)(Ïƒ:Signature)(p:GB)(hp:pâˆˆGroup anchor Ïƒ):
-    actualExplicitMasterLocalIncomingBasisJan02 anchor Ïƒ p=
-      ActualExplicitProvenanceChainFiberJan02.basisUnion
-        ((actualExplicitMasterLocalFirstTraceJan02 anchor Ïƒ p).map (fun t=>t.2.1)):=by
-  classical
-  ext a
-  rw [ActualExplicitProvenanceChainFiberJan02.mem_basisUnion]
-  constructor
-  Â· intro ha
-    have hkey:(.inr (.inl a):ActualSlots (Slot N.val))âˆˆSet.range
-      (actualOldLaterInheritedThreeListKey432 (actualExplicitMasterLocalIncomingBasisJan02 anchor Ïƒ p)
-        (actualExplicitMasterLocalComparisonBasisJan02 anchor Ïƒ p)):=
-      (actualExplicitCanonicalOldKeyRangeJan02 _ _ _).mpr (Or.inl âŸ¨a,ha,rflâŸ©)
-    obtain âŸ¨v,hv,hkeyvâŸ©:=(actualExplicitCanonicalLocalKeyRangeJan02 WMaster
-      (actualExplicitMasterLocalAbsPathLabelsJan02 anchor Ïƒ p)
-      (actualExplicitMasterLocalAbsNoRawJan02 anchor Ïƒ p hp) _).mp hkey
-    obtain âŸ¨i,k,hk,ho,hiâŸ©:=(actualExplicitMasterLocalAbsMemJan02 anchor Ïƒ p hp v).mp hv
-    have hA:aâˆˆga p:=by
-      have h:= (actualExplicitCanonicalOldKeyRangeJan02 (ga p) (gc p) _).mp
-        âŸ¨i,(congrArg Sigma.fst hi).trans hkeyvâŸ©
-      rcases h with âŸ¨b,hb,heâŸ©|âŸ¨c,hc,heâŸ©
-      Â· simpa using (Sum.inl.inj (Sum.inr.inj he)) â–¸ hb
-      Â· cases he
-    let hv0:=actualExplicitMasterGlobalBranchValidJan02 p (Finset.mem_filter.mp hp).2.1
-    let j:=actualOldProvenanceOwner432 (ga p) (gbs p) hv0.1 âŸ¨a,hAâŸ©
-    let l:Fin GlobalRoles.length:=Fin.cast hv0.2.1 j
-    have hj:aâˆˆ(p.1.2.1.2.2.2.2 l).1:=by
-      simpa [l,j] using actualOldProvenanceOwner_mem432 (ga p) (gbs p) hv0.1 âŸ¨a,hAâŸ©
-    have ho':gown p (Finset.mem_filter.mp hp).2.1 (.inr (.inl a))=
-      some (actualOldPregraphIndexedRoleGasKey432 DMn.shape SLMn.shape mult Bset Kset O globalOrder l):=
-      actualExplicitMasterIncomingOwnerFirstJan02 p _ l a hj
-    rw [(congrArg Sigma.fst hi).trans hkeyv,ho'] at ho
-    have hloc:actualOldPregraphIndexedRoleGasKey432 DMn.shape SLMn.shape mult Bset Kset O globalOrder lâˆˆÏƒ.members:=
-      (Option.some.inj ho) â–¸ hk
-    exact âŸ¨(p.1.2.1.2.2.2.2 l).1,List.mem_map.mpr âŸ¨(l.val,(p.1.2.1.2.2.2.2 l).1,(p.1.2.2 l).1),
-      (actualExplicitMasterFirstTraceMemJan02 anchor Ïƒ p _).mpr âŸ¨l,hloc,rflâŸ©,rflâŸ©,hjâŸ©
-  Â· rintro âŸ¨B,hB,haâŸ©
-    obtain âŸ¨t,ht,rflâŸ©:=List.mem_map.mp hB
-    obtain âŸ¨j,hj,rflâŸ©:=(actualExplicitMasterFirstTraceMemJan02 anchor Ïƒ p t).mp ht
-    let hv0:=actualExplicitMasterGlobalBranchValidJan02 p (Finset.mem_filter.mp hp).2.1
-    have hA:aâˆˆga p:=by
-      rw [â†actualOldValidBasisProvenance_union432 (ga p) (gbs p) hv0.1]
-      apply (ActualExplicitProvenanceChainFiberJan02.mem_basisUnion a _).mpr
-      let i:Fin (gbs p).length:=Fin.cast hv0.2.1.symm j
-      exact âŸ¨((gbs p).get i).1,List.mem_map.mpr âŸ¨(gbs p).get i,List.get_mem _ _,rflâŸ©,by simpa [i] using haâŸ©
-    obtain âŸ¨i,hiâŸ©:=(actualExplicitCanonicalOldKeyRangeJan02 (ga p) (gc p) _).mpr (Or.inl âŸ¨a,hA,rflâŸ©)
-    have ho:=actualExplicitMasterIncomingOwnerFirstJan02 p (Finset.mem_filter.mp hp).2.1 j a ha
-    have hm:glabel p iâˆˆactualExplicitMasterLocalAbsPathLabelsJan02 anchor Ïƒ p:=
-      (actualExplicitMasterLocalAbsMemJan02 anchor Ïƒ p hp _).mpr
-        âŸ¨i,_,hj,hi â–¸ ho,rflâŸ©
-    unfold actualExplicitMasterLocalIncomingBasisJan02 actualExplicitAbsoluteIncomingSetJan02
-    exact List.mem_toFinset.mpr (List.mem_filterMap.mpr âŸ¨_,hm,by simp [actualExplicitAbsoluteSlotLabelJan02,hi]âŸ©)
-
-
-end ActualGlobalMaster
-end Occupied
-end Step17Source.Occupied.ExplicitTwoPhaseDirectProvenanceJan02
-
--- Direct source deliberately does not reenter the obsolete
--- legacy conditional wrapper and its old global hPopulation.
--- Exact historical source remains at commit 851ecd2839787418ad832434233fd1b7246622ea.
-#print axioms Step17Source.Occupied.ExplicitTwoPhaseDirectProvenanceJan02.actualExplicitMasterLocalIntegratedJan02
+  Â· intro x i j q k hk hßÝ}Ù¼­zÊ&ŠÛ^uµ¥ÍÍ¥‰±”¤¡¬é-•ä¤è(€€€5…ÍÑ•É•½µ•ÑÉåI•…‘ÌÀ¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤¬ô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••½µ•ÑÉåI•…‘Í)…¸ÀÈ¬€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤èõ‰ä(€¡…Ù”¡Øèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±	É…¹¡Y…±¥‘)…¸ÀÈÀ¡À(€¡…Ù”¡´é…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±	É…¹¡)…¸ÀÈ…Ð¡À(€€€ÍÁ±¥Ð…Ð¡À(€€€ƒ
+Ü•á…Ð¡À¸È(€€€ƒ
+Ü•á…Ð…±Í”¹•±¥´¡À(€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•½µ•ÑÉåI•…‘Í=™Y…±¥‘)…¸ÀÈÀ¡Ø¡´¬((¼´´Õ±°…ÑÕ…°½É¥¥¹…°Í•±•Ñ•É•…‘Ì…ÐÑ¡”½Ý¹•È°™É½´)Ñ¡”…‰Í½±ÕÑ”±½…°…ÍÍ¥¹µ•¹Ð€¡¥¹±Õ‘¥¹œÍ•¹µÑ…É•ÐÑ½­•¸)…¹½Á•¸µÑ…É•Ð½…ÉÍ”Í¥Ñ”¤¸Q¡”¥¹ÁÕÐµÍ¥Ñ”¥¹¥‘•¹”¥Ì)„Í•Á…É…Ñ”±¥Ñ•É…°½É¥¥¹…°±¥ÍÐì‰½Ñ ÁÉ•Í•ÉÙ”½É‘•È¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Ý¹•‘I•…‘Í)…¸ÀÈ¡ØéQÉ…”¤é1¥ÍÐI•…èô(€Ø¹…ÍÍ¥¹µ•¹Ð¹™±…Ñ5…À€¡…ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•=Ý¹•ÉÕ±±I•…‘Í)…¸ÀÈ(€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬(€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹É•…‘Ì€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹É•…‘Ì(€€€…ÑÕ…±=±‘A¡åÍ¥…±%¹ÁÕÑM¥Ñ•I•…ÐÌÈ…ÑÕ…±=±‘A¡åÍ¥…±=ÕÑÁÕÑM¥Ñ•I•…ÐÌÈ¤)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•%¹ÁÕÑM¥Ñ•Í)…¸ÀÈ¡ØéQÉ…”¤é1¥ÍÐI•…èô(€Ø¹…ÍÍ¥¹µ•¹Ð¹™±…Ñ5…À€¡…ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½ÑM¥Ñ•Í)…¸ÀÈ(€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Ý¹•‘I•…‘Í=™Y…±¥‘)…¸ÀÈ¡Àé¤(€€€€¡¡Øé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„À¤€¡‰ÌÀ§Š"œ¡‰ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀ§Š*¡Ý½ÉÀ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤¡¬é-•ä¤è(€€€…ÑÕ…±=±‘=Ý¹•‘•½É…Ñ¥½¹I•…‘ÌÐÌÈ€¡­•äÀ¤(€€€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬(€€€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹É•…‘Ì€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹É•…‘Ì(€€€€€…ÑÕ…±=±‘A¡åÍ¥…±%¹ÁÕÑM¥Ñ•I•…ÐÌÈ…ÑÕ…±=±‘A¡åÍ¥…±=ÕÑÁÕÑM¥Ñ•I•…ÐÌÈ(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÈÀ¡Ø¤€¡À¤¬ô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Ý¹•‘I•…‘Í)…¸ÀÈ€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤èõ‰ä(€Õ¹™½±…ÑÕ…±=±‘=Ý¹•‘•½É…Ñ¥½¹I•…‘ÌÐÌÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Ý¹•‘I•…‘Í)…¸ÀÈ(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•ÍÍ¥¹µ•¹ÑÍ=™Y…±¥‘)…¸ÀÈÀ¡Ø¬±1¥ÍÐ¹™±…Ñ5…Á}µ…Át(€Í¥µÁ}ÉÜm…ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•=Ý¹•ÉÕ±±I•…‘Í}•Å)…¸ÀÉt(€Í¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÉt()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•%¹ÁÕÑM¥Ñ•Í=™Y…±¥‘)…¸ÀÈ¡Àé¤(€€€€¡¡Øé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„À¤€¡‰ÌÀ§Š"œ¡‰ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀ§Š*¡Ý½ÉÀ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤¡¬é-•ä¤è(€€€…ÑÕ…±áÁ±¥¥Ñ%¹ÁÕÑ=Ý¹•ÉM¥Ñ•I•…‘Í)…¸ÀÈ€¡­•äÀ¤(€€€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÈÀ¡Ø¤€¡À¤¬ô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•%¹ÁÕÑM¥Ñ•Í)…¸ÀÈ€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤èõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ%¹ÁÕÑ=Ý¹•ÉM¥Ñ•I•…‘Í)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•%¹ÁÕÑM¥Ñ•Í)…¸ÀÈ(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•ÍÍ¥¹µ•¹ÑÍ=™Y…±¥‘)…¸ÀÈÀ¡Ø¬±1¥ÍÐ¹™±…Ñ5…Á}µ…Át(€Í¥µÁ}ÉÜm…ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½ÑM¥Ñ•Í}•Å)…¸ÀÉt(€Í¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÉt((¼´´ÑÕ…°½É¥¥¹…°É•¥½¸¹…µ”…¹Ý½É…ÐÑ¡”ÍÑ½É•‰½Õ¹‘•)É•Ù•ÉÍ”½É‘¥¹…°¸Q¡¥Ì•á…Ð±¥ÍÐ‘•½‘•Ì•Ù•Éä¡½Í•¸±½…°)Ý½É¥¹±Õ‘¥¹œ•µÁÑäÝ½É‘Ìì¥Ð¥Ì¹½Ð…¸…±°µÁ½ÍÍ¥‰±”±¥ÍÐ¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I•¥½¹]½É‘)…¸ÀÈ¡ÐëŠW_ŠT¤é=ÁÑ¥½¸(€€€€¡I•¥½»]ÑÕ…±=±‘AÉ¥•‘9Õµ‰•É•‘]½ÉÐÌÈ€¡M±½Ð8¹Ù…°¤I•…U¹¥Ð¤èõ‘¼(€±•ÐÉ½ßŠAÉ•¥½¹Í4¹É•Ù•ÉÍ•mÐ¸Åtü(€±•ÐÝ½É“ŠAÉ½Ü¸ÉmÐ¸Étü(€ÁÕÉ”€¡É½Ü¸Ä±Ý½É¤((¼´´=É¥¥¹…°‰…Í”½µÁ…É¥Í½¸É•…½É‘•È¥Ì¡É½¹½±½¥…°(¡Ñ¡”½É¥¥¹…°É•¥½¸±½½À¤ì•… Í•±•Ñ•É…ÜÝ½É¥ÌÑ¡”)…ÑÕ…°¡½Í•¸½ÕÉÉ•¹”¸Q¡”É…ÜÍ¥¸µ¥¹¥‘•¹”½É‘•È¥Ì)Ñ¡”½É¥¥¹…°É•Ù•ÉÍ•™Õ±°Õ¡…µ•°ÁÉ½‘ÕÐ¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ…É¥Í½¹I•…‘Í)…¸ÀÈ¡ÐéQÉ…”¤é1¥ÍÐI•…èô(€€¡Ð¹É•¥½¹Ì¹É•Ù•ÉÍ”¹™¥±Ñ•É5…À…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I•¥½¹]½É‘)…¸ÀÈ¤¹™±…Ñ5…À(€€€€¡™Õ¸Àôø¡À¸È¹Ý½É€ ¤¤¹É•…‘Ì¤)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ…É¥Í½¹I…ÝI•…‘Í)…¸ÀÈ¡ÐéQÉ…”¤é1¥ÍÐI•…èô(€€¡Ð¹É•¥½¹Ì¹™¥±Ñ•É5…À…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I•¥½¹]½É‘)…¸ÀÈ¤¹™±…Ñ5…À(€€€€¡™Õ¸ÀôùÀ¸È¹É…Ü¹µ…À€¡™Õ¸„ôùÑÕ…±=±‘A¡åÍ¥…±I•…ÐÌÈ¹™¥¹•M¥Ñ”(€€€€€€¡…ÑÕ…±=±‘½µÁ…É¥Í½¹U¹‘•É±å¥¹½½ÉÐÌÈ„¤¸Ä¤¤((¼´´Q¡”…ÑÕ…°½É¥¥¹…°Í•±•Ñ•É•Ù•ÉÍ”½É‘¥¹…°‘•½‘•ÌÑ¼)Ñ¡”Í…µ”Á¡åÍ¥…°Á¥­•µÉ½Ü½ÕÉÉ•¹”¸I•Á•…Ñ•Ù…±Õ•Ì…¹)•µÁÑäÝ½É‘Ì…É”‘¥ÍÑ¥¹Õ¥Í¡•‰äÑ¡”¥¹‘•à¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A¥­•‘Ñ)…¸ÀÈ¡Àé¤¡¤é¥¸É•¥½¹Í4¹É•Ù•ÉÍ”¹±•¹Ñ ¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I•¥½¹]½É‘)…¸ÀÈ(€€€€€€¡¤¹Ù…°° ¡…ÑÕ…±áÁ±¥¥Ñ=É¥¥¹…±=É‘¥¹…±Ñ)…¸ÀÈ€ ¤É•¥½¹Í4€¡¨À¤¤¸Ä¥m¤¹Ù…±tœ (€€€€€€€‰äÉÜm…ÑÕ…±áÁ±¥¥Ñ=É¥¥¹…±=É‘¥¹…±Ñ½Õ¹Ñ)…¸ÀÉtì•á…Ð¤¹¥Í1Ð¤¤ô(€€€€€€¡…ÑÕ…±=±‘A¥­•‘I•¥½¹I•…‘]½É‘ÐÐÌÈ€ ¤É•¥½¹Í4€¡¨À¤¤¹Á¥­•‘m¤¹Ù…±tü€èõ‰ä(€¡…Ù”¡Øèõ…ÑÕ…±áÁ±¥¥Ñ=É¥¥¹…±=É‘¥¹…±A¥­•‘Y…±¥‘)…¸ÀÈ€ ¤É•¥½¹Í4€¡¨À¤(€¡…Ù” èõ…ÑÕ…±áÁ±¥¥ÑA¥­•‘Ñ=É‘¥¹…±)…¸ÀÈ¡Ø¤¹Ù…°(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I•¥½¹]½É‘)…¸ÀÈ(€Í¥µÁ„m1¥ÍÐ¹•Ñ±•´ý}•Å}•Ñ±•µtÕÍ¥¹œ ((¼´´½µÁ±•Ñ”½É¥¥¹…±±äÁ¥­•±¥ÍÐ°™¥±Ñ•É•‰äÉ•…°Á¡åÍ¥…°)½Ý¹•È°¥ÌÉ•½Ù•É•‰ä‘•½‘¥¹œ¥ÑÌ±½…°¹Õµ‰•É•ÑÉ…”¸)	½Ñ ½É‘•É•‰±½­Ì…É”™Õ¹Ñ¥½¹Ì½˜Ñ¡¥ÌÍ¥¹±”±¥ÍÐ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A¥­•‘1¥ÍÑ)…¸ÀÈ¡Àé¤¡¬é-•ä¤è(€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤¹É•¥½¹Ì¹™¥±Ñ•É5…À(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I•¥½¹]½É‘)…¸ÀÈ¤ô(€€€€¡…ÑÕ…±=±‘A¥­•‘I•¥½¹I•…‘]½É‘ÐÐÌÈ€ ¤É•¥½¹Í4€¡¨À¤¤¹Á¥­•¹™¥±Ñ•È(€€€€€€¡™Õ¸„ôù±½‰…±I•¥½¹-•ä„¸Äõ¬¤èõ‰ä(€±…ÍÍ¥…°(€±•ÐÁ¥­•èô¡…ÑÕ…±=±‘A¥­•‘I•¥½¹I•…‘]½É‘ÐÐÌÈ€ ¤É•¥½¹Í4€¡¨À¤¤¹Á¥­•(€¡…Ù”¡Øèõ…ÑÕ…±áÁ±¥¥Ñ=É¥¥¹…±=É‘¥¹…±A¥­•‘Y…±¥‘)…¸ÀÈ€ ¤É•¥½¹Í4€¡¨À¤(€¡…Ù”¡¹…µ•Ìèõ…ÑÕ…±áÁ±¥¥ÑA¥­•‘9…µ•Í)…¸ÀÈ¡Ø(€¡…Ù”¡±•¸éÁ¥­•¹±•¹Ñ õÉ•¥½¹Í4¹É•Ù•ÉÍ”¹±•¹Ñ èõ‰ä(€€€Í¥µÁ„mÁ¥­•‘tÕÍ¥¹œ½¹ÉÉœ1¥ÍÐ¹±•¹Ñ ¡¹…µ•Ì(€¡…Ù”¡Á¥­•éÁ¥­•õ1¥ÍÐ¹½™¸€¡™Õ¸¤é¥¸É•¥½¹Í4¹É•Ù•ÉÍ”¹±•¹Ñ ôø(€€€€€Á¥­•¹•Ð€¡¥¸¹…ÍÐ¡±•¸¹Íåµ´¤¤¤èõ‰ä(€€€…ÁÁ±ä1¥ÍÐ¹•áÑ}•Ð(€€€ƒ
+ÜÍ¥µÀm¡±•¹t(€€€ƒ
+Ü¥¹ÑÉ¼¤ Ä È(€€€€€Í¥µÀm1¥ÍÐ¹•Ñ}½™¹t(€¡…Ù”¡¹…µ”ëŠ"¤é¥¸É•¥½¹Í4¹É•Ù•ÉÍ”¹±•¹Ñ °(€€€€€€¡Á¥­•¹•Ð€¡¥¸¹…ÍÐ¡±•¸¹Íåµ´¤¤¤¸Äô¡É•¥½¹Í4¹É•Ù•ÉÍ”¹•Ð¤¤¸Äèõ‰ä(€€€¥¹ÑÉ¼¤(€€€¡…Ù”¡”èõ½¹ÉÉœ€¡™Õ¸°é1¥ÍÐI•¥½¸ôù±m¤¹Ù…±tü¤¡¹…µ•Ì(€€€Í¥µÁ„mÁ¥­•±1¥ÍÐ¹•Ñ±•´ý}µ…À±1¥ÍÐ¹•Ñ±•´ý}•Å}•Ñ±•´¤¹¥Í1Ð±¡±•¹tÕÍ¥¹œ¡”(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈ(€¡…¹”€ ¡1¥ÍÐ¹™¥¹I…¹”É•¥½¹Í4¹É•Ù•ÉÍ”¹±•¹Ñ ¤¹™¥±Ñ•É5…À|¤¹™¥±Ñ•É5…À|õ|(€ÉÜm1¥ÍÐ¹™¥±Ñ•É5…Á}™¥±Ñ•É5…À±¡Á¥­•±1¥ÍÐ¹½™¹}•Å}µ…Át(€Í¥µÀ½¹±äm1¥ÍÐ¹™¥±Ñ•É}µ…À±Õ¹Ñ¥½¸¹½µÁ}‘•™t(€…ÁÁ±ä1¥ÍÐ¹½¹È(€¥¹ÑÉ¼¤(€¡…Ù”¡¤èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A¥­•‘Ñ)…¸ÀÈÀ¤(€¡…Ù”¡±•¹<èõ…ÑÕ…±áÁ±¥¥Ñ=É¥¥¹…±=É‘¥¹…±Ñ½Õ¹Ñ)…¸ÀÈ€ ¤É•¥½¹Í4€¡¨À¤(€‰å}…Í•Ì é±½‰…±I•¥½¹-•ä€¡É•¥½¹Í4¹É•Ù•ÉÍ”¹•Ð¤¤¸Äõ¬(€ƒ
+ÜÍ¥µÀm ³ŠA¡¹…µ”¤±1¥ÍÐ¹•Ñ±•´ý}•Å}•Ñ±•´±¡±•¹<±¡¤±Á¥­•±¡±•¹t(€ƒ
+ÜÍ¥µÀm ³ŠA¡¹…µ”¥t((¼´´=É¥¥¹…°É…Ü½µÁ…É¥Í½¸¥¹¥‘•¹”¥ÌÑ¡”½É¥¥¹…°½Ý¹•)…±°µÉ…Üµ±•ÑÑ•È•áÁ…¹Í¥½¸°ÑÉ…¹ÍÁ½Í•Ñ¼Ñ¡”Í…µ”Í•±•Ñ•)Á¥­•Ý½É‘Ì…ÐÑ¡¥Ì­•ä¸%¸½¹ÑÉ…ÍÐÑ¡”¹Õµ•É¥…°‰…Í”É•…)¥Ì¥¸¡É½¹½±½¥…°É•¥½¸½É‘•È¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý½µÁ…É¥Í½¹Å)…¸ÀÈ¡Àé¤¡¬é-•ä¤è(€€€…ÑÕ…±áÁ±¥¥Ñ±½‰…±½µÁ…É¥Í½¹I…ÝI•…‘Í)…¸ÀÈ5¸M15¸µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<€ ¤É•¥½¹Í4(€€€€€±½‰…±I•¥½¹-•ä€¡¨À¤¬ô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ…É¥Í½¹I…ÝI•…‘Í)…¸ÀÈ€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤èõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ±½‰…±½µÁ…É¥Í½¹I…ÝI•…‘Í)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ…É¥Í½¹I…ÝI•…‘Í)…¸ÀÈ(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ=É¥¥¹…±=Ý¹•‘1•ÑÑ•ÉÍÉ½µA¥­•‘)…¸ÀÈ°(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A¥­•‘1¥ÍÑ)…¸ÀÉt(€Í¥µÀm1¥ÍÐ¹™¥±Ñ•É}™±…Ñ5…À±1¥ÍÐ¹™±…Ñ5…Á}™¥±Ñ•È±Õ¹Ñ¥½¸¹½µÁ}‘•˜±1¥ÍÐ¹µ…Á}™±…Ñ5…À±1¥ÍÐ¹µ…Á}µ…Át((¼´´Q¡”…ÑÕ…°™É•Í ‘•±…É•É•¥½¸¹…µ•Ì…É”‘¥ÍÑ¥¹ÐìÑ¡”)Í…µ”Á¥­•±¥ÍÐ½¹Ñ…¥¹Ì•á…Ñ±ä½¹”…ÑÕ…°Ý½É™½È•… )¹…µ”¸I•Ù•ÉÍ”¥ÑÌÍ•±•Ñ•Á¡åÍ¥…°½Ý¹•ÈÑÉ…”Ñ¼É•½Ù•È)Ñ¡”¡É½¹½±½¥…°½É¥¥¹…°‰…Í”É•…½É‘•È°¹½Ð„Í½ÉÑ•)Ù…±Õ”±¥ÍÐ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ…É¥Í½¹Å)…¸ÀÈ¡Àé¤¡¬é-•ä¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤è(€€€€ ¡É•¥½¹Í4¹µ…ÀAÉ½¹™ÍÐ¤¹™¥±Ñ•È™Õ¸„ôù±½‰…±I•¥½¹-•ä„õ¬¤¹™±…Ñ5…À(€€€€€€¡5…ÍÑ•É½µÁ…É¥Í½¹I•…€¡¨À¤¤ô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ…É¥Í½¹I•…‘Í)…¸ÀÈ€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤èõ‰ä(€±…ÍÍ¥…°(€±•ÐÁ¥­•èô¡…ÑÕ…±=±‘A¥­•‘I•¥½¹I•…‘]½É‘ÐÐÌÈ€ ¤É•¥½¹Í4€¡¨À¤¤¹Á¥­•(€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥ÑA¥­•‘9…µ•Í)…¸ÀÈ€¡…ÑÕ…±áÁ±¥¥Ñ=É¥¥¹…±=É‘¥¹…±A¥­•‘Y…±¥‘)…¸ÀÈ€ ¤É•¥½¹Í4€¡¨À¤¤(€¡…Ù”¡¸è¡Á¥­•¹µ…ÀAÉ½¹™ÍÐ¤¹9½‘ÕÀèõ‰ä(€€€ÉÜm¡À±1¥ÍÐ¹µ…Á}É•Ù•ÉÍ•t(€€€Í¥µÀmÉ•¥½¹Í4±1¥ÍÐ¹¹½‘ÕÁ}½™¸±¡9…µ•Ít(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ…É¥Í½¹I•…‘Í)…¸ÀÈ(€ÉÜm1¥ÍÐ¹™¥±Ñ•É5…Á}É•Ù•ÉÍ”±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A¥­•‘1¥ÍÑ)…¸ÀÈ±1¥ÍÐ¹™¥±Ñ•É}É•Ù•ÉÍ•t(€ÉÜoŠA1¥ÍÐ¹µ…Á}É•Ù•ÉÍ•t…Ð¡À(€ÉÜoŠA1¥ÍÐ¹É•Ù•ÉÍ•}¥¹¨¹µÀ¡Át(€Í¥µÀ½¹±äm1¥ÍÐ¹™¥±Ñ•É}µ…À±1¥ÍÐ¹™±…Ñ5…Á}µ…À±Õ¹Ñ¥½¸¹½µÁ}‘•™t(€…ÁÁ±ä1¥ÍÐ¹™±…Ñ5…Á}½¹È(€¥¹ÑÉ¼„¡„(€¡…Ù”¡Á„é‡Š"!Á¥­•èõ‰äÍ¥µÁ„mÁ¥­•‘tÕÍ¥¹œ€¡1¥ÍÐ¹µ•µ}™¥±Ñ•È¹µÀ¡„¤¸Ä(€Õ¹™½±…ÑÕ…±=±‘M•±•Ñ•‘½µÁ…É¥Í½¹I•¥½¹I•…‘ÌÐÌÈ(€ÉÜm…ÑÕ…±áÁ±¥¥ÑA¥­•‘I•¥½¹M¥¹±•Ñ½¹)…¸ÀÈÁ¥­•¡¸„¡Á…t(€Í¥µÀ((¼´´QÉÕ”Í…ÑÕÉ…Ñ••½µ•ÑÉä‰±½¬°ÕÍ¥¹œÑ¡”•á…Ð½É¥¥¹…°)…‰Í½±ÕÑ”¥¹ÁÕÐµ½Ý¹•ÈÉ•±…Ñ¥½¸½¸„…¹‘¥‘…Ñ”½µÁ±•Ñ”™…µ¥±ä¸)Q¡”Í…µ”µÍ¥Ñ”Á¡åÍ¥…°ÑåÁ”É•±…Ñ¥½¸¥Ì•ÉÑ¥™¥•‰•™½É”)É…Á ‰äÑ¡”½µÁ±•Ñ”±½…°ÍÕÁÁ½ÉÐ‘¥Í©½¥¹Ñ¹•ÍÌ¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=É‰¥Ñ	±½­)…¸ÀÈ¡Ðé-•çŠIQÉ…”¤¡½µÁ½¹•¹Ðé-•çŠI-•ä¤¡¬é-•ä¤é1¥ÍÐI•…èô(€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉI•…‘Í)…¸ÀÈ¬€¡Ð¬¤¤¹Ñ½¥¹Í•ÓŠ"¨(€€€…ÑÕ…±áÁ±¥¥ÑQÉ…•=É‰¥ÑI•…‘Í)…¸ÀÈ(€€€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬(€€€€€€¡™Õ¸Äôø¡ÐÄ¤¹…ÍÍ¥¹µ•¹Ð¤(€€€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹É•…‘Ì€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹É•…‘Ì(€€€€€½µÁ½¹•¹Ð¬¤¹Ñ½1¥ÍÐ()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=É‰¥Ñ	±½­Å)…¸ÀÈ¡Àé¤¡¬é-•ä¤¡½µÁ½¹•¹Ðé-•çŠI-•ä¤(€€€€¡¡Øé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„À¤€¡‰ÌÀ§Š"œ¡‰ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀ§Š*¡Ý½ÉÀ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡´é…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤¤(€€€€¡¡±½…°ëŠ"¤¨„ˆ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÈÀ¡Ø€¡­•äÀ¤¤õÍ½µ”‡ŠH(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÈÀ¡Ø€¡­•äÀ¨¤õÍ½µ”‹ŠH(€€€€€…ÑÕ…±½±½É=É‰¥ÑM±½Ñ±…ÍÍ)…¸ÀÈ€¡­•äÀ¤¤õ…ÑÕ…±½±½É=É‰¥ÑM±½Ñ±…ÍÍ)…¸ÀÈ€¡­•äÀ¨§ŠH(€€€€€½µÁ½¹•¹Ð„õ½µÁ½¹•¹Ðˆ¤è(€€€5…ÍÑ•É=É‰¥Ñ•½µ•ÑÉåI•…‘ÌÀ¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤¬ô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=É‰¥Ñ	±½­)…¸ÀÈ€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¤½µÁ½¹•¹Ð¬èõ‰ä(€±…ÍÍ¥…°(€±•Ð½Ý¸èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÈÀ¡Ø(€¡…Ù”¡¼ëŠ"¤³Š"Ä±½Ý¸€¡­•äÀ¤¤õÍ½µ”Äèõ‰ä(€€€¥¹ÑÉ¼¤(€€€½‰Ñ…¥¸ƒŠ~¡Ä±|±¡ÇŠ~¤èô(€€€€€…ÑÕ…±=±‘AÉ•É…Á¡A¡åÍ¥…±M±½Ñ…Í-•å}½Ù•ÈÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<(€€€€€€€±½‰…±=É‘•È±½‰…±I•¥½¹-•ä€¡„À¤€¡ŒÀ¤€¡‰ÌÀ¤¡Ø¸Ä¡Ø¸È¸Ä€¡Ý½ÉÀ¤¡Ø¸È¸È¸È(€€€€€€€€¡™Õ¸Èôù¡±°|¤¤(€€€€€€€€¡‰ä(€€€€€€€€€¡…Ù”¡ èô¡…ÑÕ…±áÁ±¥¥Ñ…¹½¹¥…±=±‘-•åI…¹•)…¸ÀÈ€¡„À¤€¡ŒÀ¤€¡­•äÀ¤¤¤¹µÀƒŠ~¡¤±É™³Š~¤(€€€€€€€€€É…Í•Ì¡ Ý¥Ñ ƒŠ~¡à±¡à±É™³Š~¥óŠ~¡à±¡à±É™³Š~¤(€€€€€€€€€ƒ
+Ü•á…Ð=È¹¥¹°ƒŠ~£Š~¡à±¡ãŠ~¤±É™³Š~¤(€€€€€€€€€ƒ
+Ü•á…Ð=È¹¥¹ÈƒŠ~£Š~¡à±¡ãŠ~¤±É™³Š~¤¤(€€€•á…ÐƒŠ~¡Ä±¡ÇŠ~¤(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•½‘•‘•½µ•ÑÉå)…¸ÀÈ(€ÉÜm‘¥™}Á½Ì¡Ø±‘¥™}Á½Ì¡µt(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ•½µ•ÑÉå=É‰¥ÑÉÕµ•¹ÑI•…‘Í)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=É‰¥Ñ	±½­)…¸ÀÈ(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉAÉ¥½ÉI•…‘Í=™Y…±¥‘)…¸ÀÈÀ¡Ø­t(€¡…Ù”¡”èõ…ÑÕ…±áÁ±¥¥ÑQÉ…•=É‰¥ÑI•Á±…å)…¸ÀÈ€¡­•äÀ¤(€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬(€€€€¡À¤½Ý¸€¡™Õ¸Äôø¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀÄ¤¹…ÍÍ¥¹µ•¹Ð¤¡¼(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•ÍÍ¥¹µ•¹ÑÍ=™Y…±¥‘)…¸ÀÈÀ¡Ø¤(€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹É•…‘Ì€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹É•…‘Ì(€€€½µÁ½¹•¹Ð¡±½…°¬(€½¹È€È(€€´´Q¡”‘•½‘••½µ•ÑÉ¥Œ½Ý¹•È¥ÌÑ¡”Õ¹¥ÅÕ”½É¥¥¹…°½Ý¹•È°(€€´´…¹¥ÑÌ½Ý¸Á…Ñ …ÉÕµ•¹ÑÌ…É”Ñ¡”½É¥¥¹…°…ÍÍ¥¹•É•…‘Ì¸(€½¹Ù•ÉÐ¡”ÕÍ¥¹œ€Ä(€™Õ¹•áÐà(€‰å}…Í•Ì¡àéãŠ"!M•Ð¹É…¹”€¡­•äÀ¤(€ƒ
+Ü½‰Ñ…¥¸ƒŠ~¡¤±É™³Š~¤èõ¡à(€€€Í¥µÀm½Ý¸±…ÑÕ…±áÁ±¥¥Ñ•½‘•‘]¡½±•M¥Ñ••½µ•ÑÉå)…¸ÀÈ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÉt(€ƒ
+ÜÍ¥µÀm¡át()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=É‰¥Ñ	±½­1½…±Å)…¸ÀÈ(€€€€¡ÐÐœé-•çŠIQÉ…”¤¡½µÁ½¹•¹Ðé-•çŠI-•ä¤¡¬é-•ä¤(€€€€¡ ëŠ"Ä±½µÁ½¹•¹ÐÄõ½µÁ½¹•¹Ð¯ŠIÐÄõÐœÄ¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=É‰¥Ñ	±½­)…¸ÀÈÐ½µÁ½¹•¹Ð¬ô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=É‰¥Ñ	±½­)…¸ÀÈÐœ½µÁ½¹•¹Ð¬èõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=É‰¥Ñ	±½­)…¸ÀÈ(€ÉÜm ¬É™±t(€½¹È€È(€•á…Ð…ÑÕ…±áÁ±¥¥ÑQÉ…•=É‰¥Ñ1½…±Å)…¸ÀÈ|||||½µÁ½¹•¹Ð(€€€€¡™Õ¸Äôø¡ÐœÄ¤¹…ÍÍ¥¹µ•¹Ð¤¬€¡™Õ¸Ä¡Äôù½¹ÉÉœÑÕ…±áÁ±¥¥Ñ=Ý¹•ÉM•±•Ñ¥½¹QÉ…•)…¸ÀÈ¹…ÍÍ¥¹µ•¹Ð€¡ Ä¡Ä¤¤((¼´´á…Ð½É‘•É•½É¥¥¹…°½µÁ±•Ñ”­•äÉ•…¸±°‰±½­Ì•á•ÁÐ)Ñ¡”Í…ÑÕÉ…Ñ•½É‰¥Ð•½µ•ÑÉä…É”‘¥É•Ñ±äÉ•Á±…å•‰äÑ¡¥Ì)­•äÌÑÉ…”ìÑ¡”½É‰¥Ð‰±½¬¥ÌÑ¡”™¥¹¥Ñ”Õ¹¥½¸½˜…ÑÕ…°)Í…µ”µÍ¥Ñ”Á¡åÍ¥…°µÑåÁ”‘•Á•¹‘•¹¥•Ì™É½´¥ÑÌ½Ý¸½µÁ½¹•¹Ð°)¹•Ù•È…¸¥¹‘•Á•¹‘•¹Ð¹Õµ•É¥…°…±±‰…¬¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘)…¸ÀÈ¡¬é-•ä¤¡ÑÈéQÉ…”¤¡½É‰¥Ðé1¥ÍÐI•…¤(€€€€¡@éA…­•Ð¤¡µ…Í¬é1¥ÍÐI•…èõmt¤é1¥ÍÐI•…èô(€±½‰…±I•…‘Ì¬¬­5…ÍÑ•ÉáÁ½¹•¹ÑI½½ÑI•…¬¬­…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉEÕ•ÉåI•…‘Í)…¸ÀÈ¬¬­5…ÍÑ•ÉA½ÍÑáÑÉ…I•…‘Ì¬¬­5…ÍÑ•ÉM…±…ÉI½½ÑI•…¬¬¬(€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••½µ•ÑÉåI•…‘Í)…¸ÀÈ¬ÑÈ¬­½É‰¥Ð¬­µ…Í¬¬¬(€€¡@¹É…Ü¹Ñ½1¥ÍÐ¹µ…ÀÑÕ…±=±‘A¡åÍ¥…±I•…ÐÌÈ¹É…Ü¤¬¬(€…ÑÕ…±=±‘M•±•Ñ•‘A½ÍÑI½±•I•…‘ÌÐÌÈ5¸M15¸ÉÉ…Á¡5…ÍÑ•ÈÉM…±…É5…ÍÑ•È(€€€€¡…ÑÕ…±=±‘M•±•Ñ•‘A½ÍÑI½±•=™-•äÐÌÈ5¸M15¸µÕ±Ð	Í•Ð-Í•Ð<¬¤¬¬(€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉI•…‘Í)…¸ÀÈ¬ÑÈ¬¬(€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ…É¥Í½¹I•…‘Í)…¸ÀÈÑÈ¬¬(€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ…É¥Í½¹I…ÝI•…‘Í)…¸ÀÈÑÈ¬¬(€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•%¹ÁÕÑM¥Ñ•Í)…¸ÀÈÑÈ¬¬(€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Ý¹•‘I•…‘Í)…¸ÀÈÑÈ()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM­•±•Ñ½¹½µÁ±•Ñ•I•…‘Å)…¸ÀÈ¡Àé¤¡¬é-•ä¤(€€€€¡¡Øé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„À¤€¡‰ÌÀ§Š"œ¡‰ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀ§Š*¡Ý½ÉÀ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡´é…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤è(€€€€¡M­•±•Ñ½¹=˜À¤¹­•åI•…¬õ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘)…¸ÀÈ¬(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤(€€€€€€¡5…ÍÑ•É=É‰¥Ñ•½µ•ÑÉåI•…‘ÌÀ¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤¬¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±ÕÉÉ•¹ÑA…­•Ñ)…¸ÀÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<(€€€€€€€5…ÍÑ•É5…¹‘…Ñ½Éä5…ÍÑ•É=ÁÑ¥½¹…°€¡5…ÍÑ•ÉAÉ¥½É=É‰¥Ñ=˜À¤¬¤èõ‰ä(€±…ÍÍ¥…°(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É]¥¹‘½ÝM­•±•Ñ½¹)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±	É…¹¡)…¸ÀÈ(€ÉÜm‘¥™}Á½Ì¡Ùt(€Õ¹™½±…ÑÕ…±=±‘AÉ½Ù•¹…¹•-•å½µÁ±•Ñ•I•…ÐÌÈ…ÑÕ…±áÁ±¥¥Ñ±½‰…±	É…¹¡	…Í•I•…‘Í)…¸ÀÈ(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘)…¸ÀÈ(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•½µ•ÑÉåI•…‘Í=™Y…±¥‘)…¸ÀÈÀ¡Ø¡´°(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉAÉ¥½ÉI•…‘Í=™Y…±¥‘)…¸ÀÈÀ¡Ø¬°(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ…É¥Í½¹Å)…¸ÀÈÀ¬¡9…µ•Ì°(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý½µÁ…É¥Í½¹Å)…¸ÀÈÀ¬°(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•%¹ÁÕÑM¥Ñ•Í=™Y…±¥‘)…¸ÀÈÀ¡Ø¬°(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Ý¹•‘I•…‘Í=™Y…±¥‘)…¸ÀÈÀ¡Ø­t(€Í¥µÀ½¹±äm1¥ÍÐ¹…ÁÁ•¹‘}…ÍÍ½t()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘Å)…¸ÀÈ¡Àé¤¡¬é-•ä¤(€€€€¡¡Øé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„À¤€¡‰ÌÀ§Š"œ¡‰ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀ§Š*¡Ý½ÉÀ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡´é…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤è(€€€€¡±½‰…±Q…‰±”À¤¹­•åI•…¬õ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘)…¸ÀÈ¬(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤(€€€€€€¡5…ÍÑ•É=É‰¥Ñ•½µ•ÑÉåI•…‘ÌÀ¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤¬¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±ÕÉÉ•¹ÑA…­•Ñ)…¸ÀÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<(€€€€€€€5…ÍÑ•É5…¹‘…Ñ½Éä5…ÍÑ•É=ÁÑ¥½¹…°€¡¥¹…±AÉ¥½É=˜À¤¬¤(€€€€€€ ¡5…Í­=˜À¬¤¹Ñ½1¥ÍÐ¹µ…À€¡™Õ¸äôùÑÕ…±=±‘A¡åÍ¥…±I•…ÐÌÈ¹½…ÉÍ•M¥Ñ”€¡™É½µ9…Ñ¥Ù•M¥Ñ”ä¤¤¤èõ‰ä(€±…ÍÍ¥…°(€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±	É…¹¡)…¸ÀÈ(€ÉÜm‘¥™}Á½Ì¡Ùt(€Õ¹™½±…ÑÕ…±=±‘AÉ½Ù•¹…¹•-•å½µÁ±•Ñ•I•…ÐÌÈ…ÑÕ…±áÁ±¥¥Ñ±½‰…±	É…¹¡	…Í•I•…‘Í)…¸ÀÈ(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘)…¸ÀÈ(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•½µ•ÑÉåI•…‘Í=™Y…±¥‘)…¸ÀÈÀ¡Ø¡´°(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉAÉ¥½ÉI•…‘Í=™Y…±¥‘)…¸ÀÈÀ¡Ø¬°(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ…É¥Í½¹Å)…¸ÀÈÀ¬¡9…µ•Ì°(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý½µÁ…É¥Í½¹Å)…¸ÀÈÀ¬°(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•%¹ÁÕÑM¥Ñ•Í=™Y…±¥‘)…¸ÀÈÀ¡Ø¬°(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Ý¹•‘I•…‘Í=™Y…±¥‘)…¸ÀÈÀ¡Ø­t(€Í¥µÀ½¹±äm1¥ÍÐ¹…ÁÁ•¹‘}…ÍÍ½t((¼´´ÑÕ…°¹Õµ•É¥…°Õ…É½É…É”½•áÁ±¥¥Ðµ½½É‘¥¹…Ñ”Á…­•Ð¥Ì)„±¥Ñ•É…°™Õ¹Ñ¥½¸½˜¥ÑÌ½É¥¥¹…°±½…°Õ…ÉÑÉ…”¸Q¡”½…ÉÍ”)É•µ½Ñ”ÍÕÁÁ½ÉÐ¥ÌÍ•Á…É…Ñ”€¡Ñ•ÍÐµ½¹±äµ•Ñ…‘…Ñ„¤…¹µÕÍÐ¹½Ð‰”)™•‰…¬…Ì•áÑÉ„¹Õµ•É¥…°T½È•áÑÉ„¡…É™…Ñ½ÉÌ¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉA…­•Ñ)…¸ÀÈ¡¬é-•ä¤¡ÑÈéQÉ…”¤éA…­•Ðèô(€±•Ð@èõµ…Ñ ÑÈ¹Õ…ÉÝ¥Ñ (€€€ð€¹ÍÕÁÁ½ÉÐ¡…É¥¹ÐÉ•µ½Ñ”Ù…É¥…¹ÐÉ…Ü½É‰¥ÑI…Ü½É‰¥Ñ%¹ÐÉ…É•ÉÌôø(€€€€€…ÑÕ…±=±‘ÕÉÉ•¹ÑI•…‘A…­•ÑU¹¥½¸ÐÌÈ(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘I•…‘A…­•Ñ)…¸ÀÈLXPØÕÐÍ¥Ñ•ÌÈ(€€€€€€€€€€¡¡…É“Š"©¥¹ÓŠ"¨¡¥˜Ù…É¥…¹Ðô¹½µÁ…¹¥½¸Ñ¡•¸É…É•ÉÌ¹Ñ½¥¹Í•Ð•±Í”ƒŠ"¤¤(€€€€€€€€€€¡…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½‘I•…‘ÌÐÌÈÍÕÁÁ½ÉÓŠ"©¡…É“Š"©É…Ü¤¤(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘I•…‘A…­•Ñ)…¸ÀÈLXPØÕÐÍ¥Ñ•ÌÈ½É‰¥Ñ%¹Ð½É‰¥ÑI…Ü¤(€€€ð€¹,ÍÕÁÁ½ÉÐ™±…Ì¡…Éôø(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘I•…‘A…­•Ñ)…¸ÀÈLXPØÕÐÍ¥Ñ•ÌÈ¡…É(€€€€€€€€¡…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½‘I•…‘ÌÐÌÈ€¡ÍÕÁÁ½ÉÑq™±…Ì§Š"¨(€€€€€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½‘I•…‘ÌÐÌÈ™±…ÏŠ"©¡…É¤(€€€ð€¹¹½¹”ôùíô(€…ÑÕ…±=±‘ÕÉÉ•¹ÑI•…‘A…­•ÑU¹¥½¸ÐÌÈ@íèèõ±½‰…±	…Í•iM½ÕÉ”­ô((¼´´I•½É‘•É•Á…­•ÐÕ¹¥½¸¥Ì±¥Ñ•É…°™¥•±‘Ý¥Í”¥¹Í•ÐÕ¹¥½¸¸)Q¡”½Ý¸ÁÉ¥½È¹Õµ•É¥…°Õ…É¥ÌÕ¹¡…¹•ì½É‰¥Ð‘•Á•¹‘•¹ä)ÍÕÁÁ½ÉÐ…¹Á•Èµ­•ä•áÁ±¥¥Ðh…É”…ÑÑ…¡•½¹”‰•™½É”É…Á ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉA…­•ÑÅ)…¸ÀÈ¡Àé¤¡¬é-•ä¤è(€€€5…ÍÑ•ÉAÉ¥½É=É‰¥Ñ=˜À¬ô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉA…­•Ñ)…¸ÀÈ¬€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤èõ‰ä(€±…ÍÍ¥…°(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉA…­•Ñ)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈ(€€€…ÑÕ…±áÁ±¥¥Ñ±½‰…±Õ…É‘QÉ…•)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ±½‰…±AÉ¥½ÉÕ…É‘A…­•Ñ)…¸ÀÈ(€ÍÁ±¥Ð(€¹•áÐ”¡”ôø(€€€¡…Ù”¡½µÀé±½‰…±½µÁ…¹¥½¸À¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤À¸È”õÑÉÕ—ŠH(€€€€€€€É•µ½Ñ•½µÁ±•Ñ”À¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤”õÑÉÕ”èõ‰ä(€€€€€¥¹ÑÉ¼ (€€€€€‰å}…Í•Ì¡é—Š"!±½‰…±(€€€€€ƒ
+ÜÍ¥µÀ½¹±äm‘¥™}Á½Ì¡t…Ð (€€€€€€€‰å}…Í•Ì¡ÈéÉ•µ½Ñ•½µÁ±•Ñ”À¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤”õÑÉÕ”(€€€€€€€ƒ
+Ü•á…Ð¡È(€€€€€€€ƒ
+Ü¡…Ù”¡˜éÉ•µ½Ñ•½µÁ±•Ñ”À¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤”õ™…±Í”èô(€€€€€€€€€€€	½½°¹•Å}™…±Í•}½™}¹½Ñ}•Å}ÑÉÕ”¡È(€€€€€€€€€Í¥µÀm¡˜±…ÑÕ…±áÁ±¥¥Ñ±Ñ•É¹…Ñ¥Ù•½µÁ…¹¥½¹)…¸ÀÉt…Ð (€€€€€ƒ
+ÜÍ¥µÀm¡t…Ð (€€€‰å}…Í•Ì¡Œé±½‰…±½µÁ…¹¥½¸À¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤À¸È”õÑÉÕ”(€€€ƒ
+Ü¡…Ù”¡Èèõ¡½µÀ¡Œ(€€€€€Í¥µÀm¡”±¡Œ±¡È±…ÑÕ…±áÁ±¥¥ÑAÉ¥½ÉÕ…É‘I•¥Á•)…¸ÀÈ¹…Ñ•I…Ü°(€€€€€€€•áÁ±¥¥Ñ]¡½±•M¥Ñ•I•¥Á•)…¸ÀÈ±…ÑÕ…±=±‘ÕÉÉ•¹ÑI•…‘A…­•ÑU¹¥½¸ÐÌÈ°(€€€€€€€¥¹Í•Ð¹Õ¹¥½¹}…ÍÍ½Œ±¥¹Í•Ð¹Õ¹¥½¹}½µ´±¥¹Í•Ð¹Õ¹¥½¹}±•™Ñ}½µµt(€€€ƒ
+ÜÍ¥µÀm¡”±¡Œ±…ÑÕ…±áÁ±¥¥ÑAÉ¥½ÉÕ…É‘I•¥Á•)…¸ÀÈ¹…Ñ•I…Ü°(€€€€€€€•áÁ±¥¥Ñ]¡½±•M¥Ñ•I•¥Á•)…¸ÀÈ±…ÑÕ…±=±‘ÕÉÉ•¹ÑI•…‘A…­•ÑU¹¥½¸ÐÌÈ°(€€€€€€€¥¹Í•Ð¹Õ¹¥½¹}…ÍÍ½Œ±¥¹Í•Ð¹Õ¹¥½¹}½µ´±¥¹Í•Ð¹Õ¹¥½¹}±•™Ñ}½µµt(€…±±}½…±ÌÍ¥µÀm…ÑÕ…±áÁ±¥¥ÑAÉ¥½ÉÕ…É‘I•¥Á•)…¸ÀÈ¹-…Ñ•I…Ü°(€€€…ÑÕ…±=±‘ÕÉÉ•¹ÑI•…‘A…­•ÑU¹¥½¸ÐÌÈ±¥¹Í•Ð¹Õ¹¥½¹}…ÍÍ½Œ±¥¹Í•Ð¹Õ¹¥½¹}½µ´±¥¹Í•Ð¹Õ¹¥½¹}±•™Ñ}½µµt()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉA…­•Ñ1½…±Å)…¸ÀÈ¡ÀÀœé¤¡¬é-•ä¤(€€€€¡ é…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬õ…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀœ¬¤è(€€€5…ÍÑ•ÉAÉ¥½É=É‰¥Ñ=˜À¬õ5…ÍÑ•ÉAÉ¥½É=É‰¥Ñ=˜Àœ¬èõ‰ä(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉA…­•ÑÅ)…¸ÀÈÀ¬°(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉA…­•ÑÅ)…¸ÀÈÀœ¬±¡t((¼´´QÝ¼±¥Ñ•É…°½É¥¥¹…°‰É…¹¡•ÌÝ¥Ñ Ñ¡”Í…µ”½µÁ±•Ñ”)±½…°Í½ÕÉ”ÑÉ…”¥Ù”ÁÉ•¥Í•±äÑ¡”Í…µ”½É‘•É•É•¥ÍÑ•É•)­•äÉ•…°½¹”Ñ¡”…ÑÕ…°Á¡åÍ¥…°½µÁ½¹•¹Ð±½ÍÕÉ”¥Ì)•ÉÑ¥™¥•™½È‰½Ñ ½É¥¥¹…°¥¹ÁÕÐÝ½É‘Ì¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM­•±•Ñ½¹½µÁ±•Ñ•I•…‘1½…±Å)…¸ÀÈ¡ÀÀœé¤¡¬é-•ä¤¡½µÁ½¹•¹Ðé-•çŠI-•ä¤(€€€€¡¡Øé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„À¤€¡‰ÌÀ§Š"œ¡‰ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀ§Š*¡Ý½ÉÀ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡Øœé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„Àœ¤€¡‰ÌÀœ§Š"œ¡‰ÌÀœ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀœ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀœ§Š*¡Ý½ÉÀœ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡´é…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤¤(€€€€¡¡´œé…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„Àœ¤€¡ŒÀœ¤€¡Àœ¤¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤(€€€€¡¡±½…°ëŠ"¤¨„ˆ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÈÀ¡Ø€¡­•äÀ¤¤õÍ½µ”‡ŠH(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÈÀ¡Ø€¡­•äÀ¨¤õÍ½µ”‹ŠH(€€€€€…ÑÕ…±½±½É=É‰¥ÑM±½Ñ±…ÍÍ)…¸ÀÈ€¡­•äÀ¤¤õ…ÑÕ…±½±½É=É‰¥ÑM±½Ñ±…ÍÍ)…¸ÀÈ€¡­•äÀ¨§ŠH(€€€€€½µÁ½¹•¹Ð„õ½µÁ½¹•¹Ðˆ¤(€€€€¡¡±½…°œëŠ"¤¨„ˆ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÈÀœ¡Øœ€¡­•äÀœ¤¤õÍ½µ”‡ŠH(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÈÀœ¡Øœ€¡­•äÀœ¨¤õÍ½µ”‹ŠH(€€€€€…ÑÕ…±½±½É=É‰¥ÑM±½Ñ±…ÍÍ)…¸ÀÈ€¡­•äÀœ¤¤õ…ÑÕ…±½±½É=É‰¥ÑM±½Ñ±…ÍÍ)…¸ÀÈ€¡­•äÀœ¨§ŠH(€€€€€½µÁ½¹•¹Ð„õ½µÁ½¹•¹Ðˆ¤(€€€€¡¡ÐëŠ"Ä±½µÁ½¹•¹ÐÄõ½µÁ½¹•¹Ð¯ŠI…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀÄõ…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀœÄ¤è(€€€€¡M­•±•Ñ½¹=˜À¤¹­•åI•…¬ô¡M­•±•Ñ½¹=˜Àœ¤¹­•åI•…¬èõ‰ä(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM­•±•Ñ½¹½µÁ±•Ñ•I•…‘Å)…¸ÀÈÀ¬¡Ø¡´¡9…µ•Ì°(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM­•±•Ñ½¹½µÁ±•Ñ•I•…‘Å)…¸ÀÈÀœ¬¡Øœ¡´œ¡9…µ•Ì°(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=É‰¥Ñ	±½­Å)…¸ÀÈÀ¬½µÁ½¹•¹Ð¡Ø¡´¡±½…°°(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=É‰¥Ñ	±½­Å)…¸ÀÈÀœ¬½µÁ½¹•¹Ð¡Øœ¡´œ¡±½…°œ°(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=É‰¥Ñ	±½­1½…±Å)…¸ÀÈ||½µÁ½¹•¹Ð¬¡Ð±¡Ð¬É™±t(€¡…Ù” èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉA…­•Ñ1½…±Å)…¸ÀÈÀÀœ¬€¡¡Ð¬É™°¤(€½¹È€Ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ±½‰…±ÕÉÉ•¹ÑA…­•Ñ)…¸ÀÈ(€ÉÜm¡t((¼´´A¡åÍ¥…°É…Ü½½…ÉÍ”½•áÁ±¥¥Ð½½É‘¥¹…Ñ”±½ÍÕÉ•Ì¡…Ù”¹¼)½ÕÑÍ¥‘”‘•Á•¹‘•¹”½¹”Ñ¡”•á…Ð½É‘•É•­•äÉ•……¹½É¥¥¹…°)Á•Èµ­•äÕ…ÉÑÉ…”…É•”¸Q¡¥Ì¥ÌÑ¡”…ÑÕ…°ÍÑ…µÁ•Á¡åÍ¥…°)I!L½ÕÉÉ•¹ÐÁ…­•Ð°¹½Ð•ÅÕ…±¥Ñä½˜„•¹•É¥Œµ…À¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM­•±•Ñ½¹A¡åÍ¥…±±½ÍÕÉ•Í1½…±Å)…¸ÀÈ¡ÀÀœé¤¡¬é-•ä¤(€€€€¡¡Øé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„À¤€¡‰ÌÀ§Š"œ¡‰ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀ§Š*¡Ý½ÉÀ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡Øœé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„Àœ¤€¡‰ÌÀœ§Š"œ¡‰ÌÀœ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀœ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀœ§Š*¡Ý½ÉÀœ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡Ðé…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬õ…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀœ¬¤(€€€€¡¡Èè¡M­•±•Ñ½¹=˜À¤¹­•åI•…¬ô¡M­•±•Ñ½¹=˜Àœ¤¹­•åI•…¬¤è(€€€€¡M­•±•Ñ½¹=˜À¤¹­•åI…Ü¬ô¡M­•±•Ñ½¹=˜Àœ¤¹­•åI…Ü¯Š"œ(€€€€¡M­•±•Ñ½¹=˜À¤¹­•å½…ÉÍ”¬ô¡M­•±•Ñ½¹=˜Àœ¤¹­•å½…ÉÍ”¯Š"œ(€€€€¡M­•±•Ñ½¹=˜À¤¹­•åh¬ô¡M­•±•Ñ½¹=˜Àœ¤¹­•åh¬èõ‰ä(€¡…Ù”¡@èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉA…­•Ñ1½…±Å)…¸ÀÈÀÀœ¬¡Ð(€¡…Ù”¡Dé…ÑÕ…±áÁ±¥¥Ñ±½‰…±ÕÉÉ•¹ÑA…­•Ñ)…¸ÀÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<(€€€€€5…ÍÑ•É5…¹‘…Ñ½Éä5…ÍÑ•É=ÁÑ¥½¹…°€¡5…ÍÑ•ÉAÉ¥½É=É‰¥Ñ=˜À¤¬ô(€€€…ÑÕ…±áÁ±¥¥Ñ±½‰…±ÕÉÉ•¹ÑA…­•Ñ)…¸ÀÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<(€€€€€5…ÍÑ•É5…¹‘…Ñ½Éä5…ÍÑ•É=ÁÑ¥½¹…°€¡5…ÍÑ•ÉAÉ¥½É=É‰¥Ñ=˜Àœ¤¬èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ±½‰…±ÕÉÉ•¹ÑA…­•Ñ)…¸ÀÈ(€€€ÉÜm¡At(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É]¥¹‘½ÝM­•±•Ñ½¹)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±	É…¹¡)…¸ÀÈ…Ð¡ÈƒŠ*ˆ(€ÉÜm‘¥™}Á½Ì¡Ø±‘¥™}Á½Ì¡Øt…Ð¡ÈƒŠ*ˆ(€ÉÜm¡D±¡Ét(€•á…ÐƒŠ~¡É™°±É™°±É™³Š~¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É½µÁ±•Ñ•I•…‘1½…±Å)…¸ÀÈ¡ÀÀœé¤¡¬é-•ä¤¡½µÁ½¹•¹Ðé-•çŠI-•ä¤(€€€€¡¡Øé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„À¤€¡‰ÌÀ§Š"œ¡‰ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀ§Š*¡Ý½ÉÀ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡Øœé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„Àœ¤€¡‰ÌÀœ§Š"œ¡‰ÌÀœ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀœ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀœ§Š*¡Ý½ÉÀœ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡´é…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤¤(€€€€¡¡´œé…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„Àœ¤€¡ŒÀœ¤€¡Àœ¤¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤(€€€€¡¡±½…°ëŠ"¤¨„ˆ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÈÀ¡Ø€¡­•äÀ¤¤õÍ½µ”‡ŠH(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÈÀ¡Ø€¡­•äÀ¨¤õÍ½µ”‹ŠH(€€€€€…ÑÕ…±½±½É=É‰¥ÑM±½Ñ±…ÍÍ)…¸ÀÈ€¡­•äÀ¤¤õ…ÑÕ…±½±½É=É‰¥ÑM±½Ñ±…ÍÍ)…¸ÀÈ€¡­•äÀ¨§ŠH(€€€€€½µÁ½¹•¹Ð„õ½µÁ½¹•¹Ðˆ¤(€€€€¡¡±½…°œëŠ"¤¨„ˆ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÈÀœ¡Øœ€¡­•äÀœ¤¤õÍ½µ”‡ŠH(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÈÀœ¡Øœ€¡­•äÀœ¨¤õÍ½µ”‹ŠH(€€€€€…ÑÕ…±½±½É=É‰¥ÑM±½Ñ±…ÍÍ)…¸ÀÈ€¡­•äÀœ¤¤õ…ÑÕ…±½±½É=É‰¥ÑM±½Ñ±…ÍÍ)…¸ÀÈ€¡­•äÀœ¨§ŠH(€€€€€½µÁ½¹•¹Ð„õ½µÁ½¹•¹Ðˆ¤(€€€€¡¡ÐëŠ"Ä±½µÁ½¹•¹ÐÄõ½µÁ½¹•¹Ð¯ŠI…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀÄõ…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀœÄ¤(€€€€¡¡I…Üè¡M­•±•Ñ½¹=˜À¤¹­•åI…Ü¬ô¡M­•±•Ñ½¹=˜Àœ¤¹­•åI…Ü¬¤(€€€€¡¡hè¡M­•±•Ñ½¹=˜À¤¹­•åh¬ô¡M­•±•Ñ½¹=˜Àœ¤¹­•åh¬¤è(€€€€¡±½‰…±Q…‰±”À¤¹­•åI•…¬ô¡±½‰…±Q…‰±”Àœ¤¹­•åI•…¬èõ‰ä(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘Å)…¸ÀÈÀ¬¡Ø¡´¡9…µ•Ì°(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘Å)…¸ÀÈÀœ¬¡Øœ¡´œ¡9…µ•Ì°(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=É‰¥Ñ	±½­Å)…¸ÀÈÀ¬½µÁ½¹•¹Ð¡Ø¡´¡±½…°°(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=É‰¥Ñ	±½­Å)…¸ÀÈÀœ¬½µÁ½¹•¹Ð¡Øœ¡´œ¡±½…°œ°(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=É‰¥Ñ	±½­1½…±Å)…¸ÀÈ||½µÁ½¹•¹Ð¬¡Ð±¡Ð¬É™±t(€¡…Ù” èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉA…­•Ñ1½…±Å)…¸ÀÈÀÀœ¬€¡¡Ð¬É™°¤(€¡…Ù”¡\é]¥¹‘½Ý=˜À¬õ]¥¹‘½Ý=˜Àœ¬èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å]¥¹‘½Ý±½ÍÕÉ•)…¸ÀÈ(€€€ÉÜm¡I…Ü±¡it(€¡…Ù”¡4é5…Í­=˜À¬õ5…Í­=˜Àœ¬èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å]¥¹‘½Ý5…Í­MÕÁÁ½ÉÑ)…¸ÀÈ(€€€ÉÜm¡I…Ü±¡it(€ÉÜm¡5t(€½¹È€Ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ±½‰…±ÕÉÉ•¹ÑA…­•Ñ)…¸ÀÈ(€ÉÜm ±¡]t((¼´´A¡åÍ¥…°É…Ü½½…ÉÍ”½•áÁ±¥¥Ð½½É‘¥¹…Ñ”±½ÍÕÉ•Ì¡…Ù”¹¼)½ÕÑÍ¥‘”‘•Á•¹‘•¹”½¹”Ñ¡”•á…Ð½É‘•É•­•äÉ•……¹½É¥¥¹…°)Á•Èµ­•äÕ…ÉÑÉ…”…É•”¸Q¡¥Ì¥ÌÑ¡”…ÑÕ…°ÍÑ…µÁ•Á¡åÍ¥…°)I!L½ÕÉÉ•¹ÐÁ…­•Ð°¹½Ð•ÅÕ…±¥Ñä½˜„•¹•É¥Œµ…À¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA¡åÍ¥…±±½ÍÕÉ•Í1½…±Å)…¸ÀÈ¡ÀÀœé¤¡¬é-•ä¤(€€€€¡¡Øé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„À¤€¡‰ÌÀ§Š"œ¡‰ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀ§Š*¡Ý½ÉÀ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡Øœé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„Àœ¤€¡‰ÌÀœ§Š"œ¡‰ÌÀœ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀœ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀœ§Š*¡Ý½ÉÀœ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡Ðé…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬õ…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀœ¬¤(€€€€¡¡Èè¡±½‰…±Q…‰±”À¤¹­•åI•…¬ô¡±½‰…±Q…‰±”Àœ¤¹­•åI•…¬¤(€€€€¡¡I…Üè¡M­•±•Ñ½¹=˜À¤¹­•åI…Ü¬ô¡M­•±•Ñ½¹=˜Àœ¤¹­•åI…Ü¬¤(€€€€¡¡hè¡M­•±•Ñ½¹=˜À¤¹­•åh¬ô¡M­•±•Ñ½¹=˜Àœ¤¹­•åh¬¤è(€€€€¡±½‰…±Q…‰±”À¤¹­•åI…Ü¬ô¡±½‰…±Q…‰±”Àœ¤¹­•åI…Ü¯Š"œ(€€€€¡±½‰…±Q…‰±”À¤¹­•å½…ÉÍ”¬ô¡±½‰…±Q…‰±”Àœ¤¹­•å½…ÉÍ”¯Š"œ(€€€€¡±½‰…±Q…‰±”À¤¹­•åh¬ô¡±½‰…±Q…‰±”Àœ¤¹­•åh¬èõ‰ä(€¡…Ù”¡@èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉA…­•Ñ1½…±Å)…¸ÀÈÀÀœ¬¡Ð(€¡…Ù”¡\é]¥¹‘½Ý=˜À¬õ]¥¹‘½Ý=˜Àœ¬èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å]¥¹‘½Ý±½ÍÕÉ•)…¸ÀÈ(€€€ÉÜm¡I…Ü±¡it(€¡…Ù”¡Dé…ÑÕ…±áÁ±¥¥Ñ±½‰…±ÕÉÉ•¹ÑA…­•Ñ)…¸ÀÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<(€€€€€5…ÍÑ•É5…¹‘…Ñ½Éä5…ÍÑ•É=ÁÑ¥½¹…°€¡¥¹…±AÉ¥½É=˜À¤¬ô(€€€…ÑÕ…±áÁ±¥¥Ñ±½‰…±ÕÉÉ•¹ÑA…­•Ñ)…¸ÀÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<(€€€€€5…ÍÑ•É5…¹‘…Ñ½Éä5…ÍÑ•É=ÁÑ¥½¹…°€¡¥¹…±AÉ¥½É=˜Àœ¤¬èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ±½‰…±ÕÉÉ•¹ÑA…­•Ñ)…¸ÀÈ(€€€ÉÜm¡@±¡]t(€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±	É…¹¡)…¸ÀÈ…Ð¡ÈƒŠ*ˆ(€ÉÜm‘¥™}Á½Ì¡Ø±‘¥™}Á½Ì¡Øt…Ð¡ÈƒŠ*ˆ(€ÉÜm¡D±¡Ét(€•á…ÐƒŠ~¡É™°±É™°±É™³Š~¤((¼´´Q¡•É•™½É”Á•Èµ­•ä½É¥¥¹…°Í½ÕÉ”…¹Õ…É±•…±¥Ñä¥¸)Ñ¡”™É•Í ‘¥É•Ð½µÁ¥±•È¥Ì„ÑÉÕ”™Õ¹Ñ¥½¸½˜¥ÑÌÉ•Ñ…¥¹•)±½…°Í½ÕÉ”½Õ…ÉÑÉ…”½¸Ñ¡”™¥á•½É¥¥¹…°ÍÑ…”¸Q¡¥Ì)‘½•Ì¹½ÐÁÉ½Ù”Ñ¡”•µ¥ÑÑ•ÈÌ…ÑÕ…°±•…±¥Ñ¥•Ì°‰ÕÐÉ•µ½Ù•Ì)½ÕÑÍ¥‘”µ½µÁ±•Ñ¥½¸‘•Á•¹‘•¹”™É½´Ñ¡”½¹‘¥Ñ¥½¹ÌÑ¡•µÍ•±Ù•Ì¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M½ÕÉ•1•…±)…¸ÀÈ¡¬é-•ä¤¡ØéQÉ…”¤(€€€€¡¡­•äéØ¹¥¹‘•Á•¹‘•¹Ð¸Äõ¬¤éAÉ½Àèô(€±½‰…±A•É-•åM½ÕÉ•1•…°¬€¡¡­•äƒŠZàØ¹¥¹‘•Á•¹‘•¹Ð¸È¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••½µ•ÑÉåI•…‘Í)…¸ÀÈ¬Ø¤ƒŠ"œ(€±½‰…±A•É-•åÕ…É‘1•…°¬€¡¡­•äƒŠZàØ¹¥¹‘•Á•¹‘•¹Ð¸È¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••½µ•ÑÉåI•…‘Í)…¸ÀÈ¬Ø¤Ø¹Õ…É((¼´´Q¡”É•½¹ÍÑÉÕÑ••½µ•ÑÉä½Ñ¡•Èµ½¹‘¥Ñ¥½¸É•…±±äÕÍ•Ì)Ñ¡”½É¥¥¹…°±½…°Í½ÕÉ”É•½É‘Ì	=I…‘µ¥ÍÍ¥½¸¸Q¡”Ù…±¥)‰…Í¥Ì…¹µ…Ñ¡¥¹œÉ••¥ÁÑÌ…É”ÍÑÉÕÑÕÉ…°…¹‘¼¹½ÐÁÉ•ÍÕÁÁ½Í”)Ñ¡”…ÑÕ…°•±¥¥‰¥±¥Ñä½È½Ñ¡•Èµ½¹‘¥Ñ¥½¸¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•½‘•‘=Ñ¡•É1½…±)…¸ÀÈ¡Àé¤(€€€€¡¡Øé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„À¤€¡‰ÌÀ§Š"œ¡‰ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀ§Š*¡Ý½ÉÀ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡´é…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤¤è(€€€€¡µ…Ñ ±½‰…±•½µ•ÑÉäÀ¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤Ý¥Ñ (€€€€€ð¹½¹”ôù…±Í”ðÍ½µ”@ôù@¹½Ñ¡•È¤ƒŠP(€€€€€±½‰…±¥á•‘=ÕÑ•É¡…ÉÑ1•…°ƒŠ"œƒŠ"¬é-•ä±±½‰…±A•É-•åM½ÕÉ•1•…°¬€¡À¸Ä¸Ä¬¤(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••½µ•ÑÉåI•…‘Í)…¸ÀÈ¬€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤¤èõ‰ä(€¡…Ù”¡ÈëŠ"¬±5…ÍÑ•É•½µ•ÑÉåI•…‘ÌÀ¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤¬ô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••½µ•ÑÉåI•…‘Í)…¸ÀÈ¬€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤èô(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•½µ•ÑÉåI•…‘Í=™Y…±¥‘)…¸ÀÈÀ¡Ø¡´(€Í¥µÁ}ÉÜoŠA¡Ét(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•½‘•‘•½µ•ÑÉå)…¸ÀÈ(€ÉÜm‘¥™}Á½Ì¡Ø±‘¥™}Á½Ì¡µt(€É™°((¼´´ÑÉÕ”Õ…ÉÑ•ÍÐ¥ÌÉ•ÅÕ¥É•™½È•Ù•Éä…ÑÕ…°ÁÉ¥½È½,)½Ý¹•È°¥¹±Õ‘¥¹œé•É¼µ±•œÉ½±•Ì°…¹•Ù•Éä…ÑÕ…°±•œ½Ý¹•È(¡¥¹±Õ‘¥¹œ„½µÁ…É¥Í½¸µ½Ý¹•µ…¹‘…Ñ½Éä­•ä¤¸ÕÉÉ•¹Ð)™¥á•<½ÈÁ½ÍÐ­•äÝ¥Ñ ¹¼±•œ¥Ì¹½Ð…¸•áÑÉ„½,Õ…É¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9••‘ÍÕ…É‘)…¸ÀÈ¡¬é-•ä¤¡ÐéQÉ…”¤éAÉ½Àèô(€Ð¹…ÍÍ¥¹µ•¹ÓŠ&mtƒŠ" ¯Š"!…ÑÕ…±=±‘AÉ•É…Á¡AÉ¥½ÉÕ…É‘=Ý¹•ÉI½ÍÑ•ÈÐÌÈ(€€€5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È((¼´´M½ÕÉ”±•…±¥Ñä¥ÑÍ•±˜¥ÌÁ½¥¹ÑÝ¥Í”Õ¹‘•È…ÑÕ…°½µÁ±•Ñ”)ÑÉ…”•ÅÕ…±¥Ñäì¥Ð¥Ì¹½Ð…¸…‘‘¥Ñ¥½¹…°½¹‘¥Ñ¥½¸½¸Ñ¡”)½ÕÑÍ¥‘”ÍÕ™™¥á•Ì½˜„±½‰…±±äÉ•½¹ÍÑÉÕÑ•‰É…¹ ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•%¹ÑÉ¥¹Í¥I…ÝÅ)…¸ÀÈ¡ÀÀœé¤¡¬é-•ä¤(€€€€¡ é…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬õ…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀœ¬¤è(€€€±½‰…±%¹ÑÉ¥¹Í¥UI…Ü¬€¡À¸Ä¸Ä¬¤õ±½‰…±%¹ÑÉ¥¹Í¥UI…Ü¬€¡Àœ¸Ä¸Ä¬¤èõ‰ä(€¡…Ù”¡ èõ½¹ÉÉœÑÕ…±áÁ±¥¥Ñ=Ý¹•ÉM•±•Ñ¥½¹QÉ…•)…¸ÀÈ¹¥¹‘•Á•¹‘•¹Ð (€¡…¹”€£Š~¡¬±À¸Ä¸Ä¯Š~¤ë:¬é-•ä±%¹‘•Á•¹‘•¹ÑM½ÕÉ”¬¤÷Š~¡¬±Àœ¸Ä¸Ä¯Š~¤…Ð¡ (€•á…Ð½¹ÉÉœ€¡±½‰…±%¹ÑÉ¥¹Í¥UI…Ü¬¤€¡•Å}½™}¡•Ä€¡M¥µ„¹µ¬¹¥¹©}¥™˜¹µÀ¡ ¤¸È¤((¼´´=É¥¥¹…°É•µ½Ñ”ÍÑ•¹¥°•½µ•ÑÉä‘•Á•¹‘Ì½¸•á…Ñ±äÑ¡”)½µÁ±•Ñ”±½…°¥¹‘•Á•¹‘•¹ÐÍ½ÕÉ”°¹Õµ‰•É•™¥ÉÍÐÉ•½É‘Ì°)½É‘•É••¹Õ¥¹”•½µ•ÑÉä…ÉÕµ•¹ÑÌ…¹…‰Í½±ÕÑ”Á…Ñ ±…‰•±Ì¸)9¼½ÕÑÍ¥‘”±½‰…°Ý½É¥¹‘•à½È½•™™¥¥•¹Ð•¹Ñ•ÉÌ1½…°¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•1½…±Å)…¸ÀÈ¡ÀÀœé¤¡¬é-•ä¤(€€€€¡¡Øé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„À¤€¡‰ÌÀ§Š"œ¡‰ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀ§Š*¡Ý½ÉÀ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡Øœé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„Àœ¤€¡‰ÌÀœ§Š"œ¡‰ÌÀœ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀœ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀœ§Š*¡Ý½ÉÀœ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡´é…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤¤(€€€€¡¡´œé…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„Àœ¤€¡ŒÀœ¤€¡Àœ¤¤(€€€€¡ é…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬õ…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀœ¬¤è(€€€1½…°À¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤¬ô(€€€€€1½…°Àœ¸Ä¸Ä€¡5…É­ÌÀœ¤€¡ÌÀœ¤€¡¨Àœ¤€¡„Àœ¤€¡ŒÀœ¤€¡Àœ¤€¡‰ÌÀœ¤¬èõ‰ä(€¡…Ù”¡ èõ½¹ÉÉœÑÕ…±áÁ±¥¥Ñ=Ý¹•ÉM•±•Ñ¥½¹QÉ…•)…¸ÀÈ¹¥¹‘•Á•¹‘•¹Ð (€¡…¹”€£Š~¡¬±À¸Ä¸Ä¯Š~¤ë:¬é-•ä±%¹‘•Á•¹‘•¹ÑM½ÕÉ”¬¤÷Š~¡¬±Àœ¸Ä¸Ä¯Š~¤…Ð¡ (€¡…Ù”¡°éÀ¸Ä¸Ä¬õÀœ¸Ä¸Ä¬èõ•Å}½™}¡•Ä€¡M¥µ„¹µ¬¹¥¹©}¥™˜¹µÀ¡ ¤¸È(€¡…Ù”¡™¥ÉÍÐèõ½¹ÉÉœÑÕ…±áÁ±¥¥Ñ=Ý¹•ÉM•±•Ñ¥½¹QÉ…•)…¸ÀÈ¹ÁÉ¥½È (€¡…Ù”¡±…‰•±Ìèõ½¹ÉÉœÑÕ…±áÁ±¥¥Ñ=Ý¹•ÉM•±•Ñ¥½¹QÉ…•)…¸ÀÈ¹…ÍÍ¥¹µ•¹Ð (€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•½µ•ÑÉåI•…‘Í=™Y…±¥‘)…¸ÀÈÀ¡Ø¡´°(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•½µ•ÑÉåI•…‘Í=™Y…±¥‘)…¸ÀÈÀœ¡Øœ¡´œ± ±¡±t(€•á…Ð½¹ÉÉŸŠ
+€¡™Õ¸™¥ÉÍÐ±…‰•±Ìôù±½‰…±1½…±•½µ•ÑÉä¬€¡Àœ¸Ä¸Ä¬¤™¥ÉÍÐ(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••½µ•ÑÉåI•…‘Í)…¸ÀÈ¬€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀœ¬¤¤±…‰•±Ì¤(€€€¡™¥ÉÍÐ¡±…‰•±Ì((¼´´M…µ”½É¥¥¹…°½µÁ±•Ñ”ÁÉ½©•Ñ•ÍÑ•¹¥°‰•™½É”€ØÀÁÈ°¹½Ð)…¸…É‰¥ÑÉ…Éä½Á¥•É•µ½Ñ”Ñ•ÍÐ¸Q¡¥Ì¥¹±Õ‘•Ì•á…ÐÁ¡åÍ¥…°)I!L…¹Ý¥¹‘½Ü±½ÍÕÉ•Ì½¸‰½Ñ …ÑÕ…°ÁÉ¥½ÈÝ¥Ñ¹•ÍÍ•Ì¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ½©•Ñ•‘MÑ•¹¥±Å)…¸ÀÈ¡ÀÀœé¤¡¬é-•ä¤(€€€€¡¡Øé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„À¤€¡‰ÌÀ§Š"œ¡‰ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀ§Š*¡Ý½ÉÀ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡Øœé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„Àœ¤€¡‰ÌÀœ§Š"œ¡‰ÌÀœ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀœ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀœ§Š*¡Ý½ÉÀœ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡´é…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤¤(€€€€¡¡´œé…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„Àœ¤€¡ŒÀœ¤€¡Àœ¤¤(€€€€¡ é…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬õ…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀœ¬¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉAÉ½©•Ñ•‘MÑ•¹¥±)…¸ÀÈÀ¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤¬ô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉAÉ½©•Ñ•‘MÑ•¹¥±)…¸ÀÈÀœ¸Ä¸Ä€¡5…É­ÌÀœ¤€¡ÌÀœ¤€¡¨Àœ¤€¡„Àœ¤€¡ŒÀœ¤€¡Àœ¤€¡‰ÌÀœ¤¬èõ‰ä(€¡…Ù”¡ èõ½¹ÉÉœÑÕ…±áÁ±¥¥Ñ=Ý¹•ÉM•±•Ñ¥½¹QÉ…•)…¸ÀÈ¹¥¹‘•Á•¹‘•¹Ð (€¡…¹”€£Š~¡¬±À¸Ä¸Ä¯Š~¤ë:¬é-•ä±%¹‘•Á•¹‘•¹ÑM½ÕÉ”¬¤÷Š~¡¬±Àœ¸Ä¸Ä¯Š~¤…Ð¡ (€¡…Ù”¡°éÀ¸Ä¸Ä¬õÀœ¸Ä¸Ä¬èõ•Å}½™}¡•Ä€¡M¥µ„¹µ¬¹¥¹©}¥™˜¹µÀ¡ ¤¸È(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉAÉ½©•Ñ•‘MÑ•¹¥±)…¸ÀÈ(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•½µ•ÑÉåI•…‘Í=™Y…±¥‘)…¸ÀÈÀ¡Ø¡´°(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•½µ•ÑÉåI•…‘Í=™Y…±¥‘)…¸ÀÈÀœ¡Øœ¡´œ± ±¡±t()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•Õ…É‘1½…±Å)…¸ÀÈ¡ÀÀœé¤¡¬é-•ä¤(€€€€¡¡Øé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„À¤€¡‰ÌÀ§Š"œ¡‰ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀ§Š*¡Ý½ÉÀ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡Øœé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„Àœ¤€¡‰ÌÀœ§Š"œ¡‰ÌÀœ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀœ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀœ§Š*¡Ý½ÉÀœ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡´é…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤¤(€€€€¡¡´œé…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„Àœ¤€¡ŒÀœ¤€¡Àœ¤¤(€€€€¡ é…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬õ…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀœ¬¤è(€€€½Ý¹•É±¥¥‰±”À¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤À¸È¯ŠP(€€€€€½Ý¹•É±¥¥‰±”Àœ¸Ä¸Ä€¡5…É­ÌÀœ¤€¡ÌÀœ¤€¡¨Àœ¤€¡„Àœ¤€¡ŒÀœ¤€¡Àœ¤€¡‰ÌÀœ¤Àœ¸È¬èõ‰ä(€¡…Ù”¡ èõ½¹ÉÉœÑÕ…±áÁ±¥¥Ñ=Ý¹•ÉM•±•Ñ¥½¹QÉ…•)…¸ÀÈ¹¥¹‘•Á•¹‘•¹Ð (€¡…¹”€£Š~¡¬±À¸Ä¸Ä¯Š~¤ë:¬é-•ä±%¹‘•Á•¹‘•¹ÑM½ÕÉ”¬¤÷Š~¡¬±Àœ¸Ä¸Ä¯Š~¤…Ð¡ (€¡…Ù”¡°éÀ¸Ä¸Ä¬õÀœ¸Ä¸Ä¬èõ•Å}½™}¡•Ä€¡M¥µ„¹µ¬¹¥¹©}¥™˜¹µÀ¡ ¤¸È(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•½µ•ÑÉåI•…‘Í=™Y…±¥‘)…¸ÀÈÀ¡Ø¡´°(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•½µ•ÑÉåI•…‘Í=™Y…±¥‘)…¸ÀÈÀœ¡Øœ¡´œ±¡±t(€¡…Ù”¡œèõ½¹ÉÉœÑÕ…±áÁ±¥¥Ñ=Ý¹•ÉM•±•Ñ¥½¹QÉ…•)…¸ÀÈ¹Õ…É (€¡…¹”Õ…É‘=˜À¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤À¸È¬ô(€€€Õ…É‘=˜Àœ¸Ä¸Ä€¡5…É­ÌÀœ¤€¡ÌÀœ¤€¡¨Àœ¤€¡„Àœ¤€¡ŒÀœ¤€¡Àœ¤€¡‰ÌÀœ¤Àœ¸È¬…Ð¡œ(€ÉÜm ±¡t((¼´´Q¡”Ù…±¥½µÁ±•Ñ”ÍÑÉÕÑÕÉ…°½É¥¥¹…°…ÍÍ¥¹µ•¹Ð…±É•…‘ä)‘•Ñ•Éµ¥¹•Ì„‘•½‘•Ý¡½±”µÍ¥Ñ”É•½É…¹¥ÑÌ…ÑÕ…°½Ý¹•Èµ…À¸)9•¥Ñ¡•ÈÕ…É•±¥¥‰¥±¥Ñä¹½ÈÑ¡”½É¥¥¹…°½Ñ¡•È½¹‘¥Ñ¥½¹Ì…É”)…ÍÍÕµ•¥¸½¹ÍÑÉÕÑ¥¹œÑ¡¥ÌÉ••¥ÁÐ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•½‘•‘•½µ•ÑÉåI••¥ÁÑ)…¸ÀÈ¡Àé¤(€€€€¡¡Øé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„À¤€¡‰ÌÀ§Š"œ¡‰ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀ§Š*¡Ý½ÉÀ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡´é…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤¤è(€€€ƒŠ"@±±½‰…±•½µ•ÑÉäÀ¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤õÍ½µ”CŠ"œ(€€€€€@¹Ñ•¹Í½È¹©½¥¹Ñ5…Ñ¡¥¹ŸŠ"œ(€€€€€ƒŠ"¤±@¹É•Í½±ÕÑ¥½¸¹½Ý¸€¡­•äÀ¤¤õ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÈÀ¡Ø€¡­•äÀ¤¤èõ‰ä(€±…ÍÍ¥…°(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•½‘•‘•½µ•ÑÉå)…¸ÀÈ(€ÉÜm‘¥™}Á½Ì¡Ø±‘¥™}Á½Ì¡µt(€É•™¥¹”ƒŠ~¡|±É™°°ý|°ýŠ~¤(€ƒ
+Ü•á…Ð…ÑÕ…±áÁ±¥¥Ñ•½‘•‘]¡½±•M¥Ñ•)½¥¹Ñ)…¸ÀÈ||||||||||||(€ƒ
+Ü¥¹ÑÉ¼¤(€€€É™°((¼´´á…Ð½É¥¥¹…°Ý¡½±”µ‰É…¹ …‘µ¥ÍÍ¥½¸™…Ñ½É¥é…Ñ¥½¸™½È)Ñ¡”™É•Í …ÑÕ…°±½…°µÍ½ÕÉ”½µÁ¥±•È¸Q¡”±½‰…°ÍÑÉÕÑÕÉ”(¡Ù…±¥‰…Í•Ì…¹•¹•É…Ñ•‘5…Ñ ¤¥ÌÍÕÁÁ±¥•‰•™½É”…‘µ¥ÍÍ¥½¸ì)™¥á•½É¥¥¹…°ÍÑ…”½,½½ÕÑ•È½¹ÍÑÉ…¥¹ÑÌ…É”­•ÁÐ½¹”¸Q¡”)½¹±äÉ•µ…¥¹¥¹œÁ¡åÍ¥…°Ñ•ÍÑÌÉ•…Ñ¡”½É¥¥¹…°Á•Èµ­•äÑÉ…”°)¥¹±Õ‘¥¹œ•Ù•Éäé•É¼µ±•œ¥¹¡•É¥Ñ•Õ…É¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉAÉ•‘µ¥ÍÍ¥½¹%™™)…¸ÀÈ¡Àé¤(€€€€¡¡Øé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„À¤€¡‰ÌÀ§Š"œ¡‰ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀ§Š*¡Ý½ÉÀ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡´é…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤¤è(€€€€¡±½‰…±Q…‰±”À¤¹Ñ…‰±”¹…‘µ¥ÍÍ¥‰±—ŠP(€€€€€ÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹Ù…±¥€¡5…É­ÌÀ¤€¡ÌÀ¤ƒŠ"œ(€€€€€…ÑÕ…±áÁ±¥¥Ñ=É¥¥¹…±-½µÁ…Ñ¥‰±•)…¸ÀÈ-A…­¥¹œ-Í•ÐM›Š"…ÑÕ…±MÑ…•1•…±¥ÑçŠ"œ(€€€€€±½‰…±¥á•‘=ÕÑ•É¡…ÉÑ1•…³Š"œ(€€€€€€£Š"¬é-•ä±±½‰…±A•É-•åM½ÕÉ•1•…°¬€¡À¸Ä¸Ä¬¤(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••½µ•ÑÉåI•…‘Í)…¸ÀÈ¬€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤¤§Š"œ(€€€€€ƒŠ"¬é-•ä±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9••‘ÍÕ…É‘)…¸ÀÈ¬€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬§ŠH(€€€€€€€½Ý¹•É±¥¥‰±”À¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤À¸È¬èõ‰ä(€±…ÍÍ¥…°(€½‰Ñ…¥¸ƒŠ~¡@±¡±¡(±¡=Ý»Š~¤èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•½‘•‘•½µ•ÑÉåI••¥ÁÑ)…¸ÀÈÀ¡Ø¡´(€±•Ðèõ½Ý¹•É±¥¥‰±”À¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤À¸È(€¡…Ù”¡¼ëŠ"¤±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÈÀ¡Ø€¡­•äÀ¤¤ô(€€€€€Í½µ”€¡@¹Ñ•¹Í½È¹½Ý¹•È€¡@¹É•Í½±ÕÑ¥½¸¹±•œ¤¤¤èô(€€€™Õ¸¤ôø¡¡=Ý¸¤¤¹Íåµ´¹ÑÉ…¹Ì€¡@¹É•Í½±ÕÑ¥½¸¹½Ý¹•É}•Ä¤¤(€¡…Ù”¡1•œè£Š"¤±€¡@¹Ñ•¹Í½È¹½Ý¹•È€¡@¹É•Í½±ÕÑ¥½¸¹±•œ¤¤¤§ŠP(€€€€€ƒŠ"¬é-•ä°¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤¹…ÍÍ¥¹µ•¹ÓŠ&mwŠI¬èõ‰ä(€€€½¹ÍÑÉÕÑ½È(€€€ƒ
+Ü¥¹ÑÉ¼ ¬¡¬(€€€€€½‰Ñ…¥¸ƒŠ~¡Ô±¡×Š~¤ëŠ"Ô±×Š" ¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤¹…ÍÍ¥¹µ•¹Ðèõ‰ä(€€€€€€€…Í•Ì¡”è¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤¹…ÍÍ¥¹µ•¹ÐÝ¥Ñ (€€€€€€€ð¹¥°ôù•á…Ð…±Í”¹•±¥´€¡¡¬¡”¤(€€€€€€€ð½¹ÌÔÕÌôù•á…ÐƒŠ~¡Ô±‰äÍ¥µÀm¡•wŠ~¤(€€€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•ÍÍ¥¹µ•¹ÑÍ=™Y…±¥‘)…¸ÀÈÀ¡Ø­t…Ð¡Ô(€€€€€½‰Ñ…¥¸ƒŠ~¡¤±¡¤±¡—Š~¤èõ1¥ÍÐ¹µ•µ}µ…À¹µÀ¡Ô(€€€€€¡…Ù”¡Àé…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÈÀ¡Ø€¡­•äÀ¤¤õÍ½µ”¬èô(€€€€€€€€¡1¥ÍÐ¹µ•µ}™¥±Ñ•È¹µÀ¡¤¤¸È(€€€€€ÉÜm¡¼¥t…Ð¡À(€€€€€•á…Ð€¡=ÁÑ¥½¸¹Í½µ”¹¥¹¨¡À¤ƒŠZà ¤(€€€ƒ
+Ü¥¹ÑÉ¼ ¤(€€€€€…ÁÁ±ä (€€€€€¥¹ÑÉ¼¡¸(€€€€€¡…Ù”¡”é±…‰•°À§Š" ¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ(€€€€€€€€€€¡@¹Ñ•¹Í½È¹½Ý¹•È€¡@¹É•Í½±ÕÑ¥½¸¹±•œ¤¤¤¤¹…ÍÍ¥¹µ•¹Ðèõ‰ä(€€€€€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•ÍÍ¥¹µ•¹ÑÍ=™Y…±¥‘)…¸ÀÈÀ¡Ùt(€€€€€€€•á…Ð1¥ÍÐ¹µ•µ}µ…À¹µÁÈƒŠ~¡¤±1¥ÍÐ¹µ•µ}™¥±Ñ•È¹µÁÈƒŠ~¡1¥ÍÐ¹µ•µ}™¥¹I…¹”¤±¡¼§Š~¤±É™³Š~¤(€€€€€ÉÜm¡¹t…Ð¡”(€€€€€Í¥µÀ…Ð¡”(€¡…Ù”¡=Ñ¡•Èé@¹½Ñ¡•ËŠQ±½‰…±¥á•‘=ÕÑ•É¡…ÉÑ1•…³Š"ŸŠ"¬é-•ä°(€€€€€±½‰…±A•É-•åM½ÕÉ•1•…°¬€¡À¸Ä¸Ä¬¤(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••½µ•ÑÉåI•…‘Í)…¸ÀÈ¬€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤¤èõ‰ä(€€€¡…Ù” èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•½‘•‘=Ñ¡•É1½…±)…¸ÀÈÀ¡Ø¡´(€€€Í¥µÁ„m¡tÕÍ¥¹œ (€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±	É…¹¡)…¸ÀÈ(€ÉÜm‘¥™}Á½Ì¡Ùt(€¡…¹”€¡±½‰…±‘µ¥ÑÑ•À¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤À¸ËŠ"œ(€€€…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤§ŠQ|(€Í¥µÀ½¹±äm¡±=ÁÑ¥½¸¹µ…Á}Í½µ”±¡´±…¹‘}ÑÉÕ•t(€ÉÜm…ÑÕ…±áÁ±¥¥ÑI•‰½Õ¹‘‘µ¥ÍÍ¥½¹%™™)…¸ÀÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È(€€€€¡­•äÀ¤€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬(€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹É•…‘Ì€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹É•…‘Ì€¡À¤@t(€ÉÜm¡1•œ±¡=Ñ¡•Ét(€Í¥µÀ½¹±äm¡(±ÑÉÕ•}…¹‘t(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9••‘ÍÕ…É‘)…¸ÀÈ(€Í¥µÀ½¹±äm½É}¥µÀ±™½É…±±}…¹‘t(€Ñ…ÕÑ¼((¼´´•¹Õ¥¹”Á•Èµ­•ä±½…°Ý¥Ñ¹•ÍÌÑÉ…¹Í™•È¸™Ñ•È‘•Ñ•Éµ¥¹¥ÍÑ¥Œ)ÍÑÉÕÑÕÉ…°É•½¹ÍÑÉÕÑ¥½¸Ñ¡”É•µ…¥¹¥¹œ½É¥¥¹…°™É•Í )½µÁ¥±•È…‘µ¥ÍÍ¥½¸¥Ì¥¹¡•É¥Ñ•™É½´Ñ¡”…ÑÕ…°±½…°)É•ÁÉ•Í•¹Ñ…Ñ¥Ù•Ì°¹½Ð…¸…ÍÍÕµÁÑ¥½¸½˜…ÍÍ•µ‰±•…‘µ¥ÍÍ¥½¸¸)Q¡”µ…É¬µ¡…¥¸Õ¹¥½¸¥Ì¡•­•‰ä½É¥¥¹…°…ÍÍ•µ‰±äì,…¹)™¥á•µÍÑ…”±•…±¥ÑäÉ•µ…¥¸Ñ¡”•¹Õ¥¹”½µµ½¸½É¥¥¹…°ÍÑ…Ñ”¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É‘µ¥ÍÍ¥½¹É½µ1½…±]¥Ñ¹•ÍÍ•Í)…¸ÀÈ¡Àé¤(€€€€¡¡Øé…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„À¤€¡‰ÌÀ§Š"œ¡‰ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡ÌÀ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÀ§Š*¡Ý½ÉÀ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð¤(€€€€¡¡´é…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤¤(€€€€¡¡5…É¬éÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹Ù…±¥€¡5…É­ÌÀ¤€¡ÌÀ¤¤(€€€€¡¡,é…ÑÕ…±áÁ±¥¥Ñ=É¥¥¹…±-½µÁ…Ñ¥‰±•)…¸ÀÈ-A…­¥¹œ-Í•ÐM˜¤(€€€€¡¡MÑ…”é…ÑÕ…±MÑ…•1•…±¥Ñä¤¡¡=ÕÑ•Èé±½‰…±¥á•‘=ÕÑ•É¡…ÉÑ1•…°¤(€€€€¡Ý¥Ñ¹•ÍÌé-•çŠI¤¡¡]¥Ñ¹•ÍÌëŠ"¬°¡±½‰…±Q…‰±”€¡Ý¥Ñ¹•ÍÌ¬¤¤¹Ñ…‰±”¹…‘µ¥ÍÍ¥‰±”¤(€€€€¡¡QÉ…”ëŠ"¬±…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬ô(€€€€€…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈ€¡Ý¥Ñ¹•ÍÌ¬¤¬¤è(€€€€¡±½‰…±Q…‰±”À¤¹Ñ…‰±”¹…‘µ¥ÍÍ¥‰±”èõ‰ä(€¡…Ù”¡ÜëŠ"¬±…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„€¡Ý¥Ñ¹•ÍÌ¬¤¤€¡‰Ì€¡Ý¥Ñ¹•ÍÌ¬¤§Š"œ(€€€€€€¡‰Ì€¡Ý¥Ñ¹•ÍÌ¬¤¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡Ì€¡Ý¥Ñ¹•ÍÌ¬¤¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€€€¡Œ€¡Ý¥Ñ¹•ÍÌ¬¤§Š*¡Ý½É€¡Ý¥Ñ¹•ÍÌ¬¤¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ðèô(€€€™Õ¸¬ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±	É…¹¡Y…±¥‘)…¸ÀÈ€¡Ý¥Ñ¹•ÍÌ¬¤€¡¡]¥Ñ¹•ÍÌ¬¤(€¡…Ù”¡Ý´ëŠ"¬±…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„€¡Ý¥Ñ¹•ÍÌ¬¤¤€¡Œ€¡Ý¥Ñ¹•ÍÌ¬¤¤€¡€¡Ý¥Ñ¹•ÍÌ¬¤¤èõ‰ä(€€€¥¹ÑÉ¼¬(€€€¡…Ù” èõ¡]¥Ñ¹•ÍÌ¬(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±	É…¹¡)…¸ÀÈ…Ð (€€€ÍÁ±¥Ð…Ð (€€€ƒ
+Ü•á…Ð ¸È(€€€ƒ
+Ü•á…Ð…±Í”¹•±¥´ (€…ÁÁ±ä€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉAÉ•‘µ¥ÍÍ¥½¹%™™)…¸ÀÈÀ¡Ø¡´¤¹µÁÈ(€É•™¥¹”ƒŠ~¡¡5…É¬±¡,±¡MÑ…”±¡=ÕÑ•È°ý|°ýŠ~¤(€ƒ
+Ü¥¹ÑÉ¼¬(€€€¡…Ù” èô¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉAÉ•‘µ¥ÍÍ¥½¹%™™)…¸ÀÈ€¡Ý¥Ñ¹•ÍÌ¬¤€¡¡Ü¬¤€¡¡Ý´¬¤¤¹µÀ€¡¡]¥Ñ¹•ÍÌ¬¤(€€€¡…Ù”¡Ìèõ½¹ÉÉœÑÕ…±áÁ±¥¥Ñ=Ý¹•ÉM•±•Ñ¥½¹QÉ…•)…¸ÀÈ¹¥¹‘•Á•¹‘•¹Ð€¡¡QÉ…”¬¤(€€€¡…¹”€£Š~¡¬±À¸Ä¸Ä¯Š~¤ë:¬é-•ä±%¹‘•Á•¹‘•¹ÑM½ÕÉ”¬¤÷Š~¡¬°¡Ý¥Ñ¹•ÍÌ¬¤¸Ä¸Ä¯Š~¤…Ð¡Ì(€€€¡…Ù”¡”éÀ¸Ä¸Ä¬ô¡Ý¥Ñ¹•ÍÌ¬¤¸Ä¸Ä¬èõ•Å}½™}¡•Ä€¡M¥µ„¹µ¬¹¥¹©}¥™˜¹µÀ¡Ì¤¸È(€€€ÉÜm¡”±¡QÉ…”­t(€€€•á…Ð ¸È¸È¸È¸È¸Ä¬(€ƒ
+Ü¥¹ÑÉ¼¬¡¬(€€€¡…Ù” èô¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉAÉ•‘µ¥ÍÍ¥½¹%™™)…¸ÀÈ€¡Ý¥Ñ¹•ÍÌ¬¤€¡¡Ü¬¤€¡¡Ý´¬¤¤¹µÀ€¡¡]¥Ñ¹•ÍÌ¬¤(€€€…ÁÁ±ä€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•Õ…É‘1½…±Å)…¸ÀÈÀ€¡Ý¥Ñ¹•ÍÌ¬¤¬¡Ø€¡¡Ü¬¤¡´€¡¡Ý´¬¤€¡¡QÉ…”¬¤¤¹µÁÈ(€€€•á…Ð ¸È¸È¸È¸È¸È¬€¡‰äÍ¥µÁ„½¹±äoŠA¡QÉ…”­tÕÍ¥¹œ¡¬¤((¼´´I•½Ù•ÈÑ¡”•¹Ñ¥É”½É¥¥¹…°‘•Á•¹‘•¹Ð‰…Í”‰É…¹ €¡Í½ÕÉ”°)1Ü½É‘¥¹…°°‰½Ñ ‰…Í•Ì°‘•Á•¹‘•¹Ð…ÍÍ¥¹µ•¹Ð°½µÁ±•Ñ”¥¹ÁÕÐ…¹)µ…É¬¡…¥¹Ì¤™É½´Ñ¡”™Õ±°Õ¹¥½¸½˜…ÑÕ…°µ•µ‰•Èµ­•äÑÉ…•Ì¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ±±QÉ…•	…Í•Å)…¸ÀÈ¡ÀÀœé¤(€€€€¡¡Àè¡±½‰…±Q…‰±”À¤¹Ñ…‰±”¹…‘µ¥ÍÍ¥‰±”¤¡¡Àœè¡±½‰…±Q…‰±”Àœ¤¹Ñ…‰±”¹…‘µ¥ÍÍ¥‰±”¤(€€€€¡¡µÀéÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹Ù…±¥€¡5…É­ÌÀ¤€¡ÌÀ¤¤(€€€€¡¡µÀœéÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹Ù…±¥€¡5…É­ÌÀœ¤€¡ÌÀœ¤¤(€€€€¡ ëŠ"¬±…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬õ…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀœ¬¤è(€€€À¸ÄõÀœ¸Äèõ‰ä(€¡…Ù”¡°èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ±±QÉ…•M½ÕÉ•Å)…¸ÀÈÀÀœ (€¡…Ù”¡¨èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ±±QÉ…•I•¥½¹%¹‘•áÅ)…¸ÀÈÀÀœ (€½‰Ñ…¥¸ƒŠ~¡¡„±¡‹Š~¤èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ±±QÉ…•	…Í•ÍÅ)…¸ÀÈÀÀœ¡À¡Àœ (€¡…Ù”¡èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ±±QÉ…•ÍÍ¥¹µ•¹ÑÅ)…¸ÀÈÀÀœ¡À¡Àœ ¡„¡ˆ(€½‰Ñ…¥¸ƒŠ~¡¡‰Ì±¡ÏŠ~¤èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ±±QÉ…•¡…¥¹ÍÅ)…¸ÀÈÀÀœ¡À¡Àœ¡µÀ¡µÀœ (€¡…Ù”¡‰ÌœéÀ¸Ä¸È¸Ä¸È¸È¸È¸ÈõÀœ¸Ä¸È¸Ä¸È¸È¸È¸Èèõ1¥ÍÐ¹½™¹}¥¹©•Ñ¥Ù”¡‰Ì(€¡…Ù”¡ÌœéÀ¸Ä¸È¸ÈõÀœ¸Ä¸È¸Èèõ1¥ÍÐ¹½™¹}¥¹©•Ñ¥Ù”¡Ì(€É…Í•ÌÀÝ¥Ñ ƒŠ~£Š~¡°³Š~£Š~¡¨³Š~¡„³Š~¡ˆ³Š~¡±‰ÏŠ~§Š~§Š~§Š~¤±ÏŠ~§Š~¤±ãŠ~¤(€É…Í•ÌÀœÝ¥Ñ ƒŠ~£Š~¡°œ³Š~£Š~¡¨œ³Š~¡„œ³Š~¡ˆœ³Š~¡œ±‰ÌŸŠ~§Š~§Š~§Š~¤±ÌŸŠ~§Š~¤±àŸŠ~¤(€‘Í¥µÀ…Ð¡°¡¨¡„¡ˆ¡¡‰Ìœ¡ÌœƒŠ*ˆ(€ÍÕ‰ÍÐ°œ(€ÍÕ‰ÍÐ¨œ(€ÍÕ‰ÍÐ„œ(€ÍÕ‰ÍÐˆœ(€¡…Ù”¡”èõ•Å}½™}¡•Ä¡(€ÍÕ‰ÍÐœ(€ÍÕ‰ÍÐ‰Ìœ(€ÍÕ‰ÍÐÌœ(€É™°((¼´´Q¡”‘•Á•¹‘•¹ÐÉ…É”¡½¥”…Ð•Ù•Éä•¹Õ¥¹”½É¥¥¹…°½È)‘•™…Õ±Ð­•ä¥ÌÉ•½Ù•É•™É½´Ñ¡…Ð­•äÌ•á…ÐÍÑ½É•½É‘¥¹…°¸)™Ñ•È‰…Í”•ÅÕ…±¥Ñä°•… ±¥ÍÐ±•¹Ñ …¹½µÁ±•Ñ”É•µ½Ñ”Ñ•ÍÐ)¥ÌÑ¡”Í…µ”½É¥¥¹…°Ù…±Õ”°¹½ÐÉ”µ•Ù…±Õ…Ñ•½¸„±½…°ÍÕ‰Í•Ð¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ±±QÉ…•¡½¥•Å)…¸ÀÈ¡Àé	…Í•¤(€€€€¡àäé¡½¥”À¤(€€€€¡ ëŠ"¬±…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈ€£Š~¡À±ãŠ~¤é¤¬ô(€€€€€…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈ€£Š~¡À±çŠ~¤é¤¬¤éàõäèõ‰ä(€±…ÍÍ¥…°(€…ÁÁ±äAÉ½¹•áÐ(€ƒ
+Ü™Õ¹•áÐ”(€€€¡…Ù”¡”é”¹Ù…³Š"!±½‰…±I½±•Ì¹™¥±Ñ•É5…À€¡™Õ¸É½±”ôùµ…Ñ É½±”Ý¥Ñ (€€€€€ð€¹¥¹°”ôùÍ½µ””ð|ôù¹½¹”¤èõ1¥ÍÐ¹µ•µ}Ñ½¥¹Í•Ð¹µÀ”¹ÁÉ½Á•ÉÑä(€€€½‰Ñ…¥¸ƒŠ~¡É½±”±¡È±¡”ŸŠ~¤èõ1¥ÍÐ¹µ•µ}™¥±Ñ•É5…À¹µÀ¡”(€€€…Í•ÌÉ½±”Ý¥Ñ (€€€ð¥¹ÈÄôùÍ¥µÀ…Ð¡”œ(€€€ð¥¹°˜ôø(€€€€€¡…Ù”¡˜é˜õ”¹Ù…°èõ=ÁÑ¥½¸¹Í½µ”¹¥¹¨¡”œ(€€€€€ÍÕ‰ÍÐ˜(€€€€€½‰Ñ…¥¸ƒŠ~¡¤±¡§Š~¤èõ1¥ÍÐ¹µ•µ}¥™™}•Ð¹µÀ¡È(€€€€€±•Ð¬èõ…ÑÕ…±=±‘AÉ•É…Á¡%¹‘•á•‘I½±•…Í-•äÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È¤(€€€€€¡…Ù”¡É½±”é…ÑÕ…±=±‘½µÁ½¹•¹Ñ%¹¡•É¥Ñ•‘I½±”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<¬õÍ½µ”€ ¹¥¹°”¹Ù…°¤èô(€€€€€€€€¡…ÑÕ…±=±‘AÉ•É…Á¡%¹‘•á•‘I½±•…Í-•å}‘•½‘”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È¤¤¹ÑÉ…¹Ì(€€€€€€€€€€¡½¹ÉÉœÍ½µ”¡¤¤(€€€€€¡…Ù”¡ èõ½¹ÉÉœÑÕ…±áÁ±¥¥Ñ=Ý¹•ÉM•±•Ñ¥½¹QÉ…•)…¸ÀÈ¹Ù…É¥…¹Ð€¡ ¬¤(€€€€€Í¥µÀ½¹±äm…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈ±¡É½±”±‘¥™}Á½Ì”¹ÁÉ½Á•ÉÑåt…Ð¡ (€€€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ±Ñ•É¹…Ñ¥Ù•=É‘¥¹…±%¹©•Ñ¥Ù•)…¸ÀÈ(€€€€€•á…Ð½¹ÉÉœAÉ½¹Í¹€¡=ÁÑ¥½¸¹Í½µ”¹¥¹¨¡ ¤(€ƒ
+Ü™Õ¹•áÐÄ(€€€±•ÐÄÀé<è÷Š~¡Ä¹Ù…°°¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀÄ¹ÁÉ½Á•ÉÑä¤¸ÇŠ~¤(€€€±•Ð¬èõ…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÄÀ(€€€¡…Ù”¡É½±”é…ÑÕ…±=±‘½µÁ½¹•¹Ñ%¹¡•É¥Ñ•‘I½±”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<¬ô(€€€€€Í½µ”€ ¹¥¹È€ ¹¥¹°Ä¹Ù…°¤¤èõÉ™°(€€€¡…Ù”¡ èõ½¹ÉÉœÑÕ…±áÁ±¥¥Ñ=Ý¹•ÉM•±•Ñ¥½¹QÉ…•)…¸ÀÈ¹‘•™…Õ±ÑI•ÁÉ•Í•¹Ñ…Ñ¥Ù”€¡ ¬¤(€€€Í¥µÀ½¹±äm…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈ±¡É½±”±‘¥™}Á½ÌÄ¹ÁÉ½Á•ÉÑåt…Ð¡ (€€€•á…Ð¥¸¹•áÐ€¡=ÁÑ¥½¸¹Í½µ”¹¥¹¨¡ ¤((¼´´%¹©•Ñ¥Ù¥Ñä½¸•¹Õ¥¹”…‘µ¥ÑÑ•½É¥¥¹…°‰É…¹¡•Ì¸Q¡¥Ì¥Ì)9=P¥¹‘•Á•¹‘•¹Ð±½…°Ù…±¥‘¥Ñäè…±°…ÑÕ…°±½…°É•½É‘ÌÕÍ•)™½ÈÍ¥¹•™…Ñ½É¥é…Ñ¥½¸ÍÑ¥±°É•ÅÕ¥É”Ñ¡”©½¥¹Ð½µÁ½¹•¹Ð)Á…­¥¹œ½½Ý¹•È…¹™Õ±°½É¥¥¹…°Á¡åÍ¥…°…‘µ¥ÍÍ¥½¸¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ±±QÉ…•%¹©•Ñ¥Ù•)…¸ÀÈ¡ÀÀœé¤(€€€€¡¡Àè¡±½‰…±Q…‰±”À¤¹Ñ…‰±”¹…‘µ¥ÍÍ¥‰±”¤¡¡Àœè¡±½‰…±Q…‰±”Àœ¤¹Ñ…‰±”¹…‘µ¥ÍÍ¥‰±”¤(€€€€¡¡µÀéÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹Ù…±¥€¡5…É­ÌÀ¤€¡ÌÀ¤¤(€€€€¡¡µÀœéÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹Ù…±¥€¡5…É­ÌÀœ¤€¡ÌÀœ¤¤(€€€€¡ ëŠ"¬±…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬õ…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀœ¬¤éÀõÀœèõ‰ä(€¡…Ù”¡”èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ±±QÉ…•	…Í•Å)…¸ÀÈÀÀœ¡À¡Àœ¡µÀ¡µÀœ (€É…Í•ÌÀÝ¥Ñ ƒŠ~¡ˆ±ãŠ~¤(€É…Í•ÌÀœÝ¥Ñ ƒŠ~¡ˆœ±çŠ~¤(€¡…¹”ˆõˆœ…Ð¡”(€ÍÕ‰ÍÐˆœ(€•á…Ð½¹ÉÉœ€¡M¥µ„¹µ¬ˆ¤€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ±±QÉ…•¡½¥•Å)…¸ÀÈˆàä ¤((¼´„ÑÕ…°‘•Ñ•Éµ¥¹¥ÍÑ¥ŒÉ•Ù•ÉÍ”Í½ÕÉ”½µÁ¥±•È¸Q¡”¥¹ÁÕÐ)¥Ì½µÁ±•Ñ”µ•µ‰•Èµ­•äÑÉ…”‘…Ñ„½¸Ñ¡”…ÑÕ…°™¥á•µ…ÍÑ•È°)¹½Ð„±½‰…°‰É…¹ Ý¥Ñ¹•ÍÌ¸U¹­¹½Ý¸…ÑÕ…°½É¥¥¹…°ÍÑÉÕÑÕÉ…°)Õ…É‘ÌÉ•µ…¥¸•áÁ±¥¥Ð…Ì¡•­Ì½˜Ñ¡”½¹ÍÑÉÕÑ•‰É…¹ ¸€´¼)Í•Ñ¥½¸ÍÍ•µ‰±”)Ù…É¥…‰±”€¡Ðé-•çŠIQÉ…”¤)±½…°¹½Ñ…Ñ¥½¸€‰¥I½±”ˆ¤ôù…ÑÕ…±=±‘AÉ•É…Á¡%¹‘•á•‘I½±•…Í-•äÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È¤)±½…°¹½Ñ…Ñ¥½¸€‰I½Õ¹ÐˆôùÉ•¥½¹Í4¹É•Ù•ÉÍ”¹±•¹Ñ )±½…°¹½Ñ…Ñ¥½¸€‰É=Ý¹•Èˆ¤ôù±½‰…±I•¥½¹-•ä€¡É•¥½¹Í4¹É•Ù•ÉÍ”¹•Ð¤¤¸Ä()ÍÑÉÕÑÕÉ”ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•%¹ÁÕÑÍ)…¸ÀÈÝ¡•É”(€Í½ÕÉ•-•äëŠ"¬°¡Ð¬¤¹¥¹‘•Á•¹‘•¹Ð¸Äõ¬(€™¥ÉÍÑá¥ÍÑÌëŠ"¤é¥¸±½‰…±I½±•Ì¹±•¹Ñ ³Š"Ôé	Ï]¥¹Í•Ð5…É¬°(€€€€¡¤¹Ù…°±Ô¸Ä±Ô¸È§Š" ¡Ð€¡¥I½±”¤¤¤¹ÁÉ¥½È(€™¥ÉÍÑU¹¥ÅÕ”ëŠ"¤é¥¸±½‰…±I½±•Ì¹±•¹Ñ ³Š"ÔØé	Ï]¥¹Í•Ð5…É¬°(€€€€¡¤¹Ù…°±Ô¸Ä±Ô¸È§Š" ¡Ð€¡¥I½±”¤¤¤¹ÁÉ¥½ËŠH(€€€€¡¤¹Ù…°±Ø¸Ä±Ø¸È§Š" ¡Ð€¡¥I½±”¤¤¤¹ÁÉ¥½ËŠIÔõØ(€É•¥½¹á¥ÍÑÌëŠ"¤é¥¸I½Õ¹Ð³Š"ØëŠT°¡¤¹Ù…°±Ø§Š" ¡Ð€¡É=Ý¹•È¤¤¤¹É•¥½¹Ì(€€€ƒŠ"Øð¡É•¥½¹Í4¹É•Ù•ÉÍ”¹•Ð¤¤¸È¹±•¹Ñ (€É•¥½¹U¹¥ÅÕ”ëŠ"¤é¥¸I½Õ¹Ð³Š"ÔØëŠT°(€€€€¡¤¹Ù…°±Ô§Š" ¡Ð€¡É=Ý¹•È¤¤¤¹É•¥½¹ÏŠH¡¤¹Ù…°±Ø§Š" ¡Ð€¡É=Ý¹•È¤¤¤¹É•¥½¹ÏŠIÔõØ)Ù…É¥…‰±”€¡`éÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•%¹ÁÕÑÍ)…¸ÀÈÐ¤()‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•M½ÕÉ•)…¸ÀÈéA¡åÍ¥…±M½ÕÉ”èõ™Õ¸¬ôø(€`¹Í½ÕÉ•-•ä¬ƒŠZà€¡Ð¬¤¹¥¹‘•Á•¹‘•¹Ð¸È)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•¥ÉÍÑ)…¸ÀÈ¡¤é¥¸±½‰…±I½±•Ì¹±•¹Ñ ¤é	Ï]¥¹Í•Ð5…É¬èô(€±…ÍÍ¥…°¹¡½½Í”€¡`¹™¥ÉÍÑá¥ÍÑÌ¤¤)±½…°¹½Ñ…Ñ¥½¸€‰™¥ÉÍÑÌˆôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•¥ÉÍÑ)…¸ÀÈÐ`)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•	…Í¥Í¡…¥¹)…¸ÀÈé1¥ÍÐ€¡	Ï]	Ì¤èô(€ÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹™É½µ¥ÉÍÐ€¡1¥ÍÐ¹½™¸€¡™Õ¸¤ôø¡™¥ÉÍÑÌ¤¤¸Ä¤¤)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•5…É­¡…¥¹)…¸ÀÈé1¥ÍÐ€¡¥¹Í•Ð5…É¯]¥¹Í•Ð5…É¬¤èô(€ÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹™É½µ¥ÉÍÐ€¡1¥ÍÐ¹½™¸€¡™Õ¸¤ôø¡™¥ÉÍÑÌ¤¤¸È¤¤)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•I•¥½¹=É‘¥¹…±)…¸ÀÈ¡¤é¥¸I½Õ¹Ð¤ëŠTèô(€±…ÍÍ¥…°¹¡½½Í”€¡`¹É•¥½¹á¥ÍÑÌ¤¤)±½…°¹½Ñ…Ñ¥½¸€‰½É‘Ìˆôù1¥ÍÐ¹½™¸€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•I•¥½¹=É‘¥¹…±)…¸ÀÈÐ`¤)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•1…‰•±Í)…¸ÀÈé1¥ÍÐ€¡ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½Ñ1…‰•±)…¸ÀÈ(€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬¤èô(€±½‰…±=É‘•È¹™±…Ñ5…À€¡™Õ¸¬ôø¡Ð¬¤¹…ÍÍ¥¹µ•¹Ð¤)±½…°¹½Ñ…Ñ¥½¸€‰…±…‰•±Ìˆôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•1…‰•±Í)…¸ÀÈÐ)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•%¹½µ¥¹)…¸ÀÈé	Ìèô(€ÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹‰…Í¥ÍU¹¥½¸€¡1¥ÍÐ¹½™¸€¡™Õ¸¤ôø¡™¥ÉÍÑÌ¤¤¸Ä¤¤)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•½µÁ…É¥Í½¹)…¸ÀÈé	Ìèô(€…ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•½µÁ…É¥Í½¹M•Ñ)…¸ÀÈ…±…‰•±Ì)±½…°¹½Ñ…Ñ¥½¸€‰ˆôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•%¹½µ¥¹)…¸ÀÈÐ`)±½…°¹½Ñ…Ñ¥½¸€‰ˆôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•½µÁ…É¥Í½¹)…¸ÀÈÐ)±½…°¹½Ñ…Ñ¥½¸€‰	Ìˆôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•	…Í¥Í¡…¥¹)…¸ÀÈÐ`)±½…°¹½Ñ…Ñ¥½¸€‰Ìˆôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•5…É­¡…¥¹)…¸ÀÈÐ`)±½…°¹½Ñ…Ñ¥½¸€‰­•äˆôù…ÑÕ…±=±‘1…Ñ•É%¹¡•É¥Ñ•‘Q¡É••1¥ÍÑ-•äÐÌÈ)±½…°¹½Ñ…Ñ¥½¸€‰=@ˆôø¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬)±½…°¹½Ñ…Ñ¥½¸€‰@ˆôø¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬)±½…°¹½Ñ…Ñ¥½¸€‰¥‘á1•¸ˆôø¡…ÑÕ…±=±‘Q¡É••1¥ÍÑ]½É€¡mté1¥ÍÐ€¡=±‘I…Ý%¹‘•à8¹Ù…°¤¤(€€¡¹Í½ÉÐ€£
+ßŠ&“
+Ü¤¤€¡¹Í½ÉÐ€£
+ßŠ&“
+Ü¤¤¤¹±•¹Ñ (¼´´=É¥¥¹…°½µÁ±•Ñ”±½…°¥¹½µ¥¹œ™¥ÉÍÐÍ•ÑÌ…É”‘¥Í©½¥¹Ð)Ý¥Ñ¡¥¸Ñ¡•¥È…ÑÕ…°¹Õµ‰•É•Í½ÕÉ”½µÁ½¹•¹Ð¸É½ÍÌ‘¥™™•É•¹Ð)½µÁ½¹•¹ÑÌ°„É•Á•…Ñ•Í¥¹•Á¡åÍ¥…°¥¹ÁÕÐÝ½Õ±¡…Ù”Ñ¡”Í…µ”)ÁÉ½©•Ñ•Í¥Ñ”Ñ½­•¸°Ù¥½±…Ñ¥¹œ‘¥Í©½¥¹Ð½µÁ±•Ñ”ÍÕÁÁ½ÉÐ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘	…Í¥ÍY…±¥‘É½µ1½…±)…¸ÀÈ(€€€€¡½µÁ½¹•¹Ðé-•çŠI-•ä¤¡ÍÕÁÁ½ÉÐé-•çŠI¥¹Í•Ð€¡9…Ñ¥Ù•M¥Ñ”4¹Ù…°¤¤(€€€€¡¡M…µ”ëŠ"¤¨é¥¸±½‰…±I½±•Ì¹±•¹Ñ ±§Š&«ŠI½µÁ½¹•¹Ð€¡¥I½±”¤¤õ½µÁ½¹•¹Ð€¡¥I½±”¨§ŠH(€€€€€¥Í©½¥¹Ð€¡™¥ÉÍÑÌ¤¤¸Ä€¡™¥ÉÍÑÌ¨¤¸Ä¤(€€€€¡¡A¡åÍ¥…°ëŠ"¤é¥¸±½‰…±I½±•Ì¹±•¹Ñ ³Š"‡Š" ¡™¥ÉÍÑÌ¤¤¸Ä°(€€€€€¹…Ñ¥Ù••¹Ñ•É•‘A…É•¹Ð¹…Õ•MÑ•À¹0€¡…ÑÕ…±=±‘½µÁ…É¥Í½¹U¹‘•É±å¥¹½½ÉÐÌÈ„¤¸ÇŠ"!ÍÕÁÁ½ÉÐ€¡½µÁ½¹•¹Ð€¡¥I½±”¤¤¤¤(€€€€¡¡M•ÀëŠ"¤¨±§Š&«ŠI¥Í©½¥¹Ð€¡ÍÕÁÁ½ÉÐ¤¤€¡ÍÕÁÁ½ÉÐ¨¤¤è(€€€…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ	Ìèõ‰ä(€…ÁÁ±ä€¡…ÑÕ…±áÁ±¥¥Ñ9…Ñ¥Ù•¡…¥¹Y…±¥‘%™™)…¸ÀÈ	Ì¤¹µÁÈ(€•á…ÐÑÕ…±áÁ±¥¥Ñ	…Í¥Í…µ¥±åI•Á±…å)…¸ÀÈ¹…ÑÕ…±¥ÉÍÑÍ¡…¥¹)…¸ÀÈ(€€€€¡™Õ¸¤ôù½µÁ½¹•¹Ð€¡¥I½±”¤¤¤€¡™Õ¸¤ôø¡™¥ÉÍÑÌ¤¤¸Ä¤(€€€€¡™Õ¸„ôù¹…Ñ¥Ù••¹Ñ•É•‘A…É•¹Ð¹…Õ•MÑ•À¹0€¡…ÑÕ…±=±‘½µÁ…É¥Í½¹U¹‘•É±å¥¹½½ÉÐÌÈ„¤¸Ä¤(€€€ÍÕÁÁ½ÉÐ¡M…µ”¡A¡åÍ¥…°¡M•À((¼´´áÑ•É¹…°±…‰•±Ì…É”‘¥Í©½¥¹Ð…É½ÍÌµ…É­•Á¡åÍ¥…°½Ý¹•ÉÌì)½É‘¥¹…ÉäÕ¹µ…É­•¡…ÌÑ¡”Õ¹¥ÅÕ”…±°µ•µÁÑä™¥ÉÍÐ¡…¥¸¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘5…É­Y…±¥‘É½µ1½…±)…¸ÀÈ(€€€€¡¡‘¥ÌëŠ"¤¨é¥¸±½‰…±I½±•Ì¹±•¹Ñ ±§Š&«ŠI¥Í©½¥¹Ð€¡™¥ÉÍÑÌ¤¤¸È€¡™¥ÉÍÑÌ¨¤¸È¤(€€€€¡¡U¹¥½¸éÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹‰…Í¥ÍU¹¥½¸(€€€€€€¡1¥ÍÐ¹½™¸€¡™Õ¸¤ôø¡™¥ÉÍÑÌ¤¤¸È¤¤õ%±½‰…°¤è(€€€ÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹Ù…±¥%±½‰…°Ìèõ‰ä(€ÉÜoŠA¡U¹¥½¹t(€…ÁÁ±äÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹™É½µ¥ÉÍÑ}Ù…±¥(€ÉÜm1¥ÍÐ¹Á…¥ÉÝ¥Í•}½™¹t(€¥¹ÑÉ¼¤¨¡¥¨(€•á…Ð¡‘¥Ì¤¨€¡¹•}½™}±Ð¡¥¨¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘U¹µ…É­•‘¡…¥¹Y…±¥‘)…¸ÀÈ(€€€€¡¡$é%±½‰…°÷Š"¤¡¡¥ÉÍÐëŠ"¤é¥¸±½‰…±I½±•Ì¹±•¹Ñ °¡™¥ÉÍÑÌ¤¤¸È÷Š"¤è(€€€ÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹Ù…±¥%±½‰…°Ìèõ‰ä(€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘5…É­Y…±¥‘É½µ1½…±)…¸ÀÈ(€ƒ
+Ü¥¹ÑÉ¼¤¨ (€€€ÉÜm¡¥ÉÍÐ¤±¡¥ÉÍÐ©t(€€€Í¥µÀ(€ƒ
+ÜÉÜm¡%t(€€€•áÐ„(€€€ÉÜmÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹µ•µ}‰…Í¥ÍU¹¥½¹t(€€€Í¥µÀ½¹±äm1¥ÍÐ¹µ•µ}½™¸±¥¹Í•Ð¹¹½Ñ5•µ}•µÁÑä±¥™™}™…±Í•t(€€€É¥¹ÑÉ¼ƒŠ~¡ˆ³Š~¡¤±É™³Š~¤±¡‡Š~¤(€€€Í¥µÁ„m¡¥ÉÍÐ¥tÕÍ¥¹œ¡„()ÍÑÉÕÑÕÉ”ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±å½Ù•É…•)…¸ÀÈÝ¡•É”(€½É‘Y…±¥é1¥ÍÐ¹½É…±³Š
+€¡™Õ¸€¡¤ëŠT¤ÉÌôù¤ñÉÌ¹±•¹Ñ ¤½É‘Ì€¡É•¥½¹Í4¹É•Ù•ÉÍ”¹µ…ÀAÉ½¹Í¹¤(€‰…Í¥ÍY…±¥é…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ	Ì(€µ…É­Y…±¥éÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹Ù…±¥%±½‰…°Ì(€‰…Í¥Í1•¹Ñ é	Ì¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ (€µ…É­1•¹Ñ éÌ¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ (€¥¹ÁÕÑ½Ù•ÈëŠ"¤é¥¸¥‘á1•¸³Š"ÛŠ"!…±…‰•±Ì±Ø¸Äõ­•ä¤(€¥¹ÁÕÑ9½áÑÉ„ëŠ"ÛŠ"!…±…‰•±Ì±Ø¸ÇŠ"!M•Ð¹É…¹”­•ä(€¥¹ÁÕÑU¹¥ÅÕ”ëŠ"ÛŠ"!…±…‰•±Ì³Š"ßŠ"!…±…‰•±Ì±Ø¸ÄõÜ¸ÇŠIØõÜ(€Í•¹‘Q…É•ÐëŠ"¤¨€¡Àé@¹A…Ñ €¡­•ä¤¤¨¤°(€€€…ÑÕ…±áÁ±¥¥ÑÍÍ•µ‰±•‘‰Í½±ÕÑ•¡½¥•)…¸ÀÈ­•ä=@@…±…‰•±Ì¥¹ÁÕÑ½Ù•È¤ô(€€€€€€¹¥¹È€ ¹¥¹°ƒŠ~¡¨±ÃŠ~¤§ŠI«Š"!M•Ð¹É…¹”­•ä(¼´´á…ÐÍÑÉÕÑÕÉ…°±½‰…°…‰Í½±ÕÑ”µ±…‰•°½Ù•É…”™É½´)•¹Õ¥¹”±½…°½É¥¥¹…°ÑÝ¼µ±¥ÍÐÍ½ÕÉ”Õ¹¥½¹Ì¸Q¡”¥¹½µ¥¹œ)Í•Ð¥ÌÑ¡”Õ¹¥½¸½˜…ÑÕ…°™¥ÉÍÐµ‰…Í¥Ì™¥‰•ÉÌ°½µÁ…É¥Í½¸)Í•Ð¥ÌÑ¡”Õ¹¥½¸½˜…ÑÕ…°½µÁ…É¥Í½¸¥¹ÁÕÐ±…‰•±Ì¸9¼É…Ü)¹…­•¥¹ÁÕÐ•á¥ÍÑÌ¥¸Ñ¡”½É‘¥¹…Éä±…Ñ•ÈÑÝ¼µ±¥ÍÐ±…Ü¸€´¼)ÍÑÉÕÑÕÉ”ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ•µ‰±åM½ÕÉ•Í)…¸ÀÈÝ¡•É”(€½µÁ½¹•¹Ðé-•çŠI-•ä(€ÍÕÁÁ½ÉÐé-•çŠI¥¹Í•Ð€¡9…Ñ¥Ù•M¥Ñ”4¹Ù…°¤(€Í…µ•¥ÉÍÐëŠ"¤¨é¥¸±½‰…±I½±•Ì¹±•¹Ñ ±§Š&«ŠI½µÁ½¹•¹Ð€¡¥I½±”¤¤õ½µÁ½¹•¹Ð€¡¥I½±”¨§ŠH(€€€¥Í©½¥¹Ð€¡™¥ÉÍÑÌ¤¤¸Ä€¡™¥ÉÍÑÌ¨¤¸Ä(€™¥ÉÍÑM¥Ñ”ëŠ"¤é¥¸±½‰…±I½±•Ì¹±•¹Ñ ³Š"‡Š" ¡™¥ÉÍÑÌ¤¤¸Ä°(€€€¹…Ñ¥Ù••¹Ñ•É•‘A…É•¹Ð¹…Õ•MÑ•À¹0€¡…ÑÕ…±=±‘½µÁ…É¥Í½¹U¹‘•É±å¥¹½½ÉÐÌÈ„¤¸ÇŠ"!ÍÕÁÁ½ÉÐ€¡½µÁ½¹•¹Ð€¡¥I½±”¤¤¤(€Í•Á…É…Ñ”ëŠ"¤¨±§Š&«ŠI¥Í©½¥¹Ð€¡ÍÕÁÁ½ÉÐ¤¤€¡ÍÕÁÁ½ÉÐ¨¤(€µ…É­¥ÉÍÑ¥Í©½¥¹ÐëŠ"¤¨é¥¸±½‰…±I½±•Ì¹±•¹Ñ ±§Š&«ŠI¥Í©½¥¹Ð€¡™¥ÉÍÑÌ¤¤¸È€¡™¥ÉÍÑÌ¨¤¸È(€µ…É­U¹¥½¸éÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹‰…Í¥ÍU¹¥½¸(€€€€¡1¥ÍÐ¹½™¸€¡™Õ¸¤ôø¡™¥ÉÍÑÌ¤¤¸È¤¤õ%±½‰…°(€€´´Q¡¥Ì¥ÌÑ¡”•á…Ð±½…°¥¹½µ¥¹œ½Ý¹•È½™¥ÉÍÐµ¡…¥¸(€€´´¥‘•¹Ñ¥ÑäÑÉ…¹ÍÁ½ÉÑ•…¹Õ¹¥½¹•™É½´Ñ¡”±½…°É•½É‘Ì¸(€¥¹½µ¥¹œéõ…ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•%¹½µ¥¹M•Ñ)…¸ÀÈ=@@…±…‰•±Ì(€¹½I…ÜëŠ"ÛŠ"!…±…‰•±Ì³Š"„±Ø¸Äô¹¥¹È€ ¹¥¹°„§Š"¡Ø¸Äô¹¥¹È€ ¹¥¹È„¤(€¥¹ÁÕÑM¥Ñ”ëŠ"¬Ø±ÛŠ" ¡Ð¬¤¹…ÍÍ¥¹µ•¹ÓŠH(€€€¹…Ñ¥Ù••¹Ñ•É•‘A…É•¹Ð¹…Õ•MÑ•À¹0€¡…ÑÕ…±áÁ±¥¥Ñ%¹ÁÕÑA¡åÍ¥…±M¥Ñ•)…¸ÀÈØ¸Ä§Š"!ÍÕÁÁ½ÉÐ€¡½µÁ½¹•¹Ð¬¤(€±½…±1…‰•±U¹¥ÅÕ”ëŠ"¬Ä±½µÁ½¹•¹Ð¬õ½µÁ½¹•¹ÐÇŠKŠ"ÛŠ" ¡Ð¬¤¹…ÍÍ¥¹µ•¹Ð°(€€€ƒŠ"ßŠ" ¡ÐÄ¤¹…ÍÍ¥¹µ•¹Ð±Ø¸ÄõÜ¸ÇŠIØõÜ(€€´´Ù•Éä±¥Ñ•É…°Í•±•Ñ•±½…°Í•¹‘•È¡…Ì¥ÑÌ½Ý¸™¥á•(€€´´…ÑÕ…°Ñ…É•Ð¥¸Ñ¡…ÐÍ…µ”½µÁ±•Ñ”±½…°Á½ÁÕ±…Ñ¥½¸¸(€±½…±Q…É•ÐëŠ"¬Ø±ÛŠ" ¡Ð¬¤¹…ÍÍ¥¹µ•¹ÓŠKŠ"¨€¡Àé@¹A…Ñ Ø¸Ä¨¤°(€€€Ø¸Èô¹¥¹È€ ¹¥¹°ƒŠ~¡¨±ÃŠ~¤§ŠKŠ"Ä±½µÁ½¹•¹ÐÄõ½µÁ½¹•¹Ð¯Š"œ(€€€€€ƒŠ"ßŠ" ¡ÐÄ¤¹…ÍÍ¥¹µ•¹Ð±Ü¸Äõ¨)Ù…É¥…‰±”€¡1LéÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ•µ‰±åM½ÕÉ•Í)…¸ÀÈÐ`¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘1…‰•±%¹I…¹•)…¸ÀÈ¡ØéÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½Ñ1…‰•±)…¸ÀÈ=@@¤(€€€€¡¡ØéÛŠ"!…±…‰•±Ì¤éØ¸ÇŠ"!M•Ð¹É…¹”­•äèõ‰ä(€É…Í•Ì1L¹¹½I…ÜØ¡ØÝ¥Ñ ƒŠ~¡„±¡•ñ¡—Š~¤(€ƒ
+Ü…ÁÁ±ä€¡…ÑÕ…±áÁ±¥¥Ñ…¹½¹¥…±=±‘-•åI…¹•)…¸ÀÈØ¸Ä¤¹µÁÈ(€€€É•™¥¹”=È¹¥¹°ƒŠ~¡„°ý|±¡”¹Íåµ·Š~¤(€€€ÉÜm1L¹¥¹½µ¥¹t(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•%¹½µ¥¹M•Ñ)…¸ÀÈ(€€€•á…Ð1¥ÍÐ¹µ•µ}Ñ½¥¹Í•Ð¹µÁÈ€¡1¥ÍÐ¹µ•µ}™¥±Ñ•É5…À¹µÁÈƒŠ~¡Ø±¡Ø±‰äÍ¥µÀm¡•wŠ~¤¤(€ƒ
+Ü…ÁÁ±ä€¡…ÑÕ…±áÁ±¥¥Ñ…¹½¹¥…±=±‘-•åI…¹•)…¸ÀÈØ¸Ä¤¹µÁÈ(€€€É•™¥¹”=È¹¥¹ÈƒŠ~¡„°ý|±¡”¹Íåµ·Š~¤(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•½µÁ…É¥Í½¹)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•½µÁ…É¥Í½¹M•Ñ)…¸ÀÈ(€€€•á…Ð1¥ÍÐ¹µ•µ}Ñ½¥¹Í•Ð¹µÁÈ€¡1¥ÍÐ¹µ•µ}™¥±Ñ•É5…À¹µÁÈƒŠ~¡Ø±¡Ø±‰äÍ¥µÀm¡•wŠ~¤¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘1…‰•±½Ù•É)…¸ÀÈ¡¤é¥¸¥‘á1•¸¤è(€€€ƒŠ"ÛŠ"!…±…‰•±Ì±Ø¸Äõ­•ä¤èõ‰ä(€¡…Ù” èô¡…ÑÕ…±áÁ±¥¥Ñ…¹½¹¥…±=±‘-•åI…¹•)…¸ÀÈ€¡­•ä¤¤¤¹µÀƒŠ~¡¤±É™³Š~¤(€É…Í•Ì Ý¥Ñ ƒŠ~¡„±¡„±¡—Š~¥óŠ~¡„±¡„±¡—Š~¤(€ƒ
+ÜÉÜm1L¹¥¹½µ¥¹t…Ð¡„(€€€½‰Ñ…¥¸ƒŠ~¡Ø±¡Ø±¡Ù…³Š~¤èõ1¥ÍÐ¹µ•µ}™¥±Ñ•É5…À¹µÀ€¡1¥ÍÐ¹µ•µ}Ñ½¥¹Í•Ð¹µÀ¡„¤(€€€É•™¥¹”ƒŠ~¡Ø±¡Ø°ýŠ~¤(€€€É…Í•Ì¡ØœéØ¸ÄÝ¥Ñ áóŠ~¡áñãŠ~¤€ðìøÍ¥µÁ}…±°(€ƒ
+Ü½‰Ñ…¥¸ƒŠ~¡Ø±¡Ø±¡Ù…³Š~¤èõ1¥ÍÐ¹µ•µ}™¥±Ñ•É5…À¹µÀ€¡1¥ÍÐ¹µ•µ}Ñ½¥¹Í•Ð¹µÀ¡„¤(€€€É•™¥¹”ƒŠ~¡Ø±¡Ø°ýŠ~¤(€€€É…Í•Ì¡ØœéØ¸ÄÝ¥Ñ áóŠ~¡áñãŠ~¤€ðìøÍ¥µÁ}…±°()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘1…‰•±U¹¥ÅÕ•É½µ1½…±)…¸ÀÈ(€€€€¡ØÜéÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½Ñ1…‰•±)…¸ÀÈ=@@¤¡¡ØéÛŠ"!…±…‰•±Ì¤¡¡ÜéßŠ"!…±…‰•±Ì¤(€€€€¡¡”éØ¸ÄõÜ¸Ä¤éØõÜèõ‰ä(€½‰Ñ…¥¸ƒŠ~¡¬±|±¡¯Š~¤èõ1¥ÍÐ¹µ•µ}™±…Ñ5…À¹µÀ¡Ø(€½‰Ñ…¥¸ƒŠ~¡Ä±|±¡ÇŠ~¤èõ1¥ÍÐ¹µ•µ}™±…Ñ5…À¹µÀ¡Ü(€¡…Ù”¡M…µ”é1L¹½µÁ½¹•¹Ð¬õ1L¹½µÁ½¹•¹ÐÄèõ‰ä(€€€‰å}½¹ÑÉ„¡¸(€€€¡…Ù”„èõ1L¹¥¹ÁÕÑM¥Ñ”¬Ø¡¬(€€€¡…Ù”ˆèõ1L¹¥¹ÁÕÑM¥Ñ”ÄÜ¡Ä(€€€ÉÜm¡•t…Ð„(€€€•á…Ð€¡¥¹Í•Ð¹‘¥Í©½¥¹Ñ}±•™Ð¹µÀ€¡1L¹Í•Á…É…Ñ”||¡¸¤¤„ˆ(€•á…Ð1L¹±½…±1…‰•±U¹¥ÅÕ”¬Ä¡M…µ”Ø¡¬Ü¡Ä¡”()‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±å½Ù•É…•É½µ1½…±)…¸ÀÈè(€€€ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±å½Ù•É…•)…¸ÀÈÐ`Ý¡•É”(€½É‘Y…±¥èõ‰ä(€€€…ÁÁ±ä1¥ÍÐ¹™½É…±³Š
+	}½™}•Ð(€€€ƒ
+ÜÍ¥µÀm½É‘Ít(€€€ƒ
+Ü¥¹ÑÉ¼¤¡¤¡¨(€€€€€¡…Ù” èô€¡±…ÍÍ¥…°¹¡½½Í•}ÍÁ•Œ€¡`¹É•¥½¹á¥ÍÑÌƒŠ~¡¤±‰äÍ¥µÁ„ÕÍ¥¹œ¡«Š~¤¤¤¸È(€€€€€Í¥µÁ„m½É‘Ì±1¥ÍÐ¹•Ñ}½™¹tÕÍ¥¹œ (€‰…Í¥ÍY…±¥èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘	…Í¥ÍY…±¥‘É½µ1½…±)…¸ÀÈÐ`(€€€1L¹½µÁ½¹•¹Ð1L¹ÍÕÁÁ½ÉÐ1L¹Í…µ•¥ÉÍÐ1L¹™¥ÉÍÑM¥Ñ”1L¹Í•Á…É…Ñ”(€µ…É­Y…±¥èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘5…É­Y…±¥‘É½µ1½…±)…¸ÀÈÐ`1L¹µ…É­¥ÉÍÑ¥Í©½¥¹Ð1L¹µ…É­U¹¥½¸(€‰…Í¥Í1•¹Ñ èõ‰äÍ¥µÀm	Ì±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•	…Í¥Í¡…¥¹)…¸ÀÈ±ÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹™É½µ¥ÉÍÑt(€µ…É­1•¹Ñ èõ‰äÍ¥µÀmÌ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•5…É­¡…¥¹)…¸ÀÈ±ÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹™É½µ¥ÉÍÑt(€¥¹ÁÕÑ½Ù•Èèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘1…‰•±½Ù•É)…¸ÀÈÐ`1L(€¥¹ÁÕÑ9½áÑÉ„èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘1…‰•±%¹I…¹•)…¸ÀÈÐ`1L(€¥¹ÁÕÑU¹¥ÅÕ”èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘1…‰•±U¹¥ÅÕ•É½µ1½…±)…¸ÀÈÐ`1L(€Í•¹‘Q…É•Ðèõ‰ä(€€€¥¹ÑÉ¼¤¨Á…Ñ  (€€€±•Ð½Øèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘1…‰•±½Ù•É)…¸ÀÈÐ`1L(€€€±•ÐØèõ…ÑÕ…±áÁ±¥¥ÑÍÍ•µ‰±•‘‰Í½±ÕÑ•1…‰•±)…¸ÀÈ­•ä=@@…±…‰•±Ì½Ø¤(€€€¡…Ù”¡Øèô€¡…ÑÕ…±áÁ±¥¥ÑÍÍ•µ‰±•‘‰Í½±ÕÑ•1…‰•±5•µ)…¸ÀÈ­•ä=@@…±…‰•±Ì½Ø¤¤¸Ä(€€€¡…Ù”¡”èõ…ÑÕ…±áÁ±¥¥ÑÍÍ•µ‰±•‘‰Í½±ÕÑ•¡½¥•1…‰•±)…¸ÀÈ­•ä=@@…±…‰•±Ì½Ø¤(€€€ÉÜm¡t…Ð¡”(€€€½‰Ñ…¥¸ƒŠ~¡¬±|±¡¯Š~¤èõ1¥ÍÐ¹µ•µ}™±…Ñ5…À¹µÀ¡Ø(€€€€´´M…µ”‘•Á•¹‘•¹ÐÑ…É•ÐA…Ñ ¥¸…‰Í½±ÕÑ”±…‰•°Ø¸(€€€¡…Ù”¡ÙÄè£Š~¡­•ä¤±MÕ´¹¥¹È€¡MÕ´¹¥¹°ƒŠ~¡¨±Á…Ñ£Š~¤§Š~¤éÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½Ñ1…‰•±)…¸ÀÈ=@@¤õØèõ¡”(€€€¡…Ù”¡Ñ…É•Ðèõ1L¹±½…±Q…É•Ð¬€£Š~¡­•ä¤±MÕ´¹¥¹È€¡MÕ´¹¥¹°ƒŠ~¡¨±Á…Ñ£Š~¤§Š~¤¤(€€€€€€¡¡ÙÄ¹Íåµ´ƒŠZà¡¬¤¨Á…Ñ É™°(€€€½‰Ñ…¥¸ƒŠ~¡Ä±|±Ü±¡Ü±¡«Š~¤èõ¡Ñ…É•Ð(€€€¡…Ù”¡Ý„éßŠ"!…±…‰•±Ìèõ1¥ÍÐ¹µ•µ}™±…Ñ5…À¹µÁÈƒŠ~¡Ä±¡±°Ä±¡ßŠ~¤(€€€ÉÜoŠA¡©t(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘1…‰•±%¹I…¹•)…¸ÀÈÐ`1LÜ¡Ý„()Ù…É¥…‰±”€¡déÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±å½Ù•É…•)…¸ÀÈÐ`¤()‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•))…¸ÀÈé¥¸1Ý4¹½Õ¹Ðèô(€±…ÍÍ¥…°¹¡½½Í”€¡…ÑÕ…±áÁ±¥¥Ñ=É¥¥¹…±=É‘¥¹…±Ñá¥ÍÑÍ)…¸ÀÈ€ ¤É•¥½¹Í4½É‘Ìd¹½É‘Y…±¥¤()‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•)…¸ÀÈé±½‰…±ÍÍ¥¸èô(€…ÑÕ…±áÁ±¥¥ÑÍÍ•µ‰±•É½µ‰Í½±ÕÑ•1…‰•±Í)…¸ÀÈ­•ä=@@…±…‰•±Ìd¹¥¹ÁÕÑ½Ù•Èd¹Í•¹‘Q…É•Ð()‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•	…Í•)…¸ÀÈé	…Í•èô(€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•M½ÕÉ•)…¸ÀÈÐ`°(€€ƒŠ~¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•))…¸ÀÈÐ`d±±°(€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•)…¸ÀÈÐ`d°(€€€€™Õ¸¤ôù	Ì¹•Ð€¡¥¸¹…ÍÐd¹‰…Í¥Í1•¹Ñ ¹Íåµ´¤§Š~¤°(€€™Õ¸¤ôùÌ¹•Ð€¡¥¸¹…ÍÐd¹µ…É­1•¹Ñ ¹Íåµ´¤¤¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•)}ÍÁ•)…¸ÀÈè(€€€€¡…ÑÕ…±áÁ±¥¥Ñ=É¥¥¹…±=É‘¥¹…±Ñ)…¸ÀÈ€ ¤É•¥½¹Í4€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•))…¸ÀÈÐ`d¤¤¸Äõ½É‘Ìèô(€±…ÍÍ¥…°¹¡½½Í•}ÍÁ•Œ€¡…ÑÕ…±áÁ±¥¥Ñ=É¥¥¹…±=É‘¥¹…±Ñá¥ÍÑÍ)…¸ÀÈ€ ¤É•¥½¹Í4½É‘Ìd¹½É‘Y…±¥¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•}ÍÁ•)…¸ÀÈ¡ØéÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½Ñ1…‰•±)…¸ÀÈ=@@¤è(€€€ÛŠ"!…±…‰•±ÏŠSŠ"¤±…ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½Ñ1…‰•±)…¸ÀÈ­•ä=@@(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•)…¸ÀÈÐ`d¤¤õØèô(€…ÑÕ…±áÁ±¥¥ÑÍÍ•µ‰±å‰Í½±ÕÑ•5•µ%™™)…¸ÀÈ­•ä=@@…±…‰•±Ìd¹¥¹ÁÕÑ½Ù•Èd¹Í•¹‘Q…É•ÐØ(€€€d¹¥¹ÁÕÑ9½áÑÉ„d¹¥¹ÁÕÑU¹¥ÅÕ”((¼´´Q¡”•¹Õ¥¹”Í•±•Ñ•½Ý¹•È­•ä¥ÌÉ•½Ù•É•‰äÑ¡”…ÑÕ…°)½É¥¥¹…°¥¹‘•á•É½±”‘•½‘”°¹½Ð„Í•Á…É…Ñ”±½…°¹…µ”¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•-•å)…¸ÀÈ¡”é±½‰…±¤é-•äèõ‰ä(€±…ÍÍ¥…°(€¡…Ù”¡”é”¹Ù…³Š"!±½‰…±I½±•Ì¹™¥±Ñ•É5…À€¡™Õ¸É½±”ôùµ…Ñ É½±”Ý¥Ñ (€€€ð€¹¥¹°”ôùÍ½µ””ð|ôù¹½¹”¤èõ1¥ÍÐ¹µ•µ}Ñ½¥¹Í•Ð¹µÀ”¹ÁÉ½Á•ÉÑä(€½‰Ñ…¥¸ƒŠ~¡É½±”±¡È±¡”ŸŠ~¤èõ1¥ÍÐ¹µ•µ}™¥±Ñ•É5…À¹µÀ¡”(€…Í•ÌÉ½±”Ý¥Ñ (€ð¥¹ÈÄôùÍ¥µÀ…Ð¡”œ(€ð¥¹°˜ôø(€€€¡…Ù”¡˜é˜õ”¹Ù…°èõ=ÁÑ¥½¸¹Í½µ”¹¥¹¨¡”œ(€€€ÍÕ‰ÍÐ˜(€€€•á…Ð¥I½±”€¡±…ÍÍ¥…°¹¡½½Í”€¡1¥ÍÐ¹µ•µ}¥™™}•Ð¹µÀ¡È¤¤)±½…°¹½Ñ…Ñ¥½¸€‰•-•äˆôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•-•å)…¸ÀÈ)±½…°¹½Ñ…Ñ¥½¸€‰‰…Í•ˆôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•	…Í•)…¸ÀÈÐ`d)±½…°¹½Ñ…Ñ¥½¸€‰‰ˆÀôù1¥ÍÐ¹½™¸À¸È¸È)±½…°¹½Ñ…Ñ¥½¸€‰‰(ˆÀôùÀ¸È¸Ä¸Ä)±½…°¹½Ñ…Ñ¥½¸€‰‰ˆÀôùÀ¸È¸Ä¸È¸Ä)±½…°¹½Ñ…Ñ¥½¸€‰‰ˆÀôùÀ¸È¸Ä¸È¸È¸Ä)±½…°¹½Ñ…Ñ¥½¸€‰‰ˆÀôùÀ¸È¸Ä¸È¸È¸È¸Ä)±½…°¹½Ñ…Ñ¥½¸€‰‰LˆÀôù1¥ÍÐ¹½™¸À¸È¸Ä¸È¸È¸È¸È)±½…°¹½Ñ…Ñ¥½¸€‰…É•µ½Ñ”ˆ”ôùÉ•µ½Ñ•½µÁ±•Ñ”‰…Í•¸Ä€¡‰…Í•5…É­Ì‰…Í•¤€¡‰‰…Í•¤(€€¡‰(‰…Í•¤€¡‰‰…Í•¤€¡‰‰…Í•¤€¡‰‰…Í•¤€¡‰L‰…Í•¤”¹Ù…°)±½…°¹½Ñ…Ñ¥½¸€‰…I…É•1•¹Ñ ˆ”ôø¡±½‰…±½µÁ…¹¥½¹ÉÌ‰…Í•¸Ä€¡‰…Í•5…É­Ì‰…Í•¤€¡‰‰…Í•¤€¡‰(‰…Í•¤(€€¡‰‰…Í•¤€¡‰‰…Í•¤€¡‰‰…Í•¤€¡‰L‰…Í•¤”¹Ù…°¤¹±•¹Ñ )±½…°¹½Ñ…Ñ¥½¸€‰‘-•äˆÄôù…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<(€ƒŠ~¡Ä¹Ù…°°¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀÄ¹ÁÉ½Á•ÉÑä¤¸ÇŠ~¤()ÍÑÉÕÑÕÉ”ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±åI…É•)…¸ÀÈÝ¡•É”(€½É‘¥¹…°é±½‰…±ŠI=ÁÑ¥½¸ƒŠT(€ÑÉ…”ëŠ"”°¡Ð€¡•-•ä”¤¤¹Ù…É¥…¹ÐõÍ½µ”€¡…É•µ½Ñ””±½É‘¥¹…°”¤(€Ù…±¥ëŠ"”¤±½É‘¥¹…°”õÍ½µ”§ŠI…É•µ½Ñ””õÑÉÕ”ƒŠ"œ¤ñ…I…É•1•¹Ñ ”(€‘•™…Õ±Ñá¥ÍÑÌëŠ"Äé±½‰…±I…É••™…Õ±Ð³Š"¤é¥¸€¡±½‰…±•™…Õ±ÑÉÌÄ¤¹±•¹Ñ °(€€€€¡Ð€¡‘-•äÄ¤¤¹‘•™…Õ±ÑI•ÁÉ•Í•¹Ñ…Ñ¥Ù”õÍ½µ”¤¹Ù…°)Ù…É¥…‰±”€¡héÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±åI…É•)…¸ÀÈÐ`d¤()‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•I…É•)…¸ÀÈé¡½¥”‰…Í•èô(€€¡™Õ¸”ôù…ÑÕ…±áÁ±¥¥Ñ±Ñ•É¹…Ñ¥Ù•É½µ=É‘¥¹…±)…¸ÀÈ€¡…É•µ½Ñ””¤€¡…I…É•1•¹Ñ ”¤(€€€€¡h¹½É‘¥¹…°”¤€¡h¹Ù…±¥”¤°(€€™Õ¸Äôù±…ÍÍ¥…°¹¡½½Í”€¡h¹‘•™…Õ±Ñá¥ÍÑÌÄ¤¤()‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•	É…¹¡)…¸ÀÈéèô(€ƒŠ~¡‰…Í•±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•I…É•)…¸ÀÈÐ`dkŠ~¤)±½…°¹½Ñ…Ñ¥½¸€‰Áˆôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•	É…¹¡)…¸ÀÈÐ`dh)±½…°¹½Ñ…Ñ¥½¸€‰ÑÉ…•ˆ¬ôù…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÁ¬()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•5…É­1¥ÍÑ)…¸ÀÈéÌÁõÌèõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•	É…¹¡)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•	…Í•)…¸ÀÈ(€‘Í¥µÀ½¹±ä(€…ÁÁ±ä1¥ÍÐ¹•áÑ}•Ñ±•´(€ƒ
+ÜÍ¥µÀmd¹µ…É­1•¹Ñ¡t(€ƒ
+Ü¥¹ÑÉ¼¤¡¤¡¨(€€€Í¥µÀm1¥ÍÐ¹•Ñ±•µ}½™¹t(¼´´Q¡”½¹ÍÑÉÕÑ•½µÁ±•Ñ”‰É…¹ Ì•áÑ•É¹…°½•™™¥¥•¹Ð¥Ì)•á…Ñ±äÑ¡”É•ÅÕ•ÍÑ•Í•Ð°‰äÑ¡”½É¥¥¹…°™¥ÉÍÐ½É•µ…¥¹‘•È¡…¥¸¸)Q¡”±½‰…°Í½ÕÉ”É½ÍÑ•È¥ÑÍ•±˜‘½•Ì¹½Ð‘•Á•¹½¸Ñ¡…ÐÉ•ÅÕ•ÍÐ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•5…É­Íá…Ñ)…¸ÀÈé5…É­ÌÁõ%±½‰…°èõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±5…É­Í)…¸ÀÈ(€ÉÜmÍ¡½Ü1¥ÍÐ¹½™¸Á¸Ä¸È¸ÈõÌ™É½´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•5…É­1¥ÍÑ)…¸ÀÈÐ`dit(€•á…ÐÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹Ù…±¥‘¥ÉÍÑAÉ½©•Ñ¥½¸d¹µ…É­Y…±¥()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•	…Í¥Í1¥ÍÑ)…¸ÀÈé‰ÌÁõ	Ìèõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•	É…¹¡)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•	…Í•)…¸ÀÈ(€‘Í¥µÀ½¹±ä(€…ÁÁ±ä1¥ÍÐ¹•áÑ}•Ñ±•´(€ƒ
+ÜÍ¥µÀmd¹‰…Í¥Í1•¹Ñ¡t(€ƒ
+Ü¥¹ÑÉ¼¤¡¤¡¨(€€€Í¥µÀm1¥ÍÐ¹•Ñ±•µ}½™¹t)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•¥ÉÍÑÍá…Ñ)…¸ÀÈ¡¤é¥¸±½‰…±I½±•Ì¹±•¹Ñ ¤è(€€€€¡Á¸Ä¸È¸Ä¸È¸È¸È¸È¤¤¸Äô¡™¥ÉÍÑÌ¤¤¸ÄƒŠ"œ€¡Á¸Ä¸È¸È¤¤¸Äô¡™¥ÉÍÑÌ¤¤¸Èèõ‰ä(€¡…Ù”¡ˆè¡‰ÌÁ¤¹µ…ÀAÉ½¹™ÍÐõ1¥ÍÐ¹½™¸€¡™Õ¸¤ôø¡™¥ÉÍÑÌ¤¤¸Ä¤èõ‰ä(€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•	…Í¥Í1¥ÍÑ)…¸ÀÈÐ`dit(€€€•á…ÐÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹™É½µ¥ÉÍÑ}ÁÉ½©•Ñ¥½¸|(€¡…Ù”¡Œè¡ÌÁ¤¹µ…ÀAÉ½¹™ÍÐõ1¥ÍÐ¹½™¸€¡™Õ¸¤ôø¡™¥ÉÍÑÌ¤¤¸È¤èõ‰ä(€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•5…É­1¥ÍÑ)…¸ÀÈÐ`dit(€€€•á…ÐÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹™É½µ¥ÉÍÑ}ÁÉ½©•Ñ¥½¸|(€Í¥µÀ½¹±äm1¥ÍÐ¹µ…Á}½™¹t…Ð¡ˆ¡Œ(€•á…ÐƒŠ~¡½¹ÉÕ¸€¡1¥ÍÐ¹½™¹}¥¹©•Ñ¥Ù”¡ˆ¤¤±½¹ÉÕ¸€¡1¥ÍÐ¹½™¹}¥¹©•Ñ¥Ù”¡Œ¤§Š~¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•M½ÕÉ•á…Ñ)…¸ÀÈ¡¬é-•ä¤è(€€€€¡ÑÉ…•¬¤¹¥¹‘•Á•¹‘•¹Ðô¡Ð¬¤¹¥¹‘•Á•¹‘•¹Ðèõ‰ä(€¡…¹”€£Š~¡¬±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•M½ÕÉ•)…¸ÀÈÐ`¯Š~¤ë:¬é-•ä±%¹‘•Á•¹‘•¹ÑM½ÕÉ”¬¤ô(€€€€¡Ð¬¤¹¥¹‘•Á•¹‘•¹Ð(€Íåµ´(€…ÁÁ±äM¥µ„¹•áÐ(€ƒ
+Ü•á…Ð`¹Í½ÕÉ•-•ä¬(€ƒ
+ÜÕ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•M½ÕÉ•)…¸ÀÈ(€€€•á…Ð€¡…ÍÑ}¡•Ä||¤¹Íåµ´()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•%¹±½‰…±)…¸ÀÈéÁŠ"!…±±±½‰…°èõ‰ä(€±…ÍÍ¥…°(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É	É…¹¡•Í)…¸ÀÈ(€…ÁÁ±ä¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÁÈ(€É•™¥¹”ƒŠ~¡¥¹Í•Ð¹µ•µ}Õ¹¥Ø|°ýŠ~¤(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•5…É­Íá…Ñ)…¸ÀÈÐ`dh±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•5…É­1¥ÍÑ)…¸ÀÈÐ`dit(€•á…Ðd¹µ…É­Y…±¥((¼´´½¹É•Ñ”¡•­Ì½˜Ñ¡”…ÑÕ…°‘•Ñ•Éµ¥¹¥ÍÑ¥Œ…ÍÍ•µ‰±•‰É…¹ ¸)Q¡”½É¥¥¹…°Ý¡½±”µÍ¥Ñ”±•…±¥Ñä€¡¥¹±Õ‘¥¹œ•¹Õ¥¹”É•Í¥‘Õ…°)@¹½Ñ¡•È¤°½µÁ±•Ñ”Á•Èµ­•ä½Ý¹•È½Õ…É‘…Ñ„…¹½É‘•É•Í•±•Ñ•)Í½ÕÉ”¡•­Ì…É”Á•É™½Éµ•½¸Á°¹•Ù•È½¸…¸Õ¹­¹½Ý¸±½‰…°)½µÁ±•Ñ¥½¸¸9¼½•™™¥¥•¹Ð½¹½¹é•É¼Ñ•ÍÐ¸Q¡•Í”É•µ…¥¹¥¹œ¡•­Ì)…É”¹½Ð‘•±…É•…ÕÑ½µ…Ñ¥Œ™½È¥¹‘•Á•¹‘•¹Ð±½…°É•½É‘Ì¸€´¼)ÍÑÉÕÑÕÉ”ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±å¡•­Í)…¸ÀÈÝ¡•É”(€Ù…±¥é…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹”ÐÌÈ€¡„Á¤€¡‰ÌÁ§Š"œ¡‰ÌÁ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ(€€€€¡ÌÁ¤¹±•¹Ñ õ±½‰…±I½±•Ì¹±•¹Ñ£Š"œ¡ŒÁ§Š*¡Ý½ÉÁ¤¹Ù…±Õ”¹É…Ü¹Ñ½¥¹Í•Ð(€€´´Q¡”Á¡åÍ¥…°½µÁ½¹•¹Ð™¥‰•ÈµÕÍÐ‰”Ñ¡”•¹Õ¥¹”½µÁ±•Ñ”(€€´´ÁÉ½©•Ñ•Í½ÕÉ”Á…ÉÑ¥Ñ¥½¸°¹½Ð…¸…É‰¥ÑÉ…ÉäÍ•¹‘•ÈÉ½ÕÁ¥¹œ¸(€€´´… É•½É¥ÌÑ¡”½É¥¥¹…°±½…°Í•±•Ñ•É•½É±¥™Ñ•‰äÑ¡”(€€´´¥¹É•…Í¥¹œ…‰Í½±ÕÑ”¥¹ÁÕÐµ…À¸%Ðµ…Ñ¡•Ì•á…Ñ±äÑ¡”…ÍÍ•µ‰±•(€€´´…‰Í½±ÕÑ”µ±…‰•°¡½¥”½¸¥ÑÌ½Ý¸¹Õµ‰•É•™¥‰•È¸(€€´´Õ±°Á¡åÍ¥…°½µÁ½¹•¹Ð±…‰•°…ÍÍ¥¹•Ñ¼•… µ•µ‰•È­•ä(€€´´‰äÑ¡”Í•±•Ñ•½µÁ±•Ñ”±½…°É•½É‰•™½É”É•…ÍÍ•µ‰±ä¸(€½µÁ½¹•¹Ñ=˜é-•çŠI-•ä(€™¥‰•É=Ý¹•Èé¥¸¥‘á1•»ŠI-•ä(€™¥‰•É=Ý¹•ÉA¡åÍ¥…°ëŠ"¤é¥¸¥‘á1•¸³Š"¬é-•ä°(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÈÁÙ…±¥€¡­•äÁ¤¤õÍ½µ”¬ƒŠ"œ(€€€€€™¥‰•É=Ý¹•È¤õ½µÁ½¹•¹Ñ=˜¬(€™¥‰•ÉI•½ÉëŠ"Œé-•ä±aÕ…À¹ÑÕ…±=É¥¥¹…±]¥­I•…ÍÍ•µ‰±å)…¸ÀÈ¹ÑÕ…±•¹•É…Ñ•‘¥‰•É)…¸ÀÈ(€€€€¡Á¤™¥‰•É=Ý¹•ÈŒ(€€´´á…Ð½É‘•É•É•½É‘Ì…É”¡•­•……¥¹ÍÐÉ…Ü½É¥¥¹…°(€€´´¥¹‘•á•É½±•Ì°½É¥¥¹…°É•¥½¸½É‘¥¹…±Ì…¹Ñ¡”…ÑÕ…°(€€´´É•½¹ÍÑÉÕÑ•¥¹ÁÕÐµ½Ý¹•ÈÉ•ÍÑÉ¥Ñ¥½¸°¹½Ð……¥¹ÍÐ…¸(€€´´Õ¹­¹½Ý¸±½‰…°‰É…¹ ½•™™¥¥•¹Ð¸(€ÁÉ¥½É=É‘•É•ëŠ"¬°¡Ð¬¤¹ÁÉ¥½Èô(€€€€¡1¥ÍÐ¹™¥¹I…¹”±½‰…±I½±•Ì¹±•¹Ñ ¤¹™¥±Ñ•É5…À€¡™Õ¸¤ôø(€€€€€¥˜¥I½±”¤õ¬Ñ¡•¸Í½µ”€¡¤¹Ù…°°¡™¥ÉÍÑÌ¤¤¸Ä°¡™¥ÉÍÑÌ¤¤¸È¤•±Í”¹½¹”¤(€É•¥½¹=É‘•É•ëŠ"¬°¡Ð¬¤¹É•¥½¹Ìô(€€€€¡1¥ÍÐ¹™¥¹I…¹”I½Õ¹Ð¤¹™¥±Ñ•É5…À€¡™Õ¸¤ôø(€€€€€¥˜É=Ý¹•È¤õ¬Ñ¡•¸Í½µ”€¡¤¹Ù…°±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•I•¥½¹=É‘¥¹…±)…¸ÀÈÐ`¤¤•±Í”¹½¹”¤(€¥¹ÁÕÑ=Ý¹•É=É‘•É•ëŠ"¬°¡Ð¬¤¹…ÍÍ¥¹µ•¹Ðô(€€€€ ¡1¥ÍÐ¹™¥¹I…¹”¥‘á1•¸¤¹™¥±Ñ•È(€€€€€€¡™Õ¸¤ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÈÁÙ…±¥€¡­•äÁ¤¤õÍ½µ”¬¤¤¹µ…À€¡™Õ¸¤ôù±…‰•°Á¤¤(€Ù…É¥…¹Ñá…ÐëŠ"¬°¡ÑÉ…•¬¤¹Ù…É¥…¹Ðô¡Ð¬¤¹Ù…É¥…¹Ð(€‘•™…Õ±Ñá…ÐëŠ"¬°¡ÑÉ…•¬¤¹‘•™…Õ±ÑI•ÁÉ•Í•¹Ñ…Ñ¥Ù”ô¡Ð¬¤¹‘•™…Õ±ÑI•ÁÉ•Í•¹Ñ…Ñ¥Ù”(€Õ…É‘á…ÐëŠ"¬°¡ÑÉ…•¬¤¹Õ…Éô¡Ð¬¤¹Õ…É)Ù…É¥…‰±”€¡ éÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±å¡•­Í)…¸ÀÈÐ`dh¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘¥‰•É=™=Ý¹•É)…¸ÀÈ(€€€€¡¤é¥¸¥‘á1•¸¤¡¬é-•ä¤(€€€€¡¡¬é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM±½Ñ=Ý¹=™Y…±¥‘)…¸ÀÈÁ ¹Ù…±¥€¡­•äÁ¤¤õÍ½µ”¬¤è(€€€ ¹™¥‰•É=Ý¹•È¤õ ¹½µÁ½¹•¹Ñ=˜¬èõ‰ä(€½‰Ñ…¥¸ƒŠ~¡¬œ±¡¬œ±£Š~¤èõ ¹™¥‰•É=Ý¹•ÉA¡åÍ¥…°¤(€ÉÜm¡­t…Ð¡¬œ(€¡…Ù”¡”é¬õ¬œèõ=ÁÑ¥½¸¹Í½µ”¹¥¹¨¡¬œ(€Í¥µÁ„oŠA¡•tÕÍ¥¹œ ()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘A¡åÍ¥…±5…Ñ¡)…¸ÀÈè(€€€…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„Á¤€¡ŒÁ¤€¡Á¤èõ‰ä(€½‰Ñ…¥¸ƒŠ~¡Ô±¡Ô±Š~¤èô(€€€aÕ…À¹ÑÕ…±=É¥¥¹…±]¥­I•…ÍÍ•µ‰±å)…¸ÀÈ¹…ÑÕ…±•¹•É…Ñ•‘5…Ñ¡É½µ¥‰•ÉÍ)…¸ÀÈ(€€€€€€¡Á¤ ¹™¥‰•É=Ý¹•È ¹™¥‰•ÉI•½É(€•á…ÐƒŠ~¡Ô±¡Ô¸Ä±¡Ô¸ËŠ~¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•QÉ…•á…Ñ)…¸ÀÈ¡¬é-•ä¤éÑÉ…•¬õÐ¬èõ‰ä(€¡…Ù” Äèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•M½ÕÉ•á…Ñ)…¸ÀÈÐ`dh¬(€¡…Ù” Èè¡ÑÉ…•¬¤¹ÁÉ¥½Èô¡Ð¬¤¹ÁÉ¥½Èèõ‰ä(€€€ÉÜm ¹ÁÉ¥½É=É‘•É•­t(€€€¡…¹”€¡1¥ÍÐ¹™¥¹I…¹”±½‰…±I½±•Ì¹±•¹Ñ ¤¹™¥±Ñ•É5…À|õ|(€€€…ÁÁ±ä1¥ÍÐ¹™¥±Ñ•É5…Á}½¹È(€€€¥¹ÑÉ¼¤¡¤(€€€¡…Ù”¡É½±”èõ…ÑÕ…±=±‘AÉ•É…Á¡%¹‘•á•‘I½±•…Í-•å}‘•½‘”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È¤(€€€¡…Ù”¡•Äé…ÑÕ…±=±‘½µÁ½¹•¹Ñ%¹¡•É¥Ñ•‘I½±”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<¬ô(€€€€€€€Í½µ”€¡±½‰…±I½±•Ì¹•Ð¤§ŠQ¥I½±”¤õ¬èõ‰ä(€€€€€½¹ÍÑÉÕÑ½È(€€€€€ƒ
+Ü¥¹ÑÉ¼ (€€€€€€€•á…Ð…ÑÕ…±=±‘AÉ•É…Á¡%¹‘•á•‘I½±•…Í-•å}Õ¹¥ÅÕ”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È¤¬ (€€€€€ƒ
+Ü¥¹ÑÉ¼ (€€€€€€€ÉÜoŠA¡t(€€€€€€€•á…Ð¡É½±”(€€€É…Í•Ì…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•¥ÉÍÑÍá…Ñ)…¸ÀÈÐ`dh¤Ý¥Ñ ƒŠ~¡¡ˆ±¡·Š~¤(€€€Í¥µÀm¡•Ä±¡ˆ±¡µt(€¡…Ù” Ìè¡ÑÉ…•¬¤¹É•¥½¹Ìô¡Ð¬¤¹É•¥½¹Ìèõ‰ä(€€€ÉÜm ¹É•¥½¹=É‘•É•­t(€€€¡…¹”€¡1¥ÍÐ¹™¥¹I…¹”I½Õ¹Ð¤¹™¥±Ñ•É5…À|õ|(€€€…ÁÁ±ä1¥ÍÐ¹™¥±Ñ•É5…Á}½¹È(€€€¥¹ÑÉ¼¤¡¤(€€€¡…Ù”¡¨èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•)}ÍÁ•)…¸ÀÈÐ`d(€€€‰å}…Í•Ì éÉ=Ý¹•È¤õ¬(€€€ƒ
+ÜÍ¥µÀm ±¡¨±½É‘Ì±1¥ÍÐ¹•Ñ±•´ý}•Å}•Ñ±•´€¡‰äÍ¥µÁ„ÕÍ¥¹œ¤¹¥Í1Ð¥t(€€€ƒ
+ÜÍ¥µÀm¡t(€¡…Ù” Ðè¡ÑÉ…•¬¤¹…ÍÍ¥¹µ•¹Ðô¡Ð¬¤¹…ÍÍ¥¹µ•¹Ðèõ‰ä(€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•ÍÍ¥¹µ•¹ÑÍ=™Y…±¥‘)…¸ÀÈÁ ¹Ù…±¥¬± ¹¥¹ÁÕÑ=Ý¹•É=É‘•É•­t(€¡…Ù” Ôèõ ¹Ù…É¥…¹Ñá…Ð¬(€¡…Ù” Øèõ ¹‘•™…Õ±Ñá…Ð¬(€¡…Ù” Üèõ ¹Õ…É‘á…Ð¬(€…Í•ÌÑÉ…•¬(€…Í•ÌÐ¬(€Í¥µÁ}…±°((¼´´Q¡”½É¥¥¹…°…ÑÕ…°É•½¹ÍÑÉÕÑ•‰É…¹ Ì…‘µ¥ÍÍ¥½¸¹½Ü)™½±±½ÝÌ™É½´¥ÑÌÍÑÉÕÑÕÉ…±±äÙ…±¥½µÁ±•Ñ”…ÍÍ¥¹µ•¹Ð…¹)…ÑÕ…°±½…°Ý¥Ñ¹•ÍÌÉ•½É‘Ì¸9¼…ÍÍÕµÁÑ¥½¸ ¹…‘µ¥ÑÑ•¥Ì)ÕÍ•Ñ¼•ÍÑ…‰±¥Í Ñ¡”ÑÉ…”•ÅÕ…±¥Ñä™¥ÉÍÐ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘µ¥ÑÑ•‘É½µ]¥Ñ¹•ÍÍ•Í)…¸ÀÈ(€€€€¡¡,é…ÑÕ…±áÁ±¥¥Ñ=É¥¥¹…±-½µÁ…Ñ¥‰±•)…¸ÀÈ-A…­¥¹œ-Í•ÐM˜¤(€€€€¡¡MÑ…”é…ÑÕ…±MÑ…•1•…±¥Ñä¤¡¡=ÕÑ•Èé±½‰…±¥á•‘=ÕÑ•É¡…ÉÑ1•…°¤(€€€€¡Ý¥Ñ¹•ÍÌé-•çŠI¤¡¡ÜëŠ"¬°¡±½‰…±Q…‰±”€¡Ý¥Ñ¹•ÍÌ¬¤¤¹Ñ…‰±”¹…‘µ¥ÍÍ¥‰±”¤(€€€€¡¡ÐëŠ"¬±Ð¬õ…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈ€¡Ý¥Ñ¹•ÍÌ¬¤¬¤è(€€€€¡±½‰…±Q…‰±”Á¤¹Ñ…‰±”¹…‘µ¥ÍÍ¥‰±”èõ‰ä(€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É‘µ¥ÍÍ¥½¹É½µ1½…±]¥Ñ¹•ÍÍ•Í)…¸ÀÈÁ ¹Ù…±¥(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘A¡åÍ¥…±5…Ñ¡)…¸ÀÈÐ`dh ¤(€ƒ
+ÜÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•5…É­Íá…Ñ)…¸ÀÈÐ`dh±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•5…É­1¥ÍÑ)…¸ÀÈÐ`dit(€€€•á…Ðd¹µ…É­Y…±¥(€ƒ
+Ü•á…Ð¡,(€ƒ
+Ü•á…Ð¡MÑ…”(€ƒ
+Ü•á…Ð¡=ÕÑ•È(€ƒ
+Ü•á…ÐÝ¥Ñ¹•ÍÌ(€ƒ
+Ü•á…Ð¡Ü(€ƒ
+Ü¥¹ÑÉ¼¬(€€€•á…Ð€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•QÉ…•á…Ñ)…¸ÀÈÐ`dh ¬¤¹ÑÉ…¹Ì€¡¡Ð¬¤()±½…°¹½Ñ…Ñ¥½¸€‰1½…±I•½ÉˆôùÑÕ…±áÁ±¥¥Ñ1½…±M½ÕÉ•-•å)…¸ÀÈ€¡$èõÐ¤¡M½ÕÉ”èõQÉ…”¤(€5¸M15¸µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<)Ù…É¥…‰±”€¡¥Ù•¸é-•çŠI1½…±I•½É¤¡…¹¡½ÉÌé¥¹Í•Ð-•ä¤¡Í¥Ìé-•çŠIM¥¹…ÑÕÉ”¤((¼´´Q¡”ÁÉ½Á½Í•½µÁ±•Ñ”½µÁ½¹•¹Ð™…µ¥±äÉ•Ñ…¥¹Ì½É¥¥¹…°)Á•Èµ­•äÁ¡åÍ¥…°É•…‘…Ñ„…¹…ÑÕ…°Í¥¹…ÑÕÉ”½…¹¡½Èì½µÁ…É”)Ñ¡•Í”Ñ¼Ñ¡”™É•Í¡±äÉ•½¹ÍÑÉÕÑ•…ÑÕ…°‘•½É…Ñ•É…Á ¸)µ•µ‰•Èµ­•äÁÉ½©•Ñ¥½¸°¹½Ð…¸¥¹‘•Á•¹‘•¹Ð½µÁ½¹•¹ÐÙ…±Õ”°¥Ì)Ñ¡”É•½É‰•¥¹œÉ•½¹ÍÑÉÕÑ•¸€´¼)ÍÑÉÕÑÕÉ”ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É½µÁ½¹•¹ÑÍÍ•µ‰±å¡•­Í)…¸ÀÈÝ¡•É”(€­•åá…ÐëŠ"¬°¡¥Ù•¸¬¤¹­•äõ¬(€Í½ÕÉ•á…ÐëŠ"¬°¡¥Ù•¸¬¤¹Í½ÕÉ”õÐ¬(€É•…‘á…ÐëŠ"¬°¡¥Ù•¸¬¤¹É•…ô¡±½‰…±Q…‰±”Á¤¹­•åI•…¬(€É…Ýá…ÐëŠ"¬°¡¥Ù•¸¬¤¹É…Üô¡±½‰…±Q…‰±”Á¤¹­•åI…Ü¬(€½…ÉÍ•á…ÐëŠ"¬°¡¥Ù•¸¬¤¹½…ÉÍ”ô¡±½‰…±Q…‰±”Á¤¹­•å½…ÉÍ”¬(€éá…ÐëŠ"¬°¡¥Ù•¸¬¤¹èô¡±½‰…±Q…‰±”Á¤¹­•åh¬(€‘•½É…Ñ•‘á…ÐëŠ"¬°¡¥Ù•¸¬¤¹‘•½É…Ñ•ô¡±½‰…±Q…‰±”Á¤¹Ñ…‰±”¹‘•½É…Ñ•¬(€Í•±•Ñ•‘%¹¥‘•¹•á…ÐëŠ"¬°¡¥Ù•¸¬¤¹Í•±•Ñ•‘%¹¥‘•¹”ô¡±½‰…±Q…‰±”Á¤¹Í•±•Ñ•‘%¹¥‘•¹”¬(€É…Ý½µÁ…É¥Í½¹%¹¥‘•¹•á…ÐëŠ"¬°(€€€€¡¥Ù•¸¬¤¹É…Ý½µÁ…É¥Í½¹%¹¥‘•¹”ô¡±½‰…±Q…‰±”Á¤¹É…Ý½µÁ…É¥Í½¹%¹¥‘•¹”¬(€€´´Q¡”•¹Õ¥¹”±½…°Í½ÕÉ”ÍÕÁÁ±¥•Ì¥ÑÌ½Ý¸½µÁ±•Ñ”(€€´´É•ÍÑÉ¥Ñ•ÁÉ½©•Ñ•ÍÕÁÁ½ÉÐÉ…Á …¹¥ÑÌ™¥ÉÍÐµ­•ä…¹¡½È¸(€€´´¥ÍÑ¥¹Ð±½…°ÍÕÁÁ½ÉÑÌ…É”‘¥Í©½¥¹Ð	=I¹Õµ•É¥Œ•Ù…±Õ…Ñ¥½¸¸(€½µÁ½¹•¹Ñ¹¡½ÈëŠ"¬± ¹½µÁ½¹•¹Ñ=˜¯Š"!…¹¡½ÉÌ(€½µÁ½¹•¹ÑM•±˜ëŠ"¯Š"!…¹¡½ÉÌ± ¹½µÁ½¹•¹Ñ=˜¬õ¬(€½µÁ½¹•¹Ñ¥ÉÍÐëŠ"¯Š"!…¹¡½ÉÌ°(€€€€¡±½‰…±=É‘•È¹™¥±Ñ•È€¡™Õ¸Äôù ¹½µÁ½¹•¹Ñ=˜Äõ¬¤¤¹¡•…üõÍ½µ”¬(€½µÁ½¹•¹ÑMÕÁÁ½ÉÑ¥Í©½¥¹ÐëŠ"¤¨± ¹½µÁ½¹•¹Ñ=˜§Š& ¹½µÁ½¹•¹Ñ=˜«ŠH(€€€¥Í©½¥¹Ð(€€€€€€¡ÁÉ½©•Ñ•‘•½É…Ñ•‘MÕÁÁ½ÉÐ84¹…Õ•MÑ•À¹0¹ÕÑ(€€€€€€€€¡…ÑÕ…±=±‘=É‘¥¹…ÉåAÉ½©•Ñ•‘É…Á¡‘…ÁÑ•ÈÐÌÈ¹ÕÑ€¡¥Ù•¸¤¤¹‘•½É…Ñ•¤¤(€€€€€€¡ÁÉ½©•Ñ•‘•½É…Ñ•‘MÕÁÁ½ÉÐ84¹…Õ•MÑ•À¹0¹ÕÑ(€€€€€€€€¡…ÑÕ…±=±‘=É‘¥¹…ÉåAÉ½©•Ñ•‘É…Á¡‘…ÁÑ•ÈÐÌÈ¹ÕÑ€¡¥Ù•¸¨¤¹‘•½É…Ñ•¤¤(€½µÁ½¹•¹Ñ½¹¹•Ñ•ëŠ"Œ€¡¤¨éíÄé-•ä¼½ ¹½µÁ½¹•¹Ñ=˜Äõô¤°(€€€€¡aÕ…À¹µ¥á•‘A…­¥¹É…Á äÐÐ€¡™Õ¸ÄéíÄé-•ä¼½ ¹½µÁ½¹•¹Ñ=˜Äõôôø(€€€€€ÁÉ½©•Ñ•‘•½É…Ñ•‘MÕÁÁ½ÉÐ84¹…Õ•MÑ•À¹0¹ÕÑ(€€€€€€€€¡…ÑÕ…±=±‘=É‘¥¹…ÉåAÉ½©•Ñ•‘É…Á¡‘…ÁÑ•ÈÐÌÈ¹ÕÑ€¡¥Ù•¸Ä¹Ù…°¤¹‘•½É…Ñ•¤¤¤¹I•…¡…‰±”¤¨(€½µÁ½¹•¹ÑM¥¹…ÑÕÉ”ëŠ"¯Š"!…¹¡½ÉÌ±Í¥Ì¬÷Š~ (€€€¥¹Í•Ð¹Õ¹¥Ø¹™¥±Ñ•È€¡™Õ¸Äôù ¹½µÁ½¹•¹Ñ=˜Äõ¬¤°(€€€…ÑÕ…±M•±•Ñ•‘…Í½µÁ½¹•¹ÑMÕÁÁ½ÉÐ84¹…Õ•MÑ•À¹0¹ÕÑ	…¹¬(€€€€€€¡™Õ¸Äôù…ÑÕ…±=±‘=É‘¥¹…ÉåAÉ½©•Ñ•‘É…Á¡‘…ÁÑ•ÈÐÌÈ¹ÕÑ€¡¥Ù•¸Ä¤¹‘•½É…Ñ•¤(€€€€€€¡¥¹Í•Ð¹Õ¹¥Ø¹™¥±Ñ•È€¡™Õ¸Äôù ¹½µÁ½¹•¹Ñ=˜Äõ¬¤¤°(€€€€ ¡±½‰…±=É‘•È¹™¥±Ñ•È€¡™Õ¸Äôù ¹½µÁ½¹•¹Ñ=˜Äõ¬¤¤¹™±…Ñ5…À€¡™Õ¸Äôø¡¥Ù•¸Ä¤¹É•…¤¤¹Ñ½¥¹Í•ÓŠ~¤)Ù…É¥…‰±”€¡!éÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É½µÁ½¹•¹ÑÍÍ•µ‰±å¡•­Í)…¸ÀÈÐ`dh ¥Ù•¸…¹¡½ÉÌÍ¥Ì¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘I•…¡…‰±•)…¸ÀÈ¡¤¨é-•ä¤è(€€€€¡…ÑÕ…±AÉ½©•Ñ•‘•½É…Ñ•‘½µÁ½¹•¹ÑÌ84¹…Õ•MÑ•À¹0¹ÕÑ(€€€€€€¡™Õ¸Äôù…ÑÕ…±=±‘=É‘¥¹…ÉåAÉ½©•Ñ•‘É…Á¡‘…ÁÑ•ÈÐÌÈ¹ÕÑ€¡±½‰…±Q…‰±”Á¤¹Ñ…‰±”¹‘•½É…Ñ•Ä¤¤¹I•…¡…‰±”¤¨(€€€€€ƒŠQ ¹½µÁ½¹•¹Ñ=˜¤õ ¹½µÁ½¹•¹Ñ=˜¨èõ‰ä(€¡…Ù”¡”è¡±½‰…±Q…‰±”Á¤¹Ñ…‰±”¹‘•½É…Ñ•õ™Õ¸¬ôø¡¥Ù•¸¬¤¹‘•½É…Ñ•èô(€€€™Õ¹•áÐ€¡™Õ¸¬ôø¡!¹‘•½É…Ñ•‘á…Ð¬¤¹Íåµ´¤(€ÉÜm¡•t(€•á…Ð…ÑÕ…±AÉ½©•Ñ•‘A¡åÍ¥…±¥‰•ÉI•…¡…‰±•%™™)…¸ÀÈ ¹½µÁ½¹•¹Ñ=˜¹…Õ•MÑ•À¹0¹ÕÑ(€€€€¡™Õ¸¬ôø¡¥Ù•¸¬¤¹‘•½É…Ñ•¤!¹½µÁ½¹•¹ÑMÕÁÁ½ÉÑ¥Í©½¥¹Ð!¹½µÁ½¹•¹Ñ½¹¹•Ñ•¤¨()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘½µÁ½¹•¹Ñ5•µ‰•ÉÍ)…¸ÀÈ¡¬é-•ä¤è(€€€…ÑÕ…±áÁ±¥¥Ñ±½‰…±½µÁ½¹•¹Ñ-•åÍ)…¸ÀÈ5¸M15¸µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<¹…Õ•MÑ•À¹0¹ÕÑ(€€€€€±½‰…±=É‘•È€¡±½‰…±Q…‰±”Á¤¬õ¥¹Í•Ð¹Õ¹¥Ø¹™¥±Ñ•È€¡™Õ¸Äôù ¹½µÁ½¹•¹Ñ=˜Äõ ¹½µÁ½¹•¹Ñ=˜¬¤èõ‰ä(€•áÐÄ(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ±½‰…±½µÁ½¹•¹Ñ-•åÍ)…¸ÀÈ…ÑÕ…±=±‘1…Ñ•É	É…¹¡½µÁ½¹•¹ÐÐÌÈ…ÑÕ…±A¡åÍ¥…±½µÁ½¹•¹Ñ=˜(€ÉÜm…ÑÕ…±M•±•Ñ•‘…Í½µÁ½¹•¹Ñ}µ•´±¥¹Í•Ð¹µ•µ}™¥±Ñ•Ét(€Í¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘I•…¡…‰±•)…¸ÀÈÐ`dh ¥Ù•¸…¹¡½ÉÌÍ¥Ì!±•Å}½µµt()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘¹¡½É)…¸ÀÈ¡¬é-•ä¤è(€€€…ÑÕ…±áÁ±¥¥Ñ±½‰…±½µÁ½¹•¹Ñ¹¡½É)…¸ÀÈ5¸M15¸µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<¹…Õ•MÑ•À¹0¹ÕÑ(€€€€€±½‰…±=É‘•È€¡±½‰…±Q…‰±”Á¤¬õÍ½µ”€¡ ¹½µÁ½¹•¹Ñ=˜¬¤èõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ±½‰…±½µÁ½¹•¹Ñ¹¡½É)…¸ÀÈ(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘½µÁ½¹•¹Ñ5•µ‰•ÉÍ)…¸ÀÈÐ`dh ¥Ù•¸…¹¡½ÉÌÍ¥Ì!t(€Í¥µÁ„ÕÍ¥¹œ!¹½µÁ½¹•¹Ñ¥ÉÍÐ€¡ ¹½µÁ½¹•¹Ñ=˜¬¤€¡!¹½µÁ½¹•¹Ñ¹¡½È¬¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘M¥¹…ÑÕÉ•)…¸ÀÈ¡¬é-•ä¤¡¡¬é¯Š"!…¹¡½ÉÌ¤è(€€€…ÑÕ…±áÁ±¥¥Ñ±½‰…±½µÁ½¹•¹ÑM¥¹…ÑÕÉ•)…¸ÀÈ5¸M15¸µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<¹…Õ•MÑ•À¹0¹ÕÑ(€€€€€±½‰…±=É‘•È€¡±½‰…±Q…‰±”Á¤¬õÍ¥Ì¬èõ‰ä(€ÉÜm!¹½µÁ½¹•¹ÑM¥¹…ÑÕÉ”¬¡­t(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ±½‰…±½µÁ½¹•¹ÑM¥¹…ÑÕÉ•)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ±½‰…±½µÁ½¹•¹ÑI•…‘1¥ÍÑ)…¸ÀÈ(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘½µÁ½¹•¹Ñ5•µ‰•ÉÍ)…¸ÀÈÐ`dh ¥Ù•¸…¹¡½ÉÌÍ¥Ì!±!¹½µÁ½¹•¹ÑM•±˜¬¡­t(€¡…Ù”¡è¡±½‰…±Q…‰±”Á¤¹Ñ…‰±”¹‘•½É…Ñ•õ™Õ¸Äôø¡¥Ù•¸Ä¤¹‘•½É…Ñ•èô(€€€™Õ¹•áÐ€¡™Õ¸Äôø¡!¹‘•½É…Ñ•‘á…ÐÄ¤¹Íåµ´¤(€¡…Ù”¡Hè¡±½‰…±Q…‰±”Á¤¹­•åI•…õ™Õ¸Äôø¡¥Ù•¸Ä¤¹É•…èô(€€€™Õ¹•áÐ€¡™Õ¸Äôø¡!¹É•…‘á…ÐÄ¤¹Íåµ´¤(€ÉÜm¡±¡It(€Í¥µÀ()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•±…ÍÍ)…¸ÀÈ¡¡‘µ¥ÑÑ•è¡±½‰…±Q…‰±”Á¤¹Ñ…‰±”¹…‘µ¥ÍÍ¥‰±”¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"!…¹¡½ÉÌ¤éÁŠ"!É½ÕÀ¬€¡Í¥Ì¬¤èõ‰ä(€±…ÍÍ¥…°(€…ÁÁ±ä¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÁÈ(€É•™¥¹”ƒŠ~¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•%¹±½‰…±)…¸ÀÈÐ`dh±¡‘µ¥ÑÑ•°ý|°ýŠ~¤(€ƒ
+ÜÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘¹¡½É)…¸ÀÈÐ`dh ¥Ù•¸…¹¡½ÉÌÍ¥Ì!°(€€€€€!¹½µÁ½¹•¹ÑM•±˜¬¡­t(€ƒ
+Ü•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•‘M¥¹…ÑÕÉ•)…¸ÀÈÐ`dh ¥Ù•¸…¹¡½ÉÌÍ¥Ì!¬¡¬()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•AÉ½©•Ñ¥½¹)…¸ÀÈ¡¬é-•ä¤è(€€€5…ÍÑ•ÉAÉ½©•Ñ¥½¸Á€¡Í¥Ì¬¤ô(€€€€€€¡±½‰…±=É‘•È¹™¥±Ñ•È€¡™Õ¸ÄôùÇŠ" ¡Í¥Ì¬¤¹µ•µ‰•ÉÌ¤¤¹µ…À¥Ù•¸èõ‰ä(€±…ÍÍ¥…°(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ1½…±M½ÕÉ•AÉ½©•Ñ¥½¹)…¸ÀÈ(€…ÁÁ±ä1¥ÍÐ¹µ…Á}½¹É}±•™Ð(€¥¹ÑÉ¼Ä¡Ä(€¡…Ù”¡Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•QÉ…•á…Ñ)…¸ÀÈÐ`dh Ä(€¡…Ù” Äèõ!¹­•åá…ÐÄ(€¡…Ù” Èèõ!¹Í½ÕÉ•á…ÐÄ(€¡…Ù” Ìèõ!¹É•…‘á…ÐÄ(€¡…Ù” Ðèõ!¹É…Ýá…ÐÄ(€¡…Ù” Ôèõ!¹½…ÉÍ•á…ÐÄ(€¡…Ù” Øèõ!¹éá…ÐÄ(€¡…Ù” Üèõ!¹‘•½É…Ñ•‘á…ÐÄ(€¡…Ù” àèõ!¹Í•±•Ñ•‘%¹¥‘•¹•á…ÐÄ(€¡…Ù” äèõ!¹É…Ý½µÁ…É¥Í½¹%¹¥‘•¹•á…ÐÄ(€…Í•Ì¥Ù•¸Ä(€Í¥µÁ}…±°((¼´´MÕÉ©•Ñ¥Ù¥Ñä½¸Ñ¡”•¹Õ¥¹”‘•Ñ•Éµ¥¹¥ÍÑ¥Œ½µÁ…Ñ¥‰¥±¥Ñä)¡•­Ì¸Ù•ÉäÁÉ½Á½Í•…¹¡½É•±½…°ÁÉ½©•Ñ¥½¸¥ÌÑ¡”½¹”)½µÁÕÑ•™É½´=9…ÑÕ…°…‘µ¥ÑÑ•½É¥¥¹…°‰É…¹ ¸9¼Í•…É )½Ù•È±½‰…°½µÁ±•Ñ¥½¹Ì½È¥¹‘•Á•¹‘•¹Ð±½…°ÁÉ½‘ÕÐ±…¥µ•¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É½µÁ…Ñ¥‰±•…µ¥±åÍÍ•µ‰±•‘)…¸ÀÈ(€€€€¡¡‘µ¥ÑÑ•è¡±½‰…±Q…‰±”Á¤¹Ñ…‰±”¹…‘µ¥ÍÍ¥‰±”¤è(€€€ƒŠ"ˆé±‹Š"!…±±±½‰…°ƒŠ"œ€¡±½‰…±Q…‰±”ˆ¤¹Ñ…‰±”¹…‘µ¥ÍÍ¥‰±”ƒŠ"œ(€€€€€ƒŠ"¯Š"!…¹¡½ÉÌ±‹Š"!É½ÕÀ¬€¡Í¥Ì¬¤ƒŠ"œ(€€€€€€€5…ÍÑ•ÉAÉ½©•Ñ¥½¸ˆ€¡Í¥Ì¬¤ô(€€€€€€€€€€¡±½‰…±=É‘•È¹™¥±Ñ•È€¡™Õ¸ÄôùÇŠ" ¡Í¥Ì¬¤¹µ•µ‰•ÉÌ¤¤¹µ…À¥Ù•¸èõ‰ä(€•á…ÐƒŠ~¡Á±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•%¹±½‰…±)…¸ÀÈÐ`dh±¡‘µ¥ÑÑ•°(€€€™Õ¸¬¡¬ôûŠ~¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•±…ÍÍ)…¸ÀÈÐ`dh ¥Ù•¸…¹¡½ÉÌÍ¥Ì!¡‘µ¥ÑÑ•¬¡¬°(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ•µ‰±•AÉ½©•Ñ¥½¹)…¸ÀÈÐ`dh ¥Ù•¸…¹¡½ÉÌÍ¥Ì!¯Š~§Š~¤()•¹ÍÍ•µ‰±”((¼´´á…Ð…‰Í½±ÕÑ”±…‰•°µ•µ‰•ÉÍ¡¥À™É½´Ñ¡”½µÁ±•Ñ”…ÑÕ…°)µ•µ‰•Èµ­•äÁÉ½©•Ñ¥½¸¸Q¡¥ÌÉ•µ½Ù•Ì…±°½ÕÑÍ¥‘”½É‘¥¹…±Ì‰ÕÐ)­••ÁÌ½É¥¥¹…°Á¡åÍ¥…°­•ä½Á…Ñ …¹ÑÉÕ”½Ý¹¥¹œ­•ä¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰Í5•µ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡Àé¤¡¡ÀéÃŠ"!É½ÕÀ…¹¡½Èƒ>¤(€€€€¡ØéÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½Ñ1…‰•±)…¸ÀÈ(€€€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬¤è(€€€ÛŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰ÍA…Ñ¡1…‰•±Í)…¸ÀÈ…¹¡½Èƒ>ÃŠP(€€€€€ƒŠ"¤¬±¯Š"#>¹µ•µ‰•ÉÏŠ"œ(€€€€€€€½Ý¸À€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡À¤¸È¸Ä€¡­•äÀ¤¤õÍ½µ”¯Š"±…‰•°À¤õØèõ‰ä(€±…ÍÍ¥…°(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰ÍA…Ñ¡1…‰•±Í)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ1½…±M½ÕÉ•AÉ½©•Ñ¥½¹)…¸ÀÈ(€Í¥µÀ½¹±äm1¥ÍÐ¹™±…Ñ5…Á}µ…À±Õ¹Ñ¥½¸¹½µÁ}‘•˜±1¥ÍÐ¹µ•µ}™±…Ñ5…À±1¥ÍÐ¹µ•µ}™¥±Ñ•Ét(€Í¥µÁ}ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•ÍÍ¥¹µ•¹ÑÍá…Ñ)…¸ÀÈÀ€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡À¤¸È¸Åt(€Í¥µÀ½¹±äm1¥ÍÐ¹µ•µ}µ…À±1¥ÍÐ¹µ•µ}™¥±Ñ•È±1¥ÍÐ¹µ•µ}™¥¹I…¹”±ÑÉÕ•}…¹‘t(€½¹ÍÑÉÕÑ½È(€ƒ
+ÜÉ¥¹ÑÉ¼ƒŠ~¡¬³Š~¡|±¡¯Š~¤±¤±¡¼±¡—Š~¤(€€€•á…ÐƒŠ~¡¤±¬±‰äÍ¥µÁ„ÕÍ¥¹œ¡¬±‰äÍ¥µÁ„ÕÍ¥¹œ¡¼±¡—Š~¤(€ƒ
+ÜÉ¥¹ÑÉ¼ƒŠ~¡¤±¬±¡¬±¡¼±¡—Š~¤(€€€•á…ÐƒŠ~¡¬³Š~¡¡±°¬±‰äÍ¥µÁ„ÕÍ¥¹œ¡¯Š~¤±¤±‰äÍ¥µÁ„ÕÍ¥¹œ¡¼±¡—Š~¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰ÍI•ÍÑÉ¥Ñ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡Àé¤¡¡ÀéÃŠ"!É½ÕÀ…¹¡½Èƒ>¤¡Ø¤(€€€€¡¡ØéÛŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰ÍA…Ñ¡1…‰•±Í)…¸ÀÈ…¹¡½Èƒ>À¤è(€€€ƒŠ"¤±±…‰•°À¤õØèõ‰ä(€½‰Ñ…¥¸ƒŠ~¡¤±¬±¡¬±¡¼±¡—Š~¤èô¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰Í5•µ)…¸ÀÈ…¹¡½Èƒ>À¡ÀØ¤¹µÀ¡Ø(€•á…ÐƒŠ~¡¤±¡—Š~¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰Í9½I…Ý)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡Àé¤¡¡ÀéÃŠ"!É½ÕÀ…¹¡½Èƒ>¤¡Ø¤(€€€€¡¡ØéÛŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰ÍA…Ñ¡1…‰•±Í)…¸ÀÈ…¹¡½Èƒ>À¤è(€€€ƒŠ"Ì±Ø¸Äô¹¥¹È€ ¹¥¹°Ì§Š"¡Ø¸Äô¹¥¹È€ ¹¥¹ÈÌ¤èõ‰ä(€½‰Ñ…¥¸ƒŠ~¡¤±¡§Š~¤èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰ÍI•ÍÑÉ¥Ñ)…¸ÀÈ…¹¡½Èƒ>À¡ÀØ¡Ø(€¡…Ù”¡”èô€¡…ÑÕ…±áÁ±¥¥Ñ…¹½¹¥…±=±‘-•åI…¹•)…¸ÀÈ€¡„À¤€¡ŒÀ¤€¡­•äÀ¤¤¤¹µÀƒŠ~¡¤±É™³Š~¤(€É…Í•Ì¡”Ý¥Ñ ƒŠ~¡„±¡„±¡¯Š~¥óŠ~¡ˆ±¡ˆ±¡¯Š~¤(€ƒ
+Ü•á…ÐƒŠ~¡„±=È¹¥¹°€ ¡½¹ÉÉœM¥µ„¹™ÍÐ¡¤¤¹Íåµ´¹ÑÉ…¹Ì¡¬§Š~¤(€ƒ
+Ü•á…ÐƒŠ~¡ˆ±=È¹¥¹È€ ¡½¹ÉÉœM¥µ„¹™ÍÐ¡¤¤¹Íåµ´¹ÑÉ…¹Ì¡¬§Š~¤((¼´´ÑÉÕ”Á¡åÍ¥…°Í•¹…¹¹½Ð±•…Ù”¥ÑÌ…ÑÕ…°½µÁ±•Ñ•)½µÁ½¹•¹Ð¸Q¡”Í…µ”½É¥¥¹…°Ñ…É•ÐµÍ¥Ñ”Ñ½­•¸¥ÌÁÉ•Í•¹Ð)…Ð‰½Ñ Ñ¡”Í•¹‘•ÈÌ…¹…•ÁÑ½ÈÌ½É¥¥¹…°½Ý¹•È¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±M•¹‘±½ÍÕÉ•)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡Àé¤¡¡ÀéÃŠ"!É½ÕÀ…¹¡½Èƒ>¤¡¤¨¤¡Á…Ñ ¤(€€€€¡¡¤é±…‰•°À§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰ÍA…Ñ¡1…‰•±Í)…¸ÀÈ…¹¡½Èƒ>À¤(€€€€¡¡éÀ¤ô¹¥¹È€ ¹¥¹°ƒŠ~¡¨±Á…Ñ£Š~¤¤¤è(€€€±…‰•°À«Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰ÍA…Ñ¡1…‰•±Í)…¸ÀÈ…¹¡½Èƒ>Àèõ‰ä(€±•Ð¡„èô¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡À¤¸È¸Ä(€½‰Ñ…¥¸ƒŠ~¡Ô±¬±¡¬±¡½¬±¡—Š~¤èô¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰Í5•µ)…¸ÀÈ…¹¡½Èƒ>À¡À|¤¹µÀ¡¤(€¡…Ù”¡Õ¤èõ…ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½Ñ1…‰•±%¹ÁÕÑ%¹©)…¸ÀÈ€¡­•äÀ¤(€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬(€€€€¡À¤Ô¤¡”(€ÍÕ‰ÍÐÔ(€½‰Ñ…¥¸ƒŠ~¡Ì±¡Ì±¡½ÏŠ~¤èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±M±½Ñ½Ù•É)…¸ÀÈÀ¡„¨(€¡…Ù”¡¥¹Œè¡±½‰…±Q…‰±”À¤¹Í•±•Ñ•‘%¹¥‘•¹”ô(€€€€€…ÑÕ…±áÁ±¥¥Ñ%¹ÁÕÑ=Ý¹•ÉM¥Ñ•I•…‘Í)…¸ÀÈ€¡­•äÀ¤(€€€€€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬(€€€€€€€€¡½Ý¸À¡„¤€¡À¤èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ(€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±%¹¥‘•¹•á…Ñ)…¸ÀÈ(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±	É…¹¡Y…±¥‘)…¸ÀÈÀ¡„(€¡…Ù”¡Èèõ…ÑÕ…±áÁ±¥¥Ñ±½‰…±M•±•Ñ•‘M•¹‘)½¥¹)…¸ÀÈ5¸M15¸µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<¹…Õ•MÑ•À¹0¹ÕÑ(€€€±½‰…±=É‘•È€¡±½‰…±Q…‰±”À¤¡„¬Ì€¡…ÑÕ…±áÁ±¥¥Ñ%¹ÁÕÑA¡åÍ¥…±M¥Ñ•)…¸ÀÈ€¡­•äÀ¨¤¤(€€€€¡‰äÉÜm¡¥¹tì•á…Ð…ÑÕ…±áÁ±¥¥ÑM•¹‘=Ý¹•ÉQ…É•Ñ5•µ)…¸ÀÈ|||||¤¨¬¡½¬Á…Ñ ¡¤(€€€€¡‰äÉÜm¡¥¹tì•á…Ð…ÑÕ…±áÁ±¥¥Ñ%¹ÁÕÑ=Ý¹•ÉM¥Ñ•5•µ)…¸ÀÈ|||||¨Ì¡½Ì¤(€¡…Ù”¡Í¥œèô¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡À¤¸È¸È¸È(€¡…Ù”¡¬œé¯Š"!…ÑÕ…±áÁ±¥¥Ñ±½‰…±½µÁ½¹•¹Ñ-•åÍ)…¸ÀÈ5¸M15¸µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<¹…Õ•MÑ•À¹0¹ÕÑ(€€€±½‰…±=É‘•È€¡±½‰…±Q…‰±”À¤…¹¡½Èèõ‰ä(€€€Í¥µÁ„m…ÑÕ…±áÁ±¥¥Ñ±½‰…±½µÁ½¹•¹ÑM¥¹…ÑÕÉ•)…¸ÀÉtÕÍ¥¹œ(€€€€€€¡Í¡½Ü¯Š" ¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±½µÁ½¹•¹ÑM¥¹…ÑÕÉ•)…¸ÀÈ5¸M15¸µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<(€€€€€€€¹…Õ•MÑ•À¹0¹ÕÑ±½‰…±=É‘•È€¡±½‰…±Q…‰±”À¤…¹¡½È¤¹µ•µ‰•ÉÌ™É½´¡Í¥œ¹Íåµ´ƒŠZà¡¬¤(€¡…Ù”¡ÌœéÏŠ"#>¹µ•µ‰•ÉÌèõ‰ä(€€€ÉÜoŠA¡Í¥t(€€€…ÁÁ±ä€¡…ÑÕ…±M•±•Ñ•‘…Í½µÁ½¹•¹Ñ}µ•´||||||||¤¹µÁÈ(€€€•á…Ð€ ¡…ÑÕ…±M•±•Ñ•‘…Í½µÁ½¹•¹Ñ}µ•´||||||||¤¹µÀ¡¬œ¤¹ÑÉ…¹Ì¡È(€•á…Ð€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰Í5•µ)…¸ÀÈ…¹¡½Èƒ>À¡À|¤¹µÁÈƒŠ~¡¨±Ì±¡Ìœ±¡½Ì±É™³Š~¤((¼´´½µÁ±•Ñ”½±½È½É‰¥ÐÍÕÁÁ½ÉÐ¥Ì½¹™¥¹•Ñ¼Ñ¡”Í…µ”)…ÑÕ…°ÁÉ½©•Ñ•½µÁ½¹•¹Ð¸ÅÕ…°Á¡åÍ¥…°ÑåÁ”¥µÁ±¥•Ì•ÅÕ…°)¥¹ÁÕÐÍ¥Ñ”Ñ½­•¸°¥¹‘•Á•¹‘•¹Ñ±ä½˜½±½È½Á…Ñ Ù…±Õ”¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±½±½É=É‰¥Ñ±½ÍÕÉ•)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡Àé¤¡¡ÀéÃŠ"!É½ÕÀ…¹¡½Èƒ>¤¡¤¨¤(€€€€¡¡¤é±…‰•°À§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰ÍA…Ñ¡1…‰•±Í)…¸ÀÈ…¹¡½Èƒ>À¤(€€€€¡¡é…ÑÕ…±½±½É=É‰¥ÑM±½Ñ±…ÍÍ)…¸ÀÈ€¡­•äÀ¤¤õ…ÑÕ…±½±½É=É‰¥ÑM±½Ñ±…ÍÍ)…¸ÀÈ€¡­•äÀ¨¤¤è(€€€±…‰•°À«Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰ÍA…Ñ¡1…‰•±Í)…¸ÀÈ…¹¡½Èƒ>Àèõ‰ä(€±•Ð¡„èô¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡À¤¸È¸Ä(€½‰Ñ…¥¸ƒŠ~¡Ô±¬±¡¬±¡½¬±¡—Š~¤èô¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰Í5•µ)…¸ÀÈ…¹¡½Èƒ>À¡À|¤¹µÀ¡¤(€¡…Ù”¡Õ¤èõ…ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½Ñ1…‰•±%¹ÁÕÑ%¹©)…¸ÀÈ€¡­•äÀ¤(€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬(€€€€¡À¤Ô¤¡”(€ÍÕ‰ÍÐÔ(€½‰Ñ…¥¸ƒŠ~¡Ì±¡Ì±¡½ÏŠ~¤èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±M±½Ñ½Ù•É)…¸ÀÈÀ¡„¨(€¡…Ù”¡¥¹Œè¡±½‰…±Q…‰±”À¤¹Í•±•Ñ•‘%¹¥‘•¹”ô(€€€€€…ÑÕ…±áÁ±¥¥Ñ%¹ÁÕÑ=Ý¹•ÉM¥Ñ•I•…‘Í)…¸ÀÈ€¡­•äÀ¤(€€€€€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬(€€€€€€€€¡½Ý¸À¡„¤€¡À¤èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ(€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±%¹¥‘•¹•á…Ñ)…¸ÀÈ(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±	É…¹¡Y…±¥‘)…¸ÀÈÀ¡„(€¡…Ù”¡Èèõ…ÑÕ…±áÁ±¥¥Ñ±½‰…±M•±•Ñ•‘M•¹‘)½¥¹)…¸ÀÈ5¸M15¸µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<¹…Õ•MÑ•À¹0¹ÕÑ(€€€±½‰…±=É‘•È€¡±½‰…±Q…‰±”À¤¡„¬Ì€¡…ÑÕ…±áÁ±¥¥Ñ%¹ÁÕÑA¡åÍ¥…±M¥Ñ•)…¸ÀÈ€¡­•äÀ¨¤¤(€€€€¡‰ä(€€€€€ÉÜoŠA…ÑÕ…±áÁ±¥¥Ñ½±½É=É‰¥ÑM…µ•A¡åÍ¥…±M¥Ñ•)…¸ÀÈ€¡­•äÀ¤¤€¡­•äÀ¨¤¡±¡¥¹t(€€€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ%¹ÁÕÑ=Ý¹•ÉM¥Ñ•5•µ)…¸ÀÈ|||||¤¬¡½¬¤(€€€€¡‰äÉÜm¡¥¹tì•á…Ð…ÑÕ…±áÁ±¥¥Ñ%¹ÁÕÑ=Ý¹•ÉM¥Ñ•5•µ)…¸ÀÈ|||||¨Ì¡½Ì¤(€¡…Ù”¡Í¥œèô¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡À¤¸È¸È¸È(€¡…Ù”¡¬œé¯Š"!…ÑÕ…±áÁ±¥¥Ñ±½‰…±½µÁ½¹•¹Ñ-•åÍ)…¸ÀÈ5¸M15¸µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<¹…Õ•MÑ•À¹0¹ÕÑ(€€€±½‰…±=É‘•È€¡±½‰…±Q…‰±”À¤…¹¡½Èèõ‰ä(€€€Í¥µÁ„m…ÑÕ…±áÁ±¥¥Ñ±½‰…±½µÁ½¹•¹ÑM¥¹…ÑÕÉ•)…¸ÀÉtÕÍ¥¹œ(€€€€€€¡Í¡½Ü¯Š" ¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±½µÁ½¹•¹ÑM¥¹…ÑÕÉ•)…¸ÀÈ5¸M15¸µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<(€€€€€€€¹…Õ•MÑ•À¹0¹ÕÑ±½‰…±=É‘•È€¡±½‰…±Q…‰±”À¤…¹¡½È¤¹µ•µ‰•ÉÌ™É½´¡Í¥œ¹Íåµ´ƒŠZà¡¬¤(€¡…Ù”¡ÌœéÏŠ"#>¹µ•µ‰•ÉÌèõ‰ä(€€€ÉÜoŠA¡Í¥t(€€€…ÁÁ±ä€¡…ÑÕ…±M•±•Ñ•‘…Í½µÁ½¹•¹Ñ}µ•´||||||||¤¹µÁÈ(€€€•á…Ð€ ¡…ÑÕ…±M•±•Ñ•‘…Í½µÁ½¹•¹Ñ}µ•´||||||||¤¹µÀ¡¬œ¤¹ÑÉ…¹Ì¡È(€•á…Ð€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰Í5•µ)…¸ÀÈ…¹¡½Èƒ>À¡À|¤¹µÁÈƒŠ~¡¨±Ì±¡Ìœ±¡½Ì±É™³Š~¤((¼´´Q¡”½É¥¥¹…°…ÑÕ…°±½…°Á…Ñ …ÍÍ¥¹µ•¹Ð¹½Ü½µ•Ì™É½´)Ñ¡”…‘µ¥ÑÑ•½µÁ±•Ñ•É…Á …¹¥ÑÌÕ¹¥ÅÕ”…¹½¹¥…°™¥‰•Èì)¹¼•áÑ•É¹…±±äÍÕÁÁ±¥•¹Õµ•É¥…°¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±1½…±ÍÍ¥¹µ•¹Ñ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤¡Àé¤¡¡ÀéÃŠ"!É½ÕÀ…¹¡½Èƒ>¤è(€€€ÑÕ…±=±‘1…Ñ•É%¹¡•É¥Ñ•‘]¥­ÍÍ¥¹µ•¹ÐÐÌÈ]5…ÍÑ•È(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹½µ¥¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±½µÁ…É¥Í½¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À¤èô(€…ÑÕ…±áÁ±¥¥Ñ…¹½¹¥…±1½…±ÍÍ¥¹µ•¹Ñ)…¸ÀÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰ÍA…Ñ¡1…‰•±Í)…¸ÀÈ…¹¡½Èƒ>À¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰ÍI•ÍÑÉ¥Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰Í9½I…Ý)…¸ÀÈ…¹¡½Èƒ>À¡À¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±M•¹‘±½ÍÕÉ•)…¸ÀÈ…¹¡½Èƒ>À¡À¤(((¼´´½µÁ±•Ñ”Í•±•Ñ•Õ…ÉÕÍ•ÌaQ1dÑ¡”‘¥ÍÑ¥¹Ð)É•Õ±…ÈÁ¡åÍ¥…°É…Ü¥¹ÁÕÑÌ½˜Ñ¡¥Ì½É¥¥¹…°½ÕÉÉ•¹”¸)Q¡”É…É”…ÉÕµ•¹Ð½É‘•ÈÍ•±•Ñ•¥¸Ñ¡”¹•Ü½µÁ¥±•È¥Ì)Ñ¡”Ñ½1¥ÍÐ½É‘•È½˜Ñ¡…ÐÍ•Ð¸Q¡”½É¥¥¹…°Í…µ”½É‘•É•±¥ÍÐ)¥ÌÉ•Ñ…¥¹•¥¸Ñ¡”ÑÉ…”‰•™½É”…¹äÉ•ÁÉ•Í•¹Ñ…Ñ¥Ù”¥Ì¡½Í•¸¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É½µÁ…¹¥½¹ÉÍá…Ñ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡Àé¤¡¡ÀéÃŠ"!É½ÕÀ…¹¡½Èƒ>¤¡”é½Áä¤(€€€€¡¡”é—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM•±•Ñ•‘)…¸ÀÈƒ>¤è(€€€±½‰…±½µÁ…¹¥½¹ÉÌÀ¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤”ô(€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘Õ…É‘=™5•µ‰•É)…¸ÀÈ…¹¡½Èƒ>À¡À¤¹¥¹Ð”¤¹Ñ½1¥ÍÐèõ‰ä(€Í¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É½µÁ…¹¥½¹ÉÍ)…¸ÀÈ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘Õ…É‘=™5•µ‰•É)…¸ÀÈ°(€€€•ÉÑ¥™åM•±•Ñ•‘AÉ¥½ÉÕ…É‘)…¸ÀÈ±…ÑÕ…±1½…±9Õµ•É¥I•¥Á•)…¸ÀÈ±¡”°(€€€•áÁ±¥¥Ñ]¡½±•M¥Ñ•I•¥Á•)…¸ÀÈ±…ÑÕ…±=±‘]¡½±•M¥Ñ•ÑÕ…±I•Õ±…É%¹ÁÕÑÌÐÌÉt((¼´%¹Í•ÉÐ…™Ñ•È…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘Å)…¸ÀÈ¥¸)™É•Í µ…ÍÑ•ÈÝ¥Ñ Á…Ñ¡}…ÑÕ…±}•áÁ½¹•¹Ñ}É½½ÑÌ¹Áä…ÁÁ±¥•¸)M½ÕÉ”µ½¹±ä‘¥É•ÐÑ½­•¹Ì°•á…Ð½É¥¥¹…°…ÑÕ…°­•äÉ…Á ¸)ÑÕ…°Á¡åÍ¥…°ÁÉ¥½ÉEMÕÁÁ½ÉÐ…¹…¹¡½È…É”½É¥¥¹…°•µ¥ÑÑ•È‘…Ñ„¸€´¼()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉáÁ½¹•¹ÑI•…‘%¹½µÁ±•Ñ•)…¸ÀÈ¡Àé¤¡¬é-•ä¤¡ØéI•…¤(€€€€¡¡Àè¡±½‰…±Q…‰±”À¤¹Ñ…‰±”¹…‘µ¥ÍÍ¥‰±”¤¡¡ØéÛŠ"!5…ÍÑ•ÉáÁ½¹•¹ÑI½½ÑI•…¬¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤è(€€€ÛŠ" ¡±½‰…±Q…‰±”À¤¹­•åI•…¬èõ‰ä(€¡…Ù” Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±	É…¹¡Y…±¥‘)…¸ÀÈÀ¡À(€¡…Ù”¡´é…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±	É…¹¡)…¸ÀÈ…Ð¡À(€€€ÍÁ±¥Ð…Ð¡À(€€€ƒ
+Ü•á…Ð¡À¸È(€€€ƒ
+Ü•á…Ð…±Í”¹•±¥´¡À(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘Å)…¸ÀÈÀ¬ À¡´¡9…µ•Ít(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘)…¸ÀÈ(€Í¥µÀm¡Ùt((¼´´Q¡”…ÑÕ…°™…¥±•½±½¹œÅÕ•ÉäÑ½­•¸Ý…ÌÉ•¥ÍÑ•É•¥¸Ñ¡”)±¥Ñ•É…°½µÁ±•Ñ•½É¥¥¹…°­•äÉ•…	=IÑ¡”½Ý¹•ÈÉ…Á ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåI•…‘%¹½µÁ±•Ñ•)…¸ÀÈ¡Àé¤¡¬é-•ä¤(€€€€¡¡Àè¡±½‰…±Q…‰±”À¤¹Ñ…‰±”¹…‘µ¥ÍÍ¥‰±”¤¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤(€€€€¡àé9…Ñ¥Ù•M¥Ñ”4¹Ù…°¤¡¡àéãŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåMÕÁÁ½ÉÑ)…¸ÀÈ¬¤è(€€€€ ¹½…ÉÍ•M¥Ñ”€¡™É½µ9…Ñ¥Ù•M¥Ñ”à¤éI•…§Š" ¡±½‰…±Q…‰±”À¤¹­•åI•…¬èõ‰ä(€¡…Ù” Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±	É…¹¡Y…±¥‘)…¸ÀÈÀ¡À(€¡…Ù”¡´é…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±	É…¹¡)…¸ÀÈ…Ð¡À(€€€ÍÁ±¥Ð…Ð¡À(€€€ƒ
+Ü•á…Ð¡À¸È(€€€ƒ
+Ü•á…Ð…±Í”¹•±¥´¡À(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘Å)…¸ÀÈÀ¬ À¡´¡9…µ•Ít(€¡…Ù”¡Äè ¹½…ÉÍ•M¥Ñ”€¡™É½µ9…Ñ¥Ù•M¥Ñ”à¤éI•…§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåI•…‘Í)…¸ÀÈ¬èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåI•…‘Í)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåI•…‘ÍI½±•)…¸ÀÈ(€€€…ÁÁ±ä1¥ÍÐ¹µ•µ}…ÁÁ•¹‘}±•™Ð(€€€…ÁÁ±ä1¥ÍÐ¹µ•µ}µ…À¹µÁÈ(€€€•á…ÐƒŠ~¡à±‰äÍ¥µÁ„m…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåMÕÁÁ½ÉÑ)…¸ÀÉtÕÍ¥¹œ¡à±É™³Š~¤(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘)…¸ÀÈ(€Í¥µÀm¡Åt((¼´´ÑÕ…°±½…°É•‰½Õ¹ÁÉ½©•Ñ•É…Á ½¹Ñ…¥¹ÌÑ¡”ÑÉÕ”)É•¥ÍÑ•É•½…ÉÍ”ÅÕ•ÉäÑ½­•¸¸9¼•áÑÉ„½Ý¹•È¥¹™•ÉÉ•™É½´)…¸Õ¹É•¥ÍÑ•É•™¥•±½È™É½´Ñ¡”É•ÁÉ•Í•¹Ñ…Ñ¥Ù”Ù…±Õ”¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåAÉ½©•Ñ•‘)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤¡¬é-•ä¤¡àé9…Ñ¥Ù•M¥Ñ”4¹Ù…°¤(€€€€¡¡àéãŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåMÕÁÁ½ÉÑ)…¸ÀÈ¬¤è(€€€ãŠ"!ÁÉ½©•Ñ•‘•½É…Ñ•‘MÕÁÁ½ÉÐ84¹…Õ•MÑ•À¹0¹ÕÑ(€€€€€€¡…ÑÕ…±=±‘±½‰…±=Ý¹•É•½É…Ñ•‘É…Á¡I•…ÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<¹ÕÑ(€€€€€€€€¡±½‰…±Q…‰±”€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¹Ñ…‰±”¹‘•½É…Ñ•¬¤èõ‰ä(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡Àèô¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¸È¸Ä(€ÉÜm…ÑÕ…±áÁ±¥¥ÑI•‰½Õ¹‘I•…‘á…Ñ)…¸ÀÈ5¸M15¸µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<¹ÕÑ±½‰…±=É‘•È(€€€€¡±½‰…±Q…‰±”À¤¡À±…ÑÕ…±=±‘=É‘¥¹…ÉåAÉ½©•Ñ•‘É…Á¡‘…ÁÑ•É}ÍÕÁÁ½ÉÐÐÌÈ°(€€€€¡±½‰…±Q…‰±”À¤¹‘•½É…Ñ•‘á…Ð¡À­t(€¡…Ù” èõ…ÑÕ…±=±‘=É‘¥¹…Éå•½É…Ñ•=Ý¹•É½…ÉÍ•M¥Ñ”ÐÌÈ(€€€€ ¡±½‰…±Q…‰±”À¤¹­•å	…Í”¬¤€ ¡±½‰…±Q…‰±”À¤¹­•åI•…¬¤€ ¡±½‰…±Q…‰±”À¤¹­•åI…Ü¬¤(€€€€ ¡±½‰…±Q…‰±”À¤¹­•å½…ÉÍ”¬¤¹…Õ•MÑ•À¹0€¡™É½µ9…Ñ¥Ù•M¥Ñ”à¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåI•…‘%¹½µÁ±•Ñ•)…¸ÀÈÀ¬¡À¡9…µ•Ìà¡à¤(€Í¥µÁ„ÕÍ¥¹œ ((¼´´Q¡”½É¥¥¹…°½µÁ±•Ñ”É•µ½Ñ”™…¥±ÕÉ”…ÉÉ¥•Ì„É•…°)µ…¹‘…Ñ½Éä½Ý¹•È¥¸ÁÉ•¥Í•±äÑ¡¥ÌÍ•±•Ñ•±½…°½µÁ½¹•¹Ð¸)%Ð¥Ì¹½Ð…¸¥¹‘•Á•¹‘•¹ÐÍµ…±°µ…Ñ¥Ù¥Ñä‰…•Ù•¹Ð¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ…¥±•‘1½…±=Ý¹•É)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤¡¡ÈèÃŠ&‘È¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤(€€€€¡¡°é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ1•¹Ñ¡±¥¥‰±•)…¸ÀÈ¬õÑÉÕ”¤(€€€€¡¡˜é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑM¡½ÉÑ)…¸ÀÈ¬õ™…±Í”¤è(€€€ƒŠ"¿Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ì±QÉÕ”èõ‰ä(€½‰Ñ…¥¸ƒŠ~¡Ì±à±¡Ì±¡ãŠ~¤èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ…¥±•‘=Ý¹•É)…¸ÀÈ¬¡°¡˜(€É•™¥¹”ƒŠ~ ¡…ÑÕ…±½ÉÉ•Ñ•‘M••‘Õ±±=Ý¹•É)…¸ÀÈÍ¥Ñ•ÌÈÌ¤¹Ù…°°ý|±ÑÉ¥Ù¥…³Š~¤(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ(€…ÁÁ±ä…ÑÕ…±½ÉÉ•Ñ•‘A½ÍÑM••‘Q½Õ¡=Ý¹•É)…¸ÀÈ(€€€Í¥Ñ•ÌÈµÕ±Ð-Í•Ð<¹…Õ•MÑ•À¹0¹ÕÑ||¬(€€€€¡‰äÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•‰½Õ¹‘5•µ‰•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ítì•á…Ð¡¬¤(€€€Ìà¡Ì|¡È(€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåAÉ½©•Ñ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì¡9…µ•Ì¬à(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåMÕÁÁ½ÉÑ)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåMÕÁÁ½ÉÑI½±•)…¸ÀÈ(€•á…Ð¥¹Í•Ð¹µ•µ}Õ¹¥½¹}±•™Ð|€¡¥¹Í•Ð¹µ•µ}Õ¹¥½¹}±•™Ð|€¡¥¹Í•Ð¹µ•µ}Õ¹¥½¹}±•™Ð|(€€€€¡¥¹Í•Ð¹µ•µ}Õ¹¥½¹}±•™Ð|€¡¥¹Í•Ð¹µ•µ}Õ¹¥½¹}±•™Ð|€¡¥¹Í•Ð¹µ•µ}Õ¹¥½¹}±•™Ð|¡à¤¤¤¤¤((¼´´½È…¸½É‘¥¹…Éä±½¹œµ•µ‰•È½˜…¸½Ý¹•Èµ™É•”½µÁ½¹•¹Ð°)Ñ¡”ÑÉÕ”É•¥ÍÑ•É•½ÕÑÁÕÐ	…¡X¤ÅÕ•Éä¥Ì¹••ÍÍ…É¥±ä±•…È¸)9¼•áÑÉ„µÕ±Ñ¥Á±¥…Ñ¥Ù”¹Õµ•É¥…°½½™…Ñ½È¥Ì¥¹ÑÉ½‘Õ•¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½¹A½ÍÑI…Ý½½‘)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤¡¡ÈèÃŠ&‘È¤(€€€€¡¡™É•”é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ì÷Š"¤(€€€€¡¡	…é	…‘M•±•Ñ•õ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…Ý	…‘M¥Ñ•Í)…¸ÀÈ¤(€€€€¡¡M¥Ñ•ÌëŠ"ÌÀéM••±Í¥Ñ•ÌÌÀõÍ••‘M¥Ñ•ÍÑÕ…°€¡Í••‘%Í¼ÌÀ¤¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤¡ÄÀéI•¥ÍÑ•É•‘…”4¹Ù…°¤(€€€€¡¡ÄéÑ½9…Ñ¥Ù•M¥Ñ”€¡aÍ••¹àÄÀ§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ1½¹½½‘EÕ•ÉåI½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤¤è(€€€¡½É€¡aÍ••¹½…ÉÍ•É½ÕÀÄÀ§Š&‘Ø¹ÑŒèõ‰ä(€‰å}½¹ÑÉ„„¡ˆ(€½‰Ñ…¥¸ƒŠ~¡Ì±¡ÏŠ~¤èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…Ý	…‘M••‘)…¸ÀÈ¡	…¡M¥Ñ•ÌÄÀ¡ˆ(€±•ÐàèõÑ½9…Ñ¥Ù•M¥Ñ”€¡aÍ••¹àÄÀ¤(€¡…Ù”¡àéãŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåMÕÁÁ½ÉÑ)…¸ÀÈ¬èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåMÕÁÁ½ÉÑ)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåMÕÁÁ½ÉÑI½±•)…¸ÀÈ(€€€•á…Ð¥¹Í•Ð¹µ•µ}Õ¹¥½¹}±•™Ð|€¡¥¹Í•Ð¹µ•µ}Õ¹¥½¹}±•™Ð|€¡¥¹Í•Ð¹µ•µ}Õ¹¥½¹}±•™Ð|(€€€€€€¡¥¹Í•Ð¹µ•µ}Õ¹¥½¹}±•™Ð|€¡¥¹Í•Ð¹µ•µ}Õ¹¥½¹}É¥¡Ð|¡Ä¤¤¤¤(€¡…Ù”¡¨èõ…ÑÕ…±½ÉÉ•Ñ•‘A½ÍÑM••‘Q½Õ¡=Ý¹•É)…¸ÀÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<¹…Õ•MÑ•À¹0¹ÕÑ(€€€€¡±½‰…±Q…‰±”€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¹Ñ…‰±”¹‘•½É…Ñ•(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•‰½Õ¹‘½µÁ½¹•¹Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì¤¬(€€€€¡‰äÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•‰½Õ¹‘5•µ‰•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ítì•á…Ð¡¬¤(€€€Ìà¡Ì€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåAÉ½©•Ñ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì¡9…µ•Ì¬à¡à¤¡È(€¡…¹”€¡…ÑÕ…±½ÉÉ•Ñ•‘M••‘Õ±±=Ý¹•É)…¸ÀÈÍ¥Ñ•ÌÈÌ¤¹Ù…³Š" (€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ì…Ð¡¨(€Í¥µÁ„m¡™É••tÕÍ¥¹œ¡¨((¼´´	½Ñ •¹‘Á½¥¹ÐÁ…É•¹ÑÌ½˜•… ÑÉÕ”½µÁ±•Ñ”™¥¹”É½±”)É•…¡…Ù”‰••¸¥¹±Õ‘•¥¸Ñ¡”Í…µ”Í•±•Ñ•­•äÅÕ•Éä¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ¥¹•¹‘Á½¥¹ÑÍ%¹EÕ•Éå)…¸ÀÈ¡¬é-•ä¤¡”é1¥¹¬8¹Ù…°¤(€€€€¡¡”é—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑÕ±±¥¹•I½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤¤è(€€€¹…Ñ¥Ù••¹Ñ•É•‘A…É•¹Ð€¡´èõ4¹Ù…°¤¹…Õ•MÑ•À¹0”¸ÇŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåMÕÁÁ½ÉÑ)…¸ÀÈ¯Š"œ(€€€¹…Ñ¥Ù••¹Ñ•É•‘A…É•¹Ð€¡´èõ4¹Ù…°¤¹…Õ•MÑ•À¹0€¡…‘Ù…¹””¸Ä”¸È§Š" (€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåMÕÁÁ½ÉÑ)…¸ÀÈ¬èõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåMÕÁÁ½ÉÑ)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåMÕÁÁ½ÉÑI½±•)…¸ÀÈ(€•á…ÐƒŠ~¡¥¹Í•Ð¹µ•µ}Õ¹¥½¹}É¥¡Ð|€¡¥¹Í•Ð¹µ•µ}‰¥U¹¥½¸¹µÁÈƒŠ~¡”±¡”±‰äÍ¥µÃŠ~¤¤°(€€€¥¹Í•Ð¹µ•µ}Õ¹¥½¹}É¥¡Ð|€¡¥¹Í•Ð¹µ•µ}‰¥U¹¥½¸¹µÁÈƒŠ~¡”±¡”±‰äÍ¥µÃŠ~¤§Š~¤((¼´´Q¡¥Ì¥ÌÑ¡”•á…Ð½É¥¥¹…°™É½é•¸‰¥Ð°•Ù…±Õ…Ñ•½¸•Ù•Éä)…ÑÕ…°É•ÅÕ¥É•™¥¹”±¥¹¬½˜…¸½Ý¹•Èµ™É•”Á½ÍÐµ•µ‰•È¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ=Ý¹•ÉÉ••9½É½é•¹)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤¡¡ÈèÃŠ&‘È¤(€€€€¡¡™É•”é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ì÷Š"¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤¡”é1¥¹¬8¹Ù…°¤(€€€€¡¡”é—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑÕ±±¥¹•I½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤¤è(€€€…ÑÕ…±É½é•¹1¥¹¬Í¥Ñ•Ì¹…Õ•MÑ•À¹0ÈQÉ•””õ™…±Í”èõ‰ä(€¡…Ù”¡Äèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ¥¹•¹‘Á½¥¹ÑÍ%¹EÕ•Éå)…¸ÀÈ¬”¡”(€•á…Ð…ÑÕ…±½ÉÉ•Ñ•‘A½ÍÑ=Ý¹•ÉÉ••9½É½é•¹)…¸ÀÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<¹…Õ•MÑ•À¹0¹ÕÑ(€€€€¡±½‰…±Q…‰±”€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¹Ñ…‰±”¹‘•½É…Ñ•(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•‰½Õ¹‘½µÁ½¹•¹Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì¤¡™É•”¬(€€€€¡‰äÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•‰½Õ¹‘5•µ‰•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ítì•á…Ð¡¬¤”QÉ•”¡È(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåAÉ½©•Ñ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì¡9…µ•Ì¬|¡Ä¸Ä¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåAÉ½©•Ñ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì¡9…µ•Ì¬|¡Ä¸È¤((¼´´Q¡”…ÍÍ¥¹••¹Ñ•É•±¥¹¬‰•±½¹ÌÑ¼¥ÑÌÑÉÕ”ÁÉ½©•Ñ•)¹…Ñ¥Ù”Á…É•¹Ð…¹¡½È°¹½ÐÑ¡”‘¥ÍÁ±…•Õ¹•¹Ñ•É•ÕÐ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•¹Ñ•É•‘ÍÍ¥¹•‘¹¡½É)…¸ÀÈ¡”é1¥¹¬8¹Ù…°¤(€€€€¡¡¹è¡Í¥Ñ•ÅÕ¥Ø8É•¥½¹ÕÑ”¸Ä§Š"!…ÑÕ…±5¥‘1¥¹­¹‘M¥Ñ•ÌÐÌÈ(€€€€€€¡Í¥Ñ•ÅÕ¥Ø8É•¥½¹ÕÑ”¸Ä±”¸È¤¤è(€€€¹…Ñ¥Ù••¹Ñ•É•‘A…É•¹Ð€¡´èõ4¹Ù…°¤¹…Õ•MÑ•À¹0”¸ÇŠ" (€€€€€…ÑÕ…±5%=Ý¹•É‘©…•¹åAÉ½©•Ñ¥½¸ÐÌÈ€¡4èõ4¤¹…Õ•MÑ•À¹0É•¥½¹ÕÑ(€€€€€€€€¡Í¥Ñ•ÅÕ¥Ø8É•¥½¹ÕÑ”¸Ä±”¸È¤èõ‰ä(€±…ÍÍ¥…°(€Õ¹™½±…ÑÕ…±5%=Ý¹•É‘©…•¹åAÉ½©•Ñ¥½¸ÐÌÈ…ÑÕ…±5%=Ý¹•É‘©…•¹åM¥Ñ”ÐÌÈ(€…ÁÁ±ä¥¹Í•Ð¹µ•µ}¥µ…”¹µÁÈ(€•á…ÐƒŠ~¡Í¥Ñ•ÅÕ¥Ø8É•¥½¹ÕÑ”¸Ä±¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÁÈƒŠ~¡¥¹Í•Ð¹µ•µ}Õ¹¥Ø|±=È¹¥¹°¡¹“Š~¤°(€€€‰äÉÜmÅÕ¥Ø¹Íåµµ}…ÁÁ±å}…ÁÁ±åwŠ~¤((¼´´=Ý¹•Èµ™É•”½µÁ±•Ñ”Á½ÍÐ±¥¹¬±¥•Ì½ÕÑÍ¥‘”Ñ¡”…ÑÕ…°)‘•±…É•É•Á…¥Èµ…Í¬¸Q¡”½¹”½É¥¥¹…°±¥¹¬µÍÑ…ÉÐµ•µ‰•ÉÍ¡¥À)É••¥ÁÐ¥Ì•½µ•ÑÉ¥Œ€¡™É½´…ÑÕ…±5¥‘1¥¹­¹‘M¥Ñ•ÌÐÌÈ¤°¹½Ð„)¹Õµ•É¥…°™¥•±½È„¡½¥”½˜…¹½Ñ¡•È½Ý¹•È¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ=Ý¹•ÉÉ••=ÕÑÍ¥‘•ÍÍ¥¹•‘)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤¡¡ÈéÈô¡‰I•¥½¸ëŠt¤¤(€€€€¡¡M¥Ñ•ÌëŠ"ÌÀéM••±Í¥Ñ•ÌÌÀõÍ••‘M¥Ñ•ÍÑÕ…°€¡Í••‘%Í¼ÌÀ¤¤(€€€€¡¡ÍÍ¥¹•é…ÍÍ¥¹•õ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ¥¹•‘É½µ•±…É•‘)…¸ÀÈÍ••‘%Í¼¤(€€€€¡¡™É•”é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ì÷Š"¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤¡”é1¥¹¬8¹Ù…°¤(€€€€¡¡”é—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑÕ±±¥¹•I½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤¤(€€€€¡¡¹è¡Í¥Ñ•ÅÕ¥Ø8É•¥½¹ÕÑ”¸Ä§Š"!…ÑÕ…±5¥‘1¥¹­¹‘M¥Ñ•ÌÐÌÈ(€€€€€€¡Í¥Ñ•ÅÕ¥Ø8É•¥½¹ÕÑ”¸Ä±”¸È¤¤è(€€€—Š"%…ÍÍ¥¹•èõ‰ä(€ÉÜm¡ÍÍ¥¹•±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ¥¹•‘É½µ•±…É•‘5•µ)…¸ÀÈÍ••‘%Í½t(€…ÁÁ±ä…ÑÕ…±½ÉÉ•Ñ•‘A½ÍÑ=Ý¹•ÉÉ••=ÕÑÍ¥‘••±…É•‘)…¸ÀÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<¹…Õ•MÑ•À¹0¹ÕÑ(€€€€¡±½‰…±Q…‰±”€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¹Ñ…‰±”¹‘•½É…Ñ•(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•‰½Õ¹‘½µÁ½¹•¹Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì¤‘•±…É•‘MÑ•¹¥°(€€€€¡…ÑÕ…±5%=Ý¹•É‘©…•¹åAÉ½©•Ñ¥½¸ÐÌÈ€¡4èõ4¤¹…Õ•MÑ•À¹0É•¥½¹ÕÑ¤(€€€€¡™Õ¸Ì˜¡˜ôù‰äÉÜm¡Étì•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•±…É•‘A…‘½Ù•É)…¸ÀÈ¡M¥Ñ•ÌÌ˜¡˜¤(€€€¡™É•”¬€¡‰äÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•‰½Õ¹‘5•µ‰•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ítì•á…Ð¡¬¤(€€€|€¡¹…Ñ¥Ù••¹Ñ•É•‘A…É•¹Ð€¡´èõ4¹Ù…°¤¹…Õ•MÑ•À¹0”¸Ä¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•¹Ñ•É•‘ÍÍ¥¹•‘¹¡½É)…¸ÀÈ”¡¹¤(€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑEÕ•ÉåAÉ½©•Ñ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì¡9…µ•Ì¬|(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ¥¹•¹‘Á½¥¹ÑÍ%¹EÕ•Éå)…¸ÀÈ¬”¡”¤¸Ä((¼´´=¸Ñ¡”…ÑÕ…°½µÁ±•Ñ”½Ý¹•Èµ™É•”™¥¹”™½½ÑÁÉ¥¹ÐÑ¡”)µ…Í­•¡å‰É¥¡…ÌÑ¡”½É¥¥¹…°É…Üµ½±Õµ¸Ù…±Õ”°•Ù•¸½ÕÑÍ¥‘”)Ñ¡”±¥ÁÁ¥¹œÁ±…Ñ•…Ô¸=¹”µÕÍÐ¹½ÐÉ•Á±…”¥Ð‰äT½¸…¸)…É‰¥ÑÉ…Éä…ÕÍÍ¥…¸Í…µÁ±”èÑ¡”…ÑÕ…°±¥ÀÉ•µ…¥¹Ì¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ=Ý¹•ÉÉ••5…Í­•‘I…Ý½±Õµ¹)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤¡¡ÈéÈô¡‰I•¥½¸ëŠt¤¤(€€€€¡¡M¥Ñ•ÌëŠ"ÌÀéM••±Í¥Ñ•ÌÌÀõÍ••‘M¥Ñ•ÍÑÕ…°€¡Í••‘%Í¼ÌÀ¤¤(€€€€¡¡ÍÍ¥¹•é…ÍÍ¥¹•õ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ¥¹•‘É½µ•±…É•‘)…¸ÀÈÍ••‘%Í¼¤(€€€€¡¡™É•”é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ì÷Š"¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤¡”é1¥¹¬8¹Ù…°¤(€€€€¡¡½µÁ±•Ñ”é½µÁ±•Ñ•¥¹•I•…À—Š*…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑÕ±±¥¹•I½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤¤(€€€€¡¡¹ëŠ"³Š"!½µÁ±•Ñ•¥¹•I•…À”°¡Í¥Ñ•ÅÕ¥Ø8É•¥½¹ÕÑ°¸Ä§Š" (€€€€€…ÑÕ…±5¥‘1¥¹­¹‘M¥Ñ•ÌÐÌÈ€¡Í¥Ñ•ÅÕ¥Ø8É•¥½¹ÕÑ°¸Ä±°¸È¤¤(€€€€¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤è(€€€µ…Í­É½é•¹¥¹”¹…Õ•MÑ•À¹0UÌ€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤(€€€€€€¡YÏ>…¹¡½Èƒ>è¤…ÍÍ¥¹•ÀÀƒ>”ô(€€€É…Ý½±Õµ¸¹…Õ•MÑ•À¹0UÌ€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤ÀÀƒ>”èõ‰ä(€±•ÐTèô¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è(€¡…Ù” èõµ…Í­É½é•¹}±¥¹­}É•…‘}•Ä¹…Õ•MÑ•À¹0UÌUÌTT€¡YÏ>…¹¡½Èƒ>è¤T(€€€…ÍÍ¥¹•ÀÀƒ>”€¡™Õ¸||ôùÉ™°¤(€€€€¡™Õ¸°¡°¡„ôù…±Í”¹•±¥´€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ=Ý¹•ÉÉ••=ÕÑÍ¥‘•ÍÍ¥¹•‘)…¸ÀÈ(€€€€€…¹¡½Èƒ>±Ì¡9…µ•Ì¡È¡M¥Ñ•Ì¡ÍÍ¥¹•¡™É•”¬¡¬°€¡¡½µÁ±•Ñ”¡°¤€¡¡¹°¡°¤¡„¤¤É™°(€ÉÜm¡t(€¡…Ù”¡Ôé™É½é•¹!å‰É¥…ÍÍ¥¹•TTõTèõ‰ä(€€€™Õ¹•áÐ°(€€€‰å}…Í•Ì¡ é³Š"!…ÍÍ¥¹•€ðìøÍ¥µÀm™É½é•¹!å‰É¥±¡¡t(€ÉÜmµ…Í­É½é•¹¥¹”±¡Ô±½µµ½¹¥¹•}•á…Ñt(€É™°((¼´´%¸Ñ¡”Í…µ”•¹Õ¥¹”Í½ÕÉ”Ñ¡”½ÉÉ•ÍÁ½¹‘¥¹œ•¹Ñ•É•)±¥¹¬¡…Ì¹¼É•¥½¹…°½É‘¥¹…°ì¹¼É•Á…¥È™¥•±½ÈÉ•¥½¸¡¥Ð)…¸‰”¡½Í•¸¥¹‘•Á•¹‘•¹Ñ±ä½˜Ñ¡”…ÑÕ…°¹…Ñ¥Ù”µ…Í¬¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=ÕÑÍ¥‘•ÍÍ¥¹•‘9½I•¥½¹)…¸ÀÈ¡”é1¥¹¬8¹Ù…°¤(€€€€¡¡ÍÍ¥¹•é…ÍÍ¥¹•õ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ¥¹•‘É½µ•±…É•‘)…¸ÀÈÍ••‘%Í¼¤(€€€€¡¡I•¥½¸éÉ•¥½¹=˜õ•¹•É…Ñ•‘I•¥½¹=˜¤¡¡”é—Š"%…ÍÍ¥¹•¤è(€€€É•¥½¹=˜€¡Í¥Ñ•ÅÕ¥Ø8É•¥½¹ÕÑ”¸Ä±”¸È¤õ¹½¹”èõ‰ä(€¡…Ù”¡•°è¡Í¥Ñ•ÅÕ¥Ø8É•¥½¹ÕÑ”¸Ä±”¸È§Š"%•±…É•èõ‰ä(€€€¥¹ÑÉ¼ (€€€…ÁÁ±ä¡”(€€€ÉÜm¡ÍÍ¥¹•±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ¥¹•‘É½µ•±…É•‘5•µ)…¸ÀÈÍ••‘%Í½t(€€€•á…Ð (€ÉÜm¡I•¥½¹t(€¡…Ù”¡¹½¹”é…ÑÕ…±½ÉÉ•Ñ•‘=Ý¹•ÉI•¥½¹=™)…¸ÀÈÍ¥Ñ•Ì‰I•¥½¸€¡¥¹Í•Ð¹Õ¹¥Øé¥¹Í•ÐM••¤(€€€‘•±…É•‘MÑ•¹¥°É•¥½¹=É‘•È€¡Í¥Ñ•ÅÕ¥Ø8É•¥½¹ÕÑ”¸Ä±”¸È¤õ¹½¹”èô(€€€€€€¡…ÑÕ…±½ÉÉ•Ñ•‘=Ý¹•ÉI•¥½¹=™9½¹•)…¸ÀÈÍ¥Ñ•Ì‰I•¥½¸€¡¥¹Í•Ð¹Õ¹¥Øé¥¹Í•ÐM••¤(€€€€€€€‘•±…É•‘MÑ•¹¥°É•¥½¹=É‘•È|¤¹µÁÈ¡•°(€Í¥µÀm¡¹½¹•t()±½…°¹½Ñ…Ñ¥½¸€‰àˆ€ôøÑÕ…±MÑ…•áÁ½¹•¹Ñ-•ä5¸¹Í¡…Á”M15¸¹Í¡…Á”)±½…°¹½Ñ…Ñ¥½¸€‰½Áå-•äˆ”¤€ôø…ÑÕ…±%¹½µ¥¹½Áå-•äµÕ±Ð	Í•Ð-Í•Ð<”¤)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉAÉ¥½ÉI½½ÑÑÕ…±MÕÁÁ½ÉÑ)…¸ÀÈ¡”é¤¡¤é¥¸¡µÕ±Ð€ ¹¥¹°”¤¤¤è(€€€ÁÉ¥½É¹¡½È—Š"!±½‰…±=É¥¥¹…±MÕÁÁ½ÉÐ€¡½Áå-•ä€ ¹¥¹°”¤¤¤€ ¤èõ‰ä(€Í¥µÁ„m…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=É¥¥¹…±MÕÁÁ½ÉÑ)…¸ÀÈ±…ÑÕ…±%¹½µ¥¹½Áå-•åtÕÍ¥¹œ(€€€ÁÉ¥½É¹¡½É5•´”€¡9…Ð¹é•É½}±Ñ}½™}±Ð¤¹¥Í1Ð¤()±½…°¹½Ñ…Ñ¥½¸€‰É½½Ñ½µÁÉ…Á ˆÀ€ôø(€…ÑÕ…±AÉ½©•Ñ•‘•½É…Ñ•‘½µÁ½¹•¹ÑÌ84¹…Õ•MÑ•À¹0¹ÕÑ(€€€€¡™Õ¸¬ôù…ÑÕ…±=±‘=É‘¥¹…ÉåAÉ½©•Ñ•‘É…Á¡‘…ÁÑ•ÈÐÌÈ¹ÕÑ€ ¡±½‰…±Q…‰±”À¤¹Ñ…‰±”¹‘•½É…Ñ•¬¤¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM…µ•áÁ½¹•¹Ñ½Áå)½¥¹)…¸ÀÈ¡Àé¤(€€€€¡¡Àè¡±½‰…±Q…‰±”À¤¹Ñ…‰±”¹…‘µ¥ÍÍ¥‰±”¤¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤(€€€€¡”éà¤¡¤¨é¥¸¡µÕ±Ð”¤¤è(€€€€¡É½½Ñ½µÁÉ…Á À¤¹I•…¡…‰±”€¡½Áå-•ä”¤¤€¡½Áå-•ä”¨¤èõ‰ä(€±…ÍÍ¥…°(€…Í•Ì”Ý¥Ñ (€ð¥¹°”ôø(€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ±½‰…±M¡…É•‘¥¹•M¥Ñ•)…¸ÀÈ5¸M15¸µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<(€€€€€¹…Õ•MÑ•À¹0¹ÕÑ±½‰…±=É‘•È€¡±½‰…±Q…‰±”À¤¡À||€¡ÁÉ¥½É¹¡½È”¤(€€€ƒ
+Ü•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉáÁ½¹•¹ÑI•…‘%¹½µÁ±•Ñ•)…¸ÀÈÀ||¡À(€€€€€€€€¡‰äÍ¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉáÁ½¹•¹ÑI½½Ñ)…¸ÀÈ±…ÑÕ…±%¹½µ¥¹½Áå-•åt¤¡9…µ•Ì(€€€ƒ
+Ü•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉáÁ½¹•¹ÑI•…‘%¹½µÁ±•Ñ•)…¸ÀÈÀ||¡À(€€€€€€€€¡‰äÍ¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉáÁ½¹•¹ÑI½½Ñ)…¸ÀÈ±…ÑÕ…±%¹½µ¥¹½Áå-•åt¤¡9…µ•Ì(€ð¥¹È”ôø(€€€…Í•Ì”Ý¥Ñ (€€€ð¥¹°ôø(€€€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ±½‰…±M¡…É•‘½…ÉÍ•M¥Ñ•)…¸ÀÈ5¸M15¸µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<(€€€€€€€¹…Õ•MÑ•À¹0¹ÕÑ±½‰…±=É‘•È€¡±½‰…±Q…‰±”À¤¡À||¸Ä¸Ä(€€€€€ƒ
+Ü•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉáÁ½¹•¹ÑI•…‘%¹½µÁ±•Ñ•)…¸ÀÈÀ||¡À(€€€€€€€€€€¡‰äÍ¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉáÁ½¹•¹ÑI½½Ñ)…¸ÀÈ±…ÑÕ…±%¹½µ¥¹½Áå-•åt¤¡9…µ•Ì(€€€€€ƒ
+Ü•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉáÁ½¹•¹ÑI•…‘%¹½µÁ±•Ñ•)…¸ÀÈÀ||¡À(€€€€€€€€€€¡‰äÍ¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉáÁ½¹•¹ÑI½½Ñ)…¸ÀÈ±…ÑÕ…±%¹½µ¥¹½Áå-•åt¤¡9…µ•Ì(€€€ð¥¹ÈÌôø(€€€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ±½‰…±M¡…É•‘½…ÉÍ•M¥Ñ•)…¸ÀÈ5¸M15¸µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<(€€€€€€€¹…Õ•MÑ•À¹0¹ÕÑ±½‰…±=É‘•È€¡±½‰…±Q…‰±”À¤¡À||Ì¸Ä¸Ä(€€€€€ƒ
+Ü•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉáÁ½¹•¹ÑI•…‘%¹½µÁ±•Ñ•)…¸ÀÈÀ||¡À(€€€€€€€€€€¡‰äÍ¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉáÁ½¹•¹ÑI½½Ñ)…¸ÀÈ±…ÑÕ…±%¹½µ¥¹½Áå-•åt¤¡9…µ•Ì(€€€€€ƒ
+Ü•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉáÁ½¹•¹ÑI•…‘%¹½µÁ±•Ñ•)…¸ÀÈÀ||¡À(€€€€€€€€€€¡‰äÍ¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉáÁ½¹•¹ÑI½½Ñ)…¸ÀÈ±…ÑÕ…±%¹½µ¥¹½Áå-•åt¤¡9…µ•Ì()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉáÁ½¹•¹Ñ±±=Éi•É½)…¸ÀÈ¡Àé¤(€€€€¡¡Àè¡±½‰…±Q…‰±”À¤¹Ñ…‰±”¹…‘µ¥ÍÍ¥‰±”¤¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤(€€€€¡…¹¡½Èé-•ä¤¡”éà¤¡¤¨é¥¸¡µÕ±Ð”¤¤è(€€€½Áå-•ä”§Š"!…ÑÕ…±áÁ±¥¥Ñ±½‰…±½µÁ½¹•¹Ñ-•åÍ)…¸ÀÈ5¸M15¸µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<(€€€€€€€¹…Õ•MÑ•À¹0¹ÕÑ±½‰…±=É‘•È€¡±½‰…±Q…‰±”À¤…¹¡½ÈƒŠP(€€€€€½Áå-•ä”«Š"!…ÑÕ…±áÁ±¥¥Ñ±½‰…±½µÁ½¹•¹Ñ-•åÍ)…¸ÀÈ5¸M15¸µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<(€€€€€€€¹…Õ•MÑ•À¹0¹ÕÑ±½‰…±=É‘•È€¡±½‰…±Q…‰±”À¤…¹¡½Èèõ‰ä(€¡…Ù” èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM…µ•áÁ½¹•¹Ñ½Áå)½¥¹)…¸ÀÈÀ¡À¡9…µ•Ì”¤¨(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ±½‰…±½µÁ½¹•¹Ñ-•åÍ)…¸ÀÈ…ÑÕ…±=±‘1…Ñ•É	É…¹¡½µÁ½¹•¹ÐÐÌÈ…ÑÕ…±A¡åÍ¥…±½µÁ½¹•¹Ñ=˜(€ÉÜm…ÑÕ…±M•±•Ñ•‘…Í½µÁ½¹•¹Ñ}µ•´±…ÑÕ…±M•±•Ñ•‘…Í½µÁ½¹•¹Ñ}µ•µt(€•á…ÐƒŠ~¡™Õ¸¡¤ôù¡¤¹ÑÉ…¹Ì ±™Õ¸¡¨ôù¡¨¹ÑÉ…¹Ì ¹Íåµ·Š~¤((¼´½¹Í•ÅÕ•¹Ñ±äÑ¡”•á¥ÍÑ¥¹œ…ÑÕ…±%¹½µ¥¹½Õ¹ÑÐ¡…Ì…±°µ½Èµé•É¼)Ù…±Õ”…¹Ñ¡”…ÑÕ…°½µÁ±•Ñ”™¥ÉÍÐ•áÁ½¹•¹Ð‘¥Ù¥Í½ÈÁÉ½‘ÕÐ¥Ì)•á…Ñ±äÑ¡”±½‰…°™…Ñ½É¥…°¸%¸Ñ¡”ÁÉ½©•Ñ•Ñ•É´1½…±¥Ø°)Ñ¡”±½…°½É‘•É•µ­•ä½Õ¹Ð…É••ÌÝ¥Ñ …ÑÕ…±%¹½µ¥¹½Õ¹ÑÐ)‰•…ÕÍ”±½‰…±=É‘•È¹9½‘ÕÀ…¹¡±°¥Ù”•á…Ñ±ä½¹”Í•±•Ñ•­•ä)™½È•Ù•Éäµ•µ‰•È½˜Ñ¡”…ÑÕ…°ÑåÁ”½˜•áÁ½¹•¹Ð½Á¥•Ì½˜”¸)¼¹½Ð¥µÁ½ÉÐ„Í•½¹™…Ñ½É¥…°½È½ÕÑ•È•µ‰•‘‘¥¹œµÕ±Ñ¥Á±¥¥Ñä¸(´¼((¼´´•¹Õ¥¹”ÁÉ•Ù¥½ÕÌ½µÁ±•Ñ”É½ÕÁ•½,…À…™Ñ•ÈÑ¡”)½É¥¥¹…°¡É½¹½±½¥…°…¹•±±…Ñ¥½¸½™¥Ð¸Q¡¥Ì¥Ì‘¥ÍÑ¥¹Ð)™É½´Á½Í¥Ñ¥Ù”ÍÕ´½˜¥¹‘¥Ù¥‘Õ…°•µ¥ÑÑ•DÁ…Ñ ÁÉ¥•ÌèÑ¡”)±…ÑÑ•È…¸‰”ÍÑÉ¥Ñ±ä±…É•È°•Ù•¸‰ä…É‰¥ÑÉ…Éä™…Ñ½È¸)‘½ÁÐÑ¡”…ÑÕ…°Á¡åÍ¥…°™¥ÑÑ•É½ÕÁ•…À	=IÕÉÉ•¹Ð)ÍÑ•À°ÁÉ•Í•ÉÙ¥¹œÑ¡”±¥Ñ•É…°ÁÉ•Ù¥½ÕÌ™Õ±°Í¥¹•@Í½ÕÉ”¸€´¼)Ù…É¥…‰±”€¡ÁÉ¥½ÉÉ½ÕÁ•‘AÉ¥”é½¹™¥œ8¹Ù…³ŠIŠ*U/ŠI¥¹Í•Ð5…É¯ŠI	ÏŠKŠt¤)Ù…É¥…‰±”€¡ÁÉ¥½ÉÉ½ÕÁ•‘AÉ¥•	½Õ¹ëŠ"T”$°(€ƒŠY…ÑÕ…±=±‘µ¥ÑÑ•‘I½±•½•™™¥¥•¹ÐÐÌÈ€¡@T¤”$Š[Š&‘ÁÉ¥½ÉÉ½ÕÁ•‘AÉ¥”T”$¤()‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É™™•Ñ¥Ù•AÉ¥½ÉAÉ¥•)…¸ÀÈ¡Té½¹™¥œ8¹Ù…°¤¡”éŠ*U,¤¡$é¥¹Í•Ð5…É¬¤¡é	Ì¤ëŠtèô(€µ¥¸€¡…ÑÕ…±=±‘µ¥ÑÑ•‘I½±•AÉ¥”ÐÌÈ€¡@T¤”$¤€¡ÁÉ¥½ÉÉ½ÕÁ•‘AÉ¥”T”$¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É™™•Ñ¥Ù•AÉ¥½ÉAÉ¥•	½Õ¹‘)…¸ÀÈ¡Té½¹™¥œ8¹Ù…°¤¡”éŠ*U,¤¡$é¥¹Í•Ð5…É¬¤¡é	Ì¤è(€€€ƒŠY…ÑÕ…±=±‘µ¥ÑÑ•‘I½±•½•™™¥¥•¹ÐÐÌÈ€¡@T¤”$Š[Š&(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É™™•Ñ¥Ù•AÉ¥½ÉAÉ¥•)…¸ÀÈT”$èô(€±•}µ¥¸€¡…ÑÕ…±=±‘µ¥ÑÑ•‘I½±•½•™™¥¥•¹Ñ}ÁÉ¥”ÐÌÈ€¡@T¤”$¤€¡ÁÉ¥½ÉÉ½ÕÁ•‘AÉ¥•	½Õ¹T”$¤((¼´´A½Í¥Ñ¥Ù”ÁÉ¥½ÈÉ½±”•¹Ù•±½Á”½¸Ñ¡”±¥Ñ•É…°Í…µ”±…ÍÌ)É…Ü™¥•±¸ÑÕ…°ÁÉ¥½È•µ¥ÑÑ•½ÕÉÉ•¹”ÍÕµÌ°¹½Ð„¹•Ü)½•™™¥¥•¹Ð½É…±”½È„¹½É´•Ù…±Õ…Ñ•…ÐÍ½µ”Õ¹É•±…Ñ•T¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•Ñ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€£>¡…Éé1¥¹¬8¹Ù…³ŠKŠwŠKŠt¤¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤è(€€€ÑÕ…±=±‘½µÁ½¹•¹Ñ%¹¡•É¥Ñ•‘I½±”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±ÓŠI¥¹Í•Ð5…É¯ŠI	ÏŠKŠt€èô(€±•Ðèõ>…¹¡½Èƒ>(€±•ÐHèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì(€™Õ¸É½±”$ôùµ…Ñ É½±”Ý¥Ñ (€€€ð€¹¥¹°”ôù¥˜…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½ÐÌÈ€¡¹É…Ý9…Ñ¥Ù”è¤Ø¹Ð€¡H¹MÕÁÁ½ÉÐ”¤õÑÉÕ—Š"œ(€€€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈƒ>¡…É€¡H¹¡…É”¤ëŠ&€ÀÑ¡•¸(€€€€€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É™™•Ñ¥Ù•AÉ¥½ÉAÉ¥•)…¸ÀÈ€¡¹É…Ý9…Ñ¥Ù”è¤€ ¹¥¹°”¹Ù…°¤$(€€€€€€€•±Í”€À(€€€ð€¹¥¹È€ ¹¥¹°|¤ôù¥˜$÷Š"ƒŠ"œ÷Š"Ñ¡•¸€Ä•±Í”€À(€€€ð€¹¥¹È€ ¹¥¹ÈÄ¤ôù¥˜…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½ÐÌÈ€¡¹É…Ý9…Ñ¥Ù”è¤Ø¹Ð€¡H¹-MÕÁÁ½ÉÐÅqH¹-±…ÌÄ¤õÑÉÕ—Š"œ(€€€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈƒ>¡…É€¡H¹-¡…ÉÄ¤ëŠ&€ÀÑ¡•¸(€€€€€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É™™•Ñ¥Ù•AÉ¥½ÉAÉ¥•)…¸ÀÈ€¡¹É…Ý9…Ñ¥Ù”è¤€ ¹¥¹ÈÄ¤$(€€€€€€€•±Í”€À((¼´´ÑÕ…°±¥Ñ•É…°½±Á½¥¹ÑÝ¥Í”Õ…É‘•ÁÉ¥½È½•™™¥¥•¹Ð…À¸)Ù…¹¥Í¡¥¹œ•¹Õ¥¹”½É¥¥¹…°Õ…É•ÑÌÁÉ¥”é•É¼‰ÕÐ¥Ì¹½Ð)‘•±•Ñ•™É½´Ñ¡”ÍÑÉÕÑÕÉ…°Í½ÕÉ”¸Q¡”É½ÕÁ•™¥ÑÑ•ÁÉ¥”¥Ì)½¹±ä½¹ÍÕµ•½¸Ñ¡”½É¥¥¹…°½½½¡…É½È,½ÕÑÍ¥‘”½¡…ÉÍÕÁÁ½ÉÐ¸)Q¡ÕÌ¹¼Õ¹¥™½É´É½Õ µ™¥•±ÁÉ¥”¥Ì±…¥µ•½ÕÑÍ¥‘”Ñ¡”Õ…É¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•	½Õ¹‘)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€£>¡…Éƒ>¥¹Ðé1¥¹¬8¹Ù…³ŠKŠwŠKŠt¤(€€€€¡£>¡…ÉëŠ"”à°ÃŠ&“>¡…É”ãŠ"Ÿ>¡…É”ãŠ&Ä¤(€€€€¡£>¥¹ÐëŠ"”à°ÃŠ&“>¥¹Ð”ãŠ"Ÿ>¥¹Ð”ãŠ&Ä¤(€€€€¡µ…É¥¸ëŠ"”è°¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹É•µ½Ñ””õÑÉÕ—ŠH(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹ÑAÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>¥¹Ð(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¥¹Ð”¤ëŠ&€ÃŠH(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½ÐÌÈ€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤Ø¹Ð(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹MÕÁÁ½ÉÐ”¤õÑÉÕ—Š"œ(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>¡…É(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¡…É”¤èôÄ¤(€€€€¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤¡É½±”éÑÕ…±=±‘½µÁ½¹•¹Ñ%¹¡•É¥Ñ•‘I½±”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð¤(€€€€¡$é¥¹Í•Ð5…É¬¤¡é	Ì¤è(€€€ƒŠY…ÑÕ…±=ÕÑÁÕÑ½•™™¥¥•¹Ð€¡…ÑÕ…±=±‘1…Ñ•ÉA¡åÍ¥…±I½±•¹ÑÉäÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð(€€€€€€¡…ÑÕ…±=±‘=ÕÁ¥•‘A¡åÍ¥…±Õ…É‘•‘AÉ¥½ÈÐÌÈ€¡>…¹¡½Èƒ>¤€¡™Õ¸”éôùµÕ±Ð€ ¹¥¹°”¤¤(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤Ø¹Ðƒ>¡…Éƒ>¥¹Ðµ…É¥¸@è¤É½±”$§Š[Š&(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…ÉèÉ½±”$èõ‰ä(€±…ÍÍ¥…°(€±•Ðèõ>…¹¡½Èƒ>(€±•ÐPèõ…ÑÕ…±=±‘µ¥ÑÑ•‘9•áÑAÉ¥½É	…¹¬ÐÌÈ€¡@€¡¹É…Ý9…Ñ¥Ù”è¤¤€¡™Õ¸”éôùµÕ±Ð€ ¹¥¹°”¤¤€¡™Õ¸|é=ÁÑ¥½¹…°ôøÄ¤(€±•ÐHèõ…ÑÕ…±=±‘=ÕÁ¥•‘A¡åÍ¥…±Õ…ÉÐÌÈ€¡™Õ¸”éôùµÕ±Ð€ ¹¥¹°”¤¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤Ø¹Ðƒ>¡…Éƒ>¥¹Ðµ…É¥¸è(€¡…Ù”¡…ÉëŠ"0é¥¹Í•Ð€¡1¥¹¬8¹Ù…°¤°ÃŠ&‘…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈƒ>¡…É0ëŠ"œ(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈƒ>¡…É0ëŠ&Äèõ‰ä(€€€¥¹ÑÉ¼0(€€€Õ¹™½±…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈ(€€€•á…ÐƒŠ~¡¥¹Í•Ð¹ÁÉ½‘}¹½¹¹•œ€¡™Õ¸”|ôø¡£>¡…É||¤¸Ä¤°(€€€€€¥¹Í•Ð¹ÁÉ½‘}±•}½¹”€¡™Õ¸”|ôø¡£>¡…É||¤¸Ä¤€¡™Õ¸”|ôø¡£>¡…É||¤¸È§Š~¤(€¡…Ù”¥¹ÐëŠ"0é¥¹Í•Ð€¡1¥¹¬8¹Ù…°¤°ÃŠ&‘…ÑÕ…±=±‘=ÕÁ¥•‘%¹ÑAÉ½‘ÕÐÐÌÈƒ>¥¹Ð0ëŠ"œ(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹ÑAÉ½‘ÕÐÐÌÈƒ>¥¹Ð0ëŠ&Äèõ‰ä(€€€¥¹ÑÉ¼0(€€€Õ¹™½±…ÑÕ…±=±‘=ÕÁ¥•‘%¹ÑAÉ½‘ÕÐÐÌÈ(€€€•á…ÐƒŠ~¡¥¹Í•Ð¹ÁÉ½‘}¹½¹¹•œ€¡™Õ¸”|ôø¡£>¥¹Ð||¤¸Ä¤°(€€€€€¥¹Í•Ð¹ÁÉ½‘}±•}½¹”€¡™Õ¸”|ôø¡£>¥¹Ð||¤¸Ä¤€¡™Õ¸”|ôø¡£>¥¹Ð||¤¸È§Š~¤(€É…Í•ÌÉ½±”Ý¥Ñ •óŠ~¡½ñÇŠ~¤(€ƒ
+Ü¡…¹”ƒŠY…ÑÕ…±=ÕÑÁÕÑ½•™™¥¥•¹Ð€ ¡…ÑÕ…±=±‘=ÕÁ¥•‘Õ…É‘•‘AÉ¥½ÈÐÌÈPH¤¹½±‘”$§Š[Š&‘|(€€€¡…¹”Š&‘¥˜H¹½½”õÑÉÕ—Š"H¹¡…É‘—Š&€ÀÑ¡•¸(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É™™•Ñ¥Ù•AÉ¥½ÉAÉ¥•)…¸ÀÈ€¡¹É…Ý9…Ñ¥Ù”è¤€ ¹¥¹°”¹Ù…°¤$•±Í”€À(€€€ÍÁ±¥Ð(€€€ƒ
+Ü…ÁÁ±ä…ÑÕ…±=±‘=ÕÁ¥•‘Õ…É‘•‘I•…‘AÉ¥”ÐÌÈPH”$(€€€€€ƒ
+ÜÕ¹™½±P(€€€€€€€ÉÜm…ÑÕ…±=±‘µ¥ÑÑ•‘I½±•áÑ•É¥½É}½•™˜ÐÌÉt(€€€€€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É™™•Ñ¥Ù•AÉ¥½ÉAÉ¥•	½Õ¹‘)…¸ÀÈ||||(€€€€€ƒ
+Ü•á…Ð¡…É|(€€€€€ƒ
+Ü•á…Ð¥¹Ð|(€€€ƒ
+Ü¹•áÐ¡¸ôø(€€€€€¡…Ù”¡”éH¹½½”õ™…±Í—Š"¡H¹¡…É‘”ôÀèõ‰ä(€€€€€€€‰å}…Í•Ì¡œéH¹½½”õÑÉÕ”(€€€€€€€ƒ
+Ü•á…Ð=È¹¥¹È€¡¹½Ñ}¹½Ð¹µÀ€¡™Õ¸ ôù¡¸ƒŠ~¡¡œ±£Š~¤¤¤(€€€€€€€ƒ
+Ü•á…Ð=È¹¥¹°€¡	½½°¹•Å}™…±Í•}½™}¹½Ñ}•Å}ÑÉÕ”¡œ¤(€€€€€ÉÜm…ÑÕ…±áÁ±¥¥ÑY…É¥…¹Ñ	…‘i•É½)…¸ÀÈPH”$¡”±µ…Á}é•É¼±¹½Éµ}é•É½t(€ƒ
+Ü‰å}…Í•Ì¡¤é$÷Š"€ðìø‰å}…Í•Ì¡ˆé÷Š"€ðìø(€€€€€Í¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•Ñ)…¸ÀÈ±…ÑÕ…±=±‘1…Ñ•ÉA¡åÍ¥…±I½±•¹ÑÉäÐÌÈ°(€€€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘A¡åÍ¥…±Õ…É‘•‘AÉ¥½ÈÐÌÈ±…ÑÕ…±=±‘=ÕÁ¥•‘Õ…É‘•‘AÉ¥½ÈÐÌÈ°(€€€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘U¹¥ÑáÑ•É¥½É½•™˜ÐÌÈ±¡¤±¡‰t(€ƒ
+Ü¡…¹”ƒŠY…ÑÕ…±=ÕÑÁÕÑ½•™™¥¥•¹Ð€ ¡…ÑÕ…±=±‘=ÕÁ¥•‘Õ…É‘•‘AÉ¥½ÈÐÌÈPH¤¹½±‘,Ä$§Š[Š&‘|(€€€¡…¹”Š&‘¥˜H¹½ÕÑÍ¥‘•,ÄõÑÉÕ—Š"H¹¡…É‘,ÇŠ&€ÀÑ¡•¸(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É™™•Ñ¥Ù•AÉ¥½ÉAÉ¥•)…¸ÀÈ€¡¹É…Ý9…Ñ¥Ù”è¤€ ¹¥¹ÈÄ¤$•±Í”€À(€€€ÍÁ±¥Ð(€€€ƒ
+Ü…ÁÁ±ä…ÑÕ…±=±‘=ÕÁ¥•‘Õ…É‘•‘-I•…‘AÉ¥”ÐÌÈPHÄ$(€€€€€ƒ
+ÜÕ¹™½±P(€€€€€€€ÉÜm…ÑÕ…±=±‘µ¥ÑÑ•‘I½±•áÑ•É¥½É}½•™˜ÐÌÉt(€€€€€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É™™•Ñ¥Ù•AÉ¥½ÉAÉ¥•	½Õ¹‘)…¸ÀÈ||||(€€€€€ƒ
+Ü•á…Ð¡…É|(€€€ƒ
+Ü¹•áÐ¡¸ôùÍ¥µÀm…ÑÕ…±=±‘=ÕÁ¥•‘Õ…É‘•‘AÉ¥½ÈÐÌÈ±¡¹t((¼´´1¥Ñ•É…°…ÍÍ¥¹•Á½Í¥Ñ¥Ù”ÁÉ¥”™É½´½É¥¥¹…°Í•±•Ñ•)]¥¬Á…Ñ É…µµ…È°ÑÉÕ”ÁÉ•Ù¥½ÕÌÉ½±”ÁÉ¥•Ì°…ÑÕ…°É•¥½¸)ÁÉ½‘ÕÐ…¹½É¥¥¹…°Á½ÍÐ½M0‰…Í¥Ì•¹Ù•±½Á”¸%ÑÌÁÉ¥µ¥Ñ¥Ù”)ÁÉ¥”™Õ¹Ñ¥½¹Ì…É”Ñ¡”…ÑÕ…°Í…µ”µ±…ÍÌ‘½¹½ÈÉ••¥ÁÑÌ¸)9½Ñ¡¥¹œ¥ÌÁÉ¥•‰ä…¸…É•…Ñ•Í¥¹•½•™™¥¥•¹Ð¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ¥¹•‘A½Í¥Ñ¥Ù•¹Ù•±½Á•)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡ÝÀÀè ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±=±‘]¥­AÉ¥µ¥Ñ¥Ù•AÉ¥”ÐÌÈ]5…ÍÑ•È¤(€€€€¡‘Àè ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±A½ÍÑÉ…Á¡-•ä5¸¹Í¡…Á—ŠKŠt¤(€€€€¡ÍÀè ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±±½Í•‘M…±…É-•äM15¸¹Í¡…Á—ŠKŠt¤(€€€€£>¡…Éé1¥¹¬8¹Ù…³ŠKŠwŠKŠt¤(€€€€¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤¡½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤¤ëŠtèô(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ð¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹½µ¥¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±½µÁ…É¥Í½¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±1½…±ÍÍ¥¹µ•¹Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À(€±•Ð$èõÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹‰…Í¥ÍU¹¥½¸(€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥ÉÍÑQÉ…•)…¸ÀÈ…¹¡½Èƒ>À¤¹µ…À€¡™Õ¸ÐôùÐ¸È¸È¤¤(€±•ÐLèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±5…É­¡…¥¹)…¸ÀÈ…¹¡½Èƒ>À(€±•Ð‰Lèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í¥Í¡…¥¹)…¸ÀÈ…¹¡½Èƒ>À(€±•ÐÁÉ¥•Ìèô¡1½…±I½±•Ìƒ>¤¹µ…À€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…Éè¤(€…ÑÕ…±=±‘1…Ñ•É9•áÑ	…Í¥Í¹Ù•±½Á”ÐÌÈ]5…ÍÑ•È€Ä(€€€€¡…ÑÕ…±=±‘%¹¡•É¥Ñ•‘¡½Í•¹AÉ½Ù•¹…¹•AÉ¥”ÐÌÈÁÉ¥•Ì$L‰L¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•¥½¹AÉ¥•)…¸ÀÈƒ>À¨(€€€€€ƒŠY…ÑÕ…±=ÕÑÁÕÑ½•™™¥¥•¹Ð€¡…ÑÕ…±½µÁ…É¥Í½¹…¹½¹¥…±Måµ‰½°€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥á•‘½µÁ…É¥Í½¹I…Ý)…¸ÀÈƒ>À¤§ŠX¤(€€€ƒŠY1½…±¥Ø…¹¡½Èƒ>ŠX€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ	…Í¥ÍAÉ¥•)…¸ÀÈ…¹¡½Èƒ>€¡‘Àè¤€¡ÍÀè¤¤(€€€€¡ÝÀÀè¤¹Ý¼€¡ÝÀÀè¤¹ÝÀ½ÕÐ()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ¥¹•‘AÉ¥•	½Õ¹‘)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡ÝÀÀè ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±=±‘]¥­AÉ¥µ¥Ñ¥Ù•AÉ¥”ÐÌÈ]5…ÍÑ•È¤(€€€€¡]…ÀëŠ"è±ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É9¥¹•AÉ¥•I••¥ÁÑ)…¸ÀÈ…¹¡½Èƒ>è€¡ÝÀÀè¤¤(€€€€¡‘Àè ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±A½ÍÑÉ…Á¡-•ä5¸¹Í¡…Á—ŠKŠt¤(€€€€¡ÍÀè ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±±½Í•‘M…±…É-•äM15¸¹Í¡…Á—ŠKŠt¤(€€€€¡¡ëŠ"èÈ³ŠX¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜èÈ¸ÄÈ¸È¸ÄÈ¸È¸ËŠ[Š&‘‘ÀèÈ¤(€€€€¡¡ÌëŠ"èÈ³ŠX¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…É)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜èÈ¸ÄÈ¸ÄÈ¸ËŠ[Š&‘ÍÀèÈ¤(€€€€¡¡É•¥½¸ëŠ"¨¤è³ŠX¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍI•¥½¹]½É‘)…¸ÀÈ…¹¡½Èƒ>¨¤è¤¹Ñ•É´¸ÇŠ[Š&‘É•¥½¹AÉ¥”¨¤¤(€€€€£>¡…Éƒ>¥¹Ðé1¥¹¬8¹Ù…³ŠKŠwŠKŠt¤(€€€€¡£>¡…ÉëŠ"”à°ÃŠ&“>¡…É”ãŠ"Ÿ>¡…É”ãŠ&Ä¤(€€€€¡£>¥¹ÐëŠ"”à°ÃŠ&“>¥¹Ð”ãŠ"Ÿ>¥¹Ð”ãŠ&Ä¤(€€€€¡µ…É¥¸ëŠ"”è°¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹É•µ½Ñ””õÑÉÕ—ŠH(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹ÑAÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>¥¹Ð(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¥¹Ð”¤ëŠ&€ÃŠH(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½ÐÌÈ€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤Ø¹Ð(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹MÕÁÁ½ÉÐ”¤õÑÉÕ—Š"œ(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>¡…É(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¡…É”¤èôÄ¤(€€€€¡½‘é5…É¯ŠI	½½°¤¡½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤¤¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤è(€€€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•Ð¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±1½…±ÍÍ¥¹µ•¹Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À(€€€ƒŠY…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ¥¹•‘Ñ)…¸ÀÈ…¹¡½Èƒ>À¡Àƒ>¡…Éƒ>¥¹Ðµ…É¥¸½‘½ÕÐëŠ[Š&(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ¥¹•‘A½Í¥Ñ¥Ù•¹Ù•±½Á•)…¸ÀÈ…¹¡½Èƒ>±ÌÝÀÀ‘ÀÍÀƒ>¡…Éè½ÕÐèõ‰ä(€±…ÍÍ¥…°(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ð¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ð]èèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­)…¸ÀÈ…¹¡½Èƒ>è(€±•Ð èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­M¡…Á•)…¸ÀÈ…¹¡½Èƒ>è(€±•Ð1Üèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±AÉ¥•‘1Ý)…¸ÀÈ…¹¡½Èƒ>À¡É•¥½¸è(€±•Ð¨é¥¸1Ü¹½Õ¹Ðè÷Š~ À±‰äÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±AÉ¥•‘½Õ¹Ñ)…¸ÀÉtí‘•¥‘—Š~¤(€±•ÐÁÉ¤èõ…ÑÕ…±=±‘=ÕÁ¥•‘A¡åÍ¥…±Õ…É‘•‘AÉ¥½ÈÐÌÈ€¡>…¹¡½Èƒ>¤€¡™Õ¸”éôùµÕ±Ð€ ¹¥¹°”¤¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤Ø¹Ðƒ>¡…Éƒ>¥¹Ðµ…É¥¸@è(€±•ÐÁÉ¥•Ìèô¡1½…±I½±•Ìƒ>¤¹µ…À€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…Éè¤(€¡…Ù”¡@ëŠ"É½±”$³ŠY…ÑÕ…±=ÕÑÁÕÑ½•™™¥¥•¹Ð€¡…ÑÕ…±=±‘1…Ñ•ÉA¡åÍ¥…±I½±•¹ÑÉäÐÌÈ(€€€5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±ÐÁÉ¤É½±”$§Š[Š&‘…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…ÉèÉ½±”$èô(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•	½Õ¹‘)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…Éƒ>¥¹Ð£>¡…É£>¥¹Ðµ…É¥¸è(€¡…Ù”¡…Àèõ…ÑÕ…±=±‘1…Ñ•ÉAÉ½Ù•¹…¹•ÍÍ¥¹•‘I•…‘}‰½Õ¹ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð(€€€€¡1½…±I½±•Ìƒ>¤]5…ÍÑ•È€¡™Õ¸|éU¹¥Ðôù]è¤€¡™Õ¸||ôù…±Í”¤(€€€€¡™Õ¸|ôù ¹Á¡åÍ¥…±=Á•¸¤€¡™Õ¸|ôù ¹Á¡åÍ¥…±A…¥È¤1Ü€¡™Õ¸|||||ôùÁÉ¤¤½‘€Ä½¹•}Á½Ì(€€€€¡™Õ¸|ôù1½…±¥Ø…¹¡½Èƒ>¤€¡™Õ¸|ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±A¡åÍ¥…±A½ÍÑ)…¸ÀÈ…¹¡½Èƒ>è¤(€€€ÁÉ¥•Ì€¡‰äÍ¥µÀmÁÉ¥•Ít¤€¡™Õ¸||||||¤$ôù‰äÍ¥µÁ„mÁÉ¥•Ì±1¥ÍÐ¹•Ñ}µ…ÁtÕÍ¥¹œ¡@€ ¡1½…±I½±•Ìƒ>¤¹•Ð¤¤$¤(€€€ƒŠY1½…±¥Ø…¹¡½Èƒ>ŠX€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ	…Í¥ÍAÉ¥•)…¸ÀÈ…¹¡½Èƒ>€¡‘Àè¤€¡ÍÀè¤¤(€€€€¡™Õ¸|ôù±•}É™°¤€¡™Õ¸|ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ	…Í¥ÍAÉ¥•	½Õ¹‘)…¸ÀÈ…¹¡½Èƒ>€¡‘Àè¤€¡ÍÀè¤è€¡¡è¤€¡¡Ìè¤¤(€€€€¡ÝÀÀè¤¹Ý¼€¡ÝÀÀè¤¹ÝÀ€¡™Õ¸|ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=Á•¹AÉ¥•	½Õ¹‘)…¸ÀÈ…¹¡½Èƒ>è€¡ÝÀÀè¤€¡]…Àè¤¤(€€€€¡™Õ¸|ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA…¥ÉAÉ¥•	½Õ¹‘)…¸ÀÈ…¹¡½Èƒ>è€¡ÝÀÀè¤€¡]…Àè¤¤(€€€€¡ÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹‰…Í¥ÍU¹¥½¸(€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥ÉÍÑQÉ…•)…¸ÀÈ…¹¡½Èƒ>À¤¹µ…À€¡™Õ¸ÐôùÐ¸È¸È¤¤¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±5…É­¡…¥¹)…¸ÀÈ…¹¡½Èƒ>À¤½ÕÐ€ ¤¨(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹½µ¥¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±½µÁ…É¥Í½¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±1½…±ÍÍ¥¹µ•¹Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í¥Í¡…¥¹)…¸ÀÈ…¹¡½Èƒ>À¤(€€´´Q¡”•¹Õ¥¹”Í•±•Ñ•Ý½É¥ÌÕ¹¡…¹•°Ý¥Ñ „‰•ÑÑ•È(€€´´ÁÉ½½˜µ½¹±äÁÉ¥”¸Q¡”…ÑÕ…°½•™™¥¥•¹Ð‘½•Ì¹½ÐÉ•…ÁÉ¥”¸(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ¥¹•‘Ñ)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ¥¹•‘A½Í¥Ñ¥Ù•¹Ù•±½Á•)…¸ÀÈ(€Õ¹™½±…ÑÕ…±=±‘1…Ñ•ÉAÉ½Ù•¹…¹•ÍÍ¥¹•‘I•…ÐÌÈ…ÑÕ…±=±‘1…Ñ•ÉAÉ½Ù•¹…¹•ÍÍ¥¹•‘M…±…ÈÐÌÈ…Ð¡…ÀƒŠ*ˆ(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±AÉ¥•‘]½É‘Å)…¸ÀÈ…¹¡½Èƒ>À¡É•¥½¸ét…Ð¡…À(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±AÉ¥•‘1ÝAÉ¥•)…¸ÀÈ…¹¡½Èƒ>À¡É•¥½¸è©t…Ð¡…À(€€´´½µÁ…É”Ñ¡”…ÑÕ…°Ý¡½±”É…ÜÝ½É‰•™½É”¥ÑÌ…¹½¹¥…°H(€€´´½¹Ù•ÉÍ¥½¸¸%ÑÌ½•™™¥¥•¹Ð…¸¡…Ù”µ½É”Ñ¡…¸½¹”µ…Ñ¡¥¹œ¸(€¡…Ù”¡É…Üè¡1Ü¹É…Ü¨¤õ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥á•‘½µÁ…É¥Í½¹I…Ý)…¸ÀÈƒ>Àèõ‰ä(€€€ÉÜoŠA1Ü¹É…ÝÄ¨€ ¥t(€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±AÉ¥•‘]½É‘Å)…¸ÀÈ…¹¡½Èƒ>À¡É•¥½¸ét(€€€ÉÜl¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±A½¥¹Ñ1ÝQ½Ñ…±)…¸ÀÈ…¹¡½Èƒ>Àè¤¹É…ÝÅt(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±A½¥¹Ñ1ÝI…Ý)…¸ÀÈ…¹¡½Èƒ>Àè|(€ÉÜm¡É…Ýt…Ð¡…À(€•á…Ð¡…À((¼´´Õ±°½ÕÑÁÕÐ‰…Í¥ÌÍÕ´™½È½¹”‘¥ÍÑ¥¹Ð…ÑÕ…°±½…°)Í½ÕÉ”ÑÉ…”¥Ì‰½Õ¹‘•‰ä¥ÑÌ™¥á•Í•±•Ñ•Á…Ñ ÁÉ½‘ÕÐ¸)9¼™…Ñ½È½˜Ñ¡”¹Õµ‰•È½˜½…ÉÍ”•áÑ•É¥½È½ÕÑÁÕÐ‰…Í•Ì¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M•±•Ñ•‘M…±…ÉAÉ¥•)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€£>¡…Éé1¥¹¬8¹Ù…³ŠKŠwŠKŠt¤¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤ëŠtèô(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹½µ¥¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±½µÁ…É¥Í½¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À(€±•Ð$èõÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹‰…Í¥ÍU¹¥½¸(€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥ÉÍÑQÉ…•)…¸ÀÈ…¹¡½Èƒ>À¤¹µ…À€¡™Õ¸ÐôùÐ¸È¸È¤¤(€±•ÐLèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±5…É­¡…¥¹)…¸ÀÈ…¹¡½Èƒ>À(€±•Ð‰Lèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í¥Í¡…¥¹)…¸ÀÈ…¹¡½Èƒ>À(€±•ÐÁÉ¥•Ìèô¡1½…±I½±•Ìƒ>¤¹µ…À€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…Éè¤(€…ÑÕ…±=±‘%¹¡•É¥Ñ•‘¡½Í•¹AÉ½Ù•¹…¹•AÉ¥”ÐÌÈÁÉ¥•Ì$L‰L¨(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•¥½¹AÉ¥•)…¸ÀÈƒ>À¨(€€€€€€ƒŠY…ÑÕ…±=ÕÑÁÕÑ½•™™¥¥•¹Ð€¡…ÑÕ…±½µÁ…É¥Í½¹…¹½¹¥…±Måµ‰½°€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥á•‘½µÁ…É¥Í½¹I…Ý)…¸ÀÈƒ>À¤§ŠX¤¨(€€€ƒŠY1½…±¥Ø…¹¡½Èƒ>ŠX()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M•±•Ñ•‘M…±…ÉAÉ¥•9½¹¹•)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€£>¡…Éƒ>¥¹Ðé1¥¹¬8¹Ù…³ŠKŠwŠKŠt¤(€€€€¡£>¡…ÉëŠ"”à°ÃŠ&“>¡…É”ãŠ"Ÿ>¡…É”ãŠ&Ä¤(€€€€¡£>¥¹ÐëŠ"”à°ÃŠ&“>¥¹Ð”ãŠ"Ÿ>¥¹Ð”ãŠ&Ä¤(€€€€¡µ…É¥¸ëŠ"”è°¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹É•µ½Ñ””õÑÉÕ—ŠH(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹ÑAÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>¥¹Ð(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¥¹Ð”¤ëŠ&€ÃŠH(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½ÐÌÈ€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤Ø¹Ð(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹MÕÁÁ½ÉÐ”¤õÑÉÕ—Š"œ(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>¡…É(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¡…É”¤èôÄ¤(€€€€¡¡É•¥½¸ëŠ"¨¤è³ŠX¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍI•¥½¹]½É‘)…¸ÀÈ…¹¡½Èƒ>¨¤è¤¹Ñ•É´¸ÇŠ[Š&‘É•¥½¹AÉ¥”¨¤¤(€€€€¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤è(€€€€ÃŠ&‘…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M•±•Ñ•‘M…±…ÉAÉ¥•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…Éèèõ‰ä(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•ÐÁÉ¥•Ìèô¡1½…±I½±•Ìƒ>¤¹µ…À€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…Éè¤(€¡…Ù”¡ÀëŠ"Š"!ÁÉ¥•Ì³Š"$°ÃŠ&‘$èõ‰ä(€€€¥¹ÑÉ¼ $(€€€½‰Ñ…¥¸ƒŠ~¡É½±”±|±¡—Š~¤èõ1¥ÍÐ¹µ•µ}µ…À¹µÀ (€€€ÉÜoŠA¡•t(€€€•á…Ð€¡¹½Éµ}¹½¹¹•œ|¤¹ÑÉ…¹Ì€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•	½Õ¹‘)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€€€ƒ>¡…Éƒ>¥¹Ð£>¡…É£>¥¹Ðµ…É¥¸èÉ½±”$¤(€¡…Ù”¡ÈèÃŠ&‘…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•¥½¹AÉ¥•)…¸ÀÈƒ>Àèõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•¥½¹AÉ¥•)…¸ÀÈ(€€€…ÁÁ±ä1¥ÍÐ¹ÁÉ½‘}¹½¹¹•œ(€€€¥¹ÑÉ¼à¡à(€€€½‰Ñ…¥¸ƒŠ~¡¤±|±É™³Š~¤èõ1¥ÍÐ¹µ•µ}µ…À¹µÀ¡à(€€€•á…Ð€¡¹½Éµ}¹½¹¹•œ|¤¹ÑÉ…¹Ì€¡¡É•¥½¸||è¤(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M•±•Ñ•‘M…±…ÉAÉ¥•)…¸ÀÈ(€•á…ÐµÕ±}¹½¹¹•œ€¡µÕ±}¹½¹¹•œ(€€€€¡…ÑÕ…±=±‘%¹¡•É¥Ñ•‘¡½Í•¹AÉ½Ù•¹…¹•AÉ¥•}¹½¹¹•œÐÌÈÁÉ¥•Ì¡À||||¤(€€€€¡µÕ±}¹½¹¹•œ¡È€¡¹½Éµ}¹½¹¹•œ|¤¤¤€¡¹½Éµ}¹½¹¹•œ|¤()‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M•±•Ñ•‘]¥­	…É•AÉ¥•)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡ÝÀÀéÑÕ…±=±‘]¥­AÉ¥µ¥Ñ¥Ù•AÉ¥”ÐÌÈ]5…ÍÑ•È¤ëŠtèô(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ð¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹½µ¥¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±½µÁ…É¥Í½¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±1½…±ÍÍ¥¹µ•¹Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À(€±•Ð­•äèõ…ÑÕ…±=±‘1…Ñ•É%¹¡•É¥Ñ•‘Q¡É••1¥ÍÑ-•äÐÌÈ(€…ÑÕ…±áÁ±¥¥ÑM•±•Ñ•‘	…É•AÉ¥•)…¸ÀÈ€¡™Õ¸¤ÀôùÝÀÀ¹Ý¼€¡­•ä¤¤À¸ÄÀ¸È¤(€€€€¡™Õ¸¤¨ÀôùÝÀÀ¹ÝÀ€¡­•ä¤¤€¡­•ä¨¤À¤€Ä((¼´´á…Ð™¥á•Í•±•Ñ•Í½É”±¥ÍÐ°‰•™½É”Ñ…­¥¹œ…¹äÍÕ´½Ù•È)½µÁ½¹•¹Ð½ÕÉÉ•¹•Ì¸Ù•ÉäÁ½Í¥Ñ¥Ù”¡½Í•¸µÁÉ½Ù•¹…¹”™…Ñ½È°)…ÑÕ…°Á…¥É•É•¥½¸½H¹½É´°½¹”™¥ÉÍÐ‘¥Ù¥Í½È°½É¥¥¹…°)¹Õµ‰•É•½M0…¹…ÑÕ…°Í•±•Ñ•]¥¬Í±½Ð…ÁÁ•…È½¹”¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M½É•…Ñ½ÉÍ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡ÝÀÀè ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±=±‘]¥­AÉ¥µ¥Ñ¥Ù•AÉ¥”ÐÌÈ]5…ÍÑ•È¤(€€€€¡‘Àè ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±A½ÍÑÉ…Á¡-•ä5¸¹Í¡…Á—ŠKŠt¤(€€€€¡ÍÀè ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±±½Í•‘M…±…É-•äM15¸¹Í¡…Á—ŠKŠt¤(€€€€£>¡…Éé1¥¹¬8¹Ù…³ŠKŠwŠKŠt¤é1¥ÍÐ€  ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠKŠt¤èô(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ð¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹½µ¥¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±½µÁ…É¥Í½¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À(€±•Ð$èõÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹‰…Í¥ÍU¹¥½¸(€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥ÉÍÑQÉ…•)…¸ÀÈ…¹¡½Èƒ>À¤¹µ…À€¡™Õ¸ÐôùÐ¸È¸È¤¤(€±•ÐLèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±5…É­¡…¥¹)…¸ÀÈ…¹¡½Èƒ>À(€±•Ð‰Lèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í¥Í¡…¥¹)…¸ÀÈ…¹¡½Èƒ>À(€±•ÐÁÉ¤èô¡1½…±I½±•Ìƒ>¤¹µ…À€¡™Õ¸É½±”èôø(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…ÉèÉ½±”¤(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±1½…±ÍÍ¥¹µ•¹Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À(€±•Ð­•äèõ…ÑÕ…±=±‘1…Ñ•É%¹¡•É¥Ñ•‘Q¡É••1¥ÍÑ-•äÐÌÈ(€…ÑÕ…±áÁ±¥¥Ñ¡½Í•¹AÉ¥½É…Ñ½ÉÍ)…¸ÀÈÁÉ¤$L‰L¬¬(€€€m™Õ¸|ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•¥½¹AÉ¥•)…¸ÀÈƒ>À°(€€€€€™Õ¸|ôûŠY…ÑÕ…±=ÕÑÁÕÑ½•™™¥¥•¹Ð€¡…ÑÕ…±½µÁ…É¥Í½¹…¹½¹¥…±Måµ‰½°(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥á•‘½µÁ…É¥Í½¹I…Ý)…¸ÀÈƒ>À¤§ŠX°(€€€€€™Õ¸|ôûŠY1½…±¥Ø…¹¡½Èƒ>ŠYt¬¬(€€€€¡±½‰…±=É‘•È¹™¥±Ñ•È€¡™Õ¸¬ôù¯Š"#>¹µ•µ‰•ÉÌ¤¤¹µ…À€¡™Õ¸¬èôø(€€€€€…ÑÕ…±=±‘M•±•Ñ•‘A½ÍÑI½±•Q½Ñ…±AÉ¥”ÐÌÈ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡)…¸ÀÈ…¹¡½Èƒ>¤(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…É)…¸ÀÈ…¹¡½Èƒ>¤€Ä€¡‘Àè¤€¡ÍÀè¤(€€€€€€€€¡…ÑÕ…±=±‘M•±•Ñ•‘A½ÍÑI½±•=™-•äÐÌÈ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡)…¸ÀÈ…¹¡½Èƒ>¤(€€€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…É)…¸ÀÈ…¹¡½Èƒ>¤µÕ±Ð	Í•Ð-Í•Ð<¬¤¤¬¬(€€€…ÑÕ…±áÁ±¥¥ÑM•±•Ñ•‘]¥­…Ñ½ÉÍ)…¸ÀÈ€¡™Õ¸è¤Äôø¡ÝÀÀè¤¹Ý¼€¡­•ä¤¤Ä¸ÄÄ¸È¤(€€€€€€¡™Õ¸è¤¨Äôø¡ÝÀÀè¤¹ÝÀ€¡­•ä¤¤€¡­•ä¨¤Ä¤()‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±MÑ…Ñ¥M½É•…ÁÍ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡AÉ¥½ÈéÑÕ…±=±‘½µÁ½¹•¹Ñ%¹¡•É¥Ñ•‘I½±”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±ÓŠI¥¹Í•Ð5…É¯ŠI	ÏŠKŠt¤(€€€€¡\éÑÕ…±=±‘]¥­AÉ¥µ¥Ñ¥Ù•AÉ¥”ÐÌÈ]5…ÍÑ•È¤(€€€€¡éÑÕ…±A½ÍÑÉ…Á¡-•ä5¸¹Í¡…Á—ŠKŠt¤¡M0éÑÕ…±±½Í•‘M…±…É-•äM15¸¹Í¡…Á—ŠKŠt¤é1¥ÍÐƒŠtèô(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ð¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹½µ¥¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±½µÁ…É¥Í½¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À(€±•Ð$èõÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹‰…Í¥ÍU¹¥½¸(€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥ÉÍÑQÉ…•)…¸ÀÈ…¹¡½Èƒ>À¤¹µ…À€¡™Õ¸ÐôùÐ¸È¸È¤¤(€±•ÐLèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±5…É­¡…¥¹)…¸ÀÈ…¹¡½Èƒ>À(€±•Ð‰Lèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í¥Í¡…¥¹)…¸ÀÈ…¹¡½Èƒ>À(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±1½…±ÍÍ¥¹µ•¹Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À(€±•Ð­•äèõ…ÑÕ…±=±‘1…Ñ•É%¹¡•É¥Ñ•‘Q¡É••1¥ÍÑ-•äÐÌÈ(€…ÑÕ…±½ÉÉ•Ñ•‘¡½Í•¹AÉ¥½ÉMÑ…Ñ¥…ÁÍ)…¸ÀÈ€ ¡1½…±I½±•Ìƒ>¤¹µ…ÀAÉ¥½È¤$L‰L¬¬(€€€m…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•¥½¹AÉ¥•)…¸ÀÈƒ>À°(€€€€€ƒŠY…ÑÕ…±=ÕÑÁÕÑ½•™™¥¥•¹Ð€¡…ÑÕ…±½µÁ…É¥Í½¹…¹½¹¥…±Måµ‰½°(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥á•‘½µÁ…É¥Í½¹I…Ý)…¸ÀÈƒ>À¤§ŠX°(€€€€€ƒŠY1½…±¥Ø…¹¡½Èƒ>ŠYt¬¬(€€€€¡±½‰…±=É‘•È¹™¥±Ñ•È€¡™Õ¸¬ôù¯Š"#>¹µ•µ‰•ÉÌ¤¤¹µ…À€¡™Õ¸¬ôø(€€€€€…ÑÕ…±=±‘M•±•Ñ•‘A½ÍÑI½±•Q½Ñ…±AÉ¥”ÐÌÈ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡)…¸ÀÈ…¹¡½Èƒ>¤(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…É)…¸ÀÈ…¹¡½Èƒ>¤€ÄM0(€€€€€€€€¡…ÑÕ…±=±‘M•±•Ñ•‘A½ÍÑI½±•=™-•äÐÌÈ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡)…¸ÀÈ…¹¡½Èƒ>¤(€€€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…É)…¸ÀÈ…¹¡½Èƒ>¤µÕ±Ð	Í•Ð-Í•Ð<¬¤¤¬¬(€€€…ÑÕ…±½ÉÉ•Ñ•‘M•±•Ñ•‘]¥­MÑ…Ñ¥…ÁÍ)…¸ÀÈ€¡™Õ¸¤Äôù\¹Ý¼€¡­•ä¤¤Ä¸ÄÄ¸È¤(€€€€€€¡™Õ¸¤¨Äôù\¹ÝÀ€¡­•ä¤¤€¡­•ä¨¤Ä¤((¼´´MÑ…Ñ¥ŒÁÉ•Ù¥½ÕÌÁÉ¥”¥ÌÑ¡”…ÑÕ…°É½ÕÁ•½,Á¡åÍ¥…°)¹½É´°9=PÑ¡”ÍÕ´½˜…‰Í½±ÕÑ”ÁÉ”µ…¹•±±…Ñ¥½¸Ä•µ¥ÍÍ¥½¹Ì¸)Q¡”½µÁ…É¥Í½¸É½±”½¹ÑÉ¥‰ÕÑ•Ì•á…Ñ±äÑ¡”½É¥¥¹…°Õ¹¥Ð¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥AÉ¥½ÉI½±•AÉ¥•)…¸ÀÈ¡É½ÕÁ…ÀéŠ*U/ŠI¥¹Í•Ð5…É¯ŠI	ÏŠKŠt¤è(€€€ÑÕ…±=±‘½µÁ½¹•¹Ñ%¹¡•É¥Ñ•‘I½±”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±ÓŠI¥¹Í•Ð5…É¯ŠI	ÏŠKŠt(€ð€¹¥¹°”±$±ôùÉ½ÕÁ…À€ ¹¥¹°”¹Ù…°¤$(€ð€¹¥¹È€ ¹¥¹°|¤±$±ôù¥˜$÷Š"Š"÷Š"Ñ¡•¸€Ä•±Í”€À(€ð€¹¥¹È€ ¹¥¹ÈÄ¤±$±ôùÉ½ÕÁ…À€ ¹¥¹ÈÄ¤$()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘MÑ…Ñ¥AÉ¥½É	½Õ¹‘)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€£>¡…Éé1¥¹¬8¹Ù…³ŠKŠwŠKŠt¤¡±¥Ù”è ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIAÉ½À¤(€€€€¡É½ÕÁ…ÀéŠ*U/ŠI¥¹Í•Ð5…É¯ŠI	ÏŠKŠt¤¡¡ëŠ"”$°ÃŠ&‘É½ÕÁ…À”$¤(€€€€¡¡ëŠ"”é½Áä³Š"$è±±¥Ù”ëŠH(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½ÐÌÈ€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤Ø¹Ð(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹MÕÁÁ½ÉÐ”¤õÑÉÕ—ŠH(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>¡…É(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¡…É”¤ëŠ&€ÃŠH(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É™™•Ñ¥Ù•AÉ¥½ÉAÉ¥•)…¸ÀÈ€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤€ ¹¥¹°”¹Ù…°¤$Š&(€€€€€€€É½ÕÁ…À€ ¹¥¹°”¹Ù…°¤$¤(€€€€¡¡,ëŠ"Äé,³Š"$è±±¥Ù”ëŠH(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½ÐÌÈ€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤Ø¹Ð(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹-MÕÁÁ½ÉÐÅp(€€€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹-±…ÌÄ¤õÑÉÕ—ŠH(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>¡…É(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹-¡…ÉÄ¤ëŠ&€ÃŠH(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É™™•Ñ¥Ù•AÉ¥½ÉAÉ¥•)…¸ÀÈ€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤€ ¹¥¹ÈÄ¤$Š&(€€€€€€€É½ÕÁ…À€ ¹¥¹ÈÄ¤$¤è(€€€ƒŠ"É½±”$°ÃŠ&‘…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥AÉ¥½ÉI½±•AÉ¥•)…¸ÀÈÉ½ÕÁ…ÀÉ½±”$Š"œ(€€€€€ƒŠ"è±±¥Ù”ëŠHÃŠ&‘…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…ÉèÉ½±”$Š"œ(€€€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…ÉèÉ½±”$Š&(€€€€€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥AÉ¥½ÉI½±•AÉ¥•)…¸ÀÈÉ½ÕÁ…ÀÉ½±”$èõ‰ä(€¥¹ÑÉ¼É½±”$(€É…Í•ÌÉ½±”Ý¥Ñ •óŠ~¡ÅñÇŠ~¤(€ƒ
+ÜÉ•™¥¹”ƒŠ~¡¡€ ¹¥¹°”¹Ù…°¤$°ýŠ~¤(€€€¥¹ÑÉ¼è¡è(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•Ñ)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥AÉ¥½ÉI½±•AÉ¥•)…¸ÀÈ(€€€ÍÁ±¥Ð(€€€¹•áÐ¡ ôù•á…ÐƒŠ~ ¡¹½Éµ}¹½¹¹•œ|¤¹ÑÉ…¹Ì€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É™™•Ñ¥Ù•AÉ¥½ÉAÉ¥•	½Õ¹‘)…¸ÀÈ||||¤°(€€€€€¡”$è¡è¡ ¸Ä¡ ¸ËŠ~¤(€€€¹•áÐ¡ ôù•á…ÐƒŠ~¡±•}É™°±¡||Š~¤(€ƒ
+ÜÍ¥µÀ½¹±äm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥AÉ¥½ÉI½±•AÉ¥•)…¸ÀÈ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•Ñ)…¸ÀÉt(€€€ÍÁ±¥Ð€ðìø¹½Éµ}¹Õ´(€ƒ
+ÜÉ•™¥¹”ƒŠ~¡¡€ ¹¥¹ÈÄ¤$°ýŠ~¤(€€€¥¹ÑÉ¼è¡è(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•Ñ)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥AÉ¥½ÉI½±•AÉ¥•)…¸ÀÈ(€€€ÍÁ±¥Ð(€€€¹•áÐ¡ ôù•á…ÐƒŠ~ ¡¹½Éµ}¹½¹¹•œ|¤¹ÑÉ…¹Ì€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É™™•Ñ¥Ù•AÉ¥½ÉAÉ¥•	½Õ¹‘)…¸ÀÈ||||¤°(€€€€€¡,Ä$è¡è¡ ¸Ä¡ ¸ËŠ~¤(€€€¹•áÐ¡ ôù•á…ÐƒŠ~¡±•}É™°±¡||Š~¤((¼´´á…ÐÍÑ…Ñ¥Œ…À±¥ÍÐ‰½Õ¹½¸•Ù•Éä…ÑÕ…°Í•±•Ñ•)Í½É”™…Ñ½È¸Q¡•É”¥Ì¹¼™É•”Á•Èµ™…Ñ½ÈÁ½±å¹½µ¥…°•áÁ½¹•¹Ð¸)Q¡”ÑÝ¼Á½Í¥Ñ¥Ù”Á½ÍÐÁÉ¥•Ì…¹ÑÝ¼]¥¬Á…Ñ ÁÉ¥•Ì…É”)Ñ¡”•¹Õ¥¹”½É¥¥¹…°ÍÑ…Ñ¥ŒÁÉ¥µ¥Ñ¥Ù”•¹Ù•±½Á”ÍÕÁÁ±¥•ÉÌ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±MÑ…Ñ¥M½É•…ÁÍ	½Õ¹‘)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡ÝÀÀè ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±=±‘]¥­AÉ¥µ¥Ñ¥Ù•AÉ¥”ÐÌÈ]5…ÍÑ•È¤(€€€€¡‘Àè ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±A½ÍÑÉ…Á¡-•ä5¸¹Í¡…Á—ŠKŠt¤(€€€€¡ÍÀè ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±±½Í•‘M…±…É-•äM15¸¹Í¡…Á—ŠKŠt¤(€€€€£>¡…Éé1¥¹¬8¹Ù…³ŠKŠwŠKŠt¤¡±¥Ù”è ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIAÉ½À¤(€€€€¡AÉ¥½ÈéÑÕ…±=±‘½µÁ½¹•¹Ñ%¹¡•É¥Ñ•‘I½±”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±ÓŠI¥¹Í•Ð5…É¯ŠI	ÏŠKŠt¤(€€€€¡\éÑÕ…±=±‘]¥­AÉ¥µ¥Ñ¥Ù•AÉ¥”ÐÌÈ]5…ÍÑ•È¤(€€€€¡éÑÕ…±A½ÍÑÉ…Á¡-•ä5¸¹Í¡…Á—ŠKŠt¤¡M0éÑÕ…±±½Í•‘M…±…É-•äM15¸¹Í¡…Á—ŠKŠt¤(€€€€¡¡AÉ¥½ÈëŠ"É½±”$°ÃŠ&‘AÉ¥½ÈÉ½±”$Š"ŸŠ"è±±¥Ù”ëŠH(€€€€€€ÃŠ&‘…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…ÉèÉ½±”$Š"œ(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…ÉèÉ½±”$Š&‘AÉ¥½ÈÉ½±”$¤(€€€€¡¡I•¥½¸èÃŠ&‘…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•¥½¹AÉ¥•)…¸ÀÈƒ>(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤(€€€€¡¡ëŠ"È°ÃŠ&‘ËŠ"ŸŠ"è±±¥Ù”ëŠHÃŠ&‘‘ÀèËŠ"‘ÀèËŠ&‘È¤(€€€€¡¡M0ëŠ"È°ÃŠ&‘M0ËŠ"ŸŠ"è±±¥Ù”ëŠHÃŠ&‘ÍÀèËŠ"ÍÀèËŠ&‘M0È¤(€€€€¡¡<ëŠ"¤¨À³Š"è±±¥Ù”ëŠH¡ÝÀÀè¤¹Ý¼¤¨ÃŠ&‘\¹Ý¼¤¨À¤(€€€€¡¡@ëŠ"¤¨À³Š"è±±¥Ù”ëŠH¡ÝÀÀè¤¹ÝÀ¤¨ÃŠ&‘\¹ÝÀ¤¨À¤è(€€€…ÑÕ…±áÁ±¥¥ÑM½É•…Ñ½ÉAÉ¥•Í)…¸ÀÈ±¥Ù”€¡™Õ¸èôøÄ¯Š"E¤°¡è¤¥xÈ¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M½É•…Ñ½ÉÍ)…¸ÀÈ…¹¡½Èƒ>±ÌÝÀÀ‘ÀÍÀƒ>¡…É¤(€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±MÑ…Ñ¥M½É•…ÁÍ)…¸ÀÈ…¹¡½Èƒ>±ÌAÉ¥½È\M0¤¹µ…À(€€€€€€€€¡™Õ¸Œôø¡Œ°À¤¤¤€èõ‰ä(€±…ÍÍ¥…°(€…ÁÁ±ä…ÑÕ…±½ÉÉ•Ñ•‘¥á•‘M½É•…ÁÍ)…¸ÀÈ(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M½É•…Ñ½ÉÍ)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±MÑ…Ñ¥M½É•…ÁÍ)…¸ÀÈ(€‘Í¥µÀ½¹±ä(€…ÁÁ±ä…ÑÕ…±½ÉÉ•Ñ•‘¥á•‘M½É•	½Õ¹‘ÁÁ•¹‘)…¸ÀÈ(€ƒ
+Ü…ÁÁ±ä…ÑÕ…±½ÉÉ•Ñ•‘¥á•‘M½É•	½Õ¹‘ÁÁ•¹‘)…¸ÀÈ(€€€ƒ
+Ü…ÁÁ±ä…ÑÕ…±½ÉÉ•Ñ•‘¥á•‘M½É•	½Õ¹‘ÁÁ•¹‘)…¸ÀÈ(€€€€€ƒ
+Ü…ÁÁ±ä…ÑÕ…±½ÉÉ•Ñ•‘¡½Í•¹AÉ¥½ÉMÑ…Ñ¥…ÁÍ	½Õ¹‘)…¸ÀÈ(€€€€€€€ÉÜm1¥ÍÐ¹™½É…±³Š
+	}µ…Á}±•™Ñ}¥™˜±1¥ÍÐ¹™½É…±³Š
+	}µ…Á}É¥¡Ñ}¥™˜±1¥ÍÐ¹™½É…±³Š
+	}Í…µ•t(€€€€€€€¥¹ÑÉ¼É½±”|(€€€€€€€•á…Ð¡AÉ¥½ÈÉ½±”(€€€€€ƒ
+Ü•á…Ð€¹½¹ÌƒŠ~¡¡I•¥½¸±™Õ¸||ôûŠ~¡¡I•¥½¸±±•}É™³Š~§Š~¤(€€€€€€€€€€ ¹½¹ÌƒŠ~¡¹½Éµ}¹½¹¹•œ|±™Õ¸||ôûŠ~¡¹½Éµ}¹½¹¹•œ|±±•}É™³Š~§Š~¤(€€€€€€€€€€€€ ¹½¹ÌƒŠ~¡¹½Éµ}¹½¹¹•œ|±™Õ¸||ôûŠ~¡¹½Éµ}¹½¹¹•œ|±±•}É™³Š~§Š~¤€¹¹¥°¤¤(€€€ƒ
+Ü…ÁÁ±ä…ÑÕ…±½ÉÉ•Ñ•‘¥á•‘M½É•	½Õ¹‘5…Á)…¸ÀÈ(€€€€€¥¹ÑÉ¼¬(€€€€€É…Í•Ì é…ÑÕ…±=±‘M•±•Ñ•‘A½ÍÑI½±•=™-•äÐÌÈ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡)…¸ÀÈ…¹¡½Èƒ>¤(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…É)…¸ÀÈ…¹¡½Èƒ>¤µÕ±Ð	Í•Ð-Í•Ð<¬Ý¥Ñ }óŠ~¡‘ñÇŠ~¤(€€€€€ƒ
+ÜÍ¥µÀm…ÑÕ…±=±‘M•±•Ñ•‘A½ÍÑI½±•Q½Ñ…±AÉ¥”ÐÌÈ±¡t(€€€€€ƒ
+ÜÍ¥µÁ„m…ÑÕ…±=±‘M•±•Ñ•‘A½ÍÑI½±•Q½Ñ…±AÉ¥”ÐÌÈ±¡tÕÍ¥¹œ¡(€€€€€ƒ
+ÜÍ¥µÁ„m…ÑÕ…±=±‘M•±•Ñ•‘A½ÍÑI½±•Q½Ñ…±AÉ¥”ÐÌÈ±¡tÕÍ¥¹œ¡M0Ä(€ƒ
+Ü…ÁÁ±ä…ÑÕ…±½ÉÉ•Ñ•‘M•±•Ñ•‘]¥­MÑ…Ñ¥…ÁÍ	½Õ¹‘)…¸ÀÈ(€€€ƒ
+Ü¥¹ÑÉ¼¤Ä(€€€€€•á…ÐƒŠ~¡\¹Ý½}¹½¹¹•œ|||±™Õ¸è¡èôûŠ~ ¡ÝÀÀè¤¹Ý½}¹½¹¹•œ|||±¡<|||è¡ëŠ~§Š~¤(€€€ƒ
+Ü¥¹ÑÉ¼¤¨Ä(€€€€€•á…ÐƒŠ~¡\¹ÝÁ}¹½¹¹•œ|||±™Õ¸è¡èôûŠ~ ¡ÝÀÀè¤¹ÝÁ}¹½¹¹•œ|||±¡@|||è¡ëŠ~§Š~¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M½É•…Ñ½ÉÍ}ÁÉ½‘)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡ÝÀÀè ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±=±‘]¥­AÉ¥µ¥Ñ¥Ù•AÉ¥”ÐÌÈ]5…ÍÑ•È¤(€€€€¡‘Àè ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±A½ÍÑÉ…Á¡-•ä5¸¹Í¡…Á—ŠKŠt¤(€€€€¡ÍÀè ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±±½Í•‘M…±…É-•äM15¸¹Í¡…Á—ŠKŠt¤(€€€€£>¡…Éé1¥¹¬8¹Ù…³ŠKŠwŠKŠt¤¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤è(€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M½É•…Ñ½ÉÍ)…¸ÀÈ…¹¡½Èƒ>±ÌÝÀÀ‘ÀÍÀƒ>¡…É¤¹µ…À(€€€€€€€€¡™Õ¸˜ôù˜è¤¤¹ÁÉ½ô(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M•±•Ñ•‘M…±…ÉAÉ¥•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…Éè¨(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑQ½Ñ…±AÉ¥•)…¸ÀÈ…¹¡½Èƒ>€¡‘Àè¤€¡ÍÀè¤¨(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M•±•Ñ•‘]¥­	…É•AÉ¥•)…¸ÀÈ…¹¡½Èƒ>±Ì€¡ÝÀÀè¤èõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M½É•…Ñ½ÉÍ)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M•±•Ñ•‘M…±…ÉAÉ¥•)…¸ÀÈ(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑQ½Ñ…±AÉ¥•)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M•±•Ñ•‘]¥­	…É•AÉ¥•)…¸ÀÈ(€Í¥µÀ½¹±äm1¥ÍÐ¹µ…Á}…ÁÁ•¹±1¥ÍÐ¹ÁÉ½‘}…ÁÁ•¹±1¥ÍÐ¹µ…Á}µ…À±Õ¹Ñ¥½¸¹½µÁ}‘•˜±1¥ÍÐ¹µ…Á}½¹Ì°(€€€1¥ÍÐ¹ÁÉ½‘}½¹Ì±1¥ÍÐ¹µ…Á}¹¥°±1¥ÍÐ¹ÁÉ½‘}¹¥°±…ÑÕ…±áÁ±¥¥Ñ¡½Í•¹AÉ¥½É…Ñ½ÉÍ}ÁÉ½‘)…¸ÀÈ°(€€€…ÑÕ…±áÁ±¥¥ÑM•±•Ñ•‘]¥­…Ñ½ÉÍ}ÁÉ½‘)…¸ÀÉt(€É¥¹œ()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ¥¹•‘=ÕÑÁÕÑ5…ÍÍ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡ÝÀÀè ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±=±‘]¥­AÉ¥µ¥Ñ¥Ù•AÉ¥”ÐÌÈ]5…ÍÑ•È¤(€€€€¡‘Àè ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±A½ÍÑÉ…Á¡-•ä5¸¹Í¡…Á—ŠKŠt¤(€€€€¡ÍÀè ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±±½Í•‘M…±…É-•äM15¸¹Í¡…Á—ŠKŠt¤(€€€€£>¡…Éé1¥¹¬8¹Ù…³ŠKŠwŠKŠt¤¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡¡ëŠ"È³ŠX¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜èÈ¸ÄÈ¸È¸ÄÈ¸È¸ËŠ[Š&‘‘ÀèÈ¤(€€€€¡¡ÌëŠ"È³ŠX¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…É)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜èÈ¸ÄÈ¸ÄÈ¸ËŠ[Š&‘ÍÀèÈ¤(€€€€¡¡DèÃŠ&‘…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M•±•Ñ•‘M…±…ÉAÉ¥•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…Éè¤è(€€€€£Š"E½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤°(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ¥¹•‘A½Í¥Ñ¥Ù•¹Ù•±½Á•)…¸ÀÈ…¹¡½Èƒ>±ÌÝÀÀ‘ÀÍÀƒ>¡…Éè½ÕÐ§Š&(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M•±•Ñ•‘M…±…ÉAÉ¥•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…Éè¨(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑQ½Ñ…±AÉ¥•)…¸ÀÈ…¹¡½Èƒ>€¡‘Àè¤€¡ÍÀè¤¨(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M•±•Ñ•‘]¥­	…É•AÉ¥•)…¸ÀÈ…¹¡½Èƒ>±Ì€¡ÝÀÀè¤èõ‰ä(€±…ÍÍ¥…°(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ð¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹½µ¥¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±½µÁ…É¥Í½¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±1½…±ÍÍ¥¹µ•¹Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À(€±•Ð­•äèõ…ÑÕ…±=±‘1…Ñ•É%¹¡•É¥Ñ•‘Q¡É••1¥ÍÑ-•äÐÌÈ(€±•ÐDèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M•±•Ñ•‘M…±…ÉAÉ¥•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…Éè(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ	…Í¥ÍAÉ¥•)…¸ÀÈ…¹¡½Èƒ>€¡‘Àè¤€¡ÍÀè¤(€¡…Ù”¡ëŠ"°ÃŠ&‘èõ™Õ¸ôø¡¹½Éµ}¹½¹¹•œ|¤¹ÑÉ…¹Ì(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ	…Í¥ÍAÉ¥•	½Õ¹‘)…¸ÀÈ…¹¡½Èƒ>€¡‘Àè¤€¡ÍÀè¤è¡¡Ì¤(€¡…Ù”¡\èõ…ÑÕ…±áÁ±¥¥ÑM•±•Ñ•‘A½ÍÑ]¥­5…ÍÍ)…¸ÀÈ€¡™Õ¸¤ÀôùÀ¸Ä¤(€€€€¡™Õ¸¤Àôø€¡ÝÀÀè¤¹Ý¼€¡­•ä¤¤À¸ÄÀ¸È¤€¡™Õ¸¤¨Àôø¡ÝÀÀè¤¹ÝÀ€¡­•ä¤¤€¡­•ä¨¤À¤€Ä(€€€€¡™Õ¸¤Àôø¡ÝÀÀè¤¹Ý½}¹½¹¹•œ|||¤€¡™Õ¸¤¨Àôø¡ÝÀÀè¤¹ÝÁ}¹½¹¹•œ|||¤(€€€D¡D¡(€¡…Ù”¡Á½ÍÐèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ	…Í¥Í5…ÍÍ	½Õ¹‘)…¸ÀÈ…¹¡½Èƒ>€¡‘Àè¤€¡ÍÀè¤è¡¡Ì(€¡…Ù”¡‰…É”èÃŠ&‘…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M•±•Ñ•‘]¥­	…É•AÉ¥•)…¸ÀÈ…¹¡½Èƒ>±Ì€¡ÝÀÀè¤èô(€€€…ÑÕ…±áÁ±¥¥ÑM•±•Ñ•‘	…É•AÉ¥•9½¹¹•)…¸ÀÈ||€Ä(€€€€€€¡™Õ¸¤Àôø¡ÝÀÀè¤¹Ý½}¹½¹¹•œ|||¤€¡™Õ¸¤¨Àôø¡ÝÀÀè¤¹ÝÁ}¹½¹¹•œ|||¤(€…±Œ(€€€Š&D¨£Š"Eé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤±¤¨(€€€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M•±•Ñ•‘]¥­	…É•AÉ¥•)…¸ÀÈ…¹¡½Èƒ>±Ì€¡ÝÀÀè¤èõ‰ä(€€€€€Í¥µÁ„mD±±­•ä±±±À±¡À±±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M•±•Ñ•‘M…±…ÉAÉ¥•)…¸ÀÈ°(€€€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ¥¹•‘A½Í¥Ñ¥Ù•¹Ù•±½Á•)…¸ÀÈ±…ÑÕ…±=±‘1…Ñ•É9•áÑ	…Í¥Í¹Ù•±½Á”ÐÌÈ°(€€€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M•±•Ñ•‘]¥­	…É•AÉ¥•)…¸ÀÈ±½¹•}Á½Ü±½¹•}µÕ±tÕÍ¥¹œ¡\(€€€Š&‘|èõµÕ±}±•}µÕ±}½™}¹½¹¹•}É¥¡Ð€¡µÕ±}±•}µÕ±}½™}¹½¹¹•}±•™Ð¡Á½ÍÐ¡D¤¡‰…É”((¼´´Q¡”…ÑÕ…°Í•±•Ñ•½É¥¥¹…°±…ÍÌ½•™™¥¥•¹Ð‰•™½É”¥ÑÌ)½¹”…ÕÍÍ¥…¸µ…É¥¹…°¸Q¡”µ…É¥¸¥Ì•á…Ñ±ä½É¥¥¹…°1•µµ„(ÄÀ¸àÌ½µÁ±•Ñ”É•µ½Ñ”Õ…É¥µÁ±¥…Ñ¥½¸½¸Ñ¡”Í…µ”>ì)¥Ð¥Ì„•¹Õ¥¹”Á¡åÍ¥…°Í½ÕÉ”É••¥ÁÐ°¹½Ð…¹½Ñ¡•ÈÍ…±…È)½È…É‰¥ÑÉ…ÉäÝ•¥¡Ð¸=É¥¥¹…°DôÄ™½ÈÕ¹µ…É­•½É‘¥¹…Éä€¡…¹)•áÁ±¥¥Ð•áÑ•É¹…°µµ…É­•È½•™™¥¥•¹Ð™¥á•¥¸Ñ¡”…ÍÍ¥¹•)‰…¹¬¤¸Q¡”É…É”ÁÉ•™¥àÁÉ½‘ÕÐ¥Ì¥¸Ñ¡”‘¥É•Ð‰…Í”=9¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€£>¡…Éƒ>¥¹Ðƒ>É…É”é1¥¹¬8¹Ù…³ŠKŠwŠKŠt¤£>½ÕÐëŠwŠKŠt¤¡0ëŠt¤¡‘½ÕÐëŠT¤(€€€€¡µ…É¥¸ëŠ"”è°¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹É•µ½Ñ””õÑÉÕ—ŠH(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹ÑAÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>¥¹Ð(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¥¹Ð”¤ëŠ&€ÃŠH(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½ÐÌÈ€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤Ø¹Ð(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹MÕÁÁ½ÉÐ”¤õÑÉÕ—Š"œ(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>¡…É(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¡…É”¤èôÄ¤(€€€€¡½‘é5…É¯ŠI	½½°¤¡½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤¤(€€€€¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤ëŠèô(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ð¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±1½…±ÍÍ¥¹µ•¹Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À(€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ¥¹•‘Ñ)…¸ÀÈ…¹¡½Èƒ>À¡Àƒ>¡…Éƒ>¥¹Ðµ…É¥¸½‘½ÕÐè¨(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉI…Ñ¥½	…Í•]•¥¡Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥É•Ñ	…Í•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…Éƒ>½ÕÐ0‘½ÕÐƒ>É…É”¤€¡™Õ¸|ôøÄ¤è((¼´´AÕÐÑ¡”…ÑÕ…°…ÍÍ¥¹•Í½ÕÉ”¥¹Ñ¼Ñ¡”•á¥ÍÑ¥¹œÍ…±…È)É••¥Ù•ÈÌÍ½É”Í±½Ð‰ä½µµÕÑ…Ñ¥Ù”É•…ÍÍ½¥…Ñ¥½¸½¹±ä¸)Q¡¥Ì¥Ì¹½Ð„¹•ÜÁ¡åÍ¥…°Í½É”°‘•¹Í¥Ñä½È¹½Éµ…±¥é…Ñ¥½¸¸)Q¡”±½…°ÁÉ¥½È™…Ñ½È…¹É…É”ÁÉ•™¥à…É”ÍÑ¥±°•… ½¹”¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Í=Ý¹•ÉM½É•)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€£>¡…Éƒ>¥¹Ðƒ>É…É”é1¥¹¬8¹Ù…³ŠKŠwŠKŠt¤£>½ÕÐëŠwŠKŠt¤¡0ëŠt¤¡‘½ÕÐëŠT¤(€€€€¡µ…É¥¸ëŠ"”è°¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹É•µ½Ñ””õÑÉÕ—ŠH(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹ÑAÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>¥¹Ð(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¥¹Ð”¤ëŠ&€ÃŠH(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½ÐÌÈ€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤Ø¹Ð(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹MÕÁÁ½ÉÐ”¤õÑÉÕ—Š"œ(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>¡…É(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¡…É”¤èôÄ¤(€€€€¡½‘é5…É¯ŠI	½½°¤¡½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤¤¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤è(€€€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•Ð¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±1½…±ÍÍ¥¹µ•¹Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…Éƒ>¥¹Ðƒ>É…É”ƒ>½ÕÐ0‘½ÕÐµ…É¥¸½‘½ÕÐèô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉI…Ñ¥½	…Í•]•¥¡Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥É•Ñ	…Í•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…Éƒ>½ÕÐ0‘½ÕÐƒ>É…É”¤(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ¥¹•‘Ñ)…¸ÀÈ…¹¡½Èƒ>À¡Àƒ>¡…Éƒ>¥¹Ðµ…É¥¸½‘½ÕÐ¤èèõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉI…Ñ¥½	…Í•]•¥¡Ñ)…¸ÀÈ(€€€…ÑÕ…±=±‘I•Ù•ÉÍ•1½…±=Ý¹•ÉM…±…É]•¥¡ÐÐÌÈ(€Í¥µÀ½¹±ämµÕ±}½¹•t(€•á…ÐµÕ±}½µ´||((¼´´Q¡”…ÑÕ…°±½…°¹½¹É…Ñ¥¼‰…Í”ÁÉ¥”¥Ì„ÁÉ½‘ÕÐ½Ù•È)Ñ¡”…ÑÕ…°Í•±•Ñ•¹½¹É…Ñ¥¼½ÁÑ¥½¹…°±…‰•±Ì°Ý¥Ñ É…É”)™…Ñ½ÈƒŠ&Ä¸I…Ñ¥¼±…‰•±Ì…É”9=PµÕ±Ñ¥Á±¥•……¥¸¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í•AÉ¥•)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡ÙÁÉ¥”é1½…±=ÁÐ…¹¡½Èƒ>±ÏŠKŠt¤ëŠtèô(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€ƒŠ"=ÇŠ"!…ÑÕ…±=±‘…µµ…9½¹I…Ñ¥½=ÁÑ¥½¹…°ÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<¹…Õ•MÑ•À¹0¹ÕÑ(€€€€¡±½‰…±Q…‰±”À¤¹Ñ…‰±”¹‘•½É…Ñ•€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•‰½Õ¹‘½µÁ½¹•¹Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É1½…±I…Ñ¥½-•å)…¸ÀÈƒ>¤°(€€€€€¥˜ éÇŠ"!1½…±=ÁÐ…¹¡½Èƒ>±ÌÑ¡•¸ÙÁÉ¥”ƒŠ~¡Ä±£Š~¤•±Í”€À()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í•AÉ¥•	½Õ¹‘)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€£>¡…Éƒ>É…É”é1¥¹¬8¹Ù…³ŠKŠwŠKŠt¤£>½ÕÐëŠwŠKŠt¤¡0ëŠt¤¡‘½ÕÐëŠT¤(€€€€¡ÙÁÉ¥”é1½…±=ÁÐ…¹¡½Èƒ>±ÏŠKŠt¤(€€€€¡¡ÕÉÉ•¹ÐëŠ"Äè³ŠY…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÕÉÉ•¹Ñ5…å•É)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…Éƒ>½ÕÐ0‘½ÕÐÄëŠ[Š&‘ÙÁÉ¥”Ä¤(€€€€¡¡É…É”ëŠ"è”°ÃŠ&‘…ÑÕ…±áÁ±¥¥ÑA¡åÍ¥…±I…É•AÉ½™¥±•)…¸ÀÈ€¡>…¹¡½Èƒ>¤ƒ>É…É”è—Š"œ(€€€€€…ÑÕ…±áÁ±¥¥ÑA¡åÍ¥…±I…É•AÉ½™¥±•)…¸ÀÈ€¡>…¹¡½Èƒ>¤ƒ>É…É”è—Š&Ä¤(€€€€¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤è(€€€ƒŠY…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥É•Ñ	…Í•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…Éƒ>½ÕÐ0‘½ÕÐƒ>É…É”ëŠ[Š&(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í•AÉ¥•)…¸ÀÈ…¹¡½Èƒ>±ÌÙÁÉ¥”èõ‰ä(€±…ÍÍ¥…°(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥É•Ñ	…Í•)…¸ÀÈ…ÑÕ…±=±‘…µµ…9½¹I…Ñ¥½	…Í”ÐÌÈ(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í•AÉ¥•)…¸ÀÈ(€ÉÜm¹½Éµ}µÕ±t(€¡…Ù”¡Hèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…É•…Á)…¸ÀÈ…¹¡½Èƒ>(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤ƒ>É…É”è€¡¡É…É”è¤(€ÉÜm½µÁ±•à¹¹½Éµ}É•…°±I•…°¹¹½Éµ}•Å}…‰Ì±…‰Í}½™}¹½¹¹•œ¡H¸Åt(€…ÁÁ±ä€¡µÕ±}±•}½™}±•}½¹•}É¥¡Ð€¡¹½Éµ}¹½¹¹•œ|¤¡H¸È¤¹ÑÉ…¹Ì(€ÉÜm¹½Éµ}ÁÉ½‘t(€…ÁÁ±ä¥¹Í•Ð¹ÁÉ½‘}±•}ÁÉ½(€ƒ
+Ü¥¹ÑÉ¼Ä¡Ä(€€€•á…Ð¹½Éµ}¹½¹¹•œ|(€ƒ
+Ü¥¹ÑÉ¼Ä¡Ä(€€€ÍÁ±¥Ð€ðìøÍ¥µÁ}…±°m¡ÕÉÉ•¹Ñt()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í•I…É•MÕÁÁ½ÉÑ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€£>¡…Éƒ>É…É”é1¥¹¬8¹Ù…³ŠKŠwŠKŠt¤£>½ÕÐëŠwŠKŠt¤¡0ëŠt¤¡‘½ÕÐëŠT¤(€€€€¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤¡”é1¥¹¬8¹Ù…°¤(€€€€¡¡”é—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…É•1¥¹­M•Ñ)…¸ÀÈƒ>(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤(€€€€¡ é…ÑÕ…±áÁ±¥¥ÑA¡åÍ¥…±I…É•AÉ½™¥±•)…¸ÀÈ€¡>…¹¡½Èƒ>¤ƒ>É…É”è”ôÄ¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥É•Ñ	…Í•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>¡…Éƒ>½ÕÐ0‘½ÕÐƒ>É…É”èôÀèõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥É•Ñ	…Í•)…¸ÀÈ…ÑÕ…±=±‘…µµ…9½¹I…Ñ¥½	…Í”ÐÌÈ(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…É•A±…Ñ•…Õi•É½)…¸ÀÈ…¹¡½Èƒ>(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤ƒ>É…É”è”¡”¡t(€Í¥µÀ((´´¡½½Í”…ÑÕ…°½É¥¥¹…°Íµ½½Ñ Í¡…Á”…¹™¥á•Íµ…±°µ¹½¥Í”(´´µ…É¥¹Ì‰•™½É”Ñ¡”ÍÑ…”™¥Ð¸Q¡”…ÑÕ…°ÍÑ…¹‘…É‘¥é•Í…±”(´´¥ÌÐ½œõØ¹Ð©ÍÅÉÐ¡ä¤°¹½Ð…¸¥¹‘•Á•¹‘•¹Ñ±ä™¥ÑÑ•Ù…É¥…‰±”¸(´´ƒ>½Ý¹•È¥ÌÑ¡”½É¥¥¹…°Íµ½½Ñ Í¡…Á”½¸ÍÅÕ…É•¹½Éµ…±¥é•(´´É…‘¥ÕÌ¸ƒ:ÑI…É—Š&“:Ñ%¹Ð¼ÄØ…¹Ñ¡”…ÑÕ…°‘•±…å•µ…É¥¹Ì…É”(´´É•ÅÕ¥É•‰äÑ¡”½É¥¥¹…°Í½ÕÉ”°¹½Ð„¹•ÜÁ•Èµ±…‰•°™¥Ð¸)Ù…É¥…‰±”€£:Ñ%¹Ðƒ:ÑI…É”ëŠt¤)±½…°¹½Ñ…Ñ¥½¸€‰ÍÑ…¹‘…É‘M…±”ˆôùØ¹Ð©I•…°¹ÍÅÉÐä)±½…°¹½Ñ…Ñ¥½¸€‹>!…Éˆôù™Õ¸€¡|é1¥¹¬8¹Ù…°¤„ôùÍµ…±±AÉ½™¥±”ƒ>½Ý¹•È€ È¨¡¡…ÉÐ©Ø¹Ð¤¤„)±½…°¹½Ñ…Ñ¥½¸€‹>%¹Ðˆôù™Õ¸€¡|é1¥¹¬8¹Ù…°¤„ôùÍµ…±±AÉ½™¥±”ƒ>½Ý¹•È€£:Ñ%¹Ð©ÍÑ…¹‘…É‘M…±”¼à¤„)±½…°¹½Ñ…Ñ¥½¸€‹>I…É”ˆôù…ÑÕ…±½ÉÉ•Ñ•‘•™…Õ±ÑI…É•AÉ½™¥±•)…¸ÀÈ€¡¸èõ8¹Ù…°¤ƒ>½Ý¹•Èƒ:ÑI…É”ÍÑ…¹‘…É‘M…±”(´´ÕÉÉ•¹ÐÉ…Ü½µ•…¸½‘•Ñ•Éµ¥¹…¹Ð½!……ÈÝ½É­•ÉÌ…±É•…‘ä…±°Ñ¡”(´´½É¥¥¹…°Íµ…±±AÉ½™¥±”°Ý¡¥ ÍÅÕ…É•ÌÑ¡”¹½Éµ…±¥é•É…‘¥ÕÌ¸(´´Q¡•¥È‘¥ÍÁ…Ñ¡•ÈÑ¡•É•™½É”É••¥Ù•Ìƒ>½Ý¹•ÈU9MEUI¸(´´…¹Á½ÍÐÝ½É­•ÉÌ½¹ÍÕµ”Õ¹ÍÅÕ…É•¹½É´½É½ÕÐ…¹ÍÅÕ…É”(´´•á…Ñ±ä…ÐÑ¡•¥È‘¥É•Ð…‘…ÁÑ•È¸¼¹½ÐÍÅÕ…É”‰½Ñ ±…å•ÉÌ¸)±½…°¹½Ñ…Ñ¥½¸€‹>=ÕÐˆôû>½Ý¹•È(¼´´Ù•ÉäÉ•Õ±…È½µÁ±•Ñ”É…Ü½Ñ•ÍÐ¥¹ÁÕÐ½˜Ñ¡”¹Õµ‰•É•)¡…ÌÑ¡”Í…µ”½É¥¥¹…°¡…É…¹¥¹Ñ•É¥½È…ÉÕµ•¹ÐÍ•Ð¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±!…É‘%¹ÑÅ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤¡”é½Áä¤è(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¡…É”ô(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¥¹Ð”èõ‰ä(€Í¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ±•ÉÑ¥™åM•±•Ñ•‘AÉ¥½ÉÕ…É‘)…¸ÀÈ°(€€€…ÑÕ…±1½…±9Õµ•É¥I•¥Á•)…¸ÀÈ±•áÁ±¥¥Ñ]¡½±•M¥Ñ•I•¥Á•)…¸ÀÉt((¼´´á…Ð¹½¹é•É¼¥¹Ñ•É¥½ÈÁÉ½‘ÕÐ¥Ù•Ì•… ½É¥¥¹…°)Á¡åÍ¥…°ÍÑ…¹‘…É‘¥é•½±½ÈÉ…‘¥ÕÌ‰½Õ¹°¹½Ð„‰½Õ¹½¸…±°)Õ¹ÕÍ•½ÈÁÕÉ•±ä•½µ•ÑÉ¥ŒT½µ•…¸‘•Á•¹‘•¹¥•Ì¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±9½¥Í•I…‘¥ÕÍ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤¡”é½Áä¤(€€€€¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡¡%¹ÑM…±”èÀó:Ñ%¹Ð©ÍÑ…¹‘…É‘M…±”¼à¤¡¡é•É¼ëŠ"àëŠt°ÓŠ&‘ãŠK>½Ý¹•ÈàôÀ¤(€€€€¡ é…ÑÕ…±=±‘=ÕÁ¥•‘%¹ÑAÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>%¹Ð(€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¥¹Ð”¤ëŠ&€À¤(€€€€¡°é1¥¹¬8¹Ù…°¤¡¡°é³Š" ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¥¹Ð”¤è(€€€…ÑÕ…±=±‘=ÕÁ¥•‘UÍ•‘9½¥Í•I…‘¥ÕÌÐÌÈ€¡>…¹¡½Èƒ>¤è³Š&“:Ñ%¹Ð©ÍÑ…¹‘…É‘M…±”¼Ðèõ‰ä(€¡…Ù”¡ éÍµ…±±AÉ½™¥±”ƒ>½Ý¹•È€£:Ñ%¹Ð©ÍÑ…¹‘…É‘M…±”¼à¤(€€€€€€¡…ÑÕ…±=±‘=ÕÁ¥•‘UÍ•‘9½¥Í•I…‘¥ÕÌÐÌÈ€¡>…¹¡½Èƒ>¤è°§Š&€Àèõ‰ä(€€€¥¹ÑÉ¼¡è(€€€…ÁÁ±ä (€€€Õ¹™½±…ÑÕ…±=±‘=ÕÁ¥•‘%¹ÑAÉ½‘ÕÐÐÌÈ(€€€•á…Ð¥¹Í•Ð¹ÁÉ½‘}•Å}é•É¼¡°¡è(€¡…Ù”¡Èèõ…ÑÕ…±Mµ…±±AÉ½™¥±•UÁÁ•Èƒ>½Ý¹•È||¡%¹ÑM…±”¡é•É¼¡ (€±¥¹…É¥Ñ ((¼´´á¥ÍÑ¥¹œ•á…Ð™½ÕÈµ±•ÑÑ•ÈÉ½ÕÀ½µÁ…É¥Í½¸°É•ÍÑÉ¥Ñ•Ñ¼)Ñ¡”…ÑÕ…°Á½Í¥Ñ¥Ù”ÍÑ½É•±¥¹­Ì€¡¥¹±Õ‘¥¹œ¥¹Ù•ÉÍ”ÕÍ•Ì¤¸)9¼…ÍÍÕµÁÑ¥½¸…‰½ÕÐÑ¡”É…Ü™¥•±½ÕÑÍ¥‘”Ñ¡¥ÌÁ¡åÍ¥…°™…”¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉAÉ¥½É…•I•±…Ñ¥Ù•…Á)…¸ÀÈ¡THé½¹™¥œ8¹Ù…°¤(€€€€¡ÀéI•¥ÍÑ•É•‘…”8¹Ù…°¤¡ƒ:ÔëŠt¤¡£:ÔèÃŠ&“:Ô¤(€€€€¡¡Hé¡½É€¡Á±…ÅÕ•ÑÑ•É½ÕÀHÀ¸Ä€¡½É‘•É•‘…•á¥ÌÀ¸È€À¤€¡½É‘•É•‘…•á¥ÌÀ¸È€Ä¤§Š&‘¤(€€€€¡¡TëŠ"³Š"!…ÑÕ…±=±‘%¹½µ¥¹…•1¥¹­ÌÐÌÈÀ±¡½É€¡T°¨¡H°§Šï
+ä§Š&“:Ô¤è(€€€¡½É€¡Á±…ÅÕ•ÑÑ•É½ÕÀTÀ¸Ä€¡½É‘•É•‘…•á¥ÌÀ¸È€À¤€¡½É‘•É•‘…•á¥ÌÀ¸È€Ä¤§Š&‘¬Ð«:Ôèõ‰ä(€±•Ð\é½¹™¥œ8¹Ù…°èõ™Õ¸°ôù¥˜³Š"!…ÑÕ…±=±‘%¹½µ¥¹…•1¥¹­ÌÐÌÈÀÑ¡•¸T°•±Í”H°(€¡…Ù”¡ÜëŠ"°±¡½É€¡\°¨¡H°§Šï
+ä§Š&È¨£:Ô¼È¤èõ‰ä(€€€¥¹ÑÉ¼°(€€€‰å}…Í•Ì¡°é³Š"!…ÑÕ…±=±‘%¹½µ¥¹…•1¥¹­ÌÐÌÈÀ(€€€ƒ
+ÜÍ¥µÁ„m\±¡±tÕÍ¥¹œ¡T°¡°(€€€ƒ
+Ü¡…Ù”¡èé¡½É€ ÄéMTÈ¤ôÀèõ‰äÉÜoŠA¡½É‘Õ±¥‘•…¸±ÍÕ‰}Í•±˜±¹½Éµ}é•É½t(€€€€€Í¥µÀ½¹±äm\±¥™}¹•œ¡°±µÕ±}¥¹Ù}…¹•°±¡ét(€€€€€±¥¹…É¥Ñ (€¡…Ù”¡Àèõ…ÑÕ…±I•Á…¥É•‘A±…ÅÕ•ÑÑ•…À\HÀ¸Ä€¡½É‘•É•‘…•á¥ÌÀ¸È€À¤(€€€€¡½É‘•É•‘…•á¥ÌÀ¸È€Ä¤€£:Ô¼È¤¡Ü¡H(€¡…Ù”¡”éÁ±…ÅÕ•ÑÑ•É½ÕÀ\À¸Ä€¡½É‘•É•‘…•á¥ÌÀ¸È€À¤€¡½É‘•É•‘…•á¥ÌÀ¸È€Ä¤ô(€€€€€Á±…ÅÕ•ÑÑ•É½ÕÀTÀ¸Ä€¡½É‘•É•‘…•á¥ÌÀ¸È€À¤€¡½É‘•É•‘…•á¥ÌÀ¸È€Ä¤èõ‰ä(€€€Õ¹™½±Á±…ÅÕ•ÑÑ•É½ÕÀ(€€€Í¥µÀm\±…ÑÕ…±=±‘%¹½µ¥¹…•1¥¹­ÌÐÌÉt(€ÉÜm¡•t…Ð¡À(€±¥¹…É¥Ñ ((¼´´±°…ÑÕ…°¥¹¥‘•¹ÐÁ½Í¥Ñ¥Ù”™…”±¥¹­Ì‰•±½¹œÑ¼Õ±±I…Ü)‰•™½É”Ñ¡”Ý¡½±”µÍ¥Ñ”‘•¥Í¥½¸°¥¹±Õ‘¥¹œ¹•…Ñ¥Ù”™±…œÑ•ÍÑÌ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥ÑI•µ½Ñ•…•Õ±±I…Ý)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤¡•Œé½Áä¤(€€€€¡¡Èè¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹É•µ½Ñ”•ŒõÑÉÕ”¤(€€€€¡˜éI•¥ÍÑ•É•‘…”8¹Ù…°¤(€€€€¡¡™…”ëŠ"ãŠ" ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹MÕÁÁ½ÉÐ•Œ°(€€€€€ãŠ"!…ÑÕ…±=±‘%¹½µ¥¹…•Y•ÉÑ¥•ÌÐÌÈ˜¤è(€€€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€…ÑÕ…±=±‘%¹½µ¥¹…•1¥¹­ÌÐÌÈ›Š*±½‰…±Õ±±I…ÜÀ¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤(€€€€€€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤•Œèõ‰ä(€±…ÍÍ¥…°(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡”é•Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM•±•Ñ•‘)…¸ÀÈƒ>èõ‰ä(€€€‰å}½¹ÑÉ„¡¸(€€€Í¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ±•ÉÑ¥™åM•±•Ñ•‘AÉ¥½ÉÕ…É‘)…¸ÀÈ°(€€€€€…ÑÕ…±1½…±9Õµ•É¥I•¥Á•)…¸ÀÈ±¡¹t…Ð¡È(€½‰Ñ…¥¸ƒŠ~¡¬±¡¬±¡É½±—Š~¤èô¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡”¤¸È(€¡…Ù”¡<é¯Š"!½Ý¹•É-•åÌ•Œèõ¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÁÈ(€€€ƒŠ~¡1¥ÍÐ¹µ•µ}Ñ½¥¹Í•Ð¹µÁÈ€¡¡±°¬¤±¡É½±—Š~¤(€½‰Ñ…¥¸ƒŠ~¡à±¡à±¡ÛŠ~¤èõ¡™…”(€¡…Ù”¡àœéãŠ"!½É¥¥¹…±MÕÁÁ½ÉÐÀ¸Ä¸Ä•Œèõ‰ä(€€€Í¥µÁ„m…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ±•ÉÑ¥™åM•±•Ñ•‘AÉ¥½ÉÕ…É‘)…¸ÀÈ°(€€€€€•áÁ±¥¥Ñ]¡½±•M¥Ñ•I•¥Á•)…¸ÀÈ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉAÉ¥½ÉI•¥Á•)…¸ÀÈ±ÁtÕÍ¥¹œ¡à(€¥¹ÑÉ¼°¡°(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ±½‰…±AÉ¥½ÉÕ±±I…Ý)…¸ÀÈ(€…ÁÁ±ä¥¹Í•Ð¹µ•µ}‰¥U¹¥½¸¹µÁÈ(€É•™¥¹”ƒŠ~¡¬±¡<°ýŠ~¤(€…ÁÁ±ä…ÑÕ…±áÁ±¥¥ÑAÉ¥½É=Ý¹•ÉÕ±±I…Ý%¹ÑÉ¥¹Í¥)…¸ÀÈ(€…ÁÁ±ä¥¹Í•Ð¹µ•µ}Õ¹¥½¹}É¥¡Ð(€Õ¹™½±…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½‘I•…‘ÌÐÌÈ…ÑÕ…±=±‘%¹½µ¥¹±…½µÁ±•Ñ•I•…‘ÌÐÌÈ(€•á…Ð¥¹Í•Ð¹µ•µ}‰¥U¹¥½¸¹µÁÈƒŠ~¡à±¡àœ±¥¹Í•Ð¹µ•µ}‰¥U¹¥½¸¹µÁÈ(€€€ƒŠ~¡˜±¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÁÈƒŠ~¡¥¹Í•Ð¹µ•µ}Õ¹¥Ø|±¡ÛŠ~¤±¡³Š~§Š~¤((¼´´Q¡”=5A1QÁ¡åÍ¥…°É•µ½Ñ”Ñ•ÍÐ°¹½Ð¥ÑÌ•¹Ñ•Èµ½¹±ä)…ÁÁÉ½á¥µ…Ñ¥½¸°µ…­•Ì•Ù•Éä¥¹¥‘•¹Ð™…”±¥¹¬Õ¹™É½é•¸¸)Ù•Éä¹½¸µÑÉ•”±¥¹¬¥Ì•á…Ñ±ä¥¸Ñ¡”Í…µ”¥¹ÐÉ…ÜÉ½ÍÑ•È¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥ÑI•µ½Ñ•…•9½É½é•¹)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤¡•Œé½Áä¤(€€€€¡¡ÈÀèÃŠ&‘È¤(€€€€¡¡Èè¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹É•µ½Ñ”•ŒõÑÉÕ”¤(€€€€¡˜éI•¥ÍÑ•É•‘…”8¹Ù…°¤(€€€€¡¡™…”ëŠ"ãŠ" ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹MÕÁÁ½ÉÐ•Œ°(€€€€€ãŠ"!…ÑÕ…±=±‘%¹½µ¥¹…•Y•ÉÑ¥•ÌÐÌÈ˜¤(€€€€¡°é1¥¹¬8¹Ù…°¤¡¡°é³Š"!…ÑÕ…±=±‘%¹½µ¥¹…•1¥¹­ÌÐÌÈ˜¤è(€€€€¡>…¹¡½Èƒ>¤¹™É½é•¸°õ™…±Í”ƒŠ"œ(€€€€€€¡³Š" ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¥¹Ð•Š"¡QÉ•”°õÑÉÕ”¤èõ‰ä(€±…ÍÍ¥…°(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•ÐHèõ•áÁ±¥¥Ñ]¡½±•M¥Ñ•Õ±±I•µ½Ñ•I½ÍÑ•É)…¸ÀÈ€¡™Õ¸”éôùµÕ±Ð€ ¹¥¹°”¤¤QÉ•”(€€€€¡±½‰…±I•µ½Ñ”À¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤¤(€€€€¡±½‰…±Õ±±I…ÜÀ¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤¤(€¡…Ù”¡”é•Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM•±•Ñ•‘)…¸ÀÈƒ>èõ‰ä(€€€‰å}½¹ÑÉ„¡¸(€€€Í¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ±•ÉÑ¥™åM•±•Ñ•‘AÉ¥½ÉÕ…É‘)…¸ÀÈ°(€€€€€…ÑÕ…±1½…±9Õµ•É¥I•¥Á•)…¸ÀÈ±¡¹t…Ð¡È(€¡…Ù”¡I•µ½Ñ”é…ÑÕ…±=±‘]¡½±•M¥Ñ•½µÁ±•Ñ•I•µ½Ñ”ÐÌÈ¹…Õ•MÑ•À¹0Í¥Ñ•ÌÈQÉ•”H•ŒõÑÉÕ”èõ‰ä(€€€Í¥µÁ„mH±À±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ±•ÉÑ¥™åM•±•Ñ•‘AÉ¥½ÉÕ…É‘)…¸ÀÈ°(€€€€€…ÑÕ…±1½…±9Õµ•É¥I•¥Á•)…¸ÀÈ±•áÁ±¥¥Ñ]¡½±•M¥Ñ•I•¥Á•)…¸ÀÈ±¡•tÕÍ¥¹œ¡È(€¡…Ù”¡Õ±°è³Š"!±½‰…±Õ±±I…ÜÀ¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤•Œèô(€€€…ÑÕ…±áÁ±¥¥ÑI•µ½Ñ•…•Õ±±I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ì•Œ¡È˜¡™…”¡°(€…Í•Ì¡ÐéQÉ•”°Ý¥Ñ (€ðÑÉÕ”ôø(€€€½¹ÍÑÉÕÑ½È(€€€ƒ
+Ü¡…¹”…ÑÕ…±É½é•¹1¥¹¬Í¥Ñ•Ì¹…Õ•MÑ•À¹0ÈQÉ•”°õ™…±Í”(€€€€€Í¥µÀm…ÑÕ…±É½é•¹1¥¹¬±¡Ñt(€€€ƒ
+Ü•á…Ð=È¹¥¹È¡Ð(€ð™…±Í”ôø(€€€¡…Ù”¡¸é³Š"!H¹¹½¹QÉ•”•Œèõ‰ä(€€€€€Í¥µÁ„mH±•áÁ±¥¥Ñ]¡½±•M¥Ñ•Õ±±I•µ½Ñ•I½ÍÑ•É)…¸ÀÈ±…ÑÕ…±=±‘]¡½±•M¥Ñ•ÑÕ…±9½¹QÉ••%¹ÁÕÑÌÐÌÉtÕÍ¥¹œ(€€€€€€€€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÁÈƒŠ~¡¡Õ±°±¡ÓŠ~¤¤(€€€¡…Ù”¡˜èõ…ÑÕ…±=±‘]¡½±•M¥Ñ•I•µ½Ñ•}¹½É½é•¸ÐÌÈ¹…Õ•MÑ•À¹0Í¥Ñ•ÌÈQÉ•”H•Œ(€€€€€€¡…ÑÕ…±=±‘]¡½±•M¥Ñ•½µÁ±•Ñ•I•µ½Ñ•=±‘9••ÍÍ…ÉäÐÌÈ¹…Õ•MÑ•À¹0Í¥Ñ•ÌÈQÉ•”H•Œ¡ÈÀ¡I•µ½Ñ”¤°¡¸(€€€½¹ÍÑÉÕÑ½È(€€€ƒ
+Ü•á…Ð¡˜(€€€ƒ
+Ü±•™Ð(€€€€€Í¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ±•ÉÑ¥™åM•±•Ñ•‘AÉ¥½ÉÕ…É‘)…¸ÀÈ°(€€€€€€€…ÑÕ…±1½…±9Õµ•É¥I•¥Á•)…¸ÀÈ±•áÁ±¥¥Ñ]¡½±•M¥Ñ•I•¥Á•)…¸ÀÈ±¡”°(€€€€€€€…ÑÕ…±=±‘]¡½±•M¥Ñ•ÑÕ…±I•Õ±…É%¹ÁÕÑÌÐÌÈ±¡Õ±°±…ÑÕ…±Ñ¥Ù•1¥¹¬±¡Ð±¡˜±Át((¼´´QÉ•”½½É‘¥¹…Ñ•Ì…É”…‰Í•¹Ð°¥¹±Õ‘¥¹œÑ¡•¥ÈÑ¡É•”Á¡åÍ¥…°)½±½ÉÌ¸Q¡•¥È¹½¥Í”É…‘¥ÕÌ½¸…¹ä…ÑÕ…°UÍ•¥Ì•á…Ñ±äé•É¼¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥ÑI•µ½Ñ•QÉ••9½¥Í•i•É½)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤¡°é1¥¹¬8¹Ù…°¤¡¡ÐéQÉ•”°õÑÉÕ”¤è(€€€…ÑÕ…±=±‘=ÕÁ¥•‘UÍ•‘9½¥Í•I…‘¥ÕÌÐÌÈ€¡>…¹¡½Èƒ>¤è°ôÀèõ‰ä(€¡…Ù”¡¸ëŠ"¤éÐ°¡Ý5…ÍÑ•È¹±½Œ¤¤¸ÇŠ&°èõ‰ä(€€€¥¹ÑÉ¼¤¡¤(€€€¡…Ù”¡é…ÑÕ…±Ñ¥Ù•1¥¹¬Í¥Ñ•Ì¹…Õ•MÑ•À¹0ÈQÉ•”¤¹Ù…°¸ÄõÑÉÕ”èõ‰ä(€€€€€•á…Ð€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¤¹ÁÉ½Á•ÉÑä¤¸È(€€€¡…Ù”¡ é¤¹Ù…°¸Äõ°èõ¡¤(€€€ÉÜm¡ ±…ÑÕ…±Ñ¥Ù•1¥¹¬±¡Ñt…Ð¡(€€€Í¥µÀ…Ð¡(€Õ¹™½±…ÑÕ…±=±‘=ÕÁ¥•‘UÍ•‘9½¥Í•I…‘¥ÕÌÐÌÈ(€Í¥µÀm¡¹t((¼´´¥É•ÐUÍ•É••¥ÁÐ™½È…Ñ¥Ù”¥¹ÐìÑÉ•”…Í”¡…Ì¹¼)Á½ÍÍ¥‰±”½±½È½½É‘¥¹…Ñ”¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥ÑI•µ½Ñ•1¥¹­UÍ•‘)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤¡•Œé½Áä¤(€€€€¡°é1¥¹¬8¹Ù…°¤¡¡°é³Š" ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¥¹Ð•Š"¡QÉ•”°õÑÉÕ”¤è(€€€ƒŠ"¤éÐ° ¡>…¹¡½Èƒ>¤¹Ü¹±½Œ¤¤¸Äõ³ŠI§Š" ¡>…¹¡½Èƒ>¤¹ÕÍ•èõ‰ä(€¥¹ÑÉ¼¤¡¤(€É…Í•Ì¡°Ý¥Ñ ¡ñ¡Ð(€ƒ
+Ü•á…Ð€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¥¹ÑUÍ••Œ°¡¤¡¤(€ƒ
+Ü¡…Ù”¡é…ÑÕ…±Ñ¥Ù•1¥¹¬Í¥Ñ•Ì¹…Õ•MÑ•À¹0ÈQÉ•”¤¹Ù…°¸ÄõÑÉÕ”èô(€€€€€€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¤¹ÁÉ½Á•ÉÑä¤¸È(€€€¡…¹”¤¹Ù…°¸Äõ°…Ð¡¤(€€€ÉÜm¡¤±…ÑÕ…±Ñ¥Ù•1¥¹¬±¡Ñt…Ð¡(€€€Í¥µÀ…Ð¡((´´AÉ¥µ¥Ñ¥Ù”ÍÑÉ¥ÐÍ…µ”µÍÑ…”ÍÑ…Ñ¥½¹…Éä½µÁ…É¥Í½¸¥¹ÁÕÑÌ¸(´´Q¡•ä…É”™¥á•…ÑÕ…°¥‘•…°™¥•±‘Ì…ÐÑ¡”¥Ù•¸½ÕÑ•È(´´Í…µÁ±”€¡½¹”±½…°±¥™Ñ•¡…ÉÐÁ•ÈÑÉÕ”¥¹¥‘•¹Ð™…”¥Ì(´´Á•Éµ¥ÑÑ•¤ì¹¼¡½Í•¸…ÕÍÍ¥…¸É•ÁÉ•Í•¹Ñ…Ñ¥Ù”¥Ì…Ù•É…•¸)Ù…É¥…‰±”€¡¥‘•…°ëŠ"…¹¡½Èƒ>€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤°(€½ÁçŠII•¥ÍÑ•É•‘…”8¹Ù…³ŠI½¹™¥œ8¹Ù…°¤)Ù…É¥…‰±”€¡¥‘•…±¥¹”µ•…¹ÉÉ½ÈëŠt¤)Ù…É¥…‰±”€¡¡MÑ…•AÉ½™¥±”èÀó:Ñ%¹Ð©ÍÑ…¹‘…É‘M…±”¼ãŠ"œÀñ¡…ÉÐ©Ø¹ÓŠ"œ(€€ÃŠ&‘µ•…¹ÉÉ½ËŠ"¥‘•…±¥¹”¬Ð©µ•…¹ÉÉ½ËŠ&‘Ø¹Ð¤)Ù…É¥…‰±”€¡¡AÉ½™¥±•i•É¼ëŠ"„ëŠt°ÓŠ&‘‡ŠK>½Ý¹•È„ôÀ¤)Ù…É¥…‰±”€¡¡AÉ½™¥±•=¹”ëŠ"„ëŠt°ÃŠ&‘‡ŠI‡Š&ÇŠK>½Ý¹•È„ôÄ¤)Ù…É¥…‰±”€¡¡%‘•…±¥¹”ëŠ"…¹¡½Èƒ>€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡”é½Áä¤¡˜éI•¥ÍÑ•É•‘…”8¹Ù…°¤°(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹É•µ½Ñ””õÑÉÕ—ŠH(€€€€£Š"ãŠ" ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹MÕÁÁ½ÉÐ”°(€€€€€ãŠ"!…ÑÕ…±=±‘%¹½µ¥¹…•Y•ÉÑ¥•ÌÐÌÈ˜§ŠH(€€€¡½É€¡Á±…ÅÕ•ÑÑ•É½ÕÀ€¡¥‘•…°…¹¡½Èƒ>±Ì”˜¤˜¸Ä(€€€€€€¡½É‘•É•‘…•á¥Ì˜¸È€À¤€¡½É‘•É•‘…•á¥Ì˜¸È€Ä¤§Š&‘¥‘•…±¥¹”¤)Ù…É¥…‰±”€¡¡ÑÕ…±5•…¹1¥¹¬ëŠ"…¹¡½Èƒ>€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡”é½Áä¤¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤¡˜éI•¥ÍÑ•É•‘…”8¹Ù…°¤°(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹É•µ½Ñ””õÑÉÕ—ŠH(€€€€£Š"³Š" ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¥¹Ð”°(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘UÍ•‘9½¥Í•I…‘¥ÕÌÐÌÈ€¡>…¹¡½Èƒ>¤è³Š&“:Ñ%¹Ð©ÍÑ…¹‘…É‘M…±”¼Ð§ŠH(€€€€£Š"ãŠ" ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹MÕÁÁ½ÉÐ”°(€€€€€ãŠ"!…ÑÕ…±=±‘%¹½µ¥¹…•Y•ÉÑ¥•ÌÐÌÈ˜§ŠH(€€€ƒŠ"³Š"!…ÑÕ…±=±‘%¹½µ¥¹…•1¥¹­ÌÐÌÈ˜°(€€€€€¡½É€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è°¨ ¡¥‘•…°…¹¡½Èƒ>±Ì”˜¤°§Šï
+ä§Š&‘µ•…¹ÉÉ½È¤)Ù…É¥…‰±”€¡¡ÑÕ…±	É½…‘5•…¸ëŠ"…¹¡½Èƒ>€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡”é½Áä¤¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤°(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹É•µ½Ñ””õÑÉÕ—ŠH(€€€€£Š"³Š" ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¥¹Ð”°(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘UÍ•‘9½¥Í•I…‘¥ÕÌÐÌÈ€¡>…¹¡½Èƒ>¤è³Š&“:Ñ%¹Ð©ÍÑ…¹‘…É‘M…±”¼Ð§ŠH(€€€ƒŠ"³Š" ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¡…É”°(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘!•±‘A¡åÍ¥…±I…‘¥ÕÌÐÌÈ€¡>…¹¡½Èƒ>¤è³Š&È¨¡¡…ÉÐ©Ø¹Ð¤¤((¼´´Q¡”…ÑÕ…°µ…É¥¸¥Ì‘•É¥Ù•™É½´Ñ¡½Í”½¹É•Ñ”)Á¡åÍ¥…°™¥¹”½µ•…¸‰½Õ¹‘Ì…¹Ñ¡”•á…Ð½É¥¥¹…°½µÁ±•Ñ”)™¥¹¥Ñ”ÁÉ½™¥±”½Ñ•ÍÐ±¥ÍÑÌ¸9¼…É•…Ñ”½½½¡…É…±±‰…¬¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±Õ…É‘5…É¥¹)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤¡”é½Áä¤(€€€€¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡¡Èè¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹É•µ½Ñ””õÑÉÕ”¤(€€€€¡¡¤é…ÑÕ…±=±‘=ÕÁ¥•‘%¹ÑAÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>%¹Ð(€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¥¹Ð”¤ëŠ&€À¤è(€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½ÐÌÈ€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤Ø¹Ð(€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹MÕÁÁ½ÉÐ”¤õÑÉÕ—Š"œ(€€€…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>!…É(€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¡…É”¤èôÄèõ‰ä(€¡…Ù”¡8èõ™Õ¸°¡°ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±9½¥Í•I…‘¥ÕÍ)…¸ÀÈ…¹¡½Èƒ>±Ì”è(€€€¡MÑ…•AÉ½™¥±”¸Ä¡AÉ½™¥±•i•É¼¡¤°¡°(€½¹ÍÑÉÕÑ½È(€ƒ
+ÜÕ¹™½±…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½ÐÌÈ(€€€…ÁÁ±ä‘•¥‘•}•Å}ÑÉÕ”(€€€¥¹ÑÉ¼à¡à(€€€Õ¹™½±…ÑÕ…±=±‘%¹½µ¥¹±…	…ÐÌÈ(€€€…ÁÁ±ä‘•¥‘•}•Å}™…±Í”(€€€É¥¹ÑÉ¼ƒŠ~¡˜±¡˜±¡‰…“Š~¤(€€€¡…Ù”¡™…”èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉAÉ¥½É…•I•±…Ñ¥Ù•…Á)…¸ÀÈ€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤(€€€€€€¡¥‘•…°…¹¡½Èƒ>±Ì”˜¤˜¥‘•…±¥¹”µ•…¹ÉÉ½È¡MÑ…•AÉ½™¥±”¸È¸È¸Ä(€€€€€€¡¡%‘•…±¥¹”…¹¡½Èƒ>±Ì”˜¡ÈƒŠ~¡à±¡à±¡›Š~¤¤(€€€€€€¡¡ÑÕ…±5•…¹1¥¹¬…¹¡½Èƒ>±Ì”è˜¡È¡8ƒŠ~¡à±¡à±¡›Š~¤¤(€€€•á…Ð€¡¹½Ñ}±Ñ}½™}”€¡¡™…”¹ÑÉ…¹Ì¡MÑ…•AÉ½™¥±”¸È¸È¸È¤¤¡‰…(€ƒ
+ÜÕ¹™½±…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈ(€€€…ÁÁ±ä¥¹Í•Ð¹ÁÉ½‘}•Å}½¹”(€€€¥¹ÑÉ¼°¡°(€€€¡…Ù”¡Hèõ¡ÑÕ…±	É½…‘5•…¸…¹¡½Èƒ>±Ì”è¡È¡8°¡°(€€€¡…Ù”¡¹½¸èÃŠ&‘…ÑÕ…±=±‘=ÕÁ¥•‘!•±‘A¡åÍ¥…±I…‘¥ÕÌÐÌÈ€¡>…¹¡½Èƒ>¤è°èõI•…°¹ÍÅÉÑ}¹½¹¹•œ|(€€€¡…Ù”¡‘¥Øé…ÑÕ…±=±‘=ÕÁ¥•‘!•±‘A¡åÍ¥…±I…‘¥ÕÌÐÌÈ€¡>…¹¡½Èƒ>¤è°¼(€€€€€€ È¨¡¡…ÉÐ©Ø¹Ð¤§Š&Äèô¡‘¥Ù}±•}¥™›Š
+ €¡‰ä±¥¹…É¥Ñ m¡MÑ…•AÉ½™¥±”¸È¸Åt¤¤¸È€¡‰äÍ¥µÁ„ÕÍ¥¹œ¡H¤(€€€¡…Ù”¡‘¥ØÀèÃŠ&‘…ÑÕ…±=±‘=ÕÁ¥•‘!•±‘A¡åÍ¥…±I…‘¥ÕÌÐÌÈ€¡>…¹¡½Èƒ>¤è°¼(€€€€€€ È¨¡¡…ÉÐ©Ø¹Ð¤¤èõ‘¥Ù}¹½¹¹•œ¡¹½¸€¡‰ä±¥¹…É¥Ñ m¡MÑ…•AÉ½™¥±”¸È¸Åt¤(€€€•á…Ð¡AÉ½™¥±•=¹”|€¡ÍÅ}¹½¹¹•œ|¤€¡‰ä¹±¥¹…É¥Ñ ¤(´´1¥Ñ•É…°ÍÑ…Ñ¥½¹…ÉäÉ•±…Ñ¥Ù”¥‘•…°™É½´Ñ¡”½É¥¥¹…°…ÑÕ…°(´´Á¡åÍ¥…°Í¡•‘Õ±•±¥¹•…ÈÉ•ÍÁ½¹Í”}ÑÈ€´É•Á±¥„¡¤¸(´´Í•Á…É…Ñ”±½…°½µÁ…É¥Í½¸¥Ì…±±½Ý•™½È•… ÑÉÕ”Á¡åÍ¥…°(´´™…”…¹•… ¡…É…ÉÕµ•¹Ð°¹½Ð„‘¥™™•É•¹Ð¹½Éµ…±¥é•±…Ü¸)Ù…É¥…‰±”€¡É•±…Ñ¥Ù”ëŠ"…¹¡½Èƒ>€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤°(€½ÁçŠII•¥ÍÑ•É•‘…”8¹Ù…³ŠI1¥¹¬8¹Ù…³ŠI¥¸€ÏŠKŠt¤)Ù…É¥…‰±”€¡‰É½…‘I•±…Ñ¥Ù”ëŠ"…¹¡½Èƒ>€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤°(€½ÁçŠI1¥¹¬8¹Ù…³ŠI1¥¹¬8¹Ù…³ŠI¥¸€ÏŠKŠt¤)Ù…É¥…‰±”€¡½½É‘¥¹…Ñ•ÉÉ½ÈëŠt¤)Ù…É¥…‰±”€¡¡A¡åÍ¥…±MÑ…”èÀñØ¹ÓŠ"œÀñ¡…ÉÓŠ"œÀó:Ñ%¹ÓŠ"œÃŠ&‘½½É‘¥¹…Ñ•ÉÉ½ËŠ"œ(€ƒ:Ñ%¹ÓŠ&Ä¼ÄËŠ"Ÿ:Ñ%¹ÓŠ&‘¡…ÉÐ¼ÛŠ"½½É‘¥¹…Ñ•ÉÉ½ËŠ&‘Ø¹Ð¼ÐãŠ"½½É‘¥¹…Ñ•ÉÉ½ËŠ&‘¡…ÉÐ©Ø¹Ð¼ÈÐ¤)Ù…É¥…‰±”€¡¡I…‘¥ÕÌèÃŠ&‘È¤)Ù…É¥…‰±”€¡¡MÑ…Ñ¥½¹…Éå…”ëŠ"…¹¡½Èƒ>€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡•Œé½Áä¤¡˜éI•¥ÍÑ•É•‘…”8¹Ù…°¤°(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹É•µ½Ñ”•ŒõÑÉÕ—ŠH(€€€€£Š"ãŠ" ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹MÕÁÁ½ÉÐ•Œ°(€€€€€ãŠ"!…ÑÕ…±=±‘%¹½µ¥¹…•Y•ÉÑ¥•ÌÐÌÈ˜§ŠH(€€€¡½É€¡Á±…ÅÕ•ÑÑ•É½ÕÀ€¡…ÑÕ…±I•µ½Ñ•%‘•…±¥•±‘)…¸ÀÈ€¡>…¹¡½Èƒ>¤€¡É•±…Ñ¥Ù”…¹¡½Èƒ>±Ì•Œ˜¤¤(€€€€€€˜¸Ä€¡½É‘•É•‘…•á¥Ì˜¸È€À¤€¡½É‘•É•‘…•á¥Ì˜¸È€Ä¤§Š&‘Ø¹Ð¼Ð¤)Ù…É¥…‰±”€¡¡MÑ…Ñ¥½¹…Éå5•…¸ëŠ"…¹¡½Èƒ>€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡•Œé½Áä¤¡˜éI•¥ÍÑ•É•‘…”8¹Ù…°¤°(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹É•µ½Ñ”•ŒõÑÉÕ—ŠH(€€€€£Š"ãŠ" ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹MÕÁÁ½ÉÐ•Œ°(€€€€€ãŠ"!…ÑÕ…±=±‘%¹½µ¥¹…•Y•ÉÑ¥•ÌÐÌÈ˜§ŠH(€€€ƒŠ"³Š"!…ÑÕ…±=±‘%¹½µ¥¹…•1¥¹­ÌÐÌÈ˜³Š"„°(€€€€€ñ…ÑÕ…±=ÕÑ•É!•±‘€¡>…¹¡½Èƒ>¤€À€¡°±„¤µÉ•±…Ñ¥Ù”…¹¡½Èƒ>±Ì•Œ˜°…óŠ&‘½½É‘¥¹…Ñ•ÉÉ½È¤)Ù…É¥…‰±”€¡¡MÑ…Ñ¥½¹…Éå	É½…ëŠ"…¹¡½Èƒ>€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡•Œé½Áä¤¡°é1¥¹¬8¹Ù…°¤°(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹É•µ½Ñ”•ŒõÑÉÕ—ŠH(€€€³Š" ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¡…É•ŠH(€€€ƒŠ"EŒé¥¸€Ì±ñ‰É½…‘I•±…Ñ¥Ù”…¹¡½Èƒ>±Ì•Œ°°óŠ&‘¡…ÉÐ©Ø¹Ð¤)Ù…É¥…‰±”€¡¡MÑ…Ñ¥½¹…Éå	É½…‘5•…¸ëŠ"…¹¡½Èƒ>€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡•Œé½Áä¤¡°é1¥¹¬8¹Ù…°¤°(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹É•µ½Ñ”•ŒõÑÉÕ—ŠH(€€€³Š" ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¡…É•ŠKŠ"„°(€€€€€ñ…ÑÕ…±=ÕÑ•É!•±‘€¡>…¹¡½Èƒ>¤€À€¡°±„¤µ‰É½…‘I•±…Ñ¥Ù”…¹¡½Èƒ>±Ì•Œ°°…óŠ&‘½½É‘¥¹…Ñ•ÉÉ½È¤)±½…°¹½Ñ…Ñ¥½¸€‰•ÉÉ½ÈˆôøÌ¨¡½½É‘¥¹…Ñ•ÉÉ½È¯:Ñ%¹Ð©Ø¹Ð¼Ð¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA¡åÍ¥…±5…É¥¹Í)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤¡•Œé½Áä¤(€€€€¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡¡Èè¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹É•µ½Ñ”•ŒõÑÉÕ”¤(€€€€¡¡¤é…ÑÕ…±=±‘=ÕÁ¥•‘%¹ÑAÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>%¹Ð(€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¥¹Ð•Œ¤ëŠ&€À¤è(€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½ÐÌÈ€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤Ø¹Ð(€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹MÕÁÁ½ÉÐ•Œ¤õÑÉÕ—Š"œ(€€€…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>!…É(€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¡…É•Œ¤èôÄèõ‰ä(€½‰Ñ…¥¸ƒŠ~¡¡Ð±¡¡…ÉÐ±£:Ð±£:Ô±£:ÑÐ±£:ÑŒ±£:ÕÐ±£:ÕŠ~¤èõ¡A¡åÍ¥…±MÑ…”(€¡…Ù”£:ÑÐœë:Ñ%¹Ð©Ø¹Ð¼ÓŠ&‘Ø¹Ð¼Ðàèõ‰ä(€€€¹±¥¹…É¥Ñ mµÕ±}±•}µÕ±}½™}¹½¹¹•}É¥¡Ð£:ÑÐ¡Ð¹±•t(€¡…Ù”£:ÑŒœë:Ñ%¹Ð©Ø¹Ð¼ÓŠ&‘¡…ÉÐ©Ø¹Ð¼ÈÐèõ‰ä(€€€¹±¥¹…É¥Ñ mµÕ±}±•}µÕ±}½™}¹½¹¹•}É¥¡Ð£:ÑŒ¡Ð¹±•t(€¡…Ù”¡•ÉÉ½ÈÀèÃŠ&‘•ÉÉ½Èèõ‰äÁ½Í¥Ñ¥Ù¥Ñä(€¡…Ù”¡•ÉÉ½ÉPé•ÉÉ½ËŠ&‘Ø¹Ð¼àèõ‰ä±¥¹…É¥Ñ (€¡…Ù”¡•ÉÉ½Éé•ÉÉ½ËŠ&‘¡…ÉÐ©Ø¹Ð¼Ðèõ‰ä±¥¹…É¥Ñ (€±•Ð%‘•…°èõ™Õ¸…¹¡½Èƒ>±Ì•Œ˜ôù…ÑÕ…±I•µ½Ñ•%‘•…±¥•±‘)…¸ÀÈ€¡>…¹¡½Èƒ>¤(€€€€¡É•±…Ñ¥Ù”…¹¡½Èƒ>±Ì•Œ˜¤(€¡…Ù”¡ÌèÀó:Ñ%¹Ð©ÍÑ…¹‘…É‘M…±”¼ãŠ"œÀñ¡…ÉÐ©Ø¹ÓŠ"œÃŠ&‘•ÉÉ½ËŠ"Ø¹Ð¼Ð¬Ð©•ÉÉ½ËŠ&‘Ø¹Ðèõ‰ä(€€€•á…ÐƒŠ~¡‰äÁ½Í¥Ñ¥Ù¥Ñä±‰äÁ½Í¥Ñ¥Ù¥Ñä±¡•ÉÉ½ÈÀ±‰ä±¥¹…É¥Ñ£Š~¤(€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±Õ…É‘5…É¥¹)…¸ÀÈ%‘•…°€¡Ø¹Ð¼Ð¤•ÉÉ½È¡Ì¡AÉ½™¥±•i•É¼¡AÉ½™¥±•=¹”(€€€¡MÑ…Ñ¥½¹…Éå…”€ý|€ý|…¹¡½Èƒ>±Ì•Œè¡È¡¤(€ƒ
+Ü¥¹ÑÉ¼„Ì±ÍŒ”èÀ˜¡ÈÀ¡8¡™…”°¡°(€€€¡…Ù”¡±¥¹¬èõ…ÑÕ…±áÁ±¥¥ÑI•µ½Ñ•…•9½É½é•¹)…¸ÀÈ„Ì±ÍŒ”¡I…‘¥ÕÌ¡ÈÀ˜¡™…”°¡°(€€€¡…Ù”¡Tèõ…ÑÕ…±áÁ±¥¥ÑI•µ½Ñ•1¥¹­UÍ•‘)…¸ÀÈ„Ì±ÍŒ”°¡±¥¹¬¸È(€€€¡…Ù”¡¹½¥Í”é…ÑÕ…±=±‘=ÕÁ¥•‘UÍ•‘9½¥Í•I…‘¥ÕÌÐÌÈ€¡>„Ì¤èÀ³Š&“:Ñ%¹Ð©Ø¹Ð©I•…°¹ÍÅÉÐä¼Ðèõ‰ä(€€€€€É…Í•Ì¡±¥¹¬¸ÈÝ¥Ñ ¡•ñ¡ÑÉ•”(€€€€€ƒ
+ÜÍ¥µÁ„mµÕ±}…ÍÍ½tÕÍ¥¹œ¡8°¡”(€€€€€ƒ
+ÜÉÜm…ÑÕ…±áÁ±¥¥ÑI•µ½Ñ•QÉ••9½¥Í•i•É½)…¸ÀÈ„ÌèÀ°¡ÑÉ••t(€€€€€€€Á½Í¥Ñ¥Ù¥Ñä(€€€•á…Ð…ÑÕ…±I•µ½Ñ•%‘•…±¡½É‘)…¸ÀÈ€¡>„Ì¤èÀ°€¡É•±…Ñ¥Ù”„Ì±ÍŒ”˜¤(€€€€€½½É‘¥¹…Ñ•ÉÉ½Èƒ:Ñ%¹ÐØ¹Ð¡ä¡±¥¹¬¸Ä¡T(€€€€€€¡¡MÑ…Ñ¥½¹…Éå5•…¸„Ì±ÍŒ”˜¡ÈÀ¡™…”°¡°¤¡¹½¥Í”(€ƒ
+Ü¥¹ÑÉ¼„Ì±ÍŒ”èÀ¡ÈÀ¡8°¡°(€€€¡…Ù”¡¤é³Š" ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ„Ì±ÍŒ¤¹¥¹Ð”èõ‰ä(€€€€€ÉÝ„oŠA…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±!…É‘%¹ÑÅ)…¸ÀÈ„Ì±ÍŒ•t(€€€¡…Ù”¡ èõ…ÑÕ…±I•µ½Ñ•%‘•…±	É½…‘)…¸ÀÈ€¡>„Ì¤èÀ°€¡‰É½…‘I•±…Ñ¥Ù”„Ì±ÍŒ”°¤(€€€€€½½É‘¥¹…Ñ•ÉÉ½Èƒ:Ñ%¹ÐØ¹Ð¡…ÉÐ¡ä(€€€€€€¡…ÑÕ…±áÁ±¥¥ÑI•µ½Ñ•1¥¹­UÍ•‘)…¸ÀÈ„Ì±ÍŒ”°€¡=È¹¥¹°¡¤¤¤(€€€€€€¡¡MÑ…Ñ¥½¹…Éå	É½…‘5•…¸„Ì±ÍŒ”°¡ÈÀ¡°¤(€€€€€€¡‰äÍ¥µÁ„mµÕ±}…ÍÍ½tÕÍ¥¹œ¡8°¡¤¤€¡¡MÑ…Ñ¥½¹…Éå	É½…„Ì±ÍŒ”°¡ÈÀ¡°¤(€€€±¥¹…É¥Ñ )±½…°¹½Ñ…Ñ¥½¸€‰…±±±…ÍÍ5…É¥¹Ìˆôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA¡åÍ¥…±5…É¥¹Í)…¸ÀÈ(€¡AÉ½™¥±•i•É¼¡AÉ½™¥±•=¹”É•±…Ñ¥Ù”‰É½…‘I•±…Ñ¥Ù”½½É‘¥¹…Ñ•ÉÉ½È¡A¡åÍ¥…±MÑ…”(€¡I…‘¥ÕÌ¡MÑ…Ñ¥½¹…Éå…”¡MÑ…Ñ¥½¹…Éå5•…¸¡MÑ…Ñ¥½¹…Éå	É½…¡MÑ…Ñ¥½¹…Éå	É½…‘5•…¸((¼´´1¥Ñ•É…°¹•ÍÑ•É…É”Ý¥‘Ñ è¹½¹é•É¼É…É”ÁÉ½™¥±”¥µÁ±¥•Ì)½É¥¥¹…°¥¹Ñ•É¥½ÈÁÉ½™¥±”•á…Ñ±ä½¹”¸9¼¥¹‘•Á•¹‘•¹Ð•Ù•¹Ð)½È•áÑÉ„½Áä¸Q¡¥Ì¥ÌÑ¡”…ÑÕ…°½É¥¥¹…°Í•±•Ñ•ÍÁ±¥Ð¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…É•%¹Í¥‘•%¹Ñ•É¥½É)…¸ÀÈ(€€€€¡¡I…É”èÀó:ÑI…É”©ÍÑ…¹‘…É‘M…±”¼È¤¡¡%¹ÐèÀó:Ñ%¹Ð©ÍÑ…¹‘…É‘M…±”¼à¤(€€€€¡¡Üë:ÑI…É”©ÍÑ…¹‘…É‘M…±—Š&“:Ñ%¹Ð©ÍÑ…¹‘…É‘M…±”¼à¤(€€€€¡”é1¥¹¬8¹Ù…°¤¡„ëŠt¤¡¡„èÃŠ&‘„¤¡¡Äë>I…É””‡Š&€À¤ë>%¹Ð”„ôÄèõ‰ä(€¡…Ù” èõ…ÑÕ…±Mµ…±±AÉ½™¥±•UÁÁ•Èƒ>½Ý¹•È||¡I…É”¡AÉ½™¥±•i•É¼¡Ä(€•á…Ð…ÑÕ…±½ÉÉ•Ñ•‘Mµ…±±AÉ½™¥±•=¹•)…¸ÀÈ|||¡%¹Ð¡„€¡‰ä±¥¹…É¥Ñ ¤¡AÉ½™¥±•=¹”((¼´´Q¡”…ÑÕ…°Í•±•Ñ•½µÁ…¹¥½¸¥Ì¥‘•¹Ñ¥…±±äé•É¼½¸Ñ¡”)ÍÑÉ¥Ð½É¥¥¹…°Íµ…±±•ÈÉ…É”ÁÉ½‘ÕÐ¸Q¡”•á…Ð¥¹Ð±¥ÍÐ¥Ì)Ñ¡”½É¥¥¹…°±½‰…°½µÁ…¹¥½¸É½ÍÑ•È°¹½Ð„¹•Ü…É‰¥ÑÉ…Éä±¥ÍÐ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É½µÁ…¹¥½¹I…É•i•É½)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤¡•Œé½Áä¤(€€€€¡(é¥¹Í•Ð5…É¬¤¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡¡I…É”èÀó:ÑI…É”©ÍÑ…¹‘…É‘M…±”¼È¤¡¡%¹ÐèÀó:Ñ%¹Ð©ÍÑ…¹‘…É‘M…±”¼à¤(€€€€¡¡Üë:ÑI…É”©ÍÑ…¹‘…É‘M…±—Š&“:Ñ%¹Ð©ÍÑ…¹‘…É‘M…±”¼à¤(€€€€¡¡Èè¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹É•µ½Ñ”•ŒõÑÉÕ”¤(€€€€¡¡Øè¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹Ù…É¥…¹Ð•Œô¹½µÁ…¹¥½¸¤(€€€€¡¡)½¥¹Ðé…ÑÕ…±áÁ±¥¥ÑI…É•)½¥¹Ñ)…¸ÀÈ€¡>…¹¡½Èƒ>¤ƒ>I…É”(€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¥¹Ð•Œ¤¹Ñ½1¥ÍÐëŠ&€À¤è(€€€€¡…ÑÕ…±=±‘=ÕÁ¥•‘A¡åÍ¥…±Õ…É‘•‘AÉ¥½ÈÐÌÈ€¡>…¹¡½Èƒ>¤€¡™Õ¸”éôùµÕ±Ð€ ¹¥¹°”¤¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤Ø¹Ðƒ>!…Éƒ>%¹Ð(€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤@è¤¹½±‘•Œ(ôÀèõ‰ä(€±…ÍÍ¥…°(€±•ÐHèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡¤é…ÑÕ…±=±‘=ÕÁ¥•‘%¹ÑAÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>%¹Ð€¡H¹¥¹Ð•Œ¤èôÄèõ‰ä(€€€Õ¹™½±…ÑÕ…±=±‘=ÕÁ¥•‘%¹ÑAÉ½‘ÕÐÐÌÈ(€€€…ÁÁ±ä¥¹Í•Ð¹ÁÉ½‘}•Å}½¹”(€€€¥¹ÑÉ¼°¡°(€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…É•%¹Í¥‘•%¹Ñ•É¥½É)…¸ÀÈ¡AÉ½™¥±•i•É¼¡AÉ½™¥±•=¹”¡I…É”¡%¹Ð¡Ü°|(€€€€€€¡I•…°¹ÍÅÉÑ}¹½¹¹•œ|¤(€€€¥¹ÑÉ¼¡è(€€€…ÁÁ±ä¡)½¥¹Ð(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑI…É•)½¥¹Ñ)…¸ÀÈ(€€€ÉÜm¥¹Í•Ð¹ÁÉ½‘}µ…Á}Ñ½1¥ÍÑt(€€€•á…Ð¥¹Í•Ð¹ÁÉ½‘}•Å}é•É¼¡°¡è(€¡…Ù”¡´èô¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤•Œè¡È€¡‰äÉÜm¡¥tí•á…Ð½¹•}¹•}é•É¼¤(€Í¥µÀ½¹±äm…ÑÕ…±=±‘=ÕÁ¥•‘A¡åÍ¥…±Õ…É‘•‘AÉ¥½ÈÐÌÈ±…ÑÕ…±=±‘=ÕÁ¥•‘Õ…É‘•‘AÉ¥½ÈÐÌÈ°(€€€…ÑÕ…±=±‘=ÕÁ¥•‘A¡åÍ¥…±Õ…ÉÐÌÉt(€ÉÜm¡Ùt(€•á…Ð…ÑÕ…±=±‘=ÕÁ¥•‘½µÁ…¹¥½¹A±…Ñ•…ÔÐÌÈ||||¡´¸Ä¡´¸È¡¤((¼´´A¡åÍ¥…°‘•™…Õ±ÐÁ±…Ñ•…Ô½¹‘¥Ñ¥½¹Ì½¸Ñ¡”•á…Ð½É¥¥¹…°)¥‘•¹Ñ¥Ñäµ¡…¹¹•°µ½Ù¥¹œÉ…Ü¥¹ÁÕÐ¸ ÌÀÀ½ ÌÀÐ¹¼µ¡½±”…¹…ÑÕ…°)ÍÑ…Ñ¥½¹…Éäµ•…¸½ÍÑÉ¥Ðµ¥¸µDµ…É¥¹ÌµÕÍÐÁÉ½Ù¥‘”Ñ¡•Í”½¸Ñ¡”)ÑÉÕ”½µÁ±•Ñ”É…É”É…Ü½Ñ•ÍÐ…ÉÕµ•¹Ð±¥ÍÐ¸9¼…É‰¥ÑÉ…Éä¹Õµ•É¥Œ)ÁÉ½™¥±”™Õ¹Ñ¥½¸°…¹!……È¥Ì¹½Ð„‘•™…Õ±ÐÑ¥­•Ð¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•™…Õ±ÑA¡åÍ¥…±A±…Ñ•…Õ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡Äé…ÑÕ…±=±‘=ÁÑ¥½¹…±•™…Õ±ÑI½ÍÑ•ÈÐÌÈ=¤¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤éAÉ½Àèô(€±•Ðèõ>…¹¡½Èƒ>(€±•Ð`èõ…ÑÕ…±áÁ±¥¥ÑÉ•Í¡=Ý¹•É5½Ù¥¹%¹ÁÕÑ)…¸ÀÈè…ÑÕ…±¥ÉÍÑ%‘•¹Ñ¥Ñå¡…¹¹•°ÐÌÈ(€µ…Ñ Ä¹Ù…°Ý¥Ñ (€ð€¹¥¹°ÀôùÃŠ"%M˜ƒŠ"œ¡½É€¡`¹™¥¹•É½ÕÀÀ§Š&“:Ð©`¹Ð(€ð€¹¥¹È€ ¹¥¹°ˆ¤ôù‹Š"%M¸ƒŠ"œ¡½É€¡`¹¹½¥Í•É½ÕÀˆ§Š&‘\©`¹Ð(€ð€¹¥¹È€ ¹¥¹È€ ¹¥¹°à¤¤ôù½Ù•É•àõÑÉÕ”ƒŠ" …ÑÕ…±=±‘%¹½µ¥¹±…	…ÐÌÈ€¡¹É…Ý9…Ñ¥Ù”è¤Ø¹Ðàõ™…±Í”(€ð€¹¥¹È€ ¹¥¹È€ ¹¥¹È€ ¹¥¹°°¤¤¤ôù…Ñ¥Ù•5…ÍÑ•È°õ™…±Í”ƒŠ" (€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘!•±‘A¡åÍ¥…±I…‘¥ÕÌÐÌÈè³Š&‘¡…ÉÐ©`¹Ð(€ð€¹¥¹È€ ¹¥¹È€ ¹¥¹È€ ¹¥¹È|¤¤¤ôù…±Í”()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•™…Õ±ÑAÉ½™¥±•A±…Ñ•…Õ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡Äé…ÑÕ…±=±‘=ÁÑ¥½¹…±•™…Õ±ÑI½ÍÑ•ÈÐÌÈ=¤¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡¡˜èÀó:Ð©Ø¹Ð¤¡¡¸èÀñ\©Ø¹Ð¤¡¡ˆèÀñ¡…ÉÐ©Ø¹Ð¤(€€€€¡ é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•™…Õ±ÑA¡åÍ¥…±A±…Ñ•…Õ)…¸ÀÈ…¹¡½Èƒ>Äè¤è(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉY…±Õ•Í)…¸ÀÈ…¹¡½Èƒ>¤¹ÁÉ½™¥±”èÄ¹Ù…°ôÄèõ‰ä(€±•Ðèõ>…¹¡½Èƒ>(€±•Ð`èõ…ÑÕ…±áÁ±¥¥ÑÉ•Í¡=Ý¹•É5½Ù¥¹%¹ÁÕÑ)…¸ÀÈè…ÑÕ…±¥ÉÍÑ%‘•¹Ñ¥Ñå¡…¹¹•°ÐÌÈ(€¡…Ù”¡Ðé`¹ÐõØ¹ÐèõÉ™°(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•™…Õ±ÑA¡åÍ¥…±A±…Ñ•…Õ)…¸ÀÈ…Ð (€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉY…±Õ•Í)…¸ÀÈ…ÑÕ…±áÁ±¥¥ÑÉ•Í¡=Ý¹•ÉY…±Õ•Í)…¸ÀÈ(€É…Í•Ì¡ÄéÄ¹Ù…°Ý¥Ñ ÁóŠ~¡‰óŠ~¡áóŠ~¡±ñ³Š~§Š~§Š~¤€ðìø(€€€Í¥µÀ½¹±äm¡Ä±…ÑÕ…±=±‘=Ý¹•ÉAÉ½™¥±•Y…±Õ”ÐÌÉt…Ð ƒŠ*ˆ(€ƒ
+ÜÉÜm¥™}¹•œ ¸Åt(€€€•á…Ñ}µ½‘}…ÍÐ…ÑÕ…±½ÉÉ•Ñ•‘Mµ…±±AÉ½™¥±•=¹•)…¸ÀÈƒ>½Ý¹•È||€¡¡Ð¹Íåµ´ƒŠZà¡˜¤(€€€€€€¡I•…°¹ÍÅÉÑ}¹½¹¹•œ|¤ ¸È¡AÉ½™¥±•=¹”(€ƒ
+ÜÉÜm¥™}¹•œ ¸Åt(€€€•á…Ñ}µ½‘}…ÍÐ…ÑÕ…±½ÉÉ•Ñ•‘Mµ…±±AÉ½™¥±•=¹•)…¸ÀÈƒ>½Ý¹•È||€¡¡Ð¹Íåµ´ƒŠZà¡¸¤(€€€€€€¡I•…°¹ÍÅÉÑ}¹½¹¹•œ|¤ ¸È¡AÉ½™¥±•=¹”(€ƒ
+ÜÉ…Í•Ì Ý¥Ñ ¡ñ¡(€€€ƒ
+ÜÍ¥µÀm¡t(€€€ƒ
+ÜÍ¥µÀm¡‘t(€ƒ
+ÜÉ…Í•Ì Ý¥Ñ ¡…ñ¡„(€€€ƒ
+ÜÍ¥µÀm¡…t(€€€ƒ
+ÜÍÁ±¥Ð(€€€€€¹•áÐ|ôù•á…Ñ}µ½‘}…ÍÐ…ÑÕ…±½ÉÉ•Ñ•‘Mµ…±±AÉ½™¥±•=¹•)…¸ÀÈƒ>½Ý¹•È||€¡¡Ð¹Íåµ´ƒŠZà¡ˆ¤(€€€€€€€€¡I•…°¹ÍÅÉÑ}¹½¹¹•œ|¤¡„¡AÉ½™¥±•=¹”(€€€€€¹•áÐ|ôùÉ™°(€ƒ
+Ü•á…Ð…±Í”¹•±¥´ ((¼´´=É¥¥¹…°…ÑÕ…°‘•™…Õ±Ð½µÁ±•µ•¹ÐÉ•½Ù•Éä¸%˜Ñ¡”•¹Õ¥¹”)Á¡åÍ¥…°ÍÑ…Ñ¥½¹…Éä‘•™…Õ±ÐÁ±…Ñ•…ÔÑ¡•½É•´¥Ù•Ì¥ÑÌ±¥Ñ•É…°)™¥¹”½¹½¥Í”½™±…œ½‘¥ÍÁ±…•µ•¹Ð½µÁ…É¥Í½¹Ì½¸Ñ¡”ÑÉÕ”É…É”±¥ÍÐ°)Ñ¡•É”¥Ì¹¼•áÑÉ„¹Õµ•É¥…°™…Ñ½È½È™É•”é•É¼…±±‰…¬¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•™…Õ±ÑI…É•i•É½)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡Äé…ÑÕ…±=±‘=ÁÑ¥½¹…±•™…Õ±ÑI½ÍÑ•ÈÐÌÈ=¤¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡¡˜èÀó:Ð©Ø¹Ð¤¡¡¸èÀñ\©Ø¹Ð¤¡¡ˆèÀñ¡…ÉÐ©Ø¹Ð¤(€€€€¡¡I…É”èÀó:ÑI…É”©ÍÑ…¹‘…É‘M…±”¼È¤(€€€€¡¡A¡åÍ¥…°è€£Š"³Š"!…ÑÕ…±½ÉÉ•Ñ•‘•™…Õ±ÑI…É•ÉÍ)…¸ÀÈ€¡´èõ4¹Ù…°¤…Ñ¥Ù•5…ÍÑ•È(€€€€€€€€¡™Õ¸|ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•™…Õ±Ñ!…É‘I…Ý)…¸ÀÈÄ¤Ä¹Ù…°°(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘UÍ•‘9½¥Í•I…‘¥ÕÌÐÌÈ€¡>…¹¡½Èƒ>¤è³Š&“:ÑI…É”©ÍÑ…¹‘…É‘M…±”§ŠH(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•™…Õ±ÑA¡åÍ¥…±A±…Ñ•…Õ)…¸ÀÈ…¹¡½Èƒ>Äè¤(€€€€¡¡)½¥¹Ðé…ÑÕ…±áÁ±¥¥ÑI…É•)½¥¹Ñ)…¸ÀÈ€¡>…¹¡½Èƒ>¤ƒ>I…É”(€€€€€€¡…ÑÕ…±½ÉÉ•Ñ•‘•™…Õ±ÑI…É•ÉÍ)…¸ÀÈ€¡´èõ4¹Ù…°¤…Ñ¥Ù•5…ÍÑ•È(€€€€€€€€¡™Õ¸|ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•™…Õ±Ñ!…É‘I…Ý)…¸ÀÈÄ¤Ä¹Ù…°¤¹Ñ½1¥ÍÐëŠ&€À¤è(€€€…ÑÕ…±½ÉÉ•Ñ•‘ÕÉÉ•¹Ñ•™…Õ±Ñ5…å•É)…¸ÀÈLXPØE½ÁäÕÐÍ¥Ñ•ÌÈ€¡>…¹¡½Èƒ>¤(€€€€€…¹¡½ÉÍQ…œ½Ù•É•€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉY…±Õ•Í)…¸ÀÈ…¹¡½Èƒ>¤(€€€€€ƒ>½Ý¹•È¡…ÉÐ€¡™Õ¸|ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•™…Õ±Ñ!…É‘I…Ý)…¸ÀÈÄ¤ÄèôÀèõ‰ä(€±…ÍÍ¥…°(€¡…Ù”¡@èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•™…Õ±ÑAÉ½™¥±•A±…Ñ•…Õ)…¸ÀÈ¡AÉ½™¥±•=¹”…¹¡½Èƒ>Äè¡˜¡¸¡ˆ(€€€€¡¡A¡åÍ¥…°€¡‰ä(€€€€€¥¹ÑÉ¼°¡°(€€€€€¡…Ù”¡¹•Äë>I…É”°€¡…ÑÕ…±=±‘=ÕÁ¥•‘UÍ•‘9½¥Í•I…‘¥ÕÌÐÌÈ€¡>…¹¡½Èƒ>¤è°§Š&€Àèõ‰ä(€€€€€€€¥¹ÑÉ¼¡è(€€€€€€€…ÁÁ±ä¡)½¥¹Ð(€€€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑI…É•)½¥¹Ñ)…¸ÀÈ(€€€€€€€ÉÜm¥¹Í•Ð¹ÁÉ½‘}µ…Á}Ñ½1¥ÍÑt(€€€€€€€•á…Ð¥¹Í•Ð¹ÁÉ½‘}•Å}é•É¼¡°¡è(€€€€€¡…Ù” èõ…ÑÕ…±Mµ…±±AÉ½™¥±•UÁÁ•Èƒ>½Ý¹•È||¡I…É”¡AÉ½™¥±•i•É¼¡¹•Ä(€€€€€±¥¹…É¥Ñ ¤¤(€Õ¹™½±…ÑÕ…±½ÉÉ•Ñ•‘ÕÉÉ•¹Ñ•™…Õ±Ñ5…å•É)…¸ÀÈ…ÑÕ…±=±‘=ÁÑ¥½¹…±•™…Õ±ÑY…±Õ”ÐÌÈ(€ÉÜm¡@±ÍÕ‰}Í•±˜±µÕ±}é•É½t(()‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘MÕµ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡½‘é5…É¯ŠI	½½°¤¡½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤¤(€€€€¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤ëŠèô(€ƒŠ"E±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>°(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>%¹Ðƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐè((¼´´=¹”…ÑÕ…°ÁÉ¥¹¥Á…°µ…É¥¹…°™½ÈÑ¡”±…ÍÌÕ¹¥½¸I…Ü…¹)•áÁ±¥¥Ð½±½É•h°½¸Ñ¡”aP½±Á¡åÍ¥…°É½Ü½Ý¥¹‘½Ü)ÁÉ•¥Í¥½¸¸%¹Ñ•É…‰¥±¥Ñä…¹…ÑÕ…°Á½Í¥Ñ¥Ù”É½½Ñ•…À…É”)Í•Á…É…Ñ”Í½ÕÉ”Ñ¡•½É•µÌ€¡¹½Ð¥¹™•ÉÉ•™É½´Ñ¡¥Ì•áÁÉ•ÍÍ¥½¸¤¸)Q¡”½¹”…ÕÍÍ¥…¸¥Ì…±É•…‘ä¹½Éµ…±¥é•…¹¥ÌµÕ±Ñ¥Á±¥•)Ý¥Ñ •… Í•±•Ñ•Í¥¹•±½…°Ñ•É´½¹±ä½¹”¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹Ñ•É…Ñ•‘)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡½‘é5…É¯ŠI	½½°¤¡½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤¤ëŠèô(€±•Ðèõ>…¹¡½Èƒ>(€ƒŠ"¬èé¹ÕÍ•“ŠKŠt°(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘MÕµ)…¸ÀÈ…¹¡½Èƒ>½‘½ÕÐè¨(€€€€€…ÑÕ…±½µÁ±•á•¹Í¥Ñä€¡…ÑÕ…±!•±‘1½…±AÉ•¥Í¥½¸¹Ü¹É½ÝÌ¹ÕÍ•ä¤ƒ:Èè()½Á•¸aÕ…À¹ÑÕ…±•¹•É…Ñ•‘=Ý¹•É…Ñ„àÔÄaÕ…À¹ÑÕ…±•¹•É…Ñ•‘=Ý¹•É5½‘Õ±ÕÌàÔÄ(€aÕ…À¹ÑÕ…±M•±•Ñ•‘¹•ÉåI½ÍÑ•ÈàÔÄaÕ…À¹ÑÕ…±M••‘=Ý¹•É…É‘¥¹…±¥ÑäàÔÄ(€aÕ…À¹ÑÕ…±%¹¹•ÉU¹¥½¹I•Í•ÉÙ”àÔÄ5•…ÍÕÉ•Q¡•½Éä)½Á•¸Í½Á•99I•…°)½Á•¸TÀÝÑÕ…±9…Ñ¥Ù•=Ý¹•É9Õµ•É¥Ì)½Á•¸aÕ…À¹ÑÕ…±M¥áA¡åÍ¥…±I½ÝÌàÔÄaÕ…À¹ÑÕ…±¹•Éå=ÕÉÉ•¹”àÔÄ(€aÕ…À¹ÑÕ…±=Ý¹•É¹•Éå	¥¹‘¥¹œàÔÄaÕ…À¹ÑÕ…±=Ý¹•É9…Ñ¥Ù•¹¡½É™™¥¹•	¥¹àÔÄ(€aÕ…À¹ÑÕ…±¹¹Õ±…É™™¥¹•I•Í•ÉÙ”àÔÄaÕ…À¹ÑÕ…±¹¹Õ±…É=Ý¹•ÉI•Í•ÉÙ”àÔÄ(€aÕ…À¹ÑÕ…±9…Ñ¥Ù•=Ý¹•ÉI…ÝI•Í•ÉÙ”àÔÄaÕ…À¹ÑÕ…±]•¥¡Ñ•‘¹¹Õ±…É9…Ñ¥Ù”àÔÄ(€aÕ…À¹ÑÕ…±%¹¹•É=Ý¹•ÉI•™¥¹•µ•¹ÐàÔÄ((´´Q¡•Í”…É”Ñ¡”±¥Ñ•É…°Í•±•Ñ•µÉ½Üµ…Í­Ì½˜Ñ¡”Í…µ”=ì(´´¹¼•áÑ•É¹…°…™™½…™™½ÈÍ•Á…É…Ñ”™¥ÑÑ•¹Õµ•É¥…°É½Ü¸)±½…°¹½Ñ…Ñ¥½¸€‰½Ý¹•ÉM•±ˆôù™Õ¸ é ôù…ÑÕ…±•¹•É…Ñ•‘M•±•Ñ•‘I½ÜÍ¥Ñ•Ì¹…Õ•MÑ•À¹0ÈQÉ•”(€€¡…ÑÕ…±=±‘=É‘¥¹…ÉåA¡åÍ¥…±¥¹•A½Ñ•¹Ñ¥…°ÐÌÈ¹ÕÑ ÕÐ¤)±½…°¹½Ñ…Ñ¥½¸€‰½Ý¹•ÉM•±ˆôù™Õ¸ é ôù…ÑÕ…±•¹•É…Ñ•‘M•±•Ñ•‘I½ÜÍ¥Ñ•Ì¹…Õ•MÑ•À¹0ÈQÉ•”(€€¡P¹Á¡åÍ¥…±EI•…‘Ì ¤)±½…°¹½Ñ…Ñ¥½¸€‰½Ý¹•É`ˆ…¹¡½Èƒ>èôù…ÑÕ…±áÁ±¥¥ÑÉ•Í¡=Ý¹•É5½Ù¥¹%¹ÁÕÑ)…¸ÀÈ€¡>…¹¡½Èƒ>¤è)±½…°¹½Ñ…Ñ¥½¸€‰½Ý¹•É=Xˆ…¹¡½Èƒ>ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉY…±Õ•Í)…¸ÀÈ…¹¡½Èƒ>)±½…°¹½Ñ…Ñ¥½¸€‰½Ý¹•É™™ˆ…¹¡½Èƒ>èôù…ÑÕ…±1¥Ù•¹¹Õ±…É¥¹•™™¥¹•)…¸ÀÈ(€€¡½Ý¹•É`…¹¡½Èƒ>è¤½Ý¹•ÉM•±=¹Ü€ ¡½Ý¹•É=X…¹¡½Èƒ>¤¹ÕÈè¤)±½…°¹½Ñ…Ñ¥½¸€‰½Ý¹•É™™ˆ…¹¡½Èƒ>èôù…ÑÕ…±1¥Ù•¹¹Õ±…É9½¥Í•™™¥¹•)…¸ÀÈ(€€¡½Ý¹•É`…¹¡½Èƒ>è¤½Ý¹•ÉM•±=¹Ü€ ¡½Ý¹•É=X…¹¡½Èƒ>¤¹ÕÈè¤)±½…°¹½Ñ…Ñ¥½¸€‰½Ý¹•É=ÕÐˆ¼ôù½ÕÑ•É=Ý¹•È€¡…ÑÕ…±%¹¹•ÉU¹¥½¹5…Í¬Í¥Ñ•ÌÈ¼¤€¡¹…Ñ¥Ù•Õ±± ÈÀÁ5…Í¬Í¥Ñ•ÌÈ¼¤((¼´´M…µ”µÁ½¥¹Ð½É¥¥¹…°½Ý¹•È•¹•ÉäÁÉ½‘Õ•È°¹½Ð…¸…ÍÍÕµ•)…É•…Ñ”½Ý¹•È•ÉÑ¥™¥…Ñ”¸A¡åÍ¥…°±½…°É…Ü½…¹¹Õ±…È…¹)™¥¹¥Ñ”‘•±…å•…¹¥±±…Éä¥¹•ÅÕ…±¥Ñ¥•Ì…É”•áÁ±¥¥Ð…ÑÕ…°)Í½ÕÉ”ÁÉ•µ¥Í•Ì½˜Ñ¡¥Ì¹Õµ•É¥…°½¹ÍÑÉÕÑ½È¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=Ý¹•É9Õµ•É¥ÍÉ½µ¹•Éå)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡½Ý¹•Èé=Ý¹•È¤¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡¡ÈèÃŠ&‘È¤¡¡É=¹”èÇŠ&‘È¤¡¡ÜëŠ" °Àñ=¹Ü ¤¡¡ÍÕ´ëŠ"E ±=¹Ü ôÄ¤(€€€€¡ŒÀÀÀXÀ´œëŠt¤¡¡ŒèÃŠ&‘ŒÀ¤¡¡èÃŠ&‘À¤¡¡èÃŠ&‘À¤¡¡XèÃŠ&‘XÀ¤(€€€€¡¡1½…°ëŠ" ¥¹¹•È±¥¹¹•ËŠ"!…ÑÕ…±%¹¹•É=Ý¹•ÉÍ=™Õ±°Í¥Ñ•ÌÈ½Ý¹•ËŠH(€€€€€ŒÀ©Ø¹ÑxÈ¨ ¡…ÑÕ…±%¹¹•ÉM••‘ÌÍ¥Ñ•ÌÈ¥¹¹•È¤¹…ÉëŠt§Š&(€€€€€€€É…Ý=Ý¹•È€¡½Ý¹•É`…¹¡½Èƒ>è ¤(€€€€€€€€€€¡É…Ý=Ý¹•€¡…ÑÕ…±%¹¹•É5…Í¬Í¥Ñ•ÌÈ¥¹¹•È¤€¡=¹™¥¹” ¤¤(€€€€€€€€€€¡É…Ý=Ý¹•€¡…ÑÕ…±%¹¹•É5…Í¬Í¥Ñ•ÌÈ¥¹¹•È¤€¡=¹¹½¥Í” ¤¤(€€€€€€€€€€¡É…Ý=Ý¹•€¡…ÑÕ…±%¹¹•É5…Í¬Í¥Ñ•ÌÈ¥¹¹•È¤€¡=¹½…ÉÍ” ¤¤(€€€€€€€€€€¡É…Ý=Ý¹•€¡…ÑÕ…±%¹¹•É5…Í¬Í¥Ñ•ÌÈ¥¹¹•È¤€¡=¹½µÁ° ¤¤¤(€€€€¡¡ëŠ" °ÃŠ&¡½Ý¹•É`…¹¡½Èƒ>è ¤¹¤(€€€€¡£:èëŠ" °ÃŠ&¡½Ý¹•É`…¹¡½Èƒ>è ¤»:è¤(€€€€¡¡‘ŒëŠ" °ÃŠ&¡½Ý¹•É`…¹¡½Èƒ>è ¤¹‘Œ¤(€€€€¡¡¥¹”ëŠ" À±½Ý¹•É=ÕÐ½Ý¹•È€¡=¹™¥¹” À¤õÑÉÕ—ŠH(€€€€€¡½É€ ¡½Ý¹•É`…¹¡½Èƒ>è ¤¹™¥¹•É½ÕÀÀ§Š&¡½Ý¹•É`…¹¡½Èƒ>è ¤¹ÓŠ"œ(€€€€€€¡½Ý¹•É`…¹¡½Èƒ>è ¤¹•Ù…°¹µ…Í¬ÀõÑÉÕ”¤(€€€€¡¡PëŠ" À±½Ý¹•É=ÕÐ½Ý¹•È€¡=¹™¥¹” À¤õÑÉÕ—ŠH(€€€€€ƒŠ"¤„±ñÑÉÕ•¥¹•I•Í¥‘Õ…°€¡½Ý¹•É`…¹¡½Èƒ>è ¤À¤…óŠ&‘À¤(€€€€¡¡ëŠ" À±½Ý¹•É=ÕÐ½Ý¹•È€¡=¹™¥¹” À¤õÑÉÕ—ŠI½Ý¹•ÉM•± ÀõÑÉÕ—ŠKŠ"¤„°(€€€€€ð¡½Ý¹•É=X…¹¡½Èƒ>¤¹ÕÈè € ¹¥¹°€¡À±¤±„¤¥óŠ&‘I•…°¹ÍÅÉÐ€¡=¹Ü ¤©À¤(€€€€¡¡ëŠ" À±½Ý¹•É=ÕÐ½Ý¹•È€¡=¹™¥¹” À¤õÑÉÕ—ŠI½Ý¹•ÉM•± ÀõÑÉÕ—ŠKŠ"¤„°(€€€€€ñI•…°¹ÍÅÉÐ€¡=¹Ü ¤©ÑÉÕ•¥¹•I•Í¥‘Õ…°€¡½Ý¹•É`…¹¡½Èƒ>è ¤À¤„´(€€€€€€€€¡½Ý¹•É=X…¹¡½Èƒ>¤¹ÕÈè € ¹¥¹°€¡À±¤±„¤¥óŠ&‘I•…°¹ÍÅÉÐ€¡=¹Ü ¤©À¤(€€€€¡¡	PëŠ" À±½Ý¹•É=ÕÐ½Ý¹•È€¡=¹¹½¥Í” À¤õÑÉÕ—ŠH(€€€€€ƒŠ"„±ñÑÉÕ•9½¥Í•I•Í¥‘Õ…°€¡½Ý¹•É`…¹¡½Èƒ>è ¤À…óŠ&‘À¤(€€€€¡¡	ëŠ" À±½Ý¹•É=ÕÐ½Ý¹•È€¡=¹¹½¥Í” À¤õÑÉÕ—ŠI½Ý¹•ÉM•± ÀõÑÉÕ—ŠKŠ"„°(€€€€€ð¡½Ý¹•É=X…¹¡½Èƒ>¤¹ÕÈè € ¹¥¹È€¡À±„¤¥óŠ&‘I•…°¹ÍÅÉÐ€¡=¹Ü ¤©À¤(€€€€¡¡	ëŠ" À±½Ý¹•É=ÕÐ½Ý¹•È€¡=¹¹½¥Í” À¤õÑÉÕ—ŠI½Ý¹•ÉM•± ÀõÑÉÕ—ŠKŠ"„°(€€€€€ñI•…°¹ÍÅÉÐ€¡=¹Ü ¤©ÑÉÕ•9½¥Í•I•Í¥‘Õ…°€¡½Ý¹•É`…¹¡½Èƒ>è ¤À„´(€€€€€€€€¡½Ý¹•É=X…¹¡½Èƒ>¤¹ÕÈè € ¹¥¹È€¡À±„¤¥óŠ&‘I•…°¹ÍÅÉÐ€¡=¹Ü ¤©À¤(€€€€¡¡½…ÉÍ”ëŠ" Ä±½Ý¹•É=ÕÐ½Ý¹•È€¡=¹½…ÉÍ” Ä¤õÑÉÕ—ŠH(€€€€€¡½É€ ¡½Ý¹•É`…¹¡½Èƒ>è ¤¹½…ÉÍ•É½ÕÀÄ§Š&¡½Ý¹•É`…¹¡½Èƒ>è ¤¹ÑŒ¤(€€€€¡¡…ÉÉäëŠ" €¡ÄÀéŒ¤±ñ…ÉÉä€¡½Ý¹•É`…¹¡½Èƒ>è ¤¹•Ù…°ÄÁóŠ&‘XÀ¤(€€€€¡¡5¥Íµ…Ñ ëŠ" ÄÀ±½Ý¹•É=ÕÐ½Ý¹•È€¡=¹½…ÉÍ” ÄÀ¤õÑÉÕ—ŠH(€€€€€ƒŠ"¤é¥¸€È³Š"„é¥¸€Ì°(€€€€€ð ¡½Ý¹•É`…¹¡½Èƒ>è ¤¹•Ù…°¹7†Ö €«†Ö”•±°€¡½Ý¹•É`…¹¡½Èƒ>è ¤¹•Ù…°¤€¡ÄÀ±¤±„¤´(€€€€€€€€¡½Ý¹•É`…¹¡½Èƒ>è ¤¹•Ù…°¹½…ÉÍ”€¡ÄÀ±¤±„¥óŠ&‘´¤(€€€€¡¡•™•ÐëŠ" ÄÀ±½Ý¹•É=ÕÐ½Ý¹•È€¡=¹½…ÉÍ” ÄÀ¤õÑÉÕ—ŠH(€€€€€ƒŠ"¤é¥¸€È³Š"„é¥¸€Ì°(€€€€€€€ƒŠ"EÀéŒ±ñ‘•™•Ñ5…ÑÉ¥à€¡½Ý¹•É`…¹¡½Èƒ>è ¤¹•Ù…°€¡ÄÀ±¤±„¤ÁóŠ&‘œ¤(€€€€¡¡•±…äëŠ" ±…¹¹Õ±…ÉA¡åÍ¥…±1½ÍÌ€¡½Ý¹•É`…¹¡½Èƒ>è¤€¡½Ý¹•É=ÕÐ½Ý¹•È¤(€€€€€=¹™¥¹”=¹¹½¥Í”=¹½…ÉÍ”ÀÀXÀ´œ£Š&‘ŒÀ©Ø¹ÑxÈ¨¡¹…Ñ¥Ù•=Ý¹•É½Õ¹ÐÍ¥Ñ•ÌÈ½Ý¹•ÈëŠt¤¼Ð¤(€€€€¡‰I…9¥¹ŒëŠT¤¡¡ˆèÔÀÀ©ËŠ&¡‰I…ëŠt¤¤¡¡¤ëŠ"Ì°¡Í¥Ñ•ÌÌ¤¹…É“Š&‘9¥¹Œ¤(€€€€¡À@À	˜À	ÀëŠt¤¡¡èÃŠ&‘À¤¡¡@èÃŠ&‘@À¤(€€€€¡¡ÍœëŠX ¡½Ý¹•É=X…¹¡½Èƒ>¤¹Íœè§Šï
+çŠ[Š&‘I•…°¹•áÀÀ¤(€€€€¡¡‘•ÐëŠ"“Š"!•¹•É…Ñ•‘•ÑI½ÝÌÍ¥Ñ•ÌÈ½Ý¹•È=¹…¹¡½ÉÍ”° ¡½Ý¹•É=X…¹¡½Èƒ>¤¹‘•Ñ1½œè¤¹É—Š&‘@À¤(€€€€¡¡™…Ñ½ÈëŠ"³Š"!•¹•É…Ñ•‘AÉ½™¥±•I½ÝÌÍ¥Ñ•ÌÈ½Ý¹•È=¹­¥¹‘AÈ=¹…¹¡½ÉÍAÈ°(€€€€€ƒŠX¡½Ý¹•É=X…¹¡½Èƒ>¤¹ÁÉ½™¥±”è³Š[Š&Ä¤(€€€€¡¡è ¡•¹•É…Ñ•‘É½é•¹I½ÝÌÍ¥Ñ•ÌÈ½Ý¹•È=¹™É½é•¸=¹™Í¥Ñ”¤¹…ÉëŠt§Š&(€€€€€	˜À¨¡¹…Ñ¥Ù•=Ý¹•É½Õ¹ÐÍ¥Ñ•ÌÈ½Ý¹•ÈëŠt¤¤(€€€€¡¡è ¡•¹•É…Ñ•‘•ÑI½ÝÌÍ¥Ñ•ÌÈ½Ý¹•È=¹…¹¡½ÉÍ”¤¹…ÉëŠt§Š&(€€€€€	À¨¡¹…Ñ¥Ù•=Ý¹•É½Õ¹ÐÍ¥Ñ•ÌÈ½Ý¹•ÈëŠt¤¤(€€€€¡¡‰Í½ÉˆéÀ©	˜À­@À©	À¬ ¡¥¹ÑåÁ”¹…ÉQ…ëŠt¤¬¡¥¹ÑåÁ”¹…ÉQ…ëŠt¤¤¨(€€€€€€  Ô¨¡9¥¹Œ¨ È©‰I…¬Ä¥xÐ¤ëŠT¤ëŠt§Š&“:È¹É”¨¡ŒÀ¼È¤©Ø¹ÑxÈ¼È¤è(€€€•¹•É…Ñ•‘=Ý¹•É9Õµ•É¥Ì=¹Í¥Ñ•Ì=¹È½Ý¹•È=¹™¥¹”=¹¹½¥Í”=¹½…ÉÍ”=¹½µÁ°=¹…™™¥¹”(€€€€€€ ¡½Ý¹•É=X…¹¡½Èƒ>¤¹É½ÝÌè¤=¹Ü=¹Í•±•Ñ•(€€€€€€ ¡½Ý¹•É=X…¹¡½Èƒ>¤¹ÕÈè¤€ ¡½Ý¹•É=X…¹¡½Èƒ>¤¹µ•…¸è¤ƒ:È(€€€€€=¹™É½é•¸=¹™Í¥Ñ”€ ¡½Ý¹•É=X…¹¡½Èƒ>¤¹Íœè¤(€€€€€=¹…¹¡½ÉÍ”=¹…¹¡½ÉÍQ…œ=¹…¹¡½ÉÍAÈ=¹­¥¹‘AÈ(€€€€€€ ¡½Ý¹•É=X…¹¡½Èƒ>¤¹‘•Ñ1½œè¤€ ¡½Ý¹•É=X…¹¡½Èƒ>¤¹±¥­•±¥¡½½è¤(€€€€€€ ¡½Ý¹•É=X…¹¡½Èƒ>¤¹ÁÉ½™¥±”è¤€¡ŒÀ¼È¤Ø¹Ðèõ‰ä(€¡…Ù”¡ëŠ" À±½Ý¹•É=ÕÐ½Ý¹•È€¡=¹™¥¹” À¤õÑÉÕ—ŠKŠ"¤„°(€€€€€ñ½Ý¹•É™™…¹¡½Èƒ>è À¤…óŠ&‘Àèõ‰ä(€€€¥¹ÑÉ¼ À¡À¤„(€€€•á…Ð€¡…ÑÕ…±1¥Ù•¹¹Õ±…É¥¹•	½Õ¹‘Í)…¸ÀÈ€¡½Ý¹•É`…¹¡½Èƒ>è¤½Ý¹•ÉM•±=¹Ü(€€€€€€ ¡½Ý¹•É=X…¹¡½Èƒ>¤¹ÕÈè¤¡Ü À¤„ÀÀ¡€¡¡P À¡À¤„¤(€€€€€€¡™Õ¸¡Ìôù¡ À¡À¡Ì¤„¤€¡™Õ¸¡Ìôù¡ À¡À¡Ì¤„¤¤¸Ä(€¡…Ù”¡ëŠ" À±½Ý¹•É=ÕÐ½Ý¹•È€¡=¹™¥¹” À¤õÑÉÕ—ŠKŠ"¤„°(€€€€€ñÑÉÕ•¥¹•I•Í¥‘Õ…°€¡½Ý¹•É`…¹¡½Èƒ>è ¤À¤„µ½Ý¹•É™™…¹¡½Èƒ>è À¤…óŠ&‘Àèõ‰ä(€€€¥¹ÑÉ¼ À¡À¤„(€€€•á…Ð€¡…ÑÕ…±1¥Ù•¹¹Õ±…É¥¹•	½Õ¹‘Í)…¸ÀÈ€¡½Ý¹•É`…¹¡½Èƒ>è¤½Ý¹•ÉM•±=¹Ü(€€€€€€ ¡½Ý¹•É=X…¹¡½Èƒ>¤¹ÕÈè¤¡Ü À¤„ÀÀ¡€¡¡P À¡À¤„¤(€€€€€€¡™Õ¸¡Ìôù¡ À¡À¡Ì¤„¤€¡™Õ¸¡Ìôù¡ À¡À¡Ì¤„¤¤¸È(€¡…Ù”¡	ëŠ" À±½Ý¹•É=ÕÐ½Ý¹•È€¡=¹¹½¥Í” À¤õÑÉÕ—ŠKŠ"„°(€€€€€ñ½Ý¹•É™™…¹¡½Èƒ>è À…óŠ&‘Àèõ‰ä(€€€¥¹ÑÉ¼ À¡À„(€€€•á…Ð€¡…ÑÕ…±1¥Ù•¹¹Õ±…É9½¥Í•	½Õ¹‘Í)…¸ÀÈ€¡½Ý¹•É`…¹¡½Èƒ>è¤½Ý¹•ÉM•±=¹Ü(€€€€€€ ¡½Ý¹•É=X…¹¡½Èƒ>¤¹ÕÈè¤¡Ü À„ÀÀ¡€¡¡	P À¡À„¤(€€€€€€¡™Õ¸¡Ìôù¡	 À¡À¡Ì„¤€¡™Õ¸¡Ìôù¡	 À¡À¡Ì„¤¤¸Ä(€¡…Ù”¡	ëŠ" À±½Ý¹•É=ÕÐ½Ý¹•È€¡=¹¹½¥Í” À¤õÑÉÕ—ŠKŠ"„°(€€€€€ñÑÉÕ•9½¥Í•I•Í¥‘Õ…°€¡½Ý¹•É`…¹¡½Èƒ>è ¤À„µ½Ý¹•É™™…¹¡½Èƒ>è À…óŠ&‘Àèõ‰ä(€€€¥¹ÑÉ¼ À¡À„(€€€•á…Ð€¡…ÑÕ…±1¥Ù•¹¹Õ±…É9½¥Í•	½Õ¹‘Í)…¸ÀÈ€¡½Ý¹•É`…¹¡½Èƒ>è¤½Ý¹•ÉM•±=¹Ü(€€€€€€ ¡½Ý¹•É=X…¹¡½Èƒ>¤¹ÕÈè¤¡Ü À„ÀÀ¡€¡¡	P À¡À„¤(€€€€€€¡™Õ¸¡Ìôù¡	 À¡À¡Ì„¤€¡™Õ¸¡Ìôù¡	 À¡À¡Ì„¤¤¸È(€¡…Ù” èõ…ÑÕ…±9…Ñ¥Ù•¥É•Ñ•¹•É…Ñ•‘=Ý¹•É9Õµ•É¥ÍÉ½µ¹•Éå)…¸ÀÈ(€€€€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤„ˆÍ¥Ñ•ÌÈ¡È¡É=¹”½Ý¹•È(€€€€¡½Ý¹•É`…¹¡½Èƒ>è¤=¹™¥¹”=¹¹½¥Í”=¹½…ÉÍ”=¹½µÁ°(€€€€¡½Ý¹•É™™…¹¡½Èƒ>è¤€¡½Ý¹•É™™…¹¡½Èƒ>è¤½Ý¹•ÉM•±½Ý¹•ÉM•±=¹Ü(€€€€¡™Õ¸ ôù±•}½™}±Ð€¡¡Ü ¤¤¡ÍÕ´ŒÀØ¹ÐÀÀXÀ´œ¡Œ¡1½…°¡¡¡X¡£:è¡‘Œ(€€€¡¥¹”¡P¡¡¡	P¡	¡	¡½…ÉÍ”¡…ÉÉä¡5¥Íµ…Ñ ¡•™•Ð¡•±…ä(€€€€ ¡½Ý¹•É=X…¹¡½Èƒ>¤¹ÕÈè¤€ ¡½Ý¹•É=X…¹¡½Èƒ>¤¹µ•…¸è¤(€€€€¡…ÑÕ…±1¥Ù•¹¹Õ±…ÉÕÉÉ•¹ÑM•±•Ñ•‘)…¸ÀÈ€¡½Ý¹•É`…¹¡½Èƒ>è¤½Ý¹•ÉM•±½Ý¹•ÉM•±=¹Ü(€€€€€€ ¡½Ý¹•É=X…¹¡½Èƒ>¤¹ÕÈè¤¡Ü¤(€€€=¹™É½é•¸=¹™Í¥Ñ”€ ¡½Ý¹•É=X…¹¡½Èƒ>¤¹Íœè¤=¹…¹¡½ÉÍ”=¹…¹¡½ÉÍAÈ=¹­¥¹‘AÈ(€€€€ ¡½Ý¹•É=X…¹¡½Èƒ>¤¹‘•Ñ1½œè¤€ ¡½Ý¹•É=X…¹¡½Èƒ>¤¹ÁÉ½™¥±”è¤‰I…9¥¹Œ¡ˆ¡¤ƒ:ÈÀ@À	˜À	À(€€€¡¡@¡Íœ¡‘•Ð¡™…Ñ½È¡¡¡‰Í½Éˆ(€ÉÜmÍ¡½Ü=¹…¹¡½ÉÍQ…œõ…ÑÕ…±=±‘9…Ñ¥Ù•I•Ù•ÉÍ•1¥­•±¥¡½½‘¹¡½ÉÌÐÌÈ€¡´èõ4¹Ù…°¤™É½´(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1¥­•±¥¡½½‘¹¡½ÉÍ9…Ñ¥Ù•)…¸ÀÉt(€•á…Ð ((((¼´´ÑÕ…°½¹”µ¹½Éµ…±¥é•ÈÉ••¥Ù•È™½È„%MQ%9P½µÁ±•Ñ”)±½…°Í½ÕÉ”É•½É¸Q¡”•á…ÐÍ•±•Ñ•½Ý¹•È½É…Ñ¥¼½‰…Í”)ÁÉ½‘ÕÑÌ…É”Õ¹¡…¹•ìÑ¡”…ÍÍ¥¹••áÑ•É¥½È½•™™¥¥•¹Ð)¥Ì½¹±äÉ•…ÍÍ½¥…Ñ•¥¹Ñ¼Ñ¡”½±Á½Í¥Ñ¥Ù”µÍ½É”Í±½Ð¸)±°…¹…±åÑ¥Œ¥¹ÁÕÑÌÉ•™•ÈÑ¼Ñ¡”M5±…ÍÌ>…¹ÑÉÕ”)Í•±•Ñ•Á¡åÍ¥…°É½Ü½Õ…É±…Ü¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•Í½±Ù•‘)½¥¹ÑAÉ¥•)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡ÝÀÀè ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±=±‘]¥­AÉ¥µ¥Ñ¥Ù•AÉ¥”ÐÌÈ]5…ÍÑ•È¤(€€€€¡]…ÀëŠ"è±ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É9¥¹•AÉ¥•I••¥ÁÑ)…¸ÀÈ…¹¡½Èƒ>è€¡ÝÀÀè¤¤(€€€€¡É…Ý@è ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±A½ÍÑÉ…Á¡-•ä5¸¹Í¡…Á—ŠKŠt¤(€€€€¡É…ÝM@è ¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt§ŠIÑÕ…±±½Í•‘M…±…É-•äM15¸¹Í¡…Á—ŠKŠt¤(€€€€¡¡É…ÜëŠ"èÈ³ŠX¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡I…Ý)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜èÈ¸ÄÈ¸È¸ÄÈ¸È¸ËŠ[Š&‘É…Ý@èÈ¤(€€€€¡¡M1É…ÜëŠ"èÈ³ŠX¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…ÉI…Ý)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜èÈ¸ÄÈ¸ÄÈ¸ËŠ[Š&‘É…ÝM@èÈ¤(€€€€¡¡É•¥½¸ëŠ"¨¤è³ŠX¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍI•¥½¹]½É‘)…¸ÀÈ…¹¡½Èƒ>¨¤è¤¹Ñ•É´¸ÇŠ[Š&‘É•¥½¹AÉ¥”¨¤¤(€€€€¡¡!…ÉëŠ"”à°ÃŠ&“>!…É”ãŠ"Ÿ>!…É”ãŠ&Ä¤(€€€€¡¡%¹ÐëŠ"”à°ÃŠ&“>%¹Ð”ãŠ"Ÿ>%¹Ð”ãŠ&Ä¤(€€€€¡¡I…É•I…¹”ëŠ"”à°ÃŠ&“>I…É””ãŠ"Ÿ>I…É””ãŠ&Ä¤(€€€€¡£>™±…ÐëŠ"à°ÃŠ&‘ãŠIãŠ&ÇŠK>½Ý¹•ÈàôÄ¤(€€€€¡¡I…É•HèÀó:ÑI…É”©ÍÑ…¹‘…É‘M…±”¼È¤(€€€€¡ÙÁÉ¥”é1½…±=ÁÐ…¹¡½Èƒ>±ÏŠKŠt¤(€€€€¡¡ÕÉÉ•¹ÐëŠ"Äè³ŠY…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÕÉÉ•¹Ñ5…å•É)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>=ÕÐ1½ÕÐ‘=ÕÐÄëŠ[Š&‘ÙÁÉ¥”Ä¤(€€€€¡½‘é5…É¯ŠI	½½°¤¡½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤¤(€€€€¡¡ÈèÃŠ&‘È¤¡£:ÈèÀó:È¹É”¤¡ŒëŠt¤(€€€€¡¡ÜëŠ" °ÃŠ&‘=¹Ü ¤¡¡ÍÕ´ëŠ"E ±=¹Ü ôÄ¤(€€€€¡½Ý¹•É1¥™ÐëŠT¤¡¡1¥™ÐëŠ" ¤¬±ð¡P¹Í¥Ñ•Ì ¤¹±¥™Ð¤­óŠ&¡½Ý¹•É1¥™ÐëŠ¤¤(€€€€¡¡=Ý¹•É1¥™Ðé½Ý¹•É1¥™ÓŠ&¡¹…Õ•MÑ•À¹(¬Ì¤©¹…Õ•MÑ•À¹0¤(€€€€¡¡=Ý¹•ÉÕÐè¡ÕÐëŠt§Š&‘¹…Õ•MÑ•À¹0©È¤(€€€€¡¡=Ý¹•ÉMÑ…”èÈÀÀ¬ÄÈ¨ ¡¹…Õ•MÑ•À¹(ëŠt¤¬Ì§Š&‘È¤(€€€€¡¡9Õµ1¥Ù”ëŠ"½Ý¹•ËŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ì³Š"è°(€€€€€±•Ð=Xèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉY…±Õ•Í)…¸ÀÈ…¹¡½Èƒ>(€€€€€…ÑÕ…±=±‘I•Ù•ÉÍ•M•±•Ñ•‘=Ý¹•É…Ñ½ÈÐÌÈ==Xƒ:È½Ý¹•ÈëŠ&€ÃŠH(€€€€€•¹•É…Ñ•‘=Ý¹•É9Õµ•É¥Ì=¹Í¥Ñ•Ì=¹È½Ý¹•È=¹™¥¹”=¹¹½¥Í”=¹½…ÉÍ”=¹½µÁ°=¹…™™¥¹”(€€€€€€€€¡=X¹É½ÝÌè¤=¹Ü=¹Í•±•Ñ•€¡=X¹ÕÈè¤€¡=X¹µ•…¸è¤ƒ:È=¹™É½é•¸=¹™Í¥Ñ”(€€€€€€€€¡=X¹Íœè¤=¹…¹¡½ÉÍ”=¹…¹¡½ÉÍQ…œ=¹…¹¡½ÉÍAÈ=¹­¥¹‘AÈ(€€€€€€€€¡=X¹‘•Ñ1½œè¤€¡=X¹±¥­•±¥¡½½è¤€¡=X¹ÁÉ½™¥±”è¤ŒØ¹Ð¤(€€€€¡¡½Øè ¡>…¹¡½Èƒ>¤¹Ü¹½Ø€¡>…¹¡½Èƒ>¤¹É½ÝÌ¤¹A½Í•˜¤(€€€€¡‘A¡åÌè¡1¥¹¬8¹Ù…³]¥¸€Ì§ŠH¡1¥¹¬8¹Ù…³]¥¸€Ì§ŠKŠt¤¡Í±½Á”-Á¡åÌëŠt¤(€€€€¡¡Í±½Á”èÃŠ&‘Í±½Á”¤¡¡-Á¡åÌèÃŠ&‘-Á¡åÌ¤¡¡‘A¡åÌëŠ"¤¨°ÃŠ&‘‘A¡åÌ¤¨¤(€€€€¡¡ÍåµA¡åÌëŠ"¤¨±‘A¡åÌ¤¨õ‘A¡åÌ¨¤¤(€€€€¡¡IÁ¡åÌé…ÑÕ…±=±‘9…Ñ¥Ù•]•¥¡Ñ	½Ñ ÐÌÈ‘A¡åÌÍ±½Á”€¡…ÑÕ…±IÑ¥±‘”€¡É…Ñ¥½É…´…¹¡½Èƒ>¤É…Ñ¥½]¥¸€À¤-Á¡åÌ¤(€€€€¡¡M…±”éçŠ&È«:È¹É”¤(€€€í-Œ…ŒMŒëŠuô¡¡-Œé-ŒôÈ¨¡-Á¡åÌ¬Ä¤¤(€€€€¡¡„èÃŠ&‘…Œ¤¡¡…ÌèÈ©…Š&Ä¼ È©-Œ¤¤(€€€€¡ÁI…Ñ¥¼ÅI…Ñ¥¼±¥¹I…Ñ¥¼ëŠt¤¡¡ÁI…Ñ¥¼èÃŠ&‘ÁI…Ñ¥¼¤¡¡ÁI…Ñ¥¼ÄéÁI…Ñ¥¼ðÄ¤¡¡ÅI…Ñ¥¼èÃŠ&‘ÅI…Ñ¥¼¤(€€€€¡¡ÈéÉ½Ý…À€¡…ÑÕ…±5…ÍÑ•ÉMÅÉÑ‰Í5…ÑÉ¥á)…¸ÀÈ(€€€€€€¡É…Ñ¥½É…´…¹¡½Èƒ>©…ÑÕ…±Måµ½Ù…É¥…¹”€¡É…Ñ¥½É…´…¹¡½Èƒ>¤É…Ñ¥½]¥¸´Ä¤¤ÁI…Ñ¥¼¤(€€€€¡¡Œé½±…À€¡…ÑÕ…±5…ÍÑ•ÉMÅÉÑ‰Í5…ÑÉ¥á)…¸ÀÈ(€€€€€€¡É…Ñ¥½É…´…¹¡½Èƒ>©…ÑÕ…±Måµ½Ù…É¥…¹”€¡É…Ñ¥½É…´…¹¡½Èƒ>¤É…Ñ¥½]¥¸´Ä¤¤ÁI…Ñ¥¼¤(€€€€¡¡ÈéÉ½Ý…À€¡…ÑÕ…±5…ÍÑ•ÉMÅÉÑ‰Í5…ÑÉ¥á)…¸ÀÈ€¡É…Ñ¥½É…´…¹¡½Èƒ>¤¤ÅI…Ñ¥¼¤(€€€€¡¡Œé½±…À€¡…ÑÕ…±5…ÍÑ•ÉMÅÉÑ‰Í5…ÑÉ¥á)…¸ÀÈ€¡É…Ñ¥½É…´…¹¡½Èƒ>¤¤ÅI…Ñ¥¼¤(€€€€¡¡±¥¸ëŠ"¤éÐ±É…Ñ¥½AÉ¥”€¡É…Ñ¥½É…´…¹¡½Èƒ>¤É…Ñ¥½]¥¸€¡É…Ñ¥½M½ÕÉ”…¹¡½Èƒ>¤(€€€€€ƒ:È€¡I•…°¹ÍÅÉÐä§Šï
+ä€¡É…Ñ¥½…¹¡½Èƒ>¤¹Ü¹±½Œ€ ¹±¥¹•…È¤§Š&‘±¥¹I…Ñ¥¼¤(€€€íÉ…Ñ¥½I½½ÐëŠuô(€€€€¡¡I½½Ñá…ÐéÉ…Ñ¥½I½½Ðõ±¥¹I…Ñ¥¼¬È©I•…°¹ÍÅÉÐƒŠ[:È¨ ¡I•…°¹ÍÅÉÐä§Šï
+äëŠ¥xÈ¼ËŠX©ÅI…Ñ¥¼©ÁI…Ñ¥¼¼ ÄµÁI…Ñ¥¼¤¤(€€€€¡¡I½½ÑMµ…±°éÉ…Ñ¥½I½½ÓŠ&Ä¤¡¡I…Ñ¥½I•Í•ÉÙ”èÌÈ©É…Ñ¥½I½½ÓŠ&Ä¼ È©-Œ¤¤(€€€€¡¬ëŠT¤¡¡MŒèÃŠ&‘MŒ¤(€€€€¡¡M½É”ëŠ"è±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ¥¹•‘A½Í¥Ñ¥Ù•¹Ù•±½Á•)…¸ÀÈ…¹¡½Èƒ>±ÌÝÀÀ€¡Á½ÍÑ@…¹¡½Èƒ>É…Ý@¤€¡Á½ÍÑM@…¹¡½Èƒ>É…ÝM@¤ƒ>!…Éè½ÕÓŠ&(€€€€€MŒ¨ Ä¯Š"E¤°¡è¤¥xÈ¥y¬¤(€€€€¡¡˜é5•…ÍÕÉ…‰±”€¡™Õ¸èôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>%¹Ðƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐè¤¤è(€€€±•Ðàèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…Ñ¥½a)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•Ðèõ>…¹¡½Èƒ>(€€€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•Ðèô£Š"=½Ý¹•ËŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ì°(€€€€€I•…°¹•áÀ€ ·:È¹É”©Œ©Ø¹ÑxÈ¨¡¹…Ñ¥Ù•=Ý¹•É½Õ¹Ð=¹Í¥Ñ•Ì=¹È½Ý¹•ÈëŠt¤¼È¤¤¨(€€€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í•AÉ¥•)…¸ÀÈ…¹¡½Èƒ>±ÌÙÁÉ¥”(€€€±•ÐÁÉ¥”èõ99I•…°¹½™I•…°¨(€€€€€€¡99I•…°¹½™I•…°€ £Š"=œ±àœ¥xÐ©I•…°¹•áÀ€  à¬ÄØ©-Œ¨ ÈëŠt¤¤¨£Š"Eœ±àœ¤¤¤¥x Ä¼ÐëŠt¤¨(€€€€€€¡99I•…°¹½™I•…°€¡I•…°¹•áÀ€  È©…Œ©-Œ¨ ÌëŠt¤µ…Œ¨£:ÑI…É”©ÍÑ…¹‘…É‘M…±”¼È¥xÈ¤¨(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…É•1¥¹­M•Ñ)…¸ÀÈƒ>À¤¹…ÉëŠt¤¤¤¥x Ä¼ÐëŠt¤¨(€€€€€€¡99I•…°¹½™I•…°€¡MxÈ¨  È©¬¤¹™…Ñ½É¥…°ëŠt¤¨(€€€€€€€€ Ð¨ Ä­-Œ¤¨ ¡¥¹ÑåÁ”¹…É¹ÕÍ•ëŠt¤¬Ä¤¥x È©¬¤©I•…°¹•áÀ€ Ì¼Ð¤¤¥x Ä¼ÈëŠt¤(€€€±•ÐHÀëŠtèô¡99I•…°¹½™I•…°€ £Š[:ËŠX¿:È¹É”¥x ¡¥¹ÑåÁ”¹…É¹ÕÍ•ëŠt¤¼È¤¤©ÁÉ¥”¤¹Ñ½I•…°(€€€%¹Ñ•É…‰±”€¡™Õ¸èôûŠY…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>%¹Ðƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐëŠX«ŠY…ÑÕ…±½µÁ±•á•¹Í¥Ñä(€€€€€€€€¡…ÑÕ…±!•±‘1½…±AÉ•¥Í¥½¸¹Ü¹É½ÝÌ¹ÕÍ•ä¤ƒ:ÈëŠX¤ƒŠ"œ(€€€€£Š"­è³ŠY…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>%¹Ðƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐëŠX«ŠY…ÑÕ…±½µÁ±•á•¹Í¥Ñä(€€€€€€€€¡…ÑÕ…±!•±‘1½…±AÉ•¥Í¥½¸¹Ü¹É½ÝÌ¹ÕÍ•ä¤ƒ:ÈëŠX§Š&‘HÀèõ‰ä(€±…ÍÍ¥…°(€±•ÐÀé5…ÑÉ¥à€¡>…¹¡½Èƒ>¤¹ÕÍ•€¡>…¹¡½Èƒ>¤¹ÕÍ•ƒŠt€èô(€€€€¡ä¿:È¹É”§Šˆ ¡>…¹¡½Èƒ>¤¹Ü¹½Ø€¡>…¹¡½Èƒ>¤¹É½ÝÌ¤¹ÍÕ‰µ…ÑÉ¥à(€€€€€€¡™Õ¸¤è¡>…¹¡½Èƒ>¤¹ÕÍ•ôù¤¹Ù…°¤€¡™Õ¸¤è¡>…¹¡½Èƒ>¤¹ÕÍ•ôù¤¹Ù…°¤(€½‰Ñ…¥¸ƒŠ~¡¡D±¡,À±¡±¡…ÀÃŠ~¤èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM…µ•UÍ•‘…ÕÍÍ¥…¹)…¸ÀÈ…¹¡½Èƒ>(€€€¡½Ø‘A¡åÌÍ±½Á”-Á¡åÌ¡Í±½Á”¡-Á¡åÌ¡‘A¡åÌ¡ÍåµA¡åÌ¡IÁ¡åÌ£:È¡M…±”(€¡…Ù”¡,èÀñ-Œèõ‰äÍ¥µÁ„m¡-tÕÍ¥¹œ¡,À(€¡…Ù”¡…Àè¡-ŒƒŠˆ€ Äé5…ÑÉ¥à€¡>…¹¡½Èƒ>¤¹ÕÍ•€¡>…¹¡½Èƒ>¤¹ÕÍ•ƒŠt¤µÀ¤¹A½ÍM•µ¥‘•˜èõ‰ä(€€€Í¥µÁ„m¡-Œ±ÁtÕÍ¥¹œ¡…ÀÀ(€¡…Ù”¡I½½Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…Ñ¥½¹‘Á½¥¹Ñ5…ÍÍ)…¸ÀÈ…¹¡½Èƒ>ÁI…Ñ¥¼ÅI…Ñ¥¼±¥¹I…Ñ¥¼(€€€¡ÁI…Ñ¥¼¡ÁI…Ñ¥¼Ä¡ÅI…Ñ¥¼¡È¡Œ¡È¡Œ¡±¥¸(€ÉÜoŠA¡I½½Ñá…Ñt…Ð¡I½½Ð(€±•Ð‘ÀèõÁ½ÍÑ@…¹¡½Èƒ>É…Ý@(€±•ÐÍÀèõÁ½ÍÑM@…¹¡½Èƒ>É…ÝM@(€¡…Ù”¡É…Á ëŠ"èÀ³ŠX¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜èÀ¸ÄÀ¸È¸ÄÀ¸È¸ËŠ[Š&‘‘ÀèÀèô(€€€™Õ¸èÀôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑÉ…Á¡É…‘•AÉ¥•	½Õ¹‘)…¸ÀÈ…¹¡½Èƒ>€¡É…Ý@è¤èÀ€Ä€¡¡É…ÜèÀ¤(€¡…Ù”¡M0ëŠ"èÀ³ŠX¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…É)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜èÀ¸ÄÀ¸ÄÀ¸ËŠ[Š&‘ÍÀèÀèô(€€€™Õ¸èÀôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑM…±…ÉÉ…‘•AÉ¥•	½Õ¹‘)…¸ÀÈ…¹¡½Èƒ>€¡É…ÝM@è¤èÀ€Ä€¡¡M1É…ÜèÀ¤(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…Ñ¥½Á)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ðàèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…Ñ¥½a)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…Ñ¥½)…¸ÀÈ…¹¡½Èƒ>±Ì(€½‰Ñ…¥¸ƒŠ~¡¡À±¡I…Ñ¥¼±¡±¡à±¡±¡Íµ…±°±¡µ±¡‰½Õ¹“Š~¤èô(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…Ñ¥½Á…Ñ…)…¸ÀÈ…¹¡½Èƒ>±Ì¡,¡I½½ÑMµ…±°¡I…Ñ¥½I•Í•ÉÙ”¡I½½Ð(€±•Ðèõ>…¹¡½Èƒ>(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ð¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ð…ÍÌèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±1½…±ÍÍ¥¹µ•¹Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À(€±•Ð‰…Í”èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥É•Ñ	…Í•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>=ÕÐ1½ÕÐ‘=ÕÐƒ>I…É”(€±•ÐÍ½É”èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ¥¹•‘Ñ)…¸ÀÈ…¹¡½Èƒ>À¡Àƒ>!…Éƒ>%¹Ð(€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐ…ÍÌ(€±•Ð@Àèõ™Õ¸èé¹ÕÍ•“ŠKŠtôùMŒ¨ Ä¯Š"E¤°¡è¤¥xÈ¥y¬(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í•AÉ¥•)…¸ÀÈ…¹¡½Èƒ>±ÌÙÁÉ¥”(€±•Ð•É…É”èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…É•UÍ•‘½±½É)…¸ÀÈ…¹¡½Èƒ>À¡À(€¡…Ù”¡ÁÉ½™¥±”ëŠ"è”°ÃŠ&‘…ÑÕ…±áÁ±¥¥ÑA¡åÍ¥…±I…É•AÉ½™¥±•)…¸ÀÈƒ>I…É”è—Š"œ(€€€€€…ÑÕ…±áÁ±¥¥ÑA¡åÍ¥…±I…É•AÉ½™¥±•)…¸ÀÈƒ>I…É”è—Š&Äèô(€€€™Õ¸è”ôù¡I…É•I…¹””|(€¡…Ù”¡ˆëŠ"è³ŠY‰…Í”ëŠ[Š&‘Àèõ™Õ¸èôø(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í•AÉ¥•	½Õ¹‘)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€ÙÁÉ¥”¡ÕÉÉ•¹Ð¡ÁÉ½™¥±”è(€¡…Ù”¡ÀèÃŠ&‘Àèô¡¹½Éµ}¹½¹¹•œ€¡‰…Í”€À¤¤¹ÑÉ…¹Ì€¡¡ˆ€À¤(€¡…Ù”¡ÍŒëŠ"è³ŠYÍ½É”ëŠ[Š&‘@Àèèõ™Õ¸èôø(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ¥¹•‘AÉ¥•	½Õ¹‘)…¸ÀÈ…¹¡½Èƒ>±ÌÝÀÀ]…À‘ÀÍÀ¡É…Á ¡M0¡É•¥½¸(€€€€€ƒ>!…Éƒ>%¹Ð¡!…É¡%¹Ð€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐè¤¹ÑÉ…¹Ì€¡¡M½É”è¤(€¡…Ù”¡É…É”ëŠ"è³
+°£Š"¨é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…É•1¥¹­M•Ñ)…¸ÀÈƒ>À°(€€€€€€£:ÑI…É”©ÍÑ…¹‘…É‘M…±”¼È¥xËŠ&“Š"E„é¥¸€Ì°¡è€¡•É…É”€¡¨±„¤¤¥xÈ§ŠI‰…Í”èôÀèõ‰ä(€€€¥¹ÑÉ¼è¡˜(€€€ÁÕÍ¡}¹•œ…Ð¡˜(€€€½‰Ñ…¥¸ƒŠ~¡”±¡—Š~¤èõ¡˜(€€€¡…Ù”¡ÍÄèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…É•½±½ÉMÅÕ…É•)…¸ÀÈ…¹¡½Èƒ>À¡À”è(€€€¡…Ù”¡±”é…ÑÕ…±=±‘=ÕÁ¥•‘UÍ•‘9½¥Í•I…‘¥ÕÌÐÌÈè”¹Ù…³Š&“:ÑI…É”©ÍÑ…¹‘…É‘M…±”¼Èèõ‰ä(€€€€€¡…Ù”¡¸èÃŠ&‘…ÑÕ…±=±‘=ÕÁ¥•‘UÍ•‘9½¥Í•I…‘¥ÕÌÐÌÈè”¹Ù…°èõI•…°¹ÍÅÉÑ}¹½¹¹•œ|(€€€€€¹±¥¹…É¥Ñ (€€€¡…Ù”¡Á±…Ñ•…Ôé…ÑÕ…±áÁ±¥¥ÑA¡åÍ¥…±I…É•AÉ½™¥±•)…¸ÀÈƒ>I…É”è”¹Ù…°ôÄèõ‰ä(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑA¡åÍ¥…±I…É•AÉ½™¥±•)…¸ÀÈ…ÑÕ…±½ÉÉ•Ñ•‘•™…Õ±ÑI…É•AÉ½™¥±•)…¸ÀÈ(€€€€€•á…Ð…ÑÕ…±½ÉÉ•Ñ•‘Mµ…±±AÉ½™¥±•=¹•)…¸ÀÈ|||¡I…É•H€¡I•…°¹ÍÅÉÑ}¹½¹¹•œ|¤¡±”£>™±…Ð(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í•I…É•MÕÁÁ½ÉÑ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€è”¹Ù…°”¹ÁÉ½Á•ÉÑä¡Á±…Ñ•…Ô(€¡…Ù”¡Í…µ”ëŠ"è±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>%¹Ðƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐèô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉI…Ñ¥½	…Í•]•¥¡Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì‰…Í”Í½É”èèô(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Í=Ý¹•ÉM½É•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>%¹Ðƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐ(€¡…Ù”¡5•…Ìé5•…ÍÕÉ…‰±”€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉI…Ñ¥½	…Í•]•¥¡Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì‰…Í”Í½É”¤èõ‰ä(€€€ÉÜoŠA™Õ¹•áÐ¡Í…µ•t(€€€•á…Ð¡˜(€¡…Ù”¡9½%¹¹•ÈëŠ"½Ý¹•ËŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ì³Š" À°(€€€€€…ÑÕ…±%¹¹•ÉU¹¥½¹5…Í¬=¹Í¥Ñ•Ì=¹È½Ý¹•È€¡=¹…™™¥¹” À¤õÑÉÕ—ŠI=¹Í•±•Ñ• Àõ™…±Í”èõ‰ä(€€€¥¹ÑÉ¼½Ý¹•È| À(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É9½%¹¹•É)…¸ÀÈ½Ý¹•É1¥™Ð¡1¥™Ð(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=Ý¹•É•±…å)…¸ÀÈ½Ý¹•É1¥™Ð¡=Ý¹•É1¥™Ð¡=Ý¹•ÉÕÐ¡=Ý¹•ÉMÑ…”¤½Ý¹•È À(€¡…Ù” èõaÕ…À¹ÑÕ…±•¹•É…Ñ•‘½µÁ½¹•¹Ñ%¹Ñ•É…Ñ•àÔÄ¹…ÑÕ…±=±‘I•Ù•ÉÍ•1½…±=Ý¹•É1¥Ù•M…±…ÉAÉ¥”ÐÌÈ(€€€=€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉY…±Õ•Í)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ì¤¡Èƒ:È£:ÈŒØ¹Ð¡Ü¡ÍÕ´¡9½%¹¹•È¡9Õµ1¥Ù”(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…Ñ¥½5…å•É)…¸ÀÈ…¹¡½Èƒ>±Ì¤‰…Í”Í½É”À@ÀÀ¡À¡À¡I…Ñ¥¼¡ˆ¡ÍŒ(€€€•É…É”€£:ÑI…É”©ÍÑ…¹‘…É‘M…±”¼È¤¡É…É”(€€€€¡…ÑÕ…±!•±‘1½…±AÉ•¥Í¥½¸¹Ü¹É½ÝÌ¹ÕÍ•ä¤À¡D¡,¡¡…À¡„¡…Ìà¡¡à¡¡Íµ…±°¡µ¡‰½Õ¹(€€€¬¡MŒ€¡‰ä™Õ¹}ÁÉ½À¤€¡™Õ¸èôûŠ~¡‰äÁ½Í¥Ñ¥Ù¥Ñä±±•}É™³Š~¤¤¡5•…Ì(€Í¥µÀ½¹±äm¡Í…µ•t(€Í¥µÁ„m±À±À±•É…É”±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉI…Ñ¥½	…Í•]•¥¡Ñ)…¸ÀÉtÕÍ¥¹œ ((¼´´ÑÕ…°=9HÀ™½ÈÑ¡”MU4½˜Ñ¡”…‰Í½±ÕÑ”Í•±•Ñ•)½ÕÑÁÕÐ½•™™¥¥•¹ÑÌ¸Q¡”Á½ÍÐµ]¥¬½ÕÑÁÕÐµ…ÍÌ¥ÌÁÉ¥•…Ì)½¹”•¹Õ¥¹”Á½Í¥Ñ¥Ù”Í½É”½¸Ñ¡”Í…µ”½É¥¥¹…°UÍ•‘•¹Í¥Ñä°)¹•Ù•È‰äÍÕµµ¥¹œ¥¹‘•Á•¹‘•¹ÐÁ•Èµ½ÕÑÁÕÐHÀÕÁÁ•È‰½Õ¹‘Ì¸€´¼)±½…°¹½Ñ…Ñ¥½¸€‰ÝÁ9…Ñ¥Ù”ˆ…¹¡½Èƒ>±•…Ù•Ìôù™Õ¸èôø(€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É9¥¹•AÉ¥•É½µ½±½É)…¸ÀÈ…¹¡½Èƒ>è(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É]¥­9¥¹•É½µ1•…Ù•Í)…¸ÀÈ…¹¡½Èƒ>è€¡±•…Ù•Ìè¤¤)±½…°¹½Ñ…Ñ¥½¸€‰M½É•1¥Ù”ˆ…¹¡½Èƒ>±Ìôù™Õ¸èôø(€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉI…Ñ¥½	…Í•]•¥¡Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥É•Ñ	…Í•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>=ÕÐ1½ÕÐ‘=ÕÐƒ>I…É”¤(€€€€¡™Õ¸|ôøÄ¤ëŠ&€À((¼´´MÑ…Ñ¥ŒÁÉ¥”¥ÌÑ¡”Í…µ”Á½Í¥Ñ¥Ù”½µÁ½Í•µ…ÍÑ•È±…‰•°ÁÉ¥”…Ð)¡…ÉÐé•É¼°¹½ÐÑ¡”½•™™¥¥•¹Ð½˜Ñ¡”™¥•±…Ðé•É¼¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥9¥¹•…Á)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡TéÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉU¹¥™½Éµ]¥­	½Õ¹‘Í)…¸ÀÈ…¹¡½Èƒ>¤è(€€€ÑÕ…±=±‘]¥­AÉ¥µ¥Ñ¥Ù•AÉ¥”ÐÌÈ]5…ÍÑ•Èèô(€ÝÁ9…Ñ¥Ù”…¹¡½Èƒ>€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉU¹¥™½Éµ]¥­1•…Ù•Í)…¸ÀÈ…¹¡½Èƒ>T¤€À((¼´´á…ÐÁ½Í¥Ñ¥Ù”Á…Ñ µÁÉ¥”ÑÉ…¹ÍÁ½ÉÐ½¸Ñ¡”…±É•…‘ä™¥á•½É¥¥¹…°)µ…ÍÑ•È±…‰•±Ì¸Q¡”•¹Õ¥¹”‘•Á•¹‘•¹ÐÍ¡…Á”ÍÅÕ…É”É•µ…¥¹Ì•áÁ±¥¥Ð)Õ¹Ñ¥°Ñ¡”½µÁ±•Ñ”½É¥¥¹…°¹…Ñ¥Ù”…‘…ÁÑ•È¥ÌÉ•Á±…å•¸€´¼)ÍÑÉÕÑÕÉ”ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥9¥¹•QÉ…¹ÍÁ½ÉÑ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡TéÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉU¹¥™½Éµ]¥­	½Õ¹‘Í)…¸ÀÈ…¹¡½Èƒ>¤Ý¡•É”(€½Á•¹ÄëŠ"¤¨Äè°(€€€€¡ÝÁ9…Ñ¥Ù”…¹¡½Èƒ>€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉU¹¥™½Éµ]¥­1•…Ù•Í)…¸ÀÈ…¹¡½Èƒ>T¤è¤¹Ý¼¤¨Äô(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥9¥¹•…Á)…¸ÀÈ…¹¡½Èƒ>T¤¹Ý¼¤¨Ä(€Á…¥ÉÄëŠ"¤¨Äè°(€€€€¡ÝÁ9…Ñ¥Ù”…¹¡½Èƒ>€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉU¹¥™½Éµ]¥­1•…Ù•Í)…¸ÀÈ…¹¡½Èƒ>T¤è¤¹ÝÀ¤¨Äô(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥9¥¹•…Á)…¸ÀÈ…¹¡½Èƒ>T¤¹ÝÀ¤¨Ä((¼´´ÑÕ…°ÁÉ¥µ¥Ñ¥Ù”Á½Í¥Ñ¥Ù”ÁÉ¥”ÑÉ…¹ÍÁ½ÉÐ°‰•™½É”Ñ¡”)½É¥¥¹…°™¥¹¥Ñ”<½ÁÉ¥”…ÉÉ¥•È¸½Õ¹Ñ…‰±”Í¡…Á”•ÅÕ…Ñ¥½¸)¥Ì¹½Ð…¸…É‰¥ÑÉ…Éä™¥¹¥Ñ”<½…À¸€´¼)±½…°¹½Ñ…Ñ¥½¸€‰Õ¹¥™½Éµ9¥¹”ˆ„ƒ>Tèôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É]¥­9¥¹•É½µ1•…Ù•Í)…¸ÀÈ„ƒ>è(€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉU¹¥™½Éµ]¥­1•…Ù•Í)…¸ÀÈ„ƒ>Tè¤)±½…°¹½Ñ…Ñ¥½¸€‰Í¡…Á”ˆ„ƒ>èôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É]¥­½µÁ½Í•‘I•…‘)…¸ÀÈ€¡5Ý¥¯>„ƒ>¤€¡!Ý¥¯>„ƒ>è¤)ÍÑÉÕÑÕÉ”ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥AÉ¥µ¥Ñ¥Ù•QÉ…¹ÍÁ½ÉÑ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡TéÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉU¹¥™½Éµ]¥­	½Õ¹‘Í)…¸ÀÈ…¹¡½Èƒ>¤Ý¡•É”(€AÁ±ÕÌëŠ"è±ÑÕ…±½±½É1…‰•±5…©½É…¹Ñ)…¸ÀÈ¹AÉ¥•É•”(€€€€ ¡!Ý¥¯>…¹¡½Èƒ>è¤¹Á±ÕÌ¤¹±¥™Ñ%Í¼€¡Õ¹¥™½Éµ9¥¹”…¹¡½Èƒ>T€À¤¹AÁ±ÕÌ€¡Õ¹¥™½Éµ9¥¹”…¹¡½Èƒ>Tè¤¹AÁ±ÕÌ(€AÁ±ÕÍé•É¼ëŠ"¤¨À°¡!Ý¥¯>…¹¡½Èƒ>€À¤¹Á±ÕÌ¹Í¡…Á”¤¨ÀõÀ(€(ëŠ"è±ÑÕ…±½±½É1…‰•±5…©½É…¹Ñ)…¸ÀÈ¹AÉ¥•É•”(€€€€ ¡!Ý¥¯>…¹¡½Èƒ>è¤¹(¤¹±¥™Ñ%Í¼€¡Õ¹¥™½Éµ9¥¹”…¹¡½Èƒ>T€À¤¹(€¡Õ¹¥™½Éµ9¥¹”…¹¡½Èƒ>Tè¤¹((€)é•É¼ëŠ"¤¨À°¡!Ý¥¯>…¹¡½Èƒ>€À¤¹(¹Í¡…Á”¤¨ÀõÀ(€Aµ¥¹ÕÌëŠ"è±ÑÕ…±½±½É1…‰•±5…©½É…¹Ñ)…¸ÀÈ¹AÉ¥•É•”(€€€€ ¡!Ý¥¯>…¹¡½Èƒ>è¤¹µ¥¹ÕÌ¤¹±¥™Ñ%Í¼€¡Õ¹¥™½Éµ9¥¹”…¹¡½Èƒ>T€À¤¹Aµ¥¹ÕÌ€¡Õ¹¥™½Éµ9¥¹”…¹¡½Èƒ>Tè¤¹Aµ¥¹ÕÌ(€Aµ¥¹ÕÍé•É¼ëŠ"¤¨À°¡!Ý¥¯>…¹¡½Èƒ>€À¤¹µ¥¹ÕÌ¹Í¡…Á”¤¨ÀõÀ(€@ëŠ"è±ÑÕ…±½±½É1…‰•±5…©½É…¹Ñ)…¸ÀÈ¹AÉ¥•É•”(€€€€ ¡!Ý¥¯>…¹¡½Èƒ>è¤¹@¤¹±¥™Ñ%Í¼€¡Õ¹¥™½Éµ9¥¹”…¹¡½Èƒ>T€À¤¹@€¡Õ¹¥™½Éµ9¥¹”…¹¡½Èƒ>Tè¤¹@(€Aé•É¼ëŠ"¤¨À°¡!Ý¥¯>…¹¡½Èƒ>€À¤¹@¹Í¡…Á”¤¨ÀõÀ(€AŒëŠ"è±ÑÕ…±½±½É1…‰•±5…©½É…¹Ñ)…¸ÀÈ¹AÉ¥•É•”(€€€€ ¡!Ý¥¯>…¹¡½Èƒ>è¤¹AŒ¤¹±¥™Ñ%Í¼€¡Õ¹¥™½Éµ9¥¹”…¹¡½Èƒ>T€À¤¹AŒ€¡Õ¹¥™½Éµ9¥¹”…¹¡½Èƒ>Tè¤¹AŒ(€Aé•É¼ëŠ"¤¨À°¡!Ý¥¯>…¹¡½Èƒ>€À¤¹AŒ¹Í¡…Á”¤¨ÀõÀ(€4ÀëŠ"è±ÑÕ…±½±½É1…‰•±5…©½É…¹Ñ)…¸ÀÈ¹AÉ¥•É•”(€€€€ ¡!Ý¥¯>…¹¡½Èƒ>è¤¹4À¤¹±¥™Ñ%Í¼€¡Õ¹¥™½Éµ9¥¹”…¹¡½Èƒ>T€À¤¹4À€¡Õ¹¥™½Éµ9¥¹”…¹¡½Èƒ>Tè¤¹4À(€4Áé•É¼ëŠ"¤¨À°¡!Ý¥¯>…¹¡½Èƒ>€À¤¹4À¹Í¡…Á”¤¨ÀõÀ(€5ŒëŠ"è±ÑÕ…±½±½É1…‰•±5…©½É…¹Ñ)…¸ÀÈ¹AÉ¥•É•”(€€€€ ¡!Ý¥¯>…¹¡½Èƒ>è¤¹5Œ¤¹±¥™Ñ%Í¼€¡Õ¹¥™½Éµ9¥¹”…¹¡½Èƒ>T€À¤¹5Œ€¡Õ¹¥™½Éµ9¥¹”…¹¡½Èƒ>Tè¤¹5Œ(€5é•É¼ëŠ"¤¨À°¡!Ý¥¯>…¹¡½Èƒ>€À¤¹5Œ¹Í¡…Á”¤¨ÀõÀ(€ÀëŠ"è±ÑÕ…±½±½É1…‰•±5…©½É…¹Ñ)…¸ÀÈ¹AÉ¥•É•”(€€€€ ¡!Ý¥¯>…¹¡½Èƒ>è¤¹À¤¹±¥™Ñ%Í¼€¡Õ¹¥™½Éµ9¥¹”…¹¡½Èƒ>T€À¤¹À€¡Õ¹¥™½Éµ9¥¹”…¹¡½Èƒ>Tè¤¹À(€Áé•É¼ëŠ"¤¨À°¡!Ý¥¯>…¹¡½Èƒ>€À¤¹À¹Í¡…Á”¤¨ÀõÀ(€ ëŠ"è±ÑÕ…±½±½É1…‰•±5…©½É…¹Ñ)…¸ÀÈ¹AÉ¥•É•”(€€€€ ¡!Ý¥¯>…¹¡½Èƒ>è¤¹ ¤¹±¥™Ñ%Í¼€¡Õ¹¥™½Éµ9¥¹”…¹¡½Èƒ>T€À¤¹ €¡Õ¹¥™½Éµ9¥¹”…¹¡½Èƒ>Tè¤¹ (€¡é•É¼ëŠ"¤¨À°¡!Ý¥¯>…¹¡½Èƒ>€À¤¹ ¹Í¡…Á”¤¨ÀõÀ((¼´´1¥Ñ•É…°µ…ÍÑ•ÈÁ…Ñ …ÉÉ¥•Ì¥ÑÌ½É¥¥¹…°Ý•¥¡Ð½¹”¸)ÁÁ±äÑ¡”½Õ¹Ñ…‰±”ÁÉ¥”ÑÉ…¹ÍÁ½ÉÐÑ¼Ñ¡”‰…Í”¡…ÉÐ¥µ…”)½˜Ñ¡…Ð•á…ÐÉ•Ñ…¥¹•±…‰•°°Ñ¡•¸ÕÍ”  À¤õ¥¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥9¥¹•QÉ…¹ÍÁ½ÉÑÉ½µAÉ¥µ¥Ñ¥Ù•)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡TéÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉU¹¥™½Éµ]¥­	½Õ¹‘Í)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡@éÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥AÉ¥µ¥Ñ¥Ù•QÉ…¹ÍÁ½ÉÑ)…¸ÀÈ…¹¡½Èƒ>T¤è(€€€ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥9¥¹•QÉ…¹ÍÁ½ÉÑ)…¸ÀÈ…¹¡½Èƒ>Tèõ‰ä(€¡…Ù”¡ÄëŠ"è±ÝÁ9…Ñ¥Ù”…¹¡½Èƒ>€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉU¹¥™½Éµ]¥­1•…Ù•Í)…¸ÀÈ…¹¡½Èƒ>T¤èô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥9¥¹•…Á)…¸ÀÈ…¹¡½Èƒ>Tèõ‰ä(€€€¥¹ÑÉ¼è(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥9¥¹•…Á)…¸ÀÈ(€€€…ÁÁ±äÑÕ…±=±‘]¥­AÉ¥µ¥Ñ¥Ù•AÉ¥”ÐÌÈ¹•áÐ(€€€ƒ
+Ü™Õ¹•áÐ¤¨Ä(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É9¥¹•AÉ¥•É½µ½±½É)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ¥¹¥Ñ•½±½É]•¥¡Ñ•‘AÉ¥•)…¸ÀÈ(€€€€€ÉÜm…ÑÕ…±5…ÍÑ•É½µÁ½Í•‘M¡…Á•ÁÁ±å)…¸ÀÈ±…ÑÕ…±5…ÍÑ•É½µÁ½Í•‘M¡…Á•ÁÁ±å)…¸ÀÈ±@¹AÁ±ÕÍé•É½t(€€€€€ÉÜoŠA@¹AÁ±ÕÌét(€€€ƒ
+Ü™Õ¹•áÐ¤¨Ä(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É9¥¹•AÉ¥•É½µ½±½É)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ¥¹¥Ñ•½±½É]•¥¡Ñ•‘AÉ¥•)…¸ÀÈ(€€€€€ÉÜm…ÑÕ…±5…ÍÑ•É½µÁ½Í•‘M¡…Á•ÁÁ±å)…¸ÀÈ±…ÑÕ…±5…ÍÑ•É½µÁ½Í•‘M¡…Á•ÁÁ±å)…¸ÀÈ±@¹)é•É½t(€€€€€ÉÜoŠA@¹(ét(€€€ƒ
+Ü™Õ¹•áÐ¤¨Ä(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É9¥¹•AÉ¥•É½µ½±½É)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ¥¹¥Ñ•½±½É]•¥¡Ñ•‘AÉ¥•)…¸ÀÈ(€€€€€ÉÜm…ÑÕ…±5…ÍÑ•É½µÁ½Í•‘M¡…Á•ÁÁ±å)…¸ÀÈ±…ÑÕ…±5…ÍÑ•É½µÁ½Í•‘M¡…Á•ÁÁ±å)…¸ÀÈ±@¹Aµ¥¹ÕÍé•É½t(€€€€€ÉÜoŠA@¹Aµ¥¹ÕÌét(€€€ƒ
+Ü™Õ¹•áÐ¤¨Ä(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É9¥¹•AÉ¥•É½µ½±½É)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ¥¹¥Ñ•½±½É]•¥¡Ñ•‘AÉ¥•)…¸ÀÈ(€€€€€ÉÜm…ÑÕ…±5…ÍÑ•É½µÁ½Í•‘M¡…Á•ÁÁ±å)…¸ÀÈ±…ÑÕ…±5…ÍÑ•É½µÁ½Í•‘M¡…Á•ÁÁ±å)…¸ÀÈ±@¹Aé•É½t(€€€€€ÉÜoŠA@¹@ét(€€€ƒ
+Ü™Õ¹•áÐ¤¨Ä(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É9¥¹•AÉ¥•É½µ½±½É)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ¥¹¥Ñ•½±½É]•¥¡Ñ•‘AÉ¥•)…¸ÀÈ(€€€€€ÉÜm…ÑÕ…±5…ÍÑ•É½µÁ½Í•‘M¡…Á•ÁÁ±å)…¸ÀÈ±…ÑÕ…±5…ÍÑ•É½µÁ½Í•‘M¡…Á•ÁÁ±å)…¸ÀÈ±@¹Aé•É½t(€€€€€ÉÜoŠA@¹AŒét(€€€ƒ
+Ü™Õ¹•áÐ¤¨Ä(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É9¥¹•AÉ¥•É½µ½±½É)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ¥¹¥Ñ•½±½É]•¥¡Ñ•‘AÉ¥•)…¸ÀÈ(€€€€€ÉÜm…ÑÕ…±5…ÍÑ•É½µÁ½Í•‘M¡…Á•ÁÁ±å)…¸ÀÈ±…ÑÕ…±5…ÍÑ•É½µÁ½Í•‘M¡…Á•ÁÁ±å)…¸ÀÈ±@¹4Áé•É½t(€€€€€ÉÜoŠA@¹4Àét(€€€ƒ
+Ü™Õ¹•áÐ¤¨Ä(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É9¥¹•AÉ¥•É½µ½±½É)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ¥¹¥Ñ•½±½É]•¥¡Ñ•‘AÉ¥•)…¸ÀÈ(€€€€€ÉÜm…ÑÕ…±5…ÍÑ•É½µÁ½Í•‘M¡…Á•ÁÁ±å)…¸ÀÈ±…ÑÕ…±5…ÍÑ•É½µÁ½Í•‘M¡…Á•ÁÁ±å)…¸ÀÈ±@¹5é•É½t(€€€€€ÉÜoŠA@¹5Œét(€€€ƒ
+Ü™Õ¹•áÐ¤¨Ä(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É9¥¹•AÉ¥•É½µ½±½É)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ¥¹¥Ñ•½±½É]•¥¡Ñ•‘AÉ¥•)…¸ÀÈ(€€€€€ÉÜm…ÑÕ…±5…ÍÑ•É½µÁ½Í•‘M¡…Á•ÁÁ±å)…¸ÀÈ±…ÑÕ…±5…ÍÑ•É½µÁ½Í•‘M¡…Á•ÁÁ±å)…¸ÀÈ±@¹Áé•É½t(€€€€€ÉÜoŠA@¹Àét(€€€ƒ
+Ü™Õ¹•áÐ¤¨Ä(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É9¥¹•AÉ¥•É½µ½±½É)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ¥¹¥Ñ•½±½É]•¥¡Ñ•‘AÉ¥•)…¸ÀÈ(€€€€€ÉÜm…ÑÕ…±5…ÍÑ•É½µÁ½Í•‘M¡…Á•ÁÁ±å)…¸ÀÈ±…ÑÕ…±5…ÍÑ•É½µÁ½Í•‘M¡…Á•ÁÁ±å)…¸ÀÈ±@¹¡é•É½t(€€€€€ÉÜoŠA@¹ ét((€•á…ÐƒŠ~¡™Õ¸¤¨Äèôù½¹ÉÉœ€¡™Õ¸ÀôùÀ¹Ý¼¤¨Ä¤€¡¡Äè¤°(€€€™Õ¸¤¨Äèôù½¹ÉÉœ€¡™Õ¸ÀôùÀ¹ÝÀ¤¨Ä¤€¡¡Äè§Š~¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•Í½±Ù•‘)½¥¹Ñ=ÕÑÁÕÑ5…ÍÍAÉ¥•)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡¡	…¹“:ÜèÀñ»:Ü¤¡¡	…¹‘,èÀñ¹,¤(€€€€¡ÁÉ¥µ¥Ñ¥Ù•QÉ…¹ÍÁ½ÉÐéÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥AÉ¥µ¥Ñ¥Ù•QÉ…¹ÍÁ½ÉÑ)…¸ÀÈ…¹¡½Èƒ>(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉU¹¥™½Éµ]¥­	½Õ¹‘ÍÉ½µM½ÕÉ•)…¸ÀÈ…¹¡½Èƒ>¡	…¹“:Ü¡	…¹‘,¤¤(€€€€¡¡Ý9¥¹”éÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É9¥¹•]•¥¡ÑI••¥ÁÑ)…¸ÀÈ¤(€€€€¡¡É•¥½¸ëŠ"¨¤è³ŠX¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍI•¥½¹]½É‘)…¸ÀÈ…¹¡½Èƒ>¨¤è¤¹Ñ•É´¸ÇŠ[Š&‘É•¥½¹AÉ¥”¨¤¤(€€€€¡¡!…ÉëŠ"”à°ÃŠ&“>!…É”ãŠ"Ÿ>!…É”ãŠ&Ä¤(€€€€¡¡%¹ÐëŠ"”à°ÃŠ&“>%¹Ð”ãŠ"Ÿ>%¹Ð”ãŠ&Ä¤(€€€€¡¡I…É•I…¹”ëŠ"”à°ÃŠ&“>I…É””ãŠ"Ÿ>I…É””ãŠ&Ä¤(€€€€¡£>™±…ÐëŠ"à°ÃŠ&‘ãŠIãŠ&ÇŠK>½Ý¹•ÈàôÄ¤(€€€€¡¡I…É•HèÀó:ÑI…É”©ÍÑ…¹‘…É‘M…±”¼È¤(€€€€¡ÙÁÉ¥”é1½…±=ÁÐ…¹¡½Èƒ>±ÏŠKŠt¤(€€€€¡¡ÕÉÉ•¹ÐëŠ"Äè³ŠY…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÕÉÉ•¹Ñ5…å•É)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>=ÕÐ1½ÕÐ‘=ÕÐÄëŠ[Š&‘ÙÁÉ¥”Ä¤(€€€€¡½‘é5…É¯ŠI	½½°¤(€€€€¡¡ÈèÃŠ&‘È¤¡£:ÈèÀó:È¹É”¤¡ŒëŠt¤(€€€€¡¡ÜëŠ" °ÃŠ&‘=¹Ü ¤¡¡ÍÕ´ëŠ"E ±=¹Ü ôÄ¤(€€€€¡½Ý¹•É1¥™ÐëŠT¤¡¡1¥™ÐëŠ" ¤¬±ð¡P¹Í¥Ñ•Ì ¤¹±¥™Ð¤­óŠ&¡½Ý¹•É1¥™ÐëŠ¤¤(€€€€¡¡=Ý¹•É1¥™Ðé½Ý¹•É1¥™ÓŠ&¡¹…Õ•MÑ•À¹(¬Ì¤©¹…Õ•MÑ•À¹0¤(€€€€¡¡=Ý¹•ÉÕÐè¡ÕÐëŠt§Š&‘¹…Õ•MÑ•À¹0©È¤(€€€€¡¡=Ý¹•ÉMÑ…”èÈÀÀ¬ÄÈ¨ ¡¹…Õ•MÑ•À¹(ëŠt¤¬Ì§Š&‘È¤(€€€€¡¡9Õµ1¥Ù”ëŠ"½Ý¹•ËŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ì³Š"è°(€€€€€±•Ð=Xèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉY…±Õ•Í)…¸ÀÈ…¹¡½Èƒ>(€€€€€…ÑÕ…±=±‘I•Ù•ÉÍ•M•±•Ñ•‘=Ý¹•É…Ñ½ÈÐÌÈ==Xƒ:È½Ý¹•ÈëŠ&€ÃŠH(€€€€€•¹•É…Ñ•‘=Ý¹•É9Õµ•É¥Ì=¹Í¥Ñ•Ì=¹È½Ý¹•È=¹™¥¹”=¹¹½¥Í”=¹½…ÉÍ”=¹½µÁ°=¹…™™¥¹”(€€€€€€€€¡=X¹É½ÝÌè¤=¹Ü=¹Í•±•Ñ•€¡=X¹ÕÈè¤€¡=X¹µ•…¸è¤ƒ:È=¹™É½é•¸=¹™Í¥Ñ”(€€€€€€€€¡=X¹Íœè¤=¹…¹¡½ÉÍ”=¹…¹¡½ÉÍQ…œ=¹…¹¡½ÉÍAÈ=¹­¥¹‘AÈ(€€€€€€€€¡=X¹‘•Ñ1½œè¤€¡=X¹±¥­•±¥¡½½è¤€¡=X¹ÁÉ½™¥±”è¤ŒØ¹Ð¤(€€€€¡¡½Øè ¡>…¹¡½Èƒ>¤¹Ü¹½Ø€¡>…¹¡½Èƒ>¤¹É½ÝÌ¤¹A½Í•˜¤(€€€€¡‘A¡åÌè¡1¥¹¬8¹Ù…³]¥¸€Ì§ŠH¡1¥¹¬8¹Ù…³]¥¸€Ì§ŠKŠt¤¡Í±½Á”-Á¡åÌëŠt¤(€€€€¡¡Í±½Á”èÃŠ&‘Í±½Á”¤¡¡-Á¡åÌèÃŠ&‘-Á¡åÌ¤¡¡‘A¡åÌëŠ"¤¨°ÃŠ&‘‘A¡åÌ¤¨¤(€€€€¡¡ÍåµA¡åÌëŠ"¤¨±‘A¡åÌ¤¨õ‘A¡åÌ¨¤¤(€€€€¡¡IÁ¡åÌé…ÑÕ…±=±‘9…Ñ¥Ù•]•¥¡Ñ	½Ñ ÐÌÈ‘A¡åÌÍ±½Á”€¡…ÑÕ…±IÑ¥±‘”€¡É…Ñ¥½É…´…¹¡½Èƒ>¤É…Ñ¥½]¥¸€À¤-Á¡åÌ¤(€€€€¡¡M…±”éçŠ&È«:È¹É”¤(€€€í-Œ…ŒMŒëŠuô¡¡-Œé-ŒôÈ¨¡-Á¡åÌ¬Ä¤¤(€€€€¡¡„èÃŠ&‘…Œ¤¡¡…ÌèÈ©…Š&Ä¼ È©-Œ¤¤(€€€€¡ÁI…Ñ¥¼ÅI…Ñ¥¼±¥¹I…Ñ¥¼ëŠt¤¡¡ÁI…Ñ¥¼èÃŠ&‘ÁI…Ñ¥¼¤¡¡ÁI…Ñ¥¼ÄéÁI…Ñ¥¼ðÄ¤¡¡ÅI…Ñ¥¼èÃŠ&‘ÅI…Ñ¥¼¤(€€€€¡¡ÈéÉ½Ý…À€¡…ÑÕ…±5…ÍÑ•ÉMÅÉÑ‰Í5…ÑÉ¥á)…¸ÀÈ(€€€€€€¡É…Ñ¥½É…´…¹¡½Èƒ>©…ÑÕ…±Måµ½Ù…É¥…¹”€¡É…Ñ¥½É…´…¹¡½Èƒ>¤É…Ñ¥½]¥¸´Ä¤¤ÁI…Ñ¥¼¤(€€€€¡¡Œé½±…À€¡…ÑÕ…±5…ÍÑ•ÉMÅÉÑ‰Í5…ÑÉ¥á)…¸ÀÈ(€€€€€€¡É…Ñ¥½É…´…¹¡½Èƒ>©…ÑÕ…±Måµ½Ù…É¥…¹”€¡É…Ñ¥½É…´…¹¡½Èƒ>¤É…Ñ¥½]¥¸´Ä¤¤ÁI…Ñ¥¼¤(€€€€¡¡ÈéÉ½Ý…À€¡…ÑÕ…±5…ÍÑ•ÉMÅÉÑ‰Í5…ÑÉ¥á)…¸ÀÈ€¡É…Ñ¥½É…´…¹¡½Èƒ>¤¤ÅI…Ñ¥¼¤(€€€€¡¡Œé½±…À€¡…ÑÕ…±5…ÍÑ•ÉMÅÉÑ‰Í5…ÑÉ¥á)…¸ÀÈ€¡É…Ñ¥½É…´…¹¡½Èƒ>¤¤ÅI…Ñ¥¼¤(€€€€¡¡±¥¸ëŠ"¤éÐ±É…Ñ¥½AÉ¥”€¡É…Ñ¥½É…´…¹¡½Èƒ>¤É…Ñ¥½]¥¸€¡É…Ñ¥½M½ÕÉ”…¹¡½Èƒ>¤(€€€€€ƒ:È€¡I•…°¹ÍÅÉÐä§Šï
+ä€¡É…Ñ¥½…¹¡½Èƒ>¤¹Ü¹±½Œ€ ¹±¥¹•…È¤§Š&‘±¥¹I…Ñ¥¼¤(€€€íÉ…Ñ¥½I½½ÐëŠuô(€€€€¡¡I½½Ñá…ÐéÉ…Ñ¥½I½½Ðõ±¥¹I…Ñ¥¼¬È©I•…°¹ÍÅÉÐƒŠ[:È¨ ¡I•…°¹ÍÅÉÐä§Šï
+äëŠ¥xÈ¼ËŠX©ÅI…Ñ¥¼©ÁI…Ñ¥¼¼ ÄµÁI…Ñ¥¼¤¤(€€€€¡¡I½½ÑMµ…±°éÉ…Ñ¥½I½½ÓŠ&Ä¤¡¡I…Ñ¥½I•Í•ÉÙ”èÌÈ©É…Ñ¥½I½½ÓŠ&Ä¼ È©-Œ¤¤(€€€€¡¬ëŠT¤¡¡MŒèÃŠ&‘MŒ¤(€€€€¡É½ÕÁ…ÀéŠ*U/ŠI¥¹Í•Ð5…É¯ŠI	ÏŠKŠt¤(€€€€¡¡Má…ÐéMŒô¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±MÑ…Ñ¥M½É•…ÁÍ)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥AÉ¥½ÉI½±•AÉ¥•)…¸ÀÈÉ½ÕÁ…À¤€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥9¥¹•…Á)…¸ÀÈ…¹¡½Èƒ>€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉU¹¥™½Éµ]¥­	½Õ¹‘ÍÉ½µM½ÕÉ•)…¸ÀÈ…¹¡½Èƒ>¡	…¹“:Ü¡	…¹‘,¤¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥A½ÍÑÉ…Á¡…Á)…¸ÀÈ…¹¡½Èƒ>¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥A½ÍÑM…±…É…Á)…¸ÀÈ…¹¡½Èƒ>¤¤¹ÁÉ½¤(€€€€¡¡­á…Ðé¬ôÀ¤(€€€€¡¡AÉ¥½É…ÀëŠ"É½±”$°ÃŠ&‘…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥AÉ¥½ÉI½±•AÉ¥•)…¸ÀÈÉ½ÕÁ…ÀÉ½±”$Š"œ(€€€€€ƒŠ"è±M½É•1¥Ù”…¹¡½Èƒ>±ÌëŠH(€€€€€€ÃŠ&‘…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…ÉèÉ½±”$Š"œ(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÕ…É‘•‘AÉ¥½ÉI½±•AÉ¥•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…ÉèÉ½±”$Š&(€€€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥AÉ¥½ÉI½±•AÉ¥•)…¸ÀÈÉ½ÕÁ…ÀÉ½±”$¤(€€€€¡¡	‘ëŠ"À³Š"ˆëŠt³Š"è±Á½ÍÑ@…¹¡½Èƒ>€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝÉ…Á¡1…‰•±AÉ¥•)…¸ÀÈ…¹¡½Èƒ>¤èÃŠ&‘ˆ¤(€€€€¡¡M1	‘ëŠ"À³Š"ˆëŠt³Š"è±Á½ÍÑM@…¹¡½Èƒ>€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝM…±…É1…‰•±AÉ¥•)…¸ÀÈ…¹¡½Èƒ>¤èÃŠ&‘ˆ¤(€€€€¡¡9½¹¹•œëŠ"èÀ°ÃŠ&‘Á½ÍÑ@…¹¡½Èƒ>€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝÉ…Á¡1…‰•±AÉ¥•)…¸ÀÈ…¹¡½Èƒ>¤èÀ¤(€€€€¡¡M19½¹¹•œëŠ"èÀ°ÃŠ&‘Á½ÍÑM@…¹¡½Èƒ>€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝM…±…É1…‰•±AÉ¥•)…¸ÀÈ…¹¡½Èƒ>¤èÀ¤(€€€€¡¡…Ñ½É5•…Ìé5•…ÍÕÉ…‰±”€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉI…Ñ¥½	…Í•]•¥¡Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥É•Ñ	…Í•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>=ÕÐ1½ÕÐ‘=ÕÐƒ>I…É”¤€¡™Õ¸|ôøÄ¤¤¤(€€€€¡¡ÍÍ¥¹•‘5•…ÌëŠ"½ÕÐ±5•…ÍÕÉ…‰±”€¡±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€€€±•Ð¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€€€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±1½…±ÍÍ¥¹µ•¹Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ¥¹•‘Ñ)…¸ÀÈ…¹¡½Èƒ>À¡Àƒ>!…Éƒ>%¹Ð(€€€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐ¤¤è(€€€±•Ðàèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…Ñ¥½a)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•Ðèõ>…¹¡½Èƒ>(€€€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•Ðèô£Š"=½Ý¹•ËŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ì°(€€€€€I•…°¹•áÀ€ ·:È¹É”©Œ©Ø¹ÑxÈ¨¡¹…Ñ¥Ù•=Ý¹•É½Õ¹Ð=¹Í¥Ñ•Ì=¹È½Ý¹•ÈëŠt¤¼È¤¤¨(€€€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í•AÉ¥•)…¸ÀÈ…¹¡½Èƒ>±ÌÙÁÉ¥”(€€€±•ÐÁÉ¥”èõ99I•…°¹½™I•…°¨(€€€€€€¡99I•…°¹½™I•…°€ £Š"=œ±àœ¥xÐ©I•…°¹•áÀ€  à¬ÄØ©-Œ¨ ÈëŠt¤¤¨£Š"Eœ±àœ¤¤¤¥x Ä¼ÐëŠt¤¨(€€€€€€¡99I•…°¹½™I•…°€¡I•…°¹•áÀ€  È©…Œ©-Œ¨ ÌëŠt¤µ…Œ¨£:ÑI…É”©ÍÑ…¹‘…É‘M…±”¼È¥xÈ¤¨(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…É•1¥¹­M•Ñ)…¸ÀÈƒ>À¤¹…ÉëŠt¤¤¤¥x Ä¼ÐëŠt¤¨(€€€€€€¡99I•…°¹½™I•…°€¡MxÈ¨  È©¬¤¹™…Ñ½É¥…°ëŠt¤¨(€€€€€€€€ Ð¨ Ä­-Œ¤¨ ¡¥¹ÑåÁ”¹…É¹ÕÍ•ëŠt¤¬Ä¤¥x È©¬¤©I•…°¹•áÀ€ Ì¼Ð¤¤¥x Ä¼ÈëŠt¤(€€€±•ÐHÀëŠtèô¡99I•…°¹½™I•…°€ £Š[:ËŠX¿:È¹É”¥x ¡¥¹ÑåÁ”¹…É¹ÕÍ•ëŠt¤¼È¤¤©ÁÉ¥”¤¹Ñ½I•…°(€€€%¹Ñ•É…‰±”€¡™Õ¸èôø£Š"E½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤³ŠY…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>%¹Ðƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐëŠX¤«ŠY…ÑÕ…±½µÁ±•á•¹Í¥Ñä(€€€€€€€€¡…ÑÕ…±!•±‘1½…±AÉ•¥Í¥½¸¹Ü¹É½ÝÌ¹ÕÍ•ä¤ƒ:ÈëŠX¤ƒŠ"œ(€€€€£Š"­è°£Š"E½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤³ŠY…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>%¹Ðƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐëŠX¤«ŠY…ÑÕ…±½µÁ±•á•¹Í¥Ñä(€€€€€€€€¡…ÑÕ…±!•±‘1½…±AÉ•¥Í¥½¸¹Ü¹É½ÝÌ¹ÕÍ•ä¤ƒ:ÈëŠX§Š&‘HÀèõ‰ä(€±…ÍÍ¥…°(€±•ÐÑÉ…¹ÍÁ½ÉÐèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥9¥¹•QÉ…¹ÍÁ½ÉÑÉ½µAÉ¥µ¥Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉU¹¥™½Éµ]¥­	½Õ¹‘ÍÉ½µM½ÕÉ•)…¸ÀÈ…¹¡½Èƒ>¡	…¹“:Ü¡	…¹‘,¤ÁÉ¥µ¥Ñ¥Ù•QÉ…¹ÍÁ½ÉÐ(€±•Ð±•…Ù•Ìèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉU¹¥™½Éµ]¥­1•…Ù•Í)…¸ÀÈ…¹¡½Èƒ>€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉU¹¥™½Éµ]¥­	½Õ¹‘ÍÉ½µM½ÕÉ•)…¸ÀÈ…¹¡½Èƒ>¡	…¹“:Ü¡	…¹‘,¤(€±•Ð\èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥9¥¹•…Á)…¸ÀÈ…¹¡½Èƒ>€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉU¹¥™½Éµ]¥­	½Õ¹‘ÍÉ½µM½ÕÉ•)…¸ÀÈ…¹¡½Èƒ>¡	…¹“:Ü¡	…¹‘,¤(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥A½ÍÑÉ…Á¡…Á)…¸ÀÈ…¹¡½Èƒ>(€±•ÐM0èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥A½ÍÑM…±…É…Á)…¸ÀÈ…¹¡½Èƒ>(€¡…Ù”¡]=Á•¸ëŠ"¤¨Äè±M½É•1¥Ù”…¹¡½Èƒ>±ÌëŠH¡ÝÁ9…Ñ¥Ù”…¹¡½Èƒ>±•…Ù•Ìè¤¹Ý¼¤¨ÇŠ&‘\¹Ý¼¤¨Äèô(€€€™Õ¸¤¨Äè|ôø¡ÑÉ…¹ÍÁ½ÉÐ¹½Á•¹Ä¤¨Äè¤¹±”(€¡…Ù”¡]A…¥ÈëŠ"¤¨Äè±M½É•1¥Ù”…¹¡½Èƒ>±ÌëŠH¡ÝÁ9…Ñ¥Ù”…¹¡½Èƒ>±•…Ù•Ìè¤¹ÝÀ¤¨ÇŠ&‘\¹ÝÀ¤¨Äèô(€€€™Õ¸¤¨Äè|ôø¡ÑÉ…¹ÍÁ½ÉÐ¹Á…¥ÉÄ¤¨Äè¤¹±”(€¡…Ù”¡MÑ…Ñ¥ŒëŠ"À°ÃŠ&‘ÃŠ"ŸŠ"è±M½É•1¥Ù”…¹¡½Èƒ>±ÌëŠH(€€€€ÃŠ&‘Á½ÍÑ@…¹¡½Èƒ>€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝÉ…Á¡1…‰•±AÉ¥•)…¸ÀÈ…¹¡½Èƒ>¤èÃŠ"œ(€€€€€Á½ÍÑ@…¹¡½Èƒ>€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝÉ…Á¡1…‰•±AÉ¥•)…¸ÀÈ…¹¡½Èƒ>¤èÃŠ&‘Àèô(€€€™Õ¸ÀôûŠ~¡…ÑÕ…±MÑ…Ñ¥I•…±1…‰•±MÕÁ9½¹¹•)…¸ÀÈ|€À€¡¡	‘À¤€¡¡9½¹¹•œ€ÀÀ¤°(€€€€€™Õ¸è|ôûŠ~¡¡9½¹¹•œèÀ±…ÑÕ…±MÑ…Ñ¥I•…±1…‰•±MÕÁ½µ¥¹…Ñ•Í)…¸ÀÈ|€¡¡	‘À¤ëŠ~§Š~¤(€¡…Ù”¡M1MÑ…Ñ¥ŒëŠ"À°ÃŠ&‘M0ÃŠ"ŸŠ"è±M½É•1¥Ù”…¹¡½Èƒ>±ÌëŠH(€€€€ÃŠ&‘Á½ÍÑM@…¹¡½Èƒ>€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝM…±…É1…‰•±AÉ¥•)…¸ÀÈ…¹¡½Èƒ>¤èÃŠ"œ(€€€€€Á½ÍÑM@…¹¡½Èƒ>€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝM…±…É1…‰•±AÉ¥•)…¸ÀÈ…¹¡½Èƒ>¤èÃŠ&‘M0Àèô(€€€™Õ¸ÀôûŠ~¡…ÑÕ…±MÑ…Ñ¥I•…±1…‰•±MÕÁ9½¹¹•)…¸ÀÈ|€À€¡¡M1	‘À¤€¡¡M19½¹¹•œ€ÀÀ¤°(€€€€€™Õ¸è|ôûŠ~¡¡M19½¹¹•œèÀ±…ÑÕ…±MÑ…Ñ¥I•…±1…‰•±MÕÁ½µ¥¹…Ñ•Í)…¸ÀÈ|€¡¡M1	‘À¤ëŠ~§Š~¤(€±•ÐÝÀÀèõÝÁ9…Ñ¥Ù”…¹¡½Èƒ>±•…Ù•Ì(€¡…Ù”]…ÀëŠ"è±ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É9¥¹•AÉ¥•I••¥ÁÑ)…¸ÀÈ…¹¡½Èƒ>è€¡ÝÀÀè¤èô(€€€™Õ¸èôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É9¥¹•AÉ¥•I••¥ÁÑÉ½µ½±½É)…¸ÀÈ…¹¡½Èƒ>è(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É]¥­9¥¹•É½µ1•…Ù•Í)…¸ÀÈ…¹¡½Èƒ>è€¡±•…Ù•Ìè¤¤¡Ý9¥¹”(€±•ÐÀé5…ÑÉ¥à€¡>…¹¡½Èƒ>¤¹ÕÍ•€¡>…¹¡½Èƒ>¤¹ÕÍ•ƒŠt€èô(€€€€¡ä¿:È¹É”§Šˆ ¡>…¹¡½Èƒ>¤¹Ü¹½Ø€¡>…¹¡½Èƒ>¤¹É½ÝÌ¤¹ÍÕ‰µ…ÑÉ¥à(€€€€€€¡™Õ¸¤è¡>…¹¡½Èƒ>¤¹ÕÍ•ôù¤¹Ù…°¤€¡™Õ¸¤è¡>…¹¡½Èƒ>¤¹ÕÍ•ôù¤¹Ù…°¤(€½‰Ñ…¥¸ƒŠ~¡¡D±¡,À±¡±¡…ÀÃŠ~¤èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM…µ•UÍ•‘…ÕÍÍ¥…¹)…¸ÀÈ…¹¡½Èƒ>(€€€¡½Ø‘A¡åÌÍ±½Á”-Á¡åÌ¡Í±½Á”¡-Á¡åÌ¡‘A¡åÌ¡ÍåµA¡åÌ¡IÁ¡åÌ£:È¡M…±”(€¡…Ù”¡,èÀñ-Œèõ‰äÍ¥µÁ„m¡-tÕÍ¥¹œ¡,À(€¡…Ù”¡…Àè¡-ŒƒŠˆ€ Äé5…ÑÉ¥à€¡>…¹¡½Èƒ>¤¹ÕÍ•€¡>…¹¡½Èƒ>¤¹ÕÍ•ƒŠt¤µÀ¤¹A½ÍM•µ¥‘•˜èõ‰ä(€€€Í¥µÁ„m¡-Œ±ÁtÕÍ¥¹œ¡…ÀÀ(€¡…Ù”¡I½½Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…Ñ¥½¹‘Á½¥¹Ñ5…ÍÍ)…¸ÀÈ…¹¡½Èƒ>ÁI…Ñ¥¼ÅI…Ñ¥¼±¥¹I…Ñ¥¼(€€€¡ÁI…Ñ¥¼¡ÁI…Ñ¥¼Ä¡ÅI…Ñ¥¼¡È¡Œ¡È¡Œ¡±¥¸(€ÉÜoŠA¡I½½Ñá…Ñt…Ð¡I½½Ð(€±•ÐÉ…Ý@èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝÉ…Á¡1…‰•±AÉ¥•)…¸ÀÈ…¹¡½Èƒ>(€±•ÐÉ…ÝM@èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝM…±…É1…‰•±AÉ¥•)…¸ÀÈ…¹¡½Èƒ>(€¡…Ù”¡É…ÜëŠ"èÈ³ŠX¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡I…Ý)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜èÈ¸ÄÈ¸È¸ÄÈ¸È¸ËŠ[Š&‘É…Ý@èÈèô(€€€™Õ¸||ôù±•}É™°(€¡…Ù”¡M1É…ÜëŠ"èÈ³ŠX¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…ÉI…Ý)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜èÈ¸ÄÈ¸ÄÈ¸ËŠ[Š&‘É…ÝM@èÈèô(€€€™Õ¸||ôù±•}É™°(€±•Ð‘ÀèõÁ½ÍÑ@…¹¡½Èƒ>É…Ý@(€±•ÐÍÀèõÁ½ÍÑM@…¹¡½Èƒ>É…ÝM@(€¡…Ù”¡É…Á ëŠ"èÀ³ŠX¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜èÀ¸ÄÀ¸È¸ÄÀ¸È¸ËŠ[Š&‘‘ÀèÀèô(€€€™Õ¸èÀôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑÉ…Á¡É…‘•AÉ¥•	½Õ¹‘)…¸ÀÈ…¹¡½Èƒ>€¡É…Ý@è¤èÀ€Ä€¡¡É…ÜèÀ¤(€¡…Ù”¡M0ëŠ"èÀ³ŠX¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…É)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜èÀ¸ÄÀ¸ÄÀ¸ËŠ[Š&‘ÍÀèÀèô(€€€™Õ¸èÀôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑM…±…ÉÉ…‘•AÉ¥•	½Õ¹‘)…¸ÀÈ…¹¡½Èƒ>€¡É…ÝM@è¤èÀ€Ä€¡¡M1É…ÜèÀ¤(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…Ñ¥½Á)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ðàèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…Ñ¥½a)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…Ñ¥½)…¸ÀÈ…¹¡½Èƒ>±Ì(€½‰Ñ…¥¸ƒŠ~¡¡À±¡I…Ñ¥¼±¡±¡à±¡±¡Íµ…±°±¡µ±¡‰½Õ¹“Š~¤èô(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…Ñ¥½Á…Ñ…)…¸ÀÈ…¹¡½Èƒ>±Ì¡,¡I½½ÑMµ…±°¡I…Ñ¥½I•Í•ÉÙ”¡I½½Ð(€±•Ðèõ>…¹¡½Èƒ>(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ð¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ð…ÍÌèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±1½…±ÍÍ¥¹µ•¹Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À(€±•Ð‰…Í”èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥É•Ñ	…Í•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>=ÕÐ1½ÕÐ‘=ÕÐƒ>I…É”(€±•Ð…ÍÍ¥¹•èõ™Õ¸½ÕÐôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ¥¹•‘Ñ)…¸ÀÈ…¹¡½Èƒ>À¡Àƒ>!…Éƒ>%¹Ð(€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐ…ÍÌ(€±•Ð™…Ñ½Èèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉI…Ñ¥½	…Í•]•¥¡Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì‰…Í”€¡™Õ¸|ôøÄ¤(€±•ÐÉ…ÝM½É”èõ™Õ¸èé¹ÕÍ•“ŠKŠtôø £Š"E½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤³ŠY…ÍÍ¥¹•½ÕÐëŠX¤ëŠ¤(€€´´=¹±äÁÉ½½˜Í½É”¥Ìé•É½•Ý¡•¸Ñ¡”•á…Ð•¹Ñ¥É”½µµ½¸(€€´´Á¡åÍ¥…°Í…±…ÈÙ…¹¥Í¡•Ì¸9¼Í•±•Ñ•Í½ÕÉ”¥ÌÉ•µ½Ù•¸(€±•ÐÍ½É”èõ™Õ¸èé¹ÕÍ•“ŠKŠtôù¥˜™…Ñ½ÈèôÀÑ¡•¸€À•±Í”É…ÝM½É”è(€±•Ð@Àèõ™Õ¸èé¹ÕÍ•“ŠKŠtôùMŒ¨ Ä¯Š"E¤°¡è¤¥xÈ¥y¬(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í•AÉ¥•)…¸ÀÈ…¹¡½Èƒ>±ÌÙÁÉ¥”(€±•Ð•É…É”èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…É•UÍ•‘½±½É)…¸ÀÈ…¹¡½Èƒ>À¡À(€¡…Ù”¡ÁÉ½™¥±”ëŠ"è”°ÃŠ&‘…ÑÕ…±áÁ±¥¥ÑA¡åÍ¥…±I…É•AÉ½™¥±•)…¸ÀÈƒ>I…É”è—Š"œ(€€€€€…ÑÕ…±áÁ±¥¥ÑA¡åÍ¥…±I…É•AÉ½™¥±•)…¸ÀÈƒ>I…É”è—Š&Äèô(€€€™Õ¸è”ôù¡I…É•I…¹””|(€¡…Ù”¡ˆëŠ"è³ŠY‰…Í”ëŠ[Š&‘Àèõ™Õ¸èôø(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í•AÉ¥•	½Õ¹‘)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€ÙÁÉ¥”¡ÕÉÉ•¹Ð¡ÁÉ½™¥±”è(€¡…Ù”¡ÀèÃŠ&‘Àèô¡¹½Éµ}¹½¹¹•œ€¡‰…Í”€À¤¤¹ÑÉ…¹Ì€¡¡ˆ€À¤(€¡…Ù”¡I•¥½¹MÑ…Ñ¥ŒèÃŠ&‘…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•¥½¹AÉ¥•)…¸ÀÈƒ>Àèõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•¥½¹AÉ¥•)…¸ÀÈ(€€€…ÁÁ±ä1¥ÍÐ¹ÁÉ½‘}¹½¹¹•œ(€€€¥¹ÑÉ¼Ð¡Ð(€€€½‰Ñ…¥¸ƒŠ~¡¤±|±É™³Š~¤èõ1¥ÍÐ¹µ•µ}µ…À¹µÀ¡Ð(€€€•á…Ð€¡¹½Éµ}¹½¹¹•œ|¤¹ÑÉ…¹Ì€¡¡É•¥½¸||€À¤(€±•ÐÍÑ…Ñ¥…ÁÌèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±MÑ…Ñ¥M½É•…ÁÍ)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥AÉ¥½ÉI½±•AÉ¥•)…¸ÀÈÉ½ÕÁ…À¤\M0(€±•ÐÍ½É•…ÁÌèõÍÑ…Ñ¥…ÁÌ¹µ…À€¡™Õ¸Œôø¡Œ°À¤¤(€¡…Ù”¡M½É•…ÁÌèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±MÑ…Ñ¥M½É•…ÁÍ	½Õ¹‘)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€€¡ÝÁ9…Ñ¥Ù”…¹¡½Èƒ>±•…Ù•Ì¤‘ÀÍÀƒ>!…É€¡M½É•1¥Ù”…¹¡½Èƒ>±Ì¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉMÑ…Ñ¥AÉ¥½ÉI½±•AÉ¥•)…¸ÀÈÉ½ÕÁ…À¤\M0(€€€¡AÉ¥½É…À¡I•¥½¹MÑ…Ñ¥Œ¡MÑ…Ñ¥Œ¡M1MÑ…Ñ¥Œ¡]=Á•¸¡]A…¥È(€¡…Ù”¡M½É•1¥Ù”ëŠ"è±™…Ñ½ÈëŠ&€ÃŠH(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M•±•Ñ•‘M…±…ÉAÉ¥•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éè¨(€€€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑQ½Ñ…±AÉ¥•)…¸ÀÈ…¹¡½Èƒ>€¡‘Àè¤€¡ÍÀè¤¨(€€€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M•±•Ñ•‘]¥­	…É•AÉ¥•)…¸ÀÈ…¹¡½Èƒ>±Ì€¡ÝÀÀè§Š&‘@Àèèõ‰ä(€€€¥¹ÑÉ¼è¡è(€€€¡…Ù”¡ èõ…ÑÕ…±áÁ±¥¥ÑM½É•…Ñ½ÉÍ}Á½±å)…¸ÀÈ||||¡M½É•…ÁÌè¡è€¡‰äÁ½Í¥Ñ¥Ù¥Ñä¤(€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M½É•…Ñ½ÉÍ}ÁÉ½‘)…¸ÀÉt…Ð¡ (€€€Í¥µÁ„m@À±¡Má…Ð±¡­á…Ð±‘À±ÍÀ±Í½É•…ÁÌ±ÍÑ…Ñ¥…ÁÌ±1¥ÍÐ¹µ…Á}µ…À±Õ¹Ñ¥½¸¹½µÁ}‘•™tÕÍ¥¹œ¡ ¸È(€¡…Ù”¡ÍŒëŠ"è³ŠYÍ½É”ëŠ[Š&‘@Àèèõ‰ä(€€€¥¹ÑÉ¼è(€€€‰å}…Í•Ì¡é•É¼é™…Ñ½ÈèôÀ(€€€ƒ
+ÜÍ¥µÀmÍ½É”±¡é•É¼±@Át€ðìøÁ½Í¥Ñ¥Ù¥Ñä(€€€¡…Ù”¡ÍÕ´ÀèÃŠ&“Š"E½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤³ŠY…ÍÍ¥¹•½ÕÐëŠXèô(€€€€€¥¹Í•Ð¹ÍÕµ}¹½¹¹•œ™Õ¸||ôù¹½Éµ}¹½¹¹•œ|(€€€ÉÜmÍ¡½ÜƒŠYÍ½É”ëŠX÷Š"E½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤³ŠY…ÍÍ¥¹•½ÕÐëŠX‰ä(€€€€€Í¥µÀmÍ½É”±É…ÝM½É”±¡é•É¼±I•…°¹¹½Éµ}•Å}…‰Ì±…‰Í}½™}¹½¹¹•œ¡ÍÕ´Áut(€€€…±Œ(€€€€€Š&“Š"E½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ¥¹•‘A½Í¥Ñ¥Ù•¹Ù•±½Á•)…¸ÀÈ(€€€€€€€…¹¡½Èƒ>±ÌÝÀÀ‘ÀÍÀƒ>!…Éè½ÕÐèõ‰ä(€€€€€€€€€…ÁÁ±ä¥¹Í•Ð¹ÍÕµ}±•}ÍÕ´(€€€€€€€€€¥¹ÑÉ¼½ÕÐ|(€€€€€€€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÍÍ¥¹•‘AÉ¥•	½Õ¹‘)…¸ÀÈ…¹¡½Èƒ>±ÌÝÀÀ]…À‘ÀÍÀ¡É…Á ¡M0¡É•¥½¸(€€€€€€€€€€€ƒ>!…Éƒ>%¹Ð¡!…É¡%¹Ð€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐè(€€€€€Š&‘|èô€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ¥¹•‘=ÕÑÁÕÑ5…ÍÍ)…¸ÀÈ…¹¡½Èƒ>±ÌÝÀÀ‘ÀÍÀƒ>!…Éè(€€€€€€€€¡¡É…Á è¤€¡¡M0è¤(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±M•±•Ñ•‘M…±…ÉAÉ¥•9½¹¹•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>%¹Ð(€€€€€€€€€¡!…É¡%¹Ð€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤¡É•¥½¸è¤¤€¹ÑÉ…¹Ì€¡¡M½É•1¥Ù”è¡é•É¼¤(€¡…Ù”¡É…É”ëŠ"è³
+°£Š"¨é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…É•1¥¹­M•Ñ)…¸ÀÈƒ>À°(€€€€€€£:ÑI…É”©ÍÑ…¹‘…É‘M…±”¼È¥xËŠ&“Š"E„é¥¸€Ì°¡è€¡•É…É”€¡¨±„¤¤¥xÈ§ŠI‰…Í”èôÀèõ‰ä(€€€¥¹ÑÉ¼è¡˜(€€€ÁÕÍ¡}¹•œ…Ð¡˜(€€€½‰Ñ…¥¸ƒŠ~¡”±¡—Š~¤èõ¡˜(€€€¡…Ù”¡ÍÄèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…É•½±½ÉMÅÕ…É•)…¸ÀÈ…¹¡½Èƒ>À¡À”è(€€€¡…Ù”¡±”é…ÑÕ…±=±‘=ÕÁ¥•‘UÍ•‘9½¥Í•I…‘¥ÕÌÐÌÈè”¹Ù…³Š&“:ÑI…É”©ÍÑ…¹‘…É‘M…±”¼Èèõ‰ä(€€€€€¡…Ù”¡¸èÃŠ&‘…ÑÕ…±=±‘=ÕÁ¥•‘UÍ•‘9½¥Í•I…‘¥ÕÌÐÌÈè”¹Ù…°èõI•…°¹ÍÅÉÑ}¹½¹¹•œ|(€€€€€¹±¥¹…É¥Ñ (€€€¡…Ù”¡Á±…Ñ•…Ôé…ÑÕ…±áÁ±¥¥ÑA¡åÍ¥…±I…É•AÉ½™¥±•)…¸ÀÈƒ>I…É”è”¹Ù…°ôÄèõ‰ä(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑA¡åÍ¥…±I…É•AÉ½™¥±•)…¸ÀÈ…ÑÕ…±½ÉÉ•Ñ•‘•™…Õ±ÑI…É•AÉ½™¥±•)…¸ÀÈ(€€€€€•á…Ð…ÑÕ…±½ÉÉ•Ñ•‘Mµ…±±AÉ½™¥±•=¹•)…¸ÀÈ|||¡I…É•H€¡I•…°¹ÍÅÉÑ}¹½¹¹•œ|¤¡±”£>™±…Ð(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í•I…É•MÕÁÁ½ÉÑ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€è”¹Ù…°”¹ÁÉ½Á•ÉÑä¡Á±…Ñ•…Ô(€¡…Ù”¡™…Ñ½ÈëŠ"èÍ½É”±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉI…Ñ¥½	…Í•]•¥¡Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì‰…Í”Í½É”èô(€€€€€™…Ñ½Èè©Í½É”èèõ‰ä(€€€¥¹ÑÉ¼èÍ½É”(€€€Õ¹™½±™…Ñ½È…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉI…Ñ¥½	…Í•]•¥¡Ñ)…¸ÀÈ…ÑÕ…±=±‘I•Ù•ÉÍ•1½…±=Ý¹•ÉM…±…É]•¥¡ÐÐÌÈ(€€€Í¥µÀ(€¡…Ù”¡Í…µ”ëŠ"è°£Š"E½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤°(€€€€€ƒŠY…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>%¹Ðƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐëŠX¤ô(€€€€€ƒŠY…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉI…Ñ¥½	…Í•]•¥¡Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì‰…Í”Í½É”ëŠXèõ‰ä(€€€¥¹ÑÉ¼è(€€€¡…Ù”¡ÔëŠ"½ÕÐ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>%¹Ðƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐèõ™…Ñ½Èè©…ÍÍ¥¹•½ÕÐèèõ‰ä(€€€€€¥¹ÑÉ¼½ÕÐ(€€€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Í=Ý¹•ÉM½É•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>%¹Ðƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐét(€€€€€•á…Ð¡™…Ñ½Èè€¡…ÍÍ¥¹•½ÕÐ¤(€€€‰å}…Í•Ì¡é•É¼é™…Ñ½ÈèôÀ(€€€ƒ
+ÜÍ¥µÀm¡Ô±¡™…Ñ½È±Í½É”±¡é•É½t(€€€Í¥µÁ}ÉÜm¡Ô±¹½Éµ}µÕ±t(€€€ÉÜoŠA¥¹Í•Ð¹µÕ±}ÍÕ´±¡™…Ñ½È±¹½Éµ}µÕ±t(€€€¡…Ù” ÀèÃŠ&“Š"E½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤³ŠY…ÍÍ¥¹•½ÕÐëŠXèô(€€€€€¥¹Í•Ð¹ÍÕµ}¹½¹¹•œ™Õ¸||ôù¹½Éµ}¹½¹¹•œ|(€€€Í¥µÀmÍ½É”±É…ÝM½É”±¡é•É¼±I•…°¹¹½Éµ}•Å}…‰Ì±…‰Í}½™}¹½¹¹•œ Át(€¡…Ù”¡5•…Ìé5•…ÍÕÉ…‰±”€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉI…Ñ¥½	…Í•]•¥¡Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì‰…Í”Í½É”¤èõ‰ä(€€€ÉÜmÍ¡½Ü…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉI…Ñ¥½	…Í•]•¥¡Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì‰…Í”Í½É”ô(€€€€€™Õ¸èôù™…Ñ½Èè©Í½É”è™É½´™Õ¹•áÐ€¡™Õ¸èôù¡™…Ñ½ÈèÍ½É”¥t(€€€…ÁÁ±ä5•…ÍÕÉ…‰±”¹µÕ°¡…Ñ½É5•…Ì(€€€¡…Ù”¡ëŠ"½ÕÐ±5•…ÍÕÉ…‰±”€¡…ÍÍ¥¹•½ÕÐ¤èõ¡ÍÍ¥¹•‘5•…Ì(€€€¡…Ù”¡ÍÕ´é5•…ÍÕÉ…‰±”€¡™Õ¸èôûŠ"E½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤³ŠY…ÍÍ¥¹•½ÕÐëŠX¤èõ‰ä™Õ¹}ÁÉ½À(€€€¡…Ù”¡É…Üé5•…ÍÕÉ…‰±”É…ÝM½É”èõ‰ä™Õ¹}ÁÉ½À(€€€¡…Ù”¡˜é5•…ÍÕÉ…‰±•M•Ðíéñ™…Ñ½ÈèôÁôèõ¡…Ñ½É5•…Ì€¡µ•…ÍÕÉ…‰±•M•Ñ}Í¥¹±•Ñ½¸€À¤(€€€•á…Ð5•…ÍÕÉ…‰±”¹¥Ñ”¡˜µ•…ÍÕÉ…‰±•}½¹ÍÐ¡É…Ü(€¡…Ù”¡9½%¹¹•ÈëŠ"½Ý¹•ËŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ì³Š" À°(€€€€€…ÑÕ…±%¹¹•ÉU¹¥½¹5…Í¬=¹Í¥Ñ•Ì=¹È½Ý¹•È€¡=¹…™™¥¹” À¤õÑÉÕ—ŠI=¹Í•±•Ñ• Àõ™…±Í”èõ‰ä(€€€¥¹ÑÉ¼½Ý¹•È| À(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É9½%¹¹•É)…¸ÀÈ½Ý¹•É1¥™Ð¡1¥™Ð(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=Ý¹•É•±…å)…¸ÀÈ½Ý¹•É1¥™Ð¡=Ý¹•É1¥™Ð¡=Ý¹•ÉÕÐ¡=Ý¹•ÉMÑ…”¤½Ý¹•È À(€¡…Ù” èõaÕ…À¹ÑÕ…±•¹•É…Ñ•‘½µÁ½¹•¹Ñ%¹Ñ•É…Ñ•àÔÄ¹…ÑÕ…±=±‘I•Ù•ÉÍ•1½…±=Ý¹•É1¥Ù•M…±…ÉAÉ¥”ÐÌÈ(€€€=€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉY…±Õ•Í)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ì¤¡Èƒ:È£:ÈŒØ¹Ð¡Ü¡ÍÕ´¡9½%¹¹•È¡9Õµ1¥Ù”(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…Ñ¥½5…å•É)…¸ÀÈ…¹¡½Èƒ>±Ì¤‰…Í”Í½É”À@ÀÀ¡À¡À¡I…Ñ¥¼¡ˆ¡ÍŒ(€€€•É…É”€£:ÑI…É”©ÍÑ…¹‘…É‘M…±”¼È¤¡É…É”(€€€€¡…ÑÕ…±!•±‘1½…±AÉ•¥Í¥½¸¹Ü¹É½ÝÌ¹ÕÍ•ä¤À¡D¡,¡¡…À¡„¡…Ìà¡¡à¡¡Íµ…±°¡µ¡‰½Õ¹(€€€¬¡MŒ€¡‰ä™Õ¹}ÁÉ½À¤€¡™Õ¸èôûŠ~¡‰äÁ½Í¥Ñ¥Ù¥Ñä±±•}É™³Š~¤¤¡5•…Ì(€Í¥µÀ½¹±äm¡Í…µ•t(€Í¥µÁ„m±À±À±•É…É”±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉI…Ñ¥½	…Í•]•¥¡Ñ)…¸ÀÉtÕÍ¥¹œ (((¼´´Ù•ÉäÉ•Ñ…¥¹•™¥ÉÍÐµ‰…Í¥Ì½µ…É¬É•½É¥Ì•á…Ñ±ä½¹”)½É¥¥¹…°¹Õµ‰•É•É½±”¥¸Ñ¡”Í…µ”½µÁ½¹•¹Ð¸I½±”½É‘¥¹…°)¥ÌÁÉ•Í•ÉÙ••Ù•¸Ý¡•¸¥ÑÌÑÝ¼™¥ÉÍÐÍ•ÑÌ…É”•µÁÑä¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥ÉÍÑQÉ…•5•µ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤¡Àé¤(€€€€¡ÐëŠW]	Ï]¥¹Í•Ð5…É¬¤è(€€€ÓŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥ÉÍÑQÉ…•)…¸ÀÈ…¹¡½Èƒ>ÃŠP(€€€€€ƒŠ"¤é¥¸±½‰…±I½±•Ì¹±•¹Ñ °(€€€€€€€…ÑÕ…±=±‘AÉ•É…Á¡%¹‘•á•‘I½±•…Í-•äÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È§Š"#>¹µ•µ‰•ÉÏŠ"œ(€€€€€€€Ðô¡¤¹Ù…°°¡À¸Ä¸È¸Ä¸È¸È¸È¸È¤¤¸Ä°¡À¸Ä¸È¸È¤¤¸Ä¤èõ‰ä(€±…ÍÍ¥…°(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥ÉÍÑQÉ…•)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ1½…±M½ÕÉ•AÉ½©•Ñ¥½¹)…¸ÀÈ(€Í¥µÀ½¹±äm1¥ÍÐ¹µ•µ}µ•É•M½ÉÐ±1¥ÍÐ¹™±…Ñ5…Á}µ…À±Õ¹Ñ¥½¸¹½µÁ}‘•˜±1¥ÍÐ¹µ•µ}™±…Ñ5…À±1¥ÍÐ¹µ•µ}™¥±Ñ•Ét(€½¹ÍÑÉÕÑ½È(€ƒ
+ÜÉ¥¹ÑÉ¼ƒŠ~¡¬³Š~¡|±¡¯Š~¤±¡ÓŠ~¤(€€€¡…Ù”¡¤èÓŠ"  ¡1¥ÍÐ¹™¥¹I…¹”±½‰…±I½±•Ì¹±•¹Ñ ¤¹™¥±Ñ•É5…À€¡™Õ¸¤ôø(€€€€€¥˜…ÑÕ…±=±‘½µÁ½¹•¹Ñ%¹¡•É¥Ñ•‘I½±”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<¬õÍ½µ”€¡±½‰…±I½±•Ì¹•Ð¤¤(€€€€€Ñ¡•¸Í½µ”€¡¤¹Ù…°°¡À¸Ä¸È¸Ä¸È¸È¸È¸È¤¤¸Ä°¡À¸Ä¸È¸È¤¤¸Ä¤•±Í”¹½¹”¤¤èõ¡Ð(€€€½‰Ñ…¥¸ƒŠ~¡¤±|±¡§Š~¤èõ1¥ÍÐ¹µ•µ}™¥±Ñ•É5…À¹µÀ¡¤(€€€ÍÁ±¥Ð…Ð¡¤(€€€¹•áÐ ôù•á…ÐƒŠ~¡¤°¡…ÑÕ…±=±‘AÉ•É…Á¡%¹‘•á•‘I½±•…Í-•å}Õ¹¥ÅÕ”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”(€€€€€µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È¤¬ ¤ƒŠZà€¡‰äÍ¥µÁ„ÕÍ¥¹œ¡¬¤±=ÁÑ¥½¸¹Í½µ”¹¥¹¨¡¤ðø¹Íåµ·Š~¤(€€€¹•áÐôù½¹ÑÉ…‘¥Ñ¥½¸(€ƒ
+ÜÉ¥¹ÑÉ¼ƒŠ~¡¤±¡¤±É™³Š~¤(€€€±•Ð¬èõ…ÑÕ…±=±‘AÉ•É…Á¡%¹‘•á•‘I½±•…Í-•äÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È¤(€€€É•™¥¹”ƒŠ~¡¬³Š~¡¡±°¬±‰äÍ¥µÁ„ÕÍ¥¹œ¡§Š~¤°ýŠ~¤(€€€¡…¹”Š" ¡1¥ÍÐ¹™¥¹I…¹”±½‰…±I½±•Ì¹±•¹Ñ ¤¹™¥±Ñ•É5…À|(€€€…ÁÁ±ä1¥ÍÐ¹µ•µ}™¥±Ñ•É5…À¹µÁÈ(€€€É•™¥¹”ƒŠ~¡¤±1¥ÍÐ¹µ•µ}™¥¹I…¹”¤°ýŠ~¤(€€€ÉÜm¥™}Á½Ì€¡…ÑÕ…±=±‘AÉ•É…Á¡%¹‘•á•‘I½±•…Í-•å}‘•½‘”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È¤¥t((¼´%¹Í•ÉÐ¥¸Ñ¡”•á…Ð½É¥¥¹…°µ…ÍÑ•È¹…µ•ÍÁ…”½½¹Ñ•áÐQH)…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥ÉÍÑQÉ…•5•µ)…¸ÀÈ€¡ŒÔÙ„ÌÔÝ˜ÔÌÐØØÝ™˜ÀÐÅÀÍ™™‘Í‰•‰‘ˆÜÀá”Ôä¤¸)%µÁ½ÉÑÌÑÕ…±¡É½¹½±½¥…±½¹¹•Ñ•‘Õ±±	…¹¬ÐÌÈ…¹)ÑÕ…±=±‘¥¹…±=ÕÑÁÕÑ±…AÉ•‘¥…Ñ•I•…ÐÌÈ…É”É•ÅÕ¥É•¸M=UI=91d¸()Q¡”±…‰•°ÍÑ¥±°½¹Ñ…¥¹ÌÑ¡”…ÑÕ…°½µÁ½¹•¹ÐÍ¥¹…ÑÕÉ”…¹±½…°‘¥ÍÑ¥¹Ð)ÑÉ…”ì¥Ð¥Ì¹½ÐÅÕ½Ñ¥•¹Ñ•‰ä¥ÑÌ½•™™¥¥•¹Ð½ÈÑ¡”Õ¹¥½¸½˜µ…É­Ì¸)%¹Ñ•É…‰¥±¥Ñä°Á…¥ÉÝ¥Í”‘¥Í©½¥¹Ð™¥ÉÍÐÍÕ‰Í•ÑÌ…¹½µÁ±•Ñ”±½…°Á½ÁÕ±…Ñ¥½¸)…É”Ñ¡”…ÑÕ…°½É¥¥¹…°É••¥ÁÑÌ°¹½Ð…É‰¥ÑÉ…Éä…ÍÍ¥¹µ•¹ÑÌ¸€´¼()‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•Í½±Ù•‘%¹Ñ•É…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡½‘é5…É¯ŠI	½½°¤¡½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤¤ëŠèô(€±•Ðèõ>…¹¡½Èƒ>(€ƒŠ"¬èé¹ÕÍ•“ŠKŠt°(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>%¹Ðƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐè€¨(€€€€€…ÑÕ…±½µÁ±•á•¹Í¥Ñä€¡…ÑÕ…±!•±‘1½…±AÉ•¥Í¥½¸¹Ü¹É½ÝÌ¹ÕÍ•ä¤ƒ:Èè((¼´´1¥Ñ•É…°ÑÉ…”µÍÁ•¥™¥Œ½µÁ±•Ñ”É…Ü…¹•áÁ±¥¥Ðh)Á½ÁÕ±…Ñ¥½¸¸¥ÍÑ¥¹Ð±…ÍÍ•Ìµ…ä¡…Ù”‘¥™™•É•¹Ð½ÕÑÍ¥‘”)½µÁ±•Ñ¥½¹Ì°‰ÕÐ½¹”Í•±•Ñ•ÑÉ…”¹•Ù•ÈÉ•ÅÕ¥É•ÌÑ¡•¥È)Õ¹É•±…Ñ•¹Õµ•É¥…°½½É‘¥¹…Ñ•Ì¸%ÑÌ½Ý¸…ÑÕ…°•¹‘Á½¥¹Ð)½±½È‰±½­ÌÉ•µ…¥¸½µÁ±•Ñ”¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤é¥¹Í•Ð€¡1¥¹¬8¹Ù…°¤èô(€ƒ>¹µ•µ‰•ÉÌ¹‰¥U¹¥½¸€¡±½‰…±Q…‰±”€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¹­•åI…Ü()‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤é¥¹Í•ÐÐèô(€ƒ>¹µ•µ‰•ÉÌ¹‰¥U¹¥½¸€¡±½‰…±Q…‰±”€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¹­•åh((¼´´á…ÐÉ•Ñ…¥¹•ÁÉ•Ù¥½ÕÌ½ÕÑÁÕÐµ¡•±¹Õµ•É¥…°±¥¹­Ì™½È)Ñ¡¥Ì…ÑÕ…°É•Í½±Ù•ÑÉ…”°™É½´Ñ¡”%90ÁÉ•É…Á Ý¥¹‘½Ü)±½ÍÕÉ”…‰½Ù”¸Q¡•Í—ŠQ¹½Ð•±¥µ¥¹…Ñ•™¥¹”Í½ÕÉ”É•…‘ÏŠQ‰•½µ”)Ñ¡”¹•áÐÉ…Ü…ÉÕµ•¹ÑÌ¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!•±‘I•¥ÍÑÉå)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤é¥¹Í•Ð€¡1¥¹¬4¹Ù…°¤èô(€ƒ>¹µ•µ‰•ÉÌ¹‰¥U¹¥½¸€¡±½‰…±Q…‰±”€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¹­•å½…ÉÍ”()‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤é¥¹Í•ÐÐèô(€…ÑÕ…±=±‘UÍ•‘½±½ÉM…ÑÕÉ…Ñ•ÐÌÈÝ5…ÍÑ•È(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ì¤€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ì¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘MÕ‰Í•Ñ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±ÏŠ*¡>…¹¡½Èƒ>¤¹ÕÍ•èõ‰ä(€±…ÍÍ¥…°(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€¥¹ÑÉ¼¤¡¤(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ…Ð¡¤(€ÉÜm…ÑÕ…±=±‘UÍ•‘½±½ÉM…ÑÕÉ…Ñ¥½¹5•´ÐÌÉt…Ð¡¤(€É…Í•Ì¡¤Ý¥Ñ ¡I…Ýñ¡h(€ƒ
+Ü½‰Ñ…¥¸ƒŠ~¡¬±¡¬±¡ËŠ~¤èõ¥¹Í•Ð¹µ•µ}‰¥U¹¥½¸¹µÀ¡I…Ü(€€€…ÁÁ±ä…ÑÕ…±=±‘½µÁ½¹•¹Ñ}É…Ý}µ•´ÐÌÈ(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ½µÁ½¹•¹ÑI…Ý%¹±Õ‘•‘)…¸ÀÈ5¸M15¸µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<(€€€€€¹…Õ•MÑ•À¹0¹ÕÑ±½‰…±=É‘•È…±±±½‰…°±½‰…±Q…‰±”…¹¡½Èƒ>À¬¡À¡¬¡È(€ƒ
+Ü½‰Ñ…¥¸ƒŠ~¡Ä±¡Ä±¡±¥¹¯Š~¤èõ¡h(€€€½‰Ñ…¥¸ƒŠ~¡¬±¡¬±¡ëŠ~¤èõ¥¹Í•Ð¹µ•µ}‰¥U¹¥½¸¹µÀ¡Ä(€€€¡…Ù”¡±…ÍÌèõ…ÑÕ…±áÁ±¥¥Ñ½µÁ½¹•¹Ñi%¹±Õ‘•‘)…¸ÀÈ5¸M15¸µÕ±ÐÍ¥Ñ•ÌÈ-Í•Ð<(€€€€€¹…Õ•MÑ•À¹0¹ÕÑ±½‰…±=É‘•È…±±±½‰…°±½‰…±Q…‰±”Ý5…ÍÑ•È‰…Í•±½‰…±h…¹¡½Èƒ>À¬¡À¡¬¡è(€€€…ÁÁ±ä…ÑÕ…±=±‘½µÁ½¹•¹Ñ}i}µ•´ÐÌÈ(€€€¡…¹”§Š"!…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É±…ÍÍi)…¸ÀÈ…¹¡½Èƒ>(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É±…ÍÍi)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ½µÁ½¹•¹ÑiU¹¥½¹)…¸ÀÈ…Ð¡±…ÍÌƒŠ*ˆ(€€€ÉÜm…ÑÕ…±=±‘UÍ•‘½½É‘¥¹…Ñ•Í}µ•´ÐÌÉt…Ð¡±…ÍÌƒŠ*ˆ(€€€Í¥µÁ„oŠA¡±¥¹­tÕÍ¥¹œ¡±…ÍÌ()‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤è(€€€¥¹Í•Ð€¡>…¹¡½Èƒ>¤¹ÕÍ•èõ‰ä(€±…ÍÍ¥…°(€•á…Ð¥¹Í•Ð¹Õ¹¥Ø¹™¥±Ñ•È€¡™Õ¸¤ôø¡¤éÐ§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘5•µ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤¡¤è¡>…¹¡½Èƒ>¤¹ÕÍ•¤è(€€€§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±ÏŠP(€€€€€¤¹Ù…³Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€±…ÍÍ¥…°(€Í¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÉt((¼´´Q¡”¹•ÍÑ•É•Ñ…¥¹•½½É‘¥¹…Ñ•Ì¥‘•¹Ñ¥™äÑ¡”aP)ÑÉ…”µÍÁ•¥™¥ŒÁ¡åÍ¥…°ÐÍÕ‰ÑåÁ”¸9¼½ÕÑÍ¥‘”É½½Ð¥¹‘•à¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘ÅÕ¥Ù)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±ÏŠ&…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±ÌÝ¡•É”(€Ñ½Õ¸¤è÷Š~¡¤¹Ù…°¹Ù…°°¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹Ù…°¤¹µÀ¤¹ÁÉ½Á•ÉÑçŠ~¤(€¥¹ÙÕ¸¤è÷Š~£Š~¡¤¹Ù…°±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘MÕ‰Í•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹ÁÉ½Á•ÉÑçŠ~¤°(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì|¤¹µÁÈ¤¹ÁÉ½Á•ÉÑçŠ~¤(€±•™Ñ}¥¹Ø¤èõ‰ä…ÁÁ±äMÕ‰ÑåÁ”¹•áÐí…ÁÁ±äMÕ‰ÑåÁ”¹•áÐíÉ™°(€É¥¡Ñ}¥¹Ø¤èõ‰ä…ÁÁ±äMÕ‰ÑåÁ”¹•áÐíÉ™°((¼´´M…µ”…ÑÕ…°É…ÜÁ¡åÍ¥…°Ù…±Õ•Ì½¸•Ù•Éä±¥Ñ•É…°)ÑÉ…”µ½Ý¸É•¥ÍÑ•É•É…Ü±¥¹¬Ý¡•¸ÑÝ¼±…É•È±…ÍÌÍ…µÁ±•Ì)…É•”½¸Ñ¡”ÑÉÕ”É•Ñ…¥¹•ÑÉ…”½½É‘¥¹…Ñ•Ì¸Q¡¥Ì‘½•Ì¹½Ð)¥‘•¹Ñ¥™äÑ¡•¥ÈÙ…±Õ•Ì½¸Õ¹É•±…Ñ•½ÕÑÍ¥‘”µ½µÁ±•Ñ¥½¸±¥¹­Ì¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡”é1¥¹¬8¹Ù…°¤¡¡”é—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ì¤è(€€€€¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è”ô¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”èœ”èõ‰ä(€Õ¹™½±ÑÕ…±=É‘¥¹…Éå!•±‘A¡åÍ¥…±½½É‘¥¹…Ñ•Ì¹É…Ý9…Ñ¥Ù”(€…ÁÁ±ä…ÑÕ…±!•±‘9…Ñ¥Ù•¥•±‘}±½…°(€¥¹ÑÉ¼¤¡¤(€¡…Ù”¡Ðé§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ(€€€…ÁÁ±ä€¡…ÑÕ…±=±‘UÍ•‘½±½ÉM…ÑÕÉ…Ñ¥½¹5•´ÐÌÈ|||¤¤¹µÁÈ(€€€±•™Ð(€€€Í¥µÁ„m¡¥tÕÍ¥¹œ¡”(€¡…Ù”¡Ôèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘MÕ‰Í•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì¡Ð(€¡…Ù”¡¸ëŠ~¡¤±¡×Š~§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ìèô(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì|¤¹µÁÈ¡Ð(€Í¥µÁ„m…ÑÕ…±!•±‘½µÁ±•Ñ¥½¸±¡ÕtÕÍ¥¹œ ƒŠ~£Š~¡¤±¡×Š~¤±¡»Š~¤((¼´´… …ÑÕ…°•áÁ±¥¥Ðh½Á•É…¹€¡É…Ñ¥¼•¹‘Á½¥¹Ð½ÈÉ…É”)ÁÉ½™¥±”¤¥Ì…µ½¹œ•á…Ñ±äÑ¡”Í…µ”É•Ñ…¥¹•ÑÉ…”½½É‘¥¹…Ñ•Ì¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•áÁ±¥¥Ñ1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¤éÐ¤¡¡¤é§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ì¤è(€€€…ÑÕ…±!•±‘½µÁ±•Ñ¥½¸€¡>…¹¡½Èƒ>¤¹ÕÍ•èÕ¹ÕÍ•¤ô(€€€€€…ÑÕ…±!•±‘½µÁ±•Ñ¥½¸€¡>…¹¡½Èƒ>¤¹ÕÍ•èœÕ¹ÕÍ•¤èõ‰ä(€¡…Ù”¡Ðé§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ(€€€•á…Ð€¡…ÑÕ…±=±‘UÍ•‘½±½ÉM…ÑÕÉ…Ñ¥½¹5•´ÐÌÈ|||¤¤¹µÁÈ€¡=È¹¥¹ÈƒŠ~¡¤±¡¤±É™³Š~¤¤(€¡…Ù”¡Ôèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘MÕ‰Í•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì¡Ð(€¡…Ù”¡¸ëŠ~¡¤±¡×Š~§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ìèô(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì|¤¹µÁÈ¡Ð(€Í¥µÁ„m…ÑÕ…±!•±‘½µÁ±•Ñ¥½¸±¡ÕtÕÍ¥¹œ ƒŠ~£Š~¡¤±¡×Š~¤±¡»Š~¤((¼´´ÑÕ…°Í•±•Ñ•É…Ñ¥¼•¹‘Á½¥¹ÑÌ±¥”¥¸Ñ¡¥ÌÙ•ÉäÑÉ…”Ì)­•ähÉ½ÍÑ•È°¹½Ðµ•É•±äÍ½µ•Ý¡•É”¥¸¥ÑÌ±…É•È±…ÍÌ¸)Q¡•¥È½É¥¥¹…°™Õ±°½É‘•É•¥¹Ñ•Éµ•‘¥…Ñ”¡…¥¸¥ÌÕ¹¡…¹•¸€´¼(¼´%¹Í•ÉÐ¥¸ÑÕ…±áÁ±¥¥ÑQÝ½A¡…Í•¥É•ÑAÉ½Ù•¹…¹•)…¸ÀÈ…™Ñ•È)…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•áÁ±¥¥Ñ1½…±)…¸ÀÈ°Ý¥Ñ •á¥ÍÑ¥¹œ)5…ÍÑ•É5…¹‘…Ñ½Éä½±½‰…°ÑÉ…”¹½Ñ…Ñ¥½¹Ì¸I•ÅÕ¥É•Ì…‘‘¥Ñ¥½¹…°ÑÝ¼)µ…¹‘…Ñ½ÉäÁ…­•Ð¥¹±ÕÍ¥½¸Í¹¥ÁÁ•ÑÌ¸M½ÕÉ”µ½¹±ä¸€´¼)±½…°¹½Ñ…Ñ¥½¸€‰5…ÍÑ•É5…¹‘½É”ˆôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É5…¹‘…Ñ½ÉåEÕ•Éå½É•)…¸ÀÈ(€€¡LèõL¤¡XèõX¤¡PèõP¤¡ØèõØ¤¡E½ÁäèõE½Áä¤¡ÕÐèõÕÐ¤¡Í¥Ñ•ÌèõÍ¥Ñ•Ì¤¡ÈèõÈ¤(€€¡…á¥…±•½‘”èõ…á¥…±•½‘”¤¡µ•µ‰•Èèõµ•µ‰•È¤¡‘•½‘”èõ‘•½‘”¤£:Ñè÷:Ñ¤£:ÑDè÷:ÑD¤¡¸èõ¸¤(€€¡…¹¡½ÉÍQ…œèõ…¹¡½ÉÍQ…œ¤¡½Ù•É•èõ½Ù•É•¤¡Á½ÐèõÁ½Ð¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Ý¹•É-•å)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡¼é=Ý¹•È¤¡¡¼é¿Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ì¤è(€€€ƒŠ"¯Š"#>¹µ•µ‰•ÉÌ±¬¹Ù…°ô¹¥¹°¼èõ‰ä(€¡…Ù”¡ˆé¿Š"!	Í•Ðèõ…ÑÕ…±=±‘…µµ…Õ±±=Ý¹•ÉÍ}ÍÕ‰Í•ÐÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<(€€€¹…Õ•MÑ•À¹0¹ÕÑ(€€€€¡±½‰…±Q…‰±”€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¹Ñ…‰±”¹‘•½É…Ñ•(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•‰½Õ¹‘½µÁ½¹•¹Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì¤¡¼(€±•ÐÀé	Í•Ðè÷Š~¡¼±¡‹Š~¤(€±•Ð¬èõ…ÑÕ…±=±‘±½‰…±Õ±±=Ý¹•É…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<À(€¡…Ù”¡¬é¯Š" ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•‰½Õ¹‘½µÁ½¹•¹Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹Ù…°èô(€€€€¡…ÑÕ…±=±‘…µµ…Õ±±=Ý¹•É5•´ÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<¹…Õ•MÑ•À¹0¹ÕÑ(€€€€€€¡±½‰…±Q…‰±”€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¹Ñ…‰±”¹‘•½É…Ñ•(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•‰½Õ¹‘½µÁ½¹•¹Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì¤À¤¹µÀ¡¼(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•‰½Õ¹‘5•µ‰•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ít…Ð¡¬(€•á…ÐƒŠ~¡¬±¡¬±É™³Š~¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Ý¹•ÉI…Ýi)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡¼é=Ý¹•È¤¡¡¼é¿Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ì¤è(€€€€¡5…ÍÑ•É5…¹‘…Ñ½Éä¼¤¹É…ßŠ*…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÌƒŠ"œ(€€€€¡5…ÍÑ•É5…¹‘…Ñ½Éä¼¤¹ëŠ*…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€±…ÍÍ¥…°(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡„èô¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡À¤¸È¸Ä(€½‰Ñ…¥¸ƒŠ~¡¬±¡¬±¡­¿Š~¤èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Ý¹•É-•å)…¸ÀÈ…¹¡½Èƒ>±Ì¼¡¼(€¡…Ù”¡Èè¡5…ÍÑ•É5…¹‘…Ñ½Éä¼¤¹É…ßŠ*¡±½‰…±Q…‰±”À¤¹­•åI…Ü¬èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ(€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±5…¹‘…Ñ½ÉåI…Ý)…¸ÀÈ(€€€ƒ
+Ü•á…Ð¡­¼(€€€ƒ
+Ü•á…Ð¡„(€¡…Ù”¡èè¡5…ÍÑ•É5…¹‘…Ñ½Éä¼¤¹ëŠ*¡±½‰…±Q…‰±”À¤¹­•åh¬èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ(€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±5…¹‘…Ñ½Éåi)…¸ÀÈ(€€€ƒ
+Ü•á…Ð¡­¼(€€€ƒ
+Ü•á…Ð¡„(€•á…ÐƒŠ~¡™Õ¸”¡”ôù¥¹Í•Ð¹µ•µ}‰¥U¹¥½¸¹µÁÈƒŠ~¡¬±¡¬±¡È¡—Š~¤°(€€€™Õ¸¤¡¤ôù¥¹Í•Ð¹µ•µ}‰¥U¹¥½¸¹µÁÈƒŠ~¡¬±¡¬±¡è¡§Š~§Š~¤((¼´´… …ÑÕ…°µ…¹‘…Ñ½ÉäÉ…Üµ•¹•ÉäÍÑÉÕÑÕÉ…°Á…­•Ð°…™™¥¹”)ÕÉÉ•¹ÐÍÑ…¹‘…É‘¥é••¹‘Á½¥¹ÑÌ°½ÈÁÉ½™¥±”½±¥­•±¥¡½½Ñ•ÍÐ¥Ì)¥¸Ñ¡”M5ÑÉ…”Ì½Ý¸É•Ñ…¥¹•UÍ•¸Q¡¥Ì¥Ì¹½Ð±…ÍÌµÝ¥‘”¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•5…¹‘…Ñ½ÉåEÕ•ÉåI…Ýi)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡¼é=Ý¹•È¤¡¡¼é¿Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ì¤(€€€€¡ÄéA¡åÍ¥…±5…¹‘…Ñ½Éä€¡èõ¤¡èõ	˜¤¡èõŒ¤¡,ÀèõI•¥ÍÑ•É•‘½µÁ±•µ•¹Ð4¹Ù…°¤(€€€€€€¡”èõ1¥¹¬8¹Ù…°¤¡Q…œèõÑÕ…±=±‘I•Ù•ÉÍ•1¥­•±¥¡½½‘-•äÐÌÈ4¹Ù…°¤(€€€€€€¡AÈèõÑÕ…±=±‘=Ý¹•ÉAÉ½™¥±•-•äÐÌÈ	˜8¹Ù…°¤=¹Í•±•Ñ•¤(€€€€¡¡ÄéÇŠ"!½É¥¥¹…±Õ±±5…¹‘…Ñ½ÉåEÕ•É¥•ÌàÔÄ=¹Í¥Ñ•Ì=¹È=¹­¥¹=¹…¹¡½ÉÌ¼¤è(€€€€¡5…ÍÑ•É5…¹‘½É”Ä¤¹É…ßŠ*…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÌƒŠ"œ(€€€€¡5…ÍÑ•É5…¹‘½É”Ä¤¹ëŠ*…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€¡…Ù”¡<èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Ý¹•ÉI…Ýi)…¸ÀÈ…¹¡½Èƒ>±Ì¼¡¼(€¡…Ù”¡Dèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É5…¹‘…Ñ½ÉåEÕ•Éå%¹=Ý¹•É)…¸ÀÈ(€€€€¡LèõL¤¡XèõX¤¡PèõP¤¡ØèõØ¤¡E½ÁäèõE½Áä¤¡ÕÐèõÕÐ¤¡Í¥Ñ•ÌèõÍ¥Ñ•Ì¤¡ÈèõÈ¤(€€€€¡…á¥…±•½‘”èõ…á¥…±•½‘”¤¡µ•µ‰•Èèõµ•µ‰•È¤¡‘•½‘”èõ‘•½‘”¤£:Ñè÷:Ñ¤£:ÑDè÷:ÑD¤¡¸èõ¸¤(€€€€¡…¹¡½ÉÍQ…œèõ…¹¡½ÉÍQ…œ¤¡½Ù•É•èõ½Ù•É•¤¡Á½ÐèõÁ½Ð¤¡µ…¹‘…Ñ½ÉåáÑÉ„èõµ…¹‘…Ñ½ÉåáÑÉ„¤¼Ä¡Ä(€•á…ÐƒŠ~¡¡D¸Ä¹ÑÉ…¹Ì¡<¸Ä±¡D¸È¸Ä¹ÑÉ…¹Ì¡<¸ËŠ~¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ñ¥½¹‘Í)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡œé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É1½…±I…Ñ¥½Í)…¸ÀÈƒ>¤è(€€€€¡É…Ñ¥½¹‘Á½¥¹ÑÌ€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É1½…±I…Ñ¥½1…‰)…¸ÀÈƒ>œ¤¤¹Ñ½¥¹Í•ÓŠ*(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€±…ÍÍ¥…°(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡„èô¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡À¤¸È¸Ä(€±•ÐÄé<è÷Š~¡±½‰…±I…Ñ¥½-•äœ¹Ù…°±¡±½‰…±Hœ¹Ù…³Š~¤(€±•Ð¬èõ…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<Ä(€¡…Ù”¡¬é¯Š"#>¹µ•µ‰•ÉÌèõ…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É1½…±I…Ñ¥½-•å5•µ)…¸ÀÈƒ>œ(€¡…Ù”¡Ñ¥­•Ðé±½‰…±Q¥­•Ð¹Ù…°Äô¹É…Ñ¥¼œ¹Ù…°èõ±½‰…±Q¥­•Ð¹ÁÉ½Á•ÉÑäœ¹Ù…°(€¡…Ù” Äè¡É…Ñ¥½¹‘Á½¥¹ÑÌ€¡±½‰…±1…ˆœ¹Ù…°¤¤¹Ñ½¥¹Í•ÓŠ*¡5…ÍÑ•É=ÁÑ¥½¹…°Ä¹Ù…°¤¹èèô(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±I…Ñ¥½A…­•Ñ¹‘Í)…¸ÀÈ(€€€€€€¡LèõL¤¡XèõX¤¡PèõP¤¡ØèõØ¤¡E½ÁäèõE½Áä¤¡ÕÐèõÕÐ¤¡Í¥Ñ•ÌèõÍ¥Ñ•Ì¤¡ÈèõÈ¤(€€€€€€¡…á¥…±•½‘”èõ…á¥…±•½‘”¤¡µ•µ‰•Èèõµ•µ‰•È¤¡‘•½‘”èõ‘•½‘”¤£:Ñè÷:Ñ¤£:ÑDè÷:ÑD¤¡¸èõ¸¤(€€€€€€¡…¹¡½ÉÍQ…œèõ…¹¡½ÉÍQ…œ¤¡½Ù•É•èõ½Ù•É•¤¡±…ˆèõ±½‰…±1…ˆ¤¡ÍÑ…•ÌèõÍÑ…•Ì¤¡Á½ÐèõÁ½Ð¤¡•áÑÉ„èõ±½‰…±áÑÉ„¤(€€€€€€¡<èõ<¤¡±½‰…±Q¥­•Ðèõ±½‰…±Q¥­•Ð¹Ù…°¤±½‰…±•™…Õ±ÑÉÌÄœ¹Ù…°¡Ñ¥­•Ð¤¹ÑÉ…¹Ì(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=ÁÑ¥½¹…±	…Í•iMÕ‰)…¸ÀÈÄ¹Ù…°¤(€¡…Ù” Èè¡5…ÍÑ•É=ÁÑ¥½¹…°Ä¹Ù…°¤¹ëŠ*¡±½‰…±Q…‰±”À¤¹­•åh¬èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ(€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±=ÁÑ¥½¹…±i)…¸ÀÈ(€€€ƒ
+ÜÉ™°(€€€ƒ
+Ü•á…Ð¡„(€¥¹ÑÉ¼¤¡¤(€•á…Ð¥¹Í•Ð¹µ•µ}‰¥U¹¥½¸¹µÁÈƒŠ~¡¬±¡¬± È€¡ Ä¡¤§Š~¤((¼´´á…ÐÉ…Ñ¥¼™…Ñ½È¥Ì½¹ÍÑ…¹Ð½¸Ñ¡”½ÕÑÍ¥‘”ÑÉ…”)½½É‘¥¹…Ñ•Ì¸Q¡”½É¥¥¹…°™Õ±°É…´½¨½Ý¥¹‘½Ü…¹•Ù•Éä)ÅÕ…‘É…Ñ¥Œ¥¹Ñ•Éµ•‘¥…Ñ”½½É‘¥¹…Ñ”¥Ì­•ÁÐ™¥á•¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ñ¥½1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡œé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É1½…±I…Ñ¥½Í)…¸ÀÈƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…Ñ¥½5…å•É)…¸ÀÈ…¹¡½Èƒ>±Ìœèô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…Ñ¥½5…å•É)…¸ÀÈ…¹¡½Èƒ>±Ìœèœèõ‰ä(€±•Ðèõ>…¹¡½Èƒ>(€±•Ð±…ˆèõ…ÑÕ…±=±‘=¹•UÍ•‘I…Ñ¥½1…‰•±ÌÐÌÈ€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É1½…±I…Ñ¥½1…‰)…¸ÀÈƒ>¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…Ñ¥½UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤(€¡…Ù”¡”ëŠ"§Š"!É…Ñ¥½¹‘Á½¥¹ÑÌ€¡±…ˆœ¤±è¤õèœ¤èõ‰ä(€€€¥¹ÑÉ¼¤¡¤(€€€¡…Ù”¡Øé¤¹Ù…³Š"!É…Ñ¥½¹‘Á½¥¹ÑÌ€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É1½…±I…Ñ¥½1…‰)…¸ÀÈƒ>œ¤èõ‰ä(€€€€€ÉÜoŠA…ÑÕ…±=±‘I…Ñ¥½I•ÍÑÉ¥Ñ¹‘Á½¥¹ÑÌÐÌÈ¹ÕÍ•|€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…Ñ¥½UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ìœ¥t(€€€€€•á…Ð1¥ÍÐ¹µ•µ}µ…À¹µÁÈƒŠ~¡¤±¡¤±É™³Š~¤(€€€¡…Ù”¡èèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ñ¥½¹‘Í)…¸ÀÈ…¹¡½Èƒ>±Ìœ€¡1¥ÍÐ¹µ•µ}Ñ½¥¹Í•Ð¹µÁÈ¡Ø¤(€€€¡…Ù”¡Ðé¤¹Ù…³Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ(€€€€€•á…Ð€¡…ÑÕ…±=±‘UÍ•‘½±½ÉM…ÑÕÉ…Ñ¥½¹5•´ÐÌÈ|||¤¹Ù…°¤¹µÁÈ€¡=È¹¥¹ÈƒŠ~¡¤¹Ù…°±¡è±É™³Š~¤¤(€€€•á…Ð ƒŠ~¡¤°¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¹µÁÈ¡ÓŠ~¤(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…Ñ¥½5…å•É)…¸ÀÈ…ÑÕ…±=±‘=¹•UÍ•‘I…Ñ¥½5…å•ÈÐÌÈÍ•±•Ñ•‘I…Ñ¥½5…å•ÈÉ…Ñ¥½áÁ½¹•¹Ð(€¡…Ù”¡µ…Àè ¡É…Ñ¥½¹‘Á½¥¹ÑÌ€¡±…ˆœ¤¤¹µ…À™Õ¸¤ôø¡è¤ëŠ¤¤ô(€€€€€€ ¡É…Ñ¥½¹‘Á½¥¹ÑÌ€¡±…ˆœ¤¤¹µ…À™Õ¸¤ôø¡èœ¤ëŠ¤¤èõ‰ä(€€€…ÁÁ±ä1¥ÍÐ¹µ…Á}½¹É}±•™Ð(€€€¥¹ÑÉ¼¤¡¤(€€€ÉÜm¡”¤¡¥t(€ÉÜm¡µ…Át((¼´´Ù•ÉäÁ¡åÍ¥…°±¥¹¬¥¸Ñ¡”…ÑÕ…°Í…ÑÕÉ…Ñ•ÑÉ…”¡…Ì)Ñ¡”Í…µ”ÍÑ…¹‘…É‘¥é•Ý¡½±”µ½±½ÈÉ…‘¥ÕÌÕ¹‘•ÈÑÝ¼…É••¥¹œ)±…ÍÌ™¥±±Ì¸Q¡ÕÌ‰½Ñ Ñ¡”¡…É½¥¹Ð½É…É”Í…±…ÈÁÉ½™¥±•Ì)…¸ÕÍ”Ñ¡”•á…Ð±½…°½½É‘¥¹…Ñ•ÌÝ¥Ñ¡½ÕÐ•áÑÉ„…ÕÍÍ¥…¸)‘É…ÝÌ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9½¥Í•I…‘¥ÕÍ1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡”é1¥¹¬8¹Ù…°¤(€€€€¡¡”é—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÏŠ" (€€€€€ƒŠ"«Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ì°¡Ý5…ÍÑ•È¹±½Œ¨¤¸Äõ”¤è(€€€…ÑÕ…±=±‘=ÕÁ¥•‘UÍ•‘9½¥Í•I…‘¥ÕÌÐÌÈ€¡>…¹¡½Èƒ>¤è”ô(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘UÍ•‘9½¥Í•I…‘¥ÕÌÐÌÈ€¡>…¹¡½Èƒ>¤èœ”èõ‰ä(€Õ¹™½±…ÑÕ…±=±‘=ÕÁ¥•‘UÍ•‘9½¥Í•I…‘¥ÕÌÐÌÈ(€½¹È€Ä(€…ÁÁ±ä¥¹Í•Ð¹ÍÕµ}½¹ÈÉ™°(€¥¹ÑÉ¼¤|(€‰å}…Í•Ì¡¤è¡Ý5…ÍÑ•È¹±½Œ¤¹Ù…°¤¸Äõ”(€ƒ
+Ü¡…Ù”¡Ðé¤¹Ù…³Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ(€€€€€…ÁÁ±ä€¡…ÑÕ…±=±‘UÍ•‘½±½ÉM…ÑÕÉ…Ñ¥½¹5•´ÐÌÈ|||¤¹Ù…°¤¹µÁÈ(€€€€€Í¥µÁ„m¡¥tÕÍ¥¹œ¡”(€€€¡…Ù”¡èèõ ƒŠ~¡¤°¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¹µÁÈ¡ÓŠ~¤(€€€Í¥µÀm¡¤±¡ét(€ƒ
+ÜÍ¥µÀm¡¥t((¼´´Q¡”½É¥¥¹…°Í•±•Ñ•ÑÉ…”ÌÁÉ¥½ÈÁ…­•ÐÉ…ÜÉ•…)ÍÕÉÙ¥Ù•ÌÑ¡”½±½Èµ½É‰¥ÐÕ¹¥½¸¥¸Ñ¡”Í…µ”…ÑÕ…°­•ä¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=É¥¥¹…±AÉ¥½ÉI…Ý)…¸ÀÈ¡Àé¤¡¬é-•ä¤è(€€€€¡5…ÍÑ•ÉAÉ¥½É=˜À¬¤¹É…ßŠ*¡5…ÍÑ•ÉAÉ¥½É=É‰¥Ñ=˜À¬¤¹É…Üèõ‰ä(€±…ÍÍ¥…°(€ÍÁ±¥Ð(€ƒ
+Ü•á…Ð¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}±•™Ð¹ÑÉ…¹Ì¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}±•™Ð(€ƒ
+Ü•á…Ð¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}±•™Ð()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉA…­•ÑI…Ý)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤è(€€€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€€¡5…ÍÑ•ÉAÉ¥½É=˜À¬¤¹É…ßŠ*…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡Ìè¡5…ÍÑ•ÉAÉ¥½É=É‰¥Ñ=˜À¬¤¹É…ßŠ*¡±½‰…±Q…‰±”À¤¹­•åI…Ü¬èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ(€€€…ÁÁ±ä¥¹Í•Ð¹MÕ‰Í•Ð¹ÑÉ…¹Ì¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}±•™Ð(€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±AÉ¥½ÉI…Ý)…¸ÀÈ(€€€•á…Ð€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡À¤¸È¸Ä(€¥¹ÑÉ¼°¡°(€•á…Ð¥¹Í•Ð¹µ•µ}‰¥U¹¥½¸¹µÁÈƒŠ~¡¬±¡¬±¡Ì€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=É¥¥¹…±AÉ¥½ÉI…Ý)…¸ÀÈÀ¬¡°§Š~¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•Õ…É‘I…Ý)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡”é½Áä¤¡¡”é—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM•±•Ñ•‘)…¸ÀÈƒ>¤è(€€€±•ÐHèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½‘I•…‘ÌÐÌÈ€¡H¹MÕÁÁ½ÉÐ”§Š"©H¹¡…É—Š*(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€½‰Ñ…¥¸ƒŠ~¡¬±¡¬±¡É½±—Š~¤èô¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡”¤¸È(€¡…Ù” ÀéÑÕ…±áÁ±¥¥ÑAÉ¥½ÉÕ…É‘I•¥Á•)…¸ÀÈ¹…Ñ•I…Ü€¡™Õ¸”éôùµÕ±Ð€ ¹¥¹°”¤¤(€€€€€€¡5…ÍÑ•ÉI•¥Á•=˜À¤—Š*¡5…ÍÑ•ÉAÉ¥½É=˜À¬¤¹É…Üèõ‰ä(€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ±½‰…±AÉ¥½ÉÕ…É‘I…Ý)…¸ÀÈ(€€€•á…Ð¡É½±”(€¡…Ù”¡ èõ À¹ÑÉ…¹Ì€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉA…­•ÑI…Ý)…¸ÀÈ…¹¡½Èƒ>±Ì¬¡¬¤(€Í¥µÁ„mÀ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ±•ÉÑ¥™åM•±•Ñ•‘AÉ¥½ÉÕ…É‘)…¸ÀÈ°(€€€…ÑÕ…±1½…±9Õµ•É¥I•¥Á•)…¸ÀÈ±¡”±ÑÕ…±áÁ±¥¥ÑAÉ¥½ÉÕ…É‘I•¥Á•)…¸ÀÈ¹…Ñ•I…ÝtÕÍ¥¹œ¡ ()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•-Õ…É‘I…Ý)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡Äé,¤¡¡ÄéÇŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM•±•Ñ•‘-)…¸ÀÈƒ>¤è(€€€±•ÐHèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½‘I•…‘ÌÐÌÈ€¡H¹-MÕÁÁ½ÉÐÅqH¹-±…ÌÄ§Š"¨(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½‘I•…‘ÌÐÌÈ€¡H¹-±…ÌÄ§Š"©H¹-¡…ÉÇŠ*(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€½‰Ñ…¥¸ƒŠ~¡¬±¡¬±¡É½±—Š~¤èô¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡Ä¤¸È(€¡…Ù” ÀéÑÕ…±áÁ±¥¥ÑAÉ¥½ÉÕ…É‘I•¥Á•)…¸ÀÈ¹-…Ñ•I…Ü€¡™Õ¸”éôùµÕ±Ð€ ¹¥¹°”¤¤(€€€€€€¡5…ÍÑ•ÉI•¥Á•=˜À¤ÇŠ*¡5…ÍÑ•ÉAÉ¥½É=˜À¬¤¹É…Üèõ‰ä(€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ±½‰…±AÉ¥½ÉÕ…É‘-I…Ý)…¸ÀÈ(€€€•á…Ð¡É½±”(€¡…Ù”¡ èõ À¹ÑÉ…¹Ì€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉA…­•ÑI…Ý)…¸ÀÈ…¹¡½Èƒ>±Ì¬¡¬¤(€Í¥µÁ„mÀ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ±•ÉÑ¥™åM•±•Ñ•‘AÉ¥½ÉÕ…É‘)…¸ÀÈ°(€€€…ÑÕ…±1½…±9Õµ•É¥I•¥Á•)…¸ÀÈ±¡Ä±ÑÕ…±áÁ±¥¥ÑAÉ¥½ÉÕ…É‘I•¥Á•)…¸ÀÈ¹-…Ñ•I…ÝtÕÍ¥¹œ¡ ((¼´´M…µ”ÑÉ…”°Í…µ”…ÑÕ…°Á¡åÍ¥…°¡•±É…‘¥ÕÌ½¸„ÑÉÕ”)É•¥ÍÑ•É•É…Ü±¥¹¬¸Q¡¥Ì¥Ì„ÍÑ…Ñ•µ•¹Ð…‰½ÕÐÑ¡”½É¥¥¹…°)Í•±•Ñ•µ•…¸­h™¥•±°¹½Ðµ•É•±ä¥ÑÌÉ…ÜÁ±…ÅÕ•ÑÑ”¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!•±‘I…‘¥ÕÍ1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡”é1¥¹¬8¹Ù…°¤¡¡”é—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ì¤è(€€€…ÑÕ…±=±‘=ÕÁ¥•‘!•±‘A¡åÍ¥…±I…‘¥ÕÌÐÌÈ€¡>…¹¡½Èƒ>¤è”ô(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘!•±‘A¡åÍ¥…±I…‘¥ÕÌÐÌÈ€¡>…¹¡½Èƒ>¤èœ”èõ‰ä(€Õ¹™½±…ÑÕ…±=±‘=ÕÁ¥•‘!•±‘A¡åÍ¥…±I…‘¥ÕÌÐÌÈ(€½¹È€Ä(€…ÁÁ±ä¥¹Í•Ð¹ÍÕµ}½¹ÈÉ™°(€¥¹ÑÉ¼„|(€½¹È€Ä(€‰å}…Í•Ì¡¤ëŠ"¤éÐ±Ý5…ÍÑ•È¹±½Œ¤ô¡”±„¤(€ƒ
+Ü½‰Ñ…¥¸ƒŠ~¡¤±¡§Š~¤èõ¡¤(€€€¡…Ù”¡Ðé§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ(€€€€€…ÁÁ±ä€¡…ÑÕ…±=±‘UÍ•‘½±½ÉM…ÑÕÉ…Ñ¥½¹5•´ÐÌÈ|||¤¤¹µÁÈ(€€€€€±•™Ð(€€€€€Í¥µÁ„m¡¥tÕÍ¥¹œ¡”(€€€¡…Ù”¡Ôèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘MÕ‰Í•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì¡Ð(€€€¡…Ù”¡¸ëŠ~¡¤±¡×Š~§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ìèô(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì|¤¹µÁÈ¡Ð(€€€ÉÜoŠA¡¤±…ÑÕ…±!•±‘½½É‘¥¹…Ñ•}…Ð±…ÑÕ…±!•±‘½½É‘¥¹…Ñ•}…Ñt(€€€Í¥µÀm…ÑÕ…±!•±‘½µÁ±•Ñ¥½¸±¡Ô± ƒŠ~£Š~¡¤±¡×Š~¤±¡»Š~¥t(€ƒ
+ÜÍ¥µÀm…ÑÕ…±!•±‘½½É‘¥¹…Ñ”±¡¥t((¼´´Q¡”ÑÉÕ”Í•±•Ñ•Á½ÍÐ¡…ÉÍ½ÕÉ”¥Ì¹½Ð¥¹™•ÉÉ•™É½´)±…ÍÌµÝ¥‘”UÍ•¸… ½É¥¥¹…°±½¹œ½™…¥±•É½±”½¹ÑÉ¥‰ÕÑ•Ì¥ÑÌ)±¥Ñ•É…°É…Ü…ÉÕµ•¹ÑÌÑ¼Ñ¡¥ÌÉ•Í½±Ù•ÑÉ…”¥ÑÍ•±˜¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑ!…É‘I…Ý)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑI…Ý!…É‘ÉÕµ•¹ÑÍ)…¸ÀÈ¯Š*…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€¥¹ÑÉ¼”¡”(€¡…Ù” Àé—Š" ¡±½‰…±Q…‰±”À¤¹­•åI…Ü¬èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ(€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±MÕÁÁ±¥•‘I…Ý)…¸ÀÈ(€€€ƒ
+Ü•á…Ð¥¹Í•Ð¹µ•µ}Õ¹¥½¹}É¥¡Ð|¡”(€€€ƒ
+Ü•á…Ð€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡À¤¸È¸Ä(€•á…Ð¥¹Í•Ð¹µ•µ}‰¥U¹¥½¸¹µÁÈƒŠ~¡¬±¡¬± ÃŠ~¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑ!…É‘1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ!…É‘AÉ½™¥±•)…¸ÀÈ…¹¡½Èƒ>€¡Á½ÍÑ-•ä¬¤èô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ!…É‘AÉ½™¥±•)…¸ÀÈ…¹¡½Èƒ>€¡Á½ÍÑ-•ä¬¤èœèõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ!…É‘AÉ½™¥±•)…¸ÀÈ…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈ(€…ÁÁ±ä¥¹Í•Ð¹ÁÉ½‘}½¹ÈÉ™°(€¥¹ÑÉ¼”¡”(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!•±‘I…‘¥ÕÍ1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ”(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑ!…É‘I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ì¬¡¬¡”¥t((¼´´Q¡”Í…µ”É•Í½±Ù•ÑÉ…”°¹½Ð…¸…É‰¥ÑÉ…Éä•¹±…É•¡…ÉÐ°)½¹Ñ…¥¹Ì•Ù•Éä™¥¹”½½É‘¥¹…Ñ”½˜„•¹Õ¥¹”ÁÉ½Ñ•Ñ•Á½ÍÐ)É½±”ÌÁ¡åÍ¥…°É…‘¥…°…ÉÕµ•¹Ð¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑAÉ½Ñ•Ñ•‘¥¹•)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤¡¡Ìé…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ1•¹Ñ¡±¥¥‰±•)…¸ÀÈ¬õÑÉÕ”¤è(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ!Õ±±I½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤¤¹™¥¹—Š*(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€¥¹ÑÉ¼”¡”(€¡…Ù”¡ÈéÑÕ…±=±‘A¡åÍ¥…±I•…ÐÌÈ¹É…Ü—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑAÉ½Ñ•Ñ•‘I•…‘Í)…¸ÀÈ¬èô(€€€1¥ÍÐ¹µ•µ}…ÁÁ•¹‘}±•™Ð|€¡…ÑÕ…±½ÉÉ•Ñ•‘A½ÍÑ¥¹•ÉÍI•…‘)…¸ÀÈ¹…Õ•MÑ•À¹0(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ!Õ±±I½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑáÑ•É¥½ÉM¥Ñ•ÍI½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤¤”¡”¤(€¡…Ù” Àé—Š" ¡±½‰…±Q…‰±”À¤¹­•åI…Ü¬èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ(€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±I…ÝQ½­•¹)…¸ÀÈ(€€€ƒ
+ÜÍ¥µÀ½¹±äm1¥ÍÐ¹µ•µ}…ÁÁ•¹‘t(€€€€€Í¥µÀm¡Ì±¡È±1¥ÍÐ¹µ•µ}…ÁÁ•¹‘t(€€€ƒ
+Ü•á…Ð€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡À¤¸È¸Ä(€•á…Ð¥¹Í•Ð¹µ•µ}‰¥U¹¥½¸¹µÁÈƒŠ~¡¬±¡¬± ÃŠ~¤((¼´´Q¡”…ÑÕ…°¡•±Ù•Ñ½È°¹½Ð©ÕÍÐ¥ÑÌ¹½É´°¥Ì¥‘•¹Ñ¥…°)Õ¹‘•ÈÍ…µ”É•Í½±Ù•µÑÉ…”½½É‘¥¹…Ñ•Ì½¸„É•¥ÍÑ•É•É…Ü±¥¹¬¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!•±‘Y•Ñ½É1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡”é1¥¹¬8¹Ù…°¤¡¡”é—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ì¤¡„é¥¸€Ì¤è(€€€…ÑÕ…±=ÕÑ•É!•±‘€¡>…¹¡½Èƒ>¤è€¡”±„¤õ…ÑÕ…±=ÕÑ•É!•±‘€¡>…¹¡½Èƒ>¤èœ€¡”±„¤èõ‰ä(€Õ¹™½±…ÑÕ…±=ÕÑ•É!•±‘(€‰å}…Í•Ì¡¤ëŠ"¤éÐ±Ý5…ÍÑ•È¹±½Œ¤ô¡”±„¤(€ƒ
+Ü½‰Ñ…¥¸ƒŠ~¡¤±¡§Š~¤èõ¡¤(€€€¡…Ù”¡Ðé§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ(€€€€€…ÁÁ±ä€¡…ÑÕ…±=±‘UÍ•‘½±½ÉM…ÑÕÉ…Ñ¥½¹5•´ÐÌÈ|||¤¤¹µÁÈ(€€€€€±•™Ð(€€€€€Í¥µÁ„m¡¥tÕÍ¥¹œ¡”(€€€¡…Ù”¡Ôèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘MÕ‰Í•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì¡Ð(€€€¡…Ù”¡¸ëŠ~¡¤±¡×Š~§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ìèô(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì|¤¹µÁÈ¡Ð(€€€ÉÜoŠA¡¤±…ÑÕ…±!•±‘½½É‘¥¹…Ñ•}…Ð±…ÑÕ…±!•±‘½½É‘¥¹…Ñ•}…Ñt(€€€Í¥µÀm…ÑÕ…±!•±‘½µÁ±•Ñ¥½¸±¡Ô± ƒŠ~£Š~¡¤±¡×Š~¤±¡»Š~¥t(€ƒ
+ÜÍ¥µÀm…ÑÕ…±!•±‘½½É‘¥¹…Ñ”±¡¥t()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!•±‘Y•Ñ½ÉI…Ý=Éi1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡”é1¥¹¬8¹Ù…°¤¡¡”é—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÏŠ" (€€€€€ƒŠ"«Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ì°¡Ý5…ÍÑ•È¹±½Œ¨¤¸Äõ”¤¡„é¥¸€Ì¤è(€€€…ÑÕ…±=ÕÑ•É!•±‘€¡>…¹¡½Èƒ>¤è€¡”±„¤õ…ÑÕ…±=ÕÑ•É!•±‘€¡>…¹¡½Èƒ>¤èœ€¡”±„¤èõ‰ä(€Õ¹™½±…ÑÕ…±=ÕÑ•É!•±‘(€‰å}…Í•Ì¡¤ëŠ"¤éÐ±Ý5…ÍÑ•È¹±½Œ¤ô¡”±„¤(€ƒ
+Ü½‰Ñ…¥¸ƒŠ~¡¤±¡§Š~¤èõ¡¤(€€€¡…Ù”¡Ðé§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ(€€€€€…ÁÁ±ä€¡…ÑÕ…±=±‘UÍ•‘½±½ÉM…ÑÕÉ…Ñ¥½¹5•´ÐÌÈ|||¤¤¹µÁÈ(€€€€€É…Í•Ì¡”Ý¥Ñ ¡•óŠ~¡¨±¡¨±¡©Š~¤(€€€€€ƒ
+Ü±•™Ð(€€€€€€€Í¥µÁ„m¡¥tÕÍ¥¹œ¡”(€€€€€ƒ
+ÜÉ¥¡Ð(€€€€€€€•á…ÐƒŠ~¡¨±¡¨±‰äÍ¥µÁ„m¡¥tÕÍ¥¹œ¡©Š~¤(€€€¡…Ù”¡Ôèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘MÕ‰Í•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì¡Ð(€€€¡…Ù”¡¸ëŠ~¡¤±¡×Š~§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ìèô(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì|¤¹µÁÈ¡Ð(€€€ÉÜoŠA¡¤±…ÑÕ…±!•±‘½½É‘¥¹…Ñ•}…Ð±…ÑÕ…±!•±‘½½É‘¥¹…Ñ•}…Ñt(€€€Í¥µÀm…ÑÕ…±!•±‘½µÁ±•Ñ¥½¸±¡Ô± ƒŠ~£Š~¡¤±¡×Š~¤±¡»Š~¥t(€ƒ
+ÜÍ¥µÀm…ÑÕ…±!•±‘½½É‘¥¹…Ñ”±¡¥t()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!•±‘I…‘¥ÕÍI…Ý=Éi1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡”é1¥¹¬8¹Ù…°¤¡¡”é—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÏŠ" (€€€€€ƒŠ"«Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ì°¡Ý5…ÍÑ•È¹±½Œ¨¤¸Äõ”¤è(€€€…ÑÕ…±=±‘=ÕÁ¥•‘!•±‘A¡åÍ¥…±I…‘¥ÕÌÐÌÈ€¡>…¹¡½Èƒ>¤è”ô(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘!•±‘A¡åÍ¥…±I…‘¥ÕÌÐÌÈ€¡>…¹¡½Èƒ>¤èœ”èõ‰ä(€Õ¹™½±…ÑÕ…±=±‘=ÕÁ¥•‘!•±‘A¡åÍ¥…±I…‘¥ÕÌÐÌÈ(€½¹È€Ä(€…ÁÁ±ä¥¹Í•Ð¹ÍÕµ}½¹ÈÉ™°(€¥¹ÑÉ¼„|(€½¹È€Ä(€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!•±‘Y•Ñ½ÉI…Ý=Éi1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ”¡”„()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M¡½ÉÑ½½É‘¥¹…Ñ•1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡±½…±I½ÝÌé¥¹Í•Ð€¡ÑÕ…±=±‘±±¡…¹¹•±%¹ÁÕÑI½ÜÐÌÈ84¤¤(€€€€¡”é1¥¹¬8¹Ù…°¤¡¡”é—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÏŠ" (€€€€€ƒŠ"«Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ì°¡Ý5…ÍÑ•È¹±½Œ¨¤¸Äõ”¤¡„é¥¸€Ì¤è(€€€±•Ðèõ>…¹¡½Èƒ>(€€€±•Ð½Áäèõ™Õ¸ ôø¡…ÑÕ…±áÁ±¥¥Ñ½Á¥•‘%¹ÁÕÑE)…¸ÀÈL¹Ñ•µÁ±…Ñ”XØÕÐE½Áä ¤¹•Ù…°(€€€…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•½½É‘¥¹…Ñ•)…¸ÀÈ½Áä=¹Í•±•Ñ•±½…±I½ÝÌè€¡”±„¤ô(€€€€€…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•½½É‘¥¹…Ñ•)…¸ÀÈ½Áä=¹Í•±•Ñ•±½…±I½ÝÌèœ€¡”±„¤èõ‰ä(€‘Í¥µÀ½¹±ä(€Õ¹™½±…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•½½É‘¥¹…Ñ•)…¸ÀÈ(€‰å}…Í•Ì¡¤ëŠ"¤éÐ±Ý5…ÍÑ•È¹±½Œ¤ô¡”±„¤(€ƒ
+Ü½‰Ñ…¥¸ƒŠ~¡¤±¡§Š~¤èõ¡¤(€€€¡…Ù”¡Ðé§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ(€€€€€…ÁÁ±ä€¡…ÑÕ…±=±‘UÍ•‘½±½ÉM…ÑÕÉ…Ñ¥½¹5•´ÐÌÈ|||¤¤¹µÁÈ(€€€€€É…Í•Ì¡”Ý¥Ñ ¡•óŠ~¡¨±¡¨±¡©Š~¤(€€€€€ƒ
+Ü±•™Ð(€€€€€€€Í¥µÁ„m¡¥tÕÍ¥¹œ¡”(€€€€€ƒ
+ÜÉ¥¡Ð(€€€€€€€•á…ÐƒŠ~¡¨±¡¨±‰äÍ¥µÁ„m¡¥tÕÍ¥¹œ¡©Š~¤(€€€¡…Ù”¡Ôèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘MÕ‰Í•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì¡Ð(€€€¡…Ù”¡¸ëŠ~¡¤±¡×Š~§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ìèô(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì|¤¹µÁÈ¡Ð(€€€ÉÜoŠA¡¤±…ÑÕ…±!•±‘½½É‘¥¹…Ñ•}…Ð±…ÑÕ…±!•±‘½½É‘¥¹…Ñ•}…Ñt(€€€Í¥µÀm…ÑÕ…±!•±‘½µÁ±•Ñ¥½¸±¡Ô± ƒŠ~£Š~¡¤±¡×Š~¤±¡»Š~¥t(€ƒ
+ÜÍ¥µÀm…ÑÕ…±!•±‘½½É‘¥¹…Ñ”±¡¥t()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M¡½ÉÑ9…Ñ¥Ù•¥•±‘1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡±½…±I½ÝÌé¥¹Í•Ð€¡ÑÕ…±=±‘±±¡…¹¹•±%¹ÁÕÑI½ÜÐÌÈ84¤¤(€€€€¡”é1¥¹¬8¹Ù…°¤¡¡”é—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ì¤è(€€€±•Ðèõ>…¹¡½Èƒ>(€€€±•Ð½Áäèõ™Õ¸ ôø¡…ÑÕ…±áÁ±¥¥Ñ½Á¥•‘%¹ÁÕÑE)…¸ÀÈL¹Ñ•µÁ±…Ñ”XØÕÐE½Áä ¤¹•Ù…°(€€€…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•9…Ñ¥Ù•¥•±‘)…¸ÀÈ½Áä=¹Í•±•Ñ•±½…±I½ÝÌU¹™É½é•¸è”ô(€€€€€…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•9…Ñ¥Ù•¥•±‘)…¸ÀÈ½Áä=¹Í•±•Ñ•±½…±I½ÝÌU¹™É½é•¸èœ”èõ‰ä(€‘Í¥µÀ½¹±ä(€Õ¹™½±…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•9…Ñ¥Ù•¥•±‘)…¸ÀÈ(€…ÁÁ±ä…ÑÕ…±!•±‘9…Ñ¥Ù•¥•±‘}±½…°(€¥¹ÑÉ¼¤¡¤(€¡…Ù”¡Ðé§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘)…¸ÀÈ(€€€…ÁÁ±ä€¡…ÑÕ…±=±‘UÍ•‘½±½ÉM…ÑÕÉ…Ñ¥½¹5•´ÐÌÈ|||¤¤¹µÁÈ(€€€±•™Ð(€€€Í¥µÁ„m¡¥tÕÍ¥¹œ¡”(€¡…Ù”¡Ôèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•UÍ•‘MÕ‰Í•Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì¡Ð(€¡…Ù”¡¸ëŠ~¡¤±¡×Š~§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ìèô(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì|¤¹µÁÈ¡Ð(€Í¥µÁ„m…ÑÕ…±!•±‘½µÁ±•Ñ¥½¸±¡ÕtÕÍ¥¹œ ƒŠ~£Š~¡¤±¡×Š~¤±¡»Š~¤((¼´´¹…±åÑ¥ŒÍ¡½ÉÐÉ…‘¥ÕÌ¥Ì½µÁÕÑ•Ý¥Ñ Ñ¡”…ÑÕ…°Í…µ”)™¥á•½ÉÉ•Ñ•™8°¹½ÐÑ¡”µ…Í­•Á¡åÍ¥…°˜½È„Í•½¹è¸)½µÁ±•Ñ”ÑÉ…”½½É‘¥¹…Ñ”•ÅÕ…±¥ÑäÝ½É­Ì½¸Ñ¡…Ð•á…ÐÉ½Ü)‰…¹¬…ÌÝ•±°¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M¡½ÉÑI…‘¥ÕÍ1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡±½…±I½ÝÌé¥¹Í•Ð€¡ÑÕ…±=±‘±±¡…¹¹•±%¹ÁÕÑI½ÜÐÌÈ84¤¤(€€€€¡”é1¥¹¬8¹Ù…°¤¡¡”é—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÏŠ" (€€€€€ƒŠ"«Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ì°¡Ý5…ÍÑ•È¹±½Œ¨¤¸Äõ”¤è(€€€±•Ðèõ>…¹¡½Èƒ>(€€€±•Ð½Áäèõ™Õ¸ ôø¡…ÑÕ…±áÁ±¥¥Ñ½Á¥•‘%¹ÁÕÑE)…¸ÀÈL¹Ñ•µÁ±…Ñ”XØÕÐE½Áä ¤¹•Ù…°(€€€…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•I…‘¥ÕÍ)…¸ÀÈ½Áä=¹Í•±•Ñ•±½…±I½ÝÌè”ô(€€€€€…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•I…‘¥ÕÍ)…¸ÀÈ½Áä=¹Í•±•Ñ•±½…±I½ÝÌèœ”èõ‰ä(€‘Í¥µÀ½¹±ä(€Õ¹™½±…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•I…‘¥ÕÍ)…¸ÀÈ(€½¹È€Ä(€…ÁÁ±ä¥¹Í•Ð¹ÍÕµ}½¹ÈÉ™°(€¥¹ÑÉ¼Œ|(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M¡½ÉÑ½½É‘¥¹…Ñ•1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ±½…±I½ÝÌ”¡”t()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M¡½ÉÑAÉ½™¥±•1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡±½…±I½ÝÌé¥¹Í•Ð€¡ÑÕ…±=±‘±±¡…¹¹•±%¹ÁÕÑI½ÜÐÌÈ84¤¤(€€€€¡œéM¥Ñ”4¹Ù…³ŠIMTÈ¤¡•Ìé1¥ÍÐ€¡1¥¹¬4¹Ù…°¤¤¡™•Ìé1¥ÍÐ€¡1¥¹¬8¹Ù…°¤¤(€€€€¡¡…ÉÌëŠ"—Š"!™•Ì±…Ñ¥Ù•5…ÍÑ•È”õÑÉÕ—ŠI—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÏŠ" (€€€€€ƒŠ"«Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ì°¡Ý5…ÍÑ•È¹±½Œ¨¤¸Äõ”¤è(€€€±•Ðèõ>…¹¡½Èƒ>(€€€±•Ð½Áäèõ™Õ¸ ôø¡…ÑÕ…±áÁ±¥¥Ñ½Á¥•‘%¹ÁÕÑE)…¸ÀÈL¹Ñ•µÁ±…Ñ”XØÕÐE½Áä ¤¹•Ù…°(€€€…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•AÉ½™¥±•)…¸ÀÈ½Áä=¹Í•±•Ñ•±½…±I½ÝÌXœƒ>=ÕÐ(€€€€€€¡…ÑÕ…±=ÕÑ•ÉI…‘¥ÕÌ1½ÕÐ‘=ÕÐÈØ¤…Ñ¥Ù•5…ÍÑ•È•Ì™•Ìèô(€€€…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•AÉ½™¥±•)…¸ÀÈ½Áä=¹Í•±•Ñ•±½…±I½ÝÌXœƒ>=ÕÐ(€€€€€€¡…ÑÕ…±=ÕÑ•ÉI…‘¥ÕÌ1½ÕÐ‘=ÕÐÈØ¤…Ñ¥Ù•5…ÍÑ•È•Ì™•Ìèœèõ‰ä(€‘Í¥µÀ½¹±ä(€Õ¹™½±…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•AÉ½™¥±•)…¸ÀÈ(€½¹È€Ä(€½¹È€Ä(€…ÁÁ±ä1¥ÍÐ¹µ…Á}½¹É}±•™Ð(€¥¹ÑÉ¼”¡”(€‰å}…Í•Ì¡„é…Ñ¥Ù•5…ÍÑ•È”õÑÉÕ”(€ƒ
+ÜÍ¥µÀ½¹±äm¡„±¥™}ÑÉÕ•t(€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M¡½ÉÑI…‘¥ÕÍ1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ±½…±I½ÝÌ”€¡¡…ÉÌ”¡”¡„¥t(€ƒ
+ÜÍ¥µÀm¡…t((¼´´=¸„±•¹Ñ µ•±¥¥‰±”Í•±•Ñ•…ÑÕ…°Á½ÍÐÉ½±”°½É¥¥¹…°)…á¥…°½…ÉÍ”ÁÉ½™¥±”…ÉÕµ•¹ÑÌ…É”™¥á•‰äXìÑ¡”É½Ñ…Ñ•)™¥¹”Ù•Ñ½ÉÌ‘•Á•¹½¹±ä½¸Ñ¡¥ÌÑÉ…”ÌÑÉÕ”…Ñ¥Ù”½½É‘¥¹…Ñ•Ì¸)Q¡”Á½Í¥Ñ¥Ù”½…ÉÍ”¡…ÉÐ…Ñ”¥ÌÕ¹¡…¹•¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑ=ÕÑ•É1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤¡¡Ìé…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ1•¹Ñ¡±¥¥‰±•)…¸ÀÈ¬õÑÉÕ”¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ=ÕÑ•ÉAÉ½™¥±•)…¸ÀÈ…¹¡½Èƒ>€¡Á½ÍÑ-•ä¬¤èô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ=ÕÑ•ÉAÉ½™¥±•)…¸ÀÈ…¹¡½Èƒ>€¡Á½ÍÑ-•ä¬¤èœèõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ=ÕÑ•ÉAÉ½™¥±•)…¸ÀÈ…ÑÕ…±=ÕÑ•ÉAÉ½‘ÕÑ¥É•Ð(€ÍÁ±¥Ð(€ƒ
+Ü½¹È€Ä(€€€…ÁÁ±ä1¥ÍÐ¹µ…Á}½¹É}±•™Ð(€€€¥¹ÑÉ¼„¡„(€€€¡…Ù”¡ëŠ"Œ±…ÑÕ…±=ÕÑ•ÉÉÕµ•¹ÑY…±Õ”€¡>…¹¡½Èƒ>¤(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ!Õ±±I½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤¤¹…Õ•MÑ•À¹0Xè„Œô(€€€€€…ÑÕ…±=ÕÑ•ÉÉÕµ•¹ÑY…±Õ”€¡>…¹¡½Èƒ>¤(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ!Õ±±I½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤¤¹…Õ•MÑ•À¹0Xèœ„Œèõ‰ä(€€€€€¥¹ÑÉ¼Œ(€€€€€…Í•Ì„Ý¥Ñ (€€€€€ð½…ÉÍ””ôùÉ™°(€€€€€ð™¥¹””ôø(€€€€€€€¡…Ù”¡”é—Š" ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ!Õ±±I½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤¤¹™¥¹”èõ‰ä(€€€€€€€€€Í¥µÁ„m…ÑÕ…±½ÉÉ•Ñ•‘A½ÍÑÉ•Í¡ÉÍ)…¸ÀÈ±…ÑÕ…±É•Í¡=ÕÑ•ÉÉÕµ•¹ÑÍtÕÍ¥¹œ¡„(€€€€€€€Õ¹™½±…ÑÕ…±=ÕÑ•ÉÉÕµ•¹ÑY…±Õ”…ÑÕ…±=ÕÑ•ÉI½Ñ…Ñ•‘¥¹•(€€€€€€€…ÁÁ±ä¥¹Í•Ð¹ÍÕµ}½¹ÈÉ™°(€€€€€€€¥¹ÑÉ¼|(€€€€€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!•±‘Y•Ñ½É1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ”(€€€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑAÉ½Ñ•Ñ•‘¥¹•)…¸ÀÈ…¹¡½Èƒ>±Ì¬¡¬¡Ì¡”¤‘t(€€€¡…Ù”¡¸é…ÑÕ…±=ÕÑ•ÉÉÕµ•¹Ñ9½É´€¡>…¹¡½Èƒ>¤(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ!Õ±±I½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤¤¹…Õ•MÑ•À¹0Xè„ô(€€€€€…ÑÕ…±=ÕÑ•ÉÉÕµ•¹Ñ9½É´€¡>…¹¡½Èƒ>¤(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ!Õ±±I½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤¤¹…Õ•MÑ•À¹0Xèœ„èõ‰ä(€€€€€Õ¹™½±…ÑÕ…±=ÕÑ•ÉÉÕµ•¹Ñ9½É´(€€€€€Í¥µÀ½¹±äm¡t(€€€ÉÜm¡¹t(€ƒ
+ÜÉ™°((¼´´ÑÕ…°½ÁÑ¥½¹…°­•äÉ…ÜÁ…­•Ð¥Ì½¹Ñ…¥¹•¥¸Ñ¡”•á…Ð)É•Í½±Ù•É•ÁÉ•Í•¹Ñ…Ñ¥Ù”Ì½Ý¸Á¡åÍ¥…°ÑÉ…”°¹½Ðµ•É•±ä¥ÑÌ)±…É•È±…ÍÌ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=ÁÑ¥½¹…±I…Ý)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤¡Äé<¤(€€€€¡¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÇŠ"#>¹µ•µ‰•ÉÌ¤è(€€€€¡5…ÍÑ•É=ÁÑ¥½¹…°Ä¹Ù…°¤¹É…ßŠ*…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ð¬èõ…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<Ä(€¡…Ù” Àè¡5…ÍÑ•É=ÁÑ¥½¹…°Ä¹Ù…°¤¹É…ßŠ*¡±½‰…±Q…‰±”À¤¹­•åI…Ü¬èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ(€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±=ÁÑ¥½¹…±I…Ý)…¸ÀÈ(€€€ƒ
+ÜÉ™°(€€€ƒ
+Ü•á…Ð€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡À¤¸È¸Ä(€¥¹ÑÉ¼”¡”(€•á…Ð¥¹Í•Ð¹µ•µ}‰¥U¹¥½¸¹µÁÈƒŠ~¡¬±¡¬± À¡—Š~¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=ÁÑ¥½¹…±i)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤¡Äé<¤(€€€€¡¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÇŠ"#>¹µ•µ‰•ÉÌ¤è(€€€€¡5…ÍÑ•É=ÁÑ¥½¹…°Ä¹Ù…°¤¹ëŠ*…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ð¬èõ…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<Ä(€¡…Ù” Àè¡5…ÍÑ•É=ÁÑ¥½¹…°Ä¹Ù…°¤¹ëŠ*¡±½‰…±Q…‰±”À¤¹­•åh¬èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ(€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±=ÁÑ¥½¹…±i)…¸ÀÈ(€€€ƒ
+ÜÉ™°(€€€ƒ
+Ü•á…Ð€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡À¤¸È¸Ä(€¥¹ÑÉ¼¤¡¤(€•á…Ð¥¹Í•Ð¹µ•µ}‰¥U¹¥½¸¹µÁÈƒŠ~¡¬±¡¬± À¡§Š~¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A…­•Ñ¥¹•ÉÍ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤¡Äé<¤(€€€€¡¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÇŠ"#>¹µ•µ‰•ÉÌ¤(€€€€¡@éA…­•Ð¤¡¡Èé@¹É…ßŠ*¡5…ÍÑ•É=ÁÑ¥½¹…°Ä¹Ù…°¤¹É…Ü¤¡¡èé@¹ëŠ*¡5…ÍÑ•É=ÁÑ¥½¹…°Ä¹Ù…°¤¹è¤(€€€€¡”é1¥¹¬8¹Ù…°¤¡¡”é—Š"!…ÑÕ…±½ÉÉ•Ñ•‘AÉ½™¥±•¥¹•ÉÍ)…¸ÀÈÝ5…ÍÑ•È…Ñ¥Ù•5…ÍÑ•È@¤è(€€€—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÏŠ" (€€€€€ƒŠ"«Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ì°¡Ý5…ÍÑ•È¹±½Œ¨¤¸Äõ”èõ‰ä(€Õ¹™½±…ÑÕ…±½ÉÉ•Ñ•‘AÉ½™¥±•¥¹•ÉÍ)…¸ÀÈ…Ð¡”(€É…Í•Ì¥¹Í•Ð¹µ•µ}Õ¹¥½¸¹µÀ¡”Ý¥Ñ ¡•ñ¡”(€ƒ
+Ü•á…Ð=È¹¥¹°€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=ÁÑ¥½¹…±I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÌÄ¡¬€¡¡È€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡”¤¸Ä¤¤(€ƒ
+Ü½‰Ñ…¥¸ƒŠ~¡¨±¡¨±¡©—Š~¤èõ¥¹Í•Ð¹µ•µ}¥µ…”¹µÀ¡”(€€€•á…Ð=È¹¥¹ÈƒŠ~¡¨±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=ÁÑ¥½¹…±i)…¸ÀÈ…¹¡½Èƒ>±ÌÄ¡¬€¡¡è¡¨¤±¡©—Š~¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡Äé<¤¡ŒÀé-•ä¤¡¡Œé­•å=™=ÁÑ¥½¹…°Ä¹Ù…°õÍ½µ”ŒÀ¤(€€€€¡¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÇŠ"#>¹µ•µ‰•ÉÌ¤è(€€€€¡‘•±…É•ŒÀ¤¹É…ÝI•…‘ÏŠ*…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€¡…Ù” Àè¡‘•±…É•ŒÀ¤¹É…ÝI•…‘ÏŠ*¡5…ÍÑ•É=ÁÑ¥½¹…°Ä¹Ù…°¤¹É…Üèõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=ÁÑ¥½¹…±]¥Ñ¡)…¸ÀÈ(€€€ÉÜm¡t(€€€•á…Ð€¡¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}É¥¡Ðè€¡‘•±…É•ŒÀ¤¹É…ÝI•…‘ÏŠ*(€€€€€€¡ÁÉ”ŒÀ¤¹É…ßŠ"¨¡‘•±…É•ŒÀ¤¹É…ÝI•…‘Ì¤¹ÑÉ…¹Ì¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}É¥¡Ð(€•á…Ð À¹ÑÉ…¹Ì€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=ÁÑ¥½¹…±I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÌÄ¡¬¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ½Ñ•Ñ•‘¥¹•)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡Äé<¤¡ŒÀé-•ä¤¡¡Œé­•å=™=ÁÑ¥½¹…°Ä¹Ù…°õÍ½µ”ŒÀ¤(€€€€¡¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÇŠ"#>¹µ•µ‰•ÉÌ¤è(€€€€¡¡Õ±°ŒÀ¤¹™¥¹—Š*…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ìèô(€€ ¡‘•±…É•ŒÀ¤¹…¹½¹¥…±%¸¹ÑÉ…¹Ì€¡‘•±…É•ŒÀ¤¹¹Õµ•É¥…±%¸¤¹ÑÉ…¹Ì(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÌÄŒÀ¡Œ¡¬¤((¼´´AÉ½Ñ•Ñ•Ý½É­•È¥ÌÑ½Ñ…°½¸…±°±¥¹­ÌèÑ¡”½¹±äèµ‘•Á•¹‘•¹Ð)™¥¹”Ù•Ñ½ÉÌ‰•±½¹œÑ¼¥ÑÌ•á…Ð±¥Ñ•É…°¹Õµ•É¥…°¡Õ±°¸Q¡”½µµ½¸)…á¥…°½…ÉÍ”™¥•±°™É…µ”…¹Á½Í¥Ñ¥Ù”…Ñ”‘•Á•¹½¸™¥á•X…±½¹”¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ½Ñ•Ñ•‘1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡Äé<¤¡ŒÀé-•ä¤¡¡Œé­•å=™=ÁÑ¥½¹…°Ä¹Ù…°õÍ½µ”ŒÀ¤(€€€€¡¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÇŠ"#>¹µ•µ‰•ÉÌ¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤è(€€€…ÑÕ…±AÉ½Ñ•Ñ•‘M¡½ÉÑáÁ½¹•¹Ð€¡>…¹¡½Èƒ>¤€¡¡Õ±°ŒÀ¤¹…Õ•MÑ•À¹0X(€€€€€€¡É•½ÉŒÀ¤ƒ:È€¡…ÑÕ…±É•Í¡AÉ½Ñ•Ñ•‘AÉ½™¥±•ÉÌ€¡>…¹¡½Èƒ>¤€¡¡Õ±°ŒÀ¤¤(€€€€€€¡™Õ¸Ôôû>=ÕÐ€¡ÕxÈ¤¤€¡…ÑÕ…±=ÕÑ•ÉI…‘¥ÕÌ1½ÕÐ‘=ÕÐÈØ¤èô(€€€…ÑÕ…±AÉ½Ñ•Ñ•‘M¡½ÉÑáÁ½¹•¹Ð€¡>…¹¡½Èƒ>¤€¡¡Õ±°ŒÀ¤¹…Õ•MÑ•À¹0X(€€€€€€¡É•½ÉŒÀ¤ƒ:È€¡…ÑÕ…±É•Í¡AÉ½Ñ•Ñ•‘AÉ½™¥±•ÉÌ€¡>…¹¡½Èƒ>¤€¡¡Õ±°ŒÀ¤¤(€€€€€€¡™Õ¸Ôôû>=ÕÐ€¡ÕxÈ¤¤€¡…ÑÕ…±=ÕÑ•ÉI…‘¥ÕÌ1½ÕÐ‘=ÕÐÈØ¤èœèõ‰ä(€±•Ðèõ>…¹¡½Èƒ>(€±•ÐÀèõ¡Õ±°ŒÀ(€¡…Ù”¡ëŠ"—Š"!À¹™¥¹”³Š"Œ±…ÑÕ…±=ÕÑ•ÉI½Ñ…Ñ•‘¥¹•À¹…Õ•MÑ•À¹0Xè”Œô(€€€€€…ÑÕ…±=ÕÑ•ÉI½Ñ…Ñ•‘¥¹•À¹…Õ•MÑ•À¹0Xèœ”Œèõ‰ä(€€€¥¹ÑÉ¼”¡”Œ(€€€Õ¹™½±…ÑÕ…±=ÕÑ•ÉI½Ñ…Ñ•‘¥¹•(€€€…ÁÁ±ä¥¹Í•Ð¹ÍÕµ}½¹ÈÉ™°(€€€¥¹ÑÉ¼|(€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!•±‘Y•Ñ½É1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ”(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ½Ñ•Ñ•‘¥¹•)…¸ÀÈ…¹¡½Èƒ>±ÌÄŒÀ¡Œ¡¬¡”¤‘t(€¡…Ù”¡9…Ñ¥Ù”é…ÑÕ…±=ÕÑ•É¥±±•‘¥¹”À¹…Õ•MÑ•À¹0Xèô(€€€€€…ÑÕ…±=ÕÑ•É¥±±•‘¥¹”À¹…Õ•MÑ•À¹0Xèœèõ‰ä(€€€™Õ¹•áÐ”(€€€Õ¹™½±…ÑÕ…±=ÕÑ•É¥±±•‘¥¹”(€€€‰å}…Í•Ì¡”é—Š"!À¹™¥¹”(€€€ƒ
+ÜÍ¥µÀm¡”±¡”¡•t(€€€ƒ
+ÜÍ¥µÀm¡•t(€¡…Ù”¡=ÕÐé…ÑÕ…±=ÕÑ•ÉAÉ½‘ÕÑ¥É•ÐÀ¹…Õ•MÑ•À¹0X(€€€€€€¡…ÑÕ…±É•Í¡AÉ½Ñ•Ñ•‘AÉ½™¥±•ÉÌÀ¤¹…ÉÌ€¡™Õ¸Ôôû>=ÕÐ€¡ÕxÈ¤¤€¡…ÑÕ…±=ÕÑ•ÉI…‘¥ÕÌ1½ÕÐ‘=ÕÐÈØ¤èô(€€€…ÑÕ…±=ÕÑ•ÉAÉ½‘ÕÑ¥É•ÐÀ¹…Õ•MÑ•À¹0X(€€€€€€¡…ÑÕ…±É•Í¡AÉ½Ñ•Ñ•‘AÉ½™¥±•ÉÌÀ¤¹…ÉÌ€¡™Õ¸Ôôû>=ÕÐ€¡ÕxÈ¤¤€¡…ÑÕ…±=ÕÑ•ÉI…‘¥ÕÌ1½ÕÐ‘=ÕÐÈØ¤èœèõ‰ä(€€€Õ¹™½±…ÑÕ…±=ÕÑ•ÉAÉ½‘ÕÑ¥É•Ð(€€€ÍÁ±¥Ð(€€€ƒ
+Ü½¹È€Ä(€€€€€…ÁÁ±ä1¥ÍÐ¹µ…Á}½¹É}±•™Ð(€€€€€¥¹ÑÉ¼ˆ¡ˆ(€€€€€¡…Ù”¡‰ÄëŠ"Œ±…ÑÕ…±=ÕÑ•ÉÉÕµ•¹ÑY…±Õ”À¹…Õ•MÑ•À¹0XèˆŒô(€€€€€€€…ÑÕ…±=ÕÑ•ÉÉÕµ•¹ÑY…±Õ”À¹…Õ•MÑ•À¹0XèœˆŒèõ‰ä(€€€€€€€¥¹ÑÉ¼Œ(€€€€€€€…Í•ÌˆÝ¥Ñ (€€€€€€€ð½…ÉÍ””ôùÉ™°(€€€€€€€ð™¥¹””ôù•á…Ð¡”€ ¡…ÑÕ…±É•Í¡AÉ½Ñ•Ñ•‘AÉ½™¥±•ÉÌÀ¤¹™¥¹•%¸”¡ˆ¤Œ(€€€€€Í¥µÀm…ÑÕ…±=ÕÑ•ÉÉÕµ•¹Ñ9½É´±¡‰Åt(€€€ƒ
+ÜÉ™°(€Õ¹™½±…ÑÕ…±AÉ½Ñ•Ñ•‘M¡½ÉÑáÁ½¹•¹Ð(€ÉÜm¡=ÕÐ±¡9…Ñ¥Ù•t((¼´´M…µ”±¥Ñ•É…°É…ÜÕ…É…¹Í…µ”½µÁ±•Ñ”¡…É…ÉÕµ•¹Ð)É½ÍÑ•È¸9Õµ•É¥…°ÕÉÙ…ÑÕÉ”É•…•ÅÕ…±¥ÑäÕÍ•Ì½¹±ä¥ÑÌÑÉÕ”)‘•±…É•‘¥É•Ð‰…Í•±¥¹­Ì¥¸Ñ¡”½É¥¥¹…°Õ¹¥Ð¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•±…ÍÍ1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡Äé<¤¡ŒÀé-•ä¤¡¡Œé­•å=™=ÁÑ¥½¹…°Ä¹Ù…°õÍ½µ”ŒÀ¤(€€€€¡¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÇŠ"#>¹µ•µ‰•ÉÌ¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(è(€€€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•Ð¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ5…å•É)…¸ÀÈ…¹¡½Èƒ>À¡ÀÄŒÀ¡Œ¡¬ƒ>!…Éè(€€€€€€¡™Õ¸Ôôû>=ÕÐ€¡ÕxÈ¤¤1½ÕÐ‘=ÕÐô(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ5…å•É)…¸ÀÈ…¹¡½Èƒ>À¡ÀÄŒÀ¡Œ¡¬ƒ>!…Éèœ(€€€€€€¡™Õ¸Ôôû>=ÕÐ€¡ÕxÈ¤¤1½ÕÐ‘=ÕÐèõ‰ä(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ð¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ðèõ>…¹¡½Èƒ>(€±•ÐHèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍÕ…É‘)…¸ÀÈ…¹¡½Èƒ>À¡ÀÄŒÀ¡Œ¡¬(€¡…Ù”¡±¥¹­Ìèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÌÄŒÀ¡Œ¡¬(€¡…Ù”¡œé…ÑÕ…±I…Ý½½HØ¹Ð€ ¤èõ…ÑÕ…±I…Ý½½HØ¹Ð€ ¤èœèõ‰ä(€€€…ÁÁ±ä…ÑÕ…±I…Ý½½‘I•…‘Ä(€€€¥¹ÑÉ¼”¡”(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ”€¡¡±¥¹­Ì¡”¤(€¡…Ù”¡ é…ÑÕ…±I…Ý!…ÉHƒ>!…É€ ¤èõ…ÑÕ…±I…Ý!…ÉHƒ>!…É€ ¤èœèõ‰ä(€€€Õ¹™½±…ÑÕ…±I…Ý!…É…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈ(€€€…ÁÁ±ä¥¹Í•Ð¹ÁÉ½‘}½¹ÈÉ™°(€€€¥¹ÑÉ¼”¡”(€€€•á…Ð½¹ÉÉœ€£>!…É”¤€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!•±‘I…‘¥ÕÍ1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ”(€€€€€€¡¡±¥¹­Ì€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡”¤¸Ä¤¤(€¡…Ù”¡Ôèõ…ÑÕ…±É•Í¡I•½É‘U¹¥ÑI•…‘Å)…¸ÀÈ¹ÕÑ€¡É•½ÉŒÀ¤€¡¹É…Ý9…Ñ¥Ù”è¤€¡¹É…Ý9…Ñ¥Ù”èœ¤(€€€€¡™Õ¸”¡”ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ”(€€€€€€¡¡±¥¹­Ì€ ¡‘•±…É•ŒÀ¤¹¹Õµ•É¥…±%¸€ ¡‘•±…É•ŒÀ¤¹…¹½¹¥…±%¸¡”¤¤¤¤(€‘Í¥µÀ½¹±ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ5…å•É)…¸ÀÈ(€ÍÁ±¥Ð(€ƒ
+ÜÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ½Ñ•Ñ•‘1½…±)…¸ÀÈ…¹¡½Èƒ>±ÌÄŒÀ¡Œ¡¬èèœ¡t(€ƒ
+ÜÉÜm¡œ±¡ ±¡Õt()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•5•…¹AÉ½™¥±•ÉÍ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡Äé<¤¡ÀéIµ•…¸¤¡¡Ðé±½‰…±Q¥­•Ð¹Ù…°Äô¹µ•…¹M¡½ÉÐÀ¤(€€€€¡¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÇŠ"#>¹µ•µ‰•ÉÌ¤(€€€€¡”é1¥¹¬8¹Ù…°¤¡¡”é—Š"!…ÑÕ…±½ÉÉ•Ñ•‘AÉ½™¥±•¥¹•ÉÍ)…¸ÀÈÝ5…ÍÑ•È…Ñ¥Ù•5…ÍÑ•È(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É5•…¹AÉ½™¥±•	…Í•)…¸ÀÈÀ¤¤è(€€€—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÏŠ" (€€€€€ƒŠ"«Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ì°¡Ý5…ÍÑ•È¹±½Œ¨¤¸Äõ”èõ‰ä(€±•Ð@èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É5•…¹AÉ½™¥±•	…Í•)…¸ÀÈÀ(€¡…Ù”¡Èé@¹É…ßŠ*¡5…ÍÑ•É=ÁÑ¥½¹…°Ä¹Ù…°¤¹É…Üèõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=ÁÑ¥½¹…±]¥Ñ¡)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å=™=ÁÑ¥½¹…±)…¸ÀÈ(€€€ÉÜm‘¥™}Á½ÌÄ¹ÁÉ½Á•ÉÑä±¡Ñt(€€€Í¥µÀ½¹±äm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å=™Q¥­•Ñ)…¸ÀÉt(€€€ÉÜm‘¥™}Á½ÌÄ¹ÁÉ½Á•ÉÑä±¡Ñt(€€€•á…Ð¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}±•™Ð¹ÑÉ…¹Ì¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}É¥¡Ð(€¡…Ù”¡èé@¹ëŠ*¡5…ÍÑ•É=ÁÑ¥½¹…°Ä¹Ù…°¤¹èèõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=ÁÑ¥½¹…±]¥Ñ¡)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å=™=ÁÑ¥½¹…±)…¸ÀÈ(€€€ÉÜm‘¥™}Á½ÌÄ¹ÁÉ½Á•ÉÑä±¡Ñt(€€€Í¥µÀ½¹±äm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å=™Q¥­•Ñ)…¸ÀÉt(€€€ÉÜm‘¥™}Á½ÌÄ¹ÁÉ½Á•ÉÑä±¡Ñt(€€€•á…Ð¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}±•™Ð¹ÑÉ…¹Ì¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}É¥¡Ð(€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A…­•Ñ¥¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±ÌÄ¡¬@¡È¡è”¡”((¼´´A½Í¥Ñ¥Ù”µ•…¸Ñ•É´¥Ì¥¹‘•Á•¹‘•¹Ð½˜Ñ¡”ÍÑ…¹‘…É‘¥é•è)¥¸¥ÑÌ•á…Ð±½…°½ÉÉ•Ñ•™8½0‰…¹¬¸%ÑÌ½É¥¥¹…°Ý¡½±”)½ÕÑ•ÈÁÉ½™¥±”µ…ä‘•Á•¹½¸è°‰ÕÐ•Ù•Éä™¥¹”…ÉÕµ•¹Ð©½¥¹•)Ñ¡”…ÑÕ…°½ÁÑ¥½¹…°­•ä‰•™½É”Ñ¡”™¥¹…°É…Á ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•5•…¹M¡½ÉÑ1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡Äé<¤¡ÀéIµ•…¸¤¡¡Ðé±½‰…±Q¥­•Ð¹Ù…°Äô¹µ•…¹M¡½ÉÐÀ¤(€€€€¡¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÇŠ"#>¹µ•µ‰•ÉÌ¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É5•…¹M¡½ÉÑ±…ÍÍ5…å•É)…¸ÀÈ…¹¡½Èƒ>Àƒ>=ÕÐ1½ÕÐ‘=ÕÐèô(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É5•…¹M¡½ÉÑ±…ÍÍ5…å•É)…¸ÀÈ…¹¡½Èƒ>Àƒ>=ÕÐ1½ÕÐ‘=ÕÐèœèõ‰ä(€±•Ðèõ>…¹¡½Èƒ>(€±•Ð@èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É5•…¹AÉ½™¥±•	…Í•)…¸ÀÈÀ(€±•Ð‘¥É•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É5•…¹¥É•ÑI½ÝÍ)…¸ÀÈÀ(€±•Ð…ÉÌèõ…ÑÕ…±½ÉÉ•Ñ•‘AÉ½™¥±•¥¹•ÉÍ)…¸ÀÈÝ5…ÍÑ•È…Ñ¥Ù•5…ÍÑ•È@(€±•Ð…ÉÌèõ…ÑÕ…±½ÉÉ•Ñ•‘AÉ½™¥±•½…ÉÍ•ÉÍ)…¸ÀÈ¹…Õ•MÑ•À@(€±•Ð±½…±I½ÝÌèõ…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ1½…±™™¥¹•I½ÝÍ)…¸ÀÈPÕÐÍ¥Ñ•ÌÈQÉ•”¹Ü‘¥É•Ð…ÉÌ(€¡…Ù”¡=ÕÐèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M¡½ÉÑAÉ½™¥±•1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ±½…±I½ÝÌ(€€€€¡…ÑÕ…±½ÉÉ•Ñ•‘AÉ½™¥±•á¥…±É…µ•)…¸ÀÈX€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É5•…¹I½½Ñ)…¸ÀÈÀ¤¤(€€€…ÉÌ¹Ñ½1¥ÍÐ…ÉÌ¹Ñ½1¥ÍÐ(€€€€¡™Õ¸”¡”|ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•5•…¹AÉ½™¥±•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±ÌÄÀ¡Ð¡¬”(€€€€€€¡‰äÍ¥µÁ„ÕÍ¥¹œ¡”¤¤(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É5•…¹M¡½ÉÑ±…ÍÍ5…å•É)…¸ÀÈ(€ÉÜm¡=ÕÑt()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…ÝM¡½ÉÑAÉ½™¥±•ÉÍ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡Äé<¤¡ÀéIÉ…Ü¤¡¡Ðé±½‰…±Q¥­•Ð¹Ù…°Äô¹É…ÝM¡½ÉÐÀ¤(€€€€¡¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÇŠ"#>¹µ•µ‰•ÉÌ¤(€€€€¡”é1¥¹¬8¹Ù…°¤¡¡”é—Š"!…ÑÕ…±½ÉÉ•Ñ•‘AÉ½™¥±•¥¹•ÉÍ)…¸ÀÈÝ5…ÍÑ•È…Ñ¥Ù•5…ÍÑ•È(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝM¡½ÉÑAÉ½™¥±•	…Í•)…¸ÀÈÀ¤¤è(€€€—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÏŠ" (€€€€€ƒŠ"«Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ì°¡Ý5…ÍÑ•È¹±½Œ¨¤¸Äõ”èõ‰ä(€±•Ð@èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝM¡½ÉÑAÉ½™¥±•	…Í•)…¸ÀÈÀ(€¡…Ù”¡Èé@¹É…ßŠ*¡5…ÍÑ•É=ÁÑ¥½¹…°Ä¹Ù…°¤¹É…Üèõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=ÁÑ¥½¹…±]¥Ñ¡)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å=™=ÁÑ¥½¹…±)…¸ÀÈ(€€€ÉÜm‘¥™}Á½ÌÄ¹ÁÉ½Á•ÉÑä±¡Ñt(€€€Í¥µÀ½¹±äm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å=™Q¥­•Ñ)…¸ÀÉt(€€€ÉÜm‘¥™}Á½ÌÄ¹ÁÉ½Á•ÉÑä±¡Ñt(€€€•á…Ð¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}±•™Ð¹ÑÉ…¹Ì¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}É¥¡Ð(€¡…Ù”¡èé@¹ëŠ*¡5…ÍÑ•É=ÁÑ¥½¹…°Ä¹Ù…°¤¹èèõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=ÁÑ¥½¹…±]¥Ñ¡)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å=™=ÁÑ¥½¹…±)…¸ÀÈ(€€€ÉÜm‘¥™}Á½ÌÄ¹ÁÉ½Á•ÉÑä±¡Ñt(€€€Í¥µÀ½¹±äm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å=™Q¥­•Ñ)…¸ÀÉt(€€€ÉÜm‘¥™}Á½ÌÄ¹ÁÉ½Á•ÉÑä±¡Ñt(€€€•á…Ð¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}±•™Ð¹ÑÉ…¹Ì¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}É¥¡Ð(€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A…­•Ñ¥¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±ÌÄ¡¬@¡È¡è”¡”()±½…°¹½Ñ…Ñ¥½¸€‰I…ÝM¡½ÉÑ½É•Ðˆôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝM¡½ÉÑ½É•)…¸ÀÈ(€€¡LèõL¤¡XèõX¤¡PèõP¤¡ØèõØ¤¡E½ÁäèõE½Áä¤¡ÕÐèõÕÐ¤¡Í¥Ñ•ÌèõÍ¥Ñ•Ì¤¡ÈèõÈ¤(€€¡…á¥…±•½‘”èõ…á¥…±•½‘”¤¡µ•µ‰•Èèõµ•µ‰•È¤¡‘•½‘”èõ‘•½‘”¤£:Ñè÷:Ñ¤£:ÑDè÷:ÑD¤¡¸èõ¸¤(€€¡…¹¡½ÉÍQ…œèõ…¹¡½ÉÍQ…œ¤¡½Ù•É•èõ½Ù•É•¤¡Á½ÐèõÁ½Ð¤)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…ÝM¡½ÉÑ½É•)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡Äé<¤¡ÀéIÉ…Ü¤¡¡Ðé±½‰…±Q¥­•Ð¹Ù…°Äô¹É…ÝM¡½ÉÐÀ¤(€€€€¡¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÇŠ"#>¹µ•µ‰•ÉÌ¤è(€€€€¡I…ÝM¡½ÉÑ½É•ÐÀ¤¹É…ßŠ*…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÏŠ"œ(€€€€¡I…ÝM¡½ÉÑ½É•ÐÀ¤¹ëŠ*…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝM¡½ÉÑ½É•I•…‘%¹±Õ‘•Í)…¸ÀÈ(€€€€¡LèõL¤¡XèõX¤¡PèõP¤¡ØèõØ¤¡E½ÁäèõE½Áä¤¡ÕÐèõÕÐ¤¡Í¥Ñ•ÌèõÍ¥Ñ•Ì¤¡ÈèõÈ¤(€€€€¡…á¥…±•½‘”èõ…á¥…±•½‘”¤¡µ•µ‰•Èèõµ•µ‰•È¤¡‘•½‘”èõ‘•½‘”¤£:Ñè÷:Ñ¤£:ÑDè÷:ÑD¤¡¸èõ¸¤(€€€€¡…¹¡½ÉÍQ…œèõ…¹¡½ÉÍQ…œ¤¡½Ù•É•èõ½Ù•É•¤¡±…ˆèõ±½‰…±1…ˆ¤¡ÍÑ…•ÌèõÍÑ…•Ì¤¡Á½ÐèõÁ½Ð¤¡•áÑÉ„èõ±½‰…±áÑÉ„¤À(€¡…Ù”¡Èè¡I…ÝM¡½ÉÑ½É•ÐÀ¤¹É…ßŠ*¡5…ÍÑ•É=ÁÑ¥½¹…±	…Í”Ä¹Ù…°¤¹É…Üèõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±=ÁÑ¥½¹…±A…­•Ñ)…¸ÀÈ(€€€ÉÜm‘¥™}Á½ÌÄ¹ÁÉ½Á•ÉÑä±¡Ñt(€€€ÍÁ±¥Ð(€€€ƒ
+Ü•á…Ð¡À¸Ä¹ÑÉ…¹Ì¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}±•™Ð(€€€ƒ
+Ü•á…Ð¡À¸Ä(€¡…Ù”¡èè¡I…ÝM¡½ÉÑ½É•ÐÀ¤¹ëŠ*¡5…ÍÑ•É=ÁÑ¥½¹…±	…Í”Ä¹Ù…°¤¹èèõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±=ÁÑ¥½¹…±A…­•Ñ)…¸ÀÈ(€€€ÉÜm‘¥™}Á½ÌÄ¹ÁÉ½Á•ÉÑä±¡Ñt(€€€ÍÁ±¥Ð(€€€ƒ
+Ü•á…Ð¡À¸È¹ÑÉ…¹Ì¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}±•™Ð(€€€ƒ
+Ü•á…Ð¡À¸È(€¡…Ù”¡I…Üè¡5…ÍÑ•É=ÁÑ¥½¹…±	…Í”Ä¹Ù…°¤¹É…ßŠ*¡5…ÍÑ•É=ÁÑ¥½¹…°Ä¹Ù…°¤¹É…Üèõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=ÁÑ¥½¹…±]¥Ñ¡)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å=™=ÁÑ¥½¹…±)…¸ÀÈ(€€€ÉÜm‘¥™}Á½ÌÄ¹ÁÉ½Á•ÉÑä±¡Ñt(€€€Í¥µÀ½¹±äm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å=™Q¥­•Ñ)…¸ÀÉt(€€€ÉÜm‘¥™}Á½ÌÄ¹ÁÉ½Á•ÉÑä±¡Ñt(€€€•á…Ð¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}±•™Ð(€•á…ÐƒŠ~¡¡È¹ÑÉ…¹Ì€¡¡I…Ü¹ÑÉ…¹Ì€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=ÁÑ¥½¹…±I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÌÄ¡¬¤¤°(€€€¡è¹ÑÉ…¹Ì€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=ÁÑ¥½¹…±	…Í•iMÕ‰)…¸ÀÈÄ¹Ù…°¤¹ÑÉ…¹Ì(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=ÁÑ¥½¹…±i)…¸ÀÈ…¹¡½Èƒ>±ÌÄ¡¬¤§Š~¤((¼´´QÉÕ”…¹…±åÑ¥ŒÍ•±•Ñ•…™™¥¹”É½Ü¡…ÌÑ¡”½±•á…Ð0ÍÕÁÁ½ÉÐì)™8¥Ì™¥á•½¸Ñ¡”Í…µ”½ÕÑ•È¡…ÉÐ…¹Í…µ”¡½Í•¸±½…±I½ÝÌ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M¡½ÉÑÕÉÉ•¹Ñ1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤¡Äé<¤¡ÀéIÉ…Ü¤(€€€€¡¡Ðé±½‰…±Q¥­•Ð¹Ù…°Äô¹É…ÝM¡½ÉÐÀ¤(€€€€¡¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÇŠ"#>¹µ•µ‰•ÉÌ¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡±½…±I½ÝÌé¥¹Í•Ð€¡ÑÕ…±=±‘±±¡…¹¹•±%¹ÁÕÑI½ÜÐÌÈ84¤¤¡„Àé%¹ÁÕÑI½Ü¤(€€€€¡¡„éµ…Ñ À¹Ù…°¸ÈÝ¥Ñ (€€€€€€ð€¹¥¹°˜ôûŠ"¤Œ±„Àô¹¥¹°€¡˜±¤±Œ¤(€€€€€€ð€¹¥¹È€ ¹¥¹°ˆ¤ôûŠ"Œ±„Àô¹¥¹È€¡ˆ±Œ¤(€€€€€€ð|ôù…±Í”¤(€€€€¡¡Ìé=¹Í•±•Ñ•À¹Ù…°¸Ä„ÀõÑÉÕ”¤è(€€€±•Ðèõ>…¹¡½Èƒ>(€€€±•Ð½Áäèõ™Õ¸ ôø¡…ÑÕ…±áÁ±¥¥Ñ½Á¥•‘%¹ÁÕÑE)…¸ÀÈL¹Ñ•µÁ±…Ñ”XØÕÐE½Áä ¤¹•Ù…°(€€€…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•ÕÉÉ•¹Ñ)…¸ÀÈ½Áä=¹Í•±•Ñ•±½…±I½ÝÌèÀ¹Ù…°¸Ä„Àô(€€€€€…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•ÕÉÉ•¹Ñ)…¸ÀÈ½Áä=¹Í•±•Ñ•±½…±I½ÝÌèœÀ¹Ù…°¸Ä„Àèõ‰ä(€±•Ðèõ>…¹¡½Èƒ>(€±•Ð½Áäèõ™Õ¸ ôø¡…ÑÕ…±áÁ±¥¥Ñ½Á¥•‘%¹ÁÕÑE)…¸ÀÈL¹Ñ•µÁ±…Ñ”XØÕÐE½Áä ¤¹•Ù…°(€±•ÐI…¸èõ…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•I½ÝÍ)…¸ÀÈ½Áä=¹Í•±•Ñ•±½…±I½ÝÌ(€±•Ð„éÑÕ…±=±‘±±¡…¹¹•±%¹ÁÕÑI½ÜÐÌÈ84èô¡À¹Ù…°¸Ä±„À¤(€¡…Ù”¡èëŠ"¤éÐ°¡Ý5…ÍÑ•È¹±½Œ¤¤¸ÇŠ"!…ÑÕ…±=±‘™™¥¹•A½Ñ•¹Ñ¥…±A¡åÍ¥…°ÐÌÈPÕÐ‡ŠH(€€€€€§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€€€¥¹ÑÉ¼¤¡¤(€€€…ÁÁ±ä€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…ÝM¡½ÉÑ½É•)…¸ÀÈ…¹¡½Èƒ>±ÌÄÀ¡Ð¡¬¤¸È(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝM¡½ÉÑ½É•Ñ¥Ù•½±Í)…¸ÀÈ(€€€€€€¡LèõL¤¡XèõX¤¡PèõP¤¡ØèõØ¤¡E½ÁäèõE½Áä¤¡ÕÐèõÕÐ¤¡Í¥Ñ•ÌèõÍ¥Ñ•Ì¤¡ÈèõÈ¤(€€€€€€¡…á¥…±•½‘”èõ…á¥…±•½‘”¤¡µ•µ‰•Èèõµ•µ‰•È¤¡‘•½‘”èõ‘•½‘”¤£:Ñè÷:Ñ¤£:ÑDè÷:ÑD¤¡¸èõ¸¤(€€€€€€¡…¹¡½ÉÍQ…œèõ…¹¡½ÉÍQ…œ¤¡½Ù•É•èõ½Ù•É•¤¡Á½ÐèõÁ½Ð¤À„À¡„¡Ì¤¡¤(€‘Í¥µÀ½¹±ä(€Õ¹™½±…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•ÕÉÉ•¹Ñ)…¸ÀÈ(€½¹È€Ä(€…ÁÁ±ä¥¹Í•Ð¹ÍÕµ}½¹ÈÉ™°(€¥¹ÑÉ¼Œ|(€‰å}…Í•Ì¡ŒéŒ¸ÇŠ"!…ÑÕ…±=±‘™™¥¹•A½Ñ•¹Ñ¥…±A¡åÍ¥…°ÐÌÈPÕÐ„(€ƒ
+Ü½¹È€Ä(€€€‰å}…Í•Ì¡¤ëŠ"¤éÐ±Ý5…ÍÑ•È¹±½Œ¤õŒ(€€€ƒ
+Ü½‰Ñ…¥¸ƒŠ~¡¤±¡§Š~¤èõ¡¤(€€€€€Õ¹™½±…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•½½É‘¥¹…Ñ•)…¸ÀÈ(€€€€€ÉÜoŠA¡¤±…ÑÕ…±!•±‘½½É‘¥¹…Ñ•}…Ð±…ÑÕ…±!•±‘½½É‘¥¹…Ñ•}…Ñt(€€€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•áÁ±¥¥Ñ1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¤€¡¡è¤€¡‰äÍ¥µÁ„m¡¥tÕÍ¥¹œ¡Œ¤¥t(€€€ƒ
+ÜÕ¹™½±…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•½½É‘¥¹…Ñ•)…¸ÀÈ(€€€€€Í¥µÀm…ÑÕ…±!•±‘½½É‘¥¹…Ñ”±¡¥t(€ƒ
+Ü¡…Ù”¡é•É¼éI…¸¹0„ŒôÀèô(€€€€€…ÑÕ…±áÁ±¥¥ÑM•±•Ñ•‘1E=ÕÑÍ¥‘•)…¸ÀÈL¹Ñ•µÁ±…Ñ”XPØÕÐE½ÁäÍ¥Ñ•ÌÈU‘¡…ÉÐ™É½é•¸ƒ>™É½é•¸„Œ¡Œ(€€€¡…¹”I…¸¹0„Œ©|õI…¸¹0„Œ©|(€€€ÉÜm¡é•É¼±é•É½}µÕ°±é•É½}µÕ±t()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…ÝM¡½ÉÑ1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡Äé<¤¡ÀéIÉ…Ü¤¡¡Ðé±½‰…±Q¥­•Ð¹Ù…°Äô¹É…ÝM¡½ÉÐÀ¤(€€€€¡¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÇŠ"#>¹µ•µ‰•ÉÌ¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝM¡½ÉÑ±…ÍÍ5…å•É)…¸ÀÈ…¹¡½Èƒ>Àƒ>=ÕÐ1½ÕÐ‘=ÕÐèô(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝM¡½ÉÑ±…ÍÍ5…å•É)…¸ÀÈ…¹¡½Èƒ>Àƒ>=ÕÐ1½ÕÐ‘=ÕÐèœèõ‰ä(€±•Ðèõ>…¹¡½Èƒ>(€±•Ð@èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝM¡½ÉÑAÉ½™¥±•	…Í•)…¸ÀÈÀ(€±•Ð‘¥É•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝM¡½ÉÑ¥É•ÑI½ÝÍ)…¸ÀÈÀ(€±•Ð…ÉÌèõ…ÑÕ…±½ÉÉ•Ñ•‘AÉ½™¥±•¥¹•ÉÍ)…¸ÀÈÝ5…ÍÑ•È…Ñ¥Ù•5…ÍÑ•È@(€±•Ð…ÉÌèõ…ÑÕ…±½ÉÉ•Ñ•‘AÉ½™¥±•½…ÉÍ•ÉÍ)…¸ÀÈ¹…Õ•MÑ•À@(€±•Ð±½…±I½ÝÌèõ…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ1½…±™™¥¹•I½ÝÍ)…¸ÀÈPÕÐÍ¥Ñ•ÌÈQÉ•”¹Ü‘¥É•Ð…ÉÌ(€±•Ð½Áäèõ™Õ¸ ôø¡…ÑÕ…±áÁ±¥¥Ñ½Á¥•‘%¹ÁÕÑE)…¸ÀÈL¹Ñ•µÁ±…Ñ”XØÕÐE½Áä ¤¹•Ù…°(€±•ÐTèõ…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•9…Ñ¥Ù•¥•±‘)…¸ÀÈ½Áä=¹Í•±•Ñ•±½…±I½ÝÌU¹™É½é•¸è(€±•ÐTœèõ…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•9…Ñ¥Ù•¥•±‘)…¸ÀÈ½Áä=¹Í•±•Ñ•±½…±I½ÝÌU¹™É½é•¸èœ(€¡…Ù”¡=ÕÐèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M¡½ÉÑAÉ½™¥±•1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ±½…±I½ÝÌ(€€€€¡…ÑÕ…±½ÉÉ•Ñ•‘AÉ½™¥±•á¥…±É…µ•)…¸ÀÈX€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝM¡½ÉÑI½½Ñ)…¸ÀÈÀ¤¤(€€€…ÉÌ¹Ñ½1¥ÍÐ…ÉÌ¹Ñ½1¥ÍÐ(€€€€¡™Õ¸”¡”|ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…ÝM¡½ÉÑAÉ½™¥±•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±ÌÄÀ¡Ð¡¬”(€€€€€€¡‰äÍ¥µÁ„ÕÍ¥¹œ¡”¤¤(€¡…Ù”¡É•…ëŠ"—Š" ¡…ÑÕ…±=±‘ÕÉÉ•¹ÑI…Ý¹•ÉåMÑÉÕÑÕÉ…±A…­•ÐÐÌÈ€¡$èõÐ¤¹…Õ•MÑ•À¹ÕÑ¹ÕÑ(€€€€€€€ÕÐØ¹ÐØ¹ÑŒØ¹ÉÍ•°À¹Ù…°¸ÄÑÉÕ”À¹Ù…°¸È¤¹É…Ü±T”õTœ”èõ‰ä(€€€¥¹ÑÉ¼”¡”(€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M¡½ÉÑ9…Ñ¥Ù•¥•±‘1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ±½…±I½ÝÌ(€€€…ÁÁ±ä€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…ÝM¡½ÉÑ½É•)…¸ÀÈ…¹¡½Èƒ>±ÌÄÀ¡Ð¡¬¤¸Ä(€€€…ÁÁ±ä€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝM¡½ÉÑ½É•%¹±Õ‘•Í)…¸ÀÈ(€€€€€€¡LèõL¤¡XèõX¤¡PèõP¤¡ØèõØ¤¡E½ÁäèõE½Áä¤¡ÕÐèõÕÐ¤¡Í¥Ñ•ÌèõÍ¥Ñ•Ì¤¡ÈèõÈ¤(€€€€€€¡…á¥…±•½‘”èõ…á¥…±•½‘”¤¡µ•µ‰•Èèõµ•µ‰•È¤¡‘•½‘”èõ‘•½‘”¤£:Ñè÷:Ñ¤£:ÑDè÷:ÑD¤¡¸èõ¸¤(€€€€€€¡…¹¡½ÉÍQ…œèõ…¹¡½ÉÍQ…œ¤¡½Ù•É•èõ½Ù•É•¤¡Á½ÐèõÁ½Ð¤À¤¸Ä¡”(€¡…Ù”¡É…Üèõ…ÑÕ…±áÁ±¥¥Ñ¹…±åÑ¥I…ÝM¥áI•Á±…å)…¸ÀÈ€¡$èõÐ¤(€€€€¡…ÑÕ…±=±‘¥…½¹…±!¥ÍÑ½ÉäÐÌÈ¹…Õ•!Ì¤¹…Õ•MÑ•À¹É½ÜØÕÐ¹ÕÑ¹ÕÑ(€€€TTœ¹U‰…ÈXÀ¹Ù…°¸ÄÀ¹Ù…°¸È¡É•…(€¡…Ù”¡ÕÈëŠ"„Àé%¹ÁÕÑI½Ü°(€€€€¡µ…Ñ À¹Ù…°¸ÈÝ¥Ñ (€€€€€€ð€¹¥¹°˜ôûŠ"¤Œ±„Àô¹¥¹°€¡˜±¤±Œ¤(€€€€€€ð€¹¥¹È€ ¹¥¹°ˆ¤ôûŠ"Œ±„Àô¹¥¹È€¡ˆ±Œ¤(€€€€€€ð|ôù…±Í”§ŠH(€€€…ÑÕ…±=±‘™™¥¹•9•Y…±Õ”ÐÌÈ=¹Í•±•Ñ•(€€€€€€¡…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•ÕÉÉ•¹Ñ)…¸ÀÈ½Áä=¹Í•±•Ñ•±½…±I½ÝÌè¤À¹Ù…°¸Ä„Àô(€€€…ÑÕ…±=±‘™™¥¹•9•Y…±Õ”ÐÌÈ=¹Í•±•Ñ•(€€€€€€¡…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ™™¥¹•ÕÉÉ•¹Ñ)…¸ÀÈ½Áä=¹Í•±•Ñ•±½…±I½ÝÌèœ¤À¹Ù…°¸Ä„Àèõ‰ä(€€€¥¹ÑÉ¼„À¡„(€€€Õ¹™½±…ÑÕ…±=±‘™™¥¹•9•Y…±Õ”ÐÌÈ(€€€ÍÁ±¥Ð(€€€¹•áÐ¡ÌôùÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M¡½ÉÑÕÉÉ•¹Ñ1½…±)…¸ÀÈ…¹¡½Èƒ>±ÌÄÀ¡Ð¡¬èèœ ±½…±I½ÝÌ„À¡„¡Ít(€€€¹•áÐ¡ÌôùÉ™°(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI…ÝM¡½ÉÑ±…ÍÍ5…å•É)…¸ÀÈ(€ÉÜm¡=ÕÑt(€ÍÁ±¥Ð(€ƒ
+ÜÉ™°(€ƒ
+Ü½¹È€È(€€€Õ¹™½±…ÑÕ…±=±‘M¡½ÉÑ¹…±åÑ¥É½ÕÁ•‘áÁ½¹•¹ÐÐÌÈ(€€€½¹È€Ä(€€€…Í•Ì¡ÀéÀ¹Ù…°¸ÈÝ¥Ñ (€€€ð¥¹°˜ôùÍ¥µÀm…ÑÕ…±=±‘¹…±åÑ¥A…¥É•‘I…Ý¹•ÉäÐÌÈ±¡É…Ü±¡ÕÈ°¡Át(€€€ð¥¹ÈÔôù…Í•ÌÔ€ðìøÍ¥µÀm…ÑÕ…±=±‘¹…±åÑ¥A…¥É•‘I…Ý¹•ÉäÐÌÈ±¡É…Ü±¡ÕÈ±¡Át((¼´´Q¡”!……ÈÑ¥­•Ð¡…Ì¥ÑÌ•áÁ±¥¥ÐÝ¡½±”µ½±½È½½É‘¥¹…Ñ”)Í½ÕÉ”•Ù•¸Ý¡•¸¥ÑÌÉ…ÜµTÁ…­•Ð¥Ì•µÁÑä¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!……É1¥¹­)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡Äé<¤¡ÀéI¡……È¤¡¡Ðé±½‰…±Q¥­•Ð¹Ù…°Äô¹¡……ÈÀ¤(€€€€¡¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÇŠ"#>¹µ•µ‰•ÉÌ¤è(€€€ƒŠ"§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ì°¡Ý5…ÍÑ•È¹±½Œ¤¤¸ÄõÀ¹Ù…°èõ‰ä(€¡…Ù”¡„é…Ñ¥Ù•5…ÍÑ•ÈÀ¹Ù…°õÑÉÕ”èô(€€€€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀÀ¹ÁÉ½Á•ÉÑä¤¸È¸Ä(€±•Ð¤éÐè÷Š~ ¡À¹Ù…°°À¤±‰äÍ¥µÀm…ÑÕ…±=±‘=É‘¥¹…ÉåÑ¥Ù•½±ÌÐÌÈ±¡…wŠ~¤(€¡…Ù”¡¤é§Š"!…ÑÕ…±=±‘ÕÉÉ•¹ÑA¡åÍ¥…±½½É‘¥¹…Ñ•UÍ•ÐÌÈÝ5…ÍÑ•ÈíÀ¹Ù…±ôèõ‰ä(€€€Í¥µÀm…ÑÕ…±=±‘ÕÉÉ•¹ÑA¡åÍ¥…±½½É‘¥¹…Ñ•UÍ•ÐÌÈ±¥t(€¡…Ù”¡‰…Í”é§Š" ¡5…ÍÑ•É=ÁÑ¥½¹…±	…Í”Ä¹Ù…°¤¹èèõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±=ÁÑ¥½¹…±A…­•Ñ)…¸ÀÈ(€€€ÉÜm‘¥™}Á½ÌÄ¹ÁÉ½Á•ÉÑä±¡Ñt(€€€ÍÁ±¥Ð(€€€ƒ
+Ü•á…Ð¥¹Í•Ð¹µ•µ}Õ¹¥½¹}±•™Ð|€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É!……É½É•i½¹Ñ…¥¹Í)…¸ÀÈ(€€€€€€€€¡LèõL¤¡XèõX¤¡PèõP¤¡ØèõØ¤¡E½ÁäèõE½Áä¤¡ÕÐèõÕÐ¤¡Í¥Ñ•ÌèõÍ¥Ñ•Ì¤¡ÈèõÈ¤(€€€€€€€€¡…á¥…±•½‘”èõ…á¥…±•½‘”¤¡µ•µ‰•Èèõµ•µ‰•È¤¡‘•½‘”èõ‘•½‘”¤£:Ñè÷:Ñ¤£:ÑDè÷:ÑD¤¡¸èõ¸¤(€€€€€€€€¡…¹¡½ÉÍQ…œèõ…¹¡½ÉÍQ…œ¤¡½Ù•É•èõ½Ù•É•¤¡±…ˆèõ±½‰…±1…ˆ¤¡ÍÑ…•ÌèõÍÑ…•Ì¤¡Á½ÐèõÁ½Ð¤¡•áÑÉ„èõ±½‰…±áÑÉ„¤À¤¡¤¤(€€€ƒ
+Ü•á…Ð€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É!……É½É•i½¹Ñ…¥¹Í)…¸ÀÈ(€€€€€€€€¡LèõL¤¡XèõX¤¡PèõP¤¡ØèõØ¤¡E½ÁäèõE½Áä¤¡ÕÐèõÕÐ¤¡Í¥Ñ•ÌèõÍ¥Ñ•Ì¤¡ÈèõÈ¤(€€€€€€€€¡…á¥…±•½‘”èõ…á¥…±•½‘”¤¡µ•µ‰•Èèõµ•µ‰•È¤¡‘•½‘”èõ‘•½‘”¤£:Ñè÷:Ñ¤£:ÑDè÷:ÑD¤¡¸èõ¸¤(€€€€€€€€¡…¹¡½ÉÍQ…œèõ…¹¡½ÉÍQ…œ¤¡½Ù•É•èõ½Ù•É•¤¡±…ˆèõ±½‰…±1…ˆ¤¡ÍÑ…•ÌèõÍÑ…•Ì¤¡Á½ÐèõÁ½Ð¤¡•áÑÉ„èõ±½‰…±áÑÉ„¤À¤¡¤(€•á…ÐƒŠ~¡¤±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=ÁÑ¥½¹…±i)…¸ÀÈ…¹¡½Èƒ>±ÌÄ¡¬(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=ÁÑ¥½¹…±	…Í•iMÕ‰)…¸ÀÈÄ¹Ù…°¡‰…Í”¤±É™³Š~¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!……É1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡Äé<¤¡ÀéI¡……È¤¡¡Ðé±½‰…±Q¥­•Ð¹Ù…°Äô¹¡……ÈÀ¤(€€€€¡¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÇŠ"#>¹µ•µ‰•ÉÌ¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤è(€€€…ÑÕ…±½ÉÉ•Ñ•‘ÕÉÉ•¹Ñ!……É5…å•É)…¸ÀÈLXPØE½ÁäÕÐÍ¥Ñ•ÌÈ€¡>…¹¡½Èƒ>¤(€€€€€…¹¡½ÉÍQ…œ½Ù•É•ƒ>=ÕÐ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1¥¹­AÉ½™¥±•	…Í•)…¸ÀÈ€ ¹¡……ÈÀ¤¤(€€€€€€¡…ÑÕ…±=ÕÑ•ÉI…‘¥ÕÌ1½ÕÐ‘=ÕÐÈØ¤Àèô(€€€…ÑÕ…±½ÉÉ•Ñ•‘ÕÉÉ•¹Ñ!……É5…å•É)…¸ÀÈLXPØE½ÁäÕÐÍ¥Ñ•ÌÈ€¡>…¹¡½Èƒ>¤(€€€€€…¹¡½ÉÍQ…œ½Ù•É•ƒ>=ÕÐ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1¥¹­AÉ½™¥±•	…Í•)…¸ÀÈ€ ¹¡……ÈÀ¤¤(€€€€€€¡…ÑÕ…±=ÕÑ•ÉI…‘¥ÕÌ1½ÕÐ‘=ÕÐÈØ¤Àèœèõ‰ä(€±•Ðèõ>…¹¡½Èƒ>(€±•Ð@èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1¥¹­AÉ½™¥±•	…Í•)…¸ÀÈ€ ¹¡……ÈÀ¤(€±•Ð±½…±I½ÝÌèõ…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑ1½…±™™¥¹•I½ÝÍ)…¸ÀÈPÕÐÍ¥Ñ•ÌÈQÉ•”¹ÜƒŠ"íÀ¹Ù…±ô(€¡…Ù”¡”èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!……É1¥¹­)…¸ÀÈ…¹¡½Èƒ>±ÌÄÀ¡Ð¡¬(€¡…Ù”¡Hèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M¡½ÉÑI…‘¥ÕÍ1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ±½…±I½ÝÌÀ¹Ù…°€¡=È¹¥¹È¡”¤(€¡…Ù”¡=ÕÐèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M¡½ÉÑAÉ½™¥±•1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ±½…±I½ÝÌ(€€€€¡…ÑÕ…±½ÉÉ•Ñ•‘AÉ½™¥±•á¥…±É…µ•)…¸ÀÈX€¡…ÑÕ…±½ÉÉ•Ñ•‘ÕÉÉ•¹Ñ1¥¹­I½½Ñ)…¸ÀÈLÀ¹Ù…°¤¤(€€€€¡…ÑÕ…±½ÉÉ•Ñ•‘AÉ½™¥±•½…ÉÍ•ÉÍ)…¸ÀÈ¹…Õ•MÑ•À@¤¹Ñ½1¥ÍÐmÀ¹Ù…±t(€€€€¡™Õ¸”¡”À|ôù‰ä(€€€€€¡…Ù”¡é”õÀ¹Ù…°èõ‰äÍ¥µÁ„ÕÍ¥¹œ¡”À(€€€€€ÍÕ‰ÍÐ”(€€€€€•á…Ð=È¹¥¹È¡”¤(€Õ¹™½±…ÑÕ…±½ÉÉ•Ñ•‘ÕÉÉ•¹Ñ!……É5…å•É)…¸ÀÈ(€‘Í¥µÀ½¹±ä(€ÉÜm¡=ÕÐ±¡It((¼´´1½…±A…¥È‘•Ñ•Ñ½È¥Ìˆµ½¹±ä€¡•µÁÑä¹Õµ•É¥…°™¥¹”ÁÉ½™¥±”)±¥ÍÐ¤ìÑ¡”Í…µ”É…´°É•™•É•¹”™±…ÐÉ…´…¹X…É”™¥á•¸)±°±½¹œ‘•Ñ•Éµ¥¹…¹ÐÉ•½É‘Ì…É”…±Í¼•á…Ñ±äèµ¥¹‘•Á•¹‘•¹Ð¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••Ñ1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤¡Àé­••À¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤è(€€€±•Ðèõ…ÑÕ…±áÁ±¥¥ÑM…µ•Q…‰±•±…ÑÉ…µ)…¸ÀÈL¹Ñ•µÁ±…Ñ”XPØÕÐÈ‘¡…ÉÐ™É½é•¸ƒ>™É½é•¸(€€€…ÑÕ…±½ÉÉ•Ñ•‘ÕÉÉ•¹Ñ•Ñ5…å•É)…¸ÀÈLXÍ¥Ñ•ÌÈ€¡>…¹¡½Èƒ>¤ƒ>=ÕÐ(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1¥¹­AÉ½™¥±•	…Í•)…¸ÀÈ€ ¹‘•Ñ•Éµ¥¹…¹ÐÀ¤¤€¡…ÑÕ…±=ÕÑ•ÉI…‘¥ÕÌ1½ÕÐ‘=ÕÐÈØ¤Àèô(€€€…ÑÕ…±½ÉÉ•Ñ•‘ÕÉÉ•¹Ñ•Ñ5…å•É)…¸ÀÈLXÍ¥Ñ•ÌÈ€¡>…¹¡½Èƒ>¤ƒ>=ÕÐ(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1¥¹­AÉ½™¥±•	…Í•)…¸ÀÈ€ ¹‘•Ñ•Éµ¥¹…¹ÐÀ¤¤€¡…ÑÕ…±=ÕÑ•ÉI…‘¥ÕÌ1½ÕÐ‘=ÕÐÈØ¤Àèœèõ‰ä(€…Í•ÌÀÝ¥Ñ (€ðµ¬À¡Àôø(€€€…Í•ÌÀ€ðìøÍ¥µÀm…ÑÕ…±½ÉÉ•Ñ•‘ÕÉÉ•¹Ñ•Ñ5…å•É)…¸ÀÈ±…ÑÕ…±½ÉÉ•Ñ•‘M¡½ÉÑAÉ½™¥±•)…¸ÀÉt()±½…°¹½Ñ…Ñ¥½¸€‰5…ÍÑ•É•™…Õ±Ñ½É”ˆôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•™…Õ±Ñ½É•)…¸ÀÈ(€€¡LèõL¤¡XèõX¤¡PèõP¤¡ØèõØ¤¡E½ÁäèõE½Áä¤¡ÕÐèõÕÐ¤¡Í¥Ñ•ÌèõÍ¥Ñ•Ì¤¡ÈèõÈ¤(€€¡…á¥…±•½‘”èõ…á¥…±•½‘”¤¡µ•µ‰•Èèõµ•µ‰•È¤¡‘•½‘”èõ‘•½‘”¤£:Ñè÷:Ñ¤£:ÑDè÷:ÑD¤¡¸èõ¸¤(€€¡…¹¡½ÉÍQ…œèõ…¹¡½ÉÍQ…œ¤¡½Ù•É•èõ½Ù•É•¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••™…Õ±Ñ½É•)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡Äé<¤¡Àé…ÑÕ…±=±‘=ÁÑ¥½¹…±•™…Õ±ÑI½ÍÑ•ÈÐÌÈ=¤¡¡Ðé±½‰…±Q¥­•Ð¹Ù…°Äô¹‘•™…Õ±ÐÀ¤(€€€€¡¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÇŠ"#>¹µ•µ‰•ÉÌ¤è(€€€€¡5…ÍÑ•É•™…Õ±Ñ½É”À¹Ù…°¤¹É…ßŠ*…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÌƒŠ"œ(€€€€¡5…ÍÑ•É•™…Õ±Ñ½É”À¹Ù…°¤¹ëŠ*…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•™…Õ±Ñ½É•½¹Ñ…¥¹Í)…¸ÀÈ(€€€€¡LèõL¤¡XèõX¤¡PèõP¤¡ØèõØ¤¡E½ÁäèõE½Áä¤¡ÕÐèõÕÐ¤¡Í¥Ñ•ÌèõÍ¥Ñ•Ì¤¡ÈèõÈ¤(€€€€¡…á¥…±•½‘”èõ…á¥…±•½‘”¤¡µ•µ‰•Èèõµ•µ‰•È¤¡‘•½‘”èõ‘•½‘”¤£:Ñè÷:Ñ¤£:ÑDè÷:ÑD¤¡¸èõ¸¤(€€€€¡…¹¡½ÉÍQ…œèõ…¹¡½ÉÍQ…œ¤¡½Ù•É•èõ½Ù•É•¤¡±…ˆèõ±½‰…±1…ˆ¤¡ÍÑ…•ÌèõÍÑ…•Ì¤¡Á½ÐèõÁ½Ð¤¡•áÑÉ„èõ±½‰…±áÑÉ„¤À(€¡…Ù”¡Èè¡5…ÍÑ•É•™…Õ±Ñ½É”À¹Ù…°¤¹É…ßŠ*¡5…ÍÑ•É=ÁÑ¥½¹…±	…Í”Ä¹Ù…°¤¹É…Üèõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±=ÁÑ¥½¹…±A…­•Ñ)…¸ÀÈ(€€€ÉÜm‘¥™}Á½ÌÄ¹ÁÉ½Á•ÉÑä±¡Ñt(€€€ÍÁ±¥Ð(€€€ƒ
+Ü•á…Ð¡À¸Ä¹ÑÉ…¹Ì¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}±•™Ð(€€€ƒ
+Ü•á…Ð¡À¸Ä(€¡…Ù”¡èè¡5…ÍÑ•É•™…Õ±Ñ½É”À¹Ù…°¤¹ëŠ*¡5…ÍÑ•É=ÁÑ¥½¹…±	…Í”Ä¹Ù…°¤¹èèõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±=ÁÑ¥½¹…±A…­•Ñ)…¸ÀÈ(€€€ÉÜm‘¥™}Á½ÌÄ¹ÁÉ½Á•ÉÑä±¡Ñt(€€€ÍÁ±¥Ð(€€€ƒ
+Ü•á…Ð¡À¸È¹ÑÉ…¹Ì¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}±•™Ð(€€€ƒ
+Ü•á…Ð¡À¸È(€¡…Ù”¡É…Üè¡5…ÍÑ•É=ÁÑ¥½¹…±	…Í”Ä¹Ù…°¤¹É…ßŠ*¡5…ÍÑ•É=ÁÑ¥½¹…°Ä¹Ù…°¤¹É…Üèõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=ÁÑ¥½¹…±]¥Ñ¡)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å=™=ÁÑ¥½¹…±)…¸ÀÈ(€€€ÉÜm‘¥™}Á½ÌÄ¹ÁÉ½Á•ÉÑä±¡Ñt(€€€Í¥µÀ½¹±äm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å=™Q¥­•Ñ)…¸ÀÉt(€€€ÉÜm‘¥™}Á½ÌÄ¹ÁÉ½Á•ÉÑä±¡Ñt(€€€•á…Ð¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}±•™Ð(€•á…ÐƒŠ~¡¡È¹ÑÉ…¹Ì€¡¡É…Ü¹ÑÉ…¹Ì€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=ÁÑ¥½¹…±I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÌÄ¡¬¤¤°(€€€¡è¹ÑÉ…¹Ì€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=ÁÑ¥½¹…±	…Í•iMÕ‰)…¸ÀÈÄ¹Ù…°¤¹ÑÉ…¹Ì(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=ÁÑ¥½¹…±i)…¸ÀÈ…¹¡½Èƒ>±ÌÄ¡¬¤§Š~¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••™…Õ±ÑAÉ½™¥±•1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡Äé<¤¡Àé…ÑÕ…±=±‘=ÁÑ¥½¹…±•™…Õ±ÑI½ÍÑ•ÈÐÌÈ=¤¡¡Ðé±½‰…±Q¥­•Ð¹Ù…°Äô¹‘•™…Õ±ÐÀ¤(€€€€¡¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÇŠ"#>¹µ•µ‰•ÉÌ¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤è(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉY…±Õ•Í)…¸ÀÈ…¹¡½Èƒ>¤¹ÁÉ½™¥±”èÀ¹Ù…°ô(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉY…±Õ•Í)…¸ÀÈ…¹¡½Èƒ>¤¹ÁÉ½™¥±”èœÀ¹Ù…°èõ‰ä(€±•Ðèõ>…¹¡½Èƒ>(€±•Ð`èõ…ÑÕ…±áÁ±¥¥ÑÉ•Í¡=Ý¹•É5½Ù¥¹%¹ÁÕÑ)…¸ÀÈ(€±•ÐÁÈèõÀ¹Ù…°(€¡…Ù”¡Äèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••™…Õ±Ñ½É•)…¸ÀÈ…¹¡½Èƒ>±ÌÄÀ¡Ð¡¬(€¡…Ù”¡I…ÜëŠ" —Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ì°(€€€€€¹É…Ý9…Ñ¥Ù”è”õ¹É…Ý9…Ñ¥Ù”èœ”èô(€€€™Õ¸”¡”ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ”¡”(€¡…¹”…ÑÕ…±=±‘=Ý¹•ÉAÉ½™¥±•Y…±Õ”ÐÌÈ€¡`è…ÑÕ…±¥ÉÍÑ%‘•¹Ñ¥Ñå¡…¹¹•°ÐÌÈ¤(€€€€€ƒ>½Ý¹•ÈÉ¡¼ƒ:Ð\¡…ÉÐM˜M¸½Ù•É•€¡…ÑÕ…±=±‘%¹½µ¥¹±…	…ÐÌÈ€¡¹É…Ý9…Ñ¥Ù”è¤Ø¹Ð¤(€€€€€€¡…ÑÕ…±Ñ¥Ù•1¥¹¬Í¥Ñ•Ì¹…Õ•MÑ•À¹0ÈQÉ•”¤€¡…ÑÕ…±=±‘=ÕÁ¥•‘!•±‘A¡åÍ¥…±I…‘¥ÕÌÐÌÈè¤ÁÈ€ô(€€€€€…ÑÕ…±=±‘=Ý¹•ÉAÉ½™¥±•Y…±Õ”ÐÌÈ€¡`èœ…ÑÕ…±¥ÉÍÑ%‘•¹Ñ¥Ñå¡…¹¹•°ÐÌÈ¤(€€€€€ƒ>½Ý¹•ÈÉ¡¼ƒ:Ð\¡…ÉÐM˜M¸½Ù•É•€¡…ÑÕ…±=±‘%¹½µ¥¹±…	…ÐÌÈ€¡¹É…Ý9…Ñ¥Ù”èœ¤Ø¹Ð¤(€€€€€€¡…ÑÕ…±Ñ¥Ù•1¥¹¬Í¥Ñ•Ì¹…Õ•MÑ•À¹0ÈQÉ•”¤€¡…ÑÕ…±=±‘=ÕÁ¥•‘!•±‘A¡åÍ¥…±I…‘¥ÕÌÐÌÈèœ¤ÁÈ(€…ÁÁ±ä…ÑÕ…±5…¹‘…Ñ½ÉåAÉ½™¥±•I•Á±…å)…¸ÀÈ(€ƒ
+ÜÉ™°(€ƒ
+Ü¥¹ÑÉ¼˜¡˜(€€€¡…Ù”¡ÁÈéÀ¹Ù…°ô|èõ‰äÍ¥µÁ„mÁÉtÕÍ¥¹œ¡˜(€€€ÉÜm¡ÁÉt…Ð¡Ä(€€€€´´`¥‘•¹Ñ¥Ñäµ¡…¹¹•°Á¡åÍ¥…°É…ÜÉ½ÕÀ°±¥Ñ•É…°É•¥ÍÑ•É•™…”¸(€€€¡…¹”Á±…ÅÕ•ÑÑ•É½ÕÀ€¡…ÑÕ…±=±‘=É‘¥¹…ÉåM¥¹•‘9…Ñ¥Ù•¥•±ÐÌÈ8¹ÕÑ€¡¹É…Ý9…Ñ¥Ù”è¤(€€€€€…ÑÕ…±¥ÉÍÑ%‘•¹Ñ¥Ñå¡…¹¹•°ÐÌÈ¤˜¸Ä€¡½É‘•É•‘…•á¥Ì˜¸È€À¤€¡½É‘•É•‘…•á¥Ì˜¸È€Ä¤ô(€€€€€Á±…ÅÕ•ÑÑ•É½ÕÀ€¡…ÑÕ…±=±‘=É‘¥¹…ÉåM¥¹•‘9…Ñ¥Ù•¥•±ÐÌÈ8¹ÕÑ€¡¹É…Ý9…Ñ¥Ù”èœ¤(€€€€€…ÑÕ…±¥ÉÍÑ%‘•¹Ñ¥Ñå¡…¹¹•°ÐÌÈ¤˜¸Ä€¡½É‘•É•‘…•á¥Ì˜¸È€À¤€¡½É‘•É•‘…•á¥Ì˜¸È€Ä¤(€€€ÉÜm…ÑÕ…±=±‘=É‘¥¹…ÉåM¥¹•‘9…Ñ¥Ù•¥•±‘%‘•¹Ñ¥ÑäÐÌÈ±…ÑÕ…±=±‘=É‘¥¹…ÉåM¥¹•‘9…Ñ¥Ù•¥•±‘%‘•¹Ñ¥ÑäÐÌÉt(€€€¡…Ù”¡ÈëŠ"³Š"!É…Ý…•A¡åÍ¥…±I•…‘ÌÐÌÈ€¡˜¸Ä±½É‘•É•‘…•á¥Ì˜¸È€À±½É‘•É•‘…•á¥Ì˜¸È€Ä¤°(€€€€€€€¹É…Ý9…Ñ¥Ù”è°õ¹É…Ý9…Ñ¥Ù”èœ°èõ™Õ¸°¡°ôù¡I…Ü°€¡¡Ä¸Ä¡°¤(€€€Õ¹™½±Á±…ÅÕ•ÑÑ•É½ÕÀ(€€€ÉÜm¡È|€¡‰äÍ¥µÀmÉ…Ý…•A¡åÍ¥…±I•…‘ÌÐÌÉt¤±¡È|€¡‰äÍ¥µÀmÉ…Ý…•A¡åÍ¥…±I•…‘ÌÐÌÉt¤°(€€€€€¡È|€¡‰äÍ¥µÀmÉ…Ý…•A¡åÍ¥…±I•…‘ÌÐÌÉt¤±¡È|€¡‰äÍ¥µÀmÉ…Ý…•A¡åÍ¥…±I•…‘ÌÐÌÉt¥t(€ƒ
+Ü¥¹ÑÉ¼ˆÀ¡ˆÀ(€€€¡…Ù”¡ÁÈéÀ¹Ù…°ô|èõ‰äÍ¥µÁ„mÁÉtÕÍ¥¹œ¡ˆÀ(€€€ÉÜm¡ÁÉt…Ð¡Ä(€€€¡…Ù”¡ÈëŠ"³Š"!É…Ý	½¹‘½µÁ±•Ñ•I•…‘ÌÐÌÈˆÀ±¹É…Ý9…Ñ¥Ù”è°õ¹É…Ý9…Ñ¥Ù”èœ°èô(€€€€€™Õ¸°¡°ôù¡I…Ü°€¡¡Ä¸Ä¡°¤(€€€¡…Ù”¡DéÉ…ÝAÉ•‘¥Ñ½ÈÐÌÈ€¡¹É…Ý9…Ñ¥Ù”è¤„ˆ£:ÐˆÀô(€€€€€€€É…ÝAÉ•‘¥Ñ½ÈÐÌÈ€¡¹É…Ý9…Ñ¥Ù”èœ¤„ˆ£:ÐˆÀèô(€€€€€€¡É…Ý	½¹‘¹‘1¥­•±¥¡½½‘I•…‘ÄÐÌÈ€¡¹É…Ý9…Ñ¥Ù”è¤€¡¹É…Ý9…Ñ¥Ù”èœ¤„ˆ£:ÐˆÀ¡È¤¸Ä(€€€¡…¹”…ÑÕ…±=±‘=É‘¥¹…ÉåM¥¹•‘9…Ñ¥Ù•¥•±ÐÌÈ4¹ÕÑX…ÑÕ…±¥ÉÍÑ%‘•¹Ñ¥Ñå¡…¹¹•°ÐÌÈˆÀ€¨(€€€€€€¡…ÑÕ…±=±‘=É‘¥¹…ÉåM¥¹•‘9…Ñ¥Ù•¥•±ÐÌÈ4¹ÕÑ€¡É…ÝAÉ•‘¥Ñ½ÈÐÌÈ€¡¹É…Ý9…Ñ¥Ù”è¤„ˆ£:Ð¤(€€€€€€€…ÑÕ…±¥ÉÍÑ%‘•¹Ñ¥Ñå¡…¹¹•°ÐÌÈˆÀ§Šï
+äô(€€€€€…ÑÕ…±=±‘=É‘¥¹…ÉåM¥¹•‘9…Ñ¥Ù•¥•±ÐÌÈ4¹ÕÑX…ÑÕ…±¥ÉÍÑ%‘•¹Ñ¥Ñå¡…¹¹•°ÐÌÈˆÀ€¨(€€€€€€¡…ÑÕ…±=±‘=É‘¥¹…ÉåM¥¹•‘9…Ñ¥Ù•¥•±ÐÌÈ4¹ÕÑ€¡É…ÝAÉ•‘¥Ñ½ÈÐÌÈ€¡¹É…Ý9…Ñ¥Ù”èœ¤„ˆ£:Ð¤(€€€€€€€…ÑÕ…±¥ÉÍÑ%‘•¹Ñ¥Ñå¡…¹¹•°ÐÌÈˆÀ§Šï
+ä(€€€Í¥µÀ½¹±äm…ÑÕ…±=±‘=É‘¥¹…ÉåM¥¹•‘9…Ñ¥Ù•¥•±‘%‘•¹Ñ¥ÑäÐÌÈ±¡Et(€ƒ
+Ü¥¹ÑÉ¼à¡à¡½Ù•É•(€€€¡…Ù”¡ÁÈéÀ¹Ù…°ô|èõ‰äÍ¥µÁ„mÁÉtÕÍ¥¹œ¡à(€€€ÉÜm¡ÁÉt…Ð¡Ä(€€€•á…Ð…ÑÕ…±=±‘%¹½µ¥¹±…½µÁ±•Ñ•I•…‘ÄÐÌÈ€¡¹É…Ý9…Ñ¥Ù”è¤€¡¹É…Ý9…Ñ¥Ù”èœ¤Ø¹Ðà(€€€€€€¡™Õ¸°¡°ôù¡I…Ü°€¡¡Ä¸Ä¡°¤¤(€ƒ
+Ü¥¹ÑÉ¼”¡”¡…Ð(€€€¡…Ù”¡ÁÈéÀ¹Ù…°ô|èõ‰äÍ¥µÁ„mÁÉtÕÍ¥¹œ¡”(€€€ÉÜm¡ÁÉt…Ð¡Ä(€€€±•ÐÄé1¥¹¬8¹Ù…³]¥¸€Ìèô¡”°À¤(€€€¡…Ù”¡ÅéÇŠ"!…ÑÕ…±=±‘=É‘¥¹…ÉåÑ¥Ù•½±ÌÐÌÈ84¹…Õ•MÑ•À¹0Í¥Ñ•ÌÈQÉ•”èõ‰ä(€€€€€Í¥µÀm…ÑÕ…±=±‘=É‘¥¹…ÉåÑ¥Ù•½±ÌÐÌÈ±Ä±¡…Ñt(€€€±•Ð¤éÐè÷Š~¡Ä±¡ÅŠ~¤(€€€¡…Ù”¡¤é§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€€€€€…ÁÁ±ä¡Ä¸È(€€€€€€´´•™…Õ±Ð½½É‘¥¹…Ñ”±¥¹¬¥Ìí•ôì•á…ÐÁ¡åÍ¥…°ÕÍ•(€€€€€€´´ÁÉ•¥µ…”¥¹±Õ‘•Ì•Ù•Éä•¹Õ¥¹”…Ñ¥Ù”½±½È¸(€€€€€Í¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•™…Õ±Ñ½É•)…¸ÀÈ±…ÑÕ…±=±‘ÕÉÉ•¹Ñ•™…Õ±Ñ½½É‘¥¹…Ñ•1¥¹¬ÐÌÈ°(€€€€€€€…ÑÕ…±=±‘ÕÉÉ•¹ÑA¡åÍ¥…±½½É‘¥¹…Ñ•UÍ•ÐÌÈ±…ÑÕ…±=±‘UÍ•‘½½É‘¥¹…Ñ•Í}µ•´ÐÌÈ±¤±Åt(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!•±‘I…‘¥ÕÍI…Ý=Éi1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ”(€€€€€€¡=È¹¥¹ÈƒŠ~¡¤±¡¤±É™³Š~¤¤(€ƒ
+Ü¥¹ÑÉ¼”¡”¡…Ð(€€€¡…Ù”¡ÁÈéÀ¹Ù…°ô|èõ‰äÍ¥µÁ„mÁÉtÕÍ¥¹œ¡”(€€€ÉÜm¡ÁÉt…Ð¡Ä(€€€±•ÐÄé1¥¹¬8¹Ù…³]¥¸€Ìèô¡”°À¤(€€€¡…Ù”¡ÅéÇŠ"!…ÑÕ…±=±‘=É‘¥¹…ÉåÑ¥Ù•½±ÌÐÌÈ84¹…Õ•MÑ•À¹0Í¥Ñ•ÌÈQÉ•”èõ‰ä(€€€€€Í¥µÀm…ÑÕ…±=±‘=É‘¥¹…ÉåÑ¥Ù•½±ÌÐÌÈ±Ä±¡…Ñt(€€€±•Ð¤éÐè÷Š~¡Ä±¡ÅŠ~¤(€€€¡…Ù”¡¤é§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€€€€€…ÁÁ±ä¡Ä¸È(€€€€€Í¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•™…Õ±Ñ½É•)…¸ÀÈ±…ÑÕ…±=±‘ÕÉÉ•¹Ñ•™…Õ±Ñ½½É‘¥¹…Ñ•1¥¹¬ÐÌÈ°(€€€€€€€…ÑÕ…±=±‘ÕÉÉ•¹ÑA¡åÍ¥…±½½É‘¥¹…Ñ•UÍ•ÐÌÈ±…ÑÕ…±=±‘UÍ•‘½½É‘¥¹…Ñ•Í}µ•´ÐÌÈ±¤±Åt(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!•±‘I…‘¥ÕÍI…Ý=Éi1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ”(€€€€€€¡=È¹¥¹ÈƒŠ~¡¤±¡¤±É™³Š~¤¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••™…Õ±Ñ1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡Äé<¤¡Àé…ÑÕ…±=±‘=ÁÑ¥½¹…±•™…Õ±ÑI½ÍÑ•ÈÐÌÈ=¤¡¡Ðé±½‰…±Q¥­•Ð¹Ù…°Äô¹‘•™…Õ±ÐÀ¤(€€€€¡¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÇŠ"#>¹µ•µ‰•ÉÌ¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤è(€€€…ÑÕ…±½ÉÉ•Ñ•‘ÕÉÉ•¹Ñ•™…Õ±Ñ5…å•É)…¸ÀÈLXPØE½ÁäÕÐÍ¥Ñ•ÌÈ€¡>…¹¡½Èƒ>¤(€€€€€…¹¡½ÉÍQ…œ½Ù•É•€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉY…±Õ•Í)…¸ÀÈ…¹¡½Èƒ>¤(€€€€€ƒ>½Ý¹•È¡…ÉÐ€¡™Õ¸|ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•™…Õ±Ñ!…É‘I…Ý)…¸ÀÈÀ¤Àèô(€€€…ÑÕ…±½ÉÉ•Ñ•‘ÕÉÉ•¹Ñ•™…Õ±Ñ5…å•É)…¸ÀÈLXPØE½ÁäÕÐÍ¥Ñ•ÌÈ€¡>…¹¡½Èƒ>¤(€€€€€…¹¡½ÉÍQ…œ½Ù•É•€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉY…±Õ•Í)…¸ÀÈ…¹¡½Èƒ>¤(€€€€€ƒ>½Ý¹•È¡…ÉÐ€¡™Õ¸|ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•™…Õ±Ñ!…É‘I…Ý)…¸ÀÈÀ¤Àèœèõ‰ä(€±•Ðèõ>…¹¡½Èƒ>(€±•ÐHèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•™…Õ±Ñ!…É‘I…Ý)…¸ÀÈÀ(€¡…Ù”¡Äèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••™…Õ±Ñ½É•)…¸ÀÈ…¹¡½Èƒ>±ÌÄÀ¡Ð¡¬(€¡…Ù”¡HéKŠ*…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ìèõ¡Ä¸Ä(€¡…Ù”¡ é…ÑÕ…±½ÉÉ•Ñ•‘!…É‘I•…‘AÉ½™¥±•)…¸ÀÈƒ>½Ý¹•È¡…ÉÐØ¹Ð…Ñ¥Ù•5…ÍÑ•ÈHèô(€€€€€…ÑÕ…±½ÉÉ•Ñ•‘!…É‘I•…‘AÉ½™¥±•)…¸ÀÈƒ>½Ý¹•È¡…ÉÐØ¹Ð…Ñ¥Ù•5…ÍÑ•ÈHèœèõ‰ä(€€€Õ¹™½±…ÑÕ…±½ÉÉ•Ñ•‘!…É‘I•…‘AÉ½™¥±•)…¸ÀÈ…ÑÕ…±½ÉÉ•Ñ•‘!…É‘1¥¹­AÉ½™¥±•)…¸ÀÈ(€€€…ÁÁ±ä¥¹Í•Ð¹ÁÉ½‘}½¹ÈÉ™°(€€€¥¹ÑÉ¼”¡”(€€€•á…Ð½¹ÉÉœ€¡Íµ…±±AÉ½™¥±”ƒ>½Ý¹•È€ È¨¡¡…ÉÐ©Ø¹Ð¤¤¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!•±‘I…‘¥ÕÍ1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ”(€€€€€€€€¡¡H€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡”¤¸Ä¤¤(€Õ¹™½±…ÑÕ…±½ÉÉ•Ñ•‘ÕÉÉ•¹Ñ•™…Õ±Ñ5…å•É)…¸ÀÈ…ÑÕ…±=±‘=ÁÑ¥½¹…±•™…Õ±ÑY…±Õ”ÐÌÈ(€ÉÜm¡ ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••™…Õ±ÑAÉ½™¥±•1½…±)…¸ÀÈ…¹¡½Èƒ>±ÌÄÀ¡Ð¡¬èèœ¡t()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•¥¹•Q…¥±I…Ý)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡Äé<¤¡Àé#]]E¤¡¡Ðé±½‰…±Q¥­•Ð¹Ù…°Äô¹™¥¹•Q…¥°À¤(€€€€¡¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÇŠ"#>¹µ•µ‰•ÉÌ¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥¹•Q…¥±!…É‘I…Ý)…¸ÀÈÃŠ*…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€¡…Ù” Àé…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥¹•Q…¥±!…É‘I…Ý)…¸ÀÈÃŠ*¡5…ÍÑ•É=ÁÑ¥½¹…°Ä¹Ù…°¤¹É…Üèõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=ÁÑ¥½¹…±]¥Ñ¡)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å=™=ÁÑ¥½¹…±)…¸ÀÈ(€€€ÉÜm‘¥™}Á½ÌÄ¹ÁÉ½Á•ÉÑä±¡Ñt(€€€Í¥µÀ½¹±äm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å=™Q¥­•Ñ)…¸ÀÉt(€€€ÉÜm‘¥™}Á½ÌÄ¹ÁÉ½Á•ÉÑä±¡Ñt(€€€…ÁÁ±ä¥¹Í•Ð¹MÕ‰Í•Ð¹ÑÉ…¹Ì|¥¹Í•Ð¹ÍÕ‰Í•Ñ}Õ¹¥½¹}É¥¡Ð(€€€Í¥µÁ„m…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É!…É‘A…­•Ñ)…¸ÀÉtÕÍ¥¹œ(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM¡½ÉÑAÉ½™¥±•	…Í•I…Ý5½¹½)…¸ÀÈ(€€€€€€€€¡íÉ…Üèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥¹•Q…¥±!…É‘I…Ý)…¸ÀÈÀ°(€€€€€€€€€½±Õµ¹Ìèô¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥¹•Q…¥±!…É‘I…Ý)…¸ÀÈÀ¤¹ÁÉ½‘ÕÐ¥¹Í•Ð¹Õ¹¥Ø°(€€€€€€€€€èèõ…ÑÕ…±=±‘ÕÉÉ•¹ÑA¡åÍ¥…±½½É‘¥¹…Ñ•UÍ•ÐÌÈÝ5…ÍÑ•È€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥¹•Q…¥±!…É‘I…Ý)…¸ÀÈÀ¥ôéA…­•Ð¤(€•á…Ð À¹ÑÉ…¹Ì€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=ÁÑ¥½¹…±I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÌÄ¡¬¤((¼´´1¥Ñ•É…°Í¥¹••±°µÁ…¥ÈÉ•…¥¹±Õ‘•Ì…±°½É¥¥¹…°Í•±•Ñ½È)ÅÕ•É¥•Ì…¹‰½Ñ Ñ…É•ÐÁ…Ñ¡Ì¸9¼¹•Ü±½¹œµÁ…Ñ ½•™™¥¥•¹Ð¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•¥¹•Q…¥±1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡Äé<¤¡Àé#]]E¤¡¡Ðé±½‰…±Q¥­•Ð¹Ù…°Äô¹™¥¹•Q…¥°À¤(€€€€¡¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÇŠ"#>¹µ•µ‰•ÉÌ¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤è(€€€…ÑÕ…±½ÉÉ•Ñ•‘ÕÉÉ•¹Ñ¥¹•Q…¥±5…å•É)…¸ÀÈLØÕÐÍ¥Ñ•ÌÈ€¡>…¹¡½Èƒ>¤(€€€€€ƒ>½Ý¹•È¡…ÉÐƒ:È€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥¹•Q…¥±!…É‘I…Ý)…¸ÀÈÀ¤Àèô(€€€…ÑÕ…±½ÉÉ•Ñ•‘ÕÉÉ•¹Ñ¥¹•Q…¥±5…å•É)…¸ÀÈLØÕÐÍ¥Ñ•ÌÈ€¡>…¹¡½Èƒ>¤(€€€€€ƒ>½Ý¹•È¡…ÉÐƒ:È€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥¹•Q…¥±!…É‘I…Ý)…¸ÀÈÀ¤Àèœèõ‰ä(€±•Ðèõ>…¹¡½Èƒ>(€±•ÐHèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥¹•Q…¥±!…É‘I…Ý)…¸ÀÈÀ(€¡…Ù”¡É…Üèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•¥¹•Q…¥±I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÌÄÀ¡Ð¡¬(€¡…Ù”¡ é…ÑÕ…±½ÉÉ•Ñ•‘!…É‘I•…‘AÉ½™¥±•)…¸ÀÈƒ>½Ý¹•È¡…ÉÐØ¹Ð…Ñ¥Ù•5…ÍÑ•ÈHèô(€€€€€…ÑÕ…±½ÉÉ•Ñ•‘!…É‘I•…‘AÉ½™¥±•)…¸ÀÈƒ>½Ý¹•È¡…ÉÐØ¹Ð…Ñ¥Ù•5…ÍÑ•ÈHèœèõ‰ä(€€€Õ¹™½±…ÑÕ…±½ÉÉ•Ñ•‘!…É‘I•…‘AÉ½™¥±•)…¸ÀÈ…ÑÕ…±½ÉÉ•Ñ•‘!…É‘1¥¹­AÉ½™¥±•)…¸ÀÈ…ÑÕ…±=±‘=¹•UÍ•‘1¥¹­I…‘¥ÕÌÐÌÈ(€€€…ÁÁ±ä¥¹Í•Ð¹ÁÉ½‘}½¹ÈÉ™°(€€€¥¹ÑÉ¼”¡”(€€€•á…Ð½¹ÉÉœ€¡Íµ…±±AÉ½™¥±”ƒ>½Ý¹•È€ È¨¡¡…ÉÐ©Ø¹Ð¤¤¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!•±‘I…‘¥ÕÍ1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ”(€€€€€€€€¡¡É…Ü€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡”¤¸Ä¤¤(€±•Ð˜èõÉ•ÍÑÉ¥ÑÑÕ…±I•…±5½µ•¹ÑÕ´(€€€€¡…ÑÕ…±±±Måµ‰½°€¡…ÑÕ…±=±‘¥…½¹…±!¥ÍÑ½ÉäÐÌÈ¹…Õ•!Ì¤¹É½Ü»>™¥¹”¹É½Ü¹‘™¥¹”¹É½Ü¹™¥¹•I½½Ð¤(€¡…Ù”¡”é…ÑÕ…±=±‘9…Ñ¥Ù•±±A…¥ÈÐÌÈ˜€¡…ÑÕ…±=±‘=É‘¥¹…ÉåM¥¹•‘9…Ñ¥Ù•¥•±ÐÌÈ8¹ÕÑ€¡¹É…Ý9…Ñ¥Ù”è¤À¸Ä¤(€€€€€Ø¹ÐØ¹ÉÍ•°À¸È¸ÄÀ¸È¸È¹Ù…°¸ÄÀ¸È¸È¹Ù…°¸Èô(€€€…ÑÕ…±=±‘9…Ñ¥Ù•±±A…¥ÈÐÌÈ˜€¡…ÑÕ…±=±‘=É‘¥¹…ÉåM¥¹•‘9…Ñ¥Ù•¥•±ÐÌÈ8¹ÕÑ€¡¹É…Ý9…Ñ¥Ù”èœ¤À¸Ä¤(€€€€€Ø¹ÐØ¹ÉÍ•°À¸È¸ÄÀ¸È¸È¹Ù…°¸ÄÀ¸È¸È¹Ù…°¸Èèõ‰ä(€€€…ÁÁ±ä…ÑÕ…±=±‘9…Ñ¥Ù•±±A…¥ÉI•…‘ÄÐÌÈ(€€€¥¹ÑÉ¼”¡”(€€€ÉÜm…ÑÕ…±=±‘9…Ñ¥Ù•M¥¹•‘MÑ½É•‘Y…±Õ”ÐÌÈ±…ÑÕ…±=±‘9…Ñ¥Ù•M¥¹•‘MÑ½É•‘Y…±Õ”ÐÌÉt(€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ |(€€€€€€¡¡É…Ü€¡¥¹Í•Ð¹µ•µ}¥µ…”¹µÁÈƒŠ~¡”±¡”±É™³Š~¤¤¥t(€Õ¹™½±…ÑÕ…±½ÉÉ•Ñ•‘ÕÉÉ•¹Ñ¥¹•Q…¥±5…å•É)…¸ÀÈ(€ÉÜm¡ ±¡•t((¼´´±°Q8½É¥¥¹…°¹½¹É…Ñ¥¼ÕÉÉ•¹Ð™…µ¥±¥•Ì½¸Ñ¡”Ù•Éä)Í…µ”ÑÉÕ”É•Í½±Ù•ÑÉ…”¸Q¡”É…Ñ¥¼É½±”¥ÌÕ¹¥Ð¡•É”€¡¥ÑÌ)½É¥¥¹…°½¹”Í•Á…É…Ñ”É…Ñ¥¼ÁÉ½‘ÕÐÝ…Ì…±É•…‘äÉ•Á±…å•¤¸)=¹±äÑ¡”½±Ì½ÐÕ¹¥Ð…±¥…Ì•áÁ…¹Í¥½¹ÌÉ•µ…¥¸…Ì•áÁ±¥¥Ð)Í½ÕÉ”É••¥ÁÑÌì…±°Á¡åÍ¥…°½ÁÑ¥½¹…°™…µ¥±¥•ÌÕÍ”Ñ¡•¥È)½Ý¸…ÑÕ…°É•…½ÑåÁ”°¹¼…É‰¥ÑÉ…ÉäÕÉÉ•¹ÐÉ•Á±…ä…±±‰…¬¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•ÕÉÉ•¹Ñ5…å•É1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡Äé1½…±=ÁÐ…¹¡½Èƒ>±Ì¤¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÕÉÉ•¹Ñ5…å•É)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>=ÕÐ1½ÕÐ‘=ÕÐÄèô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÕÉÉ•¹Ñ5…å•É)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>=ÕÐ1½ÕÐ‘=ÕÐÄèœèõ‰ä(€±…ÍÍ¥…°(€±•ÐÅèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=ÁÑ¥½¹…±-•å)…¸ÀÈ…¹¡½Èƒ>±ÌÄ(€¡…Ù”¡¬é…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÅŠ"#>¹µ•µ‰•ÉÌèõ‰ä(€€€ÉÜoŠA…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•‰½Õ¹‘5•µ‰•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ít(€€€•á…Ð€¡…ÑÕ…±=±‘…µµ…ÕÉÉ•¹Ñ=ÁÑ¥½¹…±5•´ÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<¹…Õ•MÑ•À¹0¹ÕÑ||Å¤¹µÀÄ¹ÁÉ½Á•ÉÑä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÕÉÉ•¹Ñ5…å•É)…¸ÀÈ(€‘Í¥µÀ½¹±ä(€…Í•Ì¡Ðé±½‰…±Q¥­•Ð¹Ù…°ÅÝ¥Ñ (€ð‘•™…Õ±ÐÀôù•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••™…Õ±Ñ1½…±)…¸ÀÈ…¹¡½Èƒ>±ÌÅÀ¡Ð¡¬èèœ (€ðÉ…ÝM¡½ÉÐÀôù•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…ÝM¡½ÉÑ1½…±)…¸ÀÈ…¹¡½Èƒ>±ÌÅÀ¡Ð¡¬èèœ (€ðµ•…¹M¡½ÉÐÀôù•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•5•…¹M¡½ÉÑ1½…±)…¸ÀÈ…¹¡½Èƒ>±ÌÅÀ¡Ð¡¬èèœ (€ð‘•Ñ•Éµ¥¹…¹ÐÀôù•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••Ñ1½…±)…¸ÀÈ…¹¡½Èƒ>Àèèœ(€ð¡……ÈÀôù•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!……É1½…±)…¸ÀÈ…¹¡½Èƒ>±ÌÅÀ¡Ð¡¬èèœ (€ð™¥¹•Q…¥°Àôù•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•¥¹•Q…¥±1½…±)…¸ÀÈ…¹¡½Èƒ>±ÌÅÀ¡Ð¡¬èèœ (€ð½…ÉÍ•Q…¥°ÀôùÉ™°(€ð±½½ÁÈÀÍ¡½ÉÐôø(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•±…ÍÍ1½…±)…¸ÀÈ…¹¡½Èƒ>±ÌÅ€ ¹¥¹°À¤(€€€€€€¡‰äÍ¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å=™=ÁÑ¥½¹…±)…¸ÀÈ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å=™Q¥­•Ñ)…¸ÀÈ±Å¹ÁÉ½Á•ÉÑä±¡Ñt¤(€€€€€¡¬èèœ (€ð±…ÍÍ¥…±ÌÀÍ¡½ÉÐôø(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•±…ÍÍ1½…±)…¸ÀÈ…¹¡½Èƒ>±ÌÅ€ ¹¥¹È€ ¹¥¹°À¤¤(€€€€€€¡‰äÍ¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å=™=ÁÑ¥½¹…±)…¸ÀÈ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å=™Q¥­•Ñ)…¸ÀÈ±Å¹ÁÉ½Á•ÉÑä±¡Ñt¤(€€€€€¡¬èèœ (€ð±…ÍÍ¥…±ÐÀÍ¡½ÉÐôø(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•±…ÍÍ1½…±)…¸ÀÈ…¹¡½Èƒ>±ÌÅ€ ¹¥¹È€ ¹¥¹ÈÀ¤¤(€€€€€€¡‰äÍ¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å=™=ÁÑ¥½¹…±)…¸ÀÈ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É-•å=™Q¥­•Ñ)…¸ÀÈ±Å¹ÁÉ½Á•ÉÑä±¡Ñt¤(€€€€€¡¬èèœ (€ðÉ…Ñ¥¼ÀôùÉ™°((¼´´1¥Ñ•É…°…ÑÕ…°½½½¡…É½¥¹Ñ•É¥½ÈÕ…É‘Ì…±°É•Á±…ä)•á…Ñ±ä½¸Ñ¡”Í…µ”ÑÉ…”°‰•™½É”…ÁÁ±å¥¹œÑ¡”½É¥¥¹…°)ÁÉ¥¹¥Á…°½É…Ü½½µÁ…¹¥½¸Í…±…È½•™™¥¥•¹ÑÌ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•Õ…É‘Í1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡”é½Áä¤¡¡”é—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM•±•Ñ•‘)…¸ÀÈƒ>¤è(€€€±•ÐHèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½ÐÌÈ€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤Ø¹Ð€¡H¹MÕÁÁ½ÉÐ”¤ô(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½ÐÌÈ€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”èœ¤Ø¹Ð€¡H¹MÕÁÁ½ÉÐ”§Š"œ(€€€…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>!…É€¡H¹¡…É”¤èô(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>!…É€¡H¹¡…É”¤èŸŠ"œ(€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹ÑAÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>%¹Ð€¡H¹¥¹Ð”¤èô(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹ÑAÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>%¹Ð€¡H¹¥¹Ð”¤èœèõ‰ä(€‘Í¥µÀ½¹±ä(€¡…Ù”¡Ìèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•Õ…É‘I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ì”¡”(€½¹ÍÑÉÕÑ½È(€ƒ
+Ü…ÁÁ±ä…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½‘I•…‘ÄÐÌÈ(€€€¥¹ÑÉ¼°¡°(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ °(€€€€€€¡¡Ì€¡¥¹Í•Ð¹µ•µ}Õ¹¥½¹}±•™Ð|¡°¤¤(€ƒ
+Ü½¹ÍÑÉÕÑ½È(€€€ƒ
+ÜÕ¹™½±…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈ(€€€€€…ÁÁ±ä¥¹Í•Ð¹ÁÉ½‘}½¹ÈÉ™°(€€€€€¥¹ÑÉ¼°¡°(€€€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!•±‘I…‘¥ÕÍ1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ °(€€€€€€€€¡¡Ì€¡¥¹Í•Ð¹µ•µ}Õ¹¥½¹}É¥¡Ð|¡°¤¥t(€€€ƒ
+ÜÕ¹™½±…ÑÕ…±=±‘=ÕÁ¥•‘%¹ÑAÉ½‘ÕÐÐÌÈ(€€€€€…ÁÁ±ä¥¹Í•Ð¹ÁÉ½‘}½¹ÈÉ™°(€€€€€¥¹ÑÉ¼°¡°(€€€€€¡…Ù”¡ é³Š" ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¡…É”èõ‰ä(€€€€€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±!…É‘%¹ÑÅ)…¸ÀÈ…¹¡½Èƒ>±Ì•t(€€€€€€€•á…Ð¡°(€€€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9½¥Í•I…‘¥ÕÍ1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ °(€€€€€€€€¡=È¹¥¹°€¡¡Ì€¡¥¹Í•Ð¹µ•µ}Õ¹¥½¹}É¥¡Ð|¡ ¤¤¥t((¼´´1¥Ñ•É…°,½ÕÑÍ¥‘”µ½½…¹½Ý¸¡…É™…Ñ½ÈÉ•Á±…ä½¸)¥ÑÌ…ÑÕ…°ÑÉÕ”™Õ±°É•Ñ…¥¹•É…Ü±¥ÍÐìÑ¡”…ÍÍ¥¹•	…)™±…ÌÉ•µ…¥¸Ñ¡”½É¥¥¹…°Í•±•Ñ•,Á…­¥¹œ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•-Õ…É‘Í1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡Äé,¤¡¡ÄéÇŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM•±•Ñ•‘-)…¸ÀÈƒ>¤è(€€€±•ÐHèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½ÐÌÈ€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤Ø¹Ð€¡H¹-MÕÁÁ½ÉÐÅqH¹-±…ÌÄ¤ô(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½ÐÌÈ€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”èœ¤Ø¹Ð€¡H¹-MÕÁÁ½ÉÐÅqH¹-±…ÌÄ§Š"œ(€€€…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>!…É€¡H¹-¡…ÉÄ¤èô(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈ€¡>…¹¡½Èƒ>¤ƒ>!…É€¡H¹-¡…ÉÄ¤èœèõ‰ä(€‘Í¥µÀ½¹±ä(€¡…Ù”¡Ìèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•-Õ…É‘I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÌÄ¡Ä(€½¹ÍÑÉÕÑ½È(€ƒ
+Ü…ÁÁ±ä…ÑÕ…±=±‘=ÕÁ¥•‘%¹½µ¥¹½½‘I•…‘ÄÐÌÈ(€€€¥¹ÑÉ¼°¡°(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ °(€€€€€€¡¡Ì€¡¥¹Í•Ð¹µ•µ}Õ¹¥½¹}±•™Ð|€¡¥¹Í•Ð¹µ•µ}Õ¹¥½¹}±•™Ð|¡°¤¤¤(€ƒ
+ÜÕ¹™½±…ÑÕ…±=±‘=ÕÁ¥•‘!…É‘AÉ½‘ÕÐÐÌÈ(€€€…ÁÁ±ä¥¹Í•Ð¹ÁÉ½‘}½¹ÈÉ™°(€€€¥¹ÑÉ¼°¡°(€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!•±‘I…‘¥ÕÍ1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ °(€€€€€€¡¡Ì€¡¥¹Í•Ð¹µ•µ}Õ¹¥½¹}É¥¡Ð|¡°¤¥t((¼´´á…Ð½É¥¥¹…°½É‘•É•É…É”ÁÉ•™¥à¥ÌÕ¹¡…¹•¥˜…±°)¥ÑÌÑÉÕ”Á¡åÍ¥…°µ±¥¹¬¹½¥Í”É…‘¥¤…É”¥¸Ñ¡”É•Ñ…¥¹•ÑÉ…”¸)…É±¥•ÈÁÉ•™¥àÁ½Í¥Ñ¥½¹Ì°Ñ¡”Í•±•Ñ•½É‘¥¹…°°…¹É•Á•…Ñ•)Á¡åÍ¥…°±¥¹­ÌÉ•Ñ…¥¸Ñ¡•¥È½É¥¥¹…°µÕ±Ñ¥Á±¥¥Ñ¥•Ì¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…É•=É‘¥¹…±1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡…ÉÌé1¥ÍÐ€¡1¥¹¬8¹Ù…°¤¤¡„ëŠT¤(€€€€¡¡…ÉÌëŠ"—Š"!…ÉÌ±—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±ÏŠ" (€€€€€ƒŠ"§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ì°¡Ý5…ÍÑ•È¹±½Œ¤¤¸Äõ”¤è(€€€…ÑÕ…±áÁ±¥¥ÑI…É•Y…±Õ•=É‘¥¹…±)…¸ÀÈ€¡>…¹¡½Èƒ>¤ƒ>I…É”…ÉÌ„èô(€€€€€…ÑÕ…±áÁ±¥¥ÑI…É•Y…±Õ•=É‘¥¹…±)…¸ÀÈ€¡>…¹¡½Èƒ>¤ƒ>I…É”…ÉÌ„èœèõ‰ä(€‰å}…Í•Ì¡„é„ñ…ÉÌ¹±•¹Ñ (€ƒ
+ÜÉÜm…ÑÕ…±áÁ±¥¥ÑI…É•Y…±Õ•=É‘¥¹…±á…Ñ)…¸ÀÈ||…ÉÌƒŠ~¡„±¡‡Š~¤°(€€€€€…ÑÕ…±áÁ±¥¥ÑI…É•Y…±Õ•=É‘¥¹…±á…Ñ)…¸ÀÈ||…ÉÌƒŠ~¡„±¡‡Š~¥t(€€€¡…Ù”¡ÈëŠ"³Š"!…ÉÌ±…ÑÕ…±áÁ±¥¥ÑA¡åÍ¥…±I…É•AÉ½™¥±•)…¸ÀÈ€¡>…¹¡½Èƒ>¤ƒ>I…É”è°ô(€€€€€€€…ÑÕ…±áÁ±¥¥ÑA¡åÍ¥…±I…É•AÉ½™¥±•)…¸ÀÈ€¡>…¹¡½Èƒ>¤ƒ>I…É”èœ°èõ‰ä(€€€€€¥¹ÑÉ¼°¡°(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑA¡åÍ¥…±I…É•AÉ½™¥±•)…¸ÀÈ(€€€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9½¥Í•I…‘¥ÕÍ1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ °€¡¡…ÉÌ°¡°¥t(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑI…É•Y…±Õ•)…¸ÀÈ(€€€ÉÜm¡È|€¡1¥ÍÐ¹•Ñ}µ•´||¥t(€€€¡…Ù”¡´è¡…ÉÌ¹Ñ…­”„¤¹µ…À€¡…ÑÕ…±áÁ±¥¥ÑA¡åÍ¥…±I…É•AÉ½™¥±•)…¸ÀÈ€¡>…¹¡½Èƒ>¤ƒ>I…É”è¤ô(€€€€€€€€¡…ÉÌ¹Ñ…­”„¤¹µ…À€¡…ÑÕ…±áÁ±¥¥ÑA¡åÍ¥…±I…É•AÉ½™¥±•)…¸ÀÈ€¡>…¹¡½Èƒ>¤ƒ>I…É”èœ¤èõ‰ä(€€€€€…ÁÁ±ä1¥ÍÐ¹µ…Á}½¹É}±•™Ð(€€€€€¥¹ÑÉ¼°¡°(€€€€€•á…Ð¡È°€¡1¥ÍÐ¹µ•µ}½™}µ•µ}Ñ…­”¡°¤(€€€ÉÜm¡µt(€ƒ
+ÜÍ¥µÀm…ÑÕ…±áÁ±¥¥ÑI…É•Y…±Õ•=É‘¥¹…±)…¸ÀÈ±¡…t((¼´´Ù•Éä…ÑÕ…°‘•™…Õ±ÐÉ…É”ÁÉ•™¥à…ÉÕµ•¹ÐÝ…Ì¥¸Ñ¡”)Í…µ”­•äÌ•áÁ±¥¥ÐhÁ…­•Ð°¹½Ð©ÕÍÐ¥ÑÌ½¹”É…É”Ý¥Ñ¹•ÍÌ)½ÈÑ¡”Õ¹¥½¸½˜Õ¹É•±…Ñ•½ÕÑÍ¥‘”½µÁ±•Ñ¥½¹Ì¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••™…Õ±ÑÉÍ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤¡Äé±½‰…±I…É••™…Õ±Ð¤(€€€€¡¡Äé…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<(€€€€€ƒŠ~¡Ä¹Ù…°°¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀÄ¹ÁÉ½Á•ÉÑä¤¸ÇŠ~§Š"#>¹µ•µ‰•ÉÌ¤(€€€€¡”é1¥¹¬8¹Ù…°¤¡¡”é—Š"!±½‰…±•™…Õ±ÑÉÌÄ¤è(€€€ƒŠ"§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ì°¡Ý5…ÍÑ•È¹±½Œ¤¤¸Äõ”èõ‰ä(€±…ÍÍ¥…°(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•ÐÄÀé<è÷Š~¡Ä¹Ù…°°¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀÄ¹ÁÉ½Á•ÉÑä¤¸ÇŠ~¤(€±•Ð¬èõ…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<ÄÀ(€¡…Ù”¡„èô¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¸È¸Ä(€¡…Ù”¡…Ðé…ÑÕ…±Ñ¥Ù•1¥¹¬Í¥Ñ•Ì¹…Õ•MÑ•À¹0ÈQÉ•””õÑÉÕ”èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•™…Õ±ÑÉÍ)…¸ÀÈ…Ð¡”(€€€ÍÁ±¥Ð…Ð¡”€ðìøÑÉä½¹ÑÉ…‘¥Ñ¥½¸(€€€Õ¹™½±…ÑÕ…±½ÉÉ•Ñ•‘•™…Õ±ÑI…É•ÉÍ)…¸ÀÈ…Ð¡”(€€€ÍÁ±¥Ð…Ð¡”€ðìøÍ¥µÁ}…±°m…Ñ¥Ù•5…ÍÑ•Ét(€±•Ð¤éÐè÷Š~ ¡”°À¤±‰äÍ¥µÀm…ÑÕ…±=±‘=É‘¥¹…ÉåÑ¥Ù•½±ÌÐÌÈ±¡…ÑwŠ~¤(€¡…Ù” Äé§Š" ¡5…ÍÑ•É=ÁÑ¥½¹…°Ä¹Ù…°¤¹èèô(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=ÁÑ¥½¹…±	…Í•iMÕ‰)…¸ÀÈÄ¹Ù…°(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±•™…Õ±Ñi½¹Ñ…¥¹Í)…¸ÀÈ(€€€€€€¡LèõL¤¡XèõX¤¡PèõP¤¡ØèõØ¤¡E½ÁäèõE½Áä¤¡ÕÐèõÕÐ¤¡Í¥Ñ•ÌèõÍ¥Ñ•Ì¤¡ÈèõÈ¤(€€€€€€¡…á¥…±•½‘”èõ…á¥…±•½‘”¤¡µ•µ‰•Èèõµ•µ‰•È¤¡‘•½‘”èõ‘•½‘”¤£:Ñè÷:Ñ¤£:ÑDè÷:ÑD¤¡¸èõ¸¤(€€€€€€¡…¹¡½ÉÍQ…œèõ…¹¡½ÉÍQ…œ¤¡½Ù•É•èõ½Ù•É•¤¡±…ˆèõ±½‰…±1…ˆ¤¡ÍÑ…•ÌèõÍÑ…•Ì¤¡Á½ÐèõÁ½Ð¤¡•áÑÉ„èõ±½‰…±áÑÉ„¤(€€€€€€¡<èõ<¤¡±½‰…±Q¥­•Ðèõ±½‰…±Q¥­•Ð¹Ù…°¤±½‰…±•™…Õ±ÑÉÌÄ¤¡”¤(€¡…Ù” Èè¡5…ÍÑ•É=ÁÑ¥½¹…°Ä¹Ù…°¤¹ëŠ*¡±½‰…±Q…‰±”À¤¹­•åh¬èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ(€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±=ÁÑ¥½¹…±i)…¸ÀÈ(€€€ƒ
+ÜÉ™°(€€€ƒ
+Ü•á…Ð¡„(€•á…ÐƒŠ~¡¤±¥¹Í•Ð¹µ•µ}‰¥U¹¥½¸¹µÁÈƒŠ~¡¬±¡Ä± È ÇŠ~¤±É™³Š~¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ…¹¥½¹ÉÍ1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡”é½Áä¤¡¡”é—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM•±•Ñ•‘)…¸ÀÈƒ>¤è(€€€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€ƒŠ"³Š"!±½‰…±½µÁ…¹¥½¹ÉÌÀ¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤”°(€€€€€³Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€¥¹ÑÉ¼°¡°(€¡…Ù”¡ èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É½µÁ…¹¥½¹ÉÍá…Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À”¡”(€ÉÜm¡¡t…Ð¡°(€¡…Ù”¡¤é³Š" ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹¥¹Ð”èõ‰ä(€€€Í¥µÁ„m…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘Õ…É‘=™5•µ‰•É)…¸ÀÈ±Át(€€€€€ÕÍ¥¹œ€¡¥¹Í•Ð¹µ•µ}Ñ½1¥ÍÐ¹µÀ¡°¤(€ÉÜoŠA…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±!…É‘%¹ÑÅ)…¸ÀÈ…¹¡½Èƒ>±Ì•t…Ð¡¤(€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•Õ…É‘I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ì”¡”€¡¥¹Í•Ð¹µ•µ}Õ¹¥½¹}É¥¡Ð|¡¤¤((¼´´A•È…ÑÕ…°±½…°­•äÑ¡”Ý¡½±”½É¥¥¹…°É…É”ÁÉ•™¥à)É•Á±…åÌ°¹½Ð½¹±äÑ¡”É•ÁÉ•Í•¹Ñ…Ñ¥Ù”±¥¹¬•Ù•¹Ð¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…É•-•å1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤è(€€€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…É•Y…±Õ•)…¸ÀÈ…¹¡½Èƒ>¬€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤ƒ>I…É”èô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…É•Y…±Õ•)…¸ÀÈ…¹¡½Èƒ>¬€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤ƒ>I…É”èœèõ‰ä(€±…ÍÍ¥…°(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€‘Í¥µÀ½¹±ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…É•Y…±Õ•)…¸ÀÈ(€ÍÁ±¥Ð(€ƒ
+Ü¹•áÐ…ÉÌ„¡Õ…É¡Ù…É¥…¹Ðôø(€€€¡…Ù”¡ÈëŠ"”é½Áä°(€€€€€€€…ÑÕ…±=±‘½µÁ½¹•¹Ñ%¹¡•É¥Ñ•‘I½±”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<¬õÍ½µ”€ ¹¥¹°”§Š"œ(€€€€€€€…ÉÌõ±½‰…±½µÁ…¹¥½¹ÉÌÀ¸Ä¸Ä€¡5…É­ÌÀ¤€¡ÌÀ¤€¡¨À¤€¡„À¤€¡ŒÀ¤€¡À¤€¡‰ÌÀ¤”èõ‰ä(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ±½‰…±Õ…É‘QÉ…•)…¸ÀÈ…Ð¡Õ…É(€€€€€ÍÁ±¥Ð…Ð¡Õ…É€ðìøÍ¥µÁ}…±°(€€€½‰Ñ…¥¸ƒŠ~¡”±¡É½±”±¡‡Š~¤èõ¡È(€€€¡…Ù”¡”é—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM•±•Ñ•‘)…¸ÀÈƒ>èõ‰ä(€€€€€…ÁÁ±ä¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÁÈ(€€€€€É•™¥¹”ƒŠ~ ý|±¬±¡¬±¡É½±—Š~¤(€€€€€…ÁÁ±ä1¥ÍÐ¹µ•µ}Ñ½¥¹Í•Ð¹µÁÈ(€€€€€…ÁÁ±ä1¥ÍÐ¹µ•µ}™¥±Ñ•É5…À¹µÁÈ(€€€€€•á…ÐƒŠ~ ¹¥¹°”±1¥ÍÐ¹µ•µ}™¥±Ñ•É5…À¹µÁÈƒŠ~¡¬±¡±°¬±¡É½±—Š~¤±É™³Š~¤(€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…É•=É‘¥¹…±1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ (€€€¥¹ÑÉ¼°¡°(€€€•á…Ð=È¹¥¹°€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ…¹¥½¹ÉÍ1½…±)…¸ÀÈ…¹¡½Èƒ>±Ì”¡”°€¡¡„ƒŠZà¡°¤¤(€ƒ
+ÜÍÁ±¥Ð(€€€ƒ
+Ü¹•áÐÄ„¡É½±”¡É•Àôø(€€€€€ÍÁ±¥Ð(€€€€€ƒ
+Ü¹•áÐ¡Äôø(€€€€€€€¡…Ù”¡­•äé…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈÍ¥Ñ•ÌÈµÕ±Ð-Í•Ð<(€€€€€€€€€€€ƒŠ~¡Ä°¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡Ä¤¸ÇŠ~¤õ¬èõ‰ä(€€€€€€€€€…ÁÁ±äMÕ‰ÑåÁ”¹•áÐ(€€€€€€€€€Í¥µÀm…ÑÕ…±=±‘ÕÉÉ•¹Ñ=ÁÑ¥½¹…±…Í-•äÐÌÈ±…ÑÕ…±=±‘½µÁ½¹•¹Ñ%¹¡•É¥Ñ•‘I½±”ÐÌÈ±¡É½±•t(€€€€€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…É•=É‘¥¹…±1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ (€€€€€€€¥¹ÑÉ¼°¡°(€€€€€€€•á…Ð=È¹¥¹È€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••™…Õ±ÑÉÍ)…¸ÀÈ…¹¡½Èƒ>±ÌƒŠ~¡Ä±¡ÇŠ~¤(€€€€€€€€€€¡¡­•ä¹Íåµ´ƒŠZà¡¬¤°¡°¤(€€€€€ƒ
+ÜÉ™°(€€€ƒ
+ÜÉ™°()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…É•AÉ½‘ÕÑ1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤è(€€€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…É•5…ÍÍ)…¸ÀÈ…¹¡½Èƒ>Àƒ>I…É”èô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…É•5…ÍÍ)…¸ÀÈ…¹¡½Èƒ>Àƒ>I…É”èœèõ‰ä(€‘Í¥µÀ½¹±ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…É•5…ÍÍ)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ1½…±M½ÕÉ•AÉ½©•Ñ¥½¹)…¸ÀÈ(€ÉÜm1¥ÍÐ¹µ…Á}µ…À±1¥ÍÐ¹µ…Á}µ…Át(€½¹È€Ä(€…ÁÁ±ä1¥ÍÐ¹µ…Á}½¹É}±•™Ð(€¥¹ÑÉ¼¬¡¬(€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…É•-•å1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¬(€€€€¡‰äÍ¥µÁ„ÕÍ¥¹œ€¡1¥ÍÐ¹µ•µ}™¥±Ñ•È¹µÀ¡¬¤¸È¤((¼´´¹Ñ¥É”•¹Õ¥¹”½µÁ±•Ñ”ÑÉ…”É…Ü±½ÍÕÉ”¥Ì…Ù…¥±…‰±”)Ñ¼•… ±¥Ñ•É…°½É‘•É•­•äÉ•…€¡ÁÉ¥½È½É•¥½¸½]¥¬½Á½ÍÐ¼)½É¥¥¹…°½Ý¹•È•ÑŒ¸¤°¹½Ð½¹±äÑ¡”¥¹¥Ñ¥…°±½‰…°ÁÉ•™¥à¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•Q½­•¹±½ÍÕÉ•)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤¡ÐéI•…¤(€€€€¡¡ÐéÓŠ" ¡±½‰…±Q…‰±”€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¹­•åI•…¬¤è(€€€™¥á•‘I½±•I…ÝI•…‘ÌI¹™½É•ÍÐÓŠ*…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡ é™¥á•‘I½±•I…ÝI•…‘ÌI¹™½É•ÍÐÓŠ*¡±½‰…±Q…‰±”À¤¹­•åI…Ü¬èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ…Ð¡ÐƒŠ*ˆ(€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±¹åQ½­•¹±½ÍÕÉ•)…¸ÀÈ(€€€ƒ
+Ü•á…Ð¡Ð(€€€ƒ
+Ü•á…Ð€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡À¤¸È¸Ä(€¥¹ÑÉ¼”¡”(€•á…Ð¥¹Í•Ð¹µ•µ}‰¥U¹¥½¸¹µÁÈƒŠ~¡¬±¡¬±¡ ¡—Š~¤((¼´´Ù•ÉäÉ•¥ÍÑ•É•Á¡åÍ¥…°É•…½˜Ñ¡¥Ì…ÑÕ…°Í•±•Ñ•)ÑÉ…”ÍÕÁÁ±¥•ÌÑ¡”½É¥¥¹…°™¥á•µ½ÕÑ•ÈÉ½±”…É••µ•¹Ð™½È)ÑÝ¼™¥±±Ì°Ý¥Ñ ½µÁ±•Ñ”É•Á…¥È½½±Õµ¸±½ÍÕÉ•Ì¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•¥á•‘I½±•É••)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤¡ÐéI•…¤(€€€€¡¡ÐéÓŠ" ¡±½‰…±Q…‰±”€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¹­•åI•…¬¤è(€€€…É••	•ÑÝ••»>…¹¡½Èƒ>èèœÐèõ‰ä(€¥¹ÑÉ¼”¡”(€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ”(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•Q½­•¹±½ÍÕÉ•)…¸ÀÈ…¹¡½Èƒ>±Ì¬¡¬Ð¡Ð¡”¤((¼´%¹Í•ÉÐ…™Ñ•ÈQÉ…•¥á•‘I½±•É•”¥¸Ñ¡”‘¥É•Ðµ…ÍÑ•È¸ÑÕ…°)Í•±•Ñ•½µÁ…É¥Í½¸Ý½ÉÉ•…µ•µ‰•ÉÍ¡¥À¥¸Ñ¡”Í…µ”½Ý¹•È°)Ñ¡•¸•á…ÐÁ¡åÍ¥…°™¥¹”½É•Á…¥È…É••µ•¹Ð½¸¥ÑÌ‘•½‘•È¸)I•ÅÕ¥É•ÌÑ¡”™¥á•µÉ•¥½¸¹Õµ•É¥Œ½Ý½ÉÉ••¥Ù•ÉÌìÍ½ÕÉ”µ½¹±ä¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M•±•Ñ•‘I•¥½¹I•…‘)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤(€€€€¡¤é¥¸É•¥½¹Í4¹É•Ù•ÉÍ”¹±•¹Ñ ¤(€€€€¡¡¤é±½‰…±I•¥½¹-•ä€¡É•¥½¹Í4¹É•Ù•ÉÍ”¹•Ð¤¤¸ÇŠ"#>¹µ•µ‰•ÉÌ¤(€€€€¡ÐéI•…¤¡¡ÐéÓŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•¥½¹I•…‘)…¸ÀÈ´ÁÉ¥½È4YÍ4É•¥½¹=˜ÉŒÉYÍŒÅÕ•Éä(€€€€€€¡É•ÙI•¥½¸¤¤€¡É•¥½¹M•±•Ñ¥½¹Ì€¡É•ÙI•¥½¸¤¤¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•¥½¹=É‘¥¹…±Q½Ñ…±)…¸ÀÈ(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¤¤è(€€€ÓŠ" ¡±½‰…±Q…‰±”€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¹­•åI•…(€€€€€€¡±½‰…±I•¥½¹-•ä€¡É•¥½¹Í4¹É•Ù•ÉÍ”¹•Ð¤¤¸Ä¤èõ‰ä(€±…ÍÍ¥…°(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ð¬èõ±½‰…±I•¥½¹-•ä€¡É•¥½¹Í4¹É•Ù•ÉÍ”¹•Ð¤¤¸Ä(€¡…Ù”¡Àèô¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¸È¸Ä(€¡…Ù”¡Øèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±	É…¹¡Y…±¥‘)…¸ÀÈÀ¡À(€¡…Ù”¡´é…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±	É…¹¡)…¸ÀÈ…Ð¡À(€€€ÍÁ±¥Ð…Ð¡À(€€€ƒ
+Ü•á…Ð¡À¸È(€€€ƒ
+Ü•á…Ð…±Í”¹•±¥´¡À(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘Å)…¸ÀÈÀ¬¡Ø¡´¡9…µ•Ít(€±•ÐÜéÑÕ…±=±‘AÉ¥•‘9Õµ‰•É•‘]½ÉÐÌÈ€¡M±½Ð8¹Ù…°¤I•…U¹¥Ðèô(€€€€ ¡É•¥½¹Í4¹É•Ù•ÉÍ”¹•Ð¤¤¸È¹•ÐƒŠ~ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•¥½¹=É‘¥¹…±Q½Ñ…±)…¸ÀÈÀ¤¤¹Ù…°±‰ä(€€€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•Ù•ÉÍ•I•¥½¹I½Ý)…¸ÀÉt(€€€€€Í¥µÁ„m…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•¥½¹MÑÉÕÑÕÉ…±]½É‘Í)…¸ÀÉtÕÍ¥¹œ(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•¥½¹=É‘¥¹…±Q½Ñ…±)…¸ÀÈÀ¤¤¹¥Í1ÓŠ~¤¤(€¡…Ù”¡ÜéÓŠ" ¡Ü¹Ý½É€ ¤¤¹É•…‘Ìèõ‰ä(€€€Õ¹™½±Ü(€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•Ù•ÉÍ•I•¥½¹I½Ý)…¸ÀÉt(€€€Í¥µÁ„m…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•¥½¹MÑÉÕÑÕÉ…±]½É‘Í)…¸ÀÉtÕÍ¥¹œ¡Ð(€¡…Ù”¡Ý¥¸è ¡É•¥½¹Í4¹É•Ù•ÉÍ”¹•Ð¤¤¸Ä±Ü§Š" (€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤¹É•¥½¹Ì¹™¥±Ñ•É5…À(€€€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I•¥½¹]½É‘)…¸ÀÈ¤èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈ(€€€…ÁÁ±ä1¥ÍÐ¹µ•µ}™¥±Ñ•É5…À¹µÁÈ(€€€±•Ð¸èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•¥½¹=É‘¥¹…±Q½Ñ…±)…¸ÀÈÀ¤(€€€É•™¥¹”ƒŠ~ ¡¤¹Ù…°±¸¹Ù…°¤°ý|°ýŠ~¤(€€€ƒ
+Ü…ÁÁ±ä1¥ÍÐ¹µ•µ}™¥±Ñ•É5…À¹µÁÈ(€€€€€•á…ÐƒŠ~¡¤±1¥ÍÐ¹µ•µ}™¥¹I…¹”¹µÁÈ¤¹¥Í1Ð±‰ä(€€€€€€€Í¥µÀm¬±¸±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•¥½¹=É‘¥¹…±Q½Ñ…±)…¸ÀÉwŠ~¤(€€€ƒ
+ÜÕ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I•¥½¹]½É‘)…¸ÀÈÜ(€€€€€Í¥µÀm1¥ÍÐ¹•Ñ±•´ý}•Å}•Ñ±•´±¹t(€¡…Ù”¡ÐÀéÓŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ…É¥Í½¹I•…‘Í)…¸ÀÈ(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ…É¥Í½¹I•…‘Í)…¸ÀÈ(€€€€´´¡É½¹½±½¥…°½É‘•È¥ÌÉ•Ù•ÉÍ•°‰ÕÐ½É¥¥¹…°µ•µ‰•ÉÍ¡¥À(€€€€´´¥ÌÑ¡”Í…µ”¸9¼Í•±•Ñ•¹Õµ•É¥…°½•™™¥¥•¹Ð¥ÌÕÍ•¸(€€€ÉÜm1¥ÍÐ¹™¥±Ñ•É5…Á}É•Ù•ÉÍ•t(€€€•á…Ð1¥ÍÐ¹µ•µ}™±…Ñ5…À¹µÁÈƒŠ~¡|±‰äÍ¥µÁ„ÕÍ¥¹œ¡Ý¥¸±¡ßŠ~¤(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘)…¸ÀÈ(€Í¥µÀm¡ÐÁt((¼´´	½Ñ …ÑÕ…°¡å‰É¥•¹‘Á½¥¹ÑÌ…É”ÍÕÁÁ±¥•‰äÑ¡”ÕÉÉ•¹Ð)½ÉÉ•Ñ•™¥•±Í½ÕÉ”½¸¥ÑÌÑÉÕ”‘•±…É•½µÁ±•Ñ”É•…‘Ì¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍI•¥½¹…±¥¹•1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤¡”éA…Á•È¹1…ÑÑ¥”;]¥¸€Ð¤(€€€€¡ ëŠ"ÓŠ"!ÉŒ”±…É••	•ÑÝ••»>…¹¡½Èƒ>èèœÐ¤è(€€€>…¹¡½Èƒ>è”õ>…¹¡½Èƒ>èœ”èõ‰ä(€•á…Ð€¡…ÑÕ…±5…Í­•‘¥•±‘É••µ•¹Ñ}½™}½É¥¥¹…±}É•…‘Ì84¹…Õ•MÑ•À¹0¹ÕÑ¹ÕÑ(€€€…ÍÍ¥¹•ÀÀƒ>€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”èœ¤(€€€€¡YÏ>…¹¡½Èƒ>è¤€¡YÏ>…¹¡½Èƒ>èœ¤UÌUÌ(€€€É…ÜÉ•Á…¥É•…ÍÍ¥¹µ•¹Ð½±I•…¥¹½µ¥¹œ½…ÉÍ”(€€€€¡™Õ¸”ˆ¡ˆôù1¥ÍÐ¹µ•µ}…ÁÁ•¹‘}É¥¡Ð|¡ˆ¤(€€€€¡¡I…Ý	•ÑÝ••»>…¹¡½Èƒ>èèœ¤€¡¡I•Á…¥É	•ÑÝ••»>…¹¡½Èƒ>èèœ¤(€€€€¡¡I•Á…¥É	•ÑÝ••»>…¹¡½Èƒ>èèœ¤€¡™Õ¸||ôùÉ™°¤¤¹½µÁ…Ñ¥‰±”” ()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍI•¥½¹…±I•Á…¥É1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤¡”éA…Á•È¹1…ÑÑ¥”;]¥¸€Ð¤(€€€€¡ ëŠ"ÓŠ"!ÉYÍŒ”±…É••	•ÑÝ••»>…¹¡½Èƒ>èèœÐ¤è(€€€YÍ>…¹¡½Èƒ>è”õYÍ>…¹¡½Èƒ>èœ”èõ‰ä(€•á…Ð€¡…ÑÕ…±5…Í­•‘¥•±‘É••µ•¹Ñ}½™}½É¥¥¹…±}É•…‘Ì84¹…Õ•MÑ•À¹0¹ÕÑ¹ÕÑ(€€€…ÍÍ¥¹•ÀÀƒ>€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”èœ¤(€€€€¡YÏ>…¹¡½Èƒ>è¤€¡YÏ>…¹¡½Èƒ>èœ¤UÌUÌ(€€€É…ÜÉ•Á…¥É•…ÍÍ¥¹µ•¹Ð½±I•…¥¹½µ¥¹œ½…ÉÍ”(€€€€¡™Õ¸”ˆ¡ˆôù1¥ÍÐ¹µ•µ}…ÁÁ•¹‘}É¥¡Ð|¡ˆ¤(€€€€¡¡I…Ý	•ÑÝ••»>…¹¡½Èƒ>èèœ¤€¡¡I•Á…¥É	•ÑÝ••»>…¹¡½Èƒ>èèœ¤(€€€€¡¡I•Á…¥É	•ÑÝ••»>…¹¡½Èƒ>èèœ¤€¡™Õ¸||ôùÉ™°¤¤¹¥¹½µ¥¹œ” ()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M•±•Ñ•‘I•¥½¹]½É‘1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤(€€€€¡¤é¥¸É•¥½¹Í4¹É•Ù•ÉÍ”¹±•¹Ñ ¤(€€€€¡¡¤é±½‰…±I•¥½¹-•ä€¡É•¥½¹Í4¹É•Ù•ÉÍ”¹•Ð¤¤¸ÇŠ"#>¹µ•µ‰•ÉÌ¤è(€€€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍI•¥½¹]½É‘)…¸ÀÈ…¹¡½Èƒ>€¡É•ÙI•¥½¸¤¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•¥½¹=É‘¥¹…±Q½Ñ…±)…¸ÀÈÀ¤¤èô(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍI•¥½¹]½É‘)…¸ÀÈ…¹¡½Èƒ>€¡É•ÙI•¥½¸¤¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•¥½¹=É‘¥¹…±Q½Ñ…±)…¸ÀÈÀ¤¤èœèõ‰ä(€‘Í¥µÀ½¹±ä(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€…ÁÁ±ä…ÑÕ…±¥á•‘I•¥½¹A¡åÍ¥…±]½É‘I•Á±…å)…¸ÀÈ´ÁÉ¥½È4YÍ4É•¥½¹=˜ÉŒÉYÍŒÅÕ•Éä(€€€€¡É•ÙI•¥½¸¤¤€¡É•¥½¹M•±•Ñ¥½¹Ì€¡É•ÙI•¥½¸¤¤¤€¡>…¹¡½Èƒ>¤€¡YÍ>…¹¡½Èƒ>¤(€€€èèœ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍI•¥½¹…±¥¹•1½…±)…¸ÀÈ…¹¡½Èƒ>èèœ¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍI•¥½¹…±I•Á…¥É1½…±)…¸ÀÈ…¹¡½Èƒ>èèœ¤(€€€…ÑÕ…±áÁ±¥¥ÑI•¥½¹…±¥¹•I•…‘9½¹•µÁÑå)…¸ÀÈ…ÑÕ…±áÁ±¥¥ÑI•¥½¹…±I•Á…¥ÉI•…‘9½¹•µÁÑå)…¸ÀÈ(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍI•¥½¹I•…‘Í)…¸ÀÉt(€¥¹ÑÉ¼Ð¡Ð(€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•¥á•‘I½±•É••)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ (€€€€¡±½‰…±I•¥½¹-•ä€¡É•¥½¹Í4¹É•Ù•ÉÍ”¹•Ð¤¤¸Ä¤¡¤Ð(€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M•±•Ñ•‘I•¥½¹I•…‘)…¸ÀÈ…¹¡½Èƒ>±Ì¡9…µ•Ì¤¡¤Ð¡Ð((¼´´=É¥¥¹…°±½…°Ñ½Ñ…°Ý½ÉÉ½ÍÑ•ÈÉ•Ñ…¥¹Ì•á…Ñ±äÑ¡”Í…µ”)Í•±•Ñ•½É‘¥¹…°Í•ÅÕ•¹”°•… Ý½É¥¹°¸É…ÜÉ•…‘Ì…¹)Á½¥¹ÑÝ¥Í”ÁÉ¥”•ÅÕ…°¸Q¡”Ý¡½±”U¹¥ÐÁÉ¥”½‰©•Ð¥Ì•ÅÕ…°°)¹½Ð¥¹™•ÉÉ•™É½´Ñ¡”•ÅÕ…±¥Ñä½˜¥ÑÌÍÕµµ•½•™™¥¥•¹Ð¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½¥¹Ñ1Ý1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤è(€€€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±A½¥¹Ñ1ÝQ½Ñ…±)…¸ÀÈ…¹¡½Èƒ>Àèô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±A½¥¹Ñ1ÝQ½Ñ…±)…¸ÀÈ…¹¡½Èƒ>Àèœèõ‰ä(€‘Í¥µÀ½¹±ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±A½¥¹Ñ1ÝQ½Ñ…±)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±A½¥¹Ñ]½É‘ÍQ½Ñ…±)…¸ÀÈ(€½¹È€È(€…ÁÁ±ä½¹ÉÉœ1¥ÍÐ¹É•Ù•ÉÍ”(€…ÁÁ±ä1¥ÍÐ¹µ…Á}½¹É}±•™Ð(€¥¹ÑÉ¼¤¡¤(€¡…Ù”¡”èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M•±•Ñ•‘I•¥½¹]½É‘1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¡9…µ•Ì¤(€€€€¡1¥ÍÐ¹µ•µ}™¥±Ñ•È¹µÀ¡¤¤¸È(€ÉÜm¡•t((¼´%¹Í•ÉÐ…™Ñ•ÈQÉ…•¥á•‘I½±•É•”…¹É•¥½¹…°™¥¹”¡•±Á•ÉÌ¸)=É¥¥¹…°™Õ±°¹Õµ•É¥…°É…Ü½M0°¥ÉÉ•ÍÁ•Ñ¥Ù”½˜É…‘”½È)Í¡½ÉÐ½™…¥±•ÍÑ…ÑÕÌ¸Q¡”…ÑÕ…°Í•±•Ñ•É…ÜÁ…Ñ ±¥ÍÐ¥Ì¥¸)¥ÑÌ½É¥¥¹…°µ…ÍÑ•È­•ä°¹½Ð©ÕÍÐÑ¡”Í¡½ÉÐ‘¥É•ÐÁ…Ñ ±¥ÍÐ¸)±°ÕÉÉ•¹ÐÍ…±…È½…Õ”½¹ÍÑ…¹ÑÌÍÑ…ä™¥á•¸M½ÕÉ”µ½¹±ä¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑI•…‘1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤(€€€€¡ÐéI•…¤¡¡ÐéÓŠ"!…ÑÕ…±=±‘M•±•Ñ•‘A½ÍÑI½±•I•…‘ÌÐÌÈ5¸M15¸ÉÉ…Á¡5…ÍÑ•ÈÉM…±…É5…ÍÑ•È€¡Á½ÍÑ-•ä¬¤¤è(€€€…É••	•ÑÝ••»>…¹¡½Èƒ>èèœÐèõ‰ä(€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•¥á•‘I½±•É••)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¬¡¬Ð(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡Àèô¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¸È¸Ä(€¡…Ù”¡Øèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±	É…¹¡Y…±¥‘)…¸ÀÈÀ¡À(€¡…Ù”¡´é…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±	É…¹¡)…¸ÀÈ…Ð¡À(€€€ÍÁ±¥Ð…Ð¡À(€€€ƒ
+Ü•á…Ð¡À¸È(€€€ƒ
+Ü•á…Ð…±Í”¹•±¥´¡À(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘Å)…¸ÀÈÀ¬¡Ø¡´¡9…µ•Ít(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘)…¸ÀÈ(€Í¥µÀm¡Ñt()±½…°¹½Ñ…Ñ¥½¸€‰!É…Á¡	•ÑÝ••»>ˆ…¹¡½Èƒ>èèœôù…ÑÕ…±áÁ±¥¥Ñ5•…ÍÕÉ•‘Måµµ•ÑÉ¥É…Á¡I•…´ÁÉ¥½È(€€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”èœ¤(€€¡YÏ>…¹¡½Èƒ>è¤€¡YÏ>…¹¡½Èƒ>èœ¤UÌUÌ…ÍÍ¥¹•ÀÀƒ>(€É…ÜÉ•Á…¥É•…ÍÍ¥¹µ•¹Ð½±I•…¥¹½µ¥¹œ½…ÉÍ”(€€¡™Õ¸”ˆ¡ˆôù1¥ÍÐ¹µ•µ}…ÁÁ•¹‘}É¥¡Ð|¡ˆ¤(€€¡¡I…Ý	•ÑÝ••»>…¹¡½Èƒ>èèœ¤€¡¡I•Á…¥É	•ÑÝ••»>…¹¡½Èƒ>èèœ¤€¡¡I•Á…¥É	•ÑÝ••»>…¹¡½Èƒ>èèœ¤€¡™Õ¸||ôùÉ™°¤ƒ>$)±½…°¹½Ñ…Ñ¥½¸€‰!1	•ÑÝ••»>ˆ…¹¡½Èƒ>èèœôù…ÑÕ…±áÁ±¥¥Ñ5•…ÍÕÉ•‘Måµµ•ÑÉ¥½¹Ñ½ÕÉI•…´ÁÉ¥½È(€€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”èœ¤(€€¡YÏ>…¹¡½Èƒ>è¤€¡YÏ>…¹¡½Èƒ>èœ¤UÌUÌ…ÍÍ¥¹•ÀÀƒ>(€É…ÜÉ•Á…¥É•…ÍÍ¥¹µ•¹Ð½±I•…¥¹½µ¥¹œ½…ÉÍ”(€€¡™Õ¸”ˆ¡ˆôù1¥ÍÐ¹µ•µ}…ÁÁ•¹‘}É¥¡Ð|¡ˆ¤(€€¡¡I…Ý	•ÑÝ••»>…¹¡½Èƒ>èèœ¤€¡¡I•Á…¥É	•ÑÝ••»>…¹¡½Èƒ>èèœ¤€¡¡I•Á…¥É	•ÑÝ••»>…¹¡½Èƒ>èèœ¤€¡™Õ¸||ôùÉ™°¤ƒ>$()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍÉ…Á¡QÉ¥…¹±•)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤è(€€€ƒŠ"¤¨À°¡!É…Á¡	•ÑÝ••»>…¹¡½Èƒ>èèœ¤¹Í¡…Á”¤¨(€€€€€€ ¡!É…Á£>…¹¡½Èƒ>è¤¹Í¡…Á”¤¨À¤ô¡!É…Á£>…¹¡½Èƒ>èœ¤¹Í¡…Á”¤¨Àèô(€…ÑÕ…±áÁ±¥¥Ñ5•…ÍÕÉ•‘Måµµ•ÑÉ¥É…Á¡QÉ¥…¹±•)…¸ÀÈ´ÁÉ¥½È(€€€€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”€À¤€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”èœ¤(€€€€¡YÏ>…¹¡½Èƒ>€À¤€¡YÏ>…¹¡½Èƒ>è¤€¡YÏ>…¹¡½Èƒ>èœ¤UÌUÌUÌ(€€€…ÍÍ¥¹•ÀÀƒ>É…ÜÉ•Á…¥É•…ÍÍ¥¹µ•¹Ð½±I•…¥¹½µ¥¹œ½…ÉÍ”(€€€€¡™Õ¸”ˆ¡ˆôù1¥ÍÐ¹µ•µ}…ÁÁ•¹‘}É¥¡Ð|¡ˆ¤(€€€€¡¡I…ß>…¹¡½Èƒ>è¤€¡¡I•Á…¥Ë>…¹¡½Èƒ>è¤€¡¡I•Á…¥Ë>…¹¡½Èƒ>è¤€¡™Õ¸||ôùÉ™°¤(€€€€¡¡I…Ý	•ÑÝ••»>…¹¡½Èƒ>èèœ¤€¡¡I•Á…¥É	•ÑÝ••»>…¹¡½Èƒ>èèœ¤€¡¡I•Á…¥É	•ÑÝ••»>…¹¡½Èƒ>èèœ¤€¡™Õ¸||ôùÉ™°¤(€€€€¡¡I…ß>…¹¡½Èƒ>èœ¤€¡¡I•Á…¥Ë>…¹¡½Èƒ>èœ¤€¡¡I•Á…¥Ë>…¹¡½Èƒ>èœ¤€¡™Õ¸||ôùÉ™°¤ƒ>$()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ½¹Ñ½ÕÉQÉ¥…¹±•)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤è(€€€ƒŠ"¤¨À°¡!1	•ÑÝ••»>…¹¡½Èƒ>èèœ¤¹…Ñi•É¼¹Í¡…Á”¤¨(€€€€€€ ¡!3>…¹¡½Èƒ>è¤¹…Ñi•É¼¹Í¡…Á”¤¨À¤ô¡!3>…¹¡½Èƒ>èœ¤¹…Ñi•É¼¹Í¡…Á”¤¨Àèô(€…ÑÕ…±áÁ±¥¥Ñ5•…ÍÕÉ•‘Måµµ•ÑÉ¥½¹Ñ½ÕÉQÉ¥…¹±•)…¸ÀÈ´ÁÉ¥½È(€€€€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”€À¤€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”èœ¤(€€€€¡YÏ>…¹¡½Èƒ>€À¤€¡YÏ>…¹¡½Èƒ>è¤€¡YÏ>…¹¡½Èƒ>èœ¤UÌUÌUÌ(€€€…ÍÍ¥¹•ÀÀƒ>É…ÜÉ•Á…¥É•…ÍÍ¥¹µ•¹Ð½±I•…¥¹½µ¥¹œ½…ÉÍ”(€€€€¡™Õ¸”ˆ¡ˆôù1¥ÍÐ¹µ•µ}…ÁÁ•¹‘}É¥¡Ð|¡ˆ¤(€€€€¡¡I…ß>…¹¡½Èƒ>è¤€¡¡I•Á…¥Ë>…¹¡½Èƒ>è¤€¡¡I•Á…¥Ë>…¹¡½Èƒ>è¤€¡™Õ¸||ôùÉ™°¤(€€€€¡¡I…Ý	•ÑÝ••»>…¹¡½Èƒ>èèœ¤€¡¡I•Á…¥É	•ÑÝ••»>…¹¡½Èƒ>èèœ¤€¡¡I•Á…¥É	•ÑÝ••»>…¹¡½Èƒ>èèœ¤€¡™Õ¸||ôùÉ™°¤(€€€€¡¡I…ß>…¹¡½Èƒ>èœ¤€¡¡I•Á…¥Ë>…¹¡½Èƒ>èœ¤€¡¡I•Á…¥Ë>…¹¡½Èƒ>èœ¤€¡™Õ¸||ôùÉ™°¤ƒ>$()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑÉ…Á¡I…Ý1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤(€€€€¡¤¨é9L¤¡Àé5¸¹Í¡…Á”¹A…Ñ ¤¨¤¡¡­•äéÁ½ÍÑ-•ä¬õÍ½µ”€ ¹¥¹°ƒŠ~¡¤±¨±ÃŠ~¤¤¤è(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡I…Ý)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜è¤¨Àô(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡I…Ý)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜èœ¤¨Àèõ‰ä(€±•Ð„èõ…ÑÕ…±=±‘9…Ñ¥Ù•ÕÑ¡½É½…ÉÍ•M±½ÐÐÌÈ4¹ÕÑ¤(€±•Ðˆèõ…ÑÕ…±=±‘9…Ñ¥Ù•ÕÑ¡½É½…ÉÍ•M±½ÐÐÌÈ4¹ÕÑ¨(€±•Ð èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É	•ÑÝ••¹¥¹¥Ñ•I•…‘)…¸ÀÈ€¡5É…Á£>…¹¡½Èƒ>¤(€€€€¡!É…Á£>…¹¡½Èƒ>è¤­••Áµ…ÍÑ•ÉM±½Ðµ…ÍÑ•ÉM±½Ð(€€€€¡!É…Á£>…¹¡½Èƒ>èœ¤€¡!É…Á¡	•ÑÝ••»>…¹¡½Èƒ>èèœ¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍÉ…Á¡QÉ¥…¹±•)…¸ÀÈ…¹¡½Èƒ>èèœ¤(€¡…¹”|õ|(€…ÁÁ±ä ¹½•™˜„ˆÀ(€¥¹ÑÉ¼Ð¡Ð(€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑI•…‘1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¡9…µ•Ì¬¡¬Ð(€ÉÜm¡­•åt(€¡…¹”ÓŠ"!4À¹É•…‘Ì„ˆÀ¬­|(€…ÁÁ±ä1¥ÍÐ¹µ•µ}…ÁÁ•¹¹µÁÈ(€±•™Ð(€€´´I•…±¥ÍÐ…ÐÁ¡åÍ¥…°è¥ÌÑ¡”¥µµÕÑ…‰±”½É¥¥¹…°µ…ÍÑ•È(€€´´É•…±¥ÍÐì¹•¥Ñ¡•ÈÑ¡”…É‰¥ÑÉ…ÉäU¹¥Ð½•™™¥¥•¹Ð¹½È(€€´´Ñ¡”é•É¼¡…ÉÐÌ¹Õµ•É¥…°½•™™¥¥•¹Ð¥ÌÕÍ•¸(€•á…Ð€ ¡…ÑÕ…±=±‘I•Í½±Ù•‘½±½É¡…ÉÑI•…‘ÌÐÌÈ(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É½µÁ½Í•‘I•…‘)…¸ÀÈ€¡5É…Á£>…¹¡½Èƒ>¤€¡!É…Á£>…¹¡½Èƒ>è¤¤(€€€€€­••Áµ…ÍÑ•ÉM±½Ðµ…ÍÑ•ÉM±½Ð„ˆÀ¤¹Íåµ´ƒŠZà¡Ð¤((¼´´Q¡”•á…Ð½±µ½Ý¸Í…±…È™¥•±É•…‘Ì…É”Ñ¡”Í…µ”…ÑÕ…°)ÍÑ½É•™¥¹”±¥¹¬…ÌÑ¡”ÕÉÉ•¹Ð•¹Ñ•É•™¥•±Ý¥Ñ ¥ÑÌ½É¥¥¹…°)™¥á•Í¡¥™Ð¸Q¡”•…É±¥•È½µÁ…Ñ¥‰±”‘•½‘•ÈÍÕÁÁ±¥•Ì•ÅÕ…±¥Ñä¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=±‘=Ý¹¥¹•1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤¡”éÑÕ…±MÑ…Ñ¥½¹…Éå1¥¹¬8¤(€€€€¡ ëŠ"ÓŠ"!½±‘I•…”±…É••	•ÑÝ••»>…¹¡½Èƒ>èèœÐ¤è(€€€½±‘>…¹¡½Èƒ>è”õ½±‘>…¹¡½Èƒ>èœ”èõ‰ä(€Õ¹™½±½±‘>(€ÉÜm½ÉÉ•Ñ•‘=±‘=Ý¹M…±…É¥•±‘Ä±½ÉÉ•Ñ•‘=±‘=Ý¹M…±…É¥•±‘Åt(€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍI•¥½¹…±¥¹•1½…±)…¸ÀÈ…¹¡½Èƒ>èèœ(€ÉÜoŠA½ÉÉ•Ñ•‘=±‘=Ý¹M…±…ÉI•…‘Åt(€•á…Ð ((¼´´ÑÕ…°Á…¥É•É½½Ð±½œ‘¥™™•É•¹”°Í…µ”Ý…Ù”…¹…ÑÕ…°)É…Ü½™±…ÐÉ½½Ð±…‰•°¸Q¡”‰…Í”µÉ•Ñ…¥¹•Á…Ñ µ…ä‰”µ½Ù•‰ä)Ñ¡”Í•±˜µ…Àì‰½Ñ ™¥±±Ì¹•Ù•ÉÑ¡•±•ÍÌ‘•É¥Ù”™É½´•á…Ñ±ä)Ñ¡”Í…µ”¥¹Ù•ÉÍ”µÍ•±˜…¹¡½È¸Q¡”ÑÉÕ”Á¡åÍ¥…°ÑÉ¥…¹±”)½µµÕÑ•Ì½¸Ñ¡…Ð…¹¡½È¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑ1½1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤(€€€€¡¤é9L¤¡Àé1½4¹A…Ñ €¡…ÑÕ…±=±‘9…Ñ¥Ù•ÕÑ¡½É½…ÉÍ•M±½ÐÐÌÈ4¹ÕÑ¤¤(€€€€€€¡…ÑÕ…±=±‘9…Ñ¥Ù•ÕÑ¡½É½…ÉÍ•M±½ÐÐÌÈ4¹ÕÑ¤¤¤(€€€€¡¡­•äéÁ½ÍÑ-•ä¬õÍ½µ”€ ¹¥¹ÈƒŠ~¡¤°¹¥¹°€ ¹¥¹°€ ¹¥¹°€ ¹¥¹ÈÀ¤¤§Š~¤¤¤è(€€€€¡1½Ÿ>…¹¡½Èƒ>è¤¹½•˜||€¡1½M¡…Á—>…¹¡½Èƒ>è||À¤ô(€€€€€€¡1½Ÿ>…¹¡½Èƒ>èœ¤¹½•˜||€¡1½M¡…Á—>…¹¡½Èƒ>èœ||À¤èõ‰ä(€±•Ð„èõ…ÑÕ…±=±‘9…Ñ¥Ù•ÕÑ¡½É½…ÉÍ•M±½ÐÐÌÈ4¹ÕÑ¤(€±•ÐÀÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ1½	…Í•M¡…Á•)…¸ÀÈ…¹¡½Èƒ>„„À(€±•ÐÉ½½ÐèõÀÀ¹Ù…°¹Ù…°¸Ä(€±•ÐÈÀèô ¡!3>…¹¡½Èƒ>€À¤¹…Ñi•É¼¹Í¡…Á”É½½ÐÉ½½Ð¤¹Íåµ´ÀÀ¹Ù…°¹Ù…°¸È(€±•ÐÉèèô¡!3>…¹¡½Èƒ>è¤¹…Ñi•É¼¹Í¡…Á”É½½ÐÉ½½ÐÈÀ(€±•ÐÉÜèô¡!3>…¹¡½Èƒ>èœ¤¹…Ñi•É¼¹Í¡…Á”É½½ÐÉ½½ÐÈÀ(€¡…Ù”¡Ðè¡!1	•ÑÝ••»>…¹¡½Èƒ>èèœ¤¹…Ñi•É¼¹Í¡…Á”É½½ÐÉ½½ÐÉèõÉÜèô(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ½¹Ñ½ÕÉQÉ¥…¹±•)…¸ÀÈ…¹¡½Èƒ>èèœÉ½½ÐÉ½½ÐÈÀ(€¡…Ù”¡èëŠ"ÓŠ"  ¡>…¹¡½Èƒ>è¤¹½¹Ñ½ÕÈ¹‰…¹¬€À¤¹É•…‘ÌÉ½½ÐÉ½½ÐÉè°(€€€€€…É••	•ÑÝ••»>…¹¡½Èƒ>èèœÐèõ‰ä(€€€¥¹ÑÉ¼Ð¡Ðœ(€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑI•…‘1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¡9…µ•Ì¬¡¬Ð(€€€ÉÜm¡­•åt(€€€¡…¹”ÓŠ"!M1µ…ÍÑ•ÉI•…‘Ì„„€ ¹¥¹°€ ¹¥¹°€ ¹¥¹°€ ¹¥¹ÈÀ¤¤¤¤(€€€¡…Ù”¡Èèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍM…±…ÉI•…‘Í)…¸ÀÈ…¹¡½Èƒ>è„„€ ¹¥¹°€ ¹¥¹°€ ¹¥¹°€ ¹¥¹ÈÀ¤¤¤¤(€€€ÉÜoŠA¡Ét(€€€€´´á…ÐÍ•±•Ñ•É½½ÐÁ…Ñ ½˜è¥Ì ¡è¤½˜¥¹Ù•ÉÍ”µÍ•±˜(€€€€´´…ÁÁ±¥•Ñ¼ÀÀ¸%ÑÌ½É¥¥¹…°É…ÜÉ•¥ÍÑÉä¥ÌÑ¡”™¥ÉÍÐ(€€€€´´…ÁÁ•¹‘•‰±½¬°‰•™½É”Ñ¡”Á…¥É•™±…ÐÉ½½ÐÉ•¥ÍÑÉä¸(€€€•á…Ð1¥ÍÐ¹µ•µ}…ÁÁ•¹¹µÁÈ€¡=È¹¥¹°¡Ðœ¤(€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5•…ÍÕÉ•‘Måµµ•ÑÉ¥I½½Ñ1½I•…‘Ä´ÁÉ¥½È(€€€€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”èœ¤(€€€€¡YÏ>…¹¡½Èƒ>è¤€¡YÏ>…¹¡½Èƒ>èœ¤UÌUÌ…ÍÍ¥¹•ÀÀƒ>(€€€É…ÜÉ•Á…¥É•…ÍÍ¥¹µ•¹Ð½±I•…¥¹½µ¥¹œ½…ÉÍ”(€€€€¡™Õ¸”ˆ¡ˆôù1¥ÍÐ¹µ•µ}…ÁÁ•¹‘}É¥¡Ð|¡ˆ¤(€€€€¡¡I…Ý	•ÑÝ••»>…¹¡½Èƒ>èèœ¤€¡¡I•Á…¥É	•ÑÝ••»>…¹¡½Èƒ>èèœ¤(€€€€¡¡I•Á…¥É	•ÑÝ••»>…¹¡½Èƒ>èèœ¤€¡™Õ¸||ôùÉ™°¤ƒ>$±¼¡¤É½½ÐÉè¡è(€ÉÜm¡Ñt…Ð¡À(€•á…Ð¡À((¼´´¥á•Á¡åÍ¥…°½…ÉÍ”™¥•±µ…­•ÌI}½ÕÐ°)}½ÕÐ…¹É…Ü)M°•á…Ñ±äÕ¹¡…¹•¸%¹½µ¥¹œ$ÕÍ•ÌÑ¡”Í…µ”½±µ½Ý¸)•¹Ñ•É•Í¥µ„¸I•¥½¹…°±½Í•$…ÉÉ¥•Ì	=Q Í¥¹•)•¹‘Á½¥¹ÐÉ•…‘Ì¸=¹±äÑ¡”•¹Õ¥¹”µ…Ñ¡•½¹Ñ½ÕÈ±½œÉ•ÅÕ¥É•Ì)¥ÑÌÁ…¥É•…ÑÕ…°Í¡…Á”ÍÅÕ…É”¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑM…±…ÉI…Ý1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤(€€€€¡¤é9L¤¡ÀéM15¸¹Í¡…Á”¹A…Ñ ¤¤¤¡¡­•äéÁ½ÍÑ-•ä¬õÍ½µ”€ ¹¥¹ÈƒŠ~¡¤±ÃŠ~¤¤¤è(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…ÉI…Ý)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜è¤¤Àô(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…ÉI…Ý)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜èœ¤¤Àèõ‰ä(€±•Ð„èõ…ÑÕ…±=±‘9…Ñ¥Ù•ÕÑ¡½É½…ÉÍ•M±½ÐÐÌÈ4¹ÕÑ¤(€¡…Ù”¡É•…‘ÌëŠ"ÓŠ"!M1É•…‘Ï>…¹¡½Èƒ>è„„€¡M1Í¡…Á—>…¹¡½Èƒ>è„„À¤°(€€€€€…É••	•ÑÝ••»>…¹¡½Èƒ>èèœÐèõ‰ä(€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍM…±…ÉI•…‘Í)…¸ÀÉt(€€€¥¹ÑÉ¼Ð¡Ð(€€€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑI•…‘1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¡9…µ•Ì¬¡¬Ð(€€€ÉÜm¡­•åt(€€€•á…Ð¡Ð(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…ÉI…Ý)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA¡åÍ¥…±M…±…É)…¸ÀÈ(€€€…ÑÕ…±=±‘9…Ñ¥Ù•½…ÉÍ•!•±‘A…Ñ ÐÌÈ(€É…Í•ÌÀÝ¥Ñ ÁñÀ(€ƒ
+ÜÉ…Í•ÌÀÝ¥Ñ €  ¡ÁñÀ¥ñÀ¥ñÀ¥ñÀ(€€€ƒ
+ÜÉ™°(€€€ƒ
+ÜÉ™°(€€€ƒ
+Ü•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑ1½1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¡9…µ•Ì¬¡¬¤À¡­•ä(€€€ƒ
+ÜÉ™°(€€€ƒ
+Ü€´´¥¹½µ¥¹œ…ÑÕ…°½±µ½Ý¸Á…É•¹Ð°Í…µ”ÑÉÕ”H½(±…‰•°(€€€€€…ÁÁ±ä½¹ÉÉœ€ ´ ÄëŠ¤¨ƒ
+Ü¤(€€€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ%M…±…É½•™™I•Á±…å)…¸ÀÈ€¡½±‘>…¹¡½Èƒ>è¤€¡½±‘>…¹¡½Èƒ>èœ¤½±‘I•…(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É=±‘=Ý¹¥¹•1½…±)…¸ÀÈ…¹¡½Èƒ>èèœ¤I¥¸­••ÁI¤­••Á)¤¹ÕÑ€Ä¹„(€€€€€€€¹…Õ•!ÌÁÉ¥½ÉM…±…È»>||À¸È¡É•…‘Ì(€ƒ
+Ü•á…Ð…ÑÕ…±I•¥½¹…±M…±…É½•™™I•Á±…å)…¸ÀÈI¥¸­••ÁI¤­••Á)¤¹„¹…Õ•!ÌÁÉ¥½ÉM…±…È»>(€€€€€¹ÍÁ¥¹MÑ•À¹ÕÑ¹ÕÑ€¡>…¹¡½Èƒ>è¤€¡>…¹¡½Èƒ>èœ¤(€€€€€€¡YÍ>…¹¡½Èƒ>è¤€¡YÍ>…¹¡½Èƒ>èœ¤É•¥½¹=˜ÉŒÉYÍŒÅÕ•Éä(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍI•¥½¹…±¥¹•1½…±)…¸ÀÈ…¹¡½Èƒ>èèœ¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍI•¥½¹…±I•Á…¥É1½…±)…¸ÀÈ…¹¡½Èƒ>èèœ¤„„À¡É•…‘Ì((¼´´ÑÕ…°¹Õµ‰•É•±½…°…‰Í½±ÕÑ”Í•¹‘•È½½Á•¸±…‰•°…ÉÉ¥•Ì)•Ù•Éä½É¥¥¹…°<½É•…¥¸¥ÑÌÍ…µ”½É‘•É•½Ý¹•ÈÉ•…¸Q¡¥Ì)ÕÍ•ÌÑ¡”É•Ñ…¥¹•…ÍÍ¥¹µ•¹ÐÙ…±Õ”°¹½Ð„ÍÕÁÁ½ÉÐÕ•ÍÌ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M•±•Ñ•‘=Á•¹I•…‘)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤(€€€€¡¤¨¤¡Äè¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬¹A…Ñ ¤¨¤(€€€€¡¡1…‰•°è£Š~¡¤°¹¥¹°ƒŠ~¡¨±ÇŠ~§Š~¤è(€€€€€ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½Ñ1…‰•±)…¸ÀÈ€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬(€€€€€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬§Š" (€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¬¤¹…ÍÍ¥¹µ•¹Ð¤(€€€€¡ÐéI•…¤¡¡ÐéÓŠ" ¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹É•…‘Ì¤¨Ä¤è(€€€ÓŠ" ¡±½‰…±Q…‰±”€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¹­•åI•…¬èõ‰ä(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡Àèô¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¸È¸Ä(€¡…Ù”¡Øèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±	É…¹¡Y…±¥‘)…¸ÀÈÀ¡À(€¡…Ù”¡´é…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±	É…¹¡)…¸ÀÈ…Ð¡À(€€€ÍÁ±¥Ð…Ð¡À(€€€ƒ
+Ü•á…Ð¡À¸È(€€€ƒ
+Ü•á…Ð…±Í”¹•±¥´¡À(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘Å)…¸ÀÈÀ¬¡Ø¡´¡9…µ•Ít(€¡…Ù”¡=Ý¸éÓŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Ý¹I•…‘Í)…¸ÀÈ€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Ý¹I•…‘Í)…¸ÀÈ(€€€…ÁÁ±ä1¥ÍÐ¹µ•µ}™±…Ñ5…À¹µÁÈ(€€€•á…ÐƒŠ~¡|±¡1…‰•°±‰äÍ¥µÀm…ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M½ÕÉ•I•…‘Í)…¸ÀÈ±¡ÑwŠ~¤(€¡…Ù”¡•½´éÓŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••½µ•ÑÉåI•…‘Í)…¸ÀÈ¬€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤èô(€€€1¥ÍÐ¹µ•µ}…ÁÁ•¹‘}É¥¡Ð|¡=Ý¸(€Í¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘)…¸ÀÈ±¡•½µt((¼´´ÑÕ…°¹Õµ‰•É•±½…°…‰Í½±ÕÑ”Í•¹‘•È½½Á•¸±…‰•°…ÉÉ¥•Ì)•Ù•Éä½É¥¥¹…°<½É•…¥¸¥ÑÌÍ…µ”½É‘•É•½Ý¹•ÈÉ•…¸Q¡¥Ì)ÕÍ•ÌÑ¡”É•Ñ…¥¹•…ÍÍ¥¹µ•¹ÐÙ…±Õ”°¹½Ð„ÍÕÁÁ½ÉÐÕ•ÍÌ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M•±•Ñ•‘A…¥ÉI•…‘)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤(€€€€¡¤¨¤¡Äè¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬¹A…Ñ ¤¨¤(€€€€¡¡1…‰•°è£Š~¡¤°¹¥¹È€ ¹¥¹°ƒŠ~¡¨±ÇŠ~¤§Š~¤è(€€€€€ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½Ñ1…‰•±)…¸ÀÈ€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬(€€€€€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬§Š" (€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¬¤¹…ÍÍ¥¹µ•¹Ð¤(€€€€¡ÐéI•…¤¡¡ÐéÓŠ" ¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹É•…‘Ì¤¨Ä¤è(€€€ÓŠ" ¡±½‰…±Q…‰±”€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¹­•åI•…¬èõ‰ä(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡Àèô¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¸È¸Ä(€¡…Ù”¡Øèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±	É…¹¡Y…±¥‘)…¸ÀÈÀ¡À(€¡…Ù”¡´é…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±	É…¹¡)…¸ÀÈ…Ð¡À(€€€ÍÁ±¥Ð…Ð¡À(€€€ƒ
+Ü•á…Ð¡À¸È(€€€ƒ
+Ü•á…Ð…±Í”¹•±¥´¡À(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘Å)…¸ÀÈÀ¬¡Ø¡´¡9…µ•Ít(€¡…Ù”¡=Ý¸éÓŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Ý¹I•…‘Í)…¸ÀÈ€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Ý¹I•…‘Í)…¸ÀÈ(€€€…ÁÁ±ä1¥ÍÐ¹µ•µ}™±…Ñ5…À¹µÁÈ(€€€•á…ÐƒŠ~¡|±¡1…‰•°±‰äÍ¥µÀm…ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M½ÕÉ•I•…‘Í)…¸ÀÈ±¡ÑwŠ~¤(€¡…Ù”¡•½´éÓŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…••½µ•ÑÉåI•…‘Í)…¸ÀÈ¬€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤èô(€€€1¥ÍÐ¹µ•µ}…ÁÁ•¹‘}É¥¡Ð|¡=Ý¸(€Í¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘)…¸ÀÈ±¡•½µt((¼´´M…µ”ÑÉÕ”™¥¹¥Ñ”½É¥¥¹…°]¥¬Í•±•Ñ•ÁÉ¥µ¥Ñ¥Ù”½¸ÑÝ¼Á¡åÍ¥…°)™¥±±Ì¸Q¡”…ÑÕ…°‰•ÑÝ••¸µÉ•…ÍÕÁÁ±¥•Ì½•™™¥¥•¹Ð•ÅÕ…±¥Ñä°¹½Ð)Ñ¡”¹Õµ•É¥…°µ…ÍÑ•È¥‘•¹Ñ¥Ñä™¥•±¸Q¡”ÍÑÉÕÑÕÉ…°‘•Á•¹‘•¹ÐÍ¡…Á”ÑÉ¥…¹±”¥ÌÍÕÁÁ±¥•‰ä)Ñ¡”…ÑÕ…°™¥¹¥Ñ”½É¥¥¹…°É•…Ñ¥½¸½É•µ½Ù…°É…µµ…È¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Á•¹A…Ñ¡1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤(€€€€¡¤¨¤¡Àè¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬¹A…Ñ ¤¨¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤(€€€€¡¡1…‰•°è£Š~¡¤°¹¥¹°ƒŠ~¡¨±ÃŠ~§Š~¤è(€€€€€ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½Ñ1…‰•±)…¸ÀÈ€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬(€€€€€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬§Š" (€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¬¤¹…ÍÍ¥¹µ•¹Ð¤è(€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­)…¸ÀÈ…¹¡½Èƒ>è¤¤¹‰…¹¬¹½•˜¤¨(€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­M¡…Á•)…¸ÀÈ…¹¡½Èƒ>è¤¹Á¡åÍ¥…±=Á•¸¹Í¡…Á”¤¨À¤ô(€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­)…¸ÀÈ…¹¡½Èƒ>èœ¤¤¹‰…¹¬¹½•˜¤¨(€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­M¡…Á•)…¸ÀÈ…¹¡½Èƒ>èœ¤¹Á¡åÍ¥…±=Á•¸¹Í¡…Á”¤¨À¤èõ‰ä(€±•Ð èô¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­	•ÑÝ••¹I•…‘)…¸ÀÈ…¹¡½Èƒ>èèœ¤¹Á¡åÍ¥…±=Á•¸(€ÉÜoŠA…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ=Á•¹QÉ¥…¹±•)…¸ÀÈ…¹¡½Èƒ>èèœ¤¨Át(€…ÁÁ±ä ¹½•™˜(€¥¹ÑÉ¼Ð¡Ð(€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•¥á•‘I½±•É••)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¬¡¬(€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M•±•Ñ•‘=Á•¹I•…‘)…¸ÀÈ…¹¡½Èƒ>±Ì¬¡¬¡9…µ•Ì¤¨À¡1…‰•°(€ÉÜl¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­M¡…Á•)…¸ÀÈ…¹¡½Èƒ>è¤¹Á¡åÍ¥…±=Á•¸¹É•…‘Ì¤¨Át(€•á…Ð¡Ð((¼´´M…µ”ÑÉÕ”™¥¹¥Ñ”½É¥¥¹…°]¥¬Í•±•Ñ•ÁÉ¥µ¥Ñ¥Ù”½¸ÑÝ¼Á¡åÍ¥…°)™¥±±Ì¸Q¡”…ÑÕ…°‰•ÑÝ••¸µÉ•…ÍÕÁÁ±¥•Ì½•™™¥¥•¹Ð•ÅÕ…±¥Ñä°¹½Ð)Ñ¡”¹Õµ•É¥…°µ…ÍÑ•È¥‘•¹Ñ¥Ñä™¥•±¸Q¡”ÍÑÉÕÑÕÉ…°‘•Á•¹‘•¹ÐÍ¡…Á”ÑÉ¥…¹±”¥ÌÍÕÁÁ±¥•‰ä)Ñ¡”…ÑÕ…°™¥¹¥Ñ”½É¥¥¹…°É•…Ñ¥½¸½É•µ½Ù…°É…µµ…È¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A…¥ÉA…Ñ¡1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤(€€€€¡¤¨¤¡Àè¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬¹A…Ñ ¤¨¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤(€€€€¡¡1…‰•°è£Š~¡¤°¹¥¹È€ ¹¥¹°ƒŠ~¡¨±ÃŠ~¤§Š~¤è(€€€€€ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½Ñ1…‰•±)…¸ÀÈ€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬(€€€€€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬§Š" (€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¬¤¹…ÍÍ¥¹µ•¹Ð¤è(€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­)…¸ÀÈ…¹¡½Èƒ>è¤¤¹‰…¹¬¹½•˜¤¨(€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­M¡…Á•)…¸ÀÈ…¹¡½Èƒ>è¤¹Á¡åÍ¥…±A…¥È¹Í¡…Á”¤¨À¤ô(€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­)…¸ÀÈ…¹¡½Èƒ>èœ¤¤¹‰…¹¬¹½•˜¤¨(€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­M¡…Á•)…¸ÀÈ…¹¡½Èƒ>èœ¤¹Á¡åÍ¥…±A…¥È¹Í¡…Á”¤¨À¤èõ‰ä(€±•Ð èô¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­	•ÑÝ••¹I•…‘)…¸ÀÈ…¹¡½Èƒ>èèœ¤¹Á¡åÍ¥…±A…¥È(€ÉÜoŠA…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA…¥ÉQÉ¥…¹±•)…¸ÀÈ…¹¡½Èƒ>èèœ¤¨Át(€…ÁÁ±ä ¹½•™˜(€¥¹ÑÉ¼Ð¡Ð(€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•¥á•‘I½±•É••)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¬¡¬(€…ÁÁ±ä…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M•±•Ñ•‘A…¥ÉI•…‘)…¸ÀÈ…¹¡½Èƒ>±Ì¬¡¬¡9…µ•Ì¤¨À¡1…‰•°(€ÉÜl¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­M¡…Á•)…¸ÀÈ…¹¡½Èƒ>è¤¹Á¡åÍ¥…±A…¥È¹É•…‘Ì¤¨Át(€•á…Ð¡Ð((¼´%¹Í•ÉÐ¥¸‘¥É•Ðµ…ÍÑ•È…™Ñ•ÈQÉ…•=Á•¹A…Ñ¡1½…°½QÉ…•A…¥ÉA…Ñ¡1½…°¸)I•ÅÕ¥É•ÌÑÕ…±ÍÍ¥¹•‘A…Ñ¡Y•Ñ½ÉI•Á±…å)…¸ÀÈ…¹Ñ¡”¹•Ü•á…Ð)…¹½¹¥…°±½…°…‰Í½±ÕÑ”±…‰•°µ•µ‰•ÉÍ¡¥À±•µµ„¸ÑÕ…°…ÍÍ¥¹µ•¹Ð)¥ÌÑ¡”•á¥ÍÑ¥¹œÕ¹¥ÅÕ•±äÉ•ÍÑÉ¥Ñ•Í½ÕÉ”°¹½Ð„¹•Ü¡½¥”¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•1½…±ÍÍ¥¹µ•¹Ñ‰Í)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤è(€€€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•Ð¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±1½…±ÍÍ¥¹µ•¹Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À(€€€±•Ð­äèõ…ÑÕ…±=±‘1…Ñ•É%¹¡•É¥Ñ•‘Q¡É••1¥ÍÑ-•äÐÌÈ(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹½µ¥¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±½µÁ…É¥Í½¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À¤(€€€ƒŠ"¤³Š"¯Š"#>¹µ•µ‰•ÉÌ°(€€€€€…ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½Ñ1…‰•±)…¸ÀÈ­ä(€€€€€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬(€€€€€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬§Š" (€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤¹…ÍÍ¥¹µ•¹Ðèõ‰ä(€±…ÍÍ¥…°(€‘Í¥µÀ½¹±ä(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€¥¹ÑÉ¼¤(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±1½…±ÍÍ¥¹µ•¹Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À(€±•Ð­äèõ…ÑÕ…±=±‘1…Ñ•É%¹¡•É¥Ñ•‘Q¡É••1¥ÍÑ-•äÐÌÈ(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹½µ¥¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±½µÁ…É¥Í½¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À¤(€±•ÐØèõ…ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½Ñ1…‰•±)…¸ÀÈ­ä(€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬¤(€¡…Ù”¡ØéÛŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰ÍA…Ñ¡1…‰•±Í)…¸ÀÈ…¹¡½Èƒ>Àèõ‰ä(€€€Õ¹™½±Ø…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±1½…±ÍÍ¥¹µ•¹Ñ)…¸ÀÈ(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ…¹½¹¥…±1½…±‰Í½±ÕÑ•5•µ)…¸ÀÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰ÍA…Ñ¡1…‰•±Í)…¸ÀÈ…¹¡½Èƒ>À¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰ÍI•ÍÑÉ¥Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰Í9½I…Ý)…¸ÀÈ…¹¡½Èƒ>À¡À¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±M•¹‘±½ÍÕÉ•)…¸ÀÈ…¹¡½Èƒ>À¡À¤¤(€½‰Ñ…¥¸ƒŠ~¡¨±¬±¡¬±¡¼±¡«Š~¤èô¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰Í5•µ)…¸ÀÈ…¹¡½Èƒ>À¡ÀØ¤¹µÀ¡Ø(€É•™¥¹”ƒŠ~¡¬±¡¬°ýŠ~¤(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•ÍÍ¥¹µ•¹ÑÍá…Ñ)…¸ÀÈÀ€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡À¤¸È¸Ä­t(€•á…Ð1¥ÍÐ¹µ•µ}µ…À¹µÁÈƒŠ~¡¨±1¥ÍÐ¹µ•µ}™¥±Ñ•È¹µÁÈƒŠ~¡1¥ÍÐ¹µ•µ}™¥¹I…¹”¹µÁÈ¨¹¥Í1Ð±¡¿Š~¤±¡«Š~¤((¼´´½µÁ±•Ñ”…ÑÕ…°Í•±•Ñ•<½½•™™¥¥•¹ÐÉ•Á±…ä°¹¼…ÍÍ•ÉÑ¥½¸)…‰½ÕÐÕ¹¡½Í•¸Á…Ñ Ù…±Õ•Ì¸Q¡”É•µ…¥¹¥¹œÑÉ¥…¹±”•ÅÕ…Ñ¥½¹Ì…É”)Ñ¡”ÁÕÉ•±äÍÑÉÕÑÕÉ…°ÑÉ…¹ÍÁ½ÉÐ½µÁ…Ñ¥‰¥±¥Ñä™½ÈÑ¡”½É¥¥¹…°)¹¥¹”ÁÉ¥µ¥Ñ¥Ù”‰…¹­Ì…¹Ñ¡•¥È½µÁ½Í•<½±…‰•°µ…ÁÌ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•ÍÍ¥¹•‘A…Ñ¡Y•Ñ½É1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤è(€€€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•Ð¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±1½…±ÍÍ¥¹µ•¹Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À(€€€±•Ð­äèõ…ÑÕ…±=±‘1…Ñ•É%¹¡•É¥Ñ•‘Q¡É••1¥ÍÑ-•äÐÌÈ(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹½µ¥¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±½µÁ…É¥Í½¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À¤(€€€…ÑÕ…±A…Ñ¡ÍÍ¥¹µ•¹ÑY•Ñ½È­ä(€€€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­)…¸ÀÈ…¹¡½Èƒ>è¤¤¹‰…¹¬(€€€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­)…¸ÀÈ…¹¡½Èƒ>è¤¤¹‰…¹¬€Ä(€€€€€€¡…ÑÕ…±A¡åÍ¥…±ÍÍ¥¹µ•¹ÑQÉ…¹ÍÁ½ÉÐÐÌÈ­ä€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­M¡…Á•)…¸ÀÈ…¹¡½Èƒ>è¤¹Á¡åÍ¥…±=Á•¸(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­M¡…Á•)…¸ÀÈ…¹¡½Èƒ>è¤¹Á¡åÍ¥…±A…¥È¤ô(€€€…ÑÕ…±A…Ñ¡ÍÍ¥¹µ•¹ÑY•Ñ½È­ä(€€€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­)…¸ÀÈ…¹¡½Èƒ>èœ¤¤¹‰…¹¬(€€€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­)…¸ÀÈ…¹¡½Èƒ>èœ¤¤¹‰…¹¬€Ä(€€€€€€¡…ÑÕ…±A¡åÍ¥…±ÍÍ¥¹µ•¹ÑQÉ…¹ÍÁ½ÉÐÐÌÈ­ä€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­M¡…Á•)…¸ÀÈ…¹¡½Èƒ>èœ¤¹Á¡åÍ¥…±=Á•¸(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍ]¥­M¡…Á•)…¸ÀÈ…¹¡½Èƒ>èœ¤¹Á¡åÍ¥…±A…¥È¤èõ‰ä(€‘Í¥µÀ½¹±ä(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ð¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±1½…±ÍÍ¥¹µ•¹Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À(€±•Ð­äèõ…ÑÕ…±=±‘1…Ñ•É%¹¡•É¥Ñ•‘Q¡É••1¥ÍÑ-•äÐÌÈ(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹½µ¥¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±½µÁ…É¥Í½¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À¤(€…ÁÁ±ä…ÑÕ…±M•±•Ñ•‘QÉ…¹ÍÁ½ÉÑ•‘A…Ñ¡Y•Ñ½ÉI•Á±…å)…¸ÀÈ(€ƒ
+Ü¥¹ÑÉ¼¤Ä¡(€€€½‰Ñ…¥¸ƒŠ~¡¬±¡¬±¡ÛŠ~¤èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•1½…±ÍÍ¥¹µ•¹Ñ‰Í)…¸ÀÈ…¹¡½Èƒ>±Ì¤(€€€¡…Ù”¡1…‰•°è£Š~¡­ä¤°¹¥¹°ƒŠ~¡Ä¸Ä±Ä¸ËŠ~§Š~¤éÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½Ñ1…‰•±)…¸ÀÈ(€€€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬§Š" (€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤¹…ÍÍ¥¹µ•¹Ðèõ‰ä(€€€€€Í¥µÁ„m…ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½Ñ1…‰•±)…¸ÀÈ±¡‘tÕÍ¥¹œ¡Ø(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Á•¹A…Ñ¡1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¬¡¬(€€€€€€¡­ä¤¤Ä¸ÄÄ¸È¡9…µ•Ì¡1…‰•°(€ƒ
+Ü¥¹ÑÉ¼¤¨Ä¡(€€€½‰Ñ…¥¸ƒŠ~¡¬±¡¬±¡ÛŠ~¤èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•1½…±ÍÍ¥¹µ•¹Ñ‰Í)…¸ÀÈ…¹¡½Èƒ>±Ì¤(€€€¡…Ù”¡1…‰•°è£Š~¡­ä¤°¹¥¹È€ ¹¥¹°ƒŠ~¡­ä¨±ÇŠ~¤§Š~¤éÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½Ñ1…‰•±)…¸ÀÈ(€€€€€€¡…ÑÕ…±=±‘I•Í½±Ù•‘=Á•¸ÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬€¡…ÑÕ…±=±‘I•Í½±Ù•‘A…¥ÈÐÌÈ84]5…ÍÑ•È¤¹‰…¹¬§Š" (€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤¹…ÍÍ¥¹µ•¹Ðèõ‰ä(€€€€€Í¥µÁ„m…ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½Ñ1…‰•±)…¸ÀÈ±¡‘tÕÍ¥¹œ¡Ø(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A…¥ÉA…Ñ¡1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¬¡¬(€€€€€€¡­ä¤¤€¡­ä¨¤Ä¡9…µ•Ì¡1…‰•°((¼´´½µÁ±•Ñ”½±É•Ñ…¥¹•ÄÉ•……ÐÑ¡”…ÑÕ…°Í•±•Ñ•)™¥ÉÍÐµµ…É¬½‰…Í¥Ì½É‘¥¹…°¥ÌÁ…ÉÐ½˜Ñ¡¥Ì•á…Ð±½…°­•äÉ•…¸)9¼ÍÕÉÙ¥Ù¥¹œ•áÑ•É¥½È‰…Í¥Ì½È¹Õµ•É¥…°é•É¼¥ÌÕÍ•¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉI•…‘1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤(€€€€¡ØÀëŠW]	Ï]¥¹Í•Ð5…É¬¤(€€€€¡¡ØéØÃŠ" ¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈ(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¬¤¹ÁÉ¥½È¤(€€€€¡¡I…¹”éØÀ¸Äñ±½‰…±I½±•Ì¹±•¹Ñ ¤¡ÐéI•…¤(€€€€¡¡ÐéÓŠ"!ÁÉ¥½ÉI•…€¡±½‰…±I½±•Ì¹•ÐƒŠ~¡ØÀ¸Ä±¡I…¹—Š~¤¤ØÀ¸È¸ÈØÀ¸È¸Ä¤(€€€€¡”é1¥¹¬8¹Ù…°¤¡¡”é—Š"!™¥á•‘I½±•I…ÝI•…‘ÌI¹™½É•ÍÐÐ¤è(€€€€¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è”ô¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”èœ”èõ‰ä(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€¡…Ù”¡Àèô¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¸È¸Ä(€¡…Ù” Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±	É…¹¡Y…±¥‘)…¸ÀÈÀ¡À(€¡…Ù”¡´é…ÑÕ…±=±‘AÉ½Ù•¹…¹•A¡åÍ¥…±5…Ñ ÐÌÈ]5…ÍÑ•È€¡„À¤€¡ŒÀ¤€¡À¤èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥ÑQÉÕ•±½‰…±5…ÍÑ•ÉI•½É‘)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ½µÁ±•Ñ•±½‰…±	É…¹¡)…¸ÀÈ…Ð¡À(€€€ÍÁ±¥Ð…Ð¡À(€€€ƒ
+Ü•á…Ð¡À¸È(€€€ƒ
+Ü•á…Ð…±Í”¹•±¥´¡À(€¡…Ù”¡I•…éÓŠ" ¡±½‰…±Q…‰±”À¤¹­•åI•…¬èõ‰ä(€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘Å)…¸ÀÈÀ¬ À¡´¡9…µ•Ít(€€€¡…Ù”¡ÁÉ¥½ÈéÓŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉI•…‘Í)…¸ÀÈ¬€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤èõ‰ä(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉI•…‘Í)…¸ÀÈ(€€€€€…ÁÁ±ä1¥ÍÐ¹µ•µ}™±…Ñ5…À¹µÁÈ(€€€€€•á…ÐƒŠ~¡ØÀ±¡Ø±‰äÍ¥µÁ„m¡I…¹•tÕÍ¥¹œ¡ÓŠ~¤(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•½µÁ±•Ñ•I•…‘)…¸ÀÈ(€€€Í¥µÀm¡ÁÉ¥½Ét(€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ”(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•Q½­•¹±½ÍÕÉ•)…¸ÀÈ…¹¡½Èƒ>±Ì¬¡¬Ð¡I•…¡”¤((¼´%¹Í•ÉÐ¥¸‘¥É•Ðµ…ÍÑ•È¹•…È…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥ÉÍÑQÉ…•5•µ)…¸ÀÈ°)…™Ñ•È1½…±I½±•Ì¹½Ñ…Ñ¥½¸…¹™¥ÉÍÐÑÉ…”‘•™¥¹¥Ñ¥½¹Ì¸I•ÅÕ¥É•Ì)ÑÕ…±ÍÍ¥¹•‘=É‘¥¹…±=É‘•É)…¸ÀÈ¸9Õµ‰•É•É½±”½ÕÉÉ•¹”ÍÑ…åÌ)½É¥¥¹…°°¥¹±Õ‘¥¹œ…¸•µÁÑä™¥ÉÍÐµ…É¬½‰…Í¥Ì¸€´¼)±½…°¹½Ñ…Ñ¥½¸€‰I½±•-•åÐˆ¤ôù…ÑÕ…±=±‘AÉ•É…Á¡%¹‘•á•‘I½±•…Í-•äÐÌÈ(€5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È¤()‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM•±•Ñ•‘I½±•=É‘¥¹…±Í)…¸ÀÈ£>éM¥¹…ÑÕÉ”¤é1¥ÍÐ€¡¥¸±½‰…±I½±•Ì¹±•¹Ñ ¤èô(€€¡1¥ÍÐ¹™¥¹I…¹”±½‰…±I½±•Ì¹±•¹Ñ ¤¹™¥±Ñ•È€¡™Õ¸¤ôùI½±•-•åÐ§Š"#>¹µ•µ‰•ÉÌ¤()‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥ÉÍÑÑ)…¸ÀÈ¡Àé¤¡¤é¥¸±½‰…±I½±•Ì¹±•¹Ñ ¤ëŠW]	Ï]¥¹Í•Ð5…É¬èô(€€¡¤¹Ù…°°¡À¸Ä¸È¸Ä¸È¸È¸È¸È¤¤¸Ä°¡À¸Ä¸È¸È¤¤¸Ä¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉI•½É‘ÍÑ)…¸ÀÈ¡Àé¤¡¬é-•ä¤è(€€€€¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ¬¤¹ÁÉ¥½Èô(€€€€€€ ¡1¥ÍÐ¹™¥¹I…¹”±½‰…±I½±•Ì¹±•¹Ñ ¤¹™¥±Ñ•È€¡™Õ¸¤ôùI½±•-•åÐ¤õ¬¤¤¹µ…À(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥ÉÍÑÑ)…¸ÀÈÀ¤èõ‰ä(€±…ÍÍ¥…°(€Í¥µÀ½¹±äm…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉAÉ¥½É¥ÉÍÑI•½É‘Í)…¸ÀÈ°(€€€1¥ÍÐ¹±•¹Ñ¡}½™¸±‘¥™}Á½ÌÉ™°±1¥ÍÐ¹•Ñ}½™¸±¥¸¹…ÍÑ}•Å}Í•±™t(€¡…Ù”¡¬ëŠ"¤é¥¸±½‰…±I½±•Ì¹±•¹Ñ °(€€€€€…ÑÕ…±=±‘½µÁ½¹•¹Ñ%¹¡•É¥Ñ•‘I½±”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<¬ô(€€€€€€€Í½µ”€¡±½‰…±I½±•Ì¹•Ð¤¤ƒŠPI½±•-•åÐ¤õ¬èõ‰ä(€€€¥¹ÑÉ¼¤(€€€½¹ÍÑÉÕÑ½È(€€€ƒ
+Ü¥¹ÑÉ¼¡¤(€€€€€•á…Ð€¡…ÑÕ…±=±‘AÉ•É…Á¡%¹‘•á•‘I½±•…Í-•å}Õ¹¥ÅÕ”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”(€€€€€€€µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È¤¬¡¤¤¹Íåµ´(€€€ƒ
+Ü¥¹ÑÉ¼¡¤(€€€€€ÉÜoŠA¡¥t(€€€€€•á…Ð…ÑÕ…±=±‘AÉ•É…Á¡%¹‘•á•‘I½±•…Í-•å}‘•½‘”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”(€€€€€€€µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È¤(€€´´1¥Ñ•É…°µ…À½™¥±Ñ•É5…À¥‘•¹Ñ¥ÑäÝ¥Ñ Ñ¡”Í…µ”½É¥¥¹…°½É‘¥¹…°¸(€Í¥µÁ}ÉÜm¡­t(€•¹•É…±¥é”1¥ÍÐ¹™¥¹I…¹”±½‰…±I½±•Ì¹±•¹Ñ õ°(€¥¹‘ÕÑ¥½¸°Ý¥Ñ (€ð¹¥°ôùÉ™°(€ð½¹Ì¤°¥ ôø(€€€‰å}…Í•Ì¡ éI½±•-•åÐ¤õ¬€ðìø(€€€€€Í¥µÀm¡ ±¥ ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥ÉÍÑÑ)…¸ÀÉt()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•¥ÉÍÑ=É‘•É•‘)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤¡Àé¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥ÉÍÑQÉ…•)…¸ÀÈ…¹¡½Èƒ>Àô(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM•±•Ñ•‘I½±•=É‘¥¹…±Í)…¸ÀÈƒ>¤¹µ…À€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥ÉÍÑÑ)…¸ÀÈÀ¤èõ‰ä(€±…ÍÍ¥…°(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥ÉÍÑQÉ…•)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ1½…±M½ÕÉ•AÉ½©•Ñ¥½¹)…¸ÀÈ(€Í¥µÀ½¹±äm1¥ÍÐ¹™±…Ñ5…Á}µ…À±Õ¹Ñ¥½¸¹½µÁ}‘•™t(€Í¥µÁ}ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉI•½É‘ÍÑ)…¸ÀÉt(€¡…Ù”¡8è¡±½‰…±=É‘•È¹™¥±Ñ•È€¡™Õ¸¬ôù¯Š"#>¹µ•µ‰•ÉÌ¤¤¹9½‘ÕÀèõ¡=É‘•È¹™¥±Ñ•È|(€¡…Ù”¡ èõTÀÝÑÕ…±ÍÍ¥¹•‘=É‘¥¹…°¹…Ñ¡•É•‘¥ÉÍÑ=É‘•É•±½‰…±I½±•Ì¹±•¹Ñ (€€€€¡™Õ¸¤ôùI½±•-•åÐ¤¤€¡±½‰…±=É‘•È¹™¥±Ñ•È€¡™Õ¸¬ôù¯Š"#>¹µ•µ‰•ÉÌ¤¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥ÉÍÑÑ)…¸ÀÈÀ¤€¡™Õ¸|ôùÉ™°¤¡8(€Í¥µÁ„mTÀÝÑÕ…±ÍÍ¥¹•‘=É‘¥¹…°¹Í•±•Ñ•‘=É‘¥¹…±Ì±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM•±•Ñ•‘I½±•=É‘¥¹…±Í)…¸ÀÈ±¡±±t(€€€ÕÍ¥¹œ¡ ()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I½±•=É‘•É)…¸ÀÈ£>éM¥¹…ÑÕÉ”¤è(€€€1½…±I½±•Ìƒ>ô¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM•±•Ñ•‘I½±•=É‘¥¹…±Í)…¸ÀÈƒ>¤¹µ…À±½‰…±I½±•Ì¹•Ðèõ‰ä(€±…ÍÍ¥…°(€±•Ðèõ…ÑÕ…±=±‘½µÁ½¹•¹Ñ%¹¡•É¥Ñ•‘I½±”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<(€±•ÐÄèõ™Õ¸Èôù‘•¥‘”€£Š"¯Š"#>¹µ•µ‰•ÉÌ±¬õÍ½µ”È¤(€¡…Ù”¡ëŠ"¬È±¬õÍ½µ”ËŠI‘•¥‘”¡¯Š"#>¹µ•µ‰•ÉÌ¤õÄÈèõ‰ä(€€€¥¹ÑÉ¼¬È (€€€…ÁÁ±ä½¹ÉÉœ‘•¥‘”(€€€…ÁÁ±äÁÉ½Á•áÐ(€€€½¹ÍÑÉÕÑ½È(€€€ƒ
+Ü¥¹ÑÉ¼¡¬(€€€€€•á…ÐƒŠ~¡¬±¡¬±£Š~¤(€€€ƒ
+ÜÉ¥¹ÑÉ¼ƒŠ~¡°±¡°±¡ËŠ~¤(€€€€€¡…Ù”¡”èõ…ÑÕ…±=±‘½µÁ½¹•¹Ñ%¹¡•É¥Ñ•‘I½±•}¥¹©•Ñ¥Ù•M½µ”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”(€€€€€€€µÕ±Ð	Í•Ð-Í•Ð<¬°È ¡È(€€€€€Í¥µÁ„m¡•tÕÍ¥¹œ¡°(€¡…Ù” ÀèõTÀÝÑÕ…±ÍÍ¥¹•‘=É‘¥¹…°¹™¥±Ñ•É5…ÁA¡åÍ¥…±M•±•Ñ•(€€€€¡™Õ¸¬ôù‘•¥‘”¡¯Š"#>¹µ•µ‰•ÉÌ¤¤Ä¡±½‰…±=É‘•È(€¡…Ù”¡±¥ÍÐé±½‰…±I½±•Ìô¡1¥ÍÐ¹™¥¹I…¹”±½‰…±I½±•Ì¹±•¹Ñ ¤¹µ…À±½‰…±I½±•Ì¹•Ðèõ‰ä(€€€ÉÜm1¥ÍÐ¹™¥¹I…¹”±1¥ÍÐ¹µ…Á}½™¹t(€€€•á…Ð€¡1¥ÍÐ¹½™¹}•Ð|¤¹Íåµ´(€¡…Ù”¡ÀëŠ"¤é¥¸±½‰…±I½±•Ì¹±•¹Ñ ±Ä€¡±½‰…±I½±•Ì¹•Ð¤¤õ‘•¥‘”¡I½±•-•åÐ§Š"#>¹µ•µ‰•ÉÌ¤èõ‰ä(€€€¥¹ÑÉ¼¤(€€€•á…Ð€¡¡€¡I½±•-•åÐ¤¤€¡±½‰…±I½±•Ì¹•Ð¤¤(€€€€€€¡…ÑÕ…±=±‘AÉ•É…Á¡%¹‘•á•‘I½±•…Í-•å}‘•½‘”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”(€€€€€€€µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È¤¤¤¹Íåµ´(€…±Œ(€€€1½…±I½±•Ìƒ>õ±½‰…±I½±•Ì¹™¥±Ñ•ÈÄèõ À(€€€|ô ¡1¥ÍÐ¹™¥¹I…¹”±½‰…±I½±•Ì¹±•¹Ñ ¤¹µ…À±½‰…±I½±•Ì¹•Ð¤¹™¥±Ñ•ÈÄèô(€€€€€½¹ÉÉœ€¡1¥ÍÐ¹™¥±Ñ•ÈÄ¤¡±¥ÍÐ(€€€|ô¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM•±•Ñ•‘I½±•=É‘¥¹…±Í)…¸ÀÈƒ>¤¹µ…À±½‰…±I½±•Ì¹•Ðèõ‰ä(€€€€€ÉÜm1¥ÍÐ¹™¥±Ñ•É}µ…Át(€€€€€Í¥µÀmÕ¹Ñ¥½¸¹½µÁ}‘•˜±¡À±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM•±•Ñ•‘I½±•=É‘¥¹…±Í)…¸ÀÉt((¼´´•¹Õ¥¹”Í•±•Ñ•É½±”½É‘¥¹…°ÍÕÁÁ±¥•Ì¥ÑÌ•á…Ð™¥ÉÍÐÑÕÁ±”)¥¹Í¥‘”Ñ¡…Ð­•ä°¹½Ð„É•ÁÉ•Í•¹Ñ…Ñ¥Ù”¡½Í•¸‰ä¹Õµ•É¥ŒÙ…±Õ”¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•¥ÉÍÑÑ=Ý¹•É)…¸ÀÈ£>éM¥¹…ÑÕÉ”¤¡Àé¤(€€€€¡¤é¥¸±½‰…±I½±•Ì¹±•¹Ñ ¤¡¡¤é§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM•±•Ñ•‘I½±•=É‘¥¹…±Í)…¸ÀÈƒ>¤è(€€€I½±•-•åÐ§Š"#>¹µ•µ‰•ÉÌƒŠ"œ(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥ÉÍÑÑ)…¸ÀÈÀ§Š" ¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈÀ€¡I½±•-•åÐ¤¤¤¹ÁÉ¥½Èèõ‰ä(€¡…Ù”¡¬éI½±•-•åÐ§Š"#>¹µ•µ‰•ÉÌèô¡1¥ÍÐ¹µ•µ}™¥±Ñ•È¹µÀ¡¤¤¸È(€É•™¥¹”ƒŠ~¡¡¬°ýŠ~¤(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉI•½É‘ÍÑ)…¸ÀÉt(€•á…Ð1¥ÍÐ¹µ•µ}µ…À¹µÁÈƒŠ~¡¤±1¥ÍÐ¹µ•µ}™¥±Ñ•È¹µÁÈƒŠ~¡1¥ÍÐ¹µ•µ}™¥¹I…¹”¹µÁÈ¤¹¥Í1Ð±‰äÍ¥µÃŠ~¤±É™³Š~¤((¼´´•¹Õ¥¹”ÁÉ•Ù¥½ÕÌ½ÕÑÁÕÐ±½…°½•™™¥¥•¹ÐÑ¡•½É•´(¡É•ÍÑÉ¥Ñ•Ñ¼…ÑÕ…°É•Ñ…¥¹•½±Á¡åÍ¥…°É…ÜÉ•…Ñ½­•¹Ì¤¸)Q¡¥Ì¥ÌÑ¡”¥¹‘ÕÑ¥½¸É••¥ÁÐ½˜Ñ¡”ÁÉ•Ù¥½ÕÌÍ…µ”µ±…Ü)•µ¥ÑÑ•È¸%Ð¥Ì¹½Ð„Í•½¹¹Õµ•É¥Œ½•™™¥¥•¹Ð…±±‰…¬¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉÉ½ÕÁ•‘1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤(€€€€¡ØÀëŠW]	Ï]¥¹Í•Ð5…É¬¤(€€€€¡¡ØéØÃŠ" ¡…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈ(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤¬¤¹ÁÉ¥½È¤(€€€€¡¡I…¹”éØÀ¸Äñ±½‰…±I½±•Ì¹±•¹Ñ ¤¡”ÀéŠ*U,¤(€€€€¡¡I½±”éµ…Ñ ±½‰…±I½±•Ì¹•ÐƒŠ~¡ØÀ¸Ä±¡I…¹—Š~¤Ý¥Ñ (€€€€€ð€¹¥¹°”ôù”Àô¹¥¹°”¸Ä(€€€€€ð€¹¥¹È€ ¹¥¹ÈÄ¤ôù”Àô¹¥¹ÈÄ(€€€€€ð|ôù…±Í”¤(€€€€¡¡AÉ•Ù1½…°ëŠ"TTœÄ±ÇŠ"!ÁÉ¥½ÉM¡…Á”¹­•åÏŠKŠ"$°(€€€€€€£Š"ÈÃŠ"!ÁÉ¥½ÉM¡…Á”¹É•…‘ÌÄ$³Š"°é1¥¹¬8¹Ù…°°(€€€€€€€€ ¹É…Ü°éI•…§Š"!ÁÉ¥½É•½‘”ÈÃŠIT°õTœ°§ŠH(€€€€€ÁÉ¥½ÉI…ÜTÄ$õÁÉ¥½ÉI…ÜTœÄ$¤è(€€€…ÑÕ…±=±‘µ¥ÑÑ•‘I½±•½•™™¥¥•¹ÐÐÌÈ€¡@€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”è¤¤”ÀØÀ¸È¸ÈØÀ¸È¸Äô(€€€€€…ÑÕ…±=±‘µ¥ÑÑ•‘I½±•½•™™¥¥•¹ÐÐÌÈ€¡@€ ¡>…¹¡½Èƒ>¤¹É…Ý9…Ñ¥Ù”èœ¤¤”ÀØÀ¸È¸ÈØÀ¸È¸Äèõ‰ä(€ÉÜm…ÑÕ…±áÁ±¥¥ÑAÉ¥½Éµ¥ÍÍ¥½¹½•™™¥¥•¹Ñ)…¸ÀÈ±…ÑÕ…±áÁ±¥¥ÑAÉ¥½Éµ¥ÍÍ¥½¹½•™™¥¥•¹Ñ)…¸ÀÉt(€½¹È€Ä(€…ÁÁ±ä1¥ÍÐ¹µ…Á}½¹É}±•™Ð(€¥¹ÑÉ¼Ä¡Ä(€¡…Ù”¡´èõ½™}‘•¥‘•}•Å}ÑÉÕ”€¡1¥ÍÐ¹µ•µ}™¥±Ñ•È¹µÀ¡Ä¤¸È(€…ÁÁ±ä¡AÉ•Ù1½…°||Ä€¡1¥ÍÐ¹µ•µ}™¥±Ñ•È¹µÀ¡Ä¤¸Ä(€¥¹ÑÉ¼ÈÀ¡È°¡°(€¡…Ù”¡Ðè ¹É…Ü°éI•…§Š"!ÁÉ¥½ÉI•…€¡±½‰…±I½±•Ì¹•ÐƒŠ~¡ØÀ¸Ä±¡I…¹—Š~¤¤ØÀ¸È¸ÈØÀ¸È¸Äèõ‰ä(€€€…Í•Ì¡É”é±½‰…±I½±•Ì¹•ÐƒŠ~¡ØÀ¸Ä±¡I…¹—Š~¤Ý¥Ñ (€€€ð¥¹°”ôø(€€€€€Í¥µÀ½¹±äm¡É•t…Ð¡I½±”(€€€€€…ÁÁ±ä1¥ÍÐ¹µ•µ}™±…Ñ5…À¹µÁÈ(€€€€€É•™¥¹”ƒŠ~¡ÈÀ°ý|±¡³Š~¤(€€€€€…ÁÁ±ä1¥ÍÐ¹µ•µ}™±…Ñ5…À¹µÁÈ(€€€€€•á…ÐƒŠ~¡Ä±1¥ÍÐ¹µ•µ}™¥±Ñ•È¹µÁÈƒŠ~ ¡1¥ÍÐ¹µ•µ}™¥±Ñ•È¹µÀ¡Ä¤¸Ä±‰äÍ¥µÀm¡´±¡I½±•wŠ~¤±¡ËŠ~¤(€€€ð¥¹ÈÈÄôø(€€€€€…Í•ÌÈÄÝ¥Ñ (€€€€€ð¥¹°¼ôùÍ¥µÀm¡É•t…Ð¡I½±”(€€€€€ð¥¹È¬Àôø(€€€€€€€Í¥µÀ½¹±äm¡É•t…Ð¡I½±”(€€€€€€€…ÁÁ±ä1¥ÍÐ¹µ•µ}™±…Ñ5…À¹µÁÈ(€€€€€€€É•™¥¹”ƒŠ~¡ÈÀ°ý|±¡³Š~¤(€€€€€€€…ÁÁ±ä1¥ÍÐ¹µ•µ}™±…Ñ5…À¹µÁÈ(€€€€€€€•á…ÐƒŠ~¡Ä±1¥ÍÐ¹µ•µ}™¥±Ñ•È¹µÁÈƒŠ~ ¡1¥ÍÐ¹µ•µ}™¥±Ñ•È¹µÀ¡Ä¤¸Ä±‰äÍ¥µÀm¡´±¡I½±•wŠ~¤±¡ËŠ~¤(€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉI•…‘1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¡9…µ•Ì¬¡¬ØÀ¡Ø¡I…¹”(€€€€ ¹É…Ü°¤¡Ð°€¡‰äÍ¥µÀm™¥á•‘I½±•I…ÝI•…‘Ít¤((¼´%¹Í•ÉÐ¥¸‘¥É•Ðµ…ÍÑ•È…™Ñ•ÈQÉ…•AÉ¥½ÉÉ½ÕÁ•‘1½…°Ý¥Ñ )ÑÕ…±5…ÍÑ•ÉQÉ…•AÉ¥½É=É‘•É)…¸ÀÈ…¹ÑÕ…±ÍÍ¥¹•‘¡½Í•¹I•…‘ÍI•Á±…å)…¸ÀÈ¸)=¹±äÑ¡”…ÑÕ…°ÁÉ•Ù¥½ÕÌ•µ¥ÑÑ•Á•ÈµÄ±½…±¥Ñä¥¹‘ÕÑ¥½¸É•µ…¥¹Ì)„Á¡åÍ¥…°ÁÉ•µ¥Í”¸9¼•ÅÕ…±¥Ñä½˜Õ¹¡½Í•¸•¹Ñ¥É”ÁÉ¥½ÈÁ½±å¹½µ¥…°¸€´¼()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M•±•Ñ•‘AÉ¥½É½•™™1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤(€€€€¡¡AÉ•Ù1½…°ëŠ"TTœÄ±ÇŠ"!ÁÉ¥½ÉM¡…Á”¹­•åÏŠKŠ"$°(€€€€€€£Š"ÈÃŠ"!ÁÉ¥½ÉM¡…Á”¹É•…‘ÌÄ$³Š"°é1¥¹¬8¹Ù…°°(€€€€€€€€ ¹É…Ü°éI•…§Š"!ÁÉ¥½É•½‘”ÈÃŠIT°õTœ°§ŠH(€€€€€ÁÉ¥½ÉI…ÜTÄ$õÁÉ¥½ÉI…ÜTœÄ$¤(€€€€¡¤é¥¸±½‰…±I½±•Ì¹±•¹Ñ ¤¡¡¤é§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM•±•Ñ•‘I½±•=É‘¥¹…±Í)…¸ÀÈƒ>¤è(€€€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•Ðœèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•ÐQèèõ™Õ¸àôù…ÑÕ…±=±‘=ÕÁ¥•‘A¡åÍ¥…±Õ…É‘•‘AÉ¥½ÈÐÌÈ€¡>…¹¡½Èƒ>¤€¡™Õ¸”éôùµÕ±Ð€ ¹¥¹°”¤¤(€€€€€œØ¹Ðƒ>!…Éƒ>%¹Ð€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤@à(€€€…ÑÕ…±=ÕÑÁÕÑ½•™™¥¥•¹Ð€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥ÉÍÑÑ)…¸ÀÈÀ¤¤¸È¸Ä(€€€€€€¡…ÑÕ…±=±‘1…Ñ•ÉA¡åÍ¥…±I½±•¹ÑÉäÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð€¡Qèè¤(€€€€€€€€¡±½‰…±I½±•Ì¹•Ð¤¤€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥ÉÍÑÑ)…¸ÀÈÀ¤¤¸È¸È¤ô(€€€…ÑÕ…±=ÕÑÁÕÑ½•™™¥¥•¹Ð€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥ÉÍÑÑ)…¸ÀÈÀ¤¤¸È¸Ä(€€€€€€¡…ÑÕ…±=±‘1…Ñ•ÉA¡åÍ¥…±I½±•¹ÑÉäÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð€¡Qèèœ¤(€€€€€€€€¡±½‰…±I½±•Ì¹•Ð¤¤€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥ÉÍÑÑ)…¸ÀÈÀ¤¤¸È¸È¤èõ‰ä(€±…ÍÍ¥…°(€‘Í¥µÀ½¹±ä(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€±•Ð¬èõI½±•-•åÐ¤(€±•ÐÐèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥ÉÍÑÑ)…¸ÀÈÀ¤(€±•Ðœèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì(€½‰Ñ…¥¸ƒŠ~¡¡¬±¡ÓŠ~¤èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•¥ÉÍÑÑ=Ý¹•É)…¸ÀÈƒ>À¤¡¤(€¡…Ù”¡É”èõ…ÑÕ…±=±‘AÉ•É…Á¡%¹‘•á•‘I½±•…Í-•å}‘•½‘”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”(€€€µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È¤(€…Í•Ì¡Èé±½‰…±I½±•Ì¹•Ð¤Ý¥Ñ (€ð¥¹°”ôø(€€€¡…Ù”¡”é—Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM•±•Ñ•‘)…¸ÀÈƒ>èõ‰ä(€€€€€…ÁÁ±ä¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÁÈ(€€€€€•á…ÐƒŠ~¡1¥ÍÐ¹µ•µ}Ñ½¥¹Í•Ð¹µÁÈ€¡1¥ÍÐ¹µ•µ}™¥±Ñ•É5…À¹µÁÈ(€€€€€€€ƒŠ~¡±½‰…±I½±•Ì¹•Ð¤±1¥ÍÐ¹•Ñ}µ•´||±‰äÍ¥µÀm¡ÉwŠ~¤¤³Š~¡¬±¡¬±¡É”¹ÑÉ…¹Ì€¡½¹ÉÉœÍ½µ”¡È§Š~§Š~¤(€€€¡…Ù”¡œèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•Õ…É‘Í1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ”¡”(€€€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉÉ½ÕÁ•‘1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¡9…µ•Ì(€€€€€¬¡¬Ð¡Ð¤¹¥Í1Ð€ ¹¥¹°”¸Ä¤€¡‰äÍ¥µÀmÐ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥ÉÍÑÑ)…¸ÀÈ±¡Ét¤(€€€€€¡AÉ•Ù1½…°(€€€Í¥µÀ½¹±äm…ÑÕ…±=±‘1…Ñ•ÉA¡åÍ¥…±I½±•¹ÑÉäÐÌÈ±…ÑÕ…±=±‘=ÕÁ¥•‘A¡åÍ¥…±Õ…É‘•‘AÉ¥½ÈÐÌÈ°(€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘Õ…É‘•‘AÉ¥½ÈÐÌÈ±…ÑÕ…±=±‘=ÕÁ¥•‘A¡åÍ¥…±Õ…ÉÐÌÈ±…ÑÕ…±=±‘µ¥ÑÑ•‘9•áÑAÉ¥½É	…¹¬ÐÌÉt(€€€ÉÜm¡œ¸Ä±¡œ¸È¸Ä±¡œ¸È¸Ét(€€€…ÁÁ±ä…ÑÕ…±¡½Í•¹Õ…É‘•‘½•™™I•Á±…å)…¸ÀÈ(€€€ÉÜm…ÑÕ…±=±‘µ¥ÑÑ•‘I½±•áÑ•É¥½É}½•™˜ÐÌÈ±…ÑÕ…±=±‘µ¥ÑÑ•‘I½±•áÑ•É¥½É}½•™˜ÐÌÉt(€€€•á…Ð¡À(€ð¥¹ÈÈÀôø(€€€…Í•ÌÈÀÝ¥Ñ (€€€ð¥¹°¼ôø(€€€€€Í¥µÀ½¹±äm…ÑÕ…±=±‘1…Ñ•ÉA¡åÍ¥…±I½±•¹ÑÉäÐÌÈ±…ÑÕ…±=±‘=ÕÁ¥•‘A¡åÍ¥…±Õ…É‘•‘AÉ¥½ÈÐÌÈ°(€€€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘Õ…É‘•‘AÉ¥½ÈÐÌÉt(€€€ð¥¹ÈÄôø(€€€€€¡…Ù”¡-ÄéÇŠ"!-Í•Ðèõ‰ä(€€€€€€€¡…Ù”¡èõ¡É”¹ÑÉ…¹Ì€¡½¹ÉÉœÍ½µ”¡È¤(€€€€€€€É…Í•Ì¬Ý¥Ñ ƒŠ~¡­¬±¡­¯Š~¤(€€€€€€€Õ¹™½±…ÑÕ…±=±‘½µÁ½¹•¹Ñ%¹¡•É¥Ñ•‘I½±”ÐÌÈ…Ð¡(€€€€€€€ÍÁ±¥Ð…Ð¡€ðìøÍ¥µÁ}…±°m…ÑÕ…±=ÕÁ¥•‘M•±•Ñ•‘	…¹­t(€€€€€¡…Ù”¡ÄéÇŠ"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM•±•Ñ•‘-)…¸ÀÈƒ>èô(€€€€€€€¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÁÈƒŠ~¡¡-Ä±¬±¡¬±¡É”¹ÑÉ…¹Ì€¡½¹ÉÉœÍ½µ”¡È§Š~¤(€€€€€¡…Ù”¡œèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•-Õ…É‘Í1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ Ä¡Ä(€€€€€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•AÉ¥½ÉÉ½ÕÁ•‘1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¡9…µ•Ì(€€€€€€€¬¡¬Ð¡Ð¤¹¥Í1Ð€ ¹¥¹ÈÄ¤€¡‰äÍ¥µÀmÐ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥ÉÍÑÑ)…¸ÀÈ±¡Ét¤¡AÉ•Ù1½…°(€€€€€Í¥µÀ½¹±äm…ÑÕ…±=±‘1…Ñ•ÉA¡åÍ¥…±I½±•¹ÑÉäÐÌÈ±…ÑÕ…±=±‘=ÕÁ¥•‘A¡åÍ¥…±Õ…É‘•‘AÉ¥½ÈÐÌÈ°(€€€€€€€…ÑÕ…±=±‘=ÕÁ¥•‘Õ…É‘•‘AÉ¥½ÈÐÌÈ±…ÑÕ…±=±‘=ÕÁ¥•‘A¡åÍ¥…±Õ…ÉÐÌÈ±…ÑÕ…±=±‘µ¥ÑÑ•‘9•áÑAÉ¥½É	…¹¬ÐÌÉt(€€€€€ÉÜm¡œ¸Ä±¡œ¸Ét(€€€€€…ÁÁ±ä…ÑÕ…±¡½Í•¹Õ…É‘•‘-½•™™I•Á±…å)…¸ÀÈ(€€€€€ÉÜm…ÑÕ…±=±‘µ¥ÑÑ•‘I½±•áÑ•É¥½É}½•™˜ÐÌÈ±…ÑÕ…±=±‘µ¥ÑÑ•‘I½±•áÑ•É¥½É}½•™˜ÐÌÉt(€€€€€•á…Ð¡À((¼´´Q¡”…ÑÕ…°…¹½¹¥…°Í•±•Ñ•™¥ÉÍÐ±¥ÍÑÌ…±°…±¥¸Ý¥Ñ Ñ¡”)±¥Ñ•É…°±½…°½É¥¥¹…°É½±”ÁÉ½©•Ñ¥½¸¸Q¡”½±É•ÕÉÍ¥Ù”¡½Í•¸)ÁÉ½Ù•¹…¹”¥Ì½µÁ…É•ÕÍ¥¹œ½¹±ä¥ÑÌÍ•±•Ñ•Í…±…ÈÉ•…‘Ì¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•¡½Í•¹AÉ¥½É1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤(€€€€¡¡AÉ•Ù1½…°ëŠ"TTœÄ±ÇŠ"!ÁÉ¥½ÉM¡…Á”¹­•åÏŠKŠ"$°(€€€€€€£Š"ÈÃŠ"!ÁÉ¥½ÉM¡…Á”¹É•…‘ÌÄ$³Š"°é1¥¹¬8¹Ù…°°(€€€€€€€€ ¹É…Ü°éI•…§Š"!ÁÉ¥½É•½‘”ÈÃŠIT°õTœ°§ŠH(€€€€€ÁÉ¥½ÉI…ÜTÄ$õÁÉ¥½ÉI…ÜTœÄ$¤(€€€€¡½‘é5…É¯ŠI	½½°¤è(€€€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•Ðœèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•ÐQèèõ™Õ¸àôù…ÑÕ…±=±‘=ÕÁ¥•‘A¡åÍ¥…±Õ…É‘•‘AÉ¥½ÈÐÌÈ€¡>…¹¡½Èƒ>¤(€€€€€€¡™Õ¸”éôùµÕ±Ð€ ¹¥¹°”¤¤œØ¹Ðƒ>!…Éƒ>%¹Ð€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤@à(€€€±•Ð$èõÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹‰…Í¥ÍU¹¥½¸(€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥ÉÍÑQÉ…•)…¸ÀÈ…¹¡½Èƒ>À¤¹µ…À€¡™Õ¸ÐôùÐ¸È¸È¤¤(€€€…ÑÕ…±=±‘%¹¡•É¥Ñ•‘¡½Í•¹AÉ½Ù•¹…¹”ÐÌÈ½‘(€€€€€€ ¡1½…±I½±•Ìƒ>¤¹µ…À€¡…ÑÕ…±=±‘1…Ñ•ÉA¡åÍ¥…±I½±•¹ÑÉäÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð€¡Qèè¤¤¤(€€€€€$€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±5…É­¡…¥¹)…¸ÀÈ…¹¡½Èƒ>À¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹½µ¥¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í¥Í¡…¥¹)…¸ÀÈ…¹¡½Èƒ>À¤ô(€€€…ÑÕ…±=±‘%¹¡•É¥Ñ•‘¡½Í•¹AÉ½Ù•¹…¹”ÐÌÈ½‘(€€€€€€ ¡1½…±I½±•Ìƒ>¤¹µ…À€¡…ÑÕ…±=±‘1…Ñ•ÉA¡åÍ¥…±I½±•¹ÑÉäÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð€¡Qèèœ¤¤¤(€€€€€$€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±5…É­¡…¥¹)…¸ÀÈ…¹¡½Èƒ>À¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹½µ¥¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í¥Í¡…¥¹)…¸ÀÈ…¹¡½Èƒ>À¤èõ‰ä(€‘Í¥µÀ½¹±ä(€…ÁÁ±ä…ÑÕ…±¡½Í•¹AÉ½Ù•¹…¹•I•Á±…å)…¸ÀÈ(€ƒ
+ÜÍ¥µÀ(€ƒ
+Ü±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•Ðœèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É•ÉÑ¥™¥•‘1½…±Õ…É‘)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•ÐQèèõ™Õ¸àôù…ÑÕ…±=±‘=ÕÁ¥•‘A¡åÍ¥…±Õ…É‘•‘AÉ¥½ÈÐÌÈ€¡>…¹¡½Èƒ>¤(€€€€€€¡™Õ¸”éôùµÕ±Ð€ ¹¥¹°”¤¤œØ¹Ðƒ>!…Éƒ>%¹Ð€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤@à(€€€±•ÐHèô¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉM•±•Ñ•‘I½±•=É‘¥¹…±Í)…¸ÀÈƒ>¤¹µ…À(€€€€€€¡™Õ¸¤ôø¡±½‰…±I½±•Ì¹•Ð¤°¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥ÉÍÑÑ)…¸ÀÈÀ¤¤¸È¤¤(€€€¡…Ù”¡ÔéH¹µ…ÀAÉ½¹™ÍÐõ1½…±I½±•Ìƒ>èõ‰ä(€€€€€Í¥µÀmH±1¥ÍÐ¹µ…Á}µ…À±Õ¹Ñ¥½¸¹½µÁ}‘•˜±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I½±•=É‘•É)…¸ÀÉt(€€€¡…Ù”¡ˆéH¹µ…À€¡™Õ¸ÐôùÐ¸È¸Ä¤ô¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥ÉÍÑQÉ…•)…¸ÀÈ…¹¡½Èƒ>À¤¹µ…À€¡™Õ¸ÐôùÐ¸È¸Ä¤èõ‰ä(€€€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•¥ÉÍÑ=É‘•É•‘)…¸ÀÉt(€€€€€Í¥µÀmH±1¥ÍÐ¹µ…Á}µ…À±Õ¹Ñ¥½¸¹½µÁ}‘•™t(€€€¡…Ù”¡ŒéH¹µ…À€¡™Õ¸ÐôùÐ¸È¸È¤ô¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥ÉÍÑQÉ…•)…¸ÀÈ…¹¡½Èƒ>À¤¹µ…À€¡™Õ¸ÐôùÐ¸È¸È¤èõ‰ä(€€€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•¥ÉÍÑ=É‘•É•‘)…¸ÀÉt(€€€€€Í¥µÀmH±1¥ÍÐ¹µ…Á}µ…À±Õ¹Ñ¥½¸¹½µÁ}‘•™t(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±5…É­¡…¥¹)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±	…Í¥Í¡…¥¹)…¸ÀÈ(€€€ÉÜoŠA¡ˆ³ŠA¡Œ³ŠA¡Õt(€€€Í¥µÀ½¹±äoŠA1¥ÍÐ¹µ…Á}µ…À±Õ¹Ñ¥½¸¹½µÁ}‘•™t(€€€ÉÜm…ÑÕ…±¡½Í•¹I•…‘É½µ¥ÉÍÑ)…¸ÀÈ±…ÑÕ…±¡½Í•¹I•…‘É½µ¥ÉÍÑ)…¸ÀÉt(€€€Õ¹™½±H(€€€Í¥µÀ½¹±äm1¥ÍÐ¹µ…Á}µ…À±Õ¹Ñ¥½¸¹½µÁ}‘•™t(€€€…ÁÁ±ä1¥ÍÐ¹µ…Á}½¹É}±•™Ð(€€€¥¹ÑÉ¼¤¡¤(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•M•±•Ñ•‘AÉ¥½É½•™™1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¡9…µ•Ì¡AÉ•Ù1½…°¤¡¤((¼´´…¹½¹¥…°ÑÉ…”½‰Í•ÉÙ•ÈÕÍ¥¹œÑ¡”Í…µ”½É¥¥¹…°±…ÍÌ)Í…µÁ±”Ý¥Ñ …É‰¥ÑÉ…Éä™¥á•¹Õµ•É¥…°½µÁ±•Ñ¥½¸½ÕÑÍ¥‘”¥ÑÌ)½Ý¸UÍ•¸ÑÕ…°…±°µÉ½±”±½…°É•…É•Á±…äÁÉ½Ù•ÌÑ¡…ÐÑ¡”)½µÁ±•Ñ¥½¸¥Ì¥ÉÉ•±•Ù…¹Ðì¥Ð¥Ì¹½Ð„Í•½¹Á¡åÍ¥…°‘É…Ü¸€´¼)‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•1¥™Ñ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡Ôé…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±ÏŠKŠt¤è(€€€€¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠtèô(€™Õ¸¤ôù¥˜ é§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±ÌÑ¡•¸ÔƒŠ~¡¤±£Š~¤•±Í”€À()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•1¥™ÑI•ÍÑÉ¥Ñ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤¡¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•1¥™Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì€¡™Õ¸¨ôùè¨¹Ù…°¤¤¹Ù…°õè¤¹Ù…°èõ‰ä(€Í¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•1¥™Ñ)…¸ÀÈ±¤¹ÁÉ½Á•ÉÑåt((¼´´1½…°ÕÉÉ•¹Ð5…å•È…¹É…É”ÁÉ½‘ÕÐÉ•Á±…ä½¸Ñ¡”Í…µ”)½É¥¥¹…°¹½¹É…Ñ¥¼­•äÉ½ÍÑ•È°­••Á¥¹œÑ¡”µ…±™½Éµ•µ­•äé•É¼)‰É…¹ Ñ½Ñ…°¸9¼±½…°É…Ñ¥¼¥Ì¥¹Í•ÉÑ•¡•É”¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•	…Í•1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥É•Ñ	…Í•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>=ÕÐ1½ÕÐ‘=ÕÐƒ>I…É”èô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥É•Ñ	…Í•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>=ÕÐ1½ÕÐ‘=ÕÐƒ>I…É”èœèõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥É•Ñ	…Í•)…¸ÀÈ…ÑÕ…±=±‘…µµ…9½¹I…Ñ¥½	…Í”ÐÌÈ(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…É•AÉ½‘ÕÑ1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ¡t(€½¹È€Ä(€…ÁÁ±ä¥¹Í•Ð¹ÁÉ½‘}½¹ÈÉ™°(€¥¹ÑÉ¼Ä|(€ÍÁ±¥Ð(€ƒ
+Ü•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•ÕÉÉ•¹Ñ5…å•É1½…±)…¸ÀÈ…¹¡½Èƒ>±Ì|èèœ (€ƒ
+ÜÉ™°((¼´%¹Í•ÉÐ¥¸‘¥É•Ðµ…ÍÑ•È…™Ñ•ÈÑÉ…”É…Ü½•áÁ±¥¥Ðµh…¹)!•±‘I…‘¥ÕÍI…Ý=Éi1½…°°…¹‰•™½É”QÉ…•=Ý¹•É	…Í•1½…°¸%µÁ½ÉÑÌè)ÑÕ…±5…¹‘…Ñ½Éå=Ý¹•ÉI•Á±…å)…¸ÀÈ°ÑÕ…±5…¹‘…Ñ½ÉåI…ÝM¥áI•Á±…å)…¸ÀÈ°)ÑÕ…±5…¹‘…Ñ½Éå™™¥¹•I•Á±…å)…¸ÀÈ°ÑÕ…±5…¹‘…Ñ½ÉåAÉ½™¥±•I•Á±…å)…¸ÀÈ°)ÑÕ…±5…¹‘…Ñ½Éå1¥­•±¥¡½½‘I•…‘É½ÍÍÝ…±­)…¸ÀÈ¸=É¥¥¹…°…ÑÕ…°½Ý¹•È)Ù…±Õ•Ì…¹UÍ•Õ¹¡…¹•¸M½ÕÉ”…¹‘¥‘…Ñ”ì¹¼™Õ±°ÍÑÉ¥Ð½¥µÁ½ÉÐ¸€´¼()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Ý¹•É…Ñ½É1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¼é=Ý¹•È¤¡¡¼é¿Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ì¤è(€€€…ÑÕ…±=±‘I•Ù•ÉÍ•M•±•Ñ•‘=Ý¹•É…Ñ½ÈÐÌÈ=(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉY…±Õ•Í)…¸ÀÈ…¹¡½Èƒ>¤ƒ:È¼èô(€€€…ÑÕ…±=±‘I•Ù•ÉÍ•M•±•Ñ•‘=Ý¹•É…Ñ½ÈÐÌÈ=(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉY…±Õ•Í)…¸ÀÈ…¹¡½Èƒ>¤ƒ:È¼èœèõ‰ä(€±…ÍÍ¥…°(€±•Ðèõ>…¹¡½Èƒ>(€±•Ð=Xèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉY…±Õ•Í)…¸ÀÈ…¹¡½Èƒ>(€±•Ð`èõ…ÑÕ…±áÁ±¥¥ÑÉ•Í¡=Ý¹•É5½Ù¥¹%¹ÁÕÑ)…¸ÀÈ(€¡…Ù”¡I…ÜëŠ" —Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý)…¸ÀÈ…¹¡½Èƒ>±Ì°(€€€€€¹É…Ý9…Ñ¥Ù”è”õ¹É…Ý9…Ñ¥Ù”èœ”èô(€€€™Õ¸”¡”ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ý1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ”¡”(€¡…Ù”¡hëŠ" §Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ì°(€€€€€…ÑÕ…±!•±‘½µÁ±•Ñ¥½¸¹ÕÍ•èÕ¹ÕÍ•¤õ…ÑÕ…±!•±‘½µÁ±•Ñ¥½¸¹ÕÍ•èœÕ¹ÕÍ•¤èô(€€€™Õ¸¤¡¤ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•áÁ±¥¥Ñ1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¤¡¤(€…ÁÁ±äaÕ…À¹ÑÕ…±•¹•É…Ñ•‘½µÁ½¹•¹Ñ%¹Ñ•É…Ñ•àÔÄ¹…ÑÕ…±5…¹‘…Ñ½Éå=Ý¹•ÉI•Á±…å)…¸ÀÈ(€ƒ
+Ü¥¹ÑÉ¼”¡”À¡À(€€€¡…Ù”¡Èèô¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•5…¹‘…Ñ½ÉåEÕ•ÉåI…Ýi)…¸ÀÈ…¹¡½Èƒ>±Ì¼¡¼€ ¹¥¹°”¤¡”¤¸Ä(€€€¡…¹”É…ÝY…±Õ”€¡`è”¹Ù…°¸Ä¤¹•Ù…°ÀõÉ…ÝY…±Õ”€¡`èœ”¹Ù…°¸Ä¤¹•Ù…°À(€€€…ÁÁ±ä…ÑÕ…±5…¹‘…Ñ½ÉåI…ÝM¥áI•Á±…å)…¸ÀÈ€¡$èõÐ¤„ˆ£:Ð(€€€€€€¡…ÑÕ…±=±‘¥…½¹…±!¥ÍÑ½ÉäÐÌÈ¹…Õ•!Ì¤¹…Õ•MÑ•À¹É½ÜØÕÐ¹ÕÑ¹ÕÑ(€€€€€€¡¹É…Ý9…Ñ¥Ù”è¤€¡¹É…Ý9…Ñ¥Ù”èœ¤¹U‰…ÈX”¹Ù…°¸ÄÀ(€€€¥¹ÑÉ¼°¡°(€€€…ÁÁ±ä¡I…Ü°€¡¡È|€ý|¤(€€€€´´½É”€¹É…Ü™½È„É…Ü•¹•Éä¥ÌI…Ý¹•Éå½É”Õ¹¥½¸Ñ¡”(€€€€´´…‘‘¥Ñ¥½¹…°½µÁ±•Ñ”µ…¹‘…Ñ½ÉäÁÉ•‘¥Ñ½ÈÅÕ•ÉäÁ…­•Ð¸(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É5…¹‘…Ñ½ÉåEÕ•Éå½É•)…¸ÀÈ(€€€Í¥µÀ½¹±äm¡À±…ÑÕ…±=±‘ÕÉÉ•¹ÑI•…‘A…­•ÑU¹¥½¸ÐÌÉt(€€€•á…Ð¥¹Í•Ð¹µ•µ}Õ¹¥½¹}±•™Ð|¡°(€ƒ
+Ü¥¹ÑÉ¼”¡”„À¡„À(€€€¡…Ù”¡èèô¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•5…¹‘…Ñ½ÉåEÕ•ÉåI…Ýi)…¸ÀÈ…¹¡½Èƒ>±Ì¼¡¼€ ¹¥¹°”¤¡”¤¸È(€€€¡…¹”…ÑÕ…±=±‘I•Ù•ÉÍ•!•±‘]•¥¡Ñ•‘™™¥¹•ÕÉÉ•¹ÐÐÌÈè”¹Ù…°¸Ä„Àô(€€€€€…ÑÕ…±=±‘I•Ù•ÉÍ•!•±‘]•¥¡Ñ•‘™™¥¹•ÕÉÉ•¹ÐÐÌÈèœ”¹Ù…°¸Ä„À(€€€…ÁÁ±ä…ÑÕ…±5…¹‘…Ñ½Éå™™¥¹•ÕÉÉ•¹ÑI•Á±…å)…¸ÀÈ€¡PèõP¤¡ÕÐèõÕÐ¤(€€€ƒ
+Ü¥¹ÑÉ¼Ä¡Ä(€€€€€•á…Ð…ÑÕ…±áÁ±¥¥ÑM•±•Ñ•‘1E=ÕÑÍ¥‘•)…¸ÀÈL¹Ñ•µÁ±…Ñ”XPØÕÐE½Áä(€€€€€€€Í¥Ñ•ÌÈU‘¡…ÉÐ™É½é•¸ƒ>™É½é•¸€¡”¹Ù…°¸Ä±„À¤Ä¡Ä(€€€ƒ
+Ü¥¹ÑÉ¼¤¡¤(€€€€€…ÁÁ±ä¡h¤€¡¡è|€ý|¤(€€€€€€´´•¹Õ¥¹”…Ñ¥Ù”½°±½Œ¤…¹…ÑÕ…°Á½ÍÍ¥‰±”É½Üè(€€€€€€´´•á…Ñ±ä@õ…Ñ¥Ù”Á½Ñ•¹Ñ¥…°°…±°½±½ÉÌÉ•Ñ…¥¹•¸(€€€€€¡…Ù”¡…Ðé…ÑÕ…±Ñ¥Ù•1¥¹¬Í¥Ñ•Ì¹…Õ•MÑ•À¹0ÈQÉ•”€¡Ý5…ÍÑ•È¹±½Œ¤¤¸ÄõÑÉÕ”èõ‰ä(€€€€€€€Í¥µÁ„m…ÑÕ…±=±‘=É‘¥¹…Éå9…Ñ¥Ù•]¥¹‘½ÝÌÐÌÈ±…ÑÕ…±=±‘=É‘¥¹…ÉåÑ¥Ù•½±ÌÐÌÉtÕÍ¥¹œ¤¹ÁÉ½Á•ÉÑä(€€€€€¡…Ù”¡Àè¡Ý5…ÍÑ•È¹±½Œ¤§Š"!…ÑÕ…±=±‘™™¥¹•Ñ¥Ù•A½Ñ•¹Ñ¥…°ÐÌÈPÕÐÍ¥Ñ•ÌÈQÉ•”€¡”¹Ù…°¸Ä±„À¤èô(€€€€€€€¥¹Í•Ð¹µ•µ}ÁÉ½‘ÕÐ¹µÁÈƒŠ~¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÁÈƒŠ~¡¡¤±¡…ÓŠ~¤±¥¹Í•Ð¹µ•µ}Õ¹¥ØŠ~¤(€€€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É5…¹‘…Ñ½ÉåEÕ•Éå½É•)…¸ÀÈ(€€€€€Í¥µÀ½¹±äm¡„À±…ÑÕ…±=±‘™™¥¹•A…­•ÑÕÉÉ•¹ÐÐÌÈ±…ÑÕ…±=±‘™™¥¹•ÕÉÉ•¹ÑI½ÝI•…ÐÌÈ°(€€€€€€€…ÑÕ…±=±‘™™¥¹•A…­•ÑU¹¥½¸ÐÌÈ±¥¹Í•Ð¹µ•µ}™¥±Ñ•È±¥¹Í•Ð¹µ•µ}Õ¹¥Ø±ÑÉÕ•}…¹‘t(€€€€€•á…Ð¥¹Í•Ð¹µ•µ}Õ¹¥½¹}É¥¡Ð|¡À(€ƒ
+Ü¥¹ÑÉ¼”¡”„À¡„À(€€€É™°(€ƒ
+Ü¥¹ÑÉ¼¡(€€€É™°(€ƒ
+Ü¥¹ÑÉ¼Ð¡Ð(€€€¡…Ù”¡Èèô¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•5…¹‘…Ñ½ÉåEÕ•ÉåI…Ýi)…¸ÀÈ…¹¡½Èƒ>±Ì¼¡¼(€€€€€€ ¹¥¹È€ ¹¥¹È€ ¹¥¹°Ð¤¤¤¡Ð¤¸Ä(€€€¡…¹”…ÑÕ…±=±‘9…Ñ¥Ù•I…ÝI•Ù•ÉÍ•1¥­•±¥¡½½‘-•äÐÌÈ€¡¹É…Ý9…Ñ¥Ù”è¤„ˆÐô(€€€€€…ÑÕ…±=±‘9…Ñ¥Ù•I…ÝI•Ù•ÉÍ•1¥­•±¥¡½½‘-•äÐÌÈ€¡¹É…Ý9…Ñ¥Ù”èœ¤„ˆÐ(€€€…ÁÁ±ä…ÑÕ…±5…¹‘…Ñ½Éå1¥­•±¥¡½½‘I…ÝI•Á±…å)…¸ÀÈ(€€€¥¹ÑÉ¼°¡°(€€€…ÁÁ±ä¡I…Ü°€¡¡È|€ý|¤(€€€É…Í•ÌÐÝ¥Ñ ƒŠ~¡ä±½ÓŠ~¤(€€€…Í•Ì½Ð€ðìø•á…Ð¡°(€ƒ
+Ü¥¹ÑÉ¼ÁÈ¡À(€€€¡…Ù”¡Äèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•5…¹‘…Ñ½ÉåEÕ•ÉåI…Ýi)…¸ÀÈ…¹¡½Èƒ>±Ì¼¡¼(€€€€€€ ¹¥¹È€ ¹¥¹È€ ¹¥¹ÈÁÈ¤¤¤¡À(€€€¡…¹”…ÑÕ…±=±‘=Ý¹•ÉAÉ½™¥±•Y…±Õ”ÐÌÈ€¡`è…ÑÕ…±¥ÉÍÑ%‘•¹Ñ¥Ñå¡…¹¹•°ÐÌÈ¤(€€€€€ƒ>½Ý¹•ÈÉ¡¼ƒ:Ð\¡…ÉÐM˜M¸½Ù•É•€¡…ÑÕ…±=±‘%¹½µ¥¹±…	…ÐÌÈ€¡¹É…Ý9…Ñ¥Ù”è¤Ø¹Ð¤(€€€€€€¡…ÑÕ…±Ñ¥Ù•1¥¹¬Í¥Ñ•Ì¹…Õ•MÑ•À¹0ÈQÉ•”¤€¡…ÑÕ…±=±‘=ÕÁ¥•‘!•±‘A¡åÍ¥…±I…‘¥ÕÌÐÌÈè¤ÁÈ€ô(€€€€€…ÑÕ…±=±‘=Ý¹•ÉAÉ½™¥±•Y…±Õ”ÐÌÈ€¡`èœ…ÑÕ…±¥ÉÍÑ%‘•¹Ñ¥Ñå¡…¹¹•°ÐÌÈ¤(€€€€€ƒ>½Ý¹•ÈÉ¡¼ƒ:Ð\¡…ÉÐM˜M¸½Ù•É•€¡…ÑÕ…±=±‘%¹½µ¥¹±…	…ÐÌÈ€¡¹É…Ý9…Ñ¥Ù”èœ¤Ø¹Ð¤(€€€€€€¡…ÑÕ…±Ñ¥Ù•1¥¹¬Í¥Ñ•Ì¹…Õ•MÑ•À¹0ÈQÉ•”¤€¡…ÑÕ…±=±‘=ÕÁ¥•‘!•±‘A¡åÍ¥…±I…‘¥ÕÌÐÌÈèœ¤ÁÈ(€€€…ÁÁ±ä…ÑÕ…±5…¹‘…Ñ½ÉåAÉ½™¥±•I•Á±…å)…¸ÀÈ(€€€ƒ
+ÜÉ™°(€€€ƒ
+Ü¥¹ÑÉ¼˜¡˜(€€€€€ÍÕ‰ÍÐÁÈ(€€€€€€´´`¥‘•¹Ñ¥Ñäµ¡…¹¹•°Á¡åÍ¥…°É…ÜÉ½ÕÀ°±¥Ñ•É…°É•¥ÍÑ•É•™…”¸(€€€€€¡…¹”Á±…ÅÕ•ÑÑ•É½ÕÀ€¡…ÑÕ…±=±‘=É‘¥¹…ÉåM¥¹•‘9…Ñ¥Ù•¥•±ÐÌÈ8¹ÕÑ€¡¹É…Ý9…Ñ¥Ù”è¤(€€€€€€€…ÑÕ…±¥ÉÍÑ%‘•¹Ñ¥Ñå¡…¹¹•°ÐÌÈ¤˜¸Ä€¡½É‘•É•‘…•á¥Ì˜¸È€À¤€¡½É‘•É•‘…•á¥Ì˜¸È€Ä¤ô(€€€€€€€Á±…ÅÕ•ÑÑ•É½ÕÀ€¡…ÑÕ…±=±‘=É‘¥¹…ÉåM¥¹•‘9…Ñ¥Ù•¥•±ÐÌÈ8¹ÕÑ€¡¹É…Ý9…Ñ¥Ù”èœ¤(€€€€€€€…ÑÕ…±¥ÉÍÑ%‘•¹Ñ¥Ñå¡…¹¹•°ÐÌÈ¤˜¸Ä€¡½É‘•É•‘…•á¥Ì˜¸È€À¤€¡½É‘•É•‘…•á¥Ì˜¸È€Ä¤(€€€€€ÉÜm…ÑÕ…±=±‘=É‘¥¹…ÉåM¥¹•‘9…Ñ¥Ù•¥•±‘%‘•¹Ñ¥ÑäÐÌÈ±…ÑÕ…±=±‘=É‘¥¹…ÉåM¥¹•‘9…Ñ¥Ù•¥•±‘%‘•¹Ñ¥ÑäÐÌÉt(€€€€€¡…Ù”¡ÈëŠ"³Š"!É…Ý…•A¡åÍ¥…±I•…‘ÌÐÌÈ€¡˜¸Ä±½É‘•É•‘…•á¥Ì˜¸È€À±½É‘•É•‘…•á¥Ì˜¸È€Ä¤°(€€€€€€€€€¹É…Ý9…Ñ¥Ù”è°õ¹É…Ý9…Ñ¥Ù”èœ°èõ™Õ¸°¡°ôù¡I…Ü°€¡¡Ä¸Ä¡°¤(€€€€€Õ¹™½±Á±…ÅÕ•ÑÑ•É½ÕÀ(€€€€€ÉÜm¡È|€¡‰äÍ¥µÀmÉ…Ý…•A¡åÍ¥…±I•…‘ÌÐÌÉt¤±¡È|€¡‰äÍ¥µÀmÉ…Ý…•A¡åÍ¥…±I•…‘ÌÐÌÉt¤°(€€€€€€€¡È|€¡‰äÍ¥µÀmÉ…Ý…•A¡åÍ¥…±I•…‘ÌÐÌÉt¤±¡È|€¡‰äÍ¥µÀmÉ…Ý…•A¡åÍ¥…±I•…‘ÌÐÌÉt¥t(€€€ƒ
+Ü¥¹ÑÉ¼ˆÀ¡ˆÀ(€€€€€ÍÕ‰ÍÐÁÈ(€€€€€¡…Ù”¡ÈëŠ"³Š"!É…Ý	½¹‘½µÁ±•Ñ•I•…‘ÌÐÌÈˆÀ±¹É…Ý9…Ñ¥Ù”è°õ¹É…Ý9…Ñ¥Ù”èœ°èô(€€€€€€€™Õ¸°¡°ôù¡I…Ü°€¡¡Ä¸Ä¡°¤(€€€€€¡…Ù”¡DéÉ…ÝAÉ•‘¥Ñ½ÈÐÌÈ€¡¹É…Ý9…Ñ¥Ù”è¤„ˆ£:ÐˆÀô(€€€€€€€€€É…ÝAÉ•‘¥Ñ½ÈÐÌÈ€¡¹É…Ý9…Ñ¥Ù”èœ¤„ˆ£:ÐˆÀèô(€€€€€€€€¡É…Ý	½¹‘¹‘1¥­•±¥¡½½‘I•…‘ÄÐÌÈ€¡¹É…Ý9…Ñ¥Ù”è¤€¡¹É…Ý9…Ñ¥Ù”èœ¤„ˆ£:ÐˆÀ¡È¤¸Ä(€€€€€¡…¹”…ÑÕ…±=±‘=É‘¥¹…ÉåM¥¹•‘9…Ñ¥Ù•¥•±ÐÌÈ4¹ÕÑX…ÑÕ…±¥ÉÍÑ%‘•¹Ñ¥Ñå¡…¹¹•°ÐÌÈˆÀ€¨(€€€€€€€€¡…ÑÕ…±=±‘=É‘¥¹…ÉåM¥¹•‘9…Ñ¥Ù•¥•±ÐÌÈ4¹ÕÑ€¡É…ÝAÉ•‘¥Ñ½ÈÐÌÈ€¡¹É…Ý9…Ñ¥Ù”è¤„ˆ£:Ð¤(€€€€€€€€€…ÑÕ…±¥ÉÍÑ%‘•¹Ñ¥Ñå¡…¹¹•°ÐÌÈˆÀ§Šï
+äô(€€€€€€€…ÑÕ…±=±‘=É‘¥¹…ÉåM¥¹•‘9…Ñ¥Ù•¥•±ÐÌÈ4¹ÕÑX…ÑÕ…±¥ÉÍÑ%‘•¹Ñ¥Ñå¡…¹¹•°ÐÌÈˆÀ€¨(€€€€€€€€¡…ÑÕ…±=±‘=É‘¥¹…ÉåM¥¹•‘9…Ñ¥Ù•¥•±ÐÌÈ4¹ÕÑ€¡É…ÝAÉ•‘¥Ñ½ÈÐÌÈ€¡¹É…Ý9…Ñ¥Ù”èœ¤„ˆ£:Ð¤(€€€€€€€€€…ÑÕ…±¥ÉÍÑ%‘•¹Ñ¥Ñå¡…¹¹•°ÐÌÈˆÀ§Šï
+ä(€€€€€Í¥µÀ½¹±äm…ÑÕ…±=±‘=É‘¥¹…ÉåM¥¹•‘9…Ñ¥Ù•¥•±‘%‘•¹Ñ¥ÑäÐÌÈ±¡Et(€€€ƒ
+Ü¥¹ÑÉ¼à¡à¡½Ù•É•(€€€€€ÍÕ‰ÍÐÁÈ(€€€€€•á…Ð…ÑÕ…±=±‘%¹½µ¥¹±…½µÁ±•Ñ•I•…‘ÄÐÌÈ€¡¹É…Ý9…Ñ¥Ù”è¤€¡¹É…Ý9…Ñ¥Ù”èœ¤Ø¹Ðà(€€€€€€€€¡™Õ¸°¡°ôù¡I…Ü°€¡¡Ä¸Ä¡°¤¤(€€€ƒ
+Ü¥¹ÑÉ¼”¡”¡…Ð(€€€€€ÍÕ‰ÍÐÁÈ(€€€€€±•ÐÄé1¥¹¬8¹Ù…³]¥¸€Ìèô¡”°À¤(€€€€€¡…Ù”¡ÅéÇŠ"!…ÑÕ…±=±‘=É‘¥¹…ÉåÑ¥Ù•½±ÌÐÌÈ84¹…Õ•MÑ•À¹0Í¥Ñ•ÌÈQÉ•”èõ‰ä(€€€€€€€Í¥µÀm…ÑÕ…±=±‘=É‘¥¹…ÉåÑ¥Ù•½±ÌÐÌÈ±Ä±¡…Ñt(€€€€€±•Ð¤éÐè÷Š~¡Ä±¡ÅŠ~¤(€€€€€¡…Ù”¡¤é§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€€€€€€€…ÁÁ±ä¡Ä¸È(€€€€€€€€´´•™…Õ±Ð½½É‘¥¹…Ñ”±¥¹¬¥Ìí•ôì•á…ÐÁ¡åÍ¥…°ÕÍ•(€€€€€€€€´´ÁÉ•¥µ…”¥¹±Õ‘•Ì•Ù•Éä•¹Õ¥¹”…Ñ¥Ù”½±½È¸(€€€€€€€Í¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É5…¹‘…Ñ½ÉåEÕ•Éå½É•)…¸ÀÈ±…ÑÕ…±=±‘ÕÉÉ•¹Ñ•™…Õ±Ñ½½É‘¥¹…Ñ•1¥¹¬ÐÌÈ°(€€€€€€€€€…ÑÕ…±=±‘ÕÉÉ•¹ÑA¡åÍ¥…±½½É‘¥¹…Ñ•UÍ•ÐÌÈ±…ÑÕ…±=±‘UÍ•‘½½É‘¥¹…Ñ•Í}µ•´ÐÌÈ±¤±Åt(€€€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!•±‘I…‘¥ÕÍI…Ý=Éi1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ”(€€€€€€€€¡=È¹¥¹ÈƒŠ~¡¤±¡¤±É™³Š~¤¤(€€€ƒ
+Ü¥¹ÑÉ¼”¡”¡…Ð(€€€€€ÍÕ‰ÍÐÁÈ(€€€€€±•ÐÄé1¥¹¬8¹Ù…³]¥¸€Ìèô¡”°À¤(€€€€€¡…Ù”¡ÅéÇŠ"!…ÑÕ…±=±‘=É‘¥¹…ÉåÑ¥Ù•½±ÌÐÌÈ84¹…Õ•MÑ•À¹0Í¥Ñ•ÌÈQÉ•”èõ‰ä(€€€€€€€Í¥µÀm…ÑÕ…±=±‘=É‘¥¹…ÉåÑ¥Ù•½±ÌÐÌÈ±Ä±¡…Ñt(€€€€€±•Ð¤éÐè÷Š~¡Ä±¡ÅŠ~¤(€€€€€¡…Ù”¡¤é§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•i)…¸ÀÈ…¹¡½Èƒ>±Ìèõ‰ä(€€€€€€€…ÁÁ±ä¡Ä¸È(€€€€€€€Í¥µÀm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É5…¹‘…Ñ½ÉåEÕ•Éå½É•)…¸ÀÈ±…ÑÕ…±=±‘ÕÉÉ•¹Ñ•™…Õ±Ñ½½É‘¥¹…Ñ•1¥¹¬ÐÌÈ°(€€€€€€€€€…ÑÕ…±=±‘ÕÉÉ•¹ÑA¡åÍ¥…±½½É‘¥¹…Ñ•UÍ•ÐÌÈ±…ÑÕ…±=±‘UÍ•‘½½É‘¥¹…Ñ•Í}µ•´ÐÌÈ±¤±Åt(€€€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!•±‘I…‘¥ÕÍI…Ý=Éi1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ”(€€€€€€€€¡=È¹¥¹ÈƒŠ~¡¤±¡¤±É™³Š~¤¤(€ƒ
+ÜÉ™°()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Ý¹•É	…Í•1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉI…Ñ¥½	…Í•]•¥¡Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥É•Ñ	…Í•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>=ÕÐ1½ÕÐ‘=ÕÐƒ>I…É”¤€¡™Õ¸|ôøÄ¤èô(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉI…Ñ¥½	…Í•]•¥¡Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥É•Ñ	…Í•)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>=ÕÐ1½ÕÐ‘=ÕÐƒ>I…É”¤€¡™Õ¸|ôøÄ¤èœèõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉI…Ñ¥½	…Í•]•¥¡Ñ)…¸ÀÈ…ÑÕ…±=±‘I•Ù•ÉÍ•1½…±=Ý¹•ÉM…±…É]•¥¡ÐÐÌÈ(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•	…Í•1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ¡t(€¡…Ù”¡<è£Š"=¿Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ì°(€€€€€…ÑÕ…±=±‘I•Ù•ÉÍ•M•±•Ñ•‘=Ý¹•É…Ñ½ÈÐÌÈ=€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉY…±Õ•Í)…¸ÀÈ…¹¡½Èƒ>¤ƒ:È¼è¤ô(€€€€£Š"=¿Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉÍ)…¸ÀÈ…¹¡½Èƒ>±Ì°(€€€€€…ÑÕ…±=±‘I•Ù•ÉÍ•M•±•Ñ•‘=Ý¹•É…Ñ½ÈÐÌÈ=€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±=Ý¹•ÉY…±Õ•Í)…¸ÀÈ…¹¡½Èƒ>¤ƒ:È¼èœ¤€èô(€€€¥¹Í•Ð¹ÁÉ½‘}½¹ÈÉ™°€¡™Õ¸¼¡¼ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Ý¹•É…Ñ½É1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¼¡¼¤(€¡…Ù”¡Hè£Š"=œé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É1½…±I…Ñ¥½Í)…¸ÀÈƒ>°(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…Ñ¥½5…å•É)…¸ÀÈ…¹¡½Èƒ>±Ìœè¤ô(€€€€£Š"=œé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É1½…±I…Ñ¥½Í)…¸ÀÈƒ>°(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I…Ñ¥½5…å•É)…¸ÀÈ…¹¡½Èƒ>±Ìœèœ¤€èô(€€€¥¹Í•Ð¹ÁÉ½‘}½¹ÈÉ™°€¡™Õ¸œ|ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•I…Ñ¥½1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìœèèœ ¤(€ÉÜm¡<±¡It((¼´%¹Í•ÉÐ¥¸‘¥É•Ðµ…ÍÑ•È…™Ñ•ÈQÉ…•A½ÍÑ=ÕÑ•É1½…°…¹‰•™½É”)QÉ…•]•¥¡Ñ•‘1½…°¸]¡½±”…ÑÕ…°É…‘¥…°™¥±°¥Ì¥‘•¹Ñ¥…°…Ð)•… É•…°Ì°¹½Ðµ•É•±ä„Í•±•Ñ•ÁÉ½™¥±”½È½¹”•¹‘Á½¥¹Ð¸)M½ÕÉ”…¹‘¥‘…Ñ”€¡½µÁ±•Ñ”¹…Ñ¥Ù”½µÁ¥±•ÈÉ•Á±…äÁ•¹‘¥¹œ¤¸€´¼()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑM¡½ÉÑ1•¹Ñ¡)…¸ÀÈ¡¬é-•ä¤(€€€€¡ é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑM¡½ÉÑI½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤õÑÉÕ”¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ1•¹Ñ¡±¥¥‰±•)…¸ÀÈ¬õÑÉÕ”èõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑM¡½ÉÑI½±•)…¸ÀÈ…Ð (€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ1•¹Ñ¡±¥¥‰±•)…¸ÀÈ(€ÍÁ±¥Ð…Ð (€ƒ
+Ü…ÍÍÕµÁÑ¥½¸(€ƒ
+Ü½¹ÑÉ…‘¥Ñ¥½¸()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑI…‘¥…±¥¹•1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤¡¡Ìé…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ1•¹Ñ¡±¥¥‰±•)…¸ÀÈ¬õÑÉÕ”¤(€€€€¡ÌëŠt¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑI…‘¥…±¥¹•)…¸ÀÈ…¹¡½Èƒ>€¡Á½ÍÑ-•ä¬¤èÌô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑI…‘¥…±¥¹•)…¸ÀÈ…¹¡½Èƒ>€¡Á½ÍÑ-•ä¬¤èœÌèõ‰ä(€™Õ¹•áÐ”(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑI…‘¥…±¥¹•)…¸ÀÈ…ÑÕ…±½ÉÉ•Ñ•‘A½ÍÑI…‘¥…±¥¹•)…¸ÀÈ(€½¹È€Ä(€…ÁÁ±ä½¹ÉÉœ…ÑÕ…±É…µ•áÁÉ½ÕÀ(€™Õ¹•áÐŒ(€‰å}…Í•Ì¡”é—Š" ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ!Õ±±I½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤¤¹™¥¹”(€ƒ
+ÜÍ¥µÀ½¹±äm¡”±¥™}ÑÉÕ•t(€€€½¹È€Ä(€€€Õ¹™½±…ÑÕ…±=ÕÑ•ÉI½Ñ…Ñ•‘¥¹•(€€€…ÁÁ±ä¥¹Í•Ð¹ÍÕµ}½¹ÈÉ™°(€€€¥¹ÑÉ¼|(€€€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•!•±‘Y•Ñ½É1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ”(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑAÉ½Ñ•Ñ•‘¥¹•)…¸ÀÈ…¹¡½Èƒ>±Ì¬¡¬¡Ì¡”¤‘t(€ƒ
+ÜÍ¥µÀm¡•t()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑÉ…Á¡I…‘¥…±1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤¡¤¨é9L¤¡Àé5¸¹Í¡…Á”¹A…Ñ ¤¨¤(€€€€¡¡­•äéÁ½ÍÑ-•ä¬õÍ½µ”€ ¹¥¹°ƒŠ~¡¤±¨±ÃŠ~¤¤¤(€€€€¡¡Ìé…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ1•¹Ñ¡±¥¥‰±•)…¸ÀÈ¬õÑÉÕ”¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑÉ…Á¡I…‘¥…±¹ÑÉå)…¸ÀÈ…¹¡½Èƒ>¤¨Àèô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑÉ…Á¡I…‘¥…±¹ÑÉå)…¸ÀÈ…¹¡½Èƒ>¤¨Àèœèõ‰ä(€™Õ¹•áÐÌÝ…Ù”(€¡…Ù”¡Ôèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑI…‘¥…±¥¹•1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¬¡¬¡ÌÌ(€ÉÜm¡­•åt…Ð¡Ô(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑÉ…Á¡I…‘¥…±¹ÑÉå)…¸ÀÈ(€ÉÜm¡Õt()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑM…±…ÉI…‘¥…±1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤¡¤é9L¤¡ÀéM15¸¹Í¡…Á”¹A…Ñ ¤¤¤(€€€€¡¡­•äéÁ½ÍÑ-•ä¬õÍ½µ”€ ¹¥¹ÈƒŠ~¡¤±ÃŠ~¤¤¤(€€€€¡¡Ìé…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ1•¹Ñ¡±¥¥‰±•)…¸ÀÈ¬õÑÉÕ”¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑM…±…ÉI…‘¥…±¹ÑÉå)…¸ÀÈ…¹¡½Èƒ>¤Àèô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑM…±…ÉI…‘¥…±¹ÑÉå)…¸ÀÈ…¹¡½Èƒ>¤Àèœèõ‰ä(€™Õ¹•áÐÌÝ…Ù”(€¡…Ù”¡Ôèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑI…‘¥…±¥¹•1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¬¡¬¡ÌÌ(€ÉÜm¡­•åt…Ð¡Ô(€€´´=É¥¥¹…°™¥±±•Í…±…ÈÉ•ÕÍ•ÌÑ¡”Í…µ”T…¹\°½¹Ñ½ÕÈÁ…¥È°(€€´´­••À½Í¡…Á”…¹Í¥àµ±•…˜ÍÕµÌ¸U¹™½±Ñ¡•´Õ¹Ñ¥°T¥Ì•áÁ½Í•ì(€€´´¹½ÜÝ¡½±”¥¹ÁÕÐ™¥•±•ÅÕ…±¥ÑäÑÉ…¹ÍÁ½ÉÑÌÑ¡”‘•Á•¹‘•¹ÐÁ…Ñ ¸(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑM…±…ÉI…‘¥…±¹ÑÉå)…¸ÀÈ(€É…Í•ÌÀÝ¥Ñ ÁñÀ(€ƒ
+ÜÍ¥µÀ½¹±äm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ¥±±•‘M…±…É)…¸ÀÈ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ¥±±•‘M…±…ÉM¡…Á•)…¸ÀÈ°(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ¥±±•‘1½)…¸ÀÈ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ¥±±•‘1½M¡…Á•)…¸ÀÈ°(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ¥±±1½-••Á)…¸ÀÈ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ¥±±1½-••ÁÅÕ¥Ù)…¸ÀÈ°(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑ¥±±1½%Í½)…¸ÀÉt(€€€ÉÜm¡Õt(€ƒ
+ÜÉ™°()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑÉ…Á¡É…‘•1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤¡¤¨é9L¤¡Àé5¸¹Í¡…Á”¹A…Ñ ¤¨¤(€€€€¡¡­•äéÁ½ÍÑ-•ä¬õÍ½µ”€ ¹¥¹°ƒŠ~¡¤±¨±ÃŠ~¤¤¤(€€€€¡¡É…Üé…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑM¡½ÉÑI½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤õ™…±Í—ŠH(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡I…Ý)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜è¤¨Àô(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡I…Ý)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜èœ¤¨À¤è(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜è¤¨Àô(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜èœ¤¨Àèõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡É…‘•‘)…¸ÀÈ(€‰å}…Í•Ì¡Ìé…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑM¡½ÉÑI½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤õÑÉÕ”(€ƒ
+Ü¡…Ù”¡°èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑM¡½ÉÑ1•¹Ñ¡)…¸ÀÈ¬¡Ì(€€€¡…Ù”¡Èèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑÉ…Á¡I…‘¥…±1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¬¡¬¤¨À¡­•ä¡°(€€€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑ=ÕÑ•É1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¬¡¬¡°(€€€ÉÜm¡­•åt…Ð¡Ì¡À(€€€Í¥µÀ½¹±äm¡Ì±¥™}ÑÉÕ•t(€€€ÉÜm¡È±¡Át(€ƒ
+Ü¡…Ù”¡Èèõ¡É…Ü€¡	½½°¹•Å}™…±Í•}¥™˜¹µÁÈ¡Ì¤(€€€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑ!…É‘1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¬¡¬(€€€ÉÜm¡­•åt…Ð¡Ì¡À(€€€Í¥µÀ½¹±äm¡Ì±¥™}™…±Í•t(€€€ÉÜm¡À±¡Ét()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑM…±…ÉÉ…‘•1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¬é-•ä¤¡¡¬é¯Š"#>¹µ•µ‰•ÉÌ¤¡¤é9L¤¡ÀéM15¸¹Í¡…Á”¹A…Ñ ¤¤¤(€€€€¡¡­•äéÁ½ÍÑ-•ä¬õÍ½µ”€ ¹¥¹ÈƒŠ~¡¤±ÃŠ~¤¤¤(€€€€¡¡É…Üé…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑI•Õ±…É…¹‘¥‘…Ñ•I½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤õ™…±Í—Š" (€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑM¡½ÉÑI½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤õ™…±Í—ŠH(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…ÉI…Ý)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜è¤¤Àô(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…ÉI…Ý)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜èœ¤¤À¤è(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…É)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜è¤¤Àô(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…É)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜èœ¤¤Àèõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…É)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…ÉÉ…‘•‘)…¸ÀÈ(€Í¥µÀ½¹±äm‘¥™}Á½ÌÉ™°±…ÍÑ}•Åt(€‰å}…Í•Ì¡Œé…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑI•Õ±…É…¹‘¥‘…Ñ•I½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤õ™…±Í”(€ƒ
+Ü¡…Ù”¡Èèõ¡É…Ü€¡=È¹¥¹°¡Œ¤(€€€ÉÜm¡­•åt…Ð¡Œ(€€€Í¥µÀ½¹±äm¡Œ±¥™}ÑÉÕ•t(€€€•á…Ð¡È(€ƒ
+Ü‰å}…Í•Ì¡Ìé…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑM¡½ÉÑI½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤õÑÉÕ”(€€€ƒ
+Ü¡…Ù”¡°èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑM¡½ÉÑ1•¹Ñ¡)…¸ÀÈ¬¡Ì(€€€€€¡…Ù”¡Èèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑM…±…ÉI…‘¥…±1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¬¡¬¤À¡­•ä¡°(€€€€€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑ=ÕÑ•É1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¬¡¬¡°(€€€€€ÉÜm¡­•åt…Ð¡Œ¡Ì¡À(€€€€€Í¥µÀ½¹±äm¡Œ±¥™}™…±Í”±¡Ì±¥™}ÑÉÕ•t(€€€€€ÉÜm¡È±¡Át(€€€ƒ
+Ü¡…Ù”¡Èèõ¡É…Ü€¡=È¹¥¹È€¡	½½°¹•Å}™…±Í•}¥™˜¹µÁÈ¡Ì¤¤(€€€€€¡…Ù”¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑ!…É‘1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¬¡¬(€€€€€ÉÜm¡­•åt…Ð¡Œ¡Ì¡À(€€€€€Í¥µÀ½¹±äm¡Œ±¥™}™…±Í”±¡Ít(€€€€€ÉÜm¡À±¡Ét((¼´´á…Ð½É¥¥¹…°½É‘•É•½M0•áÑ•É¥½ÈÁÉ½‘ÕÐ¸=¹±ä±½¹œ½™…¥±•)½È½É¥¥¹…°É•¥½¹…°É…ÜÁ…Ñ ½•™™¥¥•¹Ð½µÁ…É¥Í½¹ÌÉ•µ…¥¸ì)Í¡½ÉÐ•ÅÕ…±¥Ñä…‰½Ù”¥ÌÍÕÁÁ±¥•‰äÑ¡”Ý¡½±”™¥á•µ¡Õ±°™¥±°¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑAÉ½‘ÕÑ1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¡É…Á ëŠ"¯Š"#>¹µ•µ‰•ÉÌ³Š"¤¨€¡Àé5¸¹Í¡…Á”¹A…Ñ ¤¨¤±Á½ÍÑ-•ä¬õÍ½µ”€ ¹¥¹°ƒŠ~¡¤±¨±ÃŠ~¤§ŠH(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑM¡½ÉÑI½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤õ™…±Í—ŠH(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡I…Ý)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜è¤¨Àô(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑÉ…Á¡I…Ý)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜èœ¤¨À¤(€€€€¡¡M…±…ÈëŠ"¯Š"#>¹µ•µ‰•ÉÌ³Š"¤€¡ÀéM15¸¹Í¡…Á”¹A…Ñ ¤¤¤±Á½ÍÑ-•ä¬õÍ½µ”€ ¹¥¹ÈƒŠ~¡¤±ÃŠ~¤§ŠH(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑI•Õ±…É…¹‘¥‘…Ñ•I½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤õ™…±Í—Š" (€€€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉA½ÍÑM¡½ÉÑI½±•)…¸ÀÈ€¡Á½ÍÑ-•ä¬¤õ™…±Í—ŠH(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…ÉI…Ý)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜è¤¤Àô(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±…ÍÍA½ÍÑM…±…ÉI…Ý)…¸ÀÈ…¹¡½Èƒ>¤¹½•™˜èœ¤¤À¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±A¡åÍ¥…±A½ÍÑ)…¸ÀÈ…¹¡½Èƒ>èô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±A¡åÍ¥…±A½ÍÑ)…¸ÀÈ…¹¡½Èƒ>èœèõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±A¡åÍ¥…±A½ÍÑ)…¸ÀÈ…ÑÕ…±áÁ±¥¥ÑAÉ½©•Ñ•‘A½ÍÑAÉ½‘ÕÑ)…¸ÀÈ(€ÉÜm1¥ÍÐ¹µ…Á}µ…À±1¥ÍÐ¹µ…Á}µ…Át(€…ÁÁ±ä½¹ÉÉœ1¥ÍÐ¹ÁÉ½(€…ÁÁ±ä1¥ÍÐ¹µ…Á}½¹É}±•™Ð(€¥¹ÑÉ¼¬¡¬(€¡…Ù”¡µ•´é¯Š"#>¹µ•µ‰•ÉÌèô¡1¥ÍÐ¹µ•µ}™¥±Ñ•È¹µÀ¡¬¤¸È(€¡…¹”…ÑÕ…±=±‘M•±•Ñ•‘A½ÍÑI½±•Y…±Õ”ÐÌÈ||€Äè€¡Á½ÍÑ-•ä¬¤ô(€€€…ÑÕ…±=±‘M•±•Ñ•‘A½ÍÑI½±•Y…±Õ”ÐÌÈ||€Äèœ€¡Á½ÍÑ-•ä¬¤(€…Í•Ì¡ÀéÁ½ÍÑ-•ä¬Ý¥Ñ (€ð¹½¹”ôùÉ™°(€ðÍ½µ”Èôø(€€€…Í•ÌÈÝ¥Ñ (€€€ð¥¹°Àôø(€€€€€É…Í•ÌÀÝ¥Ñ ƒŠ~¡¤±¨±ÃŠ~¤(€€€€€¡…Ù”¡”èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑÉ…Á¡É…‘•1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ (€€€€€€€¬¡µ•´¤¨À¡À€¡¡É…Á ¬¡µ•´¤¨À¡À¤(€€€€€Í¥µÀm…ÑÕ…±=±‘M•±•Ñ•‘A½ÍÑI½±•Y…±Õ”ÐÌÈ±…ÑÕ…±A½ÍÑÉ…Á¡]•¥¡Ñ•‘=ÕÉÉ•¹”°(€€€€€€€ÑÕ…±!•±‘A…Ñ¡…µ¥±ä¹…Ð±¡•t(€€€ð¥¹ÈÀôø(€€€€€É…Í•ÌÀÝ¥Ñ ƒŠ~¡¤±ÃŠ~¤(€€€€€¡…Ù”¡”èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑM…±…ÉÉ…‘•1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ (€€€€€€€¬¡µ•´¤À¡À€¡¡M…±…È¬¡µ•´¤À¡À¤(€€€€€Í¥µÀm…ÑÕ…±=±‘M•±•Ñ•‘A½ÍÑI½±•Y…±Õ”ÐÌÈ±…ÑÕ…±±½Í•‘M…±…É=ÕÉÉ•¹”°(€€€€€€€ÑÕ…±!•±‘A…Ñ¡…µ¥±ä¹…Ð±¡•t((¼´%¹Í•ÉÐ…™Ñ•ÈÑ¡”Í•±•Ñ•ÁÉ¥½È°Á…Ñ µÙ•Ñ½È°É•¥½¹…°1Ü)…¹Á¡åÍ¥…°Á½ÍÐÉ••¥Ù•ÉÌ¸9¼¡ÍÍ¥¹•¹Õµ•É¥Œ…±±‰…¬¸)Q¡”½¹±äÁÉ¥½ÈÁÉ•µ¥Í”¥ÌÑ¡”…ÑÕ…°ÁÉ•Ù¥½ÕÌ•µ¥ÑÑ•ÈÌ)É•Ñ…¥¹•É•…±½…±¥Ñä°ÕÍ•…ÐÑ¡”•¹Õ¥¹”Í•±•Ñ•É½±”)½•™™¥¥•¹Ð…¹±½Í•¡É½¹½±½¥…±±ä‰ä¥ÑÌÍ½ÕÉ”É••¥ÁÐ¸)M½ÕÉ”µ½¹±ä°™Õ±°¹…Ñ¥Ù”¥¹Ñ•É…Ñ¥½¸ÍÑ¥±°Á•¹‘¥¹œ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•ÍÍ¥¹•‘1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡½‘é5…É¯ŠI	½½°¤¡½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤(€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤(€€€€¡¡AÉ•Ù1½…°ëŠ"TTœÄ±ÇŠ"!ÁÉ¥½ÉM¡…Á”¹­•åÏŠKŠ"$°(€€€€€€£Š"ÈÃŠ"!ÁÉ¥½ÉM¡…Á”¹É•…‘ÌÄ$³Š"°é1¥¹¬8¹Ù…°°(€€€€€€€€ ¹É…Ü°éI•…§Š"!ÁÉ¥½É•½‘”ÈÃŠIT°õTœ°§ŠH(€€€€€ÁÉ¥½ÉI…ÜTÄ$õÁÉ¥½ÉI…ÜTœÄ$¤è(€€€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•Ð¡Àèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€±•Ðèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±1½…±ÍÍ¥¹µ•¹Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ¥¹•‘Ñ)…¸ÀÈ…¹¡½Èƒ>À¡Àƒ>!…Éƒ>%¹Ð(€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐèô(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ¥¹•‘Ñ)…¸ÀÈ…¹¡½Èƒ>À¡Àƒ>!…Éƒ>%¹Ð(€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐèœèõ‰ä(€‘Í¥µÀ½¹±ä(€¡…Ù”¡0èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½¥¹Ñ1Ý1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¡9…µ•Ì(€¡…Ù”¡@èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•¡½Í•¹AÉ¥½É1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¡9…µ•Ì¡AÉ•Ù1½…°½‘(€¡…Ù”¡\èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•ÍÍ¥¹•‘A…Ñ¡Y•Ñ½É1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ ¡9…µ•Ì(€¡…Ù”¡A½ÍÐèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑAÉ½‘ÕÑ1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ (€€€€¡™Õ¸¬¡¬¤¨À¡­•ä|ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑÉ…Á¡I…Ý1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ(€€€€€ ¡9…µ•Ì¬¡¬¤¨À¡­•ä¤(€€€€¡™Õ¸¬¡¬¤À¡­•ä|ôù…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•A½ÍÑM…±…ÉI…Ý1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ(€€€€€ ¡9…µ•Ì¬¡¬¤À¡­•ä¤(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±ÍÍ¥¹•‘Ñ)…¸ÀÈ(€‘Í¥µÀ½¹±ä(€Õ¹™½±…ÑÕ…±=±‘1…Ñ•ÉAÉ½Ù•¹…¹•ÍÍ¥¹•‘I•…ÐÌÈ…ÑÕ…±=±‘1…Ñ•ÉAÉ½Ù•¹…¹•ÍÍ¥¹•‘M…±…ÈÐÌÈ(€ÉÜm¡\±¡A½ÍÐ±¡At(€€´´™Ñ•ÈÕ¹™½±‘¥¹œ°Ñ¡”½µÁ…É¥Í½¸Ý½É¥ÌÉ•……Ð¥¹‘•à€À(€€´´¥¸¥ÑÌÑÉÕ”½¹”µÝ½É1Ü½‰©•Ð¸ÅÕ…±¥Ñä½˜Ñ¡…Ð½‰©•Ð(€€´´ÑÉ…¹ÍÁ½ÉÑÌÑ¡”‘•Á•¹‘•¹Ð¥¸¥¹‘•à…¹ÁÉ½½˜¥ÉÉ•±•Ù…¹”(€€´´¥‘•¹Ñ¥™¥•ÌÑ¡”ÑÝ¼•á¥ÍÑ¥¹œ¥¹‘•à´ÀÁÉ½½™Ì¸(€ÉÜm¡1t((¼´´á…Ð½¹”¹Õµ•É…Ñ½ÈÉ•Á±…äÉ•‘Õ•ÌÑ¼Ñ¡”…ÑÕ…°½Ý¹•È°)ÕÉÉ•¹Ð¹½¹É…Ñ¥¼°…¹½É¥¥¹…°…ÍÍ¥¹••áÑ•É¥½ÈÍ½ÕÉ”¸)á¥ÍÑ¥¹œÉ…Ñ¥¼…¹É…É”É•Á±…ä…É”…±É•…‘ä‘•É¥Ù•¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•]•¥¡Ñ•‘1½…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡½‘é5…É¯ŠI	½½°¤¡½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤¤(€€€€¡èèœè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt¤(€€€€¡ ëŠ"¤é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì±è¤¹Ù…°õèœ¤¹Ù…°¤((€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤(€€€€¡¡AÉ•Ù1½…°ëŠ"TTœÄ±ÇŠ"!ÁÉ¥½ÉM¡…Á”¹­•åÏŠKŠ"$°(€€€€€€£Š"ÈÃŠ"!ÁÉ¥½ÉM¡…Á”¹É•…‘ÌÄ$³Š"°é1¥¹¬8¹Ù…°°(€€€€€€€€ ¹É…Ü°éI•…§Š"!ÁÉ¥½É•½‘”ÈÃŠIT°õTœ°§ŠH(€€€€€ÁÉ¥½ÉI…ÜTÄ$õÁÉ¥½ÉI…ÜTœÄ$¤(è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>%¹Ðƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐèô(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>%¹Ðƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐèœèõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ(€ÉÜm…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•ÍÍ¥¹•‘1½…±)…¸ÀÈ…¹¡½Èƒ>±Ì½‘½ÕÐèèœ ¡9…µ•Ì¡AÉ•Ù1½…°±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•=Ý¹•É	…Í•1½…±)…¸ÀÈ…¹¡½Èƒ>±Ìèèœ¡t((¼´´á…ÐÍ…µ”½É¥¥¹…°Í¥¹•¹½Éµ…±¥é•µ…É¥¹…°É••¹ÑÉä½˜)½¹”±½…°É•Í½±Ù•…Ñ¥Ù¥Ñä¸Q¡”ÑÉÕ”ÁÉ•Ù¥½ÕÌ•µ¥ÑÑ•ÈÌ)É•Ñ…¥¹•Á•ÈµÄÉ…ÜµÉ•…±½…±¥Ñä¥Ì¹½ÜÑ¡”É•µ…¥¹¥¹œ¡É½¹½±½¥…°)¥¹‘ÕÑ¥½¸É••¥ÁÐ¸9¼…É•…Ñ”…ÍÍ¥¹•½É•¥½¸½Á½ÍÐ™Õ¹Ñ¥½¸½È)¡I•Á±…ä…±±‰…¬°¹¼½ÕÑÍ¥‘”µ½µÁ±•Ñ¥½¸±…ÍÌ•¹±…É•µ•¹Ð¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•Í½±Ù•‘QÉ…•5…É¥¹…±)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡½‘é5…É¯ŠI	½½°¤¡½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤¤(€€€€¡£:ÈèÀó:È¹É”¤¡¡½Øè ¡>…¹¡½Èƒ>¤¹Ü¹½Ø€¡>…¹¡½Èƒ>¤¹É½ÝÌ¤¹A½Í•˜¤((€€€€¡¡9…µ•ÌéÕ¹Ñ¥½¸¹%¹©•Ñ¥Ù”É•¥½¹9…µ•Ì¤(€€€€¡¡AÉ•Ù1½…°ëŠ"TTœÄ±ÇŠ"!ÁÉ¥½ÉM¡…Á”¹­•åÏŠKŠ"$°(€€€€€€£Š"ÈÃŠ"!ÁÉ¥½ÉM¡…Á”¹É•…‘ÌÄ$³Š"°é1¥¹¬8¹Ù…°°(€€€€€€€€ ¹É…Ü°éI•…§Š"!ÁÉ¥½É•½‘”ÈÃŠIT°õTœ°§ŠH(€€€€€ÁÉ¥½ÉI…ÜTÄ$õÁÉ¥½ÉI…ÜTœÄ$¤(€€€€¡¡$é%¹Ñ•É…‰±”€¡™Õ¸èôø(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>%¹Ðƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐè¨(€€€€€…ÑÕ…±½µÁ±•á•¹Í¥Ñä€¡…ÑÕ…±!•±‘1½…±AÉ•¥Í¥½¸€¡>…¹¡½Èƒ>¤¹Ü€¡>…¹¡½Èƒ>¤¹É½ÝÌ(€€€€€€€€¡>…¹¡½Èƒ>¤¹ÕÍ•ä¤ƒ:Èè¤¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•Í½±Ù•‘%¹Ñ•É…±)…¸ÀÈ…¹¡½Èƒ>±Ì½‘½ÕÐô(€€€€€ƒŠ"­Ôé…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±ÏŠKŠt°(€€€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>%¹Ðƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•1¥™Ñ)…¸ÀÈ…¹¡½Èƒ>±ÌÔ¤¨(€€€€€€€…ÑÕ…±½µÁ±•á•¹Í¥Ñä€¡…ÑÕ…±!•±‘1½…±AÉ•¥Í¥½¸(€€€€€€€€€€¡…ÑÕ…±UÍ•‘½½É‘¥¹…Ñ•]¥¹‘½Ü€¡>…¹¡½Èƒ>¤¹Ü€¡>…¹¡½Èƒ>¤¹ÕÍ•¤(€€€€€€€€€€¡>…¹¡½Èƒ>¤¹É½ÝÌ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤ä¤ƒ:ÈÔèõ‰ä(€±•Ð˜èõ™Õ¸Ôé…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±ÏŠKŠtôø(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>%¹Ðƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•1¥™Ñ)…¸ÀÈ…¹¡½Èƒ>±ÌÔ¤(€¡…Ù”¡”ëŠ"èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠt°(€€€€€˜€¡™Õ¸¤ôùè¤¹Ù…°¤õ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì(€€€€€€€ƒ>!…Éƒ>%¹Ðƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐèèõ‰ä(€€€¥¹ÑÉ¼è(€€€±•ÐèÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•1¥™Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì€¡™Õ¸¤ôùè¤¹Ù…°¤(€€€¡…Ù” èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•1¥™ÑI•ÍÑÉ¥Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìè(€€€•á…Ð…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•]•¥¡Ñ•‘1½…±)…¸ÀÈ…¹¡½Èƒ>±Ì½‘½ÕÐèÀè (€€€€€¡9…µ•Ì¡AÉ•Ù1½…°(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•Í½±Ù•‘%¹Ñ•É…±)…¸ÀÈ(€¡…Ù”¡$œé%¹Ñ•É…‰±”€¡™Õ¸èôù˜€¡™Õ¸¤ôùè¤¹Ù…°¤¨(€€€€€…ÑÕ…±½µÁ±•á•¹Í¥Ñä€¡…ÑÕ…±!•±‘1½…±AÉ•¥Í¥½¸€¡>…¹¡½Èƒ>¤¹Ü€¡>…¹¡½Èƒ>¤¹É½ÝÌ(€€€€€€€€¡>…¹¡½Èƒ>¤¹ÕÍ•ä¤ƒ:Èè¤èõ‰äÍ¥µÁ„½¹±äm¡•tÕÍ¥¹œ¡$(€Í¥µÁ„½¹±äm¡”±™tÕÍ¥¹œ…ÑÕ…±áÁ±¥¥ÑQÉ…•9•ÍÑ•‘%¹Ñ•É…±)…¸ÀÈ€¡>…¹¡½Èƒ>¤¹Ü€¡>…¹¡½Èƒ>¤¹É½ÝÌ(€€€€¡>…¹¡½Èƒ>¤¹ÕÍ•€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉQÉ…•9•ÍÑ•‘UÍ•‘)…¸ÀÈ…¹¡½Èƒ>±Ì¤ä¡äƒ:È£:È¡½Ø˜¡$œ()‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•Í½±Ù•‘¥ÉÍÑ5…É­Í)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤é1¥ÍÐ€¡¥¹Í•Ð5…É¬¤èô(€±•ÐÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì(€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥ÉÍÑQÉ…•)…¸ÀÈ…¹¡½Èƒ>À¤¹µ…À€¡™Õ¸ÐôùÐ¸È¸È¤¤¹™¥±Ñ•È(€€€€¡™Õ¸$ôù‘•¥‘”$¹9½¹•µÁÑä¤((¼´ÑÕ…°µ…ÍÑ•È½¹Ñ•áÐ€¡ŒÔÙ„ÌÔÝ˜¸¸¸°…™Ñ•ÈÑ¡”‘¥É•ÐÉ•Í½±Ù•)•µ¥ÍÍ¥½¸Í¹¥ÁÁ•Ð¤¸M½ÕÉ”…¹‘¥‘…Ñ”¸±¥µ¥¹…Ñ”Ñ¡”•áÁ±¥¥ÐÁ…¥ÉÝ¥Í”)µ…É­•‘%¹ÁÕÐÁÉ•µ¥Í”ÕÍ¥¹œÑ¡”…ÑÕ…°½É¥¥¹…°™¥±Ñ•É•‰É…¹ ¸€´¼()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥ÑY…±¥‘5…É­¥ÉÍÑA…¥ÉÝ¥Í•)…¸ÀÈíé¥¹Í•Ð5…É­ô(€€€í‰Ìé1¥ÍÐ€¡¥¹Í•Ð5…É¯]¥¹Í•Ð5…É¬¥ô(€€€€¡ éÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹Ù…±¥‰Ì¤è(€€€€¡‰Ì¹µ…ÀAÉ½¹™ÍÐ¤¹A…¥ÉÝ¥Í”¥Í©½¥¹Ðèõ‰ä(€¥¹‘ÕÑ¥½¸‰Ì•¹•É…±¥é¥¹œÝ¥Ñ (€ð¹¥°ôùÍ¥µÀ(€ð½¹Ì‰Œ‰Ì¥ ôø(€€€½‰Ñ…¥¸ƒŠ~¡ˆ±Š~¤èõ‰Œ(€€€½‰Ñ…¥¸ƒŠ~¡¡±|±¡ÓŠ~¤èõ (€€€Í¥µÀ½¹±äm1¥ÍÐ¹µ…Á}½¹Ì±1¥ÍÐ¹Á…¥ÉÝ¥Í•}½¹Ít(€€€É•™¥¹”ƒŠ~ ý|±¥ ¡ÓŠ~¤(€€€¥¹ÑÉ¼„¡„(€€€¡…Ù”¡…é‡Š*Œèõ‰ä(€€€€€¥¹ÑÉ¼à¡à(€€€€€ÉÜoŠAÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹Ù…±¥‘¥ÉÍÑAÉ½©•Ñ¥½¸¡Ð°(€€€€€€€ÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹µ•µ}‰…Í¥ÍU¹¥½¹t(€€€€€•á…ÐƒŠ~¡„±¡„±¡ãŠ~¤(€€€•á…Ð¡¹µ½¹½}É¥¡Ð¡…()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±±½‰…±5…É­Í¥ÍÑ¥¹Ñ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡Àé¤¡¡ÀéÃŠ"!É½ÕÀ…¹¡½Èƒ>¤(€€€€¡¤¨é¥¸±½‰…±I½±•Ì¹±•¹Ñ ¤¡¡¥¨é§Š&¨¤è(€€€¥Í©½¥¹Ð€¡À¸Ä¸È¸È¤¤¸Ä€¡À¸Ä¸È¸È¨¤¸Äèõ‰ä(€±…ÍÍ¥…°(€¡…Ù”¡…±°éÃŠ"!…±±±½‰…°èô¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡À¤¸Ä(€¡…Ù”¡Ù…±¥éÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹Ù…±¥€¡5…É­ÌÀ¤€¡ÌÀ¤èô(€€€€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡…±°¤¸È(€¡…Ù” èõ…ÑÕ…±áÁ±¥¥ÑY…±¥‘5…É­¥ÉÍÑA…¥ÉÝ¥Í•)…¸ÀÈ¡Ù…±¥(€ÉÜm1¥ÍÐ¹µ…Á}½™¸±1¥ÍÐ¹Á…¥ÉÝ¥Í•}½™¹t…Ð (€É…Í•Ì±Ñ}½É}Ñ}½™}¹”¡¥¨Ý¥Ñ ¡¥©ñ¡©¤(€ƒ
+Ü•á…Ð ¡¥¨(€ƒ
+Ü•á…Ð€¡ ¡©¤¤¹Íåµ´()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±5…É­ÍA…¥ÉÝ¥Í•)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡Àé¤¡¡ÀéÃŠ"!É½ÕÀ…¹¡½Èƒ>¤è(€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥ÉÍÑQÉ…•)…¸ÀÈ…¹¡½Èƒ>À¤¹µ…À(€€€€€€¡™Õ¸ÐôùÐ¸È¸È¤¤¹A…¥ÉÝ¥Í”¥Í©½¥¹Ðèõ‰ä(€±…ÍÍ¥…°(€±•Ð˜€¡¬é-•ä¤èô€¡1¥ÍÐ¹™¥¹I…¹”±½‰…±I½±•Ì¹±•¹Ñ ¤¹™¥±Ñ•É5…À€¡™Õ¸¤ôø(€€€¥˜…ÑÕ…±=±‘½µÁ½¹•¹Ñ%¹¡•É¥Ñ•‘I½±”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<¬ô(€€€€€€€Í½µ”€¡±½‰…±I½±•Ì¹•Ð¤¤(€€€Ñ¡•¸Í½µ”€¡¤¹Ù…°°¡À¸Ä¸È¸Ä¸È¸È¸È¸È¤¤¸Ä°¡À¸Ä¸È¸È¤¤¸Ä¤•±Í”¹½¹”¤(€±•Ð0èõ±½‰…±=É‘•È¹™¥±Ñ•È€¡™Õ¸¬ôù¯Š"#>¹µ•µ‰•ÉÌ¤(€¡…Ù”¡0é0¹9½‘ÕÀèõ¡=É‘•È¹™¥±Ñ•È|(€¡…Ù”¡™±…Ðè¡0¹™±…Ñ5…À˜¤¹A…¥ÉÝ¥Í”€¡™Õ¸ÐÔôù¥Í©½¥¹ÐÐ¸È¸ÈÔ¸È¸È¤èõ‰ä(€€€ÉÜm1¥ÍÐ¹Á…¥ÉÝ¥Í•}™±…Ñ5…Át(€€€½¹ÍÑÉÕÑ½È(€€€ƒ
+Ü¥¹ÑÉ¼¬|(€€€€€…ÁÁ±ä€¡1¥ÍÐ¹¹½‘ÕÁ}™¥¹I…¹”±½‰…±I½±•Ì¹±•¹Ñ ¤¹™¥±Ñ•É5…À(€€€€€¥¹ÑÉ¼¤¨¡¥¨„¡„ˆ¡ˆ(€€€€€Õ¹™½±˜…Ð¡„¡ˆ(€€€€€ÍÁ±¥Ð…Ð¡„€ðìøÍÁ±¥Ð…Ð¡ˆ(€€€€€¹•áÐ||ôø•á…Ð€¡=ÁÑ¥½¸¹Í½µ”¹¥¹¨¡„¤ƒŠZà€¡=ÁÑ¥½¸¹Í½µ”¹¥¹¨¡ˆ¤ƒŠZà(€€€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±±½‰…±5…É­Í¥ÍÑ¥¹Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À¤¨¡¥¨(€€€€€…±±}½…±Ì½¹ÑÉ…‘¥Ñ¥½¸(€€€ƒ
+Ü…ÁÁ±ä¡0¹¥µÀ(€€€€€¥¹ÑÉ¼¬°¡­°„¡„ˆ¡ˆ(€€€€€½‰Ñ…¥¸ƒŠ~¡¤±|±¡§Š~¤èõ1¥ÍÐ¹µ•µ}™¥±Ñ•É5…À¹µÀ¡„(€€€€€½‰Ñ…¥¸ƒŠ~¡¨±|±¡«Š~¤èõ1¥ÍÐ¹µ•µ}™¥±Ñ•É5…À¹µÀ¡ˆ(€€€€€ÍÁ±¥Ð…Ð¡¤€ðìøÍÁ±¥Ð…Ð¡¨(€€€€€¹•áÐ¡­¤¡±¨ôø(€€€€€€€¡…Ù”¡¥¨é§Š&¨èõ‰ä(€€€€€€€€€¥¹ÑÉ¼ (€€€€€€€€€ÍÕ‰ÍÐ¨(€€€€€€€€€•á…Ð¡­°€ ¡…ÑÕ…±=±‘AÉ•É…Á¡%¹‘•á•‘I½±•…Í-•å}Õ¹¥ÅÕ”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”(€€€€€€€€€€€µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È¤¬¡­¤¤¹Íåµ´¹ÑÉ…¹Ì(€€€€€€€€€€€€¡…ÑÕ…±=±‘AÉ•É…Á¡%¹‘•á•‘I½±•…Í-•å}Õ¹¥ÅÕ”ÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”(€€€€€€€€€€€€€µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È¤°¡±¨¤¤(€€€€€€€•á…Ð€¡=ÁÑ¥½¸¹Í½µ”¹¥¹¨¡¤¤ƒŠZà€¡=ÁÑ¥½¸¹Í½µ”¹¥¹¨¡¨¤ƒŠZà(€€€€€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉÑÕ…±±½‰…±5…É­Í¥ÍÑ¥¹Ñ)…¸ÀÈ…¹¡½Èƒ>À¡À¤¨¡¥¨(€€€€€…±±}½…±Ì½¹ÑÉ…‘¥Ñ¥½¸(€¡…Ù”¡Ìèô€¡1¥ÍÐ¹µ•É•M½ÉÑ}Á•É´€¡0¹™±…Ñ5…À˜¤€¡™Õ¸„ˆôù„¸ÇŠ&‘ˆ¸Ä¤¤¹Íåµ´¹Á…¥ÉÝ¥Í”(€€€¡™±…Ð€¡™Õ¸ ôù ¹Íåµ´¤(€¡…Ù”¡ÑÉ…”é…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥ÉÍÑQÉ…•)…¸ÀÈ…¹¡½Èƒ>Àô(€€€€€€¡0¹™±…Ñ5…À˜¤¹µ•É•M½ÉÐ€¡™Õ¸„ˆôù„¸ÇŠ&‘ˆ¸Ä¤èõ‰ä(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥ÉÍÑQÉ…•)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ1½…±M½ÕÉ•AÉ½©•Ñ¥½¹)…¸ÀÈ(€€€Í¥µÀ½¹±äm1¥ÍÐ¹™±…Ñ5…Á}µ…À±Õ¹Ñ¥½¸¹½µÁ}‘•™t(€€€½¹È€Ä(€€€…ÁÁ±ä1¥ÍÐ¹™±…Ñ5…Á}½¹É}±•™Ð(€€€¥¹ÑÉ¼¬¡¬(€€€Í¥µÀm˜±…ÑÕ…±áÁ±¥¥Ñ±½‰…±=Ý¹•ÉQÉ…•)…¸ÀÈ±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉAÉ¥½É¥ÉÍÑI•½É‘Í)…¸ÀÈ±1¥ÍÐ¹•Ñ}½™¹t(€ÉÜm¡ÑÉ…•t(€•á…Ð¡Ì¹µ…À€¡™Õ¸ÐôùÐ¸È¸È¤€¡™Õ¸|| ôù ¤()Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•Í½±Ù•‘¥ÉÍÑ5…É­Í¥Í©½¥¹Ñ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤è(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•Í½±Ù•‘¥ÉÍÑ5…É­Í)…¸ÀÈ…¹¡½Èƒ>±Ì¤¹A…¥ÉÝ¥Í”¥Í©½¥¹Ðèõ‰ä(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•Í½±Ù•‘¥ÉÍÑ5…É­Í)…¸ÀÈ(€•á…Ð€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±5…É­ÍA…¥ÉÝ¥Í•)…¸ÀÈ…¹¡½Èƒ>(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•)…¸ÀÈ…¹¡½Èƒ>±Ì¤(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•ÁÉ•Í•¹Ñ…Ñ¥Ù•5•µ)…¸ÀÈ…¹¡½Èƒ>±Ì¤¤¹™¥±Ñ•È|(()‘•˜…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•Í½±Ù•‘Ñ¥Ù¥Ñå)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>¤(€€€€¡½‘é5…É¯ŠI	½½°¤è(€€€ÑÕ…±%¹Ñ•É…Ñ•‘Õ±±Ñ¥Ù¥Ñä€¡M¥Ñ”èõ9…Ñ¥Ù•M¥Ñ”4¹Ù…°¤¡áÑ1…‰•°èõ5…É¬¤¡=ÕÐèõM¥¹•‘M±½Ð9L¤èõ‰ä(€±…ÍÍ¥…°(€É•™¥¹”ƒŠ~£>¹ÍÕÁÁ½ÉÐ±	…‘M•±•Ñ•“Š"§>¹ÍÕÁÁ½ÉÐ°(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•Í½±Ù•‘¥ÉÍÑ5…É­Í)…¸ÀÈ…¹¡½Èƒ>±Ì°ý|±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•Í½±Ù•‘¥ÉÍÑ5…É­Í¥Í©½¥¹Ñ)…¸ÀÈ…¹¡½Èƒ>±Ì°ýŠ~¤(€ƒ
+Ü¥¹ÑÉ¼$¡¤(€€€¡…Ù” èô€¡1¥ÍÐ¹µ•µ}™¥±Ñ•È¹µÀ¡¤¤¸È(€€€•á…Ð½™}‘•¥‘•}•Å}ÑÉÕ” (€ƒ
+Ü•á…ÐƒŠ"D½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤°(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•Í½±Ù•‘%¹Ñ•É…±)…¸ÀÈ…¹¡½Èƒ>±Ì½‘½ÕÐƒŠˆ…ÑÕ…±=ÕÑÁÕÑ	…Í¥Ì½ÕÐ((¼´´½È•… ™¥á•½ÕÑÁÕÐ‰…Í¥ÌÑ¡¥Ì¥ÌÑ¡”ÁÉ•Ù¥½ÕÌÉ½ÕÁ•ÍÕ´¸)UÍ”Ñ¡”…ÑÕ…°Á•ÈµÑÉ…”¥¹Ñ•É…‰¥±¥Ñä€¡©½¥¹Ðµ…É¥¹…°¤°¹½Ð„)¹•Ü‘•¹Í¥Ñä½ÈÁÉ½‰…‰¥±¥Ñä¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•Í½±Ù•‘%¹Ñ•É…±}ÍÕµ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤(€€€€¡½‘é5…É¯ŠI	½½°¤¡½ÕÐé¥¹Í•Ð€¡M¥¹•‘M±½Ð9L¤¤(€€€€¡¡¥¹ÐëŠ"±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>°(€€€€€%¹Ñ•É…‰±”€¡™Õ¸èè¡>…¹¡½Èƒ>¤¹ÕÍ•“ŠKŠtôø(€€€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘Ñ)…¸ÀÈ…¹¡½Èƒ>±Ìƒ>!…Éƒ>%¹Ðƒ>I…É”ƒ>=ÕÐ1½ÕÐ‘=ÕÐ(€€€€€€€€€€¡…±±±…ÍÍ5…É¥¹Ì…¹¡½Èƒ>±Ì¤½‘½ÕÐè€¨(€€€€€€€€€…ÑÕ…±½µÁ±•á•¹Í¥Ñä€¡…ÑÕ…±!•±‘1½…±AÉ•¥Í¥½¸€¡>…¹¡½Èƒ>¤¹Ü(€€€€€€€€€€€€¡>…¹¡½Èƒ>¤¹É½ÝÌ€¡>…¹¡½Èƒ>¤¹ÕÍ•ä¤ƒ:Èè¤¤è(€€€€£Š"E±Ìé…ÑÕ…±áÁ±¥¥Ñ±½‰…±5…ÍÑ•É¥ÍÑ¥¹Ñ1½…±I½ÍÑ•É)…¸ÀÈ…¹¡½Èƒ>°(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•Í½±Ù•‘%¹Ñ•É…±)…¸ÀÈ…¹¡½Èƒ>±Ì½‘½ÕÐ¤ô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹Ñ•É…Ñ•‘)…¸ÀÈ…¹¡½Èƒ>½‘½ÕÐèõ‰ä(€±…ÍÍ¥…°(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹Ñ•É…Ñ•‘)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±I•Í½±Ù•‘%¹Ñ•É…±)…¸ÀÈ(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±]•¥¡Ñ•‘MÕµ)…¸ÀÈ(€Í¥µÀ½¹±äm¥¹Í•Ð¹ÍÕµ}µÕ±t(€ÉÜm¥¹Ñ•É…±}™¥¹Í•Ñ}ÍÕ´¥¹Í•Ð¹Õ¹¥Ø€¡™Õ¸±Ì|ôù¡¥¹Ð±Ì¥t((¼´Q¡”•á…Ð¹•áÐÍÑ•À…ÐÑ¡”=I%%90™¥á•½ÕÑÁÕÐ™¥•±H€¡Í…µ”¹…Ñ¥Ù”)½ÕÑÁÕÐÍ¥‘”°ÑÉÕ”½µÁ±•Ñ”™…”É½ÍÑ•È¤è(€ƒ:L°€èô…ÑÕ…±=±‘¥¹…±=ÕÑÁÕÑ±…Õ…ÉÐÌÈH(€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•ÉI•Í½±Ù•‘Ñ¥Ù¥Ñå)…¸ÀÈ°¹…¹¡½È°¹Í¥¹…ÑÕÉ”°¹ÑÉ…”½‘°¹µ…É­¥Í©½¥¹Ð¤)¼9=P•¹±…É”°¹Í¥¹…ÑÕÉ”¹ÍÕÁÁ½ÉÐ‰ä…ÑÕ…±=±‘¥¹…±±…=¹±åI•…‘ÌÐÌÈ¸)	Õ¥±½É¥¥¹…°É•Õ±…ÈÑÕÁ±•Ì™É½´ƒ:LìÑ¡•¥ÈÙ…±Õ”…±É•…‘ä¥¹±Õ‘•Ì•… )™¥¹…°ÁÉ•‘¥…Ñ”¸…ÉÉäÑ¡”¡É½¹½±½¥…°±¥ÍÐ½˜Ñ•ÍÑÌ€¡`±¤¥¹Ñ¼)ÑÕ…±=±‘µ¥ÑÑ•‘¥¹…±±…!¥ÍÑ½ÉäÐÌÈ¸½È„É•ÍÑ½É•½Ý¹•È°¥¹±Õ‘”±•…Ù•Ì)…¹•… ½˜Ñ¡”µ}È…ÑÕ…°¹•…Ñ¥Ù”½¹¹•Ñ•µÑÕÁ±”½Á¥•Ì°•… Ý¥Ñ ¥ÑÌ)™Õ±°Ñ•ÍÐ±¥ÍÐ¸9¼Í•½¹™…Ñ½È½˜„™±…œÁÉ•‘¥…Ñ”¸(´¼((¼´´Q¡”…ÑÕ…°¥¹ÁÕÐÍ±½Ð½Ý¹•È¥ÌÑ¡”Õ¹¥ÅÕ”½É¥¥¹…°™¥ÉÍÐ)‰…Í¥ÌÍÕÁÁ±å¥¹œ¥Ð…Ð¥ÑÌ¹Õµ‰•É•É½±”¸Q¡¥ÌÕÍ•ÌÑ¡”)½É¥¥¹…°ÑÉ…­•…ÑÕ…±=±‘AÉ½Ù•¹…¹•=Ý¹•É}µ•´ÐÌÈ…¹)…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹•}Õ¹¥ÅÕ•=Ý¹•ÈÐÌÈÉ••¥ÁÑÌ¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É%¹½µ¥¹=Ý¹•É¥ÉÍÑ)…¸ÀÈ¡Àé¤¡¡Àè¡±½‰…±Q…‰±”À¤¹Ñ…‰±”¹…‘µ¥ÍÍ¥‰±”¤(€€€€¡¤é¥¸±½‰…±I½±•Ì¹±•¹Ñ ¤¡„éM¥¹•‘M±½Ð€¡M±½Ð8¹Ù…°¤¤(€€€€¡¡„é‡Š" ¡À¸Ä¸È¸Ä¸È¸È¸È¸È¤¤¸Ä¤è(€€€½Ý¸À¡À€ ¹¥¹È€ ¹¥¹°„¤¤ô(€€€€€Í½µ”€¡…ÑÕ…±=±‘AÉ•É…Á¡%¹‘•á•‘I½±•…Í-•äÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È¤¤èõ‰ä(€±•Ð¡Øèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±	É…¹¡Y…±¥‘)…¸ÀÈÀ¡À(€±•Ð¨é¥¸€¡‰ÌÀ¤¹±•¹Ñ èõ¥¸¹…ÍÐ¡Ø¸È¸Ä¹Íåµ´¤(€¡…Ù”¡¨é‡Š"  ¡‰ÌÀ¤¹•Ð¨¤¸Äèõ‰äÍ¥µÁ„m©tÕÍ¥¹œ¡„(€¡…Ù”¡é‡Š"!„Àèõ‰ä(€€€ÉÜoŠA…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹•}Õ¹¥½¸ÐÌÈ€¡„À¤€¡‰ÌÀ¤¡Ø¸Åt(€€€…ÁÁ±ä€¡ÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹µ•µ}‰…Í¥ÍU¹¥½¸„|¤¹µÁÈ(€€€•á…ÐƒŠ~  ¡‰ÌÀ¤¹•Ð¨¤¸Ä±1¥ÍÐ¹µ•µ}µ…À¹µÁÈƒŠ~ ¡‰ÌÀ¤¹•Ð¨±1¥ÍÐ¹•Ñ}µ•´||±É™³Š~¤±¡«Š~¤(€½‰Ñ…¥¸ƒŠ~¡¼±¡¼±¡×Š~¤èõ…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹•}Õ¹¥ÅÕ•=Ý¹•ÈÐÌÈ€¡„À¤€¡‰ÌÀ¤¡Ø¸Ä„¡(€¡…Ù”¡½Ý¸é…ÑÕ…±=±‘AÉ½Ù•¹…¹•=Ý¹•ÈÐÌÈ€¡„À¤€¡‰ÌÀ¤¡Ø¸ÄƒŠ~¡„±¡Š~¤õ¨èô(€€€€¡¡Ô|€¡…ÑÕ…±=±‘AÉ½Ù•¹…¹•=Ý¹•É}µ•´ÐÌÈ€¡„À¤€¡‰ÌÀ¤¡Ø¸ÄƒŠ~¡„±¡Š~¤¤¤¹ÑÉ…¹Ì€¡¡Ô¨¡¨¤¹Íåµ´(€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±M±½Ñ=Ý¹)…¸ÀÈ…ÑÕ…±=±‘AÉ•É…Á¡A¡åÍ¥…±M±½Ñ…Í-•äÐÌÈ(€ÉÜm…ÑÕ…±=±‘1…Ñ•ÉA¡åÍ¥…±-•å=Ý¹•É}½±ÐÌÈ||||||ƒŠ~¡„±¡Š~¥t(€Í¥µÀm¡½Ý¸±¨±…ÑÕ…±=±‘AÉ•É…Á¡AÉ½Ù•¹…¹•=Ý¹•É…Í-•äÐÌÉt((¼´´1½…°¥¹½µ¥¹œÁ¡åÍ¥…°‰…Í¥Ì•ÅÕ…±ÌÕ¹¥½¸½˜Ñ¡”…ÑÕ…°)¹Õµ‰•É•™¥ÉÍÐ‰…Í¥Ì¡½¥•Ì¥¸Ñ¡¥Ì½µÁ½¹•¹Ð¸Q¡¥Ì¥ÌÑ¡”)½±•áÑ•É¥½ÈÁÉ½Ù•¹…¹”É•ÍÑÉ¥Ñ¥½¸°Ý¥Ñ •á…ÐÉ½±”½­•ä½Ý¹•È)É…Ñ¡•ÈÑ¡…¸¹Õµ•É¥…°•ÅÕ…±¥Ñä½ÈÍÕÉÙ¥Ù¥¹œµ½ÕÑÁÕÐ¡½¥”¸€´¼)Ñ¡•½É•´…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹½µ¥¹É½µ¥ÉÍÑ)…¸ÀÈ¡…¹¡½Èé-•ä¤£>éM¥¹…ÑÕÉ”¤¡Àé¤¡¡ÀéÃŠ"!É½ÕÀ…¹¡½Èƒ>¤è(€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹½µ¥¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>Àô(€€€€€ÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹‰…Í¥ÍU¹¥½¸(€€€€€€€€ ¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±¥ÉÍÑQÉ…•)…¸ÀÈ…¹¡½Èƒ>À¤¹µ…À€¡™Õ¸ÐôùÐ¸È¸Ä¤¤èõ‰ä(€±…ÍÍ¥…°(€•áÐ„(€ÉÜmÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹µ•µ}‰…Í¥ÍU¹¥½¹t(€½¹ÍÑÉÕÑ½È(€ƒ
+Ü¥¹ÑÉ¼¡„(€€€¡…Ù”¡­•äè ¹¥¹È€ ¹¥¹°„¤éÑÕ…±M±½ÑÌ€¡M±½Ð8¹Ù…°¤§Š"!M•Ð¹É…¹”(€€€€€€¡…ÑÕ…±=±‘1…Ñ•É%¹¡•É¥Ñ•‘Q¡É••1¥ÍÑ-•äÐÌÈ€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹½µ¥¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À¤(€€€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±½µÁ…É¥Í½¹	…Í¥Í)…¸ÀÈ…¹¡½Èƒ>À¤¤èô(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ…¹½¹¥…±=±‘-•åI…¹•)…¸ÀÈ|||¤¹µÁÈ€¡=È¹¥¹°ƒŠ~¡„±¡„±É™³Š~¤¤(€€€½‰Ñ…¥¸ƒŠ~¡Ø±¡Ø±¡­•åÛŠ~¤èô¡…ÑÕ…±áÁ±¥¥Ñ…¹½¹¥…±1½…±-•åI…¹•)…¸ÀÈ]5…ÍÑ•È(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰ÍA…Ñ¡1…‰•±Í)…¸ÀÈ…¹¡½Èƒ>À¤(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰Í9½I…Ý)…¸ÀÈ…¹¡½Èƒ>À¡À¤|¤¹µÀ¡­•ä(€€€½‰Ñ…¥¸ƒŠ~¡¤±¬±¡¬±¡¼±¡§Š~¤èô¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰Í5•µ)…¸ÀÈ…¹¡½Èƒ>À¡ÀØ¤¹µÀ¡Ø(€€€¡…Ù”¡é‡Š"!„Àèõ‰ä(€€€€€¡…Ù” èô€¡…ÑÕ…±áÁ±¥¥Ñ…¹½¹¥…±=±‘-•åI…¹•)…¸ÀÈ€¡„À¤€¡ŒÀ¤|¤¹µÀ(€€€€€€€ƒŠ~¡¤°¡½¹ÉÉœM¥µ„¹™ÍÐ¡¤¤¹ÑÉ…¹Ì¡­•åÛŠ~¤(€€€€€É…Í•Ì Ý¥Ñ ƒŠ~¡ˆ±¡ˆ±¡—Š~¥óŠ~¡Œ±¡Œ±¡—Š~¤(€€€€€ƒ
+ÜÍ¥µÁ„ÕÍ¥¹œ€¡MÕ´¹¥¹°¹¥¹¨€¡MÕ´¹¥¹È¹¥¹¨¡”¤¤ƒŠZà¡ˆ(€€€€€ƒ
+Ü…Í•Ì¡”(€€€±•Ð¡ØÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±	É…¹¡Y…±¥‘)…¸ÀÈÀ€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡À¤¸È¸Ä(€€€±•Ð¨èõ…ÑÕ…±=±‘AÉ½Ù•¹…¹•=Ý¹•ÈÐÌÈ€¡„À¤€¡‰ÌÀ¤¡ØÀ¸ÄƒŠ~¡„±¡Š~¤(€€€±•Ð°é¥¸±½‰…±I½±•Ì¹±•¹Ñ èõ¥¸¹…ÍÐ¡ØÀ¸È¸Ä¨(€€€¡…Ù”¡¨é‡Š" ¡À¸Ä¸È¸Ä¸È¸È¸È¸È°¤¸Äèõ‰ä(€€€€€Í¥µÁ„m°±©tÕÍ¥¹œ…ÑÕ…±=±‘AÉ½Ù•¹…¹•=Ý¹•É}µ•´ÐÌÈ€¡„À¤€¡‰ÌÀ¤¡ØÀ¸ÄƒŠ~¡„±¡Š~¤(€€€¡…Ù”¡¼œé½Ý¸À€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡À¤¸È¸Ä€ ¹¥¹È€ ¹¥¹°„¤¤ô(€€€€€Í½µ”€¡…ÑÕ…±=±‘AÉ•É…Á¡%¹‘•á•‘I½±•…Í-•äÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È°¤èô(€€€€€…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É%¹½µ¥¹=Ý¹•É¥ÉÍÑ)…¸ÀÈÀ|°„¡¨(€€€ÉÜl¡½¹ÉÉœM¥µ„¹™ÍÐ¡¤¤¹ÑÉ…¹Ì¡­•åØ±¡¼t…Ð¡¼(€€€¡…Ù”¡±½Œé…ÑÕ…±=±‘AÉ•É…Á¡%¹‘•á•‘I½±•…Í-•äÐÌÈ5¸¹Í¡…Á”M15¸¹Í¡…Á”µÕ±Ð	Í•Ð-Í•Ð<±½‰…±=É‘•È³Š"#>¹µ•µ‰•ÉÌèô(€€€€€€¡=ÁÑ¥½¸¹Í½µ”¹¥¹¨¡¼¤ƒŠZà¡¬(€€€•á…ÐƒŠ~ ¡À¸Ä¸È¸Ä¸È¸È¸È¸È°¤¸Ä±1¥ÍÐ¹µ•µ}µ…À¹µÁÈƒŠ~ ¡°¹Ù…°°¡À¸Ä¸È¸Ä¸È¸È¸È¸È°¤¸Ä°¡À¸Ä¸È¸È°¤¸Ä¤°(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥ÉÍÑQÉ…•5•µ)…¸ÀÈ…¹¡½Èƒ>À|¤¹µÁÈƒŠ~¡°±¡±½Œ±É™³Š~¤±É™³Š~¤±¡«Š~¤(€ƒ
+ÜÉ¥¹ÑÉ¼ƒŠ~¡±¡±¡‡Š~¤(€€€½‰Ñ…¥¸ƒŠ~¡Ð±¡Ð±É™³Š~¤èõ1¥ÍÐ¹µ•µ}µ…À¹µÀ¡(€€€½‰Ñ…¥¸ƒŠ~¡¨±¡¨±É™³Š~¤èô¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É¥ÉÍÑQÉ…•5•µ)…¸ÀÈ…¹¡½Èƒ>ÀÐ¤¹µÀ¡Ð(€€€±•Ð¡ØÀèõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É±½‰…±	É…¹¡Y…±¥‘)…¸ÀÈÀ€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡À¤¸È¸Ä(€€€¡…Ù”¡é‡Š"!„Àèõ‰ä(€€€€€ÉÜoŠA…ÑÕ…±=±‘Y…±¥‘	…Í¥ÍAÉ½Ù•¹…¹•}Õ¹¥½¸ÐÌÈ€¡„À¤€¡‰ÌÀ¤¡ØÀ¸Åt(€€€€€…ÁÁ±ä€¡ÑÕ…±áÁ±¥¥ÑAÉ½Ù•¹…¹•¡…¥¹¥‰•É)…¸ÀÈ¹µ•µ}‰…Í¥ÍU¹¥½¸„|¤¹µÁÈ(€€€€€±•Ð¤é¥¸€¡‰ÌÀ¤¹±•¹Ñ èõ¥¸¹…ÍÐ¡ØÀ¸È¸Ä¹Íåµ´¨(€€€€€•á…ÐƒŠ~  ¡‰ÌÀ¤¹•Ð¤¤¸Ä±1¥ÍÐ¹µ•µ}µ…À¹µÁÈƒŠ~ ¡‰ÌÀ¤¹•Ð¤±1¥ÍÐ¹•Ñ}µ•´||±É™³Š~¤±‰äÍ¥µÁ„m¥tÕÍ¥¹œ¡‡Š~¤(€€€½‰Ñ…¥¸ƒŠ~¡¤±¡§Š~¤èô¡…ÑÕ…±áÁ±¥¥Ñ…¹½¹¥…±=±‘-•åI…¹•)…¸ÀÈ€¡„À¤€¡ŒÀ¤|¤¹µÁÈ€¡=È¹¥¹°ƒŠ~¡„±¡±É™³Š~¤¤(€€€¡…Ù”¡¼èõ…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É%¹½µ¥¹=Ý¹•É¥ÉÍÑ)…¸ÀÈÀ€¡¥¹Í•Ð¹µ•µ}™¥±Ñ•È¹µÀ¡À¤¸È¸Ä¨„¡„(€€€¡…Ù”¡´é±…‰•°À§Š"!…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰ÍA…Ñ¡1…‰•±Í)…¸ÀÈ…¹¡½Èƒ>Àèô(€€€€€€¡…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±‰Í5•µ)…¸ÀÈ…¹¡½Èƒ>À¡À|¤¹µÁÈ(€€€€€€€ƒŠ~¡¤±|±¡¨±¡¤ƒŠZà¡¼±É™³Š~¤(€€€Õ¹™½±…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹½µ¥¹	…Í¥Í)…¸ÀÈ…ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•%¹½µ¥¹M•Ñ)…¸ÀÈ(€€€•á…Ð1¥ÍÐ¹µ•µ}Ñ½¥¹Í•Ð¹µÁÈ€¡1¥ÍÐ¹µ•µ}™¥±Ñ•É5…À¹µÁÈƒŠ~¡|±¡´±‰äÍ¥µÀm…ÑÕ…±áÁ±¥¥Ñ‰Í½±ÕÑ•M±½Ñ1…‰•±)…¸ÀÈ±¡¥wŠ~¤¤(()•¹ÑÕ…±±½‰…±5…ÍÑ•È)•¹=ÕÁ¥•)•¹MÑ•ÀÄÝM½ÕÉ”¹=ÕÁ¥•¹áÁ±¥¥ÑQÝ½A¡…Í•¥É•ÑAÉ½Ù•¹…¹•)…¸ÀÈ((´´¥É•ÐÍ½ÕÉ”‘•±¥‰•É…Ñ•±ä‘½•Ì¹½ÐÉ••¹Ñ•ÈÑ¡”½‰Í½±•Ñ”(´´±•…ä½¹‘¥Ñ¥½¹…°ÝÉ…ÁÁ•È…¹¥ÑÌ½±±½‰…°¡A½ÁÕ±…Ñ¥½¸¸(´´á…Ð¡¥ÍÑ½É¥…°Í½ÕÉ”É•µ…¥¹Ì…Ð½µµ¥Ð€àÔÅ•ÈàÌäÜàÜÐÄá…àÌÈÐÌÐÈÌÍ™ÅˆÜÈÐØØÈÉ•„¸(ÁÉ¥¹Ð…á¥½µÌMÑ•ÀÄÝM½ÕÉ”¹=ÕÁ¥•¹áÁ±¥¥ÑQÝ½A¡…Í•¥É•ÑAÉ½Ù•¹…¹•)…¸ÀÈ¹…ÑÕ…±áÁ±¥¥Ñ5…ÍÑ•É1½…±%¹Ñ•É…Ñ•‘)…¸ÀÈ(
