@@ -1,0 +1,4 @@
+2 pair entries sqrt(13)*I/676 -sqrt(13)*I/676 ordered witness term sqrt(13)/676
+3 pair entries 5*sqrt(13)/676 -5*sqrt(13)/676 ordered witness term 5*sqrt(13)/676
+Independent witness 3*sqrt(13)/338
+PASS 28 exact 1D seam repeat/local compression checks; 4D tensor normalization is analytic.
