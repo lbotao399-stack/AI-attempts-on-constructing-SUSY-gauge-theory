@@ -1,0 +1,120 @@
+--- a/ActualExplicitTwoPhaseDirectProvenanceJan02.lean
++++ b/ActualExplicitTwoPhaseDirectProvenanceJan02.lean
+@@ -56,6 +56,7 @@
+ import ActualCorrectedCurrentDirectRowsJan02
+ import ActualCorrectedCurrentNonratioJan02
+ import ActualCorrectedFreshShortRadialEndpointJan02
++import ActualCorrectedFreshLoopRadialGradeJan02
+ import ActualCorrectedDefaultRareArgsJan02
+ import ActualCorrectedOriginalGaugeScheduleJan02
+ import ActualCorrectedVariableGaugeScheduleJan02
+@@ -2768,6 +2769,70 @@
+     (Qcopy:=Qcopy)(Qone:=Qone)(localRows:=localRows)
+     hQ hRead
+ 
++/-- Actual direct local determinant radial marker. Uses its true
++all-physical own windows, actual fixed selected L and same Aflat.
++No new standardized coordinates or independent determinant. -/
++def actualExplicitMasterDetClassGradedMayerJan02(anchor:Key)(σ:Signature)
++    (p:{d:ExplicitDetLabel N // explicitDetEligible S sites r d})
++    (χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
++    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)(ζ:ℂ):ℂ:=
++  let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
++  let AF:=actualExplicitSameTableFlatGramJan02 S.template V T v cut r dchart cfrozen χfrozen
++  let P:=actualExplicitMasterLinkProfileBaseJan02 (.determinant p)
++  let width:=actualCOuterRadius CL dout r v
++  match p.val with
++  | .localPair e=>
++    let root:=actualCorrectedCurrentLinkRootJan02 S e
++    let g:=actualCorrectedProfileAxialFrameJan02 V root
++    let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
++    let out:=actualCorrectedShortProfileJan02 Aσ V g χout width activeMaster Cargs.toList [] z
++    let f:=fun s:ℝ=>
++      let Vr:=actualCorrectedRadialCoarseJan02 V g Cargs s
++      let Tr:=actualExplicitMasterLiteralRadialTableJan02 literalI literalSeamAll Vr
++      actualCorrectedDetLocalRadialEnergyJan02 S.template Aσ V T v cut r Qcopy
++        OG.selected e Vr Tr AF
++    actualCorrectedRadialUnscaledMayerJan02 f out ζ
++  | _ =>actualCorrectedDetTailGradedMayerJan02 S.template r
++      (fullSelectedGram Aσ.w Aσ.rows) AF p.val ζ
++
++/-- Actual regular Haar scalar negative log at s times its
++original endpoint physical three-color aAN radius, same profile. -/
++def actualExplicitMasterHaarClassGradedMayerJan02(anchor:Key)(σ:Signature)
++    (p:actualOldOptionalHaarRoster432 (N:=N) (M:=M) C.gaugeStep.L sites r Tree)
++    (χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
++    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)(ζ:ℂ):ℂ:=
++  let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
++  let P:=actualExplicitMasterLinkProfileBaseJan02 (.haar p)
++  let e:=p.val
++  let locRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree Aσ.w ∅ {e}
++  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
++  let root:=actualCorrectedCurrentLinkRootJan02 S e
++  let Cargs:=(actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P).toList
++  let out:=actualCorrectedShortAffineProfileJan02 Aσ Dcopy OG.selected locRows V
++      (actualCorrectedProfileAxialFrameJan02 V root) χout (actualCOuterRadius CL dout r v)
++      activeMaster Cargs [e] z
++  let rad:=actualCorrectedShortAffineRadiusJan02 Aσ Dcopy OG.selected locRows z e
++  actualCorrectedRadialUnscaledMayerJan02
++      (actualCorrectedHaarRadialEnergyJan02 rad) out ζ
++
++/-- Protected C branch uses the exact existing actual filled
++physical coordinates and profile. The raw/failed/long branch
++retains its physical value until its own original tail/seed grade
++is registered. Never mark a failed short predicate as long. -/
++def actualExplicitMasterCClassGradedMayerJan02(anchor:Key)(σ:Signature)
++    (p:GB)(hp:p∈Group anchor σ)(q:O)(c0:CKey)
++    (hc:CkeyOfOptional q.val=some c0)
++    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈σ.members)
++    (χhard:Link N.val→ℝ→ℝ)
++    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)
++    (χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)(ζ:ℂ):ℂ:=
++  let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
++  if Cshort c0 then
++    actualCProtectedShortGradedMayerJan02 Aσ (Chull c0) C.gaugeStep.L V
++      (Crecord c0) β (actualCFreshProtectedProfileArgs Aσ (Chull c0))
++      χout (actualCOuterRadius CL dout r v) z ζ
++  else actualExplicitMasterCClassMayerJan02 anchor σ p hp q c0 hc hk χhard z χout CL dout
++
+ /-- The actual chart uses the same raw class support and explicit
+ coordinate population. The literal original Z membership lemma
+ binds the endpoint proof required by the original local ratio
+@@ -3141,6 +3206,38 @@
+   | .meanShort a=>actualExplicitMasterMeanShortClassGradedMayerJan02 literalI literalSeamAll
+       anchor σ a χout CL dout z ζ
+   | _=>actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χhard χout CL dout q z
++
++/-- Direct class dispatch of the actual generated protected short grades
++and true determinant tails. Default and other long/raw exceptional
++families retain their old values until their own true group/long
++price and decoration are supplied. No complete all-role claim. -/
++def actualExplicitMasterLocalGeneratedGradedMayerJan02(anchor:Key)(σ:Signature)
++    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
++    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
++    (q:LocalOpt anchor σ ls)
++    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)
++    (ζ:ℂ):ℂ:=by
++  classical
++  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
++  have hp:p∈Group anchor σ:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
++  let qG:=actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls q
++  have hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qG∈σ.members:=by
++    rw [←actualExplicitMasterReboundMembersJan02 anchor σ ls]
++    exact (actualOldGammaCurrentOptionalMem432 sites r mult Kset O C.gaugeStep.L C.cutF _ _ qG).mp q.property
++  exact match h:globalTicket.val qG with
++    | .determinant a=>actualExplicitMasterDetClassGradedMayerJan02 literalI literalSeamAll anchor σ a χout CL dout z ζ
++    | .haar a=>actualExplicitMasterHaarClassGradedMayerJan02 anchor σ a χout CL dout z ζ
++    | .loopC2 a _=>actualExplicitMasterCClassGradedMayerJan02 anchor σ p hp qG (.inl a)
++        (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,h])
++        hk χhard z (fun u=>χout (u^2)) CL dout ζ
++    | .classicalC3 a _=>actualExplicitMasterCClassGradedMayerJan02 anchor σ p hp qG (.inr (.inl a))
++        (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,h])
++        hk χhard z (fun u=>χout (u^2)) CL dout ζ
++    | .classicalC4 a _=>actualExplicitMasterCClassGradedMayerJan02 anchor σ p hp qG (.inr (.inr a))
++        (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,h])
++        hk χhard z (fun u=>χout (u^2)) CL dout ζ
++    | _=>actualExplicitMasterLocalRawMeanGradedMayerJan02 literalI literalSeamAll
++        anchor σ ls χhard χout CL dout q z ζ
+ 
+ /-- Exact original nonratio scalar product excludes local ratio
+ labels, and carries the one genuine rare product (all original
