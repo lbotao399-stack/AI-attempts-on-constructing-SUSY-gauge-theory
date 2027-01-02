@@ -1,3 +1,5 @@
+import ActualExplicitColorEntryEnvelopeMajorantJan02
+import ActualOldNativeRawReverseLikelihoodKeys432
 import ActualCorrectedPostSignedAxialChordJan02
 import ActualOldSignedPhysicalFaceIncident432
 import ActualExplicitPostCommonFineIntactJan02
@@ -4038,43 +4040,43 @@ def actualExplicitMasterCertifiedLocalGuardJan02(anchor:Key)(σ:Signature)
       (actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls))
 
 
-/-- Same actual physical chart owner values, with original raw
-Bad(U) input threshold and Euclidean relative active coordinate
-radius, actual literal fixed same-table empty-seed Gram, actual
-raw moving predictor and actual outer sample. No old pre-role
-Used or unrelated outer completion is evaluated. -/
-def actualExplicitMasterLocalOwnerValuesJan02(anchor:Key)(σ:Signature):=
-  let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
-  let movingσ:=actualOldReverseHeldTaggedMovingInput432 G Aσ a b hδ C.gaugeHs C.gaugeStep
+/-- Fresh direct ORIGINAL numerical owner record on the same
+actual raw predictor and physical gauge chart. The original old
+likelihood wrapper depends on an unavailable historical branch
+module; the tracked strict native raw key formula is used
+directly with the same actual G, Uheld, a,b. No arbitrary
+likelihood callback or fresh tag is introduced. Other fields
+are literally the original old weighted owner record. -/
+def actualExplicitFreshOwnerValuesJan02
+    (A0:ActualOrdinaryHeldPhysicalCoordinates N Act (ActualOldAllChannelInputRow432 N M)):
+    ActualOwnerValues (Z:=A0.used→ℝ)(F:=F)(B:=B)(C:=Cc)(K:=RegisteredComplement M.val)
+      (A:=InputRow F B)(H:=H)(De:=Link N.val)(Tag:=ActualOldReverseLikelihoodKey432 M.val)
+      (Pr:=ActualOldOwnerProfileKey432 F B N.val):=
+  let X:=actualOldReverseHeldTaggedMovingInput432 G A0 a b hδ C.gaugeHs C.gaugeStep
     C.row v V C.cutC cut
-  actualOldReverseHeldWeightedOwnerValues432 Aσ movingσ j0 β
-    (actualExplicitSameTableFlatGramJan02 S.template V T v cut r dchart cfrozen χfrozen)
-    C.gaugeStep.L r χowner rho δ W cchart Sf Sn covered
-    (fun z x=>actualOldIncomingFlagBad432 (Aσ.rawNative z) v.t x)
-    (actualActiveLink sites C.gaugeStep.L r Tree)
-    (actualOldOccupiedHeldPhysicalRadius432 Aσ)
-    C.gaugeStep.J (fun (_:Unit)=>rawSiteOK432 G)
-    (fun (_:Unit)=>rawSiteEligible432 G) (fun (_:Unit)=>rawBondOK432 G)
-    decode (fun _=>()) a b
+  let Aflat:=actualExplicitSameTableFlatGramJan02 S.template V T v cut r dchart cfrozen χfrozen
+  { rows:=fun z h=>(X z h).eval,
+    cur:=actualOldReverseHeldWeightedAffineCurrent432 A0,
+    mean:=fun _=>actualOldReverseHeldWeightedAffineMean432 A0,
+    sg:=fun _=>actualOwnerComplexChartSg432 j0 β,
+    detLog:=fun _ e=>((-actualFirstPhysicalDeterminantNegativeLog432
+      (fullSelectedGram A0.w A0.rows) Aflat
+      (actualOldReversePhysicalAllWindows432 C.gaugeStep.L r)
+      (actualOldReversePhysicalAllWindows432 C.gaugeStep.L r) (.localPair e):ℝ):ℂ),
+    profile:=fun z=>actualOldOwnerProfileValue432 (X z actualFirstIdentityChannel432)
+      χowner rho δ W cchart Sf Sn covered
+      (actualOldIncomingFlagBad432 (A0.rawNative z) v.t)
+      (actualActiveLink sites C.gaugeStep.L r Tree)
+      (actualOldOccupiedHeldPhysicalRadius432 A0 z),
+    likelihood:=fun z=>actualOldNativeRawReverseLikelihoodKey432 G (A0.rawNative z) a b }
 
-/-- Explicit original pre-default profile factors. Includes chosen
-fine/noise partition factors, q coverage outside actual K,
-broad charts and original retained regular Haar ratio. This
-is a necessary literal sector multiplier, not a later selected
-owner product or an assertion that raw fields satisfy all
-profiles after expansion. -/
+def actualExplicitMasterLocalOwnerValuesJan02(anchor:Key)(σ:Signature):=
+  actualExplicitFreshOwnerValuesJan02 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ)
+
+/-- Explicit original pre-default profile factors from exact
+same fresh owner record on the full physical chart. -/
 def actualExplicitFullIntactOwnerValuesJan02:=
-  let movingI:=actualOldReverseHeldTaggedMovingInput432 G Aintact a b hδ C.gaugeHs C.gaugeStep
-    C.row v V C.cutC cut
-  actualOldReverseHeldWeightedOwnerValues432 Aintact movingI j0 β
-    (actualExplicitSameTableFlatGramJan02 S.template V T v cut r dchart cfrozen χfrozen)
-    C.gaugeStep.L r χowner rho δ W cchart Sf Sn covered
-    (fun z x=>actualOldIncomingFlagBad432 (Aintact.rawNative z) v.t x)
-    (actualActiveLink sites C.gaugeStep.L r Tree)
-    (actualOldOccupiedHeldPhysicalRadius432 Aintact)
-    C.gaugeStep.J (fun (_:Unit)=>rawSiteOK432 G)
-    (fun (_:Unit)=>rawSiteEligible432 G) (fun (_:Unit)=>rawBondOK432 G)
-    decode (fun _=>()) a b
+  actualExplicitFreshOwnerValuesJan02 Aintact
 
 def actualExplicitFullIntactProfileProductJan02(z:Aintact.used→ℝ):ℂ:=
   ∏p:ActualOldOwnerProfileKey432 F B N.val,actualExplicitFullIntactOwnerValuesJan02.profile z p
@@ -4708,6 +4710,106 @@ def actualExplicitMasterColorNineFromActualJan02(anchor:Key)(σ:Signature)
     ActualExplicitMasterColorNineMajorantJan02 anchor σ z:=
   ⟨p.plus,p.J,p.minus,p.P,p.Pc,p.M0,p.Mc,p.Ep,p.Eh⟩
 
+-- Literal physical masked bank fields/own-cut decoders that
+-- generated Bσ(z), not a numerically independent Wick chart.
+local notation "wX" anchor σ z=>centeredFineOfOriginal N C.gaugeStep.L C.cutF
+  (rawColumn C.gaugeStep.L Us ((Aσ anchor σ).rawNative z) F0 d0 χ)
+local notation "wF" anchor σ z=>Fcσ anchor σ z
+local notation "wV" anchor σ z=>Vscσ anchor σ z
+local notation "wW"=>centeredCoarseOfOriginal M C.cutC Us
+local notation "wCF"=>actualCenteredFineCut N C.gaugeStep.L C.cutF
+local notation "wCC"=>actualCenteredCoarseCut M C.cutC
+local notation "wRX"=>fineReadOfOriginal N C.gaugeStep.L C.cutF colRead
+local notation "wRF"=>fineReadOfOriginal N C.gaugeStep.L C.cutF
+  (correctedFineRead N M C.gaugeStep.L assigned F0 raw repaired assignment coarse)
+local notation "wRV"=>fineReadOfOriginal N C.gaugeStep.L C.cutF incoming
+local notation "wRC"=>coarseReadOfOriginal M C.cutC coarse
+local notation "wGin" anchor σ z=>explicitIncomingBank prior C.spinStep (wF anchor σ z) wCF wRF C.a
+local notation "wS" anchor σ z=>actualOldHistoryCurrentS432 C.spinStep (wX anchor σ z) wCF C.a wRX
+local notation "wP0" anchor σ z=>actualOldHistorySymCurrentP0432 C.spinHs (wF anchor σ z) wCF C.η C.K C.a wRF
+local notation "wP1" anchor σ z=>actualOldHistorySymCurrentP1432 C.spinHs (wV anchor σ z) wCF C.η C.K C.a wRV
+local notation "wH"=>actualOldHistorySymCurrentH432 C.spinHs C.spinStep wW wCC C.η C.K C.a wRC
+local notation "wA" anchor σ z=>actualOldHistoryCellCorrectorBank432 (M:=M) C.spinHs C.spinStep 0
+  (wX anchor σ z) wCF wRX C.a
+local notation "wE" anchor σ z=>actualCorrectedSymCompressionResidualExplicitIsoJan02 C.spinHs C.spinStep
+  (wX anchor σ z) (wF anchor σ z) wW wCF wCC C.η C.K C.a wRX wRF wRC (wGin anchor σ z) ω 0
+local notation "wRaw" anchor σ z=>actualCorrectedSymWickRawExplicitJan02 C.spinHs C.spinStep
+  (wX anchor σ z) (wF anchor σ z) wW wCF wCC C.η C.K C.a wRX wRF wRC (wGin anchor σ z) ω
+local notation "wFlat" anchor σ z=>actualCorrectedSymWickRawExplicitJan02 C.spinHs C.spinStep
+  (fun _=>1) (fun _=>1) (fun _=>1) wCF wCC C.η C.K C.a wRX wRF wRC ((wGin anchor σ z).scale 0) 0
+local notation "wepIso" anchor σ z=>actualCorrectedSymParticleBetweenIsoJan02 C.spinHs C.spinStep
+  (wX anchor σ z) (fun _=>1) (wF anchor σ z) (fun _=>1) wW (fun _=>1)
+  wCF wCC C.η C.K C.a wRX wRX wRF wRF wRC wRC (wGin anchor σ z) ((wGin anchor σ z).scale 0)
+  ⟨fun _ _=>Equiv.refl _,fun _ _ _=>rfl⟩ ω 0
+local notation "wehIso" anchor σ z=>actualCorrectedSymHoleBetweenIsoJan02 C.spinHs C.spinStep
+  (wX anchor σ z) (fun _=>1) (wF anchor σ z) (fun _=>1) wW (fun _=>1)
+  wCF wCC C.η C.K C.a wRX wRX wRF wRF wRC wRC (wGin anchor σ z) ((wGin anchor σ z).scale 0)
+  ⟨fun _ _=>Equiv.refl _,fun _ _ _=>rfl⟩ ω 0
+
+local notation "wP0Envelope" anchor σ z=>actualHistoryProjectionEntryEnvelopeJan02 C.spinHs
+  (wF anchor σ z) wCF C.η C.K wRF 1 C.a
+local notation "wP1Envelope" anchor σ z=>actualHistoryProjectionEntryEnvelopeJan02 C.spinHs
+  (wV anchor σ z) wCF C.η C.K wRV 1 C.a
+local notation "wHEnvelope"=>actualHistoryProjectionEntryEnvelopeJan02 (C.spinHs++[C.spinStep])
+  wW wCC C.η C.K wRC C.spinStep.L C.a
+local notation "wGinEnvelope" anchor σ z=>explicitIncomingGraphEntryEnvelopeJan02 prior
+  C.spinStep (wF anchor σ z) wCF wRF C.a
+
+def actualExplicitMasterGinPriceShapeJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ)(i j:SpinSite N):
+    (wGin anchor σ z).Path i j≃(wGinEnvelope anchor σ z).Path i j:=by
+  cases prior <;> exact Equiv.refl _
+
+/-- Actual signed band/Fourier and projected stationary path
+entry envelopes are fixed source functions, not arbitrary price
+matrices. The original actual entrywise analytical proof on
+the matching label remains required. The genuinely grouped
+residual/end prices remain separate (unmarked raw triangle
+does not supply the protected small factor). -/
+structure ActualExplicitMasterWickLeafPricesJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ) where
+  S:ActualColorLabelMajorantJan02 (wS anchor σ z)
+  p0:∀i j p c d,‖(wP0 anchor σ z).coeff i j p c d‖≤
+    ‖(wP0Envelope anchor σ z).coeff i j p c d‖
+  p1:∀i j p c d,‖(wP1 anchor σ z).coeff i j p c d‖≤
+    ‖(wP1Envelope anchor σ z).coeff i j p c d‖
+  h:∀i j p c d,‖wH.coeff i j p c d‖≤‖wHEnvelope.coeff i j p c d‖
+  gin:∀i j p c d,‖(wGin anchor σ z).coeff i j p c d‖≤
+    ‖(wGinEnvelope anchor σ z).coeff i j (actualExplicitMasterGinPriceShapeJan02 anchor σ z i j p) c d‖
+  A:ActualColorLabelMajorantJan02 (wA anchor σ z)
+  E:ActualColorLabelMajorantJan02 (wE anchor σ z)
+  freeEp:ActualColorLabelMajorantJan02 (actualOldHistoryFreeParticleEndBank432
+    C.spinHs C.spinStep (wX anchor σ z) wCF wRX C.a)
+  freeEh:ActualColorLabelMajorantJan02 (actualOldHistoryFreeHoleEndBank432
+    C.spinHs C.spinStep (wX anchor σ z) wCF wRX C.a)
+  ep:ActualColorLabelMajorantJan02 (actualGroupedEndDifference (wRaw anchor σ z).Ep
+    (wFlat anchor σ z).Ep (wepIso anchor σ z).shape
+    (fun i=>actualSmoothRoot C.spinStep.L i.1) (wX anchor σ z) wRX C.a)
+  eh:ActualColorLabelMajorantJan02 (actualGroupedEndDifference (wRaw anchor σ z).Eh
+    (wFlat anchor σ z).Eh (wehIso anchor σ z).shape
+    Prod.fst (wX anchor σ z) wRX C.a)
+
+/-- Actual raw compatible B and literal resolvent A E^m
+priced by the original positive per-label algebra. No free
+B, KT, Z or nine-matrix price at the integration callsite. -/
+def actualExplicitMasterWickNineFromLeavesJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ)(P:ActualExplicitMasterWickLeafPricesJan02 anchor σ z):
+    ActualExplicitMasterColorNineMajorantJan02 anchor σ z:=by
+  let p0:=actualColorEnvelopeEntryMajorantJan02 (wP0 anchor σ z)
+    (wP0Envelope anchor σ z) (fun _ _=>Equiv.refl _) P.p0
+  let p1:=actualColorEnvelopeEntryMajorantJan02 (wP1 anchor σ z)
+    (wP1Envelope anchor σ z) (fun _ _=>Equiv.refl _) P.p1
+  let h:=actualColorEnvelopeEntryMajorantJan02 wH wHEnvelope (fun _ _=>Equiv.refl _) P.h
+  let gin:=actualColorEnvelopeEntryMajorantJan02 (wGin anchor σ z)
+    (wGinEnvelope anchor σ z) (actualExplicitMasterGinPriceShapeJan02 anchor σ z) P.gin
+  let b:=ActualColorLabelMajorantJan02.one.add
+    (actualColorStationaryCMajorantJan02 (wGin anchor σ z) (wP0 anchor σ z) gin p0)
+  let Z:=actualCompressionCountableInverseMajorantJan02 (wA anchor σ z) (wE anchor σ z) P.A P.E
+  exact actualExplicitMasterColorNineFromActualJan02 anchor σ z
+    (actualCorrectedSymSharpNineMajorantsJan02 C.spinHs C.spinStep (wX anchor σ z) (wF anchor σ z)
+      (wV anchor σ z) wW wCF wCC C.η C.K C.a wRX wRF wRV wRC (wGin anchor σ z)
+      ω P.S b p0 h Z p1 P.freeEp P.freeEh P.ep P.eh)
+
 def actualExplicitMasterNinePriceFromColorJan02(anchor:Key)(σ:Signature)
     (z:(Aσ anchor σ).used→ℝ)(P:ActualExplicitMasterColorNineMajorantJan02 anchor σ z):
     ActualOldWickPrimitivePrice432 WMaster:=
@@ -5234,6 +5336,19 @@ def actualExplicitMasterClassPostScalarRawJan02(anchor:Key)(σ:Signature):
   ⟨SLMn.shape,fun z i j p=>
     (actualExplicitMasterClassPhysicalScalarJan02 anchor σ).coeff z i j p⟩
 
+/-- Exact raw positive price of ONE literal selected native
+post label, never absolute of a previously signed sum over
+paths or over component occurrences. Compact and genuine
+long/forced analytic majorants bound this actual modulus.
+Protected short replaces it by the separate 3-grade price. -/
+def actualExplicitMasterRawGraphLabelPriceJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ)(p:ActualPostGraphKey DMn.shape):ℝ:=
+  ‖(actualExplicitMasterClassPostGraphRawJan02 anchor σ).coeff z p.1 p.2.1 p.2.2‖
+
+def actualExplicitMasterRawScalarLabelPriceJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ)(p:ActualClosedScalarKey SLMn.shape):ℝ:=
+  ‖(actualExplicitMasterClassPostScalarRawJan02 anchor σ).coeff z p.1 p.1 p.2‖
+
 local notation "postMasterX"=>centeredFineOfOriginal N C.gaugeStep.L C.cutF
   (rawColumn C.gaugeStep.L (fun _=>1) (fun _=>1) F0 d0 χ)
 local notation "postMasterF"=>centeredFineOfOriginal N C.gaugeStep.L C.cutF masterFineField
@@ -5505,7 +5620,7 @@ theorem actualExplicitFullIntactBroadRadiusJan02(z:Aintact.used→ℝ)
   have hh:smallProfile χowner (cchart*v.t)
       (actualOldOccupiedHeldPhysicalRadius432 Aintact z e)≠0:=by
     simpa [actualExplicitFullIntactOwnerValuesJan02,
-      actualOldReverseHeldWeightedOwnerValues432,actualOldOwnerProfileValue432,he] using h
+      actualExplicitFreshOwnerValuesJan02,actualOldOwnerProfileValue432,he] using h
   exact actualSmallProfileUpper χowner _ _ ht hzero hh
 
 /-- Same actual a_e on full and restricted charts, because all
@@ -8694,14 +8809,13 @@ theorem actualExplicitMasterResolvedJointPriceJan02(anchor:Key)(σ:Signature)
 output coefficients. The post-Wick output mass is priced as
 one genuine positive score on the same original Used density,
 never by summing independent per-output R0 upper bounds. -/
+local notation "wpNative" anchor σ leaves=>fun z=>
+  actualExplicitMasterNinePriceFromColorJan02 anchor σ z
+    (actualExplicitMasterWickNineFromLeavesJan02 anchor σ z (leaves z))
 theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
-    (wp0:((Aσ anchor σ).used→ℝ)→ActualOldWickPrimitivePrice432 WMaster)
-    (Wcap:∀z,ActualExplicitMasterNinePriceReceiptJan02 anchor σ z (wp0 z))
-    (rawDP:((Aσ anchor σ).used→ℝ)→ActualPostGraphKey DMn.shape→ℝ)
-    (rawSP:((Aσ anchor σ).used→ℝ)→ActualClosedScalarKey SLMn.shape→ℝ)
-    (hDraw:∀z r,‖(actualExplicitMasterClassPostGraphRawJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤rawDP z r)
-    (hSLraw:∀z r,‖(actualExplicitMasterClassPostScalarRawJan02 anchor σ).coeff z r.1 r.1 r.2‖≤rawSP z r)
+    (leaves:∀z:(Aσ anchor σ).used→ℝ,ActualExplicitMasterWickLeafPricesJan02 anchor σ z)
+    (hwNine:ActualExplicitMasterNineWeightReceiptJan02)
     (hregion:∀j i z,‖(actualExplicitMasterClassRegionWordJan02 anchor σ j i z).term.1‖≤regionPrice j i)
     (hHard:∀e x,0≤χHard e x∧χHard e x≤1)
     (hInt:∀e x,0≤χInt e x∧χInt e x≤1)
@@ -8753,8 +8867,9 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
         (actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χHard χOut CLout dOut χRare)
         (fun _=>1) z≠0)
       (fun z=>1+∑i,(z i)^2)
-      (actualExplicitMasterLocalScoreFactorsJan02 anchor σ ls wp0
-        (postDP anchor σ rawDP) (postSP anchor σ rawSP) χHard) scoreCaps)
+      (actualExplicitMasterLocalScoreFactorsJan02 anchor σ ls (wpNative anchor σ leaves)
+        (postDP anchor σ (actualExplicitMasterRawGraphLabelPriceJan02 anchor σ))
+        (postSP anchor σ (actualExplicitMasterRawScalarLabelPriceJan02 anchor σ)) χHard) scoreCaps)
     (hFactorMeas:Measurable (actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls
       (actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χHard χOut CLout dOut χRare) (fun _=>1)))
     (hAssignedMeas:∀out,Measurable (let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
@@ -8782,6 +8897,10 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
       (allClassMargins anchor σ ls) odd out z‖)*‖actualComplexDensity
         (actualHeldLocalPrecision A.w A.rows A.used y) β z‖)≤R0:=by
   classical
+  let wp0:=wpNative anchor σ leaves
+  have Wcap:∀z,ActualExplicitMasterNinePriceReceiptJan02 anchor σ z (wp0 z):=
+    fun z=>actualExplicitMasterNinePriceReceiptFromColorJan02 anchor σ z
+      (actualExplicitMasterWickNineFromLeavesJan02 anchor σ z (leaves z)) hwNine
   let C0:Matrix (Aσ anchor σ).used (Aσ anchor σ).used ℝ :=
     (y/β.re)•((Aσ anchor σ).w.cov (Aσ anchor σ).rows).submatrix
       (fun i:(Aσ anchor σ).used=>i.val) (fun i:(Aσ anchor σ).used=>i.val)
@@ -8793,6 +8912,12 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
   have hRoot:=actualExplicitMasterRatioEndpointMassJan02 anchor σ pRatio qRatio linRatio
     hpRatio hpRatio1 hqRatio hEr hEc hAr hAc hlin
   rw [←hRootExact] at hRoot
+  let rawDP:=actualExplicitMasterRawGraphLabelPriceJan02 anchor σ
+  let rawSP:=actualExplicitMasterRawScalarLabelPriceJan02 anchor σ
+  have hDraw:∀z r,‖(actualExplicitMasterClassPostGraphRawJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤rawDP z r:=
+    fun _ _=>le_rfl
+  have hSLraw:∀z r,‖(actualExplicitMasterClassPostScalarRawJan02 anchor σ).coeff z r.1 r.1 r.2‖≤rawSP z r:=
+    fun _ _=>le_rfl
   let dp:=postDP anchor σ rawDP
   let sp:=postSP anchor σ rawSP
   have hDgraph:∀z p,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z p.1 p.2.1 p.2.2‖≤dp z p:=
