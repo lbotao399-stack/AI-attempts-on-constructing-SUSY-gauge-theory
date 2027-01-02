@@ -1,5 +1,6 @@
 import ActualLemma11UsedComponentGaussian432
 import ActualLemma11ReferenceComponentArrays432
+import OriginalMarkedComplexReindex944
 import ActualCorrectedSymSharpPriceReadJan02
 import ActualExplicitIntrinsicStageRosterJan02
 import ActualAssignedFixedRegionWordReplayJan02
@@ -8822,6 +8823,56 @@ theorem actualExplicitMasterBranchDensityFiberIntegralJan02(p:GB)
   exact actualComponentReferenceIntegral (Fib:=fun a=>{i:U//owner i=a})
     (fun _ _=>ℝ) (fun _ _=>volume) localF
 
+/-- Matrix inversion commutes with the EXACT physical owner
+fiber relabeling, including the unused singular branch. -/
+theorem actualExplicitBranchInverseReindexJan02 {α δ:Type}
+    [Fintype α][Fintype δ][DecidableEq α][DecidableEq δ]
+    (Q:Matrix α α ℝ)(e:δ≃α):
+    (Q.submatrix e e)⁻¹=(Q⁻¹).submatrix e e:=by
+  by_cases h:IsUnit Q.det
+  · apply Matrix.inv_eq_right_inv
+    rw [Matrix.submatrix_mul_equiv,Q.mul_nonsing_inv h]
+    ext i j
+    simp [Matrix.one_apply]
+  have ht:¬IsUnit (Q.submatrix e e).det:=by rwa [Matrix.det_submatrix_equiv_self]
+  rw [Matrix.nonsing_inv_apply_not_isUnit _ h,Matrix.nonsing_inv_apply_not_isUnit _ ht,
+    Matrix.submatrix_zero]
+  rfl
+
+/-- The actual fiber density is precisely the class density
+on the native coordinate relabeling, with its own original
+complex partition unchanged. -/
+theorem actualExplicitMasterBranchFiberDensityExactJan02(p:GB)
+    (hCov:(wMaster.cov Aintact.rows).PosDef)
+    (a:actualExplicitMasterAnchorRosterJan02 p)
+    (z:{i:actualExplicitMasterBranchUsedUnionJan02 p//
+      actualExplicitMasterBranchUsedOwnerJan02 p i=a}→ℝ):
+    let U:=actualExplicitMasterBranchUsedUnionJan02 p
+    let C0:=y•((wMaster.cov Aintact.rows).submatrix (fun i:U=>i.val) (fun i:U=>i.val))
+    let σ:=actualExplicitMasterAnchorSignatureJan02 p a.val
+    let A:=Aσ a.val σ
+    let e:=actualExplicitMasterBranchFiberUsedEquivJan02 p a
+    actualComplexDensity ((C0.toSquareBlock (actualExplicitMasterBranchUsedOwnerJan02 p) a)⁻¹) β z=
+    actualComplexDensity (actualHeldLocalPrecision A.w A.rows A.used y) β (z∘e.symm):=by
+  classical
+  intro U C0 σ A e
+  let Q:=y•((A.w.cov A.rows).submatrix (fun i:A.used=>i.val) (fun i:A.used=>i.val))
+  have hQ:C0.toSquareBlock (actualExplicitMasterBranchUsedOwnerJan02 p) a=Q.submatrix e e:=by
+    ext i j
+    exact actualExplicitMasterBranchFiberCovarianceExactJan02 p a i j
+  have hPD:((A.w.cov A.rows).submatrix (fun i:A.used=>i.val) (fun i:A.used=>i.val)).PosDef:=
+    originalSelectedCovariancePD944 _ (by simpa [A,σ] using hCov)
+      ⟨Subtype.val,Subtype.val_injective⟩
+  have hInv:Q⁻¹=actualHeldLocalPrecision A.w A.rows A.used y:=by
+    apply Matrix.inv_eq_right_inv
+    let C:=((A.w.cov A.rows).submatrix (fun i:A.used=>i.val) (fun i:A.used=>i.val))
+    change (y•C)*(y⁻¹•C⁻¹)=1
+    rw [Matrix.smul_mul,Matrix.mul_smul,smul_smul,mul_inv_cancel₀ hy.ne',one_smul,
+      Matrix.mul_nonsing_inv _ ((Matrix.isUnit_iff_isUnit_det _).mp hPD.isUnit)]
+  rw [hQ,actualExplicitBranchInverseReindexJan02,hInv]
+  unfold actualComplexDensity
+  rw [originalQuadraticReindex944,originalPartitionReindex944]
+
 /-- Therefore per-key original source and guard legality in
 the fresh direct compiler is a true function of its retained
 local source/guard trace on the fixed original stage. This
@@ -9653,6 +9704,64 @@ def actualExplicitMasterCanonicalFamilyJan02(p:GB):Finset ActualFamilyCell:=by
   exact (actualExplicitMasterAnchorRosterJan02 p).image (fun a=>
     let σ:=actualExplicitMasterAnchorSignatureJan02 p a
     (a,σ,MasterProjection p σ))
+
+/-- Restriction of one actual admitted branch to its actual
+component is a member of the exact DISTINCT local roster.
+The branch itself is the membership witness; no independent
+outside completion is summed or added. -/
+def actualExplicitMasterBranchLocalRecordJan02(p:GB)
+    (hp:p∈allGlobal)(ha:(GlobalTable p).table.admissible)
+    (a:actualExplicitMasterAnchorRosterJan02 p):
+    actualExplicitGlobalMasterDistinctLocalRosterJan02 a.val
+      (actualExplicitMasterAnchorSignatureJan02 p a.val):=by
+  classical
+  let σ:=actualExplicitMasterAnchorSignatureJan02 p a.val
+  have ha0:actualExplicitGlobalComponentAnchorJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) a.val=some a.val:=
+    (Finset.mem_filter.mp a.property).2
+  have hg:p∈Group a.val σ:=by
+    refine Finset.mem_filter.mpr ⟨hp,ha,ha0,?_⟩
+    rfl
+  exact ⟨MasterProjection p σ,Finset.mem_image.mpr ⟨p,hg,rfl⟩⟩
+
+/-- The representative is only an evaluator of this same
+complete ordered trace, not the original source of the trace.
+In particular every actual retained key record agrees with
+the input selected global branch. -/
+theorem actualExplicitMasterBranchLocalRepresentativeTraceJan02(p:GB)
+    (hp:p∈allGlobal)(ha:(GlobalTable p).table.admissible)
+    (a:actualExplicitMasterAnchorRosterJan02 p):
+    let σ:=actualExplicitMasterAnchorSignatureJan02 p a.val
+    let ls:=actualExplicitMasterBranchLocalRecordJan02 p hp ha a
+    MasterProjection (actualExplicitMasterLocalRepresentativeJan02 a.val σ ls) σ=
+      MasterProjection p σ:=by
+  classical
+  exact (Classical.choose_spec (Finset.mem_image.mp
+    (actualExplicitMasterBranchLocalRecordJan02 p hp ha a).property)).2
+
+/-- Literal key value equality between the chosen numerical
+local evaluator and the input selected branch, on its same
+physical member support. This extracts the complete trace,
+not just a matching source or one chosen Gaussian coordinate. -/
+theorem actualExplicitMasterBranchLocalKeyTraceJan02(p:GB)
+    (hp:p∈allGlobal)(ha:(GlobalTable p).table.admissible)
+    (a:actualExplicitMasterAnchorRosterJan02 p)(k:Key)
+    (hk:k∈(actualExplicitMasterAnchorSignatureJan02 p a.val).members):
+    let σ:=actualExplicitMasterAnchorSignatureJan02 p a.val
+    let ls:=actualExplicitMasterBranchLocalRecordJan02 p hp ha a
+    actualExplicitGlobalOwnerTraceJan02
+      (actualExplicitMasterLocalRepresentativeJan02 a.val σ ls) k=
+      actualExplicitGlobalOwnerTraceJan02 p k:=by
+  classical
+  let σ:=actualExplicitMasterAnchorSignatureJan02 p a.val
+  let ls:=actualExplicitMasterBranchLocalRecordJan02 p hp ha a
+  let q:=actualExplicitMasterLocalRepresentativeJan02 a.val σ ls
+  have h:=actualExplicitMasterBranchLocalRepresentativeTraceJan02 p hp ha a
+  have hentry:=actualExplicitLocalProjectionEntryEqJan02 DMn SLMn mult sites r Kset O
+    C.gaugeStep.L C.cutF globalOrder (GlobalTable q) (GlobalTable p)
+    (actualExplicitGlobalOwnerTraceJan02 q) (actualExplicitGlobalOwnerTraceJan02 p)
+    σ hAll h k hk
+  exact congrArg ActualExplicitLocalSourceKeyJan02.source hentry
 
 /-- Every actual key belongs to one member of the actual
 canonical anchor roster. The anchor is the original first key
@@ -15585,6 +15694,71 @@ def actualExplicitMasterLocalResolvedIntegralJan02(anchor:Key)(σ:Signature)
     actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
       (allClassMargins anchor σ ls) odd out z *
       actualComplexDensity (actualHeldLocalPrecision A.w A.rows A.used y) β z
+
+/-- Actual local numeric factors of one genuinely selected
+branch, with their original source trace records and chosen
+canonical output bases. No function argument for arbitrary
+local component coefficients is left in this receiver. -/
+def actualExplicitMasterBranchLocalFactorJan02(p:GB)
+    (hp:p∈allGlobal)(ha:(GlobalTable p).table.admissible)
+    (odd:Mark→Bool)(out:actualExplicitMasterAnchorRosterJan02 p→Finset (SignedSlot NS))
+    (a:actualExplicitMasterAnchorRosterJan02 p)
+    (z:{i:actualExplicitMasterBranchUsedUnionJan02 p//
+      actualExplicitMasterBranchUsedOwnerJan02 p i=a}→ℝ):ℂ:=
+  let σ:=actualExplicitMasterAnchorSignatureJan02 p a.val
+  let ls:=actualExplicitMasterBranchLocalRecordJan02 p hp ha a
+  actualExplicitMasterLocalWeightedAtJan02 a.val σ ls χHard χInt χRare χOut CLout dOut
+    (allClassMargins a.val σ ls) odd (out a)
+    (z∘(actualExplicitMasterBranchFiberUsedEquivJan02 p a).symm)
+
+/-- Exact one common selected principal Gaussian integration
+of the product of these PARTICULAR actual numeric factors.
+The class integrals on the right are the original direct
+resolved coefficient functions, not replacement kernels.
+The global signed exterior reassembly is a separate source
+identity; this theorem does not define it by the product. -/
+theorem actualExplicitMasterBranchActualLocalProductIntegralJan02(p:GB)
+    (hp:p∈allGlobal)(ha:(GlobalTable p).table.admissible)
+    (odd:Mark→Bool)(out:actualExplicitMasterAnchorRosterJan02 p→Finset (SignedSlot NS))
+    (hCov:(wMaster.cov Aintact.rows).PosDef)(hβ:0<β.re):
+    let U:=actualExplicitMasterBranchUsedUnionJan02 p
+    let C0:=y•((wMaster.cov Aintact.rows).submatrix (fun i:U=>i.val) (fun i:U=>i.val))
+    (∫z:U→ℝ,actualComplexDensity C0⁻¹ β z*
+      ∏a:actualExplicitMasterAnchorRosterJan02 p,
+        actualExplicitMasterBranchLocalFactorJan02 p hp ha odd out a (fun i=>z i.val))=
+      ∏a:actualExplicitMasterAnchorRosterJan02 p,
+        actualExplicitMasterLocalResolvedIntegralJan02 a.val
+          (actualExplicitMasterAnchorSignatureJan02 p a.val)
+          (actualExplicitMasterBranchLocalRecordJan02 p hp ha a) odd (out a):=by
+  classical
+  intro U C0
+  rw [actualExplicitMasterBranchDensityFiberIntegralJan02 p hCov hβ]
+  apply Finset.prod_congr rfl
+  intro a _
+  let σ:=actualExplicitMasterAnchorSignatureJan02 p a.val
+  let ls:=actualExplicitMasterBranchLocalRecordJan02 p hp ha a
+  let A:=Aσ a.val σ
+  let e:=actualExplicitMasterBranchFiberUsedEquivJan02 p a
+  let f:=fun z:A.used→ℝ=>actualExplicitMasterLocalWeightedAtJan02 a.val σ ls
+    χHard χInt χRare χOut CLout dOut (allClassMargins a.val σ ls) odd (out a) z*
+      actualComplexDensity (actualHeldLocalPrecision A.w A.rows A.used y) β z
+  have he:∀z:{i:U//actualExplicitMasterBranchUsedOwnerJan02 p i=a}→ℝ,
+      actualComplexDensity ((C0.toSquareBlock (actualExplicitMasterBranchUsedOwnerJan02 p) a)⁻¹) β z*
+        actualExplicitMasterBranchLocalFactorJan02 p hp ha odd out a z=f (z∘e.symm):=by
+    intro z
+    rw [actualExplicitMasterBranchFiberDensityExactJan02 p hCov a z]
+    unfold f actualExplicitMasterBranchLocalFactorJan02
+    exact mul_comm _ _
+  simp_rw [he]
+  have P:=volume_measurePreserving_piCongrLeft (fun _:A.used=>ℝ) e
+  have h:=P.integral_comp' f
+  have hE (z:{i:U//actualExplicitMasterBranchUsedOwnerJan02 p i=a}→ℝ):
+      (Equiv.piCongrLeft (fun _:A.used=>ℝ) e) z=z∘e.symm:=by
+    funext j
+    rw [Equiv.piCongrLeft_apply_eq_cast]
+    simp [Function.comp_def]
+  simpa only [MeasurableEquiv.coe_piCongrLeft,Function.comp_def,hE,
+    actualExplicitMasterLocalResolvedIntegralJan02,f] using h
 
 /-- Literal trace-specific complete raw and explicit Z
 population. Distinct classes may have different outside
