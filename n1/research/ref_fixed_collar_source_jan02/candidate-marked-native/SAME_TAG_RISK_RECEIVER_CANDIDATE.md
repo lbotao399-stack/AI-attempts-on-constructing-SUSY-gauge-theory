@@ -129,3 +129,17 @@ Both wings use the same b input. In the original Rays.pegs this Bool is
 already arbitrary, and the original Qx(true,b) tariff is available at
 both supports; this is why no extra physical mixed-source hypothesis
 is needed for the long same-tag coefficient.
+
+The actual long-owner bridge is explicitly extended in three native
+source candidates: `ActualEvenReadyT.lean` is original
+Feu/Court.ready_t with its only needed PressB field (term) available
+from EvenPressB; same selected PlanS.paint and physical charge-independent
+BedP read, same SkyC.glow and Feu.shoe. No neutrality or scalar
+projection is used. `ActualSameTagPrismR.lean` invokes the actual
+Oath/Rays.pegs twice with the same Bool and uses the new raw port Pence
+product. Finally `ActualSameTagCoatV.lean` retains the actual
+Feu.order_h at each of the two real owner supports and passes those
+exact owner/beam certificates into begetsSame. This is the original
+long support paid source at selected owner, with original meritT and
+the actual transported same-tag source, no hypothetical new chart.
+Uncompiled; no native grade. Short subtraction remains separate.
