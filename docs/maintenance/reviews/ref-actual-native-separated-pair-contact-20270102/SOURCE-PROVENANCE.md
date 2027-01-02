@@ -1,0 +1,21 @@
+Local author overlay source file SHA-256 receipts (not public GitHub blob identifiers):
+
+4aca7ae7bb022310b994b8dd7ec39e1a892ad9f15300d3d56b7c41bda1cba326  YM/CF/Yaw/Oar.lean
+3f383092d8b9289f437aa5a2683041a548d741ac4d26a9fdde2ec7d8b2f35ede  YM/CF/Yaw/Saw.lean
+bd6b69544209f98ea00b5ed56d0f69bf8096cdb2556fb3dcac8add8081d518e9  YM/CF/Yaw/Saran.lean
+8e5d441c65880b60fafe5acfbd0bb61bdeac0f9e90f8958ecb706b85da65e977  YM/CF/Yaw/Viv.lean
+fa85e7a2a22a14108355efffd42ec2b1b7691d1cdc23bc2d9c834f41d55877c3  YM/CF/Yaw/Top.lean
+2627aa040190ea2920f6ee27592aed7d2778d81bf2ce9a15874c6b13cee8014b  YM/CF/Oath/Kick.lean
+86d11a9f617d673bafb80224a38fb63936e44d4a0e7c3634346fd2275ed3c762  YM/CF/Support/Toll.lean
+bb67a9081a41479d726923dbe225984f6d66566b1ca7812cb6101566c54e7c90  YM/CF/Support/Grove.lean
+dd19845d9756764e0e3527e7b60fcbcbc0262262a31fba095f214bd2c596bdef  YM/CF/Support/Sale.lean
+17de8d5a11f2ee79b101a08d28f72f80d094001d6f8f80856313904e0d1682df  YM/CF/Pig/Sail.lean
+8fe1c245cf71ed7e5ffed3e1ac556afc4dc08c08ed474e2ab03d97e0158b2347  YM/CF/Peaks/Guide.lean
+c62e93901cde1d388754c6215e7e81c39f4a2572f1a807a7ebc8ab1b3f44a094  YM/CF/Lattice/Tenant.lean
+607007886fb1377ef48d10f3f48301980fbca54aa0ab371c92caa4d45b30c9d8  YM/CF/Urn/Room.lean
+b215c5d136d95324b784dc266cf1874554bf7f9248e86fb7cba08509866ee896  YM/CF/Scion/Vice.lean
+2380a66c9b8c2bbfaef1d43b0d806b99c6c15135b592f612a27fb7d7b169f0a4  YM/CF/Hove/Bird.lean
+85142dd766ddee98484810f21fb864abf7723c68c0d564135796ea8ab1098c1b  YM/CF/Hove/Script.lean
+e821cf77989f55f7d8089e3e4118a367874e1e95ae187accb1bb12eca9e30ebc  YM/CF/Hove/Curb.lean
+921f34b217fd627cdac629ac6686471adb983a6b54e23ebcacc875a49a8caf31  YM/CF/Tap/Mirth.lean
+9b51210d70aa5dfc1619d95714125b2b1faacd988986e61744d535347d8de7cc  YM/CF/Stilo/Carter.lean
