@@ -34,7 +34,9 @@ theorem rotated_holomorphic_radius {R : ℝ} (hR : 0 < R) (hw : IsWightman T) (h
     exact hc.continuousOn.mul ((hw.analytic l).continuousOn.comp
       (rotated_continuous ε).continuousOn fun p hp => hm p.1 hp.1 p.2 hp.2)
   · intro x hx
-    exact differentiableOn_const.mul ((hw.analytic l).comp
+    have hprod : DifferentiableOn ℂ (fun _ : ℂ => ∏ j, h j (x j)) (strip (ε/R)) := by
+      fun_prop
+    exact hprod.mul ((hw.analytic l).comp
       (rotated_differentiable ε x).differentiableOn fun z hz => hm z hz x hx)
   · intro z _ x hx
     suffices hzero : ∏ j, h j (x j) = 0 from by rw [hzero,zero_mul]
