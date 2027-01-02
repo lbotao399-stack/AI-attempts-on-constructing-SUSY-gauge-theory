@@ -1,0 +1,8 @@
+'Step17Source.Occupied.Marked.actualFirstNativeW1OriginalRawReadEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstNativeW1OriginalHeldReadEq432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstNativeW1OriginalRawSiteEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstNativeW1OriginalCoarseSiteEq432' depends on axioms: [propext, Quot.sound]

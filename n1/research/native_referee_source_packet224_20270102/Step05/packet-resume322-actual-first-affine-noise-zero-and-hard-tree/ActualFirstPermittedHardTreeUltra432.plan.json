@@ -1,0 +1,7 @@
+{
+  "originalSource": "step05-recovery-source/first-hard-native-thin/ActualPermittedHardAxisTree432.lean",
+  "sourceSHA256": "03a41567059559141c539fdb2231fefe699cc091a7d8381294feb2978a34ef65",
+  "bundleSHA256": "b34f99d35f97e579c25a2b08e3a7f2671ea5bfb2f3a82019b19eab11c9867a23",
+  "scope": "literal original permitted hard local axis path and same fixed hard tree re-root; exact upstream native atlas/prefix imports",
+  "replayCorrection": "Explicit original tag injectivity, physical coordinate cast and actual re-root path split; unchanged statements"
+}

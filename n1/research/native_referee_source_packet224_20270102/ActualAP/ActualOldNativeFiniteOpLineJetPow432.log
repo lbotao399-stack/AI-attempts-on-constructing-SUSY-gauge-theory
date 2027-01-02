@@ -1,0 +1,8 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeFiniteOpLineJetPow432.lean:8:62: warning: Variable name `hM` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeFiniteOpLineJetPow432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

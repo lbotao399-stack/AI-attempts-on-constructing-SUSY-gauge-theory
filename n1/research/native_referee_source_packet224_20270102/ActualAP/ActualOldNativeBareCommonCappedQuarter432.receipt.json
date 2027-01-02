@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeBareCommonCappedQuarter432",
+  "sourceSHA256": "f3d921472c5e0b2f6ac39fa02a87540da403d30565c98a857265ab2c7f89e028",
+  "logSHA256": "896cf7ec0c4ac447c9c4d76ef2a8cfa064eb96f9021e9dc73257d7a9e2d5183c",
+  "objectSHA256": "149e1b0c790428ac56cc387dec65831e18b121bb9b4e412590341d8e67808eb5",
+  "directImportObjects": {
+    "ActualOldNativeBareFixedRadiusBudget432": "eeef7e0e5be5ae5be09fe3f2298caeb978f6e498395db44e654412d76fc46550"
+  },
+  "exit": 0,
+  "wallSeconds": 7.0264686240006995
+}

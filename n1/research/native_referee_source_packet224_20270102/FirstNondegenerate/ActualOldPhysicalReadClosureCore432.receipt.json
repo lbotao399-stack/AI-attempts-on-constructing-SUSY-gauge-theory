@@ -1,0 +1,9 @@
+{
+  "module": "ActualOldPhysicalReadClosureCore432",
+  "sourceSHA256": "318f956ea4e3808be7e058772ab49650014c9cdfc5ace932f86d571dc3296fd6",
+  "logSHA256": "e45884e3bacb8b535abdce8943e2410dd4f77abba57db7229dec56b5007db3df",
+  "objectSHA256": "6ecd4d1b596e45281e6fe0f5be0c7d8678b4a75a19c5280c3814cb98c258dd63",
+  "exit": 0,
+  "wallSeconds": 24.657123431999935,
+  "directImports": {}
+}

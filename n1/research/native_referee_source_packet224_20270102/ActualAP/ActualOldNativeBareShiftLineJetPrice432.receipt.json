@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeBareShiftLineJetPrice432",
+  "sourceSHA256": "14ca7936bcd3ca4082322a6d5a990e1230855b99d28f1b8ddedd5cb05c7b5bdf",
+  "logSHA256": "fc7cac7e4a51622fac2cd23fd2cae8a10d3db7a291dc33833e259b4434f55424",
+  "objectSHA256": "720cceba0845aa3a0714901cf8fd260af8feac39a330cbda186f67d9d0e773d1",
+  "directImportObjects": {
+    "ActualOldNativeAdjointWordTraceJet432": "eca07cfe2916c3b38d24aaf672a52ba6df156193d79b295df70b45d71fa10ca9",
+    "ActualOldNativeBareHTPrice432": null,
+    "ActualOldNativeFiniteOpLineJet432": "3a8f965c8845d191606900da9023c99fb9cdfec6126f690605fb408d4722b055"
+  },
+  "exit": 0,
+  "wallSeconds": 78.5644020159998
+}

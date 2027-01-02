@@ -1,0 +1,38 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativePhysicalAFAGEvaluated432.lean:14:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualNativeAFFieldSignedAt432`:
+  [NeZero n]
+  [NeZero m]
+  [NormedAddCommGroup X]
+  [NormedSpace ℝ X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] [NeZero m] [NormedAddCommGroup X] [NormedSpace ℝ X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativePhysicalAFAGEvaluated432.lean:20:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualNativeAGFieldSignedAt432`:
+  [NeZero n]
+  [NeZero m]
+  [NormedAddCommGroup X]
+  [NormedSpace ℝ X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] [NeZero m] [NormedAddCommGroup X] [NormedSpace ℝ X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativePhysicalAFAGEvaluated432.lean:26:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualNativeAFWeight432`:
+  [NeZero n]
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-path-line-jet/ActualNativePhysicalAFAGEvaluated432.lean:33:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualNativeAGWeight432`:
+  [NeZero n]
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualNativeAFEvaluatedBudget432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeAGEvaluatedBudget432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

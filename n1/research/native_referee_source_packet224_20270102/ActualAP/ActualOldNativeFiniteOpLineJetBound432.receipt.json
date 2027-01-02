@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeFiniteOpLineJetBound432",
+  "sourceSHA256": "0218bb5efb5672210ef3193a348d1cfcdab3b5d56aa5509cca0f934ee7a96060",
+  "logSHA256": "c2bdc846bf9bfee33b4c84f9536884de080f6895f604d31162cd2813fe86f89b",
+  "objectSHA256": "a8f5ad85f008fb62d968f793dbbb22145a9b58fefa59b3928b8b607d60a742fc",
+  "directImportObjects": {
+    "ActualOldNativeFiniteOpLineJet432": "3a8f965c8845d191606900da9023c99fb9cdfec6126f690605fb408d4722b055",
+    "Mathlib.Analysis.Calculus.Deriv.Star": null
+  },
+  "exit": 0,
+  "wallSeconds": 70.22851127099784
+}

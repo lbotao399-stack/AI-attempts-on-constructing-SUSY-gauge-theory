@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldCurrentReadPacketWindowCore432",
+  "sourceSHA256": "b19d321dbe58e5f924f5c35c7f2d9d0fdb2d13a38b1d5e31ceb58bfa9dac7c41",
+  "logSHA256": "b7e68356547e2ce9c0374def5aed9a6e7e0fb07c08273024e9abd37373a084c3",
+  "objectSHA256": "9a5a2ce67f0df9b5983e1b3d6c55c8fe4e87552812ee5d9d5b5bc6137f49fcaf",
+  "exit": 0,
+  "wallSeconds": 6.731153852000716,
+  "directImports": {
+    "ActualOldPhysicalReadClosureCore432": "6ecd4d1b596e45281e6fe0f5be0c7d8678b4a75a19c5280c3814cb98c258dd63"
+  }
+}

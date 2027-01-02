@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.actualFirstPositiveXiWeightMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstPositiveXiAverageBorel432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstPositiveXiFiniteAverageIntegral432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

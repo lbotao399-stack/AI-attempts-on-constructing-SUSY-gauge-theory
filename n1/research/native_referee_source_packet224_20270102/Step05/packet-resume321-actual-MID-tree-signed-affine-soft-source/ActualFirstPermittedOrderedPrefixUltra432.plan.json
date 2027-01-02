@@ -1,0 +1,7 @@
+{
+  "originalSource": "step05-recovery-source/first-hard-native-thin/ActualPermittedMIDAxisRoutePrefix432.lean",
+  "sourceSHA256": "9ca5b14d44be153885d3630b0ad1b3920e2ae38c4d07db12738300f1f0e0bcab",
+  "bundleSHA256": "52f95564e8d8978a5ef0ef31d48887f61d116f711608d7e8489255683cd1f288",
+  "split": "literal first coordinate-order path prefix definitions and proofs, exact true signed route",
+  "replayCorrection": "Explicit replicate signed-net and cast arithmetic, exact recursive route fold"
+}

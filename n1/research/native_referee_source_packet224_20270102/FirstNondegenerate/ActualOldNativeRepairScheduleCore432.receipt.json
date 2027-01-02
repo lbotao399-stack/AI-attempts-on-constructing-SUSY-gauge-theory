@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeRepairScheduleCore432",
+  "sourceSHA256": "f43178409f416021a66327ff9ef671d700f4d3c38bcf8dd30e6a83e1d2e42a26",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "c24ea6da27441cd3edad9a152a50adbb435ac49118d523d30a558bfde03317e1",
+  "exit": 0,
+  "wallSeconds": 12.199870235999697,
+  "directImports": {
+    "ActualOldPhysicalReadClosureCore432": "6ecd4d1b596e45281e6fe0f5be0c7d8678b4a75a19c5280c3814cb98c258dd63"
+  }
+}

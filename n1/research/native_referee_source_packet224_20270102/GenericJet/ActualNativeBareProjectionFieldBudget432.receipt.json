@@ -1,0 +1,13 @@
+{
+  "module": "ActualNativeBareProjectionFieldBudget432",
+  "sourceSHA256": "c99304305b46cc6d14f1df28bf626990347e4532a450fb51bd845c02047ee6ab",
+  "logSHA256": "9e2fc6055adaadb7ebef76b0937129c5121d0d9af6b58718da27b475a8c1e0b3",
+  "objectSHA256": "8b4c9b31cda070be4f0154b5fd4fd16e4ccc868cd8918a083b437e66be2ffda2",
+  "exit": 0,
+  "wallSeconds": 7.028530084997328,
+  "directImports": {
+    "ActualNativeBareGroupedSignField432": "97e2f5af7975a74bc5d2b612a5c1653f0f4c2af01e6b1f9903eb46ad619ca347",
+    "ActualNativePhysicalAFAGField432": "d03d0432df8118ef5e3d710d31c2e3b55b808cafd734a8706c4ac6f883eea4ce",
+    "ActualNativeCommonPathEvaluatedDerivativeBudget432": "7aeefba3bd8388399b5d7570c475e0d9be935ec21566c2294c37892fd03258fb"
+  }
+}

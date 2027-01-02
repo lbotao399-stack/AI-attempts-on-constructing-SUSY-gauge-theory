@@ -1,0 +1,44 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-nondegenerate-graph/src/Step05ActualOriginalPeriodicCellComplexBinding432.lean:30:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualRepairRectCuts432.periodicInteriorContains432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-nondegenerate-graph/src/Step05ActualOriginalPeriodicCellComplexBinding432.lean:35:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualRepairRectCuts432.periodicContainsShift432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-nondegenerate-graph/src/Step05ActualOriginalPeriodicCellComplexBinding432.lean:58:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualRepairRectCuts432.actualStoredMidLift432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-nondegenerate-graph/src/Step05ActualOriginalPeriodicCellComplexBinding432.lean:101:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualRepairRectCuts432.actualLiftedFaceFourMidpoints432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-nondegenerate-graph/src/Step05ActualOriginalPeriodicCellComplexBinding432.lean:139:88: warning: This simp argument is unused:
+  Int.cast_add
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵L̵i̵f̵t̵e̵d̵L̵i̵n̵k̵M̵i̵d̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵A̵x̵i̵s̵U̵n̵i̵t̵4̵3̵2̵,̵h̵i̵,̵h̵j̵,̵P̵i̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵a̵d̵d̵]̵[̲a̲c̲t̲u̲a̲l̲L̲i̲f̲t̲e̲d̲L̲i̲n̲k̲M̲i̲d̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲A̲x̲i̲s̲U̲n̲i̲t̲4̲3̲2̲,̲ ̲h̲i̲,̲ ̲h̲j̲,̲ ̲P̲i̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-nondegenerate-graph/src/Step05ActualOriginalPeriodicCellComplexBinding432.lean:138:34: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-nondegenerate-graph/src/Step05ActualOriginalPeriodicCellComplexBinding432.lean:139:103: warning: 'done' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'XuGap.ActualRepairRectCuts432.actualPeriodicFaceFourMidpoints432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualPeriodicCellComplex432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualPeriodicDimensionRankLower432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
