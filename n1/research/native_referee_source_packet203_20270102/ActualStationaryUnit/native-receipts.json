@@ -1,0 +1,9 @@
+[
+  {
+    "module": "ActualOldNativeStationaryUnitMoment432",
+    "sourceSHA256": "1f1df923049c5b96620280f1958529a14b12631e026c64d824ee72f525ede938",
+    "logSHA256": "7d5a681eb2ce5cc8544d38e95f720446e8d8ed15a5bca1b180b9e0f8ab045e72",
+    "objectSHA256": "f72a573ae6aaf8ee2c851a0ff1b14d20f0ba440bb9cad55af5d241ff468b4a2d",
+    "toolchain": "Lean 4.32.0 trust0"
+  }
+]

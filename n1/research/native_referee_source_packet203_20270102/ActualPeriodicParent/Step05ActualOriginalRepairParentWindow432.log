@@ -1,0 +1,2 @@
+'XuGap.ActualRepairRectCuts432.actualCutPiecesLocal432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualRetainedPieceLocal432' depends on axioms: [propext, Classical.choice, Quot.sound]
