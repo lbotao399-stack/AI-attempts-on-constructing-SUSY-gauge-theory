@@ -115,6 +115,11 @@ uniformly in the positions, including joint tests of polynomial total
 absolute weight. The two flat backgrounds in
 [FlatHolonomy.md](FlatHolonomy.md) exclude deleting the heat factor by
 pointwise scalar and plaquette retuning alone.
+[FlatGram.md](FlatGram.md) gives a strictly negative reflected expectation
+on the original Wilson law for a continuous gauge-invariant coefficient
+using both shared planes at side two. Its [exact matrix check](flat_gram.py)
+and [Lean sign proof](FlatGram.lean) concern different steps of the argument.
+The example leaves the separated continuum tests in Step 05 open.
 
 ## Paired evolution and boundary support
 
