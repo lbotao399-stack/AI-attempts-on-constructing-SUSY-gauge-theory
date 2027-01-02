@@ -1,0 +1,9 @@
+native-recovery-w1/src/ActualOldNativeOriginalOneMeshAdjust432.lean:75:7: warning: Variable name `G` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'XuGap.ActualRepairRectCuts432.actualRepairZeroMeshNoEdges432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualRepairOneMeshAdjust432' depends on axioms: [propext, Classical.choice, Quot.sound]
