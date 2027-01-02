@@ -11,6 +11,7 @@ import ActualExplicitOriginalPackingCompatibilityJan02
 import ActualCorrectedPostGeometricSourceJan02
 import ActualExplicitPostProtectedGradeLedgerJan02
 import ActualIntrinsicCorrectedAssignmentQueryJan02
+import ActualIntrinsicShadowQuerySiteRegistrationJan02
 import ActualIntrinsicCurrentPregraphSourceJan02
 import ActualIntrinsicMeasuredSeedQueriesJan02
 import ActualIntrinsicLocalFinalPresenceJan02
@@ -1169,8 +1170,10 @@ local notation "priorPacket" k=>actualOldCurrentReadPacketUnion432
   (actualIntrinsicLocalCompletePriorPacketJan02 DP SP mult S V T0 v cut sites (b:ℝ) BK KK OO
     Rbase Rremote FullRaw OrbitRaw KRaw companion (fun _=>∅) k)
   {held:=actualRegionQueryHeldJan02 (ARquery k)}
-local notation "priorSupport"=>actualIntrinsicLocalCompletePriorSupportJan02 DP SP mult S sites
-  (b:ℝ) BK KK OO X Rbase Rremote FullRaw OrbitRaw KRaw
+local notation "priorSupport"=>fun k:Key=>
+  (actualIntrinsicLocalCompletePriorSupportJan02 DP SP mult S sites
+    (b:ℝ) BK KK OO X Rbase Rremote FullRaw OrbitRaw KRaw k)∪
+   actualRegionQuerySupportJan02 X C.gaugeStep.L (ARquery k)
 local notation "expRead" k=>match k.val with
   | .inr (.inr (.inr ⟨.inl e,_⟩))=>[ActualOldPhysicalRead432.fineSite (priorEAnchor e)]
   | .inr (.inr (.inr ⟨.inr (.inl d),_⟩))=>[ActualOldPhysicalRead432.coarseSite d.1.1]
