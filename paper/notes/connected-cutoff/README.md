@@ -9,6 +9,9 @@ is assumed. Both steps remain open.
 [Reflection](Reflection.md) covers the physical crossing, mixed field
 products, the mass derivative and the connected boundary estimate.
 
+[The chiral source](ChiralMass.md) treats all mass orders, the axial
+selection rule, and the unresolved uniform bounds.
+
 ## A heat comparison with the local action retained
 
 For regular links the Hermitian Wilson kernel $H$ obeys $H^2\ge 1/2$.

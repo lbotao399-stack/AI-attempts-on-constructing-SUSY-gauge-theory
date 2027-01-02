@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -84,12 +84,22 @@ AUDIT = {
        massPoly_slope_integrable massVacuum_slope_integral massPartition_hasDerivAt
        massPartition_deriv_integral massPartition_slope_tail mass_ratio_of_slope
        mass_disk_of_slope mass_slope_criterion mass_slope_of_power_disk mass_slope_disk_iff
+       chargeForm_smul chargeForm_sum bilinear_charge_sum gaussian_degree massPoly_tangent
+       massPoly_chiral sigmaConstant_ne sigma_mass sigma_coeff sigma_coeff_integral
+       quarter_charge sigma_odd massPoly_odd massCoeff_odd massVacuum_odd sigmaMoment_eq
+       sigmaMoment_bound_iff sigmaMoment_slope_iff axial_site axial_bilinear axial_product
+       axial_character axial_product_zero axial_ordered_zero axial_charge_form
+       axial_marked_support axial_sigma_support axial_mass_support axial_mass_zero
+       axial_mass_order axial_mass_scale axial_mass_bound axial_mass_slope
        thermal_intertwining thermal_fock_data thermal_amplitude thermal_kernel
        thermal_reading_eq thermal_plane_restrict thermal_plane_compression
        thermal_plane_line thermal_plane_supported thermal_plane_square thermal_plane_root
        thermal_plane_norm thermal_plane_nonneg thermal_plane_pos physicalQ_diagonal
        physicalJ_commutes thermal_seat thermal_vacuum_pos heatReading_vacuum_pos
-       heatMoment_vacuum_pos""",
+       heatMoment_vacuum_pos lowCount_spectrum lowCount_weight lowCount_continuous
+       lowCount_integrable lowCount_integral_bound mass_slope_lowCount lowCount_on_event
+       mass_slope_count_power lowCount_of_gram overlap_gram_of_return free_return hop_dist
+       overlap_gram_near overlap_gram_fine lowCount_of_return""",
     "Paper.ConnectedCutoff": """remove_one telescope bound retuned finite vacuum_ne
        collar_closed collar_nhds restrict_weight restrict_mark compare plateau_exists
        no_flat_positive hard_finite compare_retuned column_tame compare_words
@@ -226,10 +236,37 @@ AUDIT = {
        gradedFieldProductsPair_berezin gradedFieldProductsPair_expectation
        gradedFieldProducts_sign_uniform latticeCoefficient_bound latticeCoefficient_sup
        fieldSum_const_expectation latticeCorrelation_fieldSum
-       latticeCorrelation_fieldSum_restrict
+       latticeCorrelation_fieldSum_restrict fieldProducts_adjoint fieldProductsPair_adjoint
+       adjointProduct_tame expectation_finite_sum expectation_scalar
+       expectation_fieldProductsPair adjointLabel_twice adjointFactor_wick
+       conjugation_support adjointFactor_sum adjoint_letter adjointMixedField_oriented
+       adjointMixedField_intertwine adjointMixedField_difference orientedField_spatial
+       adjointMixedField_spatial position_coarseMirror adjointMixedField_one
+       positiveWindow_interior mirrorPosition_test pairedTest_sites paired_column
+       latticeCorrelation_paired adjointProduct_tensor latticeCorrelation_adjoint
+       latticeCorrelation_spatial adjointProduct_parity expectation_graded_adjoint
+       familySupport_positive expectation_pairedFamily expectation_pairedFamily_spatial
+       expectation_difference tensorPartner_tame expectation_pairedFamily_difference
+       expectation_pairedFamily_bare mirrorPosition_twice mirrorPosition_smooth
+       pairedTest_smooth joinedPositions_continuous pairedTest_support pairedTest_tsupport
+       pairedTest_compact orderedPairTest_apply orderedPairTest_timeOrdered
+       pairedTest_pointwise positiveWindow_eventually orderedPairTest_tendsto strip_index
+       strip_mass_odd familyWeight_sum family_sign shiftDifference_smooth
+       shiftDifference_derivative shiftDifference_bound shiftDifference_bound_zero
+       shiftDifference_summable shiftEvaluation_single shiftEvaluation_smooth
+       shiftEvaluation_tsupport latticeShiftFunctional_apply latticeShiftFunctional_single
+       shiftEvaluation_timeOrdered latticeShift_uniform latticeShift_difference_tendsto
+       orderedPairTest_translate joinedPositions_joint_continuous orderedPairTest_window
+       orderedPairTest_uniform orderedPairTest_difference_tendsto
+       orderedPairTest_lattice_limit orderedPairTest_schwinger movingTensor_schwinger
+       pairedFamily_corrected_limit pairedFamily_spatial_limit complex_nonneg_of_approx
+       schwingerFamily_nonneg schwingerFamily_spatial_nonneg lattice_box_card
+       lattice_box_volume lattice_sum_box lattice_sum_bounded compact_test_box
+       lattice_sum_compact latticeCoefficient_compact latticeCoefficient_timeOrdered
+       familyWeight_compact familyWeight_timeOrdered family_axial_sign schwinger_axial_sign
        weightLaw_regular weightLaw_integral weightLaw_vacuum strip_weightLaw_vacuum
        weightLaw_lattice weightLaw_expectation thermal_integral transferMoment_vacuum
-       transferMoment_quotient""",
+       transferMoment_quotient strip_slope_of_event strip_slope_of_return""",
     "Paper.OrderedCumulants": """norm_sign connected_eq expand expansion_bound tendsto_iff
        scalar_sum retained_limit all_moments subword_univ subword_expand subword_bound
        lattice_expand lattice_expansion_bound lattice_limit""",

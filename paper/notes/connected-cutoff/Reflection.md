@@ -427,3 +427,51 @@ for each block separately. It also gives the exact finite sum for
 `Paper.latticeCorrelation`. The absolute coefficient sum for spacing
 $a$ and period $D=Na$ is bounded by $D^{4k}$ times the largest absolute
 test value on the finite lattice. This estimate concerns fixed period.
+
+## Ordered families and the continuum labels
+
+[FieldAdjoint](FieldAdjoint.lean) moves the reflected factors to the
+right and reverses their order. The graded phase is then a factor of
+$-i$ for each fermionic letter on the reflected side.
+[FieldOrientation](FieldOrientation.lean) identifies the spin factors
+in the conventions of the target. The mixing matrix can fail to
+intertwine the two conjugations. A temporal plaquette introduces a
+second error from a shift by one fine link and a parallel transport.
+[FieldTensor](FieldTensor.lean) and [FieldFamily](FieldFamily.lean)
+keep these errors inside the signed normalized comparison, and prove
+the tensor identity for compatible mixing with spatial rows and
+bilinears. The finite family can mix ranks and parities.
+
+The reflected time coordinate is $-a-x_3$ for spacing $a$.
+[FieldOrdered](FieldOrdered.lean) gives a compactly supported ordered
+Schwartz test. [FamilySign](FamilySign.lean) specializes the finite
+sign bound to the actual family, subject to the displayed support,
+growth, mass and response estimates.
+
+[LatticeBox](LatticeBox.lean) and [FamilyCompact](FamilyCompact.lean)
+remove the absolute weight hypothesis for a fixed compact family.
+A function bounded by $B$ and supported in the coordinate box of radius
+$R$ has total sampled weight at most $B(2R+a)^{4k}$, uniformly in
+the period.
+
+For a fixed ordered pair of positive-time tests, the normalized
+translation differences have common compact ordered support and bounds
+on all derivatives. [FieldShift](FieldShift.lean) constructs their
+absolutely summable superpositions. [FieldBanach](FieldBanach.lean)
+uses uniform boundedness on the coefficient space. Thus bounded
+readings on each fixed ordered test give a uniform bound on the
+normalized differences. [FieldMoving](FieldMoving.lean) controls the
+moving test by a constant times the spacing. [FieldSchwinger](FieldSchwinger.lean)
+passes the corrected form to the sector average assuming the specified
+fixed-test convergence. Convergence of the orientation error, the mass
+and response estimates, and the construction of the limiting family
+remain independent tasks.
+
+[FamilyCriterion](FamilyCriterion.lean) combines the chiral and
+reflection calculations. Its finite result assumes the index condition
+on the original law, the [uniform even moment bound](ChiralMass.md)
+on the tilted law, polynomial row growth, and a single-site connected
+bound on both parity blocks throughout the interpolation. The ordered
+family itself supplies the uniform absolute weight estimate. The
+averaged Schwinger conclusion additionally uses fixed-test convergence,
+a diverging period and a vanishing orientation error.
