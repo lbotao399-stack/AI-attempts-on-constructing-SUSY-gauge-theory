@@ -35,6 +35,39 @@ def actualStaticIntrinsicFirstRecords:
     | none=>[]
     | some (b,I)=>[some (k.val,b,I)]))
 
+/-- Literal static row roster equals exactly the selected physical
+subset. Fixed-rank sort does not change membership or multiplicity. -/
+theorem actualStaticIntrinsicFirstRecordsKeysExactJan02:
+    ((actualStaticIntrinsicFirstRecords cut Kall Tall regionWords s).map Prod.fst).toFinset=
+      s.1.val:=by
+  classical
+  unfold actualStaticIntrinsicFirstRecords
+  simp only [List.map_map,Function.comp_def]
+  change (ordered.map Subtype.val).toFinset=s.1.val
+  ext k
+  simp only [List.mem_toFinset,List.mem_map]
+  constructor
+  · rintro ⟨q,_,rfl⟩
+    exact q.property
+  · intro hk
+    let q:s.1.val:=⟨k,hk⟩
+    have hq:q∈ordered:=by
+      unfold actualStaticIntrinsicKeyOrder
+      exact (List.mergeSort_perm _ _).mem_iff.mpr
+        (Finset.mem_toList.mpr (Finset.mem_univ _))
+    exact ⟨q,hq,rfl⟩
+
+theorem actualStaticIntrinsicFirstRecordsKeysNodupJan02:
+    ((actualStaticIntrinsicFirstRecords cut Kall Tall regionWords s).map Prod.fst).Nodup:=by
+  classical
+  unfold actualStaticIntrinsicFirstRecords
+  simp only [List.map_map,Function.comp_def]
+  change (ordered.map Subtype.val).Nodup
+  have hn:ordered.Nodup:=
+    (List.mergeSort_perm _ _).symm.nodup (Finset.nodup_toList _)
+  exact hn.map Subtype.val_injective
+
+
 def actualStaticIntrinsicOwnerKeys:Finset (Finset Seed):=
   (s.1.val.toList.filterMap (fun k=>match k with | .inl o=>some o | _=>none)).toFinset
 def actualStaticIntrinsicOwnerUnion:Finset Seed:=

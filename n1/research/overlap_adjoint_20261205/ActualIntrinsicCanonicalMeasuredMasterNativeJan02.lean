@@ -1,6 +1,7 @@
 import ActualRegularBadReadHaloJan02
 import ActualHistoricalCoverInflationJan02
 import ActualIntrinsicStaticFamilyCopyPrefixJan02
+import ActualFreshCoherentProfilesJan02
 import ActualIntrinsicCanonicalRegionScalarNativeJan02
 import ActualIntrinsicCanonicalRegionPickedCoverageJan02
 import ActualIntrinsicStaticNativeLeafInputJan02
@@ -2177,6 +2178,35 @@ local notation "χout"=>χowner
 local notation "χhard"=>fun (_:Link N.val) u=>smallProfile χowner (2*(cchart*v.t)) u
 local notation "χint"=>fun (_:Link N.val) u=>smallProfile χowner (δInt*(v.t*Real.sqrt y)/8) u
 local notation "χrare"=>actualCorrectedDefaultRareProfileJan02 (n:=N.val) χowner δRare (v.t*Real.sqrt y)
+
+/-- Actual complete fresh numerical worker already derives all
+four protector functions from the original owner profile and scalar
+widths. Fix this same literal χ before fitting and choose δRare=δInt/32
+so the old rare width is δInt*S/64 = (δInt*S/16)/4. No profile is
+refitted on different components, and C234 receives its original
+explicit radial-square wrapper exactly once. -/
+def actualIntrinsicCanonicalFreshCoherentProfileChoiceJan02:Prop:=
+  χowner=actualFreshSmoothPlateauJan02∧δRare=δInt/32∧0<δInt
+
+theorem actualIntrinsicCanonicalFreshCoherentProfilesJan02
+    (h:actualIntrinsicCanonicalFreshCoherentProfileChoiceJan02):
+    χout=actualFreshOuterSquaredJan02∧
+    χhard=actualFreshHardRadiusJan02 (Link:=Link N.val) cchart v.t∧
+    χint=actualFreshInteriorRadiusJan02 (Link:=Link N.val) δInt (v.t*Real.sqrt y)∧
+    χrare=actualFreshRareRadiusJan02 (Link:=Link N.val) (δInt*(v.t*Real.sqrt y)/16):=by
+  obtain ⟨hχ,hδ,_⟩:=h
+  rw [hχ,hδ]
+  refine ⟨rfl,?_ ,?_ ,?_⟩
+  · funext e u
+    unfold smallProfile actualFreshHardRadiusJan02 actualFreshSmoothRadiusProfileJan02
+    rw [show 2*(cchart*v.t)=2*cchart*v.t by ring]
+  · funext e u
+    rfl
+  · funext e u
+    unfold actualCorrectedDefaultRareProfileJan02 actualFreshRareRadiusJan02
+      actualFreshSmoothRadiusProfileJan02 smallProfile
+    have he:δInt/32*(v.t*Real.sqrt y)/2=(δInt*(v.t*Real.sqrt y)/16)/4:=by ring
+    rw [he]
 
 -- Actual short post worker uses the SAME original master
 -- physical path atoms and the SAME local chart. The raw

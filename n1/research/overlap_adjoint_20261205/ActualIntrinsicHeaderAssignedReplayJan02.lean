@@ -89,6 +89,52 @@ def actualIntrinsicHeaderAssignedBuildJan02:
     else none
   else none
 
+/-- Actual same dependent incoming basis cast changes no original
+generated-match fact. -/
+theorem actualIntrinsicAssignedBasisCastMatchJan02
+    (A A' C:Finset (SignedSlot FS))(he:A=A')
+    (d:ActualOldLaterInheritedWickAssignment432 W0 A C):
+    actualOldProvenancePhysicalMatch432 W0 A' C (he ▸ d)↔
+      actualOldProvenancePhysicalMatch432 W0 A C d:=by
+  subst A'
+  rfl
+
+/-- A successful actual assigned header supplies the original
+literal raw/send closure, unique input and generated-match gate
+on its canonical two-list absolute assignment. This is the local
+source required by direct family global assignment assembly. -/
+theorem actualIntrinsicHeaderAssignedSourceFactsJan02
+    (data:ActualIntrinsicHeaderAssignedDataJan02 D SLog rows actualOwners rawOwner header W0 labels)
+    (h:actualIntrinsicHeaderAssignedBuildJan02 D SLog rows actualOwners rawOwner header W0 labels=some data):
+    ∃hRaw:∀p∈labels,∃s,(p.1=.inr (.inl s))∨p.1=.inr (.inr s),
+      ∃hSend:∀p∈labels,∀j q,p.2=.inr (.inl ⟨j,q⟩)→∃v∈labels,v.1=j,
+      (labels.map Sigma.fst).Nodup∧
+      actualOldProvenancePhysicalMatch432 W0 A0 C0
+        (actualIntrinsicAbsoluteAssignmentJan02 W0 labels hRaw hSend):=by
+  classical
+  unfold actualIntrinsicHeaderAssignedBuildJan02 at h
+  split at h
+  next hRaw=>
+    split at h
+    next hSend=>
+      split at h
+      next hA=>
+        split at h
+        next hInput=>
+          split at h
+          next hLegal=>
+            refine ⟨hRaw,hSend,hInput,?_⟩
+            have hm:=hLegal.2
+            change actualOldProvenancePhysicalMatch432 W0 (basisUnion header.first.firstBasis) C0
+              (hA ▸ actualIntrinsicAbsoluteAssignmentJan02 W0 labels hRaw hSend) at hm
+            exact (actualIntrinsicAssignedBasisCastMatchJan02 W0 A0 _ C0 hA _).mp hm
+          next=>contradiction
+        next=>contradiction
+      next=>contradiction
+    next=>contradiction
+  next=>contradiction
+
+
 variable (data:ActualIntrinsicHeaderAssignedDataJan02 D SLog rows actualOwners rawOwner header W0 labels)
 
 theorem actualIntrinsicHeaderBasisChainLengthJan02:

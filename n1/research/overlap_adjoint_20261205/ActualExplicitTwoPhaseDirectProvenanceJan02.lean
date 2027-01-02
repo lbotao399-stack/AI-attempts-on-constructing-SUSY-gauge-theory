@@ -34,6 +34,7 @@ import ActualIntrinsicCompatibleFamilySeedReplayJan02
 import ActualIntrinsicFamilyLiteralMultiplicityJan02
 import ActualIntrinsicStaticFamilyCopyPrefixJan02
 import ActualIntrinsicCompatibleFamilyRegionWordsJan02
+import ActualIntrinsicCompatibleFamilyFirstRowsJan02
 import ActualIntrinsicCanonicalRegionPickedCoverageJan02
 import ActualCorrectedDeclaredPadNonemptyJan02
 import ActualIntrinsicEmittedBankReplayJan02
@@ -6316,6 +6317,43 @@ theorem actualExplicitMasterPotentialReferenceFamilyRegionExactJan02
     actualIntrinsicFamilyRegionOwnerNodupJan02 family actualExplicitMasterPotentialReferenceOwnerKeysJan02
       actualExplicitMasterPotentialReferenceRegionWordsJan02 (fun w=>w.owner)
       (fun l hl=>(hLocal l hl).1) (fun l hl=>(hLocal l hl).2) hSep⟩
+
+/-- Whole family's first rows, exactly the already specified physical
+first records placed at the one pre-sector fixed rank. No outside
+first list or key order is sampled again. -/
+def actualExplicitMasterPotentialReferenceFirstRowsJan02(l:LeafRef):=
+  Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicFirstRecords
+    globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l.val
+
+def actualExplicitMasterPotentialReferenceFamilyFirstRowsJan02(family:Finset LeafRef):=
+  Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicFamilyFirstRowsJan02 family
+    actualExplicitMasterPotentialReferenceFirstRowsJan02 globalPhysicalKeyRank
+
+theorem actualExplicitMasterPotentialReferenceFirstRowsKeysJan02(l:LeafRef):
+    ((actualExplicitMasterPotentialReferenceFirstRowsJan02 l).map Prod.fst).toFinset=
+      actualExplicitMasterPotentialPhysicalKeysJan02 l.val:=
+  Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicFirstRecordsKeysExactJan02
+    globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l.val
+
+theorem actualExplicitMasterPotentialReferenceFamilyFirstKeysJan02(family:Finset LeafRef):
+    ((actualExplicitMasterPotentialReferenceFamilyFirstRowsJan02 family).map Prod.fst).toFinset=
+      family.biUnion (fun l=>actualExplicitMasterPotentialPhysicalKeysJan02 l.val):=by
+  unfold actualExplicitMasterPotentialReferenceFamilyFirstRowsJan02
+  rw [Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicFamilyFirstKeysExactJan02]
+  simp_rw [actualExplicitMasterPotentialReferenceFirstRowsKeysJan02]
+
+theorem actualExplicitMasterPotentialReferenceFamilyFirstKeysNodupJan02
+    (family:Finset LeafRef)
+    (hSep:∀l∈family,∀l'∈family,l≠l'→
+      Disjoint (actualExplicitMasterPotentialPhysicalKeysJan02 l.val)
+        (actualExplicitMasterPotentialPhysicalKeysJan02 l'.val)):
+    ((actualExplicitMasterPotentialReferenceFamilyFirstRowsJan02 family).map Prod.fst).Nodup:=by
+  apply Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicFamilyFirstKeysNodupJan02
+  · intro l hl
+    exact Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicFirstRecordsKeysNodupJan02
+      globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l.val
+  · intro l hl l' hl' hn
+    simpa only [actualExplicitMasterPotentialReferenceFirstRowsKeysJan02] using hSep l hl l' hl' hn
 
 /-- Literal complete original reference coefficient, retaining
 the actual same fixed held V; the physical moving-U likelihood
