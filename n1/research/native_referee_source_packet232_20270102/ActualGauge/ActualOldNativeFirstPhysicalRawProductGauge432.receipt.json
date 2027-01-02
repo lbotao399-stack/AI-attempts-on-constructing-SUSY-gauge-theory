@@ -1,0 +1,16 @@
+{
+  "module": "ActualOldNativeFirstPhysicalRawProductGauge432",
+  "sourceSHA256": "13c3a53c9889755fc6ec804570fb7a5797338bf7e5f44770b2f0c68ea03808bb",
+  "logSHA256": "738242899197f2242fc8a255b91aac891f8a95420afad25e1cec5e7531487cb2",
+  "objectSHA256": "7cab06f211e51bd8062069e6b734c50c00af41441610a901951f9b07c58001a8",
+  "directImportObjects": {
+    "ActualFirstNativePhysicalProductRead432": "ca7c45d4ed53891af688209cacf5b380b0f307425c62db4f76301f2c0f84a975",
+    "ActualOldNativeCompressionProductGaugeShape432": "f8acfe8f872fe6f4181becdd1664ac7a795f5e51182f5cbcf58db3d767a16b48",
+    "ActualOldNativeSmoothGaugeShape432": "5ee50c8ffea714ea9b2fdeb1118b0d4fbf66b9a6683a5dc554a16584398bc434",
+    "ActualOldNativeBandProjectionGaugeShape432": "ad27cc0cfd9b18f7d66ca5a5e64ed9ca24b31d7bc3da87509900e0494d3c15d6",
+    "ActualOldNativeCorrectorGaugeShape432": "29deef508196a551c5600c99bf71c54e25fa5314dacfa5f0df047004cb763250",
+    "ActualOldNativeBareProjectionGaugeShape432": "7b2e3cfc4c1de137243e3b54e0e750b2d579ba16600ad9d0aa3030cda31ffc64"
+  },
+  "exit": 0,
+  "wallSeconds": 68.12860884400288
+}
