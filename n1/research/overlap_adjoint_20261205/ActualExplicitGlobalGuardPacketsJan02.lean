@@ -125,6 +125,17 @@ theorem actualExplicitGlobalPriorGuardKZJan02(k:Key)(q:K)
   rw [hk]
   exact actualExplicitMasterGuardZContainsJan02 S V T v cut sites r _ _ i hi
 
+theorem actualExplicitGlobalPriorRareZJan02(k:Key)(e:Copy)
+    (hk:actualOldComponentInheritedRole432 D SLog mult Bset Kset O k=some (.inl e))
+    (he:e∈rareCopies)(i:Act)(hi:(w0.loc i).1∈rareArgs ⟨e,he⟩):
+    i∈(actualExplicitGlobalPriorGuardPacketJan02 D SLog mult S V T v cut sites r Kset O
+      baseRecipe remoteRoster chooseCompanion FullRaw rareCopies rareArgs k).z:=by
+  classical
+  unfold actualExplicitGlobalPriorGuardPacketJan02
+  rw [hk,dif_pos he]
+  apply actualExplicitMasterGuardZContainsJan02
+  exact Finset.mem_union_right _ (List.mem_toFinset.mpr hi)
+
 /-- Each original global E retains every positive/negative
 600r remoteness read at its own physical key. -/
 def actualExplicitGlobalPriorRemoteSupportJan02 (KOriginal:K→Finset (Site N.val))(k:Key):Finset (NativeSite M.val):=

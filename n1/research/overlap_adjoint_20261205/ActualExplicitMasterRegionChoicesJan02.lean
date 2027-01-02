@@ -92,6 +92,13 @@ theorem actualExplicitMasterRegionPhysicalReadJan02(i:Fin d.choices.length)(z:Ch
   exact actualFixedDressedWordReadsJan02 T prior FX VX none regionOf readF readVs query j
     hF hV d.sKeep d.gKeep d.terms d.guard (d.choices.get i) (some z)
 
+theorem actualExplicitMasterRegionPhysicalRawJan02(i:Fin d.choices.length)(z:Chart):
+    (actualExplicitMasterRegionPhysicalWordJan02 T prior Fmaster Vmaster
+      regionOf readF readVs query j d Fc Vsc i z).term.2=
+      actualExplicitMasterRegionRawJan02 T prior Fmaster Vmaster regionOf readF readVs query j d i:=by
+  exact actualFixedDressedWordRawJan02 T prior FX VX none regionOf readF readVs query j
+    d.sKeep d.gKeep d.terms d.guard (d.choices.get i) (some z)
+
 /-- Prices are attached only after the actual physical branch
 and support have been chosen. Every numeric word retains its
 actual master ordinal; no term is selected by numeric nonzero. -/

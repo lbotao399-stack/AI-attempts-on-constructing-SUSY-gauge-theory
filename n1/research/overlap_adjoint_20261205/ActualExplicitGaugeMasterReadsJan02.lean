@@ -292,6 +292,37 @@ def actualExplicitMasterGlobalOptionalPacketJan02(q:Optional):Packet:=by
         defaultArgs ⟨q,hq⟩)
     else P
   else {}
+/-- Actual selected default prefix reads the complete original
+ordered argument list's physical coordinates before any
+individual representative is selected for evaluation. -/
+theorem actualExplicitMasterGlobalDefaultZContainsJan02(q:RareDefault)(i:Act)
+    (hi:(w0.loc i).1∈defaultArgs q):
+    i∈(actualExplicitMasterGlobalOptionalPacketJan02
+      (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+      (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+      (anchorsTag:=anchorsTag)(covered:=covered)(lab:=lab)(stages:=stages)(pot:=pot)
+      (extra:=extra)(O:=O)(globalTicket:=globalTicket) defaultArgs q.val).z:=by
+  classical
+  have hq0:q.val∈O:=(Finset.mem_filter.mp q.property).1
+  unfold actualExplicitMasterGlobalOptionalPacketJan02
+  rw [dif_pos hq0,dif_pos q.property]
+  apply Finset.mem_union_right
+  unfold actualExplicitMasterGlobalDefaultReadJan02
+  let es:Finset (Link N.val):=(defaultArgs q).toFinset
+  let cols:=es.product Finset.univ
+  let P:Packet:={columns:=cols,z:=actualOldCurrentPhysicalCoordinateUsed432 w0 es}
+  change i∈(cols.toList.foldl (fun acc k=>actualOldCurrentReadPacketUnion432 acc
+    (actualOldAffineColumnFullCurrent432 T C.cutC cut sites r Tree v.tc v.rsel w0 k)) P).z
+  have hP:i∈P.z:=(actualOldUsedCoordinates_mem432 w0 es i).mpr (List.mem_toFinset.mpr hi)
+  have hfold:∀(Q:Packet)(l:List (Link N.val×Fin 3)),Q.z⊆
+      (l.foldl (fun acc k=>actualOldCurrentReadPacketUnion432 acc
+        (actualOldAffineColumnFullCurrent432 T C.cutC cut sites r Tree v.tc v.rsel w0 k)) Q).z:=by
+    intro Q l
+    induction l generalizing Q with
+    | nil=>exact Finset.Subset.rfl
+    | cons j l ih=>exact Finset.subset_union_left.trans (ih _)
+  exact hfold P _ hP
+
 theorem actualExplicitMasterGlobalRatioPacketEndsJan02
     (q:O)(g:γ)(h:globalTicket q=.ratio g):
     (ratioEndpoints (lab g)).toFinset⊆

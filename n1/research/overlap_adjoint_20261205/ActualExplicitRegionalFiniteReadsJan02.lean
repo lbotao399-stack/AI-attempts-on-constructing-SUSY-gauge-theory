@@ -227,6 +227,18 @@ theorem actualFixedDressedWordReadsJan02 (z:Chart):
     pullNumberDuhamel,pullNumberAd,pullNumberStep,pullNumberQuad,actualOldNumberQuadPull432,
     actualOldSameBareQuadRelabel432,hs1,hs0,hg1,hg0]
 
+/-- Same actual ordered raw letters for the fixed region
+choice. The conjugated word carries precisely its chosen
+output slot sequence and the number tail carries the fixed
+(outL,outR) pairs, independently of all matrix coefficients.
+This is separate from the already proved complete read equality. -/
+theorem actualFixedDressedWordRawJan02(z:Chart):
+    (word z).term.2=(word z0).term.2:=by
+  simp [fixedDressedWord,actualOldDressedRegionWord432,actualOldDuhamelReadWordJoin432,
+    actualComparisonTermJoin432,actualOldConjugatedRotationWord432,actualOldNumberDuhamelWord432,
+    fixedDressedChoice,fixedSignRegion,pullBareDuhamelRaw,pullNumberDuhamel,
+    pullNumberAd,pullNumberStep,pullNumberQuad]
+
 /-- Every selected numbered region word in the actual fixed
 source is read-stable, including words with no surviving raw
 letters. No numerical selected-term filter. -/

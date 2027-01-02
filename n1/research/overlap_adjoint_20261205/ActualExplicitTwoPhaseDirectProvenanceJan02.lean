@@ -21,6 +21,7 @@ import ActualExplicitRepresentativeComponentRebindJan02
 import ActualDeterministicPostRoleSourceJan02
 import ActualExplicitLocalGuardNumericEqJan02
 import ActualExplicitUnmarkedMasterChoiceJan02
+import ActualExplicitSameTableFlatScalarJan02
 import ActualOriginalRHSBranchTableWithMarginJan02
 import ActualCorrectedRegionalClosedScalarJan02
 import ActualCorrectedFixedSymmetricRegionJan02
@@ -1813,6 +1814,487 @@ def actualExplicitMasterCertifiedLocalGuardJan02(anchor:Key)(σ:Signature)
     (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ)
     (actualExplicitMasterGuardUsedOfMemberJan02 anchor σ p
       (actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls))
+
+
+/-- Same actual physical chart owner values, with original raw
+Bad(U) input threshold and Euclidean relative active coordinate
+radius, actual literal fixed same-table empty-seed Gram, actual
+raw moving predictor and actual outer sample. No old pre-role
+Used or unrelated outer completion is evaluated. -/
+def actualExplicitMasterLocalOwnerValuesJan02(anchor:Key)(σ:Signature):=
+  let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
+  let movingσ:=actualOldReverseHeldTaggedMovingInput432 G Aσ a b hδ C.gaugeHs C.gaugeStep
+    C.row v V C.cutC cut
+  actualOldReverseHeldWeightedOwnerValues432 Aσ movingσ j0 β
+    (actualExplicitSameTableFlatGramJan02 S.template V T v cut r dchart cfrozen χfrozen)
+    C.gaugeStep.L r χowner rho δ W cchart Sf Sn covered
+    (fun z x=>actualOldIncomingFlagBad432 (Aσ.rawNative z) v.t x)
+    (actualActiveLink sites C.gaugeStep.L r Tree)
+    (actualOldOccupiedHeldPhysicalRadius432 Aσ)
+    C.gaugeStep.J (fun (_:Unit)=>rawSiteOK432 G)
+    (fun (_:Unit)=>rawSiteEligible432 G) (fun (_:Unit)=>rawBondOK432 G)
+    decode (fun _=>()) a b
+
+def actualExplicitMasterLocalOwnersJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):Finset Owner:=
+  actualOldGammaFullOwners432 sites r mult Kset O C.gaugeStep.L C.cutF
+    (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).table.decorated
+    (actualExplicitMasterReboundComponentJan02 anchor σ ls)
+
+theorem actualExplicitMasterLocalOwnersEqJan02(anchor:Key)(σ:Signature)
+    (ls ls':actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):
+    actualExplicitMasterLocalOwnersJan02 anchor σ ls=
+      actualExplicitMasterLocalOwnersJan02 anchor σ ls':=by
+  classical
+  ext o
+  by_cases ho:o∈Bset
+  · let p:Bset:=⟨o,ho⟩
+    unfold actualExplicitMasterLocalOwnersJan02
+    rw [actualOldGammaFullOwnerMem432 sites r mult Kset O C.gaugeStep.L C.cutF _ _ p,
+      actualOldGammaFullOwnerMem432 sites r mult Kset O C.gaugeStep.L C.cutF _ _ p,
+      actualExplicitMasterReboundMembersJan02 anchor σ ls,
+      actualExplicitMasterReboundMembersJan02 anchor σ ls']
+  · simp [actualExplicitMasterLocalOwnersJan02,actualOldGammaFullOwners432,ho]
+
+def actualExplicitMasterLocalOwnerRatioBaseWeightJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (base score:((actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)→ℂ):=
+  actualOldReverseLocalOwnerScalarWeight432 OG
+    (actualExplicitMasterLocalOwnerValuesJan02 anchor σ)
+    (actualExplicitMasterLocalOwnersJan02 anchor σ ls) β
+    (actualExplicitMasterLocalRatioMayerJan02 anchor σ ls) base score
+
+/-- Once the class has the exact same actual support/Used,
+its owner and ratio factor do not depend on which outside
+completion witnesses an identical local occurrence. The
+original base and held score are inserted once. -/
+theorem actualExplicitMasterLocalOwnerRatioWeightEqJan02(anchor:Key)(σ:Signature)
+    (ls ls':actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (base score:((actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)→ℂ):
+    actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls base score=
+      actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls' base score:=by
+  unfold actualExplicitMasterLocalOwnerRatioBaseWeightJan02
+  rw [actualExplicitMasterLocalOwnersEqJan02 anchor σ ls ls']
+  -- same actual A, same restricted lab; proof irrelevance
+  -- removes the different completion witnesses of hEnds.
+  rfl
+
+/-- Evaluate one literal stored original rare prefix, on the
+same actual class chart, from LOCAL TRACE data alone. Raw and
+principal contribute unit rare weight; a selected companion
+has the exact original ordered argument list and Fin ordinal.
+Selected default similarly uses its immutable global argument
+bank restricted to the actual chosen local key. -/
+def actualExplicitMasterTraceRareValueJan02(anchor:Key)(σ:Signature)
+    (k:Key)(t:Trace)(χrare:Link N.val→ℝ→ℝ)
+    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ):ℝ:=
+  let Aσ:=actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
+  match t.guard,t.Evariant with
+  | .E _ _ _ _ _ _ _ _ args,some (true,some i)=>
+      actualExplicitRareValueOrdinalJan02 Aσ χrare args i z
+  | _,_=>match actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k,
+      t.defaultRepresentative with
+    | some (.inr (.inl q)),some i=>
+      if h:q∈GlobalRareDefault then actualExplicitRareValueOrdinalJan02 Aσ χrare
+        (globalDefaultArgs ⟨q,h⟩) i z else 0
+    | _,_=>1
+
+/-- Literal selected prior companion at its original numbered
+role on the same class chart. The trace carries the exact
+ordered list, and the ordinal comes from original Fin choice. -/
+theorem actualExplicitMasterTraceCompanionExactJan02(anchor:Key)(σ:Signature)
+    (k:Key)(t:Trace)(χrare:Link N.val→ℝ→ℝ)
+    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)
+    (support:Finset (Site N.val))(hard int raw orbitRaw orbitInt:Finset (Link N.val))
+    (args:List (Link N.val))(i:Fin args.length)
+    (hg:t.guard=.E support hard int true .companion raw orbitRaw orbitInt args)
+    (hr:t.Evariant=some (true,some i.val)):
+    actualExplicitMasterTraceRareValueJan02 anchor σ k t χrare z=
+      actualExplicitRareValueJan02 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ) χrare args i z:=by
+  unfold actualExplicitMasterTraceRareValueJan02
+  rw [hg,hr]
+  exact actualExplicitRareValueOrdinalExactJan02 _ _ args i z
+
+theorem actualExplicitMasterTraceDefaultExactJan02(anchor:Key)(σ:Signature)
+    (k:Key)(t:Trace)(χrare:Link N.val→ℝ→ℝ)
+    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ)
+    (q:GlobalRareDefault)(i:Fin (globalDefaultArgs q).length)
+    (hk:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inr (.inl q.val)))
+    (hg:t.guard=.none)(hr:t.defaultRepresentative=some i.val):
+    actualExplicitMasterTraceRareValueJan02 anchor σ k t χrare z=
+      actualExplicitRareValueJan02 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ)
+        χrare (globalDefaultArgs q) i z:=by
+  unfold actualExplicitMasterTraceRareValueJan02
+  rw [hg,hk,hr,dif_pos q.property]
+  exact actualExplicitRareValueOrdinalExactJan02 _ _ (globalDefaultArgs q) i z
+
+/-- Actual companion rare-coordinate directions are present
+in the same class Used, including all colors for the whole
+chosen ordered prefix. This is from the original packet, not
+a separate event/independent reference law. -/
+theorem actualExplicitMasterCompanionRareUsedJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ)(k:Key)(hk:k∈σ.members)(e:Copy)
+    (hrole:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e))
+    (he:e∈globalRareCopies p.1.1 IGlobal (List.ofFn p.1.2.2)
+      p.1.2.1.1 p.1.2.1.2.1 p.1.2.1.2.2.1 p.1.2.1.2.2.2.1
+      (List.ofFn p.1.2.1.2.2.2.2) p.2)
+    (i:Act)(hi:(wMaster.loc i).1∈globalCompanionArgs p.1.1 p.1.2.1.1
+        p.1.2.1.2.1 p.1.2.1.2.2.1 p.1.2.1.2.2.2.1
+        (List.ofFn p.1.2.1.2.2.2.2) e):
+    i∈(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used:=by
+  have ha:=(Finset.mem_filter.mp hp).2.1
+  have h1:i∈(MasterPriorOf p k).z:=by
+    apply actualExplicitGlobalPriorRareZJan02 <;> assumption
+  have h2:(MasterPriorOrbitOf p k).z⊆(GlobalTable p).keyZ k:=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02
+    apply actualExplicitCompleteGlobalPriorZJan02
+    exact ha
+  apply actualOldComponent_Z_mem432
+  exact actualExplicitComponentZIncludedJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+    globalOrder allGlobal GlobalTable wMaster baseGlobalZ anchor σ p k hp hk
+    (h2 (actualExplicitMasterOriginalPriorZJan02 p k h1))
+
+theorem actualExplicitMasterDefaultRareUsedJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ)(q:GlobalRareDefault)
+    (hq:actualOldCurrentOptionalGasKey432 sites r mult Kset O
+      ⟨q.val,(Finset.mem_filter.mp q.property).1⟩∈σ.members)
+    (i:Act)(hi:(wMaster.loc i).1∈globalDefaultArgs q):
+    i∈(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used:=by
+  let q0:O:=⟨q.val,(Finset.mem_filter.mp q.property).1⟩
+  let k:=actualOldCurrentOptionalGasKey432 sites r mult Kset O q0
+  have ha:=(Finset.mem_filter.mp hp).2.1
+  have h1:i∈(MasterOptional q.val).z:=
+    actualExplicitMasterGlobalDefaultZContainsJan02
+      (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+      (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+      (anchorsTag:=anchorsTag)(covered:=covered)(lab:=globalLab)(stages:=stages)(pot:=pot)(extra:=extra)
+      (O:=O)(globalTicket:=globalTicket.val) globalDefaultArgs q i hi
+  have h2:(MasterOptional q.val).z⊆(GlobalTable p).keyZ k:=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02
+    apply actualExplicitCompleteGlobalOptionalZJan02
+    · rfl
+    · exact ha
+  apply actualOldComponent_Z_mem432
+  exact actualExplicitComponentZIncludedJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+    globalOrder allGlobal GlobalTable wMaster baseGlobalZ anchor σ p k hp hq (h2 h1)
+
+def actualExplicitMasterLocalRareMassJan02(anchor:Key)(σ:Signature)
+    (p:GB)(χrare:Link N.val→ℝ→ℝ)
+    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ):ℝ:=
+  ((MasterProjection p σ).map (fun t=>actualExplicitMasterTraceRareValueJan02 anchor σ
+    t.key t.source χrare z)).prod
+
+/-- Full local rare weight is pointwise the same for identical
+complete local projection, not for equal support signatures.
+It depends only on exact retained source and original prefix. -/
+theorem actualExplicitMasterLocalRareMassEqJan02(anchor:Key)(σ:Signature)(p p':GB)
+    (h:MasterProjection p σ=MasterProjection p' σ)
+    (χrare:Link N.val→ℝ→ℝ)
+    (z:(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used→ℝ):
+    actualExplicitMasterLocalRareMassJan02 anchor σ p χrare z=
+      actualExplicitMasterLocalRareMassJan02 anchor σ p' χrare z:=by
+  unfold actualExplicitMasterLocalRareMassJan02
+  rw [h]
+
+
+-- Reenter the actual same fixed repair/tag sample on the true
+-- class chart, not any numerical value from the Unit master.
+local notation "Aσ" anchor σ=>actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
+local notation "Vsσ" anchor σ=>fun z:(Aσ anchor σ).used→ℝ=>
+  actualOldRHSRepairRecordValue432 ((Aσ anchor σ).rawNative z)
+    (actualOldRHSFineFrame432 N.val M.val auxFrames) capF radiusF RF
+local notation "Fcσ" anchor σ=>fun z:(Aσ anchor σ).used→ℝ=>
+  centeredFineOfOriginal N C.gaugeStep.L C.cutF
+    (maskFrozenFine C.gaugeStep.L Us ((Aσ anchor σ).rawNative z) (Vsσ anchor σ z) assigned F0 d0 χ)
+local notation "Vscσ" anchor σ=>fun z:(Aσ anchor σ).used→ℝ=>
+  centeredFineOfOriginal N C.gaugeStep.L C.cutF (Vsσ anchor σ z)
+local notation "Bσ" anchor σ=>fun z:(Aσ anchor σ).used→ℝ=>
+  actualExplicitMeasuredMaskedBank m prior ((Aσ anchor σ).rawNative z) (Vsσ anchor σ z)
+    Us assigned F0 d0 χ raw repaired assignment colRead incoming coarse ω
+local notation "agreeσ" anchor σ=>fun z:(Aσ anchor σ).used→ℝ=>
+  fixedRoleAgree (m:=M.val) RF C.forest ((Aσ anchor σ).rawNative 0) ((Aσ anchor σ).rawNative z)
+local notation "hRawσ" anchor σ z=>fun l h=>fixedRoleRawEq (m:=M.val) RF C.forest
+  ((Aσ anchor σ).rawNative 0) ((Aσ anchor σ).rawNative z) l (h (.raw l) (by simp))
+local notation "hRepairσ" anchor σ z=>fun l h=>fixedRoleIncomingEq (m:=M.val) RF C.forest
+  ((Aσ anchor σ).rawNative 0) ((Aσ anchor σ).rawNative z)
+  (actualOldRHSFineFrame432 N.val M.val auxFrames) capF radiusF l (h (.incoming l) (by simp))
+local notation "Mwickσ" anchor σ=>actualExplicitMasterWickJan02 m prior (fun _=>1)
+  ((Aσ anchor σ).rawNative 0) (fun _=>1) (Vsσ anchor σ 0) (fun _=>1) Us
+  assigned F0 d0 χ assignment ω
+local notation "Mgraphσ" anchor σ=>actualExplicitMasterGraphJan02 m prior (fun _=>1)
+  ((Aσ anchor σ).rawNative 0) (fun _=>1) (Vsσ anchor σ 0) (fun _=>1) Us
+  assigned F0 d0 χ assignment ω
+local notation "Hwickσ" anchor σ z=>actualExplicitMeasuredSymmetricWickRead m prior
+  ((Aσ anchor σ).rawNative 0) ((Aσ anchor σ).rawNative z)
+  (Vsσ anchor σ 0) (Vsσ anchor σ z) Us Us assigned F0 d0 χ
+  raw repaired assignment colRead incoming coarse
+  (fun e b hb=>List.mem_append_right _ hb) (hRawσ anchor σ z)
+  (hRepairσ anchor σ z) (hRepairσ anchor σ z) (fun _ _=>rfl) ω
+local notation "Hgraphσ" anchor σ z=>actualExplicitMeasuredSymmetricGraphRead m prior
+  ((Aσ anchor σ).rawNative 0) ((Aσ anchor σ).rawNative z)
+  (Vsσ anchor σ 0) (Vsσ anchor σ z) Us Us assigned F0 d0 χ
+  raw repaired assignment colRead incoming coarse
+  (fun e b hb=>List.mem_append_right _ hb) (hRawσ anchor σ z)
+  (hRepairσ anchor σ z) (hRepairσ anchor σ z) (fun _ _=>rfl) ω
+
+/-- Actual physical Wick matrix values at Aσ. Structural
+master→physical Bσ(0)→Bσ(z) is composed exactly. Master
+identity coefficient is never sent to the physical evaluator. -/
+def actualExplicitMasterClassWickJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ):ActualOldResolvedWick432 N M Read:=
+  actualOldResolveWickOnChart432 C.spinStep.L C.cutF C.cutC
+    (actualExplicitMasterWickComposedReadJan02 (Mwickσ anchor σ) (Hwickσ anchor σ z)) keep
+
+def actualExplicitMasterClassWickShapeJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ):=
+  actualOldResolveWickOnChartReadAgreement432 C.spinStep.L C.cutF C.cutC
+    (actualExplicitMasterWickComposedReadJan02 (Mwickσ anchor σ) (Hwickσ anchor σ z)) keep
+
+def actualExplicitMasterClassPhysicalGraphJan02(anchor:Key)(σ:Signature):=
+  actualOldNativeCoarseHeldPath432 M C.cutC
+    (actualExplicitMasterHeldFamilyJan02 BM.graph (fun z=>(Bσ anchor σ z).graph)
+      (0:(Aσ anchor σ).used→ℝ) (agreeσ anchor σ) (Mgraphσ anchor σ)
+      (fun z=>Hgraphσ anchor σ z) keepG masterSlot masterSlot)
+
+def actualExplicitMasterClassRegionWordJan02(anchor:Key)(σ:Signature)
+    (j:Fin q)(i:Fin (regionSelections j).choices.length)(z:(Aσ anchor σ).used→ℝ):=
+  actualExplicitMasterRegionPhysicalWordJan02 m prior FcM VscM regionOf rFc rVsc query j
+    (regionSelections j) (Fcσ anchor σ) (Vscσ anchor σ) i z
+
+theorem actualExplicitMasterClassRegionReadsJan02(anchor:Key)(σ:Signature)
+    (j:Fin q)(i:Fin (regionSelections j).choices.length)(z:(Aσ anchor σ).used→ℝ):
+    (actualExplicitMasterClassRegionWordJan02 anchor σ j i z).reads=
+      actualExplicitMasterRegionReadJan02 m prior FcM VscM regionOf rFc rVsc query j (regionSelections j) i:=
+  actualExplicitMasterRegionPhysicalReadJan02 m prior FcM VscM regionOf rFc rVsc query j
+    (regionSelections j) (Fcσ anchor σ) (Vscσ anchor σ)
+    actualExplicitRegionalFineReadNonemptyJan02 actualExplicitRegionalRepairReadNonemptyJan02 i z
+
+theorem actualExplicitMasterClassRegionRawJan02(anchor:Key)(σ:Signature)
+    (j:Fin q)(i:Fin (regionSelections j).choices.length)(z:(Aσ anchor σ).used→ℝ):
+    (actualExplicitMasterClassRegionWordJan02 anchor σ j i z).term.2=
+      actualExplicitMasterRegionRawJan02 m prior FcM VscM regionOf rFc rVsc query j (regionSelections j) i:=
+  actualExplicitMasterRegionPhysicalRawJan02 m prior FcM VscM regionOf rFc rVsc query j
+    (regionSelections j) (Fcσ anchor σ) (Vscσ anchor σ) i z
+
+-- Actual full signed scalar ledger on the SAME class chart.
+-- Keep the pair raw/flat at the same trial ω, old own-centered
+-- input scalar, original raw V Scl, and regional −I(Fσ)→−I(Vstar).
+local notation "g0σ" anchor σ z=>explicitIncomingBank prior C.spinStep
+  (Fcσ anchor σ z) (actualCenteredFineCut N C.gaugeStep.L C.cutF) rFc C.a
+local notation "flatCLσ" anchor σ z=>ordinaryMaskedSymmetricTrialFlatContour N M C.gaugeStep
+  C.spinHs C.spinStep assigned F0 C.cutF C.cutC C.η C.K C.a
+  raw repaired assignment colRead coarse (g0σ anchor σ z) ω
+local notation "pairCLσ" anchor σ z=>ordinaryMaskedSymmetricTrialFlatShape N M C.gaugeStep
+  C.spinHs C.spinStep ((Aσ anchor σ).rawNative z) (Vsσ anchor σ z) Us assigned F0 d0 χ
+  C.cutF C.cutC C.η C.K C.a raw repaired assignment colRead incoming coarse
+  (g0σ anchor σ z) g1 ω
+local notation "MCLσ" anchor σ=>actualExplicitMasterContourJan02 m prior (fun _=>1)
+  ((Aσ anchor σ).rawNative 0) (fun _=>1) (Vsσ anchor σ 0) (fun _=>1) Us
+  assigned F0 d0 χ assignment ω
+local notation "HCLσ" anchor σ z=>actualExplicitMeasuredSymmetricContourRead m prior
+  ((Aσ anchor σ).rawNative 0) ((Aσ anchor σ).rawNative z)
+  (Vsσ anchor σ 0) (Vsσ anchor σ z) Us Us assigned F0 d0 χ
+  raw repaired assignment colRead incoming coarse
+  (fun e b hb=>List.mem_append_right _ hb) (hRawσ anchor σ z)
+  (hRepairσ anchor σ z) (hRepairσ anchor σ z) (fun _ _=>rfl) ω
+local notation "HFlatCLσ" anchor σ z=>actualExplicitMeasuredSymmetricTrialFlatRead m prior
+  ((Aσ anchor σ).rawNative 0) ((Aσ anchor σ).rawNative z)
+  (Vsσ anchor σ 0) (Vsσ anchor σ z) Us Us assigned F0 d0 χ
+  raw repaired assignment colRead coarse (hRawσ anchor σ z) (hRepairσ anchor σ z) (fun _ _=>rfl) ω
+local notation "HPairCLσ" anchor σ z=>actualExplicitMeasuredSymmetricTrialPairSquare m prior
+  ((Aσ anchor σ).rawNative 0) ((Aσ anchor σ).rawNative z) (Vsσ anchor σ 0) (Vsσ anchor σ z)
+  Us Us assigned F0 d0 χ raw repaired assignment colRead incoming coarse
+  (fun e b hb=>List.mem_append_right _ hb) (hRawσ anchor σ z)
+  (hRepairσ anchor σ z) (hRepairσ anchor σ z) (fun _ _=>rfl) ω
+local notation "MFlatCLσ" anchor σ=>actualExplicitMasterTrialFlatJan02 m prior (fun _=>1)
+  ((Aσ anchor σ).rawNative 0) (fun _=>1) (Vsσ anchor σ 0) (fun _=>1) Us assigned F0 d0 χ assignment ω
+local notation "MPairCLσ" anchor σ i p=>actualExplicitMasterTrialPairJan02 m prior (fun _=>1)
+  ((Aσ anchor σ).rawNative 0) (fun _=>1) (Vsσ anchor σ 0) (fun _=>1) Us assigned F0 d0 χ assignment ω i p
+local notation "MRootσ" anchor σ=>(Equiv.sigmaCongrRight (fun i=>(MCLσ anchor σ).atZero.shape i i):
+  ActualPhysicalContourRootKey BM.contour≃ActualPhysicalContourRootKey (Bσ anchor σ 0).contour)
+local notation "keepBaseσ" anchor σ=>keepLogMaster.map (MRootσ anchor σ).toEmbedding
+local notation "keepLogσ" anchor σ z=>selectedRootKeep (fun t=>(Bσ anchor σ t).contour)
+  (0:(Aσ anchor σ).used→ℝ) (agreeσ anchor σ) (fun t=>HCLσ anchor σ t) (keepBaseσ anchor σ) z
+
+/-- Exact master root subtype to the actual physical base
+keep. Then the original selectedLogShape uses the inverse
+base-to-base automorphism before moving to z, not a made-up
+identity on dependent raw/flat label types. -/
+def actualExplicitMasterClassContourKeepEqJan02(anchor:Key)(σ:Signature):
+    keepLogMaster≃keepLogσ anchor σ 0:=by
+  classical
+  let e:=MRootσ anchor σ
+  have hb:=selectedRootKeep_atBase (fun t=>(Bσ anchor σ t).contour)
+    (0:(Aσ anchor σ).used→ℝ) (agreeσ anchor σ) (fun t=>HCLσ anchor σ t) (keepBaseσ anchor σ)
+  exact
+    {toFun:=fun p=>⟨e p.val,by rw [hb];exact Finset.mem_map.mpr ⟨p.val,p.property,rfl⟩⟩
+     invFun:=fun q=>⟨e.symm q.val,by
+       have hq:q.val∈keepBaseσ anchor σ:=hb ▸ q.property
+       obtain ⟨p,hp,he⟩:=Finset.mem_map.mp hq
+       simpa [←he] using hp⟩
+     left_inv:=fun p=>Subtype.ext (e.symm_apply_apply p.val)
+     right_inv:=fun q=>Subtype.ext (e.apply_symm_apply q.val)}
+local notation "Logσ" anchor σ z=>actualPhysicalContourScalarFiniteBank
+  (Bσ anchor σ z).contour (flatCLσ anchor σ z) (pairCLσ anchor σ z)
+  C.gaugeStep.L C.cutC lo hi (keepLogσ anchor σ z)
+def actualExplicitMasterClassLogBaseShapeJan02(anchor:Key)(σ:Signature)(i j:PS):
+    LogM.Path i j≃(Logσ anchor σ 0).Path i j:=
+  (actualExplicitMasterClassContourKeepEqJan02 anchor σ).subtypeEquiv (fun p=>by rfl)
+local notation "LogShapeσ" anchor σ z i j=>
+  (actualExplicitMasterClassLogBaseShapeJan02 anchor σ i j).trans
+    (selectedLogShape (fun t=>(Bσ anchor σ t).contour) (fun t=>flatCLσ anchor σ t)
+      (0:(Aσ anchor σ).used→ℝ) (agreeσ anchor σ) (fun t=>HCLσ anchor σ t)
+      (fun t=>pairCLσ anchor σ t) (keepBaseσ anchor σ) C.gaugeStep.L C.cutC lo hi z i j)
+
+local notation "oldFσ" anchor σ z=>centeredCoarseOfOriginal N C.cutF
+  (maskFrozenFine C.gaugeStep.L Us ((Aσ anchor σ).rawNative z) (Vsσ anchor σ z) assigned F0 d0 χ)
+local notation "Ifineσ" anchor σ z=>explicitIBank Rin (oldFσ anchor σ z)
+  keepRi keepJi C.cutF 1 C.a C.gaugeHs priorScalar.σ
+local notation "Iinσ" anchor σ z=>explicitScalarParentBank (Ifineσ anchor σ z) C.spinStep C.cutF C.cutC
+local notation "rIinσ" anchor σ z=>explicitScalarParentReads (Ifineσ anchor σ z) C.spinStep C.cutF C.cutC
+  (explicitIReads Rin (oldFσ anchor σ z) oldRead keepRi keepJi C.cutF 1 C.a C.gaugeHs priorScalar.σ)
+local notation "SLbaseσ" anchor σ z=>explicitPositiveScalarBank C.a C.spinStep C.cutC
+  (Bσ anchor σ z).contour (flatCLσ anchor σ z) (pairCLσ anchor σ z)
+  (keepLogσ anchor σ z) Scl0 (Iinσ anchor σ z)
+  Rout Rfield keepRo keepJo (C.gaugeHs++[C.gaugeStep]) C.row.σout lo hi
+local notation "SLregionσ" anchor σ z=>ExplicitSelectedScalarRootRebindJan02.regionalClosedScalarBank
+  Rin keepRi keepJi C.a C.gaugeHs priorScalar.σ C.spinStep C.cutF C.cutC
+  (Fcσ anchor σ z) (Vscσ anchor σ z) regionOf
+local notation "SLbankσ" anchor σ z=>addPath (SLbaseσ anchor σ z) (SLregionσ anchor σ z)
+local notation "SLshapeσ" anchor σ z i j=>(Equiv.sumCongr (Equiv.sumCongr
+  (Equiv.sumCongr (Equiv.sumCongr (Equiv.sumCongr (Equiv.refl _) (Equiv.refl _))
+    (LogShapeσ anchor σ z i j)) (Equiv.refl _)) (Equiv.refl _)) (Equiv.refl _):
+  SLmaster.Path i j≃(SLbankσ anchor σ z).Path i j)
+
+local notation "SLbaseReadsσ" anchor σ z=>explicitPositiveScalarReads C.a C.spinStep C.cutC
+  (Bσ anchor σ z).contour (flatCLσ anchor σ z) (pairCLσ anchor σ z) (keepLogσ anchor σ z)
+  Scl0 (Iinσ anchor σ z) Rout Rfield keepRo keepJo (C.gaugeHs++[C.gaugeStep]) C.row.σout lo hi
+  (coarseReadOfOriginal M C.cutC coarse)
+  (actualExplicitOutputSclSelectedReadsJan02 S meshes V v SclX3 SclX4 SclKeep SclWeight SclWeightNonneg (fun _=>[]))
+  (rIinσ anchor σ z)
+local notation "SLregionReadsσ" anchor σ z=>ExplicitSelectedScalarRootRebindJan02.regionalClosedScalarReads
+  Rin keepRi keepJi C.a C.gaugeHs priorScalar.σ C.spinStep C.cutF C.cutC
+  (Fcσ anchor σ z) (Vscσ anchor σ z) regionOf rFc rVsc query
+local notation "SLreadsσ" anchor σ z=>fun i j p=>match p with
+  | .inl k=>SLbaseReadsσ anchor σ z i j k
+  | .inr k=>SLregionReadsσ anchor σ z i j k
+
+/-- Literal raw and matched same-wave flat log read at the
+actual class base, aligned by the true independent square. -/
+theorem actualExplicitMasterClassLogBaseReadsJan02(anchor:Key)(σ:Signature)
+    (i j:PS)(p:LogM.Path i j):
+    let q:=actualExplicitMasterClassLogBaseShapeJan02 anchor σ i j p
+    selectedLogReads (fun t=>(Bσ anchor σ t).contour) (fun t=>flatCLσ anchor σ t)
+      (0:(Aσ anchor σ).used→ℝ) (agreeσ anchor σ) (fun t=>HCLσ anchor σ t)
+      (fun t=>pairCLσ anchor σ t) (keepBaseσ anchor σ) C.gaugeStep.L C.cutC lo hi 0 i j q=
+    (BM.contour.bank 0).reads p.val.val.1 p.val.val.1 p.val.val.2 ++
+      (flatM.bank 0).reads p.val.val.1 p.val.val.1 (pairM p.val.val.1 p.val.val.2):=by
+  dsimp [actualExplicitMasterClassLogBaseShapeJan02,actualExplicitMasterClassContourKeepEqJan02,selectedLogReads]
+  rw [←MPairCLσ anchor σ p.val.val.1 p.val.val.2]
+  rw [←(MCLσ anchor σ).atZero.sameReads p.val.val.1 p.val.val.1 p.val.val.2,
+    ←(MFlatCLσ anchor σ).atZero.sameReads p.val.val.1 p.val.val.1 (pairM p.val.val.1 p.val.val.2)]
+
+theorem actualExplicitMasterClassScalarReadsJan02(anchor:Key)(σ:Signature)
+    (z:(Aσ anchor σ).used→ℝ)(i j:PS)(p:SLmaster.Path i j):
+    SLreadsσ anchor σ z i j (SLshapeσ anchor σ z i j p)=SLmasterReads i j p:=by
+  rcases p with p|p
+  · rcases p with (((p|p)|p)|p)|p
+    · rfl
+    · rfl
+    · have hr:=selectedLogReads_eq (fun t=>(Bσ anchor σ t).contour)
+        (fun t=>flatCLσ anchor σ t) (0:(Aσ anchor σ).used→ℝ) (agreeσ anchor σ)
+        (fun t=>HCLσ anchor σ t) (fun t=>HFlatCLσ anchor σ t)
+        (fun t=>pairCLσ anchor σ t) (fun t=>HPairCLσ anchor σ t)
+        (keepBaseσ anchor σ) C.gaugeStep.L C.cutC lo hi z i j
+        (actualExplicitMasterClassLogBaseShapeJan02 anchor σ i j p)
+      exact hr.trans (actualExplicitMasterClassLogBaseReadsJan02 anchor σ i j p)
+    · rfl
+    · rfl
+  · rfl
+
+/-- Original physical scalar values on the exact original kept
+master labels, never numeric identity-master coefficients. -/
+def actualExplicitMasterClassPhysicalScalarJan02(anchor:Key)(σ:Signature):=
+  actualOldNativeCoarseHeldPath432 M C.cutC
+    ({shape:=SLmaster,coeff:=fun z i j p=>
+      (SLbankσ anchor σ z).coef i j (SLshapeσ anchor σ z i j p)}:
+      ActualHeldPathFamily ((Aσ anchor σ).used→ℝ) PS PS)
+
+/-- Canonical numerical local first-basis and first-mark chains
+from the exact local trace; the old remaining suffixes are
+reconstructed, never imported from the representative's outside
+roles. Keep original role ordinal sort, including zero bases. -/
+def actualExplicitMasterLocalFirstTraceJan02(anchor:Key)(σ:Signature)
+    (p:GB):List (ℕ×Bs×Finset Mark):=
+  ((MasterProjection p σ).flatMap (fun t=>t.source.prior)).mergeSort (fun a b=>a.1≤b.1)
+
+def actualExplicitMasterLocalBasisChainJan02(anchor:Key)(σ:Signature)(p:GB):List (Bs×Bs):=
+  ActualExplicitProvenanceChainFiberJan02.fromFirst
+    ((actualExplicitMasterLocalFirstTraceJan02 anchor σ p).map (fun t=>t.2.1))
+
+def actualExplicitMasterLocalMarkChainJan02(anchor:Key)(σ:Signature)(p:GB):List (Finset Mark×Finset Mark):=
+  ActualExplicitProvenanceChainFiberJan02.fromFirst
+    ((actualExplicitMasterLocalFirstTraceJan02 anchor σ p).map (fun t=>t.2.2))
+
+/-- Actual picked chronological region list from true original
+mixed-radix ordinals. Even an original empty numerical word
+retains its chosen row/region ordinal. Return none for malformed
+indices rather than inventing a word choice. -/
+def actualExplicitMasterLocalRegionTraceJan02(anchor:Key)(σ:Signature)(p:GB):List (ℕ×ℕ):=
+  ((MasterProjection p σ).flatMap (fun t=>t.source.regions)).mergeSort (fun a b=>a.1≤b.1)
+def actualExplicitMasterLocalRegionRowsJan02(anchor:Key)(σ:Signature)(p:GB):Option
+    (List(List(ActualOldPricedNumberedWord432 (Slot N.val) Read Unit))):=
+  (((actualExplicitMasterLocalRegionTraceJan02 anchor σ p).mapM (fun t=>do
+      let r←regionsM.reverse[t.1]?
+      let w←r.2[t.2]?
+      pure [w])).map List.reverse)
+
+/-- Pointwise actual original selected word product receiver:
+the price field is ONLY the norm at this specific evaluation
+point, to use the exact existing Unit word algebra. It is
+NOT the uniform path/analytic price of a physical branch.
+True physical price must be attached separately before bounds. -/
+def actualExplicitMasterLocalPointRegionRowsJan02(anchor:Key)(σ:Signature)(p:GB)
+    (z:(Aσ anchor σ).used→ℝ):Option
+    (List(List(ActualOldPricedNumberedWord432 (Slot N.val) Read Unit))):=
+  (((actualExplicitMasterLocalRegionTraceJan02 anchor σ p).mapM (fun t=>do
+      let j←(List.finRange q).reverse[t.1]?
+      if h:t.2<(regionSelections j).choices.length then
+        let w:=actualExplicitMasterClassRegionWordJan02 anchor σ j ⟨t.2,h⟩ z
+        pure [⟨fun _=>w,w.term.2,fun _=>rfl,‖w.term.1‖,fun _=>le_rfl⟩]
+      else none)).map List.reverse)
+
+def actualExplicitMasterLocalAbsPathLabelsJan02(anchor:Key)(σ:Signature)(p:GB):=
+  (MasterProjection p σ).flatMap (fun t=>t.source.assignment)
+
+def actualExplicitMasterLocalIncomingBasisJan02(anchor:Key)(σ:Signature)(p:GB):Bs:=
+  actualExplicitAbsoluteIncomingSetJan02 (actualOldResolvedOpen432 N M WMaster).bank
+    (actualOldResolvedPair432 N M WMaster).bank
+    (actualExplicitMasterLocalAbsPathLabelsJan02 anchor σ p)
+
+def actualExplicitMasterLocalComparisonBasisJan02(anchor:Key)(σ:Signature)(p:GB):Bs:=
+  actualExplicitAbsoluteComparisonSetJan02 (actualOldResolvedOpen432 N M WMaster).bank
+    (actualOldResolvedPair432 N M WMaster).bank
+    (actualExplicitMasterLocalAbsPathLabelsJan02 anchor σ p)
+
+/-- The same complete local projection yields these SAME
+numerical producer arguments on any witnessing completion.
+Native actual fiber restriction and unique actual absolute
+choice decode bind the exact dependent Path assignment to
+this canonical local key. The existence receipt is still
+from the genuine original admitted physical matching. -/
+theorem actualExplicitMasterLocalProducerArgsEqJan02(anchor:Key)(σ:Signature)(p p':GB)
+    (h:MasterProjection p σ=MasterProjection p' σ):
+    actualExplicitMasterLocalBasisChainJan02 anchor σ p=actualExplicitMasterLocalBasisChainJan02 anchor σ p'∧
+    actualExplicitMasterLocalMarkChainJan02 anchor σ p=actualExplicitMasterLocalMarkChainJan02 anchor σ p'∧
+    actualExplicitMasterLocalRegionRowsJan02 anchor σ p=actualExplicitMasterLocalRegionRowsJan02 anchor σ p'∧
+    actualExplicitMasterLocalIncomingBasisJan02 anchor σ p=actualExplicitMasterLocalIncomingBasisJan02 anchor σ p'∧
+    actualExplicitMasterLocalComparisonBasisJan02 anchor σ p=actualExplicitMasterLocalComparisonBasisJan02 anchor σ p'∧
+    actualExplicitMasterLocalAbsPathLabelsJan02 anchor σ p=actualExplicitMasterLocalAbsPathLabelsJan02 anchor σ p':=by
+  simp [actualExplicitMasterLocalBasisChainJan02,actualExplicitMasterLocalMarkChainJan02,
+    actualExplicitMasterLocalFirstTraceJan02,actualExplicitMasterLocalRegionRowsJan02,
+    actualExplicitMasterLocalRegionTraceJan02,actualExplicitMasterLocalIncomingBasisJan02,
+    actualExplicitMasterLocalComparisonBasisJan02,actualExplicitMasterLocalAbsPathLabelsJan02,h]
 
 
 end ActualGlobalMaster
