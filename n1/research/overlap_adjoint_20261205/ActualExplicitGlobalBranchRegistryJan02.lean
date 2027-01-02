@@ -292,6 +292,38 @@ theorem actualExplicitCompleteGlobalOptionalRawJan02
       actualOldCompleteRawReadUnion432,h0]
   · exact False.elim h
 
+theorem actualExplicitCompleteGlobalWindowJan02
+    (I0:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)
+    (A C:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 A C)(bs:List(Bs×Bs))
+    (k:Key)(i:I)(g:Link N.val×Fin 3)
+    (h:(actualExplicitCompleteGlobalBranchJan02 D SLog mult sites r Kset O L cutN read0 keys
+      W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w
+      rD rS globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+      admitted I0 cs j A C d bs).table.admissible):
+    (hi:i∈actualOldComponentCoordinates432 w ((actualExplicitCompleteGlobalBranchJan02 D SLog mult sites r Kset O L cutN read0 keys
+      W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w
+      rD rS globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+      admitted I0 cs j A C d bs).keyRaw k) ((actualExplicitCompleteGlobalBranchJan02 D SLog mult sites r Kset O L cutN read0 keys
+      W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w
+      rD rS globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+      admitted I0 cs j A C d bs).keyZ k))
+    (hg:g∈w.patch i):
+    g.1.1∈((actualExplicitCompleteGlobalBranchJan02 D SLog mult sites r Kset O L cutN read0 keys
+      W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w
+      rD rS globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+      admitted I0 cs j A C d bs).table.decorated k).windowReads :=by
+  classical
+  unfold actualExplicitCompleteGlobalBranchJan02 at h hi ⊢
+  split at h hi ⊢
+  · have hw:=Finset.mem_image.mpr ⟨g,Finset.mem_biUnion.mpr ⟨i,hi,hg⟩,rfl⟩
+    -- The owner decorators alter tags, slots, coarse support and
+    -- raw repair fields; their windowReads projection is unchanged.
+    simp only [actualExplicitGlobalBranchDecoratedBaseJan02,
+      actualRHSDecorateOwnerWithMargin,actualOldRHSDecorateOwnerRead432,
+      actualOldOrdinaryDecorateOwnerRead432]
+    split <;> exact Finset.mem_union_right _ hw
+  · exact False.elim h
+
 theorem actualExplicitCompleteGlobalPriorZJan02
     (I0:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)
     (A C:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 A C)(bs:List(Bs×Bs))
