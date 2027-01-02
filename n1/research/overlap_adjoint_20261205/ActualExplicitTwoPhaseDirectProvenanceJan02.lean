@@ -86,6 +86,7 @@ import ActualExplicitGuardedPriceSupportJan02
 import ActualExplicitPostPriceAtJan02
 import ActualExplicitFiniteColorPricePullJan02
 import ActualExplicitSharpNineMajorantsJan02
+import ActualOldOneUsedRatioHitFromActualGlobal432
 import B7ActualOldChronologicalOneUsedSymGraphContourRead432
 import B7ActualOldSymScalarSelectedFixedLabelIdentity432
 import ActualOldLaterSelectedProvenanceDirectRead432
@@ -2887,6 +2888,120 @@ def actualExplicitMasterLocalRatioMayerJan02(anchor:Key)(σ:Signature)
   actualOldOneUsedRatioMayer432 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ)
     C.gaugeStep.L r (actualExplicitGlobalMasterLocalRatioLabJan02 σ)
     (actualExplicitMasterLocalRatioUsedJan02 anchor σ ls) β
+
+
+/- Insert after actualExplicitMasterLocalRatioMayerJan02 in exact
+current master. Imports B7ActualOldOneUsedRatio432 and
+ActualOldOneUsedRatioHitFromActualGlobal432. Source-only.
+There is NO free F0 callback. x is literal sqrt original full ratio
+coefficient and d counts its literal endpoint occurrences. -/
+def actualExplicitMasterLocalRatioXJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):=
+  actualOldOneUsedRatioX432 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ)
+    C.gaugeStep.L r (actualExplicitGlobalMasterLocalRatioLabJan02 σ)
+    (actualExplicitMasterLocalRatioUsedJan02 anchor σ ls) β
+def actualExplicitMasterLocalRatioDJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):=
+  actualOldOneUsedRatioD432 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ)
+    (actualExplicitGlobalMasterLocalRatioLabJan02 σ)
+    (actualExplicitMasterLocalRatioUsedJan02 anchor σ ls)
+def actualExplicitMasterLocalRatioF0Jan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):=
+  actualOldOneUsedRatioF0432 (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ)
+    C.gaugeStep.L r (actualExplicitGlobalMasterLocalRatioLabJan02 σ)
+    (actualExplicitMasterLocalRatioUsedJan02 anchor σ ls) β
+
+-- Same original full selected physical Gram, source and midpoint roster,
+-- NOT inverse of the class's marginal. The raw/Z population affects Used only.
+local notation "ratioA" anchor σ=>actualExplicitGlobalMasterPhysicalChartJan02 anchor σ
+local notation "ratioGlobalPrice" anchor σ g=>
+  ratioPrice (fullSelectedGram (ratioA anchor σ).w (ratioA anchor σ).rows)
+    (actualOldReversePhysicalAllWindows432 (N:=N) C.gaugeStep.L r)
+    (fullSelectedSource (ratioA anchor σ).w (ratioA anchor σ).rows)
+    β (Real.sqrt y)⁻¹ (ratioA anchor σ).w.loc (globalLab g)
+
+theorem actualExplicitMasterLocalRatioXExactJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (g:actualExplicitGlobalMasterLocalRatiosJan02 σ):
+    actualExplicitMasterLocalRatioXJan02 anchor σ ls g=ratioGlobalPrice anchor σ g.val:=
+  actualOldOneUsedRatioPriceExact432 (ratioA anchor σ)
+    C.gaugeStep.L r (actualExplicitGlobalMasterLocalRatioLabJan02 σ)
+    (actualExplicitMasterLocalRatioUsedJan02 anchor σ ls) β g
+
+theorem actualExplicitMasterLocalRatioXSmallJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    {R:ℝ}(hR:R≤1)
+    (hr:∀i:Act,(∑g:γGlobal,if i∈ratioEndpoints (globalLab g)
+      then ratioGlobalPrice anchor σ g else 0)≤R)
+    (g:actualExplicitGlobalMasterLocalRatiosJan02 σ):
+    actualExplicitMasterLocalRatioXJan02 anchor σ ls g≤1:=by
+  classical
+  rw [actualExplicitMasterLocalRatioXExactJan02]
+  obtain ⟨i,hi⟩:∃i:Act,i∈ratioEndpoints (globalLab g.val):=by
+    cases h:globalLab g.val with
+    | linear i=>exact ⟨i,by simp [h,ratioEndpoints]⟩
+    | quadratic i j k l=>exact ⟨i,by simp [h,ratioEndpoints]⟩
+  have h1:ratioGlobalPrice anchor σ g.val≤
+      ∑q:γGlobal,if i∈ratioEndpoints (globalLab q)
+        then ratioGlobalPrice anchor σ q else 0:=by
+    rw [←if_pos hi]
+    exact Finset.single_le_sum (fun q _=>by split <;> positivity) (Finset.mem_univ g.val)
+  exact h1.trans ((hr i).trans hR)
+
+theorem actualExplicitMasterLocalRatioF0DataJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    {R Kc:ℝ}(hK:0<Kc)(hR:R≤1)(hReserve:32*R≤1/(2*Kc))
+    (hr:∀i:Act,(∑g:γGlobal,if i∈ratioEndpoints (globalLab g)
+      then ratioGlobalPrice anchor σ g else 0)≤R):
+    let A:=ratioA anchor σ
+    let F0:=actualExplicitMasterLocalRatioF0Jan02 anchor σ ls
+    let x:=actualExplicitMasterLocalRatioXJan02 anchor σ ls
+    let d:=actualExplicitMasterLocalRatioDJan02 anchor σ ls
+    (∀g z,0≤F0 g z)∧
+    (∀g z,‖actualExplicitMasterLocalRatioMayerJan02 anchor σ ls g z‖≤F0 g z)∧
+    (∀g i,0≤d g i)∧(∀g,0≤x g)∧
+    (∀g,∑i,d g i≤2)∧
+    (∀i,16*(∑g,d g i*x g)≤1/(2*Kc))∧
+    (∀g,Measurable (F0 g))∧
+    ∀g z,F0 g z≤x g*Real.exp (2*x g*(1+∑i,d g i*(z i)^2)):=by
+  classical
+  intro A F0 x d
+  let lab:=actualExplicitGlobalMasterLocalRatioLabJan02 σ
+  let hEnds:=actualExplicitMasterLocalRatioUsedJan02 anchor σ ls
+  have hx:∀g,0≤x g:=fun g=>by
+    dsimp [x,actualExplicitMasterLocalRatioXJan02,actualOldOneUsedRatioX432,ratioPrice]
+    positivity
+  have hd:∀g i,0≤d g i:=fun g i=>by
+    dsimp [d,actualExplicitMasterLocalRatioDJan02,actualOldOneUsedRatioD432,endpointMult]
+    positivity
+  have heq:∀g z,F0 g z=x g*Real.exp (2*x g*(1+∑i,d g i*(z i)^2)):=fun g z=>
+    actualOldOneUsedRatioF0_exact432 A C.gaugeStep.L r lab hEnds β g z
+  have hlocal:∀i:Act,(∑g:actualExplicitGlobalMasterLocalRatiosJan02 σ,
+      if i∈ratioEndpoints (lab g) then ratioGlobalPrice anchor σ g.val else 0)≤R:=by
+    intro i
+    change (∑g:actualExplicitGlobalMasterLocalRatiosJan02 σ,
+      if i∈ratioEndpoints (globalLab g.val) then ratioGlobalPrice anchor σ g.val else 0)≤R
+    calc
+      _=∑g∈actualExplicitGlobalMasterLocalRatiosJan02 σ,
+        if i∈ratioEndpoints (globalLab g) then ratioGlobalPrice anchor σ g else 0:=by
+          rw [Finset.sum_subtype _ (by simp) _]
+      _≤∑g:γGlobal,if i∈ratioEndpoints (globalLab g)
+        then ratioGlobalPrice anchor σ g else 0:=by
+          apply Finset.sum_le_sum_of_subset_of_nonneg (Finset.subset_univ _)
+          intro g _ _
+          split <;> positivity
+      _≤R:=hr i
+  refine ⟨fun g z=>by rw [heq]; exact mul_nonneg (hx g) (Real.exp_nonneg _),?_,
+    hd,hx,?_,?_,?_,fun g z=>(heq g z).le⟩
+  · exact actualOldOneUsedRatioPointwise432 A C.gaugeStep.L r lab hEnds β
+      (actualExplicitMasterLocalRatioXSmallJan02 anchor σ ls hR hr)
+  · exact actualOldOneUsedRatioEndpointMass432 A lab hEnds
+  · exact actualOldOneUsedRatioCoordinateSmallFromActualGlobal432 A C.gaugeStep.L r
+      lab hEnds β R Kc hReserve hlocal
+  · intro g
+    have h:(F0 g)=(fun z=>x g*Real.exp (2*x g*(1+∑i,d g i*(z i)^2))):=funext (heq g)
+    rw [h]
+    fun_prop
 
 
 /-- Exact selected numbered E and K roles after completing the
@@ -6445,8 +6560,8 @@ theorem actualExplicitMasterResolvedJointPriceJan02(anchor:Key)(σ:Signature)
     (Wcap:∀z,ActualExplicitMasterNinePriceReceiptJan02 anchor σ z (wp0 z))
     (dp:((Aσ anchor σ).used→ℝ)→ActualPostGraphKey DMn.shape→ℝ)
     (sp:((Aσ anchor σ).used→ℝ)→ActualClosedScalarKey SLMn.shape→ℝ)
-    (hd:∀z r,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤dp z r)
-    (hs:∀z r,‖(actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z r.1 r.1 r.2‖≤sp z r)
+    (hDgraph:∀z r,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤dp z r)
+    (hSL:∀z r,‖(actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z r.1 r.1 r.2‖≤sp z r)
     (hregion:∀j i z,‖(actualExplicitMasterClassRegionWordJan02 anchor σ j i z).term.1‖≤regionPrice j i)
     (hHard:∀e x,0≤χHard e x∧χHard e x≤1)
     (hInt:∀e x,0≤χInt e x∧χInt e x≤1)
@@ -6466,33 +6581,28 @@ theorem actualExplicitMasterResolvedJointPriceJan02(anchor:Key)(σ:Signature)
         (OV.rows z) OG.w OG.selected (OV.cur z) (OV.mean z) β OG.frozen OG.fsite
         (OV.sg z) OG.anchorsDe OG.anchorsTag OG.anchorsPr OG.kindPr
         (OV.detLog z) (OV.likelihood z) (OV.profile z) c v.t)
-    (F0:actualExplicitGlobalMasterLocalRatiosJan02 σ→((Aσ anchor σ).used→ℝ)→ℝ)
-    (hF0:∀g z,0≤F0 g z)
-    (hRatio:∀g z,‖actualExplicitMasterLocalRatioMayerJan02 anchor σ ls g z‖≤F0 g z)
     (C0:Matrix (Aσ anchor σ).used (Aσ anchor σ).used ℝ)
     (hQ:(actualHeldLocalPrecision (Aσ anchor σ).w (Aσ anchor σ).rows (Aσ anchor σ).used y).PosDef)
-    {Kc Dc ac Sc:ℝ}(hK:0<Kc)
+    {Kc ac Sc:ℝ}(hK:0<Kc)
     (hC:(β.re • actualHeldLocalPrecision (Aσ anchor σ).w (Aσ anchor σ).rows (Aσ anchor σ).used y)*C0=1)
     (hcap:(Kc • (1:Matrix (Aσ anchor σ).used (Aσ anchor σ).used ℝ)-C0).PosSemidef)
     (ha:0≤ac)(has:2*ac≤1/(2*Kc))
-    (d:actualExplicitGlobalMasterLocalRatiosJan02 σ→(Aσ anchor σ).used→ℝ)
-    (x:actualExplicitGlobalMasterLocalRatiosJan02 σ→ℝ)
-    (hd:∀g i,0≤d g i)(hx:∀g,0≤x g)
-    (hD:∀g,∑i,d g i≤Dc)(hsmall:∀i,16*(∑g,d g i*x g)≤1/(2*Kc))
-    (hmF:∀g,Measurable (F0 g))
-    (hFbound:∀g z,F0 g z≤x g*Real.exp (2*x g*(1+∑i,d g i*(z i)^2)))
+    {ratioRoot:ℝ}(hRootSmall:ratioRoot≤1)(hRatioReserve:32*ratioRoot≤1/(2*Kc))
+    (hRoot:∀i:Act,(∑g:γGlobal,if i∈ratioEndpoints (globalLab g)
+      then ratioGlobalPrice anchor σ g else 0)≤ratioRoot)
     (k:ℕ)(hSc:0≤Sc)
     (hScore:∀z,actualExplicitMasterLocalAssignedPositiveEnvelopeJan02 anchor σ ls wp0 dp sp χHard z out≤
       Sc*(1+∑i,(z i)^2)^k)
     (hf:Measurable (fun z=>actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
       (allClassMargins anchor σ ls) odd out z)):
+    let x:=actualExplicitMasterLocalRatioXJan02 anchor σ ls
     let A:=Aσ anchor σ
     let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
     let B:=(∏owner∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,
       Real.exp (-β.re*c*v.t^2*(nativeOwnerCount OG.sites OG.r owner:ℝ)/2))*
         actualExplicitMasterLocalBasePriceJan02 anchor σ ls vprice
     let price:=ENNReal.ofReal B*
-      (ENNReal.ofReal ((∏g,x g)^4*Real.exp ((8+16*Kc*Dc)*(∑g,x g))))^(1/4:ℝ)*
+      (ENNReal.ofReal ((∏g,x g)^4*Real.exp ((8+16*Kc*(2:ℝ))*(∑g,x g))))^(1/4:ℝ)*
       (ENNReal.ofReal (Real.exp ((2*ac*Kc*(3:ℝ)-ac*(δRare*standardScale/2)^2)*
         ((actualExplicitMasterRareLinkSetJan02 σ p).card:ℝ))))^(1/4:ℝ)*
       (ENNReal.ofReal (Sc^2*((2*k).factorial:ℝ)*
@@ -6505,6 +6615,11 @@ theorem actualExplicitMasterResolvedJointPriceJan02(anchor:Key)(σ:Signature)
       (allClassMargins anchor σ ls) odd out z‖*‖actualComplexDensity
         (actualHeldLocalPrecision A.w A.rows A.used y) β z‖)≤R0:=by
   classical
+  let F0:=actualExplicitMasterLocalRatioF0Jan02 anchor σ ls
+  let x:=actualExplicitMasterLocalRatioXJan02 anchor σ ls
+  let d:=actualExplicitMasterLocalRatioDJan02 anchor σ ls
+  obtain ⟨hF0,hRatio,hd,hx,hD,hsmall,hmF,hFbound⟩:=
+    actualExplicitMasterLocalRatioF0DataJan02 anchor σ ls hK hRootSmall hRatioReserve hRoot
   let A:=Aσ anchor σ
   let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
   let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
@@ -6523,7 +6638,7 @@ theorem actualExplicitMasterResolvedJointPriceJan02(anchor:Key)(σ:Signature)
       vprice hCurrent hprofile z
   have hB0:0≤B0:=(norm_nonneg (base 0)).trans (hb 0)
   have hsc:∀z,‖score z‖≤P0 z:=fun z=>
-    (actualExplicitMasterAssignedPriceBoundJan02 anchor σ ls wp0 Wcap dp sp hd hs hregion
+    (actualExplicitMasterAssignedPriceBoundJan02 anchor σ ls wp0 Wcap dp sp hDgraph hSL hregion
       χHard χInt hHard hInt (allClassMargins anchor σ ls) odd out z).trans (hScore z)
   have hrare:∀z,¬(∀j:actualExplicitMasterRareLinkSetJan02 σ p,
       (δRare*standardScale/2)^2≤∑a:Fin 3,(z (erare (j,a)))^2)→base z=0:=by
