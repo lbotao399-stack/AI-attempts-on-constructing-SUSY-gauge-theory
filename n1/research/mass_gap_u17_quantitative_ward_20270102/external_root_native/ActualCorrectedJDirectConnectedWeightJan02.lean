@@ -1,4 +1,5 @@
 import ActualExplicitSelectedScalarBankJan02
+import ActualOldStationaryScalarAveragedRJRead432
 
 /-! Actual J physical coefficient and finite label subtype unchanged.
 Fresh deterministic geometric price from the literal same signed
@@ -17,7 +18,7 @@ variable (gaugeHs:List ActualOrdinaryHistoryStep)(σ:ℝ)
 def actualCorrectedJDirectReadJan02(i j:Slot N)
     (k:(explicitJBank U keepJ cut stride a gaugeHs σ).Path i j):
     List (ActualStationaryLink N):=
-  explicitJReads U (fun e=>[e]) keepJ cut stride a gaugeHs σ i j k
+  actualOldScalarJHCompleteRead432 (fun e=>[e]) keepJ k.val
 
 def actualCorrectedJDirectLengthJan02(i j:Slot N)
     (k:(explicitJBank U keepJ cut stride a gaugeHs σ).Path i j):ℕ:=

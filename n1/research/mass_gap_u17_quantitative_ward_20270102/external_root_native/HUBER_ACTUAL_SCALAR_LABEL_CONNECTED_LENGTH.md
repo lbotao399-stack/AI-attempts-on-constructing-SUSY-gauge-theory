@@ -22,9 +22,15 @@ two keys. Their actual numerical evaluation takes two based transports
 starting at the *same* u, exactly actualStationaryBasedRoute N.val p.
 Thus the true direct geometry is a connected rooted pair, with D determined
 by the route lengths, including its stored Fourier displacement/winding.
-The original imported J weighting implementation is not tracked in this
-checkout; its literal exponent-to-length equality remains necessary for
-the existing positive-price estimate. The formula for the half Fourier
+The tracked ActualOldStationaryScalarMetric432 gives the exact J weight
+exp(a*stride*actualFirstStationaryUnitRootLength p.val.2.2.val), with
+the underlying RootLength declaration still unavailable in the tracked
+tree. Its equality/bound against the true two loop lengths is the remaining
+receipt. The direct query is actualOldScalarJHCompleteRead432 from
+ActualOldStationaryScalarAveragedRJRead432, rather than the untracked
+external actualStationaryUnitHRead decoder; the latter could include
+extra tests or omit actual reads. The original full external query and the
+exact direct numerical list must both be registered before graph. The formula for the half Fourier
 coefficient and the unit moment do not alone establish that equality.
 
 The old Iin label is exactly an R or a J label and carries its previous
@@ -67,7 +73,7 @@ H channel, not a separate spatial cutoff or independently summed field.
 If the recorded route is winding, use its literal signed length rather
 than replacing with a shortest route; the bound still holds.
 
-**Missing native receipts:** original actual J weight formula, native
+**Missing native receipts:** original actual J RootLength declaration matching the recorded weight formula, native
 complete based-read equality to actualStationaryBasedRoute read positions,
 the actual fixed Scl weight callback matching original literal ell and
 C3/C4 envelope above, and source-complete generated stationary arrays.
@@ -92,7 +98,7 @@ actual history, not an adjustment of an already selected law.
 
 A matching source candidate ActualCorrectedJDirectConnectedWeightJan02
 defines the actual J direct weight from its exact same physical
-signed unit-read decoder with singleton geometric-token callbacks.
+signed actualOldScalarJHCompleteRead432 decoder with singleton geometric-token callbacks.
 The complete numerical coefficient and Path subtype are unchanged
 definitionally. This is a prospective new geometric price for the fresh
 source, not a claim that the old hidden weight has this formula. The
