@@ -3,6 +3,7 @@ import ActualCorrectedFreshUnscaledGradesJan02
 import Mathlib.Analysis.Complex.Exponential
 import Mathlib.Analysis.SpecialFunctions.Log.Basic
 import Mathlib.Tactic.Nlinarith
+import Mathlib.Analysis.Calculus.Deriv.Shift
 
 /-! Exact original optional Haar ratio, genuinely small protected
 nonzero profile. Uses Mathlib Trigonometric.Bounds sin_ge_sub_cube
@@ -70,17 +71,49 @@ end XuGap
 namespace Step17Source.Occupied.Marked
 open XuGap
 noncomputable section
+/-- Exact evenness of the actual completed sinc squared ratio,
+including its original value at zero. -/
+theorem actualOwnerHaarSincRatioEvenJan02(r:ℝ):
+    actualOldOwnerHaarSincRatio432 (-r)=actualOldOwnerHaarSincRatio432 r:=by
+  by_cases hz:r=0
+  · simp [hz]
+  · simp [actualOldOwnerHaarSincRatio432,hz,Real.sin_neg]
+
+/-- Exact constant and linear vanishing of the original radial
+Haar log: the ratio is one at zero and its actual evenness
+forces the derivative to vanish. The higher smooth Taylor
+bounds still use the genuine protected analytic chart. -/
+theorem actualHaarRadialFlatZerosJan02(rad:ℝ):
+    actualOldShortTaylor432 (actualCorrectedHaarRadialEnergyJan02 rad) 0=0 ∧
+    actualOldShortTaylor432 (actualCorrectedHaarRadialEnergyJan02 rad) 1=0:=by
+  let f:=actualCorrectedHaarRadialEnergyJan02 rad
+  refine ⟨?_,?_⟩
+  · simp [actualOldShortTaylor432,actualCorrectedHaarRadialEnergyJan02,
+      actualOldOwnerHaarSincRatio432]
+  · have heven:(fun s:ℝ=>f (-s))=f:=by
+      funext s
+      simp [f,actualCorrectedHaarRadialEnergyJan02,neg_mul,
+        actualOwnerHaarSincRatioEvenJan02]
+    have h:=deriv_comp_neg f 0
+    rw [heven,neg_zero] at h
+    have h2:(2:ℂ)*deriv f 0=0:=by
+      calc
+        _=deriv f 0+deriv f 0:=by ring
+        _= -deriv f 0+deriv f 0:=congrArg (fun q:ℂ=>q+deriv f 0) h
+        _=0:=neg_add_cancel _
+    have hz:deriv f 0=0:=(mul_eq_zero.mp h2).resolve_left (by norm_num)
+    simpa [actualOldShortTaylor432,f] using hz
+
 /-- Exact original graded Haar endpoint, not a second profile
 or a second Mayer. The actual even analytic radial germ has the
 stated constant/linear zeros. The actual affine profile radius
 receipt supplies hr on the protected nonzero branch. -/
 theorem actualSharpHaarRadialMayerOnePriceJan02(rad outer R:ℝ)
     (hR:0≤R)(hs:2*R≤1)(hp:0≤outer∧outer≤1)(hrad:0≤rad)
-    (hr:outer≠0→rad≤2*R)
-    (h0:actualOldShortTaylor432 (actualCorrectedHaarRadialEnergyJan02 rad) 0=0)
-    (h1:actualOldShortTaylor432 (actualCorrectedHaarRadialEnergyJan02 rad) 1=0):
+    (hr:outer≠0→rad≤2*R):
     ‖actualCorrectedRadialUnscaledMayerJan02
       (actualCorrectedHaarRadialEnergyJan02 rad) outer 1‖≤min 1 (4*R^2/3):=by
+  obtain ⟨h0,h1⟩:=actualHaarRadialFlatZerosJan02 rad
   rw [actualCorrectedRadialUnscaledMayerOneJan02 _ outer h0 h1]
   split
   · simp only [norm_zero]
