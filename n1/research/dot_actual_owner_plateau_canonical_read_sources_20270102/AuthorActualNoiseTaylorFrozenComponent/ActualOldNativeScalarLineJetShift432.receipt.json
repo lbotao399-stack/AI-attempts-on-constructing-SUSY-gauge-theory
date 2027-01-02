@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas": "eff3b11f47067f3abe02b36030257977b8d7fea5aa29be0dccd0b6e9fc35281e",
+    "Step05ActualNativeLocalOccurrencePullback432": "00a3e225b71c03b74c27234befca1447e98330acea79cea7cfdf893a7cfd7ac3"
+  },
+  "exit": 0,
+  "logSHA256": "440230bf935b459bae922a2d329fbfd2ce76c0f281e6f1c0a7eb9c61536686e9",
+  "module": "ActualOldNativeScalarLineJetShift432",
+  "objectSHA256": "8b96ccfb026bd7720a6eccfafce7865786f20b14f3ac1d07364b71abad458843",
+  "sourceSHA256": "e43c2c23a955584f4430ce9b5b03d669efd60a3b5239ec0c859b7e642b2c26c0",
+  "wallSeconds": 7.251201033999678
+}

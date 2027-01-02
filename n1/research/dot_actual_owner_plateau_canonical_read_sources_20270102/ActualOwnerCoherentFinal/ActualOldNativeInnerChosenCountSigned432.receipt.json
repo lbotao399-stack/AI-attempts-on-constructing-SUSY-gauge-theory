@@ -1,0 +1,17 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualInnerChosenSeedCount432": "70b089222224434641a6c5b6e808dba8c5d5cfaba1e8800444465bd84780ddd5",
+    "ActualOldNativeCanonicalHeldInstalledOwnerComplex432": "5166854db6de7dc23aa45c53482556e662cd2974b1bb75b5836549c8e4878421",
+    "ActualOldNativeInnerChosenFinePrice432": "54d5c5e72bfa8fbb0aac4648d14081a0a6cbba7716d0e6e887282ed0e229a521",
+    "ActualOldNativeInnerChosenNoisePrice432": "d684edccacdc507f485a1fd798c01354fa1a129785f69fb4c8c280a049946bba",
+    "ActualOldNativeInstalledOwnerProfile432": "6e0d38d30499f5a709e7b04d8a5704609af33f7b6380ca9f9d38297d238adbf2",
+    "ActualOldNativeSignedOwnerAnchorIncidence432": "6adeaeae36ed5c15412e075c4120e0bd1116a59e9dd1b4db0788020583bb7c13"
+  },
+  "exit": 0,
+  "logSHA256": "3250d507f9e4fe0da3f3f40e58a8723c4b347bb9710dbbb0236f29ff6727f113",
+  "module": "ActualOldNativeInnerChosenCountSigned432",
+  "objectSHA256": "b7ec0d73adef9ef24cb0e9baa3fd14071a7a52e7118557a35e15d8f5655383c9",
+  "sourceSHA256": "54e939c348ff81257ed52437991a5837e0de5486026ddf06160b6ead0a46bff3",
+  "wallSeconds": 69.24871055300173
+}

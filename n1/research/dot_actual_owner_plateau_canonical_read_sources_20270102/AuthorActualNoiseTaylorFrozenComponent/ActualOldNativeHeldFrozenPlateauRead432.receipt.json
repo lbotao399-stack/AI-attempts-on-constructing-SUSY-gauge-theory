@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeFrozenPlateauPhysicalExp432": "fd445d526338639e556e148351b958ea210e8af1228bd8c5ca4e56ee31230bf9",
+    "ActualOldNativeHeldTreeOneUnified432": "7fb37423ec85eb0d34e6ea565569ea292442e868ce33dcbdcf399778d65998c3",
+    "ActualOldNativeSameDirectionInsertionAdd432": "46984ee88bf9eab0d77e89ea82ba745082b05e114094ab993e7d452544c8b43a"
+  },
+  "exit": 0,
+  "logSHA256": "721627c5ceddd72119078b3c4b8c91c23702c3943939dd5357da52a673c7acad",
+  "module": "ActualOldNativeHeldFrozenPlateauRead432",
+  "objectSHA256": "e4a2f9bbf9f49cf060eeda790174c35e0d6cd7dab3546651d26ccc4c1bec666c",
+  "sourceSHA256": "3af6905d19c353ef03890f2d5283fa7e2348c44062ecc3496b595d385e24d9c5",
+  "wallSeconds": 7.145052567007951
+}
