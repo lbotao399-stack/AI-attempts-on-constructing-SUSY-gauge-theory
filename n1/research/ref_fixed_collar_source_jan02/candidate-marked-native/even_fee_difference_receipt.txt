@@ -1,0 +1,1 @@
+100 exact degree factors; 1900 exact telescopes, source and root-product checks PASS
