@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.rawTopNativePhysicalGenericCellWindow432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativePhysicalGenericCellWindowAnchor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativePhysicalGenericCellWindowOutsideFar432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

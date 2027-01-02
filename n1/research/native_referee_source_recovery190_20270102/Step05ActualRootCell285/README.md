@@ -1,0 +1,1 @@
+B1 independently ACCEPT actual full cubic/quartic physical root cell equivalence, both genuine signed fine and prior root center and noise root anchor, four named standard3. This source/log recovered byte-identically against original verified hashes from pre-reset native replay. Not a new replay.
