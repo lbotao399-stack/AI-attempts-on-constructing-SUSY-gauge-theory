@@ -176,5 +176,98 @@ $\varepsilon\,\mathrm{meshSmallness}(i)$ at level $i+1$ eventually.
 factor by one everywhere and by $x^{-m}$ outside the collar, eventually
 for each fixed $m$. The packet argument avoids summing this latter bound
 over the volume. Small activities per site are consistent with separation
-of the full microscopic laws. The remaining comparison must control
-fermionic insertions and the propagation of connected responses.
+of the full microscopic laws. The next step is to insert these activities into the fermion algebra.
+
+## The fermionic launch
+
+The gauge decomposition above has to be evaluated in the finite
+fermion algebra. In [PriceJoined](PriceJoined.lean), the regular field
+`priceInk` is scalar in this algebra. It sums the signed faces with the
+same native anchor and support. The sign changes because `exponentL`
+adds the correction. [PriceScalar](PriceScalar.lean) and
+[PriceStack](PriceStack.lean) bound all mixed directional derivatives
+at each address. The empty fermion coefficient has zero Hessian at
+one. Every nonempty coefficient vanishes.
+
+The forced budget uses one address for each possible anchor in the
+flag component. With inventory $Y$, each term receives the fraction
+$1/|Y|$. The remaining sites in the support are tested by the clamp.
+[PriceLocal](PriceLocal.lean) and [PriceFrozen](PriceFrozen.lean)
+locate every link read by the weight and every test of the flags. The
+allowed increment fixes those links, so all positive orders of the
+forced derivative vanish. [PriceChoices](PriceChoices.lean) expands
+the product of the sums over anchors into the native disjoint family
+sum. The proof includes empty inventories of flags and zero packet
+weights. It does not order the sites to choose a preferred anchor.
+
+For any fixed smooth regulator supported inside the identity radius
+of the smoothing map, `price_physical` gives the following equality
+for each tame Grassmann insertion $O$ at a regular wall. Write $A$
+for `priceLaunch` and $c=(\exp(b-d)w(1))^{\#\text{faces}}$. Then
+
+$$
+c\,\mathrm{orbitValue}\bigl(\mathrm{priceMark}(O,\mathrm{denZ}(A))\bigr)
+=\frac{\mathrm{latticeIntegral}(b-d,w,O)}{\mathrm{massIntegral}}.
+$$
+
+On the support of the weight, the flags at the smoothing radius
+vanish and the gluino reads the original links. The running flags
+may still be nonempty. On the zero set of the weight both weighted
+vectors are zero. The exceptional set for the running wall is null
+by `Rue.IsleB`. Inserting $1$ gives the undivided partition identity
+and a nonzero finite-volume denominator. Dividing the two integrals
+cancels both constants. This gives no cutoff-uniform lower bound for
+the compensated partition.
+
+## What survives a common sequence of block steps
+
+For a fixed history of the sharp law, `priceDown` applies its linear
+block steps to the original smooth marked vector. The smooth coupling
+is a free real parameter. At every retained level, `priceDown_reading`
+preserves the undivided integral and bounds the total variation of the
+scalar contraction by its initial value. In the vacuum the initial
+bound equals the real part of the integral. Equality after descent
+forces the scalar density to be nonnegative almost everywhere.
+Consequently the normalized projected gauge laws of both theories
+have a common subsequence for all continuous gauge tests at fixed
+retained levels and all periods in a countable list.
+
+This argument allows different limit laws. It leaves open the
+comparison of the effective actions at matched physical coupling
+and the bounds for renormalized insertions whose support or norm
+varies with depth.
+
+## Sign and size of the shift
+
+The shift is unique. Subtract the two log estimates in
+`matchedShift` at a group element with $s=\|1-g\|^2>0$. They give
+$|d-d'|\le 2(C+C')s$ for all sufficiently small $s$.
+Each such $s$ is realized on the group.
+
+A plateau around one gives $d=0$. The equality of the original bare
+couplings in `price_fixed` uses this auxiliary choice. **The
+positive-type cutoff prescribed in the article requires a nonzero
+shift.** The general results `price_all_small`, `price_physical`
+and `priceDown_reading` allow it.
+
+Indeed, for $u(g)=w(g)/w(1)$ the three-point quadratic form on
+$(g^{-1},1,g)$ with coefficients $(1,-2,1)$ yields
+$$
+1-u(g^2)\le 4(1-u(g)).
+$$
+On the one-parameter subgroup $g(t)$ in `arc`, let $w(g(t))=0$.
+Iteration, $1-u\le -\log u$ near the identity and
+$\|1-g(x)\|^2=2-2\cos x\le x^2$ give, for large $n$,
+$$
+1\le 4^n(1-u(g(t/2^n)))
+\le \left(\frac{\max(d,0)}{2}+C(t/2^n)^2\right)t^2.
+$$
+Thus $2\le dt^2$. At $t=\pi/1000$ the chord is at least
+$2/1000$, so the support bound of `IsCutoff` implies
+$$
+d\ge 2{,}000{,}000/\pi^2.
+$$
+This uses only the three-point real test. For the normalized Haar
+autocorrelation, the same bound holds whenever a matched shift exists.
+The smooth extension of its trace profile at two, discussed in
+[PositiveCutoff.md](PositiveCutoff.md), remains separate.

@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "BroadCriterion", "FlatCircle", "HiddenFlow", "MeshLocal", "HiddenCompare", "CoreMonth", "PriceMonth", "PriceSchedule", "SharpSites"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "BroadCriterion", "FlatCircle", "HiddenFlow", "MeshLocal", "HiddenCompare", "CoreMonth", "PriceMonth", "PriceSchedule", "PriceJoined", "SharpSites"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -251,7 +251,35 @@ AUDIT = {
        priceAttach_registry pricePackets_occurrence pricePackets_gas price_cash_shift
        pricePackets_money pricePackets_bound price_join price_eval price_sheet_eval
        price_hard_eval price_valid_mono price_hard_valid pricePackets_valid price_schedule
-       sharpLaw_sigmaMoment_sites sharpLaw_mass_ratio_sites
+       priceChoices priceScalar_hollow priceScalar_crumb priceScalar_paint priceScalar_press
+       price_inspected_subset price_inspected_region price_openG_agrees pricePackets_reads
+       pricePackets_local pricePackets_local_live pricePackets_frozen price_flag_subset
+       price_skin_inspected price_owed_local price_charge_local priceLive_local
+       priceLive_gauge priceLive_meas priceLive_protect priceLive_bound priceStack
+       priceBundle numbE_priceInk exponentL_priceInk priceInk_scalar priceInk_pane
+       priceInk_theme priceInk_hessian priceInk_standard priceCorrection_polar priceHub_move
+       priceInk_sym priceInk_paint priceInk_incX priceScalar_force priceRail_frozen
+       priceRail_press priceFare_card priceFare_sum price_inventory_iff priceInk_cost
+       price_inc_small price_due_echo price_charge_polar priceAttach_polar
+       price_sweep_inverse priceEligible_move priceLive_sym priceRail_sym priceFuel_sym
+       priceFuel_dark priceChart_card priceAnchor_open priceAnchor_value priceAnchor_sum
+       priceAnchor_sum_filter priceScalar_algebra priceScalar_exp price_clamp_zero
+       price_fuel_parts price_fueled price_board price_pocket_unmasked price_pocket_placed
+       price_solvent_cubic price_solvent_quartic price_solvent_principal price_solvent
+       priceTank priceLaunch_betaL priceLaunch_board price_denZ price_denZ_wilson
+       priceInk_vacuum price_covered price_all_small price_support_flat price_support
+       price_gram_le_one price_support_gram matchedShift_unique matchedShift_existsUnique
+       matchedShift_flat matchedShift_eq_zero price_support_zero price_weight_no_flags
+       price_roof_identity price_unsmoothed price_denZ_unsmoothed price_read_port
+       price_fleet_ae price_fleet_congr price_recovery_ae priceMark_one price_mark_ae
+       price_mark_integral price_vacuum_integral price_mark_expectation price_physical
+       price_fixed priceRaw_bare priceMark_raw_eq priceMark_raw_envelope priceRaw_envelope
+       pricePhase_press pricePhase_dark pricePhase_paid matchedShift_arc_lower
+       matchedShift_small_lower matchedShift_lower matchedShift_pos matchedShift_obstruction
+       matchedShift_haarGram_lower price_sea_vacuum_norm priceDown_top priceDown_step
+       price_initial_reading priceDown_reading priceDown_expectation priceDown_vacuum_norm
+       priceDown_probability price_joint_limit sharpLaw_sigmaMoment_sites
+       sharpLaw_mass_ratio_sites
        thermal_intertwining thermal_fock_data thermal_amplitude thermal_kernel
        thermal_reading_eq thermal_plane_restrict thermal_plane_compression
        thermal_plane_line thermal_plane_supported thermal_plane_square thermal_plane_root

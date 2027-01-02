@@ -315,7 +315,13 @@ left derivatives of the healthy-face correction in the same comparison.
 [PriceSchedule.lean](PriceSchedule.lean) gives a gauge activity
 representation valid on either side of the wall. Both per-site activity
 budgets are arbitrarily small compared with the preceding mesh allowance
-at late levels. Coupled source estimates and propagation remain open.
+at late levels. [PriceJoined.lean](PriceJoined.lean) supplies the two
+native fermion activity bounds, the undivided integral with every tame
+insertion, and propagation by the same linear kernels. The smooth and
+sharp projected gauge laws have a joint subsequence. A positive-type
+cutoff forces a strictly positive shift. Comparing the two nonlinear
+flows and controlling local insertions uniformly remain open. See
+[Matched.md](Matched.md) for the exact normalizations and hypotheses.
 
 ## Replay
 
@@ -335,6 +341,8 @@ lake build YM.CF.Fock.Salary YM.CF.Sedge.Craft YM.CF.Sedge.Pause YM.CF.Lattice.R
 lake build YM.CF.Spire.Elys YM.CF.Brace.Quartz YM.CF.Mir.Border
 lake build YM.CF.Spire.City YM.CF.Tap.Gamin YM.CF.Skye.Snap YM.RG.Block
 lake build YM.CF.Scree.Locus YM.CF.Skye.Pine YM.RG.Masks
+lake build YM.CF.Taxi.Boot YM.CF.Rue.River YM.CF.Prism.Pecu YM.CF.Reef.Aqua YM.CF.Vale.Honor
+lake build Mathlib.Algebra.BigOperators.Ring.Finset Mathlib.Data.Fintype.Powerset Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 lake build Mathlib.Algebra.BigOperators.NatAntidiagonal Mathlib.Algebra.Polynomial.BigOperators Mathlib.Algebra.Polynomial.Degree.Lemmas
 lake build Mathlib.Analysis.SpecialFunctions.Complex.Log
 lake build Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension YM.RG.Push
