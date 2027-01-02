@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativePhysicalLiftLen432",
+  "sourceSHA256": "59f767dcdda8ca2f71d9ec95c7c679afe1d50c8de3ca95dc1bc0eb09940b8f85",
+  "logSHA256": "daaa75b875785f69d1c16dd025841c884bf706e2c08723c4a061e587a54c39d1",
+  "objectSHA256": "fae677832655764df7c0e0b9480695837462dde75c48fea44db379e1b465fe74",
+  "directImportObjects": {
+    "ActualNativePhysicalPathReach432": "ae8976c9fc49b5b5e0bfcd4fb6e9fde53eb0966639147285bf7c4ddccf40b25e",
+    "ActualOldNativeBandLiftLength432": "69723dc33a2f09947ac420c13f94274239c2da8ebaf3071d9d06178e352ec5a8"
+  },
+  "exit": 0,
+  "wallSeconds": 82.15927550199922
+}
