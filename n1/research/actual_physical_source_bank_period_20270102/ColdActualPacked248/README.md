@@ -1,0 +1,1 @@
+Exact finite entire Gaussian under same native anti-reader: literal CAR quadratic mass form, every power and finite sum transported with scalar star(r) and conjugation of all coefficients exactly once. Actual real J/lower support, no missing exterior degrees or phase. Strict EXIT0 three std3. Original physical mass basis/source rebind follows.

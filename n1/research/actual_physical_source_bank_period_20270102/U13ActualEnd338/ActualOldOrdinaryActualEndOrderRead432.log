@@ -1,0 +1,22 @@
+ActualOldOrdinaryActualEndOrderRead432.lean:64:71: warning: This simp argument is unused:
+  neg_add
+
+Hint: Omit it from the simp argument list.
+  simp [actualOldOrdinaryActualEndDisplacement432,n̵e̵g̵_̵a̵d̵d̵,̵ ̲sub_eq_add_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryActualEndOrderRead432.lean:64:95: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ActualOldOrdinaryActualEndOrderRead432.lean:64:107: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryActualEndCoefficientRealizes432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryActualEndOrderReadRealizes432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryActualEndDisplacementLength432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

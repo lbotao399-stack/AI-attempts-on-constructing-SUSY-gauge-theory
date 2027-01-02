@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAffineSignedT0Path432": "c5f458de8a192e715519ac02f2460ac91761b574fd666b2793a69621c948e7a2",
+    "ActualOldNativeLiteralT0RawGeometry432": "07803da1a3a6e3af28474f7c641941474a8c18ab6e96f66f370945908e5ce8b8",
+    "ActualOldNativeRawGaugeGeometry432": "377a03d56826e3e1a3b2082a23f17e47865daa95ee3d144e9299dbf438a0f3ec",
+    "ActualOldNativeSignedFineCenter432": "2f0f3d0a126915daedec4893f27135b05a2408c753e4b80938df9e24ae263aad"
+  },
+  "exit": 0,
+  "logSHA256": "8efd7dee0dbb1118bea9a3355fe597a603bf90527689a395be55e7f830e43622",
+  "module": "ActualOldNativeAffineSignedT0Site432",
+  "objectSHA256": "b88bbb6bda2b555edba17845b3775b98c67b4b63e29ebb6315862080ca24158d",
+  "sourceSHA256": "082f62515ffc726c73d90c6168e037cf8ec425f05eb0e7e35da8d11f7a53e056",
+  "wallSeconds": 10.868450702997507
+}

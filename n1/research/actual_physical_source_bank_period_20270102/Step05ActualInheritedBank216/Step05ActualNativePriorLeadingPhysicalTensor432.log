@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.rawTopNativePriorLeadingLeafTensorEqPolar432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeC3PriorLeadingTensorAbsent432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeC4PriorLeadingTensorAbsent432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

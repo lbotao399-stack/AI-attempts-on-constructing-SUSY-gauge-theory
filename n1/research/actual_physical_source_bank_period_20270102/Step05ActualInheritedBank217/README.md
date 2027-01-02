@@ -1,0 +1,1 @@
+Generic exact dependent heterogeneous product with one selected pinned numbered factor (transport in dependent roster, no collapsed occurrences), and finite linear tensor combination root/pin cap using ∑|c|B, literal nonnegative weights and finite sums, no root count. Strict Lean4.32 trust0 EXIT0 std3, B1 independent exact ACCEPT. Physical constituent estimates remain explicit.

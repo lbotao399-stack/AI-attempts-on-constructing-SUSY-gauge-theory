@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAnnularFineDirectionalDerivative432": "3f05c5068afa7b2eb9a2e937a151124174bbaf02f73ce8d568df8ae8d38c6569",
+    "ActualOldNativeAnnularTaylorFromActualC2Jet432": "c670237d531943b4d3e91e2598ed9ba0765d77fba5ca0353339b283c3282f14b",
+    "ActualOldNativeSameDirectionInsertionAdd432": "46984ee88bf9eab0d77e89ea82ba745082b05e114094ab993e7d452544c8b43a",
+    "ActualOldNativeScalarLineJetShift432": "8b96ccfb026bd7720a6eccfafce7865786f20b14f3ac1d07364b71abad458843",
+    "Step05ActualNativeInsertedPathUniformOrder432": "543562e457b6ced3c2a9e6d76ec36ed330a297426be4a73244e1bcfea3493a2a"
+  },
+  "exit": 0,
+  "logSHA256": "016b63d73ae6ab706851f526dc4da37e84c078bcf88e23a3fcad29842532b1e4",
+  "module": "ActualOldNativeAnnularFineArcJet432",
+  "objectSHA256": "028e73849f3f321b857b22e446cac0958320d567718a95c29874acfd46373e1e",
+  "sourceSHA256": "af9d4058defc7c6123d6be64e5352be63208e3d6b78a5246f86608fc051d8a65",
+  "wallSeconds": 11.923375725993537
+}

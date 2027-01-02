@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAnnularRowVariation432": "c10a90efaf495a641c7d0fe5e94ca363b088d4f46130ed02d32dc6e3d7dec57f",
+    "ActualOldNativeSameContourScaledWeighted432": "28628e2c1405eaef72f6a1f7aa2765692642ad0ac613f99d1b5cf1ff2164322d",
+    "ActualOldNativeSameDirectionInsertionAdd432": "46984ee88bf9eab0d77e89ea82ba745082b05e114094ab993e7d452544c8b43a"
+  },
+  "exit": 0,
+  "logSHA256": "490720caeaa97626373fea66b5bea9114be02a6e1399aed415189db3201ea9be",
+  "module": "ActualOldNativeAnnularSameContourVariation432",
+  "objectSHA256": "cc8e3a963765590497e2b75b2ecc631a5f7493d6f1c4969ac0f442724c1adee2",
+  "sourceSHA256": "6a41e89082c0e31b1258f2bc5015af2143c3c5175594b65c13e41297d4e7b307",
+  "wallSeconds": 12.140478075001738
+}

@@ -1,0 +1,15 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeFrozenPlateauComponentPrice432": "770b3ee84752b25cba5d440a3452b449a6134bd62f4c1102d0fa73e864820bda",
+    "ActualOldNativeFrozenPlateauPhysicalExp432": "fd445d526338639e556e148351b958ea210e8af1228bd8c5ca4e56ee31230bf9",
+    "ActualOldNativeHeldFrozenPlateauRead432": "e4a2f9bbf9f49cf060eeda790174c35e0d6cd7dab3546651d26ccc4c1bec666c",
+    "ActualOldNativeHeldTreeOneUnified432": "7fb37423ec85eb0d34e6ea565569ea292442e868ce33dcbdcf399778d65998c3",
+    "ActualOldNativeSameDirectionInsertionAdd432": "46984ee88bf9eab0d77e89ea82ba745082b05e114094ab993e7d452544c8b43a"
+  },
+  "exit": 0,
+  "logSHA256": "d8b899771103d3c01a741660a8d31f501b08eed75d45f597a73d85dc2b2186b8",
+  "module": "ActualOldNativeHeldFrozenLocalComponentPrice432",
+  "objectSHA256": "cbc75183661a42cc7ef7ee9e0005cd5c8da7dca10fff97a30f9c3b66c3df0b48",
+  "sourceSHA256": "ede273664084d35533f568d8a248abfb6aa5148fe7a288b7aea8f766977e6d20",
+  "wallSeconds": 9.905165261006914
+}
