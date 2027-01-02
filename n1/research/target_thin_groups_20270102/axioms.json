@@ -1,0 +1,572 @@
+{
+  "TargetThinGroups.stretch": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.dominates": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.scalar_decay": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.screen": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.load": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.stretch_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.screen_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.screen_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.screen_anti": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.groups": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.load_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.pay": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.cross_scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.reserve": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.reserve_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.ordinary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.ordinary_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.ordinary_pay": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.screen_pay": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.fall": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.rise": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.fall_in": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.rise_fall": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.thin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.thin_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.one_group": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.expression": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.guard": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.nonlin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.multiple": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.multiple_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.late": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.eventually_late": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.backward": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.inputs": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.run": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.spectator": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.radius": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.spectator_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.radius_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.schedule": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.transport": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.scalar_weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.prepared": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.eventually_prepared": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.bill": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.bill_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.bill_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.inverse_tail": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.scales_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.thin_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.entry": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.increment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.increment_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.drift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.drift_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.balance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.cap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.account": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.pay_account": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.eligible": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.eligible_late": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.absorb": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.source_envelope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.unit_load": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.uniform_step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.uniform_increment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.varying": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.normalize": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.varying_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.normalize_sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.allocation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.normalize_account": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.charged": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.discharge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.tuned": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.eventually_eight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.enough": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.weighted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.to_expansion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.estimate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.logPrice": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.slope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.price_derivative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.slope_le": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.eventually_slope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.price_increase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.price_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.price_before": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.price_across": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.controls": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.small_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.control": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.ratio_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.ratio_order": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.slowRatio": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.ratio_tail": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.raw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.supply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.spaced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.spacing_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.spacing_large": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.spacing_mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.centered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.displacement": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.centered_growth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.regular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.regular_tail": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.relative": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.initial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.allocate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetThinGroups.on_schedule": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

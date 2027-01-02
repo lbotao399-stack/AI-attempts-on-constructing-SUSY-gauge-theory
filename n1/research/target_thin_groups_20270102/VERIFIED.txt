@@ -1,0 +1,71 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T09:46:47+08:00
+Input commit {BASE_PIN}
+Formal assembly 42f7a7c53f36b457914ee117de7a1a465633b998
+1524 upstream sources and verified object files, all direct dependency lists checked
+46 new modules, 1 import and query file, two separate output directories
+77 theorems and 37 definitions
+114 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 339a684239aee803df0c66a66c577935cf84349d21a8f7b4e0bf51e3c58a0b89
+7cbfdb1460e030c7b0ce3059b98e623838207a7be75bdffe409d307ed1c7a0ba MODULES.sha256
+9e70a61f0796f8dd8af1ec3e965271439a0daa4d7f92ea5e3b79b5d8ea17114a declarations.tsv
+2c5040c3ad1112618d5b68c08bdd7a27c58b04ec6acb5181eaa2252e8ca9408c upstream.tsv
+06a231c77f9dfb765d541e79f2e504f7d53a9d62c8fac4c3422898318a7012b9 outputs.sha256
+e5e327ba354f6509a3d3ac2ec00b78c72135084b04044680d9fecde857142cc0 upstream-objects.sha256
+e7eb014e8b9ef7f4ade8e9f57ef540d528439716a00e0d7640879a0ae183c69b axioms.json
+83b2e7abcf38f657777a1bba5ef209dae8a59b8dc8d46d1d2ad87c7bcec3f363 verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetThinGroups/Dominance 2027-01-02T09:46:52+08:00
+ok TargetThinGroups/Multiplicity 2027-01-02T09:46:55+08:00
+ok TargetThinGroups/GroupLoss 2027-01-02T09:46:58+08:00
+ok TargetThinGroups/Start 2027-01-02T09:47:01+08:00
+ok TargetThinGroups/Follower 2027-01-02T09:47:04+08:00
+ok TargetThinGroups/Scales 2027-01-02T09:47:07+08:00
+ok TargetThinGroups/Thin 2027-01-02T09:47:10+08:00
+ok TargetThinGroups/Budget 2027-01-02T09:47:14+08:00
+ok TargetThinGroups/Nonlinear 2027-01-02T09:47:17+08:00
+ok TargetThinGroups/Multiple 2027-01-02T09:47:20+08:00
+ok TargetThinGroups/Late 2027-01-02T09:47:23+08:00
+ok TargetThinGroups/Backward 2027-01-02T09:47:26+08:00
+ok TargetThinGroups/Finite 2027-01-02T09:47:29+08:00
+ok TargetThinGroups/Radii 2027-01-02T09:47:33+08:00
+ok TargetThinGroups/Schedule 2027-01-02T09:47:36+08:00
+ok TargetThinGroups/ScalarWeight 2027-01-02T09:47:39+08:00
+ok TargetThinGroups/ScalarLate 2027-01-02T09:47:42+08:00
+ok TargetThinGroups/Bill 2027-01-02T09:47:45+08:00
+ok TargetThinGroups/Tail 2027-01-02T09:47:48+08:00
+ok TargetThinGroups/AllScales 2027-01-02T09:47:51+08:00
+ok TargetThinGroups/Entry 2027-01-02T09:47:55+08:00
+ok TargetThinGroups/Drift 2027-01-02T09:47:58+08:00
+ok TargetThinGroups/DriftBound 2027-01-02T09:48:02+08:00
+ok TargetThinGroups/Balance 2027-01-02T09:48:05+08:00
+ok TargetThinGroups/Account 2027-01-02T09:48:08+08:00
+ok TargetThinGroups/Absorb 2027-01-02T09:48:11+08:00
+ok TargetThinGroups/Envelope 2027-01-02T09:48:14+08:00
+ok TargetThinGroups/UniformStep 2027-01-02T09:48:17+08:00
+ok TargetThinGroups/Varying 2027-01-02T09:48:20+08:00
+ok TargetThinGroups/Allocation 2027-01-02T09:48:23+08:00
+ok TargetThinGroups/PerRoot 2027-01-02T09:48:26+08:00
+ok TargetThinGroups/Price 2027-01-02T09:48:29+08:00
+ok TargetThinGroups/Weighted 2027-01-02T09:48:32+08:00
+ok TargetThinGroups/Estimate 2027-01-02T09:48:36+08:00
+ok TargetThinGroups/LogPrice 2027-01-02T09:48:39+08:00
+ok TargetThinGroups/SmallSlope 2027-01-02T09:48:42+08:00
+ok TargetThinGroups/LogRatio 2027-01-02T09:48:45+08:00
+ok TargetThinGroups/Control 2027-01-02T09:48:48+08:00
+ok TargetThinGroups/Ratio 2027-01-02T09:48:51+08:00
+ok TargetThinGroups/Index 2027-01-02T09:48:54+08:00
+ok TargetThinGroups/Supply 2027-01-02T09:48:57+08:00
+ok TargetThinGroups/Spacing 2027-01-02T09:49:00+08:00
+ok TargetThinGroups/Center 2027-01-02T09:49:03+08:00
+ok TargetThinGroups/Ready 2027-01-02T09:49:06+08:00
+ok TargetThinGroups/Attach 2027-01-02T09:49:09+08:00
+ok TargetThinGroups/Root 2027-01-02T09:49:12+08:00
+ok CheckThinGroups 2027-01-02T09:49:15+08:00
+byte-exact
+Cold verification finished 2027-01-02T09:49:17+08:00
+Independent process, leanchecker -v --fresh CheckThinGroups
+replaying CheckThinGroups with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 22:02.85
+Maximum resident set size (kbytes): 8929992
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T10:08:23+08:00
