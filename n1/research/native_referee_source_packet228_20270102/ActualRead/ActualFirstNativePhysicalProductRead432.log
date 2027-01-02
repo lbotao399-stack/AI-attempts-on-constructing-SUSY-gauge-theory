@@ -1,0 +1,12 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualFirstNativePhysicalProductRead432.lean:46:47: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.Marked.actualFirstNativePhysicalProductRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstNativePhysicalProductReadShape432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstNativePhysicalResidualRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
