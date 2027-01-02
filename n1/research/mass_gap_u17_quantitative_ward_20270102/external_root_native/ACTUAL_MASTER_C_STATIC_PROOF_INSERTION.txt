@@ -1,0 +1,46 @@
+-- Insert after C class worker, with ActualCorrectedCurrentMayerDispatchBoundsJan02.
+theorem actualExplicitMasterCClassStaticPriceBoundJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ)(q:O)(c0:CKey)
+    (hc:CkeyOfOptional q.val=some c0)
+    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈σ.members)
+    (χhard:Link N.val→ℝ→ℝ)(z:(Aσ anchor σ).used→ℝ)
+    (χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (hHard:∀e x,0≤χhard e x∧χhard e x≤1)(hOut:∀x,0≤χout x∧χout x≤1)
+    (hBased:∀(U:Paper.GaugeField N) x p c,‖actualStationaryBasedValue U x p c‖≤2):
+    ‖actualExplicitMasterCClassMayerJan02 anchor σ p hp q c0 hc hk χhard z χout CL dout‖≤
+      actualCurrentCompactMayerPriceJan02
+        (‖(match c0 with | .inl _=>1 | .inr _=>β)‖*actualCompactCUnitPriceJan02 (Crecord c0)):=by
+  let A:=Aσ anchor σ
+  let G:=actualExplicitMasterCClassGuardJan02 anchor σ p hp q c0 hc hk
+  let good:=actualCRawGood A G v.t () z
+  let hard:=actualCRawHard A G χhard () z
+  let U:=actualNativeFieldToPaper N C.cutF (A.rawNative z)
+  let pref:ℂ:=match c0 with | .inl _=>1 | .inr _=>β
+  let R:=Crecord c0
+  have hh:=actualCRawHardBounds A G χhard () z hHard
+  have hu:=actualCompactCUnitBoundJan02 R U (hBased U)
+  by_cases hs:Cshort c0
+  · unfold actualExplicitMasterCClassMayerJan02
+    rw [if_pos hs]
+    let args:=actualCFreshProtectedProfileArgs A (Chull c0)
+    let out:=actualCOuterProductDirect A (Chull c0) C.gaugeStep.L V args.args χout
+      (actualCOuterRadius CL dout r v) z
+    let Uan:=actualNativeFieldToPaper N A.cut (actualCOuterFilledFine A (Chull c0) C.gaugeStep.L V z)
+    have ho:0≤out∧out≤1:=by
+      unfold out actualCOuterProductDirect
+      split
+      · exact actualListProfileProductRangeJan02 _ _ (fun _=>hOut _)
+      · simp
+    have hua:=actualCompactCUnitBoundJan02 R Uan (hBased Uan)
+    have hpref:actualCOuterExponentScale R β= -pref:=by
+      cases c0 <;> rfl
+    unfold actualCProtectedShortExponent
+    change ‖Complex.exp (if out=0 then 0 else actualCOuterExponentScale R β*(out:ℂ)*actualCOuterUnitValue R Uan)-1‖≤_
+    rw [hpref]
+    split
+    · simp [actualCurrentCompactMayerPriceJan02];positivity
+    · exact actualCompactProfileExponentBoundJan02 pref (actualCOuterUnitValue R Uan) out _ ho hua
+  · unfold actualExplicitMasterCClassMayerJan02
+    rw [if_neg hs]
+    exact actualCompactSelectedScalarBoundJan02 false good hard 0 pref
+      (actualCOuterUnitValue R U) _ hh (by norm_num) hu
