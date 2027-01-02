@@ -227,7 +227,7 @@ theorem mem_upper_edges (x : Lattice (N*2)) (i : Fin 4) :
 
 private theorem space_step_val {M : ℕ+} (x : Lattice M) {i : Fin 4} (hi : i ≠ 3) :
     ((x + unitStep i : Lattice M) 3).val = (x 3).val := by
-  simp [unitStep,Pi.single_apply,Ne.symm hi]
+  simp [unitStep,Ne.symm hi]
 
 private theorem time_step_val (x : Lattice (N*2)) (ht : (x 3).val < N.val) :
     ((x + unitStep 3 : Lattice (N*2)) 3).val = (x 3).val + 1 := by
@@ -433,7 +433,8 @@ theorem splice_continuous (G : GaugeField (N*2)) :
   simp only [splice,linkPatch,if_neg hb,if_neg hp]
   exact (continuous_apply e).comp ((mirrorFineLinks_continuous N).comp continuous_snd)
 
-theorem splice_integral (f : GaugeField (N*2) → ℝ) (h : Integrable f (gaugeMeasure (N*2))) :
+theorem splice_integral {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [CompleteSpace E]
+    (f : GaugeField (N*2) → E) (h : Integrable f (gaugeMeasure (N*2))) :
     let μ := gaugeMeasure (N*2)
     (∫ U, f U ∂μ) = ∫ G, ∫ p, f (splice G p.1 p.2) ∂μ.prod μ ∂μ := by
   intro μ

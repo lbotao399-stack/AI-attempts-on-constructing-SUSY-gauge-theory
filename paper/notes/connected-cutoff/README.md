@@ -66,6 +66,10 @@ trace comparison and proves the exact Wilson disintegration on the doubled links
 [PlaneTransfer.lean](PlaneTransfer.lean) splits the actual Wilson generator
 into the two reflected diagonal blocks and the two crossing terms. The
 pair seed splits exactly in this same time reflection frame.
+[CrossPhysical.lean](CrossPhysical.lean) factors both crossings, including
+the cut signs, and proves nonnegativity of the full normalized **strip-tilted
+heat** form on [positive-time test words](WordPair.lean) of either fixed
+parity. The removal of this tilt from the normalized functional is open.
 
 [Thermal.md](Thermal.md) identifies the complete finite-time transfer matrix
 element with the oriented heat Gaussian in Paper.Target, including the scalar

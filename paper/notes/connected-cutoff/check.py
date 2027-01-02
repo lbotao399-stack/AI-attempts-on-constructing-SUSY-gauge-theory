@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -161,7 +161,24 @@ AUDIT = {
        seed_pair_cloud cloud_transfer_apply cloud_transfer_nonneg
        cloud_transfer_tiles_nonneg reflectionUnit_side physical_seed_split
        physical_seed_cloud half_fermionLinks half_hopping half_wilson physical_wilson_self
-       physical_generator
+       physical_generator edging_mirror_time seam_lower seam_upper coarseMirror_lower
+       coarseMirror_upper fermionLinks_lower fermionLinks_upper cross_lower_entry
+       cross_upper_entry planeBlock_continuous planeBlock_support planeBlock_pair
+       planeBlock_match timeSide_commute_hopping cross_commuting_zero cross_hopping_space
+       cross_wilson lowerSpin_project lowerSpin_sign lowerSpin_on lowerBlock_continuous
+       lowerBlock_support upperSpin_project upperSpin_sign upperSpin_on
+       upperBlock_continuous upperBlock_support cross_dg_pair crossChannel_faced
+       crossChannel_apply crossChannel_decomp crossChannel_two crossChannel_exp
+       halfLayer_sector seedLayer_sector sideWeight_continuous thermal_seat_continuous
+       cloud_seat weighted_cloud_nonneg thermal_paired_nonneg theta_creators theta_erasers
+       theta_raw physical_theta_raw physical_theta_vector timeComponent_twice
+       reflectionMatrix_single physicalJ_time_single physical_theta_gluino
+       physical_theta_word physical_theta_combination raw_single_sector raw_gluino_sector
+       raw_word_sector raw_combination_sector reflectedGluino_apply raw_combination_hut
+       raw_combination_tile wordPair_continuous wordBox_hut wordCoefficient_local
+       wordCoefficient_local_iff wordPair_splice thermal_word_pair_nonneg
+       lowerBlock_identity upperBlock_identity physical_crossing physical_crossing_faced
+       physical_thermal_nonneg physical_transfer_nonneg physical_heat_nonneg
        weightLaw_regular weightLaw_integral weightLaw_vacuum strip_weightLaw_vacuum
        weightLaw_lattice weightLaw_expectation thermal_integral transferMoment_vacuum
        transferMoment_quotient""",

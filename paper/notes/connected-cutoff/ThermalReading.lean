@@ -336,14 +336,16 @@ theorem physicalJ_commutes (N : ℕ+) : Commute (cutM (referenceSet N)) (physica
   exact hp
 
 variable {N : ℕ+}
-theorem thermal_seat (cut : Lattice N) (U : GaugeField (N*2)) (h : Regular (fermionLinks U))
+theorem thermal_seat (cut : Lattice N) (U : GaugeField (N*2))
     (u : ℝ) (x : Grassmann N) :
     thermalReading cut U u x =
       (rawSource (physicalJ N) (physicalJ_skew N) x *
         exp ((u/2) • dg (hermitianWilson cut (fermionLinks U))) *
         exp (seedR (referenceSet N) (physicalJ N))) (referenceSet N) (referenceSet N) := by
-  rw [thermalReading,← act_mul,physicalQ_diagonal,ferment
-    (Matrix.isHermitian_iff_isSelfAdjoint.mp (step02 cut _ h).1)]
+  have h : IsSelfAdjoint (hermitianWilson cut (fermionLinks U)) := by
+    rw [← hermitian_is]
+    exact WilsonFrame.selfadjoint _
+  rw [thermalReading,← act_mul,physicalQ_diagonal,ferment h]
   exact seat_entry _ ⟨physicalJ N,physicalJ_unitary N⟩ (physicalJ_skew N) (physicalJ_commutes N) _
 
 end

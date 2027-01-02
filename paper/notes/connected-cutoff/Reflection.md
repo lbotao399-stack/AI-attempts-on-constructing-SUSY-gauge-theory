@@ -196,13 +196,97 @@ when the crossing terms are a sum of matched odd pairs and the
 insertion is a reflected pair of fixed parity. It keeps the complex
 phase of each pair and the order of the two exponentials.
 
-## Physical identifications still needed
+## The two crossings
 
-[The single Fock matrix element](Thermal.md) and its physical vacuum
-are fixed. Factor the remaining crossing block and identify the ordered
-gluino insertions with reflected pairs for the same seam and spin frame. The [vacuum estimate](MassBounds.md) must hold for the
-specific common law $e^S W_\beta dU$. The physical law uses
-$W_\beta dU$. A further estimate of the effect of the strip on
-normalized marked observables is essential. Its shrinking fraction
-of the volume leaves an extensive bound in the three tangential
-directions. No implication from locality alone is used.
+Write $N=2h$, $x$ for a coarse site and $f(x)=2x+1$ for its fine
+base point. In the following formulas $U$ denotes the one-particle
+unitary, $X,Y$ are the two positive copies, and $G$ supplies the
+shared links. Set $c$ equal to the time component of the seam and
+$\sigma_c(t)=-1$ at $t=c$, $+1$ elsewhere. Write $E(t)$ for the
+site sign moving the reflected seam to the original cut and $g$ for
+the additional orientation sign, $+1$ at $c<h$ and $-1$ at $c\ge h$.
+[BoundarySeam](BoundarySeam.lean) proves both endpoints
+
+$$
+g E(0)=\sigma_c(N-1),\qquad g E(h-1)=-\sigma_c(h-1).
+$$
+
+[CrossSpin](CrossSpin.lean) cancels all diagonal and spatial
+terms in $QHP$. [CrossLinks](CrossLinks.lean) and
+[CrossEntry](CrossEntry.lean) evaluate each remaining hop separately.
+Define the following site-diagonal operators on the physical spin
+and adjoint colour basis.
+
+$$
+\begin{aligned}
+A(X)_x &=
+{\bf 1}_{x_3=0}\,\tfrac{1-\gamma_3}{2}\otimes
+\operatorname{Ad}\!\left(X(f(x)-e_3,3)^{-1}\right),\\
+B(X)_x &=
+{\bf 1}_{x_3=h-1}\,\tfrac{1+\gamma_3}{2}\otimes
+\operatorname{Ad}\!\left(X(f(x),3)\right).
+\end{aligned}
+$$
+
+The product at the lower end is ordered $Y^{-1}X$.
+At the upper end the fine product is $XY^{-1}$, and its adjoint
+in the backward hop gives $YX^{-1}$. [CrossBlock](CrossBlock.lean),
+[CrossProjector](CrossProjector.lean) and
+[CrossPhysical](CrossPhysical.lean) give the resulting exact identity
+
+$$
+ QHP=-U A(Y)A(X)^* - U B(Y)B(X)^* .
+$$
+
+It also holds at $N=2$, where the two summands have overlapping support.
+[CrossChannel](CrossChannel.lean) expands each product by columns.
+For the same column of $A(Y),A(X)$, denoted $v,w$, the contribution to
+$d\Gamma(QHP)+d\Gamma((QHP)^*)$ is
+
+$$
+ i\,\theta_U(a(v))a(w)+i\,\theta_U(a^*(v))a^*(w).
+$$
+
+Here $a^*$ creates and $a$ removes a particle. The sign of the second
+hopping term follows from anticommuting operators on disjoint halves.
+The same calculation applies to $B$.
+
+## Finite reflected inequality
+
+[RawTheta](RawTheta.lean) proves that a raw gluino source with
+coefficient vector $v$ is taken to the raw source with coefficient
+$iJU\bar v$. In particular, the reflected field at a site is
+obtained with the same spin, seam and colour conventions as the
+generator. Reflection preserves the product order and conjugates the
+coefficients. [WordPair](WordPair.lean) forms a finite linear combination
+$F$ of ordered words of fixed parity $b$ supported in $0\le t<h$.
+Each continuous coefficient may use positive and shared links. The
+test is $i^b\theta_U(F)F$ with $b=0$ or $1$.
+
+[PlaneLayer](PlaneLayer.lean) and [PlaneIntegral](PlaneIntegral.lean)
+put the two half weights into the two insertion factors, integrate
+the full complex matrix element over both independent copies, and
+then integrate over the shared links with nonnegative weight.
+For every even $N$, real coupling, admissible cutoff, seam, $u\ge0$
+and polynomial order $k$, `physical_thermal_nonneg` proves
+
+$$
+0\le \int W_\beta(X)h(X)h(RX)\,
+\operatorname{thermalReading}_u(i^b\theta_U(F)F)\,dX .
+$$
+
+The order here is the complex positive cone, so the integral is
+real as well as nonnegative. At the heat schedule,
+`physical_heat_nonneg` gives the same inequality for the normalized
+heat moment on the **strip-tilted** law $e^S W_\beta\,dX$, using
+[the vacuum identity](Thermal.md). Neither result assumes a lower
+bound on the physical excitation energy.
+
+## Remaining comparisons for Step 05
+
+The [mass estimate](MassBounds.md) still has to be proved on the
+specific law used in the comparison. The target law uses $W_\beta\,dX$.
+One must bound the change of the normalized marked observables on
+removing the strip and match the continuum tests, including the
+field renormalizations. The shrinking volume fraction of the strip
+leaves an extensive bound in the three tangential directions.
