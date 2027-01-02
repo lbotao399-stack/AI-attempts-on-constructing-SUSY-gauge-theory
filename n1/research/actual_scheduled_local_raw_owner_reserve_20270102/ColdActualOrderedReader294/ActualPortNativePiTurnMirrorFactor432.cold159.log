@@ -1,0 +1,8 @@
+ActualPortNativePiTurnMirrorFactor432.lean:34:10: warning: This simp argument is unused:
+  Function.update_of_ne ht
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵[̵F̵u̵n̵c̵t̵i̵o̵n̵.̵u̵p̵d̵a̵t̵e̵_̵o̵f̵_̵n̵e̵ ̵h̵t̵,̵h̵t̵]̵s̲i̲m̲p̲ ̲[̲h̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortNativePiTurnMirrorFactor432' depends on axioms: [propext, Classical.choice, Quot.sound]

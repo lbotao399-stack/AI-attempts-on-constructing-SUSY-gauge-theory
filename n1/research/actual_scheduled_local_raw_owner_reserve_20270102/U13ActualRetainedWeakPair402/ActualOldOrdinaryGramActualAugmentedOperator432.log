@@ -1,0 +1,68 @@
+ActualOldOrdinaryGramActualAugmentedOperator432.lean:29:112: warning: This simp argument is unused:
+  actualOldOrdinaryGramAFWeight432
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵V̵a̵r̵i̵a̵b̵l̵e̵A̵F̵A̵l̵i̵a̵s̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵G̵r̵a̵m̵S̵p̵a̵r̵s̵e̵M̵a̵p̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵G̵r̵a̵m̵A̵F̵M̵a̵p̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵G̵r̵a̵m̵A̵F̵W̵e̵i̵g̵h̵t̵4̵3̵2̵,̵h̵,̵h̵'̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲V̲a̲r̲i̲a̲b̲l̲e̲A̲F̲A̲l̲i̲a̲s̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲G̲r̲a̲m̲S̲p̲a̲r̲s̲e̲M̲a̲p̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲G̲r̲a̲m̲A̲F̲M̲a̲p̲4̲3̲2̲,̲ ̲h̲,̲ ̲h̲'̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryGramActualAugmentedOperator432.lean:33:112: warning: This simp argument is unused:
+  actualOldOrdinaryGramAFWeight432
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵V̵a̵r̵i̵a̵b̵l̵e̵A̵F̵A̵l̵i̵a̵s̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵G̵r̵a̵m̵S̵p̵a̵r̵s̵e̵M̵a̵p̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵G̵r̵a̵m̵A̵F̵M̵a̵p̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵G̵r̵a̵m̵A̵F̵W̵e̵i̵g̵h̵t̵4̵3̵2̵,̵h̵,̵h̵n̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲V̲a̲r̲i̲a̲b̲l̲e̲A̲F̲A̲l̲i̲a̲s̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲G̲r̲a̲m̲S̲p̲a̲r̲s̲e̲M̲a̲p̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲G̲r̲a̲m̲A̲F̲M̲a̲p̲4̲3̲2̲,̲ ̲h̲,̲ ̲h̲n̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryGramActualAugmentedOperator432.lean:53:69: warning: This simp argument is unused:
+  actualOldOrdinaryGramAFWeight432
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵G̵r̵a̵m̵A̵F̵M̵a̵p̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵G̵r̵a̵m̵A̵F̵W̵e̵i̵g̵h̵t̵4̵3̵2̵,̵h̵,̵h̵j̵,̵S̵u̵b̵t̵y̵p̵e̵.̵e̵x̵t̵_̵i̵f̵f̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲G̲r̲a̲m̲A̲F̲M̲a̲p̲4̲3̲2̲,̲ ̲h̲,̲ ̲h̲j̲,̲ ̲S̲u̲b̲t̲y̲p̲e̲.̲e̲x̲t̲_̲i̲f̲f̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryGramActualAugmentedOperator432.lean:65:77: warning: This simp argument is unused:
+  hn
+
+Hint: Omit it from the simp argument list.
+  simp [actualOldOrdinaryGramAFMap432, ̲actualOldOrdinaryGramAFWeight432, ̲hn̵,̵h̵j, ̲Subtype.ext_iff,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲hi, ̲hi']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryGramActualAugmentedOperator432.lean:65:83: warning: This simp argument is unused:
+  Subtype.ext_iff
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵G̵r̵a̵m̵A̵F̵M̵a̵p̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵G̵r̵a̵m̵A̵F̵W̵e̵i̵g̵h̵t̵4̵3̵2̵,̵h̵n̵,̵h̵j̵,̵S̵u̵b̵t̵y̵p̵e̵.̵e̵x̵t̵_̵i̵f̵f̵,̵h̵i̵,̵h̵i̵'̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲G̲r̲a̲m̲A̲F̲M̲a̲p̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲G̲r̲a̲m̲A̲F̲W̲e̲i̲g̲h̲t̲4̲3̲2̲,̲ ̲h̲n̲,̲ ̲h̲j̲,̲ ̲h̲i̲,̲ ̲h̲i̲'̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryGramActualAugmentedOperator432.lean:65:99: warning: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  simp [actualOldOrdinaryGramAFMap432, ̲actualOldOrdinaryGramAFWeight432, ̲hn, ̲hj,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Subtype.ext_iff, ̲hi,̵h̵i̵']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryGramActualAugmentedOperator432.lean:66:69: warning: This simp argument is unused:
+  actualOldOrdinaryGramAFWeight432
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵G̵r̵a̵m̵A̵F̵M̵a̵p̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵O̵r̵d̵i̵n̵a̵r̵y̵G̵r̵a̵m̵A̵F̵W̵e̵i̵g̵h̵t̵4̵3̵2̵,̵h̵,̵h̵j̵,̵S̵u̵b̵t̵y̵p̵e̵.̵e̵x̵t̵_̵i̵f̵f̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲O̲r̲d̲i̲n̲a̲r̲y̲G̲r̲a̲m̲A̲F̲M̲a̲p̲4̲3̲2̲,̲ ̲h̲,̲ ̲h̲j̲,̲ ̲S̲u̲b̲t̲y̲p̲e̲.̲e̲x̲t̲_̲i̲f̲f̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramActualAFSparse432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramActualAGSparse432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramAFRowSquare432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramAGRowSquare432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramActualAugmentedOperator432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

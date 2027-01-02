@@ -1,0 +1,1 @@
+Actual proper half-site turn sends positive coordinate with explicit one-cell collar into strict past; strict past canonical val maps to nonnegative half. True ZMod centered representatives, no continuum support limit. Strict two std3.

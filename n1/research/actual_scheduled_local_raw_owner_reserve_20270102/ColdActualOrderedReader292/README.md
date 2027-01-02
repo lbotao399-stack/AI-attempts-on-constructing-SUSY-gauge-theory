@@ -1,0 +1,1 @@
+Strict whole additive matrix normalized proper-shape covariance for actual U-dependent coefficient roster, same target matrix Haar Wilson/heat denominator, actual Tofu map and separated support, arbitrary finite roster no factorization. Four std3; no interacting nonzero or fitted limit.

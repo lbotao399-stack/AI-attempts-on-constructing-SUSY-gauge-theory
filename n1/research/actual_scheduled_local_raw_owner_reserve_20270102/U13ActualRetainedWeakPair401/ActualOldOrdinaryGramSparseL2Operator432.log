@@ -1,0 +1,29 @@
+ActualOldOrdinaryGramSparseL2Operator432.lean:10:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldOrdinaryGramOperatorFromVec432`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualOldOrdinaryGramSparseL2Operator432.lean:47:18: warning: This simp argument is unused:
+  hf
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵f̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryGramSparseL2Operator432.lean:48:20: warning: This simp argument is unused:
+  hf
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵f̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramOperatorFromVec432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramSparseForward432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramSparseTranspose432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

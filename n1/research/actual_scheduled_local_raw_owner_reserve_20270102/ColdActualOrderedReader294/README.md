@@ -1,0 +1,1 @@
+Actual proper pi-turn selected AP factor is identical at reflected partner: two original wind signs cancel payA=1, the two temporal seam endpoint factors swap, and every other coordinate agrees. Arbitrary selected cut d, no independent phase. Strict one std3.

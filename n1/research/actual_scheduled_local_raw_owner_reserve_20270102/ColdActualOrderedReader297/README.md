@@ -1,0 +1,1 @@
+Actual native proper pi-turn signed pull commutes with original reflected links (including reversed temporal link and displaced base); exact target matrix gauge map commutation via same physical native measurable equivalence. Strict three std3. No guessed continuum orientation.

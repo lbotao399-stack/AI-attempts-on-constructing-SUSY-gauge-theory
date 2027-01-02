@@ -1,0 +1,1 @@
+Exact actual selected-cut physical Grassmann generator proper turn anti-intertwines literal target reversing mirror: theta(P gen) = -P(theta gen). Uses actual local spin, true half-site partner commute, same endpoint AP factor, real factor and exact spin table. Strict EXIT0 two std3. No arbitrary phase or fitted comparison.

@@ -1,0 +1,9 @@
+ActualPortNativeProperMirrorSiteCommute432.lean:41:24: warning: This simp argument is unused:
+  actualPortTargetMirrorMatter432
+
+Hint: Omit it from the simp argument list.
+  simp [a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵T̵a̵r̵g̵e̵t̵M̵i̵r̵r̵o̵r̵M̵a̵t̵t̵e̵r̵4̵3̵2̵,̵Function.update]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortNativePiTurnSite432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortNativePiTurnMirrorCommute432' depends on axioms: [propext, Classical.choice, Quot.sound]
