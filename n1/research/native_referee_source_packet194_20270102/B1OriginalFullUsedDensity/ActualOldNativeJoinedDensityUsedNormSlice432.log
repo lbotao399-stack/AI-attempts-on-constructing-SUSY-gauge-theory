@@ -1,0 +1,2 @@
+'XuGap.actualOldNativeJoinedDensityRealNormCast432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOldNativeJoinedDensityUsedNormSlice432' depends on axioms: [propext, Classical.choice, Quot.sound]

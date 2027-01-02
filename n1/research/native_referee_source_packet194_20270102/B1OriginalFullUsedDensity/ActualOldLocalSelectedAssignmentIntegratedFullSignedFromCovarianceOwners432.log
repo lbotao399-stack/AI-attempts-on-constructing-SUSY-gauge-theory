@@ -1,0 +1,6 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-core/src/ActualOldLocalSelectedAssignmentIntegratedFullSignedFromCovarianceOwners432.lean:31:0: warning: Definition `actualLocalSelectedAssignmentIntegratedFullSignedFromCovarianceOwners432` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'XuGap.ActualGeneratedComponentIntegrated851.actualLocalSelectedAssignmentIntegratedFullSignedFromCovarianceOwners432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

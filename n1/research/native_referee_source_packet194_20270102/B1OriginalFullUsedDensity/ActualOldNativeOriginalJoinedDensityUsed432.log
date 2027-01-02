@@ -1,0 +1,11 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-core/src/ActualOldNativeOriginalJoinedDensityUsed432.lean:37:10: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'XuGap.originalQuadraticReindex944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalPartitionReindex944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.originalComplexSelectedMarginal944' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOldNativeOriginalJoinedDensityUsed432' depends on axioms: [propext, Classical.choice, Quot.sound]

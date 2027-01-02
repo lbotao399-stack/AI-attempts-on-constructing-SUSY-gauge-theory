@@ -1,0 +1,14 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-core/src/ActualOldNativeJoinedDensityReal432.lean:21:60: warning: Variable name `hQ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-core/src/ActualOldNativeJoinedDensityReal432.lean:21:78: warning: Variable name `hb` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'XuGap.actualOldNativeJoinedDensityMeas432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOldNativeJoinedDensityIntegrable432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOldNativeJoinedDensityReal432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.actualOldNativeJoinedDensityNormRatio432' depends on axioms: [propext, Classical.choice, Quot.sound]

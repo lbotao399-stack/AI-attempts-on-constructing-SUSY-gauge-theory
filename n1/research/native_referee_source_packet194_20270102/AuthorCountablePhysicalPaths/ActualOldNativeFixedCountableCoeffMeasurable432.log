@@ -1,0 +1,15 @@
+'Step17Source.Occupied.Marked.actualOldNativeFixedCoeffMulMeasurable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeFixedCoeffPowMeasurable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeFixedCoeffSeriesMeasurable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeFixedCoeffConditionalMeasurable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeHeldFixedShapeCoeffMeasurable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
