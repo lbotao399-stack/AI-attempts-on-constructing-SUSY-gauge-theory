@@ -10197,6 +10197,401 @@ theorem actualExplicitMasterTraceNoiseRadiusLocalJan02(anchor:Key)(σ:Signature)
     simp [hi,hz]
   · simp [hi]
 
+/-- The original selected trace's prior packet raw read
+survives the color-orbit union in the same actual key. -/
+theorem actualExplicitMasterOriginalPriorRawJan02(p:GB)(k:Key):
+    (MasterPriorOf p k).raw⊆(MasterPriorOrbitOf p k).raw:=by
+  classical
+  split
+  · exact Finset.subset_union_left.trans Finset.subset_union_left
+  · exact Finset.subset_union_left
+
+theorem actualExplicitMasterTracePriorPacketRawJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (k:Key)(hk:k∈σ.members):
+    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+    (MasterPriorOf p k).raw⊆actualExplicitMasterTraceRawJan02 anchor σ ls:=by
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  have hs:(MasterPriorOrbitOf p k).raw⊆(GlobalTable p).keyRaw k:=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02
+    apply actualExplicitCompleteGlobalPriorRawJan02
+    exact (Finset.mem_filter.mp hp).2.1
+  intro l hl
+  exact Finset.mem_biUnion.mpr ⟨k,hk,hs (actualExplicitMasterOriginalPriorRawJan02 p k hl)⟩
+
+theorem actualExplicitMasterTraceEGuardRawJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (e:Copy)(he:e∈actualExplicitMasterSelectedEJan02 σ):
+    let R:=actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls
+    actualOldOccupiedIncomingGoodReads432 (R.ESupport e)∪R.Ehard e⊆
+      actualExplicitMasterTraceRawJan02 anchor σ ls:=by
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  obtain ⟨k,hk,hrole⟩:=(Finset.mem_filter.mp he).2
+  have h0:ActualExplicitPriorGuardRecipeJan02.EGateRaw (fun e:E=>mult (.inl e))
+      (MasterRecipeOf p) e⊆(MasterPriorOf p k).raw:=by
+    apply actualExplicitGlobalPriorGuardERawJan02
+    exact hrole
+  have hh:=h0.trans (actualExplicitMasterTracePriorPacketRawJan02 anchor σ ls k hk)
+  simpa [p,actualExplicitMasterCertifiedLocalGuardJan02,certifySelectedPriorGuardJan02,
+    actualLocalNumericRecipeJan02,he,ActualExplicitPriorGuardRecipeJan02.EGateRaw] using hh
+
+theorem actualExplicitMasterTraceKGuardRawJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (q:K)(hq:q∈actualExplicitMasterSelectedKJan02 σ):
+    let R:=actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls
+    actualOldOccupiedIncomingGoodReads432 (R.KSupport q\R.KFlags q)∪
+      actualOldOccupiedIncomingGoodReads432 (R.KFlags q)∪R.Khard q⊆
+      actualExplicitMasterTraceRawJan02 anchor σ ls:=by
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  obtain ⟨k,hk,hrole⟩:=(Finset.mem_filter.mp hq).2
+  have h0:ActualExplicitPriorGuardRecipeJan02.KGateRaw (fun e:E=>mult (.inl e))
+      (MasterRecipeOf p) q⊆(MasterPriorOf p k).raw:=by
+    apply actualExplicitGlobalPriorGuardKRawJan02
+    exact hrole
+  have hh:=h0.trans (actualExplicitMasterTracePriorPacketRawJan02 anchor σ ls k hk)
+  simpa [p,actualExplicitMasterCertifiedLocalGuardJan02,certifySelectedPriorGuardJan02,
+    actualLocalNumericRecipeJan02,hq,ActualExplicitPriorGuardRecipeJan02.KGateRaw] using hh
+
+/-- Same trace, same actual physical held radius on a true
+registered raw link. This is a statement about the original
+selected mean+gZ field, not merely its raw plaquette. -/
+theorem actualExplicitMasterTraceHeldRadiusLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (e:Link N.val)(he:e∈actualExplicitMasterTraceRawJan02 anchor σ ls):
+    actualOldOccupiedHeldPhysicalRadius432 (Aσ anchor σ) z e=
+      actualOldOccupiedHeldPhysicalRadius432 (Aσ anchor σ) z' e:=by
+  unfold actualOldOccupiedHeldPhysicalRadius432
+  congr 1
+  apply Finset.sum_congr rfl
+  intro ca _
+  congr 1
+  by_cases hi:∃i:Act,wMaster.loc i=(e,ca)
+  · obtain ⟨i,hi⟩:=hi
+    have ht:i∈actualExplicitMasterTraceUsedJan02 anchor σ ls:=by
+      unfold actualExplicitMasterTraceUsedJan02
+      apply (actualOldUsedColorSaturationMem432 _ _ _ i).mpr
+      left
+      simpa [hi] using he
+    have hu:=actualExplicitMasterTraceUsedSubsetJan02 anchor σ ls ht
+    have hn:⟨i,hu⟩∈actualExplicitMasterTraceNestedUsedJan02 anchor σ ls:=
+      (actualExplicitMasterTraceNestedUsedMemJan02 anchor σ ls _).mpr ht
+    rw [←hi,actualHeldCoordinate_at,actualHeldCoordinate_at]
+    simp [actualHeldCompletion,hu,h ⟨⟨i,hu⟩,hn⟩]
+  · simp [actualHeldCoordinate,hi]
+
+/-- Literal actual E good/hard/interior guards all replay
+exactly on the same trace, before applying the original
+principal/raw/companion scalar coefficients. -/
+theorem actualExplicitMasterTraceEGuardsLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (e:Copy)(he:e∈actualExplicitMasterSelectedEJan02 σ):
+    let R:=actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls
+    actualOldOccupiedIncomingGood432 ((Aσ anchor σ).rawNative z) v.t (R.ESupport e)=
+      actualOldOccupiedIncomingGood432 ((Aσ anchor σ).rawNative z') v.t (R.ESupport e)∧
+    actualOldOccupiedHardProduct432 (Aσ anchor σ) χHard (R.Ehard e) z=
+      actualOldOccupiedHardProduct432 (Aσ anchor σ) χHard (R.Ehard e) z'∧
+    actualOldOccupiedIntProduct432 (Aσ anchor σ) χInt (R.Eint e) z=
+      actualOldOccupiedIntProduct432 (Aσ anchor σ) χInt (R.Eint e) z':=by
+  dsimp only
+  have hs:=actualExplicitMasterTraceEGuardRawJan02 anchor σ ls e he
+  constructor
+  · apply actualOldOccupiedIncomingGoodReadEq432
+    intro l hl
+    exact actualExplicitMasterTraceRawLocalJan02 anchor σ ls z z' h l
+      (hs (Finset.mem_union_left _ hl))
+  · constructor
+    · unfold actualOldOccupiedHardProduct432
+      apply Finset.prod_congr rfl
+      intro l hl
+      rw [actualExplicitMasterTraceHeldRadiusLocalJan02 anchor σ ls z z' h l
+        (hs (Finset.mem_union_right _ hl))]
+    · unfold actualOldOccupiedIntProduct432
+      apply Finset.prod_congr rfl
+      intro l hl
+      have hh:l∈(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Ehard e:=by
+        rw [actualExplicitMasterLocalEHardIntEqJan02 anchor σ ls e]
+        exact hl
+      rw [actualExplicitMasterTraceNoiseRadiusLocalJan02 anchor σ ls z z' h l
+        (Or.inl (hs (Finset.mem_union_right _ hh)))]
+
+/-- Literal K outside-good and own hard factor replay on
+its actual true full retained raw list; the assigned Bad
+flags remain the original selected K packing. -/
+theorem actualExplicitMasterTraceKGuardsLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (q:K)(hq:q∈actualExplicitMasterSelectedKJan02 σ):
+    let R:=actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls
+    actualOldOccupiedIncomingGood432 ((Aσ anchor σ).rawNative z) v.t (R.KSupport q\R.KFlags q)=
+      actualOldOccupiedIncomingGood432 ((Aσ anchor σ).rawNative z') v.t (R.KSupport q\R.KFlags q)∧
+    actualOldOccupiedHardProduct432 (Aσ anchor σ) χHard (R.Khard q) z=
+      actualOldOccupiedHardProduct432 (Aσ anchor σ) χHard (R.Khard q) z':=by
+  dsimp only
+  have hs:=actualExplicitMasterTraceKGuardRawJan02 anchor σ ls q hq
+  constructor
+  · apply actualOldOccupiedIncomingGoodReadEq432
+    intro l hl
+    exact actualExplicitMasterTraceRawLocalJan02 anchor σ ls z z' h l
+      (hs (Finset.mem_union_left _ (Finset.mem_union_left _ hl)))
+  · unfold actualOldOccupiedHardProduct432
+    apply Finset.prod_congr rfl
+    intro l hl
+    rw [actualExplicitMasterTraceHeldRadiusLocalJan02 anchor σ ls z z' h l
+      (hs (Finset.mem_union_right _ hl))]
+
+/-- Exact original ordered rare prefix is unchanged if all
+its true physical-link noise radii are in the retained trace.
+Earlier prefix positions, the selected ordinal, and repeated
+physical links retain their original multiplicities. -/
+theorem actualExplicitMasterTraceRareOrdinalLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (args:List (Link N.val))(a:ℕ)
+    (hargs:∀e∈args,e∈actualExplicitMasterTraceRawJan02 anchor σ ls∨
+      ∃i∈actualExplicitMasterTraceZJan02 anchor σ ls,(wMaster.loc i).1=e):
+    actualExplicitRareValueOrdinalJan02 (Aσ anchor σ) χRare args a z=
+      actualExplicitRareValueOrdinalJan02 (Aσ anchor σ) χRare args a z':=by
+  by_cases ha:a<args.length
+  · rw [actualExplicitRareValueOrdinalExactJan02 _ _ args ⟨a,ha⟩,
+      actualExplicitRareValueOrdinalExactJan02 _ _ args ⟨a,ha⟩]
+    have hr:∀l∈args,actualExplicitPhysicalRareProfileJan02 (Aσ anchor σ) χRare z l=
+        actualExplicitPhysicalRareProfileJan02 (Aσ anchor σ) χRare z' l:=by
+      intro l hl
+      unfold actualExplicitPhysicalRareProfileJan02
+      rw [actualExplicitMasterTraceNoiseRadiusLocalJan02 anchor σ ls z z' h l (hargs l hl)]
+    unfold actualExplicitRareValueJan02
+    rw [hr _ (List.get_mem _ _)]
+    have hm:(args.take a).map (actualExplicitPhysicalRareProfileJan02 (Aσ anchor σ) χRare z)=
+        (args.take a).map (actualExplicitPhysicalRareProfileJan02 (Aσ anchor σ) χRare z'):=by
+      apply List.map_congr_left
+      intro l hl
+      exact hr l (List.mem_of_mem_take hl)
+    rw [hm]
+  · simp [actualExplicitRareValueOrdinalJan02,ha]
+
+/-- Every actual default rare prefix argument was in the
+same key's explicit Z packet, not just its one rare witness
+or the union of unrelated outside completions. -/
+theorem actualExplicitMasterTraceDefaultArgsJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)(q:GlobalRareDefault)
+    (hq:actualOldCurrentOptionalGasKey432 sites r mult Kset O
+      ⟨q.val,(Finset.mem_filter.mp q.property).1⟩∈σ.members)
+    (e:Link N.val)(he:e∈globalDefaultArgs q):
+    ∃i∈actualExplicitMasterTraceZJan02 anchor σ ls,(wMaster.loc i).1=e:=by
+  classical
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let q0:O:=⟨q.val,(Finset.mem_filter.mp q.property).1⟩
+  let k:=actualOldCurrentOptionalGasKey432 sites r mult Kset O q0
+  have ha:=(Finset.mem_filter.mp
+    (actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls)).2.1
+  have hact:actualActiveLink sites C.gaugeStep.L r Tree e=true:=by
+    unfold actualExplicitMasterDefaultArgsJan02 at he
+    split at he <;> try contradiction
+    unfold actualCorrectedDefaultRareArgsJan02 at he
+    split at he <;> simp_all [activeMaster]
+  let i:Act:=⟨(e,0),by simp [actualOldOrdinaryActiveCols432,hact]⟩
+  have h1:i∈(MasterOptional q.val).z:=
+    actualExplicitMasterOptionalBaseZSubJan02 q.val
+      (actualExplicitMasterGlobalDefaultZContainsJan02
+      (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+      (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+      (anchorsTag:=anchorsTag)(covered:=covered)(lab:=globalLab)(stages:=stages)(pot:=pot)(extra:=globalExtra)
+      (O:=O)(globalTicket:=globalTicket.val) globalDefaultArgs q i he)
+  have h2:(MasterOptional q.val).z⊆(GlobalTable p).keyZ k:=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02
+    apply actualExplicitCompleteGlobalOptionalZJan02
+    · rfl
+    · exact ha
+  exact ⟨i,Finset.mem_biUnion.mpr ⟨k,hq,h2 h1⟩,rfl⟩
+
+theorem actualExplicitMasterTraceCompanionArgsLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (e:Copy)(he:e∈actualExplicitMasterSelectedEJan02 σ):
+    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+    ∀l∈globalCompanionArgs p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e,
+      l∈actualExplicitMasterTraceRawJan02 anchor σ ls:=by
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  intro l hl
+  have hh:=actualExplicitMasterCompanionArgsExactJan02 anchor σ p hp e he
+  rw [hh] at hl
+  have hi:l∈(actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Eint e:=by
+    simpa [actualExplicitMasterCertifiedLocalGuardJan02,actualExplicitMasterCertifiedGuardOfMemberJan02,p]
+      using (Finset.mem_toList.mp hl)
+  rw [←actualExplicitMasterLocalEHardIntEqJan02 anchor σ ls e] at hi
+  exact actualExplicitMasterTraceEGuardRawJan02 anchor σ ls e he (Finset.mem_union_right _ hi)
+
+/-- Per actual local key the whole original rare prefix
+replays, not only the representative link event. -/
+theorem actualExplicitMasterTraceRareKeyLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (k:Key)(hk:k∈σ.members):
+    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+    actualExplicitMasterTraceRareValueJan02 anchor σ k (actualExplicitGlobalOwnerTraceJan02 p k) χRare z=
+      actualExplicitMasterTraceRareValueJan02 anchor σ k (actualExplicitGlobalOwnerTraceJan02 p k) χRare z':=by
+  classical
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  dsimp only
+  unfold actualExplicitMasterTraceRareValueJan02
+  split
+  · next args a hguard hvariant=>
+    have hr:∃e:Copy,
+        actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e)∧
+        args=globalCompanionArgs p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e:=by
+      unfold actualExplicitGlobalOwnerTraceJan02 actualExplicitGlobalGuardTraceJan02 at hguard
+      split at hguard <;> simp_all
+    obtain ⟨e,hrole,ha⟩:=hr
+    have he:e∈actualExplicitMasterSelectedEJan02 σ:=by
+      apply Finset.mem_filter.mpr
+      refine ⟨?_,k,hk,hrole⟩
+      apply List.mem_toFinset.mpr
+      apply List.mem_filterMap.mpr
+      exact ⟨.inl e,List.mem_filterMap.mpr ⟨k,hAll k,hrole⟩,rfl⟩
+    apply actualExplicitMasterTraceRareOrdinalLocalJan02 anchor σ ls z z' h
+    intro l hl
+    exact Or.inl (actualExplicitMasterTraceCompanionArgsLocalJan02 anchor σ ls e he l (ha ▸ hl))
+  · split
+    · next q a hrole hrep=>
+      split
+      · next hq=>
+        have hkey:actualOldCurrentOptionalGasKey432 sites r mult Kset O
+            ⟨q,(Finset.mem_filter.mp hq).1⟩=k:=by
+          apply Subtype.ext
+          simp [actualOldCurrentOptionalGasKey432,actualOldComponentInheritedRole432,hrole]
+        apply actualExplicitMasterTraceRareOrdinalLocalJan02 anchor σ ls z z' h
+        intro l hl
+        exact Or.inr (actualExplicitMasterTraceDefaultArgsJan02 anchor σ ls ⟨q,hq⟩
+          (hkey.symm ▸ hk) l hl)
+      · rfl
+    · rfl
+
+theorem actualExplicitMasterTraceRareProductLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val):
+    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+    actualExplicitMasterLocalRareMassJan02 anchor σ p χRare z=
+      actualExplicitMasterLocalRareMassJan02 anchor σ p χRare z':=by
+  dsimp only
+  unfold actualExplicitMasterLocalRareMassJan02 actualExplicitLocalSourceProjectionJan02
+  rw [List.map_map,List.map_map]
+  congr 1
+  apply List.map_congr_left
+  intro k hk
+  exact actualExplicitMasterTraceRareKeyLocalJan02 anchor σ ls z z' h k
+    (by simpa using (List.mem_filter.mp hk).2)
+
+/-- Entire genuine complete trace raw closure is available
+to each literal ordered key read (prior/region/Wick/post/
+original owner etc.), not only the initial global prefix. -/
+theorem actualExplicitMasterTraceTokenClosureJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (k:Key)(hk:k∈σ.members)(t:Read)
+    (ht:t∈(GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).keyRead k):
+    fixedRoleRawReads RF C.forest t⊆actualExplicitMasterTraceRawJan02 anchor σ ls:=by
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  have hh:fixedRoleRawReads RF C.forest t⊆(GlobalTable p).keyRaw k:=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02 at ht ⊢
+    apply actualExplicitCompleteGlobalAnyTokenClosureJan02
+    · exact ht
+    · exact (Finset.mem_filter.mp hp).2.1
+  intro e he
+  exact Finset.mem_biUnion.mpr ⟨k,hk,hh he⟩
+
+/-- Complete old retained q read at the actual selected
+first-mark/basis ordinal is part of this exact local key read.
+No surviving exterior basis or numerical zero is used. -/
+theorem actualExplicitMasterTracePriorReadLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (hNames:Function.Injective regionNames)(k:Key)(hk:k∈σ.members)
+    (v0:ℕ×Bs×Finset Mark)
+    (hv:v0∈(actualExplicitGlobalOwnerTraceJan02
+      (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls) k).prior)
+    (hRange:v0.1<GlobalRoles.length)(t:Read)
+    (ht:t∈priorRead (GlobalRoles.get ⟨v0.1,hRange⟩) v0.2.2 v0.2.1)
+    (e:Link N.val)(he:e∈fixedRoleRawReads RF C.forest t):
+    (Aσ anchor σ).rawNative z e=(Aσ anchor σ).rawNative z' e:=by
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  have hp:=(Finset.mem_filter.mp (actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls)).2.1
+  have h0:=actualExplicitMasterGlobalBranchValidJan02 p hp
+  have hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hp
+    split at hp
+    · exact hp.2
+    · exact False.elim hp
+  have hRead:t∈(GlobalTable p).keyRead k:=by
+    rw [actualExplicitMasterTraceCompleteReadEqJan02 p k h0 hm hNames]
+    have hprior:t∈actualExplicitMasterTracePriorReadsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k):=by
+      unfold actualExplicitMasterTracePriorReadsJan02
+      apply List.mem_flatMap.mpr
+      exact ⟨v0,hv,by simpa [hRange] using ht⟩
+    unfold actualExplicitMasterTraceCompleteReadJan02
+    simp [hprior]
+  exact actualExplicitMasterTraceRawLocalJan02 anchor σ ls z z' h e
+    (actualExplicitMasterTraceTokenClosureJan02 anchor σ ls k hk t hRead he)
+
+/-- Genuine previous output local coefficient theorem
+(restricted to actual retained old physical raw read tokens).
+This is the induction receipt of the previous same-law
+emitter. It is not a second numeric coefficient callback. -/
+theorem actualExplicitMasterTracePriorGroupedLocalJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z z':(Aσ anchor σ).used→ℝ)
+    (h:∀i:actualExplicitMasterTraceNestedUsedJan02 anchor σ ls,z i.val=z' i.val)
+    (hNames:Function.Injective regionNames)(k:Key)(hk:k∈σ.members)
+    (v0:ℕ×Bs×Finset Mark)
+    (hv:v0∈(actualExplicitGlobalOwnerTraceJan02
+      (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls) k).prior)
+    (hRange:v0.1<GlobalRoles.length)(e0:E⊕K)
+    (hRole:match GlobalRoles.get ⟨v0.1,hRange⟩ with
+      | .inl e=>e0=.inl e.val
+      | .inr (.inr q)=>e0=.inr q
+      | _=>False)
+    (hPrevLocal:∀U U' q,q∈priorShape.keys→∀I B,
+      (∀r0∈priorShape.reads q I,∀l:Link N.val,
+        (.raw l:Read)∈priorDecode r0→U l=U' l)→
+      priorRaw U q I B=priorRaw U' q I B):
+    actualOldEmittedRoleCoefficient432 (P ((Aσ anchor σ).rawNative z)) e0 v0.2.2 v0.2.1=
+      actualOldEmittedRoleCoefficient432 (P ((Aσ anchor σ).rawNative z')) e0 v0.2.2 v0.2.1:=by
+  rw [actualExplicitPriorEmissionCoefficientJan02,actualExplicitPriorEmissionCoefficientJan02]
+  congr 1
+  apply List.map_congr_left
+  intro q hq
+  have hEm:=of_decide_eq_true (List.mem_filter.mp hq).2
+  apply hPrevLocal _ _ q (List.mem_filter.mp hq).1
+  intro r0 hr l hl
+  have ht:(.raw l:Read)∈priorRead (GlobalRoles.get ⟨v0.1,hRange⟩) v0.2.2 v0.2.1:=by
+    cases hre:GlobalRoles.get ⟨v0.1,hRange⟩ with
+    | inl e=>
+      simp only [hre] at hRole
+      apply List.mem_flatMap.mpr
+      refine ⟨r0,?_,hl⟩
+      apply List.mem_flatMap.mpr
+      exact ⟨q,List.mem_filter.mpr ⟨(List.mem_filter.mp hq).1,by simp [hEm,hRole]⟩,hr⟩
+    | inr r1=>
+      cases r1 with
+      | inl o=>simp [hre] at hRole
+      | inr k0=>
+        simp only [hre] at hRole
+        apply List.mem_flatMap.mpr
+        refine ⟨r0,?_,hl⟩
+        apply List.mem_flatMap.mpr
+        exact ⟨q,List.mem_filter.mpr ⟨(List.mem_filter.mp hq).1,by simp [hEm,hRole]⟩,hr⟩
+  exact actualExplicitMasterTracePriorReadLocalJan02 anchor σ ls z z' h hNames k hk v0 hv hRange
+    (.raw l) ht l (by simp [fixedRoleRawReads])
+
 /-- Canonical trace observer using the same original class
 sample with arbitrary fixed numerical completion outside its
 own Used. Actual all-role local read replay proves that the

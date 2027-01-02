@@ -83,6 +83,24 @@ theorem actualExplicitMasterGuardZContainsJan02
     | cons j l ih=>exact Finset.subset_union_left.trans (ih _)
   exact hfold P _ hP
 
+/-- The actual original raw predicate arguments are retained
+by the same finite affine source fold (not only explicit Z). -/
+theorem actualExplicitMasterGuardRawContainsJan02
+    (es rs:Finset (Link N.val)):
+    rs⊆(actualExplicitMasterGuardReadPacketJan02 S V T v cut sites r es rs).raw:=by
+  classical
+  unfold actualExplicitMasterGuardReadPacketJan02
+  let cols:=es.product (Finset.univ:Finset (Fin 3))
+  let P:Packet:={raw:=rs,columns:=cols,z:=actualOldCurrentPhysicalCoordinateUsed432 w0 es}
+  have hfold:∀(Q:Packet)(l:List (Link N.val×Fin 3)),Q.raw⊆
+      (l.foldl (fun acc k=>actualOldCurrentReadPacketUnion432 acc
+        (actualOldAffineColumnFullCurrent432 T C.cutC cut sites r Tree v.tc v.rsel w0 k)) Q).raw:=by
+    intro Q l
+    induction l generalizing Q with
+    | nil=>exact Finset.Subset.rfl
+    | cons j l ih=>exact Finset.subset_union_left.trans (ih _)
+  exact hfold P _
+
 variable (baseRecipe:ActualExplicitPriorGuardRecipeJan02 (N:=N)(K:=K) (fun e:E=>mult (.inl e)))
 variable (remoteRoster:ActualOldWholeSiteRemoteRead432 (N:=N)(M:=M) (fun e:E=>mult (.inl e)))
 variable (chooseCompanion:Copy→Bool)(FullRaw:Copy→Finset (Link N.val))
@@ -124,6 +142,26 @@ theorem actualExplicitGlobalPriorGuardKZJan02(k:Key)(q:K)
   unfold actualExplicitGlobalPriorGuardPacketJan02
   rw [hk]
   exact actualExplicitMasterGuardZContainsJan02 S V T v cut sites r _ _ i hi
+
+theorem actualExplicitGlobalPriorGuardERawJan02(k:Key)(e:Copy)
+    (hk:actualOldComponentInheritedRole432 D SLog mult Bset Kset O k=some (.inl e)):
+    ActualExplicitPriorGuardRecipeJan02.EGateRaw (fun e:E=>mult (.inl e)) Recipe e⊆
+      (actualExplicitGlobalPriorGuardPacketJan02 D SLog mult S V T v cut sites r Kset O
+        baseRecipe remoteRoster chooseCompanion FullRaw rareCopies rareArgs k).raw:=by
+  classical
+  unfold actualExplicitGlobalPriorGuardPacketJan02
+  rw [hk]
+  exact Finset.subset_union_left.trans (actualExplicitMasterGuardRawContainsJan02 S V T v cut sites r _ _)
+
+theorem actualExplicitGlobalPriorGuardKRawJan02(k:Key)(q:K)
+    (hk:actualOldComponentInheritedRole432 D SLog mult Bset Kset O k=some (.inr (.inr q))):
+    ActualExplicitPriorGuardRecipeJan02.KGateRaw (fun e:E=>mult (.inl e)) Recipe q⊆
+      (actualExplicitGlobalPriorGuardPacketJan02 D SLog mult S V T v cut sites r Kset O
+        baseRecipe remoteRoster chooseCompanion FullRaw rareCopies rareArgs k).raw:=by
+  classical
+  unfold actualExplicitGlobalPriorGuardPacketJan02
+  rw [hk]
+  exact actualExplicitMasterGuardRawContainsJan02 S V T v cut sites r _ _
 
 theorem actualExplicitGlobalPriorRareZJan02(k:Key)(e:Copy)
     (hk:actualOldComponentInheritedRole432 D SLog mult Bset Kset O k=some (.inl e))
