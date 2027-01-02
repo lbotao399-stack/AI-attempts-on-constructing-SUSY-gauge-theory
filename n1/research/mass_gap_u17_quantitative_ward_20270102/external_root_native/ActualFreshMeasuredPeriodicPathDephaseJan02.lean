@@ -115,7 +115,6 @@ theorem actualFreshPaperLiftPhaseReverseJan02(cut x y:Paper.Lattice N)(d:LiftVec
       actualFreshPaperLiftPhaseJan02 cut x d:=by
   have hp:=actualFreshPaperLiftPhaseAddJan02 cut x y d (-d) hy
   rw [add_neg_cancel,actualFreshPaperLiftPhaseZeroJan02] at hp
-  have hs:=actualFreshPaperLiftPhaseSquareJan02 cut x d
   rcases actualFreshPaperAPUnitPhaseJan02 cut x (canonicalRoute d) with h|h
   · change actualFreshPaperLiftPhaseJan02 cut x d=1 at h
     rw [h,one_mul] at hp
@@ -123,7 +122,7 @@ theorem actualFreshPaperLiftPhaseReverseJan02(cut x y:Paper.Lattice N)(d:LiftVec
   · change actualFreshPaperLiftPhaseJan02 cut x d= -1 at h
     rw [h,neg_mul,one_mul] at hp
     calc
-      _= -1:=by linear_combination -hp
+      _= -1:=by linear_combination hp
       _=_:=h.symm
 
 /-- Keep genuine structural zero labels, including the original
