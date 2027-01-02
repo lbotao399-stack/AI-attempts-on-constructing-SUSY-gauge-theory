@@ -37,6 +37,7 @@ import ActualCorrectedRegionWordPriceJan02
 import ActualExplicitOriginalRegionOrdinalJan02
 import ActualExplicitPickedRegionReadBridgeJan02
 import ActualExplicitGlobalMatchingFromFibersJan02
+import ActualExplicitProjectedFiberGraphJan02
 import ActualRatioPhysicalColorSaturationJan02
 import ActualOrdinaryMeanDetColorJan02
 import ActualFreshCShortPhysicalSelectorJan02
@@ -4255,7 +4256,13 @@ structure ActualExplicitMasterAssemblyChecksJan02 where
   -- Each record is the original local selected record lifted by the
   -- increasing absolute input map. It matches exactly the assembled
   -- absolute-label choice on its own numbered fiber.
+  -- Full physical component label assigned to each member key
+  -- by the selected complete local record before reassembly.
+  componentOf:Key→Key
   fiberOwner:Fin idxLen→Key
+  fiberOwnerPhysical:∀i:Fin idxLen,∃k:Key,
+    actualExplicitMasterSlotOwnOfValidJan02 pA valid (gkey pA i)=some k ∧
+      fiberOwner i=componentOf k
   fiberRecord:∀c:Key,XuGap.ActualOriginalWickReassemblyJan02.ActualGeneratedFiberJan02
     (gd pA) fiberOwner c
   -- Exact ordered records are checked against raw original
@@ -4275,6 +4282,15 @@ structure ActualExplicitMasterAssemblyChecksJan02 where
   defaultExact:∀k,(traceA k).defaultRepresentative=(t k).defaultRepresentative
   guardExact:∀k,(traceA k).guard=(t k).guard
 variable (H:ActualExplicitMasterAssemblyChecksJan02 t X Y Z)
+
+theorem actualExplicitMasterAssembledFiberOfOwnerJan02
+    (i:Fin idxLen)(k:Key)
+    (hk:actualExplicitMasterSlotOwnOfValidJan02 pA H.valid (gkey pA i)=some k):
+    H.fiberOwner i=H.componentOf k:=by
+  obtain ⟨k',hk',h⟩:=H.fiberOwnerPhysical i
+  rw [hk] at hk'
+  have he:k=k':=Option.some.inj hk'
+  simpa [←he] using h
 
 theorem actualExplicitMasterAssembledPhysicalMatchJan02:
     actualOldProvenancePhysicalMatch432 WMaster (ga pA) (gc pA) (gd pA):=by
@@ -4361,19 +4377,77 @@ structure ActualExplicitMasterComponentAssemblyChecksJan02 where
   selectedIncidenceExact:∀k,(given k).selectedIncidence=(GlobalTable pA).selectedIncidence k
   rawComparisonIncidenceExact:∀k,
     (given k).rawComparisonIncidence=(GlobalTable pA).rawComparisonIncidence k
-  anchorExact:∀k,k∈anchors↔actualExplicitGlobalComponentAnchorJan02 DMn SLMn mult sites r Kset O
-    C.gaugeStep.L C.cutF globalOrder (GlobalTable pA) k=some k
-  signatureExact:∀k∈anchors,
+  -- The genuine local source supplies its own complete
+  -- restricted projected support graph and its first-key anchor.
+  -- Distinct local supports are disjoint BEFORE numeric evaluation.
+  componentAnchor:∀k,H.componentOf k∈anchors
+  componentSelf:∀k∈anchors,H.componentOf k=k
+  componentFirst:∀k∈anchors,
+    (globalOrder.filter (fun q=>H.componentOf q=k)).head?=some k
+  componentSupportDisjoint:∀i j,H.componentOf i≠H.componentOf j→
+    Disjoint
+      (projectedDecoratedSupport N M C.gaugeStep.L C.cutF
+        (actualOldOrdinaryProjectedGraphAdapter432 C.cutF (given i).decorated))
+      (projectedDecoratedSupport N M C.gaugeStep.L C.cutF
+        (actualOldOrdinaryProjectedGraphAdapter432 C.cutF (given j).decorated))
+  componentConnected:∀c (i j:{q:Key//H.componentOf q=c}),
+    (XuGap.mixedPackingGraph944 (fun q:{q:Key//H.componentOf q=c}=>
+      projectedDecoratedSupport N M C.gaugeStep.L C.cutF
+        (actualOldOrdinaryProjectedGraphAdapter432 C.cutF (given q.val).decorated))).Reachable i j
+  componentSignature:∀k∈anchors,sigs k=⟨
+    Finset.univ.filter (fun q=>H.componentOf q=k),
+    actualSelectedGasComponentSupport N M C.gaugeStep.L C.cutF Bank
+      (fun q=>actualOldOrdinaryProjectedGraphAdapter432 C.cutF (given q).decorated)
+      (Finset.univ.filter (fun q=>H.componentOf q=k)),
+    ((globalOrder.filter (fun q=>H.componentOf q=k)).flatMap (fun q=>(given q).read)).toFinset⟩
+variable (HC:ActualExplicitMasterComponentAssemblyChecksJan02 t X Y Z H given anchors sigs)
+
+theorem actualExplicitMasterAssembledReachableJan02(i j:Key):
+    (actualProjectedDecoratedComponents N M C.gaugeStep.L C.cutF
+      (fun q=>actualOldOrdinaryProjectedGraphAdapter432 C.cutF (GlobalTable pA).table.decorated q)).Reachable i j
+      ↔H.componentOf i=H.componentOf j:=by
+  have he:(GlobalTable pA).table.decorated=fun k=>(given k).decorated:=
+    funext (fun k=>(HC.decoratedExact k).symm)
+  rw [he]
+  exact actualProjectedPhysicalFiberReachableIffJan02 H.componentOf C.gaugeStep.L C.cutF
+    (fun k=>(given k).decorated) HC.componentSupportDisjoint HC.componentConnected i j
+
+theorem actualExplicitMasterAssembledComponentMembersJan02(k:Key):
+    actualExplicitGlobalComponentKeysJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+      globalOrder (GlobalTable pA) k=Finset.univ.filter (fun q=>H.componentOf q=H.componentOf k):=by
+  ext q
+  unfold actualExplicitGlobalComponentKeysJan02 actualOldLaterBranchComponent432 actualPhysicalComponentOf
+  rw [actualSelectedGasComponent_mem,Finset.mem_filter]
+  simp [actualExplicitMasterAssembledReachableJan02 t X Y Z H given anchors sigs HC,eq_comm]
+
+theorem actualExplicitMasterAssembledAnchorJan02(k:Key):
+    actualExplicitGlobalComponentAnchorJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+      globalOrder (GlobalTable pA) k=some (H.componentOf k):=by
+  unfold actualExplicitGlobalComponentAnchorJan02
+  rw [actualExplicitMasterAssembledComponentMembersJan02 t X Y Z H given anchors sigs HC]
+  simpa using HC.componentFirst (H.componentOf k) (HC.componentAnchor k)
+
+theorem actualExplicitMasterAssembledSignatureJan02(k:Key)(hk:k∈anchors):
     actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
-      globalOrder (GlobalTable pA) k=sigs k
-variable (HC:ActualExplicitMasterComponentAssemblyChecksJan02 t X Y Z given anchors sigs)
+      globalOrder (GlobalTable pA) k=sigs k:=by
+  rw [HC.componentSignature k hk]
+  unfold actualExplicitGlobalComponentSignatureJan02 actualExplicitGlobalComponentReadListJan02
+  rw [actualExplicitMasterAssembledComponentMembersJan02 t X Y Z H given anchors sigs HC,HC.componentSelf k hk]
+  have hD:(GlobalTable pA).table.decorated=fun q=>(given q).decorated:=
+    funext (fun q=>(HC.decoratedExact q).symm)
+  have hR:(GlobalTable pA).keyRead=fun q=>(given q).read:=
+    funext (fun q=>(HC.readExact q).symm)
+  rw [hD,hR]
+  simp
 
 theorem actualExplicitMasterAssembleClassJan02(hAdmitted:(GlobalTable pA).table.admissible)
     (k:Key)(hk:k∈anchors):pA∈Group k (sigs k):=by
   classical
   apply Finset.mem_filter.mpr
-  exact ⟨actualExplicitMasterAssembleInGlobalJan02 t X Y Z,
-    hAdmitted,(HC.anchorExact k).mp hk,HC.signatureExact k hk⟩
+  refine ⟨actualExplicitMasterAssembleInGlobalJan02 t X Y Z,hAdmitted,?_,?_⟩
+  · rw [actualExplicitMasterAssembledAnchorJan02 t X Y Z H given anchors sigs HC,
+      HC.componentSelf k hk]
+  · exact actualExplicitMasterAssembledSignatureJan02 t X Y Z H given anchors sigs HC k hk
 
 theorem actualExplicitMasterAssembleProjectionJan02(k:Key):
     MasterProjection pA (sigs k)=
