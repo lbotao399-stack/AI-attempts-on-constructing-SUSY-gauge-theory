@@ -1,0 +1,1 @@
+Actual signed four-case native elementary square equals literal positive curl with sign and stem retreat; preserves zero axis labels and stem length +2. Shortest tie winding registration separate. Strict native and B7 peer ACCEPT.

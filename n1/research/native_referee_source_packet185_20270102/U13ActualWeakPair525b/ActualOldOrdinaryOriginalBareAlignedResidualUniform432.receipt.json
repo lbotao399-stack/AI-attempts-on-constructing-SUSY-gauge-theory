@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldOrdinaryOriginalBareAlignedResidualUniform432",
+  "sourceSHA256": "46cae9fa78955d7fdbee7b540575edf8d075d14039050501e944021ea7ec3140",
+  "logSHA256": "8a86f1bae50587e10d4e9f8484d221b00539dcada30ac8dbdae531e16f6ec89f",
+  "objectSHA256": "ac6f1d48f87bf068f42a7936056d066c50258e17a84f655ca9b7d77c66fc212f",
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Exact actual bare first ordinary aligned residual half, fixed positive a/eps before actual periods/fields, sign/corrector data and empty prior supplied; coarse repair/root hU/clip constraints explicit."
+}

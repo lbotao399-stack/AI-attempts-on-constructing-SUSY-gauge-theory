@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldOrdinaryOriginalStationarySwapRoster432",
+  "sourceSHA256": "62b7e2ff0200ad407573f5956612afe0d41d74b1f14874ae3b179f8fe14fb69a",
+  "logSHA256": "acf23c8e160f2d3b2b3c4bdf22ee6b3914571d6e8253ec9a424db8095de8392c",
+  "objectSHA256": "49ea794879e5b42729fde814bfcefe48e5cfc3f63ab4ca7f8959ca93fae6c4a7",
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Exact native original Additive path edit/chain signed swap occurrence telescope, stems and signs literal, count equals chainSwaps. Same-lift/winding/tie registration separate."
+}

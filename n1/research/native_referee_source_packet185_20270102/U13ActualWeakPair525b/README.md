@@ -1,0 +1,1 @@
+Exact actual bare first ordinary aligned residual half, fixed positive a/eps before actual periods/fields, sign/corrector data and empty prior supplied; coarse repair/root hU/clip constraints explicit. Strict native and B7 peer ACCEPT.

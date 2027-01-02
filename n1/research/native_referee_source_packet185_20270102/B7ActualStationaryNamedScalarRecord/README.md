@@ -1,0 +1,1 @@
+Exact 39-field scalar proof record of original scheduled owner, and actual producer from literal stationary at-s event with exact r/v/cut and threshold. Original stage t/tc, affected/weak/delay/annular prices all populated on the same s; no independent numerical field callback. Physical source and matrix/geometry admissions remain separate. Both native trust0.

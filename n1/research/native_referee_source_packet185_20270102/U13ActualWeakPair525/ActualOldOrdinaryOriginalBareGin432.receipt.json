@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldOrdinaryOriginalBareGin432",
+  "sourceSHA256": "7eb34a235b2f5b49b9a68eb354d82b4ff3999c97cb6ceb3b11139c1cc5c65e18",
+  "logSHA256": "159bd30fd18cb2d6e7403fdd380623d1bb7096bdba10d7cba5881298994f0fa1",
+  "objectSHA256": "261a4bc7f376395a3b54eca66c88cf1f14fb764793ee7e3b52e8f570f9bdfd34",
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Literal native empty path bank for original bare initial key1/key2 Empty, exact reserve/endpoint and zero positive mass. Not a model of later generated Gin."
+}

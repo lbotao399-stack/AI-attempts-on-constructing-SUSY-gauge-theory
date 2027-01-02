@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldOrdinaryOriginalStationaryFaceRoster432",
+  "sourceSHA256": "03e19b4ca1f309580067e3f2b98409d2dc211b42078754083357c557d0509ea6",
+  "logSHA256": "dd4a92c560e393dedbe19bf28799a6b5c2038efed4850c4d09b6f2445040d24b",
+  "objectSHA256": "8f938a7992077cbae18157ca0618cf638d497a559b8607b56f1ed369797fa29e",
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Actual signed four-case native elementary square equals literal positive curl with sign and stem retreat; preserves zero axis labels and stem length +2. Shortest tie winding registration separate."
+}
