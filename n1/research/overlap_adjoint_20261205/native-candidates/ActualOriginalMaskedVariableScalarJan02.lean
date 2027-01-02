@@ -81,7 +81,7 @@ def correctedPhysicalMaskedVariableScalarReads (i j:PS)
       keepRi keepJi keepRo keepJo).Path i j):List Read :=
   correctedPositiveScalarReads L0 W C.cutC (C.gaugeHs++[C.gaugeStep])
     C.row.σout incOut Rout C.a lo hi keepRo keepJo A0 Aflat shape keepLog Iin Scl
-    (nativeRead M C.cutC coarse)
+    (coarseReadOfOriginal M C.cutC coarse)
     (correctedIncomingParentReads L0 U V W assigned F d0 χ
       C.cutF C.cutC C.gaugeHs σin incIn Rin C.a keepRi keepJi raw repaired assignment coarse)
     (correctedRawSclReads S meshes rawCoarse v X3 X4 keepS weightS hwS rawCoarseRead)

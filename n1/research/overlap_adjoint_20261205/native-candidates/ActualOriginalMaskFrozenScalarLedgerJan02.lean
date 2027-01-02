@@ -31,6 +31,35 @@ local instance : NeZero M.val := ⟨M.ne_zero⟩
 local notation "PS" => Paper.ActualAuthorGeneratedExteriorRead432.Slot M
 local notation "FS" => Paper.ActualAuthorGeneratedExteriorRead432.Slot N
 
+
+/-- Exact old-own scalar chart: current fine centered e+c and
+previous standard centered coarse e are one physical stored
+link, including arbitrary translated physical cut. -/
+theorem correctedOldOwnScalarFieldEq (L:ℕ)(cutF:Paper.Lattice N)
+    (Fσ:Config N.val)(e:Paper.Lattice N×Fin 4):
+    centeredCoarseOfOriginal N cutF Fσ e=
+      centeredFineOfOriginal N L cutF Fσ
+        (e.1+(fun _=>(((L-1)/2:ℕ):ZMod N.val)),e.2) := by
+  unfold centeredCoarseOfOriginal centeredFineOfOriginal actualCenteredCoarseField
+    actualCenteredFineField
+  congr 1
+  congr 1
+  funext μ
+  simp [actualCenteredCoarseShift,actualCenteredFineShift]
+  abel
+
+theorem correctedOldOwnScalarReadEq (L:ℕ)(cutF:Paper.Lattice N)
+    (reads:Link N.val→List Read)(e:Paper.Lattice N×Fin 4):
+    coarseReadOfOriginal N cutF reads e=
+      fineReadOfOriginal N L cutF reads
+        (e.1+(fun _=>(((L-1)/2:ℕ):ZMod N.val)),e.2) := by
+  unfold coarseReadOfOriginal fineReadOfOriginal actualCenteredCoarseRead actualCenteredFineRead
+  congr 1
+  congr 1
+  funext μ
+  simp [actualCenteredCoarseShift,actualCenteredFineShift]
+  abel
+
 /-- Previous actual R_in/J_in/unit moment, evaluated in its own
 original one-site AP chart on the corrected Fsigma (not shifted
 a second time through a new current centered chart). -/
@@ -41,7 +70,7 @@ def correctedIncomingFineBank (L:ℕ)(U V:Config N.val)(W:Config M.val)
     (keepRi:Finset (ActualFirstStationaryScalarRootKey incIn))
     (keepJi:Finset (ActualFirstStationaryUnitRootKey N)):PathMatrix FS FS :=
   actualOldStationaryScalarAveragedI432 incIn Rin gaugeIn σin
-    (paperConfig N cutF (maskFrozenFine L W U V assigned F d0 χ))
+    (centeredCoarseOfOriginal N cutF (maskFrozenFine L W U V assigned F d0 χ))
     cutF 1 a keepRi keepJi
 
 def correctedIncomingParentBank (L:ℕ)(U V:Config N.val)(W:Config M.val)
@@ -84,9 +113,9 @@ def correctedIncomingParentReads (L:ℕ)(U V:Config N.val)(W:Config M.val)
     (p:(correctedIncomingParentBank L U V W assigned F d0 χ cutF cutC
       gaugeIn σin incIn Rin a keepRi keepJi).Path i j):List Read :=
   actualOldStationaryScalarAveragedIReads432 incIn Rin gaugeIn σin
-    (paperConfig N cutF (maskFrozenFine L W U V assigned F d0 χ))
+    (centeredCoarseOfOriginal N cutF (maskFrozenFine L W U V assigned F d0 χ))
     cutF 1 a keepRi keepJi
-    (nativeRead N cutF (correctedFineRead N M L assigned F raw repaired assignment coarse))
+    (coarseReadOfOriginal N cutF (correctedFineRead N M L assigned F raw repaired assignment coarse))
     p.val.1 p.val.1 p.val.2
 
 /-- Exact positive local scalar ledger with actual outgoing measured R/J
@@ -102,10 +131,10 @@ def correctedPositiveScalarBank
     (shape:∀i,(A.bank 0).Path i i≃(Aflat.bank 0).Path i i)
     (keepLog:Finset (ActualPhysicalContourRootKey A))
     (Iin Scl:PathMatrix PS PS):PathMatrix PS PS :=
-  let R := actualStationaryScalarAveragedRBank incOut Rout (paperConfig M cutC W)
+  let R := actualStationaryScalarAveragedRBank incOut Rout (centeredCoarseOfOriginal M cutC W)
     cutC L a keepRo
   let J := actualOldStationaryScalarAveragedJBank432 gaugeOut σout
-    (paperConfig M cutC W) cutC L a keepJo
+    (centeredCoarseOfOriginal M cutC W) cutC L a keepJo
   let Log := actualPhysicalContourScalarFiniteBank A Aflat shape L cutC lo hi keepLog
   let uf:ℂ := (actualStationaryMeasuredUf incOut Rout : ℂ)
   addPath (actualStationaryPositiveScalarPath432 R J Log Scl uf) (scalePath (-1) Iin)
@@ -164,7 +193,7 @@ def correctedRegionScalarBank {q:ℕ}(Fσ Vstar:Config N.val)
     (keepRi:Finset (ActualFirstStationaryScalarRootKey incIn))
     (keepJi:Finset (ActualFirstStationaryUnitRootKey N)):PathMatrix FS FS :=
   actualOldStationaryScalarAveragedI432 incIn Rin gaugeIn σin
-    (paperConfig N cutF (correctedRegionField Fσ Vstar regionOf stage))
+    (centeredCoarseOfOriginal N cutF (correctedRegionField Fσ Vstar regionOf stage))
     cutF 1 a keepRi keepJi
 
 /-- Retain the original searched region query even on a negative
@@ -185,9 +214,9 @@ def correctedRegionScalarReads {q:ℕ}(Fσ Vstar:Config N.val)
     (p:(correctedRegionScalarBank Fσ Vstar regionOf stage cutF gaugeIn σin
       incIn Rin a keepRi keepJi).Path i j):List Read :=
   actualOldStationaryScalarAveragedIReads432 incIn Rin gaugeIn σin
-    (paperConfig N cutF (correctedRegionField Fσ Vstar regionOf stage))
+    (centeredCoarseOfOriginal N cutF (correctedRegionField Fσ Vstar regionOf stage))
     cutF 1 a keepRi keepJi
-    (nativeRead N cutF (correctedRegionLinkReads regionOf stage rF rV query)) i j p
+    (coarseReadOfOriginal N cutF (correctedRegionLinkReads regionOf stage rF rV query)) i j p
 
 /-- The original same fixed diagonal source path at every region,
 not the difference of separately grouped unsigned scalars. -/
@@ -362,7 +391,7 @@ def correctedPhysicalMaskedScalarReads (i j:PS)
       keepRi keepJi keepRo keepJo).Path i j):List Read :=
   correctedPositiveScalarReads L0 W C.cutC (C.gaugeHs++[C.gaugeStep])
     C.row.σout incOut Rout C.a lo hi keepRo keepJo A0 Aflat shape keepLog Iin Scl
-    (nativeRead M C.cutC coarse)
+    (coarseReadOfOriginal M C.cutC coarse)
     (correctedIncomingParentReads L0 U V W assigned F d0 χ
       C.cutF C.cutC C.gaugeHs σin incIn Rin C.a keepRi keepJi raw repaired assignment coarse)
     (correctedRawSclReads S meshes rawCoarse v X3 X4 keepS weightS hwS rawCoarseRead)
@@ -385,3 +414,6 @@ end
 
 #print axioms Step17Source.Occupied.OriginalMaskFrozenScalarLedgerJan02.correctedPhysicalMaskedScalarBank
 #print axioms Step17Source.Occupied.OriginalMaskFrozenScalarLedgerJan02.correctedPhysicalMaskedScalarReads
+
+#print axioms Step17Source.Occupied.OriginalMaskFrozenScalarLedgerJan02.correctedOldOwnScalarFieldEq
+#print axioms Step17Source.Occupied.OriginalMaskFrozenScalarLedgerJan02.correctedOldOwnScalarReadEq
