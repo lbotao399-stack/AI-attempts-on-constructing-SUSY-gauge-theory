@@ -1,0 +1,2 @@
+# Exact positive ordered internal-hit half-price chain mass
+Native Lean4.32 trust0 EXIT0 standard3 B7 ACCEPT dd6b67e8/f7d30929. For one prescribed actual repeated occurrence p in u++p::v, exact factorization uses same p. Prefix terminal E sums to E^(k+1) entry, column E cap δ^(k+1); suffix terminal A sums to E^l A, row E/A cap δ^l a. Positive products factor yielding δ^(k+1+l) a, no period-sized cardinal and all repeated occurrences retained. No original physical support union or labelled mass population asserted.

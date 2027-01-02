@@ -1,0 +1,1 @@
+Exact original integer-cover ordered descriptor periodization. Literal signedNet coordinate map and actual native site coords; negative signed step uses true predecessor, list map preserves ordered multiplicity. Native trust0 EXIT0 both named standard3, independent B1 ACCEPT source2ce80416/log65b4a483/obj6e789ff8. No cross-period coefficient or convergence inferred.
