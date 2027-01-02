@@ -36,3 +36,42 @@ branch for the calculations here.
   induced local mass, including the index-two coefficients.
   The small-box and full-sum issues are different.
 
+
+## Fixed revisions and arithmetic
+
+[PR 3082](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/4744571ca3b0aa1730402eed9b482d6ea2d6a9a4/n1/research/overlap_adjoint_20261205/CompactGauge/INDEPENDENT_CROSS_AUDIT.md)
+examined 5e27b9a6. Its 21 disputed weights sum to 21.40.
+Its remaining 35.70 counts some consumers of disputed inputs.
+For example C11 is disputed but its consumer D01.1 was counted.
+Use the transitive prerequisite check here instead. No score
+in that review carries to a new proof.
+
+In [the SU(3) review](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7f715f686954d99f6fac0ac55de252bb826c5425/n1/su3/reviews/A01.md)
+at 7f715f68 the proposed bare weight at the identity for
+$\beta=0$ is one. [The actual proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7f715f686954d99f6fac0ac55de252bb826c5425/n1/su3/proofs/finite.md)
+gives a convolution of squared bumps, hence a value at most
+$e^{-2}$. The same review's [mass description](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7f715f686954d99f6fac0ac55de252bb826c5425/n1/su3/reviews/B08.1.md)
+includes a separation of one third the period, whereas
+[calibration §1](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/blob/7f715f686954d99f6fac0ac55de252bb826c5425/n1/su3/proofs/calibration.md) imposes
+$\rho\le\ell/4$. The recorded 103/103 was reproducible by
+the checker including the 427 repository files and all 72
+Python files under checks. Those two mismatches alone rule
+out treating it as a verification of these calculations.
+They do not disprove either construction. The [octet
+assessment](SU3.md) starts at zero, uses $r=1/240$, and
+rechecks the extra migration clauses separately.
+
+## Repairs
+
+* [C08](proofs/regulator.md) now pays for a product of link balls
+  and all moving rows before the choice of mass.
+* [E01](proofs/channels.md) includes the order-two, neutral and
+  mixed ranks. [E04](proofs/ward.md) gives the ordered derivatives
+  with explicit signs, reproduced by
+  [minor recursion](checks/derivative.py).
+* E03 and E05 use [the actual conditional central law](proofs/toral.md)
+  and [the folded count](proofs/count.md). The subtraction is
+  made before gauge averaging. The fast-coupling estimate is
+  a weighted pointwise and normalized total variation estimate,
+  including the correlated class probabilities. The bare unweighted
+  supremum on exceptional central fields is not used.
