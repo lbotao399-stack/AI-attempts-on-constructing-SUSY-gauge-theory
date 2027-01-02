@@ -1,0 +1,57 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T23:00:11+08:00
+Input main 6ff227f9c858da07a697adfef460b7fd477a1fb9 plus the 264 preceding thin modules at 29237b7f435994b4b63d55fa3526fba5c2d64dad
+Formal assembly 42f7a7c53f36b457914ee117de7a1a465633b998
+2143 upstream sources and verified object files, all direct dependency lists checked
+32 new modules, 1 import and query file, two separate output directories
+73 theorems, 29 definitions and two abbreviations
+104 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 0fdb4e8336e5283f963163776f30d89a8c367b91aa4c1511054e1578339b8265
+df351fa257ed6e86a88a5d1e97c6a091e0fb5609ab5b28bd4cf3b2d6184adf5c MODULES.sha256
+7b2dce05d60b3b826ab0c3ce73245289a4192b3f5f101bbf2f88d00b9fa7f930 declarations.tsv
+12e9dba9d1ba3caa5c3a63088327ddd237cc25b801ce72a41df2f5a0d2cca14e upstream.tsv
+cd80cde9640df34255feada518c1e5cc7eec2d8a4d55de027fcc6b8e9ac8bb87 outputs.sha256
+144fc38638c4fd263121cc9ecaa59263e623362627b1305ceb568915eef57c25 upstream-objects.sha256
+eccd5150df5bd4e4032b77040bffb13bf5e117f4ebf237936fc513b0db838332 axioms.json
+774119c332926d87fbae5c25b3a8f0ff38d6d2f286d44e354b2d60e0773a0ef0 verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetThinSinglets/Marks 2027-01-02T23:00:16+08:00
+ok TargetThinSinglets/Taylor 2027-01-02T23:00:19+08:00
+ok TargetThinSinglets/Growth 2027-01-02T23:00:23+08:00
+ok TargetThinSinglets/Slot 2027-01-02T23:00:26+08:00
+ok TargetThinSinglets/Translation 2027-01-02T23:00:30+08:00
+ok TargetThinSinglets/Grid 2027-01-02T23:00:33+08:00
+ok TargetThinSinglets/Reading 2027-01-02T23:00:36+08:00
+ok TargetThinSinglets/Scale 2027-01-02T23:00:40+08:00
+ok TargetThinSinglets/Upper 2027-01-02T23:00:43+08:00
+ok TargetThinSinglets/Additive 2027-01-02T23:00:46+08:00
+ok TargetThinSinglets/Moments 2027-01-02T23:00:49+08:00
+ok TargetThinSinglets/Reverse 2027-01-02T23:00:53+08:00
+ok TargetThinSinglets/Measured 2027-01-02T23:00:56+08:00
+ok TargetThinSinglets/SameGrid 2027-01-02T23:00:59+08:00
+ok TargetThinSinglets/Ordered 2027-01-02T23:01:02+08:00
+ok TargetThinSinglets/Deposit 2027-01-02T23:01:06+08:00
+ok TargetThinSinglets/Expansion 2027-01-02T23:01:09+08:00
+ok TargetThinSinglets/Packets 2027-01-02T23:01:12+08:00
+ok TargetThinSinglets/Cells 2027-01-02T23:01:15+08:00
+ok TargetThinSinglets/Split 2027-01-02T23:01:18+08:00
+ok TargetThinSinglets/Local 2027-01-02T23:01:22+08:00
+ok TargetThinSinglets/Separated 2027-01-02T23:01:25+08:00
+ok TargetThinSinglets/Support 2027-01-02T23:01:28+08:00
+ok TargetThinSinglets/Remainder 2027-01-02T23:01:31+08:00
+ok TargetThinSinglets/Equivalence 2027-01-02T23:01:35+08:00
+ok TargetThinSinglets/Weave 2027-01-02T23:01:38+08:00
+ok TargetThinSinglets/Tuples 2027-01-02T23:01:41+08:00
+ok TargetThinSinglets/Coordinates 2027-01-02T23:01:44+08:00
+ok TargetThinSinglets/Physical 2027-01-02T23:01:48+08:00
+ok TargetThinSinglets/Radii 2027-01-02T23:01:51+08:00
+ok TargetThinSinglets/Witness 2027-01-02T23:01:54+08:00
+ok TargetThinSinglets/Application 2027-01-02T23:01:57+08:00
+ok CheckThinSinglets 2027-01-02T23:02:00+08:00
+byte-exact
+Cold verification finished 2027-01-02T23:02:02+08:00
+Independent process, leanchecker -v --fresh CheckThinSinglets
+replaying CheckThinSinglets with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 22:23.94
+Maximum resident set size (kbytes): 8989156
+Exit status: 0
+Replay and integrity verification finished 2027-01-02T23:22:29+08:00
