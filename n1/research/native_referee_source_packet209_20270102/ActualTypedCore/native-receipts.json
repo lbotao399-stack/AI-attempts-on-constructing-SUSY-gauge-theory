@@ -1,0 +1,82 @@
+[
+  {
+    "module": "ActualOldNativeRegisteredResidueCore432",
+    "sourceSHA256": "e04d6c3074dd446df03ee53410d39ff5368fe36b3dd902e4df62c7fd3eef0b60",
+    "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "objectSHA256": "136976a54d8aff696f4e41cc7343df85e4fcd2d2b8ad11366b91b6cae5262dfa",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": null
+  },
+  {
+    "module": "ActualOldNativeRegisteredMStructuralCore432",
+    "sourceSHA256": "7d08941a725f68de25794f0f13f197bf1c68547fa2b5e3225b96162ae133a81e",
+    "logSHA256": "1e1846f1d312bc6c6938990184745842650c48ae0038c70795b0f58dfef22cd9",
+    "objectSHA256": "ced4adb601199e12af042e60f78a1c666056ac8e9fbf11c36682630e0bc6a01f",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": null
+  },
+  {
+    "module": "ActualOldNativeInputRawReplacementCore432",
+    "sourceSHA256": "5b0f717d722997353005a8223f3feb42ebf7f2ea355ac7b854d3c00bb47180a3",
+    "logSHA256": "d50589693c31bbc7b11890a8b0daa3ae704bcb82fe2c30e53c03df6d4e83e034",
+    "objectSHA256": "9bd38903dbd242a15b76eaa8bed323bea929beb8a063a33a64d373beeaf5a86b",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "ActualOldNativeHeldSixEnergyReadEq432": "83b262ed5daf49d54da5c54f48c02a61291abb49891d5786053cdbf9fdbc4b8b"
+    }
+  },
+  {
+    "module": "ActualOldNativeHeldRegisteredInputWithQCore432",
+    "sourceSHA256": "62d0b7587f3cc9f55800b6e785a782d55c6567dd7a3f97d6a2bd7d0190c63e74",
+    "logSHA256": "68c1b2abf9e48b64a6b19919f44aa69d00c5a501a2597e6f47dcf2210adf6488",
+    "objectSHA256": "8794c4610fcace4c79f8e3d679718f98d0b48af6d0a1fa0d8949cfddb830b529",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "ActualOldNativeInputRawReplacementCore432": "9bd38903dbd242a15b76eaa8bed323bea929beb8a063a33a64d373beeaf5a86b",
+      "ActualOldNativeRegisteredFineSecondaryRead432": "50393718dd840299d3fad828eb18fdee03d22029eb6e6e850bf67aee78b39a59"
+    }
+  },
+  {
+    "module": "ActualOldNativeRegisteredDynamicInputCore432",
+    "sourceSHA256": "a2e53aa7ff96f3aefa660aab0f501c2770c836d1d3c303b4497f85fa7ecf102d",
+    "logSHA256": "993d5a9059d3edf9b86bc26f0fc0ec52db4d7d5658e2b5c7e1882fa8aa2772c5",
+    "objectSHA256": "49448634f6bfcc2ced769ab7625ae5f830b6185d8e68acc15a1fdef6ba50dcec",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "ActualOldNativeHeldRegisteredInputWithQCore432": "8794c4610fcace4c79f8e3d679718f98d0b48af6d0a1fa0d8949cfddb830b529",
+      "ActualOldNativeRawFullBondLikelihoodReadLocal432": "42e7456b20aa45e28c9982fc02ef45685ebf391119246c7c63453d797251659b"
+    }
+  },
+  {
+    "module": "ActualOldNativeHeldRegisteredWithQRead432",
+    "sourceSHA256": "d50001093af3d733ef2ec8d939200a0a4b0aeb80886d9689b4c066bdcc1f526e",
+    "logSHA256": "6f2a01c855819a9378e5c4c4ca8069f0ddf58a66c31d68c12e37355edf26bffa",
+    "objectSHA256": "7d14d2d49ba8cfe2722c3938eee0520c17483e5b54a51b8e8675f82594dfbc74",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": null
+  },
+  {
+    "module": "ActualOldNativeRegisteredDynamicRawRead432",
+    "sourceSHA256": "b5f8e41d0c347a49e2d8ad6fa35e8579cbc59c919ddad693ed5954e13f996b56",
+    "logSHA256": "7ca665b1ba2eb355c67c275283ed4863464ebd331633561d54dbabb3b197311f",
+    "objectSHA256": "429a7a427a58b55d97393ec80e7ac3e7817f6d8ace43586872b8136f16258823",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": null
+  },
+  {
+    "module": "ActualOldNativeRegisteredFullDynamicRawEnergyRead432",
+    "sourceSHA256": "533e4e7db3cb7fb7ba2c8697653a5fb7e7a57a0c6fd185f5db08a9c7b5edc0ed",
+    "logSHA256": "10a1969d202a929b62676fdc35d88d4e637d7ac725e237df272a28f50552985b",
+    "objectSHA256": "642a3413d7063ced68e8e3608a6ca7ee707d99e4f17a255c982dc1c7c539706d",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": null
+  },
+  {
+    "module": "ActualOldNativeSignedRegisteredRawFineNoiseRead432",
+    "sourceSHA256": "a018c970dab73346dd70091095dbf860528f35b572c5f1e97f1c1dc549a31a45",
+    "logSHA256": "129eaa454de08f2e5a4b4af1ffff6ac31a1a93b51bb7fc255971bdca46e9bb22",
+    "objectSHA256": "6d377961477ab8d31618f2f889cabb0e767c46b6be5b118582775893d4f0b201",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": null
+  }
+]

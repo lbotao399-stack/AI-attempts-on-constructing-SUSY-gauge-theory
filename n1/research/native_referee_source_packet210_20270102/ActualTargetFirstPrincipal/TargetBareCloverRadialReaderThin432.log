@@ -1,0 +1,10 @@
+TargetBareCloverRadialReaderThin432.lean:62:19: warning: This simp argument is unused:
+  false_and
+
+Hint: Omit it from the simp argument list.
+  simp only [̵e̵,̵f̵a̵l̵s̵e̵_̵a̵n̵d̵,̵a̵n̵d̵_̵f̵a̵l̵s̵e̵,̵i̵f̵_̵f̵a̵l̵s̵e̵]̵[̲e̲,̲ ̲a̲n̲d̲_̲f̲a̲l̲s̲e̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'TargetBareClover.radialBilinearColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBareClover.radialReadColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBareClover.radialReadReference' depends on axioms: [propext, Classical.choice, Quot.sound]

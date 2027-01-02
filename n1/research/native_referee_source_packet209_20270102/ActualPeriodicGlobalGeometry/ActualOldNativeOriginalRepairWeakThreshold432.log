@@ -1,0 +1,6 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-nondegenerate/src/ActualOldNativeOriginalRepairWeakThreshold432.lean:22:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'XuGap.ActualRepairRectCuts432.actualOriginalRepairWeakThresholdPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

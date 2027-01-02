@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeOriginalXiAlignedRepair432",
+  "sourceSHA256": "14e3dd9a03da1b3ebb8db0d81d84317a87934eed589d4c5811f6a0fd81739a58",
+  "logSHA256": "ad1d2e34c8a1cd04d5250717b896f4c2e6501591432b1e5c56932fbfc39c83fe",
+  "objectSHA256": "47b69f1469b3fbba7bd6a20bfd3749c9889969ab7606112997a1ceec9fe7d9cc",
+  "exit": 0,
+  "wallSeconds": 168.15215695400002,
+  "directImports": {
+    "ActualOldNativeOriginalXiFixedReferenceCap432": "a74fcb383df516b86e224a79d520be575912884af1c8e7810dd35f3c41da9754",
+    "ActualOldNativeScheduledPairBorel432": "3effb972c0b65347b32967f8e3cee656e1c42cc666fa1db14364975dc75282f2",
+    "ActualOldNativeOriginalGeneratedReferenceCap432": "c98ba694912640ca2e4584ed2c133d791f62b016283f99fdeaa4b6570fcf02ce"
+  }
+}

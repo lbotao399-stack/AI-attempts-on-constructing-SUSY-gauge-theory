@@ -1,0 +1,31 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-nondegenerate/src/Step05ActualOriginalPeriodicPatchDescent432.lean:19:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualRepairRectCuts432.actualWindowMonotone432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-nondegenerate/src/Step05ActualOriginalPeriodicPatchDescent432.lean:23:18: warning: 'change _ ≤ _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-nondegenerate/src/Step05ActualOriginalPeriodicPatchDescent432.lean:104:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualRepairRectCuts432.actualLiftFacetWindowMatch432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-nondegenerate/src/Step05ActualOriginalPeriodicPatchDescent432.lean:125:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualRepairRectCuts432.periodicFacetNormalizedUnpack432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-nondegenerate/src/Step05ActualOriginalPeriodicPatchDescent432.lean:139:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualRepairRectCuts432.actualPeriodicFacetMem432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualRepairRectCuts432.actualPeriodicPatchFacets432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualPeriodicPatchAllDescents432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

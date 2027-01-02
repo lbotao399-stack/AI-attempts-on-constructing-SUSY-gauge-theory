@@ -1,0 +1,9 @@
+'XuGap.ActualRepairRectCuts432.actualPeriodicCellSitesCard432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualOriginalOrientedNetLength432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualOriginalOrderedCellNetLength432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

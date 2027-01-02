@@ -1,0 +1,44 @@
+TargetBareCloverActualFirstPrincipalMatrix432.lean:38:10: warning: Variable name `p` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+TargetBareCloverActualFirstPrincipalMatrix432.lean:74:31: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵,̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵P̵r̵i̵n̵c̵i̵p̵a̵l̵D̵i̵a̵g̵4̵3̵2̵,̵e̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲P̲r̲i̲n̲c̲i̲p̲a̲l̲D̲i̲a̲g̲4̲3̲2̲,̲ ̲e̲,̲ ̲e̲q̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverActualFirstPrincipalMatrix432.lean:80:26: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵R̵a̵d̵i̵a̵l̵O̵p̵e̵n̵S̵t̵r̵e̵n̵g̵t̵h̵,̵a̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵O̵p̵e̵n̵L̵e̵t̵t̵e̵r̵_̵a̵p̵p̵l̵y̵[̲a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲R̲a̲d̲i̲a̲l̲O̲p̲e̲n̲S̲t̲r̲e̲n̲g̲t̲h̲,̲ ̲a̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲O̲p̲e̲n̲L̲e̲t̲t̲e̲r̲_̲a̲p̲p̲l̲y̲ s tail hm hAd hodd, a̵s̵_̵p̵s̵i̵,̵s̵e̵c̵o̵n̵d̵_̵p̵s̵i̵,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵]̵a̲s̲_̲p̲s̲i̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲s̲e̲c̲o̲n̲d̲_̲p̲s̲i̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverActualFirstPrincipalMatrix432.lean:84:55: warning: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  simp [actualFirstPrincipalReadMatrix432,̵M̵a̵t̵r̵i̵x̵.̵d̵i̵a̵g̵o̵n̵a̵l̵_̵a̵p̵p̵l̵y̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverActualFirstPrincipalMatrix432.lean:91:60: warning: This simp argument is unused:
+  and_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵P̵r̵o̵d̵.̵e̵x̵t̵_̵i̵f̵f̵,̵S̵u̵b̵t̵y̵p̵e̵.̵e̵x̵t̵_̵i̵f̵f̵,̵e̵q̵_̵c̵o̵m̵m̵,̵a̵n̵d̵_̵c̵o̵m̵m̵,̵a̵n̵d̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵a̵n̵d̵_̵a̵s̵s̵o̵c̵]̵[̲P̲r̲o̲d̲.̲e̲x̲t̲_̲i̲f̲f̲,̲ ̲S̲u̲b̲t̲y̲p̲e̲.̲e̲x̲t̲_̲i̲f̲f̲,̲ ̲e̲q̲_̲c̲o̲m̲m̲,̲ ̲a̲n̲d̲_̲c̲o̲m̲m̲,̲ ̲a̲n̲d̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverActualFirstPrincipalMatrix432.lean:91:74: warning: This simp argument is unused:
+  and_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [Prod.ext_iff, ̲Subtype.ext_iff, ̲eq_comm, ̲and_comm, ̲and_left_comm,̵a̵n̵d̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'TargetBareClover.actualFirstPrincipalReadMatrixDiag432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBareClover.actualFirstPrincipalReadMatrixUnit432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBareClover.actualFirstPrincipalLabelCard432' depends on axioms: [propext, Classical.choice, Quot.sound]

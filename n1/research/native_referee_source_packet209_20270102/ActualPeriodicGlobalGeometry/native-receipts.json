@@ -1,0 +1,152 @@
+[
+  {
+    "module": "ActualOldNativeOriginalFramedRepairWitness432",
+    "sourceSHA256": "404b8ed15c262087486a88ef40cd27454fb6cb437bfd978a73d1a1fce33547ab",
+    "logSHA256": "c916f274d3d4616e34976121ed686aa58afd7801d2c72bb8b8ac2e65b7589145",
+    "objectSHA256": "1c212134f9fc196d0f99fe64ecdf733afc042e58fe4cb35fd189470e5924f90c",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "ActualOldNativeOriginalPeriodicChangedLinkWitness432": "527a95e9d3e53795321010e1f1917d7f087a1e34de5dc64eb0238f8fd4c2b819",
+      "ActualOldNativeOriginalGeneratedReferenceCap432": "c98ba694912640ca2e4584ed2c133d791f62b016283f99fdeaa4b6570fcf02ce"
+    }
+  },
+  {
+    "module": "Step05ActualOriginalCubes432",
+    "sourceSHA256": "57cfb5257e8cc2befdb624b1d8500a44e81ef7309b9155d91ab5f665093eb38c",
+    "logSHA256": "e6ab66d37bfd09c3f2b88f096c98280839f7464c2b73eeff1e6ce535bff41cbe",
+    "objectSHA256": "9c16484bd19ee1e1530c064ce09d39b5794f4717834dd450523289e91c239845",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "Step05ActualOriginalCenterPacking432": "bec46c27d86a057b4f357fd4a1993f0cf5d1c7e0423bac56c788778bc4fcdad4",
+      "Step05ActualOriginalPeriodicCellComplexBinding432": "5b893ab956dafa13165369b4a5976c42f9c578e336d5ca50f37d9423bf6fe462"
+    }
+  },
+  {
+    "module": "Step05ActualOriginalPeriodicPatchPass432",
+    "sourceSHA256": "4601bf44a15d628ecbdcb368bc045bba88916254c144906e0ca7e2f44bac1d05",
+    "logSHA256": "2cde3428cf27c951ae85619c48c984d979a9e8a68f300ac414311d5ba0d1f07f",
+    "objectSHA256": "89b2ffc82baa6144b61a75d75e131394765d952a8dab5d92ef52e75ac3f69298",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "Step05ActualOriginalPeriodicPatchMeeting432": "27f5dd5d963634633cb15438f9a73a978cfa9b715199543f4c0cfc55279f4ca0",
+      "Step05ActualOriginalRepairLiftedCellOwnership432": "1806ed7e597b173cb279ae0897198629735e21070ee6117b4e59a185d254a46c"
+    }
+  },
+  {
+    "module": "ActualOldNativeOriginalRepairWitnessReadRoster432",
+    "sourceSHA256": "d755b73227062135c7d7ee5f55bfd864c6b4e23116f6784de097725ffeab2443",
+    "logSHA256": "77dc9f465714d0ad0b3ec6f8c423b5a84d284a778ef5475dc0d3c92f73f072e0",
+    "objectSHA256": "a47cb73cc3aa12a7947149ab3a004c9b58c37c51f0f1cf9cdd43c0484380faca",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "ActualOldNativeOriginalPeriodicChangedLinkWitness432": "527a95e9d3e53795321010e1f1917d7f087a1e34de5dc64eb0238f8fd4c2b819"
+    }
+  },
+  {
+    "module": "Step05ActualOriginalPeriodicPatchDescent432",
+    "sourceSHA256": "758049dabf496ac51e841326ced521ead3d5859191100e79369f24d07ffd8a49",
+    "logSHA256": "331a0da46d64ceb53549b298739b84a3c166724acedaa1bb66f3b746c37ef421",
+    "objectSHA256": "bbe65b9caf399690ceab35e1aa69d8aed9aa996888bebadf1e75a4956e651154",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "Step05ActualOriginalPeriodicPatchPass432": "89b2ffc82baa6144b61a75d75e131394765d952a8dab5d92ef52e75ac3f69298"
+    }
+  },
+  {
+    "module": "Step05ActualOriginalPeriodicStratification432",
+    "sourceSHA256": "9a87e1206dd9960d33f424da98bf7a84cb1d88c430ce02f0c45189749495595e",
+    "logSHA256": "dd7cd5c27e4799aa42f8c70d35ef81167e12b21456dfb4fb327a2fbe115d8a1f",
+    "objectSHA256": "ed0e63386c90e448db20553a6b31779817d97599f3d0b42daa13b7da340e2247",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "Step05ActualOriginalPeriodicPatchDescent432": "bbe65b9caf399690ceab35e1aa69d8aed9aa996888bebadf1e75a4956e651154",
+      "Step05ActualOriginalCubes432": "9c16484bd19ee1e1530c064ce09d39b5794f4717834dd450523289e91c239845"
+    }
+  },
+  {
+    "module": "Step05ActualOriginalEndpointAncestry432",
+    "sourceSHA256": "96a81d627bcd086049690f76085b5f0b7bcd92c0e5aabf99f096467b747b9684",
+    "logSHA256": "7c6b16ca8ebe2d9cdd42d045ebe73386dfaec1210695f18deb2963cc36f5e44e",
+    "objectSHA256": "381d67fc23d39de0cf843b78c9914233d45c6cb7a0c483384786651bde1d6658",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "Step05ActualOriginalPeriodicPatchDescent432": "bbe65b9caf399690ceab35e1aa69d8aed9aa996888bebadf1e75a4956e651154",
+      "Step05ActualOriginalCubes432": "9c16484bd19ee1e1530c064ce09d39b5794f4717834dd450523289e91c239845"
+    }
+  },
+  {
+    "module": "Step05ActualOriginalOrderedOrientedNet432",
+    "sourceSHA256": "48fbc2170772275f9d04278ca5f5958eb70d1675901e2e9b2e517bd30495beb4",
+    "logSHA256": "552399f666acc9e19ef5defbfc818fcb92a3c6f31eb32b555cb419308cbc897f",
+    "objectSHA256": "8d953b3d318d3544d10e60a56c093e2fac12aa43f0682e46db7b3d55b534309d",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "Step05ActualOriginalPeriodicStratification432": "ed0e63386c90e448db20553a6b31779817d97599f3d0b42daa13b7da340e2247",
+      "ActualOldNativeOriginalRepairLocalNet432": "af6974de08f63679a1c589a36826716a6b87efac6fb0513c070771dc633168ac"
+    }
+  },
+  {
+    "module": "ActualOldNativeOriginalGlobalRationalCover432",
+    "sourceSHA256": "a440b76961b979edd0da6153dc33862ce843f0f4f83c7fa3391e1fdd57a39119",
+    "logSHA256": "f972218ba75689138f445e006ed1adbaf08959fe07c3a56bec7a096dddbf6fd8",
+    "objectSHA256": "463fb288237dc33b7f57c79f3527e449423a205bfc298b51410a4b8f035babe3",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "Step05ActualOriginalCubes432": "9c16484bd19ee1e1530c064ce09d39b5794f4717834dd450523289e91c239845"
+    }
+  },
+  {
+    "module": "ActualOldNativeOriginalFramedRepairWitnessRoster432",
+    "sourceSHA256": "dadc0a99dd465e5ab6f2e2e27dfceea7446f4d850acf577e1fb1addb14817ee2",
+    "logSHA256": "b8b98015ce2460bc71df545819f8b5072dfefa33dcbd0690678aeaffa8301907",
+    "objectSHA256": "b5377690e3c0ee315a2e7c8598f5d6b904041c976094aa5287871faaeb66704e",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "ActualOldNativeOriginalFramedRepairWitness432": "1c212134f9fc196d0f99fe64ecdf733afc042e58fe4cb35fd189470e5924f90c",
+      "ActualOldNativeOriginalRepairWitnessReadRoster432": "a47cb73cc3aa12a7947149ab3a004c9b58c37c51f0f1cf9cdd43c0484380faca"
+    }
+  },
+  {
+    "module": "ActualOldNativeOriginalRepairWeakThreshold432",
+    "sourceSHA256": "aac7ff741266e997e7704aaa762bf62993d6d3cc590f01e0dee78bcbfc0fb2a3",
+    "logSHA256": "570421572ded1a69615b835cb074355e5d12d26d05bd8a731c0f69b81d22b68a",
+    "objectSHA256": "10be8217be11bd7247ebfafc5ceae7affec8f350414c41b2e71c6e17da88c9ff",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {}
+  },
+  {
+    "module": "Step05ActualOriginalPhysicalBoundaryMesh432",
+    "sourceSHA256": "f17841abde680682384e563ccdec89784da485fdfec11e52ca71945c895a5f7c",
+    "logSHA256": "09f69ead9df7c9f752748f5b85de23b68c8bb0e0d946cf1254d346bc92e83138",
+    "objectSHA256": "b4050007cd4acee4369630032b4963d43955d84c5d00cc9f902c69e8eb9f24a2",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "Step05ActualOriginalPeriodicBoundaryFrame432": "d7f351b6d53a8b313861be32bdae57bf9d8b1e8d3d18927a3dca66b3ef968113",
+      "Step05ActualOriginalOrderedOrientedNet432": "8d953b3d318d3544d10e60a56c093e2fac12aa43f0682e46db7b3d55b534309d",
+      "Step05ActualOriginalPeriodicStratification432": "ed0e63386c90e448db20553a6b31779817d97599f3d0b42daa13b7da340e2247"
+    }
+  },
+  {
+    "module": "ActualOldNativeOriginalOrientedNetCard432",
+    "sourceSHA256": "8ec75c57be61da644be006635ee0c7c6cb8cdfdfa79b0c9a1ff1b2058d7c4eb0",
+    "logSHA256": "87615a7c15c3a44975cd3d35a2360b15a0934acadaddc9135ea7e6ec57604da2",
+    "objectSHA256": "9006aeb564f896d5bafeb12aaaca44c94dfb840ca19edfde5994b5b1c78d1fde",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "Step05ActualOriginalOrderedOrientedNet432": "8d953b3d318d3544d10e60a56c093e2fac12aa43f0682e46db7b3d55b534309d",
+      "ActualOldNativeOriginalMeshLift432": "fcee5b989cfe01f1c36b94d107245f550decb017fd866b2f6317fc03e411f67c"
+    }
+  },
+  {
+    "module": "ActualOldNativeOriginalPeriodicMeshAdapter432",
+    "sourceSHA256": "6e07caa88d0c94dbff141221ad48d4efa12aedb155d061521babf43eee98090c",
+    "logSHA256": "f0c7a8e67ad11ef2b983fca8635386b2e6ee091922d3fe14303c342cc7ef937e",
+    "objectSHA256": "85f33fd3d5a6b9863093cfb5136d268df18eb9476e97aef4a3973ad82fff0cdb",
+    "toolchain": "Lean 4.32.0 trust0",
+    "directImports": {
+      "Step05ActualOriginalPhysicalBoundaryMesh432": "b4050007cd4acee4369630032b4963d43955d84c5d00cc9f902c69e8eb9f24a2",
+      "ActualOldNativeOriginalMeshFromLifted432": "64eb6df25a217c81c2a21d21347b8a00ccd8502d316f742e5f0991b9902a51e5",
+      "ActualOldNativeOriginalRepairGeomFromMeshes432": "9c45d170db941375176aa5652353949d7d4a07b3c5c322eca9f8383bbf6dc7e5"
+    }
+  }
+]

@@ -1,0 +1,14 @@
+--- step05-recovery-source/target-clover-radial-thin/TargetBareCloverLiteralLowReference432.exact-extraction.lean.orig	2027-01-02 09:29:44.880907027 -0500
++++ step05-recovery-source/target-clover-radial-thin/TargetBareCloverLiteralLowReference432.lean	2027-01-02 09:29:44.896906939 -0500
+@@ -198,9 +198,10 @@
+     exact entry_mem (y - Pi.single i 1,i) a b
+   · exact inv_entry_mem (y,i) a b
+ 
++set_option maxHeartbeats 1200000 in
+ theorem coordinates_face (i j : Fin 4) (s t : Bool) :
+     coordinates (fun U => face U i j s t) := by
+-  simp only [face,path,mul_inv_rev]
++  simp only [face,path,_root_.mul_inv_rev]
+   exact product (product (edged _ _ _) (edged _ _ _))
+     (product (reversed _ _ _) (reversed _ _ _))
+ 
