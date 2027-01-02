@@ -1,0 +1,1210 @@
+{
+  "ambiguous": {
+    "ActualCompoundSelectedRowsWindows432": {
+      "3bf7a3e910c9b88f7135892ca636a212a4516d20": [
+        "n1/research/target_many_fields_20261231/research/ActualCompoundSelectedRowsWindows432.lean"
+      ],
+      "8d48d1386a003e1e2393c2618fa399fa14fd6a9e": [
+        "n1/research/native_referee_source_packet192_20261231/native-drafts/numerical/ActualCompoundSelectedRowsWindows432.lean"
+      ]
+    },
+    "ActualFrameFlatProjectedY432": {
+      "90bbfb96ae7c9c1a6042d60ceeb4c1ed8d666727": [
+        "n1/research/dot_actual_first_flat_hg_rooted_k1_20261231/ActualFrameFlatProjectedY432.lean"
+      ],
+      "a7c5e33116d8b3aedb23d7df0e0bcc925f60686f": [
+        "n1/research/dot_actual_old_measured_gram_E1_physical_rows_and_same_fit_20270101/Cold2Strict/ActualFrameFlatProjectedY432.lean",
+        "n1/research/dot_actual_old_measured_gram_E1_physical_rows_and_same_fit_20270101/NativeE1/ActualFrameFlatProjectedY432.lean"
+      ]
+    },
+    "ActualFrameFlatSignedPathTangent432": {
+      "1a69abdd5a8e4e48a1647e94d7d17fefffd7f2e1": [
+        "n1/research/dot_actual_old_signed_row_frame_and_doubled_physical_sources_20270101/Cold2Strict/ActualFrameFlatSignedPathTangent432.lean"
+      ],
+      "d70c0e95d0ca5875cc18b2a3056994d2fc9e4408": [
+        "n1/research/dot_actual_first_flat_hg_rooted_k1_20261231/ActualFrameFlatSignedPathTangent432.lean"
+      ]
+    },
+    "ActualHardTwoGeometry": {
+      "2f9c9e65f0871fff9b139c42beea7e0aef455ebf": [
+        "n1/research/overlap_rooted_source_spectrum_20261231/occupied-hard-two/ActualHardTwoGeometry.lean",
+        "n1/research/target_many_fields_20261231/research/ActualHardTwoGeometry.lean"
+      ],
+      "dcfcd65f12ba1bf61c6b46e629c41011fa184202": [
+        "n1/research/native_actual_hardtwo_minimal_physical_PASS34_20261231/ActualHardTwoGeometry.lean"
+      ]
+    },
+    "B7ActualFirstVariableCorrectedHeldWick432": {
+      "0058d1168247ab910724179a0145edd0f9f42b39": [
+        "n1/research/dot_actual_old_flat_wave_and_tag_source_20261231/B7ActualFirstVariableCorrectedHeldWick432.lean"
+      ],
+      "0895d6311786a6e6cc793a09ff7f5f552bd7960f": [
+        "n1/research/dot_actual_physical_fourier_gauge_covariance_native_20270101/erratum/B7ActualFirstVariableCorrectedHeldWick432.lean"
+      ]
+    },
+    "OriginalActualCompletePathMatrix948": {
+      "94d9ca765d3fe74c4f1d6be87d4f8fdc397e04cb": [
+        "n1/research/post100_actual_physical_source73_20261230/B7/OriginalActualCompletePathMatrix948.lean"
+      ],
+      "fc1142145eddb0ed5a25b0869c0e1eba0fb2026f": [
+        "n1/research/target_many_fields_20261231/research/OriginalActualCompletePathMatrix948.lean",
+        "n1/research/u04_actual_generated_component_path_rows432_20261230/OriginalActualCompletePathMatrix948.lean"
+      ]
+    },
+    "OriginalActualNativePermPath948": {
+      "e058d5bcf883b7811c71f08fbdc9d4265ef661cb": [
+        "n1/research/u04_actual_curved_compression_path432_20261230/OriginalActualNativePermPath948.lean"
+      ],
+      "ec73966dec787e7f702905a87827328e1d6af92d": [
+        "n1/research/post100_actual_physical_source75_20261230/B7/OriginalActualNativePermPath948.lean"
+      ]
+    },
+    "OriginalActualNativeSignedPathStokes948": {
+      "45a155a7ca004b39ef3b750473679a4b26273a0c": [
+        "n1/research/u04_actual_curved_compression_path432_20261230/OriginalActualNativeSignedPathStokes948.lean"
+      ],
+      "8e25453a7660b833b557e4e202085200dcd877a1": [
+        "n1/research/post100_actual_physical_source75_20261230/B7/OriginalActualNativeSignedPathStokes948.lean"
+      ]
+    },
+    "OriginalActualSixPhysicalRows851": {
+      "18b021f260e94a0b1e9cb4855e2591876288c99c": [
+        "n1/research/post100_actual_physical_source79_20261230/B1/OriginalActualSixPhysicalRows851.lean"
+      ],
+      "9ab2fe5aca91385be44af05f43bfaf961b24d831": [
+        "n1/research/dot_actual_physical_fourier_gauge_covariance_native_20270101/Author/OriginalActualSixPhysicalRows851.lean",
+        "n1/research/post100_actual_physical_source84_20261230/B1/OriginalActualSixPhysicalRows851.lean",
+        "n1/research/target_many_fields_20261231/research/OriginalActualSixPhysicalRows851.lean",
+        "n1/research/u04_original_full_incident_native432_20261230/OriginalActualSixPhysicalRows851.lean"
+      ]
+    },
+    "OriginalActualThreeListArgumentMatrices948": {
+      "b151531fcac5d1ec8f94137053cf378ff6b14bfc": [
+        "n1/research/post100_actual_physical_source71_20261230/B7/OriginalActualThreeListArgumentMatrices948.lean"
+      ],
+      "bea7b8104edfca554ddd3551b614544a94445170": [
+        "n1/research/overlap_actual_source_20261231/occupied-marked-bridge/donor/OriginalActualThreeListArgumentMatrices948.lean",
+        "n1/research/target_many_fields_20261231/research/OriginalActualThreeListArgumentMatrices948.lean",
+        "n1/research/u04_original_full_incident_native432_20261230/OriginalActualThreeListArgumentMatrices948.lean"
+      ]
+    },
+    "XuGap.ActualFiniteSU2OverlapU01": {
+      "387f776c46101b6a23d1dc074ed084261e0468b5": [
+        "n1/research/dot_actual_physical_fourier_gauge_covariance_native_20270101/Author/XuGap/ActualFiniteSU2OverlapU01.lean",
+        "n1/research/overlap_actual_source_20261231/occupied-reference/src/XuGap/ActualFiniteSU2OverlapU01.lean",
+        "n1/research/post100_actual_physical_source87_20261230/B1/XuGap/ActualFiniteSU2OverlapU01.lean",
+        "n1/research/target_many_fields_20261231/research/XuGap/ActualFiniteSU2OverlapU01.lean",
+        "n1/research/u04_original_full_incident_native432_20261230/XuGap/ActualFiniteSU2OverlapU01.lean"
+      ],
+      "7a071af2d9d6df78a20d4603d135afa5b7532754": [
+        "n1/research/target_ward_calibration_20261231/research/XuGap/ActualFiniteSU2OverlapU01.lean"
+      ]
+    },
+    "XuGap.ActualU1AdjointAlgebraU01": {
+      "635d7ac8545257e6d8222d139484ca7f0ad06028": [
+        "n1/research/dot_actual_physical_fourier_gauge_covariance_native_20270101/Author/XuGap/ActualU1AdjointAlgebraU01.lean",
+        "n1/research/post100_actual_physical_source87_20261230/B1/XuGap/ActualU1AdjointAlgebraU01.lean",
+        "n1/research/target_many_fields_20261231/research/XuGap/ActualU1AdjointAlgebraU01.lean",
+        "n1/research/u04_original_full_incident_native432_20261230/XuGap/ActualU1AdjointAlgebraU01.lean"
+      ],
+      "99fa2493bdda3206c4690027757763cadcbca06f": [
+        "n1/research/target_ward_calibration_20261231/research/XuGap/ActualU1AdjointAlgebraU01.lean"
+      ]
+    },
+    "XuGap.ActualU1GaugeAdmissionU01": {
+      "3cb62933aaaf3840eb930ea9b2b0301642280247": [
+        "n1/research/target_ward_calibration_20261231/research/XuGap/ActualU1GaugeAdmissionU01.lean"
+      ],
+      "3eea8d4dbb57fa6a272ff28db5cc3b3fb1d9407d": [
+        "n1/research/dot_actual_physical_fourier_gauge_covariance_native_20270101/Author/XuGap/ActualU1GaugeAdmissionU01.lean",
+        "n1/research/overlap_actual_source_20261231/occupied-reference/src/XuGap/ActualU1GaugeAdmissionU01.lean",
+        "n1/research/post100_actual_physical_source87_20261230/B1/XuGap/ActualU1GaugeAdmissionU01.lean",
+        "n1/research/target_many_fields_20261231/research/XuGap/ActualU1GaugeAdmissionU01.lean",
+        "n1/research/u04_original_full_incident_native432_20261230/XuGap/ActualU1GaugeAdmissionU01.lean"
+      ]
+    }
+  },
+  "edges": {
+    "ActualCanonicalFullPredictorPatchJan02": [
+      "ActualFirstVariableBox432",
+      "Mathlib.Tactic",
+      "Mathlib.Data.ZMod.Basic"
+    ],
+    "ActualCompatibleSmoothClip432": [
+      "ActualFrameExpCore432",
+      "OriginalActualRepairCompatiblePair851",
+      "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic"
+    ],
+    "ActualCompoundSelectedCurvatureJet432": [
+      "ActualCompoundSelectedRowsWindows432",
+      "ActualHardTwoOrientedRowPath432",
+      "OriginalActualNativePathJetPrice851"
+    ],
+    "ActualFirstDeterministicPredictorJets432": [
+      "ActualProtectedRecordGeometryCore432",
+      "OriginalActualNativeSignedRootedPredictor851"
+    ],
+    "ActualFirstDirectFixedGraphReentry432": [
+      "ActualFirstDirectFixedUncutRows432"
+    ],
+    "ActualFirstDirectFixedUncutRows432": [
+      "ActualFirstFixedReferenceGraphReentry432",
+      "ActualFirstDeterministicPredictorJets432",
+      "ActualFirstUncutStationaryFromProtectedTable432"
+    ],
+    "ActualFirstFixedReferenceGraphReentry432": [
+      "B7ActualFirstCorrectedMeasuredStationaryHeldGraph432",
+      "ActualFirstFlatProtectedFrameBase432"
+    ],
+    "ActualFirstFixedReferenceTableConstructor432": [
+      "ActualFirstFixedReferenceGraphReentry432",
+      "ActualCanonicalFullPredictorPatchJan02",
+      "Step05ActualFirstSharedMeasuredReferenceTable432"
+    ],
+    "ActualFirstFlatPredictorHarmonic432": [
+      "OriginalActualNativeCanonicalLiftPath851"
+    ],
+    "ActualFirstFlatProtectedFrameBase432": [
+      "ActualFirstProtectedReferenceDQ432",
+      "ActualFrameExpScalarAndChord432",
+      "Mathlib.Analysis.Calculus.LocalExtr.Basic"
+    ],
+    "ActualFirstMeasuredStationaryFromProtectedTable432": [
+      "ActualFirstUncutStationaryFromProtectedTable432"
+    ],
+    "ActualFirstProtectedReferenceDQ432": [
+      "ActualFirstProtectedPredictorReadAgreement432",
+      "ActualCompoundSelectedCurvatureJet432",
+      "Mathlib.Analysis.Calculus.Deriv.Basic"
+    ],
+    "ActualFirstRecordRootedBondFlatResponse432": [
+      "ActualFirstProtectedReferenceDQ432",
+      "ActualFirstFlatPredictorHarmonic432"
+    ],
+    "ActualFirstRecordStationaryK1Rooted432": [
+      "ActualFrameFlatProjectedY432",
+      "ActualFirstStationaryConnectorTangent432"
+    ],
+    "ActualFirstStationaryConnectorTangent432": [
+      "ActualFirstStationaryRootFrameTangent432",
+      "ActualFirstStationaryK1RootedFiniteMean432",
+      "Mathlib.Analysis.Complex.Basic"
+    ],
+    "ActualFirstStationaryMeasuredChain432": [
+      "ActualFirstStationaryMeasuredTensor432",
+      "ActualFirstStationaryLiftKey432",
+      "ActualStationaryGraphHav432",
+      "ActualStationaryScalarHav432",
+      "ActualFrameExpScalarAndChord432"
+    ],
+    "ActualFirstStationaryRootFrameTangent432": [
+      "ActualFrameFlatSignedPathTangent432",
+      "ActualOrdinaryStationaryPredictorJet432"
+    ],
+    "ActualFirstStationaryUncutWilsonJet432": [
+      "ActualOrdinaryStationaryFullPhysicalJet432",
+      "ActualFirstStationaryMeasuredChain432"
+    ],
+    "ActualFirstUncutStationaryFromProtectedTable432": [
+      "ActualFirstStationaryUncutWilsonJet432",
+      "ActualFirstAllChannelMeasuredAffineTable432"
+    ],
+    "ActualFirstVariableBox432": [
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.Algebra.BigOperators.Fin",
+      "Mathlib.Data.Fintype.Card",
+      "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+      "Mathlib.Data.Complex.Basic",
+      "Mathlib.Tactic.Ring",
+      "Mathlib.Tactic.Abel"
+    ],
+    "ActualFrameExpCore432": [
+      "XuGap.ActualFiniteSU2OverlapU01",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.Series"
+    ],
+    "ActualFrameExpScalarAndChord432": [
+      "ActualCompatibleSmoothClip432",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.Series",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds"
+    ],
+    "ActualHardTwoHaar": [
+      "ActualHardTwoGeometry",
+      "Mathlib.MeasureTheory.Constructions.Pi",
+      "Mathlib.MeasureTheory.Measure.Prod",
+      "Mathlib.MeasureTheory.Integral.Prod"
+    ],
+    "ActualHardTwoOrientedRowPath432": [
+      "ActualHardTwoHaar"
+    ],
+    "ActualOrderedLiftRouteCore432": [
+      "OriginalActualNativeCanonicalLiftPath851"
+    ],
+    "ActualProtectedRecordGeometryCore432": [
+      "ActualOrderedLiftRouteCore432",
+      "OriginalActualNativeGroupedPathPrice851",
+      "OriginalActualNativePermPath948",
+      "ActualFirstVariableBox432"
+    ],
+    "B7ActualFirstCorrectedMeasuredStationaryHeldGraph432": [
+      "B7ActualFirstVariableCorrectedHeldGraphLog432",
+      "ActualFirstMeasuredStationaryFromProtectedTable432"
+    ],
+    "B7ActualFirstVariableCorrectedHeldGraphLog432": [
+      "B7ActualFirstVariableCorrectedHeldWick432"
+    ],
+    "OriginalActualAffectedSeedLossAbsorption851": [
+      "OriginalActualVeryLargeSeedPrice851",
+      "OriginalActualOwnerLossPartition851",
+      "OriginalActualOwnerSeedAbsorption851"
+    ],
+    "OriginalActualCenteredCellLabelCount851": [
+      "OriginalActualGeneratedSeedGeometry851",
+      "OriginalActualOwnerAnchorCount851",
+      "Mathlib.Tactic"
+    ],
+    "OriginalActualChosenSeedSector851": [
+      "OriginalActualLocalOwnerRawSeed851",
+      "Mathlib.Tactic"
+    ],
+    "OriginalActualCompleteFineReserve851": [
+      "OriginalActualNativeReserveFromCarry851",
+      "OriginalActualStoredFaceSelectorPrice851"
+    ],
+    "OriginalActualCompulsoryOwnerFinal851": [
+      "OriginalActualOwnerEnergyBinding851",
+      "OriginalActualOwnerEnergyExponential851"
+    ],
+    "OriginalActualCompulsoryOwnerPhysicalData851": [
+      "OriginalActualCompulsoryOwnerReindex851"
+    ],
+    "OriginalActualCompulsoryOwnerReindex851": [
+      "OriginalActualCompulsoryOwnerSource851"
+    ],
+    "OriginalActualCompulsoryOwnerSource851": [
+      "OriginalActualCompulsoryOwnerFinal851",
+      "OriginalActualCompulsoryScalarProduct851"
+    ],
+    "OriginalActualCompulsoryScalarProduct851": [
+      "OriginalActualOwnerEnergyExponential851",
+      "Mathlib.Analysis.Complex.Norm"
+    ],
+    "OriginalActualEnergyOccurrence851": [
+      "OriginalActualSixPhysicalRows851"
+    ],
+    "OriginalActualFailedSelectorWitnessPrice851": [
+      "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+      "Mathlib.Algebra.BigOperators.Field",
+      "Mathlib.Data.Fintype.Card",
+      "Mathlib.Tactic.Ring",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "OriginalActualFineSeedReserve851": [
+      "OriginalActualOmittedSecondaryTransportPrice851"
+    ],
+    "OriginalActualFlagWitnessShare851": [
+      "OriginalActualVeryLargeSeedPrice851",
+      "OriginalActualOwnerSeedAbsorption851"
+    ],
+    "OriginalActualFlatMismatchSource851": [
+      "OriginalActualSixPhysicalRows851"
+    ],
+    "OriginalActualFullIncidentNativeCombined432": [
+      "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+      "Mathlib.Algebra.Order.Star.Real",
+      "Mathlib.Analysis.Complex.Trigonometric",
+      "Mathlib.Analysis.SpecialFunctions.Exp",
+      "Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral",
+      "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+      "Mathlib.Data.Finset.Union",
+      "Mathlib.Data.Matrix.Mul",
+      "Mathlib.LinearAlgebra.Matrix.DotProduct",
+      "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+      "Mathlib.LinearAlgebra.Matrix.SchurComplement",
+      "Mathlib.LinearAlgebra.Matrix.Trace",
+      "Mathlib.MeasureTheory.Group.Integral",
+      "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+      "Mathlib.MeasureTheory.Integral.Lebesgue.Markov",
+      "Mathlib.MeasureTheory.Integral.MeanInequalities",
+      "Mathlib.MeasureTheory.Integral.Pi",
+      "Mathlib.MeasureTheory.Measure.WithDensity",
+      "Mathlib.Probability.Moments.MGFAnalytic",
+      "Mathlib.Tactic",
+      "Mathlib.Tactic.FieldSimp",
+      "Mathlib.Tactic.Linarith",
+      "OriginalActualCompulsoryOwnerPhysicalData851",
+      "OriginalActualWholeMatchingAggregate851Port",
+      "XuGap.OriginalMarkedGaussianWhiten944",
+      "XuGap.OriginalMixedPackingComponents944",
+      "XuGap.OriginalSeedEnergyAllocation944",
+      "XuGap.OriginalShortMandatoryHalo851"
+    ],
+    "OriginalActualGeneratedSeedGeometry851": [
+      "OriginalActualChosenSeedSector851",
+      "OriginalActualInnerOwnerRefinement851",
+      "OriginalActualNativeH2OwnerJoin851",
+      "OriginalActualNativeOwnerFineCount851",
+      "Mathlib.Tactic"
+    ],
+    "OriginalActualInnerOwnerRefinement851": [
+      "OriginalActualSeedOwnerCardinality851",
+      "Mathlib.Tactic"
+    ],
+    "OriginalActualJoinedMatchingReproved432": [
+      "Mathlib.Algebra.BigOperators.Ring.Finset",
+      "Mathlib.Data.Fintype.Card",
+      "Mathlib.Data.Real.Basic",
+      "Mathlib.Tactic"
+    ],
+    "OriginalActualLocalOwnerRawSeed851": [
+      "OriginalActualOwnerRawFromNative851",
+      "OriginalActualNativeOwnerSupport851",
+      "OriginalActualAffectedSeedLossAbsorption851",
+      "OriginalActualFlagWitnessShare851"
+    ],
+    "OriginalActualNativeAdditiveAxialCurl851": [
+      "XuGap.ActualFiniteSU2OverlapU01",
+      "Mathlib.Tactic.FinCases",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "OriginalActualNativeAdjointPathLipschitz851": [
+      "OriginalActualNativeCurvatureChord851",
+      "Mathlib.Tactic"
+    ],
+    "OriginalActualNativeCanonicalLiftPath851": [
+      "OriginalActualNativePermPath948",
+      "Mathlib.Tactic"
+    ],
+    "OriginalActualNativeCoarseReserve851": [
+      "OriginalActualPhysicalRowPriceBinding851"
+    ],
+    "OriginalActualNativeCurvatureChord851": [
+      "XuGap.ActualU1AdjointAlgebraU01",
+      "XuGap.ActualU1GaugeAdmissionU01",
+      "Mathlib.Analysis.SpecialFunctions.Sqrt"
+    ],
+    "OriginalActualNativeFaceSelectorBall851": [
+      "OriginalActualFailedSelectorWitnessPrice851",
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.Data.Fintype.Pi",
+      "Mathlib.Algebra.Order.Floor.Ring"
+    ],
+    "OriginalActualNativeGroupedPathPrice851": [
+      "OriginalActualNativeSameLiftSeam851",
+      "OriginalActualNativeAdjointPathLipschitz851",
+      "OriginalActualCompletePathMatrix948",
+      "Mathlib.Tactic"
+    ],
+    "OriginalActualNativeH2OwnerJoin851": [
+      "OriginalActualNativeFaceSelectorBall851",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "OriginalActualNativeNoiseReserve851": [
+      "OriginalActualNativeReserveFromCarry851"
+    ],
+    "OriginalActualNativeOwnerFineCount851": [
+      "OriginalActualOwnerFineAbsorption851",
+      "OriginalActualNativeH2OwnerJoin851"
+    ],
+    "OriginalActualNativeOwnerRawReserve851": [
+      "OriginalActualNativeOwnerFineCount851",
+      "OriginalActualNativeCoarseReserve851",
+      "OriginalActualNativeNoiseReserve851",
+      "OriginalActualOwnerMismatchDefectPrice851",
+      "OriginalActualEnergyOccurrence851"
+    ],
+    "OriginalActualNativeOwnerSeedCount851": [
+      "OriginalActualOwnerRawFromNative851"
+    ],
+    "OriginalActualNativeOwnerSupport851": [
+      "OriginalActualNativeSelectorCut851",
+      "OriginalActualOwnerRawFromNative851"
+    ],
+    "OriginalActualNativePathJetPrice851": [
+      "OriginalActualNativeSignedPathStokes948",
+      "OriginalActualNativeAdjointPathLipschitz851",
+      "Mathlib.Tactic"
+    ],
+    "OriginalActualNativePathSeam948": [
+      "OriginalActualNativeAdditiveAxialCurl851"
+    ],
+    "OriginalActualNativeQuaternionChord851": [
+      "OriginalActualNativeCurvatureChord851",
+      "Mathlib.Analysis.InnerProductSpace.PiL2"
+    ],
+    "OriginalActualNativeReserveFromCarry851": [
+      "OriginalActualFineSeedReserve851"
+    ],
+    "OriginalActualNativeSameLiftSeam851": [
+      "OriginalActualNativePermPath948",
+      "OriginalActualNativeSignedPathSeam948"
+    ],
+    "OriginalActualNativeSelectorCut851": [
+      "OriginalActualNativeOwnerFineCount851"
+    ],
+    "OriginalActualNativeSignedPathSeam948": [
+      "OriginalActualNativePathSeam948",
+      "OriginalActualNativeSignedPathStokes948"
+    ],
+    "OriginalActualNativeSignedRootedPredictor851": [
+      "OriginalActualNativeAdditiveAxialCurl851"
+    ],
+    "OriginalActualOmittedSecondaryTransportPrice851": [
+      "OriginalActualPhysicalCarryPrice851",
+      "OriginalActualNativeFaceSelectorBall851"
+    ],
+    "OriginalActualOwnerAnchorCount851": [
+      "OriginalActualNativeFaceSelectorBall851"
+    ],
+    "OriginalActualOwnerEnergyBinding851": [
+      "OriginalActualOwnerEnergyExponential851",
+      "OriginalActualOwnerRawFromNative851"
+    ],
+    "OriginalActualOwnerEnergyExponential851": [
+      "OriginalActualEnergyOccurrence851",
+      "Mathlib.Analysis.Complex.Trigonometric",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "OriginalActualOwnerFailedSelector851": [
+      "OriginalActualStoredFaceSelectorPrice851"
+    ],
+    "OriginalActualOwnerFineAbsorption851": [
+      "OriginalActualOwnerFineReserve851"
+    ],
+    "OriginalActualOwnerFineFromCarry851": [
+      "OriginalActualNativeOwnerFineCount851"
+    ],
+    "OriginalActualOwnerFineReserve851": [
+      "OriginalActualCompleteFineReserve851",
+      "OriginalActualOwnerOmittedSecondary851",
+      "OriginalActualOwnerFailedSelector851"
+    ],
+    "OriginalActualOwnerLossPartition851": [
+      "OriginalActualNativeOwnerRawReserve851",
+      "OriginalActualUnaffectedMismatch851",
+      "OriginalActualUnaffectedDefect851"
+    ],
+    "OriginalActualOwnerMismatchDefectPrice851": [
+      "OriginalActualSixPhysicalRows851",
+      "Mathlib.Tactic.Linarith",
+      "Mathlib.Tactic.Ring"
+    ],
+    "OriginalActualOwnerOmittedSecondary851": [
+      "OriginalActualOmittedSecondaryTransportPrice851"
+    ],
+    "OriginalActualOwnerRawFromNative851": [
+      "OriginalActualNativeOwnerRawReserve851",
+      "OriginalActualOwnerFineFromCarry851"
+    ],
+    "OriginalActualOwnerSeedAbsorption851": [
+      "OriginalActualNativeOwnerSeedCount851",
+      "OriginalActualVeryLargeSeedPrice851"
+    ],
+    "OriginalActualPhysicalCarryPrice851": [
+      "OriginalActualPhysicalRowPriceBinding851"
+    ],
+    "OriginalActualPhysicalRowPointwisePrice851": [
+      "OriginalActualPhysicalRowsBuild851",
+      "Mathlib.Tactic.Ring"
+    ],
+    "OriginalActualPhysicalRowPriceBinding851": [
+      "OriginalActualPhysicalRowPointwisePrice851"
+    ],
+    "OriginalActualPhysicalRowsBuild851": [
+      "OriginalActualNativeCurvatureChord851",
+      "OriginalActualSixPhysicalRows851",
+      "Mathlib.Analysis.SpecialFunctions.Exp",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "OriginalActualRepairClippedField851": [
+      "OriginalActualRepairCompactAngle851",
+      "OriginalActualRepairPathCompatibility851",
+      "Mathlib.Tactic"
+    ],
+    "OriginalActualRepairCompactAngle851": [
+      "OriginalActualNativeAdjointPathLipschitz851",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse",
+      "Mathlib.Tactic"
+    ],
+    "OriginalActualRepairCompatiblePair851": [
+      "OriginalActualReplicaStraight851",
+      "OriginalActualRepairClippedField851",
+      "OriginalActualRepairedGaugeFrame851",
+      "Mathlib.Tactic"
+    ],
+    "OriginalActualRepairPathCompatibility851": [
+      "OriginalActualNativeGroupedPathPrice851",
+      "OriginalActualNativeQuaternionChord851",
+      "Mathlib.Tactic"
+    ],
+    "OriginalActualRepairedGaugeFrame851": [
+      "OriginalActualRepairPathCompatibility851",
+      "Mathlib.Tactic"
+    ],
+    "OriginalActualReplicaParent851": [
+      "OriginalActualCenteredCellLabelCount851",
+      "Mathlib.Tactic"
+    ],
+    "OriginalActualReplicaPlaquette851": [
+      "OriginalActualReplicaParent851",
+      "OriginalActualRepairPathCompatibility851",
+      "Mathlib.Tactic"
+    ],
+    "OriginalActualReplicaStraight851": [
+      "OriginalActualReplicaPlaquette851",
+      "Mathlib.Tactic"
+    ],
+    "OriginalActualSeedOwnerCardinality851": [
+      "OriginalActualFullIncidentNativeCombined432",
+      "Mathlib.Tactic"
+    ],
+    "OriginalActualStoredFaceSelectorPrice851": [
+      "OriginalActualNativeFaceSelectorBall851",
+      "OriginalActualNativeCurvatureChord851"
+    ],
+    "OriginalActualUnaffectedDefect851": [
+      "OriginalActualOwnerMismatchDefectPrice851"
+    ],
+    "OriginalActualUnaffectedMismatch851": [
+      "OriginalActualOwnerMismatchDefectPrice851",
+      "OriginalActualFlatMismatchSource851"
+    ],
+    "OriginalActualVeryLargeSeedPrice851": [
+      "OriginalActualNativeOwnerSeedCount851"
+    ],
+    "OriginalActualWholeMatchingAggregate851Port": [
+      "OriginalActualJoinedMatchingReproved432",
+      "OriginalActualThreeListArgumentMatrices948",
+      "Mathlib.Algebra.BigOperators.Ring.Finset",
+      "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+    ],
+    "Step05ActualFirstRootedPredictorPsi432": [
+      "OriginalActualNativeSignedRootedPredictor851",
+      "ActualFirstVariableSameXBank432",
+      "ActualFirstRecordRootedBondFlatResponse432",
+      "Mathlib.Tactic"
+    ],
+    "Step05ActualFirstSharedMeasuredReferenceTable432": [
+      "Step05ActualFirstSharedProtectedSitePsi432",
+      "ActualFirstAllChannelMeasuredAffineTable432",
+      "ActualFirstRecordStationaryK1Rooted432"
+    ],
+    "Step05ActualFirstSharedProtectedSitePsi432": [
+      "Step05ActualFirstRootedPredictorPsi432",
+      "OriginalActualRepairCompatiblePair851"
+    ],
+    "XuGap.OriginalMarkedGaussianChange944": [
+      "XuGap.OriginalMarkedGaussianDiagonal944",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+      "Mathlib.Analysis.Normed.Module.FiniteDimension"
+    ],
+    "XuGap.OriginalMarkedGaussianDiagonal944": [
+      "XuGap.OriginalMarkedTilt944",
+      "Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral",
+      "Mathlib.MeasureTheory.Integral.Pi"
+    ],
+    "XuGap.OriginalMarkedGaussianWhiten944": [
+      "XuGap.OriginalMarkedGaussianChange944",
+      "Mathlib.Analysis.Matrix.PosDef"
+    ],
+    "XuGap.OriginalMarkedTilt944": [
+      "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+      "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+      "Mathlib.Algebra.BigOperators.Ring.Finset",
+      "Mathlib.Tactic"
+    ],
+    "XuGap.OriginalMixedPackingComponents944": [
+      "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+      "Mathlib.Data.Finset.Basic"
+    ],
+    "XuGap.OriginalSeedEnergyAllocation944": [
+      "Mathlib.Tactic",
+      "Mathlib.Data.Fintype.Sigma",
+      "Mathlib.Data.Fintype.Sum"
+    ],
+    "XuGap.OriginalShortMandatoryHalo851": [
+      "XuGap.OriginalMixedPackingComponents944",
+      "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+      "Mathlib.Tactic.Linarith"
+    ]
+  },
+  "missing": {
+    "ActualFirstAllChannelMeasuredAffineTable432": [
+      "ActualFirstUncutStationaryFromProtectedTable432",
+      "Step05ActualFirstSharedMeasuredReferenceTable432"
+    ],
+    "ActualFirstProtectedPredictorReadAgreement432": [
+      "ActualFirstProtectedReferenceDQ432"
+    ],
+    "ActualFirstStationaryK1RootedFiniteMean432": [
+      "ActualFirstStationaryConnectorTangent432"
+    ],
+    "ActualFirstStationaryLiftKey432": [
+      "ActualFirstStationaryMeasuredChain432"
+    ],
+    "ActualFirstStationaryMeasuredTensor432": [
+      "ActualFirstStationaryMeasuredChain432"
+    ],
+    "ActualFirstVariableSameXBank432": [
+      "Step05ActualFirstRootedPredictorPsi432"
+    ],
+    "ActualOrdinaryStationaryFullPhysicalJet432": [
+      "ActualFirstStationaryUncutWilsonJet432"
+    ],
+    "ActualOrdinaryStationaryPredictorJet432": [
+      "ActualFirstStationaryRootFrameTangent432"
+    ],
+    "ActualStationaryGraphHav432": [
+      "ActualFirstStationaryMeasuredChain432"
+    ],
+    "ActualStationaryScalarHav432": [
+      "ActualFirstStationaryMeasuredChain432"
+    ]
+  },
+  "pin": "4bdfc2e66e84f2767eaf084ee90b821a5eedc810",
+  "roots": [
+    "ActualFirstDirectFixedGraphReentry432",
+    "ActualFirstFixedReferenceTableConstructor432"
+  ],
+  "sources": {
+    "ActualCanonicalFullPredictorPatchJan02": {
+      "candidate": "ActualCanonicalFullPredictorPatchJan02.lean",
+      "sha256": "3ddc0d160a2231c1dbc2e0e35416dfec5132f8ba8c141812c8d9c62f4dca2225"
+    },
+    "ActualCompatibleSmoothClip432": {
+      "path": "n1/research/native_actual_clip_derivative_good_carry_PASS9_20261231/ActualCompatibleSmoothClip432.lean",
+      "same_blob_copies": 1,
+      "sha": "83642234a196dc99aadcf5ff69aff9b4fc108c21"
+    },
+    "ActualCompoundSelectedCurvatureJet432": {
+      "path": "n1/research/native_referee_source_packet194_20261231/native-drafts/owner/ActualCompoundSelectedCurvatureJet432.lean",
+      "same_blob_copies": 1,
+      "sha": "1c10d78c24d94f7a374bd1c5873091ebcf615526"
+    },
+    "ActualFirstDeterministicPredictorJets432": {
+      "candidate": "ActualFirstDeterministicPredictorJets432.lean",
+      "sha256": "e81b81c3100c708a4f344135bf79c41942e4d042f35848bd18efd6ec35d6fecb"
+    },
+    "ActualFirstDirectFixedGraphReentry432": {
+      "candidate": "ActualFirstDirectFixedGraphReentry432.lean",
+      "sha256": "a69002e67c823d7f38b0fd3f6865c924cba8752dfb106a8e571f92b4cfa9a7c1"
+    },
+    "ActualFirstDirectFixedUncutRows432": {
+      "candidate": "ActualFirstDirectFixedUncutRows432.lean",
+      "sha256": "046b4016a4da8a34d5a2a680aaa98b1cd7ff7961c8d70b902241be9896d47dba"
+    },
+    "ActualFirstFixedReferenceGraphReentry432": {
+      "candidate": "ActualFirstFixedReferenceGraphReentry432.lean",
+      "sha256": "768f7d895abcd4e56b5f7a6f09bd4f1626e685a3f7bf820304a7928d5922ee88"
+    },
+    "ActualFirstFixedReferenceTableConstructor432": {
+      "candidate": "ActualFirstFixedReferenceTableConstructor432.lean",
+      "sha256": "6c572d8c6cab2a3b2ba50acf7723d710334995c813d53652a7aa55a9248e36f6"
+    },
+    "ActualFirstFlatPredictorHarmonic432": {
+      "path": "n1/research/actual_first_physical_tree_Q1_insertion_20261231/native-candidates/ActualFirstFlatPredictorHarmonic432.lean",
+      "same_blob_copies": 1,
+      "sha": "07c762bce689365e92bda4a567ef1549c2d80752"
+    },
+    "ActualFirstFlatProtectedFrameBase432": {
+      "path": "n1/research/actual_first_protected_differentiability_20261231/native-candidates/ActualFirstFlatProtectedFrameBase432.lean",
+      "same_blob_copies": 1,
+      "sha": "be635b46dd68c2db2971a92126ec8be04093d27b"
+    },
+    "ActualFirstMeasuredStationaryFromProtectedTable432": {
+      "path": "n1/research/actual_first_physical_tree_Q1_insertion_20261231/native-candidates/ActualFirstMeasuredStationaryFromProtectedTable432.lean",
+      "same_blob_copies": 1,
+      "sha": "494f67b8110c5023a40e3e15ce654c3833702662"
+    },
+    "ActualFirstProtectedReferenceDQ432": {
+      "path": "n1/research/actual_first_protected_differentiability_20261231/native-candidates/ActualFirstProtectedReferenceDQ432.lean",
+      "same_blob_copies": 1,
+      "sha": "fea809d58228260bddc49ffb49c75565a895128a"
+    },
+    "ActualFirstRecordRootedBondFlatResponse432": {
+      "path": "n1/research/actual_first_physical_tree_Q1_insertion_20261231/native-candidates/ActualFirstRecordRootedBondFlatResponse432.lean",
+      "same_blob_copies": 1,
+      "sha": "e2940c3b552c6b0ed5a254c24b694623f39faa33"
+    },
+    "ActualFirstRecordStationaryK1Rooted432": {
+      "path": "n1/research/dot_actual_first_flat_hg_rooted_k1_20261231/ActualFirstRecordStationaryK1Rooted432.lean",
+      "same_blob_copies": 1,
+      "sha": "46856aaa4e1199d15e080d28d7a9c674433adef0"
+    },
+    "ActualFirstStationaryConnectorTangent432": {
+      "path": "n1/research/dot_actual_first_flat_hg_rooted_k1_20261231/ActualFirstStationaryConnectorTangent432.lean",
+      "same_blob_copies": 1,
+      "sha": "213209639b51d37494c4ce34bc6d9dbb43830d51"
+    },
+    "ActualFirstStationaryMeasuredChain432": {
+      "path": "n1/research/actual_first_physical_tree_Q1_insertion_20261231/native-candidates/ActualFirstStationaryMeasuredChain432.lean",
+      "same_blob_copies": 1,
+      "sha": "b363c7dde93536da0c701edc5c76b87ac85eeb7f"
+    },
+    "ActualFirstStationaryRootFrameTangent432": {
+      "path": "n1/research/dot_actual_first_flat_hg_rooted_k1_20261231/ActualFirstStationaryRootFrameTangent432.lean",
+      "same_blob_copies": 1,
+      "sha": "04b6a79e033b0c9b233a31deb6230b76e85c447b"
+    },
+    "ActualFirstStationaryUncutWilsonJet432": {
+      "path": "n1/research/actual_first_physical_tree_Q1_insertion_20261231/native-candidates/ActualFirstStationaryUncutWilsonJet432.lean",
+      "same_blob_copies": 1,
+      "sha": "10e2d9b186f5e9bce419ad87a4647aa1dff0c158"
+    },
+    "ActualFirstUncutStationaryFromProtectedTable432": {
+      "path": "n1/research/actual_first_physical_tree_Q1_insertion_20261231/native-candidates/ActualFirstUncutStationaryFromProtectedTable432.lean",
+      "same_blob_copies": 1,
+      "sha": "239cceddc59d469fc55405934b2be9b480601c89"
+    },
+    "ActualFirstVariableBox432": {
+      "candidate": "ActualFirstVariableBox432.lean",
+      "sha256": "cbcc7282f8b563976074e43eee71d3325919e2e9c2c598e92cb9d4cb8854b258"
+    },
+    "ActualFrameExpCore432": {
+      "path": "n1/research/native_actual_clip_derivative_good_carry_PASS9_20261231/ActualFrameExpCore432.lean",
+      "same_blob_copies": 1,
+      "sha": "165de65907ca1f2fa182f15284248e5fc6706108"
+    },
+    "ActualFrameExpScalarAndChord432": {
+      "path": "n1/research/native_actual_physical_clip_rebind_box_cubic_PASS16_20261231/ActualFrameExpScalarAndChord432.lean",
+      "same_blob_copies": 1,
+      "sha": "8b793f31caebfe151243f8a7add6657851fa2951"
+    },
+    "ActualHardTwoHaar": {
+      "path": "n1/research/native_actual_hardtwo_minimal_physical_PASS34_20261231/ActualHardTwoHaar.lean",
+      "same_blob_copies": 3,
+      "sha": "c8fbeebb1ac5a805df96be2e517e52d866df760d"
+    },
+    "ActualHardTwoOrientedRowPath432": {
+      "path": "n1/research/native_referee_source_packet185_20261231/native-drafts/ActualHardTwoOrientedRowPath432.lean",
+      "same_blob_copies": 1,
+      "sha": "0d64d422f55680778e0c32059e2f6e259b016afb"
+    },
+    "ActualOrderedLiftRouteCore432": {
+      "path": "n1/research/dot_native_two_physical_route_core_replays_20261231/ActualOrderedLiftRouteCore432.lean",
+      "same_blob_copies": 1,
+      "sha": "8831d3ac48465f2ef2797496dfe680ed6791c6b6"
+    },
+    "ActualProtectedRecordGeometryCore432": {
+      "path": "n1/research/dot_actual_history_uniform_ell_old_local_flat_and_exterior_20270101/CovarianceNative/ActualProtectedRecordGeometryCore432.lean",
+      "same_blob_copies": 1,
+      "sha": "afd85dfe1e87f10637af277cb0ff435c7c4b1934"
+    },
+    "B7ActualFirstCorrectedMeasuredStationaryHeldGraph432": {
+      "path": "n1/research/dot_actual_old_flat_wave_and_tag_source_20261231/B7ActualFirstCorrectedMeasuredStationaryHeldGraph432.lean",
+      "same_blob_copies": 1,
+      "sha": "983a10175225cf630d7d048fe6d6929ba31689c4"
+    },
+    "B7ActualFirstVariableCorrectedHeldGraphLog432": {
+      "path": "n1/research/dot_actual_old_flat_wave_and_tag_source_20261231/B7ActualFirstVariableCorrectedHeldGraphLog432.lean",
+      "same_blob_copies": 1,
+      "sha": "e15af7585ae08b501cdc5d3b79b68b3d38bd98bb"
+    },
+    "OriginalActualAffectedSeedLossAbsorption851": {
+      "path": "n1/research/post100_actual_physical_source94_20261230/B1/OriginalActualAffectedSeedLossAbsorption851.lean",
+      "same_blob_copies": 3,
+      "sha": "179fad2c72a30d9c828836d92a09da7d91708846"
+    },
+    "OriginalActualCenteredCellLabelCount851": {
+      "path": "n1/research/target_many_fields_20261231/research/OriginalActualCenteredCellLabelCount851.lean",
+      "same_blob_copies": 2,
+      "sha": "7c329c42ad50ad6b2534d4b066d3e05e62ac5d1a"
+    },
+    "OriginalActualChosenSeedSector851": {
+      "path": "n1/research/target_many_fields_20261231/research/OriginalActualChosenSeedSector851.lean",
+      "same_blob_copies": 2,
+      "sha": "fdb43bcd0665d4e9a365f747d529427b67baa97f"
+    },
+    "OriginalActualCompleteFineReserve851": {
+      "path": "n1/research/post100_actual_physical_source93_20261230/B1/OriginalActualCompleteFineReserve851.lean",
+      "same_blob_copies": 3,
+      "sha": "afc33b811ece3f3f78bd37166120897be14bcd0d"
+    },
+    "OriginalActualCompulsoryOwnerFinal851": {
+      "path": "n1/research/post100_actual_physical_source94_20261230/B1/OriginalActualCompulsoryOwnerFinal851.lean",
+      "same_blob_copies": 3,
+      "sha": "b552206779af4501b90cda1c7e6ab836710c9554"
+    },
+    "OriginalActualCompulsoryOwnerPhysicalData851": {
+      "path": "n1/research/target_many_fields_20261231/research/OriginalActualCompulsoryOwnerPhysicalData851.lean",
+      "same_blob_copies": 2,
+      "sha": "0946e2a6e9f8d88bce882e1ef40ae77b228b454b"
+    },
+    "OriginalActualCompulsoryOwnerReindex851": {
+      "path": "n1/research/target_many_fields_20261231/research/OriginalActualCompulsoryOwnerReindex851.lean",
+      "same_blob_copies": 2,
+      "sha": "6318e3c83a9eac5147511936ec3633ee7b4d52b2"
+    },
+    "OriginalActualCompulsoryOwnerSource851": {
+      "path": "n1/research/post100_actual_physical_source95_20261230/B1/OriginalActualCompulsoryOwnerSource851.lean",
+      "same_blob_copies": 3,
+      "sha": "349bc8848f9779ac6d30d68417a2105f1806d5bf"
+    },
+    "OriginalActualCompulsoryScalarProduct851": {
+      "path": "n1/research/post100_actual_physical_source95_20261230/B1/OriginalActualCompulsoryScalarProduct851.lean",
+      "same_blob_copies": 3,
+      "sha": "4810bf521486a49f6ee5129fc02252ceb95acd8b"
+    },
+    "OriginalActualEnergyOccurrence851": {
+      "path": "n1/research/post100_actual_physical_source80_20261230/B1/OriginalActualEnergyOccurrence851.lean",
+      "same_blob_copies": 4,
+      "sha": "3c49cebbbd8ce9cf15e04ecf6649e2ec64b20577"
+    },
+    "OriginalActualFailedSelectorWitnessPrice851": {
+      "path": "n1/research/dot_actual_physical_DQ_T0_covariance_seam_20270101/MixedRowsClosure/Source/OriginalActualFailedSelectorWitnessPrice851.lean",
+      "same_blob_copies": 4,
+      "sha": "da77febae5d44e18f5d053f31125cddbd03be145"
+    },
+    "OriginalActualFineSeedReserve851": {
+      "path": "n1/research/post100_actual_physical_source92_20261230/B1/OriginalActualFineSeedReserve851.lean",
+      "same_blob_copies": 3,
+      "sha": "ec4cd321af821ff1db4119756204931270533d3a"
+    },
+    "OriginalActualFlagWitnessShare851": {
+      "path": "n1/research/post100_actual_physical_source94_20261230/B1/OriginalActualFlagWitnessShare851.lean",
+      "same_blob_copies": 3,
+      "sha": "b51537baaf494a82f4dc40cf316ca922aaab357d"
+    },
+    "OriginalActualFlatMismatchSource851": {
+      "path": "n1/research/post100_actual_physical_source94_20261230/B1/OriginalActualFlatMismatchSource851.lean",
+      "same_blob_copies": 3,
+      "sha": "8ed7be2d23ea2e26439ef57f9e4f27e691f61357"
+    },
+    "OriginalActualFullIncidentNativeCombined432": {
+      "path": "n1/research/target_many_fields_20261231/research/OriginalActualFullIncidentNativeCombined432.lean",
+      "same_blob_copies": 2,
+      "sha": "b225be671d811e16b1290e8be7a5eb2f444b3c20"
+    },
+    "OriginalActualGeneratedSeedGeometry851": {
+      "path": "n1/research/target_many_fields_20261231/research/OriginalActualGeneratedSeedGeometry851.lean",
+      "same_blob_copies": 2,
+      "sha": "bfab0802b488239dea8b2a982eec14ef4d2eb6c1"
+    },
+    "OriginalActualInnerOwnerRefinement851": {
+      "path": "n1/research/target_many_fields_20261231/research/OriginalActualInnerOwnerRefinement851.lean",
+      "same_blob_copies": 2,
+      "sha": "7ac3719bb653f95cf5daa3d5a608271ad1c33084"
+    },
+    "OriginalActualJoinedMatchingReproved432": {
+      "path": "n1/research/target_many_fields_20261231/research/OriginalActualJoinedMatchingReproved432.lean",
+      "same_blob_copies": 2,
+      "sha": "17ce76ecb39abb08450a7b679651f13c8d17f836"
+    },
+    "OriginalActualLocalOwnerRawSeed851": {
+      "path": "n1/research/post100_actual_physical_source94_20261230/B1/OriginalActualLocalOwnerRawSeed851.lean",
+      "same_blob_copies": 3,
+      "sha": "0d833a75650a5eccb4495ee82f2c7856fcba2c58"
+    },
+    "OriginalActualNativeAdditiveAxialCurl851": {
+      "path": "n1/research/post100_actual_physical_source74_20261230/B1/OriginalActualNativeAdditiveAxialCurl851.lean",
+      "same_blob_copies": 2,
+      "sha": "2654d99ebf7ff89bfdf1f689eab553f25efae4f8"
+    },
+    "OriginalActualNativeAdjointPathLipschitz851": {
+      "path": "n1/research/u04_actual_generated_component_path_rows432_20261230/OriginalActualNativeAdjointPathLipschitz851.lean",
+      "same_blob_copies": 1,
+      "sha": "b5d361620bf69e227742d0b07c1dd77b31a69291"
+    },
+    "OriginalActualNativeCanonicalLiftPath851": {
+      "path": "n1/research/u04_actual_curved_compression_path432_20261230/OriginalActualNativeCanonicalLiftPath851.lean",
+      "same_blob_copies": 1,
+      "sha": "d4dcac619670414d3940d797f63b6389b3b507e3"
+    },
+    "OriginalActualNativeCoarseReserve851": {
+      "path": "n1/research/post100_actual_physical_source93_20261230/B1/OriginalActualNativeCoarseReserve851.lean",
+      "same_blob_copies": 3,
+      "sha": "e9ec283bedbb42369840eecab18d21a987e82579"
+    },
+    "OriginalActualNativeCurvatureChord851": {
+      "path": "n1/research/dot_actual_physical_fourier_gauge_covariance_native_20270101/Author/OriginalActualNativeCurvatureChord851.lean",
+      "same_blob_copies": 4,
+      "sha": "5dbcd4c3ac283f8193352ed80dfeeed391607a3e"
+    },
+    "OriginalActualNativeFaceSelectorBall851": {
+      "path": "n1/research/post100_actual_physical_source89_20261230/B1/OriginalActualNativeFaceSelectorBall851.lean",
+      "same_blob_copies": 3,
+      "sha": "24a9b312677ab728f18e0590b8882add870916c1"
+    },
+    "OriginalActualNativeGroupedPathPrice851": {
+      "path": "n1/research/u04_actual_curved_compression_path432_20261230/OriginalActualNativeGroupedPathPrice851.lean",
+      "same_blob_copies": 1,
+      "sha": "7e782ccfd095e2ccaca1740050d6174d5200d623"
+    },
+    "OriginalActualNativeH2OwnerJoin851": {
+      "path": "n1/research/post100_actual_physical_source93_20261230/B1/OriginalActualNativeH2OwnerJoin851.lean",
+      "same_blob_copies": 3,
+      "sha": "29eebfe9f7b18aaf1838062fd6d007dec95309d2"
+    },
+    "OriginalActualNativeNoiseReserve851": {
+      "path": "n1/research/post100_actual_physical_source93_20261230/B1/OriginalActualNativeNoiseReserve851.lean",
+      "same_blob_copies": 3,
+      "sha": "5e997cf4cdcaf8ba7c6017827dfea0b74515d05e"
+    },
+    "OriginalActualNativeOwnerFineCount851": {
+      "path": "n1/research/post100_actual_physical_source93_20261230/B1/OriginalActualNativeOwnerFineCount851.lean",
+      "same_blob_copies": 3,
+      "sha": "5c8056668ce41a350f4aab03fcccca59f454e5a4"
+    },
+    "OriginalActualNativeOwnerRawReserve851": {
+      "path": "n1/research/post100_actual_physical_source93_20261230/B1/OriginalActualNativeOwnerRawReserve851.lean",
+      "same_blob_copies": 3,
+      "sha": "ac7736d65db8abb074dc061a2c9434cdbd2fd2c9"
+    },
+    "OriginalActualNativeOwnerSeedCount851": {
+      "path": "n1/research/post100_actual_physical_source94_20261230/B1/OriginalActualNativeOwnerSeedCount851.lean",
+      "same_blob_copies": 3,
+      "sha": "efc361a8a10ff07ff4522f5c25f74f394c34c5dd"
+    },
+    "OriginalActualNativeOwnerSupport851": {
+      "path": "n1/research/post100_actual_physical_source94_20261230/B1/OriginalActualNativeOwnerSupport851.lean",
+      "same_blob_copies": 3,
+      "sha": "1324c5a2407449175112728bf620070b42a0efc1"
+    },
+    "OriginalActualNativePathJetPrice851": {
+      "path": "n1/research/u04_actual_curved_compression_path432_20261230/OriginalActualNativePathJetPrice851.lean",
+      "same_blob_copies": 1,
+      "sha": "c3e678594b6cfd5f8ca406be9b92a74612af82d0"
+    },
+    "OriginalActualNativePathSeam948": {
+      "path": "n1/research/post100_actual_physical_source74_20261230/B7/OriginalActualNativePathSeam948.lean",
+      "same_blob_copies": 2,
+      "sha": "2514d7903de85dd5f337e80f3ac55081e5c8de90"
+    },
+    "OriginalActualNativeQuaternionChord851": {
+      "path": "n1/research/u04_actual_repair_compatible_pair432_20261230/OriginalActualNativeQuaternionChord851.lean",
+      "same_blob_copies": 1,
+      "sha": "a892c2ad9518176e64708964c0f1efd4bf8fb408"
+    },
+    "OriginalActualNativeReserveFromCarry851": {
+      "path": "n1/research/post100_actual_physical_source92_20261230/B1/OriginalActualNativeReserveFromCarry851.lean",
+      "same_blob_copies": 3,
+      "sha": "b3275b9e7990ab56696f1ffba4f690a1ecb2c0ca"
+    },
+    "OriginalActualNativeSameLiftSeam851": {
+      "path": "n1/research/u04_actual_curved_compression_path432_20261230/OriginalActualNativeSameLiftSeam851.lean",
+      "same_blob_copies": 1,
+      "sha": "6841673a75f846dda06c9e0350838dea05dd0b1b"
+    },
+    "OriginalActualNativeSelectorCut851": {
+      "path": "n1/research/post100_actual_physical_source94_20261230/B1/OriginalActualNativeSelectorCut851.lean",
+      "same_blob_copies": 3,
+      "sha": "323dfb6127a2ce3e953621a1bd36a85a858341a3"
+    },
+    "OriginalActualNativeSignedPathSeam948": {
+      "path": "n1/research/post100_actual_physical_source75_20261230/B7/OriginalActualNativeSignedPathSeam948.lean",
+      "same_blob_copies": 2,
+      "sha": "e63c800a8747450cfba2a12fb6cb27f450ea23d3"
+    },
+    "OriginalActualNativeSignedRootedPredictor851": {
+      "path": "n1/research/post100_actual_physical_source74_20261230/B1/OriginalActualNativeSignedRootedPredictor851.lean",
+      "same_blob_copies": 2,
+      "sha": "9ce70a580951ec75d136ac0c014275438c5b0fef"
+    },
+    "OriginalActualOmittedSecondaryTransportPrice851": {
+      "path": "n1/research/post100_actual_physical_source89_20261230/B1/OriginalActualOmittedSecondaryTransportPrice851.lean",
+      "same_blob_copies": 3,
+      "sha": "12a8394f453fd897661f9a4b5b85a2903224175b"
+    },
+    "OriginalActualOwnerAnchorCount851": {
+      "path": "n1/research/target_many_fields_20261231/research/OriginalActualOwnerAnchorCount851.lean",
+      "same_blob_copies": 2,
+      "sha": "6575cb9a7101e45d52f044cfe52bc8474991132b"
+    },
+    "OriginalActualOwnerEnergyBinding851": {
+      "path": "n1/research/post100_actual_physical_source94_20261230/B1/OriginalActualOwnerEnergyBinding851.lean",
+      "same_blob_copies": 3,
+      "sha": "28765f99d4f855f0cd1e0e5bbf4dc9422ac48a99"
+    },
+    "OriginalActualOwnerEnergyExponential851": {
+      "path": "n1/research/post100_actual_physical_source92_20261230/B1/OriginalActualOwnerEnergyExponential851.lean",
+      "same_blob_copies": 3,
+      "sha": "0d2b920cddc6a6f5f613eea782f1667c540b1f2b"
+    },
+    "OriginalActualOwnerFailedSelector851": {
+      "path": "n1/research/post100_actual_physical_source93_20261230/B1/OriginalActualOwnerFailedSelector851.lean",
+      "same_blob_copies": 3,
+      "sha": "8dd450821770563bc04794beb78625225f765798"
+    },
+    "OriginalActualOwnerFineAbsorption851": {
+      "path": "n1/research/post100_actual_physical_source93_20261230/B1/OriginalActualOwnerFineAbsorption851.lean",
+      "same_blob_copies": 3,
+      "sha": "19dbc461c2ee81275f4773d80d781b52f75628ab"
+    },
+    "OriginalActualOwnerFineFromCarry851": {
+      "path": "n1/research/post100_actual_physical_source93_20261230/B1/OriginalActualOwnerFineFromCarry851.lean",
+      "same_blob_copies": 3,
+      "sha": "f27137f03f7d44cc808b6e730b54478b658ce9e1"
+    },
+    "OriginalActualOwnerFineReserve851": {
+      "path": "n1/research/post100_actual_physical_source93_20261230/B1/OriginalActualOwnerFineReserve851.lean",
+      "same_blob_copies": 3,
+      "sha": "13d115ae6e94efc3a92fc294aab5dec8a80d63ad"
+    },
+    "OriginalActualOwnerLossPartition851": {
+      "path": "n1/research/post100_actual_physical_source94_20261230/B1/OriginalActualOwnerLossPartition851.lean",
+      "same_blob_copies": 3,
+      "sha": "7f12d4b357ef628763f40d44b7da8794a16cd12d"
+    },
+    "OriginalActualOwnerMismatchDefectPrice851": {
+      "path": "n1/research/post100_actual_physical_source93_20261230/B1/OriginalActualOwnerMismatchDefectPrice851.lean",
+      "same_blob_copies": 3,
+      "sha": "ea56036f0fe2b77cac9daf7cc49c92205ba76734"
+    },
+    "OriginalActualOwnerOmittedSecondary851": {
+      "path": "n1/research/post100_actual_physical_source93_20261230/B1/OriginalActualOwnerOmittedSecondary851.lean",
+      "same_blob_copies": 3,
+      "sha": "59b9e517c279680d6962d7b8e813fd67d5307126"
+    },
+    "OriginalActualOwnerRawFromNative851": {
+      "path": "n1/research/post100_actual_physical_source94_20261230/B1/OriginalActualOwnerRawFromNative851.lean",
+      "same_blob_copies": 3,
+      "sha": "9f520a663547d29e55c3eb1a33716041d9d10c1d"
+    },
+    "OriginalActualOwnerSeedAbsorption851": {
+      "path": "n1/research/post100_actual_physical_source94_20261230/B1/OriginalActualOwnerSeedAbsorption851.lean",
+      "same_blob_copies": 3,
+      "sha": "f16a3599fc56519619c06adf53a1f3d8cb8fa259"
+    },
+    "OriginalActualPhysicalCarryPrice851": {
+      "path": "n1/research/post100_actual_physical_source88_20261230/B1/OriginalActualPhysicalCarryPrice851.lean",
+      "same_blob_copies": 3,
+      "sha": "be03d36581616ef1d91925ce78f4cebf3ed90ef2"
+    },
+    "OriginalActualPhysicalRowPointwisePrice851": {
+      "path": "n1/research/post100_actual_physical_source87_20261230/B1/OriginalActualPhysicalRowPointwisePrice851.lean",
+      "same_blob_copies": 3,
+      "sha": "dc0ebf0d93f63d5c84c7a3de6520f5b4aa2732ac"
+    },
+    "OriginalActualPhysicalRowPriceBinding851": {
+      "path": "n1/research/post100_actual_physical_source88_20261230/B1/OriginalActualPhysicalRowPriceBinding851.lean",
+      "same_blob_copies": 3,
+      "sha": "75829fefb7d655a7a671e31db2be2a60b7039b8b"
+    },
+    "OriginalActualPhysicalRowsBuild851": {
+      "path": "n1/research/dot_actual_ratio_geometric_guard_and_native_root_reads_20270101/AuthorNative/OriginalActualPhysicalRowsBuild851.lean",
+      "same_blob_copies": 4,
+      "sha": "ffa7de01c3942c17218bb682dacb0a737f82f02f"
+    },
+    "OriginalActualRepairClippedField851": {
+      "path": "n1/research/u04_actual_repair_compatible_pair432_20261230/OriginalActualRepairClippedField851.lean",
+      "same_blob_copies": 1,
+      "sha": "4e889ba185712bd4baa6c7979804770350e4f8e6"
+    },
+    "OriginalActualRepairCompactAngle851": {
+      "path": "n1/research/u04_actual_repair_compatible_pair432_20261230/OriginalActualRepairCompactAngle851.lean",
+      "same_blob_copies": 1,
+      "sha": "e809fa30cd615225d30694290561c8a23ee12387"
+    },
+    "OriginalActualRepairCompatiblePair851": {
+      "path": "n1/research/u04_actual_repair_compatible_pair432_20261230/OriginalActualRepairCompatiblePair851.lean",
+      "same_blob_copies": 1,
+      "sha": "5693044580141281ead543b2e16822918f98ad69"
+    },
+    "OriginalActualRepairPathCompatibility851": {
+      "path": "n1/research/u04_actual_repair_compatible_pair432_20261230/OriginalActualRepairPathCompatibility851.lean",
+      "same_blob_copies": 1,
+      "sha": "eb52b67d14222b50eca3e85e89bbc84322b8d46c"
+    },
+    "OriginalActualRepairedGaugeFrame851": {
+      "path": "n1/research/u04_actual_repair_compatible_pair432_20261230/OriginalActualRepairedGaugeFrame851.lean",
+      "same_blob_copies": 1,
+      "sha": "91d95a11e1e8ac1ba6e915f9de31192a9a9953ec"
+    },
+    "OriginalActualReplicaParent851": {
+      "path": "n1/research/target_many_fields_20261231/research/OriginalActualReplicaParent851.lean",
+      "same_blob_copies": 2,
+      "sha": "7bb097303edb65a3008cbb21f902946f807bd1ec"
+    },
+    "OriginalActualReplicaPlaquette851": {
+      "path": "n1/research/u04_actual_repair_compatible_pair432_20261230/OriginalActualReplicaPlaquette851.lean",
+      "same_blob_copies": 1,
+      "sha": "50bbf3194c761c7d3ff01b4b7982ff1aedc7ee18"
+    },
+    "OriginalActualReplicaStraight851": {
+      "path": "n1/research/u04_actual_repair_compatible_pair432_20261230/OriginalActualReplicaStraight851.lean",
+      "same_blob_copies": 1,
+      "sha": "9af3d8abbf66e2be045172ca767901b3bdfd785d"
+    },
+    "OriginalActualSeedOwnerCardinality851": {
+      "path": "n1/research/target_many_fields_20261231/research/OriginalActualSeedOwnerCardinality851.lean",
+      "same_blob_copies": 2,
+      "sha": "0087ec2fff6aa79d36fa3b22d0e208ed2112ab4b"
+    },
+    "OriginalActualStoredFaceSelectorPrice851": {
+      "path": "n1/research/post100_actual_physical_source92_20261230/B1/OriginalActualStoredFaceSelectorPrice851.lean",
+      "same_blob_copies": 3,
+      "sha": "aba281e25cf46682efd2305cd658e6d29e9f6676"
+    },
+    "OriginalActualUnaffectedDefect851": {
+      "path": "n1/research/post100_actual_physical_source94_20261230/B1/OriginalActualUnaffectedDefect851.lean",
+      "same_blob_copies": 3,
+      "sha": "79f29cb7f2e4ffaf798764aeecc0377254004cf3"
+    },
+    "OriginalActualUnaffectedMismatch851": {
+      "path": "n1/research/post100_actual_physical_source94_20261230/B1/OriginalActualUnaffectedMismatch851.lean",
+      "same_blob_copies": 3,
+      "sha": "e1cc77dd9681cde8eee943ce0ff9557208739472"
+    },
+    "OriginalActualVeryLargeSeedPrice851": {
+      "path": "n1/research/post100_actual_physical_source94_20261230/B1/OriginalActualVeryLargeSeedPrice851.lean",
+      "same_blob_copies": 3,
+      "sha": "84cd04a7112888f721de441e5923d755335ec701"
+    },
+    "OriginalActualWholeMatchingAggregate851Port": {
+      "path": "n1/research/target_many_fields_20261231/research/OriginalActualWholeMatchingAggregate851Port.lean",
+      "same_blob_copies": 2,
+      "sha": "5cdf4bd9b7cc23a25b6f64cbbcfff0df5ab49578"
+    },
+    "Step05ActualFirstRootedPredictorPsi432": {
+      "path": "n1/research/dot_actual_original_typed_test_seed_incidence_20261231/Step05-ActualFirstRootedPredictorPsi432-source-draft-dec31.lean",
+      "same_blob_copies": 1,
+      "sha": "b90250a0b27512d3cf2f411e47e5cbf73ef166bb"
+    },
+    "Step05ActualFirstSharedMeasuredReferenceTable432": {
+      "path": "n1/research/dot_actual_original_typed_test_seed_incidence_20261231/Step05-ActualFirstSharedMeasuredReferenceTable432-source-draft-dec31.lean",
+      "same_blob_copies": 1,
+      "sha": "a45c813049210e1086e9894b39bffe5f96b77bfb"
+    },
+    "Step05ActualFirstSharedProtectedSitePsi432": {
+      "path": "n1/research/dot_actual_original_typed_test_seed_incidence_20261231/Step05-ActualFirstSharedProtectedSitePsi432-source-draft-dec31.lean",
+      "same_blob_copies": 1,
+      "sha": "ba5c55bafe9375526bbcb8bf72cb750068579447"
+    },
+    "XuGap.OriginalMarkedGaussianChange944": {
+      "path": "n1/research/dot_actual_physical_DQ_T0_covariance_seam_20270101/CleanClosure/Source/XuGap/OriginalMarkedGaussianChange944.lean",
+      "same_blob_copies": 4,
+      "sha": "3e74a3046291a132f37ff1e9111cf8c914597413"
+    },
+    "XuGap.OriginalMarkedGaussianDiagonal944": {
+      "path": "n1/research/dot_actual_physical_DQ_T0_covariance_seam_20270101/CleanClosure/Source/XuGap/OriginalMarkedGaussianDiagonal944.lean",
+      "same_blob_copies": 4,
+      "sha": "c4fc85434c591e7e0a668db8191ae5a5e7fcfca5"
+    },
+    "XuGap.OriginalMarkedGaussianWhiten944": {
+      "path": "n1/research/dot_actual_physical_DQ_T0_covariance_seam_20270101/CleanClosure/Source/XuGap/OriginalMarkedGaussianWhiten944.lean",
+      "same_blob_copies": 4,
+      "sha": "d4dbb5da159d41f96acdcbc177da0481a6758018"
+    },
+    "XuGap.OriginalMarkedTilt944": {
+      "path": "n1/research/dot_actual_physical_DQ_T0_covariance_seam_20270101/CleanClosure/Source/XuGap/OriginalMarkedTilt944.lean",
+      "same_blob_copies": 4,
+      "sha": "6debc11d8979aa1abfc09ab054e69e77e44fa5c8"
+    },
+    "XuGap.OriginalMixedPackingComponents944": {
+      "path": "n1/research/target_many_fields_20261231/research/XuGap/OriginalMixedPackingComponents944.lean",
+      "same_blob_copies": 2,
+      "sha": "df1137334a3926eee334d24c6dcfa3cfd710af8c"
+    },
+    "XuGap.OriginalSeedEnergyAllocation944": {
+      "path": "n1/research/target_many_fields_20261231/research/XuGap/OriginalSeedEnergyAllocation944.lean",
+      "same_blob_copies": 2,
+      "sha": "8429a71be9c2669617ca32dd9a6cb42ceede56d4"
+    },
+    "XuGap.OriginalShortMandatoryHalo851": {
+      "path": "n1/research/mass_gap_u1_post_map140_actual_sources_20261229/XuGap/OriginalShortMandatoryHalo851.lean",
+      "same_blob_copies": 3,
+      "sha": "e6a3db457ca4b0176791b48a07c6a40d3fba41ad"
+    }
+  },
+  "unvisited": []
+}
