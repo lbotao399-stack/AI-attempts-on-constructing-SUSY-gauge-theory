@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeSignedInputInsertion432": "4e5562c8b703f7f74baeede4fc8d50b323bc7e3ccdc6d0eb260c3c794faa3d8c",
+    "Mathlib.Analysis.Normed.Algebra.Exponential": "f5bffdfa260983ebedab327dd13f791905693ff73e85d0f681b60d564e1a7934",
+    "Step05ActualRawTopFrameExpMatrixSeries432Rebound": "7ef425372a451331c1c22903c65d6bf9048f44d165a74e8d87417884b12c6bd4"
+  },
+  "exit": 0,
+  "logSHA256": "c49927a93d7478c00709be3c56db325774cb6c1cc19093dc77984f27af88d886",
+  "module": "ActualOldNativeSameDirectionInsertionAdd432",
+  "objectSHA256": "46984ee88bf9eab0d77e89ea82ba745082b05e114094ab993e7d452544c8b43a",
+  "sourceSHA256": "77313035f84faa3e292bdb2a02228c060457935d73194092b8397c7087cbf743",
+  "wallSeconds": 9.085492255995632
+}

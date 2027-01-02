@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "Step05ActualNativeMat2StarCLM432": "9a9b3eba0bc0b5e12c85e1d3bbc9eb7f675e52530338ace20541912ac2fc4ccd",
+    "Step05ActualRawTopPhysicalFaceLieSeries432Rebound": "105ef95e64a78cd188f377b5e69fa3901a9ade7586477c8e03cc464762c60bbf"
+  },
+  "exit": 0,
+  "logSHA256": "9c07a32e408e02659afef7e0a04d26495e389915973589e810da47daf92190b7",
+  "module": "ActualOldNativeOffFlatNoiseDerivativeError432",
+  "objectSHA256": "d78927caf8e24c47fe58fc01d8a9208adeb02fc7c30ed38ea953cac89c5e37dd",
+  "sourceSHA256": "7b3e579974feee184edc4fe5e5b321e1c52c290022b26c9b4b653869c71d2549",
+  "wallSeconds": 9.81611709400022
+}
