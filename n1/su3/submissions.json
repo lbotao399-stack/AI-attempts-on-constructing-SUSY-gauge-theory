@@ -82,7 +82,7 @@
     "author": "OpenAI Codex GPT-6 /root",
     "files": {
       "flux.md": "437ae52f39c59da4ac0b050be7230b259a7519974ce6e654687887eb85585eab",
-      "spectralindex.md": "8816f5570f5fb5ea82d9e8d386a8184ddc549a536729945ef5a02a32a88ec182"
+      "spectralindex.md": "160d308202ad4c9da3397b7c4bad4e3449bedc442c230af7e19ef63074376ea4"
     },
     "requires": [
       "A08",
@@ -597,16 +597,16 @@
       "changes.md": "fc90cfeac4e627924e75386fc3f8bbc81148cea03cd1544911825f9eb7d16a42",
       "charged.md": "866348005f2852ab3592416bfd746a24f2fc8da5beddc2a7143de3615e31bc00",
       "columns.md": "a5551951b4e7f20e4af0063d3619813807ffa6ba639914098d8a263a75c77f60",
-      "components.md": "2de827059bd1e552b7c481e2c0b9ce4d16af1fc2e1f858522588112fa1548c2b",
+      "components.md": "3ed97525ee697881925d3935a25e6de82d2bf9b48503cdbe668de106b7f3dd13",
       "conditioning.md": "ac1c461d291d5dd53d90cb78891e242695f38692b68e3d178315a9d20bbc1d17",
-      "cumulants.md": "e6f3834c09cac8b2444eafab5232d7b6e03cd9090e17c9a1cf828434699f0de8",
-      "inherited.md": "6fa1f51dfcc7f249e23d3b15908c53ef7572dfb3094d0c4c0efdb3d903c6dbc5",
-      "kinetic.md": "1284cfca985c91f9e93e050fe5b3564fcf5323f4692779ab01e4ce7fa7607977",
+      "cumulants.md": "6542d72fa1689e6df11a07dcbce0d963779c9761fc763028f219ace6f1898912",
+      "inherited.md": "9a8a045327740eb38f22261bfc5422c9e9b316e575b44c844f656fbef1857c0a",
+      "kinetic.md": "f0a097e3c05d65e42e8ff3dd600a1d82b99f69a19555af785502b054f93bdef5",
       "occupied.md": "d9a41d2f8bb3f4c4523211ad450db6160b0b08c9ccf4863918840a46dfb54fdb",
-      "repair.md": "dd850fc8f0174fc3e2ab9894d5c47c4655eac75736a17130aeb1e743d6c47ba4",
-      "screening.md": "2f1b8e95c877bc5024f7eeea5f44c853c7f2a2f4d22384cdedce84d207a83eda",
-      "startup.md": "7f98ad251edd8e6e9f1f0a27e75f188e758f5c32b81872baa77713c6363b7ba3",
-      "stationary.md": "cdc715bc33d6fe019ec9efa477a760bc94265434227117c19721e0efef8b8e09",
+      "repair.md": "92917730c08e4532342542bdd19ca9f937c097a3f8f902dbffeddaf4e6245d0a",
+      "screening.md": "5105f26b2d780936b0af4885b9f9dfb725c488bfe842aaedc92dcce871bc0b03",
+      "startup.md": "f457d1ff9104ecb9588d1a8721048472e91c867596f2de93cc757b26e1f7fcb7",
+      "stationary.md": "83087b1fb298cc66e6d1982047ab92ababe0e23e9cd79d20f42001a3e4df35ed",
       "trajectory.md": "aea7fc91324d668ac7730d3ba4899dd644c118cc50d1cc77767f9ad0549f2d53"
     },
     "requires": [
@@ -925,12 +925,12 @@
       "jetlimits.md": "f450ebc626aa76ecdc83df3abcc24db2abc3dd499c63930df0eec95033c1a833",
       "jetmaps.md": "a182ce12b0f8f26e594cc53eb1b1aac759999d13db94039d5c036510b85cae99",
       "jetplanes.md": "bdaad09e47e8b1350583f8158e16c847b513d07fb969841ff6625a0b4eeeb23a",
-      "jets.md": "75e8b5d745fe66649d49fc17cad1e7cf07edde4d9c2b2c38b601574e7886ff71",
-      "orders.md": "9836527fd00579cab1bea11e4ee6055a51bb2c941da43f69a6918afb67a7604a",
-      "orderstep.md": "d0bb3237c206e6d2c773c4c776da16402b5a92d0d41137e0497c0b3c0fe63304",
+      "jets.md": "321ebee4b1d929464b1f797122e2433e26dbc604dfa6b481723d4ed66d723222",
+      "orders.md": "e2def5343a9777cd7c846268b1db9325cdd3ea845853917c406d50a2c03803c0",
+      "orderstep.md": "11c8edc4a4d961d782f03a41b526a916fd8112ef51b33d3cbd5d2a18e9870425",
       "ordinary.md": "e9f5c02eb6cc1c188df2760f1d007cdb4ae76add7d3a4bcb087007cdae04bed6",
       "planes.md": "366077e494740a6685f2885920acfe00909ab7436be0f10528ac0b1efd407592",
-      "protocol.md": "97d96baf6ea78960e15d0be1d384208da8cfb4ea6bf31b56357a5d9d1655fda5",
+      "protocol.md": "27e67bcbe3185a0bcc209b3e33888449744860eba33f6f1ba1cca44f37312688",
       "ratio.md": "b5c3d19959d6872aa6b4f64254ed9a4fc36037d6e30f33c56b6fd92a417a2559",
       "retained.md": "97ded8047716d275270c3e6847ad2d13852b053821fce29931cdd96c014b67ff",
       "sewing.md": "2d13bb1f9fe425b0baa49f999685c082cab4d9cf90c069a3a646ac258ef1393d",
@@ -954,10 +954,10 @@
     "files": {
       "bands.md": "d2149e498f8c44107f444d4afc4c52757c5d4905c59e7da831829447dbe57f5b",
       "cycle.md": "dfe85d163e6fbe24fce9601f8b37f2331f5231b2a5ecf5cac135f36eddf05da9",
-      "kinetic.md": "1284cfca985c91f9e93e050fe5b3564fcf5323f4692779ab01e4ce7fa7607977",
+      "kinetic.md": "f0a097e3c05d65e42e8ff3dd600a1d82b99f69a19555af785502b054f93bdef5",
       "occupied.md": "d9a41d2f8bb3f4c4523211ad450db6160b0b08c9ccf4863918840a46dfb54fdb",
       "resolution.md": "7989c89ebc5b57efa8fa1059531f6cba8b8970fea6b64c8be4a470bc71e63b6c",
-      "stationary.md": "cdc715bc33d6fe019ec9efa477a760bc94265434227117c19721e0efef8b8e09",
+      "stationary.md": "83087b1fb298cc66e6d1982047ab92ababe0e23e9cd79d20f42001a3e4df35ed",
       "surplus.md": "fafb95213842738bd79a4eefa8b8fc87476ef21411e22ecc4a1c472ccdcda976",
       "vacuum.md": "3ccc40b4c07604a2f44c139adcce2c2bf09beefead5af1eadb00907d1b1d13c7",
       "variation.md": "3fe83ed3d9c4c52ffef6772e404012e921e9e0fe4eed0b4d4d0176b7349d523a"
@@ -1040,7 +1040,7 @@
       "jetlimits.md": "f450ebc626aa76ecdc83df3abcc24db2abc3dd499c63930df0eec95033c1a833",
       "jetplanes.md": "bdaad09e47e8b1350583f8158e16c847b513d07fb969841ff6625a0b4eeeb23a",
       "planes.md": "366077e494740a6685f2885920acfe00909ab7436be0f10528ac0b1efd407592",
-      "protocol.md": "97d96baf6ea78960e15d0be1d384208da8cfb4ea6bf31b56357a5d9d1655fda5"
+      "protocol.md": "27e67bcbe3185a0bcc209b3e33888449744860eba33f6f1ba1cca44f37312688"
     },
     "requires": [
       "B02",
@@ -1097,7 +1097,7 @@
     "author": "OpenAI Codex GPT-6 /root",
     "files": {
       "jetlimits.md": "f450ebc626aa76ecdc83df3abcc24db2abc3dd499c63930df0eec95033c1a833",
-      "protocol.md": "97d96baf6ea78960e15d0be1d384208da8cfb4ea6bf31b56357a5d9d1655fda5",
+      "protocol.md": "27e67bcbe3185a0bcc209b3e33888449744860eba33f6f1ba1cca44f37312688",
       "sewing.md": "2d13bb1f9fe425b0baa49f999685c082cab4d9cf90c069a3a646ac258ef1393d",
       "whole.md": "f7e5dbccc80abcab6af78ec5d396c8042f1d21bfd4179b3f58ffa5d310fd58f4"
     },
@@ -1242,7 +1242,7 @@
       "onesite.md": "838559022aa24de158d13c023e0c9207bdb6414c6bf08699c5997d9f66c57748",
       "passive.md": "4e114a2f69da3783258c591a166a58c37b1e4352b75e535bc8c8b7667a03cf7a",
       "passiveproduct.md": "b7ea678758974c38e32ca8db79d9fe1a7087e1cb90d6a1ddb0f07aff301e9008",
-      "pathlog.md": "bfad2522624ef1ea37b9736ff84505ebe33462467972e4b2ef3fb2a5181c7e67",
+      "pathlog.md": "aae28ad3930d9ecf397c852c01ea5ee4966ba45f345e45b53ddf2aacaa0c4639",
       "raytensor.md": "a7aa7a3dfbfc233134e1928db7df734bb1794603137f9ea7e2783bee60d04cb8",
       "release.md": "223fdab2ced3b3cb232fabb0488527df19cf410866a2e0ebf45a5b515600d2db",
       "sixweights.md": "c01316d46c6633a1b604a32badbffe298fcd0c997118912c23c0000eb1d7fe92",
@@ -1738,9 +1738,9 @@
     "author": "OpenAI Codex GPT-6 /root",
     "files": {
       "ground.md": "fc3b22cdbe1561325297ff97ed457554c46af6c35fef0f10a34334fef6b9a350",
-      "join.md": "19364b222488ba4d410b173d1490f8fca3533e5c2651086df07c3c57d43d3d86",
+      "join.md": "91c2652161fcce261bf9cba7fe6b7b8cd08bc3524815e54e670ebbd4ce14eddd",
       "sametime.md": "4e9ab519bbc957725389959fd6b1b96c8f93c133dbd5fc59e6c4fd43c43a16ba",
-      "sources.md": "4dd6353e0144bd9d7b15986e539fa9546c3b7a1ca316006051b1b51478c2e82b"
+      "sources.md": "6fc44571539a523b15ea202a0e2ccf587a0c27ff3ebb66d68bfba83924d78c00"
     },
     "requires": [
       "A01",

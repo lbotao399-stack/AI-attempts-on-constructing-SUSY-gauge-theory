@@ -1,6 +1,6 @@
 # External source register
 
-The repository snapshot is `3bb2a6dbb24a135afebacba0242efada119c80d9`.
+The repository snapshot is `d1e63084f971fce72d36a2dd15ac4a5352b6605c`.
 The two identifiers beside each file are its Git blob and SHA-256.
 The following lines list the local use and link text. A citation
 may identify a comparison, a domain or a borrowed estimate.
@@ -9,20 +9,7 @@ No grade follows from a matching digest.
 
 ## Manuscripts
 
-November PDF SHA-256 `1b010c933d7fa42ac693b6f3fba27ff1a7b9e32564d811ba5f66e10c814fac24`.
-
-- [spectralindex.md](https://arxiv.org/pdf/2407.17708v2#page=30)
-- [components.md](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=115)
-- [inherited.md](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=132)
-- [cumulants.md](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=167)
-- [startup.md](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=190)
-- [orders.md, orderstep.md, protocol.md](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=194)
-- [stationary.md](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=36)
-- [orders.md, protocol.md](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=400)
-- [jets.md](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=48)
-- [pathlog.md](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=83)
-- [repair.md](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=943)
-- [screening.md](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=991)
+None. All pure-gauge, cell-repair and running inputs are reproduced and pinned in repository below.
 
 ## Local checks
 
@@ -993,4 +980,61 @@ c5dd5b804fb3610ea0c9ef81ab2e21e86e579bc5 94e8b7c47ab929e3b0258eb64845a371ca56559
     twomarks.md  the draw rule §§2–3
 8e02d9292a412ffdb1ab31769346ef1ec1067f87 385b0ead7732acfa2c9033b7d0e2412f4c2a80777b438a2d292a8083201bb99a n1/research/overlap_e12_physical_draw_actions_20261229/conditional.md
     twomarks.md  the unit test §§1–4
+4f1a428436d02870845c29cd2f7d92f6c38ecc5c ebd82a888b25f65294bc2ba55b05e4307663885fa199ba7772dfc9a537e95867 n1/research/overlap_november_uv_suppliers_20270102/README.md
+    join.md  the self-contained UV supplier dossier §§1–3
+c8737cd12e65de17650d8469c7c470aa4fb1b1c8 6556272e93e849ad8e1f97b2d53e5e522e9a0065aca2d5718661b2d71e5d9e10 n1/research/overlap_november_uv_suppliers_20270102/block_kernel_and_predictors.md
+    components.md  coupling bands §3
+    join.md  the block kernel and predictors §§1–4
+    startup.md  final-flag conventions §4
+    startup.md  admissible block densities §4
+    stationary.md  the block kernel and predictors §§1–4
+    stationary.md  blocking histories §1
+    stationary.md  block kernel and predictors §§1–2
+626b95cd3e73dbe6d120999150f0343a928fb681 58de9475e222b102e4e94f0191fb3288c320f359fcbb42db33b978a2503a8426 n1/research/overlap_november_uv_suppliers_20270102/cell_complex_and_forest_fubini.md
+    join.md  the four-color cell complex §§1–2
+    repair.md  the four-color cell complex §§1–2
+a7d2c1aa0f76ca1814eafbd83ff2338800230a21 1398bf8f7b751bc0eb6bc4d96b79784788ea1168736858cbbc6c261870d179ff n1/research/overlap_november_uv_suppliers_20270102/inherited_contraction_and_cumulants.md
+    components.md  bulk cumulants §3
+    cumulants.md  bulk cumulants and curvature conversion §§3–5
+    cumulants.md  bulk cumulants §3
+    inherited.md  guarded contraction §§1–2
+    jets.md  guarded interpolation §1
+    join.md  guarded contraction §§1–2
+    join.md  bulk cumulants and curvature conversion §§3–5
+    kinetic.md  curvature conversion §4
+3c1d7dc49fafbf722c4468cb14e122981760b212 a5926c9975268b77816d3a386d4f1e236442023bb2738aa5a1a13f2b57557a80 n1/research/overlap_november_uv_suppliers_20270102/local_energy_and_window_gram.md
+    components.md  local energy and windowed Gram §§1–5
+    inherited.md  windowed sensitivities §§3, 5
+    join.md  local energy and windowed Gram §§1–5
+efa80dff0e1cf60a0c8345bcd3c2d77135ce36bd 7917edad63971783abdf69009354f2dad06a0c778209be6d36f498794ff5619f n1/research/overlap_november_uv_suppliers_20270102/polymer_regrouping_and_cluster_bounds.md
+    components.md  polymer regrouping and cluster bounds §§1–4
+    components.md  polymer regrouping §1
+    components.md  polymer regrouping §1
+    components.md  polymer regrouping §2
+    components.md  polymer regrouping §2
+    join.md  polymer regrouping §§1–4
+91c6bf1ee2eafdbe1b34faf1030098393cc6be64 9b91abee75cc04a5a9c93d6251c66c49e5e2e68a69ddaa4dce5a757e9813836e n1/research/overlap_november_uv_suppliers_20270102/pure_gauge_running_and_positivity_descent.md
+    join.md  pure-gauge stationary running §§1–2
+    screening.md  pure-gauge stationary running §§1–2
+40f645cea2be3d0f56b4adf7ae9eb9fb0c4f3a31 20bfa3b1dd5f32f099e76dd0dd618309b4873bf6e8c111ea2959911391e6e3e3 n1/research/overlap_november_uv_suppliers_20270102/stationary_recursion_and_symbols.md
+    join.md  stationary recursion and symbol jets §§1–4
+    pathlog.md  the joint variables and symbol jets §§3–4
+    screening.md  symbol jets §4
+    stationary.md  stationary recursion §§1–2
+    stationary.md  stationary recursion §1
+25f00a95769ee18bcec7f84514f0307de2d01fd5 d07dfcb4d994f2b14cf4b883d9afb1d3297d2cb016c58f91d95fb43bb00fbc6c n1/research/overlap_november_uv_suppliers_20270102/wilson_linear_flow.md
+    jets.md  linear blocking flow §§2–4
+    join.md  linear blocking flow §§1–5
+    stationary.md  linear blocking flow §§1–5
+    stationary.md  linear blocking flow §§1–5
+110e3511b3e628a10124e35af8fa2b4b6a513fc6 f998d0abc4c5a30ca6ac44de28278bd9bdfa18ccb350c237d22348e9611955e3 n1/research/overlap_november_uv_suppliers_20270102/wilson_startup_and_varying_schedule.md
+    join.md  the Wilson startup §§1–2
+    join.md  varying trajectory and quantifier assembly §§3–4
+    orders.md  varying trajectory §3
+    orders.md  quantifier assembly §4
+    orderstep.md  varying trajectory §3
+    protocol.md  varying trajectory §3
+    protocol.md  quantifier assembly §4
+    startup.md  the Wilson startup §§1–2
+    startup.md  Wilson startup §2
 ```

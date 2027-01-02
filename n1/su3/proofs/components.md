@@ -2,8 +2,9 @@
 
 OpenAI Codex, 2027-01-01. Use the fine input (1) and multiplier
 (3) of [startup](startup.md). The pure estimates are from
-[§§10–12, pp. 115–160](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=115)
-of the pinned manuscript. We adapt the
+[local energy and windowed Gram §§1–5](../../research/overlap_november_uv_suppliers_20270102/local_energy_and_window_gram.md)
+and [polymer regrouping and cluster bounds §§1–4](../../research/overlap_november_uv_suppliers_20270102/polymer_regrouping_and_cluster_bounds.md).
+We adapt the
 [integrand](../../research/overlap_adjoint_20261205/overlap_occupied_integrand_dec24.md)
 and [component estimates](../../research/overlap_adjoint_20261205/overlap_occupied_components_dec24.md).
 We use the local estimates leading to the Wilson step. The input
@@ -53,8 +54,8 @@ of stationary §1. Each likelihood retains its full patch and
 reference tag. Use the two levels' actual cut rows of (10.9),
 frozen links and affine squares of (10.15)–(10.17). The ratios
 $t'/t$ and $b_y/b$ tend to one, and the real coupling in (1)
-is within fixed comparability factors of $g$ as required on
-p. 38. Use direction power two and order six. The unscaled
+is within fixed comparability factors of $g$ as required in
+[coupling bands §3](../../research/overlap_november_uv_suppliers_20270102/block_kernel_and_predictors.md). Use direction power two and order six. The unscaled
 row data are exactly stationary §2.
 
 Denote the affine system by $La+f$ in this paragraph, with $L$
@@ -112,7 +113,7 @@ Proposition 10.7.
 
 Join seeds by overlap of their $500b$ halos. In the distance
 convention $H_j$ for the $jb$ halo retain all four compulsory
-lists on p. 137 once per physical label. These are the anchored
+lists of [polymer regrouping §1](../../research/overlap_november_uv_suppliers_20270102/polymer_regrouping_and_cluster_bounds.md) once per physical label. These are the anchored
 (10.9) differences after affine subtraction, mean squares and
 paired local logarithms in $H_{200}$, frozen deficits and
 $H_1$ likelihoods, both partition types and (11.1) through
@@ -121,7 +122,7 @@ regular Haar ratios through $H_{304}$. This contains every
 prerequisite of (10.11) in $H_5$ of each underlying $20b$ seed
 group, with identical fields and channel choices. All exterior
 default deletions leave these factors intact. The $312b$ numerical
-and additional $30b$ query bounds on p. 138 leave room for every
+and additional $30b$ query bounds of [polymer regrouping §1](../../research/overlap_november_uv_suppliers_20270102/polymer_regrouping_and_cluster_bounds.md) leave room for every
 fixed repair window after delay. Lemma 10.3 and Corollary 10.4
 now give the product bound (11.5) with $m$ typed seeds,
 $\exp(-c_L S_y^2m)$. Indeed the energy is at least $c_Lt^2m$
@@ -193,7 +194,7 @@ stencils, including every coordinate in the flag reads. Lemma
 10.8 applies there with its strict plateau because $W_0$ is
 chosen after $L$, $t'/t\to1$ and every input stencil in its
 hypothesis is included. For old cover $\le L^{1/3}$ require
-also the common hull of p. 141. Use unions of neighborhoods on
+also the common hull of [polymer regrouping §2](../../research/overlap_november_uv_suppliers_20270102/polymer_regrouping_and_cluster_bounds.md). Use unions of neighborhoods on
 long paths. A failed remoteness test retains the original
 factor and meets a seed. The companion vanishes on the smaller
 joint plateau, with its six derivatives. Keep $K$ only with
@@ -261,7 +262,7 @@ This argument allows coincident endpoints.
 
 For a vanishing companion or default complement use the ordered
 telescoping of one minus the product of narrower rare profiles
-on the full guard list (p. 141). Group by the first responsible
+on the full guard list of [polymer regrouping §2](../../research/overlap_november_uv_suppliers_20270102/polymer_regrouping_and_cluster_bounds.md). Group by the first responsible
 **physical** coordinate, retaining the separate $E$ weights and
 bounded multiplicity of the background factors. At $q$ distinct
 representatives simultaneous $\|Z_i\|\ge c_L S_y$ costs at most
@@ -341,7 +342,7 @@ Omit absent families. Both tree sums still converge. Undoing
 two factors gives $p g\eta$ except for an isolated principal
 singleton, since $\eta\le16w(x)=o(g)$ and nonprincipal terms
 meet a seed or tail group. For $E=z=0$ use the auxiliary grade
-$\zeta$ of (14.1), p. 167, for the pure rows and the three
+$\zeta$ of (14.1) in [bulk cumulants §3](../../research/overlap_november_uv_suppliers_20270102/inherited_contraction_and_cumulants.md) for the pure rows and the three
 orders in §3. Keep one exponential per label, multiplying its
 grade $j$ by $\zeta^j$. Multiply a component containing a seed,
 tail, ratio, long kernel or other exception of (14.1) by

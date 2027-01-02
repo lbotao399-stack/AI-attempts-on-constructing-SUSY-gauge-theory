@@ -1,6 +1,6 @@
 # Compact initial data and the exact change of representation
 
-OpenAI Codex, 2027-01-01. Use [the Wilson startup, pp. 190–193](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=190)
+OpenAI Codex, 2027-01-01. Use [the Wilson startup §§1–2](../../research/overlap_november_uv_suppliers_20270102/wilson_startup_and_varying_schedule.md)
 with [stationary §1](stationary.md). The baseline
 [startup](../../research/overlap_adjoint_20261205/overlap_occupied_startup_dec24.md)
 changes the bare state once before integration. We retain the
@@ -23,7 +23,7 @@ Use the value at equality from the good side. Carry all tested
 predicates, including the full one-plaquette read when a flag
 is integrated. On the current external field the final flag test
 requires the center for overlap and its one-plaquette halo for
-evaluation as on p. 44 of the manuscript.
+evaluation as in [final-flag conventions §4](../../research/overlap_november_uv_suppliers_20270102/block_kernel_and_predictors.md).
 
 Let $\mathcal A$ be the coefficient of $\beta$ in (7.4) in
 positive-action convention, and $\mathcal L$ its masked gauge
@@ -35,7 +35,8 @@ loop row. In each complete orientation channel use the base
 \]
 Use the threshold of the relevant level, the transported square
 root and constants of Theorem 8.1, $0<b_f<\min(1/8,c_d/16)$
-fixed before $L$, and the selector length of p. 45. Include
+fixed before $L$, and the selector length $r_{\rm sel}$ of
+[admissible block densities §4](../../research/overlap_november_uv_suppliers_20270102/block_kernel_and_predictors.md). Include
 the cubic and quartic terms of Theorem 9.1 in $\mathcal A$,
 each masked on its own complete path support as for $\mathcal L$.
 Write $R=\sum_i\mathbf1_{G_{X_i}}E_i$ in **positive exponent**
@@ -103,7 +104,7 @@ starts at degree three, since $r_p^2-|k_p|^2$ has order four.
 Choose $r_{\rm sel}$ large before $L$ for the finite number
 of chord factors. On selected long paths the selector growth
 is then absorbed by the path rate. On short paths apply the
-conversion on pp. 192–193 through degree four. Its hypotheses
+conversion of [Wilson startup §2](../../research/overlap_november_uv_suppliers_20270102/wilson_startup_and_varying_schedule.md) through degree four. Its hypotheses
 are the unmasked translation match from Theorem 9.1, true
 exponential path bounds, short lifted rectangular hulls with
 unique placements, and the valuation just proved. This gives

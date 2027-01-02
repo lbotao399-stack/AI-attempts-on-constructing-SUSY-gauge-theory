@@ -1,9 +1,11 @@
 # The auxiliary gauge kernel and stationary matching
 
-OpenAI Codex, 2027-01-01. The gauge inputs here refer to
-[the November manuscript, fixed revision](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=36)
-(SHA-256 1b010c933d7fa42ac693b6f3fba27ff1a7b9e32564d811ba5f66e10c814fac24).
-We use its pure Wilson estimates in their stated compact simple Lie
+OpenAI Codex, 2027-01-01. The pure-gauge inputs here are reproduced
+and verified in repository in
+[the block kernel and predictors §§1–4](../../research/overlap_november_uv_suppliers_20270102/block_kernel_and_predictors.md),
+[linear blocking flow §§1–5](../../research/overlap_november_uv_suppliers_20270102/wilson_linear_flow.md)
+and [stationary recursion §§1–2](../../research/overlap_november_uv_suppliers_20270102/stationary_recursion_and_symbols.md).
+We use these pure Wilson estimates in their stated compact simple Lie
 algebra setting, not a chiral matter conclusion. The baseline is
 [stationary matching](../../research/overlap_adjoint_20261205/overlap_occupied_stationary_dec24.md).
 Here we give the SU(3) application including the actual collar shift,
@@ -16,7 +18,7 @@ throughout, fixed positive noise stiffness $\alpha$ and powers
 $M=L^{N-s}$ at level $s$. Take $n_0=32\cdot3^{j_0}$ sufficiently
 large, $a_s=(n_0L^s)^{-1}$, physical side $3^i$ and gauge and
 spin periods $n_s=3^i/a_s$ for $i\ge0$. These satisfy Definition
-3.1 on p. 15, including zero increment in smoothing index. Use
+3.1 of [blocking histories §1](../../research/overlap_november_uv_suppliers_20270102/block_kernel_and_predictors.md), including zero increment in smoothing index. Use
 counting measure on oriented cells. With $T_a$ and $\kappa$
 of [running §1](running.md) the orthonormal basis is $\sqrt6\,T_a$
 for the metric
@@ -42,7 +44,8 @@ by the endomorphism trace in running §1. The standard coupling
 is $g_0^2=6/\beta_{\rm bare}$, while localization uses
 $g=\beta^{-1/2}$ for a trial coefficient $\beta$.
 
-Use precisely the following version of §7.1 (pp. 36–38), writing
+Use precisely the following version of §7.1 in
+[block kernel and predictors §§1–2](../../research/overlap_november_uv_suppliers_20270102/block_kernel_and_predictors.md), writing
 $V$ for fine links and $U$ for coarse. Use centered odd cells and
 the same internal trees as [repair](repair.md), with independent
 uniform axis orders. Project each fine site to its center. Put
@@ -100,7 +103,8 @@ repairs and clip are exactly inactive.
 
 ## 2. Imported Wilson data and stationary jets
 
-We use Theorem 8.1 (p. 48) and Theorem 9.1 (p. 76) with the
+We use Theorem 8.1 of [linear blocking flow §§1–5](../../research/overlap_november_uv_suppliers_20270102/wilson_linear_flow.md)
+and Theorem 9.1 of [stationary recursion §1](../../research/overlap_november_uv_suppliers_20270102/stationary_recursion_and_symbols.md) with the
 complete path channels of §§7.3, 8 and 9. The following checks
 specify the inputs and the part of the output needed here.
 

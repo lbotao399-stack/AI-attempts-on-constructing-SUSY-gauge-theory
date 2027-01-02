@@ -5,10 +5,10 @@ Use [the variable spin history](../../research/overlap_adjoint_20261205/overlap_
 and [the stationary estimate](../../research/overlap_adjoint_20261205/overlap_schedule_stationary_dec26.md)
 with [bands](bands.md), [stationary](stationary.md) and
 [screening](screening.md). For the pure steps use
-[§16.1, pp. 194–196](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=194)
+[varying trajectory §3](../../research/overlap_november_uv_suppliers_20270102/wilson_startup_and_varying_schedule.md)
 and the order of finite requirements in
-[§48, pp. 400–402](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=400)
-of the pinned manuscript. We retain the bare field,
+[quantifier assembly §4](../../research/overlap_november_uv_suppliers_20270102/wilson_startup_and_varying_schedule.md).
+We retain the bare field,
 the one-species Pfaffian orientation and the same
 four AP seams. This changes the auxiliary integration.
 

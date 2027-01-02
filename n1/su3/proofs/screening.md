@@ -118,8 +118,8 @@ This proves the second inequality of (1).
 
 ## 2. Pure stationary contribution
 
-Use the gauge calculation on
-[pp. 991–994 of the pinned manuscript](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=991).
+Use the gauge calculation in
+[pure-gauge stationary running §§1–2](../../research/overlap_november_uv_suppliers_20270102/pure_gauge_running_and_positivity_descent.md).
 Its matter content plays no role in this step. In the auxiliary
 period limit let $P_s(d)$ be the transverse $t^2$ coefficient
 on opposite waves $X e^{\pm it x_0}$ in direction 1, per site, of
@@ -133,7 +133,9 @@ the transverse ellipticity and the longitudinal gauge square.
 The external shifts preserve this cut. Hence the intensive traces
 converge to integrals and admit differentiation under the integral.
 
-Apply Lemma 9.5 (9.44), p. 100, to the vector and ghost symbols.
+Apply Lemma 9.5 (9.44) of
+[symbol jets §4](../../research/overlap_november_uv_suppliers_20270102/stationary_recursion_and_symbols.md)
+to the vector and ghost symbols.
 Its fixed unscaled bounds are those of stationary §2. At
 $C_*\mu\le r\le r_*$ and external arguments $\le c_* r$
 the jet errors for $j=0,1,2$ fields cost

@@ -25,8 +25,9 @@ the actual stationary row, including the slice determinant.
 For the varying differentiability the powers consumed are
 $P_s=J_s-2$ at the open endpoint and $R_s=J_s+1$ in the
 link directions. This is the adjacent-order use of
-[§16.1](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=194)
-with the ordering of choices in [§48](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=400).
+[varying trajectory §3](../../research/overlap_november_uv_suppliers_20270102/wilson_startup_and_varying_schedule.md)
+with the ordering of choices in
+[quantifier assembly §4](../../research/overlap_november_uv_suppliers_20270102/wilson_startup_and_varying_schedule.md).
 No single ratio is required to handle all orders. Choose
 the fixed numerical cover reserves, then the constants of
 jets (1) and the bounds $K,B$ in jetmaps §§2–3 and $A$
