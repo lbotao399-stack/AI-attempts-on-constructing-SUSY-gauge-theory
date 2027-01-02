@@ -166,3 +166,16 @@ rechecks the extra migration clauses separately.
   varying Gaussian comparison. On the original link variables
   a flat limit for all Borel tests is impossible even for a
   single torus square. See [the exact examples](checks/resolution.py).
+* The energy test uses [a periodic chart](proofs/periodic.md)
+  with a principal three-generator background. An identity
+  background would have the periodic spin kernel, and a
+  nontrivial magnetic period is unavailable for some simple
+  groups. [The radius estimate](proofs/all_scales.md) crosses
+  all neighboring spacings. [The trace response](proofs/trace.md)
+  retains the mass sum even at axial order four, with a
+  separate bound on a possible charged entry in the raw
+  unprojected equations. [The pressure difference](proofs/selection.md)
+  measures the energy on the full component sum, using
+  [the limiting sign](proofs/balance.md) on each orbit.
+  See the [spin spectra](checks/periodic.py) and
+  [reflection and charge tests](checks/balance.py).
