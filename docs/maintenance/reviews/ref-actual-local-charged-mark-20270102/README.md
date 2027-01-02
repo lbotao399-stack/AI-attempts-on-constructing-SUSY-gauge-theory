@@ -173,3 +173,24 @@ of accidental index-zero zero modes and local inverse/minor
 bounds. The argument does not assert the integer-charge property
 for an unresolved coincident contact product or individually
 nonhomogeneous native CAR components.
+
+## 6. Exact target TimeOrdered excludes coincident tuples
+
+This separated scope covers every nonzero summand of the actual
+Paper.Target.latticeCorrelation for a TimeOrdered test function.
+Indeed the sum is over x : Fin k -> Lattice N; if x i=x j with
+i<j, then position a (x i)=position a (x j), in particular their
+time coordinates agree. The argument tuple is then outside the
+strictly time ordered set containing tsupport f, hence f=0.
+No large period limit or positive separation bound is needed
+for this elementary zero. Expand the original finite
+renormalization sums using Z(l_j,m_j); even if Z mixes chiralities
+within each permitted parity, each elementary word m_j has its
+own Q and exact above support. Therefore for every actual
+TimeOrdered test, on the same finite fitted physical law,
+one may remove all terms with Q not divisible by four before
+the physical integral (or retain Q=4k and restrict its numerator
+to the exact index=Q). This is valid term-by-term with arbitrary
+scalar rare/read events if integrable. It does not impose
+chirality block-diagonality of the original Z or prove any
+uniform physical estimate for the surviving terms.
