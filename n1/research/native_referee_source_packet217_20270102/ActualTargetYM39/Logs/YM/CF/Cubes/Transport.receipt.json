@@ -1,0 +1,11 @@
+{
+  "module": "YM.CF.Cubes.Transport",
+  "sourceSHA256": "f5cb414b927a5085b6b0cf9675a8cfadf0815704e4b4f52c262b8eff9c56c1ba",
+  "logSHA256": "ef6ab89a13510fb9276f1f19d39017b66d777c502269b2d63421a826e0bff222",
+  "objectSHA256": "43e91ca374b93cc7cc9bd0640c8a61f263eda98e07cebde9335faf5eebea1fd3",
+  "exit": 0,
+  "wallSeconds": 17.006593728001462,
+  "directImports": {
+    "YM.CF.Cubes.Slide": "f5383faf31a1c85f213108a13327fc125889d26b760ff86626cf2cb02017cc75"
+  }
+}

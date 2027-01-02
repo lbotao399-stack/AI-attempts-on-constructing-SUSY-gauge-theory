@@ -1,0 +1,11 @@
+{
+  "module": "YM.CF.Cubes.Nest",
+  "sourceSHA256": "1a9cb02e596cba8dda0a568be564efb33ff1a39ce2cc556342c1a1c2467b75b2",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "a71dfa05c40ed91504cac2268b2810498ada4b169f8332b50b985009bab7b71a",
+  "exit": 0,
+  "wallSeconds": 12.113644998000382,
+  "directImports": {
+    "YM.CF.Cubes.Vote": "804e72e9317ee82d6dd8f7ba4000754e53b717c826320dd42b0cfb3e2f389c53"
+  }
+}

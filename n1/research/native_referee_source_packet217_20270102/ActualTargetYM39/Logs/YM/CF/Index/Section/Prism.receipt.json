@@ -1,0 +1,11 @@
+{
+  "module": "YM.CF.Index.Section.Prism",
+  "sourceSHA256": "c5aeb36116b74c64b5d7d5bd9444c5333cf936837125c4d4f5f88580ece9bbbd",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "c05ad0381c6e33ef45a96308df8eac6bd541ed994f17096345210463068cd02e",
+  "exit": 0,
+  "wallSeconds": 30.577185370002553,
+  "directImports": {
+    "YM.CF.Index.Section.Thick": "71c932a20ded54ac0aa14055b74326b5365367eb3715c745ff3465b640aae43e"
+  }
+}

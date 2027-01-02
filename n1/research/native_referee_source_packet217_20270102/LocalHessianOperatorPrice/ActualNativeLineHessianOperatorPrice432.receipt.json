@@ -1,0 +1,13 @@
+{
+  "module": "ActualNativeLineHessianOperatorPrice432",
+  "sourceSHA256": "e2c324224e8299853f0dbb03261a49613fb99497f947bc6b8f6a8feb48699f72",
+  "logSHA256": "e34f111c21a0fb3df524a06298b78dbaa2d305c0b733496e7219b94e000fb6d5",
+  "objectSHA256": "666ecfee3563df4ad9628d669988ea9549c9d763dec9033f7b49b7ff4f7abf0b",
+  "exit": 0,
+  "directImports": {
+    "Mathlib.Analysis.Calculus.FDeriv.Symmetric": "9f2bd78107a5d0eef198c56c41ba71dbb381b43bd7eb2e3d96edcbdc42bfb6eb",
+    "Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas": "eff3b11f47067f3abe02b36030257977b8d7fea5aa29be0dccd0b6e9fc35281e",
+    "Mathlib.Analysis.Normed.Operator.Bilinear": "576c23e780efa57be261fe5628944922fb83212f8a3490e7b20c68795c07a010",
+    "Mathlib.Tactic.Module": "2f0a1bd484267d5e1501ecb523796674ff2e5d194b1a8fbb05d46e5a5c33c27b"
+  }
+}

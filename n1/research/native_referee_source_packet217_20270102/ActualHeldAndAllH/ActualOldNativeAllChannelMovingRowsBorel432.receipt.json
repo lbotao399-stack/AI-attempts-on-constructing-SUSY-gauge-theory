@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeAllChannelMovingRowsBorel432",
+  "sourceSHA256": "5e870b2796ef454ce243d55a0b03d704384d6ae12c4b2b8847b27d6361365864",
+  "logSHA256": "fb2bf0f7390837d1994b727cb0654ff6a3503db598b14f903520850fb5b825ed",
+  "objectSHA256": "267967f891b8344b6182339b2961d3407051d51cb196b4a5bf872d6e9e6f866f",
+  "exit": 0,
+  "wallSeconds": 10.855306348999875,
+  "directImports": {
+    "ActualOldRegisteredPhysicalRowsMeasurable432": "7f4cf8554a93c68a5765a17515595a7adbb013b4927f83ced49923b14b090bd6"
+  }
+}

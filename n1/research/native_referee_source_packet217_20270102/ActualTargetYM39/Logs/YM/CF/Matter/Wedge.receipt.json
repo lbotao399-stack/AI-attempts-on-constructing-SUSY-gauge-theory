@@ -1,0 +1,11 @@
+{
+  "module": "YM.CF.Matter.Wedge",
+  "sourceSHA256": "949a46939b3549113b141dafff4768052ba081fe303fbbfb66d8994fddb995a8",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "e6c45e2102d50ae3e7fc679c0a32c6b6141a6383573641b8401da62466e9bce1",
+  "exit": 0,
+  "wallSeconds": 75.64444355599699,
+  "directImports": {
+    "YM.CF.Operator.Blocks": "b195831bb699261060854817b5e2bfac5077e46dd7e0b9369548caa1b7377f87"
+  }
+}

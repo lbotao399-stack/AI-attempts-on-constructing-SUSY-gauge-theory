@@ -1,0 +1,11 @@
+{
+  "module": "ActualFirstNativeFieldToPaper432",
+  "sourceSHA256": "b9dc3d02d2b952970c629eb43b3782d1a175211ccfc3916f08769c3545c982a4",
+  "logSHA256": "659adfc613733a6009cf64f073b944b9ef2e358d6bed5fd064bbb8fed37a597b",
+  "objectSHA256": "3c7c19b07b0b0ccbab7febac0640b660d06d740322448cc34bc4e5e1c6c246ca",
+  "exit": 0,
+  "wallSeconds": 9.577647203997913,
+  "directImports": {
+    "ActualOldNativeFirstSignedRawMIDRead432": "152d6d7fac61ac548291b6da43e20a3e593411e462a345e235ecafd7433314a2"
+  }
+}

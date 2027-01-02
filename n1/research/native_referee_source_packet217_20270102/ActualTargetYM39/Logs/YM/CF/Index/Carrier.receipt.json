@@ -1,0 +1,11 @@
+{
+  "module": "YM.CF.Index.Carrier",
+  "sourceSHA256": "f421f14f679bdd64e7d8c948a240b5e304b9f8bbbcd518fc3303316d6617add4",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "be841a78def6451b0e1025b959a90c25f5b61c9d94e321370ef26b51ab4ec90a",
+  "exit": 0,
+  "wallSeconds": 5.103204489001655,
+  "directImports": {
+    "YM.CF.Cubes.Refine": "ab0d42348b3023a02fa0be6bf50713326e6c4a326cd30e34c99bc17fd7704ea3"
+  }
+}

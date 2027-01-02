@@ -1,0 +1,9 @@
+{
+  "module": "YM.Gauge.MatrixGroup",
+  "sourceSHA256": "dfa5f7411b6482cfe2544a58677ecabf9e484b390520736ca0a18daf8dd006cb",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "6108c6f1d473004f8c231aadd12c8c1ae9650c9db5b30862773df1137ef3dbc2",
+  "exit": 0,
+  "wallSeconds": 46.951777350001066,
+  "directImports": {}
+}

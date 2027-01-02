@@ -1,0 +1,11 @@
+{
+  "module": "YM.CF.Index.Section.Extend",
+  "sourceSHA256": "ecbc7d3ee3e47c956b7d1e9d59cbc75b8aeacc4ffdcb758a5c5077549566f411",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "0173d6ec7d8fc01c6a0d41ea4bc998c64e339abac3b0fdcfa7d06596e73bd13d",
+  "exit": 0,
+  "wallSeconds": 10.605056364998745,
+  "directImports": {
+    "YM.CF.Index.Section.Flag": "b07f198c29792fc5f3e68f41565aafc51e83fa26f6b8cc2c15daefba4454ab21"
+  }
+}

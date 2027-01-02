@@ -1,0 +1,12 @@
+{
+  "module": "YM.CF.Fock.InjectC",
+  "sourceSHA256": "737db4f2bbff68153f42b6c12ca8fab4d1da1d43546b15cd8cb82be501755489",
+  "logSHA256": "757ae9585f0d74725584213e5d3ad9d280ad3756ece7ebed8879b9d90ceae4f9",
+  "objectSHA256": "de1f758a3cc9ed43c785e8517f59d93dd7b4397420b0b60c04b65d5e8ef241fb",
+  "exit": 0,
+  "wallSeconds": 159.5100012490002,
+  "directImports": {
+    "YM.CF.Operator.Commute": "360a5f95e1bed2b6c25f68e1a131675cfdab58b307c7e1134b8d5a5d778060c4",
+    "YM.CF.Fock.Pairs": "8cf52f69df01bd7aaa2abefe5917fe206e7fa52c6184b21b5e5389cf8daf1881"
+  }
+}

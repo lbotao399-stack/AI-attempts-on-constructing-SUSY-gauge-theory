@@ -1,0 +1,24 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-target-ym/src/YM/CF/Index/Section/Candidate.lean:19:47: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-target-ym/src/YM/CF/Index/Section/Candidate.lean:26:43: warning: This simp argument is unused:
+  vote_unit
+
+Hint: Omit it from the simp argument list.
+  simp [̵S̵p̵h̵e̵r̵e̵,̵t̵u̵r̵n̵_̵n̵o̵r̵m̵,̵v̵o̵t̵e̵_̵u̵n̵i̵t̵]̵[̲S̲p̲h̲e̲r̲e̲,̲ ̲t̲u̲r̲n̲_̲n̲o̲r̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-target-ym/src/YM/CF/Index/Section/Candidate.lean:57:27: warning: This simp argument is unused:
+  real_inner_self_eq_norm_sq
+
+Hint: Omit it from the simp argument list.
+  simp [̵b̵,̵r̵e̵a̵l̵_̵i̵n̵n̵e̵r̵_̵s̵e̵l̵f̵_̵e̵q̵_̵n̵o̵r̵m̵_̵s̵q̵,̵v̵o̵t̵e̵_̵u̵n̵i̵t̵]̵[̲b̲,̲ ̲v̲o̲t̲e̲_̲u̲n̲i̲t̲]̲ at ge
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-target-ym/src/YM/CF/Index/Section/Candidate.lean:57:54: warning: This simp argument is unused:
+  vote_unit
+
+Hint: Omit it from the simp argument list.
+  simp [̵b̵,̵r̵e̵a̵l̵_̵i̵n̵n̵e̵r̵_̵s̵e̵l̵f̵_̵e̵q̵_̵n̵o̵r̵m̵_̵s̵q̵,̵v̵o̵t̵e̵_̵u̵n̵i̵t̵]̵[̲b̲,̲ ̲r̲e̲a̲l̲_̲i̲n̲n̲e̲r̲_̲s̲e̲l̲f̲_̲e̲q̲_̲n̲o̲r̲m̲_̲s̲q̲]̲ at ge
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

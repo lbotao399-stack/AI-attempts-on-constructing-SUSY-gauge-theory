@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeBareCappedDerivativeRow432",
+  "sourceSHA256": "716e7c5584688e5e65c31a83234033eec7ddcbcc76650d72421a1b59c47fb979",
+  "logSHA256": "5fe4ea360cab93eb606fb9a6a5fc8a2432d83c3027474389f2939245a8d87677",
+  "objectSHA256": "5ed64afd3a44864e8b8f958bf4bc08f0a105c677f0aff67da923706ddde72b36",
+  "directImportObjects": {
+    "ActualOldNativeBareCappedBlockQuarter432": null,
+    "Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas": null
+  },
+  "exit": 0,
+  "wallSeconds": 8.128723857000296
+}

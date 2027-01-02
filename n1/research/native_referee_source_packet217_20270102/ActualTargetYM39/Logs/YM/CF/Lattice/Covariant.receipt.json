@@ -1,0 +1,11 @@
+{
+  "module": "YM.CF.Lattice.Covariant",
+  "sourceSHA256": "5fa332c91545833101fb7a46154bbc567c2b2acb55ce574c72aeabec7cb05a63",
+  "logSHA256": "98cc931e74b5cbb391479e0455f0366db70b94d6c82fcaded13fceb72d586c3a",
+  "objectSHA256": "56b7045446dd9ec33e30aa3a2288384ed2d821a2abb0b15dfdc95108638a1420",
+  "exit": 0,
+  "wallSeconds": 59.93990930500149,
+  "directImports": {
+    "YM.CF.Lattice.Frame": "3010d03e9f27415e9d3bc67c3bad23c59b49e25ff7c6fa4897c2f0af92c84aaa"
+  }
+}

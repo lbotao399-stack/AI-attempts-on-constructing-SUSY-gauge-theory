@@ -1,0 +1,12 @@
+{
+  "module": "YM.CF.Index.Section.Flag",
+  "sourceSHA256": "0b67ce65f549cdcf5a45e4045ab996ebafde6d111a7ce2cc28f8355000f6fb23",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "b07f198c29792fc5f3e68f41565aafc51e83fa26f6b8cc2c15daefba4454ab21",
+  "exit": 0,
+  "wallSeconds": 7.183508226997219,
+  "directImports": {
+    "YM.CF.Cubes.Tally": "b715a8a0416f1f2c2a394a9fb50cf78f96afd15ca7fb51f10564066df32d744d",
+    "YM.CF.Index.Section.Gram": "2a4fc6d1b96e3b4ef041f478bca0816924f654480a355e698a84a20ec00571f0"
+  }
+}

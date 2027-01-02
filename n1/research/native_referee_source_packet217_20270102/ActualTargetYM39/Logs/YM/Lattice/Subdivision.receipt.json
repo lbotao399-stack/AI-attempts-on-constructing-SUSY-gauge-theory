@@ -1,0 +1,9 @@
+{
+  "module": "YM.Lattice.Subdivision",
+  "sourceSHA256": "d0129b68a57c16e38372498a5ab8372696d547f311575a52d0b08c6d39e159ce",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "90f71e3912c79a5fac361cda759e013ee13dcd4ada7c571ecc4fadc5a263ce9f",
+  "exit": 0,
+  "wallSeconds": 54.12863841400031,
+  "directImports": {}
+}

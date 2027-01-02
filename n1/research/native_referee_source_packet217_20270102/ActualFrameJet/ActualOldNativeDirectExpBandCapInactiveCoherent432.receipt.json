@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldNativeDirectExpBandCapInactiveCoherent432",
+  "sourceSHA256": "99afc0094c17726e10b199ad6b14467b515a5a29dbac8f35518da511674524fd",
+  "logSHA256": "9e01c6108eb96e84071317f33aa80446c9e2a50914dcbb6e58cc378604a41bfd",
+  "objectSHA256": "6d377270273059482ec8a64a7e0f5c1e7aa7db911fb7d6c160fbc3a37311509a",
+  "directImportObjects": {
+    "ActualOldNativeFirstW1CoarseBandPureWeak432": null,
+    "ActualFrameExpScalarAndChord432": null,
+    "ActualOldNativeBandLiftLength432": null
+  },
+  "exit": 0,
+  "wallSeconds": 7.496271226998942
+}

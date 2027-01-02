@@ -1,0 +1,276 @@
+{
+  "graph": {
+    "YM.Lattice.Route": {
+      "sourceSHA256": "ab6bc452784f22d24adf695bd1132e7cb11c87256796febc25f5ef636bc9cce7",
+      "imports": [
+        "YM.Lattice.Box"
+      ]
+    },
+    "YM.Lattice.Foliation": {
+      "sourceSHA256": "006c29cf037e7601f65cee9234e7054367b4ce1f2dc11698e1a5e7b663d10c4b",
+      "imports": [
+        "YM.Lattice.Route"
+      ]
+    },
+    "YM.CF.Cubes.Slide": {
+      "sourceSHA256": "082b95b00911928e9c7faedef9379e32d25535c64c991634fd56a6797cdcaac1",
+      "imports": [
+        "YM.CF.Lattice.Frame",
+        "YM.Lattice.Foliation"
+      ]
+    },
+    "YM.CF.Cubes.Transport": {
+      "sourceSHA256": "f5cb414b927a5085b6b0cf9675a8cfadf0815704e4b4f52c262b8eff9c56c1ba",
+      "imports": [
+        "YM.CF.Cubes.Slide"
+      ]
+    },
+    "YM.CF.Matter.Wedge": {
+      "sourceSHA256": "949a46939b3549113b141dafff4768052ba081fe303fbbfb66d8994fddb995a8",
+      "imports": [
+        "YM.CF.Operator.Blocks"
+      ]
+    },
+    "YM.CF.Matter.Det": {
+      "sourceSHA256": "60575397d98bdcdb00636ca6604b598393c60eefce17aea376b309d5064bbd8e",
+      "imports": [
+        "YM.CF.Matter.Wedge"
+      ]
+    },
+    "YM.Gauge.MatrixGroup": {
+      "sourceSHA256": "dfa5f7411b6482cfe2544a58677ecabf9e484b390520736ca0a18daf8dd006cb",
+      "imports": [
+        "Mathlib.LinearAlgebra.UnitaryGroup",
+        "Mathlib.LinearAlgebra.Matrix.Trace",
+        "Mathlib.Topology.Algebra.Star.Unitary",
+        "Mathlib.MeasureTheory.Measure.Haar.Basic"
+      ]
+    },
+    "YM.CF.Matter.Rep": {
+      "sourceSHA256": "4433138827fe428d13425c301da2ff00a125324fe80f96a44be34db337882cab",
+      "imports": [
+        "YM.CF.Matter.Det",
+        "YM.CF.Operator.Commute",
+        "YM.Gauge.MatrixGroup"
+      ]
+    },
+    "YM.CF.Matter.Form": {
+      "sourceSHA256": "d54d77816086af9c8d864f5e4756356ff1cee2005d222af4415aa9537b267d22",
+      "imports": [
+        "YM.CF.Matter.Rep"
+      ]
+    },
+    "YM.CF.Matter.Pair": {
+      "sourceSHA256": "5cf24fe1b61480d602ee633ae06fb8367e551d63a6adf55b28552f1c6e7b0ea3",
+      "imports": [
+        "YM.CF.Matter.Form"
+      ]
+    },
+    "YM.CF.Lattice.Covariant": {
+      "sourceSHA256": "5fa332c91545833101fb7a46154bbc567c2b2acb55ce574c72aeabec7cb05a63",
+      "imports": [
+        "YM.CF.Lattice.Frame"
+      ]
+    },
+    "YM.CF.Lattice.Slow": {
+      "sourceSHA256": "a5be03a36afa4f817d173e16a957045f31154a60ac2618a0521e1bd13fa2d2f7",
+      "imports": [
+        "YM.CF.Matter.Pair",
+        "YM.CF.Lattice.Covariant"
+      ]
+    },
+    "YM.CF.Fock.Pairs": {
+      "sourceSHA256": "71bd4cf8df418f83f5362f0bba4e255ddfd4f7a6b93fd89d5e11d036b5b3321b",
+      "imports": [
+        "YM.CF.Fock.Rows"
+      ]
+    },
+    "YM.CF.Fock.InjectC": {
+      "sourceSHA256": "737db4f2bbff68153f42b6c12ca8fab4d1da1d43546b15cd8cb82be501755489",
+      "imports": [
+        "YM.CF.Operator.Commute",
+        "YM.CF.Fock.Pairs"
+      ]
+    },
+    "YM.CF.Fock.Compressed": {
+      "sourceSHA256": "883faf72338f334d739d11b35118860189c2a414be6fa737b5ff75a6e7b3e636",
+      "imports": [
+        "YM.CF.Fock.InjectC"
+      ]
+    },
+    "YM.CF.Lattice.Joint": {
+      "sourceSHA256": "b83a4bc0ff8f37997a9993d5a0b38682ad7c5fd5f1be62426121a8b69c79147f",
+      "imports": [
+        "YM.CF.Lattice.Slow",
+        "YM.CF.Fock.Compressed"
+      ]
+    },
+    "YM.Lattice.Subdivision": {
+      "sourceSHA256": "d0129b68a57c16e38372498a5ab8372696d547f311575a52d0b08c6d39e159ce",
+      "imports": [
+        "Mathlib.Tactic.Ring"
+      ]
+    },
+    "YM.CF.Cubes.Refine": {
+      "sourceSHA256": "da6cbc9e3d13223efa7e4212f6b038a37d66bc6db47b8457ca328c25cb0ba2db",
+      "imports": [
+        "YM.CF.Cubes.Transport",
+        "YM.CF.Lattice.Joint",
+        "YM.Lattice.Subdivision"
+      ]
+    },
+    "YM.CF.Index.Carrier": {
+      "sourceSHA256": "f421f14f679bdd64e7d8c948a240b5e304b9f8bbbcd518fc3303316d6617add4",
+      "imports": [
+        "YM.CF.Cubes.Refine"
+      ]
+    },
+    "YM.CF.Index.Clutch": {
+      "sourceSHA256": "07ebd4e32385922bd5e07d06142ef66bf7eee6b10052dc9607ce27c3ef5bfab1",
+      "imports": [
+        "YM.CF.Index.Carrier"
+      ]
+    },
+    "YM.CF.Index.Compare": {
+      "sourceSHA256": "6154591322085303dd7bb88138067a9120ecf5ad678b65c0a4ccd5a8b572ff90",
+      "imports": [
+        "YM.CF.Index.Clutch"
+      ]
+    },
+    "YM.CF.Index.Split": {
+      "sourceSHA256": "5bf5b6f74aec3b0fe4a73898dfb846d944264a35bf9129294758a624561ff3d9",
+      "imports": [
+        "YM.CF.Index.Compare"
+      ]
+    },
+    "YM.CF.Index.Parts": {
+      "sourceSHA256": "7ca4a0958c14b4caa02adee54fff18c7a18fe9171b6aa7e199fc00aadc16d9da",
+      "imports": [
+        "YM.CF.Index.Split"
+      ]
+    },
+    "YM.CF.Index.Turns": {
+      "sourceSHA256": "76d38960aa34a0945865605bccfeaa600060c75fbdf76b59a1095f2d474c3397",
+      "imports": [
+        "YM.CF.Index.Parts"
+      ]
+    },
+    "YM.CF.Cubes.Axis": {
+      "sourceSHA256": "ab6e4e3b7287a4c066ef098bfd0292d999f65cc16c680cc1fd9ce060eaea7728",
+      "imports": [
+        "YM.CF.Cubes.Refine"
+      ]
+    },
+    "YM.CF.Cubes.Vote": {
+      "sourceSHA256": "3ae9816f86bf1467bc32f7a0fe4dcf00cc6cebeb28d8a32dc751f221ed724c1e",
+      "imports": [
+        "YM.CF.Cubes.Axis"
+      ]
+    },
+    "YM.CF.Cubes.Nest": {
+      "sourceSHA256": "1a9cb02e596cba8dda0a568be564efb33ff1a39ce2cc556342c1a1c2467b75b2",
+      "imports": [
+        "YM.CF.Cubes.Vote"
+      ]
+    },
+    "YM.CF.Cubes.Tally": {
+      "sourceSHA256": "1a660e26a629a03f4a4ed9fd6581e43f84aa3e340a6aa1708754dbfa3b6731d4",
+      "imports": [
+        "YM.CF.Cubes.Nest"
+      ]
+    },
+    "YM.CF.Index.Section.Candidate": {
+      "sourceSHA256": "6a5479c2004e3d423799754e6ba90f0da7de42c7e011dbce2d3261f517e3e212",
+      "imports": [
+        "YM.CF.Cubes.Nest",
+        "YM.CF.Index.Carrier"
+      ]
+    },
+    "YM.CF.Index.Section.Gram": {
+      "sourceSHA256": "866cf1bdbb809fd53deb97e5c737ff3b012a509b6259a9b8dd9ed6d26b508b35",
+      "imports": [
+        "YM.CF.Index.Section.Candidate",
+        "Mathlib.Analysis.SpecialFunctions.SmoothTransition"
+      ]
+    },
+    "YM.CF.Index.Section.Flag": {
+      "sourceSHA256": "0b67ce65f549cdcf5a45e4045ab996ebafde6d111a7ce2cc28f8355000f6fb23",
+      "imports": [
+        "YM.CF.Cubes.Tally",
+        "YM.CF.Index.Section.Gram"
+      ]
+    },
+    "YM.CF.Index.Section.Extend": {
+      "sourceSHA256": "ecbc7d3ee3e47c956b7d1e9d59cbc75b8aeacc4ffdcb758a5c5077549566f411",
+      "imports": [
+        "YM.CF.Index.Section.Flag"
+      ]
+    },
+    "YM.CF.Index.Section.Segments": {
+      "sourceSHA256": "65543b96b9d4173ee69cbbe1de057111c7bd873740441e5e59950379b847f25a",
+      "imports": [
+        "YM.CF.Index.Section.Flag"
+      ]
+    },
+    "YM.CF.Index.Section.Cascade": {
+      "sourceSHA256": "40aa27f2cf37964ad1d4e9a8973d215f0dbe88609cc7476e5bf82220d8b471ba",
+      "imports": [
+        "YM.CF.Index.Section.Segments"
+      ]
+    },
+    "YM.CF.Index.Section.Ferry": {
+      "sourceSHA256": "0a1e344051a82eeeae4031baaa59bef09353516e32dca0e1bc0b377d57057dfb",
+      "imports": [
+        "YM.CF.Index.Section.Extend",
+        "YM.CF.Index.Section.Cascade"
+      ]
+    },
+    "YM.CF.Index.Section.Paint": {
+      "sourceSHA256": "182c1e5a3860e99135d8a15928ba7254deca52b0be66fad711b5baa159b32503",
+      "imports": [
+        "YM.CF.Index.Section.Ferry"
+      ]
+    },
+    "YM.CF.Index.Section.Thick": {
+      "sourceSHA256": "39609fe0b3399045bbc79457b58ec6fd674afb0a5b6857fc6388995fe57c5ddc",
+      "imports": [
+        "YM.CF.Index.Section.Paint"
+      ]
+    },
+    "YM.CF.Index.Section.Prism": {
+      "sourceSHA256": "c5aeb36116b74c64b5d7d5bd9444c5333cf936837125c4d4f5f88580ece9bbbd",
+      "imports": [
+        "YM.CF.Index.Section.Thick"
+      ]
+    },
+    "YM.CF.Index.Mod4": {
+      "sourceSHA256": "e55309203384096b499df22124c74cc003235ff8010a5a4d24a15b64bf8d981c",
+      "imports": [
+        "YM.CF.Index.Turns",
+        "YM.CF.Index.Section.Prism"
+      ]
+    }
+  },
+  "base": {
+    "YM.CF.Lattice.Frame": {
+      "source": "20db608038e91bda86fa2b57f9d57dacc4436a0055b5297e8b8f8dd9f681b7d3",
+      "object": "3010d03e9f27415e9d3bc67c3bad23c59b49e25ff7c6fa4897c2f0af92c84aaa"
+    },
+    "YM.Lattice.Box": {
+      "source": "e515c378d5f869c139be69e7acf0f09b11b04b2a34526be6a78e653c0c0f2c81",
+      "object": "492dd0a4254c84f77ceddc191132fb747330bb97485b5982a12bd319210f3bfc"
+    },
+    "YM.CF.Operator.Blocks": {
+      "source": "ae036cc1985142c5720b1912856263e2c3fd38d65988ba6f3d3a5a437f443afb",
+      "object": "b195831bb699261060854817b5e2bfac5077e46dd7e0b9369548caa1b7377f87"
+    },
+    "YM.CF.Operator.Commute": {
+      "source": "bdc4b331fb97839cd8ad1880b3f5bcef63997e74f54ea3861d560f2177526bdc",
+      "object": "360a5f95e1bed2b6c25f68e1a131675cfdab58b307c7e1134b8d5a5d778060c4"
+    },
+    "YM.CF.Fock.Rows": {
+      "source": "7690fcb376679ee89801b4bd4dd0022287374b6a34ea800db7233e772754b540",
+      "object": "7d90309d11fed85ace8415c8ad0878c27e666f7a0391f924980f4ea3dfd595eb"
+    }
+  }
+}

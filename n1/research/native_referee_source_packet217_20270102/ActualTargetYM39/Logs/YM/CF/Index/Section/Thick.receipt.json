@@ -1,0 +1,11 @@
+{
+  "module": "YM.CF.Index.Section.Thick",
+  "sourceSHA256": "39609fe0b3399045bbc79457b58ec6fd674afb0a5b6857fc6388995fe57c5ddc",
+  "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "objectSHA256": "71c932a20ded54ac0aa14055b74326b5365367eb3715c745ff3465b640aae43e",
+  "exit": 0,
+  "wallSeconds": 76.12792952900054,
+  "directImports": {
+    "YM.CF.Index.Section.Paint": "14e7f633a157052311905017c2f97f00f56cc799726f17efc14d1a194daf4e96"
+  }
+}

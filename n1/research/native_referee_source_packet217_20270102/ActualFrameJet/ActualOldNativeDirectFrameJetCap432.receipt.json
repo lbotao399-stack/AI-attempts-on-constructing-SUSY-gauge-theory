@@ -1,0 +1,14 @@
+{
+  "module": "ActualOldNativeDirectFrameJetCap432",
+  "sourceSHA256": "806b15c5eb46ad4677a9bb906186aeca1965f617d798c24e3315ecac61721fe8",
+  "logSHA256": "02332b509185137e2d0d8398d20d819bebc40cd481b35964cb0d7c57d16fd5c6",
+  "objectSHA256": "e33af275c8cca12b58b36039834ca8f3255530502fae8dec9219542072ff04e1",
+  "directImportObjects": {
+    "ActualOldNativeDirectSignedWordExpOpSmooth432": "80e81c9e4800c677063d19002a9eb6980a7096b57f204533de6ed6c9b700ba5e",
+    "ActualNativeFiniteOrderedProductJetCap432": null,
+    "Mathlib.Analysis.Normed.Module.FiniteDimension": null,
+    "Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas": null
+  },
+  "exit": 0,
+  "wallSeconds": 15.924837196002045
+}
