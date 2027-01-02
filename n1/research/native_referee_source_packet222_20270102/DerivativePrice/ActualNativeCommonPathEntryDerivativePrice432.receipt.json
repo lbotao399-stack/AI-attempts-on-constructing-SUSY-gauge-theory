@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeCommonPathEntryDerivativePrice432",
+  "sourceSHA256": "22f0b898bdece57d2bd7e3aa4d77ec8832b7ff281b605af9bdc257fb860e25e9",
+  "logSHA256": "0bb7e26d5d5d9e3d6b2aeaf67ad78815d17c5817fdaad95a5fc9e3584ef22cf5",
+  "objectSHA256": "baea2dd7803cefe090cfd206dd6382eeff3b9b80e9945e6ebcaad9ef88792763",
+  "exit": 0,
+  "wallSeconds": 12.74979903500207,
+  "directImports": {
+    "ActualNativeLocalSeriesDerivativePrice432": "def8c2e9999204ea0257aceab28049b3d4b5fb48af837a36f653316368990217",
+    "ActualNativeCommonFieldJetClosure432": "fa5aa97e8350a32531877d5f4a7f70b1a46b34f017a51a465ff0751e50166bc4"
+  }
+}

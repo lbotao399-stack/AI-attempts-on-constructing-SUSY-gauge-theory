@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeFirstW1BandEvaluatedDerivativeBudgetBeforeL432",
+  "sourceSHA256": "afe911997f169a472717110c04240b53e874042047ce30c17e035ea0c3ef44f9",
+  "logSHA256": "4f6eddb897a981f7aa9c8b74eae57c490023cb84fbfaf4347fbeb937bd046f14",
+  "objectSHA256": "d62a34b55727055d0b5b86ed2910cd3fb7f9622b83cd8032efc423e8bb586e63",
+  "directImportObjects": {
+    "ActualOldNativeFirstW1BandProjectionPhysicalC2BeforeL432": "0512b47e5ab4cb290cd4a8a74736b07a3c64097f6515c7dc4c79f2148e293cdf",
+    "ActualNativeCommonPathEvaluatedDerivativeBudget432": null
+  },
+  "exit": 0,
+  "wallSeconds": 13.694136753001658
+}

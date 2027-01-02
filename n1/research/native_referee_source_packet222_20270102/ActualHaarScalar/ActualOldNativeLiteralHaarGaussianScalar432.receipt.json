@@ -1,0 +1,15 @@
+{
+  "module": "ActualOldNativeLiteralHaarGaussianScalar432",
+  "sourceSHA256": "6d140c432e9f80782abb3cbc9343a48961c047c68ab482b4a5296f0fedc13c8e",
+  "logSHA256": "17cb0a44dd4353b54e0fe7f193907ed481ccd475292ce4d826e346b0f8e497ae",
+  "objectSHA256": "ae2288add9c715f56272fdd0381a01c1cea777928e65f5ceb28c154f3d51b1db",
+  "exit": 0,
+  "wallSeconds": 11.694856182002695,
+  "directImports": {
+    "Mathlib.Analysis.SpecialFunctions.Complex.Log": "2d14dc40497036e75c5ad9cdc982e940e697a4688828cb320b071caf52c42265",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Sinc": "0125fd832cf0e8efba847c3a09b4308a930b4e5dbe599af53c5adc0d1275365b",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real": "a5d5ea7762c34422200b8549a96342c0b6a89b65e30f5daa8111a9c85026fab3",
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic": "656120e3244f22051b500ef174161b39727316988343af7b688ec1f740b0694d"
+  }
+}

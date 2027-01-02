@@ -1,0 +1,11 @@
+{
+  "module": "ActualFirstNativeW1TokenSupport432",
+  "sourceSHA256": "28820c2618348b0d4c2d3044e20186c20853b5f5133b8ec38055bd1b98b47151",
+  "logSHA256": "372af8c44161af0798dbbdaacdb14d27f8e213a096f34cf9184599020929819e",
+  "objectSHA256": "5023fec8d5c1832cbcbe4ca46cee0d87db75c4d2bb374fea5eae9110477d2735",
+  "exit": 0,
+  "wallSeconds": 23.93276251300267,
+  "directImports": {
+    "ActualFirstNativeScheduledHeldPairReads432": "af9fd90dccef56e16be357e71753273e0b5715d5da8d243f789c5e903d3097d4"
+  }
+}
