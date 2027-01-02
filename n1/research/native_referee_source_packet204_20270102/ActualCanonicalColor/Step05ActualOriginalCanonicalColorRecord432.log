@@ -1,0 +1,5 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-periodic/src/Step05ActualOriginalCanonicalColorRecord432.lean:66:0: warning: Definition `XuGap.ActualRepairInstructionOrbit851.actualNormalizedInstructionRecordFintype432` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-periodic/src/Step05ActualOriginalCanonicalColorRecord432.lean:69:11: warning: instance `XuGap.ActualRepairInstructionOrbit851.actualNormalizedInstructionRecordFintype432` must be marked with `@[reducible]` or `@[implicit_reducible]`
+'XuGap.ActualRepairInstructionOrbit851.actualOriginalProperColor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

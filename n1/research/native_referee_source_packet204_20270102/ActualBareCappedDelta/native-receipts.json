@@ -1,0 +1,9 @@
+[
+  {
+    "module": "ActualOldNativeBareCappedLocalEntryDelta432",
+    "sourceSHA256": "c5b6b548d3b659ce1c87817a5b155705bb4e39f56718227d5fd76d169bd02519",
+    "logSHA256": "471b7ad34edab20a9d8ede8612f66640c9bf0cffeaccc1dc3188aefd714c382c",
+    "objectSHA256": "2d54e3705f836d95b260a060cf4b82b2871c2326291b5f97da04741030c34d87",
+    "toolchain": "Lean 4.32.0 trust0"
+  }
+]
