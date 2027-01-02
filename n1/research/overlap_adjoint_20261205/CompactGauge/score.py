@@ -2,6 +2,7 @@
 from __future__ import annotations
 import argparse
 import csv
+from decimal import Decimal
 from fractions import Fraction
 from hashlib import sha256
 import json
@@ -109,19 +110,26 @@ def evaluate(items, reviews, root=ROOT, bind=()):
     return accepted
 
 
+def points(value):
+    x = Fraction(value)
+    out = Decimal(x.numerator)/Decimal(x.denominator)
+    check(Fraction(out) == x, 'inexact decimal display')
+    return format(out,'f')
+
+
 def report(items, reviews):
     accepted = evaluate(items, reviews)
     count = len(accepted)
     total = sum((items[k]['weight'] for k in accepted), Fraction())
     out = ['# Author score for compact gauge groups', '',
-           f'**{total}/100** · {count}/103 obligations · {LABEL}', '',
+           f'**{points(total)}/100** · {count}/103 obligations · {LABEL}', '',
            'The [scope and budgets](SCOPE.md) are fixed. Independent review is absent on every row.',
            'See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).', '',
            '| Part | Earned | Budget | Leaves accepted |', '|---|---:|---:|---:|']
     for cat,limit in LIMITS.items():
         keys = [k for k in items if k[0] == cat]
         passed = [k for k in keys if k in accepted]
-        out.append(f"| {cat} | {sum(items[k]['weight'] for k in passed)} | {limit} | {len(passed)}/{len(keys)} |")
+        out.append(f"| {cat} | {points(sum(items[k]['weight'] for k in passed))} | {limit} | {len(passed)}/{len(keys)} |")
     out += ['', '| Gate | Weight | Self-assessment | Cross-check |', '|---|---:|---|---|']
     for key, item in items.items():
         if key in reviews:
@@ -131,7 +139,7 @@ def report(items, reviews):
             state = 'Accepted in ' + links
         else:
             state = 'Open'
-        out.append(f"| {key} | {item['weight']} | {state} | {LABEL} |")
+        out.append(f"| {key} | {points(item['weight'])} | {state} | {LABEL} |")
     return '\n'.join(out) + '\n'
 
 
