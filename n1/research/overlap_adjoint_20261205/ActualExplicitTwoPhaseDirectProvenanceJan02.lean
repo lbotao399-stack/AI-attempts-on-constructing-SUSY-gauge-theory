@@ -1,3 +1,6 @@
+import ActualMasterSameUsedGaussianReceiptsJan02
+import ActualMasterRatioEndpointHalfMassJan02
+import ActualOldReverseLikelihoodOwnerRoster432
 import ActualExplicitBranchUsedPopulationJan02
 import ActualExplicitPriorEmissionShapeJan02
 import ActualExplicitGaugeChartWithCopyQJan02
@@ -765,7 +768,9 @@ local notation "G" => actualOldRawSharedLiftPredictorGeometry432 T axialDecode m
 local notation "Moving" => actualOldReverseHeldTaggedMovingInput432 G A a b hδ C.gaugeHs C.gaugeStep
   C.row v V C.cutC cut
 
-variable (anchorsTag:ActualOldReverseLikelihoodKey432 M.val→Finset (NativeSite M.val))
+-- Fresh original full registered reverse-likelihood anchors;
+-- the older permitted subset convention is not asserted equal.
+local notation "anchorsTag"=>actualOldReverseLikelihoodAnchors432 (m:=M.val)
 -- Actual old immutable emitter K original support and assigned
 -- flag labels, not enlarged integration support. The q source is
 -- determined once from chosen Kset, never a caller value.
@@ -3514,6 +3519,56 @@ local notation "ratioGlobalPrice" anchor σ g=>
     (actualOldReversePhysicalAllWindows432 (N:=N) C.gaugeStep.L r)
     (fullSelectedSource (ratioA anchor σ).w (ratioA anchor σ).rows)
     β (Real.sqrt y)⁻¹ (ratioA anchor σ).w.loc (globalLab g)
+
+/-- Native actual full held row bank with its original all-coordinate
+midpoint windows. The local raw/Z class changes only Used. -/
+local notation "ratioWin"=>actualOldReversePhysicalAllWindows432 (N:=N) C.gaugeStep.L r
+local notation "ratioGram" anchor σ=>fullSelectedGram (ratioA anchor σ).w (ratioA anchor σ).rows
+local notation "ratioSource" anchor σ=>fullSelectedSource (ratioA anchor σ).w (ratioA anchor σ).rows
+
+theorem actualExplicitMasterFullWindowAgreementJan02(anchor:Key)(σ:Signature):
+    ∀i:Act,ratioWin.patch ((ratioA anchor σ).w.loc i)=(ratioA anchor σ).w.patch i:=by
+  intro i
+  rfl
+
+/-- No free local inverse or covariance cap: use the actual
+principal covariance in the same one-Used Gaussian. Genuine
+full selected covariance and weighted complete row receipts
+remain the original scheduled-stage numerical obligations. -/
+theorem actualExplicitMasterSameUsedGaussianJan02(anchor:Key)(σ:Signature)
+    (hCov:((ratioA anchor σ).w.cov (ratioA anchor σ).rows).PosDef)
+    (d:(Link N.val×Fin 3)→(Link N.val×Fin 3)→ℝ)(slope K:ℝ)
+    (hslope:0≤slope)(hK:0≤K)(hd:∀i j,0≤d i j)(hsym:∀i j,d i j=d j i)
+    (hR:actualOldNativeWeightBoth432 d slope (actualRtilde (ratioGram anchor σ) ratioWin 0) K)
+    (hβ:0<β.re)(hScale:y≤2*β.re):=
+  actualMasterSameUsedGaussianReceiptsJan02 (ratioA anchor σ).w (ratioA anchor σ).rows
+    ratioWin (actualExplicitMasterFullWindowAgreementJan02 anchor σ)
+    hCov d slope K hslope hK hd hsym hR (ratioA anchor σ).used y hy β hβ hScale
+
+/-- The entire selected ratio label family injects into the literal
+finite global keep. Its square-root coefficient endpoint mass
+has the original ordered linear/quadratic bound; no independent
+per-component R0 root estimate. -/
+theorem actualExplicitMasterRatioEndpointMassJan02(anchor:Key)(σ:Signature)
+    (p q lin:ℝ)(hp:0≤p)(hp1:p<1)(hq:0≤q)
+    (hEr:rowCap (actualMasterSqrtAbsMatrixJan02
+      (ratioGram anchor σ*actualSymCovariance (ratioGram anchor σ) ratioWin-1)) p)
+    (hEc:colCap (actualMasterSqrtAbsMatrixJan02
+      (ratioGram anchor σ*actualSymCovariance (ratioGram anchor σ) ratioWin-1)) p)
+    (hAr:rowCap (actualMasterSqrtAbsMatrixJan02 (ratioGram anchor σ)) q)
+    (hAc:colCap (actualMasterSqrtAbsMatrixJan02 (ratioGram anchor σ)) q)
+    (hlin:∀i:Act,ratioPrice (ratioGram anchor σ) ratioWin (ratioSource anchor σ)
+      β (Real.sqrt y)⁻¹ (ratioA anchor σ).w.loc (.linear i)≤lin):
+    ∀i:Act,(∑g:γGlobal,if i∈ratioEndpoints (globalLab g)
+      then ratioGlobalPrice anchor σ g else 0)≤
+      lin+2*Real.sqrt ‖β*((Real.sqrt y)⁻¹:ℂ)^2/2‖*q*p/(1-p):=by
+  classical
+  intro i
+  have h:=actualMasterRatioEndpointHalfMassJan02 (ratioGram anchor σ) ratioWin
+    (ratioSource anchor σ) β (Real.sqrt y)⁻¹ (ratioA anchor σ).w.loc
+    p q hp hp1 hq hEr hEc hAr hAc ratioSelected i
+  rw [←Finset.sum_attach ratioSelected] at h
+  exact h.trans (add_le_add_right (hlin i) _)
 
 theorem actualExplicitMasterLocalRatioXExactJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
@@ -7731,15 +7786,26 @@ theorem actualExplicitMasterResolvedJointPriceJan02(anchor:Key)(σ:Signature)
         (OV.rows z) OG.w OG.selected (OV.cur z) (OV.mean z) β OG.frozen OG.fsite
         (OV.sg z) OG.anchorsDe OG.anchorsTag OG.anchorsPr OG.kindPr
         (OV.detLog z) (OV.likelihood z) (OV.profile z) c v.t)
-    (C0:Matrix (Aσ anchor σ).used (Aσ anchor σ).used ℝ)
-    (hQ:(actualHeldLocalPrecision (Aσ anchor σ).w (Aσ anchor σ).rows (Aσ anchor σ).used y).PosDef)
-    {Kc ac Sc:ℝ}(hK:0<Kc)
-    (hC:(β.re • actualHeldLocalPrecision (Aσ anchor σ).w (Aσ anchor σ).rows (Aσ anchor σ).used y)*C0=1)
-    (hcap:(Kc • (1:Matrix (Aσ anchor σ).used (Aσ anchor σ).used ℝ)-C0).PosSemidef)
+    (hCov:((Aσ anchor σ).w.cov (Aσ anchor σ).rows).PosDef)
+    (dPhys:(Link N.val×Fin 3)→(Link N.val×Fin 3)→ℝ)(slope Kphys:ℝ)
+    (hslope:0≤slope)(hKphys:0≤Kphys)(hdPhys:∀i j,0≤dPhys i j)
+    (hsymPhys:∀i j,dPhys i j=dPhys j i)
+    (hRphys:actualOldNativeWeightBoth432 dPhys slope (actualRtilde (ratioGram anchor σ) ratioWin 0) Kphys)
+    (hScale:y≤2*β.re)
+    {Kc ac Sc:ℝ}(hKc:Kc=2*(Kphys+1))
     (ha:0≤ac)(has:2*ac≤1/(2*Kc))
-    {ratioRoot:ℝ}(hRootSmall:ratioRoot≤1)(hRatioReserve:32*ratioRoot≤1/(2*Kc))
-    (hRoot:∀i:Act,(∑g:γGlobal,if i∈ratioEndpoints (globalLab g)
-      then ratioGlobalPrice anchor σ g else 0)≤ratioRoot)
+    (pRatio qRatio linRatio:ℝ)(hpRatio:0≤pRatio)(hpRatio1:pRatio<1)(hqRatio:0≤qRatio)
+    (hEr:rowCap (actualMasterSqrtAbsMatrixJan02
+      (ratioGram anchor σ*actualSymCovariance (ratioGram anchor σ) ratioWin-1)) pRatio)
+    (hEc:colCap (actualMasterSqrtAbsMatrixJan02
+      (ratioGram anchor σ*actualSymCovariance (ratioGram anchor σ) ratioWin-1)) pRatio)
+    (hAr:rowCap (actualMasterSqrtAbsMatrixJan02 (ratioGram anchor σ)) qRatio)
+    (hAc:colCap (actualMasterSqrtAbsMatrixJan02 (ratioGram anchor σ)) qRatio)
+    (hlin:∀i:Act,ratioPrice (ratioGram anchor σ) ratioWin (ratioSource anchor σ)
+      β (Real.sqrt y)⁻¹ (ratioA anchor σ).w.loc (.linear i)≤linRatio)
+    {ratioRoot:ℝ}
+    (hRootExact:ratioRoot=linRatio+2*Real.sqrt ‖β*((Real.sqrt y)⁻¹:ℂ)^2/2‖*qRatio*pRatio/(1-pRatio))
+    (hRootSmall:ratioRoot≤1)(hRatioReserve:32*ratioRoot≤1/(2*Kc))
     (k:ℕ)(hSc:0≤Sc)
     (hScore:∀z,actualExplicitMasterLocalAssignedPositiveEnvelopeJan02 anchor σ ls wp0 (postDP anchor σ rawDP) (postSP anchor σ rawSP) χHard z out≤
       Sc*(1+∑i,(z i)^2)^k)
@@ -7765,6 +7831,17 @@ theorem actualExplicitMasterResolvedJointPriceJan02(anchor:Key)(σ:Signature)
       (allClassMargins anchor σ ls) odd out z‖*‖actualComplexDensity
         (actualHeldLocalPrecision A.w A.rows A.used y) β z‖)≤R0:=by
   classical
+  let C0:Matrix (Aσ anchor σ).used (Aσ anchor σ).used ℝ :=
+    (y/β.re)•((Aσ anchor σ).w.cov (Aσ anchor σ).rows).submatrix
+      (fun i:(Aσ anchor σ).used=>i.val) (fun i:(Aσ anchor σ).used=>i.val)
+  obtain ⟨hQ,hK0,hC,hcap0⟩:=actualExplicitMasterSameUsedGaussianJan02 anchor σ
+    hCov dPhys slope Kphys hslope hKphys hdPhys hsymPhys hRphys hβ hScale
+  have hK:0<Kc:=by simpa [hKc] using hK0
+  have hcap:(Kc • (1:Matrix (Aσ anchor σ).used (Aσ anchor σ).used ℝ)-C0).PosSemidef:=by
+    simpa [hKc,C0] using hcap0
+  have hRoot:=actualExplicitMasterRatioEndpointMassJan02 anchor σ pRatio qRatio linRatio
+    hpRatio hpRatio1 hqRatio hEr hEc hAr hAc hlin
+  rw [←hRootExact] at hRoot
   let dp:=postDP anchor σ rawDP
   let sp:=postSP anchor σ rawSP
   have hDgraph:∀z p,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z p.1 p.2.1 p.2.2‖≤dp z p:=
@@ -7867,15 +7944,26 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
         (OV.rows z) OG.w OG.selected (OV.cur z) (OV.mean z) β OG.frozen OG.fsite
         (OV.sg z) OG.anchorsDe OG.anchorsTag OG.anchorsPr OG.kindPr
         (OV.detLog z) (OV.likelihood z) (OV.profile z) c v.t)
-    (C0:Matrix (Aσ anchor σ).used (Aσ anchor σ).used ℝ)
-    (hQ:(actualHeldLocalPrecision (Aσ anchor σ).w (Aσ anchor σ).rows (Aσ anchor σ).used y).PosDef)
-    {Kc ac Sc:ℝ}(hK:0<Kc)
-    (hC:(β.re • actualHeldLocalPrecision (Aσ anchor σ).w (Aσ anchor σ).rows (Aσ anchor σ).used y)*C0=1)
-    (hcap:(Kc • (1:Matrix (Aσ anchor σ).used (Aσ anchor σ).used ℝ)-C0).PosSemidef)
+    (hCov:((Aσ anchor σ).w.cov (Aσ anchor σ).rows).PosDef)
+    (dPhys:(Link N.val×Fin 3)→(Link N.val×Fin 3)→ℝ)(slope Kphys:ℝ)
+    (hslope:0≤slope)(hKphys:0≤Kphys)(hdPhys:∀i j,0≤dPhys i j)
+    (hsymPhys:∀i j,dPhys i j=dPhys j i)
+    (hRphys:actualOldNativeWeightBoth432 dPhys slope (actualRtilde (ratioGram anchor σ) ratioWin 0) Kphys)
+    (hScale:y≤2*β.re)
+    {Kc ac Sc:ℝ}(hKc:Kc=2*(Kphys+1))
     (ha:0≤ac)(has:2*ac≤1/(2*Kc))
-    {ratioRoot:ℝ}(hRootSmall:ratioRoot≤1)(hRatioReserve:32*ratioRoot≤1/(2*Kc))
-    (hRoot:∀i:Act,(∑g:γGlobal,if i∈ratioEndpoints (globalLab g)
-      then ratioGlobalPrice anchor σ g else 0)≤ratioRoot)
+    (pRatio qRatio linRatio:ℝ)(hpRatio:0≤pRatio)(hpRatio1:pRatio<1)(hqRatio:0≤qRatio)
+    (hEr:rowCap (actualMasterSqrtAbsMatrixJan02
+      (ratioGram anchor σ*actualSymCovariance (ratioGram anchor σ) ratioWin-1)) pRatio)
+    (hEc:colCap (actualMasterSqrtAbsMatrixJan02
+      (ratioGram anchor σ*actualSymCovariance (ratioGram anchor σ) ratioWin-1)) pRatio)
+    (hAr:rowCap (actualMasterSqrtAbsMatrixJan02 (ratioGram anchor σ)) qRatio)
+    (hAc:colCap (actualMasterSqrtAbsMatrixJan02 (ratioGram anchor σ)) qRatio)
+    (hlin:∀i:Act,ratioPrice (ratioGram anchor σ) ratioWin (ratioSource anchor σ)
+      β (Real.sqrt y)⁻¹ (ratioA anchor σ).w.loc (.linear i)≤linRatio)
+    {ratioRoot:ℝ}
+    (hRootExact:ratioRoot=linRatio+2*Real.sqrt ‖β*((Real.sqrt y)⁻¹:ℂ)^2/2‖*qRatio*pRatio/(1-pRatio))
+    (hRootSmall:ratioRoot≤1)(hRatioReserve:32*ratioRoot≤1/(2*Kc))
     (k:ℕ)(hSc:0≤Sc)
     (hScoreLive:∀z,
       actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls
@@ -7912,6 +8000,17 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
       (allClassMargins anchor σ ls) odd out z‖)*‖actualComplexDensity
         (actualHeldLocalPrecision A.w A.rows A.used y) β z‖)≤R0:=by
   classical
+  let C0:Matrix (Aσ anchor σ).used (Aσ anchor σ).used ℝ :=
+    (y/β.re)•((Aσ anchor σ).w.cov (Aσ anchor σ).rows).submatrix
+      (fun i:(Aσ anchor σ).used=>i.val) (fun i:(Aσ anchor σ).used=>i.val)
+  obtain ⟨hQ,hK0,hC,hcap0⟩:=actualExplicitMasterSameUsedGaussianJan02 anchor σ
+    hCov dPhys slope Kphys hslope hKphys hdPhys hsymPhys hRphys hβ hScale
+  have hK:0<Kc:=by simpa [hKc] using hK0
+  have hcap:(Kc • (1:Matrix (Aσ anchor σ).used (Aσ anchor σ).used ℝ)-C0).PosSemidef:=by
+    simpa [hKc,C0] using hcap0
+  have hRoot:=actualExplicitMasterRatioEndpointMassJan02 anchor σ pRatio qRatio linRatio
+    hpRatio hpRatio1 hqRatio hEr hEc hAr hAc hlin
+  rw [←hRootExact] at hRoot
   let dp:=postDP anchor σ rawDP
   let sp:=postSP anchor σ rawSP
   have hDgraph:∀z p,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z p.1 p.2.1 p.2.2‖≤dp z p:=

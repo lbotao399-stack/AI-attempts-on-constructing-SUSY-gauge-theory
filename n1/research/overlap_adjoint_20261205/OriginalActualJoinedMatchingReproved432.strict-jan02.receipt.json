@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/target_many_fields_20261231/research/OriginalActualJoinedMatchingReproved432.lean",
+  "tracked_source_git_blob": "17ce76ecb39abb08450a7b679651f13c8d17f836",
+  "scope": "Exact tracked original finite joined matching incidence and price cancellation; original native module on this sequential 4.32 replay, not the entire direct compiler.",
+  "source_sha256": "4027f50f43ad223438270a927a22de6dc13059dcfd1aa74e16d950734e88f9e3",
+  "log_sha256": "d113e4019f7d036abd04944823ffe8b193ba791c4fb87e389d931158e5b7ce18",
+  "axiom_reports": 2,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}
