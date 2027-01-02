@@ -242,6 +242,23 @@ variable (hc:∀z,ActualFinitePathReadAgreement432 (actualOldResolvedPair432 N M
     (actualOldResolvedPair432 N M (Wphys z)).reads (agree z))
 variable (odd:Mark→Bool)
 
+/-- Actual complete original same-local chart integrand, before
+the one signed Gaussian integration. Receiver for a
+cross-primary physical coordinate replay: each factor is
+the genuine explicit original source, not an arbitrary
+aggregate coefficient. -/
+def actualIntrinsicCompleteTraceWeightJan02(z:A.used→ℝ)(out:Finset Out):ℂ:=
+    actualIntrinsicMandatoryOwnerFactorJan02 S V T v cut Qcopy q r UF dchart cfrozen χfrozen
+      raw colored y hy ownerKeys KPacking Klocal axialDecode member decode δF δQ hδ a b
+      j0 β χowner rho δ W cchart z *
+    (∏p:Rratio,actualIntrinsicRatioMayerJan02 A C.gaugeStep.L r Rratio hEnd β p z) *
+    actualIntrinsicCompleteOptionalProductJan02 S V T v cut Qcopy q r UF dchart cfrozen χfrozen
+      raw colored y hy KPacking Klocal axialDecode member decode δF δQ hδ a b j0 β χowner rho δ W cchart
+      χout CL dout opt stages pot Cj declared extra hull complete χhard hOpt z *
+    (actualIntrinsicLocalRareJan02 A χrare rarePs z:ℂ) *
+    actualIntrinsicPhysicalAssignedJan02 A D SLog mult Klocal Rguard t χhard χint margin priorP
+      W0 tr words z0 Wphys agree ho hc odd out z
+
 /-- Full original local trace numerical numerator integrated
 in the original same normalized complex Gaussian. All four
 primitive products directly use the original source workers.
