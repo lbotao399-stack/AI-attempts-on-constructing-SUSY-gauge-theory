@@ -31,6 +31,7 @@ import ActualCorrectedOwnerBoundaryReplayJan02
 import ActualCorrectedIntrinsicRegionReplayJan02
 import ActualCorrectedStaticMasterPriceTransportJan02
 import ActualEmittedWindowMaskQueriesJan02
+import ActualIntrinsicLocalPriorCompleteQueryJan02
 import ActualCorrectedUniformLabelMajorantJan02
 import ActualCorrectedStaticPriceIsoJan02
 import ActualCorrectedScoreFixedCapsJan02
@@ -3315,9 +3316,35 @@ local notation "MasterPriorSupport" l I cs j a b d bs=>
 -- graph. There is no free class-dependent addition after
 -- the support/Used population has been calculated.
 variable (globalBaseZSource:Key→Finset Act)
+-- Complete actual prior remote and active-mask queries: the
+-- original full physical E argument list and separate orbit
+-- registration (or K's full argument list) determine the
+-- exact outer/nested freeze query and original parent tags.
+-- No extra numerical factor or active z; Bad(V) held face
+-- links and all possible typed seed labels enter before graph.
+local notation "MasterPriorMaskQuery" l I cs j a b d bs k=>
+  (match actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k with
+  | some (.inl e)=>
+    let R0:=explicitWholeSiteFullRemoteRosterJan02 (fun e:E=>mult (.inl e)) Tree
+      (globalRemote l I cs j a b d bs) (globalFullRaw l I cs j a b d bs)
+    (actualIntrinsicPriorECompleteQueryJan02 C.gaugeStep r (fun e:E=>mult (.inl e)) R0 e
+      (globalFullRaw l I cs j a b d bs e) (OrbitFullRaw l I cs j a b d bs e),
+     actualIntrinsicPriorERemoteTestLinksJan02 C.gaugeStep r (fun e:E=>mult (.inl e)) R0 e
+      (globalFullRaw l I cs j a b d bs e) (OrbitFullRaw l I cs j a b d bs e))
+  | some (.inr (.inr q))=>
+    let Kraw:=actualExplicitMasterKFullRawJan02 l I cs j a b d bs q
+    (actualIntrinsicPriorArgumentQueryJan02 C.gaugeStep r Kraw,Kraw)
+  | _=>(∅,∅))
+local notation "MasterPriorMaskPacket" l I cs j a b d bs k=>
+  (let Q:=MasterPriorMaskQuery l I cs j a b d bs k
+   actualIntrinsicPriorQueryPacketJan02 (I:=Act) C.gaugeStep Q.1 Q.2)
+local notation "MasterPriorMaskSupport" l I cs j a b d bs k=>
+  (let Q:=MasterPriorMaskQuery l I cs j a b d bs k
+   actualIntrinsicPriorQuerySupportJan02 C.gaugeStep Xseed Q.1 Q.2)
 local notation "MasterPriorWithOrbit" l I cs j a b d bs choices=>fun k:Key=>
-  let P:=actualOldCurrentReadPacketUnion432 (MasterPrior l I cs j a b d bs choices k)
+  let P0:=actualOldCurrentReadPacketUnion432 (MasterPrior l I cs j a b d bs choices k)
     {z:=globalBaseZSource k}
+  let P:=actualOldCurrentReadPacketUnion432 P0 (MasterPriorMaskPacket l I cs j a b d bs k)
   match actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k with
   | some (.inl e)=>actualOldCurrentReadPacketUnion432 P
       (actualExplicitMasterGuardReadPacketJan02 S V T v cut sites r
@@ -3326,7 +3353,7 @@ local notation "MasterPriorWithOrbit" l I cs j a b d bs choices=>fun k:Key=>
         (OrbitFullRaw l I cs j a b d bs e))
   | _=>P
 local notation "MasterPriorWithOrbitSupport" l I cs j a b d bs=>fun k:Key=>
-  let B:=MasterPriorSupport l I cs j a b d bs k
+  let B:=MasterPriorSupport l I cs j a b d bs k∪MasterPriorMaskSupport l I cs j a b d bs k
   match actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k with
   | some (.inl e)=>B∪explicitWholeSiteCompleteRemoteSupportJan02 (fun e:E=>mult (.inl e))
       C.gaugeStep.L r Tree (globalRemote l I cs j a b d bs) (OrbitFullRaw l I cs j a b d bs) e
@@ -6576,6 +6603,13 @@ def actualExplicitMasterFullRegionWordJan02(j:Fin q)
   actualExplicitMasterRegionPhysicalWordJan02 m prior FcM VscM regionOf rFc rVsc query j
     (regionSelections j) (fun x=>FullFc x) (fun x=>FullVsc x) i z
 
+theorem actualExplicitMasterFullRegionRawJan02(j:Fin q)
+    (i:Fin (regionSelections j).choices.length)(z:Aintact.used→ℝ):
+    (actualExplicitMasterFullRegionWordJan02 j i z).term.2=
+      actualExplicitMasterRegionRawJan02 m prior FcM VscM regionOf rFc rVsc query j (regionSelections j) i:=
+  actualExplicitMasterRegionPhysicalRawJan02 m prior FcM VscM regionOf rFc rVsc query j
+    (regionSelections j) (fun x=>FullFc x) (fun x=>FullVsc x) i z
+
 theorem actualExplicitMasterClassRegionReadsJan02(anchor:Key)(σ:Signature)
     (j:Fin q)(i:Fin (regionSelections j).choices.length)(z:(Aσ anchor σ).used→ℝ):
     (actualExplicitMasterClassRegionWordJan02 anchor σ j i z).reads=
@@ -6940,6 +6974,45 @@ theorem actualExplicitMasterLocalPointLwRawJan02(anchor:Key)(σ:Signature)(p:GB)
     simp only [List.map_cons,actualOldPricedDuhamelExpansion432,List.singleton_flatMap,
       List.get_map,actualOldPricedWordJoin432,List.flatMap_cons]
     rw [actualExplicitMasterClassRegionRawJan02 anchor σ _ _ z,ih]
+
+/-- The actual singleton full-chart word retains precisely
+the immutable original picked structural raw letters, and
+its numerical scalar is the product of the same chosen
+regional word scalars. No choice of a smaller CAR support. -/
+theorem actualExplicitMasterFullPointLwRawJan02(σ:Signature)(p:GB)
+    (z:Aintact.used→ℝ)(j:Fin (actualExplicitMasterFullPointLwJan02 σ p z).count):
+    (actualExplicitMasterFullPointLwJan02 σ p z).raw j=
+      actualExplicitMasterLocalFixedComparisonRawJan02 σ p:=by
+  unfold actualExplicitMasterFullPointLwJan02 actualOldDressedCommonChartWords432
+    actualExplicitMasterFullPointWordsJan02 actualExplicitMasterLocalFixedComparisonRawJan02
+  rw [←List.map_reverse,List.reverse_reverse]
+  generalize (((List.finRange regionsM.reverse.length).filter
+      (fun i=>globalRegionKey (regionsM.reverse.get i).1∈σ.members)))=l at *
+  induction l with
+  | nil=>rfl
+  | cons i l ih=>
+    simp only [List.map_cons,actualOldPricedDuhamelExpansion432,List.singleton_flatMap,
+      List.get_map,actualOldPricedWordJoin432,List.flatMap_cons]
+    rw [actualExplicitMasterFullRegionRawJan02 _ _ z,ih]
+
+theorem actualExplicitMasterFullPointLwScalarJan02(σ:Signature)(p:GB)
+    (z:Aintact.used→ℝ)(j:Fin (actualExplicitMasterFullPointLwJan02 σ p z).count):
+    ((actualExplicitMasterFullPointLwJan02 σ p z).word j ()).term.1=
+      (((List.finRange regionsM.reverse.length).filter
+        (fun i=>globalRegionKey (regionsM.reverse.get i).1∈σ.members)).map fun i=>
+        (actualExplicitMasterFullRegionWordJan02 (revRegion i)
+          (actualExplicitMasterRegionOrdinalTotalJan02 p i) z).term.1).prod:=by
+  unfold actualExplicitMasterFullPointLwJan02 actualOldDressedCommonChartWords432
+    actualExplicitMasterFullPointWordsJan02
+  rw [←List.map_reverse,List.reverse_reverse]
+  generalize (((List.finRange regionsM.reverse.length).filter
+      (fun i=>globalRegionKey (regionsM.reverse.get i).1∈σ.members)))=l at *
+  induction l with
+  | nil=>rfl
+  | cons i l ih=>
+    simp only [List.map_cons,actualOldPricedDuhamelExpansion432,List.singleton_flatMap,
+      List.get_map,actualOldPricedWordJoin432,List.prod_cons]
+    rw [ih]
 
 /-- Uniform comparison price is the product of literal
 numbered regional primitive-derived prices, not the
@@ -10436,6 +10509,59 @@ theorem actualExplicitMasterBranchKeyProductJan02(p:GB){F:Type*}[CommMonoid F](f
   rw [←List.prod_toFinset f hOrder]
   have h:=actualExplicitMasterBranchKeyPartitionJan02 p
   rw [←h.1,Finset.prod_biUnion h.2]
+
+/-- The actual picked regional ordinal lists partition by
+their true physical component owner. Repeated numerical
+region words do not identify their distinct ordinals. -/
+theorem actualExplicitMasterBranchRegionOrdinalPartitionJan02(p:GB):
+    let S:=fun a:actualExplicitMasterAnchorRosterJan02 p=>
+      (Finset.univ:Finset (Fin regionsM.reverse.length)).filter
+        (fun i=>globalRegionKey (regionsM.reverse.get i).1∈
+          (actualExplicitMasterAnchorSignatureJan02 p a.val).members)
+    (Finset.univ:Finset (actualExplicitMasterAnchorRosterJan02 p)).biUnion S=Finset.univ ∧
+    (Finset.univ:Finset (actualExplicitMasterAnchorRosterJan02 p)).PairwiseDisjoint S:=by
+  classical
+  intro S
+  constructor
+  · ext i
+    constructor
+    · intro _; exact Finset.mem_univ i
+    · intro _
+      let k:=globalRegionKey (regionsM.reverse.get i).1
+      obtain ⟨a,ha,hk⟩:=actualExplicitMasterCanonicalKeyAnchorJan02 p k
+      exact Finset.mem_biUnion.mpr ⟨⟨a,ha⟩,Finset.mem_univ _,Finset.mem_filter.mpr
+        ⟨Finset.mem_univ i,hk⟩⟩
+  · intro a _ b _ hab
+    apply Finset.disjoint_left.mpr
+    intro i hi hj
+    exact Finset.disjoint_left.mp ((actualExplicitMasterBranchKeyPartitionJan02 p).2
+      (Finset.mem_univ a) (Finset.mem_univ b) hab)
+      (Finset.mem_filter.mp hi).2 (Finset.mem_filter.mp hj).2
+
+/-- Exact original complete regional numerical scalar product,
+reordered only by the true selected component ordinal fibers.
+No numerical coefficient has been removed or aggregated. -/
+theorem actualExplicitMasterBranchRegionScalarProductJan02(p:GB)(z:Aintact.used→ℝ):
+    let f:=fun i:Fin regionsM.reverse.length=>
+      (actualExplicitMasterFullRegionWordJan02 (revRegion i)
+        (actualExplicitMasterRegionOrdinalTotalJan02 p i) z).term.1
+    ((List.finRange regionsM.reverse.length).map f).prod=
+      ∏a:actualExplicitMasterAnchorRosterJan02 p,
+        (((List.finRange regionsM.reverse.length).filter
+          (fun i=>globalRegionKey (regionsM.reverse.get i).1∈
+            (actualExplicitMasterAnchorSignatureJan02 p a.val).members)).map f).prod:=by
+  classical
+  intro f
+  rw [←List.prod_toFinset f (List.nodup_finRange _)]
+  have h:=actualExplicitMasterBranchRegionOrdinalPartitionJan02 p
+  have he:(List.finRange regionsM.reverse.length).toFinset=Finset.univ:=by ext i; simp
+  rw [he,←h.1,Finset.prod_biUnion h.2]
+  apply Finset.prod_congr rfl
+  intro a _
+  rw [←List.prod_toFinset f ((List.nodup_finRange _).filter _)]
+  congr 1
+  ext i
+  simp
 
 /-- Equality of canonical genuine selected local families
 identifies every original key trace, hence the full original

@@ -90,3 +90,29 @@ complete raw slots in distinct selected region owners has different
 underlying physical coordinate. This discharges the genuine cross-CAR
 condition on the original picked words, without a covariance or
 numerical-nonzero assumption.
+The actual full physical singleton comparison row also has direct
+raw and numerical scalar equations: it is the immutable selected
+raw list and the product of literal selected region scalars, with
+the original reversal convention. This is the same full evaluator
+used by the whole and the full-local assigned source.
+The actual finite list of picked regional ordinals partitions by
+its original region key's selected graph component; the direct master
+`actualExplicitMasterBranchRegionOrdinalPartitionJan02` and
+`...RegionScalarProductJan02` prove the whole numerical regional
+word scalar is the component scalar product without identifying
+equal numerical words or adding a factorial.
+
+## Separate actual prior retained locality repair
+
+Adopted formal lane's exact fresh original E/K complete query patch:
+H600/nested complete remote and actual FullRaw/OrbitRaw active mask
+for E, full physical K raw active query, all possible reverse typed
+seed labels and actual parent forest tag. Every queried possible
+Bad site includes its true incident held coarse flag links. The
+additional pregraph packet is held/site-tag only (no raw U or
+active Z, no extra hard/profile factor). Numerical guard argument
+lists and original branch classification are unchanged. This is
+needed for local-only all-Config prior emission replay rather
+than an arbitrary outside-completion source. The final trace
+packet equality proof needs this actual query block replay,
+which is being derived from the same intrinsic FullRaw/OrbitRaw/KRaw.
