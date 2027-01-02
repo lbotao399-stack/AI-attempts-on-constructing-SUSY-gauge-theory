@@ -1926,9 +1926,146 @@ variable (globalELocalGeometry:(k:Key)→IndependentSource k→List (ℕ×Bs×Fi
 -- Exact original prior lifted source geometry/length supplier
 -- is still required. Short/raw decision is computed below.
 
+-- Literal actual post key leaf, fixed before optional defaults.
+-- SL final .inr is the existing regional closed scalar bank.
+-- It always belongs to its original changed-region owner and
+-- must not be classified as a new remote regular scalar.
+local notation "PostRole" => ActualOldSelectedPostRole432 DMn SLMn
+local notation "postKey" k=>actualOldSelectedPostRoleOfKey432 DMn SLMn mult Bset Kset O k
+
+def actualExplicitMasterPostRegularCandidateJan02(k:Key):Bool:=
+  match postKey k with
+  | none=>false
+  | some (.inl _)=>true
+  | some (.inr p)=>match p.2 with
+    | .inl _=>true
+    | .inr _=>false
+
+def actualExplicitMasterPostRootJan02(k:Key):NativeSite M.val:=
+  match postKey k with
+  | none=>0
+  | some (.inl p)=>toNativeSite p.1.1
+  | some (.inr p)=>toNativeSite p.1.1
+
+def actualExplicitMasterPostPathWeightJan02(k:Key):ℝ:=
+  match postKey k with
+  | none=>1
+  | some (.inl p)=>DMn.shape.weight p.1 p.2.1 p.2.2
+  | some (.inr p)=>SLMn.shape.weight p.1 p.1 p.2
+
+-- Original chosen connected-length cutoff c_L b, fixed prior
+-- to every numerical value. Weight is the native geometric
+-- path weight (including actual grouped direct transport).
+-- To identify this test with the original integer length cut
+-- the genuine original exp(a*length) path receipt is required.
+variable (postCut postRect:ℝ)
+def actualExplicitMasterPostLengthEligibleJan02(k:Key):Bool:=
+  actualExplicitMasterPostRegularCandidateJan02 k &&
+    decide (actualExplicitMasterPostPathWeightJan02 k≤Real.exp (C.a*postCut*r))
+
+def actualExplicitMasterPostRectangleJan02(k:Key):Finset (NativeSite M.val):=by
+  classical
+  exact Finset.univ.filter (fun y=>dist y (actualExplicitMasterPostRootJan02 k)≤postRect*r)
+
+-- Complete actual extra b/a profile/axial route arguments of
+-- the genuine short unmasked source, to be supplied from the
+-- actual physical worker before the graph. It is an immutable
+-- path-label read registry, not an arbitrary numerical guard.
+variable (postProtectedReads:PostRole→List Read)
+def actualExplicitMasterPostPhysicalReadsJan02(k:Key):List Read:=
+  actualOldSelectedPostRoleReads432 DMn SLMn rGraphMaster rScalarMaster (postKey k) ++
+    if actualExplicitMasterPostLengthEligibleJan02 k then postProtectedReads (postKey k) else []
+
+def actualExplicitMasterPostFullFineJan02(k:Key):Finset (Link N.val):=
+  actualOldRHSCompleteFineRawRead432 RF C.forest (actualExplicitMasterPostPhysicalReadsJan02 k) ∅
+
+def actualExplicitMasterPostFullCoarseJan02(k:Key):Finset (Link M.val):=
+  actualOldRHSCompleteCoarseRawRead432 RC C.gaugeStep.L (actualExplicitMasterPostPhysicalReadsJan02 k) ∅
+
+def actualExplicitMasterPostStencilJan02(k:Key):Finset (NativeSite M.val):=
+  let rs:=actualExplicitMasterPostPhysicalReadsJan02 k
+  let rr:=actualExplicitMasterPostFullFineJan02 k
+  let cr:=actualExplicitMasterPostFullCoarseJan02 k
+  let B:ActualOrdinaryDecoratedRead N.val M.val:=
+    {base:=∅,paths:=[],slots:=∅,comparisonDeletedSlots:=∅,
+     positiveTests:=∅,negativeTests:=∅,priorityReads:=∅,repairReads:=∅,tagLawReads:=∅,
+     windowReads:=((actualOldComponentCoordinates432 wMaster rr ∅).biUnion wMaster.patch).image
+       (fun a=>a.1.1),frozenReads:=∅,
+     outputSupport:={actualExplicitMasterPostRootJan02 k}}
+  ordinaryOutputCompleteSupport C.gaugeStep.L
+    (actualRHSDecorateOwnerWithMargin RF RC C.forest C.gaugeStep.L rs rr cr xiF xiC cF cC B)
+
+-- Original complete remote donor, one actual post label (not
+-- an extra multiplicity or numerical occurrence).
+local notation "postOne"=>fun (_:Key)=>1
+def actualExplicitMasterPostRemoteRecipeJan02:
+    ActualOldWholeSiteRemoteRead432 (N:=N)(M:=M) postOne where
+  stencil c:=actualExplicitMasterPostStencilJan02 c.1
+  short c:=actualExplicitMasterPostLengthEligibleJan02 c.1
+  rectangle c:=actualExplicitMasterPostRectangleJan02 c.1
+  nonTree c:=(actualExplicitMasterPostFullFineJan02 c.1).filter (fun e=>Tree e=false)
+
+def actualExplicitMasterPostShortJan02(k:Key):Bool:=
+  if actualExplicitMasterPostLengthEligibleJan02 k then
+    actualOldWholeSiteCompleteRemote432 C.gaugeStep.L sites r Tree
+      actualExplicitMasterPostRemoteRecipeJan02 ⟨k,0⟩ else false
+
+def actualExplicitMasterPostSeedQueryJan02(k:Key):Finset (NativeSite M.val):=
+  if actualExplicitMasterPostLengthEligibleJan02 k then
+    actualOldWholeSiteCompleteRemoteQuery432 C.gaugeStep.L r
+      actualExplicitMasterPostRemoteRecipeJan02 ⟨k,0⟩ else ∅
+
+def actualExplicitMasterPostFreezeQueryJan02(k:Key):Finset (Link N.val):=
+  if actualExplicitMasterPostLengthEligibleJan02 k then
+    actualOldWholeSiteFreezeTestLinks432 C.gaugeStep.L r
+      actualExplicitMasterPostRemoteRecipeJan02 ⟨k,0⟩ else ∅
+
+def actualExplicitMasterPostClassificationQueryJan02(k:Key):Finset (NativeSite M.val):=by
+  classical
+  exact if actualExplicitMasterPostLengthEligibleJan02 k then
+    Finset.univ.filter (fun x=>∃y∈actualExplicitMasterPostRectangleJan02 k,dist x y≤620*r)
+    else ∅
+
+-- Complete original selected/negative seed queries, nested
+-- incident fine-link freeze and physical forest tag reads.
+-- A negative Sf/Sn bit is not converted to a numerical U read.
+def actualExplicitMasterPostQuerySupportJan02(k:Key):Finset (NativeSite M.val):=
+  let q:=actualExplicitMasterPostSeedQueryJan02 k∪actualExplicitMasterPostClassificationQueryJan02 k
+  q∪(actualCReverseSeedLabels Xseed C.gaugeStep.L id q).biUnion
+        (actualCorrectedPossibleSeedSitesJan02 Xseed C.gaugeStep.L id)∪
+    ((actualOldPhysicalLinkEndpoints432 (actualExplicitMasterPostFreezeQueryJan02 k)).image
+        (nativeCenteredParent (m:=M.val) C.gaugeStep.L))∪
+    ((actualCPhysicalTreeTagReads C.gaugeStep (actualExplicitMasterPostFreezeQueryJan02 k)).image toNativeSite)
+
+def actualExplicitMasterPostQueryReadsJan02(k:Key):List Read:=
+  let q:=actualExplicitMasterPostQuerySupportJan02 k
+  q.toList.map (fun y=>.coarseSite (fromNativeSite y)) ++
+    -- Actual coarse Bad(V) decision tests, not new fine U.
+    ((actualExplicitMasterPostSeedQueryJan02 k∪actualExplicitMasterPostClassificationQueryJan02 k).biUnion
+      (fun y=>actualOldIncomingFlagCompleteReads432 (fromNativeSite y))).toList.map ActualOldPhysicalRead432.coarse
+
+-- The successful short rectangle receipt proves the entire
+-- actual short source, including new axial/profile words,
+-- fits its prescribed admissible lift. A malformed box is
+-- not reclassified as numerical seed failure.
+theorem actualExplicitMasterPostFailedOwnerJan02(k:Key)
+    (h:actualExplicitMasterPostLengthEligibleJan02 k=true)
+    (hfail:actualExplicitMasterPostShortJan02 k=false):
+    ∃s:Seed,∃y∈sites s,y∈actualExplicitMasterPostSeedQueryJan02 k:=by
+  have hf:actualOldWholeSiteCompleteRemote432 C.gaugeStep.L sites r Tree
+      actualExplicitMasterPostRemoteRecipeJan02 ⟨k,0⟩=false:=by
+    simpa [actualExplicitMasterPostShortJan02,h] using hfail
+  simpa [actualExplicitMasterPostSeedQueryJan02,h] using
+    actualOldWholeSiteCompleteRemoteFailed432 C.gaugeStep.L sites r Tree
+      actualExplicitMasterPostRemoteRecipeJan02 ⟨k,0⟩ hf
+
+local notation "MasterPostExtraReads" k=>
+  (if actualExplicitMasterPostLengthEligibleJan02 k then postProtectedReads (postKey k) else [])++
+    actualExplicitMasterPostQueryReadsJan02 k
+
 -- Genuine pre-role master gauge/matter metadata; actual raw Scl
 -- and both regional scalar root endpoints retained as before.
-local notation "masterPreReads" k=>globalReads k++MasterExponentRootRead k++actualExplicitMasterCQueryReadsJan02 k++
+local notation "masterPreReads" k=>globalReads k++MasterExponentRootRead k++actualExplicitMasterCQueryReadsJan02 k++MasterPostExtraReads k++
   actualOldSelectedPostRoleReads432 DMn SLMn rGraphMaster rScalarMaster
     (actualOldSelectedPostRoleOfKey432 DMn SLMn mult Bset Kset O k)
 local notation "masterPreRaw" k=>actualOldRHSCompleteFineRawRead432 RF C.forest (masterPreReads k) (globalRaw k)
@@ -1937,7 +2074,7 @@ local notation "masterPreWin" k=>((actualOldComponentCoordinates432 wMaster (mas
 local notation "masterRead0"=>fun k:Key=>
   let d:ActualOrdinaryDecoratedRead N.val M.val:={readBase k with
     outputSupport:=(readBase k).outputSupport∪SclSupport k∪correctedSupport k∪
-      actualExplicitMasterCQuerySupportJan02 k}
+      actualExplicitMasterCQuerySupportJan02 k∪actualExplicitMasterPostQuerySupportJan02 k}
   actualRHSDecorateOwnerWithMargin RF RC C.forest C.gaugeStep.L (masterPreReads k)
     (globalRaw k) (globalCoarse k) xiF xiC cF cC
       {d with windowReads:=d.windowReads∪masterPreWin k}
@@ -2069,6 +2206,9 @@ theorem actualExplicitMasterScheduledFinePlateauJan02:
 
 local notation "actualStageLegality"=>
   actualGaugeScheduleLegal ∧ 0<κmin ∧
+  (∀k,actualExplicitMasterPostLengthEligibleJan02 k=true→
+    actualExplicitMasterPostStencilJan02 k⊆actualExplicitMasterPostRectangleJan02 k∧
+    0≤postRect*r∧10*postRect*r<(M.val:ℝ)) ∧
   (∀e:E,0<mult (.inl e)→priorEAnchor e∈actualExplicitMasterGroupedESupportJan02 priorQSupport e) ∧
   HEq T (actualCorrectedLiteralT0ReferenceJan02 (hNM:=C.hNM) C.cutF V
     actualSampleFrameOrder literalT0Seam) ∧
@@ -2385,7 +2525,7 @@ def actualExplicitTrueGlobalMasterRecordJan02 (l:PhysicalSource)
   actualExplicitCompleteGlobalBranchJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
     masterRead0 globalOrder WMaster () regionsM globalRegionKey MasterMandatory MasterOptional
     (MasterPriorWithOrbit l I cs j a b d bs choices) (MasterPriorWithOrbitSupport l I cs j a b d bs) wMaster
-    rGraphMaster rScalarMaster (fun k=>globalReads k++MasterExponentRootRead k++actualExplicitMasterCQueryReadsJan02 k++MasterScalarRootRead k++MasterWholeSiteReads l I cs j a b d bs k)
+    rGraphMaster rScalarMaster (fun k=>globalReads k++MasterExponentRootRead k++actualExplicitMasterCQueryReadsJan02 k++MasterPostExtraReads k++MasterScalarRootRead k++MasterWholeSiteReads l I cs j a b d bs k)
     globalRaw globalCoarse priorRead MasterComparisonRead
     RF RC C.forest xiF xiC cF cC (fun _ _ _ _ _ _ _=>globalAdmitted l I cs j a b d bs choices) I cs j a b d bs
 
@@ -4582,7 +4722,7 @@ theorem actualExplicitMasterGlobalBranchValidJan02(p:GB)(hp:(GlobalTable p).tabl
   exact actualExplicitCompleteGlobalBranchValidJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
     masterRead0 globalOrder WMaster () regionsM globalRegionKey MasterMandatory MasterOptional
     (MasterPriorOrbitOf p) (MasterPriorWithOrbitSupport p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p)) wMaster
-    rGraphMaster rScalarMaster (fun k=>globalReads k++MasterExponentRootRead k++actualExplicitMasterCQueryReadsJan02 k++MasterScalarRootRead k++
+    rGraphMaster rScalarMaster (fun k=>globalReads k++MasterExponentRootRead k++actualExplicitMasterCQueryReadsJan02 k++MasterPostExtraReads k++MasterScalarRootRead k++
       MasterWholeSiteReads p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k)
     globalRaw globalCoarse priorRead MasterComparisonRead RF RC C.forest xiF xiC cF cC
     (fun _ _ _ _ _ _ _=>globalAdmitted p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2)
@@ -5119,7 +5259,7 @@ same-site physical-type dependencies from its own component,
 never an independent numerical callback. -/
 def actualExplicitMasterTraceCompleteReadJan02(k:Key)(tr:Trace)(orbit:List Read)
     (P:Packet):List Read:=
-  globalReads k++MasterExponentRootRead k++actualExplicitMasterCQueryReadsJan02 k++MasterScalarRootRead k++
+  globalReads k++MasterExponentRootRead k++actualExplicitMasterCQueryReadsJan02 k++MasterPostExtraReads k++MasterScalarRootRead k++
   actualExplicitMasterTraceGeometryReadsJan02 k tr++orbit++
   (P.raw.toList.map ActualOldPhysicalRead432.raw)++
   actualOldSelectedPostRoleReads432 DMn SLMn rGraphMaster rScalarMaster
