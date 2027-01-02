@@ -1,3 +1,4 @@
+import ActualOriginalFixedRHSReadJan02
 import ActualOriginalRHSTagMarginJan02
 import ActualOldProvenanceRegisteredBranchFromReads432
 import ActualOldComparisonOwnedOriginalRoster432
@@ -313,6 +314,30 @@ theorem actualExplicitCompleteGlobalSuppliedRawJan02
   · change e∈actualOldRHSCompleteFineRawRead432 RF forest _ (globalRaw k∪(CPacket k).raw)
     simp [actualOldRHSCompleteFineRawRead432,ActualOldPhysicalRead432.fullRawSet,
       actualOldCompleteRawReadUnion432,he]
+  · exact False.elim h
+
+/-- Entire original per-token fixed RHS owner/column raw closure
+of a true source prefix. Keeps both successful and negative cell
+tests, not merely the requested physical endpoint. -/
+theorem actualExplicitCompleteGlobalTokenClosureJan02
+    (I0:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)
+    (A C:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 A C)(bs:List(Bs×Bs))
+    (k:Key)(t:Read)(ht:t∈globalReads k)
+    (h:(actualExplicitCompleteGlobalBranchJan02 D SLog mult sites r Kset O L cutN read0 keys
+      W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w
+      rD rS globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+      admitted I0 cs j A C d bs).table.admissible):
+    Step17Source.Occupied.OriginalFixedRHSReadJan02.fixedRoleRawReads RF forest t⊆
+      (actualExplicitCompleteGlobalBranchJan02 D SLog mult sites r Kset O L cutN read0 keys
+        W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w
+        rD rS globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+        admitted I0 cs j A C d bs).keyRaw k:=by
+  classical
+  unfold actualExplicitCompleteGlobalBranchJan02 at h ⊢
+  split at h ⊢
+  · change _⊆actualOldRHSCompleteFineRawRead432 RF forest _ (globalRaw k∪(CPacket k).raw)
+    apply Step17Source.Occupied.OriginalFixedRHSReadJan02.fixedRoleRaw_subset_original
+    simp [ht,List.mem_append]
   · exact False.elim h
 
 /-- Every genuine raw token in the fixed original key read

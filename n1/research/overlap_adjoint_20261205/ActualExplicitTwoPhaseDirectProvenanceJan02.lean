@@ -1,3 +1,5 @@
+import ActualOldNativeLiteralT0Tags432
+import ActualCorrectedPostIntactRepairJan02
 import ActualExplicitSelectedScoreFactorsJan02
 import ActualMasterSameUsedGaussianReceiptsJan02
 import ActualMasterRatioEndpointHalfMassJan02
@@ -233,7 +235,11 @@ local notation "recordF"=>actualOldRHSInstructionFromPhysicalSample432 HF C0F nu
   referenceNetF geoF sitesF
 local notation "recordC"=>actualOldRHSInstructionFromPhysicalSample432 HC C0C numberingC rankC
   referenceNetC geoC sitesC
-variable (capF capC:ℝ)(radiusF radiusC:ℕ→ℝ)
+-- Original fixed cell-fit cap from the true sampled geometry.
+-- No arbitrary cap independent of its C0F/C0C cell data.
+local notation "capF"=>((C0F:ℝ)⁻¹)
+local notation "capC"=>((C0C:ℝ)⁻¹)
+variable (radiusF radiusC:ℕ→ℝ)
 local notation "RF"=>recordF (actualOldRHSFineColors432 N.val M.val rF rC auxColours)
   (actualOldRHSFineMarks432 N.val M.val auxMarks)
 local notation "RC"=>recordC (actualOldRHSCoarseColors432 N.val M.val rF rC auxColours)
@@ -765,7 +771,10 @@ local instance : Nonempty Box0:=⟨fun _=>⟨0,C.gaugeStep.hL⟩⟩
 variable (axialDecode:Site M.val→TagA→I×FrameOrder)
 variable (member:Link M.val→TagB→I)
 variable (decode:Link M.val→(Fin C.gaugeStep.J→Box0)→TagB)
-variable (δF δQ Cn:ℝ)(hδ:δQ≤1)
+variable (δF δQ:ℝ)(hδ:δQ≤1)
+-- Original full raw tagged T0 receipt uses p=2(J+3)L+1,
+-- not the distinct stationary −1 rectangle radius.
+local notation "Cn"=>4*((2*(C.gaugeStep.J+3)*C.gaugeStep.L+1:ℕ):ℝ)
 local notation "a"=>actualExplicitOuterSampleSiteTagJan02 sample
 local notation "b"=>actualExplicitOuterSampleBondTagJan02 sample
 local notation "G" => actualOldRawSharedLiftPredictorGeometry432 T axialDecode member decode δF δQ Cn
@@ -2065,7 +2074,7 @@ def actualExplicitMasterPostDirectTokensJan02(u:PostRole):List Read:=
 
 local notation "postDirectTokens"=>actualExplicitMasterPostDirectTokensJan02
 
-variable (postCut postRect:ℝ)
+variable (postCut postRect:ℝ)(CLout:ℝ)(dOut:ℕ)
 def actualExplicitMasterPostDirectOccurrenceLengthRoleJan02(u:PostRole):ℕ:=
   ((postDirectTokens (u)).map fun t=>match t with
     | .raw _=>1
@@ -2322,7 +2331,7 @@ theorem actualExplicitMasterPostFailedOwnerJan02(k:Key)
   actualExplicitMasterPostFailedOwnerRoleJan02 (postKey k) h hfail
 
 local notation "MasterPostExtraReads" k=>
-  (if actualExplicitMasterPostLengthEligibleJan02 k then actualExplicitMasterPostProtectedReadsJan02 k else [])++
+  postDirectTokens (postKey k)++(if actualExplicitMasterPostLengthEligibleJan02 k then actualExplicitMasterPostProtectedReadsJan02 k else [])++
     actualExplicitMasterPostQueryReadsJan02 k
 
 -- Genuine pre-role master gauge/matter metadata; actual raw Scl
@@ -2479,9 +2488,54 @@ def actualExplicitMasterFreshQcopyJan02
     (fun x t=>(cast hI (axialDecode x t).1,(axialDecode x t).2))
     (fun e t=>cast hI (member e t)) decode δF δQ Cn hδ
 
+/-- Exact original finite tags of the literal raw T0 predictor.
+Generic source parameterization may transport these types,
+but the fresh physical constructor uses them themselves with
+identity axial decoder and actual finite bond push, not a
+new arbitrary tag law or changed stationary rectangle. -/
+def actualExplicitMasterLiteralTagsJan02
+    (hI:I=ActualOldNativeT0Label432 C.gaugeStep.L C.gaugeStep.J):Prop:=
+  ∃hA:TagA=ActualOldNativeT0AxialTag432 C.gaugeStep.L C.gaugeStep.J,
+  ∃hB:TagB=ActualOldNativeT0BondTag432 C.gaugeStep.L C.gaugeStep.J,
+    (∀x t,(cast hI (axialDecode x t).1,(axialDecode x t).2)=cast hA t) ∧
+    (∀e t,cast hI (member e t)=(cast hB t).val) ∧
+    (∀e d,cast hB (decode e d)=actualOldNativeT0BondDecode432 C.gaugeStep.L C.gaugeStep.J d)
+
+theorem actualExplicitMasterAxialDecodeSurjJan02
+    (hI:I=ActualOldNativeT0Label432 C.gaugeStep.L C.gaugeStep.J)
+    (hTags:actualExplicitMasterLiteralTagsJan02 hI)(x:Site M.val):
+    Function.Surjective (axialDecode x):=by
+  obtain ⟨hA,hB,hax,_,_⟩:=hTags
+  intro p
+  let t:=cast hA.symm (cast hI p.1,p.2)
+  refine ⟨t,?_⟩
+  have hh:=hax x t
+  have hh':(cast hI (axialDecode x t).1,(axialDecode x t).2)=(cast hI p.1,p.2):=by
+    simpa [t] using hh
+  apply Prod.ext
+  · have :=congrArg Prod.fst hh'
+    exact cast_injective hI this
+  · exact congrArg Prod.snd hh'
+
+/-- Deterministic width bounds for the actual declared rooted
+short rectangle, not an independently fitted reference size.
+A real chosen lift contains at most 2 ceil(postRect*r)+1
+vertices per axis, and its centered path uses that radius. -/
+local notation "postLiftWidth"=>((2*⌈postRect*r⌉₊+2:ℕ):ℝ)
+local notation "postLiftRadius"=>((⌈postRect*r⌉₊+2:ℕ):ℝ)
+local notation "postOuterRadius"=>actualCOuterRadius CLout dOut r v
+local notation "actualPostDelayLegal"=>
+  0<C0F ∧ 0<C0C ∧ 0<v.t ∧ 0<v.tc ∧ 0<cchart ∧ 0<d0 ∧
+  2*cchart*v.t+6*postLiftWidth*v.tc≤capF ∧
+  6*postLiftWidth*v.tc≤capC ∧
+  2*cchart*v.t≤d0 ∧
+  2*cchart*v.t≤postOuterRadius ∧ 12*postLiftRadius*v.tc≤postOuterRadius ∧
+  2*postOuterRadius<1/2
+
 local notation "actualStageLegality"=>
-  actualGaugeScheduleLegal ∧ 0<κmin ∧
+  actualGaugeScheduleLegal ∧ 0<κmin ∧ actualPostDelayLegal ∧
   (∃hI:I=ActualOldNativeT0Label432 C.gaugeStep.L C.gaugeStep.J,
+    actualExplicitMasterLiteralTagsJan02 hI ∧
     Qcopy=actualExplicitMasterFreshQcopyJan02 hI) ∧
   (∀k,actualExplicitMasterPostLengthEligibleJan02 k=true→
     actualExplicitMasterPostStencilJan02 k⊆actualExplicitMasterPostRectangleJan02 k∧
@@ -3244,6 +3298,36 @@ theorem actualExplicitMasterPostClassHardUsedJan02(anchor:Key)(σ:Signature)
     (actualExplicitGlobalMasterClassZJan02 anchor σ)
   apply actualOldComponent_raw_mem432
   exact actualExplicitMasterPostClassHardRawJan02 anchor σ p hp k hk _ hi
+
+/-- Actual complete incoming-repair and raw-column closure on
+the very selected post role, not just its link coordinate. -/
+theorem actualExplicitMasterPostDirectTokenClosureJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ)(k:Key)(hk:k∈σ.members)
+    (t:Read)(ht:t∈postDirectTokens (postKey k)):
+    fixedRoleRawReads RF C.forest t⊆actualExplicitGlobalMasterClassRawJan02 anchor σ:=by
+  have h0:fixedRoleRawReads RF C.forest t⊆(GlobalTable p).keyRaw k:=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02
+    apply actualExplicitCompleteGlobalTokenClosureJan02
+    · simp [actualExplicitMasterPostPhysicalReadsJan02,actualExplicitMasterPostPhysicalReadsRoleJan02,
+        actualExplicitMasterPostOriginalReadsRoleJan02,MasterPostExtraReads,List.mem_append,ht]
+    · exact (Finset.mem_filter.mp hp).2.1
+  exact h0.trans (actualExplicitComponentRawIncludedJan02 DMn SLMn mult sites r Kset O
+    C.gaugeStep.L C.cutF globalOrder allGlobal GlobalTable anchor σ p k hp hk)
+
+theorem actualExplicitFullIntactRawLocalJan02(anchor:Key)(σ:Signature)
+    (z:Aintact.used→ℝ)(e:Link N.val)(he:e∈actualExplicitGlobalMasterClassRawJan02 anchor σ):
+    (actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).rawNative
+      (actualExplicitFullIntactRestrictJan02 anchor σ z) e=Aintact.rawNative z e:=by
+  unfold ActualOrdinaryHeldPhysicalCoordinates.rawNative
+  apply actualHeldNativeField_local
+  intro i hi
+  have h: i∈(actualExplicitGlobalMasterPhysicalChartJan02 anchor σ).used:=by
+    change i∈actualOldComponentCoordinates432 wMaster
+      (actualExplicitGlobalMasterClassRawJan02 anchor σ) (actualExplicitGlobalMasterClassZJan02 anchor σ)
+    apply actualOldComponent_raw_mem432
+    rw [hi]
+    exact he
+  simp [actualHeldCompletion,h,actualExplicitFullIntactRestrictJan02,actualExplicitFullIntactUsedJan02]
 
 def actualExplicitMasterCClassGuardJan02(anchor:Key)(σ:Signature)
     (p:GB)(hp:p∈Group anchor σ)(q:O)(c0:CKey)
@@ -5021,8 +5105,6 @@ theorem actualExplicitMasterLocalProducerArgsEqJan02(anchor:Key)(σ:Signature)(p
     actualExplicitMasterLocalComparisonBasisJan02,actualExplicitMasterLocalAbsPathLabelsJan02,h]
 
 
-variable (CLout:ℝ)(dOut:ℕ)
-
 -- Numeric D and SL at Aσ, but with the exact original structural
 -- master Path types for the original numbered gas keys. Only
 -- their physical coefficients are read by the old post role.
@@ -5325,6 +5407,84 @@ theorem actualExplicitMasterPostHardIntactActualJan02(anchor:Key)(σ:Signature)
   have hdiv0:0≤actualOldOccupiedHeldPhysicalRadius432 Aintact z e/(2*(cchart*v.t)):=
     div_nonneg hnon (by positivity)
   exact hplateau _ (sq_nonneg _) (by nlinarith)
+
+/-- Exact Euclidean radius chord, extracted from the original
+proved actualFrameExpDisplacement calculation before its final
+looser l1 bound. -/
+theorem actualExplicitPostExpChordLeRadiusJan02(v0:Fin 3→ℝ):
+    chord (actualFrameExpGroup v0)≤Real.sqrt (∑a,v0 a^2):=by
+  let d:=∑a,v0 a^2
+  let b:=Real.sqrt d
+  have hd:0≤d:=Finset.sum_nonneg fun a _=>sq_nonneg (v0 a)
+  have hb:b^2=d:=Real.sq_sqrt hd
+  have hch:=chord_sq (actualFrameExpGroup v0)
+  have hread:(fundamental (actualFrameExpGroup v0) 0 0).re=Real.cos b:=by
+    rw [actualFrameExpGroupMatrix,actualFrameExpQuat]
+    change (quat (actualFrameCosSeries d) _ _ _ 0 0).re=Real.cos b
+    simp [quat,Complex.mul_re]
+    rw [←hb,actualFrameCosSquareEval]
+  rw [hread] at hch
+  have hc:=Real.one_sub_sq_div_two_le_cos b
+  have hnon:0≤chord (actualFrameExpGroup v0):=Real.sqrt_nonneg _
+  have hb0:0≤b:=Real.sqrt_nonneg _
+  nlinarith
+
+/-- True full pre-default fine coordinate: active colors use the
+original broad radius bound; a nonactive link has no active
+coordinate and therefore its real held vector is zero. -/
+theorem actualExplicitFullIntactHeldRadiusJan02(z:Aintact.used→ℝ)
+    (hz:actualExplicitFullIntactProfileProductJan02 z≠0)(e:Link N.val)
+    (ht:0<cchart*v.t)(hzero:∀a:ℝ,4≤a→χowner a=0):
+    actualOldOccupiedHeldPhysicalRadius432 Aintact z e≤2*(cchart*v.t):=by
+  by_cases ha:actualActiveLink sites C.gaugeStep.L r Tree e=true
+  · exact actualExplicitFullIntactBroadRadiusJan02 z hz e ha ht hzero
+  · have hn:∀c:Fin 3,¬∃i:Act,wMaster.loc i=(e,c):=by
+      intro c h
+      obtain ⟨i,hi⟩:=h
+      have hh:(e,c)∈actualOldOrdinaryActiveCols432 N M C.gaugeStep.L sites r Tree:=by
+        simpa [←hi] using i.property
+      exact ha (Finset.mem_filter.mp hh).2
+    unfold actualOldOccupiedHeldPhysicalRadius432
+    simp [actualHeldCoordinate,hn]
+    positivity
+
+/-- Actual local repair numerical U is the original physical
+full sample on the true complete owner closure; its weak
+gauge comes from the successful original nohole coarse lift.
+Each actual fine weak link is proved by held broad plateau
+and exact centered replica common-frame covariance. -/
+theorem actualExplicitMasterPostIncomingRepairIntactJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ)(k:Key)(hk:k∈σ.members)(z:Aintact.used→ℝ)
+    (hz:actualExplicitFullIntactProfileProductJan02 z≠0)(e:Link N.val)
+    (he:ActualOldPhysicalRead432.incoming e∈postDirectTokens (postKey k))
+    (g:Site M.val→SU2)(Tweak:ℝ)
+    (hnofrozen:∀l∈fixedRepairRawReads RF e,Aintact.frozen l=false)
+    (hCoarse:∀l∈fixedRepairRawReads RF e,
+      chord (centeredReplica (n:=N.val) C.gaugeStep.L (gaugeFrame g V) l)≤Tweak)
+    (ht:0<cchart*v.t)(hzero:∀a:ℝ,4≤a→χowner a=0)
+    (hcap:2*cchart*v.t+Tweak≤capF):
+    Vsσ anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z) e=
+      Aintact.rawNative z e:=by
+  have hRead:=actualExplicitMasterPostDirectTokenClosureJan02 anchor σ p hp k hk
+    (.incoming e) he
+  have hf:fixedRoleAgree (m:=M.val) RF C.forest
+      ((Aσ anchor σ).rawNative (actualExplicitFullIntactRestrictJan02 anchor σ z))
+      (Aintact.rawNative z) (.incoming e):=by
+    intro l hl
+    exact actualExplicitFullIntactRawLocalJan02 anchor σ z l (hRead hl)
+  rw [fixedRoleIncomingEq RF C.forest _ _ (actualOldRHSFineFrame432 N.val M.val auxFrames)
+    capF radiusF e hf]
+  apply actualCorrectedRHSOwnerPassRawJan02 _ _ (fun x=>g (physicalParent C.gaugeStep.L x))
+  intro l hl
+  have hm:l∈fixedRepairRawReads RF e:=hl
+  have hE:chord (actualFrameExpGroup (fun c=>actualCOuterHeldA Aintact z (l,c)))≤2*cchart*v.t:=
+    (actualExplicitPostExpChordLeRadiusJan02 _).trans
+      (actualExplicitFullIntactHeldRadiusJan02 z hz l ht hzero)
+  exact (actualCorrectedPostFineGaugeChordJan02 C.gaugeStep.L C.hNM V g
+    (Aintact.rawNative z) (actualFrameExpGroup (fun c=>actualCOuterHeldA Aintact z (l,c))) l
+    (2*cchart*v.t) Tweak
+    (actualCOuterRaw_link Aintact C.gaugeStep.L V z l (hnofrozen l hm) rfl)
+    hE (hCoarse l hm)).trans hcap
 
 -- Actual grade marker is INSIDE each original numbered label.
 -- The same one selected-copy divisor and literal physical

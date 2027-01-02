@@ -1,3 +1,4 @@
+import ActualCorrectedStationaryColorProjectionJan02
 import ActualExplicitCanonicalStationaryBankJan02
 import ActualCorrectedSymmetricWickJan02
 import ActualOriginalMeasuredSymmetricGraphJan02
@@ -42,8 +43,8 @@ def explicitGraphBank (G : ExplicitGraphState N)
   match G with
   | none => ActualCountableColorPath.zero
   | some g =>
-    (actualExplicitPhysicalGraphAverage 1 U r g.cut cut stride a g.first).add
-      (actualExplicitPhysicalGraphAverage 2 U r g.cut cut stride a g.second)
+    (actualExplicitPhysicalGraphAverage 1 U r g.cut cut stride a (actualRawGraphColorProjectFirstJan02 g.first)).add
+      (actualExplicitPhysicalGraphAverage 2 U r g.cut cut stride a (actualRawGraphColorProjectSecondJan02 g.second))
 
 /-- Same own-old centered chart as the actual ordinary incoming
 stationary bank, before the actual coarse transfer. -/
