@@ -1,0 +1,3 @@
+600 common physical-window mean/covariance/precision checks PASS
+64 exact restored multiplier/copy-list checks PASS
+local presence and unconditioned auxiliary diagnostics PASS
