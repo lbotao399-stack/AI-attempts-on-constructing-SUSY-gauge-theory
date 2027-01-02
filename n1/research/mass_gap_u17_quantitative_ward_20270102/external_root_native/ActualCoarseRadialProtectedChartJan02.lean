@@ -109,6 +109,31 @@ theorem actualShortOuterCoarseRadiusJan02
     (fun e=>smallProfile χ R (actualCorrectedAxialRadiusJan02 V g e)) Cargs hc e he
   exact actualSmallProfileUpper χ R (actualCorrectedAxialRadiusJan02 V g e) hR hcut hn
 
+/-- On the actual active embedding the profile controls fine
+arguments. An inactive listed argument has exactly zero physical
+short coordinate by the original held-coordinate outside-window
+identity; it must not be treated as a new active Gaussian color. -/
+theorem actualProtectedShortAffineFineRadiusAllJan02
+    (V:Config M.val)(g:Site M.val→SU2)(χ:ℝ→ℝ)(R:ℝ)
+    (active:Link N.val→Bool)(Cargs:List (Link M.val))(Fargs:List (Link N.val))
+    (z:A.used→ℝ)(hR:0<R)(hcut:∀x,4≤x→χ x=0)
+    (hEmbed:∀i:I,active (A.w.loc i).1=true)
+    (hout:actualCorrectedShortAffineProfileJan02 A Dcopy selected localRows
+      V g χ R active Cargs Fargs z≠0)
+    (e:Link N.val)(he:e∈Fargs):
+    actualCorrectedShortAffineRadiusJan02 A Dcopy selected localRows z e≤2*R:=by
+  by_cases hact:active e=true
+  · exact actualShortAffineOuterRadiusBoundJan02 A Dcopy selected localRows V g χ R
+      active Cargs Fargs z hR hcut hout e he hact
+  · have hz:∀c:Fin 3,actualCorrectedShortAffineCoordinateJan02 A Dcopy selected localRows z (e,c)=0:=by
+      intro c
+      apply actualShortAffineCoordinateOutsideJan02 A Dcopy selected localRows z
+      rintro ⟨i,hi⟩
+      exact hact (by simpa [hi] using hEmbed i)
+    unfold actualCorrectedShortAffineRadiusJan02
+    simp [hz]
+    positivity
+
 /-- The actual original coarse physical endpoint at s=1, and
 no-cut-locus for every recorded actual argument, follow from
 the actual profile rather than an unrelated global weak chart. -/
