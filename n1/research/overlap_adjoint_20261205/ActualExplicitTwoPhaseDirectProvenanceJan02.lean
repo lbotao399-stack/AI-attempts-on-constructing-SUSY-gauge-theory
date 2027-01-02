@@ -3,6 +3,7 @@ import ActualLemma11ReferenceComponentArrays432
 import OriginalMarkedComplexReindex944
 import ActualCorrectedSymSharpPriceReadJan02
 import ActualExplicitIntrinsicStageRosterJan02
+import ActualExplicitIntrinsicRegionalScalarKeyJan02
 import ActualIntrinsicStaticNativeCarrierJan02
 import ActualIntrinsicStaticLeafDecodeJan02
 import ActualIntrinsicOriginalRegionStaticInclusionJan02
@@ -2140,9 +2141,86 @@ theorem actualCrossPrimaryMasterTicketInjJan02:Function.Injective actualCrossPri
   all_goals try (rcases h with ⟨h1,h2,h3⟩;exact ⟨h1,h2,Subtype.ext h3⟩)
   exact globalLab.injective (actualCrossPrimaryMasterRatioInjJan02 h)
 
+-- Regional scalar shape is now keyed by a genuinely physical raw
+-- owner and literal old parent/root I-path. The variable Fin q rank is
+-- used only by the true primary numerical bank, never the fixed stage
+-- potential exponent type.
+open Step17Source.Occupied.IntrinsicRegionalScalarKeyJan02
+local notation "SLparentRef" => referenceParentShape Rin keepRi keepJi C.a C.gaugeHs
+  priorScalar.σ C.spinStep C.cutF C.cutC
+local notation "SLintrinsicPaper" => intrinsicScalarShape (Seed:=RawSeedKey) SLbaseM SLparentRef
+-- The native author-coarse endpoint equivalence is the original one.
+local notation "SLintrinsic" => (actualOldNativeCoarseHeldPath432 M C.cutC
+  ({shape:=SLintrinsicPaper,coeff:=fun (_:Unit) _ _ _=>0}:ActualHeldPathFamily Unit PS PS)).shape
+local instance : Fintype (ActualClosedScalarKey SLintrinsic) := by
+  letI : ∀i:NS,Fintype (SLintrinsic.Path i i):=fun i=>SLintrinsic.finite i i
+  infer_instance
+local instance : DecidableEq (ActualClosedScalarKey SLintrinsic):=Classical.decEq _
+
+theorem actualIntrinsicRawOwnerRegionNonemptyJan02(j:Fin q):
+    (actualIntrinsicRawOwnerOfRegionJan02 seedIso regionNameIso (regionNames j)).Nonempty:=by
+  classical
+  let s0:=actualCorrectedDeclaredSeedJan02 (Finset.univ:Finset Seed) declaredStencil
+    (regionRepresentative (regionNames j))
+  refine ⟨(seedIso s0).val,?_⟩
+  unfold actualIntrinsicRawOwnerOfRegionJan02 actualIntrinsicRawOwnerJan02
+  exact Finset.mem_image.mpr ⟨s0,Finset.mem_filter.mpr ⟨Finset.mem_univ _,rfl⟩,rfl⟩
+
+def actualIntrinsicRegionalOwnerKeyJan02(j:Fin q):OwnerKey RawSeedKey:=
+  ⟨actualIntrinsicRawOwnerOfRegionJan02 seedIso regionNameIso (regionNames j),
+    actualIntrinsicRawOwnerRegionNonemptyJan02 seedIso regionNameIso j⟩
+
+/-- Actual selected regions are the H500 owner fibers, with one
+rank for each nonempty declared owner. Replacing rank with the raw
+owner set is injective on this original selected roster. -/
+theorem actualIntrinsicRegionalOwnerKeyInjJan02
+    (hNames:Function.Injective regionNames)(hr:r=(bRegion:ℝ)):
+    Function.Injective (actualIntrinsicRegionalOwnerKeyJan02 seedIso regionNameIso):=by
+  classical
+  intro j k h
+  have hset:=congrArg Subtype.val h
+  apply hNames
+  apply regionNameIso.injective
+  apply Subtype.ext
+  let sj:=actualCorrectedDeclaredSeedJan02 (Finset.univ:Finset Seed) declaredStencil
+    (regionRepresentative (regionNames j))
+  let sk:=actualCorrectedDeclaredSeedJan02 (Finset.univ:Finset Seed) declaredStencil
+    (regionRepresentative (regionNames k))
+  have hj:(seedIso sj).val∈actualIntrinsicRawOwnerOfRegionJan02 seedIso regionNameIso (regionNames j):=by
+    unfold actualIntrinsicRawOwnerOfRegionJan02 actualIntrinsicRawOwnerJan02
+    exact Finset.mem_image.mpr ⟨sj,Finset.mem_filter.mpr ⟨Finset.mem_univ _,rfl⟩,rfl⟩
+  change actualIntrinsicRawOwnerOfRegionJan02 seedIso regionNameIso (regionNames j)=
+    actualIntrinsicRawOwnerOfRegionJan02 seedIso regionNameIso (regionNames k) at hset
+  rw [hset] at hj
+  unfold actualIntrinsicRawOwnerOfRegionJan02 actualIntrinsicRawOwnerJan02 at hj
+  obtain ⟨u,hu,he⟩:=Finset.mem_image.mp hj
+  have e:u=sj:=seedIso.injective (Subtype.ext he)
+  subst u
+  have ho:originalFullSeedOwner851 sites r sj=originalFullSeedOwner851 sites r sk:=
+    (Finset.mem_filter.mp hu).2
+  rw [hr] at ho
+  rw [←actualExplicitMasterDeclaredRepresentativeOwnerJan02 regionNameIso (regionNames j),
+      ←actualExplicitMasterDeclaredRepresentativeOwnerJan02 regionNameIso (regionNames k)]
+  exact ho
+
+/-- The actual base and each regional parent's dependent R/J paths
+have literal same shape at the native physical author endpoint. -/
+def actualIntrinsicMasterScalarKeyJan02(p:ActualClosedScalarKey SLMn.shape):
+    ActualClosedScalarKey SLintrinsic:=
+  ⟨p.1,match p.2 with
+    | .inl x=>.inl x
+    | .inr ⟨j,x⟩=>.inr (actualIntrinsicRegionalOwnerKeyJan02 seedIso regionNameIso j,x)⟩
+
+def actualIntrinsicMasterExponentJan02(e:ActualStageExponentKey DMn.shape SLMn.shape E):
+    ActualStageExponentKey DMn.shape SLintrinsic E:=
+  match e with
+  | .inl e=>.inl e
+  | .inr (.inl d)=>.inr (.inl d)
+  | .inr (.inr s)=>.inr (.inr (actualIntrinsicMasterScalarKeyJan02 seedIso regionNameIso s))
+
 abbrev ActualCrossPrimaryMasterKeyJan02:Type:=
   Finset RawSeedKey⊕(K⊕(Option ActualCrossPrimaryMasterTicketJan02⊕
-    (ActualStageExponentKey DMn.shape SLMn.shape E×ℕ)))
+    (ActualStageExponentKey DMn.shape SLintrinsic E×ℕ)))
 
 /-- The globally selected optional index is decoded into its
 actual physical immutable ticket. No generic external q label
@@ -2154,14 +2232,14 @@ def actualCrossPrimaryMasterKeyJan02(ticket:O↪GlobalTicket)(k:Key):ActualCross
   | .inr (.inl q)=>.inr (.inl q)
   | .inr (.inr (.inl q))=>.inr (.inr (.inl (if h:q∈O then
       some (actualCrossPrimaryMasterTicketJan02 (ticket ⟨q,h⟩)) else none)))
-  | .inr (.inr (.inr ⟨e,i⟩))=>.inr (.inr (.inr (e,i.val)))
+  | .inr (.inr (.inr ⟨e,i⟩))=>.inr (.inr (.inr (actualIntrinsicMasterExponentJan02 seedIso regionNameIso e,i.val)))
 
 /-- A genuine actual selected optional key always decodes to
 a SOME physical ticket. The dependent membership proof comes
 from its exact original selection bank. -/
 theorem actualCrossPrimaryMasterOptionalValidJan02(ticket:O↪GlobalTicket)
     (k:Key)(q:Optional)(hk:k.val=.inr (.inr (.inl q))):
-    ∃p,actualCrossPrimaryMasterKeyJan02 seedIso ticket k=.inr (.inr (.inl (some p))):=by
+    ∃p,actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso ticket k=.inr (.inr (.inl (some p))):=by
   have h:=k.property
   rw [hk] at h
   have hO:q∈O:=by simpa [actualGasSelectedBank,actualOccupiedSelectedBank] using h
@@ -2173,7 +2251,7 @@ theorem actualCrossPrimaryMasterOptionalValidJan02(ticket:O↪GlobalTicket)
 -- completion. The fresh actual ordering is its restriction.
 -- A stage-wide supplier proves rank injectivity on that full
 -- finite roster, not on all infinite conceivable ratio labels.
-variable (globalExponentCut:ActualStageExponentKey DMn.shape SLMn.shape E→ℕ)
+variable (globalExponentCut:ActualStageExponentKey DMn.shape SLintrinsic E→ℕ)
 variable (globalPhysicalOptionalKeep:Finset ActualCrossPrimaryMasterTicketJan02)
 def actualExplicitMasterPriorKAllJan02:Finset K:=
   (priorShape.keys.filterMap (fun q=>match priorShape.emission q with
@@ -2195,7 +2273,7 @@ physical recompiler must transport the current actual fields
 to the common original stage path shape and reproduce all
 source fields exactly before presence. -/
 abbrev ActualExplicitMasterPotentialLeafJan02:Type:=
-  ActualIntrinsicStaticNativeLeafJan02 (Mark:=Mark) m prior WMaster DMn.shape SLMn.shape
+  ActualIntrinsicStaticNativeLeafJan02 (Mark:=Mark) m prior WMaster DMn.shape SLintrinsic
     globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep
     regionLength regionPower regionAd regionBareDegree regionTailDegree
 
@@ -3134,9 +3212,9 @@ local notation "actualPostDelayLegal"=>
 local notation "actualStageLegality"=>
   actualGaugeScheduleLegal ∧ 0<κmin ∧ actualPostDelayLegal ∧
   RepairStageReceipt ∧
-  ((∀k:Key,actualCrossPrimaryMasterKeyJan02 seedIso globalTicket.val k∈globalPhysicalKeyRoster) ∧
-    globalOrder.Pairwise (fun a b=>globalPhysicalKeyRank (actualCrossPrimaryMasterKeyJan02 seedIso globalTicket.val a)<
-      globalPhysicalKeyRank (actualCrossPrimaryMasterKeyJan02 seedIso globalTicket.val b))) ∧
+  ((∀k:Key,actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso globalTicket.val k∈globalPhysicalKeyRoster) ∧
+    globalOrder.Pairwise (fun a b=>globalPhysicalKeyRank (actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso globalTicket.val a)<
+      globalPhysicalKeyRank (actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso globalTicket.val b))) ∧
   (∃hI:I=ActualOldNativeT0Label432 C.gaugeStep.L C.gaugeStep.J,
     actualExplicitMasterLiteralTagsJan02 hI ∧
     Qcopy=actualExplicitMasterFreshQcopyJan02 hI) ∧
@@ -4668,7 +4746,7 @@ admitted first traces contain only real original roles. -/
 def actualIntrinsicMasterPriorAtJan02(ticket:O↪GlobalTicket)(t:ℕ×Bs×Finset Mark):
     Option (ActualCrossPrimaryMasterKeyJan02×Bs×Finset Mark):=
   if h:t.1<GlobalRoles.length then
-    some (actualCrossPrimaryMasterKeyJan02 seedIso ticket
+    some (actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso ticket
       (actualOldPregraphIndexedRoleGasKey432 DMn.shape SLMn.shape mult Bset Kset O
         globalOrder ⟨t.1,h⟩),t.2)
   else none
@@ -4711,8 +4789,8 @@ structure ActualOutsideFreeMasterTraceJan02 where
 def actualOutsideFreeMasterEntryJan02(ticket:O↪GlobalTicket)(k:ActualExplicitLocalSourceKeyJan02
     (I:=Act)(Source:=Trace) DMn SLMn mult sites r Kset O):
     ActualOutsideFreeMasterTraceJan02 where
-  key:=actualCrossPrimaryMasterKeyJan02 seedIso ticket k.key
-  prior:=k.source.prior.map (actualIntrinsicMasterPriorAtJan02 seedIso ticket)
+  key:=actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso ticket k.key
+  prior:=k.source.prior.map (actualIntrinsicMasterPriorAtJan02 seedIso regionNameIso ticket)
   regions:=k.source.regions.map (actualIntrinsicMasterRegionAtJan02 seedIso regionNameIso)
   assignment:=k.source.assignment
   Evariant:=k.source.Evariant
@@ -4738,7 +4816,7 @@ The remaining finite code equality must likewise recover
 guard/path/read/source data from its true local recompiler,
 not from an arbitrary outside completion. -/
 theorem actualOutsideFreeMasterTracePotentialKeysJan02(p:GB)(σ:Signature)
-    (hRank:∀k:Key,actualCrossPrimaryMasterKeyJan02 seedIso globalTicket.val k∈globalPhysicalKeyRoster)
+    (hRank:∀k:Key,actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso globalTicket.val k∈globalPhysicalKeyRoster)
     (v:ActualOutsideFreeMasterTraceJan02)
     (hv:v∈actualOutsideFreeMasterTraceJan02 seedIso regionNameIso globalTicket.val p σ):
     v.key∈globalPhysicalKeyRoster:=by
