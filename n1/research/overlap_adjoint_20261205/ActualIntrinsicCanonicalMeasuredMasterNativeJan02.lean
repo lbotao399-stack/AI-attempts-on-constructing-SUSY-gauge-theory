@@ -1905,6 +1905,73 @@ theorem actualIntrinsicCanonicalFinalJoiningSeedSiteJan02
     exact hCoarse x (hRead _ (List.mem_append_right _ (List.mem_map.mpr
       ⟨x,Finset.mem_toList.mpr hm,rfl⟩)))
 
+/-- All literal original complete base reads, including both
+zero-leg and nonzero-leg exponent root tokens, belong to the
+actual final original connected support. No dependence on
+surviving CAR letters or a coefficient nonzero test. -/
+theorem actualIntrinsicCanonicalFinalExtraReadJan02
+    (j:Fin Lw.count)(k:Key)
+    (hf:actualIntrinsicFinalLocalRegistryPresentJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+      (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal)
+    (e:Read)(he:e∈expRead k++Creads k++postExtra k++optionalRoot k++geomReads k++orbitReads k):
+    e∈(Rfinal j).keyRead k:=by
+  classical
+  have ha:(Rfinal j).table.admissible:=by
+    obtain ⟨_,_,_,_,_,_,anchor,_,hA⟩:=hf
+    exact hA.1
+  have hRead:∀e∈(expRead k++Creads k++postExtra k++optionalRoot k++geomReads k++orbitReads k)++
+      (actualEmittedWindowMaskSupportJan02 T0 cut wMaster X (b:ℝ)
+        ((S0 j).keyRaw k) ((S0 j).keyZ k)).toList.map
+          (fun u=>ActualOldPhysicalRead432.coarseSite (fromNativeSite u)),e∈(Rfinal j).keyRead k:=by
+    unfold actualIntrinsicCanonicalLocalFinalBranchJan02
+    apply actualIntrinsicFinalLocalGlobalAndMaskReadsJan02
+    exact ha
+  exact hRead e (List.mem_append_left _ he)
+
+/-- The selected prior-E exponential copy contains its original
+measured anchor parent. The graph and scalar copies contain their
+actual coarse row author. This is the same physical root for
+every occurrence of the same immutable exponent. -/
+theorem actualIntrinsicCanonicalFinalExponentRootJan02
+    (j:Fin Lw.count)(k:Key)
+    (hf:actualIntrinsicFinalLocalRegistryPresentJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+      (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal):
+    match k.val with
+    | .inr (.inr (.inr ⟨.inl e,_⟩))=>
+        nativeCenteredParent (m:=M.val) C.gaugeStep.L (priorEAnchor e)∈Xout
+    | .inr (.inr (.inr ⟨.inr (.inl d),_⟩))=>toNativeSite d.1.1∈Xout
+    | .inr (.inr (.inr ⟨.inr (.inr t),_⟩))=>toNativeSite t.1.1∈Xout
+    | _=>True:=by
+  classical
+  have ha:(Rfinal j).table.admissible:=by
+    obtain ⟨_,_,_,_,_,_,anchor,_,hA⟩:=hf
+    exact hA.1
+  have hRead:∀e∈expRead k,e∈(Rfinal j).keyRead k:=by
+    intro e he
+    apply actualIntrinsicCanonicalFinalExtraReadJan02 (j:=j) (hf:=hf)
+    simp only [List.mem_append]
+    aesop
+  rcases hk:k.val with o|⟨q|⟨p|⟨a,i⟩⟩⟩
+  · simp
+  · simp
+  · simp
+  · rcases a with e|⟨d|t⟩
+    · have h:(.fineSite (priorEAnchor e):Read)∈(Rfinal j).keyRead k:=hRead _ (by simp [hk])
+      apply actualIntrinsicFinalLocalProjectedSupportJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+        (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal hf k
+      rw [actualOldOrdinaryProjectedGraphAdapter_support432,(Rfinal j).decoratedExact ha k]
+      exact ordinaryProjectedFineReadMem C.gaugeStep.L _ _
+        (actualOldOrdinaryDecorateOwnerFineSite432 ((Rfinal j).keyBase k)
+          ((Rfinal j).keyRead k) ((Rfinal j).keyRaw k) ((Rfinal j).keyCoarse k) _ h)
+    · have h:(.coarseSite d.1.1:Read)∈(Rfinal j).keyRead k:=hRead _ (by simp [hk])
+      exact actualIntrinsicFinalLocalCoarseQueryJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+        (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal hf k
+          (toNativeSite d.1.1) (by simpa using h)
+    · have h:(.coarseSite t.1.1:Read)∈(Rfinal j).keyRead k:=hRead _ (by simp [hk])
+      exact actualIntrinsicFinalLocalCoarseQueryJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+        (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal hf k
+          (toNativeSite t.1.1) (by simpa using h)
+
 /-- Every actually owned raw seed's FULL mandatory identity
 footprint is in this exact independently generated local X.
 The actual header owner image equality supplies its unique
@@ -2568,6 +2635,28 @@ theorem actualIntrinsicCanonicalCompleteLocalAssignedInputSupportJan02
     (actualExplicitInputPhysicalSiteJan02 (key i))
     (actualOldOrdinaryDecorateOwnerFineSite432 ((Rfinal j).keyBase k)
       ((Rfinal j).keyRead k) ((Rfinal j).keyRaw k) ((Rfinal j).keyCoarse k) _ hk)
+
+/-- The actual successful independent component exposes each
+selected native exponent author's physical root, even if the
+original selected post coefficient happens to vanish numerically. -/
+theorem actualIntrinsicCanonicalCompleteLocalExponentRootJan02
+    (w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteLocalOption=some w)(k:Key):
+    match k.val with
+    | .inr (.inr (.inr ⟨.inl e,_⟩))=>nativeCenteredParent (m:=M.val) C.gaugeStep.L (priorEAnchor e)∈Xout
+    | .inr (.inr (.inr ⟨.inr (.inl d),_⟩))=>toNativeSite d.1.1∈Xout
+    | .inr (.inr (.inr ⟨.inr (.inr t),_⟩))=>toNativeSite t.1.1∈Xout
+    | _=>True:=by
+  classical
+  have he:CanonicalEvent:=actualIntrinsicCanonicalCompleteLocalOptionEventJan02 (w:=w) hw
+  dsimp only at he
+  obtain ⟨_,_,_,_,hEvent⟩:=he
+  obtain ⟨hCount,hFinal⟩:=hEvent
+  let j:Fin Lw.count:=⟨0,by omega⟩
+  dsimp only at hFinal
+  unfold actualIntrinsicCanonicalFinalLocalEventJan02 at hFinal
+  have hReg:actualIntrinsicFinalLocalRegistryPresentJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+      (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal:=by tauto
+  exact actualIntrinsicCanonicalFinalExponentRootJan02 (j:=j) (hf:=hReg) k
 
 /-- Successful direct local activity has exactly original nonempty
 H500 owners, with connectivity/closure on the union of its own
