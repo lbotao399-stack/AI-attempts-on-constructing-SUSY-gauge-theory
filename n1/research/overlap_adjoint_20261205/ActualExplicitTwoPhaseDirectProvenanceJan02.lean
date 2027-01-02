@@ -1,3 +1,4 @@
+import ActualCorrectedSharpEllTailPriceJan02
 import ActualDeclaredRawCGoodUnitPriceJan02
 import ActualSharpRadialMayerOnePriceJan02
 import ActualIntrinsicMeasuredSeedQueriesJan02
@@ -7339,6 +7340,73 @@ theorem actualExplicitMasterLocalCurrentRawCUniformUpperJan02(anchor:Key)(σ:Sig
     exact actualExplicitMasterCClassRawSharpPriceJan02 anchor σ p hp qG (.inr (.inr a))
       (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,h])
       hk χhard z (fun u=>χout (u^2)) CL dout hRaw ht hHard hSmall
+
+/-- Literal fine long ell price from the ORIGINAL relaxed
+retained test on every actual target face, with the true raw
+signed channel and actual Fourier labels. Its sharp
+exponential price is small when the actual stage gives
+the delayed coefficient/tail bound. -/
+theorem actualExplicitMasterLocalFineTailUniformUpperJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (q:LocalOpt anchor σ ls)(a:H×F×QF)
+    (ha:globalTicket.val (actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls q)=.fineTail a)
+    (ht:0≤v.t)
+    (hOwner:∀x,0≤χowner x∧χowner x≤1)
+    (hT:∀(U:Config N.val) x p i j,|gaugeTransportEntry U x p i j|≤1)
+    (hSmall:‖β‖/384*actualSharpEllPairPriceJan02 Ff v.t v.rsel a.2.1 a.2.2.val.1 a.2.2.val.2≤1):
+    actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χhard χout CL dout q≤
+      2*(‖β‖/384*actualSharpEllPairPriceJan02 Ff v.t v.rsel a.2.1 a.2.2.val.1 a.2.2.val.2):=by
+  apply actualExplicitMasterLocalCurrentUniformPriceUpperJan02
+  intro z
+  let A:=Aσ anchor σ
+  simp only [actualExplicitMasterLocalCurrentMayerJan02,ha]
+  unfold actualCorrectedCurrentFineTailMayerJan02
+  let out:=actualCorrectedHardReadProfileJan02 A χowner cchart v.t activeMaster
+    (actualExplicitMasterFineTailHardRawJan02 a) z
+  let U:=actualOldOrdinarySignedNativeField432 N C.cutF (A.rawNative z) a.1
+  let val:=actualOldNativeEllPair432 Ff U v.t v.rsel a.2.1 a.2.2.val.1 a.2.2.val.2
+  let B:=actualSharpEllPairPriceJan02 Ff v.t v.rsel a.2.1 a.2.2.val.1 a.2.2.val.2
+  have ho:=actualCompactHardReadRangeJan02 A χowner cchart v.t activeMaster
+    (actualExplicitMasterFineTailHardRawJan02 a) z hOwner
+  have hv:=actualSharpEllPairBoundJan02 Ff U v.t v.rsel ht a.2.1 a.2.2.val.1 a.2.2.val.2
+    (fun i j=>hT U _ _ i j) (fun i j=>hT U _ _ i j)
+  change ‖(if out=0 then 0 else Complex.exp (-β*(1/384:ℂ)*(out:ℂ)*(val:ℂ))-1)‖≤2*(‖β‖/384*B)
+  have hs:‖β/384‖*B≤1:=by simpa [norm_div,Complex.norm_natCast] using hSmall
+  split
+  · simp
+    have hb:0≤B:=(abs_nonneg _).trans hv
+    positivity
+  · simpa [norm_div,Complex.norm_natCast,one_div,mul_assoc] using
+      actualSmallProfileExponentBoundJan02 (β/384) (val:ℂ) out B ho
+        (by simpa [Complex.norm_real,Real.norm_eq_abs] using hv) hs
+
+/-- Same actual coarse long ell positive exponent at the
+physical raw V, no additional fine hard profile. The
+negative pref only implements the original positive sign. -/
+theorem actualExplicitMasterLocalCoarseTailUniformUpperJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (q:LocalOpt anchor σ ls)(a:H×Cc×QC)
+    (ha:globalTicket.val (actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls q)=.coarseTail a)
+    (ht:0≤v.tc)
+    (hT:∀(U:Config M.val) x p i j,|gaugeTransportEntry U x p i j|≤1)
+    (hSmall:‖β‖/384*actualSharpEllPairPriceJan02 Fc v.tc v.rsel a.2.1 a.2.2.val.1 a.2.2.val.2≤1):
+    actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χhard χout CL dout q≤
+      2*(‖β‖/384*actualSharpEllPairPriceJan02 Fc v.tc v.rsel a.2.1 a.2.2.val.1 a.2.2.val.2):=by
+  apply actualExplicitMasterLocalCurrentUniformPriceUpperJan02
+  intro z
+  simp only [actualExplicitMasterLocalCurrentMayerJan02,ha]
+  unfold actualCorrectedCurrentCoarseTailMayerJan02
+  let U:=actualOldOrdinarySignedNativeField432 M C.cutC V a.1
+  let val:=actualOldNativeEllPair432 Fc U v.tc v.rsel a.2.1 a.2.2.val.1 a.2.2.val.2
+  let B:=actualSharpEllPairPriceJan02 Fc v.tc v.rsel a.2.1 a.2.2.val.1 a.2.2.val.2
+  have hv:=actualSharpEllPairBoundJan02 Fc U v.tc v.rsel ht a.2.1 a.2.2.val.1 a.2.2.val.2
+    (fun i j=>hT U _ _ i j) (fun i j=>hT U _ _ i j)
+  have hs:‖-β/384‖*B≤1:=by simpa [norm_div,norm_neg,Complex.norm_natCast] using hSmall
+  simpa [norm_div,norm_neg,Complex.norm_natCast,one_div,mul_assoc] using
+    actualSmallProfileExponentBoundJan02 (-β/384) (val:ℂ) 1 B (by norm_num)
+      (by simpa [Complex.norm_real,Real.norm_eq_abs] using hv) hs
 
 -- vprice:=actualExplicitMasterLocalCurrentStaticPriceJan02 anchor σ ls CLout dOut E;
 -- hCurrent:=fun q z=>actualExplicitMasterLocalCurrentStaticPriceBoundJan02 ... q z ...
