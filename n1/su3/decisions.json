@@ -1,1 +1,826 @@
-{}
+{
+  "A01": {
+    "file": "A01.md",
+    "receipt": "698598e8f62f1b9983d7cecca45e7072d20e8b88e8391a36329db8b6c46abe1d",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "8b0a8d52cbf6e02477c9e7893e1e06a9739554b746a5f38d7ddb61f9db090b1b",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "A02": {
+    "file": "A02.md",
+    "receipt": "0a9d7fe923fd85c8aa0a3900c75175dd7114f0b1a4b2b809187ff5919dc606e0",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "666980fee4d7f36a5478aadcbe608811218fd279f21b6004b141f3351d6ce96c",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "A03": {
+    "file": "A03.md",
+    "receipt": "dc994b8d53a8c1789176a033a41e77f5dfbc8514aaf02fc4f64759426d25d20e",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "d0886e8d8485daa1d831e4c598d726c7e7b1efaa724ba1d62b41cf4aafd6392d",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "A04": {
+    "file": "A04.md",
+    "receipt": "419873f379c5bf7698535d780e219f4cbdb0db663bcbcecb86fbe36be8384d53",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "96566f2aec5da8668557e8ca0e5193dd8ace5a08eca2efbe62027a0cc90b9f39",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "A05": {
+    "file": "A05.md",
+    "receipt": "5e391a23bfe789cd6d00fd835e10036f062d955f6bd0cb9c8ce208455fcb2df2",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "985254050eb96a18c309101e2767ed08b4642c35308553b322e9b93082eba543",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "A06": {
+    "file": "A06.md",
+    "receipt": "ea93ea267ac83d5fb025be44ed131082e7cb53db6db38770ad97ae424ab6ed06",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "6979a4e9cd59420bf3be7cb4f6a862e8375cf130f2752ff37e84f1e4c924fc42",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "A07": {
+    "file": "A07.md",
+    "receipt": "13e8ab231326c962ebd3247a7bf9f1f9a4c702dfddaaf0e4465917829459d135",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "8d97d2cae5060c87aeee54784aef3cdc797b38d62f254abbdcd515563c4f5a53",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "A08": {
+    "file": "A08.md",
+    "receipt": "0e527bde9556c3e139c928f101255547678f915cbcad778e6198efba48524c5e",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "28bf989b793310c43e35b3b2a2df4747fbc47eac1a45021d499f5b7b721a36ff",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "A09": {
+    "file": "A09.md",
+    "receipt": "af3935546d9f82d234750f2e3ddcdd93534112a85babb551c4b0a067cc4164bc",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "a9f8e296577a054b3d8662767e30c955eba95421df13dd84745fc354366d1da2",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B01": {
+    "file": "B01.md",
+    "receipt": "5b7138b3b4c34f56447b25c06f781547fd8a78675700524c8f24db6c0def39e7",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "deef6af1f84eaccc1be1ecf6cc71300a71b31494dd247e3c32af2fef1217a41d",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B02": {
+    "file": "B02.md",
+    "receipt": "b1b9ad9fc93d18b0a2ad78802545e576665e5183cb6e96fca2bd2dd0bc49556a",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "51f0e133fe2bafad3a7ccf9bd167d329a64515a59d8ccbab6548a67e7c44b5b7",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B03": {
+    "file": "B03.md",
+    "receipt": "33cd7a2ed46700af28c5777b84bc314032a488d39cc4382cab610fa4d0326a6d",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "7dcfb61b812ba108fa1da1947455abbd9591738c5e07c56a81910f9881cb970a",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B04": {
+    "file": "B04.md",
+    "receipt": "d5294d718d8dd0acf2d9fe49cea23c3a1751373ff5d20e8b120f8315d3968859",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "16d960a2ebe88d85943b75982001031ead1ed4a8071c9bdcfc3ad74c1ef2e0ba",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B05": {
+    "file": "B05.md",
+    "receipt": "4eb44afc7d06ed67ed21815eb81fcbf1931bd09604bf43d4731ff318330d776a",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "529ac2b426458b4bdf3eef606ffc10c5e1315b737bf3ad39652109dcfbd685b4",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B06": {
+    "file": "B06.md",
+    "receipt": "f8135992c2d2af15d0a48f2764c7c32577e18eaed488a2816ac84e6c724caff5",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "647ec69f837992bd00a2e9d79b45b9f17ff7efeb44d32b327ca2692a3ef5e1c4",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B07": {
+    "file": "B07.md",
+    "receipt": "f393fedadc27de5393e7b07c8fd556f9b51256376dfe3c8dd3f9a71fc417bbd9",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "7a6b921bdcfb3b2f678021e61e13fa27bed1559a786713aa03c015ba08de04d6",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B08.1": {
+    "file": "B08.1.md",
+    "receipt": "3787b6bd3e0e251855efde302c6bf48fefed1d511f91924f59fcbccbb2e6b482",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "3d3b4d4c269970d79c98b81a8899301c6d24f09d2a501c714dd1d7e28349a3e4",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B08.2.1": {
+    "file": "B08.2.1.md",
+    "receipt": "91484633a7a976b35928fe6643fe8c4362e90cefdf2317c77861b42278e9a2f9",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "6ca600c9ff20cab279e464fa93a204afc488f89870f69dd75b6a882d2966ef30",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B08.2.2.1": {
+    "file": "B08.2.2.1.md",
+    "receipt": "35b14f87e33448501080193edc99111b5eb4d00f79ac5faa0c7ac6dec0074550",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "8063481988d20f2459d9fbef787c4d7c7879ad33ecaa313533aac9a25071c48a",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B08.2.2.2": {
+    "file": "B08.2.2.2.md",
+    "receipt": "fbf8c8039fd5262c5df614efac041f74d5d480762ac6d933f5954f20b9650dbb",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "43c2f485938137482aca91557ef7ab009f2878923bb1a5c7767b4e920280e113",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B08.3.1": {
+    "file": "B08.3.1.md",
+    "receipt": "c445b57a60b2c44f07be332b9f7c63a8375c1051d4f98e5b89d4097a766246f0",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "8bfa23ff0f4dee5b379eed0c3cd308b39d97fbdf787306fac87be4f6a18d1e2a",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B08.3.2": {
+    "file": "B08.3.2.md",
+    "receipt": "ba36bfe49033082d45817be88dc38402991baef2f0facb657fe4133d0d3e68e6",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "e57177584365e1bd8446e2e46d5b3a6a3dfa1644405f5a69f07c2d7974c3cfa2",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B08.3.3": {
+    "file": "B08.3.3.md",
+    "receipt": "b08ce1d3d6d8f9e3a5f953668f26527f49b186433cc484149419c7be683d636d",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "33faf404fbc73e166e70d70d9fefec7f814da17437c1340c80225292c7d3c862",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B08.3.4": {
+    "file": "B08.3.4.md",
+    "receipt": "1a530e2c81d172c18fde9e56427f3a8a5fa26ec477d0956ada23ee4f6a31fbb4",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "3ab6c0e60ff096979cb31b1bed0e97ed40d2a01db2dd996b985fd00e4cbea953",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B08.3.5": {
+    "file": "B08.3.5.md",
+    "receipt": "71fda111ceb1eb6d0736f38b5741e8043a35ad63b15dd0cf361a147ea2ddf8d6",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "b62990416feb5d4bdfa977ac90e9416a5e76c8c72f2adb9e61189e4eff2908b6",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B08.3.6": {
+    "file": "B08.3.6.md",
+    "receipt": "775dd916b561af800ae81ef2f621e34e2e46d5c4d4ce2f0ef02e4fb09e690103",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "609921b1137e269abd256fa774190ad33150b2a28f1268c4cf88dbb723abdaf2",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B08.4": {
+    "file": "B08.4.md",
+    "receipt": "228e9f5e551d0cc6e03619f9c496320e1023c78587cdcf36c59f3e5b44a9b3fd",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "a0b1a2febebb9f325ba182854a1c0d3b1a63a4c3690f521edf288356eaedcd3b",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B08.5": {
+    "file": "B08.5.md",
+    "receipt": "4e8ef1a849a60ad37fd2a2761973361e6d512b425ad93e6d22d9cda074d6e6c1",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "08f6950bb234acec0112fd2f1b73d4dc5570b18e870d7e68f5aeb231841bae90",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B09": {
+    "file": "B09.md",
+    "receipt": "51151847afa9485e04ef0d6f078f8f7b81758615181a578836e2b6b73b7e5820",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "2026ede639f8e40a4fd3b60da68d87c123d5348e84f8bc8565134bb0f6e7f899",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "B10": {
+    "file": "B10.md",
+    "receipt": "8bbe9ae1f9f9a3fedff06a242e75ce4b2c04a07d993207c822ad53cb3b1d6691",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "2d4c95bd00dbcf8f49f45b827e282da0af2480a7303f0fb1e9fa81ce596f4f00",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "C01": {
+    "file": "C01.md",
+    "receipt": "b20f2e3cdbd5c229256777e089d3f3089e62b5b58f1ed48a85bd0b55d43dea96",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "1b2c82bfe5fba0eb0adced0a7c554135c405f31053e2919c01d16925a7410833",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "C02": {
+    "file": "C02.md",
+    "receipt": "046e5572c4c98a8949cda2f759da42be928e21fdb44e27877c64a292c691a5ca",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "c7d0c25cf532eb25f2c8701273175831cf6868d09137b49b08f8eac8a7168397",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "C03": {
+    "file": "C03.md",
+    "receipt": "c2718a3384d0149212e00efaadd6883be1e10b09e1d244e11e2fdba59eb1553a",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "d95f01a1012c08efe0c045a8e63a0ce22919bf4a36a012122dcbe19e11226be1",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "C04": {
+    "file": "C04.md",
+    "receipt": "8d533b6bfeeda2e443942666a26c5610cde906b633be360b7e3365bc5738aae2",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "941bee5a69fa33c250184e530e54fe5a888fc5a76f60e7f5a705833c580b298d",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "C05": {
+    "file": "C05.md",
+    "receipt": "17ed0693512302541dcbd02a8b9d6830be91b4e75ddadc25cf1106a38fe92178",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "46cffd828255c65a82ed509fac88a27db6b1f8ec2b6b872926c23757c14efbe3",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "C06": {
+    "file": "C06.md",
+    "receipt": "7d9dec9d469c65397d1ffd3a6afa954a7ad749b2469667385333b707f2164d3c",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "72f7fc02eae99fcc621d5467adf76de286ab98859b561cd037795812f6ce206e",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "C07": {
+    "file": "C07.md",
+    "receipt": "835901a6d26e364a46175fef49bfd29d595f482f7a33b24d4cdcb5532aa82700",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "a45b20935a568e64a3db35a82caed158b20aa25ed9d9435d4d86f0aa5f9b56ce",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "C08": {
+    "file": "C08.md",
+    "receipt": "dd726cad8b566727605c9dac716f5d46a42b92ea684c671272f93499b20a1dce",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "7b1be82f51c05dad4891358bc61728867f1033e9913410ac06ce4fe3c7c5e33e",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "C09": {
+    "file": "C09.md",
+    "receipt": "c29fd34cccfe3f1a050580e157988cb6258a14644fba335422c2075372dff2ee",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "229aafc9cfd4275ccd54cab748fdf809c328536c865915b68faadf6334f18a1f",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "C10": {
+    "file": "C10.md",
+    "receipt": "7f90b99af2235053366a8d160af284bcbe7994b97a81062af371c582382faa94",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "a56057eeae36ea4de99987c5cbee1f7271e47bd7db583cc3bdf9bb49c87b6846",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "C11": {
+    "file": "C11.md",
+    "receipt": "6dd2e4dd75fe8c591e44e561e074c2a01a8f3af200cca0c24980a12e442d58f5",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "c4f5e22fb4fcd803ea521ac68c34b3c08b787c6dccfac1bbb9572d04bc5bcc3d",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "C12": {
+    "file": "C12.md",
+    "receipt": "de82602a2111762135e636a8296fcfe8fc7f1ba81d8b83f1bff349972cf55b5d",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "d2f8de82c043dce1592b2b04b672853840c2b78af55c2bd7d5dfd51f1fa4a6a5",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "C13": {
+    "file": "C13.md",
+    "receipt": "1ac928b7162a0827fcfbdfa7a63aab1692cdd097e113984c92419eaa0099538e",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "1768e72e762635c82b3c1e8ecbcfa02f04960d55e7f166dcbc63db6a2e4d4e71",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "C14.1": {
+    "file": "C14.1.md",
+    "receipt": "df2f8d0671f5ee6548d23a8869def3608039aa46d9d3c5e2ec72f209b4487fa2",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "51960999be88aec5b9e2a05aaa203fdab9e509fd468fda56fb15f004d82de447",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "C14.2": {
+    "file": "C14.2.md",
+    "receipt": "a7a98248764fc1539e67b9faa07e901ce0bb07761cac54e91c40883304757af4",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "c69e5fcc446d76d97c9e2a279b3eee98b3253b5f1ea79b984990cfb085ca91ed",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "C15": {
+    "file": "C15.md",
+    "receipt": "2e2adaa0281dab996f63908c9b0387b6e496be04c453d056a1d7b1322f0decc8",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "7e13cf80e5af427e6780267b5d2d662b8f48b02635dc6ff705779297184edf4e",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "C16": {
+    "file": "C16.md",
+    "receipt": "6ae8d6607498003647e6cb89d31569aadaadc9ddeb128e5ca41818f123ae87cf",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "ed4fd47c5ec0c0a3f447c7fb337a4fbd29497126f01c4f4c6d6b7bcec7b6a7bf",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "C17": {
+    "file": "C17.md",
+    "receipt": "3729764fe6b997b211368438b04610859f685769c28ebad3e1fa525633e6c314",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "57c4e525c34862403fa1c122a0e88d905415fbfe22ade824e32dea18bbaa0ace",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "C18": {
+    "file": "C18.md",
+    "receipt": "b2de4bcb9e0812735495d655b17e4a78661384015c6775cac16cc834e2c17a46",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "6e7978a2833f6071911315bf885988a931f97771d8fc983d75b3731e2dbb0a8e",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "D01.1": {
+    "file": "D01.1.md",
+    "receipt": "b4f93c78cf0684b8248c3092b57cfbbeca476d80fbeb175d062a598153b650ed",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "c49b2469bb04933aff690e83deee7635f2d9707255e9d9d0cd284623df73bfdb",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "D01.2": {
+    "file": "D01.2.md",
+    "receipt": "4d053509f0359056ade5e613693b1cb3c8ab3fa969b5e499b59f9e29cf46f11d",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "8c4a9f3246032fe65ee94cae40eb8f8a01062a7a4df7953050f79c90c4df3324",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "D02.1": {
+    "file": "D02.1.md",
+    "receipt": "9ca6f8eff0e0ac0688ec3fd52251171ec8731015d605f5f8e8c1d6355002a0dc",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "e890b3d3ca5dc65aefbc2d5f57a19b03509e1b92db609674d56e306fb32a96ad",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "D02.2": {
+    "file": "D02.2.md",
+    "receipt": "1c3a1f87346315bc65c0ce2d51ff386b662df2f4faeb12aaaf6b7af406694ac7",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "980d37d96c3b003347b30335a7da6bde002f54cdffc4f1b057898fb3fb779417",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "D03.1": {
+    "file": "D03.1.md",
+    "receipt": "7ad521190d60267037153c4c68ffefd1b49660e31f722262d7a0386b6519809f",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "a45333537ca9f57432880a91390910b65a16ac40df326b7b3b62759fef351853",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "D03.2.1": {
+    "file": "D03.2.1.md",
+    "receipt": "b9c181abb4953e22414bf0cf9b0c934d21d2e6c17e74634a04bd213a2e8d0049",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "208bc794f4579f6adc3352b9a018e7ef9ba973d653f9b73132d1b78b3549008d",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "D03.2.2": {
+    "file": "D03.2.2.md",
+    "receipt": "48fb9b50fae1acf99210dbdf11421a337385c95d80fb78bf93af3e673ecc96ad",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "f38264f4fb3a9470a89f5d6433cd44b969b5f6bb247e3c34dbb4d257d3fc0fab",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "D04.1": {
+    "file": "D04.1.md",
+    "receipt": "ad0f7ff4764ddb5ca9d99ddbb6ab6b965182c8982a6e10c2e8cf44b3b4c549e2",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "9b396d50f4fa2afff5249acbb301862f7d097b1ef2265d3aec631e221e5c76cf",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "D04.2": {
+    "file": "D04.2.md",
+    "receipt": "cf1047652a246eab551dcd8c3f85232fd8e559be4acf233a270afc35ee4f04da",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "93fb6d137dc0fb98497b4d0eda6959e5c4dd988b37b45e7eb4ab4da5ae0e5419",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "D05": {
+    "file": "D05.md",
+    "receipt": "c97abd7c50c0a809f563294b0480c086c53e9d80f7f322b9eab8adbe5b3cc7bd",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "9920f9ee7b78250eb20f34c3625fc00918242b192e00c3e50bd1f13d2fc7816c",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "D06.1": {
+    "file": "D06.1.md",
+    "receipt": "6f8fe4966ef7709456536a5ed669be71439dda5ef06c1bf979f2c747962939f2",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "c696493d6bd14c763dd6b4f2e4950a50633937acc8dfbf95bec4a206df1c8c8b",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "D06.2": {
+    "file": "D06.2.md",
+    "receipt": "770bd5050d9c0f6f309a2ff62a115e698c9e85aaf008e755f0e18173e0a63afe",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "2034a7d03505df50c21fd8ef22de9295475c78775d4ff03661ca5deb71b28a5f",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "D07.1": {
+    "file": "D07.1.md",
+    "receipt": "fa23d604b753fe2302efafab3043c0134ee5d9325ca066f3c16365859dbfba05",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "a6e479aa166318a471b844a6224df23180fa67d9be3d6903a960684009d0c382",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "D07.2": {
+    "file": "D07.2.md",
+    "receipt": "27937d05b4aaaea3a1c7a06fb8ab3702f66357e1632f1ed41ce702e61b6259f1",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "3ac68c0f0d99dc2f1257f3297f15c4cdfb6851bf892ed0d35ebc96aab1dd3680",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "D08": {
+    "file": "D08.md",
+    "receipt": "7bd9a73044e1b71bfdc773c7375b221d6be2d3ec6f916749b65d766aa16340a0",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "5f73e5f3612800f39edade95774890d39f2579ad6cf89243f78cd366451b8727",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "D09": {
+    "file": "D09.md",
+    "receipt": "54ec508868986df45d4a9939b9a04896dea1ea1c945336f1d763d4b32aa0893d",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "adea8c24e133553b913d32fed0eec26a20ccffae5b58eba1b10d936793307866",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "D10.1": {
+    "file": "D10.1.md",
+    "receipt": "bc9a283351786403657ced15a4186f0dea4b091f3ccf8edcc7a15a5f94d02c33",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "4fb6cd9a51e1ef6a96349c9484d154a6116b0bb356e3e9bbdcdd2aa60a5f5866",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "D10.2": {
+    "file": "D10.2.md",
+    "receipt": "3c91296ba60f4cc1d8b964721fbdf720709eb791b30e4409e3d9c0d0834aaa58",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "e10eea418ec9d6e8152ecb062f639c179d59fb5776f90837e2ecd65a17b81ae6",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "D11": {
+    "file": "D11.md",
+    "receipt": "3a171feba8b0a82bd8b2cacf87cde883328fbe73f959872a839808cd30ee8de1",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "f954f8810e725263d29dd0da9bcaaaaa0e1a6dba6ded1397590975bed378d9bc",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "D12": {
+    "file": "D12.md",
+    "receipt": "b9f67c54bec66480a67cdca07c221bdcaa930bb113ddf13250d257253e18e28a",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "926417db86afe87e3def28ee3729d53845aec529c4de8245865aa2ba9411fe97",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E01": {
+    "file": "E01.md",
+    "receipt": "ecfc2d83315d119f3ecba2c5145a94efda378cc3304a1c90846f787bc93d4192",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "44de43446d66f718c4f10459300506df94341e5c70dd16c18bb79a21731d1365",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E02": {
+    "file": "E02.md",
+    "receipt": "72b02c054545560fcc5630ce39b1e0a13fbbee9dcf4d9e5667bae6d26cdcca94",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "5499db29e73c0fbf52624cf7a8e444e85715109a02b54a0958f4bc95c2a11837",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E03": {
+    "file": "E03.md",
+    "receipt": "559f359a26da1fb4abc0dd2b5424399d2778401f35d51acd50fb5cdf09a74129",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "1cf1f9bf81f82f4cf3fce3b94bc2703266685644a19f796d6065223adbb7b847",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E04": {
+    "file": "E04.md",
+    "receipt": "5708e5732ab6eafcc5f5833519c0ad83c8cb5ccadc0d6db5f80db3ea3f7a684c",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "f1804777a4051ffa7663d25926211f034c5519dc1d55e82cfcbfd9432f4384ed",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E05": {
+    "file": "E05.md",
+    "receipt": "6d5e0c707b3f94659bcf32246c385c7cd27bdf9d79707071f2a5032298612eb5",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "d2ff4eb150dec9a2e84795392be07bd4f1c5979cce6249a439521917600f97d1",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E06": {
+    "file": "E06.md",
+    "receipt": "a9c51c23fcdf2d5cb8cf872e49b7d2cf0023bf996bc8086aa63485ac9e60cdda",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "8ef012445bb89ae17daee243653e3288ae7ce8ad0a66fc2bb95dd9862b4447d9",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E07.1": {
+    "file": "E07.1.md",
+    "receipt": "3cf43737cf4829612e45f1da1afa2817c0011599fae4591496278b590420a668",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "b24ed6a82a720e017c88519bf365fe63d93270a0b7a39216c2603db189107312",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E07.2": {
+    "file": "E07.2.md",
+    "receipt": "61373a30b843ffdc7b261f81c063228d1b5a62f4be1351d76cc7bd14acb6344a",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "d8dc159a67781de1bf0979c185ded3192f7970effa55315166c4312e80e4d85c",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E08.1": {
+    "file": "E08.1.md",
+    "receipt": "6ee0110bd480ce29e9cd63aecf10d268c3961723afcfe914d2ce02480a0c6cbe",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "8689b56de1841ffe075ba28494618ea1363588865a2affd7fc2acbb72a036947",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E08.2": {
+    "file": "E08.2.md",
+    "receipt": "bdac6a8f9b4c2e6debf7806458b0ebefb48d862fba08035c827cf580391e18b5",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "d7ed6df6adf81ecdf869a7554970b4195420a43c30eda38822d5f76397ee67c7",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E09": {
+    "file": "E09.md",
+    "receipt": "0d1ab66eacf113d231c1bb04f343855e45687bc1e443ec7a6f6914cc8251cc53",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "5c86ee9d248d8f2f1928065825b7e825880e5d0ae2abc119d73d0c6ae5a7bc42",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E10.1": {
+    "file": "E10.1.md",
+    "receipt": "8a89b8eab8daefd63ffb080e3b948140066283baf91ae1505b6995d1368cacad",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "faaabcac9dd9189970b65731ecc1a718017b9fa1ae7509b42bdd4d88ee19846d",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E10.2": {
+    "file": "E10.2.md",
+    "receipt": "74a02c21dfc78782a6d63d8a871852f3ca912b0b4eca6397e3f35b733c701aca",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "05d0dde79eaea1c25fe51c9ddf49f7489ab4b8a0f67e1e5e2bea2183df77c6b9",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E11": {
+    "file": "E11.md",
+    "receipt": "1311f624eba6ddf3bc9bd678884a3e37f8721ff0a92520f08c18ef5f4327f95a",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "fd80131fbf9894be657230dadcfd704461da3004bb8feb3523a5c953c8d3e6cd",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E12.1": {
+    "file": "E12.1.md",
+    "receipt": "b4d797ee5024647e1ec4c7d832ac7512ca3d7f8c3b56e66fcc1c64151474e61a",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "7a5e9c49a57cc394c2cbe0b272f2c8151c3cd1c608d8be29fbe57da303530fdd",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E12.2": {
+    "file": "E12.2.md",
+    "receipt": "e230b47202431b3fdd178921e9f025ebbff3dc448c49743d288dd78e4196c08c",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "f94c88964ca2f87b257de88739947294dc234abdd8c66e4d3cfe6f0fde0a0776",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E13.1": {
+    "file": "E13.1.md",
+    "receipt": "58998195f7937576944a2cfbd75d3432b363e7dcd0ccaa57112cb4f3123d1ec7",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "4b5f686e4773ec04f96eefa2b0cf0b992c22d6c70555f4e61dabdcaf13103f8c",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E13.2": {
+    "file": "E13.2.md",
+    "receipt": "51867fa5a5a1c6f2de2287a214c96498e9b2752356e778e1c8b8c347cea72cba",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "ea55a5a41606c383ce03919fc3a91f9304fb9222a669026129f12e2eed01f2a3",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E14.1": {
+    "file": "E14.1.md",
+    "receipt": "710781bb7bfd0bd7998a5dd50706fe7120d259341dde3949600c7de360ee01ac",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "dbae1874c3fc55c76640fb302b97bd244f15631e09044e726755086b78106b30",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E14.2": {
+    "file": "E14.2.md",
+    "receipt": "fc8584735cb33113f7cd4d30b343c03aec793e484e221d15eb50e256b978d336",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "0df5429d80a1d19aaf29ea820940ef1924b2a5744f0e4fb9d786aac7154cfb8d",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E15.1": {
+    "file": "E15.1.md",
+    "receipt": "21b23196a579f32609083d87ef3268448e91417641dfd9fc880bb78f31729aab",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "4c6a66ed74eaf2f4a664cc54f9740bffd06f5213e35ef3b63c516498fcc66487",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E15.2": {
+    "file": "E15.2.md",
+    "receipt": "c06f4e6560a26488cf00b25b03ea24935a2359a26b4086841bd98d7b9686e98b",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "bd518438d8a7a9ba351ced224c67352ccf5ea209f37d4b24de5dff2c7f844f45",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E16.1": {
+    "file": "E16.1.md",
+    "receipt": "5b0a8210d1ce96b9ccb0764ea970e182f8afa92d801c64f104329529d34c2cb9",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "e8a1307cf1fdf36a5d7e7a4f3f0f9cb48a1bd2eff5ec17afd53cb063c8576378",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "E16.2": {
+    "file": "E16.2.md",
+    "receipt": "ecd215772b24a1e17dc46bc35c154ecd9b25ce25b42a29299031d4d8386a716b",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "02437ef3026fa2ccbb9b63e8837a1854ae64a4cc01ec3e3b366a617e1ef467f5",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "F01": {
+    "file": "F01.md",
+    "receipt": "220f82312cf2426dcde1c32651f0bf55be7aa3a0389c3e4bd1f8802b7fb64a5c",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "d21dcd64287d775cbcd0464a9221249de62aa74df6fae833f8b3377cd7d94011",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "F02": {
+    "file": "F02.md",
+    "receipt": "c61e81883db507dd7c57692931e1bef17ea2b26e672fa84a5a845b5ef242122a",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "7354f9819f567d47399ca45e3a2b1b06f295ac7aceecc074e6544c8c4a9f5db4",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "F03": {
+    "file": "F03.md",
+    "receipt": "b1d768bace3a9299fee43746960ecea8ddc225ecec12dc97e7e226a3dd43e846",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "35ed99836eec111425757e9e755e126f518b67623075ba8246636729121bb8e0",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "F04": {
+    "file": "F04.md",
+    "receipt": "46eec994b659664c710c4c44c1defe0d588472fbe4701de5a02578c50a8e9b8c",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "17b2d79e18b9565337c272221f46a264e96bb1b9fa807ecc655f264b83385c26",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "F05": {
+    "file": "F05.md",
+    "receipt": "f27f2fdcf4008a66a3d8f10d27611e22276ca3456cb545edfc6491666a77a274",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "8934bbc2840c89a91d2974cec008856c98118e4792a00323c21b20660d7b6cb9",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "F06": {
+    "file": "F06.md",
+    "receipt": "02d26bf33470c7153edcb983d3ca8a4028222218c28be09a4fe4c991b8ac558c",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "21d3146af69f5f3ae6d6ba6296bed8f465ae7647f2a6e943b7f038c872ae467b",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "F07": {
+    "file": "F07.md",
+    "receipt": "ac014ed63988007f63b264d516de1522e251416fca4f816d908abd02f8fd253d",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "6c5cff49010b43059720affbd8c683d526d5a5d9994c284531341305bba8f188",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "F08": {
+    "file": "F08.md",
+    "receipt": "79ad1dd4798270d521f886f6ce060447521599c8ab94747549ac3a976c9ecf82",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "da714ebaf95299dd209fc7af1c137f1f9d53e4ebf2749b81eee8cd88499303a0",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "F09": {
+    "file": "F09.md",
+    "receipt": "bc87a8dc142cb667e100a5f08ebc3c84d8a86096ac1dac24cf9b7f0beb6fb0ab",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "d17e80af3c6eedf1f2cd4bc0caa6df127e779994903a3e792dacf53743959233",
+    "type": "AI",
+    "verdict": "accept"
+  },
+  "F10": {
+    "file": "F10.md",
+    "receipt": "d643a14657be082cfeb43a66278105bbd632b2f658c9629637c79c687e95db88",
+    "reviewer": "Google Antigravity (Gemini, Google DeepMind)",
+    "sha256": "8e955dd9b83095927e86dec3c6308623c6607388c23db5d21051482ef6161992",
+    "type": "AI",
+    "verdict": "accept"
+  }
+}

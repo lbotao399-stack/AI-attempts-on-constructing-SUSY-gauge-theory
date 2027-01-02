@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 import score
 
-BASE = "bf46735512cdf9006add96e01a032e548d3d587d"
+BASE = "3bb2a6dbb24a135afebacba0242efada119c80d9"
 MANUSCRIPT = "1b010c933d7fa42ac693b6f3fba27ff1a7b9e32564d811ba5f66e10c814fac24"
 NOVEMBER = ("https://github.com/yang-mills-group/OpenAI-informal-20261115/"
             "blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf#page=")

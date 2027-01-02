@@ -68,7 +68,7 @@ def catalog():
 def attachment(directory, name, pin):
     file = ROOT / directory / name
     require(name == Path(name).name and file.suffix == ".md"
-            and file.resolve().parent == ROOT / directory
+            and file.resolve().parent == (ROOT / directory).resolve()
             and file.is_file() and digest(file) == pin
             and file.read_text().strip(), f"invalid attachment: {name}")
     return file.read_text()

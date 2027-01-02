@@ -1,6 +1,6 @@
 # External source register
 
-The repository snapshot is `bf46735512cdf9006add96e01a032e548d3d587d`.
+The repository snapshot is `3bb2a6dbb24a135afebacba0242efada119c80d9`.
 The two identifiers beside each file are its Git blob and SHA-256.
 The following lines list the local use and link text. A citation
 may identify a comparison, a domain or a borrowed estimate.
@@ -48,7 +48,7 @@ ab4b42cc075d1904ab05d996cc6ac6ba8f2b0da133dad3515c774ccd03d1cb2d  checks/cycle.p
 8b11647eed6f578814579db4b73bed05f8bf724c0106810797573daf157efc23  checks/exchange.py
 ecf34f1d8775d1f81f1d95f6fc56ece4e05035cd1a42caa498a1fa5a8c781500  checks/extraction.py
 e332d43d52b4982a9d26c16804095bd74d80faab7344b78f9ab2d910bc552e69  checks/filter.py
-cf80b08dc572d73f76fc4d1eb6d06dc565a2cbbed456c161d5ac73dcd2fd963b  checks/finite.py
+d8bfd6c82cca3002c321798d22366849da690ae3fab7322fa330a3db05aa2691  checks/finite.py
 6aaa88f4574d9f1ac36abf796edb95549c5285cc0b95782a8421990e38dc52f6  checks/flux.py
 4c5eaf58650ff445d8ac093a039d5af208dab63572b7c3bb76b7782336c7f86f  checks/forces.py
 8b9856762c52197ced6ed525ad4225b78b78248564fb969b3115f2fa48446bff  checks/incidences.py
@@ -82,7 +82,7 @@ c510de5e6ce7703c17204a3dc020a611cadbe642adea6f797da3a713ccd503e8  checks/resolut
 4531806bb60c06f45cb7faaff7b7a827542c75436a254896e11404943c22cbce  checks/ring.py
 e80658d43509d63af35dedcfec891e5292340119a7f1fac50869b88b0c905e62  checks/running.py
 646e6e0968e186c1ac4e808c3d8ffb8c7e47e37c8ac81ad715c0ac715e5ae591  checks/screening.py
-67e119a506b9661c725b9bceeb6211cffdd9449bc633039f09efdce7254e860d  checks/sea.py
+fc6c6f86e7ec38c4f8a7e98534cd7710aca35d118b6eb5bb68f30d365ca3ace6  checks/sea.py
 d35ff2a9de80376f0b77dfb7ba87cd6aad1f74cff8dbc12c6fdf3f0d135ee2c0  checks/short.py
 258695aecaa6533067c3fec17e3cd292b28c35b29f0d3dc8989094e46e2918d6  checks/singlecone.py
 36ca689048b3886a7eedb3ffcdc99642c78bfb096818bcc2736f56c0e7158e13  checks/singlets.py
@@ -97,7 +97,7 @@ b9c42ad798b161c5a5a1924ded32dc042777e5f6a4d3962062a0d69944fd411e  checks/supercu
 e5249b9ccc50af86cbc7439b22ecafd11708335f0d308c7ccb224f94936c09a7  checks/tensor.py
 8b2fbaa082b4f1afc873ea7463230766acdb9c73e9e2c861600f327e858f5f5f  checks/test_score.py
 1e1c86a1acf111e3fdba5acec9a0fe222e3d5cfbf0996a05535502349b81c6cc  checks/tiles.py
-ef12379fa15ee82237381ffa198a570573c5004268d3f58a63a631bbb9d4ce6f  checks/transport.py
+152864b94ef3435a77c0fb4b49348a240d403a192bc17ae70f0ee7f709c8ad61  checks/transport.py
 457efcd04fecae0b35b2804273d5884c24df0536cedbd89c3c6998b7129c4988  checks/twist.py
 ff4ce8997382b62f73616de1c953a2fe498bb33d37cb9920a68de6cfc8ebb9f1  checks/twomarks.py
 2d43b3ccbece4987a3cc00fd35abf1486cb2f192587e79dd373deb02bda51dba  checks/variation.py
@@ -107,7 +107,7 @@ ff4ce8997382b62f73616de1c953a2fe498bb33d37cb9920a68de6cfc8ebb9f1  checks/twomark
 ## Repository files
 
 ```text
-dcac7fba2fd6c2604b7ca0bb5dc1e636f4fd5020 64f0925392a34cd3ab199f0b81a0d3bf7e89367f358789f6213652ce75a161fa n1/milestones/CONSTRUCTION_SCOPE_CURRENT.md
+d79cada9a1409e2d42535e854202810609a6499a 2b5f7f5de8e0e761af4f71b629a7f88383260c8345215c21ff1dc42f54014fcb n1/milestones/CONSTRUCTION_SCOPE_CURRENT.md
     join.md  the scope clarification
 9e1dfdac39a5b1a1a4a06d1c171c24ad33790848 16c1b23d740b37cd714be264438b2fef711e527dc898bbc24e8b5add763934e1 n1/milestones/overlap_spin_1_12.md
     finite.md  the spin prescription
@@ -116,7 +116,7 @@ dcac7fba2fd6c2604b7ca0bb5dc1e636f4fd5020 64f0925392a34cd3ab199f0b81a0d3bf7e89367
     charged.md  the restricted mass estimate
 4aeeae9f35c76b88922518fe5a64bddaed50feec 6ed0d5504ce570cbd5e111ba3c6f8f787c481d8652afd1f3083576851c5aa6df n1/research/actual_D01_2_corrected_positive_residual_revalidation_20261231/D01-2-final-four-clause-crosswalk.md
     residual.md  the four requested comparisons
-71fd536fd296ffe88142cbcff2cba110418a3f69 e0013e6f7568c97eaff4197c1cba7d23053073f881eddb7eb0a8a603dc556b16 n1/research/actual_E15_E16_threshold_dependency_audit_20261231/README.md
+8fc38d6aaa384d40fc63bb3d4c1df888ee701b3d 6280bcd4cbedadac634a7cefde6e4d0e18d49557636549865f714cf4a03484b7 n1/research/actual_E15_E16_threshold_dependency_audit_20261231/README.md
     join.md  threshold dependency
 72107f04f17ff38bf3628952aacf2b49576e2a60 9662e3467622dda18e14b4255295ef6be26abb67f5c54a00846fa31dee37e4e5 n1/research/actual_raw_repaired_common_frame_audit_20261231/actual-coupled-repair-frame-audit.md
     repair.md  December audit
@@ -900,7 +900,7 @@ d0e99f1c5621550f7243f046d5b6f62d062c31bf 46de3991a39b4fc88bced2efd73f99b9aaa17cb
     allocation.md  the degree condition §§1–4
 34a5280c8dd0e809cd45a65cf7f89ff23acee80f 76e2c6fd9560d5d69e33199bac855d6a414e425ccabf4ca03ab23cb0890a60e6 n1/research/overlap_adjoint_20261205/overlap_vacuum_energy_sign_dec25.md
     sign.md  the spatial balance §§4–5
-d87fb1310b7d3b671f2ba9de82f79f0a4be96c0a c8c7edafab72009936bcc734d9a8f188fb3be5e3db677e83ba1f89b62a0478ca n1/research/overlap_adjoint_20261205/overlap_vacuum_energy_zero_dec26.md
+9add3260ec356234e2830f08dcce1a0f779e7396 2975eaa3e5e767929f50e0f632006dcae9fb5bb70194ab97448f5c7ce499347c n1/research/overlap_adjoint_20261205/overlap_vacuum_energy_zero_dec26.md
     magnetic.md  the two-ensemble argument §§1–3
     periodic.md  the energy argument §4
     selection.md  the volume recursion §§5–7

@@ -1,8 +1,11 @@
 # One adjoint Majorana on SU(3)
 
 Task `su3-n1-overlap-20270101` under Li Botao's instruction, by OpenAI
-Codex (GPT-6). Branch `work/su3-n1-overlap-20270101`. The source is
-[main at bf467355](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/bf46735512cdf9006add96e01a032e548d3d587d).
+Codex (GPT-6), independently cross-audited and repaired on branch
+`work/su3-n1-overlap-verified-20270102`. The zero-score contract baseline is
+[main at bf467355](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/tree/bf46735512cdf9006add96e01a032e548d3d587d),
+with external repository citations verified against `main` at
+`3bb2a6dbb24a135afebacba0242efada119c80d9`.
 The related [SU(2) overlap discussion](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305)
 is background. This directory has its own assessment and changes no SU(2) grade.
 Start with [the assembly argument](proofs/join.md) and

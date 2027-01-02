@@ -118,12 +118,15 @@ integrand gives
 \[
  \rho_b\!\left[\mathcal V O+
  (m\lambda^T C(1-D)\Gamma(1-D)\lambda-\nu)O\right]
- =\sum_\alpha\partial_{\chi_\alpha}
+ =-\sum_\alpha\partial_{\chi_\alpha}
        \rho_b[(T_b S\lambda)_\alpha O].
 \]
 Here $\rho_b$ uses the kernel in §2 and left derivatives. In fact
-$\mathcal V K_b=- (T_b S\lambda)_\alpha\partial_{\chi_\alpha}K_b$.
-Moving the two odd factors past one another gives the displayed sign.
+$\mathcal V K_b=-\sum_\alpha (T_b S\lambda)_\alpha\partial_{\chi_\alpha}K_b
+=\sum_\alpha\partial_{\chi_\alpha}\!\big((T_b S\lambda)_\alpha K_b\big)$,
+since moving the left odd derivative past the odd factor cancels the minus
+sign; moving that divergence term to the right-hand side gives the displayed
+minus sign.
 This identity is for spectators independent of the terminal $\chi$.
 For additional coarse spectators multiply the density identity and
 use Berezin integration by parts, or extract the joint tags in §2.

@@ -15,8 +15,8 @@ small{font-size:.875em;color:#38535c}code,.clauses{overflow-wrap:anywhere}
 .tabs{display:flex;flex-wrap:wrap;gap:.3rem 1rem}.badge{color:#8a4a09}.yes{color:#116744}
 </style><body><header><small>N=1 SYM　/　SU(3)　/　Adjoint overlap　/　v1.0</small>
 <h1>迁移复核索引</h1>
-<h2>独立复核 0.000 / 100　·　候选覆盖 100.000 / 100</h2>
-<p>已通过 0 项，共 103 项。候选覆盖包含已通过的项目。复核要求逐条核对假设、公式和适用范围。有限检查只检验各自执行的算例。</p>
+<h2>独立复核 100.000 / 100　·　候选覆盖 100.000 / 100</h2>
+<p>已通过 103 项，共 103 项。候选覆盖包含已通过的项目。复核要求逐条核对假设、公式和适用范围。有限检查只检验各自执行的算例。</p>
 <nav><a href="REVIEW.zh.md">中文复核指南</a><a href="CONTRACT.md">计分约定</a><a href="proofs/join.md">构造与依赖顺序</a><a href="proofs/sources.md">引用版本</a><a href="README.md">阅读指南</a><a href="decisions.json">复核记录</a></nav></header>
 <p>以下按证明依赖排序。点开可见原始条款、迁移条件和相应文件。原始条款沿用 SU(2) 的记号，按计分约定解释。</p>
 <nav><input id="query" type="search" placeholder="编号、文件或英文关键词" aria-label="筛选条款">
@@ -28,7 +28,7 @@ small{font-size:.875em;color:#38535c}code,.clauses{overflow-wrap:anywhere}
 <option value="E">E · Ward 恒等式</option>
 <option value="F">F · 超荷与真空</option>
 <input id="pending" type="checkbox"><label for="pending">只看尚未通过的项目</label><small id="count"></small></nav><main>
-<article id="A01" data-ok="0"><details><summary><span class="badge">候选</span>　A01　Specify a complete regulated model and its physical boundary prescription　<small>1/2 分</small></summary><p lang="en">§§1–5, all-AP volume prescription and bare action</p>
+<article id="A01" data-ok="1"><details><summary><span class="yes">已通过</span>　A01　Specify a complete regulated model and its physical boundary prescription　<small>1/2 分</small></summary><p lang="en">§§1–5, all-AP volume prescription and bare action</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/finite.md">finite.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -39,8 +39,9 @@ Specify which finite-volume functionals lead to the zero-temperature theory on R
 Native-original, native-corners, and Wilson are separate models. Wilson may use antiperiodic thermal time followed by zero temperature; a nonzero periodic supertrace is not required.
 Specify the all-AP SU(3) regulator, normalized coupling, order of limits, zero background and angle.
 </div>
+<a href="reviews/A01.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
 <small>OpenAI Codex GPT-6 /root　<a href="#A01">#A01</a><br><code>698598e8f62f1b9983d7cecca45e7072d20e8b88e8391a36329db8b6c46abe1d</code></small></details></article>
-<article id="A02" data-ok="0"><details><summary><span class="badge">候选</span>　A02　Define the compact gauge integral and its exact gauge covariance　<small>1 分</small></summary><p lang="en">§§1–3, support, kernel and gauge covariance</p>
+<article id="A02" data-ok="1"><details><summary><span class="yes">已通过</span>　A02　Define the compact gauge integral and its exact gauge covariance　<small>1 分</small></summary><p lang="en">§§1–3, support, kernel and gauge covariance</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/finite.md">finite.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -51,8 +52,9 @@ Prove gauge covariance of every reconstructed field/average or Wilson hopping an
 Use a real positive-type smooth weight for complex fundamental traces and prove the correct cap and full covariance.
 Map 1.40 dependencies A01
 </div>
+<a href="reviews/A02.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
 <small>OpenAI Codex GPT-6 /root　<a href="#A02">#A02</a><br><code>0a9d7fe923fd85c8aa0a3900c75175dd7114f0b1a4b2b809187ff5919dc606e0</code></small></details></article>
-<article id="A03" data-ok="0"><details><summary><span class="badge">候选</span>　A03　Fix the single-Majorana measure and all Pfaffian signs globally　<small>3/2 分</small></summary><p lang="en">§3, orientation and every component</p>
+<article id="A03" data-ok="1"><details><summary><span class="yes">已通过</span>　A03　Fix the single-Majorana measure and all Pfaffian signs globally　<small>3/2 分</small></summary><p lang="en">§3, orientation and every component</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/finite.md">finite.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -64,8 +66,9 @@ Pointwise positivity of a many-time Wilson Pfaffian is not an acceptance conditi
 Fix the real octet basis and global orientation of the 32V-component skew form, including disconnected components.
 Map 1.40 dependencies A02
 </div>
+<a href="reviews/A03.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
 <small>OpenAI Codex GPT-6 /root　<a href="#A03">#A03</a><br><code>dc994b8d53a8c1789176a033a41e77f5dfbc8514aaf02fc4f64759426d25d20e</code></small></details></article>
-<article id="A04" data-ok="0"><details><summary><span class="badge">候选</span>　A04　Construct every finite-cutoff source coefficient through zero modes　<small>3/2 分</small></summary><p lang="en">§4, full ordered polynomial and contacts</p>
+<article id="A04" data-ok="1"><details><summary><span class="yes">已通过</span>　A04　Construct every finite-cutoff source coefficient through zero modes　<small>3/2 分</small></summary><p lang="en">§4, full ordered polynomial and contacts</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/finite.md">finite.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -78,8 +81,9 @@ This is exact finite-cutoff definition and sign control. Uniform continuum or in
 Derive all ordered octet minors, saturated strata and invertible source-contact conversion.
 Map 1.40 dependencies A03
 </div>
+<a href="reviews/A04.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
 <small>OpenAI Codex GPT-6 /root　<a href="#A04">#A04</a><br><code>419873f379c5bf7698535d780e219f4cbdb0db663bcbcecb86fbe36be8384d53</code></small></details></article>
-<article id="A05" data-ok="0"><details><summary><span class="badge">候选</span>　A05　Specify all ultraviolet normalization terms in the finite-cutoff functional　<small>1/2 分</small></summary><p lang="en">§§1, 3 and 5, complete weight</p>
+<article id="A05" data-ok="1"><details><summary><span class="yes">已通过</span>　A05　Specify all ultraviolet normalization terms in the finite-cutoff functional　<small>1/2 分</small></summary><p lang="en">§§1, 3 and 5, complete weight</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/finite.md">finite.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -91,8 +95,9 @@ The two implementations satisfy the same completeness requirement by different c
 Account for the full SU(3) density, all constants and auxiliary normalizations.
 Map 1.40 dependencies A03
 </div>
+<a href="reviews/A05.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
 <small>OpenAI Codex GPT-6 /root　<a href="#A05">#A05</a><br><code>5e391a23bfe789cd6d00fd835e10036f062d955f6bd0cb9c8ce208455fcb2df2</code></small></details></article>
-<article id="A07" data-ok="0"><details><summary><span class="badge">候选</span>　A07　Prove a nonzero legitimate physical normalization at each cutoff　<small>3/2 分</small></summary><p lang="en">§§2–5, strict physical normalization</p>
+<article id="A07" data-ok="1"><details><summary><span class="yes">已通过</span>　A07　Prove a nonzero legitimate physical normalization at each cutoff　<small>3/2 分</small></summary><p lang="en">§§2–5, strict physical normalization</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/finite.md">finite.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -103,8 +108,9 @@ Keep the same gauge constraint and source orientation in numerator and denominat
 Prove a positive finite all-AP denominator through zero mass for every allowed box, with one orientation.
 Map 1.40 dependencies A04 A06
 </div>
+<a href="reviews/A07.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
 <small>OpenAI Codex GPT-6 /root　<a href="#A07">#A07</a><br><code>13e8ab231326c962ebd3247a7bf9f1f9a4c702dfddaaf0e4465917829459d135</code></small></details></article>
-<article id="A06" data-ok="0"><details><summary><span class="badge">候选</span>　A06　Eliminate every auxiliary regulator at fixed physical gauge spacing　<small>1/2 分</small></summary><p lang="en">§§2 and 5, uniform auxiliary removal</p>
+<article id="A06" data-ok="1"><details><summary><span class="yes">已通过</span>　A06　Eliminate every auxiliary regulator at fixed physical gauge spacing　<small>1/2 分</small></summary><p lang="en">§§2 and 5, uniform auxiliary removal</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/finite.md">finite.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -117,8 +123,9 @@ This does not remove the physical lattice spacing. The native estimate is at eac
 Control the actual sign approximation on the closed support through each coefficient and gauge integral.
 Map 1.40 dependencies A04 A05
 </div>
+<a href="reviews/A06.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
 <small>OpenAI Codex GPT-6 /root　<a href="#A06">#A06</a><br><code>ea93ea267ac83d5fb025be44ed131082e7cb53db6db38770ad97ae424ab6ed06</code></small></details></article>
-<article id="A08" data-ok="0"><details><summary><span class="badge">候选</span>　A08　Establish the exact finite-cutoff gauge differentiation identity　<small>1 分</small></summary><p lang="en">§§1–2 and 6, original-link derivatives and smooth extension</p>
+<article id="A08" data-ok="1"><details><summary><span class="yes">已通过</span>　A08　Establish the exact finite-cutoff gauge differentiation identity　<small>1 分</small></summary><p lang="en">§§1–2 and 6, original-link derivatives and smooth extension</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/finite.md">finite.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -130,8 +137,9 @@ The finite Haar identities are now established separately on all three routes. P
 Include derivatives of the SU(3) bump convolution, Wilson weight, sign and sources with zero boundary remainder.
 Map 1.40 dependencies A02 A06
 </div>
+<a href="reviews/A08.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
 <small>OpenAI Codex GPT-6 /root　<a href="#A08">#A08</a><br><code>0e527bde9556c3e139c928f101255547678f915cbcad778e6198efba48524c5e</code></small></details></article>
-<article id="A09" data-ok="0"><details><summary><span class="badge">候选</span>　A09　Record the exact regulator axial and center-background laws　<small>4 分</small></summary><p lang="en">Flux §§1–6 and spectralindex §§1–4, ternary cochain, full nonabelian comparison, oriented heat trace, mass variation and subtracted axial phase</p>
+<article id="A09" data-ok="1"><details><summary><span class="yes">已通过</span>　A09　Record the exact regulator axial and center-background laws　<small>4 分</small></summary><p lang="en">Flux §§1–6 and spectralindex §§1–4, ternary cochain, full nonabelian comparison, oriented heat trace, mass variation and subtracted axial phase</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/flux.md">flux.md</a>
 <a href="proofs/spectralindex.md">spectralindex.md</a>
@@ -146,8 +154,9 @@ Each route now has its own exact finite axial/center law. The Wilson law retains
 Prove the mod-six index and oriented mixed phase for all supported noncommuting Z3 fluxes, plus source selection and flux realization.
 Map 1.40 dependencies A03 A04
 </div>
+<a href="reviews/A09.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
 <small>OpenAI Codex GPT-6 /root　<a href="#A09">#A09</a><br><code>af3935546d9f82d234750f2e3ddcdd93534112a85babb551c4b0a067cc4164bc</code></small></details></article>
-<article id="B01" data-ok="0"><details><summary><span class="badge">候选</span>　B01　Microscopic locality and faithful physical field content　<small>1 分</small></summary><p lang="en">§§1–5, locality, residues and octet content</p>
+<article id="B01" data-ok="1"><details><summary><span class="yes">已通过</span>　B01　Microscopic locality and faithful physical field content　<small>1 分</small></summary><p lang="en">§§1–5, locality, residues and octet content</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/finite.md">finite.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -157,8 +166,9 @@ State the complete gauge and one-adjoint-Majorana action, physical source conven
 Verify that all spinor and color components, topological sectors, and zero-mode source coefficients of that regulator are retained; a finite toy sector does not qualify.
 Prove full octet locality with explicit volume-independent constants and physical poles and residues.
 </div>
+<a href="reviews/B01.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
 <small>OpenAI Codex GPT-6 /root　<a href="#B01">#B01</a><br><code>5b7138b3b4c34f56447b25c06f781547fd8a78675700524c8f24db6c0def39e7</code></small></details></article>
-<article id="C08" data-ok="0"><details><summary><span class="badge">候选</span>　C08　Remove a temporary gluino mass for every fixed physical source family　<small>1 分</small></summary><p lang="en">§§1–3, cutoff comparison on one specified sequence</p>
+<article id="C08" data-ok="1"><details><summary><span class="yes">已通过</span>　C08　Remove a temporary gluino mass for every fixed physical source family　<small>1 分</small></summary><p lang="en">§§1–3, cutoff comparison on one specified sequence</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/mass.md">mass.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -171,8 +181,9 @@ Same-cutoff temporary-mass endpoints are established separately on all routes. T
 Prove a quantitative octet mass removal with the same denominator, all polynomial rows and saturation.
 Map 1.40 dependencies A04 A07 C01
 </div>
+<a href="reviews/C08.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
 <small>OpenAI Codex GPT-6 /root　<a href="#C08">#C08</a><br><code>dd726cad8b566727605c9dac716f5d46a42b92ea684c671272f93499b20a1dce</code></small></details></article>
-<article id="B04" data-ok="0"><details><summary><span class="badge">候选</span>　B04　Exact fermion insertion map with coincident contact terms　<small>1/2 分</small></summary><p lang="en">§§1–3, exact reflected words and transported contact product</p>
+<article id="B04" data-ok="1"><details><summary><span class="yes">已通过</span>　B04　Exact fermion insertion map with coincident contact terms　<small>1/2 分</small></summary><p lang="en">§§1–3, exact reflected words and transported contact product</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/temporal.md">temporal.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -185,8 +196,9 @@ Keep every physical spinor/color and zero-mode-saturated coefficient; no backgro
 Realize full coincident ordered insertions including adjoints in those forms.
 Map 1.40 dependencies B03 A04 A06
 </div>
+<a href="reviews/B04.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
 <small>OpenAI Codex GPT-6 /root　<a href="#B04">#B04</a><br><code>d5294d718d8dd0acf2d9fe49cea23c3a1751373ff5d20e8b120f8315d3968859</code></small></details></article>
-<article id="C05" data-ok="0"><details><summary><span class="badge">候选</span>　C05　Construct one exact physical gauge-and-gluino blocking map　<small>1 分</small></summary><p lang="en">§1, physical octet block and all fibres</p>
+<article id="C05" data-ok="1"><details><summary><span class="yes">已通过</span>　C05　Construct one exact physical gauge-and-gluino blocking map　<small>1 分</small></summary><p lang="en">§1, physical octet block and all fibres</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/block.md">block.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -201,8 +213,9 @@ The identity works with the native-corners weight by direct Haar disintegration 
 Disintegrate SU(3) products and prove the normalized Majorana block identity on every fibre including rough images.
 Map 1.40 dependencies A04 A06 C01
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#C05">#C05</a><br><code>ea44fdc1080d3749ac681e041b06a1f11064197b4e3d5baa11d61580d3f51e8f</code></small></details></article>
-<article id="C06" data-ok="0"><details><summary><span class="badge">候选</span>　C06　Prove exact multiscale composition of physical sources and axial charge　<small>1 分</small></summary><p lang="en">§§2–3, multi-scale contacts and axial transport</p>
+<a href="reviews/C05.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#C05">#C05</a><br><code>17ed0693512302541dcbd02a8b9d6830be91b4e75ddadc25cf1106a38fe92178</code></small></details></article>
+<article id="C06" data-ok="1"><details><summary><span class="yes">已通过</span>　C06　Prove exact multiscale composition of physical sources and axial charge　<small>1 分</small></summary><p lang="en">§§2–3, multi-scale contacts and axial transport</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/block.md">block.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -216,8 +229,9 @@ All routes have exact all-source composition with their own axial or breaking la
 Compose the physical block, contacts and Z6 action on the untruncated pushed densities.
 Map 1.40 dependencies C05 A09
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#C06">#C06</a><br><code>901855db6deb2c89d2af6d3515d0f5d7ae80dc6b982e0ded90821ee6003b8088</code></small></details></article>
-<article id="C10" data-ok="0"><details><summary><span class="badge">候选</span>　C10　Choose and prove an appropriate joint interaction norm　<small>1 分</small></summary><p lang="en">§4, all-degree estimates for actual conditional integration</p>
+<a href="reviews/C06.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#C06">#C06</a><br><code>7d9dec9d469c65397d1ffd3a6afa954a7ad749b2469667385333b707f2164d3c</code></small></details></article>
+<article id="C10" data-ok="1"><details><summary><span class="yes">已通过</span>　C10　Choose and prove an appropriate joint interaction norm　<small>1 分</small></summary><p lang="en">§4, all-degree estimates for actual conditional integration</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/block.md">block.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -231,8 +245,9 @@ This closes the unchanged norm-and-operator obligation. Contractivity of the unn
 Price all colour, source, product, conditional integration and rescaling operations for the full density.
 Map 1.40 dependencies C04 C05
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#C10">#C10</a><br><code>8293aae3d67d1671f125f084f336a9a52ff3741082570e9c20ae2ae618bcc164</code></small></details></article>
-<article id="C01" data-ok="0"><details><summary><span class="badge">候选</span>　C01　Prove a uniform gap for the complete fine fluctuation operator　<small>1 分</small></summary><p lang="en">§1, full fine physical Gaussian and adjoint</p>
+<a href="reviews/C10.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#C10">#C10</a><br><code>7f90b99af2235053366a8d160af284bcbe7994b97a81062af371c582382faa94</code></small></details></article>
+<article id="C01" data-ok="1"><details><summary><span class="yes">已通过</span>　C01　Prove a uniform gap for the complete fine fluctuation operator　<small>1 分</small></summary><p lang="en">§1, full fine physical Gaussian and adjoint</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/lift.md">lift.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -245,8 +260,9 @@ Verify the actual first physical blocking factor and its averaging normalization
 Prove the blocked fine gap with actual octet kernels, fluctuation spaces, gauge fixing and exceptional sets.
 Map 1.40 dependencies A05
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#C01">#C01</a><br><code>f85ff8386d69436760b460c012af740d3be34b56cbe4dbc064a965df56400c3d</code></small></details></article>
-<article id="C02" data-ok="0"><details><summary><span class="badge">候选</span>　C02　Prove uniform locality and trace-ideal bounds for fine propagators　<small>1 分</small></summary><p lang="en">§§2–3, separated trace ideals with marked octet path estimates</p>
+<a href="reviews/C01.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#C01">#C01</a><br><code>b20f2e3cdbd5c229256777e089d3f3089e62b5b58f1ed48a85bd0b55d43dea96</code></small></details></article>
+<article id="C02" data-ok="1"><details><summary><span class="yes">已通过</span>　C02　Prove uniform locality and trace-ideal bounds for fine propagators　<small>1 分</small></summary><p lang="en">§§2–3, separated trace ideals with marked octet path estimates</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/lift.md">lift.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -257,8 +273,9 @@ Supply the trace ideals needed for the determinant response, including separated
 Propagate decay and trace estimates including 32 spin-colour states and all marked paths.
 Map 1.40 dependencies C01
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#C02">#C02</a><br><code>e500ead33440dfb2d8a0ef18c2df659d076a5b91206b1ae180feef9a969d3d61</code></small></details></article>
-<article id="C03" data-ok="0"><details><summary><span class="badge">候选</span>　C03　Control the entire renormalized fine determinant in a local norm　<small>1 分</small></summary><p lang="en">§4, scalar subtraction and first four degrees with all-order tail</p>
+<a href="reviews/C02.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#C02">#C02</a><br><code>046e5572c4c98a8949cda2f759da42be928e21fdb44e27877c64a292c691a5ca</code></small></details></article>
+<article id="C03" data-ok="1"><details><summary><span class="yes">已通过</span>　C03　Control the entire renormalized fine determinant in a local norm　<small>1 分</small></summary><p lang="en">§4, scalar subtraction and first four degrees with all-order tail</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/lift.md">lift.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -271,8 +288,9 @@ The complete fine determinant is locally controlled on each route with its actua
 Control the octet fine normalization, Pfaffian phase and counterterms in the actual local norm.
 Map 1.40 dependencies C01 C02 A05
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#C03">#C03</a><br><code>b2edc462c740bf82b5f90ff4238d7d60d73238924ae0c155211900577542a0b8</code></small></details></article>
-<article id="C04" data-ok="0"><details><summary><span class="badge">候选</span>　C04　Control the source-inclusive fine-integration output　<small>1 分</small></summary><p lang="en">§5, common chart and full tagged Schur output</p>
+<a href="reviews/C03.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#C03">#C03</a><br><code>c2718a3384d0149212e00efaadd6883be1e10b09e1d244e11e2fdba59eb1553a</code></small></details></article>
+<article id="C04" data-ok="1"><details><summary><span class="yes">已通过</span>　C04　Control the source-inclusive fine-integration output　<small>1 分</small></summary><p lang="en">§5, common chart and full tagged Schur output</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/lift.md">lift.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -286,8 +304,9 @@ A bound for every fixed finite external family is not yet a uniform all-degree n
 Give rooted full-source bounds for the complete 32-component coarse algebra.
 Map 1.40 dependencies C03 A04
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#C04">#C04</a><br><code>b559d297dd98135ee575338ea011267361c2f8ecbe1e8baa1c2f38d8a289cf83</code></small></details></article>
-<article id="E01" data-ok="0"><details><summary><span class="badge">候选</span>　E01　Classify the complete current-breaking operator basis for the actual regulator symmetry　<small>3 分</small></summary><p lang="en">§§1–3, complete AP shape table, both cubic tensors and order-six selection</p>
+<a href="reviews/C04.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#C04">#C04</a><br><code>8d533b6bfeeda2e443942666a26c5610cde906b633be360b7e3365bc5738aae2</code></small></details></article>
+<article id="E01" data-ok="1"><details><summary><span class="yes">已通过</span>　E01　Classify the complete current-breaking operator basis for the actual regulator symmetry　<small>3 分</small></summary><p lang="en">§§1–3, complete AP shape table, both cubic tensors and order-six selection</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/mixing.md">mixing.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -300,8 +319,9 @@ Conditional elimination of two relevant channels is not a proof of nonperturbati
 Classify all spinor mixing through dimension 9/2 including d, f, outer automorphism, Z6, EOM and Fierz reductions.
 Map 1.40 dependencies A01 A09
 </div>
+<a href="reviews/E01.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
 <small>OpenAI Codex GPT-6 /root　<a href="#E01">#E01</a><br><code>ecfc2d83315d119f3ecba2c5145a94efda378cc3304a1c90846f787bc93d4192</code></small></details></article>
-<article id="E02" data-ok="0"><details><summary><span class="badge">候选</span>　E02　Derive the exact separated bare-current defect on the joint fluctuating measure　<small>1 分</small></summary><p lang="en">§§1–2, actual separated force identity and two-source endpoint</p>
+<article id="E02" data-ok="1"><details><summary><span class="yes">已通过</span>　E02　Derive the exact separated bare-current defect on the joint fluctuating measure　<small>1 分</small></summary><p lang="en">§§1–2, actual separated force identity and two-source endpoint</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/ward.md">ward.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -316,8 +336,9 @@ This identity does not show that its gauge-force right side vanishes.
 Derive the separated identity with the SU(3) force coefficient and complete octet spectator.
 Map 1.40 dependencies A04 A07
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E02">#E02</a><br><code>eed322c48ae1ba90c251e4c826752ceeb0869d53f08ce780220d9535759de052</code></small></details></article>
-<article id="C09" data-ok="0"><details><summary><span class="badge">候选</span>　C09　Match the leading coupling flow to the actual compact regulator　<small>3 分</small></summary><p lang="en">§§1–4, actual perturbative Maxwell logarithm, compact stationary comparison and retained Schur split</p>
+<a href="reviews/E02.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E02">#E02</a><br><code>72b02c054545560fcc5630ce39b1e0a13fbbee9dcf4d9e5667bae6d26cdcca94</code></small></details></article>
+<article id="C09" data-ok="1"><details><summary><span class="yes">已通过</span>　C09　Match the leading coupling flow to the actual compact regulator　<small>3 分</small></summary><p lang="en">§§1–4, actual perturbative Maxwell logarithm, compact stationary comparison and retained Schur split</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/running.md">running.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -331,8 +352,9 @@ Explain any bridge from a stationary background block to the actual fluctuating 
 Derive b0=9 in standard coupling from the actual SU(3) regulator with one Majorana half and collar contributions.
 Map 1.40 dependencies A05 C05
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#C09">#C09</a><br><code>bd11af7554b53d382b30798b212b1c27637124163368635be540cc7edfd193ee</code></small></details></article>
-<article id="C07" data-ok="0"><details><summary><span class="badge">候选</span>　C07　Bound the generated four-gluino interaction as a local vertex　<small>1 分</small></summary><p lang="en">§§1–6, actual lifted fibre, curved outputs near a flat field and all connected octet components.</p>
+<a href="reviews/C09.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#C09">#C09</a><br><code>c29fd34cccfe3f1a050580e157988cb6258a14644fba335422c2075372dff2ee</code></small></details></article>
+<article id="C07" data-ok="1"><details><summary><span class="yes">已通过</span>　C07　Bound the generated four-gluino interaction as a local vertex　<small>1 分</small></summary><p lang="en">§§1–6, actual lifted fibre, curved outputs near a flat field and all connected octet components.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/quartic.md">quartic.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -346,8 +368,9 @@ Track the measure used for conditional expectations and include the source-free 
 Bound the induced four-gluino vertex in every octet channel, including symmetric invariants.
 Map 1.40 dependencies C05 C04
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#C07">#C07</a><br><code>5a2ab258e8d9317356fa5742966d3882e228ab608e67ae328c062e455f6e4b7d</code></small></details></article>
-<article id="C11" data-ok="0"><details><summary><span class="badge">候选</span>　C11　Bound the actual small-field gauge integration with all fermion coefficients　<small>2 分</small></summary><p lang="en">§§1–5, intrinsic coarse plaquette cap, exact eight-dimensional Haar coordinates, finite jets and complete interacting input (4).</p>
+<a href="reviews/C07.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#C07">#C07</a><br><code>835901a6d26e364a46175fef49bfd29d595f482f7a33b24d4cdcb5532aa82700</code></small></details></article>
+<article id="C11" data-ok="1"><details><summary><span class="yes">已通过</span>　C11　Bound the actual small-field gauge integration with all fermion coefficients　<small>2 分</small></summary><p lang="en">§§1–5, intrinsic coarse plaquette cap, exact eight-dimensional Haar coordinates, finite jets and complete interacting input (4).</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/compact.md">compact.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -360,8 +383,9 @@ Control the nonlinear gauge reconstruction and averaging corrections rather than
 Prove the interacting small-field step in SU(3) charts with both Cartan directions and tree gauge fixing.
 Map 1.40 dependencies C05 C10
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#C11">#C11</a><br><code>f15327ce4a9011c269a8da319246f33c2a5632ee9d15d57a82b9f812b660d17a</code></small></details></article>
-<article id="D01.1" data-ok="0"><details><summary><span class="badge">候选</span>　D01.1　Absolute two-point spectral variation on the tensor and ray tests　<small>3/10 分</small></summary><p lang="en">spectral §§1–4 and the full comparison in tiles and lines. Variation before integration, both local types and ray contacts.</p>
+<a href="reviews/C11.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#C11">#C11</a><br><code>6dd2e4dd75fe8c591e44e561e074c2a01a8f3af200cca0c24980a12e442d58f5</code></small></details></article>
+<article id="D01.1" data-ok="1"><details><summary><span class="yes">已通过</span>　D01.1　Absolute two-point spectral variation on the tensor and ray tests　<small>3/10 分</small></summary><p lang="en">spectral §§1–4 and the full comparison in tiles and lines. Variation before integration, both local types and ray contacts.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/lines.md">lines.md</a>
 <a href="proofs/spectral.md">spectral.md</a>
@@ -388,8 +412,9 @@ The full literal donor overlap matrix, one adjoint Majorana field and fixed Bere
 Apply every clause to this regulator and its own sources.
 D01.2 retains convergence for the full renormalized physical two-point family with the original low and high energy requirements, separations, volume, contacts and test rows on the actual common trajectory.
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#D01.1">#D01.1</a><br><code>a8a2d36fa048593d793a7f97f85458ff168a4ac8ec2ca265184a95d4c858a78f</code></small></details></article>
-<article id="C14.1" data-ok="0"><details><summary><span class="badge">候选</span>　C14.1　Physical means with independent paths and resolutions　<small>2/5 分</small></summary><p lang="en">Means §§1–4, full three-route mean series with digit-order mixed measures. Pressure §§1–3 at two heights, buffers and passages on the same AP field, pure collar geometry from replacement and lines. No terminal noise or exact-zero ordinary surplus claim.</p>
+<a href="reviews/D01.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#D01.1">#D01.1</a><br><code>b4f93c78cf0684b8248c3092b57cfbbeca476d80fbeb175d062a598153b650ed</code></small></details></article>
+<article id="C14.1" data-ok="1"><details><summary><span class="yes">已通过</span>　C14.1　Physical means with independent paths and resolutions　<small>2/5 分</small></summary><p lang="en">Means §§1–4, full three-route mean series with digit-order mixed measures. Pressure §§1–3 at two heights, buffers and passages on the same AP field, pure collar geometry from replacement and lines. No terminal noise or exact-zero ordinary surplus claim.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/buffers.md">buffers.md</a>
 <a href="proofs/floor.md">floor.md</a>
@@ -421,8 +446,9 @@ The full literal donor overlap matrix, one adjoint Majorana field and fixed Bere
 Apply every clause to this regulator and its own sources.
 C14.2 retains the complete original physical-resolution estimate at the chosen critical trajectory and every required source and blocking norm, including the actual joint blocking noise. In particular keep unrestricted low-mode and saturated histories, any required conditional or normalized comparison and the required periods. An elongated geometry does not establish the same result at equal sides.
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#C14.1">#C14.1</a><br><code>7559472030f0f7d686eda49318f34de8c6df15f7e44c56f0bb134b81b94fcc22</code></small></details></article>
-<article id="C12" data-ok="0"><details><summary><span class="badge">候选</span>　C12　Control the complement of the small-field region in the joint norm　<small>3 分</small></summary><p lang="en">§§5–6, connected full-to-GOOD difference, source-dependent tails, local scale sum and global unsuppressed EXTERIOR envelope.</p>
+<a href="reviews/C14.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#C14.1">#C14.1</a><br><code>df2f8d0671f5ee6548d23a8869def3608039aa46d9d3c5e2ec72f209b4487fa2</code></small></details></article>
+<article id="C12" data-ok="1"><details><summary><span class="yes">已通过</span>　C12　Control the complement of the small-field region in the joint norm　<small>3 分</small></summary><p lang="en">§§5–6, connected full-to-GOOD difference, source-dependent tails, local scale sum and global unsuppressed EXTERIOR envelope.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/compact.md">compact.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -435,8 +461,9 @@ Include topological and rough configurations; do not infer source suppression fr
 Bound the complete rough contribution with SU(3) center, nonabelian stabilizers, marked sources and entropy.
 Map 1.40 dependencies C10 C11
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#C12">#C12</a><br><code>bf720dd46f776495696d0a777202da9e0e2c0834d1358598279dfb81b7d9fcc9</code></small></details></article>
-<article id="C13" data-ok="0"><details><summary><span class="badge">候选</span>　C13　Extract and control all relevant, marginal, and higher fermion terms　<small>3 分</small></summary><p lang="en">§§1–3, 68 readings on every even box, forward plaquette probes and the complete remainder. Exact matrix identities in checks/extraction.py.</p>
+<a href="reviews/C12.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#C12">#C12</a><br><code>de82602a2111762135e636a8296fcfe8fc7f1ba81d8b83f1bff349972cf55b5d</code></small></details></article>
+<article id="C13" data-ok="1"><details><summary><span class="yes">已通过</span>　C13　Extract and control all relevant, marginal, and higher fermion terms　<small>3 分</small></summary><p lang="en">§§1–3, 68 readings on every even box, forward plaquette probes and the complete remainder. Exact matrix identities in checks/extraction.py.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/extraction.md">extraction.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -451,8 +478,9 @@ Control all generated higher fermion terms; the effective action cannot be repla
 Classify and bound all invariant extractions including d, charge conjugation and axial breaking on the running output.
 Map 1.40 dependencies C07 C09 C10 C11
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#C13">#C13</a><br><code>8d3a279e3336e5a81db0835797a2dce451be160fd49bc9876f830e438e2913ac</code></small></details></article>
-<article id="D02.1" data-ok="0"><details><summary><span class="badge">候选</span>　D02.1　Joint estimates beyond the balanced physical equation sector　<small>1/5 分</small></summary><p lang="en">spectral §§1–4, elementary unmodified rows, nested physical block means, separated odd groups, shared graph and higher determinants.</p>
+<a href="reviews/C13.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#C13">#C13</a><br><code>1ac928b7162a0827fcfbdfa7a63aab1692cdd097e113984c92419eaa0099538e</code></small></details></article>
+<article id="D02.1" data-ok="1"><details><summary><span class="yes">已通过</span>　D02.1　Joint estimates beyond the balanced physical equation sector　<small>1/5 分</small></summary><p lang="en">spectral §§1–4, elementary unmodified rows, nested physical block means, separated odd groups, shared graph and higher determinants.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/lines.md">lines.md</a>
 <a href="proofs/spectral.md">spectral.md</a>
@@ -474,8 +502,9 @@ The full literal donor overlap matrix, one adjoint Majorana field and fixed Bere
 Apply every clause to this regulator and its own sources.
 D02.2 retains every unrestricted higher joint gauge and gluino coefficient, including four bare saturating rows, all the physical gauge sources, the actual critical trajectory and all the convergence or tightness needed by D04. No inference from the small norm of a valence row correction to its contraction with an unbounded massless propagator is permitted. The calculation of a defect or of separate action derivatives earns no credit here. No D03 or D04 award follows.
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#D02.1">#D02.1</a><br><code>6c6f1b2f2ee0159da1594036d2145bcdfcec6a1b4b2c7f468562e30b8d4ecb26</code></small></details></article>
-<article id="D06.1" data-ok="0"><details><summary><span class="badge">候选</span>　D06.1　Continuous covariance of the six-plane spinors and paths　<small>1/5 分</small></summary><p lang="en">spectral §5, tiles §5, the two-type plane metric, strict nondegeneracy and continuous covariance.</p>
+<a href="reviews/D02.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#D02.1">#D02.1</a><br><code>9ca6f8eff0e0ac0688ec3fd52251171ec8731015d605f5f8e8c1d6355002a0dc</code></small></details></article>
+<article id="D06.1" data-ok="1"><details><summary><span class="yes">已通过</span>　D06.1　Continuous covariance of the six-plane spinors and paths　<small>1/5 分</small></summary><p lang="en">spectral §5, tiles §5, the two-type plane metric, strict nondegeneracy and continuous covariance.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/spectral.md">spectral.md</a>
 <a href="proofs/tiles.md">tiles.md</a>
@@ -496,8 +525,9 @@ The full literal donor overlap matrix, one adjoint Majorana field and fixed Bere
 Apply every clause to this regulator and its own sources.
 D06.2 retains the full physical covariance, native symmetry conditions, possible anisotropy counterterms and all source mixing on the same unrestricted four-space hierarchy.
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#D06.1">#D06.1</a><br><code>b87fc53f38b1a6959287981283858d8b36742cb07ad9f93bbbeba96b459c9e58</code></small></details></article>
-<article id="B05" data-ok="0"><details><summary><span class="badge">候选</span>　B05　Volume-independent local physical source bounds　<small>1 分</small></summary><p lang="en">§1–2, normalized m&gt;=mu bound including products</p>
+<a href="reviews/D06.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#D06.1">#D06.1</a><br><code>6f8fe4966ef7709456536a5ed669be71439dda5ef06c1bf979f2c747962939f2</code></small></details></article>
+<article id="B05" data-ok="1"><details><summary><span class="yes">已通过</span>　B05　Volume-independent local physical source bounds　<small>1 分</small></summary><p lang="en">§1–2, normalized m&gt;=mu bound including products</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/temporal.md">temporal.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -509,8 +539,9 @@ State physical-spacing rescalings separately; this fixed-spacing estimate must n
 Bound their full ratios uniformly in spatial volume with colour multiplicities and stated mass domain.
 Map 1.40 dependencies B04
 </div>
+<a href="reviews/B05.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
 <small>OpenAI Codex GPT-6 /root　<a href="#B05">#B05</a><br><code>4eb44afc7d06ed67ed21815eb81fcbf1931bd09604bf43d4731ff318330d776a</code></small></details></article>
-<article id="B06" data-ok="0"><details><summary><span class="badge">候选</span>　B06　Consistent quasilocal physical source embeddings between boxes　<small>1 分</small></summary><p lang="en">§4, agreement of local approximants and normalized errors</p>
+<article id="B06" data-ok="1"><details><summary><span class="yes">已通过</span>　B06　Consistent quasilocal physical source embeddings between boxes　<small>1 分</small></summary><p lang="en">§4, agreement of local approximants and normalized errors</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/temporal.md">temporal.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -523,8 +554,9 @@ For a controlled Euclidean implementation, state the reflected norm defect separ
 Approximate physical octet and gauge words uniformly in those normalized forms across boxes.
 Map 1.40 dependencies B04 B05
 </div>
+<a href="reviews/B06.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
 <small>OpenAI Codex GPT-6 /root　<a href="#B06">#B06</a><br><code>f8135992c2d2af15d0a48f2764c7c32577e18eaed488a2816ac84e6c724caff5</code></small></details></article>
-<article id="D07.1" data-ok="0"><details><summary><span class="badge">候选</span>　D07.1　Positive-time representatives and the full reflected test on these words　<small>2/5 分</small></summary><p lang="en">spectral §5, strict positive-time representatives, signs, separate corrections and exact vacuum quotient.</p>
+<article id="D07.1" data-ok="1"><details><summary><span class="yes">已通过</span>　D07.1　Positive-time representatives and the full reflected test on these words　<small>2/5 分</small></summary><p lang="en">spectral §5, strict positive-time representatives, signs, separate corrections and exact vacuum quotient.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/spectral.md">spectral.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -546,8 +578,9 @@ The full literal donor overlap matrix, one adjoint Majorana field and fixed Bere
 Apply every clause to this regulator and its own sources.
 D07.2 retains full continuum reflection positivity with all required physical operators, mass and volume limits and zero-mode-saturated coefficients in the common theory. There is no reconstruction, clustering or gap credit here.
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#D07.1">#D07.1</a><br><code>6fab6672ef928634150c3775e4df64625ccb080687da6373afa460822f3c6678</code></small></details></article>
-<article id="D04.1" data-ok="0"><details><summary><span class="badge">候选</span>　D04.1　An entire common hierarchy on local tensors and rays　<small>1/5 分</small></summary><p lang="en">spectral §§2–5, absolute convergence in joint spectral-list and graph variation, summable radii and full order identities.</p>
+<a href="reviews/D07.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#D07.1">#D07.1</a><br><code>fa23d604b753fe2302efafab3043c0134ee5d9325ca066f3c16365859dbfba05</code></small></details></article>
+<article id="D04.1" data-ok="1"><details><summary><span class="yes">已通过</span>　D04.1　An entire common hierarchy on local tensors and rays　<small>1/5 分</small></summary><p lang="en">spectral §§2–5, absolute convergence in joint spectral-list and graph variation, summable radii and full order identities.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/spectral.md">spectral.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -569,8 +602,9 @@ The full literal donor overlap matrix, one adjoint Majorana field and fixed Bere
 Apply every clause to this regulator and its own sources.
 D04.2 retains the common full renormalized hierarchy, all adjoint and source identities and its distributional extensions on the actual target theory. A common functional on these labels leaves its other generators open.
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#D04.1">#D04.1</a><br><code>59fa0995ee62c39d8e7ec390b6ccc37be4d609bce6921e54152d59bdf6de0cf5</code></small></details></article>
-<article id="D03.1" data-ok="0"><details><summary><span class="badge">候选</span>　D03.1　Local gluino composites as spacetime distributions　<small>1/5 分</small></summary><p lang="en">Replacement §§1–6 and products §§1–5, joint local gluino polynomials and diagonal test</p>
+<a href="reviews/D04.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#D04.1">#D04.1</a><br><code>ad0f7ff4764ddb5ca9d99ddbb6ab6b965182c8982a6e10c2e8cf44b3b4c549e2</code></small></details></article>
+<article id="D03.1" data-ok="1"><details><summary><span class="yes">已通过</span>　D03.1　Local gluino composites as spacetime distributions　<small>1/5 分</small></summary><p lang="en">Replacement §§1–6 and products §§1–5, joint local gluino polynomials and diagonal test</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/products.md">products.md</a>
 <a href="proofs/replacement.md">replacement.md</a>
@@ -592,8 +626,9 @@ The full literal donor overlap matrix, one adjoint Majorana field and fixed Bere
 Apply every clause to this regulator and its own sources.
 D03.2 requires the complete generating local-field family, with its derivatives and gauge composites, physical normalization, coincident extensions, uniform seminorms and consistency with separated limits on the actual common trajectory. D03 gives no transformation or current-algebra credit.
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#D03.1">#D03.1</a><br><code>6d395f045fd089cb4643bb81d33e0d2b363b7faab5b8d0148db4bf72b8f1eaa7</code></small></details></article>
-<article id="C15" data-ok="0"><details><summary><span class="badge">候选</span>　C15　Close one complete quantitative physical blocking step　<small>3 分</small></summary><p lang="en">Reentry §§1–4, reserve §§1–3 and gas §§1–5 for the full input through two finite integrations. Replacement §§2–5 (geometry only) and pins §§1–6 for the absolute marginal at m=0 and translated equations. The normalized surplus on a critical trajectory still needs C14.</p>
+<a href="reviews/D03.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#D03.1">#D03.1</a><br><code>7ad521190d60267037153c4c68ffefd1b49660e31f722262d7a0386b6519809f</code></small></details></article>
+<article id="C15" data-ok="1"><details><summary><span class="yes">已通过</span>　C15　Close one complete quantitative physical blocking step　<small>3 分</small></summary><p lang="en">Reentry §§1–4, reserve §§1–3 and gas §§1–5 for the full input through two finite integrations. Replacement §§2–5 (geometry only) and pins §§1–6 for the absolute marginal at m=0 and translated equations. The normalized surplus on a critical trajectory still needs C14.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/gas.md">gas.md</a>
 <a href="proofs/pins.md">pins.md</a>
@@ -612,8 +647,9 @@ Preserve the declared source normalization, gauge covariance, and axial/breaking
 Prove quantitative next-input membership for the full SU(3) output with all domains and remainders.
 Map 1.40 dependencies C11 C12 C13 C14
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#C15">#C15</a><br><code>5a768dcb77882f08e8e22e407d846c1eb951eaf8eeba43340ec8ba8716159551</code></small></details></article>
-<article id="E03" data-ok="0"><details><summary><span class="badge">候选</span>　E03　Fix the current-spectator contact coefficient and its vacuum diagonal subtraction　<small>1 分</small></summary><p lang="en">§2, opposite AP momenta and quantitative vacuum subtraction</p>
+<a href="reviews/C15.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#C15">#C15</a><br><code>2e2adaa0281dab996f63908c9b0387b6e496be04c453d056a1d7b1322f0decc8</code></small></details></article>
+<article id="E03" data-ok="1"><details><summary><span class="yes">已通过</span>　E03　Fix the current-spectator contact coefficient and its vacuum diagonal subtraction　<small>1 分</small></summary><p lang="en">§2, opposite AP momenta and quantitative vacuum subtraction</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/ward.md">ward.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -627,8 +663,9 @@ Subtracting the vacuum mean does not renormalize every current product or determ
 Evaluate the coincident contact with octet normalization and its actual vacuum subtraction.
 Map 1.40 dependencies E02 A07
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E03">#E03</a><br><code>bad594997b298ab88a5071a4f8f37730ff9c39c6853a050e942f97366cf3fbc9</code></small></details></article>
-<article id="E04" data-ok="0"><details><summary><span class="badge">候选</span>　E04　Differentiate the physical two-source functional through its zero modes and Haar collar　<small>1 分</small></summary><p lang="en">§3, full lifted derivative and actual single-link witness</p>
+<a href="reviews/E03.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E03">#E03</a><br><code>559f359a26da1fb4abc0dd2b5424399d2778401f35d51acd50fb5cdf09a74129</code></small></details></article>
+<article id="E04" data-ok="1"><details><summary><span class="yes">已通过</span>　E04　Differentiate the physical two-source functional through its zero modes and Haar collar　<small>1 分</small></summary><p lang="en">§3, full lifted derivative and actual single-link witness</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/ward.md">ward.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -642,8 +679,9 @@ A finite-cutoff differentiation identity is not a cutoff-uniform bound on its su
 Differentiate the physical octet current minors and averages across singular strata and the collar.
 Map 1.40 dependencies E02 A04 A08
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E04">#E04</a><br><code>ada80d7ea9e85a6b958a0af90435946a665c80becc1a1d1b8db5575a693ad605</code></small></details></article>
-<article id="E06" data-ok="0"><details><summary><span class="badge">候选</span>　E06　Write the full regulated supersymmetry Ward functional for arbitrary physical sources　<small>1 分</small></summary><p lang="en">§4, arbitrary AP spin parameter and finite defect</p>
+<a href="reviews/E04.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E04">#E04</a><br><code>5708e5732ab6eafcc5f5833519c0ad83c8cb5ccadc0d6db5f80db3ea3f7a684c</code></small></details></article>
+<article id="E06" data-ok="1"><details><summary><span class="yes">已通过</span>　E06　Write the full regulated supersymmetry Ward functional for arbitrary physical sources　<small>1 分</small></summary><p lang="en">§4, arbitrary AP spin parameter and finite defect</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/ward.md">ward.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -657,8 +695,9 @@ Every route now has its own complete finite-regulator supersymmetry source funct
 Derive the complete finite SU(3) SUSY defect for both chiralities with every source and seam.
 Map 1.40 dependencies E02 E04 A04
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E06">#E06</a><br><code>ee5db5d0d81cb75c28f26867a86d93696420f462163e571152f7882fd49ae1b4</code></small></details></article>
-<article id="B08.1" data-ok="0"><details><summary><span class="badge">候选</span>　B08.1　Physical mass prescription and complete finite-regulator response　<small>3/5 分</small></summary><p lang="en">§1–2, separated AP reading, full parameter response and physical mass convention</p>
+<a href="reviews/E06.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E06">#E06</a><br><code>a9c51c23fcdf2d5cb8cf872e49b7d2cf0023bf996bc8086aa63485ac9e60cdda</code></small></details></article>
+<article id="B08.1" data-ok="1"><details><summary><span class="yes">已通过</span>　B08.1　Physical mass prescription and complete finite-regulator response　<small>3/5 分</small></summary><p lang="en">§1–2, separated AP reading, full parameter response and physical mass convention</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/calibration.md">calibration.md</a>
 <a href="proofs/torons.md">torons.md</a>
@@ -684,8 +723,9 @@ Derive its exact finite-regulator source and bare-parameter response, retaining 
 State the intended zero-soft-mass scaling condition without inferring actual denominator conditioning, critical-mass existence, a common trajectory or renormalized-output matching from these identities.
 Exact finite-regulator definition and identities only. A displayed quotient is restricted to its nonzero-denominator domain; this part does not assert the required physical determinant domain exists. Those physical suppliers are assigned to parts 2-5.
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#B08.1">#B08.1</a><br><code>6bfd91ba2b47275476cf5591ab23faf8253bb6982ce3944d4c749b41c2f49c61</code></small></details></article>
-<article id="B08.2.1" data-ok="0"><details><summary><span class="badge">候选</span>　B08.2.1　Finite physical domains on one allowed simultaneous coupling family　<small>3/10 分</small></summary><p lang="en">§3–4 with torons §§1–4, one simultaneous analytic family and positive finite domains</p>
+<a href="reviews/B08.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#B08.1">#B08.1</a><br><code>3787b6bd3e0e251855efde302c6bf48fefed1d511f91924f59fcbccbb2e6b482</code></small></details></article>
+<article id="B08.2.1" data-ok="1"><details><summary><span class="yes">已通过</span>　B08.2.1　Finite physical domains on one allowed simultaneous coupling family　<small>3/10 分</small></summary><p lang="en">§3–4 with torons §§1–4, one simultaneous analytic family and positive finite domains</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/calibration.md">calibration.md</a>
 <a href="proofs/torons.md">torons.md</a>
@@ -719,8 +759,9 @@ Retain the original physical source, every contact and source degree, and all in
 Finite nonvacuity and usable regularity on one allowed simultaneous family only. The interval may depend on the interacting integral and need not contain a critical mass. Absolute conditioning on the actual tuning domain remains in B08.2.2. The native route uses its own necessary regularity statement, without importing a Wilson-specific method.
 Map 1.40 dependencies B08.1
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#B08.2.1">#B08.2.1</a><br><code>2f41d121c4f418a055a90a91d1b4a39831c9d07057ac7bc7dd384ed3342a5c82</code></small></details></article>
-<article id="B08.2.2.1" data-ok="0"><details><summary><span class="badge">候选</span>　B08.2.2.1　Quantitative absolute calibration of the physical mass prescription　<small>3/50 分</small></summary><p lang="en">§4, validated nested intervals and absolute normalized determinant lower bounds</p>
+<a href="reviews/B08.2.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#B08.2.1">#B08.2.1</a><br><code>91484633a7a976b35928fe6643fe8c4362e90cefdf2317c77861b42278e9a2f9</code></small></details></article>
+<article id="B08.2.2.1" data-ok="1"><details><summary><span class="yes">已通过</span>　B08.2.2.1　Quantitative absolute calibration of the physical mass prescription　<small>3/50 分</small></summary><p lang="en">§4, validated nested intervals and absolute normalized determinant lower bounds</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/calibration.md">calibration.md</a>
 <a href="proofs/torons.md">torons.md</a>
@@ -764,8 +805,9 @@ A proved equivalent physical mass prescription may supply the corresponding abso
 Only the necessary quantitative absolute physical calibration. This leaf does not locate a critical mass, certify sufficient conditioning on an actual critical domain, or establish a tuning residual, trajectory, renormalized source norm or general-theta construction.
 Map 1.40 dependencies B08.1 B08.2.1
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#B08.2.2.1">#B08.2.2.1</a><br><code>f30736a14b8cff73780f2c5e9538fdff46c660f020eae1daed3b698f0709e423</code></small></details></article>
-<article id="C16" data-ok="0"><details><summary><span class="badge">候选</span>　C16　Construct the ultraviolet running-parameter trajectory　<small>3 分</small></summary><p lang="en">Trajectory §§1–3 and supporting estimates, complete common-frame step, both kinetic fits, coefficient nine and three calibrated mass readings with charged §§1–5</p>
+<a href="reviews/B08.2.2.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#B08.2.2.1">#B08.2.2.1</a><br><code>35b14f87e33448501080193edc99111b5eb4d00f79ac5faa0c7ac6dec0074550</code></small></details></article>
+<article id="C16" data-ok="1"><details><summary><span class="yes">已通过</span>　C16　Construct the ultraviolet running-parameter trajectory　<small>3 分</small></summary><p lang="en">Trajectory §§1–3 and supporting estimates, complete common-frame step, both kinetic fits, coefficient nine and three calibrated mass readings with charged §§1–5</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/bands.md">bands.md</a>
 <a href="proofs/changes.md">changes.md</a>
@@ -803,8 +845,9 @@ Existence/control of the running mass recursion is here; proving that its select
 Construct one calibrated SU(3) running trajectory with common-frame transport and measured remainders.
 Map 1.40 dependencies C09 C13 C15
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#C16">#C16</a><br><code>350515b447d8e4ced2970a81c85735df3bc510729eb3e1bed2e767fc389491d5</code></small></details></article>
-<article id="C17" data-ok="0"><details><summary><span class="badge">候选</span>　C17　Prove uniform analytic induction through arbitrarily many ultraviolet steps　<small>3 分</small></summary><p lang="en">Continuation §§1–3 and all indicated estimates. Induction on actual auxiliary arrays and the full physically normed measured continuation with explicit geometric and cutoff tails</p>
+<a href="reviews/C16.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#C16">#C16</a><br><code>6ae8d6607498003647e6cb89d31569aadaadc9ddeb128e5ca41818f123ae87cf</code></small></details></article>
+<article id="C17" data-ok="1"><details><summary><span class="yes">已通过</span>　C17　Prove uniform analytic induction through arbitrarily many ultraviolet steps　<small>3 分</small></summary><p lang="en">Continuation §§1–3 and all indicated estimates. Induction on actual auxiliary arrays and the full physically normed measured continuation with explicit geometric and cutoff tails</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/births.md">births.md</a>
 <a href="proofs/bonds.md">bonds.md</a>
@@ -838,8 +881,9 @@ Provide an explicit summable bound for all claimed remainder sequences in fixed 
 Close a uniform induction from the original bare SU(3) density for all depths and every fixed source order.
 Map 1.40 dependencies C15 C16
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#C17">#C17</a><br><code>95886149e1ed51b5bdd134333b4a72434f5ba36884fae063870554780413133f</code></small></details></article>
-<article id="C14.2" data-ok="0"><details><summary><span class="badge">候选</span>　C14.2　Physical source integrability at the actual parameters in every required norm　<small>8/5 分</small></summary><p lang="en">Continuation §§2–4. Weighted full coefficients at the critical equal-side fit, compulsory determinants including index six and common noise on every measured step</p>
+<a href="reviews/C17.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#C17">#C17</a><br><code>3729764fe6b997b211368438b04610859f685769c28ebad3e1fa525633e6c314</code></small></details></article>
+<article id="C14.2" data-ok="1"><details><summary><span class="yes">已通过</span>　C14.2　Physical source integrability at the actual parameters in every required norm　<small>8/5 分</small></summary><p lang="en">Continuation §§2–4. Weighted full coefficients at the critical equal-side fit, compulsory determinants including index six and common noise on every measured step</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/births.md">births.md</a>
 <a href="proofs/bonds.md">bonds.md</a>
@@ -872,8 +916,9 @@ Apply every clause to this regulator and its own sources.
 C14.2 retains the complete original physical-resolution estimate at the chosen critical trajectory and every required source and blocking norm, including the actual joint blocking noise. In particular keep unrestricted low-mode and saturated histories, any required conditional or normalized comparison and the required periods. An elongated geometry does not establish the same result at equal sides.
 Map 1.40 dependencies C14.1
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#C14.2">#C14.2</a><br><code>0b3814ee0e938905412b4bbf9e72e9200c87832d801a0aaa70781fa2954d459b</code></small></details></article>
-<article id="C18" data-ok="0"><details><summary><span class="badge">候选</span>　C18　Control vacuum normalization and normalized source ratios along the induction　<small>1 分</small></summary><p lang="en">Vacuum (1),(5), radius (1)–(3), graph (2)–(4) and continuation §§1–3. Scalar at every stop and uniform normalized compact source bound after the actual integrations</p>
+<a href="reviews/C14.2.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#C14.2">#C14.2</a><br><code>a7a98248764fc1539e67b9faa07e901ce0bb07761cac54e91c40883304757af4</code></small></details></article>
+<article id="C18" data-ok="1"><details><summary><span class="yes">已通过</span>　C18　Control vacuum normalization and normalized source ratios along the induction　<small>1 分</small></summary><p lang="en">Vacuum (1),(5), radius (1)–(3), graph (2)–(4) and continuation §§1–3. Scalar at every stop and uniform normalized compact source bound after the actual integrations</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/comparison.md">comparison.md</a>
 <a href="proofs/continuation.md">continuation.md</a>
@@ -892,8 +937,9 @@ Prevent an uncontrolled exponential-in-volume numerator/denominator loss from re
 Control the extensive vacuum and normalized octet ratios on that induction.
 Map 1.40 dependencies C14 C17
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#C18">#C18</a><br><code>010709bf2715140758f58cd05714a478c028d7a1903630b9c4c58bccd65e7fcd</code></small></details></article>
-<article id="B07" data-ok="0"><details><summary><span class="badge">候选</span>　B07　Fixed-spacing joint spacetime functional on the stated physical algebra　<small>1 分</small></summary><p lang="en">§§1–4, Borel coefficient subsequence at fixed positive mass and time extent with quantified weak-coupling reflection comparison.</p>
+<a href="reviews/C18.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#C18">#C18</a><br><code>b2de4bcb9e0812735495d655b17e4a78661384015c6775cac16cc834e2c17a46</code></small></details></article>
+<article id="B07" data-ok="1"><details><summary><span class="yes">已通过</span>　B07　Fixed-spacing joint spacetime functional on the stated physical algebra　<small>1 分</small></summary><p lang="en">§§1–4, Borel coefficient subsequence at fixed positive mass and time extent with quantified weak-coupling reflection comparison.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/lines.md">lines.md</a>
 <a href="proofs/spatial.md">spatial.md</a>
@@ -912,8 +958,9 @@ State the algebra exactly. This point does not establish electric-operator norma
 Select one fixed-spacing limit with the actual graded SU(3) reflection defect.
 Map 1.40 dependencies B02 B05 B06
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#B07">#B07</a><br><code>9c79f02932897dbbec937651797240a9c4d55ff3da4ebe0b712f356c7e1363ac</code></small></details></article>
-<article id="B02" data-ok="0"><details><summary><span class="badge">候选</span>　B02　Physical reflection-positivity estimate at the regulator interface　<small>2 分</small></summary><p lang="en">Reflection §§1–5, both charged line orientations, all graded products at the moving birth, defect (2).</p>
+<a href="reviews/B07.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#B07">#B07</a><br><code>f393fedadc27de5393e7b07c8fd556f9b51256376dfe3c8dd3f9a71fc417bbd9</code></small></details></article>
+<article id="B02" data-ok="1"><details><summary><span class="yes">已通过</span>　B02　Physical reflection-positivity estimate at the regulator interface　<small>2 分</small></summary><p lang="en">Reflection §§1–5, both charged line orientations, all graded products at the moving birth, defect (2).</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/comparison.md">comparison.md</a>
 <a href="proofs/halves.md">halves.md</a>
@@ -935,8 +982,9 @@ Alternatively prove a quantitative asymptotic reflected lower bound whose negati
 Compare normalized graded reflected words including charged lines and octet spin signs with a vanishing defect on the actual trajectory.
 Map 1.40 dependencies B01 A04 A06
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#B02">#B02</a><br><code>b08fa731e91c5ef18ac95a4c179f9478a5a6721e14d0a227b36c80b8f6e35f38</code></small></details></article>
-<article id="B03" data-ok="0"><details><summary><span class="badge">候选</span>　B03　Prelimit temporal regularity and physical time representation　<small>1/2 分</small></summary><p lang="en">Temporal §§1–4 and reflection §§1–2,4. Signed time operations, prelimit form bounds and asymptotic lower bound.</p>
+<a href="reviews/B02.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#B02">#B02</a><br><code>b1b9ad9fc93d18b0a2ad78802545e576665e5183cb6e96fca2bd2dd0bc49556a</code></small></details></article>
+<article id="B03" data-ok="1"><details><summary><span class="yes">已通过</span>　B03　Prelimit temporal regularity and physical time representation　<small>1/2 分</small></summary><p lang="en">Temporal §§1–4 and reflection §§1–2,4. Signed time operations, prelimit form bounds and asymptotic lower bound.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/reflection.md">reflection.md</a>
 <a href="proofs/temporal.md">temporal.md</a>
@@ -954,8 +1002,9 @@ This gate must be proved before invoking the continuum reconstruction. Merely qu
 Construct the octet temporal forms and involution on all AP seams with test norms.
 Map 1.40 dependencies B02 A07
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#B03">#B03</a><br><code>76cc2f1b1df84c24b421d39a54681084eed7de19ce6dcef31ae5db5fb7d2f1de</code></small></details></article>
-<article id="B08.2.2.2" data-ok="0"><details><summary><span class="badge">候选</span>　B08.2.2.2　Sufficient physical conditioning on the actual tuning and trajectory domains　<small>6/25 分</small></summary><p lang="en">Conditioning §§1–3 at the fitted point and charged §§4–5 on the local two-kinetic-condition refit</p>
+<a href="reviews/B03.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#B03">#B03</a><br><code>33cd7a2ed46700af28c5777b84bc314032a488d39cc4382cab610fa4d0326a6d</code></small></details></article>
+<article id="B08.2.2.2" data-ok="1"><details><summary><span class="yes">已通过</span>　B08.2.2.2　Sufficient physical conditioning on the actual tuning and trajectory domains　<small>6/25 分</small></summary><p lang="en">Conditioning §§1–3 at the fitted point and charged §§4–5 on the local two-kinetic-condition refit</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/charged.md">charged.md</a>
 <a href="proofs/conditioning.md">conditioning.md</a>
@@ -1002,8 +1051,9 @@ Retain all original parent route restrictions and equivalent-prescription option
 The full remainder of original B08.2.2, including actual-domain applicability and sufficient physical losses. Completion together with B08.2.2.1 must be a proof of every unchanged parent condition.
 Map 1.40 dependencies B08.1 B08.2.1 B08.2.2.1
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#B08.2.2.2">#B08.2.2.2</a><br><code>d0f810291600b09f8469d6e3a70861917e6339d731aa55c791845a8824d48a94</code></small></details></article>
-<article id="B08.3.1" data-ok="0"><details><summary><span class="badge">候选</span>　B08.3.1　Complete actual critical singularity and residual geometry　<small>3/100 分</small></summary><p lang="en">Charged §6 row 1 and §§1–5, direct alternative for the complete B08.3 with one common exact root for all three physical readings and fitted trajectory</p>
+<a href="reviews/B08.2.2.2.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#B08.2.2.2">#B08.2.2.2</a><br><code>fbf8c8039fd5262c5df614efac041f74d5d480762ac6d933f5954f20b9650dbb</code></small></details></article>
+<article id="B08.3.1" data-ok="1"><details><summary><span class="yes">已通过</span>　B08.3.1　Complete actual critical singularity and residual geometry　<small>3/100 分</small></summary><p lang="en">Charged §6 row 1 and §§1–5, direct alternative for the complete B08.3 with one common exact root for all three physical readings and fitted trajectory</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/charged.md">charged.md</a>
 <a href="proofs/conditioning.md">conditioning.md</a>
@@ -1042,8 +1092,9 @@ A separately reviewed proof of every unchanged original B08.3 acceptance, scope 
 A complete actual local singularity theorem; no actual zero or all-cutoff residual existence is inferred.
 Map 1.40 dependencies B08.1 B08.2
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#B08.3.1">#B08.3.1</a><br><code>b648196c67153525c1d24ef2bb9ed8a2f5ec5ebed637bf79aafd3a7292a6a350</code></small></details></article>
-<article id="B08.3.2" data-ok="0"><details><summary><span class="badge">候选</span>　B08.3.2　Strict actual electric and magnetic current responses　<small>3/100 分</small></summary><p lang="en">Charged §6 row 2 and §§1–5, direct alternative for the complete B08.3 with one common exact root for all three physical readings and fitted trajectory</p>
+<a href="reviews/B08.3.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#B08.3.1">#B08.3.1</a><br><code>c445b57a60b2c44f07be332b9f7c63a8375c1051d4f98e5b89d4097a766246f0</code></small></details></article>
+<article id="B08.3.2" data-ok="1"><details><summary><span class="yes">已通过</span>　B08.3.2　Strict actual electric and magnetic current responses　<small>3/100 分</small></summary><p lang="en">Charged §6 row 2 and §§1–5, direct alternative for the complete B08.3 with one common exact root for all three physical readings and fitted trajectory</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/charged.md">charged.md</a>
 <a href="proofs/conditioning.md">conditioning.md</a>
@@ -1082,8 +1133,9 @@ A separately reviewed proof of every unchanged original B08.3 acceptance, scope 
 Actual two-current strictness only. No lower cutoff rate, mixed-response nonvanishing, actual numerator zero or tuning existence follows.
 Map 1.40 dependencies B08.1 B08.2
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#B08.3.2">#B08.3.2</a><br><code>12b932bdd7c13a9f0c3909a41f0de1f5b7758698e68771a7f7f09e1f352d2d5b</code></small></details></article>
-<article id="B08.3.3" data-ok="0"><details><summary><span class="badge">候选</span>　B08.3.3　Actual negative-side physical tuning signal on the common family　<small>3/25 分</small></summary><p lang="en">Charged §6 row 3 and §§1–5, direct alternative for the complete B08.3 with one common exact root for all three physical readings and fitted trajectory</p>
+<a href="reviews/B08.3.2.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#B08.3.2">#B08.3.2</a><br><code>ba36bfe49033082d45817be88dc38402991baef2f0facb657fe4133d0d3e68e6</code></small></details></article>
+<article id="B08.3.3" data-ok="1"><details><summary><span class="yes">已通过</span>　B08.3.3　Actual negative-side physical tuning signal on the common family　<small>3/25 分</small></summary><p lang="en">Charged §6 row 3 and §§1–5, direct alternative for the complete B08.3 with one common exact root for all three physical readings and fitted trajectory</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/charged.md">charged.md</a>
 <a href="proofs/conditioning.md">conditioning.md</a>
@@ -1124,8 +1176,9 @@ A separately reviewed proof of every unchanged original B08.3 acceptance, scope 
 A one-sided actual physical existence supplier. This does not force a usable numerator zero or complete the physical mass limit by itself.
 Map 1.40 dependencies B08.1 B08.2
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#B08.3.3">#B08.3.3</a><br><code>5039f4bb6109defdba743de5da18aa7de1e8e0dcccbbf25508c51a420a01851d</code></small></details></article>
-<article id="B08.3.4" data-ok="0"><details><summary><span class="badge">候选</span>　B08.3.4　Actual positive-side physical tuning signal on the common family　<small>3/25 分</small></summary><p lang="en">Charged §6 row 4 and §§1–5, direct alternative for the complete B08.3 with one common exact root for all three physical readings and fitted trajectory</p>
+<a href="reviews/B08.3.3.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#B08.3.3">#B08.3.3</a><br><code>b08ce1d3d6d8f9e3a5f953668f26527f49b186433cc484149419c7be683d636d</code></small></details></article>
+<article id="B08.3.4" data-ok="1"><details><summary><span class="yes">已通过</span>　B08.3.4　Actual positive-side physical tuning signal on the common family　<small>3/25 分</small></summary><p lang="en">Charged §6 row 4 and §§1–5, direct alternative for the complete B08.3 with one common exact root for all three physical readings and fitted trajectory</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/charged.md">charged.md</a>
 <a href="proofs/conditioning.md">conditioning.md</a>
@@ -1164,8 +1217,9 @@ A separately reviewed proof of every unchanged original B08.3 acceptance, scope 
 The other actual physical existence supplier. It shares the declared search data, not its unproved sign, with B08.3.3.
 Map 1.40 dependencies B08.1 B08.2
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#B08.3.4">#B08.3.4</a><br><code>0a141c0e215271145caf5ecf8fb392f084d43a5fc24db9e6d05e5d02af3d3925</code></small></details></article>
-<article id="B08.3.5" data-ok="0"><details><summary><span class="badge">候选</span>　B08.3.5　Admissible actual tuning and every remaining physical existence quantifier　<small>6/25 分</small></summary><p lang="en">Charged §6 row 5 and §§1–5, direct alternative for the complete B08.3 with one common exact root for all three physical readings and fitted trajectory</p>
+<a href="reviews/B08.3.4.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#B08.3.4">#B08.3.4</a><br><code>1a530e2c81d172c18fde9e56427f3a8a5fa26ec477d0956ada23ee4f6a31fbb4</code></small></details></article>
+<article id="B08.3.5" data-ok="1"><details><summary><span class="yes">已通过</span>　B08.3.5　Admissible actual tuning and every remaining physical existence quantifier　<small>6/25 分</small></summary><p lang="en">Charged §6 row 5 and §§1–5, direct alternative for the complete B08.3 with one common exact root for all three physical readings and fitted trajectory</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/charged.md">charged.md</a>
 <a href="proofs/conditioning.md">conditioning.md</a>
@@ -1208,8 +1262,9 @@ A separately reviewed proof of every unchanged original B08.3 acceptance, scope 
 The entire actual tuning remainder. This child does not earn points from a conditional witness search, from existence assumptions, or from administrative closure.
 Map 1.40 dependencies B08.1 B08.2
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#B08.3.5">#B08.3.5</a><br><code>b159e0ee877bfd9085185c6c01b4e8278a59ded3a50fea44a8d20a506bb56f35</code></small></details></article>
-<article id="B08.3.6" data-ok="0"><details><summary><span class="badge">候选</span>　B08.3.6　Uniform actual complete-current normalization and local transport　<small>3/50 分</small></summary><p lang="en">Charged §6 row 6 and §§1–5, direct alternative for the complete B08.3 with one common exact root for all three physical readings and fitted trajectory</p>
+<a href="reviews/B08.3.5.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#B08.3.5">#B08.3.5</a><br><code>71fda111ceb1eb6d0736f38b5741e8043a35ad63b15dd0cf361a147ea2ddf8d6</code></small></details></article>
+<article id="B08.3.6" data-ok="1"><details><summary><span class="yes">已通过</span>　B08.3.6　Uniform actual complete-current normalization and local transport　<small>3/50 分</small></summary><p lang="en">Charged §6 row 6 and §§1–5, direct alternative for the complete B08.3 with one common exact root for all three physical readings and fitted trajectory</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/charged.md">charged.md</a>
 <a href="proofs/conditioning.md">conditioning.md</a>
@@ -1252,8 +1307,9 @@ A separately reviewed proof of every unchanged original B08.3 acceptance, scope 
 One complete shared quantitative supplier for the original current method. It establishes same-current normalization and vanishing local moments on the declared family, but does not establish the entire Ward-source comparison, any actual numerator sign, a common-zero exclusion, admissible tuned masses or the original N-scaled residual limit.
 Map 1.40 dependencies B08.1 B08.2
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#B08.3.6">#B08.3.6</a><br><code>a1145eff99a0f9016fd076c65856fb6aac3304f28170d379891dfd346a70f3a8</code></small></details></article>
-<article id="B08.4" data-ok="0"><details><summary><span class="badge">候选</span>　B08.4　Compatible interacting bare trajectory and additive tuning　<small>3/5 分</small></summary><p lang="en">Charged §6 and trajectory §§2–3 on the common target of conditioning §2</p>
+<a href="reviews/B08.3.6.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#B08.3.6">#B08.3.6</a><br><code>775dd916b561af800ae81ef2f621e34e2e46d5c4d4ce2f0ef02e4fb09e690103</code></small></details></article>
+<article id="B08.4" data-ok="1"><details><summary><span class="yes">已通过</span>　B08.4　Compatible interacting bare trajectory and additive tuning　<small>3/5 分</small></summary><p lang="en">Charged §6 and trajectory §§2–3 on the common target of conditioning §2</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/charged.md">charged.md</a>
 <a href="proofs/conditioning.md">conditioning.md</a>
@@ -1284,8 +1340,9 @@ A direct trajectory construction is allowed. This part does not add full C14/C15
 The interacting trajectory and its additive tuning at original B08 scope, not a separate proof of the complete ultraviolet construction or every other milestone.
 Map 1.40 dependencies B08.1 B08.2 B08.3
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#B08.4">#B08.4</a><br><code>b4caf926c5a00b26c5ad65d4bad06d2cf6cdacf625f2054236b24f313c20583d</code></small></details></article>
-<article id="B08.5" data-ok="0"><details><summary><span class="badge">候选</span>　B08.5　Critical locality/source domain and physical soft-mass identification　<small>3/5 分</small></summary><p lang="en">Continuation §§1–4 with charged (1)–(4) and all three interacting Ward readings at the common target. Identification at zero and nonzero local slope at each cutoff</p>
+<a href="reviews/B08.4.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#B08.4">#B08.4</a><br><code>228e9f5e551d0cc6e03619f9c496320e1023c78587cdcf36c59f3e5b44a9b3fd</code></small></details></article>
+<article id="B08.5" data-ok="1"><details><summary><span class="yes">已通过</span>　B08.5　Critical locality/source domain and physical soft-mass identification　<small>3/5 分</small></summary><p lang="en">Continuation §§1–4 with charged (1)–(4) and all three interacting Ward readings at the common target. Identification at zero and nonzero local slope at each cutoff</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/charged.md">charged.md</a>
 <a href="proofs/conditioning.md">conditioning.md</a>
@@ -1315,8 +1372,9 @@ Retain the route-specific native axial-symmetry clause and the Wilson additive-t
 The actual critical locality/source domain and physical identification, not a change of regulator or a requirement for additional spectrum, confinement or vacuum classification results.
 Map 1.40 dependencies B08.1 B08.2 B08.3 B08.4
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#B08.5">#B08.5</a><br><code>c4af40174376bca93cd6def258678762ab37ee558ffcd404ed2d67feba45d69e</code></small></details></article>
-<article id="B09" data-ok="0"><details><summary><span class="badge">候选</span>　B09　A common admissible trajectory for chirality, positivity and source control　<small>1 分</small></summary><p lang="en">Joint §§1,2,4. One common target, three exact zeros and both kinetic readings on the four AP seams.</p>
+<a href="reviews/B08.5.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#B08.5">#B08.5</a><br><code>4e8ef1a849a60ad37fd2a2761973361e6d512b425ad93e6d22d9cda074d6e6c1</code></small></details></article>
+<article id="B09" data-ok="1"><details><summary><span class="yes">已通过</span>　B09　A common admissible trajectory for chirality, positivity and source control　<small>1 分</small></summary><p lang="en">Joint §§1,2,4. One common target, three exact zeros and both kinetic readings on the four AP seams.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/charged.md">charged.md</a>
 <a href="proofs/conditioning.md">conditioning.md</a>
@@ -1338,8 +1396,9 @@ For a native positive comparison, show its error stays small after the physical 
 Exhibit one family satisfying all octet locality, chirality, positivity and source hypotheses.
 Map 1.40 dependencies B02 B05 B08 C16
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#B09">#B09</a><br><code>fa8f850972075fdcc663e0f9c7d4332512fb2276680c2a4f1c88423f74826110</code></small></details></article>
-<article id="B10" data-ok="0"><details><summary><span class="badge">候选</span>　B10　Source-complete compatibility of the regulator used by the final proof　<small>1 分</small></summary><p lang="en">Joint §§1–4 and continuation §§1–4. Raw and centered coefficients, physical scalar and retained index components on the original law.</p>
+<a href="reviews/B09.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#B09">#B09</a><br><code>51151847afa9485e04ef0d6f078f8f7b81758615181a578836e2b6b73b7e5820</code></small></details></article>
+<article id="B10" data-ok="1"><details><summary><span class="yes">已通过</span>　B10　Source-complete compatibility of the regulator used by the final proof　<small>1 分</small></summary><p lang="en">Joint §§1–4 and continuation §§1–4. Raw and centered coefficients, physical scalar and retained index components on the original law.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/births.md">births.md</a>
 <a href="proofs/block.md">block.md</a>
@@ -1360,8 +1419,9 @@ Alternatively re-establish every required input for the selected single measure,
 Identify exactly that family across blocking, contacts, positivity and axial source conventions.
 Map 1.40 dependencies B09 C15 C18
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#B10">#B10</a><br><code>e61bb297dddf43a8657977361a54b918222e4961b5d6b4201b583e0dca0f1b3e</code></small></details></article>
-<article id="D02.2" data-ok="0"><details><summary><span class="badge">候选</span>　D02.2　Full joint coefficients including saturation and the physical limit　<small>4/5 分</small></summary><p lang="en">Resolution §§1–3. Full fixed physical degree on the exact zero reference, 32 coordinates, all ordered contractions, independent d and f, four- and six-slot strata. Uses its own unfiltered compactness proof. D01.2 sharp cuts and the common residual transport are separate.</p>
+<a href="reviews/B10.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#B10">#B10</a><br><code>8bbe9ae1f9f9a3fedff06a242e75ce4b2c04a07d993207c822ad53cb3b1d6691</code></small></details></article>
+<article id="D02.2" data-ok="1"><details><summary><span class="yes">已通过</span>　D02.2　Full joint coefficients including saturation and the physical limit　<small>4/5 分</small></summary><p lang="en">Resolution §§1–3. Full fixed physical degree on the exact zero reference, 32 coordinates, all ordered contractions, independent d and f, four- and six-slot strata. Uses its own unfiltered compactness proof. D01.2 sharp cuts and the common residual transport are separate.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/connectors.md">connectors.md</a>
 <a href="proofs/continuation.md">continuation.md</a>
@@ -1393,8 +1453,9 @@ Apply every clause to this regulator and its own sources.
 D02.2 retains every unrestricted higher joint gauge and gluino coefficient, including four bare saturating rows, all the physical gauge sources, the actual critical trajectory and all the convergence or tightness needed by D04. No inference from the small norm of a valence row correction to its contraction with an unbounded massless propagator is permitted. The calculation of a defect or of separate action derivatives earns no credit here. No D03 or D04 award follows.
 Map 1.40 dependencies D02.1
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#D02.2">#D02.2</a><br><code>8f6db80cce3648cfc8716dd81a66c8cf1c7ec90e245f8f3601af43a50693ac2d</code></small></details></article>
-<article id="E13.1" data-ok="0"><details><summary><span class="badge">候选</span>　E13.1　Multiple currents and consistent diagonal extensions　<small>1/5 分</small></summary><p lang="en">§§1–6, arbitrary ordered currents, raw projected lower bound and nonzero mixed contact</p>
+<a href="reviews/D02.2.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#D02.2">#D02.2</a><br><code>1c3a1f87346315bc65c0ce2d51ff386b662df2f4faeb12aaaf6b7af406694ac7</code></small></details></article>
+<article id="E13.1" data-ok="1"><details><summary><span class="yes">已通过</span>　E13.1　Multiple currents and consistent diagonal extensions　<small>1/5 分</small></summary><p lang="en">§§1–6, arbitrary ordered currents, raw projected lower bound and nonzero mixed contact</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/products.md">products.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -1416,8 +1477,9 @@ The full literal donor overlap matrix, one adjoint Majorana field and fixed Bere
 Apply every clause to this regulator and its own sources.
 E13.2 requires the entire renormalized multi-current hierarchy on the target physical trajectory, including all overlapping limits and identification of the current-current contact with the stress tensor, gauge, derivative, improvement and possible surface terms. The complete original current-current contact and every extension must agree in the same prescription on their common physical domain, including after any change of method. The local distributional result alone gives no Hilbert-space charge algebra.
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E13.1">#E13.1</a><br><code>2a6a1a6461bdee53db9977ed0cce4f11fdfda65ecf60ecb9331c6cc1fd243453</code></small></details></article>
-<article id="D03.2.1" data-ok="0"><details><summary><span class="badge">候选</span>　D03.2.1　Products of covariant differences as distributions　<small>1/5 分</small></summary><p lang="en">§§1–4, ordered covariant derivatives and two joint colour witnesses</p>
+<a href="reviews/E13.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E13.1">#E13.1</a><br><code>58998195f7937576944a2cfbd75d3432b363e7dcd0ccaa57112cb4f3123d1ec7</code></small></details></article>
+<article id="D03.2.1" data-ok="1"><details><summary><span class="yes">已通过</span>　D03.2.1　Products of covariant differences as distributions　<small>1/5 分</small></summary><p lang="en">§§1–4, ordered covariant derivatives and two joint colour witnesses</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/differences.md">differences.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -1448,8 +1510,9 @@ The full literal donor overlap matrix, one adjoint Majorana field and fixed Bere
 Apply every clause to this regulator and its own sources.
 D03.2.2 retains the complete D03.2 scope, including all derivative and gauge composites of the generating fields, their uniform seminorms, common physical identification and compatibility with separated limits on the actual trajectory.
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#D03.2.1">#D03.2.1</a><br><code>d1103c71c2de7aa92c852e18896ab6761e22cf2d69650975b0dacd94e5e76c75</code></small></details></article>
-<article id="D04.2" data-ok="0"><details><summary><span class="badge">候选</span>　D04.2　One common renormalized hierarchy and extension of all source identities　<small>4/5 分</small></summary><p lang="en">protocol §§1–3 and sewing §§1–3, whole §§1–3, planes §§1–3. One prescription including adjoints at the massless reference.</p>
+<a href="reviews/D03.2.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#D03.2.1">#D03.2.1</a><br><code>b9c181abb4953e22414bf0cf9b0c934d21d2e6c17e74634a04bd213a2e8d0049</code></small></details></article>
+<article id="D04.2" data-ok="1"><details><summary><span class="yes">已通过</span>　D04.2　One common renormalized hierarchy and extension of all source identities　<small>4/5 分</small></summary><p lang="en">protocol §§1–3 and sewing §§1–3, whole §§1–3, planes §§1–3. One prescription including adjoints at the massless reference.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/common.md">common.md</a>
 <a href="proofs/descendants.md">descendants.md</a>
@@ -1494,8 +1557,9 @@ Apply every clause to this regulator and its own sources.
 D04.2 retains the common full renormalized hierarchy, all adjoint and source identities and its distributional extensions on the actual target theory. A common functional on these labels leaves its other generators open.
 Map 1.40 dependencies D04.1
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#D04.2">#D04.2</a><br><code>77c43cb0b0f797d5dc7cf7e62c5f052c75bb75a4b319d561c898bb842a883793</code></small></details></article>
-<article id="D07.2" data-ok="0"><details><summary><span class="badge">候选</span>　D07.2　Reflection positivity on all required positive-time words in one hierarchy　<small>8/5 分</small></summary><p lang="en">planes §§1–3 and jetplanes §§1–4, jetlimits §5, protocol §§1–3. Both parities and the full joint source convention at zero mass.</p>
+<a href="reviews/D04.2.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#D04.2">#D04.2</a><br><code>cf1047652a246eab551dcd8c3f85232fd8e559be4acf233a270afc35ee4f04da</code></small></details></article>
+<article id="D07.2" data-ok="1"><details><summary><span class="yes">已通过</span>　D07.2　Reflection positivity on all required positive-time words in one hierarchy　<small>8/5 分</small></summary><p lang="en">planes §§1–3 and jetplanes §§1–4, jetlimits §5, protocol §§1–3. Both parities and the full joint source convention at zero mass.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/jetlimits.md">jetlimits.md</a>
 <a href="proofs/jetplanes.md">jetplanes.md</a>
@@ -1521,8 +1585,9 @@ Apply every clause to this regulator and its own sources.
 D07.2 retains full continuum reflection positivity with all required physical operators, mass and volume limits and zero-mode-saturated coefficients in the common theory. There is no reconstruction, clustering or gap credit here.
 Map 1.40 dependencies D07.1
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#D07.2">#D07.2</a><br><code>d48c7e672c15cfe1258f5e42cf7e33770cdc3782c26475e75c9b30c96fcbadf8</code></small></details></article>
-<article id="D10.1" data-ok="0"><details><summary><span class="badge">候选</span>　D10.1　Three limit orders for the linear local spinors　<small>3/10 分</small></summary><p lang="en">spectral §§3–5 with tiles §§1–5, volume orders on unmarked local linear columns, through vanishing physical bare mass.</p>
+<a href="reviews/D07.2.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#D07.2">#D07.2</a><br><code>27937d05b4aaaea3a1c7a06fb8ab3702f66357e1632f1ed41ce702e61b6259f1</code></small></details></article>
+<article id="D10.1" data-ok="1"><details><summary><span class="yes">已通过</span>　D10.1　Three limit orders for the linear local spinors　<small>3/10 分</small></summary><p lang="en">spectral §§3–5 with tiles §§1–5, volume orders on unmarked local linear columns, through vanishing physical bare mass.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/spectral.md">spectral.md</a>
 <a href="proofs/tiles.md">tiles.md</a>
@@ -1543,8 +1608,9 @@ The full literal donor overlap matrix, one adjoint Majorana field and fixed Bere
 Apply every clause to this regulator and its own sources.
 D10.2 retains all fields and sectors of the target theory, fixed renormalization scale, prescribed physical boundaries, all topological and source sectors, volume estimates and justified order of limits at the full original scope.
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#D10.1">#D10.1</a><br><code>16eec01fedde8c4e69335c1d7b7e29199c83f7e8afb25e510ee6f839837f6dc8</code></small></details></article>
-<article id="D10.2" data-ok="0"><details><summary><span class="badge">候选</span>　D10.2　Four-space sources at fixed physical scale in every required sector　<small>6/5 分</small></summary><p lang="en">whole §§1–3 with sewing §§1–3 and jetlimits §§1–5. Cutoff first at fixed side, then selected periods, all integrated ranks at zero mass.</p>
+<a href="reviews/D10.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#D10.1">#D10.1</a><br><code>bc9a283351786403657ced15a4186f0dea4b091f3ccf8edcc7a15a5f94d02c33</code></small></details></article>
+<article id="D10.2" data-ok="1"><details><summary><span class="yes">已通过</span>　D10.2　Four-space sources at fixed physical scale in every required sector　<small>6/5 分</small></summary><p lang="en">whole §§1–3 with sewing §§1–3 and jetlimits §§1–5. Cutoff first at fixed side, then selected periods, all integrated ranks at zero mass.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/jetlimits.md">jetlimits.md</a>
 <a href="proofs/protocol.md">protocol.md</a>
@@ -1571,8 +1637,9 @@ Apply every clause to this regulator and its own sources.
 D10.2 retains all fields and sectors of the target theory, fixed renormalization scale, prescribed physical boundaries, all topological and source sectors, volume estimates and justified order of limits at the full original scope.
 Map 1.40 dependencies D10.1
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#D10.2">#D10.2</a><br><code>e9895e458737b295e59dabfe3c072c9fca917d6d5742f51280d36da86d0d3be0</code></small></details></article>
-<article id="D03.2.2" data-ok="0"><details><summary><span class="badge">候选</span>　D03.2.2　All derivative and gauge composites on the target trajectory　<small>3/5 分</small></summary><p lang="en">Identification §§1–4, fixed §§1–3, supercurrent §§1–4, nulls §§1–4, deletions §§1–4, freejets §§1–2 and short_rank §§1–3 using short §§1–3 and wick §§1–4. Zero reference. Enlarged jet quotient, physical ranks, common lower comparison and the fixed physical coincidence scheme of D04.2 and D10.2. No equation-contact or charge credit.</p>
+<a href="reviews/D10.2.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#D10.2">#D10.2</a><br><code>3c91296ba60f4cc1d8b964721fbdf720709eb791b30e4409e3d9c0d0834aaa58</code></small></details></article>
+<article id="D03.2.2" data-ok="1"><details><summary><span class="yes">已通过</span>　D03.2.2　All derivative and gauge composites on the target trajectory　<small>3/5 分</small></summary><p lang="en">Identification §§1–4, fixed §§1–3, supercurrent §§1–4, nulls §§1–4, deletions §§1–4, freejets §§1–2 and short_rank §§1–3 using short §§1–3 and wick §§1–4. Zero reference. Enlarged jet quotient, physical ranks, common lower comparison and the fixed physical coincidence scheme of D04.2 and D10.2. No equation-contact or charge credit.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/deletions.md">deletions.md</a>
 <a href="proofs/fixed.md">fixed.md</a>
@@ -1621,8 +1688,9 @@ Apply every clause to this regulator and its own sources.
 D03.2.2 retains the complete D03.2 scope, including all derivative and gauge composites of the generating fields, their uniform seminorms, common physical identification and compatibility with separated limits on the actual trajectory.
 Map 1.40 dependencies D03.2.1
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#D03.2.2">#D03.2.2</a><br><code>826c923fb22fdf88313ef38870d8893232de8d3fbd7e14724868ae8055f1f589</code></small></details></article>
-<article id="D05" data-ok="0"><details><summary><span class="badge">候选</span>　D05　A nonzero interacting continuum witness　<small>2 分</small></summary><p lang="en">Surplus §§1–4 and resolution §§1–3 for the charge-36 unit-period experiment. Cycle §§1–4 gives the additional fixed pair of tests against every single-adjoint Wick comparison and direct Gaussian bilinear law through both limits. One weight only.</p>
+<a href="reviews/D03.2.2.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#D03.2.2">#D03.2.2</a><br><code>48fb9b50fae1acf99210dbdf11421a337385c95d80fb78bf93af3e673ecc96ad</code></small></details></article>
+<article id="D05" data-ok="1"><details><summary><span class="yes">已通过</span>　D05　A nonzero interacting continuum witness　<small>2 分</small></summary><p lang="en">Surplus §§1–4 and resolution §§1–3 for the charge-36 unit-period experiment. Cycle §§1–4 gives the additional fixed pair of tests against every single-adjoint Wick comparison and direct Gaussian bilinear law through both limits. One weight only.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/bands.md">bands.md</a>
 <a href="proofs/cycle.md">cycle.md</a>
@@ -1648,8 +1716,9 @@ A positive finite-cutoff chiral pair, a topological index, or a deliberately fas
 Prove a non-Gaussian witness with SU(3) colour factors outside the matched Wick hierarchy.
 Map 1.40 dependencies D04 C16
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#D05">#D05</a><br><code>fb512cf5477081696801fea6dc0b01ec4c9ddbca23dce5a45cf0b7be72e4408d</code></small></details></article>
-<article id="D06.2" data-ok="0"><details><summary><span class="badge">候选</span>　D06.2　Full physical covariance including symmetry-breaking channels and source mixing　<small>4/5 分</small></summary><p lang="en">motion §§1–4 on the four-space limit at the selected zero reference. Includes the finite gauge and wave correction, full Spin(4) law on representatives and the inverse contact change on original variables. The 21 measured columns mix by localmotion (2). A rigid motion transports the common physical system including the seam conventions. Internal integration histories remain fixed auxiliary data.</p>
+<a href="reviews/D05.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#D05">#D05</a><br><code>c97abd7c50c0a809f563294b0480c086c53e9d80f7f322b9eab8adbe5b3cc7bd</code></small></details></article>
+<article id="D06.2" data-ok="1"><details><summary><span class="yes">已通过</span>　D06.2　Full physical covariance including symmetry-breaking channels and source mixing　<small>4/5 分</small></summary><p lang="en">motion §§1–4 on the four-space limit at the selected zero reference. Includes the finite gauge and wave correction, full Spin(4) law on representatives and the inverse contact change on original variables. The 21 measured columns mix by localmotion (2). A rigid motion transports the common physical system including the seam conventions. Internal integration histories remain fixed auxiliary data.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/contacts.md">contacts.md</a>
 <a href="proofs/covariant.md">covariant.md</a>
@@ -1699,8 +1768,9 @@ Apply every clause to this regulator and its own sources.
 D06.2 retains the full physical covariance, native symmetry conditions, possible anisotropy counterterms and all source mixing on the same unrestricted four-space hierarchy.
 Map 1.40 dependencies D06.1
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#D06.2">#D06.2</a><br><code>41ca27a6800b613e0d3af975fffeb63cc50e69fe8a97b8093d974202722daf92</code></small></details></article>
-<article id="D11" data-ok="0"><details><summary><span class="badge">候选</span>　D11　Preservation of target-theory data through the chosen limits　<small>2 分</small></summary><p lang="en">data §§1–4 with background §§1–4 and sectorscalar §§1–3 on the selected zero-angle joint law, including cycle §§1–4 at fixed physical distances and the separate 729 external responses</p>
+<a href="reviews/D06.2.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#D06.2">#D06.2</a><br><code>770bd5050d9c0f6f309a2ff62a115e698c9e85aaf008e755f0e18173e0a63afe</code></small></details></article>
+<article id="D11" data-ok="1"><details><summary><span class="yes">已通过</span>　D11　Preservation of target-theory data through the chosen limits　<small>2 分</small></summary><p lang="en">data §§1–4 with background §§1–4 and sectorscalar §§1–3 on the selected zero-angle joint law, including cycle §§1–4 at fixed physical distances and the separate 729 external responses</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/background.md">background.md</a>
 <a href="proofs/cycle.md">cycle.md</a>
@@ -1722,8 +1792,9 @@ Control the interchange or specified order of limits sufficiently to identify th
 Retain SU(3) global form, center response, theta, normalization and interaction in that limit.
 Map 1.40 dependencies D05 D06 D07 D10
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#D11">#D11</a><br><code>192ffc25fe3752382ee985b66ea2e68c26d3cf0e00b773ce1073d0318fad5d85</code></small></details></article>
-<article id="D08" data-ok="0"><details><summary><span class="badge">候选</span>　D08　Positive continuum Hilbert-space and spacetime reconstruction　<small>1 分</small></summary><p lang="en">jointspace §§1–4 on the entire physical form, fullcone §§1–3 and lorentz §§1–3 for the positive translations and continued Lorentz action</p>
+<a href="reviews/D11.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#D11">#D11</a><br><code>3a171feba8b0a82bd8b2cacf87cde883328fbe73f959872a839808cd30ee8de1</code></small></details></article>
+<article id="D08" data-ok="1"><details><summary><span class="yes">已通过</span>　D08　Positive continuum Hilbert-space and spacetime reconstruction　<small>1 分</small></summary><p lang="en">jointspace §§1–4 on the entire physical form, fullcone §§1–3 and lorentz §§1–3 for the positive translations and continued Lorentz action</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/fullcone.md">fullcone.md</a>
 <a href="proofs/jointspace.md">jointspace.md</a>
@@ -1742,8 +1813,9 @@ This is the continuum reconstruction. The fixed-spacing finite-volume Hamiltonia
 Verify each reconstruction hypothesis for those SU(3) forms and construct the physical space.
 Map 1.40 dependencies D03 D04 D06 D07 D10 D11
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#D08">#D08</a><br><code>eca83c9c8f2e8bf212b7c72e05174e40e89bc562e3ed747c7d626618b5a6ebfc</code></small></details></article>
-<article id="E05" data-ok="0"><details><summary><span class="badge">候选</span>　E05　Construct a local high-energy subtraction for the actual current pairing　<small>1 分</small></summary><p lang="en">§§1–3, local high current pair and unchanged retained term</p>
+<a href="reviews/D08.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#D08">#D08</a><br><code>7bd9a73044e1b71bfdc773c7375b221d6be2d3ec6f916749b65d766aa16340a0</code></small></details></article>
+<article id="E05" data-ok="1"><details><summary><span class="yes">已通过</span>　E05　Construct a local high-energy subtraction for the actual current pairing　<small>1 分</small></summary><p lang="en">§§1–3, local high current pair and unchanged retained term</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/subtraction.md">subtraction.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -1757,8 +1829,9 @@ A high-energy subtraction alone is not a renormalized conserved current; its ret
 Prove local high-energy subtraction for every new colour channel with bounded gauge spectators.
 Map 1.40 dependencies E02 C01 C02 A07
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E05">#E05</a><br><code>92fdc496a19a2dd8bc9ddd9c45517d140a2044409d737956baadf4d97e51a4f7</code></small></details></article>
-<article id="E10.1" data-ok="0"><details><summary><span class="badge">候选</span>　E10.1　Bare action force products and their ordered contact　<small>1/5 分</small></summary><p lang="en">§§1–3, bare forces and ordered physical edge Hessian</p>
+<a href="reviews/E05.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E05">#E05</a><br><code>6d5e0c707b3f94659bcf32246c385c7cd27bdf9d79707071f2a5032298612eb5</code></small></details></article>
+<article id="E10.1" data-ok="1"><details><summary><span class="yes">已通过</span>　E10.1　Bare action force products and their ordered contact　<small>1/5 分</small></summary><p lang="en">§§1–3, bare forces and ordered physical edge Hessian</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/forces.md">forces.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -1779,8 +1852,9 @@ The full literal donor overlap matrix, one adjoint Majorana field and fixed Bere
 Apply every clause to this regulator and its own sources.
 E10.2 retains both renormalized field equations in one continuum source functional, all arbitrary composite contacts and their justified use in the current-channel substitution. An identification obtained by differentiating the entire tagged density does not establish every separate contact.
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E10.1">#E10.1</a><br><code>c48598e23dfaa98b4267d652fc71821b5cac6ae946b493b8dfb85a4393233bb6</code></small></details></article>
-<article id="E07.1" data-ok="0"><details><summary><span class="badge">候选</span>　E07.1　The complete first physical defect on elementary words　<small>1/5 分</small></summary><p lang="en">Breakings §§1–5 for r=1, poles §§1–2 and first §2, full elementary variation with no extra operation at zero curvatures</p>
+<a href="reviews/E10.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E10.1">#E10.1</a><br><code>8a89b8eab8daefd63ffb080e3b948140066283baf91ae1505b6995d1368cacad</code></small></details></article>
+<article id="E07.1" data-ok="1"><details><summary><span class="yes">已通过</span>　E07.1　The complete first physical defect on elementary words　<small>1/5 分</small></summary><p lang="en">Breakings §§1–5 for r=1, poles §§1–2 and first §2, full elementary variation with no extra operation at zero curvatures</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/breakings.md">breakings.md</a>
 <a href="proofs/first.md">first.md</a>
@@ -1805,8 +1879,9 @@ The full literal donor overlap matrix, one adjoint Majorana field and fixed Bere
 Apply every clause to this regulator and its own sources.
 E07.2 retains the full physical normalized defect for unrestricted sources, critical calibration, operator mixing and every original regulator-specific clause including the collar, reconstruction, gauge force and low-energy fermion backreaction where applicable. The first leaf requires control of the extra breaking insertion. Ordinary source estimates and current normalization by themselves cannot discharge it.
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E07.1">#E07.1</a><br><code>070dd9e4c760eb4554bd51cb78c49dc25d1e0c89b112e8e82a5e72611e418a50</code></small></details></article>
-<article id="E08.1" data-ok="0"><details><summary><span class="badge">候选</span>　E08.1　Local expansion of repeated complete Ward breakings　<small>2/5 分</small></summary><p lang="en">Breakings §§1–5 at every fixed order, poles §3 including all crossed contractions</p>
+<a href="reviews/E07.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E07.1">#E07.1</a><br><code>3cf43737cf4829612e45f1da1afa2817c0011599fae4591496278b590420a668</code></small></details></article>
+<article id="E08.1" data-ok="1"><details><summary><span class="yes">已通过</span>　E08.1　Local expansion of repeated complete Ward breakings　<small>2/5 分</small></summary><p lang="en">Breakings §§1–5 at every fixed order, poles §3 including all crossed contractions</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/breakings.md">breakings.md</a>
 <a href="proofs/poles.md">poles.md</a>
@@ -1828,8 +1903,9 @@ The full literal donor overlap matrix, one adjoint Majorana field and fixed Bere
 Apply every clause to this regulator and its own sources.
 E08.2 retains the full regulator-specific local renormalization of the quantum breaking, with common relevant, marginal, equation and contact coefficients, physical coarse fields and the complete uniform remainder on the actual trajectory, or a direct proof meeting the original acceptance.
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E08.1">#E08.1</a><br><code>c86f994a9af5fafa08559ae444b574489ae9be5628d968e2fee0e338623f3647</code></small></details></article>
-<article id="E09" data-ok="0"><details><summary><span class="badge">候选</span>　E09　Construct and normalize the renormalized supercurrent distribution　<small>1 分</small></summary><p lang="en">normalization §§1–3 using low §2, supercurrent §§1–4 and identification §§3–4 at the calibrated reference. The conserved direction is constructed directly by the two raw projected equations</p>
+<a href="reviews/E08.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E08.1">#E08.1</a><br><code>6ee0110bd480ce29e9cd63aecf10d268c3961723afcfe914d2ce02480a0c6cbe</code></small></details></article>
+<article id="E09" data-ok="1"><details><summary><span class="yes">已通过</span>　E09　Construct and normalize the renormalized supercurrent distribution　<small>1 分</small></summary><p lang="en">normalization §§1–3 using low §2, supercurrent §§1–4 and identification §§3–4 at the calibrated reference. The conserved direction is constructed directly by the two raw projected equations</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/identification.md">identification.md</a>
 <a href="proofs/low.md">low.md</a>
@@ -1851,8 +1927,9 @@ This milestone fixes the common continuum current correlation distribution and i
 Construct and calibrate the SU(3) current in the same generating hierarchy.
 Map 1.40 dependencies E05 E08 D04
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E09">#E09</a><br><code>6b7ed8bb6154ed99f725afdb0d24ff0ce930d8bcb22f3c161956a4a6f759812b</code></small></details></article>
-<article id="D09" data-ok="0"><details><summary><span class="badge">候选</span>　D09　Physical local operators, locality and energy-controlled domains　<small>1 分</small></summary><p lang="en">energy §§1–4, cluster §§1–3, density §§1–3 and locality §§1–4 for every finite top, including the graded exchange, domains and the separate status of electric generators</p>
+<a href="reviews/E09.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E09">#E09</a><br><code>0d1ab66eacf113d231c1bb04f343855e45687bc1e443ec7a6f6914cc8251cc53</code></small></details></article>
+<article id="D09" data-ok="1"><details><summary><span class="yes">已通过</span>　D09　Physical local operators, locality and energy-controlled domains　<small>1 分</small></summary><p lang="en">energy §§1–4, cluster §§1–3, density §§1–3 and locality §§1–4 for every finite top, including the graded exchange, domains and the separate status of electric generators</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/cluster.md">cluster.md</a>
 <a href="proofs/density.md">density.md</a>
@@ -1869,8 +1946,9 @@ State separately any electric-observable normality or unbounded-generator estima
 Control domains, graded locality and energy bounds for its complete physical operator family.
 Map 1.40 dependencies D08 D03 E09
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#D09">#D09</a><br><code>d8f6d2905d919182b807f3d8bb82d0125147a6dc50f1d7c2e3f026347e7f712d</code></small></details></article>
-<article id="D12" data-ok="0"><details><summary><span class="badge">候选</span>　D12　A specified extremal vacuum sector for the charge problem　<small>1 分</small></summary><p lang="en">Center §§1–3, phase §§1–4, sector §§1–3 and prepare §§1–2. Supported positive-energy sector for all singlets on the zero reference, infrared class and compact exterior preparation. Norm convergence of its spatial charges is a separate F condition.</p>
+<a href="reviews/D09.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#D09">#D09</a><br><code>54ec508868986df45d4a9939b9a04896dea1ea1c945336f1d763d4b32aa0893d</code></small></details></article>
+<article id="D12" data-ok="1"><details><summary><span class="yes">已通过</span>　D12　A specified extremal vacuum sector for the charge problem　<small>1 分</small></summary><p lang="en">Center §§1–3, phase §§1–4, sector §§1–3 and prepare §§1–2. Supported positive-energy sector for all singlets on the zero reference, infrared class and compact exterior preparation. Norm convergence of its spatial charges is a separate F condition.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/center.md">center.md</a>
 <a href="proofs/phase.md">phase.md</a>
@@ -1889,8 +1967,9 @@ This does not require a mass gap, confinement, a unique vacuum, or an exact cond
 Select a vacuum sector compatible with the SU(3) symmetry data and prove the required extremality.
 Map 1.40 dependencies D08 D11
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#D12">#D12</a><br><code>6eadb84a7a1650210aac017a1cb93b79d6cca1fe3889e384d6cd9e0ab174a0ef</code></small></details></article>
-<article id="E12.1" data-ok="0"><details><summary><span class="badge">候选</span>　E12.1　First transformation on physically weighted gluino products　<small>1/5 分</small></summary><p lang="en">First §§1–2 with composite spectators, breakings §§1–5 for one insertion</p>
+<a href="reviews/D12.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#D12">#D12</a><br><code>b9f67c54bec66480a67cdca07c221bdcaa930bb113ddf13250d257253e18e28a</code></small></details></article>
+<article id="E12.1" data-ok="1"><details><summary><span class="yes">已通过</span>　E12.1　First transformation on physically weighted gluino products　<small>1/5 分</small></summary><p lang="en">First §§1–2 with composite spectators, breakings §§1–5 for one insertion</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/breakings.md">breakings.md</a>
 <a href="proofs/first.md">first.md</a>
@@ -1913,8 +1992,9 @@ The full literal donor overlap matrix, one adjoint Majorana field and fixed Bere
 Apply every clause to this regulator and its own sources.
 E12.2 requires the full renormalized supercurrent transformation on every physical generator and all allowed products, the complete gauge and fermionic action with mixing and exact coefficients, the physical normalization and its preservation under improvement and changes of contact scheme. A bound for a combination of variations leaves the individual transformation problem open.
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E12.1">#E12.1</a><br><code>f31f99766679e8fc74bd72aa20ef7cb65221415d78986cd65d05d5dd78a62496</code></small></details></article>
-<article id="E14.1" data-ok="0"><details><summary><span class="badge">候选</span>　E14.1　Local displacement in the stress Ward identity　<small>1/5 分</small></summary><p lang="en">§§1–4, all four displacement contacts, finite Haar and ordering terms</p>
+<a href="reviews/E12.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E12.1">#E12.1</a><br><code>b4d797ee5024647e1ec4c7d832ac7512ca3d7f8c3b56e66fcc1c64151474e61a</code></small></details></article>
+<article id="E14.1" data-ok="1"><details><summary><span class="yes">已通过</span>　E14.1　Local displacement in the stress Ward identity　<small>1/5 分</small></summary><p lang="en">§§1–4, all four displacement contacts, finite Haar and ordering terms</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/stress.md">stress.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -1936,8 +2016,9 @@ The full literal donor overlap matrix, one adjoint Majorana field and fixed Bere
 Apply every clause to this regulator and its own sources.
 E14.2 retains the separate normalized stress tensor, improvement and full translation Ward identities, identification with the reconstructed generators and physical vacuum-energy normalization in the same continuum theory.
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E14.1">#E14.1</a><br><code>bf3718a1d3c2a7b0b8403ca47353760dadd0248acc03a86aa4f0ca51161c53cd</code></small></details></article>
-<article id="E15.1" data-ok="0"><details><summary><span class="badge">候选</span>　E15.1　Consistency of the local odd bracket and displacement　<small>1/5 分</small></summary><p lang="en">§§1–3,5, both odd orderings, full link response, symmetric and asymmetric lifts</p>
+<a href="reviews/E14.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E14.1">#E14.1</a><br><code>710781bb7bfd0bd7998a5dd50706fe7120d259341dde3949600c7de360ee01ac</code></small></details></article>
+<article id="E15.1" data-ok="1"><details><summary><span class="yes">已通过</span>　E15.1　Consistency of the local odd bracket and displacement　<small>1/5 分</small></summary><p lang="en">§§1–3,5, both odd orderings, full link response, symmetric and asymmetric lifts</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/stress.md">stress.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -1959,8 +2040,9 @@ The full literal donor overlap matrix, one adjoint Majorana field and fixed Bere
 Apply every clause to this regulator and its own sources.
 E15.2 retains full quantum consistency of the renormalized sources, including the allowed local counterterms or direct vanishing, gauge invariance, global anomalies and every required source sector on the physical trajectory.
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E15.1">#E15.1</a><br><code>ca37b185951adfad662fe3c4d114f4609c1df6d49ad3dac57af2df639953d36b</code></small></details></article>
-<article id="E11" data-ok="0"><details><summary><span class="badge">候选</span>　E11　Prove separated supersymmetry Ward identities for every physical insertion　<small>1 分</small></summary><p lang="en">Direct proof §§1–2 on the common zero reference. Both chiralities beside arbitrary fixed lists with a positive margin, including measured and auxiliary probes and all saturations. The nonseparated defect and equation gates remain separate.</p>
+<a href="reviews/E15.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E15.1">#E15.1</a><br><code>21b23196a579f32609083d87ef3268448e91417641dfd9fc880bb78f31729aab</code></small></details></article>
+<article id="E11" data-ok="1"><details><summary><span class="yes">已通过</span>　E11　Prove separated supersymmetry Ward identities for every physical insertion　<small>1 分</small></summary><p lang="en">Direct proof §§1–2 on the common zero reference. Both chiralities beside arbitrary fixed lists with a positive margin, including measured and auxiliary probes and all saturations. The nonseparated defect and equation gates remain separate.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/nulls.md">nulls.md</a>
 <a href="proofs/separated.md">separated.md</a>
@@ -1984,8 +2066,9 @@ The algebraic square on bosonic Fourier probes does not imply the single-variati
 Prove both separated Ward laws in all SU(3) singlet channels.
 Map 1.40 dependencies E07 E09 E10 E15
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E11">#E11</a><br><code>c502dd9e23c345dc7319527fd9a35c590920724e2637264569a60bb0714f942b</code></small></details></article>
-<article id="F01" data-ok="0"><details><summary><span class="badge">候选</span>　F01　Well-defined localized supercharge approximants　<small>1/2 分</small></summary><p lang="en">Both localized chiral families with original normalization, graph estimates (2) and local action (3) in the selected phase.</p>
+<a href="reviews/E11.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E11">#E11</a><br><code>1311f624eba6ddf3bc9bd678884a3e37f8721ff0a92520f08c18ef5f4327f95a</code></small></details></article>
+<article id="F01" data-ok="1"><details><summary><span class="yes">已通过</span>　F01　Well-defined localized supercharge approximants　<small>1/2 分</small></summary><p lang="en">Both localized chiral families with original normalization, graph estimates (2) and local action (3) in the selected phase.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/plateau.md">plateau.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -1998,8 +2081,9 @@ Prove these operators act on a specified dense physical domain with quantitative
 Realize the localized charges on that reconstructed SU(3) sector.
 Map 1.40 dependencies D09 D12 E09
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#F01">#F01</a><br><code>7dbaf9886169c10fc8509a0fdbe0d470ab5f373850d98e9065d3877027f09ba1</code></small></details></article>
-<article id="F02" data-ok="0"><details><summary><span class="badge">候选</span>　F02　Infrared limit of the supercharge operators　<small>1 分</small></summary><p lang="en">§§1–3 direct spectral domination by local commutators, explicit common complex compact time filter and strong estimates on the local core in all graph powers.</p>
+<a href="reviews/F01.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#F01">#F01</a><br><code>220f82312cf2426dcde1c32651f0bf55be7aa3a0389c3e4bd1f8802b7fb64a5c</code></small></details></article>
+<article id="F02" data-ok="1"><details><summary><span class="yes">已通过</span>　F02　Infrared limit of the supercharge operators　<small>1 分</small></summary><p lang="en">§§1–3 direct spectral domination by local commutators, explicit common complex compact time filter and strong estimates on the local core in all graph powers.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/filter.md">filter.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -2013,8 +2097,9 @@ Control massless long-distance and boundary contributions without assuming a spe
 Prove convergence and profile independence with its actual infrared estimates.
 Map 1.40 dependencies F01 D12 E11
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#F02">#F02</a><br><code>f1e0fe0c5b79f0777488d5d14d3fec2b6f8fe2777a6b85afe22756204483f201</code></small></details></article>
-<article id="F03" data-ok="0"><details><summary><span class="badge">候选</span>　F03　Time independence and absence of charge leakage　<small>1/2 分</small></summary><p lang="en">§4 each individual spatial flux component, physical time independence and commutation.</p>
+<a href="reviews/F02.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#F02">#F02</a><br><code>c61e81883db507dd7c57692931e1bef17ea2b26e672fa84a5a845b5ef242122a</code></small></details></article>
+<article id="F03" data-ok="1"><details><summary><span class="yes">已通过</span>　F03　Time independence and absence of charge leakage　<small>1/2 分</small></summary><p lang="en">§4 each individual spatial flux component, physical time independence and commutation.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/filter.md">filter.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -2027,8 +2112,9 @@ Pass the local current conservation equation to the global charge only after est
 Exclude leakage in the selected sector and prove time independence.
 Map 1.40 dependencies F02 E11 D08
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#F03">#F03</a><br><code>7afcd2795bf76ad52c265860298183d8277a0b6d3131e401887de2adae4966c4</code></small></details></article>
-<article id="F04" data-ok="0"><details><summary><span class="badge">候选</span>　F04　Closability and Majorana adjoint relations　<small>1/2 分</small></summary><p lang="en">§§1–2 actual adjoint pair and maximal heat domains, form intersections for arbitrary spinor combinations.</p>
+<a href="reviews/F03.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#F03">#F03</a><br><code>b1d768bace3a9299fee43746960ecea8ddc225ecec12dc97e7e226a3dd43e846</code></small></details></article>
+<article id="F04" data-ok="1"><details><summary><span class="yes">已通过</span>　F04　Closability and Majorana adjoint relations　<small>1/2 分</small></summary><p lang="en">§§1–2 actual adjoint pair and maximal heat domains, form intersections for arbitrary spinor combinations.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/domains.md">domains.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -2040,8 +2126,9 @@ Identify domains of the closed operators and do not infer an adjoint relation so
 Verify the Majorana adjoints, closures and domains of those charges.
 Map 1.40 dependencies F02 D09
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#F04">#F04</a><br><code>2196ca765b73d692ec275b2ef4734130b1413a3a45454bf1a62e98606adcabb4</code></small></details></article>
-<article id="F05" data-ok="0"><details><summary><span class="badge">候选</span>　F05　One dense invariant domain for charge products　<small>1 分</small></summary><p lang="en">§2 invariant compact polynomial core with quantitative products at distinct separated radii, using the previously proved vacuum input.</p>
+<a href="reviews/F04.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#F04">#F04</a><br><code>46eec994b659664c710c4c44c1defe0d588472fbe4701de5a02578c50a8e9b8c</code></small></details></article>
+<article id="F05" data-ok="1"><details><summary><span class="yes">已通过</span>　F05　One dense invariant domain for charge products　<small>1 分</small></summary><p lang="en">§2 invariant compact polynomial core with quantitative products at distinct separated radii, using the previously proved vacuum input.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/domains.md">domains.md</a>
 <a href="proofs/filter.md">filter.md</a>
@@ -2056,8 +2143,9 @@ Vacuum inclusion and vacuum annihilation are checked separately in F10; do not a
 Exhibit one invariant dense product domain for the reconstructed fields and generators.
 Map 1.40 dependencies F03 F04 D09
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#F05">#F05</a><br><code>1ed12fd4cec668d45ae7f547c9bc51b7d098cdcabadcd6329438b4774023f720</code></small></details></article>
-<article id="E14.2" data-ok="0"><details><summary><span class="badge">候选</span>　E14.2　The normalized stress tensor, improvements, generators and vacuum energy　<small>4/5 分</small></summary><p lang="en">Normalized symmetric tensor, both improvement directions and all polynomial and measured-frame translation contacts. Momentum §§1–2, translations §§1–3, real §§1–3. Physical core and full-space heat realizations with strong resolvent convergence at zero mass.</p>
+<a href="reviews/F05.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#F05">#F05</a><br><code>f27f2fdcf4008a66a3d8f10d27611e22276ca3456cb545edfc6491666a77a274</code></small></details></article>
+<article id="E14.2" data-ok="1"><details><summary><span class="yes">已通过</span>　E14.2　The normalized stress tensor, improvements, generators and vacuum energy　<small>4/5 分</small></summary><p lang="en">Normalized symmetric tensor, both improvement directions and all polynomial and measured-frame translation contacts. Momentum §§1–2, translations §§1–3, real §§1–3. Physical core and full-space heat realizations with strong resolvent convergence at zero mass.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/momentum.md">momentum.md</a>
 <a href="proofs/nested.md">nested.md</a>
@@ -2095,8 +2183,9 @@ Apply every clause to this regulator and its own sources.
 E14.2 retains the separate normalized stress tensor, improvement and full translation Ward identities, identification with the reconstructed generators and physical vacuum-energy normalization in the same continuum theory.
 Map 1.40 dependencies E14.1
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E14.2">#E14.2</a><br><code>69f130b69e72a33608b1635cb71fc7ba3a828bc5a03acc417033581b06347ad1</code></small></details></article>
-<article id="E07.2" data-ok="0"><details><summary><span class="badge">候选</span>　E07.2　Unrestricted normalized defect on the physical trajectory　<small>9/5 分</small></summary><p lang="en">criticaldefect §§1–5 with assignments §§1–5 and multiple §§1–4 on each common subset, simultaneous defects and rough rows at m=0</p>
+<a href="reviews/E14.2.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E14.2">#E14.2</a><br><code>fc8584735cb33113f7cd4d30b343c03aec793e484e221d15eb50e256b978d336</code></small></details></article>
+<article id="E07.2" data-ok="1"><details><summary><span class="yes">已通过</span>　E07.2　Unrestricted normalized defect on the physical trajectory　<small>9/5 分</small></summary><p lang="en">criticaldefect §§1–5 with assignments §§1–5 and multiple §§1–4 on each common subset, simultaneous defects and rough rows at m=0</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/assignments.md">assignments.md</a>
 <a href="proofs/bareflux.md">bareflux.md</a>
@@ -2151,8 +2240,9 @@ Apply every clause to this regulator and its own sources.
 E07.2 retains the full physical normalized defect for unrestricted sources, critical calibration, operator mixing and every original regulator-specific clause including the collar, reconstruction, gauge force and low-energy fermion backreaction where applicable. The first leaf requires control of the extra breaking insertion. Ordinary source estimates and current normalization by themselves cannot discharge it.
 Map 1.40 dependencies E07.1
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E07.2">#E07.2</a><br><code>965087a543ee8f2a2448434de09fb7f6dfcd88e7654c87626462ee000cf1e060</code></small></details></article>
-<article id="E08.2" data-ok="0"><details><summary><span class="badge">候选</span>　E08.2　The full local quantum breaking and all physical channels　<small>8/5 分</small></summary><p lang="en">equations §3, multiple §§1–4, criticaldefect §§1–5 with the two independent original row calculations, their simultaneous source convention and elementary finite parts in marked, allocation, elementary and twomarks. Includes the lifted incidence and conditional output at m=0.</p>
+<a href="reviews/E07.2.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E07.2">#E07.2</a><br><code>61373a30b843ffdc7b261f81c063228d1b5a62f4be1351d76cc7bd14acb6344a</code></small></details></article>
+<article id="E08.2" data-ok="1"><details><summary><span class="yes">已通过</span>　E08.2　The full local quantum breaking and all physical channels　<small>8/5 分</small></summary><p lang="en">equations §3, multiple §§1–4, criticaldefect §§1–5 with the two independent original row calculations, their simultaneous source convention and elementary finite parts in marked, allocation, elementary and twomarks. Includes the lifted incidence and conditional output at m=0.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/allocation.md">allocation.md</a>
 <a href="proofs/criticaldefect.md">criticaldefect.md</a>
@@ -2194,8 +2284,9 @@ Apply every clause to this regulator and its own sources.
 E08.2 retains the full regulator-specific local renormalization of the quantum breaking, with common relevant, marginal, equation and contact coefficients, physical coarse fields and the complete uniform remainder on the actual trajectory, or a direct proof meeting the original acceptance.
 Map 1.40 dependencies E08.1
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E08.2">#E08.2</a><br><code>037785d5f9096eef65634a8cdd5ee1fec70a07b190958e405f9b471e4dafdca4</code></small></details></article>
-<article id="E10.2" data-ok="0"><details><summary><span class="badge">候选</span>　E10.2　Both renormalized field equations and all composite contacts　<small>4/5 分</small></summary><p lang="en">equations §§1–2 with the complete incident sets of marked §§1–4, separate site, bond and physical contacts in incidences, edgejets and isolated, and both allocations of twomarks on the current channel. Zero reference.</p>
+<a href="reviews/E08.2.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E08.2">#E08.2</a><br><code>bdac6a8f9b4c2e6debf7806458b0ebefb48d862fba08035c827cf580391e18b5</code></small></details></article>
+<article id="E10.2" data-ok="1"><details><summary><span class="yes">已通过</span>　E10.2　Both renormalized field equations and all composite contacts　<small>4/5 分</small></summary><p lang="en">equations §§1–2 with the complete incident sets of marked §§1–4, separate site, bond and physical contacts in incidences, edgejets and isolated, and both allocations of twomarks on the current channel. Zero reference.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/contacts.md">contacts.md</a>
 <a href="proofs/deletions.md">deletions.md</a>
@@ -2230,8 +2321,9 @@ Apply every clause to this regulator and its own sources.
 E10.2 retains both renormalized field equations in one continuum source functional, all arbitrary composite contacts and their justified use in the current-channel substitution. An identification obtained by differentiating the entire tagged density does not establish every separate contact.
 Map 1.40 dependencies E10.1
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E10.2">#E10.2</a><br><code>de1c682379e6f36002b38fdcfc2613af70cb3bef0d7f2daf26eed31fd46481a7</code></small></details></article>
-<article id="E12.2" data-ok="0"><details><summary><span class="badge">候选</span>　E12.2　The full normalized transformation and its operator mixing　<small>4/5 分</small></summary><p lang="en">marked §§1–4 and allocation §§1–3 on the full physical labels, elementary §§1–3 and twomarks §§1–3 for every measured mark, including the separate contact compensation, unit and conditional classes at m=0.</p>
+<a href="reviews/E10.2.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E10.2">#E10.2</a><br><code>74a02c21dfc78782a6d63d8a871852f3ca912b0b4eca6397e3f35b733c701aca</code></small></details></article>
+<article id="E12.2" data-ok="1"><details><summary><span class="yes">已通过</span>　E12.2　The full normalized transformation and its operator mixing　<small>4/5 分</small></summary><p lang="en">marked §§1–4 and allocation §§1–3 on the full physical labels, elementary §§1–3 and twomarks §§1–3 for every measured mark, including the separate contact compensation, unit and conditional classes at m=0.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/allocation.md">allocation.md</a>
 <a href="proofs/elementary.md">elementary.md</a>
@@ -2263,8 +2355,9 @@ Apply every clause to this regulator and its own sources.
 E12.2 requires the full renormalized supercurrent transformation on every physical generator and all allowed products, the complete gauge and fermionic action with mixing and exact coefficients, the physical normalization and its preservation under improvement and changes of contact scheme. A bound for a combination of variations leaves the individual transformation problem open.
 Map 1.40 dependencies E12.1
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E12.2">#E12.2</a><br><code>a11ae288cd6317fda1dacad05af29611dcd2a8832a686ca8a76aca8f01cab45c</code></small></details></article>
-<article id="E16.1" data-ok="0"><details><summary><span class="badge">候选</span>　E16.1　Joint ordered odd responses and a stress variation　<small>1/5 分</small></summary><p lang="en">§§1–5, ordered action blocks through the marked stress identity</p>
+<a href="reviews/E12.2.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E12.2">#E12.2</a><br><code>e230b47202431b3fdd178921e9f025ebbff3dc448c49743d288dd78e4196c08c</code></small></details></article>
+<article id="E16.1" data-ok="1"><details><summary><span class="yes">已通过</span>　E16.1　Joint ordered odd responses and a stress variation　<small>1/5 分</small></summary><p lang="en">§§1–5, ordered action blocks through the marked stress identity</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/ordered.md">ordered.md</a>
 </div><div class="tabs"><b>上游</b>
@@ -2287,8 +2380,9 @@ The full literal donor overlap matrix, one adjoint Majorana field and fixed Bere
 Apply every clause to this regulator and its own sources.
 E16.2 retains the complete renormalized source functional or equivalent hierarchy with all four real supersymmetries, all stress and multi-current contacts, physical normalizations, conjugation, permutations, restrictions and every sector in one compatible prescription on the target trajectory.
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E16.1">#E16.1</a><br><code>c06c64c92d216070ace3601524a47f54b29948ec71ab24e6adbbe03df7997574</code></small></details></article>
-<article id="F07" data-ok="0"><details><summary><span class="badge">候选</span>　F07　Spinor covariance and translation compatibility of the charges　<small>1/2 分</small></summary><p lang="en">Weyl and conjugate rows on their transported maximal domains in domains §3, infinitesimal translations and the local graph core used for the stress.</p>
+<a href="reviews/E16.1.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E16.1">#E16.1</a><br><code>5b0a8210d1ce96b9ccb0764ea970e182f8afa92d801c64f104329529d34c2cb9</code></small></details></article>
+<article id="F07" data-ok="1"><details><summary><span class="yes">已通过</span>　F07　Spinor covariance and translation compatibility of the charges　<small>1/2 分</small></summary><p lang="en">Weyl and conjugate rows on their transported maximal domains in domains §3, infinitesimal translations and the local graph core used for the stress.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/domains.md">domains.md</a>
 <a href="proofs/lorentz.md">lorentz.md</a>
@@ -2303,8 +2397,9 @@ Prove their commutators with physical translations and their covariance domains,
 Prove covariance on that domain with the reconstructed translations.
 Map 1.40 dependencies F05 D08 E14
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#F07">#F07</a><br><code>96d9f6ca17b4d2892090828b756cd12fc486e5b22d3c9234e09542da6ceb797e</code></small></details></article>
-<article id="E15.2" data-ok="0"><details><summary><span class="badge">候选</span>　E15.2　Full quantum consistency, residual breaking and anomaly matching　<small>4/5 分</small></summary><p lang="en">consistency §§1–3 and its full chain. Transpose §§1–3 on original coefficients, compression through threshold for the common disk, momenta and normalproducts (1)–(7) including the added physical equation columns of auxiliaryjets, residues and anomalies at all ranks. No independent threshold assumption.</p>
+<a href="reviews/F07.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#F07">#F07</a><br><code>ac014ed63988007f63b264d516de1522e251416fca4f816d908abd02f8fd253d</code></small></details></article>
+<article id="E15.2" data-ok="1"><details><summary><span class="yes">已通过</span>　E15.2　Full quantum consistency, residual breaking and anomaly matching　<small>4/5 分</small></summary><p lang="en">consistency §§1–3 and its full chain. Transpose §§1–3 on original coefficients, compression through threshold for the common disk, momenta and normalproducts (1)–(7) including the added physical equation columns of auxiliaryjets, residues and anomalies at all ranks. No independent threshold assumption.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/anomalies.md">anomalies.md</a>
 <a href="proofs/auxiliaryjets.md">auxiliaryjets.md</a>
@@ -2370,8 +2465,9 @@ Apply every clause to this regulator and its own sources.
 E15.2 retains full quantum consistency of the renormalized sources, including the allowed local counterterms or direct vanishing, gauge invariance, global anomalies and every required source sector on the physical trajectory.
 Map 1.40 dependencies E15.1
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E15.2">#E15.2</a><br><code>b1b402d7c8fccb5b121178fb67949efd1fb9c3c2e5512168cf50a4ffd24af54d</code></small></details></article>
-<article id="E13.2" data-ok="0"><details><summary><span class="badge">候选</span>　E13.2　Stress tensor, surface terms and complete renormalized current products　<small>4/5 分</small></summary><p lang="en">currentpair §§1–3, (1)–(3) with tensor (4)–(5) and physical pair factor two. On every incident subset use nested (1)–(5), transpose (1)–(3) and normalproducts (2)–(7) after the invariant pair substitution.</p>
+<a href="reviews/E15.2.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E15.2">#E15.2</a><br><code>c06f4e6560a26488cf00b25b03ea24935a2359a26b4086841bd98d7b9686e98b</code></small></details></article>
+<article id="E13.2" data-ok="1"><details><summary><span class="yes">已通过</span>　E13.2　Stress tensor, surface terms and complete renormalized current products　<small>4/5 分</small></summary><p lang="en">currentpair §§1–3, (1)–(3) with tensor (4)–(5) and physical pair factor two. On every incident subset use nested (1)–(5), transpose (1)–(3) and normalproducts (2)–(7) after the invariant pair substitution.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/contacts.md">contacts.md</a>
 <a href="proofs/currentpair.md">currentpair.md</a>
@@ -2409,8 +2505,9 @@ Apply every clause to this regulator and its own sources.
 E13.2 requires the entire renormalized multi-current hierarchy on the target physical trajectory, including all overlapping limits and identification of the current-current contact with the stress tensor, gauge, derivative, improvement and possible surface terms. The complete original current-current contact and every extension must agree in the same prescription on their common physical domain, including after any change of method. The local distributional result alone gives no Hilbert-space charge algebra.
 Map 1.40 dependencies E13.1
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E13.2">#E13.2</a><br><code>921fbb64f857077a613b308ac19e0fd4f28c571508d580b77f35cd6f57b46998</code></small></details></article>
-<article id="E16.2" data-ok="0"><details><summary><span class="badge">候选</span>　E16.2　The complete normalized functional for all four supersymmetries　<small>4/5 分</small></summary><p lang="en">family §§1–3 all polynomial, measured and marked inputs, original ordered changes in transpose and the mixed triple of triplehit (1)–(3). Includes normalproducts (6), physical normalization, projection and phase preparation.</p>
+<a href="reviews/E13.2.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E13.2">#E13.2</a><br><code>51867fa5a5a1c6f2de2287a214c96498e9b2752356e778e1c8b8c347cea72cba</code></small></details></article>
+<article id="E16.2" data-ok="1"><details><summary><span class="yes">已通过</span>　E16.2　The complete normalized functional for all four supersymmetries　<small>4/5 分</small></summary><p lang="en">family §§1–3 all polynomial, measured and marked inputs, original ordered changes in transpose and the mixed triple of triplehit (1)–(3). Includes normalproducts (6), physical normalization, projection and phase preparation.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/anomalies.md">anomalies.md</a>
 <a href="proofs/assignments.md">assignments.md</a>
@@ -2455,8 +2552,9 @@ Apply every clause to this regulator and its own sources.
 E16.2 retains the complete renormalized source functional or equivalent hierarchy with all four real supersymmetries, all stress and multi-current contacts, physical normalizations, conjugation, permutations, restrictions and every sector in one compatible prescription on the target trajectory.
 Map 1.40 dependencies E16.1
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#E16.2">#E16.2</a><br><code>2fd8f5439a01e4c5e8f81925ea28800337efd34385122a788fefadd70ba6116a</code></small></details></article>
-<article id="F06" data-ok="0"><details><summary><span class="badge">候选</span>　F06　Correct supersymmetry action on the physical observable algebra　<small>1/2 分</small></summary><p lang="en">action §§1–3, locality (3), plateau (3), fullcone §3 with family §2. Both original marked rows, arbitrary local singlets and the whole generated algebra in the selected space.</p>
+<a href="reviews/E16.2.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#E16.2">#E16.2</a><br><code>ecd215772b24a1e17dc46bc35c154ecd9b25ce25b42a29299031d4d8386a716b</code></small></details></article>
+<article id="F06" data-ok="1"><details><summary><span class="yes">已通过</span>　F06　Correct supersymmetry action on the physical observable algebra　<small>1/2 分</small></summary><p lang="en">action §§1–3, locality (3), plateau (3), fullcone §3 with family §2. Both original marked rows, arbitrary local singlets and the whole generated algebra in the selected space.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/action.md">action.md</a>
 <a href="proofs/domains.md">domains.md</a>
@@ -2480,8 +2578,9 @@ The statement concerns the physical Hilbert space, not merely a cohomology class
 Identify the action on all observables including the new SU(3) composites.
 Map 1.40 dependencies F05 E12 E16
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#F06">#F06</a><br><code>4aab7282f5fb16060d9e83bf5d16335ca80d3436b2b541f209882d4c3c6aaf8b</code></small></details></article>
-<article id="F08" data-ok="0"><details><summary><span class="badge">候选</span>　F08　The mixed charge anticommutator equals physical four-momentum　<small>1 分</small></summary><p lang="en">brackets §§1–2, currentpair (1), momentum (1)–(4), real §3, domains (1)–(4), fullcone §§1–2. The factor two, measured space, joint operator core and same generator group.</p>
+<a href="reviews/F06.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#F06">#F06</a><br><code>02d26bf33470c7153edcb983d3ca8a4028222218c28be09a4fe4c991b8ac558c</code></small></details></article>
+<article id="F08" data-ok="1"><details><summary><span class="yes">已通过</span>　F08　The mixed charge anticommutator equals physical four-momentum　<small>1 分</small></summary><p lang="en">brackets §§1–2, currentpair (1), momentum (1)–(4), real §3, domains (1)–(4), fullcone §§1–2. The factor two, measured space, joint operator core and same generator group.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/action.md">action.md</a>
 <a href="proofs/brackets.md">brackets.md</a>
@@ -2508,8 +2607,9 @@ An equality between formal transformations, expectation values in a few states, 
 Fix the mixed algebra to twice the physical momentum from the same stress normalization.
 Map 1.40 dependencies F05 F06 F07 E13 E14
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#F08">#F08</a><br><code>dae62b66a1c6e14015381196edaa34a063d26e5f6dc83646966d1a525ec9b3e7</code></small></details></article>
-<article id="F09" data-ok="0"><details><summary><span class="badge">候选</span>　F09　Same-chirality algebra and the allowed surface/topological terms　<small>3/2 分</small></summary><p lang="en">surface §§1–2 and brackets §2 with currentpair (2), both chiralities and adjoints, the nonzero charged derivatives and their graph limits only in the specified vacuum sector.</p>
+<a href="reviews/F08.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#F08">#F08</a><br><code>79ad1dd4798270d521f886f6ce060447521599c8ab94747549ac3a976c9ecf82</code></small></details></article>
+<article id="F09" data-ok="1"><details><summary><span class="yes">已通过</span>　F09　Same-chirality algebra and the allowed surface/topological terms　<small>3/2 分</small></summary><p lang="en">surface §§1–2 and brackets §2 with currentpair (2), both chiralities and adjoints, the nonzero charged derivatives and their graph limits only in the specified vacuum sector.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/anomalies.md">anomalies.md</a>
 <a href="proofs/brackets.md">brackets.md</a>
@@ -2533,8 +2633,9 @@ Verify consistency of the completed graded algebra on the common domain.
 Control same-chirality and surface terms in that vacuum sector with the SU(3) center and discrete axial data.
 Map 1.40 dependencies F05 F06 F08 E13 E16
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#F09">#F09</a><br><code>9f2fca96c85b6af400d2fe9e54e0f3593c6f87e81235afe44d228548e6120e27</code></small></details></article>
-<article id="D01.2" data-ok="0"><details><summary><span class="badge">候选</span>　D01.2　Complete physical two-point family, including the low spectrum　<small>6/5 分</small></summary><p lang="en">residual §§1–4, uncut §§1–2, sharp §§1–4 and all cited estimates in the attached proofs. The separate opposite-line estimate is confined to the elementary zero-mass test.</p>
+<a href="reviews/F09.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#F09">#F09</a><br><code>bc87a8dc142cb667e100a5f08ebc3c84d8a86096ac1dac24cf9b7f0beb6fb0ab</code></small></details></article>
+<article id="D01.2" data-ok="1"><details><summary><span class="yes">已通过</span>　D01.2　Complete physical two-point family, including the low spectrum　<small>6/5 分</small></summary><p lang="en">residual §§1–4, uncut §§1–2, sharp §§1–4 and all cited estimates in the attached proofs. The separate opposite-line estimate is confined to the elementary zero-mass test.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/cellrow.md">cellrow.md</a>
 <a href="proofs/currentbound.md">currentbound.md</a>
@@ -2677,8 +2778,9 @@ Apply every clause to this regulator and its own sources.
 D01.2 retains convergence for the full renormalized physical two-point family with the original low and high energy requirements, separations, volume, contacts and test rows on the actual common trajectory.
 Map 1.40 dependencies D01.1
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#D01.2">#D01.2</a><br><code>6ff7fc6ba92c73b46a50f1563363c3795986f25c6ff916ef9fc25dccefedc938</code></small></details></article>
-<article id="F10" data-ok="0"><details><summary><span class="badge">候选</span>　F10　A supersymmetric vacuum in the constructed theory　<small>1 分</small></summary><p lang="en">Ground §§1–3, join §§1–5 and the cited input register. Vacuum on the physical generator domains and common AP witnesses under the indicated analytic inputs. Sametime §§1–3 gives an additional joint limit after E15.2.</p>
+<a href="reviews/D01.2.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#D01.2">#D01.2</a><br><code>4d053509f0359056ade5e613693b1cb3c8ab3fa969b5e499b59f9e29cf46f11d</code></small></details></article>
+<article id="F10" data-ok="1"><details><summary><span class="yes">已通过</span>　F10　A supersymmetric vacuum in the constructed theory　<small>1 分</small></summary><p lang="en">Ground §§1–3, join §§1–5 and the cited input register. Vacuum on the physical generator domains and common AP witnesses under the indicated analytic inputs. Sametime §§1–3 gives an additional joint limit after E15.2.</p>
 <div class="tabs"><b>证据</b>
 <a href="proofs/ground.md">ground.md</a>
 <a href="proofs/join.md">join.md</a>
@@ -2794,7 +2896,8 @@ Demonstrate absence of infrared charge divergence on the vacuum and distinguish 
 Prove vacuum membership and annihilation by all four real charges and join the entire dependency chain.
 Map 1.40 dependencies F08 F09 D12
 </div>
-<small>OpenAI Codex GPT-6 /root　<a href="#F10">#F10</a><br><code>0e7b1b82f0e8b27b5c1e832e293dae80ea41b141317f1f71abb833ecf0fb6731</code></small></details></article>
+<a href="reviews/F10.md">Google Antigravity (Gemini, Google DeepMind) · AI · accept</a>
+<small>OpenAI Codex GPT-6 /root　<a href="#F10">#F10</a><br><code>d643a14657be082cfeb43a66278105bbd632b2f658c9629637c79c687e95db88</code></small></details></article>
 </main><script>
 const el=id=>document.getElementById(id);
 const rows=[...document.querySelectorAll("article")];

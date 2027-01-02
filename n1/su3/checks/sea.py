@@ -20,7 +20,7 @@ def test(D, singular):
     DA = I - S @ (I - D) @ S
     B = D + (I - D) * diag[None, :]
     close((C @ DA).T, -C @ DA)
-    close(pfaffian(C @ DA)**2 / np.linalg.det(B), 1., 1e-9)
+    close(pfaffian(C @ DA)**2 / np.linalg.eigvals(B).prod(), 1., 1e-9)
     close(np.linalg.inv(DA), I + S @ np.linalg.solve(B, I - D) @ S)
 
     m = .023

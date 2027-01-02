@@ -104,7 +104,7 @@ def run():
         pf = pfaffian(M)
         if pf.real <= 0 or abs(pf.imag) > 2e-10 * pf.real:
             raise ValueError("positive orientation")
-        close(pf**2 / np.linalg.det(M), 1)
+        close(pf**2 / np.linalg.eigvals(M).prod(), 1)
         close(-pfaffian(M[2:, 2:]) / pf, np.linalg.inv(M)[0, 1])
     # Each AP wrap is cancelled on four real off-diagonal colours.
     flat = {(x, mu): np.diag([-1, -1, 1]) if x[mu] else eye(3) for x, mu in U}
