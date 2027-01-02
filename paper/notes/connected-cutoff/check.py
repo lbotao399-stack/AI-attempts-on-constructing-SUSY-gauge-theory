@@ -9,7 +9,7 @@ import subprocess
 import tempfile
 
 HERE = Path(__file__).resolve().parent
-ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
+ROOTS = ["GramAdmissible", "VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
          "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "BroadCriterion", "FlatCircle", "HiddenFlow", "MeshLocal", "HiddenCompare", "CoreMonth", "PriceMonth", "PriceSchedule", "PriceJoined", "SharpSites"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
@@ -344,6 +344,8 @@ AUDIT = {
        haarGram_wilson haarGram_eq_of_trace haarGram_trace_profile haarGram_trace_endpoint
        physicalBump_cutoff unitBump_gram unitBump_cutoff haarGram_exists
        gram_regular gram_lattice
+       gramTurn_trace gramTurn_smooth gram_radial gram_jet_bound gram_jet_piece
+       gram_borel gram_glue gram_square gram_trace_extension haarGram_cutoff haarGram_admissible
        orientedPair_skew orientedPair_form gaussian_add gaussian_pair_difference
        gaussian_pair_reversed gaussian_mixed_difference gaussian_span_iff
        gaussian_even_reading gaussian_even_word gaussian_reading_ext marked_berezin_parity
@@ -538,7 +540,13 @@ def source(module, project, normal):
     return f"import Mathlib.{extra}\n\n" + text if extra else text
 
 
-def check(project, temp, normal):
+GRAM_MODULES = (
+    "GramCutoff", "GramWeight", "GramTurn", "GramRadial", "GramJetPiece",
+    "GramBorel", "GramGlue", "GramSquare", "GramTrace", "GramAdmissible",
+)
+
+
+def check(project, temp, normal, gram_only=False):
     verify_flow_sources(project)
     paths = [str(Path(p).resolve()) for p in os.environ["LEAN_PATH"].split(os.pathsep)]
     env = dict(os.environ, LEAN_PATH=os.pathsep.join([str(temp), *paths]))
@@ -561,18 +569,28 @@ def check(project, temp, normal):
                        cwd=temp, env=env, check=True)
         visited.add(module)
 
-    for root in ROOTS:
+    roots = ["GramAdmissible"] if gram_only else ROOTS
+    for root in roots:
         build(root)
     names = [ns + "." + n for ns, members in AUDIT.items() for n in members.split()]
     public = []
-    for path in HERE.rglob("*.lean"):
+    if gram_only:
+        paths_to_check = [HERE / (m + ".lean") for m in GRAM_MODULES]
+        if set(GRAM_MODULES) != {m for m in visited if (HERE / (m.replace(".", "/") + ".lean")).is_file()}:
+            raise SystemExit("Gram dependency list changed")
+        selected = AUDIT["Paper.ConnectedCutoff"].split()
+        names = ["Paper.ConnectedCutoff." + n for n in
+                 selected[selected.index("haarGram_translate"):selected.index("haarGram_admissible") + 1]]
+    else:
+        paths_to_check = HERE.rglob("*.lean")
+    for path in paths_to_check:
         module = ".".join(path.relative_to(HERE).with_suffix("").parts)
         if module not in visited:
             raise SystemExit(f"Module not replayed: {module}")
         public.extend(re.findall(r"^(?:@\[simp\] )?(?:theorem|lemma) (\w+)", path.read_text(), re.M))
     if sorted(public) != sorted(n.rsplit(".", 1)[1] for n in names):
         raise SystemExit("Public theorem list differs from the axiom audit")
-    lines = [f"import {m}" for m in ROOTS] + [f"#print axioms {n}" for n in names]
+    lines = [f"import {m}" for m in roots] + [f"#print axioms {n}" for n in names]
     (temp / "Audit.lean").write_text("\n".join(lines) + "\n")
     out = subprocess.run([*cli, "Audit.lean"], cwd=temp, env=env,
                          text=True, stdout=subprocess.PIPE)
@@ -592,6 +610,8 @@ if __name__ == "__main__":
     parser.add_argument("project", type=Path, help="assembled Lean project under formal/setup.sh")
     parser.add_argument("--normal-imports", action="store_true",
                         help="keep the umbrella Mathlib imports of all parent modules")
+    parser.add_argument("--gram-only", action="store_true",
+                        help="check the trace extension, Wilson factor and finite functional")
     args = parser.parse_args()
     with tempfile.TemporaryDirectory() as tmp:
-        check(args.project.resolve(strict=True), Path(tmp), args.normal_imports)
+        check(args.project.resolve(strict=True), Path(tmp), args.normal_imports, args.gram_only)

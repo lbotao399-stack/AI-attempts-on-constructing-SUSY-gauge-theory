@@ -1,0 +1,51 @@
+name: SU(2) cutoff and finite Wilson integral
+on:
+  push:
+    branches: [work/susy-retuned-rate-20270102]
+    paths:
+      - .github/workflows/gram-trace.yml
+      - paper/notes/connected-cutoff/Gram*.lean
+      - paper/notes/connected-cutoff/check.py
+permissions:
+  contents: read
+jobs:
+  trace:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      LEAN_NUM_THREADS: 3
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Check the pinned assembly
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -I -B paper/score.py --check
+          sh formal/setup.sh "$RUNNER_TEMP/gram" > "$RUNNER_TEMP/setup.log" 2>&1 || {
+            tail -c 3500 "$RUNNER_TEMP/setup.log"
+            exit 1
+          }
+          python3 -I -B - "$RUNNER_TEMP/gram" <<'PY'
+          from pathlib import Path
+          import sys
+          sys.path.insert(0, str(Path('formal').resolve()))
+          import receipt
+          diff = receipt.same_tree(Path(sys.argv[1]))
+          if diff:
+              raise SystemExit(f"Project source mismatch {diff[:5]}")
+          PY
+      - name: Compile with original imports and audit the complete cutoff chain
+        shell: bash
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/gram"
+          export ELAN_HOME="$work/elan" PATH="$work/elan/bin:$PATH"
+          note="$PWD/paper/notes/connected-cutoff"
+          (
+            cd "$work/project"
+            lake build YM.CF.Lattice.Overlap YM.CF.Lattice.Local YM.CF.Index.Mod4 YM.CF.Matter.Rep
+            lake env python3 -I -B "$note/check.py" "$PWD" --gram-only --normal-imports
+          )
+          git diff --exit-code -- formal paper/claims.json paper/score.py paper/STATUS.md paper/status_table.tex

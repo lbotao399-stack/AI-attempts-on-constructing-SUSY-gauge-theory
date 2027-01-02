@@ -166,8 +166,12 @@ includes the sixth-order correction and the charge-conjugate average.
 for the positive-type plaquette factor. [GramWeight.lean](GramWeight.lean)
 proves oriented positivity and integrability for its doubled lattice law.
 The finite comparison accepts either this concrete factor or any IsCutoff.
-The smooth extension of its scalar trace profile across 2 remains analytic
-in [PositiveCutoff.md](PositiveCutoff.md), outside the Lean replay.
+[GramAdmissible.lean](GramAdmissible.lean) proves the global smooth trace
+extension and `IsCutoff` for the autocorrelation itself. For any positive
+support budget the same normalized weight works for all finite tests,
+inverse couplings and periods. The Wilson positive-type assertion uses
+nonnegative inverse couplings. The finite oriented partition function is
+positive for every real inverse coupling.
 
 
 [TargetCutoff.lean](TargetCutoff.lean) proves nonvanishing of the oriented
@@ -324,6 +328,23 @@ flows and controlling local insertions uniformly remain open. See
 [Matched.md](Matched.md) for the exact normalizations and hypotheses.
 
 ## Replay
+
+For just the trace extension and the finite Wilson law, use the following
+from the repository root. This keeps the original imports and checks all
+public results of the ten modules, including the convolution and the
+finite Berezin integral. It does not issue a paper receipt.
+
+~~~sh
+work="$(mktemp -d)"
+note="$PWD/paper/notes/connected-cutoff"
+sh formal/setup.sh "$work"
+export ELAN_HOME="$work/elan" PATH="$work/elan/bin:$PATH"
+(
+  cd "$work/project"
+  lake build YM.CF.Lattice.Overlap YM.CF.Lattice.Local YM.CF.Index.Mod4 YM.CF.Matter.Rep
+  lake env python3 -I -B "$note/check.py" "$PWD" --gram-only --normal-imports
+)
+~~~
 
 Start in the repository root with a fresh work directory outside this tree.
 

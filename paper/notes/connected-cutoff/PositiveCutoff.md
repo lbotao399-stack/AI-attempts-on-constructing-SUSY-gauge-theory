@@ -82,3 +82,40 @@ W_\beta(g)=e^{(\beta/2)\operatorname{Re}\operatorname{Tr}g}\eta(g).
 $$
 
 The tensor norm is on the complexified Euclidean tensor power, with $u^{\otimes 0}=1$. The series is dominated by $e^\beta(\sum_j|v_j|)^2/D$ since $0\le b\le1$. This proves the gauge-weight input for the fixed smooth plaquette law. The auxiliary plateau used in `hard_finite` stays separate. Reflection positivity for the marked gluino functional still requires the fermionic comparison.
+
+## Trace extension in Lean
+
+[GramAdmissible](GramAdmissible.lean) uses the ambient matrix smoothness of
+the Haar integral directly. [GramTurn](GramTurn.lean) gives a curve with
+
+$$
+g(t)=\frac1{1+t^2}\begin{pmatrix}1-t^2&2t\\-2t&1-t^2\end{pmatrix},
+\qquad \operatorname{Re}\operatorname{tr}g(t)=2\frac{1-t^2}{1+t^2}.
+$$
+
+Thus $u(t)=\eta(g(t))$ is smooth and even. For $x>0$,
+
+$$
+\frac{d}{dx}u(\sqrt x)
+=\frac{u'(\sqrt x)}{2\sqrt x}
+=\frac12\int_0^1 u''(s\sqrt x)\,ds .
+$$
+
+[GramRadial](GramRadial.lean) proves the right derivative at zero as
+well, and iterates this procedure. [GramJetPiece](GramJetPiece.lean)
+and [GramBorel](GramBorel.lean) realize the resulting jet by a single
+smooth function. [GramGlue](GramGlue.lean) matches all its left derivatives
+to the right derivatives. [GramSquare](GramSquare.lean) therefore gives
+$h\in C^\infty(\mathbb R)$ with $h(t^2)=u(t)$.
+
+Let $s$ be Mathlib's smooth transition, zero below zero and one from
+one onwards. [GramTrace](GramTrace.lean) uses the global smooth function
+
+$$
+F(z)=h\!\left(\frac{2-z}{2+z s(z)}\right).
+$$
+
+Its denominator is at least two. On $1\le z\le2$ the argument is
+$t^2=(2-z)/(2+z)$, so $F$ agrees with the original trace profile.
+The endpoint criterion in [GramCutoff](GramCutoff.lean) completes the
+extension. The auxiliary function $F$ leaves all physical values unchanged.
