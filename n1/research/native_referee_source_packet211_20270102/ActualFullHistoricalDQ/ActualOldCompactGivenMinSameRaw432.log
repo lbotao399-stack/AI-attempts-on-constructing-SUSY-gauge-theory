@@ -1,0 +1,168 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:39:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:46:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:43:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualFrameRowMinimizer851.actualOldCompactSelectedPairContinuous432`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:56:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:58:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+'XuGap.ActualFrameRowMinimizer851.actualOldCompactFrameMinExists432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:90:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualFrameRowMinimizer851.actualOldPairCostGauge432`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:108:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualFrameRowMinimizer851.actualOldFrameGaugeInverse432`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:122:0: warning: automatically included section variable(s) unused in theorem `XuGap.ActualFrameRowMinimizer851.actualOldRootedFrameGauge432`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'XuGap.ActualFrameRowMinimizer851.actualOldTotalCostGaugeMinimum432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualFrameRowMinimizer851.actualOldRootedFrameGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:156:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldOrderedCompactMinResidual432`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualOldOrderedCompactMinRootChord432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrderedCompactMinRootAngle432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:308:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:305:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldCompactMeanAngleCostContinuous432`:
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:319:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldCompactMeanAngleMinBound432`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualOldOrderedCompactMeanAngleMin432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:388:75: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:388:75: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.HardTwo.actualOldCompactLogExp432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldCompactLogCoordLeAngle432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:483:4: warning: This simp argument is unused:
+  Matrix.smul_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵F̵r̵a̵m̵e̵L̵i̵e̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵t̵h̵r̵e̵e̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵t̵w̵o̵,̵
+  ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵c̵o̵l̵o̵r̵B̵a̵s̵i̵s̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵a̵d̵d̵_̵r̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵C̵o̵m̵p̵l̵e̵x̵.̵a̵d̵d̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵e̵g̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵e̵g̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵c̵o̵n̵j̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵c̵o̵n̵j̵_̵i̵m̵]̵[̲a̲c̲t̲u̲a̲l̲F̲r̲a̲m̲e̲L̲i̲e̲,̲ ̲F̲i̲n̲.̲s̲u̲m̲_̲u̲n̲i̲v̲_̲t̲h̲r̲e̲e̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲F̲i̲n̲.̲s̲u̲m̲_̲u̲n̲i̲v̲_̲t̲w̲o̲,̲ ̲c̲o̲l̲o̲r̲B̲a̲s̲i̲s̲,̲
+  ̲ ̲ ̲ ̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲a̲d̲d̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲a̲d̲d̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲e̲g̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲e̲g̲_̲i̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲c̲o̲n̲j̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲c̲o̲n̲j̲_̲i̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:484:34: warning: This simp argument is unused:
+  Complex.neg_im
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵F̵r̵a̵m̵e̵L̵i̵e̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵t̵h̵r̵e̵e̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵t̵w̵o̵,̵
+  ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵c̵o̵l̵o̵r̵B̵a̵s̵i̵s̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵m̵u̵l̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵a̵d̵d̵_̵r̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵C̵o̵m̵p̵l̵e̵x̵.̵a̵d̵d̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵e̵g̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵n̵e̵g̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵c̵o̵n̵j̵_̵r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵c̵o̵n̵j̵_̵i̵m̵]̵[̲a̲c̲t̲u̲a̲l̲F̲r̲a̲m̲e̲L̲i̲e̲,̲ ̲F̲i̲n̲.̲s̲u̲m̲_̲u̲n̲i̲v̲_̲t̲h̲r̲e̲e̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲F̲i̲n̲.̲s̲u̲m̲_̲u̲n̲i̲v̲_̲t̲w̲o̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲c̲o̲l̲o̲r̲B̲a̲s̲i̲s̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲m̲u̲l̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲a̲d̲d̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲a̲d̲d̲_̲i̲m̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲n̲e̲g̲_̲r̲e̲,̲
+  ̲ ̲ ̲ ̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲c̲o̲n̲j̲_̲r̲e̲,̲ ̲C̲o̲m̲p̲l̲e̲x̲.̲c̲o̲n̲j̲_̲i̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:506:10: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵f̵u̵n̵d̵_̵m̵u̵l̵,̵a̵c̵t̵u̵a̵l̵F̵r̵a̵m̵e̵E̵x̵p̵G̵r̵o̵u̵p̵M̵a̵t̵r̵i̵x̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵]̵[̲f̲u̲n̲d̲_̲m̲u̲l̲,̲ ̲a̲c̲t̲u̲a̲l̲F̲r̲a̲m̲e̲E̲x̲p̲G̲r̲o̲u̲p̲M̲a̲t̲r̲i̲x̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualOldCompactScalarLeftExpDerivative432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldCompactPositiveAngleDerivative432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldCompactAngleSquareDerivative432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:659:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldCompactMeanAngleZero432`:
+  [Nonempty I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualOldCompactMeanAngleZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:719:36: warning: This simp argument is unused:
+  Complex.sub_re
+
+Hint: Omit it from the simp argument list.
+  simp [quat, ̲Matrix.star_apply, ̲Complex.mul_re, ̲Complex.mul_im,
+        Complex.add_re, ̲Complex.add_im, ̲Complex.sub_r̵e̵,̵C̵o̵m̵p̵l̵e̵x̵.̵s̵u̵b̵_̵im, ̲Complex.neg_re, ̲Complex.neg_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:719:51: warning: This simp argument is unused:
+  Complex.sub_im
+
+Hint: Omit it from the simp argument list.
+  simp [quat, ̲Matrix.star_apply, ̲Complex.mul_re, ̲Complex.mul_im,
+        Complex.add_re, ̲Complex.add_im, ̲Complex.sub_re, ̲Complex.s̵u̵b̵_̵i̵m̵,̵C̵o̵m̵p̵l̵e̵x̵.̵neg_re, ̲Complex.neg_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:719:101: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:719:101: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.HardTwo.actualOldOrderedCompactAnalyticCost432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldCompactMinStationaryFromLogs432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-full-dq/src/ActualOldCompactGivenMinSameRaw432.lean:815:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.HardTwo.actualOldCompactCostCommonLeft432`:
+  [Nonempty I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.HardTwo.actualOldCompactWeakStationaryExists432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldCompactWeakStationaryFromGivenMin432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

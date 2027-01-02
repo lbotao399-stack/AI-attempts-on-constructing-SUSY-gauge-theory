@@ -1,0 +1,8 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-nondegenerate/src/ActualOldNativeOriginalXiAllFourCaps432.lean:29:7: warning: Variable name `hχ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeOriginalXiAlignedAllFourCaps432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

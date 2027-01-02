@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeFineCenterStraight432",
+  "sourceSHA256": "51d9b90f613f76e59da721f35b1b75a2eb5112283612c7abbf59e4e3ff6237b0",
+  "logSHA256": "74fc252ec4e2e5b0176b266767fabd009c0eadc1dd578342bc784c74ec7472db",
+  "objectSHA256": "5ba7b8ef067ed0e57e8a5b7fa41728c4267a07e81e86269e75c3c9d6aa524d80",
+  "exit": 0,
+  "wallSeconds": 8.726178408998749,
+  "directImports": {
+    "ActualOldNativeFineCenterCore432": "83dc0500657e938599a24c705963b24c6319c79947bd882336462685745fe9db"
+  }
+}

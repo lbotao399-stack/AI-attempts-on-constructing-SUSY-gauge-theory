@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeOriginalXiAllFourCaps432",
+  "sourceSHA256": "c0da779d65cb31506295a2779cd065d328106ddcda19e7f12501aec2c150d705",
+  "logSHA256": "e833216c586f513b5af6ac9a4f4d7828ba3eda368b8f4c9c7afccc2eff42dde0",
+  "objectSHA256": "378908ef4c902c44d979f48c7b35c0dfb1926a043278c858e8469c84f8908a56",
+  "exit": 0,
+  "wallSeconds": 16.359018942999683,
+  "directImports": {
+    "ActualOldNativeOriginalXiAlignedRepair432": "47b69f1469b3fbba7bd6a20bfd3749c9889969ab7606112997a1ceec9fe7d9cc",
+    "ActualOldNativeOriginalAlignedPlaquetteCap432": "41e5ad5afd185be1e8105feb724975dedc239b7f4e7755202b24206bbd56abe5"
+  }
+}

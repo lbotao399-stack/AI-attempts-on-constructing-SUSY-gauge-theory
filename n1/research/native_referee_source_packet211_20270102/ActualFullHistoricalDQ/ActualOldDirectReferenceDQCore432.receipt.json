@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldDirectReferenceDQCore432",
+  "sourceSHA256": "313b174927eb7f13f2646072577de9dfd4b95e1b42b4afabb7637a5d59a8d7df",
+  "logSHA256": "1e19dd23573874c31da145102b9fca52faad8344c05d31779b3737b25e19400e",
+  "objectSHA256": "1e76f2441047579eb82adba23eb13014f18124e4c005446fad94d4f6e3a6661b",
+  "exit": 0,
+  "wallSeconds": 19.11639860700052,
+  "directImports": {
+    "ActualOldDirectProtectedGermGauge432": "8004ee6450ddbc76a369836f7b5299e7fcca0334ec0419c82ab8e4c87f29caca"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeOriginalXiPositivePairJointRoles432",
+  "sourceSHA256": "f23acf7aa1adc4ac0ac302493647c3190ba580e2dc7e4dabbb36713e25f8b238",
+  "logSHA256": "4f6c28ad82ec277022dc7234808654d3b5b435c07edfafce8d87586b84627408",
+  "objectSHA256": "5dbb32322221345e29040fe74350ce2bbd6badd0f4c4a923865cb047095e737e",
+  "exit": 0,
+  "wallSeconds": 6.87846133200037,
+  "directImports": {
+    "ActualOldNativeOriginalXiPairJointRoles432": "f6aa52e6e8fd4468692198ac1a64fabe2bfbbcdf8480d2d8f81f1b09bc0dabaf"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldProtectedRootedFrameGauge432",
+  "sourceSHA256": "0004afb0b812fd52a45f2c5ebde13c480a5fb5f50943469619bb1cf6666d3ebf",
+  "logSHA256": "3dd1bb48825a773e0deee2bb8ddac2c65c9b5fb3d3abe29436715dbb351afc46",
+  "objectSHA256": "96933fea2098f6d85c0b924a22cd42fd703851f84c1dc45eeb584c69ffcf5e2a",
+  "exit": 0,
+  "wallSeconds": 5.934004247999837,
+  "directImports": {
+    "ActualOldNormalizedConnectorGauge432": "117a74e39428663987eef8239a85292464b81d471bd0c51c396c0860188d708d"
+  }
+}

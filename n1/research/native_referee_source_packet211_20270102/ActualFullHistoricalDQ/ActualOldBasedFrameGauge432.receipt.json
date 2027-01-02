@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldBasedFrameGauge432",
+  "sourceSHA256": "3b85cf38f1ad7e479fe5cdcc00e856411c200641dfd4f57f245fcc0a0bb7a99e",
+  "logSHA256": "ac72cb5df7d406fcf0456848634965ef984c1121a5e16f95d6cc08a0142671a2",
+  "objectSHA256": "ad455900cd54cefc5b1ada8aadb552763cdfb834a02c8b4168ca17f95e946407",
+  "exit": 0,
+  "wallSeconds": 9.56268001999888,
+  "directImports": {
+    "ActualOldCompactGivenMinSameRaw432": "241e121e5218f1c4c237a5432e0c6d7a33119c5d17245da80bc1a7b540ed55e9"
+  }
+}

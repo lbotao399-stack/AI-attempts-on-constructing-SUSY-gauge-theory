@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeRecordParentGradient432",
+  "sourceSHA256": "d20fb5ca280134613219617a5b41e3a90edd4802857e13ea47d8305fcb28a492",
+  "logSHA256": "e871cf470c1f308d2d916a3f3120d0c9782870f4c7f5a3fc36a1ba875f8df752",
+  "objectSHA256": "05d10689775ccf3651dd415cd112f022944cdcc428b387ed2040bbd1521fdfea",
+  "exit": 0,
+  "wallSeconds": 10.147492189000332,
+  "directImports": {
+    "ActualProtectedRecordRootedLinearCore432": "26eecbe408542123ea2ac972c30b425bd39718833ec15030900522f015a49840",
+    "ActualOldNativeFineCenterStraight432": "5ba7b8ef067ed0e57e8a5b7fa41728c4267a07e81e86269e75c3c9d6aa524d80"
+  }
+}

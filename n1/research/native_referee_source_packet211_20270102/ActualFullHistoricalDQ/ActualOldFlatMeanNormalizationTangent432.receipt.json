@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldFlatMeanNormalizationTangent432",
+  "sourceSHA256": "0ee5c268fc209d363677b65a11bcb299857be214b02793bc795e5642e899e045",
+  "logSHA256": "b7cb4b1d2dd6359e9d3e579bb0b3f82400cf22aa9eb48511d41098508de1499a",
+  "objectSHA256": "18b9741e5fe54e0e7aeef8808d32cf2d27a91e822dd5c2c359401be55949a980",
+  "exit": 0,
+  "wallSeconds": 16.733183647998885,
+  "directImports": {
+    "ActualOldNormalizedConnectorGauge432": "117a74e39428663987eef8239a85292464b81d471bd0c51c396c0860188d708d"
+  }
+}

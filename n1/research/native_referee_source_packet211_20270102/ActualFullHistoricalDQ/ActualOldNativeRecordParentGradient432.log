@@ -1,0 +1,6 @@
+'Step17Source.Occupied.HardTwo.actualFirstRecordRootedBondParentGradient432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstRecordRootedBondPhysicalParentGradient432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

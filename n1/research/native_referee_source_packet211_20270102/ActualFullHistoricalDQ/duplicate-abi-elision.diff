@@ -1,0 +1,26 @@
+--- original
++++ native-replay
+@@ -29,10 +29,7 @@
+ noncomputable section
+ variable {I J:Type}[Fintype I][DecidableEq I][Fintype J]
+ 
+-theorem actualOldCompactFundamentalContinuous432:
+-    Continuous (fundamental:SU2→Mat2):=by
+-  unfold fundamental ActualSU2HaarU01.mat
+-  exact continuous_subtype_val.comp continuous_subtype_val
++/-! Reuse the exact already-imported canonical actualOldCompactFundamentalContinuous432. -/
+ 
+ theorem actualOldCompactChordContinuous432:Continuous (chord:SU2→ℝ):=by
+   unfold chord traceReal Matrix.trace
+@@ -524,10 +521,7 @@
+ open scoped BigOperators Matrix
+ noncomputable section
+ 
+-theorem actualOldFrameExpGroupZero432:actualFrameExpGroup 0=(1:SU2):=by
+-  apply XuGap.ActualSU2HaarU01.mat_injective
+-  change fundamental (actualFrameExpGroup 0)=(1:Mat2)
+-  rw [actualFrameExpGroupMatrix,actualFrameExpAtZero432]
++/-! Reuse the exact already-imported canonical actualOldFrameExpGroupZero432. -/
+ 
+ theorem actualOldCompactPositiveAngleDerivative432(u:SU2)(X:Fin 3→ℝ)
+     (hθ:0<angle u)(hu:chord u<2):
