@@ -1,0 +1,6 @@
+'U11Gram.strong_limit_of_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U11Gram.slope_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U11Gram.derivative_of_gram_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U11Gram.mixed_difference_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U11Gram.mixed_quotient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U11Gram.derivative_of_local_mixed_gram' depends on axioms: [propext, Classical.choice, Quot.sound]

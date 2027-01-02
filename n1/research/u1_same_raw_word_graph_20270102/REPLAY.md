@@ -44,3 +44,18 @@ union was not replayed and is not included in this evidence packet.
 Research index regeneration is pending integration on a full checkout;
 this bounded work-branch submission does not modify the shared index,
 assessment, or other collaborators' files.
+
+A separate successful strict replay of the reflected Gram criterion:
+
+```sh
+lean --trust=0 -j1 -DwarningAsError=true -o /tmp/U11Gram.olean "$d/Discrete/Gram.lean"
+```
+
+The second replay exited zero and has six declarations, all with only
+the three standard axioms. See [CHECK-GRAM.log](CHECK-GRAM.log).
+The actual object SHA256 is
+`772cde5aa32be9e9089004b8ab95eca562989eff2b1a0f8a6092a1a00a6756cb`;
+the log SHA256 is
+`99212454755a29fe2446d2a7951b6bd3852ae8c81e2ab31ba48fd97873a222dd`.
+This is the exact mixed-Gram analytic implication, not proof that its
+physical reflected-kernel hypothesis has already been supplied.

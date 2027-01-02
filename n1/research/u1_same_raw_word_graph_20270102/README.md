@@ -320,3 +320,44 @@ U11 weak translation premise. It does not independently establish the
 corrected interacting hypotheses of Collisions (13), all-weight
 Generation, the original zero-energy selected sector, or its global
 Ward limits. Those remain upstream physical inputs.
+
+## Strong derivative from the two-variable reflected Gram, before any cone argument
+
+There is also a cone-independent way to establish the differentiable
+raw word graph required upstream of the charge closure. On a fixed
+common positive-time word domain, let F(t) be the Hilbert vector of a
+real displacement of the word, and set G(s,t) = ⟨F(s), F(t)⟩, with
+the inner product complex-linear in its second argument. Both s and
+t are real. Use a neighborhood in which the reflected and original
+supports remain separated. If G has its first s derivative and then
+the mixed t derivative B(s,t) throughout that neighborhood, and
+B(s,t) tends to c at (0,0), the two real mean-value inequalities give
+
+    |G(s,t)-G(s,0)-G(0,t)+G(0,0)-s t c| ≤ ε |s| |t|
+
+for sufficiently small s and t. Dividing by nonzero real s,t
+identifies this difference quotient with the complex inner product
+of the Hilbert difference quotients D_s and D_t. Thus
+⟨D_s,D_t⟩ tends to c on the independent two-variable punctured limit.
+On the diagonal, ‖D_s‖² tends to Re(c). The polarization identity for
+‖D_s-D_t‖² then gives the Cauchy criterion for a limit in the complete
+Hilbert space; the strong real derivative of F exists. This uses the
+actual full complex Gram, not merely its real-valued diagonal.
+
+[Discrete/Gram.lean](Discrete/Gram.lean) implements the two real
+mean-value bounds, the quotient identity, and the strong Hilbert
+derivative construction. This supplies the missing functional-analytic
+justification in the ForwardCone Eq. (5) argument only when the
+actual reflected Gram has the required common mixed differentiability
+and the same-domain support property. On literal raw profiles the
+input is the derivative-compatible separated-bar and contact
+coefficients in the common corrected history, not an independently
+fitted surrogate moment. A C² Gram on the common rectangle gives
+the stated neighborhood hypothesis. The result does not deduce that
+regularity for the actual interacting family; it cannot replace the
+physical uniform source expansion. No use of a spectral cone or of
+a lower bound on the Hamiltonian spectrum is made in this derivative
+criterion; the Euclidean time sign is still -H on the reconstructed
+domain. The later cone-dependent DCT argument in the preceding
+sections is an alternative downstream result, not a proof of its own
+cone hypothesis.
