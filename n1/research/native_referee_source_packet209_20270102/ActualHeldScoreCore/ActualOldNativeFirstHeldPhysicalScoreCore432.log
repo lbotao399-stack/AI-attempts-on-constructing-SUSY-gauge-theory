@@ -1,0 +1,107 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-b7-score/src/ActualOldNativeFirstHeldPhysicalScoreCore432.lean:194:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-b7-score/src/ActualOldNativeFirstHeldPhysicalScoreCore432.lean:194:84: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.HardTwo.actualFirstHeldHaarSqFloor432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstHeldHaarSqSmooth432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstHeldHaarSqDerivBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstHeldHaarSqLogDerivative432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-b7-score/src/ActualOldNativeFirstHeldPhysicalScoreCore432.lean:230:13: warning: Variable name `hP` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.HardTwo.actualFirstHeldHaarColorRadius432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstHeldHaarColorPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstHeldHaarLogPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstHeldHaarRosterLogPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-b7-score/src/ActualOldNativeFirstHeldPhysicalScoreCore432.lean:355:64: warning: This simp argument is unused:
+  Pi.pow_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵v̵,̵P̵i̵.̵p̵o̵w̵_̵a̵p̵p̵l̵y̵,̵p̵o̵w̵_̵o̵n̵e̵]̵[̲v̲,̲ ̲p̲o̲w̲_̲o̲n̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-b7-score/src/ActualOldNativeFirstHeldPhysicalScoreCore432.lean:355:90: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-b7-score/src/ActualOldNativeFirstHeldPhysicalScoreCore432.lean:355:90: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-b7-score/src/ActualOldNativeFirstHeldPhysicalScoreCore432.lean:410:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualFirstHeldArcsinRatioPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstHeldNonzeroSkewRadiusDeriv432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstHeldNonzeroSmallLogDeriv432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstHeldArcsinRatioContinuousZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstHeldZeroSmallLogDeriv432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-b7-score/src/ActualOldNativeFirstHeldPhysicalScoreCore432.lean:503:13: warning: Variable name `hP` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-b7-score/src/ActualOldNativeFirstHeldPhysicalScoreCore432.lean:522:5: warning: Variable name `hP` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualFirstHeldSkewCoordinateBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstHeldSkewRadiusPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstHeldNonzeroLogPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstHeldSmallLogVelocityPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-b7-score/src/ActualOldNativeFirstHeldPhysicalScoreCore432.lean:640:24: warning: Variable name `hP` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-b7-score/src/ActualOldNativeFirstHeldPhysicalScoreCore432.lean:652:25: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-b7-score/src/ActualOldNativeFirstHeldPhysicalScoreCore432.lean:652:25: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.Marked.actualFirstHeldSkewRead432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstHeldMovingRelativeEntryDeriv432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstHeldMovingRelativeEntryPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstHeldMovingRelativeLogPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

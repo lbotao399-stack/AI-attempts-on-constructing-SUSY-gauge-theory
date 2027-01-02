@@ -1,0 +1,48 @@
+TargetBareCloverRadialDirectThin432.lean:17:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+TargetBareCloverRadialDirectThin432.lean:46:22: warning: This simp argument is unused:
+  Matrix.mul_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵a̵d̵i̵a̵l̵P̵h̵a̵s̵e̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵t̵w̵o̵,̵←̵[̲r̲a̲d̲i̲a̲l̲P̲h̲a̲s̲e̲,̲ ̲F̲i̲n̲.̲s̲u̲m̲_̲u̲n̲i̲v̲_̲t̲w̲o̲,̲ ̲←̲ Complex.exp_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverRadialDirectThin432.lean:46:39: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵a̵d̵i̵a̵l̵P̵h̵a̵s̵e̵,̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵F̵i̵n̵.̵s̵u̵m̵_̵u̵n̵i̵v̵_̵t̵w̵o̵,̵←̵[̲r̲a̲d̲i̲a̲l̲P̲h̲a̲s̲e̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲ ̲←̲ Complex.exp_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverRadialDirectThin432.lean:47:16: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TargetBareCloverRadialDirectThin432.lean:72:44: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵s̵p̵l̵a̵c̵e̵m̵e̵n̵t̵,̵r̵a̵d̵i̵a̵l̵S̵i̵g̵n̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵e̵,̵e̵q̵_̵c̵o̵m̵m̵]̵[̲d̲i̲s̲p̲l̲a̲c̲e̲m̲e̲n̲t̲,̲ ̲r̲a̲d̲i̲a̲l̲S̲i̲g̲n̲,̲ ̲e̲,̲ ̲e̲q̲_̲c̲o̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverRadialDirectThin432.lean:99:26: warning: This simp argument is unused:
+  sub_eq_add_neg
+
+Hint: Omit it from the simp argument list.
+  simp [̵d̵i̵s̵p̵l̵a̵c̵e̵m̵e̵n̵t̵,̵h̵0̵,̵s̵u̵b̵_̵e̵q̵_̵a̵d̵d̵_̵n̵e̵g̵]̵[̲d̲i̲s̲p̲l̲a̲c̲e̲m̲e̲n̲t̲,̲ ̲h̲0̲]̲ at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TargetBareCloverRadialDirectThin432.lean:103:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+TargetBareCloverRadialDirectThin432.lean:111:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+TargetBareCloverRadialDirectThin432.lean:117:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+TargetBareCloverRadialDirectThin432.lean:131:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'TargetBareClover.radialFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBareClover.radialProbe' depends on axioms: [propext, Classical.choice, Quot.sound]

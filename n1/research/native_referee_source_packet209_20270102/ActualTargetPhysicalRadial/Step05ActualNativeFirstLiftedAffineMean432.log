@@ -1,0 +1,24 @@
+Step05ActualNativeFirstLiftedAffineMean432.lean:68:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Step05ActualNativeFirstLiftedAffineMean432.lean:90:23: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Step05ActualNativeFirstLiftedAffineMean432.lean:90:23: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Step05ActualNativeFirstLiftedAffineMean432.lean:127:29: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Step05ActualNativeFirstLiftedAffineMean432.lean:127:29: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.Marked.actualFirstDrawOffsetSumZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstHardTwoAffineLift432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstSoftAffineDrawMean432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

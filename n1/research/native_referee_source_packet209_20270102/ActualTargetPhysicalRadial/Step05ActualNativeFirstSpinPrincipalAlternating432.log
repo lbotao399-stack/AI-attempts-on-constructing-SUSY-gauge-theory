@@ -1,0 +1,15 @@
+Step05ActualNativeFirstSpinPrincipalAlternating432.lean:37:23: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Step05ActualNativeFirstSpinPrincipalAlternating432.lean:37:23: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualFirstCombinedPhysicalEndRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstSpinPhysicalConstantSq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualFirstPhysicalAlternatingPairRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

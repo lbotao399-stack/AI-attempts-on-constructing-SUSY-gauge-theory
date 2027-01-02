@@ -1,0 +1,12 @@
+TargetBareCloverPhysicalRadialThin432.lean:60:71: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+TargetBareCloverPhysicalRadialThin432.lean:86:35: warning: Variable name `hL` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'TargetBareClover.radialFineClover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBareClover.radialFineForward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBareClover.radialFineProbe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TargetBareClover.radialFineFirstScale' depends on axioms: [propext, Classical.choice, Quot.sound]
