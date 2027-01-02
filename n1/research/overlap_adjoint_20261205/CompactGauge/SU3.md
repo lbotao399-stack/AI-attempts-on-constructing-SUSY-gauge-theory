@@ -1,6 +1,6 @@
 # Author score for SU(3)
 
-**0/100** · 0/103 obligations · 缺乏交叉检验
+**31.5/100** · 27/103 obligations · 缺乏交叉检验
 
 The [scope and budgets](SCOPE.md) are fixed. No independent credit is used. See [reopened claims](CHALLENGES.md).
 See [the evidence and reasons](su3.tsv) and [prerequisites](gates.tsv).
@@ -9,30 +9,30 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 
 | Part | Earned | Budget | Leaves accepted |
 |---|---:|---:|---:|
-| A | 0 | 12 | 0/9 |
-| B | 0 | 12 | 0/21 |
-| C | 0 | 32 | 0/19 |
+| A | 12 | 12 | 9/9 |
+| B | 3.5 | 12 | 4/21 |
+| C | 8 | 32 | 8/19 |
 | D | 0 | 16 | 0/20 |
-| E | 0 | 20 | 0/24 |
+| E | 8 | 20 | 6/24 |
 | F | 0 | 8 | 0/10 |
 
 | Gate | Weight | Self-assessment | Cross-check |
 |---|---:|---|---|
-| A01 | 0.5 | Open | 缺乏交叉检验 |
-| A02 | 1 | Open | 缺乏交叉检验 |
-| A03 | 1.5 | Open | 缺乏交叉检验 |
-| A04 | 1.5 | Open | 缺乏交叉检验 |
-| A05 | 0.5 | Open | 缺乏交叉检验 |
-| A06 | 0.5 | Open | 缺乏交叉检验 |
-| A07 | 1.5 | Open | 缺乏交叉检验 |
-| A08 | 1 | Open | 缺乏交叉检验 |
-| A09 | 4 | Open | 缺乏交叉检验 |
-| B01 | 1 | Open | 缺乏交叉检验 |
+| A01 | 0.5 | Accepted in [octet.md](proofs/octet.md), [finite.md](proofs/finite.md) | 缺乏交叉检验 |
+| A02 | 1 | Accepted in [octet.md](proofs/octet.md), [finite.md](proofs/finite.md) | 缺乏交叉检验 |
+| A03 | 1.5 | Accepted in [octet.md](proofs/octet.md), [finite.md](proofs/finite.md) | 缺乏交叉检验 |
+| A04 | 1.5 | Accepted in [octet.md](proofs/octet.md), [finite.md](proofs/finite.md) | 缺乏交叉检验 |
+| A05 | 0.5 | Accepted in [octet.md](proofs/octet.md), [finite.md](proofs/finite.md) | 缺乏交叉检验 |
+| A06 | 0.5 | Accepted in [octet.md](proofs/octet.md), [finite.md](proofs/finite.md) | 缺乏交叉检验 |
+| A07 | 1.5 | Accepted in [octet.md](proofs/octet.md), [finite.md](proofs/finite.md) | 缺乏交叉检验 |
+| A08 | 1 | Accepted in [octet.md](proofs/octet.md), [finite.md](proofs/finite.md) | 缺乏交叉检验 |
+| A09 | 4 | Accepted in [octet.md](proofs/octet.md), [index.md](proofs/index.md) | 缺乏交叉检验 |
+| B01 | 1 | Accepted in [octet.md](proofs/octet.md), [finite.md](proofs/finite.md) | 缺乏交叉检验 |
 | B02 | 2 | Open | 缺乏交叉检验 |
 | B03 | 0.5 | Open | 缺乏交叉检验 |
-| B04 | 0.5 | Open | 缺乏交叉检验 |
-| B05 | 1 | Open | 缺乏交叉检验 |
-| B06 | 1 | Open | 缺乏交叉检验 |
+| B04 | 0.5 | Accepted in [octet.md](proofs/octet.md), [block.md](proofs/block.md) | 缺乏交叉检验 |
+| B05 | 1 | Accepted in [octet.md](proofs/octet.md), [block.md](proofs/block.md) | 缺乏交叉检验 |
+| B06 | 1 | Accepted in [octet.md](proofs/octet.md), [block.md](proofs/block.md) | 缺乏交叉检验 |
 | B07 | 1 | Open | 缺乏交叉检验 |
 | B08.1 | 0.6 | Open | 缺乏交叉检验 |
 | B08.2.1 | 0.3 | Open | 缺乏交叉检验 |
@@ -48,16 +48,16 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 | B08.5 | 0.6 | Open | 缺乏交叉检验 |
 | B09 | 1 | Open | 缺乏交叉检验 |
 | B10 | 1 | Open | 缺乏交叉检验 |
-| C01 | 1 | Open | 缺乏交叉检验 |
-| C02 | 1 | Open | 缺乏交叉检验 |
-| C03 | 1 | Open | 缺乏交叉检验 |
-| C04 | 1 | Open | 缺乏交叉检验 |
-| C05 | 1 | Open | 缺乏交叉检验 |
-| C06 | 1 | Open | 缺乏交叉检验 |
+| C01 | 1 | Accepted in [octet.md](proofs/octet.md), [lift.md](proofs/lift.md) | 缺乏交叉检验 |
+| C02 | 1 | Accepted in [octet.md](proofs/octet.md), [lift.md](proofs/lift.md) | 缺乏交叉检验 |
+| C03 | 1 | Accepted in [octet.md](proofs/octet.md), [lift.md](proofs/lift.md) | 缺乏交叉检验 |
+| C04 | 1 | Accepted in [octet.md](proofs/octet.md), [lift.md](proofs/lift.md) | 缺乏交叉检验 |
+| C05 | 1 | Accepted in [octet.md](proofs/octet.md), [block.md](proofs/block.md) | 缺乏交叉检验 |
+| C06 | 1 | Accepted in [octet.md](proofs/octet.md), [block.md](proofs/block.md) | 缺乏交叉检验 |
 | C07 | 1 | Open | 缺乏交叉检验 |
-| C08 | 1 | Open | 缺乏交叉检验 |
+| C08 | 1 | Accepted in [octet.md](proofs/octet.md), [regulator.md](proofs/regulator.md), [finite.md](proofs/finite.md) | 缺乏交叉检验 |
 | C09 | 3 | Open | 缺乏交叉检验 |
-| C10 | 1 | Open | 缺乏交叉检验 |
+| C10 | 1 | Accepted in [octet.md](proofs/octet.md), [block.md](proofs/block.md) | 缺乏交叉检验 |
 | C11 | 2 | Open | 缺乏交叉检验 |
 | C12 | 3 | Open | 缺乏交叉检验 |
 | C13 | 3 | Open | 缺乏交叉检验 |
@@ -87,12 +87,12 @@ This specialization includes the [octet requirements](su3-migration.tsv) and [re
 | D10.2 | 1.2 | Open | 缺乏交叉检验 |
 | D11 | 2 | Open | 缺乏交叉检验 |
 | D12 | 1 | Open | 缺乏交叉检验 |
-| E01 | 3 | Open | 缺乏交叉检验 |
-| E02 | 1 | Open | 缺乏交叉检验 |
-| E03 | 1 | Open | 缺乏交叉检验 |
-| E04 | 1 | Open | 缺乏交叉检验 |
-| E05 | 1 | Open | 缺乏交叉检验 |
-| E06 | 1 | Open | 缺乏交叉检验 |
+| E01 | 3 | Accepted in [octet.md](proofs/octet.md), [channels.md](proofs/channels.md), [index.md](proofs/index.md) | 缺乏交叉检验 |
+| E02 | 1 | Accepted in [octet.md](proofs/octet.md), [ward.md](proofs/ward.md), [index.md](proofs/index.md) | 缺乏交叉检验 |
+| E03 | 1 | Accepted in [octet.md](proofs/octet.md), [ward.md](proofs/ward.md), [toral.md](proofs/toral.md), [count.md](proofs/count.md) | 缺乏交叉检验 |
+| E04 | 1 | Accepted in [octet.md](proofs/octet.md), [ward.md](proofs/ward.md) | 缺乏交叉检验 |
+| E05 | 1 | Accepted in [octet.md](proofs/octet.md), [subtraction.md](proofs/subtraction.md) | 缺乏交叉检验 |
+| E06 | 1 | Accepted in [octet.md](proofs/octet.md), [ward.md](proofs/ward.md) | 缺乏交叉检验 |
 | E07.1 | 0.2 | Open | 缺乏交叉检验 |
 | E07.2 | 1.8 | Open | 缺乏交叉检验 |
 | E08.1 | 0.4 | Open | 缺乏交叉检验 |
