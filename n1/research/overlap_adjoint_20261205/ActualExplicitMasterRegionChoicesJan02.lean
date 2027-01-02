@@ -1,4 +1,6 @@
 import ActualExplicitRegionalFiniteReadsJan02
+import ActualCorrectedFiniteRegionWordsJan02
+import ActualCorrectedRegionWordPriceJan02
 
 /-! Genuine finite Duhamel choice roster on the immutable
 master compatible/repaired filled fields. Price proofs live
@@ -45,7 +47,64 @@ structure ActualExplicitMasterRegionSelectionsJan02 where
     (liftSpin spinJ)
     (fixedNewestGraph T prior FS0 VS0 () regionOf readF readVs query j gKeep ()).bank)
 
+/-- The actual finite path and degree cutoff, with original guard
+reads. All numbered terms and choices are now generated from this
+fixed structural cut; no arbitrary list of chosen numerical words. -/
+structure ActualExplicitMasterRegionKeepJan02 where
+  sKeep:∀i l,Finset (SIGNM.Path i l)
+  gKeep:∀i l,Finset (GRAPHM.Path i l)
+  guard:List Read
+  adDegree:ℕ
+  bareWordDegree:ℕ
+  numberTailDegree:ℕ
+
+variable (K:ActualExplicitMasterRegionKeepJan02 T prior Fmaster Vmaster regionOf readF readVs query j)
+local notation "S1M"=>fixedNewestSign T FS0 VS0 () regionOf readF readVs query j K.sKeep ()
+local notation "S0M"=>fixedOlderSign T FS0 VS0 () regionOf readF readVs query j K.sKeep ()
+local notation "G1M"=>fixedNewestGraph T prior FS0 VS0 () regionOf readF readVs query j K.gKeep ()
+local notation "G0M"=>fixedOlderGraph T prior FS0 VS0 () regionOf readF readVs query j K.gKeep ()
+
+/-- Literal actual paired newest/older same base paths. The
+physical stored-field query token is supplied at the common
+hybrid-field query decoder, before either path is evaluated. -/
+def actualExplicitMasterRegionSelectionsFromKeepJan02(hit:Read→Bool):
+    ActualExplicitMasterRegionSelectionsJan02 T prior Fmaster Vmaster regionOf readF readVs query j:=by
+  let bareHit:=fun p:ActualOldSameBareQuadPath432 S1M.bank=>
+    (actualOldSameBareQuadReads432 S1M.reads p++
+      actualOldSameBareQuadReads432 S0M.reads
+        (actualOldSameBareQuadRelabel432 S1M.bank S0M.bank (fun _ _=>Equiv.refl _) p)).any hit
+  let numberHit:=fun p:ActualOldNumberQuadPath432 G1M.bank=>
+    (actualOldNumberQuadReads432 G1M.reads p++
+      actualOldNumberQuadReads432 G0M.reads
+        (actualOldNumberQuadPull432 (fun _ _=>Equiv.refl _) p)).any hit
+  let ts:=actualBareRegionTermsThroughJan02 S1M.bank bareHit K.adDegree K.bareWordDegree
+  let R:=fixedSignRegion T FS0 VS0 () regionOf readF readVs query j K.sKeep ts K.guard ()
+  exact ⟨K.sKeep,K.gKeep,ts,K.guard,
+    actualDressedRegionChoicesThroughJan02 G1M.bank numberHit R (liftSpin spinJ)
+      K.adDegree K.numberTailDegree⟩
+
 variable (d:ActualExplicitMasterRegionSelectionsJan02 T prior Fmaster Vmaster regionOf readF readVs query j)
+-- Actual primitive coefficient envelopes on the SAME newest /
+-- older path types. Values bound physical Some z, never master
+-- numerical fill. The derived word price is not a free callback.
+local notation "SD1"=>fixedNewestSign T FS0 VS0 () regionOf readF readVs query j d.sKeep ()
+local notation "SD0"=>fixedOlderSign T FS0 VS0 () regionOf readF readVs query j d.sKeep ()
+local notation "GD1"=>fixedNewestGraph T prior FS0 VS0 () regionOf readF readVs query j d.gKeep ()
+local notation "GD0"=>fixedOlderGraph T prior FS0 VS0 () regionOf readF readVs query j d.gKeep ()
+local notation "RD"=>fixedSignRegion T FS0 VS0 () regionOf readF readVs query j d.sKeep d.terms d.guard ()
+
+structure ActualExplicitMasterRegionPrimitivePricesJan02 where
+  signNew:ActualOriginalPathPriceJan02 RD.newest
+  signOld:ActualOriginalPathPriceJan02 RD.older
+  graphNew:ActualOriginalPathPriceJan02 GD1.bank
+  graphOld:ActualOriginalPathPriceJan02 GD0.bank
+
+def actualExplicitMasterRegionPriceFromPrimitivesJan02
+    (p:ActualExplicitMasterRegionPrimitivePricesJan02 T prior Fmaster Vmaster regionOf readF readVs query j d)
+    (i:Fin d.choices.length):ℝ:=
+  actualDressedRegionWordPriceJan02 GD1.bank (liftSpin spinJ) GD0.bank
+    (fun _ _=>Equiv.refl _) p.graphNew p.graphOld RD p.signNew p.signOld (d.choices.get i)
+
 def actualExplicitMasterRegionWordJan02 (i:Fin d.choices.length):
     ActualOldDuhamelReadWord432 FS Read:=
   fixedDressedWord T prior FS0 VS0 () regionOf readF readVs query j

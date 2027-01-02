@@ -51,6 +51,48 @@ theorem actualExplicitEAlternativeRepSomeJan02(remote:Bool)(m:ℕ)
     change Unit⊕Fin m at e
     cases e <;> simp [actualExplicitEAlternativeCompanionJan02,actualExplicitEAlternativeRepresentativeJan02]
 
+/-- The actual fixed remote decision plus the optional original
+representative ordinal recovers the sole raw/principal or companion
+choice. No outside completion or numeric zero detection. -/
+theorem actualExplicitEAlternativeOrdinalInjectiveJan02(remote:Bool)(m:ℕ):
+    Function.Injective (fun e:ActualExplicitEAlternativeJan02 remote m=>
+      (actualExplicitEAlternativeRepresentativeJan02 remote m e).map Fin.val):=by
+  cases remote with
+  | false=>
+    intro a b _
+    exact Subsingleton.elim a b
+  | true=>
+    intro a b h
+    change Unit⊕Fin m at a b
+    cases a <;> cases b <;>
+      simp [actualExplicitEAlternativeRepresentativeJan02] at h ⊢
+    exact Fin.ext h
+
+/-- Construct the actual dependent rare alternative from its
+recorded original optional ordinal, with the real remote decision
+and argument-list length. A failed remote has only none. -/
+def actualExplicitEAlternativeFromOrdinalJan02(remote:Bool)(m:ℕ)(r:Option ℕ)
+    (h:∀i,r=some i→remote=true∧i<m):ActualExplicitEAlternativeJan02 remote m:=by
+  cases remote with
+  | false=>exact ()
+  | true=>
+    change Unit⊕Fin m
+    exact match hr:r with
+      | none=>.inl ()
+      | some i=>.inr ⟨i,(h i hr).2⟩
+
+theorem actualExplicitEAlternativeFromOrdinalExactJan02(remote:Bool)(m:ℕ)(r:Option ℕ)
+    (h:∀i,r=some i→remote=true∧i<m):
+    (actualExplicitEAlternativeRepresentativeJan02 remote m
+      (actualExplicitEAlternativeFromOrdinalJan02 remote m r h)).map Fin.val=r:=by
+  cases remote with
+  | false=>
+    cases hr:r with
+    | none=>rfl
+    | some i=>exact False.elim (Bool.false_ne_true (h i hr).1)
+  | true=>
+    cases r <;> rfl
+
 /-- Same actual physical Gaussian profile on common Used chart. -/
 variable {N:ℕ+}{I RR:Type}[Fintype I][DecidableEq I][Fintype RR]
 local instance : NeZero N.val:=⟨N.ne_zero⟩
