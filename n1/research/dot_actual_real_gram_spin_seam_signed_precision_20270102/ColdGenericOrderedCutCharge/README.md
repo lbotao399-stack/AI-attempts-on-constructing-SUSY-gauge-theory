@@ -1,0 +1,1 @@
+Exact generic cut charge base algebra for true idempotent B and C=J(B−(1−B)): G²=I and C G=J, therefore C(1−B)=(C−J)/2. Strict trust0 EXIT0 std3, no physical index/phase or fitted comparison. Actual physical ordered cut charge rebind next.

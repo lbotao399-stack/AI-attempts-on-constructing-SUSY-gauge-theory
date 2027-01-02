@@ -1,0 +1,9 @@
+'Step17Source.Occupied.HardTwo.actualOldOrdinaryBandKernelPeriod432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinarySpinFilterPeriod432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualOldOrdinarySpinGraphAliasSeam432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

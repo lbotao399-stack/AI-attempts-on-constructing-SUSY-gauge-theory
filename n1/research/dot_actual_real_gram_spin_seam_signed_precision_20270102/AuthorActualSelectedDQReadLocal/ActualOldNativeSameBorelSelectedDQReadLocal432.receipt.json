@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeRawGoodBondReadRoster432": "a4ba6b29f949fb5969864e34343f2994f7fa2182630f63e9d89d958386650cb8",
+    "ActualOldNativeSameBorelPhysicalDQValue432": "cf2155a498f61b983e5147e9e4371d984f1fe852abb5fc2ec3dbc539d7f35eca"
+  },
+  "exit": 0,
+  "logSHA256": "d9b09af6a47dbee960987cfcfea77f92e61639890c252766d133dcfc448779ec",
+  "module": "ActualOldNativeSameBorelSelectedDQReadLocal432",
+  "objectSHA256": "2bda25763b2e3693a213a20cd55092071a6a65f3c2fd9542b12787253a367e17",
+  "sourceSHA256": "a406d0245a1d8c9f2f44c7d3acae2a27806777da7cd9847e7120b51490dc746e",
+  "wallSeconds": 284.0101875010005
+}
