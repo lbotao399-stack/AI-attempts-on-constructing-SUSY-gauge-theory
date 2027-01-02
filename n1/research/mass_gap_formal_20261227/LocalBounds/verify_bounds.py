@@ -42,7 +42,7 @@ PARENTS = {
 PINS = {
     ROOT / "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
     ROOT / "verify.py": "6c482bd29b882f11acca4ff10faccc16f8edd394fd9e472b2cf37e5e14383ab6",
-    BASE / "verify_lean_suite.py": "dc055ea06c347327b71376d9e7455b80049f650db55bd5c3ba311b97307ab6e6",
+    BASE / "verify_lean_suite.py": "87bfb476069b81710535fb341ea79c12098c31ebd07015e9d65bebf18063b8b1",
     ROOT / "lake-manifest.json": "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936",
 }
 IMP = re.compile(r"(?m)^[ \t]*import[ \t]+([\w.]+)[ \t]*$")

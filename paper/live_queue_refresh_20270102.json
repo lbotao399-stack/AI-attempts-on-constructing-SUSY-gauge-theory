@@ -1,0 +1,40 @@
+{
+  "checked_utc": "2027-01-02T04:41:25.607874+00:00",
+  "pages": [
+    {
+      "url": "https://api.github.com/repos/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pulls?state=open&per_page=100",
+      "status": 200,
+      "numbers": [
+        3067,
+        2972,
+        2922,
+        2574,
+        2130,
+        2040,
+        2036,
+        2018,
+        2008,
+        2004,
+        1955,
+        1639,
+        1491,
+        1262,
+        1093,
+        1070,
+        909,
+        303,
+        274,
+        235,
+        208
+      ],
+      "date": "Sat, 02 Jan 2027 04:41:25 GMT",
+      "link": null
+    }
+  ],
+  "count": 21,
+  "base_head": "886cfeabfa1d5407e5c06ebb1895c4e19ae4b608",
+  "formal_digest": "16b701f56d3a82e80876adf31e454241fdc7d846442bff9364124128b30f8e38",
+  "baseline_score": "50.50",
+  "refreshed_score": "50.63",
+  "method": "Unmodified score.py --live with exact public paginated GET adapter (gh CLI unauthenticated); score.py --check passed; article table byte-identical. No theorem, receipt or scoring criteria changed."
+}

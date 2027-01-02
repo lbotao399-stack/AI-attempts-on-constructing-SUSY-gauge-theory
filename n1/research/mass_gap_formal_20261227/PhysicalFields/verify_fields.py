@@ -65,7 +65,7 @@ def files(index, folder, count):
 
 def plan(out):
     verifier = LOW / "verify_bounds.py"
-    require(sha(verifier) == "e052a01902d6cdc1844d817d3c4a61fe52818ce8be441dbab8deaa483ad581ad",
+    require(sha(verifier) == "890f7f02728cdda7d02d1277df12d605fec7f3c0762c73b9a51afc3f34434f36",
             "wrong bounds verifier")
     require(sha(LOW / "ProofSources.sha256") ==
             "cc8d215529d04c34bdd2f77fe8f6a345426db42c236eb6865667eca87a7c2c37", "bounds pins")
