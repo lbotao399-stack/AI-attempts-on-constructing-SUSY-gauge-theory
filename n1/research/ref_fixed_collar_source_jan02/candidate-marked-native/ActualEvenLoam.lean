@@ -1,3 +1,4 @@
+import ActualEvenOiseEpoch
 import ActualEvenGrit
 import YM.CF.Oise.Epoch
 import YM.CF.Nor.Nas
@@ -73,5 +74,25 @@ variable (Uq:(j+110)*radiusB x+14 ≤ r) (pQ:2*((j+5)*radiusB x) ≤ r)(ht:0 ≤
 variable (hP:Palette V (M_:=M) P_ T₁ Z' Y') (rF:RoofT V (M_:=M) Qx Qv)
 local notation "Ψ"=> GritEven D_ ε' P_ w'
 abbrev loamEven(U:Troupe S r (Words S))(P0:Ride S)(Ax: Orbit (mid N B))(s:Plume.Cord S):= (GritEven D_ ε' P_ w' Ax s).blazon x H.post U P0
+
+-- Pose Gov λ. masks chamber. WHEN matching exactly flags inner. Purchase Signs + projection stencil.W.
+lemma grow_m{a:ℝ}{V':Pane N}{B Q:Support (More N)}(h:V'∈ Rue.litres a B Q)(p:Q⊆ B): B∩flags a V'=Q:=by
+ ext i; refine ⟨fun g=>Classical.byContradiction (fun l=> Finset.disjoint_left.mp (Scree.ping_le h.1) (mem_sdiff.mpr ⟨(mem_inter.mp g).1,l⟩) (mem_inter.mp g).2),fun t=>mem_inter.mpr ⟨p t,h.2 t⟩⟩ -- tune
+lemma sil (i:Support (Domain N B))(S_:Plume.Cord S): Plume.Spark i S_ S_:=⟨⟨fun i p=>rfl,fun i p=>rfl,fun i p=>rfl,fun i p=>rfl⟩,fun i p=>⟨rfl,rfl⟩,fun i p=>rfl⟩ -- inspect
+local notation "Υ"=> loamEven V F Z M P_ w' ε' D_
+variable (P_B:Stake.PondP V F x s u j l (k+2)) (K0: Troupe S r (Words S))(P0: Eire.Ride S)
+local notation "KQ"=> (cook S K0.toLeft)
+local notation "W'"=> Stilo.bay P0
+local notation "Φ₀"=> Rue.litres X.p.threshold (Stilo.bay P0) (cook S K0.toLeft).flags
+include A_ A₁ P_B ss tK hT pT ε' L0 heV
+lemma songEven (S_:Plume.Cord S)(p:Plume.Fairy S Φ S_)(ArK ArK':Ids (mid N B))(U₀ V':Pane (mid N B))(q:U₀∈Φ₀)(δ:V'∈Φ₀)(h:Agrees W' U₀ V')(g:Set.EqOn ArK ArK' W')(z:(KQ).flags⊆W'): Υ K0 P0 (U₀,ArK) S_= Υ K0 P0 (V',ArK') S_:=by
+ refine hullEven D_ ε' L0 P_ w' A_ A₁ (by omega) (ss.trans tK.le) (half_lt_self hT) (half_pos pT) (half_lt_self pT) (fun U v p=>(P_B ε' U v p).1) (U₀,ArK) S_ p (V',ArK') S_ p P0 h g (sil _ _) K0 ?_
+ rw [← ε'.fee]; exact (grow_m q z).trans (grow_m δ z).symm
+variable{Lκ:ℝ}
+variable (Q_: Oise.BoldB (T:=T) (k:=k) (H:=H) Lκ)
+include η' Q_
+local notation "m_"=> {V:Plume.Cord S // Plume.Fairy S (F.hat R x) V}
+lemma allEven_m {E:Type}[MeasurableSpace E](Z0:E→ m_)(z:Measurable Z0)(X': E→Orbit (mid N B))(h:Measurable X'):Measurable (fun i=> Υ K0 P0 (X' i) (Z0 i)):=by
+ exact Oise.EvenSource.cloakEven V D_ ε' L0 P_ w' η' A_ A₁ heV (half_lt_self hT) (half_pos pT) (half_lt_self pT) (fun U p h=>(P_B ε' U h p).1) _ Q_ (ss.trans tK.le) X' (fun i=> (Z0 i).val) h (measurable_subtype_coe.comp z) (fun i=>(Z0 i).property) K0 P0 -- tune
 
 end YM.CF.Jade.EvenSource

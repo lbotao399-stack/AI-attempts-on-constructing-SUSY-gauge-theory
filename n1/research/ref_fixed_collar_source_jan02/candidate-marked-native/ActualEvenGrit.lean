@@ -1,3 +1,6 @@
+import ActualEvenFlight
+import ActualEvenPlumeLark
+import ActualEvenPlumeMarch
 import ActualEvenGroup
 import YM.CF.Stake.Patch
 import YM.CF.Plume.Courtyard
@@ -8,7 +11,7 @@ set_option linter.unusedSectionVars false
 set_option quotPrecheck false
 noncomputable section
 namespace YM.CF.Stake.EvenSource
-open YM.CF.Stake YM.CF.Eire.EvenSource YM.CF.Girt.EvenSource
+open YM.CF.Stake YM.CF.Eire.EvenSource YM.CF.Girt.EvenSource YM.CF.Plume.EvenSource
 open Function NormedSpace Filter Metric Lattice Wilson Laurent Finset MeasureTheory RG Precision Tree Push.SectorMeasure AnalyticBridge.LocalGaussianLaws
 open CF.Appel CF.Newt CF.Char CF.Neige CF.Summit Next Next.Fluctuations Next.SectorChange Next.SectorChange.Rows Next.SectorChange.Wisps Next.SectorChange.Schur MultiNext.SignedSource Lyre Banjo Analysis Pressure AnalyticBridge.MarginalMultiplier3b1d PatchReads SectorNext.Remainder SectorNext.Remainder.Scales Planned.AtomRegular Extra.Iteration Extra.Iteration.Scales
 open Skye Scree
@@ -63,8 +66,8 @@ local notation "Θ"=> fun i:Words S=>vast (k:=(Z.N1*radiusB x)) H i
 local notation "Zt"=> H.trot
 local notation "Yt"=> H.room
 include D_ u U_ w'
-local notation "C'"=> GroupD Mk A₀ T₁ D_ u U_ w'
-open Eire.Dress
+local notation "C'"=> GroupEven Mk A₀ T₁ D_ u U_ w'
+open Eire.EvenSource.EvenDress
 -- era locality on all matching actual tags, conditional until beta sum. Review notebooks.
 variable {a s e0 e':ℝ}{k1 k2:ℕ} (K_:Roof _ s e0 k1 G₀)(B₀:Roof _ s e0 k2 G₁) (hp:k2+k1≤radiusB x) (ηx:s≤d)
 variable (hs:a < s)(hT:0<e')(w:e'< pK) (hv:∀ (Q: Monk SU.group S), ‖Q.z‖≤ F.hat R x → Chir Q x → Bell S Q x T H.trot H.room H.post H.beta a e') (h:‖Mk.z‖ ≤ F.hat R x)
@@ -91,4 +94,41 @@ variable (Φp: Orbit (mid N B))(D:Cord S)
 def GritEven:=GroupEven (cort Φp.1 D) Φp.2 D.2.2 D_ u U_ w'
 def GraceEven (C:Stores S) :=
   (GroupEven (Cay.rough (cort Φp.1 D) 0) Φp.2 D.2.2 D_ u U_ w').blocks C
+local notation "G'"=> GritEven D_ u U_ w'
+local notation "T'"=>GroupEven (Cay.rough (cort Φp.1 D) 0) Φp.2 D.2.2 D_ u U_ w'
+
+local notation "G1"=> GraceEven D_ u U_ w'
+local notation "T'1"=> G' Φp D
+local notation "Xy"=>F.hat R x
+variable (hFJ: Plume.Fairy S (F.hat R x) D)
+include hFJ
+lemma bergEven : BelfEven (G' Φp D) s a e0 e' e0 0 0 0 x pK H.post k2 k1 q' G₀ G₁ T (G1 Φp D):=by
+ let Z0:=Cay.rough (cort Φp.1 D) 0
+ have hh:= visaEven Z0 Φp.2 D.2.2 D_ u L0 U_ w' K_ B₀ hp ηx hs hT w hv ((show ‖Z0.z‖≤0 from norm_zero.le).trans (enough_r u).le)
+ exact ⟨rfl,rfl,rfl,visaEven _ _ _ D_ u L0 U_ w' K_ B₀ hp ηx hs hT w hv hFJ,hh.haul,hh.fees⟩
+variable (Y': Orbit (mid N B))(Z_:Cord S) (h₂: Plume.Fairy S (F.hat R x) Z_)
+include hFJ h₂
+set_option maxHeartbeats 600000 in
+lemma hullEven (P:Ride S)(f: Agrees (bay P) Φp.1 Y'.1)(g:Set.EqOn Φp.2 Y'.2 (Stilo.bay P))(hP:Spark (Stilo.bay P) D Z_)(i:Troupe S r (Words S))(z:(bay P)∩ flags (temp x) Φp.1= (bay P)∩flags (temp x) Y'.1): (G' Φp D).blazon x H.post i P=(G' Y' Z_).blazon x H.post i P:=by
+ let G0:= T'1; let G₁':= G' Y' Z_; let Xj:=vast (k:=Z.N1*radiusB x) H
+ by_cases t:Palot.fits (BranchX S Xj v') i P; swap
+ · unfold Eire.EvenSource.EvenDress.blazon
+   have he: vigor (G0.stageT x H.post i) P=0:=by by_contra p; exact t (fuelFit _ _ p)
+   have ht: vigor (G₁'.stageT x H.post i) P=0:=by by_contra p; exact t (fuelFit _ _ p)
+   split_ifs <;> first|exact he.trans ht.symm|exact he|exact ht.symm|rfl
+ let Uj:=cort Φp.1 D; let T₂:=cort Y'.1 Z_; have ht:flags (temp x) Φp.1 ∩ bay P= flags (temp x) Y'.1∩bay P:=by rw [inter_comm,z,inter_comm]
+ let W0:=capG S (flags (temp x) Φp.1) (chillB Uj) H₀.p.threshold i P; let W1:=capG S (flags (temp x) Y'.1) (chillB T₂) H₀.p.threshold i P; have hx:W0↔W1:=by unfold W0 W1 capG; rw [ht,earned (V:=Φp) (V':=Y') (t:=H₀.p.threshold) hP t]
+ unfold Eire.EvenSource.EvenDress.blazon; by_cases z:W0; swap; · exact (if_neg z).trans (if_neg (mt hx.mpr z)).symm
+ have hh:= hx.mp z; have hX:= bergEven D_ u L0 U_ w' K_ B₀ hp ηx hs hT w hv Φp D hFJ; have hY:= bergEven D_ u L0 U_ w' K_ B₀ hp ηx hs hT w hv Y' Z_ h₂
+ trans vigor (G0.stageT x H.post i) P; exact if_pos z; refine Eq.trans ?_ (if_pos hh).symm
+ obtain ⟨Hx0,u'⟩:= shapeEven hP t G0 G₁' hX hY rfl rfl f g z
+ obtain ⟨_,_,a'⟩:=Eire.EvenSource.EvenDress.ionEven G0 x H.post hX.warm i t z; obtain ⟨_,_,b'⟩:= Eire.EvenSource.EvenDress.ionEven G₁' x H.post hY.warm i t hh
+ have hx:= vestEven hP t G0 G₁' a' b' H₀.J.I w' M_.dark rfl rfl Hx0 rfl rfl rfl rfl
+ refine knotEven x G0 G₁' Hx0 rfl rfl hx ?_ (shadesEven x hP t G0 G₁' f rfl u.fireK.blade (u.fireK.worn T u.head.cert).2.1 rfl rfl rfl rfl rfl)
+ let Btr:=penn S i; have he:Muster.Post H (Eire.trot S Uj Btr) (Eire.trot S T₂ Btr) (onK (G0.coats i)) (onK (G1 Φp D Btr)) (onK (G₁'.coats i)) (onK (G1 Y' Z_ Btr)) v' (bay P):=⟨sail hP f _,hP.sharesB,H.panelV _ _ _ Hx0,H.panelV _ _ _ u'⟩
+ obtain ⟨p,B⟩:=u.gard_a
+ unfold Eire.EvenSource.EvenDress.brew; dsimp only; apply congrArg₂ (·*·)
+ · apply prod_congr rfl; intro j v; obtain ⟨i',l,rfl⟩:=mem_image.mp v; exact Stake.rootH H B he F.cost F.s L2 u.line _ (litG S _ t _ l)
+ apply prod_congr rfl; intro j v; exact Stake.rootL H B he F.cost F.s j ((halo_subset ..).trans (lodX S Xj t _ (mem_toRight.mp (mem_toRight.mp v))))
+
 end YM.CF.Stake.EvenSource

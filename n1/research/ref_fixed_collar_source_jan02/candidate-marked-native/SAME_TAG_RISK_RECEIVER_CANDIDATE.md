@@ -554,3 +554,80 @@ about the old necessarily neutral loam. Downstream
 Belf/hull_c, locality and integrated LullEven/MullEven/GroVEven,
 its actual uniform joint output and fitted mass parameter
 remain to be proved. No native compilation or T/score receipt.
+
+### Exact physical owner germ and the proof-only zero-coefficient geometry
+
+The actual native locality proof (not charge selection) is now
+carried by ActualEvenVisit, ActualEvenBelf, ActualEvenPlumeLark,
+ActualEvenPlumeMarch, ActualEvenFlight and the updated
+ActualEvenGrit. The original correct owner fit is checked first;
+otherwise vigor vanishes. On the actual fitted owner, the same
+capG/flags and earned predicate select the same branch. The
+original Crown provides equal restricted knot rows, and the
+same Plume.Spark guarantees the same original local tag paths.
+The bodyL equality uses EvenCopies.earnEven (ordinary term and
+forced values, not numberV). The songP and brew equalities
+use the actual original path, Haar, rare and coin sources.
+Scion.vigor is equal via its complete owner recon, not just
+the scalar or a selected coefficient. All of these source
+scripts remain uncompiled.
+
+An important proof-only economy is in ActualEvenGeometryShadow
+and ActualEvenShadowGeometry. The auxiliary geometryShadow R
+sets only F, slip, K to zero and keeps exactly p, path, funds,
+beta, J and v. Vale.rinse/rinsed provide the actual old Ward
+for this zero bank, with the same genuine area from EvenWard.
+BaseEven's shadowBase copies every actual physical geometry
+field from the real BaseEven and uses only this proof Ward.
+At identical Monk, tags, P_ and w', native ArchEven and
+old ArchL are definitionally equal. GroupEven and old GroupD
+on the shadow have definitionally equal blocks, rare, coin,
+songP, brew and heatT. This is strictly a geometry helper:
+actual bodyL/lure, actual board, denZ, partition, and loam
+must NOT be replaced with the zero bank. The old geometry
+measurability/derivative suppliers for these matching
+components can be used by exact equality, while the actual
+new full coefficient must enter its own EvenCopies proof.
+No equality of physical density or selected fit is asserted.
+
+### Measurability of the actual nonneutral physical source
+
+ActualEvenOiseBout/Cusp/View/Held/Epoch implement the original
+finite owner-mask and genuine plume-tag measurability proof.
+Original Oise.Bout.lure_m uses only EvenCopies.measureV on
+the same actual full F/slip/K coefficients; no neutral assumption
+is required in that argument. The original Oise.Cusp.shale
+body equality now uses earnEven on the full coefficient, and
+its original Crown, chip and HullK equalities remain actual.
+For the geometric archB and deeds_m only, use the exact
+geometryShadow identity, not a shadow physical integrand.
+The finite original partition by actual flags/cusp is unchanged,
+with no omission of rare or nonzero sectors. The final vigor
+receiver is the actual complete issue of full bodyL, original
+songP, and original brew; fact_m/vigor_m act on that full
+polynomial. Thus cloakEven is an actual same-field Borel source
+candidate. It is not a uniform complex-radius price or finished
+integrated receiver; the derivative and selected normalization
+uniquely remain. No compile/score claim.
+
+### Actual initial derivative source accounting
+
+ActualEvenRuePoly/YawWane/WrayRaw are not a scalar-price substitution.
+The original Rue.porch derivative proof explicitly uses the
+actual regular term equality and its actual BedP coefficient
+derivatives. fortP uses the actual forced values equality and
+protected Signs with actual same flags and opened directions.
+Neither uses numberV. Thus porchEven/fortEven return the same
+actual Rigid bound for native sheer/shineK with complete
+mass-bearing coefficients, and barnEven returns the original
+gift_k price on the actual OpK. The full physical coefficients
+remain in the source of the ordinary and forced atoms.
+
+calendarEven constructs the actual Rustic accounting array from
+EvenIncX(F), EvenIncX(slip) and EvenDark(K) choices, by the original
+same root aggregation over regular/forced Rust and original
+mass price. The BeatEven witness is on those exact full
+fields, and is the necessary actual input for extending the
+remaining local Worn derivative source. It does not assume
+that the original old neutral Beacon or selected bank emits
+these full even witnesses. This is uncompiled source only.
