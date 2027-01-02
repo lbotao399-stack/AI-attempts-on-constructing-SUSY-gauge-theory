@@ -1,5 +1,6 @@
 import ActualIntrinsicStaticNativeLeafInputJan02
 import ActualIntrinsicAbsoluteLabelTransportJan02
+import ActualIntrinsicStaticRegionalPostDecodeJan02
 
 /-! Transport one stage's immutable reference leaf input into the
 actual canonical physical sector. Path atoms are transported at
@@ -115,6 +116,42 @@ syntax/keep the path isos and the key map are refl. -/
 def ActualIntrinsicNativeReferenceRankReceiptJan02
     (rankR:Kr→ℕ)(rankA:Ka→ℕ):Prop:=
   ∀k,rankA (keyIso k)=rankR k
+
+/-- The actual reference rank is pulled back through the
+syntax map. This identity needs no functoriality of the
+noncomputable Fintype.equivFin rank. -/
+def actualIntrinsicNativeReferenceRankTransportJan02(rankR:Kr→ℕ):Ka→ℕ:=
+  fun k=>rankR (keyIso.symm k)
+
+theorem actualIntrinsicNativeReferenceRankExactJan02(rankR:Kr→ℕ)(k:Kr):
+    actualIntrinsicNativeReferenceRankTransportJan02 Dr Da Sr Sa graphIso scalarIso rankR (keyIso k)=rankR k:=by
+  simp [actualIntrinsicNativeReferenceRankTransportJan02]
+
+/-- Mergesort of the actual complete ordered physical labels
+commutes with this transport, because comparisons use the
+same fixed rank. This is not a statement about separately
+chosen Fintype.equivFin enumerations. -/
+theorem actualIntrinsicNativeReferenceSortExactJan02(rankR:Kr→ℕ)(ls:List Kr):
+    (ls.mergeSort (fun a b=>rankR a≤rankR b)).map keyIso=
+      (ls.map keyIso).mergeSort (fun a b=>
+        rankR (keyIso.symm a)≤rankR (keyIso.symm b)):=by
+  apply List.map_mergeSort
+  intro a ha b hb
+  simp
+
+/-- The actual row payload may contain the entire ordered
+first-record list. Transporting that list and its physical
+key therefore commutes with the same original sorting
+step, without using its numerical values. -/
+theorem actualIntrinsicNativeReferencePayloadSortExactJan02
+    {P Q:Type}(f:P→Q)(rankR:Kr→ℕ)(ls:List (Kr×P)):
+    ((ls.mergeSort (fun a b=>rankR a.1≤rankR b.1)).map
+      (fun a=>(keyIso a.1,f a.2)))=
+      ((ls.map (fun a=>(keyIso a.1,f a.2))).mergeSort (fun a b=>
+        rankR (keyIso.symm a.1)≤rankR (keyIso.symm b.1))) := by
+  apply List.map_mergeSort
+  intro a ha b hb
+  simp
 
 end
 end Step17Source.Occupied.Marked
