@@ -1,0 +1,10 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-wick-countable/src/ActualOldNativePhysicalWickPrimitiveAlgebra432.lean:171:7: warning: Variable name `P0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeBuildDistinctP1Wick432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeColorGram432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeColorKT432' depends on axioms: [propext, Classical.choice, Quot.sound]

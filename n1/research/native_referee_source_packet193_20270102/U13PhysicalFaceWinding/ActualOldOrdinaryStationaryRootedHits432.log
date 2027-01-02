@@ -1,0 +1,12 @@
+'Step17Source.Occupied.Marked.actualOldOrdinaryStationaryRootHitsEval432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryStationaryFaceRosterWeightBound432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryStationaryRootHitsLiftWeight432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryStationaryRootHitsWeightNonneg432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
