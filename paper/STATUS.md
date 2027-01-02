@@ -1,6 +1,6 @@
 # Referee-readiness score
 
-**48.23 / 100.** Written by `score.py`; see [README.md](README.md).
+**50.50 / 100.** Written by `score.py`; see [README.md](README.md).
 
 | | Criterion | Points | Earned | |
 |---|---|---:|---:|---|
@@ -16,10 +16,10 @@
 | A1 | Article compiles | 3 | 3.00 |  |
 | A2 | Each step stated once | 4 | 4.00 | 30 of 30 |
 | A3 | Generated status table | 2 | 2.00 |  |
-| A4 | At most 30 pages | 2 | 2.00 | 15 pages |
+| A4 | At most 30 pages | 2 | 2.00 | 16 pages |
 | A5 | Reader without context answers 90% | 4 | 4.00 |  |
-| O1 | At most ten open pull requests | 3 | 0.23 | 93 open on 2026-12-31 |
-| O2 | Front page of at most 60 lines, no dead links | 2 | 2.00 | 60 lines, 0 dead links |
+| O1 | At most ten open pull requests | 3 | 2.50 | 25 open on 2027-01-01 |
+| O2 | Front page of at most 60 lines, no dead links | 2 | 2.00 | 51 lines, 0 dead links |
 | O3 | Research directories marked | 3 | 3.00 | 529 of 529 |
 | O4 | One Lean project | 2 | 0.00 | 2 projects |
 | R1 | Steps accepted by another model family | 5 | 5.00 | 30 of 30 |
