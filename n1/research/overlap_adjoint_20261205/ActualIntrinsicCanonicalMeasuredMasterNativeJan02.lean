@@ -1,3 +1,4 @@
+import ActualRegularBadReadHaloJan02
 import ActualIntrinsicCanonicalRegionScalarNativeJan02
 import ActualIntrinsicCanonicalRegionPickedCoverageJan02
 import ActualIntrinsicStaticNativeLeafInputJan02
@@ -2381,6 +2382,45 @@ theorem actualIntrinsicCanonicalCompleteLocalEmittedBadJan02
   rw [←hX]
   exact Finset.mem_inter.mpr ⟨(Finset.mem_inter.mp (hBad.symm ▸ hx)).1,hYes hx⟩
 
+/-- Exact actual externally queried Bad site halo of a successful local
+coefficient. The two actual physical joining/near receipts are from
+the literal final branch above; only the exact identity-hit query may
+leave the old component. No reverse approximation of final raw reads. -/
+theorem actualIntrinsicCanonicalCompleteLocalEmittedHaloJan02
+    (hb:1≤b)(w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteLocalOption=some w)
+    (x:NativeSite M.val)(hx:x∈bits.badRead):
+    ∃z∈Xout,dist x z≤1004*(b:ℝ):=by
+  classical
+  have he:CanonicalEvent:=actualIntrinsicCanonicalCompleteLocalOptionEventJan02 (w:=w) hw
+  dsimp only at he
+  obtain ⟨hSource,_,_,_,hEvent⟩:=he
+  unfold actualIntrinsicCanonicalLocalSourceInputsExactJan02 at hSource
+  have hBits:bits=actualIntrinsicSeedBitsFromOwnersJan02 seedQueries (ownKeys.biUnion id):=by tauto
+  have hPick:actualIntrinsicCanonicalRegionPickedJan02 S V v cut Qcopy bits b priority ownKeys prior d0 χ
+    regionLength regionPower regionAd regionBareDegree regionTailDegree regionLabels=some picked:=by tauto
+  obtain ⟨hCount,hFinal⟩:=hEvent
+  let j:Fin Lw.count:=⟨0,by omega⟩
+  dsimp only at hFinal
+  unfold actualIntrinsicCanonicalFinalLocalEventJan02 at hFinal
+  have hReg:actualIntrinsicFinalLocalRegistryPresentJan02 DG SC mult sites (b:ℝ) BK KK OO H.keys
+      (Rfinal j) wMaster C.gaugeStep.L C.cutF Xout completeReads rawFinal heldCurrent coloredFinal:=by tauto
+  let Join:=H.keys.toFinset.biUnion (fun k=>ownerQuery k∪optionalJoin k∪postQuery k∪priorQuery k∪ARquery k∪
+    actualEmittedWindowMaskSeedsJan02 T0 cut wMaster X (b:ℝ) ((S0 j).keyRaw k) ((S0 j).keyZ k))
+  let Near:=H.keys.toFinset.biUnion (fun k=>optionalNear k)
+  have hQ:seedQueries=Join∪Near∪actualIntrinsicMandatoryIdentityHitQueryJan02 X C.gaugeStep.L (b:ℝ) Xout:=by
+    have hRegistry:actualIntrinsicCanonicalLocalSeedQueryRegistryJan02 (S0 j)=seedQueries:=by tauto
+    exact hRegistry.symm
+  have hJoin:∀s∈Join,actualCorrectedPossibleSeedSitesJan02 X C.gaugeStep.L id s⊆Xout:=by
+    intro s hs z hz
+    apply actualIntrinsicCanonicalFinalJoiningSeedSiteJan02 (j:=j) (hf:=hReg) (hPick:=hPick)
+      s hs z hz
+  have hNear:Near⊆actualIntrinsicMandatoryIdentityHitQueryJan02 X C.gaugeStep.L (b:ℝ) Xout:=
+    actualIntrinsicCanonicalNearSubsetHitJan02 (j:=j) hReg
+  rw [hBits] at hx
+  exact actualRegularBadReadHaloFromFinalRegistryJan02 X C.gaugeStep.L C.hNM (b:ℝ)
+    Xout Join Near seedQueries (ownKeys.biUnion id) hQ hJoin hNear
+    (by exact_mod_cast hb) x hx
+
 /-- Exact analytic receipt type of the final producer, factored
 out solely to feed the dependent static decoder. Its domain is
 the actual local event, not all hypothetical guard tuples. -/
@@ -2555,6 +2595,17 @@ theorem actualIntrinsicCanonicalCompleteStaticEmittedBadJan02
     regions,hRegions,P,hP,selection,hSel,current,hCur,hTerm⟩:=hw
   apply actualIntrinsicCanonicalCompleteLocalEmittedBadJan02 (w:=w)
   exact hTerm
+
+theorem actualIntrinsicCanonicalCompleteStaticEmittedHaloJan02
+    (hb:1≤b)(w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteStaticOption=some w)
+    (x:NativeSite M.val)(hx:x∈bits.badRead):
+    ∃z∈Xout,dist x z≤1004*(b:ℝ):=by
+  classical
+  simp only [Option.bind_eq_some_iff] at hw
+  obtain ⟨⟨rs,HD,AD⟩,hHeader,decoded,hDecoded,payload,hPayload,picked,hPicked,
+    regions,hRegions,P,hP,selection,hSel,current,hCur,hTerm⟩:=hw
+  apply actualIntrinsicCanonicalCompleteLocalEmittedHaloJan02 (w:=w) hb hTerm x hx
+
 
 
 section OneNativeLeafResolution
@@ -2745,6 +2796,19 @@ theorem actualIntrinsicCanonicalCompleteReferenceEmittedBadJan02
     simpa only [he] using h
   · rw [if_neg he] at hw
     contradiction
+
+theorem actualIntrinsicCanonicalCompleteReferenceEmittedHaloJan02
+    (hb:1≤b)(w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteReferenceOption=some w)
+    (x:NativeSite M.val)(hx:x∈refBits.badRead):
+    ∃z∈refData.Xout,dist x z≤1004*(b:ℝ):=by
+  classical
+  by_cases he:bits=refBits
+  · rw [if_pos he] at hw
+    have hx':x∈bits.badRead:=by simpa only [he] using hx
+    apply actualIntrinsicCanonicalCompleteStaticEmittedHaloJan02 (w:=w) hb hw x hx'
+  · rw [if_neg he] at hw
+    contradiction
+
 
 end FixedReferenceLeafResolution
 

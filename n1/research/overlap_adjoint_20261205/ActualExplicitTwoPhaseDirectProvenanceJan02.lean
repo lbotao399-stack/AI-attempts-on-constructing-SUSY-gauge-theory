@@ -24,6 +24,8 @@ import ActualIntrinsicCanonicalOuterSampleReentryJan02
 import ActualIntrinsicCanonicalMeasuredMasterNativeJan02
 import ActualIntrinsicOptionReferenceRootMassJan02
 import ActualIntrinsicEmittedBadSupportJan02
+import ActualIntrinsicRestoredOwnerRegroupJan02
+import ActualIntrinsicEmittedShortScalarResplitJan02
 import ActualPresectorFiniteRealR0ProductCapJan02
 import ActualIntrinsicNativeSaturatedCoordinateReplayJan02
 import ActualIntrinsicCompatibleFamilySeedReplayJan02
@@ -6256,6 +6258,86 @@ theorem actualExplicitMasterPotentialReferenceEmittedMaskZeroJan02
     (fun _ : Unit=>V) treeW treeUnit () Len compileRef
     actualExplicitMasterPotentialTrueEmittedSupportJan02 (fun l=>(actualExplicitMasterPotentialEmittedLeafJan02 l).D)
     (actualOutputBadSites Xseed) hPresent l h
+
+/- The actual original connected activity is evaluated from the
+single fixed-reference coefficient above. These are direct receivers
+for the original second log and restored owner on that same population,
+not a separately chosen finite activity bank. -/
+local notation "ΓRef"=>actualExplicitMasterPotentialOriginalGasActivityJan02 treeW treeUnit compileRef
+local notation "TestRef"=>actualExplicitMasterPotentialEmittedTestSitesJan02
+local notation "BadRef"=>actualOutputBadSites Xseed
+
+/-- One original ordered second-log regular coefficient. Its outgoing
+support is enlarged only after the numbered tuple and its Ursell have
+been computed on the old X of every constituent. -/
+def actualExplicitMasterPotentialRegularEmittedSupportJan02 {H:ℕ}
+    (a:ActualFullRegularTuple ΓRef H):Finset (NativeSite M.val):=
+  actualEmittedRegularSupportJan02 ΓRef TestRef a
+
+theorem actualExplicitMasterPotentialRegularEmittedOldSubsetJan02 {H:ℕ}
+    (a:ActualFullRegularTuple ΓRef H):
+    actualFullRegularRootedSupport ΓRef a⊆
+      actualExplicitMasterPotentialRegularEmittedSupportJan02 treeW treeUnit compileRef a:=
+  actualEmittedRegularSupportOldSubsetJan02 ΓRef TestRef a
+
+theorem actualExplicitMasterPotentialRegularEmittedBankZeroJan02 {H:ℕ}
+    (hPresent:∀l s c a g p w,compileRef l s c a g p=some w→
+      BadRef∩actualExplicitMasterPotentialTrueEmittedSupportJan02 l=
+        (actualExplicitMasterPotentialEmittedLeafJan02 l).D)
+    (odd:Mark→Bool)(a:ActualFullRegularTuple ΓRef H)
+    (h:BadRef∩actualExplicitMasterPotentialRegularEmittedSupportJan02 treeW treeUnit compileRef a≠∅):
+    actualFullRegularTupleBank ΓRef odd a=(fun _=>0):=
+  actualEmittedRegularMaskZeroJan02 ΓRef TestRef BadRef
+    (fun l hl=>actualExplicitMasterPotentialReferenceEmittedMaskZeroJan02
+      treeW treeUnit compileRef hPresent l hl) odd a h
+
+section PotentialOriginalRestoredOwner
+open XuGap.ActualFlaggedCorrectionOwner851
+variable (F:Finset LeafRef){H:ℕ}
+local notation "FlagRef"=>ActualSelectedFlaggedFull ΓRef F
+local notation "RegRef"=>actualFullOmittedRegular ΓRef F (H:=H)
+local notation "BRef"=>fun (f:FlagRef)=>(ΓRef f.val).X
+local notation "CRef"=>fun (r:RegRef)=>actualFullRegularRootedSupport ΓRef r.val
+variable (mult:RegRef→ℕ)
+local notation "OwnerRef"=>RestoredOwner BRef CRef mult
+
+/-- The actual original restored owner, NOT the union of unrelated
+owners in an entire F packing. The outgoing support is the union
+of the exact leaf tests over that original owner. -/
+def actualExplicitMasterPotentialRestoredEmittedSupportJan02(A:OwnerRef):
+    Finset (NativeSite M.val):=
+  actualIntrinsicOwnerEmittedSupportJan02 ΓRef TestRef F mult A
+
+def actualExplicitMasterPotentialRestoredEmittedFlagsJan02(A:OwnerRef):
+    Finset (NativeSite M.val):=
+  actualIntrinsicOwnerEmittedFlagsJan02 ΓRef F mult A
+
+theorem actualExplicitMasterPotentialRestoredEmittedBankZeroJan02
+    (hPresent:∀l s c a g p w,compileRef l s c a g p=some w→
+      BadRef∩actualExplicitMasterPotentialTrueEmittedSupportJan02 l=
+        (actualExplicitMasterPotentialEmittedLeafJan02 l).D)
+    (A:OwnerRef)(odd:Mark→Bool)
+    (h:BadRef∩actualExplicitMasterPotentialRestoredEmittedSupportJan02
+        treeW treeUnit compileRef F mult A≠
+      actualExplicitMasterPotentialRestoredEmittedFlagsJan02
+        treeW treeUnit compileRef F mult A):
+    actualIntrinsicOwnerEmittedBankJan02 ΓRef F mult A odd=(fun _=>0):=
+  actualIntrinsicOwnerEmittedBankMaskZeroJan02 ΓRef TestRef F mult BadRef
+    (fun l hl=>actualExplicitMasterPotentialReferenceEmittedMaskZeroJan02
+      treeW treeUnit compileRef hPresent l hl) A odd h
+
+/-- Exact original signed restored coefficient equals product of the
+same old owner banks at every external subset (already outer-completed
+total-even parity). New outgoing tests do not enter this equality. -/
+theorem actualExplicitMasterPotentialRestoredOwnerProductJan02
+    [Fintype OwnerRef](odd:Mark→Bool)
+    (hEven:∀o:Occurrence BRef CRef mult,actualOldEvenTotalBank432 odd
+      (actualIntrinsicOwnerOccurrenceBankJan02 ΓRef F mult odd o))(I:Finset Mark):
+    actualFullRestoredPackingBank ΓRef F odd mult I=
+      actualFullBankOrderedProd odd ((Finset.univ:Finset OwnerRef).toList.map
+        (fun A=>actualIntrinsicOwnerEmittedBankJan02 ΓRef F mult A odd)) I:=
+  actualIntrinsicRestoredOwnerProductJan02 ΓRef F mult odd hEven I
+end PotentialOriginalRestoredOwner
 
 def actualExplicitMasterPotentialReferenceRootMassJan02
     (x0:ℝ)(ratio:ℕ→ℕ)(level:ℕ)(root:NativeSite M.val)(Acover ρ:ℝ):ℝ:=
