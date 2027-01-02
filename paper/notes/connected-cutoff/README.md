@@ -197,6 +197,46 @@ the native occupied ket, with the signs, mass orientation and ordered
 sources fixed. The remaining estimates concern the evolution of these
 insertions, joint test bounds and the compensated vacuum limit.
 
+## A microscopic test that separates the regulators
+
+[HiddenLimit.lean](HiddenLimit.lean) evaluates a bounded gauge-invariant
+test of the **original massless vacuum**. At side $2N$ let the event
+be that every oriented Wilson face has operator distance at most $t$
+from the identity. For every fixed smooth paper cutoff $w$, there is
+a positive threshold independent of volume and coupling. Below that
+threshold, for positive $t$ and nonnegative $\beta$, the probability obeys
+
+$$
+P_{N,\beta,w}(\mathrm{collar}) \le
+\left(1+4^{-6}\exp(-48\beta t^2)\right)^{-N^4}.
+$$
+
+On the tower $N=M L^j$, $L>1$, with $x_j=x_0+jb$, $x_0\ge 0$,
+$b>0$, the paper radius `scaleRadius` and $0\le \beta_j\le 2x_j$ eventually,
+the bound is at most $\exp(-N^3/8192)$ for all sufficiently large
+$j$. For the sharp cutoff the same probability is exactly one even
+when the real coupling and smooth trace action change with each level.
+The difference tends to one. A proof of universality through vanishing
+total variation of the microscopic laws is therefore impossible in
+this regime. The test depends on the ultraviolet links. The result
+does not decide convergence on retained fields or of local correlations.
+
+[HiddenLinks.lean](HiddenLinks.lean) selects a direction-zero link
+at each displaced fine site. These links are absent from both the
+two-link fermion transporter and every field insertion. Their six-face
+sets are pairwise disjoint, including when the fine side is two.
+[HiddenMove.lean](HiddenMove.lean) translates one link by a group
+element at distance $3t$. When its six faces satisfy the test, all
+six distances after the move lie in $[2t,4t]$. Each modified face
+retains at least $\exp(-8\beta t^2)/4$ of its Wilson weight.
+[HiddenPacking.lean](HiddenPacking.lean) integrates the cost by
+induction over sites. It uses no independence of the plaquettes.
+[HiddenVacuum.lean](HiddenVacuum.lean) factors out the same
+`massIntegral` on every event, using Step 03 for the orientation and
+strict positivity of the partition function. [HiddenColumn.lean](HiddenColumn.lean)
+proves the unnormalized inequality for the integral of the absolute
+value of any ordered column, including columns with zero integral.
+
 ## Replay
 
 Start in the repository root with a fresh work directory outside this tree.

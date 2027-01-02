@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "BroadCriterion", "FlatCircle", "SharpSites"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "BroadCriterion", "FlatCircle", "HiddenColumn", "SharpSites"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -220,7 +220,26 @@ AUDIT = {
        angular_heat_probability chargeSector_zero shifted_projector chargeSector_projector
        chargeSector_integrable chargeSector_le chargeSector_error charge_mass_scale
        sector_scale_sum sector_scale sector_scale_half neutral_mass_tail
-       zeroSector_quadratic""",
+       zeroSector_quadratic hidden_size_left hidden_size_right hiddenWeight_le
+       hidden_price_left hidden_price_right hiddenLink_injective hiddenLink_card
+       hiddenLink_shift_ne hiddenLink_disjoint hiddenLink_not_fine hiddenLink_not_step
+       hidden_fermionLinks hidden_plaquette hidden_latticeField hidden_column
+       hidden_column_berezin mem_hiddenFaces hiddenFaces_mem mem_hiddenFaces_iff_edges
+       hiddenFaces_no_step hiddenFaces_not_both hiddenFaces_unique hiddenFaces_disjoint
+       hiddenFaces_card_eq hiddenFaces_card hiddenFaces_plaquette_congr hidden_radius
+       hidden_cutoff hiddenMove_preserving hiddenMove_else hiddenEvent_closed
+       hiddenFaces_order hiddenEvent_collar hiddenEvent_other hiddenMove_bounds
+       hiddenEvent_exit hiddenMove_wilson hidden_scale hidden_scale_eventually
+       hidden_scale_geometric hidden_packing hiddenVacuum_nonneg hiddenVacuum_eq
+       hiddenVacuum_congr hiddenVacuum_continuousOn hiddenVacuum_bounded
+       hiddenVacuum_integrable hiddenVacuum_mul_integrable hiddenVacuum_weight_integrable
+       hiddenVacuum_berezin hiddenVacuum_reading_of_regular hiddenVacuum_reading
+       hiddenVacuum_setIntegral hiddenVacuum_partition hiddenVacuum_partition_pos
+       hiddenInsertion_congr hiddenInsertion_integrable hiddenInsertion_reading
+       hiddenInsertion_latticeIntegral hiddenInsertion_column
+       hiddenInsertion_column_integrable hidden_law hiddenCollarRatio_smooth
+       hiddenCollarRatio_hard hiddenCollarRatio_geometric hiddenCollarRatio_zero
+       hiddenCollarRatio_separation hiddenColumn_law""",
     "Paper.ConnectedCutoff": """remove_one telescope bound retuned finite vacuum_ne
        collar_closed collar_nhds restrict_weight restrict_mark compare plateau_exists
        no_flat_positive hard_finite compare_retuned column_tame compare_words
