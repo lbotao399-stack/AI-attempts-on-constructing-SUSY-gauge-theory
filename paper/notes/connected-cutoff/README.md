@@ -6,6 +6,9 @@ Operator Li Botao. Derivations and code by OpenAI Codex, internal AI work.
 The comparisons use the target two-link adjoint transport. No physical mass gap
 is assumed. Both steps remain open.
 
+[Reflection](Reflection.md) covers the physical crossing, mixed field
+products, the mass derivative and the connected boundary estimate.
+
 ## A heat comparison with the local action retained
 
 For regular links the Hermitian Wilson kernel $H$ obeys $H^2\ge 1/2$.

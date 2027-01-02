@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -79,7 +79,11 @@ AUDIT = {
        boundary_gaussian top_on_wave oriented_boundary erasers_pair thermal_boundary
        thermal_gaussian thermal_normalization thermal_scalar_square grow_cfc grow_thermal
        thermal_det graded_trace_zero wilson_trace_zero mark_base_bound mark_heat_bound
-       mark_heat_quotient
+       mark_heat_quotient mass_slope_tail mass_slope_bound mass_slope_real_pos
+       mass_slope_small mass_slope_of_bound massPoly_slope_spectrum
+       massPoly_slope_integrable massVacuum_slope_integral massPartition_hasDerivAt
+       massPartition_deriv_integral massPartition_slope_tail mass_ratio_of_slope
+       mass_disk_of_slope mass_slope_criterion mass_slope_of_power_disk mass_slope_disk_iff
        thermal_intertwining thermal_fock_data thermal_amplitude thermal_kernel
        thermal_reading_eq thermal_plane_restrict thermal_plane_compression
        thermal_plane_line thermal_plane_supported thermal_plane_square thermal_plane_root
@@ -183,7 +187,32 @@ AUDIT = {
        reflectionSign_norm reflected_word_phase reflected_word_bound wordPair_bound
        wordPair_tame wordPair_cost wordPair_rate stripCorrection_eq
        centered_reflection_bound centered_reflection_uniform centered_amplitude_zero
-       stripCorrection_sub_const
+       stripCorrection_sub_const tiltedIntegral_zero continuous_mul_integrable
+       tilted_integrable tiltedIntegral_deriv tiltedIntegral_continuous
+       tiltedIntegral_sum_deriv tiltCentered_constant tiltConnected_continuous
+       tiltConnected_deriv tiltConnected_integral tiltConnected_bound stripSite_continuous
+       stripEnergy_continuous stripSite_local stripPath_zero stripPath_one stripPath_ae
+       stripPath_integral stripPath_positive stripPath_vacuum stripResponse_centered
+       stripResponse_integral stripResponse_bound stripResponse_power stripResponse_limit
+       traceDiagonal_zero sum_traceIncrement traceSite_increments traceIncrement_local
+       localTraceMatrix_increment localTraceMatrix_increment_bound traceIncrement_abs
+       traceIncrement_geometric traceIncrement_geometric_bound traceIncrement_strips_bound
+       opposite_seam opposite_gluino physical_theta_bilinear physical_theta_gluino_opposite
+       fieldStrength_star fieldStrength_mirror_space fieldStrength_mirror_time
+       physical_theta_field reflectedField_strength_space fieldStrength_positive
+       latticeField_splice fieldParity_iff raw_latticeField_sector
+       raw_latticeField_continuous fieldPair_raw fieldPair_continuous fieldBox_hut
+       fieldPair_splice thermal_field_pair_nonneg heat_field_pair_nonneg fieldStrength_flip
+       fieldPair_bilinear fieldPair_strength_space heat_target_bilinear_nonneg
+       mixedField_one theta_mixedField mixedField_splice mixedField_continuous
+       mixedField_sector fieldProduct_ofFn theta_fieldProduct fieldProduct_continuous
+       fieldProduct_sector fieldProduct_splice theta_fieldSum fieldSum_continuous
+       fieldProductsPair_raw fieldProductsPair_continuous fieldSum_sector
+       fieldProductsBox_hut fieldSum_splice fieldProductsPair_splice
+       thermal_field_products_nonneg transfer_field_products_nonneg
+       heat_field_products_nonneg latticeField_tame reflectedField_tame mixedField_tame
+       reflectedMixedField_tame fieldProduct_tame reflectedFieldProduct_tame
+       fieldProductsPair_tame sign_comparison sign_heat_error sign_centered sign_criterion
        weightLaw_regular weightLaw_integral weightLaw_vacuum strip_weightLaw_vacuum
        weightLaw_lattice weightLaw_expectation thermal_integral transferMoment_vacuum
        transferMoment_quotient""",

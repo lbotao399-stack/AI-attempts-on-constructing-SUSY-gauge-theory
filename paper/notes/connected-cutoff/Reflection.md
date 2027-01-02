@@ -336,3 +336,75 @@ uses the disk to choose the comparison mass $N^{-(d+5)}$.
 uniformly for the stated class along any sequence of growing lattices.
 This leaves the disk estimate itself and control of the connected
 quantity $\Delta$ on the physical trajectory.
+
+## The actual field products
+
+[FieldReflection](FieldReflection.lean) computes the conjugation on
+`Paper.latticeField`. The chiral scalar changes chirality
+and retains the subtraction of six. At the opposite seam the gluino
+phase changes on the last positive slice. A time plaquette reflects to
+a shifted inverse plaquette with transport. Omitting that transport
+would change the finite operator.
+
+[FieldProducts](FieldProducts.lean) proves `heat_field_products_nonneg`
+for a finite sum of ordered products with common total parity, arbitrary
+parity-preserving complex mixing matrix, and continuous positive-half
+coefficients (shared links allowed). The sites need only be on the
+positive half, and repetitions are allowed. Its `fieldProduct_ofFn`
+identifies each direct product with the integrand insertion in
+`latticeCorrelation`. Positivity holds for the normalized heat reading
+on the tilted law, using the actual Wilson crossing.
+
+## The connected response on the original family
+
+[StripFlow](StripFlow.lean) uses the physical time seam. Write
+$S=\sum_x S_x$ for the sum of the local trace over the common strip,
+$d\mu_t=e^{tS}d\mu$, $Z_t(m)=\int P_U(m)\,d\mu_t$ and
+$q_t=\int M_O\,d\mu_t/Z_t(0)$. The laws have the same null sets
+and $Z_t(0)>0$ for every real $t$. [TiltDerivative](TiltDerivative.lean)
+differentiates under the integral at each fixed lattice size.
+[TiltConnected](TiltConnected.lean) and [StripResponse](StripResponse.lean)
+give the following identities for arbitrary constants $a_x$.
+
+$$
+R_x(t)=\frac{\int (S_x-a_x)(M_O-q_tV)\,d\mu_t}{Z_t(0)},
+\qquad
+\Delta=\int_0^1\sum_{x\text{ in strip}}R_x(t)\,dt .
+$$
+
+[TraceIncrement](TraceIncrement.lean) splits the trace before the $u/4$
+factor into increments of radius $4+2j$ bounded by $192(511/512)^j$.
+It also sums a separate estimate with a different strip per increment.
+The common strip in the heat identity is unchanged.
+
+[MassSlope](MassSlope.lean) proves the following identity for $m>0$,
+where $d_i$ are the eigenvalues of $D^*D$, including zero.
+
+$$
+2mP'_U(m)=P_U(m)\sum_i\frac{(1-d_i)m^2}{d_i+(1-d_i)m^2},
+\qquad Z_t'(m)=\int P'_U(m)\,d\mu_t .
+$$
+
+Nonnegative coefficients give $Z_t(m)-Z_t(0)\le mZ_t'(m)$.
+Thus $2mZ_t'(m)\le Z_t(m)$ implies $Z_t(m)\le2Z_t(0)$ and a
+zero-free open disk of radius $m$. For growing lattices the existence
+of an inverse-power disk and that of an inverse-power slope test are
+equivalent, allowing a change in exponent.
+
+[SignComparison](SignComparison.lean) divides the positive heat
+numerator by the massless tilted vacuum. This eliminates a separate
+denominator error. For the test bound in [SignCriterion](SignCriterion.lean)
+with cost $AN^p$, assume $0<m\le1$, $m^{-1}\le N^d$,
+$\log N\ge p+d+9$, $N\ge393372$, heat positivity,
+$2mZ_1'(m)\le Z_1(m)$ and $|R_x(t)|\le C(\log N)^q/N^4$ for every
+strip site and $0\le t\le1$. There is a nonnegative real $z$ with
+
+$$
+|z-q_0|\le
+\frac{786744 A+16C(\log N)^q+24576 C(\log N)^{q+2}}{N}.
+$$
+
+[StripPower](StripPower.lean) checks the logarithmic losses and the
+limit. Neither the slope test on the tilted vacuum nor the response
+estimate for the physical families has been established here. Proving
+them, or a direct comparison along the retained flow, is essential.
