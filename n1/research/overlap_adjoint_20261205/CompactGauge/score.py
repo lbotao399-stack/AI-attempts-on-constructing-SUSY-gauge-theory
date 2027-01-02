@@ -123,7 +123,7 @@ def report(items, reviews):
     total = sum((items[k]['weight'] for k in accepted), Fraction())
     out = ['# Author score for compact gauge groups', '',
            f'**{points(total)}/100** · {count}/103 obligations · {LABEL}', '',
-           'The [scope and budgets](SCOPE.md) are fixed. Independent review is absent on every row.',
+           'The [scope and budgets](SCOPE.md) are fixed. No independent credit is used. See [reopened claims](CHALLENGES.md).',
            'See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).', '',
            '| Part | Earned | Budget | Leaves accepted |', '|---|---:|---:|---:|']
     for cat,limit in LIMITS.items():

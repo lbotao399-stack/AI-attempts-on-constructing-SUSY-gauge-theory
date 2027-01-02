@@ -1,17 +1,17 @@
 # Author score for compact gauge groups
 
-**57.1/100** · 63/103 obligations · 缺乏交叉检验
+**13/100** · 10/103 obligations · 缺乏交叉检验
 
-The [scope and budgets](SCOPE.md) are fixed. Independent review is absent on every row.
+The [scope and budgets](SCOPE.md) are fixed. No independent credit is used. See [reopened claims](CHALLENGES.md).
 See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 
 | Part | Earned | Budget | Leaves accepted |
 |---|---:|---:|---:|
 | A | 12 | 12 | 9/9 |
-| B | 6.9 | 12 | 16/21 |
-| C | 26.4 | 32 | 16/19 |
-| D | 2 | 16 | 8/20 |
-| E | 9.8 | 20 | 14/24 |
+| B | 1 | 12 | 1/21 |
+| C | 0 | 32 | 0/19 |
+| D | 0 | 16 | 0/20 |
+| E | 0 | 20 | 0/24 |
 | F | 0 | 8 | 0/10 |
 
 | Gate | Weight | Self-assessment | Cross-check |
@@ -28,86 +28,86 @@ See [the evidence and reasons](reviews.tsv) and [prerequisites](gates.tsv).
 | B01 | 1 | Accepted in [finite.md](proofs/finite.md) | 缺乏交叉检验 |
 | B02 | 2 | Open | 缺乏交叉检验 |
 | B03 | 0.5 | Open | 缺乏交叉检验 |
-| B04 | 0.5 | Accepted in [block.md](proofs/block.md) | 缺乏交叉检验 |
-| B05 | 1 | Accepted in [block.md](proofs/block.md) | 缺乏交叉检验 |
-| B06 | 1 | Accepted in [block.md](proofs/block.md) | 缺乏交叉检验 |
-| B07 | 1 | Accepted in [spatial.md](proofs/spatial.md) | 缺乏交叉检验 |
-| B08.1 | 0.6 | Accepted in [mass.md](proofs/mass.md) | 缺乏交叉检验 |
-| B08.2.1 | 0.3 | Accepted in [mass.md](proofs/mass.md) | 缺乏交叉检验 |
-| B08.2.2.1 | 0.06 | Accepted in [mass.md](proofs/mass.md) | 缺乏交叉检验 |
-| B08.2.2.2 | 0.24 | Accepted in [refit.md](proofs/refit.md), [mass.md](proofs/mass.md) | 缺乏交叉检验 |
-| B08.3.1 | 0.03 | Accepted in [tuning.md](proofs/tuning.md), [refit.md](proofs/refit.md) | 缺乏交叉检验 |
-| B08.3.2 | 0.03 | Accepted in [tuning.md](proofs/tuning.md), [refit.md](proofs/refit.md) | 缺乏交叉检验 |
-| B08.3.3 | 0.12 | Accepted in [tuning.md](proofs/tuning.md), [refit.md](proofs/refit.md) | 缺乏交叉检验 |
-| B08.3.4 | 0.12 | Accepted in [tuning.md](proofs/tuning.md), [refit.md](proofs/refit.md) | 缺乏交叉检验 |
-| B08.3.5 | 0.24 | Accepted in [tuning.md](proofs/tuning.md), [refit.md](proofs/refit.md) | 缺乏交叉检验 |
-| B08.3.6 | 0.06 | Accepted in [tuning.md](proofs/tuning.md), [mass.md](proofs/mass.md) | 缺乏交叉检验 |
-| B08.4 | 0.6 | Accepted in [tuning.md](proofs/tuning.md), [fit.md](proofs/fit.md), [refit.md](proofs/refit.md) | 缺乏交叉检验 |
+| B04 | 0.5 | Open | 缺乏交叉检验 |
+| B05 | 1 | Open | 缺乏交叉检验 |
+| B06 | 1 | Open | 缺乏交叉检验 |
+| B07 | 1 | Open | 缺乏交叉检验 |
+| B08.1 | 0.6 | Open | 缺乏交叉检验 |
+| B08.2.1 | 0.3 | Open | 缺乏交叉检验 |
+| B08.2.2.1 | 0.06 | Open | 缺乏交叉检验 |
+| B08.2.2.2 | 0.24 | Open | 缺乏交叉检验 |
+| B08.3.1 | 0.03 | Open | 缺乏交叉检验 |
+| B08.3.2 | 0.03 | Open | 缺乏交叉检验 |
+| B08.3.3 | 0.12 | Open | 缺乏交叉检验 |
+| B08.3.4 | 0.12 | Open | 缺乏交叉检验 |
+| B08.3.5 | 0.24 | Open | 缺乏交叉检验 |
+| B08.3.6 | 0.06 | Open | 缺乏交叉检验 |
+| B08.4 | 0.6 | Open | 缺乏交叉检验 |
 | B08.5 | 0.6 | Open | 缺乏交叉检验 |
 | B09 | 1 | Open | 缺乏交叉检验 |
 | B10 | 1 | Open | 缺乏交叉检验 |
-| C01 | 1 | Accepted in [lift.md](proofs/lift.md) | 缺乏交叉检验 |
-| C02 | 1 | Accepted in [lift.md](proofs/lift.md) | 缺乏交叉检验 |
-| C03 | 1 | Accepted in [lift.md](proofs/lift.md) | 缺乏交叉检验 |
-| C04 | 1 | Accepted in [lift.md](proofs/lift.md) | 缺乏交叉检验 |
-| C05 | 1 | Accepted in [block.md](proofs/block.md) | 缺乏交叉检验 |
-| C06 | 1 | Accepted in [block.md](proofs/block.md) | 缺乏交叉检验 |
-| C07 | 1 | Accepted in [fiber.md](proofs/fiber.md), [integration.md](proofs/integration.md) | 缺乏交叉检验 |
-| C08 | 1 | Accepted in [finite.md](proofs/finite.md) | 缺乏交叉检验 |
-| C09 | 3 | Accepted in [running.md](proofs/running.md) | 缺乏交叉检验 |
-| C10 | 1 | Accepted in [block.md](proofs/block.md) | 缺乏交叉检验 |
-| C11 | 2 | Accepted in [fiber.md](proofs/fiber.md), [integration.md](proofs/integration.md) | 缺乏交叉检验 |
-| C12 | 3 | Accepted in [fiber.md](proofs/fiber.md), [integration.md](proofs/integration.md) | 缺乏交叉检验 |
-| C13 | 3 | Accepted in [extraction.md](proofs/extraction.md) | 缺乏交叉检验 |
-| C14.1 | 0.4 | Accepted in [means.md](proofs/means.md), [passages.md](proofs/passages.md), [pressure.md](proofs/pressure.md), [heat.md](proofs/heat.md) | 缺乏交叉检验 |
+| C01 | 1 | Open | 缺乏交叉检验 |
+| C02 | 1 | Open | 缺乏交叉检验 |
+| C03 | 1 | Open | 缺乏交叉检验 |
+| C04 | 1 | Open | 缺乏交叉检验 |
+| C05 | 1 | Open | 缺乏交叉检验 |
+| C06 | 1 | Open | 缺乏交叉检验 |
+| C07 | 1 | Open | 缺乏交叉检验 |
+| C08 | 1 | Open | 缺乏交叉检验 |
+| C09 | 3 | Open | 缺乏交叉检验 |
+| C10 | 1 | Open | 缺乏交叉检验 |
+| C11 | 2 | Open | 缺乏交叉检验 |
+| C12 | 3 | Open | 缺乏交叉检验 |
+| C13 | 3 | Open | 缺乏交叉检验 |
+| C14.1 | 0.4 | Open | 缺乏交叉检验 |
 | C14.2 | 1.6 | Open | 缺乏交叉检验 |
-| C15 | 3 | Accepted in [two_steps.md](proofs/two_steps.md), [fiber.md](proofs/fiber.md), [integration.md](proofs/integration.md), [extraction.md](proofs/extraction.md) | 缺乏交叉检验 |
-| C16 | 3 | Accepted in [frame.md](proofs/frame.md), [history.md](proofs/history.md), [step.md](proofs/step.md), [fit.md](proofs/fit.md), [refit.md](proofs/refit.md) | 缺乏交叉检验 |
+| C15 | 3 | Open | 缺乏交叉检验 |
+| C16 | 3 | Open | 缺乏交叉检验 |
 | C17 | 3 | Open | 缺乏交叉检验 |
 | C18 | 1 | Open | 缺乏交叉检验 |
-| D01.1 | 0.3 | Accepted in [spectral.md](proofs/spectral.md), [planes.md](proofs/planes.md), [paths.md](proofs/paths.md) | 缺乏交叉检验 |
+| D01.1 | 0.3 | Open | 缺乏交叉检验 |
 | D01.2 | 1.2 | Open | 缺乏交叉检验 |
-| D02.1 | 0.2 | Accepted in [spectral.md](proofs/spectral.md), [paths.md](proofs/paths.md) | 缺乏交叉检验 |
+| D02.1 | 0.2 | Open | 缺乏交叉检验 |
 | D02.2 | 0.8 | Open | 缺乏交叉检验 |
-| D03.1 | 0.2 | Accepted in [products.md](proofs/products.md), [endpoints.md](proofs/endpoints.md), [gluing.md](proofs/gluing.md), [neutral.md](proofs/neutral.md) | 缺乏交叉检验 |
-| D03.2.1 | 0.2 | Accepted in [products.md](proofs/products.md) | 缺乏交叉检验 |
+| D03.1 | 0.2 | Open | 缺乏交叉检验 |
+| D03.2.1 | 0.2 | Open | 缺乏交叉检验 |
 | D03.2.2 | 0.6 | Open | 缺乏交叉检验 |
-| D04.1 | 0.2 | Accepted in [spectral.md](proofs/spectral.md), [paths.md](proofs/paths.md) | 缺乏交叉检验 |
+| D04.1 | 0.2 | Open | 缺乏交叉检验 |
 | D04.2 | 0.8 | Open | 缺乏交叉检验 |
 | D05 | 2 | Open | 缺乏交叉检验 |
-| D06.1 | 0.2 | Accepted in [planes.md](proofs/planes.md), [spectral.md](proofs/spectral.md) | 缺乏交叉检验 |
+| D06.1 | 0.2 | Open | 缺乏交叉检验 |
 | D06.2 | 0.8 | Open | 缺乏交叉检验 |
-| D07.1 | 0.4 | Accepted in [spectral.md](proofs/spectral.md), [block.md](proofs/block.md) | 缺乏交叉检验 |
+| D07.1 | 0.4 | Open | 缺乏交叉检验 |
 | D07.2 | 1.6 | Open | 缺乏交叉检验 |
 | D08 | 1 | Open | 缺乏交叉检验 |
 | D09 | 1 | Open | 缺乏交叉检验 |
-| D10.1 | 0.3 | Accepted in [spectral.md](proofs/spectral.md), [planes.md](proofs/planes.md) | 缺乏交叉检验 |
+| D10.1 | 0.3 | Open | 缺乏交叉检验 |
 | D10.2 | 1.2 | Open | 缺乏交叉检验 |
 | D11 | 2 | Open | 缺乏交叉检验 |
 | D12 | 1 | Open | 缺乏交叉检验 |
-| E01 | 3 | Accepted in [channels.md](proofs/channels.md), [index.md](proofs/index.md) | 缺乏交叉检验 |
-| E02 | 1 | Accepted in [ward.md](proofs/ward.md), [index.md](proofs/index.md) | 缺乏交叉检验 |
-| E03 | 1 | Accepted in [ward.md](proofs/ward.md) | 缺乏交叉检验 |
-| E04 | 1 | Accepted in [ward.md](proofs/ward.md) | 缺乏交叉检验 |
-| E05 | 1 | Accepted in [subtraction.md](proofs/subtraction.md) | 缺乏交叉检验 |
-| E06 | 1 | Accepted in [ward.md](proofs/ward.md) | 缺乏交叉检验 |
-| E07.1 | 0.2 | Accepted in [breakings.md](proofs/breakings.md), [poles.md](proofs/poles.md), [first.md](proofs/first.md) | 缺乏交叉检验 |
+| E01 | 3 | Open | 缺乏交叉检验 |
+| E02 | 1 | Open | 缺乏交叉检验 |
+| E03 | 1 | Open | 缺乏交叉检验 |
+| E04 | 1 | Open | 缺乏交叉检验 |
+| E05 | 1 | Open | 缺乏交叉检验 |
+| E06 | 1 | Open | 缺乏交叉检验 |
+| E07.1 | 0.2 | Open | 缺乏交叉检验 |
 | E07.2 | 1.8 | Open | 缺乏交叉检验 |
-| E08.1 | 0.4 | Accepted in [breakings.md](proofs/breakings.md), [poles.md](proofs/poles.md) | 缺乏交叉检验 |
+| E08.1 | 0.4 | Open | 缺乏交叉检验 |
 | E08.2 | 1.6 | Open | 缺乏交叉检验 |
 | E09 | 1 | Open | 缺乏交叉检验 |
-| E10.1 | 0.2 | Accepted in [forces.md](proofs/forces.md), [neutral.md](proofs/neutral.md) | 缺乏交叉检验 |
+| E10.1 | 0.2 | Open | 缺乏交叉检验 |
 | E10.2 | 0.8 | Open | 缺乏交叉检验 |
 | E11 | 1 | Open | 缺乏交叉检验 |
-| E12.1 | 0.2 | Accepted in [first.md](proofs/first.md), [breakings.md](proofs/breakings.md) | 缺乏交叉检验 |
+| E12.1 | 0.2 | Open | 缺乏交叉检验 |
 | E12.2 | 0.8 | Open | 缺乏交叉检验 |
-| E13.1 | 0.2 | Accepted in [products.md](proofs/products.md), [endpoints.md](proofs/endpoints.md) | 缺乏交叉检验 |
+| E13.1 | 0.2 | Open | 缺乏交叉检验 |
 | E13.2 | 0.8 | Open | 缺乏交叉检验 |
-| E14.1 | 0.2 | Accepted in [stress.md](proofs/stress.md) | 缺乏交叉检验 |
+| E14.1 | 0.2 | Open | 缺乏交叉检验 |
 | E14.2 | 0.8 | Open | 缺乏交叉检验 |
-| E15.1 | 0.2 | Accepted in [stress.md](proofs/stress.md) | 缺乏交叉检验 |
+| E15.1 | 0.2 | Open | 缺乏交叉检验 |
 | E15.2 | 0.8 | Open | 缺乏交叉检验 |
-| E16.1 | 0.2 | Accepted in [ordered.md](proofs/ordered.md) | 缺乏交叉检验 |
+| E16.1 | 0.2 | Open | 缺乏交叉检验 |
 | E16.2 | 0.8 | Open | 缺乏交叉检验 |
 | F01 | 0.5 | Open | 缺乏交叉检验 |
 | F02 | 1 | Open | 缺乏交叉检验 |
