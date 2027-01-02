@@ -6430,6 +6430,17 @@ def actualExplicitMasterClassRegionWordJan02(anchor:Key)(σ:Signature)
   actualExplicitMasterRegionPhysicalWordJan02 m prior FcM VscM regionOf rFc rVsc query j
     (regionSelections j) (Fcσ anchor σ) (Vscσ anchor σ) i z
 
+/-- Literal original full corrected comparison endpoints on
+Aintact (same repaired physical field as full Wick). -/
+local notation "FullFc" z=>centeredFineOfOriginal N C.gaugeStep.L C.cutF
+    (maskFrozenFine C.gaugeStep.L Us (Aintact.rawNative z) (FullVs z) assigned F0 d0 χ)
+local notation "FullVsc" z=>centeredFineOfOriginal N C.gaugeStep.L C.cutF (FullVs z)
+
+def actualExplicitMasterFullRegionWordJan02(j:Fin q)
+    (i:Fin (regionSelections j).choices.length)(z:Aintact.used→ℝ):=
+  actualExplicitMasterRegionPhysicalWordJan02 m prior FcM VscM regionOf rFc rVsc query j
+    (regionSelections j) (fun x=>FullFc x) (fun x=>FullVsc x) i z
+
 theorem actualExplicitMasterClassRegionReadsJan02(anchor:Key)(σ:Signature)
     (j:Fin q)(i:Fin (regionSelections j).choices.length)(z:(Aσ anchor σ).used→ℝ):
     (actualExplicitMasterClassRegionWordJan02 anchor σ j i z).reads=
@@ -6677,6 +6688,18 @@ def actualExplicitMasterLocalPointLwTotalJan02(anchor:Key)(σ:Signature)(p:GB)
     (z:(Aσ anchor σ).used→ℝ):=
   actualOldDressedCommonChartWords432 (N:=N)(M:=M) ()
     ((actualExplicitMasterLocalPointWordsTotalJan02 anchor σ p z).map (fun w=>[w]))
+def actualExplicitMasterFullPointWordsJan02(σ:Signature)(p:GB)
+    (z:Aintact.used→ℝ):List (ActualOldPricedNumberedWord432 (Slot N.val) Read Unit):=
+  (((List.finRange regionsM.reverse.length).filter
+      (fun i=>globalRegionKey (regionsM.reverse.get i).1∈σ.members)).map fun i=>
+    let w:=actualExplicitMasterFullRegionWordJan02 (revRegion i)
+      (actualExplicitMasterRegionOrdinalTotalJan02 p i) z
+    ⟨fun _=>w,w.term.2,fun _=>rfl,‖w.term.1‖,fun _=>le_rfl⟩).reverse
+
+def actualExplicitMasterFullPointLwJan02(σ:Signature)(p:GB)(z:Aintact.used→ℝ):=
+  actualOldDressedCommonChartWords432 (N:=N)(M:=M) ()
+    ((actualExplicitMasterFullPointWordsJan02 σ p z).map (fun w=>[w]))
+
 theorem actualExplicitMasterLocalPointLwCountJan02(anchor:Key)(σ:Signature)(p:GB)
     (z:(Aσ anchor σ).used→ℝ):
     (actualExplicitMasterLocalPointLwTotalJan02 anchor σ p z).count=1:=by
@@ -18022,6 +18045,94 @@ theorem actualExplicitMasterTraceFullRoleAgreeJan02(anchor:Key)(σ:Signature)
   exact actualExplicitFullIntactRawLocalJan02 anchor σ z e
     (actualExplicitComponentRawIncludedJan02 DMn SLMn mult sites r Kset O
       C.gaugeStep.L C.cutF globalOrder allGlobal GlobalTable anchor σ p j hp hj he)
+
+/-- Actual full/class comparison endpoints on their complete
+original physical role reads. The selected region mask and
+all earlier/later priority tags are the SAME fixed original
+source. -/
+theorem actualExplicitMasterFullClassRegionalFineJan02(anchor:Key)(σ:Signature)
+    (z:Aintact.used→ℝ)(e:Paper.Lattice N×Fin 4)
+    (h:∀t∈rFc e,agreeClassFull anchor σ z t):
+    Fcσ anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z) e=FullFc z e:=by
+  exact (actualMaskedFieldAgreement_of_original_reads N M C.gaugeStep.L C.cutF C.cutC
+    assigned F0 d0 χ ((Aσ anchor σ).rawNative (actualExplicitFullIntactRestrictJan02 anchor σ z))
+    (Aintact.rawNative z)
+    (Vsσ anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z)) (FullVs z) Us Us
+    raw repaired assignment colRead incoming coarse
+    (fun e b hb=>List.mem_append_right _ hb)
+    (hRawClassFull anchor σ z) (hRepairClassFull anchor σ z)
+    (hRepairClassFull anchor σ z) (fun _ _=>rfl)).compatible e h
+
+theorem actualExplicitMasterFullClassRegionalRepairJan02(anchor:Key)(σ:Signature)
+    (z:Aintact.used→ℝ)(e:Paper.Lattice N×Fin 4)
+    (h:∀t∈rVsc e,agreeClassFull anchor σ z t):
+    Vscσ anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z) e=FullVsc z e:=by
+  exact (actualMaskedFieldAgreement_of_original_reads N M C.gaugeStep.L C.cutF C.cutC
+    assigned F0 d0 χ ((Aσ anchor σ).rawNative (actualExplicitFullIntactRestrictJan02 anchor σ z))
+    (Aintact.rawNative z)
+    (Vsσ anchor σ (actualExplicitFullIntactRestrictJan02 anchor σ z)) (FullVs z) Us Us
+    raw repaired assignment colRead incoming coarse
+    (fun e b hb=>List.mem_append_right _ hb)
+    (hRawClassFull anchor σ z) (hRepairClassFull anchor σ z)
+    (hRepairClassFull anchor σ z) (fun _ _=>rfl)).incoming e h
+
+/-- Original selected complete regional word on the full
+physical draw. Use a two-case physical chart only to encode
+the two ACTUAL endpoint fields for the literal existing
+same-word read theorem, not two independent numeric draws. -/
+theorem actualExplicitMasterTraceSelectedRegionWordFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)(hNames:Function.Injective regionNames)
+    (i:Fin regionsM.reverse.length)
+    (hi:globalRegionKey (regionsM.reverse.get i).1∈σ.members):
+    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+    actualExplicitMasterClassRegionWordJan02 anchor σ (revRegion i)
+      (actualExplicitMasterRegionOrdinalTotalJan02 p i) (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+    actualExplicitMasterFullRegionWordJan02 (revRegion i)
+      (actualExplicitMasterRegionOrdinalTotalJan02 p i) z:=by
+  dsimp only
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let Fc:Bool→Paper.GaugeField N:=fun b=>if b then FullFc z else Fcσ anchor σ
+    (actualExplicitFullIntactRestrictJan02 anchor σ z)
+  let Vsc:Bool→Paper.GaugeField N:=fun b=>if b then FullVsc z else Vscσ anchor σ
+    (actualExplicitFullIntactRestrictJan02 anchor σ z)
+  have hhF:∀e,(∀t∈rFc e,agreeClassFull anchor σ z t)→Fc false e=Fc true e:=by
+    intro e h
+    simpa [Fc] using actualExplicitMasterFullClassRegionalFineJan02 anchor σ z e h
+  have hhV:∀e,(∀t∈rVsc e,agreeClassFull anchor σ z t)→Vsc false e=Vsc true e:=by
+    intro e h
+    simpa [Vsc] using actualExplicitMasterFullClassRegionalRepairJan02 anchor σ z e h
+  have h:=actualFixedRegionPhysicalWordReplayJan02 m prior FcM VscM regionOf rFc rVsc query
+    (revRegion i) (regionSelections (revRegion i)) Fc Vsc false true hhF hhV
+    actualExplicitRegionalFineReadNonemptyJan02 actualExplicitRegionalRepairReadNonemptyJan02
+    (actualExplicitMasterRegionOrdinalTotalJan02 p i) (by
+      intro t ht
+      apply actualExplicitMasterTraceFullRoleAgreeJan02 anchor σ ls z
+        (globalRegionKey (regionsM.reverse.get i).1) hi t
+      apply actualExplicitMasterTraceSelectedRegionReadJan02 anchor σ ls hNames i hi t
+      have he:=actualExplicitMasterRegionPhysicalReadJan02 m prior FcM VscM
+        regionOf rFc rVsc query (revRegion i) (regionSelections (revRegion i)) Fc Vsc
+        actualExplicitRegionalFineReadNonemptyJan02 actualExplicitRegionalRepairReadNonemptyJan02
+        (actualExplicitMasterRegionOrdinalTotalJan02 p i) false
+      rwa [he] at ht)
+  simpa [Fc,Vsc,actualExplicitMasterFullRegionWordJan02,actualExplicitMasterClassRegionWordJan02,
+    actualExplicitMasterRegionPhysicalWordJan02] using h
+
+theorem actualExplicitMasterTracePointLwFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)(hNames:Function.Injective regionNames):
+    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+    actualExplicitMasterLocalPointLwTotalJan02 anchor σ p (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+      actualExplicitMasterFullPointLwJan02 σ p z:=by
+  dsimp only
+  unfold actualExplicitMasterLocalPointLwTotalJan02 actualExplicitMasterLocalPointWordsTotalJan02
+    actualExplicitMasterFullPointLwJan02 actualExplicitMasterFullPointWordsJan02
+  congr 2
+  apply congrArg List.reverse
+  apply List.map_congr_left
+  intro i hi
+  rw [actualExplicitMasterTraceSelectedRegionWordFullJan02 anchor σ ls z hNames i
+    (List.mem_filter.mp hi).2]
 
 theorem actualExplicitMasterTraceOpenPathFullJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
