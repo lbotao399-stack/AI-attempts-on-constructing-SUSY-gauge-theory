@@ -1,3 +1,6 @@
+import ActualEmittedWindowMaskQueriesJan02
+import ActualCorrectedUniformLabelMajorantJan02
+import ActualCorrectedStaticPriceIsoJan02
 import ActualCorrectedScoreFixedCapsJan02
 import ActualExplicitTraceNestedMarginalJan02
 import ActualExplicitRHSPhysicalRepairCapJan02
@@ -3132,7 +3135,11 @@ local notation "MasterWholeSiteReads" l I cs j a b d bs=>
 local notation "MasterComparisonRead"=>fun (j:Fin LwM.count)(r:Region)=>
   actualOldSelectedComparisonRegionReads432 () regionsM j r ()
 
-def actualExplicitTrueGlobalMasterRecordJan02 (l:PhysicalSource)
+/-- Fresh structural skeleton only: no selected class or
+numerical component integral is taken from this table.
+Its exact key raw/Z rosters determine the original per-key
+own-window numerical dependency before the FINAL graph. -/
+def actualExplicitMasterWindowSkeletonJan02 (l:PhysicalSource)
     (I:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin LwM.count)
     (a b:Bs)(d:GlobalAssign a b)(bs:List (Bs×Bs))
     (choices:actualExplicitGlobalRareSelectionsJan02 l I cs j a b d bs):=
@@ -3140,6 +3147,53 @@ def actualExplicitTrueGlobalMasterRecordJan02 (l:PhysicalSource)
     masterRead0 globalOrder WMaster () regionsM globalRegionKey MasterMandatory MasterOptional
     (MasterPriorWithOrbit l I cs j a b d bs choices) (MasterPriorWithOrbitSupport l I cs j a b d bs) wMaster
     rGraphMaster rScalarMaster (fun k=>globalReads k++MasterExponentRootRead k++actualExplicitMasterCQueryReadsJan02 k++MasterPostExtraReads k++MasterScalarRootRead k++MasterWholeSiteReads l I cs j a b d bs k)
+    MasterGlobalRaw globalCoarse priorRead MasterComparisonRead
+    RF RC C.forest xiF xiC cF cC (fun _ _ _ _ _ _ _=>globalAdmitted l I cs j a b d bs choices) I cs j a b d bs
+
+/-- True same-key full numerical own-window and direct copied
+replica closure. The source is literal from the actual master
+T, native wMaster, current stage and selected physical tree. -/
+def actualExplicitMasterKeyWindowClosureJan02 (l:PhysicalSource)
+    (I:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin LwM.count)
+    (a b:Bs)(d:GlobalAssign a b)(bs:List (Bs×Bs))
+    (choices:actualExplicitGlobalRareSelectionsJan02 l I cs j a b d bs)(k:Key):Packet:=
+
+  let S0:=actualExplicitMasterWindowSkeletonJan02 l I cs j a b d bs choices
+  actualOldCurrentReadPacketUnion432
+    (actualEmittedKeyWindowClosureJan02 T C.cutC cut sites r Tree v.tc v.rsel wMaster
+      (S0.keyRaw k) (S0.keyZ k))
+    (actualEmittedWindowMaskPacketJan02 T cut wMaster r (S0.keyRaw k) (S0.keyZ k))
+
+
+/-- The exact local positive and negative physical mask-query
+support, with actual possible seed incidence and tree-tag sources. -/
+def actualExplicitMasterKeyWindowMaskSupportJan02 (l:PhysicalSource)
+    (I:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin LwM.count)
+    (a b:Bs)(d:GlobalAssign a b)(bs:List (Bs×Bs))
+    (choices:actualExplicitGlobalRareSelectionsJan02 l I cs j a b d bs)(k:Key):Finset (NativeSite M.val):=
+
+  let S0:=actualExplicitMasterWindowSkeletonJan02 l I cs j a b d bs choices
+  actualEmittedWindowMaskSupportJan02 T cut wMaster Xseed r
+    (S0.keyRaw k) (S0.keyZ k)
+
+
+/-- The FINAL original complete global graph includes these
+actual dependency inputs as direct raw/held registry entries.
+Only this augmented table is used by the subsequent graph
+selection and normalized component evaluation. -/
+def actualExplicitTrueGlobalMasterRecordJan02 (l:PhysicalSource)
+    (I:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin LwM.count)
+    (a b:Bs)(d:GlobalAssign a b)(bs:List (Bs×Bs))
+    (choices:actualExplicitGlobalRareSelectionsJan02 l I cs j a b d bs):=
+  actualExplicitCompleteGlobalBranchJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+    masterRead0 globalOrder WMaster () regionsM globalRegionKey MasterMandatory MasterOptional
+    (fun k=>actualOldCurrentReadPacketUnion432
+      ((MasterPriorWithOrbit l I cs j a b d bs choices) k)
+      (actualExplicitMasterKeyWindowClosureJan02 l I cs j a b d bs choices k)) (fun k=>((MasterPriorWithOrbitSupport l I cs j a b d bs) k)∪
+      actualExplicitMasterKeyWindowMaskSupportJan02 l I cs j a b d bs choices k) wMaster
+    rGraphMaster rScalarMaster (fun k=>globalReads k++MasterExponentRootRead k++actualExplicitMasterCQueryReadsJan02 k++MasterPostExtraReads k++MasterScalarRootRead k++MasterWholeSiteReads l I cs j a b d bs k++
+      (actualExplicitMasterKeyWindowMaskSupportJan02 l I cs j a b d bs choices k).toList.map
+        (fun y=>ActualOldPhysicalRead432.coarseSite (fromNativeSite y)))
     MasterGlobalRaw globalCoarse priorRead MasterComparisonRead
     RF RC C.forest xiF xiC cF cC (fun _ _ _ _ _ _ _=>globalAdmitted l I cs j a b d bs choices) I cs j a b d bs
 
@@ -3174,6 +3228,13 @@ local notation "MasterRecipeOf" p=>WholeRecipe p.1.1 (Marks p) (List.ofFn p.1.2.
 local notation "MasterPriorOf" p=>MasterPrior p.1.1 (Marks p) (List.ofFn p.1.2.2)
   p.1.2.1.1 p.1.2.1.2.1 p.1.2.1.2.2.1 p.1.2.1.2.2.2.1 (List.ofFn p.1.2.1.2.2.2.2) p.2
 local notation "MasterPriorOrbitOf" p=>MasterPriorWithOrbit p.1.1 (Marks p) (List.ofFn p.1.2.2)
+  p.1.2.1.1 p.1.2.1.2.1 p.1.2.1.2.2.1 p.1.2.1.2.2.2.1 (List.ofFn p.1.2.1.2.2.2.2) p.2
+local notation "WindowOf" p=>actualExplicitMasterKeyWindowClosureJan02 p.1.1 (Marks p) (List.ofFn p.1.2.2)
+  p.1.2.1.1 p.1.2.1.2.1 p.1.2.1.2.2.1 p.1.2.1.2.2.2.1 (List.ofFn p.1.2.1.2.2.2.2) p.2
+local notation "MaskOf" p=>actualExplicitMasterKeyWindowMaskSupportJan02 p.1.1 (Marks p) (List.ofFn p.1.2.2)
+  p.1.2.1.1 p.1.2.1.2.1 p.1.2.1.2.2.1 p.1.2.1.2.2.2.1 (List.ofFn p.1.2.1.2.2.2.2) p.2
+local notation "FinalPriorOf" p=>fun k=>actualOldCurrentReadPacketUnion432 (MasterPriorOrbitOf p k) (WindowOf p k)
+local notation "SkeletonOf" p=>actualExplicitMasterWindowSkeletonJan02 p.1.1 (Marks p) (List.ofFn p.1.2.2)
   p.1.2.1.1 p.1.2.1.2.1 p.1.2.1.2.2.1 p.1.2.1.2.2.2.1 (List.ofFn p.1.2.1.2.2.2.2) p.2
 local notation "Trace"=>ActualExplicitOwnerSelectionTraceJan02 Key Bs Mark
   (ActualSlots (Slot N.val)) (SignedSlot (Slot M.val))
@@ -4144,6 +4205,7 @@ theorem actualExplicitMasterGuardUsedOfMemberJan02(anchor:Key)(σ:Signature)
     have h1:=actualExplicitMasterOriginalPriorZJan02 p k hz
     have h2:(MasterPriorOrbitOf p k).z⊆(GlobalTable p).keyZ k:=by
       unfold actualExplicitTrueGlobalMasterRecordJan02
+      apply Finset.Subset.trans Finset.subset_union_left
       apply actualExplicitCompleteGlobalPriorZJan02
       exact ha
     exact actualExplicitComponentZIncludedJan02 DMn SLMn mult sites r Kset O
@@ -4563,6 +4625,7 @@ theorem actualExplicitMasterCompanionRareUsedJan02(anchor:Key)(σ:Signature)
     apply actualExplicitGlobalPriorRareZJan02 <;> assumption
   have h2:(MasterPriorOrbitOf p k).z⊆(GlobalTable p).keyZ k:=by
     unfold actualExplicitTrueGlobalMasterRecordJan02
+    apply Finset.Subset.trans Finset.subset_union_left
     apply actualExplicitCompleteGlobalPriorZJan02
     exact ha
   apply actualOldComponent_Z_mem432
@@ -5055,6 +5118,25 @@ def actualExplicitMasterGinPriceShapeJan02(anchor:Key)(σ:Signature)
     (wGin anchor σ z).Path i j≃(wGinEnvelope anchor σ z).Path i j:=by
   cases prior <;> exact Equiv.refl _
 
+local notation "wGE0" anchor σ z=>
+  explicitIncomingLiftIso prior C.spinStep (wF anchor σ 0) (wF anchor σ z)
+    wCF wRF wRF C.a
+local notation "wEChartIso" anchor σ z=>
+  actualCorrectedSymCompressionResidualBetweenIsoJan02 C.spinHs C.spinStep
+    (wX anchor σ 0) (wX anchor σ z) (wF anchor σ 0) (wF anchor σ z)
+    wW wW wCF wCC C.η C.K C.a wRX wRX wRF wRF wRC wRC
+    (wGin anchor σ 0) (wGin anchor σ z) (wGE0 anchor σ z) ω ω 0 0
+local notation "wParticleChartIso" anchor σ z=>
+  actualCorrectedSymParticleBetweenIsoJan02 C.spinHs C.spinStep
+    (wX anchor σ 0) (wX anchor σ z) (wF anchor σ 0) (wF anchor σ z)
+    wW wW wCF wCC C.η C.K C.a wRX wRX wRF wRF wRC wRC
+    (wGin anchor σ 0) (wGin anchor σ z) (wGE0 anchor σ z) ω ω
+local notation "wHoleChartIso" anchor σ z=>
+  actualCorrectedSymHoleBetweenIsoJan02 C.spinHs C.spinStep
+    (wX anchor σ 0) (wX anchor σ z) (wF anchor σ 0) (wF anchor σ z)
+    wW wW wCF wCC C.η C.K C.a wRX wRX wRF wRF wRC wRC
+    (wGin anchor σ 0) (wGin anchor σ z) (wGE0 anchor σ z) ω ω
+
 /-- Actual signed band/Fourier and projected stationary path
 entry envelopes are fixed source functions, not arbitrary price
 matrices. The original actual entrywise analytical proof on
@@ -5083,6 +5165,59 @@ structure ActualExplicitMasterWickLeafPricesJan02(anchor:Key)(σ:Signature)
   eh:ActualColorLabelMajorantJan02 (actualGroupedEndDifference (wRaw anchor σ z).Eh
     (wFlat anchor σ z).Eh (wehIso anchor σ z).shape
     Prod.fst (wX anchor σ z) wRX C.a)
+
+
+local notation "wFreeEp" anchor σ z=>actualOldHistoryFreeParticleEndBank432
+    C.spinHs C.spinStep (wX anchor σ z) wCF wRX C.a
+local notation "wFreeEh" anchor σ z=>actualOldHistoryFreeHoleEndBank432
+    C.spinHs C.spinStep (wX anchor σ z) wCF wRX C.a
+local notation "wEpDiff" anchor σ z=>actualGroupedEndDifference (wRaw anchor σ z).Ep
+    (wFlat anchor σ z).Ep (wepIso anchor σ z).shape
+    (fun i=>actualSmoothRoot C.spinStep.L i.1) (wX anchor σ z) wRX C.a
+local notation "wEhDiff" anchor σ z=>actualGroupedEndDifference (wRaw anchor σ z).Eh
+    (wFlat anchor σ z).Eh (wehIso anchor σ z).shape
+    Prod.fst (wX anchor σ z) wRX C.a
+
+/-- Each finite upper receipt is for one fixed true path label
+transported across the actual chart. Analytic row/column summability
+is a further genuine input, not a consequence of finite labelwise bounds. -/
+structure ActualExplicitMasterUniformWickBoundsJan02(anchor:Key)(σ:Signature) where
+  S:∀i j (p:(wS anchor σ 0).Path i j),∃b:ℝ,∀z,‖(wS anchor σ z).coeff i j p‖≤b
+  A:∀i j (p:(wA anchor σ 0).Path i j),∃b:ℝ,∀z,‖(wA anchor σ z).coeff i j p‖≤b
+  E:∀i j (p:(wE anchor σ 0).Path i j),∃b:ℝ,∀z,‖(wE anchor σ z).coeff i j ((wEChartIso anchor σ z).shape i j p)‖≤b
+  freeEp:∀i j (p:(wFreeEp anchor σ 0).Path i j),∃b:ℝ,∀z,‖(wFreeEp anchor σ z).coeff i j p‖≤b
+  freeEh:∀i j (p:(wFreeEh anchor σ 0).Path i j),∃b:ℝ,∀z,‖(wFreeEh anchor σ z).coeff i j p‖≤b
+  ep:∀i j (p:(wEpDiff anchor σ 0).Path i j),∃b:ℝ,∀z,‖(wEpDiff anchor σ z).coeff i j ((wParticleChartIso anchor σ z).shape i j p)‖≤b
+  eh:∀i j (p:(wEhDiff anchor σ 0).Path i j),∃b:ℝ,∀z,‖(wEhDiff anchor σ z).coeff i j ((wHoleChartIso anchor σ z).shape i j p)‖≤b
+  p0:∀z:(Aσ anchor σ).used→ℝ,∀i j p c d,‖(wP0 anchor σ z).coeff i j p c d‖≤
+    ‖(wP0Envelope anchor σ z).coeff i j p c d‖
+  p1:∀z:(Aσ anchor σ).used→ℝ,∀i j p c d,‖(wP1 anchor σ z).coeff i j p c d‖≤
+    ‖(wP1Envelope anchor σ z).coeff i j p c d‖
+  h:∀z:(Aσ anchor σ).used→ℝ,∀i j p c d,‖wH.coeff i j p c d‖≤‖wHEnvelope.coeff i j p c d‖
+  gin:∀z:(Aσ anchor σ).used→ℝ,∀i j p c d,‖(wGin anchor σ z).coeff i j p c d‖≤
+    ‖(wGinEnvelope anchor σ z).coeff i j (actualExplicitMasterGinPriceShapeJan02 anchor σ z i j p) c d‖
+
+def actualExplicitMasterUniformWickLeavesJan02(anchor:Key)(σ:Signature)
+    (P:ActualExplicitMasterUniformWickBoundsJan02 anchor σ)
+    (z:(Aσ anchor σ).used→ℝ):ActualExplicitMasterWickLeafPricesJan02 anchor σ z where
+  S:=actualStaticBlockMajorantJan02 (fun z=>wS anchor σ z) 0
+    (fun _=>⟨fun _ _=>Equiv.refl _,fun _ _ _=>rfl⟩) P.S z
+  A:=actualStaticBlockMajorantJan02 (fun z=>wA anchor σ z) 0
+    (fun _=>⟨fun _ _=>Equiv.refl _,fun _ _ _=>rfl⟩) P.A z
+  E:=actualStaticBlockMajorantJan02 (fun z=>wE anchor σ z) 0
+    (fun z=>wEChartIso anchor σ z) P.E z
+  freeEp:=actualStaticBlockMajorantJan02 (fun z=>wFreeEp anchor σ z) 0
+    (fun _=>⟨fun _ _=>Equiv.refl _,fun _ _ _=>rfl⟩) P.freeEp z
+  freeEh:=actualStaticBlockMajorantJan02 (fun z=>wFreeEh anchor σ z) 0
+    (fun _=>⟨fun _ _=>Equiv.refl _,fun _ _ _=>rfl⟩) P.freeEh z
+  ep:=actualStaticBlockMajorantJan02 (fun z=>wEpDiff anchor σ z) 0
+    (fun z=>wParticleChartIso anchor σ z) P.ep z
+  eh:=actualStaticBlockMajorantJan02 (fun z=>wEhDiff anchor σ z) 0
+    (fun z=>wHoleChartIso anchor σ z) P.eh z
+  p0:=P.p0 z
+  p1:=P.p1 z
+  h:=P.h z
+  gin:=P.gin z
 
 /-- Actual raw compatible B and literal resolvent A E^m
 priced by the original positive per-label algebra. No free
@@ -6460,6 +6595,19 @@ def actualExplicitMasterPostScalarGradePriceJan02(anchor:Key)(σ:Signature)
       (actualExplicitMasterPostOuterProfileJan02 anchor σ u z) ω ζ
   else |actualExplicitMasterPostHardProfileJan02 anchor σ u z|*rawPrice p
 
+def actualExplicitMasterStaticPostGraphCapJan02(anchor:Key)(σ:Signature)
+    (p:ActualPostGraphKey DMn.shape):ℝ:=
+  actualStaticRealLabelSupJan02 (fun z:(Aσ anchor σ).used→ℝ=>
+    actualExplicitMasterPostGraphGradePriceJan02 anchor σ
+      (actualExplicitMasterRawGraphLabelPriceJan02 anchor σ z) z p 1)
+
+def actualExplicitMasterStaticPostScalarCapJan02(anchor:Key)(σ:Signature)
+    (p:ActualClosedScalarKey SLMn.shape):ℝ:=
+  actualStaticRealLabelSupJan02 (fun z:(Aσ anchor σ).used→ℝ=>
+    actualExplicitMasterPostScalarGradePriceJan02 anchor σ
+      (actualExplicitMasterRawScalarLabelPriceJan02 anchor σ z) z p 1)
+
+
 local notation "postDP" anchor σ d=>fun z p=>actualExplicitMasterPostGraphGradePriceJan02 anchor σ (d z) z p 1
 local notation "postSP" anchor σ d=>fun z p=>actualExplicitMasterPostScalarGradePriceJan02 anchor σ (d z) z p 1
 
@@ -6608,10 +6756,10 @@ theorem actualExplicitMasterGlobalBranchValidJan02(p:GB)(hp:(GlobalTable p).tabl
   unfold actualExplicitTrueGlobalMasterRecordJan02 at hp
   exact actualExplicitCompleteGlobalBranchValidJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
     masterRead0 globalOrder WMaster () regionsM globalRegionKey MasterMandatory MasterOptional
-    (MasterPriorOrbitOf p) (MasterPriorWithOrbitSupport p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p)) wMaster
+    (FinalPriorOf p) (fun k=>MasterPriorWithOrbitSupport p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k ∪ MaskOf p k) wMaster
     rGraphMaster rScalarMaster (fun k=>globalReads k++MasterExponentRootRead k++actualExplicitMasterCQueryReadsJan02 k++MasterPostExtraReads k++MasterScalarRootRead k++
-      MasterWholeSiteReads p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k)
-    globalRaw globalCoarse priorRead MasterComparisonRead RF RC C.forest xiF xiC cF cC
+      MasterWholeSiteReads p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k++(MaskOf p k).toList.map (fun y=>ActualOldPhysicalRead432.coarseSite (fromNativeSite y)))
+    MasterGlobalRaw globalCoarse priorRead MasterComparisonRead RF RC C.forest xiF xiC cF cC
     (fun _ _ _ _ _ _ _=>globalAdmitted p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) p.2)
     (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) hp
 
@@ -7145,9 +7293,9 @@ key's trace; the orbit block is the finite union of actual
 same-site physical-type dependencies from its own component,
 never an independent numerical callback. -/
 def actualExplicitMasterTraceCompleteReadJan02(k:Key)(tr:Trace)(orbit:List Read)
-    (P:Packet):List Read:=
+    (P:Packet)(mask:List Read:=[]):List Read:=
   globalReads k++MasterExponentRootRead k++actualExplicitMasterCQueryReadsJan02 k++MasterPostExtraReads k++MasterScalarRootRead k++
-  actualExplicitMasterTraceGeometryReadsJan02 k tr++orbit++
+  actualExplicitMasterTraceGeometryReadsJan02 k tr++orbit++mask++
   (P.raw.toList.map ActualOldPhysicalRead432.raw)++
   actualOldSelectedPostRoleReads432 DMn SLMn rGraphMaster rScalarMaster
     (actualOldSelectedPostRoleOfKey432 DMn SLMn mult Bset Kset O k)++
@@ -7156,6 +7304,29 @@ def actualExplicitMasterTraceCompleteReadJan02(k:Key)(tr:Trace)(orbit:List Read)
   actualExplicitMasterTraceComparisonRawReadsJan02 tr++
   actualExplicitMasterTraceInputSitesJan02 tr++
   actualExplicitMasterTraceOwnedReadsJan02 tr
+
+theorem actualExplicitMasterSkeletonCompleteReadEqJan02(p:GB)(k:Key)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hNames:Function.Injective regionNames):
+    (SkeletonOf p).keyRead k=actualExplicitMasterTraceCompleteReadJan02 k
+      (actualExplicitGlobalOwnerTraceJan02 p k)
+      (MasterOrbitGeometryReads p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k)
+      (actualExplicitGlobalCurrentPacketJan02 DMn.shape SLMn.shape mult sites r Kset O
+        MasterMandatory MasterOptional (MasterPriorOrbitOf p) k):=by
+  classical
+  unfold actualExplicitMasterWindowSkeletonJan02 actualExplicitCompleteGlobalBranchJan02
+  rw [dif_pos hv]
+  unfold actualOldProvenanceKeyCompleteRead432 actualExplicitGlobalBranchBaseReadsJan02
+    actualExplicitMasterTraceCompleteReadJan02
+  rw [actualExplicitMasterGeometryReadsOfValidJan02 p hv hm,
+    actualExplicitMasterPriorReadsOfValidJan02 p hv k,
+    actualExplicitMasterTraceComparisonEqJan02 p k hNames,
+    actualExplicitMasterTraceRawComparisonEqJan02 p k,
+    actualExplicitMasterTraceInputSitesOfValidJan02 p hv k,
+    actualExplicitMasterTraceOwnedReadsOfValidJan02 p hv k]
+  simp only [List.append_assoc]
 
 theorem actualExplicitMasterTraceCompleteReadEqJan02(p:GB)(k:Key)
     (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
@@ -7166,7 +7337,8 @@ theorem actualExplicitMasterTraceCompleteReadEqJan02(p:GB)(k:Key)
       (actualExplicitGlobalOwnerTraceJan02 p k)
       (MasterOrbitGeometryReads p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k)
       (actualExplicitGlobalCurrentPacketJan02 DMn.shape SLMn.shape mult sites r Kset O
-        MasterMandatory MasterOptional (MasterPriorOrbitOf p) k):=by
+        MasterMandatory MasterOptional (FinalPriorOf p) k)
+      ((MaskOf p k).toList.map (fun y=>ActualOldPhysicalRead432.coarseSite (fromNativeSite y))):=by
   classical
   unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02
   rw [dif_pos hv]
@@ -7242,7 +7414,7 @@ theorem actualExplicitMasterTracePriorPacketLocalEqJan02(p p':GB)(k:Key)
 local source trace give precisely the same ordered registered
 key read, once the actual physical component closure is
 certified for both original input words. -/
-theorem actualExplicitMasterCompleteReadLocalEqJan02(p p':GB)(k:Key)(component:Key→Key)
+theorem actualExplicitMasterSkeletonCompleteReadLocalEqJan02(p p':GB)(k:Key)(component:Key→Key)
     (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
       (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
     (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')∧(gbs p').length=GlobalRoles.length∧
@@ -7259,9 +7431,9 @@ theorem actualExplicitMasterCompleteReadLocalEqJan02(p p':GB)(k:Key)(component:K
       actualColorOrbitSlotClassJan02 (gkey p' i)=actualColorOrbitSlotClassJan02 (gkey p' j)→
       component a=component b)
     (ht:∀q,component q=component k→actualExplicitGlobalOwnerTraceJan02 p q=actualExplicitGlobalOwnerTraceJan02 p' q):
-    (GlobalTable p).keyRead k=(GlobalTable p').keyRead k:=by
-  rw [actualExplicitMasterTraceCompleteReadEqJan02 p k hv hm hNames,
-      actualExplicitMasterTraceCompleteReadEqJan02 p' k hv' hm' hNames,
+    (SkeletonOf p).keyRead k=(SkeletonOf p').keyRead k:=by
+  rw [actualExplicitMasterSkeletonCompleteReadEqJan02 p k hv hm hNames,
+      actualExplicitMasterSkeletonCompleteReadEqJan02 p' k hv' hm' hNames,
       actualExplicitMasterTraceOrbitBlockEqJan02 p k component hv hm hlocal,
       actualExplicitMasterTraceOrbitBlockEqJan02 p' k component hv' hm' hlocal',
       actualExplicitMasterTraceOrbitBlockLocalEqJan02 _ _ component k ht,ht k rfl]
@@ -7274,16 +7446,16 @@ theorem actualExplicitMasterCompleteReadLocalEqJan02(p p':GB)(k:Key)(component:K
 outside dependence once the exact ordered key read and original
 per-key guard trace agree. This is the actual stamped physical
 RHS/current packet, not equality of a generic map. -/
-theorem actualExplicitMasterPhysicalClosuresLocalEqJan02(p p':GB)(k:Key)
+theorem actualExplicitMasterSkeletonPhysicalClosuresLocalEqJan02(p p':GB)(k:Key)
     (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
       (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
     (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')∧(gbs p').length=GlobalRoles.length∧
       (gcs p').length=GlobalRoles.length∧(gc p')⊆(gword p').value.raw.toFinset)
     (ht:actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k)
-    (hr:(GlobalTable p).keyRead k=(GlobalTable p').keyRead k):
-    (GlobalTable p).keyRaw k=(GlobalTable p').keyRaw k∧
-    (GlobalTable p).keyCoarse k=(GlobalTable p').keyCoarse k∧
-    (GlobalTable p).keyZ k=(GlobalTable p').keyZ k:=by
+    (hr:(SkeletonOf p).keyRead k=(SkeletonOf p').keyRead k):
+    (SkeletonOf p).keyRaw k=(SkeletonOf p').keyRaw k∧
+    (SkeletonOf p).keyCoarse k=(SkeletonOf p').keyCoarse k∧
+    (SkeletonOf p).keyZ k=(SkeletonOf p').keyZ k:=by
   have hP:=actualExplicitMasterTracePriorPacketLocalEqJan02 p p' k ht
   have hQ:actualExplicitGlobalCurrentPacketJan02 DMn.shape SLMn.shape mult sites r Kset O
       MasterMandatory MasterOptional (MasterPriorOrbitOf p) k=
@@ -7291,6 +7463,74 @@ theorem actualExplicitMasterPhysicalClosuresLocalEqJan02(p p':GB)(k:Key)
       MasterMandatory MasterOptional (MasterPriorOrbitOf p') k:=by
     unfold actualExplicitGlobalCurrentPacketJan02
     rw [hP]
+  unfold actualExplicitMasterWindowSkeletonJan02 actualExplicitCompleteGlobalBranchJan02 at hr ⊢
+  rw [dif_pos hv,dif_pos hv'] at hr ⊢
+  rw [hQ,hr]
+  exact ⟨rfl,rfl,rfl⟩
+
+theorem actualExplicitMasterCompleteReadLocalEqJan02(p p':GB)(k:Key)(component:Key→Key)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')∧(gbs p').length=GlobalRoles.length∧
+      (gcs p').length=GlobalRoles.length∧(gc p')⊆(gword p').value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hm':actualOldProvenancePhysicalMatch432 WMaster (ga p') (gc p') (gd p'))
+    (hNames:Function.Injective regionNames)
+    (hlocal:∀i j a b,actualExplicitMasterSlotOwnOfValidJan02 p hv (gkey p i)=some a→
+      actualExplicitMasterSlotOwnOfValidJan02 p hv (gkey p j)=some b→
+      actualColorOrbitSlotClassJan02 (gkey p i)=actualColorOrbitSlotClassJan02 (gkey p j)→
+      component a=component b)
+    (hlocal':∀i j a b,actualExplicitMasterSlotOwnOfValidJan02 p' hv' (gkey p' i)=some a→
+      actualExplicitMasterSlotOwnOfValidJan02 p' hv' (gkey p' j)=some b→
+      actualColorOrbitSlotClassJan02 (gkey p' i)=actualColorOrbitSlotClassJan02 (gkey p' j)→
+      component a=component b)
+    (ht:∀q,component q=component k→actualExplicitGlobalOwnerTraceJan02 p q=actualExplicitGlobalOwnerTraceJan02 p' q)
+    (hRaw:(SkeletonOf p).keyRaw k=(SkeletonOf p').keyRaw k)
+    (hZ:(SkeletonOf p).keyZ k=(SkeletonOf p').keyZ k):
+    (GlobalTable p).keyRead k=(GlobalTable p').keyRead k:=by
+  rw [actualExplicitMasterTraceCompleteReadEqJan02 p k hv hm hNames,
+      actualExplicitMasterTraceCompleteReadEqJan02 p' k hv' hm' hNames,
+      actualExplicitMasterTraceOrbitBlockEqJan02 p k component hv hm hlocal,
+      actualExplicitMasterTraceOrbitBlockEqJan02 p' k component hv' hm' hlocal',
+      actualExplicitMasterTraceOrbitBlockLocalEqJan02 _ _ component k ht,ht k rfl]
+  have h:=actualExplicitMasterTracePriorPacketLocalEqJan02 p p' k (ht k rfl)
+  have hW:WindowOf p k=WindowOf p' k:=by
+    unfold actualExplicitMasterKeyWindowClosureJan02
+    rw [hRaw,hZ]
+  have hM:MaskOf p k=MaskOf p' k:=by
+    unfold actualExplicitMasterKeyWindowMaskSupportJan02
+    rw [hRaw,hZ]
+  rw [hM]
+  congr 1
+  unfold actualExplicitGlobalCurrentPacketJan02
+  rw [h,hW]
+
+/-- Physical raw/coarse/explicit coordinate closures have no
+outside dependence once the exact ordered key read and original
+per-key guard trace agree. This is the actual stamped physical
+RHS/current packet, not equality of a generic map. -/
+theorem actualExplicitMasterPhysicalClosuresLocalEqJan02(p p':GB)(k:Key)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')∧(gbs p').length=GlobalRoles.length∧
+      (gcs p').length=GlobalRoles.length∧(gc p')⊆(gword p').value.raw.toFinset)
+    (ht:actualExplicitGlobalOwnerTraceJan02 p k=actualExplicitGlobalOwnerTraceJan02 p' k)
+    (hr:(GlobalTable p).keyRead k=(GlobalTable p').keyRead k)
+    (hRaw:(SkeletonOf p).keyRaw k=(SkeletonOf p').keyRaw k)
+    (hZ:(SkeletonOf p).keyZ k=(SkeletonOf p').keyZ k):
+    (GlobalTable p).keyRaw k=(GlobalTable p').keyRaw k∧
+    (GlobalTable p).keyCoarse k=(GlobalTable p').keyCoarse k∧
+    (GlobalTable p).keyZ k=(GlobalTable p').keyZ k:=by
+  have hP:=actualExplicitMasterTracePriorPacketLocalEqJan02 p p' k ht
+  have hW:WindowOf p k=WindowOf p' k:=by
+    unfold actualExplicitMasterKeyWindowClosureJan02
+    rw [hRaw,hZ]
+  have hQ:actualExplicitGlobalCurrentPacketJan02 DMn.shape SLMn.shape mult sites r Kset O
+      MasterMandatory MasterOptional (FinalPriorOf p) k=
+    actualExplicitGlobalCurrentPacketJan02 DMn.shape SLMn.shape mult sites r Kset O
+      MasterMandatory MasterOptional (FinalPriorOf p') k:=by
+    unfold actualExplicitGlobalCurrentPacketJan02
+    rw [hP,hW]
   unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hr ⊢
   rw [dif_pos hv,dif_pos hv'] at hr ⊢
   rw [hQ,hr]
@@ -9704,9 +9944,29 @@ local notation "ScoreLive" anchor σ ls=>fun z=>
     (actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χHard χOut CLout dOut χRare)
     (fun _=>1) z≠0
 
+/-- Static price is the same positive composed master label price at
+chart zero, not the coefficient of the field at zero. -/
+def actualExplicitMasterStaticNineCapJan02(anchor:Key)(σ:Signature)
+    (U:ActualExplicitMasterUniformWickBoundsJan02 anchor σ):
+    ActualOldWickPrimitivePrice432 WMaster:=
+  wpNative anchor σ (actualExplicitMasterUniformWickLeavesJan02 anchor σ U) 0
+
+/-- Exact positive path-price transport on the already fixed original
+master labels. The genuine dependent shape square remains explicit
+until the complete original native adapter is replayed. -/
+structure ActualExplicitMasterStaticNineTransportJan02(anchor:Key)(σ:Signature)
+    (U:ActualExplicitMasterUniformWickBoundsJan02 anchor σ) where
+  openEq:∀i j q z,
+    (wpNative anchor σ (actualExplicitMasterUniformWickLeavesJan02 anchor σ U) z).wo i j q=
+      (actualExplicitMasterStaticNineCapJan02 anchor σ U).wo i j q
+  pairEq:∀i j q z,
+    (wpNative anchor σ (actualExplicitMasterUniformWickLeavesJan02 anchor σ U) z).wp i j q=
+      (actualExplicitMasterStaticNineCapJan02 anchor σ U).wp i j q
+
 theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
-    (leaves:∀z:(Aσ anchor σ).used→ℝ,ActualExplicitMasterWickLeafPricesJan02 anchor σ z)
+    (uniform:ActualExplicitMasterUniformWickBoundsJan02 anchor σ)
+    (transport:ActualExplicitMasterStaticNineTransportJan02 anchor σ uniform)
     (hwNine:ActualExplicitMasterNineWeightReceiptJan02)
     (hregion:∀j i z,‖(actualExplicitMasterClassRegionWordJan02 anchor σ j i z).term.1‖≤regionPrice j i)
     (hHard:∀e x,0≤χHard e x∧χHard e x≤1)
@@ -9752,24 +10012,20 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
     (hRootSmall:ratioRoot≤1)(hRatioReserve:32*ratioRoot≤1/(2*Kc))
     (k:ℕ)(hSc:0≤Sc)
     (groupCap:E⊕K→Finset Mark→Bs→ℝ)
-    (cW:ActualOldWickPrimitivePrice432 WMaster)
-    (cD:ActualPostGraphKey DMn.shape→ℝ)(cSL:ActualClosedScalarKey SLMn.shape→ℝ)
     (hScExact:Sc=(actualExplicitMasterLocalStaticScoreCapsJan02 anchor σ ls
-      (actualExplicitMasterStaticPriorRolePriceJan02 groupCap) cW cD cSL).prod)
+      (actualExplicitMasterStaticPriorRolePriceJan02 groupCap) (actualExplicitMasterStaticNineCapJan02 anchor σ uniform)
+      (actualExplicitMasterStaticPostGraphCapJan02 anchor σ)
+      (actualExplicitMasterStaticPostScalarCapJan02 anchor σ)).prod)
     (hkExact:k=0)
     (hPriorCap:∀role I B,0≤actualExplicitMasterStaticPriorRolePriceJan02 groupCap role I B∧
       ∀z,ScoreLive anchor σ ls z→
       0≤actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ ls χHard z role I B∧
       actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ ls χHard z role I B≤
         actualExplicitMasterStaticPriorRolePriceJan02 groupCap role I B)
-    (hDStatic:∀r0,0≤cD r0∧∀z,ScoreLive anchor σ ls z→
-      0≤postDP anchor σ (actualExplicitMasterRawGraphLabelPriceJan02 anchor σ) z r0∧
-      postDP anchor σ (actualExplicitMasterRawGraphLabelPriceJan02 anchor σ) z r0≤cD r0)
-    (hSLStatic:∀r0,0≤cSL r0∧∀z,ScoreLive anchor σ ls z→
-      0≤postSP anchor σ (actualExplicitMasterRawScalarLabelPriceJan02 anchor σ) z r0∧
-      postSP anchor σ (actualExplicitMasterRawScalarLabelPriceJan02 anchor σ) z r0≤cSL r0)
-    (hCWOpen:∀i j q z,ScoreLive anchor σ ls z→(wpNative anchor σ leaves z).wo i j q≤cW.wo i j q)
-    (hCWPair:∀i j q z,ScoreLive anchor σ ls z→(wpNative anchor σ leaves z).wp i j q≤cW.wp i j q)
+    (hDBdd:∀p,∃b:ℝ,∀z,postDP anchor σ (actualExplicitMasterRawGraphLabelPriceJan02 anchor σ) z p≤b)
+    (hSLBdd:∀p,∃b:ℝ,∀z,postSP anchor σ (actualExplicitMasterRawScalarLabelPriceJan02 anchor σ) z p≤b)
+    (hDNonneg:∀z p,0≤postDP anchor σ (actualExplicitMasterRawGraphLabelPriceJan02 anchor σ) z p)
+    (hSLNonneg:∀z p,0≤postSP anchor σ (actualExplicitMasterRawScalarLabelPriceJan02 anchor σ) z p)
     (hFactorMeas:Measurable (actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls
       (actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χHard χOut CLout dOut χRare) (fun _=>1)))
     (hAssignedMeas:∀out,Measurable (let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
@@ -9797,6 +10053,24 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
       (allClassMargins anchor σ ls) odd out z‖)*‖actualComplexDensity
         (actualHeldLocalPrecision A.w A.rows A.used y) β z‖)≤R0:=by
   classical
+  let leaves:=actualExplicitMasterUniformWickLeavesJan02 anchor σ uniform
+  let cW:=actualExplicitMasterStaticNineCapJan02 anchor σ uniform
+  let cD:=actualExplicitMasterStaticPostGraphCapJan02 anchor σ
+  let cSL:=actualExplicitMasterStaticPostScalarCapJan02 anchor σ
+  have hCWOpen:∀i j q z,ScoreLive anchor σ ls z→(wpNative anchor σ leaves z).wo i j q≤cW.wo i j q:=
+    fun i j q z _=>(transport.openEq i j q z).le
+  have hCWPair:∀i j q z,ScoreLive anchor σ ls z→(wpNative anchor σ leaves z).wp i j q≤cW.wp i j q:=
+    fun i j q z _=>(transport.pairEq i j q z).le
+  have hDStatic:∀p,0≤cD p∧∀z,ScoreLive anchor σ ls z→
+    0≤postDP anchor σ (actualExplicitMasterRawGraphLabelPriceJan02 anchor σ) z p∧
+      postDP anchor σ (actualExplicitMasterRawGraphLabelPriceJan02 anchor σ) z p≤cD p:=
+    fun p=>⟨actualStaticRealLabelSupNonnegJan02 _ 0 (hDBdd p) (hDNonneg 0 p),
+      fun z _=>⟨hDNonneg z p,actualStaticRealLabelSupDominatesJan02 _ (hDBdd p) z⟩⟩
+  have hSLStatic:∀p,0≤cSL p∧∀z,ScoreLive anchor σ ls z→
+    0≤postSP anchor σ (actualExplicitMasterRawScalarLabelPriceJan02 anchor σ) z p∧
+      postSP anchor σ (actualExplicitMasterRawScalarLabelPriceJan02 anchor σ) z p≤cSL p:=
+    fun p=>⟨actualStaticRealLabelSupNonnegJan02 _ 0 (hSLBdd p) (hSLNonneg 0 p),
+      fun z _=>⟨hSLNonneg z p,actualStaticRealLabelSupDominatesJan02 _ (hSLBdd p) z⟩⟩
   let wp0:=wpNative anchor σ leaves
   have Wcap:∀z,ActualExplicitMasterNinePriceReceiptJan02 anchor σ z (wp0 z):=
     fun z=>actualExplicitMasterNinePriceReceiptFromColorJan02 anchor σ z
@@ -10015,6 +10289,14 @@ def actualExplicitMasterTraceZJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):Finset Act:=
   σ.members.biUnion (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).keyZ
 
+/-- Exact retained previous output-held numerical links for
+this actual resolved trace, from the FINAL pregraph window
+closure above. These—not eliminated fine source reads—become
+the next raw arguments. -/
+def actualExplicitMasterTraceHeldRegistryJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):Finset (Link M.val):=
+  σ.members.biUnion (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).keyCoarse
+
 def actualExplicitMasterTraceUsedJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):Finset Act:=
   actualOldUsedColorSaturated432 wMaster
@@ -10215,6 +10497,7 @@ theorem actualExplicitMasterTracePriorPacketRawJan02(anchor:Key)(σ:Signature)
   have hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
   have hs:(MasterPriorOrbitOf p k).raw⊆(GlobalTable p).keyRaw k:=by
     unfold actualExplicitTrueGlobalMasterRecordJan02
+    apply Finset.Subset.trans Finset.subset_union_left
     apply actualExplicitCompleteGlobalPriorRawJan02
     exact (Finset.mem_filter.mp hp).2.1
   intro l hl
