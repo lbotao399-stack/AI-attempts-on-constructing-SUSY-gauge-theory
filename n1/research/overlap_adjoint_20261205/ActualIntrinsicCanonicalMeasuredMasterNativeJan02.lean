@@ -1,4 +1,5 @@
 import ActualRegularBadReadHaloJan02
+import ActualHistoricalCoverInflationJan02
 import ActualIntrinsicCanonicalRegionScalarNativeJan02
 import ActualIntrinsicCanonicalRegionPickedCoverageJan02
 import ActualIntrinsicStaticNativeLeafInputJan02
@@ -2808,6 +2809,27 @@ theorem actualIntrinsicCanonicalCompleteReferenceEmittedHaloJan02
     apply actualIntrinsicCanonicalCompleteStaticEmittedHaloJan02 (w:=w) hb hw x hx'
   · rw [if_neg he] at hw
     contradiction
+
+
+/-- Literal original connected b-ball cover of this actual outgoing
+support. Its radius remains the chronological b, not an artificial
+larger radius; the enlarged grid cover is a proof-only witness.
+The reserved pre-L exponent therefore pays exactly (2*1004+3)^4. -/
+theorem actualIntrinsicCanonicalCompleteReferenceEmittedCoverJan02
+    (hb:1≤b)(w:CoeffExt (Out:=SignedSlot NS))(hw:CompleteReferenceOption=some w):
+    actualHistoricalCoverNumberJan02 b (refData.Xout∪refBits.badRead)≤
+      (2*1004+3)^4*actualHistoricalCoverNumberJan02 b refData.Xout:=by
+  apply actualHistoricalCoverInflationJan02 1004 b
+  intro x hx
+  rcases Finset.mem_union.mp hx with hx|hx
+  · refine ⟨x,hx,?_⟩
+    rw [nativeSupSelf]
+    exact Nat.zero_le _
+  · obtain ⟨z,hz,hd⟩:=actualIntrinsicCanonicalCompleteReferenceEmittedHaloJan02 hb w hw x hx
+    refine ⟨z,hz,?_⟩
+    have hdx:dist z x≤1004*(b:ℝ):=by rwa [dist_comm]
+    change (XuGap.ActualNativeFaceSelectorBall851.nativeSupDist z x:ℝ)≤1004*(b:ℝ) at hdx
+    exact_mod_cast hdx
 
 
 end FixedReferenceLeafResolution

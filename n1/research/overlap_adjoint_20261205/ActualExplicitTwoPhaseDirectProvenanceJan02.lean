@@ -26,6 +26,8 @@ import ActualIntrinsicOptionReferenceRootMassJan02
 import ActualIntrinsicEmittedBadSupportJan02
 import ActualIntrinsicRestoredOwnerRegroupJan02
 import ActualIntrinsicEmittedShortScalarResplitJan02
+import ActualIntrinsicEmittedRootCoverPriceJan02
+import ActualFreshSmoothProfileJan02
 import ActualPresectorFiniteRealR0ProductCapJan02
 import ActualIntrinsicNativeSaturatedCoordinateReplayJan02
 import ActualIntrinsicCompatibleFamilySeedReplayJan02
@@ -3864,6 +3866,26 @@ local notation "actualStageLegality"=>
   cut=bRegion/100000 ∧
   FreshResidualBaseExact ∧
   Nonempty (ActualExplicitMasterRetainedPriorReadReceiptJan02 (priorShape:=priorShape) (priorDecode:=priorDecode))
+/-- Exact allowed BEFORE-FIT profile choice for the fresh numerical
+compiler. This is deliberately separate from the legacy value-only
+legality receipt: a historical fit is not changed by selecting a new
+profile. The original dimensionless width arguments are retained by
+every existing clip/owner/frozen call. -/
+def actualExplicitMasterFreshAnalyticProfilesJan02:Prop:=
+  χ=actualFreshSmoothPlateauJan02∧
+  χowner=actualFreshSmoothPlateauJan02∧
+  χfrozen=actualFreshSmoothPlateauJan02
+
+theorem actualExplicitMasterFreshAnalyticProfileReceiptsJan02
+    (h:actualExplicitMasterFreshAnalyticProfilesJan02):
+    ActualFreshSmoothProfileReceiptJan02 χ∧
+      ActualFreshSmoothProfileReceiptJan02 χowner∧
+      ActualFreshSmoothProfileReceiptJan02 χfrozen:=by
+  obtain ⟨hχ,hOwner,hFrozen⟩:=h
+  rw [hχ,hOwner,hFrozen]
+  exact ⟨actualFreshSmoothProfileReceiptJan02,actualFreshSmoothProfileReceiptJan02,
+    actualFreshSmoothProfileReceiptJan02⟩
+
 -- The original physical U raw arguments (not additional graph/outer
 -- measure metadata); complete prior emitted reads and chosen tensor
 -- geometric Wick argument lists are decoded below.
@@ -6338,6 +6360,48 @@ theorem actualExplicitMasterPotentialRestoredOwnerProductJan02
         (fun A=>actualIntrinsicOwnerEmittedBankJan02 ΓRef F mult A odd)) I:=
   actualIntrinsicRestoredOwnerProductJan02 ΓRef F mult odd hEven I
 end PotentialOriginalRestoredOwner
+
+/-- Physical outgoing support proof on the actual integrated reference
+coefficient. A nonzero coefficient forces a successful original local
+Option source somewhere under the SAME fixed reference; the immutable
+potential roster is not numerically filtered. -/
+theorem actualExplicitMasterPotentialReferenceLiveHaloJan02
+    (b:ℕ)
+    (hHalo:∀l s c a g p w,compileRef l s c a g p=some w→
+      ∀u∈TestRef l,∃z∈(actualExplicitMasterPotentialEmittedLeafJan02 l).X,
+        XuGap.ActualNativeFaceSelectorBall851.nativeSupDist z u≤1004*b)
+    (l:LeafRef)(out:Finset OutRef)
+    (h:actualExplicitMasterPotentialReferenceCoefficientJan02 treeW treeUnit compileRef l out≠0)
+    (u:NativeSite M.val)(hu:u∈actualExplicitMasterPotentialTrueEmittedSupportJan02 l):
+    ∃z∈(actualExplicitMasterPotentialEmittedLeafJan02 l).X,
+        XuGap.ActualNativeFaceSelectorBall851.nativeSupDist z u≤1004*b:=by
+  rcases Finset.mem_union.mp hu with hX|hTest
+  · exact ⟨u,hX,by rw [nativeSupSelf];exact Nat.zero_le _⟩
+  · obtain ⟨s,c,a,g,p,w,hs⟩:=actualIntrinsicOptionNonzeroSomeJan02
+      (fun _ : Unit=>V) treeW treeUnit () Len compileRef l out h
+    exact hHalo l s c a g p w hs u hTest
+
+/-- One true outgoing hit price on the actual raw reference coefficient,
+with fixed chronological b and fixed original output degree. A new
+K/forced hit outside X is paid by one old-root neighbor sum. The
+regular coefficient anchor remains inside old X. -/
+theorem actualExplicitMasterPotentialReferenceEmittedHitPriceLeJan02
+    (b:ℕ)(Acover ρ:ℝ)(hA:0≤Acover)(hρ:0≤ρ)
+    (hHalo:∀l s c a g p w,compileRef l s c a g p=some w→
+      ∀u∈TestRef l,∃z∈(actualExplicitMasterPotentialEmittedLeafJan02 l).X,
+        XuGap.ActualNativeFaceSelectorBall851.nativeSupDist z u≤1004*b)
+    (q:LabelRef)(root:NativeSite M.val):
+    let X:=(actualExplicitMasterPotentialEmittedLeafJan02 q.1).X
+    let Y:=actualExplicitMasterPotentialTrueEmittedSupportJan02 q.1
+    let c:=actualExplicitMasterPotentialReferenceCoefficientJan02 treeW treeUnit compileRef q.1 q.2
+    actualIntrinsicNewOutgoingRootPriceJan02 b Acover Y ρ q.2.card c root≤
+      ∑z∈Finset.univ.filter (fun z:NativeSite M.val=>
+          XuGap.ActualNativeFaceSelectorBall851.nativeSupDist z root≤1004*b),
+        actualIntrinsicOldOutgoingRootPriceJan02 b 1004 Acover X ρ q.2.card c z:=by
+  dsimp only
+  apply actualIntrinsicEmittedHitPriceZeroSafeJan02 b 1004 Acover hA _ _ ρ hρ
+  exact fun hc=>actualExplicitMasterPotentialReferenceLiveHaloJan02
+      treeW treeUnit compileRef b hHalo q.1 q.2 hc
 
 def actualExplicitMasterPotentialReferenceRootMassJan02
     (x0:ℝ)(ratio:ℕ→ℕ)(level:ℕ)(root:NativeSite M.val)(Acover ρ:ℝ):ℝ:=

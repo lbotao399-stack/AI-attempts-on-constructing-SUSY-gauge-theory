@@ -38,6 +38,36 @@ variable (compile:Label→Sample→Colours len→(Aux→G)→(X→SU2)→(X→�
 variable (Y D:Label→Finset Site0)(Bad:Finset Site0)
 variable (hPresent:∀l s c a g p w,compile l s c a g p=some w→Bad∩Y l=D l)
 
+/-- If every actual local source decode is absent, the actual
+reference coefficient is exactly zero on the unchanged measure.
+This is used only to restrict a proof of a nonzero coefficient's
+physical support/cover; the fixed potential population is retained. -/
+theorem actualIntrinsicOptionNoSuccessZeroJan02(l:Label)(out:Finset Out)
+    (hNone:∀s c a g p,compile l s c a g p=none):
+    actualIntrinsicOriginalLocalAuxOptionCoeffJan02 U treeW treeUnit x len compile l out=0:=by
+  unfold actualIntrinsicOriginalLocalAuxOptionCoeffJan02
+  simp only [hNone]
+  have hzero:(fun s:Sample=>repairAuxRead len (fun _ _ _ _=>0:AuxObserver (Aux:=Aux)(G:=G)(X:=X) len))=
+      (fun _=>0):=by
+    funext s
+    have h0:=repair_aux_const_mul len (fun _ _ _ _=>1:AuxObserver (Aux:=Aux)(G:=G)(X:=X) len) (0:ℂ)
+    simpa using h0
+  rw [hzero]
+  have h0:=complete_raw_const_mul Dref (fun _ :Sample=>1) (0:ℂ) x
+  simpa using h0
+
+theorem actualIntrinsicOptionNonzeroSomeJan02(l:Label)(out:Finset Out)
+    (h:actualIntrinsicOriginalLocalAuxOptionCoeffJan02 U treeW treeUnit x len compile l out≠0):
+    ∃s c a g p w,compile l s c a g p=some w:=by
+  classical
+  by_contra hn
+  apply h
+  apply actualIntrinsicOptionNoSuccessZeroJan02
+  intro s c a g p
+  cases he:compile l s c a g p with
+  | none=>rfl
+  | some w=>exact False.elim (hn ⟨s,c,a,g,p,w,he⟩)
+
 /-- On the same original normalized reference, exact local
 absence makes the actual coefficient identically zero.
 No boundedness, positivity of the interacting factor or
@@ -51,16 +81,7 @@ theorem actualIntrinsicOptionEmittedMaskZeroJan02(l:Label)(out:Finset Out)
     cases he:compile l s c a g p with
     | none=>rfl
     | some w=>exact False.elim (h (hPresent l s c a g p w he))
-  unfold actualIntrinsicOriginalLocalAuxOptionCoeffJan02
-  simp only [hNone]
-  have hzero:(fun s:Sample=>repairAuxRead len (fun _ _ _ _=>0:AuxObserver (Aux:=Aux)(G:=G)(X:=X) len))=
-      (fun _=>0):=by
-    funext s
-    have h0:=repair_aux_const_mul len (fun _ _ _ _=>1:AuxObserver (Aux:=Aux)(G:=G)(X:=X) len) (0:ℂ)
-    simpa using h0
-  rw [hzero]
-  have h0:=complete_raw_const_mul Dref (fun _ :Sample=>1) (0:ℂ) x
-  simpa using h0
+  exact actualIntrinsicOptionNoSuccessZeroJan02 U treeW treeUnit x len compile l out hNone
 
 /-- The original exterior vector reconstruction from the
 literal integrated coefficient reads. No new sample is
