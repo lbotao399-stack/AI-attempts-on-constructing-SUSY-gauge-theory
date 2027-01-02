@@ -1,0 +1,4 @@
+ActualPortTargetNativePackedSeedThermal432.lean:15:0: warning: Definition `actualPortTargetNativePackedSeedThermal432` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'Paper.actualPortTargetNativePackedSeedThermal432' depends on axioms: [propext, Classical.choice, Quot.sound]

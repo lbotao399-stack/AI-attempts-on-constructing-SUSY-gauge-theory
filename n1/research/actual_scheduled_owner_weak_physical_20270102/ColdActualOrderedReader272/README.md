@@ -1,0 +1,1 @@
+ACTUAL literal doubled physical negative-spinJ relative seed/p262 same filled reference, acted on by native dg H exponential at u/2, equals actual physical CFC exp(uH/2) heat ket. Same raw U,d,H selfadjoint, exact ordered native ring. No independent heat/state or phase. Strict EXIT0 std3.

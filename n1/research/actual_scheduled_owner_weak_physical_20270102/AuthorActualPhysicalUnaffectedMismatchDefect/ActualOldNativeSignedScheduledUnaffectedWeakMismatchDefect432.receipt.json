@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeMismatchSignedWeakBallTransport432": "ef33321fa094d705cb6fc0eb4df00c9f4a1f0ed8a2e254519cc269bb910ffd86",
+    "ActualOldNativeSignedScheduledWeakMismatchDefect432": "e944bf692426f004fe731d73572471592b4d87eb1461a9c3b42c1b45456aeca5",
+    "ActualOldNativeUnaffectedThreeWeakBalls432": "f3372bdb925278cb2a6c356522e98f6387bcf8b40c18c7f20d9cde221381ce86"
+  },
+  "exit": 0,
+  "logSHA256": "906f6d3e4c2ce5551a0d7d7d811d9831d57f748f2f8395b5aeb9b79fb6703829",
+  "module": "ActualOldNativeSignedScheduledUnaffectedWeakMismatchDefect432",
+  "objectSHA256": "059e96b2cdf1e842099df32671af64ae6f2266d0dc3d355f6af396f92f457f3e",
+  "sourceSHA256": "2ef9cb72bc18b00c9039393423504f587603e39e76e63320d7e90c48f3320518",
+  "wallSeconds": 12.792689904992585
+}

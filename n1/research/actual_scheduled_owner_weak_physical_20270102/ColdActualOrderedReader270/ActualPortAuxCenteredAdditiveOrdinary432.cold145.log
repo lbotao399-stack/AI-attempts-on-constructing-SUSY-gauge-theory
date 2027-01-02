@@ -1,0 +1,24 @@
+ActualPortAuxCenteredAdditiveOrdinary432.lean:14:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortScalarExteriorInverse432`:
+  [LinearOrder (AuxTx432 N)]
+  [LinearOrder (AuxTx432 N ⊕ AuxTx432 N)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (AuxTx432 N)] [LinearOrder (AuxTx432 N ⊕ AuxTx432 N)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortAuxCenteredAdditiveOrdinary432.lean:24:45: warning: Variable name `ha` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortAuxCenteredAdditiveOrdinary432.lean:24:53: warning: Variable name `hq` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortAuxCenteredAdditiveOrdinary432.lean:24:65: warning: Variable name `hab` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Paper.actualPortScalarExteriorInverse432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxCenteredAdditiveOrdinary432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+ActualPortTargetCenteredAdditiveOrdinary432.lean:13:49: warning: Variable name `hmu` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Paper.actualPortTargetCenteredAdditiveOrdinary432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,17 @@
+ActualOldOrdinaryOriginalGroupedProduct432.lean:60:10: warning: This simp argument is unused:
+  smul_mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵m̵u̵l̵_̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵,̵m̵u̵l̵_̵c̵o̵m̵m̵[̲m̲u̲l̲_̲s̲m̲u̲l̲_̲c̲o̲m̲m̲,̲ ̲s̲m̲u̲l̲_̲s̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲ a b]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryOriginalGroupedProduct432.lean:60:25: warning: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵m̵u̵l̵_̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵s̵m̵u̵l̵_̵s̵m̵u̵l̵,̵m̵u̵l̵_̵c̵o̵m̵m̵[̲s̲m̲u̲l̲_̲m̲u̲l̲_̲a̲s̲s̲o̲c̲,̲ ̲s̲m̲u̲l̲_̲s̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲ a b]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalGroupedProductEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

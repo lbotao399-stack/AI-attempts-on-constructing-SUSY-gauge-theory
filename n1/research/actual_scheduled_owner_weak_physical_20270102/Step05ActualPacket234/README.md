@@ -1,0 +1,1 @@
+Exact actual original inherited C3 degree-four physical channel equals its full numbered rooted polynomial. Genuine degree1/2 compact coefficients and all three selected degree2 placements, all old absolute weighted cover. B1 independently ACCEPT, native trust0 standard3. No claim full emitted new bank or Compared.

@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeSignedScheduledUnaffectedWeakMismatchDefect432": "059e96b2cdf1e842099df32671af64ae6f2266d0dc3d355f6af396f92f457f3e",
+    "ActualOldRegisteredGaugeAbsoluteReturnSameScheduled432": "f9522807fc307dbd8fbc4db174cd0b6cd3f1fa290270006dbbf9dd155f166bbf"
+  },
+  "exit": 0,
+  "logSHA256": "2be124ab9c052a900153bcd49fae90db3ac25d00ae251d5249d446b350c77819",
+  "module": "ActualOldNativeSignedScheduledUnaffectedPhysicalMismatchDefect432",
+  "objectSHA256": "d5568fdc4e134b3ccd88123bc814d8e86ca3dea6e536bc59025e187d9d5d1540",
+  "sourceSHA256": "9e7fa5c6727cfd8dfc7634479b461829d4f928df667471ae30356e178eddb720",
+  "wallSeconds": 10.235366851993604
+}

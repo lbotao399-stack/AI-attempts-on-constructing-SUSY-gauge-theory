@@ -1,0 +1,1 @@
+Actual complete old signed C4 degree3 zero; exact original joint fine/frame/coarse tagged numbered basis and norm; exact signed predecessor stored-slot injection and true basis reads; fixed signed matrix/adjoint local jet pullback. Exact native trust0 standard3 and B1 ACCEPT. No independent fitted label or Compared.

@@ -1,0 +1,8 @@
+ActualOldNativeSignedScheduledWeakMismatchDefect432.lean:50:14: warning: Variable name `e` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeSignedScheduledWeakMismatchDefect432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

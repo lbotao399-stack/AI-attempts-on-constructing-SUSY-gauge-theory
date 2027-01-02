@@ -1,0 +1,1 @@
+ACTUAL same raw doubled physical Haar, literal target Wilson scalar and heat weight, U-dependent separated coefficient roster: inverse-contact centered PRE integral and literal additive ordinary marked integral differ only by one fixed nonzero rho*a^-dim; exact SAME empty normalized ratio by totalized division. No interacting nonzero or fitted comparison. Strict EXIT0 std3.
