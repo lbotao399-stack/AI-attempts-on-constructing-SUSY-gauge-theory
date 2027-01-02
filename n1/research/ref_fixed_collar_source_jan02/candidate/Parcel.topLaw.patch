@@ -1,0 +1,20 @@
+--- a/YM/CF/Vp929/Fixed/Delivery.lean
++++ b/YM/CF/Vp929/Fixed/Delivery.lean
+@@ -26,13 +26,15 @@
+   {m N B : Side} {U : Grasp V.U B d} {W : GivenX V U} (J : Robes N V W) (q : Chi) (h : ℝ) (D C R0 : ℝ→ℝ) {N0 : ℕ} (T : Month x 1 6 2 N0 V W) (ht : T.q ≤ m.val)
+   (S : Cape m B R.L) (ρ : ℕ→ℝ) (f : ℕ→ℝ) (k i : ℕ)
+ /-- An actual MeterQ cutoff (with canonical tests at every step). -/
+-structure Parcel where
++structure Parcel
++    (topLaw : (ℕ → ℝ) → ℝ → GramM (cell m B R.L k) :=
++      fun pilot β => pay_K (hueR V 1 2 6 N0 T m ht k pilot k) β) where
+   pilot : ℕ → ℝ
+   gram : Vestal m B R.L
+   wave : ℕ → SpaceM
+   fee : ℕ → ℝ
+   due : Due V 1 2 6 N0 T m ht k pilot
+-  pull : Pull_P V 1 2 6 N0 T m ht k pilot J q h R0 D S gram wave fee
++  pull : Pull_P V 1 2 6 N0 T m ht k pilot J q h R0 D S gram wave fee (topLaw := topLaw pilot)
+   pay (i : ℕ) (u : i<k) : ‖Complex.exp (gram (i+1)).v‖*ρ i ≤ ‖Complex.exp (gram i).v‖
+   -- record the upper bound too (e.g. for downstream fixed level use)
+   perSite (i : ℕ) (u : i<k) : |(gram i).v.re-(gram (i+1)).v.re| ≤ C (hat R.L x i)*sites (cell m B R.L i)

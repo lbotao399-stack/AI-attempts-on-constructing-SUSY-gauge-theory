@@ -1,0 +1,22 @@
+--- a/YM/CF/Paxos/Pure.lean
++++ b/YM/CF/Paxos/Pure.lean
+@@ -52,7 +52,9 @@
+ open Oise
+ variable (HR:∀ j,0 ≤ R0 (hat R.L x j))(W0:Cape M B R.L)(Wp:∀ j:ℕ,RocketV V (mesh M R.L j) (mesh M R.L (j+1)) U W J (W0 j) (apt M B R.L j) q)
+ local notation "Vq"=> θ_guess (l0:=l0) (fun i=>R0 (μh i)) HR
+-structure Pull_P (L:Vestal M B R.L)(v:ℕ→ Haro.SpaceM)(z:ℕ→ℝ) : Prop where
++structure Pull_P (L:Vestal M B R.L)(v:ℕ→ Haro.SpaceM)(z:ℕ→ℝ)
++    (topLaw : ℝ → GramM (cell M B R.L l0) :=
++      fun β => pay_K (hueR V a p i N0 T M ht l0 B0 l0) β) : Prop where
+  wear (j:ℕ): j<l0 →∀ V':Orbit (cell M B R.L j),Rue.FleetS (L j).p.threshold V'.1→ stove U (W0 j) (L (j+1)) (W0 (j+1)) (apt M B R.L j) (V.L.op (l0-1-j) (kint M B R.L j)) q J.d (v j).val V' = denZ (L j) U (W0 j) V'
+  tip(j:ℕ): j<l0→ ‖v j‖≤ R0 (hat R.L x j)
+  price(j:ℕ):j<l0→ |z j|≤ δ (hat R.L x j)
+@@ -61,7 +63,7 @@
+  sift(j:ℕ):j≤ l0→matchedX (hat R.L x j) (L j).beta
+  shift(j:ℕ): j<l0→ ((L (j+1)).beta - (B0 (j+1))) - ((L j).beta -B0 j) = z j
+  color:(L 0).beta=B0 0
+- boot:L l0=pay_K (hueR V a p i N0 T M ht l0 B0 l0) (L l0).beta
++ boot : L l0 = topLaw (L l0).beta
+ variable(hp:1≤ h)(hn:61 ≤ M.val)
+ include Wp D D' hy hn hp
+ set_option maxHeartbeats 1400000 in

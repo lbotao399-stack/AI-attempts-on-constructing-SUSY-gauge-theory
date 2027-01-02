@@ -1,0 +1,15 @@
+--- a/YM/CF/Paxos/Port.lean
++++ b/YM/CF/Paxos/Port.lean
+@@ -49,8 +49,10 @@
+ local notation "Fh"=> hueR V a p i N0 T M ht l0 B0
+ local notation "μh"=> hat R.L x
+ variable (R0 δ:ℝ→ℝ)(X:Vestal M B R.L)(Y:Cape M B R.L)(Q:ℕ→Haro.SpaceM)
+-structure Brioche (X: Vestal M B R.L)(Y:Cape M B R.L)(Q:ℕ→ Haro.SpaceM)(Zc:ℕ→ℝ):Prop where
+- note: Pull_P V a p i N0 T M ht l0 B0 J q h R0 δ Y X Q Zc
++structure Brioche (X: Vestal M B R.L)(Y:Cape M B R.L)(Q:ℕ→ Haro.SpaceM)(Zc:ℕ→ℝ)
++    (topLaw : ℝ → GramM (cell M B R.L l0) :=
++      fun β => pay_K (hueR V a p i N0 T M ht l0 B0 l0) β) : Prop where
++ note: Pull_P V a p i N0 T M ht l0 B0 J q h R0 δ Y X Q Zc (topLaw := topLaw)
+  day:Due V a p i N0 T M ht l0 B0
+  mark(i:ℕ):Rue.IsleB SU.group (T.a i).threshold
+  pole(i:ℕ):(T.a i).threshold ≤ J.k

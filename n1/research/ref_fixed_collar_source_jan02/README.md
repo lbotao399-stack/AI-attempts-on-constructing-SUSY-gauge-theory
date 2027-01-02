@@ -16,3 +16,13 @@ This workstream addresses the reference-readiness Steps 08–10/13 regulator mis
 - `candidate/AuditSteps0810.lean`: intended exact native axiom audit after its 6000+ module prerequisites compile. Not yet run.
 
 The candidates are not counted as proofs or in a receipt. Do not alter the score on the basis of this packet. Do not use an already-selected hard-cutoff history as a witness for the fixed-cutoff target.
+
+## Second candidate integration iteration
+
+See `REFERENCE_PORT.md` for the exact fixed-Wilson physical reference,
+candidate same-top reselected delivery, generic finite-volume envelope, and
+native zero-step gauge frame covariance. Concrete `topLaw` patches preserve
+old hard defaults and demand an actual GramM equality; no arbitrary Prop
+is substituted for boot. The separate default-parameter example is
+Lean-checked, but the native patches and native source files are
+uncompiled candidates. No scoring claim.
