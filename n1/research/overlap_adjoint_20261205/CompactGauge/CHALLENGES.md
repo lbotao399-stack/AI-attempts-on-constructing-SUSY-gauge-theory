@@ -113,3 +113,17 @@ rechecks the extra migration clauses separately.
   full mixed source, the fourth exterior degree and the two kinetic
   constraints. Its use of the local analytic contracts is listed
   separately in history. See [the mixed-source check](checks/charged.py).
+* C17 on our **centered** route has an extra obstruction.
+  The zero digit is a rooted loop. Its character can vary on
+  support, while rotation at the root preserves that character.
+  The [short network](proofs/network.md) and the [polynomial
+  comparison](proofs/graph.md) keep one draw for all repeated
+  uses. This obstruction concerns transporting the direct-path
+  proof to our changed route. The [layer estimate](proofs/incident.md)
+  uses the operator norm on exceptional endpoint pairs for
+  concentrated profiles. The [joint test](proofs/continuation.md)
+  for a group with center uses an exact independent expansion
+  of the position sums and a conditional Gaussian two-norm on
+  that same expansion. See [pairs](checks/pairs.py) and
+  [networks](checks/network.py). The fixed-period exponential
+  remains present in C17.
