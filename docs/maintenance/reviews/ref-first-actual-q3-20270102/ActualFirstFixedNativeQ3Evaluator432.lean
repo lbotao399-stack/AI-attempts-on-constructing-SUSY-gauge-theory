@@ -15,6 +15,15 @@ structure PhysicalLieJet3 where
   two : Lie3
   three : Lie3
 
+theorem PhysicalLieJet3.eq_fields (x y:PhysicalLieJet3)
+    (h1:x.one=y.one)(h2:x.two=y.two)(h3:x.three=y.three):x=y:=by
+  cases x
+  cases y
+  cases h1
+  cases h2
+  cases h3
+  rfl
+
 def jetZero : PhysicalLieJet3:=⟨0,0,0⟩
 def jetNeg (x:PhysicalLieJet3):PhysicalLieJet3:=⟨-x.one,-x.two,-x.three⟩
 
@@ -33,10 +42,11 @@ def jetSineThird (x:PhysicalLieJet3):Lie3:=
 
 theorem jetBCH_zero_left (x:PhysicalLieJet3):jetBCH jetZero x=x:=by
   cases x
-  simp [jetBCH,jetZero,colorBracket_zero_left,colorBracket,colorBracket_self]
+  simp [jetBCH,jetZero,colorBracket]
+  constructor <;> funext c <;> fin_cases c <;> rfl
 
 theorem jetBCH_inverse (x:PhysicalLieJet3):jetBCH x (jetNeg x)=jetZero:=by
-  apply PhysicalLieJet3.ext
+  apply PhysicalLieJet3.eq_fields
   all_goals
     funext c
     fin_cases c <;>
@@ -59,7 +69,6 @@ theorem physicalPathJet3_one (A B C:ColorCochain n)(x:Site n)(p:List Step):
     rw [physicalPathJet3, pathOne_cons]
     change stepColor A x s+(physicalPathJet3 A B C (stepEnd x s) p).one=_
     rw [ih]
-    rfl
 
 theorem physicalPathJet3_two (A B C:ColorCochain n)(x:Site n)(p:List Step):
     (physicalPathJet3 A B C x p).two=pathTwo A B x p:=by

@@ -1,0 +1,19 @@
+ActualFirstFixedNativeQ3Evaluator432.lean:53:47: warning: This simp argument is unused:
+  Pi.add_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵j̵e̵t̵B̵C̵H̵,̵j̵e̵t̵N̵e̵g̵,̵j̵e̵t̵Z̵e̵r̵o̵,̵c̵o̵l̵o̵r̵B̵r̵a̵c̵k̵e̵t̵,̵P̵i̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵n̵e̵g̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵]̵[̲j̲e̲t̲B̲C̲H̲,̲ ̲j̲e̲t̲N̲e̲g̲,̲ ̲j̲e̲t̲Z̲e̲r̲o̲,̲ ̲c̲o̲l̲o̲r̲B̲r̲a̲c̲k̲e̲t̲,̲ ̲P̲i̲.̲n̲e̲g̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstFixedNativeQ3Evaluator432.lean:53:73: warning: This simp argument is unused:
+  Pi.smul_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵j̵e̵t̵B̵C̵H̵,̵j̵e̵t̵N̵e̵g̵,̵j̵e̵t̵Z̵e̵r̵o̵,̵c̵o̵l̵o̵r̵B̵r̵a̵c̵k̵e̵t̵,̵P̵i̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵n̵e̵g̵_̵a̵p̵p̵l̵y̵,̵P̵i̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵]̵[̲j̲e̲t̲B̲C̲H̲,̲ ̲j̲e̲t̲N̲e̲g̲,̲ ̲j̲e̲t̲Z̲e̲r̲o̲,̲ ̲c̲o̲l̲o̲r̲B̲r̲a̲c̲k̲e̲t̲,̲ ̲P̲i̲.̲a̲d̲d̲_̲a̲p̲p̲l̲y̲,̲ ̲P̲i̲.̲n̲e̲g̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ActualFirstExactQ2Core432.jetBCH_zero_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualFirstExactQ2Core432.jetBCH_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualFirstExactQ2Core432.physicalPathJet3_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualFirstExactQ2Core432.physicalPathJet3_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualFirstExactQ2Core432.physicalMeanLogThird_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
