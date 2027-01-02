@@ -1,5 +1,6 @@
 import ActualOldReverseLocalOwnerScalarWeight432
 import ActualOldOriginalMandatoryFrozenBorel432
+import ActualOldOriginalSixRowsFieldsBorel432
 import Mathlib.MeasureTheory.Group.Arithmetic
 
 /-! Direct same-law weighted sharp R0 factor measurability
@@ -58,6 +59,24 @@ theorem actualOldReverseLocalOwnerScalarWeightBorelJan02
     Finset.measurable_fun_prod _ (fun g _=>hRatio g)
   unfold actualOldReverseLocalOwnerScalarWeight432
   exact ((hOwn.mul hRat).mul hBase).mul hScore
+
+/-- Same factor receipt from literal six-row field Borel
+data, not a free measurable raw-energy callback. -/
+theorem actualOldReverseLocalOwnerScalarWeightBorelFromRowsJan02
+    (O:Finset (originalFullSeedComponent851 G.sites G.r))(β:ℂ)
+    (ratio:γ→(ι→ℝ)→ℂ)(base score:(ι→ℝ)→ℂ)
+    (hRows:∀h,ActualRowsFieldsBorel432 (fun z:ι→ℝ=>V.rows z h))
+    (hCur:∀h a,Measurable (fun z:ι→ℝ=>V.cur z h a))
+    (hMean:∀h a,Measurable (fun z:ι→ℝ=>V.mean z h a))
+    (hDet:∀d,Measurable (fun z:ι→ℝ=>V.detLog z d))
+    (hLike:∀t,Measurable (fun z:ι→ℝ=>V.likelihood z t))
+    (hProfile:∀p,Measurable (fun z:ι→ℝ=>V.profile z p))
+    (hsg:Measurable V.sg)
+    (hRatio:∀g,Measurable (ratio g))(hBase:Measurable base)(hScore:Measurable score):
+    Measurable (actualOldReverseLocalOwnerScalarWeight432 G V O β ratio base score):=
+  actualOldReverseLocalOwnerScalarWeightBorelJan02 G V O β ratio base score
+    (fun h r=>actualRowsRawValueBorel432 _ (hRows h) r)
+    hCur hMean hDet hLike hProfile hsg hRatio hBase hScore
 
 end
 end XuGap.ActualGeneratedComponentIntegrated851
