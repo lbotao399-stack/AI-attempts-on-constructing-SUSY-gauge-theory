@@ -1,0 +1,6 @@
+'ActualStrictFirstOwnerFiberJan02.memGlobalBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualStrictFirstOwnerFiberJan02.memLocalBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualStrictFirstOwnerFiberJan02.ownerUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualStrictFirstOwnerFiberJan02.memLocalByOwner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualStrictFirstOwnerFiberJan02.localDisjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualStrictFirstOwnerFiberJan02.localUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
