@@ -1,0 +1,12 @@
+'U07ActualHistoricalFlagCoordinateCore.fromNativeSiteCoord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualHistoricalFlagCoordinateCore.siteCoordInjective' depends on axioms: [propext, Quot.sound]
+'U07ActualHistoricalFlagCoordinateCore.fromTo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualHistoricalFlagCoordinateCore.toFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualHistoricalFlagCoordinateCore.toNativeSiteInjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualHistoricalFlagCoordinateCore.outputIncidentEqImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualHistoricalFlagCoordinateCore.outputBadExactlyIncoming' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'U07ActualHistoricalFlagCoordinateCore.incomingFlagCompleteReadEq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
