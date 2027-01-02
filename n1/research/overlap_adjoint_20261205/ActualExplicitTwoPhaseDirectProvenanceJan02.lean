@@ -38,6 +38,7 @@ import ActualIntrinsicCompatibleFamilyFirstRowsJan02
 import ActualIntrinsicFamilyAbsoluteAssignmentJan02
 import ActualIntrinsicFamilyPrimarySectorJan02
 import ActualIntrinsicFamilyOwnerReassemblyJan02
+import ActualIntrinsicNativeGlobalOrderJan02
 import ActualIntrinsicCanonicalRegionPickedCoverageJan02
 import ActualCorrectedDeclaredPadNonemptyJan02
 import ActualIntrinsicEmittedBankReplayJan02
@@ -2696,6 +2697,27 @@ local notation "globalPhysicalKeyRoster"=>
     globalPhysicalOptionalKeep:Finset ActualCrossPrimaryMasterKeyJan02)
 local notation "globalPhysicalKeyRank"=>Step17Source.Occupied.IntrinsicStageJan02.actualPhysicalRank
   globalPhysicalKeyRoster
+
+/-- Actual original global order is the restriction of the ONE
+pre-sector physical key rank to the actual selected native bank.
+This avoids recomputing an equivalence on a different primary
+sector and never treats outside component ordinals as new choices. -/
+def actualExplicitMasterFixedPhysicalGlobalOrderJan02:List Key:=
+  Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicNativeGlobalOrderJan02
+    globalPhysicalKeyRoster (actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso globalTicket.val)
+
+theorem actualExplicitMasterFixedPhysicalGlobalOrderValidJan02
+    (hNames:Function.Injective regionNames)(hr:r=(bRegion:ℝ))
+    (hRoster:∀k:Key,actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso globalTicket.val k∈globalPhysicalKeyRoster):
+    actualExplicitMasterFixedPhysicalGlobalOrderJan02.Nodup ∧
+      (∀k:Key,k∈actualExplicitMasterFixedPhysicalGlobalOrderJan02) ∧
+      actualExplicitMasterFixedPhysicalGlobalOrderJan02.Pairwise
+        (fun a b=>globalPhysicalKeyRank (actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso globalTicket.val a)<
+          globalPhysicalKeyRank (actualCrossPrimaryMasterKeyJan02 seedIso regionNameIso globalTicket.val b)):=by
+  exact ⟨Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicNativeGlobalOrderNodupJan02 _ _,
+    Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicNativeGlobalOrderAllJan02 _ _,
+    Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicNativeGlobalOrderStrictJan02 _ _
+      (actualCrossPrimaryMasterSelectedKeyInjJan02 seedIso regionNameIso globalTicket.val hNames hr) hRoster⟩
 
 /-- Literal fixed finite potential local trace species on
 the actual stage structural W/D/SL path atoms, the same
