@@ -299,3 +299,37 @@ Remaining actual local-only canonical physical registry across
 all Config and complete emitted q source, native whole compiler,
 genuine all-role sharp rooted positive weighted cap and same
 fit, not inferred from partial leaves. No score increase.
+
+## 16:48 UTC update
+
+Latest verified head5701dcec22d729de7c267e66ad5763b220db3a19,
+tree ce0228bcbf05cc5b5e1100f093e1016b582e9198,
+master01a337d43644385de6bb40b39377ff3973e19885 (1352950 bytes).
+Native original 16 modules/102 standard reports. Sole CPU6
+46851 OriginalActualGeneratedPathRow851 pending since16:33,
+last poll active; next actual original RecordPathAssignments851,
+SignedWickAssignmentRead851, WickGeneratedBase851. No duplicate.
+
+Direct actual weighted R0 source now fixes grouped previous
+static price from genuine historical domain cap and missing-q
+flag zero (not independent hPriorCap current callback).
+ACTUAL-SHARP-R0-ROOT-FACTOR-ABSORPTION.md proves exact k=0 scalar
+product per original selected occurrence, one actual rare set of
+distinct reps, one compulsory owner rate, complex marginal
+dimension reserve and same weighted output only. Direct static
+E/Ep/Eh weighted row/col receiver at exact physical dependent
+shape and same existing actual sSup, D/SL root hit receiver on
+real pregraph full query support/true path weight. Their common
+analytic positive summed cap still needs actual measured source.
+Finite realized intrinsic slice preliminary root sum now uses
+literal outgoing min connected cover and rho-weighted absolute
+output sum on same original h=1 integrated coefficient, once
+per actual trace, no arbitrary coverWeight. True full all-Config
+potential carrier/local event remains formal lane work.
+Historical root exact original E chosen-anchor, K hit but
+stored-anchor farthest slot metric, actual min cover and same
+chronological level reset as prior update. Physical source
+corrected anchor→hit and K stored anchor. See cover and R0 notes.
+Original full signed global/local coefficient proof source-level;
+native direct composition and genuine all-depth complete
+physical registry/weighted cap/fit still open. No score credit.
