@@ -1,0 +1,13 @@
+{
+  "module": "Step05ActualOriginalPeriodicBoundaryFrame432",
+  "sourceSHA256": "f366f424059967e9bf1c3f476ee88dc6084584fc2d900de86163788776f030d4",
+  "logSHA256": "dca34451740d61ceee3f4dcf5d3826f650507746932a4df265f4522034a0a3e5",
+  "objectSHA256": "4a5cf1a47b86adca10841555dc26fa54cf5121cc2864185b78cbe04ba79ce04f",
+  "exit": 0,
+  "wallSeconds": 6.489026572999137,
+  "directImports": {
+    "Step05ActualOriginalPeriodicCellComplexBinding432": "456dfd1b8f5d8d5062178926804b5fba80c5488f008b52a943e6366d22f6e4df",
+    "Step05ActualOriginalBoundaryRatioFit432": "0858aa0446eb474bd170636e89b66d2d00f5285fa9dd8b59f8b0bb35f316b550",
+    "ActualOldNativeOriginalBoundaryUniformFill432": "12340d3bc097f7a5dd563f1be23e8592c4b0489689133fe37322a1ff4dccdb22"
+  }
+}

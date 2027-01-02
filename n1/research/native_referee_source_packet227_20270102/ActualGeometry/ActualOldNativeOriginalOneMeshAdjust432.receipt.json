@@ -1,0 +1,15 @@
+{
+  "module": "ActualOldNativeOriginalOneMeshAdjust432",
+  "sourceSHA256": "6b0d4b9211fa5b5cadbe4915e28edd76fa442fe9b0cb86ed1f2c3deb2b0df00a",
+  "logSHA256": "ed78d6adf31f7c7f4f8ea2b5506ca49e82007f72740dd337d26a85aed405fe5a",
+  "objectSHA256": "3959f5b8c3d22d27d6eb73c61c3dc1cf4d44351532e9f31bf1093f8a1f63b17f",
+  "exit": 0,
+  "wallSeconds": 22.604482950999227,
+  "directImports": {
+    "ActualOldNativeOriginalBoundaryUniformFill432": "12340d3bc097f7a5dd563f1be23e8592c4b0489689133fe37322a1ff4dccdb22",
+    "Step05ActualOriginalBoundaryRatioFit432": "0858aa0446eb474bd170636e89b66d2d00f5285fa9dd8b59f8b0bb35f316b550",
+    "ActualOldNativeFineCenterCore432": "83dc0500657e938599a24c705963b24c6319c79947bd882336462685745fe9db",
+    "OriginalActualRepairDisplacementCycle851": "8c13204393963077f1f7f893fabb4f82072625024acc5c8ed568f2d99e43eb7e",
+    "ActualOldNativeGraphAlignedFineReadCore432": "910e53475559185f9fe1207a9e96ff5664ce13121c6bb474dd275c1603054d6d"
+  }
+}

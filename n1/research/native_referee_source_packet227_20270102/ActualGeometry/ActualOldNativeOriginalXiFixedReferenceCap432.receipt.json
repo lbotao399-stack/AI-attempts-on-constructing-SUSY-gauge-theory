@@ -1,0 +1,15 @@
+{
+  "module": "ActualOldNativeOriginalXiFixedReferenceCap432",
+  "sourceSHA256": "2cca9b652d32e2cbc0fabadb437c0e7d9e3cb0042edec819c5bca1249be04b29",
+  "logSHA256": "2b3a33c422d0c74f2642794eaf04ff3d453b2473df4291184ddae74b7fe03080",
+  "objectSHA256": "e670dd8d1384e77f6348c8cee2666bfbef81a08efc1c56495953e19b8876a299",
+  "exit": 0,
+  "wallSeconds": 12.065627355001197,
+  "directImports": {
+    "Step05ActualOriginalEndpointAncestry432": "de3d861350c3ec0e901bb85223191e5d309e10b649b5040f857727438703d636",
+    "ActualOldNativeOriginalPeriodicMeshAdapter432": "ebdd4414b4b03246f3222fbb172ca64b8b2b9f11522ba2af7b95b009b4373214",
+    "ActualOldNativeOriginalRepairGeomFromMeshes432": "3620f8a41e510956aa35bb69e903d2ec4225223e1679c4e77ac97cc6ef59b6a3",
+    "ActualOldNativeOriginalRepairLocalNet432": "5b67318cd53ba1f585474b2fde351921caf41b6f9f0a225611af1812d15e978a",
+    "ActualOldNativeOriginalGeneratedReferenceCap432": "ee70a24c343b435369ed64db69198f885db2c25fcbec793c3b5ccce9977b0346"
+  }
+}

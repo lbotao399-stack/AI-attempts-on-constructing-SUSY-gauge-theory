@@ -1,0 +1,13 @@
+{
+  "module": "Step05ActualOriginalPhysicalBoundaryMesh432",
+  "sourceSHA256": "f17841abde680682384e563ccdec89784da485fdfec11e52ca71945c895a5f7c",
+  "logSHA256": "6c58c9681ae7b9a169e8c2b44d03b26a106d092bab1c2bfdf10ed1ceb860cb26",
+  "objectSHA256": "43d76533d0ba86d969dc6b70b3d385bf2256899866b9b548da279a2b0094c3d0",
+  "exit": 0,
+  "wallSeconds": 12.131963883002754,
+  "directImports": {
+    "Step05ActualOriginalPeriodicBoundaryFrame432": "4a5cf1a47b86adca10841555dc26fa54cf5121cc2864185b78cbe04ba79ce04f",
+    "Step05ActualOriginalOrderedOrientedNet432": "2828b828cd9d6e2ea92839b57099cfc4c2bc22ebc0c10c33c5da211c0b3e1a5e",
+    "Step05ActualOriginalPeriodicStratification432": "02e9e6dc3f6c7554d09e2e2f0ec08632bc2e3a2b1fd9e9b58d891aaa529b961a"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "module": "ActualFirstNativeAlignedPairCommonRawReferenceCap432",
+  "sourceSHA256": "8c35265187c1c8b3922ea894fd137550364984087a162935dad9c156e51b4b35",
+  "logSHA256": "6821f60b6b69e3184942f0efe78a686f956241874f04da9443423733c0510424",
+  "objectSHA256": "13509d7304b037188e5155bd114313abf95e58dd9e6ea97f6fb22d32c57f1ae2",
+  "exit": 0,
+  "wallSeconds": 41.181737246999546,
+  "directImports": {
+    "ActualOldNativeGraphAlignedFineReadCore432": "910e53475559185f9fe1207a9e96ff5664ce13121c6bb474dd275c1603054d6d",
+    "OriginalActualRepairPathCompatibility851": "d7655a84a035472534dd374a572bfa85e86b4409967c4dd7b12dcead1e43a5de",
+    "OriginalActualNativeAdditiveAxialCurl851": "75b04c95c07d39b8829c4f6b9ad86b4ee815eb475554427508ae63af8c4bc7f2"
+  }
+}

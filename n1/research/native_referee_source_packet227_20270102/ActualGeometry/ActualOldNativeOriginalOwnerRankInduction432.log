@@ -1,0 +1,11 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-first-geometry-v4/src/ActualOldNativeOriginalOwnerRankInduction432.lean:51:13: warning: Variable name `hTop4` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'XuGap.ActualRepairReferenceSchedule851.actualLowerAssembledFit432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairReferenceSchedule851.actualLowerAdjustedFrames432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

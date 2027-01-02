@@ -1,0 +1,13 @@
+{
+  "module": "ActualFirstNativeMIDForestCoherent432",
+  "sourceSHA256": "6096c60fa2b95a5d8fff00437c25f747090dd9df49f558f7749847f2cea44d1d",
+  "logSHA256": "09d41aede67ffa2b8c91ff90fc7cd025ceed378b2ae697a61ed212a546d0c21e",
+  "objectSHA256": "c8d001a76a3c59f0bd27e8b4ba5ef9ec06fef6c9cd5e41f771076591ac96830d",
+  "exit": 0,
+  "wallSeconds": 15.350849916001607,
+  "directImports": {
+    "ActualOrderedLiftRouteCore432": "1eb308bd071c3ef8c5fc3fdce1b8c4b4a8db643b66002d6c3aeda12ee3bf5ab0",
+    "ActualOldNativeGraphAlignedFineReadCore432": "910e53475559185f9fe1207a9e96ff5664ce13121c6bb474dd275c1603054d6d",
+    "ActualOldNativeBareCutHullLocalRecovered432": "5e1756de9714d899aaabcca91fd673cb00a58539850f61fd1bd77fd7ce2cf12e"
+  }
+}

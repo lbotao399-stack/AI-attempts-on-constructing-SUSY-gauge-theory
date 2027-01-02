@@ -1,0 +1,15 @@
+{
+  "module": "ActualOldNativeOriginalRepairLocalNet432",
+  "sourceSHA256": "bf928b10aadb0ba2c29965eb5b6e5365a5fe6e3a8f5f9bc286fe5350ebead056",
+  "logSHA256": "6b564ee099a2e828ff9987b5aa2f86a39eaedba9db19b62aef05bbf3daecb17a",
+  "objectSHA256": "5b67318cd53ba1f585474b2fde351921caf41b6f9f0a225611af1812d15e978a",
+  "exit": 0,
+  "wallSeconds": 8.187504172001354,
+  "directImports": {
+    "ActualOldNativeGraphAlignedFineReadCore432": "910e53475559185f9fe1207a9e96ff5664ce13121c6bb474dd275c1603054d6d",
+    "OriginalActualNativeQuaternionChord851": "e35ac726037c6529e245a0fbaa7d65b36d4303a2dc0391e79f6ec62f024ff877",
+    "OriginalActualRepairPathCompatibility851": "d7655a84a035472534dd374a572bfa85e86b4409967c4dd7b12dcead1e43a5de",
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+    "ActualOldNativeChordContinuousCore432": "f58b0625a89159260004979bdd7d1bb2f3a12452e1c6c89c7c01ed03c6956735"
+  }
+}

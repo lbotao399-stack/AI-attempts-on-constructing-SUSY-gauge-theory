@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeOriginalRepairRankPrice432",
+  "sourceSHA256": "b6f16fcf51272e4231c956279fe941daec7125267e0c5d12a6f2913fd0ee4608",
+  "logSHA256": "f37293c39d56079242d30bd9831b45eaf8f3a53338816b9e0e171978f3718ea4",
+  "objectSHA256": "506d692fecc8d6b56a2f0dde28f3a1bf2850ccf30d45dd78fc8a73a62690c111",
+  "exit": 0,
+  "wallSeconds": 15.065667839000525,
+  "directImports": {
+    "ActualOldNativeOriginalOneMeshAdjust432": "3959f5b8c3d22d27d6eb73c61c3dc1cf4d44351532e9f31bf1093f8a1f63b17f"
+  }
+}
