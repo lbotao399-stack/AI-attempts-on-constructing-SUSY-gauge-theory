@@ -65,7 +65,11 @@ The normalized pair now has a linear variation bound $2D^{n^4}m$ times its massl
 
 [Product estimates](PRODUCTS.md) give a uniform bound on the mean logarithmic loss for the dimension-seven discrepancy on A. Its zero fibre has zero weighted mass. A common lower cutoff on the product of clipped local measurements preserves the sparse-word criterion, the magnetic lower test and all separated pair bounds. The physical squared traces allow arbitrary complex offsets site by site, including at the flux crossing.
 
-## 9. Conditional endpoint and reproduction
+## 9. Variation in the bare coupling
+
+[The energy estimates](THERMAL.md) prove almost-everywhere stability on both vacua at every fixed period. A common cutoff selection accommodates any prescribed multiples of the inverse squared side in the complex bare coupling. At the scale of the reciprocal site count the absolute change of the physical energy vanishes. The original energy choice is invariant under these changes and has an equivalent test using two real values of the partition ratio. The existence of a trajectory satisfying that choice remains open.
+
+## 10. Conditional endpoint and reproduction
 
 `derived_massless` concludes `LatticeGap.Existence ∧ LatticeGap.FinalMassless` from the declared lattice family, disk, `PressureFive`, almost-everywhere condition and `AfterSelection ... FromTests`. The open-mass result also needs the comparison in `FromTestsWithMass`. [The interface](DerivedRoot.lean) quantifies over actual seed data and choices. Its sixteen fields are printed in [the recorded statements](statements.txt). They include field bounds, reflection positivity, rotations, flux, sector and frame limits, charge, expansion, the two Ward conditions, measured law, magnetic signal, periodic estimates, null comparison and common expansion. Field counts describe the interface only.
 

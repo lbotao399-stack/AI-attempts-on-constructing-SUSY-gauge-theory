@@ -100,6 +100,10 @@ def main (args : List String) : IO UInt32 := do
       (`ExactContacts.Fluctuation.physical_tests, [`ExactContacts.Fluctuation.exponential_loss, `ExactContacts.Fluctuation.common_product, `ExactContacts.Fluctuation.trimmed_disk, `ExactContacts.Fluctuation.local_signal, `ExactContacts.Fluctuation.square_trace, `ExactContacts.Fluctuation.face_family]),
       (`ExactContacts.Fluctuation.contact_log, [`ExactContacts.Fluctuation.defect_visible, `ExactContacts.Fluctuation.defect_control, `ExactContacts.Fluctuation.zeros_null, `ExactContacts.Fluctuation.absolute_move, `ExactContacts.Fluctuation.exponential_loss, `ExactContacts.Fluctuation.limit_loss]),
       (`ExactContacts.Fluctuation.contact_disk, [`ExactContacts.Fluctuation.defect_visible, `ExactContacts.Fluctuation.words_rejected, `ExactContacts.Fluctuation.trimmed_disk]),
+      (`ExactContacts.Curvature.TiltLaw.full_cutoffs, [`ExactContacts.Curvature.TiltLaw.selected_windows, `ExactContacts.Curvature.TiltLaw.averaged_change, `ExactContacts.Curvature.TiltLaw.stable_ae, `ExactContacts.Curvature.TiltLaw.vanishing, `ExactContacts.Curvature.TiltLaw.centered_vacuum, `ExactContacts.Curvature.TiltLaw.complex_change, `ExactContacts.Curvature.TiltLaw.ratio_error]),
+      (`ExactContacts.Curvature.TiltLaw.wide_disk, [`ExactContacts.Curvature.TiltLaw.selected_windows, `ExactContacts.Curvature.TiltLaw.joint_cut]),
+      (`ExactContacts.Curvature.TiltLaw.physical_choice, [`ExactContacts.Curvature.TiltLaw.estimates, `ExactContacts.Curvature.TiltLaw.energy_window, `ExactContacts.Curvature.TiltLaw.ratio_step, `ExactContacts.Curvature.TiltLaw.response_bound, `ExactContacts.Curvature.TiltLaw.tilted_second]),
+      (`ExactContacts.Curvature.TiltLaw.shifted_choice, [`ExactContacts.Curvature.TiltLaw.choice_equivalent, `ExactContacts.Curvature.TiltLaw.pressure_all, `ExactContacts.Curvature.TiltLaw.control, `ExactContacts.Curvature.TiltLaw.ratio_move, `ExactContacts.Curvature.TiltLaw.joint_cut]),
       (`ExactContacts.Marked.outside_tubes, [`ExactContacts.Marked.tree_numerator,
         `ExactContacts.Marked.tree_empty, `ExactContacts.Marked.tube_volume])] do
     let used ← closure s.info [n]

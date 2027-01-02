@@ -2133,3 +2133,219 @@ ExactContacts.Fluctuation.contact_disk (d : ℕ) :
                     (fun j => ExactContacts.Fluctuation.defect (a N) 0 (P N w j) (z N w j))
                     (a N ^ (-7) / (8 * (tr.β i N + 1))) L)
 'ExactContacts.Fluctuation.contact_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.tangent {n : ℕ} [NeZero n] {β : ℝ} {P : Bool} (l : ExactContacts.Curvature.TiltLaw n P)
+  (p : 0 ≤ β) (t : ℝ) : l.Z β ≤ Real.exp (t * (l.average β - 6 * ↑n ^ 4)) * l.Z (β + t)
+'ExactContacts.Curvature.TiltLaw.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.antitone {n : ℕ} [NeZero n] {P : Bool} (l : ExactContacts.Curvature.TiltLaw n P) :
+  AntitoneOn l.average (Set.Ici 0)
+'ExactContacts.Curvature.TiltLaw.antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.both_tails {n : ℕ} [NeZero n] {β : ℝ} {P : Bool}
+  (l : ExactContacts.Curvature.TiltLaw n P) {h : ℝ} (s : 0 ≤ β - h) (p : 0 ≤ h) :
+  ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config n),
+        Real.exp (h * l.deviation β U) * l.W β U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n ≤
+      Real.exp (l.change β h) * l.Z β ∧
+    ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config n),
+        Real.exp (-h * l.deviation β U) * l.W β U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n ≤
+      Real.exp (l.change β h) * l.Z β
+'ExactContacts.Curvature.TiltLaw.both_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.variance_change {n : ℕ} [NeZero n] {β : ℝ} {P : Bool}
+  (l : ExactContacts.Curvature.TiltLaw n P) {h : ℝ} (s : 0 ≤ β - h) (p : 0 ≤ h) (a : l.change β h ≤ 1 / 2) :
+  h ^ 2 *
+      ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config n),
+        l.deviation β U ^ 2 * l.W β U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n ≤
+    8 * l.change β h * l.Z β
+'ExactContacts.Curvature.TiltLaw.variance_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.complex_change {n : ℕ} [NeZero n] {β : ℝ} {P : Bool}
+  (l : ExactContacts.Curvature.TiltLaw n P) {h : ℝ} (s : 0 ≤ β - h) (p : 0 ≤ h) (a : l.change β h ≤ 1 / 2) {z : ℂ}
+  (u : ‖z‖ ≤ h / 2) :
+  ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config n),
+      ‖l.multiplier β z U - 1‖ ^ 2 * l.W β U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n ≤
+    32 * l.change β h * l.Z β
+'ExactContacts.Curvature.TiltLaw.complex_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.ratio_error {n : ℕ} [NeZero n] {β : ℝ} {P : Bool}
+  (l : ExactContacts.Curvature.TiltLaw n P) {h ε : ℝ} (s : 0 ≤ β - h) (p : 0 ≤ h) (v : 0 < ε) (e : ε ≤ 1 / 2)
+  (a : 32 * l.change β h ≤ ε ^ 2) {z : ℂ} (u : ‖z‖ ≤ h / 2) {F : XuGap.ActualFiniteSU2OverlapU01.Config n → ℂ}
+  (g : Continuous F) (b : ∀ (U : XuGap.ActualFiniteSU2OverlapU01.Config n), ‖F U‖ ≤ 1) :
+  ‖l.reading β z F / l.reading β z 1 - l.reading β 0 F / ↑(l.Z β)‖ ≤ 4 * ε
+'ExactContacts.Curvature.TiltLaw.ratio_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.averaged_change {n : ℕ} [NeZero n] {c : ℝ} {P : Bool}
+  (l : ExactContacts.Curvature.TiltLaw n P) {h a b : ℝ} {f : ℝ → ℝ} (u : a ≤ b) (p : 0 ≤ h) (k : 0 < c)
+  (s : ExactContacts.Curvature.TiltLaw.rises a b c f) (m : h ≤ f a) :
+  ∫ (x : ℝ) in Set.Icc a b, l.change (f x) h ≤ 2 * h ^ 2 / c * l.average (f a - h)
+'ExactContacts.Curvature.TiltLaw.averaged_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.vanishing {μ : MeasureTheory.Measure ℝ} [MeasureTheory.IsFiniteMeasure μ]
+  {f : ℕ → ℝ → ℝ} {u : ℕ → ℝ} (s : Summable u)
+  (b : ∀ᶠ (N : ℕ) in Filter.atTop, 0 ≤ᵐ[μ] f N ∧ MeasureTheory.Integrable (f N) μ ∧ ∫ (x : ℝ), f N x ∂μ ≤ u N) :
+  ∀ᵐ (x : ℝ) ∂μ, Filter.Tendsto (fun N => f N x) Filter.atTop (nhds 0)
+'ExactContacts.Curvature.TiltLaw.vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.change_ae {c : ℝ} {P : Bool} {a b : ℝ} {m : ℕ → ℕ} [∀ (j : ℕ), NeZero (m j)]
+  {f : ℕ → ℝ → ℝ} {r : ℕ → ℝ} (L : (j : ℕ) → ExactContacts.Curvature.TiltLaw (m j) P) (u : a ≤ b) (k : 0 < c)
+  (s : ∀ (N : ℕ), ExactContacts.Curvature.TiltLaw.rises a b c (f N))
+  (w : ∀ᶠ (N : ℕ) in Filter.atTop, 0 ≤ r N ∧ r N ≤ f N a) {g : ℕ → ℝ} (j : Summable g)
+  (e : ∀ᶠ (N : ℕ) in Filter.atTop, r N ^ 2 * (L N).average (f N a - r N) ≤ g N) :
+  ∀ᵐ (x : ℝ) ∂MeasureTheory.volume.restrict (Set.Icc a b),
+    Filter.Tendsto (fun N => (L N).change (f N x) (r N)) Filter.atTop (nhds 0)
+'ExactContacts.Curvature.TiltLaw.change_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.stable_ae {c C : ℝ} {P : Bool} {a b : ℝ} {m : ℕ → ℕ} [∀ (j : ℕ), NeZero (m j)]
+  {f : ℕ → ℝ → ℝ} {u : ℕ → ℝ} (L : (j : ℕ) → ExactContacts.Curvature.TiltLaw (m j) P) (q : a ≤ b) (k : 0 < c)
+  (s : ∀ (N : ℕ), ExactContacts.Curvature.TiltLaw.rises a b c (f N))
+  (w : ∀ᶠ (N : ℕ) in Filter.atTop, 2 ≤ f N a ∧ 0 ≤ u N ∧ u N ≤ 1 / 2) (j : Summable fun N => u N ^ 2)
+  (e : ∀ᶠ (N : ℕ) in Filter.atTop, ∀ (y : ℝ), 1 ≤ y → y ≤ f N a → y * (L N).average y ≤ C * ↑(m N) ^ 4) :
+  ∀ᵐ (x : ℝ) ∂MeasureTheory.volume.restrict (Set.Icc a b),
+    ∀ (ε : ℝ),
+      0 < ε →
+        ε ≤ 1 / 2 →
+          ∀ᶠ (N : ℕ) in Filter.atTop,
+            (L N).Stable (f N x) (ExactContacts.Curvature.TiltLaw.radius (m N) (f N a) (u N)) ε
+'ExactContacts.Curvature.TiltLaw.stable_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.centered_vacuum (b : XuGap.ActualFiniteSU2OverlapU01.Geometry) (P : Bool) (β : ℝ)
+  (z : ℂ) :
+  (ExactContacts.Curvature.vacuumLaw b P).reading β z 1 =
+    Complex.exp (z * (↑(ExactContacts.Curvature.mean P b.n β) - 6 * ↑b.n ^ 4)) *
+      ExactContacts.Curvature.partition P b.n (↑β + z)
+'ExactContacts.Curvature.TiltLaw.centered_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.selected_windows (F : LatticeGap.CouplingFamily) {s : ℕ → ℕ}
+  (a : Filter.Tendsto s Filter.atTop Filter.atTop) {u : ℕ → ℝ} (w : ∀ᶠ (j : ℕ) in Filter.atTop, 0 ≤ u j ∧ u j ≤ 1 / 2)
+  (v : Summable fun j => u j ^ 2) :
+  ∀ᵐ (x : ℝ) ∂MeasureTheory.volume.restrict F.I,
+    ∀ (i : ℕ) (P : Bool) (ε : ℝ),
+      0 < ε →
+        ε ≤ 1 / 2 →
+          ∀ᶠ (j : ℕ) in Filter.atTop,
+            ExactContacts.Curvature.TiltLaw.Physical ((F.tr x).lattice i (s j)) P ((F.tr x).β i (s j))
+              (ExactContacts.Curvature.TiltLaw.width F i (s j) (u j)) ε
+'ExactContacts.Curvature.TiltLaw.selected_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.full_cutoffs (F : LatticeGap.CouplingFamily) :
+  ∀ᵐ (x : ℝ) ∂MeasureTheory.volume.restrict F.I,
+    ∀ (i : ℕ) (P : Bool) (ε : ℝ),
+      0 < ε →
+        ε ≤ 1 / 2 →
+          ∀ᶠ (N : ℕ) in Filter.atTop,
+            ExactContacts.Curvature.TiltLaw.Physical ((F.tr x).lattice i N) P ((F.tr x).β i N)
+              (ExactContacts.Curvature.TiltLaw.width F i N (1 / (↑N + 1))) ε
+'ExactContacts.Curvature.TiltLaw.full_cutoffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.joint_cut (F : LatticeGap.CouplingFamily) (R : ℕ → ℝ) :
+  ∃ s,
+    StrictMono s ∧
+      ∀ (j i : ℕ),
+        i ≤ j →
+          R j ≤ ↑((F.tr F.lo).size i (s j)) ^ 2 * (ExactContacts.Curvature.TiltLaw.width F i (s j) (1 / (↑j + 1)) / 2)
+'ExactContacts.Curvature.TiltLaw.joint_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.wide_disk (F : LatticeGap.CouplingFamily) (R : ℕ → ℝ) :
+  ∃ s,
+    StrictMono s ∧
+      ∀ᵐ (x : ℝ) ∂MeasureTheory.volume.restrict F.I,
+        ∀ (i : ℕ) (P : Bool) (ε : ℝ),
+          0 < ε →
+            ε ≤ 1 / 2 →
+              ∀ᶠ (j : ℕ) in Filter.atTop,
+                ExactContacts.Curvature.TiltLaw.Physical ((F.tr x).lattice i (s j)) P ((F.tr x).β i (s j))
+                  (2 * |R j| / ↑((F.tr x).size i (s j)) ^ 2) ε
+'ExactContacts.Curvature.TiltLaw.wide_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.warm_mean {n : ℕ} [NeZero n] {β C : ℝ} {P : Bool}
+  (l : ExactContacts.Curvature.TiltLaw n P) {h : ℝ} (p : 0 ≤ β) (j : 0 ≤ h) (v : h ≤ β / 4) (c : 0 < C)
+  (w : l.warmCost β C) : β * l.average (β - h) ≤ 4 * Real.log C * ↑n ^ 4
+'ExactContacts.Curvature.TiltLaw.warm_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.anchor_eq {n : ℕ} [NeZero n] {F : XuGap.ActualFiniteSU2OverlapU01.Config n → ℝ}
+  (P : Bool) (β : ℝ) (k : Continuous F) (u : ∀ (U : XuGap.ActualFiniteSU2OverlapU01.Config n), 0 ≤ F U)
+  (a : 0 < ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config n), F U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n) :
+  (ExactContacts.Curvature.TiltLaw.anchored P β F k u a).W β = F
+'ExactContacts.Curvature.TiltLaw.anchor_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.average_cap {n : ℕ} [NeZero n] {β : ℝ} {P : Bool}
+  (l : ExactContacts.Curvature.TiltLaw n P) (p : 0 ≤ β) : l.average β ≤ 12 * ↑n ^ 4
+'ExactContacts.Curvature.TiltLaw.average_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.warm_of_floor {n : ℕ} [NeZero n] {β c : ℝ} {P : Bool}
+  (l : ExactContacts.Curvature.TiltLaw n P) {B : ℝ} (b : 0 < B) (q : 0 < c) (p : 0 ≤ β) (k : β ≤ ↑n ^ 2)
+  (e : ∀ (U : XuGap.ActualFiniteSU2OverlapU01.Config n), l.W β U ≤ B ^ n ^ 4 * ExactContacts.Curvature.bare P β U)
+  (s : ExactContacts.Curvature.scale n β * c ^ n ^ 4 ≤ l.Z β) : l.warmCost β (B * ExactContacts.Curvature.upperCost / c)
+'ExactContacts.Curvature.TiltLaw.warm_of_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.tilted_second {n : ℕ} [NeZero n] {β t : ℝ} {P : Bool}
+  (l : ExactContacts.Curvature.TiltLaw n P) {h ε : ℝ} (g : l.Stable β h ε) (u : |t| ≤ h / 2) :
+  h ^ 2 *
+      ∫ (U : XuGap.ActualFiniteSU2OverlapU01.Config n),
+        l.second β t U * l.W β U ∂XuGap.ActualFiniteSU2OverlapU01.linkMeasure n ≤
+    16 * ε ^ 2 * l.Z β
+'ExactContacts.Curvature.TiltLaw.tilted_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.response_bound {n : ℕ} [NeZero n] {β t : ℝ} {P : Bool}
+  (l : ExactContacts.Curvature.TiltLaw n P) {h ε : ℝ} (g : l.Stable β h ε) (s : 0 ≤ β - h) (u : |t| ≤ h / 2) :
+  h ^ 2 * |l.average (β + t) - l.average β| ≤ 17 * ε ^ 2 * |t|
+'ExactContacts.Curvature.TiltLaw.response_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.slope_response {n : ℕ} [NeZero n] {β t : ℝ} {P : Bool}
+  (l : ExactContacts.Curvature.TiltLaw n P) (s : 0 ≤ β) (v : 0 ≤ β + t) (a : t ≠ 0) :
+  |l.step β t - (6 * ↑n ^ 4 - l.average β)| ≤ |l.average (β + t) - l.average β|
+'ExactContacts.Curvature.TiltLaw.slope_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.ratio_step {β t h ε : ℝ} (b : XuGap.ActualFiniteSU2OverlapU01.Geometry)
+  (g : ∀ (P : Bool), ExactContacts.Curvature.TiltLaw.Physical b P β h ε) (s : 0 ≤ β - h) (u : |t| ≤ h / 2) (a : t ≠ 0) :
+  h ^ 2 * |ExactContacts.Curvature.TiltLaw.logStep b.n β t - logDeriv (LatticeDag.Energy.ratio b.n) β| ≤
+    34 * ε ^ 2 * |t|
+'ExactContacts.Curvature.TiltLaw.ratio_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.ratio_move {β t h ε : ℝ} (b : XuGap.ActualFiniteSU2OverlapU01.Geometry)
+  (g : ∀ (P : Bool), ExactContacts.Curvature.TiltLaw.Physical b P β h ε) (s : 0 ≤ β - h) (u : |t| ≤ h / 2) :
+  h ^ 2 * |logDeriv (LatticeDag.Energy.ratio b.n) (β + t) - logDeriv (LatticeDag.Energy.ratio b.n) β| ≤ 34 * ε ^ 2 * |t|
+'ExactContacts.Curvature.TiltLaw.ratio_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.control (F : LatticeGap.CouplingFamily) {s : ℕ → ℕ}
+  (a : Filter.Tendsto s Filter.atTop Filter.atTop) {u : ℕ → ℝ} (w : ∀ᶠ (j : ℕ) in Filter.atTop, 0 ≤ u j ∧ u j ≤ 1 / 2)
+  (v : Summable fun j => u j ^ 2) :
+  ∀ᵐ (x : ℝ) ∂MeasureTheory.volume.restrict F.I,
+    ∀ (i : ℕ) (ε : ℝ),
+      0 < ε →
+        ∀ᶠ (j : ℕ) in Filter.atTop,
+          ExactContacts.Curvature.TiltLaw.region ((F.tr x).size i (s j)) ((F.tr x).β i (s j))
+            (ExactContacts.Curvature.TiltLaw.inner F i (s j) (u j)) ε
+'ExactContacts.Curvature.TiltLaw.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.energy_window (F : LatticeGap.CouplingFamily) (R : ℕ → ℝ) :
+  ∃ s,
+    StrictMono s ∧
+      ∀ᵐ (x : ℝ) ∂MeasureTheory.volume.restrict F.I,
+        ∀ (i : ℕ) (ε : ℝ),
+          0 < ε →
+            ∀ᶠ (j : ℕ) in Filter.atTop,
+              ExactContacts.Curvature.TiltLaw.region ((F.tr x).size i (s j)) ((F.tr x).β i (s j))
+                (|R j| / ↑((F.tr x).size i (s j)) ^ 4) ε
+'ExactContacts.Curvature.TiltLaw.energy_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.estimates (tr : LatticeGap.Trajectory) (i : ℕ) (s : ℕ → ℕ) {r t : ℕ → ℝ}
+  (p :
+    ∀ (ε : ℝ),
+      0 < ε →
+        ∀ᶠ (j : ℕ) in Filter.atTop, ExactContacts.Curvature.TiltLaw.region (tr.size i (s j)) (tr.β i (s j)) (r j) ε)
+  (w : ∀ᶠ (j : ℕ) in Filter.atTop, t j ≠ 0 ∧ |t j| ≤ r j) :
+  Filter.Tendsto
+      (fun j => ExactContacts.Curvature.TiltLaw.estimate tr i (s j) (t j) - LatticeDag.Energy.energy tr i (s j))
+      Filter.atTop (nhds 0) ∧
+    Filter.Tendsto
+      (fun j => ExactContacts.Curvature.TiltLaw.movedEnergy tr i (s j) (t j) - LatticeDag.Energy.energy tr i (s j))
+      Filter.atTop (nhds 0)
+'ExactContacts.Curvature.TiltLaw.estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.physical_choice (F : LatticeGap.CouplingFamily) (R : ℕ → ℝ) :
+  ∃ s,
+    ∃ (k : StrictMono s),
+      ∀ᵐ (x : ℝ) ∂MeasureTheory.volume.restrict F.I,
+        ∀ (p : ℕ → ℕ) (b : StrictMono p) (t : ℕ → ℕ → ℝ),
+          let tr := (F.tr x).sub p s b k;
+          (∀ (i : ℕ), ∀ᶠ (j : ℕ) in Filter.atTop, t i j ≠ 0 ∧ |t i j| ≤ |R j| / ↑(tr.size i j) ^ 4) →
+            (ExactContacts.Curvature.TiltLaw.sampled tr t ↔ LatticeDag.Energy.Choice tr)
+'ExactContacts.Curvature.TiltLaw.physical_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.pressure_all (F : LatticeGap.CouplingFamily) :
+  ∃ C,
+    0 < C ∧
+      ∀ (i : ℕ),
+        ∀ᶠ (N : ℕ) in Filter.atTop,
+          ∀ x ∈ F.I,
+            ∀ u ≤ 1 / 2,
+              ∀ (t : ℝ),
+                |t| ≤ ExactContacts.Curvature.TiltLaw.inner F i N u →
+                  |Real.log (LatticeDag.Energy.ratio ((F.tr x).size i N) ((F.tr x).β i N + t)) -
+                        Real.log (LatticeDag.Energy.ratio ((F.tr x).size i N) ((F.tr x).β i N))| ≤
+                    C * u ^ 2
+'ExactContacts.Curvature.TiltLaw.pressure_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactContacts.Curvature.TiltLaw.shifted_choice (F : LatticeGap.CouplingFamily) (R : ℕ → ℝ) :
+  ∃ s,
+    ∃ (k : StrictMono s),
+      ∀ᵐ (x : ℝ) ∂MeasureTheory.volume.restrict F.I,
+        ∀ (p : ℕ → ℕ) (b : StrictMono p) (u : LatticeGap.Trajectory),
+          let tr := (F.tr x).sub p s b k;
+          u.lattice = tr.lattice →
+            u.side = tr.side →
+              (∀ (i : ℕ), ∀ᶠ (j : ℕ) in Filter.atTop, |u.β i j - tr.β i j| ≤ |R j| / ↑(tr.size i j) ^ 4) →
+                (LatticeDag.Energy.Choice u ↔ LatticeDag.Energy.Choice tr)
+'ExactContacts.Curvature.TiltLaw.shifted_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
