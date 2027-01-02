@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldOrdinaryOriginalStationarySameLiftRoster432",
+  "sourceSHA256": "96b6b606fcf178f38d457861b669654c953de0fb959c068009a1a563a6949951",
+  "logSHA256": "232e8b18341b35f84952b60c2cd7ac4fcfd01c1cd79c9ffa5f7dd2653e715876",
+  "objectSHA256": "597c77f21db38b02cfb213d44f080a7f8fb2b00dc6a0c77f91bf2e1b1d370296",
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Actual one signed geometry-only same-lift face roster for all periods and cochains, literal padding and swap chain, exact count quadratic and stem cap. No winding or historical tie registration asserted."
+}

@@ -1,0 +1,7 @@
+ActualOldOrdinaryOriginalCompressionRowEnvelope432.lean:27:23: warning: `mul_le_mul_right'` has been deprecated: Use `mul_le_mul_left` instead
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalAFAGRawCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalRowEnvelope432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

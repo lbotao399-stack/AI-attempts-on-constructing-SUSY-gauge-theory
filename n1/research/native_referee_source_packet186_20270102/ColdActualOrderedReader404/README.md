@@ -1,0 +1,1 @@
+Actual native Berezin perfect left pairing for arbitrary finite exterior polynomial, from exact ordered exterior basis, complementary products and nonzero top determinant. Std3 four roots. No interacting law.

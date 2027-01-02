@@ -1,0 +1,1 @@
+True original Pastry tier scalar-free residual coefficient, degree q floor, actual per-anchor Branch.hitE price same roster. H=h/sigma^k gives sigma^k/h under actual coefficient budget. Higher even degree and actual coBooks receipt separate. No volume or comparison.

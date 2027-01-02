@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldOrdinaryOriginalAlignedAdmission432",
+  "sourceSHA256": "479dd1db20e2891f12c093f457dd675e9d80f778cb7891c300e96ae68d574c4b",
+  "logSHA256": "3df3e1095d30bd99b4abc287d98ef3187b6f0ef88607d2512ccb10350445ed9a",
+  "objectSHA256": "2f2587ddb8cafa48299a301bdf26421f8fdabfdc469b229e4375ef94f57dec2f",
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Actual same raw shift/aligned intermediate, root identity and shared weak/read cap from explicit true coarse hU, eta+8d<=epsilon. Does not prove coarse repair fit or Gin."
+}

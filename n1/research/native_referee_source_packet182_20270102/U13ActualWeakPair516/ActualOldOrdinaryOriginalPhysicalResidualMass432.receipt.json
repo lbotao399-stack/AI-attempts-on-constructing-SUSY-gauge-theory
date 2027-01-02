@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldOrdinaryOriginalPhysicalResidualMass432",
+  "sourceSHA256": "3f4242987c5ba4ec60d3b6d332601546239b88f23b0db331f296ea0538c69313",
+  "logSHA256": "555f09ddee09d5c0306f50f21c5ffd0b2a467ac0dccbb27dd996e15aac6ada80",
+  "objectSHA256": "d51e07c8f10ee9111ade8aeafc14534f8e7500556902e133ccd3911ce98c71c9",
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Actual original paired dependent shape and negative grouped physical residual. No numeric bound paid."
+}

@@ -1,0 +1,6 @@
+ActualPortThermalReservoirExact432.lean:12:60: warning: Variable name `hCC'` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Paper.actualPortThermalReservoirExact432' depends on axioms: [propext, Classical.choice, Quot.sound]

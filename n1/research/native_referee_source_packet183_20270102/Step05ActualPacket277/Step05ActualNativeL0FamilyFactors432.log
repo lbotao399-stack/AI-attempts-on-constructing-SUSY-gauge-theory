@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.rawTopNativeT0PowerFamilyCauchy432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeRfinePfineFamilyCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeX0ActualFamilyCap432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

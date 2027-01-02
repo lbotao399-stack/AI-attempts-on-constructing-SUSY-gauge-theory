@@ -1,0 +1,31 @@
+{
+  "module": "ActualOldRetainedPositiveMassPair432",
+  "sourceSHA256": "7d4ab12a7cca417d11a9a5457472ea6e652a621622127af28e76e56fd5d1800d",
+  "logSHA256": "2189241518e095532c998461870168c695c1417eca2d605152ca371caa4279d7",
+  "objectSHA256": "30821bc96027dd76717b49fcf19491dffbe2bfa5badf3fb7507167004dbc98be",
+  "inputObjects": [
+    {
+      "name": "ActualOldRetainedPairedEnergy432.olean",
+      "sha256": "503705dc22743ff921c9903659190c91eb306b8190a28eedd3721e3c220b683e"
+    },
+    {
+      "name": "ActualOldRetainedPairCenteredMass432.olean",
+      "sha256": "0859b53e5916ad2bd2923e6f86fe78f694a406af1010047d18638082e9041628"
+    },
+    {
+      "name": "ActualOldAbstractPartner432.olean",
+      "sha256": "1b9f054e6e930fec7110aea053ca3a392fdec834185404af91d58da849d60ce5"
+    },
+    {
+      "name": "ActualOldRetainedPositiveMassPair432.lean",
+      "sha256": "7d4ab12a7cca417d11a9a5457472ea6e652a621622127af28e76e56fd5d1800d"
+    }
+  ],
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "True original positive-mass signed partner \u03c3 charge star f and exact centered pair equals m Gram(K_m star f) times original vacuum, actual gauge admission. No integrated explicit beta_N bound."
+}

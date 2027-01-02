@@ -1,0 +1,19 @@
+{
+  "module": "ActualOldRetainedRunningScalar432",
+  "sourceSHA256": "7e8c897f4abdb4fa08a5c59f3344d659795cc43eab30fdcdfaadfacde1c116db",
+  "logSHA256": "c16c717dc2b4ddbb2d99fd5cbb440c1254989793bf2f4d64c8bb07d984c76c75",
+  "objectSHA256": "71eb3948439fceee04e0fe1cb5d0d8ca0cac7cded451e675074c4b5fe9ba6344",
+  "inputObjects": [
+    {
+      "name": "ActualOldRetainedRunningScalar432.lean",
+      "sha256": "7e8c897f4abdb4fa08a5c59f3344d659795cc43eab30fdcdfaadfacde1c116db"
+    }
+  ],
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Conditional exact scalar principal amplitude recurrence and literal log running product with one global E and actual spacing cancellation, not full two-sign vector estimate or physical source."
+}

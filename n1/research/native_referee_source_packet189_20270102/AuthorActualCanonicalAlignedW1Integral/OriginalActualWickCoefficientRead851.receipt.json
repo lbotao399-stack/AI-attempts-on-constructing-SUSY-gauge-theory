@@ -1,0 +1,16 @@
+{
+  "directImportObjects": {
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+    "OriginalActualExteriorCoefficientRead851": "b2debb829f5905d9865966d664d2023dfea5bb3e49b2fdd937a63ad1380f96d5",
+    "OriginalActualWickLiteralPathExpansion851": "80698801fdb30a4f07b15c9cc27f87909008e985d1b2616f1a25a1f5d82bd6a4",
+    "OriginalActualWickPathPayload851": "6aa224113839990a3db285a5de9a6510d0105c674cdf2b31ad979feed6411916",
+    "OriginalActualWickUniqueness851": "8880d5c7de8e6657637215af0627bbba5e008b8564e22aac54e99d60a3c0a5d3"
+  },
+  "exit": 0,
+  "logSHA256": "b04732ac91c3ca1d3c60768ca804db39fad273fe7905a6dfb29b3d4226b81376",
+  "module": "OriginalActualWickCoefficientRead851",
+  "objectSHA256": "86e8137b83df9db6b0fe1b77fbf0609691f4c8b5ca40d7194e0b408107d1448e",
+  "planSHA256": "acf16dc116df3e7c51caa5c6c9ed743863207e1fb904beee23ce750424e5bfd9",
+  "sourceSHA256": "01c3fdb92c4405c30dc093e384e955e1b3ed88f2b0eec89c61940b75d6f8c0d3",
+  "wallSeconds": 7.310378020003554
+}

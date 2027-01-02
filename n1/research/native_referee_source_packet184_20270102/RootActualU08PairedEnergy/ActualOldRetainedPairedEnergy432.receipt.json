@@ -1,0 +1,31 @@
+{
+  "module": "ActualOldRetainedPairedEnergy432",
+  "sourceSHA256": "1237f277a21a2382aa7d3a5aa972fa299f2d02728b9bb0706e02f87724247423",
+  "logSHA256": "c15fd4f081d9434805ddb4edc6761f5cce01169e1d64570c0cdf5f18f55d5086",
+  "objectSHA256": "503705dc22743ff921c9903659190c91eb306b8190a28eedd3721e3c220b683e",
+  "inputObjects": [
+    {
+      "name": "ActualOldRetainedCenteredEnergy432.olean",
+      "sha256": "24b28252644bed7c38b6e56c2ec91ebe28ffa067590dde96709fba4f25faf753"
+    },
+    {
+      "name": "ActualOldRetainedPairMassOriginZero432.olean",
+      "sha256": "09513bb28f521bcb4c6e324953406ea25c12d24b6e176c8aa721702a80073854"
+    },
+    {
+      "name": "ActualOldAbstractChiralEnergyKernel432.olean",
+      "sha256": "251802d3d796de33f6fe890f18b5a1b4b61c1295295012653a371928a218a330"
+    },
+    {
+      "name": "ActualOldRetainedPairedEnergy432.lean",
+      "sha256": "1237f277a21a2382aa7d3a5aa972fa299f2d02728b9bb0706e02f87724247423"
+    }
+  ],
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Actual original positive-mass gamma relation and chiral contraction f K g = m f K* K g on true gauge admission; no normalized bound."
+}

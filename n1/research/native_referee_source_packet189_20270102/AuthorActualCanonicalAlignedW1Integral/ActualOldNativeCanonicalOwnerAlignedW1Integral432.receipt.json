@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAlignedScheduledWickObserver432": "18527398dbbb54fb71c8adc864dcbdc503f5435e6bc4cff6b1658b0839fb174e",
+    "ActualOldNativeCanonicalOwnerComplexRatioAllLabelsIntegral432": "18dd0a51adc4ead1d3d01515b43b95848ab04f368e640c7e681bf92fdd42b2c9"
+  },
+  "exit": 0,
+  "logSHA256": "7563497be99898561442643826f6ffb4f88d4e1909a51aa0c1afc26ef39ab779",
+  "module": "ActualOldNativeCanonicalOwnerAlignedW1Integral432",
+  "objectSHA256": "4ce20e962d1257c867b0f6dad662b83a80b2add2ba257441f2a21cfa003dd0ff",
+  "planSHA256": "0b8d2b46debcfbd3d67e75112b7742677f4830258a9464b4be0b499fa3038f90",
+  "sourceSHA256": "835daaa099e3a3dcc21fb628d75c909b499e2dc86578c9a78c635e21d7bfb087",
+  "wallSeconds": 10.904272175001097
+}

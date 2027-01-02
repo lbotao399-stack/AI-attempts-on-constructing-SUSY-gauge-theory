@@ -1,0 +1,7 @@
+'B7ActualOldOriginalObsGauge.actualOldRetainedPartnerRow432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actualOldRetainedPhysicalPairNonneg432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actualOldRetainedOriginSlopeNonneg432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

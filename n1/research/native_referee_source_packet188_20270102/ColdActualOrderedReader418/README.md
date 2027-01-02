@@ -1,0 +1,1 @@
+Actual original Dough Flour univ restricts Wheat to even-degree subsets, hence degree-two floor for every nonempty nonzero crumb and H^-2 local coefficient price. No actual coBooks delivered or fitted difference.

@@ -1,0 +1,23 @@
+b1-resume/ActualOldNativeDetActualSelectedRareAllDepthCover432.lean:59:8: warning: Variable name `W0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+b1-resume/ActualOldNativeDetActualSelectedRareAllDepthCover432.lean:60:8: warning: Variable name `δW` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+b1-resume/ActualOldNativeDetActualSelectedRareAllDepthCover432.lean:62:8: warning: Variable name `δC` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+b1-resume/ActualOldNativeDetActualSelectedRareAllDepthCover432.lean:63:8: warning: Variable name `J0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Step17Source.Occupied.Marked.actualOldNativeDetActualSelectedRareAllDepthCover432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

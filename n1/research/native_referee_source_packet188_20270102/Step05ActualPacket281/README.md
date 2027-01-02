@@ -1,0 +1,2 @@
+B1 independent peer ACCEPT all eight strict native Lean4.32 trust0 sources, named standard3.
+Actual complete original physical P2 F/E/noise matrix all expanding row entries Cauchy and true full gauge completion L0 entries Cauchy, same actual registered selected flat center/member/parent. Actual one-period weighted P2 and exact original cross-period successful normalized predictor from complete physical ordered pair and line roster. No fitted matrix, whole inverse or Compared claim.

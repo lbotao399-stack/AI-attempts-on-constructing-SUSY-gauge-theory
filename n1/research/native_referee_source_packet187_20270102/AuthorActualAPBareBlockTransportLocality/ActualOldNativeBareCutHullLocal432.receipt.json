@@ -1,0 +1,14 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeBareCutWilsonRange432": "7ee881e2f726828fee088154ede423d5548b0b335eab1022157e004085edaa54",
+    "Mathlib.Data.ZMod.ValMinAbs": "071f3ebbe7fd71d0e19463868eea0d4b8f287b17788d22418c419aacfe9d857f"
+  },
+  "exit": 0,
+  "logSHA256": "9e715a10c32bd7cfae3100bc47703c60f216f890c8396f404bfb8ed55a9ad829",
+  "module": "ActualOldNativeBareCutHullLocal432",
+  "objectSHA256": "495a0f883a886153f001eb4c34c59a8565c7a8f5187bd168cceb5836e96c2a54",
+  "planSHA256": "d21e470d34fc17f7bbe564045f544c3d0f7f44da09b23265c284c30157bbc6db",
+  "sourceSHA256": "a983a1f0997498e0f12ca36925b49b6b8a046ef0cfdfc242b133b5e81e888b0f",
+  "wallSeconds": 12.537160906998906
+}

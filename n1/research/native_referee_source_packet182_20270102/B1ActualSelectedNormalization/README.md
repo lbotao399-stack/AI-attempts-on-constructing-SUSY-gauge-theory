@@ -1,0 +1,1 @@
+Selected from frozen B1 packet193: exact actual canonical radius and final physical normalization integral with the original hPart internally derived. Both native strict scope peer accepted, actual weighted floors and row/column caps explicit.

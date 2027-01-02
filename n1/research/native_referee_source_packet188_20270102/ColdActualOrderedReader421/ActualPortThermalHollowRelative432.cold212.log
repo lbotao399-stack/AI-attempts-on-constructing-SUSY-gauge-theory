@@ -1,0 +1,9 @@
+ActualPortThermalHollowRelative432.lean:18:10: warning: Variable name `hδ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortThermalHollowRelative432.lean:57:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Paper.actualPortThermalHollowRelative432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+Exact native original Additive path edit/chain signed swap occurrence telescope, stems and signs literal, count equals chainSwaps. Same-lift/winding/tie registration separate. Strict native and independent B7 peer; no score claim.

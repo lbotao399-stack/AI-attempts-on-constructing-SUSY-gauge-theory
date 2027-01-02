@@ -1,0 +1,1 @@
+Literal native empty path bank for original bare initial key1/key2 Empty, exact reserve/endpoint and zero positive mass. Not a model of later generated Gin. Strict native and independent B7 peer; no score claim.

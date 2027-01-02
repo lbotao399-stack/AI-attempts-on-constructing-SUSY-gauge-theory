@@ -1,0 +1,7 @@
+ActualOldRetainedMassInsertionSum432.lean:27:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'B7ActualOldOriginalObsGauge.actual_four_source_sum432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actual_ordered_two_mass_fourInsertion432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,13 @@
+{
+  "module": "ActualOldOrdinaryOriginalStageSmallBudget432",
+  "sourceSHA256": "01133ab310f6cad93a88e081d8350266a4a801649896081a9d0b8c46a1f784c7",
+  "logSHA256": "29ca629112f404f578913057d5704a92b54ecd726537925030fec2ba1b5f8157",
+  "objectSHA256": "598bf80375940408c5c6ed184d75b6cd846b60cebc7cdff362ced099fd3f6d4c",
+  "exit": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Actual original complete product tree linear budget, same stationary B and Stokes price, finite positive threshold before field and period."
+}

@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.ActualOldNativeFixedCountableShape432.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualOldNativeFixedCountableShape432.series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeHeldFixedShapePath432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

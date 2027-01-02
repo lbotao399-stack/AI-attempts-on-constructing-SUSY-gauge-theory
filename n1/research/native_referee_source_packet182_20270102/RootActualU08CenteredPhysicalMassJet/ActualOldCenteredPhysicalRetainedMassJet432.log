@@ -1,0 +1,9 @@
+'B7ActualOldOriginalObsGauge.actualOldCenteredPhysicalMassJet432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actualOldCenteredPhysicalMassAtZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actualOldCenteredPhysicalMassScaledJet432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

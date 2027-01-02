@@ -1,0 +1,1 @@
+Literal before-period joint admission at same original stationary s and exact v/r curve equalities. Same selected R,Cd, true actual DQ price, all actual 12 Taylor/noise scalar guards and strong H200/support threshold from literal radius. One actual chosen cutoff, no independent physical numerical callback. Strict trust0.

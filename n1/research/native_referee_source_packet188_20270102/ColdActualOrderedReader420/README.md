@@ -1,0 +1,1 @@
+True original local full log cube lands owner count≤16(2+1)^4 via literal source room_span and distance_addr_iff. Actual original Ave.Tower welter declaration prefix, literal support brigade and degree fare shelf H. Full original Tower not imported; exact native Token home will consume these. No arbitrary period or source fit.

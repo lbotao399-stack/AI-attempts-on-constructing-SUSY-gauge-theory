@@ -1,0 +1,7 @@
+'B7ActualOldOriginalObsGauge.actualOldChargeNegLeft432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B7ActualOldOriginalObsGauge.actualOldRetainedPartnerChiral432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'B7ActualOldOriginalObsGauge.actualOldRetainedPositiveMassPair432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

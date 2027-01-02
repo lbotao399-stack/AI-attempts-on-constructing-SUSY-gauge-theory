@@ -1,0 +1,9 @@
+ActualPortAuxWholeContactSupport432.lean:39:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortPhysicalScalarPast432`:
+  [LinearOrder (n ⊕ n)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (n ⊕ n)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Paper.actualPortTargetPastSupported432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortAuxWholeContactPast432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortPhysicalScalarPast432' depends on axioms: [propext, Classical.choice, Quot.sound]

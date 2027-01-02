@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeLiteralStationaryOwnerNumericalAt432": "63260f871c52eba0efe1d48397d1ed233bbb4d875e8332572e010e2ad395fb7e"
+  },
+  "exit": 0,
+  "logSHA256": "e649658baec62c8203c2974280072a389b541e11eb16c7bc173a5b88ef60b04f",
+  "module": "ActualOldNativeLiteralOwnerScalarPrices432",
+  "objectSHA256": "ff4e7ee3a34e2d9652b4f0494d402e273ae30ed03e7c45fe71111ab196e9e56f",
+  "sourceSHA256": "3c0a8f345d59c5881f1bc66c0b9ccb0ed28e011d045e131900905b7a2c966e51",
+  "wallSeconds": 39.1642956900032
+}

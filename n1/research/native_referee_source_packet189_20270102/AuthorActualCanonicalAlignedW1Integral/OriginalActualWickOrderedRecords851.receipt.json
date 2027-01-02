@@ -1,0 +1,16 @@
+{
+  "directImportObjects": {
+    "Mathlib.Analysis.Complex.Basic": "dfa9a3a478830714fb3105c2c4d3007720cebf25ec85bf8c29c3e71d8bb0aba5",
+    "Mathlib.LinearAlgebra.CliffordAlgebra.Contraction": "9a6facc2af64c36f2c022fd689053f921383c408330d2f307150e3a62837841b",
+    "Mathlib.LinearAlgebra.Finsupp.LinearCombination": "47a9c86b29f5a22de9e05aea94c740d1463a9e96075edd61ac9f65509c6ca78b",
+    "Mathlib.Tactic.Abel": "b7c76163442c9c42272b3b0d4de1e7e80e98da925b8226315a69befbbf295240",
+    "Mathlib.Tactic.Ring": "cc12dfa66db7ef6ae4cd2d7a4e035ddffaca827168243f728812776b77836eb4"
+  },
+  "exit": 0,
+  "logSHA256": "8e0fffde32b4dbd0834279d6f488f8068860657e075296f8994a68c4efb384aa",
+  "module": "OriginalActualWickOrderedRecords851",
+  "objectSHA256": "a94883948693502ecc2ddf0f30b71a63a30b7f6aecf2b128b2c4db2828b92156",
+  "planSHA256": "acf16dc116df3e7c51caa5c6c9ed743863207e1fb904beee23ce750424e5bfd9",
+  "sourceSHA256": "082079f057b0ed0e1b5d0aa033b01791d82ccadcc21f37e9ec23beeec5abaab5",
+  "wallSeconds": 8.951135070004966
+}

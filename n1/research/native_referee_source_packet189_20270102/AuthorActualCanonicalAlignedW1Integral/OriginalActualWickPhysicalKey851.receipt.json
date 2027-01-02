@@ -1,0 +1,13 @@
+{
+  "directImportObjects": {
+    "Mathlib.Tactic": "55ee2345729e8a4d379de3bce14ea18b14fbfdc259cf2653fadf4bf3a46876d8",
+    "OriginalActualWickGeneratedBase851": "80051beb1d05e2242912a8f9ed8646f7bbf3967d258b576fa2c57db3ad25b4da"
+  },
+  "exit": 0,
+  "logSHA256": "3b94fe8a95d2fd29d5d23d2a6aab200b6d96871fd351abc67ead1f92a4908e40",
+  "module": "OriginalActualWickPhysicalKey851",
+  "objectSHA256": "a700637095671ba4fb2cb915664c96b063fb43e01f646421422b491f1362768e",
+  "planSHA256": "acf16dc116df3e7c51caa5c6c9ed743863207e1fb904beee23ce750424e5bfd9",
+  "sourceSHA256": "2c77a6cd7811fecd81f2e82b4aae4a3c3cd59f126afa392e2ad5a2dd76faf8f2",
+  "wallSeconds": 5.102321837010095
+}
