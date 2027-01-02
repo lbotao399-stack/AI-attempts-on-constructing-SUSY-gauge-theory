@@ -46,6 +46,9 @@ $786456C/N$ for $N\ge786456$ and the preceding logarithmic threshold.
 physical columns with polynomial row sums to a single massive-to-massless
 partition ratio at polynomial inverse mass. That ratio and the matching
 of the retained term under the flow remain open.
+[MassBounds.md](MassBounds.md) proves equivalence of that ratio bound,
+a uniform bound for all integrated mass coefficients, and a zero-free
+complex disk of inverse-polynomial radius on the same gauge law.
 [MinorLimit.lean](MinorLimit.lean) combines the zero-additive-mass
 heat replacement with the trace comparison under the same bounds.
 The normalized error then decays faster than every fixed inverse power

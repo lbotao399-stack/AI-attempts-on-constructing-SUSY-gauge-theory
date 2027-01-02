@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -62,7 +62,20 @@ AUDIT = {
        perturbed_column heat_pair_continuous heat_perturbed_integrable heat_integrable
        weighted_factor_nonneg heat_column_bound minor_quotient_bound base_vacuum
        heat_moment_error heat_vacuum_error heat_quotient heat_rate heat_uniform
-       heat_joint_limit""",
+       heat_joint_limit mass_spectrum_norm mass_spectrum mass_norm_mono mass_re_mono
+       mass_polynomial_spectrum mass_degree mass_factor_eq mass_factor mass_polynomial
+       mass_polynomial_regular mass_coeff_nonneg mass_coeff_integrable massPoly_eval
+       massPoly_nonneg massPoly_norm massCoeff_nonneg massCoeff_integrable
+       mass_partition_expansion mass_partition_zero massCoeff_sum pfaffian_real_scale
+       mass_additive_source mass_additive additive_mass additive_mass_pos
+       additive_mass_nonneg additive_mass_compare mass_coeff_of_sum mass_sum_of_coeff
+       mass_coeff_of_ratio mass_ratio_of_coeff inverse_power_mass mass_growth_iff
+       massVacuum_degree massVacuum_nonneg massVacuum_eval massVacuum_integral
+       mass_tail_bound mass_real_part_lower mass_real_part_pos mass_zero_free_closed
+       mass_zero_free mass_disk_norm mass_disk_abs mass_disk_bound mass_ratio_of_disk
+       mass_ratio_of_power_disk mass_disk_of_ratio mass_disk_iff massPoly_eval_complex
+       gluino_source_complex massVacuum_complex additive_vacuum massVacuum_source
+       massVacuum_disk_of_residual heat_limit_of_residual""",
     "Paper.ConnectedCutoff": """remove_one telescope bound retuned finite vacuum_ne
        collar_closed collar_nhds restrict_weight restrict_mark compare plateau_exists
        no_flat_positive hard_finite compare_retuned column_tame compare_words
