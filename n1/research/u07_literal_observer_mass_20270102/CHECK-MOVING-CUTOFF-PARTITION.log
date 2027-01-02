@@ -1,0 +1,4 @@
+PASS 3239 exact cyclic partitions; 173879 own-site assignments, axis overlap max=3
+PASS 9717 four-axis exact pair-cutoff square bounds, observed support max=29≤81
+PASS exact Z⁴ shell count and 20 rational row/second-moment partial sums; propagation exponential majorant
+Scope: deterministic original physical cutoff geometry; no gauge probability or native replay.
