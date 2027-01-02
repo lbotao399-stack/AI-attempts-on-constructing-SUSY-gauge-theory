@@ -1,0 +1,9 @@
+[
+  {
+    "module": "Step05ActualOriginalCanonicalColorRecord432",
+    "sourceSHA256": "b50d4f112c1ed4e18554c46df9b9d2e6afd73f80052c4e1f5d12d8871de23c79",
+    "logSHA256": "6d766d5349f366f983c165ebc0226e843692986a0cc06f3b60ec716b738f1efd",
+    "objectSHA256": "e0403c9c3aa8d8ed81731c3eb792ebd9991237777bf3925e027cfe8bf25782c6",
+    "toolchain": "Lean 4.32.0 trust0"
+  }
+]

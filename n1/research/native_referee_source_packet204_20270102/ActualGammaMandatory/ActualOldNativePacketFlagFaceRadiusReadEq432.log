@@ -1,0 +1,21 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativePacketFlagFaceRadiusReadEq432.lean:24:0: warning: Definition `actualOldNativePacketIncomingFlagReadEq432` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativePacketFlagFaceRadiusReadEq432.lean:29:0: warning: Definition `actualOldNativePacketRegisteredFaceReadEq432` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativePacketFlagFaceRadiusReadEq432.lean:34:0: warning: Definition `actualOldNativePacketSelectorReadEq432` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'Step17Source.Occupied.Marked.actualOldNativePacketIncomingFlagReadEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativePacketRegisteredFaceReadEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativePacketSelectorReadEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativePacketHeldProfileRadiusReadEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
