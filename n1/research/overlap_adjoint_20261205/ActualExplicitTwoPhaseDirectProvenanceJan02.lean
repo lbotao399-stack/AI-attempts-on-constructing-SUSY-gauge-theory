@@ -35,6 +35,8 @@ import ActualCorrectedUniformLabelMajorantJan02
 import ActualCorrectedStaticPriceIsoJan02
 import ActualCorrectedScoreFixedCapsJan02
 import ActualExplicitTraceNestedMarginalJan02
+import ActualExplicitSelectedComparisonPartitionJan02
+import ActualExplicitSelectedOutputCoefficientPartitionJan02
 import ActualExplicitRHSPhysicalRepairCapJan02
 import ActualNativeDirectGeneratedOwnerNumericsFromEnergyJan02
 import ActualNativeAnnularAffineExtensionJan02
@@ -13395,6 +13397,46 @@ theorem actualExplicitMasterPostQueryProjectedJan02(anchor:Key)(σ:Signature)
     ((GlobalTable p).keyCoarse k) C.gaugeStep.L (fromNativeSite x)
     (actualExplicitMasterPostQueryReadInCompleteJan02 p k hp hNames x hx)
   simpa using h
+
+/-- Every raw comparison slot of the true selected regional
+word, including a slot deleted by the internal CAR, belongs
+to the original regional key's full projected support. -/
+theorem actualExplicitMasterComparisonRawProjectedJan02(p:GB)
+    (hp:(GlobalTable p).table.admissible)(hNames:Function.Injective regionNames)
+    (j:Region×ActualOldPricedNumberedWord432 (Slot N.val) Read Unit)
+    (hj:j∈(actualOldPickedRegionReadWordAt432 () regionsM (gj p)).picked)
+    (x:SignedSlot (Slot N.val))(hx:x∈j.2.raw):
+    nativeCenteredParent (m:=M.val) C.gaugeStep.L (actualOldComparisonUnderlyingCoord432 x).1∈
+      projectedDecoratedSupport N M C.gaugeStep.L C.cutF
+        (actualOldGlobalOwnerDecoratedGraphRead432 sites r mult Kset O C.cutF
+          (GlobalTable p).table.decorated (globalRegionKey j.1)):=by
+  let k:=globalRegionKey j.1
+  let hv:=actualExplicitMasterGlobalBranchValidJan02 p hp
+  have hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
+    have ha:=hp
+    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at ha
+    split at ha
+    · exact ha.2
+    · exact False.elim ha
+  have hslot:(.fineSite (actualOldComparisonUnderlyingCoord432 x).1:Read)∈
+      actualExplicitMasterTraceComparisonRawReadsJan02 (actualExplicitGlobalOwnerTraceJan02 p k):=by
+    unfold actualExplicitMasterTraceComparisonRawReadsJan02
+    rw [actualExplicitMasterTracePickedListJan02 p k]
+    exact List.mem_flatMap.mpr ⟨j,List.mem_filter.mpr ⟨hj,by simp [k]⟩,
+      List.mem_map.mpr ⟨x,hx,rfl⟩⟩
+  have hread:(.fineSite (actualOldComparisonUnderlyingCoord432 x).1:Read)∈
+      (GlobalTable p).keyRead k:=by
+    rw [actualExplicitMasterTraceCompleteReadEqJan02 p k hv hm hNames]
+    unfold actualExplicitMasterTraceCompleteReadJan02
+    simp [hslot]
+  rw [actualExplicitReboundReadExactJan02 DMn SLMn mult sites r Kset O C.cutF globalOrder
+    (GlobalTable p) hp,actualOldOrdinaryProjectedGraphAdapter_support432,
+    (GlobalTable p).decoratedExact hp k]
+  exact ordinaryProjectedFineReadMem C.gaugeStep.L _
+    (actualOldComparisonUnderlyingCoord432 x).1
+    (actualOldOrdinaryDecorateOwnerFineSite432
+      ((GlobalTable p).keyBase k) ((GlobalTable p).keyRead k) ((GlobalTable p).keyRaw k)
+      ((GlobalTable p).keyCoarse k) (actualOldComparisonUnderlyingCoord432 x).1 hread)
 
 /-- Original selected OPEN output target is a literal coarse
 site read of that input's actual owner. No nonzero coefficient

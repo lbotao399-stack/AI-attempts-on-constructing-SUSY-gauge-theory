@@ -74,3 +74,13 @@ full original normalized density, not on a different law. Its
 integrability input is the actual product times that same full density;
 the separate exact global signed selected identity above identifies
 the literal whole coefficient with that product.
+
+The actual selected raw comparison incidence is now bound from the
+literal indexed picked word itself to projected owner support
+(`actualExplicitMasterComparisonRawProjectedJan02`), including letters
+deleted by half-CAR. The explicit output/selected comparison
+coefficient partition source uses the original canonical word and
+actual original record coverage: every output basis of a comparison
+symbol consists only of original raw letters, so disjoint component
+support implies the unique coefficient allocation even when the
+regional symbol is a sum of many monomials.
