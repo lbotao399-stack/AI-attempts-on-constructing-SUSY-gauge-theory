@@ -69,5 +69,42 @@ theorem actualRegionalScalarNoHitZeroJan02(i k:PS)(p:RP.Path i k)
     B keepR keepJ cutF 1 a gaugeHs σ _ _ p.2.2
     (fun b hb=>hread b (List.mem_append.mpr (Or.inl hb)))
 
+/-- The fixed original R/J parent and both endpoint query shadows
+do not evaluate F/Vstar. The scalar coefficients themselves
+generally differ on different charts; only this structural
+membership is transported. The parent path type is independent
+of the numerical fields by its explicit dependent constructors. -/
+theorem actualRegionalScalarStructuralQueriesFieldIndependentJan02
+    (F' Vstar':Paper.GaugeField N)(i k:PS)(p:RP.Path i k):
+    actualIntrinsicRegionalScalarStoredQueriesJan02 regionCutF B keepR keepJ a gaugeHs σ
+      s cutF cutC F Vstar regionOf i k p=
+    actualIntrinsicRegionalScalarStoredQueriesJan02 regionCutF B keepR keepJ a gaugeHs σ
+      s cutF cutC F' Vstar' regionOf i k p:=by
+  rcases p with ⟨j,u,v⟩
+  cases v <;> rfl
+
+theorem actualRegionalScalarStructuralHitFieldIndependentJan02
+    (F' Vstar':Paper.GaugeField N)(i k:PS)(p:RP.Path i k):
+    actualRegionalScalarStructuralHitJan02 regionCutF B keepR keepJ a gaugeHs σ
+      s cutF cutC F Vstar regionOf i k p↔
+    actualRegionalScalarStructuralHitJan02 regionCutF B keepR keepJ a gaugeHs σ
+      s cutF cutC F' Vstar' regionOf i k p:=by
+  unfold actualRegionalScalarStructuralHitJan02
+  rw [actualRegionalScalarStructuralQueriesFieldIndependentJan02 regionCutF B keepR keepJ a gaugeHs σ
+    s cutF cutC F Vstar regionOf F' Vstar' i k p]
+
+/-- No-hit at the structural master implies actual exact zero
+at the physical local numerical chart. No assumption that the
+master's inert field values equal the numerical chart. -/
+theorem actualRegionalScalarMasterNoHitActualZeroJan02
+    (F' Vstar':Paper.GaugeField N)(i k:PS)(p:RP.Path i k)
+    (h:¬actualRegionalScalarStructuralHitJan02 regionCutF B keepR keepJ a gaugeHs σ
+      s cutF cutC F Vstar regionOf i k p):
+    (regionalClosedScalarBank B keepR keepJ a gaugeHs σ s cutF cutC F' Vstar' regionOf).coef i k p=0:=
+  actualRegionalScalarNoHitZeroJan02 regionCutF B keepR keepJ a gaugeHs σ
+    s cutF cutC F' Vstar' regionOf i k p
+    (fun h'=>h ((actualRegionalScalarStructuralHitFieldIndependentJan02 regionCutF B keepR keepJ a gaugeHs σ
+      s cutF cutC F Vstar regionOf F' Vstar' i k p).mpr h'))
+
 end
 end Step17Source.Occupied.Marked
