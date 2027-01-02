@@ -7,14 +7,14 @@ open ConnectedCutoff YM Filter MeasureTheory
 open scoped Topology
 noncomputable section
 
-theorem starRatio_matched (D : RG.Clip) {w : SU2 → ℝ} (hw : IsCutoff w) :
-    ∃ d C : ℝ, 0 < C ∧ ∀ᶠ x : ℝ in atTop, ∀ b : ℝ, x/2 ≤ b → b ≤ 2*x →
+theorem starRatio_matched_at_shift (D : RG.Clip) {w : SU2 → ℝ} (hw : IsCutoff w) {d : ℝ} (hd : matchedShift w d) :
+    ∃ C : ℝ, 0 < C ∧ ∀ᶠ x : ℝ in atTop, ∀ b : ℝ, x/2 ≤ b → b ≤ 2*x →
       ∀ {N : ℕ+} (y : Lattice N) (U : GaugeField (N*2)),
       |starRatio (b-d) w y U -
         starRatio 0 (actionCutoff (scaleRadius x) b (flowAction D)) y U| ≤
         C * (x * scaleRadius x ^ 6) := by
-  obtain ⟨d,A,hA,h⟩ := core_match D hw
-  refine ⟨d,12*A,by positivity,?_⟩
+  obtain ⟨A,hA,h⟩ := core_match_at_shift D hw hd
+  refine ⟨12*A,by positivity,?_⟩
   filter_upwards [h] with x hx
   intro b h₁ h₂ N y U
   obtain ⟨hp,he⟩ := hx.2 b h₁ h₂
@@ -29,6 +29,15 @@ theorem starRatio_matched (D : RG.Clip) {w : SU2 → ℝ} (hw : IsCutoff w) :
   refine (mul_le_mul_of_nonneg_left (mul_le_mul_of_nonneg_left he
     (by norm_num : (0:ℝ) ≤ 2)) (by norm_num : (0:ℝ) ≤ 6)).trans_eq ?_
   ring
+
+theorem starRatio_matched (D : RG.Clip) {w : SU2 → ℝ} (hw : IsCutoff w) :
+    ∃ d C : ℝ, 0 < C ∧ ∀ᶠ x : ℝ in atTop, ∀ b : ℝ, x/2 ≤ b → b ≤ 2*x →
+      ∀ {N : ℕ+} (y : Lattice N) (U : GaugeField (N*2)),
+      |starRatio (b-d) w y U -
+        starRatio 0 (actionCutoff (scaleRadius x) b (flowAction D)) y U| ≤
+        C * (x * scaleRadius x ^ 6) := by
+  obtain ⟨d,hd⟩ := core_log_shift hw
+  exact ⟨d,starRatio_matched_at_shift D hw hd⟩
 
 theorem starRatio_summable (D : RG.Clip) {w : SU2 → ℝ} (hw : IsCutoff w) :
     ∃ d : ℝ, ∀ {x b : ℕ → ℝ} {c : ℝ}, 0 < c →

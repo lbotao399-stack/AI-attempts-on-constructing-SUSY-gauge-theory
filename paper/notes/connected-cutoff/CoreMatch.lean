@@ -7,18 +7,22 @@ open ConnectedCutoff YM Filter MeasureTheory
 open scoped Topology Matrix.Norms.L2Operator
 noncomputable section
 
-theorem core_match (D : RG.Clip) {w : SU2 → ℝ} (hw : IsCutoff w) :
-    ∃ d A : ℝ, 0 < A ∧ ∀ᶠ x : ℝ in atTop, 0 < scaleRadius x ∧
+def matchedShift (w : SU2 → ℝ) (d : ℝ) : Prop :=
+  ∃ C δ : ℝ, 0 ≤ C ∧ 0 < δ ∧ ∀ g : SU2, size g ^ 2 < δ →
+    0 < w g ∧ |Real.log (w g) - Real.log (w 1) + d/2 * size g ^ 2| ≤ C * size g ^ 4
+
+theorem core_match_at_shift (D : RG.Clip) {w : SU2 → ℝ} (hw : IsCutoff w) {d : ℝ} (hd : matchedShift w d) :
+    ∃ A : ℝ, 0 < A ∧ ∀ᶠ x : ℝ in atTop, 0 < scaleRadius x ∧
       ∀ b : ℝ, x/2 ≤ b → b ≤ 2*x →
         (0 < ∫ g, coreSmooth (b-d) w g ^ 6 ∂haar) ∧
         faceSixthNorm (fun g => |coreSmooth (b-d) w g -
           hiddenWeight 0 (actionCutoff (scaleRadius x) b (flowAction D)) g|) ≤
           A * (x * scaleRadius x ^ 6) * faceSixthNorm (coreSmooth (b-d) w) := by
-  obtain ⟨d,C,δ,hC,hδ,ht⟩ := core_log_shift hw
+  obtain ⟨C,δ,hC,hδ,ht⟩ := hd
   obtain ⟨M,hM,ho⟩ := core_outside hw
   obtain ⟨B,hB,hm⟩ := core_haar_quartic hw
   let K := 3 * |1-D.direct| / 16 + C
-  refine ⟨d,2*K+1,by unfold K; positivity,?_⟩
+  refine ⟨2*K+1,by unfold K; positivity,?_⟩
   filter_upwards [core_scale_ready d K hδ,core_tail_shifted M hB] with x h htail
   obtain ⟨hx,hr,hs,hδ',hK,hb⟩ := h
   refine ⟨hr,fun b h₁ h₂ => ?_⟩
@@ -43,6 +47,16 @@ theorem core_match (D : RG.Clip) {w : SU2 → ℝ} (hw : IsCutoff w) :
   · simp only [hiddenWeight,actionCutoff,if_neg hg,mul_zero,sub_zero]
     exact (ho _ _ (by linarith only [hl,hx]) hr.le g (lt_of_not_ge hg)).trans
       (le_add_of_nonneg_left (by positivity))
+
+theorem core_match (D : RG.Clip) {w : SU2 → ℝ} (hw : IsCutoff w) :
+    ∃ d A : ℝ, 0 < A ∧ ∀ᶠ x : ℝ in atTop, 0 < scaleRadius x ∧
+      ∀ b : ℝ, x/2 ≤ b → b ≤ 2*x →
+        (0 < ∫ g, coreSmooth (b-d) w g ^ 6 ∂haar) ∧
+        faceSixthNorm (fun g => |coreSmooth (b-d) w g -
+          hiddenWeight 0 (actionCutoff (scaleRadius x) b (flowAction D)) g|) ≤
+          A * (x * scaleRadius x ^ 6) * faceSixthNorm (coreSmooth (b-d) w) := by
+  obtain ⟨d,hd⟩ := core_log_shift hw
+  exact ⟨d,core_match_at_shift D hw hd⟩
 
 end
 end Paper.Occupied

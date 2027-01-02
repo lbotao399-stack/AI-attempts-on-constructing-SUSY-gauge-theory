@@ -65,3 +65,63 @@ over depths does not by itself control a product over the sites at one
 depth. A comparison for connected marked readings still has to control
 the change of the bulk factors and the response to changes at all sites
 relative to the compensated vacuum.
+
+## Derivative estimates on a healthy face
+
+For $s=\mathrm{size}(g)^2$, write $F_0(s)$ for the part of the log of the
+fixed cutoff left after subtracting its constant and linear terms in $s$.
+[PriceExtend](PriceExtend.lean) constructs a globally smooth extension by
+putting a smooth positive floor under the argument of the logarithm.
+For some $\eta>0$ it agrees with the actual expression on $s<\eta$,
+$$
+F_0(s)=\log w(g)-\log w(1)+\tfrac d2s,\qquad F_0(0)=F_0'(0)=0.
+$$
+[PriceShift](PriceShift.lean) proves that this same $d$ satisfies the
+hypothesis of the single-link comparison. Changing the log extension
+away from the identity has no effect on the formula inside that ball.
+
+The correction for one healthy face $p$ with ordered plaquette $g$ is
+$$
+F_0(s)-b(1-D.\mathrm{direct})\left(\frac{s^3}{16}-\frac{s^4}{128}\right).
+$$
+The exponential of the correction times the hard weight equals the
+smooth weight divided by its value at the identity. The sign follows by
+using the hard coefficient $b$ and smooth coefficient $b-d$ throughout.
+[PriceMatched](PriceMatched.lean) uses the actual links and the signed
+Wilson residual. The equality concerns the interior side of the hard
+wall, including its boundary when $t^2<\eta$.
+
+[PriceFlat](PriceFlat.lean) proves vanishing through order three by the
+chain rule. For every partition of fewer than four derivatives, the
+outer coefficient vanishes or some block has size one. In the latter
+case the first derivative of the squared chord vanishes at its minimum.
+[PriceFace](PriceFace.lean) transfers this calculation to the native
+increment chart. [PriceCorrection](PriceCorrection.lean) includes the
+Wilson residual. The correction is local and gauge invariant, and its
+quadratic coupling projection vanishes.
+
+[PriceJet](PriceJet.lean) and [PriceSpin](PriceSpin.lean) retain the order
+of the left derivatives. The matrix of the plaquette minus the identity
+is an affine coordinate for reconstructing the first link with the three
+other links held fixed. [PriceScale](PriceScale.lean) and
+[PriceTaylor](PriceTaylor.lean) use compactness in those other links and
+in the direction variables. At derivative order $j$ the estimate supplies
+$t^{\max(4-j,0)}$ from the plaquette and $t^j$ from the directions. For
+$t\le1$ their product is bounded by $t^4$. [PriceBudget](PriceBudget.lean)
+uses only the four edge restrictions of the native directions. The
+argument applies to wrapping edges as well.
+
+With fixed order and power the full face cost is bounded by
+$$
+A t^4 + B\,|b(1-D.\mathrm{direct})|\,t^5 .
+$$
+[PriceDecay](PriceDecay.lean) and [PriceMonth](PriceMonth.lean) compare
+this with the prescribed smallness at the previous level. For $0<D.\mathrm{direct}\le1$
+and $x/2\le b\le 2x$, the cost divided by that smallness is bounded
+eventually by $A x^{-2/3} + 2B x^{-1/12}$. This holds for every fixed
+smooth cutoff, without analyticity at the identity.
+
+These estimates apply to the smooth germ in the small-field region.
+They leave the probability of crossing the moving hard wall and the
+propagation of connected marked responses through the sequence of
+block maps to be treated separately.
