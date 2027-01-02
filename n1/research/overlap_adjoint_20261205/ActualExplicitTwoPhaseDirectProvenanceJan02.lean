@@ -1,3 +1,4 @@
+import ActualFiniteWeightedJointIntegrabilityJan02
 import ActualLemma11UsedComponentGaussian432
 import ActualLemma11ReferenceComponentArrays432
 import OriginalMarkedComplexReindex944
@@ -18138,7 +18139,7 @@ theorem actualExplicitMasterResolvedJointWeightedOutputMassSharpCurrentPriceJan0
     {ratioRoot:ℝ}
     (hRootExact:ratioRoot=linRatio+2*Real.sqrt ‖β*((Real.sqrt y)⁻¹:ℂ)^2/2‖*qRatio*pRatio/(1-pRatio))
     (hRootSmall:ratioRoot≤1)(hRatioReserve:32*ratioRoot≤1/(2*Kc))
-    (k:ℕ)(hSc:0≤Sc)
+    (k:ℕ)
     (oldCap:E⊕K→Finset Mark→Bs→ℝ)(hOld0:∀e I B,0≤oldCap e I B)
     (hOld:∀U e I B,actualHistoricalPriorDomainJan02
       (fun U=>actualCurrentPriorBadSetJan02 U v.t)
@@ -18273,6 +18274,9 @@ theorem actualExplicitMasterResolvedJointWeightedOutputMassSharpCurrentPriceJan0
     (wpNative anchor σ leaves) dp sp χHard (ScoreLive anchor σ ls)
     (actualExplicitMasterStaticPriorRolePriceJan02 groupCap) cW cD cSL
     hPriorCap hRegionStatic hDStatic hSLStatic hCWOpen hCWPair
+  have hSc:0≤Sc:=by
+    have hd:=actualExplicitScoreCaps_nonnegJan02 _ _ _ _ hScoreCaps
+    simpa [hScExact,staticCaps,scoreCaps,List.map_map,Function.comp_def] using hd
   have hScoreLive:∀z,factor z≠0→
       actualExplicitMasterLocalSelectedScalarPriceJan02 anchor σ ls χHard z*
         actualExplicitMasterPostTotalPriceAtRadiusJan02 anchor σ ρ (dp z) (sp z)*
@@ -18320,7 +18324,7 @@ theorem actualExplicitMasterResolvedJointWeightedOutputMassSharpCurrentPriceJan0
     intro z score
     unfold factor actualExplicitMasterLocalOwnerRatioBaseWeightJan02 actualOldReverseLocalOwnerScalarWeight432
     simp
-  have hsame:∀z,(∑out:Finset (SignedSlot NS),
+  have hsame:∀z,(∑out:Finset (SignedSlot NS),ρ^out.card*
       ‖actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
         (allClassMargins anchor σ ls) odd out z‖)=
       ‖actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls base score z‖:=by
@@ -18455,10 +18459,6 @@ theorem actualExplicitMasterResolvedCanonicalJointRootPriceJan02(anchor:Key)(σ:
       actualHistoricalPointGroupedPriceJan02 P U e I B≤oldCap e I B)
     (hQzero:∀U k I B d,d∈KPacking.flags k→d∉actualCurrentPriorBadSetJan02 U v.t→
       ∀q∈(P U).keys,(P U).emission q=.inr k→(P U).raw q I B=0)
-    (hSc:0≤(actualExplicitMasterLocalWeightedStaticScoreCapsJan02 anchor σ ls ρ
-      (actualExplicitMasterStaticPriorRolePriceJan02 actualExplicitMasterHistoricalGroupedCapJan02) (actualExplicitMasterStaticNineCapJan02 anchor σ (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor σ hBandη hBandK))
-      (actualExplicitMasterStaticPostGraphCapJan02 anchor σ)
-      (actualExplicitMasterStaticPostScalarCapJan02 anchor σ)).prod)
     (hDBdd:∀p,∃b:ℝ,∀z,postDP anchor σ (actualExplicitMasterRawGraphLabelPriceJan02 anchor σ) z p≤b)
     (hSLBdd:∀p,∃b:ℝ,∀z,postSP anchor σ (actualExplicitMasterRawScalarLabelPriceJan02 anchor σ) z p≤b)
     (hDNonneg:∀z p,0≤postDP anchor σ (actualExplicitMasterRawGraphLabelPriceJan02 anchor σ) z p)
@@ -18493,7 +18493,7 @@ theorem actualExplicitMasterResolvedCanonicalJointRootPriceJan02(anchor:Key)(σ:
     hCov dPhys slope Kphys hslope hKphys hdPhys hsymPhys hRphys hScale
     (Sc:=Sc) hKc ha has pRatio qRatio linRatio hpRatio hpRatio1 hqRatio
     hEr hEc hAr hAc hlin hRootExact hRootSmall hRatioReserve
-    0 hSc oldCap hOld0 hOld hQzero rfl rfl hDBdd hSLBdd hDNonneg hSLNonneg hFactorMeas hAssignedMeas
+    0 oldCap hOld0 hOld hQzero rfl rfl hDBdd hSLBdd hDNonneg hSLNonneg hFactorMeas hAssignedMeas
   simpa [actualExplicitMasterCanonicalResolvedRootPriceJan02,Sc,vprice] using h
 
 /-- Every retained first-basis/mark record is exactly one
@@ -24428,6 +24428,40 @@ theorem actualExplicitMasterResolvedWeightedAbsMassLeJointJan02(anchor:Key)(σ:S
       simp_rw [←integral_const_mul]
       rw [integral_finset_sum Finset.univ (fun out _=>(hI out).norm.const_mul _)]
     _=_:=by simp [f,norm_mul,Finset.sum_mul,mul_assoc]
+
+/-- The actual one-joint-integral price yields the complete
+weighted coefficient mass. At positive rho, per-output
+integrability is a conclusion, using the actual measurable
+coefficient functions on the SAME density. No extra output
+integral bound or independently chosen Gaussian is needed. -/
+theorem actualExplicitMasterResolvedWeightedRootPriceFromJointJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (ρ:ℝ)(hρ:0<ρ)(odd:Mark→Bool)(c Kc ac:ℝ)(hBandη:0<C.η)(hBandK:0<C.K)
+    (hMeas:∀out:Finset (SignedSlot NS),AEStronglyMeasurable
+      (fun z:(Aσ anchor σ).used→ℝ=>
+        actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+          (allClassMargins anchor σ ls) odd out z*
+        actualComplexDensity (actualHeldLocalPrecision (Aσ anchor σ).w
+          (Aσ anchor σ).rows (Aσ anchor σ).used y) β z) volume)
+    (hJ:let A:=Aσ anchor σ
+      Integrable (fun z=>(∑out:Finset (SignedSlot NS),ρ^out.card*‖actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+        (allClassMargins anchor σ ls) odd out z‖)*‖actualComplexDensity
+          (actualHeldLocalPrecision A.w A.rows A.used y) β z‖) ∧
+      (∫z,(∑out:Finset (SignedSlot NS),ρ^out.card*‖actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+        (allClassMargins anchor σ ls) odd out z‖)*‖actualComplexDensity
+          (actualHeldLocalPrecision A.w A.rows A.used y) β z‖)≤
+        actualExplicitMasterCanonicalResolvedRootPriceJan02 anchor σ ls ρ c Kc ac hBandη hBandK):
+    (∑out:Finset (SignedSlot NS),ρ^out.card*
+      ‖actualExplicitMasterLocalResolvedIntegralJan02 anchor σ ls odd out‖)≤
+      actualExplicitMasterCanonicalResolvedRootPriceJan02 anchor σ ls ρ c Kc ac hBandη hBandK:=by
+  have hI:=actualFiniteWeightedJointIntegrableJan02 volume
+    (fun out z=>actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+      (allClassMargins anchor σ ls) odd out z)
+    (actualComplexDensity (actualHeldLocalPrecision (Aσ anchor σ).w
+      (Aσ anchor σ).rows (Aσ anchor σ).used y) β)
+    (fun out:Finset (SignedSlot NS)=>ρ^out.card)
+    (fun out=>pow_pos hρ _) hMeas hJ.1
+  exact (actualExplicitMasterResolvedWeightedAbsMassLeJointJan02 anchor σ ls ρ hρ.le odd hI).trans hJ.2
 
 /-- The actual finite-stage slice preliminary hit mass uses
 the literal original minimum connected coarse cover at the

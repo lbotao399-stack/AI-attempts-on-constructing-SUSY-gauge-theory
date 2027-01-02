@@ -56,6 +56,20 @@ def actualExplicitScoreFactorPricesJan02 (live:Z→Prop)(R:Z→ℝ)
     (F:List (Z→ℝ))(C:List (ℝ×ℕ)):Prop:=
   List.Forall₂ (fun f c=>0≤c.1∧∀z,live z→0≤f z∧f z≤c.1*(R z)^c.2) F C
 
+/-- The fixed labelled price product is nonnegative without
+requiring any live point: this follows from each actual chosen
+leaf's nonnegative coefficient, not a new score premise. -/
+theorem actualExplicitScoreCaps_nonnegJan02(live:Z→Prop)(R:Z→ℝ)
+    (F:List (Z→ℝ))(C:List (ℝ×ℕ))
+    (h:actualExplicitScoreFactorPricesJan02 live R F C):
+    0≤(C.map Prod.fst).prod:=by
+  unfold actualExplicitScoreFactorPricesJan02 at h
+  induction h with
+  | nil=>simp
+  | cons h0 hrest ih=>
+    simp only [List.map_cons,List.prod_cons]
+    exact mul_nonneg h0.1 ih
+
 theorem actualExplicitScoreFactors_polyJan02(live:Z→Prop)(R:Z→ℝ)
     (F:List (Z→ℝ))(C:List (ℝ×ℕ))
     (h:actualExplicitScoreFactorPricesJan02 live R F C)
