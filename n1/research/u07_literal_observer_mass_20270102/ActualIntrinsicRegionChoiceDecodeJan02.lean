@@ -53,11 +53,20 @@ theorem actualIntrinsicRegionLocalChoice_exactJan02
   simpa only [Finset.mem_singleton.mp hi]
 
 /-- The same exact structural owner priority (original stored
-auxiliary rank) gives the fixed reverse region-word order.
-Do not sort region words by their numerical coefficient. -/
+auxiliary rank) gives the fixed reverse expansion order.
+Do not sort region words by their numerical coefficient.
+The original common-chart receiver itself reverses its
+chronological input; use the chronological function below
+to avoid reversing the selected word twice. -/
 def actualIntrinsicRegionReadOrderJan02 (owner:Label→Owner)(rank:Owner→ℕ)
     (ls:List Label):List Label:=
   ls.mergeSort (fun a b=>rank (owner a)≥rank (owner b))
+
+/-- Actual original common-chart argument order: one reverse of
+the original reversed physical expansion order. -/
+def actualIntrinsicRegionChronologicalOrderJan02 (owner:Label→Owner)(rank:Owner→ℕ)
+    (ls:List Label):List Label:=
+  (actualIntrinsicRegionReadOrderJan02 owner rank ls).reverse
 
 /-- The per-owner actual finite source receiver may reject a
 missing label. No fake zero word, no unavailable ordinal

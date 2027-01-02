@@ -87,7 +87,9 @@ Regenerate the actual original physical bare and number
 word on the same local region chart (actual hybrid prefix,
 physical newest/older difference, and actual complete
 read maps). The stored original owner priority determines
-reverse region-word order. Then one actual picked word for
+reverse expansion order. Pass its reverse (chronological order)
+to the original common-chart receiver, which itself reverses
+its input exactly once. Then one actual picked word for
 each actual local region gives the original common-chart
 Duhamel receiver, with original simplex factors and raw
 conjugation sign. All negative guard reads retained.
@@ -100,3 +102,16 @@ generator indexed-injectivity proof and actual local keep
 and physical region chart binding remain source-level.
 Neither is strictly replayed and neither establishes an
 all-Config locally admitted producer or U07 score by itself.
+
+Combined source ActualIntrinsicAssignedTraceDecodeJan02 now runs
+the actual original valid basis provenance and valid mark chain,
+physical input equality and unique input labels, and exact
+original actualOldProvenancePhysicalMatch432 (existence of the
+ordered-record roster witness with generatedMatch). Its final
+WithRegions function also checks original comparison C is a
+subset of the actual complete chosen raw Duhamel word before CAR.
+It uses only the direct first/absolute/region source inputs,
+with correct original one-time reversal. No global p/d
+or numeric fallback. The actual all-Config local structural
+source field, shape/owner/read registration, and numerical
+local chart replay still required, no strict native claim.
