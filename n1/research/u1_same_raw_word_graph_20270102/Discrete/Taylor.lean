@@ -279,6 +279,21 @@ theorem derivative_from_grid (a : ℕ → ℝ) (c : ℝ) (hc : 0 ≤ c)
   obtain ⟨k,hkt,hft,h⟩ := ht
   exact grid_limit a c hc ha ha0 f k h t hkt d (F 0) (F t) hd hz hft
 
+/-! The ordered physical-period stage: do not collapse the cutoff and volume limits. -/
+open Filter Topology in
+theorem ordered_period_derivative (W : ℕ → ℝ → ℂ) (F : ℝ → ℂ)
+    (d₀ : ℕ → ℂ) (d : ℂ) (c : ℝ) (hc : 0 ≤ c)
+    (hd : Tendsto d₀ atTop (𝓝 d))
+    (hzero : Tendsto (fun n => W n 0) atTop (𝓝 (F 0)))
+    (h : ∀ᶠ t in 𝓝 0,
+      Tendsto (fun n => W n t) atTop (𝓝 (F t)) ∧
+      (∀ᶠ n in atTop, ‖W n t - W n 0 - (t : ℂ)*d₀ n‖ ≤ c*t^2/2)) :
+    HasDerivAt F d 0 := by
+  apply derivative_from_bound F d c hc
+  filter_upwards [h] with t ht
+  have hl := ((ht.1.sub hzero).sub (hd.const_mul (t : ℂ))).norm
+  exact le_of_tendsto_of_tendsto hl tendsto_const_nhds ht.2
+
 #print axioms U11Discrete.slope_bound_local
 #print axioms U11Discrete.forward_taylor_local
 #print axioms U11Discrete.two_sided_local
@@ -289,4 +304,5 @@ theorem derivative_from_grid (a : ℕ → ℝ) (c : ℝ) (hc : 0 ≤ c)
 #print axioms U11Discrete.grid_limit
 #print axioms U11Discrete.derivative_from_bound
 #print axioms U11Discrete.derivative_from_grid
+#print axioms U11Discrete.ordered_period_derivative
 end U11Discrete

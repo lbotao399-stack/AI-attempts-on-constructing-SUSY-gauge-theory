@@ -248,3 +248,75 @@ convergence argument is strictly downstream of that cone on the
 same carrier; it cannot prove or bootstrap the cone. It also does
 not replace the closed-graph self-adjointness theorem for real
 charges with a statement only on the common smooth domain.
+
+### Literal centered derivative source and ordered limits
+
+The native prescription is stronger than a generic differentiability
+assumption. At the input commit the derivative note is blob
+`fbdcb76d2c635202ced943ba9b9ca62f88abf29e`, the collisions note is
+`6beabf2969ffbce3f02c11ff3830ccfe1aa00783`, Higher energy is
+`f8490c1abc22a1e9a8aaee643c0ce6dfb6d84128`, and Forward Cone is
+`d62c681a43badce702f3eccd0bf1cf00f0b3b70a`. The corrected common
+construction is blob `f4c6868fda361b805cab61806b62eb8b0d81d640`. [Total derivatives, §4 equation (8)](../overlap_adjoint_20261205/overlap_schedule_derivatives_dec26.md)
+registers every derivative label as the same complement label with the
+signed derivative of its profile, including every contact of that
+label, before diagonal restriction. Hence for a group of translated
+fields the derivative of the finite profile expression is the original
+sum of total-derivative field insertions. There is no additional
+independent fitted derivative field. For
+\(\overline O(v;f)=O(v;f)-\omega(O(v;f))1\), the same identity holds
+*with the subtraction retained*, by linearity of the fixed functional.
+In particular, one need not set the derivative of an individual
+finite-cutoff scalar to zero.
+
+Write $m$ for the number of moving profile slots. For a fixed ordered
+spectator and moving word, after decomposing derivative labels by (8),
+let $M_i$ be the maximum over the needed zeroth, first and second
+directional derivatives of the corresponding profile's $C^6$ norm;
+for a stationary slot only its original $C^6$ norm is needed.
+These profiles retain their supports. A fixed sufficiently small
+translation interval preserves the minimum separation and the
+reflection-plane margin. Every second derivative of the moving-word
+moment is the sum of (m) same-slot second-derivative terms and
+(m(m-1)\) ordered distinct-slot derivative terms. There is no extra
+Grassmann sign from the even translation derivative: the canonical
+word ordering does not change. Thus a bound
+(B\prod_i\|f_i\|_{C^6}\) for the actual normalized multilinear
+correlator controls its second translation derivative by the explicit
+constant (m^2 B\prod_iM_i\). Finite linear combinations of
+derivative-compatible labels use the sum of these bounds. For
+higher-dimensional labels this requires the corresponding corrected
+high-field bound, not just the result for dimension at most five.
+
+There are **two ordered applications**, not a new diagonal cutoff/period
+trajectory. [Collisions, Theorem 2 and Proposition 3](../overlap_adjoint_20261205/overlap_composite_collisions_dec25.md)
+give the declared fixed-period normalized density and separated-word
+bounds and the same selected cutoff limit, with constants permitted to
+depend on that fixed period. Once the corrected same-law finite
+suppliers justify those hypotheses, the finite-grid theorem applies at
+each fixed period, with that period's constant. The difference at a
+small spacing between the first grid difference and the exact
+profile-derivative insertion is at most half the second derivative
+bound times the spacing. Thus convergence of the derivative-profile
+moment in the fixed-period hierarchy proves convergence of the first
+difference to the same Ward reading. No uniform finite-cutoff estimate
+in the period is needed at this step.
+
+At the second step, [Collisions, Theorem 3 equation (13)](../overlap_adjoint_20261205/overlap_composite_collisions_dec25.md#6-the-reflected-form-and-the-cell-sum)
+has a period-independent (C^6) bound **at the cutoff limit**,
+including the actual auxiliary normalization and prescribed separation.
+This yields a period-independent quadratic Taylor bound for the same
+profile families. Along the already selected period subsequence,
+the derivative-profile moments converge by the same normalized
+hierarchy. The theorem `ordered_period_derivative` passes that
+quadratic inequality to the physical volume limit and obtains the weak
+derivative there. Therefore the original weak registration follows
+once the exact corrected cutoff and period source estimates are supplied,
+without assuming a separate joint finite-cutoff uniformity, and without
+reordering limits or changing the common history.
+
+This is a source-level conditional discharge of the independent
+U11 weak translation premise. It does not independently establish the
+corrected interacting hypotheses of Collisions (13), all-weight
+Generation, the original zero-energy selected sector, or its global
+Ward limits. Those remain upstream physical inputs.

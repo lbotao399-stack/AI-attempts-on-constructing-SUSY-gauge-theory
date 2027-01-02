@@ -8,3 +8,4 @@
 'U11Discrete.grid_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'U11Discrete.derivative_from_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'U11Discrete.derivative_from_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U11Discrete.ordered_period_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]

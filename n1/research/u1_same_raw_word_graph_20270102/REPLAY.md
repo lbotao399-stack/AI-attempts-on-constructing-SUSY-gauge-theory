@@ -19,12 +19,12 @@ that dependency lock and run (no existing project objects are required):
 ```sh
 d=n1/research/u1_same_raw_word_graph_20270102
 sha256sum -c "$d/SOURCES.sha256"
-lean --trust=0 -j1 -DwarningAsError=true -o /tmp/U11DiscreteTaylor.olean "$d/Discrete/Taylor.lean"
+lean --trust=0 -j1 -DwarningAsError=true -o /tmp/U11DiscreteTaylor-period.olean "$d/Discrete/Taylor.lean"
 ```
 
-The recorded run used a fresh output path and exited zero. The ten
-printed declarations, including `grid_limit` and
-`derivative_from_grid`, depend only on `propext`, `Classical.choice`
+The recorded run used a fresh output path and exited zero. The eleven
+printed declarations, including `grid_limit`,
+`derivative_from_grid` and `ordered_period_derivative`, depend only on `propext`, `Classical.choice`
 and `Quot.sound`. See [CHECK.log](CHECK.log). There are no `sorry`,
 `admit`, custom axioms or compiled numerical oracles. The source
 normalizes the inequality with real (a_n>0), complex word moments,
@@ -33,9 +33,9 @@ displacements; no global estimate across a coincident insertion is
 needed.
 
 The output object SHA256 is
-`eef7f3b7cc0e3e5b16a9c5754bc626cacaba8c4ce430298d73044ee3b378ab2e`
+`a9205b81bd56a25dad9ee9bfe4e475a1e566000c8e2d7909b14a70c5d3b91ad8`
 and the literal CHECK.log SHA256 is
-`09a76cb20e62ff3f043e665c76d8145ffed6f403b2ceb5bada527d074d09328c`.
+`490e28ef5192a226d2fe51f2252b61977ba2b8a1b5d89a449c7c2f2eb9f4d00b`.
 The object is not committed. This records a local Lean elaboration and
 kernel check at trust zero, not a second independent full library
 checker, and not an actual lattice bound. The proposed 4.19 raw-flux
