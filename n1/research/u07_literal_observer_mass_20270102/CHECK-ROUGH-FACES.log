@@ -1,0 +1,7 @@
+PASS exact joint 24-input native Clifford row Gram (6,12,0).
+PASS Weyl sign +1: Hodge sign -1, all 3 Pauli axes.
+PASS Weyl sign -1: Hodge sign +1, all 3 Pauli axes.
+PASS exact spin and color swap identities (physical 2×3 coefficient spaces).
+PASS four actual face quadrants: i-first minus j-first = st (R²−R^-²).
+PASS exact rational 27/4 threshold margins, one-chirality e²<=8000||D w||².
+PASS rational hot-face exponent margin >2+1/64.
