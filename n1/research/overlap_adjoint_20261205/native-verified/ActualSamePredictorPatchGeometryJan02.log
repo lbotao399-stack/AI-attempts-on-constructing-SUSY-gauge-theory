@@ -1,0 +1,18 @@
+ActualSamePredictorPatchGeometryJan02.lean:61:29: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [ActualFixedPatchSlot,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualFixedPatchRootLift' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualFixedPatchLiftInjective' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualFixedPatchMemberLift' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualFixedPatchDrawMemberLift' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualFixedPatchFullCard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualFixedPatchRoundedAdmissible' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.actualFixedPatchOlderAdmissible' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.Marked.ActualFixedPredictorPatchChoice.memberLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+EXIT=0
