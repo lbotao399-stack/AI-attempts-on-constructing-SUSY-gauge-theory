@@ -94,3 +94,68 @@ even at moving positions. Both partition functions include the retained
 local trace term when the gauge measure contains it. Proving the ratio
 bound on the fitted sequence remains open. The comparison mass enters
 only this estimate. The physical overlap stays massless.
+
+## Replacing the kernel and trace together
+
+In the following comparison the auxiliary additive mass is zero. Write
+
+$$
+u=8(\log N)^2,\qquad k_{\rm tr}=\lceil3072(\log N)^2\rceil,\qquad
+D_u=\tfrac12(1+\gamma_5\tanh(uH/2)),\quad E=C(D_u-D).
+$$
+
+[MinorShift](MinorShift.lean) factors the Grassmann Gaussian at
+$CD+E$ into the original Gaussian times the Gaussian at $E$.
+[MinorPerturb](MinorPerturb.lean) subtracts the constant term exactly
+before estimating the finite exponential. The term with $j$ pairs
+costs at most
+$\left(\sum_{i,l}|E_{il}|/(2m)\right)^j/j!$
+times the original column bound. [MinorSchedule](MinorSchedule.lean)
+uses all $(12N^4)^2$ entries and proves that for $m^{-1}\le N^b$
+and $p+b+9\le\log N$,
+
+$$
+\frac{\sum_{i,l}|E_{il}|}{2m}\le\frac{72}{N^{p+1}} .
+$$
+
+Let $r=\exp(L-L_{k_{\rm tr}})$ with the total and local log traces
+of [HeatAllOrders](HeatAllOrders.lean). Write $F_u$ for the amplitude
+with $D_u$ in place of $D$, keeping the reference integral fixed.
+[MinorCombined](MinorCombined.lean) gives
+
+$$
+\begin{aligned}
+B &= \prod_{i=1}^k\sum_a |Z_{l_i a}|b_a,\qquad
+\varepsilon=\exp(196686/N^{p+1})-1,\\
+|r F_u-F|&\le B\varepsilon V_m,\qquad
+196686=196614+72 .
+\end{aligned}
+$$
+
+[MinorContinuous](MinorContinuous.lean) proves integrability on the
+regular set. Put $R=Z_m/Z_0$, with $Z_0>0$. If $2\varepsilon R\le1$,
+the perturbed vacuum integral is nonzero. The normalized error satisfies
+
+$$
+\left|\frac{\int r F_u}{\int r F_u(1)}-\frac{\int F}{Z_0}\right|
+\le 2B\varepsilon R(1+R).
+$$
+
+Here $F_u(1)$ is the heat amplitude with no insertion. The proof in
+[MinorQuotient](MinorQuotient.lean) and [MinorRatio](MinorRatio.lean)
+allows a complex perturbed vacuum. It does not assume its positivity.
+
+Under the three polynomial bounds above, choose $p=(b+c)k+2d+s$ for
+any integer $s\ge0$. [MinorRates](MinorRates.lean) and
+[MinorLimit](MinorLimit.lean) prove convergence of the error times
+$N^s$ to zero uniformly in the sites. The times $u$ and the truncation
+degrees $k_{\rm tr}$ are independent of $s$. The theorem heat_joint_limit
+includes tests with $\sum_x|g_N(x)|\le D_0 N^s$, $D_0>0$. In particular
+one may use the original position weights with this bound.
+
+The gauge measure is common to both sides. If it contains the local
+factor $\exp(L_{k_{\rm tr}})$, the heat side has the full trace factor
+and the overlap side still has the local one. This leaves a comparison
+of actions on the fitted trajectory. Neither reflection positivity of
+the auxiliary theory nor the required partition ratio follows from the
+kernel estimate.

@@ -45,7 +45,12 @@ $786456C/N$ for $N\ge786456$ and the preceding logarithmic threshold.
 [MinorBounds.md](MinorBounds.md) reduces the growth bound for all fixed
 physical columns with polynomial row sums to a single massive-to-massless
 partition ratio at polynomial inverse mass. That ratio and the matching
-of the retained term under the flow remain open. The two flat backgrounds in
+of the retained term under the flow remain open.
+[MinorLimit.lean](MinorLimit.lean) combines the zero-additive-mass
+heat replacement with the trace comparison under the same bounds.
+The normalized error then decays faster than every fixed inverse power
+uniformly in the positions, including joint tests of polynomial total
+absolute weight. The two flat backgrounds in
 [FlatHolonomy.md](FlatHolonomy.md) exclude deleting the heat factor by
 pointwise scalar and plaquette retuning alone.
 

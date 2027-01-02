@@ -12,7 +12,7 @@ open Filter Matrix YM.CF
 open scoped Matrix.Norms.L2Operator Topology
 attribute [local instance] YM.CF.opCStarAlgebra
 
-private lemma squared_log_decay {x : ℝ} (hx : 1 ≤ x) (q : ℕ)
+lemma squared_log_decay {x : ℝ} (hx : 1 ≤ x) (q : ℕ)
     (hq : (q:ℝ) ≤ Real.log x) :
     Real.exp (-(8 * Real.log x ^ 2) * Real.sqrt (1/2)) ≤ (x^q)⁻¹ ∧
     rho ^ ⌈3072 * Real.log x ^ 2⌉₊ ≤ (x^q)⁻¹ := by

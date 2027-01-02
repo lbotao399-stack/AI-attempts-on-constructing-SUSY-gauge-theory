@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOTS = ["VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
-         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat"]
+         "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
     "Chiral": "Analysis.Normed.Algebra.MatrixExponential",
@@ -55,8 +55,14 @@ AUDIT = {
        minor_mixed_word_bound minor_column_weighted minor_column_bound mass_column
        mass_berezin mass_integral_bound massive_functional_norm mass_reading_bound
        mass_expectation_bound mass_correlation_bound amplitude_integrable
-       gluino_mass_integrable mass_partition_value mass_moment mass_moment_power
-       mass_heat_limit""",
+       gluino_mass_integrable mass_partition_value mass_moment mass_row_product
+       mass_moment_power mass_heat_limit insertionCost_nonneg form_word_bound
+       form_pow_word_bound gaussian_perturb_word_bound minor_heat_error_norm
+       minor_schedule_bound minor_schedule_exp_bound perturbed_kernel perturbed_diff
+       perturbed_column heat_pair_continuous heat_perturbed_integrable heat_integrable
+       weighted_factor_nonneg heat_column_bound minor_quotient_bound base_vacuum
+       heat_moment_error heat_vacuum_error heat_quotient heat_rate heat_uniform
+       heat_joint_limit""",
     "Paper.ConnectedCutoff": """remove_one telescope bound retuned finite vacuum_ne
        collar_closed collar_nhds restrict_weight restrict_mark compare plateau_exists
        no_flat_positive hard_finite compare_retuned column_tame compare_words
@@ -89,7 +95,7 @@ AUDIT = {
        fine_weight_bound fine_word_bound column_continuous fine_field_bound
        trace_locality local_trace_error absolute_entry_stability local_log_weight_error
        logarithmic_heat_bound logarithmic_heat_limit normalized_weight heat_ratio_comparison heat_ratio_limit
-       all_orders_heat_bound all_orders_heat_limit polynomial_tilt_bound polynomial_tilt_limit
+       squared_log_decay all_orders_heat_bound all_orders_heat_limit polynomial_tilt_bound polynomial_tilt_limit
        trace_ratio_continuous trace_ratio_measurable marked_comparison marked_limit
        flat_holonomy_weight_lt""",
     "Paper.OrderedCumulants": """norm_sign connected_eq expand expansion_bound tendsto_iff

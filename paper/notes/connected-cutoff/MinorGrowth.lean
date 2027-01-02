@@ -17,16 +17,11 @@ private theorem row_mass_bound {R : ℝ} (hm : 0 < m) (hm1 : m ≤ 1)
   exact Finset.sum_le_sum fun a _ =>
     mul_le_mul_of_nonneg_left ((minorFieldFactor_le _ a).trans h) (norm_nonneg _)
 
-theorem mass_moment_power (cut : Lattice N) {μ : Measure (GaugeField (N*2))} [IsFiniteMeasure μ]
-    (h : ∀ᵐ U ∂μ, Regular (fermionLinks U)) (h0 : 0 < massPartition cut μ 0)
-    (hm : 0 < m) (hm1 : m ≤ 1) (x : Fin k → Lattice N)
-    (l : Fin k → Field) (Z : Matrix Field Field ℂ)
-    {b c d : ℕ} {A C : ℝ} (ha : 0 ≤ A)
-    (hb : m⁻¹ ≤ (N.val:ℝ)^b) (hz : ∀ i, (∑ a, ‖Z (l i) a‖) ≤ A * (N.val:ℝ)^c)
-    (hv : massPartition cut μ m / massPartition cut μ 0 ≤ C * (N.val:ℝ)^d) :
-    (∫ U, ‖amplitude cut (fermionLinks U) (column x l Z U)‖ ∂μ) / massPartition cut μ 0 ≤
-      ((12 * A)^k * C) * (N.val:ℝ)^((b+c)*k+d) := by
-  have hy : 0 ≤ massPartition cut μ m := integral_nonneg fun _ => norm_nonneg _
+theorem mass_row_product (l : Fin k → Field) (Z : Matrix Field Field ℂ)
+    {b c : ℕ} {A : ℝ} (ha : 0 ≤ A) (hm : 0 < m) (hm1 : m ≤ 1)
+    (hb : m⁻¹ ≤ (N.val:ℝ)^b) (hz : ∀ i, (∑ a, ‖Z (l i) a‖) ≤ A * (N.val:ℝ)^c) :
+    (∏ i, ∑ a, ‖Z (l i) a‖ * minorFieldFactor (Real.sqrt m)⁻¹ a) ≤
+      (12*A)^k * (N.val:ℝ)^((b+c)*k) := by
   have hrow (i : Fin k) :
       (∑ a, ‖Z (l i) a‖ * minorFieldFactor (Real.sqrt m)⁻¹ a) ≤
         (12*A) * (N.val:ℝ)^(b+c) := by
@@ -41,10 +36,24 @@ theorem mass_moment_power (cut : Lattice N) {μ : Measure (GaugeField (N*2))} [I
       (fun i _ => Finset.sum_nonneg (fun a _ => mul_nonneg (norm_nonneg (Z (l i) a))
         (minorFieldFactor_nonneg (by positivity : 0 ≤ (Real.sqrt m)⁻¹) a))) (fun i _ => hrow i)
     simpa only [Finset.prod_const,Finset.card_univ,Fintype.card_fin] using hp
+  rw [mul_pow,← pow_mul] at hprod
+  exact hprod
+
+theorem mass_moment_power (cut : Lattice N) {μ : Measure (GaugeField (N*2))} [IsFiniteMeasure μ]
+    (h : ∀ᵐ U ∂μ, Regular (fermionLinks U)) (h0 : 0 < massPartition cut μ 0)
+    (hm : 0 < m) (hm1 : m ≤ 1) (x : Fin k → Lattice N)
+    (l : Fin k → Field) (Z : Matrix Field Field ℂ)
+    {b c d : ℕ} {A C : ℝ} (ha : 0 ≤ A)
+    (hb : m⁻¹ ≤ (N.val:ℝ)^b) (hz : ∀ i, (∑ a, ‖Z (l i) a‖) ≤ A * (N.val:ℝ)^c)
+    (hv : massPartition cut μ m / massPartition cut μ 0 ≤ C * (N.val:ℝ)^d) :
+    (∫ U, ‖amplitude cut (fermionLinks U) (column x l Z U)‖ ∂μ) / massPartition cut μ 0 ≤
+      ((12 * A)^k * C) * (N.val:ℝ)^((b+c)*k+d) := by
+  have hy : 0 ≤ massPartition cut μ m := integral_nonneg fun _ => norm_nonneg _
+  have hprod := mass_row_product l Z ha hm hm1 hb hz
   refine (div_le_div_of_nonneg_right (mass_moment cut h hm hm1 x l Z) h0.le).trans ?_
   rw [mul_div_assoc]
   refine (mul_le_mul hprod hv (div_nonneg hy h0.le) (by positivity)).trans_eq ?_
-  rw [mul_pow,pow_add _ ((b+c)*k) d,pow_mul]
+  rw [pow_add _ ((b+c)*k) d]
   ring
 
 end
