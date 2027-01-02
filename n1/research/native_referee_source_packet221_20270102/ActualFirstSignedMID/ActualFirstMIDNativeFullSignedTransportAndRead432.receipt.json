@@ -1,0 +1,11 @@
+{
+  "module": "ActualFirstMIDNativeFullSignedTransportAndRead432",
+  "sourceSHA256": "710734f27266e2e309727f3fb8224addd052ff8ec06838401ffeb9406827a46c",
+  "logSHA256": "315467253bd1e64269b0f8de134425fc4eb9f729fb3e7e4a15d5502ab505da29",
+  "objectSHA256": "5a9c7c9467d10d16ff4a8b63fc7efd32dd8970b54427eba8a1b3725c2826729d",
+  "exit": 0,
+  "wallSeconds": 12.586740647002443,
+  "directImports": {
+    "ActualFirstRawMIDNativeFourTileBound432": "ea68c84afa1e67ebafd8319599afb83f75ea21fd0096f8557976545a1dbbb333"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "module": "ActualOldNativeHeldFiniteKeepCountablePrice432",
+  "sourceSHA256": "99bf10a845581372759ac735c2fa6fe1f3c04fb0abd8092c9bc13998cb7b0ee4",
+  "logSHA256": "d2a9f8e1f81fd01878571dec91143e27aee9728e77cb6850e84aaefc3ed1cd91",
+  "objectSHA256": "0add207a85ddbcc2d2278ffd2ab4cfb62af4cf59f2082bb54c59ca84255d287c",
+  "exit": 0,
+  "wallSeconds": 54.45840849399974,
+  "directImports": {}
+}

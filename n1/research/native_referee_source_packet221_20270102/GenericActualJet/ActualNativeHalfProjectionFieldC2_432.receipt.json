@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativeHalfProjectionFieldC2_432",
+  "sourceSHA256": "9e88a09ee13eaa355c660f9eabdea7d5dcb71e3be5c09f1c65864d633a5195c9",
+  "logSHA256": "536c460fce3a50edd1f99227786794752cb4694a8776c76626457beabff7052d",
+  "objectSHA256": "56df61d961b05f8a388372e3e32c17d31401039325e2a7c233f1fe22ab4e3a01",
+  "exit": 0,
+  "wallSeconds": 37.5897493650009,
+  "directImports": {
+    "ActualNativePathFieldEvaluation432": "bb04d1b61e35e3921a0fd95dbe10b2c5d8ddb80febd3dc1355fb917f9327393e"
+  }
+}

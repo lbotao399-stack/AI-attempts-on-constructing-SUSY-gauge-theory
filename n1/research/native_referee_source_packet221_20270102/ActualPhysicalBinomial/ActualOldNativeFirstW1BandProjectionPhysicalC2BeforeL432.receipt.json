@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeFirstW1BandProjectionPhysicalC2BeforeL432",
+  "sourceSHA256": "d66b66ca16657c7d8398477b98d76b6f8de77f0cf6d62cf97ed1094e4e61f93e",
+  "logSHA256": "bcb35341426b93e94472294e06756020ba877010dc3be3954fffb7e3bb83d40e",
+  "objectSHA256": "0512b47e5ab4cb290cd4a8a74736b07a3c64097f6515c7dc4c79f2148e293cdf",
+  "directImportObjects": {
+    "ActualOldNativeFirstW1CommonCoarseBandJetBudgetBeforeL432": "e0eeeb1477fcff9ca7694c735e8fe6d0a90d3123d21dbb0394d017ba3c9a65fa",
+    "ActualOldNativeBandProjectionPhysicalC2_432": "c5f7aeae8843d84456abbab7d4c058d4425cfd304348098118d17038129c966c"
+  },
+  "exit": 0,
+  "wallSeconds": 5.41128761499931
+}

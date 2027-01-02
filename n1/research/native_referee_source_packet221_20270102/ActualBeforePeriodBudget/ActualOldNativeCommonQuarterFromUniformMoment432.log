@@ -1,0 +1,13 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeCommonQuarterFromUniformMoment432.lean:25:9: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeCommonQuarterFromUniformMoment432.lean:25:27: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeCommonQuarterFromUniformMoment432.lean:6:79: warning: Variable name `hK` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeCommonQuarterFromUniformMoment432.lean:15:4: warning: 'change ENNReal.ofReal (η * A.toReal) ≤ (1 / 4 : ℝ≥0∞)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.Marked.actualOldNativeCommonQuarterFromUniformMoment432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

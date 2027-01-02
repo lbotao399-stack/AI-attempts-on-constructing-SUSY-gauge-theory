@@ -1,0 +1,11 @@
+{
+  "module": "ActualOldNativeCanonicalAffineCurrentCoreBorel432",
+  "sourceSHA256": "d82a0fc612fcb27d98a1d8dde7785e428d46036a3d07b1435cdd9daab7000a5c",
+  "logSHA256": "dab94c1878b01a91ef689ef33cb4e8aeb21b2584533c2369830fb1f9474739bf",
+  "objectSHA256": "f464b55607c599512520539bb7da5c48dc7b521c2356e7c131ca2fff62c349b1",
+  "exit": 0,
+  "wallSeconds": 112.77304743599962,
+  "directImports": {
+    "ActualOldNativeHeldRawFieldBorel432": "da242ff9366f2f7f3eed1bc2ce8c39e176a0c61713e7048ddaf128ed4f4a2b09"
+  }
+}

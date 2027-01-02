@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativeFlatScalarWordTsumFubini432",
+  "sourceSHA256": "3cc4c9ade24682d5551fcbc297c6216f908dea053799e10bc39f1e4ff3a0bf6b",
+  "logSHA256": "808fbbe6306f363c52590567e77abff3c67e01ec618b765acbc70a660004b2a9",
+  "objectSHA256": "d8ad96d2d2d791924e51a8cc6a68338900e55a094b37d00cf8d33af8975b8f4f",
+  "exit": 0,
+  "wallSeconds": 5.161291061001975,
+  "directImports": {
+    "ActualNativePathCommonJetEnvelope432": "1fa3ae13d4207f6d8ff8093d63f00b3c15dfb3d4b21b972b087dbc7da494cffa"
+  }
+}

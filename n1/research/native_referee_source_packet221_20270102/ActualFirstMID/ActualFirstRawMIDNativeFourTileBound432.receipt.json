@@ -1,0 +1,12 @@
+{
+  "module": "ActualFirstRawMIDNativeFourTileBound432",
+  "sourceSHA256": "0c8ac86a016b06b3cf359724a83f9a8d973007ca604819ddfd6f08e84baadabf",
+  "logSHA256": "908bef81cb47594aa6a6cb3bc703f0a3067a37fad9575ada5bb8269aa26f1f2e",
+  "objectSHA256": "ea68c84afa1e67ebafd8319599afb83f75ea21fd0096f8557976545a1dbbb333",
+  "exit": 0,
+  "wallSeconds": 447.88902709600006,
+  "directImports": {
+    "ActualOldNativeFirstSignedRawMIDRead432": "152d6d7fac61ac548291b6da43e20a3e593411e462a345e235ecafd7433314a2",
+    "ActualFirstHardSquareFourTileChord432": "bf9059c30c06554db5dae525eadd36125b2dd422e2af2d36f02437d90655b52a"
+  }
+}

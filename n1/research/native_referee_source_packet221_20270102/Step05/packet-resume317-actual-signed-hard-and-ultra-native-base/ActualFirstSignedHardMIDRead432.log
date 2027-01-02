@@ -1,0 +1,20 @@
+ActualFirstSignedHardMIDRead432.lean:23:27: warning: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵h̵s̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualFirstSignedHardMIDRead432.lean:64:21: warning: This simp argument is unused:
+  j
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵s̵,̵h̵1̵,̵h̵2̵,̵z̵,̵j̵]̵[̲h̲s̲,̲ ̲h̲1̲,̲ ̲h̲2̲,̲ ̲z̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.HardTwo.actualFirstSignedHardTwoStored432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstSignedHardMIDRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
