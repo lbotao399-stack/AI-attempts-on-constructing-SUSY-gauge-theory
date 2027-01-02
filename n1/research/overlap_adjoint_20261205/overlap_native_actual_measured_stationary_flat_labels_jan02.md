@@ -29,3 +29,6 @@ Continue through the common grouped residual, Neumann inverse, K/T and actual ra
 ## Evidence
 
 Independent deterministic rational diagnostics verify raw-flat zero graph label transport recursively through tagged sums, ordered intermediate products, powers and unbounded-family finite prefixes, including multiple zero graph branches and fixed flat ordinary branches. These are exact algebra tests of the label principle, not calculations of the physical stationary coefficients. The native candidates and actual old measured chronology are distinct from a completed U03 strict receipt. No score is claimed.
+
+
+**Original runtime clarification:** the variable unsym expression bank above is a preliminary alternative, not an exact identification of the original chosen finite labelled runtime. The literal old symmetric signed/Hermitian/reality channel registration is in `overlap_native_actual_corrected_symmetric_runtime_jan02.md`. The field roles, chronological graph data, and cover-lift mathematics remain valid; only the original-runtime claim is superseded.
