@@ -142,6 +142,19 @@ lemma patternEven_m(a:E→Orbit ι)(q:Measurable a)(g:E→Ω)(hv:Measurable g)
   exact Measurable.smul ((show Measurable (fun _:E=>l⁻¹) from measurable_const).pow
     ((fuelEven_m (t:=t)).comp hv)) ha.measurable
 
+
+lemma emptyEvenTill(x₀:¬FV⊆M')(a:Orbit ι)(S_:Ω):Z.patternEven t P0 hF z l a S_=0:=by
+  unfold patternEven Eire.EvenSource.EvenDress.blazon
+  split
+  · rename_i h
+    exact False.elim (x₀ (h.2.2 ▸ Finset.inter_subset_right))
+  rfl
+lemma shapeEvenPattern(a:Orbit ι)(S_:Ω):
+    Flour (camp M') (Z.patternEven t P0 hF z l a S_).val:=by
+  unfold patternEven Eire.EvenSource.EvenDress.blazon
+  split
+  · exact Scion.grill ..
+  exact Flour.trivial
 lemma fumeEven_m(z:ℂ):Measurable (uncurry (Z.fumeEven t P0 hF z)):=
   measurable_prefix P0 _ (patternEven_m Z t P0 hF measurable_fst _
     (measurable_subtype_coe.comp measurable_snd) (fun i=>i.2.prop))

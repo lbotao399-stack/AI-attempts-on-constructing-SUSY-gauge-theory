@@ -111,6 +111,9 @@ lemma invoice (hc:δ+b0=Dslit_)(hb:0<bκ)(S1:Troupe (w.step V) (coming D.Z 105 5
 omit Z hF he hκ hq hm uB
 
 lemma prize_pos(δ:ℝ): 0 < Aq.prize K0 δ:= List.prod_pos (by intro i h; obtain ⟨u,p,rfl⟩:=List.mem_map.mp h; exact Real.exp_pos _)
+lemma prize_zero : Aq.prize K0 0 = 1 := by
+  unfold prize extra Trees.currency
+  simp
 lemma steep_k : steep (Aq.list K0)=K0.toRight.toRight.toLeft:=by unfold Wray.steep; rw [Aq.tokens]
 end DialectEven
 end Pitching
