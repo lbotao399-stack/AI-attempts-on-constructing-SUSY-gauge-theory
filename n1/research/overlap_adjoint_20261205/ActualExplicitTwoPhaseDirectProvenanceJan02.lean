@@ -6987,6 +6987,104 @@ theorem actualExplicitMasterPotentialReferenceFamilyNativeOrderExactJan02
     exact actualExplicitMasterPotentialPhysicalKeysSubsetJan02 a.val h
   · exact hFin.trans (hKeys.trans hFin'.symm)
 
+/-- Complete immutable family guard/rare/mask rows in the same
+fixed physical rank as the original first rows. Every payload is
+the actual local stored record; full source decoder recomputes
+rather than copying its numerical value. -/
+def actualExplicitMasterPotentialReferenceFamilyPayloadRowsJan02(family:Finset LeafRef):=
+  (family.toList.flatMap (fun l=>actualExplicitMasterPotentialGuardMaskRowsJan02 l.val)).mergeSort
+    (fun a b=>globalPhysicalKeyRank a.1≤globalPhysicalKeyRank b.1)
+
+theorem actualExplicitMasterPotentialReferencePayloadFirstKeysJan02(l:LeafRef):
+    (actualExplicitMasterPotentialGuardMaskRowsJan02 l.val).map Prod.fst=
+      (actualExplicitMasterPotentialReferenceFirstRowsJan02 l).map Prod.fst:=by
+  simp [actualExplicitMasterPotentialGuardMaskRowsJan02,
+    actualExplicitMasterPotentialReferenceFirstRowsJan02,
+    Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicFirstRecords,
+    List.map_map,Function.comp_def]
+
+theorem actualExplicitMasterPotentialReferenceFamilyPayloadFirstKeysJan02(family:Finset LeafRef):
+    (actualExplicitMasterPotentialReferenceFamilyPayloadRowsJan02 family).map Prod.fst=
+      (actualExplicitMasterPotentialReferenceFamilyFirstRowsJan02 family).map Prod.fst:=by
+  unfold actualExplicitMasterPotentialReferenceFamilyPayloadRowsJan02
+    actualExplicitMasterPotentialReferenceFamilyFirstRowsJan02
+    Step17Source.Occupied.IntrinsicStageJan02.actualIntrinsicFamilyFirstRowsJan02
+  let a:=family.toList.flatMap (fun l=>actualExplicitMasterPotentialGuardMaskRowsJan02 l.val)
+  let b:=family.toList.flatMap actualExplicitMasterPotentialReferenceFirstRowsJan02
+  have ha:((a.mergeSort (fun x y=>globalPhysicalKeyRank x.1≤globalPhysicalKeyRank y.1)).map Prod.fst)=
+      ((a.map Prod.fst).mergeSort (fun x y=>globalPhysicalKeyRank x≤globalPhysicalKeyRank y)):=by
+    apply List.map_mergeSort
+    intro x hx y hy
+    rfl
+  have hb:((b.mergeSort (fun x y=>globalPhysicalKeyRank x.1≤globalPhysicalKeyRank y.1)).map Prod.fst)=
+      ((b.map Prod.fst).mergeSort (fun x y=>globalPhysicalKeyRank x≤globalPhysicalKeyRank y)):=by
+    apply List.map_mergeSort
+    intro x hx y hy
+    rfl
+  change ((a.mergeSort _).map Prod.fst)=((b.mergeSort _).map Prod.fst)
+  rw [ha,hb]
+  congr 1
+  unfold a b
+  simp_rw [List.map_flatMap,actualExplicitMasterPotentialReferencePayloadFirstKeysJan02]
+
+/-- Literal exact full selected sector bits on the full finite raw
+seed universe. This is solely the assembled primary selection
+to generate the full original branch. It is NOT an instruction to
+enlarge any component's numerical read/Used or emitted query
+registry to the universe: the whole branch computes those exact
+per-component registries separately. -/
+def actualExplicitMasterPotentialReferenceFamilyPrimaryBitsJan02(family:Finset LeafRef):=
+  actualIntrinsicSeedBitsFromOwnersJan02
+    (Finset.univ:Finset RawSeedKey) (actualExplicitMasterPotentialReferenceFamilyOwnerUnionJan02 family)
+
+def actualExplicitMasterPotentialReferenceFamilyAbsoluteRowsJan02(family:Finset LeafRef):List RefAbs:=
+  family.toList.flatMap actualExplicitMasterPotentialReferenceAbsoluteLabelsJan02
+
+/-- All four original full branch structural source lists and its
+genuine primary fine/noise selection are computed from the actual
+family, not an independently supplied global witness. The physical
+whole-branch compiler must rebind these exact fixed-reference
+shapes to the actual sampled sector before recomputing all geometry
+and producing original actual component signatures. -/
+structure ActualExplicitMasterReferenceWholeFamilySourceJan02 where
+  firstRows:List (ActualCrossPrimaryMasterKeyJan02×
+    List (Option (ActualCrossPrimaryMasterKeyJan02×Bs×Finset Mark)))
+  payloadRows:List (ActualCrossPrimaryMasterKeyJan02×ActualExplicitLocalGuardTraceJan02 (Site N.val) (Link N.val)×
+    Option (Bool×Option ℕ)×Option ℕ×(Finset (NativeSite M.val)×Finset (Link N.val)))
+  regionWords:List CrossRegionWord
+  absoluteRows:List RefAbs
+  bits:ActualIntrinsicSeedBitQueryJan02 (F:=RegisteredFace N.val)(B:=RegisteredBond M.val)(Site:=NativeSite M.val)
+
+def actualExplicitMasterPotentialReferenceWholeFamilySourceJan02(family:Finset LeafRef):
+    ActualExplicitMasterReferenceWholeFamilySourceJan02 where
+  firstRows:=actualExplicitMasterPotentialReferenceFamilyFirstRowsJan02 family
+  payloadRows:=actualExplicitMasterPotentialReferenceFamilyPayloadRowsJan02 family
+  regionWords:=actualExplicitMasterPotentialReferenceFamilyRegionWordsJan02 family
+  absoluteRows:=actualExplicitMasterPotentialReferenceFamilyAbsoluteRowsJan02 family
+  bits:=actualExplicitMasterPotentialReferenceFamilyPrimaryBitsJan02 family
+
+/-- Actual full native component (transported back by the
+literal fixed-reference syntax equivalence) has exactly this
+intrinsic constituent's structural metadata. This is a literal
+target of reverse reconstruction, never inferred from the
+coefficient value or a guessed enclosing support. -/
+def actualExplicitMasterPotentialReferenceWholeComponentExactJan02
+    (l:LeafRef)(c:ActualIntrinsicWholeBranchComponentJan02 N.val M.val ActualCrossPrimaryMasterKeyJan02 Read):Prop:=
+  c.members=actualExplicitMasterPotentialPhysicalKeysJan02 l.val ∧
+  c.support=(actualExplicitMasterPotentialEmittedLeafJan02 l).X ∧
+  c.flags=(actualExplicitMasterPotentialEmittedLeafJan02 l).D ∧
+  c.reads=Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicReads
+    globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l.val ∧
+  c.raw=Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicRaw
+    globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l.val ∧
+  c.held=Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicHeldCurrent
+    globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l.val ∧
+  c.heldEmitted=(actualExplicitMasterPotentialEmittedLeafJan02 l).held ∧
+  c.colored=Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicZ
+    globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l.val ∧
+  c.joining∪c.near∪c.hit=Step17Source.Occupied.IntrinsicStageJan02.actualStaticIntrinsicSeedQueries
+    globalExponentCut actualExplicitMasterPriorKAllJan02 globalPhysicalOptionalKeep PotentialRegionWords l.val
+
 /-- Literal complete original reference coefficient, retaining
 the actual same fixed held V; the physical moving-U likelihood
 was already included in the original local trace scalar. -/

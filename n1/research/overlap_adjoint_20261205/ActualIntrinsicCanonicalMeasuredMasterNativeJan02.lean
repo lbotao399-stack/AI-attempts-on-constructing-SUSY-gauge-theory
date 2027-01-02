@@ -3146,13 +3146,34 @@ Every physical key, per-key read list, raw/held/colored roster
 and typed query class remains explicit. -/
 structure ActualIntrinsicWholeBranchComponentJan02 (n m:ℕ)[NeZero n][NeZero m](Code R:Type*) where
   members:Finset Code
-  support:Finset (NativeSite m)
+  support flags:Finset (NativeSite m)
   readRows:List (Code×List R×Finset (Link n)×Finset (Link m)×Finset (Link n×Fin 3))
   reads:Finset R
   raw:Finset (Link n)
-  held:Finset (Link m)
+  held heldEmitted:Finset (Link m)
   colored:Finset (Link n×Fin 3)
   joining near hit:Finset (RegisteredFace n⊕(RegisteredBond m⊕NativeSite m))
+
+/-- Exact reference shape reannotation of the whole compiled
+component. Only physical key syntax is transported across the actual
+same-endpoint keep equivalence. Every true raw/held/colored/seed
+registry remains unchanged. -/
+def actualIntrinsicWholeBranchComponentKeyTransportJan02 {n m:ℕ}[NeZero n][NeZero m]
+    {Code Code' R:Type*}[DecidableEq Code'](e:Code≃Code')
+    (c:ActualIntrinsicWholeBranchComponentJan02 n m Code R):
+    ActualIntrinsicWholeBranchComponentJan02 n m Code' R where
+  members:=c.members.image e
+  support:=c.support
+  flags:=c.flags
+  readRows:=c.readRows.map (fun row=>(e row.1,row.2))
+  reads:=c.reads
+  raw:=c.raw
+  held:=c.held
+  heldEmitted:=c.heldEmitted
+  colored:=c.colored
+  joining:=c.joining
+  near:=c.near
+  hit:=c.hit
 
 /-- Reassemble the true full original global structural branch
 using the exact canonical sector, chosen local payload union and
@@ -3201,18 +3222,24 @@ def actualIntrinsicCanonicalWholeBranchRegistryJan02:
           some (comps.toList.map (fun members=>
             let support:=actualSelectedGasComponentSupport N M C.gaugeStep.L C.cutF
               (actualOccupiedSelectedBank mult BK KK OO) D members
+            let joining:=members.biUnion (fun k=>ownerQuery k∪optionalJoin k∪postQuery k∪priorQuery k∪ARquery k∪
+              actualEmittedWindowMaskSeedsJan02 T0 cut wMaster X (b:ℝ) (R0.keyRaw k) (R0.keyZ k))
+            let near:=members.biUnion (fun k=>optionalNear k)
+            let hit:=actualIntrinsicMandatoryIdentityHitQueryJan02 X C.gaugeStep.L (b:ℝ) support
+            let held:=members.biUnion R.keyCoarse
             {members:=members.image code
              support:=support
+             flags:=actualOutputBadSites X∩support
              readRows:=(H.keys.filter (fun k=>k∈members)).map (fun k=>
                (code k,R.keyRead k,R.keyRaw k,R.keyCoarse k,(R.keyZ k).image wMaster.loc))
              reads:=members.biUnion (fun k=>(R.keyRead k).toFinset)
              raw:=members.biUnion R.keyRaw
-             held:=members.biUnion R.keyCoarse
+             held:=held
+             heldEmitted:=held∪actualOldFinalFlagOnlyReads432 X support∪actualRegionQueryHeldJan02 (joining∪near∪hit)
              colored:=(members.biUnion R.keyZ).image wMaster.loc
-             joining:=members.biUnion (fun k=>ownerQuery k∪optionalJoin k∪postQuery k∪priorQuery k∪ARquery k∪
-               actualEmittedWindowMaskSeedsJan02 T0 cut wMaster X (b:ℝ) (R0.keyRaw k) (R0.keyZ k))
-             near:=members.biUnion (fun k=>optionalNear k)
-             hit:=actualIntrinsicMandatoryIdentityHitQueryJan02 X C.gaugeStep.L (b:ℝ) support}))
+             joining:=joining
+             near:=near
+             hit:=hit}))
         else none
       else none
     else none
