@@ -1,0 +1,12 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "OriginalActualGeneratedOwnerData851": "9dbcf4ebefeeaa580167cb7b521b9d981a09a1f28cc28282dc4da0cf8431297f"
+  },
+  "exit": 0,
+  "logSHA256": "9603356b1762e58a70645999356d1c9b1fa1bfd70e003a6f7e2951558c8890ec",
+  "module": "ActualOldNativeGeneratedOwnerSelectedCurrent432",
+  "objectSHA256": "adc7526ab0143658c956765d922366814183071a9ebd3dfbdfd247b905b369ce",
+  "sourceSHA256": "73fe0fa2bf0e180d1b22e1439a7f0197ff187c7b04bd564cc461e5e06db98021",
+  "wallSeconds": 7.311157535004895
+}

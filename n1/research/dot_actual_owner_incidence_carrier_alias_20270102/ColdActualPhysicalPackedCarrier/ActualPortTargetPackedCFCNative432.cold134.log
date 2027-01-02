@@ -1,0 +1,4 @@
+ActualPortTargetPackedCFCNative432.lean:19:0: warning: Definition `actualPortTargetPackedCFCNative432` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'Paper.actualPortTargetPackedCFCNative432' depends on axioms: [propext, Classical.choice, Quot.sound]
