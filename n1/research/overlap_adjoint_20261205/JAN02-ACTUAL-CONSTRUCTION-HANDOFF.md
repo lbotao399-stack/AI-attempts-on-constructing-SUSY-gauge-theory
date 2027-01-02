@@ -212,3 +212,44 @@ of the whole signed exterior algebra identities; previous-q local-only
 event and complete intrinsic population (no global witness as zero
 condition), prior induction, actual uniformly small weighted all-role
 root cap and same-law fit. No score or mass gap claimed.
+
+## 16:28 UTC update
+
+Latest verified head 350b431483a8da098d4e215e69029ebc1a698b18,
+tree d39c5a81433c0c02c23c50c72d86a91fd1d2c55e, direct master blob
+5e3a33fb16089aa3f27c0ee5cc432596a5bc3c97 (1318922 bytes).
+Original strict native singleton 97704 WickCoefficientRead851 still
+pending, no output on repeated poll; current command PID namespace
+is isolated per exec, so no duplicate or cancellation. Native15/100
+verified remains.
+
+Current source: actual complete selected regional raw projection and
+distinct owner cross-half-CAR zero; true picked regional ordinals
+bind actual full/class comparison raw list and numerical scalar,
+partition over actual component keys; actual selected comparison
+symbol stable split by true picked even blocks, and actual original
+canonical selected coefficient unique allocation for disjoint raw
+component symbols (ActualExplicitSelectedOutputCoefficientPartitionJan02
+blob78aba2365c79c0798457ce3ed0384c4ee43cf302). Full original normalized
+Aintact product marginal source b59153e7..., actual Used reindex to
+the selected union, no second normalization.
+
+Adopted formal exact prior E/K complete query patch: negative FullRaw,
+OrbitRaw, KRaw, complete remote and parent tags, all possible typed
+seed labels, actual held raw Bad face links before the true graph,
+no raw U/Z or extra hard factor. New actual trace field maskQuery
+and outside-free physical priorMaskQuery are derived from original
+complete query; same trace packet/support replay. Formal lane preparing
+the additional deterministic final assembly maskQueryExact proof
+(required by H structure and actual AssembledTraceExact, not a new
+arbitrary premise). Updated actual query source b958... sent but
+not adopted yet. Latest grouped pointwise predecessor price now is
+literal exact norm of the signed grouped actual coefficient, no
+independent priorGroupedPrice/Bound callback. Physical lane current
+static grouped domain cap source9378ae3f..., exact missing K assigned
+flag zero, true same chronological threshold/site receipt needed.
+
+Remaining: exact native final signed assembly composition; genuine
+complete all-Config potential local presence/physical registry,
+previous emitted q locality and inductive physical uniform rooted
+graded cap and same fit. No score credit.

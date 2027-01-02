@@ -32,6 +32,8 @@ import ActualCorrectedIntrinsicRegionReplayJan02
 import ActualCorrectedStaticMasterPriceTransportJan02
 import ActualEmittedWindowMaskQueriesJan02
 import ActualIntrinsicLocalPriorCompleteQueryJan02
+import ActualCurrentGroupedPriorStaticReceiverJan02
+import ActualHistoricalRestoredOwnerQFlagJan02
 import ActualCorrectedUniformLabelMajorantJan02
 import ActualCorrectedStaticPriceIsoJan02
 import ActualCorrectedScoreFixedCapsJan02
@@ -10089,6 +10091,74 @@ theorem actualExplicitMasterStructuralPriorGeometryEqJan02(p p':GB)(e:Copy)(k:Ke
     unfold actualExplicitPriorOwnerFullRawJan02
     rw [hprior,hgeo,hOrbit,hS,hl]
 
+/-- Actual original remote geometry equality on the reconstructed
+local owner. Retain the complete outer H600 site query,
+not just the final Boolean result. -/
+theorem actualExplicitMasterStructuralRemote600EqJan02(p p':GB)(e:Copy)(k:Key)
+    (he:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e))
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)
+    (hv':actualOldValidBasisProvenance432 (ga p') (gbs p')∧(gbs p').length=GlobalRoles.length∧
+      (gcs p').length=GlobalRoles.length∧(gc p')⊆(gword p').value.raw.toFinset)
+    (hm:actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p))
+    (hm':actualOldProvenancePhysicalMatch432 WMaster (ga p') (gc p') (gd p'))
+    (ht:actualExplicitMasterStructuralTraceEqJan02 (actualExplicitGlobalOwnerTraceJan02 p k)
+      (actualExplicitGlobalOwnerTraceJan02 p' k))
+    (hS:originalESupport p.1.1 e=originalESupport p'.1.1 e)
+    (hRaw:globalFullRaw p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) e=
+      globalFullRaw p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p') e):
+    actualOldWholeSiteRemote600Read432 C.gaugeStep.L r
+      (explicitWholeSiteFullRemoteRosterJan02 (fun e:E=>mult (.inl e)) Tree
+        (globalRemote p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p))
+        (globalFullRaw p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p))) e=
+    actualOldWholeSiteRemote600Read432 C.gaugeStep.L r
+      (explicitWholeSiteFullRemoteRosterJan02 (fun e:E=>mult (.inl e)) Tree
+        (globalRemote p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p'))
+        (globalFullRaw p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p'))) e:=by
+  classical
+  have hkey:∀q∈EownerKeys e,q=k:=by
+    intro q hq
+    exact actualOldComponentInheritedRole_injectiveSome432 DMn.shape SLMn.shape mult Bset Kset O
+      q k (.inl e) (Finset.mem_filter.mp hq).2 he
+  have hlocal:=actualExplicitMasterTraceStructuralELocalEqJan02 p p' k hv hv' hm hm' ht
+  have hproj:=actualExplicitMasterTraceStructuralEProjectedStencilEqJan02 p p' k hv hv' hm hm' ht
+  let R:=explicitWholeSiteFullRemoteRosterJan02 (fun e:E=>mult (.inl e)) Tree
+    (globalRemote p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p))
+    (globalFullRaw p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p))
+  let R':=explicitWholeSiteFullRemoteRosterJan02 (fun e:E=>mult (.inl e)) Tree
+    (globalRemote p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p'))
+    (globalFullRaw p'.1.1 (Marks p') (gcs p') (gj p') (ga p') (gc p') (gd p') (gbs p'))
+  have hs:R.stencil e=R'.stencil e:=by
+    dsimp only [R,R',explicitWholeSiteFullRemoteRosterJan02,actualExplicitMasterPriorRemoteJan02]
+    rw [hS]
+    congr 1
+    apply Finset.biUnion_congr rfl
+    intro q hq; rw [hkey q hq,hlocal,hproj]
+  have hb:R.short e=R'.short e:=by
+    dsimp only [R,R',explicitWholeSiteFullRemoteRosterJan02,actualExplicitMasterPriorRemoteJan02]
+    congr 1
+    constructor <;> intro h q hq
+    · rw [hkey q hq,←hlocal]
+      exact h q hq
+    · rw [hkey q hq,hlocal]
+      exact h q hq
+  have hr:R.rectangle e=R'.rectangle e:=by
+    dsimp only [R,R',explicitWholeSiteFullRemoteRosterJan02,actualExplicitMasterPriorRemoteJan02]
+    apply Finset.biUnion_congr rfl
+    intro q hq; rw [hkey q hq,hlocal]
+  have hn:R.nonTree e=R'.nonTree e:=by
+    dsimp only [R,R',explicitWholeSiteFullRemoteRosterJan02,actualOldWholeSiteActualNonTreeInputs432]
+    rw [hRaw]
+  have hcore:actualOldWholeSiteRemoteTestCore432 C.gaugeStep.L R e=
+      actualOldWholeSiteRemoteTestCore432 C.gaugeStep.L R' e:=by
+    unfold actualOldWholeSiteRemoteTestCore432
+    rw [hs,hb,hr,hn]
+  have h600:actualOldWholeSiteRemote600Read432 C.gaugeStep.L r R e=
+      actualOldWholeSiteRemote600Read432 C.gaugeStep.L r R' e:=by
+    unfold actualOldWholeSiteRemote600Read432
+    rw [hcore]
+  exact h600
+
 theorem actualExplicitMasterStructuralRemoteDecisionEqJan02(p p':GB)(e:Copy)(k:Key)
     (he:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e))
     (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
@@ -12693,6 +12763,70 @@ theorem actualExplicitMasterFinalGuardExactJan02(k:Key):
         simp only [explicitWholeSiteRecipeJan02,actualExplicitMasterPriorRecipeJan02]
         rw [hKraw]
 
+/-- Exact per-key derived prior mask query after reconstructing
+the whole actual branch (not an independent witness premise).
+It uses the same original local structural first/region/slot
+correspondence, full raw/orbit and actual H600 geometry. -/
+theorem actualExplicitMasterFinalMaskQueryExactJan02(k:Key):
+    (actualExplicitGlobalOwnerTraceJan02 pF k).maskQuery=(t k).maskQuery:=by
+  classical
+  let p:=F.witness (F.component k)
+  have hv:=actualExplicitMasterFinalValidJan02 t X F Y
+  have hm:=actualExplicitMasterFinalMatchedJan02 t X F Y
+  have hp:=actualExplicitMasterSelectedFamilyAdmittedJan02 t X F k
+  have hv':=actualExplicitMasterGlobalBranchValidJan02 p hp
+  have hm':actualOldProvenancePhysicalMatch432 WMaster (ga p) (gc p) (gd p):=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02 actualExplicitCompleteGlobalBranchJan02 at hp
+    split at hp
+    · exact hp.2
+    · exact False.elim hp
+  have ht:∀q,F.component q=F.component k→actualExplicitMasterStructuralTraceEqJan02
+      (actualExplicitGlobalOwnerTraceJan02 pF q) (actualExplicitGlobalOwnerTraceJan02 p q):=by
+    intro q hq
+    rw [←hq,←F.traceExact q]
+    exact actualExplicitMasterFinalStructuralEqJan02 t X F Y q
+  have hbase:=ht k rfl
+  rw [F.traceExact k]
+  change MasterPriorMaskQuery pF.1.1 (Marks pF) (gcs pF) (gj pF) (ga pF) (gc pF) (gd pF) (gbs pF) k=
+    MasterPriorMaskQuery p.1.1 (Marks p) (gcs p) (gj p) (ga p) (gc p) (gd p) (gbs p) k
+  cases h:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k with
+  | none=>simp [h]
+  | some role=>
+    cases role with
+    | inl e=>
+      have ⟨hS,hRaw,hOrbit⟩:=actualExplicitMasterStructuralPriorGeometryEqJan02 pF p e k F.component
+        h hv hv' hm hm'
+        (actualExplicitMasterProvisionalOrbitLocalJan02 t X F Y k)
+        (actualExplicitMasterSelectedFamilyWitnessOrbitLocalJan02 t X F k hv') ht
+      have h600:=actualExplicitMasterStructuralRemote600EqJan02 pF p e k h hv hv' hm hm' hbase hS hRaw
+      simp only [h,actualIntrinsicPriorECompleteQueryJan02,actualIntrinsicPriorERemoteTestLinksJan02,
+        actualOldWholeSiteCompleteRemoteQuery432,actualOldWholeSiteFreezeTestLinks432]
+      rw [h600,hRaw,hOrbit]
+    | inr other=>
+      cases other with
+      | inl a=>simp [h]
+      | inr q=>
+        have hl:=actualExplicitMasterTraceStructuralSourceEqJan02 pF p k hbase
+        have hgeo:=actualExplicitMasterTraceStructuralGeometryEqJan02 pF p k hv hv' hm hm' hbase
+        have hprior:MasterPriorArguments (gcs pF) (gbs pF) k=MasterPriorArguments (gcs p) (gbs p) k:=by
+          rw [actualExplicitMasterPriorReadsOfValidJan02 pF hv k,actualExplicitMasterPriorReadsOfValidJan02 p hv' k]
+          unfold actualExplicitMasterTracePriorReadsJan02
+          rw [hbase.2.1]
+        have hKraw:actualExplicitMasterKFullRawJan02 pF.1.1 (Marks pF) (gcs pF) (gj pF)
+          (ga pF) (gc pF) (gd pF) (gbs pF) q=
+          actualExplicitMasterKFullRawJan02 p.1.1 (Marks p) (gcs p) (gj p)
+            (ga p) (gc p) (gd p) (gbs p) q:=by
+          unfold actualExplicitMasterKFullRawJan02
+          apply Finset.biUnion_congr rfl
+          intro b hb
+          have hk:b=k:=actualOldComponentInheritedRole_injectiveSome432 DMn.shape SLMn.shape mult Bset Kset O
+            b k (.inr (.inr q)) (Finset.mem_filter.mp hb).2 h
+          rw [hk]
+          unfold actualExplicitPriorOwnerFullRawJan02
+          rw [hl,hgeo,hprior]
+        simp only [h]
+        rw [hKraw]
+
 /-- Concrete checks of the actual deterministic assembled branch.
 The original whole-site legality (including genuine residual
 P.other), complete per-key owner/guard data and ordered selected
@@ -12724,6 +12858,7 @@ structure ActualExplicitMasterAssemblyChecksJan02 where
   EvariantExact:∀k,(traceA k).Evariant=(t k).Evariant
   defaultExact:∀k,(traceA k).defaultRepresentative=(t k).defaultRepresentative
   guardExact:∀k,(traceA k).guard=(t k).guard
+  maskQueryExact:∀k,(traceA k).maskQuery=(t k).maskQuery
 /-- All former H ordered trace, original matching, rare and
 guard checks are now constructed from the selected actual
 source family. The actual full graph equality is supplied
@@ -12770,6 +12905,7 @@ def actualExplicitMasterAssemblyChecksFromSelectedFamilyJan02:
   defaultExact:=actualExplicitMasterAssembleDefaultExactFromWitnessJan02 t X Y selectedZ
     (fun k=>F.witness (F.component k)) F.traceExact
   guardExact:=actualExplicitMasterFinalGuardExactJan02 t X F Y
+  maskQueryExact:=actualExplicitMasterFinalMaskQueryExactJan02 t X F Y
 
 variable (H:ActualExplicitMasterAssemblyChecksJan02 t X Y Z)
 
@@ -12808,6 +12944,7 @@ theorem actualExplicitMasterAssembleTraceExactJan02(k:Key):traceA k=t k:=by
   have h5:=H.EvariantExact k
   have h6:=H.defaultExact k
   have h7:=H.guardExact k
+  have h8:=H.maskQueryExact k
   cases traceA k
   cases t k
   simp_all
@@ -14013,6 +14150,59 @@ for every member of the actual type of exponent copies of e.
 Do not import a second factorial or outer embedding multiplicity.
 -/
 
+/-- Historical grouped E and K support used by the CURRENT
+original guard. The E support is the actual previous physical
+emitted group, not the full remote query halo. K is the
+original restored owner support and exact assigned flags. -/
+def actualExplicitMasterHistoricalPriorSupportJan02:E⊕K→Finset (Site N.val)
+  | .inl e=>actualExplicitMasterGroupedESupportJan02 priorQSupport e
+  | .inr q=>KPacking.original q
+
+theorem actualExplicitMasterESupportGroupedExactJan02(l:PhysicalSource)(e:Copy):
+    originalESupport l e=
+      actualExplicitMasterHistoricalPriorSupportJan02 (.inl e.1):=by
+  classical
+  unfold actualExplicitMasterESupportJan02
+  ext x
+  constructor
+  · intro hx
+    obtain ⟨k,hk,hx⟩:=Finset.mem_biUnion.mp hx
+    have hrole:actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e):=
+      (Finset.mem_filter.mp hk).2
+    rcases k with ⟨k,hk0⟩
+    rcases k with k|⟨k|⟨k|k⟩⟩
+    · simp [actualOldComponentInheritedRole432] at hrole
+    · simp [actualOldComponentInheritedRole432] at hrole
+    · simp [actualOldComponentInheritedRole432] at hrole
+    · rcases k with ⟨ek,i⟩
+      cases ek with
+      | inl f=>
+        have he:(⟨f,i⟩:Copy)=e:=by simpa [actualOldComponentInheritedRole432] using hrole
+        rw [←he]
+        simpa [actualExplicitMasterOriginalESupportJan02,actualExplicitMasterHistoricalPriorSupportJan02] using hx
+      | inr p=>simp [actualOldComponentInheritedRole432] at hrole
+  · intro hx
+    refine Finset.mem_biUnion.mpr ⟨copyKey (.inl e.1) e.2,?_,?_⟩
+    · exact Finset.mem_filter.mpr ⟨List.mem_toFinset.mpr (hAll _),by
+        cases e; simp [actualIncomingCopyKey,actualOldComponentInheritedRole432]⟩
+    · simpa [actualExplicitMasterOriginalESupportJan02,actualIncomingCopyKey,
+        actualExplicitMasterHistoricalPriorSupportJan02] using hx
+
+theorem actualExplicitMasterLocalHistoricalESupportJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)(e:Copy):
+    (actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).ESupport e=
+      actualExplicitMasterHistoricalPriorSupportJan02 (.inl e.1):=by
+  unfold actualExplicitMasterCertifiedLocalGuardJan02 certifySelectedPriorGuardJan02
+    explicitWholeSiteRecipeJan02 actualExplicitMasterPriorRecipeJan02
+  exact actualExplicitMasterESupportGroupedExactJan02 _ e
+
+theorem actualExplicitMasterLocalHistoricalKSupportJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)(q:K):
+    (actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).KSupport q=
+      actualExplicitMasterHistoricalPriorSupportJan02 (.inr q) ∧
+    (actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).KFlags q=KPacking.flags q:=by
+  exact ⟨rfl,rfl⟩
+
 /-- Genuine previous complete grouped E/K cap after the
 original chronological cancellation/fit. This is distinct
 from positive sum of individual emitted Q path prices: the
@@ -14048,7 +14238,7 @@ def actualExplicitMasterGuardedPriorRolePriceAtJan02(anchor:Key)(σ:Signature)
   fun role I B=>match role with
     | .inl e=>if actualOldOccupiedIncomingGood432 (A.rawNative z) v.t (R.ESupport e)=true∧
         actualOldOccupiedHardProduct432 A χhard (R.Ehard e) z≠0 then
-          actualExplicitMasterEffectivePriorPriceJan02 (A.rawNative z) (.inl e.val) I B
+          actualExplicitMasterEffectivePriorPriceJan02 (A.rawNative z) (.inl e.1) I B
         else 0
     | .inr (.inl _)=>if I=∅ ∧ B=∅ then 1 else 0
     | .inr (.inr q)=>if actualOldOccupiedIncomingGood432 (A.rawNative z) v.t (R.KSupport q\R.KFlags q)=true∧
@@ -14099,7 +14289,7 @@ theorem actualExplicitMasterGuardedPriorRolePriceBoundJan02(anchor:Key)(σ:Signa
   rcases role with e|⟨o|q⟩
   · change ‖actualOutputCoefficient B ((actualOldOccupiedGuardedPrior432 T R).oldE e I)‖≤_
     change _≤if R.good e=true∧R.hardE e≠0 then
-      actualExplicitMasterEffectivePriorPriceJan02 (A.rawNative z) (.inl e.val) I B else 0
+      actualExplicitMasterEffectivePriorPriceJan02 (A.rawNative z) (.inl e.1) I B else 0
     split
     · apply actualOldOccupiedGuardedEReadPrice432 T R e I B
       · unfold T
@@ -14421,7 +14611,7 @@ norm, NOT the sum of absolute pre-cancellation q emissions.
 The comparison role contributes exactly the original unit. -/
 def actualExplicitMasterStaticPriorRolePriceJan02(groupCap:E⊕K→Finset Mark→Bs→ℝ):
     ActualOldComponentInheritedRole432 DMn.shape SLMn.shape mult→Finset Mark→Bs→ℝ
-  | .inl e,I,B=>groupCap (.inl e.val) I B
+  | .inl e,I,B=>groupCap (.inl e.1) I B
   | .inr (.inl _),I,B=>if I=∅∧B=∅ then 1 else 0
   | .inr (.inr q),I,B=>groupCap (.inr q) I B
 
@@ -14434,8 +14624,8 @@ theorem actualExplicitMasterGuardedStaticPriorBoundJan02(anchor:Key)(σ:Signatur
         ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).ESupport e)=true→
       actualOldOccupiedHardProduct432 (Aσ anchor σ) χhard
         ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).Ehard e) z≠0→
-      actualExplicitMasterEffectivePriorPriceJan02 ((Aσ anchor σ).rawNative z) (.inl e.val) I B≤
-        groupCap (.inl e.val) I B)
+      actualExplicitMasterEffectivePriorPriceJan02 ((Aσ anchor σ).rawNative z) (.inl e.1) I B≤
+        groupCap (.inl e.1) I B)
     (hK:∀q:K,∀I B z,live z→
       actualOldOccupiedIncomingGood432 ((Aσ anchor σ).rawNative z) v.t
         ((actualExplicitMasterCertifiedLocalGuardJan02 anchor σ ls).KSupport q\
@@ -14450,7 +14640,7 @@ theorem actualExplicitMasterGuardedStaticPriorBoundJan02(anchor:Key)(σ:Signatur
           actualExplicitMasterStaticPriorRolePriceJan02 groupCap role I B:=by
   intro role I B
   rcases role with e|⟨q|q⟩
-  · refine ⟨hG (.inl e.val) I B,?_⟩
+  · refine ⟨hG (.inl e.1) I B,?_⟩
     intro z hz
     unfold actualExplicitMasterGuardedPriorRolePriceAtJan02 actualExplicitMasterStaticPriorRolePriceJan02
     split
@@ -14466,6 +14656,59 @@ theorem actualExplicitMasterGuardedStaticPriorBoundJan02(anchor:Key)(σ:Signatur
     next hh=>exact ⟨(norm_nonneg _).trans (actualExplicitMasterEffectivePriorPriceBoundJan02 _ _ _ _),
       hK q I B z hz hh.1 hh.2⟩
     next hh=>exact ⟨le_rfl,hG _ _ _⟩
+
+/-- Canonical historical grouped cap on its real physical
+domain. The support and assigned flags are those of the
+actual previous emitter, reentered by the true current
+guard threshold. Empty domain has cap zero. -/
+def actualExplicitMasterHistoricalGroupedCapJan02:E⊕K→Finset Mark→Bs→ℝ:=
+  actualHistoricalMinimalGroupedCapJan02 P
+    (fun U=>actualCurrentPriorBadSetJan02 U v.t)
+    actualExplicitMasterHistoricalPriorSupportJan02 KPacking.flags
+
+/-- True previous fitted cap envelope and true missing-flag
+zero of its original restored q syntax suffice to construct
+the entire static current prior role price. Neither hE nor
+hK is a freely supplied current class numeric bound. The
+historical same-grid/threshold emitter reentry must actually
+supply these previous-law receipts before fit. -/
+theorem actualExplicitMasterHistoricalPriorStaticBoundJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (χhard:Link N.val→ℝ→ℝ)(live:((Aσ anchor σ).used→ℝ)→Prop)
+    (oldCap:E⊕K→Finset Mark→Bs→ℝ)(hOld0:∀e I B,0≤oldCap e I B)
+    (hOld:∀U e I B,actualHistoricalPriorDomainJan02
+      (fun U=>actualCurrentPriorBadSetJan02 U v.t)
+      actualExplicitMasterHistoricalPriorSupportJan02 KPacking.flags e U→
+      actualHistoricalPointGroupedPriceJan02 P U e I B≤oldCap e I B)
+    (hQzero:∀U k I B d,d∈KPacking.flags k→d∉actualCurrentPriorBadSetJan02 U v.t→
+      ∀q∈(P U).keys,(P U).emission q=.inr k→(P U).raw q I B=0):
+    ∀role I B,0≤actualExplicitMasterStaticPriorRolePriceJan02
+      actualExplicitMasterHistoricalGroupedCapJan02 role I B∧
+      ∀z,live z→0≤actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ ls χhard z role I B∧
+        actualExplicitMasterGuardedPriorRolePriceAtJan02 anchor σ ls χhard z role I B≤
+          actualExplicitMasterStaticPriorRolePriceJan02 actualExplicitMasterHistoricalGroupedCapJan02 role I B:=by
+  apply actualExplicitMasterGuardedStaticPriorBoundJan02 anchor σ ls χhard live
+  · exact actualHistoricalMinimalGroupedCapNonnegJan02 P
+      (fun U=>actualCurrentPriorBadSetJan02 U v.t)
+      actualExplicitMasterHistoricalPriorSupportJan02 KPacking.flags oldCap hOld0 hOld
+  · intro e I B z hz hgood hhard
+    rw [actualExplicitMasterEffectivePriorPriceExactJan02]
+    rw [actualExplicitMasterLocalHistoricalESupportJan02 anchor σ ls e] at hgood
+    exact actualHistoricalMinimalGroupedCapValidJan02 P
+      (fun U=>actualCurrentPriorBadSetJan02 U v.t)
+      actualExplicitMasterHistoricalPriorSupportJan02 KPacking.flags oldCap hOld0 hOld
+      ((Aσ anchor σ).rawNative z) (.inl e.1) I B
+      (actualCurrentPriorGoodEmptyBadJan02 _ v.t _ hgood)
+  · intro q I B z hz hgood hhard
+    rw [actualExplicitMasterEffectivePriorPriceExactJan02]
+    rw [(actualExplicitMasterLocalHistoricalKSupportJan02 anchor σ ls q).1,
+      (actualExplicitMasterLocalHistoricalKSupportJan02 anchor σ ls q).2] at hgood
+    exact actualHistoricalGuardedGroupedKCapJan02 P
+      (fun U=>actualCurrentPriorBadSetJan02 U v.t)
+      actualExplicitMasterHistoricalPriorSupportJan02 KPacking.flags oldCap hOld0 hOld
+      ((Aσ anchor σ).rawNative z) q I B (KPacking.flagsSub q)
+      (actualCurrentPriorGoodNoBadJan02 _ v.t _ hgood)
+      (fun d hd hm=>hQzero ((Aσ anchor σ).rawNative z) q I B d hd hm)
 
 /-- Exact static cap list bound on every actual selected
 score factor. There is no free per-factor polynomial exponent.

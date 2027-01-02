@@ -144,3 +144,17 @@ the genuine previous fitted weighted rooted norm on the original
 E-good / K-assigned-and-outside-good domain, with exact missing-flag
 zero and same chronological threshold; no cap is inferred on arbitrary
 U outside that actual domain.
+
+The actual current static prior price now has the explicit
+historical grouped minimal cap source, with current E support
+exactly the previous grouped E label support (all numbered
+E copies share that support), K full original support and
+assigned flags exactly KPacking. Thus the current class hE/hK
+price inputs reduce to the genuine previous-law domain cap
+and actual missing-assigned-flag q zero, by the true current
+literal flag predicate. The physical lane has the actual
+same chronological threshold and original restored owner
+flag syntax sources; their exact historical emitter binding
+and true measured rooted cap remain explicit. The actual
+numbered E carrier is Sigma, so its selected grouped label
+projection is first field, not subtype-value projection.
