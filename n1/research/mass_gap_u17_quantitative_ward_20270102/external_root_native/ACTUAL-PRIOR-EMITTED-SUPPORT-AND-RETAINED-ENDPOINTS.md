@@ -150,3 +150,25 @@ the geometric support mechanism for the small-base lift, provided actual
 integrated records and the final fitted emitter are instantiated with the
 described true trace register and X equalities. The independent source
 compile and end-to-end all-depth receiver are still outstanding.
+
+## 5. Clarification: current numerical H is not the full emitted observer registry
+
+The construction lane's newer actual static emitter has
+H_emitted = H_current union outputFlagRead union seedRead.
+Sections 1--4 prove endpoint containment only for H_current,
+the exact final selected numerical GlobalTable.keyCoarse union.
+They do not prove endpoint containment for H_emitted. The
+outputFlagRead contributes the fixed incident-face margin
+described above. The additional seedRead registers the
+deterministic complete positive/negative local seed query
+roster and outside-identity admission observers: H200,
+H300, H304 and their exact incident/versioned query reads.
+It can extend a distance of order r beyond the component X.
+These are observer dependencies, not new previous numerical
+Used or a basis output site. They must stay distinct when
+constructing the prior base connected cover; a proof of the
+complete actual observer halo from the original typed query
+geometry and its previous-scale projection is necessary.
+In particular the one-face margin is NOT a bound for the
+entire final emitted H. No exact all-short E final rectangle
+claim follows merely from H_current endpoint containment.
