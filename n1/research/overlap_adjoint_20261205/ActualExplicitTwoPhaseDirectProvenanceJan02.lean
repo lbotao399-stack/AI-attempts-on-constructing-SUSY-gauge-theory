@@ -1,4 +1,5 @@
 import OriginalActualCenteredCellLabelCount851
+import ActualCanonicalR0NarrowTrialJan02
 import ActualCanonicalR0RealProductJan02
 import ActualFiniteWeightedJointIntegrabilityJan02
 import ActualLemma11UsedComponentGaussian432
@@ -18471,6 +18472,76 @@ theorem actualExplicitMasterComplexLossFromCoverJan02(anchor:Key)(σ:Signature)
       have h:=mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_left hc
         (show 0≤6*(C.gaugeStep.L:ℝ)^4 by positivity)) hε
       nlinarith))
+
+/-- Original narrow complex trial strip at reference y pays
+the actual complete selected support dimension: coefficient
+108 L^4 (2b+1)^4/(1+log y)^60 per true cover ball.
+No volume factor and no separate measure. -/
+theorem actualExplicitMasterNarrowTrialCoverLossJan02(anchor:Key)(σ:Signature)
+    (b:ℕ)(hLog:0<1+Real.log y)(hβ:0<β.re)(hScale:y≤2*β.re)
+    (hStrip:|β.im|≤3*y/(1+Real.log y)^30):
+    (‖β‖/β.re)^((Fintype.card (Aσ anchor σ).used:ℝ)/2)≤
+      Real.exp (108*(C.gaugeStep.L:ℝ)^4*(2*(b:ℝ)+1)^4*
+        (actualHistoricalCoverNumberJan02 b σ.support:ℝ)/(1+Real.log y)^60):=by
+  have hDisk:=actualCanonicalR0NarrowTrialJan02 β y (1+Real.log y) hLog hβ hScale hStrip
+  have hLoss:=actualExplicitMasterComplexLossFromCoverJan02 anchor σ b
+    (18/(1+Real.log y)^60) (by positivity) hβ hDisk
+  convert hLoss using 1
+  congr 1
+  ring
+
+/-- Genuine reference threshold on this actual chronological
+stage, not the fitted coupling center. -/
+theorem actualExplicitMasterReferenceThresholdSqJan02
+    (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y)):
+    y*v.t^2=Real.exp (2*(Real.log (Real.log y))^2):=by
+  have ht:v.t=actualHistoricalReferenceTauJan02 y:=by
+    rw [H.actualScalars,H.actualY]
+    rfl
+  rw [ht,actualHistoricalReferenceTauJan02,mul_pow,inv_pow,Real.sq_sqrt hy.le]
+  rw [←mul_assoc,mul_inv_cancel₀ hy.ne',one_mul,pow_two,←Real.exp_add]
+  congr 1
+  ring
+
+/-- Actual single owner gain after the genuine prescribed
+reference t(y) and narrow positive beta fit: finite original
+owner seed count is charged ONCE, not once per optional
+affected ticket or failed post path. -/
+theorem actualExplicitMasterOwnerGainFromReferenceJan02
+    (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))
+    (anchor:Key)(σ:Signature)(ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (c:ℝ)(hc:0≤c)(hScale:y≤2*β.re):
+    (∏o∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,
+      Real.exp (-β.re*c*v.t^2*(nativeOwnerCount OG.sites OG.r o:ℝ)/2))≤
+    ∏o∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,
+      Real.exp (-c*Real.exp (2*(Real.log (Real.log y))^2)*
+        (nativeOwnerCount OG.sites OG.r o:ℝ)/4):=by
+  apply Finset.prod_le_prod (fun _ _=>Real.exp_nonneg _)
+  intro o _
+  apply Real.exp_le_exp.mpr
+  have hτ:=actualExplicitMasterReferenceThresholdSqJan02 H
+  have h:=mul_le_mul_of_nonneg_right hScale
+    (show 0≤c*v.t^2*(nativeOwnerCount OG.sites OG.r o:ℝ) by positivity)
+  rw [←hτ]
+  nlinarith
+
+/-- The rare Gaussian factor is paid once per distinct
+actual rare representative, not per selected E companion
+or default appearance. -/
+theorem actualExplicitMasterRareReferenceGainJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (Kc ac:ℝ)(ha:0≤ac)
+    (hDelay:6*Kc≤(δRare*standardScale/2)^2/2):
+    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+    Real.exp ((2*ac*Kc*(3:ℝ)-ac*(δRare*standardScale/2)^2)*
+      ((actualExplicitMasterRareLinkSetJan02 σ p).card:ℝ)/4)≤
+    Real.exp (-ac*(δRare*standardScale/2)^2*
+      ((actualExplicitMasterRareLinkSetJan02 σ p).card:ℝ)/8):=by
+  intro p
+  apply Real.exp_le_exp.mpr
+  have h:=mul_le_mul_of_nonneg_right hDelay
+    (show 0≤ac*((actualExplicitMasterRareLinkSetJan02 σ p).card:ℝ) by positivity)
+  nlinarith
 
 /-- Exact literal real factorization of the k=0 canonical
 physical R0. The original single Gaussian ratio fourth root
