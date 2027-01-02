@@ -5434,7 +5434,7 @@ actual argument-query/source recipes that preceded the final graph.
 The region pad query operands are accounted separately by the
 original picked word and regional SL label, not reverse-expanded
 from all final physical site support. -/
-def actualExplicitMasterNonRegionSeedQueriesJan02(p:GB)(k:Key):Finset RawSeedKey:=by
+def actualExplicitMasterNonRegionJoinedSeedQueriesJan02(p:GB)(k:Key):Finset RawSeedKey:=by
   classical
   let owner:=match k.val with
     | .inl o=>XuGap.ActualCorrectedOwnerBoundaryReplayJan02.actualOwnerBoundaryQueryJan02
@@ -5455,12 +5455,22 @@ def actualExplicitMasterNonRegionSeedQueriesJan02(p:GB)(k:Key):Finset RawSeedKey
     (actualExplicitGlobalOwnerTraceJan02 p k).maskQuery.1
   let window:=actualEmittedWindowMaskSeedsJan02 T cut wMaster Xseed r
     ((SkeletonOf p).keyRaw k) ((SkeletonOf p).keyZ k)
-  let near:=match k.val with
-    | .inr (.inr (.inl q))=>actualExplicitMasterOptionalNearSeedsJan02 q
-    | _=>∅
   let assignmentQueries:=actualExplicitMasterAssignmentOperandSeedsJan02 k
     (actualExplicitGlobalOwnerTraceJan02 p k).regions (actualExplicitGlobalOwnerTraceJan02 p k).assignment
-  exact owner∪currentC∪post∪prior∪window∪near∪assignmentQueries
+  exact owner∪currentC∪post∪prior∪window∪assignmentQueries
+
+
+/-- Optional H200/H300/H304 eligibility queries are genuine
+negative structural tests, not new graph support/Used. They
+must not be interpreted as additional mandatory B joins. -/
+def actualExplicitMasterOptionalNearQueryKeyJan02(k:Key):Finset RawSeedKey:=
+  match k.val with
+  | .inr (.inr (.inl q))=>actualExplicitMasterOptionalNearSeedsJan02 q
+  | _=>∅
+
+def actualExplicitMasterNonRegionSeedQueriesJan02(p:GB)(k:Key):Finset RawSeedKey:=
+  actualExplicitMasterNonRegionJoinedSeedQueriesJan02 p k∪
+    actualExplicitMasterOptionalNearQueryKeyJan02 k
 
 /-- Exact original region-word and regional closed scalar query
 operands. This is a metadata-only re-read of the genuine picked
@@ -5469,10 +5479,42 @@ raw paths or final coarse support is used. -/
 def actualExplicitMasterRegionSeedQueriesJan02(p:GB)(k:Key):Finset RawSeedKey:=
   actualExplicitMasterRegionOperandSeedsJan02 k (actualExplicitGlobalOwnerTraceJan02 p k).regions
 
-def actualExplicitMasterLocalSeedQueriesJan02(p:GB)(σ:Signature):Finset RawSeedKey:=
-  (σ.members.biUnion (fun k=>actualExplicitMasterNonRegionSeedQueriesJan02 p k∪
-    actualExplicitMasterRegionSeedQueriesJan02 p k))∪
+/-- Actual local source query classes remain distinct. The
+joined class is reconstructed from genuine owner/source
+queries and the stored path operations. Optional near tests
+are separate. Outside identity footprint is an admission
+observer, not an additional local owner choice or Used. -/
+def actualExplicitMasterLocalJoinSeedQueriesJan02(p:GB)(σ:Signature):Finset RawSeedKey:=
+  σ.members.biUnion (fun k=>actualExplicitMasterNonRegionJoinedSeedQueriesJan02 p k∪
+    actualExplicitMasterRegionSeedQueriesJan02 p k)
+
+def actualExplicitMasterLocalNearSeedQueriesJan02(σ:Signature):Finset RawSeedKey:=
+  σ.members.biUnion actualExplicitMasterOptionalNearQueryKeyJan02
+
+def actualExplicitMasterLocalOutsideObserverQueriesJan02(σ:Signature):Finset RawSeedKey:=
   actualIntrinsicMandatoryIdentityHitQueryJan02 Xseed C.gaugeStep.L r σ.support
+
+def actualExplicitMasterLocalSeedQueriesJan02(p:GB)(σ:Signature):Finset RawSeedKey:=
+  actualExplicitMasterLocalJoinSeedQueriesJan02 p σ∪
+    actualExplicitMasterLocalNearSeedQueriesJan02 σ∪
+    actualExplicitMasterLocalOutsideObserverQueriesJan02 σ
+
+/-- The actual complete query roster is unchanged by the
+semantic partition. Preserve all raw Bad held reads in the
+emitted history, while only the joining membership queries
+are eligible for physical owner-union reconstruction. -/
+theorem actualExplicitMasterLocalSeedQueryUnionExactJan02(p:GB)(σ:Signature):
+    actualExplicitMasterLocalSeedQueriesJan02 p σ=
+      (σ.members.biUnion (fun k=>actualExplicitMasterNonRegionSeedQueriesJan02 p k∪
+        actualExplicitMasterRegionSeedQueriesJan02 p k))∪
+      actualIntrinsicMandatoryIdentityHitQueryJan02 Xseed C.gaugeStep.L r σ.support:=by
+  classical
+  ext x
+  unfold actualExplicitMasterLocalSeedQueriesJan02 actualExplicitMasterLocalJoinSeedQueriesJan02
+    actualExplicitMasterLocalNearSeedQueriesJan02 actualExplicitMasterLocalOutsideObserverQueriesJan02
+    actualExplicitMasterNonRegionSeedQueriesJan02
+  simp only [Finset.mem_union,Finset.mem_biUnion]
+  aesop
 
 -- Numerical raw/coarse/Z registries are the literal selected
 -- original component fields, with no additional independent choice.
