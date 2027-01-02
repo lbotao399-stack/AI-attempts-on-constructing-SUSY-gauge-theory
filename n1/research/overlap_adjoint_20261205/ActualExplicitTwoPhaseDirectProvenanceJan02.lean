@@ -2583,6 +2583,47 @@ def globalELocalGeometry(k:Key)(_q:IndependentSource k)
       extraStencil:=anchors.biUnion (fun x=>Finset.univ.filter (fun z=>dist x z≤r))}
   | _=>{root:=0,fineCoverDiameter:=0,fineCoverDiameterNonneg:=le_rfl,extraStencil:=∅}
 
+/-- The complete selected ORIGINAL Wick decoration's geometric
+weight, not a price estimated from coefficient magnitudes. The
+accept record contributes the exact unit and no second path.
+This is a proof-only classification of the already chosen actual
+numbered paths: it does not change the original E base guard. -/
+def actualExplicitMasterAbsoluteDecorationWeightJan02
+    (l:ActualExplicitAbsoluteSlotLabelJan02
+      (actualOldResolvedOpen432 N M WMaster).bank
+      (actualOldResolvedPair432 N M WMaster).bank):ℝ:=
+  match l.2 with
+  | .inl p=>(actualOldResolvedOpen432 N M WMaster).bank.weight l.1 p.1 p.2
+  | .inr (.inl p)=>(actualOldResolvedPair432 N M WMaster).bank.weight l.1 p.1 p.2
+  | .inr (.inr _)=>1
+
+/-- Do not turn a long Wick decoration into a failed-short E
+base. The original d_Mf condition still supplies the SAME base
+rectangle; actual ordered paths beyond this independent threshold
+retain their own path-neighborhoods in globalELocalGeometry.
+The strict same-path weight/length comparison is supplied by
+the actual O/C path grammar and is needed for the long tail. -/
+def actualExplicitMasterEShortDecorationJan02
+    (labels:List (ActualExplicitAbsoluteSlotLabelJan02
+      (actualOldResolvedOpen432 N M WMaster).bank
+      (actualOldResolvedPair432 N M WMaster).bank)):Prop:=
+  ∀l∈labels,actualExplicitMasterAbsoluteDecorationWeightJan02 l≤
+    Real.exp (C.a*r)
+
+/-- On the literal actual chosen weight, the long branch carries
+one exponential reserve, without changing, removing or
+duplicating the selected numerical record. -/
+theorem actualExplicitMasterELongDecorationWeightJan02
+    (labels:List (ActualExplicitAbsoluteSlotLabelJan02
+      (actualOldResolvedOpen432 N M WMaster).bank
+      (actualOldResolvedPair432 N M WMaster).bank))
+    (h:¬actualExplicitMasterEShortDecorationJan02 labels):
+    ∃l∈labels,Real.exp (C.a*r)<actualExplicitMasterAbsoluteDecorationWeightJan02 l:=by
+  classical
+  unfold actualExplicitMasterEShortDecorationJan02 at h
+  push_neg at h
+  exact h
+
 -- Literal actual post key leaf, fixed before optional defaults.
 -- SL final .inr is the existing regional closed scalar bank.
 -- It always belongs to its original changed-region owner and
