@@ -1,0 +1,13 @@
+{
+  "module": "ActualNativePhysicalFinePathReach432",
+  "sourceSHA256": "9ef0b0a3e3de058e4c9a95709aa7f5a7c40084c24c7817c6c66991c87c97b2d3",
+  "logSHA256": "7bc9db67ca937e4edba6ec7fe375628f68f17d0c6c578604db9054324af49249",
+  "objectSHA256": "1518eadd033b0baec74a056cd6cee2e2e5c2f012258a15ccc79028ae15648cfc",
+  "directImportObjects": {
+    "ActualOldNativeLocalPhysicalParentSupReach432": "80dd8d05b6d9c8bc0e83c1fc941e30d24e844546e1f35e0cadb7273f1ef6ff2c",
+    "ActualNativePhysicalPathReach432": "ae8976c9fc49b5b5e0bfcd4fb6e9fde53eb0966639147285bf7c4ddccf40b25e",
+    "ActualOldNativePhysicalPrimitiveEndpoints432": "971977fd94557c280c6be8d06a7c501123566ada130839addc3902a2349c96cc"
+  },
+  "exit": 0,
+  "wallSeconds": 14.228695293000783
+}

@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativePhysicalBareBlockReach432",
+  "sourceSHA256": "acf6174015b917c91b02db3f2b4d28616b6fff415e28ee1f47f3dc5d8d81d960",
+  "logSHA256": "d90cebf40f750979a780d3af49dd2e5e1a89a1af389717d95e490a326de74dbd",
+  "objectSHA256": "e1b32bbbefc836a78cb97c988744497092f11d1f17ac05760a536b55f4b7051f",
+  "directImportObjects": {
+    "ActualNativePhysicalPathReach432": "ae8976c9fc49b5b5e0bfcd4fb6e9fde53eb0966639147285bf7c4ddccf40b25e",
+    "ActualOldNativeLocalPhysicalParentSupReach432": "80dd8d05b6d9c8bc0e83c1fc941e30d24e844546e1f35e0cadb7273f1ef6ff2c"
+  },
+  "exit": 0,
+  "wallSeconds": 71.38489085199762
+}
