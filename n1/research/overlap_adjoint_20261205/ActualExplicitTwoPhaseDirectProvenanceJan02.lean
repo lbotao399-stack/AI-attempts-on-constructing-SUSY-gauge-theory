@@ -39,6 +39,9 @@ import ActualExplicitPickedRegionReadBridgeJan02
 import ActualExplicitGlobalMatchingFromFibersJan02
 import ActualExplicitProjectedFiberGraphJan02
 import ActualExplicitTraceOrbitReplayJan02
+import ActualExplicitBasisFamilyReplayJan02
+import ActualChronologicalConnectedFullBank432
+import ActualOldFinalOutputFlagPredicateRead432
 import ActualRatioPhysicalColorSaturationJan02
 import ActualOrdinaryMeanDetColorJan02
 import ActualFreshCShortPhysicalSelectorJan02
@@ -53,6 +56,7 @@ import ActualCorrectedCurrentNonratioJan02
 import ActualCorrectedDefaultRareArgsJan02
 import ActualCorrectedOriginalGaugeScheduleJan02
 import ActualCorrectedVariableGaugeScheduleJan02
+import ActualCorrectedLiteralT0ReferenceJan02
 import ActualCorrectedScheduledPhysicalMetricJan02
 import ActualOriginalRHSBranchTableWithMarginJan02
 import ActualCorrectedRegionalClosedScalarJan02
@@ -73,17 +77,15 @@ import ActualOldCurrentOptionalUnitPrior432
 import B7ActualOldGammaFullOwnerRoster432
 import ActualOldReverseLocalOwnerScalarPrice432
 import ActualOldOccupiedPhysicalGuardedPrior432
-import B7ActualOldOneUsedRareChosenExtra432
-import B7ActualOldChronologicalOneUsedGraphScalarComponentRefs432
 import B7ActualOldChronologicalOneUsedSymGraphContourRead432
 import B7ActualOldSymScalarSelectedFixedLabelIdentity432
-import ActualOldLaterSelectedProvenanceConditionalRaw432
+import ActualOldLaterSelectedProvenanceDirectRead432
 import ActualOldLaterStructuralComponentMask432
 import B7ActualOldRareSeparateProfileOriginalIdentity432
 import B7ActualOldRHSXiPhysicalSample432
 import ActualOldRHSRepairReferenceBorel432
 import B7ActualOldRHSXiDecodedInstruction432
-import B7ActualOldOuterSampleChartRebind432
+import ActualExplicitOuterSampleChartJan02
 import B7ActualOldRHSConcreteProvenanceRemotePacketTable432
 import B7ActualOldWholeSiteRemoteGeometry432
 import B7ActualOldComparisonPickedRegionReadRoster432
@@ -147,16 +149,25 @@ variable (S:ActualExplicitClassicalGaugeCarrierJan02 N M Read J)
 local notation "C" => S.template.common
 local notation "Tree" => S.tree
 variable (hForest:S.template.common.forest=
-  actualOldOuterSampleForest432 sample C.gaugeStep C.hNM)
+  actualExplicitOuterSampleForestJan02 sample C.gaugeStep C.hNM)
 variable (V:Config M.val)
 variable (T:ActualOldOrdinarySharedReferenceTable432 (I:=I) C.gaugeStep C.hNM C.cutF V)
+-- The admissible fresh table is the ORIGINAL literal all-H
+-- Borel compact chosen T0 on this same sampled FrameOrder.
+-- The generic I in this source is instantiated to the native
+-- literal offset label type (no arbitrary measured table).
+local notation "actualSampleFrameOrder"=>actualExplicitOuterSampleFrameOrderJan02 sample
+variable (literalT0Seam:actualCorrectedLiteralCopiedFieldSeamJan02
+  (step:=C.gaugeStep) C.cutF V)
+variable (literalT0Receipt:HEq T (actualCorrectedLiteralT0ReferenceJan02
+  (hNM:=C.hNM) C.cutF V actualSampleFrameOrder literalT0Seam))
 variable (v:ActualPhysicalRowScalars)
 variable (Qcopy:Config M.val)
 variable (cut:ℕ)(sites:Seed→Finset (NativeSite M.val))(r:ℝ)
 local notation "Act" => ActualOldOrdinaryActiveCol432 N M C.gaugeStep.L sites r Tree
 variable (Sraw:Finset (Link N.val))(Zreads:Finset Act)
 
-local notation "UF"=>actualOldOuterSampleFrozenField432 sample
+local notation "UF"=>actualExplicitOuterSampleFrozenFieldJan02 sample
 variable (dchart cfrozen:ℝ)(χfrozen:ℝ→ℝ)
 variable (unused:Act→ℝ)(y:ℝ)(hy:0<y)
 local notation "Used" => actualExplicitGaugeUsedJan02 S.template sites r Sraw Zreads
@@ -723,8 +734,8 @@ variable (axialDecode:Site M.val→TagA→I×FrameOrder)
 variable (member:Link M.val→TagB→I)
 variable (decode:Link M.val→(Fin C.gaugeStep.J→Box0)→TagB)
 variable (δF δQ Cn:ℝ)(hδ:δQ≤1)
-local notation "a"=>actualOldOuterSampleSiteTag432 sample
-local notation "b"=>actualOldOuterSampleBondTag432 sample
+local notation "a"=>actualExplicitOuterSampleSiteTagJan02 sample
+local notation "b"=>actualExplicitOuterSampleBondTagJan02 sample
 local notation "G" => actualOldRawSharedLiftPredictorGeometry432 T axialDecode member decode δF δQ Cn
 local notation "Moving" => actualOldReverseHeldTaggedMovingInput432 G A a b hδ C.gaugeHs C.gaugeStep
   C.row v V C.cutC cut
@@ -1830,6 +1841,8 @@ theorem actualExplicitMasterScheduledFinePlateauJan02:
 
 local notation "actualStageLegality"=>
   actualGaugeScheduleLegal ∧ 0<κmin ∧
+  HEq T (actualCorrectedLiteralT0ReferenceJan02 (hNM:=C.hNM) C.cutF V
+    actualSampleFrameOrder literalT0Seam) ∧
   ratioSelected⊆ratioKeep ∧
   (∀q:O,match globalTicket.val q with
     | .determinant p=>p.val∈detMasterKeep
@@ -4477,6 +4490,51 @@ local notation "AOP"=>(actualOldResolvedOpen432 N M WMaster).bank
 local notation "ACP"=>(actualOldResolvedPair432 N M WMaster).bank
 local notation "idxLen"=>(actualOldThreeListWord ([]:List (OldRawIndex N.val))
   (AA.sort (·≤·)) (CC.sort (·≤·))).length
+/-- Original complete local incoming first sets are disjoint
+within their actual numbered source component. Across different
+components, a repeated signed physical input would have the same
+projected site token, violating disjoint complete support. -/
+theorem actualExplicitMasterAssembledBasisValidFromLocalJan02
+    (component:Key→Key)(support:Key→Finset (NativeSite M.val))
+    (hSame:∀i j:Fin GlobalRoles.length,i≠j→component (iRole i)=component (iRole j)→
+      Disjoint (firsts i).1 (firsts j).1)
+    (hPhysical:∀i:Fin GlobalRoles.length,∀a∈(firsts i).1,
+      nativeCenteredParent C.gaugeStep.L (actualOldComparisonUnderlyingCoord432 a).1∈support (component (iRole i)))
+    (hSep:∀i j,i≠j→Disjoint (support i) (support j)):
+    actualOldValidBasisProvenance432 AA ABs:=by
+  apply (actualExplicitNativeChainValidIffJan02 AA ABs).mpr
+  exact ActualExplicitBasisFamilyReplayJan02.actualFirstsChainJan02
+    (fun i=>component (iRole i)) (fun i=>(firsts i).1)
+    (fun a=>nativeCenteredParent C.gaugeStep.L (actualOldComparisonUnderlyingCoord432 a).1)
+    support hSame hPhysical hSep
+
+/-- External labels are disjoint across marked physical owners;
+ordinary unmarked has the unique all-empty first chain. -/
+theorem actualExplicitMasterAssembledMarkValidFromLocalJan02
+    (hdis:∀i j:Fin GlobalRoles.length,i≠j→Disjoint (firsts i).2 (firsts j).2)
+    (hUnion:ActualExplicitProvenanceChainFiberJan02.basisUnion
+      (List.ofFn (fun i=>(firsts i).2))=IGlobal):
+    ActualExplicitProvenanceChainFiberJan02.valid IGlobal ACs:=by
+  rw [←hUnion]
+  apply ActualExplicitProvenanceChainFiberJan02.fromFirst_valid
+  rw [List.pairwise_ofFn]
+  intro i j hij
+  exact hdis i j (ne_of_lt hij)
+
+theorem actualExplicitMasterAssembledUnmarkedChainValidJan02
+    (hI:IGlobal=∅)(hFirst:∀i:Fin GlobalRoles.length,(firsts i).2=∅):
+    ActualExplicitProvenanceChainFiberJan02.valid IGlobal ACs:=by
+  apply actualExplicitMasterAssembledMarkValidFromLocalJan02
+  · intro i j h
+    rw [hFirst i,hFirst j]
+    simp
+  · rw [hI]
+    ext a
+    rw [ActualExplicitProvenanceChainFiberJan02.mem_basisUnion]
+    simp only [List.mem_ofFn,Finset.notMem_empty,iff_false]
+    rintro ⟨b,⟨i,rfl⟩,ha⟩
+    simpa [hFirst i] using ha
+
 structure ActualExplicitMasterAssemblyCoverageJan02 where
   ordValid:List.Forall₂ (fun (i:ℕ) rs=>i<rs.length) ords (regionsM.reverse.map Prod.snd)
   basisValid:actualOldValidBasisProvenance432 AA ABs
@@ -4489,6 +4547,108 @@ structure ActualExplicitMasterAssemblyCoverageJan02 where
   sendTarget:∀i j (p:ACP.Path (Akey i) j),
     actualExplicitAssembledAbsoluteChoiceJan02 Akey AOP ACP alabels inputCover i=
       .inr (.inl ⟨j,p⟩)→j∈Set.range Akey
+/-- Exact structural global absolute-label coverage from
+genuine local original two-list source unions. The incoming
+set is the union of actual first-basis fibers, comparison
+set is the union of actual comparison input labels. No raw
+naked input exists in the ordinary later two-list law. -/
+structure ActualExplicitMasterLocalAssemblySourcesJan02 where
+  component:Key→Key
+  support:Key→Finset (NativeSite M.val)
+  sameFirst:∀i j:Fin GlobalRoles.length,i≠j→component (iRole i)=component (iRole j)→
+    Disjoint (firsts i).1 (firsts j).1
+  firstSite:∀i:Fin GlobalRoles.length,∀a∈(firsts i).1,
+    nativeCenteredParent C.gaugeStep.L (actualOldComparisonUnderlyingCoord432 a).1∈support (component (iRole i))
+  separate:∀i j,i≠j→Disjoint (support i) (support j)
+  markFirstDisjoint:∀i j:Fin GlobalRoles.length,i≠j→Disjoint (firsts i).2 (firsts j).2
+  markUnion:ActualExplicitProvenanceChainFiberJan02.basisUnion
+    (List.ofFn (fun i=>(firsts i).2))=IGlobal
+  -- This is the exact local incoming owner/first-chain
+  -- identity transported and unioned from the local records.
+  incoming:AA=actualExplicitAbsoluteIncomingSetJan02 AOP ACP alabels
+  noRaw:∀v∈alabels,∃a,v.1=.inr (.inl a)∨v.1=.inr (.inr a)
+  inputSite:∀k v,v∈(t k).assignment→
+    nativeCenteredParent C.gaugeStep.L (actualExplicitInputPhysicalSiteJan02 v.1)∈support (component k)
+  localLabelUnique:∀k q,component k=component q→∀v∈(t k).assignment,
+    ∀w∈(t q).assignment,v.1=w.1→v=w
+  -- Every literal selected local sender has its own fixed
+  -- actual target in that same complete local population.
+  localTarget:∀k v,v∈(t k).assignment→∀j (p:ACP.Path v.1 j),
+    v.2=.inr (.inl ⟨j,p⟩)→∃q,component q=component k∧
+      ∃w∈(t q).assignment,w.1=j
+variable (LS:ActualExplicitMasterLocalAssemblySourcesJan02 t X)
+
+theorem actualExplicitMasterAssembledLabelInRangeJan02(v:ActualExplicitAbsoluteSlotLabelJan02 AOP ACP)
+    (hv:v∈alabels):v.1∈Set.range Akey:=by
+  rcases LS.noRaw v hv with ⟨a,he|he⟩
+  · apply (actualExplicitCanonicalOldKeyRangeJan02 AA CC v.1).mpr
+    refine Or.inl ⟨a,?_,he.symm⟩
+    rw [LS.incoming]
+    unfold actualExplicitAbsoluteIncomingSetJan02
+    exact List.mem_toFinset.mpr (List.mem_filterMap.mpr ⟨v,hv,by simp [he]⟩)
+  · apply (actualExplicitCanonicalOldKeyRangeJan02 AA CC v.1).mpr
+    refine Or.inr ⟨a,?_,he.symm⟩
+    unfold actualExplicitMasterAssembleComparisonJan02 actualExplicitAbsoluteComparisonSetJan02
+    exact List.mem_toFinset.mpr (List.mem_filterMap.mpr ⟨v,hv,by simp [he]⟩)
+
+theorem actualExplicitMasterAssembledLabelCoverJan02(i:Fin idxLen):
+    ∃v∈alabels,v.1=Akey i:=by
+  have h:=(actualExplicitCanonicalOldKeyRangeJan02 AA CC (Akey i)).mp ⟨i,rfl⟩
+  rcases h with ⟨a,ha,he⟩|⟨a,ha,he⟩
+  · rw [LS.incoming] at ha
+    obtain ⟨v,hv,hval⟩:=List.mem_filterMap.mp (List.mem_toFinset.mp ha)
+    refine ⟨v,hv,?_⟩
+    rcases hv':v.1 with x|⟨x|x⟩ <;> simp_all
+  · obtain ⟨v,hv,hval⟩:=List.mem_filterMap.mp (List.mem_toFinset.mp ha)
+    refine ⟨v,hv,?_⟩
+    rcases hv':v.1 with x|⟨x|x⟩ <;> simp_all
+
+theorem actualExplicitMasterAssembledLabelUniqueFromLocalJan02
+    (v w:ActualExplicitAbsoluteSlotLabelJan02 AOP ACP)(hv:v∈alabels)(hw:w∈alabels)
+    (he:v.1=w.1):v=w:=by
+  obtain ⟨k,_,hk⟩:=List.mem_flatMap.mp hv
+  obtain ⟨q,_,hq⟩:=List.mem_flatMap.mp hw
+  have hSame:LS.component k=LS.component q:=by
+    by_contra hn
+    have a:=LS.inputSite k v hk
+    have b:=LS.inputSite q w hq
+    rw [he] at a
+    exact (Finset.disjoint_left.mp (LS.separate _ _ hn)) a b
+  exact LS.localLabelUnique k q hSame v hk w hq he
+
+def actualExplicitMasterAssemblyCoverageFromLocalJan02:
+    ActualExplicitMasterAssemblyCoverageJan02 t X where
+  ordValid:=by
+    apply List.forall₂_of_get
+    · simp [ords]
+    · intro i hi hj
+      have h:= (Classical.choose_spec (X.regionExists ⟨i,by simpa using hj⟩)).2
+      simpa [ords,List.get_ofFn] using h
+  basisValid:=actualExplicitMasterAssembledBasisValidFromLocalJan02 t X
+    LS.component LS.support LS.sameFirst LS.firstSite LS.separate
+  markValid:=actualExplicitMasterAssembledMarkValidFromLocalJan02 t X LS.markFirstDisjoint LS.markUnion
+  basisLength:=by simp [ABs,actualExplicitMasterAssembleBasisChainJan02,ActualExplicitProvenanceChainFiberJan02.fromFirst]
+  markLength:=by simp [ACs,actualExplicitMasterAssembleMarkChainJan02,ActualExplicitProvenanceChainFiberJan02.fromFirst]
+  inputCover:=actualExplicitMasterAssembledLabelCoverJan02 t X LS
+  inputNoExtra:=actualExplicitMasterAssembledLabelInRangeJan02 t X LS
+  inputUnique:=actualExplicitMasterAssembledLabelUniqueFromLocalJan02 t X LS
+  sendTarget:=by
+    intro i j path h
+    let cov:=actualExplicitMasterAssembledLabelCoverJan02 t X LS
+    let v:=actualExplicitAssembledAbsoluteLabelJan02 Akey AOP ACP alabels cov i
+    have hv:= (actualExplicitAssembledAbsoluteLabelMemJan02 Akey AOP ACP alabels cov i).1
+    have he:=actualExplicitAssembledAbsoluteChoiceLabelJan02 Akey AOP ACP alabels cov i
+    rw [h] at he
+    obtain ⟨k,_,hk⟩:=List.mem_flatMap.mp hv
+    -- Same dependent target Path in absolute label v.
+    have hvEq:(⟨Akey i,Sum.inr (Sum.inl ⟨j,path⟩)⟩:ActualExplicitAbsoluteSlotLabelJan02 AOP ACP)=v:=he
+    have htarget:=LS.localTarget k (⟨Akey i,Sum.inr (Sum.inl ⟨j,path⟩)⟩)
+      (hvEq.symm ▸ hk) j path rfl
+    obtain ⟨q,_,w,hw,hj⟩:=htarget
+    have hwa:w∈alabels:=List.mem_flatMap.mpr ⟨q,hAll q,hw⟩
+    rw [←hj]
+    exact actualExplicitMasterAssembledLabelInRangeJan02 t X LS w hwa
+
 variable (Y:ActualExplicitMasterAssemblyCoverageJan02 t X)
 
 def actualExplicitMasterAssembleJJan02:Fin LwM.count:=
@@ -5086,6 +5246,77 @@ theorem actualExplicitMasterFirstTraceMemJan02(anchor:Key)(σ:Signature)(p:GB)
     refine ⟨i,List.mem_finRange i,?_⟩
     rw [if_pos (actualOldPregraphIndexedRoleGasKey_decode432 DMn.shape SLMn.shape mult Bset Kset O globalOrder i)]
 
+/- Insert in the exact original master namespace/context AFTER
+actualExplicitMasterFirstTraceMemJan02 (c56a357f534667ff041d03ffdd3becbdcb708e59).
+Imports ActualChronologicalConnectedFullBank432 and
+ActualOldFinalOutputFlagPredicateRead432 are required. SOURCE ONLY.
+
+The label still contains the actual component signature and local distinct
+trace; it is not quotiented by its coefficient or the union of marks.
+Integrability, pairwise disjoint first subsets and complete local population
+are the actual original receipts, not arbitrary assignments. -/
+
+def actualExplicitMasterLocalResolvedIntegralJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (odd:Mark→Bool)(out:Finset (SignedSlot NS)):ℂ:=
+  let A:=Aσ anchor σ
+  ∫ z:A.used→ℝ,
+    actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+      (allClassMargins anchor σ ls) odd out z *
+      actualComplexDensity (actualHeldLocalPrecision A.w A.rows A.used y) β z
+
+def actualExplicitMasterResolvedFirstMarksJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):List (Finset Mark):=
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  ((actualExplicitMasterLocalFirstTraceJan02 anchor σ p).map (fun t=>t.2.2)).filter
+    (fun I=>decide I.Nonempty)
+
+def actualExplicitMasterResolvedActivityJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (odd:Mark→Bool)
+    (hdis:(actualExplicitMasterResolvedFirstMarksJan02 anchor σ ls).Pairwise Disjoint):
+    ActualIntegratedFullActivity (Site:=NativeSite M.val)(ExtLabel:=Mark)(Out:=SignedSlot NS):=by
+  classical
+  refine ⟨σ.support,BadSelected∩σ.support,
+    actualExplicitMasterResolvedFirstMarksJan02 anchor σ ls,?_,hdis,?_⟩
+  · intro I hi
+    have h:= (List.mem_filter.mp hi).2
+    exact of_decide_eq_true h
+  · exact ∑ out:Finset (SignedSlot NS),
+      actualExplicitMasterLocalResolvedIntegralJan02 anchor σ ls odd out • actualOutputBasis out
+
+/-- For each fixed output basis this is the previous grouped sum.
+Use the actual per-trace integrability (joint marginal), not a
+new density or probability. -/
+theorem actualExplicitMasterResolvedIntegral_sumJan02(anchor:Key)(σ:Signature)
+    (odd:Mark→Bool)(out:Finset (SignedSlot NS))
+    (hint:∀ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ,
+      Integrable (fun z:(Aσ anchor σ).used→ℝ=>
+        actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+          (allClassMargins anchor σ ls) odd out z *
+          actualComplexDensity (actualHeldLocalPrecision (Aσ anchor σ).w
+            (Aσ anchor σ).rows (Aσ anchor σ).used y) β z)):
+    (∑ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ,
+      actualExplicitMasterLocalResolvedIntegralJan02 anchor σ ls odd out)=
+      actualExplicitMasterLocalIntegratedJan02 anchor σ odd out:=by
+  classical
+  unfold actualExplicitMasterLocalIntegratedJan02 actualExplicitMasterLocalResolvedIntegralJan02
+    actualExplicitMasterLocalWeightedSumJan02
+  simp only [Finset.sum_mul]
+  rw [integral_finset_sum Finset.univ (fun ls _=>hint ls)]
+
+/- The exact next step at the ORIGINAL fixed output field R (same native
+output side, true complete face roster):
+  Γ l := actualOldFinalOutputFlagGuard432 R
+    (actualExplicitMasterResolvedActivityJan02 l.anchor l.signature l.trace odd l.markDisjoint)
+Do NOT enlarge l.signature.support by actualOldFinalFlagOnlyReads432.
+Build original regular tuples from Γ; their value already includes each
+final predicate. Carry the chronological list of tests (X,D) into
+ActualOldEmittedFinalFlagHistory432. For a restored owner, include F leaves
+and each of the m_r actual negative connected-tuple copies, each with its
+full test list. No second factor of a flag predicate.
+-/
+
 /-- The actual input slot owner is the unique original first
 basis supplying it at its numbered role. This uses the
 original tracked actualOldProvenanceOwner_mem432 and
@@ -5168,292 +5399,10 @@ theorem actualExplicitMasterLocalIncomingFromFirstJan02(anchor:Key)(σ:Signature
 
 
 end ActualGlobalMaster
-/-- Explicit original outer guard and tracked actual complete
-component predicate. The historical full-mask file is absent;
-the tracked ratio transport proof unfolds it using these exact
-length/valid-basis and branch-admissibility guards. -/
-def actualExplicitFullComponentMaskJan02 (I:Finset Mark)
-    (cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)(a b:Bs)
-    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List (Bs×Bs)):Bool:=by
-  classical
-  exact if bs.length=Roles.length ∧ actualOldValidBasisProvenance432 a bs ∧
-      actualOldLaterBranchAdmissible432 Dn.shape SLn.shape mult Bset Kset O
-        C.gaugeStep.L C.cutF anchor.val c.val
-        (actualSelectedGasComponentSupport N M C.gaugeStep.L C.cutF Bank read c.val)
-        targetReads (BT I cs j a b d bs)
-    then true else false
-local notation "pAllowed"=>actualExplicitFullComponentMaskJan02
-
-theorem actualExplicitFullComponentMask_iffJan02 (I:Finset Mark)
-    (cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)(a b:Bs)
-    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List (Bs×Bs)):
-    pAllowed I cs j a b d bs=true ↔
-    bs.length=Roles.length ∧ actualOldValidBasisProvenance432 a bs ∧
-    actualOldLaterBranchAdmissible432 Dn.shape SLn.shape mult Bset Kset O
-      C.gaugeStep.L C.cutF anchor.val c.val
-      (actualSelectedGasComponentSupport N M C.gaugeStep.L C.cutF Bank read c.val)
-      targetReads (BT I cs j a b d bs):=by
-  classical
-  unfold actualExplicitFullComponentMaskJan02
-  split <;> simp_all
-
-/-- Direct coefficient of one actual refined original selected
-component. The original h multiplied by the selected DISTINCT
-χrare summand is a genuine representative, not a second
-profile complement. The typed zero identities are the actual
-original strict plateau receipts needed for summing branches;
-one Gaussian law, one local selected B owner product,
-one common current optional product, and no density score.
-Each branch's actual rare representative, its complete queried
-list, and its original role must be in the very same registered
-pAllowed table (not selected by numerical nonzero).
-A default is common only if its event and numerical factor
-really are fixed by this actual Γ ticket. Otherwise split
-the component's branch registry before forming this Weight.
-The true original base-key-exclusive alternative table,
-complete Used support and all actual source prices remain. -/
-variable (I0:Finset Mark)(cs0:List (Finset Mark×Finset Mark))(odd:Mark→Bool)
-/-- Actual numbered roles in this selected component only. No
-globally unselected metadata is changed by private numerical guards. -/
-local notation "selK" => (Roles.filterMap (fun role=>match role with
-  | .inr (.inr q)=>some q
-  | _=>none)).toFinset
-/-- Actual finite structural branch roster: each Wick occurrence and
-ordered old basis record is retained; only the genuine original
-full component mask selects, never a numeric coefficient. -/
-local notation "Branch" => ActualExplicitBranchKeyJan02 W0 Lw.count Roles.length
-def actualStructuralBranchKeepJan02 : Finset Branch := by
-  classical
-  letI := actualExplicitBranchFintypeJan02 W0 Lw.count Roles.length
-  exact Finset.univ.filter fun p=>pAllowed I0 cs0 p.1 p.2.1 p.2.2.1
-    p.2.2.2.1 (List.ofFn p.2.2.2.2)=true
-
-local notation "bkeep" => actualStructuralBranchKeepJan02
-local notation "branchRaw" => fun p:Branch=>
-  actualOldRHSCompleteFineRawRead432 RF C.forest
-    (BT I0 cs0 p.1 p.2.1 p.2.2.1 p.2.2.2.1 (List.ofFn p.2.2.2.2)).completeRead
-    (c.val.biUnion globalRaw)
-local notation "branchPacket" => fun p:Branch k=>
-  actualOldRHSInheritedSymCompleteScl432 p.1 p.2.1 p.2.2.1
-    p.2.2.2.1 (List.ofFn p.2.2.2.2) k
-local notation "guardCoords" => fun p:Branch=>
-  actualOldUsedCoordinates432 A.w
-    (actualSelectedGuardLinksJan02 (fun e:E=>mult (.inl e))
-      (Recipe p.1 p.2.1 p.2.2.1 p.2.2.2.1 (List.ofFn p.2.2.2.2)) selE selK)
-
-/-- Additional actual original explicit endpoints not in the
-per-role packets are supplied by the same original base read
-record. Whole-color saturation adds only actual same-link colors. -/
-variable (baseExplicitZ:Finset Act)
-local notation "zSeed" => baseExplicitZ∪bkeep.biUnion guardCoords
-def actualStructuralRawRosterJan02:Finset (Link N.val):=
-  actualCompleteSelectedRawRosterJan02 bkeep c.val OwnersΓ OptΓ branchPacket
-    mandatoryPacket OPacket branchRaw (c.val.biUnion globalRaw)
-def actualStructuralZRosterJan02:Finset Act:=
-  actualCompleteSelectedZRosterJan02 bkeep c.val OwnersΓ OptΓ branchPacket
-    mandatoryPacket OPacket zSeed A.w
-
-/-- Malformed basis list rejection is not an independent input.
-The exact original outer length guard enforces it before the
-actual finite physical branch table. -/
-local notation "hAllowedLength" => fun j a b d bs h=>
-  ((actualExplicitFullComponentMask_iffJan02 I0 cs0 j a b d bs).mp h).1
-/-- These are the pregraph fixed structural union rosters transported
-to the actual A chart. The actual branch shape/label/read identities
-must prove this construction, not a post-hoc enlargement on observed
-numerical values. This receipt is after original structural population
-and before numerical PG/Rcopy. No PG proof occurs in branchRaw,
-branchPacket or guardCoords. -/
-variable (hPopulation:Sraw=actualStructuralRawRosterJan02∧
-  Zreads=actualStructuralZRosterJan02)
-local notation "activeE" j a b d bs=>if pAllowed I0 cs0 j a b d bs then selE else ∅
-local notation "activeK" j a b d bs=>if pAllowed I0 cs0 j a b d bs then selK else ∅
-/-- From the actual structural branch population/whole-color
-Used union, prove every selected role's original numeric guard
-coordinates. Rejected branch private numeric positions are empty;
-the structural BT and globally unselected metadata stay unchanged. -/
-theorem actualGuardUsedFromPopulationJan02 (j:Fin Lw.count)(a b:Bs)
-    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List (Bs×Bs))(i:Act)
-    (hi:(A.w.loc i).1∈actualSelectedGuardLinksJan02 (fun e:E=>mult (.inl e))
-      (Recipe j a b d bs) (activeE j a b d bs) (activeK j a b d bs)):i∈Used := by
-  classical
-  by_cases h:pAllowed I0 cs0 j a b d bs=true
-  · obtain ⟨v,hv⟩:=actualBasisListRepresented Roles.length bs
-      (hAllowedLength j a b d bs h)
-    let p:Branch:=⟨j,a,b,d,v⟩
-    have hp:p∈bkeep:=by
-      simp [actualStructuralBranchKeepJan02,p,hv,h]
-    have hgc:i∈guardCoords p:=by
-      apply (actualOldUsedCoordinates_mem432 A.w _ i).mpr
-      simpa [p,hv,h] using hi
-    have hSeed:i∈zSeed:=Finset.mem_union.mpr
-      (Or.inr (Finset.mem_biUnion.mpr ⟨p,hp,hgc⟩))
-    have hz:i∈actualStructuralZRosterJan02:=by
-      apply actualZSeed_in
-      unfold actualCompleteSelectedZSparseJan02
-      exact Finset.mem_union.mpr (Or.inl (Finset.mem_union.mpr
-        (Or.inl (Finset.mem_union.mpr (Or.inl hSeed))))))
-    change i∈actualOldComponentCoordinates432 A.w Sraw Zreads
-    apply Finset.mem_union.mpr
-    right
-    rw [hPopulation.2]
-    exact hz
-  · have hf:pAllowed I0 cs0 j a b d bs=false:=Bool.eq_false_of_not_eq_true h
-    simp [hf,actualSelectedGuardLinksJan02] at hi
-local notation "PG" => fun j a b d bs =>
-  certifySelectedPriorGuardJan02 (fun e:E=>mult (.inl e)) (Recipe j a b d bs)
-    (activeE j a b d bs) (activeK j a b d bs) A (actualGuardUsedFromPopulationJan02 j a b d bs)
-variable (tIn:ℝ)(χhard χint:Link N.val→ℝ→ℝ)
-variable (margin:∀j a b d bs e z,(PG j a b d bs).remote e=true→
-    actualOldOccupiedIntProduct432 A χint ((PG j a b d bs).Eint e) z≠0→
-    actualOldOccupiedIncomingGood432 (A.rawNative z) tIn ((PG j a b d bs).ESupport e)=true ∧
-    actualOldOccupiedHardProduct432 A χhard ((PG j a b d bs).Ehard e) z=1)
-local notation "Prior0"=>fun j a b d bs z=>actualOldOccupiedPhysicalGuardedPrior432 A
-  (fun e:E=>mult (.inl e)) (PG j a b d bs) tIn χhard χint (margin j a b d bs) P z
-/-- Original rare copies/args chosen on true selected structural
-branch. Numeric witness is populated only after Used union and
-uses exactly that structural argument list. Rejected branch
-private numeric representative roster is empty. -/
-local notation "rareCopies" => fun j a b d bs =>
-  if pAllowed I0 cs0 j a b d bs then rareCopiesStructural j a b d bs else ∅
-local notation "chosenArgs" j a b d bs e=>rareArgs j a b d bs
-  ⟨e.val,by
-    have he:=e.property
-    by_cases h:pAllowed I0 cs0 j a b d bs=true
-    · simpa [h] using he
-    · simp [h] at he⟩
-variable (rareRep:∀j a b d bs (q:rareCopies j a b d bs),Fin (chosenArgs j a b d bs q).length)
-variable (hCompanionZero:∀j a b d bs z (e:rareCopies j a b d bs) J,
-  actualExplicitRareJointJan02 A χrare (chosenArgs j a b d bs e) z≠0→
-    (Prior0 j a b d bs z).oldE e.val J=0)
-theorem actualOldCompanionRefinementComplementRHSDirectSymCompleteSclRead432
-    (j:Fin Lw.count)(a b:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 a b)
-    (bs:List (Bs×Bs))(z:Used→ℝ)(e:rareCopies j a b d bs)(J:Finset Mark):
-    ((1-actualExplicitRareJointJan02 A χrare (chosenArgs j a b d bs e) z:ℝ):ℂ) •
-      (Prior0 j a b d bs z).oldE e.val J=(Prior0 j a b d bs z).oldE e.val J:=by
-  by_cases h:actualExplicitRareJointJan02 A χrare (chosenArgs j a b d bs e) z=0
-  · simp [h]
-  · simp [hCompanionZero j a b d bs z e J h]
-local notation "PriorRare"=>fun j a b d bs z=>
-  let P0:=Prior0 j a b d bs z
-  {P0 with oldE:=fun e J=>if he:e∈rareCopies j a b d bs then
-      (actualExplicitRareValueJan02 A χrare (chosenArgs j a b d bs ⟨e,he⟩)
-        (rareRep j a b d bs ⟨e,he⟩) z:ℂ) • P0.oldE e J
-    else P0.oldE e J}
-
-/-- Genuine rare choices of ONE actual local coordinate branch,
-not a product of arbitrary choices on every unrelated branch.
-Defaults are only the actual selected optional roster. E variants
-are the actual selected recipe variants of this component. -/
-def actualExplicitLocalRareSelectionsJan02 (j:Fin Lw.count)(a b:Bs)
-    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List (Bs×Bs)):Type:=
-  (∀e:rareCopies j a b d bs,Fin (chosenArgs j a b d bs e).length) ×
-    (∀q:RareDefault,Fin (defaultArgs q).length)
-local instance actualExplicitLocalRareSelectionsFiniteJan02 (j:Fin Lw.count)(a b:Bs)
-    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List (Bs×Bs)):
-    Fintype (actualExplicitLocalRareSelectionsJan02 j a b d bs):=by
-  unfold actualExplicitLocalRareSelectionsJan02
-  infer_instance
-local notation "PriorWith" j a b d bs rep z=>
-  let P0:=Prior0 j a b d bs z
-  {P0 with oldE:=fun e J=>if he:e∈rareCopies j a b d bs then
-    (actualExplicitRareValueJan02 A χrare (chosenArgs j a b d bs ⟨e,he⟩)
-      (rep ⟨e,he⟩) z:ℂ) • P0.oldE e J else P0.oldE e J}
-/-- Literal assigned term (the original signed scalar, physical
-O/C, graph and divisor) with one exact set of local representatives.
-Same physical owner and current optional scalar product. This is a
-single fixed-source integrand, not a global outer completion. -/
-def actualExplicitLocalRareAssignedWeightedJan02 (out:Finset (SignedSlot NS))
-    (j:Fin Lw.count)(a b:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 a b)
-    (bs:List (Bs×Bs))(choice:actualExplicitLocalRareSelectionsJan02 j a b d bs)
-    (z:Used→ℝ):ℂ:=
-  if (actualOldLaterProvenancePreMask432 W0 Lw) I0 cs0 j a b d && pAllowed I0 cs0 j a b d bs then
-    actualOldLaterProvenanceAssignedRead432 Dn.shape SLn.shape mult Roles W0 Wz agree
-      (fun z=>(RW z).physicalOpen) (fun z=>(RW z).physicalPair) Lw
-      (fun _ _ _ _ _ z=>PriorWith j a b d bs choice.1 z)
-      odd 1 Div Vg I0 cs0 out j a b d bs z*
-    actualOldReverseLocalOwnerScalarWeight432 OG OV OwnersΓ β Ratio (BaseWith choice.2) (fun _=>1) z
-  else 0
-/-- Sum each local coordinate/representative term once. In
-particular do not sum rareRep as a function on ALL other branches,
-which would count outside/unused choices repeatedly. This formula
-is on the fixed actual selected E recipe variant; complete master
-class projection of physical E choices remains the essential join. -/
-def actualExplicitLocalRareWeightedSumJan02 (out:Finset (SignedSlot NS))(z:Used→ℝ):ℂ:=
-  ∑p∈actualStructuralBranchKeepJan02,
-    ∑choice:actualExplicitLocalRareSelectionsJan02 p.1 p.2.1 p.2.2.1 p.2.2.2.1 (List.ofFn p.2.2.2.2),
-      actualExplicitLocalRareAssignedWeightedJan02 out p.1 p.2.1 p.2.2.1 p.2.2.2.1
-        (List.ofFn p.2.2.2.2) choice z
-
-/-- Actual whole read closure on every accepted original
-provenance assignment. Raw physical negatives and repair closure
-are retained before the identical normalized local Used law.
-The original per-owner/optional/previous explicit Gaussian
-packets remain in their genuine coordinate types. These are
-source receipts to be established by the actual corrected
-selected read compiler, not inferred from numerical support. -/
-theorem actualBranchRawFromPopulationJan02
-    (j:Fin Lw.count)(a b:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 a b)
-    (bs:List (Bs×Bs))(h:pAllowed I0 cs0 j a b d bs=true) :
-    actualOldRHSCompleteFineRawRead432 RF C.forest (BT I0 cs0 j a b d bs).completeRead
-      (c.val.biUnion globalRaw)⊆Sraw:=by
-  classical
-  obtain ⟨v,hv⟩:=actualBasisListRepresented Roles.length bs (hAllowedLength j a b d bs h)
-  let p:Branch:=⟨j,a,b,d,v⟩
-  have hp:p∈bkeep:=by simp [actualStructuralBranchKeepJan02,p,hv,h]
-  rw [hPopulation.1]
-  simpa [actualStructuralRawRosterJan02,p,hv] using
-    (actualBranchRaw_in bkeep c.val OwnersΓ OptΓ branchPacket mandatoryPacket OPacket
-      branchRaw (c.val.biUnion globalRaw) p hp)
-
-theorem actualPriorPacketFromPopulationJan02
-    (j:Fin Lw.count)(a b:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 a b)
-    (bs:List (Bs×Bs))(h:pAllowed I0 cs0 j a b d bs=true)(k:Key)(hk:k∈c.val):
-    (actualOldRHSInheritedSymCompleteScl432 j a b d bs k).raw⊆Sraw ∧
-    (actualOldRHSInheritedSymCompleteScl432 j a b d bs k).z⊆Zreads:=by
-  classical
-  obtain ⟨v,hv⟩:=actualBasisListRepresented Roles.length bs (hAllowedLength j a b d bs h)
-  let p:Branch:=⟨j,a,b,d,v⟩
-  have hp:p∈bkeep:=by simp [actualStructuralBranchKeepJan02,p,hv,h]
-  constructor
-  · rw [hPopulation.1]
-    simpa [actualStructuralRawRosterJan02,p,hv] using
-      (actualPriorRaw_in bkeep c.val OwnersΓ OptΓ branchPacket mandatoryPacket OPacket
-        branchRaw (c.val.biUnion globalRaw) p hp k hk)
-  · rw [hPopulation.2]
-    simpa [actualStructuralZRosterJan02,p,hv] using
-      (actualPriorZ_in bkeep c.val OwnersΓ OptΓ branchPacket mandatoryPacket OPacket zSeed A.w p hp k hk)
-
-theorem actualOwnerPacketFromPopulationJan02 (o:Owner)(ho:o∈OwnersΓ):
-    (mandatoryPacket o).raw⊆Sraw∧(mandatoryPacket o).z⊆Zreads:=by
-  constructor
-  · rw [hPopulation.1]
-    exact actualOwnerRaw_in bkeep c.val OwnersΓ OptΓ branchPacket mandatoryPacket OPacket
-      branchRaw (c.val.biUnion globalRaw) o ho
-  · rw [hPopulation.2]
-    exact actualOwnerZ_in bkeep c.val OwnersΓ OptΓ branchPacket mandatoryPacket OPacket zSeed A.w o ho
-
-theorem actualOptPacketFromPopulationJan02 (q:Optional)(hq:q∈OptΓ):
-    (OPacket q).raw⊆Sraw∧(OPacket q).z⊆Zreads:=by
-  constructor
-  · rw [hPopulation.1]
-    exact actualOptionalRaw_in bkeep c.val OwnersΓ OptΓ branchPacket mandatoryPacket OPacket
-      branchRaw (c.val.biUnion globalRaw) q hq
-  · rw [hPopulation.2]
-    exact actualOptionalZ_in bkeep c.val OwnersΓ OptΓ branchPacket mandatoryPacket OPacket zSeed A.w q hq
-
-include hPriorMetric hForest hRegion hRegionComplete hDefaultZero hCompanionZero
-  hPopulation in
-def actualExplicitTwoPhaseChronologicalOneUsedRawGroupJan02
-    (out:Finset (SignedSlot NS)):ℂ:=
-  actualOldLaterProvenanceConditional432 Dn.shape SLn.shape mult Roles W0 Wz agree
-    (fun z=>(RW z).physicalOpen) (fun z=>(RW z).physicalPair) Lw
-    (actualOldLaterProvenancePreMask432 W0 Lw) PriorRare pAllowed
-    A.w A.rows Sraw Zreads odd 1 y β Div Vg id
-    (actualOldReverseLocalOwnerScalarWeight432 OG OV OwnersΓ β Ratio Base (fun _=>1))
-    I0 cs0 out
-
 end Occupied
 end Step17Source.Occupied.ExplicitTwoPhaseDirectProvenanceJan02
 
-#print axioms Step17Source.Occupied.ExplicitTwoPhaseDirectProvenanceJan02.actualExplicitTwoPhaseChronologicalOneUsedRawGroupJan02
+-- Direct source deliberately does not reenter the obsolete
+-- legacy conditional wrapper and its old global hPopulation.
+-- Exact historical source remains at commit 851ecd2839787418ad832434233fd1b7246622ea.
+#print axioms Step17Source.Occupied.ExplicitTwoPhaseDirectProvenanceJan02.actualExplicitMasterLocalIntegratedJan02
