@@ -25593,3 +25593,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [PatchPaths](n1/research/overlap_adjoint_20261205/SelectedSector/PatchPaths/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dc6975de2a6f14eb370a0ff0d9a9bdbc40809fe7) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9e6f6d7991e48f2fdb3bd73ea0834eaf54f346f9). Counted ordered paths and controlled both physical frame branches against a lifted gauge on each patch. Next assemble one common larger box and sum the genuine straight connectors with the original convolution weights.
 
 Staged trust-zero replay covered 1,870 modules, 16,128 constants and 7,259 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · The lifted four-corner comparison and (10.5) for the physical predictor
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/JointBox/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[JointBox](n1/research/overlap_adjoint_20261205/SelectedSector/JointBox/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9140987d9580827be6ba991200025054e8427a85) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7faa52f86c9a5a18eee529efac8424867eba9c36). Proved the common lifted comparison and both (10.5) inequalities with explicit coefficients. Next control periodic multiplicities and carry these estimates to the physical seed-energy rows.
+
+Staged trust-zero replay covered 1,889 modules, 16,460 constants and 7,329 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
