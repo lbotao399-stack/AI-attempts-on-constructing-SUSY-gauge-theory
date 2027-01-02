@@ -1,0 +1,24 @@
+native-recovery-curved-coherent/src/ActualOldNativeBareSiteHSsqGauge432.lean:15:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeBareFiberGaugeOutside432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+native-recovery-curved-coherent/src/ActualOldNativeBareSiteHSsqGauge432.lean:37:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeBareFiberGaugeInverse432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+native-recovery-curved-coherent/src/ActualOldNativeBareSiteHSsqGauge432.lean:70:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeBareSiteHSsqTrace432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativeBareFiberGaugeConj432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeBareSiteHSsqGauge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

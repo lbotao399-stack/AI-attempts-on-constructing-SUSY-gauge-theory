@@ -1,0 +1,15 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/B7ActualOldOriginalPolarityGaugeConjugation432.lean:24:26: warning: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  simp [̵m̵u̵l̵_̵s̵m̵u̵l̵_̵c̵o̵m̵m̵,̵s̵m̵u̵l̵_̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲s̲m̲u̲l̲_̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-curved-coherent/src/B7ActualOldOriginalPolarityGaugeConjugation432.lean:24:40: warning: This simp argument is unused:
+  smul_mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [mul_smul_comm,̵s̵m̵u̵l̵_̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'B7ActualOldPhysicalConjugation.gaugeConj_polarity' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,52 @@
+[
+  {
+    "module": "ActualOldNativeSmoothColumnFullPrice432",
+    "sourceSHA256": "168daa25202e8a913910df914f413b020f54e491752c310ba5a785d2653d6362",
+    "logSHA256": "28d42dceabfa1f9fa8ea3414645bca66dfba7066778291ac6fc7d7543cfda51a",
+    "objectSHA256": "8f829cc10cfb134892fef3ad057c1b07cef65f27e0b0200f174a82d56a8fd030",
+    "axiomReports": 7,
+    "imports": [
+      "ActualOldNativeScheduledPairBorel432",
+      "ActualOldNativeSmoothColumnPaths432",
+      "ActualOldNativeFirstW1CorrectorFullRow432",
+      "Mathlib.Tactic"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstW1CommonPureGaugeCap432",
+    "sourceSHA256": "f931d829de8bf5b85910ad6086856591e94421635d27cc83b00649d7b48d50c5",
+    "logSHA256": "a763e540ef2ee342a4b5cf1c046e326f0a6ee87c5523ec9770b9534144aeff87",
+    "objectSHA256": "5c84b8803426b5b76745752dcb2c3ba254cb4d4b04dce26d25b9a96f4338a618",
+    "axiomReports": 7,
+    "imports": [
+      "ActualOldNativeScheduledPairBorel432",
+      "ActualOldNativeGroupedBandPaths432",
+      "OriginalActualRepairPathCompatibility851",
+      "OriginalActualNativeAdjointPathLipschitz851",
+      "Mathlib.Tactic"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstW1SmoothPurePointPrice432",
+    "sourceSHA256": "c1f9845ca296c2dcb9bbe7414bd6bff585cc8ac7f652ae1fc459dd887d9f9cfa",
+    "logSHA256": "cd91859885fa6c72750bfe4355a306e01c8feea34638670c7ae6c048851b6bff",
+    "objectSHA256": "e405e29dd5d15ad66b13535d9138ec1aec79c3563d885307f0cdc98a9b356b1e",
+    "axiomReports": 3,
+    "imports": [
+      "ActualOldNativeSmoothColumnFullPrice432",
+      "ActualOldNativeFirstW1CommonPureGaugeCap432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstW1SmoothPureFullPrice432",
+    "sourceSHA256": "67219d47ee4990e967dff82115c306d1e5c029fc19412daf024ffcc1c3879893",
+    "logSHA256": "00fae6f3785028cab8e0bc5622eaa7207096bbee4fca4b18c7041d84b944fef2",
+    "objectSHA256": "6bf3b22e58c56354179f3ab0c207e5446a8ef03f03243f7bdd5056414b30b027",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeFirstW1CommonPureGaugeCap432",
+      "ActualOldNativeFirstW1SmoothPurePointPrice432",
+      "ActualOldNativeSmoothColumnFullPrice432"
+    ]
+  }
+]

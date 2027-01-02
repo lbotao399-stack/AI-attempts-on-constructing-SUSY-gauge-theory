@@ -1,0 +1,9 @@
+[
+  {
+    "module": "ActualOldNativeBareFlatHTColor432",
+    "sourceSHA256": "5300b69182ef9d8333edba5ec3759af6152ce43816e503ea323d5aed78d15a45",
+    "logSHA256": "beedfc772493c4df5329b2771005752137a3d4d7b125f5cfefba4e450c7a30cf",
+    "objectSHA256": "5f91bc0a1aadefcfc3e45bf53eca652ffb2edf1dc8bf3001bef2231415a427e6",
+    "toolchain": "Lean 4.32.0 trust0"
+  }
+]

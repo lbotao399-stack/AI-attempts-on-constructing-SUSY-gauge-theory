@@ -1,0 +1,48 @@
+'Step17Source.Occupied.Marked.actualOldNativeAxialEdgeWeakFromPlaquettes432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativeCommonRectangleGauge432.lean:113:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeWeakSiteCoordInj432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativeCommonRectangleGauge432.lean:195:57: warning: This simp argument is unused:
+  List.replicate_succ'
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵W̵e̵a̵k̵R̵e̵c̵t̵a̵n̵g̵l̵e̵R̵o̵u̵t̵e̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵W̵e̵a̵k̵R̵e̵c̵t̵a̵n̵g̵l̵e̵A̵d̵v̵a̵n̵c̵e̵D̵i̵g̵i̵t̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵W̵e̵a̵k̵A̵x̵i̵a̵l̵P̵r̵e̵f̵i̵x̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵W̵e̵a̵k̵A̵x̵i̵a̵l̵S̵u̵f̵f̵i̵x̵4̵3̵2̵,̵c̵a̵n̵o̵n̵i̵c̵a̵l̵R̵o̵u̵t̵e̵,̵
+  ̵ ̵ ̵ ̵ ̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵W̵e̵a̵k̵A̵x̵i̵s̵R̵o̵u̵t̵e̵N̵a̵t̵S̵u̵c̵c̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵W̵e̵a̵k̵A̵x̵i̵s̵R̵o̵u̵t̵e̵N̵a̵t̵4̵3̵2̵,̵
+  ̵ ̵ ̵ ̵ ̵L̵i̵s̵t̵.̵m̵a̵p̵_̵a̵p̵p̵e̵n̵d̵,̵L̵i̵s̵t̵.̵m̵a̵p̵_̵r̵e̵p̵l̵i̵c̵a̵t̵e̵,̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵,̵L̵i̵s̵t̵.̵r̵e̵p̵l̵i̵c̵a̵t̵e̵_̵s̵u̵c̵c̵'̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲W̲e̲a̲k̲R̲e̲c̲t̲a̲n̲g̲l̲e̲R̲o̲u̲t̲e̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲W̲e̲a̲k̲R̲e̲c̲t̲a̲n̲g̲l̲e̲A̲d̲v̲a̲n̲c̲e̲D̲i̲g̲i̲t̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲W̲e̲a̲k̲A̲x̲i̲a̲l̲P̲r̲e̲f̲i̲x̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲W̲e̲a̲k̲A̲x̲i̲a̲l̲S̲u̲f̲f̲i̲x̲4̲3̲2̲,̲ ̲c̲a̲n̲o̲n̲i̲c̲a̲l̲R̲o̲u̲t̲e̲,̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲W̲e̲a̲k̲A̲x̲i̲s̲R̲o̲u̲t̲e̲N̲a̲t̲S̲u̲c̲c̲4̲3̲2̲,̲
+  ̲ ̲ ̲ ̲ ̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲W̲e̲a̲k̲A̲x̲i̲s̲R̲o̲u̲t̲e̲N̲a̲t̲4̲3̲2̲,̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲L̲i̲s̲t̲.̲m̲a̲p̲_̲r̲e̲p̲l̲i̲c̲a̲t̲e̲,̲ ̲L̲i̲s̲t̲.̲a̲p̲p̲e̲n̲d̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativeCommonRectangleGauge432.lean:208:22: warning: This simp argument is unused:
+  Int.cast_add
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵a̵d̵d̵,̵a̵d̵d̵_̵a̵s̵s̵o̵c̵]̵[̲h̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲,̲ ̲a̲d̲d̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldNativeCommonRectangleGauge432.lean:208:35: warning: This simp argument is unused:
+  add_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵a̵d̵d̵,̵a̵d̵d̵_̵a̵s̵s̵o̵c̵]̵[̲h̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲,̲ ̲I̲n̲t̲.̲c̲a̲s̲t̲_̲a̲d̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeWeakRectangleGaugeEdge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeWeakRectangleGaugeFromActualPlaquettes432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeCommonRectangleCover432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeCommonRectangleGaugeRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

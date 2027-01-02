@@ -1,0 +1,15 @@
+'Step17Source.Occupied.Marked.actualOldNativePhysicalTokenRawAgreementFromFull432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativePhysicalIncomingTokenReadEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativePhysicalCoarseTokenReadEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativePhysicalColumnTokenReadEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativePhysicalAlignedFineTokensReadEq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

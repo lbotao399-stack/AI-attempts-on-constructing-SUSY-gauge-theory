@@ -1,0 +1,8 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeBandErrorChooseSmall432.lean:45:11: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeBandErrorChooseSmall432.lean:48:11: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeBandErrorChooseSmall432.lean:32:4: warning: 'change ENNReal.ofReal (η * B.toReal) ≤ (1 / 4 : ℝ≥0∞)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.Marked.actualOldNativeBandErrorChooseSmall432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

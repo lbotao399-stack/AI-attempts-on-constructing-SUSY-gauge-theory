@@ -1,0 +1,9 @@
+[
+  {
+    "module": "ActualOldNativeRootedScalarTwoSlotPrice432",
+    "sourceSHA256": "4b3bac198203a3a0de229e7faea8acf04d2793f4b5186b6175062713ba68f9cf",
+    "logSHA256": "46d293e755d8d32364c76d7534f2f0b0da1159c411b86edfd5160c6775de9b80",
+    "objectSHA256": "573d8392942dc17ee158538c2e05dd3d0829e9a7e69aab51ff839009fdd4821c",
+    "toolchain": "Lean 4.32.0 trust0"
+  }
+]

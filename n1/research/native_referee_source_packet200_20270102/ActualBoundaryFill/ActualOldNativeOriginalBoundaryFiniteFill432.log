@@ -1,0 +1,69 @@
+native-recovery-w1/src/ActualOldNativeOriginalBoundaryFiniteFill432.lean:99:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+native-recovery-w1/src/ActualOldNativeOriginalBoundaryFiniteFill432.lean:113:103: warning: This simp argument is unused:
+  hw
+
+Hint: Omit it from the simp argument list.
+  simp only [repairDotAddLeft432, ̲repairDotAddRight432, ̲repairDotSmulLeft432, ̲repairDotSmulRight432,
+  ̲ ̲ ̲ ̲ ̲hp, ̲hv,̵h̵w̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+native-recovery-w1/src/ActualOldNativeOriginalBoundaryFiniteFill432.lean:118:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+native-recovery-w1/src/ActualOldNativeOriginalBoundaryFiniteFill432.lean:145:4: warning: 'change _ = (1 + a) / (1 - a)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+native-recovery-w1/src/ActualOldNativeOriginalBoundaryFiniteFill432.lean:148:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+native-recovery-w1/src/ActualOldNativeOriginalBoundaryFiniteFill432.lean:155:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+native-recovery-w1/src/ActualOldNativeOriginalBoundaryFiniteFill432.lean:158:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'XuGap.ActualRepairCompactAngle851.repairOrthoProjectContractSq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairCompactAngle851.repairStereoInverseDistanceSq432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairCompactAngle851.repairStereoRightInverse432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairInstructionOrbit851.actualFiniteConeAtBoundary432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairInstructionOrbit851.actualFiniteConeLipschitz432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+native-recovery-w1/src/ActualOldNativeOriginalBoundaryFiniteFill432.lean:329:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+native-recovery-w1/src/ActualOldNativeOriginalBoundaryFiniteFill432.lean:344:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+native-recovery-w1/src/ActualOldNativeOriginalBoundaryFiniteFill432.lean:388:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'XuGap.ActualRepairCompactAngle851.actualMissedPointSeparated432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairCompactAngle851.actualBoundaryMissedPoint432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+native-recovery-w1/src/ActualOldNativeOriginalBoundaryFiniteFill432.lean:554:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'XuGap.ActualRepairCompactAngle851.repairStereoActualCoordinateLipschitz432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairCompactAngle851.actualBoundaryFiniteMeshFill432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,6 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeOccupiedGammaCurrentOptionalRaw432.lean:17:0: warning: Definition `actualOldNativeOccupiedGammaCurrentOptionalRawMem432` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'Step17Source.Occupied.Marked.actualOldNativeOccupiedGammaCurrentOptionalRawMem432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,1 @@
+'B7ActualOldPhysicalConjugation.majoranaFromShift_congr' depends on axioms: [propext, Classical.choice, Quot.sound]

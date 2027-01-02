@@ -1,0 +1,63 @@
+native-recovery-curved-coherent/src/ActualOldNativeFlatColorLift432.lean:21:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeFlatColorLiftMul432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+native-recovery-curved-coherent/src/ActualOldNativeFlatColorLift432.lean:38:12: warning: This simp argument is unused:
+  actualOldNativeFlatColorSlotEquiv432
+
+Hint: Omit it from the simp argument list.
+  simp [a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵F̵l̵a̵t̵C̵o̵l̵o̵r̵S̵l̵o̵t̵E̵q̵u̵i̵v̵4̵3̵2̵,̵h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+native-recovery-curved-coherent/src/ActualOldNativeFlatColorLift432.lean:40:12: warning: This simp argument is unused:
+  actualOldNativeFlatColorSlotEquiv432
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵[̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵F̵l̵a̵t̵C̵o̵l̵o̵r̵S̵l̵o̵t̵E̵q̵u̵i̵v̵4̵3̵2̵,̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵c̵]̵s̲i̲m̲p̲ ̲[̲N̲e̲.̲s̲y̲m̲m̲ ̲h̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+native-recovery-curved-coherent/src/ActualOldNativeFlatColorLift432.lean:53:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeFlatColorLiftOne432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+native-recovery-curved-coherent/src/ActualOldNativeFlatColorLift432.lean:58:42: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵O̵l̵d̵N̵a̵t̵i̵v̵e̵F̵l̵a̵t̵C̵o̵l̵o̵r̵L̵i̵f̵t̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵o̵n̵e̵_̵a̵p̵p̵l̵y̵,̵h̵,̵P̵r̵o̵d̵.̵e̵x̵t̵_̵i̵f̵f̵]̵[̲a̲c̲t̲u̲a̲l̲O̲l̲d̲N̲a̲t̲i̲v̲e̲F̲l̲a̲t̲C̲o̲l̲o̲r̲L̲i̲f̲t̲4̲3̲2̲,̲ ̲h̲,̲ ̲P̲r̲o̲d̲.̲e̲x̲t̲_̲i̲f̲f̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+native-recovery-curved-coherent/src/ActualOldNativeFlatColorLift432.lean:60:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeFlatColorLiftAdd432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+native-recovery-curved-coherent/src/ActualOldNativeFlatColorLift432.lean:65:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeFlatColorLiftScale432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+native-recovery-curved-coherent/src/ActualOldNativeFlatColorLift432.lean:70:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeFlatColorLiftStar432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+native-recovery-curved-coherent/src/ActualOldNativeFlatColorLift432.lean:96:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeBareLiftSpinColor432`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Step17Source.Occupied.Marked.actualOldNativeFlatColorLiftMul432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeBareFlatShiftColor432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

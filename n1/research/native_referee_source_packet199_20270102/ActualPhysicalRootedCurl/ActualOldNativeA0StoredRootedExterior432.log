@@ -1,0 +1,26 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-u13-a0-rebound/ActualOldNativeA0StoredRootedExterior432.lean:53:25: warning: This simp argument is unused:
+  if_pos
+
+Hint: Omit it from the simp argument list.
+  simp only [if_p̵o̵s̵,̵i̵f̵_̵neg, *]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-u13-a0-rebound/ActualOldNativeA0StoredRootedExterior432.lean:53:32: warning: This simp argument is unused:
+  if_neg
+
+Hint: Omit it from the simp argument list.
+  simp only [if_pos,i̵f̵_̵n̵e̵g̵,̵ *]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-u13-a0-rebound/ActualOldNativeA0StoredRootedExterior432.lean:57:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Step17Source.Occupied.Marked.actualOldNativeA0StoredRootCoord432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeA0EndpointSignedRoute432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeA0StoredExteriorIsCurl432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,141 @@
+[
+  {
+    "module": "ActualOldNativeBareInitialCutColorProjectionRead432",
+    "sourceSHA256": "2a46f32b6e994ed5e594cf2d31cc3a041640b17136567cf127370af932f80462",
+    "logSHA256": "ea8346fc6774e23796da03be286f2087848a1d27fbd9f3612f2332fb8ec6eadd",
+    "objectSHA256": "746fcbbbd3e516babd36d6182c35ac5aba79f0bbb9d86faddd8b44bd8f8cd889",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeBareCutHullLocalRecovered432",
+      "ActualCountablePathReadAgreement432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeCompressionGramCorrectorRead432",
+    "sourceSHA256": "71e27c985715b00d74977c332597fd7b8574c4fb2caf01ec74be01da345aa514",
+    "logSHA256": "3492fcc7441154cf04da73d31145c88c831e3c84d67863a010ec6ec804736239",
+    "objectSHA256": "4410d0ac8498fc01fb75f7a3928e644899c48c0fd3a5d8990ec536a15e64b697",
+    "axiomReports": 3,
+    "imports": [
+      "ActualOldNativeColorOutputGraphRead432",
+      "ActualOldNativeCompressionCorrectorPaths432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeCompressionGroupedResidualRead432",
+    "sourceSHA256": "a225b82b1920ca34a9e83c106b1bf61ed7bdf4aab819468e94fe026c7b81aab1",
+    "logSHA256": "ad62004364acf8a662eca000cc5627148d0786a34824685cee155a0b1993ff64",
+    "objectSHA256": "d88ce811cfa8c1d1fa78482a248b4f45f0a4de7cb7394dbdbafd523f0ce8988b",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeCompressionCorrectorPaths432",
+      "ActualCountablePathReadAgreement432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeBandCappedEntryPrice432",
+    "sourceSHA256": "9fad6db85481b7c2c6a05bab19a647ede75a39674ba487ac1a3a62abf4d1592c",
+    "logSHA256": "b640469a369a7d09dbd1705a614363200af80d7f11d1905d1301a8982c3521b9",
+    "objectSHA256": "36caf2157a22ae3601d38b6f04c447f032b49ec5cbad6a74fda8f00cc72ccbc0",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeGroupedBandPaths432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeBandErrorEntryEnvelope432",
+    "sourceSHA256": "363eb6b4210391d24d3ce5b81418a92de0734373b9f40615680905ddb26212b0",
+    "logSHA256": "6e48c8d8b759de1b62b8bab5b6a3f7140cd5c775958a4a28cdfc015231763583",
+    "objectSHA256": "31f0ab9e5f4b97f0b1d01af688fefc61f3dd2c54fde79dda258726379a550723",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeBandCappedEntryPrice432",
+      "Mathlib.Topology.Algebra.InfiniteSum.ENNReal"
+    ]
+  },
+  {
+    "module": "ActualOldNativeBandErrorPathRows432",
+    "sourceSHA256": "1a829411514c9f3e143f8cd2520a9475d1823c2cd4f48a95629b0cf1004ff6ab",
+    "logSHA256": "85c0c70dceca5226529a3a94ac38cf91d85a0f0a365cd33c047b93878ed9c26e",
+    "objectSHA256": "d891b454d7b7e9bcb3e06a83b4ba10525d262b681c512f2063f912a9aaa6d36c",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeBandErrorEntryEnvelope432",
+      "Mathlib.Topology.Algebra.InfiniteSum.ENNReal"
+    ]
+  },
+  {
+    "module": "ActualOldNativeBandErrorCompleteRows432",
+    "sourceSHA256": "47fa5747b55ccad5d19bd7fbd8085b9edfa8a823348bdf633bbe93fcc2cf4720",
+    "logSHA256": "8689683b5bc2d042beeb73dbc62c4a060a283de96f1cbdfd1d670f185d7bbd58",
+    "objectSHA256": "d42e96a07b08e802a89e74e29f62906792317cb92471711737aec9e6f5b76536",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeBandErrorPathRows432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeBandLiftLength432",
+    "sourceSHA256": "4a44bce984753db47f000c07af62df24fd5d2466eb76eb4113031c27faeab026",
+    "logSHA256": "9b7b9198c7a2064af199076c446f290b497b3c408267e7365eeeef8f04161276",
+    "objectSHA256": "69723dc33a2f09947ac420c13f94274239c2da8ebaf3071d9d06178e352ec5a8",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeGroupedBandPaths432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeBandErrorEnvelopeFactor432",
+    "sourceSHA256": "4505d3328f5a9a198c0babe9b26263aef5a039f126721fe0e2df2cbcc647f461",
+    "logSHA256": "c047c31bfb70c01db105114eec8db7c9435ad60b1529a4ed1f1da7f360b58b3f",
+    "objectSHA256": "db9eb8e401ca333e7cd0a1611e1e5b705bcd605a15f0cf5493ae010d0915403d",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeBandErrorEntryEnvelope432",
+      "ActualOldNativeBandLiftLength432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeBandFourierBudgetProduct432",
+    "sourceSHA256": "784fb4a5a27548d1df8cb03ba4440d97a530e7643359ce9c4140fcfd4a4032d1",
+    "logSHA256": "e8881b70d31c64ac447f733916b4377ceff1bcb9dc1d090b188368c777d37f63",
+    "objectSHA256": "006748bd822775a7d1cb39036ffe26f36271969f36be73e794a09a9069cac95f",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeBandErrorCompleteRows432",
+      "ActualOldNativeBandErrorEnvelopeFactor432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeBandFourierMomentFinite432",
+    "sourceSHA256": "6a57a802ac11acc3454ba8719360ec2864bdca30c786588976c9103ea778df6d",
+    "logSHA256": "af48eff7998b27b8abf422da4bf4961d15a5d99c7b42702a6096891d83cee1ed",
+    "objectSHA256": "f264aa5766185550c01499983513a84cc500b560b491bd757c939740e6ec262d",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeBandFourierBudgetProduct432",
+      "ActualOrdinaryEllCoverGeomCore432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeBandErrorChooseSmall432",
+    "sourceSHA256": "b342ab0f71343762be95e1ebe25e53af324af814d59b12bef66645944f1c1d94",
+    "logSHA256": "8932c69523fa6cc5bb0a6dd93c71026b9d0fd69d5d0b55b3d20cfb82ba97abe2",
+    "objectSHA256": "2739316e3d7c0ab0d93e1ea3f608dd360e965f726417b7cf4afd206bb0f7578e",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeBandFourierMomentFinite432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstW1GroupedBandErrorQuarter432",
+    "sourceSHA256": "df2496c5e3073862a7d683e3db91f341680dcf1dc068dc94a7fab89eaf1e3e72",
+    "logSHA256": "03f4a9aac9869f673d5b68b4658229235e61b1a1bf3507c1c9f4d28b2895e06d",
+    "objectSHA256": "bca4cf00c764703efb6150188e6ca795a01abee4a0932f19e01464b40560e38d",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeBandErrorChooseSmall432",
+      "ActualOldNativeFirstW1BandFourierUniform432"
+    ]
+  }
+]

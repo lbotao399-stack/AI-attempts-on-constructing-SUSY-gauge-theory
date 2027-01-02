@@ -1,0 +1,12 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeOriginalOccupiedIncomingFactorial432.lean:18:0: warning: Definition `actualOldNativeOriginalOccupiedIncomingFactorial432` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeOriginalOccupiedIncomingFactorial432.lean:28:0: warning: Definition `actualOldNativeOriginalOccupiedIncomingAllOrZero432` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'Step17Source.Occupied.Marked.actualOldNativeOriginalOccupiedIncomingFactorial432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeOriginalOccupiedIncomingAllOrZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

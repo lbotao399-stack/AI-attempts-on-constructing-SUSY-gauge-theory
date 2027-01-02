@@ -1,0 +1,16 @@
+[
+  {
+    "module": "ActualOldNativeStationaryScalarCompensation432",
+    "sourceSHA256": "89ce16a82e72bd1426eadad941977ea02aa9938f9bc2431d64bb04dab3e0f7d3",
+    "logSHA256": "507f566621697aa923ffd511f3d228e5eb3c399b02bf92059f4aaec3b5545495",
+    "objectSHA256": "364e43e0b191faa67c67634eb22b00e9f063794ceb0410fd0459f64762bccca2",
+    "toolchain": "Lean 4.32.0 trust0"
+  },
+  {
+    "module": "ActualOldNativeStationaryPlaneReflectionMoment432",
+    "sourceSHA256": "057685461533664321c3a8a930e88c8c9dca7dffc3fb9148b44325d66d8a307d",
+    "logSHA256": "65bff67a6426c4fa78b484f5b1b20e69de999326a9354952fd3fae928727b947",
+    "objectSHA256": "84d049b0f488e48b75a1bb5edca2960a2d80b6348fd64ba2bd93cd517213479b",
+    "toolchain": "Lean 4.32.0 trust0"
+  }
+]
