@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeQuarterBinomialFieldC2_432",
+  "sourceSHA256": "258ceafa03d7878335c8aec18b20f7404367b44ab80eec197804a56c167d3220",
+  "logSHA256": "4406ac2ab3e7b37ee15d507242f1e9a3fd116852b2e24a1c41547f0925ec446d",
+  "objectSHA256": "0f0d35a7bccf0f5a4e3be9ebf7eb4dbd4aa3c6b3f182ec5a8150a92b33641848",
+  "exit": 0,
+  "wallSeconds": 7.695179841000936,
+  "directImports": {
+    "ActualNativePathCommonFieldOps432": "6357101fc0c5d38d30b9869699f98f5cebbb89f5c4ecdaee8c51ad9407143c49",
+    "ActualNativeCommonPathSeriesC2Receiver432": "322fde6b82ffd2e48df47fea4e9b79cdc0b34e7d6e15b4387958e5e365b11cf3"
+  }
+}

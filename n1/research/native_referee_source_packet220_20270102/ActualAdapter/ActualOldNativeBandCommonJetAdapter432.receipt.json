@@ -1,0 +1,15 @@
+{
+  "module": "ActualOldNativeBandCommonJetAdapter432",
+  "sourceSHA256": "aa9e2cfe7f02a1c750bc879804473753d4deb469e784c8998fdc01901df562f4",
+  "logSHA256": "f6b6d836bc3e95502ca1bc0f6825a14ec3a1a8264fb71b425f1bcc2e0f1e2e11",
+  "objectSHA256": "85d04a1b776fb3f916c4085aee23cb091ea16e10d6405b4824e326fc2c46ec40",
+  "directImportObjects": {
+    "ActualOldNativeCoarseBandCommonEnvelopes432": "b5d39bb1946337c284ec7801c77a2d113848439cd067fa693da61ea6ba981d8f",
+    "ActualOldNativeBandErrorCommonValueJet432": "e08c5a7f8d89ae3b84607d5f0e371fd2742d140f1bb1d2d33794e4012814359e",
+    "ActualOldNativeBandTransportCommonValueJet432": "7a5d445e574412cb03874c37f71a3d0e5b45ed91ec941dad67a0fa3e0b80c70d",
+    "ActualNativePathCommonJetEnvelope432": null,
+    "ActualNativeLineHessianOperatorPrice432": null
+  },
+  "exit": 0,
+  "wallSeconds": 117.60961524899903
+}

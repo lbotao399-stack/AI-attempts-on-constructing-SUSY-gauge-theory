@@ -1,0 +1,13 @@
+'Step17Source.Occupied.Marked.actualNativePathFieldLineC2_432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativePathFieldPowC2_432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Step17Source.Occupied.Marked.actualNativePathFieldPowLine432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativePathFieldSeriesC2_432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativePathWeightPowOne432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
