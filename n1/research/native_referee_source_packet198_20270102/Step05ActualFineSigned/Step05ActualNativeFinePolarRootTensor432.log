@@ -1,0 +1,30 @@
+Step05ActualNativeFinePolarRootTensor432.lean:28:42: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵a̵w̵T̵o̵p̵P̵h̵y̵s̵i̵c̵a̵l̵P̵a̵t̵h̵C̵o̵e̵f̵f̵4̵3̵2̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵o̵n̵e̵_̵m̵u̵l̵,̵e̵n̵d̵S̵i̵g̵n̵e̵d̵,̵[̲r̲a̲w̲T̲o̲p̲P̲h̲y̲s̲i̲c̲a̲l̲P̲a̲t̲h̲C̲o̲e̲f̲f̲4̲3̲2̲,̲ ̲o̲n̲e̲_̲m̲u̲l̲,̲ ̲e̲n̲d̲S̲i̲g̲n̲e̲d̲,̲ Nat.sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeFinePolarRootTensor432.lean:28:53: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵a̵w̵T̵o̵p̵P̵h̵y̵s̵i̵c̵a̵l̵P̵a̵t̵h̵C̵o̵e̵f̵f̵4̵3̵2̵,̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵,̵o̵n̵e̵_̵m̵u̵l̵,̵e̵n̵d̵S̵i̵g̵n̵e̵d̵,̵[̲r̲a̲w̲T̲o̲p̲P̲h̲y̲s̲i̲c̲a̲l̲P̲a̲t̲h̲C̲o̲e̲f̲f̲4̲3̲2̲,̲ ̲i̲f̲_̲p̲o̲s̲ ̲r̲f̲l̲,̲ ̲e̲n̲d̲S̲i̲g̲n̲e̲d̲,̲ Nat.sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Step05ActualNativeFinePolarRootTensor432.lean:33:12: warning: This simp argument is unused:
+  rawTopPhysicalPathCoeff432
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵[̵r̵a̵w̵T̵o̵p̵P̵h̵y̵s̵i̵c̵a̵l̵P̵a̵t̵h̵C̵o̵e̵f̵f̵4̵3̵2̵,̵h̵]̵s̲i̲m̲p̲ ̲[̲h̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeColorBasisReadIdentity432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativePhysicalCovNilCoeff432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeFinePolarRootPinMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

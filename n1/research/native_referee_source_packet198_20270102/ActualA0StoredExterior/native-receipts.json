@@ -1,0 +1,35 @@
+[
+  {
+    "module": "ActualOldNativeA0StoredDifferenceCoeff432",
+    "sourceSHA256": "53d56d939da552586d50ed0c85527de3c5b777e11e39b993222bd18515f64eb2",
+    "logSHA256": "e4602712bc8b1e1a11aedafad8f259a8cdd9d1b0fefad56ed0649e7f2dc377dd",
+    "objectSHA256": "dec5b168c8982a047fe9fd9277649d1b72aa77bcdbd728712e3cf890ce0a3aae",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeA0StoredAdvanceAction432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeA0StoredDifferenceAction432",
+    "sourceSHA256": "175ba859c1ee87ba4ffee6405fcd6c28fced03c0300f68573099ad64f990945d",
+    "logSHA256": "00ee14c84a620e502cb3f1c07ef7d64ac0fb5180d9abc6e03a79399137b0c5cb",
+    "objectSHA256": "e5c6e998eb758ca549267fa5ca74589aec2e106f86d28b6d3059520830428e34",
+    "axiomReports": 2,
+    "imports": [
+      "ActualOldNativeA0StoredDifferenceCoeff432",
+      "Step05ActualNativeA0AdmittedCoeffAbs432",
+      "ActualOldOrdinaryStationaryRootedEvalPrice432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeA0StoredExteriorAction432",
+    "sourceSHA256": "5efbd973d27710b03d6c063835bbae49650cee7fc72b1763ebc2fb1514e68c0b",
+    "logSHA256": "63a2135c12ac281a1f605529bb3a9c11c82da51688fcf013a9ff9553315c5d8c",
+    "objectSHA256": "b82cbe74c4fbe495618541e7bd1138626f4cb559cf9397b28a53cdfd87424f45",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeA0StoredDifferenceAction432",
+      "ActualOldOrdinaryStationaryRootCoeffShell432"
+    ]
+  }
+]

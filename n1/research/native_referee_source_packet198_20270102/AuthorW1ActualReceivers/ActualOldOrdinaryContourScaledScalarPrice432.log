@@ -1,0 +1,20 @@
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldOrdinaryContourScaledScalarPrice432.lean:14:88: warning: Variable name `ha` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldOrdinaryContourScaledScalarPrice432.lean:27:63: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-w1/src/ActualOldOrdinaryContourScaledScalarPrice432.lean:27:63: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryContourScaledScalarPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

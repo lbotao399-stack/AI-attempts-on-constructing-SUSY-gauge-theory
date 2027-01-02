@@ -1,0 +1,16 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeSelectedGammaCovZero432.lean:19:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldNativeOrdinaryComponentMembersSep432`:
+  [NeZero m]
+  [DecidableEq Key]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero m] [DecidableEq Key] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeSelectedGammaCovZero432.lean:35:0: warning: Definition `actualOldNativeSelectedGammaCovZero432` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'Step17Source.Occupied.Marked.actualOldNativeOrdinaryComponentMembersSep432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSelectedGammaCovZero432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

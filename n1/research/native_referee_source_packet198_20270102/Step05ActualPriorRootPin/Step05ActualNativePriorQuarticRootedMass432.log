@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.rawTopNativePriorQuarticSlotWeight432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativePriorQuarticSlotPinned432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativePriorQuarticRootTermMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

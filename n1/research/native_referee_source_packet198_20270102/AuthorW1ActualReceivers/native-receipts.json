@@ -1,0 +1,157 @@
+[
+  {
+    "module": "ActualOldNativeFirstW1HistoryRebind432",
+    "sourceSHA256": "59c69ed110c4714cb64dc8765b1666b4a39475d9e3e58010bc9d04fc9485cb90",
+    "logSHA256": "fdbd3b2665a4b24bb97c336a70a114ac7907233719768f1cf358c17d2599f28c",
+    "objectSHA256": "36a1aee3829e45f80c8ab560b1da484db272baf54a9d8009ee3ddfb6fd984b3b",
+    "axiomReports": 6,
+    "imports": [
+      "ActualOldNativeFirstPhysicalSharpCoeffMeasurable432",
+      "ActualOldOrdinaryHistoryPhysicalEndLiteral432",
+      "Mathlib.Tactic"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstW1CorrectorFullRow432",
+    "sourceSHA256": "1c3cef86325bedd07631e9ee2cba7a9a9cf7d112aa8d22a4157cd4eec68a761f",
+    "logSHA256": "8d1338853fe931f2554dfcdd11fc4035350973d70d43597ad45dd2c9fc1fa98b",
+    "objectSHA256": "962ffa4ce863f963e813ac4858217eddd5860840866b63aae1c09648a545d30b",
+    "axiomReports": 4,
+    "imports": [
+      "ActualOldNativeScheduledPairBorel432",
+      "ActualOldNativeCompressionCorrectorPaths432",
+      "Mathlib.Tactic"
+    ]
+  },
+  {
+    "module": "ActualOldOrdinaryContourScalarGeometric432",
+    "sourceSHA256": "dcfedaf13d2a86bddae27ad6d99dfa7583fc9b198edf07f3906d998686f87e15",
+    "logSHA256": "46be4a5fe82822c50531f81a67a46f0f59af61695e5ba584df6b9d2798545c79",
+    "objectSHA256": "dcf3cb1c12683907a14d89f972249df6a5246f4a5ccc4cfc9d9fe0131fe1055a",
+    "axiomReports": 6,
+    "imports": [
+      "ActualOldOrdinaryEndShellMoment432",
+      "Mathlib.Topology.Instances.ENNReal.Lemmas"
+    ]
+  },
+  {
+    "module": "ActualOldOrdinaryContourScaledScalarPrice432",
+    "sourceSHA256": "424e969d4eee346010e20028ac71ed64a7a5ae209c408ebd979aa6404927530d",
+    "logSHA256": "be8631de21e338af97bfc021c5a5b782ac5045f53806691e8564bd5c6ffe62c5",
+    "objectSHA256": "3763ff47a555bf725ecf798b44cd0acf106c5bf7ad5d177f14516f10c629d38a",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldOrdinaryContourScalarGeometric432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstW1CorrectorFullFromFourier432",
+    "sourceSHA256": "bc7355b599a98cd610188dfced00359360387e221ed515165a62333f0a732515",
+    "logSHA256": "3f6c18e5a53f427f1c6ee0124e00fd53399ed2599ad8de03815f5794718424b7",
+    "objectSHA256": "616aeb8bfbf0bf70b79113c39eeda9f84d46f3f0b2943420afd2b2184a15c4a2",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeFirstW1CorrectorFullRow432",
+      "ActualOldOrdinaryContourScaledScalarPrice432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstW1QuantitativeContourFourier432",
+    "sourceSHA256": "609b87c6123596cdc5a198fa3b94fa281d0936d612e03a595b4df462a6ccdf0d",
+    "logSHA256": "64446b693bb54cfec1667fd4b2b29156f853c3a426a8a1dd3c2da88c881faf84",
+    "objectSHA256": "a3ac92d9ce9e280645dc66d9ae583814ec1c97b641b6e00e8c1bfe96bcbe382f",
+    "axiomReports": 5,
+    "imports": [
+      "ActualOldNativeFirstW1HistoryRebind432",
+      "ActualOldOrdinaryGramPhysicalZeroFourier432",
+      "ActualOldOrdinaryGramPhysicalContour432"
+    ]
+  },
+  {
+    "module": "ActualOldOrdinaryHistorySignFourier432",
+    "sourceSHA256": "57665fd48f547dedeca1403fd2a1a63d6d43abfc651ecbc3ef776b92f68e546f",
+    "logSHA256": "d9408aacb14ec5703a01058c100a171af4d0b3eb669d5d2b99b83f9b2e490a99",
+    "objectSHA256": "dea8e40271e39c059b3af08c9e91bf4a9e959368df516a0d653673565d0d942b",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldOrdinaryGramProjectionLocalSeam432",
+      "ActualOldOrdinaryGramProjectionCommonStrip432",
+      "ActualOldOrdinaryComplexCoverDecay432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstW1BandFourierUniform432",
+    "sourceSHA256": "5268575c05cac07869e222709467a95fb54504e3125e8b01c9e38c93786207d7",
+    "logSHA256": "1e4a7ebfea36df7daf68e6e84d9597d91efa0abf65ed77339f49aa0ce3e59c7e",
+    "objectSHA256": "b853e03abedaeb3691b758e4c75b4bf1d44a17c873e506977dbd81f0d8d0f816",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeFirstW1HistoryRebind432",
+      "ActualOldOrdinaryHistorySignFourier432",
+      "Mathlib.Tactic"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstW1FreeEndFibers432",
+    "sourceSHA256": "d7ca764d463fc95438421a0fb19ba898a0b580258c55bae926dd50a4ad2870b4",
+    "logSHA256": "c06f2a5b3373af6db9ea95a4d63347f9d99f74de880c20b77c89f482903dd1fa",
+    "objectSHA256": "ed410bc1842007205af04cc30ebb1229ea11166c0dbe7ea4180832156e418a47",
+    "axiomReports": 8,
+    "imports": [
+      "ActualOldNativeFirstPhysicalSharpCoeffMeasurable432",
+      "ActualOldNativeScheduledPairBorel432",
+      "Mathlib.Tactic"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstW1CorrectorFullPrice432",
+    "sourceSHA256": "7a06d8ff96ebf1a41ee594e992800cee4bf5d1c11a0e5117d126f0c2bf52e473",
+    "logSHA256": "9c6ee3c66593c0b86f9923858c60cf10fa2e9eba70d62342e40de1817fad0274",
+    "objectSHA256": "52e6a4fc1f0e905f346a67ca97116cdc6a4b022e25610d7005f3510f1d8ac828",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeFirstW1QuantitativeContourFourier432",
+      "ActualOldNativeFirstW1CorrectorFullFromFourier432"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstW1FreeEndPointwise432",
+    "sourceSHA256": "9b3c738f09118991a31294e9456eff362199e057b4dea60a91f67f9e2d325375",
+    "logSHA256": "f48dc91fb5327f27fb9da14d0b124691cbe43f1c82eabde42266d9af12780de5",
+    "objectSHA256": "cdde609d16ff82e92d582ca98caa579fd3cb83529d3095de550951f606e6fa2a",
+    "axiomReports": 1,
+    "imports": [
+      "ActualOldNativeFirstW1QuantitativeContourFourier432",
+      "ActualOldOrdinaryActualEndOrderRead432",
+      "ActualOldOrdinaryEndPhysicalPointwiseBase432",
+      "Mathlib.Tactic"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstW1FreeEndsFullPrice432",
+    "sourceSHA256": "6d08c7b25777aeb1d6af1ca9b6b55863fa6873aeab4bb127529e037c0fcc3529",
+    "logSHA256": "596f88ac5ae5f3320999212b7a3b54ea1226192a8471ba7cbddc2fdd06e6a35d",
+    "objectSHA256": "647785de03f32f64368072fd4d18f6d83f7a7584e0b5914dc22a336096b394d3",
+    "axiomReports": 5,
+    "imports": [
+      "ActualOldNativeFirstW1CorrectorFullRow432",
+      "ActualOldOrdinaryContourScalarGeometric432",
+      "ActualOldNativeFirstW1FreeEndFibers432",
+      "ActualOldNativeFirstW1FreeEndPointwise432",
+      "Mathlib.Tactic"
+    ]
+  },
+  {
+    "module": "ActualOldNativeFirstW1ContourFullPrice432",
+    "sourceSHA256": "f2f0fd436782e66e125e3db7f1a99a31d5937eb95e62b7667fcddba659cd383a",
+    "logSHA256": "a90d47da64f2dfde531b11ccdf96e2ddf2fe17ebd192716f61dc87b81bb8e434",
+    "objectSHA256": "88b98fc51f9273872e415de3ef6460b7c4e2da808e2da40a3bd2ac78e43549b7",
+    "axiomReports": 3,
+    "imports": [
+      "ActualOldNativeFirstW1QuantitativeContourFourier432",
+      "ActualOldNativeFirstW1CorrectorFullRow432",
+      "ActualOldOrdinaryContourScaledScalarPrice432",
+      "Mathlib.Tactic"
+    ]
+  }
+]

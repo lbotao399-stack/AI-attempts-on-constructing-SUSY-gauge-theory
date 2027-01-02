@@ -1,0 +1,7 @@
+Step05ActualNativeFineP3P4PhysicalLimit432.lean:25:4: warning: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+'Step17Source.Occupied.Marked.rawTopNativeFineP3RootPhysicalCauchy432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeFineP4RootPhysicalCauchy432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.actualOldNativeFirstW1CorrectorFullPriceFromContourFourier432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeFirstW1ContourCorrectorFourierPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeFirstW1ContourCorrectorFullPrice432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
