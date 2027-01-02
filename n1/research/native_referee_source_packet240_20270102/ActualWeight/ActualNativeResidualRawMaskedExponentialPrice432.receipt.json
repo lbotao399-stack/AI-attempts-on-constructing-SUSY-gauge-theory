@@ -1,0 +1,14 @@
+{
+  "module": "ActualNativeResidualRawMaskedExponentialPrice432",
+  "sourceSHA256": "debbecd2b90c9c721acbe80039aaf35fd78799c37366e846835ca5a8d94e932b",
+  "logSHA256": "88a71a12d9b6e38909846c27adf11afc599a36927849913bc8a2aba562c2b422",
+  "objectSHA256": "9f02df617b3cd7e21d42d7f15cd9ecc44924e5c4f09e6c346df6906a38b3171c",
+  "directImportObjects": {
+    "ActualNativeShapeWeightedPriceCompare432": "7cabf26155d44f81edf9e18fdaf42d579029a481164bac14e527de59053769b4",
+    "ActualNativeStructuralZeroMask432": "4ea59ba48535b64d52d4fa0ef9f1ad49452f3b3214e75a05db8ba1ade736dbb2",
+    "ActualOldNativePhysicalGroupedResidualField432": "27400a770e65957710fb1bf687b1ffdf68a885f67c8eaf1a7f786f5d420a60e8",
+    "ActualNativePhysicalLocalRawWeightDom432": "069e76d6dfd0941cd6cbafc2b24cfc4bd2fbb3e3354542f41aac9b2582d30ee9"
+  },
+  "exit": 0,
+  "wallSeconds": 79.58172315100092
+}

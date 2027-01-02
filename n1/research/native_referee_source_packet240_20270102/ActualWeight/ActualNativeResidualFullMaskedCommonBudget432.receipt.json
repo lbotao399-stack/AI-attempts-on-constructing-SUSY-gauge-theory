@@ -1,0 +1,13 @@
+{
+  "module": "ActualNativeResidualFullMaskedCommonBudget432",
+  "sourceSHA256": "0cef1426679161f1cf3de5c389ce84b08d9fecac6992da7209705c7ada436177",
+  "logSHA256": "fdb3c29a1ca0f0e3d7fb9a5b1e659b4095329e85af603c8c927893bda2e9e777",
+  "objectSHA256": "fa08b607a8382a7cd1f86c6bf4de3e28f0a55bb0ccfeac5dfecfbafc7846eed9",
+  "directImportObjects": {
+    "ActualNativeResidualRawMaskFromPhysicalField432": "7c2290dadda6abbc20189d1b6081590056248e03a6cf0db589586b16115604e2",
+    "ActualNativeResidualCompensatorExponentialPrice432": "6c5d19a8ccc30f5bfaa91d0bd7fc66b4319d7154f8a25cef3798631adcb2adc1",
+    "ActualNativeStrengthenedLeafJetBudget432": "4ffd8de0fe84dba0beb09065aeeed35f56fbe2a6a677882440ee73eb665cd2f5"
+  },
+  "exit": 0,
+  "wallSeconds": 39.182248607001384
+}

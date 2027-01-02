@@ -1,0 +1,27 @@
+--- Original/ActualNativePhysicalCompressionUniformContourBudget432.lean
++++ Coherent/ActualNativePhysicalCompressionUniformContourBudget432.lean
+@@ -22,7 +22,7 @@
+ variable {m0:ℕ}[NeZero m0]{I J Read:Type}
+ variable {A:ActualCountableColorPath I J Read}
+     {f:I→NativeSite m0}{g:J→NativeSite m0}{s:Read→NativeSite m0}{a:ℝ}
+-theorem ActualNativePhysicalStrongJetBudget432.mono
++theorem ActualNativePhysicalStrongJetBudget432.monoContour
+     (u:ActualNativePhysicalPathReach432 A f g s a)(P:ActualNativeCommonPathJetEnvelope432 A)(ν:ℝ)(b c:ActualNativeJetTriple432)
+     (hb:ActualNativePhysicalStrongJetBudget432 u P ν b)
+     (h0:b.1≤c.1)(h1:b.2.1≤c.2.1)(h2:b.2.2≤c.2.2):
+@@ -56,7 +56,7 @@
+   let hG:=actualNativePhysicalGramStrengthenedJet432 n m Reads S P B H f' g' s' a' u p b h sE pE bE hE ν st pt bt ht z hs hp hb hh
+   let hI:=ActualNativePhysicalStrongJetBudget432.scale _ _ _ _
+     (ActualNativePhysicalStrongJetBudget432.one (actualNativePhysicalCompAnchor432 (n:=n) (m:=m) f' g') s' a' ν) (-ζ)
+-  let hI':=ActualNativePhysicalStrongJetBudget432.mono _ _ _ _ (ENNReal.ofReal Z,0,0) hI
++  let hI':=ActualNativePhysicalStrongJetBudget432.monoContour _ _ _ _ (ENNReal.ofReal Z,0,0) hI
+     (by simpa only [ActualNativeJetTriple432.one,ActualNativeJetTriple432.scale,norm_neg,mul_one] using ENNReal.ofReal_le_ofReal hZ)
+     (by simp [ActualNativeJetTriple432.one,ActualNativeJetTriple432.scale])
+     (by simp [ActualNativeJetTriple432.one,ActualNativeJetTriple432.scale])
+@@ -65,5 +65,5 @@
+ end
+ end Step17Source.Occupied.Marked
+ #print axioms Step17Source.Occupied.Marked.actualNativeGramContourPointUpper432
+-#print axioms Step17Source.Occupied.Marked.ActualNativePhysicalStrongJetBudget432.mono
++#print axioms Step17Source.Occupied.Marked.ActualNativePhysicalStrongJetBudget432.monoContour
+ #print axioms Step17Source.Occupied.Marked.actualNativePhysicalCompressionProductStrengthenedUniformJet432

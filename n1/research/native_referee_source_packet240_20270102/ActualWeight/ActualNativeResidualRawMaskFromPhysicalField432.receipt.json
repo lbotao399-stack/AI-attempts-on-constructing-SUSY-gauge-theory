@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativeResidualRawMaskFromPhysicalField432",
+  "sourceSHA256": "8460c6dac57303e1b461e8a7b53bf0c9ca2efd6d351814ddfedc14dd05dd94fe",
+  "logSHA256": "af5759d1bdb77a39edb22e3a05b1ea9e35a671600a643cc3fde2194ad0f839a3",
+  "objectSHA256": "7c2290dadda6abbc20189d1b6081590056248e03a6cf0db589586b16115604e2",
+  "directImportObjects": {
+    "ActualNativeResidualRawMaskedExponentialPrice432": "9f02df617b3cd7e21d42d7f15cd9ecc44924e5c4f09e6c346df6906a38b3171c"
+  },
+  "exit": 0,
+  "wallSeconds": 6.146665948006557
+}

@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeLocalRawProductStrongBudget432",
+  "sourceSHA256": "668e3c0f61e7c7da492584c7478a9905a507296f07e4e31939ec18e9cf66163d",
+  "logSHA256": "6b603d25cbe487c68d5ba1b5a01141d5091fef3b83921c7b8c329b1d422a8c17",
+  "objectSHA256": "0005afbca16eea8f9387a0ea530eda7c5c2677c531b3057392f01ae9c6190d5f",
+  "directImportObjects": {
+    "ActualNativePhysicalLocalResidualReach432": "8205dac47ac061dd0491dcef443b7811b4458b38be11164f0138505d8ad8d148",
+    "ActualNativePhysicalCompressionUniformContourBudget432": "9846a4d6927feeae6ef2730a23a8fd0e56671dc9846c02dc4d24d434a9ea85e6"
+  },
+  "exit": 0,
+  "wallSeconds": 303.1993094099962
+}

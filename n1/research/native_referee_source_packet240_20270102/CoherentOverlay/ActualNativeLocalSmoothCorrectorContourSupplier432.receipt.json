@@ -1,0 +1,15 @@
+{
+  "module": "ActualNativeLocalSmoothCorrectorContourSupplier432",
+  "sourceSHA256": "87ce963147e1e4858fe43e24f167ffbd5e59b89cbb91247464460f6aca9a0b70",
+  "logSHA256": "12dfcfbdb0bba7004e612ecd3850dec18e911c130399c4df028c33f583fb0df5",
+  "objectSHA256": "5d6d276cbb5927d92b3d80941ab87d27bc60ea52ae9f1cff96abfd2100dab064",
+  "directImportObjects": {
+    "ActualNativeLocalPrimitivePhysicalFieldsOnly432": "3499bc696056c785ac665bd6b996caadb3f983119039658f8e6801deb32dc3c3",
+    "ActualNativePhysicalLocalResidualReach432": "8205dac47ac061dd0491dcef443b7811b4458b38be11164f0138505d8ad8d148",
+    "ActualNativePhysicalContourStrengthenedJetBudget432": "ad2ca3057a485cde2b7694edb80678708fd572284941056b172e82299c6ac46f",
+    "ActualNativePhysicalCompressionUniformContourBudget432": "9846a4d6927feeae6ef2730a23a8fd0e56671dc9846c02dc4d24d434a9ea85e6",
+    "ActualOldNativeDirectFrameJetCap432": "e33af275c8cca12b58b36039834ca8f3255530502fae8dec9219542072ff04e1"
+  },
+  "exit": 0,
+  "wallSeconds": 224.63211420900188
+}
