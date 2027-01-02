@@ -9,8 +9,8 @@ import subprocess
 import tempfile
 
 HERE = Path(__file__).resolve().parent
-FINITE_ROOTS = ["DiagonalScale", "WeakWard", "ShearColours", "ChargeWordLimit", "ChargeWords", "EnergyCompact", "ChargeVacuum", "TwoPointLattice", "StrengthSmear", "LatticeInvariant", "ChiralCoefficient", "ShortWilson", "StripWordComparison", "StripCancel", "StripMassResponse", "StripFamily"]
-ROOTS = FINITE_ROOTS + ["GoldColumn", "MeshStrength", "WindowTranslation", "GramAdmissible", "VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
+FINITE_ROOTS = ["SuperWard", "DiagonalScale", "WeakWard", "ShearColours", "ChargeWordLimit", "ChargeWords", "EnergyCompact", "ChargeVacuum", "TwoPointLattice", "StrengthSmear", "LatticeInvariant", "ChiralCoefficient", "ShortWilson", "StripWordComparison", "StripCancel", "StripMassResponse", "StripFamily"]
+ROOTS = FINITE_ROOTS + ["GoldMonthComparison", "GoldFields", "GoldColumn", "MeshStrength", "WindowTranslation", "GramAdmissible", "VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
          "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "BroadCriterion", "FlatCircle", "HiddenFlow", "MeshLocal", "HiddenCompare", "CoreMonth", "PriceMonth", "PriceSchedule", "PriceJoined", "SharpSites"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
@@ -22,15 +22,35 @@ EXTRA = {
     "Target": "Topology.Algebra.Group.Matrix",
 }
 AUDIT = {
+    "Paper.Occupied.JointReading": """joint_unique replacement
+       """,
+    "Paper.WardInputs": """restrict
+       """,
+    "Paper.Interacting": """word_restriction
+       """,
+    "Paper.RapidWord": """fixed tendsto norm_tendsto add rapid_smul field sum adjField adjWord word
+       """,
+    "Paper.QuantumTheory.adjointOnDomain": """zero adjoint_smul sub comp sum
+       """,
+    "Paper.CompactCurrentLimit": """unique
+       """,
     "Paper.Occupied.ChiralBound": """smul ratio integral cancel quotient_cost integrated_cost
        """,
-    "Paper.QuantumTheory": """compact_word_field word_linear
+    "Paper.QuantumTheory": """compact_word_vacuum compact_word_product compact_word_adjoint compact_word_current
+       compact_word_conjugate bilinearFlux_inner schwartzWordSpan_eq schwartz_field_mem
+       wordDomain_le wordInclusion_mem restrict_field restrict_word restrict_word_val
+       restrict_continued restrict_schwinger restrict_twoPoint wordDomain_eq
+       restrict_vacuum_mem restrict_supercurrent restrict_supercurrent_val
+       restrict_conserved restrict_conjugateCurrent restrict_mixedRegulated
+       restrict_sameRegulated restrict_bilinearFlux restrict_actionDefect
+       compact_word_field word_linear
        """,
     "Paper.ChargeCore": """extend
        """,
     "Paper.Supersymmetry": """charge_word_action charge_word_mem conjugate_word_mem
        """,
-    "Paper.IsChargeSequence": """profiles time_integral support eventually_plateau spacelike_difference real_profile
+    "Paper.IsChargeSequence": """augment test_compact seminorm_bound rapid_smul moving_spacelike
+       profiles time_integral support eventually_plateau spacelike_difference real_profile
        conjugate_self
        """,
     "Paper.Occupied.TwoPoint": """split_normal trace_apply lift_bound lift_apply lift_translate times_apply times_translate
@@ -39,7 +59,23 @@ AUDIT = {
        coefficient_permutation coefficient_invariant contact_terms monomial_bound
        coefficient_bound lattice_contact_terms
        """,
-    "Paper": """chargeProfile_smooth chargeProfile_support isChargeSequence_of chargeSequence_apply
+    "Paper": """chargeShift_support chargeShift_sign chargeSign_cases charge_lorentz_one chargeGrid_time
+       chargeGrid_space chargeGrid_norm compact_word_radius charge_variation
+       charge_increment_bound compact_test_ext chargeTimeTest_smooth charge_time_primitive
+       temporalCut_apply temporalCut_isChargeSequence temporalCut_test chargeAugment_test
+       temporalCut_deriv compact_iterated_currents charge_ball_spacelike
+       compact_of_unit_smears chargeScale_spec chargeScale_tendsto
+       truncateChargeWord_support truncateChargeWord_compact truncateChargeWord_sign
+       truncateChargeTest_rapid chargeDilation_apply chargeDilation_norm lorentz_cross
+       lorentz_injective poincareSmear_apply word_sectors superYangMills_word_domains
+       superYangMills_of_restricted_charges superYangMills_of_local_ward lorentz_pairing
+       pauli_hat_injective lorentz_inverse_apply lorentz_inverse_entry boosted_gamma
+       boosted_time_gamma boosted_current_matrix spinor_upper_mul boosted_current_entry
+       boosted_coefficient current_field_sum boost_time_nonneg charge_space_nonpos
+       charge_time_polar boost_causal_time boost_future boost_past tilted_time_entry
+       tilted_local_region lorentz_charge_primitive_fixed lorentz_charge_primitive
+       conserved_charge_covariance superYangMills_from_current_tests
+       chargeProfile_smooth chargeProfile_support isChargeSequence_of chargeSequence_apply
        chargeSequence_isChargeSequence exists_chargeSequence chargeSequence_support
        chargeSequence_plateau charge_iterated_limit charge_filter_neBot
        regulated_charge_limit strong_on_compact_words chargeConjugateProfile_apply
@@ -54,7 +90,35 @@ AUDIT = {
        energy_ratio_hierarchy energy_ratio_first_box energy_ratio_compare energy_ratio_limit
        energy_ratio_zero energy_negative_compact energy_slab_compact
        """,
-    "Paper.IsWightman": """charge_vector_unique charge_limit_unique charges_unique supercurrent_sub supercurrent_local
+    "Paper.IsWightman": """field_shift word_shift field_center word_center supercurrent_center even_supercurrent_zero
+       charge_adj_field charge_adj_word charge_adj_shift charge_adj_word_swap
+       charge_odd_pair charge_odd_packing charge_grid_packing charge_average_bound
+       charge_odd_weak supercurrent_weak_vacuum currentVacuumMap_apply
+       currentVacuumMap_tempered currentVacuumMap_shift adjointVacuumMap_apply
+       adjointVacuumMap_tempered adjointVacuumMap_shift conjugateCurrent_center
+       charge_weak_of_linear vacuum_mixed_diag weak_vacuum_of_mixed_diag
+       compact_charge_from_vacuum compact_charges_adjoint compact_charges
+       compact_limit_unique_of_shell chargeBracket_apply bracket_spatial_normalized
+       bracket_spatial chargeBracket_conserved chargeBracket_time
+       charge_word_stabilizes_conserved compact_charges_all compact_graph_sequence
+       compact_energy_cauchy compact_inner_ext compact_charge_extension
+       compact_pair_extension compact_weak_limits compact_ward_algebra charges_of_local_ward
+       field_adjoint_on_domain bilinear_adjoint orthogonal_compact_words
+       zero_on_compact_words actionDefect_adjoint actionDefect_local actionDefect_stable
+       actionDefect_zero matrix_limit_continuous charge_after_field_continuous
+       field_after_charge_continuous bilinearFlux_continuous actionDefect_limit
+       transformation_from_words actionDefect_radius_four spinor_identity
+       covariance_identity translate_field translate_bilinearFlux actionDefect_add
+       actionDefect_shift transformation_from_one_cutoff zero_momentum_invariant
+       charge_kernel_vacuum charge_translation twoPoint_detects_action
+       unitActionTest_iff_single_word unitActionTest_iff_transformation adjoint_cutoff_rapid
+       current_moving_action rapid_current_error moving_vacuum_odd schwartz_vacuum_word
+       schwartz_vacuum schwartz_charge_word schwartz_charge schwartz_charges_of_local_ward
+       word_poincare restricted_word_span word_restriction word_generated
+       supersymmetry_on_word_domain supersymmetry_of_original_ward boosted_current
+       tilted_local local_flux_weak_zero local_flux_unique frame_preimage
+       frame_difference_apply frame_difference_weak supersymmetry_from_current_tests
+       charge_vector_unique charge_limit_unique charges_unique supercurrent_sub supercurrent_local
        charge_word_shell charge_word_stabilizes word_weak_zero charge_word_limit
        supercurrent_adjoint conjugateCurrent_adjoint regulated_limits
        charge_algebra_of_regulators translationForm_inner charge_algebra_on_words
@@ -72,7 +136,27 @@ AUDIT = {
     "Paper.Occupied.Excision": """smooth_mask mask_error_bound mask_support mask_error_support restrict_support restrict_eq
        restrict_error
        """,
-    "Paper.Occupied": """fiber_word_exchange word_derivative_bound exchange_last_bound spinMate_left spinMate_right
+    "Paper.Occupied": """charge_translate_slope month_chiral_entry retained_penalty_bound port_chord_dist
+       transition_difference transition_lipschitz gold_positive_integral pushContraction_L1
+       pushContraction_lipschitz pushContraction_relative goldPush_lipschitz
+       goldPush_relative goldPush_nonneg goldPush_ratio continuous_map_compact
+       retainedTests_compact retainedTests_subsequence goldPush_ratio_mem
+       retainedBeam_compact_test sourceBeam_quotient sourceBeam_diagonal_norm
+       retainedBeam_compact_column retainedVacua_compact goldPush_vacuum retainedBeam_vacuum
+       retained_integral_continuous retained_moving_subsequence retained_value_subsequence
+       retainedBeam_represents retained_value_eventually gold_column_subsequence
+       retained_separation retained_weak_zero retained_compact_agreement
+       retained_vacuum_agreement retained_vacuum_moving retainedBeam_joint
+       retainedBeam_column_joint retained_residual retained_residual_criterion
+       retained_dense_agreement joint_vacuum_tests joint_vacuum_converges joint_residual
+       joint_conditional_residual joint_cluster_criterion joint_dense_convergence
+       retained_past_agreement retained_past_tests joint_past_tests goldMeshRadius_pos
+       matched_penalties month_mesh_entries gold_column_readings month_pair_readings
+       goldPush_norm_integral retainedBeam_replacement retainedBeam_diagonal_replacement
+       retainedBeam_column_replacement retained_relative_limit gold_vacuum_readings
+       month_column_replacement beamProbability_scaled beamProbability_test_limit
+       beamProbability_compensated elected_field_tests joint_tests_past
+       fiber_word_exchange word_derivative_bound exchange_last_bound spinMate_left spinMate_right
        spinColour_mate spinMate_twice subst_mate_word pairedReading_eq
        pairedReading_exchange pairedReading_conj pairedReading_squares pairedReading_append
        word_last_pair mate_extraction mate_extraction_paired spinWeight_mate

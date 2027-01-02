@@ -139,7 +139,9 @@ theorem fiber_word_conj (hu : Regular U) (l : List (Component N)) :
     rw [show R = fromBlocks J 0 0 J from rfl,det_fromBlocks_zero₂₁,t]
   have he := berezin_change (qkernel cut U hu) hd (subst first (word l))
   have hr : subst R (subst first (word l)) = subst first (subst J (word l)) := by
-    rw [subst_comp,subst_comp,first_mul]
+    exact (subst_comp first R (word l)).trans
+      ((congrArg (fun S => subst S (word l)) (first_mul J 0 J)).symm.trans
+        (subst_comp J first (word l)).symm)
   rw [hr,qfirst_word] at he
   rw [star_div₀,sigmaConstant_real,fiber_apply,fiber_apply,qfirst_word,gaussian_word_conj]
   exact congrArg (· / sigmaConstant N) he.symm
