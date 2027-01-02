@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/target_many_fields_20261231/research/OriginalActualWholeMatchingAggregate851Port.lean",
+  "tracked_source_git_blob": "5cdf4bd9b7cc23a25b6f64cbbcfff0df5ab49578",
+  "scope": "Exact tracked original whole valid matching aggregate and signed path payload positivity. Sequential original native module replay, not full actual compiler.",
+  "source_sha256": "249ca4a1f7c4ee81344ffa73ff1604c4b50ebc83410532c6ad196469d81e5eb5",
+  "log_sha256": "37c873634a592d7e98a9ae3728da22d7c4efc8caab33b983a040d6a1fb7b2abe",
+  "axiom_reports": 6,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}
