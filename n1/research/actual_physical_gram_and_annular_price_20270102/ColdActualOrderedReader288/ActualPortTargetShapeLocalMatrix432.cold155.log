@@ -1,0 +1,17 @@
+ActualPortTargetShapeLocalMatrix432.lean:17:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortShapeLocalFactorSquare432`:
+  [LinearOrder (AuxTx432 N)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (AuxTx432 N)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortTargetShapeLocalMatrix432.lean:38:6: warning: This simp argument is unused:
+  Matrix.kronecker_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵S̵h̵a̵p̵e̵L̵o̵c̵a̵l̵M̵a̵t̵r̵i̵x̵4̵3̵2̵,̵a̵c̵t̵u̵a̵l̵P̵o̵r̵t̵S̵h̵a̵p̵e̵L̵o̵c̵a̵l̵F̵a̵c̵t̵o̵r̵4̵3̵2̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵M̵a̵t̵r̵i̵x̵.̵k̵r̵o̵n̵e̵c̵k̵e̵r̵_̵a̵p̵p̵l̵y̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲S̲h̲a̲p̲e̲L̲o̲c̲a̲l̲M̲a̲t̲r̲i̲x̲4̲3̲2̲,̲ ̲a̲c̲t̲u̲a̲l̲P̲o̲r̲t̲S̲h̲a̲p̲e̲L̲o̲c̲a̲l̲F̲a̲c̲t̲o̲r̲4̲3̲2̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Paper.actualPortShapeLocalFactorSquare432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortShapeLocalGenerator432' depends on axioms: [propext, Classical.choice, Quot.sound]

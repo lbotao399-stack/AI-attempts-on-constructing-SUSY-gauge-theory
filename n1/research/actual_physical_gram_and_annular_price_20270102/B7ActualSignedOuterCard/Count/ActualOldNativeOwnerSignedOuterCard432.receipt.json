@@ -1,0 +1,12 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeCoarseBoxRoster432": "958cc3dd089edc46d6a734db0b6be69a6d7aed0d0dde0effbc926ada65534302",
+    "ActualOldNativeOwnerSignedInnerCoarseCount432": "20ebe0d2e16672342413ed00bd05fc2f8a4d08962697eda0ba4c28356accebce"
+  },
+  "exit": 0,
+  "logSHA256": "fe149144ff41bf1c4a276090c30e3667d9a95aa2a0f1a98593e2dd23f9618dc2",
+  "module": "ActualOldNativeOwnerSignedOuterCard432",
+  "objectSHA256": "213d4b1bc57710c5820eaecd14851393fe1c4a0de0a51beb23d387f82603d7c0",
+  "sourceSHA256": "26107a01a9fad567553afdd72b40d7bf8604e5a209e8bf8a8ac474ccc652a8de",
+  "wallSeconds": 19.845779782990576
+}

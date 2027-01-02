@@ -1,0 +1,1 @@
+Exact actual selected proper local generator block: W^T maps a physical generator at x to actual Tofu site with local spin × identity color matrix and same two AP endpoint seam signs/payA. Site sum collapsed, sign square exactly1. No independent phase. Strict EXIT0 two std3.

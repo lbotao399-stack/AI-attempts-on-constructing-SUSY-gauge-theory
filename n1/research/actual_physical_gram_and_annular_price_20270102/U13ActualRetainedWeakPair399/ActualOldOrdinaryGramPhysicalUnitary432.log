@@ -1,0 +1,12 @@
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramSpinDFTStar432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramCompressionDFTStar432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramUnitaryL2432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryGramCompressionL2432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

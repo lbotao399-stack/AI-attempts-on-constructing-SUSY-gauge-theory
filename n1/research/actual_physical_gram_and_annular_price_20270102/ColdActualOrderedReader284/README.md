@@ -1,0 +1,1 @@
+ACTUAL selected proper global shape arbitrary marked Gaussian covariance: real literal physical charge, exact W^T C W=C from common W C W^T and unitary; Berezin determinant exactly1 p283, arbitrary exterior mark transformed by actual W^T. Exact same C*twist W K versus C*K all finite kernels, no label/fit assumption. Strict EXIT0 three std3.

@@ -1,0 +1,1 @@
+Actual local physical proper spin/color charge congruence (AP/payA square1), genuine local quadratic Gaussian contact scalar invariant, exact local scalar correction vanishes. Strict EXIT0 all4 std3, no fitted or continuum result.

@@ -1,0 +1,1 @@
+Exact finite arbitrary scalar generator coefficient transport: linear and ordered quadratic factors reindexed without commuting operators; actual local charge C(q,p) scalar contraction transforms by M C M^T. Generic exact algebra to consume literal physical shape matrix. Strict EXIT0 three std3.

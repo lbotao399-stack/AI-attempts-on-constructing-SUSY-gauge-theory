@@ -1,0 +1,13 @@
+Step05ActualNativeJointAllMask432.lean:41:15: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵h̵i̵,̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵n̵e̵]̵[̲h̲i̲,̲ ̲h̲n̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.rawTopNativeJointAllMaskRead432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.rawTopNativeJointAllMaskAbsent432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

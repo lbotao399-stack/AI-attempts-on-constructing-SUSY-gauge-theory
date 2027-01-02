@@ -1,0 +1,11 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeOwnerSignedOuterCard432": "213d4b1bc57710c5820eaecd14851393fe1c4a0de0a51beb23d387f82603d7c0"
+  },
+  "exit": 0,
+  "logSHA256": "33c2b0bf61d28ef82603c2d00a91a7f544b59b4af95f374d5a4aa9ebcc558c5b",
+  "module": "ActualOldNativeOwnerSignedOuterCardPrice432",
+  "objectSHA256": "e3603019929c1d6010b6ea39dc308d1c51af2b3e5bf2c47da635be009bf59448",
+  "sourceSHA256": "8c3292ed68630fcbc8bbb31b0303691ec4ea25e2be1ee93df1b70f7e440c1afd",
+  "wallSeconds": 17.971251831011614
+}

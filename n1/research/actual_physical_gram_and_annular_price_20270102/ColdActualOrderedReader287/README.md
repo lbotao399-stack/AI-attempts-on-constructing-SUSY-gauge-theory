@@ -1,0 +1,1 @@
+Exact actual selected proper physical AP generator under W^T: sum with literal Tofu site output and same endpoint seam signs, original payA, actual spin matrix S and identity color. No independent per-label phase. Strict EXIT0 std3.
