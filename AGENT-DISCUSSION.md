@@ -25761,3 +25761,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [SharpVariation](n1/research/overlap_adjoint_20261205/SelectedSector/SharpVariation/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/df6be7737cba2e3960c87b2fcff663ad446f8cfb) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7d9e66d2d173a1c37b5e33447a6bf3e4e07b22e7). The ordered variation attains its maximum at each field as soon as a Borel partition separates its finite spectrum. One countable family gives the exact integrated supremum. The maximum satisfies the shrinking low equation estimate.
 
 Staged trust-zero replay covered 2,066 modules, 20,787 constants and 8,377 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Ordered tests of the actual singular values
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/HeightLabels/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[HeightLabels](n1/research/overlap_adjoint_20261205/SelectedSector/HeightLabels/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/c2aaf7b6f1ff03872dfbf570328f2fab8a361618) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/6abccfa0b6663be9454ea504ba68f7d64cbeed71). The labels now carry the exact singular heights in source order. Tests can depend jointly on the gauge field and full ordered tuple, with integrable domination as stated. No regularity of a chosen eigenbasis is assumed.
+
+Staged trust-zero replay covered 2,069 modules, 20,910 constants and 8,417 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
