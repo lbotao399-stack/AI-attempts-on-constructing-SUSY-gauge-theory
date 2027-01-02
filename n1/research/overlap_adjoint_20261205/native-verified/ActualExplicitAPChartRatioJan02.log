@@ -1,0 +1,8 @@
+'ActualExplicitAPChartRatioJan02.positiveStoredLinkRatio' depends on axioms: [propext, Quot.sound]
+'ActualExplicitAPChartRatioJan02.negativeStoredPredecessorRatio' depends on axioms: [propext, Quot.sound]
+'ActualExplicitAPChartRatioJan02.relativeSite4_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualExplicitAPChartRatioJan02.positiveStoredLinkRatio4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActualExplicitAPChartRatioJan02.negativeStoredPredecessorRatio4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ActualExplicitAPChartRatioJan02.orientedPathRatio' depends on axioms: [propext, Quot.sound]

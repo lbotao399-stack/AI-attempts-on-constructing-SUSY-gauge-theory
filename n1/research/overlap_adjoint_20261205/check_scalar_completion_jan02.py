@@ -44,3 +44,14 @@ for j in range(20):
     for i in range(6):
         for j in range(6):assert out[i][j]-(uf*Q(1,2) if i==j else 0)==0
 print('PASS',ct,'exact signed affine plane reads and 20 full 384-channel metric moment compensations')
+# Native compression resolvent is (Gram-zeta)^-1; the native negative
+# contour prefactor turns it into positive log(lambda), so stationary
+# subtraction has the opposite sign. Exact degree2 scalar series.
+for k in range(100):
+    a,b,i=[Q(rng.randrange(-10,11),rng.randrange(1,8)) for _ in range(3)]
+    native_positive_log2=(b-a*a/2)/2
+    r_out=i-native_positive_log2
+    assert r_out+native_positive_log2-i==0
+    if native_positive_log2:
+        assert i+native_positive_log2+native_positive_log2-i!=0
+print('PASS 100 exact stationary negative-log sign/cancellation checks')

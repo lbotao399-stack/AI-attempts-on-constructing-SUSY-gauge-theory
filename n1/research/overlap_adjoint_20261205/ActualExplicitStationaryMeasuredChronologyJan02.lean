@@ -57,6 +57,17 @@ def explicitIncomingBank (G : ExplicitGraphState N) (s : ActualSmoothOccupiedSte
   let old := explicitGraphBank G oldU (cut-c) oldRead 1 a
   actualOldHistoryStationaryReindex432 old (fun i=>(i.1-c,i.2))
 
+/-- For this explicit finite candidate only, all path and lift
+labels are independent of the physical input values and query map.
+Eliminate the actual prior option before using definitional refl. -/
+def explicitIncomingLiftIso (G : ExplicitGraphState N) (s : ActualSmoothOccupiedStep)
+    (U V : Paper.GaugeField N) (cut : Paper.Lattice N)
+    (rU rV : ActualStationaryLink N→List Read) (a : ℝ) :
+    ActualOldColorPathLiftIso432
+      (explicitIncomingBank G s U cut rU a)
+      (explicitIncomingBank G s V cut rV a) := by
+  cases G <;> exact ⟨fun _ _=>Equiv.refl _,fun _ _ _=>rfl⟩
+
 variable {M : ℕ+} {Key I : Type} [Fintype I] [Nonempty I] [DecidableEq I]
 variable (T : ActualOldOrdinaryStationaryPhysicalTemplate N M Read Key I)
 variable (prior : ExplicitGraphState N)
@@ -118,8 +129,30 @@ def actualExplicitStationaryContour (B : FirstStationaryPotential M) :
   actualCorrectedSymContourExplicitJan02 C.spinHs C.spinStep X0 X0 W0
     C.spinCutF C.spinCutC C.η C.K C.a C.spinReadX C.spinReadX C.spinReadC Gin 0
 
-/-- Literal rooted negative log physical contour coefficient, including
-the actual AP winding signs already inside both resolvents. No further
+/-- Actual complete zero-wave contour shape at two stationary
+physical fields. Use original symmetric compression/resolvent
+isomorphism, not a definitional equality of the complete contour. -/
+def actualExplicitStationaryContourAtZeroIso (B : FirstStationaryPotential M) :
+    ActualOldColorPathLiftIso432
+      ((actualExplicitStationaryContour T prior B).bank 0)
+      ((actualExplicitStationaryContour T prior 0).bank 0) :=
+  let X:=T.X0 B
+  let X0:=T.X0 0
+  let W:=T.W0 B
+  let W0:=T.W0 0
+  let Gin:=explicitIncomingBank prior C.spinStep X C.spinCutF C.spinReadX C.a
+  let Gin0:=explicitIncomingBank prior C.spinStep X0 C.spinCutF C.spinReadX C.a
+  let uG:=explicitIncomingLiftIso prior C.spinStep X X0 C.spinCutF C.spinReadX C.spinReadX C.a
+  actualCorrectedSymCompressionResolventBetweenIsoJan02 C.spinHs C.spinStep
+    X X0 X X0 W W0 C.spinCutF C.spinCutC C.η C.K C.a
+    C.spinReadX C.spinReadX C.spinReadX C.spinReadX C.spinReadC C.spinReadC
+    Gin Gin0 uG 0 0 0 0
+
+/-- Literal rooted NEGATIVE stationary log. actualRootLogPathCoeff
+uses (Gram−ζ)^−1 and the explicit −1/2 contour sign, hence gives
+POSITIVE +1/2 log Gram = log λ. Therefore stationary subtraction
+is flat minus raw, not the positive physical Log bank's raw
+minus flat. Actual AP winding signs are already inside resolvents. No further
 AP factor is attached to this scalar closed physical root. Full
 compatible summability/shape of the admitted contour remains a proof
 obligation; the definition does not replace it by a formal cyclic trace. -/
@@ -129,8 +162,9 @@ def actualExplicitStationaryNegativeLogRoot (lo hi : ℝ)
   let A0 := actualExplicitStationaryContour T prior 0
   ∑' p : ActualPhysicalContourRootKey A,
     if actualCompressionRootParent C.gaugeStep.L p.1=o then
-      actualRootLogPathCoeff A lo hi p.1 p.2 -
-        actualRootLogPathCoeff A0 lo hi p.1 ((Equiv.refl _) p.2)
+      actualRootLogPathCoeff A0 lo hi p.1
+        ((actualExplicitStationaryContourAtZeroIso T prior B).shape p.1 p.1 p.2) -
+      actualRootLogPathCoeff A lo hi p.1 p.2
     else 0
 
 structure ExplicitMeasuredScalarState (N : ℕ+) where

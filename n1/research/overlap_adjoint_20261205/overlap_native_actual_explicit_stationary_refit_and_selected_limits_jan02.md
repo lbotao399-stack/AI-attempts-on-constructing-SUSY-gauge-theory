@@ -56,22 +56,31 @@ same symmetric native bank, not remeasured there.
 
 The original graph candidate Gin at the *same stationary physical*
 X0/W0 and zero wave fixes the actual complete symmetric contour.
-Each original diagonal contour root coefficient is literally
+**Sign correction:** the native resolvent is (Gram−z)^−1
+(native_referee_source_packet229_20261231/ActualOccupiedCountableRootLog432.lean),
+so each original diagonal contour root coefficient is literally
 ```
 -1/2 int_0^1 log(z(t)) Tr R_path(z(t)) speed(t) dt
 ```
-with the original contour speed already normalized. This is pinned
-by tracked Step05-ActualRootContourLogDelta432-source-draft-dec31
-at main 0aaaa2bc (proof of actualRootLogPathCoeffDelta432).
-Pair raw stationary B and identity stationary 0 on the same
-complete shape. Sum their actual coefficients with raw-minus-flat
-sign at each precise original actualCompressionRootParent L;
-keep the original root assignment before any trace summation.
+with the original contour speed already normalized. By changing
+(Gram−z)^−1 to -(z−Gram)^−1, this equals POSITIVE
++1/2 log Gram = +log λ, not negative. The original physical
+scalar Log bank remains raw-minus-flat. The stationary curvature
+row must instead measure FLAT MINUS RAW, i.e. negative log λ
+relative to identity. This is also the literal native
+ActualStationaryScalarCompensationPath432 identity hR = -signed Log
+for the first stationary row, with positive exponent R + Log.
+The candidate chronology now uses actualExplicitStationaryContourAtZeroIso
+(the original complete symmetric compression-resolvent between
+isomorphism on both stationary fields, no whole-contour refl)
+to pair raw B and identity 0 path labels. Sum flat-minus-raw
+at each precise original actualCompressionRootParent L; keep
+the original root assignment before any trace summation.
 These *physical* resolvents contain all original AP signs,
 including winding. No second AP multiplication on a closed scalar
 path. An earlier source candidate using a per-lift periodic
 coefficient conversion is not the signed physical scalar sum here.
-The actual full contour gap/shape and absolute convergence are
+The actual full contour gap/native shape replay and absolute convergence are
 genuine prerequisites; no physical mass gap is assumed.
 
 At every new scalar root measure the actual incoming I evaluated
@@ -82,8 +91,11 @@ scalar tensor is never inferred from a separate hard-two table.
 
 `ActualExplicitCanonicalScalarBankJan02.lean` applies the finite
 two-slot explicit axial incidence to this actual raw physical
-root Hessian. Normalize color/reality exactly as the original
-actualStationaryScalarColorReality. Each oriented based loop
+root Hessian. Use the direct physical normalized SU2 adjoint Haar/reality
+projection, trace(B)/3 times δ_ab with real part, from the true
+orthogonal irreducible adjoint action; this bypasses the
+unlocated historical actualStationaryScalarColorReality decoder.
+At the actual invariant real rooted Hessian this is identity. Each oriented based loop
 word carries its full sign in its physical value already. For
 the formal ordinary moment, retain a separate plane orientation:
 each swap of descending axes a>b with signs s_a,s_b has canonical

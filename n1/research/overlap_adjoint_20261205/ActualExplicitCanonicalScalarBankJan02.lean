@@ -60,12 +60,24 @@ def scalarOccurrence {u : Paper.Lattice N}
 variable (B : ActualStationaryScalarTensor N)
 variable (U : Paper.GaugeField N) (r : ActualStationaryLink N → List Read)
 
-/-- Raw Hessian coefficient has the original normalized color/reality
+/-- Exact normalized SU2 adjoint Haar scalar projection and real
+reality symmetrization. Orthogonality with irreducibility of the
+three-dimensional adjoint gives trace/3 δ; this is the physical
+rooted invariant real Hessian. No imported historical scalar
+color/reality decoder is needed for this new candidate. -/
+def explicitScalarColorReality (B:ActualStationaryScalarTensor N) :
+    ActualStationaryScalarTensor N :=
+  fun o es cs =>
+    if cs 0=cs 1 then
+      (((∑ b:Fin 3,B o es (fun _=>b)).re/3):ℂ)
+    else 0
+
+/-- Raw Hessian coefficient has the explicit normalized color/reality
 projection. Oriented loop route includes its sign already: no
 additional sign multiplier in the physical scalar value. -/
 def scalarPairValue (u : Paper.Lattice N) (p : ScalarOccurrenceKey u) : ℂ :=
   ∑ cs : Fin 2 → Fin 3,
-    (actualStationaryScalarColorReality B) u p.1 cs *
+    (explicitScalarColorReality B) u p.1 cs *
       (∏ q : Fin 2, (actualStationaryPaperCurvature
         (actualOccupiedPaperTransport U u (scalarOccurrence p q).route) (cs q) : ℂ))
 
@@ -106,7 +118,7 @@ def momentOccurrenceValue (h : ActualStationaryHChannel)
 def averagedScalarMomentAt (x : Paper.Lattice N) : ℂ :=
   ∑ p : AveragedScalarKey x,
     let u := actualStationaryHSpatialInv p.2.1 p.1 x
-    (actualStationaryScalarColorReality B) u p.2.2.1 (fun _=>0) *
+    (explicitScalarColorReality B) u p.2.2.1 (fun _=>0) *
       (∏ q : Fin 2,momentOccurrenceValue p.2.1 (scalarOccurrence p.2.2 q)) /
       ((Fintype.card (Paper.Lattice N):ℂ)*(Fintype.card ActualStationaryHChannel:ℂ))
 
