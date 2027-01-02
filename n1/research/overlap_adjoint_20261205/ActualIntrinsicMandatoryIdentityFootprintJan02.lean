@@ -31,6 +31,26 @@ def actualIntrinsicRegionBoundaryFootprintJan02(C:Finset RawSeed):Finset (Native
 def actualIntrinsicMandatorySeedIdentityFootprintJan02(s:RawSeed):Finset (NativeSite M.val):=
   originalFullSeedHalo851 sites r s∪actualIntrinsicRegionBoundaryFootprintJan02 X L r {s}
 
+/-- A typed query superset preserves the original region
+boundary's true physical support and held Bad endpoints. -/
+theorem actualIntrinsicRegionBoundaryFootprintSubsetJan02(C Q:Finset RawSeed)
+    (h:boundary C⊆Q):
+    actualIntrinsicRegionBoundaryFootprintJan02 X L r C⊆
+      actualRegionQuerySupportJan02 X L Q∪
+        (actualOldPhysicalLinkEndpoints432 (actualRegionQueryHeldJan02 Q)).image toNativeSite:=by
+  unfold actualIntrinsicRegionBoundaryFootprintJan02
+  apply Finset.union_subset_union
+  · unfold actualRegionQuerySupportJan02
+    exact Finset.biUnion_subset_biUnion_of_subset_left _ h
+  · apply Finset.image_subset_image
+    unfold actualOldPhysicalLinkEndpoints432
+    apply Finset.biUnion_subset_biUnion_of_subset_left
+    unfold actualRegionQueryHeldJan02
+    apply Finset.biUnion_subset_biUnion_of_subset_left
+    unfold actualRegionQueriedBadSitesJan02
+    intro x hx
+    exact Finset.mem_filter.mpr ⟨Finset.mem_univ _,h (Finset.mem_filter.mp hx).2⟩
+
 /-- Exact additive boundary and H500 support. The face raw V
 read endpoints are part of the same direct held graph packet. -/
 theorem actualIntrinsicRegionBoundaryFootprintUnionJan02(C:Finset RawSeed):

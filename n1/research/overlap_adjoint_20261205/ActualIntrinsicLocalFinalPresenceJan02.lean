@@ -105,6 +105,43 @@ theorem actualIntrinsicFinalLocalHeldEndpointsJan02
     exact Finset.mem_biUnion.mpr ⟨k,Finset.mem_univ k,hx'⟩
   exact ⟨hLift _ hD.1,hLift _ hD.2⟩
 
+/-- On the true independently reconstructed final local graph,
+every actual member key's original complete decorated support
+is contained in the exact stored X (not only the queried raw links).
+This is the local counterpart of the original global signature
+support inclusion and uses no witness of a completed branch. -/
+theorem actualIntrinsicFinalLocalProjectedSupportJan02
+    (h:actualIntrinsicFinalLocalRegistryPresentJan02 D SLog mult sites r Bset Kset O keys R w
+      L cutN X reads raw held colored)(k:Key):
+    projectedDecoratedSupport N M L cutN
+      (actualOldOrdinaryProjectedGraphAdapter432 cutN (R.table.decorated k))⊆X:=by
+  obtain ⟨_,_,_,_,_,_,anchor,_,hA⟩:=h
+  rw [←hA.2.2.1]
+  intro x hx
+  unfold actualSelectedGasComponentSupport
+  exact Finset.mem_biUnion.mpr ⟨k,Finset.mem_univ k,hx⟩
+
+theorem actualIntrinsicFinalLocalOutputSupportJan02
+    (h:actualIntrinsicFinalLocalRegistryPresentJan02 D SLog mult sites r Bset Kset O keys R w
+      L cutN X reads raw held colored)(k:Key):
+    (R.table.decorated k).outputSupport⊆X:=by
+  intro x hx
+  apply actualIntrinsicFinalLocalProjectedSupportJan02 D SLog mult sites r Bset Kset O keys R w
+    L cutN X reads raw held colored h k
+  rw [actualOldOrdinaryProjectedGraphAdapter_support432]
+  exact Finset.mem_union_right _ hx
+
+theorem actualIntrinsicFinalLocalOwnerHullJan02
+    (h:actualIntrinsicFinalLocalRegistryPresentJan02 D SLog mult sites r Bset Kset O keys R w
+      L cutN X reads raw held colored)(k:Key)(o:Owner)(hk:k.val=.inl o):
+    actualOldGlobalFullOwnerHull432 sites r o⊆X:=by
+  have ha:R.table.admissible:=by
+    obtain ⟨_,_,_,_,_,_,anchor,_,hA⟩:=h
+    exact hA.1
+  exact (R.ownerHullRead ha k o hk).trans
+    (actualIntrinsicFinalLocalOutputSupportJan02 D SLog mult sites r Bset Kset O keys R w
+      L cutN X reads raw held colored h k)
+
 /-- Direct exact structural field equality suffices for the
 native final registry condition. Locality of these fields is
 the actual original physical read/role/guard replay upstream;

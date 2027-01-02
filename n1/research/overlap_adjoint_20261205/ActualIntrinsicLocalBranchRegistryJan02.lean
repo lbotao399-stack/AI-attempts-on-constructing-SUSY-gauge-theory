@@ -163,6 +163,38 @@ def actualIntrinsicLocalBranchDecoratedBaseJan02(k:Key)(rs:List Read):
   | .inl o=>{H with outputSupport:=H.outputSupport∪actualOldGlobalFullOwnerHull432 sites r o}
   | _=>H
 
+/-- The actual direct local base preserves every typed prior
+support point and every physical held endpoint in the prior
+packet, including the assignment/region boundary query.
+Original RHS decoration only adds reads; it cannot lose these
+points. This is a set calculation on the real local constructor. -/
+theorem actualIntrinsicLocalBranchPriorFootprintJan02(k:Key)(rs:List Read):
+    priorSupport k∪(actualOldPhysicalLinkEndpoints432 (priorPacket k).held).image toNativeSite⊆
+      (actualIntrinsicLocalBranchDecoratedBaseJan02 D SLog mult sites r Bset Kset O L cutN read0
+        mandatoryPacket optionalPacket priorPacket priorSupport w globalRaw globalCoarse RF RC forest xiF xiC cF cC k rs).outputSupport:=by
+  classical
+  have hp:(priorPacket k).held⊆(CPacket k).held:=by
+    unfold actualIntrinsicLocalCurrentPacketJan02 actualOldCurrentReadPacketUnion432
+    exact Finset.subset_union_left
+  have he0:actualOldPhysicalLinkEndpoints432 (priorPacket k).held⊆
+      actualOldPhysicalLinkEndpoints432 (CPacket k).held:=by
+    unfold actualOldPhysicalLinkEndpoints432
+    exact Finset.biUnion_subset_biUnion_of_subset_left _ hp
+  have he:=Finset.image_subset_image (f:=toNativeSite) he0
+  intro x hx
+  unfold actualIntrinsicLocalBranchDecoratedBaseJan02
+  dsimp only
+  split <;> simp only [actualRHSDecorateOwnerWithMargin,actualOldRHSDecorateOwnerRead432,
+    actualOldOrdinaryDecorateOwnerRead432,Finset.mem_union]
+  all_goals
+    rcases Finset.mem_union.mp hx with hx|hx
+    · aesop
+    · have hh:=he hx
+      have hx':x∈(actualOldPhysicalLinkEndpoints432 (CPacket k).held∪(CPacket k).siteTags∪
+        actualOldPhysicalLinkEndpoints432 (CPacket k).bondTags).image toNativeSite:=by
+        exact Finset.image_subset_image (Finset.Subset.trans Finset.subset_union_left Finset.subset_union_left) hh
+      aesop
+
 local notation "Table"=>ActualOldLaterRegisteredBranchTable432 (N:=N)(M:=M) DP SP mult Bset Kset O
 
 /-- Exact original whole-site tensor term, label and geometric
@@ -279,6 +311,41 @@ def actualIntrinsicFinalLocalBranchJan02
       (fun y=>ActualOldPhysicalRead432.coarseSite (fromNativeSite y)))
     globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
     admitted I0 cs j A C d bs
+
+
+/-- Exact prior footprint inclusion after the actual single
+own-window closure. The final constructor only unions the
+true extra packet/support, so the same original per-key
+prior/region support survives the final decorated record. -/
+theorem actualIntrinsicFinalLocalBranchPriorFootprintJan02
+    (I0:Finset Mark)(cs:List(Finset Mark×Finset Mark))(j:Fin Lw.count)
+    (A C:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 A C)(bs:List(Bs×Bs))
+    (k:Key)
+    (ha:(actualIntrinsicFinalLocalBranchJan02 D SLog mult sites r Bset Kset O L cutN read0 keys
+      W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w rD rS
+      globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+      admitted T cutC cut tree tc rsel Xseed I0 cs j A C d bs).table.admissible):
+    priorSupport k∪(actualOldPhysicalLinkEndpoints432 (priorPacket k).held).image toNativeSite⊆
+      ((actualIntrinsicFinalLocalBranchJan02 D SLog mult sites r Bset Kset O L cutN read0 keys
+        W0 z0 regions regionKey mandatoryPacket optionalPacket priorPacket priorSupport w rD rS
+        globalReads globalRaw globalCoarse priorRead comparisonRead RF RC forest xiF xiC cF cC
+        admitted T cutC cut tree tc rsel Xseed I0 cs j A C d bs).keyBase k).outputSupport:=by
+  classical
+  unfold actualIntrinsicFinalLocalBranchJan02 at ha ⊢
+  dsimp only at ha ⊢
+  unfold actualIntrinsicCompleteLocalBranchJan02 at ha ⊢
+  split at ha
+  · rename_i h
+    rw [dif_pos h]
+    dsimp only
+    apply Finset.Subset.trans _ (actualIntrinsicLocalBranchPriorFootprintJan02
+      D SLog mult sites r Bset Kset O L cutN read0 mandatoryPacket optionalPacket
+      _ _ w globalRaw globalCoarse RF RC forest xiF xiC cF cC k _)
+    apply Finset.union_subset_union Finset.subset_union_left
+    apply Finset.image_subset_image
+    unfold actualOldCurrentReadPacketUnion432 actualOldPhysicalLinkEndpoints432
+    exact Finset.biUnion_subset_biUnion_of_subset_left _ Finset.subset_union_left
+  · exact False.elim ha
 
 end
 end Step17Source.Occupied.Marked
