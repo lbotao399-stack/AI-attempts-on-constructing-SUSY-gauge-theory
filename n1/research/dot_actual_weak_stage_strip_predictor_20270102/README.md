@@ -1,0 +1,3 @@
+# Original actual strip, weak carry thresholds, and canonical raw predictor
+
+Three exact scoped native Lean 4.32 proof receipts: actual centered strip sup-norm Schwarz bound under the explicit analytic cap; original fixed-J weak/carry scalar radius, geometric reach and δF, δQ, εweak inequalities (schedule and boundary exclusion remain actual prerequisites); and true canonical raw sparse predictor finite-K derivative bounds for actual selected local branch with real geometry/weak neighborhood and external success explicit. The predictor is a pointwise model before I/L, not a complete all-H row. No full analytic Hden lower bound, physical whole-history bank, or gate/assessment change is inferred.

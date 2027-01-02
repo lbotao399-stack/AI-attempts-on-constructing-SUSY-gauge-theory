@@ -1,0 +1,13 @@
+ActualOldNativeStrictWeakCarryStageNumerics432.lean:1:0: warning: 
+'Mathlib.Data.Real.Sqrt' has been deprecated: please replace this import by
+
+import Mathlib.Analysis.Real.Sqrt
+ActualOldNativeStrictWeakCarryStageNumerics432.lean:53:8: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldNativeStrictWeakCarryStageNumerics432.lean:53:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.actualOldNativeStrictWeakCarryStageNumerics432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
