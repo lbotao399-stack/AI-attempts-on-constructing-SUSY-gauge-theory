@@ -183,6 +183,66 @@ theorem actualStaticAnalyticRawBoundJan02
     rw [abs_mul]
     exact mul_le_mul_of_nonneg_left (actualStaticDefectAbsJan02 D (q,i,c)) (abs_nonneg _)
 
+section Grouped
+variable {H:Type}[Fintype H]
+variable (Ds:H→Rows F B C K)(w:H→ℝ)(selected:H→InputRow F B→Bool)
+variable (eCap:H→InputRow F B→ℝ)(aCap:H→InputRow F B→ℝ)
+
+def actualStaticNegativeAffinePriceJan02(h:H)(i:InputRow F B):ℝ:=
+  if selected h i then (aCap h i)^2/2 else 0
+
+def actualStaticGroupedRawPriceJan02(h:H)(p:RawRow F B C K):ℝ:=
+  |w h|*actualStaticAnalyticRawPriceJan02 (Ds h) (eCap h) p+
+    match p with
+    | .inl f=>∑i:Fin 2,∑c:Fin 3,actualStaticNegativeAffinePriceJan02 selected aCap h (.inl (f,i,c))
+    | .inr (.inl b)=>∑c:Fin 3,actualStaticNegativeAffinePriceJan02 selected aCap h (.inr (b,c))
+    | .inr (.inr _)=>0
+
+theorem actualStaticNegativeAffineBoundJan02(cur:H→InputRow F B→ℝ)
+    (h:H)(i:InputRow F B)(ha:selected h i=true→|cur h i|≤aCap h i):
+    |actualOldAffineNegValue432 selected cur h i|≤actualStaticNegativeAffinePriceJan02 selected aCap h i:=by
+  unfold actualOldAffineNegValue432 actualStaticNegativeAffinePriceJan02
+  split
+  · rename_i hi
+    rw [abs_div,abs_neg,abs_of_nonneg (sq_nonneg _),abs_of_nonneg (by norm_num:0≤(2:ℝ))]
+    have hh:=ha hi
+    nlinarith [sq_abs (cur h i), abs_nonneg (cur h i)]
+  · simp
+
+theorem actualStaticGroupedRawBoundJan02(cur:H→InputRow F B→ℝ)(h:H)(p:RawRow F B C K)
+    (he:∀i,|eAll (Ds h) i|≤eCap h i)(hr:∀p,|(Ds h).r p|≤2)(hn:∀b,|(Ds h).n b|≤2)
+    (ha:∀i,(match p with
+      | .inl f=>∃j c,i=.inl (f,j,c)
+      | .inr (.inl b)=>∃c,i=.inr (b,c)
+      | _=>False)→selected h i=true→|cur h i|≤aCap h i):
+    |actualOldAnalyticPairedRawEnergy432 Ds w selected cur h p|≤
+      actualStaticGroupedRawPriceJan02 Ds w selected eCap aCap h p:=by
+  rcases p with f|b|q
+  · have hp:=actualStaticAnalyticRawBoundJan02 (Ds h) (eCap h) he hr hn (.inl f)
+    unfold actualOldAnalyticPairedRawEnergy432 actualStaticGroupedRawPriceJan02
+    apply (abs_add_le _ _).trans
+    apply add_le_add
+    · rw [abs_mul]
+      exact mul_le_mul_of_nonneg_left hp (abs_nonneg _)
+    · apply (Finset.abs_sum_le_sum_abs _ _).trans
+      apply Finset.sum_le_sum
+      intro i _
+      apply (Finset.abs_sum_le_sum_abs _ _).trans
+      exact Finset.sum_le_sum fun c _=>actualStaticNegativeAffineBoundJan02 selected aCap cur h _ (ha _ ⟨i,c,rfl⟩)
+  · have hp:=actualStaticAnalyticRawBoundJan02 (Ds h) (eCap h) he hr hn (.inr (.inl b))
+    unfold actualOldAnalyticPairedRawEnergy432 actualStaticGroupedRawPriceJan02
+    apply (abs_add_le _ _).trans
+    apply add_le_add
+    · rw [abs_mul]
+      exact mul_le_mul_of_nonneg_left hp (abs_nonneg _)
+    · apply (Finset.abs_sum_le_sum_abs _ _).trans
+      exact Finset.sum_le_sum fun c _=>actualStaticNegativeAffineBoundJan02 selected aCap cur h _ (ha _ ⟨c,rfl⟩)
+  · have hp:=actualStaticAnalyticRawBoundJan02 (Ds h) (eCap h) he hr hn (.inr (.inr q))
+    unfold actualOldAnalyticPairedRawEnergy432 actualStaticGroupedRawPriceJan02
+    rw [abs_mul,add_zero]
+    exact mul_le_mul_of_nonneg_left hp (abs_nonneg _)
+end Grouped
+
 /-- Simple compact (not small-grade) price for one exponent.
 The actual weak/tail source must retain sharper x exp(x) bounds. -/
 def actualCurrentCompactMayerPriceJan02(x:ℝ):ℝ:=Real.exp x+1

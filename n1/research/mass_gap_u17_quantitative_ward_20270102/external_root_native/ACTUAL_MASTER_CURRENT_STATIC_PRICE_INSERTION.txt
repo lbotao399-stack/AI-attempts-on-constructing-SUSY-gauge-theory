@@ -1,0 +1,105 @@
+-- Insert after the corrected local current dispatch and short current
+-- source support theorem. Import ActualCorrectedCurrentCompactLeafPricesJan02,
+-- ActualCorrectedCurrentSixStaticPriceJan02.
+-- Source-only: no native replay. Exact explicit vprice, plus physical
+-- receipts for actual local profile range, selected field ell cap,
+-- actual BasedValue and transport. No arbitrary numerical vprice callback.
+
+-- Use the actual stage E supplied by actualOldNativeRegisteredOrdinaryEllWeightedBoth432
+-- at rate zero, with the same C.gaugeHs,C.gaugeStep,C.row and actual hA/hRow.
+-- The following RawShort price uses actual fixed held Dcopy: all fields
+-- on which actualStaticGroupedRawPrice depends are literally identical
+-- in Dcopy and Dan except raw eAll, which is replaced by eCap.
+def actualExplicitMasterRawShortStaticPriceJan02(anchor:Key)(σ:Signature)
+    (p:Rraw)(CL:ℝ)(dout:ℕ)(E:ℝ):ℝ:=
+  let A:=Aσ anchor σ
+  let P:=actualExplicitMasterRawShortProfileBaseJan02 p
+  let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
+  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree A.w
+    (actualExplicitMasterRawShortDirectRowsJan02 p) Fargs
+  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+  let Ran:=actualCorrectedShortAffineRowsJan02 A Dcopy OG.selected localRows
+  let Ec:=fun (_:ActualFirstSignedChannel432)=>actualCompactRegisteredEAllPriceJan02
+    C.row.cdfine C.gaugeStep.κ E
+  let Ac:=fun h a=>|Ran.f (h,a)|+(2*actualCOuterRadius CL dout r v)*∑q,|Ran.L (h,a) q|
+  actualCurrentCompactMayerPriceJan02
+    (‖β‖*actualStaticGroupedRawPriceJan02 Dcopy OG.w OG.selected Ec Ac p.val.1 p.val.2)
+
+def actualExplicitMasterMeanShortStaticPriceJan02(anchor:Key)(σ:Signature)
+    (p:Rmean):ℝ:=
+  let A:=Aσ anchor σ
+  let P:=actualExplicitMasterMeanProfileBaseJan02 p
+  let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
+  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree A.w
+    (actualExplicitMasterMeanDirectRowsJan02 p) Fargs
+  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+  let m:=actualCorrectedShortAffineMeanJan02 A Dcopy OG.selected localRows p.val.1 p.val.2
+  actualCurrentCompactMayerPriceJan02 (‖β‖*m^2/2)
+
+def actualExplicitMasterLocalCurrentStaticPriceJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (CL:ℝ)(dout:ℕ)(E:ℝ)(q:LocalOpt anchor σ ls):ℝ:=
+  let A:=Aσ anchor σ
+  let AF:=actualExplicitSameTableFlatGramJan02 S.template V T v cut r dchart cfrozen χfrozen
+  let Win:=actualOldReversePhysicalAllWindows432 (N:=N) C.gaugeStep.L r
+  let Ff:=restrictActualRealMomentum
+    (actualEllSymbol (actualOldDiagonalHistory432 C.gaugeHs) C.row.σfine C.row.cdfine C.row.fineRoot)
+  let Fc:=restrictActualRealMomentum
+    (actualEllSymbol (actualOrdinaryPoleStep (actualOldDiagonalHistory432 C.gaugeHs) C.gaugeStep)
+      C.row.σout C.row.cdout C.row.outRoot)
+  let qG:=actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls q
+  match globalTicket.val qG with
+  | .default _=>1
+  | .rawShort p=>actualExplicitMasterRawShortStaticPriceJan02 anchor σ p CL dout E
+  | .meanShort p=>actualExplicitMasterMeanShortStaticPriceJan02 anchor σ p
+  | .determinant p=>actualCurrentCompactMayerPriceJan02
+      |actualFirstPhysicalDeterminantNegativeLog432 (fullSelectedGram A.w A.rows) AF Win Win p.val|
+  | .haar _=>1
+  | .fineTail p=>actualCurrentCompactMayerPriceJan02
+      (‖β‖/384*actualCompactEllPairPriceJan02 Ff p.2.1 p.2.2.val.1 p.2.2.val.2)
+  | .coarseTail p=>actualCurrentCompactMayerPriceJan02
+      (‖β‖/384*actualCompactEllPairPriceJan02 Fc p.2.1 p.2.2.val.1 p.2.2.val.2)
+  | .loopC2 p _=>actualCurrentCompactMayerPriceJan02 (actualCompactC2PriceJan02 (explicitLoopRecord S stages p))
+  | .classicalC3 p _=>actualCurrentCompactMayerPriceJan02 (‖β‖*actualCompactC3PriceJan02 (explicitC3Record S p))
+  | .classicalC4 p _=>actualCurrentCompactMayerPriceJan02 (‖β‖*actualCompactC4PriceJan02 (explicitC4Record S p))
+  | .ratio _=>1
+
+-- Literal theorem source proof strategy:
+-- 1. actualExplicitMasterRawShortClassMayer: split out=0 before
+--    evaluating raw field. For nonzero out, set actual Dg from
+--    same Uan/Qan as current worker. In actualStaticGroupedRawPrice
+--    Dg and Dcopy agree definitionally on cd,κ,cdc,rc,coarse,M,N;
+--    unfold registeredOrdinaryInput, Input.eval, physicalRows only.
+--    Use actualCompactRegisteredEAllBoundJan02 on Dg's registered
+--    Input with actual old weighted ell theorem at rate zero.
+--    Use actualCompactChordLeTwoJan02 on each physical face / VQan^-1.
+--    For each selected negative affine row apply the actual exact
+--    actualExplicitMasterRawShortCurrentStaticBoundJan02 above.
+--    Then actualStaticGroupedRawBoundJan02 gives actual exponent
+--    magnitude; multiply once by original |beta| and original out<=1.
+--    actualCurrentCompactMayerBoundJan02 closes this very price.
+-- 2. actualExplicitMasterMeanShortClassMayer: same nonzero out,
+--    fixed m exact, one exponent bound, no Gaussian likelihood.
+-- 3. actualCorrectedCurrentDetMayer: exact fixed Gram and same AF;
+--    localPair nonzero profile bound, other ordered determinant
+--    labels no profile. One exponent bound; no beta.
+-- 4. actualCorrectedCurrentHaarMayer: genuine sine ratio in [0,1],
+--    log<=0; profile in [0,1]. Then real exp in [0,1], Mayer<=1.
+--    Source support r<1 gives stronger grade2 as previous packet.
+-- 5. actualCorrectedCurrentFineTailMayer: split hard product=0;
+--    actualCompactEllPairBoundJan02 on exact signed physical field.
+--    CoarseTail exact held V. |beta|/384 once, no extra sign.
+-- 6. CClassMayer: unfold actualCProtectedShortExponent or
+--    selectedScalarExponent (short and long/failed), actual Cunit
+--    on its true group field. Apply exact C2/C3/C4 unit lemmas,
+--    true fixed BasedValue magnitude<=2; actual Good/hard/outer<=1.
+--    C2 NOT beta; C3/C4 beta once. For this actual old imported
+--    BasedValue the literal curvature decoder identity is still a
+--    genuine native receipt (formal lane). No invented coefficient.
+-- 7. Default exact actualOldOptionalDefaultValueBound432 for same
+--    native OV and hard product; ratio exactly one in this dispatcher.
+--
+-- Thus hCurrent's literal q→vprice is the function above once these
+-- individual source proofs are replayed. The theorem is not declared
+-- proved merely by writing this dispatch; required direct native
+-- call-site replay and actual hEll/profile/BasedValue receipts are open.

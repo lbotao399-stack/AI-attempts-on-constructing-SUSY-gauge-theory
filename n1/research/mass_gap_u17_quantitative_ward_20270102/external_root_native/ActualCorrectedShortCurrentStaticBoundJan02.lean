@@ -50,6 +50,27 @@ theorem actualShortAffineCoordinateLeRadiusJan02(z:A.used→ℝ)(q:Col):
   unfold actualCorrectedShortAffineRadiusJan02
   exact abs_le_of_sq_le_sq (hq.trans_eq (Real.sq_sqrt hn).symm) (Real.sqrt_nonneg _)
 
+private theorem actualListProfileProductRangeJan02 {I:Type}(f:I→ℝ)
+    (l:List I)(h:∀i,0≤f i∧f i≤1):0≤(l.map f).prod∧(l.map f).prod≤1:=by
+  induction l with
+  | nil=>simp
+  | cons a l ih=>
+    simp only [List.map_cons,List.prod_cons]
+    exact ⟨mul_nonneg (h a).1 ih.1,(mul_le_mul (h a).2 ih.2 ih.1 (by norm_num)).trans_eq (by norm_num)⟩
+
+theorem actualShortAffineOuterRangeJan02
+    (V:Config M.val)(g:Site M.val→SU2)(χ:ℝ→ℝ)(R:ℝ)
+    (active:Link N.val→Bool)(Cargs:List (Link M.val))(Fargs:List (Link N.val))
+    (z:A.used→ℝ)(hχ:∀x,0≤χ x∧χ x≤1):
+    0≤actualCorrectedShortAffineProfileJan02 A Dcopy selected localRows V g χ R active Cargs Fargs z∧
+    actualCorrectedShortAffineProfileJan02 A Dcopy selected localRows V g χ R active Cargs Fargs z≤1:=by
+  unfold actualCorrectedShortAffineProfileJan02
+  have hC:=actualListProfileProductRangeJan02
+    (fun e=>smallProfile χ R (actualCorrectedAxialRadiusJan02 V g e)) Cargs (fun _=>hχ _)
+  have hF:=actualListProfileProductRangeJan02
+    (fun e=>smallProfile χ R (if active e then rad z e else 0)) Fargs (fun _=>hχ _)
+  exact ⟨mul_nonneg hC.1 hF.1,(mul_le_mul hC.2 hF.2 hF.1 (by norm_num)).trans_eq (by norm_num)⟩
+
 theorem actualShortAffineOuterRadiusBoundJan02
     (V:Config M.val)(g:Site M.val→SU2)(χ:ℝ→ℝ)(R:ℝ)
     (active:Link N.val→Bool)(Cargs:List (Link M.val))(Fargs:List (Link N.val))
