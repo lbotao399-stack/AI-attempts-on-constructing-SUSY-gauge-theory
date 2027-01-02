@@ -1,0 +1,155 @@
+-- Insert after ActualExplicitMasterStaticPrimitiveTransportJan02 inside
+-- the existing fixed chart section of ActualExplicitTwoPhaseDirectProvenanceJan02.
+-- Import ActualCorrectedSymSharpPriceReadJan02 and
+-- ActualCorrectedStaticMasterPriceTransportJan02. Source-only pending native replay.
+
+def actualExplicitMasterStaticPrimitiveTransportFromSourceJan02(anchor:Key)(σ:Signature)
+    (U:ActualExplicitMasterUniformWickBoundsJan02 anchor σ):
+    ActualExplicitMasterStaticPrimitiveTransportJan02 anchor σ U:=by
+  let Z:Type:=(Aσ anchor σ).used→ℝ
+  let hG0:=wGE0 anchor σ (0:Z)
+  have hGtri:ActualPhysicalShapeTriangleJan02 hG0 hG0 hG0:=by
+    cases prior <;> intro i j p <;> rfl
+  let hEtri:=actualCorrectedSymResidualTriangleJan02 C.spinHs wCF C.η C.K C.a wRX C.spinStep
+    (wX anchor σ 0) (wX anchor σ 0) (wX anchor σ 0)
+    (wF anchor σ 0) (wF anchor σ 0) (wF anchor σ 0) wW wW wW wCC wRF wRC
+    (wGin anchor σ 0) (wGin anchor σ 0) (wGin anchor σ 0) hG0 hG0 hG0 hGtri ω 0
+  let hEptri:=actualCorrectedSymParticleTriangleJan02 C.spinHs wCF C.η C.K C.a wRX C.spinStep
+    (wX anchor σ 0) (wX anchor σ 0) (wX anchor σ 0)
+    (wF anchor σ 0) (wF anchor σ 0) (wF anchor σ 0) wW wW wW wCC wRF wRC
+    (wGin anchor σ 0) (wGin anchor σ 0) (wGin anchor σ 0) hG0 hG0 hG0 hGtri ω
+  let hEhtri:=actualCorrectedSymHoleTriangleJan02 C.spinHs wCF C.η C.K C.a wRX C.spinStep
+    (wX anchor σ 0) (wX anchor σ 0) (wX anchor σ 0)
+    (wF anchor σ 0) (wF anchor σ 0) (wF anchor σ 0) wW wW wW wCC wRF wRC
+    (wGin anchor σ 0) (wGin anchor σ 0) (wGin anchor σ 0) hG0 hG0 hG0 hGtri ω
+  have he0:∀i j p,(wEChartIso anchor σ 0).shape i j p=p:=
+    actualPriceSelfFromTriangleJan02 _ hEtri
+  have hep0:∀i j p,(wParticleChartIso anchor σ 0).shape i j p=p:=
+    actualPriceSelfFromTriangleJan02 _ hEptri
+  have heh0:∀i j p,(wHoleChartIso anchor σ 0).shape i j p=p:=
+    actualPriceSelfFromTriangleJan02 _ hEhtri
+  -- Hwick(0) is a genuine self map (not a flat path or arbitrary bijection).
+  have tri0:=actualExplicitMasterClassWickTriangleJan02 anchor σ (0:Z) (0:Z)
+  -- All three arguments in the between-source call now coincide; their proof
+  -- fields are proof-irrelevant. Use only shape equality, never numerical
+  -- coefficient equality through different physical fills.
+  have h00plus:∀i j p,(Hwickσ anchor σ 0).plus.shape i j p=p:=by
+    intro i j p
+    apply ((Hwickσ anchor σ 0).plus.shape i j).injective
+    exact tri0.plus i j p
+  have h00J:∀i j p,(Hwickσ anchor σ 0).J.shape i j p=p:=by
+    intro i j p
+    apply ((Hwickσ anchor σ 0).J.shape i j).injective
+    exact tri0.J i j p
+  have h00minus:∀i j p,(Hwickσ anchor σ 0).minus.shape i j p=p:=by
+    intro i j p
+    apply ((Hwickσ anchor σ 0).minus.shape i j).injective
+    exact tri0.minus i j p
+  have h00P:∀i j p,(Hwickσ anchor σ 0).P.shape i j p=p:=by
+    intro i j p
+    apply ((Hwickσ anchor σ 0).P.shape i j).injective
+    exact tri0.P i j p
+  have h00Pc:∀i j p,(Hwickσ anchor σ 0).Pc.shape i j p=p:=by
+    intro i j p
+    apply ((Hwickσ anchor σ 0).Pc.shape i j).injective
+    exact tri0.Pc i j p
+  have h00M0:∀i j p,(Hwickσ anchor σ 0).M0.shape i j p=p:=by
+    intro i j p
+    apply ((Hwickσ anchor σ 0).M0.shape i j).injective
+    exact tri0.M0 i j p
+  have h00Mc:∀i j p,(Hwickσ anchor σ 0).Mc.shape i j p=p:=by
+    intro i j p
+    apply ((Hwickσ anchor σ 0).Mc.shape i j).injective
+    exact tri0.Mc i j p
+  have h00Ep:∀i j p,(Hwickσ anchor σ 0).Ep.shape i j p=p:=by
+    intro i j p
+    apply ((Hwickσ anchor σ 0).Ep.shape i j).injective
+    exact tri0.Ep i j p
+  have h00Eh:∀i j p,(Hwickσ anchor σ 0).Eh.shape i j p=p:=by
+    intro i j p
+    apply ((Hwickσ anchor σ 0).Eh.shape i j).injective
+    exact tri0.Eh i j p
+  let L:=actualExplicitMasterUniformWickLeavesJan02 anchor σ U
+  -- Derive all nine simultaneously at each actual fill, using one original
+  -- D.column/D.compatible/D.incoming/D.coarse and one incoming read iso.
+  have Hproof:∀z:Z,
+      PriceAgree (Hwickσ anchor σ z).plus.liftIso (uniformNine anchor σ U 0).Pplus (uniformNine anchor σ U z).Pplus ∧
+      PriceAgree (Hwickσ anchor σ z).J.liftIso (uniformNine anchor σ U 0).J (uniformNine anchor σ U z).J ∧
+      PriceAgree (Hwickσ anchor σ z).minus.liftIso (uniformNine anchor σ U 0).Pminus (uniformNine anchor σ U z).Pminus ∧
+      PriceAgree (Hwickσ anchor σ z).P.liftIso (uniformNine anchor σ U 0).P (uniformNine anchor σ U z).P ∧
+      PriceAgree (Hwickσ anchor σ z).Pc.liftIso (uniformNine anchor σ U 0).Pc (uniformNine anchor σ U z).Pc ∧
+      PriceAgree (Hwickσ anchor σ z).M0.liftIso (uniformNine anchor σ U 0).M0 (uniformNine anchor σ U z).M0 ∧
+      PriceAgree (Hwickσ anchor σ z).Mc.liftIso (uniformNine anchor σ U 0).Mc (uniformNine anchor σ U z).Mc ∧
+      PriceAgree (Hwickσ anchor σ z).Ep.liftIso (uniformNine anchor σ U 0).Ep (uniformNine anchor σ U z).Ep ∧
+      PriceAgree (Hwickσ anchor σ z).Eh.liftIso (uniformNine anchor σ U 0).Eh (uniformNine anchor σ U z).Eh := by
+    intro z
+    let D:=actualMaskedFieldAgreement_of_original_reads N M C.gaugeStep.L C.cutF C.cutC
+      assigned F0 d0 χ ((Aσ anchor σ).rawNative 0) ((Aσ anchor σ).rawNative z)
+      (Vsσ anchor σ 0) (Vsσ anchor σ z) Us Us raw repaired assignment colRead incoming coarse
+      (fun e b hb=>List.mem_append_right _ hb) (hRawσ anchor σ z)
+      (hRepairσ anchor σ z) (hRepairσ anchor σ z) (fun _ _=>rfl)
+    let g:=explicitIncomingBankRead (wF anchor σ 0) (wF anchor σ z) wRF D.compatible prior C.spinStep wCF C.a
+    have hg:g.liftIso=wGE0 anchor σ z:=explicitIncomingBankReadLiftIsoJan02 _ _ _ _ prior C.spinStep wCF C.a
+    let uP:=actualOldHistorySymmetricProjectionIso432 C.spinHs (wF anchor σ 0) (wF anchor σ z) wCF C.η C.K C.a wRF wRF 1
+    let uV:=actualOldHistorySymmetricProjectionIso432 C.spinHs (wV anchor σ 0) (wV anchor σ z) wCF C.η C.K C.a wRV wRV 1
+    let uH:=actualOldHistorySymmetricProjectionIso432 (C.spinHs++[C.spinStep]) wW wW wCC C.η C.K C.a wRC wRC C.spinStep.L
+    let pP:=fun z=>actualColorEnvelopeEntryMajorantJan02 (wP0 anchor σ z) (wP0Envelope anchor σ z) (wP0PriceIso anchor σ z).shape (L z).p0
+    let pV:=fun z=>actualColorEnvelopeEntryMajorantJan02 (wP1 anchor σ z) (wP1Envelope anchor σ z) (wP1PriceIso anchor σ z).shape (L z).p1
+    let pH:=fun z=>actualColorEnvelopeEntryMajorantJan02 wH wHEnvelope wHPriceIso.shape (L z).h
+    let pG:=fun z=>actualColorEnvelopeEntryMajorantJan02 (wGin anchor σ z) (wGinEnvelope anchor σ z) (actualExplicitMasterGinPriceShapeJan02 anchor σ z) (L z).gin
+    have hP:PriceAgree uP (pP 0) (pP z):=
+      actualEnvelopeBlockPriceReplayJan02 _ _ _ (actualHistoryProjectionEnvelopeReplayJan02 C.spinHs
+        (wF anchor σ 0) (wF anchor σ z) wCF C.η C.K C.a wRF wRF 1) _ _
+    have hV:PriceAgree uV (pV 0) (pV z):=
+      actualEnvelopeBlockPriceReplayJan02 _ _ _ (actualHistoryProjectionEnvelopeReplayJan02 C.spinHs
+        (wV anchor σ 0) (wV anchor σ z) wCF C.η C.K C.a wRV wRV 1) _ _
+    have hH:PriceAgree uH (pH 0) (pH z):=
+      actualEnvelopeBlockPriceReplayJan02 _ _ _ (actualHistoryProjectionEnvelopeReplayJan02 (C.spinHs++[C.spinStep])
+        wW wW wCC C.η C.K C.a wRC wRC C.spinStep.L) _ _
+    have hG:PriceAgree g.liftIso (pG 0) (pG z):=by
+      rw [hg]
+      -- Same projected degree tensors at both actual fills. h bound is a
+      -- proof field and cannot change .price.
+      exact actualExplicitIncomingCompactPriceReplayJan02 prior C.spinStep (wF anchor σ 0) (wF anchor σ z) wCF wRF wRF C.a
+    have hS:∀i j p,(L 0).S.price i j p=(L z).S.price i j p:=by
+      intro i j p;rfl
+    have hA:∀i j p,(L 0).A.price i j p=(L z).A.price i j p:=by
+      intro i j p;rfl
+    have hf:∀i j p,(L 0).freeEp.price i j p=(L z).freeEp.price i j p:=by
+      intro i j p;rfl
+    have hh:∀i j p,(L 0).freeEh.price i j p=(L z).freeEh.price i j p:=by
+      intro i j p;rfl
+    have he:=actualStaticBlockPriceAlongBaseJan02 (fun z=>wE anchor σ z) 0
+      (fun z=>wEChartIso anchor σ z) U.E he0 z (wEChartIso anchor σ z) (fun _ _ _=>rfl)
+    have hep:=actualStaticBlockPriceAlongBaseJan02 (fun z=>wEpDiff anchor σ z) 0
+      (fun z=>wParticleChartIso anchor σ z) U.ep hep0 z (wParticleChartIso anchor σ z) (fun _ _ _=>rfl)
+    have heh:=actualStaticBlockPriceAlongBaseJan02 (fun z=>wEhDiff anchor σ z) 0
+      (fun z=>wHoleChartIso anchor σ z) U.eh heh0 z (wHoleChartIso anchor σ z) (fun _ _ _=>rfl)
+    -- The same explicit uG occurs in all three residual/end path maps.
+    -- Rewrite only g.liftIso, not g's actual numerical reads.
+    have he':PriceAgree
+        (actualCorrectedSymCompressionResidualBetweenIsoJan02 C.spinHs C.spinStep
+          (wX anchor σ 0) (wX anchor σ z) (wF anchor σ 0) (wF anchor σ z)
+          wW wW wCF wCC C.η C.K C.a wRX wRX wRF wRF wRC wRC
+          (wGin anchor σ 0) (wGin anchor σ z) g.liftIso ω ω 0 0) (L 0).E (L z).E:=by
+      rw [hg];exact he
+    -- The final theorem uses the original actual read agreement with
+    -- D.column etc. The conjunction is precisely the nine target fields.
+    exact actualCorrectedSymSharpNinePriceReadJan02 C.spinHs C.spinStep
+      (wX anchor σ 0) (wX anchor σ z) (wF anchor σ 0) (wF anchor σ z)
+      (wV anchor σ 0) (wV anchor σ z) wW wW wCF wCC C.η C.K C.a
+      wRX wRF wRV wRC D.column D.compatible D.incoming D.coarse
+      (wGin anchor σ 0) (wGin anchor σ z) g ω (L 0).S (L z).S
+      (pP 0) (pP z) (pV 0) (pV z) (pH 0) (pH z) (pG 0) (pG z)
+      (L 0).A (L z).A (L 0).E (L z).E (L 0).ep (L z).ep (L 0).eh (L z).eh
+      (L 0).freeEp (L z).freeEp (L 0).freeEh (L z).freeEh
+      hS hP hV hH hG hA he' (by rw [hg];exact hep) (by rw [hg];exact heh) hf hh
+  exact {Pplus:=fun z=>(Hproof z).1,Ppluszero:=h00plus,
+    J:=fun z=>(Hproof z).2.1,Jzero:=h00J,
+    Pminus:=fun z=>(Hproof z).2.2.1,Pminuszero:=h00minus,
+    P:=fun z=>(Hproof z).2.2.2.1,Pzero:=h00P,
+    Pc:=fun z=>(Hproof z).2.2.2.2.1,Pczero:=h00Pc,
+    M0:=fun z=>(Hproof z).2.2.2.2.2.1,M0zero:=h00M0,
+    Mc:=fun z=>(Hproof z).2.2.2.2.2.2.1,Mczero:=h00Mc,
+    Ep:=fun z=>(Hproof z).2.2.2.2.2.2.2.1,Epzero:=h00Ep,
+    Eh:=fun z=>(Hproof z).2.2.2.2.2.2.2.2,Ehzero:=h00Eh}
