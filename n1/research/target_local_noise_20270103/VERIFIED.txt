@@ -1,0 +1,80 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-03T03:22:38+08:00
+Physical source at 3ec21efc186cf3f9f6df5bb3fa97eb96a8fd36bc, LocalWard at 7fde8d83de162efebd3b489ebc61ec9c017eb969
+Formal assembly 42f7a7c53f36b457914ee117de7a1a465633b998
+115 upstream sources and verified object files, all direct dependency lists checked
+53 new modules, 1 import and query file, two separate output directories
+132 theorems, 36 definitions and eight structures
+176 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 56c038aeb5d352cc0498790228591b0a1832c651c950fd75fd68bca0faa2e6f5
+5841a7c8bdc0aa9557098efde3fc382e7014b4d0e1ff2001c7618389538f1bd1 MODULES.sha256
+c5449bbeede94abb8fc788714b512928f3c002a8e1040356337ebfd276453ba0 declarations.tsv
+be97e042caff1feab60e7e88ec1f381918a1500362f09535a7a5e40c34e63692 upstream.tsv
+7b4ad9b302b936f41960b94cc33224501475292cc16cd3125eb68188175cdfa6 outputs.sha256
+3d37a25e99a03fd8deacf73e42093c57143648dd030853d3d0eae401377d16aa upstream-objects.sha256
+50eb59b959c4dc13e497f3b95f8616a6002ac1a7960ffb9d910cf1abd457f3f3 axioms.json
+bc1c6a6b62c01b8f1e7e1675b69702f1a7952197e3fbd063a22768f83ce65702 verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetLocalNoise/Composition 2027-01-03T03:22:41+08:00
+ok TargetLocalNoise/Radius 2027-01-03T03:22:45+08:00
+ok TargetLocalNoise/High 2027-01-03T03:22:48+08:00
+ok TargetLocalNoise/Segment 2027-01-03T03:22:51+08:00
+ok TargetLocalNoise/Second 2027-01-03T03:22:55+08:00
+ok TargetLocalNoise/Fluctuation 2027-01-03T03:22:59+08:00
+ok TargetLocalNoise/Origin 2027-01-03T03:23:03+08:00
+ok TargetLocalNoise/Slope 2027-01-03T03:23:06+08:00
+ok TargetLocalNoise/Ball 2027-01-03T03:23:10+08:00
+ok TargetLocalNoise/Envelope 2027-01-03T03:23:13+08:00
+ok TargetLocalNoise/Density 2027-01-03T03:23:16+08:00
+ok TargetLocalNoise/UnderIntegral 2027-01-03T03:23:21+08:00
+ok TargetLocalNoise/Exchange 2027-01-03T03:23:25+08:00
+ok TargetLocalNoise/Continuity 2027-01-03T03:23:28+08:00
+ok TargetLocalNoise/Measurability 2027-01-03T03:23:32+08:00
+ok TargetLocalNoise/Sections 2027-01-03T03:23:35+08:00
+ok TargetLocalNoise/Charge 2027-01-03T03:23:38+08:00
+ok TargetLocalNoise/Pointwise 2027-01-03T03:23:42+08:00
+ok TargetLocalNoise/Boundary 2027-01-03T03:23:45+08:00
+ok TargetLocalNoise/ClosedStep 2027-01-03T03:23:50+08:00
+ok TargetLocalNoise/ClosedExchange 2027-01-03T03:23:53+08:00
+ok TargetLocalNoise/Integrate 2027-01-03T03:23:57+08:00
+ok TargetLocalNoise/Short 2027-01-03T03:24:00+08:00
+ok TargetLocalNoise/ChangingDensity 2027-01-03T03:24:03+08:00
+ok TargetLocalNoise/Variation 2027-01-03T03:24:07+08:00
+ok TargetLocalNoise/Mass 2027-01-03T03:24:10+08:00
+ok TargetLocalNoise/MaxWitness 2027-01-03T03:24:13+08:00
+ok TargetLocalNoise/Scale 2027-01-03T03:24:17+08:00
+ok TargetLocalNoise/Line 2027-01-03T03:24:21+08:00
+ok TargetLocalNoise/Augment 2027-01-03T03:24:24+08:00
+ok TargetLocalNoise/Measured 2027-01-03T03:24:28+08:00
+ok TargetLocalNoise/Restriction 2027-01-03T03:24:32+08:00
+ok TargetLocalNoise/Active 2027-01-03T03:24:35+08:00
+ok TargetLocalNoise/Guard 2027-01-03T03:24:39+08:00
+ok TargetLocalNoise/Weighted 2027-01-03T03:24:42+08:00
+ok TargetLocalNoise/Estimate 2027-01-03T03:24:46+08:00
+ok TargetLocalNoise/Gaussian 2027-01-03T03:24:49+08:00
+ok TargetLocalNoise/Peak 2027-01-03T03:24:52+08:00
+ok TargetLocalNoise/Level 2027-01-03T03:24:55+08:00
+ok TargetLocalNoise/Marginals 2027-01-03T03:24:58+08:00
+ok TargetLocalNoise/Moments 2027-01-03T03:25:01+08:00
+ok TargetLocalNoise/Schedule 2027-01-03T03:25:04+08:00
+ok TargetLocalNoise/Budget 2027-01-03T03:25:07+08:00
+ok TargetLocalNoise/Suppress 2027-01-03T03:25:11+08:00
+ok TargetLocalNoise/Cardinality 2027-01-03T03:25:14+08:00
+ok TargetLocalNoise/Integrated 2027-01-03T03:25:17+08:00
+ok TargetLocalNoise/Delay 2027-01-03T03:25:20+08:00
+ok TargetLocalNoise/Rows 2027-01-03T03:25:24+08:00
+ok TargetLocalNoise/Uniform 2027-01-03T03:25:27+08:00
+ok TargetLocalNoise/Scheduled 2027-01-03T03:25:30+08:00
+ok TargetLocalNoise/Extract 2027-01-03T03:25:33+08:00
+ok TargetLocalNoise/Labels 2027-01-03T03:25:37+08:00
+ok TargetLocalNoise/Marked 2027-01-03T03:25:40+08:00
+ok CheckLocalNoise 2027-01-03T03:25:43+08:00
+byte-exact
+Cold verification finished 2027-01-03T03:25:43+08:00
+Independent process, leanchecker -v --fresh CheckLocalNoise
+replaying CheckLocalNoise with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 21:16.62
+Maximum resident set size (kbytes): 8353704
+Exit status: 0
+Replay and integrity verification finished 2027-01-03T03:22:37+08:00
+Pre-format input manifest ca441b630f28b3030b5eba260fa02c4436fb2893473db9a20656b76854c8edb6
+Trimmed five lines, rebuilt the five affected modules twice. Output and query bytes unchanged. 2027-01-03T03:27:39+08:00

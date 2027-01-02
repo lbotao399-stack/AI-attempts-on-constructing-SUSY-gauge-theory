@@ -1,0 +1,878 @@
+{
+  "TargetLocalNoise.composite": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.weighted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.loss": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.loss_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.book": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.radius": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Inner": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Outer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.bounded_comp": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.high": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.coarse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.increment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.segment_value": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.segment_slope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.second": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.two_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.fluctuation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.origin": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.hess_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.perturb": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.slope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Sample": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Sample.smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.sample_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.positive_budget": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.large": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.envelope_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.envelope": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Density": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.binomial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.density_at": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.density_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Dominated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Dominated.jet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Dominated.step": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Dominated.exchange": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Dominated.norm_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.jet_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Dominated.continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Dominated.regular": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.measured_direction": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.measured_map": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.measured_jets": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.dominated_of_values": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.scale_loss": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.cap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.payable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.readout": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.LocalLaw": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Realization": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Realization.smooth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.pointwise": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.extend_measurable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.ClosedControl": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.ClosedControl.measured": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.ClosedControl.integral_continuous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.ClosedControl.within": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.ClosedControl.exchange_on": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.ClosedControl.regular_on": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.ClosedControl.norm_on": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.unit_unique": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.unit_mem": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.integrate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.average": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.short": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.allowance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Moving": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Moving.variation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Moving.density": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.joint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.total": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.cost_variation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.total_measurable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.masses": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.priceJoint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.loss_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.combined": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.priceAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.numerical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.scale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.radial_descent": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.on_segment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.liftPair": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.pair_apply": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.pair_end": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.pair_size": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.pair_gap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.pair_oscillation": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.pair_low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.projected": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.restrict_low": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.absorbed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Active": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.active": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.off": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.guarded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Data": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.weighted_sample": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.control": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Six": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Six.mono": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.conclusion": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.measured_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.paired": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.pair_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.pair_dom": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.paired_moment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.peak": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.peak_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.peak_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.power_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.rate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.level": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.rate_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.level_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.level_cost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Marginals": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.peak_summed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.peak_unit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.costMoment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.polynomial": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.buffer": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.spanAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.widthAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.errorAt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.window_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.exponent_gap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.span_sq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.noiseCost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Growth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.joint_measurable": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.joint_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.base_price": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.error_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.buffer_power": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.suppress": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.prefactor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.roster_rate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.roster_level": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.roster_moment": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.jointPower": [],
+  "TargetLocalNoise.jointConstant": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.roster_joint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.gaussian_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.gaussian_full": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.remainder": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.late": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.delay": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.row_law": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.rows_gaussian": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.waiting": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.nextScale": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.next_ge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.ready": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.simultaneous": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.zero_scaled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.scheduled": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.centered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Priced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.physical_domain": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Priced.scalar": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Priced.shift": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Priced.center": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.extract": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Priced.sum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Priced.weight": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Priced.enlarge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.label": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Six.priced": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.Six.extract": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "TargetLocalNoise.marked": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
