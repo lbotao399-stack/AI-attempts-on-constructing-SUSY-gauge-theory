@@ -18964,6 +18964,44 @@ def actualExplicitMasterTraceHeldRegistryJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):Finset (Link M.val):=
   σ.members.biUnion (GlobalTable (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls)).keyCoarse
 
+/-- Every literally retained coarse held link of this actual
+trace has BOTH physical endpoints in its own full projected
+support, including the true final own-window and assignment
+read closures. This is the genuine next-stage H source;
+no previous integrated fine raw/column is promoted to it. -/
+theorem actualExplicitMasterTraceHeldEndpointsJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (e:Link M.val)(he:e∈actualExplicitMasterTraceHeldRegistryJan02 anchor σ ls):
+    toNativeSite e.1∈σ.support∧toNativeSite (advance e.1 e.2)∈σ.support:=by
+  classical
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  have ha:=(Finset.mem_filter.mp hp).2.1
+  obtain ⟨k,hk,hr⟩:=Finset.mem_biUnion.mp he
+  have h:=actualOldOrdinaryDecorateOwnerCoarseEndpoint432
+    ((GlobalTable p).keyBase k) ((GlobalTable p).keyRead k) ((GlobalTable p).keyRaw k)
+    ((GlobalTable p).keyCoarse k) C.gaugeStep.L e hr
+  have hLift:∀x:NativeSite M.val,
+      x∈ordinaryOutputCompleteSupport C.gaugeStep.L
+        (actualOldOrdinaryDecorateOwnerRead432 ((GlobalTable p).keyBase k)
+          ((GlobalTable p).keyRead k) ((GlobalTable p).keyRaw k) ((GlobalTable p).keyCoarse k))→
+      x∈σ.support:=by
+    intro x hx
+    have hx':x∈projectedDecoratedSupport N M C.gaugeStep.L C.cutF
+      (actualOldGlobalOwnerDecoratedGraphRead432 sites r mult Kset O C.cutF
+        (GlobalTable p).table.decorated k):=by
+      rw [actualExplicitReboundReadExactJan02 DMn SLMn mult sites r Kset O C.cutF globalOrder
+        (GlobalTable p) ha,actualOldOrdinaryProjectedGraphAdapter_support432,
+        (GlobalTable p).decoratedExact ha k]
+      exact hx
+    rw [actualExplicitReboundReadExactJan02 DMn SLMn mult sites r Kset O C.cutF globalOrder
+      (GlobalTable p) ha] at hx'
+    have hs:=(Finset.mem_filter.mp hp).2.2.2
+    rw [←hs] at hk ⊢
+    unfold actualExplicitGlobalComponentSignatureJan02 actualSelectedGasComponentSupport
+    exact Finset.mem_biUnion.mpr ⟨k,hk,hx'⟩
+  exact ⟨hLift _ h.1,hLift _ h.2⟩
+
 def actualExplicitMasterTraceUsedJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ):Finset Act:=
   actualOldUsedColorSaturated432 wMaster
