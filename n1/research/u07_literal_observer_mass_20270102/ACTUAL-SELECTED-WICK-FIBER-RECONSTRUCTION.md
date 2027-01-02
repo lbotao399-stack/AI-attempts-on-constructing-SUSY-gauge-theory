@@ -409,3 +409,31 @@ fiber restriction/reassembly and rational exterior signed products,
 including the explicit even-total-sign and compatibility examples.
 The exact finite diagnostic complements the general proof; it is not
 a proof of the native global history or a physical gauge simulation.
+
+### Native exact sign candidate, independent numbered basis
+
+The direct source-only OriginalActualWickSelectedFiberJan02.lean
+also now contains actualFirstContractFullExteriorSignJan02 and
+actualWickRecordFullExteriorSignJan02. For any exterior input map u,
+the latter proves by the exact original recursion the vector identity
+
+    t.sign · openProduct u (recordSlots t) = openProduct u W.
+
+At each paired branch the actual two-letter paired block commutes
+past remaining letters with two swaps per letter; a deeper
+firstContract branch gives exactly its original minus sign. The
+proof does not infer sign from a possibly zero physical exterior
+word. To read the sign itself, specialize u to the independent
+numbered input basis signedBasis S and take W strictly ordered
+in that numbered alphabet (as in List.finRange). Its full exterior
+basis coefficient is exactly 1 by the original actualSortedOpenBasis.
+The accompanying sign-square recursion gives t.sign²=1, and
+actualWickRecordCanonicalSignJan02 then identifies t.sign with the
+actual original canonical exterior coefficient of recordSlots t
+on the full numbered input basis. Only after establishing this
+independent numbered sign may one map into the original physical
+signed output space. Coincident physical coordinates or selected
+targets do not identify numbered letters; a genuine repeated
+exterior target gives zero under the physical map, without changing
+the numbered sign formula. These exact native statements remain
+source candidates pending their original 851 dependency replay.

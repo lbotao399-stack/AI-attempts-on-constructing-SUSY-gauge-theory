@@ -1,5 +1,6 @@
 import OriginalActualWickUniqueness851
 import OriginalActualWickGeneratedBase851
+import OriginalActualExteriorCoefficientRead851
 import Mathlib.Tactic
 
 /-!
@@ -245,6 +246,164 @@ theorem actualWickRecord_numberedFiber_exists {n k : ℕ}
   exact ⟨u,hu,(congrArg WickRecord.opens he).trans ho,
     (congrArg WickRecord.pairs he).trans hp⟩
 
+/-! Exact original record sign as a full ordered exterior word
+identity. The two endpoints of each contraction are moved as one
+even block; deeper firstContract branches produce exactly their
+actual minus sign. This directly ties the mathematical permutation
+parity proof to the original native recursion. -/
+section FullExteriorSign
+open CliffordAlgebra ActualCanonicalOpenWord851
+variable {V : Type*} [AddCommGroup V] [Module ℂ V]
+local notation "Q0" => (0:QuadraticForm ℂ V)
+
+theorem actualFiberOpenProduct_appendJan02 (u : S → V) (a b : List S) :
+    openProduct u (a++b) = openProduct u a * openProduct u b := by
+  induction a with
+  | nil => simp [openProduct]
+  | cons i a ih => rw [List.cons_append,openProduct,ih,openProduct,mul_assoc]
+
+/-- Moving a true two-letter paired block through one degree-one
+letter has sign +1. Repeated basis vectors are allowed; the exterior
+relations already give the correct zero. -/
+theorem actualFiberPairLetterEvenJan02 (u : S → V) (i j k : S) :
+    openProduct u [i,j] * ι Q0 (u k) =
+      ι Q0 (u k) * openProduct u [i,j] := by
+  simp only [openProduct,mul_one]
+  calc
+    _ = ι Q0 (u i) * (ι Q0 (u j) * ι Q0 (u k)) := by rw [mul_assoc]
+    _ = -((ι Q0 (u i) * ι Q0 (u k)) * ι Q0 (u j)) := by
+      rw [actualExteriorSwap u j k,mul_neg,← mul_assoc]
+    _ = -((-(ι Q0 (u k) * ι Q0 (u i))) * ι Q0 (u j)) := by
+      rw [actualExteriorSwap u i k]
+    _ = _ := by rw [neg_mul,neg_neg,mul_assoc]
+
+theorem actualFiberPairWordEvenJan02 (u : S → V) (i j : S) (w : List S) :
+    openProduct u [i,j] * openProduct u w =
+      openProduct u w * openProduct u [i,j] := by
+  induction w with
+  | nil => simp [openProduct]
+  | cons k w ih =>
+    change openProduct u [i,j] * (ι Q0 (u k) * openProduct u w) =
+      (ι Q0 (u k) * openProduct u w) * openProduct u [i,j]
+    rw [← mul_assoc,actualFiberPairLetterEvenJan02,mul_assoc,ih,← mul_assoc]
+
+/-- The original first-contraction record sign is its exact full
+exterior permutation sign, not an independently chosen local sign. -/
+theorem actualFirstContractFullExteriorSignJan02 (u : S → V) (i : S)
+    (w : List S) :
+    ∀ t∈firstContractRecords i w,
+      t.sign • openProduct u (recordSlots t) = ι Q0 (u i) * openProduct u w := by
+  induction w with
+  | nil => simp [firstContractRecords]
+  | cons j w ih =>
+    intro t ht
+    simp only [firstContractRecords,List.mem_cons,List.mem_map] at ht
+    rcases ht with rfl | ⟨q,hq,rfl⟩
+    · change (1:ℂ) • openProduct u (w++[i,j]) =
+        ι Q0 (u i) * openProduct u (j::w)
+      rw [one_smul,actualFiberOpenProduct_appendJan02,
+        ← actualFiberPairWordEvenJan02 u i j w]
+      simp only [openProduct,mul_one,mul_assoc]
+    · change (-q.sign) • (ι Q0 (u j) * openProduct u (recordSlots q)) =
+        ι Q0 (u i) * (ι Q0 (u j) * openProduct u w)
+      calc
+        _ = -(ι Q0 (u j) * (q.sign • openProduct u (recordSlots q))) := by
+          rw [mul_smul_comm,neg_smul]
+        _ = -(ι Q0 (u j) * (ι Q0 (u i) * openProduct u w)) := by
+          rw [ih q hq]
+        _ = _ := by rw [← mul_assoc,actualExteriorSwap u j i,neg_mul,neg_neg,mul_assoc]
+
+/-- Full native record sign identity, on the literal original
+recordSlots convention opens ++ sorted oriented pair endpoints. -/
+theorem actualWickRecordFullExteriorSignJan02 (u : S → V) (w : List S) :
+    ∀ t ∈ actualWickRecords w,t.sign • openProduct u (recordSlots t) = openProduct u w := by
+  induction w with
+  | nil =>
+    intro t ht
+    simp [actualWickRecords] at ht
+    subst t
+    simp [recordSlots,pairEndpoints,openProduct]
+  | cons i w ih =>
+    intro t ht
+    obtain ⟨q,hq,ht⟩ := List.mem_flatMap.mp ht
+    simp only [extendFirstRecord,List.mem_cons,List.mem_map] at ht
+    rcases ht with rfl | ⟨z,hz,rfl⟩
+    · change q.sign • (ι Q0 (u i) * openProduct u (recordSlots q)) =
+        ι Q0 (u i) * openProduct u w
+      rw [← mul_smul_comm,ih q hq]
+    · change (z.sign*q.sign) •
+        openProduct u (z.opens++pairEndpoints (z.pairs++q.pairs)) =
+        ι Q0 (u i) * openProduct u w
+      rw [pairEndpoints_append,← List.append_assoc,actualFiberOpenProduct_appendJan02]
+      change (z.sign*q.sign) • (openProduct u (recordSlots z) *
+        openProduct u (pairEndpoints q.pairs)) = ι Q0 (u i) * openProduct u w
+      calc
+        _ = q.sign • ((z.sign • openProduct u (recordSlots z)) *
+            openProduct u (pairEndpoints q.pairs)) := by
+          rw [smul_mul_assoc,smul_smul,mul_comm q.sign z.sign]
+        _ = q.sign • ((ι Q0 (u i) * openProduct u q.opens) *
+            openProduct u (pairEndpoints q.pairs)) := by
+          rw [actualFirstContractFullExteriorSignJan02 u i q.opens z hz]
+        _ = ι Q0 (u i) * (q.sign • openProduct u (recordSlots q)) := by
+          rw [recordSlots,actualFiberOpenProduct_appendJan02,mul_smul_comm,← mul_assoc]
+        _ = _ := by rw [ih q hq]
+
+end FullExteriorSign
+
+/-- Every firstContract branch has its actual sign in {+1,−1},
+as witnessed by the squared sign identity. -/
+theorem actualFirstContractSignSquareJan02 (i : S) (w : List S) :
+    ∀ t∈firstContractRecords i w,t.sign^2=1 := by
+  induction w with
+  | nil => simp [firstContractRecords]
+  | cons j w ih =>
+    intro t ht
+    simp only [firstContractRecords,List.mem_cons,List.mem_map] at ht
+    rcases ht with rfl|⟨q,hq,rfl⟩
+    · norm_num
+    · change (-q.sign)^2=1
+      rw [neg_sq,ih q hq]
+
+theorem actualWickRecordSignSquareJan02 (w : List S) :
+    ∀ t∈actualWickRecords w,t.sign^2=1 := by
+  induction w with
+  | nil =>
+    intro t ht
+    simp [actualWickRecords] at ht
+    subst t
+    norm_num
+  | cons i w ih =>
+    intro t ht
+    obtain ⟨q,hq,ht⟩ := List.mem_flatMap.mp ht
+    simp only [extendFirstRecord,List.mem_cons,List.mem_map] at ht
+    rcases ht with rfl | ⟨z,hz,rfl⟩
+    · exact ih q hq
+    · change (z.sign*q.sign)^2=1
+      rw [mul_pow,actualFirstContractSignSquareJan02 i q.opens z hz,ih q hq,mul_one]
+
+/-- The actual native Wick sign equals the actual canonical exterior
+coefficient of its complete recorded occurrence permutation. This
+uses the existing true Mathlib exterior basis on the originally
+numbered input, not an independent supplied sign. -/
+theorem actualWickRecordCanonicalSignJan02 [LinearOrder S] (w : List S)
+    (hw : w.Pairwise (·<·)) (t : WickRecord S) (ht : t∈actualWickRecords w) :
+    ActualExteriorCoefficientRead851.actualOutputCoefficient w.toFinset
+      (openProduct (signedBasis S) (recordSlots t)) = t.sign := by
+  classical
+  let coef := ActualExteriorCoefficientRead851.actualOutputCoefficient w.toFinset
+      (openProduct (signedBasis S) (recordSlots t))
+  have he := congrArg (ActualExteriorCoefficientRead851.actualOutputCoefficient w.toFinset)
+    (actualWickRecordFullExteriorSignJan02 (signedBasis S) w t ht)
+  rw [map_smul,← ActualExteriorCoefficientRead851.actualSortedOpenBasis w hw] at he
+  have h : t.sign*coef=1 := by
+    simpa [coef,ActualExteriorCoefficientRead851.actualOutputCoefficient,smul_eq_mul] using he
+  have hs := actualWickRecordSignSquareJan02 w t ht
+  change coef=t.sign
+  calc
+    _ = (t.sign*t.sign)*coef := by rw [←pow_two,hs,one_mul]
+    _ = t.sign*(t.sign*coef) := by rw [mul_assoc]
+    _ = _ := by rw [h,mul_one]
+
 #print axioms XuGap.OriginalActualWickSelectedFiberJan02.firstContract_keep_fiber
 #print axioms XuGap.OriginalActualWickSelectedFiberJan02.firstContract_drop_fiber
 #print axioms XuGap.OriginalActualWickSelectedFiberJan02.actualWickRecord_fiber_exists
@@ -255,4 +414,8 @@ theorem actualWickRecord_numberedFiber_exists {n k : ℕ}
 #print axioms XuGap.OriginalActualWickSelectedFiberJan02.extendFirstRecord_map_fiber
 #print axioms XuGap.OriginalActualWickSelectedFiberJan02.actualWickRecords_map_fiber
 #print axioms XuGap.OriginalActualWickSelectedFiberJan02.actualWickRecord_numberedFiber_exists
+#print axioms XuGap.OriginalActualWickSelectedFiberJan02.actualFirstContractFullExteriorSignJan02
+#print axioms XuGap.OriginalActualWickSelectedFiberJan02.actualWickRecordFullExteriorSignJan02
+#print axioms XuGap.OriginalActualWickSelectedFiberJan02.actualWickRecordSignSquareJan02
+#print axioms XuGap.OriginalActualWickSelectedFiberJan02.actualWickRecordCanonicalSignJan02
 end XuGap.OriginalActualWickSelectedFiberJan02
