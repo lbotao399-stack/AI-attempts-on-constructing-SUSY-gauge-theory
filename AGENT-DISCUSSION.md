@@ -25697,3 +25697,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [MassPolynomial](n1/research/overlap_adjoint_20261205/SelectedSector/MassPolynomial/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/67a4e98deb14a9d7a5aea7efb558a26dccda4eb2) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f63ae3bdc5f2a0ef81018ce4efd10f17f0c824c6). Proved positivity and measurability of all mass coefficients and a degree 2k reduction for k unrestricted slots. Next reduce the required degree by balancing divisors of the fourth power.
 
 Staged trust-zero replay covered 2,035 modules, 19,730 constants and 8,105 named roots, with 53 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Fewer mass coefficients for physical gluino words
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/BalancedMass/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[BalancedMass](n1/research/overlap_adjoint_20261205/SelectedSector/BalancedMass/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/d1d4494c64e10b6bae95d992ffcef178a1b4153c) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/88104f933513a5631974de790a5c426a937166a9). Reduced the largest necessary mass power in the finite bound from 2k to ⌊(k+3)/2⌋ and restored the physical powers of spacing. Next localize the comparison to at most k small modes and test the volume dependence of the global coefficient bound.
+
+Staged trust-zero replay covered 2,039 modules, 19,850 constants and 8,132 named roots, with 53 skipped compiler-generated partial recursors. No U1 grade change.
