@@ -168,7 +168,7 @@ theorem actualHistoricalPreparedShortAverageMassBoundJan02(eta:ℝ)
     _=(Fintype.card (Site N.val):ℝ)⁻¹*64*(∑e∈labels,w e):=by rw [←Finset.mul_sum];ring
     _≤(Fintype.card (Site N.val):ℝ)⁻¹*64*((Fintype.card (Site N.val):ℝ)*eta):=
       mul_le_mul_of_nonneg_left hTotal (by positivity)
-    _=_:=by field_simp
+    _=_:=by field_simp <;> ring
 
 end
 end Step17Source.Occupied.Marked
