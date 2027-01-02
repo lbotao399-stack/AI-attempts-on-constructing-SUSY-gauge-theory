@@ -1,0 +1,38 @@
+--- ActualFirstMixedHeldKResidue432.lean
++++ ActualFirstMixedHeldKResidue432.lean
+@@ -1,3 +1,5 @@
++import ActualFirstStartupGeneratedMaskTerms432
++import ActualFirstStartupFinalRegularE432
+ import ActualFirstMixedRawCompulsory432
+ import ActualFirstMixedStartupDifference432
+ import B7ActualOldStartupRepairedReferenceWick432
+@@ -142,4 +144,29 @@
+   actualFirstMixedKResidue432 A cutN HF ξF cubesF GF gf aF RF netF guardsVs z rate keep
+     t rsel halo Q KS rawRow bf ζ diff originalDivisor regions completeReads c i
+ 
++
++/-- Complete original scalar attachment alternatives: initial
++F/C mask change, later generated chronological changes, and
++last full-support good-X refinement. Each is its own actual
++old payload, retained with original label, full read/owner
++and one original selected difference divisor. The true
++selected lists are all from the SAME final packed K. -/
++def actualFirstMixedKChronologicalResidue432
++    (hard:ActualHardRowConstants)(soft:ActualFirstSoftConstants)
++    (topMID:ActualFlagshipWilsonTopFamily432)
++    (oldGood commonGood:ActualFirstStartupDifferenceKey432 N→Bool)
++    (selectedInitial:K→List (ActualFirstStartupDifferenceKey432 N))
++    (selectedGenerated:K→List (ActualFirstGeneratedStartupAttachment432 (N*2).val t))
++    (selectedFinal:K→List (ActualFirstMixedRegularEEntry432 N t))
++    (c:Paper.SU2→ℝ)(i:K):
++    ExteriorAlgebra ℂ (SignedSlot (Paper.ActualAuthorGeneratedExteriorRead432.Slot N)→₀ℂ):=
++  let rawRow:=actualFirstRawTopRow432 hard soft.γ3
++  let diff:=fun k=>actualFirstStartupDifferenceList432 N A.cut cutN rawRow topMID
++      U ζ oldGood commonGood selectedInitial k++
++    actualFirstGeneratedStartupAttachmentList432 ζ U selectedGenerated k++
++    (selectedFinal k).map
++      (actualFirstRegularEFinalAttachment432 N A.cut cutN rawRow topMID ζ U)
++  actualFirstMixedKResidue432 A cutN HF ξF cubesF GF gf aF RF netF guardsVs z rate keep
++    t rsel halo Q KS rawRow bf ζ diff originalDivisor regions completeReads c i
++
+ end Step17Source.Occupied.Marked
