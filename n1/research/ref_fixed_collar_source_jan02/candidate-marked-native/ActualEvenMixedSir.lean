@@ -130,7 +130,7 @@ variable (ηz:ℝ)(pP:∀ z:Bool,∀ i_:Rock (mid N B),
   (∑ j:Rock (mid N B),joinV (Scree.tariff X.p (posG i_) h)
     (manifest i (OPx (S:=S) (x:=x) V M D_ Q_ C' Xp₀ Jp z) i_ j))≤ηz)
 include b τ hk Pp pX hp GG pP
-lemma directMixedReceipt (Kw':ℝ)(B:Blair (H:=H) V M D_ Q_ h C' Xp₀ Jp Kw'):
+lemma directMixedReceipt (Kw':ℝ)(BR:Blair (H:=H) V M D_ Q_ h C' Xp₀ Jp Kw'):
     ∃ (E:RegBudget (mid N B))(ψ:Cusp (mid N B))
       (c:Aura (mid N B)→ℝ)(Fv:Youth N P B→InkD (mid N B)),
       (∀ t:Youth N P B,∀ w:Pane (mid N B),(Fv t w).val=
@@ -141,7 +141,7 @@ lemma directMixedReceipt (Kw':ℝ)(B:Blair (H:=H) V M D_ Q_ h C' Xp₀ Jp Kw'):
       ∀ Vv:Orbit (mid N B),Rue.FleetS X.p.threshold Vv.1→
         exponentL X.p E Vv.1+fuelV X.p ψ Vv=
           sed_B (H:=H) V M D_ Q_ C' Xp₀ Jp Fv Vv:=by
-  obtain ⟨Fv,ψ,c,hv,hψ,hc,hs⟩:=B.pay
+  obtain ⟨Fv,ψ,c,hv,hψ,hc,hs⟩:=BR.pay
   let E:=EdvP (H:=H) V M D_ Q_ C' Xp₀ Jp Fv
   refine ⟨E,ψ,c,Fv,hv,?_ ,?_ ,hc,fun Vv h=>?_⟩
   · exact EvenIncX.ofNeutral (postMixedEven V F Z b M τ D_ Q_ pX Qx Qv hk h C' Xp₀ Jp hp κ' Pp GG Fv hv ηz pP)

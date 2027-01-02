@@ -211,7 +211,7 @@ lemma postSame:EvenIncX (fun _=>False)
 -- is not copied independently for each charge.
 omit hp0
 lemma directSameReceipt (Kw:ℝ)
-    (B:BlairSame (H:=H) V M D_ Q_ h C' Xp₀ Jp tag u0 Kw):
+    (BR:BlairSame (H:=H) V M D_ Q_ h C' Xp₀ Jp tag u0 Kw):
     ∃ (E:RegBudget (mid N B))(ψ:Cusp (mid N B))
       (c:Aura (mid N B)→ℝ)(Fv:Youth N P B→InkD (mid N B)),
       (∀ t:Youth N P B,∀ w:Pane (mid N B),(Fv t w).val=
@@ -222,7 +222,7 @@ lemma directSameReceipt (Kw:ℝ)
       ∀ Vv:Orbit (mid N B),Rue.FleetS X.p.threshold Vv.1→
         exponentL X.p E Vv.1+fuelV X.p ψ Vv=
           sedSame (H:=H) V M D_ Q_ C' Xp₀ Jp tag Fv Vv:=by
-  obtain ⟨Fv,ψ,c,hv,hψ,hc,hs⟩:=B.pay
+  obtain ⟨Fv,ψ,c,hv,hψ,hc,hs⟩:=BR.pay
   let E:=EdvSame (H:=H) V M D_ Q_ C' Xp₀ Jp tag Fv
   refine ⟨E,ψ,c,Fv,hv,?_ ,hψ,hc,fun Vv h=>?_⟩
   · exact postSame V F Z b M τ D_ Q_ pX Qx Qv hk h C' Xp₀ Jp hp tag u0 hu0
