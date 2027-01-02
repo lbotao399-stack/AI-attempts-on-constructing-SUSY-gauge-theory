@@ -169,3 +169,54 @@ models with actual C/R and singular zero blocks. For the
 singular tests it verifies the undivided zero identities,
 not a numerical inverse at zero. The diagnostic is not
 a certified native proof or a construction grade.
+
+## 4. The remaining positive response is an original physical bilinear correlator
+
+Let j=(x,a,upper), k=(y,b,lower), with a,b physical colors.
+Use L_j=s_j lambda_(j,1) lambda_(j,2) as above. One-point
+identity p_j=p gives exactly
+
+  B_U((L_j-1)(L_k-1))/massIntegral
+       =p_jk(D)-p(D) >=0.
+
+This equality is simply the ordered polynomial expansion
+p_jk-p_j-p_k+p; both degree-two pair insertions are even and
+commute. It works also at x=y because upper and lower pairs
+are different component modes. The actual target centered
+chiral bilinear is, by the literal two nonzero C entries per
+color and the explicit -6,
+
+  latticeField(x,bilinear upper)=2 sum_(a=1)^3 [L_(x,a,upper)-1],
+  latticeField(y,bilinear lower)=2 sum_(b=1)^3 [L_(y,b,lower)-1].
+
+Therefore pointwise, with the SAME massIntegral,
+
+  B_U(latticeField(x,bilinear true) *
+       latticeField(y,bilinear false))/massIntegral
+    =4 sum_(a,b) [p_(x,a,upper;y,b,lower)(D)-p(D)] >=0.      (4)
+
+Integrating the same nonnegative scalar weight and dividing
+by the SAME vacuum yields the exact normalized inequality
+
+   0 <= R_jk <= (1/4) expectation(
+          latticeField(x,bilinear true) *
+          latticeField(y,bilinear false)).                 (5)
+
+The right hand side is real and nonnegative from (4). Thus
+for this neutral two-strength problem there is no need to
+solve an independent local auxiliary mass theory: a uniform
+bound on the literal *unrenormalized*, opposite-chirality
+color-summed physical bilinear two-point would bound all
+the necessary pair responses with the explicit factor 1/4.
+For a smeared target two-strength word one can apply the
+same finite Cauchy--Schwarz across nonnegative absolute
+test weights to the right side. A bound only on renormalized
+smeared bilinears, however, needs the actual Z matrices,
+relative engineering powers and field-strength coefficients;
+it does not by itself control the distinct physical
+two-strength renormalization. In particular the pointwise
+bounded bare curvature factor cannot be replaced by a^2
+without a further physical estimate. No fixed-dimensional
+UV rare comparison or target convergence is inferred from
+(5). This directly identifies a genuine surviving original
+physical source whose all-depth control is still required.
