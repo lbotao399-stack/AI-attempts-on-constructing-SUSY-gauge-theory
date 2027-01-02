@@ -37,3 +37,21 @@ the same literal list-side predicate in all three banks, and the
 same direct/reversed half-sum tag. This discharges the two selected
 open and pair path shape premises, while the actual selected read
 agreement supplies numerical coefficients. Native coimport pending.
+
+The actual compact all-grouped replay now supplies the uniform
+finite per-label witnesses themselves (from the exact 0-fill
+price). The original output-mass receiver uses the direct factory,
+instead of accepting an arbitrary UniformWickBounds record.
+The stronger positive weight/sharp row cap and the actual
+primitive nine-price transport in the integrated rooted estimate
+remain explicit.
+
+Current profile convention correction: raw/mean/determinant/Haar
+consumers call original smallProfile, which already squares
+the normalized radius. The C dispatcher adapts the unsquared
+radius worker by one square, as does post. The common current
+input is therefore chi_owner, NOT chi_owner composed with
+squaring. Otherwise every current role would read the fourth
+power and change the original transition, even with the same
+plateau and zero support. This is a source correction before a
+fresh fit, not a silent replacement of a fitted physical law.

@@ -1,3 +1,4 @@
+import ActualCorrectedUniformWickFiniteWitnessesJan02
 import ActualExplicitFiniteWickShapeTriangleJan02
 import ActualCorrectedCompactPriceAgreeJan02
 import ActualExplicitMeasuredSymmetricWickThreeJan02
@@ -5402,6 +5403,42 @@ structure ActualExplicitMasterUniformWickBoundsJan02(anchor:Key)(σ:Signature) w
   gin:∀z:(Aσ anchor σ).used→ℝ,∀i j p c d,‖(wGin anchor σ z).coeff i j p c d‖≤
     ‖(wGinEnvelope anchor σ z).coeff i j (actualExplicitMasterGinPriceShapeJan02 anchor σ z i j p) c d‖
 
+/-- Literal finite per-label upper receipts on the same actual
+class family, now all generated from the original compact field
+factory and the proved raw/flat shape/price transport. This is
+NOT the protected small weighted row/column cap. -/
+def actualExplicitMasterUniformWickBoundsFromSourceJan02(anchor:Key)(σ:Signature)
+    (hη:0<C.η)(hK:0<C.K):ActualExplicitMasterUniformWickBoundsJan02 anchor σ where
+  S:=actualCompactSFiniteWitnessJan02 C.spinHs C.spinStep (fun z=>wX anchor σ z) (fun z=>wF anchor σ z)
+      (fun z=>wV anchor σ z) (fun _=>wW) (0:(Aσ anchor σ).used→ℝ)
+      wCF wCC C.η C.K C.a wRX wRF wRV wRC prior ω hη hK
+  A:=actualCompactAFiniteWitnessJan02 C.spinHs C.spinStep (fun z=>wX anchor σ z) (fun z=>wF anchor σ z)
+      (fun z=>wV anchor σ z) (fun _=>wW) (0:(Aσ anchor σ).used→ℝ)
+      wCF wCC C.η C.K C.a wRX wRF wRV wRC prior ω hη hK
+  E:=actualCompactEFiniteWitnessJan02 C.spinHs C.spinStep (fun z=>wX anchor σ z) (fun z=>wF anchor σ z)
+      (fun z=>wV anchor σ z) (fun _=>wW) (0:(Aσ anchor σ).used→ℝ)
+      wCF wCC C.η C.K C.a wRX wRF wRV wRC prior ω hη hK
+  freeEp:=actualCompactFreeEpFiniteWitnessJan02 C.spinHs C.spinStep (fun z=>wX anchor σ z) (fun z=>wF anchor σ z)
+      (fun z=>wV anchor σ z) (fun _=>wW) (0:(Aσ anchor σ).used→ℝ)
+      wCF wCC C.η C.K C.a wRX wRF wRV wRC prior ω hη hK
+  freeEh:=actualCompactFreeEhFiniteWitnessJan02 C.spinHs C.spinStep (fun z=>wX anchor σ z) (fun z=>wF anchor σ z)
+      (fun z=>wV anchor σ z) (fun _=>wW) (0:(Aσ anchor σ).used→ℝ)
+      wCF wCC C.η C.K C.a wRX wRF wRV wRC prior ω hη hK
+  ep:=actualCompactEpDiffFiniteWitnessJan02 C.spinHs C.spinStep (fun z=>wX anchor σ z) (fun z=>wF anchor σ z)
+      (fun z=>wV anchor σ z) (fun _=>wW) (0:(Aσ anchor σ).used→ℝ)
+      wCF wCC C.η C.K C.a wRX wRF wRV wRC prior ω hη hK
+  eh:=actualCompactEhDiffFiniteWitnessJan02 C.spinHs C.spinStep (fun z=>wX anchor σ z) (fun z=>wF anchor σ z)
+      (fun z=>wV anchor σ z) (fun _=>wW) (0:(Aσ anchor σ).used→ℝ)
+      wCF wCC C.η C.K C.a wRX wRF wRV wRC prior ω hη hK
+  p0 z:=actualHistoryProjectionEntryDomJan02 C.spinHs (wF anchor σ z)
+    wCF C.η C.K wRF 1 C.a hη hK
+  p1 z:=actualHistoryProjectionEntryDomJan02 C.spinHs (wV anchor σ z)
+    wCF C.η C.K wRV 1 C.a hη hK
+  h z:=actualHistoryProjectionEntryDomJan02 (C.spinHs++[C.spinStep])
+    wW wCC C.η C.K wRC C.spinStep.L C.a hη hK
+  gin z:=actualExplicitIncomingEnvelopeDomJan02 prior C.spinStep
+    (wF anchor σ z) wRF wCF C.a
+
 def actualExplicitMasterUniformWickLeavesJan02(anchor:Key)(σ:Signature)
     (P:ActualExplicitMasterUniformWickBoundsJan02 anchor σ)
     (z:(Aσ anchor σ).used→ℝ):ActualExplicitMasterWickLeafPricesJan02 anchor σ z where
@@ -9691,10 +9728,12 @@ local notation "standardScale"=>v.t*Real.sqrt y
 local notation "χHard"=>fun (_:Link N.val) a=>smallProfile χowner (2*(cchart*v.t)) a
 local notation "χInt"=>fun (_:Link N.val) a=>smallProfile χowner (δInt*standardScale/8) a
 local notation "χRare"=>actualCorrectedDefaultRareProfileJan02 (n:=N.val) χowner δRare standardScale
--- Numerical short outer workers consume unsquared norm/rout;
--- the recorded original scalar χowner consumes squared radius.
--- Its zero for u²≥4 gives the exact 2*rout collar.
-local notation "χOut"=>fun u:ℝ=>χowner (u^2)
+-- Current raw/mean/determinant/Haar workers already call the
+-- original smallProfile, which squares the normalized radius.
+-- Their dispatcher therefore receives χowner UNSQUARED.
+-- C and post workers consume unsquared norm/rout and square
+-- exactly at their direct adapter. Do not square both layers.
+local notation "χOut"=>χowner
 /-- Every regular complete raw/test input of the numbered E
 has the same original hard and interior argument set. -/
 theorem actualExplicitMasterLocalEHardIntEqJan02(anchor:Key)(σ:Signature)
@@ -10258,8 +10297,9 @@ def actualExplicitMasterStaticNineTransportFromPrimitiveJan02(anchor:Key)(σ:Sig
 
 theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
-    (uniform:ActualExplicitMasterUniformWickBoundsJan02 anchor σ)
-    (primitiveTransport:ActualExplicitMasterStaticPrimitiveTransportJan02 anchor σ uniform)
+    (hBandη:0<C.η)(hBandK:0<C.K)
+    (primitiveTransport:ActualExplicitMasterStaticPrimitiveTransportJan02 anchor σ
+      (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor σ hBandη hBandK))
     (hwNine:ActualExplicitMasterNineWeightReceiptJan02)
     (hregion:∀j i z,‖(actualExplicitMasterClassRegionWordJan02 anchor σ j i z).term.1‖≤regionPrice j i)
     (hHard:∀e x,0≤χHard e x∧χHard e x≤1)
@@ -10306,7 +10346,7 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
     (k:ℕ)(hSc:0≤Sc)
     (groupCap:E⊕K→Finset Mark→Bs→ℝ)
     (hScExact:Sc=(actualExplicitMasterLocalStaticScoreCapsJan02 anchor σ ls
-      (actualExplicitMasterStaticPriorRolePriceJan02 groupCap) (actualExplicitMasterStaticNineCapJan02 anchor σ uniform)
+      (actualExplicitMasterStaticPriorRolePriceJan02 groupCap) (actualExplicitMasterStaticNineCapJan02 anchor σ (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor σ hBandη hBandK))
       (actualExplicitMasterStaticPostGraphCapJan02 anchor σ)
       (actualExplicitMasterStaticPostScalarCapJan02 anchor σ)).prod)
     (hkExact:k=0)
@@ -10346,9 +10386,9 @@ theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Sig
       (allClassMargins anchor σ ls) odd out z‖)*‖actualComplexDensity
         (actualHeldLocalPrecision A.w A.rows A.used y) β z‖)≤R0:=by
   classical
-  let transport:=actualExplicitMasterStaticNineTransportFromPrimitiveJan02 anchor σ uniform primitiveTransport
-  let leaves:=actualExplicitMasterUniformWickLeavesJan02 anchor σ uniform
-  let cW:=actualExplicitMasterStaticNineCapJan02 anchor σ uniform
+  let transport:=actualExplicitMasterStaticNineTransportFromPrimitiveJan02 anchor σ (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor σ hBandη hBandK) primitiveTransport
+  let leaves:=actualExplicitMasterUniformWickLeavesJan02 anchor σ (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor σ hBandη hBandK)
+  let cW:=actualExplicitMasterStaticNineCapJan02 anchor σ (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor σ hBandη hBandK)
   let cD:=actualExplicitMasterStaticPostGraphCapJan02 anchor σ
   let cSL:=actualExplicitMasterStaticPostScalarCapJan02 anchor σ
   have hCWOpen:∀i j q z,ScoreLive anchor σ ls z→(wpNative anchor σ leaves z).wo i j q≤cW.wo i j q:=
