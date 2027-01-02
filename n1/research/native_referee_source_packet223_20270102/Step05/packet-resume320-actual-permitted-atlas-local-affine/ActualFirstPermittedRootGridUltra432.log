@@ -1,0 +1,15 @@
+'Step17Source.Occupied.Marked.actualReferencePhysicalRouteAppend432' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.hardMidParent_fineSite' depends on axioms: [propext, Quot.sound]
+'Step17Source.Occupied.HardTwo.compound_parent_at_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ActualFirstPermittedRootGridUltra432.lean:140:2: warning: 'push_cast at *' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualFirstPermittedRootGridUltra432.lean:164:2: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.HardTwo.actualFirstNativeRootOnGrid432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.HardTwo.actualFirstCompoundParentNativeRoot432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

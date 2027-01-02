@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeCommonFieldAdj432",
+  "sourceSHA256": "e99374b93b9ac6529e89d1fc38c1f492a65cbb408a4f6f904bfc601cde05293b",
+  "logSHA256": "5662512cb6ef450d9b655873c840570b1b52846c827e49953b2767085e7fa0a9",
+  "objectSHA256": "6a52889d75f3a840efeb171238f9d07616e2e39f75b21731475fddef54483561",
+  "exit": 0,
+  "wallSeconds": 12.61168243299835,
+  "directImports": {
+    "ActualNativeHalfProjectionBudget432": "9af43aaa2c695f92be908a4912254f22e499f14a0a7761a7e79d648cb77e4637",
+    "Mathlib.Analysis.Calculus.Deriv.Star": "a195042c74e7892010e83fd400cf26274a758bf168ea4404713d0fd6482aa32f"
+  }
+}

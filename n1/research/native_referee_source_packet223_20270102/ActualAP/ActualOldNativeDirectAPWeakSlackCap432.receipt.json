@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeDirectAPWeakSlackCap432",
+  "sourceSHA256": "40bf8b08c4dc07b9505934c593afc79d2ac76d44feb6bc0a714f9568bcae2b02",
+  "logSHA256": "f446707bc6b2edb533e646be546f4f4fdf75ea6f58188307b8a5529bc5b59ac0",
+  "objectSHA256": "49078b682b714cb5641a224409f97ed180f379ed3cf7f7a5b1eaac673053495d",
+  "directImportObjects": {
+    "ActualOldNativeDirectAPWeakRegular432": "e390b1f032aaa62d38765d92e6a1b7999ddadc5d850ea0f1a2376801c9839aa3",
+    "ActualOldNativeAPSlackCapRegular432": "3344a333b40463fd65e12a71ed385b5894e176116e6866a4e7f7ee59c65619b3"
+  },
+  "exit": 0,
+  "wallSeconds": 17.074749896997673
+}

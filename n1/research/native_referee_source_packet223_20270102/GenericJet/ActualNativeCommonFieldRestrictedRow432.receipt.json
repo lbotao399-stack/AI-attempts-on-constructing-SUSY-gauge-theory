@@ -1,0 +1,12 @@
+{
+  "module": "ActualNativeCommonFieldRestrictedRow432",
+  "sourceSHA256": "9983a253a5734ffee1dbf775687dc5795c1cbcd3c918755023d200c683fda1b5",
+  "logSHA256": "575a3800dcb003c8b9aa694c2ad34dc6775ae33d2484e9ec75dbef89e0906d45",
+  "objectSHA256": "7f40aa659ae4e066e837101e9b9867a65a954588162afe3a6266b07d2c16a22f",
+  "exit": 0,
+  "wallSeconds": 106.53243510299944,
+  "directImports": {
+    "ActualNativeCommonFieldAdj432": "6a52889d75f3a840efeb171238f9d07616e2e39f75b21731475fddef54483561",
+    "ActualOldNativePhysicalWickPrimitiveAlgebra432": "415a4270a3d40eeee0efc32d5782d058a30e3ef992522ac0bf54b51e45b6289b"
+  }
+}

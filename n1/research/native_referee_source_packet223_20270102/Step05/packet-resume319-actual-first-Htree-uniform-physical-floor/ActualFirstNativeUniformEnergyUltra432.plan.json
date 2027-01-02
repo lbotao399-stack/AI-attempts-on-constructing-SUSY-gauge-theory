@@ -1,0 +1,49 @@
+{
+  "sourceOrder": [
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeUncutLocalEnergyCover432.lean",
+      "module": "ActualFirstNativeUncutLocalEnergyCover432",
+      "sourceSHA256": "b0c0f836f64a30977f46179efce29a4f47fdc22e3097d006d8547c66ff490516",
+      "originalImports": [
+        "import ActualFirstNativeTreeColumnCoverPrice432",
+        "import ActualFirstNativeFineSquareLocalEnergy432",
+        "import ActualFirstNativeTreeRootCaseFromCompound432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeUncutEdgeCoverHit432.lean",
+      "module": "ActualFirstNativeUncutEdgeCoverHit432",
+      "sourceSHA256": "26c38003ac4049de0c6c17ee59ae9cc1aa758bc1640624088de6b4e8e1ee1a67",
+      "originalImports": [
+        "import ActualFirstNativeUncutLocalEnergyCover432",
+        "import ActualFirstNativeFineSquareRowHit432"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeUncutEnergySum432.lean",
+      "module": "ActualFirstNativeUncutEnergySum432",
+      "sourceSHA256": "a5d379473898680dae705a5c6f181670e967289810a9aff58fc4634d2d46013c",
+      "originalImports": [
+        "import ActualFirstNativeFlatStationaryRowsCore432",
+        "import Mathlib.Algebra.Order.BigOperators.Ring.Finset"
+      ]
+    },
+    {
+      "path": "step05-recovery-source/first-hard-tree-native/ActualFirstNativeUncutUniformEnergyFloor432.lean",
+      "module": "ActualFirstNativeUncutUniformEnergyFloor432",
+      "sourceSHA256": "6e99aef9bf8e0ba111af15981f457906281d6be17c87220928658b3046fca6d2",
+      "originalImports": [
+        "import ActualFirstNativeUncutEdgeCoverHit432",
+        "import ActualFirstNativeUncutEnergySum432"
+      ]
+    }
+  ],
+  "imports": [
+    "import ActualFirstNativeHardQ1Ultra432",
+    "import ActualFirstNativeFineEnergyForceUltra432",
+    "import ActualFirstNativeHtreeKernelUltra432",
+    "import ActualFirstNativeHardPhysicalUltraBase432",
+    "import Mathlib.Algebra.Order.BigOperators.Ring.Finset"
+  ],
+  "bundleSHA256": "47e65937ef969228f9a7738fcc504dec8fe232a332be1842d33bf13e653ee488"
+}
