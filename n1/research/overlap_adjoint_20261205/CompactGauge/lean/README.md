@@ -48,3 +48,14 @@ The real inner product is the real part of the complex one.
   estimates above, the contraction of $D$, the real mass identity
   and adjointness. Instantiation on the lattice requires proving
   those hypotheses for the actual link matrices and paths in Lean.
+
+## Simultaneous selection
+
+[Selection](Selection.lean) proves `common_subsequence` from convergence
+in measure to the prescribed constant for each test. The conclusion
+has one strictly increasing subsequence outside the almost-everywhere
+quantifier and one common set of full measure for all tests. In
+[the vacuum argument](../proofs/vacuum_choice.md) the required
+concentration follows from the reflected square by taking the scale
+limit before the large time limit. The Lean proof covers the
+countable extraction from that input.

@@ -13,6 +13,7 @@ PINS = {
 }
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 ROOTS = {
+    "Selection": ("common_subsequence",),
     "Coercivity": ("centered_gap", "inverse_of_form", "lifted_inverses"),
 }
 
