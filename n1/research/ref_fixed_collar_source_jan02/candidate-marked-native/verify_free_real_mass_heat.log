@@ -1,0 +1,6 @@
+N 4 T 1 tuned complete log ratio -3.4073568888275076 sign limit -0.28331216763825984
+N 8 T 1.2650586549168943 tuned complete log ratio -0.7698873817862477 sign limit -0.28331216763825984
+N 16 T 1.7629504137696725 tuned complete log ratio -0.33635325636714697 sign limit -0.28331216763825984
+N 32 T 2.2393147660508466 tuned complete log ratio -0.29523393511772156 sign limit -0.28331216763825984
+N 64 T 2.691962444411382 tuned complete log ratio -0.28623878955841064 sign limit -0.28331216763825984
+uniform root expansion and complete free tuned heat diagnostic PASS
