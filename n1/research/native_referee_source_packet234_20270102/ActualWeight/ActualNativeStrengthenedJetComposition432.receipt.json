@@ -1,0 +1,11 @@
+{
+  "module": "ActualNativeStrengthenedJetComposition432",
+  "sourceSHA256": "c6cea187b29077e52e183498c9a9b1d8afeb6e0efd7ae7255f64f8602617fbd7",
+  "logSHA256": "18b82e45b05fef1804dbbda670801161fd2851c27e0ecb4c6b5f6cd48be98a56",
+  "objectSHA256": "a945457fa02c6973e326ddcc0ac487428b0b595088f32d87a4a62f8638e8d29d",
+  "directImportObjects": {
+    "ActualNativeStrengthenedLeafJetBudget432": "4ffd8de0fe84dba0beb09065aeeed35f56fbe2a6a677882440ee73eb665cd2f5"
+  },
+  "exit": 0,
+  "wallSeconds": 6.396186709996982
+}
