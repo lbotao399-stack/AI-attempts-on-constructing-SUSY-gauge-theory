@@ -1,6 +1,11 @@
 import ActualIntrinsicCanonicalRegionScalarNativeJan02
 import ActualIntrinsicHeaderAssignedReplayJan02
 import ActualIntrinsicAbsoluteLabelTransportJan02
+import ActualIntrinsicLocalOuterLegalJan02
+import ActualIntrinsicLocalPriorReadSourceJan02
+import ActualIntrinsicCanonicalPayloadFromHeaderJan02
+import ActualIntrinsicCanonicalPriorGuardSelectionJan02
+import ActualExplicitOriginalPackingCompatibilityJan02
 import ActualExplicitMasterNumericReentryJan02
 import ActualExplicitMeasuredWickExternalJan02
 import ActualCorrectedUniformWickFiniteWitnessesJan02
@@ -292,6 +297,192 @@ def actualIntrinsicCanonicalHeaderAndAssignedFromReferenceJan02:
     staticRows Lactual
 
 end ReferenceTransport
+
+section ActualStaticPayload
+variable {Payload:Type}[DecidableEq Payload]
+variable (staticPayloads:List (KS×Payload))
+local notation "rankActual"=>actualIntrinsicStaticDecodedRankJan02 DP (nat Base) (nat Rref) SP
+  (fun j=>nat (RP j)) ownerCode (fun j i k=>iso j i k) (fun _ _=>Equiv.refl _)
+  stageCut Kall Tall
+
+/-- Same fixed physical dependent decoder for the immutable
+guard, rare ordinal, mask and stored metadata payloads.
+Each exact native key receives ONE static record, in the
+same actual local order as Header.keys. -/
+def actualIntrinsicCanonicalPayloadsNativeDecodeJan02:Option (List (KA×Payload)):=
+  actualIntrinsicStaticKeyedPayloadDecodeJan02 DP (nat Base) (nat Rref) SP
+    (fun j=>nat (RP j)) ownerCode (fun j i k=>iso j i k)
+    (fun _ _=>Equiv.refl _) rankActual staticPayloads
+
+variable (rows:ActualRows)(H:Header rows)
+
+def actualIntrinsicCanonicalPayloadFromStaticJan02:=
+  (actualIntrinsicCanonicalPayloadsNativeDecodeJan02 S V v cut Qcopy bits b priority d0 χ
+    prior priorScalar lo hi ω keepG keepLog keepRi keepJi keepRo keepJo meshes X3 X4 SclKeep
+    stageCut Kall Tall staticPayloads).bind
+      (actualIntrinsicCanonicalPayloadBuildJan02 DG SC rows actualOwners rawOwn H)
+
+end ActualStaticPayload
+
+section ActualLocalGeometry
+open XuGap.ActualCompleteRepairTreeLiftSeamSource
+open XuGap.ActualRepairInstructionOrbit851 XuGap.ActualRepairInstructionJoint948
+variable {Nprev:ℕ+}{Q:Type}[DecidableEq Q]
+local instance : NeZero Nprev.val:=⟨Nprev.ne_zero⟩
+variable (oldShape:ActualExplicitPriorEmissionShapeJan02 Q E K Mark
+  (ActualOldPhysicalRead432 Nprev.val N.val))
+variable {I TagA TagB Pad:Type}
+ [Fintype I][Nonempty I][DecidableEq I][Fintype TagA][Nonempty TagA]
+ [Fintype TagB][Nonempty TagB][Fintype Pad][Fintype FrameOrder]
+variable (sample:ActualOldReverseWholeRawSample432 M.val TagA TagB FrameOrder (Link N.val) Pad)
+variable (T0:ActualOldOrdinarySharedReferenceTable432 (I:=I) C.gaugeStep C.hNM C.cutF V)
+variable (seam:actualCorrectedLiteralCopiedFieldSeamJan02 (step:=C.gaugeStep) C.cutF V)
+variable (y:ℝ)(β:ℂ)(HF HC C0F C0C:ℕ)
+variable (refF refC:(Fin 4→ℕ)→List (XuGap.ActualNativeFaceSelectorBall851.Index→SU2))
+variable (radF radC:ℕ→ℝ)
+variable (RF:ActualOldRHSRepairInstruction432 (n:=N.val))(RC:ActualOldRHSRepairInstruction432 (n:=M.val))
+variable (KF KC:ℕ→ℕ)(etaF etaC:ℝ)
+local notation "OuterLegal"=>actualIntrinsicLocalFixedOuterChartLegalJan02 S sample V T0 seam v b
+  y β HF HC C0F C0C refF refC radF radC RF RC KF KC etaF etaC d0 χ
+variable (regionLength regionPower regionAd regionBareDegree regionTailDegree:ℕ)
+local notation "Label"=>ActualIntrinsicRegionWordJan02 (S:=RawSeed)
+  (ActualIntrinsicRegionSignPathJan02 T) (ActualIntrinsicRegionGraphPathJan02 T prior)
+variable (regionLabels:List Label)
+variable (rows:ActualRows)(H:Header rows)(A0:Assigned rows H)
+local notation "BK"=>actualIntrinsicDecodedBsetJan02 DG SC rows actualOwners rawOwn
+local notation "KK"=>actualIntrinsicDecodedKsetJan02 DG SC rows
+local notation "OO"=>actualIntrinsicDecodedOsetJan02 DG SC rows
+local notation "mult"=>actualIntrinsicLocalMultiplicityJan02 DG SC (rows.map Prod.fst)
+local notation "ownKeys"=>actualIntrinsicDecodedOwnerKeysJan02 DG SC rows
+local notation "cs"=>fromFirst A0.value.firstMarks
+local notation "bs"=>fromFirst A0.value.firstBasis
+local notation "guardReads"=>actualIntrinsicLocalPriorReadAtJan02 DP SP mult BK KK OO oldShape H.keys cs bs
+local notation "sourceLegal"=>actualIntrinsicLocalGeneratedSourceLegalJan02 DP SP mult BK KK OO oldShape
+local notation "Wext"=>actualIntrinsicCanonicalWickMasterExternalJan02 S V v cut Qcopy bits
+  b d0 χ prior ω commonKeep
+
+/-- Direct original actual selected local region array and
+whole-site source taken from the already decoded actual
+native W/D/SL header. No external regionKey callback: its
+type is the actual requested Bset. Guard reads are the
+literal previous retained q emitter; per-key eligibility
+is the original present-label membership; the outer domain
+is the actual literal sample/T0/repair predicate. -/
+def actualIntrinsicCanonicalGeometryFromHeaderJan02:=by
+  classical
+  let decoded:=actualIntrinsicCanonicalOwnedRegionWordsJan02 S V v cut Qcopy bits b priority ownKeys prior d0 χ
+    regionLength regionPower regionAd regionBareDegree regionTailDegree regionLabels
+  exact decoded.bind (fun regions=>
+    if hC:actualIntrinsicHeaderComparisonPresentJan02 DG SC rows actualOwners rawOwn H W0 labels A0
+      regions () then
+      actualIntrinsicHeaderWholeSiteGeometryJan02 DG SC rows actualOwners rawOwn H W0 labels A0
+        regions () Wext guardReads
+        (OuterLegal∧actualIntrinsicPriorOutputOnlyJan02 oldShape)
+        sourceLegal hC
+    else none)
+
+section DirectPriorPackets
+local notation "BB"=>basisUnion A0.value.firstBasis
+local notation "CC"=>A0.value.comparison
+local notation "key"=>actualOldLaterInheritedThreeListKey432 BB CC
+local notation "OP"=>(actualOldResolvedOpen432 N M W0).bank
+local notation "CP"=>(actualOldResolvedPair432 N M W0).bank
+variable (P:ActualExplicitWholeSiteAdmissionPacketJan02 (Owner:=ActualSelectedGasKey
+    (actualOccupiedSelectedBank mult BK KK OO)) key OP CP
+  (actualOldResolvedOpen432 N M W0).reads (actualOldResolvedPair432 N M W0).reads A0.value.assignment)
+local notation "Key"=>ActualSelectedGasKey (actualOccupiedSelectedBank mult BK KK OO)
+local notation "Copy"=>Σe:E,Fin(mult (.inl e))
+local notation "Tree"=>S.tree
+local notation "Act"=>ActualOldOrdinaryActiveCol432 N M C.gaugeStep.L sites (b:ℝ) Tree
+local notation "wMaster"=>actualOldOrdinaryNativeWindows432 N M C.gaugeStep.L sites (b:ℝ) Tree
+local notation "Packet"=>ActualOldCurrentReadPacket432 N.val M.val Act
+variable (numF:(ActualOldRHSFiniteColorRecord432 (1000*HF)×ActualOldRHSFiniteMarkRecord432 (1000*HF))→ℕ)
+variable (numC:(ActualOldRHSFiniteColorRecord432 (1000*HC)×ActualOldRHSFiniteMarkRecord432 (1000*HC))→ℕ)
+local notation "xiF"=>actualSafeXiLinkCenters HF (actualMasterColorSet (1000*HF) numF)
+local notation "xiC"=>actualSafeXiLinkCenters HC (actualMasterColorSet (1000*HC) numC)
+local notation "cF"=>3*384*(1000*HF)
+local notation "cC"=>3*384*(1000*HC)
+variable (priorQSupport:Q→Finset (Site N.val))(priorEAnchor:E→Site N.val)
+variable (KPacking:ActualExplicitOriginalPackingJan02 N K)(CE:ℝ)
+local notation "priorE"=>actualIntrinsicLocalGroupedESupportJan02 oldShape priorQSupport
+local notation "ESupport"=>fun e:Copy=>priorE e.1
+local notation "intrinsicRaw"=>fun (_:Key)=> (∅:Finset (Link N.val))
+local notation "geomReads"=>actualIntrinsicLocalGeometryReadsJan02 DG SC mult BK KK OO W0 A0.value P
+local notation "orbitReads"=>actualIntrinsicLocalOrbitReadsJan02 DG SC mult BK KK OO W0 A0.value P
+local notation "physicalSupport"=>fun k:Key=>match actualOldComponentInheritedRole432 DP SP mult BK KK OO k with
+  | some (.inl e)=>ESupport e
+  | some (.inr (.inr q))=>KPacking.original q
+  | _=>∅
+local notation "FullRaw"=>actualIntrinsicEFullRawJan02 DP SP mult BK KK OO H.keys RF C.forest
+  guardReads geomReads physicalSupport intrinsicRaw
+local notation "OrbitRaw"=>actualIntrinsicEOrbitRawJan02 DP SP mult BK KK OO H.keys RF C.forest
+  guardReads geomReads orbitReads physicalSupport intrinsicRaw
+local notation "KRaw"=>actualIntrinsicKFullRawJan02 DP SP mult BK KK OO H.keys RF C.forest
+  guardReads geomReads physicalSupport intrinsicRaw
+local notation "geom"=>actualIntrinsicLocalELiftFromOriginalJan02 DP SP mult BK KK OO H.keys cs bs
+  C.gaugeStep.L (b:ℝ) y oldShape priorQSupport priorEAnchor geomReads
+local notation "Rbase"=>actualIntrinsicLocalBaseRecipeJan02 DP SP mult BK KK OO H.keys C.gaugeStep.L
+  sites (b:ℝ) Tree RF C.forest geomReads guardReads physicalSupport intrinsicRaw
+  ESupport KPacking.original KPacking.flags KPacking.flagsSub
+local notation "Rremote"=>actualIntrinsicLocalRemoteRosterJan02 DP SP mult BK KK OO H.keys C.gaugeStep.L
+  (b:ℝ) Tree wMaster RF RC C.forest xiF xiC cF cC geomReads guardReads physicalSupport intrinsicRaw
+  geom ESupport CE
+
+-- These payloads are the exact per-key decoded immutable
+-- records returned by CanonicalPayloadFromStatic (no
+-- independent role/choice enumerator).
+local notation "Guard"=>ActualExplicitLocalGuardTraceJan02 (Site N.val) (Link N.val)
+local notation "Payload"=>Guard×Option (Bool×Option ℕ)×Option ℕ×
+  (Finset (NativeSite M.val)×Finset (Link N.val))
+variable (decodedPayloads:List (KA×Payload))
+variable (payloadReceipt:ActualIntrinsicCanonicalPayloadReceiptJan02 DG SC rows actualOwners rawOwn H decodedPayloads)
+local notation "payload"=>payloadReceipt.at
+local notation "storedGuard"=>fun k=> (payload k).1
+local notation "storedVariant"=>fun k=> (payload k).2.1
+
+/-- Actual prior rare/guard resolution AFTER original
+whole-site physical geometry is resolved. The prior base
+and remote recipe are reconstructed from the original
+same actual local header, prior q support, actual per-key
+geometry/orbit source, selected active mask and original
+repair/windows. No second geometry/remote callback. -/
+def actualIntrinsicCanonicalPriorSelectionFromGeometryJan02:=
+  actualIntrinsicCanonicalPriorGuardSelectionBuildJan02 DP SP mult BK KK OO
+    C.gaugeStep.L sites (b:ℝ) Tree Rbase Rremote FullRaw OrbitRaw storedGuard storedVariant
+
+variable (selection:ActualIntrinsicCanonicalPriorGuardSelectionJan02 DP SP mult BK KK OO C.gaugeStep.L
+  sites (b:ℝ) Tree Rbase Rremote FullRaw OrbitRaw storedGuard storedVariant)
+local notation "R0"=>explicitWholeSiteFullRemoteRosterJan02 (fun e:E=>mult (.inl e)) Tree Rremote FullRaw
+local notation "remote" e=>actualOldWholeSiteCompleteRemote432 C.gaugeStep.L sites (b:ℝ) Tree R0 e
+local notation "args" e=>((FullRaw e).filter (fun a=>actualActiveLink sites C.gaugeStep.L (b:ℝ) Tree a=true)).toList
+local notation "companion"=>fun e:Copy=>actualExplicitEAlternativeCompanionJan02
+  (remote e) (args e).length (selection.choices e)
+
+/-- Exact original prior mask query registry, regenerated
+from the actual same FullRaw, OrbitRaw, KRaw and actual
+CompleteRemote source. Compare all stored per-key masks;
+do not add a free extra raw dependency. -/
+def actualIntrinsicCanonicalPriorMaskQueriesExactJan02:Prop:=
+  ∀k:Key,actualIntrinsicLocalPriorMaskQueryJan02 DP SP mult S sites (b:ℝ) BK KK OO
+    Rremote FullRaw OrbitRaw KRaw k=(payload k).2.2.2
+
+def actualIntrinsicCanonicalPriorPacketJan02(k:Key):Packet:=
+  actualIntrinsicLocalCompletePriorPacketJan02 DP SP mult S V T0 v cut sites (b:ℝ) BK KK OO
+    Rbase Rremote FullRaw OrbitRaw KRaw companion (fun _=>∅) k
+
+def actualIntrinsicCanonicalPriorSupportJan02(k:Key):Finset (NativeSite M.val):=
+  actualIntrinsicLocalCompletePriorSupportJan02 DP SP mult S sites (b:ℝ) BK KK OO X
+    Rbase Rremote FullRaw OrbitRaw KRaw k
+
+/-- Actual fixed local K compatibility is the original
+selected support-disjoint and each stored flag covered
+by a genuine originally sampled fine seed. No global
+outside packing completion required here. -/
+def actualIntrinsicCanonicalLocalKCompatibleJan02:Prop:=
+  actualExplicitOriginalKCompatibleJan02 KPacking KK bits.fineYes
+
+end DirectPriorPackets
+end ActualLocalGeometry
 end ActualLocalHeader
 end
 end Step17Source.Occupied.Marked
