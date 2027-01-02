@@ -1,0 +1,44 @@
+[
+  {
+    "module": "ActualOldNativeAssignedPrimitiveSlotReadEq432",
+    "sourceSHA256": "f198e52a51ab8cdeb57f134b1da28a7d692caa051436fcb126ae91edc54ae0b5",
+    "logSHA256": "d77a752b511a9cb19138bd0a12f7fb38880711d7b8833bb56c66a7013a3feab7",
+    "objectSHA256": "897365e64c86ea3b7762349d5dcfdef0f8d7ea62f249b578a09bec57ffe3a15c",
+    "toolchain": "Lean 4.32.0 trust0"
+  },
+  {
+    "module": "ActualOldNativeOwnedPricedWordCore432",
+    "sourceSHA256": "b76be1a32790f41b826c0a86894b64029ead2307c18b4da5f4bd300edd8a8f56",
+    "logSHA256": "a8a5d25542ff55b9f64a2428c9d69472346b36902ec49694bdad0cc92120ae90",
+    "objectSHA256": "9e2c9fb173039145c6bc6816e1fbd9586ca536039d259f755162fbd7ee797453",
+    "toolchain": "Lean 4.32.0 trust0"
+  },
+  {
+    "module": "ActualOldNativeOwnedPrimitiveSlotDecoration432",
+    "sourceSHA256": "93db6906f69efa78dc3236b24a34ff160dfdea8eb2f759efb08c7c0374896573",
+    "logSHA256": "677e5503546d28aec7269b7a945d6532c3c8987befdd46b7bec55713236af075",
+    "objectSHA256": "478ff3e49e7824ede13b88158f2c1d6d9727bf6b674a20376182bac20574caea",
+    "toolchain": "Lean 4.32.0 trust0"
+  },
+  {
+    "module": "ActualOldNativeHeldSixEnergyReadEq432",
+    "sourceSHA256": "6e3b9e80a39c69bb8679966899708128a2faed15d865ef7f9df36c18150d772a",
+    "logSHA256": "91bfce8966414691920af49bcc8b5d404bdefd8bf91959a1646125e60d1dd083",
+    "objectSHA256": "83b262ed5daf49d54da5c54f48c02a61291abb49891d5786053cdbf9fdbc4b8b",
+    "toolchain": "Lean 4.32.0 trust0"
+  },
+  {
+    "module": "ActualRegisteredPositiveFaceCore432",
+    "sourceSHA256": "8351e737f7fc8ff3faa7c3260bbddc299e317491ce4e736baed51050ed5a9e9a",
+    "logSHA256": "6a9e3d65735615d5889f6943bf442d536bc310a72c10b9de97b93f93a0e90b80",
+    "objectSHA256": "3749db6bc3db675499586784b7c32c2a0d9c8feb020edd50342013c0e27416bb",
+    "toolchain": "Lean 4.32.0 trust0"
+  },
+  {
+    "module": "ActualOldNativeRawFullReadRoster432",
+    "sourceSHA256": "ab649cfc3f3b2d8926d8a60404dc1e2a889edec541e9f9b34e575e66a260a282",
+    "logSHA256": "9e51c42bc595339e13251a006650012ae4315560d94ff67160c74f94219646fe",
+    "objectSHA256": "907922b0036ea63324c42bc81b7bc6857f8ee777f1fa4b68824e2bfafe95fadf",
+    "toolchain": "Lean 4.32.0 trust0"
+  }
+]

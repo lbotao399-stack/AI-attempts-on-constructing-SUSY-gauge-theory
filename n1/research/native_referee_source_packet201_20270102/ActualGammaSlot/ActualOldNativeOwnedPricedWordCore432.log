@@ -1,0 +1,41 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeOwnedPricedWordCore432.lean:48:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldPricedDuhamelExpansion_read432`:
+  [Fintype F]
+  [DecidableEq F]
+  [LinearOrder F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [DecidableEq F] [LinearOrder F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeOwnedPricedWordCore432.lean:82:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldOwnedPricedDuhamelExpansion_erase432`:
+  [Fintype F]
+  [DecidableEq F]
+  [LinearOrder F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [DecidableEq F] [LinearOrder F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeOwnedPricedWordCore432.lean:101:0: warning: automatically included section variable(s) unused in theorem `Step17Source.Occupied.Marked.actualOldComparisonSignOccurrences_nonempty432`:
+  [Fintype F]
+  [LinearOrder F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [LinearOrder F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-ordinary-graph/src/ActualOldNativeOwnedPricedWordCore432.lean:108:2: warning: 'change (w.letters.get i).2 = a' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Step17Source.Occupied.Marked.actualOldPricedDuhamelExpansion_read432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOwnedPricedDuhamelExpansion_erase432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldComparisonSurvivorFirst_mem432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldComparisonSurvivorFirst_le432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldComparisonCanonicalRegionOwner432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
