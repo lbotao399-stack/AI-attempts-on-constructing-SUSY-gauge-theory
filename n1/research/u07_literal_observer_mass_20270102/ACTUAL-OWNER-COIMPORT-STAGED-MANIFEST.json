@@ -1,0 +1,42 @@
+{
+  "pin": "45ce40323324dbb3897467e97e394b13cbe824d3",
+  "staged": {
+    "ActualOldReverseRawTaggedPredictor432": {
+      "original_blob": "b1f4f2c654aeaef0ca187a122946cfe2ef17510d",
+      "original_path": "n1/research/dot_actual_old_normalized_source_and_author_bare_phase_20270101/ActualOldReverseRawTaggedPredictor432.lean",
+      "staged_sha256": "c1ec6d811f3b25837701643dcb2d843cacfa048147c214d1d6da57c12bf5b126",
+      "reason": "shared raw numerical declarations identical; keep native core and exact old likelihood wrapper"
+    },
+    "ActualOldReverseRawPredictorSharedLiftGeometry432": {
+      "original_blob": "98add1c227a82850df270180420dd0055d23d4a9",
+      "original_path": "n1/research/dot_actual_old_normalized_source_and_author_bare_phase_20270101/ActualOldReverseRawPredictorSharedLiftGeometry432.lean",
+      "staged_sha256": "8cc31ec8c7a84e3ef48c2b932b76ca540d0935a01efc538a82de940129f633a2",
+      "reason": "exact shared patch edge/face/instance definitions kept once"
+    },
+    "ActualOldRawFrameBoxBound432": {
+      "original_blob": "cd32b8c7e09f8772aeb58f692e6a517c1a804c6f",
+      "original_path": "n1/research/dot_actual_original_frame_hclose_sources_20261231/ActualOldRawFrameBoxBound432.lean",
+      "staged_sha256": "80f7bf804901b5874de87e23143f44958102324be236f006156bd0a98456eee6",
+      "reason": "one constant, explicit different typed paper theorem name"
+    },
+    "ActualOldRawTaggedBoundaryRootCompare432": {
+      "original_blob": "7e3386d90755378c68d0b2bd8d29d88d9f1681d9",
+      "original_path": "n1/research/dot_actual_original_frame_hclose_sources_20261231/ActualOldRawTaggedBoundaryRootCompare432.lean",
+      "staged_sha256": "d029339e745653b99082b71b17d4e1bbc2add8904744614161cd2ab876e06cc6",
+      "reason": "exact old paper theorem call; not native variant"
+    },
+    "ActualOldRawTaggedFullBoxPhysical432": {
+      "original_blob": "1db987e1e4fa757b87d73fa906b5a78c0758ba71",
+      "original_path": "n1/research/dot_actual_original_frame_hclose_sources_20261231/ActualOldRawTaggedFullBoxPhysical432.lean",
+      "staged_sha256": "bf46881df612ceda7bd6703ee556669c2776299c485b74cc41ad2e3805918d9f",
+      "reason": "exact old paper theorem call; not native variant"
+    },
+    "ActualOldRawTaggedLocalBoxPhysical432": {
+      "original_blob": "e82ad007b399b23eff39e7e35b4512c6b4f18655",
+      "original_path": "n1/research/dot_actual_original_frame_hclose_sources_20261231/ActualOldRawTaggedLocalBoxPhysical432.lean",
+      "staged_sha256": "7877c48ff026b03fd598c2016b11085cd542993d0bb56767d606592c3bbcc9bb",
+      "reason": "exact old paper theorem call; not native variant"
+    }
+  },
+  "scope": "static exact common source normalization; no combined native replay"
+}
