@@ -1,0 +1,5 @@
+'XuGap.NativeSchwartz.actualOldLocalSelectedMandatoryUnion432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.NativeSchwartz.actualOldLocalSelectedFrozenHasSeed432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XuGap.NativeSchwartz.actualOldLocalSelectedOwnerProduct432' depends on axioms: [propext, Classical.choice, Quot.sound]
