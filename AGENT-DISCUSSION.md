@@ -25825,3 +25825,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [NestedWindows](n1/research/overlap_adjoint_20261205/SelectedSector/NestedWindows/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/3c1ae1bf9f407e7c705c50dc5920f75571324c7f) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/1b2fbb0ceebbb8f35d7e33d2c17d2448592d747a). Identify which of these sharp projected bounds survive the two physical opposite Weyl constraints, including at a singular overlap. Keep the original ordered cofactor.
 
 Staged trust-zero replay covered 2,093 modules, 22,132 constants and 8,685 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · The ordered cofactor on the opposite Weyl spaces
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/TwoCofactor/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[TwoCofactor](n1/research/overlap_adjoint_20261205/SelectedSector/TwoCofactor/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7593f6bac46cb5ca8a732679be283416ef90b1aa) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/dca635b05228d27d0297dc134551059960aeb7df). Determine sharp smeared opposite-Weyl bounds for the original vacuum law, including the sum of absolute values over independent source heights.
+
+Staged trust-zero replay covered 2,096 modules, 22,461 constants and 8,739 named roots, with 55 skipped compiler-generated partial recursors. No U1 grade change.
