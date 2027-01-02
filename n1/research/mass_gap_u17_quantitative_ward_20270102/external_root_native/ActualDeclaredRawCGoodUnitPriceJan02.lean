@@ -1,5 +1,5 @@
 import ActualExplicitCUnitReadJan02
-import ActualCorrectedCurrentMayerDispatchBoundsJan02
+import ActualSmallOneMayerBoundJan02
 
 /-! Actual long/failed C2/C3/C4 pointwise price on the original declared
 good/hard support. Unlike the compact all-fill bound, this retains the
@@ -118,19 +118,20 @@ source; owner/rare and true path-root weights are paid separately. -/
 theorem actualDeclaredCRawGoodMayerBoundJan02
     (cut : Paper.Lattice N) (R : ActualCScalarRecord N)
     (D : ActualCDeclaredGeometry cut R) (U : Config N.val) (t hard : ℝ)
-    (ht : 0 ≤ t) (hh : 0 ≤ hard ∧ hard ≤ 1) (pref : ℂ) :
+    (ht : 0 ≤ t) (hh : 0 ≤ hard ∧ hard ≤ 1) (pref : ℂ)
+    (hsmall : ‖pref‖ * actualDeclaredCRawGoodUnitPriceJan02 R t ≤ 1) :
     ‖Complex.exp (selectedScalarExponent false
         (actualOldOccupiedIncomingGood432 U t D.support) hard 0 pref
         (actualCOuterUnitValue R (actualNativeFieldToPaper N cut U))) - 1‖ ≤
-      actualCurrentCompactMayerPriceJan02 (‖pref‖ * actualDeclaredCRawGoodUnitPriceJan02 R t) := by
+      2 * (‖pref‖ * actualDeclaredCRawGoodUnitPriceJan02 R t) := by
   by_cases hg : actualOldOccupiedIncomingGood432 U t D.support = true
   · simpa [selectedScalarExponent,hg] using
-      (actualCompactProfileExponentBoundJan02 pref
+      (actualSmallProfileExponentBoundJan02 pref
         (actualCOuterUnitValue R (actualNativeFieldToPaper N cut U)) hard
         (actualDeclaredCRawGoodUnitPriceJan02 R t) hh
-        (actualDeclaredCRawGoodUnitBoundJan02 cut R D U t ht hg))
-  · simp [selectedScalarExponent,hg,actualCurrentCompactMayerPriceJan02]
-    have hn := actualDeclaredCRawGoodUnitPrice_nonnegJan02 R t ht
-    positivity
+        (actualDeclaredCRawGoodUnitBoundJan02 cut R D U t ht hg) hsmall)
+  · have hn := actualDeclaredCRawGoodUnitPrice_nonnegJan02 R t ht
+    simpa [selectedScalarExponent,hg] using
+      (show 0 ≤ 2 * (‖pref‖ * actualDeclaredCRawGoodUnitPriceJan02 R t) by positivity)
 
 end Step17Source.Occupied.ExplicitRawC234Jan02
