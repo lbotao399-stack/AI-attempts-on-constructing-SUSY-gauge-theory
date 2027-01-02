@@ -216,6 +216,19 @@ def actualExplicitMasterOptionalReadPacketJan02(p:Ticket):Packet:=
       {columns:=actualOldDetFlatStructuralColumns432 T cut r q.val}
   | _=>C0
 
+/-- Numeric profile packet: the actual complete original
+raw/held/column read closure is retained. Its explicit a
+coordinates originate only in the literal numeric CoreReads.
+Column/mean/Gram closure can read source fields but must not
+manufacture extra numerical standardized displacement args. -/
+def actualExplicitMasterOptionalNumericPacketJan02(p:Ticket):Packet:=
+  let P:=actualExplicitMasterOptionalReadPacketJan02
+    (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+    (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+    (anchorsTag:=anchorsTag)(covered:=covered)(lab:=lab)(stages:=stages)(pot:=pot)
+    (extra:=fun _=>{}) p
+  {P with z:=(CoreReads p).z}
+
 /-- Exact union closure preserves the original explicit Z endpoints,
 including a ratio endpoint not in any raw link read. -/
 theorem actualExplicitPacketFoldZContainsJan02
@@ -226,6 +239,44 @@ theorem actualExplicitPacketFoldZContainsJan02
   | cons c cs ih=>
     exact (show P.z⊆(actualOldCurrentReadPacketUnion432 P (columnSource c)).z from
       Finset.subset_union_left).trans (ih _)
+
+theorem actualExplicitPacketFoldRawContainsJan02
+    (P:Packet)(cs:List (Link N.val×Fin 3)):
+    P.raw⊆(cs.foldl (fun acc c=>actualOldCurrentReadPacketUnion432 acc (columnSource c)) P).raw:=by
+  induction cs generalizing P with
+  | nil=>exact Finset.Subset.rfl
+  | cons c cs ih=>
+    exact (show P.raw⊆(actualOldCurrentReadPacketUnion432 P (columnSource c)).raw from
+      Finset.subset_union_left).trans (ih _)
+
+def actualExplicitMasterDefaultCoreJan02(p:Pr):Packet:=DefaultPacket p
+
+theorem actualExplicitMasterDefaultCoreContainsJan02(p:actualOldOptionalDefaultRoster432 OG):
+    (actualExplicitMasterDefaultCoreJan02 p.val).raw⊆
+      (actualExplicitMasterOptionalReadPacketJan02
+        (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+        (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+        (anchorsTag:=anchorsTag)(covered:=covered)(lab:=lab)(stages:=stages)(pot:=pot)(extra:=extra) (.default p)).raw∧
+    (actualExplicitMasterDefaultCoreJan02 p.val).z⊆
+      (actualExplicitMasterOptionalReadPacketJan02
+        (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+        (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+        (anchorsTag:=anchorsTag)(covered:=covered)(lab:=lab)(stages:=stages)(pot:=pot)(extra:=extra) (.default p)).z:=by
+  unfold actualExplicitMasterOptionalReadPacketJan02 actualExplicitMasterDefaultCoreJan02
+  dsimp only
+  exact ⟨Finset.subset_union_right.trans (actualExplicitPacketFoldRawContainsJan02 _ _),
+    Finset.subset_union_right.trans (actualExplicitPacketFoldZContainsJan02 _ _)⟩
+
+theorem actualExplicitMasterHaarCoreZContainsJan02(p:Rhaar):
+    actualOldCurrentPhysicalCoordinateUsed432 w0 {p.val}⊆
+      (actualExplicitMasterOptionalReadPacketJan02
+        (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+        (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+        (anchorsTag:=anchorsTag)(covered:=covered)(lab:=lab)(stages:=stages)(pot:=pot)
+        (extra:=extra) (.haar p)).z:=by
+  unfold actualExplicitMasterOptionalReadPacketJan02
+  dsimp only
+  exact Finset.subset_union_right.trans (actualExplicitPacketFoldZContainsJan02 _ _)
 
 theorem actualExplicitMasterRatioPacketEndsJan02(g:γ):
     (ratioEndpoints (lab g)).toFinset⊆
@@ -439,6 +490,160 @@ theorem actualExplicitMasterMovingGeometrySameJan02(z:A.used→ℝ)(h:H):
 master source for each actual selected gauge ticket. Any
 additional original negative-test packet is common by its
 actual registered structural label. -/
+/- Insert in ActualExplicitGaugeMasterReadsJan02, immediately after
+actualExplicitMasterMandatoryOwnerReadPacketJan02 (same section
+Mandatory, existing Packet/Mand/Own/Core/FullMandatory notation).
+Source-only exact read inclusion, no new read/measure. -/
+
+/-- The literal existing numeric query before its own-window closure. -/
+def actualExplicitMasterMandatoryQueryCoreJan02(l:Mand):Packet:=MandatoryCore l
+
+/-- The literal existing mandatory query after the original column
+and flat determinant structural closure; no altered enumeration. -/
+def actualExplicitMasterMandatoryQueryReadJan02(l:Mand):Packet:=FullMandatory l
+
+theorem actualExplicitMandatoryPacketFoldContainsJan02
+    {T:Type}(p:T→Packet)(ls:List T)(P:Packet):
+    let O:=ls.foldl (fun acc q=>actualOldCurrentReadPacketUnion432 acc (p q)) P
+    (P.raw⊆O.raw ∧ P.z⊆O.z ∧ P.held⊆O.held) ∧
+    ∀q∈ls,(p q).raw⊆O.raw ∧ (p q).z⊆O.z ∧ (p q).held⊆O.held:=by
+  induction ls generalizing P with
+  | nil =>
+    exact ⟨⟨Finset.Subset.rfl,Finset.Subset.rfl,Finset.Subset.rfl⟩,by simp⟩
+  | cons j js ih =>
+    dsimp only [List.foldl_cons]
+    let P':=actualOldCurrentReadPacketUnion432 P (p j)
+    have H:=ih P'
+    refine ⟨⟨Finset.subset_union_left.trans H.1.1,
+      Finset.subset_union_left.trans H.1.2.1,
+      Finset.subset_union_left.trans H.1.2.2⟩,?_⟩
+    intro q hq
+    rcases List.mem_cons.mp hq with he|he
+    · subst q
+      exact ⟨Finset.subset_union_right.trans H.1.1,
+        Finset.subset_union_right.trans H.1.2.1,
+        Finset.subset_union_right.trans H.1.2.2⟩
+    · exact H.2 q he
+
+/-- Mandatory Core's true raw, z, held fields survive the actual
+columns and flat determinant structural union. -/
+theorem actualExplicitMasterMandatoryCoreInQueryJan02(l:Mand):
+    (MandatoryCore l).raw⊆(FullMandatory l).raw ∧
+    (MandatoryCore l).z⊆(FullMandatory l).z ∧
+    (MandatoryCore l).held⊆(FullMandatory l).held:=by
+  let P:=actualOldCurrentReadPacketUnion432 (mandatoryExtra l) (MandatoryCore l)
+  let C0:=P.columns.toList.foldl (fun acc c=>actualOldCurrentReadPacketUnion432 acc (columnSource c)) P
+  have H: (MandatoryCore l).raw⊆C0.raw ∧
+      (MandatoryCore l).z⊆C0.z ∧ (MandatoryCore l).held⊆C0.held:=by
+    have h:=(actualExplicitMandatoryPacketFoldContainsJan02 columnSource P.columns.toList P).1
+    exact ⟨Finset.subset_union_right.trans h.1,
+      Finset.subset_union_right.trans h.2.1,Finset.subset_union_right.trans h.2.2⟩
+  rcases l with e|d|tag|pr
+  · exact H
+  · exact ⟨H.1.trans Finset.subset_union_left,H.2.1.trans Finset.subset_union_left,
+      H.2.2.trans Finset.subset_union_left⟩
+  · exact H
+  · exact H
+
+theorem actualExplicitMasterMandatoryQueryInOwnerJan02(o:Own)(q:Mand)
+    (hq:q∈originalFullMandatoryQueries851 OG.sites OG.r OG.kind OG.anchors o):
+    (MandatoryCore q).raw⊆(actualExplicitMasterMandatoryOwnerReadPacketJan02
+      (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+      (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+      (anchorsTag:=anchorsTag)(covered:=covered)(pot:=pot)(mandatoryExtra:=mandatoryExtra) o).raw ∧
+    (MandatoryCore q).z⊆(actualExplicitMasterMandatoryOwnerReadPacketJan02
+      (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+      (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+      (anchorsTag:=anchorsTag)(covered:=covered)(pot:=pot)(mandatoryExtra:=mandatoryExtra) o).z ∧
+    (MandatoryCore q).held⊆(actualExplicitMasterMandatoryOwnerReadPacketJan02
+      (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+      (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+      (anchorsTag:=anchorsTag)(covered:=covered)(pot:=pot)(mandatoryExtra:=mandatoryExtra) o).held:=by
+  classical
+  let qs:=originalFullMandatoryQueries851 OG.sites OG.r OG.kind OG.anchors o
+  let fs:=originalFullFrozenFor851 OG.sites OG.r OG.frozen OG.fsite o
+  have h0:=(actualExplicitMandatoryPacketFoldContainsJan02 FullMandatory qs.toList
+    ({raw:=fs}:Packet)).2 q (Finset.mem_toList.mpr hq)
+  have h1:=actualExplicitMasterMandatoryCoreInQueryJan02
+    (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+    (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+    (anchorsTag:=anchorsTag)(covered:=covered)(pot:=pot)(mandatoryExtra:=mandatoryExtra) q
+  exact ⟨h1.1.trans h0.1,h1.2.1.trans h0.2.1,h1.2.2.trans h0.2.2⟩
+
+/-- The literal grouped short raw source contains the actual
+six-row analytic packet and every selected direct negative
+affine row's exact active coordinate read. -/
+def actualExplicitMasterRawShortCoreJan02(p:Rraw):Packet:=CoreReads (.rawShort p)
+
+theorem actualExplicitMasterRawShortCoreIncludesJan02(p:Rraw):
+    (RawEnergyCore p.val.1 p.val.2 true).raw⊆(actualExplicitMasterRawShortCoreJan02 p).raw∧
+    (∀a:InputRow F B,
+      (match p.val.2 with
+       | .inl f=>∃i c,a=.inl (f,i,c)
+       | .inr (.inl b)=>∃c,a=.inr (b,c)
+       | _=>False)→OG.selected p.val.1 a=true→
+      (affineCurrent p.val.1 a).z⊆(actualExplicitMasterRawShortCoreJan02 p).z):=by
+  classical
+  unfold actualExplicitMasterRawShortCoreJan02
+  let h:=p.val.1
+  let E:=RawEnergyCore h p.val.2 true
+  cases hp:p.val.2 with
+  | inl f=>
+    let L:=((Finset.univ:Finset (Fin 2×Fin 3)).filter fun ic=>OG.selected h (.inl (f,ic.1,ic.2))=true).toList
+    let P:=fun ic:Fin 2×Fin 3=>affineCurrent h (.inl (f,ic.1,ic.2))
+    have hh:=actualExplicitMandatoryPacketFoldContainsJan02 P L E
+    refine ⟨hh.1.1.trans Finset.subset_union_left,?_⟩
+    intro a ha hs
+    obtain ⟨i,c,rfl⟩:=ha
+    have hm:(i,c)∈L:=by simp [L,hs]
+    exact (hh.2 (i,c) hm).2.1.trans Finset.subset_union_left
+  | inr q=>
+    cases q with
+    | inl b=>
+      let L:=((Finset.univ:Finset (Fin 3)).filter fun c=>OG.selected h (.inr (b,c))=true).toList
+      let P:=fun c:Fin 3=>affineCurrent h (.inr (b,c))
+      have hh:=actualExplicitMandatoryPacketFoldContainsJan02 P L E
+      refine ⟨hh.1.1.trans Finset.subset_union_left,?_⟩
+      intro a ha hs
+      obtain ⟨c,rfl⟩:=ha
+      have hm:c∈L:=by simp [L,hs]
+      exact (hh.2 c hm).2.1.trans Finset.subset_union_left
+    | inr q=>
+      exact ⟨Finset.subset_union_left,fun a hfalse=>False.elim hfalse⟩
+
+theorem actualExplicitMasterRawShortCoreActiveColsJan02(p:Rraw)(a:InputRow F B)
+    (ha:match p.val.2 with
+       | .inl f=>∃i c,a=.inl (f,i,c)
+       | .inr (.inl b)=>∃c,a=.inr (b,c)
+       | _=>False)
+    (hs:OG.selected p.val.1 a=true)(i:Act)
+    (hi:(w0.loc i).1∈actualOldAffinePotentialPhysical432 T cut (p.val.1,a)):
+    i∈(actualExplicitMasterRawShortCoreJan02 p).z:=by
+  apply (actualExplicitMasterRawShortCoreIncludesJan02 p).2 a ha hs
+  have hact:actualActiveLink sites C.gaugeStep.L r Tree (w0.loc i).1=true:=by
+    simpa [actualOldOrdinaryNativeWindows432,actualOldOrdinaryActiveCols432] using i.property
+  have hp:(w0.loc i)∈actualOldAffineActivePotential432 T cut sites r Tree (p.val.1,a):=
+    Finset.mem_product.mpr ⟨Finset.mem_filter.mpr ⟨hi,hact⟩,Finset.mem_univ _⟩
+  unfold actualOldAffinePacketCurrent432 actualOldAffineCurrentRowRead432 actualOldAffinePacketUnion432
+  simp only [Finset.mem_filter,Finset.mem_univ,true_and]
+  exact Finset.mem_union_right _ hp
+
+theorem actualExplicitMasterRawShortCoreReadIncludesJan02(p:Rraw):
+    (actualExplicitMasterRawShortCoreJan02 p).raw⊆
+      (actualExplicitMasterOptionalReadPacketJan02
+        (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+        (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+        (anchorsTag:=anchorsTag)(covered:=covered)(lab:=lab)(stages:=stages)(pot:=pot)(extra:=extra) (.rawShort p)).raw ∧
+    (actualExplicitMasterRawShortCoreJan02 p).z⊆
+      (actualExplicitMasterOptionalReadPacketJan02
+        (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+        (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+        (anchorsTag:=anchorsTag)(covered:=covered)(lab:=lab)(stages:=stages)(pot:=pot)(extra:=extra) (.rawShort p)).z:=by
+  unfold actualExplicitMasterOptionalReadPacketJan02 actualExplicitMasterRawShortCoreJan02
+  dsimp only
+  exact ⟨Finset.subset_union_right.trans (actualExplicitPacketFoldRawContainsJan02 _ _),
+    Finset.subset_union_right.trans (actualExplicitPacketFoldZContainsJan02 _ _)⟩
+
 theorem actualExplicitMasterOptionalReentryJan02(p:Ticket):
     actualExplicitCurrentOptionalFullReadPacketFromSixNestedJan02
       (S:=S) (V:=V) (T:=T) (v:=v) (Qcopy:=Qcopy) (cut:=cut) (sites:=sites) (r:=r) (A:=A)
