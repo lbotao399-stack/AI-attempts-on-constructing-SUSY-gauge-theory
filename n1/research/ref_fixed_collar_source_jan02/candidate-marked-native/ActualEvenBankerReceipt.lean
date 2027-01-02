@@ -79,8 +79,8 @@ variable {z:ℂ}(hv:z∈Ledge nₐ t (Scales.y SU.group R.L x))
 include Q hF M
 local notation "hs"=> Z.toLid.choiceEven Z.request Q hF
 local notation "Ps"=> Z.toLid.ZoomB Q
-lemma trustOEven (T:De)(ht: Harvest p h κ 1 (PhiMEven Z β F) T): GroVEven V D.pilot D.Z (X:=Xs β) (Y:=Ys β F) o.SheepR o.bags o.vista (Z.toLid.crew β Q).1 hs T (PhiMEven Z β F) h κ 1:= Engine.Basin.masterUEven Z hF Q M (ExtendedMEven Z hF Q M) _ ht
-lemma trustIEven (T:De)(e:(β:ℂ)∈Gν) (ht: Harvest p h κ 1 (PhiEven Z (β:ℂ) F) T): GroVEven V (Z.toLid.ZoomB Q) D.Z (X:=Xs β) (Y:=Ys β F) o.SheepR o.bags o.vista (Z.toLid.fend Q (Z.toLid.scaler Q)) hs T (PhiEven Z (β:ℂ) F) h κ 1:= Engine.Basin.tinyUEven Z hF Q M e (extendedEven Z hF M e) _ ht
+lemma trustOEven (T:De)(ht: Harvest p h κ 1 (PhiMEven Z β F) T): Jade.EvenSource.GroVEven V D.pilot D.Z (X:=Xs β) (Y:=Ys β F) o.SheepR o.bags o.vista (Z.toLid.crew β Q).1 hs T (PhiMEven Z β F) h κ 1:= Engine.Basin.masterUEven Z hF Q M (ExtendedMEven Z hF Q M) _ ht
+lemma trustIEven (T:De)(e:(β:ℂ)∈Gν) (ht: Harvest p h κ 1 (PhiEven Z (β:ℂ) F) T): Jade.EvenSource.GroVEven V (Z.toLid.ZoomB Q) D.Z (X:=Xs β) (Y:=Ys β F) o.SheepR o.bags o.vista (Z.toLid.fend Q (Z.toLid.scaler Q)) hs T (PhiEven Z (β:ℂ) F) h κ 1:= Engine.Basin.tinyUEven Z hF Q M e (extendedEven Z hF M e) _ ht
 
 end Banker
 end Pitching

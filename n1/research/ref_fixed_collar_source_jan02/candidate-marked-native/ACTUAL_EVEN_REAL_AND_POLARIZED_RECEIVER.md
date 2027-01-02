@@ -5,8 +5,11 @@ same gauge/fermion geometry, but the quarter phase zero requirement
 must not be reintroduced at the output of the new mass transfer.
 These are uncompiled candidate modules.
 
-ActualEvenLease/Jar/Malt: the original LullT/Mull/GroV are retyped at
-the actual full even loam. Same local agreement, Flour, true
+ActualEvenLease/Jar/Malt are compatibility imports of the existing
+canonical actual receiver types in YM.CF.Jade.EvenSource (LullEven,
+MullEven, GroVEven), already used by ActualEvenRawSigned and Pith.
+No parallel proposition type is introduced. The original LullT/Mull/GroV
+are retyped there at the actual full even loam. Same local agreement, Flour, true
 threshold-gate vanishing, normalized Haar/auxiliary integral,
 FleetS, Signs and BudgetVb fields. No assumption of positivity
 of a physical signed denominator is inserted. A flag mismatch

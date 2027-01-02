@@ -102,22 +102,22 @@ local notation "Aq0"=> Z.toLid.choiceEven Z.request Q hF
 local notation "HA"=> Harvest (x:=x) (w:=w) (V:=V) (D:=D) p h κ
 local notation "Gν"=> Ledge nₐ t (Scales.y SU.group R.L x)
 omit Z M
-lemma MullReceiptEven (X:Pilot) (hv:fends p p' o β X)(Lx: Bs β F)(G:PZ)(I:Ωs)(u:Extend (V:=V) (w:=w) (x:=x) p P G) (e: HA 1 P I) (eq:∀ t O A, let V':=Cellar.regionEven t (Stilo.beamH O.val) f hv Lx; let Pt0:= plummy S' (X.hat R x); A.1∈ Rue.litres p.threshold (Stilo.bay (Stilo.beamH O.val)) (cook S' t.toLeft).flags → Integrable (V' A) Pt0 ∧ G t O A= ∫ i,V' A i∂Pt0) : GroVEven V X D.Z (X:=ℙ) (Y:=ℤ) o.SheepR o.bags o.vista hv Lx I P h κ 1:= by
+lemma MullReceiptEven (X:Pilot) (hv:fends p p' o β X)(Lx: Bs β F)(G:PZ)(I:Ωs)(u:Extend (V:=V) (w:=w) (x:=x) p P G) (e: HA 1 P I) (eq:∀ t O A, let V':=Cellar.regionEven t (Stilo.beamH O.val) f hv Lx; let Pt0:= plummy S' (X.hat R x); A.1∈ Rue.litres p.threshold (Stilo.bay (Stilo.beamH O.val)) (cook S' t.toLeft).flags → Integrable (V' A) Pt0 ∧ G t O A= ∫ i,V' A i∂Pt0) : Jade.EvenSource.GroVEven V X D.Z (X:=ℙ) (Y:=ℤ) o.SheepR o.bags o.vista hv Lx I P h κ 1:= by
  refine ⟨e.nonnegative,?_ ,?_⟩; · intro o m Yt hn; simpa only [one_mul] using e.meter o m Yt hn
  intro t O; let AP:= (Stilo.bay (Stilo.beamH O.val)); let u':=(cook S' t.toLeft).flags
  have he(i:Orbit ι)(h:i.1∈ Rue.litres p.threshold AP u'):=(eq t O i h); have hr(X:BudgetPoint):X= X:=rfl
  refine ⟨⟨u.lit _ _, fun _ _=> u.localP _ _ _ _,?_ ,fun i h=>u.no _ _ _ h,fun i h=> (he i h).2.symm.trans (u.toll t O i h)⟩,fun i ht hg=>?_ ,fun V=>e.hoist _ _ _⟩
  · intro i; rw [bay_beam]; exact u.shape ..
- by_cases h: flags p.threshold i.1∩AP=u'; swap; · have H: Cellar.regionEven t (Stilo.beamH O.val) f hv Lx i=0 := funext (fun u=>Jade.endTEven (X:=Xs β) (Y:=Ys β F) V X D.Z o.SheepR o.bags o.vista hv Lx t (Stilo.beamH O.val) _ h _ _); let μ:= plummy S' (X.hat R x); change Integrable (Cellar.regionEven t (Stilo.beamH O.val) f hv Lx i) μ∧(∫ x,Cellar.regionEven t (Stilo.beamH O.val) f hv Lx i x ∂μ)=_; rw [H,turnL, if_neg h]; exact ⟨integrable_zero ..,integral_zero ..⟩
+ by_cases h: flags p.threshold i.1∩AP=u'; swap; · have H: Cellar.regionEven t (Stilo.beamH O.val) f hv Lx i=0 := funext (fun u=>Jade.EvenSource.endEven (X:=Xs β) (Y:=Ys β F) V X D.Z o.SheepR o.bags o.vista hv Lx t (Stilo.beamH O.val) _ h _ _); let μ:= plummy S' (X.hat R x); change Integrable (Cellar.regionEven t (Stilo.beamH O.val) f hv Lx i) μ∧(∫ x,Cellar.regionEven t (Stilo.beamH O.val) f hv Lx i x ∂μ)=_; rw [H,turnL, if_neg h]; exact ⟨integrable_zero ..,integral_zero ..⟩
  have hl:i.1∈Rue.litres p.threshold AP u':=by
     apply And.intro ((Rue.shoreK _ _ hg _).mp (Finset.disjoint_left.mpr fun z v p=>?_)) (show u'⊆ flags p.threshold i.1 from h ▸ inter_subset_left)
     exact (mem_sdiff.mp v).2 (show _∈ u' from h ▸ mem_inter.mpr ⟨p,(mem_sdiff.mp v).1⟩)
  exact ⟨(he i hl).1,(he i hl).2.symm.trans ((u.toll _ _ _ hl).trans (if_pos h).symm)⟩
 include Z M
 local notation "Y_"=> o.SheepR
-lemma tinyUEven (vq:(β:ℂ)∈Gν) (g:Extend p P (vt (β:ℂ))) (I:Ωs)(e: HA 1 P I): GroVEven V (Z.toLid.ZoomB Q) D.Z (X:=Xs β) (Y:=Ys β F) o.SheepR o.bags o.vista (Z.toLid.fend Q (Z.toLid.scaler Q)) Aq0 I P h κ 1:=
+lemma tinyUEven (vq:(β:ℂ)∈Gν) (g:Extend p P (vt (β:ℂ))) (I:Ωs)(e: HA 1 P I): Jade.EvenSource.GroVEven V (Z.toLid.ZoomB Q) D.Z (X:=Xs β) (Y:=Ys β F) o.SheepR o.bags o.vista (Z.toLid.fend Q (Z.toLid.scaler Q)) Aq0 I P h κ 1:=
  MullReceiptEven (f:=f) _ _ _ _ _ g e (fun t O A h=> ⟨keepLiveEven _ _ Z hF M vq _ h,realFluxEven _ _ Z hF M vq A⟩)
-lemma masterUEven (g:Extend p P Vg) (I:Ωs)(e:HA 1 P I): GroVEven V P' D.Z (X:=Xs β) (Y:=Ys β F) o.SheepR o.bags o.vista (Z.toLid.crew β Q).1 Aq0 I P h κ 1:= by
+lemma masterUEven (g:Extend p P Vg) (I:Ωs)(e:HA 1 P I): Jade.EvenSource.GroVEven V P' D.Z (X:=Xs β) (Y:=Ys β F) o.SheepR o.bags o.vista (Z.toLid.crew β Q).1 Aq0 I P h κ 1:= by
  letI := Plume.plum_p S' (mul_pos D.pilot.high (Scales.pos ..):0<℘0)
  refine MullReceiptEven (f:=f) _ _ _ _ _ g e (fun t O A h=> ⟨((sprinklerEven O t Z hF Q M A h).1).congr (decidedlyEven ..), novelRealEven ..⟩)
 end Basin

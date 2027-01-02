@@ -124,6 +124,12 @@ local notation "p_"=> (penn S D).flags
 local notation "Ht"=> H₁.p.threshold
 local notation "σ"=> (Stilo.bay C0)
 local notation "Ω"=> Rue.litres H₁.p.threshold (Stilo.bay C0) (penn S D).flags
+lemma hostEvenB (δ:ℕ)(h:δ≤10*radiusB x)(p:Palot.fits F' D C0):
+    Lattice.halo δ ((penn S D).flags)⊆σ:=by
+  intro i s; obtain ⟨j',h',l'⟩:=halo_spec.mp s; unfold penn at h'; rw [flags_g] at h'
+  obtain ⟨y,hY,t⟩:=mem_biUnion.mp h'
+  have hz:j'∈Eire.frameP S y:=frame_s S y (halo_subset r _ (Subset.trans subset_union_right (Subset.refl _) t))
+  exact lodX S _ p _ (mem_toLeft.mp hY) (halo_spec.mpr ⟨_,hz,l'.trans (by simp only [Nat.add_mul]; omega)⟩)
 lemma heavens(p:Palot.fits F' D C0): inspected ((penn S D).flags) ⊆ σ:=by
  have h1:= u.fireK.blade; intro i s; obtain ⟨j',h',l'⟩:=halo_spec.mp (Yaw.touchK _ s); unfold penn at h'; rw [flags_g] at h'; obtain ⟨y,h,t⟩:=mem_biUnion.mp h'; have hz:j'∈Eire.frameP S y:=frame_s S y (halo_subset r _ (Subset.trans subset_union_right (Subset.refl _) t)) -- tune
  exact lodX S _ p _ (mem_toLeft.mp h) (halo_spec.mpr ⟨_,hz,l'.trans (by simp only [Nat.add_mul]; omega)⟩)
