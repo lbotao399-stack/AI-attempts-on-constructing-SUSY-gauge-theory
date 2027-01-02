@@ -843,6 +843,14 @@
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/ExactFlux.lean",
     "sha256": "3cb63ba1edd3edaec554cdd23ddbe6c927bb901f1dc129442194e7893725636d"
   },
+  "Su2Construction.Fine": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Fine.lean",
+    "sha256": "fe5d1678e01aa2db9b16e32b3791bb3904b3d7b94fd1a180104809ebbcbfdf7c"
+  },
+  "Su2Construction.FineStatement": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/FineStatement.lean",
+    "sha256": "a49eb503c82e92104967927309d82d4a28f90d7136330dadb77818afc5faffb1"
+  },
   "Su2Construction.Finite": {
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/Finite.lean",
     "sha256": "046aef818014752786936580eefccc054a96168860e6537bfdb36e3536bb991c"
@@ -1210,6 +1218,94 @@
   "Su2Construction.WordLift": {
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Construction/WordLift.lean",
     "sha256": "c606ad45eb2f88b8e6cdfe8f9da4d6e85e3910c5086b03059eedcd82de893393"
+  },
+  "Su2Fine.Adjoint": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/Adjoint.lean",
+    "sha256": "48eb4d09760cd5968b7302f4dc9a5170c12f3a456eb51f662ddae1fa7b2f773d"
+  },
+  "Su2Fine.Chord": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/Chord.lean",
+    "sha256": "bee0b6e27f5dc0a5bb4e12108b50e714b61a92c31e24f0ec3ffe67fdc64bec1c"
+  },
+  "Su2Fine.Coercivity": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/Coercivity.lean",
+    "sha256": "2ce2837085843211084b44b1b0d269e6838a0fcf04b8a43370c292e8d5735dab"
+  },
+  "Su2Fine.Comparison": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/Comparison.lean",
+    "sha256": "eddd1983ea3ce0e739a2caaa63e81f026cd1ef932f463917c3260114e6e6b2ce"
+  },
+  "Su2Fine.Congruence": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/Congruence.lean",
+    "sha256": "09f8209650979e2bcfa939cd504b42cf30382897633936bffdb2ec530c449da1"
+  },
+  "Su2Fine.Cube": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/Cube.lean",
+    "sha256": "92eb706936053a8a4387ac8dc7b50398a8403bb5d3cfb04e3818b96ec52040d5"
+  },
+  "Su2Fine.Energy": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/Energy.lean",
+    "sha256": "2b23d84c1a879d96dbaabd908bbbad63c260a938ad2499dc683ead8fb26acc76"
+  },
+  "Su2Fine.Gradient": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/Gradient.lean",
+    "sha256": "edf3d9b00e40c1c08a4af6a85bb5daaf9b75901804b88727a46bd24e515f20a8"
+  },
+  "Su2Fine.Inverse": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/Inverse.lean",
+    "sha256": "cb80f24d9f51468f697d6770a428c2cd6a964fb09dac3717ce7df063865d0c5f"
+  },
+  "Su2Fine.JointAction": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/JointAction.lean",
+    "sha256": "cc31b372b5b663dae4cf08056ac85180ba593710780f9234a2abc31a94b60637"
+  },
+  "Su2Fine.Lift": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/Lift.lean",
+    "sha256": "b37a322a08e2821db41e5de11e8f5a661a8dc5ab023eca70d73168547d2418b3"
+  },
+  "Su2Fine.Neumann": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/Neumann.lean",
+    "sha256": "889495a15b4a5eb4cf0ce597a23b2d87237c0df3f4e8820a1f5ca9ecefeb51f9"
+  },
+  "Su2Fine.Poincare": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/Poincare.lean",
+    "sha256": "a93856eaef2226ec37ee7b6f50fb2ddc739eb7ca89505ebbe117f39b96a38195"
+  },
+  "Su2Fine.Pointwise": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/Pointwise.lean",
+    "sha256": "a12e71010f01e8392f57f77884daf78d8d97fc3f398f3f74edc197f0a809dfe4"
+  },
+  "Su2Fine.Proof": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/Proof.lean",
+    "sha256": "a124652099a6db1cfa7d9ea474dfd1471f17018572cb09a50d917c99463b091f"
+  },
+  "Su2Fine.Square": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/Square.lean",
+    "sha256": "c40611a47431508fd0efc8e45c6317b942b6f4a93319b8836237618f25904f95"
+  },
+  "Su2Fine.Statement": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/Statement.lean",
+    "sha256": "3c3b4f80e146f7455998de5d2d17d3a61bd2214693a32fba72b605b787f1bed3"
+  },
+  "Su2Fine.Strip": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/Strip.lean",
+    "sha256": "0e35adfba69008608e87501b50a693ae8d0ae7e5b6d117a80677d1190cebe328"
+  },
+  "Su2Fine.Support": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/Support.lean",
+    "sha256": "def2286e23045a73cd0acd2ae7832a9085d8718bd759aa24e8b4258f1c111932"
+  },
+  "Su2Fine.Transfer": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/Transfer.lean",
+    "sha256": "9fc9c51b22036b7c6bb99e138412199ea0961097be5eefe634f089ac92c1b1de"
+  },
+  "Su2Fine.TreeError": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/TreeError.lean",
+    "sha256": "889fde5144b9a6b1467ac4612075b284f65962738f74382462dbec95d6436b85"
+  },
+  "Su2Fine.Wilson": {
+    "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Fine/Wilson.lean",
+    "sha256": "14b88c14dfb644f89c15aa3337491863c31e9eb0feaf540605c28f2ccff7db14"
   },
   "Su2Iteration.Accumulate": {
     "path": "n1/research/overlap_adjoint_20261205/ConstructionKernel/Su2Iteration/Accumulate.lean",

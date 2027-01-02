@@ -20,9 +20,10 @@ the [iterated limit](Su2Construction/ThermodynamicStatement.lean), the [mass end
 the [exact block](Su2Block/Statement.lean),
 the [repeated block](Su2Iteration/Statement.lean),
 the [joint density norm](Su2Joint/Statement.lean),
-the [combined statement](Su2Construction/JointStatement.lean), its [joint proof](Su2Construction/Joint.lean)
+the [physical first lift](Su2Fine/Statement.lean),
+the [combined statement](Su2Construction/FineStatement.lean), its [joint proof](Su2Construction/Fine.lean)
 and the [clause mapping](scope.tsv) together. The conclusion
-`XuGap.Su2Construction.joint_construction : JointConstruction` takes no inputs.
+`XuGap.Su2Construction.fine_construction : FineConstruction` takes no inputs.
 Its original finite part applies at **every** fixed even equal-sided lattice,
 spacing $a>0$, $\beta\geq 0$ and real $m\geq 0$. Its massless and residual
 specializations have exactly the same definitions of the links, slots and sources.
@@ -380,6 +381,43 @@ $$
 At depth $j$, $V=81^j V_c$. This extensive bound on an unnormalized
 density gives no uniform estimate on normalized continuum correlations.
 
+### The physical first inverse
+
+[C01](../../openai_november_reproduction_20261201/overlap/C01_FIRST_PHYSICAL_GAP.md)
+uses the same $3^4$ cell and the same noise. On the closure of the nonzero gauge density
+the [adjoint chord](Su2Fine/Chord.lean) is at most twice the fundamental chord.
+The [face bound](Su2Fine/Support.lean) is $1/60$. The [Wilson slack](Su2Fine/Wilson.lean)
+is at most $511/512$. If $A$ is the unpolarized Wilson operator, the
+[shifted estimate](Su2Fine/Transfer.lean) and [gradient identity](Su2Fine/Gradient.lean)
+give
+
+$$
+\|A+4I-8D\|\le 3293/1000,\qquad
+\|\nabla v\|^2\le (293/500)\|v\|^2+16\|v\|\,\|Dv\|.
+$$
+
+The [three-point identity](Su2Fine/Neumann.lean) has a nonnegative second-difference
+square as its remainder. [Tensorization](Su2Fine/Cube.lean) keeps the coefficient
+$1/9$ on the sum of 81 entries. The four [path errors](Su2Fine/TreeError.lean)
+are bounded by $(6,4,2,0)/60$. The [comparison](Su2Fine/Comparison.lean)
+retains the signed boundary hops. Consequently the [cell estimate](Su2Fine/Poincare.lean)
+and the [lifted quadratic form](Su2Fine/Lift.lean) give, for every $m\ge 0$,
+
+$$
+\begin{aligned}
+\|v\|^2 &\le \|Qv\|^2+(6/5)\|\nabla v\|^2+(3/32)\|v\|^2,\\
+\operatorname{Re}\langle v,(D_m+Q^\dagger Q)v\rangle
+&=\|Dv\|^2+m\|(I-D)v\|^2+\|Qv\|^2\ge \|v\|^2/10000.
+\end{aligned}
+$$
+
+The [triangular translation](Su2Fine/JointAction.lean) identifies this exact
+coefficient in the joint action. Each of the two lifted matrices, with and
+without left multiplication by $C$, and both adjoints have
+[inverse norm at most 10000](Su2Fine/Pointwise.lean). At zero-weight fiber
+points the original ket and all its readings vanish. The estimate concerns
+the first fluctuation integral. The physical massless operator may have zero modes.
+
 ## Independent research metric
 
 [The 103 gates](../../overlap_construction_lean_coverage_20261230/GATES.md)
@@ -397,7 +435,7 @@ This diagnostic leaves all scientific assessments and grades unchanged.
 | 20 | All 103 leaves in one unconditional physical theorem with the same history and a fresh kernel replay. No partial award. |
 
 A route alternative fills the common obligation only once. In A05 the direct proof
-settles the choice in clause 1 through clause 2. The 86 covered clause slots include
+settles the choice in clause 1 through clause 2. The 89 covered clause slots include
 that alternative, not a separate proof about the native regulator. A06 proves both
 finite-matrix sufficiency and removal of the auxiliary polynomial.
 A09 has clause components only. Clause 2 already had a component in the
@@ -419,11 +457,11 @@ Their kernel closures have not all been rebuilt here.
 
 $$
 \frac{265}{12}\frac1{10}=\frac{53}{24},\qquad
-\frac{427}{120}+\frac{51}{10}+\frac{34}{5}+0=\frac{371}{24}.
+\frac{439}{120}+\frac{27}{5}+\frac{36}{5}+0=\frac{1951}{120}.
 $$
 
-[Current table](score.tsv) · sixteen gates A01–A08, B01, B04–B06, C05–C06, C08 and C10 of combined weight 17.
-The joint replay covers these sixteen and the stated A09, B03 and B07 components. The full-theory award remains zero.
+[Current table](score.tsv) · seventeen gates A01–A08, B01, B04–B06, C01, C05–C06, C08 and C10 of combined weight 18.
+The joint replay covers these seventeen and the stated A09, B03 and B07 components. The full-theory award remains zero.
 
 ## Reproduction
 
@@ -439,11 +477,11 @@ python3 -I -B -W error score.py --check
 python3 -I -B -W error tests.py
 ```
 
-[Verification log](receipt.txt). The full command rebuilt 672 project modules
+[Verification log](receipt.txt). The full command rebuilt 696 project modules
 with `--trust=0` in an empty directory. It rebuilt the local definitions and
 statement separately and matched their objects byte for byte. [Replay](Replay.lean)
 read the objects as data, checked the root type and the use of each supplier, and
-sent 55,301 constants from 4,538 modules through an empty kernel environment.
+sent 55,483 constants from 4,562 modules through an empty kernel environment.
 Only `propext`, `Classical.choice` and `Quot.sound` occurred. This is a second run
 of the Lean kernel, using the method of the [existing verifier](../../gap_of_theory_20261227/Replay.lean).
 It is not a second kernel implementation. The short score command checks the

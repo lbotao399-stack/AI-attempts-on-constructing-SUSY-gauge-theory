@@ -154,9 +154,9 @@ def replay (newConstants : Std.HashMap Name ConstantInfo) (env : Kernel.Environm
 end Lean.KReplay
 open Lean System
 
-def theoremName := `XuGap.Su2Construction.joint_construction
-def entry := `Su2Construction.Joint
-def statement := `XuGap.Su2Construction.JointConstruction
+def theoremName := `XuGap.Su2Construction.fine_construction
+def entry := `Su2Construction.Fine
+def statement := `XuGap.Su2Construction.FineConstruction
 def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statement,
   `Su2Construction.Hits, `Su2Construction.CollarTerms, `Su2Construction.HaarStatement,
   `Su2Construction.Range, `Su2Construction.LocalStatement,
@@ -274,7 +274,18 @@ def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statemen
   `Su2Joint.SourceDensity,
   `Su2Joint.ReverseChain,
   `Su2Joint.Statement,
-  `Su2Construction.JointStatement]
+  `Su2Construction.JointStatement,
+  `Su2Fine.Strip,
+  `Su2Fine.TreeError,
+  `Su2Fine.Energy,
+  `Su2Fine.Neumann,
+  `Su2Fine.Gradient,
+  `Su2Fine.Cube,
+  `Su2Fine.Lift,
+  `Su2Fine.Comparison,
+  `Su2Fine.JointAction,
+  `Su2Fine.Statement,
+  `Su2Construction.FineStatement]
 def suppliers := [
   (`XuGap.Su2Construction.provePrescription, `Su2Construction.Finite),
   (`XuGap.Su2Construction.proveCompactGauge, `Su2Construction.Finite),
@@ -499,7 +510,41 @@ def suppliers := [
   (`XuGap.Su2Construction.Joint.uniform_separates, `Su2Joint.Uniform),
   (`XuGap.Su2Construction.Joint.uniform_haar, `Su2Joint.Uniform),
   (`XuGap.Su2Construction.Joint.weight_cost, `Su2Joint.Volume),
-  (`XuGap.Su2Construction.proveJointLaw, `Su2Construction.Joint)]
+  (`XuGap.Su2Construction.proveJointLaw, `Su2Construction.Joint),
+  (`XuGap.Su2Construction.joint_construction, `Su2Construction.Joint),
+  (`XuGap.Su2Construction.Fine.sharp_chord, `Su2Fine.Chord),
+  (`XuGap.Su2Construction.Fine.compare_norm, `Su2Fine.Comparison),
+  (`XuGap.Su2Construction.Fine.cube_bound, `Su2Fine.Cube),
+  (`XuGap.Su2Construction.Fine.all_cells, `Su2Fine.Cube),
+  (`XuGap.Su2Construction.Fine.wilson_form, `Su2Fine.Gradient),
+  (`XuGap.Su2Construction.Fine.gradient_upper, `Su2Fine.Gradient),
+  (`XuGap.Su2Construction.Fine.undo, `Su2Fine.JointAction),
+  (`XuGap.Su2Construction.Fine.change_tests, `Su2Fine.JointAction),
+  (`XuGap.Su2Construction.Fine.fine_part, `Su2Fine.JointAction),
+  (`XuGap.Su2Construction.Fine.centered_action, `Su2Fine.JointAction),
+  (`XuGap.Su2Construction.Fine.actual_integral, `Su2Fine.JointAction),
+  (`XuGap.Su2Construction.Fine.lifted_precision, `Su2Fine.Lift),
+  (`XuGap.Su2Construction.Fine.lifted_form, `Su2Fine.Lift),
+  (`XuGap.Su2Construction.Fine.line_identity, `Su2Fine.Neumann),
+  (`XuGap.Su2Construction.Fine.cell_bound, `Su2Fine.Poincare),
+  (`XuGap.Su2Construction.Fine.all_admitted, `Su2Fine.Poincare),
+  (`XuGap.Su2Construction.Fine.dimensions, `Su2Fine.Pointwise),
+  (`XuGap.Su2Construction.Fine.full_skew, `Su2Fine.Pointwise),
+  (`XuGap.Su2Construction.Fine.accretive, `Su2Fine.Pointwise),
+  (`XuGap.Su2Construction.Fine.all_fibers, `Su2Fine.Pointwise),
+  (`XuGap.Su2Construction.Fine.proveWilsonLaw, `Su2Fine.Proof),
+  (`XuGap.Su2Construction.Fine.proveCellLaw, `Su2Fine.Proof),
+  (`XuGap.Su2Construction.Fine.proveLiftLaw, `Su2Fine.Proof),
+  (`XuGap.Su2Construction.Fine.proveFineInverseLaw, `Su2Fine.Proof),
+  (`XuGap.Su2Construction.Fine.inside, `Su2Fine.Square),
+  (`XuGap.Su2Construction.Fine.face_chord, `Su2Fine.Support),
+  (`XuGap.Su2Construction.Fine.closed_switch, `Su2Fine.Support),
+  (`XuGap.Su2Construction.Fine.shifted_overlap, `Su2Fine.Transfer),
+  (`XuGap.Su2Construction.Fine.error_square, `Su2Fine.TreeError),
+  (`XuGap.Su2Construction.Fine.tree_error, `Su2Fine.TreeError),
+  (`XuGap.Su2Construction.Fine.sharp_slack, `Su2Fine.Wilson),
+  (`XuGap.Su2Construction.Fine.wilson_interval, `Su2Fine.Wilson),
+  (`XuGap.Su2Construction.proveFineLaw, `Su2Construction.Fine)]
 def allowed := [``propext, ``Classical.choice, ``Quot.sound]
 def coreTops := [`Init, `Std, `Lean]
 def libraryTops := [`Mathlib, `Batteries, `Aesop, `Qq, `ProofWidgets, `ImportGraph, `LeanSearchClient, `Plausible, `Cli]
@@ -580,10 +625,10 @@ def main (args : List String) : IO UInt32 := do
   -- The original regulator and the other upstream modules are hash-pinned.
   for (n, _) in (← closure s.info [statement]).toList do
     let some m := s.origin[n]? | refuse s!"no origin of {n}"
-    if (m.getRoot == `Su2Joint || m.getRoot == `Su2Iteration || m.getRoot == `Su2Block || m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
+    if (m.getRoot == `Su2Fine || m.getRoot == `Su2Joint || m.getRoot == `Su2Iteration || m.getRoot == `Su2Block || m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
       refuse s!"statement depends on proof module {m} through {n}"
   let some root := s.info[statement]? | refuse "no statement"
-  unless s.origin[statement]? == some `Su2Construction.JointStatement &&
+  unless s.origin[statement]? == some `Su2Construction.FineStatement &&
       (root matches .defnInfo _) && root.levelParams.isEmpty && root.type == mkSort .zero do
     refuse s!"bad statement {statement}"
   unless s.origin[theoremName]? == some entry do refuse "wrong theorem module"

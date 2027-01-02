@@ -17,7 +17,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 PROJECT = HERE.parents[1] / "mass_gap_formal_20261227"
-ENTRY = "Su2Construction.Joint"
+ENTRY = "Su2Construction.Fine"
 APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Construction.Hits", "Su2Construction.CollarTerms", "Su2Construction.HaarStatement",
          "Su2Construction.Range", "Su2Construction.LocalStatement",
@@ -135,12 +135,23 @@ APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Joint.SourceDensity",
          "Su2Joint.ReverseChain",
          "Su2Joint.Statement",
-         "Su2Construction.JointStatement")
-LOCK = "3e5cb3724e1bb99b08f6fd2ca78e4eb90969d5ecb26f75f4e7be27d97a61e481"
-REPLAY = "68a3c5597882c9a9b2f57a284e509d9a0840748ab5d79586b3d7b727f39816d3"
+         "Su2Construction.JointStatement",
+         "Su2Fine.Strip",
+         "Su2Fine.TreeError",
+         "Su2Fine.Energy",
+         "Su2Fine.Neumann",
+         "Su2Fine.Gradient",
+         "Su2Fine.Cube",
+         "Su2Fine.Lift",
+         "Su2Fine.Comparison",
+         "Su2Fine.JointAction",
+         "Su2Fine.Statement",
+         "Su2Construction.FineStatement")
+LOCK = "bff708c871c4c6add5074f5987153f46164e46b7687796b34894f40248c343bd"
+REPLAY = "a3f919d07fe9280b6c6bfa5e775be0efdbf5bd157fea80665c59daf67c164454"
 MANIFEST = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
-TARGET = "XuGap.Su2Construction.joint_construction"
-GOAL = "XuGap.Su2Construction.JointConstruction"
+TARGET = "XuGap.Su2Construction.fine_construction"
+GOAL = "XuGap.Su2Construction.FineConstruction"
 PROHIBITED = re.compile(r"\b(sorry|admit|sorryAx|axiom|unsafe|partial|opaque|native_decide|ofReduceBool|"
                         r"ofReduceNat|reduceBool|reduceNat|extern|implemented_by|initialize|debug|run_tac|"
                         r"run_cmd|run_meta|elab|macro|macro_rules|elab_rules)\b")
@@ -198,7 +209,7 @@ def dependencies(directory, lean):
         require(command(["git", "rev-parse", "HEAD"], pkg) == p["rev"], f"wrong dependency {pkg}")
         lib = (pkg / ".lake/build/lib/lean").resolve()
         if lib.is_dir():
-            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "Su2Spatial", "Su2Mass", "Su2Block", "Su2Iteration", "Su2Joint", "SeaRoots"):
+            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "Su2Spatial", "Su2Mass", "Su2Block", "Su2Iteration", "Su2Joint", "Su2Fine", "SeaRoots"):
                 require(not (lib / top).exists() and not (lib / (top + ".olean")).exists(),
                         f"project objects in {lib}")
             libs.append(lib)
@@ -248,7 +259,7 @@ def compile_graph(lean, libs, stage, texts, graph, jobs):
                     apart[name] = data
                 order.done(name)
                 count += 1
-                if count % 30 == 0 or name.startswith(("Su2Joint.", "Su2Iteration.", "Su2Block.", "Su2Mass.", "Su2Spatial.", "Su2Construction.", "Su2Thermal.")):
+                if count % 30 == 0 or name.startswith(("Su2Fine.", "Su2Joint.", "Su2Iteration.", "Su2Block.", "Su2Mass.", "Su2Spatial.", "Su2Construction.", "Su2Thermal.")):
                     print(f"[{count}/{len(graph)}] {name}", flush=True)
     return apart
 
