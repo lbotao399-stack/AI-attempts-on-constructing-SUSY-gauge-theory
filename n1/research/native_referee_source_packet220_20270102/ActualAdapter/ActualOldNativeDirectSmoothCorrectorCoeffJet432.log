@@ -1,0 +1,23 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeDirectSmoothCorrectorCoeffJet432.lean:30:24: warning: This simp argument is unused:
+  Matrix.smul_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [if_pos h̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵h̲,̲ ̲s̲m̲u̲l̲_̲e̲q̲_̲m̲u̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-contour-gauge/src/ActualOldNativeDirectSmoothCorrectorCoeffJet432.lean:30:42: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  simp only [if_pos h̵,̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵,̵s̵m̵u̵l̵_̵e̵q̵_̵m̵u̵l̵]̵h̲,̲ ̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldNativeDirectSmoothColumnCoeffSmooth432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeDirectCorrectorCoeffSmooth432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeDirectAdjointScaledLineJet432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,14 @@
+{
+  "module": "ActualNativeCommonPathSeriesC2Receiver432",
+  "sourceSHA256": "e531cc3f3694574113dd26ac236407fba71acb37e6105c1cd2045251ea9e8ca0",
+  "logSHA256": "977ca160e9baa6ea6a050307005e4e26029f1a44988e4561fce134dd6fb1a5b7",
+  "objectSHA256": "322fde6b82ffd2e48df47fea4e9b79cdc0b34e7d6e15b4387958e5e365b11cf3",
+  "exit": 0,
+  "wallSeconds": 9.948045720000664,
+  "directImports": {
+    "ActualNativePathCommonJetEnvelope432": "1fa3ae13d4207f6d8ff8093d63f00b3c15dfb3d4b21b972b087dbc7da494cffa",
+    "ActualNativeLineHessianOperatorPrice432": "666ecfee3563df4ad9628d669988ea9549c9d763dec9033f7b49b7ff4f7abf0b",
+    "ActualOldNativeLocalC2Series432": "8f16250fad8dea6ecbbac56b7f0df5adb8b4dc5e0251fb1643fbee2be7c51b1b",
+    "Mathlib.Topology.Algebra.InfiniteSum.ENNReal": "cfe524bb7e0727db4b74e42e1865a6c99ba96c8453e9bacb2b746ac6fa65cf1d"
+  }
+}

@@ -1,0 +1,9 @@
+'Step17Source.Occupied.Marked.actualNativeWeightedRealSummable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativePathCommonEntrySummable432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualNativeCommonPathEntryC2Receiver432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

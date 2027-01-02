@@ -1,0 +1,16 @@
+{
+  "module": "ActualOldNativeDirectSmoothCorrectorCoeffJet432",
+  "sourceSHA256": "562a719f99015831d510d5f0de37a78abfb7cc5db0242ac4470fdb172051c1aa",
+  "logSHA256": "936c4bdfa56bbaccab439ad618f660e2056921e82f648679d5c46cee2dd3a10a",
+  "objectSHA256": "7a245f210fd2752217bed5b51b1e25bb46c38f2104b8fcca119a69633737f4a5",
+  "directImportObjects": {
+    "ActualOldNativeDirectSignedWordExpSmooth432": "1d369829529e76790baf9900fb8b6bfeab542526c1ffd7f8a41a8e616701d08f",
+    "ActualOldNativeSmoothColumnPaths432": null,
+    "ActualOldNativeCompressionCorrectorPaths432": null,
+    "ActualOldNativeAdjointWordTraceJet432": "eca07cfe2916c3b38d24aaf672a52ba6df156193d79b295df70b45d71fa10ca9",
+    "ActualOldNativeSmoothColumnFullPrice432": null,
+    "ActualOldNativeFirstW1CorrectorFullRow432": null
+  },
+  "exit": 0,
+  "wallSeconds": 314.44897153999773
+}
