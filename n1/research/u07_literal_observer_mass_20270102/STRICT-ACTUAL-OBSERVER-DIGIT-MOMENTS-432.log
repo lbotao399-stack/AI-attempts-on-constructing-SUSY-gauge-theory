@@ -1,0 +1,7 @@
+'U07ActualObserverDigitMoments.fin_value_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualObserverDigitMoments.fin_value_square_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualObserverDigitMoments.fin_digit_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualObserverDigitMoments.fin_digit_variance_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualObserverDigitMoments.site_coordinate_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualObserverDigitMoments.site_digit_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualObserverDigitMoments.site_digit_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
