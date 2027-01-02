@@ -1,0 +1,1 @@
+Author independent ACCEPT exact canonical local ell 2aae7436 / a06b0f5f / 9081262b. Same exact original held plus frozen direction and complete physical signed local read equality; full registered ell variation from strict generic theorem. No independent numeric budget claim.

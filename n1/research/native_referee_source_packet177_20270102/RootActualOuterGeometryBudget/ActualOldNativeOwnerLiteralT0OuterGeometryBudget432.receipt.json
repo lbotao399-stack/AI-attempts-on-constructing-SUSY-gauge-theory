@@ -1,0 +1,22 @@
+{
+  "directImportObjects": {
+    "ActualOldNativeAnnularCoarseGoodSameSites432": "321784dfef9113fd26dc24ed6179d2a8ebc97f3ded7a449a4833a0a1a4dcea71",
+    "ActualOldNativeAnnularFineGood432": "30a2dbe022bc387262f37f638f5365e8e39f927f1fddb0c91dfabd11196fa1b3",
+    "ActualOldNativeAnnularPhysicalLossFromBudget432": "578757ef7496bb946350bb2fdda20851235eaa9612deda450b27a50a6f6cc618",
+    "ActualOldNativeLiteralT0OwnerWeakRouteBounds432": "db37f311b238b7ec9b60f32d8037258d3e56228ffadcf98eda724999d4edb3a0",
+    "ActualOldNativeOwnerAnnularTrueResidualPrice432": "194a3623ca7a59b93c924bde09cf4171471a7a00ca3658c71651c97dda12e704",
+    "ActualOldNativeOwnerAnnularUnaffectedAnchor432": "f6ae3c8a2cd55695124900e4ec6f90f80cd40cdd8d9e1e1480df01847ba64bf3",
+    "ActualOldNativeOwnerFullEnergyFromRows432": "40fc7f33f673f1ab35a2252fde65025e41332470babeb7caaa29088820e24bec",
+    "ActualOldNativeOwnerLiteralT0AnnularMismatchDefect432": "41c27f7a63a2c5c8f7edcedd1fc49cc3615f73fe0dc9965a3a0c32df5bb347b7",
+    "ActualOldNativeOwnerLiteralT0HeldWeakMismatchDefectBudget432": "56948abb949fe4220c24a25b0187db757c37371a4d73bfc369d99f04d6f87215",
+    "ActualOldNativeOwnerSignedOuterCardPrice432": "e3603019929c1d6010b6ea39dc308d1c51af2b3e5bf2c47da635be009bf59448",
+    "ActualOldNativeScheduledAffectedRowCaps432": "b32695bb84995a47d5a9aaf0b36118a0e5e0783b786af0c4aca857a94717eae2"
+  },
+  "exit": 0,
+  "logSHA256": "32975382163600f3a3a0534bec9471777bbedffef2e55830e295922a896d0d8e",
+  "module": "ActualOldNativeOwnerLiteralT0OuterGeometryBudget432",
+  "objectSHA256": "a068282fe15176d2dd48d55b8d1a8ce0f5b72ec4bd35a417b4b3ec0ca4fee6a1",
+  "sourceSHA256": "fd87174c387573e7d90af7775ce49a0b3a06deb1d887f314bdb02fe6ffff594e",
+  "status": "STRICT_PASS",
+  "wallSeconds": 156.79326771300111
+}

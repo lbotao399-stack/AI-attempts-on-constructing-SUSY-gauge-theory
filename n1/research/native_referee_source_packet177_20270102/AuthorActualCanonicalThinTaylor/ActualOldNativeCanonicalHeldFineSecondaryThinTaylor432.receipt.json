@@ -1,0 +1,17 @@
+{
+  "baselineSourcePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAnnularRegisteredFineReadLocal432": "419d05c86e1c7c65945c0bf87afb4887ea7dfa158740eeae630640c2fc7c9802",
+    "ActualOldNativeAnnularSignedReadRestriction432": "6282463fba873fc4dfa3cac7d9c45188c5c274f702bbbdb41600fc8d7204928b",
+    "ActualOldNativeAnnularThinSignedFineTaylor432": "7ae2d2cbb5b48b371860b839ffb43ff1624e7943656fd8a157859b5b8f1c24e4",
+    "ActualOldNativeCanonicalHeldAnnularRemainder432": "b84f8b2a6e88e955e0c3db485fbb4d4ca9260dca6e32da85dc0658647642a986",
+    "ActualOldNativeRegisteredAnnularFineSecondaryPrice432": "2ad2ad50e3339147b305a28052b835b20154224fa2b58406d22f12ab390130e3"
+  },
+  "exit": 0,
+  "logSHA256": "3f854c90693d6805bed4292341e5387356f078d0ecca2c6a353f3020580cbc90",
+  "module": "ActualOldNativeCanonicalHeldFineSecondaryThinTaylor432",
+  "objectSHA256": "f288799494b4e563894149028031bee593ee03dc06c29a48a91489622cf74752",
+  "planSHA256": "a6c8119617584bd21709fa767d4ee4c3fb388ea5cf3227e075273a040836e860",
+  "sourceSHA256": "5abcec2caddb7d1a2fd7513a773ce1f9e258facaaa2f4ec84616376a132e0b65",
+  "wallSeconds": 36.71684449700115
+}

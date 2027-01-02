@@ -1,0 +1,22 @@
+ActualOldOrdinaryOriginalBandTailSmall432.lean:23:86: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBandTailSmall432.lean:33:89: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBandTailSmall432.lean:68:38: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBandTailSmall432.lean:82:10: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBandTailSmall432.lean:83:86: warning: `mul_le_mul_right'` has been deprecated: Use `mul_le_mul_left` instead
+ActualOldOrdinaryOriginalBandTailSmall432.lean:86:10: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBandTailSmall432.lean:87:103: warning: `mul_le_mul_left'` has been deprecated: Use `mul_le_mul_right` instead
+ActualOldOrdinaryOriginalBandTailSmall432.lean:75:29: warning: 'rfl' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ActualOldOrdinaryOriginalBandTailSmall432.lean:75:29: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Step17Source.Occupied.Marked.ActualCountableColorPath.positiveRowMass_positivePowerSeries432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.ActualCountableColorPath.positiveColumnMass_positivePowerSeries432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalBandTailMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

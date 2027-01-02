@@ -1,0 +1,30 @@
+ActualPortBufferedDiagonalPhysicalCore432.lean:22:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortBufferedDiagonalPhysicalMarkRoster432`:
+  [LinearOrder (Tx N (Fin 3))]
+  [LinearOrder (Single N ⊕ Single N)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Tx N (Fin 3))] [LinearOrder (Single N ⊕ Single N)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortBufferedDiagonalPhysicalCore432.lean:42:0: warning: automatically included section variable(s) unused in theorem `Paper.actualPortBufferedDiagonalPhysicalMarkCoeffEnvelope432`:
+  [LinearOrder (Tx N (Fin 3))]
+  [LinearOrder (Single N ⊕ Single N)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder (Tx N (Fin 3))] [LinearOrder (Single N ⊕ Single N)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ActualPortBufferedDiagonalPhysicalCore432.lean:42:63: warning: Variable name `X` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ActualPortBufferedDiagonalPhysicalCore432.lean:42:76: warning: Variable name `d` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Paper.actualPortBufferedDiagonalPhysicalMarkRoster432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortBufferedDiagonalPhysicalMarkPast432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.actualPortBufferedDiagonalPhysicalMarkCoeffEnvelope432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Paper.actualPortBufferedDiagonalPhysicalMarkTame432' depends on axioms: [propext, Classical.choice, Quot.sound]

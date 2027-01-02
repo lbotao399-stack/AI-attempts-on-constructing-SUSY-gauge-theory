@@ -1,0 +1,4 @@
+Step05ActualNativeWeightedPinnedCoverEventually432.lean:53:12: warning: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+'Step17Source.Occupied.Marked.rawTopNativeWeightedPinnedCoverEventually432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

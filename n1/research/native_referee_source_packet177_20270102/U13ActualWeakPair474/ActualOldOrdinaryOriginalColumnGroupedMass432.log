@@ -1,0 +1,30 @@
+ActualOldOrdinaryOriginalColumnGroupedMass432.lean:74:72: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  simp [̵A̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵V̵a̵r̵i̵a̵b̵l̵e̵P̵a̵t̵h̵C̵h̵o̵i̵c̵e̵,̵A̵c̵t̵u̵a̵l̵F̵i̵r̵s̵t̵V̵a̵r̵i̵a̵b̵l̵e̵O̵f̵f̵s̵e̵t̵C̵h̵o̵i̵c̵e̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵f̵u̵n̵,̵F̵i̵n̵t̵y̵p̵e̵.̵c̵a̵r̵d̵_̵p̵e̵r̵m̵,̵p̵o̵w̵_̵m̵u̵l̵,̵m̵u̵l̵_̵c̵o̵m̵m̵,̵m̵u̵l̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]̵[̲A̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲V̲a̲r̲i̲a̲b̲l̲e̲P̲a̲t̲h̲C̲h̲o̲i̲c̲e̲,̲ ̲A̲c̲t̲u̲a̲l̲F̲i̲r̲s̲t̲V̲a̲r̲i̲a̲b̲l̲e̲O̲f̲f̲s̲e̲t̲C̲h̲o̲i̲c̲e̲,̲ ̲F̲i̲n̲t̲y̲p̲e̲.̲c̲a̲r̲d̲_̲p̲e̲r̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲p̲o̲w̲_̲m̲u̲l̲,̲ ̲m̲u̲l̲_̲c̲o̲m̲m̲,̲ ̲m̲u̲l̲_̲l̲e̲f̲t̲_̲c̲o̲m̲m̲,̲ ̲m̲u̲l̲_̲a̲s̲s̲o̲c̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryOriginalColumnGroupedMass432.lean:74:124: warning: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [ActualFirstVariablePathChoice, ̲ActualFirstVariableOffsetChoice, ̲Fintype.card_fun,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲Fintype.card_perm, ̲pow_mul, ̲mul_comm, ̲mul_l̵e̵f̵t̵_̵c̵o̵m̵m̵,̵m̵u̵l̵_̵assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualOldOrdinaryOriginalColumnGroupedMass432.lean:74:138: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [ActualFirstVariablePathChoice, ̲ActualFirstVariableOffsetChoice, ̲Fintype.card_fun,
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲Fintype.card_perm, ̲pow_mul, ̲mul_comm, ̲mul_left_comm,̵m̵u̵l̵_̵a̵s̵s̵o̵c̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalColumnGroupedPathMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryOriginalColumnGroupedMass432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
