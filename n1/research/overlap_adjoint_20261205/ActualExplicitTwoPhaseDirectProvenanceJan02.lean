@@ -530,7 +530,34 @@ variable (queryBase:(Paper.Lattice N×Fin 4)→List Read)
 -- Actual native stored-field token in addition to every original
 -- raw, repair, and negative query. Both scalar and graph region
 -- banks use this same decoder and one genuine region order.
-local notation "query"=>actualCorrectedRegionStoredQueryJan02 C.cutF queryBase
+-- The hybrid argument is in the *centered* fine chart. Its cut
+-- is c-1, not the uncentered cutF of the native Paper field.
+local notation "regionCutF"=>actualCenteredFineCut N C.gaugeStep.L C.cutF
+local notation "query"=>actualCorrectedRegionStoredQueryJan02 regionCutF queryBase
+
+theorem actualExplicitMasterCenteredRegionSiteJan02 (x:Site N.val):
+    siteEquiv N regionCutF x =
+      actualCenteredFineCoord N C.gaugeStep.L C.cutF (siteEquiv N C.cutF x):=by
+  funext μ
+  rw [site_apply,site_apply,finEquiv_cast,finEquiv_cast]
+  simp only [actualCenteredFineCoord,actualCenteredFineCut,Pi.sub_apply]
+  ring
+
+theorem actualExplicitMasterCenteredRegionReadJan02
+    (e:Paper.Lattice N×Fin 4):
+    ((siteEquiv N regionCutF).symm e.1,e.2)=
+      ((siteEquiv N C.cutF).symm
+        (actualCenteredFineRead N C.gaugeStep.L C.cutF e).1,e.2):=by
+  congr 1
+  apply (siteEquiv N C.cutF).injective
+  rw [Equiv.apply_symm_apply]
+  have h:=actualExplicitMasterCenteredRegionSiteJan02
+    (C:=C) ((siteEquiv N regionCutF).symm e.1)
+  rw [Equiv.apply_symm_apply] at h
+  unfold actualCenteredFineCoord at h
+  unfold actualCenteredFineRead
+  dsimp
+  exact sub_eq_iff_eq_add.mp h.symm
 local notation "Fc" => fun z:Used→ℝ=>centeredFineOfOriginal N C.gaugeStep.L C.cutF
   (maskFrozenFine C.gaugeStep.L Us (A.rawNative z) (Vs z) assigned F0 d0 χ)
 local notation "Vsc" => fun z:Used→ℝ=>centeredFineOfOriginal N C.gaugeStep.L C.cutF (Vs z)
@@ -747,7 +774,7 @@ variable (regionKeep:∀j:Fin q,ActualExplicitMasterRegionKeepJan02
   m prior FcM VscM regionOf rFc rVsc query j)
 local notation "regionSelections"=>fun j:Fin q=>actualExplicitMasterRegionSelectionsFromKeepJan02
   m prior FcM VscM regionOf rFc rVsc query j (regionKeep j)
-  (actualCorrectedRegionPhysicalHitJan02 (N:=N)(M:=M) C.cutF regionOf j)
+  (actualCorrectedRegionPhysicalHitJan02 (N:=N)(M:=M) regionCutF regionOf j)
 variable (hRegionComplete:∀z e,regionOf e=none→Fc z e=Vsc z e)
 local notation "regionWord" j i z=>actualExplicitMasterRegionPhysicalWordJan02
   m prior FcM VscM regionOf rFc rVsc query j (regionSelections j) Fc Vsc i z
@@ -1429,15 +1456,28 @@ theorem actualExplicitMasterRawBadClearanceJan02
 /-- Literal declared padded union on the actual selected seed type.
 The original seed-site reindex receipt is required below. -/
 def actualExplicitMasterDeclaredStencilJan02(s0:Seed):Finset (ActualMidStoredLink432 N):=
-  actualCorrectedSelectedPadJan02 Xseed C.gaugeStep.L C.cutF bRegion id Sf Sn BadSelected (seedIso s0)
+  actualCorrectedSelectedPadJan02 Xseed C.gaugeStep.L regionCutF bRegion id Sf Sn BadSelected (seedIso s0)
 local notation "declaredStencil"=>actualExplicitMasterDeclaredStencilJan02 seedIso
 local notation "Declared" => actualOriginalMIDDeclaredStencilUnion432 (Finset.univ:Finset Seed) declaredStencil
+/-- Fresh native mask from the same actual region declaration.
+No arbitrary assigned repair field and no numerical change test. -/
+def actualExplicitMasterAssignedFromDeclaredJan02 : Finset (Link N.val):=by
+  classical
+  exact Finset.univ.filter (fun e=>(siteEquiv N regionCutF e.1,e.2)∈Declared)
+
+theorem actualExplicitMasterAssignedFromDeclaredMemJan02 (e:Link N.val):
+    e∈actualExplicitMasterAssignedFromDeclaredJan02 seedIso ↔
+      (siteEquiv N regionCutF e.1,e.2)∈Declared:=by
+  classical
+  simp [actualExplicitMasterAssignedFromDeclaredJan02]
+
+
 theorem actualExplicitMasterDeclaredPadCoverJan02
     (hSites:∀s0:Seed,sites s0=seedSitesActual (seedIso s0))
     (s0:Seed)(e:ActualMidStoredLink432 N)(he:e∈declaredStencil s0):
-    actualMIDOwnerAdjacencyProjection432 (M:=M) C.gaugeStep.L C.cutF e⊆
+    actualMIDOwnerAdjacencyProjection432 (M:=M) C.gaugeStep.L regionCutF e⊆
       originalFullSeedHalo851 sites (bRegion:ℝ) s0:=by
-  have hh:=actualCorrectedSelectedPadOwnerMarginJan02 Xseed C.gaugeStep.L C.cutF bRegion id
+  have hh:=actualCorrectedSelectedPadOwnerMarginJan02 Xseed C.gaugeStep.L regionCutF bRegion id
     Sf Sn BadSelected (seedIso s0) e he
   simpa [originalFullSeedHalo851,hSites s0] using hh
 
@@ -2657,9 +2697,10 @@ local notation "actualStageLegality"=>
   r=(bRegion:ℝ) ∧
   BadSelected=actualExplicitMasterRawBadSitesJan02 ∧
   (∀s0:Seed,sites s0=seedSitesActual (seedIso s0)) ∧
+  assigned=actualExplicitMasterAssignedFromDeclaredJan02 seedIso ∧
   regionOf=generatedRegionOf ∧ regionNames=generatedRegionNames ∧
   (∀s∈(Finset.univ:Finset Seed),∀e∈declaredStencil s,
-    actualMIDOwnerAdjacencyProjection432 (M:=M) C.gaugeStep.L C.cutF e⊆
+    actualMIDOwnerAdjacencyProjection432 (M:=M) C.gaugeStep.L regionCutF e⊆
       originalFullSeedHalo851 sites (bRegion:ℝ) s)
 -- The original physical U raw arguments (not additional graph/outer
 -- measure metadata); complete prior emitted reads and chosen tensor
