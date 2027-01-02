@@ -40,6 +40,7 @@ import ActualHistoricalReferenceTauMonotoneJan02
 import ActualHistoricalEAnchorWeightedRootJan02
 import ActualHistoricalEAnchorToHitJan02
 import ActualHistoricalPhysicalCoverMetricJan02
+import ActualExplicitStaticSharpTransportedMassJan02
 import ActualPresentIntrinsicPriorJan02
 import ActualExplicitSelectedRecordComponentSignJan02
 import ActualCorrectedUniformLabelMajorantJan02
@@ -6514,6 +6515,87 @@ def actualExplicitMasterUniformWickLeavesJan02(anchor:Key)(σ:Signature)
   h:=P.h z
   gin:=P.gin z
 
+/-- The actual static compression residual leaf of the existing
+nine-bank price has the same weighted bound as its true
+common analytic label envelope. The physical dependent
+shape and original weights remain fixed; a compact finite
+witness is not used as the sharp weighted value. -/
+theorem actualExplicitMasterStaticSharpEBothJan02(anchor:Key)(σ:Signature)
+    (P:ActualExplicitMasterUniformWickBoundsJan02 anchor σ)
+    (analytic:∀i j,(wE anchor σ 0).Path i j→ℝ)
+    (hAnalytic:∀z i j p,‖(wE anchor σ z).coeff i j
+      ((wEChartIso anchor σ z).shape i j p)‖≤analytic i j p)
+    (B:ℝ≥0∞)
+    (hRow:∀i,(∑'j,∑'p:(wE anchor σ 0).Path i j,
+      ENNReal.ofReal ((wE anchor σ 0).weight i j p*analytic i j p))≤B)
+    (hCol:∀j,(∑'i,∑'p:(wE anchor σ 0).Path i j,
+      ENNReal.ofReal ((wE anchor σ 0).weight i j p*analytic i j p))≤B)
+    (z:(Aσ anchor σ).used→ℝ):
+    (∀i,(∑'j,∑'p:(wE anchor σ 0).Path i j,
+      ENNReal.ofReal ((wE anchor σ 0).weight i j p*
+        (actualExplicitMasterUniformWickLeavesJan02 anchor σ P z).E.price i j
+          ((wEChartIso anchor σ z).shape i j p)))≤B)∧
+    (∀j,(∑'i,∑'p:(wE anchor σ 0).Path i j,
+      ENNReal.ofReal ((wE anchor σ 0).weight i j p*
+        (actualExplicitMasterUniformWickLeavesJan02 anchor σ P z).E.price i j
+          ((wEChartIso anchor σ z).shape i j p)))≤B):=
+  actualExplicitStaticSharpTransportedBothCapJan02 (fun z=>wE anchor σ z)
+    0 (fun z=>wEChartIso anchor σ z) P.E analytic hAnalytic B hRow hCol z
+
+/-- The actual static grouped particle-end correction leaf of the existing
+nine-bank price has the same weighted bound as its true
+common analytic label envelope. The physical dependent
+shape and original weights remain fixed; a compact finite
+witness is not used as the sharp weighted value. -/
+theorem actualExplicitMasterStaticSharpParticleEndBothJan02(anchor:Key)(σ:Signature)
+    (P:ActualExplicitMasterUniformWickBoundsJan02 anchor σ)
+    (analytic:∀i j,(wEpDiff anchor σ 0).Path i j→ℝ)
+    (hAnalytic:∀z i j p,‖(wEpDiff anchor σ z).coeff i j
+      ((wParticleChartIso anchor σ z).shape i j p)‖≤analytic i j p)
+    (B:ℝ≥0∞)
+    (hRow:∀i,(∑'j,∑'p:(wEpDiff anchor σ 0).Path i j,
+      ENNReal.ofReal ((wEpDiff anchor σ 0).weight i j p*analytic i j p))≤B)
+    (hCol:∀j,(∑'i,∑'p:(wEpDiff anchor σ 0).Path i j,
+      ENNReal.ofReal ((wEpDiff anchor σ 0).weight i j p*analytic i j p))≤B)
+    (z:(Aσ anchor σ).used→ℝ):
+    (∀i,(∑'j,∑'p:(wEpDiff anchor σ 0).Path i j,
+      ENNReal.ofReal ((wEpDiff anchor σ 0).weight i j p*
+        (actualExplicitMasterUniformWickLeavesJan02 anchor σ P z).ep.price i j
+          ((wParticleChartIso anchor σ z).shape i j p)))≤B)∧
+    (∀j,(∑'i,∑'p:(wEpDiff anchor σ 0).Path i j,
+      ENNReal.ofReal ((wEpDiff anchor σ 0).weight i j p*
+        (actualExplicitMasterUniformWickLeavesJan02 anchor σ P z).ep.price i j
+          ((wParticleChartIso anchor σ z).shape i j p)))≤B):=
+  actualExplicitStaticSharpTransportedBothCapJan02 (fun z=>wEpDiff anchor σ z)
+    0 (fun z=>wParticleChartIso anchor σ z) P.ep analytic hAnalytic B hRow hCol z
+
+/-- The actual static grouped hole-end correction leaf of the existing
+nine-bank price has the same weighted bound as its true
+common analytic label envelope. The physical dependent
+shape and original weights remain fixed; a compact finite
+witness is not used as the sharp weighted value. -/
+theorem actualExplicitMasterStaticSharpHoleEndBothJan02(anchor:Key)(σ:Signature)
+    (P:ActualExplicitMasterUniformWickBoundsJan02 anchor σ)
+    (analytic:∀i j,(wEhDiff anchor σ 0).Path i j→ℝ)
+    (hAnalytic:∀z i j p,‖(wEhDiff anchor σ z).coeff i j
+      ((wHoleChartIso anchor σ z).shape i j p)‖≤analytic i j p)
+    (B:ℝ≥0∞)
+    (hRow:∀i,(∑'j,∑'p:(wEhDiff anchor σ 0).Path i j,
+      ENNReal.ofReal ((wEhDiff anchor σ 0).weight i j p*analytic i j p))≤B)
+    (hCol:∀j,(∑'i,∑'p:(wEhDiff anchor σ 0).Path i j,
+      ENNReal.ofReal ((wEhDiff anchor σ 0).weight i j p*analytic i j p))≤B)
+    (z:(Aσ anchor σ).used→ℝ):
+    (∀i,(∑'j,∑'p:(wEhDiff anchor σ 0).Path i j,
+      ENNReal.ofReal ((wEhDiff anchor σ 0).weight i j p*
+        (actualExplicitMasterUniformWickLeavesJan02 anchor σ P z).eh.price i j
+          ((wHoleChartIso anchor σ z).shape i j p)))≤B)∧
+    (∀j,(∑'i,∑'p:(wEhDiff anchor σ 0).Path i j,
+      ENNReal.ofReal ((wEhDiff anchor σ 0).weight i j p*
+        (actualExplicitMasterUniformWickLeavesJan02 anchor σ P z).eh.price i j
+          ((wHoleChartIso anchor σ z).shape i j p)))≤B):=
+  actualExplicitStaticSharpTransportedBothCapJan02 (fun z=>wEhDiff anchor σ z)
+    0 (fun z=>wHoleChartIso anchor σ z) P.eh analytic hAnalytic B hRow hCol z
+
 /-- Actual raw compatible B and literal resolvent A E^m
 priced by the original positive per-label algebra. No free
 B, KT, Z or nine-matrix price at the integration callsite. -/
@@ -8194,6 +8276,54 @@ def actualExplicitMasterStaticPostScalarCapJan02(anchor:Key)(σ:Signature)
 
 local notation "postDP" anchor σ d=>fun z p=>actualExplicitMasterPostGraphGradePriceJan02 anchor σ (d z) z p 1
 local notation "postSP" anchor σ d=>fun z p=>actualExplicitMasterPostScalarGradePriceJan02 anchor σ (d z) z p 1
+
+/-- True hit weights of the actual selected graph/scalar
+labels. The queried post support is the same complete
+pregraph registry (including negative test support); the
+kernel weight is the literal stored path weight. --/
+def actualExplicitMasterPostGraphRootHitWeightJan02(root:NativeSite M.val)
+    (p:ActualPostGraphKey DMn.shape):ℝ:=
+  if root∈actualExplicitMasterPostQuerySupportRoleJan02 (some (.inl p))
+    then DMn.shape.weight p.1 p.2.1 p.2.2 else 0
+
+def actualExplicitMasterPostScalarRootHitWeightJan02(root:NativeSite M.val)
+    (p:ActualClosedScalarKey SLMn.shape):ℝ:=
+  if root∈actualExplicitMasterPostQuerySupportRoleJan02 (some (.inr p))
+    then SLMn.shape.weight p.1 p.1 p.2 else 0
+
+/-- The actual existing static graph grade price's complete
+root hit mass is bounded by the true analytic per-label
+grade price envelope, with exactly the original hit
+registry and path weight. No additional numerical factor. -/
+theorem actualExplicitMasterStaticPostGraphRootHitLeJan02(anchor:Key)(σ:Signature)
+    (root:NativeSite M.val)(analytic:ActualPostGraphKey DMn.shape→ℝ)
+    (hAnalytic:∀p z,postDP anchor σ (actualExplicitMasterRawGraphLabelPriceJan02 anchor σ) z p≤analytic p):
+    (∑'p,ENNReal.ofReal (actualExplicitMasterPostGraphRootHitWeightJan02 root p*
+      actualExplicitMasterStaticPostGraphCapJan02 anchor σ p))≤
+      ∑'p,ENNReal.ofReal (actualExplicitMasterPostGraphRootHitWeightJan02 root p*analytic p):=by
+  apply actualStaticSharpScalarWeightedMassLeJan02
+    (fun p z=>postDP anchor σ (actualExplicitMasterRawGraphLabelPriceJan02 anchor σ) z p)
+    (actualExplicitMasterPostGraphRootHitWeightJan02 root) _ analytic hAnalytic 0
+  intro p
+  unfold actualExplicitMasterPostGraphRootHitWeightJan02
+  split
+  · exact DMn.shape.weight_nonneg _ _ _
+  · exact le_rfl
+
+theorem actualExplicitMasterStaticPostScalarRootHitLeJan02(anchor:Key)(σ:Signature)
+    (root:NativeSite M.val)(analytic:ActualClosedScalarKey SLMn.shape→ℝ)
+    (hAnalytic:∀p z,postSP anchor σ (actualExplicitMasterRawScalarLabelPriceJan02 anchor σ) z p≤analytic p):
+    (∑'p,ENNReal.ofReal (actualExplicitMasterPostScalarRootHitWeightJan02 root p*
+      actualExplicitMasterStaticPostScalarCapJan02 anchor σ p))≤
+      ∑'p,ENNReal.ofReal (actualExplicitMasterPostScalarRootHitWeightJan02 root p*analytic p):=by
+  apply actualStaticSharpScalarWeightedMassLeJan02
+    (fun p z=>postSP anchor σ (actualExplicitMasterRawScalarLabelPriceJan02 anchor σ) z p)
+    (actualExplicitMasterPostScalarRootHitWeightJan02 root) _ analytic hAnalytic 0
+  intro p
+  unfold actualExplicitMasterPostScalarRootHitWeightJan02
+  split
+  · exact SLMn.shape.weight_nonneg _ _ _
+  · exact le_rfl
 
 /-- The finite bound on one original numbered graph label at ζ=1
 requires only the fixed finite path's compact values and its first

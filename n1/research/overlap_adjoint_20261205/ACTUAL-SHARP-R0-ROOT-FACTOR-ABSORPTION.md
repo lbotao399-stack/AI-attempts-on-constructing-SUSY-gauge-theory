@@ -125,3 +125,24 @@ This note extracts the exact root-compatible factor
 product from the existing actual one-normalizer inequality;
 it does not assert those remaining summed bounds or a
 new gate score.
+
+The existing exact static Wick leaf sSup now has direct
+actual-master weighted row/column receivers on wE, wEpDiff,
+wEhDiff at every actual physical chart z, with the literal
+original physical weight and dependent shape. These apply
+the original one-label analytic majorant to the exact
+same sSup object used by cW, not a separate sharp-price
+sibling. Genuine common summed positive bounds are still
+needed (physical analysis gives the C delta L^68 and
+C delta L^180 formulas on the corresponding compatible
+field/prior source); the compact finite price only proves
+individual sSup existence and cannot replace them.
+Likewise the actual static D and SL original selected grade
+price sSup now has a direct root-hit weighted receiver using
+the true pregraph complete PostQuerySupport and literal
+stored D/SL path weight. Its required analytic envelope is
+the actual per-label protected radial, long/failed or regional
+bound, not an independent graph score. The true geometry
+length/placement estimate pays the expanded query hit; the
+receiver itself does not infer its sum from compact
+finite existence.
