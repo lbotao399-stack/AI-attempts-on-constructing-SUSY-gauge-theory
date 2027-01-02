@@ -25625,3 +25625,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [RegionalLaw](n1/research/overlap_adjoint_20261205/SelectedSector/RegionalLaw/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/7f8b8683f29b88ee281e2a24e2a93af36538d9d9) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/bafbd78b708b3de86cc4c41e1a258cead3dad6b6). Proved the normalized regional vacuum and absolute ordered-source bounds on a common finite T0 run. Charging only the excess removes the incoming exponential moment. A uniform rate and absolute source ratio are open. Next close the tree comparison for the literal geometry and both predictor choices.
 
 Staged trust-zero replay covered 1,944 modules, 17,115 constants and 7,522 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · The literal tree comparison and the single crossing noise in (10.6)
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/LiteralTree/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[LiteralTree](n1/research/overlap_adjoint_20261205/SelectedSector/LiteralTree/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/227ef4a9a10f92d58e51747173a553573acd8912) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b555b2cbb394d760cf475926f9c68f2da95cac7a). Proved the pointwise tree estimate (10.6) for the literal predictor, its joint law and supported partial likelihood products. Integration of tree-link and plaquette errors against the same Wilson samples is next.
+
+Staged trust-zero replay covered 1,962 modules, 17,685 constants and 7,568 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
