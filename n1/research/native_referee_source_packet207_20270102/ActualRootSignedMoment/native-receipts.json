@@ -1,0 +1,9 @@
+[
+  {
+    "module": "ActualOldNativeStationaryRootTranslationAverage432",
+    "sourceSHA256": "e97a62d80d69c52eefc9472f8745a600d7c5095fa7e24869f9ca068513777109",
+    "logSHA256": "c740fa5a67bf7919dcb811f46f90d7e0343424afb577d6923c1338bd58ebe124",
+    "objectSHA256": "9d391d91b90c90a856592dd2f5ec6e420833533e914f17e4e8c3ed8f34892281",
+    "toolchain": "Lean 4.32.0 trust0"
+  }
+]

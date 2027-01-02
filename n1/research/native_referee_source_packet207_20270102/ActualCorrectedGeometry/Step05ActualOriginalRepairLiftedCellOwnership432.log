@@ -1,0 +1,4 @@
+'XuGap.ActualRepairRectCuts432.actualLiftGlobalOwnerUnique432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairRectCuts432.actualLiftCellClosureOwner432' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+'XuGap.ActualRepairPathCompatibility851.actualRepairRatioEdge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairPathCompatibility851.actualRepairAdjustedFrameEdge432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'XuGap.ActualRepairPathCompatibility851.actualRepairRatioEdgeEuclidean432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
