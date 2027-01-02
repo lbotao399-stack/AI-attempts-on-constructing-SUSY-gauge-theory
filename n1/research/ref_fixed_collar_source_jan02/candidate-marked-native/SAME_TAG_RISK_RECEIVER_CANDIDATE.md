@@ -143,3 +143,14 @@ exact owner/beam certificates into begetsSame. This is the original
 long support paid source at selected owner, with original meritT and
 the actual transported same-tag source, no hypothetical new chart.
 Uncompiled; no native grade. Short subtraction remains separate.
+
+`ActualSameTagPhoton.lean` is the direct existing short chart path
+receiver (Haro/Keeps.photon analogue). Actual flat `verQ`, constant
+gauge on the flat arch, the signed same-type block covariance and
+fixed J yield the needed mixed-transformed flat commuting coefficient
+for the original taxi path. The actual curved three-factor matrix
+minus its same-type transported flat value is estimated in one
+common gauge, then unrotated on the correct two endpoints (true:
+right conjugate; false: left conjugate). This gives the native
+entry Allows bound, with actual selected chart and same raw W;
+it does not assume arbitrary commuting same-type K itself.
