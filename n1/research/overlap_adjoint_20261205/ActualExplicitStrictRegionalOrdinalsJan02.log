@@ -18,3 +18,5 @@ Note: This linter can be disabled with `set_option linter.unnecessarySimpa false
 'ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelIndexInjective' depends on axioms: [propext, Quot.sound]
 'ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelsValid' depends on axioms: [propext, Quot.sound]
 'ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelsLength' depends on axioms: [propext, Quot.sound]
+'ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelsComplete' depends on axioms: [propext, Quot.sound]
+'ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelIndexExists' depends on axioms: [propext, Quot.sound]

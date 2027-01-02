@@ -82,5 +82,18 @@ theorem actualExplicitOriginalOrdinalAtCountJan02(j:Fin Lw.count):
     (actualExplicitOriginalOrdinalAtJan02 z0 regions j).1.length=regions.reverse.length:=by
   simpa using (actualExplicitOriginalOrdinalAtValidJan02 z0 regions j).length_eq
 
+/-- Construct the genuine original Lw selected Fin row from
+a complete valid ordinal list. The witness is unique by the
+actual indexed label injectivity; no outside branch completion
+or numerical value search occurs. -/
+theorem actualExplicitOriginalOrdinalAtExistsJan02(ords:List ℕ)
+    (h:List.Forall₂ (fun (i:ℕ) xs=>i<xs.length) ords (regions.reverse.map Prod.snd)):
+    ∃j:Fin Lw.count,(actualExplicitOriginalOrdinalAtJan02 z0 regions j).1=ords:=by
+  obtain ⟨i,hi⟩:=ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelIndexExists
+    (fun t q=>actualOldPricedWordJoin432 t q z0) actualExplicitOrdinalUnitJan02
+    (regions.reverse.map Prod.snd) ords h
+  let j:Fin Lw.count:=Fin.cast (actualExplicitOriginalOrdinalLengthJan02 z0 regions) i
+  exact ⟨j,by simpa [actualExplicitOriginalOrdinalAtJan02,j] using hi⟩
+
 end
 end Step17Source.Occupied.Marked

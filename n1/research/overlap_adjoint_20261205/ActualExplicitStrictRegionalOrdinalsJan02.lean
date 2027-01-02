@@ -109,6 +109,31 @@ theorem ordinalLabelsLength(rs:List (List X))(v:List ℕ×X)
     (hv:v∈ordinalRows join unit rs):v.1.length=rs.length:=
   (ordinalLabelsValid join unit rs v hv).length_eq
 
+/-- Every complete valid ordered region ordinal list is present
+in the original literal product. Thus combining valid local
+region-choice fibers never requires searching outside completions. -/
+theorem ordinalLabelsComplete(rs:List (List X))(ords:List ℕ)
+    (h:List.Forall₂ (fun (i:ℕ) (xs:List X)=>i<xs.length) ords rs):
+    ∃v∈ordinalRows join unit rs,v.1=ords:=by
+  induction h with
+  | nil=>exact ⟨([],unit),by simp [ordinalRows],rfl⟩
+  | @cons i xs is rss hi ht ih=>
+    obtain ⟨v,hv,he⟩:=ih
+    let e:Fin xs.length:=⟨i,hi⟩
+    refine ⟨(i::v.1,join (xs.get e) v.2),?_,by rw [he]⟩
+    simp only [ordinalRows,List.mem_flatMap,List.mem_map]
+    refine ⟨(i,xs.get e),?_,v,hv,rfl⟩
+    unfold entries
+    exact List.mem_ofFn.mpr ⟨e,rfl⟩
+
+theorem ordinalLabelIndexExists(rs:List (List X))(ords:List ℕ)
+    (h:List.Forall₂ (fun (i:ℕ) (xs:List X)=>i<xs.length) ords rs):
+    ∃i:Fin (ordinalRows join unit rs).length,
+      ((ordinalRows join unit rs).get i).1=ords:=by
+  obtain ⟨v,hv,he⟩:=ordinalLabelsComplete join unit rs ords h
+  obtain ⟨i,hi⟩:=List.mem_iff_get.mp hv
+  exact ⟨i,(congrArg Prod.fst hi).trans he⟩
+
 end ActualExplicitStrictRegionalOrdinalsJan02
 #print axioms ActualExplicitStrictRegionalOrdinalsJan02.entriesErase
 #print axioms ActualExplicitStrictRegionalOrdinalsJan02.ordinalErase
@@ -119,3 +144,6 @@ end ActualExplicitStrictRegionalOrdinalsJan02
 
 #print axioms ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelsValid
 #print axioms ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelsLength
+
+#print axioms ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelsComplete
+#print axioms ActualExplicitStrictRegionalOrdinalsJan02.ordinalLabelIndexExists
