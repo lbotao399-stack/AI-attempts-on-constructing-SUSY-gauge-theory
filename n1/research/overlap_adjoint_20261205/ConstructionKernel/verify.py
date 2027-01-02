@@ -17,7 +17,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 PROJECT = HERE.parents[1] / "mass_gap_formal_20261227"
-ENTRY = "Su2Construction.Network"
+ENTRY = "Su2Construction.Schur"
 APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Construction.Hits", "Su2Construction.CollarTerms", "Su2Construction.HaarStatement",
          "Su2Construction.Range", "Su2Construction.LocalStatement",
@@ -206,12 +206,59 @@ APART = ("Su2Construction.Definitions", "Su2Construction.Statement",
          "Su2Network.Bracket",
          "Su2Network.Conjugation",
          "Su2Network.Statement",
-         "Su2Construction.NetworkStatement")
-LOCK = "29f83f53d5cdb9de5c8764a0efaddebefd3f23116b495dac0f93c0c9455bd57e"
-REPLAY = "39a33cb48fefb147050652026c7e395d3d6d688597d4e15ac39d5b60d042682a"
+         "Su2Construction.NetworkStatement",
+         "Su2Construction.Tail",
+         "Su2Construction.CenterLift",
+         "Su2Block.Seam",
+         "Su2Construction.CenterAction",
+         "Su2Construction.CenterSupport",
+         "Su2Construction.CenterSign",
+         "Su2Construction.CenterPositive",
+         "Su2Block.Spin",
+         "Su2Joint.Energy",
+         "Su2Fine.Adjoint",
+         "Su2Fine.Chord",
+         "Su2Fine.Support",
+         "Su2Fine.Square",
+         "Su2Fine.Wilson",
+         "Su2Fine.Transfer",
+         "Su2Schur.Ordered",
+         "Su2Fine.Inverse",
+         "Su2Schur.Auxiliary",
+         "Su2Fine.Coercivity",
+         "Su2Schur.Completing",
+         "Su2Fine.Poincare",
+         "Su2Fine.Pointwise",
+         "Su2Weighted.Binomial",
+         "Su2Weighted.Polar",
+         "Su2Weighted.Lift",
+         "Su2Weighted.WilsonChart",
+         "Su2Weighted.AverageChart",
+         "Su2Weighted.Chart",
+         "Su2Weighted.Majorana",
+         "Su2Schur.Scalar",
+         "Su2Schur.Translation",
+         "Su2Schur.Identity",
+         "Su2Schur.Physical",
+         "Su2Schur.Output",
+         "Su2Network.Sparse",
+         "Su2Schur.Spin",
+         "Su2Schur.Complex",
+         "Su2Schur.Resolvent",
+         "Su2Schur.Route",
+         "Su2Schur.Blocks",
+         "Su2Schur.OpenSeries",
+         "Su2Schur.Anchored",
+         "Su2Schur.Endpoint",
+         "Su2Schur.Transpose",
+         "Su2Schur.Whole",
+         "Su2Schur.Statement",
+         "Su2Construction.SchurStatement")
+LOCK = "07070e401cac1fd56567575a72efd07fdd5627c2a429ded907da50f5aa55cbdc"
+REPLAY = "46f8ddf3d605c1b934717af26a5348bbbdc9c90bf3291afe14602a164c81d7c3"
 MANIFEST = "ec1966ab8f22b56651b761eac18629b7cdea63d1e1976f682c09c43b35d5c936"
-TARGET = "XuGap.Su2Construction.network_construction"
-GOAL = "XuGap.Su2Construction.NetworkConstruction"
+TARGET = "XuGap.Su2Construction.schur_construction"
+GOAL = "XuGap.Su2Construction.SchurConstruction"
 PROHIBITED = re.compile(r"\b(sorry|admit|sorryAx|axiom|unsafe|partial|opaque|native_decide|ofReduceBool|"
                         r"ofReduceNat|reduceBool|reduceNat|extern|implemented_by|initialize|debug|run_tac|"
                         r"run_cmd|run_meta|elab|macro|macro_rules|elab_rules)\b")
@@ -269,7 +316,7 @@ def dependencies(directory, lean):
         require(command(["git", "rev-parse", "HEAD"], pkg) == p["rev"], f"wrong dependency {pkg}")
         lib = (pkg / ".lake/build/lib/lean").resolve()
         if lib.is_dir():
-            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "Su2Spatial", "Su2Mass", "Su2Block", "Su2Iteration", "Su2Joint", "Su2Fine", "Su2Weighted", "Su2Scalar", "Su2Network", "SeaRoots"):
+            for top in ("Su2Construction", "XuGap", "SeaRows", "AffineLinks", "IndexFour", "IndexTransport", "LatticeLinks", "SplitIndex", "WilsonCompare", "Su2Thermal", "Su2Spatial", "Su2Mass", "Su2Block", "Su2Iteration", "Su2Joint", "Su2Fine", "Su2Weighted", "Su2Scalar", "Su2Network", "Su2Schur", "SeaRoots"):
                 require(not (lib / top).exists() and not (lib / (top + ".olean")).exists(),
                         f"project objects in {lib}")
             libs.append(lib)
@@ -319,7 +366,7 @@ def compile_graph(lean, libs, stage, texts, graph, jobs):
                     apart[name] = data
                 order.done(name)
                 count += 1
-                if count % 30 == 0 or name.startswith(("Su2Network.", "Su2Scalar.", "Su2Weighted.", "Su2Fine.", "Su2Joint.", "Su2Iteration.", "Su2Block.", "Su2Mass.", "Su2Spatial.", "Su2Construction.", "Su2Thermal.")):
+                if count % 30 == 0 or name.startswith(("Su2Schur.", "Su2Network.", "Su2Scalar.", "Su2Weighted.", "Su2Fine.", "Su2Joint.", "Su2Iteration.", "Su2Block.", "Su2Mass.", "Su2Spatial.", "Su2Construction.", "Su2Thermal.")):
                     print(f"[{count}/{len(graph)}] {name}", flush=True)
     return apart
 

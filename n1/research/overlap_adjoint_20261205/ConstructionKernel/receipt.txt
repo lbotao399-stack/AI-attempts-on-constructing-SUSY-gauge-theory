@@ -509,3 +509,89 @@ Independent statement compilation agrees byte for byte.
 replay: 797 project modules, 4668 in all; 57035 constants
 replay: the kernel accepts XuGap.Su2Construction.network_construction : XuGap.Su2Construction.NetworkConstruction; axioms #[propext, Classical.choice, Quot.sound]
 PASS 797 project modules, source lock 29f83f53d5cdb9de5c8764a0efaddebefd3f23116b495dac0f93c0c9455bd57e
+
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Continuing the same clean build. Rechecked 797 unchanged sources and object digests.
+[798/828] Su2Schur.Ordered
+[799/828] Su2Schur.Auxiliary
+[800/828] Su2Schur.Completing
+[801/828] Su2Schur.Saturation
+[802/828] Su2Schur.Scalar
+[803/828] Su2Schur.Translation
+[804/828] Su2Schur.Identity
+[805/828] Su2Schur.Kernel
+[806/828] Su2Schur.Gram
+[807/828] Su2Schur.Coefficients
+[808/828] Su2Schur.Finite
+[809/828] Su2Schur.Density
+[810/828] Su2Schur.Physical
+[811/828] Su2Schur.Output
+[812/828] Su2Schur.Uniform
+[813/828] Su2Schur.Spin
+[814/828] Su2Schur.Complex
+[815/828] Su2Schur.Route
+[816/828] Su2Schur.Resolvent
+[817/828] Su2Schur.OpenSeries
+[818/828] Su2Schur.Blocks
+[819/828] Su2Schur.Anchored
+[820/828] Su2Schur.Endpoint
+[821/828] Su2Schur.Transpose
+[822/828] Su2Schur.Ball
+[823/828] Su2Schur.Whole
+[824/828] Su2Schur.Together
+[825/828] Su2Schur.Statement
+[826/828] Su2Schur.Proof
+[827/828] Su2Construction.SchurStatement
+'XuGap.Su2Construction.schur_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+[828/828] Su2Construction.Schur
+Independent Su2Construction.Tail
+Independent Su2Construction.CenterLift
+Independent Su2Block.Seam
+Independent Su2Construction.CenterAction
+Independent Su2Construction.CenterSupport
+Independent Su2Construction.CenterSign
+Independent Su2Construction.CenterPositive
+Independent Su2Block.Spin
+Independent Su2Joint.Energy
+Independent Su2Fine.Adjoint
+Independent Su2Fine.Chord
+Independent Su2Fine.Support
+Independent Su2Fine.Wilson
+Independent Su2Fine.Square
+Independent Su2Fine.Transfer
+Independent Su2Schur.Ordered
+Independent Su2Fine.Inverse
+Independent Su2Schur.Auxiliary
+Independent Su2Fine.Coercivity
+Independent Su2Schur.Completing
+Independent Su2Fine.Poincare
+Independent Su2Fine.Pointwise
+Independent Su2Weighted.Binomial
+Independent Su2Weighted.Polar
+Independent Su2Weighted.Lift
+Independent Su2Weighted.WilsonChart
+Independent Su2Weighted.AverageChart
+Independent Su2Weighted.Chart
+Independent Su2Weighted.Majorana
+Independent Su2Schur.Scalar
+Independent Su2Schur.Translation
+Independent Su2Schur.Identity
+Independent Su2Schur.Physical
+Independent Su2Schur.Output
+Independent Su2Network.Sparse
+Independent Su2Schur.Spin
+Independent Su2Schur.Complex
+Independent Su2Schur.Route
+Independent Su2Schur.Resolvent
+Independent Su2Schur.OpenSeries
+Independent Su2Schur.Blocks
+Independent Su2Schur.Anchored
+Independent Su2Schur.Endpoint
+Independent Su2Schur.Transpose
+Independent Su2Schur.Whole
+Independent Su2Schur.Statement
+Independent Su2Construction.SchurStatement
+Independent statement compilation agrees byte for byte.
+replay: 828 project modules, 4699 in all; 57296 constants
+replay: the kernel accepts XuGap.Su2Construction.schur_construction : XuGap.Su2Construction.SchurConstruction; axioms #[propext, Classical.choice, Quot.sound]
+PASS 828 project modules, source lock 07070e401cac1fd56567575a72efd07fdd5627c2a429ded907da50f5aa55cbdc

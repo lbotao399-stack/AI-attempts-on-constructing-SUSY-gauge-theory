@@ -24,9 +24,10 @@ the [physical first lift](Su2Fine/Statement.lean),
 the [marked locality laws](Su2Weighted/Statement.lean),
 the [finite Pfaffian normalization](Su2Scalar/Statement.lean),
 the [rooted logarithm](Su2Network/Statement.lean),
-the [combined statement](Su2Construction/NetworkStatement.lean), its [joint proof](Su2Construction/Network.lean)
+the [fine integral with sources](Su2Schur/Statement.lean),
+the [combined statement](Su2Construction/SchurStatement.lean), its [joint proof](Su2Construction/Schur.lean)
 and the [clause mapping](scope.tsv) together. The conclusion
-`XuGap.Su2Construction.network_construction : NetworkConstruction` takes no inputs.
+`XuGap.Su2Construction.schur_construction : SchurConstruction` takes no inputs.
 Its original finite part applies at **every** fixed even equal-sided lattice,
 spacing $a>0$, $\beta\geq 0$ and real $m\geq 0$. Its massless and residual
 specializations have exactly the same definitions of the links, slots and sources.
@@ -563,6 +564,69 @@ Its **scalar** error is at most $12V\,r\,\mathtt{relativeCost}(s,M)(t/r)^5$.
 Only the scalar error carries the volume. Holomorphy here concerns the
 lifted fermion matrix, leaving the smooth gauge cutoff outside the series.
 
+### Fine integration with sources
+
+In the [ordered exterior algebra](Su2Schur/Ordered.lean) let $D$ be the
+original Majorana matrix and $J$ the mean of C05. With the same charge
+matrix $C$ as before, the [three coefficients](Su2Schur/Completing.lean)
+of the fine integral use
+
+$$
+A=D+J^{\mathsf T}(3C)J,\qquad
+A^{-1},\qquad A^{-1}J^{\mathsf T}(3C),\qquad
+3C-(3C)JA^{-1}J^{\mathsf T}(3C).
+$$
+
+Only $A$ is inverted. [On the kernel of $D$](Su2Schur/Kernel.lean),
+$J$ maps into the kernel of the last matrix. Its two-sided inverse there
+is $A^{-1}J^{\mathsf T}(3C)$. The
+[ordered integration identity](Su2Schur/Identity.lean) uses the
+top-degree reading to fix the scalar, including its sign. The
+[coarse polynomial](Su2Schur/Output.lean) is tested against every
+retained polynomial on each original Haar fiber. A pair of fine
+insertions contributes the ordered product of the two transported
+rows minus the contraction through $A^{-1}$. The recursion includes
+all higher degrees. It never divides by a coarse vacuum reading.
+
+For each finite family of rows, weight row $i$ by $u_i\ge0$ and each
+coarse generator by $h>0$. After extracting the lifted fine Pfaffian
+and its Gaussian divisor, the [sum of the norms over all subsets](Su2Schur/Uniform.lean)
+of the family is bounded by
+
+$$
+\exp\left[
+(100+10000\sqrt{3}\,h)
+\sum_{\substack{i\\\mathrm{source\ rows}}}u_i\lVert f_i\rVert_2
++6 n^4h^2\,30003\right].
+$$
+
+Here $n$ is the coarse side. On the [entire complex chart](Su2Schur/Whole.lean)
+of C03 the three constants $100$, $10000\sqrt{3}$ and $30003$
+can be replaced by $\sqrt{20000}$, $120000$ and $720003$.
+The coarse density costs volume. The bound for the polynomial of
+insertions alone omits that term.
+
+For [each of the three kernels in both orders](Su2Schur/Transpose.lean),
+the rate $s$ and radius $r$ are those of C03. At degree $k$ take the
+sum of absolute values of the actual ordered link derivatives divided
+by $k!$. The [open walk](Su2Schur/Route.lean) joins both endpoints
+through the link origins with the same unit cost per visited label.
+Holding the first endpoint fixed, sum the second one with weight
+$\exp(s\,\mathtt{route})$. Alternatively, hold one link-generator
+label fixed, sum all lists containing it and sum **both** endpoints
+with weight $\exp(s\,\mathtt{route}/2)$. If the first bound summed
+over all degrees with weights $r^k$ is the [row bound](Su2Schur/Blocks.lean),
+the second costs at most that bound times
+$\mathtt{slotCost}(s/2)$. Both estimates are uniform in volume.
+Starting at any degree $k$ and using $0\le t\le r$ multiplies the
+bound by $(t/r)^k$.
+
+[At a real admitted endpoint](Su2Schur/Together.lean) the product of
+the initial vacuum factor, the exponential of the summed logarithm
+and the reading of this same polynomial equals the original integral.
+The proof controls the first fine integration. Iterated uniform
+estimates on interacting normalized densities remain open.
+
 ## Independent research metric
 
 [The 103 gates](../../overlap_construction_lean_coverage_20261230/GATES.md)
@@ -580,7 +644,7 @@ This diagnostic leaves all scientific assessments and grades unchanged.
 | 20 | All 103 leaves in one unconditional physical theorem with the same history and a fresh kernel replay. No partial award. |
 
 A route alternative fills the common obligation only once. In A05 the direct proof
-settles the choice in clause 1 through clause 2. The 94 covered clause slots include
+settles the choice in clause 1 through clause 2. The 97 covered clause slots include
 that alternative, not a separate proof about the native regulator. A06 proves both
 finite-matrix sufficiency and removal of the auxiliary polynomial.
 A09 has clause components only. Clause 2 already had a component in the
@@ -602,11 +666,11 @@ Their kernel closures have not all been rebuilt here.
 
 $$
 \frac{265}{12}\frac1{10}=\frac{53}{24},\qquad
-\frac{463}{120}+6+8+0=\frac{2143}{120}.
+\frac{475}{120}+\frac{63}{10}+\frac{42}{5}+0=\frac{2239}{120}.
 $$
 
-[Current table](score.tsv) · nineteen gates A01–A08, B01, B04–B06, C01–C03, C05–C06, C08 and C10 of combined weight 20.
-The joint replay covers these nineteen and the stated A09, B03 and B07 components. The full-theory award remains zero.
+[Current table](score.tsv) · twenty gates A01–A08, B01, B04–B06, C01–C06, C08 and C10 of combined weight 21.
+The joint replay covers these twenty and the stated A09, B03 and B07 components. The full-theory award remains zero.
 
 ## Reproduction
 
@@ -622,11 +686,14 @@ python3 -I -B -W error score.py --check
 python3 -I -B -W error tests.py
 ```
 
-[Verification log](receipt.txt). The full command rebuilt 797 project modules
-with `--trust=0` in an empty directory. It rebuilt the local definitions and
-statement separately and matched their objects byte for byte. [Replay](Replay.lean)
+[Verification log](receipt.txt). The first run rebuilt 797 project modules
+at trust level zero in an empty directory. After checking the unchanged
+source and object digests, the extension compiled the 31 additional
+modules at the same trust level. Every newly exposed statement dependency
+was also compiled independently. All independent objects matched byte for
+byte. The command above does a clean rebuild of the whole tree. [Replay](Replay.lean)
 read the objects as data, checked the root type and the use of each supplier, and
-sent 57,035 constants from 4,668 modules through an empty kernel environment.
+sent 57,296 constants from 4,699 modules through an empty kernel environment.
 Only `propext`, `Classical.choice` and `Quot.sound` occurred. This is a second run
 of the Lean kernel, using the method of the [existing verifier](../../gap_of_theory_20261227/Replay.lean).
 It is not a second kernel implementation. The short score command checks the

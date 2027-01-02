@@ -154,9 +154,9 @@ def replay (newConstants : Std.HashMap Name ConstantInfo) (env : Kernel.Environm
 end Lean.KReplay
 open Lean System
 
-def theoremName := `XuGap.Su2Construction.network_construction
-def entry := `Su2Construction.Network
-def statement := `XuGap.Su2Construction.NetworkConstruction
+def theoremName := `XuGap.Su2Construction.schur_construction
+def entry := `Su2Construction.Schur
+def statement := `XuGap.Su2Construction.SchurConstruction
 def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statement,
   `Su2Construction.Hits, `Su2Construction.CollarTerms, `Su2Construction.HaarStatement,
   `Su2Construction.Range, `Su2Construction.LocalStatement,
@@ -345,7 +345,54 @@ def statementModules := [`Su2Construction.Definitions, `Su2Construction.Statemen
   `Su2Network.Bracket,
   `Su2Network.Conjugation,
   `Su2Network.Statement,
-  `Su2Construction.NetworkStatement]
+  `Su2Construction.NetworkStatement,
+  `Su2Construction.Tail,
+  `Su2Construction.CenterLift,
+  `Su2Block.Seam,
+  `Su2Construction.CenterAction,
+  `Su2Construction.CenterSupport,
+  `Su2Construction.CenterSign,
+  `Su2Construction.CenterPositive,
+  `Su2Block.Spin,
+  `Su2Joint.Energy,
+  `Su2Fine.Adjoint,
+  `Su2Fine.Chord,
+  `Su2Fine.Support,
+  `Su2Fine.Square,
+  `Su2Fine.Wilson,
+  `Su2Fine.Transfer,
+  `Su2Schur.Ordered,
+  `Su2Fine.Inverse,
+  `Su2Schur.Auxiliary,
+  `Su2Fine.Coercivity,
+  `Su2Schur.Completing,
+  `Su2Fine.Poincare,
+  `Su2Fine.Pointwise,
+  `Su2Weighted.Binomial,
+  `Su2Weighted.Polar,
+  `Su2Weighted.Lift,
+  `Su2Weighted.WilsonChart,
+  `Su2Weighted.AverageChart,
+  `Su2Weighted.Chart,
+  `Su2Weighted.Majorana,
+  `Su2Schur.Scalar,
+  `Su2Schur.Translation,
+  `Su2Schur.Identity,
+  `Su2Schur.Physical,
+  `Su2Schur.Output,
+  `Su2Network.Sparse,
+  `Su2Schur.Spin,
+  `Su2Schur.Complex,
+  `Su2Schur.Resolvent,
+  `Su2Schur.Route,
+  `Su2Schur.Blocks,
+  `Su2Schur.OpenSeries,
+  `Su2Schur.Anchored,
+  `Su2Schur.Endpoint,
+  `Su2Schur.Transpose,
+  `Su2Schur.Whole,
+  `Su2Schur.Statement,
+  `Su2Construction.SchurStatement]
 def suppliers := [
   (`XuGap.Su2Construction.provePrescription, `Su2Construction.Finite),
   (`XuGap.Su2Construction.proveCompactGauge, `Su2Construction.Finite),
@@ -696,7 +743,43 @@ def suppliers := [
   (`XuGap.Su2Construction.Network.power_series, `Su2Network.Taylor),
   (`XuGap.Su2Construction.Network.logarithm_local, `Su2Network.Trace),
   (`XuGap.Su2Construction.Network.relative_rows, `Su2Network.Variation),
-  (`XuGap.Su2Construction.proveNetworkLaw, `Su2Construction.Network)]
+  (`XuGap.Su2Construction.proveNetworkLaw, `Su2Construction.Network),
+  (`XuGap.Su2Construction.network_construction, `Su2Construction.Network),
+  (`XuGap.Su2Construction.Schur.Budget.tail, `Su2Schur.Anchored),
+  (`XuGap.Su2Construction.Schur.Budget.degree, `Su2Schur.Anchored),
+  (`XuGap.Su2Construction.Schur.chart_bounds, `Su2Schur.Ball),
+  (`XuGap.Su2Construction.Schur.physical_blocks, `Su2Schur.Blocks),
+  (`XuGap.Su2Construction.Schur.full_source, `Su2Schur.Identity),
+  (`XuGap.Su2Construction.Schur.source_pair, `Su2Schur.Identity),
+  (`XuGap.Su2Construction.Schur.forward, `Su2Schur.Kernel),
+  (`XuGap.Su2Construction.Schur.backward, `Su2Schur.Kernel),
+  (`XuGap.Su2Construction.Schur.fine_integration, `Su2Schur.Output),
+  (`XuGap.Su2Construction.Schur.pointwise_image, `Su2Schur.Output),
+  (`XuGap.Su2Construction.Schur.fiber_image, `Su2Schur.Output),
+  (`XuGap.Su2Construction.Schur.recover_word, `Su2Schur.Output),
+  (`XuGap.Su2Construction.Schur.augmented_physical, `Su2Schur.Physical),
+  (`XuGap.Su2Construction.Schur.physical_unit, `Su2Schur.Physical),
+  (`XuGap.Su2Construction.Schur.response_physical, `Su2Schur.Physical),
+  (`XuGap.Su2Construction.Schur.reduced_physical, `Su2Schur.Physical),
+  (`XuGap.Su2Construction.Schur.response_bound, `Su2Schur.Physical),
+  (`XuGap.Su2Construction.Schur.reduced_bound, `Su2Schur.Physical),
+  (`XuGap.Su2Construction.Schur.proveGrassmannLaw, `Su2Schur.Proof),
+  (`XuGap.Su2Construction.Schur.proveModeLaw, `Su2Schur.Proof),
+  (`XuGap.Su2Construction.Schur.proveCoefficientLaw, `Su2Schur.Proof),
+  (`XuGap.Su2Construction.Schur.proveKernelLaw, `Su2Schur.Proof),
+  (`XuGap.Su2Construction.Schur.proveOutputChartLaw, `Su2Schur.Proof),
+  (`XuGap.Su2Construction.Schur.route_realized, `Su2Schur.Route),
+  (`XuGap.Su2Construction.Schur.route_lower, `Su2Schur.Route),
+  (`XuGap.Su2Construction.Schur.common_radius, `Su2Schur.Together),
+  (`XuGap.Su2Construction.Schur.simultaneous, `Su2Schur.Together),
+  (`XuGap.Su2Construction.Schur.transposed_blocks, `Su2Schur.Transpose),
+  (`XuGap.Su2Construction.Schur.word_bound, `Su2Schur.Uniform),
+  (`XuGap.Su2Construction.Schur.left_tags, `Su2Schur.Uniform),
+  (`XuGap.Su2Construction.Schur.all_coefficients, `Su2Schur.Uniform),
+  (`XuGap.Su2Construction.Schur.nullity, `Su2Schur.Uniform),
+  (`XuGap.Su2Construction.Schur.image_actual, `Su2Schur.Whole),
+  (`XuGap.Su2Construction.Schur.chart_coefficients, `Su2Schur.Whole),
+  (`XuGap.Su2Construction.proveSchurLaw, `Su2Construction.Schur)]
 def allowed := [``propext, ``Classical.choice, ``Quot.sound]
 def coreTops := [`Init, `Std, `Lean]
 def libraryTops := [`Mathlib, `Batteries, `Aesop, `Qq, `ProofWidgets, `ImportGraph, `LeanSearchClient, `Plausible, `Cli]
@@ -777,10 +860,10 @@ def main (args : List String) : IO UInt32 := do
   -- The original regulator and the other upstream modules are hash-pinned.
   for (n, _) in (← closure s.info [statement]).toList do
     let some m := s.origin[n]? | refuse s!"no origin of {n}"
-    if (m.getRoot == `Su2Network || m.getRoot == `Su2Scalar || m.getRoot == `Su2Weighted || m.getRoot == `Su2Fine || m.getRoot == `Su2Joint || m.getRoot == `Su2Iteration || m.getRoot == `Su2Block || m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
+    if (m.getRoot == `Su2Schur || m.getRoot == `Su2Network || m.getRoot == `Su2Scalar || m.getRoot == `Su2Weighted || m.getRoot == `Su2Fine || m.getRoot == `Su2Joint || m.getRoot == `Su2Iteration || m.getRoot == `Su2Block || m.getRoot == `Su2Mass || m.getRoot == `Su2Spatial || m.getRoot == `Su2Construction || m.getRoot == `Su2Thermal) && !statementModules.contains m then
       refuse s!"statement depends on proof module {m} through {n}"
   let some root := s.info[statement]? | refuse "no statement"
-  unless s.origin[statement]? == some `Su2Construction.NetworkStatement &&
+  unless s.origin[statement]? == some `Su2Construction.SchurStatement &&
       (root matches .defnInfo _) && root.levelParams.isEmpty && root.type == mkSort .zero do
     refuse s!"bad statement {statement}"
   unless s.origin[theoremName]? == some entry do refuse "wrong theorem module"
