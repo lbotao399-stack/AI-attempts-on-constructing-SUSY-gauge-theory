@@ -35,6 +35,8 @@ import ActualCorrectedRegionPrioritySourceJan02
 import ActualCorrectedFiniteRegionWordsJan02
 import ActualCorrectedRegionWordPriceJan02
 import ActualExplicitOriginalRegionOrdinalJan02
+import ActualExplicitPickedRegionReadBridgeJan02
+import ActualExplicitGlobalMatchingFromFibersJan02
 import ActualRatioPhysicalColorSaturationJan02
 import ActualOrdinaryMeanDetColorJan02
 import ActualFreshCShortPhysicalSelectorJan02
@@ -47,6 +49,9 @@ import ActualCorrectedShortAffineTouchingRowsJan02
 import ActualCorrectedCurrentDirectRowsJan02
 import ActualCorrectedCurrentNonratioJan02
 import ActualCorrectedDefaultRareArgsJan02
+import ActualCorrectedOriginalGaugeScheduleJan02
+import ActualCorrectedVariableGaugeScheduleJan02
+import ActualCorrectedScheduledPhysicalMetricJan02
 import ActualOriginalRHSBranchTableWithMarginJan02
 import ActualCorrectedRegionalClosedScalarJan02
 import ActualCorrectedFixedSymmetricRegionJan02
@@ -1014,8 +1019,8 @@ local notation "comparisonRead"=>fun (j:Fin Lw.count)(r:Region)=>
 physical admissibility receipt. bs captures numbered old
 basis owner, not by itself all original site-tensor geometry.
 This branch admission must come from that original source. -/
-variable (admitted:Finset Mark→List(Finset Mark×Finset Mark)→Fin Lw.count→
-  ∀a b:Bs,ActualOldLaterInheritedWickAssignment432 W0 a b→List(Bs×Bs)→Prop)
+variable (admitted:Finset Mark→List (Finset Mark×Finset Mark)→Fin Lw.count→
+  ∀a b:Bs,ActualOldLaterInheritedWickAssignment432 W0 a b→List (Bs×Bs)→Prop)
 
 /-- The same actual emitted prior evaluated on current raw U.
 Every complete provenance term uses its registered physical
@@ -1024,7 +1029,7 @@ Rare representative division-free splitting must be supplied
 by the actual chosen role identity, not a unconditional
 extra factor multiplying an already-split companion. -/
 variable (baseRecipe:∀j:Fin Lw.count,∀a b:Bs,ActualOldLaterInheritedWickAssignment432 W0 a b→
-  List(Bs×Bs)→ActualExplicitPriorGuardRecipeJan02 (N:=N) (K:=K) (fun e:E=>mult (.inl e)))
+  List (Bs×Bs)→ActualExplicitPriorGuardRecipeJan02 (N:=N) (K:=K) (fun e:E=>mult (.inl e)))
 /-- The actual whole-site tensor source supplies this stencil
 before spin/color resolutions. Same geometric tensor term and
 all its resolutions share the actual test record and selected
@@ -1032,11 +1037,11 @@ variant. A canonical bs alone is insufficient. The original
 short rectangle, full path/flag/argument lists, and true
 11r frozen owner receipt remain part of that source registration. -/
 variable (remoteRoster:∀j:Fin Lw.count,∀a b:Bs,
-  ActualOldLaterInheritedWickAssignment432 W0 a b→List(Bs×Bs)→
+  ActualOldLaterInheritedWickAssignment432 W0 a b→List (Bs×Bs)→
   ActualOldWholeSiteRemoteRead432 (N:=N)(M:=M) (fun e:E=>mult (.inl e)))
 variable (chooseCompanion:∀j:Fin Lw.count,∀a b:Bs,
-  ActualOldLaterInheritedWickAssignment432 W0 a b→List(Bs×Bs)→Copy→Bool)
-variable (priorFullRaw:∀j:Fin Lw.count,∀a b:Bs,ActualOldLaterInheritedWickAssignment432 W0 a b→List(Bs×Bs)→Copy→Finset (Link N.val))
+  ActualOldLaterInheritedWickAssignment432 W0 a b→List (Bs×Bs)→Copy→Bool)
+variable (priorFullRaw:∀j:Fin Lw.count,∀a b:Bs,ActualOldLaterInheritedWickAssignment432 W0 a b→List (Bs×Bs)→Copy→Finset (Link N.val))
 local notation "bindK" R=>({R with KSupport:=KPacking.original,
     KFlags:=KPacking.flags,KFlagsSub:=KPacking.flagsSub}:ActualExplicitPriorGuardRecipeJan02
       (N:=N)(K:=K)(fun e:E=>mult (.inl e)))
@@ -1062,7 +1067,7 @@ actual selected target keys receive branch-specific PG. Other
 components keep their genuine global baseline, not arbitrary PG. -/
 def actualOldRHSInheritedSymCompleteScl432
     (j:Fin Lw.count)(a b:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 a b)
-    (bs:List(Bs×Bs))(k:Key):Packet:=by
+    (bs:List (Bs×Bs))(k:Key):Packet:=by
   classical
   let P:=Recipe j a b d bs
   let complete:=fun (es:Finset (Link N.val)) (rs:Finset (Link N.val))=>
@@ -1085,7 +1090,7 @@ def actualOldRHSInheritedSymCompleteScl432
 ordinary pregraph dependency support for its own numbered E.
 It is not a final fixed-output flag halo or synthetic raw link. -/
 def actualOldRHSSymCompleteSclPriorSupport432(j:Fin Lw.count)(a b:Bs)
-    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List(Bs×Bs))(k:Key):
+    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List (Bs×Bs))(k:Key):
     Finset (NativeSite M.val):=
   if k∈c.val then match actualOldComponentInheritedRole432 Dn.shape SLn.shape mult Bset Kset O k with
     | some (.inl e)=>explicitWholeSiteCompleteRemoteSupportJan02 (fun e:E=>mult (.inl e)) C.gaugeStep.L r Tree
@@ -1674,7 +1679,7 @@ structure ActualExplicitELocalGeometryJan02 where
 -- fixed numerical hull constant chosen before L. The actual
 -- physical source must supply dMf of the complete original X.
 variable (CE:ℝ)
-variable (globalELocalGeometry:(k:Key)→IndependentSource k→List(ℕ×Bs×Finset Mark)→List Read→
+variable (globalELocalGeometry:(k:Key)→IndependentSource k→List (ℕ×Bs×Finset Mark)→List Read→
   List (ActualExplicitAbsoluteSlotLabelJan02 (actualOldResolvedOpen432 N M WMaster).bank
     (actualOldResolvedPair432 N M WMaster).bank)→ActualExplicitELocalGeometryJan02)
 -- Exact original prior lifted source geometry/length supplier
@@ -1720,8 +1725,8 @@ dependent assignment, exact original registered owner and
 actual ordered own path reads. Eligibility is supplied only
 after the complete native raw input list has been constructed. -/
 def actualExplicitMasterDecodedGeometryJan02(l:PhysicalSource)(I:Finset Mark)
-    (cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)
-    (a b:Bs)(d:GlobalAssign a b)(bs:List(Bs×Bs)):
+    (cs:List (Finset Mark×Finset Mark))(j:Fin LwM.count)
+    (a b:Bs)(d:GlobalAssign a b)(bs:List (Bs×Bs)):
     Option (ActualExplicitWholeSiteAdmissionPacketJan02 (Owner:=Key)
       (actualOldLaterInheritedThreeListKey432 a b)
       (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
@@ -1783,7 +1788,46 @@ variable (globalPerKeyGuardLegal:(k:Key)→IndependentSource k→List Read→
 -- actual decoded geometric packet as P.other. Do not introduce a
 -- second arbitrary coordinate-indexed globalOther callback.
 -- Its proof still has to come from the original source producer.
+-- The direct fresh stage must be the original scheduled
+-- gauge row before any fit, not an arbitrary legacy carrier
+-- satisfying only adjacent rowChain. The original variable schedule
+-- fixes D once and chooses the nondecreasing powers-three L(J).
+-- The local finite adapter uses Jmax=Jincoming but does not constrain
+-- earlier L, and must carry the true current incoming J.
+variable {Jincoming:ℕ}{κmin δfine Kt:ℝ}{extraSchedule:ℕ→ℕ}
+variable (variableGaugePlan:ActualCorrectedVariableGaugePlanJan02 κmin δfine Kt extraSchedule)
+variable (hOdd:variableGaugePlan.ratio Jincoming % 2=1)
+variable (hL:3≤variableGaugePlan.ratio Jincoming)
+local notation "gaugePlan"=>variableGaugePlan.local Jincoming hOdd hL
+variable (gaugePlanReceipt:ActualCorrectedScheduledCarrierReceiptJan02 gaugePlan S)
+variable (hIncoming:gaugePlanReceipt.J=Jincoming)
+local notation "actualGaugeScheduleLegal"=>
+  gaugePlanReceipt.J=Jincoming ∧
+  ActualHistUniformAdmission432 gaugePlanReceipt.J C.gaugeHs∧
+  C.gaugeStep.L=gaugePlan.L∧
+  C.row=actualOldNativeC3CompleteScheduledRow432
+    gaugePlanReceipt.J C.gaugeStep.J κmin gaugePlan.D
+theorem actualExplicitMasterGaugeScheduleLegalJan02:actualGaugeScheduleLegal:=
+  ⟨hIncoming,gaugePlanReceipt.hAdmission,gaugePlanReceipt.hStepL,gaugePlanReceipt.hRow⟩
+
+variable (hκmin:0<κmin)
+/-- Actual scheduled finite-mesh physical row identity and
+before-L strict fine-plaquette price, on exactly C.row and
+its actual history. The old arbitrary metric cannot be
+substituted for the scheduled same-chain source. -/
+def actualExplicitMasterScheduledMNGramJan02:=
+  actualCorrectedScheduledPhysicalMNGramJan02 gaugePlan S gaugePlanReceipt hκmin
+def actualExplicitMasterScheduledFiveRowCapJan02:=
+  actualCorrectedScheduledFiveRowCapJan02 gaugePlan S gaugePlanReceipt hκmin
+theorem actualExplicitMasterScheduledFinePlateauJan02:
+    actualCorrectedBeforeLFinePlateauCapJan02 gaugePlanReceipt.J C.gaugeStep.J κmin gaugePlan.D * Kt /
+      (C.gaugeStep.L:ℝ)^2 < δfine/8:=by
+  rw [gaugePlanReceipt.hStepL]
+  exact gaugePlan.hFinePlateau gaugePlanReceipt.J C.gaugeStep.J
+    gaugePlanReceipt.J_le gaugePlanReceipt.hJK
+
 local notation "actualStageLegality"=>
+  actualGaugeScheduleLegal ∧ 0<κmin ∧
   ratioSelected⊆ratioKeep ∧
   (∀q:O,match globalTicket.val q with
     | .determinant p=>p.val∈detMasterKeep
@@ -1816,8 +1860,8 @@ immutable emitter's read list, not other component metadata. True
 indicator plaquette inputs and complete geometric leg path reads
 are decoded before CompleteRemote/active-protector choices. -/
 def actualExplicitGlobalPriorFullRawJan02(l:PhysicalSource)
-    (I:Finset Mark)(cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)
-    (a b:Bs)(d:GlobalAssign a b)(bs:List(Bs×Bs))(e:Copy):Finset (Link N.val):=by
+    (I:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin LwM.count)
+    (a b:Bs)(d:GlobalAssign a b)(bs:List (Bs×Bs))(e:Copy):Finset (Link N.val):=by
   classical
   exact (globalOrder.toFinset.filter (fun k=>actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e))).biUnion
     (actualExplicitPriorOwnerFullRawJan02 RF C.forest (MasterPriorArguments cs bs)
@@ -1837,8 +1881,8 @@ local notation "MasterOrbitGeometryReads" l I cs j a b d bs=>fun k:Key=>
     (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads d P k).toList
 
 def actualExplicitGlobalPriorOrbitFullRawJan02(l:PhysicalSource)
-    (I:Finset Mark)(cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)
-    (a b:Bs)(d:GlobalAssign a b)(bs:List(Bs×Bs))(e:Copy):Finset (Link N.val):=by
+    (I:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin LwM.count)
+    (a b:Bs)(d:GlobalAssign a b)(bs:List (Bs×Bs))(e:Copy):Finset (Link N.val):=by
   classical
   exact (globalOrder.toFinset.filter (fun k=>actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inl e))).biUnion
     (actualExplicitPriorOwnerFullRawJan02 RF C.forest (MasterPriorArguments cs bs)
@@ -1850,7 +1894,7 @@ local notation "OrbitFullRaw" l I cs j a b d bs=>actualExplicitGlobalPriorOrbitF
 /-- Original complete numbered first records at this key,
 before the whole-site coefficient or numerical zero test. -/
 def actualExplicitMasterPriorFirstRecordsJan02
-    (cs:List(Finset Mark×Finset Mark))(bs:List(Bs×Bs))(k:Key):List(ℕ×Bs×Finset Mark):=by
+    (cs:List (Finset Mark×Finset Mark))(bs:List (Bs×Bs))(k:Key):List (ℕ×Bs×Finset Mark):=by
   classical
   exact if hc:cs.length=GlobalRoles.length then
     if hb:bs.length=GlobalRoles.length then
@@ -1862,7 +1906,7 @@ def actualExplicitMasterPriorFirstRecordsJan02
   else []
 
 def actualExplicitMasterOwnedAbsoluteLabelsJan02(j:Fin LwM.count)(a b:Bs)
-    (d:GlobalAssign a b)(bs:List(Bs×Bs))(k:Key):
+    (d:GlobalAssign a b)(bs:List (Bs×Bs))(k:Key):
     List (ActualExplicitAbsoluteSlotLabelJan02 (actualOldResolvedOpen432 N M WMaster).bank
       (actualOldResolvedPair432 N M WMaster).bank):=by
   classical
@@ -1889,8 +1933,8 @@ local notation "EownerKeys" e=>globalOrder.toFinset.filter (fun k=>
 read list, original immutable support including flag sites,
 and actual intrinsic old source, never outside numerical data. -/
 def actualExplicitMasterKFullRawJan02(l:PhysicalSource)(I:Finset Mark)
-    (cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)(a b:Bs)(d:GlobalAssign a b)
-    (bs:List(Bs×Bs))(q:K):Finset (Link N.val):=by
+    (cs:List (Finset Mark×Finset Mark))(j:Fin LwM.count)(a b:Bs)(d:GlobalAssign a b)
+    (bs:List (Bs×Bs))(q:K):Finset (Link N.val):=by
   classical
   exact (globalOrder.toFinset.filter (fun k=>
     actualOldComponentInheritedRole432 DMn.shape SLMn.shape mult Bset Kset O k=some (.inr (.inr q)))).biUnion
@@ -1899,8 +1943,8 @@ def actualExplicitMasterKFullRawJan02(l:PhysicalSource)(I:Finset Mark)
         (intrinsicAt l))
 
 def actualExplicitMasterPriorRecipeJan02(l:PhysicalSource)(I:Finset Mark)
-    (cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)(a b:Bs)(d:GlobalAssign a b)
-    (bs:List(Bs×Bs)):GlobalRecipe:=
+    (cs:List (Finset Mark×Finset Mark))(j:Fin LwM.count)(a b:Bs)(d:GlobalAssign a b)
+    (bs:List (Bs×Bs)):GlobalRecipe:=
   {ESupport:=originalESupport l,Ehard:=fun _=>∅,Eint:=fun _=>∅,
     remote:=fun _=>false,variant:=fun _=>.raw,
     valid:=by intro e;simp [actualOldOccupiedEVariantValid432],
@@ -1915,8 +1959,8 @@ source. Decode original raw, held and repair/ξ dependencies
 before the 600r enlargement, with no later seed halo fed
 recursively back as a numerical argument. -/
 def actualExplicitMasterEProjectedStencilJan02(l:PhysicalSource)(I:Finset Mark)
-    (cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)(a b:Bs)(d:GlobalAssign a b)
-    (bs:List(Bs×Bs))(k:Key):Finset (NativeSite M.val):=
+    (cs:List (Finset Mark×Finset Mark))(j:Fin LwM.count)(a b:Bs)(d:GlobalAssign a b)
+    (bs:List (Bs×Bs))(k:Key):Finset (NativeSite M.val):=
   let rs:=MasterGeometryReads l I cs j a b d bs k
   let rr:=actualOldRHSCompleteFineRawRead432 RF C.forest rs (globalIntrinsicURaw k (l k))
   let cr:=actualOldRHSCompleteCoarseRawRead432 RC C.gaugeStep.L rs ∅
@@ -1933,8 +1977,8 @@ geometry and its actual complete U inputs. Structural short
 comes from the actual original lifted-length cutoff, not an
 additional Boolean callback or coordinate-test survivor. -/
 def actualExplicitMasterPriorRemoteJan02(l:PhysicalSource)(I:Finset Mark)
-    (cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)(a b:Bs)(d:GlobalAssign a b)
-    (bs:List(Bs×Bs)):ActualOldWholeSiteRemoteRead432 (N:=N)(M:=M) (fun e:E=>mult (.inl e)) where
+    (cs:List (Finset Mark×Finset Mark))(j:Fin LwM.count)(a b:Bs)(d:GlobalAssign a b)
+    (bs:List (Bs×Bs)):ActualOldWholeSiteRemoteRead432 (N:=N)(M:=M) (fun e:E=>mult (.inl e)) where
   stencil e:=(EownerKeys e).biUnion (fun k=>(ELocal l I cs j a b d bs k).extraStencil∪
     actualExplicitMasterEProjectedStencilJan02 l I cs j a b d bs k)
     ∪ ((originalESupport l e).image (nativeCenteredParent (m:=M.val) C.gaugeStep.L))
@@ -1954,8 +1998,8 @@ region must hold on this exact list; no previous chosen
 representative order is identified with this fresh one.
 Both actual first mark subset and chosen basis enter FullRaw. -/
 def actualExplicitMasterCompanionArgsJan02(l:PhysicalSource)(I:Finset Mark)
-    (cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)(a b:Bs)(d:GlobalAssign a b)
-    (bs:List(Bs×Bs))(e:Copy):List (Link N.val):=
+    (cs:List (Finset Mark×Finset Mark))(j:Fin LwM.count)(a b:Bs)(d:GlobalAssign a b)
+    (bs:List (Bs×Bs))(e:Copy):List (Link N.val):=
   ((globalFullRaw l I cs j a b d bs e).filter
     (fun e=>actualActiveLink sites C.gaugeStep.L r Tree e=true)).toList
 local notation "globalCompanionArgs"=>actualExplicitMasterCompanionArgsJan02
@@ -1971,8 +2015,8 @@ local notation "remoteComplete" l I cs j a b d bs e=>
 raw coarse clearance on its actual H600 query, not a new
 bad-flag assumption on repaired W or an arbitrary completion. -/
 theorem actualExplicitMasterRemoteCoarseClearanceJan02(l:PhysicalSource)
-    (I:Finset Mark)(cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)
-    (a b:Bs)(d:GlobalAssign a b)(bs:List(Bs×Bs))(e:Copy)
+    (I:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin LwM.count)
+    (a b:Bs)(d:GlobalAssign a b)(bs:List (Bs×Bs))(e:Copy)
     (hBad:BadSelected=actualExplicitMasterRawBadSitesJan02)
     (hSites:∀s0:Seed,sites s0=seedSitesActual (seedIso s0))
     (hr:remoteComplete l I cs j a b d bs e=true)
@@ -1989,14 +2033,14 @@ branch. Each remote E has principal or one actual list-position
 companion representative; nonremote sole raw. Default directly
 Fin list.length. No unused roles or extra source geometry choices. -/
 def actualExplicitGlobalRareSelectionsJan02(l:PhysicalSource)
-    (I:Finset Mark)(cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)
-    (a b:Bs)(d:GlobalAssign a b)(bs:List(Bs×Bs)):Type:=
+    (I:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin LwM.count)
+    (a b:Bs)(d:GlobalAssign a b)(bs:List (Bs×Bs)):Type:=
   (∀e:GlobalE,ActualExplicitEAlternativeJan02 (remoteComplete l I cs j a b d bs e.val)
     (globalCompanionArgs l I cs j a b d bs e.val).length) ×
   (∀q:GlobalRareDefault,Fin (globalDefaultArgs q).length)
 local instance actualExplicitGlobalRareSelectionsFiniteJan02(l:PhysicalSource)
-    (I:Finset Mark)(cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)
-    (a b:Bs)(d:GlobalAssign a b)(bs:List(Bs×Bs)):
+    (I:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin LwM.count)
+    (a b:Bs)(d:GlobalAssign a b)(bs:List (Bs×Bs)):
     Fintype (actualExplicitGlobalRareSelectionsJan02 l I cs j a b d bs):=by
   unfold actualExplicitGlobalRareSelectionsJan02
   infer_instance
@@ -2010,8 +2054,8 @@ local notation "WholeRecipe" l I cs j a b d bs choices=>explicitWholeSiteRecipeJ
   (fun e:E=>mult (.inl e)) (bindK (globalRecipe l I cs j a b d bs)) C.gaugeStep.L sites r Tree
   (globalRemote l I cs j a b d bs) (globalCompanion l I cs j a b d bs choices) (globalFullRaw l I cs j a b d bs)
 def actualExplicitGlobalGuardTraceJan02(l:PhysicalSource)(I:Finset Mark)
-    (cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)
-    (a b:Bs)(d:GlobalAssign a b)(bs:List(Bs×Bs))
+    (cs:List (Finset Mark×Finset Mark))(j:Fin LwM.count)
+    (a b:Bs)(d:GlobalAssign a b)(bs:List (Bs×Bs))
     (choices:actualExplicitGlobalRareSelectionsJan02 l I cs j a b d bs)(k:Key):
     ActualExplicitLocalGuardTraceJan02 (Site N.val) (Link N.val):=
   let P:=WholeRecipe l I cs j a b d bs choices
@@ -2091,8 +2135,8 @@ local notation "MasterComparisonRead"=>fun (j:Fin LwM.count)(r:Region)=>
   actualOldSelectedComparisonRegionReads432 () regionsM j r ()
 
 def actualExplicitTrueGlobalMasterRecordJan02 (l:PhysicalSource)
-    (I:Finset Mark)(cs:List(Finset Mark×Finset Mark))(j:Fin LwM.count)
-    (a b:Bs)(d:GlobalAssign a b)(bs:List(Bs×Bs))
+    (I:Finset Mark)(cs:List (Finset Mark×Finset Mark))(j:Fin LwM.count)
+    (a b:Bs)(d:GlobalAssign a b)(bs:List (Bs×Bs))
     (choices:actualExplicitGlobalRareSelectionsJan02 l I cs j a b d bs):=
   actualExplicitCompleteGlobalBranchJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
     masterRead0 globalOrder WMaster () regionsM globalRegionKey MasterMandatory MasterOptional
@@ -2147,7 +2191,7 @@ def actualExplicitGlobalOwnerTraceJan02(p:GB)(k:Key):Trace:=by
   let choices:=p.2
   let prior:=actualExplicitMasterPriorFirstRecordsJan02 cs bs k
   let ords:=(actualExplicitOriginalOrdinalAtJan02 () regionsM j).1
-  let regions:List(ℕ×ℕ):=(List.finRange regionsM.reverse.length).filterMap (fun i=>
+  let regions:List (ℕ×ℕ):=(List.finRange regionsM.reverse.length).filterMap (fun i=>
     if globalRegionKey (regionsM.reverse.get i).1=k then
       (ords[i.val]?).map (fun n=>(i.val,n)) else none)
   let assignment:=actualExplicitMasterOwnedAbsoluteLabelsJan02 j a b d bs k
@@ -3176,7 +3220,7 @@ indices rather than inventing a word choice. -/
 def actualExplicitMasterLocalRegionTraceJan02(anchor:Key)(σ:Signature)(p:GB):List (ℕ×ℕ):=
   ((MasterProjection p σ).flatMap (fun t=>t.source.regions)).mergeSort (fun a b=>a.1≤b.1)
 def actualExplicitMasterLocalRegionRowsJan02(anchor:Key)(σ:Signature)(p:GB):Option
-    (List(List(ActualOldPricedNumberedWord432 (Slot N.val) Read Unit))):=
+    (List (List (ActualOldPricedNumberedWord432 (Slot N.val) Read Unit))):=
   (((actualExplicitMasterLocalRegionTraceJan02 anchor σ p).mapM (fun t=>do
       let r←regionsM.reverse[t.1]?
       let w←r.2[t.2]?
@@ -3189,7 +3233,7 @@ NOT the uniform path/analytic price of a physical branch.
 True physical price must be attached separately before bounds. -/
 def actualExplicitMasterLocalPointRegionRowsJan02(anchor:Key)(σ:Signature)(p:GB)
     (z:(Aσ anchor σ).used→ℝ):Option
-    (List(List(ActualOldPricedNumberedWord432 (Slot N.val) Read Unit))):=
+    (List (List (ActualOldPricedNumberedWord432 (Slot N.val) Read Unit))):=
   (((actualExplicitMasterLocalRegionTraceJan02 anchor σ p).mapM (fun t=>do
       let j←(List.finRange q).reverse[t.1]?
       if h:t.2<(regionSelections j).choices.length then
@@ -3680,6 +3724,66 @@ theorem actualExplicitMasterGeometryReadsFromTraceJan02(p:GB)(hp:(GlobalTable p)
     · exact False.elim hp
   exact actualExplicitMasterGeometryReadsOfValidJan02 p hv hm k
 
+/-- Full actual original selected reads at the owner, from
+the absolute local assignment (including send-target token
+and open-target coarse site). The input-site incidence is
+a separate literal original list; both preserve order. -/
+def actualExplicitMasterTraceOwnedReadsJan02(v:Trace):List Read:=
+  v.assignment.flatMap (actualExplicitAbsoluteOwnerFullReadsJan02
+    (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
+    (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads
+    actualOldPhysicalInputSiteRead432 actualOldPhysicalOutputSiteRead432)
+def actualExplicitMasterTraceInputSitesJan02(v:Trace):List Read:=
+  v.assignment.flatMap (actualExplicitAbsoluteSlotSitesJan02
+    (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank)
+
+theorem actualExplicitMasterTraceOwnedReadsOfValidJan02(p:GB)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)(k:Key):
+    actualOldOwnedDecorationReads432 (gkey p)
+      (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
+      (actualOldResolvedOpen432 N M WMaster).reads (actualOldResolvedPair432 N M WMaster).reads
+      actualOldPhysicalInputSiteRead432 actualOldPhysicalOutputSiteRead432
+      (actualExplicitMasterSlotOwnOfValidJan02 p hv) (gd p) k=
+      actualExplicitMasterTraceOwnedReadsJan02 (actualExplicitGlobalOwnerTraceJan02 p k):=by
+  unfold actualOldOwnedDecorationReads432 actualExplicitMasterTraceOwnedReadsJan02
+  rw [actualExplicitMasterTraceAssignmentsOfValidJan02 p hv k,List.flatMap_map]
+  simp_rw [actualExplicitAbsoluteOwnerFullReads_eqJan02]
+  simp [actualExplicitMasterSlotOwnOfValidJan02]
+
+theorem actualExplicitMasterTraceInputSitesOfValidJan02(p:GB)
+    (hv:actualOldValidBasisProvenance432 (ga p) (gbs p)∧(gbs p).length=GlobalRoles.length∧
+      (gcs p).length=GlobalRoles.length∧(gc p)⊆(gword p).value.raw.toFinset)(k:Key):
+    actualExplicitInputOwnerSiteReadsJan02 (gkey p)
+      (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
+      (actualExplicitMasterSlotOwnOfValidJan02 p hv) (gd p) k=
+      actualExplicitMasterTraceInputSitesJan02 (actualExplicitGlobalOwnerTraceJan02 p k):=by
+  unfold actualExplicitInputOwnerSiteReadsJan02 actualExplicitMasterTraceInputSitesJan02
+  rw [actualExplicitMasterTraceAssignmentsOfValidJan02 p hv k,List.flatMap_map]
+  simp_rw [actualExplicitAbsoluteSlotSites_eqJan02]
+  simp [actualExplicitMasterSlotOwnOfValidJan02]
+
+/-- Actual original region name and word at the stored bounded
+reverse ordinal. This exact list decodes every chosen local
+word including empty words; it is not an all-possible list. -/
+def actualExplicitMasterTraceRegionWordJan02(t:ℕ×ℕ):Option
+    (Region×ActualOldPricedNumberedWord432 (Slot N.val) Read Unit):=do
+  let row←regionsM.reverse[t.1]?
+  let word←row.2[t.2]?
+  pure (row.1,word)
+
+/-- Original base comparison read order is chronological
+(the original region loop); each selected raw word is the
+actual chosen occurrence. The raw sign-incidence order is
+the original reversed full Duhamel product. -/
+def actualExplicitMasterTraceComparisonReadsJan02(t:Trace):List Read:=
+  (t.regions.reverse.filterMap actualExplicitMasterTraceRegionWordJan02).flatMap
+    (fun p=>(p.2.word ()).reads)
+def actualExplicitMasterTraceComparisonRawReadsJan02(t:Trace):List Read:=
+  (t.regions.filterMap actualExplicitMasterTraceRegionWordJan02).flatMap
+    (fun p=>p.2.raw.map (fun a=>ActualOldPhysicalRead432.fineSite
+      (actualOldComparisonUnderlyingCoord432 a).1))
+
 /-- Therefore per-key original source and guard legality in
 the fresh direct compiler is a true function of its retained
 local source/guard trace on the fixed original stage. This
@@ -3987,9 +4091,9 @@ def actualExplicitMasterAssembleSourceJan02:PhysicalSource:=fun k=>
 def actualExplicitMasterAssembleFirstJan02(i:Fin GlobalRoles.length):Bs×Finset Mark:=
   Classical.choose (X.firstExists i)
 local notation "firsts"=>actualExplicitMasterAssembleFirstJan02 t X
-def actualExplicitMasterAssembleBasisChainJan02:List(Bs×Bs):=
+def actualExplicitMasterAssembleBasisChainJan02:List (Bs×Bs):=
   ActualExplicitProvenanceChainFiberJan02.fromFirst (List.ofFn (fun i=>(firsts i).1))
-def actualExplicitMasterAssembleMarkChainJan02:List(Finset Mark×Finset Mark):=
+def actualExplicitMasterAssembleMarkChainJan02:List (Finset Mark×Finset Mark):=
   ActualExplicitProvenanceChainFiberJan02.fromFirst (List.ofFn (fun i=>(firsts i).2))
 def actualExplicitMasterAssembleRegionOrdinalJan02(i:Fin Rcount):ℕ:=
   Classical.choose (X.regionExists i)
@@ -4146,7 +4250,14 @@ are not declared automatic for independent local records. -/
 structure ActualExplicitMasterAssemblyChecksJan02 where
   valid:actualOldValidBasisProvenance432 (ga pA) (gbs pA)∧(gbs pA).length=GlobalRoles.length∧
     (gcs pA).length=GlobalRoles.length∧(gc pA)⊆(gword pA).value.raw.toFinset
-  matched:actualOldProvenancePhysicalMatch432 WMaster (ga pA) (gc pA) (gd pA)
+  -- The physical component fiber must be the genuine complete
+  -- projected source partition, not an arbitrary sender grouping.
+  -- Each record is the original local selected record lifted by the
+  -- increasing absolute input map. It matches exactly the assembled
+  -- absolute-label choice on its own numbered fiber.
+  fiberOwner:Fin idxLen→Key
+  fiberRecord:∀c:Key,XuGap.ActualOriginalWickReassemblyJan02.ActualGeneratedFiberJan02
+    (gd pA) fiberOwner c
   -- Exact ordered records are checked against raw original
   -- indexed roles, original region ordinals and the actual
   -- reconstructed input-owner restriction, not against an
@@ -4164,6 +4275,13 @@ structure ActualExplicitMasterAssemblyChecksJan02 where
   defaultExact:∀k,(traceA k).defaultRepresentative=(t k).defaultRepresentative
   guardExact:∀k,(traceA k).guard=(t k).guard
 variable (H:ActualExplicitMasterAssemblyChecksJan02 t X Y Z)
+
+theorem actualExplicitMasterAssembledPhysicalMatchJan02:
+    actualOldProvenancePhysicalMatch432 WMaster (ga pA) (gc pA) (gd pA):=by
+  obtain ⟨u,hu,_⟩:=
+    XuGap.ActualOriginalWickReassemblyJan02.actualGeneratedMatchFromFibersJan02
+      (gd pA) H.fiberOwner H.fiberRecord
+  exact ⟨u,hu.1,hu.2⟩
 
 theorem actualExplicitMasterAssembleTraceExactJan02(k:Key):traceA k=t k:=by
   have h1:=actualExplicitMasterAssembleSourceExactJan02 t X Y Z k
@@ -4211,7 +4329,8 @@ theorem actualExplicitMasterAssembleAdmittedFromWitnessesJan02
     (witness:Key→GB)(hw:∀k,(GlobalTable (witness k)).table.admissible)
     (ht:∀k,t k=actualExplicitGlobalOwnerTraceJan02 (witness k) k):
     (GlobalTable pA).table.admissible:=by
-  apply actualExplicitMasterAdmissionFromLocalWitnessesJan02 pA H.valid H.matched
+  apply actualExplicitMasterAdmissionFromLocalWitnessesJan02 pA H.valid
+    (actualExplicitMasterAssembledPhysicalMatchJan02 t X Y Z H)
   · rw [actualExplicitMasterAssembleMarkListJan02 t X Y Z]
     exact Y.markValid
   · exact hK
@@ -4355,6 +4474,46 @@ theorem actualExplicitMasterGlobalSendClosureJan02(anchor:Key)(σ:Signature)
   have hr:=actualExplicitGlobalSelectedSendJoinJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
     globalOrder (GlobalTable p) ha k s (actualExplicitInputPhysicalSiteJan02 (gkey p j))
     (by rw [hinc]; exact actualExplicitSendOwnerTargetMemJan02 _ _ _ _ _ i j k hok path hd)
+    (by rw [hinc]; exact actualExplicitInputOwnerSiteMemJan02 _ _ _ _ _ j s hos)
+  have hsig:=(Finset.mem_filter.mp hp).2.2.2
+  have hk':k∈actualExplicitGlobalComponentKeysJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+    globalOrder (GlobalTable p) anchor:=by
+    simpa [actualExplicitGlobalComponentSignatureJan02] using
+      (show k∈(actualExplicitGlobalComponentSignatureJan02 DMn SLMn mult sites r Kset O
+        C.gaugeStep.L C.cutF globalOrder (GlobalTable p) anchor).members from hsig.symm ▸ hk)
+  have hs':s∈σ.members:=by
+    rw [←hsig]
+    apply (actualSelectedGasComponent_mem _ _ _ _ _ _ _ _).mpr
+    exact ((actualSelectedGasComponent_mem _ _ _ _ _ _ _ _).mp hk').trans hr
+  exact (actualExplicitMasterLocalAbsMemJan02 anchor σ p hp _).mpr ⟨j,s,hs',hos,rfl⟩
+
+/-- Complete color orbit support is confined to the same
+actual projected component. Equal physical type implies equal
+input site token, independently of color/path value. -/
+theorem actualExplicitMasterGlobalColorOrbitClosureJan02(anchor:Key)(σ:Signature)
+    (p:GB)(hp:p∈Group anchor σ)(i j)
+    (hi:glabel p i∈actualExplicitMasterLocalAbsPathLabelsJan02 anchor σ p)
+    (hd:actualColorOrbitSlotClassJan02 (gkey p i)=actualColorOrbitSlotClassJan02 (gkey p j)):
+    glabel p j∈actualExplicitMasterLocalAbsPathLabelsJan02 anchor σ p:=by
+  let ha:=(Finset.mem_filter.mp hp).2.1
+  obtain ⟨u,k,hk,hok,he⟩:=(actualExplicitMasterLocalAbsMemJan02 anchor σ p hp _).mp hi
+  have hui:=actualExplicitAbsoluteSlotLabelInputInjJan02 (gkey p)
+    (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
+    (gd p) u i he
+  subst u
+  obtain ⟨s,hs,hos⟩:=actualExplicitMasterGlobalSlotCoverJan02 p ha j
+  have hinc:(GlobalTable p).selectedIncidence=
+      actualExplicitInputOwnerSiteReadsJan02 (gkey p)
+        (actualOldResolvedOpen432 N M WMaster).bank (actualOldResolvedPair432 N M WMaster).bank
+        (gown p ha) (gd p):=by
+    unfold actualExplicitTrueGlobalMasterRecordJan02
+    apply actualExplicitCompleteGlobalIncidenceExactJan02
+    exact actualExplicitMasterGlobalBranchValidJan02 p ha
+  have hr:=actualExplicitGlobalSelectedSendJoinJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
+    globalOrder (GlobalTable p) ha k s (actualExplicitInputPhysicalSiteJan02 (gkey p j))
+    (by
+      rw [←actualExplicitColorOrbitSamePhysicalSiteJan02 (gkey p i) (gkey p j) hd,hinc]
+      exact actualExplicitInputOwnerSiteMemJan02 _ _ _ _ _ i k hok)
     (by rw [hinc]; exact actualExplicitInputOwnerSiteMemJan02 _ _ _ _ _ j s hos)
   have hsig:=(Finset.mem_filter.mp hp).2.2.2
   have hk':k∈actualExplicitGlobalComponentKeysJan02 DMn SLMn mult sites r Kset O C.gaugeStep.L C.cutF
@@ -4580,7 +4739,7 @@ the tracked ratio transport proof unfolds it using these exact
 length/valid-basis and branch-admissibility guards. -/
 def actualExplicitFullComponentMaskJan02 (I:Finset Mark)
     (cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)(a b:Bs)
-    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List(Bs×Bs)):Bool:=by
+    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List (Bs×Bs)):Bool:=by
   classical
   exact if bs.length=Roles.length ∧ actualOldValidBasisProvenance432 a bs ∧
       actualOldLaterBranchAdmissible432 Dn.shape SLn.shape mult Bset Kset O
@@ -4592,7 +4751,7 @@ local notation "pAllowed"=>actualExplicitFullComponentMaskJan02
 
 theorem actualExplicitFullComponentMask_iffJan02 (I:Finset Mark)
     (cs:List (Finset Mark×Finset Mark))(j:Fin Lw.count)(a b:Bs)
-    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List(Bs×Bs)):
+    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List (Bs×Bs)):
     pAllowed I cs j a b d bs=true ↔
     bs.length=Roles.length ∧ actualOldValidBasisProvenance432 a bs ∧
     actualOldLaterBranchAdmissible432 Dn.shape SLn.shape mult Bset Kset O
@@ -4734,7 +4893,7 @@ variable (hCompanionZero:∀j a b d bs z (e:rareCopies j a b d bs) J,
     (Prior0 j a b d bs z).oldE e.val J=0)
 theorem actualOldCompanionRefinementComplementRHSDirectSymCompleteSclRead432
     (j:Fin Lw.count)(a b:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 a b)
-    (bs:List(Bs×Bs))(z:Used→ℝ)(e:rareCopies j a b d bs)(J:Finset Mark):
+    (bs:List (Bs×Bs))(z:Used→ℝ)(e:rareCopies j a b d bs)(J:Finset Mark):
     ((1-actualExplicitRareJointJan02 A χrare (chosenArgs j a b d bs e) z:ℝ):ℂ) •
       (Prior0 j a b d bs z).oldE e.val J=(Prior0 j a b d bs z).oldE e.val J:=by
   by_cases h:actualExplicitRareJointJan02 A χrare (chosenArgs j a b d bs e) z=0
@@ -4752,11 +4911,11 @@ not a product of arbitrary choices on every unrelated branch.
 Defaults are only the actual selected optional roster. E variants
 are the actual selected recipe variants of this component. -/
 def actualExplicitLocalRareSelectionsJan02 (j:Fin Lw.count)(a b:Bs)
-    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List(Bs×Bs)):Type:=
+    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List (Bs×Bs)):Type:=
   (∀e:rareCopies j a b d bs,Fin (chosenArgs j a b d bs e).length) ×
     (∀q:RareDefault,Fin (defaultArgs q).length)
 local instance actualExplicitLocalRareSelectionsFiniteJan02 (j:Fin Lw.count)(a b:Bs)
-    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List(Bs×Bs)):
+    (d:ActualOldLaterInheritedWickAssignment432 W0 a b)(bs:List (Bs×Bs)):
     Fintype (actualExplicitLocalRareSelectionsJan02 j a b d bs):=by
   unfold actualExplicitLocalRareSelectionsJan02
   infer_instance
@@ -4771,7 +4930,7 @@ Same physical owner and current optional scalar product. This is a
 single fixed-source integrand, not a global outer completion. -/
 def actualExplicitLocalRareAssignedWeightedJan02 (out:Finset (SignedSlot NS))
     (j:Fin Lw.count)(a b:Bs)(d:ActualOldLaterInheritedWickAssignment432 W0 a b)
-    (bs:List(Bs×Bs))(choice:actualExplicitLocalRareSelectionsJan02 j a b d bs)
+    (bs:List (Bs×Bs))(choice:actualExplicitLocalRareSelectionsJan02 j a b d bs)
     (z:Used→ℝ):ℂ:=
   if (actualOldLaterProvenancePreMask432 W0 Lw) I0 cs0 j a b d && pAllowed I0 cs0 j a b d bs then
     actualOldLaterProvenanceAssignedRead432 Dn.shape SLn.shape mult Roles W0 Wz agree

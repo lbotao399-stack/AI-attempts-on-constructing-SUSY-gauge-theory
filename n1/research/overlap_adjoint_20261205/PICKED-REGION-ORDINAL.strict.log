@@ -1,0 +1,18 @@
+ActualStrictPickedRegionOrdinalJan02.lean:67:35: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [List.flatMap_map,̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ActualStrictPickedRegionOrdinalJan02.lean:81:8: warning: This simp argument is unused:
+  List.getElem?_eq_getElem j.isLt
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵e̵q̵_̵g̵e̵t̵E̵l̵e̵m̵ ̵j̵.̵i̵s̵L̵t̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ActualStrictPickedRegionOrdinalJan02.bothOrdinalProjection' depends on axioms: [propext, Quot.sound]
+'ActualStrictPickedRegionOrdinalJan02.bothPickedProjection' depends on axioms: [propext, Quot.sound]
+'ActualStrictPickedRegionOrdinalJan02.bothRowsValid' depends on axioms: [propext, Quot.sound]
+'ActualStrictPickedRegionOrdinalJan02.commonIndexValid' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,5 @@
+Lean 4.32.0, actual paired selected ordinal/physical picked-row recurrence
+EXIT=0; four [propext, Quot.sound] reports; two unused simp warnings (not warningAsError); no sorryAx
+ab45f9da00054380892b5ddad4281ad2c3b116a7c8be952c4aa4655a22a7aff4  ActualStrictPickedRegionOrdinalJan02.lean
+5ca84692a89e1c916cfe1fe7e99377c42788b30c42848b33650985f369d91b5d  PICKED-REGION-ORDINAL.strict.log
+Actual native old Lw/read bridge source only pending exact dependencies.
