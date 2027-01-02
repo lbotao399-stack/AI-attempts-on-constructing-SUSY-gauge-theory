@@ -1,3 +1,4 @@
+import YM.CF.Tuft.Chi
 import ActualEvenMixedScope
 import ActualEvenMixedPark
 import ActualEvenBakePal
@@ -111,7 +112,7 @@ local notation "Kv"=> GvC i h WC DF (ball_v (cirQ x):ℝ)
 local notation "Qδ"=> (X.p.supportExponent+1+1)
 local notation "Kw"=> shine_C (l+300) (X.p.supportExponent+1+1)*(tet_B (l+300) X.p.B * GvC i h WC DF (ball_v (cirQ x):ℝ))
 include hu0 GG hk pX τ b Pp Vh u2 Mν he hx w0 wv wq H0 A₀ A₁ hp
-lemma ironMixedEven: Blair (H:=H) V M D_ Q_ h C' Xp₀ Jp (Kw):=by -- reuse F not T.Se.L.V shrink
+lemma ironMixedEven: Blair_SP (H:=H) V M D_ Q_ h C' Xp₀ Jp (Kw):=by -- reuse F not T.Se.L.V shrink
  obtain ⟨Fv,Vd,kQ⟩:= spryMixedEven V F Z b M τ H0 K' N0 N1 A₀ A₁ he hx w0 wv wq P_ T' ht D_ Q_ pX Qx Qv hk h C' Xp₀ Jp hp Mν u0 hu0 κ' Pp GG Tp BB1 BB2 Vh -- tune order
  let Xν:= Tz; let K:= soot_T (Vt) ref_A (ref_B x) (ref_Q x) (oV ∘ Fv); let WV:=span_W (Vt) (ref_Q x) Xν
  have hU1(y:tη)(u:y∈ (Vt)): (ref_A y).val⊆(ref_Q x y).val:= Finset.subset_union_left
@@ -119,9 +120,11 @@ lemma ironMixedEven: Blair (H:=H) V M D_ Q_ h C' Xp₀ Jp (Kw):=by -- reuse F no
  let Wg:= oV ∘Fv; let T1:= fun y u=>(kQ y u).1; let T2:=fun y u=>(kQ y u).2
  have hg:=zero_le_one.trans hp
  have hv: Anuk K WV X.p h:= amulet _ _ _ _ Wg Xν hU1 hU2 T1 T2 hg
- refine ⟨⟨Fv,K,WV,Vd,hv,?_ , fun Uv p=>?_⟩⟩
+ refine ⟨⟨Fv,K,WV,Vd,hv,?_ ,?_ ,fun Uv p=>?_⟩⟩
  · intro o; apply pump (Vt) ref_A (ref_Q x) Wg Xν T1 hg (fun t=> spot_v (S:=S) t.1) Qδ (Kv) (add_nonneg (add_nonneg X.p.exponent_pos.le zero_le_one) zero_le_one) (fun t y=> ?_) (rimMixedEven V F Z b M τ K' P_ T' ht D_ Q_ Qx Qv hk h C' Xp₀ Jp hp Mν u0 κ' GG Tp BB1 BB2 Vh DF u2) o (b.fee ▸ (Nat.lt_of_lt_of_le (by decide) τ.fireK.blade)) -- names
    · rw [show X.p.B= _ from b.fee]; exact till_q V F Z b M τ D_ Q_ Qx Qv hk C' Xp₀ Jp t y
+ · exact Ione.aura_T (Vt) ref_A (ref_B x) (ref_Q x) Wg
+      (fun t _ w=>law_Q w.1 _ t.2.2.1 t.2.2.2 (Υ t) (Vd t w.1))
  exact propC Uv (Vt) ref_A _ _ Wg hU1 hU2 p -- ABI
 
 omit hu0 GG hk pX τ b Pp Vh u2 Mν he hx w0 wv wq H0 A₀ A₁ hp
@@ -130,22 +133,29 @@ variable (ηz:ℝ)(pP:∀ z:Bool,∀ i_:Rock (mid N B),
   (∑ j:Rock (mid N B),joinV (Scree.tariff X.p (posG i_) h)
     (manifest i (OPx (S:=S) (x:=x) V M D_ Q_ C' Xp₀ Jp z) i_ j))≤ηz)
 include b τ hk Pp pX hp GG pP
-lemma directMixedReceipt (Kw':ℝ)(BR:Blair (H:=H) V M D_ Q_ h C' Xp₀ Jp Kw'):
+lemma directMixedReceipt (Kw':ℝ)(BR:Blair_SP (H:=H) V M D_ Q_ h C' Xp₀ Jp Kw'):
     ∃ (E:RegBudget (mid N B))(ψ:Cusp (mid N B))
       (c:Aura (mid N B)→ℝ)(Fv:Youth N P B→InkD (mid N B)),
       (∀ t:Youth N P B,∀ w:Pane (mid N B),(Fv t w).val=
         cars_P t.2.2.1 t.2.2.2 w (glasp (H:=H) V M D_ Q_ C' Xp₀ Jp t)) ∧
       EvenIncX (fun _=>False) E X.p h (rise_K i p X.p.supportExponent*|ηz|) ∧
-      AnukEven ψ c X.p h ∧
+      AnukEven ψ c X.p h ∧ Ione.Mono_W ψ ∧
+      (∀ i:Hub (mid N B),∀ w:Pane (mid N B),Ione.wage_Q 2 (E i w)=E i w) ∧
       (∀ o:Seat (mid N B),tallB c X.p.B (X.p.supportExponent+1+1) o≤Kw') ∧
       ∀ Vv:Orbit (mid N B),Rue.FleetS X.p.threshold Vv.1→
         exponentL X.p E Vv.1+fuelV X.p ψ Vv=
           sed_B (H:=H) V M D_ Q_ C' Xp₀ Jp Fv Vv:=by
-  obtain ⟨Fv,ψ,c,hv,hψ,hc,hs⟩:=BR.pay
+  obtain ⟨Fv,ψ,c,hv,hψ,hc,hmono,hs⟩:=BR.pay
   let E:=EdvP (H:=H) V M D_ Q_ C' Xp₀ Jp Fv
-  refine ⟨E,ψ,c,Fv,hv,?_ ,?_ ,hc,fun Vv h=>?_⟩
+  refine ⟨E,ψ,c,Fv,hv,?_ ,?_ ,hmono,?_,hc,fun Vv h=>?_⟩
   · exact EvenIncX.ofNeutral (postMixedEven V F Z b M τ D_ Q_ pX Qx Qv hk h C' Xp₀ Jp hp κ' Pp GG Fv hv ηz pP)
   · exact ⟨hψ.1,fun i D hd hD=>EvenMedal.ofNeutral (hψ.2 i D hd hD)⟩
+  · intro i w
+    unfold E EdvP tray_R Larch.sunY
+    change Ione.grab_A _=_
+    simp only [Finset.sum_apply,map_sum]
+    exact sum_congr rfl fun i _=>sum_congr rfl fun j _=>
+      law_Q w _ j.2.2.1 j.2.2.2 (Υ j) (hv j w)
   · change exponentL X.p (EdvP (H:=H) V M D_ Q_ C' Xp₀ Jp Fv) Vv.1+fuelV X.p ψ Vv=_
     rw [song_L (H:=H) V M D_ Q_ C' Xp₀ Jp Fv hv Vv]
     exact hs Vv h

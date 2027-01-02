@@ -1,3 +1,4 @@
+import ActualSameTagDegree
 import ActualSameTagPark
 import ActualEvenMigrate
 import YM.CF.Hype.Cato
@@ -115,7 +116,7 @@ abbrev towSame(F:Youth N P B→InkD (mid N B)) (Vv:Orbit (mid N B)):= (∑ i∈ 
 abbrev sedSame(F:Youth N P B→InkD (mid N B))(Vv:Orbit (mid N B)):=∑ i∈ forgeSame (H:=H) V M D_ Q_ C' Xp₀ Jp tag,Vow.march X.p (ref_A i) (oV (F i)) Vv
 local notation "Kw"=> shine_C (l+300) (X.p.supportExponent+1+1)*(tet_B (l+300) X.p.B * (GvC i h WC DF (ball_v (cirQ x):ℝ)/2))
 structure BlairSame(Yμ:ℝ):Prop where
- pay:∃ (Fv:Youth N P B→InkD (mid N B))(Qw:Cusp (mid N B))(Qk:Aura (mid N B)→ℝ),(∀ t:Youth N P B,∀ i:Pane (mid N B),(Fv t i).val=carsSame u0 tag t.2.2.1 t.2.2.2 i (Υ t)) ∧ AnukEven Qw Qk X.p h ∧ (∀ o:Seat (mid N B),tallB Qk X.p.B (X.p.supportExponent+1+1) o ≤ Yμ)∧∀ Vv:Orbit (mid N B),Rue.FleetS X.p.threshold Vv.1 → towSame (H:=H) V M D_ Q_ C' Xp₀ Jp tag Fv Vv + fuelV X.p Qw Vv= sedSame (H:=H) V M D_ Q_ C' Xp₀ Jp tag Fv Vv
+ pay:∃ (Fv:Youth N P B→InkD (mid N B))(Qw:Cusp (mid N B))(Qk:Aura (mid N B)→ℝ),(∀ t:Youth N P B,∀ i:Pane (mid N B),(Fv t i).val=carsSame u0 tag t.2.2.1 t.2.2.2 i (Υ t)) ∧ AnukEven Qw Qk X.p h ∧ (∀ o:Seat (mid N B),tallB Qk X.p.B (X.p.supportExponent+1+1) o ≤ Yμ)∧ Ione.Mono_W Qw ∧∀ Vv:Orbit (mid N B),Rue.FleetS X.p.threshold Vv.1 → towSame (H:=H) V M D_ Q_ C' Xp₀ Jp tag Fv Vv + fuelV X.p Qw Vv= sedSame (H:=H) V M D_ Q_ C' Xp₀ Jp tag Fv Vv
 include GG hk pX τ b Pp Vh u2 Mν he hx w0 wv wq H0 A₀ A₁ hp
 lemma ironSame: BlairSame (H:=H) V M D_ Q_ h C' Xp₀ Jp tag u0 (Kw):=by -- reuse F not T.Se.L.V shrink
  obtain ⟨Fv,Vd,kQ⟩:= sprySame V F Z b M τ H0 K' N0 N1 A₀ A₁ he hx w0 wv wq P_ T' ht D_ Q_ pX Qx Qv hk h C' Xp₀ Jp hp Mν tag u0 hu0 κ' Pp GG Tp BB1 BB2 Vh -- tune order
@@ -125,8 +126,10 @@ lemma ironSame: BlairSame (H:=H) V M D_ Q_ h C' Xp₀ Jp tag u0 (Kw):=by -- reus
  let Wg:= oV ∘Fv; let T1:= fun y u=>(kQ y u).1; let T2:=fun y u=>(kQ y u).2
  have hg:=zero_le_one.trans hp
  have hv: AnukEven K WV X.p h := amuletEven _ _ _ _ Wg Xν hU1 hU2 T1 T2 hg
- refine ⟨⟨Fv,K,WV,Vd,hv,?_ , fun Uv p=>?_⟩⟩
+ refine ⟨⟨Fv,K,WV,Vd,hv,?_ ,?_ ,fun Uv p=>?_⟩⟩
  · intro o; apply pumpEven (Vt) ref_A (ref_Q x) Wg Xν T1 hg (fun t=> spot_v (S:=S) t.1) Qδ (Kv) (add_nonneg (add_nonneg X.p.exponent_pos.le zero_le_one) zero_le_one) (fun t y=> ?_) (rimSame_half V F Z b M τ K' P_ T' ht D_ Q_ Qx Qv hk h C' Xp₀ Jp hp Mν tag u0 κ' GG Tp BB1 BB2 Vh DF u2) o (b.fee ▸ (Nat.lt_of_lt_of_le (by decide) τ.fireK.blade)) -- names
    · rw [show X.p.B= _ from b.fee]; exact tillSame V F Z b M τ D_ Q_ Qx Qv hk C' Xp₀ Jp tag t y
+ · exact Ione.aura_T (Vt) ref_A (ref_B x) (ref_Q x) Wg
+      (fun t _ w=>lawSame u0 tag w.1 _ t.2.2.1 t.2.2.2 (Υ t) (Vd t w.1))
  exact propC Uv (Vt) ref_A _ _ Wg hU1 hU2 p -- ABI
 end YM.CF.Py.SameTag

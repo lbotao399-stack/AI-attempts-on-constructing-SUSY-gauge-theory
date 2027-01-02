@@ -217,16 +217,23 @@ lemma directSameReceipt (Kw:ℝ)
       (∀ t:Youth N P B,∀ w:Pane (mid N B),(Fv t w).val=
         carsSame u0 tag t.2.2.1 t.2.2.2 w (glaspSame (H:=H) V M D_ Q_ C' Xp₀ Jp tag t)) ∧
       EvenIncX (fun _=>False) E X.p h (rise_K i p X.p.supportExponent*|ηz|) ∧
-      AnukEven ψ c X.p h ∧
+      AnukEven ψ c X.p h ∧ Ione.Mono_W ψ ∧
+      (∀ i:Hub (mid N B),∀ w:Pane (mid N B),Ione.wage_Q 2 (E i w)=E i w) ∧
       (∀ o:Seat (mid N B),tallB c X.p.B (X.p.supportExponent+1+1) o≤Kw) ∧
       ∀ Vv:Orbit (mid N B),Rue.FleetS X.p.threshold Vv.1→
         exponentL X.p E Vv.1+fuelV X.p ψ Vv=
           sedSame (H:=H) V M D_ Q_ C' Xp₀ Jp tag Fv Vv:=by
-  obtain ⟨Fv,ψ,c,hv,hψ,hc,hs⟩:=BR.pay
+  obtain ⟨Fv,ψ,c,hv,hψ,hc,hmono,hs⟩:=BR.pay
   let E:=EdvSame (H:=H) V M D_ Q_ C' Xp₀ Jp tag Fv
-  refine ⟨E,ψ,c,Fv,hv,?_ ,hψ,hc,fun Vv h=>?_⟩
+  refine ⟨E,ψ,c,Fv,hv,?_ ,hψ,hmono,?_,hc,fun Vv h=>?_⟩
   · exact postSame V F Z b M τ D_ Q_ pX Qx Qv hk h C' Xp₀ Jp hp tag u0 hu0
       Xq Pp Fv hv GG ηz pP
+  · intro i w
+    unfold E EdvSame traySame Larch.sunY
+    change Ione.grab_A _=_
+    simp only [Finset.sum_apply,map_sum]
+    exact sum_congr rfl fun i _=>sum_congr rfl fun j _=>
+      lawSame u0 tag w _ j.2.2.1 j.2.2.2 (glaspSame (H:=H) V M D_ Q_ C' Xp₀ Jp tag j) (hv j w)
   · change exponentL X.p (EdvSame (H:=H) V M D_ Q_ C' Xp₀ Jp tag Fv) Vv.1+fuelV X.p ψ Vv=_
     rw [songSame]
     exact hs Vv h

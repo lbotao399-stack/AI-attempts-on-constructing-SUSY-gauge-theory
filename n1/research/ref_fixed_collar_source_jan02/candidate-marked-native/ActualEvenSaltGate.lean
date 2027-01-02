@@ -99,7 +99,7 @@ local notation "Λ'"=> (thunder f)
 include u hA hB -- remove
 include D_ U_ w'
 lemma cardB : Oise.EvenSource.chipEven V (rot f Mk) (bun f A₀) (bun (reSweep G f) T₁) D_ u U_ w' L₁ (airport f C₃) = Λ' (Oise.EvenSource.chipEven V Mk A₀ T₁ D_ u U_ w' D C₃):=by
- unfold Oise.chipT; rw [wicks,rushB,horns,prod_image (laden S f r).injective.injOn,prod_image (rock (S:=S) f).symm.injective.injOn,map_mul,map_prod,map_prod]
+ unfold Oise.EvenSource.chipEven; rw [wicks,rushB,horns,prod_image (laden S f r).injective.injOn,prod_image (rock (S:=S) f).symm.injective.injOn,map_mul,map_prod,map_prod]
  obtain ⟨p,hp,Ns⟩:=u.move.gust; let g:=u.head; let w:=u.pal; have hk: Chir Z₁ x:=rfl; have hx: Chir (Cay.rough Z₁ 0) x:=hk
  let V₀:= ArchEven D_ u.head.scaleP H Z₁ A₀ T₁; let V₁':=ArchEven D_ u.head.scaleP H (Cay.rough Z₁ 0) A₀ T₁; let F':= fun z:Monk SU.group S=> onK (ArchEven D_ u.head.scaleP H z (bun f A₀) (bun Γ T₁))
  have hq: F' (rot f Z₁)= male d G f (onK V₀):=Subtype.ext (congrArg Prod.fst (pearl_k Z₁ A₀ T₁ D_ u f hk hA hB))
@@ -114,7 +114,7 @@ omit hA hB
 local notation "χX"=> paintR false false (tradew (mid N B) gx)
 local notation "γX"=> Slate.shiftZ gx Mk
 lemma heroB : Oise.EvenSource.chipEven V (Slate.shiftZ gx Mk) (threadG gx A₀) (threadG (constantGauge gx S.ratio) T₁) D_ u U_ w' D C₃ = χX (Oise.EvenSource.chipEven V Mk A₀ T₁ D_ u U_ w' D C₃):=by
- unfold Oise.chipT; rw [map_mul,map_prod,map_prod]
+ unfold Oise.EvenSource.chipEven; rw [map_mul,map_prod,map_prod]
  obtain ⟨p,hp,Ns⟩:=u.move.gust; let g:=u.head; let w:=u.pal; have hk: Chir Z₁ x:=rfl; have hx: Chir (Cay.rough Z₁ 0) x:=hk
  let V₀:= ArchEven D_ u.head.scaleP H Z₁ A₀ T₁; let V₁':=ArchEven D_ u.head.scaleP H (Cay.rough Z₁ 0) A₀ T₁; let F':= fun z:Monk SU.group S=> onK (ArchEven D_ u.head.scaleP H z (threadG gx A₀) (threadG Ξ T₁))
  let Q:= (Broc.dressL G d).dress Ξ; have hh:Eire.trot S γX C₃= Slate.shiftZ gx Z₁:=rfl
