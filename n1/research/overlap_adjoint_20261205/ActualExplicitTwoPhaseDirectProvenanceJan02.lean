@@ -3994,6 +3994,90 @@ def actualExplicitMasterMeanShortClassMayerJan02(anchor:Key)(σ:Signature)
     (actualCorrectedShortAffineMeanJan02 Aσ Dcopy OG.selected localRows)
     β out p.val.1 p.val.2)-1
 
+def actualExplicitMasterCFullGuardJan02(c0:CKey):
+    ActualCRawGuardGeometry Aintact (Q:=Unit) where
+  support _ := (Cdeclared c0).support
+  numerical _ := (Cdeclared c0).numerical
+  allPotentialU _ := (Cdeclared c0).rawReads
+  numericalIn _ := (Cdeclared c0).numericalIn
+  endpointIn _ := (Cdeclared c0).endpointIn
+  goodReadsIn _ := (Cdeclared c0).flagIn
+  completeUsed _ i _:=actualExplicitFullIntactUsedJan02 i
+
+def actualExplicitMasterCFullMayerJan02(c0:CKey)
+    (χhard:Link N.val→ℝ→ℝ)
+    (z:Aintact.used→ℝ)
+    (χout:ℝ→ℝ)(C_L:ℝ)(dout:ℕ):ℂ:=
+  let Aσ:=Aintact
+  let G:=actualExplicitMasterCFullGuardJan02 c0
+  let good:=actualCRawGood Aσ G v.t () z
+  let hard:=actualCRawHard Aσ G χhard () z
+  let U:=actualNativeFieldToPaper N C.cutF (Aσ.rawNative z)
+  if Cshort c0 then
+    Complex.exp (actualCProtectedShortExponent Aσ (Chull c0) C.gaugeStep.L V
+      (Crecord c0) β (actualCFreshProtectedProfileArgs Aσ (Chull c0))
+      χout (actualCOuterRadius C_L dout r v) z)-1
+  else
+    Complex.exp (selectedScalarExponent false good hard 0
+      (match c0 with | .inl _=>1 | .inr _=>β)
+      (actualCOuterUnitValue (Crecord c0) U))-1
+
+/-- Direct smooth RawShort numerical evaluator on the same
+physical Aσ, with corrected local f only in the proof-only
+short germ. Its original raw six worker is already unmasked.
+Use one coherent analytic a, U, Q_min, current and profile.
+The physical conditional law/Gram and raw/mandatory branches
+remain Aσ. Equality on the real selected intact chart requires
+the genuine carry/minQ/short-margin receipts. -/
+def actualExplicitMasterRawShortFullMayerJan02
+    (p:Rraw)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (z:Aintact.used→ℝ):ℂ:=
+  let Aσ:=Aintact
+  let P:=actualExplicitMasterRawShortProfileBaseJan02 p
+  let direct:=actualExplicitMasterRawShortDirectRowsJan02 p
+  let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
+  let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
+  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree Aσ.w direct Fargs
+  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+  let Uan:=actualCorrectedShortAffineNativeFieldJan02 Aσ Dcopy OG.selected localRows UF
+    Aσ.frozen z
+  let Qan:=actualOldAnalyticMinQ432 G Uan
+  let Dan:=fun h=>(registeredOrdinaryInput (actualOldDiagonalHistory432 C.gaugeHs)
+    C.gaugeStep C.row v
+    (actualOldOrdinarySignedNativeField432 N Aσ.cut Uan h)
+    (actualOldOrdinarySignedNativeField432 N Aσ.cut Aσ.Ubar h)
+    (actualOldOrdinarySignedNativeField432 M C.cutC V h)
+    (actualOldOrdinarySignedNativeField432 M C.cutC Qan h) cut).eval
+  let g:=actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterRawShortRootJan02 p)
+  let out:=actualCorrectedShortAffineProfileJan02 Aσ Dcopy OG.selected localRows
+    V g χout (actualCOuterRadius CL dout r v) activeMaster Cargs.toList Fargs.toList z
+  if out=0 then 0 else
+    Complex.exp (actualOldShortAnalyticGroupedExponent432 Dan OG.w OG.selected
+      (actualCorrectedShortAffineCurrentJan02 Aσ Dcopy OG.selected localRows z)
+      β out p.val.1 p.val.2)-1
+
+/-- Original selected MeanShort scalar per numbered color
+label on the common full three-color physical row source.
+The f extension and profile use the identical selected local
+touching-row set for every color, while the one original
+positive mean square and one Mayer retain their own label. -/
+def actualExplicitMasterMeanShortFullMayerJan02
+    (p:Rmean)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (z:Aintact.used→ℝ):ℂ:=
+  let Aσ:=Aintact
+  let P:=actualExplicitMasterMeanProfileBaseJan02 p
+  let direct:=actualExplicitMasterMeanDirectRowsJan02 p
+  let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
+  let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
+  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree Aσ.w direct Fargs
+  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+  let out:=actualCorrectedShortAffineProfileJan02 Aσ Dcopy OG.selected localRows
+    V (actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterMeanRootJan02 p))
+    χout (actualCOuterRadius CL dout r v) activeMaster Cargs.toList Fargs.toList z
+  if out=0 then 0 else Complex.exp (actualOldShortAnalyticMeanExponent432 OG.selected
+    (actualCorrectedShortAffineMeanJan02 Aσ Dcopy OG.selected localRows)
+    β out p.val.1 p.val.2)-1
+
 /-! Actual raw/mean radial marker reentry. Use the same literal
 all-H T0 for each radial held field. Generic I is instantiated to
 the literal native label type as in the fresh table receipt. -/
@@ -5157,6 +5241,32 @@ def actualExplicitMasterLocalCurrentMayerJan02(anchor:Key)(σ:Signature)
         (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,h])
         hk χhard z (fun u=>χout (u^2)) CL dout
     | .ratio _=>1
+
+/-- Whole original selected optional ticket at the full
+physical Aintact draw. The original separate ratio branch
+is unit here, as in the actual local base. -/
+def actualExplicitMasterFullCurrentMayerJan02
+    (χhard:Link N.val→ℝ→ℝ)(χout:ℝ→ℝ)(CL:ℝ)(dout:ℕ)
+    (qG:O)(z:Aintact.used→ℝ):ℂ:=
+  let width:=actualCOuterRadius CL dout r v
+  let AF:=actualExplicitSameTableFlatGramJan02 S.template V T v cut r dchart cfrozen χfrozen
+  match globalTicket.val qG with
+  | .default a=>actualCorrectedCurrentDefaultMayerJan02 S V T v Qcopy cut sites r Aintact
+      anchorsTag covered actualExplicitFullIntactOwnerValuesJan02
+      χowner cchart (fun _=>actualExplicitMasterDefaultHardRawJan02 a) a z
+  | .rawShort a=>actualExplicitMasterRawShortFullMayerJan02 a χout CL dout z
+  | .meanShort a=>actualExplicitMasterMeanShortFullMayerJan02 a χout CL dout z
+  | .determinant a=>actualCorrectedCurrentDetMayerJan02 S V sites r Aintact χout AF
+      (actualExplicitMasterLinkProfileBaseJan02 (.determinant a)) width a z
+  | .haar a=>actualCorrectedCurrentHaarMayerJan02 S V T v Qcopy cut sites r Aintact
+      anchorsTag covered χout (actualExplicitMasterLinkProfileBaseJan02 (.haar a)) width a z
+  | .fineTail a=>actualCorrectedCurrentFineTailMayerJan02 S v cut sites r Aintact
+      χowner cchart β (actualExplicitMasterFineTailHardRawJan02 a) a z
+  | .coarseTail a=>actualCorrectedCurrentCoarseTailMayerJan02 S V v cut β a
+  | .loopC2 a _=>actualExplicitMasterCFullMayerJan02 (.inl a) χhard z (fun u=>χout (u^2)) CL dout
+  | .classicalC3 a _=>actualExplicitMasterCFullMayerJan02 (.inr (.inl a)) χhard z (fun u=>χout (u^2)) CL dout
+  | .classicalC4 a _=>actualExplicitMasterCFullMayerJan02 (.inr (.inr a)) χhard z (fun u=>χout (u^2)) CL dout
+  | .ratio _=>1
 
 /-- Actual local class dispatch for the TWO newly graded families.
 Other ticket families retain their physical value; their own graded
@@ -19327,6 +19437,574 @@ theorem actualExplicitMasterTraceOwnerFactorLocalJan02(anchor:Key)(σ:Signature)
       exact actualExplicitMasterTraceHeldRadiusRawOrZLocalJan02 anchor σ ls z z' h e
         (Or.inr ⟨i,hi,rfl⟩)
   · rfl
+
+/-- The actual analytic short extension uses the SAME rowsAN
+and full coordinate map on the two principal Used carriers.
+Both active coordinates agree on the genuine selected complete
+source links; all frozen/tree data remain the same. -/
+theorem actualExplicitMasterTraceFullCompletionJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)(i:Act)(hi:i∈actualExplicitMasterTraceUsedJan02 anchor σ ls):
+    actualHeldCompletion (Aσ anchor σ).used (actualExplicitFullIntactRestrictJan02 anchor σ z) unused i=
+      actualHeldCompletion Aintact.used z unused i:=by
+  have hu:=actualExplicitMasterTraceUsedSubsetJan02 anchor σ ls hi
+  simp [actualHeldCompletion,hu,actualExplicitFullIntactRestrictJan02,actualExplicitFullIntactUsedJan02]
+
+theorem actualExplicitMasterTraceShortCoordinateFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)(localRows:Finset (ActualOldAllChannelInputRow432 N M))
+    (e:Link N.val)(he:e∈actualExplicitMasterTraceRawJan02 anchor σ ls∨
+      ∃j∈actualExplicitMasterTraceZJan02 anchor σ ls,(wMaster.loc j).1=e)(c:Fin 3):
+    let A:=Aσ anchor σ
+    let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+    actualCorrectedShortAffineCoordinateJan02 A Dcopy OG.selected localRows
+      (actualExplicitFullIntactRestrictJan02 anchor σ z) (e,c)=
+    actualCorrectedShortAffineCoordinateJan02 Aintact Dcopy OG.selected localRows z (e,c):=by
+  dsimp only
+  unfold actualCorrectedShortAffineCoordinateJan02
+  by_cases hi:∃i:Act,wMaster.loc i=(e,c)
+  · obtain ⟨i,hi⟩:=hi
+    have ht:i∈actualExplicitMasterTraceUsedJan02 anchor σ ls:=
+      (actualOldUsedColorSaturationMem432 _ _ _ i).mpr (by simpa [hi] using he)
+    rw [←hi,actualHeldCoordinate_at,actualHeldCoordinate_at,
+      actualExplicitMasterTraceFullCompletionJan02 anchor σ ls z i ht]
+  · simp [actualHeldCoordinate,hi]
+
+theorem actualExplicitMasterTraceShortNativeFieldFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)
+    (localRows:Finset (ActualOldAllChannelInputRow432 N M))
+    (e:Link N.val)(he:e∈actualExplicitMasterTraceRawJan02 anchor σ ls):
+    let A:=Aσ anchor σ
+    let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+    actualCorrectedShortAffineNativeFieldJan02 A Dcopy OG.selected localRows UF A.frozen (actualExplicitFullIntactRestrictJan02 anchor σ z) e=
+      actualCorrectedShortAffineNativeFieldJan02 Aintact Dcopy OG.selected localRows UF Aintact.frozen z e:=by
+  dsimp only
+  unfold actualCorrectedShortAffineNativeFieldJan02
+  apply actualHeldNativeField_local
+  intro i hi
+  have ht:i∈actualExplicitMasterTraceUsedJan02 anchor σ ls:=by
+    unfold actualExplicitMasterTraceUsedJan02
+    apply (actualOldUsedColorSaturationMem432 _ _ _ i).mpr
+    left
+    simpa [hi] using he
+  exact actualExplicitMasterTraceFullCompletionJan02 anchor σ ls z i ht
+
+/-- Analytic short radius is computed with the actual same
+fixed corrected fAN, not the masked physical f or a second z.
+Complete trace coordinate equality works on that exact row
+bank as well. -/
+theorem actualExplicitMasterTraceShortRadiusFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)
+    (localRows:Finset (ActualOldAllChannelInputRow432 N M))
+    (e:Link N.val)(he:e∈actualExplicitMasterTraceRawJan02 anchor σ ls∨
+      ∃j∈actualExplicitMasterTraceZJan02 anchor σ ls,(wMaster.loc j).1=e):
+    let A:=Aσ anchor σ
+    let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+    actualCorrectedShortAffineRadiusJan02 A Dcopy OG.selected localRows (actualExplicitFullIntactRestrictJan02 anchor σ z) e=
+      actualCorrectedShortAffineRadiusJan02 Aintact Dcopy OG.selected localRows z e:=by
+  dsimp only
+  unfold actualCorrectedShortAffineRadiusJan02
+  congr 1
+  apply Finset.sum_congr rfl
+  intro c _
+  rw [actualExplicitMasterTraceShortCoordinateFullJan02 anchor σ ls z localRows e he c]
+
+theorem actualExplicitMasterTraceShortProfileFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)
+    (localRows:Finset (ActualOldAllChannelInputRow432 N M))
+    (g:Site M.val→SU2)(ces:List (Link M.val))(fes:List (Link N.val))
+    (hargs:∀e∈fes,activeMaster e=true→e∈actualExplicitMasterTraceRawJan02 anchor σ ls∨
+      ∃j∈actualExplicitMasterTraceZJan02 anchor σ ls,(wMaster.loc j).1=e):
+    let A:=Aσ anchor σ
+    let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+    actualCorrectedShortAffineProfileJan02 A Dcopy OG.selected localRows V g χOut
+      (actualCOuterRadius CLout dOut r v) activeMaster ces fes (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+    actualCorrectedShortAffineProfileJan02 Aintact Dcopy OG.selected localRows V g χOut
+      (actualCOuterRadius CLout dOut r v) activeMaster ces fes z:=by
+  dsimp only
+  unfold actualCorrectedShortAffineProfileJan02
+  congr 1
+  congr 1
+  apply List.map_congr_left
+  intro e he
+  by_cases ha:activeMaster e=true
+  · simp only [ha,if_true]
+    rw [actualExplicitMasterTraceShortRadiusFullJan02 anchor σ ls z localRows e (hargs e he ha)]
+  · simp [ha]
+
+theorem actualExplicitMasterTraceShortCurrentFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)(q:O)(p:Rraw)
+    (ht:globalTicket.val q=.rawShort p)
+    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈σ.members)
+    (z:Aintact.used→ℝ)
+    (localRows:Finset (ActualOldAllChannelInputRow432 N M))(a0:InputRow F B)
+    (ha:match p.val.2 with
+       | .inl f=>∃i c,a0=.inl (f,i,c)
+       | .inr (.inl b)=>∃c,a0=.inr (b,c)
+       | _=>False)
+    (hs:OG.selected p.val.1 a0=true):
+    let A:=Aσ anchor σ
+    let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+    actualCorrectedShortAffineCurrentJan02 A Dcopy OG.selected localRows (actualExplicitFullIntactRestrictJan02 anchor σ z) p.val.1 a0=
+      actualCorrectedShortAffineCurrentJan02 Aintact Dcopy OG.selected localRows z p.val.1 a0:=by
+  let A:=Aσ anchor σ
+  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+  let Ran:=actualCorrectedShortAffineRowsJan02 A Dcopy OG.selected localRows
+  let a:ActualOldAllChannelInputRow432 N M:=(p.val.1,a0)
+  have hz:∀i:Act,(wMaster.loc i).1∈actualOldAffinePotentialPhysical432 T cut a→
+      i∈actualExplicitMasterTraceZJan02 anchor σ ls:=by
+    intro i hi
+    apply (actualExplicitMasterTraceRawShortCoreJan02 anchor σ ls q p ht hk).2
+    exact actualExplicitMasterRawShortCoreActiveColsJan02
+      (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+      (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+      (anchorsTag:=anchorsTag)(covered:=covered)(pot:=pot) p a0 ha hs i hi
+  dsimp only
+  unfold actualCorrectedShortAffineCurrentJan02
+  congr 1
+  apply Finset.sum_congr rfl
+  intro c _
+  by_cases hc:c.1∈actualOldAffinePotentialPhysical432 T cut a
+  · congr 1
+    by_cases hi:∃i:Act,wMaster.loc i=c
+    · obtain ⟨i,hi⟩:=hi
+      unfold actualCorrectedShortAffineCoordinateJan02
+      rw [←hi,actualHeldCoordinate_at,actualHeldCoordinate_at]
+      rw [actualExplicitMasterTraceFullCompletionJan02 anchor σ ls z i
+        ((actualOldUsedColorSaturationMem432 _ _ _ i).mpr (Or.inr ⟨i,hz i (by simpa [hi] using hc),rfl⟩))]
+    · unfold actualCorrectedShortAffineCoordinateJan02
+      simp [actualHeldCoordinate,hi]
+  · have hzero:Ran.L a c=0:=
+      actualExplicitSelectedLQOutsideJan02 S.template V T v cut Qcopy sites r UF dchart cfrozen χfrozen a c hc
+    change Ran.L a c*_=Ran.L a c*_
+    rw [hzero,zero_mul,zero_mul]
+
+theorem actualExplicitMasterTraceRawShortFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (q:O)(p:Rraw)(ht:globalTicket.val q=.rawShort p)
+    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈σ.members)
+    (z:Aintact.used→ℝ):
+    actualExplicitMasterRawShortClassMayerJan02 anchor σ p χOut CLout dOut (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+    actualExplicitMasterRawShortFullMayerJan02 p χOut CLout dOut z:=by
+  let A:=Aσ anchor σ
+  let P:=actualExplicitMasterRawShortProfileBaseJan02 p
+  let direct:=actualExplicitMasterRawShortDirectRowsJan02 p
+  let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
+  let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
+  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree A.w direct Fargs
+  let Dcopy:=fun h=>(actualExplicitCopiedInputQJan02 S.template V v cut Qcopy h).eval
+  let U:=actualCorrectedShortAffineNativeFieldJan02 A Dcopy OG.selected localRows UF A.frozen (actualExplicitFullIntactRestrictJan02 anchor σ z)
+  let U':=actualCorrectedShortAffineNativeFieldJan02 Aintact Dcopy OG.selected localRows UF Aintact.frozen z
+  have hOut:=actualExplicitMasterTraceShortProfileFullJan02 anchor σ ls z localRows
+    (actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterRawShortRootJan02 p))
+    Cargs.toList Fargs.toList
+    (fun e he _=>actualExplicitMasterTraceRawShortProfileArgsJan02 anchor σ ls q p ht hk e
+      (by simpa using he))
+  have hread:∀e∈(actualOldCurrentRawEnergyStructuralPacket432 (I:=Act) C.gaugeStep C.cutF C.cutC G
+        cut v.t v.tc v.rsel p.val.1 true p.val.2).raw,U e=U' e:=by
+    intro e he
+    apply actualExplicitMasterTraceShortNativeFieldFullJan02 anchor σ ls z localRows
+    apply (actualExplicitMasterTraceRawShortCoreJan02 anchor σ ls q p ht hk).1
+    apply (actualExplicitMasterRawShortCoreIncludesJan02
+      (S:=S)(V:=V)(T:=T)(v:=v)(Qcopy:=Qcopy)(cut:=cut)(sites:=sites)(r:=r)
+      (axialDecode:=axialDecode)(member:=member)(decode:=decode)(δF:=δF)(δQ:=δQ)(Cn:=Cn)
+      (anchorsTag:=anchorsTag)(covered:=covered)(pot:=pot) p).1 he
+  have hraw:=actualExplicitAnalyticRawSixReplayJan02 (I:=Act) G
+    (actualOldDiagonalHistory432 C.gaugeHs) C.gaugeStep C.row v cut C.cutF C.cutC
+    U U' A.Ubar V p.val.1 p.val.2 hread
+  have hcur:∀a0:InputRow F B,
+    (match p.val.2 with
+       | .inl f=>∃i c,a0=.inl (f,i,c)
+       | .inr (.inl b)=>∃c,a0=.inr (b,c)
+       | _=>False)→
+    actualOldAffineNegValue432 OG.selected
+      (actualCorrectedShortAffineCurrentJan02 A Dcopy OG.selected localRows (actualExplicitFullIntactRestrictJan02 anchor σ z)) p.val.1 a0=
+    actualOldAffineNegValue432 OG.selected
+      (actualCorrectedShortAffineCurrentJan02 Aintact Dcopy OG.selected localRows z) p.val.1 a0:=by
+    intro a0 ha
+    unfold actualOldAffineNegValue432
+    split
+    next hs=>rw [actualExplicitMasterTraceShortCurrentFullJan02 anchor σ ls q p ht hk z localRows a0 ha hs]
+    next hs=>rfl
+  unfold actualExplicitMasterRawShortClassMayerJan02 actualExplicitMasterRawShortFullMayerJan02
+  rw [hOut]
+  split
+  · rfl
+  · congr 2
+    unfold actualOldShortAnalyticGroupedExponent432
+    congr 1
+    cases hp:p.val.2 with
+    | inl f=>simp [actualOldAnalyticPairedRawEnergy432,hraw,hcur, hp]
+    | inr u=>cases u <;> simp [actualOldAnalyticPairedRawEnergy432,hraw,hcur,hp]
+
+theorem actualExplicitMasterTraceMeanShortFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (q:O)(p:Rmean)(ht:globalTicket.val q=.meanShort p)
+    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈σ.members)
+    (z:Aintact.used→ℝ):
+    actualExplicitMasterMeanShortClassMayerJan02 anchor σ p χOut CLout dOut (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+    actualExplicitMasterMeanShortFullMayerJan02 p χOut CLout dOut z:=by
+  let A:=Aσ anchor σ
+  let P:=actualExplicitMasterMeanProfileBaseJan02 p
+  let direct:=actualExplicitMasterMeanDirectRowsJan02 p
+  let Fargs:=actualCorrectedProfileFineArgsJan02 wMaster activeMaster P
+  let Cargs:=actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P
+  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree A.w direct Fargs
+  have hOut:=actualExplicitMasterTraceShortProfileFullJan02 anchor σ ls z localRows
+    (actualCorrectedProfileAxialFrameJan02 V (actualExplicitMasterMeanRootJan02 p))
+    Cargs.toList Fargs.toList
+    (fun e he _=>actualExplicitMasterTraceMeanProfileArgsJan02 anchor σ ls q p ht hk e
+      (by simpa using he))
+  unfold actualExplicitMasterMeanShortClassMayerJan02 actualExplicitMasterMeanShortFullMayerJan02
+  rw [hOut]
+
+theorem actualExplicitMasterTraceFullLinkUsedJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (e:Link N.val)(he:e∈actualExplicitMasterTraceRawJan02 anchor σ ls∨
+      ∃j∈actualExplicitMasterTraceZJan02 anchor σ ls,(wMaster.loc j).1=e):
+    ∀i:Act,(wMaster.loc i).1=e→i∈(Aσ anchor σ).used:=by
+  intro i hi
+  exact actualExplicitMasterTraceUsedSubsetJan02 anchor σ ls
+    ((actualOldUsedColorSaturationMem432 _ _ _ i).mpr (by simpa [hi] using he))
+
+theorem actualExplicitMasterTraceHeldVectorFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (z:Aintact.used→ℝ)(e:Link N.val)
+    (he:e∈actualExplicitMasterTraceRawJan02 anchor σ ls∨
+      ∃j∈actualExplicitMasterTraceZJan02 anchor σ ls,(wMaster.loc j).1=e)(c:Fin 3):
+    actualCOuterHeldA (Aσ anchor σ) (actualExplicitFullIntactRestrictJan02 anchor σ z) (e,c)=
+      actualCOuterHeldA Aintact z (e,c):=by
+  unfold actualCOuterHeldA
+  by_cases hi:∃i:Act,wMaster.loc i=(e,c)
+  · obtain ⟨i,hi⟩:=hi
+    have ht:i∈actualExplicitMasterTraceUsedJan02 anchor σ ls:=
+      (actualOldUsedColorSaturationMem432 _ _ _ i).mpr (by simpa [hi] using he)
+    rw [←hi,actualHeldCoordinate_at,actualHeldCoordinate_at,
+      actualExplicitMasterTraceFullCompletionJan02 anchor σ ls z i ht]
+  · simp [actualHeldCoordinate,hi]
+
+theorem actualExplicitMasterTraceCProtectedFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (q:O)(c0:CKey)(hc:CkeyOfOptional q.val=some c0)
+    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈σ.members)
+    (z:Aintact.used→ℝ):
+    actualCProtectedShortExponent (Aσ anchor σ) (Chull c0) C.gaugeStep.L V
+      (Crecord c0) β (actualCFreshProtectedProfileArgs (Aσ anchor σ) (Chull c0))
+      (fun u=>χOut (u^2)) (actualCOuterRadius CLout dOut r v) (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+    actualCProtectedShortExponent Aintact (Chull c0) C.gaugeStep.L V
+      (Crecord c0) β (actualCFreshProtectedProfileArgs Aintact (Chull c0))
+      (fun u=>χOut (u^2)) (actualCOuterRadius CLout dOut r v) z:=by
+  let A:=Aσ anchor σ
+  let zc:=actualExplicitFullIntactRestrictJan02 anchor σ z
+  let C0:=Chull c0
+  have hF:∀e∈C0.fine,∀c,actualCOuterRotatedFineA A C0 C.gaugeStep.L V zc e c=
+      actualCOuterRotatedFineA Aintact C0 C.gaugeStep.L V z e c:=by
+    intro e he c
+    unfold actualCOuterRotatedFineA
+    apply Finset.sum_congr rfl
+    intro d _
+    rw [actualExplicitMasterTraceHeldVectorFullJan02 anchor σ ls z e
+      (Or.inl (actualExplicitMasterTraceCProtectedFineJan02 anchor σ ls q c0 hc hk he)) d]
+  have hNative:actualCOuterFilledFine A C0 C.gaugeStep.L V zc=
+      actualCOuterFilledFine Aintact C0 C.gaugeStep.L V z:=by
+    funext e
+    unfold actualCOuterFilledFine
+    by_cases he:e∈C0.fine
+    · simp [he,hF e he]
+    · simp [he]
+  have hOut:actualCOuterProductDirect A C0 C.gaugeStep.L V
+      (actualCFreshProtectedProfileArgs A C0).args (fun u=>χOut (u^2)) (actualCOuterRadius CLout dOut r v) zc=
+    actualCOuterProductDirect Aintact C0 C.gaugeStep.L V
+      (actualCFreshProtectedProfileArgs Aintact C0).args (fun u=>χOut (u^2)) (actualCOuterRadius CLout dOut r v) z:=by
+    unfold actualCOuterProductDirect
+    split
+    · congr 1
+      apply List.map_congr_left
+      intro b hb
+      have hbEq:∀c,actualCOuterArgumentValue A C0 C.gaugeStep.L V zc b c=
+        actualCOuterArgumentValue Aintact C0 C.gaugeStep.L V z b c:=by
+        intro c
+        cases b with
+        | coarse e=>rfl
+        | fine e=>exact hF e ((actualCFreshProtectedProfileArgs A C0).fineIn e hb) c
+      simp [actualCOuterArgumentNorm,hbEq]
+    · rfl
+  unfold actualCProtectedShortExponent
+  rw [hOut,hNative]
+
+/-- Same literal C raw guard and same complete hard argument
+roster. Numerical curvature read equality uses only its true
+declared direct based links in the original unit. -/
+theorem actualExplicitMasterTraceCClassFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (q:O)(c0:CKey)(hc:CkeyOfOptional q.val=some c0)
+    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈σ.members)
+    (z:Aintact.used→ℝ)
+:
+    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+    let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+    actualExplicitMasterCClassMayerJan02 anchor σ p hp q c0 hc hk χHard (actualExplicitFullIntactRestrictJan02 anchor σ z)
+      (fun u=>χOut (u^2)) CLout dOut=
+    actualExplicitMasterCFullMayerJan02 c0 χHard z
+      (fun u=>χOut (u^2)) CLout dOut:=by
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  let A:=Aσ anchor σ
+  let zc:=actualExplicitFullIntactRestrictJan02 anchor σ z
+  let R:=actualExplicitMasterCClassGuardJan02 anchor σ p hp q c0 hc hk
+  have hlinks:=actualExplicitMasterTraceCRawJan02 anchor σ ls q c0 hc hk
+  have hg:actualCRawGood A R v.t () zc=actualCRawGood Aintact (actualExplicitMasterCFullGuardJan02 c0) v.t () z:=by
+    unfold actualCRawGood
+    apply actualOldOccupiedIncomingGoodReadEq432
+    intro e he
+    exact actualExplicitFullIntactRawLocalJan02 anchor σ z e
+      (actualExplicitMasterTraceRawInClassJan02 anchor σ ls (hlinks (R.goodReadsIn () he)))
+  have hh:actualCRawHard A R χHard () zc=actualCRawHard Aintact (actualExplicitMasterCFullGuardJan02 c0) χHard () z:=by
+    unfold actualCRawHard actualOldOccupiedHardProduct432
+    apply Finset.prod_congr rfl
+    intro e he
+    exact congrArg (χHard e) (actualExplicitMasterFullHeldRadiusEqJan02 anchor σ z e
+      (actualExplicitMasterTraceFullLinkUsedJan02 anchor σ ls e (Or.inl (hlinks (Finset.mem_filter.mp he).1))))
+  have hu:=actualFreshCRecordUnitReadEqJan02 C.cutF (Crecord c0) (A.rawNative zc) (Aintact.rawNative z)
+    (fun e he=>actualExplicitFullIntactRawLocalJan02 anchor σ z e
+      (actualExplicitMasterTraceRawInClassJan02 anchor σ ls
+        (hlinks ((Cdeclared c0).numericalIn ((Cdeclared c0).canonicalIn he)))))
+  dsimp only
+  unfold actualExplicitMasterCClassMayerJan02 actualExplicitMasterCFullMayerJan02
+  split
+  · rw [actualExplicitMasterTraceCProtectedFullJan02 anchor σ ls q c0 hc hk z]
+  · rw [hg,hh,hu]
+
+theorem actualExplicitMasterTraceHaarFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (q:O)(p:Rhaar)(ht:globalTicket.val q=.haar p)
+    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈σ.members)
+    (z:Aintact.used→ℝ):
+    actualCorrectedCurrentHaarMayerJan02 S V T v Qcopy cut sites r (Aσ anchor σ)
+      anchorsTag covered χOut (actualExplicitMasterLinkProfileBaseJan02 (.haar p))
+      (actualCOuterRadius CLout dOut r v) p (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+    actualCorrectedCurrentHaarMayerJan02 S V T v Qcopy cut sites r Aintact
+      anchorsTag covered χOut (actualExplicitMasterLinkProfileBaseJan02 (.haar p))
+      (actualCOuterRadius CLout dOut r v) p z:=by
+  let A:=Aσ anchor σ
+  let P:=actualExplicitMasterLinkProfileBaseJan02 (.haar p)
+  let localRows:=actualCorrectedShortLocalAffineRowsJan02 T cut sites r Tree A.w ∅ {p.val}
+  have he:=actualExplicitMasterTraceHaarLinkJan02 anchor σ ls q p ht hk
+  have hR:=actualExplicitMasterTraceShortRadiusFullJan02 anchor σ ls z localRows p.val (Or.inr he)
+  have hOut:=actualExplicitMasterTraceShortProfileFullJan02 anchor σ ls z localRows
+    (actualCorrectedProfileAxialFrameJan02 V (actualCorrectedCurrentLinkRootJan02 S p.val))
+    (actualCorrectedProfileCoarseArgsJan02 C.gaugeStep P).toList [p.val]
+    (fun e he0 _=>by
+      have hE:e=p.val:=by simpa using he0
+      subst e
+      exact Or.inr he)
+  unfold actualCorrectedCurrentHaarMayerJan02
+  dsimp only
+  rw [hOut,hR]
+
+/-- LocalPair detector is b-only (empty numerical fine profile
+list); the same Gram, reference flat Gram and V are fixed.
+All long determinant records are also exactly z-independent. -/
+theorem actualExplicitMasterTraceDetFullJan02(anchor:Key)(σ:Signature)(p:Dkeep)
+    (z:Aintact.used→ℝ):
+    let AF:=actualExplicitSameTableFlatGramJan02 S.template V T v cut r dchart cfrozen χfrozen
+    actualCorrectedCurrentDetMayerJan02 S V sites r (Aσ anchor σ) χOut AF
+      (actualExplicitMasterLinkProfileBaseJan02 (.determinant p)) (actualCOuterRadius CLout dOut r v) p (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+    actualCorrectedCurrentDetMayerJan02 S V sites r Aintact χOut AF
+      (actualExplicitMasterLinkProfileBaseJan02 (.determinant p)) (actualCOuterRadius CLout dOut r v) p z:=by
+  cases p with
+  | mk p hp=>
+    cases p <;> simp [actualCorrectedCurrentDetMayerJan02,actualCorrectedShortProfileJan02]
+
+theorem actualExplicitMasterTraceDefaultProfileFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (q:O)(p:actualOldOptionalDefaultRoster432 OG)(ht:globalTicket.val q=.default p)
+    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈σ.members)
+    (z:Aintact.used→ℝ):
+    (actualExplicitMasterLocalOwnerValuesJan02 anchor σ).profile (actualExplicitFullIntactRestrictJan02 anchor σ z) p.val=
+      actualExplicitFullIntactOwnerValuesJan02.profile z p.val:=by
+  let A:=Aσ anchor σ
+  let zc:=actualExplicitFullIntactRestrictJan02 anchor σ z
+  let Xf:=actualExplicitFreshOwnerMovingInputJan02 Aintact
+  let X:=actualExplicitFreshOwnerMovingInputJan02 A
+  let pr:=p.val
+  have hq:=actualExplicitMasterTraceDefaultCoreJan02 anchor σ ls q p ht hk
+  have hRaw:∀ e∈actualExplicitMasterTraceRawJan02 anchor σ ls,
+      A.rawNative zc e=Aintact.rawNative z e:=
+    fun e he=>actualExplicitFullIntactRawLocalJan02 anchor σ z e
+      (actualExplicitMasterTraceRawInClassJan02 anchor σ ls he)
+  change actualOldOwnerProfileValue432 (X zc actualFirstIdentityChannel432)
+      χowner rho δ W cchart Sf Sn covered (actualOldIncomingFlagBad432 (A.rawNative zc) v.t)
+      (actualActiveLink sites C.gaugeStep.L r Tree) (actualOldOccupiedHeldPhysicalRadius432 A zc) pr =
+      actualOldOwnerProfileValue432 (Xf z actualFirstIdentityChannel432)
+      χowner rho δ W cchart Sf Sn covered (actualOldIncomingFlagBad432 (Aintact.rawNative z) v.t)
+      (actualActiveLink sites C.gaugeStep.L r Tree) (actualOldOccupiedHeldPhysicalRadius432 Aintact z) pr
+  apply actualMandatoryProfileReplayJan02
+  · rfl
+  · intro f hf
+    have hpr:p.val= _:=by simpa [pr] using hf
+    rw [hpr] at hq
+    -- X identity-channel physical raw group, literal registered face.
+    change plaquetteGroup (actualOldOrdinarySignedNativeField432 N C.cutF (A.rawNative zc)
+      actualFirstIdentityChannel432) f.1 (orderedFaceAxis f.2 0) (orderedFaceAxis f.2 1)=
+      plaquetteGroup (actualOldOrdinarySignedNativeField432 N C.cutF (Aintact.rawNative z)
+      actualFirstIdentityChannel432) f.1 (orderedFaceAxis f.2 0) (orderedFaceAxis f.2 1)
+    rw [actualOldOrdinarySignedNativeFieldIdentity432,actualOldOrdinarySignedNativeFieldIdentity432]
+    have hr:∀l∈rawFacePhysicalReads432 (f.1,orderedFaceAxis f.2 0,orderedFaceAxis f.2 1),
+        A.rawNative zc l=Aintact.rawNative z l:=fun l hl=>hRaw l (hq.1 hl)
+    unfold plaquetteGroup
+    rw [hr _ (by simp [rawFacePhysicalReads432]),hr _ (by simp [rawFacePhysicalReads432]),
+      hr _ (by simp [rawFacePhysicalReads432]),hr _ (by simp [rawFacePhysicalReads432])]
+  · intro b0 hb0
+    have hpr:p.val= _:=by simpa [pr] using hb0
+    rw [hpr] at hq
+    have hr:∀l∈rawBondCompleteReads432 G b0,A.rawNative zc l=Aintact.rawNative z l:=
+      fun l hl=>hRaw l (hq.1 hl)
+    have hQ:rawPredictor432 G (A.rawNative zc) a b hδ b0=
+        rawPredictor432 G (Aintact.rawNative z) a b hδ b0:=
+      (rawBondAndLikelihoodReadEq432 G (A.rawNative zc) (Aintact.rawNative z) a b hδ b0 hr).1
+    change actualOldOrdinarySignedNativeField432 M C.cutC V actualFirstIdentityChannel432 b0 *
+      (actualOldOrdinarySignedNativeField432 M C.cutC (rawPredictor432 G (A.rawNative zc) a b hδ)
+        actualFirstIdentityChannel432 b0)⁻¹=
+      actualOldOrdinarySignedNativeField432 M C.cutC V actualFirstIdentityChannel432 b0 *
+      (actualOldOrdinarySignedNativeField432 M C.cutC (rawPredictor432 G (Aintact.rawNative z) a b hδ)
+        actualFirstIdentityChannel432 b0)⁻¹
+    simp only [actualOldOrdinarySignedNativeFieldIdentity432,hQ]
+  · intro x hx hcovered
+    have hpr:p.val= _:=by simpa [pr] using hx
+    rw [hpr] at hq
+    exact actualOldIncomingFlagCompleteReadEq432 (A.rawNative zc) (Aintact.rawNative z) v.t x
+      (fun l hl=>hRaw l (hq.1 hl))
+  · intro e he hact
+    have hpr:p.val= _:=by simpa [pr] using he
+    rw [hpr] at hq
+    let q:Link N.val×Fin 3:=(e,0)
+    have hqA:q∈actualOldOrdinaryActiveCols432 N M C.gaugeStep.L sites r Tree:=by
+      simp [actualOldOrdinaryActiveCols432,q,hact]
+    let i:Act:=⟨q,hqA⟩
+    have hi:i∈actualExplicitMasterTraceZJan02 anchor σ ls:=by
+      apply hq.2
+      -- Default coordinate link is {e}; exact physical used
+      -- preimage includes every genuine active color.
+      simp [actualExplicitMasterDefaultCoreJan02,actualOldCurrentDefaultCoordinateLink432,
+        actualOldCurrentPhysicalCoordinateUsed432,actualOldUsedCoordinates_mem432,i,q]
+    exact actualExplicitMasterFullHeldRadiusEqJan02 anchor σ z e
+      (actualExplicitMasterTraceFullLinkUsedJan02 anchor σ ls e (Or.inr ⟨i,hi,rfl⟩))
+  · intro e he hact
+    have hpr:p.val= _:=by simpa [pr] using he
+    rw [hpr] at hq
+    let q:Link N.val×Fin 3:=(e,0)
+    have hqA:q∈actualOldOrdinaryActiveCols432 N M C.gaugeStep.L sites r Tree:=by
+      simp [actualOldOrdinaryActiveCols432,q,hact]
+    let i:Act:=⟨q,hqA⟩
+    have hi:i∈actualExplicitMasterTraceZJan02 anchor σ ls:=by
+      apply hq.2
+      simp [actualExplicitMasterDefaultCoreJan02,actualOldCurrentDefaultCoordinateLink432,
+        actualOldCurrentPhysicalCoordinateUsed432,actualOldUsedCoordinates_mem432,i,q]
+    exact actualExplicitMasterFullHeldRadiusEqJan02 anchor σ z e
+      (actualExplicitMasterTraceFullLinkUsedJan02 anchor σ ls e (Or.inr ⟨i,hi,rfl⟩))
+
+theorem actualExplicitMasterTraceDefaultFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (q:O)(p:actualOldOptionalDefaultRoster432 OG)(ht:globalTicket.val q=.default p)
+    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈σ.members)
+    (z:Aintact.used→ℝ):
+    actualCorrectedCurrentDefaultMayerJan02 S V T v Qcopy cut sites r (Aσ anchor σ)
+      anchorsTag covered (actualExplicitMasterLocalOwnerValuesJan02 anchor σ)
+      χowner cchart (fun _=>actualExplicitMasterDefaultHardRawJan02 p) p (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+    actualCorrectedCurrentDefaultMayerJan02 S V T v Qcopy cut sites r Aintact
+      anchorsTag covered actualExplicitFullIntactOwnerValuesJan02
+      χowner cchart (fun _=>actualExplicitMasterDefaultHardRawJan02 p) p z:=by
+  let A:=Aσ anchor σ
+  let zc:=actualExplicitFullIntactRestrictJan02 anchor σ z
+  let Xf:=actualExplicitFreshOwnerMovingInputJan02 Aintact
+  let R:=actualExplicitMasterDefaultHardRawJan02 p
+  have hq:=actualExplicitMasterTraceDefaultCoreJan02 anchor σ ls q p ht hk
+  have hR:R⊆actualExplicitMasterTraceRawJan02 anchor σ ls:=hq.1
+  have hh:actualCorrectedHardReadProfileJan02 A χowner cchart v.t activeMaster R zc=
+      actualCorrectedHardReadProfileJan02 Aintact χowner cchart v.t activeMaster R z:=by
+    unfold actualCorrectedHardReadProfileJan02 actualCorrectedHardLinkProfileJan02
+    apply Finset.prod_congr rfl
+    intro e he
+    exact congrArg (smallProfile χowner (2*(cchart*v.t)))
+      (actualExplicitMasterFullHeldRadiusEqJan02 anchor σ z e
+        (actualExplicitMasterTraceFullLinkUsedJan02 anchor σ ls e (Or.inl (hR (Finset.mem_filter.mp he).1))))
+  unfold actualCorrectedCurrentDefaultMayerJan02 actualOldOptionalDefaultValue432
+  rw [hh,actualExplicitMasterTraceDefaultProfileFullJan02 anchor σ ls q p ht hk z]
+
+theorem actualExplicitMasterTraceFineTailFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (q:O)(p:H×F×QF)(ht:globalTicket.val q=.fineTail p)
+    (hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈σ.members)
+    (z:Aintact.used→ℝ):
+    actualCorrectedCurrentFineTailMayerJan02 S v cut sites r (Aσ anchor σ)
+      χowner cchart β (actualExplicitMasterFineTailHardRawJan02 p) p (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+    actualCorrectedCurrentFineTailMayerJan02 S v cut sites r Aintact
+      χowner cchart β (actualExplicitMasterFineTailHardRawJan02 p) p z:=by
+  let A:=Aσ anchor σ
+  let zc:=actualExplicitFullIntactRestrictJan02 anchor σ z
+  let R:=actualExplicitMasterFineTailHardRawJan02 p
+  have hraw:=actualExplicitMasterTraceFineTailRawJan02 anchor σ ls q p ht hk
+  have hh:actualCorrectedHardReadProfileJan02 A χowner cchart v.t activeMaster R zc=
+      actualCorrectedHardReadProfileJan02 Aintact χowner cchart v.t activeMaster R z:=by
+    unfold actualCorrectedHardReadProfileJan02 actualCorrectedHardLinkProfileJan02 actualOldOneUsedLinkRadius432
+    apply Finset.prod_congr rfl
+    intro e he
+    exact congrArg (smallProfile χowner (2*(cchart*v.t)))
+      (actualExplicitMasterFullHeldRadiusEqJan02 anchor σ z e
+        (actualExplicitMasterTraceFullLinkUsedJan02 anchor σ ls e (Or.inl (hraw (Finset.mem_filter.mp he).1))))
+  let Ff:=restrictActualRealMomentum
+    (actualEllSymbol (actualOldDiagonalHistory432 C.gaugeHs) C.row.σfine C.row.cdfine C.row.fineRoot)
+  have he:actualOldNativeEllPair432 Ff (actualOldOrdinarySignedNativeField432 N C.cutF (A.rawNative zc) p.1)
+      v.t v.rsel p.2.1 p.2.2.val.1 p.2.2.val.2=
+    actualOldNativeEllPair432 Ff (actualOldOrdinarySignedNativeField432 N C.cutF (Aintact.rawNative z) p.1)
+      v.t v.rsel p.2.1 p.2.2.val.1 p.2.2.val.2:=by
+    apply actualOldNativeEllPairReadEq432
+    intro e he
+    rw [actualOldNativeSignedStoredValue432,actualOldNativeSignedStoredValue432]
+    rw [actualExplicitFullIntactRawLocalJan02 anchor σ z _
+      (actualExplicitMasterTraceRawInClassJan02 anchor σ ls (hraw (Finset.mem_image.mpr ⟨e,he,rfl⟩)))]
+  unfold actualCorrectedCurrentFineTailMayerJan02
+  rw [hh,he]
+
+theorem actualExplicitMasterTraceCurrentMayerFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (q:LocalOpt anchor σ ls)(z:Aintact.used→ℝ)
+:
+    actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χHard χOut CLout dOut q (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+      actualExplicitMasterFullCurrentMayerJan02 χHard χOut CLout dOut
+        (actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls q) z:=by
+  classical
+  let qG:=actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls q
+  have hk:actualOldCurrentOptionalGasKey432 sites r mult Kset O qG∈σ.members:=by
+    rw [←actualExplicitMasterReboundMembersJan02 anchor σ ls]
+    exact (actualOldGammaCurrentOptionalMem432 sites r mult Kset O C.gaugeStep.L C.cutF _ _ qG).mp q.property
+  unfold actualExplicitMasterLocalCurrentMayerJan02 actualExplicitMasterFullCurrentMayerJan02
+  dsimp only
+  cases ht:globalTicket.val qG with
+  | default p=>exact actualExplicitMasterTraceDefaultFullJan02 anchor σ ls qG p ht hk z
+  | rawShort p=>exact actualExplicitMasterTraceRawShortFullJan02 anchor σ ls qG p ht hk z
+  | meanShort p=>exact actualExplicitMasterTraceMeanShortFullJan02 anchor σ ls qG p ht hk z
+  | determinant p=>exact actualExplicitMasterTraceDetFullJan02 anchor σ p z
+  | haar p=>exact actualExplicitMasterTraceHaarFullJan02 anchor σ ls qG p ht hk z
+  | fineTail p=>exact actualExplicitMasterTraceFineTailFullJan02 anchor σ ls qG p ht hk z
+  | coarseTail p=>rfl
+  | loopC2 p short=>
+    exact actualExplicitMasterTraceCClassFullJan02 anchor σ ls qG (.inl p)
+      (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,ht])
+      hk z
+  | classicalC3 p short=>
+    exact actualExplicitMasterTraceCClassFullJan02 anchor σ ls qG (.inr (.inl p))
+      (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,ht])
+      hk z
+  | classicalC4 p short=>
+    exact actualExplicitMasterTraceCClassFullJan02 anchor σ ls qG (.inr (.inr p))
+      (by simp [actualExplicitMasterCKeyOfOptionalJan02,actualExplicitMasterCKeyOfTicketJan02,qG.property,ht])
+      hk z
+  | ratio p=>rfl
 
 theorem actualExplicitMasterTraceOwnerFactorFullJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
