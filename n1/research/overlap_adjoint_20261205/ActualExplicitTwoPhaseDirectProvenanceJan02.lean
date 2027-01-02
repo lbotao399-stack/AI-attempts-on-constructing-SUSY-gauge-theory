@@ -9999,6 +9999,48 @@ theorem actualExplicitMasterCanonicalKeyAnchorJan02(p:GB)(k:Key):
   exact actualExplicitGlobalComponentAnchorMemJan02 DMn SLMn mult sites r Kset O
     C.gaugeStep.L C.cutF globalOrder (GlobalTable p) k
 
+/-- The actual selected component key fibers are a partition
+of the original whole numbered key roster. This is independent
+of any coefficient or auxiliary marginal. -/
+theorem actualExplicitMasterBranchKeyPartitionJan02(p:GB):
+    let S:=fun a:actualExplicitMasterAnchorRosterJan02 p=>
+      (actualExplicitMasterAnchorSignatureJan02 p a.val).members
+    Finset.univ.biUnion S=globalOrder.toFinset ∧
+    (Finset.univ:Finset (actualExplicitMasterAnchorRosterJan02 p)).PairwiseDisjoint S:=by
+  classical
+  intro S
+  constructor
+  · ext k
+    constructor
+    · intro _
+      exact List.mem_toFinset.mpr (hAll k)
+    · intro _
+      obtain ⟨a,ha,hk⟩:=actualExplicitMasterCanonicalKeyAnchorJan02 p k
+      exact Finset.mem_biUnion.mpr ⟨⟨a,ha⟩,Finset.mem_univ _,hk⟩
+  · intro a _ b _ hab
+    apply Finset.disjoint_left.mpr
+    intro k hka hkb
+    have heA:=actualExplicitGlobalComponentAnchorEqOfMemJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) a.val k hka
+    have heB:=actualExplicitGlobalComponentAnchorEqOfMemJan02 DMn SLMn mult sites r Kset O
+      C.gaugeStep.L C.cutF globalOrder (GlobalTable p) b.val k hkb
+    apply hab
+    apply Subtype.ext
+    exact Option.some.inj ((Finset.mem_filter.mp a.property).2.symm.trans
+      (heA.trans (heB.symm.trans (Finset.mem_filter.mp b.property).2)))
+
+/-- Exact product of CENTRAL numerical occurrences over these
+actual numbered original key fibers. For odd exterior factors
+the separate actual selected sign ledger is required. -/
+theorem actualExplicitMasterBranchKeyProductJan02(p:GB){F:Type*}[CommMonoid F](f:Key→F):
+    (globalOrder.map f).prod=
+      ∏a:actualExplicitMasterAnchorRosterJan02 p,
+      ∏k∈(actualExplicitMasterAnchorSignatureJan02 p a.val).members,f k:=by
+  classical
+  rw [←List.prod_toFinset f hOrder]
+  have h:=actualExplicitMasterBranchKeyPartitionJan02 p
+  rw [←h.1,Finset.prod_biUnion h.2]
+
 /-- Equality of canonical genuine selected local families
 identifies every original key trace, hence the full original
 dependent path/basis/region/rare branch. This prevents a
@@ -18568,6 +18610,84 @@ theorem actualExplicitMasterTraceRareProductFullJan02(anchor:Key)(σ:Signature)
   intro k hk
   exact actualExplicitMasterTraceRareKeyFullJan02 anchor σ ls z k
     (by simpa using (List.mem_filter.mp hk).2)
+
+/-- The original full rare-prefix product, one factor for
+every actual numbered key, is the genuine product of local
+prefixes. The representative cannot alter any rare argument
+since the full local source trace is identical. -/
+theorem actualExplicitMasterBranchRareProductFullJan02(p:GB)
+    (hp:p∈allGlobal)(ha:(GlobalTable p).table.admissible)(z:Aintact.used→ℝ):
+    (globalOrder.map (fun k=>actualExplicitMasterFullTraceRareValueJan02 k
+      (actualExplicitGlobalOwnerTraceJan02 p k) χRare z)).prod=
+    ∏a:actualExplicitMasterAnchorRosterJan02 p,
+      actualExplicitMasterLocalRareMassJan02 a.val (actualExplicitMasterAnchorSignatureJan02 p a.val)
+        (actualExplicitMasterLocalRepresentativeJan02 a.val (actualExplicitMasterAnchorSignatureJan02 p a.val)
+          (actualExplicitMasterBranchLocalRecordJan02 p hp ha a)) χRare
+        (actualExplicitFullIntactRestrictJan02 a.val (actualExplicitMasterAnchorSignatureJan02 p a.val) z):=by
+  classical
+  rw [actualExplicitMasterBranchKeyProductJan02]
+  apply Finset.prod_congr rfl
+  intro a _
+  let σ:=actualExplicitMasterAnchorSignatureJan02 p a.val
+  let ls:=actualExplicitMasterBranchLocalRecordJan02 p hp ha a
+  let r0:=actualExplicitMasterLocalRepresentativeJan02 a.val σ ls
+  rw [actualExplicitMasterTraceRareProductFullJan02 a.val σ ls z]
+  unfold actualExplicitMasterFullTraceRareMassJan02 actualExplicitLocalSourceProjectionJan02
+  rw [List.map_map]
+  let l:=globalOrder.filter (fun k=>k∈σ.members)
+  have hset:l.toFinset=σ.members:=by
+    ext k
+    simp [l,hAll]
+  rw [←List.prod_toFinset _ (hOrder.filter _),hset]
+  apply Finset.prod_congr rfl
+  intro k hk
+  rw [actualExplicitMasterBranchLocalKeyTraceJan02 p hp ha a k hk]
+
+/-- Every selected global ratio label belongs to exactly the
+actual component of its original physical optional key.
+The exact finite label roster is not the set of all possible
+endpoints or a color-identified quotient. -/
+theorem actualExplicitMasterBranchRatioPartitionJan02(p:GB):
+    let S:=fun a:actualExplicitMasterAnchorRosterJan02 p=>
+      actualExplicitGlobalMasterLocalRatiosJan02
+        (actualExplicitMasterAnchorSignatureJan02 p a.val)
+    Finset.univ.biUnion S=(Finset.univ:Finset γGlobal)∧
+    (Finset.univ:Finset (actualExplicitMasterAnchorRosterJan02 p)).PairwiseDisjoint S:=by
+  classical
+  intro S
+  have hk:=actualExplicitMasterBranchKeyPartitionJan02 p
+  constructor
+  · ext g
+    simp only [Finset.mem_univ,iff_true]
+    let k:=actualOldCurrentOptionalGasKey432 sites r mult Kset O ⟨globalRatioKey g,hGlobalR g⟩
+    obtain ⟨a,ha,hmem⟩:=actualExplicitMasterCanonicalKeyAnchorJan02 p k
+    exact Finset.mem_biUnion.mpr ⟨⟨a,ha⟩,Finset.mem_univ _,Finset.mem_filter.mpr ⟨Finset.mem_univ _,hmem⟩⟩
+  · intro a ha b hb hab
+    apply Finset.disjoint_left.mpr
+    intro g hga hgb
+    let k:=actualOldCurrentOptionalGasKey432 sites r mult Kset O ⟨globalRatioKey g,hGlobalR g⟩
+    exact (Finset.disjoint_left.mp (hk.2 ha hb hab)
+      (Finset.mem_filter.mp hga).2 (Finset.mem_filter.mp hgb).2)
+
+theorem actualExplicitMasterBranchRatioProductFullJan02(p:GB)
+    (hp:p∈allGlobal)(ha:(GlobalTable p).table.admissible)(z:Aintact.used→ℝ):
+    (∏g:γGlobal,actualExplicitMasterFullRatioMayerJan02 g z)=
+    ∏a:actualExplicitMasterAnchorRosterJan02 p,
+      ∏g:actualExplicitGlobalMasterLocalRatiosJan02 (actualExplicitMasterAnchorSignatureJan02 p a.val),
+      actualExplicitMasterLocalRatioMayerJan02 a.val (actualExplicitMasterAnchorSignatureJan02 p a.val)
+        (actualExplicitMasterBranchLocalRecordJan02 p hp ha a) g
+        (actualExplicitFullIntactRestrictJan02 a.val (actualExplicitMasterAnchorSignatureJan02 p a.val) z):=by
+  classical
+  have h:=actualExplicitMasterBranchRatioPartitionJan02 p
+  rw [←h.1,Finset.prod_biUnion h.2]
+  apply Finset.prod_congr rfl
+  intro a _
+  rw [←Finset.prod_attach]
+  apply Finset.prod_congr rfl
+  intro g _
+  exact (actualExplicitMasterTraceRatioFullJan02 a.val
+    (actualExplicitMasterAnchorSignatureJan02 p a.val)
+    (actualExplicitMasterBranchLocalRecordJan02 p hp ha a) g z).symm
 
 /-- The identical original selected E/K recipe on the full
 pre-default physical chart. Only the proof-bearing Used

@@ -26,3 +26,16 @@ Thus the actual class rare product is the same original product
 evaluated on the one full physical draw, not just equal on the selected
 rare event. This source uses no second ratio/rare factor or Gaussian.
 Source-only.
+
+The actual canonical first-anchor member fibers form a disjoint
+partition of the original complete numbered globalOrder. The new
+actualExplicitMasterBranchKeyProductJan02 applies this to central
+numerical products only (not odd exterior products). For rare weights,
+the actual full per-key trace is exactly the selected local record,
+even when a different representative evaluates that record. Its
+whole original full prefix product consequently factors over the
+actual local rare products. For the original finite selected ratio
+label roster, each label's actual optional gas key is in exactly
+one of those same member fibers; hence its complete original full
+Mayer product likewise factors over its actual local labels, using
+no extra color multiplicity or repeated endpoint normalization.
