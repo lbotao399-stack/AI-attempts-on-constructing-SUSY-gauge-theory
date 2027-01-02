@@ -1,0 +1,22 @@
+START 209 existing 10 remaining
+RUN ActualPhysicalContourPhaseCore432
+PASS 210 ActualPhysicalContourPhaseCore432 4.8s 8b074b60
+RUN ActualPhysicalScalarBoxContour432
+RUN ActualPhysicalSymbolCoverFourier432
+PASS 211 ActualPhysicalScalarBoxContour432 4.8s 22a0771b
+RUN ActualPhysicalScalarCoverAbs432
+PASS 212 ActualPhysicalSymbolCoverFourier432 7.5s 930b7469
+PASS 213 ActualPhysicalScalarCoverAbs432 6.3s 0f801e9d
+RUN ActualOldNativeMfCellFourierDecay432
+RUN ActualOrdinaryA0PhysicalScalarAbsCore432
+PASS 214 ActualOrdinaryA0PhysicalScalarAbsCore432 6.1s b8dad8b5
+RUN ActualOrdinaryA0LiteralPhysicalFourierInversion432
+PASS 215 ActualOldNativeMfCellFourierDecay432 7.5s cd9c193f
+RUN ActualOldNativeA0OrderedFineDifferenceCap432
+PASS 216 ActualOrdinaryA0LiteralPhysicalFourierInversion432 5.6s 34e4d3b3
+PASS 217 ActualOldNativeA0OrderedFineDifferenceCap432 14.2s 116d937e
+RUN ActualOldNativeA0UniformContourDelta432
+PASS 218 ActualOldNativeA0UniformContourDelta432 15.0s a75a5762
+RUN Step05ActualNativeA0AdmittedCoeffAbs432
+PASS 219 Step05ActualNativeA0AdmittedCoeffAbs432 5.5s 5b4171e7
+COMPLETE 219 FAILED 0 BLOCKED 0 PENDING 0

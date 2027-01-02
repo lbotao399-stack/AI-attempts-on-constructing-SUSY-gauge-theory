@@ -1,0 +1,51 @@
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-u13-a0-rebound/ActualOldOrdinaryStationaryRootedGeometry432.lean:24:30: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [̵P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵h̵i̵,̵N̵e̵.̵s̵y̵m̵m̵,̵I̵n̵t̵.̵c̵a̵s̵t̵_̵a̵d̵d̵]̵[̲h̲i̲,̲ ̲N̲e̲.̲s̲y̲m̲m̲,̲ ̲I̲n̲t̲.̲c̲a̲s̲t̲_̲a̲d̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-u13-a0-rebound/ActualOldOrdinaryStationaryRootedGeometry432.lean:24:71: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-u13-a0-rebound/ActualOldOrdinaryStationaryRootedGeometry432.lean:48:25: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  simp [P̵i̵.̵s̵i̵n̵g̵l̵e̵_̵a̵p̵p̵l̵y̵,̵hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-u13-a0-rebound/ActualOldOrdinaryStationaryRootedGeometry432.lean:52:107: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  simp only [List.length_append, ̲List.length_cons, ̲List.length_nil,
+  ̲ ̲ ̲ ̲ ̲actualOldOrdinaryOriginalReverseLength432, ̲Prod.f̵st̵,̵P̵r̵o̵d̵.̵s̵nd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/8020d1d0ddba/restore-native/native-recovery-u13-a0-rebound/ActualOldOrdinaryStationaryRootedGeometry432.lean:52:116: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  simp only [List.length_append, ̲List.length_cons, ̲List.length_nil,
+  ̲ ̲ ̲ ̲ ̲actualOldOrdinaryOriginalReverseLength432, ̲Prod.fst,̵P̵r̵o̵d̵.̵s̵n̵d̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Step17Source.Occupied.Marked.actualOldOrdinaryStationarySignedNetLength432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryStationaryLiftEndpointAdvance432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryShortestRouteLiftLength432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryStationaryRootLoopLiftLength432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryStationaryWrouteLength432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldOrdinaryStationaryWindingScarce432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
