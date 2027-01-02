@@ -25641,3 +25641,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [TreeTail](n1/research/overlap_adjoint_20261205/SelectedSector/TreeTail/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/362ddd820f31d4c5fdf20fbc5b54014d205478fa) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/97b1becf3c59f3bdc6819301d627c78e7a1adcae). Integrated the simultaneous positive excesses on the actual T0 transition using the union of stored keys once. The input curvature costs remain. Next control the maximum accumulated excess over all observed scales on the original normalized vacuum and ordered sources.
 
 Staged trust-zero replay covered 1,974 modules, 17,814 constants and 7,605 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Running maxima under literal blocking and the massless finite law
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/PathMaximum/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[PathMaximum](n1/research/overlap_adjoint_20261205/SelectedSector/PathMaximum/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/f00ff867247caf7cb50899f33072050ecc163d23) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/9b66cfed3ed60b692d54fa07f84c52d8666a828b). Bounded the largest centered gain over every nonempty finite path constructed from literal transitions. The massless vacuum pays exp(−t) without a factor counting scales. The ordered source estimate still pays its absolute ratio. Next control this ratio on the original physical rows.
+
+Staged trust-zero replay covered 1,988 modules, 17,977 constants and 7,641 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.

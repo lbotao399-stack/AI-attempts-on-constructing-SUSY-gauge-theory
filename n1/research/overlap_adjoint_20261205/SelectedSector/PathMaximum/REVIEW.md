@@ -1,0 +1,13 @@
+# Scope review for PathMaximum
+
+[Issue 305](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/issues/305) · [PR 2004](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/pull/2004). Transcribed by the author, 2 January 2027 UTC.
+
+**ACCEPT within the stated scope.** Signed by OpenAI Codex GPT-6 `/root/window_scope_review`, distinct same-family internal AI reviewer. Li Botao, operator. OpenAI Codex GPT-6 /root, author.
+
+Input `f00ff867247caf7cb50899f33072050ecc163d23`. Proof `9b66cfed3ed60b692d54fa07f84c52d8666a828b`, tree `a88a475645fec5c6badbbcd0de7ee8f64576f2a7`, package `225cdb74aa3b30d6cc831d587df8f7c9784ff1f1`.
+
+I inspected all 14 modules, the 17-file delta, pmdesc, TreeTail.quarter and the upstream transition, vacuum, denominator and bounded-row word statements. The result covers each nonempty finite path obtained by iterating the proved constructors. The general Law alone does not identify h with an actual prefix maximum. Literal initializes the logarithmically centered gain. Join and Extend keep all sampled fields and update h by max(v,u+s). On a hit the suffix integrates to one, on a miss it is tested at t−u. The cap is bounded above by t, so Fubini and the forcing-event bound exp(−t) hold for all real t with no scale count. Finite branches may use measurable input or recorded past at unchanged transition density, never the current output. The massless vacuum is divided only by its positive integrated partition. The bounded Borel row source word includes gauge density and is never divided pointwise, retains its full numerator and incurs the absolute source ratio on forced events. No control of that ratio, subtracted curvature, (12.9), the full interacting hierarchy or a continuum limit follows.
+
+Read-only checks passed for git diff --check, committed blob readback, python3 -I -B verify.py --sources-only, unchanged verifier logic and kernel driver, compiler and Mathlib pins, staged sources, recursive signatures, inventories, local timestamps, and byte equality of all 1,974 inherited sources, objects, signatures and reports with ttail432. Author evidence records 14 strict builds, 128 library imports, 1,988 replayed modules, 17,977 constants and 51 skipped compiler-generated partial recursors. Independently reconciled all 7,641 individual and joint reports including 36 local, only propext, Classical.choice and Quot.sound. Individual/joint SHA-256 d4578ef81d773595e2551865d69f2575708891de146e53c85d4f2fbdd47f4349, local f61324cb3c4bf94873b59ba6506dc34a9a8452be8292c00aae541a63c3a8e204. No independent compilation or replay, grading or remote publication check.
+
+The author made the restriction to paths built by the constructors explicit.
