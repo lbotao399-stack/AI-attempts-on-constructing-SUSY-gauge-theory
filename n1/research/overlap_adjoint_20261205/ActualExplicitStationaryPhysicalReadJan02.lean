@@ -83,8 +83,8 @@ def explicitGraphBankRead (G : ExplicitGraphState N)
       exact ⟨fun _ _=>Equiv.refl _,fun _ _ p=>Empty.elim p,
         fun _ _ p=>Empty.elim p,fun _ _ p=>Empty.elim p,fun _ _ p=>Empty.elim p⟩
   | some g =>
-      exact (explicitDegreeAverageRead U V r hr 1 g.first g.cut cut stride a).add
-        (explicitDegreeAverageRead U V r hr 2 g.second g.cut cut stride a)
+      exact (explicitDegreeAverageRead U V r hr 1 (actualRawGraphColorProjectFirstJan02 g.first) g.cut cut stride a).add
+        (explicitDegreeAverageRead U V r hr 2 (actualRawGraphColorProjectSecondJan02 g.second) g.cut cut stride a)
 
 def explicitIncomingBankRead (G : ExplicitGraphState N) (s : ActualSmoothOccupiedStep)
     (cut : Paper.Lattice N) (a : ℝ) :
@@ -97,6 +97,29 @@ def explicitIncomingBankRead (G : ExplicitGraphState N) (s : ActualSmoothOccupie
   actualOldHistoryStationaryReindexRead432
     (explicitGraphBankRead U0 V0 r0 (fun e he=>hr (e.1+c,e.2) he) G (cut-c) 1 a)
     (fun i=>(i.1-c,i.2))
+
+/-- Exact structural incoming lift of the SAME projected prior
+bank. Color projection changes coefficient tensors but never
+the numbered spatial path labels. -/
+theorem explicitIncomingBankReadLiftIsoJan02 (G:ExplicitGraphState N)
+    (s:ActualSmoothOccupiedStep)(cut:Paper.Lattice N)(a:ℝ):
+    (explicitIncomingBankRead U V r hr G s cut a).liftIso=
+      explicitIncomingLiftIso G s U V cut r r a:=by
+  cases G with
+  | none=>
+      simp [explicitIncomingBankRead,explicitGraphBankRead,explicitIncomingLiftIso,
+        actualOldHistoryStationaryReindexRead432,ActualCountablePathReadAgreement432.liftIso]
+  | some g=>
+      unfold explicitIncomingBankRead explicitGraphBankRead explicitIncomingLiftIso
+        actualOldHistoryStationaryReindexRead432 ActualCountablePathReadAgreement432.liftIso
+      congr 1
+      funext i j
+      ext p
+      rcases p with p|p <;>
+        rcases p with ⟨t,g',q⟩ <;>
+        simp [explicitDegreeAverageRead,explicitDegreeRead,
+          ActualCountablePathReadAgreement432.add,
+          ActualCountablePathReadAgreement432.channelPush]
 
 /-- The explicit scalar pair reads the complete actual physical based
 loop words for both ordered occurrences. Its unmarked color row is
