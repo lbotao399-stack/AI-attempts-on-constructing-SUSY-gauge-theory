@@ -64,5 +64,5 @@ for n,L in product((1,2,4,7), (3,9)):
         assert len(endpoints)==n*L
 
 cases = ((1,(3,), (2,)), (2,(9,), (3,)), (3,(3,3),(2,3)),
-         (2,(3,9),(2,2)), (3,(3,3,3),(2,2,2)), (2,(9,3),(2,2)))
+         (2,(3,9),(2,2)), (3,(3,3,3),(2,2,2)), (2,(9,3),(2,2)), (2,(3,),(5,)), (1,(9,),(5,)), (1,(3,3),(5,6)))
 print(f"PASS: exact centered digit, wrap, tail law, and moments on {sum(run(*p) for p in cases)} literal one-axis paths")

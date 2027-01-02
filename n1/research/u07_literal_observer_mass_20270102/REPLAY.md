@@ -12,8 +12,8 @@ python "$d/check_degree_three.py"
 
 The recorded finite test results are in CHECK-PATHS.log and
 CHECK-MASS.log. The path test uses exact integer and rational
-arithmetic, all selected endpoints and tails on six varying-ratio
-one-axis instances, and 7,299 literal paths; the four-axis model
+arithmetic, all selected endpoints and tails on nine varying-ratio
+one-axis instances (including the original m≥5 smoothing regime), and 243,981 literal paths; the four-axis model
 is the Cartesian product. The mass test uses exact rational
 polynomial arithmetic for 360 positive-mass evaluations across
 nullity 0,4,8,12, distinct positive heights and multiple
@@ -35,18 +35,19 @@ From the repository root, with LEAN_PATH set to the dependency lock's
 built library roots:
 
 ```sh
-lean --trust=0 -j1 -DwarningAsError=true -o /tmp/U07PathMass.olean n1/research/u07_literal_observer_mass_20270102/PathMass.lean
+lean --trust=0 -j1 -DwarningAsError=true -o /tmp/U07NativePathMass.olean n1/research/u07_literal_observer_mass_20270102/PathMass.lean
 ```
 
-The recorded clean run exited zero. All five declarations in
+The recorded clean run exited zero. All six declarations in
 CHECK-LEAN.log depend on only propext, Classical.choice, Quot.sound
 (or their subset), with no custom axioms or sorry. It checks
-the literal finite-site equiv and endpoint formula, unique preimage,
+the literal finite-site equiv and endpoint formula (including the
+actual nested tuple Site shape), unique preimage,
 and exact row/column probability masses, not the full historical
 native physical module family. The object SHA256 is
-6ea131da899a4178de172fcdbd850282a9d300d01236b1b525d00a4bdc2989a5,
+35131bacd636184a498485c8b721e31258ec69db7e57d551f9288e6c4f22e9cf,
 and CHECK-LEAN.log SHA256 is
-748f1b0ad1a720b936157383eafa432f43b260028aefe423d56e345b83f56896.
+c6a7f14370ac42ec117f216b01a8da260cdf9b6f6272298de7ce0ac59b13d52b.
 The geometric moment and mass degree source arguments in the packet
 are analytical and separately finite-test replayed, not asserted
 as additional Lean theorems.

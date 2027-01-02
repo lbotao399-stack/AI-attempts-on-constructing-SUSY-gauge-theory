@@ -1,4 +1,6 @@
 import Mathlib.Data.ZMod.Basic
+import Mathlib.Data.Fin.Tuple.Basic
+import Mathlib.Tactic.FinCases
 import Mathlib.Data.Real.Basic
 import Mathlib.Logic.Equiv.Fin.Basic
 import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
@@ -114,6 +116,38 @@ theorem column_mass (tail : Tail → Fine n L) (z : Fine n L) :
     _ = ∑ q : Tail, C := Finset.sum_congr rfl (fun q _ => hs q)
     _ = _ := by
       simp [C]
+
+/-! The historical actual source uses the literal nested product of
+four Fin coordinates, rather than functions on Fin 4. This
+equivalence fills the exact shape of its supplied child map. -/
+abbrev NativeSite (m : ℕ) := Fin m × Fin m × Fin m × Fin m
+
+def nativeSiteEquiv (m : ℕ) : NativeSite m ≃ (Fin 4 → Fin m) where
+  toFun x := ![x.1,x.2.1,x.2.2.1,x.2.2.2]
+  invFun f := (f 0,f 1,f 2,f 3)
+  left_inv := by intro x; rfl
+  right_inv := by intro f; funext i; fin_cases i <;> rfl
+
+def fineCoordinates : NativeSite (n*L) ≃ Fine n L :=
+  (nativeSiteEquiv (n*L)).trans (Equiv.piCongrRight (fun _ =>
+    (ZMod.finEquiv (n*L)).toEquiv))
+
+def nativeChild (c : Fine n L) :
+    NativeSite n × NativeSite L ≃ NativeSite (n*L) :=
+  (Equiv.prodCongr (nativeSiteEquiv n) (nativeSiteEquiv L)).trans
+    ((firstBox n L c).trans (fineCoordinates n L).symm)
+
+theorem native_endpoint_formula (c : Fine n L) (r : NativeSite n)
+    (d : NativeSite L) (i : Fin 4) :
+    fineCoordinates n L (nativeChild n L c (r,d)) i =
+      ((nativeSiteEquiv L d i).val+L*(nativeSiteEquiv n r i).val : ℕ)+c i := by
+  have h : fineCoordinates n L (nativeChild n L c (r,d)) =
+      firstBox n L c (nativeSiteEquiv n r,nativeSiteEquiv L d) := by
+    exact (fineCoordinates n L).apply_symm_apply _
+  rw [h]
+  exact endpoint_formula n L c (nativeSiteEquiv n r) (nativeSiteEquiv L d) i
+
+#print axioms U07LiteralObserver.native_endpoint_formula
 
 #print axioms U07LiteralObserver.zmodFin_value
 #print axioms U07LiteralObserver.endpoint_formula
