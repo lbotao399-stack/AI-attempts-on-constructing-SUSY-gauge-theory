@@ -27,8 +27,7 @@ theorem gatheredOrdinalNodup(hN:keys.Nodup): (gatheredOrdinals n owner keys).Nod
   apply List.nodup_flatMap.mpr
   refine ⟨fun k _=>List.Nodup.filter _ (List.nodup_finRange _),?_⟩
   apply hN.imp
-  intro k k' hkk
-  intro i hi hi'
+  intro k k' hkk i hi hi'
   have h1:owner i=k:=of_decide_eq_true (List.mem_filter.mp hi).2
   have h2:owner i=k':=of_decide_eq_true (List.mem_filter.mp hi').2
   exact hkk (h1.symm.trans h2)
@@ -41,7 +40,7 @@ theorem gatheredOrdinalPerm(hN:keys.Nodup):
   rw [(gatheredOrdinalNodup n owner keys hN).count,
     (show (selectedOrdinals n owner keys).Nodup from
       List.Nodup.filter _ (List.nodup_finRange _)).count]
-  rw [gatheredOrdinalMem n owner keys i]
+  simp [gatheredOrdinalMem n owner keys i]
 
 theorem gatheredOrdinalOrdered(hN:keys.Nodup):
     (gatheredOrdinals n owner keys).mergeSort (fun a b=>decide (a≤b))=
@@ -49,7 +48,7 @@ theorem gatheredOrdinalOrdered(hN:keys.Nodup):
   have hP:((gatheredOrdinals n owner keys).mergeSort (fun a b=>decide (a≤b))).Perm
       (selectedOrdinals n owner keys):=
     (List.mergeSort_perm _ _).trans (gatheredOrdinalPerm n owner keys hN)
-  apply hP.eq_of_pairwise'
+  refine List.Perm.eq_of_pairwise' (r:=fun a b:Fin n=>a≤b) ?_ ?_ hP
   · exact List.pairwise_mergeSort' _ _
   · unfold selectedOrdinals
     have hS:(List.finRange n).Pairwise (· < ·):=by
@@ -68,13 +67,14 @@ theorem gatheredFirstOrdered (record:Fin n→ℕ×P)
       (fun i=>decide (owner i=k))).map record)=
       (gatheredOrdinals n owner keys).map record:=by
     simp [gatheredOrdinals,List.map_flatMap]
-  rw [hmap,←List.map_mergeSort (r:=fun i j:Fin n=>decide(i≤j))
-    (s:=fun x y:ℕ×P=>decide(x.1≤y.1)) (fun a _ b _=>by simp [hidx])]
+  rw [hmap,←List.map_mergeSort (r:=fun i j:Fin n=>decide (i≤j))
+    (s:=fun x y:ℕ×P=>decide (x.1≤y.1)) (fun a _ b _=>by simp [hidx])]
   rw [gatheredOrdinalOrdered n owner keys hN]
 
-/-- A true partial role decoder commutes with filtering by its
+/- A true partial role decoder commutes with filtering by its
 original key when each present role carries the unique key through
 the induced role predicate. This is literal list order. -/
+omit [DecidableEq K] in
 theorem filterMapPhysicalSelected {R:Type}(f:K→Option R)
     (p:K→Bool)(q:R→Bool)
     (h:∀k r,f k=some r→p k=q r)(ks:List K):
@@ -84,7 +84,14 @@ theorem filterMapPhysicalSelected {R:Type}(f:K→Option R)
   | cons k ks ih=>
     cases he:f k with
     | none=>cases hp:p k <;> simp [hp,he,ih]
-    | some r=>have hr:=h k r he
+    | some r=>
+      have hr:=h k r he
       cases hq:q r <;> simp [hr,hq,he,ih]
 end
 end U07ActualAssignedOrdinal
+#print axioms U07ActualAssignedOrdinal.gatheredOrdinalMem
+#print axioms U07ActualAssignedOrdinal.gatheredOrdinalNodup
+#print axioms U07ActualAssignedOrdinal.gatheredOrdinalPerm
+#print axioms U07ActualAssignedOrdinal.gatheredOrdinalOrdered
+#print axioms U07ActualAssignedOrdinal.gatheredFirstOrdered
+#print axioms U07ActualAssignedOrdinal.filterMapPhysicalSelected

@@ -1,0 +1,6 @@
+'U07ActualAssignedOrdinal.gatheredOrdinalMem' depends on axioms: [propext, Quot.sound]
+'U07ActualAssignedOrdinal.gatheredOrdinalNodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualAssignedOrdinal.gatheredOrdinalPerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualAssignedOrdinal.gatheredOrdinalOrdered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualAssignedOrdinal.gatheredFirstOrdered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualAssignedOrdinal.filterMapPhysicalSelected' depends on axioms: [propext]
