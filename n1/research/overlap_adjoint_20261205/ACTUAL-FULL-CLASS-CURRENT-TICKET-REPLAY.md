@@ -38,3 +38,14 @@ on the literal original full and class worker. No compact all-z price
 is asserted to be small. No arbitrary numerical replay callback or
 second draw is introduced. Native compilation still pending, as are
 the original global signed product and all-depth true population.
+
+The actual original optional roster OptΓ is exactly the subset of the
+global selected O whose original optional gas key lies in that true
+component. These sets disjointly cover O by the original component
+partition. The original GammaOptionalProduct theorem separates its
+literal selected ratio keys and complement; a ratio label contributes
+the original unit to the nonratio worker, so the complement product
+equals the full unit-ratio optional product. The actual local base
+also contains exactly its one original rare prefix. Consequently the
+whole full original unit-ratio optional and rare product is the product
+of actual local base coefficients, with B and ratio products separate.

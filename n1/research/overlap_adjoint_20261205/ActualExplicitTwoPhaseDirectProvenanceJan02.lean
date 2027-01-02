@@ -20006,6 +20006,119 @@ theorem actualExplicitMasterTraceCurrentMayerFullJan02(anchor:Key)(σ:Signature)
       hk z
   | ratio p=>rfl
 
+/-- The local base is exactly the original optional product
+with the separate ratio labels set to their original unit,
+times its one genuine rare prefix. Reenter the physical
+full current workers on exactly these same actual labels. -/
+theorem actualExplicitMasterLocalBaseFullJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)(z:Aintact.used→ℝ):
+    actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χHard χOut CLout dOut χRare
+      (actualExplicitFullIntactRestrictJan02 anchor σ z)=
+    (∏q∈LocalOpt anchor σ ls, if hq:q∈O then
+      actualExplicitMasterFullCurrentMayerJan02 χHard χOut CLout dOut ⟨q,hq⟩ z else 0)*
+      (actualExplicitMasterFullTraceRareMassJan02 σ
+        (actualExplicitMasterLocalRepresentativeJan02 anchor σ ls) χRare z:ℂ):=by
+  classical
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let zc:=actualExplicitFullIntactRestrictJan02 anchor σ z
+  let v0:=fun q x=>if hq:q∈LocalOpt anchor σ ls then
+      actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χHard χOut CLout dOut ⟨q,hq⟩ x else 0
+  have hRatio:∀g:actualExplicitGlobalMasterLocalRatiosJan02 σ,
+      v0 (actualExplicitGlobalMasterLocalRatioKeyJan02 σ g) zc=1:=by
+    intro g
+    have hmem:=actualExplicitMasterLocalRatioOptMemJan02 anchor σ ls g
+    unfold v0
+    rw [dif_pos hmem]
+    unfold actualExplicitMasterLocalCurrentMayerJan02
+    dsimp only
+    have he:actualExplicitMasterLocalOptionalKeyJan02 anchor σ ls
+        ⟨actualExplicitGlobalMasterLocalRatioKeyJan02 σ g,hmem⟩=
+          ⟨globalRatioKey g.val,hGlobalR g.val⟩:=by apply Subtype.ext; rfl
+    rw [he,globalTicket.property g.val]
+  have hsplit:=actualOldGammaOptionalProduct432 sites r mult Kset O C.gaugeStep.L C.cutF
+    (GlobalTable p).table.decorated (actualExplicitMasterReboundComponentJan02 anchor σ ls)
+    (actualExplicitGlobalMasterLocalRatioKeyJan02 σ)
+    (actualExplicitMasterLocalRatioOptMemJan02 anchor σ ls) v0 zc
+  simp_rw [hRatio,Finset.prod_const_one,one_mul] at hsplit
+  unfold actualExplicitMasterLocalDirectBaseJan02 actualOldGammaNonRatioBase432
+  change (∏q∈actualOldGammaNonRatioOptional432 sites r mult Kset O C.gaugeStep.L C.cutF
+      (GlobalTable p).table.decorated (actualExplicitMasterReboundComponentJan02 anchor σ ls)
+      (actualExplicitGlobalMasterLocalRatioKeyJan02 σ),v0 q zc)*
+      (actualExplicitMasterLocalRareMassJan02 anchor σ p χRare zc:ℂ)=_
+  rw [←hsplit,actualExplicitMasterTraceRareProductFullJan02 anchor σ ls z]
+  congr 1
+  apply Finset.prod_congr rfl
+  intro q hq
+  have ho:q∈O:=Finset.filter_subset _ _ hq
+  unfold v0
+  rw [dif_pos hq,dif_pos ho]
+  exact actualExplicitMasterTraceCurrentMayerFullJan02 anchor σ ls ⟨q,hq⟩ z
+
+/-- Actual optional roster partition: whole original O, not
+a global numerical mask or a selected coefficient subset. -/
+theorem actualExplicitMasterBranchOptionalRosterJan02(p:GB)
+    (hp:p∈allGlobal)(ha:(GlobalTable p).table.admissible):
+    let S:=fun a:actualExplicitMasterAnchorRosterJan02 p=>
+      LocalOpt a.val (actualExplicitMasterAnchorSignatureJan02 p a.val)
+        (actualExplicitMasterBranchLocalRecordJan02 p hp ha a)
+    Finset.univ.biUnion S=O ∧
+      (Finset.univ:Finset (actualExplicitMasterAnchorRosterJan02 p)).PairwiseDisjoint S:=by
+  classical
+  intro S
+  have hs:∀a,S a⊆O:=fun a=>Finset.filter_subset _ _
+  have hm:∀a (q:O),q.val∈S a↔actualOldCurrentOptionalGasKey432 sites r mult Kset O q∈
+    (actualExplicitMasterAnchorSignatureJan02 p a.val).members:=by
+    intro a q
+    unfold S
+    rw [actualOldGammaCurrentOptionalMem432,actualExplicitMasterReboundMembersJan02]
+  constructor
+  · ext q
+    constructor
+    · intro h
+      obtain ⟨a,_,h⟩:=Finset.mem_biUnion.mp h
+      exact hs a h
+    · intro hq
+      let q0:O:=⟨q,hq⟩
+      obtain ⟨a,ha',hk⟩:=actualExplicitMasterCanonicalKeyAnchorJan02 p
+        (actualOldCurrentOptionalGasKey432 sites r mult Kset O q0)
+      exact Finset.mem_biUnion.mpr ⟨⟨a,ha'⟩,Finset.mem_univ _,(hm ⟨a,ha'⟩ q0).mpr hk⟩
+  · intro a ha' b hb hab
+    apply Finset.disjoint_left.mpr
+    intro q hqa hqb
+    let q0:O:=⟨q,hs a hqa⟩
+    exact (Finset.disjoint_left.mp ((actualExplicitMasterBranchKeyPartitionJan02 p).2 ha' hb hab)
+      ((hm a q0).mp hqa) ((hm b q0).mp hqb))
+
+/-- The original full OPTIONAL unit-ratio and rare products
+give exactly the product of actual resolved local bases.
+Owner and ratio products stay separate; assigned optional
+prior roles are the original unit. -/
+theorem actualExplicitMasterBranchBaseProductFullJan02(p:GB)
+    (hp:p∈allGlobal)(ha:(GlobalTable p).table.admissible)(z:Aintact.used→ℝ):
+    (∏q∈O,if hq:q∈O then actualExplicitMasterFullCurrentMayerJan02 χHard χOut CLout dOut ⟨q,hq⟩ z else 0)*
+      ((globalOrder.map (fun k=>actualExplicitMasterFullTraceRareValueJan02 k
+        (actualExplicitGlobalOwnerTraceJan02 p k) χRare z)).prod:ℂ)=
+    ∏a:actualExplicitMasterAnchorRosterJan02 p,
+      actualExplicitMasterLocalDirectBaseJan02 a.val (actualExplicitMasterAnchorSignatureJan02 p a.val)
+        (actualExplicitMasterBranchLocalRecordJan02 p hp ha a) χHard χOut CLout dOut χRare
+        (actualExplicitFullIntactRestrictJan02 a.val (actualExplicitMasterAnchorSignatureJan02 p a.val) z):=by
+  classical
+  have h:=actualExplicitMasterBranchOptionalRosterJan02 p hp ha
+  let f:=fun q=>if hq:q∈O then actualExplicitMasterFullCurrentMayerJan02 χHard χOut CLout dOut ⟨q,hq⟩ z else 0
+  have he:=congrArg (fun t:Finset Optional=>∏q∈t,f q) h.1.symm
+  change (∏q∈O,f q)*_ = _
+  rw [he,Finset.prod_biUnion h.2,actualExplicitMasterBranchRareProductFullJan02 p hp ha z]
+  push_cast
+  rw [←Finset.prod_mul_distrib]
+  apply Finset.prod_congr rfl
+  intro a _
+  let σ:=actualExplicitMasterAnchorSignatureJan02 p a.val
+  let ls:=actualExplicitMasterBranchLocalRecordJan02 p hp ha a
+  rw [actualExplicitMasterLocalBaseFullJan02 a.val σ ls z]
+  congr 1
+  -- the full rare and local rare prefix agree on all ordered arguments.
+  exact congrArg Complex.ofReal (actualExplicitMasterTraceRareProductFullJan02 a.val σ ls z)
+
 theorem actualExplicitMasterTraceOwnerFactorFullJan02(anchor:Key)(σ:Signature)
     (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
     (z:Aintact.used→ℝ)
