@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "compiler": "Lean 4.32.0",
+  "source_revision": "0aaaa2bcfc610ded9eafad8036c438bb4ea571a0",
+  "tracked_source_path": "n1/research/u04_actual_generated_finite_wick_base_owner432_20261230/OriginalActualExteriorCoefficientRead851.lean",
+  "tracked_source_git_blob": "623ab2691bdc44c0e795f17f4de65dce85fb0106",
+  "scope": "Exact tracked original exterior coefficient read, canonical open basis and original ordered open product. Sequential original native module replay, not full actual compiler.",
+  "source_sha256": "7ee250693dae1ee7c15aa9ab4f12171555c53d9db6c0e81326d8f28658c5a428",
+  "log_sha256": "f22f8a1f26afecd43a136a89544fbce82821638163513a578dd22e114bdeff06",
+  "axiom_reports": 3,
+  "nonstandard_axioms": false,
+  "warnings": 0,
+  "errors": 0
+}

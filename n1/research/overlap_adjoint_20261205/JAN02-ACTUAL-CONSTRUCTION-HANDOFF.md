@@ -83,7 +83,9 @@ not copies of definitions or a replay of the direct candidate.
 | OriginalActualWickRecordDecoration851 | `152634061e0a441a3103b6f2fed7adfac97c2cb5` | 9 |
 | OriginalActualWickUniqueness851 | `8e71329bad7f5b2aac8862a9609155d5436314ea` | 13 |
 
-Total: 8 modules, 59 standard axiom reports. Each has the exact source,
+| OriginalActualExteriorCoefficientRead851 | `623ab2691bdc44c0e795f17f4de65dce85fb0106` | 3 |
+
+Total: 9 modules, 62 standard axiom reports. Each has the exact source,
 log and JSON receipt in this packet. Other copied finite
 Wick/ordinal/rare/read leaves have separate receipts and scope.
 No direct compiler native pass is implied.
