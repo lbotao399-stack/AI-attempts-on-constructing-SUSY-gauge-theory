@@ -6989,6 +6989,182 @@ theorem actualExplicitMasterResolvedJointPriceJan02(anchor:Key)(σ:Signature)
   simp only [hsame]
   simpa [A,p,B0,erare,actualExplicitMasterLocalOwnerRatioBaseWeightJan02] using h
 
+/-- Actual ONE R0 for the SUM of the absolute selected
+output coefficients. The post-Wick output mass is priced as
+one genuine positive score on the same original Used density,
+never by summing independent per-output R0 upper bounds. -/
+theorem actualExplicitMasterResolvedJointOutputMassPriceJan02(anchor:Key)(σ:Signature)
+    (ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (wp0:((Aσ anchor σ).used→ℝ)→ActualOldWickPrimitivePrice432 WMaster)
+    (Wcap:∀z,ActualExplicitMasterNinePriceReceiptJan02 anchor σ z (wp0 z))
+    (dp:((Aσ anchor σ).used→ℝ)→ActualPostGraphKey DMn.shape→ℝ)
+    (sp:((Aσ anchor σ).used→ℝ)→ActualClosedScalarKey SLMn.shape→ℝ)
+    (hDgraph:∀z r,‖(actualExplicitMasterClassPostGraphJan02 anchor σ).coeff z r.1 r.2.1 r.2.2‖≤dp z r)
+    (hSL:∀z r,‖(actualExplicitMasterClassPostScalarJan02 anchor σ).coeff z r.1 r.1 r.2‖≤sp z r)
+    (hregion:∀j i z,‖(actualExplicitMasterClassRegionWordJan02 anchor σ j i z).term.1‖≤regionPrice j i)
+    (hHard:∀e x,0≤χHard e x∧χHard e x≤1)
+    (hInt:∀e x,0≤χInt e x∧χInt e x≤1)
+    (hRareRange:∀e x,0≤χRare e x∧χRare e x≤1)
+    (hχflat:∀x,0≤x→x≤1→χowner x=1)
+    (hRareR:0<δRare*standardScale/2)
+    (vprice:LocalOpt anchor σ ls→ℝ)
+    (hCurrent:∀q z,‖actualExplicitMasterLocalCurrentMayerJan02 anchor σ ls χHard χOut CLout dOut q z‖≤vprice q)
+    (odd:Mark→Bool)
+    (hr:0≤r)(hβ:0<β.re)(c:ℝ)
+    (hw:∀h,0≤OG.w h)(hsum:∑h,OG.w h=1)
+    (ownerLift:ℕ)(hLift:∀h i k,|(T.sites h).lift i k|≤(ownerLift:ℤ))
+    (hOwnerLift:ownerLift≤(C.gaugeStep.J+3)*C.gaugeStep.L)
+    (hOwnerCut:(cut:ℝ)≤C.gaugeStep.L*r)
+    (hOwnerStage:200+12*((C.gaugeStep.J:ℝ)+3)≤r)
+    (hNumLive:∀owner∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,∀z,
+      let OV:=actualExplicitMasterLocalOwnerValuesJan02 anchor σ
+      actualOldReverseSelectedOwnerFactor432 OG OV β owner z≠0→
+      GeneratedOwnerNumerics OG.sites OG.r owner OG.fine OG.noise OG.coarse OG.compl OG.affine
+        (OV.rows z) OG.w OG.selected (OV.cur z) (OV.mean z) β OG.frozen OG.fsite
+        (OV.sg z) OG.anchorsDe OG.anchorsTag OG.anchorsPr OG.kindPr
+        (OV.detLog z) (OV.likelihood z) (OV.profile z) c v.t)
+    (C0:Matrix (Aσ anchor σ).used (Aσ anchor σ).used ℝ)
+    (hQ:(actualHeldLocalPrecision (Aσ anchor σ).w (Aσ anchor σ).rows (Aσ anchor σ).used y).PosDef)
+    {Kc ac Sc:ℝ}(hK:0<Kc)
+    (hC:(β.re • actualHeldLocalPrecision (Aσ anchor σ).w (Aσ anchor σ).rows (Aσ anchor σ).used y)*C0=1)
+    (hcap:(Kc • (1:Matrix (Aσ anchor σ).used (Aσ anchor σ).used ℝ)-C0).PosSemidef)
+    (ha:0≤ac)(has:2*ac≤1/(2*Kc))
+    {ratioRoot:ℝ}(hRootSmall:ratioRoot≤1)(hRatioReserve:32*ratioRoot≤1/(2*Kc))
+    (hRoot:∀i:Act,(∑g:γGlobal,if i∈ratioEndpoints (globalLab g)
+      then ratioGlobalPrice anchor σ g else 0)≤ratioRoot)
+    (k:ℕ)(hSc:0≤Sc)
+    (hScore:∀z,
+      actualExplicitMasterLocalSelectedScalarPriceJan02 anchor σ ls χHard z*
+      actualExplicitMasterPostTotalPriceJan02 anchor σ (dp z) (sp z)*
+      actualExplicitMasterLocalSelectedWickBarePriceJan02 anchor σ ls (wp0 z)≤
+      Sc*(1+∑i,(z i)^2)^k)
+    (hFactorMeas:Measurable (actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls
+      (actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χHard χOut CLout dOut χRare) (fun _=>1)))
+    (hAssignedMeas:∀out,Measurable (let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+      let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+      let d:=actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp
+      actualExplicitMasterLocalAssignedAtJan02 anchor σ p hp χHard χInt
+        (allClassMargins anchor σ ls) odd out d)):
+    let x:=actualExplicitMasterLocalRatioXJan02 anchor σ ls
+    let A:=Aσ anchor σ
+    let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+    let B:=(∏owner∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,
+      Real.exp (-β.re*c*v.t^2*(nativeOwnerCount OG.sites OG.r owner:ℝ)/2))*
+        actualExplicitMasterLocalBasePriceJan02 anchor σ ls vprice
+    let price:=ENNReal.ofReal B*
+      (ENNReal.ofReal ((∏g,x g)^4*Real.exp ((8+16*Kc*(2:ℝ))*(∑g,x g))))^(1/4:ℝ)*
+      (ENNReal.ofReal (Real.exp ((2*ac*Kc*(3:ℝ)-ac*(δRare*standardScale/2)^2)*
+        ((actualExplicitMasterRareLinkSetJan02 σ p).card:ℝ))))^(1/4:ℝ)*
+      (ENNReal.ofReal (Sc^2*((2*k).factorial:ℝ)*
+        (4*(1+Kc)*((Fintype.card A.used:ℝ)+1))^(2*k)*Real.exp (3/4)))^(1/2:ℝ)
+    let R0:ℝ:=(ENNReal.ofReal ((‖β‖/β.re)^((Fintype.card A.used:ℝ)/2))*price).toReal
+    Integrable (fun z=>(∑out:Finset (SignedSlot NS),‖actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+      (allClassMargins anchor σ ls) odd out z‖)*‖actualComplexDensity
+        (actualHeldLocalPrecision A.w A.rows A.used y) β z‖) ∧
+    (∫z,(∑out:Finset (SignedSlot NS),‖actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+      (allClassMargins anchor σ ls) odd out z‖)*‖actualComplexDensity
+        (actualHeldLocalPrecision A.w A.rows A.used y) β z‖)≤R0:=by
+  classical
+  let F0:=actualExplicitMasterLocalRatioF0Jan02 anchor σ ls
+  let x:=actualExplicitMasterLocalRatioXJan02 anchor σ ls
+  let d:=actualExplicitMasterLocalRatioDJan02 anchor σ ls
+  obtain ⟨hF0,hRatio,hd,hx,hD,hsmall,hmF,hFbound⟩:=
+    actualExplicitMasterLocalRatioF0DataJan02 anchor σ ls hK hRootSmall hRatioReserve hRoot
+  let A:=Aσ anchor σ
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let hp:=actualExplicitMasterLocalRepresentativeMemJan02 anchor σ ls
+  let ass:=actualExplicitMasterActualLocalAssignmentJan02 anchor σ p hp
+  let base:=actualExplicitMasterLocalDirectBaseJan02 anchor σ ls χHard χOut CLout dOut χRare
+  let assigned:=fun out=>actualExplicitMasterLocalAssignedAtJan02 anchor σ p hp χHard χInt
+    (allClassMargins anchor σ ls) odd out ass
+  let score:=fun z:A.used→ℝ=>((∑out:Finset (SignedSlot NS),‖assigned out z‖):ℂ)
+  let P0:=fun z:A.used→ℝ=>Sc*(1+∑i,(z i)^2)^k
+  let B0:=actualExplicitMasterLocalBasePriceJan02 anchor σ ls vprice
+  let erare:=actualExplicitMasterRareUsedColorJan02 anchor σ p hp
+  have hprofile:∀z e,0≤actualExplicitPhysicalRareProfileJan02 A χRare z e∧
+      actualExplicitPhysicalRareProfileJan02 A χRare z e≤1:=
+    fun z e=>hRareRange e _
+  have hb:∀z,‖base z‖≤B0:=fun z=>
+    actualExplicitMasterLocalBasePriceBoundJan02 anchor σ ls χHard χRare χOut CLout dOut
+      vprice hCurrent hprofile z
+  have hB0:0≤B0:=(norm_nonneg (base 0)).trans (hb 0)
+  have hsc:∀z,‖score z‖≤P0 z:=by
+    intro z
+    have hsum0:0≤∑out:Finset (SignedSlot NS),‖assigned out z‖:=
+      Finset.sum_nonneg fun _ _=>norm_nonneg _
+    rw [show ‖score z‖=∑out:Finset (SignedSlot NS),‖assigned out z‖ by
+      simp [score,Real.norm_eq_abs,abs_of_nonneg hsum0]]
+    calc
+      _≤∑out:Finset (SignedSlot NS),actualExplicitMasterLocalAssignedPositiveEnvelopeJan02
+        anchor σ ls wp0 dp sp χHard z out:=by
+          apply Finset.sum_le_sum
+          intro out _
+          exact actualExplicitMasterAssignedPriceBoundJan02 anchor σ ls wp0 Wcap dp sp hDgraph hSL hregion
+            χHard χInt hHard hInt (allClassMargins anchor σ ls) odd out z
+      _≤_:= (actualExplicitMasterLocalAssignedOutputMassJan02 anchor σ ls wp0 dp sp χHard z
+        (hDgraph z) (hSL z)
+        (actualExplicitMasterLocalSelectedScalarPriceNonnegJan02 anchor σ ls χHard χInt
+          hHard hInt (allClassMargins anchor σ ls) hregion z)).trans (hScore z)
+  have hrare:∀z,¬(∀j:actualExplicitMasterRareLinkSetJan02 σ p,
+      (δRare*standardScale/2)^2≤∑a:Fin 3,(z (erare (j,a)))^2)→base z=0:=by
+    intro z hf
+    push_neg at hf
+    obtain ⟨e,he⟩:=hf
+    have hsq:=actualExplicitMasterRareColorSquareJan02 anchor σ p hp e z
+    have hle:actualOldOccupiedUsedNoiseRadius432 A z e.val≤δRare*standardScale/2:=by
+      have hn:0≤actualOldOccupiedUsedNoiseRadius432 A z e.val:=Real.sqrt_nonneg _
+      nlinarith
+    have hplateau:actualExplicitPhysicalRareProfileJan02 A χRare z e.val=1:=by
+      unfold actualExplicitPhysicalRareProfileJan02 actualCorrectedDefaultRareProfileJan02
+      exact actualCorrectedSmallProfileOneJan02 _ _ _ hRareR (Real.sqrt_nonneg _) hle hχflat
+    exact actualExplicitMasterLocalBaseRareSupportJan02 anchor σ ls χHard χRare χOut CLout dOut
+      z e.val e.property hplateau
+  let factor:=actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls base (fun _=>1)
+  have hfactor:∀z score,actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls base score z=
+      factor z*score z:=by
+    intro z score
+    unfold factor actualExplicitMasterLocalOwnerRatioBaseWeightJan02 actualOldReverseLocalOwnerScalarWeight432
+    simp
+  have hsame:∀z,(∑out:Finset (SignedSlot NS),
+      ‖actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+        (allClassMargins anchor σ ls) odd out z‖)=
+      ‖actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls base score z‖:=by
+    intro z
+    have hu:∀out,actualExplicitMasterLocalWeightedAtJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+        (allClassMargins anchor σ ls) odd out z=factor z*assigned out z:=by
+      intro out
+      rw [actualExplicitMasterLocalWeightedAsOwnerScoreJan02 anchor σ ls χHard χInt χRare χOut CLout dOut
+        (allClassMargins anchor σ ls) odd out z]
+      exact hfactor z (assigned out)
+    simp_rw [hu,norm_mul]
+    rw [←Finset.mul_sum,hfactor]
+    rw [norm_mul]
+    have h0:0≤∑out:Finset (SignedSlot NS),‖assigned out z‖:=
+      Finset.sum_nonneg fun _ _=>norm_nonneg _
+    simp [score,Real.norm_eq_abs,abs_of_nonneg h0]
+  have hMeas:Measurable (actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls base score):=by
+    rw [show actualExplicitMasterLocalOwnerRatioBaseWeightJan02 anchor σ ls base score=
+      fun z=>factor z*score z from funext (fun z=>hfactor z score)]
+    apply Measurable.mul hFactorMeas
+    have hA:∀out,Measurable (assigned out):=hAssignedMeas
+    have hsum:Measurable (fun z=>∑out:Finset (SignedSlot NS),‖assigned out z‖):=by fun_prop
+    fun_prop
+  have hNoInner:∀owner∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,∀h p,
+      actualInnerUnionMask OG.sites OG.r owner (OG.affine h p)=true→OG.selected h p=false:=by
+    intro owner _ h p
+    exact actualExplicitMasterNoInnerJan02 ownerLift hLift
+      (actualExplicitMasterOwnerDelayJan02 ownerLift hOwnerLift hOwnerCut hOwnerStage) owner h p
+  have h:=XuGap.ActualGeneratedComponentIntegrated851.actualOldReverseLocalOwnerLiveScalarPrice432
+    OG (actualExplicitMasterLocalOwnerValuesJan02 anchor σ)
+    (actualExplicitMasterLocalOwnersJan02 anchor σ ls) hr β hβ c v.t hw hsum hNoInner hNumLive
+    (actualExplicitMasterLocalRatioMayerJan02 anchor σ ls) base score F0 P0 B0 hF0 hB0 hRatio hb hsc
+    erare (δRare*standardScale/2) hrare
+    (actualHeldLocalPrecision A.w A.rows A.used y) C0 hQ hK hC hcap ha has d x hd hx hD hsmall hmF hFbound
+    k hSc (by fun_prop) (fun z=>⟨by positivity,le_rfl⟩) hMeas
+  simp only [hsame]
+  simpa [A,p,B0,erare,actualExplicitMasterLocalOwnerRatioBaseWeightJan02] using h
+
+
 /-- Every retained first-basis/mark record is exactly one
 original numbered role in the same component. Role ordinal
 is preserved even when its two first sets are empty. -/
