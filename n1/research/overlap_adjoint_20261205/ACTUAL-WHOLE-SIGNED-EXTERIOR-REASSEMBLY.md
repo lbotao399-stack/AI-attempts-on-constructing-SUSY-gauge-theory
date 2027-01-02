@@ -61,3 +61,16 @@ The external shuffle is computed from the original actual first-mark
 trace on each selected component, by the literal original external
 split sign against its remaining ordered component mark union.
 No extra parity convention is introduced.
+
+The intermediate actual one-normalizer Fubini source now extends from
+the selected Used union all the way back to the original full Aintact
+draw: `actualExplicitMasterBranchFullUsedEquivJan02` is its literal
+coordinate subtype equivalence, `...FullUsedDensityJan02` uses the
+original used-coordinate window and exact complex quadratic/partition
+reindex, and `...FullLocalProductIntegralJan02` first takes the genuine
+principal marginal and then the proved component fiber product. This
+source theorem integrates the actual selected component product on the
+full original normalized density, not on a different law. Its
+integrability input is the actual product times that same full density;
+the separate exact global signed selected identity above identifies
+the literal whole coefficient with that product.

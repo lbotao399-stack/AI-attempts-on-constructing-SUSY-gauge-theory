@@ -16464,6 +16464,138 @@ theorem actualExplicitMasterBranchActualLocalProductIntegralJan02(p:GB)
   simpa only [MeasurableEquiv.coe_piCongrLeft,Function.comp_def,hE,
     actualExplicitMasterLocalResolvedIntegralJan02,f] using h
 
+/-- The original full Aintact chart contains every coordinate
+of the genuine selected union. Restrict only this output index;
+do not modify the full held Gram or choose a new chart. -/
+def actualExplicitMasterBranchFullUsedJan02(p:GB):Finset Aintact.used:=
+  Finset.univ.filter (fun i=>i.val∈actualExplicitMasterBranchUsedUnionJan02 p)
+
+def actualExplicitMasterBranchFullUsedEquivJan02(p:GB):
+    actualExplicitMasterBranchFullUsedJan02 p≃actualExplicitMasterBranchUsedUnionJan02 p where
+  toFun i:=⟨i.val.val,(Finset.mem_filter.mp i.property).2⟩
+  invFun i:=⟨⟨i.val,actualExplicitFullIntactUsedJan02 i.val⟩,
+    Finset.mem_filter.mpr ⟨Finset.mem_univ _,i.property⟩⟩
+  left_inv i:=by apply Subtype.ext; apply Subtype.ext; rfl
+  right_inv i:=by apply Subtype.ext; rfl
+
+/-- The actual principal covariance of the genuine selected
+union inside full Aintact is the exact covariance previously
+used by the original component-fiber product, reindexed only. -/
+theorem actualExplicitMasterBranchFullUsedDensityJan02(p:GB)
+    (hCov:(wMaster.cov Aintact.rows).PosDef)
+    (z:actualExplicitMasterBranchFullUsedJan02 p→ℝ):
+    let U:=actualExplicitMasterBranchUsedUnionJan02 p
+    let V0:=actualExplicitMasterBranchFullUsedJan02 p
+    let e:=actualExplicitMasterBranchFullUsedEquivJan02 p
+    let C0:=y•((wMaster.cov Aintact.rows).submatrix (fun i:U=>i.val) (fun i:U=>i.val))
+    actualComplexDensity
+      (actualHeldLocalPrecision (actualUsedCoordinateWindow Aintact.w Aintact.used)
+        Aintact.rows V0 y) β z=
+      actualComplexDensity C0⁻¹ β (z∘e.symm):=by
+  classical
+  intro U V0 e C0
+  let Q:=((actualUsedCoordinateWindow Aintact.w Aintact.used).cov Aintact.rows).submatrix
+      (fun i:V0=>i.val) (fun i:V0=>i.val)
+  have hQ:y•Q=C0.submatrix e e:=by
+    ext i j
+    rfl
+  have hPD:Q.PosDef:=by
+    apply originalSelectedCovariancePD944
+    · exact originalSelectedCovariancePD944 _ hCov ⟨Subtype.val,Subtype.val_injective⟩
+    · exact ⟨Subtype.val,Subtype.val_injective⟩
+  have hInv:(y•Q)⁻¹=actualHeldLocalPrecision
+      (actualUsedCoordinateWindow Aintact.w Aintact.used) Aintact.rows V0 y:=by
+    apply Matrix.inv_eq_right_inv
+    change (y•Q)*(y⁻¹•Q⁻¹)=1
+    rw [Matrix.smul_mul,Matrix.mul_smul,smul_smul,mul_inv_cancel₀ hy.ne',one_smul,
+      Matrix.mul_nonsing_inv _ ((Matrix.isUnit_iff_isUnit_det _).mp hPD.isUnit)]
+  rw [←hInv,hQ,actualExplicitBranchInverseReindexJan02]
+  unfold actualComplexDensity
+  rw [originalQuadraticReindex944,originalPartitionReindex944]
+
+/-- Exact full original normalized marginal on the actual
+selected product, after dropping ONLY the truly unused full
+Aintact coordinates. The pointwise global signed exterior
+identity is separate; no global assigned factor is defined by
+this product. -/
+theorem actualExplicitMasterBranchFullLocalProductIntegralJan02(p:GB)
+    (hp:p∈allGlobal)(ha:(GlobalTable p).table.admissible)
+    (odd:Mark→Bool)(out:actualExplicitMasterAnchorRosterJan02 p→Finset (SignedSlot NS))
+    (hCov:(wMaster.cov Aintact.rows).PosDef)(hβ:0<β.re)
+    (hI:Integrable (fun z:Aintact.used→ℝ=>
+      (∏a:actualExplicitMasterAnchorRosterJan02 p,
+        actualExplicitMasterLocalWeightedAtJan02 a.val
+          (actualExplicitMasterAnchorSignatureJan02 p a.val)
+          (actualExplicitMasterBranchLocalRecordJan02 p hp ha a)
+          χHard χInt χRare χOut CLout dOut
+          (allClassMargins a.val (actualExplicitMasterAnchorSignatureJan02 p a.val)
+            (actualExplicitMasterBranchLocalRecordJan02 p hp ha a))
+          odd (out a) (actualExplicitFullIntactRestrictJan02 a.val
+            (actualExplicitMasterAnchorSignatureJan02 p a.val) z))*
+      actualComplexDensity (actualHeldLocalPrecision Aintact.w Aintact.rows Aintact.used y) β z)):
+    (∫z:Aintact.used→ℝ,
+      (∏a:actualExplicitMasterAnchorRosterJan02 p,
+        actualExplicitMasterLocalWeightedAtJan02 a.val
+          (actualExplicitMasterAnchorSignatureJan02 p a.val)
+          (actualExplicitMasterBranchLocalRecordJan02 p hp ha a)
+          χHard χInt χRare χOut CLout dOut
+          (allClassMargins a.val (actualExplicitMasterAnchorSignatureJan02 p a.val)
+            (actualExplicitMasterBranchLocalRecordJan02 p hp ha a))
+          odd (out a) (actualExplicitFullIntactRestrictJan02 a.val
+            (actualExplicitMasterAnchorSignatureJan02 p a.val) z))*
+      actualComplexDensity (actualHeldLocalPrecision Aintact.w Aintact.rows Aintact.used y) β z)=
+      ∏a:actualExplicitMasterAnchorRosterJan02 p,
+        actualExplicitMasterLocalResolvedIntegralJan02 a.val
+          (actualExplicitMasterAnchorSignatureJan02 p a.val)
+          (actualExplicitMasterBranchLocalRecordJan02 p hp ha a) odd (out a):=by
+  classical
+  let U:=actualExplicitMasterBranchUsedUnionJan02 p
+  let V0:=actualExplicitMasterBranchFullUsedJan02 p
+  let e:=actualExplicitMasterBranchFullUsedEquivJan02 p
+  let C0:=y•((wMaster.cov Aintact.rows).submatrix (fun i:U=>i.val) (fun i:U=>i.val))
+  let f:=fun z:U→ℝ=>∏a:actualExplicitMasterAnchorRosterJan02 p,
+    actualExplicitMasterBranchLocalFactorJan02 p hp ha odd out a (fun i=>z i.val)
+  let g:=fun z:V0→ℝ=>f (z∘e.symm)
+  have hf:∀z:Aintact.used→ℝ,g (fun i:V0=>z i.val)=
+      ∏a:actualExplicitMasterAnchorRosterJan02 p,
+        actualExplicitMasterLocalWeightedAtJan02 a.val
+          (actualExplicitMasterAnchorSignatureJan02 p a.val)
+          (actualExplicitMasterBranchLocalRecordJan02 p hp ha a)
+          χHard χInt χRare χOut CLout dOut
+          (allClassMargins a.val (actualExplicitMasterAnchorSignatureJan02 p a.val)
+            (actualExplicitMasterBranchLocalRecordJan02 p hp ha a))
+          odd (out a) (actualExplicitFullIntactRestrictJan02 a.val
+            (actualExplicitMasterAnchorSignatureJan02 p a.val) z):=by
+    intro z
+    unfold g f
+    apply Finset.prod_congr rfl
+    intro a _
+    unfold actualExplicitMasterBranchLocalFactorJan02
+    congr 1
+    funext i
+    exact congrArg z (Subtype.ext rfl)
+  have hi:Integrable (fun z:Aintact.used→ℝ=>g (fun i:V0=>z i.val)*
+      actualComplexDensity (actualHeldLocalPrecision Aintact.w Aintact.rows Aintact.used y) β z):=by
+    simpa only [hf] using hI
+  simp_rw [←hf]
+  rw [actualExplicitTraceNestedIntegralJan02 Aintact.w Aintact.rows Aintact.used V0
+    y hy β hβ hCov g hi]
+  simp_rw [actualExplicitMasterBranchFullUsedDensityJan02 p hCov]
+  let w:=fun z:U→ℝ=>f z*actualComplexDensity C0⁻¹ β z
+  have hP:=volume_measurePreserving_piCongrLeft (fun _:U=>ℝ) e
+  have he:∀z:V0→ℝ,(Equiv.piCongrLeft (fun _:U=>ℝ) e) z=z∘e.symm:=by
+    intro z
+    funext i
+    rw [Equiv.piCongrLeft_apply_eq_cast]
+    simp [Function.comp_def]
+  have hReindex:(∫z:V0→ℝ,w (z∘e.symm))=∫z:U→ℝ,w z:=by
+    simpa only [MeasurableEquiv.coe_piCongrLeft,he] using hP.integral_comp' w
+  change (∫z:V0→ℝ,w (z∘e.symm))=_
+  rw [hReindex]
+  unfold w
+  simpa only [f,mul_comm] using
+    actualExplicitMasterBranchActualLocalProductIntegralJan02 p hp ha odd out hCov hβ
+
 /-- Literal trace-specific complete raw and explicit Z
 population. Distinct classes may have different outside
 completions, but one selected trace never requires their
