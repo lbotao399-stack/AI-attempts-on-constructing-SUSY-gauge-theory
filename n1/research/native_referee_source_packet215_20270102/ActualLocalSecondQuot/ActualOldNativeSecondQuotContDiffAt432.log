@@ -1,0 +1,6 @@
+'Step17Source.Occupied.Marked.actualOldNativeSecondQuotFromTaylorError432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Step17Source.Occupied.Marked.actualOldNativeSecondQuotContDiffAt432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

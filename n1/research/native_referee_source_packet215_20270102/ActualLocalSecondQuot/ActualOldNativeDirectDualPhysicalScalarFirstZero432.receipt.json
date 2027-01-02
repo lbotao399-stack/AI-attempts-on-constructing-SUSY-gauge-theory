@@ -1,0 +1,14 @@
+{
+  "module": "ActualOldNativeDirectDualPhysicalScalarFirstZero432",
+  "sourceSHA256": "b9f63ed0a8110f27bca4d566cf42494ee81d49dc5bd89379f511fe7cd79a1bdc",
+  "logSHA256": "9b6e30cfa1aaf67050f419a650afb0fbd054f36bcbafd93f4b57df393e72a9e8",
+  "objectSHA256": "b1c4165f697c5042a311e5ded5c9a1aaccecb1757cd5d20d343d7bb049055cd7",
+  "directImportObjects": {
+    "ActualOldNativeInvariantColorLinearZero432": "15716681e457128c3c52b2bc421f5daf9862587951616ec2d6d52cb1a8f2a515",
+    "ActualOldNativeDirectStationaryCoarseLogGauge432": "aadb61cfa73313e792ac666a211ef6d4c6a5d87aef523e6fcd881f2c4518e1e2",
+    "ActualOldFrameExpGroupCore432": null,
+    "Mathlib.Analysis.Calculus.FDeriv.Linear": null
+  },
+  "exit": 0,
+  "wallSeconds": 127.02338892700209
+}

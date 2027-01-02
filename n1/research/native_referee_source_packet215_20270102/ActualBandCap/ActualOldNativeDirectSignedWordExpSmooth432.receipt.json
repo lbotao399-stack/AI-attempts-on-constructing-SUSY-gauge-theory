@@ -1,0 +1,15 @@
+{
+  "module": "ActualOldNativeDirectSignedWordExpSmooth432",
+  "sourceSHA256": "892d73b28bf5b3a3f5c903b1952573474bb9233e19803193d1ff630ffcd745cf",
+  "logSHA256": "3a82dce006c18493cbd274611b565c226e296042449fefd86ff9959620fe83cb",
+  "objectSHA256": "1d369829529e76790baf9900fb8b6bfeab542526c1ffd7f8a41a8e616701d08f",
+  "directImportObjects": {
+    "ActualOldNativeFirstW1CoarseBandPureWeak432": null,
+    "ActualOldFrameExpSmooth432": null,
+    "ActualFrameExpScalarAndChord432": null,
+    "Mathlib.Analysis.Calculus.ContDiff.Operations": null,
+    "Mathlib.Tactic.FunProp": null
+  },
+  "exit": 0,
+  "wallSeconds": 66.9437476560015
+}

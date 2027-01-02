@@ -1,0 +1,12 @@
+{
+  "module": "ActualOldNativeSecondQuotContDiffAt432",
+  "sourceSHA256": "c5efa9212f1edbd1f52a5c55c690ea8e0b279b5741fb2bf29895afbe6a83ee87",
+  "logSHA256": "2aed7e8fe7ba689dc073dbee1c77649f23107ec727cd7fe0d1da1086d014267b",
+  "objectSHA256": "77112cf2a16f1aa3a359c9c196983741d810f27d382781b25b8bda71d2d2946d",
+  "directImportObjects": {
+    "Mathlib.Analysis.Calculus.Taylor": null,
+    "Mathlib.Topology.Algebra.Order.Field": null
+  },
+  "exit": 0,
+  "wallSeconds": 107.68159901000035
+}
