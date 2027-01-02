@@ -1,0 +1,3 @@
+PASS 350 exact variable-ratio/order Abel checks (depth ≤39)
+PASS 99 fixed-endpoint reverse-tail column checks, exact rational moments
+PASS 3 exact row and column lifted-length bounds; finite roster only
