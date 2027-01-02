@@ -1,0 +1,1 @@
+Strict Lean4.32 exact original ordered mixed rectangular product and weighted row/column contraction. Root transfer polynomial/triangle and nonnegative primitive budgets explicit. This is algebra on the SAME physical ordered lists, not actual numerical primitive price or a proof of local differentiability. No score.
