@@ -1,0 +1,9 @@
+alpha 0 nonzero first-jet monomials 132
+first witness (jet=0 base; jet j+1 derivative j) [(0, 0, 0), (0, 2, 1), (1, 0, 2)] I
+alpha 1 nonzero first-jet monomials 132
+first witness (jet=0 base; jet j+1 derivative j) [(0, 0, 0), (0, 2, 1), (1, 2, 2)] 1/2
+alpha 2 nonzero first-jet monomials 132
+first witness (jet=0 base; jet j+1 derivative j) [(0, 0, 0), (0, 0, 1), (3, 3, 2)] 1
+alpha 3 nonzero first-jet monomials 132
+first witness (jet=0 base; jet j+1 derivative j) [(0, 0, 0), (0, 0, 1), (1, 2, 2)] -1
+PASS 80 exact moment formulas and first jet enumeration.

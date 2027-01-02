@@ -1,0 +1,6 @@
+alpha 0 distinct candidate monomials 12 all coefficients exactly zero
+alpha 1 distinct candidate monomials 12 all coefficients exactly zero
+alpha 2 distinct candidate monomials 12 all coefficients exactly zero
+alpha 3 distinct candidate monomials 12 all coefficients exactly zero
+PASS 384 exact ordered summands in the constant-field zeroth-moment Fierz cancellation.
+PASS 256 exact spin-tensor cyclic Fierz entries.

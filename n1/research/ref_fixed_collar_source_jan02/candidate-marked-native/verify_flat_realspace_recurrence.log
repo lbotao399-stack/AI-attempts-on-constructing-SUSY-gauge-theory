@@ -1,0 +1,13 @@
+mu 0 k 0 anchored blocks 2
+mu 0 k 1 anchored blocks 198
+mu 0 k 2 anchored blocks 4286
+mu 1 k 0 anchored blocks 2
+mu 1 k 1 anchored blocks 198
+mu 1 k 2 anchored blocks 4286
+mu 2 k 0 anchored blocks 2
+mu 2 k 1 anchored blocks 198
+mu 2 k 2 anchored blocks 4286
+mu 3 k 0 anchored blocks 2
+mu 3 k 1 anchored blocks 198
+mu 3 k 2 anchored blocks 4286
+PASS 149 independent exact spatial recurrence/moment identities.
