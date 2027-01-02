@@ -1,0 +1,1 @@
+Genuine fixed L,m,B,sigma,etaA,K,Acap choose positive a=min sign/corrector rates and eps joint threshold before physical fields, both stride and corrector rate admissible; no physical cap claim. Strict native; narrow U13 scope review.
