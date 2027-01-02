@@ -18772,6 +18772,110 @@ theorem actualExplicitMasterLocalRatioRootProductExactJan02(anchor:Key)(σ:Signa
   dsimp only
   rw [Finset.prod_mul_distrib,←Real.exp_sum,Finset.mul_sum]
 
+/-- Literal one-trace positive product after the actual
+reference normalization, owner and rare gains. This is the
+price fed to original connected positive rooted population;
+not an arbitrary trace weight. The actual rooted primitive
+envelopes must dominate these exact selected factors. -/
+def actualExplicitMasterCanonicalRootAbsorbedPriceJan02
+    (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))
+    (anchor:Key)(σ:Signature)(ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (ρ c Kc ac:ℝ)(hBandη:0<C.η)(hBandK:0<C.K):ℝ:=
+  let b:=actualHistoricalOutputCoverJan02 H.x0 H.ratio H.level
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let Sc:=(actualExplicitMasterLocalWeightedStaticScoreCapsJan02 anchor σ ls ρ
+    (actualExplicitMasterStaticPriorRolePriceJan02 actualExplicitMasterHistoricalGroupedCapJan02)
+    (actualExplicitMasterStaticNineCapJan02 anchor σ
+      (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor σ hBandη hBandK))
+    (actualExplicitMasterStaticPostGraphCapJan02 anchor σ)
+    (actualExplicitMasterStaticPostScalarCapJan02 anchor σ)).prod
+  let vprice:=actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χHard χOut CLout dOut
+  Real.exp (108*(C.gaugeStep.L:ℝ)^4*(2*(b:ℝ)+1)^4*
+      (actualHistoricalCoverNumberJan02 b σ.support:ℝ)/(1+Real.log y)^60)*
+    (∏o∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,
+      Real.exp (-c*Real.exp (2*(Real.log (Real.log y))^2)*
+        (nativeOwnerCount OG.sites OG.r o:ℝ)/4))*
+    actualExplicitMasterLocalBasePriceJan02 anchor σ ls vprice*
+    actualExplicitMasterLocalRatioRootProductJan02 anchor σ ls Kc*
+    Real.exp (-ac*(δRare*standardScale/2)^2*
+      ((actualExplicitMasterRareLinkSetJan02 σ p).card:ℝ)/8)*
+    Sc*Real.exp (3/8)
+
+theorem actualExplicitMasterCanonicalRootAbsorbedPriceBoundJan02
+    (H:ActualExplicitMasterHistoricalScaleReceiptJan02 (S:=S) (v:=v) (y:=y))
+    (anchor:Key)(σ:Signature)(ls:actualExplicitGlobalMasterDistinctLocalRosterJan02 anchor σ)
+    (ρ c Kc ac:ℝ)(hBandη:0<C.η)(hBandK:0<C.K)
+    (hLog:0<1+Real.log y)(hβ:0<β.re)(hScale:y≤2*β.re)
+    (hStrip:|β.im|≤3*y/(1+Real.log y)^30)(hc:0≤c)(ha:0≤ac)
+    (hRare:6*Kc≤(δRare*standardScale/2)^2/2)
+    (hV:∀q,0≤actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χHard χOut CLout dOut q)
+    (hSc:0≤(actualExplicitMasterLocalWeightedStaticScoreCapsJan02 anchor σ ls ρ
+      (actualExplicitMasterStaticPriorRolePriceJan02 actualExplicitMasterHistoricalGroupedCapJan02)
+      (actualExplicitMasterStaticNineCapJan02 anchor σ
+        (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor σ hBandη hBandK))
+      (actualExplicitMasterStaticPostGraphCapJan02 anchor σ)
+      (actualExplicitMasterStaticPostScalarCapJan02 anchor σ)).prod):
+    actualExplicitMasterCanonicalResolvedRootPriceJan02 anchor σ ls ρ c Kc ac hBandη hBandK≤
+      actualExplicitMasterCanonicalRootAbsorbedPriceJan02 H anchor σ ls ρ c Kc ac hBandη hBandK:=by
+  classical
+  let b:=actualHistoricalOutputCoverJan02 H.x0 H.ratio H.level
+  let A:=Aσ anchor σ
+  let p:=actualExplicitMasterLocalRepresentativeJan02 anchor σ ls
+  let x:=actualExplicitMasterLocalRatioXJan02 anchor σ ls
+  let Sc:=(actualExplicitMasterLocalWeightedStaticScoreCapsJan02 anchor σ ls ρ
+      (actualExplicitMasterStaticPriorRolePriceJan02 actualExplicitMasterHistoricalGroupedCapJan02)
+      (actualExplicitMasterStaticNineCapJan02 anchor σ
+        (actualExplicitMasterUniformWickBoundsFromSourceJan02 anchor σ hBandη hBandK))
+      (actualExplicitMasterStaticPostGraphCapJan02 anchor σ)
+      (actualExplicitMasterStaticPostScalarCapJan02 anchor σ)).prod
+  let vprice:=actualExplicitMasterLocalCurrentUniformPriceJan02 anchor σ ls χHard χOut CLout dOut
+  let B0:=actualExplicitMasterLocalBasePriceJan02 anchor σ ls vprice
+  let oldO:=∏o∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,
+      Real.exp (-β.re*c*v.t^2*(nativeOwnerCount OG.sites OG.r o:ℝ)/2)
+  let newO:=∏o∈actualExplicitMasterLocalOwnersJan02 anchor σ ls,
+      Real.exp (-c*Real.exp (2*(Real.log (Real.log y))^2)*
+        (nativeOwnerCount OG.sites OG.r o:ℝ)/4)
+  let oldD:=(‖β‖/β.re)^((Fintype.card A.used:ℝ)/2)
+  let newD:=Real.exp (108*(C.gaugeStep.L:ℝ)^4*(2*(b:ℝ)+1)^4*
+      (actualHistoricalCoverNumberJan02 b σ.support:ℝ)/(1+Real.log y)^60)
+  let oldR:=Real.exp ((2*ac*Kc*(3:ℝ)-ac*(δRare*standardScale/2)^2)*
+        ((actualExplicitMasterRareLinkSetJan02 σ p).card:ℝ)/4)
+  let newR:=Real.exp (-ac*(δRare*standardScale/2)^2*
+      ((actualExplicitMasterRareLinkSetJan02 σ p).card:ℝ)/8)
+  let X:=actualExplicitMasterLocalRatioRootProductJan02 anchor σ ls Kc
+  have hB0:0≤B0:=by
+    unfold B0 actualExplicitMasterLocalBasePriceJan02
+    apply Finset.prod_nonneg
+    intro q _
+    split
+    · exact hV _
+    · exact le_rfl
+  have hX:0≤X:=by
+    unfold X actualExplicitMasterLocalRatioRootProductJan02
+    dsimp only
+    apply Finset.prod_nonneg
+    intro g _
+    dsimp [actualExplicitMasterLocalRatioXJan02,actualOldOneUsedRatioX432,ratioPrice]
+    positivity
+  have hD:oldD≤newD:=actualExplicitMasterNarrowTrialCoverLossJan02 anchor σ b hLog hβ hScale hStrip
+  have hO:oldO≤newO:=actualExplicitMasterOwnerGainFromReferenceJan02 H anchor σ ls c hc hScale
+  have hRR:oldR≤newR:=actualExplicitMasterRareReferenceGainJan02 anchor σ ls Kc ac ha hRare
+  have heq:actualExplicitMasterCanonicalResolvedRootPriceJan02 anchor σ ls ρ c Kc ac hBandη hBandK=
+      oldD*oldO*B0*X*oldR*Sc*Real.exp (3/8):=by
+    rw [actualExplicitMasterCanonicalRootRealProductJan02 anchor σ ls ρ c Kc ac hBandη hBandK hβ hV hSc]
+    dsimp [oldD,oldO,B0,X,oldR,Sc]
+    rw [actualExplicitMasterLocalRatioRootProductExactJan02 anchor σ ls Kc]
+    ring
+  rw [heq]
+  change _≤newD*newO*B0*X*newR*Sc*Real.exp (3/8)
+  have h0:0≤oldO:=Finset.prod_nonneg fun _ _=>Real.exp_nonneg _
+  have h1:=mul_le_mul hD hO h0 (Real.exp_nonneg _)
+  have h2:=mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_right h1 hB0) hX
+  have h3:=mul_le_mul h2 hRR (Real.exp_nonneg _) (by
+    exact mul_nonneg (mul_nonneg (mul_nonneg (Real.exp_nonneg _)
+      (Finset.prod_nonneg fun _ _=>Real.exp_nonneg _)) hB0) hX)
+  exact mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_right h3 hSc) (Real.exp_nonneg _)
+
 /-- Actual same-law weighted R0 at its literal canonical price.
 The current-ticket price is the true one-label uniform supremum
 of the actual function; its finite witness is required, but no
