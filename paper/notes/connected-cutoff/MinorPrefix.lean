@@ -15,7 +15,7 @@ noncomputable section
 variable {N : ℕ+} (cut : Lattice N) (U : GaugeField N) (h : Regular U)
 include h
 
-private theorem mass_frame_polynomial (V : UNI (Component N)) (d : Component N → ℝ)
+theorem mass_frame_polynomial (V : UNI (Component N)) (d : Component N → ℝ)
     (hd0 : 0 ≤ d) (hd1 : d ≤ 1)
     (hX : star (overlap cut U) * overlap cut U = spectral V d) :
     massPoly cut U ^ 4 = ∏ i, (C (d i) + C (1-d i)*X^2) := by

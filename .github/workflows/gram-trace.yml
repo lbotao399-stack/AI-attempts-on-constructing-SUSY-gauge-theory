@@ -11,12 +11,17 @@ on:
       - paper/notes/connected-cutoff/ShiftReadings.lean
       - paper/notes/connected-cutoff/OrderedMotion.lean
       - paper/notes/connected-cutoff/FieldShift.lean
+      - paper/notes/connected-cutoff/MassPacket.lean
+      - paper/notes/connected-cutoff/MinorPrefix.lean
+      - paper/notes/connected-cutoff/MinorShort.lean
+      - paper/notes/connected-cutoff/ShortWilson.lean
+      - paper/notes/connected-cutoff/Strip*.lean
 permissions:
   contents: read
 jobs:
   trace:
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 145
     env:
       LEAN_NUM_THREADS: 3
     steps:
@@ -50,7 +55,8 @@ jobs:
           note="$PWD/paper/notes/connected-cutoff"
           (
             cd "$work/project"
-            lake build YM.CF.Lattice.Overlap YM.CF.Lattice.Local YM.CF.Index.Mod4 YM.CF.Matter.Rep
+            lake build YM.CF.Fock.CAR YM.CF.Fock.Glacier YM.CF.Fock.Pairs YM.CF.Fock.PfMinor YM.CF.Fock.Reap YM.CF.Fock.Salary YM.CF.Fock.Switchboard YM.CF.Fock.Volume YM.CF.Index.Mod4 YM.CF.Lattice.Local YM.CF.Lattice.Overlap YM.CF.Matter.Rep YM.CF.Mir.Border YM.CF.Operator.Basic YM.CF.Reflect.Cone YM.CF.Reflect.Paint YM.CF.Sedge.Craft
             lake env python3 -I -B "$note/check.py" "$PWD" --windows --normal-imports
+            lake env python3 -I -B "$note/check.py" "$PWD" --finite --normal-imports
           )
           git diff --exit-code -- formal paper/claims.json paper/score.py paper/STATUS.md paper/status_table.tex

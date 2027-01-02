@@ -6,6 +6,10 @@ Operator Li Botao. Derivations and code by OpenAI Codex, internal AI work.
 The comparisons use the target two-link adjoint transport. No physical mass gap
 is assumed. Both steps remain open.
 
+[Short mass prefixes](ShortPrefix.md) give a bound through order $k+1$
+for $k$ mixed columns. [Strip estimates](StripEstimates.md) give two
+comparisons on the original Wilson law for the graded reflection form.
+
 [Reflection](Reflection.md) covers the physical crossing, mixed field
 products, the mass derivative and the connected boundary estimate.
 [BroadCriterion.lean](BroadCriterion.lean) gives a
@@ -356,6 +360,14 @@ export ELAN_HOME="$work/elan" PATH="$work/elan/bin:$PATH"
 
 Use `--windows` in place of `--gram-only` to include the compactness,
 diagonal selection and translation proofs with the same build prerequisites.
+
+For the short mass prefixes and strip estimates, run these two commands
+in the assembled project with the same environment.
+
+~~~sh
+lake build YM.CF.Fock.CAR YM.CF.Fock.Glacier YM.CF.Fock.Pairs YM.CF.Fock.PfMinor YM.CF.Fock.Reap YM.CF.Fock.Salary YM.CF.Fock.Switchboard YM.CF.Fock.Volume YM.CF.Index.Mod4 YM.CF.Lattice.Local YM.CF.Lattice.Overlap YM.CF.Matter.Rep YM.CF.Mir.Border YM.CF.Operator.Basic YM.CF.Reflect.Cone YM.CF.Reflect.Paint YM.CF.Sedge.Craft
+lake env python3 -I -B "$note/check.py" "$PWD" --finite --normal-imports
+~~~
 
 For the full comparison replay, start in the repository root with a fresh work directory outside this tree.
 

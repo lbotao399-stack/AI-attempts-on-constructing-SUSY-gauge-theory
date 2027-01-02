@@ -9,7 +9,8 @@ import subprocess
 import tempfile
 
 HERE = Path(__file__).resolve().parent
-ROOTS = ["WindowTranslation", "GramAdmissible", "VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
+FINITE_ROOTS = ["ShortWilson", "StripWordComparison", "StripCancel", "StripMassResponse", "StripFamily"]
+ROOTS = FINITE_ROOTS + ["WindowTranslation", "GramAdmissible", "VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
          "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "BroadCriterion", "FlatCircle", "HiddenFlow", "MeshLocal", "HiddenCompare", "CoreMonth", "PriceMonth", "PriceSchedule", "PriceJoined", "SharpSites"]
 EXTRA = {
     "Charge": "RingTheory.Nilpotent.Exp",
@@ -21,7 +22,16 @@ EXTRA = {
     "Target": "Topology.Algebra.Group.Matrix",
 }
 AUDIT = {
-    "Paper.Occupied": """windowReading_regular windowRegular_limit window_finite_order window_dense_tests
+    "Paper.Occupied": """mass_frame_polynomial subset_gram_geometric subset_gram_short quant_mass_geometric
+       quant_mass_short amplitude_odd_word amplitude_mass_geometric amplitude_mass_short
+       minor_column_degree column_mass_geometric minorFactor_nonneg column_mass_short
+       minorDegree_parity column_mass_geometric_mixed column_mass_geometric_parity
+       column_mass_short_mixed column_mass_short_parity integral_geometric_bound
+       moment_mass_geometric baseMoment_mass_geometric moment_mass_short
+       baseMoment_mass_short expectation_mass_geometric latticeCorrelation_mass_geometric
+       latticeCorrelation_mass_geometric_parity expectation_mass_short
+       latticeCorrelation_mass_short latticeCorrelation_mass_short_parity
+       windowReading_regular windowRegular_limit window_finite_order window_dense_tests
        window_countable_probes window_joint_subsequence window_bound_of_eventual
        window_eventual_subsequence window_open_subsequence lattice_window_regular
        lattice_limit_regular lattice_window_finite_order lattice_window_subsequence
@@ -361,7 +371,23 @@ AUDIT = {
        projector_pairing norm_filled_of_pairing occP_filled_norm changeM_eq_filled
        cut_pairing changeM_vacuum""",
     "Paper.Reflection.GrassParity": """one zero scale mul sum berezin_zero cross_zero""",
-    "Paper.Reflection": """shiftLinks_integral shiftLinks_plaquette shiftLinks_weight shiftLinks_coarse hopSign_sq
+    "Paper.Reflection": """strip_mass_normalization strip_diagonal_sign original_mass_pos strip_mark_base_bound
+       strip_mark_heat_bound strip_mass_sign strip_mass_original spliceLaw_finite
+       spliceLaw_regular spliceLaw_integral splice_thermal_nonneg splice_thermal_identity
+       splice_heat_nonneg frozenPair_measurable frozenHalf_splice frozenPair_strip
+       frozenHalf_strip strip_ratio_bound strip_half_sum strip_half_sign strip_fold_estimate
+       stripDiagonal_measurable stripPrediction_bound stripPrediction_sign
+       strip_mixed_estimate strip_mass_wilson strip_word_comparison
+       stripMassResponse_integral stripMassResponse_bound strip_mass_criterion
+       frozenPair_continuous frozenHalf_mass_pos frozenPair_half stripDiagonal_additive
+       stripMixed_additive strip_family_sign strip_schwinger_sign strip_heat_signs
+       gradedFieldProducts_fixed_parity gradedFieldProducts_strip gradedFieldProducts_bound
+       gradedFieldProducts_cost gradedFieldProducts_heatMoment gradedFieldProducts_heat_sign
+       stripMassResponse_one_sided_power gradedFieldProducts_strip_power_uniform
+       fieldStrip_heat_rate gradedFieldProducts_strip_rate gradedFieldProducts_strip_uniform
+       stripOffset_nonneg stripOffset_best stripMassResponse_continuous
+       stripMassResponse_one_sided
+       shiftLinks_integral shiftLinks_plaquette shiftLinks_weight shiftLinks_coarse hopSign_sq
        hopSign_real hopSign_square shiftMatrix_star shiftMatrix_apply shiftUnit_apply
        shiftUnit_spin shiftUnit_hopping shiftUnit_hermitian shiftUnit_overlap
        shiftMatrix_det shiftMatrix_kernel shiftMatrix_gluino shiftMatrix_field
@@ -569,7 +595,7 @@ WINDOW_MODULES = (
 )
 
 
-def check(project, temp, normal, gram_only=False, windows=False):
+def check(project, temp, normal, gram_only=False, windows=False, finite=False):
     verify_flow_sources(project)
     paths = [str(Path(p).resolve()) for p in os.environ["LEAN_PATH"].split(os.pathsep)]
     env = dict(os.environ, LEAN_PATH=os.pathsep.join([str(temp), *paths]))
@@ -595,11 +621,16 @@ def check(project, temp, normal, gram_only=False, windows=False):
     roots = ["GramAdmissible"] if gram_only or windows else ROOTS
     if windows:
         roots.append("WindowTranslation")
+    if finite:
+        roots = FINITE_ROOTS
     for root in roots:
         build(root)
     names = [ns + "." + n for ns, members in AUDIT.items() for n in members.split()]
     public = []
-    if gram_only or windows:
+    if finite:
+        paths_to_check = sorted(HERE / (m.replace(".", "/") + ".lean") for m in visited
+                                if (HERE / (m.replace(".", "/") + ".lean")).is_file())
+    elif gram_only or windows:
         modules = GRAM_MODULES + (WINDOW_MODULES if windows else ())
         paths_to_check = [HERE / (m + ".lean") for m in modules]
         if set(modules) != {m for m in visited if (HERE / (m.replace(".", "/") + ".lean")).is_file()}:
@@ -623,6 +654,9 @@ def check(project, temp, normal, gram_only=False, windows=False):
         if module not in visited:
             raise SystemExit(f"Module not replayed: {module}")
         public.extend(re.findall(r"^(?:@\[simp\] )?(?:theorem|lemma) (\w+)", path.read_text(), re.M))
+    if finite:
+        wanted = set(public)
+        names = [n for n in names if n.rsplit(".", 1)[1] in wanted]
     if sorted(public) != sorted(n.rsplit(".", 1)[1] for n in names):
         raise SystemExit("Public theorem list differs from the axiom audit")
     lines = [f"import {m}" for m in roots] + [f"#print axioms {n}" for n in names]
@@ -650,6 +684,8 @@ if __name__ == "__main__":
                         help="check the trace extension, Wilson factor and finite functional")
     group.add_argument("--windows", action="store_true",
                        help="include joint compactness and continuous translations with the Gram audit")
+    group.add_argument("--finite", action="store_true",
+                       help="replay mass prefixes and original-law strip estimates with their dependencies")
     args = parser.parse_args()
     with tempfile.TemporaryDirectory() as tmp:
-        check(args.project.resolve(strict=True), Path(tmp), args.normal_imports, args.gram_only, args.windows)
+        check(args.project.resolve(strict=True), Path(tmp), args.normal_imports, args.gram_only, args.windows, args.finite)
