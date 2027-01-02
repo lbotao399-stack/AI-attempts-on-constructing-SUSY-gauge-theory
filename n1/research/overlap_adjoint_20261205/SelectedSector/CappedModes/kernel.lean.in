@@ -1,0 +1,45 @@
+import Lean
+import Lean.Replay
+
+/-! Replay only the stated project modules over their independent Lean and Mathlib
+imports. Module order, root names and exact source bytes are checked by verify.py.
+The driver runs in its own process and is not imported by any theorem. -/
+open Lean
+
+def namesFrom (p : String) : IO (Array Name) := do
+  let lines ← IO.FS.lines p
+  return lines.map (fun s => s.trimAscii.toString.toName)
+
+def main : IO Unit := do
+  initSearchPath (← findSysroot)
+  let names ← namesFrom "modules.txt"
+  let roots ← namesFrom "roots.txt"
+  let imports := (← namesFrom "libraries.txt").map fun m => ({module := m} : Import)
+  let base ← importModules imports {} 0 (loadExts := false)
+  for n in names do
+    if base.header.moduleNames.contains n then
+      throw (IO.userError s!"unexpected project import {n}")
+  let mut env := base
+  let mut count := 0
+  let mut skipped := 0
+  for m in names do
+    let f ← findOLean m
+    let parts ← readModuleDataParts #[f]
+    unless parts.size == 1 do throw (IO.userError s!"missing module {m}")
+    let some (data, _) := parts[0]? | throw (IO.userError s!"missing data {m}")
+    let mut declarations : Std.HashMap Name ConstantInfo := {}
+    for ci in data.constants do
+      if let .axiomInfo _ := ci then throw (IO.userError s!"new axiom {ci.name}")
+      if ci.isUnsafe then throw (IO.userError s!"unsafe declaration {ci.name}")
+      if ci.isPartial then
+        unless ci.name.toString.endsWith "._unsafe_rec" do
+          throw (IO.userError s!"unexpected partial declaration {ci.name}")
+        skipped := skipped + 1
+      else
+        count := count + 1
+      declarations := declarations.insert ci.name ci
+    env ← env.replay declarations
+  for root in roots do
+    if (base.find? root).isSome || (env.toKernelEnv.find? root).isNone then
+      throw (IO.userError s!"missing replayed declaration {root}")
+  IO.println s!"Replayed {names.size} modules, {count} constants, {roots.size} named roots, skipped {skipped} compiler-generated partial recursors."
