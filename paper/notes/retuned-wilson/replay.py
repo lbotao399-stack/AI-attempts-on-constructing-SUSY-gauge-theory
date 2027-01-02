@@ -22,7 +22,10 @@ EXPECTED = """
     priceCorrPair_real price_step_charged priceForcePair_real priceStart_real
     priceStart_im_zero priceBranch_real price_depth_grows price_cap
     priceFilm_pair priceFilm price_bon price_branch_top
-    price_partition_top price_retuned price_sharp_family price_family
+    price_partition_top price_retuned price_quarter_sum priceTail_step
+    priceTail_top priceTail_nonneg price_quarter_scale price_quarter_run
+    price_quarter_native price_quarter_sharp_top price_course_solutions price_ratio_error
+    price_course_lower price_sharp_family price_family
 """.split()
 
 

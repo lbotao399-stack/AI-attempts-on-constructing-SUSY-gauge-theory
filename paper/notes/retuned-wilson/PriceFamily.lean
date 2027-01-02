@@ -1,4 +1,6 @@
 import PriceRetune
+import PriceQuarter
+import PriceCourse
 import Paper.Flow
 
 /-! # One trajectory per cutoff for every fixed retained scale -/
@@ -73,6 +75,8 @@ theorem price_family (P : Setting) {w : SU2 → ℝ}
       let k := fun i : ℕ => k₀+i+1
       let A := fun i => Actual T ht S (commonQ P.R P.block (M*P.M)) (k i)
       let Y := fun i => priceBranch (A i) f r
+      (∀ i, (A i).Bon P.J Chi.canonical P.h P.δ P.delay ∧
+        (Y i).Bon P.J Chi.canonical P.h P.δ P.delay) ∧
       ∃ b b' : ∀ i : ℕ, Bet (k i),
         (∀ i, Branch.Solved P.P (A i) 0 (b i) ∧ Branch.Solved P.P (Y i) 0 (b' i) ∧
           (b i).read 0 = (x:ℂ) ∧ (b' i).read 0 = (x:ℂ)) ∧
@@ -113,7 +117,7 @@ theorem price_family (P : Setting) {w : SU2 → ℝ}
   choose b' hb' using fun i : ℕ => (g i).2
   have h∞ : Tendsto k atTop atTop := tendsto_atTop_mono
     (show (fun i : ℕ => i) ≤ k from fun i => by dsimp [k]; omega) tendsto_id
-  refine ⟨ht,S,b,b',?_,?_,?_,?_⟩
+  refine ⟨ht,S,(fun i => ⟨hbon (k i),(g i).1⟩),b,b',?_,?_,?_,?_⟩
   · intro i
     exact ⟨hb i,(hb' i).1,by simpa using Branch.Bon.anchor (hb i),(hb' i).2.1⟩
   · have h := (price_depth_grows P.R hp).comp h∞

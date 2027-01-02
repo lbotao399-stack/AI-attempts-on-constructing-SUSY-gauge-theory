@@ -62,14 +62,27 @@ retune the bare coupling. The comparison at each fixed level uses
 It compares $e^{-v_j}$ times the density and $e^{-v_j}Z_j$, with
 each trajectory's own offset $v_j$.
 
+## Coupling differences and the normalized retained density
+
+[QuarterRate](QuarterRate.md) derives a comparison at every scale and
+explains which periods admit division. [PriceQuarter](PriceQuarter.lean)
+uses both endpoint conditions. The cost and relative strip error are at
+most $3/(2000\cdot 4^{k-j})$ in their respective units for a sharp
+start. The sharp solution in [PriceCourse](PriceCourse.lean) comes from
+the selected parcel itself. At an elected period and retained level the
+smooth compensated partition eventually has at least half of the
+positive lower bound that the parcel provides. The comparison then
+passes to normalized densities.
+
 ## What remains
 
 Even if the draft passes, this comparison leaves open the reconstruction
 of renormalized local insertions on the two trajectories, their uniform
 bounds at separated points, and the common cutoff limit of those
-correlations. It gives no uniform lower bound for the compensated
-partition. The existence of a positive-type cutoff with the required
-smooth trace extension needs its own proof. No mass gap enters.
+correlations. The lower bound depends on the elected period and level.
+It does not cover every prescribed coupling and every admissible period.
+The existence of a positive-type cutoff with the required smooth trace
+extension needs its own proof. No mass gap enters.
 
 ## Replay
 
