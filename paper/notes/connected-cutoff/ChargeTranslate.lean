@@ -96,7 +96,8 @@ private theorem charge_lorentz_center : lorentz chargeSpinCenter = 1 := by
 
 private theorem charge_spinor_center : spinor chargeSpinCenter = -spinor 1 := by
   unfold spinor
-  simp only [charge_spin_center.2,charge_spin_center.1,inv_one,SpecialLinearGroup.coe_one,
+  have hI : (1 : Matrix.SpecialLinearGroup (Fin 2) ℂ).val = 1 := rfl
+  simp only [charge_spin_center.2,charge_spin_center.1,inv_one,hI,
     conjTranspose_neg,conjTranspose_one]
   rw [show fromBlocks (-1) (0 : Matrix (Fin 2) (Fin 2) ℂ) 0 (-1) =
       -fromBlocks 1 0 0 1 by rw [fromBlocks_neg]; simp]

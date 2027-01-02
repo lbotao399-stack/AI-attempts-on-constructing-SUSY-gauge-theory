@@ -58,7 +58,8 @@ theorem actionDefect_radius_four (hw : IsWightman T)
     charge_ball_spacelike R hR x hx a (hf a ha)
 
 theorem spinor_identity : spinor 1 = 1 := by
-  simp only [spinor,inv_one,Matrix.SpecialLinearGroup.coe_one,Matrix.conjTranspose_one,
+  have hI : (1 : Matrix.SpecialLinearGroup (Fin 2) ℂ).val = 1 := rfl
+  simp only [spinor,inv_one,hI,Matrix.conjTranspose_one,
     Matrix.fromBlocks_one, Matrix.reindex_apply, Matrix.submatrix_one_equiv]
 
 theorem covariance_identity (l m : Field) : covariance 1 l m = if l = m then 1 else 0 := by
