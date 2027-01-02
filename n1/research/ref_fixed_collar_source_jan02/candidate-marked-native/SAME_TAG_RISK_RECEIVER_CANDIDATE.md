@@ -106,3 +106,26 @@ conjugated and its false right path unchanged, by fixed J congruence.
 Gauge-undo maps use genuine Haro.ship_x on the correct two unitary
 endpoints rather than transpose the whole expression. No additional
 colour loss. This is still candidate source, not a native replay.
+
+The native root owner and price is now explicit in
+`ActualSameTagOwnerPrice.lean`. It uses actual Oath.birth_i,
+Woody.ride and Woody.sumV; no generic coefficient budget is passed
+off as a native owner. `ownerPairPrice` is the original mintX on
+the genuine joined owner and unordered output mask, with half price
+per ordered orientation and zero repeated slot. The final `mapSame`
+and `begetsSame` use both actual same-tag Qx wing tolls and
+carry the complete owner sum without changing J or its support.
+The entry Pence hypothesis is exactly what the charged triple
+and long estimate produce; the missing local actual receiver remains
+to bind those estimates at each admitted owner. No scalar component
+is introduced for this sector.
+
+`ActualSameTagPence.lean` implements the long-support entry bound from
+the real Woody input. A repeated raw slot gives identically zero Pence,
+otherwise port_eq is the original coefficient times one unit parity.
+The exact long triplet `penceTriple` uses the two existing native
+barO Pence receipts through Pence.twice and sums the actual rawCrack.
+Both wings use the same b input. In the original Rays.pegs this Bool is
+already arbitrary, and the original Qx(true,b) tariff is available at
+both supports; this is why no extra physical mixed-source hypothesis
+is needed for the long same-tag coefficient.
