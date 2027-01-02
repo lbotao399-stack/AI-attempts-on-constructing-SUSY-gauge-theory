@@ -1,0 +1,18 @@
+--- ActualFirstHeldOldSelectedFactor432.lean
++++ ActualFirstHeldOldSelectedFactor432.lean
+@@ -33,13 +33,13 @@
+ variable (Q:ActualOldOrderedComponentKeys432 Graph.shape Log.shape mult Bset Kset O N M L cutN read c)
+ -- Use the original role type via the actual projected ordered list.
+ local notation "roles" => actualOldComponentInheritedRoles432 Graph.shape Log.shape mult Bset Kset O N M L cutN read c Q
+-variable (E:Z→Old→ℂ)(Sval:Z→S→ℂ)(Kval:Z→K→InheritedPhysicalExt N)
++variable (E:Z→(Σe:Old,Fin(mult (.inl e)))→ℂ)(Sval:Z→S→ℂ)(Kval:Z→K→InheritedPhysicalExt N)
+ 
+ -- Scalar for each occurrence, keeping all numbered copies.
+ def actualFirstOldScalarOccurrence432(z:Z)
+     (r:ActualOldComponentInheritedRole432 (Optional:=S⊕Rat) (K:=K) Graph.shape Log.shape mult):ℂ:=
+   match r with
+-  | .inl e=>E z e.1
++  | .inl e=>E z e
+   | .inr (.inl (.inl s))=>Sval z s
+   | _=>1
+ 
