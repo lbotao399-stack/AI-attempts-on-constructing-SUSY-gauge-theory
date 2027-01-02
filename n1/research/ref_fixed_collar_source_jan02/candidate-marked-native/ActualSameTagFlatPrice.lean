@@ -171,4 +171,25 @@ lemma pesoSame (ϑ:ℝ):EvenMedal Wρ W_ ∅
   rw [θ_]
   change increment V _=increment V (I _)
   rw [map_smul]
+
+lemma liteSame_total (ϑ:ℝ) (hγ:0≤γD k*A):
+    joinV (stake ϑ) (liteSame q₁ q₂ tag A)≤grain_V k ϑ A /2:=by
+  unfold liteSame joinV
+  simp_rw [Finset.sum_apply,Finset.mul_sum]
+  rw [sum_comm (s:=(univ:Finset (Finset (Dwell (mid N B))))]
+  simp_rw [sum_comm (s:=(univ:Finset (Finset (Dwell (mid N B)))))]
+  calc
+    _ ≤ ∑ p:SU.Slot,∑ q:SU.Slot,ϑ^2*(γD k*A/2) := by
+      apply sum_le_sum
+      intro p _
+      apply sum_le_sum
+      intro q _
+      by_cases h:(q₁,p)=(q₂,q)
+      · simp [h]
+        exact mul_nonneg (sq_nonneg _) (div_nonneg hγ (by norm_num))
+      · have hne:(tag,(q₁,p))≠(tag,(q₂,q)):=fun q=>h (congrArg Prod.snd q)
+        have he:(samePair tag (q₁,p) (q₂,q)).card=2:=by
+          unfold samePair; simp [hne]
+        simp [h,Pi.single_apply,stake,samePair,he,mul_ite]
+    _ = _ := by simp [grain_V]; ring
 end YM.CF.Oath.SameTag

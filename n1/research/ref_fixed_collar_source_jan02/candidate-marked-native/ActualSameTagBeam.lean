@@ -142,6 +142,39 @@ lemma basinSame (p q:qT)(h:Bc p q≠0):Zone_A x S Ωv o YO O p q:=by
     Qx hk.tax b.hunt.scaleP Y.p q0 hy YO Pm rfl he hf O
     (fun t=>h ((if_pos q0).trans t))
 
+
+omit hk τ b
+variable (Xq:ℝ)(Pp:Scree.EvenSource.EvenPressB Y.p iκ.1 (actionZ Y iκ) h Xq)
+include Pp pX hk
+lemma supportSame (p q:qT)(f:SU.E):
+    Commute (if tag then turnTrue (Jc u0) (Bc p q)
+       else turnFalse (Jc u0) (Bc p q)) (Haro.mater f):=by
+  unfold beamSame
+  split_ifs with he
+  · unfold wavySame turnSame
+    cases tag
+    · simp only [if_false,turnFalse,Matrix.mul_sum]
+      unfold Commute SemiconjBy
+      simp only [Matrix.sum_mul,Matrix.mul_sum]
+      refine sum_congr rfl fun r _=>sum_congr rfl fun s _=>sum_congr rfl fun j _=>?_
+      unfold heatSame
+      split
+      · exact (Haro.SameTag.flatChargeCommute Jp.ink M.X Hc j.1 j.2 r s p q false
+          (Qx (true,false) j.1) (Qx (true,false) j.2) (hk.tax ..) (hk.tax ..)
+          Pp.gaugeV u0 hu0 Q_ pX f).eq
+      · simp
+    · simp only [if_true,turnTrue,Matrix.sum_mul]
+      unfold Commute SemiconjBy
+      simp only [Matrix.sum_mul,Matrix.mul_sum]
+      refine sum_congr rfl fun r _=>sum_congr rfl fun s _=>sum_congr rfl fun j _=>?_
+      unfold heatSame
+      split
+      · exact (Haro.SameTag.flatChargeCommute Jp.ink M.X Hc j.1 j.2 r s p q true
+          (Qx (true,true) j.1) (Qx (true,true) j.2) (hk.tax ..) (hk.tax ..)
+          Pp.gaugeV u0 hu0 Q_ pX f).eq
+      · simp
+  · cases tag <;> simp [turnTrue,turnFalse,Commute,SemiconjBy]
+omit Pp pX hk
 -- Actual full action, not a charge-only projection.
 lemma gaspEven (w:Pane Kz):
     vanEven (M:=M) V D_ U W H iκ Jp Q_ u0 w O=

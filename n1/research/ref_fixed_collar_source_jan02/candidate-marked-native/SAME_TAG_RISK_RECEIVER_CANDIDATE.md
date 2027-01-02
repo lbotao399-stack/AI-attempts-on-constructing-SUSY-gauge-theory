@@ -735,3 +735,94 @@ Y0+chi_f*(BB1+BB2) price bounds every charged row.
 Still need the exact typed final worthSame receiver and
 its new reanchor/flat return in the physical canonical
 ledger, not inferred from an assumed new scalar measure.
+
+### Exact same-tag reanchor prerequisites
+
+The actual beam row is gauge-covariant after the fixed pairing
+conversion, by original flatChargeCommute for every actual
+short rock/support summand and the exact linear turn. The
+complete charged sum therefore admits original same root
+path localization in both ref_A (selected owner) and ref_B
+(endpoint turf), via the literal Zone_A and original
+visit_p with the original radius. ActualSameTagFont.proseSame
+and sailSame bind these two local support receipts and
+the same EvenMedal price to a single actual coefficient
+field, not two independent fields.
+
+The actual full norm price worthSame is now a source candidate
+in ActualSameTagBeam: cabEven on original full Q at the
+true selected owner and the native new ReconEven subtraction
+give ||K|| ≤ ||Q||+||Q−K||. The exact allFlat mixed+
+both-charged raw read extracts the requested charged row
+without any projected density. The ordinary mixed price
+is unchanged; each additional same-tag ordered reanchor
+row costs at most half its corresponding entry upper
+bound, so adding both tags to the mixed geometric
+row-count upper bound increases it by at most a factor two
+when using the common full-field norm price. This is an
+upper bound on separate reanchor rows only, not a duplication
+of the actual physical primitive or raw state. No claim of
+the original unchanged numerical constant for all-charge
+canonical reanchor, no complete fit or compiler receipt.
+
+### Charged reanchor actual root invoice
+
+The original Vow.flick_M/migrate proofs use only support
+stretching, zero and summation; no charge restriction is
+needed. ActualEvenVowView and ActualEvenMigrate preserve
+the same stroke, actual flags, same two owner support
+and exact propC identity; AnukEven now tracks the actual
+full even density. ActualSameTagCato.sprySame produces the
+original selected nonzero Youth coefficient field, with
+the exact same two support sets, own actual full flat price
+and fixed half-ordered derivative tariff. ActualEvenBakePal
+uses GroVEven.dose in the same rooted summation. The
+ActualSameTagPark root sum reuses the actual original
+owner ball count and nonnegative prices, with half invoice.
+The final division applies to the sum of actual per-row
+tariffs, not to a physical field or a denominator. No
+compiler receipt or full canonical charge fit claimed.
+
+ActualSameTagSir carries the actual geometric migration
+through the same physical flags and complete even
+coefficient field. The exact original algebra is
+towSame + fuelV(soot_T) = sedSame on the true FleetS,
+with no charge projection. The two endpoint owners
+carry the same field, and the common union is used for
+AnukEven. The half root price is retained through
+pumpEven (same genuine geometric cover); the only
+factor of 2 is the original stroke difference of two
+supported terms. A new charge channel enters the
+forced density exactly once via that stroke. The
+corresponding direct regular charge return must then
+be kept once in the same canonical step. Source
+candidate only; no compile or score.
+
+### Exact global charged flat return: not the old mixed pulled
+
+ActualSameTagGlobalPull keeps the complete actual equal-tag
+input kernel K_b, the native openQ of the same tag on BOTH
+arms, and the exact physical two-leg signs:
+true: openQ_true^* K_true conjugate(openQ_true);
+false: openQ_false^T K_false openQ_false.
+The support-pair sum and input-owner stack are literal. The
+sameInput_outside proof uses the original Flour support of
+the actual raw even coefficient; the full row coefficient
+vanishes outside hue_I on either input end. Therefore the
+actual direct matrix is exactly the sum of all corresponding
+physical flat lyricSameMat rows. The ownerCollapseSame
+identity sums each original owner condition once, with no
+reversal assumption on a single path. Together with the
+same actual nonzero-owner Zone_A this is the required
+direct return after summing the selected short owners.
+
+The old mixed Haro.Chord.pulled uses DIFFERENT openQ
+tags on its arms. An input charge conversion J alone
+does not make that old matrix equal to this same-tag
+matrix. In particular the old mixed BeaconP and Tap.NullW
+do not supply a bound for this same-type relevant mass
+row. For the charged zero-read residual one must instead
+use the actual same-type flat low-arm cancellation and
+measured massTest, with fixed finite-q error. The actual
+relevant mass output and higher charged corrections
+are separate. No false reuse of original grow_P.
