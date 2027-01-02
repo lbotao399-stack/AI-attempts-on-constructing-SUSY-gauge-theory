@@ -83,12 +83,13 @@ uniform real u on [0,1], choose a_i exactly on
 sum_(j<i) p_j(data) <= u < sum_(j<=i) p_j(data).
 ```
 
-Choose a fixed original label on u=1 (a null event), preserving
-a total Borel map. Zero-probability labels have empty intervals
-up to that null endpoint. The intervals are Borel in (data,u)
-and their conditional Lebesgue masses are exactly p_i.
-A null endpoint can alternatively be sent to the last
-positive-probability eligible label using a Borel test.
+At u=1 (a null event) choose the last original label having
+strictly positive conditional probability, which exists because
+the probabilities sum to one and is a Borel finite test. This
+keeps the map total even on a type restricted to legal records.
+Zero-probability labels have empty intervals. The intervals are
+Borel in (data,u), and their conditional Lebesgue masses are
+exactly p_i.
 Thus the entire finite conditional selection on the original
 label space is realized by a measurable map, without
 retuning probabilities or resampling shared labels. This
