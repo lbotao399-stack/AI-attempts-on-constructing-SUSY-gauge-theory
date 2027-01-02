@@ -176,3 +176,41 @@ ordinary short and long paid receivers are therefore explicitly
 constructed at the actual selected geometry; remaining full celtX
 degree projection/complete even source and native replay are not
 yet claimed.
+
+The actual native Wick expansion of the charged degree-two input is
+implemented in `ActualSameTagKicks.lean`, adapting Kick.kicks through
+its original Scion.solve, Stilo.view, owner gleans and actual carryF
+with the same Bool for both factors. Crucial exact scalar cancellation
+is **pointwise**: original Yaw/Oar.cryZ writes pals as sum pairZ + due_z;
+both pairZ and due_z are original Urn.soar on twig tags, and equal Bool
+makes each term zero irrespective of gauge field or regulator bank.
+Thus the same-tag degree-two word opens into only the original joined
+owner leg product, not a false mixed scalar crown. No same-tag
+cancellation in the physical interacting measure is assumed beyond
+this exact Gaussian Wick contraction.
+
+`ActualEvenDegreeTwo.lean` provides the full ordered degree-two
+input identity replacing old Eva.pure_G/craneS. A finite camp has
+size-two masks in bijection with strictly increasing pairs. The
+unordered mask polynomial equals half the complete ordered port
+sum: diagonal is zero, reversal changes both port and wedge sign,
+therefore the two distinct orientations contribute equally. The
+literal actual ranks linear map is original reconL.symm and issue
+on the selected original owner; applying it to the polynomial
+identity yields lump_all_ordered. This is not a new physical Weave
+or an assumed source equality. The next complete split assigns the
+mixed two orientations to old crown+mixed owner and same-tag two
+orientations to kicksSame, then uses actual long/short paid ledgers.
+
+`ActualEvenWinH.lean` connects the all-ordered actual physical lump
+to the native mixed scalar crown and long/short mixed openings plus
+both equal-Bool long/short openings. The opposite mixed orientation
+is equal after simultaneous port/word reversal, so the two halves
+restore exactly the original mixed coefficient. Each same-tag
+orientation keeps its half. `chargedOpen` explicitly uses actual
+kicksSame, pictSame and owner sum; `mixedOpen` uses old Kick.kicks,
+which itself has no neutrality premise, and the original mixed
+pict_r. The J/complement partition is then just finite support sums.
+No original pure_G assumption survives in this full even split.
+This file is still an uncompiled candidate: tactical finite-sum
+reindexing and elaboration need native replay.
