@@ -40,7 +40,7 @@ per raw letter. The empty original word has precisely one tuple. -/
 def actualFinWordChoicesJan02 :
     {n : ℕ} → {A : Fin n → Type} → (∀i,List (A i)) →
       List (∀i,A i)
-  | 0,_,_=>[Fin.elim0]
+  | 0,_,_=>[fun i=>Fin.elim0 i]
   | n+1,_,xs=> (xs 0).flatMap fun a=>
       (actualFinWordChoicesJan02 (fun i:Fin n=>xs i.succ)).map
         (fun w=>Fin.cons a w)
