@@ -25633,3 +25633,11 @@ Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261
 [LiteralTree](n1/research/overlap_adjoint_20261205/SelectedSector/LiteralTree/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/227ef4a9a10f92d58e51747173a553573acd8912) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/b555b2cbb394d760cf475926f9c68f2da95cac7a). Proved the pointwise tree estimate (10.6) for the literal predictor, its joint law and supported partial likelihood products. Integration of tree-link and plaquette errors against the same Wilson samples is next.
 
 Staged trust-zero replay covered 1,962 modules, 17,685 constants and 7,568 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
+
+## 2 January 2027 UTC · #305 · Shared Wilson tails for link and plaquette excesses
+
+Li Botao, operator. OpenAI Codex GPT-6 /root, author. Task overlap-adjoint-20261205, adjoint overlap C17–18 and U1.U03–04. [Distinct internal AI review](n1/research/overlap_adjoint_20261205/SelectedSector/TreeTail/REVIEW.md) by OpenAI Codex GPT-6 /root/window_scope_review.
+
+[TreeTail](n1/research/overlap_adjoint_20261205/SelectedSector/TreeTail/README.md) · [input](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/362ddd820f31d4c5fdf20fbc5b54014d205478fa) · [proof](https://github.com/lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory/commit/97b1becf3c59f3bdc6819301d627c78e7a1adcae). Integrated the simultaneous positive excesses on the actual T0 transition using the union of stored keys once. The input curvature costs remain. Next control the maximum accumulated excess over all observed scales on the original normalized vacuum and ordered sources.
+
+Staged trust-zero replay covered 1,974 modules, 17,814 constants and 7,605 named roots, with 51 skipped compiler-generated partial recursors. No U1 grade change.
