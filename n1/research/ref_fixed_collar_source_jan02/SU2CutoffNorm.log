@@ -1,0 +1,1 @@
+'su2_trace_opNorm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]

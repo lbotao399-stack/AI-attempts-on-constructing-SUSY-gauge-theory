@@ -1,0 +1,31 @@
+PASS 278943 exact modular checks
+literal antisymmetry 4496
+literal degree 0 53
+literal degree 1 460
+literal degree 10 1386
+literal degree 11 252
+literal degree 12 21
+literal degree 2 2018
+literal degree 3 5788
+literal degree 4 11807
+literal degree 5 17752
+literal degree 6 19964
+literal degree 7 16792
+literal degree 8 10415
+literal degree 9 4620
+literal reversed 91328
+old degree 0 53
+old degree 1 460
+old degree 10 1386
+old degree 11 252
+old degree 12 21
+old degree 2 2018
+old degree 3 5788
+old degree 4 11807
+old degree 5 17752
+old degree 6 19964
+old degree 7 16792
+old degree 8 10415
+old degree 9 4620
+orientation unchanged 3
+repeated 460

@@ -1,0 +1,173 @@
+# Exact seam and ordered raw source pullback
+
+The literal finite-volume target in `Paper/Target.lean` uses the seam
+(x_i=N/2); `YM/CF/Brace/Quartz.lean:northZ` uses `Lat.anticut`,
+the seam (x_i=-1). For (N>1), write (s_N(x)=1) for
+(x\le\lfloor N/2\rfloor), (s_N(x)=-1) otherwise, for the canonical
+integer representative (0\le x<N). On the circle,
+[
+ \epsilon_{N/2}(x)=s_N(x)\epsilon_{N-1}(x)s_N((x+1)\bmod N).
+]
+This includes the wrap edge and the coincident seam at N=2. The
+one-dimensional identity is proved in `SeamChange.lean` (see log for
+the exact replay status). Product over four axes gives (z(x)=\prod_i
+s_N(x_i)); along an axis edge all other factors appear twice and
+cancel. Define the diagonal real unitary (Z_{x\alpha a}=z(x)). Since
+(z^2=1), both forward and backward Wilson shifts obey
+(T_{\mathrm{opposite}}=ZT_{\mathrm{last}}Z). (Z) commutes with every
+spin matrix, including the grading and charge conjugation, and hence
+(H_{\mathrm{opposite}}=ZH_{\mathrm{last}}Z) by the exact original
+WilsonFrame formula. Approximation polynomials of H commute with this
+transport; the convergent native projector approximation on the
+admissible finite Wilson band then gives the exact same relation for
+the sign projector and for D. No physical overlap inverse appears.
+
+The color transport is also exact. Let B be
+`Paper.Index.basis'` (one trivial slot times its explicit 3x3 adjoint
+basis). The native symmetric color pairing S satisfies
+(B^\dagger S\bar B=-1). Choose (B_+=iB). It retains both
+isometry/coisometry and the gauge-representation intertwining law,
+but (B_+^\dagger S\bar B_+=1). Thus the global site/spin lift of
+(B_+) takes the native spinJ times color-pairing donor exactly to
+the literal (J=\mathrm{spinJ}\otimes1_3). In particular the common
+choice (B_+) avoids a rank-dependent donor phase even before one
+uses an index multiple-of-four theorem. Compose with Z for the
+seam-corrected identity. Z preserves J because each site sign occurs
+twice. Exterior power transport of the occupied donor
+(`Fock.filled_twist` and the exact relabeling of complete slots)
+maps both the fixed positive-chirality and field-dependent occupied
+ket simultaneously. This is the basis convention of original
+`overlap_occupied_words_dec24.md` equation (3), all ordered raw
+words, not the finite heat asymptotic formula. On the compact
+nonzero cutoff support the complete raw Gaussian coefficient is
+therefore compared without discarding zero modes.
+
+The source map is not the identity in seam coordinates:
+(\lambda_{\mathrm{opposite},p}=z(x_p)\lambda_{\mathrm{last},p}).
+Every ordered raw monomial's coefficient transforms with the product
+of its site signs. The exterior measure determinant is
+[
+ \det Z=\prod_{x}z(x)^{4\cdot3}=1,
+]
+regardless of which full component ordering is chosen. A literal
+bilinear contains two same-site factors and the independent
+constant (-6\cdot1), all invariant. A literal strength field
+(Σ_a F_{\rho\sigma}^a(x)\lambda_{\alpha a}(x)) acquires
+exactly (z(x)); its plaquette coefficient is unchanged by the
+fermion seam, and color-basis transport is performed in the same
+original gauge field. Products preserve the ordered list (no
+permutation of odd insertions). For sites in a fixed bounded
+physical support, the target's centered representative
+(x_i=\operatorname{valMinAbs}(x_i)\) is eventually strictly
+between the antipodal boundaries. Here z(x) equals the sign of
+the native antiperiodic lift when the centered coordinate is
+negative: each negative coordinate wraps once, so
+(z(x)=(-1)^{\#\{i:x_i<0\}}). It is not identically +1 on a
+neighborhood of the physical origin. Raw odd separated insertions
+must retain these signs; they cannot be omitted on account of
+even total fermion parity.
+
+The literal `Paper.berezin` uses `Fintype.equivFin` rather than
+a hand-chosen paired order. The seam determinant is exactly +1;
+the remaining paired-vs-literal Pfaffian orientation can be a
+single constant sign, independent of U and β because the full
+component order is fixed at each N. The original all-word identity
+is formulated with the paired order, in which Pf C=1. A different
+order multiplies every integral by the *same* permutation sign,
+including vacuum and all raw marks; only the normalized ratio
+cancels it. This sign is not silently declared +1 for the absolute
+target integral.
+
+This is a finite-volume algebraic bridge candidate. The scalar
+factor and Haar bridge are in `PaperBareBridge.lean`; branch
+startup and actual exact source phase are in the native candidate
+files. Native compile, the full source receiver, and selection
+through the actual corrected family remain outstanding.
+
+## Literal charge-conjugation sign
+
+There is a second exact convention discrepancy. In the original
+all-word theorem, C_old = -J Γ and the formula has i^k on a
+degree-k raw word. In literal Paper.Symmetry, chargeConj = +J Γ
+by its explicit matrix and the explicit grading. These are
+negatives, whereas D = P_+ Π + P_- (1-Π) agrees. For a homogeneous
+raw word of degree k in d=12 N^4 generators, only the degree
+d-k term of the Gaussian contributes; reversing its quadratic
+form multiplies it by (-1)^((d-k)/2) for even k. Since d/2 is even,
+this equals i^k. Odd k integrals vanish, as do words with repeated
+Grassmann generators. Consequently the literal charge convention
+has exactly i^k times the old coefficient, hence the raw
+Fock coefficient *without* the extra i^k for even k (i^(2k)=1).
+The fixed color basis iB picks native +J donor and keeps the
+same Fock column a + J a†. The literal local bilinear's own
+coefficient is +J Γ P_±, not the old −J Γ P_±. Its additive
+-6 contact is unchanged. The absolute Pf orientation sign is
+common to all degrees as described above.
+
+This sign changes marked expectations relative to incorrectly
+reusing the old formula, but not the vacuum. It must be applied
+before any summation of mixed observables.
+
+## Independent exact replay
+
+The verify_literal_raw_charge.py replay uses the original independent frame
+generator (sibling overlap_adjoint_20261205), but calculates the
+literal Gaussian coefficients by a separate recursive complement
+Pfaffian and the actual exterior permutation inversion count.
+The exact modular replay passed **278943** checks over F_1009 in
+dimensions 4, 8, 12, all even occupation ranks, quaternionic
+frames of several depths, all increasing words, reversed words
+and repeated indices. In particular the literal coefficient
+checks include 2018 degree-two and 11807 degree-four words.
+These finite specializations include vacuum, mismatched
+occupied ranks and singular physical overlaps. They are tests
+of the polynomial identity, not a substitute for its proof.
+
+SU2CutoffNorm.lean (operator norm identity) and DiagonalPullback.lean
+(three algebraic matrix transport lemmas) were replayed with Lean
+4.32 trust=0 and warnings as errors, standard axioms only.
+PaperMasslessRead.lean is the native Carry source draft; the separate
+full native compile is still pending, and there is no gate credit here.
+
+## Literal positive normalization and all marked ratios
+
+Paper.Partition defines massIntegral N as the literal Berezin
+integral of gaussian(onSpin chargeConj) (D=1). It is a fixed
+nonzero number by mass_ne, not a coupling-dependent choice of phase.
+Its absolute sign already incorporates the exact Fintype.equivFin
+ordering; D=1 has Pi=P_+, so the two original normalized occupied
+vectors coincide and their Fock inner product is precisely 1.
+Consequently the all-word Berezin identity divided by massIntegral N
+uses no undetermined orientation factor: for each homogeneous
+raw word F on a fixed supported field U,
+
+  berezin(gaussian(C_lit D_lit) * F_lit(U)) / massIntegral N
+    = <mateK, native_raw_pullback(F_lit(U)) changeM(U,babyM)>.
+
+The map native_raw_pullback uses the exterior-algebra linear
+extension of the literal ordered words (not a general algebra
+map after integrating auxiliary contacts). It first applies the
+seam/color basis transformation and then the literal charge
+sign correction already derived above. No additional i^k enters
+for the literal convention. Extend by finite sums to the arbitrary
+local polynomial, including the exact -6 term in each bilinear
+and all gauge-dependent strength coefficients, leaving their
+original order untouched. The proof is restricted to the physical
+cutoff's nonzero support; the vanishing-weight complement need not
+form a fermion inverse or a regular kernel.
+
+For the native scalar convention in PaperBareBridge, let p be
+exactly the number of positively ordered gauge plaquettes. Then
+
+  native_integral(F_lit) = exp(-β*p) * latticeIntegral β c F_lit / massIntegral N.
+
+This equality also holds for F_lit=1; by the already-existing
+literal Step03 clause 3, latticeIntegral β c 1 / massIntegral N
+is strictly positive for every admissible cutoff at finite N.
+The native vacuum normalization is therefore positive as well,
+with no need for a uniform positive mass gap, assuming the exact
+raw/native receiver is closed. Divide numerator by the same native
+vacuum to obtain the literal expectation for all marks. The
+common factor exp(-β*p) / massIntegral N is *not* removed from
+unnormalized estimates. The finite positivity supplied by this
+lemma is not a quantitative relative or thermodynamic lower bound.

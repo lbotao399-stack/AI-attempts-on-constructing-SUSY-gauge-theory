@@ -1,0 +1,3 @@
+'diag_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'exact_entrywise_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'diag_pullback_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
