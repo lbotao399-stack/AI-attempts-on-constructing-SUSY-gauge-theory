@@ -51,10 +51,12 @@ def actualCorrectedShortLocalAffineRowsJan02
   let P := actualCorrectedShortOwnWindowColumnsJan02 w Q
   direct ∪ (Finset.univ.filter fun a : RR =>
     actualOldAffineRowSelected432 T R sites r tree a = true ∧
-      ∃ q ∈ P, q.1 ∈ actualOldAffinePotentialPhysical432 T R a)
+      ∃ q ∈ P, q ∈ actualOldAffineActivePotential432 T R sites r tree a)
 
-/-- Structural incidence: any original actual selected possible
-row touching a requested own window is present already. The
+/-- Structural ACTIVE incidence: any original actual selected possible
+row touching a requested own window at an active column is present already.
+Inactive identity columns cannot contribute to the requested Gram/forcing;
+correcting those rows would register unrelated numerical source. The
 numerical source equality uses the original L-outside-potential
 theorem separately. This does not assert actual physical shortness. -/
 theorem actualCorrectedShortLocalAffineRows_memJan02
@@ -62,7 +64,7 @@ theorem actualCorrectedShortLocalAffineRows_memJan02
     (i : J) (hi : w.loc i ∈ actualCorrectedShortRequestedColumnsJan02 T R sites r tree direct fineArgs)
     (q : Col) (hq : q ∈ w.patch i) (a : RR)
     (hs : actualOldAffineRowSelected432 T R sites r tree a = true)
-    (ha : q.1 ∈ actualOldAffinePotentialPhysical432 T R a) :
+    (ha : q ∈ actualOldAffineActivePotential432 T R sites r tree a) :
     a ∈ actualCorrectedShortLocalAffineRowsJan02 T R sites r tree w direct fineArgs := by
   classical
   apply Finset.mem_union_right

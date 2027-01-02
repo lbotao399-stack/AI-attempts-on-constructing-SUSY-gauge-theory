@@ -31,14 +31,15 @@ variable (T:ActualOldOrdinarySharedReferenceTable432 (I:=I) C.gaugeStep C.hNM C.
 variable (v:ActualPhysicalRowScalars)(cut:ℕ)(r:ℝ)(Qcopy:Config M.val)
 local notation "Win"=>actualOldReversePhysicalAllWindows432 (N:=N) C.gaugeStep.L r
 
-/-- Every actual possible row incident to one of the true three
-local determinant principal windows. No recursion into any
+/-- Every actual possible row incident at a true active coordinate to one
+of the three local determinant principal windows. Inactive identity
+columns need no selected-row correction. No recursion into any
 other own windows and no numerical nonzero selection. -/
 def actualCorrectedDetTouchingRowsJan02(e:Link N.val):Finset RR:=by
   classical
   exact Finset.univ.filter fun a=>
     ∃c:Fin 3,∃q∈Win.patch (e,c),
-        q.1∈actualOldAffinePotentialPhysical432 T cut a
+        (∃i:W,A.w.loc i=q) ∧ q.1∈actualOldAffinePotentialPhysical432 T cut a
 
 /-- The local determinant needs no new affine offset. The selected
 L is recomputed only on the true complete touching rows, retaining
@@ -50,7 +51,7 @@ def actualCorrectedDetRadialRowsJan02
     (Tr:ActualOldOrdinarySharedReferenceTable432 (I:=I) C.gaugeStep C.hNM C.cutF Vr):
     XuGap.Sprint19.Rows Col RR:=
   { A.rows with L:=fun a q=>
-      if a∈actualCorrectedDetTouchingRowsJan02 P V T cut r e then
+      if a∈actualCorrectedDetTouchingRowsJan02 P A V T cut r e then
         if selected a.1 a.2 then actualExplicitRawLQJan02 P Vr Tr v cut Qcopy a q else 0
       else A.rows.L a q }
 
