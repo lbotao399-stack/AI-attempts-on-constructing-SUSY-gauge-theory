@@ -9,7 +9,7 @@ import subprocess
 import tempfile
 
 HERE = Path(__file__).resolve().parent
-FINITE_ROOTS = ["SuperWard", "DiagonalScale", "WeakWard", "ShearColours", "ChargeWordLimit", "ChargeWords", "EnergyCompact", "ChargeVacuum", "TwoPointLattice", "StrengthSmear", "LatticeInvariant", "ChiralCoefficient", "ShortWilson", "StripWordComparison", "StripCancel", "StripMassResponse", "StripFamily"]
+FINITE_ROOTS = ["WickBoundary", "SpatialPacking", "SuperWard", "DiagonalScale", "WeakWard", "ShearColours", "ChargeWordLimit", "ChargeWords", "EnergyCompact", "ChargeVacuum", "TwoPointLattice", "StrengthSmear", "LatticeInvariant", "ChiralCoefficient", "ShortWilson", "StripWordComparison", "StripCancel", "StripMassResponse", "StripFamily"]
 ROOTS = FINITE_ROOTS + ["GoldMonthComparison", "GoldFields", "GoldColumn", "MeshStrength", "WindowTranslation", "GramAdmissible", "VacuumBounds", "ScaleSum", "MarkedLimit", "PositiveType", "FlatHolonomy", "Paper.RetunedLimit",
          "MarkedPolynomial", "ForestLaw", "UniformMarks", "MinorIntegral", "MinorHeat", "MinorLimit", "MassLimit", "TraceStrip", "GramEvolution", "TraceLaw", "MirrorGauge", "ThermalReading", "PlaneTransfer", "CrossPhysical", "StripUniform", "StripCenter", "TraceIncrement", "FieldProducts", "SignCriterion", "ParityUniform", "FieldFamily", "FieldOrdered", "MassHolonomy", "AxialSelection", "SigmaLaw", "SigmaGrowth", "FamilySign", "FieldSchwinger", "FamilyCompact", "FamilyCriterion", "MeshCommon", "MeshRecovery", "MeshAgreement", "MeshRelative", "OddComparison", "ConnectedPhysical", "ColourContacts", "ChargeBound", "SusceptibilityLaw", "MeshPrefix", "OrderedCorrelation", "WindowLaws", "MassOverlap", "OverlapPath", "WindowRows", "WindowComparison", "BroadCriterion", "FlatCircle", "HiddenFlow", "MeshLocal", "HiddenCompare", "CoreMonth", "PriceMonth", "PriceSchedule", "PriceJoined", "SharpSites"]
 EXTRA = {
@@ -22,6 +22,11 @@ EXTRA = {
     "Target": "Topology.Algebra.Group.Matrix",
 }
 AUDIT = {
+    "Paper.WickStrip": """strip_open rotate_real rotate_I rotated_continuous rotated_differentiable
+       ordered_lt_radius ordered_lt rotate_mem_radius rotate_mem identity
+       rotated_holomorphic_radius rotated_holomorphic boundary_identity_mixed_radius
+       boundary_identity_radius boundary_identity boundary_identity_mixed
+       boundary_identity_compact""",
     "Paper.VacuumForm": """shift_pair tile_range product_bound cell_probe translated_cell cell_row_pair cell_row_symm
        cell_row_zero diagonal_of_curry
        """,
@@ -66,7 +71,9 @@ AUDIT = {
        coefficient_permutation coefficient_invariant contact_terms monomial_bound
        coefficient_bound lattice_contact_terms
        """,
-    "Paper": """spatial_profile_smooth tileBox_card mem_tileBox mem_tileBox_norm tileSite_time
+    "Paper": """holomorphic_smear_on holomorphic_smear spatial_packing_integrable
+       spatial_packing_finite spatial_packing_bound
+       spatial_profile_smooth tileBox_card mem_tileBox mem_tileBox_norm tileSite_time
        tileSite_space tilePoint_add tilePoint_sub tileSite_add tileSite_sub tile_quadratic
        tile_padded_zero tile_bound_sum tileWeight_lipschitz tileBox_card_le_cubic
        origin_tile_time extensive_constant_zero vacuum_iterated_small charge_weight_count
