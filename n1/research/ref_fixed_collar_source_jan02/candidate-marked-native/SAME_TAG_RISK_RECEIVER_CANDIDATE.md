@@ -80,3 +80,14 @@ The previous separate gauge premise is discharged in
 `receiver_press_actual` with the actual constant pairing from Pair.
 This remains uncompiled, and the explicit proof script is subject to
 normal namespace/elaboration repairs once native objects are built.
+
+The next actual native consumer is `ActualSameTagCoilH.lean`, a direct
+source-level analogue of `Oath/Saw.coilH`. It retains the original
+SuitP.zip, selected PlanS.stack, short_nonwrap, lodX, uF.fee, actual
+ratio, actual Feu.shoe coordinate input and selected same Canvas.
+It invokes the synthetic PressB on the original source only for
+the proof of the raw same-type entry. The inverse signed permutation
+has exactly unit modulus, `rawCrack` equals the original synthetic
+crack by finite reindex, and Haro.soft/softL reconstruct the actual
+raw same-type matrix Risk with original horn and sigmaR. This
+does not modify the physical domain or native coordinate map.
