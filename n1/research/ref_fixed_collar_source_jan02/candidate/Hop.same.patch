@@ -1,0 +1,71 @@
+--- a/YM/CF/Vp929/Ladder/Hop.lean
++++ b/YM/CF/Vp929/Ladder/Hop.lean
+@@ -41,8 +41,13 @@
+   (p : Represents P A u)
+ local notation "S" => sites (M 0)
+ include hk H p a hh
+-lemma pay_next {A' : Branch W m' k' x N0} (a' : Bon J q h D delay A') (p' : Represents P A' u)
+-    (e : Under A.toSpine A'.toSpine 1) (hw : |A'.last.move 0| + billX R.L/512 ≤ (strip x/8)/8)
++omit p in
++lemma pay_next_same {A' : Branch W m' k' x N0} (a' : Bon J q h D delay A')
++    (e : Under A.toSpine A'.toSpine 1)
++    (top : ∀ {b : Bet k} {b' : Bet k'}, A.RealQ b → A'.RealQ b' →
++      (∀ i≤k,b.read i=b'.read (i+1)) →
++      Same U e.top (A.gram P b k) (A.loom k) (A'.gram P b' k') (A'.loom k'))
++    (hw : |A'.last.move 0| + billX R.L/512 ≤ (strip x/8)/8)
+     {b' : Bet k'} (z : ℝ) (t : |z|≤ Rₓ / 8) (ht : Solved P A' z b') :
+     ∃ (v : ℝ) (b : Bet k), |v|≤ Rₓ/4 ∧ Solved P A v b ∧ Real.exp (- ((dleaf R.L x/1000+dleaf R.L (X 1)/1000 + (C x)/(R.L.val:ℝ)^4)*S))*‖A'.bottom b' P‖ ≤ ‖A.bottom b P‖ := by
+   let w:= A'.last.move 0; let Z:= A'.toSpine.pilot; let Bₓ:= A.toSpine.pilot
+@@ -64,7 +69,7 @@
+     have ha:‖(I:ℂ)-Y‖ ≤ strip (X i)/2:=by rw [← Complex.ofReal_sub,hg,Complex.norm_real,Real.norm_eq_abs,abs_neg]; linarith only [hw,hRt,(a.prices _ le_rfl).slope,(a.prices x le_rfl).increase _ (Vale.crown R.L x i)]
+     have hp:= (a.clocks i).ratio; rw [←hat_step] at hp; have t:= hs (i+1) (by omega) (by omega); change ‖b'.read (i+1)-(I:ℂ)‖ ≤ _ at t
+     rw [hx,show b'.read (i+1)-_= b'.read (i+1) - (I:ℂ) + ((I:ℂ)-(Y:ℂ)) by dsimp only [Y,Bₓ]; ring]; apply (norm_add_le ..).trans; linarith
+-  have htop:= commonTop e bq ht.toRealQ hx p p'
++  have htop:= top bq ht.toRealQ hx
+   have ha:= same_descent hh H e a a' bq ht hx htop 0 hk.le
+   have hβ : b.read 0=(x:ℂ)+(v:ℂ):=by nth_rw 1 [← bq.coeRe 0 (by omega)]; rw [hx 0 (by omega)]; dsimp only [v]; push_cast; ring
+   refine ⟨v,b,h₁,solved_descent hh H e a a' bq ht hx htop hβ,?_⟩
+@@ -78,9 +83,19 @@
+   rw [hI] at e₁; have η:= (abs_le.mp e₁).1; change _ ≤ (A'.gram P b' 0).v.re-(A'.gram P b' (0+1)).v.re at η
+   simp only [div_eq_mul_inv,w] at *; linarith only [(abs_le.mp e₂).2,η]
+ 
++/-- Original hard-reference specialization, preserving downstream callers. -/
++lemma pay_next {A' : Branch W m' k' x N0} (a' : Bon J q h D delay A') (p' : Represents P A' u)
++    (e : Under A.toSpine A'.toSpine 1) (hw : |A'.last.move 0| + billX R.L/512 ≤ (strip x/8)/8)
++    {b' : Bet k'} (z : ℝ) (t : |z|≤ Rₓ / 8) (ht : Solved P A' z b') :
++    ∃ (v : ℝ) (b : Bet k), |v|≤ Rₓ/4 ∧ Solved P A v b ∧ Real.exp (- ((dleaf R.L x/1000+dleaf R.L (X 1)/1000 + (C x)/(R.L.val:ℝ)^4)*S))*‖A'.bottom b' P‖ ≤ ‖A.bottom b P‖ :=
++  pay_next_same H hh hk a a' e (fun h h' he => commonTop e h h' he p p') hw z t ht
++
+-/-- Switch the same branch to paying the new Month, keeping the old reference top. -/
+-lemma pay_switch (z : ℝ) {A' : Branch W m k (x+z) N0} (a' : Bon J q h D delay A') (p' : Represents P A' u)
++-- Switch the same branch while preserving the same physical top density.
++omit p in
++lemma pay_switch_same (z : ℝ) {A' : Branch W m k (x+z) N0} (a' : Bon J q h D delay A')
+     (e : A'.toSpine=A.toSpine)
++    (top : ∀ {b : Bet k}, A'.RealQ b → A.RealQ b →
++      Same U rfl (A'.gram P b k) (A'.loom k) (A.gram P b k) (A.loom k))
+     {b : Bet k} (hz : 0 ≤ z) (t : z ≤ Rₓ/8) (ht : Solved P A z b) :
+     Solved P A' 0 b ∧ Real.exp (- ((dleaf R.L x/1000+dleaf R.L (x+z)/1000)*S))*‖A.bottom b P‖ ≤ ‖A'.bottom b P‖ := by
+   have hs : b ∈ A.BetaArea (1/4) 0 := ht.fixp ▸ (a.posts H).into ht.paid (by rw [hat_zero,Complex.norm_real, Real.norm_eq_abs,abs_of_nonneg hz]; linarith)
+@@ -90,10 +105,20 @@
+     let y:= hat R.L (x+z) i; have v: strip (X i) ≤ strip y:= (a.clocks i).increase _ (by dsimp only [y]; rw [hat_up]; exact le_add_of_nonneg_right hz)
+     have hg:= hs i (Nat.zero_le _) hi; let I:= A.toSpine.pilot x i; have hI : A'.toSpine.pilot (x+z) i= I+z := by rw [e]; unfold I Spine.pilot; ring
+     rw [hI,Complex.ofReal_add,←sub_sub]; apply (norm_sub_le ..).trans; rw [Complex.norm_real,Real.norm_eq_abs,abs_of_nonneg hz]; linarith [(a.prices x le_rfl).increase _ (Vale.crown R.L x i), strip_pos (a.prices x le_rfl).grade]
+-  have he':= commonTop he bq ht.toRealQ (fun i _=> rfl) p' p
++  have he' : Same U he.top (A'.gram P b k) (A'.loom k) (A.gram P b k) (A.loom k) := top bq ht.toRealQ
+   have hv : b.read 0=((x+z:ℝ):ℂ)+((0:ℝ):ℂ):= by rw [Bon.anchor ht]; simp
+   have ha:= same_descent hh H he a' a bq ht (fun i _=>rfl) he' 0 hk.le
+   refine ⟨ solved_descent hh H he a' a bq ht (fun i _=>rfl) he' hv, ?_⟩; unfold bottom compensated
+   rw [ha.1.partition U]; apply compensate_cost; have hp:= (abs_le.mp ((ha.2 hk).2.2)).2; simp only [zero_add,hat_zero] at hp; linarith
++
++/-- Original hard-reference pivot specialization. -/
++lemma pay_switch (z : ℝ) {A' : Branch W m k (x+z) N0} (a' : Bon J q h D delay A') (p' : Represents P A' u)
++    (e : A'.toSpine=A.toSpine)
++    {b : Bet k} (hz : 0 ≤ z) (t : z ≤ Rₓ/8) (ht : Solved P A z b) :
++    Solved P A' 0 b ∧ Real.exp (- ((dleaf R.L x/1000+dleaf R.L (x+z)/1000)*S))*‖A.bottom b P‖ ≤ ‖A'.bottom b P‖ := by
++  have he := Under.refl A.toSpine
++  nth_rw 1 [←e] at he
++  exact pay_switch_same H hh hk a z a' e (fun h h' => commonTop he h h' (fun _ _ => rfl) p' p) hz t ht
++
+ end Branch
+ end YM.CF.Py.Rate
