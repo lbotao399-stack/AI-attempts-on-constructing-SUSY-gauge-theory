@@ -1,0 +1,19 @@
+'U07ActualLiteralBondTagCore.actualOldNativeT0RootLift432' depends on axioms: [propext, Quot.sound]
+'U07ActualLiteralBondTagCore.actualOldNativeT0LiftBounds432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualLiteralBondTagCore.actualOldNativeT0LiftInjective432' depends on axioms: [propext, Quot.sound]
+'U07ActualLiteralBondTagCore.actualOldNativeT0LabelOfLiftEq432' depends on axioms: [propext, Quot.sound]
+'U07ActualLiteralBondTagCore.actualOldNativeT0DrawBound432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualLiteralBondTagCore.actualOldNativeT0MemberLift432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualLiteralBondTagCore.actualOldNativeT0BondDecodeSurj432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'U07ActualLiteralBondTagCore.actualOldNativeT0BondDecodeMember432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'U07ActualLiteralBondTagCore.actualOldNativeT0BondTagLift432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U07ActualLiteralBondTagCore.actualOldNativeT0BondWeightPositive432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'U07ActualLiteralBondTagCore.actualOldNativeT0BondWeightUnit432' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
