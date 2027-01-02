@@ -271,3 +271,25 @@ Since same-tag scalar crown is zero and charged levy ≤ original
 mixed levy, these same-tag extensions introduce no unavoidable
 overall factor into the original degree-two Φt price. Actual
 wageD/currencyP wrapper is the next binding.
+
+`ActualSameTagCurrency.lean` now invokes the **actual original**
+Knight.roll_v and Knight.spendL on the duplicated price callbacks, with
+all geometry and selected root constants unchanged. The original
+RoofT.tax/pace hypotheses supply duplicated Suite/incline by reindexing;
+the genuine long support combinatorial condition radiusB ≤ |X|+|Y|
+is retained, and the actual original short support sets use the zero
+lower cardinal threshold. StrungSameMap produces exact half of
+each corresponding mixed tariff bound. This works on the actual
+physical original charge same-tag price, not an artificial action.
+
+`ActualEvenWageD.lean` connects original mixed purseV/currencyP and
+charged currencyPSame to one shared root price. For each charged
+tag, the long and short costs are bounded by half the original
+Phi_t coefficient times the actual same-tag input crack. The
+charged scalar is zero, so one may harmlessly dominate by the
+nonnegative mixed scalar coefficient in Phi_t; charged levy is
+less than or equal the mixed levy and meritT≥1 scales the full
+charged input mask just as the mixed input. Summing mixed + half
+both charged over true rock supports uses allInputPrice and the
+single original full T_ coefficient budget. This provides the
+candidate original wageD output bound without inflation.
