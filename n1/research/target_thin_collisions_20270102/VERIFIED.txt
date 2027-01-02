@@ -1,0 +1,51 @@
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release) 2027-01-02T23:41:11+08:00
+Input main 2d0bc3413a71ada1820893f7fc55c0708c844158 plus the 296 preceding thin modules at b61a45f5ab7205660ecd4ae6dfff5d4a3853c455
+Formal assembly 42f7a7c53f36b457914ee117de7a1a465633b998
+2175 upstream sources and verified object files, all direct dependency lists checked
+26 new modules, 1 import and query file, two separate output directories
+61 theorems, 17 definitions and two abbreviations
+80 queries, all with subsets of {propext, Classical.choice, Quot.sound}
+Check output A = B, SHA256 1835ea4e995e0058777310123912040d2246c2129df04ed537d559801874c1cc
+0b62143a969f16442858c6b81b69691199068a8a3dcf7b1a04d40eed509e7de3 MODULES.sha256
+cc2bb81f5164a2ef6b5f669018f5343c41e63a134eae51d89a44973299179415 declarations.tsv
+4c30536026c92a609c9bb50d5fb4bb86e93cebf7594cf377fb06c01fe42972ab upstream.tsv
+d7d7dcd646e9a0231f831ce1f5c5343d29c2db4090d2b98c3285df398aa28b8f outputs.sha256
+4aabc1793f812d7f758d8d4423273ed0f7cea259c97905129b51aa06b9004e53 upstream-objects.sha256
+eaa99e6b99cca914e393335ca7f656af48ba79758558e82bdb34d85e1b2684f1 axioms.json
+f127b10a204b04348e5e87f1cc86b7dd93bde2797ff87e4e63bf1c6f2fde715a verify.py
+Both packet builds from empty output directories, upstream reused
+ok TargetThinCollisions/Representatives 2027-01-02T23:41:17+08:00
+ok TargetThinCollisions/Factorial 2027-01-02T23:41:20+08:00
+ok TargetThinCollisions/Tuples 2027-01-02T23:41:24+08:00
+ok TargetThinCollisions/Weights 2027-01-02T23:41:27+08:00
+ok TargetThinCollisions/Letters 2027-01-02T23:41:31+08:00
+ok TargetThinCollisions/Shapes 2027-01-02T23:41:35+08:00
+ok TargetThinCollisions/Exchange 2027-01-02T23:41:39+08:00
+ok TargetThinCollisions/Sandwich 2027-01-02T23:41:43+08:00
+ok TargetThinCollisions/Marginal 2027-01-02T23:41:46+08:00
+ok TargetThinCollisions/Spacing 2027-01-02T23:41:50+08:00
+ok TargetThinCollisions/Edges 2027-01-02T23:41:54+08:00
+ok TargetThinCollisions/Far 2027-01-02T23:41:58+08:00
+ok TargetThinCollisions/SingleOrder 2027-01-02T23:42:01+08:00
+ok TargetThinCollisions/Union 2027-01-02T23:42:05+08:00
+ok TargetThinCollisions/Segment 2027-01-02T23:42:09+08:00
+ok TargetThinCollisions/Array 2027-01-02T23:42:12+08:00
+ok TargetThinCollisions/Reduction 2027-01-02T23:42:16+08:00
+ok TargetThinCollisions/Criterion 2027-01-02T23:42:20+08:00
+ok TargetThinCollisions/Packing 2027-01-02T23:42:24+08:00
+ok TargetThinCollisions/ListBound 2027-01-02T23:42:28+08:00
+ok TargetThinCollisions/Prefix 2027-01-02T23:42:31+08:00
+ok TargetThinCollisions/High 2027-01-02T23:42:35+08:00
+ok TargetThinCollisions/Uniform 2027-01-02T23:42:39+08:00
+ok TargetThinCollisions/Estimate 2027-01-02T23:42:43+08:00
+ok TargetThinCollisions/Hybrid 2027-01-02T23:42:47+08:00
+ok TargetThinCollisions/Application 2027-01-02T23:42:50+08:00
+ok CheckThinCollisions 2027-01-02T23:42:54+08:00
+byte-exact
+Cold verification finished 2027-01-02T23:42:55+08:00
+Independent process, leanchecker -v --fresh CheckThinCollisions
+replaying CheckThinCollisions with --fresh
+Elapsed (wall clock) time (h:mm:ss or m:ss): 22:15.93
+Maximum resident set size (kbytes): 8985008
+Exit status: 0
+Replay and integrity verification finished 2027-01-03T00:02:22+08:00
