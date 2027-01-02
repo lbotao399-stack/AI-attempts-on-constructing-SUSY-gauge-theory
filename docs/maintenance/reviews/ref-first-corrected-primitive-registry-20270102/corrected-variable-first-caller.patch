@@ -1,0 +1,55 @@
+--- Step05ActualFirstOriginalRepairHeldBankBinding432.lean
++++ Step05ActualFirstOriginalRepairHeldBankBinding432.lean
+@@ -1,6 +1,7 @@
+ import Step05ActualFirstHeldVariableSameX432
+ import Step05ActualFirstLiteralRepairGuardRoster432
+ import Step05ActualOriginalOrderedOrientedNet432
++import ActualFirstCorrectedPrimitiveReadMap432
+ 
+ /-! Actual first variable-m same-X Wick family: instantiate Read
+ with complete original decorated occurrences, actual raw hard-fine
+@@ -59,7 +60,7 @@
+     (actualOriginalPhysicalOrderedCellNet432 (1000*HC) ξC cubesC netC) 5
+ 
+ variable (guardsC:(Paper.Lattice M×Fin 4)→List (ActualOutputDecoratedRead N M))
+-variable (guardsVs guardsX:(Paper.Lattice N×Fin 4)→List (ActualOutputDecoratedRead N M))
++variable (guardsW guardsVs guardsX:(Paper.Lattice N×Fin 4)→List (ActualOutputDecoratedRead N M))
+ variable (m:ℕ)(hL:0<step.L)(η K a:ℝ)(wave:ℂ)
+ 
+ /-- The Read carrier is literal physical occurrence support. The
+@@ -69,14 +70,18 @@
+ original sector guards retain all remaining test/score roles. -/
+ def actualFirstLiteralRepairHeldWick432 (z:A.used→ℝ):
+     ActualPhysicalWickPrimitiveBank N M (ActualOutputDecoratedRead N M):=
+-  A.firstVariableWickSameXDistinctP1432 step.L m hL cutN cutOut U gf gc CF CC
++  CorrectedVariableFirst.firstWickVariableCorrected A step.L m hL cutN cutOut U gf gc CF CC
+     (actualFirstLiteralFitF432 A HF ξF cubesF GF gf aF RF netF)
+     (actualFirstLiteralFitC432 HC ξC cubesC GC U gc aC RC netC)
+     aF aC d0 χ forest η K a
+-    (actualFirstLiteralVstarReadMap432 HF CF A.cut guardsVs)
++    (actualFirstCompatibleWReadMap432 step.L cutN cutOut forest
++      (actualFirstXRegisteredCommonReadSubset432 step hNM cutN cutOut Ucopy T tree forest)
++      (actualFirstLiteralVstarReadMap432 HF CF A.cut guardsVs)
++      (actualFirstLiteralCoarseReadMap432 HC CC cutOut guardsC) guardsW)
+     (actualFirstLiteralXReadMap432 HC step.L CC cutN cutOut
+       (actualFirstXRegisteredCommonReadSubset432 step hNM cutN cutOut Ucopy T tree forest)
+       guardsC guardsX)
++    (actualFirstLiteralVstarReadMap432 HF CF A.cut guardsVs)
+     (actualFirstLiteralCoarseReadMap432 HC CC cutOut guardsC) wave z
+ 
+ /-- Exact first variable held family kept-label read from the
+@@ -87,12 +92,12 @@
+     (i:Slot M)(j:Slot N)
+     (p:(actualFirstLiteralRepairHeldWick432 A step hNM cutN cutOut Ucopy T tree forest
+       HF HC ξF ξC cubesF cubesC GF GC U gf gc aF aC d0 RF RC netF netC χ
+-      guardsC guardsVs guardsX m hL η K a wave 0).Ep.Path
++      guardsC guardsW guardsVs guardsX m hL η K a wave 0).Ep.Path
+       (actualCoarseCenteredSlot cutOut i).1 (actualFineCenteredSlot step.L cutN j).1):
+     List (ActualOutputDecoratedRead N M):=
+   (actualFirstLiteralRepairHeldWick432 A step hNM cutN cutOut Ucopy T tree forest
+       HF HC ξF ξC cubesF cubesC GF GC U gf gc aF aC d0 RF RC netF netC χ
+-      guardsC guardsVs guardsX m hL η K a wave 0).Ep.reads
++      guardsC guardsW guardsVs guardsX m hL η K a wave 0).Ep.reads
+       (actualCoarseCenteredSlot cutOut i).1 (actualFineCenteredSlot step.L cutN j).1 p
+ 
+ end Step17Source.Occupied.Marked
