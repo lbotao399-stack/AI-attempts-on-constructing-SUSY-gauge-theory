@@ -1,0 +1,14 @@
+{
+  "directImportObjects": {
+    "ActualOldOrdinaryPaperBandProjectionLaws432": "3e56d5ee5e4fb93cb6db75c09a7c2e73713ce785b371986086aecd5e087fbae6",
+    "ActualOldOrdinaryVariableProjectedEndPrincipal432": "caf87e75518f3b87ecb2ff40f9fe684dbc29f1d2c29829d8b87a547a75efccd2",
+    "ActualOldOrdinaryVariableProjectionGraphRange432": "489e1fa2d8a71abc606edb95c22cfc67d79202c194fd44b0b88e26f2ecae3b51"
+  },
+  "exit": 0,
+  "logSHA256": "ddd50f2d5a2601105ba56505d58ed91387eab9abad376ecb4fe1983a7af77412",
+  "module": "ActualOldOrdinaryVariableProjectedParticlePrincipal432",
+  "objectSHA256": "ca1384f6aa974ecf2831618ea9ed5e234f24919ea75a3ba9bc28425a85e4a2d6",
+  "planSHA256": "7b07ea8b1cab5f8f25d1d017ffaf9a6b7ce4a2e1408fc741a73e4d3b8ebb9d88",
+  "sourceSHA256": "b84d4b109a21607eb3dea167d3594cf43a70f7027b50eca2542cdc4594d08cfe",
+  "wallSeconds": 99.84435610599758
+}

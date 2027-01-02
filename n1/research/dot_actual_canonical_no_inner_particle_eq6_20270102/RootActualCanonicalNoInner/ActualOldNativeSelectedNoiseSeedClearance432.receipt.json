@@ -1,0 +1,13 @@
+{
+  "canonicalBaselinePinSHA256": "ad031d950970762504b19233c9f6df901ba8225315a20abd6940158c05d20fc4",
+  "directImportObjects": {
+    "ActualOldNativeAllChannelCanonicalSelectedRows432": "3152211de8cfc4dfa703027eded8e86c72c5defa66a6896790c515abb70de790",
+    "ActualOldNativeAllChannelDQCanonicalRadius432": "8027d811c7685d839a0e3de5b37fd4f61f60f30b4053029076f0ccf686caf7f0"
+  },
+  "exit": 0,
+  "logSHA256": "81754d7fa721f800af3cb25282f1f76129965dfa7533a2de9b5e18a7f6fa3d5f",
+  "module": "ActualOldNativeSelectedNoiseSeedClearance432",
+  "objectSHA256": "eb0a6094d511329c81d47e7311663fd25a432ae627bae33cb7da7a42f0d9948c",
+  "sourceSHA256": "63ff3c0949b3c2fd1ac2f63a913350efa3359f82137fa8bbf185479cb3932c51",
+  "wallSeconds": 95.33316898198973
+}
