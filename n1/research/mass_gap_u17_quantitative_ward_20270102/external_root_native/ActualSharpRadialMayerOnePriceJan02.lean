@@ -1,5 +1,5 @@
 import ActualCorrectedFreshUnscaledGradesJan02
-import ActualCorrectedCurrentMayerDispatchBoundsJan02
+import ActualSmallOneMayerBoundJan02
 import Mathlib.Tactic
 
 /-! Physical ζ=1 pointwise receiver for genuine actual local radial
@@ -13,10 +13,10 @@ open scoped BigOperators Matrix
 
 def actualSharpClassicalShortPriceJan02
     (β:ℂ)(B2 B3 B4 Br:ℝ):ℝ:=
-  actualCurrentCompactMayerPriceJan02 (‖β‖*(B2+B3+B4+Br))
+  2*(‖β‖*(B2+B3+B4+Br))
 
 def actualSharpUnscaledShortPriceJan02 (B2 Br:ℝ):ℝ:=
-  actualCurrentCompactMayerPriceJan02 (B2+Br)
+  2*(B2+Br)
 
 theorem actualSharpClassicalEndpointEnergyJan02(f:ℝ→ℂ)
     (B2 B3 B4 Br:ℝ)
@@ -63,6 +63,7 @@ theorem actualSharpClassicalRadialMayerOnePriceJan02
     (f:ℝ→ℂ)(β:ℂ)(outer:ℝ)(B2 B3 B4 Br:ℝ)
     (ho:0≤outer∧outer≤1)
     (hB2:0≤B2)(hB3:0≤B3)(hB4:0≤B4)(hBr:0≤Br)
+    (hsmall:‖β‖*(B2+B3+B4+Br)≤1)
     (h0:outer≠0→actualOldShortTaylor432 f 0=0)
     (h1:outer≠0→actualOldShortTaylor432 f 1=0)
     (h2:outer≠0→‖actualOldShortTaylor432 f 2‖≤B2)
@@ -72,18 +73,18 @@ theorem actualSharpClassicalRadialMayerOnePriceJan02
     ‖actualCorrectedRadialClassicalMayerJan02 f β outer 1‖≤
       actualSharpClassicalShortPriceJan02 β B2 B3 B4 Br:=by
   by_cases hz:outer=0
-  · simp [actualCorrectedRadialClassicalMayerJan02,hz,
-      actualSharpClassicalShortPriceJan02,actualCurrentCompactMayerPriceJan02]
-    positivity
+  · simpa [actualCorrectedRadialClassicalMayerJan02,hz,actualSharpClassicalShortPriceJan02]
+      using (show 0≤2*(‖β‖*(B2+B3+B4+Br)) by positivity)
   rw [actualCorrectedRadialClassicalMayerOneJan02 f β outer (h0 hz) (h1 hz),if_neg hz]
-  exact actualCompactProfileExponentBoundJan02 β (f 1) outer (B2+B3+B4+Br) ho
+  exact actualSmallProfileExponentBoundJan02 β (f 1) outer (B2+B3+B4+Br) ho
     (actualSharpClassicalEndpointEnergyJan02 f B2 B3 B4 Br
-      (h0 hz) (h1 hz) (h2 hz) (h3 hz) (h4 hz) (hr hz))
+      (h0 hz) (h1 hz) (h2 hz) (h3 hz) (h4 hz) (hr hz)) hsmall
 
 /-- True unscaled localPair/Haar/C2 physical profile price, no beta. -/
 theorem actualSharpUnscaledRadialMayerOnePriceJan02
     (f:ℝ→ℂ)(outer:ℝ)(B2 Br:ℝ)
     (ho:0≤outer∧outer≤1)(hB2:0≤B2)(hBr:0≤Br)
+    (hsmall:B2+Br≤1)
     (h0:outer≠0→actualOldShortTaylor432 f 0=0)
     (h1:outer≠0→actualOldShortTaylor432 f 1=0)
     (h2:outer≠0→‖actualOldShortTaylor432 f 2‖≤B2)
@@ -91,12 +92,12 @@ theorem actualSharpUnscaledRadialMayerOnePriceJan02
     ‖actualCorrectedRadialUnscaledMayerJan02 f outer 1‖≤
       actualSharpUnscaledShortPriceJan02 B2 Br:=by
   by_cases hz:outer=0
-  · simp [actualCorrectedRadialUnscaledMayerJan02,hz,
-      actualSharpUnscaledShortPriceJan02,actualCurrentCompactMayerPriceJan02]
-    positivity
+  · simpa [actualCorrectedRadialUnscaledMayerJan02,hz,actualSharpUnscaledShortPriceJan02]
+      using (show 0≤2*(B2+Br) by positivity)
   rw [actualCorrectedRadialUnscaledMayerOneJan02 f outer (h0 hz) (h1 hz),if_neg hz]
-  have h:=actualCompactProfileExponentBoundJan02 1 (f 1) outer (B2+Br) ho
+  have h:=actualSmallProfileExponentBoundJan02 1 (f 1) outer (B2+Br) ho
     (actualSharpUnscaledEndpointEnergyJan02 f B2 Br (h0 hz) (h1 hz) (h2 hz) (hr hz))
+    (by simpa using hsmall)
   simpa [actualSharpUnscaledShortPriceJan02] using h
 
 end Step17Source.Occupied.Marked
